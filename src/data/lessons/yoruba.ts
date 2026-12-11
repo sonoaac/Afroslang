@@ -33300,6 +33300,7961 @@ export const yorubaLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-4
+  // >>> stage-5 (art/lessons/yoruba_stage5.py)
+  {
+    "id": "yo-k5a-1",
+    "stageId": "yoruba-stage-5",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ọjà: the cloth stall",
+    "titleFr": "Ọjà : l'étal de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5a1-q1",
+        "type": "multiple-choice",
+        "question": "The Ọjà is full of people. Bísí says \"Èrò pọ̀ lónìí!\" What does she mean?",
+        "questionFr": "L'Ọjà est plein de monde. Bísí dit « Èrò pọ̀ lónìí ! » Que veut-elle dire ?",
+        "correctAnswer": "There is a big crowd today",
+        "options": [
+          "There is a big crowd today",
+          "The market is closed",
+          "It is raining today",
+          "Everything is cheap"
+        ],
+        "correctAnswerFr": "Il y a foule aujourd'hui",
+        "optionsFr": [
+          "Il y a foule aujourd'hui",
+          "Le marché est fermé",
+          "Il pleut aujourd'hui",
+          "Tout est bon marché"
+        ],
+        "explain": "\"Èrò\" = crowd, \"pọ̀\" = be many.",
+        "explainFr": "« Èrò » = foule, « pọ̀ » = être nombreux.",
+        "talk": {
+          "who": "ada",
+          "line": "Èrò pọ̀ lónìí!",
+          "wave": true,
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k5a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ọjà\" mean?",
+        "questionFr": "Que veut dire « Ọjà » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Indigo dye",
+          "Wrapper (skirt cloth)",
+          "Crowd, people",
+          "Market"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Teinture indigo",
+          "Pagne",
+          "Foule, gens",
+          "Marché"
+        ],
+        "explain": "\"Ọjà\" = Market.",
+        "explainFr": "« Ọjà » = Marché."
+      },
+      {
+        "id": "yo-k5a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ìró\" mean?",
+        "questionFr": "Que veut dire « Ìró » ?",
+        "correctAnswer": "Wrapper (skirt cloth)",
+        "options": [
+          "Indigo dye",
+          "Cloth seller",
+          "Wrapper (skirt cloth)",
+          "Market"
+        ],
+        "correctAnswerFr": "Pagne",
+        "optionsFr": [
+          "Teinture indigo",
+          "Marchand de tissus",
+          "Pagne",
+          "Marché"
+        ],
+        "explain": "\"Ìró\" = Wrapper (skirt cloth).",
+        "explainFr": "« Ìró » = Pagne."
+      },
+      {
+        "id": "yo-k5a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ẹ jọ̀ọ́, fún mi ní aṣọ àdìrẹ yẹn.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ẹ jọ̀ọ́, fún mi ní aṣọ àdìrẹ yẹn. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "You help the cloth seller. Give the àdìrẹ.",
+        "explainFr": "Tu aides la marchande de tissus. Donne l'àdìrẹ.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ẹ jọ̀ọ́, fún mi ní aṣọ àdìrẹ yẹn.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k5a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Bùbá\" mean?",
+        "questionFr": "Que veut dire « Bùbá » ?",
+        "correctAnswer": "Loose top, blouse",
+        "options": [
+          "Loose top, blouse",
+          "Market",
+          "Cloth seller",
+          "Wrapper (skirt cloth)"
+        ],
+        "correctAnswerFr": "Blouse ample",
+        "optionsFr": [
+          "Blouse ample",
+          "Marché",
+          "Marchand de tissus",
+          "Pagne"
+        ],
+        "explain": "\"Bùbá\" = Loose top, blouse.",
+        "explainFr": "« Bùbá » = Blouse ample."
+      },
+      {
+        "id": "yo-k5a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣòkòtò\" mean?",
+        "questionFr": "Que veut dire « Ṣòkòtò » ?",
+        "correctAnswer": "Trousers",
+        "options": [
+          "Indigo dye",
+          "Market",
+          "Loose top, blouse",
+          "Trousers"
+        ],
+        "correctAnswerFr": "Pantalon",
+        "optionsFr": [
+          "Teinture indigo",
+          "Marché",
+          "Blouse ample",
+          "Pantalon"
+        ],
+        "explain": "\"Ṣòkòtò\" = Trousers.",
+        "explainFr": "« Ṣòkòtò » = Pantalon."
+      },
+      {
+        "id": "yo-k5a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Mo fẹ́ bùbá tuntun.\"",
+        "questionFr": "Fais ce que demande Túndé : « Mo fẹ́ bùbá tuntun. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Bùbá\" = the loose top men and women wear.",
+        "explainFr": "« Bùbá » = le haut ample porté par tous.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mo fẹ́ bùbá tuntun.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k5a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Aró\" mean?",
+        "questionFr": "Que veut dire « Aró » ?",
+        "correctAnswer": "Indigo dye",
+        "options": [
+          "Indigo dye",
+          "Cloth seller",
+          "Market",
+          "Loose top, blouse"
+        ],
+        "correctAnswerFr": "Teinture indigo",
+        "optionsFr": [
+          "Teinture indigo",
+          "Marchand de tissus",
+          "Marché",
+          "Blouse ample"
+        ],
+        "explain": "\"Aró\" = the indigo dye that makes àdìrẹ blue.",
+        "explainFr": "« Aró » = la teinture indigo qui rend l'àdìrẹ bleu."
+      },
+      {
+        "id": "yo-k5a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Oníṣọ̀ọ́\" mean?",
+        "questionFr": "Que veut dire « Oníṣọ̀ọ́ » ?",
+        "correctAnswer": "Cloth seller",
+        "options": [
+          "Crowd, people",
+          "Wrapper (skirt cloth)",
+          "Market",
+          "Cloth seller"
+        ],
+        "correctAnswerFr": "Marchand de tissus",
+        "optionsFr": [
+          "Foule, gens",
+          "Pagne",
+          "Marché",
+          "Marchand de tissus"
+        ],
+        "explain": "\"Oníṣọ̀ọ́\" = Cloth seller.",
+        "explainFr": "« Oníṣọ̀ọ́ » = Marchand de tissus."
+      },
+      {
+        "id": "yo-k5a1-q10",
+        "type": "multiple-choice",
+        "question": "What makes àdìrẹ cloth blue?",
+        "questionFr": "Qu'est-ce qui rend l'àdìrẹ bleu ?",
+        "correctAnswer": "Aró",
+        "options": [
+          "Aró",
+          "Epo",
+          "Omi",
+          "Iná"
+        ],
+        "explain": "Aró = indigo dye.",
+        "explainFr": "Aró = teinture indigo."
+      },
+      {
+        "id": "yo-k5a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Èrò\" mean?",
+        "questionFr": "Que veut dire « Èrò » ?",
+        "correctAnswer": "Crowd, people",
+        "options": [
+          "Market",
+          "Indigo dye",
+          "Crowd, people",
+          "Loose top, blouse"
+        ],
+        "correctAnswerFr": "Foule, gens",
+        "optionsFr": [
+          "Marché",
+          "Teinture indigo",
+          "Foule, gens",
+          "Blouse ample"
+        ],
+        "explain": "\"Èrò\" = Crowd, people.",
+        "explainFr": "« Èrò » = Foule, gens."
+      },
+      {
+        "id": "yo-k5a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Indigo dye\" in Yoruba?",
+        "questionFr": "Comment dit-on « Teinture indigo » en yoruba ?",
+        "correctAnswer": "Aró",
+        "options": [
+          "Ìró",
+          "Èrò",
+          "Aró",
+          "Bùbá"
+        ],
+        "explain": "\"Aró\" = the indigo dye that makes àdìrẹ blue.",
+        "explainFr": "« Aró » = la teinture indigo qui rend l'àdìrẹ bleu."
+      },
+      {
+        "id": "yo-k5a1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Fìlà fún ọkọ mi, jọ̀ọ́.\"",
+        "questionFr": "Fais ce que demande Bísí : « Fìlà fún ọkọ mi, jọ̀ọ́. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Ọkọ mi\" = my husband.",
+        "explainFr": "« Ọkọ mi » = mon mari.",
+        "act": {
+          "scene": "cloth",
+          "line": "Fìlà fún ọkọ mi, jọ̀ọ́.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k5a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Loose top, blouse\" in Yoruba?",
+        "questionFr": "Comment dit-on « Blouse ample » en yoruba ?",
+        "correctAnswer": "Bùbá",
+        "options": [
+          "Aró",
+          "Ṣòkòtò",
+          "Bùbá",
+          "Ọjà"
+        ],
+        "explain": "\"Bùbá\" = Loose top, blouse.",
+        "explainFr": "« Bùbá » = Blouse ample."
+      },
+      {
+        "id": "yo-k5a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Yoruba?",
+        "questionFr": "Comment dit-on « Marché » en yoruba ?",
+        "correctAnswer": "Ọjà",
+        "options": [
+          "Ọjà",
+          "Ṣòkòtò",
+          "Bùbá",
+          "Oníṣọ̀ọ́"
+        ],
+        "explain": "\"Ọjà\" = Market.",
+        "explainFr": "« Ọjà » = Marché."
+      },
+      {
+        "id": "yo-k5a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Bàtà mélòó ló kù?\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Bàtà mélòó ló kù? »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Ló kù\" = are left.",
+        "explainFr": "« Ló kù » = il reste.",
+        "act": {
+          "scene": "cloth",
+          "line": "Bàtà mélòó ló kù?",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k5a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Trousers\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pantalon » en yoruba ?",
+        "correctAnswer": "Ṣòkòtò",
+        "options": [
+          "Ọjà",
+          "Aró",
+          "Ìró",
+          "Ṣòkòtò"
+        ],
+        "explain": "\"Ṣòkòtò\" = Trousers.",
+        "explainFr": "« Ṣòkòtò » = Pantalon."
+      },
+      {
+        "id": "yo-k5a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth seller\" in Yoruba?",
+        "questionFr": "Comment dit-on « Marchand de tissus » en yoruba ?",
+        "correctAnswer": "Oníṣọ̀ọ́",
+        "options": [
+          "Èrò",
+          "Ìró",
+          "Ọjà",
+          "Oníṣọ̀ọ́"
+        ],
+        "explain": "\"Oníṣọ̀ọ́\" = Cloth seller.",
+        "explainFr": "« Oníṣọ̀ọ́ » = Marchand de tissus."
+      },
+      {
+        "id": "yo-k5a1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Gbà owó rẹ, oníṣọ̀ọ́.\"",
+        "questionFr": "Fais ce que demande Túndé : « Gbà owó rẹ, oníṣọ̀ọ́. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the bag",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le sac",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Gbà owó rẹ, oníṣọ̀ọ́.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "yo-k5a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wrapper (skirt cloth)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pagne » en yoruba ?",
+        "correctAnswer": "Ìró",
+        "options": [
+          "Ṣòkòtò",
+          "Aró",
+          "Ọjà",
+          "Ìró"
+        ],
+        "explain": "\"Ìró\" = Wrapper (skirt cloth).",
+        "explainFr": "« Ìró » = Pagne."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5a-2",
+    "stageId": "yoruba-stage-5",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ọjọ́ ọ̀sẹ̀: days of the week",
+    "titleFr": "Ọjọ́ ọ̀sẹ̀ : les jours de la semaine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5a2-q1",
+        "type": "multiple-choice",
+        "question": "How many days did the old Yoruba week have?",
+        "questionFr": "Combien de jours avait l'ancienne semaine yoruba ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Four",
+          "Seven",
+          "Five",
+          "Ten"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Quatre",
+          "Sept",
+          "Cinq",
+          "Dix"
+        ],
+        "explain": "The old Yoruba week had four days, and many markets came round on a fixed one of them. Today the seven-day week is used too.",
+        "explainFr": "L'ancienne semaine yoruba avait quatre jours, et beaucoup de marchés revenaient un de ces jours. Aujourd'hui on utilise aussi la semaine de sept jours."
+      },
+      {
+        "id": "yo-k5a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Àìkú\" mean?",
+        "questionFr": "Que veut dire « Àìkú » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Thursday",
+          "Saturday",
+          "Friday",
+          "Sunday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Jeudi",
+          "Samedi",
+          "Vendredi",
+          "Dimanche"
+        ],
+        "explain": "\"Àìkú\" = Sunday.",
+        "explainFr": "« Àìkú » = Dimanche."
+      },
+      {
+        "id": "yo-k5a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ajé\" mean?",
+        "questionFr": "Que veut dire « Ajé » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Monday",
+          "Wednesday",
+          "Saturday",
+          "Friday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Lundi",
+          "Mercredi",
+          "Samedi",
+          "Vendredi"
+        ],
+        "explain": "\"Ajé\" = Monday.",
+        "explainFr": "« Ajé » = Lundi."
+      },
+      {
+        "id": "yo-k5a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ìṣẹ́gun\" mean?",
+        "questionFr": "Que veut dire « Ìṣẹ́gun » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Wednesday",
+          "Tuesday",
+          "Thursday",
+          "Sunday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Mercredi",
+          "Mardi",
+          "Jeudi",
+          "Dimanche"
+        ],
+        "explain": "\"Ìṣẹ́gun\" = Tuesday.",
+        "explainFr": "« Ìṣẹ́gun » = Mardi."
+      },
+      {
+        "id": "yo-k5a2-q5",
+        "type": "multiple-choice",
+        "question": "Bísí: \"Ọjà ńlá máa ń wà ní ọjọ́ Ajé.\" When is the big market?",
+        "questionFr": "Bísí : « Ọjà ńlá máa ń wà ní ọjọ́ Ajé. » Quand est le grand marché ?",
+        "correctAnswer": "On Monday",
+        "options": [
+          "On Monday",
+          "On Sunday",
+          "On Friday",
+          "Every day"
+        ],
+        "correctAnswerFr": "Le lundi",
+        "optionsFr": [
+          "Le lundi",
+          "Le dimanche",
+          "Le vendredi",
+          "Tous les jours"
+        ],
+        "explain": "\"Ajé\" = Monday; ajé also means money and trade, a good day for the market!",
+        "explainFr": "« Ajé » = lundi ; ajé veut aussi dire l'argent, un bon jour pour le marché !",
+        "talk": {
+          "who": "ada",
+          "line": "Ọjà ńlá máa ń wà ní ọjọ́ Ajé."
+        }
+      },
+      {
+        "id": "yo-k5a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ọjọ́rú\" mean?",
+        "questionFr": "Que veut dire « Ọjọ́rú » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Tuesday",
+          "Saturday",
+          "Friday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Mardi",
+          "Samedi",
+          "Vendredi",
+          "Mercredi"
+        ],
+        "explain": "\"Ọjọ́rú\" = Wednesday.",
+        "explainFr": "« Ọjọ́rú » = Mercredi."
+      },
+      {
+        "id": "yo-k5a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ọjọ́bọ̀\" mean?",
+        "questionFr": "Que veut dire « Ọjọ́bọ̀ » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Saturday",
+          "Friday",
+          "Sunday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Samedi",
+          "Vendredi",
+          "Dimanche",
+          "Jeudi"
+        ],
+        "explain": "\"Ọjọ́bọ̀\" = Thursday.",
+        "explainFr": "« Ọjọ́bọ̀ » = Jeudi."
+      },
+      {
+        "id": "yo-k5a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹtì\" mean?",
+        "questionFr": "Que veut dire « Ẹtì » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Monday",
+          "Thursday",
+          "Friday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Lundi",
+          "Jeudi",
+          "Vendredi",
+          "Mercredi"
+        ],
+        "explain": "\"Ẹtì\" = Friday.",
+        "explainFr": "« Ẹtì » = Vendredi."
+      },
+      {
+        "id": "yo-k5a2-q9",
+        "type": "multiple-choice",
+        "question": "What day comes after Ẹtì?",
+        "questionFr": "Quel jour vient après Ẹtì ?",
+        "correctAnswer": "Àbámẹ́ta",
+        "options": [
+          "Àbámẹ́ta",
+          "Àìkú",
+          "Ajé",
+          "Ọjọ́rú"
+        ]
+      },
+      {
+        "id": "yo-k5a2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Àbámẹ́ta\" mean?",
+        "questionFr": "Que veut dire « Àbámẹ́ta » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Saturday",
+          "Wednesday",
+          "Monday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Samedi",
+          "Mercredi",
+          "Lundi",
+          "Mardi"
+        ],
+        "explain": "\"Àbámẹ́ta\" = Saturday.",
+        "explainFr": "« Àbámẹ́ta » = Samedi."
+      },
+      {
+        "id": "yo-k5a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mercredi » en yoruba ?",
+        "correctAnswer": "Ọjọ́rú",
+        "options": [
+          "Ẹtì",
+          "Ìṣẹ́gun",
+          "Ọjọ́rú",
+          "Àbámẹ́ta"
+        ],
+        "explain": "\"Ọjọ́rú\" = Wednesday.",
+        "explainFr": "« Ọjọ́rú » = Mercredi."
+      },
+      {
+        "id": "yo-k5a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Vendredi » en yoruba ?",
+        "correctAnswer": "Ẹtì",
+        "options": [
+          "Àbámẹ́ta",
+          "Ẹtì",
+          "Ọjọ́bọ̀",
+          "Ìṣẹ́gun"
+        ],
+        "explain": "\"Ẹtì\" = Friday.",
+        "explainFr": "« Ẹtì » = Vendredi."
+      },
+      {
+        "id": "yo-k5a2-q13",
+        "type": "multiple-choice",
+        "question": "Túndé: \"Òní ni ọjọ́ Àìkú.\" What day is it?",
+        "questionFr": "Túndé : « Òní ni ọjọ́ Àìkú. » Quel jour est-ce ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Sunday",
+          "Saturday",
+          "Monday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Dimanche",
+          "Samedi",
+          "Lundi",
+          "Jeudi"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Òní ni ọjọ́ Àìkú."
+        }
+      },
+      {
+        "id": "yo-k5a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dimanche » en yoruba ?",
+        "correctAnswer": "Àìkú",
+        "options": [
+          "Ìṣẹ́gun",
+          "Ajé",
+          "Àbámẹ́ta",
+          "Àìkú"
+        ],
+        "explain": "\"Àìkú\" = Sunday.",
+        "explainFr": "« Àìkú » = Dimanche."
+      },
+      {
+        "id": "yo-k5a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Lundi » en yoruba ?",
+        "correctAnswer": "Ajé",
+        "options": [
+          "Ajé",
+          "Àbámẹ́ta",
+          "Ọjọ́bọ̀",
+          "Ìṣẹ́gun"
+        ],
+        "explain": "\"Ajé\" = Monday.",
+        "explainFr": "« Ajé » = Lundi."
+      },
+      {
+        "id": "yo-k5a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Jeudi » en yoruba ?",
+        "correctAnswer": "Ọjọ́bọ̀",
+        "options": [
+          "Ẹtì",
+          "Ìṣẹ́gun",
+          "Àbámẹ́ta",
+          "Ọjọ́bọ̀"
+        ],
+        "explain": "\"Ọjọ́bọ̀\" = Thursday.",
+        "explainFr": "« Ọjọ́bọ̀ » = Jeudi."
+      },
+      {
+        "id": "yo-k5a2-q17",
+        "type": "type-answer",
+        "question": "Type \"market\" in Yoruba.",
+        "questionFr": "Écris « marché » en yoruba.",
+        "correctAnswer": "Ọjà"
+      },
+      {
+        "id": "yo-k5a2-q18",
+        "type": "type-answer",
+        "question": "Type \"Sunday\" in Yoruba",
+        "questionFr": "Écris « Dimanche » en yoruba",
+        "correctAnswer": "Àìkú",
+        "explain": "\"Àìkú\" = Sunday.",
+        "explainFr": "« Àìkú » = Dimanche."
+      },
+      {
+        "id": "yo-k5a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Samedi » en yoruba ?",
+        "correctAnswer": "Àbámẹ́ta",
+        "options": [
+          "Ìṣẹ́gun",
+          "Ẹtì",
+          "Àbámẹ́ta",
+          "Ọjọ́bọ̀"
+        ],
+        "explain": "\"Àbámẹ́ta\" = Saturday.",
+        "explainFr": "« Àbámẹ́ta » = Samedi."
+      },
+      {
+        "id": "yo-k5a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mardi » en yoruba ?",
+        "correctAnswer": "Ìṣẹ́gun",
+        "options": [
+          "Ọjọ́bọ̀",
+          "Ẹtì",
+          "Ajé",
+          "Ìṣẹ́gun"
+        ],
+        "explain": "\"Ìṣẹ́gun\" = Tuesday.",
+        "explainFr": "« Ìṣẹ́gun » = Mardi."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5a-3",
+    "stageId": "yoruba-stage-5",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ẹ dín in kù: bargaining",
+    "titleFr": "Ẹ dín in kù : marchander",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5a3-q1",
+        "type": "multiple-choice",
+        "question": "The seller says ₦100. Bísí thinks it is too much. What does she say?",
+        "questionFr": "Le vendeur dit 100 ₦. Bísí trouve que c'est trop. Que dit-elle ?",
+        "correctAnswer": "Ó wọ́n jù, ẹ dín in kù",
+        "options": [
+          "Ó wọ́n jù, ẹ dín in kù",
+          "Ó dáa, gbà á",
+          "Kò sí",
+          "Mi ò ní ọmọ"
+        ],
+        "explain": "Bargaining is normal at the Ọjà: smile and ask \"Ẹ dín in kù\" (bring it down).",
+        "explainFr": "Marchander est normal à l'Ọjà : souris et demande « Ẹ dín in kù » (baissez).",
+        "talk": {
+          "who": "ada",
+          "line": "Ọgọ́rùn-ún náírà?"
+        }
+      },
+      {
+        "id": "yo-k5a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ dín in kù\" mean?",
+        "questionFr": "Que veut dire « Ẹ dín in kù » ?",
+        "correctAnswer": "Bring it down (the price)",
+        "options": [
+          "Pay",
+          "Bring it down (the price)",
+          "That's the price, it's fixed",
+          "I will pay"
+        ],
+        "correctAnswerFr": "Baissez (le prix)",
+        "optionsFr": [
+          "Payer",
+          "Baissez (le prix)",
+          "C'est le prix, c'est fixé",
+          "Je vais payer"
+        ],
+        "explain": "\"Dín ... kù\" = reduce.",
+        "explainFr": "« Dín ... kù » = réduire."
+      },
+      {
+        "id": "yo-k5a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ìgbẹ̀yìn\" mean?",
+        "questionFr": "Que veut dire « Ìgbẹ̀yìn » ?",
+        "correctAnswer": "The last (price)",
+        "options": [
+          "I will pay",
+          "Bring it down (the price)",
+          "The last (price)",
+          "Please (softly)"
+        ],
+        "correctAnswerFr": "Le dernier (prix)",
+        "optionsFr": [
+          "Je vais payer",
+          "Baissez (le prix)",
+          "Le dernier (prix)",
+          "S'il vous plaît (doucement)"
+        ],
+        "explain": "\"Ìgbẹ̀yìn\" = The last (price).",
+        "explainFr": "« Ìgbẹ̀yìn » = Le dernier (prix)."
+      },
+      {
+        "id": "yo-k5a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mo máa san\" mean?",
+        "questionFr": "Que veut dire « Mo máa san » ?",
+        "correctAnswer": "I will pay",
+        "options": [
+          "Pay",
+          "Please (softly)",
+          "Bring it down (the price)",
+          "I will pay"
+        ],
+        "correctAnswerFr": "Je vais payer",
+        "optionsFr": [
+          "Payer",
+          "S'il vous plaît (doucement)",
+          "Baissez (le prix)",
+          "Je vais payer"
+        ],
+        "explain": "\"Mo máa san\" = I will pay.",
+        "explainFr": "« Mo máa san » = Je vais payer."
+      },
+      {
+        "id": "yo-k5a3-q5",
+        "type": "multiple-choice",
+        "question": "Ask the seller for the last price.",
+        "questionFr": "Demande au vendeur son dernier prix.",
+        "correctAnswer": "Kí ni ìgbẹ̀yìn rẹ̀?",
+        "options": [
+          "Kí ni ìgbẹ̀yìn rẹ̀?",
+          "Ta ni ìgbẹ̀yìn rẹ̀?",
+          "Ibo ni ọjà?",
+          "Ṣé o jí dáadáa?"
+        ]
+      },
+      {
+        "id": "yo-k5a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"San\" mean?",
+        "questionFr": "Que veut dire « San » ?",
+        "correctAnswer": "Pay",
+        "options": [
+          "I will pay",
+          "Please (softly)",
+          "Pay",
+          "Bring it down (the price)"
+        ],
+        "correctAnswerFr": "Payer",
+        "optionsFr": [
+          "Je vais payer",
+          "S'il vous plaît (doucement)",
+          "Payer",
+          "Baissez (le prix)"
+        ],
+        "explain": "\"San\" = Pay.",
+        "explainFr": "« San » = Payer."
+      },
+      {
+        "id": "yo-k5a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ jọ̀ọ́ ná\" mean?",
+        "questionFr": "Que veut dire « Ẹ jọ̀ọ́ ná » ?",
+        "correctAnswer": "Please (softly)",
+        "options": [
+          "Bring it down (the price)",
+          "That's the price, it's fixed",
+          "Please (softly)",
+          "I will pay"
+        ],
+        "correctAnswerFr": "S'il vous plaît (doucement)",
+        "optionsFr": [
+          "Baissez (le prix)",
+          "C'est le prix, c'est fixé",
+          "S'il vous plaît (doucement)",
+          "Je vais payer"
+        ],
+        "explain": "\"Ná\" softens a request.",
+        "explainFr": "« Ná » adoucit une demande."
+      },
+      {
+        "id": "yo-k5a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ó ti dé\" mean?",
+        "questionFr": "Que veut dire « Ó ti dé » ?",
+        "correctAnswer": "That's the price, it's fixed",
+        "options": [
+          "Please (softly)",
+          "Bring it down (the price)",
+          "Pay",
+          "That's the price, it's fixed"
+        ],
+        "correctAnswerFr": "C'est le prix, c'est fixé",
+        "optionsFr": [
+          "S'il vous plaît (doucement)",
+          "Baissez (le prix)",
+          "Payer",
+          "C'est le prix, c'est fixé"
+        ],
+        "explain": "\"Ó ti dé\" = That's the price, it's fixed.",
+        "explainFr": "« Ó ti dé » = C'est le prix, c'est fixé."
+      },
+      {
+        "id": "yo-k5a3-q9",
+        "type": "multiple-choice",
+        "question": "Bísí offers: \"Mo máa san àádọ́ta.\" How much will she pay?",
+        "questionFr": "Bísí propose : « Mo máa san àádọ́ta. » Combien va-t-elle payer ?",
+        "correctAnswer": "₦50",
+        "options": [
+          "₦50",
+          "₦100",
+          "₦20",
+          "₦5"
+        ]
+      },
+      {
+        "id": "yo-k5a3-q10",
+        "type": "type-answer",
+        "question": "Type \"The last (price)\" in Yoruba",
+        "questionFr": "Écris « Le dernier (prix) » en yoruba",
+        "correctAnswer": "Ìgbẹ̀yìn",
+        "explain": "\"Ìgbẹ̀yìn\" = The last (price).",
+        "explainFr": "« Ìgbẹ̀yìn » = Le dernier (prix)."
+      },
+      {
+        "id": "yo-k5a3-q11",
+        "type": "type-answer",
+        "question": "Type \"I will pay\" in Yoruba",
+        "questionFr": "Écris « Je vais payer » en yoruba",
+        "correctAnswer": "Mo máa san",
+        "explain": "\"Mo máa san\" = I will pay.",
+        "explainFr": "« Mo máa san » = Je vais payer."
+      },
+      {
+        "id": "yo-k5a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay\" in Yoruba?",
+        "questionFr": "Comment dit-on « Payer » en yoruba ?",
+        "correctAnswer": "San",
+        "options": [
+          "Ìgbẹ̀yìn",
+          "Ẹ dín in kù",
+          "Mo máa san",
+          "San"
+        ],
+        "explain": "\"San\" = Pay.",
+        "explainFr": "« San » = Payer."
+      },
+      {
+        "id": "yo-k5a3-q13",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí brought things for the shop and says: \"Ó dáa, ẹ mú ọgọ́ta wá.\" Pay with ₦10 notes.",
+        "questionFr": "Olóyè Àjàyí a livré la boutique et dit : « Ó dáa, ẹ mú ọgọ́ta wá. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "60",
+        "options": [
+          "50",
+          "60",
+          "70",
+          "80"
+        ],
+        "explain": "You meet in the middle: ₦60.",
+        "explainFr": "Vous coupez la poire en deux : 60 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Ó dáa, ẹ mú ọgọ́ta wá.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k5a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Please (softly)\" in Yoruba?",
+        "questionFr": "Comment dit-on « S'il vous plaît (doucement) » en yoruba ?",
+        "correctAnswer": "Ẹ jọ̀ọ́ ná",
+        "options": [
+          "Mo máa san",
+          "Ẹ jọ̀ọ́ ná",
+          "Ẹ dín in kù",
+          "Ìgbẹ̀yìn"
+        ],
+        "explain": "\"Ná\" softens a request.",
+        "explainFr": "« Ná » adoucit une demande."
+      },
+      {
+        "id": "yo-k5a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bring it down (the price)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Baissez (le prix) » en yoruba ?",
+        "correctAnswer": "Ẹ dín in kù",
+        "options": [
+          "Ẹ dín in kù",
+          "San",
+          "Mo máa san",
+          "Ó ti dé"
+        ],
+        "explain": "\"Dín ... kù\" = reduce.",
+        "explainFr": "« Dín ... kù » = réduire."
+      },
+      {
+        "id": "yo-k5a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"That's the price, it's fixed\" in Yoruba?",
+        "questionFr": "Comment dit-on « C'est le prix, c'est fixé » en yoruba ?",
+        "correctAnswer": "Ó ti dé",
+        "options": [
+          "Ó ti dé",
+          "Mo máa san",
+          "Ìgbẹ̀yìn",
+          "San"
+        ],
+        "explain": "\"Ó ti dé\" = That's the price, it's fixed.",
+        "explainFr": "« Ó ti dé » = C'est le prix, c'est fixé."
+      },
+      {
+        "id": "yo-k5a3-q17",
+        "type": "multiple-choice",
+        "question": "The seller says \"Ó ti dé, kò ṣeé dín.\" What does he mean?",
+        "questionFr": "Le vendeur dit « Ó ti dé, kò ṣeé dín. » Que veut-il dire ?",
+        "correctAnswer": "The price is fixed",
+        "options": [
+          "The price is fixed",
+          "It is free",
+          "It is sold out",
+          "Come back tomorrow"
+        ],
+        "correctAnswerFr": "Le prix est fixé",
+        "optionsFr": [
+          "Le prix est fixé",
+          "C'est gratuit",
+          "C'est épuisé",
+          "Reviens demain"
+        ]
+      },
+      {
+        "id": "yo-k5a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I will pay\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je vais payer » en yoruba ?",
+        "correctAnswer": "Mo máa san",
+        "options": [
+          "Mo máa san",
+          "Ẹ dín in kù",
+          "Ó ti dé",
+          "Ẹ jọ̀ọ́ ná"
+        ],
+        "explain": "\"Mo máa san\" = I will pay.",
+        "explainFr": "« Mo máa san » = Je vais payer."
+      },
+      {
+        "id": "yo-k5a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"The last (price)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Le dernier (prix) » en yoruba ?",
+        "correctAnswer": "Ìgbẹ̀yìn",
+        "options": [
+          "San",
+          "Ẹ dín in kù",
+          "Mo máa san",
+          "Ìgbẹ̀yìn"
+        ],
+        "explain": "\"Ìgbẹ̀yìn\" = The last (price).",
+        "explainFr": "« Ìgbẹ̀yìn » = Le dernier (prix)."
+      },
+      {
+        "id": "yo-k5a3-q20",
+        "type": "type-answer",
+        "question": "Type \"Pay\" in Yoruba",
+        "questionFr": "Écris « Payer » en yoruba",
+        "correctAnswer": "San",
+        "explain": "\"San\" = Pay.",
+        "explainFr": "« San » = Payer."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5a-4",
+    "stageId": "yoruba-stage-5",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ara: the body",
+    "titleFr": "Ara : le corps",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Orí\" mean?",
+        "questionFr": "Que veut dire « Orí » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Leg, foot",
+          "Head",
+          "Ear",
+          "Eye, face"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Jambe, pied",
+          "Tête",
+          "Oreille",
+          "Œil, visage"
+        ],
+        "explain": "\"Orí\" = Head.",
+        "explainFr": "« Orí » = Tête."
+      },
+      {
+        "id": "yo-k5a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fọwọ́ kan orí rẹ.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fọwọ́ kan orí rẹ. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Fọwọ́ kan\" = touch (with the hand), \"orí rẹ\" = your head.",
+        "explainFr": "« Fọwọ́ kan » = touche (avec la main), « orí rẹ » = ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Fọwọ́ kan orí rẹ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k5a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ojú\" mean?",
+        "questionFr": "Que veut dire « Ojú » ?",
+        "correctAnswer": "Eye, face",
+        "options": [
+          "Ear",
+          "Eye, face",
+          "Head",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Œil, visage",
+        "optionsFr": [
+          "Oreille",
+          "Œil, visage",
+          "Tête",
+          "Jambe, pied"
+        ],
+        "explain": "\"Ojú\" = Eye, face.",
+        "explainFr": "« Ojú » = Œil, visage."
+      },
+      {
+        "id": "yo-k5a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Imú\" mean?",
+        "questionFr": "Que veut dire « Imú » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Ear",
+          "Leg, foot",
+          "Head",
+          "Nose"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Oreille",
+          "Jambe, pied",
+          "Tête",
+          "Nez"
+        ],
+        "explain": "\"Imú\" = Nose.",
+        "explainFr": "« Imú » = Nez."
+      },
+      {
+        "id": "yo-k5a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Fọwọ́ kan ojú rẹ.\"",
+        "questionFr": "Fais ce que dit Túndé : « Fọwọ́ kan ojú rẹ. »",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Ojú\" = eye.",
+        "explainFr": "« Ojú » = œil.",
+        "act": {
+          "scene": "body",
+          "line": "Fọwọ́ kan ojú rẹ.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k5a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹnu\" mean?",
+        "questionFr": "Que veut dire « Ẹnu » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Mouth",
+          "Leg, foot",
+          "Eye, face",
+          "Ear"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Bouche",
+          "Jambe, pied",
+          "Œil, visage",
+          "Oreille"
+        ],
+        "explain": "\"Ẹnu\" = Mouth.",
+        "explainFr": "« Ẹnu » = Bouche."
+      },
+      {
+        "id": "yo-k5a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Etí\" mean?",
+        "questionFr": "Que veut dire « Etí » ?",
+        "correctAnswer": "Ear",
+        "options": [
+          "Ear",
+          "Mouth",
+          "Belly",
+          "Eye, face"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Oreille",
+          "Bouche",
+          "Ventre",
+          "Œil, visage"
+        ],
+        "explain": "\"Etí\" = Ear.",
+        "explainFr": "« Etí » = Oreille."
+      },
+      {
+        "id": "yo-k5a4-q8",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fọwọ́ kan imú rẹ.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fọwọ́ kan imú rẹ. »",
+        "correctAnswer": "Nose",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Imú\" = nose.",
+        "explainFr": "« Imú » = nez.",
+        "act": {
+          "scene": "body",
+          "line": "Fọwọ́ kan imú rẹ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k5a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ikùn\" mean?",
+        "questionFr": "Que veut dire « Ikùn » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "Mouth",
+          "Belly",
+          "Eye, face",
+          "Head"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Bouche",
+          "Ventre",
+          "Œil, visage",
+          "Tête"
+        ],
+        "explain": "\"Ikùn\" = Belly.",
+        "explainFr": "« Ikùn » = Ventre."
+      },
+      {
+        "id": "yo-k5a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹsẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ẹsẹ̀ » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Mouth",
+          "Nose",
+          "Eye, face",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Bouche",
+          "Nez",
+          "Œil, visage",
+          "Jambe, pied"
+        ],
+        "explain": "\"Ẹsẹ̀\" = Leg, foot.",
+        "explainFr": "« Ẹsẹ̀ » = Jambe, pied."
+      },
+      {
+        "id": "yo-k5a4-q11",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Fọwọ́ kan ẹnu rẹ.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Fọwọ́ kan ẹnu rẹ. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Ẹnu\" = mouth.",
+        "explainFr": "« Ẹnu » = bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Fọwọ́ kan ẹnu rẹ.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k5a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bouche » en yoruba ?",
+        "correctAnswer": "Ẹnu",
+        "options": [
+          "Ẹsẹ̀",
+          "Ẹnu",
+          "Orí",
+          "Ojú"
+        ],
+        "explain": "\"Ẹnu\" = Mouth.",
+        "explainFr": "« Ẹnu » = Bouche."
+      },
+      {
+        "id": "yo-k5a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Yoruba?",
+        "questionFr": "Comment dit-on « Oreille » en yoruba ?",
+        "correctAnswer": "Etí",
+        "options": [
+          "Ẹnu",
+          "Ẹsẹ̀",
+          "Etí",
+          "Orí"
+        ],
+        "explain": "\"Etí\" = Ear.",
+        "explainFr": "« Etí » = Oreille."
+      },
+      {
+        "id": "yo-k5a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Fọwọ́ kan etí rẹ.\"",
+        "questionFr": "Fais ce que dit Túndé : « Fọwọ́ kan etí rẹ. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "\"Etí\" = ear.",
+        "explainFr": "« Etí » = oreille.",
+        "act": {
+          "scene": "body",
+          "line": "Fọwọ́ kan etí rẹ.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k5a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tête » en yoruba ?",
+        "correctAnswer": "Orí",
+        "options": [
+          "Ikùn",
+          "Orí",
+          "Etí",
+          "Ojú"
+        ],
+        "explain": "\"Orí\" = Head.",
+        "explainFr": "« Orí » = Tête."
+      },
+      {
+        "id": "yo-k5a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eye, face\" in Yoruba?",
+        "questionFr": "Comment dit-on « Œil, visage » en yoruba ?",
+        "correctAnswer": "Ojú",
+        "options": [
+          "Orí",
+          "Ẹsẹ̀",
+          "Ikùn",
+          "Ojú"
+        ],
+        "explain": "\"Ojú\" = Eye, face.",
+        "explainFr": "« Ojú » = Œil, visage."
+      },
+      {
+        "id": "yo-k5a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi ọwọ́ rẹ hàn mí.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi ọwọ́ rẹ hàn mí. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Fi ... hàn mí\" = show me. Ọwọ́ = hand.",
+        "explainFr": "« Fi ... hàn mí » = montre-moi. Ọwọ́ = main.",
+        "act": {
+          "scene": "body",
+          "line": "Fi ọwọ́ rẹ hàn mí.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k5a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Yoruba?",
+        "questionFr": "Comment dit-on « Nez » en yoruba ?",
+        "correctAnswer": "Imú",
+        "options": [
+          "Ikùn",
+          "Imú",
+          "Ẹsẹ̀",
+          "Ojú"
+        ],
+        "explain": "\"Imú\" = Nose.",
+        "explainFr": "« Imú » = Nez."
+      },
+      {
+        "id": "yo-k5a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ventre » en yoruba ?",
+        "correctAnswer": "Ikùn",
+        "options": [
+          "Orí",
+          "Etí",
+          "Imú",
+          "Ikùn"
+        ],
+        "explain": "\"Ikùn\" = Belly.",
+        "explainFr": "« Ikùn » = Ventre."
+      },
+      {
+        "id": "yo-k5a4-q20",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Fọwọ́ kan ẹsẹ̀ rẹ.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Fọwọ́ kan ẹsẹ̀ rẹ. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "\"Ẹsẹ̀\" = leg and foot.",
+        "explainFr": "« Ẹsẹ̀ » = jambe et pied.",
+        "act": {
+          "scene": "body",
+          "line": "Fọwọ́ kan ẹsẹ̀ rẹ.",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k5a-5",
+    "stageId": "yoruba-stage-5",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the market chest",
+    "titleFr": "Révision : le coffre du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"The last (price)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Le dernier (prix) » en yoruba ?",
+        "correctAnswer": "Ìgbẹ̀yìn",
+        "options": [
+          "San",
+          "Ẹ dín in kù",
+          "Mo máa san",
+          "Ìgbẹ̀yìn"
+        ],
+        "explain": "\"Ìgbẹ̀yìn\" = The last (price).",
+        "explainFr": "« Ìgbẹ̀yìn » = Le dernier (prix)."
+      },
+      {
+        "id": "yo-k5a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Èrò\" mean?",
+        "questionFr": "Que veut dire « Èrò » ?",
+        "correctAnswer": "Crowd, people",
+        "options": [
+          "Market",
+          "Indigo dye",
+          "Crowd, people",
+          "Loose top, blouse"
+        ],
+        "correctAnswerFr": "Foule, gens",
+        "optionsFr": [
+          "Marché",
+          "Teinture indigo",
+          "Foule, gens",
+          "Blouse ample"
+        ],
+        "explain": "\"Èrò\" = Crowd, people.",
+        "explainFr": "« Èrò » = Foule, gens."
+      },
+      {
+        "id": "yo-k5a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ajé\" mean?",
+        "questionFr": "Que veut dire « Ajé » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Monday",
+          "Wednesday",
+          "Saturday",
+          "Friday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Lundi",
+          "Mercredi",
+          "Samedi",
+          "Vendredi"
+        ],
+        "explain": "\"Ajé\" = Monday.",
+        "explainFr": "« Ajé » = Lundi."
+      },
+      {
+        "id": "yo-k5a5-q4",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Fọwọ́ kan ẹsẹ̀ rẹ.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Fọwọ́ kan ẹsẹ̀ rẹ. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "\"Ẹsẹ̀\" = leg and foot.",
+        "explainFr": "« Ẹsẹ̀ » = jambe et pied.",
+        "act": {
+          "scene": "body",
+          "line": "Fọwọ́ kan ẹsẹ̀ rẹ.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k5a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Please (softly)\" in Yoruba?",
+        "questionFr": "Comment dit-on « S'il vous plaît (doucement) » en yoruba ?",
+        "correctAnswer": "Ẹ jọ̀ọ́ ná",
+        "options": [
+          "Mo máa san",
+          "Ẹ jọ̀ọ́ ná",
+          "Ẹ dín in kù",
+          "Ìgbẹ̀yìn"
+        ],
+        "explain": "\"Ná\" softens a request.",
+        "explainFr": "« Ná » adoucit une demande."
+      },
+      {
+        "id": "yo-k5a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ìgbẹ̀yìn\" mean?",
+        "questionFr": "Que veut dire « Ìgbẹ̀yìn » ?",
+        "correctAnswer": "The last (price)",
+        "options": [
+          "I will pay",
+          "Bring it down (the price)",
+          "The last (price)",
+          "Please (softly)"
+        ],
+        "correctAnswerFr": "Le dernier (prix)",
+        "optionsFr": [
+          "Je vais payer",
+          "Baissez (le prix)",
+          "Le dernier (prix)",
+          "S'il vous plaît (doucement)"
+        ],
+        "explain": "\"Ìgbẹ̀yìn\" = The last (price).",
+        "explainFr": "« Ìgbẹ̀yìn » = Le dernier (prix)."
+      },
+      {
+        "id": "yo-k5a5-q7",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí brought things for the shop and says: \"Ó dáa, ẹ mú ọgọ́ta wá.\" Pay with ₦10 notes.",
+        "questionFr": "Olóyè Àjàyí a livré la boutique et dit : « Ó dáa, ẹ mú ọgọ́ta wá. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "60",
+        "options": [
+          "50",
+          "60",
+          "70",
+          "80"
+        ],
+        "explain": "You meet in the middle: ₦60.",
+        "explainFr": "Vous coupez la poire en deux : 60 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Ó dáa, ẹ mú ọgọ́ta wá.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k5a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tête » en yoruba ?",
+        "correctAnswer": "Orí",
+        "options": [
+          "Ikùn",
+          "Orí",
+          "Etí",
+          "Ojú"
+        ],
+        "explain": "\"Orí\" = Head.",
+        "explainFr": "« Orí » = Tête."
+      },
+      {
+        "id": "yo-k5a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mercredi » en yoruba ?",
+        "correctAnswer": "Ọjọ́rú",
+        "options": [
+          "Ẹtì",
+          "Ìṣẹ́gun",
+          "Ọjọ́rú",
+          "Àbámẹ́ta"
+        ],
+        "explain": "\"Ọjọ́rú\" = Wednesday.",
+        "explainFr": "« Ọjọ́rú » = Mercredi."
+      },
+      {
+        "id": "yo-k5a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ọjà\" mean?",
+        "questionFr": "Que veut dire « Ọjà » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Indigo dye",
+          "Wrapper (skirt cloth)",
+          "Crowd, people",
+          "Market"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Teinture indigo",
+          "Pagne",
+          "Foule, gens",
+          "Marché"
+        ],
+        "explain": "\"Ọjà\" = Market.",
+        "explainFr": "« Ọjà » = Marché."
+      },
+      {
+        "id": "yo-k5a5-q11",
+        "type": "multiple-choice",
+        "question": "What makes àdìrẹ cloth blue?",
+        "questionFr": "Qu'est-ce qui rend l'àdìrẹ bleu ?",
+        "correctAnswer": "Aró",
+        "options": [
+          "Aró",
+          "Epo",
+          "Omi",
+          "Iná"
+        ],
+        "explain": "Aró = indigo dye.",
+        "explainFr": "Aró = teinture indigo."
+      },
+      {
+        "id": "yo-k5a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Jeudi » en yoruba ?",
+        "correctAnswer": "Ọjọ́bọ̀",
+        "options": [
+          "Ẹtì",
+          "Ìṣẹ́gun",
+          "Àbámẹ́ta",
+          "Ọjọ́bọ̀"
+        ],
+        "explain": "\"Ọjọ́bọ̀\" = Thursday.",
+        "explainFr": "« Ọjọ́bọ̀ » = Jeudi."
+      },
+      {
+        "id": "yo-k5a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eye, face\" in Yoruba?",
+        "questionFr": "Comment dit-on « Œil, visage » en yoruba ?",
+        "correctAnswer": "Ojú",
+        "options": [
+          "Orí",
+          "Ẹsẹ̀",
+          "Ikùn",
+          "Ojú"
+        ],
+        "explain": "\"Ojú\" = Eye, face.",
+        "explainFr": "« Ojú » = Œil, visage."
+      },
+      {
+        "id": "yo-k5a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I will pay\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je vais payer » en yoruba ?",
+        "correctAnswer": "Mo máa san",
+        "options": [
+          "Mo máa san",
+          "Ẹ dín in kù",
+          "Ó ti dé",
+          "Ẹ jọ̀ọ́ ná"
+        ],
+        "explain": "\"Mo máa san\" = I will pay.",
+        "explainFr": "« Mo máa san » = Je vais payer."
+      },
+      {
+        "id": "yo-k5a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹsẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ẹsẹ̀ » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Mouth",
+          "Nose",
+          "Eye, face",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Bouche",
+          "Nez",
+          "Œil, visage",
+          "Jambe, pied"
+        ],
+        "explain": "\"Ẹsẹ̀\" = Leg, foot.",
+        "explainFr": "« Ẹsẹ̀ » = Jambe, pied."
+      },
+      {
+        "id": "yo-k5a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Bùbá\" mean?",
+        "questionFr": "Que veut dire « Bùbá » ?",
+        "correctAnswer": "Loose top, blouse",
+        "options": [
+          "Loose top, blouse",
+          "Market",
+          "Cloth seller",
+          "Wrapper (skirt cloth)"
+        ],
+        "correctAnswerFr": "Blouse ample",
+        "optionsFr": [
+          "Blouse ample",
+          "Marché",
+          "Marchand de tissus",
+          "Pagne"
+        ],
+        "explain": "\"Bùbá\" = Loose top, blouse.",
+        "explainFr": "« Bùbá » = Blouse ample."
+      },
+      {
+        "id": "yo-k5a5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Mo fẹ́ bùbá tuntun.\"",
+        "questionFr": "Fais ce que demande Túndé : « Mo fẹ́ bùbá tuntun. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Bùbá\" = the loose top men and women wear.",
+        "explainFr": "« Bùbá » = le haut ample porté par tous.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mo fẹ́ bùbá tuntun.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k5a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Ìṣẹ́gun\" mean?",
+        "questionFr": "Que veut dire « Ìṣẹ́gun » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Wednesday",
+          "Tuesday",
+          "Thursday",
+          "Sunday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Mercredi",
+          "Mardi",
+          "Jeudi",
+          "Dimanche"
+        ],
+        "explain": "\"Ìṣẹ́gun\" = Tuesday.",
+        "explainFr": "« Ìṣẹ́gun » = Mardi."
+      },
+      {
+        "id": "yo-k5a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Orí\" mean?",
+        "questionFr": "Que veut dire « Orí » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Leg, foot",
+          "Head",
+          "Ear",
+          "Eye, face"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Jambe, pied",
+          "Tête",
+          "Oreille",
+          "Œil, visage"
+        ],
+        "explain": "\"Orí\" = Head.",
+        "explainFr": "« Orí » = Tête."
+      },
+      {
+        "id": "yo-k5a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Vendredi » en yoruba ?",
+        "correctAnswer": "Ẹtì",
+        "options": [
+          "Àbámẹ́ta",
+          "Ẹtì",
+          "Ọjọ́bọ̀",
+          "Ìṣẹ́gun"
+        ],
+        "explain": "\"Ẹtì\" = Friday.",
+        "explainFr": "« Ẹtì » = Vendredi."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5a-6",
+    "stageId": "yoruba-stage-5",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ọjọ́ ọjà: a day at the Ọjà",
+    "titleFr": "Ọjọ́ ọjà : une journée à l'Ọjà",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5a6-q1",
+        "type": "multiple-choice",
+        "question": "Ọjọ́ Ajé: market day! What do you say to the sellers?",
+        "questionFr": "Ọjọ́ Ajé : jour de marché ! Que dis-tu aux vendeurs ?",
+        "correctAnswer": "Ẹ kú ọjà o!",
+        "options": [
+          "Ẹ kú ọjà o!",
+          "Ẹ kú alẹ́ o!",
+          "Ó dàbọ̀ o!",
+          "Kò yé mi o!"
+        ],
+        "explain": "\"Ẹ kú ọjà\" = greetings on your trading.",
+        "explainFr": "« Ẹ kú ọjà » = salut pour votre commerce."
+      },
+      {
+        "id": "yo-k5a6-q2",
+        "type": "type-answer",
+        "question": "Type \"Pay\" in Yoruba",
+        "questionFr": "Écris « Payer » en yoruba",
+        "correctAnswer": "San",
+        "explain": "\"San\" = Pay.",
+        "explainFr": "« San » = Payer."
+      },
+      {
+        "id": "yo-k5a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dimanche » en yoruba ?",
+        "correctAnswer": "Àìkú",
+        "options": [
+          "Ìṣẹ́gun",
+          "Ajé",
+          "Àbámẹ́ta",
+          "Àìkú"
+        ],
+        "explain": "\"Àìkú\" = Sunday.",
+        "explainFr": "« Àìkú » = Dimanche."
+      },
+      {
+        "id": "yo-k5a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ẹ káàárọ̀! Mo fẹ́ ìró àdìrẹ.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ẹ káàárọ̀! Mo fẹ́ ìró àdìrẹ. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "Bísí wants an àdìrẹ wrapper.",
+        "explainFr": "Bísí veut un pagne àdìrẹ.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ẹ káàárọ̀! Mo fẹ́ ìró àdìrẹ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k5a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Indigo dye\" in Yoruba?",
+        "questionFr": "Comment dit-on « Teinture indigo » en yoruba ?",
+        "correctAnswer": "Aró",
+        "options": [
+          "Ìró",
+          "Èrò",
+          "Aró",
+          "Bùbá"
+        ],
+        "explain": "\"Aró\" = the indigo dye that makes àdìrẹ blue.",
+        "explainFr": "« Aró » = la teinture indigo qui rend l'àdìrẹ bleu."
+      },
+      {
+        "id": "yo-k5a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹsẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ẹsẹ̀ » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Mouth",
+          "Nose",
+          "Eye, face",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Bouche",
+          "Nez",
+          "Œil, visage",
+          "Jambe, pied"
+        ],
+        "explain": "\"Ẹsẹ̀\" = Leg, foot.",
+        "explainFr": "« Ẹsẹ̀ » = Jambe, pied."
+      },
+      {
+        "id": "yo-k5a6-q7",
+        "type": "multiple-choice",
+        "question": "It costs ₦80. Bísí bargains:",
+        "questionFr": "Ça coûte 80 ₦. Bísí marchande :",
+        "correctAnswer": "Ẹ jọ̀ọ́ ná, ẹ dín in kù",
+        "options": [
+          "Ẹ jọ̀ọ́ ná, ẹ dín in kù",
+          "Ó dáa, ẹ ṣé",
+          "Kò sí",
+          "Mi ò fẹ́ owó"
+        ]
+      },
+      {
+        "id": "yo-k5a6-q8",
+        "type": "type-answer",
+        "question": "Type \"I will pay\" in Yoruba",
+        "questionFr": "Écris « Je vais payer » en yoruba",
+        "correctAnswer": "Mo máa san",
+        "explain": "\"Mo máa san\" = I will pay.",
+        "explainFr": "« Mo máa san » = Je vais payer."
+      },
+      {
+        "id": "yo-k5a6-q9",
+        "type": "type-answer",
+        "question": "Type \"Sunday\" in Yoruba",
+        "questionFr": "Écris « Dimanche » en yoruba",
+        "correctAnswer": "Àìkú",
+        "explain": "\"Àìkú\" = Sunday.",
+        "explainFr": "« Àìkú » = Dimanche."
+      },
+      {
+        "id": "yo-k5a6-q10",
+        "type": "multiple-choice",
+        "question": "Bísí brought things for the shop and says: \"Ó dáa, àádọ́ta.\" Pay with ₦10 notes.",
+        "questionFr": "Bísí a livré la boutique et dit : « Ó dáa, àádọ́ta. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "The seller agrees: ₦50.",
+        "explainFr": "La vendeuse accepte : 50 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Ó dáa, àádọ́ta.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k5a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣòkòtò\" mean?",
+        "questionFr": "Que veut dire « Ṣòkòtò » ?",
+        "correctAnswer": "Trousers",
+        "options": [
+          "Indigo dye",
+          "Market",
+          "Loose top, blouse",
+          "Trousers"
+        ],
+        "correctAnswerFr": "Pantalon",
+        "optionsFr": [
+          "Teinture indigo",
+          "Marché",
+          "Blouse ample",
+          "Pantalon"
+        ],
+        "explain": "\"Ṣòkòtò\" = Trousers.",
+        "explainFr": "« Ṣòkòtò » = Pantalon."
+      },
+      {
+        "id": "yo-k5a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹnu\" mean?",
+        "questionFr": "Que veut dire « Ẹnu » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Mouth",
+          "Leg, foot",
+          "Eye, face",
+          "Ear"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Bouche",
+          "Jambe, pied",
+          "Œil, visage",
+          "Oreille"
+        ],
+        "explain": "\"Ẹnu\" = Mouth.",
+        "explainFr": "« Ẹnu » = Bouche."
+      },
+      {
+        "id": "yo-k5a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gbà owó.\"",
+        "questionFr": "Fais ce que demande Bísí : « Gbà owó. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take Bísí's money.",
+        "explainFr": "Prends l'argent de Bísí.",
+        "act": {
+          "scene": "cloth",
+          "line": "Gbà owó.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "yo-k5a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Imú\" mean?",
+        "questionFr": "Que veut dire « Imú » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Ear",
+          "Leg, foot",
+          "Head",
+          "Nose"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Oreille",
+          "Jambe, pied",
+          "Tête",
+          "Nez"
+        ],
+        "explain": "\"Imú\" = Nose.",
+        "explainFr": "« Imú » = Nez."
+      },
+      {
+        "id": "yo-k5a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ìgbẹ̀yìn\" mean?",
+        "questionFr": "Que veut dire « Ìgbẹ̀yìn » ?",
+        "correctAnswer": "The last (price)",
+        "options": [
+          "I will pay",
+          "Bring it down (the price)",
+          "The last (price)",
+          "Please (softly)"
+        ],
+        "correctAnswerFr": "Le dernier (prix)",
+        "optionsFr": [
+          "Je vais payer",
+          "Baissez (le prix)",
+          "Le dernier (prix)",
+          "S'il vous plaît (doucement)"
+        ],
+        "explain": "\"Ìgbẹ̀yìn\" = The last (price).",
+        "explainFr": "« Ìgbẹ̀yìn » = Le dernier (prix)."
+      },
+      {
+        "id": "yo-k5a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Èrò pọ̀! Fi ọwọ́ rẹ hàn mí, má sọnù.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Èrò pọ̀! Fi ọwọ́ rẹ hàn mí, má sọnù. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: hold the chief's hand so you don't get lost.",
+        "explainFr": "Grande foule : tiens la main du chef pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "Èrò pọ̀! Fi ọwọ́ rẹ hàn mí, má sọnù.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k5a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ajé\" mean?",
+        "questionFr": "Que veut dire « Ajé » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Monday",
+          "Wednesday",
+          "Saturday",
+          "Friday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Lundi",
+          "Mercredi",
+          "Samedi",
+          "Vendredi"
+        ],
+        "explain": "\"Ajé\" = Monday.",
+        "explainFr": "« Ajé » = Lundi."
+      },
+      {
+        "id": "yo-k5a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Loose top, blouse\" in Yoruba?",
+        "questionFr": "Comment dit-on « Blouse ample » en yoruba ?",
+        "correctAnswer": "Bùbá",
+        "options": [
+          "Aró",
+          "Ṣòkòtò",
+          "Bùbá",
+          "Ọjà"
+        ],
+        "explain": "\"Bùbá\" = Loose top, blouse.",
+        "explainFr": "« Bùbá » = Blouse ample."
+      },
+      {
+        "id": "yo-k5a6-q19",
+        "type": "multiple-choice",
+        "question": "What day comes after Ajé?",
+        "questionFr": "Quel jour vient après Ajé ?",
+        "correctAnswer": "Ìṣẹ́gun",
+        "options": [
+          "Ìṣẹ́gun",
+          "Àìkú",
+          "Ẹtì",
+          "Àbámẹ́ta"
+        ]
+      },
+      {
+        "id": "yo-k5a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Àbámẹ́ta\" mean?",
+        "questionFr": "Que veut dire « Àbámẹ́ta » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Saturday",
+          "Wednesday",
+          "Monday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Samedi",
+          "Mercredi",
+          "Lundi",
+          "Mardi"
+        ],
+        "explain": "\"Àbámẹ́ta\" = Saturday.",
+        "explainFr": "« Àbámẹ́ta » = Samedi."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5a-7",
+    "stageId": "yoruba-stage-5",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò ọjà: the market test",
+    "titleFr": "Ìdánwò ọjà : l'épreuve du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5a7-q1",
+        "type": "multiple-choice",
+        "question": "The market test. A seller asks ₦100 for a cap worth ₦40. You say:",
+        "questionFr": "L'épreuve du marché. Un vendeur demande 100 ₦ pour un bonnet à 40 ₦. Tu dis :",
+        "correctAnswer": "Ó wọ́n jù, ẹ dín in kù",
+        "options": [
+          "Ó wọ́n jù, ẹ dín in kù",
+          "Ó dáa, gbà á",
+          "Ẹ kú àbọ̀",
+          "Àṣẹ"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ọgọ́rùn-ún náírà ni.",
+          "reply": "Háà!"
+        }
+      },
+      {
+        "id": "yo-k5a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Please (softly)\" in Yoruba?",
+        "questionFr": "Comment dit-on « S'il vous plaît (doucement) » en yoruba ?",
+        "correctAnswer": "Ẹ jọ̀ọ́ ná",
+        "options": [
+          "Mo máa san",
+          "Ẹ jọ̀ọ́ ná",
+          "Ẹ dín in kù",
+          "Ìgbẹ̀yìn"
+        ],
+        "explain": "\"Ná\" softens a request.",
+        "explainFr": "« Ná » adoucit une demande."
+      },
+      {
+        "id": "yo-k5a7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Imú\" mean?",
+        "questionFr": "Que veut dire « Imú » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Ear",
+          "Leg, foot",
+          "Head",
+          "Nose"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Oreille",
+          "Jambe, pied",
+          "Tête",
+          "Nez"
+        ],
+        "explain": "\"Imú\" = Nose.",
+        "explainFr": "« Imú » = Nez."
+      },
+      {
+        "id": "yo-k5a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bouche » en yoruba ?",
+        "correctAnswer": "Ẹnu",
+        "options": [
+          "Ẹsẹ̀",
+          "Ẹnu",
+          "Orí",
+          "Ojú"
+        ],
+        "explain": "\"Ẹnu\" = Mouth.",
+        "explainFr": "« Ẹnu » = Bouche."
+      },
+      {
+        "id": "yo-k5a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Yoruba?",
+        "questionFr": "Comment dit-on « Marché » en yoruba ?",
+        "correctAnswer": "Ọjà",
+        "options": [
+          "Ọjà",
+          "Ṣòkòtò",
+          "Bùbá",
+          "Oníṣọ̀ọ́"
+        ],
+        "explain": "\"Ọjà\" = Market.",
+        "explainFr": "« Ọjà » = Marché."
+      },
+      {
+        "id": "yo-k5a7-m5",
+        "type": "multiple-choice",
+        "question": "What makes àdìrẹ cloth blue?",
+        "questionFr": "Qu'est-ce qui rend l'àdìrẹ bleu ?",
+        "correctAnswer": "Aró",
+        "options": [
+          "Aró",
+          "Epo",
+          "Omi",
+          "Iná"
+        ],
+        "explain": "Aró = indigo dye.",
+        "explainFr": "Aró = teinture indigo."
+      },
+      {
+        "id": "yo-k5a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Aró\" mean?",
+        "questionFr": "Que veut dire « Aró » ?",
+        "correctAnswer": "Indigo dye",
+        "options": [
+          "Indigo dye",
+          "Cloth seller",
+          "Market",
+          "Loose top, blouse"
+        ],
+        "correctAnswerFr": "Teinture indigo",
+        "optionsFr": [
+          "Teinture indigo",
+          "Marchand de tissus",
+          "Marché",
+          "Blouse ample"
+        ],
+        "explain": "\"Aró\" = the indigo dye that makes àdìrẹ blue.",
+        "explainFr": "« Aró » = la teinture indigo qui rend l'àdìrẹ bleu."
+      },
+      {
+        "id": "yo-k5a7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ẹ káàárọ̀! Mo fẹ́ ìró àdìrẹ.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ẹ káàárọ̀! Mo fẹ́ ìró àdìrẹ. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "Bísí wants an àdìrẹ wrapper.",
+        "explainFr": "Bísí veut un pagne àdìrẹ.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ẹ káàárọ̀! Mo fẹ́ ìró àdìrẹ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k5a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ó ti dé\" mean?",
+        "questionFr": "Que veut dire « Ó ti dé » ?",
+        "correctAnswer": "That's the price, it's fixed",
+        "options": [
+          "Please (softly)",
+          "Bring it down (the price)",
+          "Pay",
+          "That's the price, it's fixed"
+        ],
+        "correctAnswerFr": "C'est le prix, c'est fixé",
+        "optionsFr": [
+          "S'il vous plaît (doucement)",
+          "Baissez (le prix)",
+          "Payer",
+          "C'est le prix, c'est fixé"
+        ],
+        "explain": "\"Ó ti dé\" = That's the price, it's fixed.",
+        "explainFr": "« Ó ti dé » = C'est le prix, c'est fixé."
+      },
+      {
+        "id": "yo-k5a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Ojú\" mean?",
+        "questionFr": "Que veut dire « Ojú » ?",
+        "correctAnswer": "Eye, face",
+        "options": [
+          "Ear",
+          "Eye, face",
+          "Head",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Œil, visage",
+        "optionsFr": [
+          "Oreille",
+          "Œil, visage",
+          "Tête",
+          "Jambe, pied"
+        ],
+        "explain": "\"Ojú\" = Eye, face.",
+        "explainFr": "« Ojú » = Œil, visage."
+      },
+      {
+        "id": "yo-k5a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Ọjọ́bọ̀\" mean?",
+        "questionFr": "Que veut dire « Ọjọ́bọ̀ » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Saturday",
+          "Friday",
+          "Sunday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Samedi",
+          "Vendredi",
+          "Dimanche",
+          "Jeudi"
+        ],
+        "explain": "\"Ọjọ́bọ̀\" = Thursday.",
+        "explainFr": "« Ọjọ́bọ̀ » = Jeudi."
+      },
+      {
+        "id": "yo-k5a7-m11",
+        "type": "multiple-choice",
+        "question": "The seller says \"Ó ti dé, kò ṣeé dín.\" What does he mean?",
+        "questionFr": "Le vendeur dit « Ó ti dé, kò ṣeé dín. » Que veut-il dire ?",
+        "correctAnswer": "The price is fixed",
+        "options": [
+          "The price is fixed",
+          "It is free",
+          "It is sold out",
+          "Come back tomorrow"
+        ],
+        "correctAnswerFr": "Le prix est fixé",
+        "optionsFr": [
+          "Le prix est fixé",
+          "C'est gratuit",
+          "C'est épuisé",
+          "Reviens demain"
+        ]
+      },
+      {
+        "id": "yo-k5a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tête » en yoruba ?",
+        "correctAnswer": "Orí",
+        "options": [
+          "Ikùn",
+          "Orí",
+          "Etí",
+          "Ojú"
+        ],
+        "explain": "\"Orí\" = Head.",
+        "explainFr": "« Orí » = Tête."
+      },
+      {
+        "id": "yo-k5a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mardi » en yoruba ?",
+        "correctAnswer": "Ìṣẹ́gun",
+        "options": [
+          "Ọjọ́bọ̀",
+          "Ẹtì",
+          "Ajé",
+          "Ìṣẹ́gun"
+        ],
+        "explain": "\"Ìṣẹ́gun\" = Tuesday.",
+        "explainFr": "« Ìṣẹ́gun » = Mardi."
+      },
+      {
+        "id": "yo-k5a7-m14",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gbà owó.\"",
+        "questionFr": "Fais ce que demande Bísí : « Gbà owó. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take Bísí's money.",
+        "explainFr": "Prends l'argent de Bísí.",
+        "act": {
+          "scene": "cloth",
+          "line": "Gbà owó.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "yo-k5a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay\" in Yoruba?",
+        "questionFr": "Comment dit-on « Payer » en yoruba ?",
+        "correctAnswer": "San",
+        "options": [
+          "Ìgbẹ̀yìn",
+          "Ẹ dín in kù",
+          "Mo máa san",
+          "San"
+        ],
+        "explain": "\"San\" = Pay.",
+        "explainFr": "« San » = Payer."
+      },
+      {
+        "id": "yo-k5a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Indigo dye\" in Yoruba?",
+        "questionFr": "Comment dit-on « Teinture indigo » en yoruba ?",
+        "correctAnswer": "Aró",
+        "options": [
+          "Ìró",
+          "Èrò",
+          "Aró",
+          "Bùbá"
+        ],
+        "explain": "\"Aró\" = the indigo dye that makes àdìrẹ blue.",
+        "explainFr": "« Aró » = la teinture indigo qui rend l'àdìrẹ bleu."
+      },
+      {
+        "id": "yo-k5a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Àbámẹ́ta\" mean?",
+        "questionFr": "Que veut dire « Àbámẹ́ta » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Saturday",
+          "Wednesday",
+          "Monday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Samedi",
+          "Mercredi",
+          "Lundi",
+          "Mardi"
+        ],
+        "explain": "\"Àbámẹ́ta\" = Saturday.",
+        "explainFr": "« Àbámẹ́ta » = Samedi."
+      },
+      {
+        "id": "yo-k5a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Jeudi » en yoruba ?",
+        "correctAnswer": "Ọjọ́bọ̀",
+        "options": [
+          "Ẹtì",
+          "Ìṣẹ́gun",
+          "Àbámẹ́ta",
+          "Ọjọ́bọ̀"
+        ],
+        "explain": "\"Ọjọ́bọ̀\" = Thursday.",
+        "explainFr": "« Ọjọ́bọ̀ » = Jeudi."
+      },
+      {
+        "id": "yo-k5a7-q20",
+        "type": "multiple-choice",
+        "question": "The sellers laugh: \"Ọmọ ọjà gidi ni ọ́!\" What are you?",
+        "questionFr": "Les vendeurs rient : « Ọmọ ọjà gidi ni ọ́ ! » Que es-tu ?",
+        "correctAnswer": "A real child of the market",
+        "options": [
+          "A real child of the market",
+          "A lost child",
+          "A rich chief",
+          "A new teacher"
+        ],
+        "correctAnswerFr": "Un vrai enfant du marché",
+        "optionsFr": [
+          "Un vrai enfant du marché",
+          "Un enfant perdu",
+          "Un chef riche",
+          "Un nouvel enseignant"
+        ],
+        "explain": "\"Gidi\" = real, true: you know the market now!",
+        "explainFr": "« Gidi » = vrai : tu connais le marché maintenant !",
+        "talk": {
+          "who": "ada",
+          "line": "Ọmọ ọjà gidi ni ọ́!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k5b-1",
+    "stageId": "yoruba-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ara mi kò yá: feeling ill",
+    "titleFr": "Ara mi kò yá : être malade",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5b1-q1",
+        "type": "multiple-choice",
+        "question": "Túndé looks weak. He says \"Ara mi kò yá.\" What is wrong?",
+        "questionFr": "Túndé a l'air faible. Il dit « Ara mi kò yá. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "He isn't well",
+        "options": [
+          "He isn't well",
+          "He is hungry",
+          "He is late",
+          "He is happy"
+        ],
+        "correctAnswerFr": "Il ne va pas bien",
+        "optionsFr": [
+          "Il ne va pas bien",
+          "Il a faim",
+          "Il est en retard",
+          "Il est content"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ara mi kò yá...",
+          "reply": "Pẹ̀lẹ́!"
+        }
+      },
+      {
+        "id": "yo-k5b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ara mi kò yá\" mean?",
+        "questionFr": "Que veut dire « Ara mi kò yá » ?",
+        "correctAnswer": "I'm not well",
+        "options": [
+          "Rest",
+          "I'm not well",
+          "Body",
+          "Fever (malaria)"
+        ],
+        "correctAnswerFr": "Je ne vais pas bien",
+        "optionsFr": [
+          "Se reposer",
+          "Je ne vais pas bien",
+          "Corps",
+          "Fièvre (paludisme)"
+        ],
+        "explain": "\"Ara mi kò yá\" = my body is not well.",
+        "explainFr": "« Ara mi kò yá » = mon corps ne va pas bien."
+      },
+      {
+        "id": "yo-k5b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ara mi ti yá\" mean?",
+        "questionFr": "Que veut dire « Ara mi ti yá » ?",
+        "correctAnswer": "I'm well again",
+        "options": [
+          "I'm not well",
+          "Fever (malaria)",
+          "I'm well again",
+          "Illness"
+        ],
+        "correctAnswerFr": "Je vais mieux",
+        "optionsFr": [
+          "Je ne vais pas bien",
+          "Fièvre (paludisme)",
+          "Je vais mieux",
+          "Maladie"
+        ],
+        "explain": "\"Ara mi ti yá\" = I'm well again.",
+        "explainFr": "« Ara mi ti yá » = Je vais mieux."
+      },
+      {
+        "id": "yo-k5b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Àìsàn\" mean?",
+        "questionFr": "Que veut dire « Àìsàn » ?",
+        "correctAnswer": "Illness",
+        "options": [
+          "Body",
+          "Rest",
+          "I'm not well",
+          "Illness"
+        ],
+        "correctAnswerFr": "Maladie",
+        "optionsFr": [
+          "Corps",
+          "Se reposer",
+          "Je ne vais pas bien",
+          "Maladie"
+        ],
+        "explain": "\"Àìsàn\" = Illness.",
+        "explainFr": "« Àìsàn » = Maladie."
+      },
+      {
+        "id": "yo-k5b1-q5",
+        "type": "multiple-choice",
+        "question": "What do you tell him?",
+        "questionFr": "Que lui dis-tu ?",
+        "correctAnswer": "Pẹ̀lẹ́ o! Lọ sinmi.",
+        "options": [
+          "Pẹ̀lẹ́ o! Lọ sinmi.",
+          "Ẹ kú ọjà!",
+          "Ó dàbọ̀!",
+          "Mo fẹ́ jó!"
+        ],
+        "explain": "\"Lọ sinmi\" = go and rest.",
+        "explainFr": "« Lọ sinmi » = va te reposer."
+      },
+      {
+        "id": "yo-k5b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ibà\" mean?",
+        "questionFr": "Que veut dire « Ibà » ?",
+        "correctAnswer": "Fever (malaria)",
+        "options": [
+          "Fever (malaria)",
+          "Body",
+          "I'm not well",
+          "Rest"
+        ],
+        "correctAnswerFr": "Fièvre (paludisme)",
+        "optionsFr": [
+          "Fièvre (paludisme)",
+          "Corps",
+          "Je ne vais pas bien",
+          "Se reposer"
+        ],
+        "explain": "\"Ibà\" = Fever (malaria).",
+        "explainFr": "« Ibà » = Fièvre (paludisme)."
+      },
+      {
+        "id": "yo-k5b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ara\" mean?",
+        "questionFr": "Que veut dire « Ara » ?",
+        "correctAnswer": "Body",
+        "options": [
+          "Body",
+          "Rest",
+          "I'm not well",
+          "Illness"
+        ],
+        "correctAnswerFr": "Corps",
+        "optionsFr": [
+          "Corps",
+          "Se reposer",
+          "Je ne vais pas bien",
+          "Maladie"
+        ],
+        "explain": "\"Ara\" = Body.",
+        "explainFr": "« Ara » = Corps."
+      },
+      {
+        "id": "yo-k5b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sinmi\" mean?",
+        "questionFr": "Que veut dire « Sinmi » ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Body",
+          "Fever (malaria)",
+          "Illness",
+          "Rest"
+        ],
+        "correctAnswerFr": "Se reposer",
+        "optionsFr": [
+          "Corps",
+          "Fièvre (paludisme)",
+          "Maladie",
+          "Se reposer"
+        ],
+        "explain": "\"Sinmi\" = Rest.",
+        "explainFr": "« Sinmi » = Se reposer."
+      },
+      {
+        "id": "yo-k5b1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fọwọ́ kan orí rẹ: ṣé ó gbóná?\"",
+        "questionFr": "Fais ce que dit Bísí : « Fọwọ́ kan orí rẹ: ṣé ó gbóná? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot head can mean ibà (fever).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Une tête chaude peut vouloir dire ibà (fièvre).",
+        "act": {
+          "scene": "body",
+          "line": "Fọwọ́ kan orí rẹ: ṣé ó gbóná?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k5b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Illness\" in Yoruba?",
+        "questionFr": "Comment dit-on « Maladie » en yoruba ?",
+        "correctAnswer": "Àìsàn",
+        "options": [
+          "Ibà",
+          "Ara mi ti yá",
+          "Àìsàn",
+          "Sinmi"
+        ],
+        "explain": "\"Àìsàn\" = Illness.",
+        "explainFr": "« Àìsàn » = Maladie."
+      },
+      {
+        "id": "yo-k5b1-q11",
+        "type": "type-answer",
+        "question": "Type \"Illness\" in Yoruba",
+        "questionFr": "Écris « Maladie » en yoruba",
+        "correctAnswer": "Àìsàn",
+        "explain": "\"Àìsàn\" = Illness.",
+        "explainFr": "« Àìsàn » = Maladie."
+      },
+      {
+        "id": "yo-k5b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fever (malaria)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Fièvre (paludisme) » en yoruba ?",
+        "correctAnswer": "Ibà",
+        "options": [
+          "Àìsàn",
+          "Ibà",
+          "Sinmi",
+          "Ara mi ti yá"
+        ],
+        "explain": "\"Ibà\" = Fever (malaria).",
+        "explainFr": "« Ibà » = Fièvre (paludisme)."
+      },
+      {
+        "id": "yo-k5b1-q13",
+        "type": "multiple-choice",
+        "question": "Mosquitoes bring ibà. What is ibà?",
+        "questionFr": "Les moustiques apportent ibà. Qu'est-ce que ibà ?",
+        "correctAnswer": "Fever, malaria",
+        "options": [
+          "Fever, malaria",
+          "A cold drink",
+          "A market day",
+          "A drum"
+        ],
+        "correctAnswerFr": "Fièvre, paludisme",
+        "optionsFr": [
+          "Fièvre, paludisme",
+          "Une boisson fraîche",
+          "Un jour de marché",
+          "Un tambour"
+        ]
+      },
+      {
+        "id": "yo-k5b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm not well\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je ne vais pas bien » en yoruba ?",
+        "correctAnswer": "Ara mi kò yá",
+        "options": [
+          "Ara",
+          "Ibà",
+          "Ara mi kò yá",
+          "Àìsàn"
+        ],
+        "explain": "\"Ara mi kò yá\" = my body is not well.",
+        "explainFr": "« Ara mi kò yá » = mon corps ne va pas bien."
+      },
+      {
+        "id": "yo-k5b1-q15",
+        "type": "type-answer",
+        "question": "Type \"Body\" in Yoruba",
+        "questionFr": "Écris « Corps » en yoruba",
+        "correctAnswer": "Ara",
+        "explain": "\"Ara\" = Body.",
+        "explainFr": "« Ara » = Corps."
+      },
+      {
+        "id": "yo-k5b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Body\" in Yoruba?",
+        "questionFr": "Comment dit-on « Corps » en yoruba ?",
+        "correctAnswer": "Ara",
+        "options": [
+          "Ara mi kò yá",
+          "Ara mi ti yá",
+          "Ara",
+          "Sinmi"
+        ],
+        "explain": "\"Ara\" = Body.",
+        "explainFr": "« Ara » = Corps."
+      },
+      {
+        "id": "yo-k5b1-q17",
+        "type": "multiple-choice",
+        "question": "Three days later Túndé smiles: \"Ara mi ti yá!\" How is he?",
+        "questionFr": "Trois jours plus tard Túndé sourit : « Ara mi ti yá ! » Comment va-t-il ?",
+        "correctAnswer": "Well again",
+        "options": [
+          "Well again",
+          "Still ill",
+          "Very tired",
+          "Lost"
+        ],
+        "correctAnswerFr": "Guéri",
+        "optionsFr": [
+          "Guéri",
+          "Toujours malade",
+          "Très fatigué",
+          "Perdu"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ara mi ti yá!",
+          "wave": true,
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k5b1-q18",
+        "type": "type-answer",
+        "question": "Type \"Fever (malaria)\" in Yoruba",
+        "questionFr": "Écris « Fièvre (paludisme) » en yoruba",
+        "correctAnswer": "Ibà",
+        "explain": "\"Ibà\" = Fever (malaria).",
+        "explainFr": "« Ibà » = Fièvre (paludisme)."
+      },
+      {
+        "id": "yo-k5b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se reposer » en yoruba ?",
+        "correctAnswer": "Sinmi",
+        "options": [
+          "Sinmi",
+          "Àìsàn",
+          "Ara mi ti yá",
+          "Ara"
+        ],
+        "explain": "\"Sinmi\" = Rest.",
+        "explainFr": "« Sinmi » = Se reposer."
+      },
+      {
+        "id": "yo-k5b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm well again\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je vais mieux » en yoruba ?",
+        "correctAnswer": "Ara mi ti yá",
+        "options": [
+          "Sinmi",
+          "Ara",
+          "Ara mi ti yá",
+          "Ibà"
+        ],
+        "explain": "\"Ara mi ti yá\" = I'm well again.",
+        "explainFr": "« Ara mi ti yá » = Je vais mieux."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5b-2",
+    "stageId": "yoruba-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ibo ló ń dùn ọ́? Where it hurts",
+    "titleFr": "Ibo ló ń dùn ọ́ ? Où as-tu mal",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5b2-q1",
+        "type": "multiple-choice",
+        "question": "Bísí asks you a question at the clinic. What does she want to know?",
+        "questionFr": "Bísí te pose une question au dispensaire. Que veut-elle savoir ?",
+        "correctAnswer": "Where it hurts",
+        "options": [
+          "Where it hurts",
+          "Your name",
+          "Your age",
+          "The price"
+        ],
+        "correctAnswerFr": "Où tu as mal",
+        "optionsFr": [
+          "Où tu as mal",
+          "Ton nom",
+          "Ton âge",
+          "Le prix"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ibo ló ń dùn ọ́?"
+        }
+      },
+      {
+        "id": "yo-k5b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ń dùn mí\" mean?",
+        "questionFr": "Que veut dire « Ń dùn mí » ?",
+        "correctAnswer": "Hurts me",
+        "options": [
+          "Throat",
+          "Stomach ache",
+          "Hurts me",
+          "Headache"
+        ],
+        "correctAnswerFr": "Me fait mal",
+        "optionsFr": [
+          "Gorge",
+          "Mal de ventre",
+          "Me fait mal",
+          "Mal de tête"
+        ],
+        "explain": "\"... ń dùn mí\" = ... is hurting me.",
+        "explainFr": "« ... ń dùn mí » = ... me fait mal."
+      },
+      {
+        "id": "yo-k5b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Orí fífọ́\" mean?",
+        "questionFr": "Que veut dire « Orí fífọ́ » ?",
+        "correctAnswer": "Headache",
+        "options": [
+          "Tooth",
+          "Hurts me",
+          "Headache",
+          "Where does it hurt?"
+        ],
+        "correctAnswerFr": "Mal de tête",
+        "optionsFr": [
+          "Dent",
+          "Me fait mal",
+          "Mal de tête",
+          "Où as-tu mal ?"
+        ],
+        "explain": "\"Orí fífọ́\" = Headache.",
+        "explainFr": "« Orí fífọ́ » = Mal de tête."
+      },
+      {
+        "id": "yo-k5b2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Orí ń fọ́ ọ? Fọwọ́ kan orí rẹ.\"",
+        "questionFr": "Fais ce que dit Bísí : « Orí ń fọ́ ọ? Fọwọ́ kan orí rẹ. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Orí ń fọ́ mi\" = I have a headache (my head is breaking).",
+        "explainFr": "« Orí ń fọ́ mi » = j'ai mal à la tête (ma tête se casse).",
+        "act": {
+          "scene": "body",
+          "line": "Orí ń fọ́ ọ? Fọwọ́ kan orí rẹ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k5b2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Inú rírun\" mean?",
+        "questionFr": "Que veut dire « Inú rírun » ?",
+        "correctAnswer": "Stomach ache",
+        "options": [
+          "Tooth",
+          "Stomach ache",
+          "Throat",
+          "Where does it hurt?"
+        ],
+        "correctAnswerFr": "Mal de ventre",
+        "optionsFr": [
+          "Dent",
+          "Mal de ventre",
+          "Gorge",
+          "Où as-tu mal ?"
+        ],
+        "explain": "\"Inú rírun\" = Stomach ache.",
+        "explainFr": "« Inú rírun » = Mal de ventre."
+      },
+      {
+        "id": "yo-k5b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ibo ló ń dùn ọ́?\" mean?",
+        "questionFr": "Que veut dire « Ibo ló ń dùn ọ́? » ?",
+        "correctAnswer": "Where does it hurt?",
+        "options": [
+          "Headache",
+          "Throat",
+          "Stomach ache",
+          "Where does it hurt?"
+        ],
+        "correctAnswerFr": "Où as-tu mal ?",
+        "optionsFr": [
+          "Mal de tête",
+          "Gorge",
+          "Mal de ventre",
+          "Où as-tu mal ?"
+        ],
+        "explain": "\"Ibo ló ń dùn ọ́?\" = Where does it hurt?",
+        "explainFr": "« Ibo ló ń dùn ọ́? » = Où as-tu mal ?"
+      },
+      {
+        "id": "yo-k5b2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Ikùn ń dùn ọ́? Fi hàn mí.\"",
+        "questionFr": "Fais ce que dit Bísí : « Ikùn ń dùn ọ́? Fi hàn mí. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Ikùn\" = belly.",
+        "explainFr": "« Ikùn » = ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Ikùn ń dùn ọ́? Fi hàn mí.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k5b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ehín\" mean?",
+        "questionFr": "Que veut dire « Ehín » ?",
+        "correctAnswer": "Tooth",
+        "options": [
+          "Headache",
+          "Stomach ache",
+          "Where does it hurt?",
+          "Tooth"
+        ],
+        "correctAnswerFr": "Dent",
+        "optionsFr": [
+          "Mal de tête",
+          "Mal de ventre",
+          "Où as-tu mal ?",
+          "Dent"
+        ],
+        "explain": "\"Ehín\" = Tooth.",
+        "explainFr": "« Ehín » = Dent."
+      },
+      {
+        "id": "yo-k5b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀fun\" mean?",
+        "questionFr": "Que veut dire « Ọ̀fun » ?",
+        "correctAnswer": "Throat",
+        "options": [
+          "Headache",
+          "Where does it hurt?",
+          "Hurts me",
+          "Throat"
+        ],
+        "correctAnswerFr": "Gorge",
+        "optionsFr": [
+          "Mal de tête",
+          "Où as-tu mal ?",
+          "Me fait mal",
+          "Gorge"
+        ],
+        "explain": "\"Ọ̀fun\" = Throat.",
+        "explainFr": "« Ọ̀fun » = Gorge."
+      },
+      {
+        "id": "yo-k5b2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Etí rẹ ń dùn ọ́? Fọwọ́ kan án.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Etí rẹ ń dùn ọ́? Fọwọ́ kan án. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "Show the sore ear.",
+        "explainFr": "Montre l'oreille qui fait mal.",
+        "act": {
+          "scene": "body",
+          "line": "Etí rẹ ń dùn ọ́? Fọwọ́ kan án.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k5b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where does it hurt?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Où as-tu mal ? » en yoruba ?",
+        "correctAnswer": "Ibo ló ń dùn ọ́?",
+        "options": [
+          "Ọ̀fun",
+          "Ibo ló ń dùn ọ́?",
+          "Ehín",
+          "Ń dùn mí"
+        ],
+        "explain": "\"Ibo ló ń dùn ọ́?\" = Where does it hurt?",
+        "explainFr": "« Ibo ló ń dùn ọ́? » = Où as-tu mal ?"
+      },
+      {
+        "id": "yo-k5b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Throat\" in Yoruba?",
+        "questionFr": "Comment dit-on « Gorge » en yoruba ?",
+        "correctAnswer": "Ọ̀fun",
+        "options": [
+          "Ibo ló ń dùn ọ́?",
+          "Ehín",
+          "Orí fífọ́",
+          "Ọ̀fun"
+        ],
+        "explain": "\"Ọ̀fun\" = Throat.",
+        "explainFr": "« Ọ̀fun » = Gorge."
+      },
+      {
+        "id": "yo-k5b2-q13",
+        "type": "multiple-choice",
+        "question": "Your tooth hurts. What do you say?",
+        "questionFr": "Ta dent te fait mal. Que dis-tu ?",
+        "correctAnswer": "Ehín ń dùn mí",
+        "options": [
+          "Ehín ń dùn mí",
+          "Ẹsẹ̀ ń dùn mí",
+          "Ebi ń pa mí",
+          "Ó rẹ̀ mí"
+        ]
+      },
+      {
+        "id": "yo-k5b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stomach ache\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mal de ventre » en yoruba ?",
+        "correctAnswer": "Inú rírun",
+        "options": [
+          "Orí fífọ́",
+          "Ọ̀fun",
+          "Ibo ló ń dùn ọ́?",
+          "Inú rírun"
+        ],
+        "explain": "\"Inú rírun\" = Stomach ache.",
+        "explainFr": "« Inú rírun » = Mal de ventre."
+      },
+      {
+        "id": "yo-k5b2-q15",
+        "type": "type-answer",
+        "question": "Type \"Hurts me\" in Yoruba",
+        "questionFr": "Écris « Me fait mal » en yoruba",
+        "correctAnswer": "Ń dùn mí",
+        "explain": "\"... ń dùn mí\" = ... is hurting me.",
+        "explainFr": "« ... ń dùn mí » = ... me fait mal."
+      },
+      {
+        "id": "yo-k5b2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Ẹsẹ̀ rẹ ń dùn ọ́? Fọwọ́ kan án.\"",
+        "questionFr": "Fais ce que dit Túndé : « Ẹsẹ̀ rẹ ń dùn ọ́? Fọwọ́ kan án. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "Túndé fell playing ball: show your sore leg.",
+        "explainFr": "Túndé est tombé en jouant : montre ta jambe.",
+        "act": {
+          "scene": "body",
+          "line": "Ẹsẹ̀ rẹ ń dùn ọ́? Fọwọ́ kan án.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k5b2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tooth\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dent » en yoruba ?",
+        "correctAnswer": "Ehín",
+        "options": [
+          "Inú rírun",
+          "Ń dùn mí",
+          "Ehín",
+          "Ibo ló ń dùn ọ́?"
+        ],
+        "explain": "\"Ehín\" = Tooth.",
+        "explainFr": "« Ehín » = Dent."
+      },
+      {
+        "id": "yo-k5b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hurts me\" in Yoruba?",
+        "questionFr": "Comment dit-on « Me fait mal » en yoruba ?",
+        "correctAnswer": "Ń dùn mí",
+        "options": [
+          "Ń dùn mí",
+          "Ehín",
+          "Orí fífọ́",
+          "Inú rírun"
+        ],
+        "explain": "\"... ń dùn mí\" = ... is hurting me.",
+        "explainFr": "« ... ń dùn mí » = ... me fait mal."
+      },
+      {
+        "id": "yo-k5b2-q19",
+        "type": "multiple-choice",
+        "question": "Your throat is sore. Which word do you need?",
+        "questionFr": "Tu as mal à la gorge. Quel mot te faut-il ?",
+        "correctAnswer": "Ọ̀fun",
+        "options": [
+          "Ọ̀fun",
+          "Ehín",
+          "Etí",
+          "Imú"
+        ]
+      },
+      {
+        "id": "yo-k5b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Headache\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mal de tête » en yoruba ?",
+        "correctAnswer": "Orí fífọ́",
+        "options": [
+          "Ibo ló ń dùn ọ́?",
+          "Ọ̀fun",
+          "Inú rírun",
+          "Orí fífọ́"
+        ],
+        "explain": "\"Orí fífọ́\" = Headache.",
+        "explainFr": "« Orí fífọ́ » = Mal de tête."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5b-3",
+    "stageId": "yoruba-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ilé ìwòsàn: at the clinic",
+    "titleFr": "Ilé ìwòsàn : au dispensaire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5b3-q1",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Take Túndé to the clinic: it is on the right.",
+        "explainFr": "Emmène Túndé au dispensaire : c'est à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Ilé ìwòsàn wà ní apá ọ̀tún."
+        }
+      },
+      {
+        "id": "yo-k5b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ilé ìwòsàn\" mean?",
+        "questionFr": "Que veut dire « Ilé ìwòsàn » ?",
+        "correctAnswer": "Hospital, clinic",
+        "options": [
+          "Doctor",
+          "Twice a day",
+          "Medicine",
+          "Hospital, clinic"
+        ],
+        "correctAnswerFr": "Hôpital, dispensaire",
+        "optionsFr": [
+          "Médecin",
+          "Deux fois par jour",
+          "Médicament",
+          "Hôpital, dispensaire"
+        ],
+        "explain": "\"Ilé ìwòsàn\" = house of healing.",
+        "explainFr": "« Ilé ìwòsàn » = maison de guérison."
+      },
+      {
+        "id": "yo-k5b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dókítà\" mean?",
+        "questionFr": "Que veut dire « Dókítà » ?",
+        "correctAnswer": "Doctor",
+        "options": [
+          "Hospital, clinic",
+          "Drink, take (medicine)",
+          "Nurse",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Médecin",
+        "optionsFr": [
+          "Hôpital, dispensaire",
+          "Boire, prendre (un médicament)",
+          "Infirmière",
+          "Médecin"
+        ],
+        "explain": "\"Dókítà\" = Doctor.",
+        "explainFr": "« Dókítà » = Médecin."
+      },
+      {
+        "id": "yo-k5b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nọ́ọ̀sì\" mean?",
+        "questionFr": "Que veut dire « Nọ́ọ̀sì » ?",
+        "correctAnswer": "Nurse",
+        "options": [
+          "Doctor",
+          "Hospital, clinic",
+          "Twice a day",
+          "Nurse"
+        ],
+        "correctAnswerFr": "Infirmière",
+        "optionsFr": [
+          "Médecin",
+          "Hôpital, dispensaire",
+          "Deux fois par jour",
+          "Infirmière"
+        ],
+        "explain": "\"Nọ́ọ̀sì\" = Nurse.",
+        "explainFr": "« Nọ́ọ̀sì » = Infirmière."
+      },
+      {
+        "id": "yo-k5b3-q5",
+        "type": "multiple-choice",
+        "question": "The nurse says \"Ẹ jókòó, dókítà ń bọ̀.\" What happens?",
+        "questionFr": "L'infirmière dit « Ẹ jókòó, dókítà ń bọ̀. » Que se passe-t-il ?",
+        "correctAnswer": "Sit, the doctor is coming",
+        "options": [
+          "Sit, the doctor is coming",
+          "Go home now",
+          "Pay first",
+          "The doctor is gone"
+        ],
+        "correctAnswerFr": "Asseyez-vous, le médecin arrive",
+        "optionsFr": [
+          "Asseyez-vous, le médecin arrive",
+          "Rentrez maintenant",
+          "Payez d'abord",
+          "Le médecin est parti"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ẹ jókòó, dókítà ń bọ̀."
+        }
+      },
+      {
+        "id": "yo-k5b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Oògùn\" mean?",
+        "questionFr": "Que veut dire « Oògùn » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Nurse",
+          "Doctor",
+          "Twice a day",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Infirmière",
+          "Médecin",
+          "Deux fois par jour",
+          "Médicament"
+        ],
+        "explain": "\"Oògùn\" = Medicine.",
+        "explainFr": "« Oògùn » = Médicament."
+      },
+      {
+        "id": "yo-k5b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mu\" mean?",
+        "questionFr": "Que veut dire « Mu » ?",
+        "correctAnswer": "Drink, take (medicine)",
+        "options": [
+          "Hospital, clinic",
+          "Drink, take (medicine)",
+          "Doctor",
+          "Twice a day"
+        ],
+        "correctAnswerFr": "Boire, prendre (un médicament)",
+        "optionsFr": [
+          "Hôpital, dispensaire",
+          "Boire, prendre (un médicament)",
+          "Médecin",
+          "Deux fois par jour"
+        ],
+        "explain": "\"Mu\" = Drink, take (medicine).",
+        "explainFr": "« Mu » = Boire, prendre (un médicament)."
+      },
+      {
+        "id": "yo-k5b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Lẹ́ẹ̀mejì lóòjọ́\" mean?",
+        "questionFr": "Que veut dire « Lẹ́ẹ̀mejì lóòjọ́ » ?",
+        "correctAnswer": "Twice a day",
+        "options": [
+          "Nurse",
+          "Twice a day",
+          "Doctor",
+          "Hospital, clinic"
+        ],
+        "correctAnswerFr": "Deux fois par jour",
+        "optionsFr": [
+          "Infirmière",
+          "Deux fois par jour",
+          "Médecin",
+          "Hôpital, dispensaire"
+        ],
+        "explain": "\"Lẹ́ẹ̀mejì lóòjọ́\" = Twice a day.",
+        "explainFr": "« Lẹ́ẹ̀mejì lóòjọ́ » = Deux fois par jour."
+      },
+      {
+        "id": "yo-k5b3-q9",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Mu oògùn yìí lẹ́ẹ̀mejì lóòjọ́.\" How often?",
+        "questionFr": "Le médecin : « Mu oògùn yìí lẹ́ẹ̀mejì lóòjọ́. » Combien de fois ?",
+        "correctAnswer": "Twice a day",
+        "options": [
+          "Twice a day",
+          "Once a week",
+          "Never",
+          "Ten times a day"
+        ],
+        "correctAnswerFr": "Deux fois par jour",
+        "optionsFr": [
+          "Deux fois par jour",
+          "Une fois par semaine",
+          "Jamais",
+          "Dix fois par jour"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mu oògùn yìí lẹ́ẹ̀mejì lóòjọ́."
+        }
+      },
+      {
+        "id": "yo-k5b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital, clinic\" in Yoruba?",
+        "questionFr": "Comment dit-on « Hôpital, dispensaire » en yoruba ?",
+        "correctAnswer": "Ilé ìwòsàn",
+        "options": [
+          "Ilé ìwòsàn",
+          "Oògùn",
+          "Nọ́ọ̀sì",
+          "Dókítà"
+        ],
+        "explain": "\"Ilé ìwòsàn\" = house of healing.",
+        "explainFr": "« Ilé ìwòsàn » = maison de guérison."
+      },
+      {
+        "id": "yo-k5b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Yoruba?",
+        "questionFr": "Comment dit-on « Médecin » en yoruba ?",
+        "correctAnswer": "Dókítà",
+        "options": [
+          "Dókítà",
+          "Oògùn",
+          "Lẹ́ẹ̀mejì lóòjọ́",
+          "Mu"
+        ],
+        "explain": "\"Dókítà\" = Doctor.",
+        "explainFr": "« Dókítà » = Médecin."
+      },
+      {
+        "id": "yo-k5b3-q12",
+        "type": "type-answer",
+        "question": "Type \"Hospital, clinic\" in Yoruba",
+        "questionFr": "Écris « Hôpital, dispensaire » en yoruba",
+        "correctAnswer": "Ilé ìwòsàn",
+        "explain": "\"Ilé ìwòsàn\" = house of healing.",
+        "explainFr": "« Ilé ìwòsàn » = maison de guérison."
+      },
+      {
+        "id": "yo-k5b3-q13",
+        "type": "multiple-choice",
+        "question": "Bísí brought things for the shop and says: \"Owó oògùn jẹ́ ogójì náírà.\" Pay with ₦10 notes.",
+        "questionFr": "Bísí a livré la boutique et dit : « Owó oògùn jẹ́ ogójì náírà. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Pay ₦40 for the medicine.",
+        "explainFr": "Paie 40 ₦ pour le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Owó oògùn jẹ́ ogójì náírà.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k5b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nurse\" in Yoruba?",
+        "questionFr": "Comment dit-on « Infirmière » en yoruba ?",
+        "correctAnswer": "Nọ́ọ̀sì",
+        "options": [
+          "Nọ́ọ̀sì",
+          "Oògùn",
+          "Mu",
+          "Ilé ìwòsàn"
+        ],
+        "explain": "\"Nọ́ọ̀sì\" = Nurse.",
+        "explainFr": "« Nọ́ọ̀sì » = Infirmière."
+      },
+      {
+        "id": "yo-k5b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drink, take (medicine)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Boire, prendre (un médicament) » en yoruba ?",
+        "correctAnswer": "Mu",
+        "options": [
+          "Ilé ìwòsàn",
+          "Mu",
+          "Dókítà",
+          "Lẹ́ẹ̀mejì lóòjọ́"
+        ],
+        "explain": "\"Mu\" = Drink, take (medicine).",
+        "explainFr": "« Mu » = Boire, prendre (un médicament)."
+      },
+      {
+        "id": "yo-k5b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twice a day\" in Yoruba?",
+        "questionFr": "Comment dit-on « Deux fois par jour » en yoruba ?",
+        "correctAnswer": "Lẹ́ẹ̀mejì lóòjọ́",
+        "options": [
+          "Oògùn",
+          "Lẹ́ẹ̀mejì lóòjọ́",
+          "Mu",
+          "Dókítà"
+        ],
+        "explain": "\"Lẹ́ẹ̀mejì lóòjọ́\" = Twice a day.",
+        "explainFr": "« Lẹ́ẹ̀mejì lóòjọ́ » = Deux fois par jour."
+      },
+      {
+        "id": "yo-k5b3-q17",
+        "type": "type-answer",
+        "question": "Type \"medicine\" in Yoruba.",
+        "questionFr": "Écris « médicament » en yoruba.",
+        "correctAnswer": "Oògùn",
+        "acceptedAnswers": [
+          "Oogun"
+        ]
+      },
+      {
+        "id": "yo-k5b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Yoruba?",
+        "questionFr": "Comment dit-on « Médicament » en yoruba ?",
+        "correctAnswer": "Oògùn",
+        "options": [
+          "Dókítà",
+          "Mu",
+          "Nọ́ọ̀sì",
+          "Oògùn"
+        ],
+        "explain": "\"Oògùn\" = Medicine.",
+        "explainFr": "« Oògùn » = Médicament."
+      },
+      {
+        "id": "yo-k5b3-q19",
+        "type": "type-answer",
+        "question": "Type \"Nurse\" in Yoruba",
+        "questionFr": "Écris « Infirmière » en yoruba",
+        "correctAnswer": "Nọ́ọ̀sì",
+        "explain": "\"Nọ́ọ̀sì\" = Nurse.",
+        "explainFr": "« Nọ́ọ̀sì » = Infirmière."
+      },
+      {
+        "id": "yo-k5b3-q20",
+        "type": "type-answer",
+        "question": "Type \"Doctor\" in Yoruba",
+        "questionFr": "Écris « Médecin » en yoruba",
+        "correctAnswer": "Dókítà",
+        "explain": "\"Dókítà\" = Doctor.",
+        "explainFr": "« Dókítà » = Médecin."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5b-4",
+    "stageId": "yoruba-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ìlera: staying well",
+    "titleFr": "Ìlera : rester en bonne santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5b4-q1",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí visits sick Túndé: \"Kí Ọlọ́run wò ọ́ sàn.\" What does Túndé answer?",
+        "questionFr": "Olóyè Àjàyí rend visite à Túndé malade : « Kí Ọlọ́run wò ọ́ sàn. » Que répond Túndé ?",
+        "correctAnswer": "Àmín",
+        "options": [
+          "Àmín",
+          "Rárá",
+          "Kò sí",
+          "Ó tán"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Kí Ọlọ́run wò ọ́ sàn.",
+          "reply": "Àmín!"
+        }
+      },
+      {
+        "id": "yo-k5b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ìlera\" mean?",
+        "questionFr": "Que veut dire « Ìlera » ?",
+        "correctAnswer": "Health",
+        "options": [
+          "Health",
+          "Health is wealth",
+          "Wash, bathe",
+          "Amen"
+        ],
+        "correctAnswerFr": "Santé",
+        "optionsFr": [
+          "Santé",
+          "La santé est une richesse",
+          "Laver, se laver",
+          "Amen"
+        ],
+        "explain": "\"Ìlera\" = Health.",
+        "explainFr": "« Ìlera » = Santé."
+      },
+      {
+        "id": "yo-k5b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kí Ọlọ́run wò ọ́ sàn\" mean?",
+        "questionFr": "Que veut dire « Kí Ọlọ́run wò ọ́ sàn » ?",
+        "correctAnswer": "May God heal you",
+        "options": [
+          "Wash, bathe",
+          "May God heal you",
+          "Health is wealth",
+          "Amen"
+        ],
+        "correctAnswerFr": "Que Dieu te guérisse",
+        "optionsFr": [
+          "Laver, se laver",
+          "Que Dieu te guérisse",
+          "La santé est une richesse",
+          "Amen"
+        ],
+        "explain": "\"Kí Ọlọ́run wò ọ́ sàn\" = May God heal you.",
+        "explainFr": "« Kí Ọlọ́run wò ọ́ sàn » = Que Dieu te guérisse."
+      },
+      {
+        "id": "yo-k5b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Àmín\" mean?",
+        "questionFr": "Que veut dire « Àmín » ?",
+        "correctAnswer": "Amen",
+        "options": [
+          "Health",
+          "Health is wealth",
+          "Amen",
+          "Wash, bathe"
+        ],
+        "correctAnswerFr": "Amen",
+        "optionsFr": [
+          "Santé",
+          "La santé est une richesse",
+          "Amen",
+          "Laver, se laver"
+        ],
+        "explain": "\"Àmín\" = Amen.",
+        "explainFr": "« Àmín » = Amen."
+      },
+      {
+        "id": "yo-k5b4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ìlera ni ọrọ̀\" teach?",
+        "questionFr": "Que nous apprend « Ìlera ni ọrọ̀ » ?",
+        "correctAnswer": "Health is wealth",
+        "options": [
+          "Health is wealth",
+          "Money is everything",
+          "Eat a lot",
+          "Sleep late"
+        ],
+        "correctAnswerFr": "La santé est une richesse",
+        "optionsFr": [
+          "La santé est une richesse",
+          "L'argent est tout",
+          "Mange beaucoup",
+          "Couche-toi tard"
+        ]
+      },
+      {
+        "id": "yo-k5b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ìlera ni ọrọ̀\" mean?",
+        "questionFr": "Que veut dire « Ìlera ni ọrọ̀ » ?",
+        "correctAnswer": "Health is wealth",
+        "options": [
+          "Health",
+          "Wash, bathe",
+          "Clean",
+          "Health is wealth"
+        ],
+        "correctAnswerFr": "La santé est une richesse",
+        "optionsFr": [
+          "Santé",
+          "Laver, se laver",
+          "Propre",
+          "La santé est une richesse"
+        ],
+        "explain": "\"Ọrọ̀\" = wealth. A favourite Yoruba saying.",
+        "explainFr": "« Ọrọ̀ » = richesse. Un dicton yoruba aimé."
+      },
+      {
+        "id": "yo-k5b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Wẹ̀\" mean?",
+        "questionFr": "Que veut dire « Wẹ̀ » ?",
+        "correctAnswer": "Wash, bathe",
+        "options": [
+          "Clean",
+          "Wash, bathe",
+          "Health",
+          "May God heal you"
+        ],
+        "correctAnswerFr": "Laver, se laver",
+        "optionsFr": [
+          "Propre",
+          "Laver, se laver",
+          "Santé",
+          "Que Dieu te guérisse"
+        ],
+        "explain": "\"Wẹ̀\" = Wash, bathe.",
+        "explainFr": "« Wẹ̀ » = Laver, se laver."
+      },
+      {
+        "id": "yo-k5b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mọ́\" mean?",
+        "questionFr": "Que veut dire « Mọ́ » ?",
+        "correctAnswer": "Clean",
+        "options": [
+          "Health is wealth",
+          "May God heal you",
+          "Health",
+          "Clean"
+        ],
+        "correctAnswerFr": "Propre",
+        "optionsFr": [
+          "La santé est une richesse",
+          "Que Dieu te guérisse",
+          "Santé",
+          "Propre"
+        ],
+        "explain": "\"Mọ́\" = Clean.",
+        "explainFr": "« Mọ́ » = Propre."
+      },
+      {
+        "id": "yo-k5b4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Wẹ ọwọ́ rẹ kí o tó jẹun.\"",
+        "questionFr": "Fais ce que dit Bísí : « Wẹ ọwọ́ rẹ kí o tó jẹun. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Kí o tó jẹun\" = before you eat. Wash your hands!",
+        "explainFr": "« Kí o tó jẹun » = avant de manger. Lave-toi les mains !",
+        "act": {
+          "scene": "body",
+          "line": "Wẹ ọwọ́ rẹ kí o tó jẹun.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k5b4-q10",
+        "type": "type-answer",
+        "question": "Type \"Health is wealth\" in Yoruba",
+        "questionFr": "Écris « La santé est une richesse » en yoruba",
+        "correctAnswer": "Ìlera ni ọrọ̀",
+        "explain": "\"Ọrọ̀\" = wealth. A favourite Yoruba saying.",
+        "explainFr": "« Ọrọ̀ » = richesse. Un dicton yoruba aimé."
+      },
+      {
+        "id": "yo-k5b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"May God heal you\" in Yoruba?",
+        "questionFr": "Comment dit-on « Que Dieu te guérisse » en yoruba ?",
+        "correctAnswer": "Kí Ọlọ́run wò ọ́ sàn",
+        "options": [
+          "Àmín",
+          "Kí Ọlọ́run wò ọ́ sàn",
+          "Wẹ̀",
+          "Mọ́"
+        ],
+        "explain": "\"Kí Ọlọ́run wò ọ́ sàn\" = May God heal you.",
+        "explainFr": "« Kí Ọlọ́run wò ọ́ sàn » = Que Dieu te guérisse."
+      },
+      {
+        "id": "yo-k5b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clean\" in Yoruba?",
+        "questionFr": "Comment dit-on « Propre » en yoruba ?",
+        "correctAnswer": "Mọ́",
+        "options": [
+          "Kí Ọlọ́run wò ọ́ sàn",
+          "Ìlera",
+          "Mọ́",
+          "Ìlera ni ọrọ̀"
+        ],
+        "explain": "\"Mọ́\" = Clean.",
+        "explainFr": "« Mọ́ » = Propre."
+      },
+      {
+        "id": "yo-k5b4-q13",
+        "type": "multiple-choice",
+        "question": "Clean hands are \"ọwọ́ ___\".",
+        "questionFr": "Des mains propres sont « ọwọ́ ___ ».",
+        "correctAnswer": "mímọ́",
+        "options": [
+          "mímọ́",
+          "pupa",
+          "ńlá",
+          "gbóná"
+        ]
+      },
+      {
+        "id": "yo-k5b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health\" in Yoruba?",
+        "questionFr": "Comment dit-on « Santé » en yoruba ?",
+        "correctAnswer": "Ìlera",
+        "options": [
+          "Kí Ọlọ́run wò ọ́ sàn",
+          "Wẹ̀",
+          "Ìlera",
+          "Mọ́"
+        ],
+        "explain": "\"Ìlera\" = Health.",
+        "explainFr": "« Ìlera » = Santé."
+      },
+      {
+        "id": "yo-k5b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health is wealth\" in Yoruba?",
+        "questionFr": "Comment dit-on « La santé est une richesse » en yoruba ?",
+        "correctAnswer": "Ìlera ni ọrọ̀",
+        "options": [
+          "Ìlera",
+          "Àmín",
+          "Kí Ọlọ́run wò ọ́ sàn",
+          "Ìlera ni ọrọ̀"
+        ],
+        "explain": "\"Ọrọ̀\" = wealth. A favourite Yoruba saying.",
+        "explainFr": "« Ọrọ̀ » = richesse. Un dicton yoruba aimé."
+      },
+      {
+        "id": "yo-k5b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Amen\" in Yoruba",
+        "questionFr": "Écris « Amen » en yoruba",
+        "correctAnswer": "Àmín",
+        "explain": "\"Àmín\" = Amen.",
+        "explainFr": "« Àmín » = Amen."
+      },
+      {
+        "id": "yo-k5b4-q17",
+        "type": "multiple-choice",
+        "question": "Bísí is well again. What do you say?",
+        "questionFr": "Bísí est guérie. Que dis-tu ?",
+        "correctAnswer": "Ẹ kú ìmúláradá!",
+        "options": [
+          "Ẹ kú ìmúláradá!",
+          "Ẹ kú ọjà!",
+          "Pẹ̀lẹ́!",
+          "Ó dàbọ̀!"
+        ],
+        "explain": "\"Ẹ kú ìmúláradá\" = congratulations on getting well.",
+        "explainFr": "« Ẹ kú ìmúláradá » = félicitations pour la guérison.",
+        "talk": {
+          "who": "ada",
+          "line": "Ara mi ti yá!",
+          "wave": true,
+          "reply": "Ẹ ṣé!"
+        }
+      },
+      {
+        "id": "yo-k5b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Amen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Amen » en yoruba ?",
+        "correctAnswer": "Àmín",
+        "options": [
+          "Kí Ọlọ́run wò ọ́ sàn",
+          "Wẹ̀",
+          "Àmín",
+          "Ìlera ni ọrọ̀"
+        ],
+        "explain": "\"Àmín\" = Amen.",
+        "explainFr": "« Àmín » = Amen."
+      },
+      {
+        "id": "yo-k5b4-q19",
+        "type": "type-answer",
+        "question": "Type \"Health\" in Yoruba",
+        "questionFr": "Écris « Santé » en yoruba",
+        "correctAnswer": "Ìlera",
+        "explain": "\"Ìlera\" = Health.",
+        "explainFr": "« Ìlera » = Santé."
+      },
+      {
+        "id": "yo-k5b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash, bathe\" in Yoruba?",
+        "questionFr": "Comment dit-on « Laver, se laver » en yoruba ?",
+        "correctAnswer": "Wẹ̀",
+        "options": [
+          "Wẹ̀",
+          "Àmín",
+          "Ìlera ni ọrọ̀",
+          "Kí Ọlọ́run wò ọ́ sàn"
+        ],
+        "explain": "\"Wẹ̀\" = Wash, bathe.",
+        "explainFr": "« Wẹ̀ » = Laver, se laver."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5b-5",
+    "stageId": "yoruba-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the health chest",
+    "titleFr": "Révision : le coffre de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5b5-q1",
+        "type": "type-answer",
+        "question": "Type \"Hurts me\" in Yoruba",
+        "questionFr": "Écris « Me fait mal » en yoruba",
+        "correctAnswer": "Ń dùn mí",
+        "explain": "\"... ń dùn mí\" = ... is hurting me.",
+        "explainFr": "« ... ń dùn mí » = ... me fait mal."
+      },
+      {
+        "id": "yo-k5b5-q2",
+        "type": "type-answer",
+        "question": "Type \"Body\" in Yoruba",
+        "questionFr": "Écris « Corps » en yoruba",
+        "correctAnswer": "Ara",
+        "explain": "\"Ara\" = Body.",
+        "explainFr": "« Ara » = Corps."
+      },
+      {
+        "id": "yo-k5b5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sinmi\" mean?",
+        "questionFr": "Que veut dire « Sinmi » ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Body",
+          "Fever (malaria)",
+          "Illness",
+          "Rest"
+        ],
+        "correctAnswerFr": "Se reposer",
+        "optionsFr": [
+          "Corps",
+          "Fièvre (paludisme)",
+          "Maladie",
+          "Se reposer"
+        ],
+        "explain": "\"Sinmi\" = Rest.",
+        "explainFr": "« Sinmi » = Se reposer."
+      },
+      {
+        "id": "yo-k5b5-q4",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fọwọ́ kan orí rẹ: ṣé ó gbóná?\"",
+        "questionFr": "Fais ce que dit Bísí : « Fọwọ́ kan orí rẹ: ṣé ó gbóná? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot head can mean ibà (fever).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Une tête chaude peut vouloir dire ibà (fièvre).",
+        "act": {
+          "scene": "body",
+          "line": "Fọwọ́ kan orí rẹ: ṣé ó gbóná?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k5b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where does it hurt?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Où as-tu mal ? » en yoruba ?",
+        "correctAnswer": "Ibo ló ń dùn ọ́?",
+        "options": [
+          "Ọ̀fun",
+          "Ibo ló ń dùn ọ́?",
+          "Ehín",
+          "Ń dùn mí"
+        ],
+        "explain": "\"Ibo ló ń dùn ọ́?\" = Where does it hurt?",
+        "explainFr": "« Ibo ló ń dùn ọ́? » = Où as-tu mal ?"
+      },
+      {
+        "id": "yo-k5b5-q6",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Take Túndé to the clinic: it is on the right.",
+        "explainFr": "Emmène Túndé au dispensaire : c'est à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Ilé ìwòsàn wà ní apá ọ̀tún."
+        }
+      },
+      {
+        "id": "yo-k5b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ilé ìwòsàn\" mean?",
+        "questionFr": "Que veut dire « Ilé ìwòsàn » ?",
+        "correctAnswer": "Hospital, clinic",
+        "options": [
+          "Doctor",
+          "Twice a day",
+          "Medicine",
+          "Hospital, clinic"
+        ],
+        "correctAnswerFr": "Hôpital, dispensaire",
+        "optionsFr": [
+          "Médecin",
+          "Deux fois par jour",
+          "Médicament",
+          "Hôpital, dispensaire"
+        ],
+        "explain": "\"Ilé ìwòsàn\" = house of healing.",
+        "explainFr": "« Ilé ìwòsàn » = maison de guérison."
+      },
+      {
+        "id": "yo-k5b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm not well\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je ne vais pas bien » en yoruba ?",
+        "correctAnswer": "Ara mi kò yá",
+        "options": [
+          "Ara",
+          "Ibà",
+          "Ara mi kò yá",
+          "Àìsàn"
+        ],
+        "explain": "\"Ara mi kò yá\" = my body is not well.",
+        "explainFr": "« Ara mi kò yá » = mon corps ne va pas bien."
+      },
+      {
+        "id": "yo-k5b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ara mi ti yá\" mean?",
+        "questionFr": "Que veut dire « Ara mi ti yá » ?",
+        "correctAnswer": "I'm well again",
+        "options": [
+          "I'm not well",
+          "Fever (malaria)",
+          "I'm well again",
+          "Illness"
+        ],
+        "correctAnswerFr": "Je vais mieux",
+        "optionsFr": [
+          "Je ne vais pas bien",
+          "Fièvre (paludisme)",
+          "Je vais mieux",
+          "Maladie"
+        ],
+        "explain": "\"Ara mi ti yá\" = I'm well again.",
+        "explainFr": "« Ara mi ti yá » = Je vais mieux."
+      },
+      {
+        "id": "yo-k5b5-q10",
+        "type": "type-answer",
+        "question": "Type \"Health is wealth\" in Yoruba",
+        "questionFr": "Écris « La santé est une richesse » en yoruba",
+        "correctAnswer": "Ìlera ni ọrọ̀",
+        "explain": "\"Ọrọ̀\" = wealth. A favourite Yoruba saying.",
+        "explainFr": "« Ọrọ̀ » = richesse. Un dicton yoruba aimé."
+      },
+      {
+        "id": "yo-k5b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ibo ló ń dùn ọ́?\" mean?",
+        "questionFr": "Que veut dire « Ibo ló ń dùn ọ́? » ?",
+        "correctAnswer": "Where does it hurt?",
+        "options": [
+          "Headache",
+          "Throat",
+          "Stomach ache",
+          "Where does it hurt?"
+        ],
+        "correctAnswerFr": "Où as-tu mal ?",
+        "optionsFr": [
+          "Mal de tête",
+          "Gorge",
+          "Mal de ventre",
+          "Où as-tu mal ?"
+        ],
+        "explain": "\"Ibo ló ń dùn ọ́?\" = Where does it hurt?",
+        "explainFr": "« Ibo ló ń dùn ọ́? » = Où as-tu mal ?"
+      },
+      {
+        "id": "yo-k5b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Mọ́\" mean?",
+        "questionFr": "Que veut dire « Mọ́ » ?",
+        "correctAnswer": "Clean",
+        "options": [
+          "Health is wealth",
+          "May God heal you",
+          "Health",
+          "Clean"
+        ],
+        "correctAnswerFr": "Propre",
+        "optionsFr": [
+          "La santé est une richesse",
+          "Que Dieu te guérisse",
+          "Santé",
+          "Propre"
+        ],
+        "explain": "\"Mọ́\" = Clean.",
+        "explainFr": "« Mọ́ » = Propre."
+      },
+      {
+        "id": "yo-k5b5-q13",
+        "type": "multiple-choice",
+        "question": "Your throat is sore. Which word do you need?",
+        "questionFr": "Tu as mal à la gorge. Quel mot te faut-il ?",
+        "correctAnswer": "Ọ̀fun",
+        "options": [
+          "Ọ̀fun",
+          "Ehín",
+          "Etí",
+          "Imú"
+        ]
+      },
+      {
+        "id": "yo-k5b5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Wẹ ọwọ́ rẹ kí o tó jẹun.\"",
+        "questionFr": "Fais ce que dit Bísí : « Wẹ ọwọ́ rẹ kí o tó jẹun. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Kí o tó jẹun\" = before you eat. Wash your hands!",
+        "explainFr": "« Kí o tó jẹun » = avant de manger. Lave-toi les mains !",
+        "act": {
+          "scene": "body",
+          "line": "Wẹ ọwọ́ rẹ kí o tó jẹun.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k5b5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Lẹ́ẹ̀mejì lóòjọ́\" mean?",
+        "questionFr": "Que veut dire « Lẹ́ẹ̀mejì lóòjọ́ » ?",
+        "correctAnswer": "Twice a day",
+        "options": [
+          "Nurse",
+          "Twice a day",
+          "Doctor",
+          "Hospital, clinic"
+        ],
+        "correctAnswerFr": "Deux fois par jour",
+        "optionsFr": [
+          "Infirmière",
+          "Deux fois par jour",
+          "Médecin",
+          "Hôpital, dispensaire"
+        ],
+        "explain": "\"Lẹ́ẹ̀mejì lóòjọ́\" = Twice a day.",
+        "explainFr": "« Lẹ́ẹ̀mejì lóòjọ́ » = Deux fois par jour."
+      },
+      {
+        "id": "yo-k5b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Amen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Amen » en yoruba ?",
+        "correctAnswer": "Àmín",
+        "options": [
+          "Kí Ọlọ́run wò ọ́ sàn",
+          "Wẹ̀",
+          "Àmín",
+          "Ìlera ni ọrọ̀"
+        ],
+        "explain": "\"Àmín\" = Amen.",
+        "explainFr": "« Àmín » = Amen."
+      },
+      {
+        "id": "yo-k5b5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ìlera ni ọrọ̀\" teach?",
+        "questionFr": "Que nous apprend « Ìlera ni ọrọ̀ » ?",
+        "correctAnswer": "Health is wealth",
+        "options": [
+          "Health is wealth",
+          "Money is everything",
+          "Eat a lot",
+          "Sleep late"
+        ],
+        "correctAnswerFr": "La santé est une richesse",
+        "optionsFr": [
+          "La santé est une richesse",
+          "L'argent est tout",
+          "Mange beaucoup",
+          "Couche-toi tard"
+        ]
+      },
+      {
+        "id": "yo-k5b5-q18",
+        "type": "type-answer",
+        "question": "Type \"Hospital, clinic\" in Yoruba",
+        "questionFr": "Écris « Hôpital, dispensaire » en yoruba",
+        "correctAnswer": "Ilé ìwòsàn",
+        "explain": "\"Ilé ìwòsàn\" = house of healing.",
+        "explainFr": "« Ilé ìwòsàn » = maison de guérison."
+      },
+      {
+        "id": "yo-k5b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twice a day\" in Yoruba?",
+        "questionFr": "Comment dit-on « Deux fois par jour » en yoruba ?",
+        "correctAnswer": "Lẹ́ẹ̀mejì lóòjọ́",
+        "options": [
+          "Oògùn",
+          "Lẹ́ẹ̀mejì lóòjọ́",
+          "Mu",
+          "Dókítà"
+        ],
+        "explain": "\"Lẹ́ẹ̀mejì lóòjọ́\" = Twice a day.",
+        "explainFr": "« Lẹ́ẹ̀mejì lóòjọ́ » = Deux fois par jour."
+      },
+      {
+        "id": "yo-k5b5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Ẹsẹ̀ rẹ ń dùn ọ́? Fọwọ́ kan án.\"",
+        "questionFr": "Fais ce que dit Túndé : « Ẹsẹ̀ rẹ ń dùn ọ́? Fọwọ́ kan án. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "Túndé fell playing ball: show your sore leg.",
+        "explainFr": "Túndé est tombé en jouant : montre ta jambe.",
+        "act": {
+          "scene": "body",
+          "line": "Ẹsẹ̀ rẹ ń dùn ọ́? Fọwọ́ kan án.",
+          "npc": "ugo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k5b-6",
+    "stageId": "yoruba-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ọjọ́ àìsàn: a sick day",
+    "titleFr": "Ọjọ́ àìsàn : un jour de maladie",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5b6-q1",
+        "type": "multiple-choice",
+        "question": "Morning. Bísí: \"Ara mi kò yá, orí ń fọ́ mi.\" What is wrong?",
+        "questionFr": "Le matin. Bísí : « Ara mi kò yá, orí ń fọ́ mi. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "She has a headache",
+        "options": [
+          "She has a headache",
+          "She is hungry",
+          "She lost her bag",
+          "She is late"
+        ],
+        "correctAnswerFr": "Elle a mal à la tête",
+        "optionsFr": [
+          "Elle a mal à la tête",
+          "Elle a faim",
+          "Elle a perdu son sac",
+          "Elle est en retard"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ara mi kò yá, orí ń fọ́ mi.",
+          "reply": "Pẹ̀lẹ́!"
+        }
+      },
+      {
+        "id": "yo-k5b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health\" in Yoruba?",
+        "questionFr": "Comment dit-on « Santé » en yoruba ?",
+        "correctAnswer": "Ìlera",
+        "options": [
+          "Kí Ọlọ́run wò ọ́ sàn",
+          "Wẹ̀",
+          "Ìlera",
+          "Mọ́"
+        ],
+        "explain": "\"Ìlera\" = Health.",
+        "explainFr": "« Ìlera » = Santé."
+      },
+      {
+        "id": "yo-k5b6-q3",
+        "type": "type-answer",
+        "question": "Type \"Hospital, clinic\" in Yoruba",
+        "questionFr": "Écris « Hôpital, dispensaire » en yoruba",
+        "correctAnswer": "Ilé ìwòsàn",
+        "explain": "\"Ilé ìwòsàn\" = house of healing.",
+        "explainFr": "« Ilé ìwòsàn » = maison de guérison."
+      },
+      {
+        "id": "yo-k5b6-q4",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Go straight to the clinic.",
+        "explainFr": "Va tout droit au dispensaire.",
+        "place": {
+          "kind": "road",
+          "line": "Ẹ jẹ́ ká lọ sí ilé ìwòsàn. Lọ tààrà."
+        }
+      },
+      {
+        "id": "yo-k5b6-q5",
+        "type": "multiple-choice",
+        "question": "Your tooth hurts. What do you say?",
+        "questionFr": "Ta dent te fait mal. Que dis-tu ?",
+        "correctAnswer": "Ehín ń dùn mí",
+        "options": [
+          "Ehín ń dùn mí",
+          "Ẹsẹ̀ ń dùn mí",
+          "Ebi ń pa mí",
+          "Ó rẹ̀ mí"
+        ]
+      },
+      {
+        "id": "yo-k5b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ibo ló ń dùn ọ́?\" mean?",
+        "questionFr": "Que veut dire « Ibo ló ń dùn ọ́? » ?",
+        "correctAnswer": "Where does it hurt?",
+        "options": [
+          "Headache",
+          "Throat",
+          "Stomach ache",
+          "Where does it hurt?"
+        ],
+        "correctAnswerFr": "Où as-tu mal ?",
+        "optionsFr": [
+          "Mal de tête",
+          "Gorge",
+          "Mal de ventre",
+          "Où as-tu mal ?"
+        ],
+        "explain": "\"Ibo ló ń dùn ọ́?\" = Where does it hurt?",
+        "explainFr": "« Ibo ló ń dùn ọ́? » = Où as-tu mal ?"
+      },
+      {
+        "id": "yo-k5b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Fọwọ́ kan orí rẹ, ọmọ mi.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Fọwọ́ kan orí rẹ, ọmọ mi. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "The doctor checks: touch your head.",
+        "explainFr": "Le médecin vérifie : touche ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Fọwọ́ kan orí rẹ, ọmọ mi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k5b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se reposer » en yoruba ?",
+        "correctAnswer": "Sinmi",
+        "options": [
+          "Sinmi",
+          "Àìsàn",
+          "Ara mi ti yá",
+          "Ara"
+        ],
+        "explain": "\"Sinmi\" = Rest.",
+        "explainFr": "« Sinmi » = Se reposer."
+      },
+      {
+        "id": "yo-k5b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health is wealth\" in Yoruba?",
+        "questionFr": "Comment dit-on « La santé est une richesse » en yoruba ?",
+        "correctAnswer": "Ìlera ni ọrọ̀",
+        "options": [
+          "Ìlera",
+          "Àmín",
+          "Kí Ọlọ́run wò ọ́ sàn",
+          "Ìlera ni ọrọ̀"
+        ],
+        "explain": "\"Ọrọ̀\" = wealth. A favourite Yoruba saying.",
+        "explainFr": "« Ọrọ̀ » = richesse. Un dicton yoruba aimé."
+      },
+      {
+        "id": "yo-k5b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Ṣí ẹnu rẹ.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Ṣí ẹnu rẹ. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Ṣí ẹnu rẹ\" = open your mouth.",
+        "explainFr": "« Ṣí ẹnu rẹ » = ouvre la bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Ṣí ẹnu rẹ.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k5b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hurts me\" in Yoruba?",
+        "questionFr": "Comment dit-on « Me fait mal » en yoruba ?",
+        "correctAnswer": "Ń dùn mí",
+        "options": [
+          "Ń dùn mí",
+          "Ehín",
+          "Orí fífọ́",
+          "Inú rírun"
+        ],
+        "explain": "\"... ń dùn mí\" = ... is hurting me.",
+        "explainFr": "« ... ń dùn mí » = ... me fait mal."
+      },
+      {
+        "id": "yo-k5b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Sinmi\" mean?",
+        "questionFr": "Que veut dire « Sinmi » ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Body",
+          "Fever (malaria)",
+          "Illness",
+          "Rest"
+        ],
+        "correctAnswerFr": "Se reposer",
+        "optionsFr": [
+          "Corps",
+          "Fièvre (paludisme)",
+          "Maladie",
+          "Se reposer"
+        ],
+        "explain": "\"Sinmi\" = Rest.",
+        "explainFr": "« Sinmi » = Se reposer."
+      },
+      {
+        "id": "yo-k5b6-q13",
+        "type": "multiple-choice",
+        "question": "Bísí brought things for the shop and says: \"Oògùn jẹ́ ọgbọ̀n náírà.\" Pay with ₦10 notes.",
+        "questionFr": "Bísí a livré la boutique et dit : « Oògùn jẹ́ ọgbọ̀n náírà. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Oògùn jẹ́ ọgbọ̀n náírà.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k5b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Headache\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mal de tête » en yoruba ?",
+        "correctAnswer": "Orí fífọ́",
+        "options": [
+          "Ibo ló ń dùn ọ́?",
+          "Ọ̀fun",
+          "Inú rírun",
+          "Orí fífọ́"
+        ],
+        "explain": "\"Orí fífọ́\" = Headache.",
+        "explainFr": "« Orí fífọ́ » = Mal de tête."
+      },
+      {
+        "id": "yo-k5b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"May God heal you\" in Yoruba?",
+        "questionFr": "Comment dit-on « Que Dieu te guérisse » en yoruba ?",
+        "correctAnswer": "Kí Ọlọ́run wò ọ́ sàn",
+        "options": [
+          "Àmín",
+          "Kí Ọlọ́run wò ọ́ sàn",
+          "Wẹ̀",
+          "Mọ́"
+        ],
+        "explain": "\"Kí Ọlọ́run wò ọ́ sàn\" = May God heal you.",
+        "explainFr": "« Kí Ọlọ́run wò ọ́ sàn » = Que Dieu te guérisse."
+      },
+      {
+        "id": "yo-k5b6-q16",
+        "type": "multiple-choice",
+        "question": "The doctor says \"Lọ sinmi.\" What should Bísí do?",
+        "questionFr": "Le médecin dit « Lọ sinmi. » Que doit faire Bísí ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Dance",
+          "Go to the market",
+          "Cook"
+        ],
+        "correctAnswerFr": "Se reposer",
+        "optionsFr": [
+          "Se reposer",
+          "Danser",
+          "Aller au marché",
+          "Cuisiner"
+        ]
+      },
+      {
+        "id": "yo-k5b6-q17",
+        "type": "type-answer",
+        "question": "Type \"Fever (malaria)\" in Yoruba",
+        "questionFr": "Écris « Fièvre (paludisme) » en yoruba",
+        "correctAnswer": "Ibà",
+        "explain": "\"Ibà\" = Fever (malaria).",
+        "explainFr": "« Ibà » = Fièvre (paludisme)."
+      },
+      {
+        "id": "yo-k5b6-q18",
+        "type": "type-answer",
+        "question": "Type \"Nurse\" in Yoruba",
+        "questionFr": "Écris « Infirmière » en yoruba",
+        "correctAnswer": "Nọ́ọ̀sì",
+        "explain": "\"Nọ́ọ̀sì\" = Nurse.",
+        "explainFr": "« Nọ́ọ̀sì » = Infirmière."
+      },
+      {
+        "id": "yo-k5b6-q19",
+        "type": "multiple-choice",
+        "question": "Evening: Bísí feels better. What does she say?",
+        "questionFr": "Le soir : Bísí va mieux. Que dit-elle ?",
+        "correctAnswer": "Ara mi ti yá!",
+        "options": [
+          "Ara mi ti yá!",
+          "Ara mi kò yá!",
+          "Orí ń fọ́ mi!",
+          "Ebi ń pa mí!"
+        ]
+      },
+      {
+        "id": "yo-k5b6-q20",
+        "type": "type-answer",
+        "question": "Type \"Doctor\" in Yoruba",
+        "questionFr": "Écris « Médecin » en yoruba",
+        "correctAnswer": "Dókítà",
+        "explain": "\"Dókítà\" = Doctor.",
+        "explainFr": "« Dókítà » = Médecin."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5b-7",
+    "stageId": "yoruba-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò ìlera: the health test",
+    "titleFr": "Ìdánwò ìlera : l'épreuve de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5b7-q1",
+        "type": "multiple-choice",
+        "question": "The health test. The nurse asks \"Ibo ló ń dùn ọ́?\" Your belly hurts.",
+        "questionFr": "L'épreuve. L'infirmière demande « Ibo ló ń dùn ọ́ ? » Tu as mal au ventre.",
+        "correctAnswer": "Ikùn ń dùn mí",
+        "options": [
+          "Ikùn ń dùn mí",
+          "Orí ń dùn mí",
+          "Ẹsẹ̀ ń dùn mí",
+          "Ebi ń pa mí"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ibo ló ń dùn ọ́?",
+          "reply": "Pẹ̀lẹ́!"
+        }
+      },
+      {
+        "id": "yo-k5b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stomach ache\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mal de ventre » en yoruba ?",
+        "correctAnswer": "Inú rírun",
+        "options": [
+          "Orí fífọ́",
+          "Ọ̀fun",
+          "Ibo ló ń dùn ọ́?",
+          "Inú rírun"
+        ],
+        "explain": "\"Inú rírun\" = Stomach ache.",
+        "explainFr": "« Inú rírun » = Mal de ventre."
+      },
+      {
+        "id": "yo-k5b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Ibà\" mean?",
+        "questionFr": "Que veut dire « Ibà » ?",
+        "correctAnswer": "Fever (malaria)",
+        "options": [
+          "Fever (malaria)",
+          "Body",
+          "I'm not well",
+          "Rest"
+        ],
+        "correctAnswerFr": "Fièvre (paludisme)",
+        "optionsFr": [
+          "Fièvre (paludisme)",
+          "Corps",
+          "Je ne vais pas bien",
+          "Se reposer"
+        ],
+        "explain": "\"Ibà\" = Fever (malaria).",
+        "explainFr": "« Ibà » = Fièvre (paludisme)."
+      },
+      {
+        "id": "yo-k5b7-m3",
+        "type": "type-answer",
+        "question": "Type \"Nurse\" in Yoruba",
+        "questionFr": "Écris « Infirmière » en yoruba",
+        "correctAnswer": "Nọ́ọ̀sì",
+        "explain": "\"Nọ́ọ̀sì\" = Nurse.",
+        "explainFr": "« Nọ́ọ̀sì » = Infirmière."
+      },
+      {
+        "id": "yo-k5b7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where does it hurt?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Où as-tu mal ? » en yoruba ?",
+        "correctAnswer": "Ibo ló ń dùn ọ́?",
+        "options": [
+          "Ọ̀fun",
+          "Ibo ló ń dùn ọ́?",
+          "Ehín",
+          "Ń dùn mí"
+        ],
+        "explain": "\"Ibo ló ń dùn ọ́?\" = Where does it hurt?",
+        "explainFr": "« Ibo ló ń dùn ọ́? » = Où as-tu mal ?"
+      },
+      {
+        "id": "yo-k5b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Oògùn\" mean?",
+        "questionFr": "Que veut dire « Oògùn » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Nurse",
+          "Doctor",
+          "Twice a day",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Infirmière",
+          "Médecin",
+          "Deux fois par jour",
+          "Médicament"
+        ],
+        "explain": "\"Oògùn\" = Medicine.",
+        "explainFr": "« Oògùn » = Médicament."
+      },
+      {
+        "id": "yo-k5b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"May God heal you\" in Yoruba?",
+        "questionFr": "Comment dit-on « Que Dieu te guérisse » en yoruba ?",
+        "correctAnswer": "Kí Ọlọ́run wò ọ́ sàn",
+        "options": [
+          "Àmín",
+          "Kí Ọlọ́run wò ọ́ sàn",
+          "Wẹ̀",
+          "Mọ́"
+        ],
+        "explain": "\"Kí Ọlọ́run wò ọ́ sàn\" = May God heal you.",
+        "explainFr": "« Kí Ọlọ́run wò ọ́ sàn » = Que Dieu te guérisse."
+      },
+      {
+        "id": "yo-k5b7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Ṣí ẹnu rẹ.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Ṣí ẹnu rẹ. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Ṣí ẹnu rẹ\" = open your mouth.",
+        "explainFr": "« Ṣí ẹnu rẹ » = ouvre la bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Ṣí ẹnu rẹ.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k5b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Illness\" in Yoruba?",
+        "questionFr": "Comment dit-on « Maladie » en yoruba ?",
+        "correctAnswer": "Àìsàn",
+        "options": [
+          "Ibà",
+          "Ara mi ti yá",
+          "Àìsàn",
+          "Sinmi"
+        ],
+        "explain": "\"Àìsàn\" = Illness.",
+        "explainFr": "« Àìsàn » = Maladie."
+      },
+      {
+        "id": "yo-k5b7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Ìlera\" mean?",
+        "questionFr": "Que veut dire « Ìlera » ?",
+        "correctAnswer": "Health",
+        "options": [
+          "Health",
+          "Health is wealth",
+          "Wash, bathe",
+          "Amen"
+        ],
+        "correctAnswerFr": "Santé",
+        "optionsFr": [
+          "Santé",
+          "La santé est une richesse",
+          "Laver, se laver",
+          "Amen"
+        ],
+        "explain": "\"Ìlera\" = Health.",
+        "explainFr": "« Ìlera » = Santé."
+      },
+      {
+        "id": "yo-k5b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hurts me\" in Yoruba?",
+        "questionFr": "Comment dit-on « Me fait mal » en yoruba ?",
+        "correctAnswer": "Ń dùn mí",
+        "options": [
+          "Ń dùn mí",
+          "Ehín",
+          "Orí fífọ́",
+          "Inú rírun"
+        ],
+        "explain": "\"... ń dùn mí\" = ... is hurting me.",
+        "explainFr": "« ... ń dùn mí » = ... me fait mal."
+      },
+      {
+        "id": "yo-k5b7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Ń dùn mí\" mean?",
+        "questionFr": "Que veut dire « Ń dùn mí » ?",
+        "correctAnswer": "Hurts me",
+        "options": [
+          "Throat",
+          "Stomach ache",
+          "Hurts me",
+          "Headache"
+        ],
+        "correctAnswerFr": "Me fait mal",
+        "optionsFr": [
+          "Gorge",
+          "Mal de ventre",
+          "Me fait mal",
+          "Mal de tête"
+        ],
+        "explain": "\"... ń dùn mí\" = ... is hurting me.",
+        "explainFr": "« ... ń dùn mí » = ... me fait mal."
+      },
+      {
+        "id": "yo-k5b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm well again\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je vais mieux » en yoruba ?",
+        "correctAnswer": "Ara mi ti yá",
+        "options": [
+          "Sinmi",
+          "Ara",
+          "Ara mi ti yá",
+          "Ibà"
+        ],
+        "explain": "\"Ara mi ti yá\" = I'm well again.",
+        "explainFr": "« Ara mi ti yá » = Je vais mieux."
+      },
+      {
+        "id": "yo-k5b7-m13",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Fọwọ́ kan orí rẹ, ọmọ mi.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Fọwọ́ kan orí rẹ, ọmọ mi. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "The doctor checks: touch your head.",
+        "explainFr": "Le médecin vérifie : touche ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Fọwọ́ kan orí rẹ, ọmọ mi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k5b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drink, take (medicine)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Boire, prendre (un médicament) » en yoruba ?",
+        "correctAnswer": "Mu",
+        "options": [
+          "Ilé ìwòsàn",
+          "Mu",
+          "Dókítà",
+          "Lẹ́ẹ̀mejì lóòjọ́"
+        ],
+        "explain": "\"Mu\" = Drink, take (medicine).",
+        "explainFr": "« Mu » = Boire, prendre (un médicament)."
+      },
+      {
+        "id": "yo-k5b7-m15",
+        "type": "multiple-choice",
+        "question": "Clean hands are \"ọwọ́ ___\".",
+        "questionFr": "Des mains propres sont « ọwọ́ ___ ».",
+        "correctAnswer": "mímọ́",
+        "options": [
+          "mímọ́",
+          "pupa",
+          "ńlá",
+          "gbóná"
+        ]
+      },
+      {
+        "id": "yo-k5b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Ara mi kò yá\" mean?",
+        "questionFr": "Que veut dire « Ara mi kò yá » ?",
+        "correctAnswer": "I'm not well",
+        "options": [
+          "Rest",
+          "I'm not well",
+          "Body",
+          "Fever (malaria)"
+        ],
+        "correctAnswerFr": "Je ne vais pas bien",
+        "optionsFr": [
+          "Se reposer",
+          "Je ne vais pas bien",
+          "Corps",
+          "Fièvre (paludisme)"
+        ],
+        "explain": "\"Ara mi kò yá\" = my body is not well.",
+        "explainFr": "« Ara mi kò yá » = mon corps ne va pas bien."
+      },
+      {
+        "id": "yo-k5b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Nọ́ọ̀sì\" mean?",
+        "questionFr": "Que veut dire « Nọ́ọ̀sì » ?",
+        "correctAnswer": "Nurse",
+        "options": [
+          "Doctor",
+          "Hospital, clinic",
+          "Twice a day",
+          "Nurse"
+        ],
+        "correctAnswerFr": "Infirmière",
+        "optionsFr": [
+          "Médecin",
+          "Hôpital, dispensaire",
+          "Deux fois par jour",
+          "Infirmière"
+        ],
+        "explain": "\"Nọ́ọ̀sì\" = Nurse.",
+        "explainFr": "« Nọ́ọ̀sì » = Infirmière."
+      },
+      {
+        "id": "yo-k5b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Mọ́\" mean?",
+        "questionFr": "Que veut dire « Mọ́ » ?",
+        "correctAnswer": "Clean",
+        "options": [
+          "Health is wealth",
+          "May God heal you",
+          "Health",
+          "Clean"
+        ],
+        "correctAnswerFr": "Propre",
+        "optionsFr": [
+          "La santé est une richesse",
+          "Que Dieu te guérisse",
+          "Santé",
+          "Propre"
+        ],
+        "explain": "\"Mọ́\" = Clean.",
+        "explainFr": "« Mọ́ » = Propre."
+      },
+      {
+        "id": "yo-k5b7-q20",
+        "type": "multiple-choice",
+        "question": "The doctor smiles: \"Ìlera ni ọrọ̀!\" Answer him: health is...",
+        "questionFr": "Le médecin sourit : « Ìlera ni ọrọ̀ ! » La santé est...",
+        "correctAnswer": "Wealth",
+        "options": [
+          "Wealth",
+          "A drum",
+          "A market",
+          "A song"
+        ],
+        "correctAnswerFr": "Une richesse",
+        "optionsFr": [
+          "Une richesse",
+          "Un tambour",
+          "Un marché",
+          "Une chanson"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ìlera ni ọrọ̀!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k5c-1",
+    "stageId": "yoruba-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ọkọ̀: ways to travel",
+    "titleFr": "Ọkọ̀ : les moyens de transport",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5c1-q1",
+        "type": "multiple-choice",
+        "question": "Túndé is late for the Ọjà. What does he take to beat the traffic?",
+        "questionFr": "Túndé est en retard pour l'Ọjà. Que prend-il pour éviter les embouteillages ?",
+        "correctAnswer": "Ọkadà",
+        "options": [
+          "Ọkadà",
+          "Àpò",
+          "Ìkòkò",
+          "Fìlà"
+        ],
+        "explain": "Ọkadà = a motorbike taxi, fast in traffic.",
+        "explainFr": "Ọkadà = une moto-taxi, rapide dans les bouchons."
+      },
+      {
+        "id": "yo-k5c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ọkọ̀\" mean?",
+        "questionFr": "Que veut dire « Ọkọ̀ » ?",
+        "correctAnswer": "Vehicle",
+        "options": [
+          "Yellow minibus",
+          "Tricycle; bicycle",
+          "Vehicle",
+          "Walk (on foot)"
+        ],
+        "correctAnswerFr": "Véhicule",
+        "optionsFr": [
+          "Minibus jaune",
+          "Tricycle ; vélo",
+          "Véhicule",
+          "Marcher (à pied)"
+        ],
+        "explain": "\"Ọkọ̀\" = Vehicle.",
+        "explainFr": "« Ọkọ̀ » = Véhicule."
+      },
+      {
+        "id": "yo-k5c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ọkadà\" mean?",
+        "questionFr": "Que veut dire « Ọkadà » ?",
+        "correctAnswer": "Motorbike taxi",
+        "options": [
+          "Car",
+          "Motorbike taxi",
+          "Tricycle; bicycle",
+          "Walk (on foot)"
+        ],
+        "correctAnswerFr": "Moto-taxi",
+        "optionsFr": [
+          "Voiture",
+          "Moto-taxi",
+          "Tricycle ; vélo",
+          "Marcher (à pied)"
+        ],
+        "explain": "\"Ọkadà\" = Motorbike taxi.",
+        "explainFr": "« Ọkadà » = Moto-taxi."
+      },
+      {
+        "id": "yo-k5c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Dánfó\" mean?",
+        "questionFr": "Que veut dire « Dánfó » ?",
+        "correctAnswer": "Yellow minibus",
+        "options": [
+          "Motorbike taxi",
+          "Walk (on foot)",
+          "Yellow minibus",
+          "Car"
+        ],
+        "correctAnswerFr": "Minibus jaune",
+        "optionsFr": [
+          "Moto-taxi",
+          "Marcher (à pied)",
+          "Minibus jaune",
+          "Voiture"
+        ],
+        "explain": "\"Dánfó\" = the yellow minibuses of Lagos.",
+        "explainFr": "« Dánfó » = les minibus jaunes de Lagos."
+      },
+      {
+        "id": "yo-k5c1-q5",
+        "type": "multiple-choice",
+        "question": "The yellow minibus is called...",
+        "questionFr": "Le minibus jaune s'appelle...",
+        "correctAnswer": "Dánfó",
+        "options": [
+          "Dánfó",
+          "Kẹ̀kẹ́",
+          "Mọ́tò",
+          "Ọkadà"
+        ]
+      },
+      {
+        "id": "yo-k5c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kẹ̀kẹ́\" mean?",
+        "questionFr": "Que veut dire « Kẹ̀kẹ́ » ?",
+        "correctAnswer": "Tricycle; bicycle",
+        "options": [
+          "Car",
+          "Tricycle; bicycle",
+          "Vehicle",
+          "Yellow minibus"
+        ],
+        "correctAnswerFr": "Tricycle ; vélo",
+        "optionsFr": [
+          "Voiture",
+          "Tricycle ; vélo",
+          "Véhicule",
+          "Minibus jaune"
+        ],
+        "explain": "\"Kẹ̀kẹ́\" = Tricycle; bicycle.",
+        "explainFr": "« Kẹ̀kẹ́ » = Tricycle ; vélo."
+      },
+      {
+        "id": "yo-k5c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mọ́tò\" mean?",
+        "questionFr": "Que veut dire « Mọ́tò » ?",
+        "correctAnswer": "Car",
+        "options": [
+          "Motorbike taxi",
+          "Vehicle",
+          "Tricycle; bicycle",
+          "Car"
+        ],
+        "correctAnswerFr": "Voiture",
+        "optionsFr": [
+          "Moto-taxi",
+          "Véhicule",
+          "Tricycle ; vélo",
+          "Voiture"
+        ],
+        "explain": "\"Mọ́tò\" = Car.",
+        "explainFr": "« Mọ́tò » = Voiture."
+      },
+      {
+        "id": "yo-k5c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Fẹsẹ̀ rìn\" mean?",
+        "questionFr": "Que veut dire « Fẹsẹ̀ rìn » ?",
+        "correctAnswer": "Walk (on foot)",
+        "options": [
+          "Motorbike taxi",
+          "Tricycle; bicycle",
+          "Walk (on foot)",
+          "Yellow minibus"
+        ],
+        "correctAnswerFr": "Marcher (à pied)",
+        "optionsFr": [
+          "Moto-taxi",
+          "Tricycle ; vélo",
+          "Marcher (à pied)",
+          "Minibus jaune"
+        ],
+        "explain": "\"Fẹsẹ̀ rìn\" = Walk (on foot).",
+        "explainFr": "« Fẹsẹ̀ rìn » = Marcher (à pied)."
+      },
+      {
+        "id": "yo-k5c1-q9",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The bus stop is on the left.",
+        "explainFr": "L'arrêt est à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Ọkọ̀ wà ní apá òsì."
+        }
+      },
+      {
+        "id": "yo-k5c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tricycle; bicycle\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tricycle ; vélo » en yoruba ?",
+        "correctAnswer": "Kẹ̀kẹ́",
+        "options": [
+          "Ọkadà",
+          "Fẹsẹ̀ rìn",
+          "Kẹ̀kẹ́",
+          "Mọ́tò"
+        ],
+        "explain": "\"Kẹ̀kẹ́\" = Tricycle; bicycle.",
+        "explainFr": "« Kẹ̀kẹ́ » = Tricycle ; vélo."
+      },
+      {
+        "id": "yo-k5c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Motorbike taxi\" in Yoruba?",
+        "questionFr": "Comment dit-on « Moto-taxi » en yoruba ?",
+        "correctAnswer": "Ọkadà",
+        "options": [
+          "Ọkadà",
+          "Mọ́tò",
+          "Fẹsẹ̀ rìn",
+          "Kẹ̀kẹ́"
+        ],
+        "explain": "\"Ọkadà\" = Motorbike taxi.",
+        "explainFr": "« Ọkadà » = Moto-taxi."
+      },
+      {
+        "id": "yo-k5c1-q12",
+        "type": "type-answer",
+        "question": "Type \"Yellow minibus\" in Yoruba",
+        "questionFr": "Écris « Minibus jaune » en yoruba",
+        "correctAnswer": "Dánfó",
+        "explain": "\"Dánfó\" = the yellow minibuses of Lagos.",
+        "explainFr": "« Dánfó » = les minibus jaunes de Lagos."
+      },
+      {
+        "id": "yo-k5c1-q13",
+        "type": "multiple-choice",
+        "question": "Bísí: \"Màá fẹsẹ̀ rìn.\" How is she going?",
+        "questionFr": "Bísí : « Màá fẹsẹ̀ rìn. » Comment y va-t-elle ?",
+        "correctAnswer": "On foot",
+        "options": [
+          "On foot",
+          "By car",
+          "By bus",
+          "By motorbike"
+        ],
+        "correctAnswerFr": "À pied",
+        "optionsFr": [
+          "À pied",
+          "En voiture",
+          "En bus",
+          "En moto"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Màá fẹsẹ̀ rìn."
+        }
+      },
+      {
+        "id": "yo-k5c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car\" in Yoruba?",
+        "questionFr": "Comment dit-on « Voiture » en yoruba ?",
+        "correctAnswer": "Mọ́tò",
+        "options": [
+          "Fẹsẹ̀ rìn",
+          "Ọkọ̀",
+          "Dánfó",
+          "Mọ́tò"
+        ],
+        "explain": "\"Mọ́tò\" = Car.",
+        "explainFr": "« Mọ́tò » = Voiture."
+      },
+      {
+        "id": "yo-k5c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow minibus\" in Yoruba?",
+        "questionFr": "Comment dit-on « Minibus jaune » en yoruba ?",
+        "correctAnswer": "Dánfó",
+        "options": [
+          "Ọkadà",
+          "Ọkọ̀",
+          "Mọ́tò",
+          "Dánfó"
+        ],
+        "explain": "\"Dánfó\" = the yellow minibuses of Lagos.",
+        "explainFr": "« Dánfó » = les minibus jaunes de Lagos."
+      },
+      {
+        "id": "yo-k5c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Vehicle\" in Yoruba",
+        "questionFr": "Écris « Véhicule » en yoruba",
+        "correctAnswer": "Ọkọ̀",
+        "explain": "\"Ọkọ̀\" = Vehicle.",
+        "explainFr": "« Ọkọ̀ » = Véhicule."
+      },
+      {
+        "id": "yo-k5c1-q17",
+        "type": "multiple-choice",
+        "question": "A three-wheeled taxi is a...",
+        "questionFr": "Un taxi à trois roues est un...",
+        "correctAnswer": "Kẹ̀kẹ́",
+        "options": [
+          "Kẹ̀kẹ́",
+          "Dánfó",
+          "Ọkadà",
+          "Mọ́tò"
+        ]
+      },
+      {
+        "id": "yo-k5c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Motorbike taxi\" in Yoruba",
+        "questionFr": "Écris « Moto-taxi » en yoruba",
+        "correctAnswer": "Ọkadà",
+        "explain": "\"Ọkadà\" = Motorbike taxi.",
+        "explainFr": "« Ọkadà » = Moto-taxi."
+      },
+      {
+        "id": "yo-k5c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Vehicle\" in Yoruba?",
+        "questionFr": "Comment dit-on « Véhicule » en yoruba ?",
+        "correctAnswer": "Ọkọ̀",
+        "options": [
+          "Fẹsẹ̀ rìn",
+          "Ọkọ̀",
+          "Dánfó",
+          "Ọkadà"
+        ],
+        "explain": "\"Ọkọ̀\" = Vehicle.",
+        "explainFr": "« Ọkọ̀ » = Véhicule."
+      },
+      {
+        "id": "yo-k5c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Walk (on foot)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Marcher (à pied) » en yoruba ?",
+        "correctAnswer": "Fẹsẹ̀ rìn",
+        "options": [
+          "Kẹ̀kẹ́",
+          "Mọ́tò",
+          "Ọkọ̀",
+          "Fẹsẹ̀ rìn"
+        ],
+        "explain": "\"Fẹsẹ̀ rìn\" = Walk (on foot).",
+        "explainFr": "« Fẹsẹ̀ rìn » = Marcher (à pied)."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5c-2",
+    "stageId": "yoruba-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Jìnnà àti súnmọ́: far and near",
+    "titleFr": "Jìnnà àti súnmọ́ : loin et près",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5c2-q1",
+        "type": "multiple-choice",
+        "question": "A visitor asks \"Ṣé ọjà jìnnà?\" The market is close. You say:",
+        "questionFr": "Un visiteur demande « Ṣé ọjà jìnnà ? » Le marché est proche. Tu dis :",
+        "correctAnswer": "Rárá, ó súnmọ́",
+        "options": [
+          "Rárá, ó súnmọ́",
+          "Bẹ́ẹ̀ ni, ó jìnnà gan",
+          "Kò sí",
+          "Ó wọ́n jù"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ṣé ọjà jìnnà?",
+          "reply": "Ẹ ṣé!"
+        }
+      },
+      {
+        "id": "yo-k5c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Jìnnà\" mean?",
+        "questionFr": "Que veut dire « Jìnnà » ?",
+        "correctAnswer": "Be far",
+        "options": [
+          "Right",
+          "Left",
+          "Be far",
+          "Straight"
+        ],
+        "correctAnswerFr": "Être loin",
+        "optionsFr": [
+          "Droite",
+          "Gauche",
+          "Être loin",
+          "Tout droit"
+        ],
+        "explain": "\"Jìnnà\" = Be far.",
+        "explainFr": "« Jìnnà » = Être loin."
+      },
+      {
+        "id": "yo-k5c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Súnmọ́\" mean?",
+        "questionFr": "Que veut dire « Súnmọ́ » ?",
+        "correctAnswer": "Be near",
+        "options": [
+          "Be far",
+          "Straight",
+          "Be near",
+          "Right"
+        ],
+        "correctAnswerFr": "Être près",
+        "optionsFr": [
+          "Être loin",
+          "Tout droit",
+          "Être près",
+          "Droite"
+        ],
+        "explain": "\"Súnmọ́\" = Be near.",
+        "explainFr": "« Súnmọ́ » = Être près."
+      },
+      {
+        "id": "yo-k5c2-q4",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight on to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Ọjà súnmọ́, lọ tààrà."
+        }
+      },
+      {
+        "id": "yo-k5c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀nà\" mean?",
+        "questionFr": "Que veut dire « Ọ̀nà » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Straight",
+          "Left",
+          "Be far",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Tout droit",
+          "Gauche",
+          "Être loin",
+          "Route, chemin"
+        ],
+        "explain": "\"Ọ̀nà\" = Road, way.",
+        "explainFr": "« Ọ̀nà » = Route, chemin."
+      },
+      {
+        "id": "yo-k5c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀tún\" mean?",
+        "questionFr": "Que veut dire « Ọ̀tún » ?",
+        "correctAnswer": "Right",
+        "options": [
+          "Left",
+          "Be near",
+          "Road, way",
+          "Right"
+        ],
+        "correctAnswerFr": "Droite",
+        "optionsFr": [
+          "Gauche",
+          "Être près",
+          "Route, chemin",
+          "Droite"
+        ],
+        "explain": "\"Ọ̀tún\" = Right.",
+        "explainFr": "« Ọ̀tún » = Droite."
+      },
+      {
+        "id": "yo-k5c2-q7",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "School: right.",
+        "explainFr": "L'école : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Ilé-ìwé wà ní ọ̀tún."
+        }
+      },
+      {
+        "id": "yo-k5c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Òsì\" mean?",
+        "questionFr": "Que veut dire « Òsì » ?",
+        "correctAnswer": "Left",
+        "options": [
+          "Left",
+          "Right",
+          "Straight",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Gauche",
+        "optionsFr": [
+          "Gauche",
+          "Droite",
+          "Tout droit",
+          "Route, chemin"
+        ],
+        "explain": "\"Òsì\" = Left.",
+        "explainFr": "« Òsì » = Gauche."
+      },
+      {
+        "id": "yo-k5c2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Tààrà\" mean?",
+        "questionFr": "Que veut dire « Tààrà » ?",
+        "correctAnswer": "Straight",
+        "options": [
+          "Right",
+          "Be far",
+          "Left",
+          "Straight"
+        ],
+        "correctAnswerFr": "Tout droit",
+        "optionsFr": [
+          "Droite",
+          "Être loin",
+          "Gauche",
+          "Tout droit"
+        ],
+        "explain": "\"Tààrà\" = Straight.",
+        "explainFr": "« Tààrà » = Tout droit."
+      },
+      {
+        "id": "yo-k5c2-q10",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home: left.",
+        "explainFr": "La maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Ilé wà ní òsì."
+        }
+      },
+      {
+        "id": "yo-k5c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be far\" in Yoruba?",
+        "questionFr": "Comment dit-on « Être loin » en yoruba ?",
+        "correctAnswer": "Jìnnà",
+        "options": [
+          "Tààrà",
+          "Jìnnà",
+          "Ọ̀tún",
+          "Súnmọ́"
+        ],
+        "explain": "\"Jìnnà\" = Be far.",
+        "explainFr": "« Jìnnà » = Être loin."
+      },
+      {
+        "id": "yo-k5c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Be near\" in Yoruba",
+        "questionFr": "Écris « Être près » en yoruba",
+        "correctAnswer": "Súnmọ́",
+        "explain": "\"Súnmọ́\" = Be near.",
+        "explainFr": "« Súnmọ́ » = Être près."
+      },
+      {
+        "id": "yo-k5c2-q13",
+        "type": "multiple-choice",
+        "question": "Ìbàdàn is far from Lagos. Which word?",
+        "questionFr": "Ìbàdàn est loin de Lagos. Quel mot ?",
+        "correctAnswer": "Jìnnà",
+        "options": [
+          "Jìnnà",
+          "Súnmọ́",
+          "Tààrà",
+          "Gbóná"
+        ]
+      },
+      {
+        "id": "yo-k5c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Straight\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tout droit » en yoruba ?",
+        "correctAnswer": "Tààrà",
+        "options": [
+          "Tààrà",
+          "Ọ̀nà",
+          "Ọ̀tún",
+          "Súnmọ́"
+        ],
+        "explain": "\"Tààrà\" = Straight.",
+        "explainFr": "« Tààrà » = Tout droit."
+      },
+      {
+        "id": "yo-k5c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Yoruba?",
+        "questionFr": "Comment dit-on « Route, chemin » en yoruba ?",
+        "correctAnswer": "Ọ̀nà",
+        "options": [
+          "Tààrà",
+          "Jìnnà",
+          "Òsì",
+          "Ọ̀nà"
+        ],
+        "explain": "\"Ọ̀nà\" = Road, way.",
+        "explainFr": "« Ọ̀nà » = Route, chemin."
+      },
+      {
+        "id": "yo-k5c2-q16",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Kì í ṣe ọ̀nà yìí\" = it is not this way.",
+        "explainFr": "« Kì í ṣe ọ̀nà yìí » = ce n'est pas ce chemin.",
+        "place": {
+          "kind": "road",
+          "line": "Rárá, kì í ṣe ọ̀nà yìí. Padà sẹ́yìn."
+        }
+      },
+      {
+        "id": "yo-k5c2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Right\" in Yoruba?",
+        "questionFr": "Comment dit-on « Droite » en yoruba ?",
+        "correctAnswer": "Ọ̀tún",
+        "options": [
+          "Ọ̀tún",
+          "Súnmọ́",
+          "Ọ̀nà",
+          "Òsì"
+        ],
+        "explain": "\"Ọ̀tún\" = Right.",
+        "explainFr": "« Ọ̀tún » = Droite."
+      },
+      {
+        "id": "yo-k5c2-q18",
+        "type": "type-answer",
+        "question": "Type \"Be far\" in Yoruba",
+        "questionFr": "Écris « Être loin » en yoruba",
+        "correctAnswer": "Jìnnà",
+        "explain": "\"Jìnnà\" = Be far.",
+        "explainFr": "« Jìnnà » = Être loin."
+      },
+      {
+        "id": "yo-k5c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Left\" in Yoruba?",
+        "questionFr": "Comment dit-on « Gauche » en yoruba ?",
+        "correctAnswer": "Òsì",
+        "options": [
+          "Jìnnà",
+          "Òsì",
+          "Ọ̀tún",
+          "Tààrà"
+        ],
+        "explain": "\"Òsì\" = Left.",
+        "explainFr": "« Òsì » = Gauche."
+      },
+      {
+        "id": "yo-k5c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be near\" in Yoruba?",
+        "questionFr": "Comment dit-on « Être près » en yoruba ?",
+        "correctAnswer": "Súnmọ́",
+        "options": [
+          "Òsì",
+          "Súnmọ́",
+          "Ọ̀tún",
+          "Jìnnà"
+        ],
+        "explain": "\"Súnmọ́\" = Be near.",
+        "explainFr": "« Súnmọ́ » = Être près."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5c-3",
+    "stageId": "yoruba-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Dúró! On the bus",
+    "titleFr": "Dúró ! Dans le bus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5c3-q1",
+        "type": "multiple-choice",
+        "question": "You want the ọkadà to stop. What do you shout?",
+        "questionFr": "Tu veux que la moto s'arrête. Que cries-tu ?",
+        "correctAnswer": "Dúró!",
+        "options": [
+          "Dúró!",
+          "Lọ!",
+          "Jó!",
+          "Wá!"
+        ]
+      },
+      {
+        "id": "yo-k5c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dúró\" mean?",
+        "questionFr": "Que veut dire « Dúró » ?",
+        "correctAnswer": "Stop",
+        "options": [
+          "Get in, enter",
+          "Fare",
+          "Stop",
+          "Wait for me"
+        ],
+        "correctAnswerFr": "Arrête",
+        "optionsFr": [
+          "Monter, entrer",
+          "Prix du trajet",
+          "Arrête",
+          "Attends-moi"
+        ],
+        "explain": "\"Dúró\" = Stop.",
+        "explainFr": "« Dúró » = Arrête."
+      },
+      {
+        "id": "yo-k5c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dúró dè mí\" mean?",
+        "questionFr": "Que veut dire « Dúró dè mí » ?",
+        "correctAnswer": "Wait for me",
+        "options": [
+          "Wait for me",
+          "Quickly",
+          "Get in, enter",
+          "Get off"
+        ],
+        "correctAnswerFr": "Attends-moi",
+        "optionsFr": [
+          "Attends-moi",
+          "Vite",
+          "Monter, entrer",
+          "Descendre"
+        ],
+        "explain": "\"Dúró dè mí\" = Wait for me.",
+        "explainFr": "« Dúró dè mí » = Attends-moi."
+      },
+      {
+        "id": "yo-k5c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Owó ọkọ̀\" mean?",
+        "questionFr": "Que veut dire « Owó ọkọ̀ » ?",
+        "correctAnswer": "Fare",
+        "options": [
+          "Fare",
+          "Get in, enter",
+          "Wait for me",
+          "Stop"
+        ],
+        "correctAnswerFr": "Prix du trajet",
+        "optionsFr": [
+          "Prix du trajet",
+          "Monter, entrer",
+          "Attends-moi",
+          "Arrête"
+        ],
+        "explain": "\"Owó ọkọ̀\" = Fare.",
+        "explainFr": "« Owó ọkọ̀ » = Prix du trajet."
+      },
+      {
+        "id": "yo-k5c3-q5",
+        "type": "multiple-choice",
+        "question": "Túndé runs for the dánfó: \"Ẹ dúró dè mí!\" What does he want?",
+        "questionFr": "Túndé court vers le dánfó : « Ẹ dúró dè mí ! » Que veut-il ?",
+        "correctAnswer": "Wait for me!",
+        "options": [
+          "Wait for me!",
+          "Go faster!",
+          "Get off!",
+          "Turn left!"
+        ],
+        "correctAnswerFr": "Attendez-moi !",
+        "optionsFr": [
+          "Attendez-moi !",
+          "Plus vite !",
+          "Descendez !",
+          "Tournez à gauche !"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ẹ dúró dè mí!"
+        }
+      },
+      {
+        "id": "yo-k5c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bọ́lẹ̀\" mean?",
+        "questionFr": "Que veut dire « Bọ́lẹ̀ » ?",
+        "correctAnswer": "Get off",
+        "options": [
+          "Wait for me",
+          "Get in, enter",
+          "Quickly",
+          "Get off"
+        ],
+        "correctAnswerFr": "Descendre",
+        "optionsFr": [
+          "Attends-moi",
+          "Monter, entrer",
+          "Vite",
+          "Descendre"
+        ],
+        "explain": "\"Bọ́lẹ̀\" = Get off.",
+        "explainFr": "« Bọ́lẹ̀ » = Descendre."
+      },
+      {
+        "id": "yo-k5c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Wọlé\" mean?",
+        "questionFr": "Que veut dire « Wọlé » ?",
+        "correctAnswer": "Get in, enter",
+        "options": [
+          "Get in, enter",
+          "Stop",
+          "Quickly",
+          "Get off"
+        ],
+        "correctAnswerFr": "Monter, entrer",
+        "optionsFr": [
+          "Monter, entrer",
+          "Arrête",
+          "Vite",
+          "Descendre"
+        ],
+        "explain": "\"Wọlé\" = Get in, enter.",
+        "explainFr": "« Wọlé » = Monter, entrer."
+      },
+      {
+        "id": "yo-k5c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kíákíá\" mean?",
+        "questionFr": "Que veut dire « Kíákíá » ?",
+        "correctAnswer": "Quickly",
+        "options": [
+          "Fare",
+          "Quickly",
+          "Stop",
+          "Wait for me"
+        ],
+        "correctAnswerFr": "Vite",
+        "optionsFr": [
+          "Prix du trajet",
+          "Vite",
+          "Arrête",
+          "Attends-moi"
+        ],
+        "explain": "\"Kíákíá\" = Quickly.",
+        "explainFr": "« Kíákíá » = Vite."
+      },
+      {
+        "id": "yo-k5c3-q9",
+        "type": "multiple-choice",
+        "question": "The driver asks \"Owó ọkọ̀ dà?\" What does he want?",
+        "questionFr": "Le chauffeur demande « Owó ọkọ̀ dà ? » Que veut-il ?",
+        "correctAnswer": "The fare",
+        "options": [
+          "The fare",
+          "Your name",
+          "The time",
+          "A seat"
+        ],
+        "correctAnswerFr": "Le prix du trajet",
+        "optionsFr": [
+          "Le prix du trajet",
+          "Ton nom",
+          "L'heure",
+          "Une place"
+        ]
+      },
+      {
+        "id": "yo-k5c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop\" in Yoruba?",
+        "questionFr": "Comment dit-on « Arrête » en yoruba ?",
+        "correctAnswer": "Dúró",
+        "options": [
+          "Kíákíá",
+          "Owó ọkọ̀",
+          "Dúró",
+          "Bọ́lẹ̀"
+        ],
+        "explain": "\"Dúró\" = Stop.",
+        "explainFr": "« Dúró » = Arrête."
+      },
+      {
+        "id": "yo-k5c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get in, enter\" in Yoruba?",
+        "questionFr": "Comment dit-on « Monter, entrer » en yoruba ?",
+        "correctAnswer": "Wọlé",
+        "options": [
+          "Dúró dè mí",
+          "Owó ọkọ̀",
+          "Dúró",
+          "Wọlé"
+        ],
+        "explain": "\"Wọlé\" = Get in, enter.",
+        "explainFr": "« Wọlé » = Monter, entrer."
+      },
+      {
+        "id": "yo-k5c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get off\" in Yoruba?",
+        "questionFr": "Comment dit-on « Descendre » en yoruba ?",
+        "correctAnswer": "Bọ́lẹ̀",
+        "options": [
+          "Wọlé",
+          "Kíákíá",
+          "Dúró",
+          "Bọ́lẹ̀"
+        ],
+        "explain": "\"Bọ́lẹ̀\" = Get off.",
+        "explainFr": "« Bọ́lẹ̀ » = Descendre."
+      },
+      {
+        "id": "yo-k5c3-q13",
+        "type": "multiple-choice",
+        "question": "Túndé brought things for the shop and says: \"Owó ọkọ̀ jẹ́ ogún náírà.\" Pay with ₦10 notes.",
+        "questionFr": "Túndé a livré la boutique et dit : « Owó ọkọ̀ jẹ́ ogún náírà. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "Pay the ₦20 fare.",
+        "explainFr": "Paie le trajet de 20 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Owó ọkọ̀ jẹ́ ogún náírà.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k5c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prix du trajet » en yoruba ?",
+        "correctAnswer": "Owó ọkọ̀",
+        "options": [
+          "Kíákíá",
+          "Bọ́lẹ̀",
+          "Dúró dè mí",
+          "Owó ọkọ̀"
+        ],
+        "explain": "\"Owó ọkọ̀\" = Fare.",
+        "explainFr": "« Owó ọkọ̀ » = Prix du trajet."
+      },
+      {
+        "id": "yo-k5c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Quickly\" in Yoruba?",
+        "questionFr": "Comment dit-on « Vite » en yoruba ?",
+        "correctAnswer": "Kíákíá",
+        "options": [
+          "Wọlé",
+          "Kíákíá",
+          "Dúró dè mí",
+          "Owó ọkọ̀"
+        ],
+        "explain": "\"Kíákíá\" = Quickly.",
+        "explainFr": "« Kíákíá » = Vite."
+      },
+      {
+        "id": "yo-k5c3-q16",
+        "type": "type-answer",
+        "question": "Type \"Stop\" in Yoruba",
+        "questionFr": "Écris « Arrête » en yoruba",
+        "correctAnswer": "Dúró",
+        "explain": "\"Dúró\" = Stop.",
+        "explainFr": "« Dúró » = Arrête."
+      },
+      {
+        "id": "yo-k5c3-q17",
+        "type": "multiple-choice",
+        "question": "You are at the market. Tell the driver you get off here.",
+        "questionFr": "Tu es au marché. Dis au chauffeur que tu descends ici.",
+        "correctAnswer": "Mo fẹ́ bọ́lẹ̀ níbí",
+        "options": [
+          "Mo fẹ́ bọ́lẹ̀ níbí",
+          "Mo fẹ́ wọlé",
+          "Ẹ lọ kíákíá",
+          "Kò sí"
+        ]
+      },
+      {
+        "id": "yo-k5c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait for me\" in Yoruba?",
+        "questionFr": "Comment dit-on « Attends-moi » en yoruba ?",
+        "correctAnswer": "Dúró dè mí",
+        "options": [
+          "Kíákíá",
+          "Dúró dè mí",
+          "Bọ́lẹ̀",
+          "Dúró"
+        ],
+        "explain": "\"Dúró dè mí\" = Wait for me.",
+        "explainFr": "« Dúró dè mí » = Attends-moi."
+      },
+      {
+        "id": "yo-k5c3-q19",
+        "type": "type-answer",
+        "question": "Type \"Fare\" in Yoruba",
+        "questionFr": "Écris « Prix du trajet » en yoruba",
+        "correctAnswer": "Owó ọkọ̀",
+        "explain": "\"Owó ọkọ̀\" = Fare.",
+        "explainFr": "« Owó ọkọ̀ » = Prix du trajet."
+      },
+      {
+        "id": "yo-k5c3-q20",
+        "type": "type-answer",
+        "question": "Type \"Wait for me\" in Yoruba",
+        "questionFr": "Écris « Attends-moi » en yoruba",
+        "correctAnswer": "Dúró dè mí",
+        "explain": "\"Dúró dè mí\" = Wait for me.",
+        "explainFr": "« Dúró dè mí » = Attends-moi."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5c-4",
+    "stageId": "yoruba-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ìrìn àjò àlàáfíà: a safe journey",
+    "titleFr": "Ìrìn àjò àlàáfíà : bon voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5c4-q1",
+        "type": "multiple-choice",
+        "question": "Bísí is going to Ìbàdàn by dánfó. What do you say?",
+        "questionFr": "Bísí part pour Ìbàdàn en dánfó. Que lui dis-tu ?",
+        "correctAnswer": "Ìrìn àjò àlàáfíà o!",
+        "options": [
+          "Ìrìn àjò àlàáfíà o!",
+          "Ẹ kú ìrìn àjò!",
+          "Pẹ̀lẹ́!",
+          "Kò sí!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mò ń lọ sí Ìbàdàn!",
+          "wave": true,
+          "reply": "Ẹ ṣé!"
+        }
+      },
+      {
+        "id": "yo-k5c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ìrìn àjò\" mean?",
+        "questionFr": "Que veut dire « Ìrìn àjò » ?",
+        "correctAnswer": "Journey, trip",
+        "options": [
+          "Journey, trip",
+          "Welcome back from the trip",
+          "Come back, return",
+          "Safe journey!"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voyage",
+          "Bon retour de voyage",
+          "Revenir",
+          "Bon voyage !"
+        ],
+        "explain": "\"Ìrìn àjò\" = Journey, trip.",
+        "explainFr": "« Ìrìn àjò » = Voyage."
+      },
+      {
+        "id": "yo-k5c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Àlàáfíà\" mean?",
+        "questionFr": "Que veut dire « Àlàáfíà » ?",
+        "correctAnswer": "Peace, safety",
+        "options": [
+          "Journey, trip",
+          "Safe journey!",
+          "Peace, safety",
+          "Come back, return"
+        ],
+        "correctAnswerFr": "Paix, sécurité",
+        "optionsFr": [
+          "Voyage",
+          "Bon voyage !",
+          "Paix, sécurité",
+          "Revenir"
+        ],
+        "explain": "\"Àlàáfíà\" = Peace, safety.",
+        "explainFr": "« Àlàáfíà » = Paix, sécurité."
+      },
+      {
+        "id": "yo-k5c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ìrìn àjò àlàáfíà o!\" mean?",
+        "questionFr": "Que veut dire « Ìrìn àjò àlàáfíà o! » ?",
+        "correctAnswer": "Safe journey!",
+        "options": [
+          "Safe journey!",
+          "Peace, safety",
+          "Journey, trip",
+          "Come back, return"
+        ],
+        "correctAnswerFr": "Bon voyage !",
+        "optionsFr": [
+          "Bon voyage !",
+          "Paix, sécurité",
+          "Voyage",
+          "Revenir"
+        ],
+        "explain": "\"Ìrìn àjò àlàáfíà o!\" = Safe journey!",
+        "explainFr": "« Ìrìn àjò àlàáfíà o! » = Bon voyage !"
+      },
+      {
+        "id": "yo-k5c4-q5",
+        "type": "multiple-choice",
+        "question": "She comes back a week later. What do you say now?",
+        "questionFr": "Elle revient une semaine plus tard. Que dis-tu maintenant ?",
+        "correctAnswer": "Ẹ kú ìrìn àjò!",
+        "options": [
+          "Ẹ kú ìrìn àjò!",
+          "Ìrìn àjò àlàáfíà o!",
+          "Ó dàbọ̀!",
+          "Ẹ kú alẹ́!"
+        ],
+        "explain": "\"Ẹ kú ìrìn àjò\" = greetings on the journey: welcome back.",
+        "explainFr": "« Ẹ kú ìrìn àjò » = salut pour le voyage : bon retour."
+      },
+      {
+        "id": "yo-k5c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ kú ìrìn àjò\" mean?",
+        "questionFr": "Que veut dire « Ẹ kú ìrìn àjò » ?",
+        "correctAnswer": "Welcome back from the trip",
+        "options": [
+          "Peace, safety",
+          "Welcome back from the trip",
+          "Town",
+          "Come back, return"
+        ],
+        "correctAnswerFr": "Bon retour de voyage",
+        "optionsFr": [
+          "Paix, sécurité",
+          "Bon retour de voyage",
+          "Ville",
+          "Revenir"
+        ],
+        "explain": "\"Ẹ kú ìrìn àjò\" = Welcome back from the trip.",
+        "explainFr": "« Ẹ kú ìrìn àjò » = Bon retour de voyage."
+      },
+      {
+        "id": "yo-k5c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ìlú\" mean?",
+        "questionFr": "Que veut dire « Ìlú » ?",
+        "correctAnswer": "Town",
+        "options": [
+          "Come back, return",
+          "Journey, trip",
+          "Peace, safety",
+          "Town"
+        ],
+        "correctAnswerFr": "Ville",
+        "optionsFr": [
+          "Revenir",
+          "Voyage",
+          "Paix, sécurité",
+          "Ville"
+        ],
+        "explain": "\"Ìlú\" = Town.",
+        "explainFr": "« Ìlú » = Ville."
+      },
+      {
+        "id": "yo-k5c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Padà\" mean?",
+        "questionFr": "Que veut dire « Padà » ?",
+        "correctAnswer": "Come back, return",
+        "options": [
+          "Come back, return",
+          "Journey, trip",
+          "Town",
+          "Welcome back from the trip"
+        ],
+        "correctAnswerFr": "Revenir",
+        "optionsFr": [
+          "Revenir",
+          "Voyage",
+          "Ville",
+          "Bon retour de voyage"
+        ],
+        "explain": "\"Padà\" = Come back, return.",
+        "explainFr": "« Padà » = Revenir."
+      },
+      {
+        "id": "yo-k5c4-q9",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Walk Bísí home: left.",
+        "explainFr": "Raccompagne Bísí : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Mo ti padà! Ilé wà ní òsì."
+        }
+      },
+      {
+        "id": "yo-k5c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Peace, safety\" in Yoruba?",
+        "questionFr": "Comment dit-on « Paix, sécurité » en yoruba ?",
+        "correctAnswer": "Àlàáfíà",
+        "options": [
+          "Ìlú",
+          "Àlàáfíà",
+          "Ẹ kú ìrìn àjò",
+          "Ìrìn àjò"
+        ],
+        "explain": "\"Àlàáfíà\" = Peace, safety.",
+        "explainFr": "« Àlàáfíà » = Paix, sécurité."
+      },
+      {
+        "id": "yo-k5c4-q11",
+        "type": "type-answer",
+        "question": "Type \"Journey, trip\" in Yoruba",
+        "questionFr": "Écris « Voyage » en yoruba",
+        "correctAnswer": "Ìrìn àjò",
+        "explain": "\"Ìrìn àjò\" = Journey, trip.",
+        "explainFr": "« Ìrìn àjò » = Voyage."
+      },
+      {
+        "id": "yo-k5c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back from the trip\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bon retour de voyage » en yoruba ?",
+        "correctAnswer": "Ẹ kú ìrìn àjò",
+        "options": [
+          "Ìrìn àjò",
+          "Padà",
+          "Ẹ kú ìrìn àjò",
+          "Àlàáfíà"
+        ],
+        "explain": "\"Ẹ kú ìrìn àjò\" = Welcome back from the trip.",
+        "explainFr": "« Ẹ kú ìrìn àjò » = Bon retour de voyage."
+      },
+      {
+        "id": "yo-k5c4-q13",
+        "type": "multiple-choice",
+        "question": "What is \"àlàáfíà\"?",
+        "questionFr": "Que veut dire « àlàáfíà » ?",
+        "correctAnswer": "Peace, safety",
+        "options": [
+          "Peace, safety",
+          "A minibus",
+          "A fare",
+          "A town"
+        ],
+        "correctAnswerFr": "Paix, sécurité",
+        "optionsFr": [
+          "Paix, sécurité",
+          "Un minibus",
+          "Un trajet",
+          "Une ville"
+        ]
+      },
+      {
+        "id": "yo-k5c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey, trip\" in Yoruba?",
+        "questionFr": "Comment dit-on « Voyage » en yoruba ?",
+        "correctAnswer": "Ìrìn àjò",
+        "options": [
+          "Ìrìn àjò àlàáfíà o!",
+          "Padà",
+          "Ìrìn àjò",
+          "Ìlú"
+        ],
+        "explain": "\"Ìrìn àjò\" = Journey, trip.",
+        "explainFr": "« Ìrìn àjò » = Voyage."
+      },
+      {
+        "id": "yo-k5c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Town\" in Yoruba",
+        "questionFr": "Écris « Ville » en yoruba",
+        "correctAnswer": "Ìlú",
+        "explain": "\"Ìlú\" = Town.",
+        "explainFr": "« Ìlú » = Ville."
+      },
+      {
+        "id": "yo-k5c4-q16",
+        "type": "type-answer",
+        "question": "Type \"Come back, return\" in Yoruba",
+        "questionFr": "Écris « Revenir » en yoruba",
+        "correctAnswer": "Padà",
+        "explain": "\"Padà\" = Come back, return.",
+        "explainFr": "« Padà » = Revenir."
+      },
+      {
+        "id": "yo-k5c4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Safe journey!\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bon voyage ! » en yoruba ?",
+        "correctAnswer": "Ìrìn àjò àlàáfíà o!",
+        "options": [
+          "Ìrìn àjò àlàáfíà o!",
+          "Padà",
+          "Ẹ kú ìrìn àjò",
+          "Àlàáfíà"
+        ],
+        "explain": "\"Ìrìn àjò àlàáfíà o!\" = Safe journey!",
+        "explainFr": "« Ìrìn àjò àlàáfíà o! » = Bon voyage !"
+      },
+      {
+        "id": "yo-k5c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back, return\" in Yoruba?",
+        "questionFr": "Comment dit-on « Revenir » en yoruba ?",
+        "correctAnswer": "Padà",
+        "options": [
+          "Padà",
+          "Ìlú",
+          "Ìrìn àjò àlàáfíà o!",
+          "Ìrìn àjò"
+        ],
+        "explain": "\"Padà\" = Come back, return.",
+        "explainFr": "« Padà » = Revenir."
+      },
+      {
+        "id": "yo-k5c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ville » en yoruba ?",
+        "correctAnswer": "Ìlú",
+        "options": [
+          "Ìlú",
+          "Ìrìn àjò àlàáfíà o!",
+          "Padà",
+          "Ìrìn àjò"
+        ],
+        "explain": "\"Ìlú\" = Town.",
+        "explainFr": "« Ìlú » = Ville."
+      },
+      {
+        "id": "yo-k5c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Peace, safety\" in Yoruba",
+        "questionFr": "Écris « Paix, sécurité » en yoruba",
+        "correctAnswer": "Àlàáfíà",
+        "explain": "\"Àlàáfíà\" = Peace, safety.",
+        "explainFr": "« Àlàáfíà » = Paix, sécurité."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5c-5",
+    "stageId": "yoruba-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the travel chest",
+    "titleFr": "Révision : le coffre du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Motorbike taxi\" in Yoruba?",
+        "questionFr": "Comment dit-on « Moto-taxi » en yoruba ?",
+        "correctAnswer": "Ọkadà",
+        "options": [
+          "Ọkadà",
+          "Mọ́tò",
+          "Fẹsẹ̀ rìn",
+          "Kẹ̀kẹ́"
+        ],
+        "explain": "\"Ọkadà\" = Motorbike taxi.",
+        "explainFr": "« Ọkadà » = Moto-taxi."
+      },
+      {
+        "id": "yo-k5c5-q2",
+        "type": "type-answer",
+        "question": "Type \"Stop\" in Yoruba",
+        "questionFr": "Écris « Arrête » en yoruba",
+        "correctAnswer": "Dúró",
+        "explain": "\"Dúró\" = Stop.",
+        "explainFr": "« Dúró » = Arrête."
+      },
+      {
+        "id": "yo-k5c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Walk (on foot)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Marcher (à pied) » en yoruba ?",
+        "correctAnswer": "Fẹsẹ̀ rìn",
+        "options": [
+          "Kẹ̀kẹ́",
+          "Mọ́tò",
+          "Ọkọ̀",
+          "Fẹsẹ̀ rìn"
+        ],
+        "explain": "\"Fẹsẹ̀ rìn\" = Walk (on foot).",
+        "explainFr": "« Fẹsẹ̀ rìn » = Marcher (à pied)."
+      },
+      {
+        "id": "yo-k5c5-q4",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home: left.",
+        "explainFr": "La maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Ilé wà ní òsì."
+        }
+      },
+      {
+        "id": "yo-k5c5-q5",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Walk Bísí home: left.",
+        "explainFr": "Raccompagne Bísí : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Mo ti padà! Ilé wà ní òsì."
+        }
+      },
+      {
+        "id": "yo-k5c5-q6",
+        "type": "multiple-choice",
+        "question": "A three-wheeled taxi is a...",
+        "questionFr": "Un taxi à trois roues est un...",
+        "correctAnswer": "Kẹ̀kẹ́",
+        "options": [
+          "Kẹ̀kẹ́",
+          "Dánfó",
+          "Ọkadà",
+          "Mọ́tò"
+        ]
+      },
+      {
+        "id": "yo-k5c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Dúró dè mí\" mean?",
+        "questionFr": "Que veut dire « Dúró dè mí » ?",
+        "correctAnswer": "Wait for me",
+        "options": [
+          "Wait for me",
+          "Quickly",
+          "Get in, enter",
+          "Get off"
+        ],
+        "correctAnswerFr": "Attends-moi",
+        "optionsFr": [
+          "Attends-moi",
+          "Vite",
+          "Monter, entrer",
+          "Descendre"
+        ],
+        "explain": "\"Dúró dè mí\" = Wait for me.",
+        "explainFr": "« Dúró dè mí » = Attends-moi."
+      },
+      {
+        "id": "yo-k5c5-q8",
+        "type": "type-answer",
+        "question": "Type \"Motorbike taxi\" in Yoruba",
+        "questionFr": "Écris « Moto-taxi » en yoruba",
+        "correctAnswer": "Ọkadà",
+        "explain": "\"Ọkadà\" = Motorbike taxi.",
+        "explainFr": "« Ọkadà » = Moto-taxi."
+      },
+      {
+        "id": "yo-k5c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ kú ìrìn àjò\" mean?",
+        "questionFr": "Que veut dire « Ẹ kú ìrìn àjò » ?",
+        "correctAnswer": "Welcome back from the trip",
+        "options": [
+          "Peace, safety",
+          "Welcome back from the trip",
+          "Town",
+          "Come back, return"
+        ],
+        "correctAnswerFr": "Bon retour de voyage",
+        "optionsFr": [
+          "Paix, sécurité",
+          "Bon retour de voyage",
+          "Ville",
+          "Revenir"
+        ],
+        "explain": "\"Ẹ kú ìrìn àjò\" = Welcome back from the trip.",
+        "explainFr": "« Ẹ kú ìrìn àjò » = Bon retour de voyage."
+      },
+      {
+        "id": "yo-k5c5-q10",
+        "type": "multiple-choice",
+        "question": "You are at the market. Tell the driver you get off here.",
+        "questionFr": "Tu es au marché. Dis au chauffeur que tu descends ici.",
+        "correctAnswer": "Mo fẹ́ bọ́lẹ̀ níbí",
+        "options": [
+          "Mo fẹ́ bọ́lẹ̀ níbí",
+          "Mo fẹ́ wọlé",
+          "Ẹ lọ kíákíá",
+          "Kò sí"
+        ]
+      },
+      {
+        "id": "yo-k5c5-q11",
+        "type": "multiple-choice",
+        "question": "Túndé brought things for the shop and says: \"Owó ọkọ̀ jẹ́ ogún náírà.\" Pay with ₦10 notes.",
+        "questionFr": "Túndé a livré la boutique et dit : « Owó ọkọ̀ jẹ́ ogún náírà. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "Pay the ₦20 fare.",
+        "explainFr": "Paie le trajet de 20 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Owó ọkọ̀ jẹ́ ogún náírà.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k5c5-q12",
+        "type": "type-answer",
+        "question": "Type \"Come back, return\" in Yoruba",
+        "questionFr": "Écris « Revenir » en yoruba",
+        "correctAnswer": "Padà",
+        "explain": "\"Padà\" = Come back, return.",
+        "explainFr": "« Padà » = Revenir."
+      },
+      {
+        "id": "yo-k5c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Tààrà\" mean?",
+        "questionFr": "Que veut dire « Tààrà » ?",
+        "correctAnswer": "Straight",
+        "options": [
+          "Right",
+          "Be far",
+          "Left",
+          "Straight"
+        ],
+        "correctAnswerFr": "Tout droit",
+        "optionsFr": [
+          "Droite",
+          "Être loin",
+          "Gauche",
+          "Tout droit"
+        ],
+        "explain": "\"Tààrà\" = Straight.",
+        "explainFr": "« Tààrà » = Tout droit."
+      },
+      {
+        "id": "yo-k5c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Padà\" mean?",
+        "questionFr": "Que veut dire « Padà » ?",
+        "correctAnswer": "Come back, return",
+        "options": [
+          "Come back, return",
+          "Journey, trip",
+          "Town",
+          "Welcome back from the trip"
+        ],
+        "correctAnswerFr": "Revenir",
+        "optionsFr": [
+          "Revenir",
+          "Voyage",
+          "Ville",
+          "Bon retour de voyage"
+        ],
+        "explain": "\"Padà\" = Come back, return.",
+        "explainFr": "« Padà » = Revenir."
+      },
+      {
+        "id": "yo-k5c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Left\" in Yoruba?",
+        "questionFr": "Comment dit-on « Gauche » en yoruba ?",
+        "correctAnswer": "Òsì",
+        "options": [
+          "Jìnnà",
+          "Òsì",
+          "Ọ̀tún",
+          "Tààrà"
+        ],
+        "explain": "\"Òsì\" = Left.",
+        "explainFr": "« Òsì » = Gauche."
+      },
+      {
+        "id": "yo-k5c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Òsì\" mean?",
+        "questionFr": "Que veut dire « Òsì » ?",
+        "correctAnswer": "Left",
+        "options": [
+          "Left",
+          "Right",
+          "Straight",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Gauche",
+        "optionsFr": [
+          "Gauche",
+          "Droite",
+          "Tout droit",
+          "Route, chemin"
+        ],
+        "explain": "\"Òsì\" = Left.",
+        "explainFr": "« Òsì » = Gauche."
+      },
+      {
+        "id": "yo-k5c5-q17",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The bus stop is on the left.",
+        "explainFr": "L'arrêt est à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Ọkọ̀ wà ní apá òsì."
+        }
+      },
+      {
+        "id": "yo-k5c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀tún\" mean?",
+        "questionFr": "Que veut dire « Ọ̀tún » ?",
+        "correctAnswer": "Right",
+        "options": [
+          "Left",
+          "Be near",
+          "Road, way",
+          "Right"
+        ],
+        "correctAnswerFr": "Droite",
+        "optionsFr": [
+          "Gauche",
+          "Être près",
+          "Route, chemin",
+          "Droite"
+        ],
+        "explain": "\"Ọ̀tún\" = Right.",
+        "explainFr": "« Ọ̀tún » = Droite."
+      },
+      {
+        "id": "yo-k5c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Wọlé\" mean?",
+        "questionFr": "Que veut dire « Wọlé » ?",
+        "correctAnswer": "Get in, enter",
+        "options": [
+          "Get in, enter",
+          "Stop",
+          "Quickly",
+          "Get off"
+        ],
+        "correctAnswerFr": "Monter, entrer",
+        "optionsFr": [
+          "Monter, entrer",
+          "Arrête",
+          "Vite",
+          "Descendre"
+        ],
+        "explain": "\"Wọlé\" = Get in, enter.",
+        "explainFr": "« Wọlé » = Monter, entrer."
+      },
+      {
+        "id": "yo-k5c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Peace, safety\" in Yoruba?",
+        "questionFr": "Comment dit-on « Paix, sécurité » en yoruba ?",
+        "correctAnswer": "Àlàáfíà",
+        "options": [
+          "Ìlú",
+          "Àlàáfíà",
+          "Ẹ kú ìrìn àjò",
+          "Ìrìn àjò"
+        ],
+        "explain": "\"Àlàáfíà\" = Peace, safety.",
+        "explainFr": "« Àlàáfíà » = Paix, sécurité."
+      }
+    ]
+  },
+  {
+    "id": "yo-k5c-6",
+    "stageId": "yoruba-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Sí ọjà ńlá: to the big market",
+    "titleFr": "Sí ọjà ńlá : au grand marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5c6-q1",
+        "type": "multiple-choice",
+        "question": "You go with Túndé to the big Ọjà across town. It is far. What do you take?",
+        "questionFr": "Tu vas avec Túndé au grand Ọjà de l'autre côté de la ville. C'est loin. Que prends-tu ?",
+        "correctAnswer": "Dánfó",
+        "options": [
+          "Dánfó",
+          "Fẹsẹ̀ rìn",
+          "Àpò",
+          "Ìkòkò"
+        ]
+      },
+      {
+        "id": "yo-k5c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Jìnnà\" mean?",
+        "questionFr": "Que veut dire « Jìnnà » ?",
+        "correctAnswer": "Be far",
+        "options": [
+          "Right",
+          "Left",
+          "Be far",
+          "Straight"
+        ],
+        "correctAnswerFr": "Être loin",
+        "optionsFr": [
+          "Droite",
+          "Gauche",
+          "Être loin",
+          "Tout droit"
+        ],
+        "explain": "\"Jìnnà\" = Be far.",
+        "explainFr": "« Jìnnà » = Être loin."
+      },
+      {
+        "id": "yo-k5c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Quickly\" in Yoruba?",
+        "questionFr": "Comment dit-on « Vite » en yoruba ?",
+        "correctAnswer": "Kíákíá",
+        "options": [
+          "Wọlé",
+          "Kíákíá",
+          "Dúró dè mí",
+          "Owó ọkọ̀"
+        ],
+        "explain": "\"Kíákíá\" = Quickly.",
+        "explainFr": "« Kíákíá » = Vite."
+      },
+      {
+        "id": "yo-k5c6-q4",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Ibùdókọ̀\" = bus stop / motor park.",
+        "explainFr": "« Ibùdókọ̀ » = arrêt de bus / gare routière.",
+        "place": {
+          "kind": "road",
+          "line": "Ibùdókọ̀ wà ní ọ̀tún."
+        }
+      },
+      {
+        "id": "yo-k5c6-q5",
+        "type": "type-answer",
+        "question": "Type \"Be near\" in Yoruba",
+        "questionFr": "Écris « Être près » en yoruba",
+        "correctAnswer": "Súnmọ́",
+        "explain": "\"Súnmọ́\" = Be near.",
+        "explainFr": "« Súnmọ́ » = Être près."
+      },
+      {
+        "id": "yo-k5c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kíákíá\" mean?",
+        "questionFr": "Que veut dire « Kíákíá » ?",
+        "correctAnswer": "Quickly",
+        "options": [
+          "Fare",
+          "Quickly",
+          "Stop",
+          "Wait for me"
+        ],
+        "correctAnswerFr": "Vite",
+        "optionsFr": [
+          "Prix du trajet",
+          "Vite",
+          "Arrête",
+          "Attends-moi"
+        ],
+        "explain": "\"Kíákíá\" = Quickly.",
+        "explainFr": "« Kíákíá » = Vite."
+      },
+      {
+        "id": "yo-k5c6-q7",
+        "type": "multiple-choice",
+        "question": "The dánfó is leaving! Túndé shouts:",
+        "questionFr": "Le dánfó part ! Túndé crie :",
+        "correctAnswer": "Ẹ dúró dè wá!",
+        "options": [
+          "Ẹ dúró dè wá!",
+          "Ẹ lọ kíákíá!",
+          "Ẹ bọ́lẹ̀!",
+          "Ẹ ṣé!"
+        ],
+        "explain": "\"Dè wá\" = for us.",
+        "explainFr": "« Dè wá » = nous attendre."
+      },
+      {
+        "id": "yo-k5c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prix du trajet » en yoruba ?",
+        "correctAnswer": "Owó ọkọ̀",
+        "options": [
+          "Kíákíá",
+          "Bọ́lẹ̀",
+          "Dúró dè mí",
+          "Owó ọkọ̀"
+        ],
+        "explain": "\"Owó ọkọ̀\" = Fare.",
+        "explainFr": "« Owó ọkọ̀ » = Prix du trajet."
+      },
+      {
+        "id": "yo-k5c6-q9",
+        "type": "type-answer",
+        "question": "Type \"Wait for me\" in Yoruba",
+        "questionFr": "Écris « Attends-moi » en yoruba",
+        "correctAnswer": "Dúró dè mí",
+        "explain": "\"Dúró dè mí\" = Wait for me.",
+        "explainFr": "« Dúró dè mí » = Attends-moi."
+      },
+      {
+        "id": "yo-k5c6-q10",
+        "type": "multiple-choice",
+        "question": "Túndé brought things for the shop and says: \"Owó ọkọ̀ wa jẹ́ ogójì náírà.\" Pay with ₦10 notes.",
+        "questionFr": "Túndé a livré la boutique et dit : « Owó ọkọ̀ wa jẹ́ ogójì náírà. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Two fares: ₦40.",
+        "explainFr": "Deux trajets : 40 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Owó ọkọ̀ wa jẹ́ ogójì náírà.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k5c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Vehicle\" in Yoruba?",
+        "questionFr": "Comment dit-on « Véhicule » en yoruba ?",
+        "correctAnswer": "Ọkọ̀",
+        "options": [
+          "Fẹsẹ̀ rìn",
+          "Ọkọ̀",
+          "Dánfó",
+          "Ọkadà"
+        ],
+        "explain": "\"Ọkọ̀\" = Vehicle.",
+        "explainFr": "« Ọkọ̀ » = Véhicule."
+      },
+      {
+        "id": "yo-k5c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Òsì\" mean?",
+        "questionFr": "Que veut dire « Òsì » ?",
+        "correctAnswer": "Left",
+        "options": [
+          "Left",
+          "Right",
+          "Straight",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Gauche",
+        "optionsFr": [
+          "Gauche",
+          "Droite",
+          "Tout droit",
+          "Route, chemin"
+        ],
+        "explain": "\"Òsì\" = Left.",
+        "explainFr": "« Òsì » = Gauche."
+      },
+      {
+        "id": "yo-k5c6-q13",
+        "type": "multiple-choice",
+        "question": "At the market gate, tell the driver:",
+        "questionFr": "À la porte du marché, dis au chauffeur :",
+        "correctAnswer": "Mo fẹ́ bọ́lẹ̀ níbí",
+        "options": [
+          "Mo fẹ́ bọ́lẹ̀ níbí",
+          "Mo fẹ́ wọlé",
+          "Ẹ kú àbọ̀",
+          "Ó jìnnà"
+        ]
+      },
+      {
+        "id": "yo-k5c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Mọ́tò\" mean?",
+        "questionFr": "Que veut dire « Mọ́tò » ?",
+        "correctAnswer": "Car",
+        "options": [
+          "Motorbike taxi",
+          "Vehicle",
+          "Tricycle; bicycle",
+          "Car"
+        ],
+        "correctAnswerFr": "Voiture",
+        "optionsFr": [
+          "Moto-taxi",
+          "Véhicule",
+          "Tricycle ; vélo",
+          "Voiture"
+        ],
+        "explain": "\"Mọ́tò\" = Car.",
+        "explainFr": "« Mọ́tò » = Voiture."
+      },
+      {
+        "id": "yo-k5c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ọkọ̀\" mean?",
+        "questionFr": "Que veut dire « Ọkọ̀ » ?",
+        "correctAnswer": "Vehicle",
+        "options": [
+          "Yellow minibus",
+          "Tricycle; bicycle",
+          "Vehicle",
+          "Walk (on foot)"
+        ],
+        "correctAnswerFr": "Véhicule",
+        "optionsFr": [
+          "Minibus jaune",
+          "Tricycle ; vélo",
+          "Véhicule",
+          "Marcher (à pied)"
+        ],
+        "explain": "\"Ọkọ̀\" = Vehicle.",
+        "explainFr": "« Ọkọ̀ » = Véhicule."
+      },
+      {
+        "id": "yo-k5c6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Ẹ kú ọjà! Mo fẹ́ fìlà.\"",
+        "questionFr": "Fais ce que demande Túndé : « Ẹ kú ọjà! Mo fẹ́ fìlà. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "Túndé buys a cap.",
+        "explainFr": "Túndé achète un bonnet.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ẹ kú ọjà! Mo fẹ́ fìlà.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k5c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Bọ́lẹ̀\" mean?",
+        "questionFr": "Que veut dire « Bọ́lẹ̀ » ?",
+        "correctAnswer": "Get off",
+        "options": [
+          "Wait for me",
+          "Get in, enter",
+          "Quickly",
+          "Get off"
+        ],
+        "correctAnswerFr": "Descendre",
+        "optionsFr": [
+          "Attends-moi",
+          "Monter, entrer",
+          "Vite",
+          "Descendre"
+        ],
+        "explain": "\"Bọ́lẹ̀\" = Get off.",
+        "explainFr": "« Bọ́lẹ̀ » = Descendre."
+      },
+      {
+        "id": "yo-k5c6-q18",
+        "type": "multiple-choice",
+        "question": "A three-wheeled taxi is a...",
+        "questionFr": "Un taxi à trois roues est un...",
+        "correctAnswer": "Kẹ̀kẹ́",
+        "options": [
+          "Kẹ̀kẹ́",
+          "Dánfó",
+          "Ọkadà",
+          "Mọ́tò"
+        ]
+      },
+      {
+        "id": "yo-k5c6-q19",
+        "type": "multiple-choice",
+        "question": "Back home, Màámi greets you:",
+        "questionFr": "De retour, Màámi vous accueille :",
+        "correctAnswer": "Ẹ kú ìrìn àjò!",
+        "options": [
+          "Ẹ kú ìrìn àjò!",
+          "Ìrìn àjò àlàáfíà!",
+          "Ẹ kú ọjà!",
+          "Ẹ jọ̀ọ́ ná!"
+        ]
+      },
+      {
+        "id": "yo-k5c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ìrìn àjò àlàáfíà o!\" mean?",
+        "questionFr": "Que veut dire « Ìrìn àjò àlàáfíà o! » ?",
+        "correctAnswer": "Safe journey!",
+        "options": [
+          "Safe journey!",
+          "Peace, safety",
+          "Journey, trip",
+          "Come back, return"
+        ],
+        "correctAnswerFr": "Bon voyage !",
+        "optionsFr": [
+          "Bon voyage !",
+          "Paix, sécurité",
+          "Voyage",
+          "Revenir"
+        ],
+        "explain": "\"Ìrìn àjò àlàáfíà o!\" = Safe journey!",
+        "explainFr": "« Ìrìn àjò àlàáfíà o! » = Bon voyage !"
+      }
+    ]
+  },
+  {
+    "id": "yo-k5c-7",
+    "stageId": "yoruba-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò ìrìn àjò: the travel test",
+    "titleFr": "Ìdánwò ìrìn àjò : l'épreuve du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k5c7-q1",
+        "type": "multiple-choice",
+        "question": "The travel test. The okada driver goes too far. You shout:",
+        "questionFr": "L'épreuve du voyage. Le conducteur de moto va trop loin. Tu cries :",
+        "correctAnswer": "Dúró! Mo fẹ́ bọ́lẹ̀.",
+        "options": [
+          "Dúró! Mo fẹ́ bọ́lẹ̀.",
+          "Lọ kíákíá!",
+          "Ẹ kú àbọ̀!",
+          "Ìrìn àjò àlàáfíà!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ìdánwò ni!",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k5c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Yoruba?",
+        "questionFr": "Comment dit-on « Route, chemin » en yoruba ?",
+        "correctAnswer": "Ọ̀nà",
+        "options": [
+          "Tààrà",
+          "Jìnnà",
+          "Òsì",
+          "Ọ̀nà"
+        ],
+        "explain": "\"Ọ̀nà\" = Road, way.",
+        "explainFr": "« Ọ̀nà » = Route, chemin."
+      },
+      {
+        "id": "yo-k5c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car\" in Yoruba?",
+        "questionFr": "Comment dit-on « Voiture » en yoruba ?",
+        "correctAnswer": "Mọ́tò",
+        "options": [
+          "Fẹsẹ̀ rìn",
+          "Ọkọ̀",
+          "Dánfó",
+          "Mọ́tò"
+        ],
+        "explain": "\"Mọ́tò\" = Car.",
+        "explainFr": "« Mọ́tò » = Voiture."
+      },
+      {
+        "id": "yo-k5c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Kíákíá\" mean?",
+        "questionFr": "Que veut dire « Kíákíá » ?",
+        "correctAnswer": "Quickly",
+        "options": [
+          "Fare",
+          "Quickly",
+          "Stop",
+          "Wait for me"
+        ],
+        "correctAnswerFr": "Vite",
+        "optionsFr": [
+          "Prix du trajet",
+          "Vite",
+          "Arrête",
+          "Attends-moi"
+        ],
+        "explain": "\"Kíákíá\" = Quickly.",
+        "explainFr": "« Kíákíá » = Vite."
+      },
+      {
+        "id": "yo-k5c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Fẹsẹ̀ rìn\" mean?",
+        "questionFr": "Que veut dire « Fẹsẹ̀ rìn » ?",
+        "correctAnswer": "Walk (on foot)",
+        "options": [
+          "Motorbike taxi",
+          "Tricycle; bicycle",
+          "Walk (on foot)",
+          "Yellow minibus"
+        ],
+        "correctAnswerFr": "Marcher (à pied)",
+        "optionsFr": [
+          "Moto-taxi",
+          "Tricycle ; vélo",
+          "Marcher (à pied)",
+          "Minibus jaune"
+        ],
+        "explain": "\"Fẹsẹ̀ rìn\" = Walk (on foot).",
+        "explainFr": "« Fẹsẹ̀ rìn » = Marcher (à pied)."
+      },
+      {
+        "id": "yo-k5c7-m5",
+        "type": "type-answer",
+        "question": "Type \"Peace, safety\" in Yoruba",
+        "questionFr": "Écris « Paix, sécurité » en yoruba",
+        "correctAnswer": "Àlàáfíà",
+        "explain": "\"Àlàáfíà\" = Peace, safety.",
+        "explainFr": "« Àlàáfíà » = Paix, sécurité."
+      },
+      {
+        "id": "yo-k5c7-m6",
+        "type": "type-answer",
+        "question": "Type \"Come back, return\" in Yoruba",
+        "questionFr": "Écris « Revenir » en yoruba",
+        "correctAnswer": "Padà",
+        "explain": "\"Padà\" = Come back, return.",
+        "explainFr": "« Padà » = Revenir."
+      },
+      {
+        "id": "yo-k5c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get off\" in Yoruba?",
+        "questionFr": "Comment dit-on « Descendre » en yoruba ?",
+        "correctAnswer": "Bọ́lẹ̀",
+        "options": [
+          "Wọlé",
+          "Kíákíá",
+          "Dúró",
+          "Bọ́lẹ̀"
+        ],
+        "explain": "\"Bọ́lẹ̀\" = Get off.",
+        "explainFr": "« Bọ́lẹ̀ » = Descendre."
+      },
+      {
+        "id": "yo-k5c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀nà\" mean?",
+        "questionFr": "Que veut dire « Ọ̀nà » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Straight",
+          "Left",
+          "Be far",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Tout droit",
+          "Gauche",
+          "Être loin",
+          "Route, chemin"
+        ],
+        "explain": "\"Ọ̀nà\" = Road, way.",
+        "explainFr": "« Ọ̀nà » = Route, chemin."
+      },
+      {
+        "id": "yo-k5c7-m9",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Ibùdókọ̀\" = bus stop / motor park.",
+        "explainFr": "« Ibùdókọ̀ » = arrêt de bus / gare routière.",
+        "place": {
+          "kind": "road",
+          "line": "Ibùdókọ̀ wà ní ọ̀tún."
+        }
+      },
+      {
+        "id": "yo-k5c7-m10",
+        "type": "multiple-choice",
+        "question": "Ìbàdàn is far from Lagos. Which word?",
+        "questionFr": "Ìbàdàn est loin de Lagos. Quel mot ?",
+        "correctAnswer": "Jìnnà",
+        "options": [
+          "Jìnnà",
+          "Súnmọ́",
+          "Tààrà",
+          "Gbóná"
+        ]
+      },
+      {
+        "id": "yo-k5c7-m11",
+        "type": "type-answer",
+        "question": "Type \"Journey, trip\" in Yoruba",
+        "questionFr": "Écris « Voyage » en yoruba",
+        "correctAnswer": "Ìrìn àjò",
+        "explain": "\"Ìrìn àjò\" = Journey, trip.",
+        "explainFr": "« Ìrìn àjò » = Voyage."
+      },
+      {
+        "id": "yo-k5c7-m12",
+        "type": "multiple-choice",
+        "question": "You want the ọkadà to stop. What do you shout?",
+        "questionFr": "Tu veux que la moto s'arrête. Que cries-tu ?",
+        "correctAnswer": "Dúró!",
+        "options": [
+          "Dúró!",
+          "Lọ!",
+          "Jó!",
+          "Wá!"
+        ]
+      },
+      {
+        "id": "yo-k5c7-m13",
+        "type": "multiple-choice",
+        "question": "Túndé brought things for the shop and says: \"Owó ọkọ̀ wa jẹ́ ogójì náírà.\" Pay with ₦10 notes.",
+        "questionFr": "Túndé a livré la boutique et dit : « Owó ọkọ̀ wa jẹ́ ogójì náírà. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Two fares: ₦40.",
+        "explainFr": "Deux trajets : 40 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Owó ọkọ̀ wa jẹ́ ogójì náírà.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k5c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back, return\" in Yoruba?",
+        "questionFr": "Comment dit-on « Revenir » en yoruba ?",
+        "correctAnswer": "Padà",
+        "options": [
+          "Padà",
+          "Ìlú",
+          "Ìrìn àjò àlàáfíà o!",
+          "Ìrìn àjò"
+        ],
+        "explain": "\"Padà\" = Come back, return.",
+        "explainFr": "« Padà » = Revenir."
+      },
+      {
+        "id": "yo-k5c7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Motorbike taxi\" in Yoruba?",
+        "questionFr": "Comment dit-on « Moto-taxi » en yoruba ?",
+        "correctAnswer": "Ọkadà",
+        "options": [
+          "Ọkadà",
+          "Mọ́tò",
+          "Fẹsẹ̀ rìn",
+          "Kẹ̀kẹ́"
+        ],
+        "explain": "\"Ọkadà\" = Motorbike taxi.",
+        "explainFr": "« Ọkadà » = Moto-taxi."
+      },
+      {
+        "id": "yo-k5c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be far\" in Yoruba?",
+        "questionFr": "Comment dit-on « Être loin » en yoruba ?",
+        "correctAnswer": "Jìnnà",
+        "options": [
+          "Tààrà",
+          "Jìnnà",
+          "Ọ̀tún",
+          "Súnmọ́"
+        ],
+        "explain": "\"Jìnnà\" = Be far.",
+        "explainFr": "« Jìnnà » = Être loin."
+      },
+      {
+        "id": "yo-k5c7-m17",
+        "type": "multiple-choice",
+        "question": "The yellow minibus is called...",
+        "questionFr": "Le minibus jaune s'appelle...",
+        "correctAnswer": "Dánfó",
+        "options": [
+          "Dánfó",
+          "Kẹ̀kẹ́",
+          "Mọ́tò",
+          "Ọkadà"
+        ]
+      },
+      {
+        "id": "yo-k5c7-m18",
+        "type": "type-answer",
+        "question": "Type \"Stop\" in Yoruba",
+        "questionFr": "Écris « Arrête » en yoruba",
+        "correctAnswer": "Dúró",
+        "explain": "\"Dúró\" = Stop.",
+        "explainFr": "« Dúró » = Arrête."
+      },
+      {
+        "id": "yo-k5c7-q20",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí: \"O mọ ìlú yìí dáadáa!\" What do you know?",
+        "questionFr": "Olóyè Àjàyí : « O mọ ìlú yìí dáadáa ! » Que connais-tu ?",
+        "correctAnswer": "This town, well",
+        "options": [
+          "This town, well",
+          "Every proverb",
+          "Every song",
+          "Every price"
+        ],
+        "correctAnswerFr": "Bien cette ville",
+        "optionsFr": [
+          "Bien cette ville",
+          "Tous les proverbes",
+          "Toutes les chansons",
+          "Tous les prix"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "O mọ ìlú yìí dáadáa!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-5
   // <<< new course end
   // (old 'Basic Greetings', 'Please & Thank You', 'Apologies & Forgiveness', 'Welcome & Hospitality', 'Making Polite Requests'
   //  and 'Polite Speech Review' removed 12/11: the new stages 1-2 teach them; git history has them)
