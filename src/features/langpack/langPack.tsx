@@ -81,11 +81,13 @@ export const IGBO_PACK: LangPack = {
 };
 
 // ── Yoruba (12/11, notes/yoruba-plan.md; art/blender/yoruba_people.py + yoruba_scene.py) ─────────────────────────
-// Numbers (art/YORUBA_RESEARCH.md): 11-14 add to ten (-lá), 15-19 take away from twenty (... dín lógún). NEEDS review.
+// Numbers (art/YORUBA_RESEARCH.md): the forms used WITH things (iṣu méjì = two yams, náírà mẹ́wàá = ten naira), which
+// is what the counting and price steps show. Counting aloud uses other forms (ọ̀kan, èjì, ẹ̀ta ...; stage 3).
+// 11-14 add to ten (-lá), 15-19 take away from twenty (... dín lógún). NEEDS native review.
 const YO_NUM: Record<number, string> = {
-  1: 'ọ̀kan', 2: 'èjì', 3: 'ẹ̀ta', 4: 'ẹ̀rin', 5: 'àrún', 6: 'ẹ̀fà', 7: 'èje', 8: 'ẹ̀jọ', 9: 'ẹ̀sán', 10: 'ẹ̀wá',
-  11: 'ọ̀kanlá', 12: 'èjìlá', 13: 'ẹ̀tàlá', 14: 'ẹ̀rìnlá', 15: 'ẹ̀ẹ́dógún', 16: 'ẹ̀rìndínlógún', 17: 'ẹ̀tàdínlógún',
-  18: 'èjìdínlógún', 19: 'ọ̀kàndínlógún', 20: 'ogún', 30: 'ọgbọ̀n', 40: 'ogójì', 50: 'àádọ́ta', 100: 'ọgọ́rùn-ún',
+  1: 'kan', 2: 'méjì', 3: 'mẹ́ta', 4: 'mẹ́rin', 5: 'márùn-ún', 6: 'mẹ́fà', 7: 'méje', 8: 'mẹ́jọ', 9: 'mẹ́sàn-án', 10: 'mẹ́wàá',
+  11: 'mọ́kànlá', 12: 'méjìlá', 13: 'mẹ́tàlá', 14: 'mẹ́rìnlá', 15: 'márùn-úndínlógún', 16: 'mẹ́rìndínlógún', 17: 'mẹ́tàdínlógún',
+  18: 'méjìdínlógún', 19: 'mọ́kàndínlógún', 20: 'ogún', 30: 'ọgbọ̀n', 40: 'ogójì', 50: 'àádọ́ta', 100: 'ọgọ́rùn-ún',
 };
 export const yorubaNumber = (n: number) => YO_NUM[n] ?? String(n);
 

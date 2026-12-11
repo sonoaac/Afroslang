@@ -8586,7 +8586,8310 @@ export const yorubaLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-1
+  // >>> stage-2 (art/lessons/yoruba_stage2.py)
+  {
+    "id": "yo-k2a-1",
+    "stageId": "yoruba-stage-2",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ẹ kú àbọ̀ sí Ààfin: welcome to the palace",
+    "titleFr": "Ẹ kú àbọ̀ sí Ààfin : bienvenue au palais",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2a1-q1",
+        "type": "multiple-choice",
+        "question": "Bísí meets you at the palace gate. What does she say?",
+        "questionFr": "Bísí t'accueille à la porte du palais. Que dit-elle ?",
+        "correctAnswer": "Welcome to the palace",
+        "options": [
+          "Welcome to the palace",
+          "Goodbye, my friend",
+          "Where is the market?",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Bienvenue au palais",
+        "optionsFr": [
+          "Bienvenue au palais",
+          "Au revoir, mon ami",
+          "Où est le marché ?",
+          "Assieds-toi"
+        ],
+        "explain": "\"Ẹ kú àbọ̀ sí Ààfin\" = welcome to the palace: sí = to. The Ààfin is where the Ọba (king) lives and the chiefs meet.",
+        "explainFr": "« Ẹ kú àbọ̀ sí Ààfin » = bienvenue au palais : sí = à. L'Ààfin est la maison de l'Ọba (le roi), où se réunissent les chefs.",
+        "talk": {
+          "who": "ada",
+          "line": "Ẹ kú àbọ̀ sí Ààfin!",
+          "wave": true,
+          "reply": "Ẹ ṣé!"
+        }
+      },
+      {
+        "id": "yo-k2a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ààfin\" mean?",
+        "questionFr": "Que veut dire « Ààfin » ?",
+        "correctAnswer": "Palace",
+        "options": [
+          "Palace",
+          "Come in",
+          "King",
+          "Guest, visitor"
+        ],
+        "correctAnswerFr": "Palais",
+        "optionsFr": [
+          "Palais",
+          "Entrez",
+          "Roi",
+          "Invité, visiteur"
+        ],
+        "explain": "\"Ààfin\" = Palace.",
+        "explainFr": "« Ààfin » = Palais."
+      },
+      {
+        "id": "yo-k2a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ọba\" mean?",
+        "questionFr": "Que veut dire « Ọba » ?",
+        "correctAnswer": "King",
+        "options": [
+          "King",
+          "Come in",
+          "Guest, visitor",
+          "Sit down (polite)"
+        ],
+        "correctAnswerFr": "Roi",
+        "optionsFr": [
+          "Roi",
+          "Entrez",
+          "Invité, visiteur",
+          "Asseyez-vous"
+        ],
+        "explain": "\"Ọba\" = King.",
+        "explainFr": "« Ọba » = Roi."
+      },
+      {
+        "id": "yo-k2a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Ẹ wọlé. Jókòó.\"",
+        "questionFr": "Fais ce que dit Bísí : « Ẹ wọlé. Jókòó. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Bísí lets you in and asks you to sit.",
+        "explainFr": "Bísí te fait entrer et te demande de t'asseoir.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ wọlé. Jókòó.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k2a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ wọlé\" mean?",
+        "questionFr": "Que veut dire « Ẹ wọlé » ?",
+        "correctAnswer": "Come in",
+        "options": [
+          "Welcome",
+          "King",
+          "Thank you (polite)",
+          "Come in"
+        ],
+        "correctAnswerFr": "Entrez",
+        "optionsFr": [
+          "Bienvenue",
+          "Roi",
+          "Merci (poli)",
+          "Entrez"
+        ],
+        "explain": "\"Ẹ wọlé\" = come in (polite): wọlé = enter.",
+        "explainFr": "« Ẹ wọlé » = entrez (poli) : wọlé = entrer."
+      },
+      {
+        "id": "yo-k2a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ jókòó\" mean?",
+        "questionFr": "Que veut dire « Ẹ jókòó » ?",
+        "correctAnswer": "Sit down (polite)",
+        "options": [
+          "King",
+          "Welcome",
+          "Come in",
+          "Sit down (polite)"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "Roi",
+          "Bienvenue",
+          "Entrez",
+          "Asseyez-vous"
+        ],
+        "explain": "\"Ẹ jókòó\" = Sit down (polite).",
+        "explainFr": "« Ẹ jókòó » = Asseyez-vous."
+      },
+      {
+        "id": "yo-k2a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Àlejò\" mean?",
+        "questionFr": "Que veut dire « Àlejò » ?",
+        "correctAnswer": "Guest, visitor",
+        "options": [
+          "Guest, visitor",
+          "Sit down (polite)",
+          "King",
+          "Come in"
+        ],
+        "correctAnswerFr": "Invité, visiteur",
+        "optionsFr": [
+          "Invité, visiteur",
+          "Asseyez-vous",
+          "Roi",
+          "Entrez"
+        ],
+        "explain": "\"Àlejò\" = Guest, visitor.",
+        "explainFr": "« Àlejò » = Invité, visiteur."
+      },
+      {
+        "id": "yo-k2a1-q8",
+        "type": "multiple-choice",
+        "question": "Who lives in the Ààfin?",
+        "questionFr": "Qui habite l'Ààfin ?",
+        "correctAnswer": "The king",
+        "options": [
+          "The king",
+          "The market women",
+          "The school teacher",
+          "Nobody"
+        ],
+        "correctAnswerFr": "L'Ọba, le roi",
+        "optionsFr": [
+          "L'Ọba, le roi",
+          "Les commerçantes",
+          "L'instituteur",
+          "Personne"
+        ]
+      },
+      {
+        "id": "yo-k2a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ kú àbọ̀\" mean?",
+        "questionFr": "Que veut dire « Ẹ kú àbọ̀ » ?",
+        "correctAnswer": "Welcome",
+        "options": [
+          "Palace",
+          "Sit down (polite)",
+          "Welcome",
+          "Guest, visitor"
+        ],
+        "correctAnswerFr": "Bienvenue",
+        "optionsFr": [
+          "Palais",
+          "Asseyez-vous",
+          "Bienvenue",
+          "Invité, visiteur"
+        ],
+        "explain": "\"Ẹ kú àbọ̀\" = Welcome.",
+        "explainFr": "« Ẹ kú àbọ̀ » = Bienvenue."
+      },
+      {
+        "id": "yo-k2a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ ṣé\" mean?",
+        "questionFr": "Que veut dire « Ẹ ṣé » ?",
+        "correctAnswer": "Thank you (polite)",
+        "options": [
+          "Welcome",
+          "Thank you (polite)",
+          "Sit down (polite)",
+          "Guest, visitor"
+        ],
+        "correctAnswerFr": "Merci (poli)",
+        "optionsFr": [
+          "Bienvenue",
+          "Merci (poli)",
+          "Asseyez-vous",
+          "Invité, visiteur"
+        ],
+        "explain": "\"Ẹ ṣé\" = Thank you (polite).",
+        "explainFr": "« Ẹ ṣé » = Merci (poli)."
+      },
+      {
+        "id": "yo-k2a1-q11",
+        "type": "multiple-choice",
+        "question": "The chief welcomes you, his guest. What do you answer?",
+        "questionFr": "Le chef accueille son invité. Que réponds-tu ?",
+        "correctAnswer": "Ẹ ṣé, sà",
+        "options": [
+          "Ẹ ṣé, sà",
+          "O ṣé",
+          "Káàbọ̀",
+          "Ó dàárọ̀"
+        ],
+        "explain": "To the chief: polite \"Ẹ ṣé\" + \"sà\" (sir).",
+        "explainFr": "Au chef : « Ẹ ṣé » poli + « sà » (monsieur).",
+        "talk": {
+          "who": "elder",
+          "line": "Ẹ kú àbọ̀, àlejò mi!",
+          "wave": true,
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k2a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"King\" in Yoruba?",
+        "questionFr": "Comment dit-on « Roi » en yoruba ?",
+        "correctAnswer": "Ọba",
+        "options": [
+          "Ẹ kú àbọ̀",
+          "Ọba",
+          "Ẹ wọlé",
+          "Ẹ ṣé"
+        ],
+        "explain": "\"Ọba\" = King.",
+        "explainFr": "« Ọba » = Roi."
+      },
+      {
+        "id": "yo-k2a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you (polite)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Merci (poli) » en yoruba ?",
+        "correctAnswer": "Ẹ ṣé",
+        "options": [
+          "Ẹ ṣé",
+          "Ẹ kú àbọ̀",
+          "Ẹ wọlé",
+          "Ààfin"
+        ],
+        "explain": "\"Ẹ ṣé\" = Thank you (polite).",
+        "explainFr": "« Ẹ ṣé » = Merci (poli)."
+      },
+      {
+        "id": "yo-k2a1-q14",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Wá síbí, ọmọ mi.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Wá síbí, ọmọ mi. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "The chief calls you to him.",
+        "explainFr": "Le chef t'appelle.",
+        "act": {
+          "scene": "obi",
+          "line": "Wá síbí, ọmọ mi.",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "yo-k2a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come in\" in Yoruba?",
+        "questionFr": "Comment dit-on « Entrez » en yoruba ?",
+        "correctAnswer": "Ẹ wọlé",
+        "options": [
+          "Ọba",
+          "Ààfin",
+          "Ẹ kú àbọ̀",
+          "Ẹ wọlé"
+        ],
+        "explain": "\"Ẹ wọlé\" = come in (polite): wọlé = enter.",
+        "explainFr": "« Ẹ wọlé » = entrez (poli) : wọlé = entrer."
+      },
+      {
+        "id": "yo-k2a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (polite)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en yoruba ?",
+        "correctAnswer": "Ẹ jókòó",
+        "options": [
+          "Ọba",
+          "Ẹ jókòó",
+          "Ẹ kú àbọ̀",
+          "Ẹ wọlé"
+        ],
+        "explain": "\"Ẹ jókòó\" = Sit down (polite).",
+        "explainFr": "« Ẹ jókòó » = Asseyez-vous."
+      },
+      {
+        "id": "yo-k2a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Ẹ jọ̀ọ́, gbé omi wá fún àlejò.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Ẹ jọ̀ọ́, gbé omi wá fún àlejò. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Water for the guest: the first thing a Yoruba host offers.",
+        "explainFr": "De l'eau pour l'invité : la première chose qu'on offre.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jọ̀ọ́, gbé omi wá fún àlejò.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k2a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guest, visitor\" in Yoruba?",
+        "questionFr": "Comment dit-on « Invité, visiteur » en yoruba ?",
+        "correctAnswer": "Àlejò",
+        "options": [
+          "Ọba",
+          "Ẹ kú àbọ̀",
+          "Àlejò",
+          "Ẹ ṣé"
+        ],
+        "explain": "\"Àlejò\" = Guest, visitor.",
+        "explainFr": "« Àlejò » = Invité, visiteur."
+      },
+      {
+        "id": "yo-k2a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bienvenue » en yoruba ?",
+        "correctAnswer": "Ẹ kú àbọ̀",
+        "options": [
+          "Ẹ ṣé",
+          "Ààfin",
+          "Ẹ jókòó",
+          "Ẹ kú àbọ̀"
+        ],
+        "explain": "\"Ẹ kú àbọ̀\" = Welcome.",
+        "explainFr": "« Ẹ kú àbọ̀ » = Bienvenue."
+      },
+      {
+        "id": "yo-k2a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Palace\" in Yoruba?",
+        "questionFr": "Comment dit-on « Palais » en yoruba ?",
+        "correctAnswer": "Ààfin",
+        "options": [
+          "Ààfin",
+          "Ẹ wọlé",
+          "Ẹ kú àbọ̀",
+          "Àlejò"
+        ],
+        "explain": "\"Ààfin\" = Palace.",
+        "explainFr": "« Ààfin » = Palais."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2a-2",
+    "stageId": "yoruba-stage-2",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ẹ jọ̀ọ́ àti Ẹ ṣé: please and thank you",
+    "titleFr": "Ẹ jọ̀ọ́ àti Ẹ ṣé : s'il vous plaît et merci",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2a2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ jọ̀ọ́\" mean?",
+        "questionFr": "Que veut dire « Ẹ jọ̀ọ́ » ?",
+        "correctAnswer": "Please (polite)",
+        "options": [
+          "Give me",
+          "Please (polite)",
+          "Take it",
+          "Yam"
+        ],
+        "correctAnswerFr": "S'il vous plaît",
+        "optionsFr": [
+          "Donne-moi",
+          "S'il vous plaît",
+          "Prends",
+          "Igname"
+        ],
+        "explain": "\"Ẹ jọ̀ọ́\" = Please (polite).",
+        "explainFr": "« Ẹ jọ̀ọ́ » = S'il vous plaît."
+      },
+      {
+        "id": "yo-k2a2-q2",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Ẹ jọ̀ọ́, gbé omi wá.\"",
+        "questionFr": "Fais ce que dit Túndé : « Ẹ jọ̀ọ́, gbé omi wá. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Apporte l'igname"
+        ],
+        "explain": "\"Gbé omi wá\" = bring water.",
+        "explainFr": "« Gbé omi wá » = apporte de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jọ̀ọ́, gbé omi wá.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k2a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ ṣé púpọ̀\" mean?",
+        "questionFr": "Que veut dire « Ẹ ṣé púpọ̀ » ?",
+        "correctAnswer": "Thank you very much",
+        "options": [
+          "Take it",
+          "Thank you very much",
+          "Please (polite)",
+          "You're welcome"
+        ],
+        "correctAnswerFr": "Merci beaucoup",
+        "optionsFr": [
+          "Prends",
+          "Merci beaucoup",
+          "S'il vous plaît",
+          "De rien"
+        ],
+        "explain": "\"Púpọ̀\" = much, a lot.",
+        "explainFr": "« Púpọ̀ » = beaucoup."
+      },
+      {
+        "id": "yo-k2a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kò tọ́pẹ́\" mean?",
+        "questionFr": "Que veut dire « Kò tọ́pẹ́ » ?",
+        "correctAnswer": "You're welcome",
+        "options": [
+          "Thank you very much",
+          "Please (polite)",
+          "You're welcome",
+          "Water"
+        ],
+        "correctAnswerFr": "De rien",
+        "optionsFr": [
+          "Merci beaucoup",
+          "S'il vous plaît",
+          "De rien",
+          "Eau"
+        ],
+        "explain": "\"Kò tọ́pẹ́\" = it is not worth thanks: the answer to Ẹ ṣé.",
+        "explainFr": "« Kò tọ́pẹ́ » = ça ne vaut pas un merci : la réponse à Ẹ ṣé."
+      },
+      {
+        "id": "yo-k2a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Jọ̀ọ́, gbé iṣu wá.\"",
+        "questionFr": "Fais ce que dit Túndé : « Jọ̀ọ́, gbé iṣu wá. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Bring water",
+          "Take the yam",
+          "Bring the yam",
+          "Dance"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Apporte l'igname",
+          "Danse"
+        ],
+        "explain": "\"Iṣu\" = yam. Gbé ... wá = bring.",
+        "explainFr": "« Iṣu » = igname. Gbé ... wá = apporter.",
+        "act": {
+          "scene": "obi",
+          "line": "Jọ̀ọ́, gbé iṣu wá.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k2a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Fún mi\" mean?",
+        "questionFr": "Que veut dire « Fún mi » ?",
+        "correctAnswer": "Give me",
+        "options": [
+          "Give me",
+          "Please (polite)",
+          "Thank you very much",
+          "Water"
+        ],
+        "correctAnswerFr": "Donne-moi",
+        "optionsFr": [
+          "Donne-moi",
+          "S'il vous plaît",
+          "Merci beaucoup",
+          "Eau"
+        ],
+        "explain": "\"Fún mi\" = Give me.",
+        "explainFr": "« Fún mi » = Donne-moi."
+      },
+      {
+        "id": "yo-k2a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Gbà\" mean?",
+        "questionFr": "Que veut dire « Gbà » ?",
+        "correctAnswer": "Take it",
+        "options": [
+          "You're welcome",
+          "Water",
+          "Take it",
+          "Yam"
+        ],
+        "correctAnswerFr": "Prends",
+        "optionsFr": [
+          "De rien",
+          "Eau",
+          "Prends",
+          "Igname"
+        ],
+        "explain": "\"Gbà\" = Take it.",
+        "explainFr": "« Gbà » = Prends."
+      },
+      {
+        "id": "yo-k2a2-q8",
+        "type": "multiple-choice",
+        "question": "Túndé thanks you: \"Ẹ ṣé púpọ̀!\" What do you answer?",
+        "questionFr": "Túndé te remercie : « Ẹ ṣé púpọ̀ ! » Que réponds-tu ?",
+        "correctAnswer": "Kò tọ́pẹ́",
+        "options": [
+          "Kò tọ́pẹ́",
+          "Má bínú",
+          "Ó dàbọ̀",
+          "Ẹ jọ̀ọ́"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ẹ ṣé púpọ̀!",
+          "wave": true,
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k2a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Iṣu\" mean?",
+        "questionFr": "Que veut dire « Iṣu » ?",
+        "correctAnswer": "Yam",
+        "options": [
+          "Thank you very much",
+          "Yam",
+          "Water",
+          "Take it"
+        ],
+        "correctAnswerFr": "Igname",
+        "optionsFr": [
+          "Merci beaucoup",
+          "Igname",
+          "Eau",
+          "Prends"
+        ],
+        "explain": "\"Iṣu\" = Yam.",
+        "explainFr": "« Iṣu » = Igname."
+      },
+      {
+        "id": "yo-k2a2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Omi\" mean?",
+        "questionFr": "Que veut dire « Omi » ?",
+        "correctAnswer": "Water",
+        "options": [
+          "Yam",
+          "Thank you very much",
+          "Water",
+          "Give me"
+        ],
+        "correctAnswerFr": "Eau",
+        "optionsFr": [
+          "Igname",
+          "Merci beaucoup",
+          "Eau",
+          "Donne-moi"
+        ],
+        "explain": "\"Omi\" = Water.",
+        "explainFr": "« Omi » = Eau."
+      },
+      {
+        "id": "yo-k2a2-q11",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Gbà iṣu yìí.\"",
+        "questionFr": "Fais ce que dit Túndé : « Gbà iṣu yìí. »",
+        "correctAnswer": "Take the yam",
+        "options": [
+          "Bring water",
+          "Take the yam",
+          "Bring the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Prends l'igname",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Apporte l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Gbà\" = take (it is offered to you). \"Yìí\" = this.",
+        "explainFr": "« Gbà » = prends (on te l'offre). « Yìí » = ce, cette.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbà iṣu yìí.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "yam"
+            ]
+          }
+        }
+      },
+      {
+        "id": "yo-k2a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam\" in Yoruba?",
+        "questionFr": "Comment dit-on « Igname » en yoruba ?",
+        "correctAnswer": "Iṣu",
+        "options": [
+          "Kò tọ́pẹ́",
+          "Iṣu",
+          "Gbà",
+          "Fún mi"
+        ],
+        "explain": "\"Iṣu\" = Yam.",
+        "explainFr": "« Iṣu » = Igname."
+      },
+      {
+        "id": "yo-k2a2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Water\" in Yoruba?",
+        "questionFr": "Comment dit-on « Eau » en yoruba ?",
+        "correctAnswer": "Omi",
+        "options": [
+          "Iṣu",
+          "Kò tọ́pẹ́",
+          "Omi",
+          "Gbà"
+        ],
+        "explain": "\"Omi\" = Water.",
+        "explainFr": "« Omi » = Eau."
+      },
+      {
+        "id": "yo-k2a2-q14",
+        "type": "multiple-choice",
+        "question": "Which word makes a request polite?",
+        "questionFr": "Quel mot rend une demande polie ?",
+        "correctAnswer": "Ẹ jọ̀ọ́",
+        "options": [
+          "Ẹ jọ̀ọ́",
+          "Má bínú",
+          "Rárá",
+          "Bẹ́ẹ̀ ni"
+        ]
+      },
+      {
+        "id": "yo-k2a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you very much\" in Yoruba?",
+        "questionFr": "Comment dit-on « Merci beaucoup » en yoruba ?",
+        "correctAnswer": "Ẹ ṣé púpọ̀",
+        "options": [
+          "Ẹ jọ̀ọ́",
+          "Ẹ ṣé púpọ̀",
+          "Gbà",
+          "Fún mi"
+        ],
+        "explain": "\"Púpọ̀\" = much, a lot.",
+        "explainFr": "« Púpọ̀ » = beaucoup."
+      },
+      {
+        "id": "yo-k2a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take it\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prends » en yoruba ?",
+        "correctAnswer": "Gbà",
+        "options": [
+          "Fún mi",
+          "Iṣu",
+          "Omi",
+          "Gbà"
+        ],
+        "explain": "\"Gbà\" = Take it.",
+        "explainFr": "« Gbà » = Prends."
+      },
+      {
+        "id": "yo-k2a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me\" in Yoruba?",
+        "questionFr": "Comment dit-on « Donne-moi » en yoruba ?",
+        "correctAnswer": "Fún mi",
+        "options": [
+          "Omi",
+          "Fún mi",
+          "Ẹ ṣé púpọ̀",
+          "Kò tọ́pẹ́"
+        ],
+        "explain": "\"Fún mi\" = Give me.",
+        "explainFr": "« Fún mi » = Donne-moi."
+      },
+      {
+        "id": "yo-k2a2-q18",
+        "type": "type-answer",
+        "question": "Answer the chief's \"Ẹ ṣé\": you are welcome.",
+        "questionFr": "Réponds au « Ẹ ṣé » du chef : de rien.",
+        "correctAnswer": "Kò tọ́pẹ́",
+        "talk": {
+          "who": "elder",
+          "line": "Ẹ ṣé, ọmọ mi.",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k2a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"You're welcome\" in Yoruba?",
+        "questionFr": "Comment dit-on « De rien » en yoruba ?",
+        "correctAnswer": "Kò tọ́pẹ́",
+        "options": [
+          "Iṣu",
+          "Fún mi",
+          "Gbà",
+          "Kò tọ́pẹ́"
+        ],
+        "explain": "\"Kò tọ́pẹ́\" = it is not worth thanks: the answer to Ẹ ṣé.",
+        "explainFr": "« Kò tọ́pẹ́ » = ça ne vaut pas un merci : la réponse à Ẹ ṣé."
+      },
+      {
+        "id": "yo-k2a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Please (polite)\" in Yoruba?",
+        "questionFr": "Comment dit-on « S'il vous plaît » en yoruba ?",
+        "correctAnswer": "Ẹ jọ̀ọ́",
+        "options": [
+          "Gbà",
+          "Ẹ jọ̀ọ́",
+          "Iṣu",
+          "Omi"
+        ],
+        "explain": "\"Ẹ jọ̀ọ́\" = Please (polite).",
+        "explainFr": "« Ẹ jọ̀ọ́ » = S'il vous plaît."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2a-3",
+    "stageId": "yoruba-stage-2",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Pẹ̀lẹ́ àti Ẹ má bínú: saying sorry",
+    "titleFr": "Pẹ̀lẹ́ àti Ẹ má bínú : dire pardon",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2a3-q1",
+        "type": "multiple-choice",
+        "question": "Bísí trips and her basket falls. What do you say to her?",
+        "questionFr": "Bísí trébuche et son panier tombe. Que lui dis-tu ?",
+        "correctAnswer": "Pẹ̀lẹ́",
+        "options": [
+          "Pẹ̀lẹ́",
+          "Ẹ ṣé",
+          "Káàbọ̀",
+          "Ó dàárọ̀"
+        ],
+        "explain": "Pẹ̀lẹ́ = sorry (for what happened to you).",
+        "explainFr": "Pẹ̀lẹ́ = désolé (pour ce qui t'arrive).",
+        "talk": {
+          "who": "ada",
+          "line": "Apẹ̀rẹ̀ mi ṣubú!",
+          "reply": "Ẹ ṣé!"
+        }
+      },
+      {
+        "id": "yo-k2a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ má bínú\" mean?",
+        "questionFr": "Que veut dire « Ẹ má bínú » ?",
+        "correctAnswer": "Sorry (polite)",
+        "options": [
+          "Fall",
+          "It's all right",
+          "Sorry (polite)",
+          "Sorry (for your trouble)"
+        ],
+        "correctAnswerFr": "Pardon (poli)",
+        "optionsFr": [
+          "Tomber",
+          "Ce n'est rien",
+          "Pardon (poli)",
+          "Désolé (pour toi)"
+        ],
+        "explain": "\"Ẹ má bínú\" = Sorry (polite).",
+        "explainFr": "« Ẹ má bínú » = Pardon (poli)."
+      },
+      {
+        "id": "yo-k2a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Pẹ̀lẹ́\" mean?",
+        "questionFr": "Que veut dire « Pẹ̀lẹ́ » ?",
+        "correctAnswer": "Sorry (for your trouble)",
+        "options": [
+          "Basket",
+          "Sorry (polite)",
+          "Sorry (for your trouble)",
+          "Fall"
+        ],
+        "correctAnswerFr": "Désolé (pour toi)",
+        "optionsFr": [
+          "Panier",
+          "Pardon (poli)",
+          "Désolé (pour toi)",
+          "Tomber"
+        ],
+        "explain": "\"Pẹ̀lẹ́\" = sorry when something happened to someone: a fall, a long day. It is not \"I did wrong\".",
+        "explainFr": "« Pẹ̀lẹ́ » = désolé pour ce qui t'arrive : une chute, une longue journée. Ce n'est pas « j'ai eu tort »."
+      },
+      {
+        "id": "yo-k2a3-q4",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Jọ̀ọ́, gbé apẹ̀rẹ̀ mi.\"",
+        "questionFr": "Fais ce que dit Bísí : « Jọ̀ọ́, gbé apẹ̀rẹ̀ mi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "Help her: pick up the basket.",
+        "explainFr": "Aide-la : ramasse le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Jọ̀ọ́, gbé apẹ̀rẹ̀ mi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k2a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kò burú\" mean?",
+        "questionFr": "Que veut dire « Kò burú » ?",
+        "correctAnswer": "It's all right",
+        "options": [
+          "Foot, leg",
+          "Fall",
+          "Basket",
+          "It's all right"
+        ],
+        "correctAnswerFr": "Ce n'est rien",
+        "optionsFr": [
+          "Pied, jambe",
+          "Tomber",
+          "Panier",
+          "Ce n'est rien"
+        ],
+        "explain": "\"Kò burú\" = it is not bad.",
+        "explainFr": "« Kò burú » = ce n'est pas grave."
+      },
+      {
+        "id": "yo-k2a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣubú\" mean?",
+        "questionFr": "Que veut dire « Ṣubú » ?",
+        "correctAnswer": "Fall",
+        "options": [
+          "Sorry (polite)",
+          "Orange",
+          "Fall",
+          "Foot, leg"
+        ],
+        "correctAnswerFr": "Tomber",
+        "optionsFr": [
+          "Pardon (poli)",
+          "Orange",
+          "Tomber",
+          "Pied, jambe"
+        ],
+        "explain": "\"Ṣubú\" = Fall.",
+        "explainFr": "« Ṣubú » = Tomber."
+      },
+      {
+        "id": "yo-k2a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Apẹ̀rẹ̀\" mean?",
+        "questionFr": "Que veut dire « Apẹ̀rẹ̀ » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Foot, leg",
+          "Fall",
+          "Sorry (for your trouble)",
+          "Basket"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Pied, jambe",
+          "Tomber",
+          "Désolé (pour toi)",
+          "Panier"
+        ],
+        "explain": "\"Apẹ̀rẹ̀\" = Basket.",
+        "explainFr": "« Apẹ̀rẹ̀ » = Panier."
+      },
+      {
+        "id": "yo-k2a3-q8",
+        "type": "multiple-choice",
+        "question": "You step on the chief's foot. What do you say?",
+        "questionFr": "Tu marches sur le pied du chef. Que dis-tu ?",
+        "correctAnswer": "Ẹ má bínú, sà",
+        "options": [
+          "Ẹ má bínú, sà",
+          "Pẹ̀lẹ́",
+          "O ṣé",
+          "Kò tọ́pẹ́"
+        ],
+        "explain": "It was YOUR fault: \"Ẹ má bínú\" (don't be angry). \"Pẹ̀lẹ́\" is for someone else's trouble.",
+        "explainFr": "C'est TA faute : « Ẹ má bínú » (ne vous fâchez pas). « Pẹ̀lẹ́ » est pour le malheur des autres."
+      },
+      {
+        "id": "yo-k2a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹsẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ẹsẹ̀ » ?",
+        "correctAnswer": "Foot, leg",
+        "options": [
+          "Sorry (for your trouble)",
+          "Foot, leg",
+          "Sorry (polite)",
+          "Orange"
+        ],
+        "correctAnswerFr": "Pied, jambe",
+        "optionsFr": [
+          "Désolé (pour toi)",
+          "Pied, jambe",
+          "Pardon (poli)",
+          "Orange"
+        ],
+        "explain": "\"Ẹsẹ̀\" = Foot, leg.",
+        "explainFr": "« Ẹsẹ̀ » = Pied, jambe."
+      },
+      {
+        "id": "yo-k2a3-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ọsàn\" mean?",
+        "questionFr": "Que veut dire « Ọsàn » ?",
+        "correctAnswer": "Orange",
+        "options": [
+          "Orange",
+          "Basket",
+          "Foot, leg",
+          "It's all right"
+        ],
+        "correctAnswerFr": "Orange",
+        "optionsFr": [
+          "Orange",
+          "Panier",
+          "Pied, jambe",
+          "Ce n'est rien"
+        ],
+        "explain": "\"Ọsàn\" = Orange.",
+        "explainFr": "« Ọsàn » = Orange."
+      },
+      {
+        "id": "yo-k2a3-q11",
+        "type": "multiple-choice",
+        "question": "The chief smiles and answers. What does he mean?",
+        "questionFr": "Le chef sourit et répond. Que veut-il dire ?",
+        "correctAnswer": "It's all right",
+        "options": [
+          "It's all right",
+          "Go away",
+          "Thank you",
+          "Come here"
+        ],
+        "correctAnswerFr": "Ce n'est rien",
+        "optionsFr": [
+          "Ce n'est rien",
+          "Va-t'en",
+          "Merci",
+          "Viens ici"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Kò burú, ọmọ mi.",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k2a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Foot, leg\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pied, jambe » en yoruba ?",
+        "correctAnswer": "Ẹsẹ̀",
+        "options": [
+          "Ṣubú",
+          "Apẹ̀rẹ̀",
+          "Ẹsẹ̀",
+          "Ọsàn"
+        ],
+        "explain": "\"Ẹsẹ̀\" = Foot, leg.",
+        "explainFr": "« Ẹsẹ̀ » = Pied, jambe."
+      },
+      {
+        "id": "yo-k2a3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Yoruba?",
+        "questionFr": "Comment dit-on « Panier » en yoruba ?",
+        "correctAnswer": "Apẹ̀rẹ̀",
+        "options": [
+          "Pẹ̀lẹ́",
+          "Apẹ̀rẹ̀",
+          "Ẹ má bínú",
+          "Ṣubú"
+        ],
+        "explain": "\"Apẹ̀rẹ̀\" = Basket.",
+        "explainFr": "« Apẹ̀rẹ̀ » = Panier."
+      },
+      {
+        "id": "yo-k2a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It's all right\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ce n'est rien » en yoruba ?",
+        "correctAnswer": "Kò burú",
+        "options": [
+          "Kò burú",
+          "Ẹ má bínú",
+          "Apẹ̀rẹ̀",
+          "Ọsàn"
+        ],
+        "explain": "\"Kò burú\" = it is not bad.",
+        "explainFr": "« Kò burú » = ce n'est pas grave."
+      },
+      {
+        "id": "yo-k2a3-q15",
+        "type": "multiple-choice",
+        "question": "Túndé comes back tired from the farm. What do you tell him?",
+        "questionFr": "Túndé rentre fatigué de la ferme. Que lui dis-tu ?",
+        "correctAnswer": "Pẹ̀lẹ́ o!",
+        "options": [
+          "Pẹ̀lẹ́ o!",
+          "Ẹ má bínú!",
+          "Kò tọ́pẹ́!",
+          "Ó dàbọ̀!"
+        ],
+        "explain": "\"Ó rẹ̀ mí\" = I am tired. Pẹ̀lẹ́ o = sorry, take it easy.",
+        "explainFr": "« Ó rẹ̀ mí » = je suis fatigué. Pẹ̀lẹ́ o = courage, repose-toi.",
+        "talk": {
+          "who": "ugo",
+          "line": "Mo dé. Ó rẹ̀ mí!",
+          "reply": "Ẹ ṣé!"
+        }
+      },
+      {
+        "id": "yo-k2a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fall\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tomber » en yoruba ?",
+        "correctAnswer": "Ṣubú",
+        "options": [
+          "Kò burú",
+          "Apẹ̀rẹ̀",
+          "Ẹsẹ̀",
+          "Ṣubú"
+        ],
+        "explain": "\"Ṣubú\" = Fall.",
+        "explainFr": "« Ṣubú » = Tomber."
+      },
+      {
+        "id": "yo-k2a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry (for your trouble)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Désolé (pour toi) » en yoruba ?",
+        "correctAnswer": "Pẹ̀lẹ́",
+        "options": [
+          "Ẹsẹ̀",
+          "Pẹ̀lẹ́",
+          "Ṣubú",
+          "Ẹ má bínú"
+        ],
+        "explain": "\"Pẹ̀lẹ́\" = sorry when something happened to someone: a fall, a long day. It is not \"I did wrong\".",
+        "explainFr": "« Pẹ̀lẹ́ » = désolé pour ce qui t'arrive : une chute, une longue journée. Ce n'est pas « j'ai eu tort »."
+      },
+      {
+        "id": "yo-k2a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry (polite)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pardon (poli) » en yoruba ?",
+        "correctAnswer": "Ẹ má bínú",
+        "options": [
+          "Ẹ má bínú",
+          "Apẹ̀rẹ̀",
+          "Ṣubú",
+          "Ọsàn"
+        ],
+        "explain": "\"Ẹ má bínú\" = Sorry (polite).",
+        "explainFr": "« Ẹ má bínú » = Pardon (poli)."
+      },
+      {
+        "id": "yo-k2a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Orange\" in Yoruba?",
+        "questionFr": "Comment dit-on « Orange » en yoruba ?",
+        "correctAnswer": "Ọsàn",
+        "options": [
+          "Ṣubú",
+          "Ọsàn",
+          "Apẹ̀rẹ̀",
+          "Kò burú"
+        ],
+        "explain": "\"Ọsàn\" = Orange.",
+        "explainFr": "« Ọsàn » = Orange."
+      },
+      {
+        "id": "yo-k2a3-q20",
+        "type": "type-answer",
+        "question": "Type \"Sorry (polite)\" in Yoruba",
+        "questionFr": "Écris « Pardon (poli) » en yoruba",
+        "correctAnswer": "Ẹ má bínú",
+        "explain": "\"Ẹ má bínú\" = Sorry (polite).",
+        "explainFr": "« Ẹ má bínú » = Pardon (poli)."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2a-4",
+    "stageId": "yoruba-stage-2",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ìlù Kúnlé: Kúnlé's drum",
+    "titleFr": "Ìlù Kúnlé : le tambour de Kúnlé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2a4-q1",
+        "type": "multiple-choice",
+        "question": "Kúnlé arrives with his talking drum. What does he say?",
+        "questionFr": "Kúnlé arrive avec son tambour parlant. Que dit-il ?",
+        "correctAnswer": "Let's dance!",
+        "options": [
+          "Let's dance!",
+          "Let's eat!",
+          "Let's sleep!",
+          "Let's go home!"
+        ],
+        "correctAnswerFr": "Dansons !",
+        "optionsFr": [
+          "Dansons !",
+          "Mangeons !",
+          "Dormons !",
+          "Rentrons !"
+        ],
+        "explain": "\"Ẹ jẹ́ ká jó\" = let us dance. His drum is the dùndún, the talking drum: it can copy the tones of Yoruba words!",
+        "explainFr": "« Ẹ jẹ́ ká jó » = dansons. Son tambour est le dùndún, le tambour parlant : il imite les tons du yoruba !",
+        "talk": {
+          "who": "obinna",
+          "line": "Ẹ jẹ́ ká jó!",
+          "wave": true,
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k2a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ìlù\" mean?",
+        "questionFr": "Que veut dire « Ìlù » ?",
+        "correctAnswer": "Drum",
+        "options": [
+          "Right side",
+          "Left side",
+          "Drum",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Tambour",
+        "optionsFr": [
+          "Côté droit",
+          "Côté gauche",
+          "Tambour",
+          "Lève-toi"
+        ],
+        "explain": "\"Ìlù\" = Drum.",
+        "explainFr": "« Ìlù » = Tambour."
+      },
+      {
+        "id": "yo-k2a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Jó\" mean?",
+        "questionFr": "Que veut dire « Jó » ?",
+        "correctAnswer": "Dance",
+        "options": [
+          "Right side",
+          "Dance",
+          "Drum",
+          "Beat the drum"
+        ],
+        "correctAnswerFr": "Danser",
+        "optionsFr": [
+          "Côté droit",
+          "Danser",
+          "Tambour",
+          "Battre le tambour"
+        ],
+        "explain": "\"Jó\" = Dance.",
+        "explainFr": "« Jó » = Danser."
+      },
+      {
+        "id": "yo-k2a4-q4",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Dìde!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Dìde! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Go left"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Va à gauche"
+        ],
+        "explain": "\"Dìde\" = stand up.",
+        "explainFr": "« Dìde » = lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Dìde!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "yo-k2a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Lu ìlù\" mean?",
+        "questionFr": "Que veut dire « Lu ìlù » ?",
+        "correctAnswer": "Beat the drum",
+        "options": [
+          "Stop, wait",
+          "Left side",
+          "Beat the drum",
+          "Drum"
+        ],
+        "correctAnswerFr": "Battre le tambour",
+        "optionsFr": [
+          "Arrête, attends",
+          "Côté gauche",
+          "Battre le tambour",
+          "Tambour"
+        ],
+        "explain": "\"Lu ìlù\" = Beat the drum.",
+        "explainFr": "« Lu ìlù » = Battre le tambour."
+      },
+      {
+        "id": "yo-k2a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Apá ọ̀tún\" mean?",
+        "questionFr": "Que veut dire « Apá ọ̀tún » ?",
+        "correctAnswer": "Right side",
+        "options": [
+          "Left side",
+          "Dance",
+          "Stand up",
+          "Right side"
+        ],
+        "correctAnswerFr": "Côté droit",
+        "optionsFr": [
+          "Côté gauche",
+          "Danser",
+          "Lève-toi",
+          "Côté droit"
+        ],
+        "explain": "\"Apá ọ̀tún\" = Right side.",
+        "explainFr": "« Apá ọ̀tún » = Côté droit."
+      },
+      {
+        "id": "yo-k2a4-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Wá síbí!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Wá síbí! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring the kola",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte la kola",
+          "Va à droite"
+        ],
+        "explain": "\"Wá síbí\" = come here.",
+        "explainFr": "« Wá síbí » = viens ici.",
+        "act": {
+          "scene": "obi",
+          "line": "Wá síbí!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k2a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Apá òsì\" mean?",
+        "questionFr": "Que veut dire « Apá òsì » ?",
+        "correctAnswer": "Left side",
+        "options": [
+          "Stop, wait",
+          "Stand up",
+          "Beat the drum",
+          "Left side"
+        ],
+        "correctAnswerFr": "Côté gauche",
+        "optionsFr": [
+          "Arrête, attends",
+          "Lève-toi",
+          "Battre le tambour",
+          "Côté gauche"
+        ],
+        "explain": "\"Apá òsì\" = Left side.",
+        "explainFr": "« Apá òsì » = Côté gauche."
+      },
+      {
+        "id": "yo-k2a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Dúró\" mean?",
+        "questionFr": "Que veut dire « Dúró » ?",
+        "correctAnswer": "Stop, wait",
+        "options": [
+          "Dance",
+          "Left side",
+          "Drum",
+          "Stop, wait"
+        ],
+        "correctAnswerFr": "Arrête, attends",
+        "optionsFr": [
+          "Danser",
+          "Côté gauche",
+          "Tambour",
+          "Arrête, attends"
+        ],
+        "explain": "\"Dúró\" = Stop, wait.",
+        "explainFr": "« Dúró » = Arrête, attends."
+      },
+      {
+        "id": "yo-k2a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Lọ sí apá ọ̀tún!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Lọ sí apá ọ̀tún! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Apá ọ̀tún\" = the right side.",
+        "explainFr": "« Apá ọ̀tún » = le côté droit.",
+        "act": {
+          "scene": "obi",
+          "line": "Lọ sí apá ọ̀tún!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k2a4-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Dìde\" mean?",
+        "questionFr": "Que veut dire « Dìde » ?",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Left side",
+          "Right side",
+          "Drum",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Côté gauche",
+          "Côté droit",
+          "Tambour",
+          "Lève-toi"
+        ],
+        "explain": "\"Dìde\" = Stand up.",
+        "explainFr": "« Dìde » = Lève-toi."
+      },
+      {
+        "id": "yo-k2a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Right side\" in Yoruba?",
+        "questionFr": "Comment dit-on « Côté droit » en yoruba ?",
+        "correctAnswer": "Apá ọ̀tún",
+        "options": [
+          "Lu ìlù",
+          "Dúró",
+          "Apá ọ̀tún",
+          "Ìlù"
+        ],
+        "explain": "\"Apá ọ̀tún\" = Right side.",
+        "explainFr": "« Apá ọ̀tún » = Côté droit."
+      },
+      {
+        "id": "yo-k2a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Lọ sí apá òsì!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Lọ sí apá òsì! »",
+        "correctAnswer": "Go left",
+        "options": [
+          "Sit down",
+          "Bring the kola",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte la kola",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Apá òsì\" = the left side.",
+        "explainFr": "« Apá òsì » = le côté gauche.",
+        "act": {
+          "scene": "obi",
+          "line": "Lọ sí apá òsì!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k2a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drum\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tambour » en yoruba ?",
+        "correctAnswer": "Ìlù",
+        "options": [
+          "Ìlù",
+          "Apá ọ̀tún",
+          "Lu ìlù",
+          "Dúró"
+        ],
+        "explain": "\"Ìlù\" = Drum.",
+        "explainFr": "« Ìlù » = Tambour."
+      },
+      {
+        "id": "yo-k2a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Left side\" in Yoruba?",
+        "questionFr": "Comment dit-on « Côté gauche » en yoruba ?",
+        "correctAnswer": "Apá òsì",
+        "options": [
+          "Dìde",
+          "Apá òsì",
+          "Dúró",
+          "Jó"
+        ],
+        "explain": "\"Apá òsì\" = Left side.",
+        "explainFr": "« Apá òsì » = Côté gauche."
+      },
+      {
+        "id": "yo-k2a4-q16",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Jó!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Jó! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Jó\" = dance!",
+        "explainFr": "« Jó » = danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Jó!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k2a4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beat the drum\" in Yoruba?",
+        "questionFr": "Comment dit-on « Battre le tambour » en yoruba ?",
+        "correctAnswer": "Lu ìlù",
+        "options": [
+          "Jó",
+          "Dìde",
+          "Lu ìlù",
+          "Apá ọ̀tún"
+        ],
+        "explain": "\"Lu ìlù\" = Beat the drum.",
+        "explainFr": "« Lu ìlù » = Battre le tambour."
+      },
+      {
+        "id": "yo-k2a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dance\" in Yoruba?",
+        "questionFr": "Comment dit-on « Danser » en yoruba ?",
+        "correctAnswer": "Jó",
+        "options": [
+          "Dìde",
+          "Apá òsì",
+          "Jó",
+          "Ìlù"
+        ],
+        "explain": "\"Jó\" = Dance.",
+        "explainFr": "« Jó » = Danser."
+      },
+      {
+        "id": "yo-k2a4-q19",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Ẹ ṣé! Jókòó báyìí.\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Ẹ ṣé! Jókòó báyìí. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Dance"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Danse"
+        ],
+        "explain": "\"Báyìí\" = now.",
+        "explainFr": "« Báyìí » = maintenant.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ ṣé! Jókòó báyìí.",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k2a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop, wait\" in Yoruba?",
+        "questionFr": "Comment dit-on « Arrête, attends » en yoruba ?",
+        "correctAnswer": "Dúró",
+        "options": [
+          "Ìlù",
+          "Apá òsì",
+          "Dìde",
+          "Dúró"
+        ],
+        "explain": "\"Dúró\" = Stop, wait.",
+        "explainFr": "« Dúró » = Arrête, attends."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2a-5",
+    "stageId": "yoruba-stage-2",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the palace chest",
+    "titleFr": "Révision : le coffre du palais",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guest, visitor\" in Yoruba?",
+        "questionFr": "Comment dit-on « Invité, visiteur » en yoruba ?",
+        "correctAnswer": "Àlejò",
+        "options": [
+          "Ọba",
+          "Ẹ kú àbọ̀",
+          "Àlejò",
+          "Ẹ ṣé"
+        ],
+        "explain": "\"Àlejò\" = Guest, visitor.",
+        "explainFr": "« Àlejò » = Invité, visiteur."
+      },
+      {
+        "id": "yo-k2a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dance\" in Yoruba?",
+        "questionFr": "Comment dit-on « Danser » en yoruba ?",
+        "correctAnswer": "Jó",
+        "options": [
+          "Dìde",
+          "Apá òsì",
+          "Jó",
+          "Ìlù"
+        ],
+        "explain": "\"Jó\" = Dance.",
+        "explainFr": "« Jó » = Danser."
+      },
+      {
+        "id": "yo-k2a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Apẹ̀rẹ̀\" mean?",
+        "questionFr": "Que veut dire « Apẹ̀rẹ̀ » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Foot, leg",
+          "Fall",
+          "Sorry (for your trouble)",
+          "Basket"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Pied, jambe",
+          "Tomber",
+          "Désolé (pour toi)",
+          "Panier"
+        ],
+        "explain": "\"Apẹ̀rẹ̀\" = Basket.",
+        "explainFr": "« Apẹ̀rẹ̀ » = Panier."
+      },
+      {
+        "id": "yo-k2a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (polite)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en yoruba ?",
+        "correctAnswer": "Ẹ jókòó",
+        "options": [
+          "Ọba",
+          "Ẹ jókòó",
+          "Ẹ kú àbọ̀",
+          "Ẹ wọlé"
+        ],
+        "explain": "\"Ẹ jókòó\" = Sit down (polite).",
+        "explainFr": "« Ẹ jókòó » = Asseyez-vous."
+      },
+      {
+        "id": "yo-k2a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Gbà\" mean?",
+        "questionFr": "Que veut dire « Gbà » ?",
+        "correctAnswer": "Take it",
+        "options": [
+          "You're welcome",
+          "Water",
+          "Take it",
+          "Yam"
+        ],
+        "correctAnswerFr": "Prends",
+        "optionsFr": [
+          "De rien",
+          "Eau",
+          "Prends",
+          "Igname"
+        ],
+        "explain": "\"Gbà\" = Take it.",
+        "explainFr": "« Gbà » = Prends."
+      },
+      {
+        "id": "yo-k2a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dìde\" mean?",
+        "questionFr": "Que veut dire « Dìde » ?",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Left side",
+          "Right side",
+          "Drum",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Côté gauche",
+          "Côté droit",
+          "Tambour",
+          "Lève-toi"
+        ],
+        "explain": "\"Dìde\" = Stand up.",
+        "explainFr": "« Dìde » = Lève-toi."
+      },
+      {
+        "id": "yo-k2a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fall\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tomber » en yoruba ?",
+        "correctAnswer": "Ṣubú",
+        "options": [
+          "Kò burú",
+          "Apẹ̀rẹ̀",
+          "Ẹsẹ̀",
+          "Ṣubú"
+        ],
+        "explain": "\"Ṣubú\" = Fall.",
+        "explainFr": "« Ṣubú » = Tomber."
+      },
+      {
+        "id": "yo-k2a5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Jọ̀ọ́, gbé apẹ̀rẹ̀ mi.\"",
+        "questionFr": "Fais ce que dit Bísí : « Jọ̀ọ́, gbé apẹ̀rẹ̀ mi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "Help her: pick up the basket.",
+        "explainFr": "Aide-la : ramasse le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Jọ̀ọ́, gbé apẹ̀rẹ̀ mi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k2a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Apá òsì\" mean?",
+        "questionFr": "Que veut dire « Apá òsì » ?",
+        "correctAnswer": "Left side",
+        "options": [
+          "Stop, wait",
+          "Stand up",
+          "Beat the drum",
+          "Left side"
+        ],
+        "correctAnswerFr": "Côté gauche",
+        "optionsFr": [
+          "Arrête, attends",
+          "Lève-toi",
+          "Battre le tambour",
+          "Côté gauche"
+        ],
+        "explain": "\"Apá òsì\" = Left side.",
+        "explainFr": "« Apá òsì » = Côté gauche."
+      },
+      {
+        "id": "yo-k2a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Orange\" in Yoruba?",
+        "questionFr": "Comment dit-on « Orange » en yoruba ?",
+        "correctAnswer": "Ọsàn",
+        "options": [
+          "Ṣubú",
+          "Ọsàn",
+          "Apẹ̀rẹ̀",
+          "Kò burú"
+        ],
+        "explain": "\"Ọsàn\" = Orange.",
+        "explainFr": "« Ọsàn » = Orange."
+      },
+      {
+        "id": "yo-k2a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop, wait\" in Yoruba?",
+        "questionFr": "Comment dit-on « Arrête, attends » en yoruba ?",
+        "correctAnswer": "Dúró",
+        "options": [
+          "Ìlù",
+          "Apá òsì",
+          "Dìde",
+          "Dúró"
+        ],
+        "explain": "\"Dúró\" = Stop, wait.",
+        "explainFr": "« Dúró » = Arrête, attends."
+      },
+      {
+        "id": "yo-k2a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Please (polite)\" in Yoruba?",
+        "questionFr": "Comment dit-on « S'il vous plaît » en yoruba ?",
+        "correctAnswer": "Ẹ jọ̀ọ́",
+        "options": [
+          "Gbà",
+          "Ẹ jọ̀ọ́",
+          "Iṣu",
+          "Omi"
+        ],
+        "explain": "\"Ẹ jọ̀ọ́\" = Please (polite).",
+        "explainFr": "« Ẹ jọ̀ọ́ » = S'il vous plaît."
+      },
+      {
+        "id": "yo-k2a5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Wá síbí, ọmọ mi.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Wá síbí, ọmọ mi. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "The chief calls you to him.",
+        "explainFr": "Le chef t'appelle.",
+        "act": {
+          "scene": "obi",
+          "line": "Wá síbí, ọmọ mi.",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "yo-k2a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ jókòó\" mean?",
+        "questionFr": "Que veut dire « Ẹ jókòó » ?",
+        "correctAnswer": "Sit down (polite)",
+        "options": [
+          "King",
+          "Welcome",
+          "Come in",
+          "Sit down (polite)"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "Roi",
+          "Bienvenue",
+          "Entrez",
+          "Asseyez-vous"
+        ],
+        "explain": "\"Ẹ jókòó\" = Sit down (polite).",
+        "explainFr": "« Ẹ jókòó » = Asseyez-vous."
+      },
+      {
+        "id": "yo-k2a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ wọlé\" mean?",
+        "questionFr": "Que veut dire « Ẹ wọlé » ?",
+        "correctAnswer": "Come in",
+        "options": [
+          "Welcome",
+          "King",
+          "Thank you (polite)",
+          "Come in"
+        ],
+        "correctAnswerFr": "Entrez",
+        "optionsFr": [
+          "Bienvenue",
+          "Roi",
+          "Merci (poli)",
+          "Entrez"
+        ],
+        "explain": "\"Ẹ wọlé\" = come in (polite): wọlé = enter.",
+        "explainFr": "« Ẹ wọlé » = entrez (poli) : wọlé = entrer."
+      },
+      {
+        "id": "yo-k2a5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Dìde!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Dìde! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Go left"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Va à gauche"
+        ],
+        "explain": "\"Dìde\" = stand up.",
+        "explainFr": "« Dìde » = lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Dìde!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "yo-k2a5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Ẹ jọ̀ọ́, gbé omi wá.\"",
+        "questionFr": "Fais ce que dit Túndé : « Ẹ jọ̀ọ́, gbé omi wá. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Apporte l'igname"
+        ],
+        "explain": "\"Gbé omi wá\" = bring water.",
+        "explainFr": "« Gbé omi wá » = apporte de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jọ̀ọ́, gbé omi wá.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k2a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Yoruba?",
+        "questionFr": "Comment dit-on « Panier » en yoruba ?",
+        "correctAnswer": "Apẹ̀rẹ̀",
+        "options": [
+          "Pẹ̀lẹ́",
+          "Apẹ̀rẹ̀",
+          "Ẹ má bínú",
+          "Ṣubú"
+        ],
+        "explain": "\"Apẹ̀rẹ̀\" = Basket.",
+        "explainFr": "« Apẹ̀rẹ̀ » = Panier."
+      },
+      {
+        "id": "yo-k2a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"You're welcome\" in Yoruba?",
+        "questionFr": "Comment dit-on « De rien » en yoruba ?",
+        "correctAnswer": "Kò tọ́pẹ́",
+        "options": [
+          "Iṣu",
+          "Fún mi",
+          "Gbà",
+          "Kò tọ́pẹ́"
+        ],
+        "explain": "\"Kò tọ́pẹ́\" = it is not worth thanks: the answer to Ẹ ṣé.",
+        "explainFr": "« Kò tọ́pẹ́ » = ça ne vaut pas un merci : la réponse à Ẹ ṣé."
+      },
+      {
+        "id": "yo-k2a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Kò tọ́pẹ́\" mean?",
+        "questionFr": "Que veut dire « Kò tọ́pẹ́ » ?",
+        "correctAnswer": "You're welcome",
+        "options": [
+          "Thank you very much",
+          "Please (polite)",
+          "You're welcome",
+          "Water"
+        ],
+        "correctAnswerFr": "De rien",
+        "optionsFr": [
+          "Merci beaucoup",
+          "S'il vous plaît",
+          "De rien",
+          "Eau"
+        ],
+        "explain": "\"Kò tọ́pẹ́\" = it is not worth thanks: the answer to Ẹ ṣé.",
+        "explainFr": "« Kò tọ́pẹ́ » = ça ne vaut pas un merci : la réponse à Ẹ ṣé."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2a-6",
+    "stageId": "yoruba-stage-2",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Obì: the kola nut",
+    "titleFr": "Obì : la noix de kola",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2a6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Ẹ jọ̀ọ́, gbé obì wá.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Ẹ jọ̀ọ́, gbé obì wá. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "The chief asks for the kola.",
+        "explainFr": "Le chef demande la kola.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jọ̀ọ́, gbé obì wá.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k2a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Obì\" mean?",
+        "questionFr": "Que veut dire « Obì » ?",
+        "correctAnswer": "Kola nut",
+        "options": [
+          "Share",
+          "Amen, so be it",
+          "Elder",
+          "Kola nut"
+        ],
+        "correctAnswerFr": "Noix de kola",
+        "optionsFr": [
+          "Partager",
+          "Amen, ainsi soit-il",
+          "Ancien",
+          "Noix de kola"
+        ],
+        "explain": "\"Obì\" = kola nut: a host breaks and shares it to welcome guests.",
+        "explainFr": "« Obì » = noix de kola : on la partage pour accueillir."
+      },
+      {
+        "id": "yo-k2a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Pín\" mean?",
+        "questionFr": "Que veut dire « Pín » ?",
+        "correctAnswer": "Share",
+        "options": [
+          "Blessing",
+          "Elder",
+          "Share",
+          "Kola nut"
+        ],
+        "correctAnswerFr": "Partager",
+        "optionsFr": [
+          "Bénédiction",
+          "Ancien",
+          "Partager",
+          "Noix de kola"
+        ],
+        "explain": "\"Pín\" = Share.",
+        "explainFr": "« Pín » = Partager."
+      },
+      {
+        "id": "yo-k2a6-q4",
+        "type": "multiple-choice",
+        "question": "Why does the chief share kola with his guests?",
+        "questionFr": "Pourquoi le chef partage-t-il la kola avec ses invités ?",
+        "correctAnswer": "To welcome them",
+        "options": [
+          "To welcome them",
+          "To sell it",
+          "To plant it",
+          "To throw it away"
+        ],
+        "correctAnswerFr": "Pour les accueillir",
+        "optionsFr": [
+          "Pour les accueillir",
+          "Pour la vendre",
+          "Pour la planter",
+          "Pour la jeter"
+        ]
+      },
+      {
+        "id": "yo-k2a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Àdúrà\" mean?",
+        "questionFr": "Que veut dire « Àdúrà » ?",
+        "correctAnswer": "Prayer",
+        "options": [
+          "Amen, so be it",
+          "Prayer",
+          "Share",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Prière",
+        "optionsFr": [
+          "Amen, ainsi soit-il",
+          "Prière",
+          "Partager",
+          "Bénédiction"
+        ],
+        "explain": "\"Àdúrà\" = Prayer.",
+        "explainFr": "« Àdúrà » = Prière."
+      },
+      {
+        "id": "yo-k2a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Àṣẹ\" mean?",
+        "questionFr": "Que veut dire « Àṣẹ » ?",
+        "correctAnswer": "Amen, so be it",
+        "options": [
+          "Kola nut",
+          "Share",
+          "Blessing",
+          "Amen, so be it"
+        ],
+        "correctAnswerFr": "Amen, ainsi soit-il",
+        "optionsFr": [
+          "Noix de kola",
+          "Partager",
+          "Bénédiction",
+          "Amen, ainsi soit-il"
+        ],
+        "explain": "\"Àṣẹ\" answers a prayer or a blessing: so be it.",
+        "explainFr": "« Àṣẹ » répond à une prière ou une bénédiction : ainsi soit-il."
+      },
+      {
+        "id": "yo-k2a6-q7",
+        "type": "multiple-choice",
+        "question": "The chief prays over the kola: \"Ẹ̀mí yín á gùn.\" What do you answer?",
+        "questionFr": "Le chef prie sur la kola : « Ẹ̀mí yín á gùn. » Que réponds-tu ?",
+        "correctAnswer": "Àṣẹ!",
+        "options": [
+          "Àṣẹ!",
+          "Rárá!",
+          "Má bínú!",
+          "Ó dàbọ̀!"
+        ],
+        "explain": "\"Ẹ̀mí yín á gùn\" = may your lives be long. You answer \"Àṣẹ!\" = so be it.",
+        "explainFr": "« Ẹ̀mí yín á gùn » = que votre vie soit longue. On répond « Àṣẹ ! » = ainsi soit-il.",
+        "talk": {
+          "who": "elder",
+          "line": "Ẹ̀mí yín á gùn.",
+          "reply": "Àṣẹ!"
+        }
+      },
+      {
+        "id": "yo-k2a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ìbùkún\" mean?",
+        "questionFr": "Que veut dire « Ìbùkún » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Blessing",
+          "Kola nut",
+          "Amen, so be it",
+          "Share"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Bénédiction",
+          "Noix de kola",
+          "Amen, ainsi soit-il",
+          "Partager"
+        ],
+        "explain": "\"Ìbùkún\" = Blessing.",
+        "explainFr": "« Ìbùkún » = Bénédiction."
+      },
+      {
+        "id": "yo-k2a6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Àgbà\" mean?",
+        "questionFr": "Que veut dire « Àgbà » ?",
+        "correctAnswer": "Elder",
+        "options": [
+          "Elder",
+          "Kola nut",
+          "Blessing",
+          "Share"
+        ],
+        "correctAnswerFr": "Ancien",
+        "optionsFr": [
+          "Ancien",
+          "Noix de kola",
+          "Bénédiction",
+          "Partager"
+        ],
+        "explain": "\"Àgbà\" = Elder.",
+        "explainFr": "« Àgbà » = Ancien."
+      },
+      {
+        "id": "yo-k2a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Jókòó, ká pín obì.\"",
+        "questionFr": "Fais ce que dit Bísí : « Jókòó, ká pín obì. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Ká pín obì\" = let us share the kola.",
+        "explainFr": "« Ká pín obì » = partageons la kola.",
+        "act": {
+          "scene": "obi",
+          "line": "Jókòó, ká pín obì.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k2a6-q11",
+        "type": "type-answer",
+        "question": "Type \"Kola nut\" in Yoruba",
+        "questionFr": "Écris « Noix de kola » en yoruba",
+        "correctAnswer": "Obì",
+        "explain": "\"Obì\" = kola nut: a host breaks and shares it to welcome guests.",
+        "explainFr": "« Obì » = noix de kola : on la partage pour accueillir."
+      },
+      {
+        "id": "yo-k2a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kola nut\" in Yoruba?",
+        "questionFr": "Comment dit-on « Noix de kola » en yoruba ?",
+        "correctAnswer": "Obì",
+        "options": [
+          "Ìbùkún",
+          "Pín",
+          "Àṣẹ",
+          "Obì"
+        ],
+        "explain": "\"Obì\" = kola nut: a host breaks and shares it to welcome guests.",
+        "explainFr": "« Obì » = noix de kola : on la partage pour accueillir."
+      },
+      {
+        "id": "yo-k2a6-q13",
+        "type": "multiple-choice",
+        "question": "Who breaks the kola first?",
+        "questionFr": "Qui casse la kola en premier ?",
+        "correctAnswer": "The oldest person there",
+        "options": [
+          "The oldest person there",
+          "The youngest child",
+          "The guest",
+          "Anybody"
+        ],
+        "correctAnswerFr": "La personne la plus âgée",
+        "optionsFr": [
+          "La personne la plus âgée",
+          "Le plus jeune enfant",
+          "L'invité",
+          "N'importe qui"
+        ],
+        "explain": "The elder (àgbà) breaks and blesses the kola: respect goes to age.",
+        "explainFr": "L'ancien (àgbà) casse et bénit la kola : le respect va à l'âge."
+      },
+      {
+        "id": "yo-k2a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Elder\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ancien » en yoruba ?",
+        "correctAnswer": "Àgbà",
+        "options": [
+          "Obì",
+          "Ìbùkún",
+          "Àṣẹ",
+          "Àgbà"
+        ],
+        "explain": "\"Àgbà\" = Elder.",
+        "explainFr": "« Àgbà » = Ancien."
+      },
+      {
+        "id": "yo-k2a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Amen, so be it\" in Yoruba?",
+        "questionFr": "Comment dit-on « Amen, ainsi soit-il » en yoruba ?",
+        "correctAnswer": "Àṣẹ",
+        "options": [
+          "Ìbùkún",
+          "Àdúrà",
+          "Àṣẹ",
+          "Pín"
+        ],
+        "explain": "\"Àṣẹ\" answers a prayer or a blessing: so be it.",
+        "explainFr": "« Àṣẹ » répond à une prière ou une bénédiction : ainsi soit-il."
+      },
+      {
+        "id": "yo-k2a6-q16",
+        "type": "type-answer",
+        "question": "Type \"Share\" in Yoruba",
+        "questionFr": "Écris « Partager » en yoruba",
+        "correctAnswer": "Pín",
+        "explain": "\"Pín\" = Share.",
+        "explainFr": "« Pín » = Partager."
+      },
+      {
+        "id": "yo-k2a6-q17",
+        "type": "type-answer",
+        "question": "The chief blesses you. Answer him: so be it.",
+        "questionFr": "Le chef te bénit. Réponds-lui : ainsi soit-il.",
+        "correctAnswer": "Àṣẹ",
+        "explain": "\"Olúwa á bù kún ọ\" = God will bless you.",
+        "explainFr": "« Olúwa á bù kún ọ » = Dieu te bénira.",
+        "talk": {
+          "who": "elder",
+          "line": "Olúwa á bù kún ọ.",
+          "reply": "Àṣẹ!"
+        }
+      },
+      {
+        "id": "yo-k2a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share\" in Yoruba?",
+        "questionFr": "Comment dit-on « Partager » en yoruba ?",
+        "correctAnswer": "Pín",
+        "options": [
+          "Àṣẹ",
+          "Àdúrà",
+          "Pín",
+          "Obì"
+        ],
+        "explain": "\"Pín\" = Share.",
+        "explainFr": "« Pín » = Partager."
+      },
+      {
+        "id": "yo-k2a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Prayer\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prière » en yoruba ?",
+        "correctAnswer": "Àdúrà",
+        "options": [
+          "Àgbà",
+          "Obì",
+          "Ìbùkún",
+          "Àdúrà"
+        ],
+        "explain": "\"Àdúrà\" = Prayer.",
+        "explainFr": "« Àdúrà » = Prière."
+      },
+      {
+        "id": "yo-k2a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bénédiction » en yoruba ?",
+        "correctAnswer": "Ìbùkún",
+        "options": [
+          "Pín",
+          "Àṣẹ",
+          "Obì",
+          "Ìbùkún"
+        ],
+        "explain": "\"Ìbùkún\" = Blessing.",
+        "explainFr": "« Ìbùkún » = Bénédiction."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2a-7",
+    "stageId": "yoruba-stage-2",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Àpéjọ àwọn àgbà: the elders' meeting",
+    "titleFr": "Àpéjọ àwọn àgbà : la réunion des anciens",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2a7-q1",
+        "type": "multiple-choice",
+        "question": "The elders' meeting at the palace. The chief turns to you. What do you say first?",
+        "questionFr": "La réunion des anciens au palais. Le chef se tourne vers toi. Que dis-tu d'abord ?",
+        "correctAnswer": "Ẹ kú ìjókòó, sà",
+        "options": [
+          "Ẹ kú ìjókòó, sà",
+          "Káàbọ̀",
+          "Kò tọ́pẹ́",
+          "Gbà"
+        ],
+        "explain": "The elders are seated: \"Ẹ kú ìjókòó\" + sà.",
+        "explainFr": "Les anciens sont assis : « Ẹ kú ìjókòó » + sà.",
+        "talk": {
+          "who": "elder",
+          "line": "Ọmọ mi, wọlé!",
+          "wave": true,
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k2a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ wọlé\" mean?",
+        "questionFr": "Que veut dire « Ẹ wọlé » ?",
+        "correctAnswer": "Come in",
+        "options": [
+          "Welcome",
+          "King",
+          "Thank you (polite)",
+          "Come in"
+        ],
+        "correctAnswerFr": "Entrez",
+        "optionsFr": [
+          "Bienvenue",
+          "Roi",
+          "Merci (poli)",
+          "Entrez"
+        ],
+        "explain": "\"Ẹ wọlé\" = come in (polite): wọlé = enter.",
+        "explainFr": "« Ẹ wọlé » = entrez (poli) : wọlé = entrer."
+      },
+      {
+        "id": "yo-k2a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me\" in Yoruba?",
+        "questionFr": "Comment dit-on « Donne-moi » en yoruba ?",
+        "correctAnswer": "Fún mi",
+        "options": [
+          "Omi",
+          "Fún mi",
+          "Ẹ ṣé púpọ̀",
+          "Kò tọ́pẹ́"
+        ],
+        "explain": "\"Fún mi\" = Give me.",
+        "explainFr": "« Fún mi » = Donne-moi."
+      },
+      {
+        "id": "yo-k2a7-m3",
+        "type": "multiple-choice",
+        "question": "Who lives in the Ààfin?",
+        "questionFr": "Qui habite l'Ààfin ?",
+        "correctAnswer": "The king",
+        "options": [
+          "The king",
+          "The market women",
+          "The school teacher",
+          "Nobody"
+        ],
+        "correctAnswerFr": "L'Ọba, le roi",
+        "optionsFr": [
+          "L'Ọba, le roi",
+          "Les commerçantes",
+          "L'instituteur",
+          "Personne"
+        ]
+      },
+      {
+        "id": "yo-k2a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ jókòó\" mean?",
+        "questionFr": "Que veut dire « Ẹ jókòó » ?",
+        "correctAnswer": "Sit down (polite)",
+        "options": [
+          "King",
+          "Welcome",
+          "Come in",
+          "Sit down (polite)"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "Roi",
+          "Bienvenue",
+          "Entrez",
+          "Asseyez-vous"
+        ],
+        "explain": "\"Ẹ jókòó\" = Sit down (polite).",
+        "explainFr": "« Ẹ jókòó » = Asseyez-vous."
+      },
+      {
+        "id": "yo-k2a7-m5",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Jó!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Jó! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Jó\" = dance!",
+        "explainFr": "« Jó » = danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Jó!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k2a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry (polite)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pardon (poli) » en yoruba ?",
+        "correctAnswer": "Ẹ má bínú",
+        "options": [
+          "Ẹ má bínú",
+          "Apẹ̀rẹ̀",
+          "Ṣubú",
+          "Ọsàn"
+        ],
+        "explain": "\"Ẹ má bínú\" = Sorry (polite).",
+        "explainFr": "« Ẹ má bínú » = Pardon (poli)."
+      },
+      {
+        "id": "yo-k2a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Orange\" in Yoruba?",
+        "questionFr": "Comment dit-on « Orange » en yoruba ?",
+        "correctAnswer": "Ọsàn",
+        "options": [
+          "Ṣubú",
+          "Ọsàn",
+          "Apẹ̀rẹ̀",
+          "Kò burú"
+        ],
+        "explain": "\"Ọsàn\" = Orange.",
+        "explainFr": "« Ọsàn » = Orange."
+      },
+      {
+        "id": "yo-k2a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Amen, so be it\" in Yoruba?",
+        "questionFr": "Comment dit-on « Amen, ainsi soit-il » en yoruba ?",
+        "correctAnswer": "Àṣẹ",
+        "options": [
+          "Ìbùkún",
+          "Àdúrà",
+          "Àṣẹ",
+          "Pín"
+        ],
+        "explain": "\"Àṣẹ\" answers a prayer or a blessing: so be it.",
+        "explainFr": "« Àṣẹ » répond à une prière ou une bénédiction : ainsi soit-il."
+      },
+      {
+        "id": "yo-k2a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹsẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ẹsẹ̀ » ?",
+        "correctAnswer": "Foot, leg",
+        "options": [
+          "Sorry (for your trouble)",
+          "Foot, leg",
+          "Sorry (polite)",
+          "Orange"
+        ],
+        "correctAnswerFr": "Pied, jambe",
+        "optionsFr": [
+          "Désolé (pour toi)",
+          "Pied, jambe",
+          "Pardon (poli)",
+          "Orange"
+        ],
+        "explain": "\"Ẹsẹ̀\" = Foot, leg.",
+        "explainFr": "« Ẹsẹ̀ » = Pied, jambe."
+      },
+      {
+        "id": "yo-k2a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"You're welcome\" in Yoruba?",
+        "questionFr": "Comment dit-on « De rien » en yoruba ?",
+        "correctAnswer": "Kò tọ́pẹ́",
+        "options": [
+          "Iṣu",
+          "Fún mi",
+          "Gbà",
+          "Kò tọ́pẹ́"
+        ],
+        "explain": "\"Kò tọ́pẹ́\" = it is not worth thanks: the answer to Ẹ ṣé.",
+        "explainFr": "« Kò tọ́pẹ́ » = ça ne vaut pas un merci : la réponse à Ẹ ṣé."
+      },
+      {
+        "id": "yo-k2a7-m11",
+        "type": "type-answer",
+        "question": "Type \"Kola nut\" in Yoruba",
+        "questionFr": "Écris « Noix de kola » en yoruba",
+        "correctAnswer": "Obì",
+        "explain": "\"Obì\" = kola nut: a host breaks and shares it to welcome guests.",
+        "explainFr": "« Obì » = noix de kola : on la partage pour accueillir."
+      },
+      {
+        "id": "yo-k2a7-m12",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Lọ sí apá òsì!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Lọ sí apá òsì! »",
+        "correctAnswer": "Go left",
+        "options": [
+          "Sit down",
+          "Bring the kola",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte la kola",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Apá òsì\" = the left side.",
+        "explainFr": "« Apá òsì » = le côté gauche.",
+        "act": {
+          "scene": "obi",
+          "line": "Lọ sí apá òsì!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k2a7-m13",
+        "type": "multiple-choice",
+        "question": "Which word makes a request polite?",
+        "questionFr": "Quel mot rend une demande polie ?",
+        "correctAnswer": "Ẹ jọ̀ọ́",
+        "options": [
+          "Ẹ jọ̀ọ́",
+          "Má bínú",
+          "Rárá",
+          "Bẹ́ẹ̀ ni"
+        ]
+      },
+      {
+        "id": "yo-k2a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Kò tọ́pẹ́\" mean?",
+        "questionFr": "Que veut dire « Kò tọ́pẹ́ » ?",
+        "correctAnswer": "You're welcome",
+        "options": [
+          "Thank you very much",
+          "Please (polite)",
+          "You're welcome",
+          "Water"
+        ],
+        "correctAnswerFr": "De rien",
+        "optionsFr": [
+          "Merci beaucoup",
+          "S'il vous plaît",
+          "De rien",
+          "Eau"
+        ],
+        "explain": "\"Kò tọ́pẹ́\" = it is not worth thanks: the answer to Ẹ ṣé.",
+        "explainFr": "« Kò tọ́pẹ́ » = ça ne vaut pas un merci : la réponse à Ẹ ṣé."
+      },
+      {
+        "id": "yo-k2a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It's all right\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ce n'est rien » en yoruba ?",
+        "correctAnswer": "Kò burú",
+        "options": [
+          "Kò burú",
+          "Ẹ má bínú",
+          "Apẹ̀rẹ̀",
+          "Ọsàn"
+        ],
+        "explain": "\"Kò burú\" = it is not bad.",
+        "explainFr": "« Kò burú » = ce n'est pas grave."
+      },
+      {
+        "id": "yo-k2a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (polite)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en yoruba ?",
+        "correctAnswer": "Ẹ jókòó",
+        "options": [
+          "Ọba",
+          "Ẹ jókòó",
+          "Ẹ kú àbọ̀",
+          "Ẹ wọlé"
+        ],
+        "explain": "\"Ẹ jókòó\" = Sit down (polite).",
+        "explainFr": "« Ẹ jókòó » = Asseyez-vous."
+      },
+      {
+        "id": "yo-k2a7-m17",
+        "type": "type-answer",
+        "question": "Type \"Share\" in Yoruba",
+        "questionFr": "Écris « Partager » en yoruba",
+        "correctAnswer": "Pín",
+        "explain": "\"Pín\" = Share.",
+        "explainFr": "« Pín » = Partager."
+      },
+      {
+        "id": "yo-k2a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Prayer\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prière » en yoruba ?",
+        "correctAnswer": "Àdúrà",
+        "options": [
+          "Àgbà",
+          "Obì",
+          "Ìbùkún",
+          "Àdúrà"
+        ],
+        "explain": "\"Àdúrà\" = Prayer.",
+        "explainFr": "« Àdúrà » = Prière."
+      },
+      {
+        "id": "yo-k2a7-q20",
+        "type": "multiple-choice",
+        "question": "The elders are pleased. What is an \"ọmọ àtàtà\"?",
+        "questionFr": "Les anciens sont contents. Qu'est-ce qu'un « ọmọ àtàtà » ?",
+        "correctAnswer": "A fine, well-raised child",
+        "options": [
+          "A fine, well-raised child",
+          "A rude child",
+          "A king",
+          "A guest"
+        ],
+        "correctAnswerFr": "Un enfant bien élevé",
+        "optionsFr": [
+          "Un enfant bien élevé",
+          "Un enfant impoli",
+          "Un roi",
+          "Un invité"
+        ],
+        "explain": "\"Ọmọ àtàtà ni ọ́\" = you are a fine child: the title of this stage!",
+        "explainFr": "« Ọmọ àtàtà ni ọ́ » = tu es un enfant bien élevé : le titre de cette étape !",
+        "talk": {
+          "who": "elder",
+          "line": "Ọmọ àtàtà ni ọ́!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k2b-1",
+    "stageId": "yoruba-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ta ni? Kí ni? Who and what",
+    "titleFr": "Ta ni ? Kí ni ? Qui et quoi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2b1-q1",
+        "type": "multiple-choice",
+        "question": "Someone knocks at the palace door. What does the chief ask?",
+        "questionFr": "On frappe à la porte du palais. Que demande le chef ?",
+        "correctAnswer": "Who is it?",
+        "options": [
+          "Who is it?",
+          "What is this?",
+          "Where are you?",
+          "Why?"
+        ],
+        "correctAnswerFr": "Qui est-ce ?",
+        "optionsFr": [
+          "Qui est-ce ?",
+          "Qu'est-ce que c'est ?",
+          "Où es-tu ?",
+          "Pourquoi ?"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ta ni?",
+          "reply": "Ẹ wọlé!"
+        }
+      },
+      {
+        "id": "yo-k2b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ta ni?\" mean?",
+        "questionFr": "Que veut dire « Ta ni? » ?",
+        "correctAnswer": "Who is it?",
+        "options": [
+          "Who is it?",
+          "This is",
+          "My friend",
+          "What is this?"
+        ],
+        "correctAnswerFr": "Qui est-ce ?",
+        "optionsFr": [
+          "Qui est-ce ?",
+          "C'est",
+          "Mon ami",
+          "Qu'est-ce que c'est que ça ?"
+        ],
+        "explain": "\"Ta ni?\" = Who is it?",
+        "explainFr": "« Ta ni? » = Qui est-ce ?"
+      },
+      {
+        "id": "yo-k2b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kí ni?\" mean?",
+        "questionFr": "Que veut dire « Kí ni? » ?",
+        "correctAnswer": "What is it?",
+        "options": [
+          "Person",
+          "My younger sibling",
+          "What is it?",
+          "This is"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Personne",
+          "Mon cadet",
+          "Qu'est-ce que c'est ?",
+          "C'est"
+        ],
+        "explain": "\"Kí ni?\" = What is it?",
+        "explainFr": "« Kí ni? » = Qu'est-ce que c'est ?"
+      },
+      {
+        "id": "yo-k2b1-q4",
+        "type": "type-answer",
+        "question": "Answer the chief: it is you (write \"It is me\": Èmi ni).",
+        "questionFr": "Réponds au chef : c'est toi (« C'est moi » : Èmi ni).",
+        "correctAnswer": "Èmi ni",
+        "explain": "\"Èmi\" = me (strong form), \"ni\" = it is.",
+        "explainFr": "« Èmi » = moi, « ni » = c'est."
+      },
+      {
+        "id": "yo-k2b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kí ni èyí?\" mean?",
+        "questionFr": "Que veut dire « Kí ni èyí? » ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is it?",
+          "Person",
+          "What is this?",
+          "My friend"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est que ça ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Personne",
+          "Qu'est-ce que c'est que ça ?",
+          "Mon ami"
+        ],
+        "explain": "\"Èyí\" = this.",
+        "explainFr": "« Èyí » = ceci."
+      },
+      {
+        "id": "yo-k2b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Èyí ni\" mean?",
+        "questionFr": "Que veut dire « Èyí ni » ?",
+        "correctAnswer": "This is",
+        "options": [
+          "Who is it?",
+          "This is",
+          "What is it?",
+          "What is this?"
+        ],
+        "correctAnswerFr": "C'est",
+        "optionsFr": [
+          "Qui est-ce ?",
+          "C'est",
+          "Qu'est-ce que c'est ?",
+          "Qu'est-ce que c'est que ça ?"
+        ],
+        "explain": "\"Èyí ni\" = This is.",
+        "explainFr": "« Èyí ni » = C'est."
+      },
+      {
+        "id": "yo-k2b1-q7",
+        "type": "multiple-choice",
+        "question": "Bísí points at the kola. What is she asking?",
+        "questionFr": "Bísí montre la kola. Que demande-t-elle ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is this?",
+          "Who is it?",
+          "Where is it?",
+          "How many?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est que ça ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est que ça ?",
+          "Qui est-ce ?",
+          "Où est-ce ?",
+          "Combien ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kí ni èyí?",
+          "reply": "Obì ni!"
+        }
+      },
+      {
+        "id": "yo-k2b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹni\" mean?",
+        "questionFr": "Que veut dire « Ẹni » ?",
+        "correctAnswer": "Person",
+        "options": [
+          "This is",
+          "Person",
+          "My friend",
+          "What is it?"
+        ],
+        "correctAnswerFr": "Personne",
+        "optionsFr": [
+          "C'est",
+          "Personne",
+          "Mon ami",
+          "Qu'est-ce que c'est ?"
+        ],
+        "explain": "\"Ẹni\" = Person.",
+        "explainFr": "« Ẹni » = Personne."
+      },
+      {
+        "id": "yo-k2b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Àbúrò mi\" mean?",
+        "questionFr": "Que veut dire « Àbúrò mi » ?",
+        "correctAnswer": "My younger sibling",
+        "options": [
+          "What is this?",
+          "My younger sibling",
+          "My friend",
+          "What is it?"
+        ],
+        "correctAnswerFr": "Mon cadet",
+        "optionsFr": [
+          "Qu'est-ce que c'est que ça ?",
+          "Mon cadet",
+          "Mon ami",
+          "Qu'est-ce que c'est ?"
+        ],
+        "explain": "\"Àbúrò mi\" = My younger sibling.",
+        "explainFr": "« Àbúrò mi » = Mon cadet."
+      },
+      {
+        "id": "yo-k2b1-q10",
+        "type": "multiple-choice",
+        "question": "What is the answer to \"Kí ni èyí?\" about the kola?",
+        "questionFr": "Quelle est la réponse à « Kí ni èyí ? » pour la kola ?",
+        "correctAnswer": "Obì ni",
+        "options": [
+          "Obì ni",
+          "Bísí ni",
+          "Ó dàbọ̀",
+          "Kò tọ́pẹ́"
+        ],
+        "explain": "\"Obì ni\" = it is kola.",
+        "explainFr": "« Obì ni » = c'est de la kola."
+      },
+      {
+        "id": "yo-k2b1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀rẹ́ mi\" mean?",
+        "questionFr": "Que veut dire « Ọ̀rẹ́ mi » ?",
+        "correctAnswer": "My friend",
+        "options": [
+          "Person",
+          "Who is it?",
+          "My friend",
+          "What is it?"
+        ],
+        "correctAnswerFr": "Mon ami",
+        "optionsFr": [
+          "Personne",
+          "Qui est-ce ?",
+          "Mon ami",
+          "Qu'est-ce que c'est ?"
+        ],
+        "explain": "\"Ọ̀rẹ́ mi\" = My friend.",
+        "explainFr": "« Ọ̀rẹ́ mi » = Mon ami."
+      },
+      {
+        "id": "yo-k2b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"My younger sibling\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mon cadet » en yoruba ?",
+        "correctAnswer": "Àbúrò mi",
+        "options": [
+          "Èyí ni",
+          "Kí ni?",
+          "Ta ni?",
+          "Àbúrò mi"
+        ],
+        "explain": "\"Àbúrò mi\" = My younger sibling.",
+        "explainFr": "« Àbúrò mi » = Mon cadet."
+      },
+      {
+        "id": "yo-k2b1-q13",
+        "type": "multiple-choice",
+        "question": "Túndé shows you a boy. \"Ta ni ẹni yìí?\" What does Túndé answer himself?",
+        "questionFr": "Túndé te montre un garçon. « Ta ni ẹni yìí ? » Que répond Túndé ?",
+        "correctAnswer": "This is my younger brother",
+        "options": [
+          "This is my younger brother",
+          "This is my father",
+          "This is the king",
+          "This is a guest"
+        ],
+        "correctAnswerFr": "Voici mon petit frère",
+        "optionsFr": [
+          "Voici mon petit frère",
+          "Voici mon père",
+          "Voici le roi",
+          "Voici un invité"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Àbúrò mi ni.",
+          "reply": "Ẹ n lẹ́!"
+        }
+      },
+      {
+        "id": "yo-k2b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"This is\" in Yoruba?",
+        "questionFr": "Comment dit-on « C'est » en yoruba ?",
+        "correctAnswer": "Èyí ni",
+        "options": [
+          "Èyí ni",
+          "Ta ni?",
+          "Kí ni?",
+          "Ẹni"
+        ],
+        "explain": "\"Èyí ni\" = This is.",
+        "explainFr": "« Èyí ni » = C'est."
+      },
+      {
+        "id": "yo-k2b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Person\" in Yoruba?",
+        "questionFr": "Comment dit-on « Personne » en yoruba ?",
+        "correctAnswer": "Ẹni",
+        "options": [
+          "Kí ni èyí?",
+          "Ọ̀rẹ́ mi",
+          "Kí ni?",
+          "Ẹni"
+        ],
+        "explain": "\"Ẹni\" = Person.",
+        "explainFr": "« Ẹni » = Personne."
+      },
+      {
+        "id": "yo-k2b1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Kí ni èyí? Gbé e wá.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Kí ni èyí? Gbé e wá. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Gbé e wá\" = bring it.",
+        "explainFr": "« Gbé e wá » = apporte-le.",
+        "act": {
+          "scene": "obi",
+          "line": "Kí ni èyí? Gbé e wá.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k2b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who is it?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Qui est-ce ? » en yoruba ?",
+        "correctAnswer": "Ta ni?",
+        "options": [
+          "Èyí ni",
+          "Kí ni?",
+          "Ọ̀rẹ́ mi",
+          "Ta ni?"
+        ],
+        "explain": "\"Ta ni?\" = Who is it?",
+        "explainFr": "« Ta ni? » = Qui est-ce ?"
+      },
+      {
+        "id": "yo-k2b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is it?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en yoruba ?",
+        "correctAnswer": "Kí ni?",
+        "options": [
+          "Ẹni",
+          "Kí ni èyí?",
+          "Kí ni?",
+          "Ọ̀rẹ́ mi"
+        ],
+        "explain": "\"Kí ni?\" = What is it?",
+        "explainFr": "« Kí ni? » = Qu'est-ce que c'est ?"
+      },
+      {
+        "id": "yo-k2b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"My friend\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mon ami » en yoruba ?",
+        "correctAnswer": "Ọ̀rẹ́ mi",
+        "options": [
+          "Àbúrò mi",
+          "Kí ni èyí?",
+          "Èyí ni",
+          "Ọ̀rẹ́ mi"
+        ],
+        "explain": "\"Ọ̀rẹ́ mi\" = My friend.",
+        "explainFr": "« Ọ̀rẹ́ mi » = Mon ami."
+      },
+      {
+        "id": "yo-k2b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is this?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est que ça ? » en yoruba ?",
+        "correctAnswer": "Kí ni èyí?",
+        "options": [
+          "Ta ni?",
+          "Ẹni",
+          "Kí ni èyí?",
+          "Kí ni?"
+        ],
+        "explain": "\"Èyí\" = this.",
+        "explainFr": "« Èyí » = ceci."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2b-2",
+    "stageId": "yoruba-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ibo ni? Where",
+    "titleFr": "Ibo ni ? Où",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2b2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ibo ni?\" mean?",
+        "questionFr": "Que veut dire « Ibo ni? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "Where is it?",
+          "Town",
+          "There",
+          "Near"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "Où est-ce ?",
+          "Ville",
+          "Là-bas",
+          "Près"
+        ],
+        "explain": "\"Ibo ni?\" = Where is it?",
+        "explainFr": "« Ibo ni? » = Où est-ce ?"
+      },
+      {
+        "id": "yo-k2b2-q2",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The market is straight ahead.",
+        "explainFr": "Le marché est tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Ibo ni ọjà wà? Lọ tààrà!"
+        }
+      },
+      {
+        "id": "yo-k2b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ibí\" mean?",
+        "questionFr": "Que veut dire « Ibí » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Town",
+          "Where is it?",
+          "It is over there",
+          "Here"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Ville",
+          "Où est-ce ?",
+          "C'est là-bas",
+          "Ici"
+        ],
+        "explain": "\"Ibí\" = Here.",
+        "explainFr": "« Ibí » = Ici."
+      },
+      {
+        "id": "yo-k2b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ibẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ibẹ̀ » ?",
+        "correctAnswer": "There",
+        "options": [
+          "Town",
+          "Near",
+          "There",
+          "It is over there"
+        ],
+        "correctAnswerFr": "Là-bas",
+        "optionsFr": [
+          "Ville",
+          "Près",
+          "Là-bas",
+          "C'est là-bas"
+        ],
+        "explain": "\"Ibẹ̀\" = There.",
+        "explainFr": "« Ibẹ̀ » = Là-bas."
+      },
+      {
+        "id": "yo-k2b2-q5",
+        "type": "multiple-choice",
+        "question": "Túndé asks \"Ibo ni ilé-ìwé wà?\" What does he want?",
+        "questionFr": "Túndé demande « Ibo ni ilé-ìwé wà ? » Que veut-il ?",
+        "correctAnswer": "The way to school",
+        "options": [
+          "The way to school",
+          "The way home",
+          "Some water",
+          "The time"
+        ],
+        "correctAnswerFr": "Le chemin de l'école",
+        "optionsFr": [
+          "Le chemin de l'école",
+          "Le chemin de la maison",
+          "De l'eau",
+          "L'heure"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ibo ni ilé-ìwé wà?"
+        }
+      },
+      {
+        "id": "yo-k2b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ó wà níbẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ó wà níbẹ̀ » ?",
+        "correctAnswer": "It is over there",
+        "options": [
+          "Road, way",
+          "Where is it?",
+          "There",
+          "It is over there"
+        ],
+        "correctAnswerFr": "C'est là-bas",
+        "optionsFr": [
+          "Route, chemin",
+          "Où est-ce ?",
+          "Là-bas",
+          "C'est là-bas"
+        ],
+        "explain": "\"Ó wà níbẹ̀\" = It is over there.",
+        "explainFr": "« Ó wà níbẹ̀ » = C'est là-bas."
+      },
+      {
+        "id": "yo-k2b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀nà\" mean?",
+        "questionFr": "Que veut dire « Ọ̀nà » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "It is over there",
+          "Road, way",
+          "There",
+          "Town"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "C'est là-bas",
+          "Route, chemin",
+          "Là-bas",
+          "Ville"
+        ],
+        "explain": "\"Ọ̀nà\" = Road, way.",
+        "explainFr": "« Ọ̀nà » = Route, chemin."
+      },
+      {
+        "id": "yo-k2b2-q8",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The school is on the right side.",
+        "explainFr": "L'école est du côté droit.",
+        "place": {
+          "kind": "road",
+          "line": "Ilé-ìwé wà ní apá ọ̀tún."
+        }
+      },
+      {
+        "id": "yo-k2b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ìlú\" mean?",
+        "questionFr": "Que veut dire « Ìlú » ?",
+        "correctAnswer": "Town",
+        "options": [
+          "Town",
+          "Here",
+          "It is over there",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Ville",
+        "optionsFr": [
+          "Ville",
+          "Ici",
+          "C'est là-bas",
+          "Route, chemin"
+        ],
+        "explain": "\"Ìlú\" = Town.",
+        "explainFr": "« Ìlú » = Ville."
+      },
+      {
+        "id": "yo-k2b2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Nítòsí\" mean?",
+        "questionFr": "Que veut dire « Nítòsí » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "There",
+          "Near",
+          "Where is it?",
+          "Town"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Là-bas",
+          "Près",
+          "Où est-ce ?",
+          "Ville"
+        ],
+        "explain": "\"Nítòsí\" = Near.",
+        "explainFr": "« Nítòsí » = Près."
+      },
+      {
+        "id": "yo-k2b2-q11",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home is on the left side.",
+        "explainFr": "La maison est du côté gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Ilé wà ní apá òsì."
+        }
+      },
+      {
+        "id": "yo-k2b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"There\" in Yoruba?",
+        "questionFr": "Comment dit-on « Là-bas » en yoruba ?",
+        "correctAnswer": "Ibẹ̀",
+        "options": [
+          "Ọ̀nà",
+          "Ibẹ̀",
+          "Ó wà níbẹ̀",
+          "Ìlú"
+        ],
+        "explain": "\"Ibẹ̀\" = There.",
+        "explainFr": "« Ibẹ̀ » = Là-bas."
+      },
+      {
+        "id": "yo-k2b2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ville » en yoruba ?",
+        "correctAnswer": "Ìlú",
+        "options": [
+          "Ìlú",
+          "Nítòsí",
+          "Ibẹ̀",
+          "Ọ̀nà"
+        ],
+        "explain": "\"Ìlú\" = Town.",
+        "explainFr": "« Ìlú » = Ville."
+      },
+      {
+        "id": "yo-k2b2-q14",
+        "type": "multiple-choice",
+        "question": "Bísí asks where the chief is. The answer is \"Ó wà níbẹ̀\". Where is he?",
+        "questionFr": "Bísí demande où est le chef. Réponse : « Ó wà níbẹ̀ ». Où est-il ?",
+        "correctAnswer": "Over there",
+        "options": [
+          "Over there",
+          "Here",
+          "At school",
+          "Nowhere"
+        ],
+        "correctAnswerFr": "Là-bas",
+        "optionsFr": [
+          "Là-bas",
+          "Ici",
+          "À l'école",
+          "Nulle part"
+        ]
+      },
+      {
+        "id": "yo-k2b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en yoruba ?",
+        "correctAnswer": "Ibo ni?",
+        "options": [
+          "Nítòsí",
+          "Ibo ni?",
+          "Ìlú",
+          "Ibẹ̀"
+        ],
+        "explain": "\"Ibo ni?\" = Where is it?",
+        "explainFr": "« Ibo ni? » = Où est-ce ?"
+      },
+      {
+        "id": "yo-k2b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ici » en yoruba ?",
+        "correctAnswer": "Ibí",
+        "options": [
+          "Ibo ni?",
+          "Ibí",
+          "Nítòsí",
+          "Ọ̀nà"
+        ],
+        "explain": "\"Ibí\" = Here.",
+        "explainFr": "« Ibí » = Ici."
+      },
+      {
+        "id": "yo-k2b2-q17",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Padà sẹ́yìn\" = go back.",
+        "explainFr": "« Padà sẹ́yìn » = reviens en arrière.",
+        "place": {
+          "kind": "road",
+          "line": "Rárá! Padà sẹ́yìn."
+        }
+      },
+      {
+        "id": "yo-k2b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is over there\" in Yoruba?",
+        "questionFr": "Comment dit-on « C'est là-bas » en yoruba ?",
+        "correctAnswer": "Ó wà níbẹ̀",
+        "options": [
+          "Ìlú",
+          "Ibẹ̀",
+          "Ó wà níbẹ̀",
+          "Ibo ni?"
+        ],
+        "explain": "\"Ó wà níbẹ̀\" = It is over there.",
+        "explainFr": "« Ó wà níbẹ̀ » = C'est là-bas."
+      },
+      {
+        "id": "yo-k2b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Yoruba?",
+        "questionFr": "Comment dit-on « Route, chemin » en yoruba ?",
+        "correctAnswer": "Ọ̀nà",
+        "options": [
+          "Ibí",
+          "Nítòsí",
+          "Ọ̀nà",
+          "Ibẹ̀"
+        ],
+        "explain": "\"Ọ̀nà\" = Road, way.",
+        "explainFr": "« Ọ̀nà » = Route, chemin."
+      },
+      {
+        "id": "yo-k2b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Yoruba?",
+        "questionFr": "Comment dit-on « Près » en yoruba ?",
+        "correctAnswer": "Nítòsí",
+        "options": [
+          "Ìlú",
+          "Nítòsí",
+          "Ibo ni?",
+          "Ọ̀nà"
+        ],
+        "explain": "\"Nítòsí\" = Near.",
+        "explainFr": "« Nítòsí » = Près."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2b-3",
+    "stageId": "yoruba-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ìgbà wo? Mélòó? When and how many",
+    "titleFr": "Ìgbà wo ? Mélòó ? Quand et combien",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Mélòó?\" mean?",
+        "questionFr": "Que veut dire « Mélòó? » ?",
+        "correctAnswer": "How many?",
+        "options": [
+          "How many?",
+          "Four (things)",
+          "Five (things)",
+          "One (thing)"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Combien ?",
+          "Quatre (objets)",
+          "Cinq (objets)",
+          "Un (objet)"
+        ],
+        "explain": "\"Mélòó?\" = How many?",
+        "explainFr": "« Mélòó? » = Combien ?"
+      },
+      {
+        "id": "yo-k2b3-q2",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí asks: \"Fún mi ní iṣu kan.\" Give the right number.",
+        "questionFr": "Olóyè Àjàyí demande : « Fún mi ní iṣu kan. » Donne le bon nombre.",
+        "correctAnswer": "1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "\"Kan\" = one: iṣu kan = one yam. The number comes AFTER the thing.",
+        "explainFr": "« Kan » = un : iṣu kan = une igname. Le nombre vient APRÈS la chose.",
+        "act": {
+          "scene": "obi",
+          "line": "Fún mi ní iṣu kan.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "yo-k2b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ìgbà wo?\" mean?",
+        "questionFr": "Que veut dire « Ìgbà wo? » ?",
+        "correctAnswer": "When?",
+        "options": [
+          "Three (things)",
+          "Four (things)",
+          "When?",
+          "Two (things)"
+        ],
+        "correctAnswerFr": "Quand ?",
+        "optionsFr": [
+          "Trois (objets)",
+          "Quatre (objets)",
+          "Quand ?",
+          "Deux (objets)"
+        ],
+        "explain": "\"Ìgbà wo?\" = When?",
+        "explainFr": "« Ìgbà wo? » = Quand ?"
+      },
+      {
+        "id": "yo-k2b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kan\" mean?",
+        "questionFr": "Que veut dire « Kan » ?",
+        "correctAnswer": "One (thing)",
+        "options": [
+          "Two (things)",
+          "One (thing)",
+          "Five (things)",
+          "How many?"
+        ],
+        "correctAnswerFr": "Un (objet)",
+        "optionsFr": [
+          "Deux (objets)",
+          "Un (objet)",
+          "Cinq (objets)",
+          "Combien ?"
+        ],
+        "explain": "\"Kan\" = One (thing).",
+        "explainFr": "« Kan » = Un (objet)."
+      },
+      {
+        "id": "yo-k2b3-q5",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"Fún mi ní iṣu méjì.\" Give the right number.",
+        "questionFr": "Bísí demande : « Fún mi ní iṣu méjì. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Iṣu méjì = two yams.",
+        "explainFr": "Iṣu méjì = deux ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Fún mi ní iṣu méjì.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "yo-k2b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Méjì\" mean?",
+        "questionFr": "Que veut dire « Méjì » ?",
+        "correctAnswer": "Two (things)",
+        "options": [
+          "Three (things)",
+          "Two (things)",
+          "When?",
+          "One (thing)"
+        ],
+        "correctAnswerFr": "Deux (objets)",
+        "optionsFr": [
+          "Trois (objets)",
+          "Deux (objets)",
+          "Quand ?",
+          "Un (objet)"
+        ],
+        "explain": "\"Méjì\" = Two (things).",
+        "explainFr": "« Méjì » = Deux (objets)."
+      },
+      {
+        "id": "yo-k2b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mẹ́ta\" mean?",
+        "questionFr": "Que veut dire « Mẹ́ta » ?",
+        "correctAnswer": "Three (things)",
+        "options": [
+          "Five (things)",
+          "Two (things)",
+          "One (thing)",
+          "Three (things)"
+        ],
+        "correctAnswerFr": "Trois (objets)",
+        "optionsFr": [
+          "Cinq (objets)",
+          "Deux (objets)",
+          "Un (objet)",
+          "Trois (objets)"
+        ],
+        "explain": "\"Mẹ́ta\" = Three (things).",
+        "explainFr": "« Mẹ́ta » = Trois (objets)."
+      },
+      {
+        "id": "yo-k2b3-q8",
+        "type": "multiple-choice",
+        "question": "Túndé asks: \"Iṣu mẹ́ta, jọ̀ọ́.\" Give the right number.",
+        "questionFr": "Túndé demande : « Iṣu mẹ́ta, jọ̀ọ́. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Iṣu mẹ́ta = three yams.",
+        "explainFr": "Iṣu mẹ́ta = trois ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Iṣu mẹ́ta, jọ̀ọ́.",
+          "npc": "ugo",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "yo-k2b3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mẹ́rin\" mean?",
+        "questionFr": "Que veut dire « Mẹ́rin » ?",
+        "correctAnswer": "Four (things)",
+        "options": [
+          "How many?",
+          "Four (things)",
+          "When?",
+          "Two (things)"
+        ],
+        "correctAnswerFr": "Quatre (objets)",
+        "optionsFr": [
+          "Combien ?",
+          "Quatre (objets)",
+          "Quand ?",
+          "Deux (objets)"
+        ],
+        "explain": "\"Mẹ́rin\" = Four (things).",
+        "explainFr": "« Mẹ́rin » = Quatre (objets)."
+      },
+      {
+        "id": "yo-k2b3-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Márùn-ún\" mean?",
+        "questionFr": "Que veut dire « Márùn-ún » ?",
+        "correctAnswer": "Five (things)",
+        "options": [
+          "When?",
+          "How many?",
+          "Two (things)",
+          "Five (things)"
+        ],
+        "correctAnswerFr": "Cinq (objets)",
+        "optionsFr": [
+          "Quand ?",
+          "Combien ?",
+          "Deux (objets)",
+          "Cinq (objets)"
+        ],
+        "explain": "\"Márùn-ún\" = Five (things).",
+        "explainFr": "« Márùn-ún » = Cinq (objets)."
+      },
+      {
+        "id": "yo-k2b3-q11",
+        "type": "multiple-choice",
+        "question": "The chief asks \"Ìgbà wo ni o máa padà?\" What does he want to know?",
+        "questionFr": "Le chef demande « Ìgbà wo ni o máa padà ? » Que veut-il savoir ?",
+        "correctAnswer": "When you will come back",
+        "options": [
+          "When you will come back",
+          "Where you live",
+          "How many yams",
+          "Who you are"
+        ],
+        "correctAnswerFr": "Quand tu reviendras",
+        "optionsFr": [
+          "Quand tu reviendras",
+          "Où tu habites",
+          "Combien d'ignames",
+          "Qui tu es"
+        ],
+        "explain": "\"Ìgbà wo\" = when, \"o máa padà\" = you will come back.",
+        "explainFr": "« Ìgbà wo » = quand, « o máa padà » = tu reviendras.",
+        "talk": {
+          "who": "elder",
+          "line": "Ìgbà wo ni o máa padà?",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k2b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Quatre (objets) » en yoruba ?",
+        "correctAnswer": "Mẹ́rin",
+        "options": [
+          "Kan",
+          "Márùn-ún",
+          "Mẹ́rin",
+          "Ìgbà wo?"
+        ],
+        "explain": "\"Mẹ́rin\" = Four (things).",
+        "explainFr": "« Mẹ́rin » = Quatre (objets)."
+      },
+      {
+        "id": "yo-k2b3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Deux (objets) » en yoruba ?",
+        "correctAnswer": "Méjì",
+        "options": [
+          "Mẹ́ta",
+          "Mélòó?",
+          "Méjì",
+          "Mẹ́rin"
+        ],
+        "explain": "\"Méjì\" = Two (things).",
+        "explainFr": "« Méjì » = Deux (objets)."
+      },
+      {
+        "id": "yo-k2b3-q14",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí asks: \"Mo fẹ́ iṣu mẹ́rin.\" Give the right number.",
+        "questionFr": "Olóyè Àjàyí demande : « Mo fẹ́ iṣu mẹ́rin. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Mo fẹ́\" = I want. Iṣu mẹ́rin = four yams.",
+        "explainFr": "« Mo fẹ́ » = je veux. Iṣu mẹ́rin = quatre ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Mo fẹ́ iṣu mẹ́rin.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "yo-k2b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"One (thing)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Un (objet) » en yoruba ?",
+        "correctAnswer": "Kan",
+        "options": [
+          "Mẹ́ta",
+          "Kan",
+          "Mélòó?",
+          "Márùn-ún"
+        ],
+        "explain": "\"Kan\" = One (thing).",
+        "explainFr": "« Kan » = Un (objet)."
+      },
+      {
+        "id": "yo-k2b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"How many?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Combien ? » en yoruba ?",
+        "correctAnswer": "Mélòó?",
+        "options": [
+          "Márùn-ún",
+          "Mélòó?",
+          "Ìgbà wo?",
+          "Mẹ́rin"
+        ],
+        "explain": "\"Mélòó?\" = How many?",
+        "explainFr": "« Mélòó? » = Combien ?"
+      },
+      {
+        "id": "yo-k2b3-q17",
+        "type": "type-answer",
+        "question": "Answer the chief: you will come back tomorrow. Type \"tomorrow\".",
+        "questionFr": "Réponds au chef : tu reviendras demain. Écris « demain ».",
+        "correctAnswer": "Ọ̀la"
+      },
+      {
+        "id": "yo-k2b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cinq (objets) » en yoruba ?",
+        "correctAnswer": "Márùn-ún",
+        "options": [
+          "Ìgbà wo?",
+          "Márùn-ún",
+          "Mélòó?",
+          "Méjì"
+        ],
+        "explain": "\"Márùn-ún\" = Five (things).",
+        "explainFr": "« Márùn-ún » = Cinq (objets)."
+      },
+      {
+        "id": "yo-k2b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Trois (objets) » en yoruba ?",
+        "correctAnswer": "Mẹ́ta",
+        "options": [
+          "Mẹ́ta",
+          "Mẹ́rin",
+          "Márùn-ún",
+          "Méjì"
+        ],
+        "explain": "\"Mẹ́ta\" = Three (things).",
+        "explainFr": "« Mẹ́ta » = Trois (objets)."
+      },
+      {
+        "id": "yo-k2b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"When?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Quand ? » en yoruba ?",
+        "correctAnswer": "Ìgbà wo?",
+        "options": [
+          "Mélòó?",
+          "Ìgbà wo?",
+          "Méjì",
+          "Kan"
+        ],
+        "explain": "\"Ìgbà wo?\" = When?",
+        "explainFr": "« Ìgbà wo? » = Quand ?"
+      }
+    ]
+  },
+  {
+    "id": "yo-k2b-4",
+    "stageId": "yoruba-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kí ló dé? Why and because",
+    "titleFr": "Kí ló dé ? Pourquoi et parce que",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2b4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Kí ló dé?\" mean?",
+        "questionFr": "Que veut dire « Kí ló dé? » ?",
+        "correctAnswer": "Why? What happened?",
+        "options": [
+          "I want",
+          "Why? What happened?",
+          "Because",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "Pourquoi ? Qu'est-ce qui se passe ?",
+        "optionsFr": [
+          "Je veux",
+          "Pourquoi ? Qu'est-ce qui se passe ?",
+          "Parce que",
+          "J'ai soif"
+        ],
+        "explain": "\"Kí ló dé?\" = what has come (up)? = why? / what is wrong?",
+        "explainFr": "« Kí ló dé ? » = qu'est-ce qui est arrivé ? = pourquoi ? / qu'y a-t-il ?"
+      },
+      {
+        "id": "yo-k2b4-q2",
+        "type": "multiple-choice",
+        "question": "Bísí looks sad. What do you ask her?",
+        "questionFr": "Bísí a l'air triste. Que lui demandes-tu ?",
+        "correctAnswer": "Kí ló dé?",
+        "options": [
+          "Kí ló dé?",
+          "Ta ni?",
+          "Mélòó?",
+          "Ibo ni?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ó rẹ̀ mí...",
+          "reply": "Ẹ ṣé!"
+        }
+      },
+      {
+        "id": "yo-k2b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nítorí pé\" mean?",
+        "questionFr": "Que veut dire « Nítorí pé » ?",
+        "correctAnswer": "Because",
+        "options": [
+          "Because",
+          "Why? What happened?",
+          "I want",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "Parce que",
+        "optionsFr": [
+          "Parce que",
+          "Pourquoi ? Qu'est-ce qui se passe ?",
+          "Je veux",
+          "J'ai faim"
+        ],
+        "explain": "\"Nítorí pé\" = Because.",
+        "explainFr": "« Nítorí pé » = Parce que."
+      },
+      {
+        "id": "yo-k2b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ebi ń pa mí\" mean?",
+        "questionFr": "Que veut dire « Ebi ń pa mí » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "I am tired",
+          "I am thirsty",
+          "Why? What happened?",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Je suis fatigué",
+          "J'ai soif",
+          "Pourquoi ? Qu'est-ce qui se passe ?",
+          "J'ai faim"
+        ],
+        "explain": "\"Ebi ń pa mí\" = hunger is killing me: I am hungry.",
+        "explainFr": "« Ebi ń pa mí » = la faim me tue : j'ai faim."
+      },
+      {
+        "id": "yo-k2b4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Òùngbẹ ń gbẹ mí. Gbé omi wá.\"",
+        "questionFr": "Fais ce que dit Bísí : « Òùngbẹ ń gbẹ mí. Gbé omi wá. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "She is thirsty: bring water.",
+        "explainFr": "Elle a soif : apporte de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Òùngbẹ ń gbẹ mí. Gbé omi wá.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k2b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Òùngbẹ ń gbẹ mí\" mean?",
+        "questionFr": "Que veut dire « Òùngbẹ ń gbẹ mí » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "Because",
+          "I am hungry",
+          "I am thirsty",
+          "Why? What happened?"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "Parce que",
+          "J'ai faim",
+          "J'ai soif",
+          "Pourquoi ? Qu'est-ce qui se passe ?"
+        ],
+        "explain": "\"Òùngbẹ ń gbẹ mí\" = I am thirsty.",
+        "explainFr": "« Òùngbẹ ń gbẹ mí » = J'ai soif."
+      },
+      {
+        "id": "yo-k2b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ó rẹ̀ mí\" mean?",
+        "questionFr": "Que veut dire « Ó rẹ̀ mí » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "I want",
+          "Because",
+          "Why? What happened?",
+          "I am tired"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Je veux",
+          "Parce que",
+          "Pourquoi ? Qu'est-ce qui se passe ?",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Ó rẹ̀ mí\" = I am tired.",
+        "explainFr": "« Ó rẹ̀ mí » = Je suis fatigué."
+      },
+      {
+        "id": "yo-k2b4-q8",
+        "type": "multiple-choice",
+        "question": "Túndé: \"Mo fẹ́ jẹun nítorí pé ebi ń pa mí.\" Why does he want to eat?",
+        "questionFr": "Túndé : « Mo fẹ́ jẹun nítorí pé ebi ń pa mí. » Pourquoi veut-il manger ?",
+        "correctAnswer": "Because he is hungry",
+        "options": [
+          "Because he is hungry",
+          "Because he is tired",
+          "Because it is late",
+          "Because he is cold"
+        ],
+        "correctAnswerFr": "Parce qu'il a faim",
+        "optionsFr": [
+          "Parce qu'il a faim",
+          "Parce qu'il est fatigué",
+          "Parce qu'il est tard",
+          "Parce qu'il a froid"
+        ],
+        "explain": "\"Jẹun\" = eat (food).",
+        "explainFr": "« Jẹun » = manger.",
+        "talk": {
+          "who": "ugo",
+          "line": "Mo fẹ́ jẹun nítorí pé ebi ń pa mí."
+        }
+      },
+      {
+        "id": "yo-k2b4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mo fẹ́\" mean?",
+        "questionFr": "Que veut dire « Mo fẹ́ » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "I am hungry",
+          "I want",
+          "Why? What happened?",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "J'ai faim",
+          "Je veux",
+          "Pourquoi ? Qu'est-ce qui se passe ?",
+          "J'ai soif"
+        ],
+        "explain": "\"Mo fẹ́\" = I want.",
+        "explainFr": "« Mo fẹ́ » = Je veux."
+      },
+      {
+        "id": "yo-k2b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je veux » en yoruba ?",
+        "correctAnswer": "Mo fẹ́",
+        "options": [
+          "Kí ló dé?",
+          "Mo fẹ́",
+          "Nítorí pé",
+          "Òùngbẹ ń gbẹ mí"
+        ],
+        "explain": "\"Mo fẹ́\" = I want.",
+        "explainFr": "« Mo fẹ́ » = Je veux."
+      },
+      {
+        "id": "yo-k2b4-q11",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Ó rẹ̀ ẹ́? Jókòó.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Ó rẹ̀ ẹ́? Jókòó. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Ó rẹ̀ ẹ́?\" = are you tired? Then sit.",
+        "explainFr": "« Ó rẹ̀ ẹ́ ? » = tu es fatigué ? Alors assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Ó rẹ̀ ẹ́? Jókòó.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k2b4-q12",
+        "type": "type-answer",
+        "question": "Type \"I am tired\" in Yoruba",
+        "questionFr": "Écris « Je suis fatigué » en yoruba",
+        "correctAnswer": "Ó rẹ̀ mí",
+        "explain": "\"Ó rẹ̀ mí\" = I am tired.",
+        "explainFr": "« Ó rẹ̀ mí » = Je suis fatigué."
+      },
+      {
+        "id": "yo-k2b4-q13",
+        "type": "type-answer",
+        "question": "Type \"Why? What happened?\" in Yoruba",
+        "questionFr": "Écris « Pourquoi ? Qu'est-ce qui se passe ? » en yoruba",
+        "correctAnswer": "Kí ló dé",
+        "explain": "\"Kí ló dé?\" = what has come (up)? = why? / what is wrong?",
+        "explainFr": "« Kí ló dé ? » = qu'est-ce qui est arrivé ? = pourquoi ? / qu'y a-t-il ?"
+      },
+      {
+        "id": "yo-k2b4-q14",
+        "type": "type-answer",
+        "question": "Type \"Because\" in Yoruba",
+        "questionFr": "Écris « Parce que » en yoruba",
+        "correctAnswer": "Nítorí pé",
+        "explain": "\"Nítorí pé\" = Because.",
+        "explainFr": "« Nítorí pé » = Parce que."
+      },
+      {
+        "id": "yo-k2b4-q15",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Ebi ń pa mí. Gbé iṣu wá.\"",
+        "questionFr": "Fais ce que dit Túndé : « Ebi ń pa mí. Gbé iṣu wá. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Apporte l'igname"
+        ],
+        "explain": "He is hungry: bring the yam.",
+        "explainFr": "Il a faim : apporte l'igname.",
+        "act": {
+          "scene": "obi",
+          "line": "Ebi ń pa mí. Gbé iṣu wá.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k2b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Yoruba?",
+        "questionFr": "Comment dit-on « J'ai soif » en yoruba ?",
+        "correctAnswer": "Òùngbẹ ń gbẹ mí",
+        "options": [
+          "Kí ló dé?",
+          "Nítorí pé",
+          "Òùngbẹ ń gbẹ mí",
+          "Mo fẹ́"
+        ],
+        "explain": "\"Òùngbẹ ń gbẹ mí\" = I am thirsty.",
+        "explainFr": "« Òùngbẹ ń gbẹ mí » = J'ai soif."
+      },
+      {
+        "id": "yo-k2b4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Why? What happened?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pourquoi ? Qu'est-ce qui se passe ? » en yoruba ?",
+        "correctAnswer": "Kí ló dé?",
+        "options": [
+          "Ó rẹ̀ mí",
+          "Òùngbẹ ń gbẹ mí",
+          "Kí ló dé?",
+          "Nítorí pé"
+        ],
+        "explain": "\"Kí ló dé?\" = what has come (up)? = why? / what is wrong?",
+        "explainFr": "« Kí ló dé ? » = qu'est-ce qui est arrivé ? = pourquoi ? / qu'y a-t-il ?"
+      },
+      {
+        "id": "yo-k2b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Yoruba?",
+        "questionFr": "Comment dit-on « J'ai faim » en yoruba ?",
+        "correctAnswer": "Ebi ń pa mí",
+        "options": [
+          "Ó rẹ̀ mí",
+          "Mo fẹ́",
+          "Ebi ń pa mí",
+          "Kí ló dé?"
+        ],
+        "explain": "\"Ebi ń pa mí\" = hunger is killing me: I am hungry.",
+        "explainFr": "« Ebi ń pa mí » = la faim me tue : j'ai faim."
+      },
+      {
+        "id": "yo-k2b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Because\" in Yoruba?",
+        "questionFr": "Comment dit-on « Parce que » en yoruba ?",
+        "correctAnswer": "Nítorí pé",
+        "options": [
+          "Ó rẹ̀ mí",
+          "Nítorí pé",
+          "Mo fẹ́",
+          "Òùngbẹ ń gbẹ mí"
+        ],
+        "explain": "\"Nítorí pé\" = Because.",
+        "explainFr": "« Nítorí pé » = Parce que."
+      },
+      {
+        "id": "yo-k2b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en yoruba ?",
+        "correctAnswer": "Ó rẹ̀ mí",
+        "options": [
+          "Mo fẹ́",
+          "Òùngbẹ ń gbẹ mí",
+          "Ó rẹ̀ mí",
+          "Nítorí pé"
+        ],
+        "explain": "\"Ó rẹ̀ mí\" = I am tired.",
+        "explainFr": "« Ó rẹ̀ mí » = Je suis fatigué."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2b-5",
+    "stageId": "yoruba-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the question chest",
+    "titleFr": "Révision : le coffre des questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2b5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is over there\" in Yoruba?",
+        "questionFr": "Comment dit-on « C'est là-bas » en yoruba ?",
+        "correctAnswer": "Ó wà níbẹ̀",
+        "options": [
+          "Ìlú",
+          "Ibẹ̀",
+          "Ó wà níbẹ̀",
+          "Ibo ni?"
+        ],
+        "explain": "\"Ó wà níbẹ̀\" = It is over there.",
+        "explainFr": "« Ó wà níbẹ̀ » = C'est là-bas."
+      },
+      {
+        "id": "yo-k2b5-q2",
+        "type": "multiple-choice",
+        "question": "Túndé asks: \"Iṣu mẹ́ta, jọ̀ọ́.\" Give the right number.",
+        "questionFr": "Túndé demande : « Iṣu mẹ́ta, jọ̀ọ́. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Iṣu mẹ́ta = three yams.",
+        "explainFr": "Iṣu mẹ́ta = trois ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Iṣu mẹ́ta, jọ̀ọ́.",
+          "npc": "ugo",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "yo-k2b5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nítorí pé\" mean?",
+        "questionFr": "Que veut dire « Nítorí pé » ?",
+        "correctAnswer": "Because",
+        "options": [
+          "Because",
+          "Why? What happened?",
+          "I want",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "Parce que",
+        "optionsFr": [
+          "Parce que",
+          "Pourquoi ? Qu'est-ce qui se passe ?",
+          "Je veux",
+          "J'ai faim"
+        ],
+        "explain": "\"Nítorí pé\" = Because.",
+        "explainFr": "« Nítorí pé » = Parce que."
+      },
+      {
+        "id": "yo-k2b5-q4",
+        "type": "multiple-choice",
+        "question": "What is the answer to \"Kí ni èyí?\" about the kola?",
+        "questionFr": "Quelle est la réponse à « Kí ni èyí ? » pour la kola ?",
+        "correctAnswer": "Obì ni",
+        "options": [
+          "Obì ni",
+          "Bísí ni",
+          "Ó dàbọ̀",
+          "Kò tọ́pẹ́"
+        ],
+        "explain": "\"Obì ni\" = it is kola.",
+        "explainFr": "« Obì ni » = c'est de la kola."
+      },
+      {
+        "id": "yo-k2b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kí ló dé?\" mean?",
+        "questionFr": "Que veut dire « Kí ló dé? » ?",
+        "correctAnswer": "Why? What happened?",
+        "options": [
+          "I want",
+          "Why? What happened?",
+          "Because",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "Pourquoi ? Qu'est-ce qui se passe ?",
+        "optionsFr": [
+          "Je veux",
+          "Pourquoi ? Qu'est-ce qui se passe ?",
+          "Parce que",
+          "J'ai soif"
+        ],
+        "explain": "\"Kí ló dé?\" = what has come (up)? = why? / what is wrong?",
+        "explainFr": "« Kí ló dé ? » = qu'est-ce qui est arrivé ? = pourquoi ? / qu'y a-t-il ?"
+      },
+      {
+        "id": "yo-k2b5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Quatre (objets) » en yoruba ?",
+        "correctAnswer": "Mẹ́rin",
+        "options": [
+          "Kan",
+          "Márùn-ún",
+          "Mẹ́rin",
+          "Ìgbà wo?"
+        ],
+        "explain": "\"Mẹ́rin\" = Four (things).",
+        "explainFr": "« Mẹ́rin » = Quatre (objets)."
+      },
+      {
+        "id": "yo-k2b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nítòsí\" mean?",
+        "questionFr": "Que veut dire « Nítòsí » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "There",
+          "Near",
+          "Where is it?",
+          "Town"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Là-bas",
+          "Près",
+          "Où est-ce ?",
+          "Ville"
+        ],
+        "explain": "\"Nítòsí\" = Near.",
+        "explainFr": "« Nítòsí » = Près."
+      },
+      {
+        "id": "yo-k2b5-q8",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home is on the left side.",
+        "explainFr": "La maison est du côté gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Ilé wà ní apá òsì."
+        }
+      },
+      {
+        "id": "yo-k2b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mẹ́rin\" mean?",
+        "questionFr": "Que veut dire « Mẹ́rin » ?",
+        "correctAnswer": "Four (things)",
+        "options": [
+          "How many?",
+          "Four (things)",
+          "When?",
+          "Two (things)"
+        ],
+        "correctAnswerFr": "Quatre (objets)",
+        "optionsFr": [
+          "Combien ?",
+          "Quatre (objets)",
+          "Quand ?",
+          "Deux (objets)"
+        ],
+        "explain": "\"Mẹ́rin\" = Four (things).",
+        "explainFr": "« Mẹ́rin » = Quatre (objets)."
+      },
+      {
+        "id": "yo-k2b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ìlú\" mean?",
+        "questionFr": "Que veut dire « Ìlú » ?",
+        "correctAnswer": "Town",
+        "options": [
+          "Town",
+          "Here",
+          "It is over there",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Ville",
+        "optionsFr": [
+          "Ville",
+          "Ici",
+          "C'est là-bas",
+          "Route, chemin"
+        ],
+        "explain": "\"Ìlú\" = Town.",
+        "explainFr": "« Ìlú » = Ville."
+      },
+      {
+        "id": "yo-k2b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Person\" in Yoruba?",
+        "questionFr": "Comment dit-on « Personne » en yoruba ?",
+        "correctAnswer": "Ẹni",
+        "options": [
+          "Kí ni èyí?",
+          "Ọ̀rẹ́ mi",
+          "Kí ni?",
+          "Ẹni"
+        ],
+        "explain": "\"Ẹni\" = Person.",
+        "explainFr": "« Ẹni » = Personne."
+      },
+      {
+        "id": "yo-k2b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ìgbà wo?\" mean?",
+        "questionFr": "Que veut dire « Ìgbà wo? » ?",
+        "correctAnswer": "When?",
+        "options": [
+          "Three (things)",
+          "Four (things)",
+          "When?",
+          "Two (things)"
+        ],
+        "correctAnswerFr": "Quand ?",
+        "optionsFr": [
+          "Trois (objets)",
+          "Quatre (objets)",
+          "Quand ?",
+          "Deux (objets)"
+        ],
+        "explain": "\"Ìgbà wo?\" = When?",
+        "explainFr": "« Ìgbà wo? » = Quand ?"
+      },
+      {
+        "id": "yo-k2b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is it?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en yoruba ?",
+        "correctAnswer": "Kí ni?",
+        "options": [
+          "Ẹni",
+          "Kí ni èyí?",
+          "Kí ni?",
+          "Ọ̀rẹ́ mi"
+        ],
+        "explain": "\"Kí ni?\" = What is it?",
+        "explainFr": "« Kí ni? » = Qu'est-ce que c'est ?"
+      },
+      {
+        "id": "yo-k2b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀nà\" mean?",
+        "questionFr": "Que veut dire « Ọ̀nà » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "It is over there",
+          "Road, way",
+          "There",
+          "Town"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "C'est là-bas",
+          "Route, chemin",
+          "Là-bas",
+          "Ville"
+        ],
+        "explain": "\"Ọ̀nà\" = Road, way.",
+        "explainFr": "« Ọ̀nà » = Route, chemin."
+      },
+      {
+        "id": "yo-k2b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Yoruba?",
+        "questionFr": "Comment dit-on « J'ai faim » en yoruba ?",
+        "correctAnswer": "Ebi ń pa mí",
+        "options": [
+          "Ó rẹ̀ mí",
+          "Mo fẹ́",
+          "Ebi ń pa mí",
+          "Kí ló dé?"
+        ],
+        "explain": "\"Ebi ń pa mí\" = hunger is killing me: I am hungry.",
+        "explainFr": "« Ebi ń pa mí » = la faim me tue : j'ai faim."
+      },
+      {
+        "id": "yo-k2b5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Ó rẹ̀ ẹ́? Jókòó.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Ó rẹ̀ ẹ́? Jókòó. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Ó rẹ̀ ẹ́?\" = are you tired? Then sit.",
+        "explainFr": "« Ó rẹ̀ ẹ́ ? » = tu es fatigué ? Alors assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Ó rẹ̀ ẹ́? Jókòó.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k2b5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Kí ni èyí? Gbé e wá.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Kí ni èyí? Gbé e wá. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Gbé e wá\" = bring it.",
+        "explainFr": "« Gbé e wá » = apporte-le.",
+        "act": {
+          "scene": "obi",
+          "line": "Kí ni èyí? Gbé e wá.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k2b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Deux (objets) » en yoruba ?",
+        "correctAnswer": "Méjì",
+        "options": [
+          "Mẹ́ta",
+          "Mélòó?",
+          "Méjì",
+          "Mẹ́rin"
+        ],
+        "explain": "\"Méjì\" = Two (things).",
+        "explainFr": "« Méjì » = Deux (objets)."
+      },
+      {
+        "id": "yo-k2b5-q19",
+        "type": "type-answer",
+        "question": "Type \"Because\" in Yoruba",
+        "questionFr": "Écris « Parce que » en yoruba",
+        "correctAnswer": "Nítorí pé",
+        "explain": "\"Nítorí pé\" = Because.",
+        "explainFr": "« Nítorí pé » = Parce que."
+      },
+      {
+        "id": "yo-k2b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Kí ni èyí?\" mean?",
+        "questionFr": "Que veut dire « Kí ni èyí? » ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is it?",
+          "Person",
+          "What is this?",
+          "My friend"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est que ça ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Personne",
+          "Qu'est-ce que c'est que ça ?",
+          "Mon ami"
+        ],
+        "explain": "\"Èyí\" = this.",
+        "explainFr": "« Èyí » = ceci."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2b-6",
+    "stageId": "yoruba-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ìbéèrè ní Ààfin: questions at the palace",
+    "titleFr": "Ìbéèrè ní Ààfin : questions au palais",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2b6-q1",
+        "type": "multiple-choice",
+        "question": "You knock at the palace. \"Ta ni?\" What do you answer?",
+        "questionFr": "Tu frappes au palais. « Ta ni ? » Que réponds-tu ?",
+        "correctAnswer": "Èmi ni",
+        "options": [
+          "Èmi ni",
+          "Ibẹ̀ ni",
+          "Mélòó?",
+          "Kí ló dé?"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ta ni?",
+          "reply": "Ẹ wọlé!"
+        }
+      },
+      {
+        "id": "yo-k2b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is it?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en yoruba ?",
+        "correctAnswer": "Kí ni?",
+        "options": [
+          "Ẹni",
+          "Kí ni èyí?",
+          "Kí ni?",
+          "Ọ̀rẹ́ mi"
+        ],
+        "explain": "\"Kí ni?\" = What is it?",
+        "explainFr": "« Kí ni? » = Qu'est-ce que c'est ?"
+      },
+      {
+        "id": "yo-k2b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"My friend\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mon ami » en yoruba ?",
+        "correctAnswer": "Ọ̀rẹ́ mi",
+        "options": [
+          "Àbúrò mi",
+          "Kí ni èyí?",
+          "Èyí ni",
+          "Ọ̀rẹ́ mi"
+        ],
+        "explain": "\"Ọ̀rẹ́ mi\" = My friend.",
+        "explainFr": "« Ọ̀rẹ́ mi » = Mon ami."
+      },
+      {
+        "id": "yo-k2b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Wá síbí. Kí ni èyí?\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Wá síbí. Kí ni èyí? »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Go to the chief.",
+        "explainFr": "Va vers le chef.",
+        "act": {
+          "scene": "obi",
+          "line": "Wá síbí. Kí ni èyí?",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k2b6-q5",
+        "type": "type-answer",
+        "question": "Type \"Why? What happened?\" in Yoruba",
+        "questionFr": "Écris « Pourquoi ? Qu'est-ce qui se passe ? » en yoruba",
+        "correctAnswer": "Kí ló dé",
+        "explain": "\"Kí ló dé?\" = what has come (up)? = why? / what is wrong?",
+        "explainFr": "« Kí ló dé ? » = qu'est-ce qui est arrivé ? = pourquoi ? / qu'y a-t-il ?"
+      },
+      {
+        "id": "yo-k2b6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Person\" in Yoruba?",
+        "questionFr": "Comment dit-on « Personne » en yoruba ?",
+        "correctAnswer": "Ẹni",
+        "options": [
+          "Kí ni èyí?",
+          "Ọ̀rẹ́ mi",
+          "Kí ni?",
+          "Ẹni"
+        ],
+        "explain": "\"Ẹni\" = Person.",
+        "explainFr": "« Ẹni » = Personne."
+      },
+      {
+        "id": "yo-k2b6-q7",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"Gbé iṣu méjì wá.\" Give the right number.",
+        "questionFr": "Bísí demande : « Gbé iṣu méjì wá. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Two yams.",
+        "explainFr": "Deux ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé iṣu méjì wá.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "yo-k2b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en yoruba ?",
+        "correctAnswer": "Ó rẹ̀ mí",
+        "options": [
+          "Mo fẹ́",
+          "Òùngbẹ ń gbẹ mí",
+          "Ó rẹ̀ mí",
+          "Nítorí pé"
+        ],
+        "explain": "\"Ó rẹ̀ mí\" = I am tired.",
+        "explainFr": "« Ó rẹ̀ mí » = Je suis fatigué."
+      },
+      {
+        "id": "yo-k2b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Èyí ni\" mean?",
+        "questionFr": "Que veut dire « Èyí ni » ?",
+        "correctAnswer": "This is",
+        "options": [
+          "Who is it?",
+          "This is",
+          "What is it?",
+          "What is this?"
+        ],
+        "correctAnswerFr": "C'est",
+        "optionsFr": [
+          "Qui est-ce ?",
+          "C'est",
+          "Qu'est-ce que c'est ?",
+          "Qu'est-ce que c'est que ça ?"
+        ],
+        "explain": "\"Èyí ni\" = This is.",
+        "explainFr": "« Èyí ni » = C'est."
+      },
+      {
+        "id": "yo-k2b6-q10",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Market: straight on.",
+        "explainFr": "Le marché : tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Ibo ni ọjà wà? Lọ tààrà!"
+        }
+      },
+      {
+        "id": "yo-k2b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cinq (objets) » en yoruba ?",
+        "correctAnswer": "Márùn-ún",
+        "options": [
+          "Ìgbà wo?",
+          "Márùn-ún",
+          "Mélòó?",
+          "Méjì"
+        ],
+        "explain": "\"Márùn-ún\" = Five (things).",
+        "explainFr": "« Márùn-ún » = Cinq (objets)."
+      },
+      {
+        "id": "yo-k2b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ville » en yoruba ?",
+        "correctAnswer": "Ìlú",
+        "options": [
+          "Ìlú",
+          "Nítòsí",
+          "Ibẹ̀",
+          "Ọ̀nà"
+        ],
+        "explain": "\"Ìlú\" = Town.",
+        "explainFr": "« Ìlú » = Ville."
+      },
+      {
+        "id": "yo-k2b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Òùngbẹ ń gbẹ mí! Gbé omi wá.\"",
+        "questionFr": "Fais ce que dit Túndé : « Òùngbẹ ń gbẹ mí! Gbé omi wá. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Túndé is thirsty.",
+        "explainFr": "Túndé a soif.",
+        "act": {
+          "scene": "obi",
+          "line": "Òùngbẹ ń gbẹ mí! Gbé omi wá.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k2b6-q14",
+        "type": "multiple-choice",
+        "question": "What is the answer to \"Kí ni èyí?\" about the kola?",
+        "questionFr": "Quelle est la réponse à « Kí ni èyí ? » pour la kola ?",
+        "correctAnswer": "Obì ni",
+        "options": [
+          "Obì ni",
+          "Bísí ni",
+          "Ó dàbọ̀",
+          "Kò tọ́pẹ́"
+        ],
+        "explain": "\"Obì ni\" = it is kola.",
+        "explainFr": "« Obì ni » = c'est de la kola."
+      },
+      {
+        "id": "yo-k2b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Because\" in Yoruba?",
+        "questionFr": "Comment dit-on « Parce que » en yoruba ?",
+        "correctAnswer": "Nítorí pé",
+        "options": [
+          "Ó rẹ̀ mí",
+          "Nítorí pé",
+          "Mo fẹ́",
+          "Òùngbẹ ń gbẹ mí"
+        ],
+        "explain": "\"Nítorí pé\" = Because.",
+        "explainFr": "« Nítorí pé » = Parce que."
+      },
+      {
+        "id": "yo-k2b6-q16",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí asks: \"Mo fẹ́ iṣu mẹ́ta.\" Give the right number.",
+        "questionFr": "Olóyè Àjàyí demande : « Mo fẹ́ iṣu mẹ́ta. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three yams for the chief.",
+        "explainFr": "Trois ignames pour le chef.",
+        "act": {
+          "scene": "obi",
+          "line": "Mo fẹ́ iṣu mẹ́ta.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "yo-k2b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Why? What happened?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pourquoi ? Qu'est-ce qui se passe ? » en yoruba ?",
+        "correctAnswer": "Kí ló dé?",
+        "options": [
+          "Ó rẹ̀ mí",
+          "Òùngbẹ ń gbẹ mí",
+          "Kí ló dé?",
+          "Nítorí pé"
+        ],
+        "explain": "\"Kí ló dé?\" = what has come (up)? = why? / what is wrong?",
+        "explainFr": "« Kí ló dé ? » = qu'est-ce qui est arrivé ? = pourquoi ? / qu'y a-t-il ?"
+      },
+      {
+        "id": "yo-k2b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Ta ni?\" mean?",
+        "questionFr": "Que veut dire « Ta ni? » ?",
+        "correctAnswer": "Who is it?",
+        "options": [
+          "Who is it?",
+          "This is",
+          "My friend",
+          "What is this?"
+        ],
+        "correctAnswerFr": "Qui est-ce ?",
+        "optionsFr": [
+          "Qui est-ce ?",
+          "C'est",
+          "Mon ami",
+          "Qu'est-ce que c'est que ça ?"
+        ],
+        "explain": "\"Ta ni?\" = Who is it?",
+        "explainFr": "« Ta ni? » = Qui est-ce ?"
+      },
+      {
+        "id": "yo-k2b6-q19",
+        "type": "multiple-choice",
+        "question": "Evening. Kúnlé asks \"Ìgbà wo ni a máa jó?\" What is he asking?",
+        "questionFr": "Le soir. Kúnlé demande « Ìgbà wo ni a máa jó ? » Que demande-t-il ?",
+        "correctAnswer": "When we will dance",
+        "options": [
+          "When we will dance",
+          "Where the drum is",
+          "Who will dance",
+          "Why we dance"
+        ],
+        "correctAnswerFr": "Quand on dansera",
+        "optionsFr": [
+          "Quand on dansera",
+          "Où est le tambour",
+          "Qui va danser",
+          "Pourquoi on danse"
+        ],
+        "talk": {
+          "who": "obinna",
+          "line": "Ìgbà wo ni a máa jó?"
+        }
+      },
+      {
+        "id": "yo-k2b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"How many?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Combien ? » en yoruba ?",
+        "correctAnswer": "Mélòó?",
+        "options": [
+          "Márùn-ún",
+          "Mélòó?",
+          "Ìgbà wo?",
+          "Mẹ́rin"
+        ],
+        "explain": "\"Mélòó?\" = How many?",
+        "explainFr": "« Mélòó? » = Combien ?"
+      }
+    ]
+  },
+  {
+    "id": "yo-k2b-7",
+    "stageId": "yoruba-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò ìbéèrè: the chief's question test",
+    "titleFr": "Ìdánwò ìbéèrè : l'épreuve des questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2b7-q1",
+        "type": "multiple-choice",
+        "question": "The chief's question test. He points at the kola: \"Kí ni èyí?\"",
+        "questionFr": "L'épreuve des questions. Le chef montre la kola : « Kí ni èyí ? »",
+        "correctAnswer": "Obì ni",
+        "options": [
+          "Obì ni",
+          "Ta ni",
+          "Ibẹ̀ ni",
+          "Èmi ni"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Kí ni èyí?",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k2b7-m1",
+        "type": "type-answer",
+        "question": "Type \"Why? What happened?\" in Yoruba",
+        "questionFr": "Écris « Pourquoi ? Qu'est-ce qui se passe ? » en yoruba",
+        "correctAnswer": "Kí ló dé",
+        "explain": "\"Kí ló dé?\" = what has come (up)? = why? / what is wrong?",
+        "explainFr": "« Kí ló dé ? » = qu'est-ce qui est arrivé ? = pourquoi ? / qu'y a-t-il ?"
+      },
+      {
+        "id": "yo-k2b7-m2",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"Gbé iṣu méjì wá.\" Give the right number.",
+        "questionFr": "Bísí demande : « Gbé iṣu méjì wá. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Two yams.",
+        "explainFr": "Deux ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé iṣu méjì wá.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "yo-k2b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Ibo ni?\" mean?",
+        "questionFr": "Que veut dire « Ibo ni? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "Where is it?",
+          "Town",
+          "There",
+          "Near"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "Où est-ce ?",
+          "Ville",
+          "Là-bas",
+          "Près"
+        ],
+        "explain": "\"Ibo ni?\" = Where is it?",
+        "explainFr": "« Ibo ni? » = Où est-ce ?"
+      },
+      {
+        "id": "yo-k2b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹni\" mean?",
+        "questionFr": "Que veut dire « Ẹni » ?",
+        "correctAnswer": "Person",
+        "options": [
+          "This is",
+          "Person",
+          "My friend",
+          "What is it?"
+        ],
+        "correctAnswerFr": "Personne",
+        "optionsFr": [
+          "C'est",
+          "Personne",
+          "Mon ami",
+          "Qu'est-ce que c'est ?"
+        ],
+        "explain": "\"Ẹni\" = Person.",
+        "explainFr": "« Ẹni » = Personne."
+      },
+      {
+        "id": "yo-k2b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Ibí\" mean?",
+        "questionFr": "Que veut dire « Ibí » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Town",
+          "Where is it?",
+          "It is over there",
+          "Here"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Ville",
+          "Où est-ce ?",
+          "C'est là-bas",
+          "Ici"
+        ],
+        "explain": "\"Ibí\" = Here.",
+        "explainFr": "« Ibí » = Ici."
+      },
+      {
+        "id": "yo-k2b7-m6",
+        "type": "type-answer",
+        "question": "Type \"Because\" in Yoruba",
+        "questionFr": "Écris « Parce que » en yoruba",
+        "correctAnswer": "Nítorí pé",
+        "explain": "\"Nítorí pé\" = Because.",
+        "explainFr": "« Nítorí pé » = Parce que."
+      },
+      {
+        "id": "yo-k2b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Mo fẹ́\" mean?",
+        "questionFr": "Que veut dire « Mo fẹ́ » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "I am hungry",
+          "I want",
+          "Why? What happened?",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "J'ai faim",
+          "Je veux",
+          "Pourquoi ? Qu'est-ce qui se passe ?",
+          "J'ai soif"
+        ],
+        "explain": "\"Mo fẹ́\" = I want.",
+        "explainFr": "« Mo fẹ́ » = Je veux."
+      },
+      {
+        "id": "yo-k2b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ó wà níbẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ó wà níbẹ̀ » ?",
+        "correctAnswer": "It is over there",
+        "options": [
+          "Road, way",
+          "Where is it?",
+          "There",
+          "It is over there"
+        ],
+        "correctAnswerFr": "C'est là-bas",
+        "optionsFr": [
+          "Route, chemin",
+          "Où est-ce ?",
+          "Là-bas",
+          "C'est là-bas"
+        ],
+        "explain": "\"Ó wà níbẹ̀\" = It is over there.",
+        "explainFr": "« Ó wà níbẹ̀ » = C'est là-bas."
+      },
+      {
+        "id": "yo-k2b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Why? What happened?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pourquoi ? Qu'est-ce qui se passe ? » en yoruba ?",
+        "correctAnswer": "Kí ló dé?",
+        "options": [
+          "Ó rẹ̀ mí",
+          "Òùngbẹ ń gbẹ mí",
+          "Kí ló dé?",
+          "Nítorí pé"
+        ],
+        "explain": "\"Kí ló dé?\" = what has come (up)? = why? / what is wrong?",
+        "explainFr": "« Kí ló dé ? » = qu'est-ce qui est arrivé ? = pourquoi ? / qu'y a-t-il ?"
+      },
+      {
+        "id": "yo-k2b7-m10",
+        "type": "type-answer",
+        "question": "Answer the chief: it is you (write \"It is me\": Èmi ni).",
+        "questionFr": "Réponds au chef : c'est toi (« C'est moi » : Èmi ni).",
+        "correctAnswer": "Èmi ni",
+        "explain": "\"Èmi\" = me (strong form), \"ni\" = it is.",
+        "explainFr": "« Èmi » = moi, « ni » = c'est."
+      },
+      {
+        "id": "yo-k2b7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Kí ni?\" mean?",
+        "questionFr": "Que veut dire « Kí ni? » ?",
+        "correctAnswer": "What is it?",
+        "options": [
+          "Person",
+          "My younger sibling",
+          "What is it?",
+          "This is"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Personne",
+          "Mon cadet",
+          "Qu'est-ce que c'est ?",
+          "C'est"
+        ],
+        "explain": "\"Kí ni?\" = What is it?",
+        "explainFr": "« Kí ni? » = Qu'est-ce que c'est ?"
+      },
+      {
+        "id": "yo-k2b7-m12",
+        "type": "type-answer",
+        "question": "Answer the chief: you will come back tomorrow. Type \"tomorrow\".",
+        "questionFr": "Réponds au chef : tu reviendras demain. Écris « demain ».",
+        "correctAnswer": "Ọ̀la"
+      },
+      {
+        "id": "yo-k2b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Kí ni èyí?\" mean?",
+        "questionFr": "Que veut dire « Kí ni èyí? » ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is it?",
+          "Person",
+          "What is this?",
+          "My friend"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est que ça ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Personne",
+          "Qu'est-ce que c'est que ça ?",
+          "Mon ami"
+        ],
+        "explain": "\"Èyí\" = this.",
+        "explainFr": "« Èyí » = ceci."
+      },
+      {
+        "id": "yo-k2b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"When?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Quand ? » en yoruba ?",
+        "correctAnswer": "Ìgbà wo?",
+        "options": [
+          "Mélòó?",
+          "Ìgbà wo?",
+          "Méjì",
+          "Kan"
+        ],
+        "explain": "\"Ìgbà wo?\" = When?",
+        "explainFr": "« Ìgbà wo? » = Quand ?"
+      },
+      {
+        "id": "yo-k2b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Mélòó?\" mean?",
+        "questionFr": "Que veut dire « Mélòó? » ?",
+        "correctAnswer": "How many?",
+        "options": [
+          "How many?",
+          "Four (things)",
+          "Five (things)",
+          "One (thing)"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Combien ?",
+          "Quatre (objets)",
+          "Cinq (objets)",
+          "Un (objet)"
+        ],
+        "explain": "\"Mélòó?\" = How many?",
+        "explainFr": "« Mélòó? » = Combien ?"
+      },
+      {
+        "id": "yo-k2b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Mẹ́rin\" mean?",
+        "questionFr": "Que veut dire « Mẹ́rin » ?",
+        "correctAnswer": "Four (things)",
+        "options": [
+          "How many?",
+          "Four (things)",
+          "When?",
+          "Two (things)"
+        ],
+        "correctAnswerFr": "Quatre (objets)",
+        "optionsFr": [
+          "Combien ?",
+          "Quatre (objets)",
+          "Quand ?",
+          "Deux (objets)"
+        ],
+        "explain": "\"Mẹ́rin\" = Four (things).",
+        "explainFr": "« Mẹ́rin » = Quatre (objets)."
+      },
+      {
+        "id": "yo-k2b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en yoruba ?",
+        "correctAnswer": "Ibo ni?",
+        "options": [
+          "Nítòsí",
+          "Ibo ni?",
+          "Ìlú",
+          "Ibẹ̀"
+        ],
+        "explain": "\"Ibo ni?\" = Where is it?",
+        "explainFr": "« Ibo ni? » = Où est-ce ?"
+      },
+      {
+        "id": "yo-k2b7-m18",
+        "type": "multiple-choice",
+        "question": "Show Túndé the way. Tap the road.",
+        "questionFr": "Montre le chemin à Túndé. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Market: straight on.",
+        "explainFr": "Le marché : tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Ibo ni ọjà wà? Lọ tààrà!"
+        }
+      },
+      {
+        "id": "yo-k2b7-q20",
+        "type": "multiple-choice",
+        "question": "The chief is proud. What does \"O mọ ìbéèrè\" mean?",
+        "questionFr": "Le chef est fier. Que veut dire « O mọ ìbéèrè » ?",
+        "correctAnswer": "You know how to ask questions",
+        "options": [
+          "You know how to ask questions",
+          "You ask too much",
+          "You know the king",
+          "You must go home"
+        ],
+        "correctAnswerFr": "Tu sais poser des questions",
+        "optionsFr": [
+          "Tu sais poser des questions",
+          "Tu demandes trop",
+          "Tu connais le roi",
+          "Tu dois rentrer"
+        ],
+        "explain": "\"Ìbéèrè\" = questions, \"o mọ\" = you know.",
+        "explainFr": "« Ìbéèrè » = les questions, « o mọ » = tu sais.",
+        "talk": {
+          "who": "elder",
+          "line": "O mọ ìbéèrè, ọmọ mi!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k2c-1",
+    "stageId": "yoruba-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Òwe lẹṣin ọ̀rọ̀: what proverbs are",
+    "titleFr": "Òwe lẹṣin ọ̀rọ̀ : ce que sont les proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2c1-q1",
+        "type": "multiple-choice",
+        "question": "The chief says: \"Òwe lẹṣin ọ̀rọ̀.\" What does it say a proverb is?",
+        "questionFr": "Le chef dit : « Òwe lẹṣin ọ̀rọ̀. » Que dit-il du proverbe ?",
+        "correctAnswer": "The horse of words",
+        "options": [
+          "The horse of words",
+          "The food of kings",
+          "A children's game",
+          "A kind of drum"
+        ],
+        "correctAnswerFr": "Le cheval des paroles",
+        "optionsFr": [
+          "Le cheval des paroles",
+          "La nourriture des rois",
+          "Un jeu d'enfant",
+          "Une sorte de tambour"
+        ],
+        "explain": "\"Òwe lẹṣin ọ̀rọ̀\" = a proverb is the horse of words (lẹṣin = ni ẹṣin, is the horse): it carries the talk where plain words can't go.",
+        "explainFr": "« Òwe lẹṣin ọ̀rọ̀ » = le proverbe est le cheval des paroles : il porte la parole là où les mots simples ne vont pas.",
+        "talk": {
+          "who": "elder",
+          "line": "Òwe lẹṣin ọ̀rọ̀.",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k2c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Òwe\" mean?",
+        "questionFr": "Que veut dire « Òwe » ?",
+        "correctAnswer": "Proverb",
+        "options": [
+          "Word, speech",
+          "Horse",
+          "Proverb",
+          "Wisdom"
+        ],
+        "correctAnswerFr": "Proverbe",
+        "optionsFr": [
+          "Parole",
+          "Cheval",
+          "Proverbe",
+          "Sagesse"
+        ],
+        "explain": "\"Òwe\" = Proverb.",
+        "explainFr": "« Òwe » = Proverbe."
+      },
+      {
+        "id": "yo-k2c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀rọ̀\" mean?",
+        "questionFr": "Que veut dire « Ọ̀rọ̀ » ?",
+        "correctAnswer": "Word, speech",
+        "options": [
+          "Get lost",
+          "Meaning",
+          "Proverb",
+          "Word, speech"
+        ],
+        "correctAnswerFr": "Parole",
+        "optionsFr": [
+          "Se perdre",
+          "Sens",
+          "Proverbe",
+          "Parole"
+        ],
+        "explain": "\"Ọ̀rọ̀\" = Word, speech.",
+        "explainFr": "« Ọ̀rọ̀ » = Parole."
+      },
+      {
+        "id": "yo-k2c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹṣin\" mean?",
+        "questionFr": "Que veut dire « Ẹṣin » ?",
+        "correctAnswer": "Horse",
+        "options": [
+          "Wisdom",
+          "Horse",
+          "Word, speech",
+          "Get lost"
+        ],
+        "correctAnswerFr": "Cheval",
+        "optionsFr": [
+          "Sagesse",
+          "Cheval",
+          "Parole",
+          "Se perdre"
+        ],
+        "explain": "\"Ẹṣin\" = Horse.",
+        "explainFr": "« Ẹṣin » = Cheval."
+      },
+      {
+        "id": "yo-k2c1-q5",
+        "type": "multiple-choice",
+        "question": "The proverb goes on: when words get lost, we use proverbs to... ?",
+        "questionFr": "Le proverbe continue : quand les mots se perdent, on utilise les proverbes pour... ?",
+        "correctAnswer": "find them again",
+        "options": [
+          "find them again",
+          "forget them",
+          "sell them",
+          "hide them"
+        ],
+        "correctAnswerFr": "les retrouver",
+        "optionsFr": [
+          "les retrouver",
+          "les oublier",
+          "les vendre",
+          "les cacher"
+        ],
+        "explain": "\"Bí ọ̀rọ̀ bá sọnù, òwe la fi ń wá a\" = if words get lost, it is with proverbs that we look for them.",
+        "explainFr": "« Bí ọ̀rọ̀ bá sọnù, òwe la fi ń wá a » = si la parole se perd, c'est avec les proverbes qu'on la cherche."
+      },
+      {
+        "id": "yo-k2c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ìtumọ̀\" mean?",
+        "questionFr": "Que veut dire « Ìtumọ̀ » ?",
+        "correctAnswer": "Meaning",
+        "options": [
+          "Get lost",
+          "Wisdom",
+          "Horse",
+          "Meaning"
+        ],
+        "correctAnswerFr": "Sens",
+        "optionsFr": [
+          "Se perdre",
+          "Sagesse",
+          "Cheval",
+          "Sens"
+        ],
+        "explain": "\"Ìtumọ̀\" = Meaning.",
+        "explainFr": "« Ìtumọ̀ » = Sens."
+      },
+      {
+        "id": "yo-k2c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ọgbọ́n\" mean?",
+        "questionFr": "Que veut dire « Ọgbọ́n » ?",
+        "correctAnswer": "Wisdom",
+        "options": [
+          "Horse",
+          "Meaning",
+          "Proverb",
+          "Wisdom"
+        ],
+        "correctAnswerFr": "Sagesse",
+        "optionsFr": [
+          "Cheval",
+          "Sens",
+          "Proverbe",
+          "Sagesse"
+        ],
+        "explain": "\"Ọgbọ́n\" = Wisdom.",
+        "explainFr": "« Ọgbọ́n » = Sagesse."
+      },
+      {
+        "id": "yo-k2c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sọnù\" mean?",
+        "questionFr": "Que veut dire « Sọnù » ?",
+        "correctAnswer": "Get lost",
+        "options": [
+          "Get lost",
+          "Word, speech",
+          "Wisdom",
+          "Meaning"
+        ],
+        "correctAnswerFr": "Se perdre",
+        "optionsFr": [
+          "Se perdre",
+          "Parole",
+          "Sagesse",
+          "Sens"
+        ],
+        "explain": "\"Sọnù\" = Get lost.",
+        "explainFr": "« Sọnù » = Se perdre."
+      },
+      {
+        "id": "yo-k2c1-q9",
+        "type": "multiple-choice",
+        "question": "Who uses proverbs the most in a Yoruba town?",
+        "questionFr": "Qui utilise le plus les proverbes ?",
+        "correctAnswer": "The elders",
+        "options": [
+          "The elders",
+          "Babies",
+          "Animals",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Les anciens",
+        "optionsFr": [
+          "Les anciens",
+          "Les bébés",
+          "Les animaux",
+          "Personne"
+        ],
+        "explain": "Proverbs show wisdom (ọgbọ́n). A young person often says \"Tótó, ó ṣe bí òwe\" before one: \"excuse me, it sounds like a proverb\", out of respect.",
+        "explainFr": "Les proverbes montrent la sagesse (ọgbọ́n). Un jeune dit souvent « Tótó, ó ṣe bí òwe » avant : « pardon, cela ressemble à un proverbe », par respect."
+      },
+      {
+        "id": "yo-k2c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get lost\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se perdre » en yoruba ?",
+        "correctAnswer": "Sọnù",
+        "options": [
+          "Sọnù",
+          "Ọ̀rọ̀",
+          "Ọgbọ́n",
+          "Ìtumọ̀"
+        ],
+        "explain": "\"Sọnù\" = Get lost.",
+        "explainFr": "« Sọnù » = Se perdre."
+      },
+      {
+        "id": "yo-k2c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Horse\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cheval » en yoruba ?",
+        "correctAnswer": "Ẹṣin",
+        "options": [
+          "Sọnù",
+          "Ọ̀rọ̀",
+          "Ọgbọ́n",
+          "Ẹṣin"
+        ],
+        "explain": "\"Ẹṣin\" = Horse.",
+        "explainFr": "« Ẹṣin » = Cheval."
+      },
+      {
+        "id": "yo-k2c1-q12",
+        "type": "type-answer",
+        "question": "Type \"Horse\" in Yoruba",
+        "questionFr": "Écris « Cheval » en yoruba",
+        "correctAnswer": "Ẹṣin",
+        "explain": "\"Ẹṣin\" = Horse.",
+        "explainFr": "« Ẹṣin » = Cheval."
+      },
+      {
+        "id": "yo-k2c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Jókòó, ká sọ̀rọ̀.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Jókòó, ká sọ̀rọ̀. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Ká sọ̀rọ̀\" = let us talk.",
+        "explainFr": "« Ká sọ̀rọ̀ » = parlons.",
+        "act": {
+          "scene": "obi",
+          "line": "Jókòó, ká sọ̀rọ̀.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k2c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Word, speech\" in Yoruba",
+        "questionFr": "Écris « Parole » en yoruba",
+        "correctAnswer": "Ọ̀rọ̀",
+        "explain": "\"Ọ̀rọ̀\" = Word, speech.",
+        "explainFr": "« Ọ̀rọ̀ » = Parole."
+      },
+      {
+        "id": "yo-k2c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sagesse » en yoruba ?",
+        "correctAnswer": "Ọgbọ́n",
+        "options": [
+          "Ẹṣin",
+          "Ìtumọ̀",
+          "Òwe",
+          "Ọgbọ́n"
+        ],
+        "explain": "\"Ọgbọ́n\" = Wisdom.",
+        "explainFr": "« Ọgbọ́n » = Sagesse."
+      },
+      {
+        "id": "yo-k2c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meaning\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sens » en yoruba ?",
+        "correctAnswer": "Ìtumọ̀",
+        "options": [
+          "Ọgbọ́n",
+          "Ìtumọ̀",
+          "Òwe",
+          "Ọ̀rọ̀"
+        ],
+        "explain": "\"Ìtumọ̀\" = Meaning.",
+        "explainFr": "« Ìtumọ̀ » = Sens."
+      },
+      {
+        "id": "yo-k2c1-q17",
+        "type": "multiple-choice",
+        "question": "What does \"ìtumọ̀\" mean in \"Kí ni ìtumọ̀ òwe yìí?\"",
+        "questionFr": "Que veut dire « ìtumọ̀ » dans « Kí ni ìtumọ̀ òwe yìí ? »",
+        "correctAnswer": "meaning",
+        "options": [
+          "meaning",
+          "horse",
+          "king",
+          "drum"
+        ],
+        "correctAnswerFr": "sens",
+        "optionsFr": [
+          "sens",
+          "cheval",
+          "roi",
+          "tambour"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kí ni ìtumọ̀ òwe yìí?"
+        }
+      },
+      {
+        "id": "yo-k2c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Proverb\" in Yoruba",
+        "questionFr": "Écris « Proverbe » en yoruba",
+        "correctAnswer": "Òwe",
+        "explain": "\"Òwe\" = Proverb.",
+        "explainFr": "« Òwe » = Proverbe."
+      },
+      {
+        "id": "yo-k2c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Word, speech\" in Yoruba?",
+        "questionFr": "Comment dit-on « Parole » en yoruba ?",
+        "correctAnswer": "Ọ̀rọ̀",
+        "options": [
+          "Ìtumọ̀",
+          "Sọnù",
+          "Ọ̀rọ̀",
+          "Òwe"
+        ],
+        "explain": "\"Ọ̀rọ̀\" = Word, speech.",
+        "explainFr": "« Ọ̀rọ̀ » = Parole."
+      },
+      {
+        "id": "yo-k2c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Proverb\" in Yoruba?",
+        "questionFr": "Comment dit-on « Proverbe » en yoruba ?",
+        "correctAnswer": "Òwe",
+        "options": [
+          "Ìtumọ̀",
+          "Òwe",
+          "Sọnù",
+          "Ọ̀rọ̀"
+        ],
+        "explain": "\"Òwe\" = Proverb.",
+        "explainFr": "« Òwe » = Proverbe."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2c-2",
+    "stageId": "yoruba-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Àgbájọ ọwọ́: together we are strong",
+    "titleFr": "Àgbájọ ọwọ́ : l'union fait la force",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2c2-q1",
+        "type": "multiple-choice",
+        "question": "Kúnlé says: \"Àgbájọ ọwọ́ la fi ń sọ̀yà.\" What is it about?",
+        "questionFr": "Kúnlé dit : « Àgbájọ ọwọ́ la fi ń sọ̀yà. » De quoi parle-t-il ?",
+        "correctAnswer": "Unity: together we are strong",
+        "options": [
+          "Unity: together we are strong",
+          "Washing your hands",
+          "Beating a drum",
+          "Counting fingers"
+        ],
+        "correctAnswerFr": "L'unité : ensemble on est forts",
+        "optionsFr": [
+          "L'unité : ensemble on est forts",
+          "Se laver les mains",
+          "Battre le tambour",
+          "Compter ses doigts"
+        ],
+        "explain": "\"It is with the whole hand gathered together that we beat the chest (with pride)\": one finger alone can't. Unity is strength.",
+        "explainFr": "« C'est avec toute la main rassemblée qu'on se frappe la poitrine (de fierté) » : un doigt seul ne peut pas. L'union fait la force.",
+        "talk": {
+          "who": "obinna",
+          "line": "Àgbájọ ọwọ́ la fi ń sọ̀yà!",
+          "wave": true,
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k2c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ọwọ́\" mean?",
+        "questionFr": "Que veut dire « Ọwọ́ » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Hand",
+          "Chest",
+          "Unity",
+          "Strength"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Main",
+          "Poitrine",
+          "Unité",
+          "Force"
+        ],
+        "explain": "\"Ọwọ́\" = Hand.",
+        "explainFr": "« Ọwọ́ » = Main."
+      },
+      {
+        "id": "yo-k2c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Àgbájọ\" mean?",
+        "questionFr": "Que veut dire « Àgbájọ » ?",
+        "correctAnswer": "Gathered together",
+        "options": [
+          "Gathered together",
+          "Chest",
+          "Together",
+          "Hand"
+        ],
+        "correctAnswerFr": "Rassemblé",
+        "optionsFr": [
+          "Rassemblé",
+          "Poitrine",
+          "Ensemble",
+          "Main"
+        ],
+        "explain": "\"Àgbájọ\" = Gathered together.",
+        "explainFr": "« Àgbájọ » = Rassemblé."
+      },
+      {
+        "id": "yo-k2c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Àyà\" mean?",
+        "questionFr": "Que veut dire « Àyà » ?",
+        "correctAnswer": "Chest",
+        "options": [
+          "Chest",
+          "Unity",
+          "Together",
+          "Strength"
+        ],
+        "correctAnswerFr": "Poitrine",
+        "optionsFr": [
+          "Poitrine",
+          "Unité",
+          "Ensemble",
+          "Force"
+        ],
+        "explain": "\"Àyà\" = Chest.",
+        "explainFr": "« Àyà » = Poitrine."
+      },
+      {
+        "id": "yo-k2c2-q5",
+        "type": "multiple-choice",
+        "question": "In the proverb, what are the fingers like?",
+        "questionFr": "Dans le proverbe, à quoi ressemblent les doigts ?",
+        "correctAnswer": "People working together",
+        "options": [
+          "People working together",
+          "Drums",
+          "Kings",
+          "Yams"
+        ],
+        "correctAnswerFr": "Des gens qui travaillent ensemble",
+        "optionsFr": [
+          "Des gens qui travaillent ensemble",
+          "Des tambours",
+          "Des rois",
+          "Des ignames"
+        ]
+      },
+      {
+        "id": "yo-k2c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ìṣọ̀kan\" mean?",
+        "questionFr": "Que veut dire « Ìṣọ̀kan » ?",
+        "correctAnswer": "Unity",
+        "options": [
+          "Unity",
+          "Together",
+          "Chest",
+          "Strength"
+        ],
+        "correctAnswerFr": "Unité",
+        "optionsFr": [
+          "Unité",
+          "Ensemble",
+          "Poitrine",
+          "Force"
+        ],
+        "explain": "\"Ìṣọ̀kan\" = Unity.",
+        "explainFr": "« Ìṣọ̀kan » = Unité."
+      },
+      {
+        "id": "yo-k2c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Papọ̀\" mean?",
+        "questionFr": "Que veut dire « Papọ̀ » ?",
+        "correctAnswer": "Together",
+        "options": [
+          "Gathered together",
+          "Unity",
+          "Strength",
+          "Together"
+        ],
+        "correctAnswerFr": "Ensemble",
+        "optionsFr": [
+          "Rassemblé",
+          "Unité",
+          "Force",
+          "Ensemble"
+        ],
+        "explain": "\"Papọ̀\" = Together.",
+        "explainFr": "« Papọ̀ » = Ensemble."
+      },
+      {
+        "id": "yo-k2c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Agbára\" mean?",
+        "questionFr": "Que veut dire « Agbára » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Chest",
+          "Together",
+          "Unity"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Poitrine",
+          "Ensemble",
+          "Unité"
+        ],
+        "explain": "\"Agbára\" = Strength.",
+        "explainFr": "« Agbára » = Force."
+      },
+      {
+        "id": "yo-k2c2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Ẹ jẹ́ ká jó papọ̀!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Ẹ jẹ́ ká jó papọ̀! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Papọ̀\" = together: dance together.",
+        "explainFr": "« Papọ̀ » = ensemble : dansez ensemble.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jẹ́ ká jó papọ̀!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k2c2-q10",
+        "type": "type-answer",
+        "question": "Type \"Chest\" in Yoruba",
+        "questionFr": "Écris « Poitrine » en yoruba",
+        "correctAnswer": "Àyà",
+        "explain": "\"Àyà\" = Chest.",
+        "explainFr": "« Àyà » = Poitrine."
+      },
+      {
+        "id": "yo-k2c2-q11",
+        "type": "type-answer",
+        "question": "Type \"Gathered together\" in Yoruba",
+        "questionFr": "Écris « Rassemblé » en yoruba",
+        "correctAnswer": "Àgbájọ",
+        "explain": "\"Àgbájọ\" = Gathered together.",
+        "explainFr": "« Àgbájọ » = Rassemblé."
+      },
+      {
+        "id": "yo-k2c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Together\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ensemble » en yoruba ?",
+        "correctAnswer": "Papọ̀",
+        "options": [
+          "Ọwọ́",
+          "Papọ̀",
+          "Àgbájọ",
+          "Ìṣọ̀kan"
+        ],
+        "explain": "\"Papọ̀\" = Together.",
+        "explainFr": "« Papọ̀ » = Ensemble."
+      },
+      {
+        "id": "yo-k2c2-q13",
+        "type": "multiple-choice",
+        "question": "Bísí and Túndé carry the big basket together. Which proverb fits?",
+        "questionFr": "Bísí et Túndé portent le gros panier ensemble. Quel proverbe convient ?",
+        "correctAnswer": "Àgbájọ ọwọ́ la fi ń sọ̀yà",
+        "options": [
+          "Àgbájọ ọwọ́ la fi ń sọ̀yà",
+          "Òwe lẹṣin ọ̀rọ̀",
+          "Ó dàbọ̀",
+          "Kò tọ́pẹ́"
+        ]
+      },
+      {
+        "id": "yo-k2c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gathered together\" in Yoruba?",
+        "questionFr": "Comment dit-on « Rassemblé » en yoruba ?",
+        "correctAnswer": "Àgbájọ",
+        "options": [
+          "Papọ̀",
+          "Ìṣọ̀kan",
+          "Agbára",
+          "Àgbájọ"
+        ],
+        "explain": "\"Àgbájọ\" = Gathered together.",
+        "explainFr": "« Àgbájọ » = Rassemblé."
+      },
+      {
+        "id": "yo-k2c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Unity\" in Yoruba?",
+        "questionFr": "Comment dit-on « Unité » en yoruba ?",
+        "correctAnswer": "Ìṣọ̀kan",
+        "options": [
+          "Àgbájọ",
+          "Ọwọ́",
+          "Àyà",
+          "Ìṣọ̀kan"
+        ],
+        "explain": "\"Ìṣọ̀kan\" = Unity.",
+        "explainFr": "« Ìṣọ̀kan » = Unité."
+      },
+      {
+        "id": "yo-k2c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand\" in Yoruba?",
+        "questionFr": "Comment dit-on « Main » en yoruba ?",
+        "correctAnswer": "Ọwọ́",
+        "options": [
+          "Ọwọ́",
+          "Àyà",
+          "Àgbájọ",
+          "Papọ̀"
+        ],
+        "explain": "\"Ọwọ́\" = Hand.",
+        "explainFr": "« Ọwọ́ » = Main."
+      },
+      {
+        "id": "yo-k2c2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Gbé apẹ̀rẹ̀, ká gbé e papọ̀.\"",
+        "questionFr": "Fais ce que dit Bísí : « Gbé apẹ̀rẹ̀, ká gbé e papọ̀. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry it together.",
+        "explainFr": "Portez-le ensemble.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé apẹ̀rẹ̀, ká gbé e papọ̀.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k2c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Yoruba?",
+        "questionFr": "Comment dit-on « Force » en yoruba ?",
+        "correctAnswer": "Agbára",
+        "options": [
+          "Àyà",
+          "Agbára",
+          "Ọwọ́",
+          "Ìṣọ̀kan"
+        ],
+        "explain": "\"Agbára\" = Strength.",
+        "explainFr": "« Agbára » = Force."
+      },
+      {
+        "id": "yo-k2c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Hand\" in Yoruba",
+        "questionFr": "Écris « Main » en yoruba",
+        "correctAnswer": "Ọwọ́",
+        "explain": "\"Ọwọ́\" = Hand.",
+        "explainFr": "« Ọwọ́ » = Main."
+      },
+      {
+        "id": "yo-k2c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chest\" in Yoruba?",
+        "questionFr": "Comment dit-on « Poitrine » en yoruba ?",
+        "correctAnswer": "Àyà",
+        "options": [
+          "Àgbájọ",
+          "Àyà",
+          "Ìṣọ̀kan",
+          "Papọ̀"
+        ],
+        "explain": "\"Àyà\" = Chest.",
+        "explainFr": "« Àyà » = Poitrine."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2c-3",
+    "stageId": "yoruba-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ìwà lẹ̀wà: character is beauty",
+    "titleFr": "Ìwà lẹ̀wà : le caractère, c'est la beauté",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2c3-q1",
+        "type": "multiple-choice",
+        "question": "Bísí's grandmother says \"Ìwà lẹ̀wà\". What does it mean?",
+        "questionFr": "La grand-mère de Bísí dit « Ìwà lẹ̀wà ». Que veut dire ce proverbe ?",
+        "correctAnswer": "Character is beauty",
+        "options": [
+          "Character is beauty",
+          "Beauty is money",
+          "Talk is cheap",
+          "The king is strong"
+        ],
+        "correctAnswerFr": "Le caractère, c'est la beauté",
+        "optionsFr": [
+          "Le caractère, c'est la beauté",
+          "La beauté, c'est l'argent",
+          "Les paroles ne coûtent rien",
+          "Le roi est fort"
+        ],
+        "explain": "\"Ìwà lẹ̀wà\" = ìwà ni ẹwà: good character is the real beauty.",
+        "explainFr": "« Ìwà lẹ̀wà » = ìwà ni ẹwà : le bon caractère est la vraie beauté.",
+        "talk": {
+          "who": "ada",
+          "line": "Ìwà lẹ̀wà!",
+          "reply": "Òótọ́ ni!"
+        }
+      },
+      {
+        "id": "yo-k2c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ìwà\" mean?",
+        "questionFr": "Que veut dire « Ìwà » ?",
+        "correctAnswer": "Character",
+        "options": [
+          "Pride, arrogance",
+          "Kindness",
+          "Patience",
+          "Character"
+        ],
+        "correctAnswerFr": "Caractère",
+        "optionsFr": [
+          "Orgueil",
+          "Gentillesse",
+          "Patience",
+          "Caractère"
+        ],
+        "explain": "\"Ìwà\" = Character.",
+        "explainFr": "« Ìwà » = Caractère."
+      },
+      {
+        "id": "yo-k2c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹwà\" mean?",
+        "questionFr": "Que veut dire « Ẹwà » ?",
+        "correctAnswer": "Beauty",
+        "options": [
+          "Character",
+          "Kindness",
+          "Beauty",
+          "Father (also: the greatest)"
+        ],
+        "correctAnswerFr": "Beauté",
+        "optionsFr": [
+          "Caractère",
+          "Gentillesse",
+          "Beauté",
+          "Père (aussi : le plus grand)"
+        ],
+        "explain": "\"Ẹwà\" = Beauty.",
+        "explainFr": "« Ẹwà » = Beauté."
+      },
+      {
+        "id": "yo-k2c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Sùúrù\" mean?",
+        "questionFr": "Que veut dire « Sùúrù » ?",
+        "correctAnswer": "Patience",
+        "options": [
+          "Patience",
+          "Beauty",
+          "Character",
+          "Pride, arrogance"
+        ],
+        "correctAnswerFr": "Patience",
+        "optionsFr": [
+          "Patience",
+          "Beauté",
+          "Caractère",
+          "Orgueil"
+        ],
+        "explain": "\"Sùúrù\" = Patience.",
+        "explainFr": "« Sùúrù » = Patience."
+      },
+      {
+        "id": "yo-k2c3-q5",
+        "type": "multiple-choice",
+        "question": "The chief says \"Sùúrù ni baba ìwà.\" What is the father of good character?",
+        "questionFr": "Le chef dit « Sùúrù ni baba ìwà. » Quel est le père du bon caractère ?",
+        "correctAnswer": "Patience",
+        "options": [
+          "Patience",
+          "Money",
+          "Strength",
+          "Speed"
+        ],
+        "correctAnswerFr": "La patience",
+        "optionsFr": [
+          "La patience",
+          "L'argent",
+          "La force",
+          "La vitesse"
+        ],
+        "explain": "\"Patience is the father of character\": \"baba\" = father, here the greatest, the source.",
+        "explainFr": "« La patience est le père du caractère » : « baba » = père, ici le plus grand, la source.",
+        "talk": {
+          "who": "elder",
+          "line": "Sùúrù ni baba ìwà.",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k2c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Baba\" mean?",
+        "questionFr": "Que veut dire « Baba » ?",
+        "correctAnswer": "Father (also: the greatest)",
+        "options": [
+          "Character",
+          "Patience",
+          "Beauty",
+          "Father (also: the greatest)"
+        ],
+        "correctAnswerFr": "Père (aussi : le plus grand)",
+        "optionsFr": [
+          "Caractère",
+          "Patience",
+          "Beauté",
+          "Père (aussi : le plus grand)"
+        ],
+        "explain": "\"Baba\" = Father (also: the greatest).",
+        "explainFr": "« Baba » = Père (aussi : le plus grand)."
+      },
+      {
+        "id": "yo-k2c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Inú rere\" mean?",
+        "questionFr": "Que veut dire « Inú rere » ?",
+        "correctAnswer": "Kindness",
+        "options": [
+          "Pride, arrogance",
+          "Character",
+          "Kindness",
+          "Father (also: the greatest)"
+        ],
+        "correctAnswerFr": "Gentillesse",
+        "optionsFr": [
+          "Orgueil",
+          "Caractère",
+          "Gentillesse",
+          "Père (aussi : le plus grand)"
+        ],
+        "explain": "\"Inú rere\" = a good inside: kindness.",
+        "explainFr": "« Inú rere » = un bon intérieur : la gentillesse."
+      },
+      {
+        "id": "yo-k2c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ìgbéraga\" mean?",
+        "questionFr": "Que veut dire « Ìgbéraga » ?",
+        "correctAnswer": "Pride, arrogance",
+        "options": [
+          "Kindness",
+          "Pride, arrogance",
+          "Beauty",
+          "Patience"
+        ],
+        "correctAnswerFr": "Orgueil",
+        "optionsFr": [
+          "Gentillesse",
+          "Orgueil",
+          "Beauté",
+          "Patience"
+        ],
+        "explain": "\"Ìgbéraga\" = Pride, arrogance.",
+        "explainFr": "« Ìgbéraga » = Orgueil."
+      },
+      {
+        "id": "yo-k2c3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Dúró! Ní sùúrù.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Dúró! Ní sùúrù. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Ní sùúrù\" = be patient: sit and wait.",
+        "explainFr": "« Ní sùúrù » = sois patient : assieds-toi et attends.",
+        "act": {
+          "scene": "obi",
+          "line": "Dúró! Ní sùúrù.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k2c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Father (also: the greatest)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Père (aussi : le plus grand) » en yoruba ?",
+        "correctAnswer": "Baba",
+        "options": [
+          "Sùúrù",
+          "Baba",
+          "Ìgbéraga",
+          "Ìwà"
+        ],
+        "explain": "\"Baba\" = Father (also: the greatest).",
+        "explainFr": "« Baba » = Père (aussi : le plus grand)."
+      },
+      {
+        "id": "yo-k2c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kindness\" in Yoruba?",
+        "questionFr": "Comment dit-on « Gentillesse » en yoruba ?",
+        "correctAnswer": "Inú rere",
+        "options": [
+          "Baba",
+          "Inú rere",
+          "Ìgbéraga",
+          "Sùúrù"
+        ],
+        "explain": "\"Inú rere\" = a good inside: kindness.",
+        "explainFr": "« Inú rere » = un bon intérieur : la gentillesse."
+      },
+      {
+        "id": "yo-k2c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Beauty\" in Yoruba",
+        "questionFr": "Écris « Beauté » en yoruba",
+        "correctAnswer": "Ẹwà",
+        "explain": "\"Ẹwà\" = Beauty.",
+        "explainFr": "« Ẹwà » = Beauté."
+      },
+      {
+        "id": "yo-k2c3-q13",
+        "type": "multiple-choice",
+        "question": "Túndé shares his food with a guest. Which word fits him?",
+        "questionFr": "Túndé partage son repas avec un invité. Quel mot lui convient ?",
+        "correctAnswer": "Inú rere",
+        "options": [
+          "Inú rere",
+          "Ìgbéraga",
+          "Ebi",
+          "Ìlù"
+        ]
+      },
+      {
+        "id": "yo-k2c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Patience\" in Yoruba?",
+        "questionFr": "Comment dit-on « Patience » en yoruba ?",
+        "correctAnswer": "Sùúrù",
+        "options": [
+          "Ẹwà",
+          "Sùúrù",
+          "Ìwà",
+          "Ìgbéraga"
+        ],
+        "explain": "\"Sùúrù\" = Patience.",
+        "explainFr": "« Sùúrù » = Patience."
+      },
+      {
+        "id": "yo-k2c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pride, arrogance\" in Yoruba?",
+        "questionFr": "Comment dit-on « Orgueil » en yoruba ?",
+        "correctAnswer": "Ìgbéraga",
+        "options": [
+          "Ẹwà",
+          "Ìwà",
+          "Sùúrù",
+          "Ìgbéraga"
+        ],
+        "explain": "\"Ìgbéraga\" = Pride, arrogance.",
+        "explainFr": "« Ìgbéraga » = Orgueil."
+      },
+      {
+        "id": "yo-k2c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beauty\" in Yoruba?",
+        "questionFr": "Comment dit-on « Beauté » en yoruba ?",
+        "correctAnswer": "Ẹwà",
+        "options": [
+          "Baba",
+          "Inú rere",
+          "Sùúrù",
+          "Ẹwà"
+        ],
+        "explain": "\"Ẹwà\" = Beauty.",
+        "explainFr": "« Ẹwà » = Beauté."
+      },
+      {
+        "id": "yo-k2c3-q17",
+        "type": "multiple-choice",
+        "question": "Which is the OPPOSITE of good character?",
+        "questionFr": "Quel est le CONTRAIRE du bon caractère ?",
+        "correctAnswer": "Ìgbéraga",
+        "options": [
+          "Ìgbéraga",
+          "Sùúrù",
+          "Inú rere",
+          "Ìwà"
+        ],
+        "explain": "Ìgbéraga = pride, arrogance.",
+        "explainFr": "Ìgbéraga = orgueil."
+      },
+      {
+        "id": "yo-k2c3-q18",
+        "type": "type-answer",
+        "question": "Type \"Patience\" in Yoruba",
+        "questionFr": "Écris « Patience » en yoruba",
+        "correctAnswer": "Sùúrù",
+        "explain": "\"Sùúrù\" = Patience.",
+        "explainFr": "« Sùúrù » = Patience."
+      },
+      {
+        "id": "yo-k2c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Character\" in Yoruba?",
+        "questionFr": "Comment dit-on « Caractère » en yoruba ?",
+        "correctAnswer": "Ìwà",
+        "options": [
+          "Ìgbéraga",
+          "Baba",
+          "Ẹwà",
+          "Ìwà"
+        ],
+        "explain": "\"Ìwà\" = Character.",
+        "explainFr": "« Ìwà » = Caractère."
+      },
+      {
+        "id": "yo-k2c3-q20",
+        "type": "type-answer",
+        "question": "Type \"Character\" in Yoruba",
+        "questionFr": "Écris « Caractère » en yoruba",
+        "correctAnswer": "Ìwà",
+        "explain": "\"Ìwà\" = Character.",
+        "explainFr": "« Ìwà » = Caractère."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2c-4",
+    "stageId": "yoruba-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ọwọ́ mímọ́: clean hands",
+    "titleFr": "Ọwọ́ mímọ́ : des mains propres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2c4-q1",
+        "type": "multiple-choice",
+        "question": "The chief: \"Bí ọmọdé bá mọ ọwọ́ wẹ̀, á bá àgbà jẹun.\" What does it teach?",
+        "questionFr": "Le chef : « Bí ọmọdé bá mọ ọwọ́ wẹ̀, á bá àgbà jẹun. » Que nous apprend ce proverbe ?",
+        "correctAnswer": "A child who behaves well is welcome among elders",
+        "options": [
+          "A child who behaves well is welcome among elders",
+          "Children must not eat",
+          "Elders eat too much",
+          "Wash the plates"
+        ],
+        "correctAnswerFr": "Un enfant qui se conduit bien est reçu par les anciens",
+        "optionsFr": [
+          "Un enfant qui se conduit bien est reçu par les anciens",
+          "Les enfants ne doivent pas manger",
+          "Les anciens mangent trop",
+          "Lave les assiettes"
+        ],
+        "explain": "\"If a child knows how to wash his hands, he eats with the elders\": good manners open the elders' table to the young.",
+        "explainFr": "« Si l'enfant sait se laver les mains, il mange avec les anciens » : les bonnes manières ouvrent la table des anciens.",
+        "talk": {
+          "who": "elder",
+          "line": "Bí ọmọdé bá mọ ọwọ́ wẹ̀, á bá àgbà jẹun.",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k2c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ọmọdé\" mean?",
+        "questionFr": "Que veut dire « Ọmọdé » ?",
+        "correctAnswer": "Young child",
+        "options": [
+          "Wash",
+          "With",
+          "Clean",
+          "Young child"
+        ],
+        "correctAnswerFr": "Jeune enfant",
+        "optionsFr": [
+          "Laver",
+          "Avec",
+          "Propre",
+          "Jeune enfant"
+        ],
+        "explain": "\"Ọmọdé\" = Young child.",
+        "explainFr": "« Ọmọdé » = Jeune enfant."
+      },
+      {
+        "id": "yo-k2c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Wẹ̀\" mean?",
+        "questionFr": "Que veut dire « Wẹ̀ » ?",
+        "correctAnswer": "Wash",
+        "options": [
+          "With",
+          "Clean",
+          "Young child",
+          "Wash"
+        ],
+        "correctAnswerFr": "Laver",
+        "optionsFr": [
+          "Avec",
+          "Propre",
+          "Jeune enfant",
+          "Laver"
+        ],
+        "explain": "\"Wẹ̀\" = Wash.",
+        "explainFr": "« Wẹ̀ » = Laver."
+      },
+      {
+        "id": "yo-k2c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Jẹun\" mean?",
+        "questionFr": "Que veut dire « Jẹun » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "Young child",
+          "Grown-up, adult",
+          "Eat",
+          "Clean"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "Jeune enfant",
+          "Adulte",
+          "Manger",
+          "Propre"
+        ],
+        "explain": "\"Jẹun\" = Eat.",
+        "explainFr": "« Jẹun » = Manger."
+      },
+      {
+        "id": "yo-k2c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Gbé omi wá, ká wẹ ọwọ́.\"",
+        "questionFr": "Fais ce que dit Bísí : « Gbé omi wá, ká wẹ ọwọ́. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Ká wẹ ọwọ́\" = let us wash our hands.",
+        "explainFr": "« Ká wẹ ọwọ́ » = lavons-nous les mains.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé omi wá, ká wẹ ọwọ́.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k2c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Àgbàlagbà\" mean?",
+        "questionFr": "Que veut dire « Àgbàlagbà » ?",
+        "correctAnswer": "Grown-up, adult",
+        "options": [
+          "Grown-up, adult",
+          "With",
+          "Clean",
+          "Eat"
+        ],
+        "correctAnswerFr": "Adulte",
+        "optionsFr": [
+          "Adulte",
+          "Avec",
+          "Propre",
+          "Manger"
+        ],
+        "explain": "\"Àgbàlagbà\" = Grown-up, adult.",
+        "explainFr": "« Àgbàlagbà » = Adulte."
+      },
+      {
+        "id": "yo-k2c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mọ́\" mean?",
+        "questionFr": "Que veut dire « Mọ́ » ?",
+        "correctAnswer": "Clean",
+        "options": [
+          "Clean",
+          "With",
+          "Wash",
+          "Grown-up, adult"
+        ],
+        "correctAnswerFr": "Propre",
+        "optionsFr": [
+          "Propre",
+          "Avec",
+          "Laver",
+          "Adulte"
+        ],
+        "explain": "\"Mọ́\" = Clean.",
+        "explainFr": "« Mọ́ » = Propre."
+      },
+      {
+        "id": "yo-k2c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pẹ̀lú\" mean?",
+        "questionFr": "Que veut dire « Pẹ̀lú » ?",
+        "correctAnswer": "With",
+        "options": [
+          "Eat",
+          "Young child",
+          "With",
+          "Grown-up, adult"
+        ],
+        "correctAnswerFr": "Avec",
+        "optionsFr": [
+          "Manger",
+          "Jeune enfant",
+          "Avec",
+          "Adulte"
+        ],
+        "explain": "\"Pẹ̀lú\" = With.",
+        "explainFr": "« Pẹ̀lú » = Avec."
+      },
+      {
+        "id": "yo-k2c4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Ọwọ́ rẹ mọ́. Jókòó, ká jẹun.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Ọwọ́ rẹ mọ́. Jókòó, ká jẹun. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Your hands are clean: sit and eat with the chief.",
+        "explainFr": "Tes mains sont propres : assieds-toi et mange avec le chef.",
+        "act": {
+          "scene": "obi",
+          "line": "Ọwọ́ rẹ mọ́. Jókòó, ká jẹun.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k2c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Young child\" in Yoruba",
+        "questionFr": "Écris « Jeune enfant » en yoruba",
+        "correctAnswer": "Ọmọdé",
+        "explain": "\"Ọmọdé\" = Young child.",
+        "explainFr": "« Ọmọdé » = Jeune enfant."
+      },
+      {
+        "id": "yo-k2c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"With\" in Yoruba?",
+        "questionFr": "Comment dit-on « Avec » en yoruba ?",
+        "correctAnswer": "Pẹ̀lú",
+        "options": [
+          "Wẹ̀",
+          "Mọ́",
+          "Àgbàlagbà",
+          "Pẹ̀lú"
+        ],
+        "explain": "\"Pẹ̀lú\" = With.",
+        "explainFr": "« Pẹ̀lú » = Avec."
+      },
+      {
+        "id": "yo-k2c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clean\" in Yoruba?",
+        "questionFr": "Comment dit-on « Propre » en yoruba ?",
+        "correctAnswer": "Mọ́",
+        "options": [
+          "Mọ́",
+          "Ọmọdé",
+          "Jẹun",
+          "Wẹ̀"
+        ],
+        "explain": "\"Mọ́\" = Clean.",
+        "explainFr": "« Mọ́ » = Propre."
+      },
+      {
+        "id": "yo-k2c4-q13",
+        "type": "multiple-choice",
+        "question": "Which other proverb says \"talk is cheap\"?",
+        "questionFr": "Quel autre proverbe dit que « les paroles ne coûtent rien » ?",
+        "correctAnswer": "Ọ̀rọ̀ púpọ̀ kì í kún agbọ̀n",
+        "options": [
+          "Ọ̀rọ̀ púpọ̀ kì í kún agbọ̀n",
+          "Ìwà lẹ̀wà",
+          "Òwe lẹṣin ọ̀rọ̀",
+          "Sùúrù ni baba ìwà"
+        ],
+        "explain": "\"Many words don't fill a basket\": doing beats talking.",
+        "explainFr": "« Beaucoup de paroles ne remplissent pas un panier » : agir vaut mieux que parler."
+      },
+      {
+        "id": "yo-k2c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat\" in Yoruba?",
+        "questionFr": "Comment dit-on « Manger » en yoruba ?",
+        "correctAnswer": "Jẹun",
+        "options": [
+          "Jẹun",
+          "Àgbàlagbà",
+          "Pẹ̀lú",
+          "Ọmọdé"
+        ],
+        "explain": "\"Jẹun\" = Eat.",
+        "explainFr": "« Jẹun » = Manger."
+      },
+      {
+        "id": "yo-k2c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grown-up, adult\" in Yoruba?",
+        "questionFr": "Comment dit-on « Adulte » en yoruba ?",
+        "correctAnswer": "Àgbàlagbà",
+        "options": [
+          "Jẹun",
+          "Ọmọdé",
+          "Mọ́",
+          "Àgbàlagbà"
+        ],
+        "explain": "\"Àgbàlagbà\" = Grown-up, adult.",
+        "explainFr": "« Àgbàlagbà » = Adulte."
+      },
+      {
+        "id": "yo-k2c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash\" in Yoruba?",
+        "questionFr": "Comment dit-on « Laver » en yoruba ?",
+        "correctAnswer": "Wẹ̀",
+        "options": [
+          "Pẹ̀lú",
+          "Wẹ̀",
+          "Mọ́",
+          "Jẹun"
+        ],
+        "explain": "\"Wẹ̀\" = Wash.",
+        "explainFr": "« Wẹ̀ » = Laver."
+      },
+      {
+        "id": "yo-k2c4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Gbà iṣu yìí, ọmọ mi.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Gbà iṣu yìí, ọmọ mi. »",
+        "correctAnswer": "Take the yam",
+        "options": [
+          "Bring water",
+          "Take the yam",
+          "Bring the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Prends l'igname",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Apporte l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "The chief gives you food: take it.",
+        "explainFr": "Le chef te donne à manger : prends.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbà iṣu yìí, ọmọ mi.",
+          "npc": "elder",
+          "start": {
+            "held": [
+              "yam"
+            ]
+          }
+        }
+      },
+      {
+        "id": "yo-k2c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Young child\" in Yoruba?",
+        "questionFr": "Comment dit-on « Jeune enfant » en yoruba ?",
+        "correctAnswer": "Ọmọdé",
+        "options": [
+          "Ọmọdé",
+          "Pẹ̀lú",
+          "Jẹun",
+          "Mọ́"
+        ],
+        "explain": "\"Ọmọdé\" = Young child.",
+        "explainFr": "« Ọmọdé » = Jeune enfant."
+      },
+      {
+        "id": "yo-k2c4-q19",
+        "type": "type-answer",
+        "question": "Type \"Wash\" in Yoruba",
+        "questionFr": "Écris « Laver » en yoruba",
+        "correctAnswer": "Wẹ̀",
+        "explain": "\"Wẹ̀\" = Wash.",
+        "explainFr": "« Wẹ̀ » = Laver."
+      },
+      {
+        "id": "yo-k2c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Eat\" in Yoruba",
+        "questionFr": "Écris « Manger » en yoruba",
+        "correctAnswer": "Jẹun",
+        "explain": "\"Jẹun\" = Eat.",
+        "explainFr": "« Jẹun » = Manger."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2c-5",
+    "stageId": "yoruba-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the proverb chest",
+    "titleFr": "Révision : le coffre des proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meaning\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sens » en yoruba ?",
+        "correctAnswer": "Ìtumọ̀",
+        "options": [
+          "Ọgbọ́n",
+          "Ìtumọ̀",
+          "Òwe",
+          "Ọ̀rọ̀"
+        ],
+        "explain": "\"Ìtumọ̀\" = Meaning.",
+        "explainFr": "« Ìtumọ̀ » = Sens."
+      },
+      {
+        "id": "yo-k2c5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ọgbọ́n\" mean?",
+        "questionFr": "Que veut dire « Ọgbọ́n » ?",
+        "correctAnswer": "Wisdom",
+        "options": [
+          "Horse",
+          "Meaning",
+          "Proverb",
+          "Wisdom"
+        ],
+        "correctAnswerFr": "Sagesse",
+        "optionsFr": [
+          "Cheval",
+          "Sens",
+          "Proverbe",
+          "Sagesse"
+        ],
+        "explain": "\"Ọgbọ́n\" = Wisdom.",
+        "explainFr": "« Ọgbọ́n » = Sagesse."
+      },
+      {
+        "id": "yo-k2c5-q3",
+        "type": "multiple-choice",
+        "question": "In the proverb, what are the fingers like?",
+        "questionFr": "Dans le proverbe, à quoi ressemblent les doigts ?",
+        "correctAnswer": "People working together",
+        "options": [
+          "People working together",
+          "Drums",
+          "Kings",
+          "Yams"
+        ],
+        "correctAnswerFr": "Des gens qui travaillent ensemble",
+        "optionsFr": [
+          "Des gens qui travaillent ensemble",
+          "Des tambours",
+          "Des rois",
+          "Des ignames"
+        ]
+      },
+      {
+        "id": "yo-k2c5-q4",
+        "type": "type-answer",
+        "question": "Type \"Hand\" in Yoruba",
+        "questionFr": "Écris « Main » en yoruba",
+        "correctAnswer": "Ọwọ́",
+        "explain": "\"Ọwọ́\" = Hand.",
+        "explainFr": "« Ọwọ́ » = Main."
+      },
+      {
+        "id": "yo-k2c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Patience\" in Yoruba?",
+        "questionFr": "Comment dit-on « Patience » en yoruba ?",
+        "correctAnswer": "Sùúrù",
+        "options": [
+          "Ẹwà",
+          "Sùúrù",
+          "Ìwà",
+          "Ìgbéraga"
+        ],
+        "explain": "\"Sùúrù\" = Patience.",
+        "explainFr": "« Sùúrù » = Patience."
+      },
+      {
+        "id": "yo-k2c5-q6",
+        "type": "type-answer",
+        "question": "Type \"Young child\" in Yoruba",
+        "questionFr": "Écris « Jeune enfant » en yoruba",
+        "correctAnswer": "Ọmọdé",
+        "explain": "\"Ọmọdé\" = Young child.",
+        "explainFr": "« Ọmọdé » = Jeune enfant."
+      },
+      {
+        "id": "yo-k2c5-q7",
+        "type": "type-answer",
+        "question": "Type \"Beauty\" in Yoruba",
+        "questionFr": "Écris « Beauté » en yoruba",
+        "correctAnswer": "Ẹwà",
+        "explain": "\"Ẹwà\" = Beauty.",
+        "explainFr": "« Ẹwà » = Beauté."
+      },
+      {
+        "id": "yo-k2c5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Jókòó, ká sọ̀rọ̀.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Jókòó, ká sọ̀rọ̀. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Ká sọ̀rọ̀\" = let us talk.",
+        "explainFr": "« Ká sọ̀rọ̀ » = parlons.",
+        "act": {
+          "scene": "obi",
+          "line": "Jókòó, ká sọ̀rọ̀.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k2c5-q9",
+        "type": "multiple-choice",
+        "question": "Who uses proverbs the most in a Yoruba town?",
+        "questionFr": "Qui utilise le plus les proverbes ?",
+        "correctAnswer": "The elders",
+        "options": [
+          "The elders",
+          "Babies",
+          "Animals",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Les anciens",
+        "optionsFr": [
+          "Les anciens",
+          "Les bébés",
+          "Les animaux",
+          "Personne"
+        ],
+        "explain": "Proverbs show wisdom (ọgbọ́n). A young person often says \"Tótó, ó ṣe bí òwe\" before one: \"excuse me, it sounds like a proverb\", out of respect.",
+        "explainFr": "Les proverbes montrent la sagesse (ọgbọ́n). Un jeune dit souvent « Tótó, ó ṣe bí òwe » avant : « pardon, cela ressemble à un proverbe », par respect."
+      },
+      {
+        "id": "yo-k2c5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Jẹun\" mean?",
+        "questionFr": "Que veut dire « Jẹun » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "Young child",
+          "Grown-up, adult",
+          "Eat",
+          "Clean"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "Jeune enfant",
+          "Adulte",
+          "Manger",
+          "Propre"
+        ],
+        "explain": "\"Jẹun\" = Eat.",
+        "explainFr": "« Jẹun » = Manger."
+      },
+      {
+        "id": "yo-k2c5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Dúró! Ní sùúrù.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Dúró! Ní sùúrù. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Ní sùúrù\" = be patient: sit and wait.",
+        "explainFr": "« Ní sùúrù » = sois patient : assieds-toi et attends.",
+        "act": {
+          "scene": "obi",
+          "line": "Dúró! Ní sùúrù.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k2c5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Gbé omi wá, ká wẹ ọwọ́.\"",
+        "questionFr": "Fais ce que dit Bísí : « Gbé omi wá, ká wẹ ọwọ́. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Ká wẹ ọwọ́\" = let us wash our hands.",
+        "explainFr": "« Ká wẹ ọwọ́ » = lavons-nous les mains.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé omi wá, ká wẹ ọwọ́.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k2c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Agbára\" mean?",
+        "questionFr": "Que veut dire « Agbára » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Chest",
+          "Together",
+          "Unity"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Poitrine",
+          "Ensemble",
+          "Unité"
+        ],
+        "explain": "\"Agbára\" = Strength.",
+        "explainFr": "« Agbára » = Force."
+      },
+      {
+        "id": "yo-k2c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ìgbéraga\" mean?",
+        "questionFr": "Que veut dire « Ìgbéraga » ?",
+        "correctAnswer": "Pride, arrogance",
+        "options": [
+          "Kindness",
+          "Pride, arrogance",
+          "Beauty",
+          "Patience"
+        ],
+        "correctAnswerFr": "Orgueil",
+        "optionsFr": [
+          "Gentillesse",
+          "Orgueil",
+          "Beauté",
+          "Patience"
+        ],
+        "explain": "\"Ìgbéraga\" = Pride, arrogance.",
+        "explainFr": "« Ìgbéraga » = Orgueil."
+      },
+      {
+        "id": "yo-k2c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash\" in Yoruba?",
+        "questionFr": "Comment dit-on « Laver » en yoruba ?",
+        "correctAnswer": "Wẹ̀",
+        "options": [
+          "Pẹ̀lú",
+          "Wẹ̀",
+          "Mọ́",
+          "Jẹun"
+        ],
+        "explain": "\"Wẹ̀\" = Wash.",
+        "explainFr": "« Wẹ̀ » = Laver."
+      },
+      {
+        "id": "yo-k2c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Ọmọdé\" mean?",
+        "questionFr": "Que veut dire « Ọmọdé » ?",
+        "correctAnswer": "Young child",
+        "options": [
+          "Wash",
+          "With",
+          "Clean",
+          "Young child"
+        ],
+        "correctAnswerFr": "Jeune enfant",
+        "optionsFr": [
+          "Laver",
+          "Avec",
+          "Propre",
+          "Jeune enfant"
+        ],
+        "explain": "\"Ọmọdé\" = Young child.",
+        "explainFr": "« Ọmọdé » = Jeune enfant."
+      },
+      {
+        "id": "yo-k2c5-q17",
+        "type": "type-answer",
+        "question": "Type \"Patience\" in Yoruba",
+        "questionFr": "Écris « Patience » en yoruba",
+        "correctAnswer": "Sùúrù",
+        "explain": "\"Sùúrù\" = Patience.",
+        "explainFr": "« Sùúrù » = Patience."
+      },
+      {
+        "id": "yo-k2c5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get lost\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se perdre » en yoruba ?",
+        "correctAnswer": "Sọnù",
+        "options": [
+          "Sọnù",
+          "Ọ̀rọ̀",
+          "Ọgbọ́n",
+          "Ìtumọ̀"
+        ],
+        "explain": "\"Sọnù\" = Get lost.",
+        "explainFr": "« Sọnù » = Se perdre."
+      },
+      {
+        "id": "yo-k2c5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Ẹ jẹ́ ká jó papọ̀!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Ẹ jẹ́ ká jó papọ̀! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Papọ̀\" = together: dance together.",
+        "explainFr": "« Papọ̀ » = ensemble : dansez ensemble.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jẹ́ ká jó papọ̀!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k2c5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ọwọ́\" mean?",
+        "questionFr": "Que veut dire « Ọwọ́ » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Hand",
+          "Chest",
+          "Unity",
+          "Strength"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Main",
+          "Poitrine",
+          "Unité",
+          "Force"
+        ],
+        "explain": "\"Ọwọ́\" = Hand.",
+        "explainFr": "« Ọwọ́ » = Main."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2c-6",
+    "stageId": "yoruba-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Òwe ní alẹ́: proverbs at night",
+    "titleFr": "Òwe ní alẹ́ : proverbes la nuit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2c6-q1",
+        "type": "multiple-choice",
+        "question": "Night at the palace. The elders tell proverbs. The chief starts: \"Òwe lẹṣin ọ̀rọ̀...\" What comes next?",
+        "questionFr": "La nuit au palais. Les anciens disent des proverbes. Le chef commence : « Òwe lẹṣin ọ̀rọ̀... » Quelle est la suite ?",
+        "correctAnswer": "If words get lost, we find them with proverbs",
+        "options": [
+          "If words get lost, we find them with proverbs",
+          "Patience is the father of character",
+          "Character is beauty",
+          "Many words do not fill a basket"
+        ],
+        "correctAnswerFr": "Si la parole se perd, on la retrouve avec les proverbes",
+        "optionsFr": [
+          "Si la parole se perd, on la retrouve avec les proverbes",
+          "La patience est le père du caractère",
+          "Le caractère, c'est la beauté",
+          "Beaucoup de paroles ne remplissent pas un panier"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Òwe lẹṣin ọ̀rọ̀.",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k2c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get lost\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se perdre » en yoruba ?",
+        "correctAnswer": "Sọnù",
+        "options": [
+          "Sọnù",
+          "Ọ̀rọ̀",
+          "Ọgbọ́n",
+          "Ìtumọ̀"
+        ],
+        "explain": "\"Sọnù\" = Get lost.",
+        "explainFr": "« Sọnù » = Se perdre."
+      },
+      {
+        "id": "yo-k2c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kindness\" in Yoruba?",
+        "questionFr": "Comment dit-on « Gentillesse » en yoruba ?",
+        "correctAnswer": "Inú rere",
+        "options": [
+          "Baba",
+          "Inú rere",
+          "Ìgbéraga",
+          "Sùúrù"
+        ],
+        "explain": "\"Inú rere\" = a good inside: kindness.",
+        "explainFr": "« Inú rere » = un bon intérieur : la gentillesse."
+      },
+      {
+        "id": "yo-k2c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Jókòó, ká gbọ́ òwe.\"",
+        "questionFr": "Fais ce que dit Bísí : « Jókòó, ká gbọ́ òwe. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "\"Ká gbọ́ òwe\" = let us hear proverbs.",
+        "explainFr": "« Ká gbọ́ òwe » = écoutons des proverbes.",
+        "act": {
+          "scene": "obi",
+          "line": "Jókòó, ká gbọ́ òwe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k2c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Jẹun\" mean?",
+        "questionFr": "Que veut dire « Jẹun » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "Young child",
+          "Grown-up, adult",
+          "Eat",
+          "Clean"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "Jeune enfant",
+          "Adulte",
+          "Manger",
+          "Propre"
+        ],
+        "explain": "\"Jẹun\" = Eat.",
+        "explainFr": "« Jẹun » = Manger."
+      },
+      {
+        "id": "yo-k2c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Horse\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cheval » en yoruba ?",
+        "correctAnswer": "Ẹṣin",
+        "options": [
+          "Sọnù",
+          "Ọ̀rọ̀",
+          "Ọgbọ́n",
+          "Ẹṣin"
+        ],
+        "explain": "\"Ẹṣin\" = Horse.",
+        "explainFr": "« Ẹṣin » = Cheval."
+      },
+      {
+        "id": "yo-k2c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Gbé obì wá fún àwọn àgbà.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Gbé obì wá fún àwọn àgbà. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Kola for the elders.",
+        "explainFr": "La kola pour les anciens.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé obì wá fún àwọn àgbà.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k2c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pẹ̀lú\" mean?",
+        "questionFr": "Que veut dire « Pẹ̀lú » ?",
+        "correctAnswer": "With",
+        "options": [
+          "Eat",
+          "Young child",
+          "With",
+          "Grown-up, adult"
+        ],
+        "correctAnswerFr": "Avec",
+        "optionsFr": [
+          "Manger",
+          "Jeune enfant",
+          "Avec",
+          "Adulte"
+        ],
+        "explain": "\"Pẹ̀lú\" = With.",
+        "explainFr": "« Pẹ̀lú » = Avec."
+      },
+      {
+        "id": "yo-k2c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Word, speech\" in Yoruba?",
+        "questionFr": "Comment dit-on « Parole » en yoruba ?",
+        "correctAnswer": "Ọ̀rọ̀",
+        "options": [
+          "Ìtumọ̀",
+          "Sọnù",
+          "Ọ̀rọ̀",
+          "Òwe"
+        ],
+        "explain": "\"Ọ̀rọ̀\" = Word, speech.",
+        "explainFr": "« Ọ̀rọ̀ » = Parole."
+      },
+      {
+        "id": "yo-k2c6-q10",
+        "type": "multiple-choice",
+        "question": "Kúnlé drums and says \"Àgbájọ ọwọ́...\" What is the proverb about?",
+        "questionFr": "Kúnlé joue et dit « Àgbájọ ọwọ́... » De quoi parle le proverbe ?",
+        "correctAnswer": "Unity",
+        "options": [
+          "Unity",
+          "Food",
+          "Sleep",
+          "Money"
+        ],
+        "correctAnswerFr": "L'unité",
+        "optionsFr": [
+          "L'unité",
+          "La nourriture",
+          "Le sommeil",
+          "L'argent"
+        ],
+        "talk": {
+          "who": "obinna",
+          "line": "Àgbájọ ọwọ́ la fi ń sọ̀yà!",
+          "wave": true
+        }
+      },
+      {
+        "id": "yo-k2c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"With\" in Yoruba?",
+        "questionFr": "Comment dit-on « Avec » en yoruba ?",
+        "correctAnswer": "Pẹ̀lú",
+        "options": [
+          "Wẹ̀",
+          "Mọ́",
+          "Àgbàlagbà",
+          "Pẹ̀lú"
+        ],
+        "explain": "\"Pẹ̀lú\" = With.",
+        "explainFr": "« Pẹ̀lú » = Avec."
+      },
+      {
+        "id": "yo-k2c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹṣin\" mean?",
+        "questionFr": "Que veut dire « Ẹṣin » ?",
+        "correctAnswer": "Horse",
+        "options": [
+          "Wisdom",
+          "Horse",
+          "Word, speech",
+          "Get lost"
+        ],
+        "correctAnswerFr": "Cheval",
+        "optionsFr": [
+          "Sagesse",
+          "Cheval",
+          "Parole",
+          "Se perdre"
+        ],
+        "explain": "\"Ẹṣin\" = Horse.",
+        "explainFr": "« Ẹṣin » = Cheval."
+      },
+      {
+        "id": "yo-k2c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Gbé omi wá, ká wẹ ọwọ́.\"",
+        "questionFr": "Fais ce que dit Túndé : « Gbé omi wá, ká wẹ ọwọ́. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Clean hands before eating with elders.",
+        "explainFr": "Des mains propres avant de manger avec les anciens.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé omi wá, ká wẹ ọwọ́.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k2c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gathered together\" in Yoruba?",
+        "questionFr": "Comment dit-on « Rassemblé » en yoruba ?",
+        "correctAnswer": "Àgbájọ",
+        "options": [
+          "Papọ̀",
+          "Ìṣọ̀kan",
+          "Agbára",
+          "Àgbájọ"
+        ],
+        "explain": "\"Àgbájọ\" = Gathered together.",
+        "explainFr": "« Àgbájọ » = Rassemblé."
+      },
+      {
+        "id": "yo-k2c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Patience\" in Yoruba?",
+        "questionFr": "Comment dit-on « Patience » en yoruba ?",
+        "correctAnswer": "Sùúrù",
+        "options": [
+          "Ẹwà",
+          "Sùúrù",
+          "Ìwà",
+          "Ìgbéraga"
+        ],
+        "explain": "\"Sùúrù\" = Patience.",
+        "explainFr": "« Sùúrù » = Patience."
+      },
+      {
+        "id": "yo-k2c6-q16",
+        "type": "multiple-choice",
+        "question": "Bísí is kind to everyone. The chief says \"Ìwà lẹ̀wà.\" Why?",
+        "questionFr": "Bísí est gentille avec tous. Le chef dit « Ìwà lẹ̀wà. » Pourquoi ?",
+        "correctAnswer": "Her good character is her beauty",
+        "options": [
+          "Her good character is her beauty",
+          "Her clothes are new",
+          "She is tall",
+          "She is rich"
+        ],
+        "correctAnswerFr": "Son bon caractère est sa beauté",
+        "optionsFr": [
+          "Son bon caractère est sa beauté",
+          "Ses habits sont neufs",
+          "Elle est grande",
+          "Elle est riche"
+        ]
+      },
+      {
+        "id": "yo-k2c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ọmọdé\" mean?",
+        "questionFr": "Que veut dire « Ọmọdé » ?",
+        "correctAnswer": "Young child",
+        "options": [
+          "Wash",
+          "With",
+          "Clean",
+          "Young child"
+        ],
+        "correctAnswerFr": "Jeune enfant",
+        "optionsFr": [
+          "Laver",
+          "Avec",
+          "Propre",
+          "Jeune enfant"
+        ],
+        "explain": "\"Ọmọdé\" = Young child.",
+        "explainFr": "« Ọmọdé » = Jeune enfant."
+      },
+      {
+        "id": "yo-k2c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chest\" in Yoruba?",
+        "questionFr": "Comment dit-on « Poitrine » en yoruba ?",
+        "correctAnswer": "Àyà",
+        "options": [
+          "Àgbájọ",
+          "Àyà",
+          "Ìṣọ̀kan",
+          "Papọ̀"
+        ],
+        "explain": "\"Àyà\" = Chest.",
+        "explainFr": "« Àyà » = Poitrine."
+      },
+      {
+        "id": "yo-k2c6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Dìde. Ó dàárọ̀!\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Dìde. Ó dàárọ̀! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Stand to say good night to the chief.",
+        "explainFr": "Lève-toi pour dire bonne nuit au chef.",
+        "act": {
+          "scene": "obi",
+          "line": "Dìde. Ó dàárọ̀!",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "yo-k2c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Character\" in Yoruba?",
+        "questionFr": "Comment dit-on « Caractère » en yoruba ?",
+        "correctAnswer": "Ìwà",
+        "options": [
+          "Ìgbéraga",
+          "Baba",
+          "Ẹwà",
+          "Ìwà"
+        ],
+        "explain": "\"Ìwà\" = Character.",
+        "explainFr": "« Ìwà » = Caractère."
+      }
+    ]
+  },
+  {
+    "id": "yo-k2c-7",
+    "stageId": "yoruba-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò òwe: the chief's proverb test",
+    "titleFr": "Ìdánwò òwe : l'épreuve des proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k2c7-q1",
+        "type": "multiple-choice",
+        "question": "The chief's proverb test: \"Sùúrù ni baba...\"",
+        "questionFr": "L'épreuve des proverbes : « Sùúrù ni baba... »",
+        "correctAnswer": "ìwà",
+        "options": [
+          "ìwà",
+          "ẹṣin",
+          "ọwọ́",
+          "ìlù"
+        ],
+        "explain": "Sùúrù ni baba ìwà = patience is the father of character.",
+        "explainFr": "Sùúrù ni baba ìwà = la patience est le père du caractère.",
+        "talk": {
+          "who": "elder",
+          "line": "Sùúrù ni baba...?",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k2c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Àyà\" mean?",
+        "questionFr": "Que veut dire « Àyà » ?",
+        "correctAnswer": "Chest",
+        "options": [
+          "Chest",
+          "Unity",
+          "Together",
+          "Strength"
+        ],
+        "correctAnswerFr": "Poitrine",
+        "optionsFr": [
+          "Poitrine",
+          "Unité",
+          "Ensemble",
+          "Force"
+        ],
+        "explain": "\"Àyà\" = Chest.",
+        "explainFr": "« Àyà » = Poitrine."
+      },
+      {
+        "id": "yo-k2c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chest\" in Yoruba?",
+        "questionFr": "Comment dit-on « Poitrine » en yoruba ?",
+        "correctAnswer": "Àyà",
+        "options": [
+          "Àgbájọ",
+          "Àyà",
+          "Ìṣọ̀kan",
+          "Papọ̀"
+        ],
+        "explain": "\"Àyà\" = Chest.",
+        "explainFr": "« Àyà » = Poitrine."
+      },
+      {
+        "id": "yo-k2c7-m3",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Dìde. Ó dàárọ̀!\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Dìde. Ó dàárọ̀! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Stand to say good night to the chief.",
+        "explainFr": "Lève-toi pour dire bonne nuit au chef.",
+        "act": {
+          "scene": "obi",
+          "line": "Dìde. Ó dàárọ̀!",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "yo-k2c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat\" in Yoruba?",
+        "questionFr": "Comment dit-on « Manger » en yoruba ?",
+        "correctAnswer": "Jẹun",
+        "options": [
+          "Jẹun",
+          "Àgbàlagbà",
+          "Pẹ̀lú",
+          "Ọmọdé"
+        ],
+        "explain": "\"Jẹun\" = Eat.",
+        "explainFr": "« Jẹun » = Manger."
+      },
+      {
+        "id": "yo-k2c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beauty\" in Yoruba?",
+        "questionFr": "Comment dit-on « Beauté » en yoruba ?",
+        "correctAnswer": "Ẹwà",
+        "options": [
+          "Baba",
+          "Inú rere",
+          "Sùúrù",
+          "Ẹwà"
+        ],
+        "explain": "\"Ẹwà\" = Beauty.",
+        "explainFr": "« Ẹwà » = Beauté."
+      },
+      {
+        "id": "yo-k2c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Proverb\" in Yoruba?",
+        "questionFr": "Comment dit-on « Proverbe » en yoruba ?",
+        "correctAnswer": "Òwe",
+        "options": [
+          "Ìtumọ̀",
+          "Òwe",
+          "Sọnù",
+          "Ọ̀rọ̀"
+        ],
+        "explain": "\"Òwe\" = Proverb.",
+        "explainFr": "« Òwe » = Proverbe."
+      },
+      {
+        "id": "yo-k2c7-m7",
+        "type": "type-answer",
+        "question": "Type \"Chest\" in Yoruba",
+        "questionFr": "Écris « Poitrine » en yoruba",
+        "correctAnswer": "Àyà",
+        "explain": "\"Àyà\" = Chest.",
+        "explainFr": "« Àyà » = Poitrine."
+      },
+      {
+        "id": "yo-k2c7-m8",
+        "type": "multiple-choice",
+        "question": "Which other proverb says \"talk is cheap\"?",
+        "questionFr": "Quel autre proverbe dit que « les paroles ne coûtent rien » ?",
+        "correctAnswer": "Ọ̀rọ̀ púpọ̀ kì í kún agbọ̀n",
+        "options": [
+          "Ọ̀rọ̀ púpọ̀ kì í kún agbọ̀n",
+          "Ìwà lẹ̀wà",
+          "Òwe lẹṣin ọ̀rọ̀",
+          "Sùúrù ni baba ìwà"
+        ],
+        "explain": "\"Many words don't fill a basket\": doing beats talking.",
+        "explainFr": "« Beaucoup de paroles ne remplissent pas un panier » : agir vaut mieux que parler."
+      },
+      {
+        "id": "yo-k2c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Young child\" in Yoruba?",
+        "questionFr": "Comment dit-on « Jeune enfant » en yoruba ?",
+        "correctAnswer": "Ọmọdé",
+        "options": [
+          "Ọmọdé",
+          "Pẹ̀lú",
+          "Jẹun",
+          "Mọ́"
+        ],
+        "explain": "\"Ọmọdé\" = Young child.",
+        "explainFr": "« Ọmọdé » = Jeune enfant."
+      },
+      {
+        "id": "yo-k2c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pride, arrogance\" in Yoruba?",
+        "questionFr": "Comment dit-on « Orgueil » en yoruba ?",
+        "correctAnswer": "Ìgbéraga",
+        "options": [
+          "Ẹwà",
+          "Ìwà",
+          "Sùúrù",
+          "Ìgbéraga"
+        ],
+        "explain": "\"Ìgbéraga\" = Pride, arrogance.",
+        "explainFr": "« Ìgbéraga » = Orgueil."
+      },
+      {
+        "id": "yo-k2c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹṣin\" mean?",
+        "questionFr": "Que veut dire « Ẹṣin » ?",
+        "correctAnswer": "Horse",
+        "options": [
+          "Wisdom",
+          "Horse",
+          "Word, speech",
+          "Get lost"
+        ],
+        "correctAnswerFr": "Cheval",
+        "optionsFr": [
+          "Sagesse",
+          "Cheval",
+          "Parole",
+          "Se perdre"
+        ],
+        "explain": "\"Ẹṣin\" = Horse.",
+        "explainFr": "« Ẹṣin » = Cheval."
+      },
+      {
+        "id": "yo-k2c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Ọgbọ́n\" mean?",
+        "questionFr": "Que veut dire « Ọgbọ́n » ?",
+        "correctAnswer": "Wisdom",
+        "options": [
+          "Horse",
+          "Meaning",
+          "Proverb",
+          "Wisdom"
+        ],
+        "correctAnswerFr": "Sagesse",
+        "optionsFr": [
+          "Cheval",
+          "Sens",
+          "Proverbe",
+          "Sagesse"
+        ],
+        "explain": "\"Ọgbọ́n\" = Wisdom.",
+        "explainFr": "« Ọgbọ́n » = Sagesse."
+      },
+      {
+        "id": "yo-k2c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Patience\" in Yoruba?",
+        "questionFr": "Comment dit-on « Patience » en yoruba ?",
+        "correctAnswer": "Sùúrù",
+        "options": [
+          "Ẹwà",
+          "Sùúrù",
+          "Ìwà",
+          "Ìgbéraga"
+        ],
+        "explain": "\"Sùúrù\" = Patience.",
+        "explainFr": "« Sùúrù » = Patience."
+      },
+      {
+        "id": "yo-k2c7-m14",
+        "type": "multiple-choice",
+        "question": "Túndé shares his food with a guest. Which word fits him?",
+        "questionFr": "Túndé partage son repas avec un invité. Quel mot lui convient ?",
+        "correctAnswer": "Inú rere",
+        "options": [
+          "Inú rere",
+          "Ìgbéraga",
+          "Ebi",
+          "Ìlù"
+        ]
+      },
+      {
+        "id": "yo-k2c7-m15",
+        "type": "multiple-choice",
+        "question": "Who uses proverbs the most in a Yoruba town?",
+        "questionFr": "Qui utilise le plus les proverbes ?",
+        "correctAnswer": "The elders",
+        "options": [
+          "The elders",
+          "Babies",
+          "Animals",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Les anciens",
+        "optionsFr": [
+          "Les anciens",
+          "Les bébés",
+          "Les animaux",
+          "Personne"
+        ],
+        "explain": "Proverbs show wisdom (ọgbọ́n). A young person often says \"Tótó, ó ṣe bí òwe\" before one: \"excuse me, it sounds like a proverb\", out of respect.",
+        "explainFr": "Les proverbes montrent la sagesse (ọgbọ́n). Un jeune dit souvent « Tótó, ó ṣe bí òwe » avant : « pardon, cela ressemble à un proverbe », par respect."
+      },
+      {
+        "id": "yo-k2c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand\" in Yoruba?",
+        "questionFr": "Comment dit-on « Main » en yoruba ?",
+        "correctAnswer": "Ọwọ́",
+        "options": [
+          "Ọwọ́",
+          "Àyà",
+          "Àgbájọ",
+          "Papọ̀"
+        ],
+        "explain": "\"Ọwọ́\" = Hand.",
+        "explainFr": "« Ọwọ́ » = Main."
+      },
+      {
+        "id": "yo-k2c7-m17",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Gbé omi wá, ká wẹ ọwọ́.\"",
+        "questionFr": "Fais ce que dit Túndé : « Gbé omi wá, ká wẹ ọwọ́. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Clean hands before eating with elders.",
+        "explainFr": "Des mains propres avant de manger avec les anciens.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé omi wá, ká wẹ ọwọ́.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k2c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Mọ́\" mean?",
+        "questionFr": "Que veut dire « Mọ́ » ?",
+        "correctAnswer": "Clean",
+        "options": [
+          "Clean",
+          "With",
+          "Wash",
+          "Grown-up, adult"
+        ],
+        "correctAnswerFr": "Propre",
+        "optionsFr": [
+          "Propre",
+          "Avec",
+          "Laver",
+          "Adulte"
+        ],
+        "explain": "\"Mọ́\" = Clean.",
+        "explainFr": "« Mọ́ » = Propre."
+      },
+      {
+        "id": "yo-k2c7-q20",
+        "type": "multiple-choice",
+        "question": "The chief laughs: \"Ọlọ́gbọ́n ni ọ́!\" What are you?",
+        "questionFr": "Le chef rit : « Ọlọ́gbọ́n ni ọ́ ! » Que es-tu ?",
+        "correctAnswer": "A wise person",
+        "options": [
+          "A wise person",
+          "A drummer",
+          "A trader",
+          "A stranger"
+        ],
+        "correctAnswerFr": "Une personne sage",
+        "optionsFr": [
+          "Une personne sage",
+          "Un tambourineur",
+          "Un commerçant",
+          "Un étranger"
+        ],
+        "explain": "\"Ọlọ́gbọ́n\" = someone with wisdom (ọgbọ́n).",
+        "explainFr": "« Ọlọ́gbọ́n » = quelqu'un qui a de la sagesse (ọgbọ́n).",
+        "talk": {
+          "who": "elder",
+          "line": "Ọlọ́gbọ́n ni ọ́!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-2
   // <<< new course end
+  // (old 'Basic Greetings', 'Please & Thank You', 'Apologies & Forgiveness', 'Welcome & Hospitality', 'Making Polite Requests'
+  //  and 'Polite Speech Review' removed 12/11: the new stages 1-2 teach them; git history has them)
   // (old 'Basic Greetings' removed 12/11: the new stage 1 teaches greetings; git history has it)
 
   // STAGE 1 - MISSION 2: COMMON PHRASES (20 questions, 10 will be randomly selected)
@@ -9596,350 +17899,6 @@ export const yorubaLessons: Array<RawLesson | Lesson> = [
 
   // Unit 1 — Please & Thank You
   {
-    id: 'yo-s2-1',
-    type: 'vocabulary',
-    title: 'Please & Thank You',
-    titleFr: 'S\'il vous plaît et Merci',
-    level: 2,
-    xpReward: 15,
-    exercises: [
-      {
-        id: 'yo-s2-1-1',
-        type: 'multiple-choice',
-        question: 'How do you say "please" in Yoruba?',
-        questionFr: 'Comment dit-on "s\'il vous plaît" en Yoruba?',
-        correctAnswer: 'E jọwọ',
-        options: ['E jọwọ', 'E se', 'Ko si ohun', 'Bawo ni']
-      },
-      {
-        id: 'yo-s2-1-2',
-        type: 'multiple-choice',
-        question: 'What does "E se" mean?',
-        questionFr: 'Que signifie "E se"?',
-        correctAnswer: 'Thank you',
-        options: ['Thank you', 'Please', 'Sorry', 'Welcome']
-      },
-      {
-        id: 'yo-s2-1-3',
-        type: 'multiple-choice',
-        question: 'How do you say "thank you very much" in Yoruba?',
-        questionFr: 'Comment dit-on "merci beaucoup" en Yoruba?',
-        correctAnswer: 'E se pupọ',
-        options: ['E se pupọ', 'E se', 'E jọwọ', 'Mo dupẹ']
-      },
-      {
-        id: 'yo-s2-1-4',
-        type: 'multiple-choice',
-        question: 'What does "Ko si ohun" mean?',
-        questionFr: 'Que signifie "Ko si ohun"?',
-        correctAnswer: 'You\'re welcome',
-        options: ['You\'re welcome', 'Thank you', 'Please', 'No problem']
-      },
-      {
-        id: 'yo-s2-1-5',
-        type: 'multiple-choice',
-        question: 'How do you say "I am grateful" in Yoruba?',
-        questionFr: 'Comment dit-on "Je suis reconnaissant" en Yoruba?',
-        correctAnswer: 'Mo dupẹ',
-        options: ['Mo dupẹ', 'E se', 'Ko si ohun', 'E jọwọ']
-      },
-      {
-        id: 'yo-s2-1-6',
-        type: 'fill-blank',
-        question: 'Complete: "E ___" = please',
-        questionFr: 'Complétez: "E ___" = s\'il vous plaît',
-        correctAnswer: 'jọwọ',
-        hint: 'Used before requests',
-        hintFr: 'Utilisé avant les demandes'
-      },
-      {
-        id: 'yo-s2-1-7',
-        type: 'multiple-choice',
-        question: 'What does "Mo dupe lọwọ rẹ" mean?',
-        questionFr: 'Que signifie "Mo dupe lọwọ rẹ"?',
-        correctAnswer: 'I thank you (formal)',
-        options: ['I thank you (formal)', 'I greet you', 'I welcome you', 'I need you']
-      },
-      {
-        id: 'yo-s2-1-8',
-        type: 'multiple-choice',
-        question: 'How do you say "well done" in Yoruba?',
-        questionFr: 'Comment dit-on "bien fait" en Yoruba?',
-        correctAnswer: 'O ṣe daadaa',
-        options: ['O ṣe daadaa', 'E se', 'Mo dupẹ', 'O dara']
-      },
-      {
-        id: 'yo-s2-1-9',
-        type: 'multiple-choice',
-        question: 'In "E se pupọ", what does "pupọ" mean?',
-        questionFr: 'Dans "E se pupọ", que signifie "pupọ"?',
-        correctAnswer: 'Very much',
-        options: ['Very much', 'A little', 'Again', 'Always']
-      },
-      {
-        id: 'yo-s2-1-10',
-        type: 'multiple-choice',
-        question: 'Which phrase is used to formally thank someone?',
-        questionFr: 'Quelle expression est utilisée pour remercier formellement?',
-        correctAnswer: 'Mo dupe lọwọ rẹ',
-        options: ['Mo dupe lọwọ rẹ', 'E jọwọ', 'Ko si ohun', 'E se pupọ']
-      },
-      {
-        id: 'yo-s2-1-11',
-        type: 'type-answer',
-        question: 'Type "thank you" in Yoruba',
-        questionFr: 'Tapez "merci" en Yoruba',
-        correctAnswer: 'E se'
-      },
-      {
-        id: 'yo-s2-1-12',
-        type: 'multiple-choice',
-        question: 'How do you reply when someone thanks you?',
-        questionFr: 'Comment répondre quand quelqu\'un vous remercie?',
-        correctAnswer: 'Ko si ohun',
-        options: ['Ko si ohun', 'E se', 'E jọwọ', 'Bẹẹni']
-      },
-      {
-        id: 'yo-s2-1-13',
-        type: 'multiple-choice',
-        question: 'How do you say "please come" in Yoruba?',
-        questionFr: 'Comment dit-on "veuillez venir" en Yoruba?',
-        correctAnswer: 'E jọwọ wọle',
-        options: ['E jọwọ wọle', 'E se wọle', 'Mo dupẹ wọle', 'Ko si wọle']
-      },
-      {
-        id: 'yo-s2-1-14',
-        type: 'multiple-choice',
-        question: 'What does "Mo dupẹ" mean?',
-        questionFr: 'Que signifie "Mo dupẹ"?',
-        correctAnswer: 'I am grateful',
-        options: ['I am grateful', 'I am sorry', 'I am here', 'I am well']
-      },
-      {
-        id: 'yo-s2-1-15',
-        type: 'fill-blank',
-        question: 'Complete: "Ko si ___" = you\'re welcome',
-        questionFr: 'Complétez: "Ko si ___" = de rien',
-        correctAnswer: 'ohun',
-        hint: 'Literally "there is nothing"',
-        hintFr: 'Littéralement "il n\'y a rien"'
-      },
-      {
-        id: 'yo-s2-1-16',
-        type: 'multiple-choice',
-        question: 'In "O ṣe daadaa", what does "daadaa" mean?',
-        questionFr: 'Dans "O ṣe daadaa", que signifie "daadaa"?',
-        correctAnswer: 'Well / Nicely',
-        options: ['Well / Nicely', 'Quickly', 'Slowly', 'Often']
-      },
-      {
-        id: 'yo-s2-1-17',
-        type: 'multiple-choice',
-        question: 'How do you say "please sit down"?',
-        questionFr: 'Comment dit-on "veuillez vous asseoir"?',
-        correctAnswer: 'E jọwọ joko',
-        options: ['E jọwọ joko', 'E se joko', 'Mo dupẹ joko', 'Ko si joko']
-      },
-      {
-        id: 'yo-s2-1-18',
-        type: 'multiple-choice',
-        question: 'Which Yoruba phrase means "thank you very much"?',
-        questionFr: 'Quelle phrase yoruba signifie "merci beaucoup"?',
-        correctAnswer: 'E se pupọ',
-        options: ['E se pupọ', 'E se daadaa', 'Ko si ohun', 'Mo dupe']
-      },
-      {
-        id: 'yo-s2-1-19',
-        type: 'multiple-choice',
-        question: 'What is the difference between "E se" and "E se pupọ"?',
-        questionFr: 'Quelle est la différence entre "E se" et "E se pupọ"?',
-        correctAnswer: '"E se pupọ" means thank you very much',
-        options: ['"E se pupọ" means thank you very much', '"E se" is more formal', '"E se pupọ" is a greeting', 'They mean the same thing']
-      },
-      {
-        id: 'yo-s2-1-20',
-        type: 'type-answer',
-        question: 'Type "you\'re welcome" in Yoruba',
-        questionFr: 'Tapez "de rien" en Yoruba',
-        correctAnswer: 'Ko si ohun'
-      }
-    ]
-  },
-
-  // Unit 2 — Apologies & Forgiveness
-  {
-    id: 'yo-s2-2',
-    type: 'vocabulary',
-    title: 'Apologies & Forgiveness',
-    titleFr: 'Excuses et Pardon',
-    level: 2,
-    xpReward: 15,
-    exercises: [
-      {
-        id: 'yo-s2-2-1',
-        type: 'multiple-choice',
-        question: 'How do you say "sorry" in Yoruba?',
-        questionFr: 'Comment dit-on "désolé" en Yoruba?',
-        correctAnswer: 'E ma binu',
-        options: ['E ma binu', 'E dariji mi', 'Mo banujẹ', 'Ko si ohun']
-      },
-      {
-        id: 'yo-s2-2-2',
-        type: 'multiple-choice',
-        question: 'What does "E ma binu" literally mean?',
-        questionFr: 'Que signifie littéralement "E ma binu"?',
-        correctAnswer: 'Don\'t be angry',
-        options: ['Don\'t be angry', 'Forgive me', 'I am sorry', 'No problem']
-      },
-      {
-        id: 'yo-s2-2-3',
-        type: 'multiple-choice',
-        question: 'How do you say "forgive me" in Yoruba?',
-        questionFr: 'Comment dit-on "pardonnez-moi" en Yoruba?',
-        correctAnswer: 'E dariji mi',
-        options: ['E dariji mi', 'E ma binu', 'Ko si ohun', 'Mo banujẹ']
-      },
-      {
-        id: 'yo-s2-2-4',
-        type: 'multiple-choice',
-        question: 'What does "Mo banujẹ" mean?',
-        questionFr: 'Que signifie "Mo banujẹ"?',
-        correctAnswer: 'I am sorry',
-        options: ['I am sorry', 'I am well', 'I am happy', 'I am angry']
-      },
-      {
-        id: 'yo-s2-2-5',
-        type: 'multiple-choice',
-        question: 'How do you say "no problem" in Yoruba?',
-        questionFr: 'Comment dit-on "pas de problème" en Yoruba?',
-        correctAnswer: 'Ko si ohun',
-        options: ['Ko si ohun', 'E ma binu', 'E dariji mi', 'Bẹẹni']
-      },
-      {
-        id: 'yo-s2-2-6',
-        type: 'fill-blank',
-        question: 'Complete: "E dariji ___" = forgive me',
-        questionFr: 'Complétez: "E dariji ___" = pardonnez-moi',
-        correctAnswer: 'mi',
-        hint: 'The word for "me"',
-        hintFr: 'Le mot pour "moi"'
-      },
-      {
-        id: 'yo-s2-2-7',
-        type: 'multiple-choice',
-        question: 'What does "O ti dara" mean?',
-        questionFr: 'Que signifie "O ti dara"?',
-        correctAnswer: 'It\'s okay / It\'s fine now',
-        options: ['It\'s okay / It\'s fine now', 'It\'s bad', 'It\'s over', 'It\'s done']
-      },
-      {
-        id: 'yo-s2-2-8',
-        type: 'multiple-choice',
-        question: 'How do you formally apologize in Yoruba?',
-        questionFr: 'Comment s\'excuser formellement en Yoruba?',
-        correctAnswer: 'Mo tọrọ gafara',
-        options: ['Mo tọrọ gafara', 'E ma binu', 'Ko si ohun', 'Mo banujẹ']
-      },
-      {
-        id: 'yo-s2-2-9',
-        type: 'multiple-choice',
-        question: 'Which phrase do you use to comfort someone after an accident?',
-        questionFr: 'Quelle phrase utilisez-vous pour réconforter quelqu\'un après un accident?',
-        correctAnswer: 'Pẹlẹ',
-        options: ['Pẹlẹ', 'Bẹẹni', 'E se', 'O dara']
-      },
-      {
-        id: 'yo-s2-2-10',
-        type: 'multiple-choice',
-        question: 'How do you respond to an apology in Yoruba?',
-        questionFr: 'Comment répondre à une excuse en Yoruba?',
-        correctAnswer: 'Ko si ohun',
-        options: ['Ko si ohun', 'E ma binu', 'Mo banujẹ', 'E dariji']
-      },
-      {
-        id: 'yo-s2-2-11',
-        type: 'type-answer',
-        question: 'Type "forgive me" in Yoruba',
-        questionFr: 'Tapez "pardonnez-moi" en Yoruba',
-        correctAnswer: 'E dariji mi'
-      },
-      {
-        id: 'yo-s2-2-12',
-        type: 'multiple-choice',
-        question: 'In "Mo banujẹ", which word means sad/sorry?',
-        questionFr: 'Dans "Mo banujẹ", quel mot signifie triste/désolé?',
-        correctAnswer: 'banujẹ',
-        options: ['banujẹ', 'Mo', 'banu', 'jẹ']
-      },
-      {
-        id: 'yo-s2-2-13',
-        type: 'multiple-choice',
-        question: 'How do you say "it\'s okay" in Yoruba?',
-        questionFr: 'Comment dit-on "c\'est bon" en Yoruba?',
-        correctAnswer: 'O ti dara',
-        options: ['O ti dara', 'Ko si ohun', 'E ma binu', 'O dara pupọ']
-      },
-      {
-        id: 'yo-s2-2-14',
-        type: 'multiple-choice',
-        question: 'What does "Idariji" mean?',
-        questionFr: 'Que signifie "Idariji"?',
-        correctAnswer: 'Forgiveness',
-        options: ['Forgiveness', 'Apology', 'Sorrow', 'Anger']
-      },
-      {
-        id: 'yo-s2-2-15',
-        type: 'fill-blank',
-        question: 'Complete: "Mo ___" = I am sorry',
-        questionFr: 'Complétez: "Mo ___" = je suis désolé',
-        correctAnswer: 'banujẹ',
-        hint: 'Expresses sadness or remorse',
-        hintFr: 'Exprime la tristesse ou le remords'
-      },
-      {
-        id: 'yo-s2-2-16',
-        type: 'multiple-choice',
-        question: 'What does "Ẹ jẹ ki a gbagbe" mean?',
-        questionFr: 'Que signifie "Ẹ jẹ ki a gbagbe"?',
-        correctAnswer: 'Let\'s forget it',
-        options: ['Let\'s forget it', 'Let\'s go', 'Let\'s eat', 'Let\'s talk']
-      },
-      {
-        id: 'yo-s2-2-17',
-        type: 'multiple-choice',
-        question: 'How do you say "don\'t worry" in Yoruba?',
-        questionFr: 'Comment dit-on "ne t\'inquiète pas" en Yoruba?',
-        correctAnswer: 'Maṣe yọ ara rẹ lẹnu',
-        options: ['Maṣe yọ ara rẹ lẹnu', 'E ma binu', 'Ko si ohun', 'Mo banujẹ']
-      },
-      {
-        id: 'yo-s2-2-18',
-        type: 'multiple-choice',
-        question: 'Which phrase shows deep forgiveness?',
-        questionFr: 'Quelle phrase montre un pardon profond?',
-        correctAnswer: 'Mo ti dariji rẹ',
-        options: ['Mo ti dariji rẹ', 'Ko si ohun', 'O ti dara', 'E ma binu']
-      },
-      {
-        id: 'yo-s2-2-19',
-        type: 'multiple-choice',
-        question: 'What does "E ma binu" achieve in Yoruba culture?',
-        questionFr: 'Que réalise "E ma binu" dans la culture yoruba?',
-        correctAnswer: 'It calms anger and shows empathy',
-        options: ['It calms anger and shows empathy', 'It requests help', 'It greets someone', 'It ends a conversation']
-      },
-      {
-        id: 'yo-s2-2-20',
-        type: 'type-answer',
-        question: 'Type "sorry" in Yoruba',
-        questionFr: 'Tapez "désolé" en Yoruba',
-        correctAnswer: 'E ma binu'
-      }
-    ]
-  },
-
-  // Unit 3 — Yes, No & Agreement
-  {
     id: 'yo-s2-3',
     type: 'vocabulary',
     title: 'Yes, No & Agreement',
@@ -10111,350 +18070,6 @@ export const yorubaLessons: Array<RawLesson | Lesson> = [
   },
 
   // Unit 4 — Welcome & Hospitality
-  {
-    id: 'yo-s2-4',
-    type: 'vocabulary',
-    title: 'Welcome & Hospitality',
-    titleFr: 'Bienvenue et Hospitalité',
-    level: 2,
-    xpReward: 15,
-    exercises: [
-      {
-        id: 'yo-s2-4-1',
-        type: 'multiple-choice',
-        question: 'How do you say "welcome" in Yoruba?',
-        questionFr: 'Comment dit-on "bienvenue" en Yoruba?',
-        correctAnswer: 'E kaabo',
-        options: ['E kaabo', 'E wọle', 'E joko', 'E jẹun']
-      },
-      {
-        id: 'yo-s2-4-2',
-        type: 'multiple-choice',
-        question: 'What does "E wọle" mean?',
-        questionFr: 'Que signifie "E wọle"?',
-        correctAnswer: 'Come in',
-        options: ['Come in', 'Sit down', 'Welcome', 'Please eat']
-      },
-      {
-        id: 'yo-s2-4-3',
-        type: 'multiple-choice',
-        question: 'How do you say "sit down" in Yoruba?',
-        questionFr: 'Comment dit-on "asseyez-vous" en Yoruba?',
-        correctAnswer: 'E joko',
-        options: ['E joko', 'E wọle', 'E kaabo', 'E jẹun']
-      },
-      {
-        id: 'yo-s2-4-4',
-        type: 'multiple-choice',
-        question: 'What does "E jẹun" mean?',
-        questionFr: 'Que signifie "E jẹun"?',
-        correctAnswer: 'Please eat',
-        options: ['Please eat', 'Please sit', 'Come in', 'Welcome']
-      },
-      {
-        id: 'yo-s2-4-5',
-        type: 'multiple-choice',
-        question: 'How do you say "let me help you" in Yoruba?',
-        questionFr: 'Comment dit-on "laissez-moi vous aider" en Yoruba?',
-        correctAnswer: 'Jẹ ki n ran ọ lọwọ',
-        options: ['Jẹ ki n ran ọ lọwọ', 'E jọwọ', 'Mo dupẹ', 'E kaabo']
-      },
-      {
-        id: 'yo-s2-4-6',
-        type: 'fill-blank',
-        question: 'Complete: "E ___" = come in',
-        questionFr: 'Complétez: "E ___" = entrez',
-        correctAnswer: 'wọle',
-        hint: 'Invitation to enter a home',
-        hintFr: 'Invitation à entrer dans une maison'
-      },
-      {
-        id: 'yo-s2-4-7',
-        type: 'multiple-choice',
-        question: 'What does "Ile wa ni ile yin" mean?',
-        questionFr: 'Que signifie "Ile wa ni ile yin"?',
-        correctAnswer: 'Our home is your home',
-        options: ['Our home is your home', 'Welcome to our home', 'Please come in', 'Sit and eat']
-      },
-      {
-        id: 'yo-s2-4-8',
-        type: 'multiple-choice',
-        question: 'How do you offer something to a guest?',
-        questionFr: 'Comment offrir quelque chose à un invité?',
-        correctAnswer: 'E mu',
-        options: ['E mu', 'E joko', 'E kaabo', 'E se']
-      },
-      {
-        id: 'yo-s2-4-9',
-        type: 'multiple-choice',
-        question: 'What does "E joko" mean?',
-        questionFr: 'Que signifie "E joko"?',
-        correctAnswer: 'Sit down',
-        options: ['Sit down', 'Come in', 'Welcome', 'Please eat']
-      },
-      {
-        id: 'yo-s2-4-10',
-        type: 'multiple-choice',
-        question: 'When a visitor arrives, you say:',
-        questionFr: 'Quand un visiteur arrive, vous dites:',
-        correctAnswer: 'E kaabo',
-        options: ['E kaabo', 'O dabo', 'E se', 'Ko si ohun']
-      },
-      {
-        id: 'yo-s2-4-11',
-        type: 'type-answer',
-        question: 'Type "welcome" in Yoruba',
-        questionFr: 'Tapez "bienvenue" en Yoruba',
-        correctAnswer: 'E kaabo'
-      },
-      {
-        id: 'yo-s2-4-12',
-        type: 'multiple-choice',
-        question: 'In "E jẹun", what does "jẹun" mean?',
-        questionFr: 'Dans "E jẹun", que signifie "jẹun"?',
-        correctAnswer: 'Eat',
-        options: ['Eat', 'Sit', 'Come', 'Stay']
-      },
-      {
-        id: 'yo-s2-4-13',
-        type: 'multiple-choice',
-        question: 'How do you say "please come in and sit"?',
-        questionFr: 'Comment dit-on "veuillez entrer et vous asseoir"?',
-        correctAnswer: 'E wọle, e joko',
-        options: ['E wọle, e joko', 'E kaabo, e jẹun', 'E se, e kaabo', 'E joko, e wọle']
-      },
-      {
-        id: 'yo-s2-4-14',
-        type: 'multiple-choice',
-        question: 'What does "E mu" mean?',
-        questionFr: 'Que signifie "E mu"?',
-        correctAnswer: 'Have this / Take this',
-        options: ['Have this / Take this', 'Eat this', 'Sit here', 'Come here']
-      },
-      {
-        id: 'yo-s2-4-15',
-        type: 'fill-blank',
-        question: 'Complete: "E ___" = sit down',
-        questionFr: 'Complétez: "E ___" = asseyez-vous',
-        correctAnswer: 'joko',
-        hint: 'Used when offering a seat',
-        hintFr: 'Utilisé pour offrir une place'
-      },
-      {
-        id: 'yo-s2-4-16',
-        type: 'multiple-choice',
-        question: 'What phrase makes a guest feel at home?',
-        questionFr: 'Quelle phrase met un invité à l\'aise?',
-        correctAnswer: 'Ile wa ni ile yin',
-        options: ['Ile wa ni ile yin', 'E kaabo', 'E wọle', 'E jẹun']
-      },
-      {
-        id: 'yo-s2-4-17',
-        type: 'multiple-choice',
-        question: 'What does "Kaabo" alone mean?',
-        questionFr: 'Que signifie "Kaabo" seul?',
-        correctAnswer: 'Welcome',
-        options: ['Welcome', 'Goodbye', 'Thank you', 'Please']
-      },
-      {
-        id: 'yo-s2-4-18',
-        type: 'multiple-choice',
-        question: 'How do you say "I will help you"?',
-        questionFr: 'Comment dit-on "je vais vous aider"?',
-        correctAnswer: 'Emi yio ran ọ lọwọ',
-        options: ['Emi yio ran ọ lọwọ', 'Jẹ ki n ran ọ lọwọ', 'Mo dupẹ', 'E se']
-      },
-      {
-        id: 'yo-s2-4-19',
-        type: 'multiple-choice',
-        question: 'Which phrase invites someone to eat?',
-        questionFr: 'Quelle phrase invite quelqu\'un à manger?',
-        correctAnswer: 'E jẹun',
-        options: ['E jẹun', 'E wọle', 'E joko', 'E kaabo']
-      },
-      {
-        id: 'yo-s2-4-20',
-        type: 'type-answer',
-        question: 'Type "come in" in Yoruba',
-        questionFr: 'Tapez "entrez" en Yoruba',
-        correctAnswer: 'E wọle'
-      }
-    ]
-  },
-
-  // Unit 5 — Making Polite Requests
-  {
-    id: 'yo-s2-5',
-    type: 'vocabulary',
-    title: 'Making Polite Requests',
-    titleFr: 'Formuler des Demandes Polies',
-    level: 2,
-    xpReward: 15,
-    exercises: [
-      {
-        id: 'yo-s2-5-1',
-        type: 'multiple-choice',
-        question: 'How do you say "I want" in Yoruba?',
-        questionFr: 'Comment dit-on "je veux" en Yoruba?',
-        correctAnswer: 'Mo fẹ',
-        options: ['Mo fẹ', 'Mo nilo', 'Mo n wa', 'Jọwọ']
-      },
-      {
-        id: 'yo-s2-5-2',
-        type: 'multiple-choice',
-        question: 'What does "Mo nilo" mean?',
-        questionFr: 'Que signifie "Mo nilo"?',
-        correctAnswer: 'I need',
-        options: ['I need', 'I want', 'I have', 'I go']
-      },
-      {
-        id: 'yo-s2-5-3',
-        type: 'multiple-choice',
-        question: 'How do you ask "can you help me?" in Yoruba?',
-        questionFr: 'Comment demander "pouvez-vous m\'aider?" en Yoruba?',
-        correctAnswer: 'Ṣe o le ran mi lọwọ?',
-        options: ['Ṣe o le ran mi lọwọ?', 'Mo fẹ iranlọwọ', 'Jọwọ joko', 'E kaabo']
-      },
-      {
-        id: 'yo-s2-5-4',
-        type: 'multiple-choice',
-        question: 'What does "Jọwọ ran mi lọwọ" mean?',
-        questionFr: 'Que signifie "Jọwọ ran mi lọwọ"?',
-        correctAnswer: 'Please help me',
-        options: ['Please help me', 'Please come here', 'Please wait', 'Please sit']
-      },
-      {
-        id: 'yo-s2-5-5',
-        type: 'multiple-choice',
-        question: 'How do you say "I am looking for" in Yoruba?',
-        questionFr: 'Comment dit-on "je cherche" en Yoruba?',
-        correctAnswer: 'Mo n wa',
-        options: ['Mo n wa', 'Mo fẹ', 'Mo nilo', 'Mo lọ']
-      },
-      {
-        id: 'yo-s2-5-6',
-        type: 'fill-blank',
-        question: 'Complete: "Mo ___" = I want',
-        questionFr: 'Complétez: "Mo ___" = je veux',
-        correctAnswer: 'fẹ',
-        hint: 'The verb for wanting/wishing',
-        hintFr: 'Le verbe pour vouloir/souhaiter'
-      },
-      {
-        id: 'yo-s2-5-7',
-        type: 'multiple-choice',
-        question: 'What does "Ṣe o le?" mean?',
-        questionFr: 'Que signifie "Ṣe o le?"?',
-        correctAnswer: 'Can you?',
-        options: ['Can you?', 'Do you want?', 'Are you?', 'Will you?']
-      },
-      {
-        id: 'yo-s2-5-8',
-        type: 'multiple-choice',
-        question: 'How do you say "I need water" in Yoruba?',
-        questionFr: 'Comment dit-on "j\'ai besoin d\'eau" en Yoruba?',
-        correctAnswer: 'Mo nilo omi',
-        options: ['Mo nilo omi', 'Mo fẹ omi', 'Mo n wa omi', 'E mu omi']
-      },
-      {
-        id: 'yo-s2-5-9',
-        type: 'multiple-choice',
-        question: 'What does "Mo fẹ" mean?',
-        questionFr: 'Que signifie "Mo fẹ"?',
-        correctAnswer: 'I want',
-        options: ['I want', 'I need', 'I have', 'I see']
-      },
-      {
-        id: 'yo-s2-5-10',
-        type: 'multiple-choice',
-        question: 'How do you politely say "give me please"?',
-        questionFr: 'Comment dire poliment "donnez-moi s\'il vous plaît"?',
-        correctAnswer: 'Jọwọ fun mi',
-        options: ['Jọwọ fun mi', 'E jọwọ', 'Mo fẹ', 'E mu']
-      },
-      {
-        id: 'yo-s2-5-11',
-        type: 'type-answer',
-        question: 'Type "I need" in Yoruba',
-        questionFr: 'Tapez "j\'ai besoin" en Yoruba',
-        correctAnswer: 'Mo nilo'
-      },
-      {
-        id: 'yo-s2-5-12',
-        type: 'multiple-choice',
-        question: 'In "Mo n wa", what does "wa" mean?',
-        questionFr: 'Dans "Mo n wa", que signifie "wa"?',
-        correctAnswer: 'Looking for / Searching',
-        options: ['Looking for / Searching', 'Going', 'Coming', 'Staying']
-      },
-      {
-        id: 'yo-s2-5-13',
-        type: 'multiple-choice',
-        question: 'How do you say "please give me" in Yoruba?',
-        questionFr: 'Comment dit-on "donnez-moi s\'il vous plaît" en Yoruba?',
-        correctAnswer: 'Jọwọ fun mi',
-        options: ['Jọwọ fun mi', 'E jọwọ fun', 'Mo nilo fun', 'Ko si fun mi']
-      },
-      {
-        id: 'yo-s2-5-14',
-        type: 'multiple-choice',
-        question: 'What does "Ṣe o le ran mi lọwọ" mean?',
-        questionFr: 'Que signifie "Ṣe o le ran mi lọwọ"?',
-        correctAnswer: 'Can you help me?',
-        options: ['Can you help me?', 'Do you need help?', 'Can I help you?', 'Are you helping me?']
-      },
-      {
-        id: 'yo-s2-5-15',
-        type: 'fill-blank',
-        question: 'Complete: "Mo n ___" = I am looking for',
-        questionFr: 'Complétez: "Mo n ___" = je cherche',
-        correctAnswer: 'wa',
-        hint: 'The verb meaning to search',
-        hintFr: 'Le verbe signifiant chercher'
-      },
-      {
-        id: 'yo-s2-5-16',
-        type: 'multiple-choice',
-        question: 'How do you start a polite request in Yoruba?',
-        questionFr: 'Comment commencer une demande polie en Yoruba?',
-        correctAnswer: 'Jọwọ',
-        options: ['Jọwọ', 'Rara', 'Bẹẹni', 'Nitootọ']
-      },
-      {
-        id: 'yo-s2-5-17',
-        type: 'multiple-choice',
-        question: 'What does "Jọwọ" mean?',
-        questionFr: 'Que signifie "Jọwọ"?',
-        correctAnswer: 'Please',
-        options: ['Please', 'Thank you', 'Sorry', 'Welcome']
-      },
-      {
-        id: 'yo-s2-5-18',
-        type: 'multiple-choice',
-        question: 'How do you say "I want to go" in Yoruba?',
-        questionFr: 'Comment dit-on "je veux partir" en Yoruba?',
-        correctAnswer: 'Mo fẹ lọ',
-        options: ['Mo fẹ lọ', 'Mo nilo lọ', 'Mo n wa lọ', 'Jọwọ lọ']
-      },
-      {
-        id: 'yo-s2-5-19',
-        type: 'multiple-choice',
-        question: 'What is the difference between "Mo fẹ" and "Mo nilo"?',
-        questionFr: 'Quelle est la différence entre "Mo fẹ" et "Mo nilo"?',
-        correctAnswer: '"Mo fẹ" = want, "Mo nilo" = need',
-        options: ['"Mo fẹ" = want, "Mo nilo" = need', '"Mo fẹ" = need, "Mo nilo" = want', 'They mean the same thing', '"Mo nilo" is more polite']
-      },
-      {
-        id: 'yo-s2-5-20',
-        type: 'type-answer',
-        question: 'Type "please help me" in Yoruba',
-        questionFr: 'Tapez "aidez-moi s\'il vous plaît" en Yoruba',
-        correctAnswer: 'Jọwọ ran mi lọwọ'
-      }
-    ]
-  },
-
-  // Unit 6 — Compliments & Encouragement
   {
     id: 'yo-s2-6',
     type: 'vocabulary',
@@ -10629,174 +18244,4 @@ export const yorubaLessons: Array<RawLesson | Lesson> = [
   },
 
   // Unit 7 — Polite Speech Review
-  {
-    id: 'yo-s2-7',
-    type: 'vocabulary',
-    title: 'Polite Speech Review',
-    titleFr: 'Révision du Discours Poli',
-    level: 2,
-    xpReward: 20,
-    exercises: [
-      {
-        id: 'yo-s2-7-1',
-        type: 'multiple-choice',
-        question: 'How do you say "please" in Yoruba?',
-        questionFr: 'Comment dit-on "s\'il vous plaît" en Yoruba?',
-        correctAnswer: 'E jọwọ',
-        options: ['E jọwọ', 'E se', 'Ko si ohun', 'E kaabo']
-      },
-      {
-        id: 'yo-s2-7-2',
-        type: 'multiple-choice',
-        question: 'What does "E se" mean?',
-        questionFr: 'Que signifie "E se"?',
-        correctAnswer: 'Thank you',
-        options: ['Thank you', 'Please', 'Sorry', 'You\'re welcome']
-      },
-      {
-        id: 'yo-s2-7-3',
-        type: 'multiple-choice',
-        question: 'How do you say "sorry" in Yoruba?',
-        questionFr: 'Comment dit-on "désolé" en Yoruba?',
-        correctAnswer: 'E ma binu',
-        options: ['E ma binu', 'E dariji mi', 'Mo banujẹ', 'Ko si ohun']
-      },
-      {
-        id: 'yo-s2-7-4',
-        type: 'multiple-choice',
-        question: 'What does "Bẹẹni" mean?',
-        questionFr: 'Que signifie "Bẹẹni"?',
-        correctAnswer: 'Yes',
-        options: ['Yes', 'No', 'Maybe', 'Of course']
-      },
-      {
-        id: 'yo-s2-7-5',
-        type: 'multiple-choice',
-        question: 'How do you say "welcome" in Yoruba?',
-        questionFr: 'Comment dit-on "bienvenue" en Yoruba?',
-        correctAnswer: 'E kaabo',
-        options: ['E kaabo', 'E wọle', 'E joko', 'E se']
-      },
-      {
-        id: 'yo-s2-7-6',
-        type: 'multiple-choice',
-        question: 'What does "Mo fẹ" mean?',
-        questionFr: 'Que signifie "Mo fẹ"?',
-        correctAnswer: 'I want',
-        options: ['I want', 'I need', 'I have', 'I go']
-      },
-      {
-        id: 'yo-s2-7-7',
-        type: 'multiple-choice',
-        question: 'How do you say "well done" in Yoruba?',
-        questionFr: 'Comment dit-on "bien fait" en Yoruba?',
-        correctAnswer: 'O ṣe daadaa',
-        options: ['O ṣe daadaa', 'O dara', 'Mo yọ', 'E se']
-      },
-      {
-        id: 'yo-s2-7-8',
-        type: 'fill-blank',
-        question: 'Complete: "Ko si ___" = you\'re welcome',
-        questionFr: 'Complétez: "Ko si ___" = de rien',
-        correctAnswer: 'ohun',
-        hint: 'Literally "there is nothing"',
-        hintFr: 'Littéralement "il n\'y a rien"'
-      },
-      {
-        id: 'yo-s2-7-9',
-        type: 'multiple-choice',
-        question: 'What does "E dariji mi" mean?',
-        questionFr: 'Que signifie "E dariji mi"?',
-        correctAnswer: 'Forgive me',
-        options: ['Forgive me', 'Help me', 'Greet me', 'Thank me']
-      },
-      {
-        id: 'yo-s2-7-10',
-        type: 'multiple-choice',
-        question: 'How do you say "I agree" in Yoruba?',
-        questionFr: 'Comment dit-on "je suis d\'accord" en Yoruba?',
-        correctAnswer: 'Mo gba',
-        options: ['Mo gba', 'Mi o gba', 'Bẹẹni', 'O tọ']
-      },
-      {
-        id: 'yo-s2-7-11',
-        type: 'multiple-choice',
-        question: 'What does "E wọle" mean?',
-        questionFr: 'Que signifie "E wọle"?',
-        correctAnswer: 'Come in',
-        options: ['Come in', 'Sit down', 'Welcome', 'Please eat']
-      },
-      {
-        id: 'yo-s2-7-12',
-        type: 'multiple-choice',
-        question: 'How do you say "I need" in Yoruba?',
-        questionFr: 'Comment dit-on "j\'ai besoin" en Yoruba?',
-        correctAnswer: 'Mo nilo',
-        options: ['Mo nilo', 'Mo fẹ', 'Mo n wa', 'Mo lọ']
-      },
-      {
-        id: 'yo-s2-7-13',
-        type: 'type-answer',
-        question: 'Type "thank you very much" in Yoruba',
-        questionFr: 'Tapez "merci beaucoup" en Yoruba',
-        correctAnswer: 'E se pupọ'
-      },
-      {
-        id: 'yo-s2-7-14',
-        type: 'multiple-choice',
-        question: 'What does "Dajudaju" mean?',
-        questionFr: 'Que signifie "Dajudaju"?',
-        correctAnswer: 'Of course',
-        options: ['Of course', 'Maybe', 'Never', 'Always']
-      },
-      {
-        id: 'yo-s2-7-15',
-        type: 'multiple-choice',
-        question: 'How do you say "I am happy" in Yoruba?',
-        questionFr: 'Comment dit-on "je suis heureux" en Yoruba?',
-        correctAnswer: 'Mo yọ',
-        options: ['Mo yọ', 'Mo banujẹ', 'Mo fẹ', 'Mo dupẹ']
-      },
-      {
-        id: 'yo-s2-7-16',
-        type: 'fill-blank',
-        question: 'Complete: "E ___" = sit down',
-        questionFr: 'Complétez: "E ___" = asseyez-vous',
-        correctAnswer: 'joko',
-        hint: 'Invitation to take a seat',
-        hintFr: 'Invitation à s\'asseoir'
-      },
-      {
-        id: 'yo-s2-7-17',
-        type: 'multiple-choice',
-        question: 'What does "Mo banujẹ" mean?',
-        questionFr: 'Que signifie "Mo banujẹ"?',
-        correctAnswer: 'I am sorry',
-        options: ['I am sorry', 'I am well', 'I am grateful', 'I am happy']
-      },
-      {
-        id: 'yo-s2-7-18',
-        type: 'multiple-choice',
-        question: 'How do you say "maybe" in Yoruba?',
-        questionFr: 'Comment dit-on "peut-être" en Yoruba?',
-        correctAnswer: 'Boya',
-        options: ['Boya', 'Bẹẹni', 'Rara', 'O tọ']
-      },
-      {
-        id: 'yo-s2-7-19',
-        type: 'multiple-choice',
-        question: 'What does "Ẹwà" mean?',
-        questionFr: 'Que signifie "Ẹwà"?',
-        correctAnswer: 'Beauty',
-        options: ['Beauty', 'Good', 'Smart', 'Happy']
-      },
-      {
-        id: 'yo-s2-7-20',
-        type: 'type-answer',
-        question: 'Type "forgive me" in Yoruba',
-        questionFr: 'Tapez "pardonnez-moi" en Yoruba',
-        correctAnswer: 'E dariji mi'
-      }
-    ]
-  }
 ];
