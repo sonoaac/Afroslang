@@ -15,6 +15,9 @@ import SCHOOL from '../lessons/art/act_school.json';
 import ROAD from '../lessons/art/place_road.json';
 import BALL from '../lessons/art/place_ball.json';
 import YO_OBI from './art/yo_act_obi.json';
+import YO_SCHOOL from './art/yo_act_school.json';
+import YO_FOOD from './art/yo_act_food.json';
+import YO_KITCHEN from './art/yo_act_kitchen.json';
 
 export type Role = 'woman' | 'ugo' | 'elder' | 'obinna';
 export type SceneKey = 'obi' | 'food' | 'kitchen' | 'cloth' | 'shop' | 'school' | 'road' | 'ball';
@@ -44,6 +47,8 @@ export interface LangPack {
   no: string;
   /** "Ọ dị mma!" = well done */
   good: string;
+  /** the classroom board: [the vowels, a greeting] */
+  chalk: [string, string];
   /** "Daalụ!" = thank you (a host after you helped) */
   thanks: string;
   /** "Ee! Ọ dị mma!" = yes, that's right */
@@ -77,6 +82,7 @@ export const IGBO_PACK: LangPack = {
   },
   body: { head: 'isi', eye: 'anya', nose: 'imi', mouth: 'ọnụ', ear: 'ntị', hand: 'aka', belly: 'afọ', leg: 'ụkwụ' },
   roadTags: { ahead: ['Ahịa', 'market', 'marché'], left: ['Ụlọ', 'home', 'maison'], right: ['Ụlọ akwụkwọ', 'school', 'école'] },
+  chalk: ['a e i ị o ọ u ụ', 'Ndewo!'],
   no: 'Mba!', good: 'Ọ dị mma!', thanks: 'Daalụ!', yesGood: 'Ee! Ọ dị mma!',
 };
 
@@ -86,7 +92,7 @@ export const IGBO_PACK: LangPack = {
 // 11-14 add to ten (-lá), 15-19 take away from twenty (... dín lógún). NEEDS native review.
 const YO_NUM: Record<number, string> = {
   1: 'kan', 2: 'méjì', 3: 'mẹ́ta', 4: 'mẹ́rin', 5: 'márùn-ún', 6: 'mẹ́fà', 7: 'méje', 8: 'mẹ́jọ', 9: 'mẹ́sàn-án', 10: 'mẹ́wàá',
-  11: 'mọ́kànlá', 12: 'méjìlá', 13: 'mẹ́tàlá', 14: 'mẹ́rìnlá', 15: 'márùn-úndínlógún', 16: 'mẹ́rìndínlógún', 17: 'mẹ́tàdínlógún',
+  11: 'mọ́kànlá', 12: 'méjìlá', 13: 'mẹ́tàlá', 14: 'mẹ́rìnlá', 15: 'mẹ́ẹ̀ẹ́dógún', 16: 'mẹ́rìndínlógún', 17: 'mẹ́tàdínlógún',
   18: 'méjìdínlógún', 19: 'mọ́kàndínlógún', 20: 'ogún', 30: 'ọgbọ̀n', 40: 'ogójì', 50: 'àádọ́ta', 100: 'ọgọ́rùn-ún',
 };
 export const yorubaNumber = (n: number) => YO_NUM[n] ?? String(n);
@@ -97,12 +103,13 @@ export const YORUBA_PACK: LangPack = {
   noPoses: ['obinna'],
   number: yorubaNumber,
   // the palace veranda plays the Obi; scenes not built yet keep the Igbo layout until their Yoruba renders exist
-  scenes: { ...IGBO_PACK.scenes, obi: YO_OBI },
+  scenes: { ...IGBO_PACK.scenes, obi: YO_OBI, school: YO_SCHOOL, food: YO_FOOD, kitchen: YO_KITCHEN },
   alt: {
     obi: ['The veranda of the Ààfin (the king\'s palace)', 'La véranda de l\'Ààfin (le palais du roi)'],
   },
   body: { head: 'orí', eye: 'ojú', nose: 'imú', mouth: 'ẹnu', ear: 'etí', hand: 'ọwọ́', belly: 'ikùn', leg: 'ẹsẹ̀' },
   roadTags: { ahead: ['Ọjà', 'market', 'marché'], left: ['Ilé', 'home', 'maison'], right: ['Ilé-ìwé', 'school', 'école'] },
+  chalk: ['a e ẹ i o ọ u', 'Ẹ káàárọ̀!'],
   no: 'Rárá!', good: 'Ó dáa!', thanks: 'Ẹ ṣé!', yesGood: 'Bẹ́ẹ̀ ni! Ó dáa!',
 };
 

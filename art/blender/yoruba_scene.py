@@ -5,6 +5,9 @@
 #     room  -> igbo_room.py  : Bísí's room: pale blue plaster, àdìrẹ indigo cloth on the bed, a woven ẹní mat
 #     obi   -> igbo_obi.py   : the Ààfin (palace) veranda: red laterite wall, zinc roof instead of thatch, no uli
 #                              painting, carved veranda posts (opó) with figure heads, beaded cushion on the chief's chair
+#     school  -> igbo_school.py    : pale yellow classroom, blue dado, green school bag
+#     food    -> igbo_foodstall.py : àdìrẹ indigo table cloth, blue + white umbrella
+#     kitchen -> igbo_kitchen.py   : Màámi's ilé ìdáná: zinc roof, laterite walls, ẹ̀fọ́ rírò in the pot, àmàlà on the tray
 #
 # A patch = (old text, new text); every old text must be found, or the run stops (so a change in the Igbo script
 # can't silently drop a Yoruba patch).
@@ -49,6 +52,29 @@ for r in range(4):
     for c in (-1, 1):
         box((DOORX + c * 0.21, 2.94, 0.3 + r * 0.45), (0.32, 0.03, 0.34), WOOD, bevel=0.01, name='DoorPanel')
         ball((DOORX + c * 0.21, 2.92, 0.3 + r * 0.45), (0.07, 0.03, 0.09), WOODD, name='DoorFigure')"""),
+    ]),
+    'school': ('igbo_school.py', [
+        ("WALL = noisy('Plaster', '#efe3c6', '#e4d6b4', scale=8, detail=2, rough=0.9)",
+         "WALL = noisy('Plaster', '#f1e2a6', '#e6d394', scale=8, detail=2, rough=0.9)"),
+        ("DADO = mat('Dado', '#3f8a6a', 0.8)", "DADO = mat('Dado', '#2c5f9e', 0.8)"),
+        ("BAGM = mat('Bag', '#c0272d', 0.75)", "BAGM = mat('Bag', '#2f7a4a', 0.75)"),
+        ("BAG2 = mat('BagFlap', '#8e1c22', 0.75)", "BAG2 = mat('BagFlap', '#1f5634', 0.75)"),
+    ]),
+    'food': ('igbo_foodstall.py', [
+        ("CLOTH = stripes('TableCloth', ['#1f5f99', '#e3b54a', '#c0392b', '#e3b54a'], scale=1.1)",
+         "CLOTH = stripes('Adire', ['#1d2f6b', '#8fa6d6', '#1d2f6b', '#2c4590', '#8fa6d6'], scale=2.2)"),
+        ("UMB = stripes('Umbrella', ['#d62b2b', '#f4c430', '#2e8b57', '#f4c430'], scale=1.3)",
+         "UMB = stripes('Umbrella', ['#2459a8', '#f2f2ee', '#2459a8', '#f2f2ee'], scale=1.3)"),
+    ]),
+    'kitchen': ('igbo_kitchen.py', [
+        ("MUD = noisy('KitchenMud', '#b8683a', '#a65a30', scale=9, detail=3, rough=0.95)",
+         "MUD = noisy('KitchenMud', '#ad4f2c', '#984427', scale=9, detail=3, rough=0.95)"),
+        ("THATCH = noisy('KThatch', '#c9a35a', '#a8823f', scale=60, detail=6, rough=1.0)",
+         "THATCH = stripes('KZinc', ['#b4bbc0', '#80888e', '#b4bbc0', '#9aa2a8'], scale=46)"),
+        ("THATCHD = noisy('KThatchDark', '#8f6b30', '#7a5826', scale=60, detail=6, rough=1.0)",
+         "THATCHD = mat('KZincEdge', '#6f777d', 0.4, metal=0.7)"),
+        ("SOUP = mat('OfeOnugbu', '#3f5a1e', 0.3)", "SOUP = mat('EfoRiro', '#2f5a1a', 0.3)"),
+        ("FUFU = mat('Fufu', '#f2ead6', 0.7)", "FUFU = mat('Amala', '#6e4b34', 0.7)"),
     ]),
 }
 

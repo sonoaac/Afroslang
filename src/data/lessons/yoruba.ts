@@ -16887,6 +16887,8161 @@ export const yorubaLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-2
+  // >>> stage-3 (art/lessons/yoruba_stage3.py)
+  {
+    "id": "yo-k3a-1",
+    "stageId": "yoruba-stage-3",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ilé-ìwé: at school",
+    "titleFr": "Ilé-ìwé : à l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ẹ dìde!\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ẹ dìde! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Class starts: \"Ẹ dìde!\" = stand up (to the whole class). Tap yourself.",
+        "explainFr": "La classe commence : « Ẹ dìde ! » = levez-vous (à toute la classe). Touche-toi.",
+        "act": {
+          "scene": "school",
+          "line": "Ẹ dìde!"
+        }
+      },
+      {
+        "id": "yo-k3a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ilé-ìwé\" mean?",
+        "questionFr": "Que veut dire « Ilé-ìwé » ?",
+        "correctAnswer": "School",
+        "options": [
+          "Teacher",
+          "Board",
+          "School",
+          "Book"
+        ],
+        "correctAnswerFr": "École",
+        "optionsFr": [
+          "Enseignant",
+          "Tableau",
+          "École",
+          "Livre"
+        ],
+        "explain": "\"Ilé-ìwé\" = house of books (ilé = house, ìwé = book).",
+        "explainFr": "« Ilé-ìwé » = maison des livres (ilé = maison, ìwé = livre)."
+      },
+      {
+        "id": "yo-k3a1-q3",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignante le matin. Que dit-elle ?",
+        "correctAnswer": "Ẹ káàárọ̀, mà",
+        "options": [
+          "Ẹ káàárọ̀, mà",
+          "Ó dàbọ̀",
+          "Kò tọ́pẹ́",
+          "Ẹ kú alẹ́"
+        ],
+        "explain": "Polite \"Ẹ káàárọ̀\" + \"mà\" (madam). For a man teacher: \"sà\".",
+        "explainFr": "« Ẹ káàárọ̀ » poli + « mà » (madame). Pour un homme : « sà ».",
+        "talk": {
+          "who": "ada",
+          "line": "Ẹ káàárọ̀, ẹ̀yin ọmọ mi!",
+          "wave": true,
+          "reply": "Ẹ káàárọ̀, mà!"
+        }
+      },
+      {
+        "id": "yo-k3a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Olùkọ́\" mean?",
+        "questionFr": "Que veut dire « Olùkọ́ » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "School",
+          "Book",
+          "Chalk",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Enseignant",
+        "optionsFr": [
+          "École",
+          "Livre",
+          "Craie",
+          "Enseignant"
+        ],
+        "explain": "\"Olùkọ́\" = Teacher.",
+        "explainFr": "« Olùkọ́ » = Enseignant."
+      },
+      {
+        "id": "yo-k3a1-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ẹ jókòó.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ẹ jókòó. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "\"Jókòó\" = sit. Tap your bench.",
+        "explainFr": "« Jókòó » = assieds-toi. Touche ton banc.",
+        "act": {
+          "scene": "school",
+          "line": "Ẹ jókòó.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "yo-k3a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Akẹ́kọ̀ọ́\" mean?",
+        "questionFr": "Que veut dire « Akẹ́kọ̀ọ́ » ?",
+        "correctAnswer": "Student",
+        "options": [
+          "Student",
+          "Bag",
+          "Teacher",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Élève",
+          "Sac",
+          "Enseignant",
+          "Craie"
+        ],
+        "explain": "\"Akẹ́kọ̀ọ́\" = Student.",
+        "explainFr": "« Akẹ́kọ̀ọ́ » = Élève."
+      },
+      {
+        "id": "yo-k3a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Àpò\" mean?",
+        "questionFr": "Que veut dire « Àpò » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Student",
+          "Teacher",
+          "Bag",
+          "Book"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Élève",
+          "Enseignant",
+          "Sac",
+          "Livre"
+        ],
+        "explain": "\"Àpò\" = Bag.",
+        "explainFr": "« Àpò » = Sac."
+      },
+      {
+        "id": "yo-k3a1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Gbé àpò rẹ.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Gbé àpò rẹ. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Gbé\" = pick up, \"àpò rẹ\" = your bag.",
+        "explainFr": "« Gbé » = prends, « àpò rẹ » = ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Gbé àpò rẹ."
+        }
+      },
+      {
+        "id": "yo-k3a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Pátákó\" mean?",
+        "questionFr": "Que veut dire « Pátákó » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Student",
+          "Teacher",
+          "Book",
+          "Board"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Élève",
+          "Enseignant",
+          "Livre",
+          "Tableau"
+        ],
+        "explain": "\"Pátákó\" = Board.",
+        "explainFr": "« Pátákó » = Tableau."
+      },
+      {
+        "id": "yo-k3a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ìwé\" mean?",
+        "questionFr": "Que veut dire « Ìwé » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Board",
+          "Chalk",
+          "Student",
+          "Book"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Tableau",
+          "Craie",
+          "Élève",
+          "Livre"
+        ],
+        "explain": "\"Ìwé\" = Book.",
+        "explainFr": "« Ìwé » = Livre."
+      },
+      {
+        "id": "yo-k3a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Tọ́ka sí pátákó.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Tọ́ka sí pátákó. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"Tọ́ka sí\" = point at.",
+        "explainFr": "« Tọ́ka sí » = montrer du doigt.",
+        "act": {
+          "scene": "school",
+          "line": "Tọ́ka sí pátákó."
+        }
+      },
+      {
+        "id": "yo-k3a1-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹfun\" mean?",
+        "questionFr": "Que veut dire « Ẹfun » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Chalk",
+          "Book",
+          "Board",
+          "School"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Craie",
+          "Livre",
+          "Tableau",
+          "École"
+        ],
+        "explain": "\"Ẹfun\" = Chalk.",
+        "explainFr": "« Ẹfun » = Craie."
+      },
+      {
+        "id": "yo-k3a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"School\" in Yoruba?",
+        "questionFr": "Comment dit-on « École » en yoruba ?",
+        "correctAnswer": "Ilé-ìwé",
+        "options": [
+          "Ilé-ìwé",
+          "Ìwé",
+          "Akẹ́kọ̀ọ́",
+          "Àpò"
+        ],
+        "explain": "\"Ilé-ìwé\" = house of books (ilé = house, ìwé = book).",
+        "explainFr": "« Ilé-ìwé » = maison des livres (ilé = maison, ìwé = livre)."
+      },
+      {
+        "id": "yo-k3a1-q14",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Nu pátákó.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Nu pátákó. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Nu\" = wipe. Fetch the duster from the table.",
+        "explainFr": "« Nu » = essuyer. Va chercher la brosse.",
+        "act": {
+          "scene": "school",
+          "line": "Nu pátákó."
+        }
+      },
+      {
+        "id": "yo-k3a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Yoruba?",
+        "questionFr": "Comment dit-on « Élève » en yoruba ?",
+        "correctAnswer": "Akẹ́kọ̀ọ́",
+        "options": [
+          "Akẹ́kọ̀ọ́",
+          "Olùkọ́",
+          "Ilé-ìwé",
+          "Ẹfun"
+        ],
+        "explain": "\"Akẹ́kọ̀ọ́\" = Student.",
+        "explainFr": "« Akẹ́kọ̀ọ́ » = Élève."
+      },
+      {
+        "id": "yo-k3a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Yoruba?",
+        "questionFr": "Comment dit-on « Enseignant » en yoruba ?",
+        "correctAnswer": "Olùkọ́",
+        "options": [
+          "Olùkọ́",
+          "Àpò",
+          "Ìwé",
+          "Akẹ́kọ̀ọ́"
+        ],
+        "explain": "\"Olùkọ́\" = Teacher.",
+        "explainFr": "« Olùkọ́ » = Enseignant."
+      },
+      {
+        "id": "yo-k3a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kọ orúkọ rẹ sí pátákó.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Kọ orúkọ rẹ sí pátákó. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Kọ\" = write, \"orúkọ rẹ\" = your name.",
+        "explainFr": "« Kọ » = écris, « orúkọ rẹ » = ton nom.",
+        "act": {
+          "scene": "school",
+          "line": "Kọ orúkọ rẹ sí pátákó.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "yo-k3a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tableau » en yoruba ?",
+        "correctAnswer": "Pátákó",
+        "options": [
+          "Ẹfun",
+          "Pátákó",
+          "Ìwé",
+          "Olùkọ́"
+        ],
+        "explain": "\"Pátákó\" = Board.",
+        "explainFr": "« Pátákó » = Tableau."
+      },
+      {
+        "id": "yo-k3a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sac » en yoruba ?",
+        "correctAnswer": "Àpò",
+        "options": [
+          "Àpò",
+          "Ẹfun",
+          "Akẹ́kọ̀ọ́",
+          "Ìwé"
+        ],
+        "explain": "\"Àpò\" = Bag.",
+        "explainFr": "« Àpò » = Sac."
+      },
+      {
+        "id": "yo-k3a1-q20",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ṣí ìwé rẹ.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ṣí ìwé rẹ. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Ṣí\" = open (like the door at home).",
+        "explainFr": "« Ṣí » = ouvre (comme la porte à la maison).",
+        "act": {
+          "scene": "school",
+          "line": "Ṣí ìwé rẹ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k3a-2",
+    "stageId": "yoruba-stage-3",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ìsọ̀ oúnjẹ: at the food stall",
+    "titleFr": "Ìsọ̀ oúnjẹ : à l'étal",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ẹ jọ̀ọ́, fún mi ní àgbàdo.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ẹ jọ̀ọ́, fún mi ní àgbàdo. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "You help at the stall after school. \"Fún mi ní\" = give me, \"àgbàdo\" = corn.",
+        "explainFr": "Tu aides à l'étal après l'école. « Fún mi ní » = donne-moi, « àgbàdo » = maïs.",
+        "act": {
+          "scene": "food",
+          "line": "Ẹ jọ̀ọ́, fún mi ní àgbàdo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k3a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Àgbàdo\" mean?",
+        "questionFr": "Que veut dire « Àgbàdo » ?",
+        "correctAnswer": "Corn",
+        "options": [
+          "Corn",
+          "Market stall",
+          "Yam",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Maïs",
+          "Étal",
+          "Igname",
+          "Piment"
+        ],
+        "explain": "\"Àgbàdo\" = Corn.",
+        "explainFr": "« Àgbàdo » = Maïs."
+      },
+      {
+        "id": "yo-k3a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ata\" mean?",
+        "questionFr": "Que veut dire « Ata » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Pepper",
+          "Yam",
+          "Money",
+          "Plantain, banana"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Piment",
+          "Igname",
+          "Argent",
+          "Banane plantain"
+        ],
+        "explain": "\"Ata\" = Pepper.",
+        "explainFr": "« Ata » = Piment."
+      },
+      {
+        "id": "yo-k3a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Fún mi ní ata.\"",
+        "questionFr": "Fais ce que demande Túndé : « Fún mi ní ata. »",
+        "correctAnswer": "Give the pepper",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne le piment",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Ata\" = pepper.",
+        "explainFr": "« Ata » = piment.",
+        "act": {
+          "scene": "food",
+          "line": "Fún mi ní ata.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k3a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀gẹ̀dẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ọ̀gẹ̀dẹ̀ » ?",
+        "correctAnswer": "Plantain, banana",
+        "options": [
+          "Yam",
+          "Money",
+          "Food",
+          "Plantain, banana"
+        ],
+        "correctAnswerFr": "Banane plantain",
+        "optionsFr": [
+          "Igname",
+          "Argent",
+          "Nourriture",
+          "Banane plantain"
+        ],
+        "explain": "\"Ọ̀gẹ̀dẹ̀\" = Plantain, banana.",
+        "explainFr": "« Ọ̀gẹ̀dẹ̀ » = Banane plantain."
+      },
+      {
+        "id": "yo-k3a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Iṣu\" mean?",
+        "questionFr": "Que veut dire « Iṣu » ?",
+        "correctAnswer": "Yam",
+        "options": [
+          "Food",
+          "Yam",
+          "Corn",
+          "Money"
+        ],
+        "correctAnswerFr": "Igname",
+        "optionsFr": [
+          "Nourriture",
+          "Igname",
+          "Maïs",
+          "Argent"
+        ],
+        "explain": "\"Iṣu\" = Yam.",
+        "explainFr": "« Iṣu » = Igname."
+      },
+      {
+        "id": "yo-k3a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Ẹ jọ̀ọ́, ọ̀gẹ̀dẹ̀ ni mo fẹ́.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Ẹ jọ̀ọ́, ọ̀gẹ̀dẹ̀ ni mo fẹ́. »",
+        "correctAnswer": "Give the plantain",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne la banane plantain",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Ọ̀gẹ̀dẹ̀ ni mo fẹ́\" = it is plantain that I want.",
+        "explainFr": "« Ọ̀gẹ̀dẹ̀ ni mo fẹ́ » = c'est du plantain que je veux.",
+        "act": {
+          "scene": "food",
+          "line": "Ẹ jọ̀ọ́, ọ̀gẹ̀dẹ̀ ni mo fẹ́.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k3a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Owó\" mean?",
+        "questionFr": "Que veut dire « Owó » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Pepper",
+          "Market stall",
+          "Money",
+          "Food"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Piment",
+          "Étal",
+          "Argent",
+          "Nourriture"
+        ],
+        "explain": "\"Owó\" = Money.",
+        "explainFr": "« Owó » = Argent."
+      },
+      {
+        "id": "yo-k3a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Oúnjẹ\" mean?",
+        "questionFr": "Que veut dire « Oúnjẹ » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Corn",
+          "Yam",
+          "Market stall",
+          "Food"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Maïs",
+          "Igname",
+          "Étal",
+          "Nourriture"
+        ],
+        "explain": "\"Oúnjẹ\" = Food.",
+        "explainFr": "« Oúnjẹ » = Nourriture."
+      },
+      {
+        "id": "yo-k3a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gbà owó.\"",
+        "questionFr": "Fais ce que demande Bísí : « Gbà owó. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Gbà owó\" = take the money.",
+        "explainFr": "« Gbà owó » = prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Gbà owó.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "yo-k3a2-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ìsọ̀\" mean?",
+        "questionFr": "Que veut dire « Ìsọ̀ » ?",
+        "correctAnswer": "Market stall",
+        "options": [
+          "Food",
+          "Market stall",
+          "Money",
+          "Corn"
+        ],
+        "correctAnswerFr": "Étal",
+        "optionsFr": [
+          "Nourriture",
+          "Étal",
+          "Argent",
+          "Maïs"
+        ],
+        "explain": "\"Ìsọ̀\" = Market stall.",
+        "explainFr": "« Ìsọ̀ » = Étal."
+      },
+      {
+        "id": "yo-k3a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Yoruba?",
+        "questionFr": "Comment dit-on « Nourriture » en yoruba ?",
+        "correctAnswer": "Oúnjẹ",
+        "options": [
+          "Owó",
+          "Oúnjẹ",
+          "Àgbàdo",
+          "Ọ̀gẹ̀dẹ̀"
+        ],
+        "explain": "\"Oúnjẹ\" = Food.",
+        "explainFr": "« Oúnjẹ » = Nourriture."
+      },
+      {
+        "id": "yo-k3a2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Fún mi ní iṣu, ọmọ mi.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Fún mi ní iṣu, ọmọ mi. »",
+        "correctAnswer": "Give the yam",
+        "options": [
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne l'igname",
+        "optionsFr": [
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Iṣu\" = yam.",
+        "explainFr": "« Iṣu » = igname.",
+        "act": {
+          "scene": "food",
+          "line": "Fún mi ní iṣu, ọmọ mi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k3a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam\" in Yoruba?",
+        "questionFr": "Comment dit-on « Igname » en yoruba ?",
+        "correctAnswer": "Iṣu",
+        "options": [
+          "Àgbàdo",
+          "Iṣu",
+          "Owó",
+          "Ata"
+        ],
+        "explain": "\"Iṣu\" = Yam.",
+        "explainFr": "« Iṣu » = Igname."
+      },
+      {
+        "id": "yo-k3a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plantain, banana\" in Yoruba?",
+        "questionFr": "Comment dit-on « Banane plantain » en yoruba ?",
+        "correctAnswer": "Ọ̀gẹ̀dẹ̀",
+        "options": [
+          "Ọ̀gẹ̀dẹ̀",
+          "Àgbàdo",
+          "Iṣu",
+          "Owó"
+        ],
+        "explain": "\"Ọ̀gẹ̀dẹ̀\" = Plantain, banana.",
+        "explainFr": "« Ọ̀gẹ̀dẹ̀ » = Banane plantain."
+      },
+      {
+        "id": "yo-k3a2-q16",
+        "type": "multiple-choice",
+        "question": "Túndé is hungry. What does he say?",
+        "questionFr": "Túndé a faim. Que dit-il ?",
+        "correctAnswer": "Ebi ń pa mí",
+        "options": [
+          "Ebi ń pa mí",
+          "Ó rẹ̀ mí",
+          "Kò yé mi",
+          "Ó dàbọ̀"
+        ],
+        "explain": "\"Oúnjẹ dà?\" = where is the food?",
+        "explainFr": "« Oúnjẹ dà ? » = où est la nourriture ?",
+        "talk": {
+          "who": "ugo",
+          "line": "Ebi ń pa mí! Oúnjẹ dà?",
+          "reply": "Ẹ ṣé!"
+        }
+      },
+      {
+        "id": "yo-k3a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Yoruba?",
+        "questionFr": "Comment dit-on « Piment » en yoruba ?",
+        "correctAnswer": "Ata",
+        "options": [
+          "Ata",
+          "Ọ̀gẹ̀dẹ̀",
+          "Oúnjẹ",
+          "Iṣu"
+        ],
+        "explain": "\"Ata\" = Pepper.",
+        "explainFr": "« Ata » = Piment."
+      },
+      {
+        "id": "yo-k3a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn\" in Yoruba?",
+        "questionFr": "Comment dit-on « Maïs » en yoruba ?",
+        "correctAnswer": "Àgbàdo",
+        "options": [
+          "Ọ̀gẹ̀dẹ̀",
+          "Àgbàdo",
+          "Owó",
+          "Ata"
+        ],
+        "explain": "\"Àgbàdo\" = Corn.",
+        "explainFr": "« Àgbàdo » = Maïs."
+      },
+      {
+        "id": "yo-k3a2-q19",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Ẹ ṣé! Gbà owó rẹ.\"",
+        "questionFr": "Fais ce que demande Túndé : « Ẹ ṣé! Gbà owó rẹ. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Last customer: take the money. Well done at the stall!",
+        "explainFr": "Dernier client : prends l'argent. Bravo à l'étal !",
+        "act": {
+          "scene": "food",
+          "line": "Ẹ ṣé! Gbà owó rẹ.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "yo-k3a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Yoruba?",
+        "questionFr": "Comment dit-on « Argent » en yoruba ?",
+        "correctAnswer": "Owó",
+        "options": [
+          "Owó",
+          "Iṣu",
+          "Àgbàdo",
+          "Ìsọ̀"
+        ],
+        "explain": "\"Owó\" = Money.",
+        "explainFr": "« Owó » = Argent."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3a-3",
+    "stageId": "yoruba-stage-3",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ilé ìdáná: in the kitchen",
+    "titleFr": "Ilé ìdáná : dans la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3a3-q1",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gbé igi wá fún iná.\"",
+        "questionFr": "Fais ce que demande Bísí : « Gbé igi wá fún iná. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Bísí cooks in the kitchen. \"Gbé ... wá\" = bring, \"igi\" = wood, \"iná\" = fire.",
+        "explainFr": "Bísí cuisine. « Gbé ... wá » = apporte, « igi » = bois, « iná » = feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gbé igi wá fún iná.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k3a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ilé ìdáná\" mean?",
+        "questionFr": "Que veut dire « Ilé ìdáná » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Plate",
+          "Eat",
+          "Salt",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Assiette",
+          "Manger",
+          "Sel",
+          "Cuisine"
+        ],
+        "explain": "\"Ilé ìdáná\" = Kitchen.",
+        "explainFr": "« Ilé ìdáná » = Cuisine."
+      },
+      {
+        "id": "yo-k3a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Igi\" mean?",
+        "questionFr": "Que veut dire « Igi » ?",
+        "correctAnswer": "Firewood, wood",
+        "options": [
+          "Plate",
+          "Salt",
+          "Firewood, wood",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Bois",
+        "optionsFr": [
+          "Assiette",
+          "Sel",
+          "Bois",
+          "Marmite"
+        ],
+        "explain": "\"Igi\" = Firewood, wood.",
+        "explainFr": "« Igi » = Bois."
+      },
+      {
+        "id": "yo-k3a3-q4",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gbé iyọ̀ wá.\"",
+        "questionFr": "Fais ce que demande Bísí : « Gbé iyọ̀ wá. »",
+        "correctAnswer": "Bring the salt",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte le sel",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Iyọ̀\" = salt.",
+        "explainFr": "« Iyọ̀ » = sel.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gbé iyọ̀ wá.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k3a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Iyọ̀\" mean?",
+        "questionFr": "Que veut dire « Iyọ̀ » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Fire",
+          "Plate",
+          "Salt",
+          "Firewood, wood"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Feu",
+          "Assiette",
+          "Sel",
+          "Bois"
+        ],
+        "explain": "\"Iyọ̀\" = Salt.",
+        "explainFr": "« Iyọ̀ » = Sel."
+      },
+      {
+        "id": "yo-k3a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Àwo\" mean?",
+        "questionFr": "Que veut dire « Àwo » ?",
+        "correctAnswer": "Plate",
+        "options": [
+          "Plate",
+          "Salt",
+          "Firewood, wood",
+          "Eat"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Assiette",
+          "Sel",
+          "Bois",
+          "Manger"
+        ],
+        "explain": "\"Àwo\" = Plate.",
+        "explainFr": "« Àwo » = Assiette."
+      },
+      {
+        "id": "yo-k3a3-q7",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gbé ata wá.\"",
+        "questionFr": "Fais ce que demande Bísí : « Gbé ata wá. »",
+        "correctAnswer": "Bring the pepper",
+        "options": [
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring water",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Apporte le piment",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte de l'eau",
+          "Lève-toi"
+        ],
+        "explain": "\"Ata\" = pepper: for the ẹ̀fọ́ rírò (vegetable stew).",
+        "explainFr": "« Ata » = piment : pour l'ẹ̀fọ́ rírò (ragoût de légumes).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gbé ata wá.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k3a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ìkòkò\" mean?",
+        "questionFr": "Que veut dire « Ìkòkò » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Fire",
+          "Plate",
+          "Cooking pot",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Feu",
+          "Assiette",
+          "Marmite",
+          "Cuisine"
+        ],
+        "explain": "\"Ìkòkò\" = Cooking pot.",
+        "explainFr": "« Ìkòkò » = Marmite."
+      },
+      {
+        "id": "yo-k3a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Iná\" mean?",
+        "questionFr": "Que veut dire « Iná » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Firewood, wood",
+          "Eat",
+          "Salt",
+          "Fire"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Bois",
+          "Manger",
+          "Sel",
+          "Feu"
+        ],
+        "explain": "\"Iná\" = Fire.",
+        "explainFr": "« Iná » = Feu."
+      },
+      {
+        "id": "yo-k3a3-q10",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Gbé omi wá.\"",
+        "questionFr": "Fais ce que demande Túndé : « Gbé omi wá. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Omi\" = water.",
+        "explainFr": "« Omi » = eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gbé omi wá.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k3a3-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Jẹun\" mean?",
+        "questionFr": "Que veut dire « Jẹun » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "Fire",
+          "Firewood, wood",
+          "Eat",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "Feu",
+          "Bois",
+          "Manger",
+          "Marmite"
+        ],
+        "explain": "\"Jẹun\" = Eat.",
+        "explainFr": "« Jẹun » = Manger."
+      },
+      {
+        "id": "yo-k3a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Yoruba?",
+        "questionFr": "Comment dit-on « Feu » en yoruba ?",
+        "correctAnswer": "Iná",
+        "options": [
+          "Jẹun",
+          "Ìkòkò",
+          "Iná",
+          "Iyọ̀"
+        ],
+        "explain": "\"Iná\" = Fire.",
+        "explainFr": "« Iná » = Feu."
+      },
+      {
+        "id": "yo-k3a3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gbé àwo wá.\"",
+        "questionFr": "Fais ce que demande Bísí : « Gbé àwo wá. »",
+        "correctAnswer": "Bring the plates",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte les assiettes",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Àwo\" = plate(s).",
+        "explainFr": "« Àwo » = assiette(s).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gbé àwo wá.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k3a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cooking pot\" in Yoruba?",
+        "questionFr": "Comment dit-on « Marmite » en yoruba ?",
+        "correctAnswer": "Ìkòkò",
+        "options": [
+          "Iyọ̀",
+          "Iná",
+          "Ìkòkò",
+          "Àwo"
+        ],
+        "explain": "\"Ìkòkò\" = Cooking pot.",
+        "explainFr": "« Ìkòkò » = Marmite."
+      },
+      {
+        "id": "yo-k3a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cuisine » en yoruba ?",
+        "correctAnswer": "Ilé ìdáná",
+        "options": [
+          "Ilé ìdáná",
+          "Jẹun",
+          "Iyọ̀",
+          "Àwo"
+        ],
+        "explain": "\"Ilé ìdáná\" = Kitchen.",
+        "explainFr": "« Ilé ìdáná » = Cuisine."
+      },
+      {
+        "id": "yo-k3a3-q16",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Oúnjẹ ti jinná. Gbé e wá.\"",
+        "questionFr": "Fais ce que demande Bísí : « Oúnjẹ ti jinná. Gbé e wá. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Ti jinná\" = is cooked. The àmàlà is ready!",
+        "explainFr": "« Ti jinná » = est cuit. L'àmàlà est prête !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Oúnjẹ ti jinná. Gbé e wá.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k3a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate\" in Yoruba?",
+        "questionFr": "Comment dit-on « Assiette » en yoruba ?",
+        "correctAnswer": "Àwo",
+        "options": [
+          "Ìkòkò",
+          "Ilé ìdáná",
+          "Iyọ̀",
+          "Àwo"
+        ],
+        "explain": "\"Àwo\" = Plate.",
+        "explainFr": "« Àwo » = Assiette."
+      },
+      {
+        "id": "yo-k3a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sel » en yoruba ?",
+        "correctAnswer": "Iyọ̀",
+        "options": [
+          "Ilé ìdáná",
+          "Iná",
+          "Ìkòkò",
+          "Iyọ̀"
+        ],
+        "explain": "\"Iyọ̀\" = Salt.",
+        "explainFr": "« Iyọ̀ » = Sel."
+      },
+      {
+        "id": "yo-k3a3-q19",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gba oúnjẹ rẹ, kí o jókòó.\"",
+        "questionFr": "Fais ce que demande Bísí : « Gba oúnjẹ rẹ, kí o jókòó. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Kí o jókòó\" = and sit down. Jẹun!",
+        "explainFr": "« Kí o jókòó » = et assieds-toi. Jẹun (mange) !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gba oúnjẹ rẹ, kí o jókòó.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k3a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood, wood\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bois » en yoruba ?",
+        "correctAnswer": "Igi",
+        "options": [
+          "Àwo",
+          "Igi",
+          "Ìkòkò",
+          "Ilé ìdáná"
+        ],
+        "explain": "\"Igi\" = Firewood, wood.",
+        "explainFr": "« Igi » = Bois."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3a-4",
+    "stageId": "yoruba-stage-3",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kíka: counting 1-10",
+    "titleFr": "Kíka : compter de 1 à 10",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Kan\" mean?",
+        "questionFr": "Que veut dire « Kan » ?",
+        "correctAnswer": "One (thing)",
+        "options": [
+          "Two (things)",
+          "Ten (things)",
+          "One (thing)",
+          "Seven (things)"
+        ],
+        "correctAnswerFr": "Un (objet)",
+        "optionsFr": [
+          "Deux (objets)",
+          "Dix (objets)",
+          "Un (objet)",
+          "Sept (objets)"
+        ],
+        "explain": "With things the number comes AFTER: iṣu kan = one yam.",
+        "explainFr": "Avec les choses, le nombre vient APRÈS : iṣu kan = une igname."
+      },
+      {
+        "id": "yo-k3a4-q2",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"Fún mi ní àgbàdo méjì.\" Give the right number.",
+        "questionFr": "Bísí demande : « Fún mi ní àgbàdo méjì. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Àgbàdo méjì = two corn cobs.",
+        "explainFr": "Àgbàdo méjì = deux épis.",
+        "act": {
+          "scene": "food",
+          "line": "Fún mi ní àgbàdo méjì.",
+          "npc": "woman",
+          "count": "corn"
+        }
+      },
+      {
+        "id": "yo-k3a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Méjì\" mean?",
+        "questionFr": "Que veut dire « Méjì » ?",
+        "correctAnswer": "Two (things)",
+        "options": [
+          "Eight (things)",
+          "Six (things)",
+          "Two (things)",
+          "One (thing)"
+        ],
+        "correctAnswerFr": "Deux (objets)",
+        "optionsFr": [
+          "Huit (objets)",
+          "Six (objets)",
+          "Deux (objets)",
+          "Un (objet)"
+        ],
+        "explain": "\"Méjì\" = Two (things).",
+        "explainFr": "« Méjì » = Deux (objets)."
+      },
+      {
+        "id": "yo-k3a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mẹ́ta\" mean?",
+        "questionFr": "Que veut dire « Mẹ́ta » ?",
+        "correctAnswer": "Three (things)",
+        "options": [
+          "Three (things)",
+          "Eight (things)",
+          "Seven (things)",
+          "Ten (things)"
+        ],
+        "correctAnswerFr": "Trois (objets)",
+        "optionsFr": [
+          "Trois (objets)",
+          "Huit (objets)",
+          "Sept (objets)",
+          "Dix (objets)"
+        ],
+        "explain": "\"Mẹ́ta\" = Three (things).",
+        "explainFr": "« Mẹ́ta » = Trois (objets)."
+      },
+      {
+        "id": "yo-k3a4-q5",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí asks: \"Ọ̀gẹ̀dẹ̀ mẹ́ta, ẹ jọ̀ọ́.\" Give the right number.",
+        "questionFr": "Olóyè Àjàyí demande : « Ọ̀gẹ̀dẹ̀ mẹ́ta, ẹ jọ̀ọ́. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three plantains.",
+        "explainFr": "Trois plantains.",
+        "act": {
+          "scene": "food",
+          "line": "Ọ̀gẹ̀dẹ̀ mẹ́ta, ẹ jọ̀ọ́.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "yo-k3a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mẹ́fà\" mean?",
+        "questionFr": "Que veut dire « Mẹ́fà » ?",
+        "correctAnswer": "Six (things)",
+        "options": [
+          "Six (things)",
+          "Two (things)",
+          "Ten (things)",
+          "Seven (things)"
+        ],
+        "correctAnswerFr": "Six (objets)",
+        "optionsFr": [
+          "Six (objets)",
+          "Deux (objets)",
+          "Dix (objets)",
+          "Sept (objets)"
+        ],
+        "explain": "\"Mẹ́fà\" = Six (things).",
+        "explainFr": "« Mẹ́fà » = Six (objets)."
+      },
+      {
+        "id": "yo-k3a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Méje\" mean?",
+        "questionFr": "Que veut dire « Méje » ?",
+        "correctAnswer": "Seven (things)",
+        "options": [
+          "Ten (things)",
+          "One (thing)",
+          "Seven (things)",
+          "Two (things)"
+        ],
+        "correctAnswerFr": "Sept (objets)",
+        "optionsFr": [
+          "Dix (objets)",
+          "Un (objet)",
+          "Sept (objets)",
+          "Deux (objets)"
+        ],
+        "explain": "\"Méje\" = Seven (things).",
+        "explainFr": "« Méje » = Sept (objets)."
+      },
+      {
+        "id": "yo-k3a4-q8",
+        "type": "multiple-choice",
+        "question": "Túndé asks: \"Mo fẹ́ ata mẹ́rin.\" Give the right number.",
+        "questionFr": "Túndé demande : « Mo fẹ́ ata mẹ́rin. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Mẹ́rin\" = four.",
+        "explainFr": "« Mẹ́rin » = quatre.",
+        "act": {
+          "scene": "food",
+          "line": "Mo fẹ́ ata mẹ́rin.",
+          "npc": "ugo",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "yo-k3a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mẹ́jọ\" mean?",
+        "questionFr": "Que veut dire « Mẹ́jọ » ?",
+        "correctAnswer": "Eight (things)",
+        "options": [
+          "Eight (things)",
+          "Seven (things)",
+          "Two (things)",
+          "One (thing)"
+        ],
+        "correctAnswerFr": "Huit (objets)",
+        "optionsFr": [
+          "Huit (objets)",
+          "Sept (objets)",
+          "Deux (objets)",
+          "Un (objet)"
+        ],
+        "explain": "\"Mẹ́jọ\" = Eight (things).",
+        "explainFr": "« Mẹ́jọ » = Huit (objets)."
+      },
+      {
+        "id": "yo-k3a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Mẹ́wàá\" mean?",
+        "questionFr": "Que veut dire « Mẹ́wàá » ?",
+        "correctAnswer": "Ten (things)",
+        "options": [
+          "Eight (things)",
+          "One (thing)",
+          "Seven (things)",
+          "Ten (things)"
+        ],
+        "correctAnswerFr": "Dix (objets)",
+        "optionsFr": [
+          "Huit (objets)",
+          "Un (objet)",
+          "Sept (objets)",
+          "Dix (objets)"
+        ],
+        "explain": "\"Mẹ́wàá\" = Ten (things).",
+        "explainFr": "« Mẹ́wàá » = Dix (objets)."
+      },
+      {
+        "id": "yo-k3a4-q11",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"Gbé àwo márùn-ún wá.\" Give the right number.",
+        "questionFr": "Bísí demande : « Gbé àwo márùn-ún wá. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the family dinner.",
+        "explainFr": "Cinq assiettes pour le dîner.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gbé àwo márùn-ún wá.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "yo-k3a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Huit (objets) » en yoruba ?",
+        "correctAnswer": "Mẹ́jọ",
+        "options": [
+          "Mẹ́fà",
+          "Mẹ́jọ",
+          "Mẹ́ta",
+          "Méjì"
+        ],
+        "explain": "\"Mẹ́jọ\" = Eight (things).",
+        "explainFr": "« Mẹ́jọ » = Huit (objets)."
+      },
+      {
+        "id": "yo-k3a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sept (objets) » en yoruba ?",
+        "correctAnswer": "Méje",
+        "options": [
+          "Mẹ́ta",
+          "Méje",
+          "Mẹ́wàá",
+          "Méjì"
+        ],
+        "explain": "\"Méje\" = Seven (things).",
+        "explainFr": "« Méje » = Sept (objets)."
+      },
+      {
+        "id": "yo-k3a4-q14",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí asks: \"Fún mi ní àgbàdo mẹ́fà.\" Give the right number.",
+        "questionFr": "Olóyè Àjàyí demande : « Fún mi ní àgbàdo mẹ́fà. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "\"Mẹ́fà\" = six.",
+        "explainFr": "« Mẹ́fà » = six.",
+        "act": {
+          "scene": "food",
+          "line": "Fún mi ní àgbàdo mẹ́fà.",
+          "npc": "elder",
+          "count": "corn"
+        }
+      },
+      {
+        "id": "yo-k3a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Six (objets) » en yoruba ?",
+        "correctAnswer": "Mẹ́fà",
+        "options": [
+          "Mẹ́jọ",
+          "Mẹ́fà",
+          "Méjì",
+          "Kan"
+        ],
+        "explain": "\"Mẹ́fà\" = Six (things).",
+        "explainFr": "« Mẹ́fà » = Six (objets)."
+      },
+      {
+        "id": "yo-k3a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Deux (objets) » en yoruba ?",
+        "correctAnswer": "Méjì",
+        "options": [
+          "Méjì",
+          "Mẹ́wàá",
+          "Méje",
+          "Mẹ́ta"
+        ],
+        "explain": "\"Méjì\" = Two (things).",
+        "explainFr": "« Méjì » = Deux (objets)."
+      },
+      {
+        "id": "yo-k3a4-q17",
+        "type": "multiple-choice",
+        "question": "Túndé asks: \"Iṣu méje, ọmọ mi!\" Give the right number.",
+        "questionFr": "Túndé demande : « Iṣu méje, ọmọ mi! » Donne le bon nombre.",
+        "correctAnswer": "7",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "explain": "\"Méje\" = seven.",
+        "explainFr": "« Méje » = sept.",
+        "act": {
+          "scene": "food",
+          "line": "Iṣu méje, ọmọ mi!",
+          "npc": "ugo",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "yo-k3a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Trois (objets) » en yoruba ?",
+        "correctAnswer": "Mẹ́ta",
+        "options": [
+          "Mẹ́fà",
+          "Mẹ́jọ",
+          "Mẹ́ta",
+          "Méjì"
+        ],
+        "explain": "\"Mẹ́ta\" = Three (things).",
+        "explainFr": "« Mẹ́ta » = Trois (objets)."
+      },
+      {
+        "id": "yo-k3a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"One (thing)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Un (objet) » en yoruba ?",
+        "correctAnswer": "Kan",
+        "options": [
+          "Mẹ́ta",
+          "Kan",
+          "Méjì",
+          "Mẹ́fà"
+        ],
+        "explain": "With things the number comes AFTER: iṣu kan = one yam.",
+        "explainFr": "Avec les choses, le nombre vient APRÈS : iṣu kan = une igname."
+      },
+      {
+        "id": "yo-k3a4-q20",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"Ata mẹ́wàá, jọ̀ọ́.\" Give the right number.",
+        "questionFr": "Bísí demande : « Ata mẹ́wàá, jọ̀ọ́. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Mẹ́wàá\" = ten. You can count to ten!",
+        "explainFr": "« Mẹ́wàá » = dix. Tu sais compter jusqu'à dix !",
+        "act": {
+          "scene": "food",
+          "line": "Ata mẹ́wàá, jọ̀ọ́.",
+          "npc": "woman",
+          "count": "pepper"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k3a-5",
+    "stageId": "yoruba-stage-3",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the school chest",
+    "titleFr": "Révision : le coffre de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Owó\" mean?",
+        "questionFr": "Que veut dire « Owó » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Pepper",
+          "Market stall",
+          "Money",
+          "Food"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Piment",
+          "Étal",
+          "Argent",
+          "Nourriture"
+        ],
+        "explain": "\"Owó\" = Money.",
+        "explainFr": "« Owó » = Argent."
+      },
+      {
+        "id": "yo-k3a5-q2",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí asks: \"Fún mi ní àgbàdo mẹ́fà.\" Give the right number.",
+        "questionFr": "Olóyè Àjàyí demande : « Fún mi ní àgbàdo mẹ́fà. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "\"Mẹ́fà\" = six.",
+        "explainFr": "« Mẹ́fà » = six.",
+        "act": {
+          "scene": "food",
+          "line": "Fún mi ní àgbàdo mẹ́fà.",
+          "npc": "elder",
+          "count": "corn"
+        }
+      },
+      {
+        "id": "yo-k3a5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Ẹ ṣé! Gbà owó rẹ.\"",
+        "questionFr": "Fais ce que demande Túndé : « Ẹ ṣé! Gbà owó rẹ. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Last customer: take the money. Well done at the stall!",
+        "explainFr": "Dernier client : prends l'argent. Bravo à l'étal !",
+        "act": {
+          "scene": "food",
+          "line": "Ẹ ṣé! Gbà owó rẹ.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "yo-k3a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sel » en yoruba ?",
+        "correctAnswer": "Iyọ̀",
+        "options": [
+          "Ilé ìdáná",
+          "Iná",
+          "Ìkòkò",
+          "Iyọ̀"
+        ],
+        "explain": "\"Iyọ̀\" = Salt.",
+        "explainFr": "« Iyọ̀ » = Sel."
+      },
+      {
+        "id": "yo-k3a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Deux (objets) » en yoruba ?",
+        "correctAnswer": "Méjì",
+        "options": [
+          "Méjì",
+          "Mẹ́wàá",
+          "Méje",
+          "Mẹ́ta"
+        ],
+        "explain": "\"Méjì\" = Two (things).",
+        "explainFr": "« Méjì » = Deux (objets)."
+      },
+      {
+        "id": "yo-k3a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Yoruba?",
+        "questionFr": "Comment dit-on « Enseignant » en yoruba ?",
+        "correctAnswer": "Olùkọ́",
+        "options": [
+          "Olùkọ́",
+          "Àpò",
+          "Ìwé",
+          "Akẹ́kọ̀ọ́"
+        ],
+        "explain": "\"Olùkọ́\" = Teacher.",
+        "explainFr": "« Olùkọ́ » = Enseignant."
+      },
+      {
+        "id": "yo-k3a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"School\" in Yoruba?",
+        "questionFr": "Comment dit-on « École » en yoruba ?",
+        "correctAnswer": "Ilé-ìwé",
+        "options": [
+          "Ilé-ìwé",
+          "Ìwé",
+          "Akẹ́kọ̀ọ́",
+          "Àpò"
+        ],
+        "explain": "\"Ilé-ìwé\" = house of books (ilé = house, ìwé = book).",
+        "explainFr": "« Ilé-ìwé » = maison des livres (ilé = maison, ìwé = livre)."
+      },
+      {
+        "id": "yo-k3a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sept (objets) » en yoruba ?",
+        "correctAnswer": "Méje",
+        "options": [
+          "Mẹ́ta",
+          "Méje",
+          "Mẹ́wàá",
+          "Méjì"
+        ],
+        "explain": "\"Méje\" = Seven (things).",
+        "explainFr": "« Méje » = Sept (objets)."
+      },
+      {
+        "id": "yo-k3a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Iyọ̀\" mean?",
+        "questionFr": "Que veut dire « Iyọ̀ » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Fire",
+          "Plate",
+          "Salt",
+          "Firewood, wood"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Feu",
+          "Assiette",
+          "Sel",
+          "Bois"
+        ],
+        "explain": "\"Iyọ̀\" = Salt.",
+        "explainFr": "« Iyọ̀ » = Sel."
+      },
+      {
+        "id": "yo-k3a5-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ṣí ìwé rẹ.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ṣí ìwé rẹ. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Ṣí\" = open (like the door at home).",
+        "explainFr": "« Ṣí » = ouvre (comme la porte à la maison).",
+        "act": {
+          "scene": "school",
+          "line": "Ṣí ìwé rẹ."
+        }
+      },
+      {
+        "id": "yo-k3a5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gbé igi wá fún iná.\"",
+        "questionFr": "Fais ce que demande Bísí : « Gbé igi wá fún iná. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Bísí cooks in the kitchen. \"Gbé ... wá\" = bring, \"igi\" = wood, \"iná\" = fire.",
+        "explainFr": "Bísí cuisine. « Gbé ... wá » = apporte, « igi » = bois, « iná » = feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gbé igi wá fún iná.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k3a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sac » en yoruba ?",
+        "correctAnswer": "Àpò",
+        "options": [
+          "Àpò",
+          "Ẹfun",
+          "Akẹ́kọ̀ọ́",
+          "Ìwé"
+        ],
+        "explain": "\"Àpò\" = Bag.",
+        "explainFr": "« Àpò » = Sac."
+      },
+      {
+        "id": "yo-k3a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Ìwé\" mean?",
+        "questionFr": "Que veut dire « Ìwé » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Board",
+          "Chalk",
+          "Student",
+          "Book"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Tableau",
+          "Craie",
+          "Élève",
+          "Livre"
+        ],
+        "explain": "\"Ìwé\" = Book.",
+        "explainFr": "« Ìwé » = Livre."
+      },
+      {
+        "id": "yo-k3a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Six (objets) » en yoruba ?",
+        "correctAnswer": "Mẹ́fà",
+        "options": [
+          "Mẹ́jọ",
+          "Mẹ́fà",
+          "Méjì",
+          "Kan"
+        ],
+        "explain": "\"Mẹ́fà\" = Six (things).",
+        "explainFr": "« Mẹ́fà » = Six (objets)."
+      },
+      {
+        "id": "yo-k3a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Yoruba?",
+        "questionFr": "Comment dit-on « Nourriture » en yoruba ?",
+        "correctAnswer": "Oúnjẹ",
+        "options": [
+          "Owó",
+          "Oúnjẹ",
+          "Àgbàdo",
+          "Ọ̀gẹ̀dẹ̀"
+        ],
+        "explain": "\"Oúnjẹ\" = Food.",
+        "explainFr": "« Oúnjẹ » = Nourriture."
+      },
+      {
+        "id": "yo-k3a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Igi\" mean?",
+        "questionFr": "Que veut dire « Igi » ?",
+        "correctAnswer": "Firewood, wood",
+        "options": [
+          "Plate",
+          "Salt",
+          "Firewood, wood",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Bois",
+        "optionsFr": [
+          "Assiette",
+          "Sel",
+          "Bois",
+          "Marmite"
+        ],
+        "explain": "\"Igi\" = Firewood, wood.",
+        "explainFr": "« Igi » = Bois."
+      },
+      {
+        "id": "yo-k3a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Yoruba?",
+        "questionFr": "Comment dit-on « Feu » en yoruba ?",
+        "correctAnswer": "Iná",
+        "options": [
+          "Jẹun",
+          "Ìkòkò",
+          "Iná",
+          "Iyọ̀"
+        ],
+        "explain": "\"Iná\" = Fire.",
+        "explainFr": "« Iná » = Feu."
+      },
+      {
+        "id": "yo-k3a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Iṣu\" mean?",
+        "questionFr": "Que veut dire « Iṣu » ?",
+        "correctAnswer": "Yam",
+        "options": [
+          "Food",
+          "Yam",
+          "Corn",
+          "Money"
+        ],
+        "correctAnswerFr": "Igname",
+        "optionsFr": [
+          "Nourriture",
+          "Igname",
+          "Maïs",
+          "Argent"
+        ],
+        "explain": "\"Iṣu\" = Yam.",
+        "explainFr": "« Iṣu » = Igname."
+      },
+      {
+        "id": "yo-k3a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Méje\" mean?",
+        "questionFr": "Que veut dire « Méje » ?",
+        "correctAnswer": "Seven (things)",
+        "options": [
+          "Ten (things)",
+          "One (thing)",
+          "Seven (things)",
+          "Two (things)"
+        ],
+        "correctAnswerFr": "Sept (objets)",
+        "optionsFr": [
+          "Dix (objets)",
+          "Un (objet)",
+          "Sept (objets)",
+          "Deux (objets)"
+        ],
+        "explain": "\"Méje\" = Seven (things).",
+        "explainFr": "« Méje » = Sept (objets)."
+      },
+      {
+        "id": "yo-k3a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Yoruba?",
+        "questionFr": "Comment dit-on « Argent » en yoruba ?",
+        "correctAnswer": "Owó",
+        "options": [
+          "Owó",
+          "Iṣu",
+          "Àgbàdo",
+          "Ìsọ̀"
+        ],
+        "explain": "\"Owó\" = Money.",
+        "explainFr": "« Owó » = Argent."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3a-6",
+    "stageId": "yoruba-stage-3",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ọjọ́ kan: a school day",
+    "titleFr": "Ọjọ́ kan : une journée d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3a6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ẹ káàárọ̀! Ẹ dìde.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ẹ káàárọ̀! Ẹ dìde. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Morning at school.",
+        "explainFr": "Le matin à l'école.",
+        "act": {
+          "scene": "school",
+          "line": "Ẹ káàárọ̀! Ẹ dìde."
+        }
+      },
+      {
+        "id": "yo-k3a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Deux (objets) » en yoruba ?",
+        "correctAnswer": "Méjì",
+        "options": [
+          "Méjì",
+          "Mẹ́wàá",
+          "Méje",
+          "Mẹ́ta"
+        ],
+        "explain": "\"Méjì\" = Two (things).",
+        "explainFr": "« Méjì » = Deux (objets)."
+      },
+      {
+        "id": "yo-k3a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Owó\" mean?",
+        "questionFr": "Que veut dire « Owó » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Pepper",
+          "Market stall",
+          "Money",
+          "Food"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Piment",
+          "Étal",
+          "Argent",
+          "Nourriture"
+        ],
+        "explain": "\"Owó\" = Money.",
+        "explainFr": "« Owó » = Argent."
+      },
+      {
+        "id": "yo-k3a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ṣí ìwé rẹ.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ṣí ìwé rẹ. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book.",
+        "explainFr": "Ouvre ton livre.",
+        "act": {
+          "scene": "school",
+          "line": "Ṣí ìwé rẹ."
+        }
+      },
+      {
+        "id": "yo-k3a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Yoruba?",
+        "questionFr": "Comment dit-on « Enseignant » en yoruba ?",
+        "correctAnswer": "Olùkọ́",
+        "options": [
+          "Olùkọ́",
+          "Àpò",
+          "Ìwé",
+          "Akẹ́kọ̀ọ́"
+        ],
+        "explain": "\"Olùkọ́\" = Teacher.",
+        "explainFr": "« Olùkọ́ » = Enseignant."
+      },
+      {
+        "id": "yo-k3a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tableau » en yoruba ?",
+        "correctAnswer": "Pátákó",
+        "options": [
+          "Ẹfun",
+          "Pátákó",
+          "Ìwé",
+          "Olùkọ́"
+        ],
+        "explain": "\"Pátákó\" = Board.",
+        "explainFr": "« Pátákó » = Tableau."
+      },
+      {
+        "id": "yo-k3a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Gbé àpò rẹ. Ó dàbọ̀!\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Gbé àpò rẹ. Ó dàbọ̀! »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "School is over: take your bag.",
+        "explainFr": "L'école est finie : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Gbé àpò rẹ. Ó dàbọ̀!"
+        }
+      },
+      {
+        "id": "yo-k3a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mẹ́jọ\" mean?",
+        "questionFr": "Que veut dire « Mẹ́jọ » ?",
+        "correctAnswer": "Eight (things)",
+        "options": [
+          "Eight (things)",
+          "Seven (things)",
+          "Two (things)",
+          "One (thing)"
+        ],
+        "correctAnswerFr": "Huit (objets)",
+        "optionsFr": [
+          "Huit (objets)",
+          "Sept (objets)",
+          "Deux (objets)",
+          "Un (objet)"
+        ],
+        "explain": "\"Mẹ́jọ\" = Eight (things).",
+        "explainFr": "« Mẹ́jọ » = Huit (objets)."
+      },
+      {
+        "id": "yo-k3a6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Igi\" mean?",
+        "questionFr": "Que veut dire « Igi » ?",
+        "correctAnswer": "Firewood, wood",
+        "options": [
+          "Plate",
+          "Salt",
+          "Firewood, wood",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Bois",
+        "optionsFr": [
+          "Assiette",
+          "Sel",
+          "Bois",
+          "Marmite"
+        ],
+        "explain": "\"Igi\" = Firewood, wood.",
+        "explainFr": "« Igi » = Bois."
+      },
+      {
+        "id": "yo-k3a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Fún mi ní àgbàdo, jọ̀ọ́.\"",
+        "questionFr": "Fais ce que demande Túndé : « Fún mi ní àgbàdo, jọ̀ọ́. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "Afternoon at the stall.",
+        "explainFr": "L'après-midi à l'étal.",
+        "act": {
+          "scene": "food",
+          "line": "Fún mi ní àgbàdo, jọ̀ọ́.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k3a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam\" in Yoruba?",
+        "questionFr": "Comment dit-on « Igname » en yoruba ?",
+        "correctAnswer": "Iṣu",
+        "options": [
+          "Àgbàdo",
+          "Iṣu",
+          "Owó",
+          "Ata"
+        ],
+        "explain": "\"Iṣu\" = Yam.",
+        "explainFr": "« Iṣu » = Igname."
+      },
+      {
+        "id": "yo-k3a6-q12",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí asks: \"Fún mi ní iṣu mẹ́ta.\" Give the right number.",
+        "questionFr": "Olóyè Àjàyí demande : « Fún mi ní iṣu mẹ́ta. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three yams.",
+        "explainFr": "Trois ignames.",
+        "act": {
+          "scene": "food",
+          "line": "Fún mi ní iṣu mẹ́ta.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "yo-k3a6-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Yoruba?",
+        "questionFr": "Comment dit-on « Feu » en yoruba ?",
+        "correctAnswer": "Iná",
+        "options": [
+          "Jẹun",
+          "Ìkòkò",
+          "Iná",
+          "Iyọ̀"
+        ],
+        "explain": "\"Iná\" = Fire.",
+        "explainFr": "« Iná » = Feu."
+      },
+      {
+        "id": "yo-k3a6-q14",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gbà owó.\"",
+        "questionFr": "Fais ce que demande Bísí : « Gbà owó. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Gbà owó.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "yo-k3a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Akẹ́kọ̀ọ́\" mean?",
+        "questionFr": "Que veut dire « Akẹ́kọ̀ọ́ » ?",
+        "correctAnswer": "Student",
+        "options": [
+          "Student",
+          "Bag",
+          "Teacher",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Élève",
+          "Sac",
+          "Enseignant",
+          "Craie"
+        ],
+        "explain": "\"Akẹ́kọ̀ọ́\" = Student.",
+        "explainFr": "« Akẹ́kọ̀ọ́ » = Élève."
+      },
+      {
+        "id": "yo-k3a6-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Ilé ìdáná\" mean?",
+        "questionFr": "Que veut dire « Ilé ìdáná » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Plate",
+          "Eat",
+          "Salt",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Assiette",
+          "Manger",
+          "Sel",
+          "Cuisine"
+        ],
+        "explain": "\"Ilé ìdáná\" = Kitchen.",
+        "explainFr": "« Ilé ìdáná » = Cuisine."
+      },
+      {
+        "id": "yo-k3a6-q17",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"A jẹ́ mẹ́rin. Gbé àwo mẹ́rin wá.\" Give the right number.",
+        "questionFr": "Bísí demande : « A jẹ́ mẹ́rin. Gbé àwo mẹ́rin wá. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"A jẹ́ mẹ́rin\" = we are four.",
+        "explainFr": "« A jẹ́ mẹ́rin » = nous sommes quatre.",
+        "act": {
+          "scene": "kitchen",
+          "line": "A jẹ́ mẹ́rin. Gbé àwo mẹ́rin wá.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "yo-k3a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sept (objets) » en yoruba ?",
+        "correctAnswer": "Méje",
+        "options": [
+          "Mẹ́ta",
+          "Méje",
+          "Mẹ́wàá",
+          "Méjì"
+        ],
+        "explain": "\"Méje\" = Seven (things).",
+        "explainFr": "« Méje » = Sept (objets)."
+      },
+      {
+        "id": "yo-k3a6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Mẹ́fà\" mean?",
+        "questionFr": "Que veut dire « Mẹ́fà » ?",
+        "correctAnswer": "Six (things)",
+        "options": [
+          "Six (things)",
+          "Two (things)",
+          "Ten (things)",
+          "Seven (things)"
+        ],
+        "correctAnswerFr": "Six (objets)",
+        "optionsFr": [
+          "Six (objets)",
+          "Deux (objets)",
+          "Dix (objets)",
+          "Sept (objets)"
+        ],
+        "explain": "\"Mẹ́fà\" = Six (things).",
+        "explainFr": "« Mẹ́fà » = Six (objets)."
+      },
+      {
+        "id": "yo-k3a6-q20",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gba oúnjẹ rẹ, kí o jókòó. Ẹ jẹ́ ká jẹun!\"",
+        "questionFr": "Fais ce que demande Bísí : « Gba oúnjẹ rẹ, kí o jókòó. Ẹ jẹ́ ká jẹun! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner: let us eat!",
+        "explainFr": "Le dîner : mangeons !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gba oúnjẹ rẹ, kí o jókòó. Ẹ jẹ́ ká jẹun!",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k3a-7",
+    "stageId": "yoruba-stage-3",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò: the test day",
+    "titleFr": "Ìdánwò : le jour de l'examen",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ẹ káàárọ̀! Ẹ dìde. Ìdánwò ni òní.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ẹ káàárọ̀! Ẹ dìde. Ìdánwò ni òní. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Ìdánwò ni òní\" = today is a test. Stand up!",
+        "explainFr": "« Ìdánwò ni òní » = aujourd'hui c'est l'examen. Lève-toi !",
+        "act": {
+          "scene": "school",
+          "line": "Ẹ káàárọ̀! Ẹ dìde. Ìdánwò ni òní."
+        }
+      },
+      {
+        "id": "yo-k3a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ata\" mean?",
+        "questionFr": "Que veut dire « Ata » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Pepper",
+          "Yam",
+          "Money",
+          "Plantain, banana"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Piment",
+          "Igname",
+          "Argent",
+          "Banane plantain"
+        ],
+        "explain": "\"Ata\" = Pepper.",
+        "explainFr": "« Ata » = Piment."
+      },
+      {
+        "id": "yo-k3a7-m2",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ẹ káàárọ̀! Ẹ dìde.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ẹ káàárọ̀! Ẹ dìde. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Morning at school.",
+        "explainFr": "Le matin à l'école.",
+        "act": {
+          "scene": "school",
+          "line": "Ẹ káàárọ̀! Ẹ dìde."
+        }
+      },
+      {
+        "id": "yo-k3a7-m3",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"A jẹ́ mẹ́rin. Gbé àwo mẹ́rin wá.\" Give the right number.",
+        "questionFr": "Bísí demande : « A jẹ́ mẹ́rin. Gbé àwo mẹ́rin wá. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"A jẹ́ mẹ́rin\" = we are four.",
+        "explainFr": "« A jẹ́ mẹ́rin » = nous sommes quatre.",
+        "act": {
+          "scene": "kitchen",
+          "line": "A jẹ́ mẹ́rin. Gbé àwo mẹ́rin wá.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "yo-k3a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sept (objets) » en yoruba ?",
+        "correctAnswer": "Méje",
+        "options": [
+          "Mẹ́ta",
+          "Méje",
+          "Mẹ́wàá",
+          "Méjì"
+        ],
+        "explain": "\"Méje\" = Seven (things).",
+        "explainFr": "« Méje » = Sept (objets)."
+      },
+      {
+        "id": "yo-k3a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Ìwé\" mean?",
+        "questionFr": "Que veut dire « Ìwé » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Board",
+          "Chalk",
+          "Student",
+          "Book"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Tableau",
+          "Craie",
+          "Élève",
+          "Livre"
+        ],
+        "explain": "\"Ìwé\" = Book.",
+        "explainFr": "« Ìwé » = Livre."
+      },
+      {
+        "id": "yo-k3a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Àwo\" mean?",
+        "questionFr": "Que veut dire « Àwo » ?",
+        "correctAnswer": "Plate",
+        "options": [
+          "Plate",
+          "Salt",
+          "Firewood, wood",
+          "Eat"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Assiette",
+          "Sel",
+          "Bois",
+          "Manger"
+        ],
+        "explain": "\"Àwo\" = Plate.",
+        "explainFr": "« Àwo » = Assiette."
+      },
+      {
+        "id": "yo-k3a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Trois (objets) » en yoruba ?",
+        "correctAnswer": "Mẹ́ta",
+        "options": [
+          "Mẹ́fà",
+          "Mẹ́jọ",
+          "Mẹ́ta",
+          "Méjì"
+        ],
+        "explain": "\"Mẹ́ta\" = Three (things).",
+        "explainFr": "« Mẹ́ta » = Trois (objets)."
+      },
+      {
+        "id": "yo-k3a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Pátákó\" mean?",
+        "questionFr": "Que veut dire « Pátákó » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Student",
+          "Teacher",
+          "Book",
+          "Board"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Élève",
+          "Enseignant",
+          "Livre",
+          "Tableau"
+        ],
+        "explain": "\"Pátákó\" = Board.",
+        "explainFr": "« Pátákó » = Tableau."
+      },
+      {
+        "id": "yo-k3a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tableau » en yoruba ?",
+        "correctAnswer": "Pátákó",
+        "options": [
+          "Ẹfun",
+          "Pátákó",
+          "Ìwé",
+          "Olùkọ́"
+        ],
+        "explain": "\"Pátákó\" = Board.",
+        "explainFr": "« Pátákó » = Tableau."
+      },
+      {
+        "id": "yo-k3a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Mẹ́ta\" mean?",
+        "questionFr": "Que veut dire « Mẹ́ta » ?",
+        "correctAnswer": "Three (things)",
+        "options": [
+          "Three (things)",
+          "Eight (things)",
+          "Seven (things)",
+          "Ten (things)"
+        ],
+        "correctAnswerFr": "Trois (objets)",
+        "optionsFr": [
+          "Trois (objets)",
+          "Huit (objets)",
+          "Sept (objets)",
+          "Dix (objets)"
+        ],
+        "explain": "\"Mẹ́ta\" = Three (things).",
+        "explainFr": "« Mẹ́ta » = Trois (objets)."
+      },
+      {
+        "id": "yo-k3a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Jẹun\" mean?",
+        "questionFr": "Que veut dire « Jẹun » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "Fire",
+          "Firewood, wood",
+          "Eat",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "Feu",
+          "Bois",
+          "Manger",
+          "Marmite"
+        ],
+        "explain": "\"Jẹun\" = Eat.",
+        "explainFr": "« Jẹun » = Manger."
+      },
+      {
+        "id": "yo-k3a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Àgbàdo\" mean?",
+        "questionFr": "Que veut dire « Àgbàdo » ?",
+        "correctAnswer": "Corn",
+        "options": [
+          "Corn",
+          "Market stall",
+          "Yam",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Maïs",
+          "Étal",
+          "Igname",
+          "Piment"
+        ],
+        "explain": "\"Àgbàdo\" = Corn.",
+        "explainFr": "« Àgbàdo » = Maïs."
+      },
+      {
+        "id": "yo-k3a7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Igi\" mean?",
+        "questionFr": "Que veut dire « Igi » ?",
+        "correctAnswer": "Firewood, wood",
+        "options": [
+          "Plate",
+          "Salt",
+          "Firewood, wood",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Bois",
+        "optionsFr": [
+          "Assiette",
+          "Sel",
+          "Bois",
+          "Marmite"
+        ],
+        "explain": "\"Igi\" = Firewood, wood.",
+        "explainFr": "« Igi » = Bois."
+      },
+      {
+        "id": "yo-k3a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Yoruba?",
+        "questionFr": "Comment dit-on « Nourriture » en yoruba ?",
+        "correctAnswer": "Oúnjẹ",
+        "options": [
+          "Owó",
+          "Oúnjẹ",
+          "Àgbàdo",
+          "Ọ̀gẹ̀dẹ̀"
+        ],
+        "explain": "\"Oúnjẹ\" = Food.",
+        "explainFr": "« Oúnjẹ » = Nourriture."
+      },
+      {
+        "id": "yo-k3a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Iná\" mean?",
+        "questionFr": "Que veut dire « Iná » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Firewood, wood",
+          "Eat",
+          "Salt",
+          "Fire"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Bois",
+          "Manger",
+          "Sel",
+          "Feu"
+        ],
+        "explain": "\"Iná\" = Fire.",
+        "explainFr": "« Iná » = Feu."
+      },
+      {
+        "id": "yo-k3a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Akẹ́kọ̀ọ́\" mean?",
+        "questionFr": "Que veut dire « Akẹ́kọ̀ọ́ » ?",
+        "correctAnswer": "Student",
+        "options": [
+          "Student",
+          "Bag",
+          "Teacher",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Élève",
+          "Sac",
+          "Enseignant",
+          "Craie"
+        ],
+        "explain": "\"Akẹ́kọ̀ọ́\" = Student.",
+        "explainFr": "« Akẹ́kọ̀ọ́ » = Élève."
+      },
+      {
+        "id": "yo-k3a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Mẹ́jọ\" mean?",
+        "questionFr": "Que veut dire « Mẹ́jọ » ?",
+        "correctAnswer": "Eight (things)",
+        "options": [
+          "Eight (things)",
+          "Seven (things)",
+          "Two (things)",
+          "One (thing)"
+        ],
+        "correctAnswerFr": "Huit (objets)",
+        "optionsFr": [
+          "Huit (objets)",
+          "Sept (objets)",
+          "Deux (objets)",
+          "Un (objet)"
+        ],
+        "explain": "\"Mẹ́jọ\" = Eight (things).",
+        "explainFr": "« Mẹ́jọ » = Huit (objets)."
+      },
+      {
+        "id": "yo-k3a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Yoruba?",
+        "questionFr": "Comment dit-on « Piment » en yoruba ?",
+        "correctAnswer": "Ata",
+        "options": [
+          "Ata",
+          "Ọ̀gẹ̀dẹ̀",
+          "Oúnjẹ",
+          "Iṣu"
+        ],
+        "explain": "\"Ata\" = Pepper.",
+        "explainFr": "« Ata » = Piment."
+      },
+      {
+        "id": "yo-k3a7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher smiles: \"Akẹ́kọ̀ọ́ rere ni ọ́!\" What are you?",
+        "questionFr": "L'enseignante sourit : « Akẹ́kọ̀ọ́ rere ni ọ́ ! » Que es-tu ?",
+        "correctAnswer": "A good student",
+        "options": [
+          "A good student",
+          "A teacher",
+          "A trader",
+          "A cook"
+        ],
+        "correctAnswerFr": "Un bon élève",
+        "optionsFr": [
+          "Un bon élève",
+          "Un enseignant",
+          "Un commerçant",
+          "Un cuisinier"
+        ],
+        "explain": "\"Akẹ́kọ̀ọ́ rere\" = a good student: your title for this section!",
+        "explainFr": "« Akẹ́kọ̀ọ́ rere » = un bon élève : ton titre pour cette section !",
+        "talk": {
+          "who": "ada",
+          "line": "Akẹ́kọ̀ọ́ rere ni ọ́!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k3b-1",
+    "stageId": "yoruba-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kà àti kọ: read and write",
+    "titleFr": "Kà àti kọ : lire et écrire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3b1-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ṣí ìwé rẹ, kí o kà á.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ṣí ìwé rẹ, kí o kà á. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Kà á\" = read it.",
+        "explainFr": "« Kà á » = lis-le.",
+        "act": {
+          "scene": "school",
+          "line": "Ṣí ìwé rẹ, kí o kà á."
+        }
+      },
+      {
+        "id": "yo-k3b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kà\" mean?",
+        "questionFr": "Que veut dire « Kà » ?",
+        "correctAnswer": "Read",
+        "options": [
+          "Word",
+          "Reading",
+          "Page",
+          "Read"
+        ],
+        "correctAnswerFr": "Lire",
+        "optionsFr": [
+          "Mot",
+          "La lecture",
+          "Page",
+          "Lire"
+        ],
+        "explain": "\"Kà\" = Read.",
+        "explainFr": "« Kà » = Lire."
+      },
+      {
+        "id": "yo-k3b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kọ\" mean?",
+        "questionFr": "Que veut dire « Kọ » ?",
+        "correctAnswer": "Write",
+        "options": [
+          "Write",
+          "Reading",
+          "Word",
+          "Read"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Écrire",
+          "La lecture",
+          "Mot",
+          "Lire"
+        ],
+        "explain": "\"Kọ\" = Write.",
+        "explainFr": "« Kọ » = Écrire."
+      },
+      {
+        "id": "yo-k3b1-q4",
+        "type": "multiple-choice",
+        "question": "The teacher says \"Ẹ kà á sókè.\" What should you do?",
+        "questionFr": "L'enseignante dit « Ẹ kà á sókè. » Que dois-tu faire ?",
+        "correctAnswer": "Read it aloud",
+        "options": [
+          "Read it aloud",
+          "Write it",
+          "Close the book",
+          "Go home"
+        ],
+        "correctAnswerFr": "Lis-le à voix haute",
+        "optionsFr": [
+          "Lis-le à voix haute",
+          "Écris-le",
+          "Ferme le livre",
+          "Rentre"
+        ],
+        "explain": "\"Sókè\" = up, out loud.",
+        "explainFr": "« Sókè » = en haut, à voix haute."
+      },
+      {
+        "id": "yo-k3b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kíkà\" mean?",
+        "questionFr": "Que veut dire « Kíkà » ?",
+        "correctAnswer": "Reading",
+        "options": [
+          "Reading",
+          "Read",
+          "Word",
+          "Page"
+        ],
+        "correctAnswerFr": "La lecture",
+        "optionsFr": [
+          "La lecture",
+          "Lire",
+          "Mot",
+          "Page"
+        ],
+        "explain": "\"Kíkà\" = Reading.",
+        "explainFr": "« Kíkà » = La lecture."
+      },
+      {
+        "id": "yo-k3b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lẹ́tà\" mean?",
+        "questionFr": "Que veut dire « Lẹ́tà » ?",
+        "correctAnswer": "Letter (of the alphabet)",
+        "options": [
+          "Read",
+          "Letter (of the alphabet)",
+          "Reading",
+          "Write"
+        ],
+        "correctAnswerFr": "Lettre (de l'alphabet)",
+        "optionsFr": [
+          "Lire",
+          "Lettre (de l'alphabet)",
+          "La lecture",
+          "Écrire"
+        ],
+        "explain": "\"Lẹ́tà\" = Letter (of the alphabet).",
+        "explainFr": "« Lẹ́tà » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "yo-k3b1-q7",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kọ orúkọ rẹ sí pátákó.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Kọ orúkọ rẹ sí pátákó. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Kọ\" = write.",
+        "explainFr": "« Kọ » = écris.",
+        "act": {
+          "scene": "school",
+          "line": "Kọ orúkọ rẹ sí pátákó.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "yo-k3b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀rọ̀\" mean?",
+        "questionFr": "Que veut dire « Ọ̀rọ̀ » ?",
+        "correctAnswer": "Word",
+        "options": [
+          "Word",
+          "Page",
+          "Reading",
+          "Letter (of the alphabet)"
+        ],
+        "correctAnswerFr": "Mot",
+        "optionsFr": [
+          "Mot",
+          "Page",
+          "La lecture",
+          "Lettre (de l'alphabet)"
+        ],
+        "explain": "\"Ọ̀rọ̀\" = Word.",
+        "explainFr": "« Ọ̀rọ̀ » = Mot."
+      },
+      {
+        "id": "yo-k3b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ojú ewé\" mean?",
+        "questionFr": "Que veut dire « Ojú ewé » ?",
+        "correctAnswer": "Page",
+        "options": [
+          "Word",
+          "Write",
+          "Page",
+          "Read"
+        ],
+        "correctAnswerFr": "Page",
+        "optionsFr": [
+          "Mot",
+          "Écrire",
+          "Page",
+          "Lire"
+        ],
+        "explain": "\"Ojú ewé\" = face of the leaf: a page.",
+        "explainFr": "« Ojú ewé » = la face de la feuille : une page."
+      },
+      {
+        "id": "yo-k3b1-q10",
+        "type": "type-answer",
+        "question": "Type \"Read\" in Yoruba",
+        "questionFr": "Écris « Lire » en yoruba",
+        "correctAnswer": "Kà",
+        "explain": "\"Kà\" = Read.",
+        "explainFr": "« Kà » = Lire."
+      },
+      {
+        "id": "yo-k3b1-q11",
+        "type": "multiple-choice",
+        "question": "The Yoruba alphabet has letters English does not. Which one?",
+        "questionFr": "L'alphabet yoruba a des lettres que l'anglais n'a pas. Laquelle ?",
+        "correctAnswer": "ẹ",
+        "options": [
+          "ẹ",
+          "c",
+          "q",
+          "x"
+        ],
+        "explain": "Yoruba writes ẹ, ọ, ṣ and gb, and has no c, q, v, x or z.",
+        "explainFr": "Le yoruba écrit ẹ, ọ, ṣ et gb, et n'a pas c, q, v, x ni z."
+      },
+      {
+        "id": "yo-k3b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Page\" in Yoruba?",
+        "questionFr": "Comment dit-on « Page » en yoruba ?",
+        "correctAnswer": "Ojú ewé",
+        "options": [
+          "Kọ",
+          "Lẹ́tà",
+          "Kíkà",
+          "Ojú ewé"
+        ],
+        "explain": "\"Ojú ewé\" = face of the leaf: a page.",
+        "explainFr": "« Ojú ewé » = la face de la feuille : une page."
+      },
+      {
+        "id": "yo-k3b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter (of the alphabet)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Lettre (de l'alphabet) » en yoruba ?",
+        "correctAnswer": "Lẹ́tà",
+        "options": [
+          "Kà",
+          "Ọ̀rọ̀",
+          "Lẹ́tà",
+          "Kíkà"
+        ],
+        "explain": "\"Lẹ́tà\" = Letter (of the alphabet).",
+        "explainFr": "« Lẹ́tà » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "yo-k3b1-q14",
+        "type": "type-answer",
+        "question": "Type \"Reading\" in Yoruba",
+        "questionFr": "Écris « La lecture » en yoruba",
+        "correctAnswer": "Kíkà",
+        "explain": "\"Kíkà\" = Reading.",
+        "explainFr": "« Kíkà » = La lecture."
+      },
+      {
+        "id": "yo-k3b1-q15",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Nu pátákó.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Nu pátákó. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Wipe the board.",
+        "explainFr": "Efface le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Nu pátákó."
+        }
+      },
+      {
+        "id": "yo-k3b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Read\" in Yoruba?",
+        "questionFr": "Comment dit-on « Lire » en yoruba ?",
+        "correctAnswer": "Kà",
+        "options": [
+          "Lẹ́tà",
+          "Kọ",
+          "Kà",
+          "Ojú ewé"
+        ],
+        "explain": "\"Kà\" = Read.",
+        "explainFr": "« Kà » = Lire."
+      },
+      {
+        "id": "yo-k3b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Word\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mot » en yoruba ?",
+        "correctAnswer": "Ọ̀rọ̀",
+        "options": [
+          "Ojú ewé",
+          "Ọ̀rọ̀",
+          "Kọ",
+          "Kà"
+        ],
+        "explain": "\"Ọ̀rọ̀\" = Word.",
+        "explainFr": "« Ọ̀rọ̀ » = Mot."
+      },
+      {
+        "id": "yo-k3b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Write\" in Yoruba?",
+        "questionFr": "Comment dit-on « Écrire » en yoruba ?",
+        "correctAnswer": "Kọ",
+        "options": [
+          "Kà",
+          "Lẹ́tà",
+          "Kọ",
+          "Kíkà"
+        ],
+        "explain": "\"Kọ\" = Write.",
+        "explainFr": "« Kọ » = Écrire."
+      },
+      {
+        "id": "yo-k3b1-q19",
+        "type": "type-answer",
+        "question": "Type \"Write\" in Yoruba",
+        "questionFr": "Écris « Écrire » en yoruba",
+        "correctAnswer": "Kọ",
+        "explain": "\"Kọ\" = Write.",
+        "explainFr": "« Kọ » = Écrire."
+      },
+      {
+        "id": "yo-k3b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Reading\" in Yoruba?",
+        "questionFr": "Comment dit-on « La lecture » en yoruba ?",
+        "correctAnswer": "Kíkà",
+        "options": [
+          "Kíkà",
+          "Kọ",
+          "Kà",
+          "Lẹ́tà"
+        ],
+        "explain": "\"Kíkà\" = Reading.",
+        "explainFr": "« Kíkà » = La lecture."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3b-2",
+    "stageId": "yoruba-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ẹ tẹ́tí sílẹ̀: listen",
+    "titleFr": "Ẹ tẹ́tí sílẹ̀ : écoutez",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3b2-q1",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"Ẹ dákẹ́! Ẹ tẹ́tí sílẹ̀.\" What does she want?",
+        "questionFr": "La classe est bruyante. L'enseignante dit « Ẹ dákẹ́ ! Ẹ tẹ́tí sílẹ̀. » Que veut-elle ?",
+        "correctAnswer": "Quiet, and listen",
+        "options": [
+          "Quiet, and listen",
+          "Stand up and dance",
+          "Go outside",
+          "Eat your food"
+        ],
+        "correctAnswerFr": "Le silence, et écoutez",
+        "optionsFr": [
+          "Le silence, et écoutez",
+          "Levez-vous et dansez",
+          "Sortez",
+          "Mangez"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ẹ dákẹ́! Ẹ tẹ́tí sílẹ̀.",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k3b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Gbọ́\" mean?",
+        "questionFr": "Que veut dire « Gbọ́ » ?",
+        "correctAnswer": "Hear",
+        "options": [
+          "Question",
+          "Be quiet",
+          "Answer",
+          "Hear"
+        ],
+        "correctAnswerFr": "Entendre",
+        "optionsFr": [
+          "Question",
+          "Tais-toi",
+          "Réponse",
+          "Entendre"
+        ],
+        "explain": "\"Gbọ́\" = Hear.",
+        "explainFr": "« Gbọ́ » = Entendre."
+      },
+      {
+        "id": "yo-k3b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ tẹ́tí sílẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ẹ tẹ́tí sílẹ̀ » ?",
+        "correctAnswer": "Listen (polite / all)",
+        "options": [
+          "Hear",
+          "Be quiet",
+          "I understand",
+          "Listen (polite / all)"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Entendre",
+          "Tais-toi",
+          "Je comprends",
+          "Écoutez"
+        ],
+        "explain": "\"Tẹ́tí sílẹ̀\" = put your ear down: listen.",
+        "explainFr": "« Tẹ́tí sílẹ̀ » = pose ton oreille : écoute."
+      },
+      {
+        "id": "yo-k3b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ó yé mi\" mean?",
+        "questionFr": "Que veut dire « Ó yé mi » ?",
+        "correctAnswer": "I understand",
+        "options": [
+          "Hear",
+          "I understand",
+          "Answer",
+          "Question"
+        ],
+        "correctAnswerFr": "Je comprends",
+        "optionsFr": [
+          "Entendre",
+          "Je comprends",
+          "Réponse",
+          "Question"
+        ],
+        "explain": "\"Ó yé mi\" = it is clear to me.",
+        "explainFr": "« Ó yé mi » = c'est clair pour moi."
+      },
+      {
+        "id": "yo-k3b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ẹ jókòó, kí ẹ tẹ́tí sílẹ̀.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ẹ jókòó, kí ẹ tẹ́tí sílẹ̀. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Assieds-toi et écoute.",
+        "act": {
+          "scene": "school",
+          "line": "Ẹ jókòó, kí ẹ tẹ́tí sílẹ̀.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "yo-k3b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ìbéèrè\" mean?",
+        "questionFr": "Que veut dire « Ìbéèrè » ?",
+        "correctAnswer": "Question",
+        "options": [
+          "Listen (polite / all)",
+          "I understand",
+          "Be quiet",
+          "Question"
+        ],
+        "correctAnswerFr": "Question",
+        "optionsFr": [
+          "Écoutez",
+          "Je comprends",
+          "Tais-toi",
+          "Question"
+        ],
+        "explain": "\"Ìbéèrè\" = Question.",
+        "explainFr": "« Ìbéèrè » = Question."
+      },
+      {
+        "id": "yo-k3b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ìdáhùn\" mean?",
+        "questionFr": "Que veut dire « Ìdáhùn » ?",
+        "correctAnswer": "Answer",
+        "options": [
+          "Question",
+          "Hear",
+          "Listen (polite / all)",
+          "Answer"
+        ],
+        "correctAnswerFr": "Réponse",
+        "optionsFr": [
+          "Question",
+          "Entendre",
+          "Écoutez",
+          "Réponse"
+        ],
+        "explain": "\"Ìdáhùn\" = Answer.",
+        "explainFr": "« Ìdáhùn » = Réponse."
+      },
+      {
+        "id": "yo-k3b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Dákẹ́\" mean?",
+        "questionFr": "Que veut dire « Dákẹ́ » ?",
+        "correctAnswer": "Be quiet",
+        "options": [
+          "Hear",
+          "I understand",
+          "Listen (polite / all)",
+          "Be quiet"
+        ],
+        "correctAnswerFr": "Tais-toi",
+        "optionsFr": [
+          "Entendre",
+          "Je comprends",
+          "Écoutez",
+          "Tais-toi"
+        ],
+        "explain": "\"Dákẹ́\" = Be quiet.",
+        "explainFr": "« Dákẹ́ » = Tais-toi."
+      },
+      {
+        "id": "yo-k3b2-q9",
+        "type": "multiple-choice",
+        "question": "She explains and asks \"Ṣé ó yé ọ?\" You understood. What do you say?",
+        "questionFr": "Elle explique et demande « Ṣé ó yé ọ ? » Tu as compris. Que dis-tu ?",
+        "correctAnswer": "Ó yé mi, mà",
+        "options": [
+          "Ó yé mi, mà",
+          "Kò tọ́pẹ́, mà",
+          "Ó dàbọ̀, mà",
+          "Ẹ kú àbọ̀, mà"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ṣé ó yé ọ?"
+        }
+      },
+      {
+        "id": "yo-k3b2-q10",
+        "type": "type-answer",
+        "question": "Type \"I understand\" in Yoruba",
+        "questionFr": "Écris « Je comprends » en yoruba",
+        "correctAnswer": "Ó yé mi",
+        "explain": "\"Ó yé mi\" = it is clear to me.",
+        "explainFr": "« Ó yé mi » = c'est clair pour moi."
+      },
+      {
+        "id": "yo-k3b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I understand\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je comprends » en yoruba ?",
+        "correctAnswer": "Ó yé mi",
+        "options": [
+          "Ẹ tẹ́tí sílẹ̀",
+          "Ó yé mi",
+          "Ìbéèrè",
+          "Gbọ́"
+        ],
+        "explain": "\"Ó yé mi\" = it is clear to me.",
+        "explainFr": "« Ó yé mi » = c'est clair pour moi."
+      },
+      {
+        "id": "yo-k3b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Question\" in Yoruba?",
+        "questionFr": "Comment dit-on « Question » en yoruba ?",
+        "correctAnswer": "Ìbéèrè",
+        "options": [
+          "Ìdáhùn",
+          "Ìbéèrè",
+          "Dákẹ́",
+          "Ẹ tẹ́tí sílẹ̀"
+        ],
+        "explain": "\"Ìbéèrè\" = Question.",
+        "explainFr": "« Ìbéèrè » = Question."
+      },
+      {
+        "id": "yo-k3b2-q13",
+        "type": "multiple-choice",
+        "question": "What is the \"ìdáhùn\" to a question?",
+        "questionFr": "Qu'est-ce que l'« ìdáhùn » d'une question ?",
+        "correctAnswer": "The answer",
+        "options": [
+          "The answer",
+          "The teacher",
+          "The book",
+          "The board"
+        ],
+        "correctAnswerFr": "La réponse",
+        "optionsFr": [
+          "La réponse",
+          "L'enseignant",
+          "Le livre",
+          "Le tableau"
+        ]
+      },
+      {
+        "id": "yo-k3b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tais-toi » en yoruba ?",
+        "correctAnswer": "Dákẹ́",
+        "options": [
+          "Gbọ́",
+          "Ẹ tẹ́tí sílẹ̀",
+          "Dákẹ́",
+          "Ìdáhùn"
+        ],
+        "explain": "\"Dákẹ́\" = Be quiet.",
+        "explainFr": "« Dákẹ́ » = Tais-toi."
+      },
+      {
+        "id": "yo-k3b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (polite / all)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Écoutez » en yoruba ?",
+        "correctAnswer": "Ẹ tẹ́tí sílẹ̀",
+        "options": [
+          "Dákẹ́",
+          "Ẹ tẹ́tí sílẹ̀",
+          "Ó yé mi",
+          "Ìbéèrè"
+        ],
+        "explain": "\"Tẹ́tí sílẹ̀\" = put your ear down: listen.",
+        "explainFr": "« Tẹ́tí sílẹ̀ » = pose ton oreille : écoute."
+      },
+      {
+        "id": "yo-k3b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Answer\" in Yoruba?",
+        "questionFr": "Comment dit-on « Réponse » en yoruba ?",
+        "correctAnswer": "Ìdáhùn",
+        "options": [
+          "Dákẹ́",
+          "Ìdáhùn",
+          "Ẹ tẹ́tí sílẹ̀",
+          "Ó yé mi"
+        ],
+        "explain": "\"Ìdáhùn\" = Answer.",
+        "explainFr": "« Ìdáhùn » = Réponse."
+      },
+      {
+        "id": "yo-k3b2-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Tọ́ka sí ìdáhùn lórí pátákó.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Tọ́ka sí ìdáhùn lórí pátákó. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"Lórí\" = on. Point at the answer on the board.",
+        "explainFr": "« Lórí » = sur. Montre la réponse au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Tọ́ka sí ìdáhùn lórí pátákó."
+        }
+      },
+      {
+        "id": "yo-k3b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hear\" in Yoruba?",
+        "questionFr": "Comment dit-on « Entendre » en yoruba ?",
+        "correctAnswer": "Gbọ́",
+        "options": [
+          "Ìdáhùn",
+          "Gbọ́",
+          "Dákẹ́",
+          "Ó yé mi"
+        ],
+        "explain": "\"Gbọ́\" = Hear.",
+        "explainFr": "« Gbọ́ » = Entendre."
+      },
+      {
+        "id": "yo-k3b2-q19",
+        "type": "type-answer",
+        "question": "Type \"Listen (polite / all)\" in Yoruba",
+        "questionFr": "Écris « Écoutez » en yoruba",
+        "correctAnswer": "Ẹ tẹ́tí sílẹ̀",
+        "explain": "\"Tẹ́tí sílẹ̀\" = put your ear down: listen.",
+        "explainFr": "« Tẹ́tí sílẹ̀ » = pose ton oreille : écoute."
+      },
+      {
+        "id": "yo-k3b2-q20",
+        "type": "type-answer",
+        "question": "Type \"Hear\" in Yoruba",
+        "questionFr": "Écris « Entendre » en yoruba",
+        "correctAnswer": "Gbọ́",
+        "explain": "\"Gbọ́\" = Hear.",
+        "explainFr": "« Gbọ́ » = Entendre."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3b-3",
+    "stageId": "yoruba-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Kò yé mi: I don't understand",
+    "titleFr": "Kò yé mi : je ne comprends pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3b3-q1",
+        "type": "multiple-choice",
+        "question": "The teacher speaks very fast. What can you ask?",
+        "questionFr": "L'enseignante parle très vite. Que peux-tu demander ?",
+        "correctAnswer": "Ẹ jọ̀ọ́, ẹ sọ ọ́ díẹ̀díẹ̀",
+        "options": [
+          "Ẹ jọ̀ọ́, ẹ sọ ọ́ díẹ̀díẹ̀",
+          "Ẹ jọ̀ọ́, ẹ jókòó",
+          "Ẹ kú àbọ̀",
+          "Ó dàbọ̀, mà"
+        ],
+        "explain": "\"Ẹ sọ ọ́ díẹ̀díẹ̀\" = say it slowly. Polite ẹ for the teacher.",
+        "explainFr": "« Ẹ sọ ọ́ díẹ̀díẹ̀ » = dites-le lentement. Le poli ẹ pour l'enseignante."
+      },
+      {
+        "id": "yo-k3b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kò yé mi\" mean?",
+        "questionFr": "Que veut dire « Kò yé mi » ?",
+        "correctAnswer": "I don't understand",
+        "options": [
+          "I don't understand",
+          "Slowly",
+          "Help me",
+          "I forgot"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je ne comprends pas",
+          "Doucement, lentement",
+          "Aide-moi",
+          "J'ai oublié"
+        ],
+        "explain": "\"Kò yé mi\" = I don't understand.",
+        "explainFr": "« Kò yé mi » = Je ne comprends pas."
+      },
+      {
+        "id": "yo-k3b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ tún un sọ\" mean?",
+        "questionFr": "Que veut dire « Ẹ tún un sọ » ?",
+        "correctAnswer": "Say it again (please)",
+        "options": [
+          "Say it again (please)",
+          "Help me",
+          "I don't understand",
+          "I have a question"
+        ],
+        "correctAnswerFr": "Répétez",
+        "optionsFr": [
+          "Répétez",
+          "Aide-moi",
+          "Je ne comprends pas",
+          "J'ai une question"
+        ],
+        "explain": "\"Tún ... sọ\" = say again.",
+        "explainFr": "« Tún ... sọ » = redire."
+      },
+      {
+        "id": "yo-k3b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Díẹ̀díẹ̀\" mean?",
+        "questionFr": "Que veut dire « Díẹ̀díẹ̀ » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "I forgot",
+          "Slowly",
+          "I have a question",
+          "Help me"
+        ],
+        "correctAnswerFr": "Doucement, lentement",
+        "optionsFr": [
+          "J'ai oublié",
+          "Doucement, lentement",
+          "J'ai une question",
+          "Aide-moi"
+        ],
+        "explain": "\"Díẹ̀díẹ̀\" = Slowly.",
+        "explainFr": "« Díẹ̀díẹ̀ » = Doucement, lentement."
+      },
+      {
+        "id": "yo-k3b3-q5",
+        "type": "multiple-choice",
+        "question": "You did not understand at all. What do you tell the teacher?",
+        "questionFr": "Tu n'as rien compris. Que dis-tu à l'enseignante ?",
+        "correctAnswer": "Kò yé mi, mà",
+        "options": [
+          "Kò yé mi, mà",
+          "Ó yé mi, mà",
+          "Ẹ ṣé, mà",
+          "Mo dé, mà"
+        ],
+        "explain": "Kò = not: \"kò yé mi\" = it is not clear to me.",
+        "explainFr": "Kò = ne pas : « kò yé mi » = ce n'est pas clair pour moi."
+      },
+      {
+        "id": "yo-k3b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mo ní ìbéèrè\" mean?",
+        "questionFr": "Que veut dire « Mo ní ìbéèrè » ?",
+        "correctAnswer": "I have a question",
+        "options": [
+          "Slowly",
+          "I forgot",
+          "I don't understand",
+          "I have a question"
+        ],
+        "correctAnswerFr": "J'ai une question",
+        "optionsFr": [
+          "Doucement, lentement",
+          "J'ai oublié",
+          "Je ne comprends pas",
+          "J'ai une question"
+        ],
+        "explain": "\"Mo ní ìbéèrè\" = I have a question.",
+        "explainFr": "« Mo ní ìbéèrè » = J'ai une question."
+      },
+      {
+        "id": "yo-k3b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ràn mí lọ́wọ́\" mean?",
+        "questionFr": "Que veut dire « Ràn mí lọ́wọ́ » ?",
+        "correctAnswer": "Help me",
+        "options": [
+          "Help me",
+          "I don't understand",
+          "Slowly",
+          "I have a question"
+        ],
+        "correctAnswerFr": "Aide-moi",
+        "optionsFr": [
+          "Aide-moi",
+          "Je ne comprends pas",
+          "Doucement, lentement",
+          "J'ai une question"
+        ],
+        "explain": "\"Ràn ... lọ́wọ́\" = help (lend a hand).",
+        "explainFr": "« Ràn ... lọ́wọ́ » = aider (prêter la main)."
+      },
+      {
+        "id": "yo-k3b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mo gbàgbé\" mean?",
+        "questionFr": "Que veut dire « Mo gbàgbé » ?",
+        "correctAnswer": "I forgot",
+        "options": [
+          "Say it again (please)",
+          "I forgot",
+          "Slowly",
+          "I have a question"
+        ],
+        "correctAnswerFr": "J'ai oublié",
+        "optionsFr": [
+          "Répétez",
+          "J'ai oublié",
+          "Doucement, lentement",
+          "J'ai une question"
+        ],
+        "explain": "\"Mo gbàgbé\" = I forgot.",
+        "explainFr": "« Mo gbàgbé » = J'ai oublié."
+      },
+      {
+        "id": "yo-k3b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ṣé o ní ìbéèrè? Dìde.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ṣé o ní ìbéèrè? Dìde. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Stand to ask your question.",
+        "explainFr": "Lève-toi pour poser ta question.",
+        "act": {
+          "scene": "school",
+          "line": "Ṣé o ní ìbéèrè? Dìde."
+        }
+      },
+      {
+        "id": "yo-k3b3-q10",
+        "type": "type-answer",
+        "question": "Type \"I don't understand\" in Yoruba",
+        "questionFr": "Écris « Je ne comprends pas » en yoruba",
+        "correctAnswer": "Kò yé mi",
+        "explain": "\"Kò yé mi\" = I don't understand.",
+        "explainFr": "« Kò yé mi » = Je ne comprends pas."
+      },
+      {
+        "id": "yo-k3b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Say it again (please)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Répétez » en yoruba ?",
+        "correctAnswer": "Ẹ tún un sọ",
+        "options": [
+          "Díẹ̀díẹ̀",
+          "Ràn mí lọ́wọ́",
+          "Mo gbàgbé",
+          "Ẹ tún un sọ"
+        ],
+        "explain": "\"Tún ... sọ\" = say again.",
+        "explainFr": "« Tún ... sọ » = redire."
+      },
+      {
+        "id": "yo-k3b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I forgot\" in Yoruba?",
+        "questionFr": "Comment dit-on « J'ai oublié » en yoruba ?",
+        "correctAnswer": "Mo gbàgbé",
+        "options": [
+          "Mo ní ìbéèrè",
+          "Kò yé mi",
+          "Díẹ̀díẹ̀",
+          "Mo gbàgbé"
+        ],
+        "explain": "\"Mo gbàgbé\" = I forgot.",
+        "explainFr": "« Mo gbàgbé » = J'ai oublié."
+      },
+      {
+        "id": "yo-k3b3-q13",
+        "type": "multiple-choice",
+        "question": "Bísí forgot her book at home. What does she say?",
+        "questionFr": "Bísí a oublié son livre à la maison. Que dit-elle ?",
+        "correctAnswer": "Mo gbàgbé ìwé mi",
+        "options": [
+          "Mo gbàgbé ìwé mi",
+          "Mo ní ìwé mi",
+          "Ìwé mi dára",
+          "Mo kà ìwé mi"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Háà! Mo gbàgbé ìwé mi!",
+          "reply": "Pẹ̀lẹ́!"
+        }
+      },
+      {
+        "id": "yo-k3b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't understand\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en yoruba ?",
+        "correctAnswer": "Kò yé mi",
+        "options": [
+          "Kò yé mi",
+          "Mo gbàgbé",
+          "Ràn mí lọ́wọ́",
+          "Ẹ tún un sọ"
+        ],
+        "explain": "\"Kò yé mi\" = I don't understand.",
+        "explainFr": "« Kò yé mi » = Je ne comprends pas."
+      },
+      {
+        "id": "yo-k3b3-q15",
+        "type": "type-answer",
+        "question": "Type \"I have a question\" in Yoruba",
+        "questionFr": "Écris « J'ai une question » en yoruba",
+        "correctAnswer": "Mo ní ìbéèrè",
+        "explain": "\"Mo ní ìbéèrè\" = I have a question.",
+        "explainFr": "« Mo ní ìbéèrè » = J'ai une question."
+      },
+      {
+        "id": "yo-k3b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Help me\" in Yoruba?",
+        "questionFr": "Comment dit-on « Aide-moi » en yoruba ?",
+        "correctAnswer": "Ràn mí lọ́wọ́",
+        "options": [
+          "Mo ní ìbéèrè",
+          "Kò yé mi",
+          "Ràn mí lọ́wọ́",
+          "Ẹ tún un sọ"
+        ],
+        "explain": "\"Ràn ... lọ́wọ́\" = help (lend a hand).",
+        "explainFr": "« Ràn ... lọ́wọ́ » = aider (prêter la main)."
+      },
+      {
+        "id": "yo-k3b3-q17",
+        "type": "type-answer",
+        "question": "Ask Túndé for help: type \"help me\".",
+        "questionFr": "Demande de l'aide à Túndé : écris « aide-moi ».",
+        "correctAnswer": "Ràn mí lọ́wọ́",
+        "acceptedAnswers": [
+          "Ran mi lowo"
+        ]
+      },
+      {
+        "id": "yo-k3b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have a question\" in Yoruba?",
+        "questionFr": "Comment dit-on « J'ai une question » en yoruba ?",
+        "correctAnswer": "Mo ní ìbéèrè",
+        "options": [
+          "Ẹ tún un sọ",
+          "Díẹ̀díẹ̀",
+          "Ràn mí lọ́wọ́",
+          "Mo ní ìbéèrè"
+        ],
+        "explain": "\"Mo ní ìbéèrè\" = I have a question.",
+        "explainFr": "« Mo ní ìbéèrè » = J'ai une question."
+      },
+      {
+        "id": "yo-k3b3-q19",
+        "type": "type-answer",
+        "question": "Type \"Slowly\" in Yoruba",
+        "questionFr": "Écris « Doucement, lentement » en yoruba",
+        "correctAnswer": "Díẹ̀díẹ̀",
+        "explain": "\"Díẹ̀díẹ̀\" = Slowly.",
+        "explainFr": "« Díẹ̀díẹ̀ » = Doucement, lentement."
+      },
+      {
+        "id": "yo-k3b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Yoruba?",
+        "questionFr": "Comment dit-on « Doucement, lentement » en yoruba ?",
+        "correctAnswer": "Díẹ̀díẹ̀",
+        "options": [
+          "Díẹ̀díẹ̀",
+          "Ẹ tún un sọ",
+          "Kò yé mi",
+          "Mo ní ìbéèrè"
+        ],
+        "explain": "\"Díẹ̀díẹ̀\" = Slowly.",
+        "explainFr": "« Díẹ̀díẹ̀ » = Doucement, lentement."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3b-4",
+    "stageId": "yoruba-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Nǹkan ilé-ìwé: school things",
+    "titleFr": "Nǹkan ilé-ìwé : les affaires d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3b4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Pẹ́ńsùlù\" mean?",
+        "questionFr": "Que veut dire « Pẹ́ńsùlù » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "Storybook",
+          "Classroom, class",
+          "Chair",
+          "Pencil"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Livre d'histoires",
+          "Classe",
+          "Chaise",
+          "Crayon"
+        ],
+        "explain": "\"Pẹ́ńsùlù\" comes from English \"pencil\".",
+        "explainFr": "« Pẹ́ńsùlù » vient de l'anglais « pencil »."
+      },
+      {
+        "id": "yo-k3b4-q2",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Gbé àpò rẹ, mú kálámù jáde.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Gbé àpò rẹ, mú kálámù jáde. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Mú ... jáde\" = take out. First, take your bag.",
+        "explainFr": "« Mú ... jáde » = sortir. D'abord, prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Gbé àpò rẹ, mú kálámù jáde."
+        }
+      },
+      {
+        "id": "yo-k3b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kálámù\" mean?",
+        "questionFr": "Que veut dire « Kálámù » ?",
+        "correctAnswer": "Pen",
+        "options": [
+          "Table, desk",
+          "Pen",
+          "Classroom, class",
+          "Ruler"
+        ],
+        "correctAnswerFr": "Stylo",
+        "optionsFr": [
+          "Table, bureau",
+          "Stylo",
+          "Classe",
+          "Règle"
+        ],
+        "explain": "\"Kálámù\" = Pen.",
+        "explainFr": "« Kálámù » = Stylo."
+      },
+      {
+        "id": "yo-k3b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tábìlì\" mean?",
+        "questionFr": "Que veut dire « Tábìlì » ?",
+        "correctAnswer": "Table, desk",
+        "options": [
+          "Pencil",
+          "Ruler",
+          "Table, desk",
+          "Pen"
+        ],
+        "correctAnswerFr": "Table, bureau",
+        "optionsFr": [
+          "Crayon",
+          "Règle",
+          "Table, bureau",
+          "Stylo"
+        ],
+        "explain": "\"Tábìlì\" = Table, desk.",
+        "explainFr": "« Tábìlì » = Table, bureau."
+      },
+      {
+        "id": "yo-k3b4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Àga\" mean?",
+        "questionFr": "Que veut dire « Àga » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Pencil",
+          "Chair",
+          "Storybook",
+          "Classroom, class"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Crayon",
+          "Chaise",
+          "Livre d'histoires",
+          "Classe"
+        ],
+        "explain": "\"Àga\" = Chair.",
+        "explainFr": "« Àga » = Chaise."
+      },
+      {
+        "id": "yo-k3b4-q6",
+        "type": "multiple-choice",
+        "question": "Túndé asks \"Ṣé o ní pẹ́ńsùlù?\" What does he want?",
+        "questionFr": "Túndé demande « Ṣé o ní pẹ́ńsùlù ? » Que veut-il ?",
+        "correctAnswer": "A pencil",
+        "options": [
+          "A pencil",
+          "A chair",
+          "A bag",
+          "Some food"
+        ],
+        "correctAnswerFr": "Un crayon",
+        "optionsFr": [
+          "Un crayon",
+          "Une chaise",
+          "Un sac",
+          "De la nourriture"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ṣé o ní pẹ́ńsùlù?"
+        }
+      },
+      {
+        "id": "yo-k3b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kíláàsì\" mean?",
+        "questionFr": "Que veut dire « Kíláàsì » ?",
+        "correctAnswer": "Classroom, class",
+        "options": [
+          "Storybook",
+          "Classroom, class",
+          "Ruler",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Classe",
+        "optionsFr": [
+          "Livre d'histoires",
+          "Classe",
+          "Règle",
+          "Table, bureau"
+        ],
+        "explain": "\"Kíláàsì\" = Classroom, class.",
+        "explainFr": "« Kíláàsì » = Classe."
+      },
+      {
+        "id": "yo-k3b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ìwé ìtàn\" mean?",
+        "questionFr": "Que veut dire « Ìwé ìtàn » ?",
+        "correctAnswer": "Storybook",
+        "options": [
+          "Pen",
+          "Storybook",
+          "Pencil",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Livre d'histoires",
+        "optionsFr": [
+          "Stylo",
+          "Livre d'histoires",
+          "Crayon",
+          "Table, bureau"
+        ],
+        "explain": "\"Ìwé ìtàn\" = Storybook.",
+        "explainFr": "« Ìwé ìtàn » = Livre d'histoires."
+      },
+      {
+        "id": "yo-k3b4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Rúlà\" mean?",
+        "questionFr": "Que veut dire « Rúlà » ?",
+        "correctAnswer": "Ruler",
+        "options": [
+          "Ruler",
+          "Storybook",
+          "Table, desk",
+          "Pen"
+        ],
+        "correctAnswerFr": "Règle",
+        "optionsFr": [
+          "Règle",
+          "Livre d'histoires",
+          "Table, bureau",
+          "Stylo"
+        ],
+        "explain": "\"Rúlà\" = Ruler.",
+        "explainFr": "« Rúlà » = Règle."
+      },
+      {
+        "id": "yo-k3b4-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ṣí ìwé ìtàn rẹ.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ṣí ìwé ìtàn rẹ. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your storybook.",
+        "explainFr": "Ouvre ton livre d'histoires.",
+        "act": {
+          "scene": "school",
+          "line": "Ṣí ìwé ìtàn rẹ."
+        }
+      },
+      {
+        "id": "yo-k3b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ruler\" in Yoruba?",
+        "questionFr": "Comment dit-on « Règle » en yoruba ?",
+        "correctAnswer": "Rúlà",
+        "options": [
+          "Kíláàsì",
+          "Pẹ́ńsùlù",
+          "Àga",
+          "Rúlà"
+        ],
+        "explain": "\"Rúlà\" = Ruler.",
+        "explainFr": "« Rúlà » = Règle."
+      },
+      {
+        "id": "yo-k3b4-q12",
+        "type": "type-answer",
+        "question": "Type \"Pencil\" in Yoruba",
+        "questionFr": "Écris « Crayon » en yoruba",
+        "correctAnswer": "Pẹ́ńsùlù",
+        "explain": "\"Pẹ́ńsùlù\" comes from English \"pencil\".",
+        "explainFr": "« Pẹ́ńsùlù » vient de l'anglais « pencil »."
+      },
+      {
+        "id": "yo-k3b4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Classroom, class\" in Yoruba?",
+        "questionFr": "Comment dit-on « Classe » en yoruba ?",
+        "correctAnswer": "Kíláàsì",
+        "options": [
+          "Kíláàsì",
+          "Tábìlì",
+          "Pẹ́ńsùlù",
+          "Rúlà"
+        ],
+        "explain": "\"Kíláàsì\" = Classroom, class.",
+        "explainFr": "« Kíláàsì » = Classe."
+      },
+      {
+        "id": "yo-k3b4-q14",
+        "type": "multiple-choice",
+        "question": "Where do you sit in class?",
+        "questionFr": "Où tʼassieds-tu en classe ?",
+        "correctAnswer": "Lórí àga",
+        "options": [
+          "Lórí àga",
+          "Lórí pátákó",
+          "Nínú àpò",
+          "Nínú ìwé"
+        ],
+        "explain": "\"Lórí àga\" = on the chair.",
+        "explainFr": "« Lórí àga » = sur la chaise."
+      },
+      {
+        "id": "yo-k3b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Yoruba?",
+        "questionFr": "Comment dit-on « Crayon » en yoruba ?",
+        "correctAnswer": "Pẹ́ńsùlù",
+        "options": [
+          "Pẹ́ńsùlù",
+          "Kíláàsì",
+          "Ìwé ìtàn",
+          "Tábìlì"
+        ],
+        "explain": "\"Pẹ́ńsùlù\" comes from English \"pencil\".",
+        "explainFr": "« Pẹ́ńsùlù » vient de l'anglais « pencil »."
+      },
+      {
+        "id": "yo-k3b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chaise » en yoruba ?",
+        "correctAnswer": "Àga",
+        "options": [
+          "Ìwé ìtàn",
+          "Pẹ́ńsùlù",
+          "Àga",
+          "Kálámù"
+        ],
+        "explain": "\"Àga\" = Chair.",
+        "explainFr": "« Àga » = Chaise."
+      },
+      {
+        "id": "yo-k3b4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Storybook\" in Yoruba?",
+        "questionFr": "Comment dit-on « Livre d'histoires » en yoruba ?",
+        "correctAnswer": "Ìwé ìtàn",
+        "options": [
+          "Ìwé ìtàn",
+          "Kálámù",
+          "Rúlà",
+          "Pẹ́ńsùlù"
+        ],
+        "explain": "\"Ìwé ìtàn\" = Storybook.",
+        "explainFr": "« Ìwé ìtàn » = Livre d'histoires."
+      },
+      {
+        "id": "yo-k3b4-q18",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Dìde, kí o jáde kúrò ní kíláàsì.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Dìde, kí o jáde kúrò ní kíláàsì. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Jáde kúrò ní\" = go out of. Stand up first!",
+        "explainFr": "« Jáde kúrò ní » = sortir de. Lève-toi d'abord !",
+        "act": {
+          "scene": "school",
+          "line": "Dìde, kí o jáde kúrò ní kíláàsì."
+        }
+      },
+      {
+        "id": "yo-k3b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table, desk\" in Yoruba?",
+        "questionFr": "Comment dit-on « Table, bureau » en yoruba ?",
+        "correctAnswer": "Tábìlì",
+        "options": [
+          "Pẹ́ńsùlù",
+          "Tábìlì",
+          "Kíláàsì",
+          "Ìwé ìtàn"
+        ],
+        "explain": "\"Tábìlì\" = Table, desk.",
+        "explainFr": "« Tábìlì » = Table, bureau."
+      },
+      {
+        "id": "yo-k3b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Stylo » en yoruba ?",
+        "correctAnswer": "Kálámù",
+        "options": [
+          "Kálámù",
+          "Kíláàsì",
+          "Àga",
+          "Pẹ́ńsùlù"
+        ],
+        "explain": "\"Kálámù\" = Pen.",
+        "explainFr": "« Kálámù » = Stylo."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3b-5",
+    "stageId": "yoruba-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the classroom chest",
+    "titleFr": "Révision : le coffre de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Tábìlì\" mean?",
+        "questionFr": "Que veut dire « Tábìlì » ?",
+        "correctAnswer": "Table, desk",
+        "options": [
+          "Pencil",
+          "Ruler",
+          "Table, desk",
+          "Pen"
+        ],
+        "correctAnswerFr": "Table, bureau",
+        "optionsFr": [
+          "Crayon",
+          "Règle",
+          "Table, bureau",
+          "Stylo"
+        ],
+        "explain": "\"Tábìlì\" = Table, desk.",
+        "explainFr": "« Tábìlì » = Table, bureau."
+      },
+      {
+        "id": "yo-k3b5-q2",
+        "type": "type-answer",
+        "question": "Type \"I don't understand\" in Yoruba",
+        "questionFr": "Écris « Je ne comprends pas » en yoruba",
+        "correctAnswer": "Kò yé mi",
+        "explain": "\"Kò yé mi\" = I don't understand.",
+        "explainFr": "« Kò yé mi » = Je ne comprends pas."
+      },
+      {
+        "id": "yo-k3b5-q3",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ṣí ìwé rẹ, kí o kà á.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ṣí ìwé rẹ, kí o kà á. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Kà á\" = read it.",
+        "explainFr": "« Kà á » = lis-le.",
+        "act": {
+          "scene": "school",
+          "line": "Ṣí ìwé rẹ, kí o kà á."
+        }
+      },
+      {
+        "id": "yo-k3b5-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ṣé o ní ìbéèrè? Dìde.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ṣé o ní ìbéèrè? Dìde. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Stand to ask your question.",
+        "explainFr": "Lève-toi pour poser ta question.",
+        "act": {
+          "scene": "school",
+          "line": "Ṣé o ní ìbéèrè? Dìde."
+        }
+      },
+      {
+        "id": "yo-k3b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Read\" in Yoruba?",
+        "questionFr": "Comment dit-on « Lire » en yoruba ?",
+        "correctAnswer": "Kà",
+        "options": [
+          "Lẹ́tà",
+          "Kọ",
+          "Kà",
+          "Ojú ewé"
+        ],
+        "explain": "\"Kà\" = Read.",
+        "explainFr": "« Kà » = Lire."
+      },
+      {
+        "id": "yo-k3b5-q6",
+        "type": "multiple-choice",
+        "question": "Where do you sit in class?",
+        "questionFr": "Où tʼassieds-tu en classe ?",
+        "correctAnswer": "Lórí àga",
+        "options": [
+          "Lórí àga",
+          "Lórí pátákó",
+          "Nínú àpò",
+          "Nínú ìwé"
+        ],
+        "explain": "\"Lórí àga\" = on the chair.",
+        "explainFr": "« Lórí àga » = sur la chaise."
+      },
+      {
+        "id": "yo-k3b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kò yé mi\" mean?",
+        "questionFr": "Que veut dire « Kò yé mi » ?",
+        "correctAnswer": "I don't understand",
+        "options": [
+          "I don't understand",
+          "Slowly",
+          "Help me",
+          "I forgot"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je ne comprends pas",
+          "Doucement, lentement",
+          "Aide-moi",
+          "J'ai oublié"
+        ],
+        "explain": "\"Kò yé mi\" = I don't understand.",
+        "explainFr": "« Kò yé mi » = Je ne comprends pas."
+      },
+      {
+        "id": "yo-k3b5-q8",
+        "type": "type-answer",
+        "question": "Type \"Listen (polite / all)\" in Yoruba",
+        "questionFr": "Écris « Écoutez » en yoruba",
+        "correctAnswer": "Ẹ tẹ́tí sílẹ̀",
+        "explain": "\"Tẹ́tí sílẹ̀\" = put your ear down: listen.",
+        "explainFr": "« Tẹ́tí sílẹ̀ » = pose ton oreille : écoute."
+      },
+      {
+        "id": "yo-k3b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Pẹ́ńsùlù\" mean?",
+        "questionFr": "Que veut dire « Pẹ́ńsùlù » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "Storybook",
+          "Classroom, class",
+          "Chair",
+          "Pencil"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Livre d'histoires",
+          "Classe",
+          "Chaise",
+          "Crayon"
+        ],
+        "explain": "\"Pẹ́ńsùlù\" comes from English \"pencil\".",
+        "explainFr": "« Pẹ́ńsùlù » vient de l'anglais « pencil »."
+      },
+      {
+        "id": "yo-k3b5-q10",
+        "type": "type-answer",
+        "question": "Type \"Read\" in Yoruba",
+        "questionFr": "Écris « Lire » en yoruba",
+        "correctAnswer": "Kà",
+        "explain": "\"Kà\" = Read.",
+        "explainFr": "« Kà » = Lire."
+      },
+      {
+        "id": "yo-k3b5-q11",
+        "type": "type-answer",
+        "question": "Ask Túndé for help: type \"help me\".",
+        "questionFr": "Demande de l'aide à Túndé : écris « aide-moi ».",
+        "correctAnswer": "Ràn mí lọ́wọ́",
+        "acceptedAnswers": [
+          "Ran mi lowo"
+        ]
+      },
+      {
+        "id": "yo-k3b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Yoruba?",
+        "questionFr": "Comment dit-on « Doucement, lentement » en yoruba ?",
+        "correctAnswer": "Díẹ̀díẹ̀",
+        "options": [
+          "Díẹ̀díẹ̀",
+          "Ẹ tún un sọ",
+          "Kò yé mi",
+          "Mo ní ìbéèrè"
+        ],
+        "explain": "\"Díẹ̀díẹ̀\" = Slowly.",
+        "explainFr": "« Díẹ̀díẹ̀ » = Doucement, lentement."
+      },
+      {
+        "id": "yo-k3b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tais-toi » en yoruba ?",
+        "correctAnswer": "Dákẹ́",
+        "options": [
+          "Gbọ́",
+          "Ẹ tẹ́tí sílẹ̀",
+          "Dákẹ́",
+          "Ìdáhùn"
+        ],
+        "explain": "\"Dákẹ́\" = Be quiet.",
+        "explainFr": "« Dákẹ́ » = Tais-toi."
+      },
+      {
+        "id": "yo-k3b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Lẹ́tà\" mean?",
+        "questionFr": "Que veut dire « Lẹ́tà » ?",
+        "correctAnswer": "Letter (of the alphabet)",
+        "options": [
+          "Read",
+          "Letter (of the alphabet)",
+          "Reading",
+          "Write"
+        ],
+        "correctAnswerFr": "Lettre (de l'alphabet)",
+        "optionsFr": [
+          "Lire",
+          "Lettre (de l'alphabet)",
+          "La lecture",
+          "Écrire"
+        ],
+        "explain": "\"Lẹ́tà\" = Letter (of the alphabet).",
+        "explainFr": "« Lẹ́tà » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "yo-k3b5-q15",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Gbé àpò rẹ, mú kálámù jáde.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Gbé àpò rẹ, mú kálámù jáde. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Mú ... jáde\" = take out. First, take your bag.",
+        "explainFr": "« Mú ... jáde » = sortir. D'abord, prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Gbé àpò rẹ, mú kálámù jáde."
+        }
+      },
+      {
+        "id": "yo-k3b5-q16",
+        "type": "type-answer",
+        "question": "Type \"Reading\" in Yoruba",
+        "questionFr": "Écris « La lecture » en yoruba",
+        "correctAnswer": "Kíkà",
+        "explain": "\"Kíkà\" = Reading.",
+        "explainFr": "« Kíkà » = La lecture."
+      },
+      {
+        "id": "yo-k3b5-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Tọ́ka sí ìdáhùn lórí pátákó.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Tọ́ka sí ìdáhùn lórí pátákó. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"Lórí\" = on. Point at the answer on the board.",
+        "explainFr": "« Lórí » = sur. Montre la réponse au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Tọ́ka sí ìdáhùn lórí pátákó."
+        }
+      },
+      {
+        "id": "yo-k3b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I understand\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je comprends » en yoruba ?",
+        "correctAnswer": "Ó yé mi",
+        "options": [
+          "Ẹ tẹ́tí sílẹ̀",
+          "Ó yé mi",
+          "Ìbéèrè",
+          "Gbọ́"
+        ],
+        "explain": "\"Ó yé mi\" = it is clear to me.",
+        "explainFr": "« Ó yé mi » = c'est clair pour moi."
+      },
+      {
+        "id": "yo-k3b5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Kálámù\" mean?",
+        "questionFr": "Que veut dire « Kálámù » ?",
+        "correctAnswer": "Pen",
+        "options": [
+          "Table, desk",
+          "Pen",
+          "Classroom, class",
+          "Ruler"
+        ],
+        "correctAnswerFr": "Stylo",
+        "optionsFr": [
+          "Table, bureau",
+          "Stylo",
+          "Classe",
+          "Règle"
+        ],
+        "explain": "\"Kálámù\" = Pen.",
+        "explainFr": "« Kálámù » = Stylo."
+      },
+      {
+        "id": "yo-k3b5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (polite / all)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Écoutez » en yoruba ?",
+        "correctAnswer": "Ẹ tẹ́tí sílẹ̀",
+        "options": [
+          "Dákẹ́",
+          "Ẹ tẹ́tí sílẹ̀",
+          "Ó yé mi",
+          "Ìbéèrè"
+        ],
+        "explain": "\"Tẹ́tí sílẹ̀\" = put your ear down: listen.",
+        "explainFr": "« Tẹ́tí sílẹ̀ » = pose ton oreille : écoute."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3b-6",
+    "stageId": "yoruba-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ní kíláàsì: a day in class",
+    "titleFr": "Ní kíláàsì : une journée en classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3b6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ẹ káàárọ̀! Ẹ jókòó.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ẹ káàárọ̀! Ẹ jókòó. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Class starts.",
+        "explainFr": "La classe commence.",
+        "act": {
+          "scene": "school",
+          "line": "Ẹ káàárọ̀! Ẹ jókòó.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "yo-k3b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Reading\" in Yoruba?",
+        "questionFr": "Comment dit-on « La lecture » en yoruba ?",
+        "correctAnswer": "Kíkà",
+        "options": [
+          "Kíkà",
+          "Kọ",
+          "Kà",
+          "Lẹ́tà"
+        ],
+        "explain": "\"Kíkà\" = Reading.",
+        "explainFr": "« Kíkà » = La lecture."
+      },
+      {
+        "id": "yo-k3b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dákẹ́\" mean?",
+        "questionFr": "Que veut dire « Dákẹ́ » ?",
+        "correctAnswer": "Be quiet",
+        "options": [
+          "Hear",
+          "I understand",
+          "Listen (polite / all)",
+          "Be quiet"
+        ],
+        "correctAnswerFr": "Tais-toi",
+        "optionsFr": [
+          "Entendre",
+          "Je comprends",
+          "Écoutez",
+          "Tais-toi"
+        ],
+        "explain": "\"Dákẹ́\" = Be quiet.",
+        "explainFr": "« Dákẹ́ » = Tais-toi."
+      },
+      {
+        "id": "yo-k3b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ṣí ìwé rẹ, kí o kà á.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ṣí ìwé rẹ, kí o kà á. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Reading time.",
+        "explainFr": "L'heure de la lecture.",
+        "act": {
+          "scene": "school",
+          "line": "Ṣí ìwé rẹ, kí o kà á."
+        }
+      },
+      {
+        "id": "yo-k3b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Yoruba?",
+        "questionFr": "Comment dit-on « Crayon » en yoruba ?",
+        "correctAnswer": "Pẹ́ńsùlù",
+        "options": [
+          "Pẹ́ńsùlù",
+          "Kíláàsì",
+          "Ìwé ìtàn",
+          "Tábìlì"
+        ],
+        "explain": "\"Pẹ́ńsùlù\" comes from English \"pencil\".",
+        "explainFr": "« Pẹ́ńsùlù » vient de l'anglais « pencil »."
+      },
+      {
+        "id": "yo-k3b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Rúlà\" mean?",
+        "questionFr": "Que veut dire « Rúlà » ?",
+        "correctAnswer": "Ruler",
+        "options": [
+          "Ruler",
+          "Storybook",
+          "Table, desk",
+          "Pen"
+        ],
+        "correctAnswerFr": "Règle",
+        "optionsFr": [
+          "Règle",
+          "Livre d'histoires",
+          "Table, bureau",
+          "Stylo"
+        ],
+        "explain": "\"Rúlà\" = Ruler.",
+        "explainFr": "« Rúlà » = Règle."
+      },
+      {
+        "id": "yo-k3b6-q7",
+        "type": "multiple-choice",
+        "question": "You lost the page. What do you say?",
+        "questionFr": "Tu as perdu la page. Que dis-tu ?",
+        "correctAnswer": "Ẹ jọ̀ọ́, ẹ tún un sọ",
+        "options": [
+          "Ẹ jọ̀ọ́, ẹ tún un sọ",
+          "Ẹ kú alẹ́",
+          "Ẹ ṣé púpọ̀",
+          "Ó dàbọ̀"
+        ],
+        "explain": "\"Ojú ewé kẹwàá\" = page ten. Ask her to say it again.",
+        "explainFr": "« Ojú ewé kẹwàá » = page dix. Demande-lui de répéter.",
+        "talk": {
+          "who": "ada",
+          "line": "Ojú ewé kẹwàá.",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k3b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ìwé ìtàn\" mean?",
+        "questionFr": "Que veut dire « Ìwé ìtàn » ?",
+        "correctAnswer": "Storybook",
+        "options": [
+          "Pen",
+          "Storybook",
+          "Pencil",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Livre d'histoires",
+        "optionsFr": [
+          "Stylo",
+          "Livre d'histoires",
+          "Crayon",
+          "Table, bureau"
+        ],
+        "explain": "\"Ìwé ìtàn\" = Storybook.",
+        "explainFr": "« Ìwé ìtàn » = Livre d'histoires."
+      },
+      {
+        "id": "yo-k3b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Storybook\" in Yoruba?",
+        "questionFr": "Comment dit-on « Livre d'histoires » en yoruba ?",
+        "correctAnswer": "Ìwé ìtàn",
+        "options": [
+          "Ìwé ìtàn",
+          "Kálámù",
+          "Rúlà",
+          "Pẹ́ńsùlù"
+        ],
+        "explain": "\"Ìwé ìtàn\" = Storybook.",
+        "explainFr": "« Ìwé ìtàn » = Livre d'histoires."
+      },
+      {
+        "id": "yo-k3b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kọ orúkọ rẹ sí pátákó.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Kọ orúkọ rẹ sí pátákó. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Your turn at the board.",
+        "explainFr": "Ton tour au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Kọ orúkọ rẹ sí pátákó.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "yo-k3b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ó yé mi\" mean?",
+        "questionFr": "Que veut dire « Ó yé mi » ?",
+        "correctAnswer": "I understand",
+        "options": [
+          "Hear",
+          "I understand",
+          "Answer",
+          "Question"
+        ],
+        "correctAnswerFr": "Je comprends",
+        "optionsFr": [
+          "Entendre",
+          "Je comprends",
+          "Réponse",
+          "Question"
+        ],
+        "explain": "\"Ó yé mi\" = it is clear to me.",
+        "explainFr": "« Ó yé mi » = c'est clair pour moi."
+      },
+      {
+        "id": "yo-k3b6-q12",
+        "type": "type-answer",
+        "question": "Type \"I have a question\" in Yoruba",
+        "questionFr": "Écris « J'ai une question » en yoruba",
+        "correctAnswer": "Mo ní ìbéèrè",
+        "explain": "\"Mo ní ìbéèrè\" = I have a question.",
+        "explainFr": "« Mo ní ìbéèrè » = J'ai une question."
+      },
+      {
+        "id": "yo-k3b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Nu pátákó, jọ̀ọ́.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Nu pátákó, jọ̀ọ́. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Clean the board.",
+        "explainFr": "Efface le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Nu pátákó, jọ̀ọ́."
+        }
+      },
+      {
+        "id": "yo-k3b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table, desk\" in Yoruba?",
+        "questionFr": "Comment dit-on « Table, bureau » en yoruba ?",
+        "correctAnswer": "Tábìlì",
+        "options": [
+          "Pẹ́ńsùlù",
+          "Tábìlì",
+          "Kíláàsì",
+          "Ìwé ìtàn"
+        ],
+        "explain": "\"Tábìlì\" = Table, desk.",
+        "explainFr": "« Tábìlì » = Table, bureau."
+      },
+      {
+        "id": "yo-k3b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Kíkà\" mean?",
+        "questionFr": "Que veut dire « Kíkà » ?",
+        "correctAnswer": "Reading",
+        "options": [
+          "Reading",
+          "Read",
+          "Word",
+          "Page"
+        ],
+        "correctAnswerFr": "La lecture",
+        "optionsFr": [
+          "La lecture",
+          "Lire",
+          "Mot",
+          "Page"
+        ],
+        "explain": "\"Kíkà\" = Reading.",
+        "explainFr": "« Kíkà » = La lecture."
+      },
+      {
+        "id": "yo-k3b6-q16",
+        "type": "multiple-choice",
+        "question": "Túndé is stuck on a question. What does he say to you?",
+        "questionFr": "Túndé bloque sur une question. Que te dit-il ?",
+        "correctAnswer": "Ràn mí lọ́wọ́",
+        "options": [
+          "Ràn mí lọ́wọ́",
+          "Ó yé mi",
+          "Mo dé",
+          "Dákẹ́"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Kò yé mi..."
+        }
+      },
+      {
+        "id": "yo-k3b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have a question\" in Yoruba?",
+        "questionFr": "Comment dit-on « J'ai une question » en yoruba ?",
+        "correctAnswer": "Mo ní ìbéèrè",
+        "options": [
+          "Ẹ tún un sọ",
+          "Díẹ̀díẹ̀",
+          "Ràn mí lọ́wọ́",
+          "Mo ní ìbéèrè"
+        ],
+        "explain": "\"Mo ní ìbéèrè\" = I have a question.",
+        "explainFr": "« Mo ní ìbéèrè » = J'ai une question."
+      },
+      {
+        "id": "yo-k3b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Stylo » en yoruba ?",
+        "correctAnswer": "Kálámù",
+        "options": [
+          "Kálámù",
+          "Kíláàsì",
+          "Àga",
+          "Pẹ́ńsùlù"
+        ],
+        "explain": "\"Kálámù\" = Pen.",
+        "explainFr": "« Kálámù » = Stylo."
+      },
+      {
+        "id": "yo-k3b6-q19",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ó dàbọ̀! Gbé àpò rẹ.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ó dàbọ̀! Gbé àpò rẹ. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Home time.",
+        "explainFr": "L'heure de rentrer.",
+        "act": {
+          "scene": "school",
+          "line": "Ó dàbọ̀! Gbé àpò rẹ."
+        }
+      },
+      {
+        "id": "yo-k3b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Word\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mot » en yoruba ?",
+        "correctAnswer": "Ọ̀rọ̀",
+        "options": [
+          "Ojú ewé",
+          "Ọ̀rọ̀",
+          "Kọ",
+          "Kà"
+        ],
+        "explain": "\"Ọ̀rọ̀\" = Word.",
+        "explainFr": "« Ọ̀rọ̀ » = Mot."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3b-7",
+    "stageId": "yoruba-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò olùkọ́: the teacher's test",
+    "titleFr": "Ìdánwò olùkọ́ : l'épreuve de l'enseignante",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3b7-q1",
+        "type": "multiple-choice",
+        "question": "The teacher's class test. She asks \"Ṣé ó yé gbogbo yín?\" What is she asking?",
+        "questionFr": "L'épreuve de l'enseignante. Elle demande « Ṣé ó yé gbogbo yín ? » Que demande-t-elle ?",
+        "correctAnswer": "Do you all understand?",
+        "options": [
+          "Do you all understand?",
+          "Are you all hungry?",
+          "Are you all here?",
+          "Do you all have bags?"
+        ],
+        "correctAnswerFr": "Vous comprenez tous ?",
+        "optionsFr": [
+          "Vous comprenez tous ?",
+          "Vous avez tous faim ?",
+          "Vous êtes tous là ?",
+          "Vous avez tous un sac ?"
+        ],
+        "explain": "\"Gbogbo yín\" = all of you.",
+        "explainFr": "« Gbogbo yín » = vous tous.",
+        "talk": {
+          "who": "ada",
+          "line": "Ṣé ó yé gbogbo yín?",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k3b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tais-toi » en yoruba ?",
+        "correctAnswer": "Dákẹ́",
+        "options": [
+          "Gbọ́",
+          "Ẹ tẹ́tí sílẹ̀",
+          "Dákẹ́",
+          "Ìdáhùn"
+        ],
+        "explain": "\"Dákẹ́\" = Be quiet.",
+        "explainFr": "« Dákẹ́ » = Tais-toi."
+      },
+      {
+        "id": "yo-k3b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Mo gbàgbé\" mean?",
+        "questionFr": "Que veut dire « Mo gbàgbé » ?",
+        "correctAnswer": "I forgot",
+        "options": [
+          "Say it again (please)",
+          "I forgot",
+          "Slowly",
+          "I have a question"
+        ],
+        "correctAnswerFr": "J'ai oublié",
+        "optionsFr": [
+          "Répétez",
+          "J'ai oublié",
+          "Doucement, lentement",
+          "J'ai une question"
+        ],
+        "explain": "\"Mo gbàgbé\" = I forgot.",
+        "explainFr": "« Mo gbàgbé » = J'ai oublié."
+      },
+      {
+        "id": "yo-k3b7-m3",
+        "type": "multiple-choice",
+        "question": "The teacher speaks very fast. What can you ask?",
+        "questionFr": "L'enseignante parle très vite. Que peux-tu demander ?",
+        "correctAnswer": "Ẹ jọ̀ọ́, ẹ sọ ọ́ díẹ̀díẹ̀",
+        "options": [
+          "Ẹ jọ̀ọ́, ẹ sọ ọ́ díẹ̀díẹ̀",
+          "Ẹ jọ̀ọ́, ẹ jókòó",
+          "Ẹ kú àbọ̀",
+          "Ó dàbọ̀, mà"
+        ],
+        "explain": "\"Ẹ sọ ọ́ díẹ̀díẹ̀\" = say it slowly. Polite ẹ for the teacher.",
+        "explainFr": "« Ẹ sọ ọ́ díẹ̀díẹ̀ » = dites-le lentement. Le poli ẹ pour l'enseignante."
+      },
+      {
+        "id": "yo-k3b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Mo ní ìbéèrè\" mean?",
+        "questionFr": "Que veut dire « Mo ní ìbéèrè » ?",
+        "correctAnswer": "I have a question",
+        "options": [
+          "Slowly",
+          "I forgot",
+          "I don't understand",
+          "I have a question"
+        ],
+        "correctAnswerFr": "J'ai une question",
+        "optionsFr": [
+          "Doucement, lentement",
+          "J'ai oublié",
+          "Je ne comprends pas",
+          "J'ai une question"
+        ],
+        "explain": "\"Mo ní ìbéèrè\" = I have a question.",
+        "explainFr": "« Mo ní ìbéèrè » = J'ai une question."
+      },
+      {
+        "id": "yo-k3b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Kálámù\" mean?",
+        "questionFr": "Que veut dire « Kálámù » ?",
+        "correctAnswer": "Pen",
+        "options": [
+          "Table, desk",
+          "Pen",
+          "Classroom, class",
+          "Ruler"
+        ],
+        "correctAnswerFr": "Stylo",
+        "optionsFr": [
+          "Table, bureau",
+          "Stylo",
+          "Classe",
+          "Règle"
+        ],
+        "explain": "\"Kálámù\" = Pen.",
+        "explainFr": "« Kálámù » = Stylo."
+      },
+      {
+        "id": "yo-k3b7-m6",
+        "type": "type-answer",
+        "question": "Ask Túndé for help: type \"help me\".",
+        "questionFr": "Demande de l'aide à Túndé : écris « aide-moi ».",
+        "correctAnswer": "Ràn mí lọ́wọ́",
+        "acceptedAnswers": [
+          "Ran mi lowo"
+        ]
+      },
+      {
+        "id": "yo-k3b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Pẹ́ńsùlù\" mean?",
+        "questionFr": "Que veut dire « Pẹ́ńsùlù » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "Storybook",
+          "Classroom, class",
+          "Chair",
+          "Pencil"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Livre d'histoires",
+          "Classe",
+          "Chaise",
+          "Crayon"
+        ],
+        "explain": "\"Pẹ́ńsùlù\" comes from English \"pencil\".",
+        "explainFr": "« Pẹ́ńsùlù » vient de l'anglais « pencil »."
+      },
+      {
+        "id": "yo-k3b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Word\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mot » en yoruba ?",
+        "correctAnswer": "Ọ̀rọ̀",
+        "options": [
+          "Ojú ewé",
+          "Ọ̀rọ̀",
+          "Kọ",
+          "Kà"
+        ],
+        "explain": "\"Ọ̀rọ̀\" = Word.",
+        "explainFr": "« Ọ̀rọ̀ » = Mot."
+      },
+      {
+        "id": "yo-k3b7-m9",
+        "type": "type-answer",
+        "question": "Type \"Read\" in Yoruba",
+        "questionFr": "Écris « Lire » en yoruba",
+        "correctAnswer": "Kà",
+        "explain": "\"Kà\" = Read.",
+        "explainFr": "« Kà » = Lire."
+      },
+      {
+        "id": "yo-k3b7-m10",
+        "type": "type-answer",
+        "question": "Type \"Hear\" in Yoruba",
+        "questionFr": "Écris « Entendre » en yoruba",
+        "correctAnswer": "Gbọ́",
+        "explain": "\"Gbọ́\" = Hear.",
+        "explainFr": "« Gbọ́ » = Entendre."
+      },
+      {
+        "id": "yo-k3b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Question\" in Yoruba?",
+        "questionFr": "Comment dit-on « Question » en yoruba ?",
+        "correctAnswer": "Ìbéèrè",
+        "options": [
+          "Ìdáhùn",
+          "Ìbéèrè",
+          "Dákẹ́",
+          "Ẹ tẹ́tí sílẹ̀"
+        ],
+        "explain": "\"Ìbéèrè\" = Question.",
+        "explainFr": "« Ìbéèrè » = Question."
+      },
+      {
+        "id": "yo-k3b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table, desk\" in Yoruba?",
+        "questionFr": "Comment dit-on « Table, bureau » en yoruba ?",
+        "correctAnswer": "Tábìlì",
+        "options": [
+          "Pẹ́ńsùlù",
+          "Tábìlì",
+          "Kíláàsì",
+          "Ìwé ìtàn"
+        ],
+        "explain": "\"Tábìlì\" = Table, desk.",
+        "explainFr": "« Tábìlì » = Table, bureau."
+      },
+      {
+        "id": "yo-k3b7-m13",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kọ orúkọ rẹ sí pátákó.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Kọ orúkọ rẹ sí pátákó. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Your turn at the board.",
+        "explainFr": "Ton tour au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Kọ orúkọ rẹ sí pátákó.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "yo-k3b7-m14",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ó dàbọ̀! Gbé àpò rẹ.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ó dàbọ̀! Gbé àpò rẹ. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Home time.",
+        "explainFr": "L'heure de rentrer.",
+        "act": {
+          "scene": "school",
+          "line": "Ó dàbọ̀! Gbé àpò rẹ."
+        }
+      },
+      {
+        "id": "yo-k3b7-m15",
+        "type": "multiple-choice",
+        "question": "What is the \"ìdáhùn\" to a question?",
+        "questionFr": "Qu'est-ce que l'« ìdáhùn » d'une question ?",
+        "correctAnswer": "The answer",
+        "options": [
+          "The answer",
+          "The teacher",
+          "The book",
+          "The board"
+        ],
+        "correctAnswerFr": "La réponse",
+        "optionsFr": [
+          "La réponse",
+          "L'enseignant",
+          "Le livre",
+          "Le tableau"
+        ]
+      },
+      {
+        "id": "yo-k3b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Write\" in Yoruba?",
+        "questionFr": "Comment dit-on « Écrire » en yoruba ?",
+        "correctAnswer": "Kọ",
+        "options": [
+          "Kà",
+          "Lẹ́tà",
+          "Kọ",
+          "Kíkà"
+        ],
+        "explain": "\"Kọ\" = Write.",
+        "explainFr": "« Kọ » = Écrire."
+      },
+      {
+        "id": "yo-k3b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter (of the alphabet)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Lettre (de l'alphabet) » en yoruba ?",
+        "correctAnswer": "Lẹ́tà",
+        "options": [
+          "Kà",
+          "Ọ̀rọ̀",
+          "Lẹ́tà",
+          "Kíkà"
+        ],
+        "explain": "\"Lẹ́tà\" = Letter (of the alphabet).",
+        "explainFr": "« Lẹ́tà » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "yo-k3b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Kíláàsì\" mean?",
+        "questionFr": "Que veut dire « Kíláàsì » ?",
+        "correctAnswer": "Classroom, class",
+        "options": [
+          "Storybook",
+          "Classroom, class",
+          "Ruler",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Classe",
+        "optionsFr": [
+          "Livre d'histoires",
+          "Classe",
+          "Règle",
+          "Table, bureau"
+        ],
+        "explain": "\"Kíláàsì\" = Classroom, class.",
+        "explainFr": "« Kíláàsì » = Classe."
+      },
+      {
+        "id": "yo-k3b7-q20",
+        "type": "multiple-choice",
+        "question": "She says \"Ọmọ tó gbọ́n ni ọ́!\" What are you?",
+        "questionFr": "Elle dit « Ọmọ tó gbọ́n ni ọ́ ! » Que es-tu ?",
+        "correctAnswer": "A clever child",
+        "options": [
+          "A clever child",
+          "A lazy child",
+          "A new child",
+          "A hungry child"
+        ],
+        "correctAnswerFr": "Un enfant intelligent",
+        "optionsFr": [
+          "Un enfant intelligent",
+          "Un enfant paresseux",
+          "Un nouvel enfant",
+          "Un enfant affamé"
+        ],
+        "explain": "\"Gbọ́n\" = be clever, wise.",
+        "explainFr": "« Gbọ́n » = être intelligent, sage.",
+        "talk": {
+          "who": "ada",
+          "line": "Ọmọ tó gbọ́n ni ọ́!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k3c-1",
+    "stageId": "yoruba-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ọ̀kan, èjì, ẹ̀ta: counting aloud",
+    "titleFr": "Ọ̀kan, èjì, ẹ̀ta : compter à voix haute",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3c1-q1",
+        "type": "multiple-choice",
+        "question": "Kúnlé counts the drum beats: \"Ọ̀kan, èjì, ẹ̀ta...\" What comes next?",
+        "questionFr": "Kúnlé compte les coups : « Ọ̀kan, èjì, ẹ̀ta... » Quelle est la suite ?",
+        "correctAnswer": "Ẹ̀rin",
+        "options": [
+          "Ẹ̀rin",
+          "Àrún",
+          "Ẹ̀wá",
+          "Èjì"
+        ],
+        "talk": {
+          "who": "obinna",
+          "line": "Ọ̀kan, èjì, ẹ̀ta...",
+          "wave": true,
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k3c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀kan\" mean?",
+        "questionFr": "Que veut dire « Ọ̀kan » ?",
+        "correctAnswer": "One (counting)",
+        "options": [
+          "One (counting)",
+          "Three (counting)",
+          "Five (counting)",
+          "Ten (counting)"
+        ],
+        "correctAnswerFr": "Un (compter)",
+        "optionsFr": [
+          "Un (compter)",
+          "Trois (compter)",
+          "Cinq (compter)",
+          "Dix (compter)"
+        ],
+        "explain": "Counting out loud uses these forms: ọ̀kan, èjì, ẹ̀ta... With things: iṣu kan, iṣu méjì.",
+        "explainFr": "Pour compter à voix haute : ọ̀kan, èjì, ẹ̀ta... Avec des choses : iṣu kan, iṣu méjì."
+      },
+      {
+        "id": "yo-k3c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Èjì\" mean?",
+        "questionFr": "Que veut dire « Èjì » ?",
+        "correctAnswer": "Two (counting)",
+        "options": [
+          "Three (counting)",
+          "Two (counting)",
+          "Ten (counting)",
+          "Six (counting)"
+        ],
+        "correctAnswerFr": "Deux (compter)",
+        "optionsFr": [
+          "Trois (compter)",
+          "Deux (compter)",
+          "Dix (compter)",
+          "Six (compter)"
+        ],
+        "explain": "\"Èjì\" = Two (counting).",
+        "explainFr": "« Èjì » = Deux (compter)."
+      },
+      {
+        "id": "yo-k3c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀ta\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀ta » ?",
+        "correctAnswer": "Three (counting)",
+        "options": [
+          "Ten (counting)",
+          "Three (counting)",
+          "One (counting)",
+          "Four (counting)"
+        ],
+        "correctAnswerFr": "Trois (compter)",
+        "optionsFr": [
+          "Dix (compter)",
+          "Trois (compter)",
+          "Un (compter)",
+          "Quatre (compter)"
+        ],
+        "explain": "\"Ẹ̀ta\" = Three (counting).",
+        "explainFr": "« Ẹ̀ta » = Trois (compter)."
+      },
+      {
+        "id": "yo-k3c1-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"seven, eight, nine\" when counting?",
+        "questionFr": "Comment dit-on « sept, huit, neuf » en comptant ?",
+        "correctAnswer": "Èje, ẹ̀jọ, ẹ̀sán",
+        "options": [
+          "Èje, ẹ̀jọ, ẹ̀sán",
+          "Ẹ̀fà, èje, ẹ̀jọ",
+          "Ọ̀kan, èjì, ẹ̀ta",
+          "Ẹ̀ta, ẹ̀rin, àrún"
+        ]
+      },
+      {
+        "id": "yo-k3c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀rin\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀rin » ?",
+        "correctAnswer": "Four (counting)",
+        "options": [
+          "Four (counting)",
+          "One (counting)",
+          "Five (counting)",
+          "Six (counting)"
+        ],
+        "correctAnswerFr": "Quatre (compter)",
+        "optionsFr": [
+          "Quatre (compter)",
+          "Un (compter)",
+          "Cinq (compter)",
+          "Six (compter)"
+        ],
+        "explain": "\"Ẹ̀rin\" = Four (counting).",
+        "explainFr": "« Ẹ̀rin » = Quatre (compter)."
+      },
+      {
+        "id": "yo-k3c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Àrún\" mean?",
+        "questionFr": "Que veut dire « Àrún » ?",
+        "correctAnswer": "Five (counting)",
+        "options": [
+          "One (counting)",
+          "Four (counting)",
+          "Five (counting)",
+          "Ten (counting)"
+        ],
+        "correctAnswerFr": "Cinq (compter)",
+        "optionsFr": [
+          "Un (compter)",
+          "Quatre (compter)",
+          "Cinq (compter)",
+          "Dix (compter)"
+        ],
+        "explain": "\"Àrún\" = Five (counting).",
+        "explainFr": "« Àrún » = Cinq (compter)."
+      },
+      {
+        "id": "yo-k3c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀fà\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀fà » ?",
+        "correctAnswer": "Six (counting)",
+        "options": [
+          "Six (counting)",
+          "Three (counting)",
+          "Five (counting)",
+          "Ten (counting)"
+        ],
+        "correctAnswerFr": "Six (compter)",
+        "optionsFr": [
+          "Six (compter)",
+          "Trois (compter)",
+          "Cinq (compter)",
+          "Dix (compter)"
+        ],
+        "explain": "\"Ẹ̀fà\" = Six (counting).",
+        "explainFr": "« Ẹ̀fà » = Six (compter)."
+      },
+      {
+        "id": "yo-k3c1-q9",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"Fún mi ní àgbàdo márùn-ún.\" Give the right number.",
+        "questionFr": "Bísí demande : « Fún mi ní àgbàdo márùn-ún. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "With things it is \"márùn-ún\", counting aloud \"àrún\".",
+        "explainFr": "Avec les choses c'est « márùn-ún », en comptant « àrún ».",
+        "act": {
+          "scene": "food",
+          "line": "Fún mi ní àgbàdo márùn-ún.",
+          "npc": "woman",
+          "count": "corn"
+        }
+      },
+      {
+        "id": "yo-k3c1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀wá\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀wá » ?",
+        "correctAnswer": "Ten (counting)",
+        "options": [
+          "One (counting)",
+          "Six (counting)",
+          "Ten (counting)",
+          "Five (counting)"
+        ],
+        "correctAnswerFr": "Dix (compter)",
+        "optionsFr": [
+          "Un (compter)",
+          "Six (compter)",
+          "Dix (compter)",
+          "Cinq (compter)"
+        ],
+        "explain": "\"Ẹ̀wá\" = Ten (counting).",
+        "explainFr": "« Ẹ̀wá » = Dix (compter)."
+      },
+      {
+        "id": "yo-k3c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two (counting)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Deux (compter) » en yoruba ?",
+        "correctAnswer": "Èjì",
+        "options": [
+          "Ẹ̀rin",
+          "Èjì",
+          "Ọ̀kan",
+          "Ẹ̀wá"
+        ],
+        "explain": "\"Èjì\" = Two (counting).",
+        "explainFr": "« Èjì » = Deux (compter)."
+      },
+      {
+        "id": "yo-k3c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four (counting)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Quatre (compter) » en yoruba ?",
+        "correctAnswer": "Ẹ̀rin",
+        "options": [
+          "Ẹ̀ta",
+          "Àrún",
+          "Ẹ̀wá",
+          "Ẹ̀rin"
+        ],
+        "explain": "\"Ẹ̀rin\" = Four (counting).",
+        "explainFr": "« Ẹ̀rin » = Quatre (compter)."
+      },
+      {
+        "id": "yo-k3c1-q13",
+        "type": "multiple-choice",
+        "question": "Which one is \"two yams\"?",
+        "questionFr": "Lequel veut dire « deux ignames » ?",
+        "correctAnswer": "Iṣu méjì",
+        "options": [
+          "Iṣu méjì",
+          "Iṣu èjì",
+          "Méjì iṣu",
+          "Èjì iṣu"
+        ],
+        "explain": "With things: the number AFTER the thing, in its \"m-\" form: iṣu méjì.",
+        "explainFr": "Avec les choses : le nombre APRÈS la chose, forme en « m- » : iṣu méjì."
+      },
+      {
+        "id": "yo-k3c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten (counting)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dix (compter) » en yoruba ?",
+        "correctAnswer": "Ẹ̀wá",
+        "options": [
+          "Ẹ̀ta",
+          "Ẹ̀fà",
+          "Èjì",
+          "Ẹ̀wá"
+        ],
+        "explain": "\"Ẹ̀wá\" = Ten (counting).",
+        "explainFr": "« Ẹ̀wá » = Dix (compter)."
+      },
+      {
+        "id": "yo-k3c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five (counting)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cinq (compter) » en yoruba ?",
+        "correctAnswer": "Àrún",
+        "options": [
+          "Ẹ̀fà",
+          "Àrún",
+          "Ọ̀kan",
+          "Ẹ̀ta"
+        ],
+        "explain": "\"Àrún\" = Five (counting).",
+        "explainFr": "« Àrún » = Cinq (compter)."
+      },
+      {
+        "id": "yo-k3c1-q16",
+        "type": "type-answer",
+        "question": "Type \"One (counting)\" in Yoruba",
+        "questionFr": "Écris « Un (compter) » en yoruba",
+        "correctAnswer": "Ọ̀kan",
+        "explain": "Counting out loud uses these forms: ọ̀kan, èjì, ẹ̀ta... With things: iṣu kan, iṣu méjì.",
+        "explainFr": "Pour compter à voix haute : ọ̀kan, èjì, ẹ̀ta... Avec des choses : iṣu kan, iṣu méjì."
+      },
+      {
+        "id": "yo-k3c1-q17",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí asks: \"Iṣu mẹ́jọ, jọ̀ọ́.\" Give the right number.",
+        "questionFr": "Olóyè Àjàyí demande : « Iṣu mẹ́jọ, jọ̀ọ́. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Mẹ́jọ\" = eight (with things).",
+        "explainFr": "« Mẹ́jọ » = huit (avec les choses).",
+        "act": {
+          "scene": "food",
+          "line": "Iṣu mẹ́jọ, jọ̀ọ́.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "yo-k3c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three (counting)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Trois (compter) » en yoruba ?",
+        "correctAnswer": "Ẹ̀ta",
+        "options": [
+          "Ọ̀kan",
+          "Ẹ̀fà",
+          "Ẹ̀rin",
+          "Ẹ̀ta"
+        ],
+        "explain": "\"Ẹ̀ta\" = Three (counting).",
+        "explainFr": "« Ẹ̀ta » = Trois (compter)."
+      },
+      {
+        "id": "yo-k3c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"One (counting)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Un (compter) » en yoruba ?",
+        "correctAnswer": "Ọ̀kan",
+        "options": [
+          "Ẹ̀wá",
+          "Èjì",
+          "Ẹ̀fà",
+          "Ọ̀kan"
+        ],
+        "explain": "Counting out loud uses these forms: ọ̀kan, èjì, ẹ̀ta... With things: iṣu kan, iṣu méjì.",
+        "explainFr": "Pour compter à voix haute : ọ̀kan, èjì, ẹ̀ta... Avec des choses : iṣu kan, iṣu méjì."
+      },
+      {
+        "id": "yo-k3c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six (counting)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Six (compter) » en yoruba ?",
+        "correctAnswer": "Ẹ̀fà",
+        "options": [
+          "Àrún",
+          "Ẹ̀fà",
+          "Ẹ̀ta",
+          "Èjì"
+        ],
+        "explain": "\"Ẹ̀fà\" = Six (counting).",
+        "explainFr": "« Ẹ̀fà » = Six (compter)."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3c-2",
+    "stageId": "yoruba-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ọ̀kanlá: 11 to 14",
+    "titleFr": "Ọ̀kanlá : de 11 à 14",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3c2-q1",
+        "type": "multiple-choice",
+        "question": "11 to 14 add to ten with \"-lá\". What is 12 when counting?",
+        "questionFr": "11 à 14 ajoutent à dix avec « -lá ». Comment dit-on 12 en comptant ?",
+        "correctAnswer": "Èjìlá",
+        "options": [
+          "Èjìlá",
+          "Ẹ̀tàlá",
+          "Ọ̀kanlá",
+          "Ẹ̀rìnlá"
+        ],
+        "explain": "Èjì (two) + lá = èjìlá, 12.",
+        "explainFr": "Èjì (deux) + lá = èjìlá, 12."
+      },
+      {
+        "id": "yo-k3c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀kanlá\" mean?",
+        "questionFr": "Que veut dire « Ọ̀kanlá » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Eleven",
+          "Twelve (things)",
+          "Eleven (things)",
+          "Fourteen"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Onze",
+          "Douze (objets)",
+          "Onze (objets)",
+          "Quatorze"
+        ],
+        "explain": "\"Ọ̀kanlá\" = one added to ten: -lá = on top of ten.",
+        "explainFr": "« Ọ̀kanlá » = un ajouté à dix : -lá = en plus de dix."
+      },
+      {
+        "id": "yo-k3c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Èjìlá\" mean?",
+        "questionFr": "Que veut dire « Èjìlá » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Eleven",
+          "Fourteen",
+          "Thirteen",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Onze",
+          "Quatorze",
+          "Treize",
+          "Douze"
+        ],
+        "explain": "\"Èjìlá\" = Twelve.",
+        "explainFr": "« Èjìlá » = Douze."
+      },
+      {
+        "id": "yo-k3c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀tàlá\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀tàlá » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Twelve",
+          "Fourteen",
+          "Thirteen",
+          "Twelve (things)"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Douze",
+          "Quatorze",
+          "Treize",
+          "Douze (objets)"
+        ],
+        "explain": "\"Ẹ̀tàlá\" = Thirteen.",
+        "explainFr": "« Ẹ̀tàlá » = Treize."
+      },
+      {
+        "id": "yo-k3c2-q5",
+        "type": "multiple-choice",
+        "question": "What is \"ẹ̀rìnlá\"?",
+        "questionFr": "Que veut dire « ẹ̀rìnlá » ?",
+        "correctAnswer": "14",
+        "options": [
+          "14",
+          "4",
+          "40",
+          "13"
+        ]
+      },
+      {
+        "id": "yo-k3c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀rìnlá\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀rìnlá » ?",
+        "correctAnswer": "Fourteen",
+        "options": [
+          "Twelve",
+          "Fourteen",
+          "Eleven (things)",
+          "Twelve (things)"
+        ],
+        "correctAnswerFr": "Quatorze",
+        "optionsFr": [
+          "Douze",
+          "Quatorze",
+          "Onze (objets)",
+          "Douze (objets)"
+        ],
+        "explain": "\"Ẹ̀rìnlá\" = Fourteen.",
+        "explainFr": "« Ẹ̀rìnlá » = Quatorze."
+      },
+      {
+        "id": "yo-k3c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mọ́kànlá\" mean?",
+        "questionFr": "Que veut dire « Mọ́kànlá » ?",
+        "correctAnswer": "Eleven (things)",
+        "options": [
+          "Thirteen",
+          "Twelve (things)",
+          "Eleven (things)",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Onze (objets)",
+        "optionsFr": [
+          "Treize",
+          "Douze (objets)",
+          "Onze (objets)",
+          "Douze"
+        ],
+        "explain": "\"Mọ́kànlá\" = Eleven (things).",
+        "explainFr": "« Mọ́kànlá » = Onze (objets)."
+      },
+      {
+        "id": "yo-k3c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Méjìlá\" mean?",
+        "questionFr": "Que veut dire « Méjìlá » ?",
+        "correctAnswer": "Twelve (things)",
+        "options": [
+          "Eleven",
+          "Twelve (things)",
+          "Twelve",
+          "Thirteen"
+        ],
+        "correctAnswerFr": "Douze (objets)",
+        "optionsFr": [
+          "Onze",
+          "Douze (objets)",
+          "Douze",
+          "Treize"
+        ],
+        "explain": "\"Méjìlá\" = Twelve (things).",
+        "explainFr": "« Méjìlá » = Douze (objets)."
+      },
+      {
+        "id": "yo-k3c2-q9",
+        "type": "multiple-choice",
+        "question": "Bísí buys \"ẹyin méjìlá\". How many eggs?",
+        "questionFr": "Bísí achète « ẹyin méjìlá ». Combien d'œufs ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ],
+        "explain": "\"Ẹyin\" = egg(s). Méjìlá = twelve (with things).",
+        "explainFr": "« Ẹyin » = œuf(s). Méjìlá = douze (avec les choses).",
+        "talk": {
+          "who": "ada",
+          "line": "Mo fẹ́ ẹyin méjìlá."
+        }
+      },
+      {
+        "id": "yo-k3c2-q10",
+        "type": "type-answer",
+        "question": "Type \"Eleven\" in Yoruba",
+        "questionFr": "Écris « Onze » en yoruba",
+        "correctAnswer": "Ọ̀kanlá",
+        "explain": "\"Ọ̀kanlá\" = one added to ten: -lá = on top of ten.",
+        "explainFr": "« Ọ̀kanlá » = un ajouté à dix : -lá = en plus de dix."
+      },
+      {
+        "id": "yo-k3c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven\" in Yoruba?",
+        "questionFr": "Comment dit-on « Onze » en yoruba ?",
+        "correctAnswer": "Ọ̀kanlá",
+        "options": [
+          "Ọ̀kanlá",
+          "Ẹ̀rìnlá",
+          "Ẹ̀tàlá",
+          "Èjìlá"
+        ],
+        "explain": "\"Ọ̀kanlá\" = one added to ten: -lá = on top of ten.",
+        "explainFr": "« Ọ̀kanlá » = un ajouté à dix : -lá = en plus de dix."
+      },
+      {
+        "id": "yo-k3c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Treize » en yoruba ?",
+        "correctAnswer": "Ẹ̀tàlá",
+        "options": [
+          "Èjìlá",
+          "Ẹ̀tàlá",
+          "Ẹ̀rìnlá",
+          "Ọ̀kanlá"
+        ],
+        "explain": "\"Ẹ̀tàlá\" = Thirteen.",
+        "explainFr": "« Ẹ̀tàlá » = Treize."
+      },
+      {
+        "id": "yo-k3c2-q13",
+        "type": "multiple-choice",
+        "question": "Count on from ten: ẹ̀wá, ọ̀kanlá, èjìlá...",
+        "questionFr": "Continue après dix : ẹ̀wá, ọ̀kanlá, èjìlá...",
+        "correctAnswer": "Ẹ̀tàlá",
+        "options": [
+          "Ẹ̀tàlá",
+          "Ẹ̀ta",
+          "Ẹ̀rìnlá",
+          "Ogún"
+        ]
+      },
+      {
+        "id": "yo-k3c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Onze (objets) » en yoruba ?",
+        "correctAnswer": "Mọ́kànlá",
+        "options": [
+          "Ọ̀kanlá",
+          "Èjìlá",
+          "Méjìlá",
+          "Mọ́kànlá"
+        ],
+        "explain": "\"Mọ́kànlá\" = Eleven (things).",
+        "explainFr": "« Mọ́kànlá » = Onze (objets)."
+      },
+      {
+        "id": "yo-k3c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twelve\" in Yoruba?",
+        "questionFr": "Comment dit-on « Douze » en yoruba ?",
+        "correctAnswer": "Èjìlá",
+        "options": [
+          "Ọ̀kanlá",
+          "Èjìlá",
+          "Mọ́kànlá",
+          "Ẹ̀tàlá"
+        ],
+        "explain": "\"Èjìlá\" = Twelve.",
+        "explainFr": "« Èjìlá » = Douze."
+      },
+      {
+        "id": "yo-k3c2-q16",
+        "type": "type-answer",
+        "question": "Type \"Thirteen\" in Yoruba",
+        "questionFr": "Écris « Treize » en yoruba",
+        "correctAnswer": "Ẹ̀tàlá",
+        "explain": "\"Ẹ̀tàlá\" = Thirteen.",
+        "explainFr": "« Ẹ̀tàlá » = Treize."
+      },
+      {
+        "id": "yo-k3c2-q17",
+        "type": "type-answer",
+        "question": "Type 11 in Yoruba (counting form).",
+        "questionFr": "Écris 11 en yoruba (forme pour compter).",
+        "correctAnswer": "Ọ̀kanlá"
+      },
+      {
+        "id": "yo-k3c2-q18",
+        "type": "type-answer",
+        "question": "Type \"Twelve\" in Yoruba",
+        "questionFr": "Écris « Douze » en yoruba",
+        "correctAnswer": "Èjìlá",
+        "explain": "\"Èjìlá\" = Twelve.",
+        "explainFr": "« Èjìlá » = Douze."
+      },
+      {
+        "id": "yo-k3c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twelve (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Douze (objets) » en yoruba ?",
+        "correctAnswer": "Méjìlá",
+        "options": [
+          "Ẹ̀rìnlá",
+          "Mọ́kànlá",
+          "Méjìlá",
+          "Ọ̀kanlá"
+        ],
+        "explain": "\"Méjìlá\" = Twelve (things).",
+        "explainFr": "« Méjìlá » = Douze (objets)."
+      },
+      {
+        "id": "yo-k3c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fourteen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Quatorze » en yoruba ?",
+        "correctAnswer": "Ẹ̀rìnlá",
+        "options": [
+          "Méjìlá",
+          "Èjìlá",
+          "Ẹ̀rìnlá",
+          "Ọ̀kanlá"
+        ],
+        "explain": "\"Ẹ̀rìnlá\" = Fourteen.",
+        "explainFr": "« Ẹ̀rìnlá » = Quatorze."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3c-3",
+    "stageId": "yoruba-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ẹ̀ẹ́dógún: 15 to 20, counting back",
+    "titleFr": "Ẹ̀ẹ́dógún : de 15 à 20, à rebours",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3c3-q1",
+        "type": "multiple-choice",
+        "question": "In Yoruba, 18 is \"èjìdínlógún\". What does it really say?",
+        "questionFr": "En yoruba, 18 se dit « èjìdínlógún ». Que dit ce mot ?",
+        "correctAnswer": "Two less than twenty",
+        "options": [
+          "Two less than twenty",
+          "Ten plus eight",
+          "Eight tens",
+          "Two times nine"
+        ],
+        "correctAnswerFr": "Deux de moins que vingt",
+        "optionsFr": [
+          "Deux de moins que vingt",
+          "Dix plus huit",
+          "Huit dizaines",
+          "Deux fois neuf"
+        ],
+        "explain": "From 15 to 19, Yoruba counts BACK from twenty: dín = less, lógún = from twenty.",
+        "explainFr": "De 15 à 19, le yoruba compte DEPUIS vingt : dín = moins, lógún = de vingt."
+      },
+      {
+        "id": "yo-k3c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀ẹ́dógún\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀ẹ́dógún » ?",
+        "correctAnswer": "Fifteen",
+        "options": [
+          "Eighteen",
+          "Fifteen",
+          "Seventeen",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Quinze",
+        "optionsFr": [
+          "Dix-huit",
+          "Quinze",
+          "Dix-sept",
+          "Seize"
+        ],
+        "explain": "\"Ẹ̀ẹ́dógún\" = five taken from twenty: 15 counts DOWN from 20!",
+        "explainFr": "« Ẹ̀ẹ́dógún » = cinq ôtés de vingt : 15 compte À REBOURS depuis 20 !"
+      },
+      {
+        "id": "yo-k3c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀rìndínlógún\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀rìndínlógún » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Eighteen",
+          "Nineteen",
+          "Sixteen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Dix-huit",
+          "Dix-neuf",
+          "Seize",
+          "Vingt"
+        ],
+        "explain": "\"Ẹ̀rìn dín ní ogún\" = four less than twenty.",
+        "explainFr": "« Ẹ̀rìn dín ní ogún » = quatre de moins que vingt."
+      },
+      {
+        "id": "yo-k3c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀tàdínlógún\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀tàdínlógún » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Eighteen",
+          "Fifteen",
+          "Nineteen",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Dix-huit",
+          "Quinze",
+          "Dix-neuf",
+          "Dix-sept"
+        ],
+        "explain": "\"Ẹ̀tàdínlógún\" = Seventeen.",
+        "explainFr": "« Ẹ̀tàdínlógún » = Dix-sept."
+      },
+      {
+        "id": "yo-k3c3-q5",
+        "type": "multiple-choice",
+        "question": "So what is \"ọ̀kàndínlógún\"?",
+        "questionFr": "Alors, que veut dire « ọ̀kàndínlógún » ?",
+        "correctAnswer": "19",
+        "options": [
+          "19",
+          "11",
+          "21",
+          "9"
+        ],
+        "explain": "One less than twenty = 19.",
+        "explainFr": "Un de moins que vingt = 19."
+      },
+      {
+        "id": "yo-k3c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Èjìdínlógún\" mean?",
+        "questionFr": "Que veut dire « Èjìdínlógún » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Eighteen",
+          "Sixteen",
+          "Seventeen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Dix-huit",
+          "Seize",
+          "Dix-sept",
+          "Vingt"
+        ],
+        "explain": "\"Èjì dín ní ogún\" = two less than twenty.",
+        "explainFr": "« Èjì dín ní ogún » = deux de moins que vingt."
+      },
+      {
+        "id": "yo-k3c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀kàndínlógún\" mean?",
+        "questionFr": "Que veut dire « Ọ̀kàndínlógún » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "Eighteen",
+          "Twenty",
+          "Nineteen",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Dix-huit",
+          "Vingt",
+          "Dix-neuf",
+          "Seize"
+        ],
+        "explain": "\"Ọ̀kàndínlógún\" = Nineteen.",
+        "explainFr": "« Ọ̀kàndínlógún » = Dix-neuf."
+      },
+      {
+        "id": "yo-k3c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ogún\" mean?",
+        "questionFr": "Que veut dire « Ogún » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Twenty",
+          "Sixteen",
+          "Eighteen",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Vingt",
+          "Seize",
+          "Dix-huit",
+          "Quinze"
+        ],
+        "explain": "\"Ogún\" = Twenty.",
+        "explainFr": "« Ogún » = Vingt."
+      },
+      {
+        "id": "yo-k3c3-q9",
+        "type": "multiple-choice",
+        "question": "What is 20?",
+        "questionFr": "Comment dit-on 20 ?",
+        "correctAnswer": "Ogún",
+        "options": [
+          "Ogún",
+          "Ẹ̀wá",
+          "Ẹ̀ẹ́dógún",
+          "Èjìlá"
+        ]
+      },
+      {
+        "id": "yo-k3c3-q10",
+        "type": "type-answer",
+        "question": "Type \"Fifteen\" in Yoruba",
+        "questionFr": "Écris « Quinze » en yoruba",
+        "correctAnswer": "Ẹ̀ẹ́dógún",
+        "explain": "\"Ẹ̀ẹ́dógún\" = five taken from twenty: 15 counts DOWN from 20!",
+        "explainFr": "« Ẹ̀ẹ́dógún » = cinq ôtés de vingt : 15 compte À REBOURS depuis 20 !"
+      },
+      {
+        "id": "yo-k3c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Seize » en yoruba ?",
+        "correctAnswer": "Ẹ̀rìndínlógún",
+        "options": [
+          "Ẹ̀ẹ́dógún",
+          "Ẹ̀rìndínlógún",
+          "Èjìdínlógún",
+          "Ogún"
+        ],
+        "explain": "\"Ẹ̀rìn dín ní ogún\" = four less than twenty.",
+        "explainFr": "« Ẹ̀rìn dín ní ogún » = quatre de moins que vingt."
+      },
+      {
+        "id": "yo-k3c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Sixteen\" in Yoruba",
+        "questionFr": "Écris « Seize » en yoruba",
+        "correctAnswer": "Ẹ̀rìndínlógún",
+        "explain": "\"Ẹ̀rìn dín ní ogún\" = four less than twenty.",
+        "explainFr": "« Ẹ̀rìn dín ní ogún » = quatre de moins que vingt."
+      },
+      {
+        "id": "yo-k3c3-q13",
+        "type": "multiple-choice",
+        "question": "Kúnlé says \"ẹ̀tàdínlógún\". Which number?",
+        "questionFr": "Kúnlé dit « ẹ̀tàdínlógún ». Quel nombre ?",
+        "correctAnswer": "17",
+        "options": [
+          "17",
+          "13",
+          "3",
+          "23"
+        ],
+        "talk": {
+          "who": "obinna",
+          "line": "Ẹ̀tàdínlógún!",
+          "wave": true
+        }
+      },
+      {
+        "id": "yo-k3c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Seventeen\" in Yoruba",
+        "questionFr": "Écris « Dix-sept » en yoruba",
+        "correctAnswer": "Ẹ̀tàdínlógún",
+        "explain": "\"Ẹ̀tàdínlógún\" = Seventeen.",
+        "explainFr": "« Ẹ̀tàdínlógún » = Dix-sept."
+      },
+      {
+        "id": "yo-k3c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dix-huit » en yoruba ?",
+        "correctAnswer": "Èjìdínlógún",
+        "options": [
+          "Ogún",
+          "Ọ̀kàndínlógún",
+          "Èjìdínlógún",
+          "Ẹ̀rìndínlógún"
+        ],
+        "explain": "\"Èjì dín ní ogún\" = two less than twenty.",
+        "explainFr": "« Èjì dín ní ogún » = deux de moins que vingt."
+      },
+      {
+        "id": "yo-k3c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Yoruba?",
+        "questionFr": "Comment dit-on « Vingt » en yoruba ?",
+        "correctAnswer": "Ogún",
+        "options": [
+          "Ẹ̀rìndínlógún",
+          "Ẹ̀tàdínlógún",
+          "Ogún",
+          "Ẹ̀ẹ́dógún"
+        ],
+        "explain": "\"Ogún\" = Twenty.",
+        "explainFr": "« Ogún » = Vingt."
+      },
+      {
+        "id": "yo-k3c3-q17",
+        "type": "type-answer",
+        "question": "Type 20 in Yoruba.",
+        "questionFr": "Écris 20 en yoruba.",
+        "correctAnswer": "Ogún"
+      },
+      {
+        "id": "yo-k3c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dix-sept » en yoruba ?",
+        "correctAnswer": "Ẹ̀tàdínlógún",
+        "options": [
+          "Ẹ̀rìndínlógún",
+          "Ẹ̀tàdínlógún",
+          "Ogún",
+          "Ọ̀kàndínlógún"
+        ],
+        "explain": "\"Ẹ̀tàdínlógún\" = Seventeen.",
+        "explainFr": "« Ẹ̀tàdínlógún » = Dix-sept."
+      },
+      {
+        "id": "yo-k3c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Quinze » en yoruba ?",
+        "correctAnswer": "Ẹ̀ẹ́dógún",
+        "options": [
+          "Ẹ̀ẹ́dógún",
+          "Èjìdínlógún",
+          "Ẹ̀rìndínlógún",
+          "Ogún"
+        ],
+        "explain": "\"Ẹ̀ẹ́dógún\" = five taken from twenty: 15 counts DOWN from 20!",
+        "explainFr": "« Ẹ̀ẹ́dógún » = cinq ôtés de vingt : 15 compte À REBOURS depuis 20 !"
+      },
+      {
+        "id": "yo-k3c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dix-neuf » en yoruba ?",
+        "correctAnswer": "Ọ̀kàndínlógún",
+        "options": [
+          "Ẹ̀tàdínlógún",
+          "Ọ̀kàndínlógún",
+          "Ẹ̀ẹ́dógún",
+          "Ẹ̀rìndínlógún"
+        ],
+        "explain": "\"Ọ̀kàndínlógún\" = Nineteen.",
+        "explainFr": "« Ọ̀kàndínlógún » = Dix-neuf."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3c-4",
+    "stageId": "yoruba-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ọmọ ọdún mélòó? Age and birthdays",
+    "titleFr": "Ọmọ ọdún mélòó ? Âge et anniversaires",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3c4-q1",
+        "type": "multiple-choice",
+        "question": "Túndé asks you a question. What does he want to know?",
+        "questionFr": "Túndé te pose une question. Que veut-il savoir ?",
+        "correctAnswer": "How old you are",
+        "options": [
+          "How old you are",
+          "Your name",
+          "Where you live",
+          "What you want"
+        ],
+        "correctAnswerFr": "Ton âge",
+        "optionsFr": [
+          "Ton âge",
+          "Ton nom",
+          "Où tu habites",
+          "Ce que tu veux"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ọmọ ọdún mélòó ni ọ́?"
+        }
+      },
+      {
+        "id": "yo-k3c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ọdún\" mean?",
+        "questionFr": "Que veut dire « Ọdún » ?",
+        "correctAnswer": "Year",
+        "options": [
+          "Small, young",
+          "Elder, older",
+          "Year",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Année",
+        "optionsFr": [
+          "Petit, jeune",
+          "Ancien, plus âgé",
+          "Année",
+          "Quel âge as-tu ?"
+        ],
+        "explain": "\"Ọdún\" = Year.",
+        "explainFr": "« Ọdún » = Année."
+      },
+      {
+        "id": "yo-k3c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ọmọ ọdún mélòó ni ọ́?\" mean?",
+        "questionFr": "Que veut dire « Ọmọ ọdún mélòó ni ọ́? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "Happy birthday",
+          "How old are you?",
+          "Elder, older",
+          "Year"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Joyeux anniversaire",
+          "Quel âge as-tu ?",
+          "Ancien, plus âgé",
+          "Année"
+        ],
+        "explain": "\"Ọmọ ọdún mélòó ni ọ́?\" = a child of how many years are you?",
+        "explainFr": "« Ọmọ ọdún mélòó ni ọ́ ? » = tu es un enfant de combien d'années ?"
+      },
+      {
+        "id": "yo-k3c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ọjọ́ ìbí\" mean?",
+        "questionFr": "Que veut dire « Ọjọ́ ìbí » ?",
+        "correctAnswer": "Birthday",
+        "options": [
+          "Birthday",
+          "Happy birthday",
+          "Small, young",
+          "Elder, older"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Anniversaire",
+          "Joyeux anniversaire",
+          "Petit, jeune",
+          "Ancien, plus âgé"
+        ],
+        "explain": "\"Ọjọ́ ìbí\" = day of birth.",
+        "explainFr": "« Ọjọ́ ìbí » = jour de naissance."
+      },
+      {
+        "id": "yo-k3c4-q5",
+        "type": "multiple-choice",
+        "question": "You are ten. How do you answer?",
+        "questionFr": "Tu as dix ans. Comment réponds-tu ?",
+        "correctAnswer": "Ọmọ ọdún mẹ́wàá ni mí",
+        "options": [
+          "Ọmọ ọdún mẹ́wàá ni mí",
+          "Ọmọ ọdún mẹ́ta ni mí",
+          "Ọdún mẹ́wàá ni ìwé",
+          "Mẹ́wàá ni orúkọ mi"
+        ],
+        "explain": "\"Ọmọ ọdún mẹ́wàá ni mí\" = I am ten years old (a child of ten years).",
+        "explainFr": "« Ọmọ ọdún mẹ́wàá ni mí » = j'ai dix ans."
+      },
+      {
+        "id": "yo-k3c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ kú ọjọ́ ìbí\" mean?",
+        "questionFr": "Que veut dire « Ẹ kú ọjọ́ ìbí » ?",
+        "correctAnswer": "Happy birthday",
+        "options": [
+          "How old are you?",
+          "Elder, older",
+          "Birthday",
+          "Happy birthday"
+        ],
+        "correctAnswerFr": "Joyeux anniversaire",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Ancien, plus âgé",
+          "Anniversaire",
+          "Joyeux anniversaire"
+        ],
+        "explain": "\"Ẹ kú ọjọ́ ìbí\" = Happy birthday.",
+        "explainFr": "« Ẹ kú ọjọ́ ìbí » = Joyeux anniversaire."
+      },
+      {
+        "id": "yo-k3c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Àgbà\" mean?",
+        "questionFr": "Que veut dire « Àgbà » ?",
+        "correctAnswer": "Elder, older",
+        "options": [
+          "Elder, older",
+          "Small, young",
+          "Year",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Ancien, plus âgé",
+        "optionsFr": [
+          "Ancien, plus âgé",
+          "Petit, jeune",
+          "Année",
+          "Quel âge as-tu ?"
+        ],
+        "explain": "\"Àgbà\" = Elder, older.",
+        "explainFr": "« Àgbà » = Ancien, plus âgé."
+      },
+      {
+        "id": "yo-k3c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kékeré\" mean?",
+        "questionFr": "Que veut dire « Kékeré » ?",
+        "correctAnswer": "Small, young",
+        "options": [
+          "Happy birthday",
+          "Birthday",
+          "Small, young",
+          "Elder, older"
+        ],
+        "correctAnswerFr": "Petit, jeune",
+        "optionsFr": [
+          "Joyeux anniversaire",
+          "Anniversaire",
+          "Petit, jeune",
+          "Ancien, plus âgé"
+        ],
+        "explain": "\"Kékeré\" = Small, young.",
+        "explainFr": "« Kékeré » = Petit, jeune."
+      },
+      {
+        "id": "yo-k3c4-q9",
+        "type": "multiple-choice",
+        "question": "It is Bísí's birthday. What do you say?",
+        "questionFr": "C'est l'anniversaire de Bísí. Que lui dis-tu ?",
+        "correctAnswer": "Ẹ kú ọjọ́ ìbí!",
+        "options": [
+          "Ẹ kú ọjọ́ ìbí!",
+          "Ẹ kú alẹ́!",
+          "Pẹ̀lẹ́!",
+          "Ẹ má bínú!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Òní ni ọjọ́ ìbí mi!",
+          "wave": true,
+          "reply": "Ẹ ṣé!"
+        }
+      },
+      {
+        "id": "yo-k3c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy birthday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Joyeux anniversaire » en yoruba ?",
+        "correctAnswer": "Ẹ kú ọjọ́ ìbí",
+        "options": [
+          "Àgbà",
+          "Ọmọ ọdún mélòó ni ọ́?",
+          "Ẹ kú ọjọ́ ìbí",
+          "Ọdún"
+        ],
+        "explain": "\"Ẹ kú ọjọ́ ìbí\" = Happy birthday.",
+        "explainFr": "« Ẹ kú ọjọ́ ìbí » = Joyeux anniversaire."
+      },
+      {
+        "id": "yo-k3c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en yoruba ?",
+        "correctAnswer": "Ọmọ ọdún mélòó ni ọ́?",
+        "options": [
+          "Àgbà",
+          "Ọmọ ọdún mélòó ni ọ́?",
+          "Ọjọ́ ìbí",
+          "Ọdún"
+        ],
+        "explain": "\"Ọmọ ọdún mélòó ni ọ́?\" = a child of how many years are you?",
+        "explainFr": "« Ọmọ ọdún mélòó ni ọ́ ? » = tu es un enfant de combien d'années ?"
+      },
+      {
+        "id": "yo-k3c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small, young\" in Yoruba?",
+        "questionFr": "Comment dit-on « Petit, jeune » en yoruba ?",
+        "correctAnswer": "Kékeré",
+        "options": [
+          "Ẹ kú ọjọ́ ìbí",
+          "Ọjọ́ ìbí",
+          "Kékeré",
+          "Ọmọ ọdún mélòó ni ọ́?"
+        ],
+        "explain": "\"Kékeré\" = Small, young.",
+        "explainFr": "« Kékeré » = Petit, jeune."
+      },
+      {
+        "id": "yo-k3c4-q13",
+        "type": "multiple-choice",
+        "question": "Bísí is twelve: \"Ọmọ ọdún ___ ni mí.\"",
+        "questionFr": "Bísí a douze ans : « Ọmọ ọdún ___ ni mí. »",
+        "correctAnswer": "méjìlá",
+        "options": [
+          "méjìlá",
+          "mẹ́ta",
+          "ogún",
+          "mẹ́wàá"
+        ]
+      },
+      {
+        "id": "yo-k3c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Year\" in Yoruba?",
+        "questionFr": "Comment dit-on « Année » en yoruba ?",
+        "correctAnswer": "Ọdún",
+        "options": [
+          "Àgbà",
+          "Ọjọ́ ìbí",
+          "Ọmọ ọdún mélòó ni ọ́?",
+          "Ọdún"
+        ],
+        "explain": "\"Ọdún\" = Year.",
+        "explainFr": "« Ọdún » = Année."
+      },
+      {
+        "id": "yo-k3c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birthday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Anniversaire » en yoruba ?",
+        "correctAnswer": "Ọjọ́ ìbí",
+        "options": [
+          "Ọdún",
+          "Ẹ kú ọjọ́ ìbí",
+          "Àgbà",
+          "Ọjọ́ ìbí"
+        ],
+        "explain": "\"Ọjọ́ ìbí\" = day of birth.",
+        "explainFr": "« Ọjọ́ ìbí » = jour de naissance."
+      },
+      {
+        "id": "yo-k3c4-q16",
+        "type": "type-answer",
+        "question": "Type \"Birthday\" in Yoruba",
+        "questionFr": "Écris « Anniversaire » en yoruba",
+        "correctAnswer": "Ọjọ́ ìbí",
+        "explain": "\"Ọjọ́ ìbí\" = day of birth.",
+        "explainFr": "« Ọjọ́ ìbí » = jour de naissance."
+      },
+      {
+        "id": "yo-k3c4-q17",
+        "type": "multiple-choice",
+        "question": "Túndé asks: \"Ọjọ́ ìbí mi ni! Fún mi ní àgbàdo méje.\" Give the right number.",
+        "questionFr": "Túndé demande : « Ọjọ́ ìbí mi ni! Fún mi ní àgbàdo méje. » Donne le bon nombre.",
+        "correctAnswer": "7",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "explain": "Túndé's birthday treat: seven corn cobs.",
+        "explainFr": "Pour l'anniversaire de Túndé : sept épis.",
+        "act": {
+          "scene": "food",
+          "line": "Ọjọ́ ìbí mi ni! Fún mi ní àgbàdo méje.",
+          "npc": "ugo",
+          "count": "corn"
+        }
+      },
+      {
+        "id": "yo-k3c4-q18",
+        "type": "type-answer",
+        "question": "Type \"Year\" in Yoruba",
+        "questionFr": "Écris « Année » en yoruba",
+        "correctAnswer": "Ọdún",
+        "explain": "\"Ọdún\" = Year.",
+        "explainFr": "« Ọdún » = Année."
+      },
+      {
+        "id": "yo-k3c4-q19",
+        "type": "type-answer",
+        "question": "Type \"Elder, older\" in Yoruba",
+        "questionFr": "Écris « Ancien, plus âgé » en yoruba",
+        "correctAnswer": "Àgbà",
+        "explain": "\"Àgbà\" = Elder, older.",
+        "explainFr": "« Àgbà » = Ancien, plus âgé."
+      },
+      {
+        "id": "yo-k3c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Elder, older\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ancien, plus âgé » en yoruba ?",
+        "correctAnswer": "Àgbà",
+        "options": [
+          "Ẹ kú ọjọ́ ìbí",
+          "Ọjọ́ ìbí",
+          "Àgbà",
+          "Kékeré"
+        ],
+        "explain": "\"Àgbà\" = Elder, older.",
+        "explainFr": "« Àgbà » = Ancien, plus âgé."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3c-5",
+    "stageId": "yoruba-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the number chest",
+    "titleFr": "Révision : le coffre des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six (counting)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Six (compter) » en yoruba ?",
+        "correctAnswer": "Ẹ̀fà",
+        "options": [
+          "Àrún",
+          "Ẹ̀fà",
+          "Ẹ̀ta",
+          "Èjì"
+        ],
+        "explain": "\"Ẹ̀fà\" = Six (counting).",
+        "explainFr": "« Ẹ̀fà » = Six (compter)."
+      },
+      {
+        "id": "yo-k3c5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kékeré\" mean?",
+        "questionFr": "Que veut dire « Kékeré » ?",
+        "correctAnswer": "Small, young",
+        "options": [
+          "Happy birthday",
+          "Birthday",
+          "Small, young",
+          "Elder, older"
+        ],
+        "correctAnswerFr": "Petit, jeune",
+        "optionsFr": [
+          "Joyeux anniversaire",
+          "Anniversaire",
+          "Petit, jeune",
+          "Ancien, plus âgé"
+        ],
+        "explain": "\"Kékeré\" = Small, young.",
+        "explainFr": "« Kékeré » = Petit, jeune."
+      },
+      {
+        "id": "yo-k3c5-q3",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"Fún mi ní àgbàdo márùn-ún.\" Give the right number.",
+        "questionFr": "Bísí demande : « Fún mi ní àgbàdo márùn-ún. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "With things it is \"márùn-ún\", counting aloud \"àrún\".",
+        "explainFr": "Avec les choses c'est « márùn-ún », en comptant « àrún ».",
+        "act": {
+          "scene": "food",
+          "line": "Fún mi ní àgbàdo márùn-ún.",
+          "npc": "woman",
+          "count": "corn"
+        }
+      },
+      {
+        "id": "yo-k3c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small, young\" in Yoruba?",
+        "questionFr": "Comment dit-on « Petit, jeune » en yoruba ?",
+        "correctAnswer": "Kékeré",
+        "options": [
+          "Ẹ kú ọjọ́ ìbí",
+          "Ọjọ́ ìbí",
+          "Kékeré",
+          "Ọmọ ọdún mélòó ni ọ́?"
+        ],
+        "explain": "\"Kékeré\" = Small, young.",
+        "explainFr": "« Kékeré » = Petit, jeune."
+      },
+      {
+        "id": "yo-k3c5-q5",
+        "type": "type-answer",
+        "question": "Type 20 in Yoruba.",
+        "questionFr": "Écris 20 en yoruba.",
+        "correctAnswer": "Ogún"
+      },
+      {
+        "id": "yo-k3c5-q6",
+        "type": "multiple-choice",
+        "question": "Túndé asks: \"Ọjọ́ ìbí mi ni! Fún mi ní àgbàdo méje.\" Give the right number.",
+        "questionFr": "Túndé demande : « Ọjọ́ ìbí mi ni! Fún mi ní àgbàdo méje. » Donne le bon nombre.",
+        "correctAnswer": "7",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "explain": "Túndé's birthday treat: seven corn cobs.",
+        "explainFr": "Pour l'anniversaire de Túndé : sept épis.",
+        "act": {
+          "scene": "food",
+          "line": "Ọjọ́ ìbí mi ni! Fún mi ní àgbàdo méje.",
+          "npc": "ugo",
+          "count": "corn"
+        }
+      },
+      {
+        "id": "yo-k3c5-q7",
+        "type": "multiple-choice",
+        "question": "So what is \"ọ̀kàndínlógún\"?",
+        "questionFr": "Alors, que veut dire « ọ̀kàndínlógún » ?",
+        "correctAnswer": "19",
+        "options": [
+          "19",
+          "11",
+          "21",
+          "9"
+        ],
+        "explain": "One less than twenty = 19.",
+        "explainFr": "Un de moins que vingt = 19."
+      },
+      {
+        "id": "yo-k3c5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Èjìdínlógún\" mean?",
+        "questionFr": "Que veut dire « Èjìdínlógún » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Eighteen",
+          "Sixteen",
+          "Seventeen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Dix-huit",
+          "Seize",
+          "Dix-sept",
+          "Vingt"
+        ],
+        "explain": "\"Èjì dín ní ogún\" = two less than twenty.",
+        "explainFr": "« Èjì dín ní ogún » = deux de moins que vingt."
+      },
+      {
+        "id": "yo-k3c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Treize » en yoruba ?",
+        "correctAnswer": "Ẹ̀tàlá",
+        "options": [
+          "Èjìlá",
+          "Ẹ̀tàlá",
+          "Ẹ̀rìnlá",
+          "Ọ̀kanlá"
+        ],
+        "explain": "\"Ẹ̀tàlá\" = Thirteen.",
+        "explainFr": "« Ẹ̀tàlá » = Treize."
+      },
+      {
+        "id": "yo-k3c5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ọdún\" mean?",
+        "questionFr": "Que veut dire « Ọdún » ?",
+        "correctAnswer": "Year",
+        "options": [
+          "Small, young",
+          "Elder, older",
+          "Year",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Année",
+        "optionsFr": [
+          "Petit, jeune",
+          "Ancien, plus âgé",
+          "Année",
+          "Quel âge as-tu ?"
+        ],
+        "explain": "\"Ọdún\" = Year.",
+        "explainFr": "« Ọdún » = Année."
+      },
+      {
+        "id": "yo-k3c5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀kan\" mean?",
+        "questionFr": "Que veut dire « Ọ̀kan » ?",
+        "correctAnswer": "One (counting)",
+        "options": [
+          "One (counting)",
+          "Three (counting)",
+          "Five (counting)",
+          "Ten (counting)"
+        ],
+        "correctAnswerFr": "Un (compter)",
+        "optionsFr": [
+          "Un (compter)",
+          "Trois (compter)",
+          "Cinq (compter)",
+          "Dix (compter)"
+        ],
+        "explain": "Counting out loud uses these forms: ọ̀kan, èjì, ẹ̀ta... With things: iṣu kan, iṣu méjì.",
+        "explainFr": "Pour compter à voix haute : ọ̀kan, èjì, ẹ̀ta... Avec des choses : iṣu kan, iṣu méjì."
+      },
+      {
+        "id": "yo-k3c5-q12",
+        "type": "type-answer",
+        "question": "Type \"One (counting)\" in Yoruba",
+        "questionFr": "Écris « Un (compter) » en yoruba",
+        "correctAnswer": "Ọ̀kan",
+        "explain": "Counting out loud uses these forms: ọ̀kan, èjì, ẹ̀ta... With things: iṣu kan, iṣu méjì.",
+        "explainFr": "Pour compter à voix haute : ọ̀kan, èjì, ẹ̀ta... Avec des choses : iṣu kan, iṣu méjì."
+      },
+      {
+        "id": "yo-k3c5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"One (counting)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Un (compter) » en yoruba ?",
+        "correctAnswer": "Ọ̀kan",
+        "options": [
+          "Ẹ̀wá",
+          "Èjì",
+          "Ẹ̀fà",
+          "Ọ̀kan"
+        ],
+        "explain": "Counting out loud uses these forms: ọ̀kan, èjì, ẹ̀ta... With things: iṣu kan, iṣu méjì.",
+        "explainFr": "Pour compter à voix haute : ọ̀kan, èjì, ẹ̀ta... Avec des choses : iṣu kan, iṣu méjì."
+      },
+      {
+        "id": "yo-k3c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Seize » en yoruba ?",
+        "correctAnswer": "Ẹ̀rìndínlógún",
+        "options": [
+          "Ẹ̀ẹ́dógún",
+          "Ẹ̀rìndínlógún",
+          "Èjìdínlógún",
+          "Ogún"
+        ],
+        "explain": "\"Ẹ̀rìn dín ní ogún\" = four less than twenty.",
+        "explainFr": "« Ẹ̀rìn dín ní ogún » = quatre de moins que vingt."
+      },
+      {
+        "id": "yo-k3c5-q15",
+        "type": "multiple-choice",
+        "question": "What is \"ẹ̀rìnlá\"?",
+        "questionFr": "Que veut dire « ẹ̀rìnlá » ?",
+        "correctAnswer": "14",
+        "options": [
+          "14",
+          "4",
+          "40",
+          "13"
+        ]
+      },
+      {
+        "id": "yo-k3c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀tàdínlógún\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀tàdínlógún » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Eighteen",
+          "Fifteen",
+          "Nineteen",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Dix-huit",
+          "Quinze",
+          "Dix-neuf",
+          "Dix-sept"
+        ],
+        "explain": "\"Ẹ̀tàdínlógún\" = Seventeen.",
+        "explainFr": "« Ẹ̀tàdínlógún » = Dix-sept."
+      },
+      {
+        "id": "yo-k3c5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Onze (objets) » en yoruba ?",
+        "correctAnswer": "Mọ́kànlá",
+        "options": [
+          "Ọ̀kanlá",
+          "Èjìlá",
+          "Méjìlá",
+          "Mọ́kànlá"
+        ],
+        "explain": "\"Mọ́kànlá\" = Eleven (things).",
+        "explainFr": "« Mọ́kànlá » = Onze (objets)."
+      },
+      {
+        "id": "yo-k3c5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twelve (things)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Douze (objets) » en yoruba ?",
+        "correctAnswer": "Méjìlá",
+        "options": [
+          "Ẹ̀rìnlá",
+          "Mọ́kànlá",
+          "Méjìlá",
+          "Ọ̀kanlá"
+        ],
+        "explain": "\"Méjìlá\" = Twelve (things).",
+        "explainFr": "« Méjìlá » = Douze (objets)."
+      },
+      {
+        "id": "yo-k3c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Elder, older\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ancien, plus âgé » en yoruba ?",
+        "correctAnswer": "Àgbà",
+        "options": [
+          "Ẹ kú ọjọ́ ìbí",
+          "Ọjọ́ ìbí",
+          "Àgbà",
+          "Kékeré"
+        ],
+        "explain": "\"Àgbà\" = Elder, older.",
+        "explainFr": "« Àgbà » = Ancien, plus âgé."
+      },
+      {
+        "id": "yo-k3c5-q20",
+        "type": "type-answer",
+        "question": "Type \"Twelve\" in Yoruba",
+        "questionFr": "Écris « Douze » en yoruba",
+        "correctAnswer": "Èjìlá",
+        "explain": "\"Èjìlá\" = Twelve.",
+        "explainFr": "« Èjìlá » = Douze."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3c-6",
+    "stageId": "yoruba-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ọjọ́ ìbí: a birthday",
+    "titleFr": "Ọjọ́ ìbí : un anniversaire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3c6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ẹ dìde, kí ẹ ka ọ̀kan dé ogún.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ẹ dìde, kí ẹ ka ọ̀kan dé ogún. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Ka ... dé\" = count ... to. Stand up and count to twenty!",
+        "explainFr": "« Ka ... dé » = compter ... jusqu'à. Lève-toi et compte jusqu'à vingt !",
+        "act": {
+          "scene": "school",
+          "line": "Ẹ dìde, kí ẹ ka ọ̀kan dé ogún."
+        }
+      },
+      {
+        "id": "yo-k3c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birthday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Anniversaire » en yoruba ?",
+        "correctAnswer": "Ọjọ́ ìbí",
+        "options": [
+          "Ọdún",
+          "Ẹ kú ọjọ́ ìbí",
+          "Àgbà",
+          "Ọjọ́ ìbí"
+        ],
+        "explain": "\"Ọjọ́ ìbí\" = day of birth.",
+        "explainFr": "« Ọjọ́ ìbí » = jour de naissance."
+      },
+      {
+        "id": "yo-k3c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ kú ọjọ́ ìbí\" mean?",
+        "questionFr": "Que veut dire « Ẹ kú ọjọ́ ìbí » ?",
+        "correctAnswer": "Happy birthday",
+        "options": [
+          "How old are you?",
+          "Elder, older",
+          "Birthday",
+          "Happy birthday"
+        ],
+        "correctAnswerFr": "Joyeux anniversaire",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Ancien, plus âgé",
+          "Anniversaire",
+          "Joyeux anniversaire"
+        ],
+        "explain": "\"Ẹ kú ọjọ́ ìbí\" = Happy birthday.",
+        "explainFr": "« Ẹ kú ọjọ́ ìbí » = Joyeux anniversaire."
+      },
+      {
+        "id": "yo-k3c6-q4",
+        "type": "multiple-choice",
+        "question": "Count on: ẹ̀rìnlá, ẹ̀ẹ́dógún, ...",
+        "questionFr": "Continue : ẹ̀rìnlá, ẹ̀ẹ́dógún, ...",
+        "correctAnswer": "Ẹ̀rìndínlógún",
+        "options": [
+          "Ẹ̀rìndínlógún",
+          "Ẹ̀tàlá",
+          "Ogún",
+          "Ẹ̀fà"
+        ]
+      },
+      {
+        "id": "yo-k3c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀tàdínlógún\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀tàdínlógún » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Eighteen",
+          "Fifteen",
+          "Nineteen",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Dix-huit",
+          "Quinze",
+          "Dix-neuf",
+          "Dix-sept"
+        ],
+        "explain": "\"Ẹ̀tàdínlógún\" = Seventeen.",
+        "explainFr": "« Ẹ̀tàdínlógún » = Dix-sept."
+      },
+      {
+        "id": "yo-k3c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dix-neuf » en yoruba ?",
+        "correctAnswer": "Ọ̀kàndínlógún",
+        "options": [
+          "Ẹ̀tàdínlógún",
+          "Ọ̀kàndínlógún",
+          "Ẹ̀ẹ́dógún",
+          "Ẹ̀rìndínlógún"
+        ],
+        "explain": "\"Ọ̀kàndínlógún\" = Nineteen.",
+        "explainFr": "« Ọ̀kàndínlógún » = Dix-neuf."
+      },
+      {
+        "id": "yo-k3c6-q7",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"Fún mi ní ọ̀gẹ̀dẹ̀ mẹ́sàn-án.\" Give the right number.",
+        "questionFr": "Bísí demande : « Fún mi ní ọ̀gẹ̀dẹ̀ mẹ́sàn-án. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Mẹ́sàn-án\" = nine.",
+        "explainFr": "« Mẹ́sàn-án » = neuf.",
+        "act": {
+          "scene": "food",
+          "line": "Fún mi ní ọ̀gẹ̀dẹ̀ mẹ́sàn-án.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "yo-k3c6-q8",
+        "type": "type-answer",
+        "question": "Type \"One (counting)\" in Yoruba",
+        "questionFr": "Écris « Un (compter) » en yoruba",
+        "correctAnswer": "Ọ̀kan",
+        "explain": "Counting out loud uses these forms: ọ̀kan, èjì, ẹ̀ta... With things: iṣu kan, iṣu méjì.",
+        "explainFr": "Pour compter à voix haute : ọ̀kan, èjì, ẹ̀ta... Avec des choses : iṣu kan, iṣu méjì."
+      },
+      {
+        "id": "yo-k3c6-q9",
+        "type": "multiple-choice",
+        "question": "In Yoruba, 18 is \"èjìdínlógún\". What does it really say?",
+        "questionFr": "En yoruba, 18 se dit « èjìdínlógún ». Que dit ce mot ?",
+        "correctAnswer": "Two less than twenty",
+        "options": [
+          "Two less than twenty",
+          "Ten plus eight",
+          "Eight tens",
+          "Two times nine"
+        ],
+        "correctAnswerFr": "Deux de moins que vingt",
+        "optionsFr": [
+          "Deux de moins que vingt",
+          "Dix plus huit",
+          "Huit dizaines",
+          "Deux fois neuf"
+        ],
+        "explain": "From 15 to 19, Yoruba counts BACK from twenty: dín = less, lógún = from twenty.",
+        "explainFr": "De 15 à 19, le yoruba compte DEPUIS vingt : dín = moins, lógún = de vingt."
+      },
+      {
+        "id": "yo-k3c6-q10",
+        "type": "multiple-choice",
+        "question": "Túndé's grandmother asks his age: he is 15. What does he say?",
+        "questionFr": "La grand-mère de Túndé demande son âge : il a 15 ans. Que dit-il ?",
+        "correctAnswer": "Ọmọ ọdún mẹ́ẹ̀ẹ́dógún ni mí",
+        "options": [
+          "Ọmọ ọdún mẹ́ẹ̀ẹ́dógún ni mí",
+          "Ọmọ ọdún márùn-ún ni mí",
+          "Ọmọ ọdún ogún ni mí",
+          "Ọmọ ọdún mẹ́wàá ni mí"
+        ],
+        "explain": "15 with things = mẹ́ẹ̀ẹ́dógún.",
+        "explainFr": "15 avec les choses = mẹ́ẹ̀ẹ́dógún."
+      },
+      {
+        "id": "yo-k3c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Èjìlá\" mean?",
+        "questionFr": "Que veut dire « Èjìlá » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Eleven",
+          "Fourteen",
+          "Thirteen",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Onze",
+          "Quatorze",
+          "Treize",
+          "Douze"
+        ],
+        "explain": "\"Èjìlá\" = Twelve.",
+        "explainFr": "« Èjìlá » = Douze."
+      },
+      {
+        "id": "yo-k3c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dix-huit » en yoruba ?",
+        "correctAnswer": "Èjìdínlógún",
+        "options": [
+          "Ogún",
+          "Ọ̀kàndínlógún",
+          "Èjìdínlógún",
+          "Ẹ̀rìndínlógún"
+        ],
+        "explain": "\"Èjì dín ní ogún\" = two less than twenty.",
+        "explainFr": "« Èjì dín ní ogún » = deux de moins que vingt."
+      },
+      {
+        "id": "yo-k3c6-q13",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí asks: \"Ata mẹ́wàá, ẹ jọ̀ọ́.\" Give the right number.",
+        "questionFr": "Olóyè Àjàyí demande : « Ata mẹ́wàá, ẹ jọ̀ọ́. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten peppers.",
+        "explainFr": "Dix piments.",
+        "act": {
+          "scene": "food",
+          "line": "Ata mẹ́wàá, ẹ jọ̀ọ́.",
+          "npc": "elder",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "yo-k3c6-q14",
+        "type": "multiple-choice",
+        "question": "Count on from ten: ẹ̀wá, ọ̀kanlá, èjìlá...",
+        "questionFr": "Continue après dix : ẹ̀wá, ọ̀kanlá, èjìlá...",
+        "correctAnswer": "Ẹ̀tàlá",
+        "options": [
+          "Ẹ̀tàlá",
+          "Ẹ̀ta",
+          "Ẹ̀rìnlá",
+          "Ogún"
+        ]
+      },
+      {
+        "id": "yo-k3c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Kékeré\" mean?",
+        "questionFr": "Que veut dire « Kékeré » ?",
+        "correctAnswer": "Small, young",
+        "options": [
+          "Happy birthday",
+          "Birthday",
+          "Small, young",
+          "Elder, older"
+        ],
+        "correctAnswerFr": "Petit, jeune",
+        "optionsFr": [
+          "Joyeux anniversaire",
+          "Anniversaire",
+          "Petit, jeune",
+          "Ancien, plus âgé"
+        ],
+        "explain": "\"Kékeré\" = Small, young.",
+        "explainFr": "« Kékeré » = Petit, jeune."
+      },
+      {
+        "id": "yo-k3c6-q16",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"A jẹ́ mẹ́fà lónìí. Gbé àwo mẹ́fà wá.\" Give the right number.",
+        "questionFr": "Bísí demande : « A jẹ́ mẹ́fà lónìí. Gbé àwo mẹ́fà wá. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six people for the birthday dinner.",
+        "explainFr": "Six personnes pour le dîner d'anniversaire.",
+        "act": {
+          "scene": "kitchen",
+          "line": "A jẹ́ mẹ́fà lónìí. Gbé àwo mẹ́fà wá.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "yo-k3c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ọjọ́ ìbí\" mean?",
+        "questionFr": "Que veut dire « Ọjọ́ ìbí » ?",
+        "correctAnswer": "Birthday",
+        "options": [
+          "Birthday",
+          "Happy birthday",
+          "Small, young",
+          "Elder, older"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Anniversaire",
+          "Joyeux anniversaire",
+          "Petit, jeune",
+          "Ancien, plus âgé"
+        ],
+        "explain": "\"Ọjọ́ ìbí\" = day of birth.",
+        "explainFr": "« Ọjọ́ ìbí » = jour de naissance."
+      },
+      {
+        "id": "yo-k3c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀fà\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀fà » ?",
+        "correctAnswer": "Six (counting)",
+        "options": [
+          "Six (counting)",
+          "Three (counting)",
+          "Five (counting)",
+          "Ten (counting)"
+        ],
+        "correctAnswerFr": "Six (compter)",
+        "optionsFr": [
+          "Six (compter)",
+          "Trois (compter)",
+          "Cinq (compter)",
+          "Dix (compter)"
+        ],
+        "explain": "\"Ẹ̀fà\" = Six (counting).",
+        "explainFr": "« Ẹ̀fà » = Six (compter)."
+      },
+      {
+        "id": "yo-k3c6-q19",
+        "type": "multiple-choice",
+        "question": "Everyone sings for Bísí. What do they say?",
+        "questionFr": "Tout le monde chante pour Bísí. Que disent-ils ?",
+        "correctAnswer": "Ẹ kú ọjọ́ ìbí!",
+        "options": [
+          "Ẹ kú ọjọ́ ìbí!",
+          "Ẹ kú àárọ̀!",
+          "Ó dàbọ̀!",
+          "Kò yé mi!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ẹ ṣé o!",
+          "wave": true
+        }
+      },
+      {
+        "id": "yo-k3c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ogún\" mean?",
+        "questionFr": "Que veut dire « Ogún » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Twenty",
+          "Sixteen",
+          "Eighteen",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Vingt",
+          "Seize",
+          "Dix-huit",
+          "Quinze"
+        ],
+        "explain": "\"Ogún\" = Twenty.",
+        "explainFr": "« Ogún » = Vingt."
+      }
+    ]
+  },
+  {
+    "id": "yo-k3c-7",
+    "stageId": "yoruba-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò ìṣirò: the number test",
+    "titleFr": "Ìdánwò ìṣirò : l'épreuve des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k3c7-q1",
+        "type": "multiple-choice",
+        "question": "The number test. The teacher writes 18. What is it?",
+        "questionFr": "L'épreuve des nombres. L'enseignante écrit 18. Comment le dit-on ?",
+        "correctAnswer": "Èjìdínlógún",
+        "options": [
+          "Èjìdínlógún",
+          "Ẹ̀jọ",
+          "Ẹ̀tàdínlógún",
+          "Èjìlá"
+        ],
+        "explain": "Two less than twenty.",
+        "explainFr": "Deux de moins que vingt.",
+        "talk": {
+          "who": "ada",
+          "line": "Kí ni èyí?",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k3c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ogún\" mean?",
+        "questionFr": "Que veut dire « Ogún » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Twenty",
+          "Sixteen",
+          "Eighteen",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Vingt",
+          "Seize",
+          "Dix-huit",
+          "Quinze"
+        ],
+        "explain": "\"Ogún\" = Twenty.",
+        "explainFr": "« Ogún » = Vingt."
+      },
+      {
+        "id": "yo-k3c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five (counting)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cinq (compter) » en yoruba ?",
+        "correctAnswer": "Àrún",
+        "options": [
+          "Ẹ̀fà",
+          "Àrún",
+          "Ọ̀kan",
+          "Ẹ̀ta"
+        ],
+        "explain": "\"Àrún\" = Five (counting).",
+        "explainFr": "« Àrún » = Cinq (compter)."
+      },
+      {
+        "id": "yo-k3c7-m3",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ẹ dìde, kí ẹ ka ọ̀kan dé ogún.\"",
+        "questionFr": "Fais ce que dit l'enseignante : « Ẹ dìde, kí ẹ ka ọ̀kan dé ogún. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Ka ... dé\" = count ... to. Stand up and count to twenty!",
+        "explainFr": "« Ka ... dé » = compter ... jusqu'à. Lève-toi et compte jusqu'à vingt !",
+        "act": {
+          "scene": "school",
+          "line": "Ẹ dìde, kí ẹ ka ọ̀kan dé ogún."
+        }
+      },
+      {
+        "id": "yo-k3c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Àgbà\" mean?",
+        "questionFr": "Que veut dire « Àgbà » ?",
+        "correctAnswer": "Elder, older",
+        "options": [
+          "Elder, older",
+          "Small, young",
+          "Year",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Ancien, plus âgé",
+        "optionsFr": [
+          "Ancien, plus âgé",
+          "Petit, jeune",
+          "Année",
+          "Quel âge as-tu ?"
+        ],
+        "explain": "\"Àgbà\" = Elder, older.",
+        "explainFr": "« Àgbà » = Ancien, plus âgé."
+      },
+      {
+        "id": "yo-k3c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dix-neuf » en yoruba ?",
+        "correctAnswer": "Ọ̀kàndínlógún",
+        "options": [
+          "Ẹ̀tàdínlógún",
+          "Ọ̀kàndínlógún",
+          "Ẹ̀ẹ́dógún",
+          "Ẹ̀rìndínlógún"
+        ],
+        "explain": "\"Ọ̀kàndínlógún\" = Nineteen.",
+        "explainFr": "« Ọ̀kàndínlógún » = Dix-neuf."
+      },
+      {
+        "id": "yo-k3c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fourteen\" in Yoruba?",
+        "questionFr": "Comment dit-on « Quatorze » en yoruba ?",
+        "correctAnswer": "Ẹ̀rìnlá",
+        "options": [
+          "Méjìlá",
+          "Èjìlá",
+          "Ẹ̀rìnlá",
+          "Ọ̀kanlá"
+        ],
+        "explain": "\"Ẹ̀rìnlá\" = Fourteen.",
+        "explainFr": "« Ẹ̀rìnlá » = Quatorze."
+      },
+      {
+        "id": "yo-k3c7-m7",
+        "type": "multiple-choice",
+        "question": "What is \"ẹ̀rìnlá\"?",
+        "questionFr": "Que veut dire « ẹ̀rìnlá » ?",
+        "correctAnswer": "14",
+        "options": [
+          "14",
+          "4",
+          "40",
+          "13"
+        ]
+      },
+      {
+        "id": "yo-k3c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ kú ọjọ́ ìbí\" mean?",
+        "questionFr": "Que veut dire « Ẹ kú ọjọ́ ìbí » ?",
+        "correctAnswer": "Happy birthday",
+        "options": [
+          "How old are you?",
+          "Elder, older",
+          "Birthday",
+          "Happy birthday"
+        ],
+        "correctAnswerFr": "Joyeux anniversaire",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Ancien, plus âgé",
+          "Anniversaire",
+          "Joyeux anniversaire"
+        ],
+        "explain": "\"Ẹ kú ọjọ́ ìbí\" = Happy birthday.",
+        "explainFr": "« Ẹ kú ọjọ́ ìbí » = Joyeux anniversaire."
+      },
+      {
+        "id": "yo-k3c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Èjìdínlógún\" mean?",
+        "questionFr": "Que veut dire « Èjìdínlógún » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Eighteen",
+          "Sixteen",
+          "Seventeen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Dix-huit",
+          "Seize",
+          "Dix-sept",
+          "Vingt"
+        ],
+        "explain": "\"Èjì dín ní ogún\" = two less than twenty.",
+        "explainFr": "« Èjì dín ní ogún » = deux de moins que vingt."
+      },
+      {
+        "id": "yo-k3c7-m10",
+        "type": "type-answer",
+        "question": "Type \"Elder, older\" in Yoruba",
+        "questionFr": "Écris « Ancien, plus âgé » en yoruba",
+        "correctAnswer": "Àgbà",
+        "explain": "\"Àgbà\" = Elder, older.",
+        "explainFr": "« Àgbà » = Ancien, plus âgé."
+      },
+      {
+        "id": "yo-k3c7-m11",
+        "type": "type-answer",
+        "question": "Type 20 in Yoruba.",
+        "questionFr": "Écris 20 en yoruba.",
+        "correctAnswer": "Ogún"
+      },
+      {
+        "id": "yo-k3c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Èjì\" mean?",
+        "questionFr": "Que veut dire « Èjì » ?",
+        "correctAnswer": "Two (counting)",
+        "options": [
+          "Three (counting)",
+          "Two (counting)",
+          "Ten (counting)",
+          "Six (counting)"
+        ],
+        "correctAnswerFr": "Deux (compter)",
+        "optionsFr": [
+          "Trois (compter)",
+          "Deux (compter)",
+          "Dix (compter)",
+          "Six (compter)"
+        ],
+        "explain": "\"Èjì\" = Two (counting).",
+        "explainFr": "« Èjì » = Deux (compter)."
+      },
+      {
+        "id": "yo-k3c7-m13",
+        "type": "type-answer",
+        "question": "Type \"One (counting)\" in Yoruba",
+        "questionFr": "Écris « Un (compter) » en yoruba",
+        "correctAnswer": "Ọ̀kan",
+        "explain": "Counting out loud uses these forms: ọ̀kan, èjì, ẹ̀ta... With things: iṣu kan, iṣu méjì.",
+        "explainFr": "Pour compter à voix haute : ọ̀kan, èjì, ẹ̀ta... Avec des choses : iṣu kan, iṣu méjì."
+      },
+      {
+        "id": "yo-k3c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy birthday\" in Yoruba?",
+        "questionFr": "Comment dit-on « Joyeux anniversaire » en yoruba ?",
+        "correctAnswer": "Ẹ kú ọjọ́ ìbí",
+        "options": [
+          "Àgbà",
+          "Ọmọ ọdún mélòó ni ọ́?",
+          "Ẹ kú ọjọ́ ìbí",
+          "Ọdún"
+        ],
+        "explain": "\"Ẹ kú ọjọ́ ìbí\" = Happy birthday.",
+        "explainFr": "« Ẹ kú ọjọ́ ìbí » = Joyeux anniversaire."
+      },
+      {
+        "id": "yo-k3c7-m15",
+        "type": "multiple-choice",
+        "question": "11 to 14 add to ten with \"-lá\". What is 12 when counting?",
+        "questionFr": "11 à 14 ajoutent à dix avec « -lá ». Comment dit-on 12 en comptant ?",
+        "correctAnswer": "Èjìlá",
+        "options": [
+          "Èjìlá",
+          "Ẹ̀tàlá",
+          "Ọ̀kanlá",
+          "Ẹ̀rìnlá"
+        ],
+        "explain": "Èjì (two) + lá = èjìlá, 12.",
+        "explainFr": "Èjì (deux) + lá = èjìlá, 12."
+      },
+      {
+        "id": "yo-k3c7-m16",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"Fún mi ní ọ̀gẹ̀dẹ̀ mẹ́sàn-án.\" Give the right number.",
+        "questionFr": "Bísí demande : « Fún mi ní ọ̀gẹ̀dẹ̀ mẹ́sàn-án. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Mẹ́sàn-án\" = nine.",
+        "explainFr": "« Mẹ́sàn-án » = neuf.",
+        "act": {
+          "scene": "food",
+          "line": "Fún mi ní ọ̀gẹ̀dẹ̀ mẹ́sàn-án.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "yo-k3c7-m17",
+        "type": "multiple-choice",
+        "question": "Count on from ten: ẹ̀wá, ọ̀kanlá, èjìlá...",
+        "questionFr": "Continue après dix : ẹ̀wá, ọ̀kanlá, èjìlá...",
+        "correctAnswer": "Ẹ̀tàlá",
+        "options": [
+          "Ẹ̀tàlá",
+          "Ẹ̀ta",
+          "Ẹ̀rìnlá",
+          "Ogún"
+        ]
+      },
+      {
+        "id": "yo-k3c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀rin\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀rin » ?",
+        "correctAnswer": "Four (counting)",
+        "options": [
+          "Four (counting)",
+          "One (counting)",
+          "Five (counting)",
+          "Six (counting)"
+        ],
+        "correctAnswerFr": "Quatre (compter)",
+        "optionsFr": [
+          "Quatre (compter)",
+          "Un (compter)",
+          "Cinq (compter)",
+          "Six (compter)"
+        ],
+        "explain": "\"Ẹ̀rin\" = Four (counting).",
+        "explainFr": "« Ẹ̀rin » = Quatre (compter)."
+      },
+      {
+        "id": "yo-k3c7-q20",
+        "type": "multiple-choice",
+        "question": "She says \"O mọ ìṣirò!\" What do you know?",
+        "questionFr": "Elle dit « O mọ ìṣirò ! » Que sais-tu ?",
+        "correctAnswer": "Numbers, maths",
+        "options": [
+          "Numbers, maths",
+          "Proverbs",
+          "Cooking",
+          "Dancing"
+        ],
+        "correctAnswerFr": "Les nombres, les maths",
+        "optionsFr": [
+          "Les nombres, les maths",
+          "Les proverbes",
+          "La cuisine",
+          "La danse"
+        ],
+        "explain": "\"Ìṣirò\" = counting, maths.",
+        "explainFr": "« Ìṣirò » = le calcul, les maths.",
+        "talk": {
+          "who": "ada",
+          "line": "O mọ ìṣirò!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-3
   // <<< new course end
   // (old 'Basic Greetings', 'Please & Thank You', 'Apologies & Forgiveness', 'Welcome & Hospitality', 'Making Polite Requests'
   //  and 'Polite Speech Review' removed 12/11: the new stages 1-2 teach them; git history has them)

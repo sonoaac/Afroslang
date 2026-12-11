@@ -172,7 +172,7 @@ export function ActScene({ exercise, english, answered, correct, onPick }: Props
         {/* chalk on the board */}
         <div className={`as-board as-board--${board}`} style={{ left: `${W.x0}%`, top: `${W.y0}%`, width: `${W.x1 - W.x0}%`, height: `${W.y1 - W.y0}%` }} aria-hidden="true">
           {board === 'name' ? <span className="as-chalk as-chalk--name">{myName}</span>
-            : board !== 'clean' && <span className="as-chalk" style={board === 'wiping' ? { clipPath: `inset(0 0 0 ${wipeX ? 55 : 20}%)` } : undefined}>a e i ị o ọ u ụ<br />Ndewo!</span>}
+            : board !== 'clean' && <span className="as-chalk" style={board === 'wiping' ? { clipPath: `inset(0 0 0 ${wipeX ? 55 : 20}%)` } : undefined}>{pack.chalk[0]}<br />{pack.chalk[1]}</span>}
           {pointing && <span className="as-ring" />}
         </div>
 
