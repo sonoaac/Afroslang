@@ -1,7 +1,7 @@
 /* the stall on the village path */
 .ms { position: absolute; z-index: 3; display: flex; flex-direction: column; align-items: center; background: none; border: none; padding: 0; cursor: pointer; }
 .ms-art { position: relative; display: block; width: 132px; height: 132px; filter: drop-shadow(0 4px 0 rgba(74, 40, 20, 0.3)); }
-.ms-art img { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+.ms-art img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .ms-art .ms-trader { position: absolute; left: 50%; top: 13%; transform: translateX(-50%); }
 .ms-art img:last-child { z-index: 2; }
 .ms:hover .ms-art, .ms:focus-visible .ms-art { transform: translateY(-2px); }

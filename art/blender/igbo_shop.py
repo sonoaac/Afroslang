@@ -8,7 +8,6 @@
 # + src/features/lessons/art/act_shop.json: tap boxes, stands, the customer's spot, drop places, draw depths.
 #
 #   blender -b -P art/blender/igbo_shop.py -- <out_dir> <percent> <json_path>
-#   then: python art/pixelize.py igbo/shop/
 import sys, os, math, json, random
 
 HERE = os.path.dirname(os.path.abspath(__file__))

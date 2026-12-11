@@ -46,7 +46,7 @@ export function QuestsSheet({ languageId, en, streak, onClose, onBonusXp }: {
                 <button className={`gs-chest${popped === q.id ? ' vs-shake' : ''}`} disabled={!done}
                   onClick={() => { const xp = claimQuest(languageId, q.id); if (xp) { sfxChest(); setPopped(q.id); onBonusXp?.(xp); } }}
                   aria-label={en ? `Open: +${q.xp} XP` : `Ouvrir : +${q.xp} XP`}>
-                  <img src={`/world/igbo-px/items/akpati${done ? '' : ''}.png`} alt="" />
+                  <img src={`/world/igbo/items/akpati.webp`} alt="" />
                   <small>+{q.xp} XP</small>
                 </button>
               )}

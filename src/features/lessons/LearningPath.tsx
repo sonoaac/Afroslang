@@ -1,13 +1,12 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { ensureExerciseCount } from './lessonPrep';
 import { InterfaceLanguage, Stage, Lesson, UserProgress } from '../../types';
-import { Home, User, Settings, Star, ChefHat, Globe } from 'lucide-react';
+import { Home, User, Settings, Star, ChefHat } from 'lucide-react';
 import { getLanguageById } from '../../data/languages';
 import { FlagIcon } from '../language-select/FlagIcon';
 import { WorldScene } from '../world/WorldScene';
 import { getWorld } from '../world/worlds';
 import './HomeFeed.css';
-import { getArtStyle, setArtStyle } from '../world/artStyle';
 import { VillageStreet } from '../game/VillageStreet';
 import { QuestsSheet, AlbumSheet } from '../game/GameSheets';
 import { castFor } from '../game/stageCast';
@@ -57,7 +56,6 @@ export function LearningPath({
   );
   const chooseView = (v: 'world' | 'path') => { setView(v); localStorage.setItem('afroslang_view', v); };
   const showWorld = !!world && view === 'world';
-  const art = getArtStyle();
 
   // Scroll to top on mount
   useEffect(() => {
@@ -259,7 +257,7 @@ export function LearningPath({
     { key: 'learn',       icon: <Home className="w-5 h-5" />,        label: isEnglish ? 'Learn'        : 'Apprendre'   },
     { key: 'quests',      icon: <Star className="w-5 h-5" />,        label: isEnglish ? 'Quests'       : 'Quêtes'       },
     ...(onOpenLive ? [{ key: 'live', icon: <ChefHat className="w-5 h-5" />, label: 'Live' }] : []),
-    { key: 'world',       icon: <Globe className="w-5 h-5" />,       label: isEnglish ? 'World'        : 'Monde'        },
+    { key: 'world',       icon: <i className="icon-africa" aria-hidden="true" />, label: 'AAO', title: isEnglish ? 'Africa as One' : "L'Afrique unie" },
     { key: 'profile',     icon: <User className="w-5 h-5" />,        label: isEnglish ? 'Profile'  : 'Profil'       },
   ];
 
@@ -312,6 +310,7 @@ export function LearningPath({
           <button
             key={item.key}
             className={`lp-nav-item${activeSidebarItem === item.key ? ' lp-nav-item--active' : ''}`}
+            title={'title' in item ? item.title : item.label} aria-label={'title' in item ? `AAO, ${item.title}` : item.label}
             onClick={() => handleSidebarClick(item.key as any)}
           >
             <span className="lp-nav-icon">{item.icon}</span>
@@ -375,18 +374,6 @@ export function LearningPath({
 
         {/* Lesson path */}
         <main className="lp-main" ref={mainRef}>
-          {showWorld && currentLanguageId === 'igbo' && (
-            <div className="lp-art-row">
-              <div className="lp-view-toggle lp-art-toggle" role="tablist" aria-label={isEnglish ? 'Art style' : 'Style des images'}>
-                <button role="tab" aria-selected={art === 'pixel'} className={art === 'pixel' ? 'is-on' : ''} onClick={() => art !== 'pixel' && setArtStyle('pixel')}>
-                  👾 {isEnglish ? 'Pixel' : 'Pixel'}
-                </button>
-                <button role="tab" aria-selected={art === '3d'} className={art === '3d' ? 'is-on' : ''} onClick={() => art !== '3d' && setArtStyle('3d')}>
-                  🧊 3D
-                </button>
-              </div>
-            </div>
-          )}
           {showWorld && world ? (
             <WorldScene
               world={world}
@@ -467,6 +454,7 @@ export function LearningPath({
           <button
             key={item.key}
             className={`lp-bnav-btn${activeSidebarItem === item.key ? ' lp-bnav-btn--active' : ''}`}
+            title={'title' in item ? item.title : item.label} aria-label={'title' in item ? `AAO, ${item.title}` : item.label}
             onClick={() => handleSidebarClick(item.key as any)}
           >
             {item.icon}

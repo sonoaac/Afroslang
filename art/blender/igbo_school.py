@@ -9,7 +9,6 @@
 #   the board's writing area, the teacher's spot.
 #
 #   blender -b -P art/blender/igbo_school.py -- <out_dir> <percent> <json_path>
-#   then: python art/pixelize.py school
 import sys, os, math, json, random
 
 HERE = os.path.dirname(os.path.abspath(__file__))

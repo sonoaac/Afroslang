@@ -14,6 +14,10 @@ import { greetingNow } from '../game/stageCast';
 import { sfxPop } from '../game/sfx';
 import { makeNav, stepWalker, keyMove, followCam, zoomFor, AV, type V, type Box, type Walker, type RoomBase } from '../live/liveEngine';
 import { moneyWord } from '../live/oneWorld';
+import { JOBS, jobStatus, mmss, updateJobs, draw, shiftPay, TEST_N, TEST_PASS, SHIFT_N, type Job, type Q } from '../live/jobs';
+import { JobQuiz } from '../live/JobQuiz';
+import { earnEgo } from '../avatar/avatarState';
+import type { StageState } from '../live/VillageRoom';
 import { getLanguageById } from '../../data/languages';
 import { residentsOf, loadFriends, toggleFriend, HELLO, type Resident } from './residents';
 import { CAP, publicServers, regionServers, countryServers, privateServers, makePrivate, findByCode, serverById, quickJoin,
@@ -64,13 +68,24 @@ const REGION_AT = (() => {
 
 const dayPart = () => { const dev = localStorage.getItem('afroslang_dev_hour'); const d = new Date(); if (dev) d.setHours(+dev); return greetingNow(d).part; };
 
-interface Props { en: boolean; lang: string | null; myLangs: string[]; onExit: () => void;
+/** where each job is worked in Africa City (floor metres; world_city.py: shops round the plaza face south) */
+const JOB_SPOT: Record<string, { at: V; en: string; fr: string }> = {
+  guide: { at: [0, -5.2], en: 'the fountain', fr: 'la fontaine' },
+  messenger: { at: [-8.2, 10.2], en: 'the post shop', fr: 'la poste' },
+  school: { at: [-2, 16.8], en: 'the domed library', fr: 'la bibliothèque' },
+  shop: { at: [8.2, 10.2], en: 'the corner shop', fr: "l'épicerie" },
+  trader: { at: [-16.5, -6.4], en: 'the West market', fr: "le marché de l'Ouest" },
+  cook: { at: [-8, -15.2], en: 'the café', fr: 'le café' },
+  drummer: { at: [8, -15.2], en: 'the music shop', fr: 'le magasin de musique' },
+};
+interface JobProps { jobStages: StageState[]; questionsFor: (stage: number) => Q[]; onBonusXp: (xp: number) => void }
+interface Props extends JobProps { en: boolean; lang: string | null; myLangs: string[]; onExit: () => void;
   server: ServerDef; onServer: (s: ServerDef, meet?: string) => void; meet?: string | null; note?: string | null }
 const REGION_DISTRICT: Record<string, District> = { west: 'west', east: 'east', north: 'north', central: 'central', southern: 'south' };
 
 /** step 5: which server you're on. You go back to your last server if it has room, else a random public copy
  *  ("when the main world is full players go into random servers"). Joining shows a short loader first. */
-export function WorldGame(props: { en: boolean; lang: string | null; myLangs: string[]; onExit: () => void }) {
+export function WorldGame(props: JobProps & { en: boolean; lang: string | null; myLangs: string[]; onExit: () => void }) {
   const { en } = props;
   const [st, setSt] = useState(() => {
     const last = lastServer(); const want = serverById(last);
@@ -111,7 +126,7 @@ function freeNear(p: V, rad: number, rand = Math.random): V {
   return nearestFree(p);
 }
 
-export function WorldCity({ en, lang, myLangs, onExit, server, onServer, meet, note }: Props) {
+export function WorldCity({ en, lang, myLangs, onExit, server, onServer, meet, note, jobStages, questionsFor, onBonusXp }: Props) {
   const me0 = useAvatar(); const look = me0.look;
   const meLayers = useMemo(() => layers(look), [look]);
   const [, redraw] = useReducer((x: number) => x + 1, 0);
@@ -221,6 +236,50 @@ export function WorldCity({ en, lang, myLangs, onExit, server, onServer, meet, n
     else if (k === 'fountain') setMenu({ title: en ? 'The fountain' : 'La fontaine', acts: [{ label: en ? 'Walk to the fountain' : 'Aller à la fontaine', run: () => goTo(J.places[k].at) }] });
   };
 
+  // ── jobs (moved here from the village 12/11): a timed test unlocks a job, timed shifts pay the area's money ──
+  const money = moneyWord();
+  const jobKey = lang ?? 'none';
+  const [quiz, setQuiz] = useState<{ job: Job; mode: 'test' | 'shift'; qs: Q[] } | null>(null);
+  const statusOf = (job: Job) => jobStatus(jobKey, job, !!jobStages[job.stage] && jobStages[job.stage] !== 'locked');
+  const openQuiz = (job: Job, mode: 'test' | 'shift') => {
+    const qs = draw(questionsFor(job.stage), mode === 'test' ? TEST_N : SHIFT_N);
+    if (qs.length < (mode === 'test' ? TEST_PASS : 3)) { setToast(en ? 'No work here today.' : "Pas de travail ici aujourd'hui."); return; }
+    setQuiz({ job, mode, qs });
+  };
+  const quizDone = (right: number) => {
+    if (!quiz) return;
+    const { job, mode, qs } = quiz; const now0 = Date.now();
+    if (mode === 'test') {
+      const ok = right >= Math.min(TEST_PASS, qs.length);
+      updateJobs(jobKey, s => { s.tried[job.id] = now0; if (ok) s.passed[job.id] = now0; });
+      if (ok) onBonusXp(15);
+    } else {
+      const pay = shiftPay(job, right);
+      updateJobs(jobKey, s => { s.worked[job.id] = now0; s.shifts += 1; s.earned += pay; });
+      if (pay) earnEgo(pay, 'job:' + job.id);
+    }
+  };
+  const jobLine = (job: Job) => {
+    const st = statusOf(job);
+    return st.kind === 'locked' ? (en ? '🔒 learn more first' : "🔒 apprends d'abord")
+      : st.kind === 'test' ? (en ? 'take the job test' : "passe le test d'embauche")
+      : st.kind === 'work' ? (en ? `work now, up to ${Math.round(job.pay * 1.25)} ${money}` : `travaille, jusqu'à ${Math.round(job.pay * 1.25)} ${money}`)
+      : `${en ? 'wait' : 'attends'} ${mmss(st.ms)}`;
+  };
+  const jobRun = (job: Job) => {
+    const st = statusOf(job);
+    if (st.kind === 'locked') { setMenu(null); setToast(en ? `Finish more of stage ${job.stage + 1} first.` : `Termine d'abord plus de l'étape ${job.stage + 1}.`); return; }
+    if (st.kind === 'retry' || st.kind === 'rest') { setMenu(null); setToast(st.kind === 'rest' ? (en ? `Rest first: next shift in ${mmss(st.ms)}.` : `Repose-toi : prochain service dans ${mmss(st.ms)}.`) : (en ? `Practise, then retry in ${mmss(st.ms)}.` : `Révise, puis réessaie dans ${mmss(st.ms)}.`)); return; }
+    goTo(JOB_SPOT[job.id].at, () => openQuiz(job, st.kind === 'test' ? 'test' : 'shift'));
+  };
+  const jobMenu = (job: Job) => setMenu({ title: `💼 ${en ? job.en : job.fr} · ${T([JOB_SPOT[job.id].en, JOB_SPOT[job.id].fr])}`, acts: [{ label: jobLine(job), run: () => jobRun(job) }] });
+  const jobBoard = () => {
+    setProfile(null); setSheet(false);
+    if (!lang) { setToast(en ? 'Pick a language to learn first.' : "Choisis d'abord une langue."); return; }
+    setMenu({ title: en ? `Jobs: earn ${money}` : `Métiers : gagne des ${money}`, acts: JOBS.map(job => ({
+      label: `${en ? job.en : job.fr} (${T([JOB_SPOT[job.id].en, JOB_SPOT[job.id].fr])}): ${jobLine(job)}`, run: () => jobRun(job) })) });
+  };
+
   const tapFloor = (e: React.PointerEvent) => {
     if (menu) { setMenu(null); return; }
     const r = world.current!.getBoundingClientRect();
@@ -308,6 +367,9 @@ export function WorldCity({ en, lang, myLangs, onExit, server, onServer, meet, n
             <span key={d} className={`vr-tag wc-tag${d === home ? ' is-next' : ''}`} style={{ left: `${J.districts[d].tag[0]}%`, top: `${J.districts[d].tag[1]}%` }}
               onClick={() => teleport(J.districts[d].at)}>{T(DISTRICT_NAME[d])}</span>
           ))}
+          {lang && JOBS.map(job => { const [x, y] = scr(JOB_SPOT[job.id].at); const st = statusOf(job); return (
+            <span key={job.id} className={`vr-tag wc-job is-${st.kind}`} style={{ left: `${x}%`, top: `${y}%` }} onClick={() => jobMenu(job)}>💼 {en ? job.en : job.fr}</span>
+          ); })}
           {g.marker && (() => { const [x, y] = scr(g.marker); return <span className="lr-marker vr-marker" style={{ left: `${x}%`, top: `${y}%` }} />; })()}
           {Object.entries(J.places).map(([k, p]) => (
             <button key={k} type="button" className="lr-spot" onClick={() => tapPlace(k)} aria-label={k}
@@ -373,6 +435,7 @@ export function WorldCity({ en, lang, myLangs, onExit, server, onServer, meet, n
         {server.kind === 'private' && !P.length && !picker && (
           <p className="wc-toast is-soft">{en ? `Private server · code ${server.code}. Friends join with the code once accounts are on.` : `Serveur privé · code ${server.code}. Tes amis le rejoindront avec ce code quand les comptes seront actifs.`}</p>
         )}
+        {quiz && <JobQuiz key={quiz.job.id + quiz.mode} job={quiz.job} mode={quiz.mode} qs={quiz.qs} en={en} onDone={quizDone} onClose={() => setQuiz(null)} />}
         {menu && (
           <div className="lr-menu" role="menu">
             <p className="lr-menu-title">{menu.title}</p>
@@ -383,6 +446,7 @@ export function WorldCity({ en, lang, myLangs, onExit, server, onServer, meet, n
       <div className="lr-bar">
         <button type="button" onClick={zoomOut}><b><i>🗺</i> {en ? 'Map' : 'Carte'}</b><span>{en ? 'zoom out' : 'dézoomer'}</span></button>
         <button type="button" onClick={() => { setMenu(null); setProfile(null); setSheet(true); }}><b><i>👥</i> {en ? 'People' : 'Gens'}</b><span>{friends.length} {en ? 'friends' : 'amis'}</span></button>
+        <button type="button" onClick={jobBoard}><b><i>💼</i> {en ? 'Jobs' : 'Métiers'}</b><span>{money}</span></button>
         <button type="button" onClick={districtMenu}><b><i>🌍</i> {en ? 'Teleport' : 'Téléport'}</b><span>{en ? 'districts' : 'quartiers'}</span></button>
         <button type="button" onClick={() => teleport(J.districts[home].at)}><b><i>🏠</i> {en ? "Home" : "Chez moi"}</b><span>{T(DISTRICT_NAME[home])}</span></button>
       </div>

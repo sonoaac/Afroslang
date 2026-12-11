@@ -6,11 +6,10 @@
 //   sprites        the people of that place, moved by CSS only (dance frames, masquerade sway, breathing)
 // Only Igbo has one so far; other languages render nothing.
 import './LessonBackdrop.css';
-import { igboArt } from '../world/artStyle';
 
 type Sprite = { src: string; alt?: string; x: number; h: number; anim: 'idle' | 'dance' | 'sway'; flip?: boolean; delay?: number };
 
-const IGBO = igboArt('/world/igbo/backdrop');
+const IGBO = '/world/igbo/backdrop';
 // x = horizontal centre (% of the backdrop), h = height (% of the backdrop)
 const PEOPLE: Sprite[][] = [
   /* 1 square: elders greet under the big tree */   [{ src: 'elder', x: 38, h: 34, anim: 'idle' }, { src: 'woman', x: 45, h: 32, anim: 'idle', flip: true, delay: 0.8 }],

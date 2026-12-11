@@ -8,7 +8,6 @@
 # + src/features/lessons/art/act_kitchen.json: tap boxes, where your character stands, the cook's spot, draw depths.
 #
 #   blender -b -P art/blender/igbo_kitchen.py -- <out_dir> <percent> <json_path>
-#   then: python art/pixelize.py igbo/kitchen/
 import sys, os, math, json, random
 
 HERE = os.path.dirname(os.path.abspath(__file__))

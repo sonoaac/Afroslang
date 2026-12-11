@@ -1,4 +1,4 @@
-// Every piece of the character kit (art: art/blender/avatar_kit.py -> art/avatar_px.py -> public/world/avatar).
+// Every piece of the character kit (art: art/blender/avatar_kit.py -> art/avatar_hd.py -> public/world/avatar).
 // Rule (notes/avatar-creator.md): identity is free, flair is earned. Every skin tone, both builds, every hair
 // texture in black / brown and the basic clothes are free; the rest costs ego or comes from titles and friends.
 // Igbo names only where we are sure; the item list still needs a native speaker's review.

@@ -4,7 +4,7 @@
 #
 # Two transparent layers with the same camera, so the trader (a character-kit avatar drawn by the app) stands
 # between them: stall_back.png (posts, ankara awning, cloth wall, hats / beads hanging) and stall_front.png
-# (the wooden table with folded cloth, beads, a calabash of cowries). Then: python art/avatar_px.py stall
+# (the wooden table with folded cloth, beads, a calabash of cowries). Then: python art/avatar_hd.py
 import sys, os, math
 HERE = os.path.dirname(os.path.abspath(__file__))
 argv = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []

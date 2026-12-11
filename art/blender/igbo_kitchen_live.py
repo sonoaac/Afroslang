@@ -10,7 +10,6 @@
 # + src/features/live/art/kitchen_live.json: floor -> screen transform, walk bounds, obstacles, items, layer depths.
 #
 #   blender -b -P art/blender/igbo_kitchen_live.py -- <out_dir> <percent> <json_path>
-#   then: python art/pixelize.py igbo/live/
 import sys, os, math, json
 
 HERE = os.path.dirname(os.path.abspath(__file__))

@@ -6,7 +6,6 @@ import type { Lesson, Stage } from '../../types';
 import type { PlaceDef, WorldDef } from './worlds';
 import { Backdrop, Building, GrainOverlay, HOSTS, Palm, Person, PLACE_HEIGHT, PLAYER_LOOK, C } from './SceneArt';
 import './WorldScene.css';
-import { igboArt } from './artStyle';
 
 interface WorldSceneProps {
   world: WorldDef;
@@ -271,7 +270,7 @@ function ArtScene({ world, states, isEnglish, onPick }: SceneProps) {
       <defs>
         <filter id="ws-locked"><feColorMatrix type="saturate" values="0.6" /></filter>
       </defs>
-      <image href={igboArt(art.ground)} x={0} y={0} width={1000} height={640} preserveAspectRatio="none" />
+      <image href={art.ground} x={0} y={0} width={1000} height={640} preserveAspectRatio="none" />
       {ordered.map(p => {
         const a = art.places[p.id];
         const st = states[p.id];
@@ -281,7 +280,7 @@ function ArtScene({ world, states, isEnglish, onPick }: SceneProps) {
             aria-label={`${p.localName} — ${isEnglish ? p.name : p.nameFr}${st === 'locked' ? (isEnglish ? ' (locked)' : ' (verrouillé)') : ''}`}
             onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onPick(p); } }}>
             <g className="ws-building" filter={st === 'locked' ? 'url(#ws-locked)' : undefined}>
-              <image href={igboArt(a.img.href)} x={a.img.x} y={a.img.y} width={a.img.w} height={a.img.h} preserveAspectRatio="none" />
+              <image href={a.img.href} x={a.img.x} y={a.img.y} width={a.img.w} height={a.img.h} preserveAspectRatio="none" />
               {a.hosts.map((h, i) => (
                 <g key={i} transform={`translate(${h.x},${h.y}) scale(${h.flip ? -art.personScale : art.personScale},${art.personScale})`}>
                   <Person look={HOSTS[h.look] ?? HOSTS.chidi} />

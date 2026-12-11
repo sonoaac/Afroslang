@@ -79,6 +79,20 @@ interface LearnViewProps {
   onSetCurrentLanguage: (lang: AfricanLanguage) => void;
 }
 
+/** every stage of a language: done, the one with the next lesson, open, or still locked */
+function stageStatesOf(lang: AfricanLanguage, map: Record<string, UserProgress>): StageState[] {
+  const stages = getStagesForLanguage(lang);
+  const done = new Set((map[lang] ?? createDefaultProgress(lang)).completedLessons || []);
+  const flat = stages.flatMap(st => st.lessons);
+  const nextIx = flat.findIndex((l, i) => !done.has(l.id) && done.size >= i);
+  return stages.map(st => {
+    if (st.lessons.length && st.lessons.every(l => done.has(l.id))) return 'done';
+    if (nextIx >= 0 && st.lessons.some(l => l.id === flat[nextIx].id)) return 'next';
+    const first = flat.indexOf(st.lessons[0]);
+    return first >= 0 && done.size >= first ? 'open' : 'locked';
+  });
+}
+
 function LearnView({
   interfaceLanguage, userProgressMap, setUserProgressMap,
   onBackToLanding, onNavigate, onSetCurrentLanguage,
@@ -203,19 +217,7 @@ function LearnView({
     setSubScreen('complete');
   };
 
-  // every place in the village is a stage: which ones are done, which has the next lesson, which are still locked
-  const stageStates = (): StageState[] => {
-    const stages = getStagesForLanguage(language);
-    const done = new Set(getCurrentProgress().completedLessons || []);
-    const flat = stages.flatMap(st => st.lessons);
-    const nextIx = flat.findIndex((l, i) => !done.has(l.id) && done.size >= i);
-    return stages.map(st => {
-      if (st.lessons.length && st.lessons.every(l => done.has(l.id))) return 'done';
-      if (nextIx >= 0 && st.lessons.some(l => l.id === flat[nextIx].id)) return 'next';
-      const first = flat.indexOf(st.lessons[0]);
-      return first >= 0 && done.size >= first ? 'open' : 'locked';
-    });
-  };
+  const stageStates = (lang: AfricanLanguage = language): StageState[] => stageStatesOf(lang, userProgressMap);
   const STAGE_PLACE = ['square', 'obi', 'school', 'shop', 'market', 'home', 'festival'];
   const learnFromVillage = (stage: number) => {
     const st = getStagesForLanguage(language)[stage]; if (!st) return;
@@ -261,7 +263,7 @@ function LearnView({
   }
   if (subScreen === 'village') {
     return <VillageRoom key={villageAt + (villageWelcome ? '-w' : '')} lang={language} en={interfaceLanguage === 'en'} spawn={villageAt} welcome={villageWelcome}
-      stages={stageStates()} onLearn={learnFromVillage} onBonusXp={addBonusXp} questionsFor={st => poolFor(getStagesForLanguage(language)[st], interfaceLanguage === 'en')} onExit={() => setSubScreen('path')}
+      stages={stageStates()} onLearn={learnFromVillage} onBonusXp={addBonusXp} onExit={() => setSubScreen('path')}
       onEnter={where => { window.scrollTo(0, 0); setSubScreen(where === 'home' ? 'live' : 'market'); }} />;
   }
 
@@ -360,6 +362,13 @@ function App() {
   };
 
   const goToLanding = () => navigate('/');
+  /** the language the World is about (your area): jobs test it and pay XP to it */
+  const worldLang = (localStorage.getItem('afroslang_area') ?? currentLanguage) as string | null;
+  const worldXp = (xp: number) => {
+    if (!xp || !worldLang) return;
+    const l = worldLang as AfricanLanguage;
+    setUserProgressMap(prev => { const c = prev[l] || createDefaultProgress(l); const x = c.xp + xp; return { ...prev, [l]: { ...c, xp: x, level: Math.floor(x / 100) + 1 } }; });
+  };
   const backToLearning = () => (currentLanguage ? navigate(langUrl(currentLanguage)) : goToLanding());
 
   const appShell = (children: React.ReactNode, bg: string = APP_BG) => (
@@ -445,7 +454,9 @@ function App() {
       {/* The gaming world (12/10): a separate tab, not learning; opens after any one section is passed */}
       <Route path="/world" element={appShell(
         worldUnlocked(userProgressMap)
-          ? <WorldGame en={interfaceLanguage === 'en'} lang={localStorage.getItem('afroslang_area') ?? currentLanguage}
+          ? <WorldGame en={interfaceLanguage === 'en'} lang={worldLang}
+            jobStages={worldLang ? stageStatesOf(worldLang as AfricanLanguage, userProgressMap) : []} onBonusXp={worldXp}
+            questionsFor={st => (worldLang ? poolFor(getStagesForLanguage(worldLang as AfricanLanguage)[st], interfaceLanguage === 'en') : [])}
             myLangs={Object.entries(userProgressMap).filter(([, p]) => p && ((p.xp ?? 0) > 0 || (p.completedLessons?.length ?? 0) > 0)).map(([l]) => l)} onExit={backToLearning} />
           : <WorldLocked en={interfaceLanguage === 'en'} best={bestSection(userProgressMap)} onExit={backToLearning} />,
         LEARN_BG,

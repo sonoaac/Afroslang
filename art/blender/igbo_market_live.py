@@ -205,6 +205,93 @@ GOODS = {
 }
 DISHES = {'dish_egwusi': dish_egwusi, 'dish_jollof': dish_jollof, 'dish_onugbu': dish_onugbu, 'dish_ji': dish_ji}
 
+# ═══ items (12/11, replace the old 16x16 pixel sprites): the village path's things, clear 3D, 3/4 view ═══
+#   blender -b -P art/blender/igbo_market_live.py -- <repo>/public/world/igbo/items 100 - items
+def i_rod(a, b, r, m, r2=None, verts=8):
+    a, b = Vector(a), Vector(b); d = b - a
+    bpy.ops.mesh.primitive_cone_add(vertices=verts, radius1=r, radius2=r2 if r2 is not None else r, depth=d.length, location=(a + b) / 2)
+    ob = bpy.context.object; ob.rotation_euler = d.to_track_quat('Z', 'Y').to_euler()
+    link(ob, m); [setattr(p, 'use_smooth', True) for p in ob.data.polygons]
+    return ob
+def i_goat(x, y, z):
+    body = mat('GoatW', '#e8e0d0'); horn = mat('Horn', '#3a3028')
+    ball((x, y, z + 0.5), (0.42, 0.2, 0.2), body)
+    for dx in (-0.28, 0.28):
+        for dy in (-0.11, 0.11):
+            cyl((x + dx, y + dy, z + 0.2), 0.035, 0.4, body, verts=6)
+    ball((x + 0.5, y, z + 0.72), (0.15, 0.09, 0.1), body)
+    i_rod((x + 0.4, y, z + 0.55), (x + 0.5, y, z + 0.7), 0.07, body, verts=8)
+    for dy in (-0.05, 0.05):
+        i_rod((x + 0.47, y + dy, z + 0.8), (x + 0.38, y + dy * 1.6, z + 0.95), 0.018, horn, r2=0.006, verts=5)
+    ball((x + 0.6, y, z + 0.66), (0.03, 0.03, 0.05), horn)
+    ball((x - 0.42, y, z + 0.6), (0.06, 0.03, 0.05), body)
+def i_hen(x, y, z):
+    body = mat('HenR', '#a0522d'); beak = mat('Beak', '#e0a426')
+    ball((x, y, z + 0.24), (0.16, 0.11, 0.12), body)
+    ball((x + 0.13, y, z + 0.36), (0.065, 0.06, 0.07), body)
+    ball((x + 0.14, y, z + 0.44), (0.04, 0.012, 0.03), mat('Comb', '#c0392b'))
+    ball((x + 0.2, y, z + 0.36), (0.03, 0.015, 0.015), beak)
+    ball((x - 0.16, y, z + 0.32), (0.06, 0.03, 0.09), body)
+    for dy in (-0.04, 0.04):
+        cyl((x, y + dy, z + 0.08), 0.012, 0.16, beak, verts=4)
+def i_dog(x, y, z):
+    fur = mat('DogFur', '#b07a45'); dark = mat('DogDark', '#4a2e1a')
+    ball((x, y, z + 0.4), (0.34, 0.14, 0.15), fur)
+    for dx in (-0.22, 0.22):
+        for dy in (-0.08, 0.08):
+            cyl((x + dx, y + dy, z + 0.16), 0.03, 0.32, fur, verts=6)
+    i_rod((x + 0.28, y, z + 0.45), (x + 0.38, y, z + 0.6), 0.06, fur, verts=8)
+    ball((x + 0.42, y, z + 0.62), (0.12, 0.08, 0.08), fur)
+    ball((x + 0.55, y, z + 0.59), (0.06, 0.045, 0.04), fur)
+    ball((x + 0.61, y, z + 0.6), (0.018, 0.02, 0.016), dark)
+    for dy in (-0.05, 0.05):
+        ball((x + 0.38, y + dy, z + 0.72), (0.025, 0.015, 0.05), dark)
+    i_rod((x - 0.32, y, z + 0.45), (x - 0.45, y, z + 0.6), 0.02, fur, r2=0.01, verts=6)
+def i_pot(x, y, z):
+    clay = noisy('PotClay', '#9a4f2a', '#6e3519', scale=30, detail=6, rough=0.9)
+    ball((x, y, z + 0.16), (0.19, 0.19, 0.16), clay)
+    cyl((x, y, z + 0.3), 0.11, 0.05, clay, verts=24)
+    cyl((x, y, z + 0.33), 0.13, 0.02, clay, verts=24)
+def i_chest(x, y, z, open_=False):
+    wood = noisy('ChestWood', '#8a5a2e', '#5e3a1a', scale=18, detail=6, rough=0.85); band = mat('ChestBand', '#c9a227', 0.4)
+    box((x, y, z + 0.13), (0.5, 0.32, 0.26), wood, bevel=0.02)
+    for dx in (-0.17, 0.17):
+        box((x + dx, y, z + 0.13), (0.04, 0.33, 0.27), band, bevel=0.005)
+    if open_:
+        box((x, y + 0.17, z + 0.42), (0.5, 0.06, 0.32), wood, bevel=0.02)
+        gold = mat('Gold', '#e8c24a', 0.3)
+        for i in range(9):
+            ball((x - 0.18 + (i % 5) * 0.09, y - 0.08 + (i // 5) * 0.1, z + 0.27 + (i % 2) * 0.02), (0.04, 0.04, 0.012), gold)
+    else:
+        box((x, y, z + 0.29), (0.5, 0.32, 0.07), wood, bevel=0.02)
+        box((x, y - 0.165, z + 0.22), (0.06, 0.01, 0.07), band, bevel=0.003)
+ITEMS = {'ewu': (i_goat, 1.5), 'okuko': (i_hen, 0.7), 'nkita': (i_dog, 1.4), 'ji': (g_ji, 0.55), 'ite': (i_pot, 0.55),
+         'akpati': (i_chest, 0.75), 'akpati_open': (lambda x, y, z: i_chest(x, y, z, True), 0.85)}
+if M_MODE == 'items':
+    daylight(2.4, '#bcd6ee', 0.8)
+    ld = bpy.data.lights.new('Fill', 'AREA'); ld.energy = 60; ld.size = 2; ld.color = (1.0, 0.95, 0.88)
+    lo = bpy.data.objects.new('Fill', ld); scene.collection.objects.link(lo); lo.location = (-0.8, -1.4, 1.6)
+    lo.rotation_euler = (Vector((0, 0, 0.1)) - lo.location).to_track_quat('-Z', 'Y').to_euler()
+    setup_render(512, 512, 64)
+    scene.render.resolution_percentage = int(M_PCT)
+    scene.render.film_transparent = True; scene.render.image_settings.color_mode = 'RGBA'
+    os.makedirs(M_OUT, exist_ok=True)
+    for name, (fn, size) in ITEMS.items():
+        before = set(bpy.data.objects)
+        cx = 0.08 if name in ('ewu', 'nkita') else 0.0
+        cam = camera((cx, -1.5 * size / 0.62, 1.45 * size / 0.62), (cx, 0.0, size * 0.3), 50)
+        cam.data.type = 'ORTHO'; cam.data.ortho_scale = size
+        fn(0.0, 0.0, 0.0)
+        bpy.context.view_layer.update()
+        scene.render.filepath = os.path.join(M_OUT, name + '.webp')
+        bpy.ops.render.render(write_still=True)
+        print('item', name, os.path.getsize(scene.render.filepath) // 1024, 'KB')
+        for o in set(bpy.data.objects) - before:
+            if o.type in ('MESH', 'CAMERA'):
+                bpy.data.objects.remove(o, do_unlink=True)
+    print('done items')
+    raise SystemExit(0)
+
 # ═══ icons: every good / dish alone, 3/4 view, transparent ═══════════════════
 if M_MODE == 'icons' or M_MODE.startswith('icons:'):
     want = M_MODE.split(':', 1)[1].split(',') if ':' in M_MODE else None

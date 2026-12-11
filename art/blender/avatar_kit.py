@@ -11,7 +11,7 @@
 # behind the neck or the back of a wrapper is cut away and the layer can be drawn over the body as it is.
 # Draw order in the app: body > feet > bottom > top > neck > face > hair > head > held.
 # filter = a slot ('hair') or an item id ('afro_m') to re-render just that.
-# Then: python art/avatar_px.py  (pixel art, like the village: art/pixelize.py).
+# Then: python art/avatar_hd.py  (full-resolution layers; no pixel art since 12/11).
 import sys, os, math, json
 HERE = os.path.dirname(os.path.abspath(__file__))
 argv = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []

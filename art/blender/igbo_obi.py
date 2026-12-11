@@ -9,7 +9,6 @@
 # + src/features/lessons/art/act_obi.json: tap boxes, where your character stands for each action, the host's spot.
 #
 #   blender -b -P art/blender/igbo_obi.py -- <out_dir> <percent> <json_path>
-#   then: python art/pixelize.py obi
 import sys, os, math, json, random
 
 HERE = os.path.dirname(os.path.abspath(__file__))

@@ -1,4 +1,4 @@
-// The timed job test / job shift (jobs.ts). 8 s a question; running out of time or leaving the tab = wrong.
+// The timed job test / job shift (jobs.ts), in the World city (English / French). 8 s a question; running out of time or leaving the tab = wrong.
 import { useEffect, useRef, useState } from 'react';
 import { SECONDS, TEST_PASS, shiftPay, type Job, type Q } from './jobs';
 import { moneyWord } from './oneWorld';
@@ -45,7 +45,7 @@ export function JobQuiz({ job, mode, qs, en, onDone, onClose }: Props) {
   return (
     <div className="lr-card-wrap jq">
       <div className="lr-card jq-card" role="dialog" aria-label={en ? job.en : job.fr}>
-        <p className="jq-kind">{mode === 'test' ? 'Ule ọrụ' : 'Ọrụ'} · <b>{job.ig}</b> <small>({en ? job.en : job.fr})</small></p>
+        <p className="jq-kind">{mode === 'test' ? (en ? 'Job test' : "Test d'embauche") : (en ? 'Shift' : 'Service')} · <b>{en ? job.en : job.fr}</b></p>
         {ix < 0 && (
           <>
             <h3>{mode === 'test' ? (en ? 'Job test' : "Test d'embauche") : (en ? 'Work a shift' : 'Faire un service')}</h3>
@@ -54,7 +54,7 @@ export function JobQuiz({ job, mode, qs, en, onDone, onClose }: Props) {
                 : `${qs.length} questions, environ ${SECONDS} secondes chacune. ${TEST_PASS} bonnes réponses pour avoir le poste. Quitter la page compte comme temps écoulé.`)
               : (en ? `${qs.length} quick questions, about ${SECONDS} seconds each. Pay: up to ${Math.round(job.pay * 1.25)} ${money} (all right = +25%).`
                 : `${qs.length} questions rapides, environ ${SECONDS} secondes chacune. Paie : jusqu'à ${Math.round(job.pay * 1.25)} ${money} (tout juste = +25 %).`)}</p>
-            <button type="button" className="lr-card-go" onClick={() => { sfxPop(); setIx(0); }}>Ka anyị malite! <small>{en ? "(let's start)" : '(commençons)'}</small></button>
+            <button type="button" className="lr-card-go" onClick={() => { sfxPop(); setIx(0); }}>{en ? "Let's start" : 'Commençons'}</button>
             <button type="button" className="jq-later" onClick={onClose}>{en ? 'Not now' : 'Pas maintenant'}</button>
           </>
         )}
@@ -74,12 +74,12 @@ export function JobQuiz({ job, mode, qs, en, onDone, onClose }: Props) {
         )}
         {done && (
           <>
-            <h3>{mode === 'test' ? (passed ? 'Ọ dị mma! 🎉' : 'Ọ bụghị ugbu a') : 'Daalụ ọrụ!'}</h3>
+            <h3>{mode === 'test' ? (passed ? (en ? 'You got the job! 🎉' : 'Poste obtenu ! 🎉') : (en ? 'Not this time' : 'Pas cette fois')) : (en ? 'Good work!' : 'Beau travail !')}</h3>
             <p>{mode === 'test'
               ? (passed ? (en ? `${right}/${qs.length}: the job is yours! Come back to work shifts and earn ${money}.` : `${right}/${qs.length} : le poste est à toi ! Reviens faire des services et gagner des ${money}.`)
-                : (en ? `${right}/${qs.length}. You need ${TEST_PASS}. Practise the lessons of this place and try again in 2 minutes.` : `${right}/${qs.length}. Il en faut ${TEST_PASS}. Révise les leçons de ce lieu et réessaie dans 2 minutes.`))
+                : (en ? `${right}/${qs.length}. You need ${TEST_PASS}. Practise that stage's lessons and try again in 2 minutes.` : `${right}/${qs.length}. Il en faut ${TEST_PASS}. Révise les leçons de cette étape et réessaie dans 2 minutes.`))
               : (en ? `${right}/${qs.length} right: +${shiftPay(job, right)} ${money}. Next shift in 10 minutes.` : `${right}/${qs.length} justes : +${shiftPay(job, right)} ${money}. Prochain service dans 10 minutes.`)}</p>
-            <button type="button" className="lr-card-go" onClick={onClose}>Ọ dị mma <small>{en ? '(back to the village)' : '(retour au village)'}</small></button>
+            <button type="button" className="lr-card-go" onClick={onClose}>{en ? 'Back to the city' : 'Retour à la ville'}</button>
           </>
         )}
       </div>

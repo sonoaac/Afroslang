@@ -6,7 +6,7 @@
 }
 .as-stage--yes { border-color: #2e8b57; box-shadow: 0 4px 0 #2e8b57; }
 .as-stage--no { border-color: #c62828; box-shadow: 0 4px 0 #c62828; }
-.as-layer { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; pointer-events: none; }
+.as-layer { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .as-prop { transition-property: transform; transition-timing-function: linear; z-index: 4; }
 .as-prop.is-carried { z-index: 8; }
 .as-front { z-index: 7; }
@@ -22,11 +22,11 @@
 .as-ring { position: absolute; left: 50%; top: 50%; width: 34%; aspect-ratio: 1; border: 3px solid #f6c21c; border-radius: 50%; transform: translate(-50%, -50%); animation: asRing 0.9s ease-out infinite; }
 @keyframes asRing { from { opacity: 1; transform: translate(-50%, -50%) scale(0.4); } to { opacity: 0; transform: translate(-50%, -50%) scale(1.1); } }
 
-.as-teacher { position: absolute; z-index: 2; image-rendering: pixelated; pointer-events: none; }
+.as-teacher { position: absolute; z-index: 2; pointer-events: none; }
 
 /* you */
 .as-me { position: absolute; z-index: 5; transition-property: left, top, height, width; transition-timing-function: linear; pointer-events: none; }
-.as-me img { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+.as-me img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .as-me.is-walking img { animation: asBob 0.32s steps(2) infinite; }
 .as-me.is-seated { transition-timing-function: ease-out; }
 .as-me.is-hop img { animation: asHop 0.3s ease-out 1; }
@@ -82,7 +82,7 @@
 .bs-bubble small { color: #8a4466; }
 .bs-panels { display: grid; grid-template-columns: 54fr 46fr; gap: 10px; align-items: end; max-width: 400px; margin: 0 auto; }
 .bs-panel { position: relative; overflow: hidden; width: 100%; }
-.bs-panel img { image-rendering: pixelated; pointer-events: none; max-width: none; max-height: none; }
+.bs-panel img { pointer-events: none; max-width: none; max-height: none; }
 .bs-panel--face { background: rgba(255, 255, 255, 0.55); border: 2px solid #4a1233; border-radius: 14px; align-self: center; }
 .bs-zone { position: absolute; background: transparent; border: none; padding: 0; border-radius: 40%; cursor: pointer; }
 .bs-zone:focus-visible { outline: 3px solid #e0218a; }

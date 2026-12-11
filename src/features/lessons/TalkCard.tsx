@@ -11,9 +11,8 @@ import type { Exercise } from '../../types';
 import './TalkCard.css';
 import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
-import { igboArt } from '../world/artStyle';
 
-const BASE = igboArt('/world/igbo/talk');
+const BASE = '/world/igbo/talk';
 const FILE = { ugo: 'ugo', ada: 'woman', elder: 'elder', obinna: '../backdrop/dancer' } as const;
 const NAME = { ugo: 'Ugo', ada: 'Adaeze', elder: 'Ichie Nnamdi', obinna: 'Obinna' } as const;
 // Obinna (the Atilogwu dancer) has no talk poses: his two dance frames stand in (_a, _b)

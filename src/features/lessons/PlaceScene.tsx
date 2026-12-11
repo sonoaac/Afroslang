@@ -14,10 +14,9 @@ import BALL from './art/place_ball.json';
 import './PlaceScene.css';
 import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
-import { igboArt } from '../world/artStyle';
 
-const BASE = igboArt('/world/igbo/place');
-const TALK = igboArt('/world/igbo/talk');
+const BASE = '/world/igbo/place';
+const TALK = '/world/igbo/talk';
 
 type Box = { x0: number; y0: number; x1: number; y1: number };
 type Foot = { x: number; y: number; h: number };

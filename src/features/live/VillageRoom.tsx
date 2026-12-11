@@ -15,10 +15,6 @@ import { sfxPop, sfxRight, sfxWrong } from '../game/sfx';
 import { DECAY, loadNeeds, saveNeeds, clamp, type Need, type Needs } from './needs';
 import { makeNav, stepWalker, keyMove, followCam, zoomFor, AV, NPC, NeedsBar, Bubble, type V, type Box, type Walker, type Line, type Said, type RoomBase, type SpriteFit } from './liveEngine';
 import { INGREDIENTS, dishById, loadTrip, tripDone, iconOf } from './dishes';
-import { JOBS, jobAt, jobStatus, mmss, updateJobs, draw, shiftPay, TEST_N, TEST_PASS, SHIFT_N, type Job, type Q } from './jobs';
-import { JobQuiz } from './JobQuiz';
-import { moneyWord } from './oneWorld';
-import { earnEgo } from '../avatar/avatarState';
 import './LiveRoom.css';
 
 interface Place { at: V; box: Box; y: number; tag?: V; stage?: number; animal?: string }
@@ -87,17 +83,14 @@ interface Props {
   onEnter: (where: 'home' | 'market') => void;
   onExit: () => void;
   onBonusXp?: (xp: number) => void;
-  /** timed job questions from a course stage (jobs.ts poolFor) */
-  questionsFor: (stage: number) => Q[];
 }
 
-export function VillageRoom({ lang, en, spawn, welcome, stages, onLearn, onEnter, onExit, onBonusXp, questionsFor }: Props) {
+export function VillageRoom({ lang, en, spawn, welcome, stages, onLearn, onEnter, onExit, onBonusXp }: Props) {
   const look = useAvatar().look;
   const meLayers = useMemo(() => layers(look), [look]);
   const [hint, setHint] = useState(() => localStorage.getItem('afroslang_live_hint') === '1');
   const [card, setCard] = useState(!!welcome);
   const [leaving, setLeaving] = useState(false);
-  const [quiz, setQuiz] = useState<{ job: Job; mode: 'test' | 'shift'; qs: Q[] } | null>(null);
   const [, redraw] = useReducer((x: number) => x + 1, 0);
   const stage = useRef<HTMLDivElement>(null);
   const world = useRef<HTMLDivElement>(null);
@@ -235,63 +228,9 @@ export function VillageRoom({ lang, en, spawn, welcome, stages, onLearn, onEnter
     }) });
     if (k === 'bench' || k === 'square') A.push({ ig: 'Nọdụ ala', en: 'Sit down', fr: 'Assieds-toi', run: () => goTo(J.places.bench.at, () => { g.me.p = [...J.seats.bench] as V; g.pose = 'sit'; }) });
     if (p.stage !== undefined) A.push(learnAct(p.stage, p.at));
-    const job = jobAt(k); if (job) { const a = jobAct(job); if (a) A.push(a); }
     return A;
   }
 
-  // ── jobs (12/10): pass the timed test, then work shifts for money ───────────
-  const money = moneyWord();
-  function jobAct(job: Job): Act | null {
-    const st = jobStatus(lang, job, stages[job.stage] !== 'locked');
-    const at = J.places[job.place].at;
-    if (st.kind === 'locked') return null;
-    if (st.kind === 'retry' || st.kind === 'rest') return {
-      ig: `${job.ig}: chere ${mmss(st.ms)}`, en: `${job.en}: wait ${mmss(st.ms)}`, fr: `${job.fr} : attends ${mmss(st.ms)}`,
-      run: () => say({ ig: 'Chere ntakịrị.', en: st.kind === 'rest' ? 'I need a rest first.' : 'Let me practise first.', fr: st.kind === 'rest' ? "Je dois d'abord me reposer." : "Je dois d'abord réviser." }, 3000),
-    };
-    if (st.kind === 'test') return {
-      ig: `Ule ọrụ: ${job.ig}`, en: `Job test: ${job.en}`, fr: `Test d'embauche : ${job.fr}`,
-      run: () => goTo(at, () => openQuiz(job, 'test')),
-    };
-    return { ig: `Rụọ ọrụ: ${job.ig}`, en: `Work: ${job.en} (${money})`, fr: `Travailler : ${job.fr} (${money})`, star: true,
-      run: () => goTo(at, () => openQuiz(job, 'shift')) };
-  }
-  const openQuiz = (job: Job, mode: 'test' | 'shift') => {
-    const pool = questionsFor(job.stage);
-    const qs = draw(pool, mode === 'test' ? TEST_N : SHIFT_N);
-    if (qs.length < (mode === 'test' ? TEST_PASS : 3)) { say({ ig: 'Ọ dịghị ọrụ taa.', en: 'No work here today.', fr: "Pas de travail ici aujourd'hui." }, 3000); return; }
-    g.pose = 'busy'; setQuiz({ job, mode, qs });
-  };
-  const quizDone = (right: number) => {
-    if (!quiz) return;
-    const { job, mode, qs } = quiz; const now0 = Date.now();
-    if (mode === 'test') {
-      const ok = right >= Math.min(TEST_PASS, qs.length);
-      updateJobs(lang, s => { s.tried[job.id] = now0; if (ok) s.passed[job.id] = now0; });
-      if (ok) { sfxRight(); onBonusXp?.(15); }
-    } else {
-      const pay = shiftPay(job, right);
-      updateJobs(lang, s => { s.worked[job.id] = now0; s.shifts += 1; s.earned += pay; });
-      if (pay) earnEgo(pay, 'job:' + job.id);
-      g.needs.energy = clamp(g.needs.energy - 8); g.needs.food = clamp(g.needs.food - 5);
-      later(400, () => floatUp(`+${pay} ${money}`));
-    }
-  };
-  const closeQuiz = () => { setQuiz(null); g.pose = 'stand'; redraw(); };
-  /** the job board: every job, where it is and whether you can work it now */
-  const jobBoard = () => {
-    g.menu = { item: 'jobs', title: { ig: 'Ọrụ', en: `Jobs: earn ${money}`, fr: `Métiers : gagne des ${money}` }, acts: JOBS.map(job => {
-      const st = jobStatus(lang, job, stages[job.stage] !== 'locked');
-      const where = PLACE_NAME[job.place];
-      const tail = st.kind === 'locked' ? '🔒' : st.kind === 'test' ? 'Ule' : st.kind === 'work' ? '✓' : mmss(st.ms);
-      return { ig: `${job.ig} · ${where.ig} ${tail}`, en: `${job.en}, ${where.en}: ${st.kind === 'locked' ? (en ? 'learn more first' : "apprends d'abord")
-        : st.kind === 'test' ? (en ? 'take the test' : 'passe le test') : st.kind === 'work' ? (en ? `work now, up to ${Math.round(job.pay * 1.25)}` : `travaille, jusqu'à ${Math.round(job.pay * 1.25)}`)
-        : (en ? 'wait' : 'attends')}`, fr: `${job.fr}, ${where.fr}`, star: st.kind === 'work' || st.kind === 'test',
-        run: () => { if (st.kind === 'locked') { say({ ig: 'Ọ bụbeghị oge.', en: 'Not yet.', fr: 'Pas encore.' }, 2500); return; }
-          goTo(J.places[job.place].at, () => tapPlace(job.place)); } };
-    }) };
-    redraw();
-  };
   const tapPlace = (k: string) => { const acts = placeActs(k); g.menu = acts.length ? { item: k, title: PLACE_NAME[k], acts } : null; redraw(); };
   const tapNpc = (n: Npc) => { g.menu = { item: 'npc:' + n.who, title: { ig: WHO[n.who].name, en: WHO[n.who].name, fr: WHO[n.who].name }, acts: npcActs(n) }; redraw(); };
   const dance = () => {
@@ -490,7 +429,6 @@ export function VillageRoom({ lang, en, spawn, welcome, stages, onLearn, onEnter
           </div>
         )}
 
-        {quiz && <JobQuiz key={quiz.job.id + quiz.mode} job={quiz.job} mode={quiz.mode} qs={quiz.qs} en={en} onDone={quizDone} onClose={closeQuiz} />}
         {card && (
           <div className="lr-card-wrap">
             <div className="lr-card">
@@ -508,7 +446,6 @@ export function VillageRoom({ lang, en, spawn, welcome, stages, onLearn, onEnter
       <div className="lr-bar">
         <button type="button" onClick={dance}><b>Gbaa egwu</b>{hint && <span>{en ? 'Dance' : 'Danse'}</span>}</button>
         <button type="button" onClick={() => tapPlace('home')}><b>🏠 Ụlọ Nne</b>{hint && <span>{en ? 'Home' : 'Maison'}</span>}</button>
-        <button type="button" onClick={jobBoard}><b>💼 Ọrụ</b>{hint && <span>{en ? 'Jobs' : 'Métiers'}</span>}</button>
         <button type="button" className={`lr-hint${hint ? ' is-on' : ''}`} aria-pressed={hint}
           onClick={() => { const v = !hint; setHint(v); localStorage.setItem('afroslang_live_hint', v ? '1' : '0'); sfxPop(); }}>
           💡 <span>{hint ? (en ? 'English on' : 'Français activé') : (en ? 'Show English' : 'Voir le français')}</span>

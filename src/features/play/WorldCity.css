@@ -119,3 +119,8 @@
 /* full screen on every device, so the list has room (phones showed only 1-2 rows inside the stage) */
 .wc-card.wc-servers { position: fixed; inset: 12px; left: 50%; right: auto; top: 12px; bottom: 12px; transform: translateX(-50%);
   width: min(480px, calc(100% - 24px)); height: auto; max-height: none; z-index: 9000; }
+
+/* ── jobs (12/11): a small tag over each workplace ── */
+.wc-job { font-size: 0.62rem; padding: 2px 7px; background: #fff7e8; color: #4a1233; border-color: #4a1233; cursor: pointer; z-index: 9000; }
+.wc-job.is-locked { opacity: 0.55; }
+.wc-job.is-work, .wc-job.is-test { background: #ffd65a; }

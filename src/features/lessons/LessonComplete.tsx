@@ -65,7 +65,7 @@ export function LessonComplete({ interfaceLanguage, xpEarned, onContinue, onBack
   const thanksGloss = tLine ? (en ? tLine[1] : tLine[2])
     : host?.kind === 'chest' ? (en ? 'Open the chest! (on the village path)' : 'Ouvre le coffre ! (sur le chemin du village)')
     : (en ? 'Thank you!' : 'Merci !');
-  const sprite = host ? (host.kind === 'chest' ? `${host.sprite}_open.png` : `${host.sprite}${host.poses ? '_cheer' : ''}.webp`) : null;
+  const sprite = host ? (host.kind === 'chest' ? `${host.sprite}_open.webp` : `${host.sprite}${host.poses ? '_cheer' : ''}.webp`) : null;
 
   return (
     <div className="lc">

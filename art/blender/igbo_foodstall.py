@@ -7,7 +7,6 @@
 # + src/features/lessons/art/act_food.json: tap boxes, where your character stands, the customer's spot, draw depths.
 #
 #   blender -b -P art/blender/igbo_foodstall.py -- <out_dir> <percent> <json_path>
-#   then: python art/pixelize.py igbo/food/
 import sys, os, math, json, random
 
 HERE = os.path.dirname(os.path.abspath(__file__))

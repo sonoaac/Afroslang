@@ -17,7 +17,7 @@
 .gs-chest {
   display: flex; flex-direction: column; align-items: center; border: 0; background: none; cursor: pointer; padding: 0; color: #4a1233; font-weight: 700;
 }
-.gs-chest img { width: 52px; height: 52px; image-rendering: pixelated; }
+.gs-chest img { width: 52px; height: 52px; }
 .gs-chest:disabled { filter: grayscale(0.9); opacity: 0.55; cursor: default; }
 .gs-chest:not(:disabled) img { animation: vsBang 0.9s ease-in-out infinite; }
 .gs-claimed { font-size: 1.6rem; color: #2bb673; width: 52px; text-align: center; }

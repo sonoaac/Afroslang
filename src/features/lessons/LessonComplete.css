@@ -8,7 +8,7 @@
 }
 @keyframes lcIn { from { transform: translateY(24px) scale(0.96); opacity: 0; } }
 .lc-host { display: flex; align-items: flex-end; justify-content: center; gap: 6px; }
-.lc-host img { height: 150px; image-rendering: pixelated; animation: lcJump 0.7s cubic-bezier(0.3, 1.5, 0.5, 1) 0.2s both; }
+.lc-host img { height: 150px; animation: lcJump 0.7s cubic-bezier(0.3, 1.5, 0.5, 1) 0.2s both; }
 @keyframes lcJump { 0% { transform: translateY(14px); } 45% { transform: translateY(-14px); } 100% { transform: none; } }
 .lc-bubble {
   position: relative; margin-bottom: 70px; max-width: 220px; text-align: left; padding: 10px 12px; border-radius: 16px; cursor: pointer;

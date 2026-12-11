@@ -22,7 +22,6 @@ import { LiveStep, liveTaskFor } from '../live/LiveStep';
 import { getStagesForLanguage } from '../../data/lessons';
 import { TalkCard, nameFrom } from './TalkCard';
 import './LessonPremium.css';
-import { igboArt } from '../world/artStyle';
 import { recordAnswer, setLearnerName } from '../game/gameState';
 import { sfxCombo, sfxRight, sfxWrong } from '../game/sfx';
 import { languageSide } from './praise';
@@ -61,7 +60,7 @@ export function LessonScreen({
 
   // The region's character (Blender, art/blender/region_characters.py) stands beside each question
   const guideRegion = getLanguageById(languageId)?.region === 'southern' ? 'south' : (getLanguageById(languageId)?.region ?? 'west');
-  const guideBase = languageId === 'igbo' ? igboArt(`/world/characters/guide_${guideRegion}`) : `/world/characters/guide_${guideRegion}`;
+  const guideBase = languageId === 'igbo' ? `/world/characters/guide_${guideRegion}` : `/world/characters/guide_${guideRegion}`;
   const guideSrc = `${guideBase}.webp`;
   // standing guide beside the question; it steps away while it talks in the feedback below
   const renderGuide = () => <img className={`ls-guide${showFeedback ? ' ls-guide--away' : ''}`} src={guideSrc} alt="" draggable={false} />;

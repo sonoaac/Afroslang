@@ -126,7 +126,7 @@ export function VillageStreet({ languageId, cast, lessons, isEnglish, isLessonCo
         {items.filter(e => !game.encounters.includes(e.id)).map(e => (
           <button key={e.id} className="vs-item" style={{ left: `${e.x}%`, top: TOP + ROW * e.row + 60 }} onClick={() => openItem(e)}
             aria-label={en ? `Something here: ${e.en}` : `Quelque chose ici : ${e.fr}`}>
-            <img src={`/world/igbo-px/items/${e.id}.png`} alt="" draggable={false} />
+            <img src={`/world/igbo/items/${e.id}.webp`} alt="" draggable={false} />
             <span className="vs-item-spark">?</span>
           </button>
         ))}
@@ -139,7 +139,7 @@ export function VillageStreet({ languageId, cast, lessons, isEnglish, isLessonCo
           const hearts = stop.friend ? game.friends[stop.friend] ?? 0 : 0;
           const state = done ? 'done' : isNext ? 'next' : unlocked ? 'open' : 'locked';
           const src = stop.kind === 'chest'
-            ? `${stop.sprite}${done && !chestReady(stop) ? '_open' : ''}.png`
+            ? `${stop.sprite}${done && !chestReady(stop) ? '_open' : ''}.webp`
             : `${stop.sprite}${done && stop.poses ? '_cheer' : ''}.webp`;
           return (
             <button key={stop.slot} className={`vs-stop vs-stop--${state} vs-stop--${stop.kind}`}
@@ -172,7 +172,7 @@ export function VillageStreet({ languageId, cast, lessons, isEnglish, isLessonCo
               <button className="vs-x" onClick={() => setTalk(null)} aria-label={en ? 'Close' : 'Fermer'}>×</button>
               <div className="vs-sheet-who">
                 <img src={stop.kind === 'chest'
-                  ? `${stop.sprite}${(done && !chestReady(stop)) || opening ? '_open' : ''}.png`
+                  ? `${stop.sprite}${(done && !chestReady(stop)) || opening ? '_open' : ''}.webp`
                   : `${stop.sprite}${done && stop.poses ? '_cheer' : ''}.webp`}
                   className={opening ? 'vs-shake' : ''} alt="" draggable={false} />
                 <div>
@@ -204,7 +204,7 @@ export function VillageStreet({ languageId, cast, lessons, isEnglish, isLessonCo
         <div className="vs-sheet-back" onClick={() => quiz.picked && setQuiz(null)}>
           <div className="vs-sheet vs-quiz" role="dialog" onClick={e => e.stopPropagation()}>
             <button className="vs-x" onClick={() => setQuiz(null)} aria-label={en ? 'Close' : 'Fermer'}>×</button>
-            <img className="vs-quiz-pic" src={`/world/igbo-px/items/${quiz.id}.png`} alt="" draggable={false} />
+            <img className="vs-quiz-pic" src={`/world/igbo/items/${quiz.id}.webp`} alt="" draggable={false} />
             <h3>{en ? 'What is this in Igbo?' : "Comment dit-on ça en igbo ?"}</h3>
             <div className="vs-quiz-opts">
               {quiz.options.map(o => (

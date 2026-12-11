@@ -5,7 +5,7 @@
 //   board → walk up and point · duster → fetch it from the table, wipe the board · chalk → fetch it, write your name
 //   book → sit down and open it
 // Wrong taps still play (you see what you did), then the teacher says "Mba!" and the goal glows.
-// Art: art/blender/igbo_school.py (room / desk / prop layers + act_school.json), pixelized by art/pixelize.py.
+// Art: art/blender/igbo_school.py (room / desk / prop layers + act_school.json).
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Exercise } from '../../types';
 import SCHOOL from './art/act_school.json';
@@ -14,11 +14,10 @@ import { useAvatar } from '../avatar/avatarState';
 import { useGame } from '../game/gameState';
 import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
-import { igboArt } from '../world/artStyle';
 import './ActScene.css';
 
-const BASE = igboArt('/world/igbo/school');
-const TALK = igboArt('/world/igbo/talk');
+const BASE = '/world/igbo/school';
+const TALK = '/world/igbo/talk';
 type Foot = { x: number; y: number; h: number };
 type Box = { x0: number; y0: number; x1: number; y1: number };
 

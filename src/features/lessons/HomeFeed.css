@@ -993,10 +993,6 @@
 .lp-view-toggle button.is-on { background: #b8322a; color: #fff4e2; }
 @media (max-width: 480px) { .lp-view-toggle button { padding: 6px 9px; font-size: 0.78rem; } }
 
-/* Pixel / 3D art switch for the Igbo world (artStyle.ts) */
-.lp-art-row { display: flex; justify-content: flex-end; margin: 0 0 8px; }
-.lp-art-row { display: flex; justify-content: flex-end; margin: 0 0 8px; }
-.lp-art-toggle button { font-size: 0.78rem; padding-inline: 8px; }
 
 /* a stage's sections (Village Square → 1 Greetings & Introductions, 2 Greetings through the day, …) */
 .lp-section { width: 100%; margin-bottom: 18px; }

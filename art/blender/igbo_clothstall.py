@@ -7,7 +7,6 @@
 # + src/features/lessons/art/act_cloth.json
 #
 #   blender -b -P art/blender/igbo_clothstall.py -- <out_dir> <percent> <json_path>
-#   then: python art/pixelize.py igbo/cloth/
 import sys, os, math, json, random
 
 HERE = os.path.dirname(os.path.abspath(__file__))

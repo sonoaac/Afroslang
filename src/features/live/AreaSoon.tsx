@@ -45,11 +45,11 @@ export function WorldLocked({ en, best, onExit }: { en: boolean; best: SectionPr
     <div className="lr as">
       <header className="lr-top">
         <button type="button" className="lr-back" onClick={onExit} aria-label={en ? 'Back' : 'Retour'}>←</button>
-        <div className="lr-title"><b>{en ? 'The open world' : 'Le monde ouvert'}</b><span>{en ? 'One world: all of Africa' : "Un seul monde : toute l'Afrique"}</span></div>
+        <div className="lr-title"><b>AAO</b><span>{en ? 'Africa as One' : "L'Afrique unie"}</span></div>
       </header>
       <div className="as-map"><img src="/world/africa/map.webp" alt={en ? 'Map of Africa' : "Carte de l'Afrique"} draggable={false} /></div>
       <div className="as-card">
-        <p><b>{en ? 'Pass one section to open the world.' : 'Termine une section pour ouvrir le monde.'}</b>{' '}
+        <p><b>{en ? 'Pass one section to open AAO.' : 'Termine une section pour ouvrir AAO.'}</b>{' '}
           {en ? 'Finish every lesson of any one section, in any language, and you can walk the whole of Africa, meet people and teleport to country servers.'
             : "Termine toutes les leçons d'une section, dans n'importe quelle langue, et tu pourras parcourir toute l'Afrique, rencontrer des gens et te téléporter vers les serveurs des pays."}</p>
         {best && (

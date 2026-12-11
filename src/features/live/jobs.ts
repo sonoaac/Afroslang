@@ -1,29 +1,27 @@
-// Jobs in the open world (user 12/10: "get rich because a certain job only allows you passing tests, theres timer so
-// cheating is not possible"). Each village place has a job. You unlock it by passing a TIMED test drawn from that
-// place's stage of the course; then you work timed shifts there that pay in the area's money (one wallet,
+// Jobs in the gaming WORLD (user 12/10: "get rich because a certain job only allows you passing tests, theres timer so
+// cheating is not possible"; 12/11: jobs live in the World city only, not in the learning village). Seven jobs, one per
+// course stage of the language you learn; each has a workplace in Africa City (WorldCity JOB_SPOT). You unlock a job by
+// passing a TIMED test drawn from that stage; then you work timed shifts that pay in the area's money (one wallet,
 // moneyWord()). The timer is the anti-cheat: 8 s a question, and leaving the tab counts as running out of time.
 // Offline for now: the online version moves the questions + scoring to the server (notes/online-plan.md §5).
-// Job names need native review.
 import type { Exercise, Stage } from '../../types';
 
 export interface Job {
   id: string;
-  place: string;            // village place key (VillageRoom J.places)
   stage: number;            // the course stage its test comes from
-  ig: string; en: string; fr: string;
+  en: string; fr: string;
   pay: number;              // money for a perfect shift
 }
 
 export const JOBS: Job[] = [
-  { id: 'guide', place: 'square', stage: 0, ig: 'Onye nduzi', en: 'Village guide', fr: 'Guide du village', pay: 12 },
-  { id: 'messenger', place: 'obi', stage: 1, ig: 'Onye ozi Ichie', en: "The elder's messenger", fr: "Messager de l'aîné", pay: 16 },
-  { id: 'school', place: 'school', stage: 2, ig: 'Onye inyeaka n\'ụlọ akwụkwọ', en: 'School helper', fr: "Aide à l'école", pay: 20 },
-  { id: 'shop', place: 'shop', stage: 3, ig: 'Onye ọrụ Emeka', en: "Emeka's shop hand", fr: "Vendeur chez Emeka", pay: 25 },
-  { id: 'trader', place: 'market', stage: 4, ig: 'Onye ahịa', en: 'Market trader', fr: 'Marchand(e)', pay: 32 },
-  { id: 'cook', place: 'home', stage: 5, ig: 'Osi nri', en: "Nne's cook", fr: 'Cuisinier(ère) de Nne', pay: 38 },
-  { id: 'drummer', place: 'festival', stage: 6, ig: 'Onye ọkụ igba', en: 'Festival drummer', fr: 'Tambour de la fête', pay: 45 },
+  { id: 'guide', stage: 0, en: 'Plaza guide', fr: 'Guide de la place', pay: 12 },
+  { id: 'messenger', stage: 1, en: 'Messenger', fr: 'Coursier(ère)', pay: 16 },
+  { id: 'school', stage: 2, en: "Library helper", fr: 'Aide à la bibliothèque', pay: 20 },
+  { id: 'shop', stage: 3, en: 'Shop hand', fr: 'Vendeur(se)', pay: 25 },
+  { id: 'trader', stage: 4, en: 'Market trader', fr: 'Marchand(e)', pay: 32 },
+  { id: 'cook', stage: 5, en: 'Café cook', fr: 'Cuisinier(ère) du café', pay: 38 },
+  { id: 'drummer', stage: 6, en: 'Music-shop drummer', fr: 'Batteur du magasin de musique', pay: 45 },
 ];
-export const jobAt = (place: string) => JOBS.find(j => j.place === place);
 
 export const TEST_N = 10, TEST_PASS = 8, SHIFT_N = 6, SECONDS = 8;
 export const RETRY_MS = 2 * 60_000;          // after a failed test

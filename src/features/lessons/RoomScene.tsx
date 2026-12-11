@@ -12,9 +12,8 @@ import type { Exercise, SceneState } from '../../types';
 import './RoomScene.css';
 import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
-import { igboArt } from '../world/artStyle';
 
-const BASE = igboArt('/world/igbo/room');
+const BASE = '/world/igbo/room';
 // tap targets in % of the image (from art/blender/igbo_room.py → hotspots.json)
 const SPOTS = {
   door: { x0: 57.5, y0: 24, x1: 70.5, y1: 59 },

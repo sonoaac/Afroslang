@@ -65,7 +65,7 @@
 @keyframes lrBobN { 50% { translate: 0 -2%; } }
 .lr-me { position: absolute; pointer-events: none; }
 .lr-me-in { position: absolute; inset: 0; }
-.lr-me img { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; max-width: none; }
+.lr-me img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
 .lr-me.is-walking .lr-me-in img { animation: lrBob 0.32s steps(2) infinite; }
 @keyframes lrBob { 0% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-3%) rotate(2deg); } }
 .lr-me.is-busy .lr-me-in img { animation: lrWork 0.3s ease-in-out infinite alternate; transform-origin: 50% 90%; }

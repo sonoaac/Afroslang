@@ -1,7 +1,6 @@
 // Who hosts each lesson on the interactive village path (Igbo stage 1, notes/game-design.md).
 // One villager per lesson slot: their pixel sprite, an Igbo line (+ gloss) they say when you tap them,
 // and what you are helping them with. Slot 5 is the chest (Revision), slot 7 the village head's test.
-import { igboArt } from '../world/artStyle';
 import SECTION_CASTS from './sectionCasts.json';   // later sections of stages 2-7 (art/lessons/igbo_section_kit.py)
 
 export interface CastStop {
@@ -17,7 +16,7 @@ export interface CastStop {
   title?: string;                  // title earned by finishing this lesson
 }
 
-const T = (p: string) => igboArt(`/world/igbo/${p}`);
+const T = (p: string) => `/world/igbo/${p}`;
 
 export const IGBO_STAGE1: CastStop[] = [
   { slot: 0, kind: 'villager', friend: 'ugo', name: 'Ugo', sprite: T('talk/ugo'), poses: true,
@@ -32,7 +31,7 @@ export const IGBO_STAGE1: CastStop[] = [
   { slot: 3, kind: 'villager', friend: 'ada', name: 'Adaeze', sprite: T('talk/woman'), poses: true,
     line: 'Ebee ka ahịa dị?', gloss: ['Where is the market?', 'Où est le marché ?'],
     help: ['Show Ugo the way and tidy the veranda', 'Montre le chemin à Ugo et range la véranda'] },
-  { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo-px/items/akpati',
+  { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo/items/akpati',
     line: 'Meghee akpati!', gloss: ['Open the chest!', 'Ouvre le coffre !'],
     help: ['Revise everything so far to open the chest', 'Révise tout pour ouvrir le coffre'] },
   { slot: 5, kind: 'villager', friend: 'ugo', name: 'Ugo', sprite: T('talk/ugo'), poses: true,
@@ -57,7 +56,7 @@ export const IGBO_STAGE2: CastStop[] = [
   { slot: 3, kind: 'villager', friend: 'obinna', name: 'Obinna', sprite: T('backdrop/dancer_a'),
     line: 'Bịa! Gbaa egwu!', gloss: ['Come! Dance!', 'Viens ! Danse !'],
     help: ['Follow the dancer: come, go, get up, look, dance', 'Suis le danseur : viens, va, lève-toi, regarde, danse'] },
-  { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo-px/items/akpati',
+  { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo/items/akpati',
     line: 'Meghee akpati!', gloss: ['Open the chest!', 'Ouvre le coffre !'],
     help: ['Revise the Obi lessons to open the chest', "Révise les leçons de l'Obi pour ouvrir le coffre"] },
   { slot: 5, kind: 'villager', friend: 'ichie', name: 'Ichie Nnamdi', sprite: T('talk/elder'), poses: true,
@@ -82,7 +81,7 @@ export const IGBO_STAGE3: CastStop[] = [
   { slot: 3, kind: 'villager', friend: 'ugo', name: 'Ugo', sprite: T('talk/ugo'), poses: true,
     line: 'Otu, abụọ, atọ!', gloss: ['One, two, three!', 'Un, deux, trois !'],
     help: ['Count from 1 to 10 at the stall', "Compte de 1 à 10 à l'étal"] },
-  { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo-px/items/akpati',
+  { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo/items/akpati',
     line: 'Meghee akpati!', gloss: ['Open the chest!', 'Ouvre le coffre !'],
     help: ['Revise school, the stall, the kitchen and numbers to open the chest', "Révise l'école, l'étal, la cuisine et les nombres pour ouvrir le coffre"] },
   { slot: 5, kind: 'villager', friend: 'ada', name: 'Adaeze', sprite: T('talk/woman'), poses: true,
@@ -107,7 +106,7 @@ export const IGBO_STAGE4: CastStop[] = [
   { slot: 3, kind: 'villager', friend: 'ada', name: 'Adaeze', sprite: T('talk/woman'), poses: true,
     line: "Tinye ncha n'elu tebụl.", gloss: ['Put the soap on the table.', 'Mets le savon sur la table.'],
     help: ['Tidy the shop: on, in, under', 'Range la boutique : sur, dans, sous'] },
-  { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo-px/items/akpati',
+  { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo/items/akpati',
     line: 'Meghee akpati!', gloss: ['Open the chest!', 'Ouvre le coffre !'],
     help: ['Revise the shop lessons to open the chest', 'Révise les leçons de la boutique pour ouvrir le coffre'] },
   { slot: 5, kind: 'villager', friend: 'ichie', name: 'Ichie Nnamdi', sprite: T('talk/elder'), poses: true,
@@ -131,7 +130,7 @@ export const IGBO_STAGE5: CastStop[] = [
   { slot: 3, kind: 'villager', friend: 'ada', name: 'Adaeze', sprite: T('talk/woman'), poses: true,
     line: 'Metụ isi gị aka.', gloss: ['Touch your head.', 'Touche ta tête.'],
     help: ['Name the parts of your body: touch them on your own character', 'Nomme les parties du corps : touche-les sur ton personnage'] },
-  { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo-px/items/akpati',
+  { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo/items/akpati',
     line: 'Meghee akpati!', gloss: ['Open the chest!', 'Ouvre le coffre !'],
     help: ['Revise the market lessons to open the chest', 'Révise les leçons du marché pour ouvrir le coffre'] },
   { slot: 5, kind: 'villager', friend: 'ugo', name: 'Ugo', sprite: T('talk/ugo'), poses: true,
@@ -155,7 +154,7 @@ export const IGBO_STAGE6: CastStop[] = [
   { slot: 3, kind: 'villager', friend: 'ada', name: 'Adaeze', sprite: T('talk/woman'), poses: true,
     line: 'Bịa rie nri!', gloss: ['Come and eat!', 'Viens manger !'],
     help: ['Breakfast, lunch and dinner', 'Petit-déjeuner, déjeuner et dîner'] },
-  { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo-px/items/akpati',
+  { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo/items/akpati',
     line: 'Meghee akpati!', gloss: ['Open the chest!', 'Ouvre le coffre !'],
     help: ['Revise the kitchen lessons to open the chest', 'Révise les leçons de la cuisine pour ouvrir le coffre'] },
   { slot: 5, kind: 'villager', friend: 'ugo', name: 'Ugo', sprite: T('talk/ugo'), poses: true,
@@ -179,7 +178,7 @@ export const IGBO_STAGE7: CastStop[] = [
   { slot: 3, kind: 'villager', friend: 'ichie', name: 'Ichie Nnamdi', sprite: T('talk/elder'), poses: true,
     line: 'Chukwu gọzie unu!', gloss: ['God bless you all!', 'Que Dieu vous bénisse !'],
     help: ['Festival wishes and blessings', 'Les vœux et bénédictions de la fête'] },
-  { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo-px/items/akpati',
+  { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo/items/akpati',
     line: 'Meghee akpati!', gloss: ['Open the chest!', 'Ouvre le coffre !'],
     help: ['Revise the festival lessons to open the chest', 'Révise les leçons de la fête pour ouvrir le coffre'] },
   { slot: 5, kind: 'villager', friend: 'ada', name: 'Adaeze', sprite: T('talk/woman'), poses: true,
@@ -207,7 +206,7 @@ export const IGBO_SECTIONS: Record<string, CastStop[]> = {
     { slot: 3, kind: 'villager', friend: 'obinna', name: 'Obinna', sprite: T('backdrop/dancer_a'),
       line: 'Taa, anyị ga-agba egwu!', gloss: ['Today we dance!', "Aujourd'hui on danse !"],
       help: ['Today, tomorrow, yesterday with Obinna', "Aujourd'hui, demain, hier avec Obinna"] },
-    { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo-px/items/akpati',
+    { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo/items/akpati',
       line: 'Meghee akpati!', gloss: ['Open the chest!', 'Ouvre le coffre !'],
       help: ['Revise the greetings of the day to open the chest', 'Révise les salutations du jour pour ouvrir le coffre'] },
     { slot: 5, kind: 'villager', friend: 'ugo', name: 'Ugo', sprite: T('talk/ugo'), poses: true,
@@ -231,7 +230,7 @@ export const IGBO_SECTIONS: Record<string, CastStop[]> = {
     { slot: 3, kind: 'villager', friend: 'ada', name: 'Adaeze', sprite: T('talk/woman'), poses: true,
       line: 'Kedụ maka ezinụlọ gị?', gloss: ['How is your family?', 'Comment va ta famille ?'],
       help: ['Ask after the family with Adaeze', 'Prends des nouvelles de la famille avec Adaeze'] },
-    { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo-px/items/akpati',
+    { slot: 4, kind: 'chest', name: 'Akpati', sprite: '/world/igbo/items/akpati',
       line: 'Meghee akpati!', gloss: ['Open the chest!', 'Ouvre le coffre !'],
       help: ['Revise friendly and polite greetings to open the chest', 'Révise les salutations amicales et polies pour ouvrir le coffre'] },
     { slot: 5, kind: 'villager', friend: 'ugo', name: 'Ugo', sprite: T('talk/ugo'), poses: true,
@@ -245,7 +244,7 @@ export const IGBO_SECTIONS: Record<string, CastStop[]> = {
 
 // the generated casts store sprite paths relative to /world/igbo (villagers) or 'items/akpati' (the chest)
 for (const [key, stops] of Object.entries(SECTION_CASTS as unknown as Record<string, CastStop[]>)) {
-  IGBO_SECTIONS[key] = stops.map(c => ({ ...c, sprite: c.kind === 'chest' ? '/world/igbo-px/items/akpati' : T(c.sprite) }));
+  IGBO_SECTIONS[key] = stops.map(c => ({ ...c, sprite: c.kind === 'chest' ? '/world/igbo/items/akpati' : T(c.sprite) }));
 }
 
 export function castFor(languageId: string | undefined, stageIndex: number, sectionIndex = 0): CastStop[] | null {

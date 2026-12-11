@@ -249,5 +249,7 @@ input, textarea {
   display: none;  /* Chrome, Safari and Opera */
 }
 
-/* pixel-art pictures (art/pixelize.py -> /world/*-px/) stay crisp at any size */
-img[src*="-px/"], image[href*="-px/"] { image-rendering: pixelated; }
+
+/* AAO (Africa as One) tab icon: a cut-out of Africa from the Blender map, coloured like the text (12/11) */
+.icon-africa { display: inline-block; width: 1.25rem; height: 1.25rem; background: currentColor;
+  -webkit-mask: url('/icons/africa.png') center / contain no-repeat; mask: url('/icons/africa.png') center / contain no-repeat; }
