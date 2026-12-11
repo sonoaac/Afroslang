@@ -1,0 +1,87 @@
+// One LANGUAGE PACK per language with a built world (12/11, user: "lessons for other languages, Igbo as the
+// blueprint"; Yoruba next, its own setting). Everything a scene, a guide or the village needs that is not lesson data:
+// the art folder, the cast's names, number words, scene layouts (from each language's Blender scripts), body words.
+// Lesson data (src/data/lessons/<lang>.ts) keeps the SAME shape for every language: act / talk / scene / place steps
+// name roles (woman = the girl guide, ugo = the boy guide, elder, obinna = the dancer / drummer), not people, so a
+// generator writes one format and the pack decides who that is. A component asks with useLangPack() (LessonScreen
+// provides it) or packOf(lang).
+import { createContext, useContext } from 'react';
+import OBI from '../lessons/art/act_obi.json';
+import FOOD from '../lessons/art/act_food.json';
+import KITCHEN from '../lessons/art/act_kitchen.json';
+import CLOTH from '../lessons/art/act_cloth.json';
+import SHOP from '../lessons/art/act_shop.json';
+import SCHOOL from '../lessons/art/act_school.json';
+import ROAD from '../lessons/art/place_road.json';
+import BALL from '../lessons/art/place_ball.json';
+
+export type Role = 'woman' | 'ugo' | 'elder' | 'obinna';
+export type SceneKey = 'obi' | 'food' | 'kitchen' | 'cloth' | 'shop' | 'school' | 'road' | 'ball';
+type Two = [string, string];   // English, French
+
+export interface LangPack {
+  id: string;
+  /** the language's own name, e.g. "Igbo" */
+  name: string;
+  /** art root: <art>/talk, /obi, /food, /kitchen, /cloth, /shop, /school, /place, /room, /backdrop, /items, /live, /village */
+  art: string;
+  /** who plays each role */
+  cast: Record<Role, string>;
+  /** the role that has no talk poses (its two backdrop dance frames stand in) */
+  noPoses: Role[];
+  /** a number in the language (counting steps, prices) */
+  number: (n: number) => string;
+  /** scene layouts written by the language's Blender scripts */
+  scenes: Record<SceneKey, unknown>;
+  /** scene picture alt texts */
+  alt: Partial<Record<SceneKey, Two>>;
+  /** body words (BodyScene): head, eye, nose, mouth, ear, hand, belly, leg */
+  body: Record<string, string>;
+  /** landmarks on the crossroads (PlaceScene road): name in the language + English + French */
+  roadTags: Record<'ahead' | 'left' | 'right', [string, string, string]>;
+  /** "Mba!" = no / wrong, said in live steps */
+  no: string;
+  /** "Ọ dị mma!" = well done */
+  good: string;
+}
+
+// ── Igbo (the blueprint) ─────────────────────────────────────────────────────────────────────────────────────────
+/** Igbo numbers 1-10, for the counting steps. */
+export const IGBO_NUM = ['otu', 'abụọ', 'atọ', 'anọ', 'ise', 'isii', 'asaa', 'asatọ', 'itoolu', 'iri'];
+/** A number in Igbo: 1-10, then tens up to 100 (iri abụọ = 20, narị = 100). Other numbers: the digits. */
+export function igboNumber(n: number): string {
+  if (n >= 1 && n <= 10) return IGBO_NUM[n - 1];
+  if (n === 100) return 'narị';
+  if (n > 10 && n < 100 && n % 10 === 0) return `iri ${IGBO_NUM[n / 10 - 1]}`;
+  if (n > 10 && n < 20) return `iri na ${IGBO_NUM[n - 11]}`;
+  return String(n);
+}
+
+export const IGBO_PACK: LangPack = {
+  id: 'igbo', name: 'Igbo', art: '/world/igbo',
+  cast: { woman: 'Adaeze', ugo: 'Ugo', elder: 'Ichie Nnamdi', obinna: 'Obinna' },
+  noPoses: ['obinna'],
+  number: igboNumber,
+  scenes: { obi: OBI, food: FOOD, kitchen: KITCHEN, cloth: CLOTH, shop: SHOP, school: SCHOOL, road: ROAD, ball: BALL },
+  alt: {
+    obi: ["The yard in front of the elder's Obi", "La cour devant l'Obi de l'ancien"],
+    food: ['A food stall at the market', 'Un étal de nourriture au marché'],
+    kitchen: ["Nne's kitchen (usekwu) with the fire", 'La cuisine de Nne (usekwu) avec le feu'],
+    cloth: ['A cloth stall at Nkwọ market', 'Un étal de tissus au marché Nkwọ'],
+    shop: ["Emeka's corner shop", "La boutique d'Emeka"],
+  },
+  body: { head: 'isi', eye: 'anya', nose: 'imi', mouth: 'ọnụ', ear: 'ntị', hand: 'aka', belly: 'afọ', leg: 'ụkwụ' },
+  roadTags: { ahead: ['Ahịa', 'market', 'marché'], left: ['Ụlọ', 'home', 'maison'], right: ['Ụlọ akwụkwọ', 'school', 'école'] },
+  no: 'Mba!', good: 'Ọ dị mma!',
+};
+
+const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK };
+
+/** the pack of a language, or null when it has no world yet (plain lessons only) */
+export const packOf = (lang?: string | null): LangPack | null => (lang ? PACKS[lang] ?? null : null);
+export const hasPack = (lang?: string | null) => !!packOf(lang);
+
+const Ctx = createContext<LangPack>(IGBO_PACK);
+export const LangPackProvider = Ctx.Provider;
+/** the pack of the lesson being played (Igbo when nothing provides one, as before) */
+export const useLangPack = () => useContext(Ctx);

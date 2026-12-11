@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { ensureExerciseCount } from './features/lessons/lessonPrep';
 import { Routes, Route, Navigate, useNavigate, useParams, useLocation } from 'react-router-dom';
 import { InterfaceLanguage, AfricanLanguage, UserProgress, Lesson } from './types';
 import { LandingPage } from './components/landing/LandingPage';
@@ -121,6 +122,10 @@ function LearnView({
     );
     // the first-visit cooking intro was removed 12/10 (user): a language always opens on its lessons
     setSubScreen('path');
+    // dev / test bots: localStorage afroslang_dev_lesson = a lesson id opens that lesson straight away
+    const devId = localStorage.getItem('afroslang_dev_lesson');
+    const dev = devId ? getStagesForLanguage(language).flatMap(st => st.lessons).find(l => l.id === devId) : undefined;
+    if (dev) handleStartLesson({ ...dev, exercises: ensureExerciseCount(dev.exercises || [], 20, dev.id) });
   }, [language]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const getCurrentProgress = (): UserProgress =>

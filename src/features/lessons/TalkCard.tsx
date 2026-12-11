@@ -9,14 +9,13 @@
 import { useEffect, useState } from 'react';
 import type { Exercise } from '../../types';
 import './TalkCard.css';
+import { useLangPack } from '../langpack/langPack';
 import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
 
-const BASE = '/world/igbo/talk';
 const FILE = { ugo: 'ugo', ada: 'woman', elder: 'elder', obinna: '../backdrop/dancer' } as const;
-const NAME = { ugo: 'Ugo', ada: 'Adaeze', elder: 'Ichie Nnamdi', obinna: 'Obinna' } as const;
-// Obinna (the Atilogwu dancer) has no talk poses: his two dance frames stand in (_a, _b)
-const NO_POSES = new Set(['obinna']);   // Ichie = titled elder (stage 1 lessons 6-7)
+// talk.who -> the pack's role (names + sprite folder come from the language pack)
+const ROLE = { ugo: 'ugo', ada: 'woman', elder: 'elder', obinna: 'obinna' } as const;
 
 /** The learner's own name out of "Aha m bụ Sam" (for the reply). */
 export function nameFrom(answer: string, prefix?: string): string {
@@ -36,6 +35,8 @@ interface Props {
 
 export function TalkCard({ exercise, english, answered, correct, answer }: Props) {
   const talk = exercise.talk!;
+  const pack = useLangPack();
+  const BASE = `${pack.art}/talk`;
   const file = FILE[talk.who];
   const [frame, setFrame] = useState(0);
 
@@ -48,10 +49,10 @@ export function TalkCard({ exercise, english, answered, correct, answer }: Props
   }, [exercise.id, talk.wave]);
 
   useEffect(() => {
-    (NO_POSES.has(talk.who) ? ['_a', '_b'] : ['', '_cheer', '_oops', '_waveA', '_waveB']).forEach(sfx => { new Image().src = `${BASE}/${file}${sfx}.webp`; });
+    (pack.noPoses.includes(ROLE[talk.who]) ? ['_a', '_b'] : ['', '_cheer', '_oops', '_waveA', '_waveB']).forEach(sfx => { new Image().src = `${BASE}/${file}${sfx}.webp`; });
   }, [file, talk.who]);
 
-  const pose = NO_POSES.has(talk.who)
+  const pose = pack.noPoses.includes(ROLE[talk.who])
     ? (answered ? (correct ? '_b' : '_a') : talk.wave && frame < 8 && frame % 2 ? '_b' : '_a')
     : answered
       ? (correct ? '_cheer' : '_oops')
@@ -65,9 +66,9 @@ export function TalkCard({ exercise, english, answered, correct, answer }: Props
     <div className={`tc tc--${talk.who}`}>
       <div className="tc-row">
         <img className={`tc-who tc-who--${answered ? (correct ? 'yes' : 'no') : 'idle'}`}
-          src={`${BASE}/${file}${pose}.webp`} alt={NAME[talk.who]} draggable={false} />
+          src={`${BASE}/${file}${pose}.webp`} alt={pack.cast[ROLE[talk.who]]} draggable={false} />
         <div className="tc-bubble" key={line}>
-          <span className="tc-name">{NAME[talk.who]}</span>
+          <span className="tc-name">{pack.cast[ROLE[talk.who]]}</span>
           <p className="tc-line">
             {line}
             {VOICE_ON && !answered && (

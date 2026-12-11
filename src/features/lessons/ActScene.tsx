@@ -8,7 +8,9 @@
 // Art: art/blender/igbo_school.py (room / desk / prop layers + act_school.json).
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Exercise } from '../../types';
-import SCHOOL from './art/act_school.json';
+import SCHOOL_IG from './art/act_school.json';
+import { useLangPack } from '../langpack/langPack';
+type SchoolJson = typeof SCHOOL_IG;
 import { layers } from '../avatar/avatarCatalog';
 import { useAvatar } from '../avatar/avatarState';
 import { useGame } from '../game/gameState';
@@ -16,8 +18,6 @@ import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
 import './ActScene.css';
 
-const BASE = '/world/igbo/school';
-const TALK = '/world/igbo/talk';
 type Foot = { x: number; y: number; h: number };
 type Box = { x0: number; y0: number; x1: number; y1: number };
 
@@ -32,15 +32,14 @@ export const SCHOOL_ACTIONS = {
   book: ['Open your book', 'Ouvre ton livre'],
 } as const;
 type Act = keyof typeof SCHOOL_ACTIONS;
-const SPOT_OF: Record<Exclude<Act, 'stand'>, keyof typeof SCHOOL.spots> = {
+const SPOT_OF: Record<Exclude<Act, 'stand'>, keyof SchoolJson['spots']> = {
   sit: 'bench', bag: 'bag', point: 'board', erase: 'duster', write: 'chalk', book: 'book',
 };
 
 // the avatar sprite (133 x 160): feet at 91 % of its height, the body spans 74 %
 const AV = { bottom: 0.9125, span: 0.744, aspect: 133 / 160 };
-const RATIO = SCHOOL.h / SCHOOL.w;                       // % of height → % of width
 
-function avatarBox(f: Foot) {
+function avatarBox(f: Foot, RATIO: number) {   // RATIO: % of height → % of width
   const h = f.h / AV.span;
   return { left: f.x - (h * RATIO * AV.aspect) / 2, top: f.y - h * AV.bottom, height: h, width: h * RATIO * AV.aspect };
 }
@@ -52,9 +51,13 @@ interface Props { exercise: Exercise; english: boolean; answered: boolean; corre
 
 export function ActScene({ exercise, english, answered, correct, onPick }: Props) {
   const act = exercise.act!;
+  const pack = useLangPack();
+  const SCHOOL = pack.scenes.school as SchoolJson;
+  const RATIO = SCHOOL.h / SCHOOL.w;
+  const BASE = `${pack.art}/school`, TALK = `${pack.art}/talk`;
   const start = act.start ?? {};
   const look = useAvatar().look;
-  const name = useGame('igbo').name;
+  const name = useGame(pack.id).name;
   const S = SCHOOL.stand as Record<string, Foot>;
 
   const [pos, setPos] = useState<Foot>(S.seat);
@@ -139,7 +142,7 @@ export function ActScene({ exercise, english, answered, correct, onPick }: Props
   }
 
   // ── drawing ────────────────────────────────────────────────────────────────
-  const me = avatarBox(pos);
+  const me = avatarBox(pos, RATIO);
   const drop = seated ? SCHOOL.seatDrop * me.height * AV.span : 0;
   const hand = { x: me.left + me.width * 0.68, y: pos.y - pos.h * 0.42 - drop };
   const carryStyle = (k: 'bag' | 'duster' | 'chalk') => {

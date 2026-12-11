@@ -10,10 +10,10 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Exercise, SceneState } from '../../types';
 import './RoomScene.css';
+import { useLangPack } from '../langpack/langPack';
 import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
 
-const BASE = '/world/igbo/room';
 // tap targets in % of the image (from art/blender/igbo_room.py → hotspots.json)
 const SPOTS = {
   door: { x0: 57.5, y0: 24, x1: 70.5, y1: 59 },
@@ -37,7 +37,7 @@ function after(thing: Thing, s: SceneState): SceneState {
   return thing === 'door' ? { ...s, door: s.door === 'open' ? 'closed' : 'open' } : { ...s, lamp: s.lamp === 'on' ? 'off' : 'on' };
 }
 
-const img = (door: Door, lamp: 'on' | 'off') => `${BASE}/room_${door}_${lamp}.webp`;
+const img = (BASE: string, door: Door, lamp: 'on' | 'off') => `${BASE}/room_${door}_${lamp}.webp`;
 
 interface Props {
   exercise: Exercise;
@@ -49,6 +49,7 @@ interface Props {
 
 export function RoomScene({ exercise, english, answered, correct, onPick }: Props) {
   const scene = exercise.scene!;
+  const BASE = `${useLangPack().art}/room`;
   const [door, setDoor] = useState<Door>(scene.start.door);
   const [lamp, setLamp] = useState(scene.start.lamp);
   const [busy, setBusy] = useState(false);
@@ -61,7 +62,7 @@ export function RoomScene({ exercise, english, answered, correct, onPick }: Prop
   }, [exercise.id, scene.start.door, scene.start.lamp]);
 
   useEffect(() => {                                    // preload every state so the reaction never flashes
-    (['open', 'half', 'closed'] as Door[]).forEach(d => (['on', 'off'] as const).forEach(l => { new Image().src = img(d, l); }));
+    (['open', 'half', 'closed'] as Door[]).forEach(d => (['on', 'off'] as const).forEach(l => { new Image().src = img(BASE, d, l); }));
     ['woman', 'woman_cheer', 'woman_oops'].forEach(n => { new Image().src = `${BASE}/${n}.webp`; });
   }, []);
 
@@ -92,7 +93,7 @@ export function RoomScene({ exercise, english, answered, correct, onPick }: Prop
     <div className="rs">
       <p className="rs-ask">{english ? exercise.question : exercise.questionFr}</p>
       <div className={`rs-stage${answered ? (correct ? ' rs-stage--yes' : ' rs-stage--no') : ''}`}>
-        <img className="rs-room" src={img(door, lamp)} alt={english ? 'Her bedroom' : 'Sa chambre'} draggable={false} />
+        <img className="rs-room" src={img(BASE, door, lamp)} alt={english ? 'Her bedroom' : 'Sa chambre'} draggable={false} />
         <img className={`rs-woman rs-woman--${pose}`} src={`${BASE}/${pose}.webp`} alt="" draggable={false} />
         <div className="rs-bubble" key={bubble}>
           <b>{bubble}</b>{bubbleGloss && <span> {bubbleGloss}</span>}
@@ -114,9 +115,9 @@ export function RoomScene({ exercise, english, answered, correct, onPick }: Prop
       </div>
       {answered && (
         <div className="rs-overview">
-          <img src={img(scene.start.door, scene.start.lamp)} alt="" />
+          <img src={img(BASE, scene.start.door, scene.start.lamp)} alt="" />
           <span className="rs-arrow">→</span>
-          <img src={img(goal.door as Door, goal.lamp)} alt="" />
+          <img src={img(BASE, goal.door as Door, goal.lamp)} alt="" />
           <p><b>{scene.line.replace(/!$/, '')}</b><br />{english ? exercise.correctAnswer : (exercise.correctAnswerFr ?? exercise.correctAnswer)}</p>
         </div>
       )}

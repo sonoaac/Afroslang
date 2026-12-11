@@ -9,14 +9,13 @@
 // Tap boxes, walk paths and where people stand come from the render's own projection (art/place_*.json).
 import { useEffect, useRef, useState } from 'react';
 import type { Exercise } from '../../types';
-import ROAD from './art/place_road.json';
-import BALL from './art/place_ball.json';
+import ROAD_IG from './art/place_road.json';
+import BALL_IG from './art/place_ball.json';
+import { useLangPack } from '../langpack/langPack';
 import './PlaceScene.css';
 import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
 
-const BASE = '/world/igbo/place';
-const TALK = '/world/igbo/talk';
 
 type Box = { x0: number; y0: number; x1: number; y1: number };
 type Foot = { x: number; y: number; h: number };
@@ -36,13 +35,6 @@ export const PLACE_ACTIONS = {
     ime: ['Put the ball in the chest', 'Mets le ballon dans le coffre'],
   },
 } as const;
-
-// landmarks on the crossroads (Igbo name + gloss)
-const TAGS: Record<string, [string, string, string]> = {
-  ahead: ['Ahịa', 'market', 'marché'],
-  left: ['Ụlọ', 'home', 'maison'],
-  right: ['Ụlọ akwụkwọ', 'school', 'école'],
-};
 
 // sprite framing (measured from the alpha of each sprite): feet at `bottom`, a 1.75 m person spans `span`
 const WALKER = { bottom: 0.93, span: 0.78 };
@@ -67,6 +59,9 @@ interface Props {
 export function PlaceScene({ exercise, english, answered, correct, onPick }: Props) {
   const place = exercise.place!;
   const kind = place.kind;
+  const pack = useLangPack();
+  const ROAD = pack.scenes.road as typeof ROAD_IG, BALL = pack.scenes.ball as typeof BALL_IG;
+  const BASE = `${pack.art}/place`, TALK = `${pack.art}/talk`, TAGS = pack.roadTags;
   const data = kind === 'road' ? ROAD : BALL;
   const spots = data.spots as Record<string, Box>;
   const actions = PLACE_ACTIONS[kind] as Record<string, readonly [string, string]>;
@@ -149,11 +144,11 @@ export function PlaceScene({ exercise, english, answered, correct, onPick }: Pro
           );
         })}
         <img className={`ps-person ps-person--${pose.includes('cheer') ? 'yes' : pose.includes('oops') ? 'no' : 'idle'}`}
-          src={`${TALK}/${pose}.webp`} alt={kind === 'road' ? 'Adaeze' : 'Ugo'} draggable={false} style={spriteStyle(speaker, SPEAKER, kind === 'road' ? ROAD_SCALE : 1)} />
+          src={`${TALK}/${pose}.webp`} alt={kind === 'road' ? pack.cast.woman : pack.cast.ugo} draggable={false} style={spriteStyle(speaker, SPEAKER, kind === 'road' ? ROAD_SCALE : 1)} />
         {kind === 'road' && (
           <div className="ps-walker" ref={walker} style={spriteStyle(walkStart, WALKER, ROAD_SCALE)}>
             <img className={`${walking ? 'ps-walking' : ''}${mirror ? ' ps-mirror' : ''}`}
-              src={`${BASE}/ugo_${walkView}.webp`} alt="Ugo" draggable={false} />
+              src={`${BASE}/ugo_${walkView}.webp`} alt={pack.cast.ugo} draggable={false} />
           </div>
         )}
         <div className={`ps-bubble ps-bubble--${kind}`} key={bubble}

@@ -2,6 +2,7 @@
 // aka" (touch your head) and the learner taps that part: on the face close-up (head, eyes, nose, mouth, ears) or on
 // the whole body (hands, belly, legs and feet). Exercise: act { scene: 'body', line, npc }, correctAnswer = a part
 // label from BODY_PARTS ("Head"). Wrong taps show where it was. Mounted through ActStage (act.scene === 'body').
+import { useLangPack } from '../langpack/langPack';
 import { useEffect, useMemo, useState } from 'react';
 import type { Exercise } from '../../types';
 import { layers } from '../avatar/avatarCatalog';
@@ -58,7 +59,8 @@ export function BodyScene({ exercise, english, answered, correct, onPick }: Prop
     );
   };
 
-  const who = { woman: 'Adaeze', ugo: 'Ugo', elder: 'Ichie Nnamdi', obinna: 'Obinna' }[act.npc ?? 'woman'];
+  const pack = useLangPack();
+  const who = pack.cast[(act.npc ?? 'woman') as keyof typeof pack.cast];
   return (
     <div className="as">
       <p className="as-ask">{english ? exercise.question : exercise.questionFr}</p>
@@ -70,7 +72,7 @@ export function BodyScene({ exercise, english, answered, correct, onPick }: Prop
         </div>
       </div>
       {answered && (
-        <p className="as-overview"><b>{act.line}</b> = {L(goal)} (<b>{BODY_PARTS[goal].igbo}</b>)</p>
+        <p className="as-overview"><b>{act.line}</b> = {L(goal)} (<b>{pack.body[goal] ?? BODY_PARTS[goal].igbo}</b>)</p>
       )}
     </div>
   );

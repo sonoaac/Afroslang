@@ -12,11 +12,7 @@
 // one more copy to the host (the counter says the number in Igbo), then "Give" answers with the count ("3").
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Exercise } from '../../types';
-import OBI from './art/act_obi.json';
-import FOOD from './art/act_food.json';
-import KITCHEN from './art/act_kitchen.json';
-import SHOP from './art/act_shop.json';
-import CLOTH from './art/act_cloth.json';
+import { useLangPack, igboNumber, type LangPack, type SceneKey } from '../langpack/langPack';
 import { layers } from '../avatar/avatarCatalog';
 import { useAvatar } from '../avatar/avatarState';
 import { BodyScene } from './BodyScene';
@@ -44,17 +40,7 @@ interface SceneDef {
   actions: Record<string, Action>;
 }
 
-/** Igbo numbers 1-10, for the counting steps. */
-export const IGBO_NUM = ['otu', 'abụọ', 'atọ', 'anọ', 'ise', 'isii', 'asaa', 'asatọ', 'itoolu', 'iri'];
-
-/** A number in Igbo: 1-10, then tens up to 100 (iri abụọ = 20, narị = 100). Other numbers: the digits. */
-export function igboNumber(n: number): string {
-  if (n >= 1 && n <= 10) return IGBO_NUM[n - 1];
-  if (n === 100) return 'narị';
-  if (n > 10 && n < 100 && n % 10 === 0) return `iri ${IGBO_NUM[n / 10 - 1]}`;
-  if (n > 10 && n < 20) return `iri na ${IGBO_NUM[n - 11]}`;
-  return String(n);
-}
+export { igboNumber };
 
 const go = (to: string): Step => ({ t: 'walk', to });
 const RISE: Step = { t: 'rise' };
@@ -145,43 +131,59 @@ export const CLOTH_ACTIONS: Record<string, Action> = {
   money: { label: ['Take the money', "Prends l'argent"], spot: 'money', when: ['money', 'held'], steps: [go('host'), { t: 'pick', prop: 'money' }] },
 };
 
-const SCENES: Record<string, SceneDef> = {
+/** scene shapes; the art folder, layout JSON and alt text come from the language pack (scenesOf) */
+const SHAPES: Record<string, Omit<SceneDef, 'json' | 'base' | 'alt'>> = {
   obi: {
-    json: OBI as SceneJson, base: '/world/igbo/obi', file: 'obi', alt: ["The yard in front of the elder's Obi", "La cour devant l'Obi de l'ancien"],
+    file: 'obi',
     props: ['cup', 'kola', 'yam', 'basket'], front: 'table', seat: 'seat', start: 'start', arrows: ['left', 'right'], actions: OBI_ACTIONS,
   },
   food: {
-    json: FOOD as SceneJson, base: '/world/igbo/food', file: 'food', alt: ['A food stall at the market', 'Un étal de nourriture au marché'],
+    file: 'food',
     props: ['corn', 'pepper', 'plantain', 'pear', 'yam', 'money'], front: 'table', onFront: true, start: 'start', arrows: [], actions: FOOD_ACTIONS,
   },
   kitchen: {
-    json: KITCHEN as SceneJson, base: '/world/igbo/kitchen', file: 'kitchen', alt: ["Nne's kitchen (usekwu) with the fire", 'La cuisine de Nne (usekwu) avec le feu'],
+    file: 'kitchen',
     props: ['wood', 'salt', 'pepper', 'cup', 'plate', 'food'], front: 'table', seat: 'seat', start: 'start', arrows: [], actions: KITCHEN_ACTIONS,
   },
   cloth: {
-    json: CLOTH as SceneJson, base: '/world/igbo/cloth', file: 'cloth', alt: ['A cloth stall at Nkwọ market', 'Un étal de tissus au marché Nkwọ'],
+    file: 'cloth',
     props: ['akwa', 'uwe', 'okpu', 'shoes', 'ichafu', 'bag', 'money'], front: 'table', onFront: true, start: 'start', arrows: [], actions: CLOTH_ACTIONS,
   },
   shop: {
-    json: SHOP as SceneJson, base: '/world/igbo/shop', file: 'shop', alt: ["Emeka's corner shop", "La boutique d'Emeka"],
+    file: 'shop',
     props: [...Object.keys(SHOP_ITEMS), ...Object.keys(SHOP_CUPS), 'money'], front: 'counter', onFront: [...Object.keys(SHOP_ITEMS), 'money'],
     start: 'start', arrows: [], actions: SHOP_ACTIONS,
   },
 };
 
-/** The hosts: sprite + where its feet are / how much of the picture the body fills (measured from the alpha). */
-const HOSTS: Record<string, { sprite: string; poses: boolean; feet: number; span: number; name: string }> = {
-  woman: { sprite: '/world/igbo/talk/woman', poses: true, feet: 0.967, span: 0.883, name: 'Adaeze' },
-  ugo: { sprite: '/world/igbo/talk/ugo', poses: true, feet: 0.967, span: 0.85, name: 'Ugo' },
-  elder: { sprite: '/world/igbo/talk/elder', poses: true, feet: 0.967, span: 0.858, name: 'Ichie Nnamdi' },
-  obinna: { sprite: '/world/igbo/backdrop/dancer_a', poses: false, feet: 0.917, span: 0.867, name: 'Obinna' },
+const scenesCache = new Map<string, Record<string, SceneDef>>();
+function scenesOf(pack: LangPack): Record<string, SceneDef> {
+  let c = scenesCache.get(pack.id);
+  if (!c) {
+    c = Object.fromEntries(Object.entries(SHAPES).map(([k, d]) => [k, {
+      ...d, json: pack.scenes[k as SceneKey] as SceneJson, base: `${pack.art}/${d.file}`, alt: pack.alt[k as SceneKey] ?? ['', ''],
+    }]));
+    scenesCache.set(pack.id, c);
+  }
+  return c;
+}
+
+/** The hosts: where each role's feet are / how much of the picture the body fills (measured from the alpha). The
+ *  people (names, sprites) come from the language pack. */
+const HOST_FIT: Record<string, { feet: number; span: number }> = {
+  woman: { feet: 0.967, span: 0.883 }, ugo: { feet: 0.967, span: 0.85 }, elder: { feet: 0.967, span: 0.858 }, obinna: { feet: 0.917, span: 0.867 },
 };
+function hostOf(pack: LangPack, role: string) {
+  const r = (role in HOST_FIT ? role : 'woman') as keyof typeof pack.cast;
+  const poses = !pack.noPoses.includes(r);
+  return { ...HOST_FIT[r], poses, name: pack.cast[r], sprite: poses ? `${pack.art}/talk/${r}` : `${pack.art}/backdrop/dancer_a` };
+}
 
 // the avatar sprite (133 x 160): feet at 91 % of its height, the body spans 74 %
 const AV = { bottom: 0.9125, span: 0.744, aspect: 133 / 160 };
 
 export function actLabel(scene: string, key: string, english: boolean) {
-  const a = SCENES[scene]?.actions[key];
+  const a = SHAPES[scene]?.actions[key];
   return a ? a.label[english ? 0 : 1] : key;
 }
 
@@ -193,13 +195,14 @@ export function ActStage(props: Props) {
 
 function ActStageInner({ exercise, english, answered, correct, onPick }: Props) {
   const act = exercise.act!;
-  const def = SCENES[act.scene];
+  const pack = useLangPack();
+  const def = scenesOf(pack)[act.scene];
   const J = def.json;
   const RATIO = J.h / J.w;
   const start = act.start ?? {};
   const startAt = start.at ?? (start.seated && def.seat ? def.seat : def.start);
   const look = useAvatar().look;
-  const host = HOSTS[act.npc ?? 'woman'];
+  const host = hostOf(pack, act.npc ?? 'woman');
 
   const [pos, setPos] = useState<Foot>(J.stand[startAt]);
   const [seated, setSeated] = useState(!!start.seated);
@@ -388,7 +391,7 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
         })()}
         {act.count && count > 0 && (
           <span className="as-count" key={count} style={{ left: `${npc.x - nW * 0.45}%`, top: `${npc.y - npc.h * 0.55}%`, zIndex: 2150 }}>
-            {act.unit ? `₦${count * act.unit}` : count} · <b>{igboNumber(count * (act.unit ?? 1))}</b>
+            {act.unit ? `₦${count * act.unit}` : count} · <b>{pack.number(count * (act.unit ?? 1))}</b>
           </span>
         )}
         {act.put && !carry && [...new Set(Object.keys(def.actions).filter(k => k.startsWith('put:')).map(k => k.split(':')[1]))]
@@ -426,7 +429,7 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
       )}
       {answered && (
         <p className="as-overview"><b>{act.line}</b> = {act.count
-          ? `${act.unit ? '₦' : ''}${exercise.correctAnswer} (${igboNumber(Number(exercise.correctAnswer))})`
+          ? `${act.unit ? '₦' : ''}${exercise.correctAnswer} (${pack.number(Number(exercise.correctAnswer))})`
           : def.actions[goal].label[english ? 0 : 1]}</p>
       )}
     </div>

@@ -1,4 +1,5 @@
 import { useState, useEffect, useMemo, useRef } from 'react';
+import { LangPackProvider, packOf, IGBO_PACK } from '../langpack/langPack';
 import { InterfaceLanguage, Lesson } from '../../types';
 import { X, CheckCircle2, XCircle, Lightbulb, RotateCcw, Home } from 'lucide-react';
 import { checkAnswer, normalizeAnswer } from '../../utils/answerCheck';
@@ -679,6 +680,7 @@ export function LessonScreen({
   // ── Standard exercises (multiple-choice, type-answer, translate, fill-blank) ──
 
   return (
+    <LangPackProvider value={packOf(languageId) ?? IGBO_PACK}>
     <div className="ls-root">
       {renderHeader()}
 
@@ -796,5 +798,6 @@ export function LessonScreen({
       </div>
 
     </div>
+    </LangPackProvider>
   );
 }
