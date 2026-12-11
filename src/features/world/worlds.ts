@@ -10,6 +10,7 @@
 // Local-language names and lines below still need a native speaker's check.
 
 import igboArt from './art/igbo.json';
+import yorubaArt from './art/yoruba.json';
 
 export type PlaceKind = 'square' | 'obi' | 'compound' | 'shop' | 'market' | 'kitchen' | 'festival';
 
@@ -162,6 +163,30 @@ const STAGE_PLANS: Record<string, StagePlace[]> = {
       sections: [S('Drums, masquerades and wishes', 'Tambours, mascarades et vœux'), S('Yoruba names and oríkì', 'Prénoms yoruba et oríkì'), S('Àlọ́: folk tales', 'Àlọ́ : les contes')] },
   ],
 };
+
+/** The Yoruba town map (12/11, art/blender/yoruba_village.py): one place per stage, names + sections from STAGE_PLANS.
+ *  Hosts and lines need native review. */
+const YO_HOSTS: Array<Pick<PlaceDef, 'id' | 'kind' | 'host' | 'hostFr' | 'line' | 'lineEn' | 'lineFr'>> = [
+  { id: 'yo-square', kind: 'square', host: 'Bísí, by the big tree', hostFr: 'Bísí, sous le grand arbre',
+    line: 'Ẹ káàárọ̀! Báwo ni?', lineEn: 'Good morning! How are you?', lineFr: 'Bonjour ! Comment ça va ?' },
+  { id: 'yo-palace', kind: 'obi', host: 'Olóyè Àjàyí at the palace', hostFr: 'Olóyè Àjàyí au palais',
+    line: 'Ẹ káàbọ̀ sí Ààfin.', lineEn: 'Welcome to the palace.', lineFr: 'Bienvenue au palais.' },
+  { id: 'yo-school', kind: 'compound', host: 'The teacher, the food stall, then the kitchen', hostFr: "L'enseignante, l'étal, puis la cuisine",
+    line: 'Dìde! Gbé àpò rẹ.', lineEn: 'Get up! Take your bag.', lineFr: 'Lève-toi ! Prends ton sac.' },
+  { id: 'yo-shop', kind: 'shop', host: 'Ìyá Ṣọ́ọ̀bù, the shopkeeper', hostFr: 'Ìyá Ṣọ́ọ̀bù, la boutiquière',
+    line: 'Kí lo fẹ́ rà?', lineEn: 'What would you like to buy?', lineFr: 'Que veux-tu acheter ?' },
+  { id: 'yo-market', kind: 'market', host: 'The sellers at the Ọjà', hostFr: "Les vendeuses de l'Ọjà",
+    line: 'Èló ni?', lineEn: 'How much is it?', lineFr: 'Combien ça coûte ?' },
+  { id: 'yo-kitchen', kind: 'kitchen', host: 'Màámi, cooking ẹ̀fọ́ rírò', hostFr: "Màámi, qui prépare l'ẹ̀fọ́ rírò",
+    line: 'Wá jẹun!', lineEn: 'Come and eat!', lineFr: 'Viens manger !' },
+  { id: 'yo-festival', kind: 'festival', host: 'The whole town', hostFr: 'Toute la ville',
+    line: 'Ẹ kú ọdún o!', lineEn: 'Happy festival!', lineFr: 'Bonne fête !' },
+];
+WORLDS.yoruba = withArt({
+  languageId: 'yoruba', title: 'Your town', titleFr: 'Ta ville',
+  road: IGBO_WORLD.road,
+  places: STAGE_PLANS.yoruba.map((st, i) => ({ ...st, ...YO_HOSTS[i], roadIndex: 0 })),
+}, yorubaArt as WorldArt);
 
 /** The place (name + sections) of a stage: from the village map, or from the stage plan. */
 export function stagePlace(languageId: string | undefined, stageIndex: number): StagePlace | null {
