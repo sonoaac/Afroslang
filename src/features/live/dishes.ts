@@ -1,10 +1,10 @@
-// Igbo / Nigerian dishes for the live rooms (user 12/09: "research igbo dishes so not only are they learning english
+// Igbo / Nigerian dishes cooked inside stage 6 lessons (LiveCook; the live rooms were removed 12/11) (user 12/09: "research igbo dishes so not only are they learning english
 // theyre also learning actual native foods, egusi, jollof rice etc, how to cook it too"). Research + sources in
 // notes/igbo-dishes.md. Each dish has:
-//   buy     what Nne sends you to buy at Ahịa Nkwọ (the market room); salt, pepper, firewood and yam are at home
+//   buy     the market food Nne has ready in her basket (LiveCook's tray); salt, pepper, firewood and yam are in the kitchen
 //   steps   the cooking, one Igbo command at a time, in the REAL order (simplified to one pot); `look` = what the pot
 //           shows after the step (a layer from igbo_kitchen_live.py), `tip` = the real cooking tip behind it
-//   method  the real-life recipe, shown in the recipe book (Akwụkwọ nri) with everything a real cook would add
+//   method  the real-life recipe with everything a real cook would add (kept for a later recipe card)
 // Igbo food words from the ELIAS (Harvard) Igbo food lesson; all lines need native review.
 
 export type Stall = 'veg' | 'grain' | 'oil';
@@ -175,22 +175,4 @@ export const DISHES: Dish[] = [
 
 export const dishById = (id: string) => DISHES.find(d => d.id === id) ?? DISHES[0];
 
-/** Igbo tens for prices ("Ọ bụ naịra iri atọ" = ₦30), same words as the stage 4 shop lessons. */
-const TENS = ['', 'iri', 'iri abụọ', 'iri atọ', 'iri anọ', 'iri ise', 'iri isii', 'iri asaa', 'iri asatọ', 'iri itoolu'];
-export const nairaIg = (n: number) => `naịra ${TENS[Math.round(n / 10)] ?? n}`;
-
-// ── the market trip: what Nne asked for, what you have bought, your money (kept between the two rooms) ──
-export interface Trip { dish: string; money: number; bought: string[]; used: string[]; bargained: string[] }
-const TKEY = (lang: string) => `afroslang_live_trip_${lang}`;
-export function loadTrip(lang: string): Trip | null {
-  try { const t = JSON.parse(localStorage.getItem(TKEY(lang)) || 'null'); return t && t.dish ? t : null; } catch { return null; }
-}
-export function saveTrip(lang: string, t: Trip | null) {
-  if (t) localStorage.setItem(TKEY(lang), JSON.stringify(t)); else localStorage.removeItem(TKEY(lang));
-}
-export function newTrip(dish: Dish): Trip {
-  return { dish: dish.id, money: dish.buy.reduce((s, id) => s + INGREDIENTS[id].price, 0) + 20, bought: [], used: [], bargained: [] };
-}
-/** everything on the list is in the basket (or already in the pot) */
-export const tripDone = (t: Trip) => dishById(t.dish).buy.every(id => t.bought.includes(id) || (t.used ?? []).includes(id));
 export const iconOf = (id: string) => `/world/igbo/food/${id}.webp`;

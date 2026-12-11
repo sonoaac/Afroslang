@@ -4,8 +4,7 @@
 // a Mooré learner sees ligdi). The online part (servers per country, other players, friends, jobs, tourneys) is a plan
 // only: notes/online-plan.md. Money words need native review.
 import { languages } from '../../data/languages';
-import type { AfricanLanguage, UserProgress } from '../../types';
-import { getStagesForLanguage } from '../../data/lessons';
+import type { UserProgress } from '../../types';
 
 export interface Area {
   lang: string;
@@ -50,21 +49,10 @@ export function moneyWord(): string {
   return areaOf(hasArea(cur) ? cur : 'igbo').money;
 }
 
-// ── the unlock (user 12/10: "map intro, click learn, pass a section, after they're introduced they can access social
-// interaction"): the open world opens once ANY one section of ANY language is fully done. Lessons are never gated.
-export interface SectionProgress { lang: string; title: string; done: number; total: number }
-/** the section closest to done, over every language you've started */
-export function bestSection(progress: Record<string, UserProgress>): SectionProgress | null {
-  let best: SectionProgress | null = null;
-  for (const [lang, p] of Object.entries(progress)) {
-    const done = new Set(p.completedLessons || []);
-    for (const st of getStagesForLanguage(lang as AfricanLanguage)) for (const sec of st.sections ?? [{ title: st.title, lessons: st.lessons }]) {
-      if (!sec.lessons.length) continue;
-      const d = sec.lessons.filter(l => done.has(l.id)).length;
-      const cand = { lang, title: sec.title, done: d, total: sec.lessons.length };
-      if (!best || d / cand.total > best.done / best.total) best = cand;
-    }
-  }
-  return best;
-}
-export const worldUnlocked = (progress: Record<string, UserProgress>) => { const b = bestSection(progress); return !!b && b.done >= b.total; };
+// ── the unlock (user 12/10: "pass a section ... then they can access social interaction"; 12/11: "make it one lesson
+// to unlock AAO"): the gaming world opens once ANY one lesson of ANY language is done. Lessons are never gated.
+export const worldUnlocked = (progress: Record<string, UserProgress>) =>
+  Object.values(progress).some(p => (p?.completedLessons?.length ?? 0) > 0);
+
+/** a course stage for the AAO jobs: done, holds your next lesson, open, or still locked */
+export type StageState = 'done' | 'next' | 'open' | 'locked';

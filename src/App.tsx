@@ -18,14 +18,11 @@ import { recordLesson } from './features/game/gameState';
 import { hostOf } from './features/game/stageCast';
 import { earnEgo, EGO } from './features/avatar/avatarState';
 import { CharacterCreator } from './features/avatar/CharacterCreator';
-import { LiveRoom } from './features/live/LiveRoom';
-import { MarketRoom } from './features/live/MarketRoom';
-import { VillageRoom, type StageState } from './features/live/VillageRoom';
-import { AreaSoon, WorldLocked } from './features/live/AreaSoon';
+import type { StageState } from './features/live/oneWorld';
+import { WorldLocked } from './features/live/WorldLocked';
 import { WorldGame } from './features/play/WorldCity';
-import { enterArea, worldUnlocked, bestSection } from './features/live/oneWorld';
+import { enterArea, worldUnlocked } from './features/live/oneWorld';
 import { poolFor } from './features/live/jobs';
-import { prepLesson } from './features/lessons/lessonPrep';
 
 // No accounts and no payments: everything a learner does is saved in this
 // browser's localStorage (keys: afroslang_progress, afroslang_interface).
@@ -100,17 +97,7 @@ function LearnView({
   const { lang } = useParams<{ country: string; lang: string }>();
   const language = lang as AfricanLanguage;
 
-  const [subScreen, setSubScreen] = useState<'path' | 'lesson' | 'complete' | 'live' | 'market' | 'village' | 'area' | 'locked'>('path');
-  // the open-world village (12/09): where you appear in it, and whether the lesson you are in was started from it
-  const [villageAt, setVillageAt] = useState('home');
-  const [fromVillage, setFromVillage] = useState(false);
-  const villageSeenKey = `afroslang_live_village_seen_${lang}`;
-  const [villageWelcome, setVillageWelcome] = useState(false);
-  const goVillage = (at: string) => {
-    window.scrollTo(0, 0);
-    setVillageWelcome(!localStorage.getItem(villageSeenKey)); localStorage.setItem(villageSeenKey, '1');
-    setVillageAt(at); setSubScreen('village');
-  };
+  const [subScreen, setSubScreen] = useState<'path' | 'lesson' | 'complete'>('path');
   const [activeLesson, setActiveLesson]   = useState<Lesson | null>(null);
   const [lastCompletedXP, setLastCompletedXP] = useState(0);
   const [recap, setRecap] = useState<LessonRecap | null>(null);
@@ -217,18 +204,7 @@ function LearnView({
     setSubScreen('complete');
   };
 
-  const stageStates = (lang: AfricanLanguage = language): StageState[] => stageStatesOf(lang, userProgressMap);
-  const STAGE_PLACE = ['square', 'obi', 'school', 'shop', 'market', 'home', 'festival'];
-  const learnFromVillage = (stage: number) => {
-    const st = getStagesForLanguage(language)[stage]; if (!st) return;
-    const done = new Set(getCurrentProgress().completedLessons || []);
-    const flat = getStagesForLanguage(language).flatMap(x => x.lessons);
-    const lesson = st.lessons.find(l => !done.has(l.id) && done.size >= flat.indexOf(l)) ?? st.lessons[0];
-    if (!lesson?.exercises?.length) return;
-    setFromVillage(true); setVillageAt(STAGE_PLACE[stage] ?? 'home');
-    handleStartLesson(prepLesson(lesson));
-  };
-  const afterLesson = () => { if (fromVillage) { setFromVillage(false); goVillage(villageAt); } else setSubScreen('path'); };
+  const afterLesson = () => setSubScreen('path');
 
   if (subScreen === 'lesson' && activeLesson) {
     return (
@@ -245,26 +221,6 @@ function LearnView({
       />
       </>
     );
-  }
-
-  if (subScreen === 'live') {
-    return <LiveRoom lang={language} en={interfaceLanguage === 'en'} onExit={() => setSubScreen('path')} onBonusXp={addBonusXp}
-      onGoOut={() => goVillage('home')} />;
-  }
-  if (subScreen === 'market') {
-    return <MarketRoom lang={language} en={interfaceLanguage === 'en'} onExit={() => setSubScreen('path')}
-      onHome={() => goVillage('market')} />;
-  }
-  if (subScreen === 'locked') {
-    return <WorldLocked en={interfaceLanguage === 'en'} best={bestSection(userProgressMap)} onExit={() => setSubScreen('path')} />;
-  }
-  if (subScreen === 'area') {
-    return <AreaSoon lang={language} en={interfaceLanguage === 'en'} onExit={() => setSubScreen('path')} />;
-  }
-  if (subScreen === 'village') {
-    return <VillageRoom key={villageAt + (villageWelcome ? '-w' : '')} lang={language} en={interfaceLanguage === 'en'} spawn={villageAt} welcome={villageWelcome}
-      stages={stageStates()} onLearn={learnFromVillage} onBonusXp={addBonusXp} onExit={() => setSubScreen('path')}
-      onEnter={where => { window.scrollTo(0, 0); setSubScreen(where === 'home' ? 'live' : 'market'); }} />;
   }
 
   if (subScreen === 'complete') {
@@ -450,14 +406,14 @@ function App() {
       {/* The old analytics page was merged into the profile (12/08): old links land there */}
       <Route path="/feedback" element={<Navigate to="/profile" replace />} />
 
-      {/* The gaming world (12/10): a separate tab, not learning; opens after any one section is passed */}
+      {/* The gaming world AAO (12/10): a separate tab, not learning; opens after any one lesson is done (12/11) */}
       <Route path="/world" element={appShell(
         worldUnlocked(userProgressMap)
           ? <WorldGame en={interfaceLanguage === 'en'} lang={worldLang}
             jobStages={worldLang ? stageStatesOf(worldLang as AfricanLanguage, userProgressMap) : []} onBonusXp={worldXp}
             questionsFor={st => (worldLang ? poolFor(getStagesForLanguage(worldLang as AfricanLanguage)[st], interfaceLanguage === 'en') : [])}
             myLangs={Object.entries(userProgressMap).filter(([, p]) => p && ((p.xp ?? 0) > 0 || (p.completedLessons?.length ?? 0) > 0)).map(([l]) => l)} onExit={backToLearning} />
-          : <WorldLocked en={interfaceLanguage === 'en'} best={bestSection(userProgressMap)} onExit={backToLearning} />,
+          : <WorldLocked en={interfaceLanguage === 'en'} onExit={backToLearning} />,
         LEARN_BG,
       )} />
 

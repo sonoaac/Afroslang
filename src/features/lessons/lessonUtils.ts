@@ -18,7 +18,7 @@ export interface EnrichedExercise extends Exercise {
   wasWrong?: boolean;
   hasRetried?: boolean;
   isEnriched?: boolean; // true = not counted toward quiz score/total
-  live?: import('../live/LiveStep').LiveTask | import('../live/liveWords').DoTask; // type 'live-task'
+  live?: import('../live/LiveStep').LiveTask | import('../live/liveWords').DoTask | import('../live/liveWords').CookTask; // type 'live-task'
 }
 
 // ── Constants ─────────────────────────────────────────────────────────────────

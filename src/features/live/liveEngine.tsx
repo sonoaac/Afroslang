@@ -1,6 +1,5 @@
 // Shared by every live room (kitchen, market): floor <-> screen maths for an orthographic Blender render, grid A*
 // walking with string pulling, walkers, the follow camera, and the small UI pieces (needs bar, speech bubbles).
-import { NEED_INFO, type Need, type Needs } from './needs';
 
 export type V = [number, number];
 export type Box = { x0: number; y0: number; x1: number; y1: number };
@@ -142,24 +141,6 @@ export function followCam(cam: { w: number; h: number; x: number; y: number }, s
   if (world) world.style.transform = `translate(${cam.x}px, ${cam.y}px)`;
 }
 
-export function NeedsBar({ needs, en }: { needs: Needs; en: boolean }) {
-  return (
-    <div className="lr-needs" role="group" aria-label={en ? 'Needs' : 'Besoins'}>
-      {(Object.keys(NEED_INFO) as Need[]).map(n => {
-        const v = Math.round(needs[n]);
-        return (
-          <div key={n} className={`lr-need${v < 25 ? ' is-low' : ''}`} title={`${NEED_INFO[n].ig}: ${en ? NEED_INFO[n].en : NEED_INFO[n].fr}`}>
-            <span className="lr-need-ic" aria-hidden="true">{NEED_INFO[n].icon}</span>
-            <span className="lr-need-lb">{NEED_INFO[n].ig}</span>
-            <span className="lr-need-bar"><i style={{ width: `${v}%`, background: v < 25 ? '#d8413a' : v < 55 ? '#f0a224' : '#3fae5c' }} /></span>
-          </div>
-        );
-      })}
-    </div>
-  );
-}
-
-/** a speech bubble over a sprite box; flips below the head near the top of the frame */
 export function Bubble({ line, who, hint, en, b, x0 = 26 }: {
   line: Line; who: 'nne' | 'me'; hint: boolean; en: boolean; b: { x: number; y: number; top: number }; x0?: number;
 }) {

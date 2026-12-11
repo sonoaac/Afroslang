@@ -1,6 +1,6 @@
-// Every lesson is played with exactly 20 steps: shared by the learning path and the live village (which starts lessons
-// from the world, 12/09). Story lessons keep their order; others are shuffled with a seed from the lesson id.
-import type { Exercise, Lesson } from '../../types';
+// Every lesson is played with exactly 20 steps (the learning path). Story lessons keep their order; others are
+// shuffled with a seed from the lesson id.
+import type { Exercise } from '../../types';
 
 export function ensureExerciseCount(source: Exercise[], desiredCount: number, idPrefix: string): Exercise[] {
   // story lessons (talking characters, picture scenes) keep their order
@@ -45,4 +45,3 @@ export function ensureExerciseCount(source: Exercise[], desiredCount: number, id
   return out;
 }
 
-export const prepLesson = (lesson: Lesson): Lesson => ({ ...lesson, exercises: ensureExerciseCount(lesson.exercises || [], 20, lesson.id) });

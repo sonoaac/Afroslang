@@ -17,7 +17,7 @@ import { moneyWord } from '../live/oneWorld';
 import { JOBS, jobStatus, mmss, updateJobs, draw, shiftPay, TEST_N, TEST_PASS, SHIFT_N, type Job, type Q } from '../live/jobs';
 import { JobQuiz } from '../live/JobQuiz';
 import { earnEgo } from '../avatar/avatarState';
-import type { StageState } from '../live/VillageRoom';
+import type { StageState } from '../live/oneWorld';
 import { getLanguageById } from '../../data/languages';
 import { residentsOf, loadFriends, toggleFriend, HELLO, type Resident } from './residents';
 import { CAP, publicServers, regionServers, countryServers, privateServers, makePrivate, findByCode, serverById, quickJoin,

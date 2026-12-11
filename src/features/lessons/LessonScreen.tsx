@@ -20,7 +20,8 @@ import { ActScene } from './ActScene';
 import { ActStage } from './ActStage';
 import { LiveStep, liveTaskFor } from '../live/LiveStep';
 import { LiveDo } from '../live/LiveDo';
-import { taughtLiveWords, LIVE_WORDS } from '../live/liveWords';
+import { taughtLiveWords, LIVE_WORDS, cookFor } from '../live/liveWords';
+import { LiveCook } from '../live/LiveCook';
 import { getStagesForLanguage } from '../../data/lessons';
 import { TalkCard, nameFrom } from './TalkCard';
 import './LessonPremium.css';
@@ -113,6 +114,10 @@ export function LessonScreen({
       const at = all.findIndex(x => x.id === lesson.id || lesson.id.startsWith(x.id + '-'));
       if (at >= 0) out.push({ ex: mk(liveTaskFor(all[at].si, Math.floor(Math.random() * 6)), 0), after: Math.floor(enrichedQueue.length / 2) });
     }
+    // stage 6 cooks a real dish with Nne somewhere in the second half (story lessons: at the end)
+    const cook = languageId === 'igbo' ? cookFor(lesson.id) : null;
+    if (cook) out.push({ ex: mk(cook, 5), after: Math.floor(enrichedQueue.length / 2) });
+    if (dev.startsWith('cook:')) return [{ ex: mk({ kind: 'cook', dish: dev.slice(5) }, 9), after: -1 }];
     // dev: afroslang_dev_live = do (first kitchen task of the lesson, else "Were ji, tinye ya n'ọkụ") | greet | goto | name, put first
     if (dev.startsWith('do:')) {                       // do:<word> = that word's first task from the table
       const t = LIVE_WORDS[languageId]?.find(e => e.word === dev.slice(3))?.tasks[0];
@@ -449,7 +454,9 @@ export function LessonScreen({
           </div>
         </div>
         <div className="ls-body">
-          {currentExercise.live.kind === 'do'
+          {currentExercise.live.kind === 'cook'
+            ? <LiveCook key={currentExercise.id} dishId={currentExercise.live.dish} en={isEnglish} onDone={xp => { liveXp.current += xp; advanceQueue(); }} />
+            : currentExercise.live.kind === 'do'
             ? <LiveDo key={currentExercise.id} task={currentExercise.live} en={isEnglish} onDone={xp => { liveXp.current += xp; advanceQueue(); }} />
             : <LiveStep key={currentExercise.id} task={currentExercise.live} en={isEnglish} onDone={xp => { liveXp.current += xp; advanceQueue(); }} />}
         </div>

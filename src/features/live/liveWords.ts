@@ -51,6 +51,15 @@ const IGBO: Entry[] = [
 
 export const LIVE_WORDS: Record<string, Entry[]> = { igbo: IGBO };
 
+/** a real dish cooked with Nne (LiveCook, dishes.ts), the recipe book's idea inside the lessons (user 12/11) */
+export interface CookTask { kind: 'cook'; dish: string }
+/** stage 6 (Nne's Kitchen) lessons that each cook one real dish */
+export const COOK_LESSONS: Record<string, string> = { 'ig-s6-1': 'ji', 'ig-s6-3': 'egwusi', 'ig-s6-4': 'jollof', 'ig-s6-6': 'onugbu' };
+export const cookFor = (lessonId: string): CookTask | null => {
+  const id = Object.keys(COOK_LESSONS).find(k => lessonId === k || lessonId.startsWith(k + '-'));
+  return id ? { kind: 'cook', dish: COOK_LESSONS[id] } : null;
+};
+
 const norm = (s: string) => s.toLowerCase().normalize('NFC');
 const hasWord = (text: string, w: string) => new RegExp(`(^|[^\\p{L}'’])${w}($|[^\\p{L}])`, 'u').test(text);
 
