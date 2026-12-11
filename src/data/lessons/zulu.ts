@@ -56,8 +56,8 @@ export const zuluLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "Good evening" in Zulu?',
         questionFr: 'Comment dit-on "Bonsoir" en Zulu?',
-        correctAnswer: 'Lala kahle',
-        options: ['Lala kahle', 'Sawubona', 'Hamba kahle', 'Ngiyabonga']
+        correctAnswer: 'Litshonile',
+        options: ['Litshonile', 'Sawubona', 'Hamba kahle', 'Ngiyabonga']
       },
       {
         id: 'zu-v7',
@@ -163,8 +163,9 @@ export const zuluLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "You\'re welcome" in Zulu?',
         questionFr: 'Comment dit-on "De rien" en Zulu?',
-        correctAnswer: 'Wamukelekile',
-        options: ['Wamukelekile', 'Sawubona', 'Hamba kahle', 'Ngiyabonga']
+        correctAnswer: 'Kulungile',
+        acceptedAnswers: ['Wamukelekile'],
+        options: ['Kulungile', 'Sawubona', 'Hamba kahle', 'Ngiyabonga']
       }
     ]
   },
@@ -275,8 +276,9 @@ export const zuluLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "What do you do?" in Zulu?',
         questionFr: 'Comment dit-on "Que faites-vous?" en Zulu?',
-        correctAnswer: 'Wenza nini?',
-        options: ['Wenza nini?', 'Ubani igama lakho?', 'Unjani?', 'Uvela kuphi?']
+        correctAnswer: 'Wenzani?',
+        acceptedAnswers: ['Usebenza ini?'],
+        options: ['Wenzani?', 'Ubani igama lakho?', 'Unjani?', 'Uvela kuphi?']
       },
       {
         id: 'zu-v34',
@@ -817,10 +819,10 @@ export const zuluLessons: RawLesson[] = [
       {
         id: 'zu-v99',
         type: 'multiple-choice',
-        question: 'Complete: "Igama lami ngu ___" (My name is...)',
-        questionFr: 'Compléter: "Igama lami ngu ___" (Je m\'appelle...)',
-        correctAnswer: '...',
-        options: ['...', 'Yebo', 'Cha', 'Ngiyacela']
+        question: 'Complete: "Igama ___ nguThemba" (My name is Themba)',
+        questionFr: 'Complétez : "Igama ___ nguThemba" (Je m\'appelle Themba)',
+        correctAnswer: 'lami',
+        options: ['lami', 'lakho', 'wami', 'yami']
       },
       {
         id: 'zu-v100',
@@ -1052,21 +1054,23 @@ export const zuluLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "I am hot" in Zulu',
         questionFr: 'Tapez "J\'ai chaud" en Zulu',
-        correctAnswer: 'Ngishisa'
+        correctAnswer: 'Ngizwa ukushisa',
+        acceptedAnswers: ['Kuyashisa']
       },
       {
         id: 'zu-v127',
         type: 'multiple-choice',
         question: 'How do you say "I am cold" in Zulu?',
         questionFr: 'Comment dit-on "J\'ai froid" en Zulu?',
-        correctAnswer: 'Ngibanda',
-        options: ['Ngibanda', 'Ngishisa', 'Ngikhathele', 'Ngilambile']
+        correctAnswer: 'Ngiyagodola',
+        acceptedAnswers: ['Ngizwa amakhaza'],
+        options: ['Ngiyagodola', 'Ngishisa', 'Ngikhathele', 'Ngilambile']
       },
       {
         id: 'zu-v128',
         type: 'multiple-choice',
-        question: 'What does "Ngibanda" mean?',
-        questionFr: 'Que signifie "Ngibanda"?',
+        question: 'What does "Ngiyagodola" mean?',
+        questionFr: 'Que signifie "Ngiyagodola"?',
         correctAnswer: 'I am cold',
         options: ['I am cold', 'I am hot', 'I am tired', 'I am hungry']
       },
@@ -1744,8 +1748,8 @@ export const zuluLessons: RawLesson[] = [
       {
         id: 'zu-s2-4-7',
         type: 'multiple-choice',
-        question: 'What does "Izindlu zethu ziyindlu yakho" mean?',
-        questionFr: 'Que signifie "Izindlu zethu ziyindlu yakho"?',
+        question: 'What does "Ikhaya lethu yikhaya lakho" mean?',
+        questionFr: 'Que signifie "Ikhaya lethu yikhaya lakho"?',
         correctAnswer: 'Our home is your home',
         options: ['Our home is your home', 'Welcome to our home', 'Please come inside', 'Sit and eat']
       },
@@ -1990,8 +1994,8 @@ export const zuluLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "can you please?" in Zulu?',
         questionFr: 'Comment dit-on "pouvez-vous s\'il vous plaît?" en Zulu?',
-        correctAnswer: 'Ungacela?',
-        options: ['Ungacela?', 'Ungafuna?', 'Unganika?', 'Ungadinga?']
+        correctAnswer: 'Ungakwazi...?',
+        options: ['Ungakwazi...?', 'Ungafuna?', 'Unganika?', 'Ungadinga?']
       },
       {
         id: 'zu-s2-5-17',
@@ -2073,8 +2077,8 @@ export const zuluLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "very good" in Zulu?',
         questionFr: 'Comment dit-on "très bien" en Zulu?',
-        correctAnswer: 'Kulungile kakhulu',
-        options: ['Kulungile kakhulu', 'Wenze kahle kakhulu', 'Muhle kakhulu', 'Yebo kakhulu']
+        correctAnswer: 'Kuhle kakhulu',
+        options: ['Kuhle kakhulu', 'Wenze kahle kakhulu', 'Muhle kakhulu', 'Yebo kakhulu']
       },
       {
         id: 'zu-s2-6-6',
@@ -2137,8 +2141,8 @@ export const zuluLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "I am proud of you" in Zulu?',
         questionFr: 'Comment dit-on "je suis fier de toi" en Zulu?',
-        correctAnswer: 'Ngiyaniqhenya ngawe',
-        options: ['Ngiyaniqhenya ngawe', 'Ngiyakuthanda', 'Wenze kahle', 'Ngiyajabula']
+        correctAnswer: 'Ngiyaziqhenya ngawe',
+        options: ['Ngiyaziqhenya ngawe', 'Ngiyakuthanda', 'Wenze kahle', 'Ngiyajabula']
       },
       {
         id: 'zu-s2-6-14',

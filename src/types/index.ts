@@ -43,24 +43,38 @@ export interface UserProgress {
   currentStage: number; // Current stage the user is on
 }
 
+/** A stage (a place, e.g. Village Square) is split into sections (e.g. Greetings & Introductions), each with its own lessons. */
+export interface Section {
+  id: string;
+  sectionNumber: number;
+  title: string;
+  titleFr: string;
+  lessons: Lesson[];
+}
+
 export interface Stage {
   id: string;
   stageNumber: number;
   title: string;
   titleFr: string;
   color: string;
-  lessons: Lesson[];
+  lessons: Lesson[];        // every lesson of the stage, section after section (unlocking + progress use this)
+  sections?: Section[];
 }
 
 export interface Lesson {
   id: string;
   stageId: string;
-  lessonNumber: number; // 1-5 within each stage
+  lessonNumber: number; // 1-7 within its section
+  sectionIndex?: number; // 0-based section of its stage
+  stage?: number;        // raw lesson data only: 1-based stage + section it belongs to (sections after the first)
+  section?: number;
   type: 'vocabulary' | 'grammar' | 'writing' | 'culture';
   title: string;
   titleFr: string;
   xpReward: number;
   exercises: Exercise[];
+  about?: { text: string; textFr: string }[];   // facts about the language, shown as a side intro card
 }
 
 // ── Supporting interfaces for enriched exercise types ────────────────────────
@@ -110,11 +124,24 @@ export interface Exercise {
     | 'cultural-card'   // non-quiz cultural insight slide
     | 'conversation'    // scripted dialogue with option choices
     | 'story'           // story paragraph with tappable vocab
-    | 'tone-trainer';   // tone identification for tonal languages
+    | 'tone-trainer'    // tone identification for tonal languages
+    | 'live-task';      // Igbo: the lesson's last step, done live in the village (LiveStep, bonus, no score)
   question: string;
   questionFr: string;
   correctAnswer: string;
   correctAnswerFr?: string;
+  scene?: { start: SceneState; line: string };   // picture scene: she says `line` in her room, the learner taps the door or lantern (RoomScene)
+  talk?: { who: 'ugo' | 'ada' | 'elder' | 'obinna'; line: string; wave?: boolean; reply?: string };   // a character says `line` to you (TalkCard); reply after a right answer, {name} = the learner's name
+  acceptPrefix?: string;     // type-answer: right when the answer is this prefix + anything (e.g. "Aha m bụ" + your own name)
+  place?: { kind: 'road' | 'ball'; line: string };
+  act?: { scene: 'school' | 'obi' | 'food' | 'kitchen' | 'shop' | 'cloth' | 'body'; line: string; npc?: 'woman' | 'ugo' | 'elder' | 'obinna'; count?: string; unit?: number; put?: boolean; start?: { seated?: boolean; at?: string; held?: string[]; board?: 'writing' | 'clean'; book?: 'open' | 'closed' } };   // the learner's OWN character acts it out (ActScene); correctAnswer = the action label   // direction scene (PlaceScene): road = Adaeze at the crossroads says where to go, ball = Ugo asks where to put the ball; correctAnswer = the spot's action label
+  explain?: string;          // what the guide says about the answer (overrides the automatic "X means Y")
+  explainFr?: string;
+  about?: boolean;            // a fact ABOUT the language (dialects, regions, speakers): shown on the lesson's
+  fact?: string;              //   "About the language" intro card as `fact`, never asked as a quiz question
+  factFr?: string;
+  aboutFacts?: { text: string; textFr: string }[];   // runtime: the intro card's list
+  acceptedAnswers?: string[]; // other spellings/phrasings that also count as correct when typed
   options?: string[];
   optionsFr?: string[];
   hint?: string;
@@ -146,3 +173,6 @@ export interface CulturalCapsule {
   explanation: string;
   explanationFr: string;
 }
+
+/** Picture-scene room state (RoomScene.tsx): which door frame and whether the lantern is lit. */
+export interface SceneState { door: 'open' | 'closed'; lamp: 'on' | 'off' }

@@ -13,7 +13,8 @@ import { chichewaLessons } from './chichewa';
 import { wolofLessons } from './wolof';
 import { twiLessons } from './twi';
 import { amharicLessons } from './amharic';
-import type { AfricanLanguage, Exercise, Lesson, Stage } from '../../types';
+import { getWorld } from '../../features/world/worlds';
+import type { AfricanLanguage, Exercise, Lesson, Section, Stage } from '../../types';
 
 const STAGE_TEMPLATES: Array<Pick<Stage, 'title' | 'titleFr' | 'color'>> = [
   {
@@ -82,7 +83,7 @@ function shuffled<T>(items: T[], seed: string): T[] {
 }
 
 function normalizeToTwenty(exercises: Exercise[] | undefined, seed: string): Exercise[] {
-  const source = Array.isArray(exercises) ? exercises : [];
+  const source = (Array.isArray(exercises) ? exercises : []).filter(e => !e?.about);
 
   const fallback: Exercise = {
     id: `${seed}-fallback-1`,
@@ -94,7 +95,9 @@ function normalizeToTwenty(exercises: Exercise[] | undefined, seed: string): Exe
   };
 
   const base = source.length > 0 ? source : [fallback];
-  const chosen = base.length >= 20 ? shuffled(base, seed).slice(0, 20) : [...base];
+  // a lesson told as a story (talking characters, picture scenes) keeps its order; others are shuffled
+  const story = base.some(e => e.talk || e.scene || e.place || e.act);
+  const chosen = base.length >= 20 ? (story ? base.slice(0, 20) : shuffled(base, seed).slice(0, 20)) : [...base];
 
   while (chosen.length < 20) {
     const template = base[chosen.length % base.length];
@@ -116,8 +119,12 @@ function toLesson(raw: any, stageId: string, slotIndex: number, seed: string, de
   const titleFr = typeof raw?.titleFr === 'string' && raw.titleFr.trim() ? raw.titleFr : defaultTitleFr;
   const xpReward = typeof raw?.xpReward === 'number' ? raw.xpReward : 10;
   const exercises = normalizeToTwenty(raw?.exercises, `${id}:${seed}`);
+  const about = (Array.isArray(raw?.exercises) ? raw.exercises : [])
+    .filter((e: Exercise) => e?.about && e.fact)
+    .map((e: Exercise) => ({ text: e.fact as string, textFr: e.factFr ?? (e.fact as string) }));
 
   return {
+    ...(about.length ? { about } : {}),
     id,
     stageId,
     lessonNumber: slotIndex + 1,
@@ -133,7 +140,10 @@ function createReviewLesson(languageId: AfricanLanguage, stageId: string, stageI
   const stageTemplate = STAGE_TEMPLATES[stageIndex] ?? STAGE_TEMPLATES[0];
   const id = `${languageId}-review-${stageIndex + 1}-${slotIndex + 1}`;
   const seed = `${languageId}:${stageIndex}:${slotIndex}`;
-  const exercises = normalizeToTwenty(pool, `${id}:${seed}`);
+  // Story steps (talking characters, picture scenes, directions, "type YOUR name") only make sense in their
+  // own lesson; a review copied from a story lesson kept its order and was just lesson 1 again (12/07).
+  const plain = pool.filter(e => !e.talk && !e.scene && !e.place && !e.act && !e.acceptPrefix);
+  const exercises = normalizeToTwenty(plain.length >= 8 ? plain : pool, `${id}:${seed}`);
 
   return {
     id,
@@ -184,8 +194,38 @@ function rawLessonsForLanguage(languageId: AfricanLanguage): any[] {
   }
 }
 
+// The same English phrase is sometimes taught with two valid spellings/variants
+// (e.g. Yoruba "Jowo" / "E jọwọ"). When the learner TYPES the answer, accept every
+// variant this language teaches for that phrase, not only this exercise's one.
+const PROMPT_RE = /^(?:How do you say|Type(?: the \w+ word for)?|What is(?: the \w+ word for)?)\s+"([^"]+)"/i;
+
+function withVariantAnswers(rawLessons: any[]): any[] {
+  const byPrompt = new Map<string, Set<string>>();
+  for (const l of rawLessons) for (const ex of l?.exercises ?? []) {
+    const m = typeof ex?.question === 'string' && ex.question.match(PROMPT_RE);
+    if (!m) continue;
+    const key = m[1].trim().toLowerCase();
+    if (!byPrompt.has(key)) byPrompt.set(key, new Set());
+    byPrompt.get(key)!.add(ex.correctAnswer);
+    for (const a of ex.acceptedAnswers ?? []) byPrompt.get(key)!.add(a);
+  }
+  return rawLessons.map(l => ({
+    ...l,
+    exercises: (l?.exercises ?? []).map((ex: Exercise) => {
+      const m = ex.type !== 'multiple-choice' && ex.question?.match(PROMPT_RE);
+      if (!m) return ex;
+      const variants = [...(byPrompt.get(m[1].trim().toLowerCase()) ?? [])].filter(a => a !== ex.correctAnswer);
+      return variants.length ? { ...ex, acceptedAnswers: [...new Set([...(ex.acceptedAnswers ?? []), ...variants])] } : ex;
+    }),
+  }));
+}
+
 function createSevenStageCurriculum(languageId: AfricanLanguage): Stage[] {
-  const rawLessons = rawLessonsForLanguage(languageId);
+  const allRaw = withVariantAnswers(rawLessonsForLanguage(languageId));
+  // lessons tagged { stage, section } (1-based) belong to a later section of that stage;
+  // the untagged ones fill section 1 of each stage, 7 at a time, as before
+  const rawLessons = allRaw.filter((l: any) => !(l?.stage && l?.section > 1));
+  const sectionRaw = allRaw.filter((l: any) => l?.stage && l?.section > 1);
   const allExercises: Exercise[] = rawLessons.flatMap(l => (Array.isArray(l?.exercises) ? (l.exercises as Exercise[]) : []));
 
   const stages: Stage[] = [];
@@ -221,13 +261,34 @@ function createSevenStageCurriculum(languageId: AfricanLanguage): Stage[] {
       }
     }
 
+    // a language with a village names each stage after its place (Igbo: Ama Obodo, Obi, ... Iri Ji)
+    // and splits it into sections (Village Square: greetings & introductions, greetings through the day, ...)
+    const place = getWorld(languageId)?.places.find(p => p.stageIndex === stageIndex);
+    const names = place?.sections?.length ? place.sections : [{ title: template.title, titleFr: template.titleFr }];
+    const tagged = sectionRaw.filter((l: any) => l.stage === stageIndex + 1);
+    const count = Math.max(names.length, ...tagged.map((l: any) => l.section as number));
+    const sections: Section[] = [];
+    for (let s = 0; s < count; s++) {
+      const own = s === 0
+        ? lessons
+        : tagged.filter((l: any) => l.section === s + 1).map((raw: any, slot: number) =>
+            toLesson(raw, stageId, slot, `${languageId}:${stageIndex}:${s}:${slot}`, `Lesson ${slot + 1}`, `Leçon ${slot + 1}`));
+      sections.push({
+        id: `${stageId}-section-${s + 1}`,
+        sectionNumber: s + 1,
+        title: names[s]?.title ?? `Section ${s + 1}`,
+        titleFr: names[s]?.titleFr ?? `Section ${s + 1}`,
+        lessons: own.map(l => ({ ...l, sectionIndex: s })),
+      });
+    }
     stages.push({
       id: stageId,
       stageNumber: stageIndex + 1,
-      title: template.title,
-      titleFr: template.titleFr,
+      title: place ? place.name : template.title,
+      titleFr: place ? place.nameFr : template.titleFr,
       color: template.color,
-      lessons,
+      lessons: sections.flatMap(sec => sec.lessons),
+      sections,
     });
   }
 

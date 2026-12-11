@@ -1,6 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700;1,800&family=Roboto+Condensed:wght@300;400;500;600;700;800&display=swap');
-@import url('https://api.fontshare.com/v2/css?f[]=trench-slab@400,700&display=swap');
-@import url('https://api.fontshare.com/v2/css?f[]=kalam@400,700&display=swap');
+/* MAIN FONT: Comic Sans everywhere. No web fonts are downloaded. */
+:root { --app-font: 'Comic Sans MS', 'Comic Sans', 'Chalkboard SE', 'Comic Neue', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+html, body, #root, *, *::before, *::after,
+input, button, select, textarea { font-family: var(--app-font) !important; }
+
 
 /* Prevent iOS font-size adjustment on orientation change / reload */
 html {
@@ -46,7 +48,7 @@ html {
 }
 
 body {
-  font-family: 'Roboto Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: inherit;
   background: #0a0602;
   color: var(--text-primary);
   line-height: 1.6;
@@ -246,3 +248,6 @@ input, textarea {
 .scrollbar-hide::-webkit-scrollbar {
   display: none;  /* Chrome, Safari and Opera */
 }
+
+/* pixel-art pictures (art/pixelize.py -> /world/*-px/) stay crisp at any size */
+img[src*="-px/"], image[href*="-px/"] { image-rendering: pixelated; }

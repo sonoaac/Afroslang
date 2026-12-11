@@ -1,13 +1,8 @@
-import { useState, useEffect, useMemo } from 'react';
-import { createPortal } from 'react-dom';
+import { useState, useEffect, useMemo, useRef } from 'react';
 import { InterfaceLanguage, Lesson } from '../../types';
-import { X, Heart, CheckCircle2, XCircle, Lightbulb, RotateCcw, Home } from 'lucide-react';
-import { checkIgboAnswer } from '../../utils/igboTextUtils';
-import { HeartsTimer } from '../../components/ui/HeartsTimer';
-import { HeartsOutModal } from '../../components/ui/HeartsOutModal';
-import { TrialOfferModal } from '../../components/ui/TrialOfferModal';
-import { GuestLimitModal } from '../../components/ui/GuestLimitModal';
-import { HeartsData, updateHearts, updateGuestHearts } from '../../utils/heartsTimer';
+import { X, CheckCircle2, XCircle, Lightbulb, RotateCcw, Home } from 'lucide-react';
+import { checkAnswer, normalizeAnswer } from '../../utils/answerCheck';
+import { getLanguageById } from '../../data/languages';
 import { culturalFacts } from '../../data/culturalFacts';
 import {
   extractTeachVocab,
@@ -18,8 +13,20 @@ import { TeachMode, PreviewPhase } from './IntroPhases';
 import { FlashcardExercise, AudioMatchExercise, WordOrderExercise } from './ExerciseTypes';
 import { CulturalCardExercise, ToneTrainerExercise } from './EnrichedExercises';
 import { ConversationExercise, StoryExercise } from './AdvancedExercises';
-import { RainCanvas } from '../../components/rain/RainCanvas';
+import { GuideFeedback } from './GuideFeedback';
+import { RoomScene } from './RoomScene';
+import { PlaceScene } from './PlaceScene';
+import { ActScene } from './ActScene';
+import { ActStage } from './ActStage';
+import { LiveStep, liveTaskFor } from '../live/LiveStep';
+import { getStagesForLanguage } from '../../data/lessons';
+import { TalkCard, nameFrom } from './TalkCard';
 import './LessonPremium.css';
+import { igboArt } from '../world/artStyle';
+import { recordAnswer, setLearnerName } from '../game/gameState';
+import { sfxCombo, sfxRight, sfxWrong } from '../game/sfx';
+import { languageSide } from './praise';
+import { breakdown, igboKey } from '../../data/igboWords';
 
 // ── Phase type ────────────────────────────────────────────────────────────────
 
@@ -32,18 +39,10 @@ interface LessonScreenProps {
   lesson: Lesson;
   languageName: string;
   languageId: string;
-  hearts: number;
-  heartsData?: HeartsData;
-  isSubscribed?: boolean;
-  xpBoostActive?: boolean;
-  userId?: string;
   userName?: string;
-  isGuest?: boolean;
-  onComplete: (xpEarned: number, heartsLost: number, heartsGained: number) => void;
+  onComplete: (xpEarned: number, mistakes: number, extra?: { bestCombo: number; newWords: string[] }) => void;
   onExit: () => void;
   onBackToLanguageSelect: () => void;
-  onGoToSignUp?: () => void;
-  onGoToSubscription?: () => void;
 }
 
 // ── Component ─────────────────────────────────────────────────────────────────
@@ -53,20 +52,19 @@ export function LessonScreen({
   lesson,
   languageName,
   languageId,
-  hearts,
-  heartsData,
-  isSubscribed = false,
-  xpBoostActive = false,
-  userId,
   userName = 'Friend',
-  isGuest = false,
   onComplete,
   onExit,
   onBackToLanguageSelect,
-  onGoToSignUp,
-  onGoToSubscription,
 }: LessonScreenProps) {
   const isEnglish = interfaceLanguage === 'en';
+
+  // The region's character (Blender, art/blender/region_characters.py) stands beside each question
+  const guideRegion = getLanguageById(languageId)?.region === 'southern' ? 'south' : (getLanguageById(languageId)?.region ?? 'west');
+  const guideBase = languageId === 'igbo' ? igboArt(`/world/characters/guide_${guideRegion}`) : `/world/characters/guide_${guideRegion}`;
+  const guideSrc = `${guideBase}.webp`;
+  // standing guide beside the question; it steps away while it talks in the feedback below
+  const renderGuide = () => <img className={`ls-guide${showFeedback ? ' ls-guide--away' : ''}`} src={guideSrc} alt="" draggable={false} />;
 
   // ── Lesson phase ───────────────────────────────────────────────────────────
   const [lessonPhase, setLessonPhase] = useState<LessonPhase>('intro');
@@ -87,14 +85,30 @@ export function LessonScreen({
   }, [lesson.id]);
 
   const enrichedQueue = useMemo(
-    () => buildEnrichedQueue(lesson.exercises, languageId, facts, lesson.type, lessonSeed, userName, lesson.title),
+    () => buildEnrichedQueue(lesson.exercises, languageId, facts, lesson.type, lessonSeed, userName, lesson.title, lesson.about),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [lesson.id, userName],
   );
 
   // ── Quiz state ────────────────────────────────────────────────────────────
+  // Live inside the lesson (user 12/10): Igbo lessons end with one bonus step in the village (LiveStep)
+  const liveStep = useMemo<EnrichedExercise | null>(() => {
+    if (languageId !== 'igbo') return null;
+    const stages = getStagesForLanguage('igbo');
+    const all = stages.flatMap((st, si) => st.lessons.map(l => ({ id: l.id, si })));
+    const at = all.findIndex(x => x.id === lesson.id || lesson.id.startsWith(x.id + '-'));
+    if (at < 0) return null;
+    // dev: afroslang_dev_live = greet | goto | name forces that kind of task (and puts it first, like '1')
+    const devKind = ['greet', 'goto', 'name'].indexOf(localStorage.getItem('afroslang_dev_live') ?? '');
+    return { id: `live-${lesson.id}`, type: 'live-task', question: '', questionFr: '', correctAnswer: '', isEnriched: true, live: liveTaskFor(all[at].si, devKind < 0 ? at : at - (at % 3) + devKind) };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [lesson.id, languageId]);
+  const liveXp = useRef(0);
   const [exerciseQueue, setExerciseQueue] = useState<EnrichedExercise[]>(() =>
-    lesson.exercises.length > 0 ? enrichedQueue.map(ex => ({ ...ex })) : [],
+    lesson.exercises.length === 0 ? []
+      // dev: localStorage afroslang_dev_live = 1 puts the live step first (to test it)
+      : liveStep && ['1', 'greet', 'goto', 'name'].includes(localStorage.getItem('afroslang_dev_live') ?? '') ? [liveStep, ...enrichedQueue.map(ex => ({ ...ex }))]
+      : [...enrichedQueue.map(ex => ({ ...ex })), ...(liveStep ? [liveStep] : [])],
   );
 
   const [currentExercise, setCurrentExercise] = useState<EnrichedExercise | null>(
@@ -111,29 +125,38 @@ export function LessonScreen({
   const [userAnswer,        setUserAnswer]        = useState('');
   const [showFeedback,      setShowFeedback]      = useState(false);
   const [isCorrect,         setIsCorrect]         = useState(false);
-  const [totalHeartsLost,   setTotalHeartsLost]   = useState(0);
-  const [totalHeartsGained, setTotalHeartsGained] = useState(0);
-  const [currentHearts,     setCurrentHearts]     = useState(hearts);
-  const [showHeartsOutModal,  setShowHeartsOutModal]  = useState(false);
-  const [showGuestLimitModal, setShowGuestLimitModal] = useState(false);
-  const [showTrialOffer,      setShowTrialOffer]      = useState(false);
+  const [mistakes,          setMistakes]          = useState(0);
+  // Game layer (notes/game-design.md): combo, combo XP, words collected this lesson
+  const [combo,             setCombo]             = useState(0);
+  const [bestCombo,         setBestCombo]         = useState(0);
+  const [comboXp,           setComboXp]           = useState(0);
+  const [comboPop,          setComboPop]          = useState(0);
+  const newWordsRef = useRef<string[]>([]);
+
+  /** After every scored answer: combo, sounds, word album. */
+  const afterAnswer = (correct: boolean, ex: EnrichedExercise | null | undefined, answerText: string) => {
+    if (!ex || ex.isEnriched) return;
+    const next = correct ? combo + 1 : 0;
+    setCombo(next);
+    setBestCombo(b => Math.max(b, next));
+    if (correct && next > 0 && next % 5 === 0) { setComboXp(x => x + 3); setComboPop(next); sfxCombo(); }
+    else if (correct) sfxRight(next); else sfxWrong();
+    const side = languageId === 'igbo' ? languageSide(ex, answerText, true) : null;
+    const words = side ? (breakdown(side, true) ?? []).map(w => igboKey(w.word)) : [];
+    const added = recordAnswer(languageId, correct, words, next);
+    newWordsRef.current.push(...added.filter(w => !newWordsRef.current.includes(w)));
+  };
+  useEffect(() => {
+    if (!comboPop) return;
+    const t = window.setTimeout(() => setComboPop(0), 1400);
+    return () => window.clearTimeout(t);
+  }, [comboPop]);
 
   // Stage number for intro eyebrow
   const stageNumber = useMemo(() => {
     const m = lesson.stageId.match(/stage-(\d+)/);
     return m ? parseInt(m[1], 10) : 1;
   }, [lesson.stageId]);
-
-  // ── Guest limit check ──────────────────────────────────────────────────────
-  useEffect(() => {
-    if (!isGuest) return;
-    const guestProgress = JSON.parse(localStorage.getItem('afroslang_guest_progress') || '{}');
-    const completed = Object.values(guestProgress.languages || {}).reduce(
-      (total: number, lang: unknown) => total + ((lang as { completedLessons?: string[] }).completedLessons?.length ?? 0),
-      0,
-    );
-    if (completed >= 3) setShowGuestLimitModal(true);
-  }, [isGuest]);
 
   // Reset answer when exercise changes
   useEffect(() => {
@@ -172,48 +195,33 @@ export function LessonScreen({
   const isRedemption =
     (currentExercise?.wasWrong ?? false) && !(currentExercise?.hasRetried ?? false);
 
-  // ── Heart / scoring helpers ───────────────────────────────────────────────
-
-  const loseHeart = () => {
-    setTotalHeartsLost(prev => {
-      const newTotal = prev + 1;
-      // Show trial offer on the very first heart lost (not subscribed, not guest)
-      if (newTotal === 1 && !isSubscribed && !isGuest) {
-        setShowTrialOffer(true);
-      }
-      return newTotal;
-    });
-    if (currentHearts > 0) {
-      setCurrentHearts(prev => Math.max(0, prev - 1));
-      if (userId && !isGuest) updateHearts(userId, 1);
-      else if (isGuest) updateGuestHearts(1);
-    }
-  };
-
-  const gainHalfHeart = () => {
-    setTotalHeartsGained(prev => prev + 0.5);
-    setCurrentHearts(prev => Math.min(5, prev + 0.5));
-  };
+  // ── Scoring helper ────────────────────────────────────────────────────────
+  // No hearts: a wrong answer is just counted, and the question comes back later.
+  const recordMistake = () => setMistakes(prev => prev + 1);
 
   // ── Submit / Next ─────────────────────────────────────────────────────────
 
-  const handleSubmit = () => {
-    if (!isSubscribed && currentHearts <= 0) {
-      setShowHeartsOutModal(true);
-      return;
-    }
+  const handleSubmit = (override?: unknown) => {
+    const answer = typeof override === 'string' ? override : userAnswer;
     const correctAnswer = getCorrectAnswer();
-    const correct = checkIgboAnswer(userAnswer, correctAnswer);
+    // Picked from a list → must be that exact option. Typed → forgiving match
+    // (accents, case, punctuation) against the answer and its accepted variants.
+    const picked = (currentExercise?.options?.length ?? 0) > 0;
+    const prefix = currentExercise?.acceptPrefix ? normalizeAnswer(currentExercise.acceptPrefix) : '';
+    const correct = prefix                                   // "Aha m bụ" + the learner's own name
+      ? normalizeAnswer(answer).startsWith(prefix + ' ') && normalizeAnswer(answer).length > prefix.length + 1
+      : picked
+      ? answer === correctAnswer
+      : checkAnswer(answer, correctAnswer, isEnglish || !currentExercise?.correctAnswerFr ? currentExercise?.acceptedAnswers : []);
     setIsCorrect(correct);
     setShowFeedback(true);
+    afterAnswer(correct, currentExercise, getCorrectAnswer());
+    if (correct && currentExercise?.acceptPrefix) setLearnerName(languageId, nameFrom(answer, currentExercise.acceptPrefix));
 
     if (correct) {
       if (!currentExercise?.isEnriched) setCorrectAnswers(prev => prev + 1);
-      if (isRedemption) gainHalfHeart();
     } else {
-      if (!isSubscribed) {
-        if (isRedemption || !currentExercise?.wasWrong) loseHeart();
-      }
+      if (!currentExercise?.wasWrong) recordMistake();
       const wrongExercise: EnrichedExercise = {
         ...currentExercise!,
         wasWrong: true,
@@ -229,7 +237,9 @@ export function LessonScreen({
   };
 
   const advanceQueue = () => {
-    const newQueue = exerciseQueue.slice(1);
+    let newQueue = exerciseQueue.slice(1);
+    // the live step stays last: a question coming back for a second try goes before it
+    if (newQueue.length > 1 && newQueue[0].type === 'live-task') newQueue = [...newQueue.slice(1), newQueue[0]];
     setExerciseQueue(newQueue);
     if (newQueue.length > 0) {
       setCurrentExercise(newQueue[0]);
@@ -238,9 +248,8 @@ export function LessonScreen({
     } else {
       const xpPerCorrect = Math.floor(lesson.xpReward / Math.max(totalQuestions, 1));
       const baseXp       = Math.max(correctAnswers * xpPerCorrect, 5);
-      const perfectBonus = totalHeartsLost === 0 ? 5 : 0;
-      const xpEarned     = xpBoostActive ? (baseXp + perfectBonus) * 2 : baseXp + perfectBonus;
-      onComplete(xpEarned, totalHeartsLost, totalHeartsGained);
+      const perfectBonus = mistakes === 0 ? 5 : 0;
+      onComplete(baseXp + perfectBonus + comboXp + liveXp.current, mistakes, { bestCombo, newWords: newWordsRef.current });
     }
   };
 
@@ -248,20 +257,16 @@ export function LessonScreen({
 
   // ── Word-order answer ─────────────────────────────────────────────────────
   const handleWordOrderAnswer = (assembled: string) => {
-    if (!isSubscribed && currentHearts <= 0) {
-      setShowHeartsOutModal(true);
-      return;
-    }
     const correctAnswer = getCorrectAnswer();
-    const correct = assembled.trim().toLowerCase() === correctAnswer.trim().toLowerCase();
+    const correct = checkAnswer(assembled, correctAnswer);
     setUserAnswer(assembled);
     setIsCorrect(correct);
     setShowFeedback(true);
+    afterAnswer(correct, currentExercise, correctAnswer);
     if (correct) {
       if (!currentExercise?.isEnriched) setCorrectAnswers(prev => prev + 1);
-      if (isRedemption) gainHalfHeart();
     } else {
-      if (!isSubscribed) loseHeart();
+      if (!currentExercise?.wasWrong) recordMistake();
       const wrongExercise: EnrichedExercise = { ...currentExercise!, wasWrong: true, hasRetried: false };
       setExerciseQueue(prev => {
         const q = [...prev];
@@ -270,40 +275,6 @@ export function LessonScreen({
         return q;
       });
     }
-  };
-
-  // ── Hearts renderer ───────────────────────────────────────────────────────
-  const renderHearts = () => {
-    if (isSubscribed) {
-      return (
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-          <div style={{ width: 28, height: 28, display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#b00020' }}>
-            <Heart style={{ width: 16, height: 16, fill: 'white', color: 'white' }} />
-          </div>
-          <span style={{ fontSize: '1.1rem', color: '#fff', fontFamily: "'Times New Roman', Georgia, serif" }}>∞</span>
-        </div>
-      );
-    }
-    const fullHearts   = Math.floor(currentHearts);
-    const hasHalfHeart = currentHearts % 1 !== 0;
-    return Array.from({ length: 5 }, (_, i) => {
-      const isFull = i < fullHearts;
-      const isHalf = i === fullHearts && hasHalfHeart;
-      return (
-        <div key={i} style={{ width: 28, height: 28, display: 'flex', alignItems: 'center', justifyContent: 'center', background: isFull || isHalf ? '#b00020' : 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.08)' }}>
-          {isHalf ? (
-            <div style={{ position: 'relative', width: 16, height: 16 }}>
-              <Heart style={{ position: 'absolute', width: 16, height: 16, color: 'rgba(255,255,255,0.2)' }} />
-              <div style={{ position: 'absolute', inset: 0, overflow: 'hidden', clipPath: 'polygon(0 0, 50% 0, 50% 100%, 0 100%)' }}>
-                <Heart style={{ width: 16, height: 16, fill: 'white', color: 'white' }} />
-              </div>
-            </div>
-          ) : (
-            <Heart style={{ width: 16, height: 16, fill: isFull ? 'white' : 'none', color: isFull ? 'white' : 'rgba(255,255,255,0.25)' }} />
-          )}
-        </div>
-      );
-    });
   };
 
   // ══════════════════════════════════════════════════════════════════════════
@@ -317,8 +288,8 @@ export function LessonScreen({
         <div className="ls-intro-card">
           <div className="ls-intro-eyebrow">
             {isEnglish
-              ? `Stage ${stageNumber} · Lesson ${lesson.lessonNumber}`
-              : `Étape ${stageNumber} · Leçon ${lesson.lessonNumber}`}
+              ? `Stage ${stageNumber}${lesson.sectionIndex !== undefined ? ` · Section ${lesson.sectionIndex + 1}` : ''} · Lesson ${lesson.lessonNumber}`
+              : `Étape ${stageNumber}${lesson.sectionIndex !== undefined ? ` · Section ${lesson.sectionIndex + 1}` : ''} · Leçon ${lesson.lessonNumber}`}
           </div>
 
           <h1 className="ls-intro-title">
@@ -394,7 +365,7 @@ export function LessonScreen({
       <div className="ls-root" style={{ alignItems: 'center', justifyContent: 'center' }}>
         <div style={{ textAlign: 'center', padding: '2rem', maxWidth: 400 }}>
           <div style={{ fontSize: '3rem', marginBottom: '1rem' }}>📚</div>
-          <h2 style={{ fontFamily: "'Times New Roman', Georgia, serif", color: '#fff', marginBottom: '0.75rem' }}>
+          <h2 style={{ fontFamily: 'inherit', color: '#4a1233', marginBottom: '0.75rem' }}>
             {isEnglish ? 'No lessons available yet' : 'Aucune leçon disponible'}
           </h2>
           <button onClick={onExit} className="ls-btn-check">
@@ -409,21 +380,8 @@ export function LessonScreen({
   // QUIZ PHASE
   // ══════════════════════════════════════════════════════════════════════════
 
-  const progressRatio = progress / 100;
-  const dimAlpha = Math.max(0, 0.5 * (1 - progressRatio));
-  const rainOpacity = Math.max(0, 1 - progressRatio * 1.5);
-
   const renderHeader = () => (
     <>
-      {createPortal(
-        <>
-          <div style={{ position: 'fixed', inset: 0, zIndex: 1, pointerEvents: 'none', background: `rgba(0,0,0,${dimAlpha})`, transition: 'background 0.8s ease' }} />
-          <div style={{ position: 'fixed', inset: 0, zIndex: 2, pointerEvents: 'none', opacity: rainOpacity, transition: 'opacity 1s ease' }}>
-            <RainCanvas intensity="heavy" />
-          </div>
-        </>,
-        document.body
-      )}
       <div className="ls-header">
         <div className="ls-header-inner">
           <button onClick={onExit} className="ls-exit-btn" aria-label="Exit">
@@ -432,21 +390,41 @@ export function LessonScreen({
           <div className="ls-progress-track">
             <div className="ls-progress-fill" style={{ width: `${progress}%` }} />
           </div>
+          {combo >= 2 && <div className="ls-combo" key={combo} title={isEnglish ? 'Right in a row' : 'À la suite'}>🔥 {combo}</div>}
           <div className="ls-counter">{correctAnswers}/{totalQuestions}</div>
-          <div style={{ display: 'flex', gap: 3 }}>
-            {heartsData
-              ? <HeartsTimer heartsData={heartsData} isSubscribed={isSubscribed} />
-              : renderHearts()}
-          </div>
           <button onClick={onBackToLanguageSelect} className="ls-home-btn" aria-label="Home">
             <Home style={{ width: 18, height: 18 }} strokeWidth={2} />
           </button>
         </div>
       </div>
+      {comboPop > 0 && (
+        <div className="ls-combo-pop" role="status">
+          🔥 {comboPop} {isEnglish ? 'in a row!' : 'à la suite !'} <b>+3 XP</b>
+        </div>
+      )}
     </>
   );
 
   // ── Enriched non-quiz exercises bypass normal submit/next flow ─────────────
+
+  // Live in the village — the lesson's last, bonus step
+  if (currentExercise.type === 'live-task' && currentExercise.live) {
+    return (
+      <div className="ls-root">
+        <div className="ls-header">
+          <div className="ls-header-inner">
+            <button onClick={onExit} className="ls-exit-btn"><X style={{ width: 18, height: 18 }} strokeWidth={2.5} /></button>
+            <div className="ls-progress-track"><div className="ls-progress-fill" style={{ width: `${progress}%` }} /></div>
+            <div className="ls-counter">{correctAnswers}/{totalQuestions}</div>
+            <button onClick={onBackToLanguageSelect} className="ls-home-btn"><Home style={{ width: 18, height: 18 }} /></button>
+          </div>
+        </div>
+        <div className="ls-body">
+          <LiveStep key={currentExercise.id} task={currentExercise.live} en={isEnglish} onDone={xp => { liveXp.current += xp; advanceQueue(); }} />
+        </div>
+      </div>
+    );
+  }
 
   // Cultural card — just show, then advance
   if (currentExercise.type === 'cultural-card') {
@@ -457,7 +435,6 @@ export function LessonScreen({
             <button onClick={onExit} className="ls-exit-btn"><X style={{ width: 18, height: 18 }} strokeWidth={2.5} /></button>
             <div className="ls-progress-track"><div className="ls-progress-fill" style={{ width: `${progress}%` }} /></div>
             <div className="ls-counter">{correctAnswers}/{totalQuestions}</div>
-            <div style={{ display: 'flex', gap: 3 }}>{heartsData ? <HeartsTimer heartsData={heartsData} isSubscribed={isSubscribed} /> : renderHearts()}</div>
             <button onClick={onBackToLanguageSelect} className="ls-home-btn"><Home style={{ width: 18, height: 18 }} /></button>
           </div>
         </div>
@@ -480,9 +457,10 @@ export function LessonScreen({
         <div className="ls-body">
           <ConversationExercise
             exercise={currentExercise}
+            guideSrc={guideSrc}
             interfaceLanguage={interfaceLanguage}
             onComplete={(allCorrect) => {
-              if (!allCorrect && !isSubscribed) loseHeart();
+              if (!allCorrect) recordMistake();
               advanceQueue();
             }}
           />
@@ -500,7 +478,6 @@ export function LessonScreen({
             <button onClick={onExit} className="ls-exit-btn"><X style={{ width: 18, height: 18 }} strokeWidth={2.5} /></button>
             <div className="ls-progress-track"><div className="ls-progress-fill" style={{ width: `${progress}%` }} /></div>
             <div className="ls-counter">{correctAnswers}/{totalQuestions}</div>
-            <div style={{ display: 'flex', gap: 3 }}>{heartsData ? <HeartsTimer heartsData={heartsData} isSubscribed={isSubscribed} /> : renderHearts()}</div>
             <button onClick={onBackToLanguageSelect} className="ls-home-btn"><Home style={{ width: 18, height: 18 }} /></button>
           </div>
         </div>
@@ -511,7 +488,7 @@ export function LessonScreen({
             callbacks={{
               onCorrect: advanceQueue,
               onWrong: () => {
-                if (!isSubscribed) loseHeart();
+                recordMistake();
                 advanceQueue();
               },
             }}
@@ -535,26 +512,19 @@ export function LessonScreen({
             isCorrect={isCorrect}
             onSelect={(opt) => {
               setUserAnswer(opt);
-              const correct = checkIgboAnswer(opt, getCorrectAnswer());
+              const correct = opt === getCorrectAnswer();
               setIsCorrect(correct);
               setShowFeedback(true);
+              afterAnswer(correct, currentExercise, getCorrectAnswer());
               if (correct) {
                 if (!currentExercise.isEnriched) setCorrectAnswers(p => p + 1);
               } else {
-                if (!isSubscribed) loseHeart();
+                recordMistake();
               }
             }}
           />
           {showFeedback && (
-            <div className={`ls-feedback${isCorrect ? ' ls-feedback--correct' : ' ls-feedback--wrong'}`} style={{ marginTop: 12 }}>
-              <div className="ls-feedback-icon">
-                {isCorrect ? <CheckCircle2 style={{ width: 22, height: 22, color: '#4ade80' }} /> : <XCircle style={{ width: 22, height: 22, color: '#fca5a5' }} />}
-              </div>
-              <div className="ls-feedback-body">
-                <p className="ls-feedback-title">{isCorrect ? (isEnglish ? 'CORRECT!' : 'CORRECT !') : (isEnglish ? 'Correct answer:' : 'Bonne réponse :')}</p>
-                {!isCorrect && <p className="ls-feedback-answer">{getCorrectAnswer()}</p>}
-              </div>
-            </div>
+            <GuideFeedback guideBase={guideBase} languageId={languageId} exercise={currentExercise} correct={isCorrect} answer={getCorrectAnswer()} english={isEnglish} picked={userAnswer} note={undefined} />
           )}
         </div>
         {showFeedback && (
@@ -574,11 +544,6 @@ export function LessonScreen({
       <div className="ls-root">
         {renderHeader()}
         <div className="ls-body">
-          {xpBoostActive && (
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem', marginBottom: '0.75rem', background: 'rgba(255,214,10,0.1)', border: '1px solid rgba(255,214,10,0.3)', borderRadius: 8, padding: '6px 14px', fontSize: '0.8rem', color: '#ffd60a', fontWeight: 'bold' }}>
-              ⚡ {isEnglish ? '2× XP BOOST ACTIVE' : 'BOOST 2× XP ACTIF'}
-            </div>
-          )}
           <div className="ls-meta-row">
             <div className="ls-type-badge"><span>🎵</span><span>Tone Trainer</span></div>
           </div>
@@ -591,13 +556,7 @@ export function LessonScreen({
             onSelect={(opt) => setUserAnswer(opt)}
           />
           {showFeedback && (
-            <div className={`ls-feedback${isCorrect ? ' ls-feedback--correct' : ' ls-feedback--wrong'}`} style={{ marginTop: 12 }}>
-              <div className="ls-feedback-icon">{isCorrect ? <CheckCircle2 style={{ width: 22, height: 22, color: '#4ade80' }} /> : <XCircle style={{ width: 22, height: 22, color: '#fca5a5' }} />}</div>
-              <div className="ls-feedback-body">
-                <p className="ls-feedback-title">{isCorrect ? (isEnglish ? 'CORRECT!' : 'CORRECT !') : (isEnglish ? 'Correct answer:' : 'Bonne réponse :')}</p>
-                {!isCorrect && <p className="ls-feedback-answer">{getCorrectAnswer()}</p>}
-              </div>
-            </div>
+            <GuideFeedback guideBase={guideBase} languageId={languageId} exercise={currentExercise} correct={isCorrect} answer={getCorrectAnswer()} english={isEnglish} picked={userAnswer} note={undefined} />
           )}
         </div>
         <div className="ls-bottom"><div className="ls-bottom-inner">
@@ -617,10 +576,9 @@ export function LessonScreen({
       <div className="ls-root">
         {renderHeader()}
         <div className="ls-body">
-          {xpBoostActive && <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem', marginBottom: '0.75rem', background: 'rgba(255,214,10,0.1)', border: '1px solid rgba(255,214,10,0.3)', borderRadius: 8, padding: '6px 14px', fontSize: '0.8rem', color: '#ffd60a', fontWeight: 'bold' }}>⚡ {isEnglish ? '2× XP BOOST ACTIVE' : 'BOOST 2× XP ACTIF'}</div>}
           <div className="ls-meta-row">
             <div className="ls-type-badge"><span>🔊</span><span>{isEnglish ? 'Listen & Match' : 'Écouter et Associer'}</span></div>
-            {isRedemption && !showFeedback && <div className="ls-redemption-badge"><RotateCcw style={{ width: 12, height: 12, display: 'inline', marginRight: 4 }} />{isEnglish ? 'REDEMPTION' : 'RÉDEMPTION'}</div>}
+            {isRedemption && !showFeedback && <div className="ls-redemption-badge"><RotateCcw style={{ width: 12, height: 12, display: 'inline', marginRight: 4 }} />{isEnglish ? 'SECOND TRY' : 'DEUXIÈME ESSAI'}</div>}
           </div>
           <AudioMatchExercise
             exercise={currentExercise}
@@ -632,13 +590,7 @@ export function LessonScreen({
             onSelect={(opt) => setUserAnswer(opt)}
           />
           {showFeedback && (
-            <div className={`ls-feedback${isCorrect ? ' ls-feedback--correct' : ' ls-feedback--wrong'}`}>
-              <div className="ls-feedback-icon">{isCorrect ? <CheckCircle2 style={{ width: 22, height: 22, color: '#4ade80' }} /> : <XCircle style={{ width: 22, height: 22, color: '#fca5a5' }} />}</div>
-              <div className="ls-feedback-body">
-                <p className="ls-feedback-title">{isCorrect ? (isRedemption ? (isEnglish ? 'REDEEMED! +0.5 ♥' : 'RÉDEMPTÉ ! +0.5 ♥') : (isEnglish ? 'CORRECT!' : 'CORRECT !')) : (isEnglish ? 'Correct answer:' : 'Bonne réponse :')}</p>
-                {!isCorrect && <><p className="ls-feedback-answer">{getCorrectAnswer()}</p>{!isRedemption && <p className="ls-feedback-note">{isEnglish ? "You'll get a chance to redeem yourself later." : 'Vous aurez une chance de vous racheter plus tard.'}</p>}</>}
-              </div>
-            </div>
+            <GuideFeedback guideBase={guideBase} languageId={languageId} exercise={currentExercise} correct={isCorrect} answer={getCorrectAnswer()} english={isEnglish} picked={userAnswer} note={!isCorrect && !isRedemption ? (isEnglish ? "You'll get another try later." : 'Vous aurez un autre essai plus tard.') : undefined} />
           )}
         </div>
         <div className="ls-bottom"><div className="ls-bottom-inner">
@@ -658,14 +610,13 @@ export function LessonScreen({
       <div className="ls-root">
         {renderHeader()}
         <div className="ls-body">
-          {xpBoostActive && <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem', marginBottom: '0.75rem', background: 'rgba(255,214,10,0.1)', border: '1px solid rgba(255,214,10,0.3)', borderRadius: 8, padding: '6px 14px', fontSize: '0.8rem', color: '#ffd60a', fontWeight: 'bold' }}>⚡ {isEnglish ? '2× XP BOOST ACTIVE' : 'BOOST 2× XP ACTIF'}</div>}
           <div className="ls-meta-row">
             <div className="ls-type-badge"><span>🧩</span><span>{isEnglish ? 'Word Order' : 'Ordre des Mots'}</span></div>
-            {isRedemption && !showFeedback && <div className="ls-redemption-badge"><RotateCcw style={{ width: 12, height: 12, display: 'inline', marginRight: 4 }} />{isEnglish ? 'REDEMPTION' : 'RÉDEMPTION'}</div>}
+            {isRedemption && !showFeedback && <div className="ls-redemption-badge"><RotateCcw style={{ width: 12, height: 12, display: 'inline', marginRight: 4 }} />{isEnglish ? 'SECOND TRY' : 'DEUXIÈME ESSAI'}</div>}
           </div>
-          <div className="ls-question-box">
+          <div className="ls-question-box ls-question-box--guide">
+          {renderGuide()}
             <p className="ls-question-text">{isEnglish ? currentExercise.question : currentExercise.questionFr}</p>
-            {isRedemption && !showFeedback && <p className="ls-redemption-hint">{isEnglish ? '♥ Get half a heart back!' : '♥ Récupérez un demi-cœur !'}</p>}
           </div>
           <WordOrderExercise
             exercise={currentExercise}
@@ -675,13 +626,7 @@ export function LessonScreen({
             onAnswer={handleWordOrderAnswer}
           />
           {showFeedback && (
-            <div className={`ls-feedback${isCorrect ? ' ls-feedback--correct' : ' ls-feedback--wrong'}`}>
-              <div className="ls-feedback-icon">{isCorrect ? <CheckCircle2 style={{ width: 22, height: 22, color: '#4ade80' }} /> : <XCircle style={{ width: 22, height: 22, color: '#fca5a5' }} />}</div>
-              <div className="ls-feedback-body">
-                <p className="ls-feedback-title">{isCorrect ? (isEnglish ? 'CORRECT!' : 'CORRECT !') : (isEnglish ? 'Correct order:' : 'Ordre correct :')}</p>
-                {!isCorrect && <p className="ls-feedback-answer">{getCorrectAnswer()}</p>}
-              </div>
-            </div>
+            <GuideFeedback guideBase={guideBase} languageId={languageId} exercise={currentExercise} correct={isCorrect} answer={getCorrectAnswer()} english={isEnglish} picked={userAnswer} note={undefined} />
           )}
         </div>
         {showFeedback && (
@@ -700,11 +645,6 @@ export function LessonScreen({
       {renderHeader()}
 
       <div className="ls-body">
-        {xpBoostActive && (
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem', marginBottom: '0.75rem', background: 'rgba(255,214,10,0.1)', border: '1px solid rgba(255,214,10,0.3)', borderRadius: 8, padding: '6px 14px', fontSize: '0.8rem', color: '#ffd60a', fontWeight: 'bold' }}>
-            ⚡ {isEnglish ? '2× XP BOOST ACTIVE' : 'BOOST 2× XP ACTIF'}
-          </div>
-        )}
 
         <div className="ls-meta-row">
           <div className="ls-type-badge">
@@ -714,24 +654,38 @@ export function LessonScreen({
           {isRedemption && !showFeedback && (
             <div className="ls-redemption-badge">
               <RotateCcw style={{ width: 12, height: 12, display: 'inline', marginRight: 4 }} />
-              {isEnglish ? 'REDEMPTION' : 'RÉDEMPTION'}
+              {isEnglish ? 'SECOND TRY' : 'DEUXIÈME ESSAI'}
             </div>
           )}
         </div>
 
-        <div className="ls-question-box">
+        {currentExercise.scene ? (
+          <RoomScene exercise={currentExercise} english={isEnglish} answered={showFeedback} correct={isCorrect}
+            onPick={action => { setUserAnswer(action); handleSubmit(action); }} />
+        ) : currentExercise.place ? (
+          <PlaceScene exercise={currentExercise} english={isEnglish} answered={showFeedback} correct={isCorrect}
+            onPick={action => { setUserAnswer(action); handleSubmit(action); }} />
+        ) : currentExercise.act ? (
+          currentExercise.act.scene === 'school' ? (
+            <ActScene exercise={currentExercise} english={isEnglish} answered={showFeedback} correct={isCorrect}
+            onPick={action => { setUserAnswer(action); handleSubmit(action); }} />
+          ) : (
+            <ActStage exercise={currentExercise} english={isEnglish} answered={showFeedback} correct={isCorrect}
+            onPick={action => { setUserAnswer(action); handleSubmit(action); }} />
+          )
+        ) : currentExercise.talk ? (
+          <TalkCard exercise={currentExercise} english={isEnglish} answered={showFeedback} correct={isCorrect} answer={userAnswer} />
+        ) : (
+        <div className="ls-question-box ls-question-box--guide">
+          {renderGuide()}
           <p className="ls-question-text">
             {isEnglish ? currentExercise.question : currentExercise.questionFr}
           </p>
-          {isRedemption && !showFeedback && (
-            <p className="ls-redemption-hint">
-              {isEnglish ? '♥ Get half a heart back!' : '♥ Récupérez un demi-cœur !'}
-            </p>
-          )}
         </div>
+        )}
 
         {/* Multiple choice */}
-        {currentExercise.type === 'multiple-choice' && currentExercise.options && (
+        {currentExercise.type === 'multiple-choice' && currentExercise.options && !currentExercise.scene && !currentExercise.place && !currentExercise.act && (
           <div className="ls-options-grid">
             {shuffledOptions.map((option, i) => {
               const isSelected    = userAnswer === option;
@@ -780,41 +734,16 @@ export function LessonScreen({
 
         {/* Feedback */}
         {showFeedback && (
-          <div className={`ls-feedback${isCorrect ? ' ls-feedback--correct' : ' ls-feedback--wrong'}`}>
-            <div className="ls-feedback-icon">
-              {isCorrect
-                ? <CheckCircle2 style={{ width: 22, height: 22, color: '#4ade80' }} />
-                : <XCircle      style={{ width: 22, height: 22, color: '#fca5a5' }} />}
-            </div>
-            <div className="ls-feedback-body">
-              <p className="ls-feedback-title">
-                {isCorrect
-                  ? isRedemption
-                    ? (isEnglish ? 'REDEEMED! +0.5 ♥' : 'RÉDEMPTÉ ! +0.5 ♥')
-                    : (isEnglish ? 'CORRECT!' : 'CORRECT !')
-                  : (isEnglish ? 'Correct answer:' : 'Bonne réponse :')}
-              </p>
-              {!isCorrect && (
-                <>
-                  <p className="ls-feedback-answer">{getCorrectAnswer()}</p>
-                  {!isRedemption && (
-                    <p className="ls-feedback-note">
-                      {isEnglish
-                        ? "You'll get a chance to redeem yourself later."
-                        : 'Vous aurez une chance de vous racheter plus tard.'}
-                    </p>
-                  )}
-                </>
-              )}
-            </div>
-          </div>
+          <GuideFeedback guideBase={guideBase} languageId={languageId} exercise={currentExercise} correct={isCorrect} answer={getCorrectAnswer()} english={isEnglish} picked={userAnswer} noFigure={!!(currentExercise.scene || currentExercise.talk || currentExercise.place || currentExercise.act)} note={!isCorrect && !isRedemption ? (isEnglish ? "You'll get another try later." : 'Vous aurez un autre essai plus tard.') : undefined} />
         )}
       </div>
 
       {/* Bottom bar */}
       <div className="ls-bottom">
         <div className="ls-bottom-inner">
-          {!showFeedback ? (
+          {!showFeedback && (currentExercise.scene || currentExercise.place || currentExercise.act) ? (
+            <p className="ls-scene-tip">{isEnglish ? '👆 Tap it in the picture' : '👆 Touchez-le dans l’image'}</p>
+          ) : !showFeedback ? (
             <button onClick={handleSubmit} disabled={!userAnswer} className="ls-btn-check">
               {isEnglish ? '✓ CHECK' : '✓ VÉRIFIER'}
             </button>
@@ -828,31 +757,6 @@ export function LessonScreen({
         </div>
       </div>
 
-      {/* Modals */}
-      <HeartsOutModal
-        isOpen={showHeartsOutModal}
-        onClose={() => setShowHeartsOutModal(false)}
-        onSubscribe={() => {
-          setShowHeartsOutModal(false);
-          if (isGuest) onGoToSignUp?.();
-          else onGoToSubscription?.();
-        }}
-        heartsData={heartsData ?? { currentHearts: 0, lastResetTime: Date.now(), maxHearts: 5 }}
-        isGuest={isGuest}
-      />
-
-      <GuestLimitModal
-        isOpen={showGuestLimitModal}
-        onClose={() => setShowGuestLimitModal(false)}
-        onSignUp={() => { setShowGuestLimitModal(false); onGoToSignUp?.(); }}
-        lessonsCompleted={3}
-      />
-
-      <TrialOfferModal
-        isOpen={showTrialOffer}
-        onClose={() => setShowTrialOffer(false)}
-        onStartTrial={() => { setShowTrialOffer(false); onGoToSubscription?.(); }}
-      />
     </div>
   );
 }

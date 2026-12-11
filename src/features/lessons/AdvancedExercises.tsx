@@ -12,9 +12,10 @@ interface ConversationProps {
   exercise: EnrichedExercise;
   interfaceLanguage: InterfaceLanguage;
   onComplete: (allCorrect: boolean) => void;
+  guideSrc?: string;        // region character picture; replaces the compass speaker
 }
 
-export function ConversationExercise({ exercise, interfaceLanguage, onComplete }: ConversationProps) {
+export function ConversationExercise({ exercise, interfaceLanguage, onComplete, guideSrc }: ConversationProps) {
   const isEn   = interfaceLanguage === 'en';
   const script = exercise.conversationScript ?? [];
   const [turnIdx,    setTurnIdx]    = useState(0);
@@ -65,7 +66,7 @@ export function ConversationExercise({ exercise, interfaceLanguage, onComplete }
           {script.slice(0, turnIdx + 1).map((t, i) => (
             <div key={i} className={`ls-convo-bubble ls-convo-bubble--${t.speaker}`}>
               <div className="ls-convo-bubble-speaker">
-                {t.speaker === 'guide' ? '🧭' : '🧑'}
+                {t.speaker === 'guide' ? (guideSrc ? <img className="ls-convo-guide" src={guideSrc} alt="" draggable={false} /> : '🧭') : '🧑'}
               </div>
               <div className="ls-convo-bubble-body">
                 <p className="ls-convo-bubble-text">{t.text}</p>
@@ -97,7 +98,7 @@ export function ConversationExercise({ exercise, interfaceLanguage, onComplete }
         {script.slice(0, turnIdx).map((t, i) => (
           <div key={i} className={`ls-convo-bubble ls-convo-bubble--${t.speaker}`}>
             <div className="ls-convo-bubble-speaker">
-              {t.speaker === 'guide' ? '🧭' : '🧑'}
+              {t.speaker === 'guide' ? (guideSrc ? <img className="ls-convo-guide" src={guideSrc} alt="" draggable={false} /> : '🧭') : '🧑'}
             </div>
             <div className="ls-convo-bubble-body">
               <p className="ls-convo-bubble-text">{t.text}</p>

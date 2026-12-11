@@ -1,6 +1,8 @@
 import { Exercise, ToneEntry } from '../../types';
 import { CulturalFact } from '../../data/culturalFacts';
 import { getConversationScript } from './conversationScripts';
+import { breakdown } from '../../data/igboWords';
+import { VOICE_ON } from '../../utils/voiceSwitch';
 
 // ── Types ─────────────────────────────────────────────────────────────────────
 
@@ -16,6 +18,7 @@ export interface EnrichedExercise extends Exercise {
   wasWrong?: boolean;
   hasRetried?: boolean;
   isEnriched?: boolean; // true = not counted toward quiz score/total
+  live?: import('../live/LiveStep').LiveTask; // type 'live-task'
 }
 
 // ── Constants ─────────────────────────────────────────────────────────────────
@@ -156,8 +159,23 @@ export function buildEnrichedQueue(
   lessonSeed: number,
   userName = 'Friend',
   lessonTitle = '',
+  about: { text: string; textFr: string }[] = [],
 ): EnrichedExercise[] {
   const queue: EnrichedExercise[] = [];
+
+  // Facts about the language (dialects, regions, speakers) are a side intro, not quiz questions
+  if (about.length) {
+    queue.push({
+      id: 'about-language',
+      type: 'cultural-card',
+      question: '',
+      questionFr: '',
+      correctAnswer: '',
+      culturalEmoji: '🗺️',
+      aboutFacts: about,
+      isEnriched: true,
+    });
+  }
   const isTonal = TONAL_LANGUAGES.has(languageId);
   let toneInserted = false;
   let factIndex = 0;
@@ -177,7 +195,11 @@ export function buildEnrichedQueue(
       correctIndex: indices.indexOf(correctIdx),
     };
   });
-  if (convoScript.length >= 2) {
+  // lessons told through talking characters or picture scenes are already a conversation: no generic chat on top
+  const hasStory = exercises.some(e => e.talk || e.scene || e.place || e.act);
+  const isTalkLesson = exercises.some(e => e.talk);       // a conversation lesson: every step stays as written
+  // Igbo: the generic chat's sentences were never checked by a speaker, and stage 1 has real characters now (12/07)
+  if (convoScript.length >= 2 && !hasStory && languageId !== 'igbo') {
     queue.push({
       id: 'conversation-intro',
       type: 'conversation',
@@ -198,7 +220,7 @@ export function buildEnrichedQueue(
   // ── Interleave quiz exercises with enriched items ────────────────────────
   exercises.forEach((ex, idx) => {
     // Cultural card every 6 real exercises
-    if (idx > 0 && idx % 6 === 0 && factIndex < facts.length) {
+    if (!hasStory && idx > 0 && idx % 6 === 0 && factIndex < facts.length) {
       const f = facts[factIndex++];
       queue.push({
         id: `cultural-${idx}`,
@@ -214,13 +236,18 @@ export function buildEnrichedQueue(
     }
 
     // Tone trainer for tonal languages at exercise index 3
-    if (isTonal && idx === 3 && !toneInserted) {
+    if (VOICE_ON && !hasStory && isTonal && idx === 3 && !toneInserted) {
       queue.push(makeToneExercise(languageId, lessonSeed + idx));
       toneInserted = true;
     }
 
+    // Story steps (talking characters, picture scenes) are shown as written, never turned into another type
+    if (isTalkLesson || ex.talk || ex.scene || ex.place || ex.act) { queue.push({ ...ex }); return; }
+
     // Transform exercise types based on deterministic position
-    if (ex.type === 'multiple-choice' && idx % 4 === 2) {
+    // Igbo: only listen / flash the answer when it really is Igbo (not "Hello" or a say-it spelling like "n-DEH-woh")
+    const sayable = languageId !== 'igbo' || !!breakdown(ex.correctAnswer, true);
+    if (VOICE_ON && ex.type === 'multiple-choice' && idx % 4 === 2 && sayable) {
       // Every 4th multiple-choice (positions 2, 6, 10…) → audio-match
       queue.push({ ...ex, type: 'audio-match' });
     } else if (
@@ -230,7 +257,7 @@ export function buildEnrichedQueue(
       // Multi-word translate/fill-blank → word-order
       const words = ex.correctAnswer.split(' ');
       queue.push({ ...ex, type: 'word-order', wordTiles: seededShuffle(words, lessonSeed + idx) });
-    } else if (ex.type === 'multiple-choice' && idx % 5 === 0 && idx > 0) {
+    } else if (ex.type === 'multiple-choice' && idx % 5 === 0 && idx > 0 && sayable) {
       // Every 5th multiple-choice → preceded by a vocab flashcard
       queue.push({
         id: `flash-${ex.id}`,

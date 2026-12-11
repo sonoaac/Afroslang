@@ -1,7 +1,7 @@
 import { Lesson } from '../../types';
 
 export const lingalaLessons: Lesson[] = [
-  // Stage 1, Mission 1: Greetings
+  // Stage 1, Mission 1: Basic Greetings
   {
     id: 'li-vocab-1-1',
     stageId: 'lingala-stage-1',
@@ -18,7 +18,7 @@ export const lingalaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Bonjour" en Lingala?',
         correctAnswer: 'Mbote',
         correctAnswerFr: 'Mbote',
-        options: ['Mbote', 'Tosepeli', 'Tokomonana', 'Nakosepela']
+        options: ['Mbote', 'Tikala malamu', 'Limbisa ngai', 'Butu malamu']
       },
       {
         id: 'li-v1-1-2',
@@ -35,23 +35,24 @@ export const lingalaLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type the Lingala word for "Goodbye"',
         questionFr: 'Tapez le mot Lingala pour "Au revoir"',
-        correctAnswer: 'Tokomonana',
-        correctAnswerFr: 'Tokomonana'
+        correctAnswer: 'Tikala malamu',
+        correctAnswerFr: 'Tikala malamu',
+        acceptedAnswers: ['Kende malamu']
       },
       {
         id: 'li-v1-1-4',
         type: 'multiple-choice',
         question: 'What is "Good morning" in Lingala?',
         questionFr: 'Comment dit-on "Bonjour" (matin) en Lingala?',
-        correctAnswer: 'Mbote',
-        correctAnswerFr: 'Mbote',
-        options: ['Mbote', 'Tosepeli', 'Tokomonana', 'Nakosepela']
+        correctAnswer: 'Ntongo malamu',
+        correctAnswerFr: 'Ntongo malamu',
+        options: ['Ntongo malamu', 'Limbisa ngai', 'Butu malamu', 'Nayebi te']
       },
       {
         id: 'li-v1-1-5',
         type: 'multiple-choice',
-        question: '"Tosepeli" means:',
-        questionFr: '"Tosepeli" signifie:',
+        question: '"Ozali malamu?" means:',
+        questionFr: '"Ozali malamu?" signifie:',
         correctAnswer: 'How are you?',
         correctAnswerFr: 'Comment allez-vous?',
         options: ['Hello', 'How are you?', 'Thank you', 'Goodbye'],
@@ -62,8 +63,9 @@ export const lingalaLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "Thank you" in Lingala',
         questionFr: 'Tapez "Merci" en Lingala',
-        correctAnswer: 'Nakosepela',
-        correctAnswerFr: 'Nakosepela'
+        correctAnswer: 'Matondo',
+        correctAnswerFr: 'Matondo',
+        acceptedAnswers: ['Melesi']
       },
       {
         id: 'li-v1-1-7',
@@ -72,42 +74,42 @@ export const lingalaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "S\'il vous plaît" en Lingala?',
         correctAnswer: 'Palado',
         correctAnswerFr: 'Palado',
-        options: ['Palado', 'Nakosepela', 'Tokomonana', 'Mbote']
+        options: ['Palado', 'Butu malamu', 'Nayebi te', 'Nazali malamu']
       },
       {
         id: 'li-v1-1-8',
         type: 'multiple-choice',
-        question: 'How do you respond to "Tosepeli"?',
-        questionFr: 'Comment répondez-vous à "Tosepeli"?',
+        question: 'How do you respond to "Ozali malamu?"?',
+        questionFr: 'Comment répondez-vous à "Ozali malamu?"?',
         correctAnswer: 'Nazali malamu',
         correctAnswerFr: 'Nazali malamu',
-        options: ['Nazali malamu', 'Mbote', 'Tokomonana', 'Nakosepela']
+        options: ['Nazali malamu', 'Tikala malamu', 'Nasepeli koyeba yo', 'Iyo']
       },
       {
         id: 'li-v1-1-9',
         type: 'type-answer',
         question: 'Type "Excuse me" in Lingala',
         questionFr: 'Tapez "Excusez-moi" en Lingala',
-        correctAnswer: 'Limbolo',
-        correctAnswerFr: 'Limbolo'
+        correctAnswer: 'Limbisa ngai',
+        correctAnswerFr: 'Limbisa ngai'
       },
       {
         id: 'li-v1-1-10',
         type: 'multiple-choice',
         question: 'What is "Sorry" in Lingala?',
         questionFr: 'Comment dit-on "Désolé" en Lingala?',
-        correctAnswer: 'Limbolo',
-        correctAnswerFr: 'Limbolo',
-        options: ['Limbolo', 'Nakosepela', 'Palado', 'Tokomonana']
+        correctAnswer: 'Limbisa ngai',
+        correctAnswerFr: 'Limbisa ngai',
+        options: ['Limbisa ngai', 'Nayebi te', 'Palado', 'Mpokwa malamu']
       },
       {
         id: 'li-v1-1-11',
         type: 'multiple-choice',
         question: 'How do you say "Nice to meet you" in Lingala?',
         questionFr: 'Comment dit-on "Ravi de vous rencontrer" en Lingala?',
-        correctAnswer: 'Nakosepela',
-        correctAnswerFr: 'Nakosepela',
-        options: ['Nakosepela', 'Tosepeli', 'Mbote', 'Tokomonana']
+        correctAnswer: 'Nasepeli koyeba yo',
+        correctAnswerFr: 'Nasepeli koyeba yo',
+        options: ['Nasepeli koyeba yo', 'Limbisa ngai', 'Iyo', 'Mbote']
       },
       {
         id: 'li-v1-1-12',
@@ -122,26 +124,26 @@ export const lingalaLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "You\'re welcome" in Lingala?',
         questionFr: 'Comment dit-on "De rien" en Lingala?',
-        correctAnswer: 'Nakosepela',
-        correctAnswerFr: 'Nakosepela',
-        options: ['Nakosepela', 'Palado', 'Limbolo', 'Mbote']
+        correctAnswer: 'Likambo te',
+        correctAnswerFr: 'Likambo te',
+        options: ['Likambo te', 'Palado', 'Mpokwa malamu', 'Nasosoli te']
       },
       {
         id: 'li-v1-1-14',
         type: 'multiple-choice',
         question: 'How do you say "Good evening" in Lingala?',
         questionFr: 'Comment dit-on "Bonsoir" en Lingala?',
-        correctAnswer: 'Mbote',
-        correctAnswerFr: 'Mbote',
-        options: ['Mbote', 'Tosepeli', 'Tokomonana', 'Nakosepela']
+        correctAnswer: 'Mpokwa malamu',
+        correctAnswerFr: 'Mpokwa malamu',
+        options: ['Mpokwa malamu', 'Iyo', 'Mbote', 'Nazali malamu']
       },
       {
         id: 'li-v1-1-15',
         type: 'type-answer',
         question: 'Type "Good night" in Lingala',
         questionFr: 'Tapez "Bonne nuit" en Lingala',
-        correctAnswer: 'Tokomonana',
-        correctAnswerFr: 'Tokomonana'
+        correctAnswer: 'Butu malamu',
+        correctAnswerFr: 'Butu malamu'
       },
       {
         id: 'li-v1-1-16',
@@ -150,7 +152,7 @@ export const lingalaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Oui" en Lingala?',
         correctAnswer: 'Iyo',
         correctAnswerFr: 'Iyo',
-        options: ['Iyo', 'Te', 'Nakosepela', 'Mbote']
+        options: ['Iyo', 'Likambo te', 'Nasosoli te', 'Matondo']
       },
       {
         id: 'li-v1-1-17',
@@ -159,24 +161,24 @@ export const lingalaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Non" en Lingala?',
         correctAnswer: 'Te',
         correctAnswerFr: 'Te',
-        options: ['Te', 'Iyo', 'Tokomonana', 'Palado']
+        options: ['Te', 'Mbote', 'Nazali malamu', 'Mpokwa malamu']
       },
       {
         id: 'li-v1-1-18',
         type: 'type-answer',
         question: 'Type "Maybe" in Lingala',
         questionFr: 'Tapez "Peut-être" en Lingala',
-        correctAnswer: 'Mbala',
-        correctAnswerFr: 'Mbala'
+        correctAnswer: 'Tango mosusu',
+        correctAnswerFr: 'Tango mosusu'
       },
       {
         id: 'li-v1-1-19',
         type: 'multiple-choice',
         question: 'What is "I don\'t understand" in Lingala?',
         questionFr: 'Comment dit-on "Je ne comprends pas" en Lingala?',
-        correctAnswer: 'Nakokutana te',
-        correctAnswerFr: 'Nakokutana te',
-        options: ['Nakokutana te', 'Nakosepela te', 'Tokomonana te', 'Limbolo te']
+        correctAnswer: 'Nasosoli te',
+        correctAnswerFr: 'Nasosoli te',
+        options: ['Nasosoli te', 'Tango mosusu', 'Matondo', 'Tokomonana']
       },
       {
         id: 'li-v1-1-20',
@@ -185,7 +187,7 @@ export const lingalaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Je ne sais pas" en Lingala?',
         correctAnswer: 'Nayebi te',
         correctAnswerFr: 'Nayebi te',
-        options: ['Nayebi te', 'Nakosepela te', 'Tokomonana te', 'Limbolo te']
+        options: ['Nayebi te', 'Nazali malamu', 'Mpokwa malamu', 'Nasosoli te']
       }
     ]
   },
@@ -206,7 +208,7 @@ export const lingalaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Comment vous appelez-vous?" en Lingala?',
         correctAnswer: 'Nkombo na yo nani?',
         correctAnswerFr: 'Nkombo na yo nani?',
-        options: ['Nkombo na yo nani?', 'Nakosepela nani?', 'Tokomonana nani?', 'Palado nani?']
+        options: ['Nkombo na yo nani?', 'Osalaka nini?', 'Okoki kosalisa ngai?', 'Nasosoli']
       },
       {
         id: 'li-v1-2-2',
@@ -223,15 +225,15 @@ export const lingalaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "D\'où venez-vous?" en Lingala?',
         correctAnswer: 'Outi wapi?',
         correctAnswerFr: 'Outi wapi?',
-        options: ['Outi wapi?', 'Nakosepela wapi?', 'Tokomonana wapi?', 'Palado wapi?']
+        options: ['Outi wapi?', 'Nauti...', 'Osalaka nini?', 'Okoki kosalisa ngai?']
       },
       {
         id: 'li-v1-2-4',
         type: 'type-answer',
         question: 'Type "I am from..." in Lingala',
         questionFr: 'Tapez "Je viens de..." en Lingala',
-        correctAnswer: 'Nazali uti...',
-        correctAnswerFr: 'Nazali uti...'
+        correctAnswer: 'Nauti...',
+        correctAnswerFr: 'Nauti...'
       },
       {
         id: 'li-v1-2-5',
@@ -240,7 +242,7 @@ export const lingalaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Quel âge avez-vous?" en Lingala?',
         correctAnswer: 'Ozali na mbula boni?',
         correctAnswerFr: 'Ozali na mbula boni?',
-        options: ['Ozali na mbula boni?', 'Nakosepela boni?', 'Tokomonana boni?', 'Palado boni?']
+        options: ['Ozali na mbula boni?', 'Loba malembe', 'Outi wapi?', 'Osalaka nini?']
       },
       {
         id: 'li-v1-2-6',
@@ -257,7 +259,7 @@ export const lingalaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Où habitez-vous?" en Lingala?',
         correctAnswer: 'Ofandaka wapi?',
         correctAnswerFr: 'Ofandaka wapi?',
-        options: ['Ofandaka wapi?', 'Nakosepela wapi?', 'Tokomonana wapi?', 'Palado wapi?']
+        options: ['Ofandaka wapi?', 'Nalobaka Lingala malamu te', 'Loba malembe', 'Outi wapi?']
       },
       {
         id: 'li-v1-2-8',
@@ -274,24 +276,24 @@ export const lingalaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Que faites-vous?" en Lingala?',
         correctAnswer: 'Osalaka nini?',
         correctAnswerFr: 'Osalaka nini?',
-        options: ['Osalaka nini?', 'Nakosepela nini?', 'Tokomonana nini?', 'Palado nini?']
+        options: ['Osalaka nini?', 'Ofandaka wapi?', 'Nalobaka Lingala malamu te', 'Loba malembe']
       },
       {
         id: 'li-v1-2-10',
         type: 'type-answer',
         question: 'Type "I am a student" in Lingala',
         questionFr: 'Tapez "Je suis étudiant" en Lingala',
-        correctAnswer: 'Nazali mwana ya kelasi',
-        correctAnswerFr: 'Nazali mwana ya kelasi'
+        correctAnswer: 'Nazali moyekoli',
+        correctAnswerFr: 'Nazali moyekoli'
       },
       {
         id: 'li-v1-2-11',
         type: 'multiple-choice',
         question: 'What is "I am learning Lingala" in Lingala?',
         questionFr: 'Comment dit-on "J\'apprends le Lingala" en Lingala?',
-        correctAnswer: 'Nakoyekola Lingala',
-        correctAnswerFr: 'Nakoyekola Lingala',
-        options: ['Nakoyekola Lingala', 'Nakosepela Lingala', 'Tokomonana Lingala', 'Palado Lingala']
+        correctAnswer: 'Nazali koyekola Lingala',
+        correctAnswerFr: 'Nazali koyekola Lingala',
+        options: ['Nazali koyekola Lingala', 'Nkombo na ngai...', 'Ofandaka wapi?', 'Nalobaka Lingala malamu te']
       },
       {
         id: 'li-v1-2-12',
@@ -308,7 +310,7 @@ export const lingalaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Je ne parle pas bien Lingala" en Lingala?',
         correctAnswer: 'Nalobaka Lingala malamu te',
         correctAnswerFr: 'Nalobaka Lingala malamu te',
-        options: ['Nalobaka Lingala malamu te', 'Nakosepela Lingala te', 'Tokomonana Lingala te', 'Palado Lingala te']
+        options: ['Nalobaka Lingala malamu te', 'Okoki koloba lisusu?', 'Nkombo na ngai...', 'Ofandaka wapi?']
       },
       {
         id: 'li-v1-2-14',
@@ -323,18 +325,18 @@ export const lingalaLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "Of course" in Lingala?',
         questionFr: 'Comment dit-on "Bien sûr" en Lingala?',
-        correctAnswer: 'Iyo',
-        correctAnswerFr: 'Iyo',
-        options: ['Iyo', 'Te', 'Nakosepela', 'Palado']
+        correctAnswer: 'Ya solo',
+        correctAnswerFr: 'Ya solo',
+        options: ['Ya solo', 'Nazali koyekola Lingala', 'Okoki koloba lisusu?', 'Nkombo na ngai...']
       },
       {
         id: 'li-v1-2-16',
         type: 'multiple-choice',
         question: 'How do you say "I need help" in Lingala?',
         questionFr: 'Comment dit-on "J\'ai besoin d\'aide" en Lingala?',
-        correctAnswer: 'Nazali na bosalisi',
-        correctAnswerFr: 'Nazali na bosalisi',
-        options: ['Nazali na bosalisi', 'Nakosepela bosalisi', 'Tokomonana bosalisi', 'Palado bosalisi']
+        correctAnswer: 'Nazali na mposa ya lisalisi',
+        correctAnswerFr: 'Nazali na mposa ya lisalisi',
+        options: ['Nazali na mposa ya lisalisi', 'Nasosoli', 'Nauti...', 'Osalaka nini?']
       },
       {
         id: 'li-v1-2-17',
@@ -351,24 +353,24 @@ export const lingalaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Parlez lentement" en Lingala?',
         correctAnswer: 'Loba malembe',
         correctAnswerFr: 'Loba malembe',
-        options: ['Loba malembe', 'Loba nakosepela', 'Loba tokomonana', 'Loba palado']
+        options: ['Loba malembe', 'Nalobaka Lingala malamu te', 'Nasosoli', 'Nauti...']
       },
       {
         id: 'li-v1-2-19',
         type: 'type-answer',
         question: 'Type "I understand" in Lingala',
         questionFr: 'Tapez "Je comprends" en Lingala',
-        correctAnswer: 'Nakokutana',
-        correctAnswerFr: 'Nakokutana'
+        correctAnswer: 'Nasosoli',
+        correctAnswerFr: 'Nasosoli'
       },
       {
         id: 'li-v1-2-20',
         type: 'multiple-choice',
         question: 'How do you say "That\'s correct" in Lingala?',
         questionFr: 'Comment dit-on "C\'est correct" en Lingala?',
-        correctAnswer: 'Iyo',
-        correctAnswerFr: 'Iyo',
-        options: ['Iyo', 'Te', 'Nakosepela', 'Palado']
+        correctAnswer: 'Ezali bongo',
+        correctAnswerFr: 'Ezali bongo',
+        options: ['Ezali bongo', 'Nafandaka na...', 'Nalobaka Lingala malamu te', 'Loba malembe']
       }
     ]
   }

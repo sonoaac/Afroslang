@@ -289,9 +289,9 @@ export const arabicLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "I am learning Arabic" in Arabic?',
         questionFr: 'Comment dit-on "J\'apprends l\'Arabe" en Arabe?',
-        correctAnswer: 'Ana atakallam al-arabiya',
-        correctAnswerFr: 'Ana atakallam al-arabiya',
-        options: ['Ana atakallam al-arabiya', 'Shukran al-arabiya', 'Ma\'a salama al-arabiya', 'Min fadlak al-arabiya']
+        correctAnswer: 'Ana ata\'allam al-arabiya',
+        correctAnswerFr: 'Ana ata\'allam al-arabiya',
+        options: ['Ana ata\'allam al-arabiya', 'Shukran al-arabiya', 'Ma\'a salama al-arabiya', 'Min fadlak al-arabiya']
       },
       {
         id: 'ar-v1-2-12',
@@ -729,18 +729,18 @@ export const arabicLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "full" in Arabic?',
         questionFr: 'Comment dit-on "plein" en Arabe?',
-        correctAnswer: 'Mal\'un',
-        correctAnswerFr: 'Mal\'un',
-        options: ['Mal\'un', 'Fari', 'Wasikh', 'Nadif']
+        correctAnswer: 'Mumtali\'',
+        correctAnswerFr: 'Mumtali\'',
+        options: ['Mumtali\'', 'Fari', 'Wasikh', 'Nadif']
       },
       {
         id: 'ar-v1-4-20',
         type: 'multiple-choice',
         question: 'What is "empty" in Arabic?',
         questionFr: 'Comment dit-on "vide" en Arabe?',
-        correctAnswer: 'Fari',
-        correctAnswerFr: 'Fari',
-        options: ['Fari', 'Mal\'un', 'Wasikh', 'Nadif']
+        correctAnswer: 'Farigh',
+        correctAnswerFr: 'Farigh',
+        options: ['Farigh', 'Mal\'un', 'Wasikh', 'Nadif']
       }
     ]
   },
@@ -1294,9 +1294,9 @@ export const arabicLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'The response to "Laylat al-khayr" is:',
         questionFr: 'La réponse à "Laylat al-khayr" est:',
-        correctAnswer: 'Laylat al-noor',
-        correctAnswerFr: 'Laylat al-noor',
-        options: ['Laylat al-noor', 'Sabah al-khayr', 'Afwan', 'Shukran']
+        correctAnswer: 'Tusbih \'ala khayr',
+        correctAnswerFr: 'Tusbih \'ala khayr',
+        options: ['Tusbih \'ala khayr', 'Sabah al-khayr', 'Afwan', 'Shukran']
       },
       {
         id: 'ar-s1-7-19',
@@ -1936,9 +1936,10 @@ export const arabicLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "Sit down" in Arabic?',
         questionFr: 'Comment dit-on "Asseyez-vous" en Arabe?',
-        correctAnswer: 'Jlis',
-        correctAnswerFr: 'Jlis',
-        options: ['Jlis', 'Kul', 'Tafaddal', 'Ahlan']
+        correctAnswer: 'Ijlis',
+        acceptedAnswers: ['Jlis'],
+        correctAnswerFr: 'Ijlis',
+        options: ['Ijlis', 'Kul', 'Tafaddal', 'Ahlan']
       },
       {
         id: 'ar-s2-4-4',
@@ -1975,8 +1976,9 @@ export const arabicLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "Sit down" in Arabic',
         questionFr: 'Tapez "Asseyez-vous" en Arabe',
-        correctAnswer: 'Jlis',
-        correctAnswerFr: 'Jlis'
+        correctAnswer: 'Ijlis',
+        acceptedAnswers: ['Jlis'],
+        correctAnswerFr: 'Ijlis'
       },
       {
         id: 'ar-s2-4-8',
@@ -2019,9 +2021,9 @@ export const arabicLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'How do you offer a drink to a guest in Arabic?',
         questionFr: 'Comment offrir une boisson à un invité en Arabe?',
-        correctAnswer: 'Shrab, tafaddal',
-        correctAnswerFr: 'Shrab, tafaddal',
-        options: ['Shrab, tafaddal', 'Kul, tafaddal', 'Jlis, tafaddal', 'Ahlan, shukran']
+        correctAnswer: 'Ishrab, tafaddal',
+        correctAnswerFr: 'Ishrab, tafaddal',
+        options: ['Ishrab, tafaddal', 'Kul, tafaddal', 'Jlis, tafaddal', 'Ahlan, shukran']
       },
       {
         id: 'ar-s2-4-13',
@@ -2055,9 +2057,10 @@ export const arabicLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "Drink" (imperative) in Arabic?',
         questionFr: 'Comment dit-on "Bois" (impératif) en Arabe?',
-        correctAnswer: 'Shrab',
-        correctAnswerFr: 'Shrab',
-        options: ['Shrab', 'Kul', 'Jlis', 'Tafaddal']
+        correctAnswer: 'Ishrab',
+        acceptedAnswers: ['Shrab'],
+        correctAnswerFr: 'Ishrab',
+        options: ['Ishrab', 'Kul', 'Jlis', 'Tafaddal']
       },
       {
         id: 'ar-s2-4-17',

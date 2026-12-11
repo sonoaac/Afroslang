@@ -2,6 +2,7 @@ import { useState, useRef } from 'react';
 import { InterfaceLanguage } from '../../types';
 import { EnrichedExercise } from './lessonUtils';
 import { CheckCircle2, XCircle, Volume2 } from 'lucide-react';
+import { playRecordedOr } from '../../utils/igboVoice';
 
 // ── Shared callback type ──────────────────────────────────────────────────────
 
@@ -100,14 +101,16 @@ export function AudioMatchExercise({
     !isEn && exercise.correctAnswerFr ? exercise.correctAnswerFr : exercise.correctAnswer;
 
   const playAudio = () => {
-    if (!('speechSynthesis' in window)) return;
-    window.speechSynthesis.cancel();
-    const utter = new SpeechSynthesisUtterance(exercise.correctAnswer);
-    utter.rate = 0.85;
-    utter.pitch = 1;
-    utterRef.current = utter;
-    window.speechSynthesis.speak(utter);
     setPlayed(true);
+    playRecordedOr(exercise.correctAnswer, () => {              // a real recorded voice when there is one (Igbo)
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(exercise.correctAnswer);
+      utter.rate = 0.85;
+      utter.pitch = 1;
+      utterRef.current = utter;
+      window.speechSynthesis.speak(utter);
+    });
   };
 
   const correctAnswer = getCorrectAnswer();

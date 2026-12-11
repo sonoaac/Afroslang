@@ -78,3 +78,5 @@ temp/
 # Capacitor native projects (generated — run `npx cap add android/ios` to recreate)
 android/
 ios/
+
+__pycache__/

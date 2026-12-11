@@ -43,9 +43,9 @@ export const berberLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "Good morning" in Berber?',
         questionFr: 'Comment dit-on "Bonjour" (matin) en Berbère?',
-        correctAnswer: 'Azul fell-awen',
-        correctAnswerFr: 'Azul fell-awen',
-        options: ['Azul fell-awen', 'Azul', 'Ar tufat', 'Tanemmirt']
+        correctAnswer: 'Sbaḥ lxir',
+        correctAnswerFr: 'Sbaḥ lxir',
+        options: ['Sbaḥ lxir', 'Azul', 'Ar tufat', 'Tanemmirt']
       },
       {
         id: 'ber-v1-1-5',
@@ -70,9 +70,9 @@ export const berberLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "Please" in Berber?',
         questionFr: 'Comment dit-on "S\'il vous plaît" en Berbère?',
-        correctAnswer: 'Ssusm iyi',
-        correctAnswerFr: 'Ssusm iyi',
-        options: ['Ssusm iyi', 'Tanemmirt', 'Ar tufat', 'Azul']
+        correctAnswer: 'Ma ulac aɣilif',
+        correctAnswerFr: 'Ma ulac aɣilif',
+        options: ['Ma ulac aɣilif', 'Tanemmirt', 'Ar tufat', 'Azul']
       },
       {
         id: 'ber-v1-1-8',
@@ -88,27 +88,21 @@ export const berberLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "Excuse me" in Berber',
         questionFr: 'Tapez "Excusez-moi" en Berbère',
-        correctAnswer: 'Smhith iyi',
-        correctAnswerFr: 'Smhith iyi'
+        correctAnswer: 'Semḥ-iyi',
+        acceptedAnswers: ['Smhith iyi'],
+        correctAnswerFr: 'Semḥ-iyi'
       },
       {
         id: 'ber-v1-1-10',
         type: 'multiple-choice',
         question: 'What is "Sorry" in Berber?',
         questionFr: 'Comment dit-on "Désolé" en Berbère?',
-        correctAnswer: 'Smhith iyi',
-        correctAnswerFr: 'Smhith iyi',
-        options: ['Smhith iyi', 'Tanemmirt', 'Ssusm iyi', 'Ar tufat']
+        correctAnswer: 'Semḥ-iyi',
+        acceptedAnswers: ['Smhith iyi'],
+        correctAnswerFr: 'Semḥ-iyi',
+        options: ['Semḥ-iyi', 'Tanemmirt', 'Ssusm iyi', 'Ar tufat']
       },
-      {
-        id: 'ber-v1-1-11',
-        type: 'multiple-choice',
-        question: 'How do you say "Nice to meet you" in Berber?',
-        questionFr: 'Comment dit-on "Ravi de vous rencontrer" en Berbère?',
-        correctAnswer: 'Tanemmirt',
-        correctAnswerFr: 'Tanemmirt',
-        options: ['Tanemmirt', 'Amek tella?', 'Azul', 'Ar tufat']
-      },
+      
       {
         id: 'ber-v1-1-12',
         type: 'type-answer',
@@ -122,26 +116,26 @@ export const berberLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "You\'re welcome" in Berber?',
         questionFr: 'Comment dit-on "De rien" en Berbère?',
-        correctAnswer: 'Tanemmirt',
-        correctAnswerFr: 'Tanemmirt',
-        options: ['Tanemmirt', 'Ssusm iyi', 'Smhith iyi', 'Azul']
+        correctAnswer: 'Ulac aɣilif',
+        correctAnswerFr: 'Ulac aɣilif',
+        options: ['Ulac aɣilif', 'Ssusm iyi', 'Smhith iyi', 'Azul']
       },
       {
         id: 'ber-v1-1-14',
         type: 'multiple-choice',
         question: 'How do you say "Good evening" in Berber?',
         questionFr: 'Comment dit-on "Bonsoir" en Berbère?',
-        correctAnswer: 'Azul fell-awen',
-        correctAnswerFr: 'Azul fell-awen',
-        options: ['Azul fell-awen', 'Azul', 'Ar tufat', 'Tanemmirt']
+        correctAnswer: 'Tameddit tameggazt',
+        correctAnswerFr: 'Tameddit tameggazt',
+        options: ['Tameddit tameggazt', 'Azul', 'Ar tufat', 'Tanemmirt']
       },
       {
         id: 'ber-v1-1-15',
         type: 'type-answer',
         question: 'Type "Good night" in Berber',
         questionFr: 'Tapez "Bonne nuit" en Berbère',
-        correctAnswer: 'Ar tufat',
-        correctAnswerFr: 'Ar tufat'
+        correctAnswer: 'Iḍ ameggaz',
+        correctAnswerFr: 'Iḍ ameggaz'
       },
       {
         id: 'ber-v1-1-16',
@@ -166,26 +160,26 @@ export const berberLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "Maybe" in Berber',
         questionFr: 'Tapez "Peut-être" en Berbère',
-        correctAnswer: 'Yella',
-        correctAnswerFr: 'Yella'
+        correctAnswer: 'Ahat',
+        correctAnswerFr: 'Ahat'
       },
       {
         id: 'ber-v1-1-19',
         type: 'multiple-choice',
         question: 'What is "I don\'t understand" in Berber?',
         questionFr: 'Comment dit-on "Je ne comprends pas" en Berbère?',
-        correctAnswer: 'Ur fehhem ara',
-        correctAnswerFr: 'Ur fehhem ara',
-        options: ['Ur fehhem ara', 'Tanemmirt', 'Ar tufat', 'Smhith iyi']
+        correctAnswer: 'Ur fhimeɣ ara',
+        correctAnswerFr: 'Ur fhimeɣ ara',
+        options: ['Ur fhimeɣ ara', 'Tanemmirt', 'Ar tufat', 'Smhith iyi']
       },
       {
         id: 'ber-v1-1-20',
         type: 'multiple-choice',
         question: 'How do you say "I don\'t know" in Berber?',
         questionFr: 'Comment dit-on "Je ne sais pas" en Berbère?',
-        correctAnswer: 'Ur ssine ara',
-        correctAnswerFr: 'Ur ssine ara',
-        options: ['Ur ssine ara', 'Tanemmirt', 'Ar tufat', 'Smhith iyi']
+        correctAnswer: 'Ur ẓriɣ ara',
+        correctAnswerFr: 'Ur ẓriɣ ara',
+        options: ['Ur ẓriɣ ara', 'Tanemmirt', 'Ar tufat', 'Smhith iyi']
       }
     ]
   },
@@ -204,34 +198,36 @@ export const berberLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "What is your name?" in Berber?',
         questionFr: 'Comment dit-on "Comment vous appelez-vous?" en Berbère?',
-        correctAnswer: 'Amek ism-ik?',
-        correctAnswerFr: 'Amek ism-ik?',
-        options: ['Amek ism-ik?', 'Tanemmirt ism-ik?', 'Ar tufat ism-ik?', 'Ssusm iyi ism-ik?']
+        correctAnswer: 'Amek i k-qqaren?',
+        acceptedAnswers: ['Isem-ik?'],
+        correctAnswerFr: 'Amek i k-qqaren?',
+        options: ['Amek i k-qqaren?', 'Tanemmirt ism-ik?', 'Ar tufat ism-ik?', 'Ssusm iyi ism-ik?']
       },
       {
         id: 'ber-v1-2-2',
         type: 'type-answer',
         question: 'Type "My name is..." in Berber',
         questionFr: 'Tapez "Je m\'appelle..." en Berbère',
-        correctAnswer: 'Ism-iw...',
-        correctAnswerFr: 'Ism-iw...'
+        correctAnswer: 'Isem-iw...',
+        acceptedAnswers: ['Ism-iw...'],
+        correctAnswerFr: 'Isem-iw...'
       },
       {
         id: 'ber-v1-2-3',
         type: 'multiple-choice',
         question: 'What is "Where are you from?" in Berber?',
         questionFr: 'Comment dit-on "D\'où venez-vous?" en Berbère?',
-        correctAnswer: 'Anwa tamurt i d-tekkid?',
-        correctAnswerFr: 'Anwa tamurt i d-tekkid?',
-        options: ['Anwa tamurt i d-tekkid?', 'Tanemmirt tamurt?', 'Ar tufat tamurt?', 'Ssusm iyi tamurt?']
+        correctAnswer: 'Ansi i d-tekkiḍ?',
+        correctAnswerFr: 'Ansi i d-tekkiḍ?',
+        options: ['Ansi i d-tekkiḍ?', 'Tanemmirt tamurt?', 'Ar tufat tamurt?', 'Ssusm iyi tamurt?']
       },
       {
         id: 'ber-v1-2-4',
         type: 'type-answer',
         question: 'Type "I am from..." in Berber',
         questionFr: 'Tapez "Je viens de..." en Berbère',
-        correctAnswer: 'Nekk d-usi...',
-        correctAnswerFr: 'Nekk d-usi...'
+        correctAnswer: 'Kkiɣ-d seg...',
+        correctAnswerFr: 'Kkiɣ-d seg...'
       },
       {
         id: 'ber-v1-2-5',
@@ -247,25 +243,25 @@ export const berberLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "I am ... years old" in Berber',
         questionFr: 'Tapez "J\'ai ... ans" en Berbère',
-        correctAnswer: 'Nekk ɣur-i ... iseggasen',
-        correctAnswerFr: 'Nekk ɣur-i ... iseggasen'
+        correctAnswer: 'Sεiɣ ... iseggasen',
+        correctAnswerFr: 'Sεiɣ ... iseggasen'
       },
       {
         id: 'ber-v1-2-7',
         type: 'multiple-choice',
         question: 'What is "Where do you live?" in Berber?',
         questionFr: 'Comment dit-on "Où habitez-vous?" en Berbère?',
-        correctAnswer: 'Anwa tamurt i tezzed?',
-        correctAnswerFr: 'Anwa tamurt i tezzed?',
-        options: ['Anwa tamurt i tezzed?', 'Tanemmirt tamurt?', 'Ar tufat tamurt?', 'Ssusm iyi tamurt?']
+        correctAnswer: 'Anda tezdeɣeḍ?',
+        correctAnswerFr: 'Anda tezdeɣeḍ?',
+        options: ['Anda tezdeɣeḍ?', 'Tanemmirt tamurt?', 'Ar tufat tamurt?', 'Ssusm iyi tamurt?']
       },
       {
         id: 'ber-v1-2-8',
         type: 'type-answer',
         question: 'Type "I live in..." in Berber',
         questionFr: 'Tapez "J\'habite à..." en Berbère',
-        correctAnswer: 'Nekk zzedɣ...',
-        correctAnswerFr: 'Nekk zzedɣ...'
+        correctAnswer: 'Zedɣeɣ deg...',
+        correctAnswerFr: 'Zedɣeɣ deg...'
       },
       {
         id: 'ber-v1-2-9',
@@ -281,34 +277,34 @@ export const berberLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "I am a student" in Berber',
         questionFr: 'Tapez "Je suis étudiant" en Berbère',
-        correctAnswer: 'Nekk d-almud',
-        correctAnswerFr: 'Nekk d-almud'
+        correctAnswer: 'Nekk d anelmad',
+        correctAnswerFr: 'Nekk d anelmad'
       },
       {
         id: 'ber-v1-2-11',
         type: 'multiple-choice',
         question: 'What is "I am learning Berber" in Berber?',
         questionFr: 'Comment dit-on "J\'apprends le Berbère" en Berbère?',
-        correctAnswer: 'Nekk la tt-ɣerrem Tamaziɣt',
-        correctAnswerFr: 'Nekk la tt-ɣerrem Tamaziɣt',
-        options: ['Nekk la tt-ɣerrem Tamaziɣt', 'Tanemmirt Tamaziɣt', 'Ar tufat Tamaziɣt', 'Ssusm iyi Tamaziɣt']
+        correctAnswer: 'Ttlemmideɣ Tamaziɣt',
+        correctAnswerFr: 'Ttlemmideɣ Tamaziɣt',
+        options: ['Ttlemmideɣ Tamaziɣt', 'Tanemmirt Tamaziɣt', 'Ar tufat Tamaziɣt', 'Ssusm iyi Tamaziɣt']
       },
       {
         id: 'ber-v1-2-12',
         type: 'type-answer',
         question: 'Type "I speak a little Berber" in Berber',
         questionFr: 'Tapez "Je parle un peu Berbère" en Berbère',
-        correctAnswer: 'Nekk ssawaleɣ Tamaziɣt meẓẓiyen',
-        correctAnswerFr: 'Nekk ssawaleɣ Tamaziɣt meẓẓiyen'
+        correctAnswer: 'Ssawaleɣ cwiṭ Tamaziɣt',
+        correctAnswerFr: 'Ssawaleɣ cwiṭ Tamaziɣt'
       },
       {
         id: 'ber-v1-2-13',
         type: 'multiple-choice',
         question: 'How do you say "I don\'t speak Berber well" in Berber?',
         questionFr: 'Comment dit-on "Je ne parle pas bien Berbère" en Berbère?',
-        correctAnswer: 'Ur ssawaleɣ ara Tamaziɣt ilhan',
-        correctAnswerFr: 'Ur ssawaleɣ ara Tamaziɣt ilhan',
-        options: ['Ur ssawaleɣ ara Tamaziɣt ilhan', 'Tanemmirt Tamaziɣt', 'Ar tufat Tamaziɣt', 'Ssusm iyi Tamaziɣt']
+        correctAnswer: 'Ur ssawaleɣ ara Tamaziɣt akken iwata',
+        correctAnswerFr: 'Ur ssawaleɣ ara Tamaziɣt akken iwata',
+        options: ['Ur ssawaleɣ ara Tamaziɣt akken iwata', 'Tanemmirt Tamaziɣt', 'Ar tufat Tamaziɣt', 'Ssusm iyi Tamaziɣt']
       },
       {
         id: 'ber-v1-2-14',
@@ -332,43 +328,43 @@ export const berberLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "I need help" in Berber?',
         questionFr: 'Comment dit-on "J\'ai besoin d\'aide" en Berbère?',
-        correctAnswer: 'Nekk ḥesbeɣ tɛawent',
-        correctAnswerFr: 'Nekk ḥesbeɣ tɛawent',
-        options: ['Nekk ḥesbeɣ tɛawent', 'Tanemmirt tɛawent', 'Ar tufat tɛawent', 'Ssusm iyi tɛawent']
+        correctAnswer: 'Ḥwaǧeɣ tallalt',
+        correctAnswerFr: 'Ḥwaǧeɣ tallalt',
+        options: ['Ḥwaǧeɣ tallalt', 'Tanemmirt tɛawent', 'Ar tufat tɛawent', 'Ssusm iyi tɛawent']
       },
       {
         id: 'ber-v1-2-17',
         type: 'type-answer',
         question: 'Type "Can you repeat that?" in Berber',
         questionFr: 'Tapez "Pouvez-vous répéter?" en Berbère',
-        correctAnswer: 'Tzemreḍ ad t-id-tesnulfuḍ?',
-        correctAnswerFr: 'Tzemreḍ ad t-id-tesnulfuḍ?'
+        correctAnswer: 'Tzemreḍ ad t-id-tεawdeḍ?',
+        correctAnswerFr: 'Tzemreḍ ad t-id-tεawdeḍ?'
       },
       {
         id: 'ber-v1-2-18',
         type: 'multiple-choice',
         question: 'What is "Speak slowly" in Berber?',
         questionFr: 'Comment dit-on "Parlez lentement" en Berbère?',
-        correctAnswer: 'Sawel s-tawwurt',
-        correctAnswerFr: 'Sawel s-tawwurt',
-        options: ['Sawel s-tawwurt', 'Sawel tanemmirt', 'Sawel ar tufat', 'Sawel ssusm iyi']
+        correctAnswer: 'Sawel s leεqel',
+        correctAnswerFr: 'Sawel s leεqel',
+        options: ['Sawel s leεqel', 'Sawel tanemmirt', 'Sawel ar tufat', 'Sawel ssusm iyi']
       },
       {
         id: 'ber-v1-2-19',
         type: 'type-answer',
         question: 'Type "I understand" in Berber',
         questionFr: 'Tapez "Je comprends" en Berbère',
-        correctAnswer: 'Fehhem',
-        correctAnswerFr: 'Fehhem'
+        correctAnswer: 'Fhimeɣ',
+        correctAnswerFr: 'Fhimeɣ'
       },
       {
         id: 'ber-v1-2-20',
         type: 'multiple-choice',
         question: 'How do you say "That\'s correct" in Berber?',
         questionFr: 'Comment dit-on "C\'est correct" en Berbère?',
-        correctAnswer: 'Ih',
-        correctAnswerFr: 'Ih',
-        options: ['Ih', 'Uhu', 'Tanemmirt', 'Ssusm iyi']
+        correctAnswer: 'D tidet',
+        correctAnswerFr: 'D tidet',
+        options: ['D tidet', 'Uhu', 'Tanemmirt', 'Ssusm iyi']
       }
     ]
   },
@@ -405,17 +401,17 @@ export const berberLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "house" in Berber',
         questionFr: 'Tapez "maison" en Berbère',
-        correctAnswer: 'Taddart',
-        correctAnswerFr: 'Taddart'
+        correctAnswer: 'Axxam',
+        correctAnswerFr: 'Axxam'
       },
       {
         id: 'ber-v1-3-4',
         type: 'multiple-choice',
         question: 'What is "book" in Berber?',
         questionFr: 'Comment dit-on "livre" en Berbère?',
-        correctAnswer: 'Tasdawit',
-        correctAnswerFr: 'Tasdawit',
-        options: ['Tasdawit', 'Aman', 'Taddart', 'Tiremt']
+        correctAnswer: 'Adlis',
+        correctAnswerFr: 'Adlis',
+        options: ['Adlis', 'Aman', 'Taddart', 'Tiremt']
       },
       {
         id: 'ber-v1-3-5',
@@ -439,18 +435,18 @@ export const berberLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "money" in Berber?',
         questionFr: 'Comment dit-on "argent" en Berbère?',
-        correctAnswer: 'Aflus',
-        correctAnswerFr: 'Aflus',
-        options: ['Aflus', 'Tumubil', 'Taddart', 'Aman']
+        correctAnswer: 'Idrimen',
+        correctAnswerFr: 'Idrimen',
+        options: ['Idrimen', 'Tumubil', 'Taddart', 'Aman']
       },
       {
         id: 'ber-v1-3-8',
         type: 'multiple-choice',
         question: 'What is "time" in Berber?',
         questionFr: 'Comment dit-on "temps" en Berbère?',
-        correctAnswer: 'Amkan',
-        correctAnswerFr: 'Amkan',
-        options: ['Amkan', 'Aflus', 'Tumubil', 'Taddart']
+        correctAnswer: 'Akud',
+        correctAnswerFr: 'Akud',
+        options: ['Akud', 'Aflus', 'Tumubil', 'Taddart']
       },
       {
         id: 'ber-v1-3-9',
@@ -465,9 +461,9 @@ export const berberLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "night" in Berber?',
         questionFr: 'Comment dit-on "nuit" en Berbère?',
-        correctAnswer: 'Id',
-        correctAnswerFr: 'Id',
-        options: ['Id', 'Ass', 'Amkan', 'Aflus']
+        correctAnswer: 'Iḍ',
+        correctAnswerFr: 'Iḍ',
+        options: ['Iḍ', 'Ass', 'Amkan', 'Aflus']
       },
       {
         id: 'ber-v1-3-11',
@@ -509,43 +505,44 @@ export const berberLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "sister" in Berber',
         questionFr: 'Tapez "sœur" en Berbère',
-        correctAnswer: 'Ultma',
-        correctAnswerFr: 'Ultma'
+        correctAnswer: 'Weltma',
+        acceptedAnswers: ['Ultma'],
+        correctAnswerFr: 'Weltma'
       },
       {
         id: 'ber-v1-3-16',
         type: 'multiple-choice',
         question: 'What is "friend" in Berber?',
         questionFr: 'Comment dit-on "ami" en Berbère?',
-        correctAnswer: 'Amdakul',
-        correctAnswerFr: 'Amdakul',
-        options: ['Amdakul', 'Ultma', 'Gma', 'Baba']
+        correctAnswer: 'Amdakkel',
+        correctAnswerFr: 'Amdakkel',
+        options: ['Amdakkel', 'Ultma', 'Gma', 'Baba']
       },
       {
         id: 'ber-v1-3-17',
         type: 'multiple-choice',
         question: 'What is "school" in Berber?',
         questionFr: 'Comment dit-on "école" en Berbère?',
-        correctAnswer: 'Tasdawit',
-        correctAnswerFr: 'Tasdawit',
-        options: ['Tasdawit', 'Amdakul', 'Ultma', 'Gma']
+        correctAnswer: 'Aɣerbaz',
+        correctAnswerFr: 'Aɣerbaz',
+        options: ['Aɣerbaz', 'Amdakul', 'Ultma', 'Gma']
       },
       {
         id: 'ber-v1-3-18',
         type: 'type-answer',
         question: 'Type "teacher" in Berber',
         questionFr: 'Tapez "enseignant" en Berbère',
-        correctAnswer: 'Amessus',
-        correctAnswerFr: 'Amessus'
+        correctAnswer: 'Aselmad',
+        correctAnswerFr: 'Aselmad'
       },
       {
         id: 'ber-v1-3-19',
         type: 'multiple-choice',
         question: 'What is "student" in Berber?',
         questionFr: 'Comment dit-on "étudiant" en Berbère?',
-        correctAnswer: 'Almud',
-        correctAnswerFr: 'Almud',
-        options: ['Almud', 'Amessus', 'Tasdawit', 'Amdakul']
+        correctAnswer: 'Anelmad',
+        correctAnswerFr: 'Anelmad',
+        options: ['Anelmad', 'Amessus', 'Tasdawit', 'Amdakul']
       },
       {
         id: 'ber-v1-3-20',
@@ -573,18 +570,19 @@ export const berberLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "big" in Berber?',
         questionFr: 'Comment dit-on "grand" en Berbère?',
-        correctAnswer: 'Meggur',
-        correctAnswerFr: 'Meggur',
-        options: ['Meggur', 'Meẓẓiyen', 'Amaynut', 'Aqdim']
+        correctAnswer: 'Meqqer',
+        acceptedAnswers: ['Meggur'],
+        correctAnswerFr: 'Meqqer',
+        options: ['Meqqer', 'Meẓẓiyen', 'Amaynut', 'Aqdim']
       },
       {
         id: 'ber-v1-4-2',
         type: 'multiple-choice',
         question: 'What is "small" in Berber?',
         questionFr: 'Comment dit-on "petit" en Berbère?',
-        correctAnswer: 'Meẓẓiyen',
-        correctAnswerFr: 'Meẓẓiyen',
-        options: ['Meẓẓiyen', 'Meggur', 'Amaynut', 'Aqdim']
+        correctAnswer: 'Meẓẓi',
+        correctAnswerFr: 'Meẓẓi',
+        options: ['Meẓẓi', 'Meggur', 'Amaynut', 'Aqdim']
       },
       {
         id: 'ber-v1-4-3',
@@ -634,113 +632,91 @@ export const berberLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "cold" in Berber?',
         questionFr: 'Comment dit-on "froid" en Berbère?',
-        correctAnswer: 'Aseklu',
-        correctAnswerFr: 'Aseklu',
-        options: ['Aseklu', 'Aḥmam', 'Amaynut', 'Aqdim']
+        correctAnswer: 'Asemmiḍ',
+        correctAnswerFr: 'Asemmiḍ',
+        options: ['Asemmiḍ', 'Aḥmam', 'Amaynut', 'Aqdim']
       },
-      {
-        id: 'ber-v1-4-9',
-        type: 'type-answer',
-        question: 'Type "fast" in Berber',
-        questionFr: 'Tapez "rapide" en Berbère',
-        correctAnswer: 'Azzal',
-        correctAnswerFr: 'Azzal'
-      },
-      {
-        id: 'ber-v1-4-10',
-        type: 'multiple-choice',
-        question: 'What is "slow" in Berber?',
-        questionFr: 'Comment dit-on "lent" en Berbère?',
-        correctAnswer: 'Aẓẓal',
-        correctAnswerFr: 'Aẓẓal',
-        options: ['Aẓẓal', 'Azzal', 'Aseklu', 'Aḥmam']
-      },
+      
+      
       {
         id: 'ber-v1-4-11',
         type: 'multiple-choice',
         question: 'What is "beautiful" in Berber?',
         questionFr: 'Comment dit-on "beau" en Berbère?',
-        correctAnswer: 'Amellal',
-        correctAnswerFr: 'Amellal',
-        options: ['Amellal', 'Aẓẓal', 'Azzal', 'Aseklu']
+        correctAnswer: 'Icebḥen',
+        correctAnswerFr: 'Icebḥen',
+        options: ['Icebḥen', 'Aẓẓal', 'Azzal', 'Aseklu']
       },
-      {
-        id: 'ber-v1-4-12',
-        type: 'type-answer',
-        question: 'Type "ugly" in Berber',
-        questionFr: 'Tapez "laid" en Berbère',
-        correctAnswer: 'Aḥerran',
-        correctAnswerFr: 'Aḥerran'
-      },
+      
       {
         id: 'ber-v1-4-13',
         type: 'multiple-choice',
         question: 'What is "easy" in Berber?',
         questionFr: 'Comment dit-on "facile" en Berbère?',
-        correctAnswer: 'Aḥes',
-        correctAnswerFr: 'Aḥes',
-        options: ['Aḥes', 'Aḥerran', 'Amellal', 'Aẓẓal']
+        correctAnswer: 'Fessus',
+        correctAnswerFr: 'Fessus',
+        options: ['Fessus', 'Aḥerran', 'Amellal', 'Aẓẓal']
       },
       {
         id: 'ber-v1-4-14',
         type: 'multiple-choice',
         question: 'What is "difficult" in Berber?',
         questionFr: 'Comment dit-on "difficile" en Berbère?',
-        correctAnswer: 'Aḥerran',
-        correctAnswerFr: 'Aḥerran',
-        options: ['Aḥerran', 'Aḥes', 'Amellal', 'Aẓẓal']
+        correctAnswer: 'Yewεer',
+        correctAnswerFr: 'Yewεer',
+        options: ['Yewεer', 'Aḥes', 'Amellal', 'Aẓẓal']
       },
       {
         id: 'ber-v1-4-15',
         type: 'type-answer',
         question: 'Type "expensive" in Berber',
         questionFr: 'Tapez "cher" en Berbère',
-        correctAnswer: 'Aɣezzaf',
-        correctAnswerFr: 'Aɣezzaf'
+        correctAnswer: 'Ɣlay',
+        correctAnswerFr: 'Ɣlay'
       },
       {
         id: 'ber-v1-4-16',
         type: 'multiple-choice',
         question: 'What is "cheap" in Berber?',
         questionFr: 'Comment dit-on "bon marché" en Berbère?',
-        correctAnswer: 'Arxis',
-        correctAnswerFr: 'Arxis',
-        options: ['Arxis', 'Aɣezzaf', 'Aḥerran', 'Aḥes']
+        correctAnswer: 'Rxis',
+        correctAnswerFr: 'Rxis',
+        options: ['Rxis', 'Aɣezzaf', 'Aḥerran', 'Aḥes']
       },
       {
         id: 'ber-v1-4-17',
         type: 'multiple-choice',
         question: 'What is "clean" in Berber?',
         questionFr: 'Comment dit-on "propre" en Berbère?',
-        correctAnswer: 'Iṣafaḍen',
-        correctAnswerFr: 'Iṣafaḍen',
-        options: ['Iṣafaḍen', 'Arxis', 'Aɣezzaf', 'Aḥerran']
+        correctAnswer: 'Zeddig',
+        correctAnswerFr: 'Zeddig',
+        options: ['Zeddig', 'Arxis', 'Aɣezzaf', 'Aḥerran']
       },
       {
         id: 'ber-v1-4-18',
         type: 'type-answer',
         question: 'Type "dirty" in Berber',
         questionFr: 'Tapez "sale" en Berbère',
-        correctAnswer: 'Aberkan',
-        correctAnswerFr: 'Aberkan'
+        correctAnswer: 'Yumsex',
+        correctAnswerFr: 'Yumsex'
       },
       {
         id: 'ber-v1-4-19',
         type: 'multiple-choice',
         question: 'What is "full" in Berber?',
         questionFr: 'Comment dit-on "plein" en Berbère?',
-        correctAnswer: 'Iččan',
-        correctAnswerFr: 'Iččan',
-        options: ['Iččan', 'Iferrahen', 'Amellal', 'Arxis']
+        correctAnswer: 'Ččur',
+        correctAnswerFr: 'Ččur',
+        options: ['Ččur', 'Iferrahen', 'Amellal', 'Arxis']
       },
       {
         id: 'ber-v1-4-20',
         type: 'multiple-choice',
         question: 'What is "empty" in Berber?',
         questionFr: 'Comment dit-on "vide" en Berbère?',
-        correctAnswer: 'Iferrahen',
-        correctAnswerFr: 'Iferrahen',
-        options: ['Iferrahen', 'Iččan', 'Amellal', 'Arxis']
+        correctAnswer: 'Ilem',
+        correctAnswerFr: 'Ilem',
+        options: ['Ilem', 'Iččan', 'Amellal', 'Arxis']
       }
     ]
   },
@@ -759,9 +735,10 @@ export const berberLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "one" in Berber?',
         questionFr: 'Comment dit-on "un" en Berbère?',
-        correctAnswer: 'Yan',
-        correctAnswerFr: 'Yan',
-        options: ['Yan', 'Sin', 'Kraḍ', 'Kkuẓ']
+        correctAnswer: 'Yiwen',
+        acceptedAnswers: ['Yan'],
+        correctAnswerFr: 'Yiwen',
+        options: ['Yiwen', 'Sin', 'Kraḍ', 'Kkuẓ']
       },
       {
         id: 'ber-v1-5-2',
@@ -794,9 +771,10 @@ export const berberLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "five" in Berber?',
         questionFr: 'Comment dit-on "cinq" en Berbère?',
-        correctAnswer: 'Smmus',
-        correctAnswerFr: 'Smmus',
-        options: ['Smmus', 'Kkuẓ', 'Kraḍ', 'Sin']
+        correctAnswer: 'Semmus',
+        acceptedAnswers: ['Smmus'],
+        correctAnswerFr: 'Semmus',
+        options: ['Semmus', 'Kkuẓ', 'Kraḍ', 'Sin']
       },
       {
         id: 'ber-v1-5-6',
@@ -855,8 +833,8 @@ export const berberLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "blue" in Berber',
         questionFr: 'Tapez "bleu" en Berbère',
-        correctAnswer: 'Azuggaɣ',
-        correctAnswerFr: 'Azuggaɣ'
+        correctAnswer: 'Anili',
+        correctAnswerFr: 'Anili'
       },
       {
         id: 'ber-v1-5-13',
@@ -892,41 +870,6 @@ export const berberLessons: Lesson[] = [
         correctAnswer: 'Awraɣ',
         correctAnswerFr: 'Awraɣ',
         options: ['Awraɣ', 'Aberkan', 'Amellal', 'Azegzaw']
-      },
-      {
-        id: 'ber-v1-5-17',
-        type: 'multiple-choice',
-        question: 'What is "orange" in Berber?',
-        questionFr: 'Comment dit-on "orange" en Berbère?',
-        correctAnswer: 'Awraɣ-azeggaɣ',
-        correctAnswerFr: 'Awraɣ-azeggaɣ',
-        options: ['Awraɣ-azeggaɣ', 'Awraɣ', 'Aberkan', 'Amellal']
-      },
-      {
-        id: 'ber-v1-5-18',
-        type: 'type-answer',
-        question: 'Type "purple" in Berber',
-        questionFr: 'Tapez "violet" en Berbère',
-        correctAnswer: 'Anmiregan',
-        correctAnswerFr: 'Anmiregan'
-      },
-      {
-        id: 'ber-v1-5-19',
-        type: 'multiple-choice',
-        question: 'What is "brown" in Berber?',
-        questionFr: 'Comment dit-on "marron" en Berbère?',
-        correctAnswer: 'Aberkan-awraɣ',
-        correctAnswerFr: 'Aberkan-awraɣ',
-        options: ['Aberkan-awraɣ', 'Awraɣ', 'Amellal', 'Azegzaw']
-      },
-      {
-        id: 'ber-v1-5-20',
-        type: 'multiple-choice',
-        question: 'What is "gray" in Berber?',
-        questionFr: 'Comment dit-on "gris" en Berbère?',
-        correctAnswer: 'Amellal-aberkan',
-        correctAnswerFr: 'Amellal-aberkan',
-        options: ['Amellal-aberkan', 'Awraɣ', 'Azegzaw', 'Azeggaɣ']
       }
     ]
   }

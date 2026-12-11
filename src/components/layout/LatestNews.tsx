@@ -12,22 +12,22 @@ export function LatestNews({ onBack, interfaceLanguage }: LatestNewsProps) {
   const [liked, setLiked] = useState(false);
 
   const post = {
-    userName: 'Afroslang',
-    fullName: 'Afroslang',
-    profilePic: '/afroslang-logo.png',
+    userName: '54ling',
+    fullName: '54ling',
+    profilePic: '/Afroslang.png',
     location: isEnglish ? 'Learning Languages' : 'Apprendre les langues',
     postDescription: isEnglish
-      ? 'Welcome to Afroslang beta v1.0! 🎉'
-      : 'Bienvenue dans Afroslang beta v1.0! 🎉',
-    likedBy: ['Afroslang snc', 'Courtney'],
+      ? 'Welcome to 54ling beta v1.0! 🎉'
+      : 'Bienvenue dans 54ling beta v1.0! 🎉',
+    likedBy: ['54ling snc', 'Courtney'],
     likes: 11,
     postContent: isEnglish
-      ? `🌍 Welcome to Afroslang Beta v1.0!
+      ? `🌍 Welcome to 54ling Beta v1.0!
 
-We're thrilled to launch the beta version of Afroslang! Here's what you need to know:
+We're thrilled to launch the beta version of 54ling! Here's what you need to know:
 
 📱 CURRENT STATUS:
-• Afroslang is in BETA stage - expect updates and improvements!
+• 54ling is in BETA stage - expect updates and improvements!
 • User Profile Interface will be fully functional in the next update
 • Many lessons are still being completed and optimized
 
@@ -37,7 +37,6 @@ We're thrilled to launch the beta version of Afroslang! Here's what you need to 
 • Commenting System
 • Chat & Messaging
 • Friends Lists
-• Leaderboards & Rankings
 
 ❓ NEED HELP?
 Have any issues or feedback? Don't hesitate to reach out:
@@ -45,13 +44,13 @@ Have any issues or feedback? Don't hesitate to reach out:
 
 Thank you for being part of this journey! 🙌
 
-#Afroslang #BetaLaunch #AfricanLanguages #Learning`
-      : `🌍 Bienvenue dans Afroslang Beta v1.0!
+#54ling #BetaLaunch #AfricanLanguages #Learning`
+      : `🌍 Bienvenue dans 54ling Beta v1.0!
 
-Nous sommes ravis de lancer la version bêta d'Afroslang! Voici ce que vous devez savoir:
+Nous sommes ravis de lancer la version bêta de 54ling! Voici ce que vous devez savoir:
 
 📱 STATUT ACTUEL:
-• Afroslang est en phase BÊTA - attendez-vous à des mises à jour et des améliorations!
+• 54ling est en phase BÊTA - attendez-vous à des mises à jour et des améliorations!
 • L'interface du profil utilisateur sera pleinement fonctionnelle dans la prochaine mise à jour
 • De nombreuses leçons sont encore en cours de finalisation et d'optimisation
 
@@ -61,7 +60,6 @@ Nous sommes ravis de lancer la version bêta d'Afroslang! Voici ce que vous deve
 • Système de Commentaires
 • Chat et Messagerie
 • Listes d'Amis
-• Classements et Scores
 
 ❓ BESOIN D'AIDE?
 Vous avez des problèmes ou des commentaires? N'hésitez pas à nous contacter:
@@ -69,7 +67,7 @@ Vous avez des problèmes ou des commentaires? N'hésitez pas à nous contacter:
 
 Merci de faire partie de ce projet! 🙌
 
-#Afroslang #LancementBeta #LanguesAfricaines #Apprentissage`,
+#54ling #LancementBeta #LanguesAfricaines #Apprentissage`,
   };
 
   const handleHeartClick = () => {
@@ -261,11 +259,11 @@ Merci de faire partie de ce projet! 🙌
                     </div>
                     <div className="feature-card">
                       <span className="feature-icon">🏆</span>
-                      <h4>{isEnglish ? 'Compete' : 'Concourir'}</h4>
+                      <h4>{isEnglish ? 'Progress' : 'Progresser'}</h4>
                       <p>
                         {isEnglish
-                          ? 'Climb the leaderboards and earn badges (Coming Soon)'
-                          : 'Montez le classement et gagnez des badges (À venir)'}
+                          ? 'Track your XP and daily streak'
+                          : 'Suivez vos XP et votre série quotidienne'}
                       </p>
                     </div>
                     <div className="feature-card">

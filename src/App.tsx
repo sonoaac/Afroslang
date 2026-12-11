@@ -1,32 +1,34 @@
-import { useState, useEffect, useCallback, useRef } from 'react';
-import { Routes, Route, Navigate, useNavigate, useParams } from 'react-router-dom';
+import { useState, useEffect } from 'react';
+import { Routes, Route, Navigate, useNavigate, useParams, useLocation } from 'react-router-dom';
 import { InterfaceLanguage, AfricanLanguage, UserProgress, Lesson } from './types';
 import { LandingPage } from './components/landing/LandingPage';
-import { GlCanvas } from './components/landing/GlCanvas';
-import { SavannaCanvas } from './components/landing/SavannaCanvas';
-import { CloudyCanvas } from './components/landing/CloudyCanvas';
-import { NightSkyCanvas } from './components/landing/NightSkyCanvas';
-import { DeepForestCanvas } from './components/landing/DeepForestCanvas';
-import { OceanCanvas } from './components/landing/OceanCanvas';
 
 import { LearningPath } from './features/lessons/LearningPath';
 import { LessonScreen } from './features/lessons/LessonScreen';
+import { LessonBackdrop } from './features/lessons/LessonBackdrop';
 import { LessonComplete } from './features/lessons/LessonComplete';
-import { LeaderboardScreen } from './components/leaderboard/LeaderboardScreen';
-import { SubscriptionPage } from './components/subscription/SubscriptionPage';
-import { SuccessPage } from './components/subscription/SuccessPage';
-import { FeedbackPage } from './components/feedback/FeedbackPage';
 import { LatestNews } from './components/layout/LatestNews';
-import { ShopScreen } from './features/store/ShopScreen';
 import { ProfileScreen } from './components/profile/ProfileScreen';
 import { PrivacyPage } from './components/legal/PrivacyPage';
 
-import { useAuth } from './contexts/AuthContext';
 import { getLanguageById } from './data/languages';
 import { getStagesForLanguage } from './data/lessons';
-import { saveUserProgress } from './utils/userData';
-import { addWeeklyXP, getCurrentWeekIdFromDB, getUserLeague } from './utils/leaderboardUtils';
-import { isXpBoostActive, getBackgroundStyle } from './utils/currencyUtils';
+import type { LessonRecap } from './features/lessons/LessonComplete';
+import { recordLesson } from './features/game/gameState';
+import { hostOf } from './features/game/stageCast';
+import { earnEgo, EGO } from './features/avatar/avatarState';
+import { CharacterCreator } from './features/avatar/CharacterCreator';
+import { LiveRoom } from './features/live/LiveRoom';
+import { MarketRoom } from './features/live/MarketRoom';
+import { VillageRoom, type StageState } from './features/live/VillageRoom';
+import { AreaSoon, WorldLocked } from './features/live/AreaSoon';
+import { WorldGame } from './features/play/WorldCity';
+import { enterArea, areaOf, worldUnlocked, bestSection } from './features/live/oneWorld';
+import { poolFor } from './features/live/jobs';
+import { prepLesson } from './features/lessons/lessonPrep';
+
+// No accounts and no payments: everything a learner does is saved in this
+// browser's localStorage (keys: afroslang_progress, afroslang_interface).
 
 // ── Shared types ─────────────────────────────────────────────────────────────
 const VALID_LANGS: AfricanLanguage[] = [
@@ -55,6 +57,10 @@ const LANG_COUNTRY: Record<AfricanLanguage, string> = {
 
 const langUrl = (lang: AfricanLanguage) => `/${LANG_COUNTRY[lang]}/${lang}`;
 
+const APP_BG = 'linear-gradient(135deg, #000000 0%, #0a0005 50%, #000000 100%)';
+// Learning + lessons use the pink AfroSlang look (12/07); other pages are still dark.
+const LEARN_BG = 'linear-gradient(160deg, #fde4f1 0%, #fbd3ea 55%, #f8c4e2 100%)';
+
 function createDefaultProgress(lang: AfricanLanguage): UserProgress {
   return {
     languageId: lang, xp: 0, level: 1, hearts: 5, heartsResetTime: null,
@@ -68,44 +74,56 @@ interface LearnViewProps {
   interfaceLanguage: InterfaceLanguage;
   userProgressMap: Record<string, UserProgress>;
   setUserProgressMap: React.Dispatch<React.SetStateAction<Record<string, UserProgress>>>;
-  userData: any;
-  user: any;
-  isGuest: boolean;
   onBackToLanding: () => void;
   onNavigate: (screen: string) => void;
-  onGoToSignUp: () => void;
-  onGoToSubscription: () => void;
   onSetCurrentLanguage: (lang: AfricanLanguage) => void;
 }
 
 function LearnView({
   interfaceLanguage, userProgressMap, setUserProgressMap,
-  userData, user, isGuest,
-  onBackToLanding, onNavigate, onGoToSignUp, onGoToSubscription,
-  onSetCurrentLanguage,
+  onBackToLanding, onNavigate, onSetCurrentLanguage,
 }: LearnViewProps) {
   const { lang } = useParams<{ country: string; lang: string }>();
   const language = lang as AfricanLanguage;
 
-  const [subScreen, setSubScreen] = useState<'path' | 'lesson' | 'complete'>('path');
+  const [subScreen, setSubScreen] = useState<'path' | 'lesson' | 'complete' | 'live' | 'market' | 'village' | 'area' | 'locked'>('path');
+  // the open-world village (12/09): where you appear in it, and whether the lesson you are in was started from it
+  const [villageAt, setVillageAt] = useState('home');
+  const [fromVillage, setFromVillage] = useState(false);
+  const villageSeenKey = `afroslang_live_village_seen_${lang}`;
+  const [villageWelcome, setVillageWelcome] = useState(false);
+  const goVillage = (at: string) => {
+    window.scrollTo(0, 0);
+    setVillageWelcome(!localStorage.getItem(villageSeenKey)); localStorage.setItem(villageSeenKey, '1');
+    setVillageAt(at); setSubScreen('village');
+  };
   const [activeLesson, setActiveLesson]   = useState<Lesson | null>(null);
   const [lastCompletedXP, setLastCompletedXP] = useState(0);
+  const [recap, setRecap] = useState<LessonRecap | null>(null);
+
+  // XP from the game layer (chests, quests, village encounters), outside lessons
+  const addBonusXp = (xp: number) => {
+    if (!xp) return;
+    setUserProgressMap(prev => {
+      const current = prev[language] || createDefaultProgress(language);
+      const newXp = current.xp + xp;
+      return { ...prev, [language]: { ...current, xp: newXp, level: Math.floor(newXp / 100) + 1 } };
+    });
+  };
 
   useEffect(() => {
     onSetCurrentLanguage(language);
+    enterArea(language);                 // one Africa world (12/10): learning a language = being in its area
     // Ensure progress entry exists
     setUserProgressMap(prev =>
       prev[language] ? prev : { ...prev, [language]: createDefaultProgress(language) }
     );
+    // the first-visit cooking intro was removed 12/10 (user): a language always opens on its lessons
     setSubScreen('path');
   }, [language]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const getCurrentProgress = (): UserProgress => {
-    const unlimitedHearts = userData?.subscription?.active ? 999 : 5;
-    const progress = userProgressMap[language];
-    if (!progress) return { ...createDefaultProgress(language), hearts: unlimitedHearts };
-    return { ...progress, hearts: unlimitedHearts };
-  };
+  const getCurrentProgress = (): UserProgress =>
+    userProgressMap[language] ?? createDefaultProgress(language);
 
   const handleStartLesson = (lesson: Lesson) => {
     if (!lesson?.exercises?.length) return;
@@ -113,62 +131,54 @@ function LearnView({
     setSubScreen('lesson');
   };
 
-  const handleLessonComplete = async (xpEarned: number, heartsLost: number, heartsGained: number) => {
+  const handleLessonComplete = (xpEarned: number, mistakes: number, extra?: { bestCombo: number; newWords: string[] }) => {
     if (!language || !activeLesson) return;
     setLastCompletedXP(xpEarned);
 
-    let serverAwardedXp = false;
-    if (user && !isGuest) {
-      serverAwardedXp = await saveUserProgress(user.id, language, activeLesson.id, xpEarned, heartsLost);
-      try {
-        const weekId = await getCurrentWeekIdFromDB();
-        const userLeague = await getUserLeague(user.id, weekId);
-        if (serverAwardedXp) {
-          await addWeeklyXP(
-            user.id, userLeague || 'Copper',
-            userData?.username || 'User', xpEarned,
-            userData?.subscription?.active || false, weekId
-          );
-        }
-      } catch {}
-    }
+    // game layer: the villager who hosts this lesson gets a friendship heart; the village head's test gives a title
+    const stages = getStagesForLanguage(language);
+    const si = stages.findIndex(st => st.lessons.some(l => l.id === activeLesson.id));
+    const sec = si >= 0 ? (stages[si].sections ?? []).findIndex(s => s.lessons.some(l => l.id === activeLesson.id)) : -1;
+    const secLessons = sec >= 0 ? stages[si].sections![sec].lessons : si >= 0 ? stages[si].lessons : [];
+    const slot = secLessons.findIndex(l => l.id === activeLesson.id);
+    const host = si >= 0 ? hostOf(language, si, Math.max(0, sec), slot) : undefined;
+    const res = recordLesson(language, activeLesson.id, mistakes, extra?.bestCombo ?? 0, host?.friend, host?.title);
+    // ego (in-game money for the character, notes/avatar-creator.md): only from learning
+    const firstTime = !(getCurrentProgress().completedLessons || []).includes(activeLesson.id);
+    const ego = earnEgo((firstTime ? EGO.lesson : EGO.replay) + (mistakes === 0 ? EGO.perfect : 0) + (res.title ? EGO.title : 0), 'lesson');
+    setRecap({
+      mistakes, bestCombo: extra?.bestCombo ?? 0, newWords: extra?.newWords ?? [],
+      questions: activeLesson.exercises.filter(e => !e.about).length, host, hearts: res.hearts, title: res.title, ego,
+    });
 
     setUserProgressMap(prev => {
-      const current = prev[language] || createDefaultProgress(language);
-      const shouldCountXP = user && !isGuest && serverAwardedXp;
-      const newXp    = shouldCountXP ? current.xp + xpEarned : current.xp;
-      const newLevel = shouldCountXP ? Math.floor(newXp / 100) + 1 : current.level;
+      const current  = prev[language] || createDefaultProgress(language);
+      const newXp    = current.xp + xpEarned;
+      const newLevel = Math.floor(newXp / 100) + 1;
 
-      let newHearts    = Math.min(5, current.hearts - heartsLost + heartsGained);
-      let newResetTime = current.heartsResetTime;
-      if (newHearts === 0) newResetTime = Date.now() + 7 * 60 * 60 * 1000;
-      else if (newHearts > 0 && current.heartsResetTime) newResetTime = null;
-
-      const today = new Date();
-      const todayStr = today.toDateString();
-      const todayDay = today.getDate();
-      const todayMonth = today.getMonth();
-      const todayYear  = today.getFullYear();
+      // Daily streak
+      const today      = new Date();
+      const todayStr   = today.toDateString();
+      const todayDay   = today.getDate();
       const lastDate   = current.lastPracticeDate;
-      let newStreak  = shouldCountXP ? current.streak : 0;
-      let streakDays = shouldCountXP ? (current.streakDays || []) : [];
+      let newStreak    = current.streak;
+      let streakDays   = current.streakDays || [];
 
-      if (shouldCountXP && (!lastDate || lastDate !== todayStr)) {
+      if (lastDate !== todayStr) {
         const yesterday = new Date(today);
         yesterday.setDate(yesterday.getDate() - 1);
         if (lastDate === yesterday.toDateString()) {
           newStreak += 1;
-        } else if (!lastDate) {
-          newStreak = 1;
         } else {
           newStreak = 1;
-          const lastDateObj = new Date(lastDate);
-          if (lastDateObj.getMonth() !== todayMonth || lastDateObj.getFullYear() !== todayYear) {
-            streakDays = [];
+          if (lastDate) {
+            const lastDateObj = new Date(lastDate);
+            if (lastDateObj.getMonth() !== today.getMonth() || lastDateObj.getFullYear() !== today.getFullYear()) {
+              streakDays = [];
+            }
           }
         }
-        if (todayMonth === new Date().getMonth() && todayYear === new Date().getFullYear()
-            && !streakDays.includes(todayDay)) {
+        if (!streakDays.includes(todayDay)) {
           streakDays = [...streakDays, todayDay].sort((a, b) => a - b);
         }
       }
@@ -180,12 +190,11 @@ function LearnView({
       return {
         ...prev,
         [language]: {
-          ...current, xp: newXp, level: newLevel, hearts: newHearts,
-          heartsResetTime: newResetTime, streak: newStreak,
-          lastPracticeDate: shouldCountXP ? todayStr : current.lastPracticeDate,
-          streakDays, lessonsCompleted: current.lessonsCompleted + 1,
+          ...current, xp: newXp, level: newLevel, streak: newStreak,
+          lastPracticeDate: todayStr, streakDays,
+          lessonsCompleted: current.lessonsCompleted + 1,
           wordsLearned: current.wordsLearned + 3,
-          mistakeCount: heartsLost > 0 ? current.mistakeCount + heartsLost : current.mistakeCount,
+          mistakeCount: current.mistakeCount + mistakes,
           completedLessons
         }
       };
@@ -194,27 +203,66 @@ function LearnView({
     setSubScreen('complete');
   };
 
+  // every place in the village is a stage: which ones are done, which has the next lesson, which are still locked
+  const stageStates = (): StageState[] => {
+    const stages = getStagesForLanguage(language);
+    const done = new Set(getCurrentProgress().completedLessons || []);
+    const flat = stages.flatMap(st => st.lessons);
+    const nextIx = flat.findIndex((l, i) => !done.has(l.id) && done.size >= i);
+    return stages.map(st => {
+      if (st.lessons.length && st.lessons.every(l => done.has(l.id))) return 'done';
+      if (nextIx >= 0 && st.lessons.some(l => l.id === flat[nextIx].id)) return 'next';
+      const first = flat.indexOf(st.lessons[0]);
+      return first >= 0 && done.size >= first ? 'open' : 'locked';
+    });
+  };
+  const STAGE_PLACE = ['square', 'obi', 'school', 'shop', 'market', 'home', 'festival'];
+  const learnFromVillage = (stage: number) => {
+    const st = getStagesForLanguage(language)[stage]; if (!st) return;
+    const done = new Set(getCurrentProgress().completedLessons || []);
+    const flat = getStagesForLanguage(language).flatMap(x => x.lessons);
+    const lesson = st.lessons.find(l => !done.has(l.id) && done.size >= flat.indexOf(l)) ?? st.lessons[0];
+    if (!lesson?.exercises?.length) return;
+    setFromVillage(true); setVillageAt(STAGE_PLACE[stage] ?? 'home');
+    handleStartLesson(prepLesson(lesson));
+  };
+  const afterLesson = () => { if (fromVillage) { setFromVillage(false); goVillage(villageAt); } else setSubScreen('path'); };
+
   if (subScreen === 'lesson' && activeLesson) {
     return (
+      <>
+      <LessonBackdrop languageId={language} stageId={activeLesson.stageId} />
       <LessonScreen
         interfaceLanguage={interfaceLanguage}
         lesson={activeLesson}
         languageId={language}
         languageName={getLanguageById(language)?.name || ''}
-        hearts={getCurrentProgress().hearts}
-        heartsData={userData?.heartsData}
-        isSubscribed={userData?.subscription?.active || false}
-        xpBoostActive={isXpBoostActive(userData)}
-        userId={user?.id}
-        userName={userData?.name || (user?.user_metadata?.full_name as string | undefined) || undefined}
-        isGuest={isGuest}
         onComplete={handleLessonComplete}
-        onExit={() => setSubScreen('path')}
+        onExit={afterLesson}
         onBackToLanguageSelect={onBackToLanding}
-        onGoToSignUp={onGoToSignUp}
-        onGoToSubscription={onGoToSubscription}
       />
+      </>
     );
+  }
+
+  if (subScreen === 'live') {
+    return <LiveRoom lang={language} en={interfaceLanguage === 'en'} onExit={() => setSubScreen('path')} onBonusXp={addBonusXp}
+      onGoOut={() => goVillage('home')} />;
+  }
+  if (subScreen === 'market') {
+    return <MarketRoom lang={language} en={interfaceLanguage === 'en'} onExit={() => setSubScreen('path')}
+      onHome={() => goVillage('market')} />;
+  }
+  if (subScreen === 'locked') {
+    return <WorldLocked en={interfaceLanguage === 'en'} best={bestSection(userProgressMap)} onExit={() => setSubScreen('path')} />;
+  }
+  if (subScreen === 'area') {
+    return <AreaSoon lang={language} en={interfaceLanguage === 'en'} onExit={() => setSubScreen('path')} />;
+  }
+  if (subScreen === 'village') {
+    return <VillageRoom key={villageAt + (villageWelcome ? '-w' : '')} lang={language} en={interfaceLanguage === 'en'} spawn={villageAt} welcome={villageWelcome}
+      stages={stageStates()} onLearn={learnFromVillage} onBonusXp={addBonusXp} questionsFor={st => poolFor(getStagesForLanguage(language)[st], interfaceLanguage === 'en')} onExit={() => setSubScreen('path')}
+      onEnter={where => { window.scrollTo(0, 0); setSubScreen(where === 'home' ? 'live' : 'market'); }} />;
   }
 
   if (subScreen === 'complete') {
@@ -222,7 +270,9 @@ function LearnView({
       <LessonComplete
         interfaceLanguage={interfaceLanguage}
         xpEarned={lastCompletedXP}
-        onContinue={() => setSubScreen('path')}
+        languageId={language}
+        recap={recap}
+        onContinue={afterLesson}
         onBackToLanguageSelect={onBackToLanding}
       />
     );
@@ -237,61 +287,38 @@ function LearnView({
       onBackToLanguageSelect={onBackToLanding}
       onNavigate={onNavigate}
       currentLanguageId={language}
+      onBonusXp={addBonusXp}
+      onOpenLive={() => { if (!areaOf(language).playable || areaOf(language).lang !== language) { setSubScreen('area'); return; } goVillage('lesson'); }}
     />
   );
 }
 
 // ── App ───────────────────────────────────────────────────────────────────────
+function loadSavedProgress(): Record<string, UserProgress> {
+  try {
+    const saved = JSON.parse(localStorage.getItem('afroslang_progress') || '{}');
+    Object.values(saved).forEach((p: any) => { if (!p.completedLessons) p.completedLessons = []; });
+    return saved;
+  } catch {
+    return {};
+  }
+}
+
 function App() {
   const navigate = useNavigate();
-  const { user, userData, isGuest, loading, logout, setGuestMode, refreshUserData } = useAuth();
+  const location = useLocation();
+  // /character?then=<learn url>: made from the live intro prompt -> back to Nne's kitchen once saved (own paths only)
+  const thenRaw = new URLSearchParams(location.search).get('then');
+  const charThen = thenRaw && thenRaw.startsWith('/') && !thenRaw.startsWith('//') ? thenRaw : null;
 
-  const [authSheet, setAuthSheet]           = useState<'login' | 'signup' | null>(null);
-  const [preSelectedLanguage, setPreSelectedLanguage] = useState<string | null>(null);
-  const [interfaceLanguage, setInterfaceLanguage]     = useState<InterfaceLanguage>('en');
-  const [currentLanguage, setCurrentLanguage]         = useState<AfricanLanguage | null>(null);
-  const [userProgressMap, setUserProgressMap]         = useState<Record<string, UserProgress>>({});
-
-  const wasAuthOnLoad     = useRef<boolean | null>(null);
-  const paymentSuccess    = new URLSearchParams(window.location.search).has('payment_success');
-  const diamondsSuccess   = new URLSearchParams(window.location.search).has('diamonds_success');
-  const [diamondsToast, setDiamondsToast] = useState<string | null>(null);
-
-  // Unused — satisfies useCallback lint
-  const handleIntroComplete = useCallback(() => {}, []);
-  void handleIntroComplete;
-
-  // ── Load from localStorage ────────────────────────────────────────────────
-  useEffect(() => {
-    const savedInterface = localStorage.getItem('afroslang_interface');
-    const savedProgress  = localStorage.getItem('afroslang_progress');
-
-    if (savedInterface) setInterfaceLanguage(savedInterface as InterfaceLanguage);
-
-    if (savedProgress) {
-      const progress = JSON.parse(savedProgress);
-      Object.keys(progress).forEach(langId => {
-        const p = progress[langId];
-        if (!p.completedLessons) p.completedLessons = [];
-        if (p.heartsResetTime && Date.now() >= p.heartsResetTime) {
-          p.hearts = 5; p.heartsResetTime = null;
-        }
-      });
-      setUserProgressMap(progress);
-    }
-
-    localStorage.removeItem('afroslang_current_language');
-
-    // Pre-select language from URL: /:country/:lang or /learn/:lang (legacy)
-    const path = window.location.pathname;
-    const countryLangMatch = path.match(/^\/[a-z-]+\/([a-z]+)$/);
-    const learnMatch = path.match(/^\/learn\/([a-z]+)/);
-    const legacyMatch = path.match(/^\/([a-z]+)$/);
-    const urlLang = (countryLangMatch?.[1] ?? learnMatch?.[1] ?? legacyMatch?.[1] ?? '') as AfricanLanguage;
-    if (VALID_LANGS.includes(urlLang)) {
-      setPreSelectedLanguage(urlLang);
-    }
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  const [interfaceLanguage, setInterfaceLanguage] = useState<InterfaceLanguage>(
+    () => (localStorage.getItem('afroslang_interface') as InterfaceLanguage) || 'en'
+  );
+  const [userProgressMap, setUserProgressMap] = useState<Record<string, UserProgress>>(loadSavedProgress);
+  const [currentLanguage, setCurrentLanguage] = useState<AfricanLanguage | null>(() => {
+    const langs = Object.keys(loadSavedProgress()) as AfricanLanguage[];
+    return langs.find(l => VALID_LANGS.includes(l)) ?? null;
+  });
 
   // ── Persist to localStorage ───────────────────────────────────────────────
   useEffect(() => {
@@ -302,61 +329,6 @@ function App() {
   useEffect(() => {
     localStorage.setItem('afroslang_interface', interfaceLanguage);
   }, [interfaceLanguage]);
-
-  // ── Record whether user was already authed on load ────────────────────────
-  useEffect(() => {
-    if (!loading && wasAuthOnLoad.current === null)
-      wasAuthOnLoad.current = !!(user || isGuest);
-  }, [loading, user, isGuest]);
-
-  // ── Diamonds purchase return — poll briefly then show toast ─────────────────
-  const diamondsBeforePurchase = useRef<number>(-1);
-  useEffect(() => {
-    if (!diamondsSuccess || loading || !user) return;
-
-    // Capture baseline and clear URL param
-    diamondsBeforePurchase.current = userData?.diamonds ?? 0;
-    const url = new URL(window.location.href);
-    url.searchParams.delete('diamonds_success');
-    window.history.replaceState({}, '', url.toString());
-
-    setDiamondsToast('checking');
-
-    // Poll up to 20 s (10 × 2 s) for webhook to credit diamonds
-    let attempts = 0;
-    const interval = setInterval(async () => {
-      attempts++;
-      await refreshUserData();
-      if (attempts >= 10) {
-        clearInterval(interval);
-        setDiamondsToast(prev => prev === 'checking' ? 'pending' : prev);
-      }
-    }, 2000);
-
-    return () => clearInterval(interval);
-  }, [diamondsSuccess, loading, user]); // eslint-disable-line react-hooks/exhaustive-deps
-
-  // When diamonds actually land, upgrade the toast to success
-  useEffect(() => {
-    if (diamondsBeforePurchase.current < 0) return;
-    if ((userData?.diamonds ?? 0) > diamondsBeforePurchase.current) {
-      setDiamondsToast('success');
-      diamondsBeforePurchase.current = -1;
-    }
-  }, [userData?.diamonds]);
-
-  // ── Auth state → navigate ─────────────────────────────────────────────────
-  useEffect(() => {
-    if (loading || !(user || isGuest)) return;
-    if (paymentSuccess) {
-      navigate('/payment-success', { replace: true });
-    } else if (wasAuthOnLoad.current === false && preSelectedLanguage) {
-      const lang = preSelectedLanguage as AfricanLanguage;
-      setCurrentLanguage(lang);
-      setPreSelectedLanguage(null);
-      navigate(langUrl(lang), { replace: true });
-    }
-  }, [user, isGuest, loading]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // ── Placement score: pre-unlock lessons based on test result ──────────────
   const handleSetPlacementScore = (languageId: string, scoreFrac: number) => {
@@ -383,85 +355,25 @@ function App() {
   const handleLanguageSelect = (languageId: string) => {
     const lang = languageId as AfricanLanguage;
     setCurrentLanguage(lang);
-    if (!userProgressMap[lang])
-      setUserProgressMap(prev => ({ ...prev, [lang]: createDefaultProgress(lang) }));
+    setUserProgressMap(prev => (prev[lang] ? prev : { ...prev, [lang]: createDefaultProgress(lang) }));
     navigate(langUrl(lang));
   };
 
   const goToLanding = () => navigate('/');
+  const backToLearning = () => (currentLanguage ? navigate(langUrl(currentLanguage)) : goToLanding());
 
-  const handleGoToSignIn = async () => {
-    if (user) await logout();
-    else setGuestMode(false);
-    setAuthSheet('login');
-    goToLanding();
-  };
-
-  const handleGoToSignUp = async () => {
-    if (user) await logout();
-    else setGuestMode(false);
-    setAuthSheet('signup');
-    goToLanding();
-  };
-
-  void handleGoToSignIn;
-
-  const authenticated = !!(user || isGuest);
-  const appBg = getBackgroundStyle(userData?.equippedBackground);
-
-  if (loading) {
-    return (
-      <div className="min-h-screen flex items-center justify-center" style={{ background: 'var(--app-bg)' }}>
-        <div className="text-white text-xl">Loading Afroslang...</div>
-      </div>
-    );
-  }
-
-  const equippedBg = userData?.equippedBackground ?? 'bg_default';
-
-  const appShell = (children: React.ReactNode) => (
-    <div style={{ minHeight: '100dvh', background: appBg }}>
-      {equippedBg === 'bg_glow'    ? <GlCanvas />        :
-       equippedBg === 'bg_savanna' ? <SavannaCanvas />   :
-       equippedBg === 'bg_cloudy'  ? <CloudyCanvas />    :
-       equippedBg === 'bg_night'   ? <NightSkyCanvas />  :
-       equippedBg === 'bg_forest'  ? <DeepForestCanvas /> :
-       equippedBg === 'bg_ocean'   ? <OceanCanvas />     :
-       null /* bg_default and bg_market: static CSS only, no canvas */}
-      {children}
-    </div>
-  );
-
-  // ── Diamonds toast UI ────────────────────────────────────────────────────────
-  const diamondsToastEl = diamondsToast && (
-    <div style={{
-      position: 'fixed', bottom: '1.5rem', left: '50%', transform: 'translateX(-50%)',
-      zIndex: 9999, background: '#111', border: '1px solid rgba(255,255,255,0.15)',
-      borderLeft: `3px solid ${diamondsToast === 'success' ? '#35b729' : diamondsToast === 'pending' ? '#f59e0b' : '#60a5fa'}`,
-      color: '#fff', fontFamily: "'Times New Roman', serif", fontSize: '0.9rem',
-      padding: '0.75rem 1.25rem', display: 'flex', alignItems: 'center', gap: '0.6rem',
-      boxShadow: '0 4px 24px rgba(0,0,0,0.5)', whiteSpace: 'nowrap', maxWidth: '90vw',
-    }}>
-      {diamondsToast === 'success'  && <span>💎 Diamonds added to your account!</span>}
-      {diamondsToast === 'checking' && <span>💎 Adding your diamonds…</span>}
-      {diamondsToast === 'pending'  && <span>💎 Payment received — diamonds will appear shortly.</span>}
-      <button onClick={() => setDiamondsToast(null)} style={{ background: 'none', border: 'none', color: 'rgba(255,255,255,0.5)', cursor: 'pointer', fontSize: '1rem', padding: 0, marginLeft: '0.5rem' }}>✕</button>
-    </div>
+  const appShell = (children: React.ReactNode, bg: string = APP_BG) => (
+    <div style={{ minHeight: '100dvh', background: bg }}>{children}</div>
   );
 
   return (
-    <>
-    {diamondsToastEl}
     <Routes>
-      {/* Landing / auth */}
+      {/* Landing */}
       <Route path="/" element={
         <LandingPage
-          initialSheet={authSheet}
-          isLoggedIn={!!user}
-          onContinue={() => currentLanguage && navigate(langUrl(currentLanguage))}
+          hasStarted={!!currentLanguage}
+          onContinue={backToLearning}
           onSelectLanguage={handleLanguageSelect}
-          onPreSelectLanguage={setPreSelectedLanguage}
-          onGoToSubscription={() => navigate('/subscription')}
           onSetPlacementScore={handleSetPlacementScore}
           userProgressMap={userProgressMap}
         />
@@ -469,26 +381,22 @@ function App() {
 
       {/* Learning path + lesson + complete — /:country/:lang */}
       <Route path="/:country/:lang" element={
-        authenticated ? appShell(
+        appShell(
           <LearnView
             interfaceLanguage={interfaceLanguage}
             userProgressMap={userProgressMap}
             setUserProgressMap={setUserProgressMap}
-            userData={userData}
-            user={user}
-            isGuest={isGuest}
             onBackToLanding={goToLanding}
             onNavigate={(screen) => {
-              if (screen === 'leaderboard') navigate('/leaderboard');
-              else if (screen === 'shop') navigate('/shop');
-              else if (screen === 'latest-news') navigate('/news');
+              if (screen === 'latest-news') navigate('/news');
+              else if (screen === 'feedback') navigate('/profile');
               else if (screen === 'profile' || screen === 'settings') navigate('/profile');
+              else if (screen === 'world') navigate('/world');
             }}
-            onGoToSignUp={handleGoToSignUp}
-            onGoToSubscription={() => navigate('/subscription')}
             onSetCurrentLanguage={setCurrentLanguage}
-          />
-        ) : <Navigate to="/" replace />
+          />,
+          LEARN_BG,
+        )
       } />
 
       {/* Legacy /learn/:lang → /:country/:lang */}
@@ -501,41 +409,25 @@ function App() {
         <Route key={lang} path={`/${lang}`} element={<Navigate to={langUrl(lang)} replace />} />
       ))}
 
-      {/* Shop */}
-      <Route path="/shop" element={
-        authenticated ? appShell(
-          <ShopScreen
-            interfaceLanguage={interfaceLanguage}
-            onBack={() => currentLanguage ? navigate(langUrl(currentLanguage)) : goToLanding()}
-          />
-        ) : <Navigate to="/" replace />
-      } />
-
-      {/* Leaderboard */}
-      <Route path="/leaderboard" element={
-        authenticated ? appShell(
-          <LeaderboardScreen
-            onBack={() => currentLanguage ? navigate(langUrl(currentLanguage as AfricanLanguage)) : goToLanding()}
-            interfaceLanguage={interfaceLanguage}
-          />
-        ) : <Navigate to="/" replace />
-      } />
+      {/* Character creator / wardrobe (notes/avatar-creator.md) */}
+      <Route path="/character" element={appShell(
+        <CharacterCreator en={interfaceLanguage === 'en'} onDone={() => navigate(-1)}
+          onSaved={charThen ? () => window.setTimeout(() => navigate(charThen, { replace: true }), 900) : undefined} />,
+        LEARN_BG,
+      )} />
 
       {/* Profile */}
-      <Route path="/profile" element={
-        authenticated ? appShell(
-          <ProfileScreen
-            userProgressMap={userProgressMap}
-            currentLanguage={currentLanguage}
-            interfaceLanguage={interfaceLanguage}
-            onBack={() => currentLanguage ? navigate(langUrl(currentLanguage as AfricanLanguage)) : goToLanding()}
-            onContinueLearning={handleLanguageSelect}
-            onChangeInterfaceLanguage={setInterfaceLanguage}
-            onGoToShop={() => navigate('/shop')}
-            onGoToLegal={() => navigate('/privacy')}
-          />
-        ) : <Navigate to="/" replace />
-      } />
+      <Route path="/profile" element={appShell(
+        <ProfileScreen
+          userProgressMap={userProgressMap}
+          currentLanguage={currentLanguage}
+          interfaceLanguage={interfaceLanguage}
+          onBack={backToLearning}
+          onContinueLearning={handleLanguageSelect}
+          onChangeInterfaceLanguage={setInterfaceLanguage}
+          onGoToLegal={() => navigate('/privacy')}
+        />
+      , LEARN_BG)} />
 
       {/* Privacy Policy & Terms */}
       <Route path="/privacy" element={appShell(
@@ -543,40 +435,25 @@ function App() {
       )} />
 
       {/* Latest news */}
-      <Route path="/news" element={
-        authenticated ? appShell(
-          <LatestNews
-            interfaceLanguage={interfaceLanguage}
-            onBack={() => currentLanguage ? navigate(langUrl(currentLanguage as AfricanLanguage)) : goToLanding()}
-          />
-        ) : <Navigate to="/" replace />
-      } />
+      <Route path="/news" element={appShell(
+        <LatestNews interfaceLanguage={interfaceLanguage} onBack={backToLearning} />
+      )} />
 
-      {/* Subscription */}
-      <Route path="/subscription" element={
-        authenticated ? appShell(
-          <SubscriptionPage onBack={goToLanding} />
-        ) : <Navigate to="/" replace />
-      } />
+      {/* The old analytics page was merged into the profile (12/08): old links land there */}
+      <Route path="/feedback" element={<Navigate to="/profile" replace />} />
 
-      {/* Payment success */}
-      <Route path="/payment-success" element={
-        authenticated ? appShell(
-          <SuccessPage onContinue={goToLanding} />
-        ) : <Navigate to="/" replace />
-      } />
+      {/* The gaming world (12/10): a separate tab, not learning; opens after any one section is passed */}
+      <Route path="/world" element={appShell(
+        worldUnlocked(userProgressMap)
+          ? <WorldGame en={interfaceLanguage === 'en'} lang={localStorage.getItem('afroslang_area') ?? currentLanguage}
+            myLangs={Object.entries(userProgressMap).filter(([, p]) => p && ((p.xp ?? 0) > 0 || (p.completedLessons?.length ?? 0) > 0)).map(([l]) => l)} onExit={backToLearning} />
+          : <WorldLocked en={interfaceLanguage === 'en'} best={bestSection(userProgressMap)} onExit={backToLearning} />,
+        LEARN_BG,
+      )} />
 
-      {/* Feedback */}
-      <Route path="/feedback" element={
-        authenticated ? appShell(
-          <FeedbackPage onBack={goToLanding} />
-        ) : <Navigate to="/" replace />
-      } />
-
-      {/* Fallback */}
+      {/* Fallback (also catches old /shop, /leaderboard, /subscription, /payment-success links) */}
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
-    </>
   );
 }
 

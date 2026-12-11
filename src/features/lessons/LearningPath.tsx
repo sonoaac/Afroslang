@@ -1,13 +1,16 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
+import { ensureExerciseCount } from './lessonPrep';
 import { InterfaceLanguage, Stage, Lesson, UserProgress } from '../../types';
-import { Home, Trophy as TrophyIcon, Store, User, Settings, Star } from 'lucide-react';
-import { useAuth } from '../../contexts/AuthContext';
+import { Home, User, Settings, Star, ChefHat, Globe } from 'lucide-react';
 import { getLanguageById } from '../../data/languages';
 import { FlagIcon } from '../language-select/FlagIcon';
-import { Exercise } from '../../types';
-import { SandbitsIcon } from '../../components/ui/SandbitsIcon';
-import { RainCanvas } from '../../components/rain/RainCanvas';
+import { WorldScene } from '../world/WorldScene';
+import { getWorld } from '../world/worlds';
 import './HomeFeed.css';
+import { getArtStyle, setArtStyle } from '../world/artStyle';
+import { VillageStreet } from '../game/VillageStreet';
+import { QuestsSheet, AlbumSheet } from '../game/GameSheets';
+import { castFor } from '../game/stageCast';
 
 interface LearningPathProps {
   interfaceLanguage: InterfaceLanguage;
@@ -15,8 +18,10 @@ interface LearningPathProps {
   progress: UserProgress;
   onStartLesson: (lesson: Lesson) => void;
   onBackToLanguageSelect: () => void;
-  onNavigate?: (screen: 'leaderboard' | 'shop' | 'profile' | 'settings' | 'quests' | 'latest-news') => void;
+  onNavigate?: (screen: 'feedback' | 'profile' | 'settings' | 'quests' | 'latest-news' | 'world') => void;
   currentLanguageId?: string;
+  onBonusXp?: (xp: number) => void;       // game layer: chests, quests, village encounters
+  onOpenLive?: () => void;                // Sims-style live room (features/live), languages with a world
 }
 
 // Zigzag offsets for 7 nodes per stage: center, right, left, right, left, center, left
@@ -33,16 +38,26 @@ export function LearningPath({
   onStartLesson,
   onBackToLanguageSelect,
   onNavigate,
-  currentLanguageId
+  currentLanguageId,
+  onBonusXp,
+  onOpenLive,
 }: LearningPathProps) {
   const isEnglish = interfaceLanguage === 'en';
   const [logoError, setLogoError] = useState(false);
   const [activeSidebarItem, setActiveSidebarItem] = useState<
-    'learn' | 'leaderboard' | 'quests' | 'shop' | 'profile' | 'settings' | 'latest-news'
+    'learn' | 'feedback' | 'quests' | 'profile' | 'settings' | 'latest-news' | 'live' | 'world'
   >('learn');
   const [guidebookStage, setGuidebookStage] = useState<number | null>(null);
-  const { userData, isGuest } = useAuth();
   const mainRef = useRef<HTMLElement>(null);
+
+  // Illustrated neighbourhood (where a language has one) or the classic path.
+  const world = getWorld(currentLanguageId);
+  const [view, setView] = useState<'world' | 'path'>(
+    () => (localStorage.getItem('afroslang_view') === 'path' ? 'path' : 'world'),
+  );
+  const chooseView = (v: 'world' | 'path') => { setView(v); localStorage.setItem('afroslang_view', v); };
+  const showWorld = !!world && view === 'world';
+  const art = getArtStyle();
 
   // Scroll to top on mount
   useEffect(() => {
@@ -58,12 +73,12 @@ export function LearningPath({
   const langNameBase = langNameMatch?.[1]?.trim() ?? langName;
   const langNameQualifier = langNameMatch?.[2]?.trim() ?? '';
 
-  // Set document title: "LearnIgbo | Afroslang"
+  // Set document title: "LearnIgbo | 54ling"
   useEffect(() => {
     if (langName) {
-      document.title = `Learn${langName} | Afroslang`;
+      document.title = `Learn${langName} | 54ling`;
     }
-    return () => { document.title = 'Afroslang'; };
+    return () => { document.title = '54ling'; };
   }, [langName]);
 
   const isLessonCompleted = (lessonId: string): boolean =>
@@ -79,47 +94,6 @@ export function LearningPath({
     return (progress.completedLessons || []).length >= idx;
   };
 
-  const ensureExerciseCount = (source: Exercise[], desiredCount: number, idPrefix: string): Exercise[] => {
-    if (source.length >= desiredCount) {
-      let h = 2166136261;
-      for (let i = 0; i < idPrefix.length; i++) {
-        h ^= idPrefix.charCodeAt(i);
-        h = Math.imul(h, 16777619);
-      }
-      let s = h >>> 0;
-      const rand = () => {
-        s += 0x6d2b79f5;
-        let t = s;
-        t = Math.imul(t ^ (t >>> 15), t | 1);
-        t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-      };
-      const shuffled = [...source];
-      for (let i = shuffled.length - 1; i > 0; i--) {
-        const j = Math.floor(rand() * (i + 1));
-        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-      }
-      return shuffled.slice(0, desiredCount);
-    }
-    const base = source.length > 0 ? source : [{
-      id: `${idPrefix}-fallback-1`, type: 'multiple-choice' as const,
-      question: 'Select the correct answer', questionFr: 'Sélectionnez la bonne réponse',
-      correctAnswer: 'A', options: ['A', 'B', 'C', 'D']
-    }];
-    const out: Exercise[] = [...source];
-    let i = 0;
-    while (out.length < desiredCount) {
-      const template = base[i % base.length];
-      out.push({
-        ...template, id: `${idPrefix}-p${out.length + 1}`,
-        question: template.question ? `${template.question} (Review)` : template.question,
-        questionFr: template.questionFr ? `${template.questionFr} (Révision)` : template.questionFr,
-      });
-      i++;
-    }
-    return out;
-  };
-
   const startLessonWithTwentyQuestions = useCallback((lesson: Lesson) => {
     const patchedLesson: Lesson = {
       ...lesson,
@@ -128,10 +102,14 @@ export function LearningPath({
     onStartLesson(patchedLesson);
   }, [onStartLesson]);
 
+  const [sheet, setSheet] = useState<'quests' | 'album' | null>(null);
   const handleSidebarClick = (item: typeof activeSidebarItem) => {
+    if (item === 'quests') { setSheet('quests'); return; }          // daily quests sheet (game layer)
+    if (item === 'live') { onOpenLive?.(); return; }                 // Sims-style kitchen
     setActiveSidebarItem(item);
     if (item !== 'learn' && onNavigate) onNavigate(item as any);
   };
+
 
   // Find the first active (unlocked, incomplete) lesson globally for the floating mascot
   const getFirstActiveLessonId = (): string | null => {
@@ -160,20 +138,137 @@ export function LearningPath({
 
   const STAGE_COLORS = ['#f4a300','#b00020','#2dc653','#5bc8ff','#9b59b6','#e67e22','#35b729'];
 
+  // a stage is split into sections (Village Square: greetings & introductions, greetings through the day, ...);
+  // each section is a village street (when it has a cast) or the plain path of nodes
+  const sectionsOf = (stage: Stage) => stage.sections?.length
+    ? stage.sections
+    : [{ id: `${stage.id}-section-1`, sectionNumber: 1, title: stage.title, titleFr: stage.titleFr, lessons: stage.lessons || [] }];
+
+  const plainPath = (lessons: Lesson[], accent: string, isRealStage: boolean) => (
+      <div className="lp-path">
+        {Array.from({ length: 7 }).map((_, slotIndex) => {
+          const lesson = lessons[slotIndex];
+          const isReal = !!lesson && isRealStage;
+          const completed = isReal && isLessonCompleted(lesson.id);
+          const unlocked = isReal && isLessonUnlocked(lesson);
+          const isFirstActive = isReal && lesson.id === firstActiveLessonId;
+
+          const isSpecialChest = slotIndex === CHEST_SLOT;
+          const isSpecialTrophy = slotIndex === TROPHY_SLOT;
+
+          let nodeState: 'active' | 'done' | 'locked' | 'soon' = 'soon';
+          if (!isReal) nodeState = 'soon';
+          else if (completed) nodeState = 'done';
+          else if (unlocked) nodeState = 'active';
+          else nodeState = 'locked';
+
+          let nodeIcon = '⭐';
+          if (isSpecialChest) nodeIcon = nodeState === 'done' ? '🎁' : '🎁';
+          else if (isSpecialTrophy) nodeIcon = nodeState === 'done' ? '🏆' : '🏆';
+          else if (nodeState === 'done') nodeIcon = '✅';
+          else if (nodeState === 'locked') nodeIcon = '🔒';
+          else if (nodeState === 'soon') nodeIcon = '⏳';
+
+          const offset = NODE_OFFSETS[slotIndex] ?? 'none';
+          const title = isReal
+            ? (isEnglish ? lesson.title : (lesson.titleFr || lesson.title))
+            : (isEnglish ? `Lesson ${slotIndex + 1}` : `Leçon ${slotIndex + 1}`);
+
+          return (
+            <div key={slotIndex} className="lp-node-row">
+              {/* Connector from previous node */}
+              {slotIndex > 0 && (
+                <div className={`lp-connector lp-connector--${offset === 'none' ? 'straight' : offset}`} />
+              )}
+
+              <div className={`lp-node-wrap lp-node-offset--${offset}`}>
+                {/* START badge on first active node */}
+                {isFirstActive && (
+                  <div className="lp-start-badge">
+                    {isEnglish ? 'START' : 'DÉBUT'}
+                  </div>
+                )}
+
+                <button
+                  className={`lp-node lp-node--${nodeState}${isSpecialChest || isSpecialTrophy ? ' lp-node--special' : ''}`}
+                  style={{ '--node-accent': accent } as React.CSSProperties}
+                  disabled={nodeState === 'locked' || nodeState === 'soon'}
+                  onClick={() => {
+                    if (isReal && unlocked) {
+                      startLessonWithTwentyQuestions(lesson);
+                    }
+                  }}
+                  title={title}
+                  aria-label={`${title} — ${nodeState}`}
+                >
+                  <span className="lp-node-icon">{nodeIcon}</span>
+                </button>
+
+                {/* Tooltip label below node */}
+                <div className="lp-node-label">{title}</div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+  );
+
+  // which section each stage shows (tabs); default = the section you are up to
+  const [secPick, setSecPick] = useState<Record<number, number>>({});
+  const sectionView = (stageIndex: number, start: (l: Lesson) => void) => {
+    const stage = getStageForIndex(stageIndex);
+    const accent = STAGE_COLORS[stageIndex] ?? '#2dc653';
+    const isRealStage = stageIndex < stages.length;
+    const secs = sectionsOf(stage);
+    const head = secs.length > 1;
+    const openOf = (k: number) => secs[k].lessons.length > 0 && isLessonUnlocked(secs[k].lessons[0]);
+    const current = secs.findIndex(sec => sec.lessons.some(l => isLessonUnlocked(l) && !isLessonCompleted(l.id)));
+    const lastOpen = secs.reduce((acc, _sec, k) => (openOf(k) ? k : acc), 0);
+    const secIndex = Math.min(secPick[stageIndex] ?? (current >= 0 ? current : lastOpen), secs.length - 1);
+    const sec = secs[secIndex];
+    const cast = castFor(currentLanguageId, stageIndex, secIndex);
+    return (
+      <div className="lp-section">
+        {head && (
+          <div className="lp-sec-tabs" role="tablist" style={{ '--accent': accent } as React.CSSProperties}>
+            {secs.map((t, k) => {
+              const done = t.lessons.filter(l => isLessonCompleted(l.id)).length;
+              const state = !t.lessons.length ? 'soon' : done === t.lessons.length ? 'done' : openOf(k) ? 'open' : 'locked';
+              return (
+                <button key={t.id} role="tab" aria-selected={k === secIndex} disabled={state === 'soon'}
+                  className={`lp-sec-tab lp-sec-tab--${state}${k === secIndex ? ' lp-sec-tab--on' : ''}`}
+                  onClick={() => setSecPick(p => ({ ...p, [stageIndex]: k }))}>
+                  <small>{isEnglish ? `Section ${k + 1}` : `Section ${k + 1}`}</small>
+                  <b>{isEnglish ? t.title : (t.titleFr || t.title)}</b>
+                  <span>{state === 'soon' ? (isEnglish ? 'Coming soon' : 'Bientôt') : state === 'locked' ? '🔒' : state === 'done' ? `✓ ${done}/${t.lessons.length}` : `${done}/${t.lessons.length}`}</span>
+                </button>
+              );
+            })}
+          </div>
+        )}
+        {cast && currentLanguageId && sec.lessons.length ? (
+          <VillageStreet key={sec.id} languageId={currentLanguageId} cast={cast} lessons={sec.lessons} isEnglish={isEnglish}
+            isLessonCompleted={isLessonCompleted} isLessonUnlocked={isLessonUnlocked} onStart={start} onBonusXp={onBonusXp}
+            onOpenAlbum={() => setSheet('album')} onOpenQuests={() => setSheet('quests')} stageIndex={(stageIndex + secIndex * 3) % 7} />
+        ) : plainPath(sec.lessons, accent, isRealStage)}
+      </div>
+    );
+  };
+
   const NAV_ITEMS = [
     { key: 'learn',       icon: <Home className="w-5 h-5" />,        label: isEnglish ? 'Learn'        : 'Apprendre'   },
-    { key: 'leaderboard', icon: <TrophyIcon className="w-5 h-5" />,  label: isEnglish ? 'Leaderboards' : 'Classements'  },
     { key: 'quests',      icon: <Star className="w-5 h-5" />,        label: isEnglish ? 'Quests'       : 'Quêtes'       },
-    { key: 'shop',        icon: <Store className="w-5 h-5" />,       label: isEnglish ? 'Shop'         : 'Boutique'     },
-    { key: 'profile',     icon: <User className="w-5 h-5" />,        label: isEnglish ? 'Profile'      : 'Profil'       },
-  ] as const;
+    ...(onOpenLive ? [{ key: 'live', icon: <ChefHat className="w-5 h-5" />, label: 'Live' }] : []),
+    { key: 'world',       icon: <Globe className="w-5 h-5" />,       label: isEnglish ? 'World'        : 'Monde'        },
+    { key: 'profile',     icon: <User className="w-5 h-5" />,        label: isEnglish ? 'Profile'  : 'Profil'       },
+  ];
 
   if (!stages || stages.length === 0) {
     return (
       <div style={{ minHeight:'100svh', display:'flex', alignItems:'center', justifyContent:'center', background:'#111' }}>
         <div style={{ textAlign:'center' }}>
           <div style={{ fontSize:'4rem' }}>📚</div>
-          <p style={{ color:'#2dc653', fontFamily:'Nunito, sans-serif', fontSize:'1.2rem', marginTop:16 }}>
+          <p style={{ color:'#2dc653', fontFamily: 'inherit', fontSize:'1.2rem', marginTop:16 }}>
             {isEnglish ? 'Lessons Coming Soon!' : 'Leçons à venir!'}
           </p>
         </div>
@@ -183,7 +278,6 @@ export function LearningPath({
 
   return (
     <div className="lp-shell">
-      <RainCanvas intensity="heavy" />
 
       {/* ═══════════════════════════════════
           LEFT SIDEBAR
@@ -191,19 +285,19 @@ export function LearningPath({
       <nav className="lp-sidebar">
         {/* Logo + brand */}
         <div className="lp-logo-wrap">
-          <div className="lp-mascot-anim" title="Afroslang">
+          <div className="lp-mascot-anim" title="54ling">
             {logoError ? (
               <span style={{ fontSize: 32 }}>🐦</span>
             ) : (
               <img
                 src="/Afroslang.png"
-                alt="Afroslang"
+                alt="54ling"
                 onError={() => setLogoError(true)}
               />
             )}
           </div>
           <div className="lp-logo-text">
-            <span className="lp-logo-title">Afroslang</span>
+            <span className="lp-logo-title">54ling</span>
             <span className="lp-logo-sub">
               Learn{langNameBase}
               {langNameQualifier && (
@@ -254,6 +348,18 @@ export function LearningPath({
             </div>
           </div>
 
+          {world && (
+            <div className="lp-view-toggle" role="tablist">
+              <button role="tab" aria-selected={view === 'world'} className={view === 'world' ? 'is-on' : ''} onClick={() => chooseView('world')}>
+                🏘️ {isEnglish ? 'World' : 'Monde'}
+              </button>
+              <button role="tab" aria-selected={view === 'path'} className={view === 'path' ? 'is-on' : ''} onClick={() => chooseView('path')}>
+                ☰ {isEnglish ? 'Path' : 'Parcours'}
+              </button>
+            </div>
+          )}
+
+
           {/* Stats */}
           <div className="lp-topbar-stats">
             <div className="lp-stat lp-stat--fire">
@@ -264,19 +370,34 @@ export function LearningPath({
               <span>⭐</span>
               <span>{progress.xp ?? 0}</span>
             </div>
-            <div className="lp-stat lp-stat--gem">
-              <SandbitsIcon size={18} />
-              <span>{userData?.sandbits ?? 0}</span>
-            </div>
-            <div className="lp-stat lp-stat--heart">
-              <span>❤️</span>
-              <span>{userData?.subscription?.active ? '∞' : progress.hearts}</span>
-            </div>
           </div>
         </header>
 
         {/* Lesson path */}
         <main className="lp-main" ref={mainRef}>
+          {showWorld && currentLanguageId === 'igbo' && (
+            <div className="lp-art-row">
+              <div className="lp-view-toggle lp-art-toggle" role="tablist" aria-label={isEnglish ? 'Art style' : 'Style des images'}>
+                <button role="tab" aria-selected={art === 'pixel'} className={art === 'pixel' ? 'is-on' : ''} onClick={() => art !== 'pixel' && setArtStyle('pixel')}>
+                  👾 {isEnglish ? 'Pixel' : 'Pixel'}
+                </button>
+                <button role="tab" aria-selected={art === '3d'} className={art === '3d' ? 'is-on' : ''} onClick={() => art !== '3d' && setArtStyle('3d')}>
+                  🧊 3D
+                </button>
+              </div>
+            </div>
+          )}
+          {showWorld && world ? (
+            <WorldScene
+              world={world}
+              stages={stages}
+              isEnglish={isEnglish}
+              isLessonCompleted={isLessonCompleted}
+              isLessonUnlocked={isLessonUnlocked}
+              onStartLesson={startLessonWithTwentyQuestions}
+              renderStage={(i, start) => (castFor(currentLanguageId, i) ? <div className="lp-sections-world">{sectionView(i, start)}</div> : null)}
+            />
+          ) : (
           <div className="lp-path-col">
 
             {Array.from({ length: 7 }).map((_, stageIndex) => {
@@ -284,7 +405,6 @@ export function LearningPath({
               const stageTitle = isEnglish ? stage.title : (stage.titleFr || stage.title);
               const accent = STAGE_COLORS[stageIndex] ?? '#2dc653';
               const lessons = stage.lessons || [];
-              const isRealStage = stageIndex < stages.length;
 
               return (
                 <div key={stage.id} className="lp-stage-block">
@@ -294,8 +414,8 @@ export function LearningPath({
                     <div className="lp-banner-left">
                       <small>
                         {isEnglish
-                          ? `SECTION 1, UNIT ${stageIndex + 1}`
-                          : `SECTION 1, UNITÉ ${stageIndex + 1}`}
+                          ? `STAGE ${stageIndex + 1}`
+                          : `ÉTAPE ${stageIndex + 1}`}
                       </small>
                       <h2>{stageTitle}</h2>
                     </div>
@@ -321,82 +441,23 @@ export function LearningPath({
                     </div>
                   )}
 
-                  {/* Zigzag path nodes */}
-                  <div className="lp-path">
-                    {Array.from({ length: 7 }).map((_, slotIndex) => {
-                      const lesson = lessons[slotIndex];
-                      const isReal = !!lesson && isRealStage;
-                      const completed = isReal && isLessonCompleted(lesson.id);
-                      const unlocked = isReal && isLessonUnlocked(lesson);
-                      const isFirstActive = isReal && lesson.id === firstActiveLessonId;
-                      const heartsBlocked = progress.hearts === 0 && !isGuest && !userData?.subscription?.active;
-
-                      const isSpecialChest = slotIndex === CHEST_SLOT;
-                      const isSpecialTrophy = slotIndex === TROPHY_SLOT;
-
-                      let nodeState: 'active' | 'done' | 'locked' | 'soon' = 'soon';
-                      if (!isReal) nodeState = 'soon';
-                      else if (completed) nodeState = 'done';
-                      else if (unlocked && !heartsBlocked) nodeState = 'active';
-                      else nodeState = 'locked';
-
-                      let nodeIcon = '⭐';
-                      if (isSpecialChest) nodeIcon = nodeState === 'done' ? '🎁' : '🎁';
-                      else if (isSpecialTrophy) nodeIcon = nodeState === 'done' ? '🏆' : '🏆';
-                      else if (nodeState === 'done') nodeIcon = '✅';
-                      else if (nodeState === 'locked') nodeIcon = '🔒';
-                      else if (nodeState === 'soon') nodeIcon = '⏳';
-
-                      const offset = NODE_OFFSETS[slotIndex] ?? 'none';
-                      const title = isReal
-                        ? (isEnglish ? lesson.title : (lesson.titleFr || lesson.title))
-                        : (isEnglish ? `Lesson ${slotIndex + 1}` : `Leçon ${slotIndex + 1}`);
-
-                      return (
-                        <div key={slotIndex} className="lp-node-row">
-                          {/* Connector from previous node */}
-                          {slotIndex > 0 && (
-                            <div className={`lp-connector lp-connector--${offset === 'none' ? 'straight' : offset}`} />
-                          )}
-
-                          <div className={`lp-node-wrap lp-node-offset--${offset}`}>
-                            {/* START badge on first active node */}
-                            {isFirstActive && (
-                              <div className="lp-start-badge">
-                                {isEnglish ? 'START' : 'DÉBUT'}
-                              </div>
-                            )}
-
-                            <button
-                              className={`lp-node lp-node--${nodeState}${isSpecialChest || isSpecialTrophy ? ' lp-node--special' : ''}`}
-                              style={{ '--node-accent': accent } as React.CSSProperties}
-                              disabled={nodeState === 'locked' || nodeState === 'soon'}
-                              onClick={() => {
-                                if (isReal && unlocked && !heartsBlocked) {
-                                  startLessonWithTwentyQuestions(lesson);
-                                }
-                              }}
-                              title={title}
-                              aria-label={`${title} — ${nodeState}`}
-                            >
-                              <span className="lp-node-icon">{nodeIcon}</span>
-                            </button>
-
-                            {/* Tooltip label below node */}
-                            <div className="lp-node-label">{title}</div>
-                          </div>
-                        </div>
-                      );
-                    })}
-                  </div>
+                  {sectionView(stageIndex, startLessonWithTwentyQuestions)}
                 </div>
               );
             })}
 
           </div>
+          )}
         </main>
       </div>
 
+
+      {sheet === 'quests' && currentLanguageId && (
+        <QuestsSheet languageId={currentLanguageId} en={isEnglish} streak={progress.streak ?? 0} onClose={() => setSheet(null)} onBonusXp={onBonusXp} />
+      )}
+      {sheet === 'album' && currentLanguageId && (
+        <AlbumSheet languageId={currentLanguageId} en={isEnglish} onClose={() => setSheet(null)} />
+      )}
 
       {/* ═══════════════════════════════════
           MOBILE BOTTOM NAV

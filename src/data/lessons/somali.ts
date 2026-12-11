@@ -88,8 +88,8 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "Excuse me" in Somali',
         questionFr: 'Tapez "Excusez-moi" en Somali',
-        correctAnswer: 'Raali ahaan',
-        correctAnswerFr: 'Raali ahaan'
+        correctAnswer: 'Iga raali ahow',
+        correctAnswerFr: 'Iga raali ahow'
       },
       {
         id: 'so-v1-1-10',
@@ -105,35 +105,35 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "Nice to meet you" in Somali?',
         questionFr: 'Comment dit-on "Ravi de vous rencontrer" en Somali?',
-        correctAnswer: 'Kulanka ayaa farxad leh',
-        correctAnswerFr: 'Kulanka ayaa farxad leh',
-        options: ['Kulanka ayaa farxad leh', 'Sidee tahay?', 'Salaan', 'Nabadgelyo']
+        correctAnswer: 'Waan ku faraxsanahay inaan ku barto',
+        correctAnswerFr: 'Waan ku faraxsanahay inaan ku barto',
+        options: ['Waan ku faraxsanahay inaan ku barto', 'Sidee tahay?', 'Salaan', 'Nabadgelyo']
       },
       {
         id: 'so-v1-1-12',
         type: 'type-answer',
         question: 'Type "See you later" in Somali',
         questionFr: 'Tapez "À bientôt" en Somali',
-        correctAnswer: 'Markale',
-        correctAnswerFr: 'Markale'
+        correctAnswer: 'Is arag dambe',
+        correctAnswerFr: 'Is arag dambe'
       },
       {
         id: 'so-v1-1-13',
         type: 'multiple-choice',
         question: 'What is "You\'re welcome" in Somali?',
         questionFr: 'Comment dit-on "De rien" en Somali?',
-        correctAnswer: 'Mahadsanid',
-        correctAnswerFr: 'Mahadsanid',
-        options: ['Mahadsanid', 'Fadlan', 'Raali ahaan', 'Salaan']
+        correctAnswer: 'Adiga ayaa mudan',
+        correctAnswerFr: 'Adiga ayaa mudan',
+        options: ['Adiga ayaa mudan', 'Fadlan', 'Raali ahaan', 'Salaan']
       },
       {
         id: 'so-v1-1-14',
         type: 'multiple-choice',
         question: 'How do you say "Good evening" in Somali?',
         questionFr: 'Comment dit-on "Bonsoir" en Somali?',
-        correctAnswer: 'Galab wanaagsan',
-        correctAnswerFr: 'Galab wanaagsan',
-        options: ['Galab wanaagsan', 'Subax wanaagsan', 'Habeen wanaagsan', 'Salaan']
+        correctAnswer: 'Fiid wanaagsan',
+        correctAnswerFr: 'Fiid wanaagsan',
+        options: ['Fiid wanaagsan', 'Subax wanaagsan', 'Habeen wanaagsan', 'Salaan']
       },
       {
         id: 'so-v1-1-15',
@@ -183,9 +183,9 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "I don\'t know" in Somali?',
         questionFr: 'Comment dit-on "Je ne sais pas" en Somali?',
-        correctAnswer: 'Ma ogi',
-        correctAnswerFr: 'Ma ogi',
-        options: ['Ma ogi', 'Mahadsanid', 'Nabadgelyo', 'Raali ahaan']
+        correctAnswer: 'Ma aqaan',
+        correctAnswerFr: 'Ma aqaan',
+        options: ['Ma aqaan', 'Mahadsanid', 'Nabadgelyo', 'Raali ahaan']
       }
     ]
   },
@@ -323,9 +323,9 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "Of course" in Somali?',
         questionFr: 'Comment dit-on "Bien sûr" en Somali?',
-        correctAnswer: 'Haa',
-        correctAnswerFr: 'Haa',
-        options: ['Haa', 'Maya', 'Mahadsanid', 'Fadlan']
+        correctAnswer: 'Hubaal',
+        correctAnswerFr: 'Hubaal',
+        options: ['Hubaal', 'Maya', 'Mahadsanid', 'Fadlan']
       },
       {
         id: 'so-v1-2-16',
@@ -500,17 +500,18 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "brother" in Somali?',
         questionFr: 'Comment dit-on "frère" en Somali?',
-        correctAnswer: 'Walaal',
-        correctAnswerFr: 'Walaal',
-        options: ['Walaal', 'Aabo', 'Hooyo', 'Qoys']
+        correctAnswer: 'Walaalka',
+        acceptedAnswers: ['Walaal'],
+        correctAnswerFr: 'Walaalka',
+        options: ['Walaalka', 'Aabo', 'Hooyo', 'Qoys']
       },
       {
         id: 'so-v1-3-15',
         type: 'type-answer',
         question: 'Type "sister" in Somali',
         questionFr: 'Tapez "sœur" en Somali',
-        correctAnswer: 'Walaal',
-        correctAnswerFr: 'Walaal'
+        correctAnswer: 'Walaasha',
+        correctAnswerFr: 'Walaasha'
       },
       {
         id: 'so-v1-3-16',
@@ -617,8 +618,9 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "old" in Somali',
         questionFr: 'Tapez "vieux" en Somali',
-        correctAnswer: 'Qadiim',
-        correctAnswerFr: 'Qadiim'
+        correctAnswer: 'Duug',
+        acceptedAnswers: ['Qadiim'],
+        correctAnswerFr: 'Duug'
       },
       {
         id: 'so-v1-4-7',
@@ -651,9 +653,9 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "slow" in Somali?',
         questionFr: 'Comment dit-on "lent" en Somali?',
-        correctAnswer: 'Gaagaaban',
-        correctAnswerFr: 'Gaagaaban',
-        options: ['Gaagaaban', 'Dhaqso', 'Qabow', 'Kulul']
+        correctAnswer: 'Gaabis',
+        correctAnswerFr: 'Gaabis',
+        options: ['Gaabis', 'Dhaqso', 'Qabow', 'Kulul']
       },
       {
         id: 'so-v1-4-11',
@@ -669,8 +671,8 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "ugly" in Somali',
         questionFr: 'Tapez "laid" en Somali',
-        correctAnswer: 'Qurux la\'aan',
-        correctAnswerFr: 'Qurux la\'aan'
+        correctAnswer: 'Fool xun',
+        correctAnswerFr: 'Fool xun'
       },
       {
         id: 'so-v1-4-13',
@@ -907,8 +909,9 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "purple" in Somali',
         questionFr: 'Tapez "violet" en Somali',
-        correctAnswer: 'Midabka',
-        correctAnswerFr: 'Midabka'
+        correctAnswer: 'Basali',
+        acceptedAnswers: ['Guduud'],
+        correctAnswerFr: 'Basali'
       },
       {
         id: 'so-v1-5-19',
@@ -924,9 +927,9 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "gray" in Somali?',
         questionFr: 'Comment dit-on "gris" en Somali?',
-        correctAnswer: 'Ciro',
-        correctAnswerFr: 'Ciro',
-        options: ['Ciro', 'Bunni', 'Midabka', 'Liimi']
+        correctAnswer: 'Cawl',
+        correctAnswerFr: 'Cawl',
+        options: ['Cawl', 'Bunni', 'Midabka', 'Liimi']
       }
     ]
   }
@@ -962,7 +965,7 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "I am from..." in Somali',
         questionFr: 'Tapez "Je viens de..." en Somali',
-        correctAnswer: 'Waxaan ahay...'
+        correctAnswer: 'Waxaan ka imid...'
       },
       {
         id: 'so-s1-6-4',
@@ -1026,7 +1029,7 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "I am from..." in Somali (the phrase, not a specific place)',
         questionFr: 'Tapez "Je suis de..." en Somali (la phrase, pas un lieu précis)',
-        correctAnswer: 'Waxaan ahay...'
+        correctAnswer: 'Waxaan ka imid...'
       },
       {
         id: 'so-s1-6-12',
@@ -1065,8 +1068,8 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'Which phrase means "I am from Somalia"?',
         questionFr: 'Quelle phrase signifie "Je viens de Somalie"?',
-        correctAnswer: 'Waxaan ahay Soomaaliya',
-        options: ['Waxaan ahay Soomaaliya', 'Magacaygu waa Soomaaliya', 'Ku soo dhawoow Soomaaliya', 'Imisa jir Soomaaliya?']
+        correctAnswer: 'Waxaan ka imid Soomaaliya',
+        options: ['Waxaan ka imid Soomaaliya', 'Magacaygu waa Soomaaliya', 'Ku soo dhawoow Soomaaliya', 'Imisa jir Soomaaliya?']
       },
       {
         id: 'so-s1-6-17',
@@ -1196,8 +1199,8 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'Which phrase is used in the evening?',
         questionFr: 'Quelle phrase utilise-t-on le soir?',
-        correctAnswer: 'Galabnimo wanaagsan',
-        options: ['Galabnimo wanaagsan', 'Subax wanaagsan', 'Nabad gelyo', 'Inshallah']
+        correctAnswer: 'Fiid wanaagsan',
+        options: ['Fiid wanaagsan', 'Subax wanaagsan', 'Nabad gelyo', 'Inshallah']
       },
       {
         id: 'so-s1-7-12',
@@ -1424,7 +1427,7 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "I thank you" in Somali',
         questionFr: 'Tapez "Je vous remercie" en Somali',
-        correctAnswer: 'Waad ku mahadsan tahay'
+        correctAnswer: 'Waan kuu mahadcelinayaa'
       },
       {
         id: 'so-s2-1-19',
@@ -1464,8 +1467,8 @@ export const somaliLessons: Lesson[] = [
       {
         id: 'so-s2-2-2',
         type: 'multiple-choice',
-        question: 'What does "Waa xun tahay" mean?',
-        questionFr: 'Que signifie "Waa xun tahay"?',
+        question: 'What does "Waan ka xumahay" mean?',
+        questionFr: 'Que signifie "Waan ka xumahay"?',
         correctAnswer: 'I\'m sorry',
         options: ['I\'m sorry', 'Forgive me', 'No problem', 'You are forgiven']
       },
@@ -1479,8 +1482,8 @@ export const somaliLessons: Lesson[] = [
       {
         id: 'so-s2-2-4',
         type: 'multiple-choice',
-        question: '"Adaa cafis leh" means:',
-        questionFr: '"Adaa cafis leh" signifie:',
+        question: '"Waan ku cafiyay" means:',
+        questionFr: '"Waan ku cafiyay" signifie:',
         correctAnswer: 'You are forgiven',
         options: ['You are forgiven', 'I\'m sorry', 'No problem', 'Forgive me']
       },
@@ -1506,7 +1509,7 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "I\'m sorry" in Somali',
         questionFr: 'Tapez "Je suis désolé" en Somali',
-        correctAnswer: 'Waa xun tahay'
+        correctAnswer: 'Waan ka xumahay'
       },
       {
         id: 'so-s2-2-8',
@@ -1530,7 +1533,7 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "You are forgiven" in Somali',
         questionFr: 'Tapez "Tu es pardonné" en Somali',
-        correctAnswer: 'Adaa cafis leh'
+        correctAnswer: 'Waan ku cafiyay'
       },
       {
         id: 'so-s2-2-11',
@@ -1545,8 +1548,8 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'To tell someone "no problem" in Somali you say:',
         questionFr: 'Pour dire "pas de problème" en Somali on dit:',
-        correctAnswer: 'Maxaa dhacay?',
-        options: ['Maxaa dhacay?', 'Raali ka ahow', 'Waa xun tahay', 'Raali ma ahid?']
+        correctAnswer: 'Dhib ma leh',
+        options: ['Dhib ma leh', 'Raali ka ahow', 'Waa xun tahay', 'Raali ma ahid?']
       },
       {
         id: 'so-s2-2-13',
@@ -1567,8 +1570,8 @@ export const somaliLessons: Lesson[] = [
       {
         id: 'so-s2-2-15',
         type: 'multiple-choice',
-        question: '"Waa xun tahay" is most similar in meaning to:',
-        questionFr: '"Waa xun tahay" est le plus proche en sens de:',
+        question: '"Waan ka xumahay" is most similar in meaning to:',
+        questionFr: '"Waan ka xumahay" est le plus proche en sens de:',
         correctAnswer: 'I am sorry',
         options: ['I am sorry', 'No problem', 'You are forgiven', 'Excuse me please']
       },
@@ -1577,8 +1580,8 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'Which phrase forgives the person who apologized?',
         questionFr: 'Quelle phrase pardonne la personne qui s\'est excusée?',
-        correctAnswer: 'Adaa cafis leh',
-        options: ['Adaa cafis leh', 'Raali ka ahow', 'Waa xun tahay', 'Maxaa dhacay?']
+        correctAnswer: 'Waan ku cafiyay',
+        options: ['Waan ku cafiyay', 'Raali ka ahow', 'Waa xun tahay', 'Maxaa dhacay?']
       },
       {
         id: 'so-s2-2-17',
@@ -1594,7 +1597,7 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "No problem" in Somali (the expression used as a response to apologies)',
         questionFr: 'Tapez "Pas de problème" en Somali (l\'expression utilisée en réponse aux excuses)',
-        correctAnswer: 'Maxaa dhacay?'
+        correctAnswer: 'Dhib ma leh'
       },
       {
         id: 'so-s2-2-19',
@@ -1668,15 +1671,15 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "I agree" in Somali?',
         questionFr: 'Comment dit-on "Je suis d\'accord" en Somali?',
-        correctAnswer: 'Waan ku raacaanaa',
-        options: ['Waan ku raacaanaa', 'Kaama raacin', 'Haa', 'Laga yaabo']
+        correctAnswer: 'Waan kugu raacsanahay',
+        options: ['Waan kugu raacsanahay', 'Kaama raacin', 'Haa', 'Laga yaabo']
       },
       {
         id: 'so-s2-3-7',
         type: 'type-answer',
         question: 'Type "I disagree" in Somali',
         questionFr: 'Tapez "Je ne suis pas d\'accord" en Somali',
-        correctAnswer: 'Kaama raacin'
+        correctAnswer: 'Kuma raacsani'
       },
       {
         id: 'so-s2-3-8',
@@ -1715,8 +1718,8 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'If you want to politely disagree you say:',
         questionFr: 'Si vous voulez poliment ne pas être d\'accord vous dites:',
-        correctAnswer: 'Kaama raacin',
-        options: ['Kaama raacin', 'Waan ku raacaanaa', 'Haa', 'Hubaal']
+        correctAnswer: 'Kuma raacsani',
+        options: ['Kuma raacsani', 'Waan ku raacaanaa', 'Haa', 'Hubaal']
       },
       {
         id: 'so-s2-3-13',
@@ -1779,7 +1782,7 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "I agree" in Somali',
         questionFr: 'Tapez "Je suis d\'accord" en Somali',
-        correctAnswer: 'Waan ku raacaanaa'
+        correctAnswer: 'Waan kugu raacsanahay'
       }
     ]
   },
@@ -1819,8 +1822,8 @@ export const somaliLessons: Lesson[] = [
       {
         id: 'so-s2-4-4',
         type: 'multiple-choice',
-        question: '"Cunto cunso" means:',
-        questionFr: '"Cunto cunso" signifie:',
+        question: '"Fadlan wax cun" means:',
+        questionFr: '"Fadlan wax cun" signifie:',
         correctAnswer: 'Please eat',
         options: ['Please eat', 'Come in', 'Sit down', 'Welcome']
       },
@@ -1846,7 +1849,7 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "Please eat" in Somali',
         questionFr: 'Tapez "Mangez s\'il vous plaît" en Somali',
-        correctAnswer: 'Cunto cunso'
+        correctAnswer: 'Fadlan wax cun'
       },
       {
         id: 'so-s2-4-8',
@@ -1941,8 +1944,8 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'After welcoming guests and seating them, you offer food by saying:',
         questionFr: 'Après avoir accueilli les invités et les avoir assis vous leur offrez à manger en disant:',
-        correctAnswer: 'Cunto cunso',
-        options: ['Cunto cunso', 'Soo gal', 'Fariiso', 'Nabadgelyo']
+        correctAnswer: 'Fadlan wax cun',
+        options: ['Fadlan wax cun', 'Soo gal', 'Fariiso', 'Nabadgelyo']
       },
       {
         id: 'so-s2-4-20',
@@ -1989,8 +1992,8 @@ export const somaliLessons: Lesson[] = [
       {
         id: 'so-s2-5-4',
         type: 'multiple-choice',
-        question: '"Fadlan iiga caawiyo" means:',
-        questionFr: '"Fadlan iiga caawiyo" signifie:',
+        question: '"Fadlan i caawi" means:',
+        questionFr: '"Fadlan i caawi" signifie:',
         correctAnswer: 'Please help me',
         options: ['Please help me', 'I want', 'I need', 'I am looking for']
       },
@@ -2055,8 +2058,8 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'Which phrase asks for assistance?',
         questionFr: 'Quelle phrase demande de l\'aide?',
-        correctAnswer: 'Fadlan iiga caawiyo',
-        options: ['Fadlan iiga caawiyo', 'Waxaan rabaa', 'Ma awoodaa?', 'Waxaan raadinayaa']
+        correctAnswer: 'Fadlan i caawi',
+        options: ['Fadlan i caawi', 'Waxaan rabaa', 'Ma awoodaa?', 'Waxaan raadinayaa']
       },
       {
         id: 'so-s2-5-13',
@@ -2072,7 +2075,7 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "Please help me" in Somali',
         questionFr: 'Tapez "Aidez-moi s\'il vous plaît" en Somali',
-        correctAnswer: 'Fadlan iiga caawiyo'
+        correctAnswer: 'Fadlan i caawi'
       },
       {
         id: 'so-s2-5-15',
@@ -2154,7 +2157,7 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "You are very smart" in Somali',
         questionFr: 'Tapez "Vous êtes très intelligent" en Somali',
-        correctAnswer: 'Aad ayaad u caqoon tahay'
+        correctAnswer: 'Aad ayaad u caqli badan tahay'
       },
       {
         id: 'so-s2-6-4',
@@ -2178,15 +2181,15 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "It is good" in Somali?',
         questionFr: 'Comment dit-on "C\'est bien" en Somali?',
-        correctAnswer: 'Waa fiican tahay',
-        options: ['Waa fiican tahay', 'Waa xun tahay', 'Aad baan ugu faraxsanahay', 'Si fiican ayaad u samaaysay']
+        correctAnswer: 'Waa fiican yahay',
+        options: ['Waa fiican yahay', 'Waa xun tahay', 'Aad baan ugu faraxsanahay', 'Si fiican ayaad u samaaysay']
       },
       {
         id: 'so-s2-6-7',
         type: 'type-answer',
         question: 'Type "You are beautiful" in Somali',
         questionFr: 'Tapez "Tu es beau/belle" en Somali',
-        correctAnswer: 'Waa qurux badan tahay'
+        correctAnswer: 'Waad qurux badan tahay'
       },
       {
         id: 'so-s2-6-8',
@@ -2210,15 +2213,15 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "Well done" in Somali',
         questionFr: 'Tapez "Bien fait" en Somali',
-        correctAnswer: 'Si fiican ayaad u samaaysay'
+        correctAnswer: 'Si fiican ayaad u samaysay'
       },
       {
         id: 'so-s2-6-11',
         type: 'multiple-choice',
         question: 'To praise someone\'s work you say:',
         questionFr: 'Pour féliciter quelqu\'un pour son travail vous dites:',
-        correctAnswer: 'Si fiican ayaad u samaaysay',
-        options: ['Si fiican ayaad u samaaysay', 'Waa qurux badan tahay', 'Aad baan ugu faraxsanahay', 'Raali ka ahow']
+        correctAnswer: 'Si fiican ayaad u samaysay',
+        options: ['Si fiican ayaad u samaysay', 'Waa qurux badan tahay', 'Aad baan ugu faraxsanahay', 'Raali ka ahow']
       },
       {
         id: 'so-s2-6-12',
@@ -2249,16 +2252,16 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'Which phrase is a compliment about appearance?',
         questionFr: 'Quelle phrase est un compliment sur l\'apparence?',
-        correctAnswer: 'Waa qurux badan tahay',
-        options: ['Waa qurux badan tahay', 'Si fiican ayaad u samaaysay', 'Aad baan ugu faraxsanahay', 'Waa fiican tahay']
+        correctAnswer: 'Waad qurux badan tahay',
+        options: ['Waad qurux badan tahay', 'Si fiican ayaad u samaaysay', 'Aad baan ugu faraxsanahay', 'Waa fiican tahay']
       },
       {
         id: 'so-s2-6-16',
         type: 'multiple-choice',
         question: 'Which phrase is a compliment about intelligence?',
         questionFr: 'Quelle phrase est un compliment sur l\'intelligence?',
-        correctAnswer: 'Aad ayaad u caqoon tahay',
-        options: ['Aad ayaad u caqoon tahay', 'Waa qurux badan tahay', 'Si fiican ayaad u samaaysay', 'Aad baan ugu faraxsanahay']
+        correctAnswer: 'Aad ayaad u caqli badan tahay',
+        options: ['Aad ayaad u caqli badan tahay', 'Waa qurux badan tahay', 'Si fiican ayaad u samaaysay', 'Aad baan ugu faraxsanahay']
       },
       {
         id: 'so-s2-6-17',
@@ -2274,13 +2277,13 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "It is good" in Somali',
         questionFr: 'Tapez "C\'est bien" en Somali',
-        correctAnswer: 'Waa fiican tahay'
+        correctAnswer: 'Waa fiican yahay'
       },
       {
         id: 'so-s2-6-19',
         type: 'multiple-choice',
-        question: '"Caqoon" in Somali refers to:',
-        questionFr: '"Caqoon" en Somali fait référence à:',
+        question: '"Caqli" in Somali refers to:',
+        questionFr: '"Caqli" en Somali fait référence à:',
         correctAnswer: 'Being smart/wise',
         options: ['Being smart/wise', 'Being beautiful', 'Being happy', 'Being kind']
       },
@@ -2289,7 +2292,7 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "You are very smart" in Somali',
         questionFr: 'Tapez "Vous êtes très intelligent" en Somali',
-        correctAnswer: 'Aad ayaad u caqoon tahay'
+        correctAnswer: 'Aad ayaad u caqli badan tahay'
       }
     ]
   },
@@ -2361,8 +2364,8 @@ export const somaliLessons: Lesson[] = [
       {
         id: 'so-s2-7-8',
         type: 'multiple-choice',
-        question: '"Adaa cafis leh" is used to say:',
-        questionFr: '"Adaa cafis leh" est utilisé pour dire:',
+        question: '"Waan ku cafiyay" is used to say:',
+        questionFr: '"Waan ku cafiyay" est utilisé pour dire:',
         correctAnswer: 'You are forgiven',
         options: ['You are forgiven', 'Please help me', 'I agree', 'Come in']
       },
@@ -2380,8 +2383,8 @@ export const somaliLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'Which phrase means "Please help me"?',
         questionFr: 'Quelle phrase signifie "Aidez-moi s\'il vous plaît"?',
-        correctAnswer: 'Fadlan iiga caawiyo',
-        options: ['Fadlan iiga caawiyo', 'Ma awoodaa?', 'Waxaan raadinayaa', 'Soo gal']
+        correctAnswer: 'Fadlan i caawi',
+        options: ['Fadlan i caawi', 'Ma awoodaa?', 'Waxaan raadinayaa', 'Soo gal']
       },
       {
         id: 'so-s2-7-11',
@@ -2412,7 +2415,7 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "Well done" in Somali',
         questionFr: 'Tapez "Bien fait" en Somali',
-        correctAnswer: 'Si fiican ayaad u samaaysay'
+        correctAnswer: 'Si fiican ayaad u samaysay'
       },
       {
         id: 'so-s2-7-15',
@@ -2444,13 +2447,13 @@ export const somaliLessons: Lesson[] = [
         type: 'type-answer',
         question: 'Type "I disagree" in Somali',
         questionFr: 'Tapez "Je ne suis pas d\'accord" en Somali',
-        correctAnswer: 'Kaama raacin'
+        correctAnswer: 'Kuma raacsani'
       },
       {
         id: 'so-s2-7-19',
         type: 'multiple-choice',
-        question: '"Cunto cunso" is said by a Somali host to:',
-        questionFr: '"Cunto cunso" est dit par un hôte Somali pour:',
+        question: '"Fadlan wax cun" is said by a Somali host to:',
+        questionFr: '"Fadlan wax cun" est dit par un hôte Somali pour:',
         correctAnswer: 'Invite guests to eat',
         options: ['Invite guests to eat', 'Ask guests to leave', 'Greet guests at the door', 'Apologize to guests']
       },

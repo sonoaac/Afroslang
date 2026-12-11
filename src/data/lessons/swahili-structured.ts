@@ -403,7 +403,8 @@ export const swahiliStages: Stage[] = [
             type: 'type-answer',
             question: 'Type "I am happy" in Swahili (Hint: furaha = happy)',
             questionFr: 'Tapez "Je suis content" en Swahili (Indice: furaha = content)',
-            correctAnswer: 'Mimi ni furaha'
+            correctAnswer: 'Nina furaha',
+        acceptedAnswers: ['Nimefurahi']
           },
           {
             id: 'sw-1-5-3',
@@ -462,7 +463,8 @@ export const swahiliStages: Stage[] = [
             type: 'type-answer',
             question: 'Type "How are you?" in Swahili',
             questionFr: 'Tapez "Comment allez-vous?" en Swahili',
-            correctAnswer: 'Habari yako'
+            correctAnswer: 'Habari yako',
+        acceptedAnswers: ['Habari gani', 'Hujambo']
           },
           {
             id: 'sw-1-5-10',

@@ -64,7 +64,7 @@ export const hausaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "Good evening" in Hausa',
         questionFr: 'Tapez "Bonsoir" en Hausa',
-        correctAnswer: 'Barka da rana'
+        correctAnswer: 'Barka da yamma'
       },
       {
         id: 'ha-v8',
@@ -133,7 +133,7 @@ export const hausaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "Excuse me" in Hausa',
         questionFr: 'Tapez "Excusez-moi" en Hausa',
-        correctAnswer: 'Don Allah'
+        correctAnswer: 'Gafara dai'
       },
       {
         id: 'ha-v17',
@@ -222,15 +222,16 @@ export const hausaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "I am from..." in Hausa',
         questionFr: 'Tapez "Je viens de..." en Hausa',
-        correctAnswer: 'Daga...'
+        correctAnswer: 'Daga ... nake',
+        acceptedAnswers: ['Daga...']
       },
       {
         id: 'ha-v27',
         type: 'multiple-choice',
         question: 'How do you say "How old are you?" in Hausa?',
         questionFr: 'Comment dit-on "Quel âge avez-vous?" en Hausa?',
-        correctAnswer: 'Ina shekara?',
-        options: ['Ina shekara?', 'Menene sunanka?', 'Yaya dai?', 'Daga ina kake?']
+        correctAnswer: 'Shekarunka nawa?',
+        options: ['Shekarunka nawa?', 'Menene sunanka?', 'Yaya dai?', 'Daga ina kake?']
       },
       {
         id: 'ha-v28',
@@ -245,15 +246,15 @@ export const hausaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "I am ... years old" in Hausa',
         questionFr: 'Tapez "J\'ai ... ans" en Hausa',
-        correctAnswer: 'Ina shekara...'
+        correctAnswer: 'Shekaruna...'
       },
       {
         id: 'ha-v30',
         type: 'multiple-choice',
         question: 'How do you say "Where do you live?" in Hausa?',
         questionFr: 'Comment dit-on "Où habitez-vous?" en Hausa?',
-        correctAnswer: 'Ina zaune?',
-        options: ['Ina zaune?', 'Daga ina kake?', 'Menene sunanka?', 'Ina shekara?']
+        correctAnswer: 'Ina kake zaune?',
+        options: ['Ina kake zaune?', 'Daga ina kake?', 'Menene sunanka?', 'Ina shekara?']
       },
       {
         id: 'ha-v31',
@@ -515,14 +516,14 @@ export const hausaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "Family" in Hausa?',
         questionFr: 'Comment dit-on "Famille" en Hausa?',
-        correctAnswer: 'Iyalin',
-        options: ['Iyalin', 'Abokai', 'Ma\'aikata', 'Malamai']
+        correctAnswer: 'Iyali',
+        options: ['Iyali', 'Abokai', 'Ma\'aikata', 'Malamai']
       },
       {
         id: 'ha-v62',
         type: 'multiple-choice',
-        question: 'What does "Iyalin" mean?',
-        questionFr: 'Que signifie "Iyalin"?',
+        question: 'What does "Iyali" mean?',
+        questionFr: 'Que signifie "Iyali"?',
         correctAnswer: 'Family',
         options: ['Family', 'Friends', 'Workers', 'Teachers']
       },
@@ -750,8 +751,8 @@ export const hausaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "Family" in Hausa?',
         questionFr: 'Comment dit-on "Famille" en Hausa?',
-        correctAnswer: 'Iyalin',
-        options: ['Iyalin', 'Abokai', 'Ma\'aikata', 'Malamai']
+        correctAnswer: 'Iyali',
+        options: ['Iyali', 'Abokai', 'Ma\'aikata', 'Malamai']
       },
       {
         id: 'ha-v91',
@@ -870,8 +871,9 @@ export const hausaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "I eat" in Hausa?',
         questionFr: 'Comment dit-on "Je mange" en Hausa?',
-        correctAnswer: 'Ina ci',
-        options: ['Ina ci', 'Ina tashi', 'Ina barci', 'Ina tafiya aiki']
+        correctAnswer: 'Ina cin abinci',
+        acceptedAnswers: ['Ina ci'],
+        options: ['Ina cin abinci', 'Ina tashi', 'Ina barci', 'Ina tafiya aiki']
       },
       {
         id: 'ha-v105',
@@ -886,7 +888,8 @@ export const hausaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "I go to work" in Hausa',
         questionFr: 'Tapez "Je vais au travail" en Hausa',
-        correctAnswer: 'Ina tafiya aiki'
+        correctAnswer: 'Ina zuwa aiki',
+        acceptedAnswers: ['Ina tafiya aiki']
       },
       {
         id: 'ha-v107',
@@ -916,14 +919,14 @@ export const hausaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "I cook" in Hausa?',
         questionFr: 'Comment dit-on "Je cuisine" en Hausa?',
-        correctAnswer: 'Ina dafa',
-        options: ['Ina dafa', 'Ina wasa', 'Ina koyo', 'Ina tafiya aiki']
+        correctAnswer: 'Ina dafa abinci',
+        options: ['Ina dafa abinci', 'Ina wasa', 'Ina koyo', 'Ina tafiya aiki']
       },
       {
         id: 'ha-v111',
         type: 'multiple-choice',
-        question: '"Ina dafa" means:',
-        questionFr: '"Ina dafa" signifie:',
+        question: '"Ina dafa abinci" means:',
+        questionFr: '"Ina dafa abinci" signifie:',
         correctAnswer: 'I cook',
         options: ['I cook', 'I play', 'I study', 'I go to work']
       },
@@ -939,14 +942,14 @@ export const hausaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "I wash" in Hausa?',
         questionFr: 'Comment dit-on "Je lave" en Hausa?',
-        correctAnswer: 'Ina wanke',
-        options: ['Ina wanke', 'Ina tsaftace', 'Ina dafa', 'Ina wasa']
+        correctAnswer: 'Ina wanki',
+        options: ['Ina wanki', 'Ina tsaftace', 'Ina dafa', 'Ina wasa']
       },
       {
         id: 'ha-v114',
         type: 'multiple-choice',
-        question: 'What does "Ina wanke" mean?',
-        questionFr: 'Que signifie "Ina wanke"?',
+        question: 'What does "Ina wanki" mean?',
+        questionFr: 'Que signifie "Ina wanki"?',
         correctAnswer: 'I wash',
         options: ['I wash', 'I clean', 'I cook', 'I play']
       },
@@ -1013,14 +1016,14 @@ export const hausaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "I am hungry" in Hausa?',
         questionFr: 'Comment dit-on "J\'ai faim" en Hausa?',
-        correctAnswer: 'Yunwa tana ci ni',
-        options: ['Yunwa tana ci ni', 'Kishirwa tana ci ni', 'Barci yana ci ni', 'Zafi yana ci ni']
+        correctAnswer: 'Ina jin yunwa',
+        options: ['Ina jin yunwa', 'Kishirwa tana ci ni', 'Barci yana ci ni', 'Zafi yana ci ni']
       },
       {
         id: 'ha-v122',
         type: 'multiple-choice',
-        question: 'What does "Yunwa tana ci ni" mean?',
-        questionFr: 'Que signifie "Yunwa tana ci ni"?',
+        question: 'What does "Ina jin yunwa" mean?',
+        questionFr: 'Que signifie "Ina jin yunwa"?',
         correctAnswer: 'I am hungry',
         options: ['I am hungry', 'I am thirsty', 'I am tired', 'I am hot']
       },
@@ -1029,21 +1032,21 @@ export const hausaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "I am thirsty" in Hausa',
         questionFr: 'Tapez "J\'ai soif" en Hausa',
-        correctAnswer: 'Kishirwa tana ci ni'
+        correctAnswer: 'Ina jin ƙishirwa'
       },
       {
         id: 'ha-v124',
         type: 'multiple-choice',
         question: 'How do you say "I am tired" in Hausa?',
         questionFr: 'Comment dit-on "Je suis fatigué" en Hausa?',
-        correctAnswer: 'Gajiya tana ci ni',
-        options: ['Gajiya tana ci ni', 'Yunwa tana ci ni', 'Kishirwa tana ci ni', 'Zafi yana ci ni']
+        correctAnswer: 'Na gaji',
+        options: ['Na gaji', 'Yunwa tana ci ni', 'Kishirwa tana ci ni', 'Zafi yana ci ni']
       },
       {
         id: 'ha-v125',
         type: 'multiple-choice',
-        question: '"Gajiya tana ci ni" means:',
-        questionFr: '"Gajiya tana ci ni" signifie:',
+        question: '"Na gaji" means:',
+        questionFr: '"Na gaji" signifie:',
         correctAnswer: 'I am tired',
         options: ['I am tired', 'I am hungry', 'I am thirsty', 'I am hot']
       },
@@ -1052,21 +1055,21 @@ export const hausaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "I am hot" in Hausa',
         questionFr: 'Tapez "J\'ai chaud" en Hausa',
-        correctAnswer: 'Zafi yana ci ni'
+        correctAnswer: 'Ina jin zafi'
       },
       {
         id: 'ha-v127',
         type: 'multiple-choice',
         question: 'How do you say "I am cold" in Hausa?',
         questionFr: 'Comment dit-on "J\'ai froid" en Hausa?',
-        correctAnswer: 'Sanyi yana ci ni',
-        options: ['Sanyi yana ci ni', 'Zafi yana ci ni', 'Gajiya tana ci ni', 'Yunwa tana ci ni']
+        correctAnswer: 'Ina jin sanyi',
+        options: ['Ina jin sanyi', 'Zafi yana ci ni', 'Gajiya tana ci ni', 'Yunwa tana ci ni']
       },
       {
         id: 'ha-v128',
         type: 'multiple-choice',
-        question: 'What does "Sanyi yana ci ni" mean?',
-        questionFr: 'Que signifie "Sanyi yana ci ni"?',
+        question: 'What does "Ina jin sanyi" mean?',
+        questionFr: 'Que signifie "Ina jin sanyi"?',
         correctAnswer: 'I am cold',
         options: ['I am cold', 'I am hot', 'I am tired', 'I am hungry']
       },
@@ -1151,14 +1154,14 @@ export const hausaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "I am ready" in Hausa?',
         questionFr: 'Comment dit-on "Je suis prêt" en Hausa?',
-        correctAnswer: 'Ina shirye',
-        options: ['Ina shirye', 'Ba ni da aiki', 'Ina aiki', 'Lafiya lau']
+        correctAnswer: 'Na shirya',
+        options: ['Na shirya', 'Ba ni da aiki', 'Ina aiki', 'Lafiya lau']
       },
       {
         id: 'ha-v140',
         type: 'multiple-choice',
-        question: 'What does "Ina shirye" mean?',
-        questionFr: 'Que signifie "Ina shirye"?',
+        question: 'What does "Na shirya" mean?',
+        questionFr: 'Que signifie "Na shirya"?',
         correctAnswer: 'I am ready',
         options: ['I am ready', 'I am free', 'I am busy', 'I am well']
       }
@@ -1274,15 +1277,15 @@ export const hausaLessons: RawLesson[] = [
       { id: 'ha-s2-4-4', type: 'multiple-choice', question: 'How do you say "Come in" in Hausa?', questionFr: 'Comment dit-on "Entrez" en Hausa?', correctAnswer: 'Ka shiga', options: ['Ka shiga', 'Zauna', 'Ka yi ta gida', 'Barka da zuwa'] },
       { id: 'ha-s2-4-5', type: 'multiple-choice', question: 'What does "Zauna" mean?', questionFr: 'Que signifie "Zauna"?', correctAnswer: 'Sit down', options: ['Sit down', 'Come in', 'Go out', 'Stand up'] },
       { id: 'ha-s2-4-6', type: 'type-answer', question: 'Type "Sit down" in Hausa', questionFr: 'Tapez "Assieds-toi" en Hausa', correctAnswer: 'Zauna' },
-      { id: 'ha-s2-4-7', type: 'multiple-choice', question: 'How do you say "Make yourself at home"?', questionFr: 'Comment dit-on "Faites comme chez vous"?', correctAnswer: 'Ka yi ta gida', options: ['Ka yi ta gida', 'Ka shiga', 'Zauna', 'Barka da zuwa'] },
+      { id: 'ha-s2-4-7', type: 'multiple-choice', question: 'How do you say "Make yourself at home"?', questionFr: 'Comment dit-on "Faites comme chez vous"?', correctAnswer: 'Ka saki jiki', options: ['Ka saki jiki', 'Ka shiga', 'Zauna', 'Barka da zuwa'] },
       { id: 'ha-s2-4-8', type: 'multiple-choice', question: '"Kome lafiya?" means:', questionFr: '"Kome lafiya?" signifie:', correctAnswer: 'Is everything alright?', options: ['Is everything alright?', 'Come in', 'Sit down', 'Welcome'] },
       { id: 'ha-s2-4-9', type: 'type-answer', question: 'Type "Come in" in Hausa', questionFr: 'Tapez "Entrez" en Hausa', correctAnswer: 'Ka shiga' },
-      { id: 'ha-s2-4-10', type: 'multiple-choice', question: '"Ka yi ta gida" means:', questionFr: '"Ka yi ta gida" signifie:', correctAnswer: 'Make yourself at home', options: ['Make yourself at home', 'Sit down', 'Come in', 'Is everything alright?'] },
+      { id: 'ha-s2-4-10', type: 'multiple-choice', question: '"Ka saki jiki" means:', questionFr: '"Ka saki jiki" signifie:', correctAnswer: 'Make yourself at home', options: ['Make yourself at home', 'Sit down', 'Come in', 'Is everything alright?'] },
       { id: 'ha-s2-4-11', type: 'multiple-choice', question: 'What do you say when a guest arrives?', questionFr: 'Que dit-on quand un invité arrive?', correctAnswer: 'Barka da zuwa', options: ['Barka da zuwa', 'Zauna', 'Ka shiga', 'Kome lafiya?'] },
       { id: 'ha-s2-4-12', type: 'type-answer', question: 'Type "Is everything alright?" in Hausa', questionFr: 'Tapez "Tout va bien?" en Hausa', correctAnswer: 'Kome lafiya?' },
       { id: 'ha-s2-4-13', type: 'multiple-choice', question: 'What does "Ka shiga" mean?', questionFr: 'Que signifie "Ka shiga"?', correctAnswer: 'Come in', options: ['Come in', 'Sit down', 'Go out', 'Welcome'] },
       { id: 'ha-s2-4-14', type: 'multiple-choice', question: '"Zauna" is the Hausa word for:', questionFr: '"Zauna" est le mot Hausa pour:', correctAnswer: 'Sit down', options: ['Sit down', 'Come in', 'Stand up', 'Leave'] },
-      { id: 'ha-s2-4-15', type: 'type-answer', question: 'Type "Make yourself at home" in Hausa', questionFr: 'Tapez "Faites comme chez vous" en Hausa', correctAnswer: 'Ka yi ta gida' },
+      { id: 'ha-s2-4-15', type: 'type-answer', question: 'Type "Make yourself at home" in Hausa', questionFr: 'Tapez "Faites comme chez vous" en Hausa', correctAnswer: 'Ka saki jiki' },
       { id: 'ha-s2-4-16', type: 'multiple-choice', question: 'Which phrase warmly greets an arriving guest?', questionFr: 'Quelle expression accueille chaleureusement un invité?', correctAnswer: 'Barka da zuwa', options: ['Barka da zuwa', 'Zauna', 'Kome lafiya?', 'Yi haƙuri'] },
       { id: 'ha-s2-4-17', type: 'type-answer', question: 'Type "Sit down / Have a seat" in Hausa', questionFr: 'Tapez "Assieds-toi / Asseyez-vous" en Hausa', correctAnswer: 'Zauna' },
       { id: 'ha-s2-4-18', type: 'multiple-choice', question: 'What would you say when inviting someone inside?', questionFr: 'Que diriez-vous en invitant quelqu\'un à entrer?', correctAnswer: 'Ka shiga', options: ['Ka shiga', 'Na gode', 'Sai anjima', 'Yi haƙuri'] },
@@ -1311,13 +1314,13 @@ export const hausaLessons: RawLesson[] = [
       { id: 'ha-s2-5-10', type: 'multiple-choice', question: '"Ina so" means:', questionFr: '"Ina so" signifie:', correctAnswer: 'I want / I would like', options: ['I want / I would like', 'I need', 'I have', 'I am looking for'] },
       { id: 'ha-s2-5-11', type: 'multiple-choice', question: 'How do you say "I am looking for..."?', questionFr: 'Comment dit-on "Je cherche..."?', correctAnswer: 'Ina neman...', options: ['Ina neman...', 'Ina so...', 'Ina bukata...', 'Don Allah...'] },
       { id: 'ha-s2-5-12', type: 'type-answer', question: 'Type "I am looking for" in Hausa', questionFr: 'Tapez "Je cherche" en Hausa', correctAnswer: 'Ina neman' },
-      { id: 'ha-s2-5-13', type: 'multiple-choice', question: 'To say "I want water" in Hausa:', questionFr: 'Pour dire "Je veux de l\'eau" en Hausa:', correctAnswer: 'Ina so ruwa', options: ['Ina so ruwa', 'Ina bukata ruwa', 'Don Allah ruwa', 'Na gode ruwa'] },
+      { id: 'ha-s2-5-13', type: 'multiple-choice', question: 'To say "I want water" in Hausa:', questionFr: 'Pour dire "Je veux de l\'eau" en Hausa:', correctAnswer: 'Ina son ruwa', options: ['Ina son ruwa', 'Ina bukata ruwa', 'Don Allah ruwa', 'Na gode ruwa'] },
       { id: 'ha-s2-5-14', type: 'multiple-choice', question: 'What does "Don Allah, ka taimaka" mean?', questionFr: 'Que signifie "Don Allah, ka taimaka"?', correctAnswer: 'Please, help me', options: ['Please, help me', 'Thank you, help', 'Welcome, help me', 'Sorry, help me'] },
       { id: 'ha-s2-5-15', type: 'type-answer', question: 'Type "Please, can you help me?" in Hausa', questionFr: 'Tapez "S\'il vous plaît, peux-tu m\'aider?" en Hausa', correctAnswer: 'Don Allah, zaka iya taimaka min?' },
       { id: 'ha-s2-5-16', type: 'multiple-choice', question: 'Which phrase means "I need"?', questionFr: 'Quelle expression signifie "J\'ai besoin"?', correctAnswer: 'Ina bukata', options: ['Ina bukata', 'Ina so', 'Ina neman', 'Zaka iya?'] },
-      { id: 'ha-s2-5-17', type: 'type-answer', question: 'Type "I want food" in Hausa', questionFr: 'Tapez "Je veux de la nourriture" en Hausa', correctAnswer: 'Ina so abinci' },
+      { id: 'ha-s2-5-17', type: 'type-answer', question: 'Type "I want food" in Hausa', questionFr: 'Tapez "Je veux de la nourriture" en Hausa', correctAnswer: 'Ina son abinci' },
       { id: 'ha-s2-5-18', type: 'multiple-choice', question: '"Yi min" means:', questionFr: '"Yi min" signifie:', correctAnswer: 'Do for me / Give me', options: ['Do for me / Give me', 'Help me', 'Come to me', 'Talk to me'] },
-      { id: 'ha-s2-5-19', type: 'type-answer', question: 'Type "I need water" in Hausa', questionFr: 'Tapez "J\'ai besoin d\'eau" en Hausa', correctAnswer: 'Ina bukata ruwa' },
+      { id: 'ha-s2-5-19', type: 'type-answer', question: 'Type "I need water" in Hausa', questionFr: 'Tapez "J\'ai besoin d\'eau" en Hausa', correctAnswer: 'Ina bukatar ruwa' },
       { id: 'ha-s2-5-20', type: 'multiple-choice', question: 'How do you say "Please give me" in Hausa?', questionFr: 'Comment dit-on "Donne-moi s\'il te plaît" en Hausa?', correctAnswer: 'Don Allah, ba ni', options: ['Don Allah, ba ni', 'Na gode, ba ni', 'Madalla, ba ni', 'Sannu, ba ni'] }
     ]
   },
@@ -1333,12 +1336,12 @@ export const hausaLessons: RawLesson[] = [
       { id: 'ha-s2-6-1', type: 'multiple-choice', question: 'How do you say "Nice / Good" in Hausa?', questionFr: 'Comment dit-on "Bien / Bon" en Hausa?', correctAnswer: 'Da kyau', options: ['Da kyau', 'Madalla', 'Kyau sosai', 'Ina murna'] },
       { id: 'ha-s2-6-2', type: 'multiple-choice', question: 'What does "Madalla" mean?', questionFr: 'Que signifie "Madalla"?', correctAnswer: 'Well done / Excellent', options: ['Well done / Excellent', 'Thank you', 'Please', 'Good'] },
       { id: 'ha-s2-6-3', type: 'type-answer', question: 'Type "Well done" in Hausa', questionFr: 'Tapez "Bravo" en Hausa', correctAnswer: 'Madalla' },
-      { id: 'ha-s2-6-4', type: 'multiple-choice', question: 'How do you say "Very good" in Hausa?', questionFr: 'Comment dit-on "Très bien" en Hausa?', correctAnswer: 'Kyau sosai', options: ['Kyau sosai', 'Da kyau', 'Madalla', 'Ina murna'] },
+      { id: 'ha-s2-6-4', type: 'multiple-choice', question: 'How do you say "Very good" in Hausa?', questionFr: 'Comment dit-on "Très bien" en Hausa?', correctAnswer: 'Da kyau sosai', options: ['Da kyau sosai', 'Da kyau', 'Madalla', 'Ina murna'] },
       { id: 'ha-s2-6-5', type: 'multiple-choice', question: 'What does "Kyakkyawa" mean?', questionFr: 'Que signifie "Kyakkyawa"?', correctAnswer: 'Beautiful (person)', options: ['Beautiful (person)', 'Well done', 'Excellent', 'Good'] },
-      { id: 'ha-s2-6-6', type: 'type-answer', question: 'Type "You did well" in Hausa', questionFr: 'Tapez "Tu as bien fait" en Hausa', correctAnswer: 'Ka yi kyau' },
+      { id: 'ha-s2-6-6', type: 'type-answer', question: 'Type "You did well" in Hausa', questionFr: 'Tapez "Tu as bien fait" en Hausa', correctAnswer: 'Ka yi ƙoƙari' },
       { id: 'ha-s2-6-7', type: 'multiple-choice', question: '"Madalla" is used to express:', questionFr: '"Madalla" est utilisé pour exprimer:', correctAnswer: 'Praise / Excellent work', options: ['Praise / Excellent work', 'Gratitude', 'Apology', 'Greeting'] },
       { id: 'ha-s2-6-8', type: 'multiple-choice', question: 'How do you say "You are smart"?', questionFr: 'Comment dit-on "Tu es intelligent(e)"?', correctAnswer: 'Kana da wayo', options: ['Kana da wayo', 'Ka yi kyau', 'Da kyau', 'Madalla'] },
-      { id: 'ha-s2-6-9', type: 'type-answer', question: 'Type "Very good" in Hausa', questionFr: 'Tapez "Très bien" en Hausa', correctAnswer: 'Kyau sosai' },
+      { id: 'ha-s2-6-9', type: 'type-answer', question: 'Type "Very good" in Hausa', questionFr: 'Tapez "Très bien" en Hausa', correctAnswer: 'Da kyau sosai' },
       { id: 'ha-s2-6-10', type: 'multiple-choice', question: '"Kana da wayo" means:', questionFr: '"Kana da wayo" signifie:', correctAnswer: 'You are smart / clever', options: ['You are smart / clever', 'You did well', 'You are beautiful', 'You are good'] },
       { id: 'ha-s2-6-11', type: 'multiple-choice', question: 'How do you compliment something as "nice"?', questionFr: 'Comment complimenter quelque chose de "bien"?', correctAnswer: 'Da kyau', options: ['Da kyau', 'Madalla', 'Ina murna', 'Kyakkyawa'] },
       { id: 'ha-s2-6-12', type: 'type-answer', question: 'Type "Beautiful" (person) in Hausa', questionFr: 'Tapez "Beau / Belle" (personne) en Hausa', correctAnswer: 'Kyakkyawa' },
@@ -1347,7 +1350,7 @@ export const hausaLessons: RawLesson[] = [
       { id: 'ha-s2-6-15', type: 'type-answer', question: 'Type "I am happy" in Hausa', questionFr: 'Tapez "Je suis heureux" en Hausa', correctAnswer: 'Ina murna' },
       { id: 'ha-s2-6-16', type: 'multiple-choice', question: 'How do you say "Excellent"?', questionFr: 'Comment dit-on "Excellent"?', correctAnswer: 'Madalla', options: ['Madalla', 'Da kyau', 'Kyau sosai', 'Ina murna'] },
       { id: 'ha-s2-6-17', type: 'type-answer', question: 'Type "Good / Nice" in Hausa', questionFr: 'Tapez "Bon / Bien" en Hausa', correctAnswer: 'Da kyau' },
-      { id: 'ha-s2-6-18', type: 'multiple-choice', question: '"Ka yi kyau" means:', questionFr: '"Ka yi kyau" signifie:', correctAnswer: 'You did well', options: ['You did well', 'You are smart', 'You are beautiful', 'You are happy'] },
+      { id: 'ha-s2-6-18', type: 'multiple-choice', question: '"Ka yi ƙoƙari" means:', questionFr: '"Ka yi ƙoƙari" signifie:', correctAnswer: 'You did well', options: ['You did well', 'You are smart', 'You are beautiful', 'You are happy'] },
       { id: 'ha-s2-6-19', type: 'type-answer', question: 'Type "You are smart" in Hausa', questionFr: 'Tapez "Tu es intelligent(e)" en Hausa', correctAnswer: 'Kana da wayo' },
       { id: 'ha-s2-6-20', type: 'multiple-choice', question: 'Which phrase means "You are smart / clever"?', questionFr: 'Quelle expression signifie "Tu es intelligent / habile"?', correctAnswer: 'Kana da wayo', options: ['Kana da wayo', 'Ka yi kyau', 'Madalla', 'Da kyau'] }
     ]

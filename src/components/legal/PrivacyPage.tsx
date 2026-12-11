@@ -75,7 +75,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onBack }) => {
           animation: ppSlideUp 0.5s ease both;
         }
         .pp-section-title {
-          font-family: 'Trench Slab', sans-serif;
+          font-family: inherit;
           font-size: clamp(0.75rem, 2.5vw, 0.85rem);
           font-weight: 700;
           letter-spacing: 0.14em;
@@ -84,7 +84,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onBack }) => {
           margin: 0 0 0.6rem;
         }
         .pp-section-body {
-          font-family: 'Plus Jakarta Sans', sans-serif;
+          font-family: inherit;
           font-size: clamp(0.82rem, 2.5vw, 0.9rem);
           color: rgba(255,255,255,0.82);
           line-height: 1.75;
@@ -103,7 +103,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onBack }) => {
           background: #0a0a0a;
           border: none;
           color: rgba(255,255,255,0.75);
-          font-family: 'Trench Slab', sans-serif;
+          font-family: inherit;
           font-size: clamp(0.78rem, 2.5vw, 0.88rem);
           font-weight: 700;
           letter-spacing: 0.1em;
@@ -213,7 +213,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onBack }) => {
             {'& TERMS'}
           </h1>
           <p style={{
-            fontFamily: "'Plus Jakarta Sans', sans-serif",
+            fontFamily: 'inherit',
             fontSize: 'clamp(0.75rem, 2.5vw, 0.82rem)',
             color: 'rgba(0,0,0,0.45)',
             letterSpacing: '0.08em',
@@ -244,13 +244,13 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onBack }) => {
           animation: `ppSlideUp 0.5s ease ${1.2 + SECTIONS.length * 0.07 + 0.1}s both`,
         }}>
           <p style={{
-            fontFamily: "'Plus Jakarta Sans', sans-serif",
+            fontFamily: 'inherit',
             fontSize: 'clamp(0.72rem, 2vw, 0.78rem)',
             color: 'rgba(0,0,0,0.35)',
             letterSpacing: '0.04em',
             margin: 0,
           }}>
-            © 2025 Afroslang · Ahamefuna Team · support@afroslang.com
+            © 2025 54ling · Ahamefuna Team · support@afroslang.com
           </p>
         </div>
 
@@ -263,77 +263,38 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onBack }) => {
 const SECTIONS: { title: string; html: string }[] = [
   {
     title: '01 — Information We Collect',
+    html: `Nothing on our servers. 54ling has <strong>no accounts and no payments</strong>. Your lesson progress, XP, streak and language preference are kept only in your own browser.`,
+  },
+  {
+    title: '02 — How It Is Used',
+    html: `Your saved progress is only used on your device, to show your learning path and your stats.`,
+  },
+  {
+    title: '03 — Local Storage & Cookies',
+    html: `54ling uses browser <strong>localStorage</strong> to keep your language preference and lesson progress on your device. We do not use third-party tracking cookies. On the web version, Google AdSense may serve contextual ads.`,
+  },
+  {
+    title: '04 — Children\'s Privacy',
+    html: `54ling does not collect personal information from anyone, including children.`,
+  },
+  {
+    title: '05 — Deleting Your Data',
+    html: `Clear this site's data in your browser settings to delete all of your progress. Nothing else is kept.`,
+  },
+  {
+    title: '06 — Terms of Use',
     html: `<ul>
-      <li><strong>Account data</strong> — email address, username</li>
-      <li><strong>Learning data</strong> — lesson progress, XP, streaks, language preferences</li>
-      <li><strong>Purchase data</strong> — subscription status, diamond balance, owned cosmetics (no raw card data stored on our servers)</li>
-      <li><strong>Device data</strong> — platform type (iOS / Android / web)</li>
-    </ul>`,
-  },
-  {
-    title: '02 — How We Use It',
-    html: `<ul>
-      <li>Provide and improve the Afroslang learning service</li>
-      <li>Sync your progress across devices when signed in</li>
-      <li>Process payments and manage subscriptions</li>
-      <li>Display leaderboard rankings (username and XP only)</li>
-      <li>Send transactional emails (verification, password reset)</li>
-    </ul>`,
-  },
-  {
-    title: '03 — Data Storage & Security',
-    html: `Your account and learning data is stored securely in <strong>Supabase</strong> (PostgreSQL). Web payments are processed by <strong>Stripe</strong>. In-app purchases on mobile go through <strong>Apple App Store</strong> or <strong>Google Play</strong>, managed via <strong>RevenueCat</strong>. We never store raw credit card numbers.`,
-  },
-  {
-    title: '04 — Third-Party Services',
-    html: `<ul>
-      <li><strong>Supabase</strong> — database & authentication</li>
-      <li><strong>Stripe</strong> — web payment processing</li>
-      <li><strong>Apple App Store / Google Play</strong> — in-app purchase billing</li>
-      <li><strong>RevenueCat</strong> — mobile subscription management</li>
-      <li><strong>Firebase / Google</strong> — payment webhook processing</li>
-    </ul>`,
-  },
-  {
-    title: '05 — Local Storage & Cookies',
-    html: `Afroslang uses browser <strong>localStorage</strong> to cache your language preferences and lesson progress on your device. We do not use third-party tracking cookies. On the web version, Google AdSense may serve contextual ads to free-tier users.`,
-  },
-  {
-    title: '06 — Children\'s Privacy',
-    html: `Afroslang is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us personal data, contact us and we will delete it promptly.`,
-  },
-  {
-    title: '07 — Data Retention & Deletion',
-    html: `We retain your data for as long as your account is active. To request deletion of your account and all associated data, email <strong>support@afroslang.com</strong>. We process deletion requests within 30 days.`,
-  },
-  {
-    title: '08 — Your Rights',
-    html: `<ul>
-      <li>Access the personal data we hold about you</li>
-      <li>Correct inaccurate data</li>
-      <li>Request deletion ("right to be forgotten")</li>
-      <li>Object to or restrict processing of your data</li>
-      <li>Data portability</li>
-    </ul>
-    To exercise any right, email <strong>support@afroslang.com</strong>.`,
-  },
-  {
-    title: '09 — Terms of Service',
-    html: `<ul>
-      <li>You must be at least 13 years old to create an account</li>
-      <li>You are responsible for the security of your credentials</li>
-      <li>Subscriptions auto-renew unless cancelled before the renewal date — cancel anytime via App Store, Google Play, or account settings</li>
-      <li>All in-app purchases are final. Refunds are subject to Apple, Google, or Stripe policies</li>
-      <li>We reserve the right to suspend accounts that violate these terms</li>
+      <li>54ling is free. There is nothing to buy</li>
+      <li>Progress lives only on your device; clearing browser data removes it</li>
       <li>The app is provided "as is" with no warranty of uninterrupted or error-free service</li>
     </ul>`,
   },
   {
-    title: '10 — Changes to This Policy',
-    html: `We may update this Privacy Policy from time to time. We will notify you of significant changes by updating the date above. Continued use after changes constitutes acceptance.`,
+    title: '07 — Changes to This Policy',
+    html: `We may update this policy from time to time. We will show significant changes by updating the date above.`,
   },
   {
-    title: '11 — Contact',
-    html: `For privacy concerns, data requests, or general inquiries: <strong>support@afroslang.com</strong>`,
+    title: '08 — Contact',
+    html: `For questions: <strong>support@afroslang.com</strong>`,
   },
 ];

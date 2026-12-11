@@ -1,7 +1,7 @@
 import { Lesson } from '../../types';
 
 export const twiLessons: Lesson[] = [
-  // Stage 1, Mission 1: Greetings
+  // Stage 1, Mission 1: Basic Greetings
   {
     id: 'tw-vocab-1-1',
     stageId: 'twi-stage-1',
@@ -16,15 +16,15 @@ export const twiLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "Hello" in Twi?',
         questionFr: 'Comment dit-on "Bonjour" en Twi?',
-        correctAnswer: 'Akwaaba',
-        correctAnswerFr: 'Akwaaba',
-        options: ['Akwaaba', 'Nante yie', 'Medaase', 'Mepa wo kyɛw']
+        correctAnswer: 'Agoo',
+        correctAnswerFr: 'Agoo',
+        options: ['Agoo', 'Nante yie', 'Kafra', 'Da yie']
       },
       {
         id: 'tw-v1-1-2',
         type: 'multiple-choice',
-        question: 'What does "Akwaaba" mean?',
-        questionFr: 'Que signifie "Akwaaba"?',
+        question: 'What does "Agoo" mean?',
+        questionFr: 'Que signifie "Agoo"?',
         correctAnswer: 'Hello',
         correctAnswerFr: 'Bonjour',
         options: ['Hello', 'Goodbye', 'Thank you', 'Please'],
@@ -45,7 +45,8 @@ export const twiLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Bonjour" (matin) en Twi?',
         correctAnswer: 'Mema wo akye',
         correctAnswerFr: 'Mema wo akye',
-        options: ['Mema wo akye', 'Mema wo awia', 'Mema wo anwuma', 'Akwaaba']
+        acceptedAnswers: ['Maakye'],
+        options: ['Mema wo akye', 'Kafra', 'Da yie', 'Mennim']
       },
       {
         id: 'tw-v1-1-5',
@@ -72,16 +73,17 @@ export const twiLessons: Lesson[] = [
         questionFr: 'Comment dit-on "S\'il vous plaît" en Twi?',
         correctAnswer: 'Mepa wo kyɛw',
         correctAnswerFr: 'Mepa wo kyɛw',
-        options: ['Mepa wo kyɛw', 'Medaase', 'Nante yie', 'Akwaaba']
+        options: ['Mepa wo kyɛw', 'Da yie', 'Mennim', 'Me ho yɛ']
       },
       {
         id: 'tw-v1-1-8',
         type: 'multiple-choice',
         question: 'How do you respond to "Ɛte sɛn?"?',
         questionFr: 'Comment répondez-vous à "Ɛte sɛn?"?',
-        correctAnswer: 'Ɛyɛ',
-        correctAnswerFr: 'Ɛyɛ',
-        options: ['Ɛyɛ', 'Akwaaba', 'Nante yie', 'Medaase']
+        correctAnswer: 'Me ho yɛ',
+        correctAnswerFr: 'Me ho yɛ',
+        acceptedAnswers: ['Ɛyɛ'],
+        options: ['Me ho yɛ', 'Nante yie', 'Me ani agye sɛ mahyia wo', 'Aane']
       },
       {
         id: 'tw-v1-1-9',
@@ -98,16 +100,16 @@ export const twiLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Désolé" en Twi?',
         correctAnswer: 'Kafra',
         correctAnswerFr: 'Kafra',
-        options: ['Kafra', 'Medaase', 'Mepa wo kyɛw', 'Nante yie']
+        options: ['Kafra', 'Mennim', 'Mepa wo kyɛw', 'Mema wo adwo']
       },
       {
         id: 'tw-v1-1-11',
         type: 'multiple-choice',
         question: 'How do you say "Nice to meet you" in Twi?',
         questionFr: 'Comment dit-on "Ravi de vous rencontrer" en Twi?',
-        correctAnswer: 'Medaase',
-        correctAnswerFr: 'Medaase',
-        options: ['Medaase', 'Ɛte sɛn?', 'Akwaaba', 'Nante yie']
+        correctAnswer: 'Me ani agye sɛ mahyia wo',
+        correctAnswerFr: 'Me ani agye sɛ mahyia wo',
+        options: ['Me ani agye sɛ mahyia wo', 'Kafra', 'Aane', 'Agoo']
       },
       {
         id: 'tw-v1-1-12',
@@ -122,26 +124,27 @@ export const twiLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "You\'re welcome" in Twi?',
         questionFr: 'Comment dit-on "De rien" en Twi?',
-        correctAnswer: 'Medaase',
-        correctAnswerFr: 'Medaase',
-        options: ['Medaase', 'Mepa wo kyɛw', 'Kafra', 'Akwaaba']
+        correctAnswer: 'Ɛnyɛ hwee',
+        correctAnswerFr: 'Ɛnyɛ hwee',
+        options: ['Ɛnyɛ hwee', 'Mepa wo kyɛw', 'Mema wo adwo', 'Mente aseɛ']
       },
       {
         id: 'tw-v1-1-14',
         type: 'multiple-choice',
         question: 'How do you say "Good evening" in Twi?',
         questionFr: 'Comment dit-on "Bonsoir" en Twi?',
-        correctAnswer: 'Mema wo awia',
-        correctAnswerFr: 'Mema wo awia',
-        options: ['Mema wo awia', 'Mema wo akye', 'Mema wo anwuma', 'Akwaaba']
+        correctAnswer: 'Mema wo adwo',
+        correctAnswerFr: 'Mema wo adwo',
+        acceptedAnswers: ['Maadwo'],
+        options: ['Mema wo adwo', 'Aane', 'Agoo', 'Me ho yɛ']
       },
       {
         id: 'tw-v1-1-15',
         type: 'type-answer',
         question: 'Type "Good night" in Twi',
         questionFr: 'Tapez "Bonne nuit" en Twi',
-        correctAnswer: 'Mema wo anwuma',
-        correctAnswerFr: 'Mema wo anwuma'
+        correctAnswer: 'Da yie',
+        correctAnswerFr: 'Da yie'
       },
       {
         id: 'tw-v1-1-16',
@@ -150,7 +153,7 @@ export const twiLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Oui" en Twi?',
         correctAnswer: 'Aane',
         correctAnswerFr: 'Aane',
-        options: ['Aane', 'Daabi', 'Medaase', 'Akwaaba']
+        options: ['Aane', 'Ɛnyɛ hwee', 'Mente aseɛ', 'Medaase']
       },
       {
         id: 'tw-v1-1-17',
@@ -159,7 +162,7 @@ export const twiLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Non" en Twi?',
         correctAnswer: 'Daabi',
         correctAnswerFr: 'Daabi',
-        options: ['Daabi', 'Aane', 'Nante yie', 'Mepa wo kyɛw']
+        options: ['Daabi', 'Agoo', 'Me ho yɛ', 'Mema wo adwo']
       },
       {
         id: 'tw-v1-1-18',
@@ -174,9 +177,10 @@ export const twiLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "I don\'t understand" in Twi?',
         questionFr: 'Comment dit-on "Je ne comprends pas" en Twi?',
-        correctAnswer: 'Mente ase',
-        correctAnswerFr: 'Mente ase',
-        options: ['Mente ase', 'Medaase', 'Nante yie', 'Kafra']
+        correctAnswer: 'Mente aseɛ',
+        correctAnswerFr: 'Mente aseɛ',
+        acceptedAnswers: ['Mente ase'],
+        options: ['Mente aseɛ', 'Ɛbia', 'Medaase', 'Yɛbɛhyia bio']
       },
       {
         id: 'tw-v1-1-20',
@@ -185,7 +189,7 @@ export const twiLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Je ne sais pas" en Twi?',
         correctAnswer: 'Mennim',
         correctAnswerFr: 'Mennim',
-        options: ['Mennim', 'Medaase', 'Nante yie', 'Kafra']
+        options: ['Mennim', 'Me ho yɛ', 'Mema wo adwo', 'Mente aseɛ']
       }
     ]
   },
@@ -206,7 +210,7 @@ export const twiLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Comment vous appelez-vous?" en Twi?',
         correctAnswer: 'Wo din de sɛn?',
         correctAnswerFr: 'Wo din de sɛn?',
-        options: ['Wo din de sɛn?', 'Medaase din?', 'Nante yie din?', 'Mepa wo kyɛw din?']
+        options: ['Wo din de sɛn?', 'Adwuma bɛn na woyɛ?', 'Wobɛtumi aboa me?', 'Mete aseɛ']
       },
       {
         id: 'tw-v1-2-2',
@@ -223,7 +227,7 @@ export const twiLessons: Lesson[] = [
         questionFr: 'Comment dit-on "D\'où venez-vous?" en Twi?',
         correctAnswer: 'Wofiri he?',
         correctAnswerFr: 'Wofiri he?',
-        options: ['Wofiri he?', 'Medaase he?', 'Nante yie he?', 'Mepa wo kyɛw he?']
+        options: ['Wofiri he?', 'Mefiri...', 'Adwuma bɛn na woyɛ?', 'Wobɛtumi aboa me?']
       },
       {
         id: 'tw-v1-2-4',
@@ -238,17 +242,17 @@ export const twiLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "How old are you?" in Twi?',
         questionFr: 'Comment dit-on "Quel âge avez-vous?" en Twi?',
-        correctAnswer: 'Wo mfeɛ bɛn?',
-        correctAnswerFr: 'Wo mfeɛ bɛn?',
-        options: ['Wo mfeɛ bɛn?', 'Medaase mfeɛ?', 'Nante yie mfeɛ?', 'Mepa wo kyɛw mfeɛ?']
+        correctAnswer: 'Wadi mfeɛ ahe?',
+        correctAnswerFr: 'Wadi mfeɛ ahe?',
+        options: ['Wadi mfeɛ ahe?', 'Kasa brɛoo', 'Wofiri he?', 'Adwuma bɛn na woyɛ?']
       },
       {
         id: 'tw-v1-2-6',
         type: 'type-answer',
         question: 'Type "I am ... years old" in Twi',
         questionFr: 'Tapez "J\'ai ... ans" en Twi',
-        correctAnswer: 'Me mfeɛ...',
-        correctAnswerFr: 'Me mfeɛ...'
+        correctAnswer: 'Madi mfeɛ...',
+        correctAnswerFr: 'Madi mfeɛ...'
       },
       {
         id: 'tw-v1-2-7',
@@ -257,7 +261,7 @@ export const twiLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Où habitez-vous?" en Twi?',
         correctAnswer: 'Wote he?',
         correctAnswerFr: 'Wote he?',
-        options: ['Wote he?', 'Medaase he?', 'Nante yie he?', 'Mepa wo kyɛw he?']
+        options: ['Wote he?', 'Mente Twi yiye', 'Kasa brɛoo', 'Wofiri he?']
       },
       {
         id: 'tw-v1-2-8',
@@ -272,60 +276,62 @@ export const twiLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "What do you do?" in Twi?',
         questionFr: 'Comment dit-on "Que faites-vous?" en Twi?',
-        correctAnswer: 'Woyɛ adeɛ bɛn?',
-        correctAnswerFr: 'Woyɛ adeɛ bɛn?',
-        options: ['Woyɛ adeɛ bɛn?', 'Medaase adeɛ?', 'Nante yie adeɛ?', 'Mepa wo kyɛw adeɛ?']
+        correctAnswer: 'Adwuma bɛn na woyɛ?',
+        correctAnswerFr: 'Adwuma bɛn na woyɛ?',
+        options: ['Adwuma bɛn na woyɛ?', 'Wote he?', 'Mente Twi yiye', 'Kasa brɛoo']
       },
       {
         id: 'tw-v1-2-10',
         type: 'type-answer',
         question: 'Type "I am a student" in Twi',
         questionFr: 'Tapez "Je suis étudiant" en Twi',
-        correctAnswer: 'Meyɛ suani',
-        correctAnswerFr: 'Meyɛ suani'
+        correctAnswer: 'Meyɛ sukuuni',
+        correctAnswerFr: 'Meyɛ sukuuni',
+        acceptedAnswers: ['Meyɛ suani']
       },
       {
         id: 'tw-v1-2-11',
         type: 'multiple-choice',
         question: 'What is "I am learning Twi" in Twi?',
         questionFr: 'Comment dit-on "J\'apprends le Twi" en Twi?',
-        correctAnswer: 'Merekyerɛ Twi',
-        correctAnswerFr: 'Merekyerɛ Twi',
-        options: ['Merekyerɛ Twi', 'Medaase Twi', 'Nante yie Twi', 'Mepa wo kyɛw Twi']
+        correctAnswer: 'Meresua Twi',
+        correctAnswerFr: 'Meresua Twi',
+        options: ['Meresua Twi', 'Me din de...', 'Wote he?', 'Mente Twi yiye']
       },
       {
         id: 'tw-v1-2-12',
         type: 'type-answer',
         question: 'Type "I speak a little Twi" in Twi',
         questionFr: 'Tapez "Je parle un peu Twi" en Twi',
-        correctAnswer: 'Meka Twi kakra',
-        correctAnswerFr: 'Meka Twi kakra'
+        correctAnswer: 'Mete Twi kakra',
+        correctAnswerFr: 'Mete Twi kakra',
+        acceptedAnswers: ['Meka Twi kakra']
       },
       {
         id: 'tw-v1-2-13',
         type: 'multiple-choice',
         question: 'How do you say "I don\'t speak Twi well" in Twi?',
         questionFr: 'Comment dit-on "Je ne parle pas bien Twi" en Twi?',
-        correctAnswer: 'Mennka Twi yiye',
-        correctAnswerFr: 'Mennka Twi yiye',
-        options: ['Mennka Twi yiye', 'Medaase Twi', 'Nante yie Twi', 'Mepa wo kyɛw Twi']
+        correctAnswer: 'Mente Twi yiye',
+        correctAnswerFr: 'Mente Twi yiye',
+        options: ['Mente Twi yiye', 'Wobɛtumi aka bio?', 'Me din de...', 'Wote he?']
       },
       {
         id: 'tw-v1-2-14',
         type: 'type-answer',
         question: 'Type "Can you help me?" in Twi',
         questionFr: 'Tapez "Pouvez-vous m\'aider?" en Twi',
-        correctAnswer: 'Wobetumi aboa me?',
-        correctAnswerFr: 'Wobetumi aboa me?'
+        correctAnswer: 'Wobɛtumi aboa me?',
+        correctAnswerFr: 'Wobɛtumi aboa me?'
       },
       {
         id: 'tw-v1-2-15',
         type: 'multiple-choice',
         question: 'What is "Of course" in Twi?',
         questionFr: 'Comment dit-on "Bien sûr" en Twi?',
-        correctAnswer: 'Aane',
-        correctAnswerFr: 'Aane',
-        options: ['Aane', 'Daabi', 'Medaase', 'Mepa wo kyɛw']
+        correctAnswer: 'Ampa',
+        correctAnswerFr: 'Ampa',
+        options: ['Ampa', 'Meresua Twi', 'Wobɛtumi aka bio?', 'Me din de...']
       },
       {
         id: 'tw-v1-2-16',
@@ -334,41 +340,42 @@ export const twiLessons: Lesson[] = [
         questionFr: 'Comment dit-on "J\'ai besoin d\'aide" en Twi?',
         correctAnswer: 'Mehia mmoa',
         correctAnswerFr: 'Mehia mmoa',
-        options: ['Mehia mmoa', 'Medaase mmoa', 'Nante yie mmoa', 'Mepa wo kyɛw mmoa']
+        options: ['Mehia mmoa', 'Mete aseɛ', 'Mefiri...', 'Adwuma bɛn na woyɛ?']
       },
       {
         id: 'tw-v1-2-17',
         type: 'type-answer',
         question: 'Type "Can you repeat that?" in Twi',
         questionFr: 'Tapez "Pouvez-vous répéter?" en Twi',
-        correctAnswer: 'Wobetumi asan aka?',
-        correctAnswerFr: 'Wobetumi asan aka?'
+        correctAnswer: 'Wobɛtumi aka bio?',
+        correctAnswerFr: 'Wobɛtumi aka bio?'
       },
       {
         id: 'tw-v1-2-18',
         type: 'multiple-choice',
         question: 'What is "Speak slowly" in Twi?',
         questionFr: 'Comment dit-on "Parlez lentement" en Twi?',
-        correctAnswer: 'Kasa kakra',
-        correctAnswerFr: 'Kasa kakra',
-        options: ['Kasa kakra', 'Kasa medaase', 'Kasa nante yie', 'Kasa mepa wo kyɛw']
+        correctAnswer: 'Kasa brɛoo',
+        correctAnswerFr: 'Kasa brɛoo',
+        options: ['Kasa brɛoo', 'Mente Twi yiye', 'Mete aseɛ', 'Mefiri...']
       },
       {
         id: 'tw-v1-2-19',
         type: 'type-answer',
         question: 'Type "I understand" in Twi',
         questionFr: 'Tapez "Je comprends" en Twi',
-        correctAnswer: 'Mete ase',
-        correctAnswerFr: 'Mete ase'
+        correctAnswer: 'Mete aseɛ',
+        correctAnswerFr: 'Mete aseɛ',
+        acceptedAnswers: ['Mete ase']
       },
       {
         id: 'tw-v1-2-20',
         type: 'multiple-choice',
         question: 'How do you say "That\'s correct" in Twi?',
         questionFr: 'Comment dit-on "C\'est correct" en Twi?',
-        correctAnswer: 'Ɛyɛ',
-        correctAnswerFr: 'Ɛyɛ',
-        options: ['Ɛyɛ', 'Ɛnyɛ', 'Medaase', 'Mepa wo kyɛw']
+        correctAnswer: 'Ɛte saa',
+        correctAnswerFr: 'Ɛte saa',
+        options: ['Ɛte saa', 'Mete...', 'Mente Twi yiye', 'Kasa brɛoo']
       }
     ]
   }

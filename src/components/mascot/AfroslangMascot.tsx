@@ -1,4 +1,3 @@
-import React from 'react';
 
 interface AfroslangMascotProps {
   size?: number;
@@ -37,8 +36,6 @@ export function AfroslangMascot({
 
   const baseClasses = `cursor-${interactive ? 'pointer' : 'default'} transition-transform ${interactive ? 'hover:scale-110' : ''} ${animated ? 'animate-bounce' : ''} ${className}`;
 
-  // Calculate dimensions based on size
-  const viewBox = variant === 'full' ? '0 0 200 260' : variant === 'head' ? '60 20 80 80' : '0 0 100 100';
   
   // Shared straw hat patterns for all variants
   const strawHatPatterns = (

@@ -6,21 +6,20 @@ const UI = {
   en: {
     langToggle: '🇫🇷 Je parle français',
     tagline: 'Relive and share memories',
-    newUser: 'New to Afroslang?',
+    newUser: 'New to 54ling?',
     getStarted: 'GET STARTED',
-    signIn: 'Already have an account? SIGN IN',
     hiThere: "Hi there! I'm ",
     mascotName: 'Afro!',
     guide: 'Your African slang guide',
     continue: 'CONTINUE',
     questionsHeading: "Let's get you started",
-    questionsSub: "I'll use your answers to build your perfect Afroslang course",
+    questionsSub: "I'll use your answers to build your perfect 54ling course",
     letsGo: "LET'S GO 🔥",
     whatLearn: 'What would you like to learn?',
     courseBuilding: 'COURSE BUILDING...',
     joinFriends: 'Get ready to join your friends learning African slang!',
     personalizing: 'Personalizing your experience...',
-    howHeard: 'How did you hear about Afroslang?',
+    howHeard: 'How did you hear about 54ling?',
     howMuchSlang: 'How much slang do you know?',
     affirm: "Ayy, that's what I'm talking about! 🔥",
     settingUp: 'Setting things up...',
@@ -31,17 +30,9 @@ const UI = {
     soundsGood: 'SOUNDS GOOD 🙌',
     dailyGoalQ: "What's your daily goal?",
     lockedIn: "I'M LOCKED IN 🔒",
-    howStart: 'How do you want to get started?',
-    recommended: '⭐ RECOMMENDED',
-    plusTagline: 'Faster progress · no ads · unlimited hearts',
-    startPlus: 'START AFROPLUS',
-    learnFree: 'Learn for free',
-    freeTagline: 'Core features, with ads',
-    continueFree: 'CONTINUE FOR FREE',
     placementLabel: 'Placement check',
-    createAccount: 'CREATE ACCOUNT & SAVE PROGRESS',
-    saveProg: 'Create a free account to save your progress and start learning!',
-    afroplusHint: "You'll be set up with AfroPlus after signing up",
+    createAccount: 'START LEARNING',
+    saveProg: 'Your progress is saved on this device.',
     startAt: "You'll start at",
     levelWord: 'level',
     beginner: 'Beginner',
@@ -54,21 +45,20 @@ const UI = {
   fr: {
     langToggle: '🇬🇧 I speak English',
     tagline: 'Revivre et partager des souvenirs',
-    newUser: 'Nouveau sur Afroslang ?',
+    newUser: 'Nouveau sur 54ling ?',
     getStarted: 'COMMENCER',
-    signIn: 'Déjà un compte ? SE CONNECTER',
     hiThere: 'Salut ! Je suis ',
     mascotName: 'Afro !',
     guide: 'Ton guide du slang africain',
     continue: 'CONTINUER',
     questionsHeading: 'Commençons !',
-    questionsSub: "J'utiliserai tes réponses pour créer ton cours Afroslang parfait",
+    questionsSub: "J'utiliserai tes réponses pour créer ton cours 54ling parfait",
     letsGo: "C'EST PARTI 🔥",
     whatLearn: "Qu'est-ce que tu voudrais apprendre ?",
     courseBuilding: 'COURS EN COURS...',
     joinFriends: "Prépare-toi à rejoindre tes amis qui apprennent le slang africain !",
     personalizing: 'Personnalisation de ton expérience...',
-    howHeard: "Comment as-tu entendu parler d'Afroslang ?",
+    howHeard: "Comment as-tu entendu parler de 54ling ?",
     howMuchSlang: 'Combien de slang connais-tu ?',
     affirm: "Voilà, c'est ce que je voulais entendre ! 🔥",
     settingUp: 'On prépare tout...',
@@ -79,17 +69,9 @@ const UI = {
     soundsGood: 'SUPER ! 🙌',
     dailyGoalQ: 'Quel est ton objectif quotidien ?',
     lockedIn: "C'EST PARTI ! 🔒",
-    howStart: 'Comment veux-tu commencer ?',
-    recommended: '⭐ RECOMMANDÉ',
-    plusTagline: 'Progrès plus rapide · sans pubs · cœurs illimités',
-    startPlus: 'DÉMARRER AFROPLUS',
-    learnFree: 'Apprendre gratuitement',
-    freeTagline: 'Fonctionnalités de base, avec pubs',
-    continueFree: 'CONTINUER GRATUITEMENT',
     placementLabel: 'Évaluation de niveau',
-    createAccount: 'CRÉER UN COMPTE & SAUVEGARDER',
-    saveProg: "Crée un compte gratuit pour sauvegarder ta progression et commencer à apprendre !",
-    afroplusHint: "Tu seras configuré avec AfroPlus après ton inscription",
+    createAccount: 'COMMENCER',
+    saveProg: 'Ta progression est enregistrée sur cet appareil.',
     startAt: 'Tu commenceras au niveau',
     levelWord: '',
     beginner: 'Débutant',
@@ -367,7 +349,7 @@ const GREEN = '#4CAF50';
 const RED   = '#b00020';
 const BLACK = '#000000';
 const DARK  = '#0d0d0d';
-const FONT   = "'Roboto Condensed', sans-serif";
+const FONT   = "inherit";
 const TRENCH = "'Trench Slab', sans-serif";
 
 const OB_BGS = [
@@ -497,11 +479,10 @@ function StepContent({ top = false, style, children, stepKey }: {
 // ── Main component ────────────────────────────────────────────────────────────
 
 interface OnboardingFlowProps {
-  onSignIn: () => void;
-  onComplete: (selectedLanguage: string, plan: 'plus' | 'free', placementScore: number) => void;
+  onComplete: (selectedLanguage: string, placementScore: number) => void;
 }
 
-export function OnboardingFlow({ onSignIn, onComplete }: OnboardingFlowProps) {
+export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
   const [step, setStep]           = useState(0);
   const [animKey, setAnimKey]     = useState(0);
   const [iface, setIface]         = useState<'en' | 'fr'>('en');
@@ -510,7 +491,6 @@ export function OnboardingFlow({ onSignIn, onComplete }: OnboardingFlowProps) {
   const [level, setLevel]                       = useState('');
   const [goals, setGoals]                       = useState<string[]>([]);
   const [dailyGoal, setDailyGoal]               = useState('');
-  const [selectedPlan, setSelectedPlan]         = useState<'plus' | 'free'>('free');
   const [placementQ, setPlacementQ]             = useState(0);
   const [placementAnswers, setPlacementAnswers] = useState<string[]>([]);
   const [placementFeedback, setPlacementFeedback] = useState<{ chosen: string; correct: string } | null>(null);
@@ -703,11 +683,11 @@ export function OnboardingFlow({ onSignIn, onComplete }: OnboardingFlowProps) {
         <div className="ob-card" style={{ position: 'relative', ...cardBg(step) }}>
           <button className="ob-lang-toggle" onClick={toggleIface}>{t('langToggle')}</button>
           <StepContent stepKey={0} style={{ gap: '1.2rem', padding: '2rem 1.5rem' }}>
-            <img src="/Afroslang.png" alt="Afroslang" className="ob-mascot"
+            <img src="/Afroslang.png" alt="54ling" className="ob-mascot"
               style={{ width: 100, height: 100, animation: 'ob-bounce 2.4s ease-in-out infinite' }} />
             <div style={{ textAlign: 'center' }}>
               <p className="ob-text-h" style={{ color: '#fff', fontFamily: TRENCH, fontWeight: 700, fontSize: '2.4rem', margin: '0 0 0.3rem', letterSpacing: 2, textShadow: '0 1px 0 rgba(0,0,0,0.95), 0 3px 8px rgba(0,0,0,0.7), 0 6px 20px rgba(0,0,0,0.4)' }}>
-                Afro<span style={{ color: RED }}>slang</span>
+                54<span style={{ color: RED }}>ling</span>
               </p>
               <p className="ob-text-s ob-sub" style={{ margin: 0, letterSpacing: 0.5 }}>
                 {t('tagline')}
@@ -724,7 +704,6 @@ export function OnboardingFlow({ onSignIn, onComplete }: OnboardingFlowProps) {
               {t('newUser')}
             </p>
             <button className="ob-btn-primary" onClick={() => go(1)}>{t('getStarted')}</button>
-            <button className="ob-btn-outline" onClick={onSignIn}>{t('signIn')}</button>
           </div>
         </div>
       </Overlay>
@@ -1058,70 +1037,8 @@ export function OnboardingFlow({ onSignIn, onComplete }: OnboardingFlowProps) {
             </div>
           </StepContent>
           <div className="ob-bottom ob-btn-delayed" onAnimationEnd={e => (e.currentTarget.style.pointerEvents = 'auto')}>
-            <button className="ob-btn-primary" disabled={!dailyGoal} onClick={next}>{t('lockedIn')}</button>
+            <button className="ob-btn-primary" disabled={!dailyGoal} onClick={() => { setPlacementQ(0); setPlacementAnswers([]); go(12); }}>{t('lockedIn')}</button>
           </div>
-        </div>
-      </Overlay>
-    );
-  }
-
-  // ── STEP 11: Plan select ────────────────────────────────────────────────────
-  if (step === 11) {
-    const startPlan = (plan: 'plus' | 'free') => {
-      setSelectedPlan(plan);
-      setPlacementQ(0);
-      setPlacementAnswers([]);
-      go(12);
-    };
-    return (
-      <Overlay>
-        <div className="ob-card" key={animKey} style={cardBg(step)}>
-          <ProgressBar />
-          <StepContent stepKey={animKey} style={{ gap: '1.2rem' }}>
-            <p className="ob-heading" style={{ fontSize: '1.2rem' }}><TypewriterCycle words={[t('howStart')]} /></p>
-
-            <div className="ob-btn-delayed" onAnimationEnd={e => (e.currentTarget.style.pointerEvents = 'auto')} style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '1.2rem' }}>
-              <div style={{
-                width: '100%', background: 'linear-gradient(145deg,#071407,#0d200d)',
-                border: `2px solid ${GREEN}`, borderRadius: 18, padding: '1.25rem',
-                position: 'relative', cursor: 'pointer',
-              }} onClick={() => startPlan('plus')}>
-                <div style={{
-                  position: 'absolute', top: -13, left: '50%', transform: 'translateX(-50%)',
-                  background: GREEN, color: BLACK, fontWeight: 900, fontSize: '0.68em',
-                  padding: '0.28em 0.9em', borderRadius: 20, letterSpacing: 1,
-                  fontFamily: FONT, whiteSpace: 'nowrap', textTransform: 'uppercase',
-                }}>
-                  {t('recommended')}
-                </div>
-                <p style={{ color: GREEN, fontWeight: 700, fontSize: '1.2rem', margin: '0.5rem 0 0.2rem', fontFamily: TRENCH, letterSpacing: 1 }}>
-                  AfroPlus ⚡
-                </p>
-                <p style={{ color: 'rgba(255,255,255,0.55)', fontSize: '0.8em', margin: '0 0 0.9rem', fontFamily: FONT }}>
-                  {t('plusTagline')}
-                </p>
-                <button className="ob-btn-primary" style={{ background: GREEN, color: BLACK, padding: '0.8em' }}>
-                  {t('startPlus')}
-                </button>
-              </div>
-
-              <div style={{
-                width: '100%', background: '#181818', border: '1.5px solid #2a2a2a',
-                borderRadius: 18, padding: '1.1rem', cursor: 'pointer',
-              }} onClick={() => startPlan('free')}>
-                <p style={{ color: '#fff', fontWeight: 800, fontSize: '0.97rem', margin: '0 0 0.2rem', fontFamily: FONT }}>
-                  {t('learnFree')}
-                </p>
-                <p style={{ color: 'rgba(255,255,255,0.38)', fontSize: '0.78em', margin: '0 0 0.8rem', fontFamily: FONT }}>
-                  {t('freeTagline')}
-                </p>
-                <button className="ob-btn-outline" style={{ borderColor: '#333', color: 'rgba(255,255,255,0.55)', padding: '0.65em' }}>
-                  {t('continueFree')}
-                </button>
-              </div>
-            </div>
-          </StepContent>
-          <div style={{ height: '1.5rem', background: DARK, flexShrink: 0 }} />
         </div>
       </Overlay>
     );
@@ -1196,7 +1113,7 @@ export function OnboardingFlow({ onSignIn, onComplete }: OnboardingFlowProps) {
     );
   }
 
-  // ── STEP 13: Results + account creation ────────────────────────────────────
+  // ── STEP 13: Results ────────────────────────────────────
   if (step === 13) {
     const questions   = PLACEMENT_QUESTIONS[selectedLang] ?? [];
     const score       = placementAnswers.filter((a, i) => a === questions[i]?.ans).length;
@@ -1238,14 +1155,9 @@ export function OnboardingFlow({ onSignIn, onComplete }: OnboardingFlowProps) {
             <p className="ob-sub ob-text-s" style={{ fontSize: '0.8em', maxWidth: 260 }}>{t('saveProg')}</p>
           </StepContent>
           <div className="ob-bottom ob-btn-delayed" onAnimationEnd={e => (e.currentTarget.style.pointerEvents = 'auto')}>
-            <button className="ob-btn-primary" onClick={() => onComplete(selectedLang, selectedPlan, scoreFrac)}>
+            <button className="ob-btn-primary" onClick={() => onComplete(selectedLang, scoreFrac)}>
               {t('createAccount')}
             </button>
-            {selectedPlan === 'plus' && (
-              <p style={{ color: '#fff', fontFamily: FONT, fontSize: '0.74em', textAlign: 'center', margin: 0, opacity: 0.8 }}>
-                {t('afroplusHint')}
-              </p>
-            )}
           </div>
         </div>
       </Overlay>

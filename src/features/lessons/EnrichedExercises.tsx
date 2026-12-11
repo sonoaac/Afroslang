@@ -2,6 +2,7 @@ import { useState, useRef } from 'react';
 import { InterfaceLanguage } from '../../types';
 import { EnrichedExercise } from './lessonUtils';
 import { CheckCircle2, XCircle, Volume2 } from 'lucide-react';
+import { playRecordedOr } from '../../utils/igboVoice';
 
 // ─────────────────────────────────────────────────────────────────────────────
 // CulturalCardExercise
@@ -22,9 +23,17 @@ export function CulturalCardExercise({ exercise, interfaceLanguage, onContinue }
     <div className="ls-cultural-card">
       <div className="ls-cultural-card-emoji">{exercise.culturalEmoji ?? '🌍'}</div>
       <div className="ls-cultural-card-label">
-        {isEn ? 'Cultural Insight' : 'Aperçu Culturel'}
+        {exercise.aboutFacts
+          ? (isEn ? 'About the language' : 'À propos de la langue')
+          : (isEn ? 'Cultural Insight' : 'Aperçu Culturel')}
       </div>
-      <p className="ls-cultural-card-text">{text}</p>
+      {exercise.aboutFacts ? (
+        <ul className="ls-about-list">
+          {exercise.aboutFacts.map((f, i) => <li key={i}>{isEn ? f.text : f.textFr}</li>)}
+        </ul>
+      ) : (
+        <p className="ls-cultural-card-text">{text}</p>
+      )}
       <button className="ls-btn-check ls-cultural-card-btn" onClick={onContinue}>
         {isEn ? 'Continue →' : 'Continuer →'}
       </button>
@@ -72,14 +81,17 @@ export function ToneTrainerExercise({
   const [played, setPlayed] = useState(false);
 
   const playTone = () => {
-    if (!('speechSynthesis' in window) || !target) return;
-    window.speechSynthesis.cancel();
-    const utter = new SpeechSynthesisUtterance(target.example);
-    utter.pitch = PITCH_MAP[target.pitch] ?? 1.0;
-    utter.rate  = 0.8;
-    utterRef.current = utter;
-    window.speechSynthesis.speak(utter);
+    if (!target) return;
     setPlayed(true);
+    playRecordedOr(target.example, () => {                        // a real recorded voice when there is one (Igbo)
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(target.example);
+      utter.pitch = PITCH_MAP[target.pitch] ?? 1.0;
+      utter.rate  = 0.8;
+      utterRef.current = utter;
+      window.speechSynthesis.speak(utter);
+    });
   };
 
   const correctAnswer = isEn ? exercise.correctAnswer : (exercise.correctAnswerFr ?? exercise.correctAnswer);

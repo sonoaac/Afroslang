@@ -1,7 +1,7 @@
 import { Lesson } from '../../types';
 
 export const shonaLessons: Lesson[] = [
-  // Stage 1, Mission 1: Greetings
+  // Stage 1, Mission 1: Basic Greetings
   {
     id: 'sn-vocab-1-1',
     stageId: 'shona-stage-1',
@@ -18,7 +18,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Bonjour" en Shona?',
         correctAnswer: 'Mhoro',
         correctAnswerFr: 'Mhoro',
-        options: ['Mhoro', 'Chisarai zvakanaka', 'Ndatenda', 'Ndapota']
+        options: ['Mhoro', 'Chisarai zvakanaka', 'Pamusoroi', 'Manheru']
       },
       {
         id: 'sn-v1-1-2',
@@ -45,7 +45,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Bonjour" (matin) en Shona?',
         correctAnswer: 'Mangwanani',
         correctAnswerFr: 'Mangwanani',
-        options: ['Mangwanani', 'Masikati', 'Manheru', 'Mhoro']
+        options: ['Mangwanani', 'Ndiripo', 'Hazvina basa', 'Pamwe']
       },
       {
         id: 'sn-v1-1-5',
@@ -72,7 +72,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "S\'il vous plaît" en Shona?',
         correctAnswer: 'Ndapota',
         correctAnswerFr: 'Ndapota',
-        options: ['Ndapota', 'Ndatenda', 'Chisarai zvakanaka', 'Mhoro']
+        options: ['Ndapota', 'Tichaonana', 'Kwete', 'Chisarai zvakanaka']
       },
       {
         id: 'sn-v1-1-8',
@@ -81,15 +81,15 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment répondez-vous à "Makadii?"?',
         correctAnswer: 'Ndiripo',
         correctAnswerFr: 'Ndiripo',
-        options: ['Ndiripo', 'Mhoro', 'Chisarai zvakanaka', 'Ndatenda']
+        options: ['Ndiripo', 'Handinzwisisi', 'Ndatenda', 'Tichaonana']
       },
       {
         id: 'sn-v1-1-9',
         type: 'type-answer',
         question: 'Type "Excuse me" in Shona',
         questionFr: 'Tapez "Excusez-moi" en Shona',
-        correctAnswer: 'Ndine urombo',
-        correctAnswerFr: 'Ndine urombo'
+        correctAnswer: 'Pamusoroi',
+        correctAnswerFr: 'Pamusoroi'
       },
       {
         id: 'sn-v1-1-10',
@@ -98,16 +98,16 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Désolé" en Shona?',
         correctAnswer: 'Ndine urombo',
         correctAnswerFr: 'Ndine urombo',
-        options: ['Ndine urombo', 'Ndatenda', 'Ndapota', 'Chisarai zvakanaka']
+        options: ['Ndine urombo', 'Hongu', 'Mhoro', 'Ndiripo']
       },
       {
         id: 'sn-v1-1-11',
         type: 'multiple-choice',
         question: 'How do you say "Nice to meet you" in Shona?',
         questionFr: 'Comment dit-on "Ravi de vous rencontrer" en Shona?',
-        correctAnswer: 'Ndatenda',
-        correctAnswerFr: 'Ndatenda',
-        options: ['Ndatenda', 'Makadii?', 'Mhoro', 'Chisarai zvakanaka']
+        correctAnswer: 'Ndafara kukuzivai',
+        correctAnswerFr: 'Ndafara kukuzivai',
+        options: ['Ndafara kukuzivai', 'Mangwanani', 'Ndine urombo', 'Hongu']
       },
       {
         id: 'sn-v1-1-12',
@@ -122,9 +122,9 @@ export const shonaLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "You\'re welcome" in Shona?',
         questionFr: 'Comment dit-on "De rien" en Shona?',
-        correctAnswer: 'Ndatenda',
-        correctAnswerFr: 'Ndatenda',
-        options: ['Ndatenda', 'Ndapota', 'Ndine urombo', 'Mhoro']
+        correctAnswer: 'Hazvina basa',
+        correctAnswerFr: 'Hazvina basa',
+        options: ['Hazvina basa', 'Handizivi', 'Ndapota', 'Tichaonana']
       },
       {
         id: 'sn-v1-1-14',
@@ -133,7 +133,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Bonsoir" en Shona?',
         correctAnswer: 'Manheru',
         correctAnswerFr: 'Manheru',
-        options: ['Manheru', 'Mangwanani', 'Masikati', 'Mhoro']
+        options: ['Manheru', 'Pamusoroi', 'Rara zvakanaka', 'Handizivi']
       },
       {
         id: 'sn-v1-1-15',
@@ -150,7 +150,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Oui" en Shona?',
         correctAnswer: 'Hongu',
         correctAnswerFr: 'Hongu',
-        options: ['Hongu', 'Kwete', 'Ndatenda', 'Mhoro']
+        options: ['Hongu', 'Ndatenda', 'Ndafara kukuzivai', 'Kwete']
       },
       {
         id: 'sn-v1-1-17',
@@ -159,7 +159,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Non" en Shona?',
         correctAnswer: 'Kwete',
         correctAnswerFr: 'Kwete',
-        options: ['Kwete', 'Hongu', 'Chisarai zvakanaka', 'Ndapota']
+        options: ['Kwete', 'Hazvina basa', 'Handinzwisisi', 'Ndatenda']
       },
       {
         id: 'sn-v1-1-18',
@@ -174,9 +174,10 @@ export const shonaLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "I don\'t understand" in Shona?',
         questionFr: 'Comment dit-on "Je ne comprends pas" en Shona?',
-        correctAnswer: 'Handinzwisise',
-        correctAnswerFr: 'Handinzwisise',
-        options: ['Handinzwisise', 'Ndatenda', 'Chisarai zvakanaka', 'Ndine urombo']
+        correctAnswer: 'Handinzwisisi',
+        correctAnswerFr: 'Handinzwisisi',
+        acceptedAnswers: ['Handinzwisise'],
+        options: ['Handinzwisisi', 'Ndine urombo', 'Rara zvakanaka', 'Mhoro']
       },
       {
         id: 'sn-v1-1-20',
@@ -185,7 +186,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Je ne sais pas" en Shona?',
         correctAnswer: 'Handizivi',
         correctAnswerFr: 'Handizivi',
-        options: ['Handizivi', 'Ndatenda', 'Chisarai zvakanaka', 'Ndine urombo']
+        options: ['Handizivi', 'Kwete', 'Mangwanani', 'Ndine urombo']
       }
     ]
   },
@@ -206,7 +207,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Comment vous appelez-vous?" en Shona?',
         correctAnswer: 'Zita rako ndiani?',
         correctAnswerFr: 'Zita rako ndiani?',
-        options: ['Zita rako ndiani?', 'Ndatenda ndiani?', 'Chisarai zvakanaka ndiani?', 'Ndapota ndiani?']
+        options: ['Zita rako ndiani?', 'Unoita basa rei?', 'Unogona kundibatsira here?', 'Ndanzwisisa']
       },
       {
         id: 'sn-v1-2-2',
@@ -223,7 +224,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "D\'où venez-vous?" en Shona?',
         correctAnswer: 'Unobva kupi?',
         correctAnswerFr: 'Unobva kupi?',
-        options: ['Unobva kupi?', 'Ndatenda kupi?', 'Chisarai zvakanaka kupi?', 'Ndapota kupi?']
+        options: ['Unobva kupi?', 'Ndinobva...', 'Unoita basa rei?', 'Unogona kundibatsira here?']
       },
       {
         id: 'sn-v1-2-4',
@@ -240,7 +241,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Quel âge avez-vous?" en Shona?',
         correctAnswer: 'Une makore mangani?',
         correctAnswerFr: 'Une makore mangani?',
-        options: ['Une makore mangani?', 'Ndatenda makore?', 'Chisarai zvakanaka makore?', 'Ndapota makore?']
+        options: ['Une makore mangani?', 'Taura zvishoma nezvishoma', 'Unobva kupi?', 'Unoita basa rei?']
       },
       {
         id: 'sn-v1-2-6',
@@ -257,7 +258,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Où habitez-vous?" en Shona?',
         correctAnswer: 'Unogara kupi?',
         correctAnswerFr: 'Unogara kupi?',
-        options: ['Unogara kupi?', 'Ndatenda kupi?', 'Chisarai zvakanaka kupi?', 'Ndapota kupi?']
+        options: ['Unogara kupi?', 'Handitauri ChiShona zvakanaka', 'Taura zvishoma nezvishoma', 'Unobva kupi?']
       },
       {
         id: 'sn-v1-2-8',
@@ -272,9 +273,9 @@ export const shonaLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "What do you do?" in Shona?',
         questionFr: 'Comment dit-on "Que faites-vous?" en Shona?',
-        correctAnswer: 'Unoita sei?',
-        correctAnswerFr: 'Unoita sei?',
-        options: ['Unoita sei?', 'Ndatenda sei?', 'Chisarai zvakanaka sei?', 'Ndapota sei?']
+        correctAnswer: 'Unoita basa rei?',
+        correctAnswerFr: 'Unoita basa rei?',
+        options: ['Unoita basa rei?', 'Unogara kupi?', 'Handitauri ChiShona zvakanaka', 'Taura zvishoma nezvishoma']
       },
       {
         id: 'sn-v1-2-10',
@@ -291,7 +292,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "J\'apprends le Shona" en Shona?',
         correctAnswer: 'Ndiri kudzidza ChiShona',
         correctAnswerFr: 'Ndiri kudzidza ChiShona',
-        options: ['Ndiri kudzidza ChiShona', 'Ndatenda ChiShona', 'Chisarai zvakanaka ChiShona', 'Ndapota ChiShona']
+        options: ['Ndiri kudzidza ChiShona', 'Zita rangu ndi...', 'Unogara kupi?', 'Handitauri ChiShona zvakanaka']
       },
       {
         id: 'sn-v1-2-12',
@@ -308,7 +309,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Je ne parle pas bien Shona" en Shona?',
         correctAnswer: 'Handitauri ChiShona zvakanaka',
         correctAnswerFr: 'Handitauri ChiShona zvakanaka',
-        options: ['Handitauri ChiShona zvakanaka', 'Ndatenda ChiShona', 'Chisarai zvakanaka ChiShona', 'Ndapota ChiShona']
+        options: ['Handitauri ChiShona zvakanaka', 'Unogona kuzvidzokorora here?', 'Zita rangu ndi...', 'Unogara kupi?']
       },
       {
         id: 'sn-v1-2-14',
@@ -323,9 +324,9 @@ export const shonaLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "Of course" in Shona?',
         questionFr: 'Comment dit-on "Bien sûr" en Shona?',
-        correctAnswer: 'Hongu',
-        correctAnswerFr: 'Hongu',
-        options: ['Hongu', 'Kwete', 'Ndatenda', 'Ndapota']
+        correctAnswer: 'Zvirokwazvo',
+        correctAnswerFr: 'Zvirokwazvo',
+        options: ['Zvirokwazvo', 'Ndiri kudzidza ChiShona', 'Unogona kuzvidzokorora here?', 'Zita rangu ndi...']
       },
       {
         id: 'sn-v1-2-16',
@@ -334,7 +335,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "J\'ai besoin d\'aide" en Shona?',
         correctAnswer: 'Ndiri kuda rubatsiro',
         correctAnswerFr: 'Ndiri kuda rubatsiro',
-        options: ['Ndiri kuda rubatsiro', 'Ndatenda rubatsiro', 'Chisarai zvakanaka rubatsiro', 'Ndapota rubatsiro']
+        options: ['Ndiri kuda rubatsiro', 'Ndanzwisisa', 'Ndinobva...', 'Unoita basa rei?']
       },
       {
         id: 'sn-v1-2-17',
@@ -349,17 +350,17 @@ export const shonaLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "Speak slowly" in Shona?',
         questionFr: 'Comment dit-on "Parlez lentement" en Shona?',
-        correctAnswer: 'Taura zvishoma',
-        correctAnswerFr: 'Taura zvishoma',
-        options: ['Taura zvishoma', 'Taura ndatenda', 'Taura chisarai zvakanaka', 'Taura ndapota']
+        correctAnswer: 'Taura zvishoma nezvishoma',
+        correctAnswerFr: 'Taura zvishoma nezvishoma',
+        options: ['Taura zvishoma nezvishoma', 'Handitauri ChiShona zvakanaka', 'Ndanzwisisa', 'Ndinobva...']
       },
       {
         id: 'sn-v1-2-19',
         type: 'type-answer',
         question: 'Type "I understand" in Shona',
         questionFr: 'Tapez "Je comprends" en Shona',
-        correctAnswer: 'Ndinzwisisa',
-        correctAnswerFr: 'Ndinzwisisa'
+        correctAnswer: 'Ndanzwisisa',
+        correctAnswerFr: 'Ndanzwisisa'
       },
       {
         id: 'sn-v1-2-20',
@@ -368,7 +369,7 @@ export const shonaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "C\'est correct" en Shona?',
         correctAnswer: 'Ndizvo',
         correctAnswerFr: 'Ndizvo',
-        options: ['Ndizvo', 'Kwete', 'Ndatenda', 'Ndapota']
+        options: ['Ndizvo', 'Ndinogara...', 'Handitauri ChiShona zvakanaka', 'Taura zvishoma nezvishoma']
       }
     ]
   }

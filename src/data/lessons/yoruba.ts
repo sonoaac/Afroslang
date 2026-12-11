@@ -110,7 +110,8 @@ export const yorubaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "See you later" in Yoruba',
         questionFr: 'Tapez "À bientôt" en Yoruba',
-        correctAnswer: 'O dabo'
+        correctAnswer: 'O digba',
+        acceptedAnswers: ['Ma a ri ẹ']
       },
       {
         id: 'yo-v14',
@@ -206,8 +207,9 @@ export const yorubaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "Where are you from?" in Yoruba?',
         questionFr: 'Comment dit-on "D\'où venez-vous?" en Yoruba?',
-        correctAnswer: 'Nibo ni o wa?',
-        options: ['Nibo ni o wa?', 'Kini orukọ rẹ?', 'Bawo ni o?', 'Nibo ni o ngbe?']
+        correctAnswer: 'Nibo lo ti wa?',
+        acceptedAnswers: ['Nibo ni o ti wa?'],
+        options: ['Nibo lo ti wa?', 'Kini orukọ rẹ?', 'Bawo ni o?', 'Nibo ni o ngbe?']
       },
       {
         id: 'yo-v25',
@@ -229,8 +231,8 @@ export const yorubaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "How old are you?" in Yoruba?',
         questionFr: 'Comment dit-on "Quel âge avez-vous?" en Yoruba?',
-        correctAnswer: 'Melọ ni o dọgba?',
-        options: ['Melọ ni o dọgba?', 'Kini orukọ rẹ?', 'Bawo ni o?', 'Nibo ni o wa?']
+        correctAnswer: 'Ọmọ ọdun melo ni ọ?',
+        options: ['Ọmọ ọdun melo ni ọ?', 'Kini orukọ rẹ?', 'Bawo ni o?', 'Nibo ni o wa?']
       },
       {
         id: 'yo-v28',
@@ -245,7 +247,7 @@ export const yorubaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "I am ... years old" in Yoruba',
         questionFr: 'Tapez "J\'ai ... ans" en Yoruba',
-        correctAnswer: 'Mo ni ọdun...'
+        correctAnswer: 'Mo jẹ ọmọ ọdun...'
       },
       {
         id: 'yo-v30',
@@ -291,15 +293,17 @@ export const yorubaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "I am a student" in Yoruba',
         questionFr: 'Tapez "Je suis étudiant" en Yoruba',
-        correctAnswer: 'Emi ni akẹkọ'
+        correctAnswer: 'Akẹkọ ni mi',
+        acceptedAnswers: ['Emi ni akẹkọ']
       },
       {
         id: 'yo-v36',
         type: 'multiple-choice',
         question: 'How do you say "I am a teacher" in Yoruba?',
         questionFr: 'Comment dit-on "Je suis enseignant" en Yoruba?',
-        correctAnswer: 'Emi ni olukọ',
-        options: ['Emi ni olukọ', 'Emi ni akẹkọ', 'Emi ni dokita', 'Emi ni oṣiṣẹ']
+        correctAnswer: 'Olukọ ni mi',
+        acceptedAnswers: ['Emi ni olukọ'],
+        options: ['Olukọ ni mi', 'Emi ni akẹkọ', 'Emi ni dokita', 'Emi ni oṣiṣẹ']
       },
       {
         id: 'yo-v37',
@@ -314,7 +318,8 @@ export const yorubaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "I am a doctor" in Yoruba',
         questionFr: 'Tapez "Je suis médecin" en Yoruba',
-        correctAnswer: 'Emi ni dokita'
+        correctAnswer: 'Dokita ni mi',
+        acceptedAnswers: ['Emi ni dokita']
       },
       {
         id: 'yo-v39',
@@ -561,8 +566,8 @@ export const yorubaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "Brother" in Yoruba?',
         questionFr: 'Comment dit-on "Frère" en Yoruba?',
-        correctAnswer: 'Aburo',
-        options: ['Aburo', 'Arabinrin', 'Baba', 'Iya']
+        correctAnswer: 'Arakunrin',
+        options: ['Arakunrin', 'Arabinrin', 'Baba', 'Iya']
       },
       {
         id: 'yo-v68',
@@ -646,7 +651,8 @@ export const yorubaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "Church" in Yoruba',
         questionFr: 'Tapez "Église" en Yoruba',
-        correctAnswer: 'Ile-ẹsin'
+        correctAnswer: 'Ṣọọṣi',
+        acceptedAnswers: ['Ile ijọsin']
       },
       {
         id: 'yo-v79',
@@ -679,10 +685,10 @@ export const yorubaLessons: RawLesson[] = [
       {
         id: 'yo-v81',
         type: 'multiple-choice',
-        question: 'Complete: "Bawo ni, ___ ni o?"',
-        questionFr: 'Compléter: "Bawo ni, ___ ni o?"',
-        correctAnswer: 'bawo',
-        options: ['bawo', 'nibo', 'kini', 'melọ']
+        question: 'Complete: "Bawo ___?" (How are you?)',
+        questionFr: 'Complétez : "Bawo ___?" (Comment allez-vous ?)',
+        correctAnswer: 'ni',
+        options: ['ni', 'lo', 'ti', 'si']
       },
       {
         id: 'yo-v82',
@@ -817,10 +823,10 @@ export const yorubaLessons: RawLesson[] = [
       {
         id: 'yo-v99',
         type: 'multiple-choice',
-        question: 'Complete: "Orukọ mi ni ___" (My name is...)',
-        questionFr: 'Compléter: "Orukọ mi ni ___" (Je m\'appelle...)',
-        correctAnswer: '...',
-        options: ['...', 'Beeni', 'Rara', 'Jowo']
+        question: 'Complete: "Orukọ ___ ni Ade" (My name is Ade)',
+        questionFr: 'Complétez : "Orukọ ___ ni Ade" (Je m\'appelle Ade)',
+        correctAnswer: 'mi',
+        options: ['mi', 'rẹ', 'wa', 'yin']
       },
       {
         id: 'yo-v100',
@@ -932,7 +938,7 @@ export const yorubaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "I clean" in Yoruba',
         questionFr: 'Tapez "Je nettoie" en Yoruba',
-        correctAnswer: 'Mo nṣe ile'
+        correctAnswer: 'Mo n nu ile'
       },
       {
         id: 'yo-v113',
@@ -978,7 +984,7 @@ export const yorubaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "I listen" in Yoruba',
         questionFr: 'Tapez "J\'écoute" en Yoruba',
-        correctAnswer: 'Mo ngboran'
+        correctAnswer: 'Mo n tẹtisi'
       },
       {
         id: 'yo-v119',
@@ -1029,21 +1035,21 @@ export const yorubaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "I am thirsty" in Yoruba',
         questionFr: 'Tapez "J\'ai soif" en Yoruba',
-        correctAnswer: 'Omi npa mi'
+        correctAnswer: 'Ongbẹ n gbẹ mi'
       },
       {
         id: 'yo-v124',
         type: 'multiple-choice',
         question: 'How do you say "I am tired" in Yoruba?',
         questionFr: 'Comment dit-on "Je suis fatigué" en Yoruba?',
-        correctAnswer: 'Ororo npa mi',
-        options: ['Ororo npa mi', 'Ebi npa mi', 'Omi npa mi', 'Gbona npa mi']
+        correctAnswer: 'O rẹ mi',
+        options: ['O rẹ mi', 'Ebi npa mi', 'Omi npa mi', 'Gbona npa mi']
       },
       {
         id: 'yo-v125',
         type: 'multiple-choice',
-        question: '"Ororo npa mi" means:',
-        questionFr: '"Ororo npa mi" signifie:',
+        question: '"O rẹ mi" means:',
+        questionFr: '"O rẹ mi" signifie:',
         correctAnswer: 'I am tired',
         options: ['I am tired', 'I am hungry', 'I am thirsty', 'I am hot']
       },
@@ -1052,21 +1058,21 @@ export const yorubaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "I am hot" in Yoruba',
         questionFr: 'Tapez "J\'ai chaud" en Yoruba',
-        correctAnswer: 'Gbona npa mi'
+        correctAnswer: 'Ooru n mu mi'
       },
       {
         id: 'yo-v127',
         type: 'multiple-choice',
         question: 'How do you say "I am cold" in Yoruba?',
         questionFr: 'Comment dit-on "J\'ai froid" en Yoruba?',
-        correctAnswer: 'Tutu npa mi',
-        options: ['Tutu npa mi', 'Gbona npa mi', 'Ororo npa mi', 'Ebi npa mi']
+        correctAnswer: 'Otutu n mu mi',
+        options: ['Otutu n mu mi', 'Gbona npa mi', 'Ororo npa mi', 'Ebi npa mi']
       },
       {
         id: 'yo-v128',
         type: 'multiple-choice',
-        question: 'What does "Tutu npa mi" mean?',
-        questionFr: 'Que signifie "Tutu npa mi"?',
+        question: 'What does "Otutu n mu mi" mean?',
+        questionFr: 'Que signifie "Otutu n mu mi"?',
         correctAnswer: 'I am cold',
         options: ['I am cold', 'I am hot', 'I am tired', 'I am hungry']
       },
@@ -1075,7 +1081,8 @@ export const yorubaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "I am happy" in Yoruba',
         questionFr: 'Tapez "Je suis heureux" en Yoruba',
-        correctAnswer: 'Mo dun'
+        correctAnswer: 'Inu mi dun',
+        acceptedAnswers: ['Mo yọ']
       },
       {
         id: 'yo-v130',
@@ -1105,14 +1112,15 @@ export const yorubaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "I am sick" in Yoruba?',
         questionFr: 'Comment dit-on "Je suis malade" en Yoruba?',
-        correctAnswer: 'Mo nṣaaju',
-        options: ['Mo nṣaaju', 'Mo binu', 'Mo banuje', 'Mo dun']
+        correctAnswer: 'Ara mi ko ya',
+        acceptedAnswers: ['Mo n ṣaisan'],
+        options: ['Ara mi ko ya', 'Mo binu', 'Mo banuje', 'Mo dun']
       },
       {
         id: 'yo-v134',
         type: 'multiple-choice',
-        question: 'What does "Mo nṣaaju" mean?',
-        questionFr: 'Que signifie "Mo nṣaaju"?',
+        question: 'What does "Ara mi ko ya" mean?',
+        questionFr: 'Que signifie "Ara mi ko ya"?',
         correctAnswer: 'I am sick',
         options: ['I am sick', 'I am angry', 'I am sad', 'I am happy']
       },
@@ -1128,14 +1136,14 @@ export const yorubaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "I am busy" in Yoruba?',
         questionFr: 'Comment dit-on "Je suis occupé" en Yoruba?',
-        correctAnswer: 'Mo nṣe iṣẹ',
-        options: ['Mo nṣe iṣẹ', 'Mo wa daadaa', 'Mo nṣaaju', 'Mo binu']
+        correctAnswer: 'Ọwọ mi di',
+        options: ['Ọwọ mi di', 'Mo wa daadaa', 'Mo nṣaaju', 'Mo binu']
       },
       {
         id: 'yo-v137',
         type: 'multiple-choice',
-        question: 'What does "Mo nṣe iṣẹ" mean?',
-        questionFr: 'Que signifie "Mo nṣe iṣẹ"?',
+        question: 'What does "Ọwọ mi di" mean?',
+        questionFr: 'Que signifie "Ọwọ mi di"?',
         correctAnswer: 'I am busy',
         options: ['I am busy', 'I am well', 'I am sick', 'I am angry']
       },
@@ -1418,8 +1426,8 @@ export const yorubaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'Which phrase do you use to comfort someone after an accident?',
         questionFr: 'Quelle phrase utilisez-vous pour réconforter quelqu\'un après un accident?',
-        correctAnswer: 'E ma binu',
-        options: ['E ma binu', 'Bẹẹni', 'E se', 'O dara']
+        correctAnswer: 'Pẹlẹ',
+        options: ['Pẹlẹ', 'Bẹẹni', 'E se', 'O dara']
       },
       {
         id: 'yo-s2-2-10',
@@ -1668,8 +1676,8 @@ export const yorubaLessons: RawLesson[] = [
       {
         id: 'yo-s2-3-19',
         type: 'multiple-choice',
-        question: 'What does "Mo ko gba" mean?',
-        questionFr: 'Que signifie "Mo ko gba"?',
+        question: 'What does "Emi ko gba" mean?',
+        questionFr: 'Que signifie "Emi ko gba"?',
         correctAnswer: 'I don\'t agree',
         options: ['I don\'t agree', 'I agree', 'I don\'t know', 'I refuse']
       },
@@ -2057,8 +2065,9 @@ export const yorubaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "beautiful" in Yoruba?',
         questionFr: 'Comment dit-on "beau/belle" en Yoruba?',
-        correctAnswer: 'Ẹwà',
-        options: ['Ẹwà', 'O dara', 'Mo yọ', 'O ṣe daadaa']
+        correctAnswer: 'Lẹwa',
+        acceptedAnswers: ['Arẹwa'],
+        options: ['Lẹwa', 'O dara', 'Mo yọ', 'O ṣe daadaa']
       },
       {
         id: 'yo-s2-6-4',
@@ -2088,8 +2097,8 @@ export const yorubaLessons: RawLesson[] = [
       {
         id: 'yo-s2-6-7',
         type: 'multiple-choice',
-        question: 'What does "Ẹ kú irẹlẹ" mean?',
-        questionFr: 'Que signifie "Ẹ kú irẹlẹ"?',
+        question: 'What does "Ẹ kú iṣẹ" mean?',
+        questionFr: 'Que signifie "Ẹ kú iṣẹ"?',
         correctAnswer: 'Well done (for humility/effort)',
         options: ['Well done (for humility/effort)', 'You are beautiful', 'Thank you', 'Good morning']
       },
@@ -2122,7 +2131,8 @@ export const yorubaLessons: RawLesson[] = [
         type: 'type-answer',
         question: 'Type "beautiful" in Yoruba',
         questionFr: 'Tapez "beau/belle" en Yoruba',
-        correctAnswer: 'Ẹwà'
+        correctAnswer: 'Lẹwa',
+        acceptedAnswers: ['Arẹwa']
       },
       {
         id: 'yo-s2-6-12',
@@ -2162,8 +2172,8 @@ export const yorubaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "you are beautiful" in Yoruba?',
         questionFr: 'Comment dit-on "tu es beau/belle" en Yoruba?',
-        correctAnswer: 'Iwọ jẹ ẹwà',
-        options: ['Iwọ jẹ ẹwà', 'Iwọ jẹ daadaa', 'O dara pupọ', 'Ẹwà daadaa']
+        correctAnswer: 'O lẹwa',
+        options: ['O lẹwa', 'Iwọ jẹ daadaa', 'O dara pupọ', 'Ẹwà daadaa']
       },
       {
         id: 'yo-s2-6-17',
@@ -2358,8 +2368,8 @@ export const yorubaLessons: RawLesson[] = [
         type: 'multiple-choice',
         question: 'What does "Ẹwà" mean?',
         questionFr: 'Que signifie "Ẹwà"?',
-        correctAnswer: 'Beautiful',
-        options: ['Beautiful', 'Good', 'Smart', 'Happy']
+        correctAnswer: 'Beauty',
+        options: ['Beauty', 'Good', 'Smart', 'Happy']
       },
       {
         id: 'yo-s2-7-20',

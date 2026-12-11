@@ -1,7 +1,7 @@
 import { Lesson } from '../../types';
 
 export const amharicLessons: Lesson[] = [
-  // Stage 1, Mission 1: Greetings
+  // Stage 1, Mission 1: Basic Greetings
   {
     id: 'am-vocab-1-1',
     stageId: 'amharic-stage-1',
@@ -18,7 +18,7 @@ export const amharicLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Bonjour" en Amharique?',
         correctAnswer: 'Selam',
         correctAnswerFr: 'Selam',
-        options: ['Selam', 'Dehna hun', 'Ameseginalehu', 'Ebakeh']
+        options: ['Selam', 'Dehna hun', 'Yikirta', 'Endemin ameshih?']
       },
       {
         id: 'am-v1-1-2',
@@ -45,7 +45,7 @@ export const amharicLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Bonjour" (matin) en Amharique?',
         correctAnswer: 'Endemin aderu',
         correctAnswerFr: 'Endemin aderu',
-        options: ['Endemin aderu', 'Endemin amesh', 'Endemin adersh', 'Selam']
+        options: ['Endemin aderu', 'Dehna negn', 'Minim aydelem', 'Mnalbat']
       },
       {
         id: 'am-v1-1-5',
@@ -72,76 +72,77 @@ export const amharicLessons: Lesson[] = [
         questionFr: 'Comment dit-on "S\'il vous plaît" en Amharique?',
         correctAnswer: 'Ebakeh',
         correctAnswerFr: 'Ebakeh',
-        options: ['Ebakeh', 'Ameseginalehu', 'Dehna hun', 'Selam']
+        options: ['Ebakeh', 'Behuala enegenagnalen', 'Ay', 'Dehna hun']
       },
       {
         id: 'am-v1-1-8',
         type: 'multiple-choice',
         question: 'How do you respond to "Endemin neh?"?',
         questionFr: 'Comment répondez-vous à "Endemin neh?"?',
-        correctAnswer: 'Dehna neh',
-        correctAnswerFr: 'Dehna neh',
-        options: ['Dehna neh', 'Selam', 'Dehna hun', 'Ameseginalehu']
+        correctAnswer: 'Dehna negn',
+        correctAnswerFr: 'Dehna negn',
+        options: ['Dehna negn', 'Algebagnim', 'Ameseginalehu', 'Behuala enegenagnalen']
       },
       {
         id: 'am-v1-1-9',
         type: 'type-answer',
         question: 'Type "Excuse me" in Amharic',
         questionFr: 'Tapez "Excusez-moi" en Amharique',
-        correctAnswer: 'Aznallo',
-        correctAnswerFr: 'Aznallo'
+        correctAnswer: 'Yikirta',
+        correctAnswerFr: 'Yikirta'
       },
       {
         id: 'am-v1-1-10',
         type: 'multiple-choice',
         question: 'What is "Sorry" in Amharic?',
         questionFr: 'Comment dit-on "Désolé" en Amharique?',
-        correctAnswer: 'Aznallo',
-        correctAnswerFr: 'Aznallo',
-        options: ['Aznallo', 'Ameseginalehu', 'Ebakeh', 'Dehna hun']
+        correctAnswer: 'Aznalehu',
+        correctAnswerFr: 'Aznalehu',
+        options: ['Aznalehu', 'Awo', 'Selam', 'Dehna negn']
       },
       {
         id: 'am-v1-1-11',
         type: 'multiple-choice',
         question: 'How do you say "Nice to meet you" in Amharic?',
         questionFr: 'Comment dit-on "Ravi de vous rencontrer" en Amharique?',
-        correctAnswer: 'Ameseginalehu',
-        correctAnswerFr: 'Ameseginalehu',
-        options: ['Ameseginalehu', 'Endemin neh?', 'Selam', 'Dehna hun']
+        correctAnswer: 'Tewawekin dess bilognal',
+        correctAnswerFr: 'Tewawekin dess bilognal',
+        options: ['Tewawekin dess bilognal', 'Endemin aderu', 'Aznalehu', 'Awo']
       },
       {
         id: 'am-v1-1-12',
         type: 'type-answer',
         question: 'Type "See you later" in Amharic',
         questionFr: 'Tapez "À bientôt" en Amharique',
-        correctAnswer: 'Yihun',
-        correctAnswerFr: 'Yihun'
+        correctAnswer: 'Behuala enegenagnalen',
+        correctAnswerFr: 'Behuala enegenagnalen'
       },
       {
         id: 'am-v1-1-13',
         type: 'multiple-choice',
         question: 'What is "You\'re welcome" in Amharic?',
         questionFr: 'Comment dit-on "De rien" en Amharique?',
-        correctAnswer: 'Ameseginalehu',
-        correctAnswerFr: 'Ameseginalehu',
-        options: ['Ameseginalehu', 'Ebakeh', 'Aznallo', 'Selam']
+        correctAnswer: 'Minim aydelem',
+        correctAnswerFr: 'Minim aydelem',
+        options: ['Minim aydelem', 'Alawkim', 'Ebakeh', 'Behuala enegenagnalen']
       },
       {
         id: 'am-v1-1-14',
         type: 'multiple-choice',
         question: 'How do you say "Good evening" in Amharic?',
         questionFr: 'Comment dit-on "Bonsoir" en Amharique?',
-        correctAnswer: 'Endemin amesh',
-        correctAnswerFr: 'Endemin amesh',
-        options: ['Endemin amesh', 'Endemin aderu', 'Endemin adersh', 'Selam']
+        correctAnswer: 'Endemin ameshih?',
+        correctAnswerFr: 'Endemin ameshih?',
+        acceptedAnswers: ['Endemin amesh'],
+        options: ['Endemin ameshih?', 'Yikirta', 'Dehna eder', 'Alawkim']
       },
       {
         id: 'am-v1-1-15',
         type: 'type-answer',
         question: 'Type "Good night" in Amharic',
         questionFr: 'Tapez "Bonne nuit" en Amharique',
-        correctAnswer: 'Endemin aderu',
-        correctAnswerFr: 'Endemin aderu'
+        correctAnswer: 'Dehna eder',
+        correctAnswerFr: 'Dehna eder'
       },
       {
         id: 'am-v1-1-16',
@@ -150,7 +151,7 @@ export const amharicLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Oui" en Amharique?',
         correctAnswer: 'Awo',
         correctAnswerFr: 'Awo',
-        options: ['Awo', 'Ay', 'Ameseginalehu', 'Selam']
+        options: ['Awo', 'Ameseginalehu', 'Tewawekin dess bilognal', 'Ay']
       },
       {
         id: 'am-v1-1-17',
@@ -159,37 +160,37 @@ export const amharicLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Non" en Amharique?',
         correctAnswer: 'Ay',
         correctAnswerFr: 'Ay',
-        options: ['Ay', 'Awo', 'Dehna hun', 'Ebakeh']
+        options: ['Ay', 'Minim aydelem', 'Algebagnim', 'Ameseginalehu']
       },
       {
         id: 'am-v1-1-18',
         type: 'type-answer',
         question: 'Type "Maybe" in Amharic',
         questionFr: 'Tapez "Peut-être" en Amharique',
-        correctAnswer: 'Yihun',
-        correctAnswerFr: 'Yihun'
+        correctAnswer: 'Mnalbat',
+        correctAnswerFr: 'Mnalbat'
       },
       {
         id: 'am-v1-1-19',
         type: 'multiple-choice',
         question: 'What is "I don\'t understand" in Amharic?',
         questionFr: 'Comment dit-on "Je ne comprends pas" en Amharique?',
-        correctAnswer: 'Algebagn',
-        correctAnswerFr: 'Algebagn',
-        options: ['Algebagn', 'Ameseginalehu', 'Dehna hun', 'Aznallo']
+        correctAnswer: 'Algebagnim',
+        correctAnswerFr: 'Algebagnim',
+        options: ['Algebagnim', 'Aznalehu', 'Dehna eder', 'Selam']
       },
       {
         id: 'am-v1-1-20',
         type: 'multiple-choice',
         question: 'How do you say "I don\'t know" in Amharic?',
         questionFr: 'Comment dit-on "Je ne sais pas" en Amharique?',
-        correctAnswer: 'Algebagn',
-        correctAnswerFr: 'Algebagn',
-        options: ['Algebagn', 'Ameseginalehu', 'Dehna hun', 'Aznallo']
+        correctAnswer: 'Alawkim',
+        correctAnswerFr: 'Alawkim',
+        options: ['Alawkim', 'Ay', 'Endemin aderu', 'Aznalehu']
       }
     ]
   },
-  // Stage 1, Lesson 2: Common Phrases
+  // Stage 1, Mission 2: Common Phrases
   {
     id: 'am-vocab-1-2',
     stageId: 'amharic-stage-1',
@@ -204,171 +205,173 @@ export const amharicLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'How do you say "What is your name?" in Amharic?',
         questionFr: 'Comment dit-on "Comment vous appelez-vous?" en Amharique?',
-        correctAnswer: 'Simeh man naw?',
-        correctAnswerFr: 'Simeh man naw?',
-        options: ['Simeh man naw?', 'Ameseginalehu man?', 'Dehna hun man?', 'Ebakeh man?']
+        correctAnswer: 'Simih man new?',
+        correctAnswerFr: 'Simih man new?',
+        acceptedAnswers: ['Simeh man naw?'],
+        options: ['Simih man new?', 'Sirah min dinew?', 'Lirdagn tichilaleh?', 'Gebagn']
       },
       {
         id: 'am-v1-2-2',
         type: 'type-answer',
         question: 'Type "My name is..." in Amharic',
         questionFr: 'Tapez "Je m\'appelle..." en Amharique',
-        correctAnswer: 'Simeh... naw',
-        correctAnswerFr: 'Simeh... naw'
+        correctAnswer: 'Sime ... new',
+        correctAnswerFr: 'Sime ... new',
+        acceptedAnswers: ['Sime... naw']
       },
       {
         id: 'am-v1-2-3',
         type: 'multiple-choice',
         question: 'What is "Where are you from?" in Amharic?',
         questionFr: 'Comment dit-on "D\'où venez-vous?" en Amharique?',
-        correctAnswer: 'Ke man naw?',
-        correctAnswerFr: 'Ke man naw?',
-        options: ['Ke man naw?', 'Ameseginalehu man?', 'Dehna hun man?', 'Ebakeh man?']
+        correctAnswer: 'Ke yet neh?',
+        correctAnswerFr: 'Ke yet neh?',
+        options: ['Ke yet neh?', 'Ke ... negn', 'Sirah min dinew?', 'Lirdagn tichilaleh?']
       },
       {
         id: 'am-v1-2-4',
         type: 'type-answer',
         question: 'Type "I am from..." in Amharic',
         questionFr: 'Tapez "Je viens de..." en Amharique',
-        correctAnswer: 'Ke... naw',
-        correctAnswerFr: 'Ke... naw'
+        correctAnswer: 'Ke ... negn',
+        correctAnswerFr: 'Ke ... negn'
       },
       {
         id: 'am-v1-2-5',
         type: 'multiple-choice',
         question: 'How do you say "How old are you?" in Amharic?',
         questionFr: 'Comment dit-on "Quel âge avez-vous?" en Amharique?',
-        correctAnswer: 'Ante temen naw?',
-        correctAnswerFr: 'Ante temen naw?',
-        options: ['Ante temen naw?', 'Ameseginalehu temen?', 'Dehna hun temen?', 'Ebakeh temen?']
+        correctAnswer: 'Edmeh sint new?',
+        correctAnswerFr: 'Edmeh sint new?',
+        options: ['Edmeh sint new?', 'Kes bileh tenager', 'Ke yet neh?', 'Sirah min dinew?']
       },
       {
         id: 'am-v1-2-6',
         type: 'type-answer',
         question: 'Type "I am ... years old" in Amharic',
         questionFr: 'Tapez "J\'ai ... ans" en Amharique',
-        correctAnswer: 'Ene... temen naw',
-        correctAnswerFr: 'Ene... temen naw'
+        correctAnswer: 'Edme ... new',
+        correctAnswerFr: 'Edme ... new'
       },
       {
         id: 'am-v1-2-7',
         type: 'multiple-choice',
         question: 'What is "Where do you live?" in Amharic?',
         questionFr: 'Comment dit-on "Où habitez-vous?" en Amharique?',
-        correctAnswer: 'Ke man naw?',
-        correctAnswerFr: 'Ke man naw?',
-        options: ['Ke man naw?', 'Ameseginalehu man?', 'Dehna hun man?', 'Ebakeh man?']
+        correctAnswer: 'Yet tinoraleh?',
+        correctAnswerFr: 'Yet tinoraleh?',
+        options: ['Yet tinoraleh?', 'Amarigna bedenb alchilim', 'Kes bileh tenager', 'Ke yet neh?']
       },
       {
         id: 'am-v1-2-8',
         type: 'type-answer',
         question: 'Type "I live in..." in Amharic',
         questionFr: 'Tapez "J\'habite à..." en Amharique',
-        correctAnswer: 'Ene... naw',
-        correctAnswerFr: 'Ene... naw'
+        correctAnswer: '... enoralehu',
+        correctAnswerFr: '... enoralehu'
       },
       {
         id: 'am-v1-2-9',
         type: 'multiple-choice',
         question: 'How do you say "What do you do?" in Amharic?',
         questionFr: 'Comment dit-on "Que faites-vous?" en Amharique?',
-        correctAnswer: 'Ante min naw?',
-        correctAnswerFr: 'Ante min naw?',
-        options: ['Ante min naw?', 'Ameseginalehu min?', 'Dehna hun min?', 'Ebakeh min?']
+        correctAnswer: 'Sirah min dinew?',
+        correctAnswerFr: 'Sirah min dinew?',
+        options: ['Sirah min dinew?', 'Yet tinoraleh?', 'Amarigna bedenb alchilim', 'Kes bileh tenager']
       },
       {
         id: 'am-v1-2-10',
         type: 'type-answer',
         question: 'Type "I am a student" in Amharic',
         questionFr: 'Tapez "Je suis étudiant" en Amharique',
-        correctAnswer: 'Ene temari naw',
-        correctAnswerFr: 'Ene temari naw'
+        correctAnswer: 'Temari negn',
+        correctAnswerFr: 'Temari negn'
       },
       {
         id: 'am-v1-2-11',
         type: 'multiple-choice',
         question: 'What is "I am learning Amharic" in Amharic?',
         questionFr: 'Comment dit-on "J\'apprends l\'Amharique" en Amharique?',
-        correctAnswer: 'Ene Amharic temari naw',
-        correctAnswerFr: 'Ene Amharic temari naw',
-        options: ['Ene Amharic temari naw', 'Ameseginalehu Amharic', 'Dehna hun Amharic', 'Ebakeh Amharic']
+        correctAnswer: 'Amarigna eyetemarku new',
+        correctAnswerFr: 'Amarigna eyetemarku new',
+        options: ['Amarigna eyetemarku new', 'Sime ... new', 'Yet tinoraleh?', 'Amarigna bedenb alchilim']
       },
       {
         id: 'am-v1-2-12',
         type: 'type-answer',
         question: 'Type "I speak a little Amharic" in Amharic',
         questionFr: 'Tapez "Je parle un peu Amharique" en Amharique',
-        correctAnswer: 'Ene Amharic tichil naw',
-        correctAnswerFr: 'Ene Amharic tichil naw'
+        correctAnswer: 'Tinish Amarigna echilalehu',
+        correctAnswerFr: 'Tinish Amarigna echilalehu'
       },
       {
         id: 'am-v1-2-13',
         type: 'multiple-choice',
         question: 'How do you say "I don\'t speak Amharic well" in Amharic?',
         questionFr: 'Comment dit-on "Je ne parle pas bien Amharique" en Amharique?',
-        correctAnswer: 'Ene Amharic tichil naw',
-        correctAnswerFr: 'Ene Amharic tichil naw',
-        options: ['Ene Amharic tichil naw', 'Ameseginalehu Amharic', 'Dehna hun Amharic', 'Ebakeh Amharic']
+        correctAnswer: 'Amarigna bedenb alchilim',
+        correctAnswerFr: 'Amarigna bedenb alchilim',
+        options: ['Amarigna bedenb alchilim', 'Indegena tinagraleh?', 'Sime ... new', 'Yet tinoraleh?']
       },
       {
         id: 'am-v1-2-14',
         type: 'type-answer',
         question: 'Type "Can you help me?" in Amharic',
         questionFr: 'Tapez "Pouvez-vous m\'aider?" en Amharique',
-        correctAnswer: 'Ante lege naw?',
-        correctAnswerFr: 'Ante lege naw?'
+        correctAnswer: 'Lirdagn tichilaleh?',
+        correctAnswerFr: 'Lirdagn tichilaleh?'
       },
       {
         id: 'am-v1-2-15',
         type: 'multiple-choice',
         question: 'What is "Of course" in Amharic?',
         questionFr: 'Comment dit-on "Bien sûr" en Amharique?',
-        correctAnswer: 'Awo',
-        correctAnswerFr: 'Awo',
-        options: ['Awo', 'Ay', 'Ameseginalehu', 'Ebakeh']
+        correctAnswer: 'Bergit',
+        correctAnswerFr: 'Bergit',
+        options: ['Bergit', 'Amarigna eyetemarku new', 'Indegena tinagraleh?', 'Sime ... new']
       },
       {
         id: 'am-v1-2-16',
         type: 'multiple-choice',
         question: 'How do you say "I need help" in Amharic?',
         questionFr: 'Comment dit-on "J\'ai besoin d\'aide" en Amharique?',
-        correctAnswer: 'Ene lege naw',
-        correctAnswerFr: 'Ene lege naw',
-        options: ['Ene lege naw', 'Ameseginalehu lege', 'Dehna hun lege', 'Ebakeh lege']
+        correctAnswer: 'Irdata yasfeligegnal',
+        correctAnswerFr: 'Irdata yasfeligegnal',
+        options: ['Irdata yasfeligegnal', 'Gebagn', 'Ke ... negn', 'Sirah min dinew?']
       },
       {
         id: 'am-v1-2-17',
         type: 'type-answer',
         question: 'Type "Can you repeat that?" in Amharic',
         questionFr: 'Tapez "Pouvez-vous répéter?" en Amharique',
-        correctAnswer: 'Ante asan naw?',
-        correctAnswerFr: 'Ante asan naw?'
+        correctAnswer: 'Indegena tinagraleh?',
+        correctAnswerFr: 'Indegena tinagraleh?'
       },
       {
         id: 'am-v1-2-18',
         type: 'multiple-choice',
         question: 'What is "Speak slowly" in Amharic?',
         questionFr: 'Comment dit-on "Parlez lentement" en Amharique?',
-        correctAnswer: 'Tichil naw',
-        correctAnswerFr: 'Tichil naw',
-        options: ['Tichil naw', 'Tichil ameseginalehu', 'Tichil dehna hun', 'Tichil ebakeh']
+        correctAnswer: 'Kes bileh tenager',
+        correctAnswerFr: 'Kes bileh tenager',
+        options: ['Kes bileh tenager', 'Amarigna bedenb alchilim', 'Gebagn', 'Ke ... negn']
       },
       {
         id: 'am-v1-2-19',
         type: 'type-answer',
         question: 'Type "I understand" in Amharic',
         questionFr: 'Tapez "Je comprends" en Amharique',
-        correctAnswer: 'Ene gebagn naw',
-        correctAnswerFr: 'Ene gebagn naw'
+        correctAnswer: 'Gebagn',
+        correctAnswerFr: 'Gebagn'
       },
       {
         id: 'am-v1-2-20',
         type: 'multiple-choice',
         question: 'How do you say "That\'s correct" in Amharic?',
         questionFr: 'Comment dit-on "C\'est correct" en Amharique?',
-        correctAnswer: 'Awo',
-        correctAnswerFr: 'Awo',
-        options: ['Awo', 'Ay', 'Ameseginalehu', 'Ebakeh']
+        correctAnswer: 'Lik new',
+        correctAnswerFr: 'Lik new',
+        options: ['Lik new', '... enoralehu', 'Amarigna bedenb alchilim', 'Kes bileh tenager']
       }
     ]
   }

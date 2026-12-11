@@ -1,255 +1,151 @@
+// End of a lesson (game layer, notes/game-design.md): the villager you helped thanks you in the language,
+// XP counts up, best combo / accuracy / new word cards, friendship heart, quest progress, and the title
+// ceremony after the village head's test. Works for every language (the villager parts only show for Igbo stage 1).
+import { useEffect, useState } from 'react';
+import { moneyWord } from '../live/oneWorld';
 import { InterfaceLanguage } from '../../types';
-import { Trophy, Star, Flame, Award, Zap, Home } from 'lucide-react';
+import { Home } from 'lucide-react';
+import { IGBO_WORDS } from '../../data/igboWords';
+import { speakIgbo } from '../../utils/igboVoice';
+import { VOICE_ON } from '../../utils/voiceSwitch';
+import { QUEST_TEXT, TITLE_LINE, TITLES, useGame } from '../game/gameState';
+import type { CastStop } from '../game/stageCast';
+import { sfxFanfare } from '../game/sfx';
+import { useNavigate } from 'react-router-dom';
+import { Avatar, Cowrie } from '../avatar/Avatar';
+import { useAvatar } from '../avatar/avatarState';
+import './LessonComplete.css';
+
+export interface LessonRecap {
+  mistakes: number;
+  bestCombo: number;
+  newWords: string[];
+  questions: number;
+  host?: CastStop;
+  hearts?: number;
+  title?: string;
+  ego?: number;
+}
 
 interface LessonCompleteProps {
   interfaceLanguage: InterfaceLanguage;
   xpEarned: number;
   onContinue: () => void;
   onBackToLanguageSelect: () => void;
+  languageId?: string;
+  recap?: LessonRecap | null;
 }
 
-const lcStyle: Record<string, React.CSSProperties> = {
-  page: {
-    minHeight: '100vh',
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    padding: '1.5rem',
-    background: '#080808',
-    fontFamily: "'Times New Roman', Georgia, serif",
-    position: 'relative',
-    overflow: 'hidden',
-  },
-  glow: {
-    position: 'absolute',
-    top: '50%',
-    left: '50%',
-    transform: 'translate(-50%, -50%)',
-    width: '600px',
-    height: '600px',
-    background: 'radial-gradient(circle, rgba(176,0,32,0.08) 0%, transparent 70%)',
-    pointerEvents: 'none',
-  },
-  wrapper: {
-    maxWidth: '700px',
-    width: '100%',
-    position: 'relative',
-    zIndex: 1,
-  },
-  homeRow: {
-    display: 'flex',
-    justifyContent: 'flex-end',
-    marginBottom: '1.5rem',
-  },
-  homeBtn: {
-    background: '#111',
-    border: '1px solid rgba(255,255,255,0.08)',
-    color: '#fff',
-    width: 44,
-    height: 44,
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    cursor: 'pointer',
-    transition: 'border-color 0.2s',
-  },
-  card: {
-    background: '#111',
-    border: '1px solid rgba(255,255,255,0.08)',
-    padding: '2.5rem 2rem',
-    textAlign: 'center',
-    position: 'relative',
-    overflow: 'hidden',
-  },
-  cardTopLine: {
-    position: 'absolute',
-    top: 0,
-    left: 0,
-    right: 0,
-    height: '2px',
-    background: '#b00020',
-  },
-  trophyWrap: {
-    display: 'flex',
-    justifyContent: 'center',
-    marginBottom: '2rem',
-  },
-  trophyCircle: {
-    width: 96,
-    height: 96,
-    background: 'transparent',
-    border: '1px solid rgba(176,0,32,0.5)',
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  completeLabel: {
-    fontFamily: "'Times New Roman', Georgia, serif",
-    fontSize: 'clamp(2rem, 6vw, 4rem)',
-    fontWeight: 'bold',
-    color: '#ffffff',
-    textTransform: 'uppercase',
-    letterSpacing: '0.12em',
-    marginBottom: '0.5rem',
-  },
-  subtitle: {
-    fontFamily: "'Times New Roman', Georgia, serif",
-    fontSize: '1.1rem',
-    color: 'rgba(255,255,255,0.6)',
-    marginBottom: '2rem',
-    letterSpacing: '0.05em',
-  },
-  xpBox: {
-    background: '#080808',
-    border: '1px solid rgba(176,0,32,0.4)',
-    padding: '1.5rem',
-    marginBottom: '2rem',
-    display: 'inline-block',
-    width: '100%',
-  },
-  xpLabel: {
-    fontFamily: "'Times New Roman', Georgia, serif",
-    color: 'rgba(255,255,255,0.6)',
-    fontSize: '0.8rem',
-    textTransform: 'uppercase',
-    letterSpacing: '0.2em',
-    marginBottom: '0.5rem',
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: '0.5rem',
-  },
-  xpValue: {
-    fontFamily: "'Times New Roman', Georgia, serif",
-    fontSize: 'clamp(3rem, 10vw, 6rem)',
-    fontWeight: 'bold',
-    color: '#b00020',
-    lineHeight: 1,
-  },
-  statsGrid: {
-    display: 'grid',
-    gridTemplateColumns: 'repeat(3, 1fr)',
-    gap: '0.75rem',
-    marginBottom: '2rem',
-  },
-  statCard: {
-    background: '#080808',
-    border: '1px solid rgba(255,255,255,0.06)',
-    padding: '1rem 0.5rem',
-    display: 'flex',
-    flexDirection: 'column' as const,
-    alignItems: 'center',
-    gap: '0.4rem',
-  },
-  statLabel: {
-    fontFamily: "'Times New Roman', Georgia, serif",
-    color: 'rgba(255,255,255,0.5)',
-    fontSize: '0.7rem',
-    textTransform: 'uppercase',
-    letterSpacing: '0.1em',
-  },
-  continueBtn: {
-    width: '100%',
-    background: '#b00020',
-    border: 'none',
-    color: '#fff',
-    fontFamily: "'Times New Roman', Georgia, serif",
-    fontSize: 'clamp(1rem, 3vw, 1.4rem)',
-    textTransform: 'uppercase',
-    letterSpacing: '0.15em',
-    padding: '1.1rem 2rem',
-    cursor: 'pointer',
-    transition: 'background 0.2s',
-    marginBottom: '1.25rem',
-  },
-  motiveLine: {
-    fontFamily: "'Times New Roman', Georgia, serif",
-    color: 'rgba(255,255,255,0.35)',
-    fontSize: '0.85rem',
-    letterSpacing: '0.08em',
-    textTransform: 'uppercase',
-  },
-};
+export function LessonComplete({ interfaceLanguage, xpEarned, onContinue, onBackToLanguageSelect, languageId, recap }: LessonCompleteProps) {
+  const en = interfaceLanguage === 'en';
+  const game = useGame(languageId);
+  const me = useAvatar();
+  const navigate = useNavigate();
+  const [xp, setXp] = useState(0);
 
-export function LessonComplete({ interfaceLanguage, xpEarned, onContinue, onBackToLanguageSelect }: LessonCompleteProps) {
-  const isEnglish = interfaceLanguage === 'en';
+  useEffect(() => {
+    sfxFanfare();
+    const t0 = performance.now();
+    let raf = 0;
+    const tick = (t: number) => {
+      const k = Math.min(1, (t - t0) / 900);
+      setXp(Math.round(xpEarned * (1 - Math.pow(1 - k, 3))));
+      if (k < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [xpEarned]);
+
+  const host = recap?.host;
+  const title = recap?.title ? TITLES[recap.title] : undefined;
+  const perfect = recap ? recap.mistakes === 0 : false;
+  const accuracy = recap && recap.questions ? Math.round((recap.questions / (recap.questions + recap.mistakes)) * 100) : 100;
+  const tLine = recap?.title ? TITLE_LINE[recap.title] : undefined;
+  const thanks = tLine ? tLine[0] : host?.kind === 'chest' ? 'Meghee akpati!' : 'Daalụ!';
+  const thanksGloss = tLine ? (en ? tLine[1] : tLine[2])
+    : host?.kind === 'chest' ? (en ? 'Open the chest! (on the village path)' : 'Ouvre le coffre ! (sur le chemin du village)')
+    : (en ? 'Thank you!' : 'Merci !');
+  const sprite = host ? (host.kind === 'chest' ? `${host.sprite}_open.png` : `${host.sprite}${host.poses ? '_cheer' : ''}.webp`) : null;
 
   return (
-    <div style={lcStyle.page}>
-      {/* Subtle red glow */}
-      <div style={lcStyle.glow} />
-
-      <div style={lcStyle.wrapper}>
-        {/* Home Button */}
-        <div style={lcStyle.homeRow}>
-          <button
-            onClick={onBackToLanguageSelect}
-            style={lcStyle.homeBtn}
-            aria-label="Back to language selection"
-            onMouseEnter={(e) => { (e.currentTarget as HTMLButtonElement).style.borderColor = '#b00020'; }}
-            onMouseLeave={(e) => { (e.currentTarget as HTMLButtonElement).style.borderColor = 'rgba(255,255,255,0.08)'; }}
-          >
-            <Home style={{ width: 20, height: 20 }} strokeWidth={2} />
-          </button>
+    <div className="lc">
+      <div className="lc-confetti" aria-hidden="true">
+        {Array.from({ length: title ? 46 : 26 }).map((_, i) => <i key={i} style={{ left: `${(i * 37) % 100}%`, animationDelay: `${(i % 9) * 0.12}s`, background: ['#e0218a', '#ffd65c', '#2bb673', '#5bc8ff', '#ff8a00'][i % 5] }} />)}
+      </div>
+      <div className="lc-wrap">
+        <div className="lc-home">
+          <button onClick={onBackToLanguageSelect} aria-label={en ? 'Home' : 'Accueil'}><Home style={{ width: 20, height: 20 }} /></button>
         </div>
 
-        <div style={lcStyle.card}>
-          <div style={lcStyle.cardTopLine} />
-
-          {/* Trophy */}
-          <div style={lcStyle.trophyWrap}>
-            <div style={lcStyle.trophyCircle}>
-              <Trophy style={{ width: 48, height: 48, color: '#b00020' }} strokeWidth={1.5} />
-            </div>
+        {title && (
+          <div className="lc-title" role="status">
+            <small>{en ? 'New title!' : 'Nouveau titre !'}</small>
+            <b>🏷️ {title[0]}</b>
+            <span>{en ? title[1] : title[2]}</span>
           </div>
+        )}
 
-          {/* Heading */}
-          <h1 style={lcStyle.completeLabel}>
-            {isEnglish ? 'Complete' : 'Terminé'}
-          </h1>
-          <p style={lcStyle.subtitle}>
-            {isEnglish ? 'Lesson complete' : 'Leçon terminée'}
-          </p>
+        <div className="lc-card">
+          {host && sprite ? (
+            <div className="lc-host">
+              <img src={sprite} alt={host.name} />
+              <button className="lc-bubble" onClick={() => speakIgbo(thanks)}>
+                <span className="lc-who">{host.name}</span>
+                <b>{game.name && !title && host.kind !== 'chest' ? `${thanks.replace(/!$/, '')}, ${game.name}!` : thanks}</b>{VOICE_ON && ' 🔊'}
+                <small>{thanksGloss}</small>
+              </button>
+            </div>
+          ) : (
+            <div className="lc-trophy">🏆</div>
+          )}
 
-          {/* XP Display */}
-          <div style={lcStyle.xpBox}>
-            <div style={lcStyle.xpLabel}>
-              <Zap style={{ width: 14, height: 14, color: '#b00020' }} />
-              {isEnglish ? 'XP Earned' : 'XP Gagné'}
-              <Zap style={{ width: 14, height: 14, color: '#b00020' }} />
+          <h1 className="lc-h">{perfect ? (en ? 'Perfect lesson!' : 'Leçon parfaite !') : (en ? 'Lesson complete!' : 'Leçon terminée !')}</h1>
+          <div className="lc-xp">+{xp} <small>XP</small></div>
+          {!!recap?.ego && (
+            <div className="lc-ego">
+              {me.made && <Avatar look={me.look} height={64} />}
+              <span>+{recap.ego} <Cowrie size={20} /> {moneyWord()}</span>
+              <small>{en ? `${me.ego} to spend on your character` : `${me.ego} à dépenser pour ton personnage`}</small>
             </div>
-            <div style={lcStyle.xpValue}>+{xpEarned}</div>
-          </div>
+          )}
 
-          {/* Stats row */}
-          <div style={lcStyle.statsGrid}>
-            <div style={lcStyle.statCard}>
-              <Flame style={{ width: 20, height: 20, color: '#b00020' }} strokeWidth={1.5} />
-              <span style={lcStyle.statLabel}>{isEnglish ? 'On Fire' : 'En Feu'}</span>
+          {recap && (
+            <div className="lc-stats">
+              <div><b>🔥 {recap.bestCombo}</b><small>{en ? 'best in a row' : 'meilleure série'}</small></div>
+              <div><b>🎯 {accuracy}%</b><small>{perfect ? (en ? 'no mistakes' : 'sans faute') : `${recap.mistakes} ${en ? 'to practise' : 'à revoir'}`}</small></div>
+              <div><b>📖 +{recap.newWords.length}</b><small>{en ? 'new words' : 'nouveaux mots'}</small></div>
             </div>
-            <div style={lcStyle.statCard}>
-              <Star style={{ width: 20, height: 20, color: '#b00020' }} strokeWidth={1.5} />
-              <span style={lcStyle.statLabel}>{isEnglish ? 'Star' : 'Étoile'}</span>
-            </div>
-            <div style={lcStyle.statCard}>
-              <Award style={{ width: 20, height: 20, color: '#b00020' }} strokeWidth={1.5} />
-              <span style={lcStyle.statLabel}>{isEnglish ? 'Champion' : 'Champion'}</span>
-            </div>
-          </div>
+          )}
 
-          {/* Continue Button */}
-          <button
-            onClick={onContinue}
-            style={lcStyle.continueBtn}
-            onMouseEnter={(e) => { (e.currentTarget as HTMLButtonElement).style.background = '#e53935'; }}
-            onMouseLeave={(e) => { (e.currentTarget as HTMLButtonElement).style.background = '#b00020'; }}
-          >
-            {isEnglish ? 'Continue →' : 'Continuer →'}
+          {recap && recap.newWords.length > 0 && (
+            <div className="lc-words">
+              {recap.newWords.slice(0, 12).map((w, i) => (
+                <button key={w} style={{ animationDelay: `${0.3 + i * 0.08}s` }} onClick={() => speakIgbo(w, IGBO_WORDS[w]?.say)}>
+                  <b>{w}</b><small>{IGBO_WORDS[w] ? (en ? IGBO_WORDS[w].mean : IGBO_WORDS[w].meanFr).split(/[,(]/)[0] : ''}</small>
+                </button>
+              ))}
+            </div>
+          )}
+
+          {host?.friend && recap?.hearts !== undefined && (
+            <p className="lc-friend">{'♥'.repeat(recap.hearts)}{'♡'.repeat(3 - recap.hearts)} {en ? `friendship with ${host.name}` : `amitié avec ${host.name}`}</p>
+          )}
+
+          {languageId && game.quests.length > 0 && (
+            <div className="lc-quests">
+              {game.quests.map(q => (
+                <div key={q.id} className={q.progress >= q.target ? 'is-done' : ''}>
+                  <span>{q.progress >= q.target ? '✅' : '⭐'} {(en ? QUEST_TEXT[q.kind][0] : QUEST_TEXT[q.kind][1]).replace('{n}', String(q.target)).replace(/\(s\)/, q.target > 1 ? 's' : '')}</span>
+                  <small>{q.progress}/{q.target}</small>
+                </div>
+              ))}
+            </div>
+          )}
+
+          <button className="lc-me" onClick={() => navigate('/character')}>
+            {me.made ? (en ? '👕 Dress your character' : '👕 Habille ton personnage') : (en ? '✨ Make your character' : '✨ Crée ton personnage')}
           </button>
-
-          <p style={lcStyle.motiveLine}>
-            {isEnglish ? "You're unstoppable" : 'Vous êtes imbattable'}
-          </p>
+          <button className="lc-go" onClick={onContinue}>{en ? 'Continue →' : 'Continuer →'}</button>
         </div>
       </div>
     </div>

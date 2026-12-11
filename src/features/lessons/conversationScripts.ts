@@ -681,7 +681,7 @@ const igbo: LangTopics = {
       options:['Ọ dị egwu! Olu ole dị na Igbo?','Amaghị m olu.','Ka ọ dị!'], correctIndex:0,
       wrongExplanation:'"Ọ dị egwu" = it is amazing/wonderful. Asking a question shows engagement!',
       wrongExplanationFr:'"Ọ dị egwu" = c\'est incroyable. Poser une question montre de l\'engagement !' },
-    { speaker:'guide', text:'Igbo nwere olu abụọ: olu elu (high) na olu ala (low). "Ákwá" = egg, "àkwà" = cloth!', textTranslation:'Igbo has two tones: high tone and low tone. "Ákwá" = egg, "àkwà" = cloth!', textTranslationFr:'L\'igbo a deux tons : ton haut et ton bas. "Ákwá" = œuf, "àkwà" = tissu !' },
+    { speaker:'guide', text:'Igbo nwere olu abụọ: olu elu (high) na olu ala (low). "Ákwá" = crying, "àkwá" = egg!', textTranslation:'Igbo has two tones: high tone and low tone. "Ákwá" = crying, "àkwá" = egg!', textTranslationFr:'L\'igbo a deux tons : ton haut et ton bas. "Ákwá" = pleurs, "àkwá" = œuf !' },
     { speaker:'user', text:'Nna! Olu na-agbanwe ihe okwu pụtara nke ọma!', textTranslation:'Wow! Tone really changes the meaning of the word!', textTranslationFr:'Wow ! Le ton change vraiment le sens du mot !',
       options:['Nna! Olu na-agbanwe ihe okwu pụtara nke ọma!','Amaghị m ihe i kwuru.','Ka ọ dị!'], correctIndex:0,
       wrongExplanation:'"Nna!" = wow/father (exclamation). "Na-agbanwe" = changes. Expressing genuine surprise.',

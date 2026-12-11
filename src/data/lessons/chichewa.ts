@@ -1,7 +1,7 @@
 import { Lesson } from '../../types';
 
 export const chichewaLessons: Lesson[] = [
-  // Stage 1, Mission 1: Greetings
+  // Stage 1, Mission 1: Basic Greetings
   {
     id: 'ny-vocab-1-1',
     stageId: 'chichewa-stage-1',
@@ -18,7 +18,7 @@ export const chichewaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Bonjour" en Chichewa?',
         correctAnswer: 'Moni',
         correctAnswerFr: 'Moni',
-        options: ['Moni', 'Pitani bwino', 'Zikomo', 'Chonde']
+        options: ['Moni', 'Pitani bwino', 'Pepani', 'Gonani bwino']
       },
       {
         id: 'ny-v1-1-2',
@@ -36,16 +36,17 @@ export const chichewaLessons: Lesson[] = [
         question: 'Type the Chichewa word for "Goodbye"',
         questionFr: 'Tapez le mot Chichewa pour "Au revoir"',
         correctAnswer: 'Pitani bwino',
-        correctAnswerFr: 'Pitani bwino'
+        correctAnswerFr: 'Pitani bwino',
+        acceptedAnswers: ['Tsalani bwino']
       },
       {
         id: 'ny-v1-1-4',
         type: 'multiple-choice',
         question: 'What is "Good morning" in Chichewa?',
         questionFr: 'Comment dit-on "Bonjour" (matin) en Chichewa?',
-        correctAnswer: 'Moni',
-        correctAnswerFr: 'Moni',
-        options: ['Moni', 'Mwaswera bwanji', 'Pitani bwino', 'Zikomo']
+        correctAnswer: 'Mwadzuka bwanji?',
+        correctAnswerFr: 'Mwadzuka bwanji?',
+        options: ['Mwadzuka bwanji?', 'Pepani', 'Gonani bwino', 'Sindikudziwa']
       },
       {
         id: 'ny-v1-1-5',
@@ -72,7 +73,7 @@ export const chichewaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "S\'il vous plaît" en Chichewa?',
         correctAnswer: 'Chonde',
         correctAnswerFr: 'Chonde',
-        options: ['Chonde', 'Zikomo', 'Pitani bwino', 'Moni']
+        options: ['Chonde', 'Gonani bwino', 'Sindikudziwa', 'Ndili bwino']
       },
       {
         id: 'ny-v1-1-8',
@@ -81,7 +82,7 @@ export const chichewaLessons: Lesson[] = [
         questionFr: 'Comment répondez-vous à "Muli bwanji?"?',
         correctAnswer: 'Ndili bwino',
         correctAnswerFr: 'Ndili bwino',
-        options: ['Ndili bwino', 'Moni', 'Pitani bwino', 'Zikomo']
+        options: ['Ndili bwino', 'Pitani bwino', 'Ndakondwa kukudziwani', 'Inde']
       },
       {
         id: 'ny-v1-1-9',
@@ -98,50 +99,51 @@ export const chichewaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Désolé" en Chichewa?',
         correctAnswer: 'Pepani',
         correctAnswerFr: 'Pepani',
-        options: ['Pepani', 'Zikomo', 'Chonde', 'Pitani bwino']
+        options: ['Pepani', 'Sindikudziwa', 'Chonde', 'Mwaswera bwanji?']
       },
       {
         id: 'ny-v1-1-11',
         type: 'multiple-choice',
         question: 'How do you say "Nice to meet you" in Chichewa?',
         questionFr: 'Comment dit-on "Ravi de vous rencontrer" en Chichewa?',
-        correctAnswer: 'Zikomo',
-        correctAnswerFr: 'Zikomo',
-        options: ['Zikomo', 'Muli bwanji?', 'Moni', 'Pitani bwino']
+        correctAnswer: 'Ndakondwa kukudziwani',
+        correctAnswerFr: 'Ndakondwa kukudziwani',
+        options: ['Ndakondwa kukudziwani', 'Pepani', 'Inde', 'Moni']
       },
       {
         id: 'ny-v1-1-12',
         type: 'type-answer',
         question: 'Type "See you later" in Chichewa',
         questionFr: 'Tapez "À bientôt" en Chichewa',
-        correctAnswer: 'Tiwonana',
-        correctAnswerFr: 'Tiwonana'
+        correctAnswer: 'Tionana',
+        correctAnswerFr: 'Tionana',
+        acceptedAnswers: ['Tiwonana']
       },
       {
         id: 'ny-v1-1-13',
         type: 'multiple-choice',
         question: 'What is "You\'re welcome" in Chichewa?',
         questionFr: 'Comment dit-on "De rien" en Chichewa?',
-        correctAnswer: 'Zikomo',
-        correctAnswerFr: 'Zikomo',
-        options: ['Zikomo', 'Chonde', 'Pepani', 'Moni']
+        correctAnswer: 'Palibe vuto',
+        correctAnswerFr: 'Palibe vuto',
+        options: ['Palibe vuto', 'Chonde', 'Mwaswera bwanji?', 'Sindikumvetsa']
       },
       {
         id: 'ny-v1-1-14',
         type: 'multiple-choice',
         question: 'How do you say "Good evening" in Chichewa?',
         questionFr: 'Comment dit-on "Bonsoir" en Chichewa?',
-        correctAnswer: 'Moni',
-        correctAnswerFr: 'Moni',
-        options: ['Moni', 'Mwaswera bwanji', 'Pitani bwino', 'Zikomo']
+        correctAnswer: 'Mwaswera bwanji?',
+        correctAnswerFr: 'Mwaswera bwanji?',
+        options: ['Mwaswera bwanji?', 'Inde', 'Moni', 'Ndili bwino']
       },
       {
         id: 'ny-v1-1-15',
         type: 'type-answer',
         question: 'Type "Good night" in Chichewa',
         questionFr: 'Tapez "Bonne nuit" en Chichewa',
-        correctAnswer: 'Pitani bwino',
-        correctAnswerFr: 'Pitani bwino'
+        correctAnswer: 'Gonani bwino',
+        correctAnswerFr: 'Gonani bwino'
       },
       {
         id: 'ny-v1-1-16',
@@ -150,7 +152,7 @@ export const chichewaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Oui" en Chichewa?',
         correctAnswer: 'Inde',
         correctAnswerFr: 'Inde',
-        options: ['Inde', 'Ayi', 'Zikomo', 'Moni']
+        options: ['Inde', 'Palibe vuto', 'Sindikumvetsa', 'Zikomo']
       },
       {
         id: 'ny-v1-1-17',
@@ -159,7 +161,7 @@ export const chichewaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Non" en Chichewa?',
         correctAnswer: 'Ayi',
         correctAnswerFr: 'Ayi',
-        options: ['Ayi', 'Inde', 'Pitani bwino', 'Chonde']
+        options: ['Ayi', 'Moni', 'Ndili bwino', 'Mwaswera bwanji?']
       },
       {
         id: 'ny-v1-1-18',
@@ -174,9 +176,10 @@ export const chichewaLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "I don\'t understand" in Chichewa?',
         questionFr: 'Comment dit-on "Je ne comprends pas" en Chichewa?',
-        correctAnswer: 'Sindimvetsa',
-        correctAnswerFr: 'Sindimvetsa',
-        options: ['Sindimvetsa', 'Zikomo', 'Pitani bwino', 'Pepani']
+        correctAnswer: 'Sindikumvetsa',
+        correctAnswerFr: 'Sindikumvetsa',
+        acceptedAnswers: ['Sindimvetsa'],
+        options: ['Sindikumvetsa', 'Mwina', 'Zikomo', 'Tionana']
       },
       {
         id: 'ny-v1-1-20',
@@ -185,7 +188,7 @@ export const chichewaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Je ne sais pas" en Chichewa?',
         correctAnswer: 'Sindikudziwa',
         correctAnswerFr: 'Sindikudziwa',
-        options: ['Sindikudziwa', 'Zikomo', 'Pitani bwino', 'Pepani']
+        options: ['Sindikudziwa', 'Ndili bwino', 'Mwaswera bwanji?', 'Sindikumvetsa']
       }
     ]
   },
@@ -206,7 +209,7 @@ export const chichewaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Comment vous appelez-vous?" en Chichewa?',
         correctAnswer: 'Dzina lako ndani?',
         correctAnswerFr: 'Dzina lako ndani?',
-        options: ['Dzina lako ndani?', 'Zikomo ndani?', 'Pitani bwino ndani?', 'Chonde ndani?']
+        options: ['Dzina lako ndani?', 'Mumachita chiyani?', 'Mungandithandize?', 'Ndikumvetsa']
       },
       {
         id: 'ny-v1-2-2',
@@ -223,7 +226,7 @@ export const chichewaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "D\'où venez-vous?" en Chichewa?',
         correctAnswer: 'Mumachokera kuti?',
         correctAnswerFr: 'Mumachokera kuti?',
-        options: ['Mumachokera kuti?', 'Zikomo kuti?', 'Pitani bwino kuti?', 'Chonde kuti?']
+        options: ['Mumachokera kuti?', 'Ndachokera...', 'Mumachita chiyani?', 'Mungandithandize?']
       },
       {
         id: 'ny-v1-2-4',
@@ -240,7 +243,7 @@ export const chichewaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Quel âge avez-vous?" en Chichewa?',
         correctAnswer: 'Muli ndi zaka zingati?',
         correctAnswerFr: 'Muli ndi zaka zingati?',
-        options: ['Muli ndi zaka zingati?', 'Zikomo zaka?', 'Pitani bwino zaka?', 'Chonde zaka?']
+        options: ['Muli ndi zaka zingati?', 'Lankhulani pang\'onopang\'ono', 'Mumachokera kuti?', 'Mumachita chiyani?']
       },
       {
         id: 'ny-v1-2-6',
@@ -257,7 +260,7 @@ export const chichewaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Où habitez-vous?" en Chichewa?',
         correctAnswer: 'Mumakhala kuti?',
         correctAnswerFr: 'Mumakhala kuti?',
-        options: ['Mumakhala kuti?', 'Zikomo kuti?', 'Pitani bwino kuti?', 'Chonde kuti?']
+        options: ['Mumakhala kuti?', 'Sindilankhula Chichewa bwino', 'Lankhulani pang\'onopang\'ono', 'Mumachokera kuti?']
       },
       {
         id: 'ny-v1-2-8',
@@ -274,41 +277,43 @@ export const chichewaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "Que faites-vous?" en Chichewa?',
         correctAnswer: 'Mumachita chiyani?',
         correctAnswerFr: 'Mumachita chiyani?',
-        options: ['Mumachita chiyani?', 'Zikomo chiyani?', 'Pitani bwino chiyani?', 'Chonde chiyani?']
+        options: ['Mumachita chiyani?', 'Mumakhala kuti?', 'Sindilankhula Chichewa bwino', 'Lankhulani pang\'onopang\'ono']
       },
       {
         id: 'ny-v1-2-10',
         type: 'type-answer',
         question: 'Type "I am a student" in Chichewa',
         questionFr: 'Tapez "Je suis étudiant" en Chichewa',
-        correctAnswer: 'Ndili wophunzira',
-        correctAnswerFr: 'Ndili wophunzira'
+        correctAnswer: 'Ndine wophunzira',
+        correctAnswerFr: 'Ndine wophunzira'
       },
       {
         id: 'ny-v1-2-11',
         type: 'multiple-choice',
         question: 'What is "I am learning Chichewa" in Chichewa?',
         questionFr: 'Comment dit-on "J\'apprends le Chichewa" en Chichewa?',
-        correctAnswer: 'Ndikupanga kuphunzira Chichewa',
-        correctAnswerFr: 'Ndikupanga kuphunzira Chichewa',
-        options: ['Ndikupanga kuphunzira Chichewa', 'Zikomo Chichewa', 'Pitani bwino Chichewa', 'Chonde Chichewa']
+        correctAnswer: 'Ndikuphunzira Chichewa',
+        correctAnswerFr: 'Ndikuphunzira Chichewa',
+        options: ['Ndikuphunzira Chichewa', 'Dzina langa ndi...', 'Mumakhala kuti?', 'Sindilankhula Chichewa bwino']
       },
       {
         id: 'ny-v1-2-12',
         type: 'type-answer',
         question: 'Type "I speak a little Chichewa" in Chichewa',
         questionFr: 'Tapez "Je parle un peu Chichewa" en Chichewa',
-        correctAnswer: 'Ndimayankhula Chichewa pang\'ono',
-        correctAnswerFr: 'Ndimayankhula Chichewa pang\'ono'
+        correctAnswer: 'Ndimalankhula Chichewa pang\'ono',
+        correctAnswerFr: 'Ndimalankhula Chichewa pang\'ono',
+        acceptedAnswers: ['Ndimayankhula Chichewa pang\'ono']
       },
       {
         id: 'ny-v1-2-13',
         type: 'multiple-choice',
         question: 'How do you say "I don\'t speak Chichewa well" in Chichewa?',
         questionFr: 'Comment dit-on "Je ne parle pas bien Chichewa" en Chichewa?',
-        correctAnswer: 'Sindimayankhula Chichewa bwino',
-        correctAnswerFr: 'Sindimayankhula Chichewa bwino',
-        options: ['Sindimayankhula Chichewa bwino', 'Zikomo Chichewa', 'Pitani bwino Chichewa', 'Chonde Chichewa']
+        correctAnswer: 'Sindilankhula Chichewa bwino',
+        correctAnswerFr: 'Sindilankhula Chichewa bwino',
+        acceptedAnswers: ['Sindimayankhula Chichewa bwino'],
+        options: ['Sindilankhula Chichewa bwino', 'Mungabwerezenso?', 'Dzina langa ndi...', 'Mumakhala kuti?']
       },
       {
         id: 'ny-v1-2-14',
@@ -323,9 +328,9 @@ export const chichewaLessons: Lesson[] = [
         type: 'multiple-choice',
         question: 'What is "Of course" in Chichewa?',
         questionFr: 'Comment dit-on "Bien sûr" en Chichewa?',
-        correctAnswer: 'Inde',
-        correctAnswerFr: 'Inde',
-        options: ['Inde', 'Ayi', 'Zikomo', 'Chonde']
+        correctAnswer: 'Ndithudi',
+        correctAnswerFr: 'Ndithudi',
+        options: ['Ndithudi', 'Ndikuphunzira Chichewa', 'Mungabwerezenso?', 'Dzina langa ndi...']
       },
       {
         id: 'ny-v1-2-16',
@@ -334,32 +339,32 @@ export const chichewaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "J\'ai besoin d\'aide" en Chichewa?',
         correctAnswer: 'Ndikufuna thandizo',
         correctAnswerFr: 'Ndikufuna thandizo',
-        options: ['Ndikufuna thandizo', 'Zikomo thandizo', 'Pitani bwino thandizo', 'Chonde thandizo']
+        options: ['Ndikufuna thandizo', 'Ndikumvetsa', 'Ndachokera...', 'Mumachita chiyani?']
       },
       {
         id: 'ny-v1-2-17',
         type: 'type-answer',
         question: 'Type "Can you repeat that?" in Chichewa',
         questionFr: 'Tapez "Pouvez-vous répéter?" en Chichewa',
-        correctAnswer: 'Mungachitenso?',
-        correctAnswerFr: 'Mungachitenso?'
+        correctAnswer: 'Mungabwerezenso?',
+        correctAnswerFr: 'Mungabwerezenso?'
       },
       {
         id: 'ny-v1-2-18',
         type: 'multiple-choice',
         question: 'What is "Speak slowly" in Chichewa?',
         questionFr: 'Comment dit-on "Parlez lentement" en Chichewa?',
-        correctAnswer: 'Yankhula pang\'ono',
-        correctAnswerFr: 'Yankhula pang\'ono',
-        options: ['Yankhula pang\'ono', 'Yankhula zikomo', 'Yankhula pitani bwino', 'Yankhula chonde']
+        correctAnswer: 'Lankhulani pang\'onopang\'ono',
+        correctAnswerFr: 'Lankhulani pang\'onopang\'ono',
+        options: ['Lankhulani pang\'onopang\'ono', 'Sindilankhula Chichewa bwino', 'Ndikumvetsa', 'Ndachokera...']
       },
       {
         id: 'ny-v1-2-19',
         type: 'type-answer',
         question: 'Type "I understand" in Chichewa',
         questionFr: 'Tapez "Je comprends" en Chichewa',
-        correctAnswer: 'Ndimvetsa',
-        correctAnswerFr: 'Ndimvetsa'
+        correctAnswer: 'Ndikumvetsa',
+        correctAnswerFr: 'Ndikumvetsa'
       },
       {
         id: 'ny-v1-2-20',
@@ -368,7 +373,7 @@ export const chichewaLessons: Lesson[] = [
         questionFr: 'Comment dit-on "C\'est correct" en Chichewa?',
         correctAnswer: 'Ndizolondola',
         correctAnswerFr: 'Ndizolondola',
-        options: ['Ndizolondola', 'Sizolondola', 'Zikomo', 'Chonde']
+        options: ['Ndizolondola', 'Ndimakhala...', 'Sindilankhula Chichewa bwino', 'Lankhulani pang\'onopang\'ono']
       }
     ]
   }

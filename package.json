@@ -1,37 +1,33 @@
 {
-  "name": "afroslang",
+  "name": "54ling",
   "version": "1.0.0",
-  "description": "Afroslang - Learn African languages with gamified lessons",
+  "description": "54ling - Learn African languages with gamified lessons",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "typecheck": "tsc --noEmit",
     "preview": "vite preview",
+    "phone": "vite --host",
+    "phone:usb": "adb reverse tcp:5173 tcp:5173 && vite --host 127.0.0.1",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "logo:transparent": "node scripts/make-logo-transparent.mjs",
     "validate:lessons": "tsx scripts/validate-lessons.ts",
+    "check:language": "tsx scripts/check-language.ts",
     "build:android": "npm run build && npx cap sync android && npx cap open android",
     "build:ios": "npm run build && npx cap sync ios && npx cap open ios",
-    "cap:sync": "npm run build && npx cap sync"
+    "cap:sync": "npm run build && npx cap sync",
+    "record:igbo": "tsx scripts/record-igbo.ts"
   },
   "dependencies": {
     "@capacitor/android": "^8.2.0",
     "@capacitor/cli": "^8.2.0",
     "@capacitor/core": "^8.2.0",
     "@capacitor/ios": "^8.2.0",
-    "@revenuecat/purchases-capacitor": "^13.0.1",
-    "@stripe/stripe-js": "^8.1.0",
-    "@supabase/supabase-js": "^2.105.3",
-    "class-variance-authority": "^0.7.0",
-    "clsx": "^2.0.0",
-    "firebase": "^12.4.0",
     "lucide-react": "^0.263.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^7.14.2",
-    "stripe": "^19.3.0",
-    "tailwind-merge": "^1.14.0"
+    "react-router-dom": "^7.14.2"
   },
   "devDependencies": {
     "@capacitor/assets": "^3.0.5",

@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'com.afroslang.app',
-  appName: 'Afroslang',
+  appName: '54ling',
   webDir: 'dist',
   server: {
     androidScheme: 'https',
