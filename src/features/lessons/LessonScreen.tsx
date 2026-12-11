@@ -19,6 +19,8 @@ import { PlaceScene } from './PlaceScene';
 import { ActScene } from './ActScene';
 import { ActStage } from './ActStage';
 import { LiveStep, liveTaskFor } from '../live/LiveStep';
+import { LiveDo } from '../live/LiveDo';
+import { taughtLiveWords, LIVE_WORDS } from '../live/liveWords';
 import { getStagesForLanguage } from '../../data/lessons';
 import { TalkCard, nameFrom } from './TalkCard';
 import './LessonPremium.css';
@@ -90,25 +92,55 @@ export function LessonScreen({
   );
 
   // ── Quiz state ────────────────────────────────────────────────────────────
-  // Live inside the lesson (user 12/10): Igbo lessons end with one bonus step in the village (LiveStep)
-  const liveStep = useMemo<EnrichedExercise | null>(() => {
-    if (languageId !== 'igbo') return null;
-    const stages = getStagesForLanguage('igbo');
-    const all = stages.flatMap((st, si) => st.lessons.map(l => ({ id: l.id, si })));
-    const at = all.findIndex(x => x.id === lesson.id || lesson.id.startsWith(x.id + '-'));
-    if (at < 0) return null;
-    // dev: afroslang_dev_live = greet | goto | name forces that kind of task (and puts it first, like '1')
-    const devKind = ['greet', 'goto', 'name'].indexOf(localStorage.getItem('afroslang_dev_live') ?? '');
-    return { id: `live-${lesson.id}`, type: 'live-task', question: '', questionFr: '', correctAnswer: '', isEnriched: true, live: liveTaskFor(all[at].si, devKind < 0 ? at : at - (at % 3) + devKind) };
+  // Live inside the lesson (user 12/10, reworked 12/11: "mix live with regular lessons at random ... I taught how to
+  // say yam, now I tell them walk to the yam, put it in the fire"): 1-2 bonus live steps built from words THIS lesson
+  // teaches (liveWords.ts), each dropped at a random point after the word first shows up. No taught word with a task:
+  // one village task (greet / go / name) somewhere in the second half. Story lessons (talk / scene / place / act)
+  // keep their order, so there the live step waits at the end.
+  const liveSteps = useMemo<{ ex: EnrichedExercise; after: number }[]>(() => {
+    const words = taughtLiveWords(languageId, enrichedQueue);
+    const mk = (live: EnrichedExercise['live'], n: number): EnrichedExercise =>
+      ({ id: `live-${lesson.id}-${n}`, type: 'live-task', question: '', questionFr: '', correctAnswer: '', isEnriched: true, live });
+    const dev = localStorage.getItem('afroslang_dev_live') ?? '';
+    const pick = <T,>(a: T[]) => a[Math.floor(Math.random() * a.length)];
+    const out: { ex: EnrichedExercise; after: number }[] = [];
+    if (words.length) {
+      const pool = [...words].sort(() => Math.random() - 0.5).slice(0, words.length > 2 && Math.random() < 0.5 ? 2 : 1);
+      pool.forEach((w, n) => out.push({ ex: mk(pick(w.tasks), n), after: w.at }));
+    } else if (languageId === 'igbo') {
+      const stages = getStagesForLanguage('igbo');
+      const all = stages.flatMap((st, si) => st.lessons.map(l => ({ id: l.id, si })));
+      const at = all.findIndex(x => x.id === lesson.id || lesson.id.startsWith(x.id + '-'));
+      if (at >= 0) out.push({ ex: mk(liveTaskFor(all[at].si, Math.floor(Math.random() * 6)), 0), after: Math.floor(enrichedQueue.length / 2) });
+    }
+    // dev: afroslang_dev_live = do (first kitchen task of the lesson, else "Were ji, tinye ya n'ọkụ") | greet | goto | name, put first
+    if (dev.startsWith('do:')) {                       // do:<word> = that word's first task from the table
+      const t = LIVE_WORDS[languageId]?.find(e => e.word === dev.slice(3))?.tasks[0];
+      if (t) return [{ ex: mk(t, 9), after: -1 }];
+    }
+    if (dev === 'do') {
+      const d = words.flatMap(w => w.tasks).find(t => t.kind === 'do')
+        ?? { kind: 'do' as const, line: "Were ji, tinye ya n'ọkụ", en: 'Take the yam, put it in the fire', fr: "Prends l'igname, mets-la dans le feu", take: 'yam' as const, to: 'fire' as const };
+      return [{ ex: mk(d, 9), after: -1 }];
+    }
+    const devKind = ['greet', 'goto', 'name'].indexOf(dev);
+    if (devKind >= 0) return [{ ex: mk(liveTaskFor(0, devKind), 9), after: -1 }];
+    return out;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [lesson.id, languageId]);
   const liveXp = useRef(0);
-  const [exerciseQueue, setExerciseQueue] = useState<EnrichedExercise[]>(() =>
-    lesson.exercises.length === 0 ? []
-      // dev: localStorage afroslang_dev_live = 1 puts the live step first (to test it)
-      : liveStep && ['1', 'greet', 'goto', 'name'].includes(localStorage.getItem('afroslang_dev_live') ?? '') ? [liveStep, ...enrichedQueue.map(ex => ({ ...ex }))]
-      : [...enrichedQueue.map(ex => ({ ...ex })), ...(liveStep ? [liveStep] : [])],
-  );
+  const [exerciseQueue, setExerciseQueue] = useState<EnrichedExercise[]>(() => {
+    if (lesson.exercises.length === 0) return [];
+    const q = enrichedQueue.map(ex => ({ ...ex }));
+    const story = q.some(ex => ex.talk || ex.scene || ex.place || ex.act);
+    // insert from the back so earlier positions stay right; each goes somewhere after its word (dev: after = -1 = first)
+    [...liveSteps].sort((a, b) => b.after - a.after).forEach(({ ex, after }) => {
+      const from = Math.min(q.length, after + 1);
+      const pos = after < 0 ? 0 : story ? q.length : from + Math.floor(Math.random() * (q.length - from + 1));
+      q.splice(pos, 0, ex);
+    });
+    return q;
+  });
 
   const [currentExercise, setCurrentExercise] = useState<EnrichedExercise | null>(
     exerciseQueue.length > 0 ? exerciseQueue[0] : null,
@@ -236,9 +268,7 @@ export function LessonScreen({
   };
 
   const advanceQueue = () => {
-    let newQueue = exerciseQueue.slice(1);
-    // the live step stays last: a question coming back for a second try goes before it
-    if (newQueue.length > 1 && newQueue[0].type === 'live-task') newQueue = [...newQueue.slice(1), newQueue[0]];
+    const newQueue = exerciseQueue.slice(1);
     setExerciseQueue(newQueue);
     if (newQueue.length > 0) {
       setCurrentExercise(newQueue[0]);
@@ -406,7 +436,7 @@ export function LessonScreen({
 
   // ── Enriched non-quiz exercises bypass normal submit/next flow ─────────────
 
-  // Live in the village — the lesson's last, bonus step
+  // Live in the village or Nne's kitchen: a bonus step somewhere in the lesson
   if (currentExercise.type === 'live-task' && currentExercise.live) {
     return (
       <div className="ls-root">
@@ -419,7 +449,9 @@ export function LessonScreen({
           </div>
         </div>
         <div className="ls-body">
-          <LiveStep key={currentExercise.id} task={currentExercise.live} en={isEnglish} onDone={xp => { liveXp.current += xp; advanceQueue(); }} />
+          {currentExercise.live.kind === 'do'
+            ? <LiveDo key={currentExercise.id} task={currentExercise.live} en={isEnglish} onDone={xp => { liveXp.current += xp; advanceQueue(); }} />
+            : <LiveStep key={currentExercise.id} task={currentExercise.live} en={isEnglish} onDone={xp => { liveXp.current += xp; advanceQueue(); }} />}
         </div>
       </div>
     );

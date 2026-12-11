@@ -23,7 +23,7 @@ import { MarketRoom } from './features/live/MarketRoom';
 import { VillageRoom, type StageState } from './features/live/VillageRoom';
 import { AreaSoon, WorldLocked } from './features/live/AreaSoon';
 import { WorldGame } from './features/play/WorldCity';
-import { enterArea, areaOf, worldUnlocked, bestSection } from './features/live/oneWorld';
+import { enterArea, worldUnlocked, bestSection } from './features/live/oneWorld';
 import { poolFor } from './features/live/jobs';
 import { prepLesson } from './features/lessons/lessonPrep';
 
@@ -290,7 +290,6 @@ function LearnView({
       onNavigate={onNavigate}
       currentLanguageId={language}
       onBonusXp={addBonusXp}
-      onOpenLive={() => { if (!areaOf(language).playable || areaOf(language).lang !== language) { setSubScreen('area'); return; } goVillage('lesson'); }}
     />
   );
 }

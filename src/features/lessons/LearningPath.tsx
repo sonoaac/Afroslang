@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { ensureExerciseCount } from './lessonPrep';
 import { InterfaceLanguage, Stage, Lesson, UserProgress } from '../../types';
-import { Home, User, Settings, Star, ChefHat } from 'lucide-react';
+import { Home, User, Settings, Star } from 'lucide-react';
 import { getLanguageById } from '../../data/languages';
 import { FlagIcon } from '../language-select/FlagIcon';
 import { WorldScene } from '../world/WorldScene';
@@ -20,7 +20,6 @@ interface LearningPathProps {
   onNavigate?: (screen: 'feedback' | 'profile' | 'settings' | 'quests' | 'latest-news' | 'world') => void;
   currentLanguageId?: string;
   onBonusXp?: (xp: number) => void;       // game layer: chests, quests, village encounters
-  onOpenLive?: () => void;                // Sims-style live room (features/live), languages with a world
 }
 
 // Zigzag offsets for 7 nodes per stage: center, right, left, right, left, center, left
@@ -39,12 +38,11 @@ export function LearningPath({
   onNavigate,
   currentLanguageId,
   onBonusXp,
-  onOpenLive,
 }: LearningPathProps) {
   const isEnglish = interfaceLanguage === 'en';
   const [logoError, setLogoError] = useState(false);
   const [activeSidebarItem, setActiveSidebarItem] = useState<
-    'learn' | 'feedback' | 'quests' | 'profile' | 'settings' | 'latest-news' | 'live' | 'world'
+    'learn' | 'feedback' | 'quests' | 'profile' | 'settings' | 'latest-news' | 'world'
   >('learn');
   const [guidebookStage, setGuidebookStage] = useState<number | null>(null);
   const mainRef = useRef<HTMLElement>(null);
@@ -103,7 +101,6 @@ export function LearningPath({
   const [sheet, setSheet] = useState<'quests' | 'album' | null>(null);
   const handleSidebarClick = (item: typeof activeSidebarItem) => {
     if (item === 'quests') { setSheet('quests'); return; }          // daily quests sheet (game layer)
-    if (item === 'live') { onOpenLive?.(); return; }                 // Sims-style kitchen
     setActiveSidebarItem(item);
     if (item !== 'learn' && onNavigate) onNavigate(item as any);
   };
@@ -256,7 +253,6 @@ export function LearningPath({
   const NAV_ITEMS = [
     { key: 'learn',       icon: <Home className="w-5 h-5" />,        label: isEnglish ? 'Learn'        : 'Apprendre'   },
     { key: 'quests',      icon: <Star className="w-5 h-5" />,        label: isEnglish ? 'Quests'       : 'Quêtes'       },
-    ...(onOpenLive ? [{ key: 'live', icon: <ChefHat className="w-5 h-5" />, label: 'Live' }] : []),
     { key: 'world',       icon: <i className="icon-africa" aria-hidden="true" />, label: 'AAO', title: isEnglish ? 'Africa as One' : "L'Afrique unie" },
     { key: 'profile',     icon: <User className="w-5 h-5" />,        label: isEnglish ? 'Profile'  : 'Profil'       },
   ];
