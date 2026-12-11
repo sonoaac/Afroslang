@@ -25042,6 +25042,8264 @@ export const yorubaLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-3
+  // >>> stage-4 (art/lessons/yoruba_stage4.py)
+  {
+    "id": "yo-k4a-1",
+    "stageId": "yoruba-stage-4",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ṣọ́ọ̀bù: things in the shop",
+    "titleFr": "Ṣọ́ọ̀bù : les choses de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4a1-q1",
+        "type": "multiple-choice",
+        "question": "You mind Ìyá Ṣọ́ọ̀bù's shop. A customer comes in. What do you ask?",
+        "questionFr": "Tu gardes la boutique d'Ìyá Ṣọ́ọ̀bù. Un client entre. Que demandes-tu ?",
+        "correctAnswer": "Kí lẹ fẹ́?",
+        "options": [
+          "Kí lẹ fẹ́?",
+          "Ta ni?",
+          "Ó dàbọ̀!",
+          "Ẹ jókòó."
+        ],
+        "explain": "\"Kí lẹ fẹ́?\" = what do you want? (polite: kí ni ẹ fẹ́). To a friend: \"Kí lo fẹ́?\"",
+        "explainFr": "« Kí lẹ fẹ́ ? » = que voulez-vous ? (poli). À un ami : « Kí lo fẹ́ ? »"
+      },
+      {
+        "id": "yo-k4a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣọ́ọ̀bù\" mean?",
+        "questionFr": "Que veut dire « Ṣọ́ọ̀bù » ?",
+        "correctAnswer": "Shop",
+        "options": [
+          "Egg",
+          "Bread",
+          "Rice",
+          "Shop"
+        ],
+        "correctAnswerFr": "Boutique",
+        "optionsFr": [
+          "Œuf",
+          "Pain",
+          "Riz",
+          "Boutique"
+        ],
+        "explain": "\"Ṣọ́ọ̀bù\" comes from English \"shop\".",
+        "explainFr": "« Ṣọ́ọ̀bù » vient de l'anglais « shop »."
+      },
+      {
+        "id": "yo-k4a1-q3",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Fún mi ní ọṣẹ.\"",
+        "questionFr": "Fais ce que demande Túndé : « Fún mi ní ọṣẹ. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Ọṣẹ\" = soap: the bars at the left of the counter.",
+        "explainFr": "« Ọṣẹ » = savon : les pains à gauche du comptoir.",
+        "act": {
+          "scene": "shop",
+          "line": "Fún mi ní ọṣẹ.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k4a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ọṣẹ\" mean?",
+        "questionFr": "Que veut dire « Ọṣẹ » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Oil",
+          "Sugar",
+          "Soap",
+          "Rice"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Huile",
+          "Sucre",
+          "Savon",
+          "Riz"
+        ],
+        "explain": "\"Ọṣẹ\" = Soap.",
+        "explainFr": "« Ọṣẹ » = Savon."
+      },
+      {
+        "id": "yo-k4a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Búrẹ́dì\" mean?",
+        "questionFr": "Que veut dire « Búrẹ́dì » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Shop",
+          "Oil",
+          "Egg",
+          "Bread"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Boutique",
+          "Huile",
+          "Œuf",
+          "Pain"
+        ],
+        "explain": "\"Búrẹ́dì\" = Bread.",
+        "explainFr": "« Búrẹ́dì » = Pain."
+      },
+      {
+        "id": "yo-k4a1-q6",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ẹ jọ̀ọ́, fún mi ní búrẹ́dì.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ẹ jọ̀ọ́, fún mi ní búrẹ́dì. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Búrẹ́dì\" = bread.",
+        "explainFr": "« Búrẹ́dì » = pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Ẹ jọ̀ọ́, fún mi ní búrẹ́dì.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹyin\" mean?",
+        "questionFr": "Que veut dire « Ẹyin » ?",
+        "correctAnswer": "Egg",
+        "options": [
+          "Rice",
+          "Shop",
+          "Egg",
+          "Sugar"
+        ],
+        "correctAnswerFr": "Œuf",
+        "optionsFr": [
+          "Riz",
+          "Boutique",
+          "Œuf",
+          "Sucre"
+        ],
+        "explain": "\"Ẹyin\" = Egg.",
+        "explainFr": "« Ẹyin » = Œuf."
+      },
+      {
+        "id": "yo-k4a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Epo\" mean?",
+        "questionFr": "Que veut dire « Epo » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Oil",
+          "Sugar",
+          "Shop",
+          "Rice"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Huile",
+          "Sucre",
+          "Boutique",
+          "Riz"
+        ],
+        "explain": "\"Epo pupa\" = palm oil (red oil).",
+        "explainFr": "« Epo pupa » = huile de palme (huile rouge)."
+      },
+      {
+        "id": "yo-k4a1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Mo fẹ́ ẹyin.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Mo fẹ́ ẹyin. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Ẹyin\" = eggs. Careful: ẹ̀yin (low tones) = you all!",
+        "explainFr": "« Ẹyin » = œufs. Attention : ẹ̀yin (tons bas) = vous tous !",
+        "act": {
+          "scene": "shop",
+          "line": "Mo fẹ́ ẹyin.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k4a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ìrẹsì\" mean?",
+        "questionFr": "Que veut dire « Ìrẹsì » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Oil",
+          "Rice",
+          "Sugar",
+          "Egg"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Huile",
+          "Riz",
+          "Sucre",
+          "Œuf"
+        ],
+        "explain": "\"Ìrẹsì\" = Rice.",
+        "explainFr": "« Ìrẹsì » = Riz."
+      },
+      {
+        "id": "yo-k4a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣúgà\" mean?",
+        "questionFr": "Que veut dire « Ṣúgà » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Egg",
+          "Rice",
+          "Sugar",
+          "Shop"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Œuf",
+          "Riz",
+          "Sucre",
+          "Boutique"
+        ],
+        "explain": "\"Ṣúgà\" = Sugar.",
+        "explainFr": "« Ṣúgà » = Sucre."
+      },
+      {
+        "id": "yo-k4a1-q12",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Fún mi ní epo pupa.\"",
+        "questionFr": "Fais ce que demande Bísí : « Fún mi ní epo pupa. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Palm oil for the stew.",
+        "explainFr": "De l'huile de palme pour le ragoût.",
+        "act": {
+          "scene": "shop",
+          "line": "Fún mi ní epo pupa.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Yoruba?",
+        "questionFr": "Comment dit-on « Huile » en yoruba ?",
+        "correctAnswer": "Epo",
+        "options": [
+          "Epo",
+          "Ọṣẹ",
+          "Ẹyin",
+          "Ṣúgà"
+        ],
+        "explain": "\"Epo pupa\" = palm oil (red oil).",
+        "explainFr": "« Epo pupa » = huile de palme (huile rouge)."
+      },
+      {
+        "id": "yo-k4a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shop\" in Yoruba?",
+        "questionFr": "Comment dit-on « Boutique » en yoruba ?",
+        "correctAnswer": "Ṣọ́ọ̀bù",
+        "options": [
+          "Ṣọ́ọ̀bù",
+          "Ìrẹsì",
+          "Epo",
+          "Búrẹ́dì"
+        ],
+        "explain": "\"Ṣọ́ọ̀bù\" comes from English \"shop\".",
+        "explainFr": "« Ṣọ́ọ̀bù » vient de l'anglais « shop »."
+      },
+      {
+        "id": "yo-k4a1-q15",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Ìrẹsì ni mo fẹ́.\"",
+        "questionFr": "Fais ce que demande Túndé : « Ìrẹsì ni mo fẹ́. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the bread",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "It is rice that I want.",
+        "explainFr": "C'est du riz que je veux.",
+        "act": {
+          "scene": "shop",
+          "line": "Ìrẹsì ni mo fẹ́.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k4a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Egg\" in Yoruba?",
+        "questionFr": "Comment dit-on « Œuf » en yoruba ?",
+        "correctAnswer": "Ẹyin",
+        "options": [
+          "Búrẹ́dì",
+          "Ṣọ́ọ̀bù",
+          "Epo",
+          "Ẹyin"
+        ],
+        "explain": "\"Ẹyin\" = Egg.",
+        "explainFr": "« Ẹyin » = Œuf."
+      },
+      {
+        "id": "yo-k4a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Yoruba?",
+        "questionFr": "Comment dit-on « Savon » en yoruba ?",
+        "correctAnswer": "Ọṣẹ",
+        "options": [
+          "Búrẹ́dì",
+          "Ọṣẹ",
+          "Ṣúgà",
+          "Ẹyin"
+        ],
+        "explain": "\"Ọṣẹ\" = Soap.",
+        "explainFr": "« Ọṣẹ » = Savon."
+      },
+      {
+        "id": "yo-k4a1-q18",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Ẹ jọ̀ọ́, ṣúgà díẹ̀.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Ẹ jọ̀ọ́, ṣúgà díẹ̀. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Díẹ̀\" = a little.",
+        "explainFr": "« Díẹ̀ » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Ẹ jọ̀ọ́, ṣúgà díẹ̀.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k4a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pain » en yoruba ?",
+        "correctAnswer": "Búrẹ́dì",
+        "options": [
+          "Epo",
+          "Ọṣẹ",
+          "Búrẹ́dì",
+          "Ìrẹsì"
+        ],
+        "explain": "\"Búrẹ́dì\" = Bread.",
+        "explainFr": "« Búrẹ́dì » = Pain."
+      },
+      {
+        "id": "yo-k4a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Yoruba?",
+        "questionFr": "Comment dit-on « Riz » en yoruba ?",
+        "correctAnswer": "Ìrẹsì",
+        "options": [
+          "Ìrẹsì",
+          "Ọṣẹ",
+          "Ṣúgà",
+          "Búrẹ́dì"
+        ],
+        "explain": "\"Ìrẹsì\" = Rice.",
+        "explainFr": "« Ìrẹsì » = Riz."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4a-2",
+    "stageId": "yoruba-stage-4",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Àwọ̀: colours",
+    "titleFr": "Àwọ̀ : les couleurs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Fún mi ní ife pupa.\"",
+        "questionFr": "Fais ce que demande Bísí : « Fún mi ní ife pupa. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The colour comes AFTER the thing: ife pupa = red cup.",
+        "explainFr": "La couleur vient APRÈS la chose : ife pupa = tasse rouge.",
+        "act": {
+          "scene": "shop",
+          "line": "Fún mi ní ife pupa.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Àwọ̀\" mean?",
+        "questionFr": "Que veut dire « Àwọ̀ » ?",
+        "correctAnswer": "Colour",
+        "options": [
+          "Red",
+          "Colour",
+          "White",
+          "Cup"
+        ],
+        "correctAnswerFr": "Couleur",
+        "optionsFr": [
+          "Rouge",
+          "Couleur",
+          "Blanc",
+          "Tasse"
+        ],
+        "explain": "\"Àwọ̀\" = Colour.",
+        "explainFr": "« Àwọ̀ » = Couleur."
+      },
+      {
+        "id": "yo-k4a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Pupa\" mean?",
+        "questionFr": "Que veut dire « Pupa » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Red",
+          "Colour",
+          "Yellow",
+          "White"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Rouge",
+          "Couleur",
+          "Jaune",
+          "Blanc"
+        ],
+        "explain": "\"Pupa\" = Red.",
+        "explainFr": "« Pupa » = Rouge."
+      },
+      {
+        "id": "yo-k4a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Funfun\" mean?",
+        "questionFr": "Que veut dire « Funfun » ?",
+        "correctAnswer": "White",
+        "options": [
+          "White",
+          "Cup",
+          "Colour",
+          "Black"
+        ],
+        "correctAnswerFr": "Blanc",
+        "optionsFr": [
+          "Blanc",
+          "Tasse",
+          "Couleur",
+          "Noir"
+        ],
+        "explain": "\"Funfun\" = White.",
+        "explainFr": "« Funfun » = Blanc."
+      },
+      {
+        "id": "yo-k4a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Ife funfun, ẹ jọ̀ọ́.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Ife funfun, ẹ jọ̀ọ́. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Funfun\" = white.",
+        "explainFr": "« Funfun » = blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ife funfun, ẹ jọ̀ọ́.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k4a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dúdú\" mean?",
+        "questionFr": "Que veut dire « Dúdú » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Red",
+          "Colour",
+          "Black",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Rouge",
+          "Couleur",
+          "Noir",
+          "Jaune"
+        ],
+        "explain": "\"Dúdú\" = Black.",
+        "explainFr": "« Dúdú » = Noir."
+      },
+      {
+        "id": "yo-k4a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Òféèfé\" mean?",
+        "questionFr": "Que veut dire « Òféèfé » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "Cup",
+          "Black",
+          "Yellow",
+          "White"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Tasse",
+          "Noir",
+          "Jaune",
+          "Blanc"
+        ],
+        "explain": "\"Òféèfé\" = Yellow.",
+        "explainFr": "« Òféèfé » = Jaune."
+      },
+      {
+        "id": "yo-k4a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ife\" mean?",
+        "questionFr": "Que veut dire « Ife » ?",
+        "correctAnswer": "Cup",
+        "options": [
+          "White",
+          "Black",
+          "Cup",
+          "Red"
+        ],
+        "correctAnswerFr": "Tasse",
+        "optionsFr": [
+          "Blanc",
+          "Noir",
+          "Tasse",
+          "Rouge"
+        ],
+        "explain": "\"Ife\" = Cup.",
+        "explainFr": "« Ife » = Tasse."
+      },
+      {
+        "id": "yo-k4a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Mo fẹ́ ife dúdú.\"",
+        "questionFr": "Fais ce que demande Túndé : « Mo fẹ́ ife dúdú. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Dúdú\" = black.",
+        "explainFr": "« Dúdú » = noir.",
+        "act": {
+          "scene": "shop",
+          "line": "Mo fẹ́ ife dúdú.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k4a2-q10",
+        "type": "type-answer",
+        "question": "Type \"Colour\" in Yoruba",
+        "questionFr": "Écris « Couleur » en yoruba",
+        "correctAnswer": "Àwọ̀",
+        "explain": "\"Àwọ̀\" = Colour.",
+        "explainFr": "« Àwọ̀ » = Couleur."
+      },
+      {
+        "id": "yo-k4a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Yoruba?",
+        "questionFr": "Comment dit-on « Jaune » en yoruba ?",
+        "correctAnswer": "Òféèfé",
+        "options": [
+          "Funfun",
+          "Ife",
+          "Pupa",
+          "Òféèfé"
+        ],
+        "explain": "\"Òféèfé\" = Yellow.",
+        "explainFr": "« Òféèfé » = Jaune."
+      },
+      {
+        "id": "yo-k4a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tasse » en yoruba ?",
+        "correctAnswer": "Ife",
+        "options": [
+          "Pupa",
+          "Ife",
+          "Funfun",
+          "Dúdú"
+        ],
+        "explain": "\"Ife\" = Cup.",
+        "explainFr": "« Ife » = Tasse."
+      },
+      {
+        "id": "yo-k4a2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ife òféèfé ni mo fẹ́.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ife òféèfé ni mo fẹ́. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Òféèfé\" = yellow.",
+        "explainFr": "« Òféèfé » = jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Ife òféèfé ni mo fẹ́.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Colour\" in Yoruba?",
+        "questionFr": "Comment dit-on « Couleur » en yoruba ?",
+        "correctAnswer": "Àwọ̀",
+        "options": [
+          "Òféèfé",
+          "Pupa",
+          "Àwọ̀",
+          "Ife"
+        ],
+        "explain": "\"Àwọ̀\" = Colour.",
+        "explainFr": "« Àwọ̀ » = Couleur."
+      },
+      {
+        "id": "yo-k4a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black\" in Yoruba?",
+        "questionFr": "Comment dit-on « Noir » en yoruba ?",
+        "correctAnswer": "Dúdú",
+        "options": [
+          "Dúdú",
+          "Funfun",
+          "Ife",
+          "Òféèfé"
+        ],
+        "explain": "\"Dúdú\" = Black.",
+        "explainFr": "« Dúdú » = Noir."
+      },
+      {
+        "id": "yo-k4a2-q16",
+        "type": "multiple-choice",
+        "question": "Túndé asks \"Àwọ̀ wo lo fẹ́?\" What does he want to know?",
+        "questionFr": "Túndé demande « Àwọ̀ wo lo fẹ́ ? » Que veut-il savoir ?",
+        "correctAnswer": "Which colour you want",
+        "options": [
+          "Which colour you want",
+          "How much it is",
+          "Where the shop is",
+          "Who you are"
+        ],
+        "correctAnswerFr": "Quelle couleur tu veux",
+        "optionsFr": [
+          "Quelle couleur tu veux",
+          "Combien ça coûte",
+          "Où est la boutique",
+          "Qui tu es"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Àwọ̀ wo lo fẹ́?"
+        }
+      },
+      {
+        "id": "yo-k4a2-q17",
+        "type": "type-answer",
+        "question": "Type \"Red\" in Yoruba",
+        "questionFr": "Écris « Rouge » en yoruba",
+        "correctAnswer": "Pupa",
+        "explain": "\"Pupa\" = Red.",
+        "explainFr": "« Pupa » = Rouge."
+      },
+      {
+        "id": "yo-k4a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Yoruba?",
+        "questionFr": "Comment dit-on « Blanc » en yoruba ?",
+        "correctAnswer": "Funfun",
+        "options": [
+          "Funfun",
+          "Àwọ̀",
+          "Pupa",
+          "Dúdú"
+        ],
+        "explain": "\"Funfun\" = White.",
+        "explainFr": "« Funfun » = Blanc."
+      },
+      {
+        "id": "yo-k4a2-q19",
+        "type": "multiple-choice",
+        "question": "Blood, ripe pepper and palm oil are all...",
+        "questionFr": "Le sang, le piment mûr et l'huile de palme sont tous...",
+        "correctAnswer": "pupa",
+        "options": [
+          "pupa",
+          "funfun",
+          "dúdú",
+          "òféèfé"
+        ]
+      },
+      {
+        "id": "yo-k4a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red\" in Yoruba?",
+        "questionFr": "Comment dit-on « Rouge » en yoruba ?",
+        "correctAnswer": "Pupa",
+        "options": [
+          "Ife",
+          "Òféèfé",
+          "Dúdú",
+          "Pupa"
+        ],
+        "explain": "\"Pupa\" = Red.",
+        "explainFr": "« Pupa » = Rouge."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4a-3",
+    "stageId": "yoruba-stage-4",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ẹ̀ló ni? Prices in twenties",
+    "titleFr": "Ẹ̀ló ni ? Les prix par vingtaines",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4a3-q1",
+        "type": "multiple-choice",
+        "question": "A customer asks \"Ẹ̀ló ni?\" What does she want to know?",
+        "questionFr": "Une cliente demande « Ẹ̀ló ni ? » Que veut-elle savoir ?",
+        "correctAnswer": "How much it is",
+        "options": [
+          "How much it is",
+          "What colour it is",
+          "Where it is",
+          "Who you are"
+        ],
+        "correctAnswerFr": "Combien ça coûte",
+        "optionsFr": [
+          "Combien ça coûte",
+          "De quelle couleur",
+          "Où ça se trouve",
+          "Qui tu es"
+        ],
+        "explain": "\"Ẹ̀ló ni?\" = how much is it?",
+        "explainFr": "« Ẹ̀ló ni ? » = c'est combien ?",
+        "talk": {
+          "who": "ada",
+          "line": "Ẹ̀ló ni búrẹ́dì?"
+        }
+      },
+      {
+        "id": "yo-k4a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ogún\" mean?",
+        "questionFr": "Que veut dire « Ogún » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Forty",
+          "Naira (money)",
+          "A hundred",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Quarante",
+          "Naira (argent)",
+          "Cent",
+          "Vingt"
+        ],
+        "explain": "\"Ogún\" = 20, the base of Yoruba counting: it counts in twenties!",
+        "explainFr": "« Ogún » = 20, la base du compte yoruba : il compte par vingtaines !"
+      },
+      {
+        "id": "yo-k4a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ọgbọ̀n\" mean?",
+        "questionFr": "Que veut dire « Ọgbọ̀n » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Thirty",
+          "A hundred",
+          "Naira (money)",
+          "Fifty"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Trente",
+          "Cent",
+          "Naira (argent)",
+          "Cinquante"
+        ],
+        "explain": "\"Ọgbọ̀n\" = Thirty.",
+        "explainFr": "« Ọgbọ̀n » = Trente."
+      },
+      {
+        "id": "yo-k4a3-q4",
+        "type": "multiple-choice",
+        "question": "Túndé brought things for the shop and says: \"Ogún náírà ni.\" Pay with ₦10 notes.",
+        "questionFr": "Túndé a livré la boutique et dit : « Ogún náírà ni. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Ogún náírà\" = ₦20: two ₦10 notes. From twenty up, the number usually comes first.",
+        "explainFr": "« Ogún náírà » = 20 ₦ : deux billets de 10 ₦. À partir de vingt, le nombre vient souvent avant.",
+        "act": {
+          "scene": "shop",
+          "line": "Ogún náírà ni.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ogójì\" mean?",
+        "questionFr": "Que veut dire « Ogójì » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Naira (money)",
+          "Twenty",
+          "Forty",
+          "A hundred"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "Naira (argent)",
+          "Vingt",
+          "Quarante",
+          "Cent"
+        ],
+        "explain": "\"Ogójì\" = twenty times two (ogún + èjì).",
+        "explainFr": "« Ogójì » = vingt fois deux (ogún + èjì)."
+      },
+      {
+        "id": "yo-k4a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Àádọ́ta\" mean?",
+        "questionFr": "Que veut dire « Àádọ́ta » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Twenty",
+          "Naira (money)",
+          "Fifty",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Vingt",
+          "Naira (argent)",
+          "Cinquante",
+          "Trente"
+        ],
+        "explain": "\"Àádọ́ta\" = ten less than sixty.",
+        "explainFr": "« Àádọ́ta » = dix de moins que soixante."
+      },
+      {
+        "id": "yo-k4a3-q7",
+        "type": "multiple-choice",
+        "question": "Bísí brought things for the shop and says: \"Ọgbọ̀n náírà, ẹ jọ̀ọ́.\" Pay with ₦10 notes.",
+        "questionFr": "Bísí a livré la boutique et dit : « Ọgbọ̀n náírà, ẹ jọ̀ọ́. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"Ọgbọ̀n\" = 30.",
+        "explainFr": "« Ọgbọ̀n » = 30.",
+        "act": {
+          "scene": "shop",
+          "line": "Ọgbọ̀n náírà, ẹ jọ̀ọ́.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ọgọ́ta\" mean?",
+        "questionFr": "Que veut dire « Ọgọ́ta » ?",
+        "correctAnswer": "Sixty",
+        "options": [
+          "Naira (money)",
+          "Sixty",
+          "Fifty",
+          "A hundred"
+        ],
+        "correctAnswerFr": "Soixante",
+        "optionsFr": [
+          "Naira (argent)",
+          "Soixante",
+          "Cinquante",
+          "Cent"
+        ],
+        "explain": "\"Ọgọ́ta\" = twenty times three.",
+        "explainFr": "« Ọgọ́ta » = vingt fois trois."
+      },
+      {
+        "id": "yo-k4a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ọgọ́rùn-ún\" mean?",
+        "questionFr": "Que veut dire « Ọgọ́rùn-ún » ?",
+        "correctAnswer": "A hundred",
+        "options": [
+          "A hundred",
+          "Fifty",
+          "Twenty",
+          "Forty"
+        ],
+        "correctAnswerFr": "Cent",
+        "optionsFr": [
+          "Cent",
+          "Cinquante",
+          "Vingt",
+          "Quarante"
+        ],
+        "explain": "\"Ọgọ́rùn-ún\" = twenty times five.",
+        "explainFr": "« Ọgọ́rùn-ún » = vingt fois cinq."
+      },
+      {
+        "id": "yo-k4a3-q10",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí brought things for the shop and says: \"Ogójì náírà ni.\" Pay with ₦10 notes.",
+        "questionFr": "Olóyè Àjàyí a livré la boutique et dit : « Ogójì náírà ni. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "\"Ogójì\" = 40 (twenty twice).",
+        "explainFr": "« Ogójì » = 40 (deux vingtaines).",
+        "act": {
+          "scene": "shop",
+          "line": "Ogójì náírà ni.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4a3-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Náírà\" mean?",
+        "questionFr": "Que veut dire « Náírà » ?",
+        "correctAnswer": "Naira (money)",
+        "options": [
+          "Thirty",
+          "Twenty",
+          "Naira (money)",
+          "Sixty"
+        ],
+        "correctAnswerFr": "Naira (argent)",
+        "optionsFr": [
+          "Trente",
+          "Vingt",
+          "Naira (argent)",
+          "Soixante"
+        ],
+        "explain": "\"Náírà\" = Naira (money).",
+        "explainFr": "« Náírà » = Naira (argent)."
+      },
+      {
+        "id": "yo-k4a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixty\" in Yoruba?",
+        "questionFr": "Comment dit-on « Soixante » en yoruba ?",
+        "correctAnswer": "Ọgọ́ta",
+        "options": [
+          "Ogójì",
+          "Náírà",
+          "Àádọ́ta",
+          "Ọgọ́ta"
+        ],
+        "explain": "\"Ọgọ́ta\" = twenty times three.",
+        "explainFr": "« Ọgọ́ta » = vingt fois trois."
+      },
+      {
+        "id": "yo-k4a3-q13",
+        "type": "multiple-choice",
+        "question": "Túndé brought things for the shop and says: \"Àádọ́ta náírà.\" Pay with ₦10 notes.",
+        "questionFr": "Túndé a livré la boutique et dit : « Àádọ́ta náírà. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "\"Àádọ́ta\" = 50.",
+        "explainFr": "« Àádọ́ta » = 50.",
+        "act": {
+          "scene": "shop",
+          "line": "Àádọ́ta náírà.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Yoruba?",
+        "questionFr": "Comment dit-on « Quarante » en yoruba ?",
+        "correctAnswer": "Ogójì",
+        "options": [
+          "Àádọ́ta",
+          "Ọgbọ̀n",
+          "Ọgọ́rùn-ún",
+          "Ogójì"
+        ],
+        "explain": "\"Ogójì\" = twenty times two (ogún + èjì).",
+        "explainFr": "« Ogójì » = vingt fois deux (ogún + èjì)."
+      },
+      {
+        "id": "yo-k4a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifty\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cinquante » en yoruba ?",
+        "correctAnswer": "Àádọ́ta",
+        "options": [
+          "Àádọ́ta",
+          "Ọgọ́ta",
+          "Ogún",
+          "Náírà"
+        ],
+        "explain": "\"Àádọ́ta\" = ten less than sixty.",
+        "explainFr": "« Àádọ́ta » = dix de moins que soixante."
+      },
+      {
+        "id": "yo-k4a3-q16",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí brought things for the shop and says: \"Ọgọ́ta náírà ni, ọmọ mi.\" Pay with ₦10 notes.",
+        "questionFr": "Olóyè Àjàyí a livré la boutique et dit : « Ọgọ́ta náírà ni, ọmọ mi. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "60",
+        "options": [
+          "50",
+          "60",
+          "70",
+          "80"
+        ],
+        "explain": "\"Ọgọ́ta\" = 60 (twenty three times).",
+        "explainFr": "« Ọgọ́ta » = 60 (trois vingtaines).",
+        "act": {
+          "scene": "shop",
+          "line": "Ọgọ́ta náírà ni, ọmọ mi.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"A hundred\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cent » en yoruba ?",
+        "correctAnswer": "Ọgọ́rùn-ún",
+        "options": [
+          "Ogójì",
+          "Ọgọ́rùn-ún",
+          "Náírà",
+          "Àádọ́ta"
+        ],
+        "explain": "\"Ọgọ́rùn-ún\" = twenty times five.",
+        "explainFr": "« Ọgọ́rùn-ún » = vingt fois cinq."
+      },
+      {
+        "id": "yo-k4a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Yoruba?",
+        "questionFr": "Comment dit-on « Trente » en yoruba ?",
+        "correctAnswer": "Ọgbọ̀n",
+        "options": [
+          "Ọgbọ̀n",
+          "Náírà",
+          "Ọgọ́ta",
+          "Ogún"
+        ],
+        "explain": "\"Ọgbọ̀n\" = Thirty.",
+        "explainFr": "« Ọgbọ̀n » = Trente."
+      },
+      {
+        "id": "yo-k4a3-q19",
+        "type": "multiple-choice",
+        "question": "Bísí brought things for the shop and says: \"Ọgọ́rùn-ún náírà ni gbogbo rẹ̀.\" Pay with ₦10 notes.",
+        "questionFr": "Bísí a livré la boutique et dit : « Ọgọ́rùn-ún náírà ni gbogbo rẹ̀. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "100",
+        "options": [
+          "70",
+          "80",
+          "90",
+          "100"
+        ],
+        "explain": "\"Gbogbo rẹ̀\" = all of it: ₦100, ten notes!",
+        "explainFr": "« Gbogbo rẹ̀ » = le tout : 100 ₦, dix billets !",
+        "act": {
+          "scene": "shop",
+          "line": "Ọgọ́rùn-ún náírà ni gbogbo rẹ̀.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Yoruba?",
+        "questionFr": "Comment dit-on « Vingt » en yoruba ?",
+        "correctAnswer": "Ogún",
+        "options": [
+          "Ogún",
+          "Àádọ́ta",
+          "Ọgọ́ta",
+          "Náírà"
+        ],
+        "explain": "\"Ogún\" = 20, the base of Yoruba counting: it counts in twenties!",
+        "explainFr": "« Ogún » = 20, la base du compte yoruba : il compte par vingtaines !"
+      }
+    ]
+  },
+  {
+    "id": "yo-k4a-4",
+    "stageId": "yoruba-stage-4",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Lórí, nínú, lábẹ́: on, in, under",
+    "titleFr": "Lórí, nínú, lábẹ́ : sur, dans, sous",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Fi ... sí\" mean?",
+        "questionFr": "Que veut dire « Fi ... sí » ?",
+        "correctAnswer": "Put ... (at)",
+        "options": [
+          "Put ... (at)",
+          "Bench",
+          "Basket",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Mettre ... (à)",
+        "optionsFr": [
+          "Mettre ... (à)",
+          "Banc",
+          "Panier",
+          "Dans"
+        ],
+        "explain": "\"Fi ... sí\" = put ... at / on / in.",
+        "explainFr": "« Fi ... sí » = mettre ... à / sur / dans."
+      },
+      {
+        "id": "yo-k4a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi ọṣẹ sí orí tábìlì.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi ọṣẹ sí orí tábìlì. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the bread on the table",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le pain sur la table",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Tap the soap, then the table. \"Sí orí\" = onto.",
+        "explainFr": "Touche le savon, puis la table. « Sí orí » = sur.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi ọṣẹ sí orí tábìlì.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k4a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Lórí\" mean?",
+        "questionFr": "Que veut dire « Lórí » ?",
+        "correctAnswer": "On (top of)",
+        "options": [
+          "Put ... (at)",
+          "Bench",
+          "On (top of)",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Mettre ... (à)",
+          "Banc",
+          "Sur",
+          "Dans"
+        ],
+        "explain": "\"Lórí\" = On (top of).",
+        "explainFr": "« Lórí » = Sur."
+      },
+      {
+        "id": "yo-k4a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nínú\" mean?",
+        "questionFr": "Que veut dire « Nínú » ?",
+        "correctAnswer": "In, inside",
+        "options": [
+          "Basket",
+          "Bench",
+          "In, inside",
+          "Under"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Panier",
+          "Banc",
+          "Dans",
+          "Sous"
+        ],
+        "explain": "\"Nínú\" = In, inside.",
+        "explainFr": "« Nínú » = Dans."
+      },
+      {
+        "id": "yo-k4a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Fi búrẹ́dì sínú apẹ̀rẹ̀.\"",
+        "questionFr": "Fais ce que dit Túndé : « Fi búrẹ́dì sínú apẹ̀rẹ̀. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the soap under the bench",
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "\"Sínú\" = into (sí + inú).",
+        "explainFr": "« Sínú » = dans (sí + inú).",
+        "act": {
+          "scene": "shop",
+          "line": "Fi búrẹ́dì sínú apẹ̀rẹ̀.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k4a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lábẹ́\" mean?",
+        "questionFr": "Que veut dire « Lábẹ́ » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "Basket",
+          "Table",
+          "On (top of)",
+          "Under"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Panier",
+          "Table",
+          "Sur",
+          "Sous"
+        ],
+        "explain": "\"Lábẹ́\" = Under.",
+        "explainFr": "« Lábẹ́ » = Sous."
+      },
+      {
+        "id": "yo-k4a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tábìlì\" mean?",
+        "questionFr": "Que veut dire « Tábìlì » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "On (top of)",
+          "In, inside",
+          "Table",
+          "Put ... (at)"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Sur",
+          "Dans",
+          "Table",
+          "Mettre ... (à)"
+        ],
+        "explain": "\"Tábìlì\" = Table.",
+        "explainFr": "« Tábìlì » = Table."
+      },
+      {
+        "id": "yo-k4a4-q8",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Fi ìrẹsì sábẹ́ bẹ́ǹṣì.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Fi ìrẹsì sábẹ́ bẹ́ǹṣì. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the oil in the basket",
+          "Put the rice on the table",
+          "Put the rice under the bench",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets l'huile dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz sous le banc",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "\"Sábẹ́\" = to under (sí + abẹ́). The heavy rice goes under the bench.",
+        "explainFr": "« Sábẹ́ » = sous (sí + abẹ́). Le riz lourd va sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi ìrẹsì sábẹ́ bẹ́ǹṣì.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k4a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Apẹ̀rẹ̀\" mean?",
+        "questionFr": "Que veut dire « Apẹ̀rẹ̀ » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Put ... (at)",
+          "On (top of)",
+          "Bench",
+          "Basket"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Mettre ... (à)",
+          "Sur",
+          "Banc",
+          "Panier"
+        ],
+        "explain": "\"Apẹ̀rẹ̀\" = Basket.",
+        "explainFr": "« Apẹ̀rẹ̀ » = Panier."
+      },
+      {
+        "id": "yo-k4a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Bẹ́ǹṣì\" mean?",
+        "questionFr": "Que veut dire « Bẹ́ǹṣì » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Table",
+          "Under",
+          "Bench",
+          "Basket"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Table",
+          "Sous",
+          "Banc",
+          "Panier"
+        ],
+        "explain": "\"Bẹ́ǹṣì\" = Bench.",
+        "explainFr": "« Bẹ́ǹṣì » = Banc."
+      },
+      {
+        "id": "yo-k4a4-q11",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi ẹyin sínú apẹ̀rẹ̀, díẹ̀díẹ̀!\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi ẹyin sínú apẹ̀rẹ̀, díẹ̀díẹ̀! »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the bread in the basket",
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the sugar on the table"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le pain dans le panier",
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets le sucre sur la table"
+        ],
+        "explain": "Eggs in the basket, gently!",
+        "explainFr": "Les œufs dans le panier, doucement !",
+        "act": {
+          "scene": "shop",
+          "line": "Fi ẹyin sínú apẹ̀rẹ̀, díẹ̀díẹ̀!",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k4a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Yoruba?",
+        "questionFr": "Comment dit-on « Table » en yoruba ?",
+        "correctAnswer": "Tábìlì",
+        "options": [
+          "Lórí",
+          "Tábìlì",
+          "Apẹ̀rẹ̀",
+          "Lábẹ́"
+        ],
+        "explain": "\"Tábìlì\" = Table.",
+        "explainFr": "« Tábìlì » = Table."
+      },
+      {
+        "id": "yo-k4a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Yoruba?",
+        "questionFr": "Comment dit-on « Panier » en yoruba ?",
+        "correctAnswer": "Apẹ̀rẹ̀",
+        "options": [
+          "Nínú",
+          "Fi ... sí",
+          "Bẹ́ǹṣì",
+          "Apẹ̀rẹ̀"
+        ],
+        "explain": "\"Apẹ̀rẹ̀\" = Basket.",
+        "explainFr": "« Apẹ̀rẹ̀ » = Panier."
+      },
+      {
+        "id": "yo-k4a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Fi epo sábẹ́ bẹ́ǹṣì.\"",
+        "questionFr": "Fais ce que dit Túndé : « Fi epo sábẹ́ bẹ́ǹṣì. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the soap in the basket",
+          "Put the oil on the table",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets l'huile sur la table",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi epo sábẹ́ bẹ́ǹṣì.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k4a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put ... (at)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mettre ... (à) » en yoruba ?",
+        "correctAnswer": "Fi ... sí",
+        "options": [
+          "Nínú",
+          "Fi ... sí",
+          "Bẹ́ǹṣì",
+          "Tábìlì"
+        ],
+        "explain": "\"Fi ... sí\" = put ... at / on / in.",
+        "explainFr": "« Fi ... sí » = mettre ... à / sur / dans."
+      },
+      {
+        "id": "yo-k4a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"On (top of)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sur » en yoruba ?",
+        "correctAnswer": "Lórí",
+        "options": [
+          "Lábẹ́",
+          "Apẹ̀rẹ̀",
+          "Lórí",
+          "Tábìlì"
+        ],
+        "explain": "\"Lórí\" = On (top of).",
+        "explainFr": "« Lórí » = Sur."
+      },
+      {
+        "id": "yo-k4a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Fi ṣúgà sí orí tábìlì.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Fi ṣúgà sí orí tábìlì. »",
+        "correctAnswer": "Put the sugar on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the eggs under the bench",
+          "Put the sugar on the table",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets le sucre sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets les œufs sous le banc",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Sugar on the table.",
+        "explainFr": "Le sucre sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi ṣúgà sí orí tábìlì.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k4a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bench\" in Yoruba?",
+        "questionFr": "Comment dit-on « Banc » en yoruba ?",
+        "correctAnswer": "Bẹ́ǹṣì",
+        "options": [
+          "Nínú",
+          "Tábìlì",
+          "Bẹ́ǹṣì",
+          "Lábẹ́"
+        ],
+        "explain": "\"Bẹ́ǹṣì\" = Bench.",
+        "explainFr": "« Bẹ́ǹṣì » = Banc."
+      },
+      {
+        "id": "yo-k4a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sous » en yoruba ?",
+        "correctAnswer": "Lábẹ́",
+        "options": [
+          "Apẹ̀rẹ̀",
+          "Fi ... sí",
+          "Lórí",
+          "Lábẹ́"
+        ],
+        "explain": "\"Lábẹ́\" = Under.",
+        "explainFr": "« Lábẹ́ » = Sous."
+      },
+      {
+        "id": "yo-k4a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"In, inside\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dans » en yoruba ?",
+        "correctAnswer": "Nínú",
+        "options": [
+          "Lábẹ́",
+          "Nínú",
+          "Tábìlì",
+          "Apẹ̀rẹ̀"
+        ],
+        "explain": "\"Nínú\" = In, inside.",
+        "explainFr": "« Nínú » = Dans."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4a-5",
+    "stageId": "yoruba-stage-4",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the shop chest",
+    "titleFr": "Révision : le coffre de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Àádọ́ta\" mean?",
+        "questionFr": "Que veut dire « Àádọ́ta » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Twenty",
+          "Naira (money)",
+          "Fifty",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Vingt",
+          "Naira (argent)",
+          "Cinquante",
+          "Trente"
+        ],
+        "explain": "\"Àádọ́ta\" = ten less than sixty.",
+        "explainFr": "« Àádọ́ta » = dix de moins que soixante."
+      },
+      {
+        "id": "yo-k4a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Yoruba?",
+        "questionFr": "Comment dit-on « Trente » en yoruba ?",
+        "correctAnswer": "Ọgbọ̀n",
+        "options": [
+          "Ọgbọ̀n",
+          "Náírà",
+          "Ọgọ́ta",
+          "Ogún"
+        ],
+        "explain": "\"Ọgbọ̀n\" = Thirty.",
+        "explainFr": "« Ọgbọ̀n » = Trente."
+      },
+      {
+        "id": "yo-k4a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dúdú\" mean?",
+        "questionFr": "Que veut dire « Dúdú » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Red",
+          "Colour",
+          "Black",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Rouge",
+          "Couleur",
+          "Noir",
+          "Jaune"
+        ],
+        "explain": "\"Dúdú\" = Black.",
+        "explainFr": "« Dúdú » = Noir."
+      },
+      {
+        "id": "yo-k4a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ọṣẹ\" mean?",
+        "questionFr": "Que veut dire « Ọṣẹ » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Oil",
+          "Sugar",
+          "Soap",
+          "Rice"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Huile",
+          "Sucre",
+          "Savon",
+          "Riz"
+        ],
+        "explain": "\"Ọṣẹ\" = Soap.",
+        "explainFr": "« Ọṣẹ » = Savon."
+      },
+      {
+        "id": "yo-k4a5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Mo fẹ́ ife dúdú.\"",
+        "questionFr": "Fais ce que demande Túndé : « Mo fẹ́ ife dúdú. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Dúdú\" = black.",
+        "explainFr": "« Dúdú » = noir.",
+        "act": {
+          "scene": "shop",
+          "line": "Mo fẹ́ ife dúdú.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k4a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ọgọ́rùn-ún\" mean?",
+        "questionFr": "Que veut dire « Ọgọ́rùn-ún » ?",
+        "correctAnswer": "A hundred",
+        "options": [
+          "A hundred",
+          "Fifty",
+          "Twenty",
+          "Forty"
+        ],
+        "correctAnswerFr": "Cent",
+        "optionsFr": [
+          "Cent",
+          "Cinquante",
+          "Vingt",
+          "Quarante"
+        ],
+        "explain": "\"Ọgọ́rùn-ún\" = twenty times five.",
+        "explainFr": "« Ọgọ́rùn-ún » = vingt fois cinq."
+      },
+      {
+        "id": "yo-k4a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Òféèfé\" mean?",
+        "questionFr": "Que veut dire « Òféèfé » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "Cup",
+          "Black",
+          "Yellow",
+          "White"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Tasse",
+          "Noir",
+          "Jaune",
+          "Blanc"
+        ],
+        "explain": "\"Òféèfé\" = Yellow.",
+        "explainFr": "« Òféèfé » = Jaune."
+      },
+      {
+        "id": "yo-k4a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Yoruba?",
+        "questionFr": "Comment dit-on « Huile » en yoruba ?",
+        "correctAnswer": "Epo",
+        "options": [
+          "Epo",
+          "Ọṣẹ",
+          "Ẹyin",
+          "Ṣúgà"
+        ],
+        "explain": "\"Epo pupa\" = palm oil (red oil).",
+        "explainFr": "« Epo pupa » = huile de palme (huile rouge)."
+      },
+      {
+        "id": "yo-k4a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Lórí\" mean?",
+        "questionFr": "Que veut dire « Lórí » ?",
+        "correctAnswer": "On (top of)",
+        "options": [
+          "Put ... (at)",
+          "Bench",
+          "On (top of)",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Mettre ... (à)",
+          "Banc",
+          "Sur",
+          "Dans"
+        ],
+        "explain": "\"Lórí\" = On (top of).",
+        "explainFr": "« Lórí » = Sur."
+      },
+      {
+        "id": "yo-k4a5-q10",
+        "type": "multiple-choice",
+        "question": "Túndé brought things for the shop and says: \"Àádọ́ta náírà.\" Pay with ₦10 notes.",
+        "questionFr": "Túndé a livré la boutique et dit : « Àádọ́ta náírà. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "\"Àádọ́ta\" = 50.",
+        "explainFr": "« Àádọ́ta » = 50.",
+        "act": {
+          "scene": "shop",
+          "line": "Àádọ́ta náírà.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Tábìlì\" mean?",
+        "questionFr": "Que veut dire « Tábìlì » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "On (top of)",
+          "In, inside",
+          "Table",
+          "Put ... (at)"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Sur",
+          "Dans",
+          "Table",
+          "Mettre ... (à)"
+        ],
+        "explain": "\"Tábìlì\" = Table.",
+        "explainFr": "« Tábìlì » = Table."
+      },
+      {
+        "id": "yo-k4a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣọ́ọ̀bù\" mean?",
+        "questionFr": "Que veut dire « Ṣọ́ọ̀bù » ?",
+        "correctAnswer": "Shop",
+        "options": [
+          "Egg",
+          "Bread",
+          "Rice",
+          "Shop"
+        ],
+        "correctAnswerFr": "Boutique",
+        "optionsFr": [
+          "Œuf",
+          "Pain",
+          "Riz",
+          "Boutique"
+        ],
+        "explain": "\"Ṣọ́ọ̀bù\" comes from English \"shop\".",
+        "explainFr": "« Ṣọ́ọ̀bù » vient de l'anglais « shop »."
+      },
+      {
+        "id": "yo-k4a5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Mo fẹ́ ẹyin.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Mo fẹ́ ẹyin. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Ẹyin\" = eggs. Careful: ẹ̀yin (low tones) = you all!",
+        "explainFr": "« Ẹyin » = œufs. Attention : ẹ̀yin (tons bas) = vous tous !",
+        "act": {
+          "scene": "shop",
+          "line": "Mo fẹ́ ẹyin.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k4a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Búrẹ́dì\" mean?",
+        "questionFr": "Que veut dire « Búrẹ́dì » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Shop",
+          "Oil",
+          "Egg",
+          "Bread"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Boutique",
+          "Huile",
+          "Œuf",
+          "Pain"
+        ],
+        "explain": "\"Búrẹ́dì\" = Bread.",
+        "explainFr": "« Búrẹ́dì » = Pain."
+      },
+      {
+        "id": "yo-k4a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Nínú\" mean?",
+        "questionFr": "Que veut dire « Nínú » ?",
+        "correctAnswer": "In, inside",
+        "options": [
+          "Basket",
+          "Bench",
+          "In, inside",
+          "Under"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Panier",
+          "Banc",
+          "Dans",
+          "Sous"
+        ],
+        "explain": "\"Nínú\" = In, inside.",
+        "explainFr": "« Nínú » = Dans."
+      },
+      {
+        "id": "yo-k4a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Fi ... sí\" mean?",
+        "questionFr": "Que veut dire « Fi ... sí » ?",
+        "correctAnswer": "Put ... (at)",
+        "options": [
+          "Put ... (at)",
+          "Bench",
+          "Basket",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Mettre ... (à)",
+        "optionsFr": [
+          "Mettre ... (à)",
+          "Banc",
+          "Panier",
+          "Dans"
+        ],
+        "explain": "\"Fi ... sí\" = put ... at / on / in.",
+        "explainFr": "« Fi ... sí » = mettre ... à / sur / dans."
+      },
+      {
+        "id": "yo-k4a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ogójì\" mean?",
+        "questionFr": "Que veut dire « Ogójì » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Naira (money)",
+          "Twenty",
+          "Forty",
+          "A hundred"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "Naira (argent)",
+          "Vingt",
+          "Quarante",
+          "Cent"
+        ],
+        "explain": "\"Ogójì\" = twenty times two (ogún + èjì).",
+        "explainFr": "« Ogójì » = vingt fois deux (ogún + èjì)."
+      },
+      {
+        "id": "yo-k4a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Pupa\" mean?",
+        "questionFr": "Que veut dire « Pupa » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Red",
+          "Colour",
+          "Yellow",
+          "White"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Rouge",
+          "Couleur",
+          "Jaune",
+          "Blanc"
+        ],
+        "explain": "\"Pupa\" = Red.",
+        "explainFr": "« Pupa » = Rouge."
+      },
+      {
+        "id": "yo-k4a5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Fi búrẹ́dì sínú apẹ̀rẹ̀.\"",
+        "questionFr": "Fais ce que dit Túndé : « Fi búrẹ́dì sínú apẹ̀rẹ̀. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the soap under the bench",
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "\"Sínú\" = into (sí + inú).",
+        "explainFr": "« Sínú » = dans (sí + inú).",
+        "act": {
+          "scene": "shop",
+          "line": "Fi búrẹ́dì sínú apẹ̀rẹ̀.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k4a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Yoruba?",
+        "questionFr": "Comment dit-on « Jaune » en yoruba ?",
+        "correctAnswer": "Òféèfé",
+        "options": [
+          "Funfun",
+          "Ife",
+          "Pupa",
+          "Òféèfé"
+        ],
+        "explain": "\"Òféèfé\" = Yellow.",
+        "explainFr": "« Òféèfé » = Jaune."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4a-6",
+    "stageId": "yoruba-stage-4",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ọjọ́ kan ní ṣọ́ọ̀bù: a day in the shop",
+    "titleFr": "Ọjọ́ kan ní ṣọ́ọ̀bù : une journée à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4a6-q1",
+        "type": "multiple-choice",
+        "question": "Morning. Ìyá Ṣọ́ọ̀bù leaves you the shop. A customer asks for milk, but there is none. What do you say?",
+        "questionFr": "Le matin. Ìyá Ṣọ́ọ̀bù te laisse la boutique. Un client veut du lait, mais il n'y en a pas. Que dis-tu ?",
+        "correctAnswer": "Kò sí, ẹ má bínú",
+        "options": [
+          "Kò sí, ẹ má bínú",
+          "Ó wà níbẹ̀",
+          "Ẹ ṣé púpọ̀",
+          "Ẹ kú àbọ̀"
+        ],
+        "explain": "\"Kò sí\" = there is none. \"Wàrà\" = milk.",
+        "explainFr": "« Kò sí » = il n'y en a pas. « Wàrà » = lait.",
+        "talk": {
+          "who": "elder",
+          "line": "Ṣé wàrà wà?",
+          "reply": "Kò burú."
+        }
+      },
+      {
+        "id": "yo-k4a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"A hundred\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cent » en yoruba ?",
+        "correctAnswer": "Ọgọ́rùn-ún",
+        "options": [
+          "Ogójì",
+          "Ọgọ́rùn-ún",
+          "Náírà",
+          "Àádọ́ta"
+        ],
+        "explain": "\"Ọgọ́rùn-ún\" = twenty times five.",
+        "explainFr": "« Ọgọ́rùn-ún » = vingt fois cinq."
+      },
+      {
+        "id": "yo-k4a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Àádọ́ta\" mean?",
+        "questionFr": "Que veut dire « Àádọ́ta » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Twenty",
+          "Naira (money)",
+          "Fifty",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Vingt",
+          "Naira (argent)",
+          "Cinquante",
+          "Trente"
+        ],
+        "explain": "\"Àádọ́ta\" = ten less than sixty.",
+        "explainFr": "« Àádọ́ta » = dix de moins que soixante."
+      },
+      {
+        "id": "yo-k4a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Fún mi ní búrẹ́dì àti ẹyin.\"",
+        "questionFr": "Fais ce que demande Túndé : « Fún mi ní búrẹ́dì àti ẹyin. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "\"Àti\" = and. Bread first.",
+        "explainFr": "« Àti » = et. Le pain d'abord.",
+        "act": {
+          "scene": "shop",
+          "line": "Fún mi ní búrẹ́dì àti ẹyin.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k4a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Yoruba?",
+        "questionFr": "Comment dit-on « Savon » en yoruba ?",
+        "correctAnswer": "Ọṣẹ",
+        "options": [
+          "Búrẹ́dì",
+          "Ọṣẹ",
+          "Ṣúgà",
+          "Ẹyin"
+        ],
+        "explain": "\"Ọṣẹ\" = Soap.",
+        "explainFr": "« Ọṣẹ » = Savon."
+      },
+      {
+        "id": "yo-k4a6-q6",
+        "type": "type-answer",
+        "question": "Type \"Red\" in Yoruba",
+        "questionFr": "Écris « Rouge » en yoruba",
+        "correctAnswer": "Pupa",
+        "explain": "\"Pupa\" = Red.",
+        "explainFr": "« Pupa » = Rouge."
+      },
+      {
+        "id": "yo-k4a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ife òféèfé, ẹ jọ̀ọ́.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ife òféèfé, ẹ jọ̀ọ́. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The yellow cup.",
+        "explainFr": "La tasse jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Ife òféèfé, ẹ jọ̀ọ́.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pain » en yoruba ?",
+        "correctAnswer": "Búrẹ́dì",
+        "options": [
+          "Epo",
+          "Ọṣẹ",
+          "Búrẹ́dì",
+          "Ìrẹsì"
+        ],
+        "explain": "\"Búrẹ́dì\" = Bread.",
+        "explainFr": "« Búrẹ́dì » = Pain."
+      },
+      {
+        "id": "yo-k4a6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Àwọ̀\" mean?",
+        "questionFr": "Que veut dire « Àwọ̀ » ?",
+        "correctAnswer": "Colour",
+        "options": [
+          "Red",
+          "Colour",
+          "White",
+          "Cup"
+        ],
+        "correctAnswerFr": "Couleur",
+        "optionsFr": [
+          "Rouge",
+          "Couleur",
+          "Blanc",
+          "Tasse"
+        ],
+        "explain": "\"Àwọ̀\" = Colour.",
+        "explainFr": "« Àwọ̀ » = Couleur."
+      },
+      {
+        "id": "yo-k4a6-q10",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí brought things for the shop and says: \"Ogójì náírà ni.\" Pay with ₦10 notes.",
+        "questionFr": "Olóyè Àjàyí a livré la boutique et dit : « Ogójì náírà ni. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Pay the delivery: ₦40.",
+        "explainFr": "Paie la livraison : 40 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Ogójì náírà ni.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Yoruba?",
+        "questionFr": "Comment dit-on « Jaune » en yoruba ?",
+        "correctAnswer": "Òféèfé",
+        "options": [
+          "Funfun",
+          "Ife",
+          "Pupa",
+          "Òféèfé"
+        ],
+        "explain": "\"Òféèfé\" = Yellow.",
+        "explainFr": "« Òféèfé » = Jaune."
+      },
+      {
+        "id": "yo-k4a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sous » en yoruba ?",
+        "correctAnswer": "Lábẹ́",
+        "options": [
+          "Apẹ̀rẹ̀",
+          "Fi ... sí",
+          "Lórí",
+          "Lábẹ́"
+        ],
+        "explain": "\"Lábẹ́\" = Under.",
+        "explainFr": "« Lábẹ́ » = Sous."
+      },
+      {
+        "id": "yo-k4a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Fi ìrẹsì sábẹ́ bẹ́ǹṣì.\"",
+        "questionFr": "Fais ce que dit Túndé : « Fi ìrẹsì sábẹ́ bẹ́ǹṣì. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the bread on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Put the delivery away.",
+        "explainFr": "Range la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi ìrẹsì sábẹ́ bẹ́ǹṣì.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k4a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Bẹ́ǹṣì\" mean?",
+        "questionFr": "Que veut dire « Bẹ́ǹṣì » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Table",
+          "Under",
+          "Bench",
+          "Basket"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Table",
+          "Sous",
+          "Banc",
+          "Panier"
+        ],
+        "explain": "\"Bẹ́ǹṣì\" = Bench.",
+        "explainFr": "« Bẹ́ǹṣì » = Banc."
+      },
+      {
+        "id": "yo-k4a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put ... (at)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mettre ... (à) » en yoruba ?",
+        "correctAnswer": "Fi ... sí",
+        "options": [
+          "Nínú",
+          "Fi ... sí",
+          "Bẹ́ǹṣì",
+          "Tábìlì"
+        ],
+        "explain": "\"Fi ... sí\" = put ... at / on / in.",
+        "explainFr": "« Fi ... sí » = mettre ... à / sur / dans."
+      },
+      {
+        "id": "yo-k4a6-q16",
+        "type": "multiple-choice",
+        "question": "A man wants your ₦50 soap for ₦10. What do you say?",
+        "questionFr": "Un homme veut ton savon à 50 ₦ pour 10 ₦. Que dis-tu ?",
+        "correctAnswer": "Rárá, kò tó",
+        "options": [
+          "Rárá, kò tó",
+          "Bẹ́ẹ̀ ni, gbà á",
+          "Ẹ kú àbọ̀",
+          "Ó yé mi"
+        ],
+        "explain": "\"Kò tó\" = it is not enough.",
+        "explainFr": "« Kò tó » = ce n'est pas assez."
+      },
+      {
+        "id": "yo-k4a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Tábìlì\" mean?",
+        "questionFr": "Que veut dire « Tábìlì » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "On (top of)",
+          "In, inside",
+          "Table",
+          "Put ... (at)"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Sur",
+          "Dans",
+          "Table",
+          "Mettre ... (à)"
+        ],
+        "explain": "\"Tábìlì\" = Table.",
+        "explainFr": "« Tábìlì » = Table."
+      },
+      {
+        "id": "yo-k4a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Yoruba?",
+        "questionFr": "Comment dit-on « Huile » en yoruba ?",
+        "correctAnswer": "Epo",
+        "options": [
+          "Epo",
+          "Ọṣẹ",
+          "Ẹyin",
+          "Ṣúgà"
+        ],
+        "explain": "\"Epo pupa\" = palm oil (red oil).",
+        "explainFr": "« Epo pupa » = huile de palme (huile rouge)."
+      },
+      {
+        "id": "yo-k4a6-q19",
+        "type": "multiple-choice",
+        "question": "Ìyá Ṣọ́ọ̀bù comes back: \"Ẹ ṣé, o ṣe dáadáa!\" What did you do?",
+        "questionFr": "Ìyá Ṣọ́ọ̀bù revient : « Ẹ ṣé, o ṣe dáadáa ! » Qu'as-tu fait ?",
+        "correctAnswer": "You did well",
+        "options": [
+          "You did well",
+          "You were late",
+          "You lost money",
+          "You broke a cup"
+        ],
+        "correctAnswerFr": "Tu as bien travaillé",
+        "optionsFr": [
+          "Tu as bien travaillé",
+          "Tu étais en retard",
+          "Tu as perdu de l'argent",
+          "Tu as cassé une tasse"
+        ]
+      },
+      {
+        "id": "yo-k4a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣúgà\" mean?",
+        "questionFr": "Que veut dire « Ṣúgà » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Egg",
+          "Rice",
+          "Sugar",
+          "Shop"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Œuf",
+          "Riz",
+          "Sucre",
+          "Boutique"
+        ],
+        "explain": "\"Ṣúgà\" = Sugar.",
+        "explainFr": "« Ṣúgà » = Sucre."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4a-7",
+    "stageId": "yoruba-stage-4",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò ṣọ́ọ̀bù: the shop test",
+    "titleFr": "Ìdánwò ṣọ́ọ̀bù : l'épreuve de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Ìdánwò ni! Fún mi ní ife pupa.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Ìdánwò ni! Fún mi ní ife pupa. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The shop test: Olóyè Àjàyí wants the red cup.",
+        "explainFr": "L'épreuve de la boutique : Olóyè Àjàyí veut la tasse rouge.",
+        "act": {
+          "scene": "shop",
+          "line": "Ìdánwò ni! Fún mi ní ife pupa.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k4a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ogún\" mean?",
+        "questionFr": "Que veut dire « Ogún » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Forty",
+          "Naira (money)",
+          "A hundred",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Quarante",
+          "Naira (argent)",
+          "Cent",
+          "Vingt"
+        ],
+        "explain": "\"Ogún\" = 20, the base of Yoruba counting: it counts in twenties!",
+        "explainFr": "« Ogún » = 20, la base du compte yoruba : il compte par vingtaines !"
+      },
+      {
+        "id": "yo-k4a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Colour\" in Yoruba?",
+        "questionFr": "Comment dit-on « Couleur » en yoruba ?",
+        "correctAnswer": "Àwọ̀",
+        "options": [
+          "Òféèfé",
+          "Pupa",
+          "Àwọ̀",
+          "Ife"
+        ],
+        "explain": "\"Àwọ̀\" = Colour.",
+        "explainFr": "« Àwọ̀ » = Couleur."
+      },
+      {
+        "id": "yo-k4a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Yoruba?",
+        "questionFr": "Comment dit-on « Blanc » en yoruba ?",
+        "correctAnswer": "Funfun",
+        "options": [
+          "Funfun",
+          "Àwọ̀",
+          "Pupa",
+          "Dúdú"
+        ],
+        "explain": "\"Funfun\" = White.",
+        "explainFr": "« Funfun » = Blanc."
+      },
+      {
+        "id": "yo-k4a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣúgà\" mean?",
+        "questionFr": "Que veut dire « Ṣúgà » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Egg",
+          "Rice",
+          "Sugar",
+          "Shop"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Œuf",
+          "Riz",
+          "Sucre",
+          "Boutique"
+        ],
+        "explain": "\"Ṣúgà\" = Sugar.",
+        "explainFr": "« Ṣúgà » = Sucre."
+      },
+      {
+        "id": "yo-k4a7-m5",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí brought things for the shop and says: \"Ogójì náírà ni.\" Pay with ₦10 notes.",
+        "questionFr": "Olóyè Àjàyí a livré la boutique et dit : « Ogójì náírà ni. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Pay the delivery: ₦40.",
+        "explainFr": "Paie la livraison : 40 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Ogójì náírà ni.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4a7-m6",
+        "type": "type-answer",
+        "question": "Type \"Red\" in Yoruba",
+        "questionFr": "Écris « Rouge » en yoruba",
+        "correctAnswer": "Pupa",
+        "explain": "\"Pupa\" = Red.",
+        "explainFr": "« Pupa » = Rouge."
+      },
+      {
+        "id": "yo-k4a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Òféèfé\" mean?",
+        "questionFr": "Que veut dire « Òféèfé » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "Cup",
+          "Black",
+          "Yellow",
+          "White"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Tasse",
+          "Noir",
+          "Jaune",
+          "Blanc"
+        ],
+        "explain": "\"Òféèfé\" = Yellow.",
+        "explainFr": "« Òféèfé » = Jaune."
+      },
+      {
+        "id": "yo-k4a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Yoruba?",
+        "questionFr": "Comment dit-on « Trente » en yoruba ?",
+        "correctAnswer": "Ọgbọ̀n",
+        "options": [
+          "Ọgbọ̀n",
+          "Náírà",
+          "Ọgọ́ta",
+          "Ogún"
+        ],
+        "explain": "\"Ọgbọ̀n\" = Thirty.",
+        "explainFr": "« Ọgbọ̀n » = Trente."
+      },
+      {
+        "id": "yo-k4a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Yoruba?",
+        "questionFr": "Comment dit-on « Vingt » en yoruba ?",
+        "correctAnswer": "Ogún",
+        "options": [
+          "Ogún",
+          "Àádọ́ta",
+          "Ọgọ́ta",
+          "Náírà"
+        ],
+        "explain": "\"Ogún\" = 20, the base of Yoruba counting: it counts in twenties!",
+        "explainFr": "« Ogún » = 20, la base du compte yoruba : il compte par vingtaines !"
+      },
+      {
+        "id": "yo-k4a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Ọgọ́rùn-ún\" mean?",
+        "questionFr": "Que veut dire « Ọgọ́rùn-ún » ?",
+        "correctAnswer": "A hundred",
+        "options": [
+          "A hundred",
+          "Fifty",
+          "Twenty",
+          "Forty"
+        ],
+        "correctAnswerFr": "Cent",
+        "optionsFr": [
+          "Cent",
+          "Cinquante",
+          "Vingt",
+          "Quarante"
+        ],
+        "explain": "\"Ọgọ́rùn-ún\" = twenty times five.",
+        "explainFr": "« Ọgọ́rùn-ún » = vingt fois cinq."
+      },
+      {
+        "id": "yo-k4a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Lábẹ́\" mean?",
+        "questionFr": "Que veut dire « Lábẹ́ » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "Basket",
+          "Table",
+          "On (top of)",
+          "Under"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Panier",
+          "Table",
+          "Sur",
+          "Sous"
+        ],
+        "explain": "\"Lábẹ́\" = Under.",
+        "explainFr": "« Lábẹ́ » = Sous."
+      },
+      {
+        "id": "yo-k4a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣọ́ọ̀bù\" mean?",
+        "questionFr": "Que veut dire « Ṣọ́ọ̀bù » ?",
+        "correctAnswer": "Shop",
+        "options": [
+          "Egg",
+          "Bread",
+          "Rice",
+          "Shop"
+        ],
+        "correctAnswerFr": "Boutique",
+        "optionsFr": [
+          "Œuf",
+          "Pain",
+          "Riz",
+          "Boutique"
+        ],
+        "explain": "\"Ṣọ́ọ̀bù\" comes from English \"shop\".",
+        "explainFr": "« Ṣọ́ọ̀bù » vient de l'anglais « shop »."
+      },
+      {
+        "id": "yo-k4a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put ... (at)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mettre ... (à) » en yoruba ?",
+        "correctAnswer": "Fi ... sí",
+        "options": [
+          "Nínú",
+          "Fi ... sí",
+          "Bẹ́ǹṣì",
+          "Tábìlì"
+        ],
+        "explain": "\"Fi ... sí\" = put ... at / on / in.",
+        "explainFr": "« Fi ... sí » = mettre ... à / sur / dans."
+      },
+      {
+        "id": "yo-k4a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sous » en yoruba ?",
+        "correctAnswer": "Lábẹ́",
+        "options": [
+          "Apẹ̀rẹ̀",
+          "Fi ... sí",
+          "Lórí",
+          "Lábẹ́"
+        ],
+        "explain": "\"Lábẹ́\" = Under.",
+        "explainFr": "« Lábẹ́ » = Sous."
+      },
+      {
+        "id": "yo-k4a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"On (top of)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sur » en yoruba ?",
+        "correctAnswer": "Lórí",
+        "options": [
+          "Lábẹ́",
+          "Apẹ̀rẹ̀",
+          "Lórí",
+          "Tábìlì"
+        ],
+        "explain": "\"Lórí\" = On (top of).",
+        "explainFr": "« Lórí » = Sur."
+      },
+      {
+        "id": "yo-k4a7-m16",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Fi ìrẹsì sábẹ́ bẹ́ǹṣì.\"",
+        "questionFr": "Fais ce que dit Túndé : « Fi ìrẹsì sábẹ́ bẹ́ǹṣì. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the bread on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Put the delivery away.",
+        "explainFr": "Range la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi ìrẹsì sábẹ́ bẹ́ǹṣì.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k4a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shop\" in Yoruba?",
+        "questionFr": "Comment dit-on « Boutique » en yoruba ?",
+        "correctAnswer": "Ṣọ́ọ̀bù",
+        "options": [
+          "Ṣọ́ọ̀bù",
+          "Ìrẹsì",
+          "Epo",
+          "Búrẹ́dì"
+        ],
+        "explain": "\"Ṣọ́ọ̀bù\" comes from English \"shop\".",
+        "explainFr": "« Ṣọ́ọ̀bù » vient de l'anglais « shop »."
+      },
+      {
+        "id": "yo-k4a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Ọṣẹ\" mean?",
+        "questionFr": "Que veut dire « Ọṣẹ » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Oil",
+          "Sugar",
+          "Soap",
+          "Rice"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Huile",
+          "Sucre",
+          "Savon",
+          "Riz"
+        ],
+        "explain": "\"Ọṣẹ\" = Soap.",
+        "explainFr": "« Ọṣẹ » = Savon."
+      },
+      {
+        "id": "yo-k4a7-q20",
+        "type": "multiple-choice",
+        "question": "Ìyá Ṣọ́ọ̀bù says \"Oníṣòwò ni ọ́!\" What are you now?",
+        "questionFr": "Ìyá Ṣọ́ọ̀bù dit « Oníṣòwò ni ọ́ ! » Que es-tu maintenant ?",
+        "correctAnswer": "A trader",
+        "options": [
+          "A trader",
+          "A teacher",
+          "A drummer",
+          "A chief"
+        ],
+        "correctAnswerFr": "Un commerçant",
+        "optionsFr": [
+          "Un commerçant",
+          "Un enseignant",
+          "Un tambourineur",
+          "Un chef"
+        ],
+        "explain": "\"Oníṣòwò\" = someone who trades (òwò = trade): your title for this section!",
+        "explainFr": "« Oníṣòwò » = celui qui fait du commerce (òwò) : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Oníṣòwò ni ọ́!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k4b-1",
+    "stageId": "yoruba-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Mo fẹ́, mo ní: I want, I have",
+    "titleFr": "Mo fẹ́, mo ní : je veux, j'ai",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4b1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Mo fẹ́ ọṣẹ.\"",
+        "questionFr": "Fais ce que demande Bísí : « Mo fẹ́ ọṣẹ. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne le riz"
+        ],
+        "explain": "\"Mo fẹ́\" = I want.",
+        "explainFr": "« Mo fẹ́ » = je veux.",
+        "act": {
+          "scene": "shop",
+          "line": "Mo fẹ́ ọṣẹ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mo fẹ́\" mean?",
+        "questionFr": "Que veut dire « Mo fẹ́ » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "Do you want...?",
+          "I don't have",
+          "I want",
+          "He / she wants"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Tu veux... ?",
+          "Je n'ai pas",
+          "Je veux",
+          "Il / elle veut"
+        ],
+        "explain": "\"Mo fẹ́\" = I want.",
+        "explainFr": "« Mo fẹ́ » = Je veux."
+      },
+      {
+        "id": "yo-k4b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mi ò fẹ́\" mean?",
+        "questionFr": "Que veut dire « Mi ò fẹ́ » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "I want",
+          "Do you want...?",
+          "He / she wants",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Je veux",
+          "Tu veux... ?",
+          "Il / elle veut",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Mi ò fẹ́\" = I don't want.",
+        "explainFr": "« Mi ò fẹ́ » = Je ne veux pas."
+      },
+      {
+        "id": "yo-k4b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mo ní\" mean?",
+        "questionFr": "Que veut dire « Mo ní » ?",
+        "correctAnswer": "I have",
+        "options": [
+          "I don't want",
+          "I have",
+          "I want",
+          "Do you want...?"
+        ],
+        "correctAnswerFr": "J'ai",
+        "optionsFr": [
+          "Je ne veux pas",
+          "J'ai",
+          "Je veux",
+          "Tu veux... ?"
+        ],
+        "explain": "\"Mo ní\" = I have.",
+        "explainFr": "« Mo ní » = J'ai."
+      },
+      {
+        "id": "yo-k4b1-q5",
+        "type": "multiple-choice",
+        "question": "Túndé offers you bread, but you are full. What do you say?",
+        "questionFr": "Túndé t'offre du pain, mais tu n'as plus faim. Que dis-tu ?",
+        "correctAnswer": "Mi ò fẹ́, ẹ ṣé",
+        "options": [
+          "Mi ò fẹ́, ẹ ṣé",
+          "Mo fẹ́ púpọ̀",
+          "Ebi ń pa mí",
+          "Kò yé mi"
+        ],
+        "explain": "\"Mi ò fẹ́\" = I don't want. Say \"Ẹ ṣé\" to be kind.",
+        "explainFr": "« Mi ò fẹ́ » = je ne veux pas. Dis « Ẹ ṣé » pour être gentil.",
+        "talk": {
+          "who": "ugo",
+          "line": "Ṣé o fẹ́ búrẹ́dì?",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k4b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mi ò ní\" mean?",
+        "questionFr": "Que veut dire « Mi ò ní » ?",
+        "correctAnswer": "I don't have",
+        "options": [
+          "Do you want...?",
+          "I want",
+          "I don't have",
+          "He / she wants"
+        ],
+        "correctAnswerFr": "Je n'ai pas",
+        "optionsFr": [
+          "Tu veux... ?",
+          "Je veux",
+          "Je n'ai pas",
+          "Il / elle veut"
+        ],
+        "explain": "\"Mi ò ní\" = I don't have.",
+        "explainFr": "« Mi ò ní » = Je n'ai pas."
+      },
+      {
+        "id": "yo-k4b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ó fẹ́\" mean?",
+        "questionFr": "Que veut dire « Ó fẹ́ » ?",
+        "correctAnswer": "He / she wants",
+        "options": [
+          "I want",
+          "I don't want",
+          "He / she wants",
+          "Do you want...?"
+        ],
+        "correctAnswerFr": "Il / elle veut",
+        "optionsFr": [
+          "Je veux",
+          "Je ne veux pas",
+          "Il / elle veut",
+          "Tu veux... ?"
+        ],
+        "explain": "\"Ó\" = he, she or it: Yoruba has one word for all three.",
+        "explainFr": "« Ó » = il, elle : le yoruba a un seul mot."
+      },
+      {
+        "id": "yo-k4b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣé o fẹ́...?\" mean?",
+        "questionFr": "Que veut dire « Ṣé o fẹ́...? » ?",
+        "correctAnswer": "Do you want...?",
+        "options": [
+          "Do you want...?",
+          "I want",
+          "He / she wants",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Tu veux... ?",
+        "optionsFr": [
+          "Tu veux... ?",
+          "Je veux",
+          "Il / elle veut",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Ṣé o fẹ́...?\" = Do you want...?",
+        "explainFr": "« Ṣé o fẹ́...? » = Tu veux... ?"
+      },
+      {
+        "id": "yo-k4b1-q9",
+        "type": "multiple-choice",
+        "question": "Bísí says \"Mo ní ẹ̀gbọ́n méjì.\" What does she have?",
+        "questionFr": "Bísí dit « Mo ní ẹ̀gbọ́n méjì. » Qu'a-t-elle ?",
+        "correctAnswer": "Two older siblings",
+        "options": [
+          "Two older siblings",
+          "Two cups",
+          "Two shops",
+          "No siblings"
+        ],
+        "correctAnswerFr": "Deux aînés",
+        "optionsFr": [
+          "Deux aînés",
+          "Deux tasses",
+          "Deux boutiques",
+          "Pas de frères et sœurs"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mo ní ẹ̀gbọ́n méjì."
+        }
+      },
+      {
+        "id": "yo-k4b1-q10",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Yoruba",
+        "questionFr": "Écris « Je ne veux pas » en yoruba",
+        "correctAnswer": "Mi ò fẹ́",
+        "explain": "\"Mi ò fẹ́\" = I don't want.",
+        "explainFr": "« Mi ò fẹ́ » = Je ne veux pas."
+      },
+      {
+        "id": "yo-k4b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je veux » en yoruba ?",
+        "correctAnswer": "Mo fẹ́",
+        "options": [
+          "Ṣé o fẹ́...?",
+          "Mi ò ní",
+          "Mi ò fẹ́",
+          "Mo fẹ́"
+        ],
+        "explain": "\"Mo fẹ́\" = I want.",
+        "explainFr": "« Mo fẹ́ » = Je veux."
+      },
+      {
+        "id": "yo-k4b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you want...?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tu veux... ? » en yoruba ?",
+        "correctAnswer": "Ṣé o fẹ́...?",
+        "options": [
+          "Mi ò ní",
+          "Mo fẹ́",
+          "Ṣé o fẹ́...?",
+          "Ó fẹ́"
+        ],
+        "explain": "\"Ṣé o fẹ́...?\" = Do you want...?",
+        "explainFr": "« Ṣé o fẹ́...? » = Tu veux... ?"
+      },
+      {
+        "id": "yo-k4b1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Kò sí ṣúgà nílé. Mo fẹ́ ṣúgà.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Kò sí ṣúgà nílé. Mo fẹ́ ṣúgà. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Nílé\" = at home.",
+        "explainFr": "« Nílé » = à la maison.",
+        "act": {
+          "scene": "shop",
+          "line": "Kò sí ṣúgà nílé. Mo fẹ́ ṣúgà.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k4b1-q14",
+        "type": "type-answer",
+        "question": "Type \"I don't have\" in Yoruba",
+        "questionFr": "Écris « Je n'ai pas » en yoruba",
+        "correctAnswer": "Mi ò ní",
+        "explain": "\"Mi ò ní\" = I don't have.",
+        "explainFr": "« Mi ò ní » = Je n'ai pas."
+      },
+      {
+        "id": "yo-k4b1-q15",
+        "type": "type-answer",
+        "question": "Type \"I want\" in Yoruba",
+        "questionFr": "Écris « Je veux » en yoruba",
+        "correctAnswer": "Mo fẹ́",
+        "explain": "\"Mo fẹ́\" = I want.",
+        "explainFr": "« Mo fẹ́ » = Je veux."
+      },
+      {
+        "id": "yo-k4b1-q16",
+        "type": "type-answer",
+        "question": "Type \"I have\" in Yoruba",
+        "questionFr": "Écris « J'ai » en yoruba",
+        "correctAnswer": "Mo ní",
+        "explain": "\"Mo ní\" = I have.",
+        "explainFr": "« Mo ní » = J'ai."
+      },
+      {
+        "id": "yo-k4b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en yoruba ?",
+        "correctAnswer": "Mi ò fẹ́",
+        "options": [
+          "Mi ò fẹ́",
+          "Mo ní",
+          "Mo fẹ́",
+          "Mi ò ní"
+        ],
+        "explain": "\"Mi ò fẹ́\" = I don't want.",
+        "explainFr": "« Mi ò fẹ́ » = Je ne veux pas."
+      },
+      {
+        "id": "yo-k4b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have\" in Yoruba?",
+        "questionFr": "Comment dit-on « J'ai » en yoruba ?",
+        "correctAnswer": "Mo ní",
+        "options": [
+          "Mo fẹ́",
+          "Ṣé o fẹ́...?",
+          "Ó fẹ́",
+          "Mo ní"
+        ],
+        "explain": "\"Mo ní\" = I have.",
+        "explainFr": "« Mo ní » = J'ai."
+      },
+      {
+        "id": "yo-k4b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je n'ai pas » en yoruba ?",
+        "correctAnswer": "Mi ò ní",
+        "options": [
+          "Ó fẹ́",
+          "Mi ò fẹ́",
+          "Mi ò ní",
+          "Mo fẹ́"
+        ],
+        "explain": "\"Mi ò ní\" = I don't have.",
+        "explainFr": "« Mi ò ní » = Je n'ai pas."
+      },
+      {
+        "id": "yo-k4b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"He / she wants\" in Yoruba?",
+        "questionFr": "Comment dit-on « Il / elle veut » en yoruba ?",
+        "correctAnswer": "Ó fẹ́",
+        "options": [
+          "Mo ní",
+          "Ṣé o fẹ́...?",
+          "Ó fẹ́",
+          "Mi ò fẹ́"
+        ],
+        "explain": "\"Ó\" = he, she or it: Yoruba has one word for all three.",
+        "explainFr": "« Ó » = il, elle : le yoruba a un seul mot."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4b-2",
+    "stageId": "yoruba-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Rà àti tà: buying and selling",
+    "titleFr": "Rà àti tà : acheter et vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4b2-q1",
+        "type": "multiple-choice",
+        "question": "Bísí says \"Mo fẹ́ ra búrẹ́dì.\" What does she want to do?",
+        "questionFr": "Bísí dit « Mo fẹ́ ra búrẹ́dì. » Que veut-elle faire ?",
+        "correctAnswer": "Buy bread",
+        "options": [
+          "Buy bread",
+          "Sell bread",
+          "Bake bread",
+          "Eat bread"
+        ],
+        "correctAnswerFr": "Acheter du pain",
+        "optionsFr": [
+          "Acheter du pain",
+          "Vendre du pain",
+          "Faire du pain",
+          "Manger du pain"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mo fẹ́ ra búrẹ́dì."
+        }
+      },
+      {
+        "id": "yo-k4b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Rà\" mean?",
+        "questionFr": "Que veut dire « Rà » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "Discount",
+          "Change (money back)",
+          "Sell",
+          "Buy"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "Réduction",
+          "Monnaie (rendue)",
+          "Vendre",
+          "Acheter"
+        ],
+        "explain": "\"Rà\" = Buy.",
+        "explainFr": "« Rà » = Acheter."
+      },
+      {
+        "id": "yo-k4b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tà\" mean?",
+        "questionFr": "Que veut dire « Tà » ?",
+        "correctAnswer": "Sell",
+        "options": [
+          "Discount",
+          "Customer",
+          "Sell",
+          "Change (money back)"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Réduction",
+          "Client",
+          "Vendre",
+          "Monnaie (rendue)"
+        ],
+        "explain": "\"Tà\" = Sell.",
+        "explainFr": "« Tà » = Vendre."
+      },
+      {
+        "id": "yo-k4b2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Mo fẹ́ ra búrẹ́dì.\"",
+        "questionFr": "Fais ce que demande Bísí : « Mo fẹ́ ra búrẹ́dì. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Sell her the bread.",
+        "explainFr": "Vends-lui le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Mo fẹ́ ra búrẹ́dì.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4b2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Oníbàárà\" mean?",
+        "questionFr": "Que veut dire « Oníbàárà » ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Discount",
+          "Buy",
+          "Customer",
+          "Change (money back)"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Réduction",
+          "Acheter",
+          "Client",
+          "Monnaie (rendue)"
+        ],
+        "explain": "\"Oníbàárà\" = Customer.",
+        "explainFr": "« Oníbàárà » = Client."
+      },
+      {
+        "id": "yo-k4b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ọjà\" mean?",
+        "questionFr": "Que veut dire « Ọjà » ?",
+        "correctAnswer": "Market; goods",
+        "options": [
+          "Buy",
+          "Market; goods",
+          "Change (money back)",
+          "Discount"
+        ],
+        "correctAnswerFr": "Marché ; marchandises",
+        "optionsFr": [
+          "Acheter",
+          "Marché ; marchandises",
+          "Monnaie (rendue)",
+          "Réduction"
+        ],
+        "explain": "\"Ọjà\" = Market; goods.",
+        "explainFr": "« Ọjà » = Marché ; marchandises."
+      },
+      {
+        "id": "yo-k4b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ìyípadà\" mean?",
+        "questionFr": "Que veut dire « Ìyípadà » ?",
+        "correctAnswer": "Change (money back)",
+        "options": [
+          "Change (money back)",
+          "Discount",
+          "Sell",
+          "Customer"
+        ],
+        "correctAnswerFr": "Monnaie (rendue)",
+        "optionsFr": [
+          "Monnaie (rendue)",
+          "Réduction",
+          "Vendre",
+          "Client"
+        ],
+        "explain": "\"Ìyípadà\" = Change (money back).",
+        "explainFr": "« Ìyípadà » = Monnaie (rendue)."
+      },
+      {
+        "id": "yo-k4b2-q8",
+        "type": "multiple-choice",
+        "question": "What does Ìyá Ṣọ́ọ̀bù do all day?",
+        "questionFr": "Que fait Ìyá Ṣọ́ọ̀bù toute la journée ?",
+        "correctAnswer": "Ó ń tà ọjà",
+        "options": [
+          "Ó ń tà ọjà",
+          "Ó ń jó",
+          "Ó ń sùn",
+          "Ó ń kà ìwé"
+        ],
+        "explain": "\"Ó ń tà ọjà\" = she is selling goods. \"Ń\" = is ...-ing.",
+        "explainFr": "« Ó ń tà ọjà » = elle vend des marchandises. « Ń » = être en train de."
+      },
+      {
+        "id": "yo-k4b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀dínwó\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀dínwó » ?",
+        "correctAnswer": "Discount",
+        "options": [
+          "Sell",
+          "Discount",
+          "Buy",
+          "Customer"
+        ],
+        "correctAnswerFr": "Réduction",
+        "optionsFr": [
+          "Vendre",
+          "Réduction",
+          "Acheter",
+          "Client"
+        ],
+        "explain": "\"Ẹ̀dínwó\" = Discount.",
+        "explainFr": "« Ẹ̀dínwó » = Réduction."
+      },
+      {
+        "id": "yo-k4b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Yoruba?",
+        "questionFr": "Comment dit-on « Acheter » en yoruba ?",
+        "correctAnswer": "Rà",
+        "options": [
+          "Rà",
+          "Tà",
+          "Oníbàárà",
+          "Ẹ̀dínwó"
+        ],
+        "explain": "\"Rà\" = Buy.",
+        "explainFr": "« Rà » = Acheter."
+      },
+      {
+        "id": "yo-k4b2-q11",
+        "type": "type-answer",
+        "question": "Type \"Sell\" in Yoruba",
+        "questionFr": "Écris « Vendre » en yoruba",
+        "correctAnswer": "Tà",
+        "explain": "\"Tà\" = Sell.",
+        "explainFr": "« Tà » = Vendre."
+      },
+      {
+        "id": "yo-k4b2-q12",
+        "type": "multiple-choice",
+        "question": "Túndé brought things for the shop and says: \"Ìyípadà rẹ nìyí: ọgbọ̀n náírà.\" Pay with ₦10 notes.",
+        "questionFr": "Túndé a livré la boutique et dit : « Ìyípadà rẹ nìyí: ọgbọ̀n náírà. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Count out the ₦30 change.",
+        "explainFr": "Compte les 30 ₦ de monnaie.",
+        "act": {
+          "scene": "shop",
+          "line": "Ìyípadà rẹ nìyí: ọgbọ̀n náírà.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4b2-q13",
+        "type": "type-answer",
+        "question": "Type \"Buy\" in Yoruba",
+        "questionFr": "Écris « Acheter » en yoruba",
+        "correctAnswer": "Rà",
+        "explain": "\"Rà\" = Buy.",
+        "explainFr": "« Rà » = Acheter."
+      },
+      {
+        "id": "yo-k4b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change (money back)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Monnaie (rendue) » en yoruba ?",
+        "correctAnswer": "Ìyípadà",
+        "options": [
+          "Rà",
+          "Ìyípadà",
+          "Ọjà",
+          "Ẹ̀dínwó"
+        ],
+        "explain": "\"Ìyípadà\" = Change (money back).",
+        "explainFr": "« Ìyípadà » = Monnaie (rendue)."
+      },
+      {
+        "id": "yo-k4b2-q15",
+        "type": "type-answer",
+        "question": "Type \"Customer\" in Yoruba",
+        "questionFr": "Écris « Client » en yoruba",
+        "correctAnswer": "Oníbàárà",
+        "explain": "\"Oníbàárà\" = Customer.",
+        "explainFr": "« Oníbàárà » = Client."
+      },
+      {
+        "id": "yo-k4b2-q16",
+        "type": "multiple-choice",
+        "question": "A customer asks \"Ṣé ẹ̀dínwó wà?\" What is he asking for?",
+        "questionFr": "Un client demande « Ṣé ẹ̀dínwó wà ? » Que demande-t-il ?",
+        "correctAnswer": "A discount",
+        "options": [
+          "A discount",
+          "A cup",
+          "Change",
+          "The time"
+        ],
+        "correctAnswerFr": "Une réduction",
+        "optionsFr": [
+          "Une réduction",
+          "Une tasse",
+          "La monnaie",
+          "L'heure"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ṣé ẹ̀dínwó wà?"
+        }
+      },
+      {
+        "id": "yo-k4b2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sell\" in Yoruba?",
+        "questionFr": "Comment dit-on « Vendre » en yoruba ?",
+        "correctAnswer": "Tà",
+        "options": [
+          "Rà",
+          "Tà",
+          "Ẹ̀dínwó",
+          "Ìyípadà"
+        ],
+        "explain": "\"Tà\" = Sell.",
+        "explainFr": "« Tà » = Vendre."
+      },
+      {
+        "id": "yo-k4b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer\" in Yoruba?",
+        "questionFr": "Comment dit-on « Client » en yoruba ?",
+        "correctAnswer": "Oníbàárà",
+        "options": [
+          "Ìyípadà",
+          "Oníbàárà",
+          "Tà",
+          "Ẹ̀dínwó"
+        ],
+        "explain": "\"Oníbàárà\" = Customer.",
+        "explainFr": "« Oníbàárà » = Client."
+      },
+      {
+        "id": "yo-k4b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market; goods\" in Yoruba?",
+        "questionFr": "Comment dit-on « Marché ; marchandises » en yoruba ?",
+        "correctAnswer": "Ọjà",
+        "options": [
+          "Tà",
+          "Ọjà",
+          "Ẹ̀dínwó",
+          "Rà"
+        ],
+        "explain": "\"Ọjà\" = Market; goods.",
+        "explainFr": "« Ọjà » = Marché ; marchandises."
+      },
+      {
+        "id": "yo-k4b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Discount\" in Yoruba?",
+        "questionFr": "Comment dit-on « Réduction » en yoruba ?",
+        "correctAnswer": "Ẹ̀dínwó",
+        "options": [
+          "Tà",
+          "Rà",
+          "Ẹ̀dínwó",
+          "Ìyípadà"
+        ],
+        "explain": "\"Ẹ̀dínwó\" = Discount.",
+        "explainFr": "« Ẹ̀dínwó » = Réduction."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4b-3",
+    "stageId": "yoruba-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Tèmi àti tìrẹ: mine and yours",
+    "titleFr": "Tèmi àti tìrẹ : à moi et à toi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4b3-q1",
+        "type": "multiple-choice",
+        "question": "Túndé holds up a cap: \"Ti ta ni èyí?\" What is he asking?",
+        "questionFr": "Túndé montre un bonnet : « Ti ta ni èyí ? » Que demande-t-il ?",
+        "correctAnswer": "Whose is this?",
+        "options": [
+          "Whose is this?",
+          "What is this?",
+          "How much is this?",
+          "Where is this?"
+        ],
+        "correctAnswerFr": "À qui est-ce ?",
+        "optionsFr": [
+          "À qui est-ce ?",
+          "Qu'est-ce que c'est ?",
+          "Combien ça coûte ?",
+          "Où est-ce ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ti ta ni èyí?"
+        }
+      },
+      {
+        "id": "yo-k4b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tèmi\" mean?",
+        "questionFr": "Que veut dire « Tèmi » ?",
+        "correctAnswer": "Mine",
+        "options": [
+          "Mine",
+          "Ours",
+          "That",
+          "Whose?"
+        ],
+        "correctAnswerFr": "À moi",
+        "optionsFr": [
+          "À moi",
+          "À nous",
+          "Ça, cela",
+          "À qui ?"
+        ],
+        "explain": "\"Tèmi\" = Mine.",
+        "explainFr": "« Tèmi » = À moi."
+      },
+      {
+        "id": "yo-k4b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tìrẹ\" mean?",
+        "questionFr": "Que veut dire « Tìrẹ » ?",
+        "correctAnswer": "Yours (friend)",
+        "options": [
+          "Theirs",
+          "Ours",
+          "Yours (friend)",
+          "Whose?"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À eux",
+          "À nous",
+          "À toi",
+          "À qui ?"
+        ],
+        "explain": "\"Tìrẹ\" = Yours (friend).",
+        "explainFr": "« Tìrẹ » = À toi."
+      },
+      {
+        "id": "yo-k4b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tiwa\" mean?",
+        "questionFr": "Que veut dire « Tiwa » ?",
+        "correctAnswer": "Ours",
+        "options": [
+          "Whose?",
+          "Mine",
+          "Ours",
+          "Yours (friend)"
+        ],
+        "correctAnswerFr": "À nous",
+        "optionsFr": [
+          "À qui ?",
+          "À moi",
+          "À nous",
+          "À toi"
+        ],
+        "explain": "\"Tiwa\" = Ours.",
+        "explainFr": "« Tiwa » = À nous."
+      },
+      {
+        "id": "yo-k4b3-q5",
+        "type": "multiple-choice",
+        "question": "It is your cap. What do you answer?",
+        "questionFr": "C'est ton bonnet. Que réponds-tu ?",
+        "correctAnswer": "Tèmi ni",
+        "options": [
+          "Tèmi ni",
+          "Tìrẹ ni",
+          "Tiwọn ni",
+          "Tiwa ni"
+        ]
+      },
+      {
+        "id": "yo-k4b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ti ta ni?\" mean?",
+        "questionFr": "Que veut dire « Ti ta ni? » ?",
+        "correctAnswer": "Whose?",
+        "options": [
+          "Theirs",
+          "Whose?",
+          "That",
+          "Yours (friend)"
+        ],
+        "correctAnswerFr": "À qui ?",
+        "optionsFr": [
+          "À eux",
+          "À qui ?",
+          "Ça, cela",
+          "À toi"
+        ],
+        "explain": "\"Ti ta ni?\" = Whose?",
+        "explainFr": "« Ti ta ni? » = À qui ?"
+      },
+      {
+        "id": "yo-k4b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tiwọn\" mean?",
+        "questionFr": "Que veut dire « Tiwọn » ?",
+        "correctAnswer": "Theirs",
+        "options": [
+          "Theirs",
+          "Yours (friend)",
+          "Whose?",
+          "Mine"
+        ],
+        "correctAnswerFr": "À eux",
+        "optionsFr": [
+          "À eux",
+          "À toi",
+          "À qui ?",
+          "À moi"
+        ],
+        "explain": "\"Tiwọn\" = Theirs.",
+        "explainFr": "« Tiwọn » = À eux."
+      },
+      {
+        "id": "yo-k4b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ìyẹn\" mean?",
+        "questionFr": "Que veut dire « Ìyẹn » ?",
+        "correctAnswer": "That",
+        "options": [
+          "Mine",
+          "Theirs",
+          "That",
+          "Whose?"
+        ],
+        "correctAnswerFr": "Ça, cela",
+        "optionsFr": [
+          "À moi",
+          "À eux",
+          "Ça, cela",
+          "À qui ?"
+        ],
+        "explain": "\"Ìyẹn\" = That.",
+        "explainFr": "« Ìyẹn » = Ça, cela."
+      },
+      {
+        "id": "yo-k4b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Fìlà mi nìyẹn. Fún mi.\"",
+        "questionFr": "Fais ce que demande Túndé : « Fìlà mi nìyẹn. Fún mi. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Fìlà mi nìyẹn\" = that is my cap.",
+        "explainFr": "« Fìlà mi nìyẹn » = c'est mon bonnet.",
+        "act": {
+          "scene": "cloth",
+          "line": "Fìlà mi nìyẹn. Fún mi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k4b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mine\" in Yoruba?",
+        "questionFr": "Comment dit-on « À moi » en yoruba ?",
+        "correctAnswer": "Tèmi",
+        "options": [
+          "Tiwọn",
+          "Tiwa",
+          "Ìyẹn",
+          "Tèmi"
+        ],
+        "explain": "\"Tèmi\" = Mine.",
+        "explainFr": "« Tèmi » = À moi."
+      },
+      {
+        "id": "yo-k4b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"That\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ça, cela » en yoruba ?",
+        "correctAnswer": "Ìyẹn",
+        "options": [
+          "Ìyẹn",
+          "Tèmi",
+          "Tiwọn",
+          "Tiwa"
+        ],
+        "explain": "\"Ìyẹn\" = That.",
+        "explainFr": "« Ìyẹn » = Ça, cela."
+      },
+      {
+        "id": "yo-k4b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose?\" in Yoruba?",
+        "questionFr": "Comment dit-on « À qui ? » en yoruba ?",
+        "correctAnswer": "Ti ta ni?",
+        "options": [
+          "Ti ta ni?",
+          "Tèmi",
+          "Ìyẹn",
+          "Tiwa"
+        ],
+        "explain": "\"Ti ta ni?\" = Whose?",
+        "explainFr": "« Ti ta ni? » = À qui ?"
+      },
+      {
+        "id": "yo-k4b3-q13",
+        "type": "multiple-choice",
+        "question": "Bísí points at her own bag: \"___ ni àpò yìí.\"",
+        "questionFr": "Bísí montre son propre sac : « ___ ni àpò yìí. »",
+        "correctAnswer": "Tèmi",
+        "options": [
+          "Tèmi",
+          "Tìrẹ",
+          "Tiwọn",
+          "Ti ta"
+        ]
+      },
+      {
+        "id": "yo-k4b3-q14",
+        "type": "type-answer",
+        "question": "Type \"Mine\" in Yoruba",
+        "questionFr": "Écris « À moi » en yoruba",
+        "correctAnswer": "Tèmi",
+        "explain": "\"Tèmi\" = Mine.",
+        "explainFr": "« Tèmi » = À moi."
+      },
+      {
+        "id": "yo-k4b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Theirs\" in Yoruba?",
+        "questionFr": "Comment dit-on « À eux » en yoruba ?",
+        "correctAnswer": "Tiwọn",
+        "options": [
+          "Tiwa",
+          "Tìrẹ",
+          "Tiwọn",
+          "Tèmi"
+        ],
+        "explain": "\"Tiwọn\" = Theirs.",
+        "explainFr": "« Tiwọn » = À eux."
+      },
+      {
+        "id": "yo-k4b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yours (friend)\" in Yoruba?",
+        "questionFr": "Comment dit-on « À toi » en yoruba ?",
+        "correctAnswer": "Tìrẹ",
+        "options": [
+          "Ti ta ni?",
+          "Tìrẹ",
+          "Tiwọn",
+          "Tiwa"
+        ],
+        "explain": "\"Tìrẹ\" = Yours (friend).",
+        "explainFr": "« Tìrẹ » = À toi."
+      },
+      {
+        "id": "yo-k4b3-q17",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Àpò Bísí nìyẹn. Fún un.\"",
+        "questionFr": "Fais ce que demande Bísí : « Àpò Bísí nìyẹn. Fún un. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Àpò Bísí\" = Bísí's bag: the owner comes after the thing.",
+        "explainFr": "« Àpò Bísí » = le sac de Bísí : le propriétaire vient après la chose.",
+        "act": {
+          "scene": "cloth",
+          "line": "Àpò Bísí nìyẹn. Fún un.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ours\" in Yoruba?",
+        "questionFr": "Comment dit-on « À nous » en yoruba ?",
+        "correctAnswer": "Tiwa",
+        "options": [
+          "Tèmi",
+          "Ti ta ni?",
+          "Ìyẹn",
+          "Tiwa"
+        ],
+        "explain": "\"Tiwa\" = Ours.",
+        "explainFr": "« Tiwa » = À nous."
+      },
+      {
+        "id": "yo-k4b3-q19",
+        "type": "type-answer",
+        "question": "Type \"Ours\" in Yoruba",
+        "questionFr": "Écris « À nous » en yoruba",
+        "correctAnswer": "Tiwa",
+        "explain": "\"Tiwa\" = Ours.",
+        "explainFr": "« Tiwa » = À nous."
+      },
+      {
+        "id": "yo-k4b3-q20",
+        "type": "type-answer",
+        "question": "Type \"Yours (friend)\" in Yoruba",
+        "questionFr": "Écris « À toi » en yoruba",
+        "correctAnswer": "Tìrẹ",
+        "explain": "\"Tìrẹ\" = Yours (friend).",
+        "explainFr": "« Tìrẹ » = À toi."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4b-4",
+    "stageId": "yoruba-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kò sí: there is none",
+    "titleFr": "Kò sí : il n'y en a pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4b4-q1",
+        "type": "multiple-choice",
+        "question": "A customer: \"Ṣé ẹ ní ẹyin?\" There are eggs. What do you say?",
+        "questionFr": "Un client : « Ṣé ẹ ní ẹyin ? » Il y a des œufs. Que dis-tu ?",
+        "correctAnswer": "Bẹ́ẹ̀ ni, ó wà",
+        "options": [
+          "Bẹ́ẹ̀ ni, ó wà",
+          "Rárá, kò sí",
+          "Ó tán",
+          "Kò yé mi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ṣé ẹ ní ẹyin?",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k4b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣé o ní...?\" mean?",
+        "questionFr": "Que veut dire « Ṣé o ní...? » ?",
+        "correctAnswer": "Do you have...?",
+        "options": [
+          "There isn't any",
+          "There is some",
+          "Milk",
+          "Do you have...?"
+        ],
+        "correctAnswerFr": "As-tu... ?",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "Il y en a",
+          "Lait",
+          "As-tu... ?"
+        ],
+        "explain": "\"Ṣé o ní...?\" = Do you have...?",
+        "explainFr": "« Ṣé o ní...? » = As-tu... ?"
+      },
+      {
+        "id": "yo-k4b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kò sí\" mean?",
+        "questionFr": "Que veut dire « Kò sí » ?",
+        "correctAnswer": "There isn't any",
+        "options": [
+          "There is some",
+          "Do you have...?",
+          "Tomorrow",
+          "There isn't any"
+        ],
+        "correctAnswerFr": "Il n'y en a pas",
+        "optionsFr": [
+          "Il y en a",
+          "As-tu... ?",
+          "Demain",
+          "Il n'y en a pas"
+        ],
+        "explain": "\"Kò sí\" = There isn't any.",
+        "explainFr": "« Kò sí » = Il n'y en a pas."
+      },
+      {
+        "id": "yo-k4b4-q4",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Ó dáa, fún mi ní ẹyin.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Ó dáa, fún mi ní ẹyin. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "Give him the eggs.",
+        "explainFr": "Donne-lui les œufs.",
+        "act": {
+          "scene": "shop",
+          "line": "Ó dáa, fún mi ní ẹyin.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k4b4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ó wà\" mean?",
+        "questionFr": "Que veut dire « Ó wà » ?",
+        "correctAnswer": "There is some",
+        "options": [
+          "There isn't any",
+          "It's finished, sold out",
+          "Do you have...?",
+          "There is some"
+        ],
+        "correctAnswerFr": "Il y en a",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "C'est fini, épuisé",
+          "As-tu... ?",
+          "Il y en a"
+        ],
+        "explain": "\"Ó wà\" = There is some.",
+        "explainFr": "« Ó wà » = Il y en a."
+      },
+      {
+        "id": "yo-k4b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ó tán\" mean?",
+        "questionFr": "Que veut dire « Ó tán » ?",
+        "correctAnswer": "It's finished, sold out",
+        "options": [
+          "There isn't any",
+          "It's finished, sold out",
+          "Milk",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "C'est fini, épuisé",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "C'est fini, épuisé",
+          "Lait",
+          "Demain"
+        ],
+        "explain": "\"Ó tán\" = It's finished, sold out.",
+        "explainFr": "« Ó tán » = C'est fini, épuisé."
+      },
+      {
+        "id": "yo-k4b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Wàrà\" mean?",
+        "questionFr": "Que veut dire « Wàrà » ?",
+        "correctAnswer": "Milk",
+        "options": [
+          "There is some",
+          "There isn't any",
+          "Milk",
+          "Do you have...?"
+        ],
+        "correctAnswerFr": "Lait",
+        "optionsFr": [
+          "Il y en a",
+          "Il n'y en a pas",
+          "Lait",
+          "As-tu... ?"
+        ],
+        "explain": "\"Wàrà\" = Milk.",
+        "explainFr": "« Wàrà » = Lait."
+      },
+      {
+        "id": "yo-k4b4-q8",
+        "type": "multiple-choice",
+        "question": "All the bread is sold. What do you say?",
+        "questionFr": "Tout le pain est vendu. Que dis-tu ?",
+        "correctAnswer": "Búrẹ́dì ti tán",
+        "options": [
+          "Búrẹ́dì ti tán",
+          "Búrẹ́dì wà",
+          "Mo fẹ́ búrẹ́dì",
+          "Búrẹ́dì pupa"
+        ],
+        "explain": "\"Ti tán\" = has finished.",
+        "explainFr": "« Ti tán » = est fini."
+      },
+      {
+        "id": "yo-k4b4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀la\" mean?",
+        "questionFr": "Que veut dire « Ọ̀la » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Tomorrow",
+          "There is some",
+          "Do you have...?",
+          "There isn't any"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Demain",
+          "Il y en a",
+          "As-tu... ?",
+          "Il n'y en a pas"
+        ],
+        "explain": "\"Ọ̀la\" = Tomorrow.",
+        "explainFr": "« Ọ̀la » = Demain."
+      },
+      {
+        "id": "yo-k4b4-q10",
+        "type": "type-answer",
+        "question": "Type \"There isn't any\" in Yoruba",
+        "questionFr": "Écris « Il n'y en a pas » en yoruba",
+        "correctAnswer": "Kò sí",
+        "explain": "\"Kò sí\" = There isn't any.",
+        "explainFr": "« Kò sí » = Il n'y en a pas."
+      },
+      {
+        "id": "yo-k4b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you have...?\" in Yoruba?",
+        "questionFr": "Comment dit-on « As-tu... ? » en yoruba ?",
+        "correctAnswer": "Ṣé o ní...?",
+        "options": [
+          "Ó tán",
+          "Ó wà",
+          "Ọ̀la",
+          "Ṣé o ní...?"
+        ],
+        "explain": "\"Ṣé o ní...?\" = Do you have...?",
+        "explainFr": "« Ṣé o ní...? » = As-tu... ?"
+      },
+      {
+        "id": "yo-k4b4-q12",
+        "type": "multiple-choice",
+        "question": "The customer asks when bread will come: tell him tomorrow.",
+        "questionFr": "Le client demande quand le pain arrive : dis-lui demain.",
+        "correctAnswer": "Ní ọ̀la",
+        "options": [
+          "Ní ọ̀la",
+          "Ní àná",
+          "Lónìí",
+          "Ní alẹ́ àná"
+        ],
+        "explain": "\"Ní ọ̀la\" = tomorrow.",
+        "explainFr": "« Ní ọ̀la » = demain."
+      },
+      {
+        "id": "yo-k4b4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Yoruba?",
+        "questionFr": "Comment dit-on « Demain » en yoruba ?",
+        "correctAnswer": "Ọ̀la",
+        "options": [
+          "Ṣé o ní...?",
+          "Ó tán",
+          "Wàrà",
+          "Ọ̀la"
+        ],
+        "explain": "\"Ọ̀la\" = Tomorrow.",
+        "explainFr": "« Ọ̀la » = Demain."
+      },
+      {
+        "id": "yo-k4b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It's finished, sold out\" in Yoruba?",
+        "questionFr": "Comment dit-on « C'est fini, épuisé » en yoruba ?",
+        "correctAnswer": "Ó tán",
+        "options": [
+          "Ọ̀la",
+          "Kò sí",
+          "Ó tán",
+          "Wàrà"
+        ],
+        "explain": "\"Ó tán\" = It's finished, sold out.",
+        "explainFr": "« Ó tán » = C'est fini, épuisé."
+      },
+      {
+        "id": "yo-k4b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is some\" in Yoruba?",
+        "questionFr": "Comment dit-on « Il y en a » en yoruba ?",
+        "correctAnswer": "Ó wà",
+        "options": [
+          "Ó tán",
+          "Wàrà",
+          "Ọ̀la",
+          "Ó wà"
+        ],
+        "explain": "\"Ó wà\" = There is some.",
+        "explainFr": "« Ó wà » = Il y en a."
+      },
+      {
+        "id": "yo-k4b4-q16",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Ṣé ẹ ní ọṣẹ? Fún mi ní ọ̀kan.\"",
+        "questionFr": "Fais ce que demande Túndé : « Ṣé ẹ ní ọṣẹ? Fún mi ní ọ̀kan. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Ọ̀kan\" = one (of them).",
+        "explainFr": "« Ọ̀kan » = un (d'entre eux).",
+        "act": {
+          "scene": "shop",
+          "line": "Ṣé ẹ ní ọṣẹ? Fún mi ní ọ̀kan.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k4b4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Milk\" in Yoruba?",
+        "questionFr": "Comment dit-on « Lait » en yoruba ?",
+        "correctAnswer": "Wàrà",
+        "options": [
+          "Kò sí",
+          "Ó tán",
+          "Wàrà",
+          "Ṣé o ní...?"
+        ],
+        "explain": "\"Wàrà\" = Milk.",
+        "explainFr": "« Wàrà » = Lait."
+      },
+      {
+        "id": "yo-k4b4-q18",
+        "type": "type-answer",
+        "question": "Type \"There is some\" in Yoruba",
+        "questionFr": "Écris « Il y en a » en yoruba",
+        "correctAnswer": "Ó wà",
+        "explain": "\"Ó wà\" = There is some.",
+        "explainFr": "« Ó wà » = Il y en a."
+      },
+      {
+        "id": "yo-k4b4-q19",
+        "type": "type-answer",
+        "question": "Type \"Do you have...?\" in Yoruba",
+        "questionFr": "Écris « As-tu... ? » en yoruba",
+        "correctAnswer": "Ṣé o ní",
+        "explain": "\"Ṣé o ní...?\" = Do you have...?",
+        "explainFr": "« Ṣé o ní...? » = As-tu... ?"
+      },
+      {
+        "id": "yo-k4b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"There isn't any\" in Yoruba?",
+        "questionFr": "Comment dit-on « Il n'y en a pas » en yoruba ?",
+        "correctAnswer": "Kò sí",
+        "options": [
+          "Ṣé o ní...?",
+          "Kò sí",
+          "Wàrà",
+          "Ó wà"
+        ],
+        "explain": "\"Kò sí\" = There isn't any.",
+        "explainFr": "« Kò sí » = Il n'y en a pas."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4b-5",
+    "stageId": "yoruba-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the want chest",
+    "titleFr": "Révision : le coffre des envies",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4b5-q1",
+        "type": "multiple-choice",
+        "question": "Bísí points at her own bag: \"___ ni àpò yìí.\"",
+        "questionFr": "Bísí montre son propre sac : « ___ ni àpò yìí. »",
+        "correctAnswer": "Tèmi",
+        "options": [
+          "Tèmi",
+          "Tìrẹ",
+          "Tiwọn",
+          "Ti ta"
+        ]
+      },
+      {
+        "id": "yo-k4b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Wàrà\" mean?",
+        "questionFr": "Que veut dire « Wàrà » ?",
+        "correctAnswer": "Milk",
+        "options": [
+          "There is some",
+          "There isn't any",
+          "Milk",
+          "Do you have...?"
+        ],
+        "correctAnswerFr": "Lait",
+        "optionsFr": [
+          "Il y en a",
+          "Il n'y en a pas",
+          "Lait",
+          "As-tu... ?"
+        ],
+        "explain": "\"Wàrà\" = Milk.",
+        "explainFr": "« Wàrà » = Lait."
+      },
+      {
+        "id": "yo-k4b5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Kò sí ṣúgà nílé. Mo fẹ́ ṣúgà.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Kò sí ṣúgà nílé. Mo fẹ́ ṣúgà. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Nílé\" = at home.",
+        "explainFr": "« Nílé » = à la maison.",
+        "act": {
+          "scene": "shop",
+          "line": "Kò sí ṣúgà nílé. Mo fẹ́ ṣúgà.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k4b5-q4",
+        "type": "type-answer",
+        "question": "Type \"Sell\" in Yoruba",
+        "questionFr": "Écris « Vendre » en yoruba",
+        "correctAnswer": "Tà",
+        "explain": "\"Tà\" = Sell.",
+        "explainFr": "« Tà » = Vendre."
+      },
+      {
+        "id": "yo-k4b5-q5",
+        "type": "multiple-choice",
+        "question": "It is your cap. What do you answer?",
+        "questionFr": "C'est ton bonnet. Que réponds-tu ?",
+        "correctAnswer": "Tèmi ni",
+        "options": [
+          "Tèmi ni",
+          "Tìrẹ ni",
+          "Tiwọn ni",
+          "Tiwa ni"
+        ]
+      },
+      {
+        "id": "yo-k4b5-q6",
+        "type": "type-answer",
+        "question": "Type \"Customer\" in Yoruba",
+        "questionFr": "Écris « Client » en yoruba",
+        "correctAnswer": "Oníbàárà",
+        "explain": "\"Oníbàárà\" = Customer.",
+        "explainFr": "« Oníbàárà » = Client."
+      },
+      {
+        "id": "yo-k4b5-q7",
+        "type": "type-answer",
+        "question": "Type \"Ours\" in Yoruba",
+        "questionFr": "Écris « À nous » en yoruba",
+        "correctAnswer": "Tiwa",
+        "explain": "\"Tiwa\" = Ours.",
+        "explainFr": "« Tiwa » = À nous."
+      },
+      {
+        "id": "yo-k4b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀la\" mean?",
+        "questionFr": "Que veut dire « Ọ̀la » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Tomorrow",
+          "There is some",
+          "Do you have...?",
+          "There isn't any"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Demain",
+          "Il y en a",
+          "As-tu... ?",
+          "Il n'y en a pas"
+        ],
+        "explain": "\"Ọ̀la\" = Tomorrow.",
+        "explainFr": "« Ọ̀la » = Demain."
+      },
+      {
+        "id": "yo-k4b5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mine\" in Yoruba?",
+        "questionFr": "Comment dit-on « À moi » en yoruba ?",
+        "correctAnswer": "Tèmi",
+        "options": [
+          "Tiwọn",
+          "Tiwa",
+          "Ìyẹn",
+          "Tèmi"
+        ],
+        "explain": "\"Tèmi\" = Mine.",
+        "explainFr": "« Tèmi » = À moi."
+      },
+      {
+        "id": "yo-k4b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Mi ò ní\" mean?",
+        "questionFr": "Que veut dire « Mi ò ní » ?",
+        "correctAnswer": "I don't have",
+        "options": [
+          "Do you want...?",
+          "I want",
+          "I don't have",
+          "He / she wants"
+        ],
+        "correctAnswerFr": "Je n'ai pas",
+        "optionsFr": [
+          "Tu veux... ?",
+          "Je veux",
+          "Je n'ai pas",
+          "Il / elle veut"
+        ],
+        "explain": "\"Mi ò ní\" = I don't have.",
+        "explainFr": "« Mi ò ní » = Je n'ai pas."
+      },
+      {
+        "id": "yo-k4b5-q11",
+        "type": "multiple-choice",
+        "question": "Túndé brought things for the shop and says: \"Ìyípadà rẹ nìyí: ọgbọ̀n náírà.\" Pay with ₦10 notes.",
+        "questionFr": "Túndé a livré la boutique et dit : « Ìyípadà rẹ nìyí: ọgbọ̀n náírà. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Count out the ₦30 change.",
+        "explainFr": "Compte les 30 ₦ de monnaie.",
+        "act": {
+          "scene": "shop",
+          "line": "Ìyípadà rẹ nìyí: ọgbọ̀n náírà.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4b5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Ṣé ẹ ní ọṣẹ? Fún mi ní ọ̀kan.\"",
+        "questionFr": "Fais ce que demande Túndé : « Ṣé ẹ ní ọṣẹ? Fún mi ní ọ̀kan. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Ọ̀kan\" = one (of them).",
+        "explainFr": "« Ọ̀kan » = un (d'entre eux).",
+        "act": {
+          "scene": "shop",
+          "line": "Ṣé ẹ ní ọṣẹ? Fún mi ní ọ̀kan.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k4b5-q13",
+        "type": "multiple-choice",
+        "question": "The customer asks when bread will come: tell him tomorrow.",
+        "questionFr": "Le client demande quand le pain arrive : dis-lui demain.",
+        "correctAnswer": "Ní ọ̀la",
+        "options": [
+          "Ní ọ̀la",
+          "Ní àná",
+          "Lónìí",
+          "Ní alẹ́ àná"
+        ],
+        "explain": "\"Ní ọ̀la\" = tomorrow.",
+        "explainFr": "« Ní ọ̀la » = demain."
+      },
+      {
+        "id": "yo-k4b5-q14",
+        "type": "multiple-choice",
+        "question": "All the bread is sold. What do you say?",
+        "questionFr": "Tout le pain est vendu. Que dis-tu ?",
+        "correctAnswer": "Búrẹ́dì ti tán",
+        "options": [
+          "Búrẹ́dì ti tán",
+          "Búrẹ́dì wà",
+          "Mo fẹ́ búrẹ́dì",
+          "Búrẹ́dì pupa"
+        ],
+        "explain": "\"Ti tán\" = has finished.",
+        "explainFr": "« Ti tán » = est fini."
+      },
+      {
+        "id": "yo-k4b5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ó fẹ́\" mean?",
+        "questionFr": "Que veut dire « Ó fẹ́ » ?",
+        "correctAnswer": "He / she wants",
+        "options": [
+          "I want",
+          "I don't want",
+          "He / she wants",
+          "Do you want...?"
+        ],
+        "correctAnswerFr": "Il / elle veut",
+        "optionsFr": [
+          "Je veux",
+          "Je ne veux pas",
+          "Il / elle veut",
+          "Tu veux... ?"
+        ],
+        "explain": "\"Ó\" = he, she or it: Yoruba has one word for all three.",
+        "explainFr": "« Ó » = il, elle : le yoruba a un seul mot."
+      },
+      {
+        "id": "yo-k4b5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Fìlà mi nìyẹn. Fún mi.\"",
+        "questionFr": "Fais ce que demande Túndé : « Fìlà mi nìyẹn. Fún mi. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Fìlà mi nìyẹn\" = that is my cap.",
+        "explainFr": "« Fìlà mi nìyẹn » = c'est mon bonnet.",
+        "act": {
+          "scene": "cloth",
+          "line": "Fìlà mi nìyẹn. Fún mi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k4b5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you want...?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tu veux... ? » en yoruba ?",
+        "correctAnswer": "Ṣé o fẹ́...?",
+        "options": [
+          "Mi ò ní",
+          "Mo fẹ́",
+          "Ṣé o fẹ́...?",
+          "Ó fẹ́"
+        ],
+        "explain": "\"Ṣé o fẹ́...?\" = Do you want...?",
+        "explainFr": "« Ṣé o fẹ́...? » = Tu veux... ?"
+      },
+      {
+        "id": "yo-k4b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je veux » en yoruba ?",
+        "correctAnswer": "Mo fẹ́",
+        "options": [
+          "Ṣé o fẹ́...?",
+          "Mi ò ní",
+          "Mi ò fẹ́",
+          "Mo fẹ́"
+        ],
+        "explain": "\"Mo fẹ́\" = I want.",
+        "explainFr": "« Mo fẹ́ » = Je veux."
+      },
+      {
+        "id": "yo-k4b5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Oníbàárà\" mean?",
+        "questionFr": "Que veut dire « Oníbàárà » ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Discount",
+          "Buy",
+          "Customer",
+          "Change (money back)"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Réduction",
+          "Acheter",
+          "Client",
+          "Monnaie (rendue)"
+        ],
+        "explain": "\"Oníbàárà\" = Customer.",
+        "explainFr": "« Oníbàárà » = Client."
+      },
+      {
+        "id": "yo-k4b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Tà\" mean?",
+        "questionFr": "Que veut dire « Tà » ?",
+        "correctAnswer": "Sell",
+        "options": [
+          "Discount",
+          "Customer",
+          "Sell",
+          "Change (money back)"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Réduction",
+          "Client",
+          "Vendre",
+          "Monnaie (rendue)"
+        ],
+        "explain": "\"Tà\" = Sell.",
+        "explainFr": "« Tà » = Vendre."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4b-6",
+    "stageId": "yoruba-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Oníbàárà: a day of customers",
+    "titleFr": "Oníbàárà : une journée de clients",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4b6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ẹ káàárọ̀! Mo fẹ́ ra ìrẹsì.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ẹ káàárọ̀! Mo fẹ́ ra ìrẹsì. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "Morning customer.",
+        "explainFr": "Cliente du matin.",
+        "act": {
+          "scene": "shop",
+          "line": "Ẹ káàárọ̀! Mo fẹ́ ra ìrẹsì.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Oníbàárà\" mean?",
+        "questionFr": "Que veut dire « Oníbàárà » ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Discount",
+          "Buy",
+          "Customer",
+          "Change (money back)"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Réduction",
+          "Acheter",
+          "Client",
+          "Monnaie (rendue)"
+        ],
+        "explain": "\"Oníbàárà\" = Customer.",
+        "explainFr": "« Oníbàárà » = Client."
+      },
+      {
+        "id": "yo-k4b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tiwọn\" mean?",
+        "questionFr": "Que veut dire « Tiwọn » ?",
+        "correctAnswer": "Theirs",
+        "options": [
+          "Theirs",
+          "Yours (friend)",
+          "Whose?",
+          "Mine"
+        ],
+        "correctAnswerFr": "À eux",
+        "optionsFr": [
+          "À eux",
+          "À toi",
+          "À qui ?",
+          "À moi"
+        ],
+        "explain": "\"Tiwọn\" = Theirs.",
+        "explainFr": "« Tiwọn » = À eux."
+      },
+      {
+        "id": "yo-k4b6-q4",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí: \"Ṣé ẹ ní wàrà?\" The milk is finished.",
+        "questionFr": "Olóyè Àjàyí : « Ṣé ẹ ní wàrà ? » Le lait est fini.",
+        "correctAnswer": "Wàrà ti tán, sà",
+        "options": [
+          "Wàrà ti tán, sà",
+          "Wàrà wà, sà",
+          "Mo fẹ́ wàrà, sà",
+          "Tèmi ni, sà"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ṣé ẹ ní wàrà?",
+          "reply": "Kò burú."
+        }
+      },
+      {
+        "id": "yo-k4b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Rà\" mean?",
+        "questionFr": "Que veut dire « Rà » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "Discount",
+          "Change (money back)",
+          "Sell",
+          "Buy"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "Réduction",
+          "Monnaie (rendue)",
+          "Vendre",
+          "Acheter"
+        ],
+        "explain": "\"Rà\" = Buy.",
+        "explainFr": "« Rà » = Acheter."
+      },
+      {
+        "id": "yo-k4b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mo fẹ́\" mean?",
+        "questionFr": "Que veut dire « Mo fẹ́ » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "Do you want...?",
+          "I don't have",
+          "I want",
+          "He / she wants"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Tu veux... ?",
+          "Je n'ai pas",
+          "Je veux",
+          "Il / elle veut"
+        ],
+        "explain": "\"Mo fẹ́\" = I want.",
+        "explainFr": "« Mo fẹ́ » = Je veux."
+      },
+      {
+        "id": "yo-k4b6-q7",
+        "type": "multiple-choice",
+        "question": "Túndé brought things for the shop and says: \"Àádọ́ta náírà ni.\" Pay with ₦10 notes.",
+        "questionFr": "Túndé a livré la boutique et dit : « Àádọ́ta náírà ni. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Pay ₦50 for the delivery.",
+        "explainFr": "Paie 50 ₦ pour la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Àádọ́ta náírà ni.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Yoruba?",
+        "questionFr": "Comment dit-on « Demain » en yoruba ?",
+        "correctAnswer": "Ọ̀la",
+        "options": [
+          "Ṣé o ní...?",
+          "Ó tán",
+          "Wàrà",
+          "Ọ̀la"
+        ],
+        "explain": "\"Ọ̀la\" = Tomorrow.",
+        "explainFr": "« Ọ̀la » = Demain."
+      },
+      {
+        "id": "yo-k4b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mi ò fẹ́\" mean?",
+        "questionFr": "Que veut dire « Mi ò fẹ́ » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "I want",
+          "Do you want...?",
+          "He / she wants",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Je veux",
+          "Tu veux... ?",
+          "Il / elle veut",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Mi ò fẹ́\" = I don't want.",
+        "explainFr": "« Mi ò fẹ́ » = Je ne veux pas."
+      },
+      {
+        "id": "yo-k4b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ti ta ni gèlè yìí? Tèmi ni! Fún mi.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ti ta ni gèlè yìí? Tèmi ni! Fún mi. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Gèlè\" = head-tie. It is Bísí's.",
+        "explainFr": "« Gèlè » = foulard de tête. C'est celui de Bísí.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ti ta ni gèlè yìí? Tèmi ni! Fún mi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4b6-q11",
+        "type": "multiple-choice",
+        "question": "It is your cap. What do you answer?",
+        "questionFr": "C'est ton bonnet. Que réponds-tu ?",
+        "correctAnswer": "Tèmi ni",
+        "options": [
+          "Tèmi ni",
+          "Tìrẹ ni",
+          "Tiwọn ni",
+          "Tiwa ni"
+        ]
+      },
+      {
+        "id": "yo-k4b6-q12",
+        "type": "multiple-choice",
+        "question": "The customer asks when bread will come: tell him tomorrow.",
+        "questionFr": "Le client demande quand le pain arrive : dis-lui demain.",
+        "correctAnswer": "Ní ọ̀la",
+        "options": [
+          "Ní ọ̀la",
+          "Ní àná",
+          "Lónìí",
+          "Ní alẹ́ àná"
+        ],
+        "explain": "\"Ní ọ̀la\" = tomorrow.",
+        "explainFr": "« Ní ọ̀la » = demain."
+      },
+      {
+        "id": "yo-k4b6-q13",
+        "type": "multiple-choice",
+        "question": "Túndé: \"Mi ò ní owó.\" What is his problem?",
+        "questionFr": "Túndé : « Mi ò ní owó. » Quel est son problème ?",
+        "correctAnswer": "He has no money",
+        "options": [
+          "He has no money",
+          "He is hungry",
+          "He is lost",
+          "He is tired"
+        ],
+        "correctAnswerFr": "Il n'a pas d'argent",
+        "optionsFr": [
+          "Il n'a pas d'argent",
+          "Il a faim",
+          "Il est perdu",
+          "Il est fatigué"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Háà! Mi ò ní owó."
+        }
+      },
+      {
+        "id": "yo-k4b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je veux » en yoruba ?",
+        "correctAnswer": "Mo fẹ́",
+        "options": [
+          "Ṣé o fẹ́...?",
+          "Mi ò ní",
+          "Mi ò fẹ́",
+          "Mo fẹ́"
+        ],
+        "explain": "\"Mo fẹ́\" = I want.",
+        "explainFr": "« Mo fẹ́ » = Je veux."
+      },
+      {
+        "id": "yo-k4b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en yoruba ?",
+        "correctAnswer": "Mi ò fẹ́",
+        "options": [
+          "Mi ò fẹ́",
+          "Mo ní",
+          "Mo fẹ́",
+          "Mi ò ní"
+        ],
+        "explain": "\"Mi ò fẹ́\" = I don't want.",
+        "explainFr": "« Mi ò fẹ́ » = Je ne veux pas."
+      },
+      {
+        "id": "yo-k4b6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Mo fẹ́ ife funfun.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Mo fẹ́ ife funfun. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "A white cup.",
+        "explainFr": "Une tasse blanche.",
+        "act": {
+          "scene": "shop",
+          "line": "Mo fẹ́ ife funfun.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k4b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ìyípadà\" mean?",
+        "questionFr": "Que veut dire « Ìyípadà » ?",
+        "correctAnswer": "Change (money back)",
+        "options": [
+          "Change (money back)",
+          "Discount",
+          "Sell",
+          "Customer"
+        ],
+        "correctAnswerFr": "Monnaie (rendue)",
+        "optionsFr": [
+          "Monnaie (rendue)",
+          "Réduction",
+          "Vendre",
+          "Client"
+        ],
+        "explain": "\"Ìyípadà\" = Change (money back).",
+        "explainFr": "« Ìyípadà » = Monnaie (rendue)."
+      },
+      {
+        "id": "yo-k4b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you want...?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tu veux... ? » en yoruba ?",
+        "correctAnswer": "Ṣé o fẹ́...?",
+        "options": [
+          "Mi ò ní",
+          "Mo fẹ́",
+          "Ṣé o fẹ́...?",
+          "Ó fẹ́"
+        ],
+        "explain": "\"Ṣé o fẹ́...?\" = Do you want...?",
+        "explainFr": "« Ṣé o fẹ́...? » = Tu veux... ?"
+      },
+      {
+        "id": "yo-k4b6-q19",
+        "type": "multiple-choice",
+        "question": "Closing time: you sold a lot. What do you say?",
+        "questionFr": "La fermeture : tu as beaucoup vendu. Que dis-tu ?",
+        "correctAnswer": "Mo tà púpọ̀ lónìí!",
+        "options": [
+          "Mo tà púpọ̀ lónìí!",
+          "Mo ra púpọ̀ lónìí!",
+          "Kò sí lónìí!",
+          "Ó tán lọ́la!"
+        ]
+      },
+      {
+        "id": "yo-k4b6-q20",
+        "type": "type-answer",
+        "question": "Type \"Customer\" in Yoruba",
+        "questionFr": "Écris « Client » en yoruba",
+        "correctAnswer": "Oníbàárà",
+        "explain": "\"Oníbàárà\" = Customer.",
+        "explainFr": "« Oníbàárà » = Client."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4b-7",
+    "stageId": "yoruba-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò: the want-and-have test",
+    "titleFr": "Ìdánwò : l'épreuve vouloir-avoir",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4b7-q1",
+        "type": "multiple-choice",
+        "question": "The want-and-have test. A customer: \"Ṣé o ní ṣúgà?\" You have some.",
+        "questionFr": "L'épreuve. Un client : « Ṣé o ní ṣúgà ? » Tu en as.",
+        "correctAnswer": "Bẹ́ẹ̀ ni, mo ní",
+        "options": [
+          "Bẹ́ẹ̀ ni, mo ní",
+          "Rárá, mi ò ní",
+          "Ó tán",
+          "Mi ò fẹ́"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ṣé o ní ṣúgà?",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k4b7-m1",
+        "type": "type-answer",
+        "question": "Type \"Mine\" in Yoruba",
+        "questionFr": "Écris « À moi » en yoruba",
+        "correctAnswer": "Tèmi",
+        "explain": "\"Tèmi\" = Mine.",
+        "explainFr": "« Tèmi » = À moi."
+      },
+      {
+        "id": "yo-k4b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Tiwa\" mean?",
+        "questionFr": "Que veut dire « Tiwa » ?",
+        "correctAnswer": "Ours",
+        "options": [
+          "Whose?",
+          "Mine",
+          "Ours",
+          "Yours (friend)"
+        ],
+        "correctAnswerFr": "À nous",
+        "optionsFr": [
+          "À qui ?",
+          "À moi",
+          "À nous",
+          "À toi"
+        ],
+        "explain": "\"Tiwa\" = Ours.",
+        "explainFr": "« Tiwa » = À nous."
+      },
+      {
+        "id": "yo-k4b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"He / she wants\" in Yoruba?",
+        "questionFr": "Comment dit-on « Il / elle veut » en yoruba ?",
+        "correctAnswer": "Ó fẹ́",
+        "options": [
+          "Mo ní",
+          "Ṣé o fẹ́...?",
+          "Ó fẹ́",
+          "Mi ò fẹ́"
+        ],
+        "explain": "\"Ó\" = he, she or it: Yoruba has one word for all three.",
+        "explainFr": "« Ó » = il, elle : le yoruba a un seul mot."
+      },
+      {
+        "id": "yo-k4b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Ó wà\" mean?",
+        "questionFr": "Que veut dire « Ó wà » ?",
+        "correctAnswer": "There is some",
+        "options": [
+          "There isn't any",
+          "It's finished, sold out",
+          "Do you have...?",
+          "There is some"
+        ],
+        "correctAnswerFr": "Il y en a",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "C'est fini, épuisé",
+          "As-tu... ?",
+          "Il y en a"
+        ],
+        "explain": "\"Ó wà\" = There is some.",
+        "explainFr": "« Ó wà » = Il y en a."
+      },
+      {
+        "id": "yo-k4b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yours (friend)\" in Yoruba?",
+        "questionFr": "Comment dit-on « À toi » en yoruba ?",
+        "correctAnswer": "Tìrẹ",
+        "options": [
+          "Ti ta ni?",
+          "Tìrẹ",
+          "Tiwọn",
+          "Tiwa"
+        ],
+        "explain": "\"Tìrẹ\" = Yours (friend).",
+        "explainFr": "« Tìrẹ » = À toi."
+      },
+      {
+        "id": "yo-k4b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change (money back)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Monnaie (rendue) » en yoruba ?",
+        "correctAnswer": "Ìyípadà",
+        "options": [
+          "Rà",
+          "Ìyípadà",
+          "Ọjà",
+          "Ẹ̀dínwó"
+        ],
+        "explain": "\"Ìyípadà\" = Change (money back).",
+        "explainFr": "« Ìyípadà » = Monnaie (rendue)."
+      },
+      {
+        "id": "yo-k4b7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you have...?\" in Yoruba?",
+        "questionFr": "Comment dit-on « As-tu... ? » en yoruba ?",
+        "correctAnswer": "Ṣé o ní...?",
+        "options": [
+          "Ó tán",
+          "Ó wà",
+          "Ọ̀la",
+          "Ṣé o ní...?"
+        ],
+        "explain": "\"Ṣé o ní...?\" = Do you have...?",
+        "explainFr": "« Ṣé o ní...? » = As-tu... ?"
+      },
+      {
+        "id": "yo-k4b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣé o fẹ́...?\" mean?",
+        "questionFr": "Que veut dire « Ṣé o fẹ́...? » ?",
+        "correctAnswer": "Do you want...?",
+        "options": [
+          "Do you want...?",
+          "I want",
+          "He / she wants",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Tu veux... ?",
+        "optionsFr": [
+          "Tu veux... ?",
+          "Je veux",
+          "Il / elle veut",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Ṣé o fẹ́...?\" = Do you want...?",
+        "explainFr": "« Ṣé o fẹ́...? » = Tu veux... ?"
+      },
+      {
+        "id": "yo-k4b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose?\" in Yoruba?",
+        "questionFr": "Comment dit-on « À qui ? » en yoruba ?",
+        "correctAnswer": "Ti ta ni?",
+        "options": [
+          "Ti ta ni?",
+          "Tèmi",
+          "Ìyẹn",
+          "Tiwa"
+        ],
+        "explain": "\"Ti ta ni?\" = Whose?",
+        "explainFr": "« Ti ta ni? » = À qui ?"
+      },
+      {
+        "id": "yo-k4b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you want...?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tu veux... ? » en yoruba ?",
+        "correctAnswer": "Ṣé o fẹ́...?",
+        "options": [
+          "Mi ò ní",
+          "Mo fẹ́",
+          "Ṣé o fẹ́...?",
+          "Ó fẹ́"
+        ],
+        "explain": "\"Ṣé o fẹ́...?\" = Do you want...?",
+        "explainFr": "« Ṣé o fẹ́...? » = Tu veux... ?"
+      },
+      {
+        "id": "yo-k4b7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ẹ káàárọ̀! Mo fẹ́ ra ìrẹsì.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ẹ káàárọ̀! Mo fẹ́ ra ìrẹsì. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "Morning customer.",
+        "explainFr": "Cliente du matin.",
+        "act": {
+          "scene": "shop",
+          "line": "Ẹ káàárọ̀! Mo fẹ́ ra ìrẹsì.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4b7-m12",
+        "type": "type-answer",
+        "question": "Type \"Sell\" in Yoruba",
+        "questionFr": "Écris « Vendre » en yoruba",
+        "correctAnswer": "Tà",
+        "explain": "\"Tà\" = Sell.",
+        "explainFr": "« Tà » = Vendre."
+      },
+      {
+        "id": "yo-k4b7-m13",
+        "type": "multiple-choice",
+        "question": "Túndé brought things for the shop and says: \"Àádọ́ta náírà ni.\" Pay with ₦10 notes.",
+        "questionFr": "Túndé a livré la boutique et dit : « Àádọ́ta náírà ni. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Pay ₦50 for the delivery.",
+        "explainFr": "Paie 50 ₦ pour la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Àádọ́ta náírà ni.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"There isn't any\" in Yoruba?",
+        "questionFr": "Comment dit-on « Il n'y en a pas » en yoruba ?",
+        "correctAnswer": "Kò sí",
+        "options": [
+          "Ṣé o ní...?",
+          "Kò sí",
+          "Wàrà",
+          "Ó wà"
+        ],
+        "explain": "\"Kò sí\" = There isn't any.",
+        "explainFr": "« Kò sí » = Il n'y en a pas."
+      },
+      {
+        "id": "yo-k4b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je n'ai pas » en yoruba ?",
+        "correctAnswer": "Mi ò ní",
+        "options": [
+          "Ó fẹ́",
+          "Mi ò fẹ́",
+          "Mi ò ní",
+          "Mo fẹ́"
+        ],
+        "explain": "\"Mi ò ní\" = I don't have.",
+        "explainFr": "« Mi ò ní » = Je n'ai pas."
+      },
+      {
+        "id": "yo-k4b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣé o ní...?\" mean?",
+        "questionFr": "Que veut dire « Ṣé o ní...? » ?",
+        "correctAnswer": "Do you have...?",
+        "options": [
+          "There isn't any",
+          "There is some",
+          "Milk",
+          "Do you have...?"
+        ],
+        "correctAnswerFr": "As-tu... ?",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "Il y en a",
+          "Lait",
+          "As-tu... ?"
+        ],
+        "explain": "\"Ṣé o ní...?\" = Do you have...?",
+        "explainFr": "« Ṣé o ní...? » = As-tu... ?"
+      },
+      {
+        "id": "yo-k4b7-m17",
+        "type": "type-answer",
+        "question": "Type \"Customer\" in Yoruba",
+        "questionFr": "Écris « Client » en yoruba",
+        "correctAnswer": "Oníbàárà",
+        "explain": "\"Oníbàárà\" = Customer.",
+        "explainFr": "« Oníbàárà » = Client."
+      },
+      {
+        "id": "yo-k4b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀dínwó\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀dínwó » ?",
+        "correctAnswer": "Discount",
+        "options": [
+          "Sell",
+          "Discount",
+          "Buy",
+          "Customer"
+        ],
+        "correctAnswerFr": "Réduction",
+        "optionsFr": [
+          "Vendre",
+          "Réduction",
+          "Acheter",
+          "Client"
+        ],
+        "explain": "\"Ẹ̀dínwó\" = Discount.",
+        "explainFr": "« Ẹ̀dínwó » = Réduction."
+      },
+      {
+        "id": "yo-k4b7-q20",
+        "type": "multiple-choice",
+        "question": "Ìyá Ṣọ́ọ̀bù: \"O mọ ọjà tà!\" What do you know?",
+        "questionFr": "Ìyá Ṣọ́ọ̀bù : « O mọ ọjà tà ! » Que sais-tu ?",
+        "correctAnswer": "How to sell",
+        "options": [
+          "How to sell",
+          "How to cook",
+          "How to dance",
+          "How to read"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Vendre",
+          "Cuisiner",
+          "Danser",
+          "Lire"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "O mọ ọjà tà!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k4c-1",
+    "stageId": "yoruba-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ńlá àti kékeré: big and small",
+    "titleFr": "Ńlá àti kékeré : grand et petit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4c1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ẹ jọ̀ọ́, fún mi ní aṣọ ńlá yẹn.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ẹ jọ̀ọ́, fún mi ní aṣọ ńlá yẹn. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le foulard"
+        ],
+        "explain": "At the cloth stall in the Ọjà. \"Aṣọ ńlá\" = big cloth.",
+        "explainFr": "À l'étal de tissus de l'Ọjà. « Aṣọ ńlá » = grand tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ẹ jọ̀ọ́, fún mi ní aṣọ ńlá yẹn.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ńlá\" mean?",
+        "questionFr": "Que veut dire « Ńlá » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Head-tie",
+          "Cap",
+          "Big",
+          "Cloth, clothes"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Foulard de tête",
+          "Bonnet",
+          "Grand",
+          "Tissu, vêtements"
+        ],
+        "explain": "\"Ńlá\" = Big.",
+        "explainFr": "« Ńlá » = Grand."
+      },
+      {
+        "id": "yo-k4c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kékeré\" mean?",
+        "questionFr": "Que veut dire « Kékeré » ?",
+        "correctAnswer": "Small",
+        "options": [
+          "Small",
+          "Shirt, top",
+          "Head-tie",
+          "Shoes, sandals"
+        ],
+        "correctAnswerFr": "Petit",
+        "optionsFr": [
+          "Petit",
+          "Chemise, haut",
+          "Foulard de tête",
+          "Chaussures, sandales"
+        ],
+        "explain": "\"Kékeré\" = Small.",
+        "explainFr": "« Kékeré » = Petit."
+      },
+      {
+        "id": "yo-k4c1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Fìlà kékeré fún ọmọ mi.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Fìlà kékeré fún ọmọ mi. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "A small cap for his child.",
+        "explainFr": "Un petit bonnet pour son enfant.",
+        "act": {
+          "scene": "cloth",
+          "line": "Fìlà kékeré fún ọmọ mi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k4c1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Aṣọ\" mean?",
+        "questionFr": "Que veut dire « Aṣọ » ?",
+        "correctAnswer": "Cloth, clothes",
+        "options": [
+          "Cap",
+          "Cloth, clothes",
+          "Head-tie",
+          "Small"
+        ],
+        "correctAnswerFr": "Tissu, vêtements",
+        "optionsFr": [
+          "Bonnet",
+          "Tissu, vêtements",
+          "Foulard de tête",
+          "Petit"
+        ],
+        "explain": "\"Aṣọ\" = Cloth, clothes.",
+        "explainFr": "« Aṣọ » = Tissu, vêtements."
+      },
+      {
+        "id": "yo-k4c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀wù\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀wù » ?",
+        "correctAnswer": "Shirt, top",
+        "options": [
+          "Head-tie",
+          "Shoes, sandals",
+          "Big",
+          "Shirt, top"
+        ],
+        "correctAnswerFr": "Chemise, haut",
+        "optionsFr": [
+          "Foulard de tête",
+          "Chaussures, sandales",
+          "Grand",
+          "Chemise, haut"
+        ],
+        "explain": "\"Ẹ̀wù\" = Shirt, top.",
+        "explainFr": "« Ẹ̀wù » = Chemise, haut."
+      },
+      {
+        "id": "yo-k4c1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Mo fẹ́ ẹ̀wù yẹn.\"",
+        "questionFr": "Fais ce que demande Túndé : « Mo fẹ́ ẹ̀wù yẹn. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Ẹ̀wù\" = shirt.",
+        "explainFr": "« Ẹ̀wù » = chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mo fẹ́ ẹ̀wù yẹn.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k4c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Fìlà\" mean?",
+        "questionFr": "Que veut dire « Fìlà » ?",
+        "correctAnswer": "Cap",
+        "options": [
+          "Big",
+          "Cap",
+          "Head-tie",
+          "Small"
+        ],
+        "correctAnswerFr": "Bonnet",
+        "optionsFr": [
+          "Grand",
+          "Bonnet",
+          "Foulard de tête",
+          "Petit"
+        ],
+        "explain": "\"Fìlà\" = Cap.",
+        "explainFr": "« Fìlà » = Bonnet."
+      },
+      {
+        "id": "yo-k4c1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Gèlè\" mean?",
+        "questionFr": "Que veut dire « Gèlè » ?",
+        "correctAnswer": "Head-tie",
+        "options": [
+          "Cap",
+          "Cloth, clothes",
+          "Head-tie",
+          "Small"
+        ],
+        "correctAnswerFr": "Foulard de tête",
+        "optionsFr": [
+          "Bonnet",
+          "Tissu, vêtements",
+          "Foulard de tête",
+          "Petit"
+        ],
+        "explain": "\"Gèlè\" = Head-tie.",
+        "explainFr": "« Gèlè » = Foulard de tête."
+      },
+      {
+        "id": "yo-k4c1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gèlè ńlá ni mo fẹ́!\"",
+        "questionFr": "Fais ce que demande Bísí : « Gèlè ńlá ni mo fẹ́! »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "A BIG gèlè for the party!",
+        "explainFr": "Un GRAND gèlè pour la fête !",
+        "act": {
+          "scene": "cloth",
+          "line": "Gèlè ńlá ni mo fẹ́!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4c1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Bàtà\" mean?",
+        "questionFr": "Que veut dire « Bàtà » ?",
+        "correctAnswer": "Shoes, sandals",
+        "options": [
+          "Big",
+          "Shoes, sandals",
+          "Cloth, clothes",
+          "Small"
+        ],
+        "correctAnswerFr": "Chaussures, sandales",
+        "optionsFr": [
+          "Grand",
+          "Chaussures, sandales",
+          "Tissu, vêtements",
+          "Petit"
+        ],
+        "explain": "\"Bàtà\" = Shoes, sandals.",
+        "explainFr": "« Bàtà » = Chaussures, sandales."
+      },
+      {
+        "id": "yo-k4c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big\" in Yoruba?",
+        "questionFr": "Comment dit-on « Grand » en yoruba ?",
+        "correctAnswer": "Ńlá",
+        "options": [
+          "Gèlè",
+          "Fìlà",
+          "Ńlá",
+          "Aṣọ"
+        ],
+        "explain": "\"Ńlá\" = Big.",
+        "explainFr": "« Ńlá » = Grand."
+      },
+      {
+        "id": "yo-k4c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Bàtà mi ti kéré jù. Fún mi ní bàtà.\"",
+        "questionFr": "Fais ce que demande Túndé : « Bàtà mi ti kéré jù. Fún mi ní bàtà. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Ti kéré jù\" = has become too small.",
+        "explainFr": "« Ti kéré jù » = est devenu trop petit.",
+        "act": {
+          "scene": "cloth",
+          "line": "Bàtà mi ti kéré jù. Fún mi ní bàtà.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k4c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small\" in Yoruba?",
+        "questionFr": "Comment dit-on « Petit » en yoruba ?",
+        "correctAnswer": "Kékeré",
+        "options": [
+          "Ẹ̀wù",
+          "Bàtà",
+          "Fìlà",
+          "Kékeré"
+        ],
+        "explain": "\"Kékeré\" = Small.",
+        "explainFr": "« Kékeré » = Petit."
+      },
+      {
+        "id": "yo-k4c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-tie\" in Yoruba?",
+        "questionFr": "Comment dit-on « Foulard de tête » en yoruba ?",
+        "correctAnswer": "Gèlè",
+        "options": [
+          "Aṣọ",
+          "Gèlè",
+          "Ńlá",
+          "Fìlà"
+        ],
+        "explain": "\"Gèlè\" = Head-tie.",
+        "explainFr": "« Gèlè » = Foulard de tête."
+      },
+      {
+        "id": "yo-k4c1-q16",
+        "type": "multiple-choice",
+        "question": "Which is the opposite of \"ńlá\"?",
+        "questionFr": "Quel est le contraire de « ńlá » ?",
+        "correctAnswer": "Kékeré",
+        "options": [
+          "Kékeré",
+          "Pupa",
+          "Tuntun",
+          "Gbóná"
+        ]
+      },
+      {
+        "id": "yo-k4c1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth, clothes\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tissu, vêtements » en yoruba ?",
+        "correctAnswer": "Aṣọ",
+        "options": [
+          "Fìlà",
+          "Aṣọ",
+          "Ńlá",
+          "Ẹ̀wù"
+        ],
+        "explain": "\"Aṣọ\" = Cloth, clothes.",
+        "explainFr": "« Aṣọ » = Tissu, vêtements."
+      },
+      {
+        "id": "yo-k4c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt, top\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chemise, haut » en yoruba ?",
+        "correctAnswer": "Ẹ̀wù",
+        "options": [
+          "Kékeré",
+          "Fìlà",
+          "Ẹ̀wù",
+          "Bàtà"
+        ],
+        "explain": "\"Ẹ̀wù\" = Shirt, top.",
+        "explainFr": "« Ẹ̀wù » = Chemise, haut."
+      },
+      {
+        "id": "yo-k4c1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Gbà owó rẹ.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Gbà owó rẹ. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Gbà owó rẹ.",
+          "npc": "elder",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "yo-k4c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cap\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bonnet » en yoruba ?",
+        "correctAnswer": "Fìlà",
+        "options": [
+          "Ńlá",
+          "Fìlà",
+          "Kékeré",
+          "Aṣọ"
+        ],
+        "explain": "\"Fìlà\" = Cap.",
+        "explainFr": "« Fìlà » = Bonnet."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4c-2",
+    "stageId": "yoruba-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Tuntun: new cloth",
+    "titleFr": "Tuntun : du tissu neuf",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4c2-q1",
+        "type": "multiple-choice",
+        "question": "Bísí shows her new àdìrẹ: \"Aṣọ tuntun ni!\" What is it?",
+        "questionFr": "Bísí montre son nouvel àdìrẹ : « Aṣọ tuntun ni ! » Qu'est-ce que c'est ?",
+        "correctAnswer": "New cloth",
+        "options": [
+          "New cloth",
+          "Old cloth",
+          "A new cap",
+          "A big bag"
+        ],
+        "correctAnswerFr": "Un tissu neuf",
+        "optionsFr": [
+          "Un tissu neuf",
+          "Un vieux tissu",
+          "Un bonnet neuf",
+          "Un grand sac"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Aṣọ tuntun ni!",
+          "wave": true,
+          "reply": "Ó lẹ́wà!"
+        }
+      },
+      {
+        "id": "yo-k4c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tuntun\" mean?",
+        "questionFr": "Que veut dire « Tuntun » ?",
+        "correctAnswer": "New",
+        "options": [
+          "New",
+          "It is beautiful",
+          "Hand-woven strip cloth",
+          "Be good, nice"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Neuf",
+          "C'est beau",
+          "Tissu tissé en bandes",
+          "Être bien, beau"
+        ],
+        "explain": "\"Tuntun\" = New.",
+        "explainFr": "« Tuntun » = Neuf."
+      },
+      {
+        "id": "yo-k4c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Àtijọ́\" mean?",
+        "questionFr": "Que veut dire « Àtijọ́ » ?",
+        "correctAnswer": "Old (from before)",
+        "options": [
+          "Hand-woven strip cloth",
+          "Old (from before)",
+          "Indigo tie-dye cloth",
+          "New"
+        ],
+        "correctAnswerFr": "Ancien",
+        "optionsFr": [
+          "Tissu tissé en bandes",
+          "Ancien",
+          "Tissu indigo teint",
+          "Neuf"
+        ],
+        "explain": "\"Àtijọ́\" = Old (from before).",
+        "explainFr": "« Àtijọ́ » = Ancien."
+      },
+      {
+        "id": "yo-k4c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Dára\" mean?",
+        "questionFr": "Que veut dire « Dára » ?",
+        "correctAnswer": "Be good, nice",
+        "options": [
+          "Be good, nice",
+          "New",
+          "Indigo tie-dye cloth",
+          "Hand-woven strip cloth"
+        ],
+        "correctAnswerFr": "Être bien, beau",
+        "optionsFr": [
+          "Être bien, beau",
+          "Neuf",
+          "Tissu indigo teint",
+          "Tissu tissé en bandes"
+        ],
+        "explain": "\"Dára\" = Be good, nice.",
+        "explainFr": "« Dára » = Être bien, beau."
+      },
+      {
+        "id": "yo-k4c2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Mo fẹ́ aṣọ tuntun fún ọdún.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Mo fẹ́ aṣọ tuntun fún ọdún. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Fún ọdún\" = for the festival.",
+        "explainFr": "« Fún ọdún » = pour la fête.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mo fẹ́ aṣọ tuntun fún ọdún.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k4c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Àdìrẹ\" mean?",
+        "questionFr": "Que veut dire « Àdìrẹ » ?",
+        "correctAnswer": "Indigo tie-dye cloth",
+        "options": [
+          "Be good, nice",
+          "It is beautiful",
+          "Indigo tie-dye cloth",
+          "Old (from before)"
+        ],
+        "correctAnswerFr": "Tissu indigo teint",
+        "optionsFr": [
+          "Être bien, beau",
+          "C'est beau",
+          "Tissu indigo teint",
+          "Ancien"
+        ],
+        "explain": "\"Àdìrẹ\" = the indigo tie-dyed cloth of Abẹ́òkúta and Ìbàdàn.",
+        "explainFr": "« Àdìrẹ » = le tissu indigo teint d'Abẹ́òkúta et d'Ìbàdàn."
+      },
+      {
+        "id": "yo-k4c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Aṣọ òkè\" mean?",
+        "questionFr": "Que veut dire « Aṣọ òkè » ?",
+        "correctAnswer": "Hand-woven strip cloth",
+        "options": [
+          "New",
+          "It is beautiful",
+          "Old (from before)",
+          "Hand-woven strip cloth"
+        ],
+        "correctAnswerFr": "Tissu tissé en bandes",
+        "optionsFr": [
+          "Neuf",
+          "C'est beau",
+          "Ancien",
+          "Tissu tissé en bandes"
+        ],
+        "explain": "\"Aṣọ òkè\" = the hand-woven strip cloth worn at weddings and festivals.",
+        "explainFr": "« Aṣọ òkè » = le tissu tissé en bandes porté aux mariages et aux fêtes."
+      },
+      {
+        "id": "yo-k4c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ó lẹ́wà\" mean?",
+        "questionFr": "Que veut dire « Ó lẹ́wà » ?",
+        "correctAnswer": "It is beautiful",
+        "options": [
+          "Old (from before)",
+          "Be good, nice",
+          "It is beautiful",
+          "Indigo tie-dye cloth"
+        ],
+        "correctAnswerFr": "C'est beau",
+        "optionsFr": [
+          "Ancien",
+          "Être bien, beau",
+          "C'est beau",
+          "Tissu indigo teint"
+        ],
+        "explain": "\"Ó lẹ́wà\" = It is beautiful.",
+        "explainFr": "« Ó lẹ́wà » = C'est beau."
+      },
+      {
+        "id": "yo-k4c2-q9",
+        "type": "multiple-choice",
+        "question": "What do you say about a beautiful aṣọ òkè?",
+        "questionFr": "Que dis-tu d'un bel aṣọ òkè ?",
+        "correctAnswer": "Ó lẹ́wà!",
+        "options": [
+          "Ó lẹ́wà!",
+          "Ó tán!",
+          "Kò sí!",
+          "Ó rẹ̀ mí!"
+        ]
+      },
+      {
+        "id": "yo-k4c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be good, nice\" in Yoruba?",
+        "questionFr": "Comment dit-on « Être bien, beau » en yoruba ?",
+        "correctAnswer": "Dára",
+        "options": [
+          "Aṣọ òkè",
+          "Ó lẹ́wà",
+          "Tuntun",
+          "Dára"
+        ],
+        "explain": "\"Dára\" = Be good, nice.",
+        "explainFr": "« Dára » = Être bien, beau."
+      },
+      {
+        "id": "yo-k4c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Indigo tie-dye cloth\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tissu indigo teint » en yoruba ?",
+        "correctAnswer": "Àdìrẹ",
+        "options": [
+          "Àtijọ́",
+          "Ó lẹ́wà",
+          "Àdìrẹ",
+          "Tuntun"
+        ],
+        "explain": "\"Àdìrẹ\" = the indigo tie-dyed cloth of Abẹ́òkúta and Ìbàdàn.",
+        "explainFr": "« Àdìrẹ » = le tissu indigo teint d'Abẹ́òkúta et d'Ìbàdàn."
+      },
+      {
+        "id": "yo-k4c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is beautiful\" in Yoruba?",
+        "questionFr": "Comment dit-on « C'est beau » en yoruba ?",
+        "correctAnswer": "Ó lẹ́wà",
+        "options": [
+          "Tuntun",
+          "Àtijọ́",
+          "Àdìrẹ",
+          "Ó lẹ́wà"
+        ],
+        "explain": "\"Ó lẹ́wà\" = It is beautiful.",
+        "explainFr": "« Ó lẹ́wà » = C'est beau."
+      },
+      {
+        "id": "yo-k4c2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Ẹ̀wù mi ti di àtijọ́. Fún mi ní tuntun.\"",
+        "questionFr": "Fais ce que demande Túndé : « Ẹ̀wù mi ti di àtijọ́. Fún mi ní tuntun. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Ti di àtijọ́\" = has become old.",
+        "explainFr": "« Ti di àtijọ́ » = est devenu vieux.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ẹ̀wù mi ti di àtijọ́. Fún mi ní tuntun.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k4c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Yoruba?",
+        "questionFr": "Comment dit-on « Neuf » en yoruba ?",
+        "correctAnswer": "Tuntun",
+        "options": [
+          "Àdìrẹ",
+          "Ó lẹ́wà",
+          "Tuntun",
+          "Àtijọ́"
+        ],
+        "explain": "\"Tuntun\" = New.",
+        "explainFr": "« Tuntun » = Neuf."
+      },
+      {
+        "id": "yo-k4c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand-woven strip cloth\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tissu tissé en bandes » en yoruba ?",
+        "correctAnswer": "Aṣọ òkè",
+        "options": [
+          "Aṣọ òkè",
+          "Tuntun",
+          "Ó lẹ́wà",
+          "Àdìrẹ"
+        ],
+        "explain": "\"Aṣọ òkè\" = the hand-woven strip cloth worn at weddings and festivals.",
+        "explainFr": "« Aṣọ òkè » = le tissu tissé en bandes porté aux mariages et aux fêtes."
+      },
+      {
+        "id": "yo-k4c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old (from before)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ancien » en yoruba ?",
+        "correctAnswer": "Àtijọ́",
+        "options": [
+          "Ó lẹ́wà",
+          "Àdìrẹ",
+          "Àtijọ́",
+          "Dára"
+        ],
+        "explain": "\"Àtijọ́\" = Old (from before).",
+        "explainFr": "« Àtijọ́ » = Ancien."
+      },
+      {
+        "id": "yo-k4c2-q17",
+        "type": "multiple-choice",
+        "question": "Which cloth is woven by hand on a loom?",
+        "questionFr": "Quel tissu est tissé à la main ?",
+        "correctAnswer": "Aṣọ òkè",
+        "options": [
+          "Aṣọ òkè",
+          "Àdìrẹ",
+          "Gèlè",
+          "Fìlà"
+        ]
+      },
+      {
+        "id": "yo-k4c2-q18",
+        "type": "type-answer",
+        "question": "Type \"New\" in Yoruba",
+        "questionFr": "Écris « Neuf » en yoruba",
+        "correctAnswer": "Tuntun",
+        "explain": "\"Tuntun\" = New.",
+        "explainFr": "« Tuntun » = Neuf."
+      },
+      {
+        "id": "yo-k4c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Old (from before)\" in Yoruba",
+        "questionFr": "Écris « Ancien » en yoruba",
+        "correctAnswer": "Àtijọ́",
+        "explain": "\"Àtijọ́\" = Old (from before).",
+        "explainFr": "« Àtijọ́ » = Ancien."
+      },
+      {
+        "id": "yo-k4c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Be good, nice\" in Yoruba",
+        "questionFr": "Écris « Être bien, beau » en yoruba",
+        "correctAnswer": "Dára",
+        "explain": "\"Dára\" = Be good, nice.",
+        "explainFr": "« Dára » = Être bien, beau."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4c-3",
+    "stageId": "yoruba-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Gbóná àti tutù: hot and cold",
+    "titleFr": "Gbóná àti tutù : chaud et froid",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4c3-q1",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ṣọ́ra! Ìkòkò gbóná. Gbé omi tutù wá.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ṣọ́ra! Ìkòkò gbóná. Gbé omi tutù wá. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "The pot is hot: bring cold water.",
+        "explainFr": "La marmite est chaude : apporte de l'eau froide.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ṣọ́ra! Ìkòkò gbóná. Gbé omi tutù wá.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Gbóná\" mean?",
+        "questionFr": "Que veut dire « Gbóná » ?",
+        "correctAnswer": "Hot",
+        "options": [
+          "Stew, soup",
+          "Yam flour swallow",
+          "Cold",
+          "Hot"
+        ],
+        "correctAnswerFr": "Chaud",
+        "optionsFr": [
+          "Ragoût, sauce",
+          "Pâte de farine d'igname",
+          "Froid",
+          "Chaud"
+        ],
+        "explain": "\"Gbóná\" = Hot.",
+        "explainFr": "« Gbóná » = Chaud."
+      },
+      {
+        "id": "yo-k4c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tutù\" mean?",
+        "questionFr": "Que veut dire « Tutù » ?",
+        "correctAnswer": "Cold",
+        "options": [
+          "Yam flour swallow",
+          "Cold",
+          "Stew, soup",
+          "Hot"
+        ],
+        "correctAnswerFr": "Froid",
+        "optionsFr": [
+          "Pâte de farine d'igname",
+          "Froid",
+          "Ragoût, sauce",
+          "Chaud"
+        ],
+        "explain": "\"Tutù\" = Cold.",
+        "explainFr": "« Tutù » = Froid."
+      },
+      {
+        "id": "yo-k4c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ọbẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ọbẹ̀ » ?",
+        "correctAnswer": "Stew, soup",
+        "options": [
+          "Stew, soup",
+          "Cold",
+          "Yam flour swallow",
+          "Hot"
+        ],
+        "correctAnswerFr": "Ragoût, sauce",
+        "optionsFr": [
+          "Ragoût, sauce",
+          "Froid",
+          "Pâte de farine d'igname",
+          "Chaud"
+        ],
+        "explain": "\"Ọbẹ̀\" = Stew, soup.",
+        "explainFr": "« Ọbẹ̀ » = Ragoût, sauce."
+      },
+      {
+        "id": "yo-k4c3-q5",
+        "type": "multiple-choice",
+        "question": "Túndé drinks from the clay pot: \"Omi yìí tutù!\" How is the water?",
+        "questionFr": "Túndé boit à la jarre : « Omi yìí tutù ! » Comment est l'eau ?",
+        "correctAnswer": "Cold",
+        "options": [
+          "Cold",
+          "Hot",
+          "Dirty",
+          "Red"
+        ],
+        "correctAnswerFr": "Froide",
+        "optionsFr": [
+          "Froide",
+          "Chaude",
+          "Sale",
+          "Rouge"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Omi yìí tutù!",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k4c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀wẹ̀dú\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀wẹ̀dú » ?",
+        "correctAnswer": "Jute leaf soup",
+        "options": [
+          "Jute leaf soup",
+          "Hot",
+          "Stew, soup",
+          "Cold"
+        ],
+        "correctAnswerFr": "Soupe de corète",
+        "optionsFr": [
+          "Soupe de corète",
+          "Chaud",
+          "Ragoût, sauce",
+          "Froid"
+        ],
+        "explain": "\"Ẹ̀wẹ̀dú\" = the slippery green soup eaten with àmàlà.",
+        "explainFr": "« Ẹ̀wẹ̀dú » = la soupe verte gluante qu'on mange avec l'àmàlà."
+      },
+      {
+        "id": "yo-k4c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Àmàlà\" mean?",
+        "questionFr": "Que veut dire « Àmàlà » ?",
+        "correctAnswer": "Yam flour swallow",
+        "options": [
+          "Cold",
+          "Yam flour swallow",
+          "Hot",
+          "Jute leaf soup"
+        ],
+        "correctAnswerFr": "Pâte de farine d'igname",
+        "optionsFr": [
+          "Froid",
+          "Pâte de farine d'igname",
+          "Chaud",
+          "Soupe de corète"
+        ],
+        "explain": "\"Àmàlà\" = a soft brown swallow from yam flour.",
+        "explainFr": "« Àmàlà » = une pâte brune de farine d'igname."
+      },
+      {
+        "id": "yo-k4c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣọ́ra\" mean?",
+        "questionFr": "Que veut dire « Ṣọ́ra » ?",
+        "correctAnswer": "Be careful",
+        "options": [
+          "Yam flour swallow",
+          "Stew, soup",
+          "Cold",
+          "Be careful"
+        ],
+        "correctAnswerFr": "Fais attention",
+        "optionsFr": [
+          "Pâte de farine d'igname",
+          "Ragoût, sauce",
+          "Froid",
+          "Fais attention"
+        ],
+        "explain": "\"Ṣọ́ra\" = Be careful.",
+        "explainFr": "« Ṣọ́ra » = Fais attention."
+      },
+      {
+        "id": "yo-k4c3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Àmàlà àti ẹ̀wẹ̀dú ti jinná. Gbé e wá.\"",
+        "questionFr": "Fais ce que demande Bísí : « Àmàlà àti ẹ̀wẹ̀dú ti jinná. Gbé e wá. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Àmàlà and ẹ̀wẹ̀dú are ready.",
+        "explainFr": "L'àmàlà et l'ẹ̀wẹ̀dú sont prêts.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Àmàlà àti ẹ̀wẹ̀dú ti jinná. Gbé e wá.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4c3-q10",
+        "type": "type-answer",
+        "question": "Type \"Cold\" in Yoruba",
+        "questionFr": "Écris « Froid » en yoruba",
+        "correctAnswer": "Tutù",
+        "explain": "\"Tutù\" = Cold.",
+        "explainFr": "« Tutù » = Froid."
+      },
+      {
+        "id": "yo-k4c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam flour swallow\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pâte de farine d'igname » en yoruba ?",
+        "correctAnswer": "Àmàlà",
+        "options": [
+          "Tutù",
+          "Gbóná",
+          "Ẹ̀wẹ̀dú",
+          "Àmàlà"
+        ],
+        "explain": "\"Àmàlà\" = a soft brown swallow from yam flour.",
+        "explainFr": "« Àmàlà » = une pâte brune de farine d'igname."
+      },
+      {
+        "id": "yo-k4c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Jute leaf soup\" in Yoruba?",
+        "questionFr": "Comment dit-on « Soupe de corète » en yoruba ?",
+        "correctAnswer": "Ẹ̀wẹ̀dú",
+        "options": [
+          "Ẹ̀wẹ̀dú",
+          "Ọbẹ̀",
+          "Tutù",
+          "Gbóná"
+        ],
+        "explain": "\"Ẹ̀wẹ̀dú\" = the slippery green soup eaten with àmàlà.",
+        "explainFr": "« Ẹ̀wẹ̀dú » = la soupe verte gluante qu'on mange avec l'àmàlà."
+      },
+      {
+        "id": "yo-k4c3-q13",
+        "type": "multiple-choice",
+        "question": "The stew just came off the fire. Which word fits?",
+        "questionFr": "Le ragoût sort du feu. Quel mot convient ?",
+        "correctAnswer": "Gbóná",
+        "options": [
+          "Gbóná",
+          "Tutù",
+          "Kékeré",
+          "Tuntun"
+        ]
+      },
+      {
+        "id": "yo-k4c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold\" in Yoruba?",
+        "questionFr": "Comment dit-on « Froid » en yoruba ?",
+        "correctAnswer": "Tutù",
+        "options": [
+          "Àmàlà",
+          "Tutù",
+          "Ẹ̀wẹ̀dú",
+          "Gbóná"
+        ],
+        "explain": "\"Tutù\" = Cold.",
+        "explainFr": "« Tutù » = Froid."
+      },
+      {
+        "id": "yo-k4c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stew, soup\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ragoût, sauce » en yoruba ?",
+        "correctAnswer": "Ọbẹ̀",
+        "options": [
+          "Ṣọ́ra",
+          "Àmàlà",
+          "Ọbẹ̀",
+          "Gbóná"
+        ],
+        "explain": "\"Ọbẹ̀\" = Stew, soup.",
+        "explainFr": "« Ọbẹ̀ » = Ragoût, sauce."
+      },
+      {
+        "id": "yo-k4c3-q16",
+        "type": "type-answer",
+        "question": "Type \"Stew, soup\" in Yoruba",
+        "questionFr": "Écris « Ragoût, sauce » en yoruba",
+        "correctAnswer": "Ọbẹ̀",
+        "explain": "\"Ọbẹ̀\" = Stew, soup.",
+        "explainFr": "« Ọbẹ̀ » = Ragoût, sauce."
+      },
+      {
+        "id": "yo-k4c3-q17",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gba oúnjẹ rẹ, ṣọ́ra, ó gbóná!\"",
+        "questionFr": "Fais ce que demande Bísí : « Gba oúnjẹ rẹ, ṣọ́ra, ó gbóná! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Take your food: careful, it is hot!",
+        "explainFr": "Prends ton plat : attention, c'est chaud !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gba oúnjẹ rẹ, ṣọ́ra, ó gbóná!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chaud » en yoruba ?",
+        "correctAnswer": "Gbóná",
+        "options": [
+          "Ẹ̀wẹ̀dú",
+          "Àmàlà",
+          "Gbóná",
+          "Ṣọ́ra"
+        ],
+        "explain": "\"Gbóná\" = Hot.",
+        "explainFr": "« Gbóná » = Chaud."
+      },
+      {
+        "id": "yo-k4c3-q19",
+        "type": "type-answer",
+        "question": "Type \"Hot\" in Yoruba",
+        "questionFr": "Écris « Chaud » en yoruba",
+        "correctAnswer": "Gbóná",
+        "explain": "\"Gbóná\" = Hot.",
+        "explainFr": "« Gbóná » = Chaud."
+      },
+      {
+        "id": "yo-k4c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be careful\" in Yoruba?",
+        "questionFr": "Comment dit-on « Fais attention » en yoruba ?",
+        "correctAnswer": "Ṣọ́ra",
+        "options": [
+          "Ẹ̀wẹ̀dú",
+          "Ọbẹ̀",
+          "Ṣọ́ra",
+          "Gbóná"
+        ],
+        "explain": "\"Ṣọ́ra\" = Be careful.",
+        "explainFr": "« Ṣọ́ra » = Fais attention."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4c-4",
+    "stageId": "yoruba-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ó wọ́n jù: dear, cheap, heavy, light",
+    "titleFr": "Ó wọ́n jù : cher, bon marché, lourd, léger",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4c4-q1",
+        "type": "multiple-choice",
+        "question": "Bísí hears the price of the aṣọ òkè: \"Háà! Ó wọ́n jù!\" What does she think?",
+        "questionFr": "Bísí entend le prix de l'aṣọ òkè : « Háà ! Ó wọ́n jù ! » Que pense-t-elle ?",
+        "correctAnswer": "It's too expensive",
+        "options": [
+          "It's too expensive",
+          "It's too cheap",
+          "It's too big",
+          "It's too heavy"
+        ],
+        "correctAnswerFr": "C'est trop cher",
+        "optionsFr": [
+          "C'est trop cher",
+          "Ce n'est pas assez cher",
+          "C'est trop grand",
+          "C'est trop lourd"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Háà! Ó wọ́n jù!"
+        }
+      },
+      {
+        "id": "yo-k4c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ó wọ́n\" mean?",
+        "questionFr": "Que veut dire « Ó wọ́n » ?",
+        "correctAnswer": "It's expensive",
+        "options": [
+          "Light (not heavy)",
+          "It's expensive",
+          "It's cheap",
+          "Heavy"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "Léger",
+          "C'est cher",
+          "Ce n'est pas cher",
+          "Lourd"
+        ],
+        "explain": "\"Ó wọ́n\" = It's expensive.",
+        "explainFr": "« Ó wọ́n » = C'est cher."
+      },
+      {
+        "id": "yo-k4c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kò wọ́n\" mean?",
+        "questionFr": "Que veut dire « Kò wọ́n » ?",
+        "correctAnswer": "It's cheap",
+        "options": [
+          "It's expensive",
+          "It's cheap",
+          "Light (not heavy)",
+          "Heavy"
+        ],
+        "correctAnswerFr": "Ce n'est pas cher",
+        "optionsFr": [
+          "C'est cher",
+          "Ce n'est pas cher",
+          "Léger",
+          "Lourd"
+        ],
+        "explain": "\"Kò wọ́n\" = it is not dear.",
+        "explainFr": "« Kò wọ́n » = ce n'est pas cher."
+      },
+      {
+        "id": "yo-k4c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Wúwo\" mean?",
+        "questionFr": "Que veut dire « Wúwo » ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Too (much)",
+          "It's cheap",
+          "Heavy",
+          "A little"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Trop",
+          "Ce n'est pas cher",
+          "Lourd",
+          "Un peu"
+        ],
+        "explain": "\"Wúwo\" = Heavy.",
+        "explainFr": "« Wúwo » = Lourd."
+      },
+      {
+        "id": "yo-k4c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Àpò ìrẹsì wúwo. Fi sábẹ́ bẹ́ǹṣì.\"",
+        "questionFr": "Fais ce que dit Túndé : « Àpò ìrẹsì wúwo. Fi sábẹ́ bẹ́ǹṣì. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the bread under the bench",
+          "Put the rice on the table",
+          "Put the rice under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets le pain sous le banc",
+          "Mets le riz sur la table",
+          "Mets le riz sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "\"Wúwo\" = heavy: the heavy rice goes under the bench.",
+        "explainFr": "« Wúwo » = lourd : le riz lourd va sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Àpò ìrẹsì wúwo. Fi sábẹ́ bẹ́ǹṣì.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k4c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Fúyẹ́\" mean?",
+        "questionFr": "Que veut dire « Fúyẹ́ » ?",
+        "correctAnswer": "Light (not heavy)",
+        "options": [
+          "It's expensive",
+          "It's cheap",
+          "Too (much)",
+          "Light (not heavy)"
+        ],
+        "correctAnswerFr": "Léger",
+        "optionsFr": [
+          "C'est cher",
+          "Ce n'est pas cher",
+          "Trop",
+          "Léger"
+        ],
+        "explain": "\"Fúyẹ́\" = Light (not heavy).",
+        "explainFr": "« Fúyẹ́ » = Léger."
+      },
+      {
+        "id": "yo-k4c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Jù\" mean?",
+        "questionFr": "Que veut dire « Jù » ?",
+        "correctAnswer": "Too (much)",
+        "options": [
+          "Heavy",
+          "Light (not heavy)",
+          "Too (much)",
+          "A little"
+        ],
+        "correctAnswerFr": "Trop",
+        "optionsFr": [
+          "Lourd",
+          "Léger",
+          "Trop",
+          "Un peu"
+        ],
+        "explain": "\"Jù\" = Too (much).",
+        "explainFr": "« Jù » = Trop."
+      },
+      {
+        "id": "yo-k4c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Díẹ̀\" mean?",
+        "questionFr": "Que veut dire « Díẹ̀ » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "It's expensive",
+          "Heavy",
+          "A little",
+          "It's cheap"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "C'est cher",
+          "Lourd",
+          "Un peu",
+          "Ce n'est pas cher"
+        ],
+        "explain": "\"Díẹ̀\" = A little.",
+        "explainFr": "« Díẹ̀ » = Un peu."
+      },
+      {
+        "id": "yo-k4c4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Búrẹ́dì fúyẹ́. Fi sínú apẹ̀rẹ̀.\"",
+        "questionFr": "Fais ce que dit Bísí : « Búrẹ́dì fúyẹ́. Fi sínú apẹ̀rẹ̀. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "\"Fúyẹ́\" = light: the bread goes in the basket.",
+        "explainFr": "« Fúyẹ́ » = léger : le pain va dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Búrẹ́dì fúyẹ́. Fi sínú apẹ̀rẹ̀.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k4c4-q10",
+        "type": "type-answer",
+        "question": "Type \"It's cheap\" in Yoruba",
+        "questionFr": "Écris « Ce n'est pas cher » en yoruba",
+        "correctAnswer": "Kò wọ́n",
+        "explain": "\"Kò wọ́n\" = it is not dear.",
+        "explainFr": "« Kò wọ́n » = ce n'est pas cher."
+      },
+      {
+        "id": "yo-k4c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heavy\" in Yoruba?",
+        "questionFr": "Comment dit-on « Lourd » en yoruba ?",
+        "correctAnswer": "Wúwo",
+        "options": [
+          "Fúyẹ́",
+          "Wúwo",
+          "Jù",
+          "Díẹ̀"
+        ],
+        "explain": "\"Wúwo\" = Heavy.",
+        "explainFr": "« Wúwo » = Lourd."
+      },
+      {
+        "id": "yo-k4c4-q12",
+        "type": "type-answer",
+        "question": "Type \"It's expensive\" in Yoruba",
+        "questionFr": "Écris « C'est cher » en yoruba",
+        "correctAnswer": "Ó wọ́n",
+        "explain": "\"Ó wọ́n\" = It's expensive.",
+        "explainFr": "« Ó wọ́n » = C'est cher."
+      },
+      {
+        "id": "yo-k4c4-q13",
+        "type": "multiple-choice",
+        "question": "Soap for ₦10? That is...",
+        "questionFr": "Du savon pour 10 ₦ ? C'est...",
+        "correctAnswer": "Kò wọ́n",
+        "options": [
+          "Kò wọ́n",
+          "Ó wọ́n jù",
+          "Ó wúwo",
+          "Ó gbóná"
+        ]
+      },
+      {
+        "id": "yo-k4c4-q14",
+        "type": "type-answer",
+        "question": "Type \"Heavy\" in Yoruba",
+        "questionFr": "Écris « Lourd » en yoruba",
+        "correctAnswer": "Wúwo",
+        "explain": "\"Wúwo\" = Heavy.",
+        "explainFr": "« Wúwo » = Lourd."
+      },
+      {
+        "id": "yo-k4c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light (not heavy)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Léger » en yoruba ?",
+        "correctAnswer": "Fúyẹ́",
+        "options": [
+          "Fúyẹ́",
+          "Kò wọ́n",
+          "Ó wọ́n",
+          "Jù"
+        ],
+        "explain": "\"Fúyẹ́\" = Light (not heavy).",
+        "explainFr": "« Fúyẹ́ » = Léger."
+      },
+      {
+        "id": "yo-k4c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It's cheap\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ce n'est pas cher » en yoruba ?",
+        "correctAnswer": "Kò wọ́n",
+        "options": [
+          "Jù",
+          "Wúwo",
+          "Kò wọ́n",
+          "Fúyẹ́"
+        ],
+        "explain": "\"Kò wọ́n\" = it is not dear.",
+        "explainFr": "« Kò wọ́n » = ce n'est pas cher."
+      },
+      {
+        "id": "yo-k4c4-q17",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí brought things for the shop and says: \"Ẹ ṣé! Ẹ̀dínwó: ọgbọ̀n náírà nìkan.\" Pay with ₦10 notes.",
+        "questionFr": "Olóyè Àjàyí a livré la boutique et dit : « Ẹ ṣé! Ẹ̀dínwó: ọgbọ̀n náírà nìkan. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"Nìkan\" = only: with a discount, only ₦30.",
+        "explainFr": "« Nìkan » = seulement : avec la réduction, 30 ₦ seulement.",
+        "act": {
+          "scene": "shop",
+          "line": "Ẹ ṣé! Ẹ̀dínwó: ọgbọ̀n náírà nìkan.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It's expensive\" in Yoruba?",
+        "questionFr": "Comment dit-on « C'est cher » en yoruba ?",
+        "correctAnswer": "Ó wọ́n",
+        "options": [
+          "Ó wọ́n",
+          "Jù",
+          "Fúyẹ́",
+          "Díẹ̀"
+        ],
+        "explain": "\"Ó wọ́n\" = It's expensive.",
+        "explainFr": "« Ó wọ́n » = C'est cher."
+      },
+      {
+        "id": "yo-k4c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little\" in Yoruba?",
+        "questionFr": "Comment dit-on « Un peu » en yoruba ?",
+        "correctAnswer": "Díẹ̀",
+        "options": [
+          "Kò wọ́n",
+          "Jù",
+          "Díẹ̀",
+          "Wúwo"
+        ],
+        "explain": "\"Díẹ̀\" = A little.",
+        "explainFr": "« Díẹ̀ » = Un peu."
+      },
+      {
+        "id": "yo-k4c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Too (much)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Trop » en yoruba ?",
+        "correctAnswer": "Jù",
+        "options": [
+          "Jù",
+          "Fúyẹ́",
+          "Ó wọ́n",
+          "Díẹ̀"
+        ],
+        "explain": "\"Jù\" = Too (much).",
+        "explainFr": "« Jù » = Trop."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4c-5",
+    "stageId": "yoruba-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the describing chest",
+    "titleFr": "Révision : le coffre des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4c5-q1",
+        "type": "multiple-choice",
+        "question": "Which is the opposite of \"ńlá\"?",
+        "questionFr": "Quel est le contraire de « ńlá » ?",
+        "correctAnswer": "Kékeré",
+        "options": [
+          "Kékeré",
+          "Pupa",
+          "Tuntun",
+          "Gbóná"
+        ]
+      },
+      {
+        "id": "yo-k4c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-tie\" in Yoruba?",
+        "questionFr": "Comment dit-on « Foulard de tête » en yoruba ?",
+        "correctAnswer": "Gèlè",
+        "options": [
+          "Aṣọ",
+          "Gèlè",
+          "Ńlá",
+          "Fìlà"
+        ],
+        "explain": "\"Gèlè\" = Head-tie.",
+        "explainFr": "« Gèlè » = Foulard de tête."
+      },
+      {
+        "id": "yo-k4c5-q3",
+        "type": "multiple-choice",
+        "question": "What do you say about a beautiful aṣọ òkè?",
+        "questionFr": "Que dis-tu d'un bel aṣọ òkè ?",
+        "correctAnswer": "Ó lẹ́wà!",
+        "options": [
+          "Ó lẹ́wà!",
+          "Ó tán!",
+          "Kò sí!",
+          "Ó rẹ̀ mí!"
+        ]
+      },
+      {
+        "id": "yo-k4c5-q4",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí brought things for the shop and says: \"Ẹ ṣé! Ẹ̀dínwó: ọgbọ̀n náírà nìkan.\" Pay with ₦10 notes.",
+        "questionFr": "Olóyè Àjàyí a livré la boutique et dit : « Ẹ ṣé! Ẹ̀dínwó: ọgbọ̀n náírà nìkan. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"Nìkan\" = only: with a discount, only ₦30.",
+        "explainFr": "« Nìkan » = seulement : avec la réduction, 30 ₦ seulement.",
+        "act": {
+          "scene": "shop",
+          "line": "Ẹ ṣé! Ẹ̀dínwó: ọgbọ̀n náírà nìkan.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "yo-k4c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Wúwo\" mean?",
+        "questionFr": "Que veut dire « Wúwo » ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Too (much)",
+          "It's cheap",
+          "Heavy",
+          "A little"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Trop",
+          "Ce n'est pas cher",
+          "Lourd",
+          "Un peu"
+        ],
+        "explain": "\"Wúwo\" = Heavy.",
+        "explainFr": "« Wúwo » = Lourd."
+      },
+      {
+        "id": "yo-k4c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Aṣọ òkè\" mean?",
+        "questionFr": "Que veut dire « Aṣọ òkè » ?",
+        "correctAnswer": "Hand-woven strip cloth",
+        "options": [
+          "New",
+          "It is beautiful",
+          "Old (from before)",
+          "Hand-woven strip cloth"
+        ],
+        "correctAnswerFr": "Tissu tissé en bandes",
+        "optionsFr": [
+          "Neuf",
+          "C'est beau",
+          "Ancien",
+          "Tissu tissé en bandes"
+        ],
+        "explain": "\"Aṣọ òkè\" = the hand-woven strip cloth worn at weddings and festivals.",
+        "explainFr": "« Aṣọ òkè » = le tissu tissé en bandes porté aux mariages et aux fêtes."
+      },
+      {
+        "id": "yo-k4c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Àdìrẹ\" mean?",
+        "questionFr": "Que veut dire « Àdìrẹ » ?",
+        "correctAnswer": "Indigo tie-dye cloth",
+        "options": [
+          "Be good, nice",
+          "It is beautiful",
+          "Indigo tie-dye cloth",
+          "Old (from before)"
+        ],
+        "correctAnswerFr": "Tissu indigo teint",
+        "optionsFr": [
+          "Être bien, beau",
+          "C'est beau",
+          "Tissu indigo teint",
+          "Ancien"
+        ],
+        "explain": "\"Àdìrẹ\" = the indigo tie-dyed cloth of Abẹ́òkúta and Ìbàdàn.",
+        "explainFr": "« Àdìrẹ » = le tissu indigo teint d'Abẹ́òkúta et d'Ìbàdàn."
+      },
+      {
+        "id": "yo-k4c5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gba oúnjẹ rẹ, ṣọ́ra, ó gbóná!\"",
+        "questionFr": "Fais ce que demande Bísí : « Gba oúnjẹ rẹ, ṣọ́ra, ó gbóná! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Take your food: careful, it is hot!",
+        "explainFr": "Prends ton plat : attention, c'est chaud !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gba oúnjẹ rẹ, ṣọ́ra, ó gbóná!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chaud » en yoruba ?",
+        "correctAnswer": "Gbóná",
+        "options": [
+          "Ẹ̀wẹ̀dú",
+          "Àmàlà",
+          "Gbóná",
+          "Ṣọ́ra"
+        ],
+        "explain": "\"Gbóná\" = Hot.",
+        "explainFr": "« Gbóná » = Chaud."
+      },
+      {
+        "id": "yo-k4c5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Ẹ̀wù mi ti di àtijọ́. Fún mi ní tuntun.\"",
+        "questionFr": "Fais ce que demande Túndé : « Ẹ̀wù mi ti di àtijọ́. Fún mi ní tuntun. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Ti di àtijọ́\" = has become old.",
+        "explainFr": "« Ti di àtijọ́ » = est devenu vieux.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ẹ̀wù mi ti di àtijọ́. Fún mi ní tuntun.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k4c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Too (much)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Trop » en yoruba ?",
+        "correctAnswer": "Jù",
+        "options": [
+          "Jù",
+          "Fúyẹ́",
+          "Ó wọ́n",
+          "Díẹ̀"
+        ],
+        "explain": "\"Jù\" = Too (much).",
+        "explainFr": "« Jù » = Trop."
+      },
+      {
+        "id": "yo-k4c5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Gèlè\" mean?",
+        "questionFr": "Que veut dire « Gèlè » ?",
+        "correctAnswer": "Head-tie",
+        "options": [
+          "Cap",
+          "Cloth, clothes",
+          "Head-tie",
+          "Small"
+        ],
+        "correctAnswerFr": "Foulard de tête",
+        "optionsFr": [
+          "Bonnet",
+          "Tissu, vêtements",
+          "Foulard de tête",
+          "Petit"
+        ],
+        "explain": "\"Gèlè\" = Head-tie.",
+        "explainFr": "« Gèlè » = Foulard de tête."
+      },
+      {
+        "id": "yo-k4c5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam flour swallow\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pâte de farine d'igname » en yoruba ?",
+        "correctAnswer": "Àmàlà",
+        "options": [
+          "Tutù",
+          "Gbóná",
+          "Ẹ̀wẹ̀dú",
+          "Àmàlà"
+        ],
+        "explain": "\"Àmàlà\" = a soft brown swallow from yam flour.",
+        "explainFr": "« Àmàlà » = une pâte brune de farine d'igname."
+      },
+      {
+        "id": "yo-k4c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Jute leaf soup\" in Yoruba?",
+        "questionFr": "Comment dit-on « Soupe de corète » en yoruba ?",
+        "correctAnswer": "Ẹ̀wẹ̀dú",
+        "options": [
+          "Ẹ̀wẹ̀dú",
+          "Ọbẹ̀",
+          "Tutù",
+          "Gbóná"
+        ],
+        "explain": "\"Ẹ̀wẹ̀dú\" = the slippery green soup eaten with àmàlà.",
+        "explainFr": "« Ẹ̀wẹ̀dú » = la soupe verte gluante qu'on mange avec l'àmàlà."
+      },
+      {
+        "id": "yo-k4c5-q15",
+        "type": "type-answer",
+        "question": "Type \"New\" in Yoruba",
+        "questionFr": "Écris « Neuf » en yoruba",
+        "correctAnswer": "Tuntun",
+        "explain": "\"Tuntun\" = New.",
+        "explainFr": "« Tuntun » = Neuf."
+      },
+      {
+        "id": "yo-k4c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold\" in Yoruba?",
+        "questionFr": "Comment dit-on « Froid » en yoruba ?",
+        "correctAnswer": "Tutù",
+        "options": [
+          "Àmàlà",
+          "Tutù",
+          "Ẹ̀wẹ̀dú",
+          "Gbóná"
+        ],
+        "explain": "\"Tutù\" = Cold.",
+        "explainFr": "« Tutù » = Froid."
+      },
+      {
+        "id": "yo-k4c5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Fìlà kékeré fún ọmọ mi.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Fìlà kékeré fún ọmọ mi. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "A small cap for his child.",
+        "explainFr": "Un petit bonnet pour son enfant.",
+        "act": {
+          "scene": "cloth",
+          "line": "Fìlà kékeré fún ọmọ mi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k4c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Fìlà\" mean?",
+        "questionFr": "Que veut dire « Fìlà » ?",
+        "correctAnswer": "Cap",
+        "options": [
+          "Big",
+          "Cap",
+          "Head-tie",
+          "Small"
+        ],
+        "correctAnswerFr": "Bonnet",
+        "optionsFr": [
+          "Grand",
+          "Bonnet",
+          "Foulard de tête",
+          "Petit"
+        ],
+        "explain": "\"Fìlà\" = Cap.",
+        "explainFr": "« Fìlà » = Bonnet."
+      },
+      {
+        "id": "yo-k4c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heavy\" in Yoruba?",
+        "questionFr": "Comment dit-on « Lourd » en yoruba ?",
+        "correctAnswer": "Wúwo",
+        "options": [
+          "Fúyẹ́",
+          "Wúwo",
+          "Jù",
+          "Díẹ̀"
+        ],
+        "explain": "\"Wúwo\" = Heavy.",
+        "explainFr": "« Wúwo » = Lourd."
+      },
+      {
+        "id": "yo-k4c5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ó wọ́n\" mean?",
+        "questionFr": "Que veut dire « Ó wọ́n » ?",
+        "correctAnswer": "It's expensive",
+        "options": [
+          "Light (not heavy)",
+          "It's expensive",
+          "It's cheap",
+          "Heavy"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "Léger",
+          "C'est cher",
+          "Ce n'est pas cher",
+          "Lourd"
+        ],
+        "explain": "\"Ó wọ́n\" = It's expensive.",
+        "explainFr": "« Ó wọ́n » = C'est cher."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4c-6",
+    "stageId": "yoruba-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ọjọ́ ọjà: a market day",
+    "titleFr": "Ọjọ́ ọjà : un jour de marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4c6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ẹ káàárọ̀! Mo fẹ́ gèlè tuntun.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ẹ káàárọ̀! Mo fẹ́ gèlè tuntun. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "A new gèlè for Bísí.",
+        "explainFr": "Un nouveau gèlè pour Bísí.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ẹ káàárọ̀! Mo fẹ́ gèlè tuntun.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small\" in Yoruba?",
+        "questionFr": "Comment dit-on « Petit » en yoruba ?",
+        "correctAnswer": "Kékeré",
+        "options": [
+          "Ẹ̀wù",
+          "Bàtà",
+          "Fìlà",
+          "Kékeré"
+        ],
+        "explain": "\"Kékeré\" = Small.",
+        "explainFr": "« Kékeré » = Petit."
+      },
+      {
+        "id": "yo-k4c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big\" in Yoruba?",
+        "questionFr": "Comment dit-on « Grand » en yoruba ?",
+        "correctAnswer": "Ńlá",
+        "options": [
+          "Gèlè",
+          "Fìlà",
+          "Ńlá",
+          "Aṣọ"
+        ],
+        "explain": "\"Ńlá\" = Big.",
+        "explainFr": "« Ńlá » = Grand."
+      },
+      {
+        "id": "yo-k4c6-q4",
+        "type": "multiple-choice",
+        "question": "She ties it: what do you say?",
+        "questionFr": "Elle l'attache : que dis-tu ?",
+        "correctAnswer": "Ó lẹ́wà!",
+        "options": [
+          "Ó lẹ́wà!",
+          "Ó wúwo!",
+          "Ó tutù!",
+          "Kò sí!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ṣé ó dára?",
+          "wave": true,
+          "reply": "Ẹ ṣé!"
+        }
+      },
+      {
+        "id": "yo-k4c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Fìlà\" mean?",
+        "questionFr": "Que veut dire « Fìlà » ?",
+        "correctAnswer": "Cap",
+        "options": [
+          "Big",
+          "Cap",
+          "Head-tie",
+          "Small"
+        ],
+        "correctAnswerFr": "Bonnet",
+        "optionsFr": [
+          "Grand",
+          "Bonnet",
+          "Foulard de tête",
+          "Petit"
+        ],
+        "explain": "\"Fìlà\" = Cap.",
+        "explainFr": "« Fìlà » = Bonnet."
+      },
+      {
+        "id": "yo-k4c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Jù\" mean?",
+        "questionFr": "Que veut dire « Jù » ?",
+        "correctAnswer": "Too (much)",
+        "options": [
+          "Heavy",
+          "Light (not heavy)",
+          "Too (much)",
+          "A little"
+        ],
+        "correctAnswerFr": "Trop",
+        "optionsFr": [
+          "Lourd",
+          "Léger",
+          "Trop",
+          "Un peu"
+        ],
+        "explain": "\"Jù\" = Too (much).",
+        "explainFr": "« Jù » = Trop."
+      },
+      {
+        "id": "yo-k4c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Bàtà ńlá fún mi.\"",
+        "questionFr": "Fais ce que demande Túndé : « Bàtà ńlá fún mi. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "Big sandals for Túndé.",
+        "explainFr": "De grandes sandales pour Túndé.",
+        "act": {
+          "scene": "cloth",
+          "line": "Bàtà ńlá fún mi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k4c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Indigo tie-dye cloth\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tissu indigo teint » en yoruba ?",
+        "correctAnswer": "Àdìrẹ",
+        "options": [
+          "Àtijọ́",
+          "Ó lẹ́wà",
+          "Àdìrẹ",
+          "Tuntun"
+        ],
+        "explain": "\"Àdìrẹ\" = the indigo tie-dyed cloth of Abẹ́òkúta and Ìbàdàn.",
+        "explainFr": "« Àdìrẹ » = le tissu indigo teint d'Abẹ́òkúta et d'Ìbàdàn."
+      },
+      {
+        "id": "yo-k4c6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Gbóná\" mean?",
+        "questionFr": "Que veut dire « Gbóná » ?",
+        "correctAnswer": "Hot",
+        "options": [
+          "Stew, soup",
+          "Yam flour swallow",
+          "Cold",
+          "Hot"
+        ],
+        "correctAnswerFr": "Chaud",
+        "optionsFr": [
+          "Ragoût, sauce",
+          "Pâte de farine d'igname",
+          "Froid",
+          "Chaud"
+        ],
+        "explain": "\"Gbóná\" = Hot.",
+        "explainFr": "« Gbóná » = Chaud."
+      },
+      {
+        "id": "yo-k4c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Fi epo sábẹ́ bẹ́ǹṣì: ó wúwo.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Fi epo sábẹ́ bẹ́ǹṣì: ó wúwo. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the eggs under the bench",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice on the table"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets les œufs sous le banc",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sur la table"
+        ],
+        "explain": "The oil is heavy.",
+        "explainFr": "L'huile est lourde.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi epo sábẹ́ bẹ́ǹṣì: ó wúwo.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k4c6-q11",
+        "type": "type-answer",
+        "question": "Type \"Stew, soup\" in Yoruba",
+        "questionFr": "Écris « Ragoût, sauce » en yoruba",
+        "correctAnswer": "Ọbẹ̀",
+        "explain": "\"Ọbẹ̀\" = Stew, soup.",
+        "explainFr": "« Ọbẹ̀ » = Ragoût, sauce."
+      },
+      {
+        "id": "yo-k4c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Dára\" mean?",
+        "questionFr": "Que veut dire « Dára » ?",
+        "correctAnswer": "Be good, nice",
+        "options": [
+          "Be good, nice",
+          "New",
+          "Indigo tie-dye cloth",
+          "Hand-woven strip cloth"
+        ],
+        "correctAnswerFr": "Être bien, beau",
+        "optionsFr": [
+          "Être bien, beau",
+          "Neuf",
+          "Tissu indigo teint",
+          "Tissu tissé en bandes"
+        ],
+        "explain": "\"Dára\" = Be good, nice.",
+        "explainFr": "« Dára » = Être bien, beau."
+      },
+      {
+        "id": "yo-k4c6-q13",
+        "type": "multiple-choice",
+        "question": "A small cup of water for ₦100? Olóyè Àjàyí laughs:",
+        "questionFr": "Une petite tasse d'eau pour 100 ₦ ? Olóyè Àjàyí rit :",
+        "correctAnswer": "Ó wọ́n jù!",
+        "options": [
+          "Ó wọ́n jù!",
+          "Kò wọ́n!",
+          "Ó fúyẹ́!",
+          "Ó tuntun!"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ọgọ́rùn-ún náírà? Háà!",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k4c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Díẹ̀\" mean?",
+        "questionFr": "Que veut dire « Díẹ̀ » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "It's expensive",
+          "Heavy",
+          "A little",
+          "It's cheap"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "C'est cher",
+          "Lourd",
+          "Un peu",
+          "Ce n'est pas cher"
+        ],
+        "explain": "\"Díẹ̀\" = A little.",
+        "explainFr": "« Díẹ̀ » = Un peu."
+      },
+      {
+        "id": "yo-k4c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Yoruba?",
+        "questionFr": "Comment dit-on « Neuf » en yoruba ?",
+        "correctAnswer": "Tuntun",
+        "options": [
+          "Àdìrẹ",
+          "Ó lẹ́wà",
+          "Tuntun",
+          "Àtijọ́"
+        ],
+        "explain": "\"Tuntun\" = New.",
+        "explainFr": "« Tuntun » = Neuf."
+      },
+      {
+        "id": "yo-k4c6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ọbẹ̀ gbóná ti jinná. Gbé àwo wá.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ọbẹ̀ gbóná ti jinná. Gbé àwo wá. »",
+        "correctAnswer": "Bring the plates",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte les assiettes",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Dinner: bring the plates.",
+        "explainFr": "Le dîner : apporte les assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ọbẹ̀ gbóná ti jinná. Gbé àwo wá.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4c6-q17",
+        "type": "type-answer",
+        "question": "Type \"Heavy\" in Yoruba",
+        "questionFr": "Écris « Lourd » en yoruba",
+        "correctAnswer": "Wúwo",
+        "explain": "\"Wúwo\" = Heavy.",
+        "explainFr": "« Wúwo » = Lourd."
+      },
+      {
+        "id": "yo-k4c6-q18",
+        "type": "multiple-choice",
+        "question": "What do you say about a beautiful aṣọ òkè?",
+        "questionFr": "Que dis-tu d'un bel aṣọ òkè ?",
+        "correctAnswer": "Ó lẹ́wà!",
+        "options": [
+          "Ó lẹ́wà!",
+          "Ó tán!",
+          "Kò sí!",
+          "Ó rẹ̀ mí!"
+        ]
+      },
+      {
+        "id": "yo-k4c6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Gba oúnjẹ rẹ, kí o jókòó.\"",
+        "questionFr": "Fais ce que demande Bísí : « Gba oúnjẹ rẹ, kí o jókòó. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Eat while it is hot!",
+        "explainFr": "Mange tant que c'est chaud !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gba oúnjẹ rẹ, kí o jókòó.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Àmàlà\" mean?",
+        "questionFr": "Que veut dire « Àmàlà » ?",
+        "correctAnswer": "Yam flour swallow",
+        "options": [
+          "Cold",
+          "Yam flour swallow",
+          "Hot",
+          "Jute leaf soup"
+        ],
+        "correctAnswerFr": "Pâte de farine d'igname",
+        "optionsFr": [
+          "Froid",
+          "Pâte de farine d'igname",
+          "Chaud",
+          "Soupe de corète"
+        ],
+        "explain": "\"Àmàlà\" = a soft brown swallow from yam flour.",
+        "explainFr": "« Àmàlà » = une pâte brune de farine d'igname."
+      }
+    ]
+  },
+  {
+    "id": "yo-k4c-7",
+    "stageId": "yoruba-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò: the describing test",
+    "titleFr": "Ìdánwò : l'épreuve des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k4c7-q1",
+        "type": "multiple-choice",
+        "question": "The describing test. Big and small are...",
+        "questionFr": "L'épreuve. Grand et petit se disent...",
+        "correctAnswer": "Ńlá àti kékeré",
+        "options": [
+          "Ńlá àti kékeré",
+          "Gbóná àti tutù",
+          "Wúwo àti fúyẹ́",
+          "Tuntun àti àtijọ́"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ìdánwò ni!",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k4c7-m1",
+        "type": "type-answer",
+        "question": "Type \"It's expensive\" in Yoruba",
+        "questionFr": "Écris « C'est cher » en yoruba",
+        "correctAnswer": "Ó wọ́n",
+        "explain": "\"Ó wọ́n\" = It's expensive.",
+        "explainFr": "« Ó wọ́n » = C'est cher."
+      },
+      {
+        "id": "yo-k4c7-m2",
+        "type": "multiple-choice",
+        "question": "Soap for ₦10? That is...",
+        "questionFr": "Du savon pour 10 ₦ ? C'est...",
+        "correctAnswer": "Kò wọ́n",
+        "options": [
+          "Kò wọ́n",
+          "Ó wọ́n jù",
+          "Ó wúwo",
+          "Ó gbóná"
+        ]
+      },
+      {
+        "id": "yo-k4c7-m3",
+        "type": "type-answer",
+        "question": "Type \"Cold\" in Yoruba",
+        "questionFr": "Écris « Froid » en yoruba",
+        "correctAnswer": "Tutù",
+        "explain": "\"Tutù\" = Cold.",
+        "explainFr": "« Tutù » = Froid."
+      },
+      {
+        "id": "yo-k4c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣọ́ra\" mean?",
+        "questionFr": "Que veut dire « Ṣọ́ra » ?",
+        "correctAnswer": "Be careful",
+        "options": [
+          "Yam flour swallow",
+          "Stew, soup",
+          "Cold",
+          "Be careful"
+        ],
+        "correctAnswerFr": "Fais attention",
+        "optionsFr": [
+          "Pâte de farine d'igname",
+          "Ragoût, sauce",
+          "Froid",
+          "Fais attention"
+        ],
+        "explain": "\"Ṣọ́ra\" = Be careful.",
+        "explainFr": "« Ṣọ́ra » = Fais attention."
+      },
+      {
+        "id": "yo-k4c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Aṣọ\" mean?",
+        "questionFr": "Que veut dire « Aṣọ » ?",
+        "correctAnswer": "Cloth, clothes",
+        "options": [
+          "Cap",
+          "Cloth, clothes",
+          "Head-tie",
+          "Small"
+        ],
+        "correctAnswerFr": "Tissu, vêtements",
+        "optionsFr": [
+          "Bonnet",
+          "Tissu, vêtements",
+          "Foulard de tête",
+          "Petit"
+        ],
+        "explain": "\"Aṣọ\" = Cloth, clothes.",
+        "explainFr": "« Aṣọ » = Tissu, vêtements."
+      },
+      {
+        "id": "yo-k4c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth, clothes\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tissu, vêtements » en yoruba ?",
+        "correctAnswer": "Aṣọ",
+        "options": [
+          "Fìlà",
+          "Aṣọ",
+          "Ńlá",
+          "Ẹ̀wù"
+        ],
+        "explain": "\"Aṣọ\" = Cloth, clothes.",
+        "explainFr": "« Aṣọ » = Tissu, vêtements."
+      },
+      {
+        "id": "yo-k4c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Ọbẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ọbẹ̀ » ?",
+        "correctAnswer": "Stew, soup",
+        "options": [
+          "Stew, soup",
+          "Cold",
+          "Yam flour swallow",
+          "Hot"
+        ],
+        "correctAnswerFr": "Ragoût, sauce",
+        "optionsFr": [
+          "Ragoût, sauce",
+          "Froid",
+          "Pâte de farine d'igname",
+          "Chaud"
+        ],
+        "explain": "\"Ọbẹ̀\" = Stew, soup.",
+        "explainFr": "« Ọbẹ̀ » = Ragoût, sauce."
+      },
+      {
+        "id": "yo-k4c7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is beautiful\" in Yoruba?",
+        "questionFr": "Comment dit-on « C'est beau » en yoruba ?",
+        "correctAnswer": "Ó lẹ́wà",
+        "options": [
+          "Tuntun",
+          "Àtijọ́",
+          "Àdìrẹ",
+          "Ó lẹ́wà"
+        ],
+        "explain": "\"Ó lẹ́wà\" = It is beautiful.",
+        "explainFr": "« Ó lẹ́wà » = C'est beau."
+      },
+      {
+        "id": "yo-k4c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big\" in Yoruba?",
+        "questionFr": "Comment dit-on « Grand » en yoruba ?",
+        "correctAnswer": "Ńlá",
+        "options": [
+          "Gèlè",
+          "Fìlà",
+          "Ńlá",
+          "Aṣọ"
+        ],
+        "explain": "\"Ńlá\" = Big.",
+        "explainFr": "« Ńlá » = Grand."
+      },
+      {
+        "id": "yo-k4c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Díẹ̀\" mean?",
+        "questionFr": "Que veut dire « Díẹ̀ » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "It's expensive",
+          "Heavy",
+          "A little",
+          "It's cheap"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "C'est cher",
+          "Lourd",
+          "Un peu",
+          "Ce n'est pas cher"
+        ],
+        "explain": "\"Díẹ̀\" = A little.",
+        "explainFr": "« Díẹ̀ » = Un peu."
+      },
+      {
+        "id": "yo-k4c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be good, nice\" in Yoruba?",
+        "questionFr": "Comment dit-on « Être bien, beau » en yoruba ?",
+        "correctAnswer": "Dára",
+        "options": [
+          "Aṣọ òkè",
+          "Ó lẹ́wà",
+          "Tuntun",
+          "Dára"
+        ],
+        "explain": "\"Dára\" = Be good, nice.",
+        "explainFr": "« Dára » = Être bien, beau."
+      },
+      {
+        "id": "yo-k4c7-m12",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Fi epo sábẹ́ bẹ́ǹṣì: ó wúwo.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Fi epo sábẹ́ bẹ́ǹṣì: ó wúwo. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the eggs under the bench",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice on the table"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets les œufs sous le banc",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sur la table"
+        ],
+        "explain": "The oil is heavy.",
+        "explainFr": "L'huile est lourde.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi epo sábẹ́ bẹ́ǹṣì: ó wúwo.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k4c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Yoruba?",
+        "questionFr": "Comment dit-on « Neuf » en yoruba ?",
+        "correctAnswer": "Tuntun",
+        "options": [
+          "Àdìrẹ",
+          "Ó lẹ́wà",
+          "Tuntun",
+          "Àtijọ́"
+        ],
+        "explain": "\"Tuntun\" = New.",
+        "explainFr": "« Tuntun » = Neuf."
+      },
+      {
+        "id": "yo-k4c7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Tuntun\" mean?",
+        "questionFr": "Que veut dire « Tuntun » ?",
+        "correctAnswer": "New",
+        "options": [
+          "New",
+          "It is beautiful",
+          "Hand-woven strip cloth",
+          "Be good, nice"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Neuf",
+          "C'est beau",
+          "Tissu tissé en bandes",
+          "Être bien, beau"
+        ],
+        "explain": "\"Tuntun\" = New.",
+        "explainFr": "« Tuntun » = Neuf."
+      },
+      {
+        "id": "yo-k4c7-m15",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ọbẹ̀ gbóná ti jinná. Gbé àwo wá.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ọbẹ̀ gbóná ti jinná. Gbé àwo wá. »",
+        "correctAnswer": "Bring the plates",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte les assiettes",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Dinner: bring the plates.",
+        "explainFr": "Le dîner : apporte les assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ọbẹ̀ gbóná ti jinná. Gbé àwo wá.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k4c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-tie\" in Yoruba?",
+        "questionFr": "Comment dit-on « Foulard de tête » en yoruba ?",
+        "correctAnswer": "Gèlè",
+        "options": [
+          "Aṣọ",
+          "Gèlè",
+          "Ńlá",
+          "Fìlà"
+        ],
+        "explain": "\"Gèlè\" = Head-tie.",
+        "explainFr": "« Gèlè » = Foulard de tête."
+      },
+      {
+        "id": "yo-k4c7-m17",
+        "type": "type-answer",
+        "question": "Type \"Stew, soup\" in Yoruba",
+        "questionFr": "Écris « Ragoût, sauce » en yoruba",
+        "correctAnswer": "Ọbẹ̀",
+        "explain": "\"Ọbẹ̀\" = Stew, soup.",
+        "explainFr": "« Ọbẹ̀ » = Ragoût, sauce."
+      },
+      {
+        "id": "yo-k4c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It's cheap\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ce n'est pas cher » en yoruba ?",
+        "correctAnswer": "Kò wọ́n",
+        "options": [
+          "Jù",
+          "Wúwo",
+          "Kò wọ́n",
+          "Fúyẹ́"
+        ],
+        "explain": "\"Kò wọ́n\" = it is not dear.",
+        "explainFr": "« Kò wọ́n » = ce n'est pas cher."
+      },
+      {
+        "id": "yo-k4c7-q20",
+        "type": "multiple-choice",
+        "question": "Ìyá Ṣọ́ọ̀bù: \"Ojú rẹ là!\" What does she mean?",
+        "questionFr": "Ìyá Ṣọ́ọ̀bù : « Ojú rẹ là ! » Que veut-elle dire ?",
+        "correctAnswer": "You notice everything",
+        "options": [
+          "You notice everything",
+          "Your eyes hurt",
+          "You are sleepy",
+          "You are lost"
+        ],
+        "correctAnswerFr": "Tu remarques tout",
+        "optionsFr": [
+          "Tu remarques tout",
+          "Tes yeux te font mal",
+          "Tu as sommeil",
+          "Tu es perdu"
+        ],
+        "explain": "\"Ojú rẹ là\" = your eyes are open: you are sharp.",
+        "explainFr": "« Ojú rẹ là » = tes yeux sont ouverts : tu es vif.",
+        "talk": {
+          "who": "ada",
+          "line": "Ojú rẹ là!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-4
   // <<< new course end
   // (old 'Basic Greetings', 'Please & Thank You', 'Apologies & Forgiveness', 'Welcome & Hospitality', 'Making Polite Requests'
   //  and 'Polite Speech Review' removed 12/11: the new stages 1-2 teach them; git history has them)

@@ -18,6 +18,8 @@ import YO_OBI from './art/yo_act_obi.json';
 import YO_SCHOOL from './art/yo_act_school.json';
 import YO_FOOD from './art/yo_act_food.json';
 import YO_KITCHEN from './art/yo_act_kitchen.json';
+import YO_SHOP from './art/yo_act_shop.json';
+import YO_CLOTH from './art/yo_act_cloth.json';
 
 export type Role = 'woman' | 'ugo' | 'elder' | 'obinna';
 export type SceneKey = 'obi' | 'food' | 'kitchen' | 'cloth' | 'shop' | 'school' | 'road' | 'ball';
@@ -93,7 +95,8 @@ export const IGBO_PACK: LangPack = {
 const YO_NUM: Record<number, string> = {
   1: 'kan', 2: 'méjì', 3: 'mẹ́ta', 4: 'mẹ́rin', 5: 'márùn-ún', 6: 'mẹ́fà', 7: 'méje', 8: 'mẹ́jọ', 9: 'mẹ́sàn-án', 10: 'mẹ́wàá',
   11: 'mọ́kànlá', 12: 'méjìlá', 13: 'mẹ́tàlá', 14: 'mẹ́rìnlá', 15: 'mẹ́ẹ̀ẹ́dógún', 16: 'mẹ́rìndínlógún', 17: 'mẹ́tàdínlógún',
-  18: 'méjìdínlógún', 19: 'mọ́kàndínlógún', 20: 'ogún', 30: 'ọgbọ̀n', 40: 'ogójì', 50: 'àádọ́ta', 100: 'ọgọ́rùn-ún',
+  18: 'méjìdínlógún', 19: 'mọ́kàndínlógún', 20: 'ogún', 30: 'ọgbọ̀n', 40: 'ogójì', 50: 'àádọ́ta',
+  60: 'ọgọ́ta', 70: 'àádọ́rin', 80: 'ọgọ́rin', 90: 'àádọ́rùn-ún', 100: 'ọgọ́rùn-ún',
 };
 export const yorubaNumber = (n: number) => YO_NUM[n] ?? String(n);
 
@@ -102,10 +105,14 @@ export const YORUBA_PACK: LangPack = {
   cast: { woman: 'Bísí', ugo: 'Túndé', elder: 'Olóyè Àjàyí', obinna: 'Kúnlé' },
   noPoses: ['obinna'],
   number: yorubaNumber,
-  // the palace veranda plays the Obi; scenes not built yet keep the Igbo layout until their Yoruba renders exist
-  scenes: { ...IGBO_PACK.scenes, obi: YO_OBI, school: YO_SCHOOL, food: YO_FOOD, kitchen: YO_KITCHEN },
+  // every scene is a Yoruba render of the Igbo layout (art/blender/yoruba_scene.py); the palace veranda plays the Obi
+  scenes: { ...IGBO_PACK.scenes, obi: YO_OBI, school: YO_SCHOOL, food: YO_FOOD, kitchen: YO_KITCHEN, shop: YO_SHOP, cloth: YO_CLOTH },
   alt: {
     obi: ['The veranda of the Ààfin (the king\'s palace)', 'La véranda de l\'Ààfin (le palais du roi)'],
+    food: ['A food stall (ìsọ̀ oúnjẹ) after school', 'Un étal de nourriture (ìsọ̀ oúnjẹ) après l\'école'],
+    kitchen: ["Màámi's kitchen (ilé ìdáná) with the fire", 'La cuisine de Màámi (ilé ìdáná) avec le feu'],
+    cloth: ['A cloth stall at the Ọjà market', 'Un étal de tissus au marché Ọjà'],
+    shop: ["Ìyá Ṣọ́ọ̀bù's corner shop", "La boutique d'Ìyá Ṣọ́ọ̀bù"],
   },
   body: { head: 'orí', eye: 'ojú', nose: 'imú', mouth: 'ẹnu', ear: 'etí', hand: 'ọwọ́', belly: 'ikùn', leg: 'ẹsẹ̀' },
   roadTags: { ahead: ['Ọjà', 'market', 'marché'], left: ['Ilé', 'home', 'maison'], right: ['Ilé-ìwé', 'school', 'école'] },

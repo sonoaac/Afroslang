@@ -8,6 +8,8 @@
 #     school  -> igbo_school.py    : pale yellow classroom, blue dado, green school bag
 #     food    -> igbo_foodstall.py : àdìrẹ indigo table cloth, blue + white umbrella
 #     kitchen -> igbo_kitchen.py   : Màámi's ilé ìdáná: zinc roof, laterite walls, ẹ̀fọ́ rírò in the pot, àmàlà on the tray
+#     shop    -> igbo_shop.py      : Ìyá Ṣọ́ọ̀bù's corner shop: pale blue walls, maroon band, green counter
+#     cloth   -> igbo_clothstall.py: Ọjà cloth stall: àdìrẹ indigo + aṣọ òkè woven cloths, red + white umbrella
 #
 # A patch = (old text, new text); every old text must be found, or the run stops (so a change in the Igbo script
 # can't silently drop a Yoruba patch).
@@ -75,6 +77,23 @@ for r in range(4):
          "THATCHD = mat('KZincEdge', '#6f777d', 0.4, metal=0.7)"),
         ("SOUP = mat('OfeOnugbu', '#3f5a1e', 0.3)", "SOUP = mat('EfoRiro', '#2f5a1a', 0.3)"),
         ("FUFU = mat('Fufu', '#f2ead6', 0.7)", "FUFU = mat('Amala', '#6e4b34', 0.7)"),
+    ]),
+    'shop': ('igbo_shop.py', [
+        ("WALL = noisy('ShopWall', '#e9d9a8', '#dccb96', scale=8, detail=3, rough=0.9)",
+         "WALL = noisy('ShopWall', '#cfe3ea', '#bfd6de', scale=8, detail=3, rough=0.9)"),
+        ("BAND = mat('ShopBand', '#2f7d5a', 0.7)", "BAND = mat('ShopBand', '#8a2a3a', 0.7)"),
+        ("COUNTER = noisy('CounterPaint', '#2f6fae', '#2a64a0', scale=18, rough=0.7)",
+         "COUNTER = noisy('CounterPaint', '#2f7a4a', '#286a40', scale=18, rough=0.7)"),
+    ]),
+    'cloth': ('igbo_clothstall.py', [
+        ("WAX1 = noisy('WaxA', '#d8401f', '#f2b020', scale=40, detail=2, rough=0.8)",
+         "WAX1 = noisy('AdireA', '#1d2f6b', '#8fa6d6', scale=40, detail=2, rough=0.8)"),
+        ("WAX2 = noisy('WaxB', '#1f8a4a', '#f0d040', scale=40, detail=2, rough=0.8)",
+         "WAX2 = stripes('AsoOke', ['#8a1c2c', '#d9a520', '#8a1c2c', '#f1ebdd'], scale=30)"),
+        ("WAX3 = noisy('WaxC', '#5a2a9a', '#20b0a0', scale=40, detail=2, rough=0.8)",
+         "WAX3 = noisy('AdireB', '#2c4590', '#d6e0f2', scale=28, detail=2, rough=0.8)"),
+        ("UMB = stripes('Umbrella', ['#2b6cd6', '#f4f4f0', '#2b6cd6', '#f4c430'], scale=1.3)",
+         "UMB = stripes('Umbrella', ['#c8302a', '#f4f4f0', '#c8302a', '#f4f4f0'], scale=1.3)"),
     ]),
 }
 
