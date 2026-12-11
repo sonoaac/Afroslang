@@ -49157,6 +49157,7796 @@ export const yorubaLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-6
+  // >>> stage-7 (art/lessons/yoruba_stage7.py)
+  {
+    "id": "yo-k7a-1",
+    "stageId": "yoruba-stage-7",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ọdún Egúngún: the festival",
+    "titleFr": "Ọdún Egúngún : la fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7a1-q1",
+        "type": "multiple-choice",
+        "question": "The whole town is out: \"Ọdún Egúngún dé!\" What has come?",
+        "questionFr": "Toute la ville est dehors : « Ọdún Egúngún dé ! » Qu'est-ce qui arrive ?",
+        "correctAnswer": "The masquerade festival",
+        "options": [
+          "The masquerade festival",
+          "The rainy season",
+          "The new school year",
+          "The market day"
+        ],
+        "correctAnswerFr": "La fête des masques",
+        "optionsFr": [
+          "La fête des masques",
+          "La saison des pluies",
+          "La rentrée",
+          "Le jour de marché"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ọdún Egúngún dé!",
+          "wave": true,
+          "reply": "Ẹ kú ọdún!"
+        }
+      },
+      {
+        "id": "yo-k7a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ọdún\" mean?",
+        "questionFr": "Que veut dire « Ọdún » ?",
+        "correctAnswer": "Festival; year",
+        "options": [
+          "Celebration",
+          "Festival; year",
+          "Cloth",
+          "Happy festival"
+        ],
+        "correctAnswerFr": "Fête ; année",
+        "optionsFr": [
+          "Célébration",
+          "Fête ; année",
+          "Tissu",
+          "Bonne fête"
+        ],
+        "explain": "\"Ọdún\" = festival, and also year.",
+        "explainFr": "« Ọdún » = fête, et aussi année."
+      },
+      {
+        "id": "yo-k7a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Egúngún\" mean?",
+        "questionFr": "Que veut dire « Egúngún » ?",
+        "correctAnswer": "Ancestor masquerade",
+        "options": [
+          "The ancestors",
+          "Cloth",
+          "Ancestor masquerade",
+          "Celebration"
+        ],
+        "correctAnswerFr": "Mascarade des ancêtres",
+        "optionsFr": [
+          "Les ancêtres",
+          "Tissu",
+          "Mascarade des ancêtres",
+          "Célébration"
+        ],
+        "explain": "\"Egúngún\" = masked dancers who bring the ancestors back among the living.",
+        "explainFr": "« Egúngún » = des danseurs masqués qui ramènent les ancêtres parmi les vivants."
+      },
+      {
+        "id": "yo-k7a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Àwọn baba ńlá\" mean?",
+        "questionFr": "Que veut dire « Àwọn baba ńlá » ?",
+        "correctAnswer": "The ancestors",
+        "options": [
+          "Happy festival",
+          "The ancestors",
+          "Celebration",
+          "Festival; year"
+        ],
+        "correctAnswerFr": "Les ancêtres",
+        "optionsFr": [
+          "Bonne fête",
+          "Les ancêtres",
+          "Célébration",
+          "Fête ; année"
+        ],
+        "explain": "\"Baba ńlá\" = great father: an ancestor.",
+        "explainFr": "« Baba ńlá » = grand père : un ancêtre."
+      },
+      {
+        "id": "yo-k7a1-q5",
+        "type": "multiple-choice",
+        "question": "Who do the Egúngún stand for?",
+        "questionFr": "Que représentent les Egúngún ?",
+        "correctAnswer": "The ancestors",
+        "options": [
+          "The ancestors",
+          "The king's guards",
+          "The traders",
+          "The children"
+        ],
+        "correctAnswerFr": "Les ancêtres",
+        "optionsFr": [
+          "Les ancêtres",
+          "Les gardes du roi",
+          "Les commerçants",
+          "Les enfants"
+        ],
+        "explain": "Under the layers of bright cloth, the Egúngún bring the spirits of the ancestors to visit the town.",
+        "explainFr": "Sous les couches de tissus, les Egúngún font revenir les esprits des ancêtres."
+      },
+      {
+        "id": "yo-k7a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ayẹyẹ\" mean?",
+        "questionFr": "Que veut dire « Ayẹyẹ » ?",
+        "correctAnswer": "Celebration",
+        "options": [
+          "Festival; year",
+          "The ancestors",
+          "Cloth",
+          "Celebration"
+        ],
+        "correctAnswerFr": "Célébration",
+        "optionsFr": [
+          "Fête ; année",
+          "Les ancêtres",
+          "Tissu",
+          "Célébration"
+        ],
+        "explain": "\"Ayẹyẹ\" = Celebration.",
+        "explainFr": "« Ayẹyẹ » = Célébration."
+      },
+      {
+        "id": "yo-k7a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ kú ọdún\" mean?",
+        "questionFr": "Que veut dire « Ẹ kú ọdún » ?",
+        "correctAnswer": "Happy festival",
+        "options": [
+          "Festival; year",
+          "Ancestor masquerade",
+          "Celebration",
+          "Happy festival"
+        ],
+        "correctAnswerFr": "Bonne fête",
+        "optionsFr": [
+          "Fête ; année",
+          "Mascarade des ancêtres",
+          "Célébration",
+          "Bonne fête"
+        ],
+        "explain": "\"Ẹ kú ọdún\" = Happy festival.",
+        "explainFr": "« Ẹ kú ọdún » = Bonne fête."
+      },
+      {
+        "id": "yo-k7a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Aṣọ\" mean?",
+        "questionFr": "Que veut dire « Aṣọ » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Happy festival",
+          "Cloth",
+          "Festival; year",
+          "Celebration"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Bonne fête",
+          "Tissu",
+          "Fête ; année",
+          "Célébration"
+        ],
+        "explain": "\"Aṣọ\" = Cloth.",
+        "explainFr": "« Aṣọ » = Tissu."
+      },
+      {
+        "id": "yo-k7a1-q9",
+        "type": "multiple-choice",
+        "question": "Everyone greets each other. What do they say?",
+        "questionFr": "Tout le monde se salue. Que dit-on ?",
+        "correctAnswer": "Ẹ kú ọdún o!",
+        "options": [
+          "Ẹ kú ọdún o!",
+          "Ẹ kú alẹ́ o!",
+          "Ó dàbọ̀ o!",
+          "Pẹ̀lẹ́ o!"
+        ],
+        "explain": "\"Ẹ kú ọdún\" = greetings for the festival.",
+        "explainFr": "« Ẹ kú ọdún » = salut pour la fête."
+      },
+      {
+        "id": "yo-k7a1-q10",
+        "type": "type-answer",
+        "question": "Type \"Ancestor masquerade\" in Yoruba",
+        "questionFr": "Écris « Mascarade des ancêtres » en yoruba",
+        "correctAnswer": "Egúngún",
+        "explain": "\"Egúngún\" = masked dancers who bring the ancestors back among the living.",
+        "explainFr": "« Egúngún » = des danseurs masqués qui ramènent les ancêtres parmi les vivants."
+      },
+      {
+        "id": "yo-k7a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Festival; year\" in Yoruba?",
+        "questionFr": "Comment dit-on « Fête ; année » en yoruba ?",
+        "correctAnswer": "Ọdún",
+        "options": [
+          "Aṣọ",
+          "Ẹ kú ọdún",
+          "Egúngún",
+          "Ọdún"
+        ],
+        "explain": "\"Ọdún\" = festival, and also year.",
+        "explainFr": "« Ọdún » = fête, et aussi année."
+      },
+      {
+        "id": "yo-k7a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Celebration\" in Yoruba?",
+        "questionFr": "Comment dit-on « Célébration » en yoruba ?",
+        "correctAnswer": "Ayẹyẹ",
+        "options": [
+          "Ayẹyẹ",
+          "Aṣọ",
+          "Ẹ kú ọdún",
+          "Egúngún"
+        ],
+        "explain": "\"Ayẹyẹ\" = Celebration.",
+        "explainFr": "« Ayẹyẹ » = Célébration."
+      },
+      {
+        "id": "yo-k7a1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Wá síbí, ká wo Egúngún!\"",
+        "questionFr": "Fais ce que dit Bísí : « Wá síbí, ká wo Egúngún! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Dance"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Danse"
+        ],
+        "explain": "\"Ká wo\" = let us watch.",
+        "explainFr": "« Ká wo » = regardons.",
+        "act": {
+          "scene": "obi",
+          "line": "Wá síbí, ká wo Egúngún!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k7a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy festival\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bonne fête » en yoruba ?",
+        "correctAnswer": "Ẹ kú ọdún",
+        "options": [
+          "Egúngún",
+          "Ẹ kú ọdún",
+          "Àwọn baba ńlá",
+          "Ayẹyẹ"
+        ],
+        "explain": "\"Ẹ kú ọdún\" = Happy festival.",
+        "explainFr": "« Ẹ kú ọdún » = Bonne fête."
+      },
+      {
+        "id": "yo-k7a1-q15",
+        "type": "type-answer",
+        "question": "Type \"The ancestors\" in Yoruba",
+        "questionFr": "Écris « Les ancêtres » en yoruba",
+        "correctAnswer": "Àwọn baba ńlá",
+        "explain": "\"Baba ńlá\" = great father: an ancestor.",
+        "explainFr": "« Baba ńlá » = grand père : un ancêtre."
+      },
+      {
+        "id": "yo-k7a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"The ancestors\" in Yoruba?",
+        "questionFr": "Comment dit-on « Les ancêtres » en yoruba ?",
+        "correctAnswer": "Àwọn baba ńlá",
+        "options": [
+          "Ayẹyẹ",
+          "Ọdún",
+          "Àwọn baba ńlá",
+          "Aṣọ"
+        ],
+        "explain": "\"Baba ńlá\" = great father: an ancestor.",
+        "explainFr": "« Baba ńlá » = grand père : un ancêtre."
+      },
+      {
+        "id": "yo-k7a1-q17",
+        "type": "multiple-choice",
+        "question": "The Egúngún wears many layers of...",
+        "questionFr": "L'Egúngún porte beaucoup de couches de...",
+        "correctAnswer": "Aṣọ",
+        "options": [
+          "Aṣọ",
+          "Iṣu",
+          "Omi",
+          "Ìwé"
+        ]
+      },
+      {
+        "id": "yo-k7a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tissu » en yoruba ?",
+        "correctAnswer": "Aṣọ",
+        "options": [
+          "Aṣọ",
+          "Egúngún",
+          "Ẹ kú ọdún",
+          "Àwọn baba ńlá"
+        ],
+        "explain": "\"Aṣọ\" = Cloth.",
+        "explainFr": "« Aṣọ » = Tissu."
+      },
+      {
+        "id": "yo-k7a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ancestor masquerade\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mascarade des ancêtres » en yoruba ?",
+        "correctAnswer": "Egúngún",
+        "options": [
+          "Àwọn baba ńlá",
+          "Egúngún",
+          "Ayẹyẹ",
+          "Ẹ kú ọdún"
+        ],
+        "explain": "\"Egúngún\" = masked dancers who bring the ancestors back among the living.",
+        "explainFr": "« Egúngún » = des danseurs masqués qui ramènent les ancêtres parmi les vivants."
+      },
+      {
+        "id": "yo-k7a1-q20",
+        "type": "type-answer",
+        "question": "Type \"Festival; year\" in Yoruba",
+        "questionFr": "Écris « Fête ; année » en yoruba",
+        "correctAnswer": "Ọdún",
+        "explain": "\"Ọdún\" = festival, and also year.",
+        "explainFr": "« Ọdún » = fête, et aussi année."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7a-2",
+    "stageId": "yoruba-stage-7",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Dùndún: the talking drum",
+    "titleFr": "Dùndún : le tambour parlant",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7a2-q1",
+        "type": "multiple-choice",
+        "question": "Kúnlé beats his drum and laughs: \"Ìlù ń sọ̀rọ̀!\" What does he mean?",
+        "questionFr": "Kúnlé bat son tambour et rit : « Ìlù ń sọ̀rọ̀ ! » Que veut-il dire ?",
+        "correctAnswer": "The drum is talking",
+        "options": [
+          "The drum is talking",
+          "The drum is broken",
+          "The drum is new",
+          "The drum is quiet"
+        ],
+        "correctAnswerFr": "Le tambour parle",
+        "optionsFr": [
+          "Le tambour parle",
+          "Le tambour est cassé",
+          "Le tambour est neuf",
+          "Le tambour se tait"
+        ],
+        "explain": "Because Yoruba is tonal, the dùndún can \"say\" words by copying their high and low tones.",
+        "explainFr": "Le yoruba étant tonal, le dùndún peut « dire » des mots en imitant leurs tons.",
+        "talk": {
+          "who": "obinna",
+          "line": "Ìlù ń sọ̀rọ̀!",
+          "wave": true,
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k7a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dùndún\" mean?",
+        "questionFr": "Que veut dire « Dùndún » ?",
+        "correctAnswer": "Talking drum",
+        "options": [
+          "Sing",
+          "The drum is talking",
+          "Talking drum",
+          "Song"
+        ],
+        "correctAnswerFr": "Tambour parlant",
+        "optionsFr": [
+          "Chanter",
+          "Le tambour parle",
+          "Tambour parlant",
+          "Chanson"
+        ],
+        "explain": "\"Dùndún\" = the hourglass talking drum: squeeze its strings and it copies the tones of Yoruba.",
+        "explainFr": "« Dùndún » = le tambour parlant en sablier : serre ses cordes et il imite les tons du yoruba."
+      },
+      {
+        "id": "yo-k7a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Onílù\" mean?",
+        "questionFr": "Que veut dire « Onílù » ?",
+        "correctAnswer": "Drummer",
+        "options": [
+          "Dance (the noun)",
+          "Sing",
+          "Drummer",
+          "Talking drum"
+        ],
+        "correctAnswerFr": "Tambourineur",
+        "optionsFr": [
+          "La danse",
+          "Chanter",
+          "Tambourineur",
+          "Tambour parlant"
+        ],
+        "explain": "\"Onílù\" = Drummer.",
+        "explainFr": "« Onílù » = Tambourineur."
+      },
+      {
+        "id": "yo-k7a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Dìde! Ẹ jẹ́ ká jó!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Dìde! Ẹ jẹ́ ká jó! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Stand up for the dance.",
+        "explainFr": "Lève-toi pour la danse.",
+        "act": {
+          "scene": "obi",
+          "line": "Dìde! Ẹ jẹ́ ká jó!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "yo-k7a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ìlù ń sọ̀rọ̀\" mean?",
+        "questionFr": "Que veut dire « Ìlù ń sọ̀rọ̀ » ?",
+        "correctAnswer": "The drum is talking",
+        "options": [
+          "Sing",
+          "Drummer",
+          "The drum is talking",
+          "Dance (the noun)"
+        ],
+        "correctAnswerFr": "Le tambour parle",
+        "optionsFr": [
+          "Chanter",
+          "Tambourineur",
+          "Le tambour parle",
+          "La danse"
+        ],
+        "explain": "\"Ìlù ń sọ̀rọ̀\" = The drum is talking.",
+        "explainFr": "« Ìlù ń sọ̀rọ̀ » = Le tambour parle."
+      },
+      {
+        "id": "yo-k7a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Orin\" mean?",
+        "questionFr": "Que veut dire « Orin » ?",
+        "correctAnswer": "Song",
+        "options": [
+          "Dance (the noun)",
+          "Talking drum",
+          "Song",
+          "Drummer"
+        ],
+        "correctAnswerFr": "Chanson",
+        "optionsFr": [
+          "La danse",
+          "Tambour parlant",
+          "Chanson",
+          "Tambourineur"
+        ],
+        "explain": "\"Orin\" = Song.",
+        "explainFr": "« Orin » = Chanson."
+      },
+      {
+        "id": "yo-k7a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Jó!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Jó! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Jó\" = dance!",
+        "explainFr": "« Jó » = danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Jó!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k7a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kọrin\" mean?",
+        "questionFr": "Que veut dire « Kọrin » ?",
+        "correctAnswer": "Sing",
+        "options": [
+          "Talking drum",
+          "Sing",
+          "Drummer",
+          "Song"
+        ],
+        "correctAnswerFr": "Chanter",
+        "optionsFr": [
+          "Tambour parlant",
+          "Chanter",
+          "Tambourineur",
+          "Chanson"
+        ],
+        "explain": "\"Kọrin\" = Sing.",
+        "explainFr": "« Kọrin » = Chanter."
+      },
+      {
+        "id": "yo-k7a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ijó\" mean?",
+        "questionFr": "Que veut dire « Ijó » ?",
+        "correctAnswer": "Dance (the noun)",
+        "options": [
+          "Song",
+          "The drum is talking",
+          "Dance (the noun)",
+          "Sing"
+        ],
+        "correctAnswerFr": "La danse",
+        "optionsFr": [
+          "Chanson",
+          "Le tambour parle",
+          "La danse",
+          "Chanter"
+        ],
+        "explain": "\"Ijó\" = Dance (the noun).",
+        "explainFr": "« Ijó » = La danse."
+      },
+      {
+        "id": "yo-k7a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Lọ sí apá ọ̀tún, kí o jó!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Lọ sí apá ọ̀tún, kí o jó! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance to the right.",
+        "explainFr": "Danse vers la droite.",
+        "act": {
+          "scene": "obi",
+          "line": "Lọ sí apá ọ̀tún, kí o jó!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k7a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"The drum is talking\" in Yoruba?",
+        "questionFr": "Comment dit-on « Le tambour parle » en yoruba ?",
+        "correctAnswer": "Ìlù ń sọ̀rọ̀",
+        "options": [
+          "Ijó",
+          "Onílù",
+          "Kọrin",
+          "Ìlù ń sọ̀rọ̀"
+        ],
+        "explain": "\"Ìlù ń sọ̀rọ̀\" = The drum is talking.",
+        "explainFr": "« Ìlù ń sọ̀rọ̀ » = Le tambour parle."
+      },
+      {
+        "id": "yo-k7a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Talking drum\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tambour parlant » en yoruba ?",
+        "correctAnswer": "Dùndún",
+        "options": [
+          "Ìlù ń sọ̀rọ̀",
+          "Ijó",
+          "Onílù",
+          "Dùndún"
+        ],
+        "explain": "\"Dùndún\" = the hourglass talking drum: squeeze its strings and it copies the tones of Yoruba.",
+        "explainFr": "« Dùndún » = le tambour parlant en sablier : serre ses cordes et il imite les tons du yoruba."
+      },
+      {
+        "id": "yo-k7a2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Lọ sí apá òsì!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Lọ sí apá òsì! »",
+        "correctAnswer": "Go left",
+        "options": [
+          "Sit down",
+          "Bring the kola",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte la kola",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Now the left.",
+        "explainFr": "Maintenant la gauche.",
+        "act": {
+          "scene": "obi",
+          "line": "Lọ sí apá òsì!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k7a2-q14",
+        "type": "type-answer",
+        "question": "Type \"Talking drum\" in Yoruba",
+        "questionFr": "Écris « Tambour parlant » en yoruba",
+        "correctAnswer": "Dùndún",
+        "explain": "\"Dùndún\" = the hourglass talking drum: squeeze its strings and it copies the tones of Yoruba.",
+        "explainFr": "« Dùndún » = le tambour parlant en sablier : serre ses cordes et il imite les tons du yoruba."
+      },
+      {
+        "id": "yo-k7a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drummer\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tambourineur » en yoruba ?",
+        "correctAnswer": "Onílù",
+        "options": [
+          "Ijó",
+          "Onílù",
+          "Dùndún",
+          "Kọrin"
+        ],
+        "explain": "\"Onílù\" = Drummer.",
+        "explainFr": "« Onílù » = Tambourineur."
+      },
+      {
+        "id": "yo-k7a2-q16",
+        "type": "multiple-choice",
+        "question": "Bísí sings along. Which word?",
+        "questionFr": "Bísí chante avec eux. Quel mot ?",
+        "correctAnswer": "Kọrin",
+        "options": [
+          "Kọrin",
+          "Sùn",
+          "Rà",
+          "Kà"
+        ]
+      },
+      {
+        "id": "yo-k7a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dance (the noun)\" in Yoruba?",
+        "questionFr": "Comment dit-on « La danse » en yoruba ?",
+        "correctAnswer": "Ijó",
+        "options": [
+          "Ijó",
+          "Orin",
+          "Ìlù ń sọ̀rọ̀",
+          "Onílù"
+        ],
+        "explain": "\"Ijó\" = Dance (the noun).",
+        "explainFr": "« Ijó » = La danse."
+      },
+      {
+        "id": "yo-k7a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Song\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chanson » en yoruba ?",
+        "correctAnswer": "Orin",
+        "options": [
+          "Dùndún",
+          "Ijó",
+          "Orin",
+          "Onílù"
+        ],
+        "explain": "\"Orin\" = Song.",
+        "explainFr": "« Orin » = Chanson."
+      },
+      {
+        "id": "yo-k7a2-q19",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Ó tó! Jókòó, kí o sinmi.\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Ó tó! Jókòó, kí o sinmi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Dance"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Danse"
+        ],
+        "explain": "\"Ó tó\" = that is enough. Sit and rest.",
+        "explainFr": "« Ó tó » = ça suffit. Assieds-toi et repose-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Ó tó! Jókòó, kí o sinmi.",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k7a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sing\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chanter » en yoruba ?",
+        "correctAnswer": "Kọrin",
+        "options": [
+          "Kọrin",
+          "Orin",
+          "Onílù",
+          "Ijó"
+        ],
+        "explain": "\"Kọrin\" = Sing.",
+        "explainFr": "« Kọrin » = Chanter."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7a-3",
+    "stageId": "yoruba-stage-7",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ẹ kú ọdún: festival wishes",
+    "titleFr": "Ẹ kú ọdún : les vœux de fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7a3-q1",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí blesses everyone: \"Ọdún á yabọ o!\" What do you answer?",
+        "questionFr": "Olóyè Àjàyí bénit tout le monde : « Ọdún á yabọ o ! » Que réponds-tu ?",
+        "correctAnswer": "Àṣẹ!",
+        "options": [
+          "Àṣẹ!",
+          "Rárá!",
+          "Kò sí!",
+          "Mo yó!"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ọdún á yabọ o!",
+          "wave": true,
+          "reply": "Àṣẹ!"
+        }
+      },
+      {
+        "id": "yo-k7a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ọdún á yabọ\" mean?",
+        "questionFr": "Que veut dire « Ọdún á yabọ » ?",
+        "correctAnswer": "May the festival go well",
+        "options": [
+          "Joy",
+          "May the festival go well",
+          "Next year",
+          "Well done for preparing"
+        ],
+        "correctAnswerFr": "Que la fête se passe bien",
+        "optionsFr": [
+          "Joie",
+          "Que la fête se passe bien",
+          "L'an prochain",
+          "Bravo pour les préparatifs"
+        ],
+        "explain": "\"Ọdún á yabọ\" = May the festival go well.",
+        "explainFr": "« Ọdún á yabọ » = Que la fête se passe bien."
+      },
+      {
+        "id": "yo-k7a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Àṣẹ\" mean?",
+        "questionFr": "Que veut dire « Àṣẹ » ?",
+        "correctAnswer": "So be it",
+        "options": [
+          "Peace",
+          "So be it",
+          "Well done for preparing",
+          "Joy"
+        ],
+        "correctAnswerFr": "Ainsi soit-il",
+        "optionsFr": [
+          "Paix",
+          "Ainsi soit-il",
+          "Bravo pour les préparatifs",
+          "Joie"
+        ],
+        "explain": "\"Àṣẹ\" = So be it.",
+        "explainFr": "« Àṣẹ » = Ainsi soit-il."
+      },
+      {
+        "id": "yo-k7a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ kú ìmúrasílẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ẹ kú ìmúrasílẹ̀ » ?",
+        "correctAnswer": "Well done for preparing",
+        "options": [
+          "Well done for preparing",
+          "May the festival go well",
+          "Joy",
+          "Next year"
+        ],
+        "correctAnswerFr": "Bravo pour les préparatifs",
+        "optionsFr": [
+          "Bravo pour les préparatifs",
+          "Que la fête se passe bien",
+          "Joie",
+          "L'an prochain"
+        ],
+        "explain": "\"Ẹ kú ìmúrasílẹ̀\" = Well done for preparing.",
+        "explainFr": "« Ẹ kú ìmúrasílẹ̀ » = Bravo pour les préparatifs."
+      },
+      {
+        "id": "yo-k7a3-q5",
+        "type": "multiple-choice",
+        "question": "Màámi cooked for three days. What do you tell her?",
+        "questionFr": "Màámi a cuisiné pendant trois jours. Que lui dis-tu ?",
+        "correctAnswer": "Ẹ kú ìmúrasílẹ̀, mà",
+        "options": [
+          "Ẹ kú ìmúrasílẹ̀, mà",
+          "Ẹ kú alẹ́, mà",
+          "Ìrìn àjò àlàáfíà, mà",
+          "Mo fẹ́ sùn, mà"
+        ]
+      },
+      {
+        "id": "yo-k7a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Àlàáfíà\" mean?",
+        "questionFr": "Que veut dire « Àlàáfíà » ?",
+        "correctAnswer": "Peace",
+        "options": [
+          "Joy",
+          "Well done for preparing",
+          "Peace",
+          "May the festival go well"
+        ],
+        "correctAnswerFr": "Paix",
+        "optionsFr": [
+          "Joie",
+          "Bravo pour les préparatifs",
+          "Paix",
+          "Que la fête se passe bien"
+        ],
+        "explain": "\"Àlàáfíà\" = Peace.",
+        "explainFr": "« Àlàáfíà » = Paix."
+      },
+      {
+        "id": "yo-k7a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ayọ̀\" mean?",
+        "questionFr": "Que veut dire « Ayọ̀ » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Next year",
+          "Well done for preparing",
+          "Peace",
+          "Joy"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "L'an prochain",
+          "Bravo pour les préparatifs",
+          "Paix",
+          "Joie"
+        ],
+        "explain": "\"Ayọ̀\" = Joy.",
+        "explainFr": "« Ayọ̀ » = Joie."
+      },
+      {
+        "id": "yo-k7a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ọdún tó ń bọ̀\" mean?",
+        "questionFr": "Que veut dire « Ọdún tó ń bọ̀ » ?",
+        "correctAnswer": "Next year",
+        "options": [
+          "May the festival go well",
+          "Next year",
+          "Joy",
+          "Peace"
+        ],
+        "correctAnswerFr": "L'an prochain",
+        "optionsFr": [
+          "Que la fête se passe bien",
+          "L'an prochain",
+          "Joie",
+          "Paix"
+        ],
+        "explain": "\"Tó ń bọ̀\" = that is coming.",
+        "explainFr": "« Tó ń bọ̀ » = qui vient."
+      },
+      {
+        "id": "yo-k7a3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Ẹ jọ̀ọ́, gbé obì wá fún àdúrà ọdún.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Ẹ jọ̀ọ́, gbé obì wá fún àdúrà ọdún. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Kola for the festival prayer.",
+        "explainFr": "La kola pour la prière de la fête.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jọ̀ọ́, gbé obì wá fún àdúrà ọdún.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k7a3-q10",
+        "type": "type-answer",
+        "question": "Type \"Well done for preparing\" in Yoruba",
+        "questionFr": "Écris « Bravo pour les préparatifs » en yoruba",
+        "correctAnswer": "Ẹ kú ìmúrasílẹ̀",
+        "explain": "\"Ẹ kú ìmúrasílẹ̀\" = Well done for preparing.",
+        "explainFr": "« Ẹ kú ìmúrasílẹ̀ » = Bravo pour les préparatifs."
+      },
+      {
+        "id": "yo-k7a3-q11",
+        "type": "type-answer",
+        "question": "Type \"So be it\" in Yoruba",
+        "questionFr": "Écris « Ainsi soit-il » en yoruba",
+        "correctAnswer": "Àṣẹ",
+        "explain": "\"Àṣẹ\" = So be it.",
+        "explainFr": "« Àṣẹ » = Ainsi soit-il."
+      },
+      {
+        "id": "yo-k7a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"May the festival go well\" in Yoruba?",
+        "questionFr": "Comment dit-on « Que la fête se passe bien » en yoruba ?",
+        "correctAnswer": "Ọdún á yabọ",
+        "options": [
+          "Àlàáfíà",
+          "Àṣẹ",
+          "Ẹ kú ìmúrasílẹ̀",
+          "Ọdún á yabọ"
+        ],
+        "explain": "\"Ọdún á yabọ\" = May the festival go well.",
+        "explainFr": "« Ọdún á yabọ » = Que la fête se passe bien."
+      },
+      {
+        "id": "yo-k7a3-q13",
+        "type": "multiple-choice",
+        "question": "The chief: \"A ó ṣe é ní ọdún tó ń bọ̀!\" What is he wishing?",
+        "questionFr": "Le chef : « A ó ṣe é ní ọdún tó ń bọ̀ ! » Que souhaite-t-il ?",
+        "correctAnswer": "To celebrate again next year",
+        "options": [
+          "To celebrate again next year",
+          "To stop the festival",
+          "To leave town",
+          "To sell the drum"
+        ],
+        "correctAnswerFr": "Fêter encore l'an prochain",
+        "optionsFr": [
+          "Fêter encore l'an prochain",
+          "Arrêter la fête",
+          "Quitter la ville",
+          "Vendre le tambour"
+        ]
+      },
+      {
+        "id": "yo-k7a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Next year\" in Yoruba?",
+        "questionFr": "Comment dit-on « L'an prochain » en yoruba ?",
+        "correctAnswer": "Ọdún tó ń bọ̀",
+        "options": [
+          "Àlàáfíà",
+          "Ọdún tó ń bọ̀",
+          "Ayọ̀",
+          "Ọdún á yabọ"
+        ],
+        "explain": "\"Tó ń bọ̀\" = that is coming.",
+        "explainFr": "« Tó ń bọ̀ » = qui vient."
+      },
+      {
+        "id": "yo-k7a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"So be it\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ainsi soit-il » en yoruba ?",
+        "correctAnswer": "Àṣẹ",
+        "options": [
+          "Àṣẹ",
+          "Ọdún á yabọ",
+          "Ọdún tó ń bọ̀",
+          "Ayọ̀"
+        ],
+        "explain": "\"Àṣẹ\" = So be it.",
+        "explainFr": "« Àṣẹ » = Ainsi soit-il."
+      },
+      {
+        "id": "yo-k7a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done for preparing\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bravo pour les préparatifs » en yoruba ?",
+        "correctAnswer": "Ẹ kú ìmúrasílẹ̀",
+        "options": [
+          "Àlàáfíà",
+          "Ẹ kú ìmúrasílẹ̀",
+          "Ọdún tó ń bọ̀",
+          "Ọdún á yabọ"
+        ],
+        "explain": "\"Ẹ kú ìmúrasílẹ̀\" = Well done for preparing.",
+        "explainFr": "« Ẹ kú ìmúrasílẹ̀ » = Bravo pour les préparatifs."
+      },
+      {
+        "id": "yo-k7a3-q17",
+        "type": "multiple-choice",
+        "question": "What is \"ayọ̀\"?",
+        "questionFr": "Que veut dire « ayọ̀ » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Joy",
+          "Peace",
+          "Food",
+          "A drum"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Joie",
+          "Paix",
+          "Nourriture",
+          "Un tambour"
+        ]
+      },
+      {
+        "id": "yo-k7a3-q18",
+        "type": "type-answer",
+        "question": "Type \"May the festival go well\" in Yoruba",
+        "questionFr": "Écris « Que la fête se passe bien » en yoruba",
+        "correctAnswer": "Ọdún á yabọ",
+        "explain": "\"Ọdún á yabọ\" = May the festival go well.",
+        "explainFr": "« Ọdún á yabọ » = Que la fête se passe bien."
+      },
+      {
+        "id": "yo-k7a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Peace\" in Yoruba?",
+        "questionFr": "Comment dit-on « Paix » en yoruba ?",
+        "correctAnswer": "Àlàáfíà",
+        "options": [
+          "Àlàáfíà",
+          "Ọdún á yabọ",
+          "Ẹ kú ìmúrasílẹ̀",
+          "Àṣẹ"
+        ],
+        "explain": "\"Àlàáfíà\" = Peace.",
+        "explainFr": "« Àlàáfíà » = Paix."
+      },
+      {
+        "id": "yo-k7a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Yoruba?",
+        "questionFr": "Comment dit-on « Joie » en yoruba ?",
+        "correctAnswer": "Ayọ̀",
+        "options": [
+          "Ọdún á yabọ",
+          "Ọdún tó ń bọ̀",
+          "Ẹ kú ìmúrasílẹ̀",
+          "Ayọ̀"
+        ],
+        "explain": "\"Ayọ̀\" = Joy.",
+        "explainFr": "« Ayọ̀ » = Joie."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7a-4",
+    "stageId": "yoruba-stage-7",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Àsè: the feast",
+    "titleFr": "Àsè : le festin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Àsè\" mean?",
+        "questionFr": "Que veut dire « Àsè » ?",
+        "correctAnswer": "Feast",
+        "options": [
+          "Family",
+          "Feast",
+          "Friend",
+          "Yam"
+        ],
+        "correctAnswerFr": "Festin",
+        "optionsFr": [
+          "Famille",
+          "Festin",
+          "Ami",
+          "Igname"
+        ],
+        "explain": "\"Àsè\" = Feast.",
+        "explainFr": "« Àsè » = Festin."
+      },
+      {
+        "id": "yo-k7a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Gbé iṣu wá fún àsè.\"",
+        "questionFr": "Fais ce que dit Túndé : « Gbé iṣu wá fún àsè. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Apporte l'igname"
+        ],
+        "explain": "Yams for the feast.",
+        "explainFr": "Des ignames pour le festin.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé iṣu wá fún àsè.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k7a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Iṣu\" mean?",
+        "questionFr": "Que veut dire « Iṣu » ?",
+        "correctAnswer": "Yam",
+        "options": [
+          "Gift",
+          "Yam",
+          "Family",
+          "Friend"
+        ],
+        "correctAnswerFr": "Igname",
+        "optionsFr": [
+          "Cadeau",
+          "Igname",
+          "Famille",
+          "Ami"
+        ],
+        "explain": "\"Iṣu\" = Yam.",
+        "explainFr": "« Iṣu » = Igname."
+      },
+      {
+        "id": "yo-k7a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹbí\" mean?",
+        "questionFr": "Que veut dire « Ẹbí » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Share",
+          "Yam",
+          "Friend",
+          "Family"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Partager",
+          "Igname",
+          "Ami",
+          "Famille"
+        ],
+        "explain": "\"Ẹbí\" = Family.",
+        "explainFr": "« Ẹbí » = Famille."
+      },
+      {
+        "id": "yo-k7a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀rẹ́\" mean?",
+        "questionFr": "Que veut dire « Ọ̀rẹ́ » ?",
+        "correctAnswer": "Friend",
+        "options": [
+          "Yam",
+          "Friend",
+          "Gift",
+          "Family"
+        ],
+        "correctAnswerFr": "Ami",
+        "optionsFr": [
+          "Igname",
+          "Ami",
+          "Cadeau",
+          "Famille"
+        ],
+        "explain": "\"Ọ̀rẹ́\" = Friend.",
+        "explainFr": "« Ọ̀rẹ́ » = Ami."
+      },
+      {
+        "id": "yo-k7a4-q6",
+        "type": "multiple-choice",
+        "question": "At the feast, Túndé shares with his friends. \"Ẹ jẹ́ ká pín ___.\"",
+        "questionFr": "Au festin, Túndé partage avec ses amis. « Ẹ jẹ́ ká pín ___. »",
+        "correctAnswer": "oúnjẹ",
+        "options": [
+          "oúnjẹ",
+          "ilẹ̀kùn",
+          "pátákó",
+          "ọkadà"
+        ]
+      },
+      {
+        "id": "yo-k7a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pín\" mean?",
+        "questionFr": "Que veut dire « Pín » ?",
+        "correctAnswer": "Share",
+        "options": [
+          "Feast",
+          "Share",
+          "Family",
+          "Friend"
+        ],
+        "correctAnswerFr": "Partager",
+        "optionsFr": [
+          "Festin",
+          "Partager",
+          "Famille",
+          "Ami"
+        ],
+        "explain": "\"Pín\" = Share.",
+        "explainFr": "« Pín » = Partager."
+      },
+      {
+        "id": "yo-k7a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀bùn\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀bùn » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Yam",
+          "Share",
+          "Friend",
+          "Gift"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Igname",
+          "Partager",
+          "Ami",
+          "Cadeau"
+        ],
+        "explain": "\"Ẹ̀bùn\" = Gift.",
+        "explainFr": "« Ẹ̀bùn » = Cadeau."
+      },
+      {
+        "id": "yo-k7a4-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share\" in Yoruba?",
+        "questionFr": "Comment dit-on « Partager » en yoruba ?",
+        "correctAnswer": "Pín",
+        "options": [
+          "Ẹbí",
+          "Àsè",
+          "Pín",
+          "Iṣu"
+        ],
+        "explain": "\"Pín\" = Share.",
+        "explainFr": "« Pín » = Partager."
+      },
+      {
+        "id": "yo-k7a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Gbà ẹ̀bùn yìí, ọ̀rẹ́ mi.\"",
+        "questionFr": "Fais ce que dit Túndé : « Gbà ẹ̀bùn yìí, ọ̀rẹ́ mi. »",
+        "correctAnswer": "Take the yam",
+        "options": [
+          "Bring water",
+          "Take the yam",
+          "Bring the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Prends l'igname",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Apporte l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Ẹ̀bùn\" = gift: take the yam he gives you.",
+        "explainFr": "« Ẹ̀bùn » = cadeau : prends l'igname qu'il te donne.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbà ẹ̀bùn yìí, ọ̀rẹ́ mi.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "yam"
+            ]
+          }
+        }
+      },
+      {
+        "id": "yo-k7a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friend\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ami » en yoruba ?",
+        "correctAnswer": "Ọ̀rẹ́",
+        "options": [
+          "Ẹ̀bùn",
+          "Pín",
+          "Ọ̀rẹ́",
+          "Àsè"
+        ],
+        "explain": "\"Ọ̀rẹ́\" = Friend.",
+        "explainFr": "« Ọ̀rẹ́ » = Ami."
+      },
+      {
+        "id": "yo-k7a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam\" in Yoruba?",
+        "questionFr": "Comment dit-on « Igname » en yoruba ?",
+        "correctAnswer": "Iṣu",
+        "options": [
+          "Àsè",
+          "Iṣu",
+          "Ọ̀rẹ́",
+          "Ẹbí"
+        ],
+        "explain": "\"Iṣu\" = Yam.",
+        "explainFr": "« Iṣu » = Igname."
+      },
+      {
+        "id": "yo-k7a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Feast\" in Yoruba?",
+        "questionFr": "Comment dit-on « Festin » en yoruba ?",
+        "correctAnswer": "Àsè",
+        "options": [
+          "Àsè",
+          "Ọ̀rẹ́",
+          "Ẹ̀bùn",
+          "Pín"
+        ],
+        "explain": "\"Àsè\" = Feast.",
+        "explainFr": "« Àsè » = Festin."
+      },
+      {
+        "id": "yo-k7a4-q14",
+        "type": "multiple-choice",
+        "question": "Who comes home for the festival?",
+        "questionFr": "Qui rentre pour la fête ?",
+        "correctAnswer": "The whole family",
+        "options": [
+          "The whole family",
+          "Nobody",
+          "Only the king",
+          "Only the drummers"
+        ],
+        "correctAnswerFr": "Toute la famille",
+        "optionsFr": [
+          "Toute la famille",
+          "Personne",
+          "Seulement le roi",
+          "Seulement les tambourineurs"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Gbogbo ẹbí wà níbí!",
+          "wave": true
+        }
+      },
+      {
+        "id": "yo-k7a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family\" in Yoruba?",
+        "questionFr": "Comment dit-on « Famille » en yoruba ?",
+        "correctAnswer": "Ẹbí",
+        "options": [
+          "Àsè",
+          "Ọ̀rẹ́",
+          "Ẹ̀bùn",
+          "Ẹbí"
+        ],
+        "explain": "\"Ẹbí\" = Family.",
+        "explainFr": "« Ẹbí » = Famille."
+      },
+      {
+        "id": "yo-k7a4-q16",
+        "type": "type-answer",
+        "question": "Type \"Yam\" in Yoruba",
+        "questionFr": "Écris « Igname » en yoruba",
+        "correctAnswer": "Iṣu",
+        "explain": "\"Iṣu\" = Yam.",
+        "explainFr": "« Iṣu » = Igname."
+      },
+      {
+        "id": "yo-k7a4-q17",
+        "type": "type-answer",
+        "question": "Type \"Family\" in Yoruba",
+        "questionFr": "Écris « Famille » en yoruba",
+        "correctAnswer": "Ẹbí",
+        "explain": "\"Ẹbí\" = Family.",
+        "explainFr": "« Ẹbí » = Famille."
+      },
+      {
+        "id": "yo-k7a4-q18",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Jókòó, ká jẹun pọ̀.\"",
+        "questionFr": "Fais ce que dit Bísí : « Jókòó, ká jẹun pọ̀. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Pọ̀\" = together.",
+        "explainFr": "« Pọ̀ » = ensemble.",
+        "act": {
+          "scene": "obi",
+          "line": "Jókòó, ká jẹun pọ̀.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k7a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cadeau » en yoruba ?",
+        "correctAnswer": "Ẹ̀bùn",
+        "options": [
+          "Ẹbí",
+          "Ẹ̀bùn",
+          "Iṣu",
+          "Àsè"
+        ],
+        "explain": "\"Ẹ̀bùn\" = Gift.",
+        "explainFr": "« Ẹ̀bùn » = Cadeau."
+      },
+      {
+        "id": "yo-k7a4-q20",
+        "type": "type-answer",
+        "question": "Type \"Feast\" in Yoruba",
+        "questionFr": "Écris « Festin » en yoruba",
+        "correctAnswer": "Àsè",
+        "explain": "\"Àsè\" = Feast.",
+        "explainFr": "« Àsè » = Festin."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7a-5",
+    "stageId": "yoruba-stage-7",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the festival chest",
+    "titleFr": "Révision : le coffre de la fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7a5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Ẹ jọ̀ọ́, gbé obì wá fún àdúrà ọdún.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Ẹ jọ̀ọ́, gbé obì wá fún àdúrà ọdún. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Kola for the festival prayer.",
+        "explainFr": "La kola pour la prière de la fête.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jọ̀ọ́, gbé obì wá fún àdúrà ọdún.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k7a5-q2",
+        "type": "multiple-choice",
+        "question": "Who do the Egúngún stand for?",
+        "questionFr": "Que représentent les Egúngún ?",
+        "correctAnswer": "The ancestors",
+        "options": [
+          "The ancestors",
+          "The king's guards",
+          "The traders",
+          "The children"
+        ],
+        "correctAnswerFr": "Les ancêtres",
+        "optionsFr": [
+          "Les ancêtres",
+          "Les gardes du roi",
+          "Les commerçants",
+          "Les enfants"
+        ],
+        "explain": "Under the layers of bright cloth, the Egúngún bring the spirits of the ancestors to visit the town.",
+        "explainFr": "Sous les couches de tissus, les Egúngún font revenir les esprits des ancêtres."
+      },
+      {
+        "id": "yo-k7a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Onílù\" mean?",
+        "questionFr": "Que veut dire « Onílù » ?",
+        "correctAnswer": "Drummer",
+        "options": [
+          "Dance (the noun)",
+          "Sing",
+          "Drummer",
+          "Talking drum"
+        ],
+        "correctAnswerFr": "Tambourineur",
+        "optionsFr": [
+          "La danse",
+          "Chanter",
+          "Tambourineur",
+          "Tambour parlant"
+        ],
+        "explain": "\"Onílù\" = Drummer.",
+        "explainFr": "« Onílù » = Tambourineur."
+      },
+      {
+        "id": "yo-k7a5-q4",
+        "type": "type-answer",
+        "question": "Type \"Yam\" in Yoruba",
+        "questionFr": "Écris « Igname » en yoruba",
+        "correctAnswer": "Iṣu",
+        "explain": "\"Iṣu\" = Yam.",
+        "explainFr": "« Iṣu » = Igname."
+      },
+      {
+        "id": "yo-k7a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Pín\" mean?",
+        "questionFr": "Que veut dire « Pín » ?",
+        "correctAnswer": "Share",
+        "options": [
+          "Feast",
+          "Share",
+          "Family",
+          "Friend"
+        ],
+        "correctAnswerFr": "Partager",
+        "optionsFr": [
+          "Festin",
+          "Partager",
+          "Famille",
+          "Ami"
+        ],
+        "explain": "\"Pín\" = Share.",
+        "explainFr": "« Pín » = Partager."
+      },
+      {
+        "id": "yo-k7a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dance (the noun)\" in Yoruba?",
+        "questionFr": "Comment dit-on « La danse » en yoruba ?",
+        "correctAnswer": "Ijó",
+        "options": [
+          "Ijó",
+          "Orin",
+          "Ìlù ń sọ̀rọ̀",
+          "Onílù"
+        ],
+        "explain": "\"Ijó\" = Dance (the noun).",
+        "explainFr": "« Ijó » = La danse."
+      },
+      {
+        "id": "yo-k7a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ kú ọdún\" mean?",
+        "questionFr": "Que veut dire « Ẹ kú ọdún » ?",
+        "correctAnswer": "Happy festival",
+        "options": [
+          "Festival; year",
+          "Ancestor masquerade",
+          "Celebration",
+          "Happy festival"
+        ],
+        "correctAnswerFr": "Bonne fête",
+        "optionsFr": [
+          "Fête ; année",
+          "Mascarade des ancêtres",
+          "Célébration",
+          "Bonne fête"
+        ],
+        "explain": "\"Ẹ kú ọdún\" = Happy festival.",
+        "explainFr": "« Ẹ kú ọdún » = Bonne fête."
+      },
+      {
+        "id": "yo-k7a5-q8",
+        "type": "multiple-choice",
+        "question": "The Egúngún wears many layers of...",
+        "questionFr": "L'Egúngún porte beaucoup de couches de...",
+        "correctAnswer": "Aṣọ",
+        "options": [
+          "Aṣọ",
+          "Iṣu",
+          "Omi",
+          "Ìwé"
+        ]
+      },
+      {
+        "id": "yo-k7a5-q9",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Dìde! Ẹ jẹ́ ká jó!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Dìde! Ẹ jẹ́ ká jó! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Stand up for the dance.",
+        "explainFr": "Lève-toi pour la danse.",
+        "act": {
+          "scene": "obi",
+          "line": "Dìde! Ẹ jẹ́ ká jó!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "yo-k7a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Àsè\" mean?",
+        "questionFr": "Que veut dire « Àsè » ?",
+        "correctAnswer": "Feast",
+        "options": [
+          "Family",
+          "Feast",
+          "Friend",
+          "Yam"
+        ],
+        "correctAnswerFr": "Festin",
+        "optionsFr": [
+          "Famille",
+          "Festin",
+          "Ami",
+          "Igname"
+        ],
+        "explain": "\"Àsè\" = Feast.",
+        "explainFr": "« Àsè » = Festin."
+      },
+      {
+        "id": "yo-k7a5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Wá síbí, ká wo Egúngún!\"",
+        "questionFr": "Fais ce que dit Bísí : « Wá síbí, ká wo Egúngún! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Dance"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Danse"
+        ],
+        "explain": "\"Ká wo\" = let us watch.",
+        "explainFr": "« Ká wo » = regardons.",
+        "act": {
+          "scene": "obi",
+          "line": "Wá síbí, ká wo Egúngún!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k7a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ọdún á yabọ\" mean?",
+        "questionFr": "Que veut dire « Ọdún á yabọ » ?",
+        "correctAnswer": "May the festival go well",
+        "options": [
+          "Joy",
+          "May the festival go well",
+          "Next year",
+          "Well done for preparing"
+        ],
+        "correctAnswerFr": "Que la fête se passe bien",
+        "optionsFr": [
+          "Joie",
+          "Que la fête se passe bien",
+          "L'an prochain",
+          "Bravo pour les préparatifs"
+        ],
+        "explain": "\"Ọdún á yabọ\" = May the festival go well.",
+        "explainFr": "« Ọdún á yabọ » = Que la fête se passe bien."
+      },
+      {
+        "id": "yo-k7a5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Gbé iṣu wá fún àsè.\"",
+        "questionFr": "Fais ce que dit Túndé : « Gbé iṣu wá fún àsè. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Apporte l'igname"
+        ],
+        "explain": "Yams for the feast.",
+        "explainFr": "Des ignames pour le festin.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé iṣu wá fún àsè.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k7a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"May the festival go well\" in Yoruba?",
+        "questionFr": "Comment dit-on « Que la fête se passe bien » en yoruba ?",
+        "correctAnswer": "Ọdún á yabọ",
+        "options": [
+          "Àlàáfíà",
+          "Àṣẹ",
+          "Ẹ kú ìmúrasílẹ̀",
+          "Ọdún á yabọ"
+        ],
+        "explain": "\"Ọdún á yabọ\" = May the festival go well.",
+        "explainFr": "« Ọdún á yabọ » = Que la fête se passe bien."
+      },
+      {
+        "id": "yo-k7a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cadeau » en yoruba ?",
+        "correctAnswer": "Ẹ̀bùn",
+        "options": [
+          "Ẹbí",
+          "Ẹ̀bùn",
+          "Iṣu",
+          "Àsè"
+        ],
+        "explain": "\"Ẹ̀bùn\" = Gift.",
+        "explainFr": "« Ẹ̀bùn » = Cadeau."
+      },
+      {
+        "id": "yo-k7a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Yoruba?",
+        "questionFr": "Comment dit-on « Joie » en yoruba ?",
+        "correctAnswer": "Ayọ̀",
+        "options": [
+          "Ọdún á yabọ",
+          "Ọdún tó ń bọ̀",
+          "Ẹ kú ìmúrasílẹ̀",
+          "Ayọ̀"
+        ],
+        "explain": "\"Ayọ̀\" = Joy.",
+        "explainFr": "« Ayọ̀ » = Joie."
+      },
+      {
+        "id": "yo-k7a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Dùndún\" mean?",
+        "questionFr": "Que veut dire « Dùndún » ?",
+        "correctAnswer": "Talking drum",
+        "options": [
+          "Sing",
+          "The drum is talking",
+          "Talking drum",
+          "Song"
+        ],
+        "correctAnswerFr": "Tambour parlant",
+        "optionsFr": [
+          "Chanter",
+          "Le tambour parle",
+          "Tambour parlant",
+          "Chanson"
+        ],
+        "explain": "\"Dùndún\" = the hourglass talking drum: squeeze its strings and it copies the tones of Yoruba.",
+        "explainFr": "« Dùndún » = le tambour parlant en sablier : serre ses cordes et il imite les tons du yoruba."
+      },
+      {
+        "id": "yo-k7a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sing\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chanter » en yoruba ?",
+        "correctAnswer": "Kọrin",
+        "options": [
+          "Kọrin",
+          "Orin",
+          "Onílù",
+          "Ijó"
+        ],
+        "explain": "\"Kọrin\" = Sing.",
+        "explainFr": "« Kọrin » = Chanter."
+      },
+      {
+        "id": "yo-k7a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Peace\" in Yoruba?",
+        "questionFr": "Comment dit-on « Paix » en yoruba ?",
+        "correctAnswer": "Àlàáfíà",
+        "options": [
+          "Àlàáfíà",
+          "Ọdún á yabọ",
+          "Ẹ kú ìmúrasílẹ̀",
+          "Àṣẹ"
+        ],
+        "explain": "\"Àlàáfíà\" = Peace.",
+        "explainFr": "« Àlàáfíà » = Paix."
+      },
+      {
+        "id": "yo-k7a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy festival\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bonne fête » en yoruba ?",
+        "correctAnswer": "Ẹ kú ọdún",
+        "options": [
+          "Egúngún",
+          "Ẹ kú ọdún",
+          "Àwọn baba ńlá",
+          "Ayẹyẹ"
+        ],
+        "explain": "\"Ẹ kú ọdún\" = Happy festival.",
+        "explainFr": "« Ẹ kú ọdún » = Bonne fête."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7a-6",
+    "stageId": "yoruba-stage-7",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ọjọ́ ọdún: festival day",
+    "titleFr": "Ọjọ́ ọdún : le jour de fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7a6-q1",
+        "type": "multiple-choice",
+        "question": "Festival morning. You greet Màámi:",
+        "questionFr": "Le matin de la fête. Tu salues Màámi :",
+        "correctAnswer": "Ẹ káàárọ̀, ẹ kú ọdún o!",
+        "options": [
+          "Ẹ káàárọ̀, ẹ kú ọdún o!",
+          "Ó dàárọ̀!",
+          "Ẹ kú alẹ́!",
+          "Ẹ dín in kù!"
+        ]
+      },
+      {
+        "id": "yo-k7a6-q2",
+        "type": "multiple-choice",
+        "question": "Bísí sings along. Which word?",
+        "questionFr": "Bísí chante avec eux. Quel mot ?",
+        "correctAnswer": "Kọrin",
+        "options": [
+          "Kọrin",
+          "Sùn",
+          "Rà",
+          "Kà"
+        ]
+      },
+      {
+        "id": "yo-k7a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Aṣọ\" mean?",
+        "questionFr": "Que veut dire « Aṣọ » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Happy festival",
+          "Cloth",
+          "Festival; year",
+          "Celebration"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Bonne fête",
+          "Tissu",
+          "Fête ; année",
+          "Célébration"
+        ],
+        "explain": "\"Aṣọ\" = Cloth.",
+        "explainFr": "« Aṣọ » = Tissu."
+      },
+      {
+        "id": "yo-k7a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Wá síbí, ọmọ mi. Ẹ kú ọdún!\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Wá síbí, ọmọ mi. Ẹ kú ọdún! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "The chief calls you.",
+        "explainFr": "Le chef t'appelle.",
+        "act": {
+          "scene": "obi",
+          "line": "Wá síbí, ọmọ mi. Ẹ kú ọdún!",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "yo-k7a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Àsè\" mean?",
+        "questionFr": "Que veut dire « Àsè » ?",
+        "correctAnswer": "Feast",
+        "options": [
+          "Family",
+          "Feast",
+          "Friend",
+          "Yam"
+        ],
+        "correctAnswerFr": "Festin",
+        "optionsFr": [
+          "Famille",
+          "Festin",
+          "Ami",
+          "Igname"
+        ],
+        "explain": "\"Àsè\" = Feast.",
+        "explainFr": "« Àsè » = Festin."
+      },
+      {
+        "id": "yo-k7a6-q6",
+        "type": "type-answer",
+        "question": "Type \"May the festival go well\" in Yoruba",
+        "questionFr": "Écris « Que la fête se passe bien » en yoruba",
+        "correctAnswer": "Ọdún á yabọ",
+        "explain": "\"Ọdún á yabọ\" = May the festival go well.",
+        "explainFr": "« Ọdún á yabọ » = Que la fête se passe bien."
+      },
+      {
+        "id": "yo-k7a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Gbé obì wá.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Gbé obì wá. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Kola for the prayer.",
+        "explainFr": "La kola pour la prière.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé obì wá.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k7a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Àṣẹ\" mean?",
+        "questionFr": "Que veut dire « Àṣẹ » ?",
+        "correctAnswer": "So be it",
+        "options": [
+          "Peace",
+          "So be it",
+          "Well done for preparing",
+          "Joy"
+        ],
+        "correctAnswerFr": "Ainsi soit-il",
+        "optionsFr": [
+          "Paix",
+          "Ainsi soit-il",
+          "Bravo pour les préparatifs",
+          "Joie"
+        ],
+        "explain": "\"Àṣẹ\" = So be it.",
+        "explainFr": "« Àṣẹ » = Ainsi soit-il."
+      },
+      {
+        "id": "yo-k7a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"May the festival go well\" in Yoruba?",
+        "questionFr": "Comment dit-on « Que la fête se passe bien » en yoruba ?",
+        "correctAnswer": "Ọdún á yabọ",
+        "options": [
+          "Àlàáfíà",
+          "Àṣẹ",
+          "Ẹ kú ìmúrasílẹ̀",
+          "Ọdún á yabọ"
+        ],
+        "explain": "\"Ọdún á yabọ\" = May the festival go well.",
+        "explainFr": "« Ọdún á yabọ » = Que la fête se passe bien."
+      },
+      {
+        "id": "yo-k7a6-q10",
+        "type": "multiple-choice",
+        "question": "The Egúngún come out! Bísí whispers \"Àwọn baba ńlá wa ni.\" Who are they?",
+        "questionFr": "Les Egúngún sortent ! Bísí chuchote « Àwọn baba ńlá wa ni. » Qui sont-ils ?",
+        "correctAnswer": "Our ancestors",
+        "options": [
+          "Our ancestors",
+          "Our teachers",
+          "The traders",
+          "The drummers"
+        ],
+        "correctAnswerFr": "Nos ancêtres",
+        "optionsFr": [
+          "Nos ancêtres",
+          "Nos enseignants",
+          "Les commerçants",
+          "Les tambourineurs"
+        ]
+      },
+      {
+        "id": "yo-k7a6-q11",
+        "type": "multiple-choice",
+        "question": "Who do the Egúngún stand for?",
+        "questionFr": "Que représentent les Egúngún ?",
+        "correctAnswer": "The ancestors",
+        "options": [
+          "The ancestors",
+          "The king's guards",
+          "The traders",
+          "The children"
+        ],
+        "correctAnswerFr": "Les ancêtres",
+        "optionsFr": [
+          "Les ancêtres",
+          "Les gardes du roi",
+          "Les commerçants",
+          "Les enfants"
+        ],
+        "explain": "Under the layers of bright cloth, the Egúngún bring the spirits of the ancestors to visit the town.",
+        "explainFr": "Sous les couches de tissus, les Egúngún font revenir les esprits des ancêtres."
+      },
+      {
+        "id": "yo-k7a6-q12",
+        "type": "type-answer",
+        "question": "Type \"Talking drum\" in Yoruba",
+        "questionFr": "Écris « Tambour parlant » en yoruba",
+        "correctAnswer": "Dùndún",
+        "explain": "\"Dùndún\" = the hourglass talking drum: squeeze its strings and it copies the tones of Yoruba.",
+        "explainFr": "« Dùndún » = le tambour parlant en sablier : serre ses cordes et il imite les tons du yoruba."
+      },
+      {
+        "id": "yo-k7a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Dìde! Ìlù ti bẹ̀rẹ̀!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Dìde! Ìlù ti bẹ̀rẹ̀! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Ti bẹ̀rẹ̀\" = has started.",
+        "explainFr": "« Ti bẹ̀rẹ̀ » = a commencé.",
+        "act": {
+          "scene": "obi",
+          "line": "Dìde! Ìlù ti bẹ̀rẹ̀!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "yo-k7a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"The ancestors\" in Yoruba?",
+        "questionFr": "Comment dit-on « Les ancêtres » en yoruba ?",
+        "correctAnswer": "Àwọn baba ńlá",
+        "options": [
+          "Ayẹyẹ",
+          "Ọdún",
+          "Àwọn baba ńlá",
+          "Aṣọ"
+        ],
+        "explain": "\"Baba ńlá\" = great father: an ancestor.",
+        "explainFr": "« Baba ńlá » = grand père : un ancêtre."
+      },
+      {
+        "id": "yo-k7a6-q15",
+        "type": "type-answer",
+        "question": "Type \"Feast\" in Yoruba",
+        "questionFr": "Écris « Festin » en yoruba",
+        "correctAnswer": "Àsè",
+        "explain": "\"Àsè\" = Feast.",
+        "explainFr": "« Àsè » = Festin."
+      },
+      {
+        "id": "yo-k7a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Jó!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Jó! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance with Kúnlé!",
+        "explainFr": "Danse avec Kúnlé !",
+        "act": {
+          "scene": "obi",
+          "line": "Jó!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k7a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Dùndún\" mean?",
+        "questionFr": "Que veut dire « Dùndún » ?",
+        "correctAnswer": "Talking drum",
+        "options": [
+          "Sing",
+          "The drum is talking",
+          "Talking drum",
+          "Song"
+        ],
+        "correctAnswerFr": "Tambour parlant",
+        "optionsFr": [
+          "Chanter",
+          "Le tambour parle",
+          "Tambour parlant",
+          "Chanson"
+        ],
+        "explain": "\"Dùndún\" = the hourglass talking drum: squeeze its strings and it copies the tones of Yoruba.",
+        "explainFr": "« Dùndún » = le tambour parlant en sablier : serre ses cordes et il imite les tons du yoruba."
+      },
+      {
+        "id": "yo-k7a6-q18",
+        "type": "type-answer",
+        "question": "Type \"Ancestor masquerade\" in Yoruba",
+        "questionFr": "Écris « Mascarade des ancêtres » en yoruba",
+        "correctAnswer": "Egúngún",
+        "explain": "\"Egúngún\" = masked dancers who bring the ancestors back among the living.",
+        "explainFr": "« Egúngún » = des danseurs masqués qui ramènent les ancêtres parmi les vivants."
+      },
+      {
+        "id": "yo-k7a6-q19",
+        "type": "multiple-choice",
+        "question": "Night: the chief says \"Ọdún á yabọ!\" You answer:",
+        "questionFr": "Le soir : le chef dit « Ọdún á yabọ ! » Tu réponds :",
+        "correctAnswer": "Àṣẹ!",
+        "options": [
+          "Àṣẹ!",
+          "Rárá!",
+          "Mo yó!",
+          "Kò sí!"
+        ]
+      },
+      {
+        "id": "yo-k7a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Egúngún\" mean?",
+        "questionFr": "Que veut dire « Egúngún » ?",
+        "correctAnswer": "Ancestor masquerade",
+        "options": [
+          "The ancestors",
+          "Cloth",
+          "Ancestor masquerade",
+          "Celebration"
+        ],
+        "correctAnswerFr": "Mascarade des ancêtres",
+        "optionsFr": [
+          "Les ancêtres",
+          "Tissu",
+          "Mascarade des ancêtres",
+          "Célébration"
+        ],
+        "explain": "\"Egúngún\" = masked dancers who bring the ancestors back among the living.",
+        "explainFr": "« Egúngún » = des danseurs masqués qui ramènent les ancêtres parmi les vivants."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7a-7",
+    "stageId": "yoruba-stage-7",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò ìkẹyìn: the final test",
+    "titleFr": "Ìdánwò ìkẹyìn : l'épreuve finale",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7a7-q1",
+        "type": "multiple-choice",
+        "question": "The festival test. Greet the town on festival day:",
+        "questionFr": "L'épreuve de la fête. Salue la ville le jour de fête :",
+        "correctAnswer": "Ẹ kú ọdún o!",
+        "options": [
+          "Ẹ kú ọdún o!",
+          "Ẹ kú alẹ́ o!",
+          "Pẹ̀lẹ́ o!",
+          "Ìrìn àjò àlàáfíà!"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ìdánwò ìkẹyìn ni!",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k7a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Àṣẹ\" mean?",
+        "questionFr": "Que veut dire « Àṣẹ » ?",
+        "correctAnswer": "So be it",
+        "options": [
+          "Peace",
+          "So be it",
+          "Well done for preparing",
+          "Joy"
+        ],
+        "correctAnswerFr": "Ainsi soit-il",
+        "optionsFr": [
+          "Paix",
+          "Ainsi soit-il",
+          "Bravo pour les préparatifs",
+          "Joie"
+        ],
+        "explain": "\"Àṣẹ\" = So be it.",
+        "explainFr": "« Àṣẹ » = Ainsi soit-il."
+      },
+      {
+        "id": "yo-k7a7-m2",
+        "type": "multiple-choice",
+        "question": "Who do the Egúngún stand for?",
+        "questionFr": "Que représentent les Egúngún ?",
+        "correctAnswer": "The ancestors",
+        "options": [
+          "The ancestors",
+          "The king's guards",
+          "The traders",
+          "The children"
+        ],
+        "correctAnswerFr": "Les ancêtres",
+        "optionsFr": [
+          "Les ancêtres",
+          "Les gardes du roi",
+          "Les commerçants",
+          "Les enfants"
+        ],
+        "explain": "Under the layers of bright cloth, the Egúngún bring the spirits of the ancestors to visit the town.",
+        "explainFr": "Sous les couches de tissus, les Egúngún font revenir les esprits des ancêtres."
+      },
+      {
+        "id": "yo-k7a7-m3",
+        "type": "multiple-choice",
+        "question": "At the feast, Túndé shares with his friends. \"Ẹ jẹ́ ká pín ___.\"",
+        "questionFr": "Au festin, Túndé partage avec ses amis. « Ẹ jẹ́ ká pín ___. »",
+        "correctAnswer": "oúnjẹ",
+        "options": [
+          "oúnjẹ",
+          "ilẹ̀kùn",
+          "pátákó",
+          "ọkadà"
+        ]
+      },
+      {
+        "id": "yo-k7a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share\" in Yoruba?",
+        "questionFr": "Comment dit-on « Partager » en yoruba ?",
+        "correctAnswer": "Pín",
+        "options": [
+          "Ẹbí",
+          "Àsè",
+          "Pín",
+          "Iṣu"
+        ],
+        "explain": "\"Pín\" = Share.",
+        "explainFr": "« Pín » = Partager."
+      },
+      {
+        "id": "yo-k7a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Dùndún\" mean?",
+        "questionFr": "Que veut dire « Dùndún » ?",
+        "correctAnswer": "Talking drum",
+        "options": [
+          "Sing",
+          "The drum is talking",
+          "Talking drum",
+          "Song"
+        ],
+        "correctAnswerFr": "Tambour parlant",
+        "optionsFr": [
+          "Chanter",
+          "Le tambour parle",
+          "Tambour parlant",
+          "Chanson"
+        ],
+        "explain": "\"Dùndún\" = the hourglass talking drum: squeeze its strings and it copies the tones of Yoruba.",
+        "explainFr": "« Dùndún » = le tambour parlant en sablier : serre ses cordes et il imite les tons du yoruba."
+      },
+      {
+        "id": "yo-k7a7-m6",
+        "type": "type-answer",
+        "question": "Type \"May the festival go well\" in Yoruba",
+        "questionFr": "Écris « Que la fête se passe bien » en yoruba",
+        "correctAnswer": "Ọdún á yabọ",
+        "explain": "\"Ọdún á yabọ\" = May the festival go well.",
+        "explainFr": "« Ọdún á yabọ » = Que la fête se passe bien."
+      },
+      {
+        "id": "yo-k7a7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Dìde! Ìlù ti bẹ̀rẹ̀!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Dìde! Ìlù ti bẹ̀rẹ̀! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Ti bẹ̀rẹ̀\" = has started.",
+        "explainFr": "« Ti bẹ̀rẹ̀ » = a commencé.",
+        "act": {
+          "scene": "obi",
+          "line": "Dìde! Ìlù ti bẹ̀rẹ̀!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "yo-k7a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Festival; year\" in Yoruba?",
+        "questionFr": "Comment dit-on « Fête ; année » en yoruba ?",
+        "correctAnswer": "Ọdún",
+        "options": [
+          "Aṣọ",
+          "Ẹ kú ọdún",
+          "Egúngún",
+          "Ọdún"
+        ],
+        "explain": "\"Ọdún\" = festival, and also year.",
+        "explainFr": "« Ọdún » = fête, et aussi année."
+      },
+      {
+        "id": "yo-k7a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sing\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chanter » en yoruba ?",
+        "correctAnswer": "Kọrin",
+        "options": [
+          "Kọrin",
+          "Orin",
+          "Onílù",
+          "Ijó"
+        ],
+        "explain": "\"Kọrin\" = Sing.",
+        "explainFr": "« Kọrin » = Chanter."
+      },
+      {
+        "id": "yo-k7a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam\" in Yoruba?",
+        "questionFr": "Comment dit-on « Igname » en yoruba ?",
+        "correctAnswer": "Iṣu",
+        "options": [
+          "Àsè",
+          "Iṣu",
+          "Ọ̀rẹ́",
+          "Ẹbí"
+        ],
+        "explain": "\"Iṣu\" = Yam.",
+        "explainFr": "« Iṣu » = Igname."
+      },
+      {
+        "id": "yo-k7a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family\" in Yoruba?",
+        "questionFr": "Comment dit-on « Famille » en yoruba ?",
+        "correctAnswer": "Ẹbí",
+        "options": [
+          "Àsè",
+          "Ọ̀rẹ́",
+          "Ẹ̀bùn",
+          "Ẹbí"
+        ],
+        "explain": "\"Ẹbí\" = Family.",
+        "explainFr": "« Ẹbí » = Famille."
+      },
+      {
+        "id": "yo-k7a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy festival\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bonne fête » en yoruba ?",
+        "correctAnswer": "Ẹ kú ọdún",
+        "options": [
+          "Egúngún",
+          "Ẹ kú ọdún",
+          "Àwọn baba ńlá",
+          "Ayẹyẹ"
+        ],
+        "explain": "\"Ẹ kú ọdún\" = Happy festival.",
+        "explainFr": "« Ẹ kú ọdún » = Bonne fête."
+      },
+      {
+        "id": "yo-k7a7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Ọdún tó ń bọ̀\" mean?",
+        "questionFr": "Que veut dire « Ọdún tó ń bọ̀ » ?",
+        "correctAnswer": "Next year",
+        "options": [
+          "May the festival go well",
+          "Next year",
+          "Joy",
+          "Peace"
+        ],
+        "correctAnswerFr": "L'an prochain",
+        "optionsFr": [
+          "Que la fête se passe bien",
+          "L'an prochain",
+          "Joie",
+          "Paix"
+        ],
+        "explain": "\"Tó ń bọ̀\" = that is coming.",
+        "explainFr": "« Tó ń bọ̀ » = qui vient."
+      },
+      {
+        "id": "yo-k7a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Ọdún\" mean?",
+        "questionFr": "Que veut dire « Ọdún » ?",
+        "correctAnswer": "Festival; year",
+        "options": [
+          "Celebration",
+          "Festival; year",
+          "Cloth",
+          "Happy festival"
+        ],
+        "correctAnswerFr": "Fête ; année",
+        "optionsFr": [
+          "Célébration",
+          "Fête ; année",
+          "Tissu",
+          "Bonne fête"
+        ],
+        "explain": "\"Ọdún\" = festival, and also year.",
+        "explainFr": "« Ọdún » = fête, et aussi année."
+      },
+      {
+        "id": "yo-k7a7-m15",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Wá síbí, ọmọ mi. Ẹ kú ọdún!\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Wá síbí, ọmọ mi. Ẹ kú ọdún! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "The chief calls you.",
+        "explainFr": "Le chef t'appelle.",
+        "act": {
+          "scene": "obi",
+          "line": "Wá síbí, ọmọ mi. Ẹ kú ọdún!",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "yo-k7a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Song\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chanson » en yoruba ?",
+        "correctAnswer": "Orin",
+        "options": [
+          "Dùndún",
+          "Ijó",
+          "Orin",
+          "Onílù"
+        ],
+        "explain": "\"Orin\" = Song.",
+        "explainFr": "« Orin » = Chanson."
+      },
+      {
+        "id": "yo-k7a7-m17",
+        "type": "multiple-choice",
+        "question": "Bísí sings along. Which word?",
+        "questionFr": "Bísí chante avec eux. Quel mot ?",
+        "correctAnswer": "Kọrin",
+        "options": [
+          "Kọrin",
+          "Sùn",
+          "Rà",
+          "Kà"
+        ]
+      },
+      {
+        "id": "yo-k7a7-m18",
+        "type": "multiple-choice",
+        "question": "Màámi cooked for three days. What do you tell her?",
+        "questionFr": "Màámi a cuisiné pendant trois jours. Que lui dis-tu ?",
+        "correctAnswer": "Ẹ kú ìmúrasílẹ̀, mà",
+        "options": [
+          "Ẹ kú ìmúrasílẹ̀, mà",
+          "Ẹ kú alẹ́, mà",
+          "Ìrìn àjò àlàáfíà, mà",
+          "Mo fẹ́ sùn, mà"
+        ]
+      },
+      {
+        "id": "yo-k7a7-q20",
+        "type": "multiple-choice",
+        "question": "The chief: \"Ọmọ Oòduà ni ọ́!\" What are you now?",
+        "questionFr": "Le chef : « Ọmọ Oòduà ni ọ́ ! » Que es-tu maintenant ?",
+        "correctAnswer": "A true child of the Yoruba",
+        "options": [
+          "A true child of the Yoruba",
+          "A visitor",
+          "A drummer",
+          "A trader"
+        ],
+        "correctAnswerFr": "Un vrai enfant des Yoruba",
+        "optionsFr": [
+          "Un vrai enfant des Yoruba",
+          "Un visiteur",
+          "Un tambourineur",
+          "Un commerçant"
+        ],
+        "explain": "\"Ọmọ Oòduà\" = a child of Odùduwà, the father of the Yoruba people. Your final title!",
+        "explainFr": "« Ọmọ Oòduà » = un enfant d'Odùduwà, le père du peuple yoruba. Ton titre final !",
+        "talk": {
+          "who": "elder",
+          "line": "Ọmọ Oòduà ni ọ́!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k7b-1",
+    "stageId": "yoruba-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Orúkọ: names that are sentences",
+    "titleFr": "Orúkọ : des prénoms qui sont des phrases",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7b1-q1",
+        "type": "multiple-choice",
+        "question": "Túndé explains his name: \"Babátúndé = baba tún dé.\" What does it mean?",
+        "questionFr": "Túndé explique son nom : « Babátúndé = baba tún dé. » Que veut-il dire ?",
+        "correctAnswer": "Father has come back",
+        "options": [
+          "Father has come back",
+          "The king is here",
+          "Joy forever",
+          "Thank God"
+        ],
+        "correctAnswerFr": "Le père est revenu",
+        "optionsFr": [
+          "Le père est revenu",
+          "Le roi est là",
+          "La joie pour toujours",
+          "Merci Dieu"
+        ],
+        "explain": "Yoruba names are little sentences: baba = father, tún = again, dé = arrive.",
+        "explainFr": "Les prénoms yoruba sont de petites phrases : baba = père, tún = de nouveau, dé = arriver.",
+        "talk": {
+          "who": "ugo",
+          "line": "Babátúndé ni orúkọ mi.",
+          "wave": true,
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k7b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Orúkọ\" mean?",
+        "questionFr": "Que veut dire « Orúkọ » ?",
+        "correctAnswer": "Name",
+        "options": [
+          "Name: father has come back",
+          "Name",
+          "Name: mother has come back",
+          "Name: thank God"
+        ],
+        "correctAnswerFr": "Nom",
+        "optionsFr": [
+          "Prénom : le père est revenu",
+          "Nom",
+          "Prénom : la mère est revenue",
+          "Prénom : merci Dieu"
+        ],
+        "explain": "\"Orúkọ\" = Name.",
+        "explainFr": "« Orúkọ » = Nom."
+      },
+      {
+        "id": "yo-k7b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Olúwaṣeun\" mean?",
+        "questionFr": "Que veut dire « Olúwaṣeun » ?",
+        "correctAnswer": "Name: thank God",
+        "options": [
+          "Name: joy forever",
+          "Name: thank God",
+          "Name: father has come back",
+          "Name: the crown meets joy"
+        ],
+        "correctAnswerFr": "Prénom : merci Dieu",
+        "optionsFr": [
+          "Prénom : la joie pour toujours",
+          "Prénom : merci Dieu",
+          "Prénom : le père est revenu",
+          "Prénom : la couronne rencontre la joie"
+        ],
+        "explain": "\"Olúwa ṣe é\" = God has done it: thanks!",
+        "explainFr": "« Olúwa ṣe é » = Dieu l'a fait : merci !"
+      },
+      {
+        "id": "yo-k7b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Babátúndé\" mean?",
+        "questionFr": "Que veut dire « Babátúndé » ?",
+        "correctAnswer": "Name: father has come back",
+        "options": [
+          "Name: the crown meets joy",
+          "Name: father has come back",
+          "Name: thank God",
+          "Name"
+        ],
+        "correctAnswerFr": "Prénom : le père est revenu",
+        "optionsFr": [
+          "Prénom : la couronne rencontre la joie",
+          "Prénom : le père est revenu",
+          "Prénom : merci Dieu",
+          "Nom"
+        ],
+        "explain": "Given to a boy born soon after a grandfather died.",
+        "explainFr": "Donné à un garçon né peu après la mort d'un grand-père."
+      },
+      {
+        "id": "yo-k7b1-q5",
+        "type": "multiple-choice",
+        "question": "A name with \"Adé\" in it often shows...",
+        "questionFr": "Un prénom avec « Adé » montre souvent...",
+        "correctAnswer": "A royal family",
+        "options": [
+          "A royal family",
+          "A trader family",
+          "A farming family",
+          "Twins"
+        ],
+        "correctAnswerFr": "Une famille royale",
+        "optionsFr": [
+          "Une famille royale",
+          "Une famille de commerçants",
+          "Une famille de fermiers",
+          "Des jumeaux"
+        ]
+      },
+      {
+        "id": "yo-k7b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ìyábọ̀\" mean?",
+        "questionFr": "Que veut dire « Ìyábọ̀ » ?",
+        "correctAnswer": "Name: mother has come back",
+        "options": [
+          "Name: father has come back",
+          "Name: thank God",
+          "Name: mother has come back",
+          "Name: joy forever"
+        ],
+        "correctAnswerFr": "Prénom : la mère est revenue",
+        "optionsFr": [
+          "Prénom : le père est revenu",
+          "Prénom : merci Dieu",
+          "Prénom : la mère est revenue",
+          "Prénom : la joie pour toujours"
+        ],
+        "explain": "\"Ìyábọ̀\" = Name: mother has come back.",
+        "explainFr": "« Ìyábọ̀ » = Prénom : la mère est revenue."
+      },
+      {
+        "id": "yo-k7b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Adébáyọ̀\" mean?",
+        "questionFr": "Que veut dire « Adébáyọ̀ » ?",
+        "correctAnswer": "Name: the crown meets joy",
+        "options": [
+          "Name: father has come back",
+          "Name: the crown meets joy",
+          "Name: mother has come back",
+          "Name: thank God"
+        ],
+        "correctAnswerFr": "Prénom : la couronne rencontre la joie",
+        "optionsFr": [
+          "Prénom : le père est revenu",
+          "Prénom : la couronne rencontre la joie",
+          "Prénom : la mère est revenue",
+          "Prénom : merci Dieu"
+        ],
+        "explain": "\"Adé\" = crown, a sign of a royal family.",
+        "explainFr": "« Adé » = couronne, signe d'une famille royale."
+      },
+      {
+        "id": "yo-k7b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Títílayọ̀\" mean?",
+        "questionFr": "Que veut dire « Títílayọ̀ » ?",
+        "correctAnswer": "Name: joy forever",
+        "options": [
+          "Name: father has come back",
+          "Name: mother has come back",
+          "Name: the crown meets joy",
+          "Name: joy forever"
+        ],
+        "correctAnswerFr": "Prénom : la joie pour toujours",
+        "optionsFr": [
+          "Prénom : le père est revenu",
+          "Prénom : la mère est revenue",
+          "Prénom : la couronne rencontre la joie",
+          "Prénom : la joie pour toujours"
+        ],
+        "explain": "\"Títílayọ̀\" = Name: joy forever.",
+        "explainFr": "« Títílayọ̀ » = Prénom : la joie pour toujours."
+      },
+      {
+        "id": "yo-k7b1-q9",
+        "type": "multiple-choice",
+        "question": "Which name means \"joy forever\"?",
+        "questionFr": "Quel prénom veut dire « la joie pour toujours » ?",
+        "correctAnswer": "Títílayọ̀",
+        "options": [
+          "Títílayọ̀",
+          "Ìyábọ̀",
+          "Olúwaṣeun",
+          "Babátúndé"
+        ]
+      },
+      {
+        "id": "yo-k7b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: father has come back\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : le père est revenu » en yoruba ?",
+        "correctAnswer": "Babátúndé",
+        "options": [
+          "Ìyábọ̀",
+          "Olúwaṣeun",
+          "Adébáyọ̀",
+          "Babátúndé"
+        ],
+        "explain": "Given to a boy born soon after a grandfather died.",
+        "explainFr": "Donné à un garçon né peu après la mort d'un grand-père."
+      },
+      {
+        "id": "yo-k7b1-q11",
+        "type": "type-answer",
+        "question": "Type \"Name: father has come back\" in Yoruba",
+        "questionFr": "Écris « Prénom : le père est revenu » en yoruba",
+        "correctAnswer": "Babátúndé",
+        "explain": "Given to a boy born soon after a grandfather died.",
+        "explainFr": "Donné à un garçon né peu après la mort d'un grand-père."
+      },
+      {
+        "id": "yo-k7b1-q12",
+        "type": "type-answer",
+        "question": "Type \"Name: mother has come back\" in Yoruba",
+        "questionFr": "Écris « Prénom : la mère est revenue » en yoruba",
+        "correctAnswer": "Ìyábọ̀",
+        "explain": "\"Ìyábọ̀\" = Name: mother has come back.",
+        "explainFr": "« Ìyábọ̀ » = Prénom : la mère est revenue."
+      },
+      {
+        "id": "yo-k7b1-q13",
+        "type": "multiple-choice",
+        "question": "Bísí asks you: \"Kí ni ìtumọ̀ orúkọ rẹ?\" What does she want?",
+        "questionFr": "Bísí te demande : « Kí ni ìtumọ̀ orúkọ rẹ ? » Que veut-elle ?",
+        "correctAnswer": "The meaning of your name",
+        "options": [
+          "The meaning of your name",
+          "Your age",
+          "Your town",
+          "Your food"
+        ],
+        "correctAnswerFr": "Le sens de ton prénom",
+        "optionsFr": [
+          "Le sens de ton prénom",
+          "Ton âge",
+          "Ta ville",
+          "Ton plat"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kí ni ìtumọ̀ orúkọ rẹ?"
+        }
+      },
+      {
+        "id": "yo-k7b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: joy forever\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : la joie pour toujours » en yoruba ?",
+        "correctAnswer": "Títílayọ̀",
+        "options": [
+          "Olúwaṣeun",
+          "Ìyábọ̀",
+          "Títílayọ̀",
+          "Babátúndé"
+        ],
+        "explain": "\"Títílayọ̀\" = Name: joy forever.",
+        "explainFr": "« Títílayọ̀ » = Prénom : la joie pour toujours."
+      },
+      {
+        "id": "yo-k7b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: mother has come back\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : la mère est revenue » en yoruba ?",
+        "correctAnswer": "Ìyábọ̀",
+        "options": [
+          "Títílayọ̀",
+          "Olúwaṣeun",
+          "Babátúndé",
+          "Ìyábọ̀"
+        ],
+        "explain": "\"Ìyábọ̀\" = Name: mother has come back.",
+        "explainFr": "« Ìyábọ̀ » = Prénom : la mère est revenue."
+      },
+      {
+        "id": "yo-k7b1-q16",
+        "type": "type-answer",
+        "question": "Type \"Name: thank God\" in Yoruba",
+        "questionFr": "Écris « Prénom : merci Dieu » en yoruba",
+        "correctAnswer": "Olúwaṣeun",
+        "explain": "\"Olúwa ṣe é\" = God has done it: thanks!",
+        "explainFr": "« Olúwa ṣe é » = Dieu l'a fait : merci !"
+      },
+      {
+        "id": "yo-k7b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: thank God\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : merci Dieu » en yoruba ?",
+        "correctAnswer": "Olúwaṣeun",
+        "options": [
+          "Ìyábọ̀",
+          "Adébáyọ̀",
+          "Olúwaṣeun",
+          "Orúkọ"
+        ],
+        "explain": "\"Olúwa ṣe é\" = God has done it: thanks!",
+        "explainFr": "« Olúwa ṣe é » = Dieu l'a fait : merci !"
+      },
+      {
+        "id": "yo-k7b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name\" in Yoruba?",
+        "questionFr": "Comment dit-on « Nom » en yoruba ?",
+        "correctAnswer": "Orúkọ",
+        "options": [
+          "Babátúndé",
+          "Ìyábọ̀",
+          "Orúkọ",
+          "Adébáyọ̀"
+        ],
+        "explain": "\"Orúkọ\" = Name.",
+        "explainFr": "« Orúkọ » = Nom."
+      },
+      {
+        "id": "yo-k7b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: the crown meets joy\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : la couronne rencontre la joie » en yoruba ?",
+        "correctAnswer": "Adébáyọ̀",
+        "options": [
+          "Adébáyọ̀",
+          "Ìyábọ̀",
+          "Babátúndé",
+          "Orúkọ"
+        ],
+        "explain": "\"Adé\" = crown, a sign of a royal family.",
+        "explainFr": "« Adé » = couronne, signe d'une famille royale."
+      },
+      {
+        "id": "yo-k7b1-q20",
+        "type": "type-answer",
+        "question": "Type \"Name\" in Yoruba",
+        "questionFr": "Écris « Nom » en yoruba",
+        "correctAnswer": "Orúkọ",
+        "explain": "\"Orúkọ\" = Name.",
+        "explainFr": "« Orúkọ » = Nom."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7b-2",
+    "stageId": "yoruba-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ìbejì: twin names",
+    "titleFr": "Ìbejì : les prénoms des jumeaux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7b2-q1",
+        "type": "multiple-choice",
+        "question": "Yoruba land has very many twins. What are twins called?",
+        "questionFr": "Le pays yoruba a beaucoup de jumeaux. Comment les appelle-t-on ?",
+        "correctAnswer": "Ìbejì",
+        "options": [
+          "Ìbejì",
+          "Ọmọdé",
+          "Ẹbí",
+          "Ọ̀rẹ́"
+        ]
+      },
+      {
+        "id": "yo-k7b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ìbejì\" mean?",
+        "questionFr": "Que veut dire « Ìbejì » ?",
+        "correctAnswer": "Twins",
+        "options": [
+          "Name: born feet first",
+          "Twins",
+          "Name: born to be cherished",
+          "Name: first twin"
+        ],
+        "correctAnswerFr": "Jumeaux",
+        "optionsFr": [
+          "Prénom : né par les pieds",
+          "Jumeaux",
+          "Prénom : née pour être choyée",
+          "Prénom : premier jumeau"
+        ],
+        "explain": "\"Ìbejì\" = Twins.",
+        "explainFr": "« Ìbejì » = Jumeaux."
+      },
+      {
+        "id": "yo-k7b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Táíwò\" mean?",
+        "questionFr": "Que veut dire « Táíwò » ?",
+        "correctAnswer": "Name: first twin",
+        "options": [
+          "Name: born to be cherished",
+          "Name: second twin",
+          "Name: first twin",
+          "Twins"
+        ],
+        "correctAnswerFr": "Prénom : premier jumeau",
+        "optionsFr": [
+          "Prénom : née pour être choyée",
+          "Prénom : second jumeau",
+          "Prénom : premier jumeau",
+          "Jumeaux"
+        ],
+        "explain": "\"Tọ́ ayé wò\" = taste the world: the first twin goes out to see if the world is good.",
+        "explainFr": "« Tọ́ ayé wò » = goûter le monde : le premier jumeau sort voir si le monde est bon."
+      },
+      {
+        "id": "yo-k7b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kẹ́hìndé\" mean?",
+        "questionFr": "Que veut dire « Kẹ́hìndé » ?",
+        "correctAnswer": "Name: second twin",
+        "options": [
+          "Name: second twin",
+          "Name: born feet first",
+          "Name: born after twins",
+          "Twins"
+        ],
+        "correctAnswerFr": "Prénom : second jumeau",
+        "optionsFr": [
+          "Prénom : second jumeau",
+          "Prénom : né par les pieds",
+          "Prénom : né après des jumeaux",
+          "Jumeaux"
+        ],
+        "explain": "\"Kẹ́hìndé\" = the one who came last; often seen as the elder!",
+        "explainFr": "« Kẹ́hìndé » = celui qui arrive en dernier ; souvent vu comme l'aîné !"
+      },
+      {
+        "id": "yo-k7b2-q5",
+        "type": "multiple-choice",
+        "question": "Which twin comes out first?",
+        "questionFr": "Quel jumeau naît en premier ?",
+        "correctAnswer": "Táíwò",
+        "options": [
+          "Táíwò",
+          "Kẹ́hìndé",
+          "Ìdòwú",
+          "Ìgè"
+        ]
+      },
+      {
+        "id": "yo-k7b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ìdòwú\" mean?",
+        "questionFr": "Que veut dire « Ìdòwú » ?",
+        "correctAnswer": "Name: born after twins",
+        "options": [
+          "Name: second twin",
+          "Name: born after twins",
+          "Twins",
+          "Name: first twin"
+        ],
+        "correctAnswerFr": "Prénom : né après des jumeaux",
+        "optionsFr": [
+          "Prénom : second jumeau",
+          "Prénom : né après des jumeaux",
+          "Jumeaux",
+          "Prénom : premier jumeau"
+        ],
+        "explain": "\"Ìdòwú\" = Name: born after twins.",
+        "explainFr": "« Ìdòwú » = Prénom : né après des jumeaux."
+      },
+      {
+        "id": "yo-k7b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Àbíkẹ́\" mean?",
+        "questionFr": "Que veut dire « Àbíkẹ́ » ?",
+        "correctAnswer": "Name: born to be cherished",
+        "options": [
+          "Name: first twin",
+          "Twins",
+          "Name: born to be cherished",
+          "Name: second twin"
+        ],
+        "correctAnswerFr": "Prénom : née pour être choyée",
+        "optionsFr": [
+          "Prénom : premier jumeau",
+          "Jumeaux",
+          "Prénom : née pour être choyée",
+          "Prénom : second jumeau"
+        ],
+        "explain": "\"Àbíkẹ́\" = Name: born to be cherished.",
+        "explainFr": "« Àbíkẹ́ » = Prénom : née pour être choyée."
+      },
+      {
+        "id": "yo-k7b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ìgè\" mean?",
+        "questionFr": "Que veut dire « Ìgè » ?",
+        "correctAnswer": "Name: born feet first",
+        "options": [
+          "Name: born feet first",
+          "Name: born to be cherished",
+          "Twins",
+          "Name: second twin"
+        ],
+        "correctAnswerFr": "Prénom : né par les pieds",
+        "optionsFr": [
+          "Prénom : né par les pieds",
+          "Prénom : née pour être choyée",
+          "Jumeaux",
+          "Prénom : second jumeau"
+        ],
+        "explain": "\"Ìgè\" = Name: born feet first.",
+        "explainFr": "« Ìgè » = Prénom : né par les pieds."
+      },
+      {
+        "id": "yo-k7b2-q9",
+        "type": "multiple-choice",
+        "question": "A baby born just after twins is called...",
+        "questionFr": "Un bébé né juste après des jumeaux s'appelle...",
+        "correctAnswer": "Ìdòwú",
+        "options": [
+          "Ìdòwú",
+          "Táíwò",
+          "Ìyábọ̀",
+          "Ìgè"
+        ]
+      },
+      {
+        "id": "yo-k7b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: second twin\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : second jumeau » en yoruba ?",
+        "correctAnswer": "Kẹ́hìndé",
+        "options": [
+          "Ìgè",
+          "Àbíkẹ́",
+          "Kẹ́hìndé",
+          "Táíwò"
+        ],
+        "explain": "\"Kẹ́hìndé\" = the one who came last; often seen as the elder!",
+        "explainFr": "« Kẹ́hìndé » = celui qui arrive en dernier ; souvent vu comme l'aîné !"
+      },
+      {
+        "id": "yo-k7b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: born after twins\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : né après des jumeaux » en yoruba ?",
+        "correctAnswer": "Ìdòwú",
+        "options": [
+          "Ìdòwú",
+          "Ìbejì",
+          "Ìgè",
+          "Àbíkẹ́"
+        ],
+        "explain": "\"Ìdòwú\" = Name: born after twins.",
+        "explainFr": "« Ìdòwú » = Prénom : né après des jumeaux."
+      },
+      {
+        "id": "yo-k7b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twins\" in Yoruba?",
+        "questionFr": "Comment dit-on « Jumeaux » en yoruba ?",
+        "correctAnswer": "Ìbejì",
+        "options": [
+          "Kẹ́hìndé",
+          "Ìbejì",
+          "Ìdòwú",
+          "Ìgè"
+        ],
+        "explain": "\"Ìbejì\" = Twins.",
+        "explainFr": "« Ìbejì » = Jumeaux."
+      },
+      {
+        "id": "yo-k7b2-q13",
+        "type": "multiple-choice",
+        "question": "These names (Táíwò, Ìgè...) come from...",
+        "questionFr": "Ces prénoms (Táíwò, Ìgè...) viennent de...",
+        "correctAnswer": "How the baby was born",
+        "options": [
+          "How the baby was born",
+          "The weather",
+          "The market price",
+          "The king's orders"
+        ],
+        "correctAnswerFr": "La façon dont le bébé est né",
+        "optionsFr": [
+          "La façon dont le bébé est né",
+          "La météo",
+          "Le prix au marché",
+          "Les ordres du roi"
+        ]
+      },
+      {
+        "id": "yo-k7b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: born to be cherished\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : née pour être choyée » en yoruba ?",
+        "correctAnswer": "Àbíkẹ́",
+        "options": [
+          "Kẹ́hìndé",
+          "Àbíkẹ́",
+          "Ìbejì",
+          "Ìgè"
+        ],
+        "explain": "\"Àbíkẹ́\" = Name: born to be cherished.",
+        "explainFr": "« Àbíkẹ́ » = Prénom : née pour être choyée."
+      },
+      {
+        "id": "yo-k7b2-q15",
+        "type": "type-answer",
+        "question": "Type \"Name: first twin\" in Yoruba",
+        "questionFr": "Écris « Prénom : premier jumeau » en yoruba",
+        "correctAnswer": "Táíwò",
+        "explain": "\"Tọ́ ayé wò\" = taste the world: the first twin goes out to see if the world is good.",
+        "explainFr": "« Tọ́ ayé wò » = goûter le monde : le premier jumeau sort voir si le monde est bon."
+      },
+      {
+        "id": "yo-k7b2-q16",
+        "type": "type-answer",
+        "question": "Type \"Twins\" in Yoruba",
+        "questionFr": "Écris « Jumeaux » en yoruba",
+        "correctAnswer": "Ìbejì",
+        "explain": "\"Ìbejì\" = Twins.",
+        "explainFr": "« Ìbejì » = Jumeaux."
+      },
+      {
+        "id": "yo-k7b2-q17",
+        "type": "multiple-choice",
+        "question": "Bísí's cousins are twins. The second one is...",
+        "questionFr": "Les cousins de Bísí sont jumeaux. Le second est...",
+        "correctAnswer": "Kẹ́hìndé",
+        "options": [
+          "Kẹ́hìndé",
+          "Táíwò",
+          "Ìdòwú",
+          "Àbíkẹ́"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Táíwò àti Kẹ́hìndé nìyí!",
+          "wave": true
+        }
+      },
+      {
+        "id": "yo-k7b2-q18",
+        "type": "type-answer",
+        "question": "Type \"Name: second twin\" in Yoruba",
+        "questionFr": "Écris « Prénom : second jumeau » en yoruba",
+        "correctAnswer": "Kẹ́hìndé",
+        "explain": "\"Kẹ́hìndé\" = the one who came last; often seen as the elder!",
+        "explainFr": "« Kẹ́hìndé » = celui qui arrive en dernier ; souvent vu comme l'aîné !"
+      },
+      {
+        "id": "yo-k7b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: first twin\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : premier jumeau » en yoruba ?",
+        "correctAnswer": "Táíwò",
+        "options": [
+          "Táíwò",
+          "Àbíkẹ́",
+          "Ìgè",
+          "Ìbejì"
+        ],
+        "explain": "\"Tọ́ ayé wò\" = taste the world: the first twin goes out to see if the world is good.",
+        "explainFr": "« Tọ́ ayé wò » = goûter le monde : le premier jumeau sort voir si le monde est bon."
+      },
+      {
+        "id": "yo-k7b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: born feet first\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : né par les pieds » en yoruba ?",
+        "correctAnswer": "Ìgè",
+        "options": [
+          "Ìbejì",
+          "Àbíkẹ́",
+          "Ìgè",
+          "Ìdòwú"
+        ],
+        "explain": "\"Ìgè\" = Name: born feet first.",
+        "explainFr": "« Ìgè » = Prénom : né par les pieds."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7b-3",
+    "stageId": "yoruba-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Oríkì: praise names",
+    "titleFr": "Oríkì : les noms de louange",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7b3-q1",
+        "type": "multiple-choice",
+        "question": "Màámi calls Bísí \"Àdùkẹ́ mi!\" What is she doing?",
+        "questionFr": "Màámi appelle Bísí « Àdùkẹ́ mi ! » Que fait-elle ?",
+        "correctAnswer": "Calling her by her praise name",
+        "options": [
+          "Calling her by her praise name",
+          "Scolding her",
+          "Selling her cloth",
+          "Counting"
+        ],
+        "correctAnswerFr": "Elle l'appelle par son nom de louange",
+        "optionsFr": [
+          "Elle l'appelle par son nom de louange",
+          "Elle la gronde",
+          "Elle vend son tissu",
+          "Elle compte"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Àdùkẹ́ mi!",
+          "wave": true,
+          "reply": "Mà!"
+        }
+      },
+      {
+        "id": "yo-k7b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Oríkì\" mean?",
+        "questionFr": "Que veut dire « Oríkì » ?",
+        "correctAnswer": "Praise name, praise poem",
+        "options": [
+          "Praise name, praise poem",
+          "Name: many want to care for her",
+          "Praise name: firstborn son",
+          "Praise"
+        ],
+        "correctAnswerFr": "Nom de louange",
+        "optionsFr": [
+          "Nom de louange",
+          "Prénom : beaucoup veulent la choyer",
+          "Prénom : fils aîné (louange)",
+          "Louer"
+        ],
+        "explain": "\"Oríkì\" = praise names and praise poems that tell who you are and where your family comes from.",
+        "explainFr": "« Oríkì » = noms et poèmes de louange qui disent qui tu es et d'où vient ta famille."
+      },
+      {
+        "id": "yo-k7b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Àkànkẹ́\" mean?",
+        "questionFr": "Que veut dire « Àkànkẹ́ » ?",
+        "correctAnswer": "Name: met and cherished",
+        "options": [
+          "Name: many want to care for her",
+          "Name: met and cherished",
+          "Family line, lineage",
+          "Praise name: firstborn son"
+        ],
+        "correctAnswerFr": "Prénom : rencontrée et choyée",
+        "optionsFr": [
+          "Prénom : beaucoup veulent la choyer",
+          "Prénom : rencontrée et choyée",
+          "Lignée",
+          "Prénom : fils aîné (louange)"
+        ],
+        "explain": "\"Àkànkẹ́\" = Name: met and cherished.",
+        "explainFr": "« Àkànkẹ́ » = Prénom : rencontrée et choyée."
+      },
+      {
+        "id": "yo-k7b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Àrẹ̀mú\" mean?",
+        "questionFr": "Que veut dire « Àrẹ̀mú » ?",
+        "correctAnswer": "Praise name: firstborn son",
+        "options": [
+          "Praise name: firstborn son",
+          "Name: met and cherished",
+          "Praise name, praise poem",
+          "Praise"
+        ],
+        "correctAnswerFr": "Prénom : fils aîné (louange)",
+        "optionsFr": [
+          "Prénom : fils aîné (louange)",
+          "Prénom : rencontrée et choyée",
+          "Nom de louange",
+          "Louer"
+        ],
+        "explain": "\"Àrẹ̀mú\" = Praise name: firstborn son.",
+        "explainFr": "« Àrẹ̀mú » = Prénom : fils aîné (louange)."
+      },
+      {
+        "id": "yo-k7b3-q5",
+        "type": "multiple-choice",
+        "question": "What is an oríkì?",
+        "questionFr": "Qu'est-ce qu'un oríkì ?",
+        "correctAnswer": "A praise name or poem",
+        "options": [
+          "A praise name or poem",
+          "A kind of stew",
+          "A drum",
+          "A market"
+        ],
+        "correctAnswerFr": "Un nom ou poème de louange",
+        "optionsFr": [
+          "Un nom ou poème de louange",
+          "Un ragoût",
+          "Un tambour",
+          "Un marché"
+        ]
+      },
+      {
+        "id": "yo-k7b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Àdùkẹ́\" mean?",
+        "questionFr": "Que veut dire « Àdùkẹ́ » ?",
+        "correctAnswer": "Name: many want to care for her",
+        "options": [
+          "Praise name: firstborn son",
+          "Name: many want to care for her",
+          "Name: met and cherished",
+          "Family line, lineage"
+        ],
+        "correctAnswerFr": "Prénom : beaucoup veulent la choyer",
+        "optionsFr": [
+          "Prénom : fils aîné (louange)",
+          "Prénom : beaucoup veulent la choyer",
+          "Prénom : rencontrée et choyée",
+          "Lignée"
+        ],
+        "explain": "\"Àdùkẹ́\" = Name: many want to care for her.",
+        "explainFr": "« Àdùkẹ́ » = Prénom : beaucoup veulent la choyer."
+      },
+      {
+        "id": "yo-k7b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yìn\" mean?",
+        "questionFr": "Que veut dire « Yìn » ?",
+        "correctAnswer": "Praise",
+        "options": [
+          "Name: many want to care for her",
+          "Praise",
+          "Name: met and cherished",
+          "Praise name, praise poem"
+        ],
+        "correctAnswerFr": "Louer",
+        "optionsFr": [
+          "Prénom : beaucoup veulent la choyer",
+          "Louer",
+          "Prénom : rencontrée et choyée",
+          "Nom de louange"
+        ],
+        "explain": "\"Yìn\" = Praise.",
+        "explainFr": "« Yìn » = Louer."
+      },
+      {
+        "id": "yo-k7b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ìdílé\" mean?",
+        "questionFr": "Que veut dire « Ìdílé » ?",
+        "correctAnswer": "Family line, lineage",
+        "options": [
+          "Name: many want to care for her",
+          "Family line, lineage",
+          "Praise",
+          "Name: met and cherished"
+        ],
+        "correctAnswerFr": "Lignée",
+        "optionsFr": [
+          "Prénom : beaucoup veulent la choyer",
+          "Lignée",
+          "Louer",
+          "Prénom : rencontrée et choyée"
+        ],
+        "explain": "\"Ìdílé\" = Family line, lineage.",
+        "explainFr": "« Ìdílé » = Lignée."
+      },
+      {
+        "id": "yo-k7b3-q9",
+        "type": "multiple-choice",
+        "question": "When the chief hears his oríkì sung, how does he feel?",
+        "questionFr": "Quand le chef entend chanter son oríkì, comment se sent-il ?",
+        "correctAnswer": "Proud and happy",
+        "options": [
+          "Proud and happy",
+          "Angry",
+          "Hungry",
+          "Sleepy"
+        ],
+        "correctAnswerFr": "Fier et heureux",
+        "optionsFr": [
+          "Fier et heureux",
+          "En colère",
+          "Affamé",
+          "Endormi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ẹ ṣé, ẹ ṣé!",
+          "wave": true
+        }
+      },
+      {
+        "id": "yo-k7b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Praise\" in Yoruba?",
+        "questionFr": "Comment dit-on « Louer » en yoruba ?",
+        "correctAnswer": "Yìn",
+        "options": [
+          "Àrẹ̀mú",
+          "Yìn",
+          "Oríkì",
+          "Ìdílé"
+        ],
+        "explain": "\"Yìn\" = Praise.",
+        "explainFr": "« Yìn » = Louer."
+      },
+      {
+        "id": "yo-k7b3-q11",
+        "type": "type-answer",
+        "question": "Type \"Praise name: firstborn son\" in Yoruba",
+        "questionFr": "Écris « Prénom : fils aîné (louange) » en yoruba",
+        "correctAnswer": "Àrẹ̀mú",
+        "explain": "\"Àrẹ̀mú\" = Praise name: firstborn son.",
+        "explainFr": "« Àrẹ̀mú » = Prénom : fils aîné (louange)."
+      },
+      {
+        "id": "yo-k7b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: met and cherished\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : rencontrée et choyée » en yoruba ?",
+        "correctAnswer": "Àkànkẹ́",
+        "options": [
+          "Yìn",
+          "Oríkì",
+          "Àrẹ̀mú",
+          "Àkànkẹ́"
+        ],
+        "explain": "\"Àkànkẹ́\" = Name: met and cherished.",
+        "explainFr": "« Àkànkẹ́ » = Prénom : rencontrée et choyée."
+      },
+      {
+        "id": "yo-k7b3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Wá síbí, Àrẹ̀mú mi!\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Wá síbí, Àrẹ̀mú mi! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "The chief calls his firstborn by his praise name.",
+        "explainFr": "Le chef appelle son aîné par son nom de louange.",
+        "act": {
+          "scene": "obi",
+          "line": "Wá síbí, Àrẹ̀mú mi!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k7b3-q14",
+        "type": "type-answer",
+        "question": "Type \"Praise name, praise poem\" in Yoruba",
+        "questionFr": "Écris « Nom de louange » en yoruba",
+        "correctAnswer": "Oríkì",
+        "explain": "\"Oríkì\" = praise names and praise poems that tell who you are and where your family comes from.",
+        "explainFr": "« Oríkì » = noms et poèmes de louange qui disent qui tu es et d'où vient ta famille."
+      },
+      {
+        "id": "yo-k7b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family line, lineage\" in Yoruba?",
+        "questionFr": "Comment dit-on « Lignée » en yoruba ?",
+        "correctAnswer": "Ìdílé",
+        "options": [
+          "Àdùkẹ́",
+          "Ìdílé",
+          "Yìn",
+          "Àkànkẹ́"
+        ],
+        "explain": "\"Ìdílé\" = Family line, lineage.",
+        "explainFr": "« Ìdílé » = Lignée."
+      },
+      {
+        "id": "yo-k7b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Praise name, praise poem\" in Yoruba?",
+        "questionFr": "Comment dit-on « Nom de louange » en yoruba ?",
+        "correctAnswer": "Oríkì",
+        "options": [
+          "Oríkì",
+          "Ìdílé",
+          "Àrẹ̀mú",
+          "Àkànkẹ́"
+        ],
+        "explain": "\"Oríkì\" = praise names and praise poems that tell who you are and where your family comes from.",
+        "explainFr": "« Oríkì » = noms et poèmes de louange qui disent qui tu es et d'où vient ta famille."
+      },
+      {
+        "id": "yo-k7b3-q17",
+        "type": "multiple-choice",
+        "question": "Which word means \"praise\"?",
+        "questionFr": "Quel mot veut dire « louer » ?",
+        "correctAnswer": "Yìn",
+        "options": [
+          "Yìn",
+          "Jó",
+          "Rà",
+          "Sùn"
+        ]
+      },
+      {
+        "id": "yo-k7b3-q18",
+        "type": "type-answer",
+        "question": "Type \"Name: met and cherished\" in Yoruba",
+        "questionFr": "Écris « Prénom : rencontrée et choyée » en yoruba",
+        "correctAnswer": "Àkànkẹ́",
+        "explain": "\"Àkànkẹ́\" = Name: met and cherished.",
+        "explainFr": "« Àkànkẹ́ » = Prénom : rencontrée et choyée."
+      },
+      {
+        "id": "yo-k7b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Praise name: firstborn son\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : fils aîné (louange) » en yoruba ?",
+        "correctAnswer": "Àrẹ̀mú",
+        "options": [
+          "Oríkì",
+          "Àdùkẹ́",
+          "Àkànkẹ́",
+          "Àrẹ̀mú"
+        ],
+        "explain": "\"Àrẹ̀mú\" = Praise name: firstborn son.",
+        "explainFr": "« Àrẹ̀mú » = Prénom : fils aîné (louange)."
+      },
+      {
+        "id": "yo-k7b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: many want to care for her\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : beaucoup veulent la choyer » en yoruba ?",
+        "correctAnswer": "Àdùkẹ́",
+        "options": [
+          "Àkànkẹ́",
+          "Ìdílé",
+          "Àrẹ̀mú",
+          "Àdùkẹ́"
+        ],
+        "explain": "\"Àdùkẹ́\" = Name: many want to care for her.",
+        "explainFr": "« Àdùkẹ́ » = Prénom : beaucoup veulent la choyer."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7b-4",
+    "stageId": "yoruba-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ìsọmọlórúkọ: the naming day",
+    "titleFr": "Ìsọmọlórúkọ : le baptême",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7b4-q1",
+        "type": "multiple-choice",
+        "question": "Bísí's aunt had a baby. What do you say to her?",
+        "questionFr": "La tante de Bísí a eu un bébé. Que lui dis-tu ?",
+        "correctAnswer": "Ẹ kú ọmọ tuntun!",
+        "options": [
+          "Ẹ kú ọmọ tuntun!",
+          "Ẹ kú ọjà!",
+          "Pẹ̀lẹ́!",
+          "Ẹ kú ọdún!"
+        ]
+      },
+      {
+        "id": "yo-k7b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ìsọmọlórúkọ\" mean?",
+        "questionFr": "Que veut dire « Ìsọmọlórúkọ » ?",
+        "correctAnswer": "Naming ceremony",
+        "options": [
+          "Salt",
+          "Naming ceremony",
+          "Honey",
+          "New baby"
+        ],
+        "correctAnswerFr": "Cérémonie du nom",
+        "optionsFr": [
+          "Sel",
+          "Cérémonie du nom",
+          "Miel",
+          "Nouveau bébé"
+        ],
+        "explain": "\"Ìsọmọlórúkọ\" = giving the child a name. Traditionally on the 7th to 9th day; today often the 8th.",
+        "explainFr": "« Ìsọmọlórúkọ » = donner un nom à l'enfant. Traditionnellement du 7e au 9e jour ; souvent le 8e aujourd'hui."
+      },
+      {
+        "id": "yo-k7b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ọmọ tuntun\" mean?",
+        "questionFr": "Que veut dire « Ọmọ tuntun » ?",
+        "correctAnswer": "New baby",
+        "options": [
+          "Blessing",
+          "Congratulations on the new baby",
+          "New baby",
+          "Honey"
+        ],
+        "correctAnswerFr": "Nouveau bébé",
+        "optionsFr": [
+          "Bénédiction",
+          "Félicitations pour le bébé",
+          "Nouveau bébé",
+          "Miel"
+        ],
+        "explain": "\"Ọmọ tuntun\" = New baby.",
+        "explainFr": "« Ọmọ tuntun » = Nouveau bébé."
+      },
+      {
+        "id": "yo-k7b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Oyin\" mean?",
+        "questionFr": "Que veut dire « Oyin » ?",
+        "correctAnswer": "Honey",
+        "options": [
+          "Naming ceremony",
+          "Congratulations on the new baby",
+          "New baby",
+          "Honey"
+        ],
+        "correctAnswerFr": "Miel",
+        "optionsFr": [
+          "Cérémonie du nom",
+          "Félicitations pour le bébé",
+          "Nouveau bébé",
+          "Miel"
+        ],
+        "explain": "Honey at the naming: may the child's life be sweet.",
+        "explainFr": "Le miel au baptême : que la vie de l'enfant soit douce."
+      },
+      {
+        "id": "yo-k7b4-q5",
+        "type": "multiple-choice",
+        "question": "At the naming, the baby tastes a little oyin. Why?",
+        "questionFr": "Au baptême, le bébé goûte un peu d'oyin. Pourquoi ?",
+        "correctAnswer": "So life will be sweet",
+        "options": [
+          "So life will be sweet",
+          "Because he is hungry",
+          "To make him sleep",
+          "For the photo"
+        ],
+        "correctAnswerFr": "Pour que la vie soit douce",
+        "optionsFr": [
+          "Pour que la vie soit douce",
+          "Parce qu'il a faim",
+          "Pour qu'il dorme",
+          "Pour la photo"
+        ]
+      },
+      {
+        "id": "yo-k7b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Iyọ̀\" mean?",
+        "questionFr": "Que veut dire « Iyọ̀ » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Naming ceremony",
+          "Honey",
+          "Salt",
+          "Congratulations on the new baby"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Cérémonie du nom",
+          "Miel",
+          "Sel",
+          "Félicitations pour le bébé"
+        ],
+        "explain": "\"Iyọ̀\" = Salt.",
+        "explainFr": "« Iyọ̀ » = Sel."
+      },
+      {
+        "id": "yo-k7b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ kú ọmọ tuntun\" mean?",
+        "questionFr": "Que veut dire « Ẹ kú ọmọ tuntun » ?",
+        "correctAnswer": "Congratulations on the new baby",
+        "options": [
+          "New baby",
+          "Congratulations on the new baby",
+          "Naming ceremony",
+          "Salt"
+        ],
+        "correctAnswerFr": "Félicitations pour le bébé",
+        "optionsFr": [
+          "Nouveau bébé",
+          "Félicitations pour le bébé",
+          "Cérémonie du nom",
+          "Sel"
+        ],
+        "explain": "\"Ẹ kú ọmọ tuntun\" = Congratulations on the new baby.",
+        "explainFr": "« Ẹ kú ọmọ tuntun » = Félicitations pour le bébé."
+      },
+      {
+        "id": "yo-k7b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ìbùkún\" mean?",
+        "questionFr": "Que veut dire « Ìbùkún » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Blessing",
+          "New baby",
+          "Honey",
+          "Naming ceremony"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Bénédiction",
+          "Nouveau bébé",
+          "Miel",
+          "Cérémonie du nom"
+        ],
+        "explain": "\"Ìbùkún\" = Blessing.",
+        "explainFr": "« Ìbùkún » = Bénédiction."
+      },
+      {
+        "id": "yo-k7b4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Gbé obì wá fún ìsọmọlórúkọ.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Gbé obì wá fún ìsọmọlórúkọ. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Kola is one of the naming-day things too.",
+        "explainFr": "La kola fait aussi partie du baptême.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé obì wá fún ìsọmọlórúkọ.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k7b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Naming ceremony\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cérémonie du nom » en yoruba ?",
+        "correctAnswer": "Ìsọmọlórúkọ",
+        "options": [
+          "Oyin",
+          "Ìbùkún",
+          "Ìsọmọlórúkọ",
+          "Ẹ kú ọmọ tuntun"
+        ],
+        "explain": "\"Ìsọmọlórúkọ\" = giving the child a name. Traditionally on the 7th to 9th day; today often the 8th.",
+        "explainFr": "« Ìsọmọlórúkọ » = donner un nom à l'enfant. Traditionnellement du 7e au 9e jour ; souvent le 8e aujourd'hui."
+      },
+      {
+        "id": "yo-k7b4-q11",
+        "type": "type-answer",
+        "question": "Type \"New baby\" in Yoruba",
+        "questionFr": "Écris « Nouveau bébé » en yoruba",
+        "correctAnswer": "Ọmọ tuntun",
+        "explain": "\"Ọmọ tuntun\" = New baby.",
+        "explainFr": "« Ọmọ tuntun » = Nouveau bébé."
+      },
+      {
+        "id": "yo-k7b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"New baby\" in Yoruba?",
+        "questionFr": "Comment dit-on « Nouveau bébé » en yoruba ?",
+        "correctAnswer": "Ọmọ tuntun",
+        "options": [
+          "Ọmọ tuntun",
+          "Ìbùkún",
+          "Oyin",
+          "Iyọ̀"
+        ],
+        "explain": "\"Ọmọ tuntun\" = New baby.",
+        "explainFr": "« Ọmọ tuntun » = Nouveau bébé."
+      },
+      {
+        "id": "yo-k7b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Gbé omi wá.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Gbé omi wá. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Water: may the child never thirst.",
+        "explainFr": "L'eau : que l'enfant n'ait jamais soif.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé omi wá.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k7b4-q14",
+        "type": "type-answer",
+        "question": "Type \"Naming ceremony\" in Yoruba",
+        "questionFr": "Écris « Cérémonie du nom » en yoruba",
+        "correctAnswer": "Ìsọmọlórúkọ",
+        "explain": "\"Ìsọmọlórúkọ\" = giving the child a name. Traditionally on the 7th to 9th day; today often the 8th.",
+        "explainFr": "« Ìsọmọlórúkọ » = donner un nom à l'enfant. Traditionnellement du 7e au 9e jour ; souvent le 8e aujourd'hui."
+      },
+      {
+        "id": "yo-k7b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Congratulations on the new baby\" in Yoruba?",
+        "questionFr": "Comment dit-on « Félicitations pour le bébé » en yoruba ?",
+        "correctAnswer": "Ẹ kú ọmọ tuntun",
+        "options": [
+          "Ọmọ tuntun",
+          "Oyin",
+          "Ìbùkún",
+          "Ẹ kú ọmọ tuntun"
+        ],
+        "explain": "\"Ẹ kú ọmọ tuntun\" = Congratulations on the new baby.",
+        "explainFr": "« Ẹ kú ọmọ tuntun » = Félicitations pour le bébé."
+      },
+      {
+        "id": "yo-k7b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Honey\" in Yoruba",
+        "questionFr": "Écris « Miel » en yoruba",
+        "correctAnswer": "Oyin",
+        "explain": "Honey at the naming: may the child's life be sweet.",
+        "explainFr": "Le miel au baptême : que la vie de l'enfant soit douce."
+      },
+      {
+        "id": "yo-k7b4-q17",
+        "type": "multiple-choice",
+        "question": "The chief names the baby and blesses her. Everyone answers...",
+        "questionFr": "Le chef nomme le bébé et le bénit. Tout le monde répond...",
+        "correctAnswer": "Àṣẹ!",
+        "options": [
+          "Àṣẹ!",
+          "Rárá!",
+          "Ó tán!",
+          "Mo yó!"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Orúkọ rẹ̀ ni Títílayọ̀!",
+          "wave": true,
+          "reply": "Àṣẹ!"
+        }
+      },
+      {
+        "id": "yo-k7b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sel » en yoruba ?",
+        "correctAnswer": "Iyọ̀",
+        "options": [
+          "Iyọ̀",
+          "Ẹ kú ọmọ tuntun",
+          "Ìbùkún",
+          "Ọmọ tuntun"
+        ],
+        "explain": "\"Iyọ̀\" = Salt.",
+        "explainFr": "« Iyọ̀ » = Sel."
+      },
+      {
+        "id": "yo-k7b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Honey\" in Yoruba?",
+        "questionFr": "Comment dit-on « Miel » en yoruba ?",
+        "correctAnswer": "Oyin",
+        "options": [
+          "Ìsọmọlórúkọ",
+          "Iyọ̀",
+          "Ìbùkún",
+          "Oyin"
+        ],
+        "explain": "Honey at the naming: may the child's life be sweet.",
+        "explainFr": "Le miel au baptême : que la vie de l'enfant soit douce."
+      },
+      {
+        "id": "yo-k7b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bénédiction » en yoruba ?",
+        "correctAnswer": "Ìbùkún",
+        "options": [
+          "Ọmọ tuntun",
+          "Iyọ̀",
+          "Ìbùkún",
+          "Ẹ kú ọmọ tuntun"
+        ],
+        "explain": "\"Ìbùkún\" = Blessing.",
+        "explainFr": "« Ìbùkún » = Bénédiction."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7b-5",
+    "stageId": "yoruba-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the names chest",
+    "titleFr": "Révision : le coffre des prénoms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7b5-q1",
+        "type": "multiple-choice",
+        "question": "What is an oríkì?",
+        "questionFr": "Qu'est-ce qu'un oríkì ?",
+        "correctAnswer": "A praise name or poem",
+        "options": [
+          "A praise name or poem",
+          "A kind of stew",
+          "A drum",
+          "A market"
+        ],
+        "correctAnswerFr": "Un nom ou poème de louange",
+        "optionsFr": [
+          "Un nom ou poème de louange",
+          "Un ragoût",
+          "Un tambour",
+          "Un marché"
+        ]
+      },
+      {
+        "id": "yo-k7b5-q2",
+        "type": "type-answer",
+        "question": "Type \"Naming ceremony\" in Yoruba",
+        "questionFr": "Écris « Cérémonie du nom » en yoruba",
+        "correctAnswer": "Ìsọmọlórúkọ",
+        "explain": "\"Ìsọmọlórúkọ\" = giving the child a name. Traditionally on the 7th to 9th day; today often the 8th.",
+        "explainFr": "« Ìsọmọlórúkọ » = donner un nom à l'enfant. Traditionnellement du 7e au 9e jour ; souvent le 8e aujourd'hui."
+      },
+      {
+        "id": "yo-k7b5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: born after twins\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : né après des jumeaux » en yoruba ?",
+        "correctAnswer": "Ìdòwú",
+        "options": [
+          "Ìdòwú",
+          "Ìbejì",
+          "Ìgè",
+          "Àbíkẹ́"
+        ],
+        "explain": "\"Ìdòwú\" = Name: born after twins.",
+        "explainFr": "« Ìdòwú » = Prénom : né après des jumeaux."
+      },
+      {
+        "id": "yo-k7b5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Praise name, praise poem\" in Yoruba?",
+        "questionFr": "Comment dit-on « Nom de louange » en yoruba ?",
+        "correctAnswer": "Oríkì",
+        "options": [
+          "Oríkì",
+          "Ìdílé",
+          "Àrẹ̀mú",
+          "Àkànkẹ́"
+        ],
+        "explain": "\"Oríkì\" = praise names and praise poems that tell who you are and where your family comes from.",
+        "explainFr": "« Oríkì » = noms et poèmes de louange qui disent qui tu es et d'où vient ta famille."
+      },
+      {
+        "id": "yo-k7b5-q5",
+        "type": "type-answer",
+        "question": "Type \"Name\" in Yoruba",
+        "questionFr": "Écris « Nom » en yoruba",
+        "correctAnswer": "Orúkọ",
+        "explain": "\"Orúkọ\" = Name.",
+        "explainFr": "« Orúkọ » = Nom."
+      },
+      {
+        "id": "yo-k7b5-q6",
+        "type": "multiple-choice",
+        "question": "A name with \"Adé\" in it often shows...",
+        "questionFr": "Un prénom avec « Adé » montre souvent...",
+        "correctAnswer": "A royal family",
+        "options": [
+          "A royal family",
+          "A trader family",
+          "A farming family",
+          "Twins"
+        ],
+        "correctAnswerFr": "Une famille royale",
+        "optionsFr": [
+          "Une famille royale",
+          "Une famille de commerçants",
+          "Une famille de fermiers",
+          "Des jumeaux"
+        ]
+      },
+      {
+        "id": "yo-k7b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Olúwaṣeun\" mean?",
+        "questionFr": "Que veut dire « Olúwaṣeun » ?",
+        "correctAnswer": "Name: thank God",
+        "options": [
+          "Name: joy forever",
+          "Name: thank God",
+          "Name: father has come back",
+          "Name: the crown meets joy"
+        ],
+        "correctAnswerFr": "Prénom : merci Dieu",
+        "optionsFr": [
+          "Prénom : la joie pour toujours",
+          "Prénom : merci Dieu",
+          "Prénom : le père est revenu",
+          "Prénom : la couronne rencontre la joie"
+        ],
+        "explain": "\"Olúwa ṣe é\" = God has done it: thanks!",
+        "explainFr": "« Olúwa ṣe é » = Dieu l'a fait : merci !"
+      },
+      {
+        "id": "yo-k7b5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Wá síbí, Àrẹ̀mú mi!\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Wá síbí, Àrẹ̀mú mi! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "The chief calls his firstborn by his praise name.",
+        "explainFr": "Le chef appelle son aîné par son nom de louange.",
+        "act": {
+          "scene": "obi",
+          "line": "Wá síbí, Àrẹ̀mú mi!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k7b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ìbejì\" mean?",
+        "questionFr": "Que veut dire « Ìbejì » ?",
+        "correctAnswer": "Twins",
+        "options": [
+          "Name: born feet first",
+          "Twins",
+          "Name: born to be cherished",
+          "Name: first twin"
+        ],
+        "correctAnswerFr": "Jumeaux",
+        "optionsFr": [
+          "Prénom : né par les pieds",
+          "Jumeaux",
+          "Prénom : née pour être choyée",
+          "Prénom : premier jumeau"
+        ],
+        "explain": "\"Ìbejì\" = Twins.",
+        "explainFr": "« Ìbejì » = Jumeaux."
+      },
+      {
+        "id": "yo-k7b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ìdòwú\" mean?",
+        "questionFr": "Que veut dire « Ìdòwú » ?",
+        "correctAnswer": "Name: born after twins",
+        "options": [
+          "Name: second twin",
+          "Name: born after twins",
+          "Twins",
+          "Name: first twin"
+        ],
+        "correctAnswerFr": "Prénom : né après des jumeaux",
+        "optionsFr": [
+          "Prénom : second jumeau",
+          "Prénom : né après des jumeaux",
+          "Jumeaux",
+          "Prénom : premier jumeau"
+        ],
+        "explain": "\"Ìdòwú\" = Name: born after twins.",
+        "explainFr": "« Ìdòwú » = Prénom : né après des jumeaux."
+      },
+      {
+        "id": "yo-k7b5-q11",
+        "type": "type-answer",
+        "question": "Type \"Honey\" in Yoruba",
+        "questionFr": "Écris « Miel » en yoruba",
+        "correctAnswer": "Oyin",
+        "explain": "Honey at the naming: may the child's life be sweet.",
+        "explainFr": "Le miel au baptême : que la vie de l'enfant soit douce."
+      },
+      {
+        "id": "yo-k7b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Àdùkẹ́\" mean?",
+        "questionFr": "Que veut dire « Àdùkẹ́ » ?",
+        "correctAnswer": "Name: many want to care for her",
+        "options": [
+          "Praise name: firstborn son",
+          "Name: many want to care for her",
+          "Name: met and cherished",
+          "Family line, lineage"
+        ],
+        "correctAnswerFr": "Prénom : beaucoup veulent la choyer",
+        "optionsFr": [
+          "Prénom : fils aîné (louange)",
+          "Prénom : beaucoup veulent la choyer",
+          "Prénom : rencontrée et choyée",
+          "Lignée"
+        ],
+        "explain": "\"Àdùkẹ́\" = Name: many want to care for her.",
+        "explainFr": "« Àdùkẹ́ » = Prénom : beaucoup veulent la choyer."
+      },
+      {
+        "id": "yo-k7b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: first twin\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : premier jumeau » en yoruba ?",
+        "correctAnswer": "Táíwò",
+        "options": [
+          "Táíwò",
+          "Àbíkẹ́",
+          "Ìgè",
+          "Ìbejì"
+        ],
+        "explain": "\"Tọ́ ayé wò\" = taste the world: the first twin goes out to see if the world is good.",
+        "explainFr": "« Tọ́ ayé wò » = goûter le monde : le premier jumeau sort voir si le monde est bon."
+      },
+      {
+        "id": "yo-k7b5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Gbé omi wá.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Gbé omi wá. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Water: may the child never thirst.",
+        "explainFr": "L'eau : que l'enfant n'ait jamais soif.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé omi wá.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k7b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name\" in Yoruba?",
+        "questionFr": "Comment dit-on « Nom » en yoruba ?",
+        "correctAnswer": "Orúkọ",
+        "options": [
+          "Babátúndé",
+          "Ìyábọ̀",
+          "Orúkọ",
+          "Adébáyọ̀"
+        ],
+        "explain": "\"Orúkọ\" = Name.",
+        "explainFr": "« Orúkọ » = Nom."
+      },
+      {
+        "id": "yo-k7b5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Àrẹ̀mú\" mean?",
+        "questionFr": "Que veut dire « Àrẹ̀mú » ?",
+        "correctAnswer": "Praise name: firstborn son",
+        "options": [
+          "Praise name: firstborn son",
+          "Name: met and cherished",
+          "Praise name, praise poem",
+          "Praise"
+        ],
+        "correctAnswerFr": "Prénom : fils aîné (louange)",
+        "optionsFr": [
+          "Prénom : fils aîné (louange)",
+          "Prénom : rencontrée et choyée",
+          "Nom de louange",
+          "Louer"
+        ],
+        "explain": "\"Àrẹ̀mú\" = Praise name: firstborn son.",
+        "explainFr": "« Àrẹ̀mú » = Prénom : fils aîné (louange)."
+      },
+      {
+        "id": "yo-k7b5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Àbíkẹ́\" mean?",
+        "questionFr": "Que veut dire « Àbíkẹ́ » ?",
+        "correctAnswer": "Name: born to be cherished",
+        "options": [
+          "Name: first twin",
+          "Twins",
+          "Name: born to be cherished",
+          "Name: second twin"
+        ],
+        "correctAnswerFr": "Prénom : née pour être choyée",
+        "optionsFr": [
+          "Prénom : premier jumeau",
+          "Jumeaux",
+          "Prénom : née pour être choyée",
+          "Prénom : second jumeau"
+        ],
+        "explain": "\"Àbíkẹ́\" = Name: born to be cherished.",
+        "explainFr": "« Àbíkẹ́ » = Prénom : née pour être choyée."
+      },
+      {
+        "id": "yo-k7b5-q18",
+        "type": "type-answer",
+        "question": "Type \"Name: mother has come back\" in Yoruba",
+        "questionFr": "Écris « Prénom : la mère est revenue » en yoruba",
+        "correctAnswer": "Ìyábọ̀",
+        "explain": "\"Ìyábọ̀\" = Name: mother has come back.",
+        "explainFr": "« Ìyábọ̀ » = Prénom : la mère est revenue."
+      },
+      {
+        "id": "yo-k7b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Honey\" in Yoruba?",
+        "questionFr": "Comment dit-on « Miel » en yoruba ?",
+        "correctAnswer": "Oyin",
+        "options": [
+          "Ìsọmọlórúkọ",
+          "Iyọ̀",
+          "Ìbùkún",
+          "Oyin"
+        ],
+        "explain": "Honey at the naming: may the child's life be sweet.",
+        "explainFr": "Le miel au baptême : que la vie de l'enfant soit douce."
+      },
+      {
+        "id": "yo-k7b5-q20",
+        "type": "multiple-choice",
+        "question": "At the naming, the baby tastes a little oyin. Why?",
+        "questionFr": "Au baptême, le bébé goûte un peu d'oyin. Pourquoi ?",
+        "correctAnswer": "So life will be sweet",
+        "options": [
+          "So life will be sweet",
+          "Because he is hungry",
+          "To make him sleep",
+          "For the photo"
+        ],
+        "correctAnswerFr": "Pour que la vie soit douce",
+        "optionsFr": [
+          "Pour que la vie soit douce",
+          "Parce qu'il a faim",
+          "Pour qu'il dorme",
+          "Pour la photo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yo-k7b-6",
+    "stageId": "yoruba-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ọjọ́ ìsọmọlórúkọ: a naming day",
+    "titleFr": "Ọjọ́ ìsọmọlórúkọ : un jour de baptême",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7b6-q1",
+        "type": "multiple-choice",
+        "question": "The 8th day after the birth: the naming! You greet the family:",
+        "questionFr": "Le 8e jour après la naissance : le baptême ! Tu salues la famille :",
+        "correctAnswer": "Ẹ kú ọmọ tuntun!",
+        "options": [
+          "Ẹ kú ọmọ tuntun!",
+          "Ẹ kú alẹ́!",
+          "Ìrìn àjò àlàáfíà!",
+          "Ẹ dín in kù!"
+        ]
+      },
+      {
+        "id": "yo-k7b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Praise name: firstborn son\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : fils aîné (louange) » en yoruba ?",
+        "correctAnswer": "Àrẹ̀mú",
+        "options": [
+          "Oríkì",
+          "Àdùkẹ́",
+          "Àkànkẹ́",
+          "Àrẹ̀mú"
+        ],
+        "explain": "\"Àrẹ̀mú\" = Praise name: firstborn son.",
+        "explainFr": "« Àrẹ̀mú » = Prénom : fils aîné (louange)."
+      },
+      {
+        "id": "yo-k7b6-q3",
+        "type": "multiple-choice",
+        "question": "Bísí's aunt had a baby. What do you say to her?",
+        "questionFr": "La tante de Bísí a eu un bébé. Que lui dis-tu ?",
+        "correctAnswer": "Ẹ kú ọmọ tuntun!",
+        "options": [
+          "Ẹ kú ọmọ tuntun!",
+          "Ẹ kú ọjà!",
+          "Pẹ̀lẹ́!",
+          "Ẹ kú ọdún!"
+        ]
+      },
+      {
+        "id": "yo-k7b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Ẹ wọlé, ẹ jókòó.\"",
+        "questionFr": "Fais ce que dit Bísí : « Ẹ wọlé, ẹ jókòó. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Come in and sit.",
+        "explainFr": "Entre et assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ wọlé, ẹ jókòó.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k7b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sel » en yoruba ?",
+        "correctAnswer": "Iyọ̀",
+        "options": [
+          "Iyọ̀",
+          "Ẹ kú ọmọ tuntun",
+          "Ìbùkún",
+          "Ọmọ tuntun"
+        ],
+        "explain": "\"Iyọ̀\" = Salt.",
+        "explainFr": "« Iyọ̀ » = Sel."
+      },
+      {
+        "id": "yo-k7b6-q6",
+        "type": "type-answer",
+        "question": "Type \"Twins\" in Yoruba",
+        "questionFr": "Écris « Jumeaux » en yoruba",
+        "correctAnswer": "Ìbejì",
+        "explain": "\"Ìbejì\" = Twins.",
+        "explainFr": "« Ìbejì » = Jumeaux."
+      },
+      {
+        "id": "yo-k7b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Gbé obì wá fún ọmọ tuntun.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Gbé obì wá fún ọmọ tuntun. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Kola for the new baby.",
+        "explainFr": "La kola pour le bébé.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé obì wá fún ọmọ tuntun.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k7b6-q8",
+        "type": "type-answer",
+        "question": "Type \"Name\" in Yoruba",
+        "questionFr": "Écris « Nom » en yoruba",
+        "correctAnswer": "Orúkọ",
+        "explain": "\"Orúkọ\" = Name.",
+        "explainFr": "« Orúkọ » = Nom."
+      },
+      {
+        "id": "yo-k7b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Àkànkẹ́\" mean?",
+        "questionFr": "Que veut dire « Àkànkẹ́ » ?",
+        "correctAnswer": "Name: met and cherished",
+        "options": [
+          "Name: many want to care for her",
+          "Name: met and cherished",
+          "Family line, lineage",
+          "Praise name: firstborn son"
+        ],
+        "correctAnswerFr": "Prénom : rencontrée et choyée",
+        "optionsFr": [
+          "Prénom : beaucoup veulent la choyer",
+          "Prénom : rencontrée et choyée",
+          "Lignée",
+          "Prénom : fils aîné (louange)"
+        ],
+        "explain": "\"Àkànkẹ́\" = Name: met and cherished.",
+        "explainFr": "« Àkànkẹ́ » = Prénom : rencontrée et choyée."
+      },
+      {
+        "id": "yo-k7b6-q10",
+        "type": "multiple-choice",
+        "question": "The baby is a twin, born second. Her name?",
+        "questionFr": "Le bébé est un jumeau, né en second. Son prénom ?",
+        "correctAnswer": "Kẹ́hìndé",
+        "options": [
+          "Kẹ́hìndé",
+          "Táíwò",
+          "Ìdòwú",
+          "Babátúndé"
+        ]
+      },
+      {
+        "id": "yo-k7b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name\" in Yoruba?",
+        "questionFr": "Comment dit-on « Nom » en yoruba ?",
+        "correctAnswer": "Orúkọ",
+        "options": [
+          "Babátúndé",
+          "Ìyábọ̀",
+          "Orúkọ",
+          "Adébáyọ̀"
+        ],
+        "explain": "\"Orúkọ\" = Name.",
+        "explainFr": "« Orúkọ » = Nom."
+      },
+      {
+        "id": "yo-k7b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Kẹ́hìndé\" mean?",
+        "questionFr": "Que veut dire « Kẹ́hìndé » ?",
+        "correctAnswer": "Name: second twin",
+        "options": [
+          "Name: second twin",
+          "Name: born feet first",
+          "Name: born after twins",
+          "Twins"
+        ],
+        "correctAnswerFr": "Prénom : second jumeau",
+        "optionsFr": [
+          "Prénom : second jumeau",
+          "Prénom : né par les pieds",
+          "Prénom : né après des jumeaux",
+          "Jumeaux"
+        ],
+        "explain": "\"Kẹ́hìndé\" = the one who came last; often seen as the elder!",
+        "explainFr": "« Kẹ́hìndé » = celui qui arrive en dernier ; souvent vu comme l'aîné !"
+      },
+      {
+        "id": "yo-k7b6-q13",
+        "type": "multiple-choice",
+        "question": "Grandma sings the baby's...",
+        "questionFr": "Grand-mère chante le... du bébé",
+        "correctAnswer": "Oríkì",
+        "options": [
+          "Oríkì",
+          "Ọjà",
+          "Owó",
+          "Ọkọ̀"
+        ]
+      },
+      {
+        "id": "yo-k7b6-q14",
+        "type": "type-answer",
+        "question": "Type \"Name: mother has come back\" in Yoruba",
+        "questionFr": "Écris « Prénom : la mère est revenue » en yoruba",
+        "correctAnswer": "Ìyábọ̀",
+        "explain": "\"Ìyábọ̀\" = Name: mother has come back.",
+        "explainFr": "« Ìyábọ̀ » = Prénom : la mère est revenue."
+      },
+      {
+        "id": "yo-k7b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: thank God\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : merci Dieu » en yoruba ?",
+        "correctAnswer": "Olúwaṣeun",
+        "options": [
+          "Ìyábọ̀",
+          "Adébáyọ̀",
+          "Olúwaṣeun",
+          "Orúkọ"
+        ],
+        "explain": "\"Olúwa ṣe é\" = God has done it: thanks!",
+        "explainFr": "« Olúwa ṣe é » = Dieu l'a fait : merci !"
+      },
+      {
+        "id": "yo-k7b6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Ẹ jẹ́ ká jó!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Ẹ jẹ́ ká jó! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Kúnlé drums for the new baby: dance!",
+        "explainFr": "Kúnlé joue pour le bébé : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jẹ́ ká jó!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k7b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Àdùkẹ́\" mean?",
+        "questionFr": "Que veut dire « Àdùkẹ́ » ?",
+        "correctAnswer": "Name: many want to care for her",
+        "options": [
+          "Praise name: firstborn son",
+          "Name: many want to care for her",
+          "Name: met and cherished",
+          "Family line, lineage"
+        ],
+        "correctAnswerFr": "Prénom : beaucoup veulent la choyer",
+        "optionsFr": [
+          "Prénom : fils aîné (louange)",
+          "Prénom : beaucoup veulent la choyer",
+          "Prénom : rencontrée et choyée",
+          "Lignée"
+        ],
+        "explain": "\"Àdùkẹ́\" = Name: many want to care for her.",
+        "explainFr": "« Àdùkẹ́ » = Prénom : beaucoup veulent la choyer."
+      },
+      {
+        "id": "yo-k7b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Ìyábọ̀\" mean?",
+        "questionFr": "Que veut dire « Ìyábọ̀ » ?",
+        "correctAnswer": "Name: mother has come back",
+        "options": [
+          "Name: father has come back",
+          "Name: thank God",
+          "Name: mother has come back",
+          "Name: joy forever"
+        ],
+        "correctAnswerFr": "Prénom : la mère est revenue",
+        "optionsFr": [
+          "Prénom : le père est revenu",
+          "Prénom : merci Dieu",
+          "Prénom : la mère est revenue",
+          "Prénom : la joie pour toujours"
+        ],
+        "explain": "\"Ìyábọ̀\" = Name: mother has come back.",
+        "explainFr": "« Ìyábọ̀ » = Prénom : la mère est revenue."
+      },
+      {
+        "id": "yo-k7b6-q19",
+        "type": "multiple-choice",
+        "question": "Last blessing: \"Ọmọ yìí á dàgbà!\" You answer:",
+        "questionFr": "Dernière bénédiction : « Ọmọ yìí á dàgbà ! » Tu réponds :",
+        "correctAnswer": "Àṣẹ!",
+        "options": [
+          "Àṣẹ!",
+          "Rárá!",
+          "Kò sí!",
+          "Ó wọ́n jù!"
+        ],
+        "explain": "\"Á dàgbà\" = will grow up.",
+        "explainFr": "« Á dàgbà » = grandira."
+      },
+      {
+        "id": "yo-k7b6-q20",
+        "type": "type-answer",
+        "question": "Type \"Naming ceremony\" in Yoruba",
+        "questionFr": "Écris « Cérémonie du nom » en yoruba",
+        "correctAnswer": "Ìsọmọlórúkọ",
+        "explain": "\"Ìsọmọlórúkọ\" = giving the child a name. Traditionally on the 7th to 9th day; today often the 8th.",
+        "explainFr": "« Ìsọmọlórúkọ » = donner un nom à l'enfant. Traditionnellement du 7e au 9e jour ; souvent le 8e aujourd'hui."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7b-7",
+    "stageId": "yoruba-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò orúkọ: the names test",
+    "titleFr": "Ìdánwò orúkọ : l'épreuve des prénoms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7b7-q1",
+        "type": "multiple-choice",
+        "question": "The names test. \"Babátúndé\" means...",
+        "questionFr": "L'épreuve des prénoms. « Babátúndé » veut dire...",
+        "correctAnswer": "Father has come back",
+        "options": [
+          "Father has come back",
+          "Joy forever",
+          "Thank God",
+          "Born feet first"
+        ],
+        "correctAnswerFr": "Le père est revenu",
+        "optionsFr": [
+          "Le père est revenu",
+          "La joie pour toujours",
+          "Merci Dieu",
+          "Né par les pieds"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ìdánwò orúkọ ni!",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k7b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: born feet first\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : né par les pieds » en yoruba ?",
+        "correctAnswer": "Ìgè",
+        "options": [
+          "Ìbejì",
+          "Àbíkẹ́",
+          "Ìgè",
+          "Ìdòwú"
+        ],
+        "explain": "\"Ìgè\" = Name: born feet first.",
+        "explainFr": "« Ìgè » = Prénom : né par les pieds."
+      },
+      {
+        "id": "yo-k7b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Ọmọ tuntun\" mean?",
+        "questionFr": "Que veut dire « Ọmọ tuntun » ?",
+        "correctAnswer": "New baby",
+        "options": [
+          "Blessing",
+          "Congratulations on the new baby",
+          "New baby",
+          "Honey"
+        ],
+        "correctAnswerFr": "Nouveau bébé",
+        "optionsFr": [
+          "Bénédiction",
+          "Félicitations pour le bébé",
+          "Nouveau bébé",
+          "Miel"
+        ],
+        "explain": "\"Ọmọ tuntun\" = New baby.",
+        "explainFr": "« Ọmọ tuntun » = Nouveau bébé."
+      },
+      {
+        "id": "yo-k7b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Olúwaṣeun\" mean?",
+        "questionFr": "Que veut dire « Olúwaṣeun » ?",
+        "correctAnswer": "Name: thank God",
+        "options": [
+          "Name: joy forever",
+          "Name: thank God",
+          "Name: father has come back",
+          "Name: the crown meets joy"
+        ],
+        "correctAnswerFr": "Prénom : merci Dieu",
+        "optionsFr": [
+          "Prénom : la joie pour toujours",
+          "Prénom : merci Dieu",
+          "Prénom : le père est revenu",
+          "Prénom : la couronne rencontre la joie"
+        ],
+        "explain": "\"Olúwa ṣe é\" = God has done it: thanks!",
+        "explainFr": "« Olúwa ṣe é » = Dieu l'a fait : merci !"
+      },
+      {
+        "id": "yo-k7b7-m4",
+        "type": "multiple-choice",
+        "question": "Which name means \"joy forever\"?",
+        "questionFr": "Quel prénom veut dire « la joie pour toujours » ?",
+        "correctAnswer": "Títílayọ̀",
+        "options": [
+          "Títílayọ̀",
+          "Ìyábọ̀",
+          "Olúwaṣeun",
+          "Babátúndé"
+        ]
+      },
+      {
+        "id": "yo-k7b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Praise name: firstborn son\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : fils aîné (louange) » en yoruba ?",
+        "correctAnswer": "Àrẹ̀mú",
+        "options": [
+          "Oríkì",
+          "Àdùkẹ́",
+          "Àkànkẹ́",
+          "Àrẹ̀mú"
+        ],
+        "explain": "\"Àrẹ̀mú\" = Praise name: firstborn son.",
+        "explainFr": "« Àrẹ̀mú » = Prénom : fils aîné (louange)."
+      },
+      {
+        "id": "yo-k7b7-m6",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Ẹ jẹ́ ká jó!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Ẹ jẹ́ ká jó! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Kúnlé drums for the new baby: dance!",
+        "explainFr": "Kúnlé joue pour le bébé : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jẹ́ ká jó!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k7b7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Gbé obì wá fún ọmọ tuntun.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Gbé obì wá fún ọmọ tuntun. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Kola for the new baby.",
+        "explainFr": "La kola pour le bébé.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé obì wá fún ọmọ tuntun.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k7b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Oyin\" mean?",
+        "questionFr": "Que veut dire « Oyin » ?",
+        "correctAnswer": "Honey",
+        "options": [
+          "Naming ceremony",
+          "Congratulations on the new baby",
+          "New baby",
+          "Honey"
+        ],
+        "correctAnswerFr": "Miel",
+        "optionsFr": [
+          "Cérémonie du nom",
+          "Félicitations pour le bébé",
+          "Nouveau bébé",
+          "Miel"
+        ],
+        "explain": "Honey at the naming: may the child's life be sweet.",
+        "explainFr": "Le miel au baptême : que la vie de l'enfant soit douce."
+      },
+      {
+        "id": "yo-k7b7-m9",
+        "type": "multiple-choice",
+        "question": "Which twin comes out first?",
+        "questionFr": "Quel jumeau naît en premier ?",
+        "correctAnswer": "Táíwò",
+        "options": [
+          "Táíwò",
+          "Kẹ́hìndé",
+          "Ìdòwú",
+          "Ìgè"
+        ]
+      },
+      {
+        "id": "yo-k7b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name\" in Yoruba?",
+        "questionFr": "Comment dit-on « Nom » en yoruba ?",
+        "correctAnswer": "Orúkọ",
+        "options": [
+          "Babátúndé",
+          "Ìyábọ̀",
+          "Orúkọ",
+          "Adébáyọ̀"
+        ],
+        "explain": "\"Orúkọ\" = Name.",
+        "explainFr": "« Orúkọ » = Nom."
+      },
+      {
+        "id": "yo-k7b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: many want to care for her\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : beaucoup veulent la choyer » en yoruba ?",
+        "correctAnswer": "Àdùkẹ́",
+        "options": [
+          "Àkànkẹ́",
+          "Ìdílé",
+          "Àrẹ̀mú",
+          "Àdùkẹ́"
+        ],
+        "explain": "\"Àdùkẹ́\" = Name: many want to care for her.",
+        "explainFr": "« Àdùkẹ́ » = Prénom : beaucoup veulent la choyer."
+      },
+      {
+        "id": "yo-k7b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Praise\" in Yoruba?",
+        "questionFr": "Comment dit-on « Louer » en yoruba ?",
+        "correctAnswer": "Yìn",
+        "options": [
+          "Àrẹ̀mú",
+          "Yìn",
+          "Oríkì",
+          "Ìdílé"
+        ],
+        "explain": "\"Yìn\" = Praise.",
+        "explainFr": "« Yìn » = Louer."
+      },
+      {
+        "id": "yo-k7b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family line, lineage\" in Yoruba?",
+        "questionFr": "Comment dit-on « Lignée » en yoruba ?",
+        "correctAnswer": "Ìdílé",
+        "options": [
+          "Àdùkẹ́",
+          "Ìdílé",
+          "Yìn",
+          "Àkànkẹ́"
+        ],
+        "explain": "\"Ìdílé\" = Family line, lineage.",
+        "explainFr": "« Ìdílé » = Lignée."
+      },
+      {
+        "id": "yo-k7b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Ìsọmọlórúkọ\" mean?",
+        "questionFr": "Que veut dire « Ìsọmọlórúkọ » ?",
+        "correctAnswer": "Naming ceremony",
+        "options": [
+          "Salt",
+          "Naming ceremony",
+          "Honey",
+          "New baby"
+        ],
+        "correctAnswerFr": "Cérémonie du nom",
+        "optionsFr": [
+          "Sel",
+          "Cérémonie du nom",
+          "Miel",
+          "Nouveau bébé"
+        ],
+        "explain": "\"Ìsọmọlórúkọ\" = giving the child a name. Traditionally on the 7th to 9th day; today often the 8th.",
+        "explainFr": "« Ìsọmọlórúkọ » = donner un nom à l'enfant. Traditionnellement du 7e au 9e jour ; souvent le 8e aujourd'hui."
+      },
+      {
+        "id": "yo-k7b7-m15",
+        "type": "multiple-choice",
+        "question": "Bísí's aunt had a baby. What do you say to her?",
+        "questionFr": "La tante de Bísí a eu un bébé. Que lui dis-tu ?",
+        "correctAnswer": "Ẹ kú ọmọ tuntun!",
+        "options": [
+          "Ẹ kú ọmọ tuntun!",
+          "Ẹ kú ọjà!",
+          "Pẹ̀lẹ́!",
+          "Ẹ kú ọdún!"
+        ]
+      },
+      {
+        "id": "yo-k7b7-m16",
+        "type": "type-answer",
+        "question": "Type \"Name: second twin\" in Yoruba",
+        "questionFr": "Écris « Prénom : second jumeau » en yoruba",
+        "correctAnswer": "Kẹ́hìndé",
+        "explain": "\"Kẹ́hìndé\" = the one who came last; often seen as the elder!",
+        "explainFr": "« Kẹ́hìndé » = celui qui arrive en dernier ; souvent vu comme l'aîné !"
+      },
+      {
+        "id": "yo-k7b7-m17",
+        "type": "multiple-choice",
+        "question": "Yoruba land has very many twins. What are twins called?",
+        "questionFr": "Le pays yoruba a beaucoup de jumeaux. Comment les appelle-t-on ?",
+        "correctAnswer": "Ìbejì",
+        "options": [
+          "Ìbejì",
+          "Ọmọdé",
+          "Ẹbí",
+          "Ọ̀rẹ́"
+        ]
+      },
+      {
+        "id": "yo-k7b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name: joy forever\" in Yoruba?",
+        "questionFr": "Comment dit-on « Prénom : la joie pour toujours » en yoruba ?",
+        "correctAnswer": "Títílayọ̀",
+        "options": [
+          "Olúwaṣeun",
+          "Ìyábọ̀",
+          "Títílayọ̀",
+          "Babátúndé"
+        ],
+        "explain": "\"Títílayọ̀\" = Name: joy forever.",
+        "explainFr": "« Títílayọ̀ » = Prénom : la joie pour toujours."
+      },
+      {
+        "id": "yo-k7b7-q20",
+        "type": "multiple-choice",
+        "question": "The chief: \"O mọ orúkọ Yorùbá!\" What do you know?",
+        "questionFr": "Le chef : « O mọ orúkọ Yorùbá ! » Que sais-tu ?",
+        "correctAnswer": "Yoruba names",
+        "options": [
+          "Yoruba names",
+          "Yoruba songs",
+          "Yoruba prices",
+          "Yoruba roads"
+        ],
+        "correctAnswerFr": "Les prénoms yoruba",
+        "optionsFr": [
+          "Les prénoms yoruba",
+          "Les chansons yoruba",
+          "Les prix yoruba",
+          "Les routes yoruba"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "O mọ orúkọ Yorùbá!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k7c-1",
+    "stageId": "yoruba-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Àlọ́ o! Ààlọ̀! How tales begin",
+    "titleFr": "Àlọ́ o ! Ààlọ̀ ! Comment commencent les contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7c1-q1",
+        "type": "multiple-choice",
+        "question": "Night, by the fire. Olóyè Àjàyí calls \"Àlọ́ o!\" What do the children answer?",
+        "questionFr": "La nuit, près du feu. Olóyè Àjàyí lance « Àlọ́ o ! » Que répondent les enfants ?",
+        "correctAnswer": "Ààlọ̀!",
+        "options": [
+          "Ààlọ̀!",
+          "Àṣẹ!",
+          "Rárá!",
+          "Ẹ ṣé!"
+        ],
+        "explain": "The call and answer open the story: now everyone is listening.",
+        "explainFr": "L'appel et la réponse ouvrent le conte : tout le monde écoute.",
+        "talk": {
+          "who": "elder",
+          "line": "Àlọ́ o!",
+          "wave": true,
+          "reply": "Ààlọ̀!"
+        }
+      },
+      {
+        "id": "yo-k7c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Àlọ́\" mean?",
+        "questionFr": "Que veut dire « Àlọ́ » ?",
+        "correctAnswer": "Folk tale",
+        "options": [
+          "Once upon a time",
+          "Listen, hear",
+          "Folk tale",
+          "The listeners' answer"
+        ],
+        "correctAnswerFr": "Conte",
+        "optionsFr": [
+          "Il était une fois",
+          "Écouter, entendre",
+          "Conte",
+          "La réponse des auditeurs"
+        ],
+        "explain": "\"Àlọ́\" = Folk tale.",
+        "explainFr": "« Àlọ́ » = Conte."
+      },
+      {
+        "id": "yo-k7c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ìtàn\" mean?",
+        "questionFr": "Que veut dire « Ìtàn » ?",
+        "correctAnswer": "Story, history",
+        "options": [
+          "The storyteller's call",
+          "Once upon a time",
+          "Folk tale",
+          "Story, history"
+        ],
+        "correctAnswerFr": "Histoire",
+        "optionsFr": [
+          "L'appel du conteur",
+          "Il était une fois",
+          "Conte",
+          "Histoire"
+        ],
+        "explain": "\"Ìtàn\" = Story, history.",
+        "explainFr": "« Ìtàn » = Histoire."
+      },
+      {
+        "id": "yo-k7c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Àlọ́ o!\" mean?",
+        "questionFr": "Que veut dire « Àlọ́ o! » ?",
+        "correctAnswer": "The storyteller's call",
+        "options": [
+          "Once upon a time",
+          "The listeners' answer",
+          "Story, history",
+          "The storyteller's call"
+        ],
+        "correctAnswerFr": "L'appel du conteur",
+        "optionsFr": [
+          "Il était une fois",
+          "La réponse des auditeurs",
+          "Histoire",
+          "L'appel du conteur"
+        ],
+        "explain": "\"Àlọ́ o!\" opens a tale; everyone answers \"Ààlọ̀!\"",
+        "explainFr": "« Àlọ́ o ! » ouvre un conte ; tout le monde répond « Ààlọ̀ ! »"
+      },
+      {
+        "id": "yo-k7c1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Ẹ jókòó, kí ẹ gbọ́ àlọ́.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Ẹ jókòó, kí ẹ gbọ́ àlọ́. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen to the tale.",
+        "explainFr": "Asseyez-vous et écoutez le conte.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jókòó, kí ẹ gbọ́ àlọ́.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k7c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ààlọ̀\" mean?",
+        "questionFr": "Que veut dire « Ààlọ̀ » ?",
+        "correctAnswer": "The listeners' answer",
+        "options": [
+          "The listeners' answer",
+          "Folk tale",
+          "Listen, hear",
+          "Once upon a time"
+        ],
+        "correctAnswerFr": "La réponse des auditeurs",
+        "optionsFr": [
+          "La réponse des auditeurs",
+          "Conte",
+          "Écouter, entendre",
+          "Il était une fois"
+        ],
+        "explain": "\"Ààlọ̀\" = The listeners' answer.",
+        "explainFr": "« Ààlọ̀ » = La réponse des auditeurs."
+      },
+      {
+        "id": "yo-k7c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ìgbà kan\" mean?",
+        "questionFr": "Que veut dire « Ìgbà kan » ?",
+        "correctAnswer": "Once upon a time",
+        "options": [
+          "The listeners' answer",
+          "Once upon a time",
+          "Listen, hear",
+          "Folk tale"
+        ],
+        "correctAnswerFr": "Il était une fois",
+        "optionsFr": [
+          "La réponse des auditeurs",
+          "Il était une fois",
+          "Écouter, entendre",
+          "Conte"
+        ],
+        "explain": "\"Ìgbà kan\" = one time: once upon a time.",
+        "explainFr": "« Ìgbà kan » = une fois : il était une fois."
+      },
+      {
+        "id": "yo-k7c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gbọ́\" mean?",
+        "questionFr": "Que veut dire « Gbọ́ » ?",
+        "correctAnswer": "Listen, hear",
+        "options": [
+          "The listeners' answer",
+          "Listen, hear",
+          "The storyteller's call",
+          "Story, history"
+        ],
+        "correctAnswerFr": "Écouter, entendre",
+        "optionsFr": [
+          "La réponse des auditeurs",
+          "Écouter, entendre",
+          "L'appel du conteur",
+          "Histoire"
+        ],
+        "explain": "\"Gbọ́\" = Listen, hear.",
+        "explainFr": "« Gbọ́ » = Écouter, entendre."
+      },
+      {
+        "id": "yo-k7c1-q9",
+        "type": "multiple-choice",
+        "question": "How does the tale begin? \"___, Ìjàpá ń gbé ní ìlú kan...\"",
+        "questionFr": "Comment commence le conte ? « ___, Ìjàpá ń gbé ní ìlú kan... »",
+        "correctAnswer": "Ìgbà kan",
+        "options": [
+          "Ìgbà kan",
+          "Ó dàbọ̀",
+          "Ẹ kú àbọ̀",
+          "Ọ̀la"
+        ],
+        "explain": "\"Ìgbà kan, Ìjàpá ń gbé ní ìlú kan\" = once, Ìjàpá lived in a town.",
+        "explainFr": "« Ìgbà kan, Ìjàpá ń gbé ní ìlú kan » = un jour, Ìjàpá vivait dans une ville."
+      },
+      {
+        "id": "yo-k7c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Story, history\" in Yoruba",
+        "questionFr": "Écris « Histoire » en yoruba",
+        "correctAnswer": "Ìtàn",
+        "explain": "\"Ìtàn\" = Story, history.",
+        "explainFr": "« Ìtàn » = Histoire."
+      },
+      {
+        "id": "yo-k7c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Folk tale\" in Yoruba?",
+        "questionFr": "Comment dit-on « Conte » en yoruba ?",
+        "correctAnswer": "Àlọ́",
+        "options": [
+          "Àlọ́",
+          "Ìgbà kan",
+          "Ìtàn",
+          "Gbọ́"
+        ],
+        "explain": "\"Àlọ́\" = Folk tale.",
+        "explainFr": "« Àlọ́ » = Conte."
+      },
+      {
+        "id": "yo-k7c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Story, history\" in Yoruba?",
+        "questionFr": "Comment dit-on « Histoire » en yoruba ?",
+        "correctAnswer": "Ìtàn",
+        "options": [
+          "Ìgbà kan",
+          "Ìtàn",
+          "Gbọ́",
+          "Àlọ́ o!"
+        ],
+        "explain": "\"Ìtàn\" = Story, history.",
+        "explainFr": "« Ìtàn » = Histoire."
+      },
+      {
+        "id": "yo-k7c1-q13",
+        "type": "multiple-choice",
+        "question": "Who is the hero of most Yoruba àlọ́?",
+        "questionFr": "Qui est le héros de la plupart des àlọ́ ?",
+        "correctAnswer": "The tortoise",
+        "options": [
+          "The tortoise",
+          "The king",
+          "A drummer",
+          "A teacher"
+        ],
+        "correctAnswerFr": "La tortue",
+        "optionsFr": [
+          "La tortue",
+          "Le roi",
+          "Un tambourineur",
+          "Un enseignant"
+        ]
+      },
+      {
+        "id": "yo-k7c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"The storyteller's call\" in Yoruba?",
+        "questionFr": "Comment dit-on « L'appel du conteur » en yoruba ?",
+        "correctAnswer": "Àlọ́ o!",
+        "options": [
+          "Àlọ́",
+          "Ààlọ̀",
+          "Gbọ́",
+          "Àlọ́ o!"
+        ],
+        "explain": "\"Àlọ́ o!\" opens a tale; everyone answers \"Ààlọ̀!\"",
+        "explainFr": "« Àlọ́ o ! » ouvre un conte ; tout le monde répond « Ààlọ̀ ! »"
+      },
+      {
+        "id": "yo-k7c1-q15",
+        "type": "type-answer",
+        "question": "Type \"The storyteller's call\" in Yoruba",
+        "questionFr": "Écris « L'appel du conteur » en yoruba",
+        "correctAnswer": "Àlọ́ o",
+        "explain": "\"Àlọ́ o!\" opens a tale; everyone answers \"Ààlọ̀!\"",
+        "explainFr": "« Àlọ́ o ! » ouvre un conte ; tout le monde répond « Ààlọ̀ ! »"
+      },
+      {
+        "id": "yo-k7c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen, hear\" in Yoruba?",
+        "questionFr": "Comment dit-on « Écouter, entendre » en yoruba ?",
+        "correctAnswer": "Gbọ́",
+        "options": [
+          "Àlọ́ o!",
+          "Gbọ́",
+          "Ààlọ̀",
+          "Àlọ́"
+        ],
+        "explain": "\"Gbọ́\" = Listen, hear.",
+        "explainFr": "« Gbọ́ » = Écouter, entendre."
+      },
+      {
+        "id": "yo-k7c1-q17",
+        "type": "multiple-choice",
+        "question": "What is \"ìtàn\"?",
+        "questionFr": "Que veut dire « ìtàn » ?",
+        "correctAnswer": "Story",
+        "options": [
+          "Story",
+          "Song",
+          "Drum",
+          "Feast"
+        ],
+        "correctAnswerFr": "Histoire",
+        "optionsFr": [
+          "Histoire",
+          "Chanson",
+          "Tambour",
+          "Festin"
+        ]
+      },
+      {
+        "id": "yo-k7c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Folk tale\" in Yoruba",
+        "questionFr": "Écris « Conte » en yoruba",
+        "correctAnswer": "Àlọ́",
+        "explain": "\"Àlọ́\" = Folk tale.",
+        "explainFr": "« Àlọ́ » = Conte."
+      },
+      {
+        "id": "yo-k7c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"The listeners' answer\" in Yoruba?",
+        "questionFr": "Comment dit-on « La réponse des auditeurs » en yoruba ?",
+        "correctAnswer": "Ààlọ̀",
+        "options": [
+          "Ààlọ̀",
+          "Gbọ́",
+          "Àlọ́ o!",
+          "Ìtàn"
+        ],
+        "explain": "\"Ààlọ̀\" = The listeners' answer.",
+        "explainFr": "« Ààlọ̀ » = La réponse des auditeurs."
+      },
+      {
+        "id": "yo-k7c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Once upon a time\" in Yoruba?",
+        "questionFr": "Comment dit-on « Il était une fois » en yoruba ?",
+        "correctAnswer": "Ìgbà kan",
+        "options": [
+          "Àlọ́",
+          "Ìtàn",
+          "Àlọ́ o!",
+          "Ìgbà kan"
+        ],
+        "explain": "\"Ìgbà kan\" = one time: once upon a time.",
+        "explainFr": "« Ìgbà kan » = une fois : il était une fois."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7c-2",
+    "stageId": "yoruba-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ìjàpá and the feast in the sky",
+    "titleFr": "Ìjàpá et le festin au ciel",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7c2-q1",
+        "type": "multiple-choice",
+        "question": "The birds are invited to a feast in the sky (ọ̀run). Ìjàpá wants to go. What does he lack?",
+        "questionFr": "Les oiseaux sont invités à un festin au ciel (ọ̀run). Ìjàpá veut y aller. Que lui manque-t-il ?",
+        "correctAnswer": "Wings",
+        "options": [
+          "Wings",
+          "Shoes",
+          "Money",
+          "A drum"
+        ],
+        "correctAnswerFr": "Des ailes",
+        "optionsFr": [
+          "Des ailes",
+          "Des chaussures",
+          "De l'argent",
+          "Un tambour"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ìjàpá fẹ́ lọ sí ọ̀run..."
+        }
+      },
+      {
+        "id": "yo-k7c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ìjàpá\" mean?",
+        "questionFr": "Que veut dire « Ìjàpá » ?",
+        "correctAnswer": "Tortoise",
+        "options": [
+          "Too clever by half",
+          "Tortoise",
+          "Greed",
+          "Sky, heaven"
+        ],
+        "correctAnswerFr": "Tortue",
+        "optionsFr": [
+          "Trop malin",
+          "Tortue",
+          "Avidité",
+          "Ciel"
+        ],
+        "explain": "\"Ìjàpá\" = Tortoise.",
+        "explainFr": "« Ìjàpá » = Tortue."
+      },
+      {
+        "id": "yo-k7c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ọlọ́gbọ́n ẹ̀wẹ́\" mean?",
+        "questionFr": "Que veut dire « Ọlọ́gbọ́n ẹ̀wẹ́ » ?",
+        "correctAnswer": "Too clever by half",
+        "options": [
+          "Greed",
+          "Feather",
+          "Too clever by half",
+          "Bird"
+        ],
+        "correctAnswerFr": "Trop malin",
+        "optionsFr": [
+          "Avidité",
+          "Plume",
+          "Trop malin",
+          "Oiseau"
+        ],
+        "explain": "\"Ọlọ́gbọ́n ẹ̀wẹ́\" = Too clever by half.",
+        "explainFr": "« Ọlọ́gbọ́n ẹ̀wẹ́ » = Trop malin."
+      },
+      {
+        "id": "yo-k7c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀kánjúwà\" mean?",
+        "questionFr": "Que veut dire « Ọ̀kánjúwà » ?",
+        "correctAnswer": "Greed",
+        "options": [
+          "Sky, heaven",
+          "Too clever by half",
+          "Bird",
+          "Greed"
+        ],
+        "correctAnswerFr": "Avidité",
+        "optionsFr": [
+          "Ciel",
+          "Trop malin",
+          "Oiseau",
+          "Avidité"
+        ],
+        "explain": "\"Ọ̀kánjúwà\" = Greed.",
+        "explainFr": "« Ọ̀kánjúwà » = Avidité."
+      },
+      {
+        "id": "yo-k7c2-q5",
+        "type": "multiple-choice",
+        "question": "Each bird gives him one ìyẹ́. What is ìyẹ́?",
+        "questionFr": "Chaque oiseau lui donne une ìyẹ́. Qu'est-ce que ìyẹ́ ?",
+        "correctAnswer": "Feather",
+        "options": [
+          "Feather",
+          "Stone",
+          "Yam",
+          "Cup"
+        ],
+        "correctAnswerFr": "Plume",
+        "optionsFr": [
+          "Plume",
+          "Pierre",
+          "Igname",
+          "Tasse"
+        ]
+      },
+      {
+        "id": "yo-k7c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹyẹ\" mean?",
+        "questionFr": "Que veut dire « Ẹyẹ » ?",
+        "correctAnswer": "Bird",
+        "options": [
+          "Too clever by half",
+          "Greed",
+          "Bird",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Oiseau",
+        "optionsFr": [
+          "Trop malin",
+          "Avidité",
+          "Oiseau",
+          "Tortue"
+        ],
+        "explain": "\"Ẹyẹ\" = Bird.",
+        "explainFr": "« Ẹyẹ » = Oiseau."
+      },
+      {
+        "id": "yo-k7c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ìyẹ́\" mean?",
+        "questionFr": "Que veut dire « Ìyẹ́ » ?",
+        "correctAnswer": "Feather",
+        "options": [
+          "Bird",
+          "Tortoise",
+          "Sky, heaven",
+          "Feather"
+        ],
+        "correctAnswerFr": "Plume",
+        "optionsFr": [
+          "Oiseau",
+          "Tortue",
+          "Ciel",
+          "Plume"
+        ],
+        "explain": "\"Ìyẹ́\" = Feather.",
+        "explainFr": "« Ìyẹ́ » = Plume."
+      },
+      {
+        "id": "yo-k7c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀run\" mean?",
+        "questionFr": "Que veut dire « Ọ̀run » ?",
+        "correctAnswer": "Sky, heaven",
+        "options": [
+          "Feather",
+          "Bird",
+          "Sky, heaven",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Ciel",
+        "optionsFr": [
+          "Plume",
+          "Oiseau",
+          "Ciel",
+          "Tortue"
+        ],
+        "explain": "\"Ọ̀run\" = Sky, heaven.",
+        "explainFr": "« Ọ̀run » = Ciel."
+      },
+      {
+        "id": "yo-k7c2-q9",
+        "type": "multiple-choice",
+        "question": "Ìjàpá tells the birds his name is now \"Gbogbo yín\" (all of you). The food is \"for all of you\"... who eats it?",
+        "questionFr": "Ìjàpá dit aux oiseaux qu'il s'appelle maintenant « Gbogbo yín » (vous tous). Le repas est « pour vous tous »... qui le mange ?",
+        "correctAnswer": "The tortoise, alone",
+        "options": [
+          "The tortoise, alone",
+          "The birds",
+          "The king",
+          "Nobody"
+        ],
+        "correctAnswerFr": "La tortue, toute seule",
+        "optionsFr": [
+          "La tortue, toute seule",
+          "Les oiseaux",
+          "Le roi",
+          "Personne"
+        ],
+        "explain": "A trick with words: his greed (ọ̀kánjúwà) wins... for now.",
+        "explainFr": "Une ruse de mots : son avidité (ọ̀kánjúwà) gagne... pour l'instant."
+      },
+      {
+        "id": "yo-k7c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tortoise\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tortue » en yoruba ?",
+        "correctAnswer": "Ìjàpá",
+        "options": [
+          "Ìyẹ́",
+          "Ẹyẹ",
+          "Ọ̀run",
+          "Ìjàpá"
+        ],
+        "explain": "\"Ìjàpá\" = Tortoise.",
+        "explainFr": "« Ìjàpá » = Tortue."
+      },
+      {
+        "id": "yo-k7c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Greed\" in Yoruba?",
+        "questionFr": "Comment dit-on « Avidité » en yoruba ?",
+        "correctAnswer": "Ọ̀kánjúwà",
+        "options": [
+          "Ẹyẹ",
+          "Ọ̀kánjúwà",
+          "Ìyẹ́",
+          "Ọ̀run"
+        ],
+        "explain": "\"Ọ̀kánjúwà\" = Greed.",
+        "explainFr": "« Ọ̀kánjúwà » = Avidité."
+      },
+      {
+        "id": "yo-k7c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sky, heaven\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ciel » en yoruba ?",
+        "correctAnswer": "Ọ̀run",
+        "options": [
+          "Ọlọ́gbọ́n ẹ̀wẹ́",
+          "Ìjàpá",
+          "Ẹyẹ",
+          "Ọ̀run"
+        ],
+        "explain": "\"Ọ̀run\" = Sky, heaven.",
+        "explainFr": "« Ọ̀run » = Ciel."
+      },
+      {
+        "id": "yo-k7c2-q13",
+        "type": "multiple-choice",
+        "question": "Which word describes Ìjàpá here?",
+        "questionFr": "Quel mot décrit Ìjàpá ici ?",
+        "correctAnswer": "Ọ̀kánjúwà",
+        "options": [
+          "Ọ̀kánjúwà",
+          "Inú rere",
+          "Sùúrù",
+          "Ìṣọ̀kan"
+        ]
+      },
+      {
+        "id": "yo-k7c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bird\" in Yoruba?",
+        "questionFr": "Comment dit-on « Oiseau » en yoruba ?",
+        "correctAnswer": "Ẹyẹ",
+        "options": [
+          "Ìjàpá",
+          "Ọlọ́gbọ́n ẹ̀wẹ́",
+          "Ẹyẹ",
+          "Ọ̀run"
+        ],
+        "explain": "\"Ẹyẹ\" = Bird.",
+        "explainFr": "« Ẹyẹ » = Oiseau."
+      },
+      {
+        "id": "yo-k7c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Too clever by half\" in Yoruba?",
+        "questionFr": "Comment dit-on « Trop malin » en yoruba ?",
+        "correctAnswer": "Ọlọ́gbọ́n ẹ̀wẹ́",
+        "options": [
+          "Ọlọ́gbọ́n ẹ̀wẹ́",
+          "Ọ̀kánjúwà",
+          "Ìjàpá",
+          "Ìyẹ́"
+        ],
+        "explain": "\"Ọlọ́gbọ́n ẹ̀wẹ́\" = Too clever by half.",
+        "explainFr": "« Ọlọ́gbọ́n ẹ̀wẹ́ » = Trop malin."
+      },
+      {
+        "id": "yo-k7c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Feather\" in Yoruba?",
+        "questionFr": "Comment dit-on « Plume » en yoruba ?",
+        "correctAnswer": "Ìyẹ́",
+        "options": [
+          "Ìjàpá",
+          "Ọlọ́gbọ́n ẹ̀wẹ́",
+          "Ọ̀kánjúwà",
+          "Ìyẹ́"
+        ],
+        "explain": "\"Ìyẹ́\" = Feather.",
+        "explainFr": "« Ìyẹ́ » = Plume."
+      },
+      {
+        "id": "yo-k7c2-q17",
+        "type": "multiple-choice",
+        "question": "What is \"ẹyẹ\"?",
+        "questionFr": "Que veut dire « ẹyẹ » ?",
+        "correctAnswer": "Bird",
+        "options": [
+          "Bird",
+          "Tortoise",
+          "Goat",
+          "Fish"
+        ],
+        "correctAnswerFr": "Oiseau",
+        "optionsFr": [
+          "Oiseau",
+          "Tortue",
+          "Chèvre",
+          "Poisson"
+        ]
+      },
+      {
+        "id": "yo-k7c2-q18",
+        "type": "type-answer",
+        "question": "Type \"Tortoise\" in Yoruba",
+        "questionFr": "Écris « Tortue » en yoruba",
+        "correctAnswer": "Ìjàpá",
+        "explain": "\"Ìjàpá\" = Tortoise.",
+        "explainFr": "« Ìjàpá » = Tortue."
+      },
+      {
+        "id": "yo-k7c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Greed\" in Yoruba",
+        "questionFr": "Écris « Avidité » en yoruba",
+        "correctAnswer": "Ọ̀kánjúwà",
+        "explain": "\"Ọ̀kánjúwà\" = Greed.",
+        "explainFr": "« Ọ̀kánjúwà » = Avidité."
+      },
+      {
+        "id": "yo-k7c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Too clever by half\" in Yoruba",
+        "questionFr": "Écris « Trop malin » en yoruba",
+        "correctAnswer": "Ọlọ́gbọ́n ẹ̀wẹ́",
+        "explain": "\"Ọlọ́gbọ́n ẹ̀wẹ́\" = Too clever by half.",
+        "explainFr": "« Ọlọ́gbọ́n ẹ̀wẹ́ » = Trop malin."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7c-3",
+    "stageId": "yoruba-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Why Ìjàpá's shell is cracked",
+    "titleFr": "Pourquoi la carapace d'Ìjàpá est fendue",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7c3-q1",
+        "type": "multiple-choice",
+        "question": "The hungry birds are angry. What do they do with their feathers?",
+        "questionFr": "Les oiseaux affamés sont fâchés. Que font-ils de leurs plumes ?",
+        "correctAnswer": "Take them back",
+        "options": [
+          "Take them back",
+          "Give him more",
+          "Sell them",
+          "Cook them"
+        ],
+        "correctAnswerFr": "Ils les reprennent",
+        "optionsFr": [
+          "Ils les reprennent",
+          "Ils lui en donnent plus",
+          "Ils les vendent",
+          "Ils les cuisent"
+        ]
+      },
+      {
+        "id": "yo-k7c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Bínú\" mean?",
+        "questionFr": "Que veut dire « Bínú » ?",
+        "correctAnswer": "Get angry",
+        "options": [
+          "Crack, break",
+          "Get angry",
+          "Fall down",
+          "Shell"
+        ],
+        "correctAnswerFr": "Se fâcher",
+        "optionsFr": [
+          "Se fendre, casser",
+          "Se fâcher",
+          "Tomber",
+          "Carapace"
+        ],
+        "explain": "\"Bínú\" = Get angry.",
+        "explainFr": "« Bínú » = Se fâcher."
+      },
+      {
+        "id": "yo-k7c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Gbà padà\" mean?",
+        "questionFr": "Que veut dire « Gbà padà » ?",
+        "correctAnswer": "Take back",
+        "options": [
+          "Lesson",
+          "Take back",
+          "Shell",
+          "Crack, break"
+        ],
+        "correctAnswerFr": "Reprendre",
+        "optionsFr": [
+          "Leçon",
+          "Reprendre",
+          "Carapace",
+          "Se fendre, casser"
+        ],
+        "explain": "\"Gbà padà\" = Take back.",
+        "explainFr": "« Gbà padà » = Reprendre."
+      },
+      {
+        "id": "yo-k7c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Já bọ́\" mean?",
+        "questionFr": "Que veut dire « Já bọ́ » ?",
+        "correctAnswer": "Fall down",
+        "options": [
+          "Lesson",
+          "Shell",
+          "Crack, break",
+          "Fall down"
+        ],
+        "correctAnswerFr": "Tomber",
+        "optionsFr": [
+          "Leçon",
+          "Carapace",
+          "Se fendre, casser",
+          "Tomber"
+        ],
+        "explain": "\"Já bọ́\" = Fall down.",
+        "explainFr": "« Já bọ́ » = Tomber."
+      },
+      {
+        "id": "yo-k7c3-q5",
+        "type": "multiple-choice",
+        "question": "Without feathers, Ìjàpá...",
+        "questionFr": "Sans plumes, Ìjàpá...",
+        "correctAnswer": "falls down to the earth",
+        "options": [
+          "falls down to the earth",
+          "flies home",
+          "stays in the sky",
+          "becomes a bird"
+        ],
+        "correctAnswerFr": "tombe sur la terre",
+        "optionsFr": [
+          "tombe sur la terre",
+          "rentre en volant",
+          "reste au ciel",
+          "devient un oiseau"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ìjàpá já bọ́ láti ọ̀run!"
+        }
+      },
+      {
+        "id": "yo-k7c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ìkarahun\" mean?",
+        "questionFr": "Que veut dire « Ìkarahun » ?",
+        "correctAnswer": "Shell",
+        "options": [
+          "Shell",
+          "Crack, break",
+          "Get angry",
+          "Take back"
+        ],
+        "correctAnswerFr": "Carapace",
+        "optionsFr": [
+          "Carapace",
+          "Se fendre, casser",
+          "Se fâcher",
+          "Reprendre"
+        ],
+        "explain": "\"Ìkarahun\" = Shell.",
+        "explainFr": "« Ìkarahun » = Carapace."
+      },
+      {
+        "id": "yo-k7c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Fọ́\" mean?",
+        "questionFr": "Que veut dire « Fọ́ » ?",
+        "correctAnswer": "Crack, break",
+        "options": [
+          "Crack, break",
+          "Get angry",
+          "Shell",
+          "Lesson"
+        ],
+        "correctAnswerFr": "Se fendre, casser",
+        "optionsFr": [
+          "Se fendre, casser",
+          "Se fâcher",
+          "Carapace",
+          "Leçon"
+        ],
+        "explain": "\"Fọ́\" = Crack, break.",
+        "explainFr": "« Fọ́ » = Se fendre, casser."
+      },
+      {
+        "id": "yo-k7c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀kọ́\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀kọ́ » ?",
+        "correctAnswer": "Lesson",
+        "options": [
+          "Get angry",
+          "Lesson",
+          "Crack, break",
+          "Fall down"
+        ],
+        "correctAnswerFr": "Leçon",
+        "optionsFr": [
+          "Se fâcher",
+          "Leçon",
+          "Se fendre, casser",
+          "Tomber"
+        ],
+        "explain": "Careful: ẹ̀kọ́ (lesson) and ẹ̀kọ (corn pap) differ only in tone!",
+        "explainFr": "Attention : ẹ̀kọ́ (leçon) et ẹ̀kọ (bouillie) ne diffèrent que par le ton !"
+      },
+      {
+        "id": "yo-k7c3-q9",
+        "type": "multiple-choice",
+        "question": "He lands hard. What happens to his shell?",
+        "questionFr": "Il atterrit durement. Qu'arrive-t-il à sa carapace ?",
+        "correctAnswer": "It cracks",
+        "options": [
+          "It cracks",
+          "It turns gold",
+          "It grows wings",
+          "Nothing"
+        ],
+        "correctAnswerFr": "Elle se fend",
+        "optionsFr": [
+          "Elle se fend",
+          "Elle devient dorée",
+          "Il lui pousse des ailes",
+          "Rien"
+        ],
+        "explain": "That is why, the tale says, the tortoise's shell is in pieces to this day.",
+        "explainFr": "C'est pourquoi, dit le conte, la carapace de la tortue est en morceaux jusqu'à ce jour."
+      },
+      {
+        "id": "yo-k7c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shell\" in Yoruba?",
+        "questionFr": "Comment dit-on « Carapace » en yoruba ?",
+        "correctAnswer": "Ìkarahun",
+        "options": [
+          "Gbà padà",
+          "Bínú",
+          "Ìkarahun",
+          "Ẹ̀kọ́"
+        ],
+        "explain": "\"Ìkarahun\" = Shell.",
+        "explainFr": "« Ìkarahun » = Carapace."
+      },
+      {
+        "id": "yo-k7c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lesson\" in Yoruba?",
+        "questionFr": "Comment dit-on « Leçon » en yoruba ?",
+        "correctAnswer": "Ẹ̀kọ́",
+        "options": [
+          "Ẹ̀kọ́",
+          "Bínú",
+          "Já bọ́",
+          "Fọ́"
+        ],
+        "explain": "Careful: ẹ̀kọ́ (lesson) and ẹ̀kọ (corn pap) differ only in tone!",
+        "explainFr": "Attention : ẹ̀kọ́ (leçon) et ẹ̀kọ (bouillie) ne diffèrent que par le ton !"
+      },
+      {
+        "id": "yo-k7c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Crack, break\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se fendre, casser » en yoruba ?",
+        "correctAnswer": "Fọ́",
+        "options": [
+          "Bínú",
+          "Já bọ́",
+          "Fọ́",
+          "Ìkarahun"
+        ],
+        "explain": "\"Fọ́\" = Crack, break.",
+        "explainFr": "« Fọ́ » = Se fendre, casser."
+      },
+      {
+        "id": "yo-k7c3-q13",
+        "type": "multiple-choice",
+        "question": "What is the ẹ̀kọ́ (lesson) of the tale?",
+        "questionFr": "Quelle est l'ẹ̀kọ́ (leçon) du conte ?",
+        "correctAnswer": "Greed brings a fall",
+        "options": [
+          "Greed brings a fall",
+          "Always fly",
+          "Birds are bad",
+          "Eat fast"
+        ],
+        "correctAnswerFr": "L'avidité mène à la chute",
+        "optionsFr": [
+          "L'avidité mène à la chute",
+          "Il faut toujours voler",
+          "Les oiseaux sont méchants",
+          "Mange vite"
+        ]
+      },
+      {
+        "id": "yo-k7c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take back\" in Yoruba?",
+        "questionFr": "Comment dit-on « Reprendre » en yoruba ?",
+        "correctAnswer": "Gbà padà",
+        "options": [
+          "Gbà padà",
+          "Já bọ́",
+          "Ìkarahun",
+          "Bínú"
+        ],
+        "explain": "\"Gbà padà\" = Take back.",
+        "explainFr": "« Gbà padà » = Reprendre."
+      },
+      {
+        "id": "yo-k7c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Take back\" in Yoruba",
+        "questionFr": "Écris « Reprendre » en yoruba",
+        "correctAnswer": "Gbà padà",
+        "explain": "\"Gbà padà\" = Take back.",
+        "explainFr": "« Gbà padà » = Reprendre."
+      },
+      {
+        "id": "yo-k7c3-q16",
+        "type": "type-answer",
+        "question": "Type \"Fall down\" in Yoruba",
+        "questionFr": "Écris « Tomber » en yoruba",
+        "correctAnswer": "Já bọ́",
+        "explain": "\"Já bọ́\" = Fall down.",
+        "explainFr": "« Já bọ́ » = Tomber."
+      },
+      {
+        "id": "yo-k7c3-q17",
+        "type": "multiple-choice",
+        "question": "Which proverb from the palace fits Ìjàpá's lesson?",
+        "questionFr": "Quel proverbe du palais convient à la leçon d'Ìjàpá ?",
+        "correctAnswer": "Ìwà lẹ̀wà",
+        "options": [
+          "Ìwà lẹ̀wà",
+          "Ìlera ni ọrọ̀",
+          "Ẹ kú ọdún",
+          "Ó dàbọ̀"
+        ],
+        "explain": "Good character is the real beauty: Ìjàpá was clever, but his character failed him.",
+        "explainFr": "Le bon caractère est la vraie beauté : Ìjàpá était malin, mais son caractère l'a trahi."
+      },
+      {
+        "id": "yo-k7c3-q18",
+        "type": "type-answer",
+        "question": "Type \"Get angry\" in Yoruba",
+        "questionFr": "Écris « Se fâcher » en yoruba",
+        "correctAnswer": "Bínú",
+        "explain": "\"Bínú\" = Get angry.",
+        "explainFr": "« Bínú » = Se fâcher."
+      },
+      {
+        "id": "yo-k7c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fall down\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tomber » en yoruba ?",
+        "correctAnswer": "Já bọ́",
+        "options": [
+          "Já bọ́",
+          "Bínú",
+          "Ìkarahun",
+          "Ẹ̀kọ́"
+        ],
+        "explain": "\"Já bọ́\" = Fall down.",
+        "explainFr": "« Já bọ́ » = Tomber."
+      },
+      {
+        "id": "yo-k7c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get angry\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se fâcher » en yoruba ?",
+        "correctAnswer": "Bínú",
+        "options": [
+          "Ìkarahun",
+          "Já bọ́",
+          "Bínú",
+          "Fọ́"
+        ],
+        "explain": "\"Bínú\" = Get angry.",
+        "explainFr": "« Bínú » = Se fâcher."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7c-4",
+    "stageId": "yoruba-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Sọ ìtàn: tell your own",
+    "titleFr": "Sọ ìtàn : raconte le tien",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7c4-q1",
+        "type": "multiple-choice",
+        "question": "Your turn! Olóyè Àjàyí says \"Sọ ìtàn kan fún wa.\" What should you do?",
+        "questionFr": "À toi ! Olóyè Àjàyí dit « Sọ ìtàn kan fún wa. » Que dois-tu faire ?",
+        "correctAnswer": "Tell us a story",
+        "options": [
+          "Tell us a story",
+          "Sing a song",
+          "Go to bed",
+          "Cook dinner"
+        ],
+        "correctAnswerFr": "Nous raconter une histoire",
+        "optionsFr": [
+          "Nous raconter une histoire",
+          "Chanter une chanson",
+          "Aller au lit",
+          "Faire le dîner"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Sọ ìtàn kan fún wa.",
+          "wave": true,
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k7c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sọ ìtàn\" mean?",
+        "questionFr": "Que veut dire « Sọ ìtàn » ?",
+        "correctAnswer": "Tell a story",
+        "options": [
+          "At the end",
+          "After that, then",
+          "Tell a story",
+          "Laughter"
+        ],
+        "correctAnswerFr": "Raconter une histoire",
+        "optionsFr": [
+          "À la fin",
+          "Ensuite",
+          "Raconter une histoire",
+          "Rire"
+        ],
+        "explain": "\"Sọ ìtàn\" = Tell a story.",
+        "explainFr": "« Sọ ìtàn » = Raconter une histoire."
+      },
+      {
+        "id": "yo-k7c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ní ìbẹ̀rẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ní ìbẹ̀rẹ̀ » ?",
+        "correctAnswer": "At the beginning",
+        "options": [
+          "After that, then",
+          "At the beginning",
+          "Tell a story",
+          "At the end"
+        ],
+        "correctAnswerFr": "Au début",
+        "optionsFr": [
+          "Ensuite",
+          "Au début",
+          "Raconter une histoire",
+          "À la fin"
+        ],
+        "explain": "\"Ní ìbẹ̀rẹ̀\" = At the beginning.",
+        "explainFr": "« Ní ìbẹ̀rẹ̀ » = Au début."
+      },
+      {
+        "id": "yo-k7c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Lẹ́yìn náà\" mean?",
+        "questionFr": "Que veut dire « Lẹ́yìn náà » ?",
+        "correctAnswer": "After that, then",
+        "options": [
+          "At the end",
+          "At the beginning",
+          "Laughter",
+          "After that, then"
+        ],
+        "correctAnswerFr": "Ensuite",
+        "optionsFr": [
+          "À la fin",
+          "Au début",
+          "Rire",
+          "Ensuite"
+        ],
+        "explain": "\"Lẹ́yìn náà\" = After that, then.",
+        "explainFr": "« Lẹ́yìn náà » = Ensuite."
+      },
+      {
+        "id": "yo-k7c4-q5",
+        "type": "multiple-choice",
+        "question": "How do you open your tale?",
+        "questionFr": "Comment ouvres-tu ton conte ?",
+        "correctAnswer": "Àlọ́ o!",
+        "options": [
+          "Àlọ́ o!",
+          "Ààlọ̀!",
+          "Ó dàbọ̀!",
+          "Ẹ kú ọdún!"
+        ]
+      },
+      {
+        "id": "yo-k7c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ní ìparí\" mean?",
+        "questionFr": "Que veut dire « Ní ìparí » ?",
+        "correctAnswer": "At the end",
+        "options": [
+          "Laughter",
+          "At the beginning",
+          "At the end",
+          "That's why"
+        ],
+        "correctAnswerFr": "À la fin",
+        "optionsFr": [
+          "Rire",
+          "Au début",
+          "À la fin",
+          "C'est pourquoi"
+        ],
+        "explain": "\"Ní ìparí\" = At the end.",
+        "explainFr": "« Ní ìparí » = À la fin."
+      },
+      {
+        "id": "yo-k7c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ìdí abájọ\" mean?",
+        "questionFr": "Que veut dire « Ìdí abájọ » ?",
+        "correctAnswer": "That's why",
+        "options": [
+          "After that, then",
+          "Laughter",
+          "That's why",
+          "At the beginning"
+        ],
+        "correctAnswerFr": "C'est pourquoi",
+        "optionsFr": [
+          "Ensuite",
+          "Rire",
+          "C'est pourquoi",
+          "Au début"
+        ],
+        "explain": "\"Ìdí abájọ\" = that is the reason: tales often end with it.",
+        "explainFr": "« Ìdí abájọ » = voilà la raison : les contes finissent souvent ainsi."
+      },
+      {
+        "id": "yo-k7c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀rín\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀rín » ?",
+        "correctAnswer": "Laughter",
+        "options": [
+          "At the end",
+          "After that, then",
+          "Laughter",
+          "That's why"
+        ],
+        "correctAnswerFr": "Rire",
+        "optionsFr": [
+          "À la fin",
+          "Ensuite",
+          "Rire",
+          "C'est pourquoi"
+        ],
+        "explain": "\"Ẹ̀rín\" = Laughter.",
+        "explainFr": "« Ẹ̀rín » = Rire."
+      },
+      {
+        "id": "yo-k7c4-q9",
+        "type": "multiple-choice",
+        "question": "Put the story in order: beginning, then...",
+        "questionFr": "Mets le conte dans l'ordre : le début, puis...",
+        "correctAnswer": "Lẹ́yìn náà",
+        "options": [
+          "Lẹ́yìn náà",
+          "Ní ìbẹ̀rẹ̀",
+          "Àlọ́ o",
+          "Ààlọ̀"
+        ]
+      },
+      {
+        "id": "yo-k7c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"At the end\" in Yoruba?",
+        "questionFr": "Comment dit-on « À la fin » en yoruba ?",
+        "correctAnswer": "Ní ìparí",
+        "options": [
+          "Ẹ̀rín",
+          "Ní ìparí",
+          "Sọ ìtàn",
+          "Ìdí abájọ"
+        ],
+        "explain": "\"Ní ìparí\" = At the end.",
+        "explainFr": "« Ní ìparí » = À la fin."
+      },
+      {
+        "id": "yo-k7c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Laughter\" in Yoruba?",
+        "questionFr": "Comment dit-on « Rire » en yoruba ?",
+        "correctAnswer": "Ẹ̀rín",
+        "options": [
+          "Lẹ́yìn náà",
+          "Ní ìparí",
+          "Ẹ̀rín",
+          "Ìdí abájọ"
+        ],
+        "explain": "\"Ẹ̀rín\" = Laughter.",
+        "explainFr": "« Ẹ̀rín » = Rire."
+      },
+      {
+        "id": "yo-k7c4-q12",
+        "type": "type-answer",
+        "question": "Type \"After that, then\" in Yoruba",
+        "questionFr": "Écris « Ensuite » en yoruba",
+        "correctAnswer": "Lẹ́yìn náà",
+        "explain": "\"Lẹ́yìn náà\" = After that, then.",
+        "explainFr": "« Lẹ́yìn náà » = Ensuite."
+      },
+      {
+        "id": "yo-k7c4-q13",
+        "type": "multiple-choice",
+        "question": "You end: \"Ìdí abájọ tí ìkarahun ìjàpá fi fọ́.\" What does it explain?",
+        "questionFr": "Tu finis : « Ìdí abájọ tí ìkarahun ìjàpá fi fọ́. » Qu'est-ce que ça explique ?",
+        "correctAnswer": "Why the tortoise's shell is cracked",
+        "options": [
+          "Why the tortoise's shell is cracked",
+          "Why birds sing",
+          "Why yams are big",
+          "Why drums talk"
+        ],
+        "correctAnswerFr": "Pourquoi la carapace de la tortue est fendue",
+        "optionsFr": [
+          "Pourquoi la carapace de la tortue est fendue",
+          "Pourquoi les oiseaux chantent",
+          "Pourquoi les ignames sont grosses",
+          "Pourquoi les tambours parlent"
+        ]
+      },
+      {
+        "id": "yo-k7c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"After that, then\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ensuite » en yoruba ?",
+        "correctAnswer": "Lẹ́yìn náà",
+        "options": [
+          "Ní ìbẹ̀rẹ̀",
+          "Sọ ìtàn",
+          "Lẹ́yìn náà",
+          "Ní ìparí"
+        ],
+        "explain": "\"Lẹ́yìn náà\" = After that, then.",
+        "explainFr": "« Lẹ́yìn náà » = Ensuite."
+      },
+      {
+        "id": "yo-k7c4-q15",
+        "type": "type-answer",
+        "question": "Type \"At the beginning\" in Yoruba",
+        "questionFr": "Écris « Au début » en yoruba",
+        "correctAnswer": "Ní ìbẹ̀rẹ̀",
+        "explain": "\"Ní ìbẹ̀rẹ̀\" = At the beginning.",
+        "explainFr": "« Ní ìbẹ̀rẹ̀ » = Au début."
+      },
+      {
+        "id": "yo-k7c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"That's why\" in Yoruba?",
+        "questionFr": "Comment dit-on « C'est pourquoi » en yoruba ?",
+        "correctAnswer": "Ìdí abájọ",
+        "options": [
+          "Ìdí abájọ",
+          "Lẹ́yìn náà",
+          "Ní ìparí",
+          "Sọ ìtàn"
+        ],
+        "explain": "\"Ìdí abájọ\" = that is the reason: tales often end with it.",
+        "explainFr": "« Ìdí abájọ » = voilà la raison : les contes finissent souvent ainsi."
+      },
+      {
+        "id": "yo-k7c4-q17",
+        "type": "multiple-choice",
+        "question": "Everyone laughs: \"Ẹ̀rín pa wá!\" How was your story?",
+        "questionFr": "Tout le monde rit : « Ẹ̀rín pa wá ! » Comment était ton conte ?",
+        "correctAnswer": "Very funny",
+        "options": [
+          "Very funny",
+          "Very sad",
+          "Too long",
+          "Boring"
+        ],
+        "correctAnswerFr": "Très drôle",
+        "optionsFr": [
+          "Très drôle",
+          "Très triste",
+          "Trop long",
+          "Ennuyeux"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ẹ̀rín pa wá!",
+          "wave": true
+        }
+      },
+      {
+        "id": "yo-k7c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell a story\" in Yoruba?",
+        "questionFr": "Comment dit-on « Raconter une histoire » en yoruba ?",
+        "correctAnswer": "Sọ ìtàn",
+        "options": [
+          "Ní ìparí",
+          "Ìdí abájọ",
+          "Ẹ̀rín",
+          "Sọ ìtàn"
+        ],
+        "explain": "\"Sọ ìtàn\" = Tell a story.",
+        "explainFr": "« Sọ ìtàn » = Raconter une histoire."
+      },
+      {
+        "id": "yo-k7c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"At the beginning\" in Yoruba?",
+        "questionFr": "Comment dit-on « Au début » en yoruba ?",
+        "correctAnswer": "Ní ìbẹ̀rẹ̀",
+        "options": [
+          "Sọ ìtàn",
+          "Ìdí abájọ",
+          "Ní ìbẹ̀rẹ̀",
+          "Lẹ́yìn náà"
+        ],
+        "explain": "\"Ní ìbẹ̀rẹ̀\" = At the beginning.",
+        "explainFr": "« Ní ìbẹ̀rẹ̀ » = Au début."
+      },
+      {
+        "id": "yo-k7c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Tell a story\" in Yoruba",
+        "questionFr": "Écris « Raconter une histoire » en yoruba",
+        "correctAnswer": "Sọ ìtàn",
+        "explain": "\"Sọ ìtàn\" = Tell a story.",
+        "explainFr": "« Sọ ìtàn » = Raconter une histoire."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7c-5",
+    "stageId": "yoruba-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the story chest",
+    "titleFr": "Révision : le coffre des contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7c5-q1",
+        "type": "multiple-choice",
+        "question": "What is the ẹ̀kọ́ (lesson) of the tale?",
+        "questionFr": "Quelle est l'ẹ̀kọ́ (leçon) du conte ?",
+        "correctAnswer": "Greed brings a fall",
+        "options": [
+          "Greed brings a fall",
+          "Always fly",
+          "Birds are bad",
+          "Eat fast"
+        ],
+        "correctAnswerFr": "L'avidité mène à la chute",
+        "optionsFr": [
+          "L'avidité mène à la chute",
+          "Il faut toujours voler",
+          "Les oiseaux sont méchants",
+          "Mange vite"
+        ]
+      },
+      {
+        "id": "yo-k7c5-q2",
+        "type": "type-answer",
+        "question": "Type \"At the beginning\" in Yoruba",
+        "questionFr": "Écris « Au début » en yoruba",
+        "correctAnswer": "Ní ìbẹ̀rẹ̀",
+        "explain": "\"Ní ìbẹ̀rẹ̀\" = At the beginning.",
+        "explainFr": "« Ní ìbẹ̀rẹ̀ » = Au début."
+      },
+      {
+        "id": "yo-k7c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fall down\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tomber » en yoruba ?",
+        "correctAnswer": "Já bọ́",
+        "options": [
+          "Já bọ́",
+          "Bínú",
+          "Ìkarahun",
+          "Ẹ̀kọ́"
+        ],
+        "explain": "\"Já bọ́\" = Fall down.",
+        "explainFr": "« Já bọ́ » = Tomber."
+      },
+      {
+        "id": "yo-k7c5-q4",
+        "type": "type-answer",
+        "question": "Type \"Story, history\" in Yoruba",
+        "questionFr": "Écris « Histoire » en yoruba",
+        "correctAnswer": "Ìtàn",
+        "explain": "\"Ìtàn\" = Story, history.",
+        "explainFr": "« Ìtàn » = Histoire."
+      },
+      {
+        "id": "yo-k7c5-q5",
+        "type": "type-answer",
+        "question": "Type \"Fall down\" in Yoruba",
+        "questionFr": "Écris « Tomber » en yoruba",
+        "correctAnswer": "Já bọ́",
+        "explain": "\"Já bọ́\" = Fall down.",
+        "explainFr": "« Já bọ́ » = Tomber."
+      },
+      {
+        "id": "yo-k7c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ní ìparí\" mean?",
+        "questionFr": "Que veut dire « Ní ìparí » ?",
+        "correctAnswer": "At the end",
+        "options": [
+          "Laughter",
+          "At the beginning",
+          "At the end",
+          "That's why"
+        ],
+        "correctAnswerFr": "À la fin",
+        "optionsFr": [
+          "Rire",
+          "Au début",
+          "À la fin",
+          "C'est pourquoi"
+        ],
+        "explain": "\"Ní ìparí\" = At the end.",
+        "explainFr": "« Ní ìparí » = À la fin."
+      },
+      {
+        "id": "yo-k7c5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"After that, then\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ensuite » en yoruba ?",
+        "correctAnswer": "Lẹ́yìn náà",
+        "options": [
+          "Ní ìbẹ̀rẹ̀",
+          "Sọ ìtàn",
+          "Lẹ́yìn náà",
+          "Ní ìparí"
+        ],
+        "explain": "\"Lẹ́yìn náà\" = After that, then.",
+        "explainFr": "« Lẹ́yìn náà » = Ensuite."
+      },
+      {
+        "id": "yo-k7c5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gbọ́\" mean?",
+        "questionFr": "Que veut dire « Gbọ́ » ?",
+        "correctAnswer": "Listen, hear",
+        "options": [
+          "The listeners' answer",
+          "Listen, hear",
+          "The storyteller's call",
+          "Story, history"
+        ],
+        "correctAnswerFr": "Écouter, entendre",
+        "optionsFr": [
+          "La réponse des auditeurs",
+          "Écouter, entendre",
+          "L'appel du conteur",
+          "Histoire"
+        ],
+        "explain": "\"Gbọ́\" = Listen, hear.",
+        "explainFr": "« Gbọ́ » = Écouter, entendre."
+      },
+      {
+        "id": "yo-k7c5-q9",
+        "type": "multiple-choice",
+        "question": "Which word describes Ìjàpá here?",
+        "questionFr": "Quel mot décrit Ìjàpá ici ?",
+        "correctAnswer": "Ọ̀kánjúwà",
+        "options": [
+          "Ọ̀kánjúwà",
+          "Inú rere",
+          "Sùúrù",
+          "Ìṣọ̀kan"
+        ]
+      },
+      {
+        "id": "yo-k7c5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Já bọ́\" mean?",
+        "questionFr": "Que veut dire « Já bọ́ » ?",
+        "correctAnswer": "Fall down",
+        "options": [
+          "Lesson",
+          "Shell",
+          "Crack, break",
+          "Fall down"
+        ],
+        "correctAnswerFr": "Tomber",
+        "optionsFr": [
+          "Leçon",
+          "Carapace",
+          "Se fendre, casser",
+          "Tomber"
+        ],
+        "explain": "\"Já bọ́\" = Fall down.",
+        "explainFr": "« Já bọ́ » = Tomber."
+      },
+      {
+        "id": "yo-k7c5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Ẹ jókòó, kí ẹ gbọ́ àlọ́.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Ẹ jókòó, kí ẹ gbọ́ àlọ́. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen to the tale.",
+        "explainFr": "Asseyez-vous et écoutez le conte.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jókòó, kí ẹ gbọ́ àlọ́.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k7c5-q12",
+        "type": "multiple-choice",
+        "question": "Each bird gives him one ìyẹ́. What is ìyẹ́?",
+        "questionFr": "Chaque oiseau lui donne une ìyẹ́. Qu'est-ce que ìyẹ́ ?",
+        "correctAnswer": "Feather",
+        "options": [
+          "Feather",
+          "Stone",
+          "Yam",
+          "Cup"
+        ],
+        "correctAnswerFr": "Plume",
+        "optionsFr": [
+          "Plume",
+          "Pierre",
+          "Igname",
+          "Tasse"
+        ]
+      },
+      {
+        "id": "yo-k7c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀kọ́\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀kọ́ » ?",
+        "correctAnswer": "Lesson",
+        "options": [
+          "Get angry",
+          "Lesson",
+          "Crack, break",
+          "Fall down"
+        ],
+        "correctAnswerFr": "Leçon",
+        "optionsFr": [
+          "Se fâcher",
+          "Leçon",
+          "Se fendre, casser",
+          "Tomber"
+        ],
+        "explain": "Careful: ẹ̀kọ́ (lesson) and ẹ̀kọ (corn pap) differ only in tone!",
+        "explainFr": "Attention : ẹ̀kọ́ (leçon) et ẹ̀kọ (bouillie) ne diffèrent que par le ton !"
+      },
+      {
+        "id": "yo-k7c5-q14",
+        "type": "type-answer",
+        "question": "Type \"The storyteller's call\" in Yoruba",
+        "questionFr": "Écris « L'appel du conteur » en yoruba",
+        "correctAnswer": "Àlọ́ o",
+        "explain": "\"Àlọ́ o!\" opens a tale; everyone answers \"Ààlọ̀!\"",
+        "explainFr": "« Àlọ́ o ! » ouvre un conte ; tout le monde répond « Ààlọ̀ ! »"
+      },
+      {
+        "id": "yo-k7c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell a story\" in Yoruba?",
+        "questionFr": "Comment dit-on « Raconter une histoire » en yoruba ?",
+        "correctAnswer": "Sọ ìtàn",
+        "options": [
+          "Ní ìparí",
+          "Ìdí abájọ",
+          "Ẹ̀rín",
+          "Sọ ìtàn"
+        ],
+        "explain": "\"Sọ ìtàn\" = Tell a story.",
+        "explainFr": "« Sọ ìtàn » = Raconter une histoire."
+      },
+      {
+        "id": "yo-k7c5-q16",
+        "type": "multiple-choice",
+        "question": "What is \"ẹyẹ\"?",
+        "questionFr": "Que veut dire « ẹyẹ » ?",
+        "correctAnswer": "Bird",
+        "options": [
+          "Bird",
+          "Tortoise",
+          "Goat",
+          "Fish"
+        ],
+        "correctAnswerFr": "Oiseau",
+        "optionsFr": [
+          "Oiseau",
+          "Tortue",
+          "Chèvre",
+          "Poisson"
+        ]
+      },
+      {
+        "id": "yo-k7c5-q17",
+        "type": "multiple-choice",
+        "question": "Ìjàpá tells the birds his name is now \"Gbogbo yín\" (all of you). The food is \"for all of you\"... who eats it?",
+        "questionFr": "Ìjàpá dit aux oiseaux qu'il s'appelle maintenant « Gbogbo yín » (vous tous). Le repas est « pour vous tous »... qui le mange ?",
+        "correctAnswer": "The tortoise, alone",
+        "options": [
+          "The tortoise, alone",
+          "The birds",
+          "The king",
+          "Nobody"
+        ],
+        "correctAnswerFr": "La tortue, toute seule",
+        "optionsFr": [
+          "La tortue, toute seule",
+          "Les oiseaux",
+          "Le roi",
+          "Personne"
+        ],
+        "explain": "A trick with words: his greed (ọ̀kánjúwà) wins... for now.",
+        "explainFr": "Une ruse de mots : son avidité (ọ̀kánjúwà) gagne... pour l'instant."
+      },
+      {
+        "id": "yo-k7c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Ìyẹ́\" mean?",
+        "questionFr": "Que veut dire « Ìyẹ́ » ?",
+        "correctAnswer": "Feather",
+        "options": [
+          "Bird",
+          "Tortoise",
+          "Sky, heaven",
+          "Feather"
+        ],
+        "correctAnswerFr": "Plume",
+        "optionsFr": [
+          "Oiseau",
+          "Tortue",
+          "Ciel",
+          "Plume"
+        ],
+        "explain": "\"Ìyẹ́\" = Feather.",
+        "explainFr": "« Ìyẹ́ » = Plume."
+      },
+      {
+        "id": "yo-k7c5-q19",
+        "type": "multiple-choice",
+        "question": "Who is the hero of most Yoruba àlọ́?",
+        "questionFr": "Qui est le héros de la plupart des àlọ́ ?",
+        "correctAnswer": "The tortoise",
+        "options": [
+          "The tortoise",
+          "The king",
+          "A drummer",
+          "A teacher"
+        ],
+        "correctAnswerFr": "La tortue",
+        "optionsFr": [
+          "La tortue",
+          "Le roi",
+          "Un tambourineur",
+          "Un enseignant"
+        ]
+      },
+      {
+        "id": "yo-k7c5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ní ìbẹ̀rẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ní ìbẹ̀rẹ̀ » ?",
+        "correctAnswer": "At the beginning",
+        "options": [
+          "After that, then",
+          "At the beginning",
+          "Tell a story",
+          "At the end"
+        ],
+        "correctAnswerFr": "Au début",
+        "optionsFr": [
+          "Ensuite",
+          "Au début",
+          "Raconter une histoire",
+          "À la fin"
+        ],
+        "explain": "\"Ní ìbẹ̀rẹ̀\" = At the beginning.",
+        "explainFr": "« Ní ìbẹ̀rẹ̀ » = Au début."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7c-6",
+    "stageId": "yoruba-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Alẹ́ àlọ́: a night of tales",
+    "titleFr": "Alẹ́ àlọ́ : une nuit de contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7c6-q1",
+        "type": "multiple-choice",
+        "question": "The last night of the festival. Everyone sits round the fire. Olóyè Àjàyí: \"Àlọ́ o!\"",
+        "questionFr": "La dernière nuit de la fête. Tous autour du feu. Olóyè Àjàyí : « Àlọ́ o ! »",
+        "correctAnswer": "Ààlọ̀!",
+        "options": [
+          "Ààlọ̀!",
+          "Àlọ́ o!",
+          "Àṣẹ!",
+          "Ẹ ṣé!"
+        ]
+      },
+      {
+        "id": "yo-k7c6-q2",
+        "type": "type-answer",
+        "question": "Type \"The storyteller's call\" in Yoruba",
+        "questionFr": "Écris « L'appel du conteur » en yoruba",
+        "correctAnswer": "Àlọ́ o",
+        "explain": "\"Àlọ́ o!\" opens a tale; everyone answers \"Ààlọ̀!\"",
+        "explainFr": "« Àlọ́ o ! » ouvre un conte ; tout le monde répond « Ààlọ̀ ! »"
+      },
+      {
+        "id": "yo-k7c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ìkarahun\" mean?",
+        "questionFr": "Que veut dire « Ìkarahun » ?",
+        "correctAnswer": "Shell",
+        "options": [
+          "Shell",
+          "Crack, break",
+          "Get angry",
+          "Take back"
+        ],
+        "correctAnswerFr": "Carapace",
+        "optionsFr": [
+          "Carapace",
+          "Se fendre, casser",
+          "Se fâcher",
+          "Reprendre"
+        ],
+        "explain": "\"Ìkarahun\" = Shell.",
+        "explainFr": "« Ìkarahun » = Carapace."
+      },
+      {
+        "id": "yo-k7c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Ẹ jókòó, ẹ gbọ́.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Ẹ jókòó, ẹ gbọ́. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jókòó, ẹ gbọ́.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k7c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ìyẹ́\" mean?",
+        "questionFr": "Que veut dire « Ìyẹ́ » ?",
+        "correctAnswer": "Feather",
+        "options": [
+          "Bird",
+          "Tortoise",
+          "Sky, heaven",
+          "Feather"
+        ],
+        "correctAnswerFr": "Plume",
+        "optionsFr": [
+          "Oiseau",
+          "Tortue",
+          "Ciel",
+          "Plume"
+        ],
+        "explain": "\"Ìyẹ́\" = Feather.",
+        "explainFr": "« Ìyẹ́ » = Plume."
+      },
+      {
+        "id": "yo-k7c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ọ̀run\" mean?",
+        "questionFr": "Que veut dire « Ọ̀run » ?",
+        "correctAnswer": "Sky, heaven",
+        "options": [
+          "Feather",
+          "Bird",
+          "Sky, heaven",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Ciel",
+        "optionsFr": [
+          "Plume",
+          "Oiseau",
+          "Ciel",
+          "Tortue"
+        ],
+        "explain": "\"Ọ̀run\" = Sky, heaven.",
+        "explainFr": "« Ọ̀run » = Ciel."
+      },
+      {
+        "id": "yo-k7c6-q7",
+        "type": "multiple-choice",
+        "question": "\"Ìgbà kan, Ìjàpá...\" Who is the tale about?",
+        "questionFr": "« Ìgbà kan, Ìjàpá... » De qui parle le conte ?",
+        "correctAnswer": "The tortoise",
+        "options": [
+          "The tortoise",
+          "The goat",
+          "The king",
+          "The drum"
+        ],
+        "correctAnswerFr": "La tortue",
+        "optionsFr": [
+          "La tortue",
+          "La chèvre",
+          "Le roi",
+          "Le tambour"
+        ]
+      },
+      {
+        "id": "yo-k7c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"After that, then\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ensuite » en yoruba ?",
+        "correctAnswer": "Lẹ́yìn náà",
+        "options": [
+          "Ní ìbẹ̀rẹ̀",
+          "Sọ ìtàn",
+          "Lẹ́yìn náà",
+          "Ní ìparí"
+        ],
+        "explain": "\"Lẹ́yìn náà\" = After that, then.",
+        "explainFr": "« Lẹ́yìn náà » = Ensuite."
+      },
+      {
+        "id": "yo-k7c6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Fọ́\" mean?",
+        "questionFr": "Que veut dire « Fọ́ » ?",
+        "correctAnswer": "Crack, break",
+        "options": [
+          "Crack, break",
+          "Get angry",
+          "Shell",
+          "Lesson"
+        ],
+        "correctAnswerFr": "Se fendre, casser",
+        "optionsFr": [
+          "Se fendre, casser",
+          "Se fâcher",
+          "Carapace",
+          "Leçon"
+        ],
+        "explain": "\"Fọ́\" = Crack, break.",
+        "explainFr": "« Fọ́ » = Se fendre, casser."
+      },
+      {
+        "id": "yo-k7c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Gbé omi wá fún Olóyè.\"",
+        "questionFr": "Fais ce que dit Bísí : « Gbé omi wá fún Olóyè. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Water for the storyteller.",
+        "explainFr": "De l'eau pour le conteur.",
+        "act": {
+          "scene": "obi",
+          "line": "Gbé omi wá fún Olóyè.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k7c6-q11",
+        "type": "multiple-choice",
+        "question": "The hungry birds are angry. What do they do with their feathers?",
+        "questionFr": "Les oiseaux affamés sont fâchés. Que font-ils de leurs plumes ?",
+        "correctAnswer": "Take them back",
+        "options": [
+          "Take them back",
+          "Give him more",
+          "Sell them",
+          "Cook them"
+        ],
+        "correctAnswerFr": "Ils les reprennent",
+        "optionsFr": [
+          "Ils les reprennent",
+          "Ils lui en donnent plus",
+          "Ils les vendent",
+          "Ils les cuisent"
+        ]
+      },
+      {
+        "id": "yo-k7c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Once upon a time\" in Yoruba?",
+        "questionFr": "Comment dit-on « Il était une fois » en yoruba ?",
+        "correctAnswer": "Ìgbà kan",
+        "options": [
+          "Àlọ́",
+          "Ìtàn",
+          "Àlọ́ o!",
+          "Ìgbà kan"
+        ],
+        "explain": "\"Ìgbà kan\" = one time: once upon a time.",
+        "explainFr": "« Ìgbà kan » = une fois : il était une fois."
+      },
+      {
+        "id": "yo-k7c6-q13",
+        "type": "multiple-choice",
+        "question": "The tale's lesson about greed:",
+        "questionFr": "La leçon du conte sur l'avidité :",
+        "correctAnswer": "Greed brings a fall",
+        "options": [
+          "Greed brings a fall",
+          "Always fly",
+          "Eat alone",
+          "Never share"
+        ],
+        "correctAnswerFr": "L'avidité mène à la chute",
+        "optionsFr": [
+          "L'avidité mène à la chute",
+          "Il faut toujours voler",
+          "Mange seul",
+          "Ne partage jamais"
+        ]
+      },
+      {
+        "id": "yo-k7c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Gbọ́\" mean?",
+        "questionFr": "Que veut dire « Gbọ́ » ?",
+        "correctAnswer": "Listen, hear",
+        "options": [
+          "The listeners' answer",
+          "Listen, hear",
+          "The storyteller's call",
+          "Story, history"
+        ],
+        "correctAnswerFr": "Écouter, entendre",
+        "optionsFr": [
+          "La réponse des auditeurs",
+          "Écouter, entendre",
+          "L'appel du conteur",
+          "Histoire"
+        ],
+        "explain": "\"Gbọ́\" = Listen, hear.",
+        "explainFr": "« Gbọ́ » = Écouter, entendre."
+      },
+      {
+        "id": "yo-k7c6-q15",
+        "type": "multiple-choice",
+        "question": "What is \"ẹyẹ\"?",
+        "questionFr": "Que veut dire « ẹyẹ » ?",
+        "correctAnswer": "Bird",
+        "options": [
+          "Bird",
+          "Tortoise",
+          "Goat",
+          "Fish"
+        ],
+        "correctAnswerFr": "Oiseau",
+        "optionsFr": [
+          "Oiseau",
+          "Tortue",
+          "Chèvre",
+          "Poisson"
+        ]
+      },
+      {
+        "id": "yo-k7c6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Ẹ jẹ́ ká jó fún ìparí ọdún!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Ẹ jẹ́ ká jó fún ìparí ọdún! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "One last dance for the end of the festival.",
+        "explainFr": "Une dernière danse pour la fin de la fête.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jẹ́ ká jó fún ìparí ọdún!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k7c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Lẹ́yìn náà\" mean?",
+        "questionFr": "Que veut dire « Lẹ́yìn náà » ?",
+        "correctAnswer": "After that, then",
+        "options": [
+          "At the end",
+          "At the beginning",
+          "Laughter",
+          "After that, then"
+        ],
+        "correctAnswerFr": "Ensuite",
+        "optionsFr": [
+          "À la fin",
+          "Au début",
+          "Rire",
+          "Ensuite"
+        ],
+        "explain": "\"Lẹ́yìn náà\" = After that, then.",
+        "explainFr": "« Lẹ́yìn náà » = Ensuite."
+      },
+      {
+        "id": "yo-k7c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you open your tale?",
+        "questionFr": "Comment ouvres-tu ton conte ?",
+        "correctAnswer": "Àlọ́ o!",
+        "options": [
+          "Àlọ́ o!",
+          "Ààlọ̀!",
+          "Ó dàbọ̀!",
+          "Ẹ kú ọdún!"
+        ]
+      },
+      {
+        "id": "yo-k7c6-q19",
+        "type": "multiple-choice",
+        "question": "Goodnight, festival. What does everyone say?",
+        "questionFr": "Bonne nuit, la fête. Que dit tout le monde ?",
+        "correctAnswer": "Ó dàárọ̀! Ẹ kú ọdún!",
+        "options": [
+          "Ó dàárọ̀! Ẹ kú ọdún!",
+          "Ẹ káàárọ̀!",
+          "Ẹ dín in kù!",
+          "Ó tán!"
+        ]
+      },
+      {
+        "id": "yo-k7c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Laughter\" in Yoruba?",
+        "questionFr": "Comment dit-on « Rire » en yoruba ?",
+        "correctAnswer": "Ẹ̀rín",
+        "options": [
+          "Lẹ́yìn náà",
+          "Ní ìparí",
+          "Ẹ̀rín",
+          "Ìdí abájọ"
+        ],
+        "explain": "\"Ẹ̀rín\" = Laughter.",
+        "explainFr": "« Ẹ̀rín » = Rire."
+      }
+    ]
+  },
+  {
+    "id": "yo-k7c-7",
+    "stageId": "yoruba-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò: the storyteller's test",
+    "titleFr": "Ìdánwò : l'épreuve du conteur",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k7c7-q1",
+        "type": "multiple-choice",
+        "question": "The storyteller test. Open a tale:",
+        "questionFr": "L'épreuve du conteur. Ouvre un conte :",
+        "correctAnswer": "Àlọ́ o!",
+        "options": [
+          "Àlọ́ o!",
+          "Ààlọ̀!",
+          "Àṣẹ!",
+          "Ó tán!"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ìdánwò ìkẹyìn!",
+          "reply": "Ààlọ̀!"
+        }
+      },
+      {
+        "id": "yo-k7c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Fọ́\" mean?",
+        "questionFr": "Que veut dire « Fọ́ » ?",
+        "correctAnswer": "Crack, break",
+        "options": [
+          "Crack, break",
+          "Get angry",
+          "Shell",
+          "Lesson"
+        ],
+        "correctAnswerFr": "Se fendre, casser",
+        "optionsFr": [
+          "Se fendre, casser",
+          "Se fâcher",
+          "Carapace",
+          "Leçon"
+        ],
+        "explain": "\"Fọ́\" = Crack, break.",
+        "explainFr": "« Fọ́ » = Se fendre, casser."
+      },
+      {
+        "id": "yo-k7c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell a story\" in Yoruba?",
+        "questionFr": "Comment dit-on « Raconter une histoire » en yoruba ?",
+        "correctAnswer": "Sọ ìtàn",
+        "options": [
+          "Ní ìparí",
+          "Ìdí abájọ",
+          "Ẹ̀rín",
+          "Sọ ìtàn"
+        ],
+        "explain": "\"Sọ ìtàn\" = Tell a story.",
+        "explainFr": "« Sọ ìtàn » = Raconter une histoire."
+      },
+      {
+        "id": "yo-k7c7-m3",
+        "type": "type-answer",
+        "question": "Type \"Get angry\" in Yoruba",
+        "questionFr": "Écris « Se fâcher » en yoruba",
+        "correctAnswer": "Bínú",
+        "explain": "\"Bínú\" = Get angry.",
+        "explainFr": "« Bínú » = Se fâcher."
+      },
+      {
+        "id": "yo-k7c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shell\" in Yoruba?",
+        "questionFr": "Comment dit-on « Carapace » en yoruba ?",
+        "correctAnswer": "Ìkarahun",
+        "options": [
+          "Gbà padà",
+          "Bínú",
+          "Ìkarahun",
+          "Ẹ̀kọ́"
+        ],
+        "explain": "\"Ìkarahun\" = Shell.",
+        "explainFr": "« Ìkarahun » = Carapace."
+      },
+      {
+        "id": "yo-k7c7-m5",
+        "type": "multiple-choice",
+        "question": "Each bird gives him one ìyẹ́. What is ìyẹ́?",
+        "questionFr": "Chaque oiseau lui donne une ìyẹ́. Qu'est-ce que ìyẹ́ ?",
+        "correctAnswer": "Feather",
+        "options": [
+          "Feather",
+          "Stone",
+          "Yam",
+          "Cup"
+        ],
+        "correctAnswerFr": "Plume",
+        "optionsFr": [
+          "Plume",
+          "Pierre",
+          "Igname",
+          "Tasse"
+        ]
+      },
+      {
+        "id": "yo-k7c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Feather\" in Yoruba?",
+        "questionFr": "Comment dit-on « Plume » en yoruba ?",
+        "correctAnswer": "Ìyẹ́",
+        "options": [
+          "Ìjàpá",
+          "Ọlọ́gbọ́n ẹ̀wẹ́",
+          "Ọ̀kánjúwà",
+          "Ìyẹ́"
+        ],
+        "explain": "\"Ìyẹ́\" = Feather.",
+        "explainFr": "« Ìyẹ́ » = Plume."
+      },
+      {
+        "id": "yo-k7c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"The listeners' answer\" in Yoruba?",
+        "questionFr": "Comment dit-on « La réponse des auditeurs » en yoruba ?",
+        "correctAnswer": "Ààlọ̀",
+        "options": [
+          "Ààlọ̀",
+          "Gbọ́",
+          "Àlọ́ o!",
+          "Ìtàn"
+        ],
+        "explain": "\"Ààlọ̀\" = The listeners' answer.",
+        "explainFr": "« Ààlọ̀ » = La réponse des auditeurs."
+      },
+      {
+        "id": "yo-k7c7-m8",
+        "type": "multiple-choice",
+        "question": "How does the tale begin? \"___, Ìjàpá ń gbé ní ìlú kan...\"",
+        "questionFr": "Comment commence le conte ? « ___, Ìjàpá ń gbé ní ìlú kan... »",
+        "correctAnswer": "Ìgbà kan",
+        "options": [
+          "Ìgbà kan",
+          "Ó dàbọ̀",
+          "Ẹ kú àbọ̀",
+          "Ọ̀la"
+        ],
+        "explain": "\"Ìgbà kan, Ìjàpá ń gbé ní ìlú kan\" = once, Ìjàpá lived in a town.",
+        "explainFr": "« Ìgbà kan, Ìjàpá ń gbé ní ìlú kan » = un jour, Ìjàpá vivait dans une ville."
+      },
+      {
+        "id": "yo-k7c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bird\" in Yoruba?",
+        "questionFr": "Comment dit-on « Oiseau » en yoruba ?",
+        "correctAnswer": "Ẹyẹ",
+        "options": [
+          "Ìjàpá",
+          "Ọlọ́gbọ́n ẹ̀wẹ́",
+          "Ẹyẹ",
+          "Ọ̀run"
+        ],
+        "explain": "\"Ẹyẹ\" = Bird.",
+        "explainFr": "« Ẹyẹ » = Oiseau."
+      },
+      {
+        "id": "yo-k7c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Once upon a time\" in Yoruba?",
+        "questionFr": "Comment dit-on « Il était une fois » en yoruba ?",
+        "correctAnswer": "Ìgbà kan",
+        "options": [
+          "Àlọ́",
+          "Ìtàn",
+          "Àlọ́ o!",
+          "Ìgbà kan"
+        ],
+        "explain": "\"Ìgbà kan\" = one time: once upon a time.",
+        "explainFr": "« Ìgbà kan » = une fois : il était une fois."
+      },
+      {
+        "id": "yo-k7c7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Kúnlé says: \"Ẹ jẹ́ ká jó fún ìparí ọdún!\"",
+        "questionFr": "Fais ce que dit Kúnlé : « Ẹ jẹ́ ká jó fún ìparí ọdún! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "One last dance for the end of the festival.",
+        "explainFr": "Une dernière danse pour la fin de la fête.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jẹ́ ká jó fún ìparí ọdún!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "yo-k7c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Sọ ìtàn\" mean?",
+        "questionFr": "Que veut dire « Sọ ìtàn » ?",
+        "correctAnswer": "Tell a story",
+        "options": [
+          "At the end",
+          "After that, then",
+          "Tell a story",
+          "Laughter"
+        ],
+        "correctAnswerFr": "Raconter une histoire",
+        "optionsFr": [
+          "À la fin",
+          "Ensuite",
+          "Raconter une histoire",
+          "Rire"
+        ],
+        "explain": "\"Sọ ìtàn\" = Tell a story.",
+        "explainFr": "« Sọ ìtàn » = Raconter une histoire."
+      },
+      {
+        "id": "yo-k7c7-m13",
+        "type": "type-answer",
+        "question": "Type \"Greed\" in Yoruba",
+        "questionFr": "Écris « Avidité » en yoruba",
+        "correctAnswer": "Ọ̀kánjúwà",
+        "explain": "\"Ọ̀kánjúwà\" = Greed.",
+        "explainFr": "« Ọ̀kánjúwà » = Avidité."
+      },
+      {
+        "id": "yo-k7c7-m14",
+        "type": "type-answer",
+        "question": "Type \"Take back\" in Yoruba",
+        "questionFr": "Écris « Reprendre » en yoruba",
+        "correctAnswer": "Gbà padà",
+        "explain": "\"Gbà padà\" = Take back.",
+        "explainFr": "« Gbà padà » = Reprendre."
+      },
+      {
+        "id": "yo-k7c7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"At the beginning\" in Yoruba?",
+        "questionFr": "Comment dit-on « Au début » en yoruba ?",
+        "correctAnswer": "Ní ìbẹ̀rẹ̀",
+        "options": [
+          "Sọ ìtàn",
+          "Ìdí abájọ",
+          "Ní ìbẹ̀rẹ̀",
+          "Lẹ́yìn náà"
+        ],
+        "explain": "\"Ní ìbẹ̀rẹ̀\" = At the beginning.",
+        "explainFr": "« Ní ìbẹ̀rẹ̀ » = Au début."
+      },
+      {
+        "id": "yo-k7c7-m16",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Ẹ jókòó, ẹ gbọ́.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Ẹ jókòó, ẹ gbọ́. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Ẹ jókòó, ẹ gbọ́.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k7c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Ìgbà kan\" mean?",
+        "questionFr": "Que veut dire « Ìgbà kan » ?",
+        "correctAnswer": "Once upon a time",
+        "options": [
+          "The listeners' answer",
+          "Once upon a time",
+          "Listen, hear",
+          "Folk tale"
+        ],
+        "correctAnswerFr": "Il était une fois",
+        "optionsFr": [
+          "La réponse des auditeurs",
+          "Il était une fois",
+          "Écouter, entendre",
+          "Conte"
+        ],
+        "explain": "\"Ìgbà kan\" = one time: once upon a time.",
+        "explainFr": "« Ìgbà kan » = une fois : il était une fois."
+      },
+      {
+        "id": "yo-k7c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Laughter\" in Yoruba?",
+        "questionFr": "Comment dit-on « Rire » en yoruba ?",
+        "correctAnswer": "Ẹ̀rín",
+        "options": [
+          "Lẹ́yìn náà",
+          "Ní ìparí",
+          "Ẹ̀rín",
+          "Ìdí abájọ"
+        ],
+        "explain": "\"Ẹ̀rín\" = Laughter.",
+        "explainFr": "« Ẹ̀rín » = Rire."
+      },
+      {
+        "id": "yo-k7c7-q20",
+        "type": "multiple-choice",
+        "question": "Bísí hugs you: \"O gbọ́ Yorùbá!\" What did you do?",
+        "questionFr": "Bísí te serre dans ses bras : « O gbọ́ Yorùbá ! » Qu'as-tu fait ?",
+        "correctAnswer": "You learned Yoruba!",
+        "options": [
+          "You learned Yoruba!",
+          "You got lost",
+          "You sold the drum",
+          "You slept"
+        ],
+        "correctAnswerFr": "Tu as appris le yoruba !",
+        "optionsFr": [
+          "Tu as appris le yoruba !",
+          "Tu t'es perdu",
+          "Tu as vendu le tambour",
+          "Tu as dormi"
+        ],
+        "explain": "\"O gbọ́ Yorùbá\" = you hear / understand Yoruba. Ẹ kú iṣẹ́: well done on the whole course!",
+        "explainFr": "« O gbọ́ Yorùbá » = tu comprends le yoruba. Ẹ kú iṣẹ́ : bravo pour tout le parcours !",
+        "talk": {
+          "who": "ada",
+          "line": "O gbọ́ Yorùbá!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-7
   // <<< new course end
   // (old 'Basic Greetings', 'Please & Thank You', 'Apologies & Forgiveness', 'Welcome & Hospitality', 'Making Polite Requests'
   //  and 'Polite Speech Review' removed 12/11: the new stages 1-2 teach them; git history has them)
