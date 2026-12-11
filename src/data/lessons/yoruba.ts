@@ -41255,6 +41255,7908 @@ export const yorubaLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-5
+  // >>> stage-6 (art/lessons/yoruba_stage6.py)
+  {
+    "id": "yo-k6a-1",
+    "stageId": "yoruba-stage-6",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ká se ọbẹ̀: cooking with Bísí",
+    "titleFr": "Ká se ọbẹ̀ : cuisiner avec Bísí",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6a1-q1",
+        "type": "multiple-choice",
+        "question": "Bísí is in Màámi's kitchen. What does she say?",
+        "questionFr": "Bísí est dans la cuisine de Màámi. Que dit-elle ?",
+        "correctAnswer": "Come, let's cook stew!",
+        "options": [
+          "Come, let's cook stew!",
+          "Come, let's go to school!",
+          "Come, let's dance!",
+          "Come, let's sleep!"
+        ],
+        "correctAnswerFr": "Viens, faisons le ragoût !",
+        "optionsFr": [
+          "Viens, faisons le ragoût !",
+          "Viens, allons à l'école !",
+          "Viens, dansons !",
+          "Viens, dormons !"
+        ],
+        "explain": "\"Wá\" = come, \"ká se ọbẹ̀\" = let us cook stew.",
+        "explainFr": "« Wá » = viens, « ká se ọbẹ̀ » = faisons le ragoût.",
+        "talk": {
+          "who": "ada",
+          "line": "Wá, ká se ọbẹ̀!",
+          "wave": true
+        }
+      },
+      {
+        "id": "yo-k6a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Se oúnjẹ\" mean?",
+        "questionFr": "Que veut dire « Se oúnjẹ » ?",
+        "correctAnswer": "Cook (food)",
+        "options": [
+          "Stir",
+          "Cook (food)",
+          "Pepper",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Remuer",
+          "Cuisiner",
+          "Piment",
+          "Marmite"
+        ],
+        "explain": "\"Se\" = cook, \"oúnjẹ\" = food.",
+        "explainFr": "« Se » = cuire, « oúnjẹ » = nourriture."
+      },
+      {
+        "id": "yo-k6a1-q3",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi igi sínú iná.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi igi sínú iná. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "\"Fi ... sínú\" = put ... into. Tap the wood, then the fire.",
+        "explainFr": "« Fi ... sínú » = mettre ... dans. Touche le bois, puis le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fi igi sínú iná.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ọbẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ọbẹ̀ » ?",
+        "correctAnswer": "Stew, soup",
+        "options": [
+          "Salt",
+          "Fire",
+          "Stir",
+          "Stew, soup"
+        ],
+        "correctAnswerFr": "Ragoût, sauce",
+        "optionsFr": [
+          "Sel",
+          "Feu",
+          "Remuer",
+          "Ragoût, sauce"
+        ],
+        "explain": "\"Ọbẹ̀\" = Stew, soup.",
+        "explainFr": "« Ọbẹ̀ » = Ragoût, sauce."
+      },
+      {
+        "id": "yo-k6a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Iná\" mean?",
+        "questionFr": "Que veut dire « Iná » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Cook (food)",
+          "Cooking pot",
+          "Pepper",
+          "Fire"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Cuisiner",
+          "Marmite",
+          "Piment",
+          "Feu"
+        ],
+        "explain": "\"Iná\" = Fire.",
+        "explainFr": "« Iná » = Feu."
+      },
+      {
+        "id": "yo-k6a1-q6",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi iyọ̀ sínú ọbẹ̀.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi iyọ̀ sínú ọbẹ̀. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the salt on the table",
+          "Put the pepper in the soup"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le sel sur la table",
+          "Mets le piment dans la soupe"
+        ],
+        "explain": "\"Sínú ọbẹ̀\" = into the stew: the pot on the fire.",
+        "explainFr": "« Sínú ọbẹ̀ » = dans le ragoût : la marmite sur le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fi iyọ̀ sínú ọbẹ̀.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Iyọ̀\" mean?",
+        "questionFr": "Que veut dire « Iyọ̀ » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Cooking pot",
+          "Pepper",
+          "Salt",
+          "Cook (food)"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Marmite",
+          "Piment",
+          "Sel",
+          "Cuisiner"
+        ],
+        "explain": "\"Iyọ̀\" = Salt.",
+        "explainFr": "« Iyọ̀ » = Sel."
+      },
+      {
+        "id": "yo-k6a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ata\" mean?",
+        "questionFr": "Que veut dire « Ata » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Cooking pot",
+          "Cook (food)",
+          "Pepper",
+          "Fire"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Marmite",
+          "Cuisiner",
+          "Piment",
+          "Feu"
+        ],
+        "explain": "\"Ata\" = Pepper.",
+        "explainFr": "« Ata » = Piment."
+      },
+      {
+        "id": "yo-k6a1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi ata sínú ọbẹ̀, jọ̀ọ́.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi ata sínú ọbẹ̀, jọ̀ọ́. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt in the soup",
+          "Put the pepper in the soup",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel dans la soupe",
+          "Mets le piment dans la soupe",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Pepper into the stew.",
+        "explainFr": "Le piment dans le ragoût.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fi ata sínú ọbẹ̀, jọ̀ọ́.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Rò\" mean?",
+        "questionFr": "Que veut dire « Rò » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "Pepper",
+          "Stir",
+          "Fire",
+          "Stew, soup"
+        ],
+        "correctAnswerFr": "Remuer",
+        "optionsFr": [
+          "Piment",
+          "Remuer",
+          "Feu",
+          "Ragoût, sauce"
+        ],
+        "explain": "\"Rò\" = Stir.",
+        "explainFr": "« Rò » = Remuer."
+      },
+      {
+        "id": "yo-k6a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ìkòkò\" mean?",
+        "questionFr": "Que veut dire « Ìkòkò » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Stew, soup",
+          "Cooking pot",
+          "Fire",
+          "Salt"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Ragoût, sauce",
+          "Marmite",
+          "Feu",
+          "Sel"
+        ],
+        "explain": "\"Ìkòkò\" = Cooking pot.",
+        "explainFr": "« Ìkòkò » = Marmite."
+      },
+      {
+        "id": "yo-k6a1-q12",
+        "type": "multiple-choice",
+        "question": "Bísí says \"Rò ó díẹ̀díẹ̀.\" What should you do?",
+        "questionFr": "Bísí dit « Rò ó díẹ̀díẹ̀. » Que dois-tu faire ?",
+        "correctAnswer": "Stir it slowly",
+        "options": [
+          "Stir it slowly",
+          "Eat it fast",
+          "Throw it away",
+          "Sell it"
+        ],
+        "correctAnswerFr": "Le remuer doucement",
+        "optionsFr": [
+          "Le remuer doucement",
+          "Le manger vite",
+          "Le jeter",
+          "Le vendre"
+        ]
+      },
+      {
+        "id": "yo-k6a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stew, soup\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ragoût, sauce » en yoruba ?",
+        "correctAnswer": "Ọbẹ̀",
+        "options": [
+          "Ọbẹ̀",
+          "Iná",
+          "Rò",
+          "Ata"
+        ],
+        "explain": "\"Ọbẹ̀\" = Stew, soup.",
+        "explainFr": "« Ọbẹ̀ » = Ragoût, sauce."
+      },
+      {
+        "id": "yo-k6a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cook (food)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cuisiner » en yoruba ?",
+        "correctAnswer": "Se oúnjẹ",
+        "options": [
+          "Iyọ̀",
+          "Rò",
+          "Se oúnjẹ",
+          "Ìkòkò"
+        ],
+        "explain": "\"Se\" = cook, \"oúnjẹ\" = food.",
+        "explainFr": "« Se » = cuire, « oúnjẹ » = nourriture."
+      },
+      {
+        "id": "yo-k6a1-q15",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi àwo sí orí tábìlì.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi àwo sí orí tábìlì. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the salt on the table",
+          "Put the pepper on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le sel sur la table",
+          "Mets le piment sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Plates on the table.",
+        "explainFr": "Les assiettes sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fi àwo sí orí tábìlì.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Yoruba?",
+        "questionFr": "Comment dit-on « Feu » en yoruba ?",
+        "correctAnswer": "Iná",
+        "options": [
+          "Iyọ̀",
+          "Iná",
+          "Ata",
+          "Se oúnjẹ"
+        ],
+        "explain": "\"Iná\" = Fire.",
+        "explainFr": "« Iná » = Feu."
+      },
+      {
+        "id": "yo-k6a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Yoruba?",
+        "questionFr": "Comment dit-on « Remuer » en yoruba ?",
+        "correctAnswer": "Rò",
+        "options": [
+          "Ata",
+          "Ìkòkò",
+          "Rò",
+          "Iyọ̀"
+        ],
+        "explain": "\"Rò\" = Stir.",
+        "explainFr": "« Rò » = Remuer."
+      },
+      {
+        "id": "yo-k6a1-q18",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"A jẹ́ mẹ́ta. Gbé àwo mẹ́ta wá.\" Give the right number.",
+        "questionFr": "Bísí demande : « A jẹ́ mẹ́ta. Gbé àwo mẹ́ta wá. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three people, three plates.",
+        "explainFr": "Trois personnes, trois assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "A jẹ́ mẹ́ta. Gbé àwo mẹ́ta wá.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "yo-k6a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sel » en yoruba ?",
+        "correctAnswer": "Iyọ̀",
+        "options": [
+          "Ìkòkò",
+          "Ọbẹ̀",
+          "Iyọ̀",
+          "Ata"
+        ],
+        "explain": "\"Iyọ̀\" = Salt.",
+        "explainFr": "« Iyọ̀ » = Sel."
+      },
+      {
+        "id": "yo-k6a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Yoruba?",
+        "questionFr": "Comment dit-on « Piment » en yoruba ?",
+        "correctAnswer": "Ata",
+        "options": [
+          "Ata",
+          "Iná",
+          "Se oúnjẹ",
+          "Ọbẹ̀"
+        ],
+        "explain": "\"Ata\" = Pepper.",
+        "explainFr": "« Ata » = Piment."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6a-2",
+    "stageId": "yoruba-stage-6",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ebi ń pa mí: hungry, thirsty, full",
+    "titleFr": "Ebi ń pa mí : faim, soif, rassasié",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Ebi ń pa ọ́? Fọwọ́ kan ikùn rẹ.\"",
+        "questionFr": "Fais ce que dit Bísí : « Ebi ń pa ọ́? Fọwọ́ kan ikùn rẹ. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "Hungry? Show your belly.",
+        "explainFr": "Tu as faim ? Montre ton ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Ebi ń pa ọ́? Fọwọ́ kan ikùn rẹ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k6a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ebi ń pa mí\" mean?",
+        "questionFr": "Que veut dire « Ebi ń pa mí » ?",
+        "correctAnswer": "I'm hungry",
+        "options": [
+          "I'm sleepy",
+          "I'm hungry",
+          "I'm tired",
+          "I'm happy"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "J'ai sommeil",
+          "J'ai faim",
+          "Je suis fatigué",
+          "Je suis content"
+        ],
+        "explain": "\"Ebi ń pa mí\" = I'm hungry.",
+        "explainFr": "« Ebi ń pa mí » = J'ai faim."
+      },
+      {
+        "id": "yo-k6a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Òùngbẹ ń gbẹ mí\" mean?",
+        "questionFr": "Que veut dire « Òùngbẹ ń gbẹ mí » ?",
+        "correctAnswer": "I'm thirsty",
+        "options": [
+          "I'm full",
+          "I'm happy",
+          "I'm sleepy",
+          "I'm thirsty"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "Je suis content",
+          "J'ai sommeil",
+          "J'ai soif"
+        ],
+        "explain": "\"Òùngbẹ ń gbẹ mí\" = I'm thirsty.",
+        "explainFr": "« Òùngbẹ ń gbẹ mí » = J'ai soif."
+      },
+      {
+        "id": "yo-k6a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mo yó\" mean?",
+        "questionFr": "Que veut dire « Mo yó » ?",
+        "correctAnswer": "I'm full",
+        "options": [
+          "I'm thirsty",
+          "I'm happy",
+          "I'm full",
+          "I'm sleepy"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai soif",
+          "Je suis content",
+          "J'ai assez mangé",
+          "J'ai sommeil"
+        ],
+        "explain": "\"Mo yó\" = I'm full.",
+        "explainFr": "« Mo yó » = J'ai assez mangé."
+      },
+      {
+        "id": "yo-k6a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Òùngbẹ ń gbẹ mí. Gbé omi wá.\"",
+        "questionFr": "Fais ce que demande Túndé : « Òùngbẹ ń gbẹ mí. Gbé omi wá. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Túndé is thirsty.",
+        "explainFr": "Túndé a soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Òùngbẹ ń gbẹ mí. Gbé omi wá.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k6a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ó rẹ̀ mí\" mean?",
+        "questionFr": "Que veut dire « Ó rẹ̀ mí » ?",
+        "correctAnswer": "I'm tired",
+        "options": [
+          "I'm hungry",
+          "I'm happy",
+          "I'm tired",
+          "I'm sleepy"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "J'ai faim",
+          "Je suis content",
+          "Je suis fatigué",
+          "J'ai sommeil"
+        ],
+        "explain": "\"Ó rẹ̀ mí\" = I'm tired.",
+        "explainFr": "« Ó rẹ̀ mí » = Je suis fatigué."
+      },
+      {
+        "id": "yo-k6a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Oorun ń kùn mí\" mean?",
+        "questionFr": "Que veut dire « Oorun ń kùn mí » ?",
+        "correctAnswer": "I'm sleepy",
+        "options": [
+          "I'm full",
+          "I'm happy",
+          "I'm sleepy",
+          "I'm hungry"
+        ],
+        "correctAnswerFr": "J'ai sommeil",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "Je suis content",
+          "J'ai sommeil",
+          "J'ai faim"
+        ],
+        "explain": "\"Oorun ń kùn mí\" = sleep is calling me.",
+        "explainFr": "« Oorun ń kùn mí » = le sommeil m'appelle."
+      },
+      {
+        "id": "yo-k6a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Inú mi dùn\" mean?",
+        "questionFr": "Que veut dire « Inú mi dùn » ?",
+        "correctAnswer": "I'm happy",
+        "options": [
+          "I'm sleepy",
+          "I'm tired",
+          "I'm hungry",
+          "I'm happy"
+        ],
+        "correctAnswerFr": "Je suis content",
+        "optionsFr": [
+          "J'ai sommeil",
+          "Je suis fatigué",
+          "J'ai faim",
+          "Je suis content"
+        ],
+        "explain": "\"Inú mi dùn\" = my inside is sweet.",
+        "explainFr": "« Inú mi dùn » = mon intérieur est doux."
+      },
+      {
+        "id": "yo-k6a2-q9",
+        "type": "multiple-choice",
+        "question": "After two plates of àmàlà, Túndé says:",
+        "questionFr": "Après deux assiettes d'àmàlà, Túndé dit :",
+        "correctAnswer": "Mo yó!",
+        "options": [
+          "Mo yó!",
+          "Ebi ń pa mí!",
+          "Mo fẹ́ sí i!",
+          "Kò sí!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Háà, mo yó!",
+          "wave": true,
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k6a2-q10",
+        "type": "type-answer",
+        "question": "Type \"I'm happy\" in Yoruba",
+        "questionFr": "Écris « Je suis content » en yoruba",
+        "correctAnswer": "Inú mi dùn",
+        "explain": "\"Inú mi dùn\" = my inside is sweet.",
+        "explainFr": "« Inú mi dùn » = mon intérieur est doux."
+      },
+      {
+        "id": "yo-k6a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm tired\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en yoruba ?",
+        "correctAnswer": "Ó rẹ̀ mí",
+        "options": [
+          "Ó rẹ̀ mí",
+          "Inú mi dùn",
+          "Òùngbẹ ń gbẹ mí",
+          "Mo yó"
+        ],
+        "explain": "\"Ó rẹ̀ mí\" = I'm tired.",
+        "explainFr": "« Ó rẹ̀ mí » = Je suis fatigué."
+      },
+      {
+        "id": "yo-k6a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm sleepy\" in Yoruba?",
+        "questionFr": "Comment dit-on « J'ai sommeil » en yoruba ?",
+        "correctAnswer": "Oorun ń kùn mí",
+        "options": [
+          "Ebi ń pa mí",
+          "Inú mi dùn",
+          "Ó rẹ̀ mí",
+          "Oorun ń kùn mí"
+        ],
+        "explain": "\"Oorun ń kùn mí\" = sleep is calling me.",
+        "explainFr": "« Oorun ń kùn mí » = le sommeil m'appelle."
+      },
+      {
+        "id": "yo-k6a2-q13",
+        "type": "multiple-choice",
+        "question": "It is late and your eyes close. What do you say?",
+        "questionFr": "Il est tard et tes yeux se ferment. Que dis-tu ?",
+        "correctAnswer": "Oorun ń kùn mí",
+        "options": [
+          "Oorun ń kùn mí",
+          "Mo yó",
+          "Inú mi dùn",
+          "Ebi ń pa mí"
+        ]
+      },
+      {
+        "id": "yo-k6a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm full\" in Yoruba?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en yoruba ?",
+        "correctAnswer": "Mo yó",
+        "options": [
+          "Ó rẹ̀ mí",
+          "Òùngbẹ ń gbẹ mí",
+          "Inú mi dùn",
+          "Mo yó"
+        ],
+        "explain": "\"Mo yó\" = I'm full.",
+        "explainFr": "« Mo yó » = J'ai assez mangé."
+      },
+      {
+        "id": "yo-k6a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm thirsty\" in Yoruba?",
+        "questionFr": "Comment dit-on « J'ai soif » en yoruba ?",
+        "correctAnswer": "Òùngbẹ ń gbẹ mí",
+        "options": [
+          "Ebi ń pa mí",
+          "Ó rẹ̀ mí",
+          "Mo yó",
+          "Òùngbẹ ń gbẹ mí"
+        ],
+        "explain": "\"Òùngbẹ ń gbẹ mí\" = I'm thirsty.",
+        "explainFr": "« Òùngbẹ ń gbẹ mí » = J'ai soif."
+      },
+      {
+        "id": "yo-k6a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm hungry\" in Yoruba?",
+        "questionFr": "Comment dit-on « J'ai faim » en yoruba ?",
+        "correctAnswer": "Ebi ń pa mí",
+        "options": [
+          "Inú mi dùn",
+          "Mo yó",
+          "Ebi ń pa mí",
+          "Oorun ń kùn mí"
+        ],
+        "explain": "\"Ebi ń pa mí\" = I'm hungry.",
+        "explainFr": "« Ebi ń pa mí » = J'ai faim."
+      },
+      {
+        "id": "yo-k6a2-q17",
+        "type": "multiple-choice",
+        "question": "Bísí got a gift: \"Inú mi dùn gan!\" How does she feel?",
+        "questionFr": "Bísí a reçu un cadeau : « Inú mi dùn gan ! » Comment se sent-elle ?",
+        "correctAnswer": "Very happy",
+        "options": [
+          "Very happy",
+          "Very hungry",
+          "Very tired",
+          "Very sad"
+        ],
+        "correctAnswerFr": "Très contente",
+        "optionsFr": [
+          "Très contente",
+          "Très affamée",
+          "Très fatiguée",
+          "Très triste"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Inú mi dùn gan!",
+          "wave": true
+        }
+      },
+      {
+        "id": "yo-k6a2-q18",
+        "type": "type-answer",
+        "question": "Type \"I'm full\" in Yoruba",
+        "questionFr": "Écris « J'ai assez mangé » en yoruba",
+        "correctAnswer": "Mo yó",
+        "explain": "\"Mo yó\" = I'm full.",
+        "explainFr": "« Mo yó » = J'ai assez mangé."
+      },
+      {
+        "id": "yo-k6a2-q19",
+        "type": "type-answer",
+        "question": "Type \"I'm tired\" in Yoruba",
+        "questionFr": "Écris « Je suis fatigué » en yoruba",
+        "correctAnswer": "Ó rẹ̀ mí",
+        "explain": "\"Ó rẹ̀ mí\" = I'm tired.",
+        "explainFr": "« Ó rẹ̀ mí » = Je suis fatigué."
+      },
+      {
+        "id": "yo-k6a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm happy\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je suis content » en yoruba ?",
+        "correctAnswer": "Inú mi dùn",
+        "options": [
+          "Ebi ń pa mí",
+          "Inú mi dùn",
+          "Òùngbẹ ń gbẹ mí",
+          "Mo yó"
+        ],
+        "explain": "\"Inú mi dùn\" = my inside is sweet.",
+        "explainFr": "« Inú mi dùn » = mon intérieur est doux."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6a-3",
+    "stageId": "yoruba-stage-6",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Oúnjẹ Yorùbá: Yoruba food",
+    "titleFr": "Oúnjẹ Yorùbá : la cuisine yoruba",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6a3-q1",
+        "type": "multiple-choice",
+        "question": "Màámi pounds yam in a big mortar (odó). What will it become?",
+        "questionFr": "Màámi pile l'igname dans un grand mortier (odó). Que va-t-elle devenir ?",
+        "correctAnswer": "Ìyán",
+        "options": [
+          "Ìyán",
+          "Àkàrà",
+          "Ẹ̀wà",
+          "Ẹ̀wẹ̀dú"
+        ],
+        "explain": "Ìyán = pounded yam, pounded in the odó (mortar) with the ọmọ odó (pestle).",
+        "explainFr": "Ìyán = igname pilée, au odó (mortier) avec l'ọmọ odó (pilon)."
+      },
+      {
+        "id": "yo-k6a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Àmàlà\" mean?",
+        "questionFr": "Que veut dire « Àmàlà » ?",
+        "correctAnswer": "Yam flour swallow",
+        "options": [
+          "Beans",
+          "Pounded yam",
+          "Yam flour swallow",
+          "Rich vegetable stew"
+        ],
+        "correctAnswerFr": "Pâte de farine d'igname",
+        "optionsFr": [
+          "Haricots",
+          "Igname pilée",
+          "Pâte de farine d'igname",
+          "Ragoût de légumes"
+        ],
+        "explain": "\"Àmàlà\" = Yam flour swallow.",
+        "explainFr": "« Àmàlà » = Pâte de farine d'igname."
+      },
+      {
+        "id": "yo-k6a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀wẹ̀dú\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀wẹ̀dú » ?",
+        "correctAnswer": "Jute leaf soup",
+        "options": [
+          "Steamed bean pudding",
+          "Yam flour swallow",
+          "Jute leaf soup",
+          "Pounded yam"
+        ],
+        "correctAnswerFr": "Soupe de corète",
+        "optionsFr": [
+          "Pudding de haricots vapeur",
+          "Pâte de farine d'igname",
+          "Soupe de corète",
+          "Igname pilée"
+        ],
+        "explain": "\"Ẹ̀wẹ̀dú\" = Jute leaf soup.",
+        "explainFr": "« Ẹ̀wẹ̀dú » = Soupe de corète."
+      },
+      {
+        "id": "yo-k6a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀fọ́ rírò\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀fọ́ rírò » ?",
+        "correctAnswer": "Rich vegetable stew",
+        "options": [
+          "Steamed bean pudding",
+          "Bean fritters",
+          "Jute leaf soup",
+          "Rich vegetable stew"
+        ],
+        "correctAnswerFr": "Ragoût de légumes",
+        "optionsFr": [
+          "Pudding de haricots vapeur",
+          "Beignets de haricots",
+          "Soupe de corète",
+          "Ragoût de légumes"
+        ],
+        "explain": "\"Ẹ̀fọ́\" = leafy greens, \"rírò\" = stirred.",
+        "explainFr": "« Ẹ̀fọ́ » = légumes verts, « rírò » = remué."
+      },
+      {
+        "id": "yo-k6a3-q5",
+        "type": "multiple-choice",
+        "question": "What is eaten with ẹ̀wẹ̀dú in Ìbàdàn?",
+        "questionFr": "Qu'est-ce qu'on mange avec l'ẹ̀wẹ̀dú à Ìbàdàn ?",
+        "correctAnswer": "Àmàlà",
+        "options": [
+          "Àmàlà",
+          "Búrẹ́dì",
+          "Ẹyin",
+          "Ṣúgà"
+        ],
+        "explain": "Àmàlà with ẹ̀wẹ̀dú (and often gbẹ̀gìrì bean soup) is the Ìbàdàn favourite.",
+        "explainFr": "L'àmàlà avec l'ẹ̀wẹ̀dú (et souvent la soupe gbẹ̀gìrì) est le plat préféré d'Ìbàdàn."
+      },
+      {
+        "id": "yo-k6a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ìyán\" mean?",
+        "questionFr": "Que veut dire « Ìyán » ?",
+        "correctAnswer": "Pounded yam",
+        "options": [
+          "Pounded yam",
+          "Bean fritters",
+          "Rich vegetable stew",
+          "Steamed bean pudding"
+        ],
+        "correctAnswerFr": "Igname pilée",
+        "optionsFr": [
+          "Igname pilée",
+          "Beignets de haricots",
+          "Ragoût de légumes",
+          "Pudding de haricots vapeur"
+        ],
+        "explain": "\"Ìyán\" = Pounded yam.",
+        "explainFr": "« Ìyán » = Igname pilée."
+      },
+      {
+        "id": "yo-k6a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mọ́ín-mọ́ín\" mean?",
+        "questionFr": "Que veut dire « Mọ́ín-mọ́ín » ?",
+        "correctAnswer": "Steamed bean pudding",
+        "options": [
+          "Beans",
+          "Steamed bean pudding",
+          "Pounded yam",
+          "Yam flour swallow"
+        ],
+        "correctAnswerFr": "Pudding de haricots vapeur",
+        "optionsFr": [
+          "Haricots",
+          "Pudding de haricots vapeur",
+          "Igname pilée",
+          "Pâte de farine d'igname"
+        ],
+        "explain": "\"Mọ́ín-mọ́ín\" = Steamed bean pudding.",
+        "explainFr": "« Mọ́ín-mọ́ín » = Pudding de haricots vapeur."
+      },
+      {
+        "id": "yo-k6a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Àkàrà\" mean?",
+        "questionFr": "Que veut dire « Àkàrà » ?",
+        "correctAnswer": "Bean fritters",
+        "options": [
+          "Pounded yam",
+          "Rich vegetable stew",
+          "Bean fritters",
+          "Yam flour swallow"
+        ],
+        "correctAnswerFr": "Beignets de haricots",
+        "optionsFr": [
+          "Igname pilée",
+          "Ragoût de légumes",
+          "Beignets de haricots",
+          "Pâte de farine d'igname"
+        ],
+        "explain": "\"Àkàrà\" = Bean fritters.",
+        "explainFr": "« Àkàrà » = Beignets de haricots."
+      },
+      {
+        "id": "yo-k6a3-q9",
+        "type": "multiple-choice",
+        "question": "Mọ́ín-mọ́ín and àkàrà are both made from...",
+        "questionFr": "Le mọ́ín-mọ́ín et l'àkàrà sont faits de...",
+        "correctAnswer": "Ẹ̀wà",
+        "options": [
+          "Ẹ̀wà",
+          "Iṣu",
+          "Ìrẹsì",
+          "Ẹyin"
+        ],
+        "explain": "Both start as ground beans: mọ́ín-mọ́ín is steamed in leaves, àkàrà is fried.",
+        "explainFr": "Les deux sont des haricots moulus : le mọ́ín-mọ́ín cuit à la vapeur dans des feuilles, l'àkàrà frit."
+      },
+      {
+        "id": "yo-k6a3-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀wà\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀wà » ?",
+        "correctAnswer": "Beans",
+        "options": [
+          "Bean fritters",
+          "Beans",
+          "Jute leaf soup",
+          "Rich vegetable stew"
+        ],
+        "correctAnswerFr": "Haricots",
+        "optionsFr": [
+          "Beignets de haricots",
+          "Haricots",
+          "Soupe de corète",
+          "Ragoût de légumes"
+        ],
+        "explain": "\"Ẹ̀wà\" = Beans.",
+        "explainFr": "« Ẹ̀wà » = Haricots."
+      },
+      {
+        "id": "yo-k6a3-q11",
+        "type": "type-answer",
+        "question": "Type \"Yam flour swallow\" in Yoruba",
+        "questionFr": "Écris « Pâte de farine d'igname » en yoruba",
+        "correctAnswer": "Àmàlà",
+        "explain": "\"Àmàlà\" = Yam flour swallow.",
+        "explainFr": "« Àmàlà » = Pâte de farine d'igname."
+      },
+      {
+        "id": "yo-k6a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Jute leaf soup\" in Yoruba?",
+        "questionFr": "Comment dit-on « Soupe de corète » en yoruba ?",
+        "correctAnswer": "Ẹ̀wẹ̀dú",
+        "options": [
+          "Ẹ̀wà",
+          "Ìyán",
+          "Àkàrà",
+          "Ẹ̀wẹ̀dú"
+        ],
+        "explain": "\"Ẹ̀wẹ̀dú\" = Jute leaf soup.",
+        "explainFr": "« Ẹ̀wẹ̀dú » = Soupe de corète."
+      },
+      {
+        "id": "yo-k6a3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ìyán ti jinná. Gbé e wá.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ìyán ti jinná. Gbé e wá. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "The pounded yam is ready.",
+        "explainFr": "L'igname pilée est prête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ìyán ti jinná. Gbé e wá.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k6a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pounded yam\" in Yoruba?",
+        "questionFr": "Comment dit-on « Igname pilée » en yoruba ?",
+        "correctAnswer": "Ìyán",
+        "options": [
+          "Àmàlà",
+          "Ẹ̀fọ́ rírò",
+          "Ìyán",
+          "Àkàrà"
+        ],
+        "explain": "\"Ìyán\" = Pounded yam.",
+        "explainFr": "« Ìyán » = Igname pilée."
+      },
+      {
+        "id": "yo-k6a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Steamed bean pudding\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pudding de haricots vapeur » en yoruba ?",
+        "correctAnswer": "Mọ́ín-mọ́ín",
+        "options": [
+          "Mọ́ín-mọ́ín",
+          "Ẹ̀wà",
+          "Ẹ̀wẹ̀dú",
+          "Àkàrà"
+        ],
+        "explain": "\"Mọ́ín-mọ́ín\" = Steamed bean pudding.",
+        "explainFr": "« Mọ́ín-mọ́ín » = Pudding de haricots vapeur."
+      },
+      {
+        "id": "yo-k6a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rich vegetable stew\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ragoût de légumes » en yoruba ?",
+        "correctAnswer": "Ẹ̀fọ́ rírò",
+        "options": [
+          "Ẹ̀wẹ̀dú",
+          "Ẹ̀wà",
+          "Ẹ̀fọ́ rírò",
+          "Àmàlà"
+        ],
+        "explain": "\"Ẹ̀fọ́\" = leafy greens, \"rírò\" = stirred.",
+        "explainFr": "« Ẹ̀fọ́ » = légumes verts, « rírò » = remué."
+      },
+      {
+        "id": "yo-k6a3-q17",
+        "type": "multiple-choice",
+        "question": "Túndé asks \"Kí la ó jẹ lónìí?\" What does he want to know?",
+        "questionFr": "Túndé demande « Kí la ó jẹ lónìí ? » Que veut-il savoir ?",
+        "correctAnswer": "What we will eat today",
+        "options": [
+          "What we will eat today",
+          "Where we will go",
+          "Who will cook",
+          "When school starts"
+        ],
+        "correctAnswerFr": "Ce que nous mangerons",
+        "optionsFr": [
+          "Ce que nous mangerons",
+          "Où nous irons",
+          "Qui va cuisiner",
+          "Quand l'école commence"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Kí la ó jẹ lónìí?",
+          "reply": "Ìyán!"
+        }
+      },
+      {
+        "id": "yo-k6a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beans\" in Yoruba?",
+        "questionFr": "Comment dit-on « Haricots » en yoruba ?",
+        "correctAnswer": "Ẹ̀wà",
+        "options": [
+          "Ẹ̀wà",
+          "Àkàrà",
+          "Ẹ̀wẹ̀dú",
+          "Ẹ̀fọ́ rírò"
+        ],
+        "explain": "\"Ẹ̀wà\" = Beans.",
+        "explainFr": "« Ẹ̀wà » = Haricots."
+      },
+      {
+        "id": "yo-k6a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam flour swallow\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pâte de farine d'igname » en yoruba ?",
+        "correctAnswer": "Àmàlà",
+        "options": [
+          "Ẹ̀wẹ̀dú",
+          "Ìyán",
+          "Ẹ̀fọ́ rírò",
+          "Àmàlà"
+        ],
+        "explain": "\"Àmàlà\" = Yam flour swallow.",
+        "explainFr": "« Àmàlà » = Pâte de farine d'igname."
+      },
+      {
+        "id": "yo-k6a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bean fritters\" in Yoruba?",
+        "questionFr": "Comment dit-on « Beignets de haricots » en yoruba ?",
+        "correctAnswer": "Àkàrà",
+        "options": [
+          "Mọ́ín-mọ́ín",
+          "Ìyán",
+          "Àkàrà",
+          "Ẹ̀wẹ̀dú"
+        ],
+        "explain": "\"Àkàrà\" = Bean fritters.",
+        "explainFr": "« Àkàrà » = Beignets de haricots."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6a-4",
+    "stageId": "yoruba-stage-6",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Àárọ̀, ọ̀sán, alẹ́: meals",
+    "titleFr": "Àárọ̀, ọ̀sán, alẹ́ : les repas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6a4-q1",
+        "type": "multiple-choice",
+        "question": "Ẹ̀kọ and àkàrà in the morning. Which meal is it?",
+        "questionFr": "Ẹ̀kọ et àkàrà le matin. Quel repas est-ce ?",
+        "correctAnswer": "Oúnjẹ àárọ̀",
+        "options": [
+          "Oúnjẹ àárọ̀",
+          "Oúnjẹ ọ̀sán",
+          "Oúnjẹ alẹ́",
+          "Kò sí"
+        ]
+      },
+      {
+        "id": "yo-k6a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Oúnjẹ àárọ̀\" mean?",
+        "questionFr": "Que veut dire « Oúnjẹ àárọ̀ » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Corn pap",
+          "Breakfast",
+          "Dinner",
+          "Drink"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Bouillie de maïs",
+          "Petit-déjeuner",
+          "Dîner",
+          "Boire"
+        ],
+        "explain": "\"Oúnjẹ àárọ̀\" = Breakfast.",
+        "explainFr": "« Oúnjẹ àárọ̀ » = Petit-déjeuner."
+      },
+      {
+        "id": "yo-k6a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Oúnjẹ ọ̀sán\" mean?",
+        "questionFr": "Que veut dire « Oúnjẹ ọ̀sán » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Eat",
+          "Breakfast",
+          "Drink",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Manger",
+          "Petit-déjeuner",
+          "Boire",
+          "Déjeuner"
+        ],
+        "explain": "\"Oúnjẹ ọ̀sán\" = Lunch.",
+        "explainFr": "« Oúnjẹ ọ̀sán » = Déjeuner."
+      },
+      {
+        "id": "yo-k6a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Oúnjẹ alẹ́\" mean?",
+        "questionFr": "Que veut dire « Oúnjẹ alẹ́ » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Drink",
+          "Dinner",
+          "Eat",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Boire",
+          "Dîner",
+          "Manger",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Oúnjẹ alẹ́\" = Dinner.",
+        "explainFr": "« Oúnjẹ alẹ́ » = Dîner."
+      },
+      {
+        "id": "yo-k6a4-q5",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"Oúnjẹ ọ̀sán ti tó! A jẹ́ márùn-ún.\" Give the right number.",
+        "questionFr": "Bísí demande : « Oúnjẹ ọ̀sán ti tó! A jẹ́ márùn-ún. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Oúnjẹ ọ̀sán ti tó! A jẹ́ márùn-ún.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "yo-k6a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀kọ\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀kọ » ?",
+        "correctAnswer": "Corn pap",
+        "options": [
+          "Breakfast",
+          "Drink",
+          "Lunch",
+          "Corn pap"
+        ],
+        "correctAnswerFr": "Bouillie de maïs",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Boire",
+          "Déjeuner",
+          "Bouillie de maïs"
+        ],
+        "explain": "\"Ẹ̀kọ\" (also ògì) = corn pap, often eaten with àkàrà in the morning.",
+        "explainFr": "« Ẹ̀kọ » (aussi ògì) = bouillie de maïs, souvent avec l'àkàrà le matin."
+      },
+      {
+        "id": "yo-k6a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Jẹ\" mean?",
+        "questionFr": "Que veut dire « Jẹ » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "Eat",
+          "Breakfast",
+          "Corn pap",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "Manger",
+          "Petit-déjeuner",
+          "Bouillie de maïs",
+          "Déjeuner"
+        ],
+        "explain": "\"Jẹ\" = Eat.",
+        "explainFr": "« Jẹ » = Manger."
+      },
+      {
+        "id": "yo-k6a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mu\" mean?",
+        "questionFr": "Que veut dire « Mu » ?",
+        "correctAnswer": "Drink",
+        "options": [
+          "Drink",
+          "Eat",
+          "Dinner",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Boire",
+        "optionsFr": [
+          "Boire",
+          "Manger",
+          "Dîner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Mu\" = Drink.",
+        "explainFr": "« Mu » = Boire."
+      },
+      {
+        "id": "yo-k6a4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ṣé o ti jẹun? Gba oúnjẹ rẹ, kí o jókòó.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ṣé o ti jẹun? Gba oúnjẹ rẹ, kí o jókòó. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Ṣé o ti jẹun?\" = have you eaten? A caring Yoruba question.",
+        "explainFr": "« Ṣé o ti jẹun ? » = as-tu mangé ? Une question attentionnée.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ṣé o ti jẹun? Gba oúnjẹ rẹ, kí o jókòó.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k6a4-q10",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Yoruba",
+        "questionFr": "Écris « Dîner » en yoruba",
+        "correctAnswer": "Oúnjẹ alẹ́",
+        "explain": "\"Oúnjẹ alẹ́\" = Dinner.",
+        "explainFr": "« Oúnjẹ alẹ́ » = Dîner."
+      },
+      {
+        "id": "yo-k6a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Yoruba?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en yoruba ?",
+        "correctAnswer": "Oúnjẹ àárọ̀",
+        "options": [
+          "Ẹ̀kọ",
+          "Mu",
+          "Oúnjẹ àárọ̀",
+          "Oúnjẹ ọ̀sán"
+        ],
+        "explain": "\"Oúnjẹ àárọ̀\" = Breakfast.",
+        "explainFr": "« Oúnjẹ àárọ̀ » = Petit-déjeuner."
+      },
+      {
+        "id": "yo-k6a4-q12",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Yoruba",
+        "questionFr": "Écris « Petit-déjeuner » en yoruba",
+        "correctAnswer": "Oúnjẹ àárọ̀",
+        "explain": "\"Oúnjẹ àárọ̀\" = Breakfast.",
+        "explainFr": "« Oúnjẹ àárọ̀ » = Petit-déjeuner."
+      },
+      {
+        "id": "yo-k6a4-q13",
+        "type": "multiple-choice",
+        "question": "Olóyè Àjàyí: \"Ẹ jẹ́ ká jẹun alẹ́.\" Which meal?",
+        "questionFr": "Olóyè Àjàyí : « Ẹ jẹ́ ká jẹun alẹ́. » Quel repas ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Dinner",
+          "Breakfast",
+          "Lunch",
+          "A snack"
+        ],
+        "correctAnswerFr": "Le dîner",
+        "optionsFr": [
+          "Le dîner",
+          "Le petit-déjeuner",
+          "Le déjeuner",
+          "Un goûter"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ẹ jẹ́ ká jẹun alẹ́."
+        }
+      },
+      {
+        "id": "yo-k6a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drink\" in Yoruba?",
+        "questionFr": "Comment dit-on « Boire » en yoruba ?",
+        "correctAnswer": "Mu",
+        "options": [
+          "Ẹ̀kọ",
+          "Oúnjẹ àárọ̀",
+          "Mu",
+          "Oúnjẹ alẹ́"
+        ],
+        "explain": "\"Mu\" = Drink.",
+        "explainFr": "« Mu » = Boire."
+      },
+      {
+        "id": "yo-k6a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Yoruba?",
+        "questionFr": "Comment dit-on « Déjeuner » en yoruba ?",
+        "correctAnswer": "Oúnjẹ ọ̀sán",
+        "options": [
+          "Oúnjẹ alẹ́",
+          "Oúnjẹ àárọ̀",
+          "Oúnjẹ ọ̀sán",
+          "Ẹ̀kọ"
+        ],
+        "explain": "\"Oúnjẹ ọ̀sán\" = Lunch.",
+        "explainFr": "« Oúnjẹ ọ̀sán » = Déjeuner."
+      },
+      {
+        "id": "yo-k6a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat\" in Yoruba?",
+        "questionFr": "Comment dit-on « Manger » en yoruba ?",
+        "correctAnswer": "Jẹ",
+        "options": [
+          "Oúnjẹ alẹ́",
+          "Oúnjẹ àárọ̀",
+          "Jẹ",
+          "Oúnjẹ ọ̀sán"
+        ],
+        "explain": "\"Jẹ\" = Eat.",
+        "explainFr": "« Jẹ » = Manger."
+      },
+      {
+        "id": "yo-k6a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Mu omi lẹ́yìn oúnjẹ.\"",
+        "questionFr": "Fais ce que demande Túndé : « Mu omi lẹ́yìn oúnjẹ. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Lẹ́yìn\" = after.",
+        "explainFr": "« Lẹ́yìn » = après.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Mu omi lẹ́yìn oúnjẹ.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k6a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn pap\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bouillie de maïs » en yoruba ?",
+        "correctAnswer": "Ẹ̀kọ",
+        "options": [
+          "Mu",
+          "Oúnjẹ àárọ̀",
+          "Ẹ̀kọ",
+          "Jẹ"
+        ],
+        "explain": "\"Ẹ̀kọ\" (also ògì) = corn pap, often eaten with àkàrà in the morning.",
+        "explainFr": "« Ẹ̀kọ » (aussi ògì) = bouillie de maïs, souvent avec l'àkàrà le matin."
+      },
+      {
+        "id": "yo-k6a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dîner » en yoruba ?",
+        "correctAnswer": "Oúnjẹ alẹ́",
+        "options": [
+          "Oúnjẹ alẹ́",
+          "Jẹ",
+          "Mu",
+          "Ẹ̀kọ"
+        ],
+        "explain": "\"Oúnjẹ alẹ́\" = Dinner.",
+        "explainFr": "« Oúnjẹ alẹ́ » = Dîner."
+      },
+      {
+        "id": "yo-k6a4-q20",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Yoruba",
+        "questionFr": "Écris « Déjeuner » en yoruba",
+        "correctAnswer": "Oúnjẹ ọ̀sán",
+        "explain": "\"Oúnjẹ ọ̀sán\" = Lunch.",
+        "explainFr": "« Oúnjẹ ọ̀sán » = Déjeuner."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6a-5",
+    "stageId": "yoruba-stage-6",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the kitchen chest",
+    "titleFr": "Révision : le coffre de la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6a5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ṣé o ti jẹun? Gba oúnjẹ rẹ, kí o jókòó.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ṣé o ti jẹun? Gba oúnjẹ rẹ, kí o jókòó. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Ṣé o ti jẹun?\" = have you eaten? A caring Yoruba question.",
+        "explainFr": "« Ṣé o ti jẹun ? » = as-tu mangé ? Une question attentionnée.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ṣé o ti jẹun? Gba oúnjẹ rẹ, kí o jókòó.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k6a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam flour swallow\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pâte de farine d'igname » en yoruba ?",
+        "correctAnswer": "Àmàlà",
+        "options": [
+          "Ẹ̀wẹ̀dú",
+          "Ìyán",
+          "Ẹ̀fọ́ rírò",
+          "Àmàlà"
+        ],
+        "explain": "\"Àmàlà\" = Yam flour swallow.",
+        "explainFr": "« Àmàlà » = Pâte de farine d'igname."
+      },
+      {
+        "id": "yo-k6a5-q3",
+        "type": "type-answer",
+        "question": "Type \"I'm tired\" in Yoruba",
+        "questionFr": "Écris « Je suis fatigué » en yoruba",
+        "correctAnswer": "Ó rẹ̀ mí",
+        "explain": "\"Ó rẹ̀ mí\" = I'm tired.",
+        "explainFr": "« Ó rẹ̀ mí » = Je suis fatigué."
+      },
+      {
+        "id": "yo-k6a5-q4",
+        "type": "type-answer",
+        "question": "Type \"I'm happy\" in Yoruba",
+        "questionFr": "Écris « Je suis content » en yoruba",
+        "correctAnswer": "Inú mi dùn",
+        "explain": "\"Inú mi dùn\" = my inside is sweet.",
+        "explainFr": "« Inú mi dùn » = mon intérieur est doux."
+      },
+      {
+        "id": "yo-k6a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bean fritters\" in Yoruba?",
+        "questionFr": "Comment dit-on « Beignets de haricots » en yoruba ?",
+        "correctAnswer": "Àkàrà",
+        "options": [
+          "Mọ́ín-mọ́ín",
+          "Ìyán",
+          "Àkàrà",
+          "Ẹ̀wẹ̀dú"
+        ],
+        "explain": "\"Àkàrà\" = Bean fritters.",
+        "explainFr": "« Àkàrà » = Beignets de haricots."
+      },
+      {
+        "id": "yo-k6a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Yoruba?",
+        "questionFr": "Comment dit-on « Feu » en yoruba ?",
+        "correctAnswer": "Iná",
+        "options": [
+          "Iyọ̀",
+          "Iná",
+          "Ata",
+          "Se oúnjẹ"
+        ],
+        "explain": "\"Iná\" = Fire.",
+        "explainFr": "« Iná » = Feu."
+      },
+      {
+        "id": "yo-k6a5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Túndé asks: \"Òùngbẹ ń gbẹ mí. Gbé omi wá.\"",
+        "questionFr": "Fais ce que demande Túndé : « Òùngbẹ ń gbẹ mí. Gbé omi wá. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Túndé is thirsty.",
+        "explainFr": "Túndé a soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Òùngbẹ ń gbẹ mí. Gbé omi wá.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "yo-k6a5-q8",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Yoruba",
+        "questionFr": "Écris « Petit-déjeuner » en yoruba",
+        "correctAnswer": "Oúnjẹ àárọ̀",
+        "explain": "\"Oúnjẹ àárọ̀\" = Breakfast.",
+        "explainFr": "« Oúnjẹ àárọ̀ » = Petit-déjeuner."
+      },
+      {
+        "id": "yo-k6a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mu\" mean?",
+        "questionFr": "Que veut dire « Mu » ?",
+        "correctAnswer": "Drink",
+        "options": [
+          "Drink",
+          "Eat",
+          "Dinner",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Boire",
+        "optionsFr": [
+          "Boire",
+          "Manger",
+          "Dîner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Mu\" = Drink.",
+        "explainFr": "« Mu » = Boire."
+      },
+      {
+        "id": "yo-k6a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ebi ń pa mí\" mean?",
+        "questionFr": "Que veut dire « Ebi ń pa mí » ?",
+        "correctAnswer": "I'm hungry",
+        "options": [
+          "I'm sleepy",
+          "I'm hungry",
+          "I'm tired",
+          "I'm happy"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "J'ai sommeil",
+          "J'ai faim",
+          "Je suis fatigué",
+          "Je suis content"
+        ],
+        "explain": "\"Ebi ń pa mí\" = I'm hungry.",
+        "explainFr": "« Ebi ń pa mí » = J'ai faim."
+      },
+      {
+        "id": "yo-k6a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Steamed bean pudding\" in Yoruba?",
+        "questionFr": "Comment dit-on « Pudding de haricots vapeur » en yoruba ?",
+        "correctAnswer": "Mọ́ín-mọ́ín",
+        "options": [
+          "Mọ́ín-mọ́ín",
+          "Ẹ̀wà",
+          "Ẹ̀wẹ̀dú",
+          "Àkàrà"
+        ],
+        "explain": "\"Mọ́ín-mọ́ín\" = Steamed bean pudding.",
+        "explainFr": "« Mọ́ín-mọ́ín » = Pudding de haricots vapeur."
+      },
+      {
+        "id": "yo-k6a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm hungry\" in Yoruba?",
+        "questionFr": "Comment dit-on « J'ai faim » en yoruba ?",
+        "correctAnswer": "Ebi ń pa mí",
+        "options": [
+          "Inú mi dùn",
+          "Mo yó",
+          "Ebi ń pa mí",
+          "Oorun ń kùn mí"
+        ],
+        "explain": "\"Ebi ń pa mí\" = I'm hungry.",
+        "explainFr": "« Ebi ń pa mí » = J'ai faim."
+      },
+      {
+        "id": "yo-k6a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Yoruba?",
+        "questionFr": "Comment dit-on « Déjeuner » en yoruba ?",
+        "correctAnswer": "Oúnjẹ ọ̀sán",
+        "options": [
+          "Oúnjẹ alẹ́",
+          "Oúnjẹ àárọ̀",
+          "Oúnjẹ ọ̀sán",
+          "Ẹ̀kọ"
+        ],
+        "explain": "\"Oúnjẹ ọ̀sán\" = Lunch.",
+        "explainFr": "« Oúnjẹ ọ̀sán » = Déjeuner."
+      },
+      {
+        "id": "yo-k6a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Àkàrà\" mean?",
+        "questionFr": "Que veut dire « Àkàrà » ?",
+        "correctAnswer": "Bean fritters",
+        "options": [
+          "Pounded yam",
+          "Rich vegetable stew",
+          "Bean fritters",
+          "Yam flour swallow"
+        ],
+        "correctAnswerFr": "Beignets de haricots",
+        "optionsFr": [
+          "Igname pilée",
+          "Ragoût de légumes",
+          "Beignets de haricots",
+          "Pâte de farine d'igname"
+        ],
+        "explain": "\"Àkàrà\" = Bean fritters.",
+        "explainFr": "« Àkàrà » = Beignets de haricots."
+      },
+      {
+        "id": "yo-k6a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Iyọ̀\" mean?",
+        "questionFr": "Que veut dire « Iyọ̀ » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Cooking pot",
+          "Pepper",
+          "Salt",
+          "Cook (food)"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Marmite",
+          "Piment",
+          "Sel",
+          "Cuisiner"
+        ],
+        "explain": "\"Iyọ̀\" = Salt.",
+        "explainFr": "« Iyọ̀ » = Sel."
+      },
+      {
+        "id": "yo-k6a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Yoruba?",
+        "questionFr": "Comment dit-on « Piment » en yoruba ?",
+        "correctAnswer": "Ata",
+        "options": [
+          "Ata",
+          "Iná",
+          "Se oúnjẹ",
+          "Ọbẹ̀"
+        ],
+        "explain": "\"Ata\" = Pepper.",
+        "explainFr": "« Ata » = Piment."
+      },
+      {
+        "id": "yo-k6a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Iná\" mean?",
+        "questionFr": "Que veut dire « Iná » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Cook (food)",
+          "Cooking pot",
+          "Pepper",
+          "Fire"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Cuisiner",
+          "Marmite",
+          "Piment",
+          "Feu"
+        ],
+        "explain": "\"Iná\" = Fire.",
+        "explainFr": "« Iná » = Feu."
+      },
+      {
+        "id": "yo-k6a5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ìyán ti jinná. Gbé e wá.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ìyán ti jinná. Gbé e wá. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "The pounded yam is ready.",
+        "explainFr": "L'igname pilée est prête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ìyán ti jinná. Gbé e wá.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k6a5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi igi sínú iná.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi igi sínú iná. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "\"Fi ... sínú\" = put ... into. Tap the wood, then the fire.",
+        "explainFr": "« Fi ... sínú » = mettre ... dans. Touche le bois, puis le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fi igi sínú iná.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6a5-q20",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Yoruba",
+        "questionFr": "Écris « Dîner » en yoruba",
+        "correctAnswer": "Oúnjẹ alẹ́",
+        "explain": "\"Oúnjẹ alẹ́\" = Dinner.",
+        "explainFr": "« Oúnjẹ alẹ́ » = Dîner."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6a-6",
+    "stageId": "yoruba-stage-6",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Oúnjẹ ẹbí: the family dinner",
+    "titleFr": "Oúnjẹ ẹbí : le dîner de famille",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6a6-q1",
+        "type": "multiple-choice",
+        "question": "Sunday dinner: the whole family comes. Màámi says \"Ẹ kú àbọ̀!\" Bísí answers:",
+        "questionFr": "Dîner du dimanche : toute la famille vient. Màámi dit « Ẹ kú àbọ̀ ! » Bísí répond :",
+        "correctAnswer": "Ẹ ṣé, mà",
+        "options": [
+          "Ẹ ṣé, mà",
+          "Kò tọ́pẹ́",
+          "Ó dàbọ̀",
+          "Mo yó"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ẹ kú àbọ̀, ẹ̀yin ọmọ mi!",
+          "wave": true,
+          "reply": "Ẹ ṣé, mà!"
+        }
+      },
+      {
+        "id": "yo-k6a6-q2",
+        "type": "type-answer",
+        "question": "Type \"I'm happy\" in Yoruba",
+        "questionFr": "Écris « Je suis content » en yoruba",
+        "correctAnswer": "Inú mi dùn",
+        "explain": "\"Inú mi dùn\" = my inside is sweet.",
+        "explainFr": "« Inú mi dùn » = mon intérieur est doux."
+      },
+      {
+        "id": "yo-k6a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Yoruba?",
+        "questionFr": "Comment dit-on « Déjeuner » en yoruba ?",
+        "correctAnswer": "Oúnjẹ ọ̀sán",
+        "options": [
+          "Oúnjẹ alẹ́",
+          "Oúnjẹ àárọ̀",
+          "Oúnjẹ ọ̀sán",
+          "Ẹ̀kọ"
+        ],
+        "explain": "\"Oúnjẹ ọ̀sán\" = Lunch.",
+        "explainFr": "« Oúnjẹ ọ̀sán » = Déjeuner."
+      },
+      {
+        "id": "yo-k6a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi igi sínú iná.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi igi sínú iná. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood on the fire.",
+        "explainFr": "Du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fi igi sínú iná.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6a6-q5",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Yoruba",
+        "questionFr": "Écris « Petit-déjeuner » en yoruba",
+        "correctAnswer": "Oúnjẹ àárọ̀",
+        "explain": "\"Oúnjẹ àárọ̀\" = Breakfast.",
+        "explainFr": "« Oúnjẹ àárọ̀ » = Petit-déjeuner."
+      },
+      {
+        "id": "yo-k6a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Yoruba?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en yoruba ?",
+        "correctAnswer": "Oúnjẹ àárọ̀",
+        "options": [
+          "Ẹ̀kọ",
+          "Mu",
+          "Oúnjẹ àárọ̀",
+          "Oúnjẹ ọ̀sán"
+        ],
+        "explain": "\"Oúnjẹ àárọ̀\" = Breakfast.",
+        "explainFr": "« Oúnjẹ àárọ̀ » = Petit-déjeuner."
+      },
+      {
+        "id": "yo-k6a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi ata àti iyọ̀ sínú ọbẹ̀. Ata ni kí o kọ́kọ́ fi.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi ata àti iyọ̀ sínú ọbẹ̀. Ata ni kí o kọ́kọ́ fi. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "\"Kọ́kọ́\" = first: the pepper first.",
+        "explainFr": "« Kọ́kọ́ » = d'abord : le piment d'abord.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fi ata àti iyọ̀ sínú ọbẹ̀. Ata ni kí o kọ́kọ́ fi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Yoruba?",
+        "questionFr": "Comment dit-on « Feu » en yoruba ?",
+        "correctAnswer": "Iná",
+        "options": [
+          "Iyọ̀",
+          "Iná",
+          "Ata",
+          "Se oúnjẹ"
+        ],
+        "explain": "\"Iná\" = Fire.",
+        "explainFr": "« Iná » = Feu."
+      },
+      {
+        "id": "yo-k6a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beans\" in Yoruba?",
+        "questionFr": "Comment dit-on « Haricots » en yoruba ?",
+        "correctAnswer": "Ẹ̀wà",
+        "options": [
+          "Ẹ̀wà",
+          "Àkàrà",
+          "Ẹ̀wẹ̀dú",
+          "Ẹ̀fọ́ rírò"
+        ],
+        "explain": "\"Ẹ̀wà\" = Beans.",
+        "explainFr": "« Ẹ̀wà » = Haricots."
+      },
+      {
+        "id": "yo-k6a6-q10",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"A jẹ́ mẹ́fà. Gbé àwo mẹ́fà wá.\" Give the right number.",
+        "questionFr": "Bísí demande : « A jẹ́ mẹ́fà. Gbé àwo mẹ́fà wá. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "A jẹ́ mẹ́fà. Gbé àwo mẹ́fà wá.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "yo-k6a6-q11",
+        "type": "multiple-choice",
+        "question": "What is eaten with ẹ̀wẹ̀dú in Ìbàdàn?",
+        "questionFr": "Qu'est-ce qu'on mange avec l'ẹ̀wẹ̀dú à Ìbàdàn ?",
+        "correctAnswer": "Àmàlà",
+        "options": [
+          "Àmàlà",
+          "Búrẹ́dì",
+          "Ẹyin",
+          "Ṣúgà"
+        ],
+        "explain": "Àmàlà with ẹ̀wẹ̀dú (and often gbẹ̀gìrì bean soup) is the Ìbàdàn favourite.",
+        "explainFr": "L'àmàlà avec l'ẹ̀wẹ̀dú (et souvent la soupe gbẹ̀gìrì) est le plat préféré d'Ìbàdàn."
+      },
+      {
+        "id": "yo-k6a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Oúnjẹ ọ̀sán\" mean?",
+        "questionFr": "Que veut dire « Oúnjẹ ọ̀sán » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Eat",
+          "Breakfast",
+          "Drink",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Manger",
+          "Petit-déjeuner",
+          "Boire",
+          "Déjeuner"
+        ],
+        "explain": "\"Oúnjẹ ọ̀sán\" = Lunch.",
+        "explainFr": "« Oúnjẹ ọ̀sán » = Déjeuner."
+      },
+      {
+        "id": "yo-k6a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Ẹ̀fọ́ rírò ti jinná. Gbé e wá.\"",
+        "questionFr": "Fais ce que demande Bísí : « Ẹ̀fọ́ rírò ti jinná. Gbé e wá. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "The ẹ̀fọ́ rírò is ready.",
+        "explainFr": "L'ẹ̀fọ́ rírò est prêt.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ẹ̀fọ́ rírò ti jinná. Gbé e wá.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k6a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Oúnjẹ alẹ́\" mean?",
+        "questionFr": "Que veut dire « Oúnjẹ alẹ́ » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Drink",
+          "Dinner",
+          "Eat",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Boire",
+          "Dîner",
+          "Manger",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Oúnjẹ alẹ́\" = Dinner.",
+        "explainFr": "« Oúnjẹ alẹ́ » = Dîner."
+      },
+      {
+        "id": "yo-k6a6-q15",
+        "type": "multiple-choice",
+        "question": "Bísí says \"Rò ó díẹ̀díẹ̀.\" What should you do?",
+        "questionFr": "Bísí dit « Rò ó díẹ̀díẹ̀. » Que dois-tu faire ?",
+        "correctAnswer": "Stir it slowly",
+        "options": [
+          "Stir it slowly",
+          "Eat it fast",
+          "Throw it away",
+          "Sell it"
+        ],
+        "correctAnswerFr": "Le remuer doucement",
+        "optionsFr": [
+          "Le remuer doucement",
+          "Le manger vite",
+          "Le jeter",
+          "Le vendre"
+        ]
+      },
+      {
+        "id": "yo-k6a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí asks: \"Gba oúnjẹ rẹ, kí o jókòó.\"",
+        "questionFr": "Fais ce que demande Olóyè Àjàyí : « Gba oúnjẹ rẹ, kí o jókòó. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Eat with the elders.",
+        "explainFr": "Mange avec les anciens.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gba oúnjẹ rẹ, kí o jókòó.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "yo-k6a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Mo yó\" mean?",
+        "questionFr": "Que veut dire « Mo yó » ?",
+        "correctAnswer": "I'm full",
+        "options": [
+          "I'm thirsty",
+          "I'm happy",
+          "I'm full",
+          "I'm sleepy"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai soif",
+          "Je suis content",
+          "J'ai assez mangé",
+          "J'ai sommeil"
+        ],
+        "explain": "\"Mo yó\" = I'm full.",
+        "explainFr": "« Mo yó » = J'ai assez mangé."
+      },
+      {
+        "id": "yo-k6a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Inú mi dùn\" mean?",
+        "questionFr": "Que veut dire « Inú mi dùn » ?",
+        "correctAnswer": "I'm happy",
+        "options": [
+          "I'm sleepy",
+          "I'm tired",
+          "I'm hungry",
+          "I'm happy"
+        ],
+        "correctAnswerFr": "Je suis content",
+        "optionsFr": [
+          "J'ai sommeil",
+          "Je suis fatigué",
+          "J'ai faim",
+          "Je suis content"
+        ],
+        "explain": "\"Inú mi dùn\" = my inside is sweet.",
+        "explainFr": "« Inú mi dùn » = mon intérieur est doux."
+      },
+      {
+        "id": "yo-k6a6-q19",
+        "type": "multiple-choice",
+        "question": "After dinner Túndé says \"Mo yó, ẹ ṣé Màámi!\" Why?",
+        "questionFr": "Après le dîner Túndé dit « Mo yó, ẹ ṣé Màámi ! » Pourquoi ?",
+        "correctAnswer": "He is full and thanks the cook",
+        "options": [
+          "He is full and thanks the cook",
+          "He is still hungry",
+          "He wants to sleep",
+          "He is going out"
+        ],
+        "correctAnswerFr": "Il est rassasié et remercie la cuisinière",
+        "optionsFr": [
+          "Il est rassasié et remercie la cuisinière",
+          "Il a encore faim",
+          "Il veut dormir",
+          "Il sort"
+        ]
+      },
+      {
+        "id": "yo-k6a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn pap\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bouillie de maïs » en yoruba ?",
+        "correctAnswer": "Ẹ̀kọ",
+        "options": [
+          "Mu",
+          "Oúnjẹ àárọ̀",
+          "Ẹ̀kọ",
+          "Jẹ"
+        ],
+        "explain": "\"Ẹ̀kọ\" (also ògì) = corn pap, often eaten with àkàrà in the morning.",
+        "explainFr": "« Ẹ̀kọ » (aussi ògì) = bouillie de maïs, souvent avec l'àkàrà le matin."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6a-7",
+    "stageId": "yoruba-stage-6",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò alásè: the cook's test",
+    "titleFr": "Ìdánwò alásè : l'épreuve du cuisinier",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Ìdánwò ni! Fi iyọ̀ sínú ọbẹ̀.\"",
+        "questionFr": "Fais ce que dit Bísí : « Ìdánwò ni! Fi iyọ̀ sínú ọbẹ̀. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the soup",
+          "Put the salt on the table",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans la soupe",
+          "Mets le sel sur la table",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "The cook's test: salt into the stew.",
+        "explainFr": "L'épreuve du cuisinier : le sel dans le ragoût.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ìdánwò ni! Fi iyọ̀ sínú ọbẹ̀.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6a7-m1",
+        "type": "type-answer",
+        "question": "Type \"Yam flour swallow\" in Yoruba",
+        "questionFr": "Écris « Pâte de farine d'igname » en yoruba",
+        "correctAnswer": "Àmàlà",
+        "explain": "\"Àmàlà\" = Yam flour swallow.",
+        "explainFr": "« Àmàlà » = Pâte de farine d'igname."
+      },
+      {
+        "id": "yo-k6a7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Ìkòkò\" mean?",
+        "questionFr": "Que veut dire « Ìkòkò » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Stew, soup",
+          "Cooking pot",
+          "Fire",
+          "Salt"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Ragoût, sauce",
+          "Marmite",
+          "Feu",
+          "Sel"
+        ],
+        "explain": "\"Ìkòkò\" = Cooking pot.",
+        "explainFr": "« Ìkòkò » = Marmite."
+      },
+      {
+        "id": "yo-k6a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Yoruba?",
+        "questionFr": "Comment dit-on « Déjeuner » en yoruba ?",
+        "correctAnswer": "Oúnjẹ ọ̀sán",
+        "options": [
+          "Oúnjẹ alẹ́",
+          "Oúnjẹ àárọ̀",
+          "Oúnjẹ ọ̀sán",
+          "Ẹ̀kọ"
+        ],
+        "explain": "\"Oúnjẹ ọ̀sán\" = Lunch.",
+        "explainFr": "« Oúnjẹ ọ̀sán » = Déjeuner."
+      },
+      {
+        "id": "yo-k6a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Oúnjẹ ọ̀sán\" mean?",
+        "questionFr": "Que veut dire « Oúnjẹ ọ̀sán » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Eat",
+          "Breakfast",
+          "Drink",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Manger",
+          "Petit-déjeuner",
+          "Boire",
+          "Déjeuner"
+        ],
+        "explain": "\"Oúnjẹ ọ̀sán\" = Lunch.",
+        "explainFr": "« Oúnjẹ ọ̀sán » = Déjeuner."
+      },
+      {
+        "id": "yo-k6a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dîner » en yoruba ?",
+        "correctAnswer": "Oúnjẹ alẹ́",
+        "options": [
+          "Oúnjẹ alẹ́",
+          "Jẹ",
+          "Mu",
+          "Ẹ̀kọ"
+        ],
+        "explain": "\"Oúnjẹ alẹ́\" = Dinner.",
+        "explainFr": "« Oúnjẹ alẹ́ » = Dîner."
+      },
+      {
+        "id": "yo-k6a7-m6",
+        "type": "type-answer",
+        "question": "Type \"I'm full\" in Yoruba",
+        "questionFr": "Écris « J'ai assez mangé » en yoruba",
+        "correctAnswer": "Mo yó",
+        "explain": "\"Mo yó\" = I'm full.",
+        "explainFr": "« Mo yó » = J'ai assez mangé."
+      },
+      {
+        "id": "yo-k6a7-m7",
+        "type": "multiple-choice",
+        "question": "Màámi pounds yam in a big mortar (odó). What will it become?",
+        "questionFr": "Màámi pile l'igname dans un grand mortier (odó). Que va-t-elle devenir ?",
+        "correctAnswer": "Ìyán",
+        "options": [
+          "Ìyán",
+          "Àkàrà",
+          "Ẹ̀wà",
+          "Ẹ̀wẹ̀dú"
+        ],
+        "explain": "Ìyán = pounded yam, pounded in the odó (mortar) with the ọmọ odó (pestle).",
+        "explainFr": "Ìyán = igname pilée, au odó (mortier) avec l'ọmọ odó (pilon)."
+      },
+      {
+        "id": "yo-k6a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Yoruba?",
+        "questionFr": "Comment dit-on « Remuer » en yoruba ?",
+        "correctAnswer": "Rò",
+        "options": [
+          "Ata",
+          "Ìkòkò",
+          "Rò",
+          "Iyọ̀"
+        ],
+        "explain": "\"Rò\" = Stir.",
+        "explainFr": "« Rò » = Remuer."
+      },
+      {
+        "id": "yo-k6a7-m9",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Yoruba",
+        "questionFr": "Écris « Dîner » en yoruba",
+        "correctAnswer": "Oúnjẹ alẹ́",
+        "explain": "\"Oúnjẹ alẹ́\" = Dinner.",
+        "explainFr": "« Oúnjẹ alẹ́ » = Dîner."
+      },
+      {
+        "id": "yo-k6a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Mọ́ín-mọ́ín\" mean?",
+        "questionFr": "Que veut dire « Mọ́ín-mọ́ín » ?",
+        "correctAnswer": "Steamed bean pudding",
+        "options": [
+          "Beans",
+          "Steamed bean pudding",
+          "Pounded yam",
+          "Yam flour swallow"
+        ],
+        "correctAnswerFr": "Pudding de haricots vapeur",
+        "optionsFr": [
+          "Haricots",
+          "Pudding de haricots vapeur",
+          "Igname pilée",
+          "Pâte de farine d'igname"
+        ],
+        "explain": "\"Mọ́ín-mọ́ín\" = Steamed bean pudding.",
+        "explainFr": "« Mọ́ín-mọ́ín » = Pudding de haricots vapeur."
+      },
+      {
+        "id": "yo-k6a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Òùngbẹ ń gbẹ mí\" mean?",
+        "questionFr": "Que veut dire « Òùngbẹ ń gbẹ mí » ?",
+        "correctAnswer": "I'm thirsty",
+        "options": [
+          "I'm full",
+          "I'm happy",
+          "I'm sleepy",
+          "I'm thirsty"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "Je suis content",
+          "J'ai sommeil",
+          "J'ai soif"
+        ],
+        "explain": "\"Òùngbẹ ń gbẹ mí\" = I'm thirsty.",
+        "explainFr": "« Òùngbẹ ń gbẹ mí » = J'ai soif."
+      },
+      {
+        "id": "yo-k6a7-m12",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"A jẹ́ mẹ́fà. Gbé àwo mẹ́fà wá.\" Give the right number.",
+        "questionFr": "Bísí demande : « A jẹ́ mẹ́fà. Gbé àwo mẹ́fà wá. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "A jẹ́ mẹ́fà. Gbé àwo mẹ́fà wá.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "yo-k6a7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Ó rẹ̀ mí\" mean?",
+        "questionFr": "Que veut dire « Ó rẹ̀ mí » ?",
+        "correctAnswer": "I'm tired",
+        "options": [
+          "I'm hungry",
+          "I'm happy",
+          "I'm tired",
+          "I'm sleepy"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "J'ai faim",
+          "Je suis content",
+          "Je suis fatigué",
+          "J'ai sommeil"
+        ],
+        "explain": "\"Ó rẹ̀ mí\" = I'm tired.",
+        "explainFr": "« Ó rẹ̀ mí » = Je suis fatigué."
+      },
+      {
+        "id": "yo-k6a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rich vegetable stew\" in Yoruba?",
+        "questionFr": "Comment dit-on « Ragoût de légumes » en yoruba ?",
+        "correctAnswer": "Ẹ̀fọ́ rírò",
+        "options": [
+          "Ẹ̀wẹ̀dú",
+          "Ẹ̀wà",
+          "Ẹ̀fọ́ rírò",
+          "Àmàlà"
+        ],
+        "explain": "\"Ẹ̀fọ́\" = leafy greens, \"rírò\" = stirred.",
+        "explainFr": "« Ẹ̀fọ́ » = légumes verts, « rírò » = remué."
+      },
+      {
+        "id": "yo-k6a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Iyọ̀\" mean?",
+        "questionFr": "Que veut dire « Iyọ̀ » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Cooking pot",
+          "Pepper",
+          "Salt",
+          "Cook (food)"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Marmite",
+          "Piment",
+          "Sel",
+          "Cuisiner"
+        ],
+        "explain": "\"Iyọ̀\" = Salt.",
+        "explainFr": "« Iyọ̀ » = Sel."
+      },
+      {
+        "id": "yo-k6a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Rò\" mean?",
+        "questionFr": "Que veut dire « Rò » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "Pepper",
+          "Stir",
+          "Fire",
+          "Stew, soup"
+        ],
+        "correctAnswerFr": "Remuer",
+        "optionsFr": [
+          "Piment",
+          "Remuer",
+          "Feu",
+          "Ragoût, sauce"
+        ],
+        "explain": "\"Rò\" = Stir.",
+        "explainFr": "« Rò » = Remuer."
+      },
+      {
+        "id": "yo-k6a7-m17",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi ata àti iyọ̀ sínú ọbẹ̀. Ata ni kí o kọ́kọ́ fi.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi ata àti iyọ̀ sínú ọbẹ̀. Ata ni kí o kọ́kọ́ fi. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "\"Kọ́kọ́\" = first: the pepper first.",
+        "explainFr": "« Kọ́kọ́ » = d'abord : le piment d'abord.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fi ata àti iyọ̀ sínú ọbẹ̀. Ata ni kí o kọ́kọ́ fi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6a7-m18",
+        "type": "type-answer",
+        "question": "Type \"I'm happy\" in Yoruba",
+        "questionFr": "Écris « Je suis content » en yoruba",
+        "correctAnswer": "Inú mi dùn",
+        "explain": "\"Inú mi dùn\" = my inside is sweet.",
+        "explainFr": "« Inú mi dùn » = mon intérieur est doux."
+      },
+      {
+        "id": "yo-k6a7-q20",
+        "type": "multiple-choice",
+        "question": "Màámi tastes it: \"Alásè ni ọ́!\" What are you?",
+        "questionFr": "Màámi goûte : « Alásè ni ọ́ ! » Que es-tu ?",
+        "correctAnswer": "A cook",
+        "options": [
+          "A cook",
+          "A trader",
+          "A teacher",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un cuisinier",
+        "optionsFr": [
+          "Un cuisinier",
+          "Un commerçant",
+          "Un enseignant",
+          "Un tambourineur"
+        ],
+        "explain": "\"Alásè\" = a cook: your title for this section!",
+        "explainFr": "« Alásè » = un cuisinier : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Alásè ni ọ́!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k6b-1",
+    "stageId": "yoruba-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Jí: the morning",
+    "titleFr": "Jí : le matin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6b1-q1",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Ilẹ̀ ti mọ́\" = day has broken. Open the door.",
+        "explainFr": "« Ilẹ̀ ti mọ́ » = le jour s'est levé. Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Jí! Ilẹ̀ ti mọ́. Ṣí ilẹ̀kùn."
+        }
+      },
+      {
+        "id": "yo-k6b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Jí\" mean?",
+        "questionFr": "Que veut dire « Jí » ?",
+        "correctAnswer": "Wake up",
+        "options": [
+          "Get up",
+          "Bathe",
+          "Wake up",
+          "Get dressed"
+        ],
+        "correctAnswerFr": "Se réveiller",
+        "optionsFr": [
+          "Se lever",
+          "Se laver",
+          "Se réveiller",
+          "S'habiller"
+        ],
+        "explain": "\"Jí\" = Wake up.",
+        "explainFr": "« Jí » = Se réveiller."
+      },
+      {
+        "id": "yo-k6b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dìde\" mean?",
+        "questionFr": "Que veut dire « Dìde » ?",
+        "correctAnswer": "Get up",
+        "options": [
+          "Morning",
+          "Wake up",
+          "Get up",
+          "Bathe"
+        ],
+        "correctAnswerFr": "Se lever",
+        "optionsFr": [
+          "Matin",
+          "Se réveiller",
+          "Se lever",
+          "Se laver"
+        ],
+        "explain": "\"Dìde\" = Get up.",
+        "explainFr": "« Dìde » = Se lever."
+      },
+      {
+        "id": "yo-k6b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Wẹ̀\" mean?",
+        "questionFr": "Que veut dire « Wẹ̀ » ?",
+        "correctAnswer": "Bathe",
+        "options": [
+          "Get dressed",
+          "Get up",
+          "Bathe",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Se laver",
+        "optionsFr": [
+          "S'habiller",
+          "Se lever",
+          "Se laver",
+          "Se brosser les dents"
+        ],
+        "explain": "\"Wẹ̀\" = Bathe.",
+        "explainFr": "« Wẹ̀ » = Se laver."
+      },
+      {
+        "id": "yo-k6b1-q5",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "It's daylight: put out the lantern.",
+        "explainFr": "Il fait jour : éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Ọ̀sán ti dé. Pa fìtílà."
+        }
+      },
+      {
+        "id": "yo-k6b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Fọ ehín\" mean?",
+        "questionFr": "Que veut dire « Fọ ehín » ?",
+        "correctAnswer": "Brush your teeth",
+        "options": [
+          "Morning",
+          "Get up",
+          "Brush your teeth",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Se brosser les dents",
+        "optionsFr": [
+          "Matin",
+          "Se lever",
+          "Se brosser les dents",
+          "Se réveiller"
+        ],
+        "explain": "\"Fọ ehín\" = Brush your teeth.",
+        "explainFr": "« Fọ ehín » = Se brosser les dents."
+      },
+      {
+        "id": "yo-k6b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Wọṣọ\" mean?",
+        "questionFr": "Que veut dire « Wọṣọ » ?",
+        "correctAnswer": "Get dressed",
+        "options": [
+          "Morning",
+          "Bathe",
+          "Get dressed",
+          "Wake up"
+        ],
+        "correctAnswerFr": "S'habiller",
+        "optionsFr": [
+          "Matin",
+          "Se laver",
+          "S'habiller",
+          "Se réveiller"
+        ],
+        "explain": "\"Wọṣọ\" = wear clothes (wọ aṣọ).",
+        "explainFr": "« Wọṣọ » = mettre ses vêtements (wọ aṣọ)."
+      },
+      {
+        "id": "yo-k6b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Àárọ̀\" mean?",
+        "questionFr": "Que veut dire « Àárọ̀ » ?",
+        "correctAnswer": "Morning",
+        "options": [
+          "Get up",
+          "Wake up",
+          "Morning",
+          "Get dressed"
+        ],
+        "correctAnswerFr": "Matin",
+        "optionsFr": [
+          "Se lever",
+          "Se réveiller",
+          "Matin",
+          "S'habiller"
+        ],
+        "explain": "\"Àárọ̀\" = Morning.",
+        "explainFr": "« Àárọ̀ » = Matin."
+      },
+      {
+        "id": "yo-k6b1-q9",
+        "type": "multiple-choice",
+        "question": "Bísí: \"Lọ fọ ehín rẹ, kí o wẹ̀.\" What two things?",
+        "questionFr": "Bísí : « Lọ fọ ehín rẹ, kí o wẹ̀. » Quelles deux choses ?",
+        "correctAnswer": "Brush your teeth and bathe",
+        "options": [
+          "Brush your teeth and bathe",
+          "Eat and sleep",
+          "Read and write",
+          "Cook and sell"
+        ],
+        "correctAnswerFr": "Brosse-toi les dents et lave-toi",
+        "optionsFr": [
+          "Brosse-toi les dents et lave-toi",
+          "Mange et dors",
+          "Lis et écris",
+          "Cuisine et vends"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Lọ fọ ehín rẹ, kí o wẹ̀."
+        }
+      },
+      {
+        "id": "yo-k6b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Morning\" in Yoruba?",
+        "questionFr": "Comment dit-on « Matin » en yoruba ?",
+        "correctAnswer": "Àárọ̀",
+        "options": [
+          "Jí",
+          "Wọṣọ",
+          "Àárọ̀",
+          "Fọ ehín"
+        ],
+        "explain": "\"Àárọ̀\" = Morning.",
+        "explainFr": "« Àárọ̀ » = Matin."
+      },
+      {
+        "id": "yo-k6b1-q11",
+        "type": "type-answer",
+        "question": "Type \"Bathe\" in Yoruba",
+        "questionFr": "Écris « Se laver » en yoruba",
+        "correctAnswer": "Wẹ̀",
+        "explain": "\"Wẹ̀\" = Bathe.",
+        "explainFr": "« Wẹ̀ » = Se laver."
+      },
+      {
+        "id": "yo-k6b1-q12",
+        "type": "type-answer",
+        "question": "Type \"Get up\" in Yoruba",
+        "questionFr": "Écris « Se lever » en yoruba",
+        "correctAnswer": "Dìde",
+        "explain": "\"Dìde\" = Get up.",
+        "explainFr": "« Dìde » = Se lever."
+      },
+      {
+        "id": "yo-k6b1-q13",
+        "type": "multiple-choice",
+        "question": "Then you put on your school clothes. Which word?",
+        "questionFr": "Puis tu mets tes habits d'école. Quel mot ?",
+        "correctAnswer": "Wọṣọ",
+        "options": [
+          "Wọṣọ",
+          "Jí",
+          "Sùn",
+          "Jẹun"
+        ]
+      },
+      {
+        "id": "yo-k6b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get up\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se lever » en yoruba ?",
+        "correctAnswer": "Dìde",
+        "options": [
+          "Dìde",
+          "Wọṣọ",
+          "Fọ ehín",
+          "Wẹ̀"
+        ],
+        "explain": "\"Dìde\" = Get up.",
+        "explainFr": "« Dìde » = Se lever."
+      },
+      {
+        "id": "yo-k6b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Brush your teeth\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se brosser les dents » en yoruba ?",
+        "correctAnswer": "Fọ ehín",
+        "options": [
+          "Fọ ehín",
+          "Jí",
+          "Dìde",
+          "Wẹ̀"
+        ],
+        "explain": "\"Fọ ehín\" = Brush your teeth.",
+        "explainFr": "« Fọ ehín » = Se brosser les dents."
+      },
+      {
+        "id": "yo-k6b1-q16",
+        "type": "type-answer",
+        "question": "Type \"Wake up\" in Yoruba",
+        "questionFr": "Écris « Se réveiller » en yoruba",
+        "correctAnswer": "Jí",
+        "explain": "\"Jí\" = Wake up.",
+        "explainFr": "« Jí » = Se réveiller."
+      },
+      {
+        "id": "yo-k6b1-q17",
+        "type": "multiple-choice",
+        "question": "What do you say to Màámi in the morning? (kneel!)",
+        "questionFr": "Que dis-tu à Màámi le matin ? (à genoux !)",
+        "correctAnswer": "Ẹ káàárọ̀, mà",
+        "options": [
+          "Ẹ káàárọ̀, mà",
+          "Ó dàárọ̀, mà",
+          "Ẹ kú alẹ́, mà",
+          "Mo yó, mà"
+        ]
+      },
+      {
+        "id": "yo-k6b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bathe\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se laver » en yoruba ?",
+        "correctAnswer": "Wẹ̀",
+        "options": [
+          "Jí",
+          "Fọ ehín",
+          "Àárọ̀",
+          "Wẹ̀"
+        ],
+        "explain": "\"Wẹ̀\" = Bathe.",
+        "explainFr": "« Wẹ̀ » = Se laver."
+      },
+      {
+        "id": "yo-k6b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se réveiller » en yoruba ?",
+        "correctAnswer": "Jí",
+        "options": [
+          "Dìde",
+          "Àárọ̀",
+          "Jí",
+          "Wọṣọ"
+        ],
+        "explain": "\"Jí\" = Wake up.",
+        "explainFr": "« Jí » = Se réveiller."
+      },
+      {
+        "id": "yo-k6b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get dressed\" in Yoruba?",
+        "questionFr": "Comment dit-on « S'habiller » en yoruba ?",
+        "correctAnswer": "Wọṣọ",
+        "options": [
+          "Jí",
+          "Wọṣọ",
+          "Fọ ehín",
+          "Wẹ̀"
+        ],
+        "explain": "\"Wọṣọ\" = wear clothes (wọ aṣọ).",
+        "explainFr": "« Wọṣọ » = mettre ses vêtements (wọ aṣọ)."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6b-2",
+    "stageId": "yoruba-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Iṣẹ́ ilé: chores",
+    "titleFr": "Iṣẹ́ ilé : les tâches",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6b2-q1",
+        "type": "multiple-choice",
+        "question": "Màámi gives you a broom: \"Gbálẹ̀ ilé.\" What do you do?",
+        "questionFr": "Màámi te donne un balai : « Gbálẹ̀ ilé. » Que fais-tu ?",
+        "correctAnswer": "Sweep the house",
+        "options": [
+          "Sweep the house",
+          "Wash the dishes",
+          "Fetch water",
+          "Cook"
+        ],
+        "correctAnswerFr": "Balayer la maison",
+        "optionsFr": [
+          "Balayer la maison",
+          "Faire la vaisselle",
+          "Puiser de l'eau",
+          "Cuisiner"
+        ]
+      },
+      {
+        "id": "yo-k6b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Gbálẹ̀\" mean?",
+        "questionFr": "Que veut dire « Gbálẹ̀ » ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "Sweep",
+          "Housework, chores",
+          "Wash the dishes",
+          "Broom"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Balayer",
+          "Tâches ménagères",
+          "Faire la vaisselle",
+          "Balai"
+        ],
+        "explain": "\"Gbálẹ̀\" = Sweep.",
+        "explainFr": "« Gbálẹ̀ » = Balayer."
+      },
+      {
+        "id": "yo-k6b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Fọ àwo\" mean?",
+        "questionFr": "Que veut dire « Fọ àwo » ?",
+        "correctAnswer": "Wash the dishes",
+        "options": [
+          "Fetch water",
+          "Wash clothes",
+          "Housework, chores",
+          "Wash the dishes"
+        ],
+        "correctAnswerFr": "Faire la vaisselle",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Laver le linge",
+          "Tâches ménagères",
+          "Faire la vaisselle"
+        ],
+        "explain": "\"Fọ àwo\" = Wash the dishes.",
+        "explainFr": "« Fọ àwo » = Faire la vaisselle."
+      },
+      {
+        "id": "yo-k6b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Pọn omi\" mean?",
+        "questionFr": "Que veut dire « Pọn omi » ?",
+        "correctAnswer": "Fetch water",
+        "options": [
+          "Fetch water",
+          "Wash the dishes",
+          "Sweep",
+          "Broom"
+        ],
+        "correctAnswerFr": "Puiser de l'eau",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Faire la vaisselle",
+          "Balayer",
+          "Balai"
+        ],
+        "explain": "\"Pọn omi\" = Fetch water.",
+        "explainFr": "« Pọn omi » = Puiser de l'eau."
+      },
+      {
+        "id": "yo-k6b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Pọn omi wá, jọ̀ọ́.\"",
+        "questionFr": "Fais ce que demande Bísí : « Pọn omi wá, jọ̀ọ́. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "\"Pọn omi\" = fetch water.",
+        "explainFr": "« Pọn omi » = puiser de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Pọn omi wá, jọ̀ọ́.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k6b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Fọ aṣọ\" mean?",
+        "questionFr": "Que veut dire « Fọ aṣọ » ?",
+        "correctAnswer": "Wash clothes",
+        "options": [
+          "Fetch water",
+          "Wash clothes",
+          "Wash the dishes",
+          "Housework, chores"
+        ],
+        "correctAnswerFr": "Laver le linge",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Laver le linge",
+          "Faire la vaisselle",
+          "Tâches ménagères"
+        ],
+        "explain": "\"Fọ aṣọ\" = Wash clothes.",
+        "explainFr": "« Fọ aṣọ » = Laver le linge."
+      },
+      {
+        "id": "yo-k6b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Iṣẹ́ ilé\" mean?",
+        "questionFr": "Que veut dire « Iṣẹ́ ilé » ?",
+        "correctAnswer": "Housework, chores",
+        "options": [
+          "Housework, chores",
+          "Wash clothes",
+          "Broom",
+          "Fetch water"
+        ],
+        "correctAnswerFr": "Tâches ménagères",
+        "optionsFr": [
+          "Tâches ménagères",
+          "Laver le linge",
+          "Balai",
+          "Puiser de l'eau"
+        ],
+        "explain": "\"Iṣẹ́ ilé\" = Housework, chores.",
+        "explainFr": "« Iṣẹ́ ilé » = Tâches ménagères."
+      },
+      {
+        "id": "yo-k6b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ìgbálẹ̀\" mean?",
+        "questionFr": "Que veut dire « Ìgbálẹ̀ » ?",
+        "correctAnswer": "Broom",
+        "options": [
+          "Wash the dishes",
+          "Broom",
+          "Housework, chores",
+          "Sweep"
+        ],
+        "correctAnswerFr": "Balai",
+        "optionsFr": [
+          "Faire la vaisselle",
+          "Balai",
+          "Tâches ménagères",
+          "Balayer"
+        ],
+        "explain": "\"Ìgbálẹ̀\" = Broom.",
+        "explainFr": "« Ìgbálẹ̀ » = Balai."
+      },
+      {
+        "id": "yo-k6b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fọ àwo, kí o fi wọ́n sí orí tábìlì.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fọ àwo, kí o fi wọ́n sí orí tábìlì. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Washed plates back on the table.",
+        "explainFr": "Les assiettes lavées sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fọ àwo, kí o fi wọ́n sí orí tábìlì.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash clothes\" in Yoruba?",
+        "questionFr": "Comment dit-on « Laver le linge » en yoruba ?",
+        "correctAnswer": "Fọ aṣọ",
+        "options": [
+          "Fọ aṣọ",
+          "Pọn omi",
+          "Gbálẹ̀",
+          "Iṣẹ́ ilé"
+        ],
+        "explain": "\"Fọ aṣọ\" = Wash clothes.",
+        "explainFr": "« Fọ aṣọ » = Laver le linge."
+      },
+      {
+        "id": "yo-k6b2-q11",
+        "type": "type-answer",
+        "question": "Type \"Fetch water\" in Yoruba",
+        "questionFr": "Écris « Puiser de l'eau » en yoruba",
+        "correctAnswer": "Pọn omi",
+        "explain": "\"Pọn omi\" = Fetch water.",
+        "explainFr": "« Pọn omi » = Puiser de l'eau."
+      },
+      {
+        "id": "yo-k6b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sweep\" in Yoruba?",
+        "questionFr": "Comment dit-on « Balayer » en yoruba ?",
+        "correctAnswer": "Gbálẹ̀",
+        "options": [
+          "Iṣẹ́ ilé",
+          "Gbálẹ̀",
+          "Fọ àwo",
+          "Ìgbálẹ̀"
+        ],
+        "explain": "\"Gbálẹ̀\" = Sweep.",
+        "explainFr": "« Gbálẹ̀ » = Balayer."
+      },
+      {
+        "id": "yo-k6b2-q13",
+        "type": "multiple-choice",
+        "question": "Túndé is washing his school shirt. Which chore?",
+        "questionFr": "Túndé lave sa chemise d'école. Quelle tâche ?",
+        "correctAnswer": "Fọ aṣọ",
+        "options": [
+          "Fọ aṣọ",
+          "Gbálẹ̀",
+          "Pọn omi",
+          "Se oúnjẹ"
+        ]
+      },
+      {
+        "id": "yo-k6b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash the dishes\" in Yoruba?",
+        "questionFr": "Comment dit-on « Faire la vaisselle » en yoruba ?",
+        "correctAnswer": "Fọ àwo",
+        "options": [
+          "Fọ aṣọ",
+          "Fọ àwo",
+          "Iṣẹ́ ilé",
+          "Gbálẹ̀"
+        ],
+        "explain": "\"Fọ àwo\" = Wash the dishes.",
+        "explainFr": "« Fọ àwo » = Faire la vaisselle."
+      },
+      {
+        "id": "yo-k6b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Housework, chores\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tâches ménagères » en yoruba ?",
+        "correctAnswer": "Iṣẹ́ ilé",
+        "options": [
+          "Iṣẹ́ ilé",
+          "Pọn omi",
+          "Fọ àwo",
+          "Gbálẹ̀"
+        ],
+        "explain": "\"Iṣẹ́ ilé\" = Housework, chores.",
+        "explainFr": "« Iṣẹ́ ilé » = Tâches ménagères."
+      },
+      {
+        "id": "yo-k6b2-q16",
+        "type": "type-answer",
+        "question": "Type \"Wash the dishes\" in Yoruba",
+        "questionFr": "Écris « Faire la vaisselle » en yoruba",
+        "correctAnswer": "Fọ àwo",
+        "explain": "\"Fọ àwo\" = Wash the dishes.",
+        "explainFr": "« Fọ àwo » = Faire la vaisselle."
+      },
+      {
+        "id": "yo-k6b2-q17",
+        "type": "multiple-choice",
+        "question": "Màámi: \"Ẹ kú iṣẹ́!\" after your chores. You answer:",
+        "questionFr": "Màámi : « Ẹ kú iṣẹ́ ! » après tes tâches. Tu réponds :",
+        "correctAnswer": "Ẹ ṣé, mà",
+        "options": [
+          "Ẹ ṣé, mà",
+          "Kò yé mi",
+          "Ó tán",
+          "Mo fẹ́"
+        ]
+      },
+      {
+        "id": "yo-k6b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fetch water\" in Yoruba?",
+        "questionFr": "Comment dit-on « Puiser de l'eau » en yoruba ?",
+        "correctAnswer": "Pọn omi",
+        "options": [
+          "Fọ àwo",
+          "Pọn omi",
+          "Ìgbálẹ̀",
+          "Fọ aṣọ"
+        ],
+        "explain": "\"Pọn omi\" = Fetch water.",
+        "explainFr": "« Pọn omi » = Puiser de l'eau."
+      },
+      {
+        "id": "yo-k6b2-q19",
+        "type": "type-answer",
+        "question": "Type \"Sweep\" in Yoruba",
+        "questionFr": "Écris « Balayer » en yoruba",
+        "correctAnswer": "Gbálẹ̀",
+        "explain": "\"Gbálẹ̀\" = Sweep.",
+        "explainFr": "« Gbálẹ̀ » = Balayer."
+      },
+      {
+        "id": "yo-k6b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Broom\" in Yoruba?",
+        "questionFr": "Comment dit-on « Balai » en yoruba ?",
+        "correctAnswer": "Ìgbálẹ̀",
+        "options": [
+          "Ìgbálẹ̀",
+          "Iṣẹ́ ilé",
+          "Fọ àwo",
+          "Pọn omi"
+        ],
+        "explain": "\"Ìgbálẹ̀\" = Broom.",
+        "explainFr": "« Ìgbálẹ̀ » = Balai."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6b-3",
+    "stageId": "yoruba-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ṣé o ti jẹun? Have you eaten?",
+    "titleFr": "Ṣé o ti jẹun ? As-tu mangé ?",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6b3-q1",
+        "type": "multiple-choice",
+        "question": "Màámi asks Túndé a question when he comes home. What is she asking?",
+        "questionFr": "Màámi pose une question à Túndé quand il rentre. Que demande-t-elle ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Have you eaten?",
+          "Where were you?",
+          "Are you tired?",
+          "Who is it?"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "As-tu mangé ?",
+          "Où étais-tu ?",
+          "Es-tu fatigué ?",
+          "Qui est-ce ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Túndé, ṣé o ti jẹun?"
+        }
+      },
+      {
+        "id": "yo-k6b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣé o ti jẹun?\" mean?",
+        "questionFr": "Que veut dire « Ṣé o ti jẹun? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "I have eaten",
+          "I haven't eaten yet",
+          "Yet",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "Encore",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Ṣé o ti jẹun?\" is how Yoruba people show they care.",
+        "explainFr": "« Ṣé o ti jẹun ? » montre qu'on tient à quelqu'un."
+      },
+      {
+        "id": "yo-k6b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mo ti jẹun\" mean?",
+        "questionFr": "Que veut dire « Mo ti jẹun » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "Already (ti + verb)",
+          "I haven't eaten yet",
+          "I have eaten",
+          "Now"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "Déjà (ti + verbe)",
+          "Je n'ai pas encore mangé",
+          "J'ai mangé",
+          "Maintenant"
+        ],
+        "explain": "\"Mo ti jẹun\" = I have eaten.",
+        "explainFr": "« Mo ti jẹun » = J'ai mangé."
+      },
+      {
+        "id": "yo-k6b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mi ò tíì jẹun\" mean?",
+        "questionFr": "Que veut dire « Mi ò tíì jẹun » ?",
+        "correctAnswer": "I haven't eaten yet",
+        "options": [
+          "I have eaten",
+          "Yet",
+          "Have you eaten?",
+          "I haven't eaten yet"
+        ],
+        "correctAnswerFr": "Je n'ai pas encore mangé",
+        "optionsFr": [
+          "J'ai mangé",
+          "Encore",
+          "As-tu mangé ?",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Mi ò tíì jẹun\" = I haven't eaten yet.",
+        "explainFr": "« Mi ò tíì jẹun » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "yo-k6b3-q5",
+        "type": "multiple-choice",
+        "question": "He hasn't eaten yet. What does he say?",
+        "questionFr": "Il n'a pas encore mangé. Que dit-il ?",
+        "correctAnswer": "Mi ò tíì jẹun, mà",
+        "options": [
+          "Mi ò tíì jẹun, mà",
+          "Mo ti jẹun, mà",
+          "Mo yó, mà",
+          "Kò sí, mà"
+        ]
+      },
+      {
+        "id": "yo-k6b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ti\" mean?",
+        "questionFr": "Que veut dire « Ti » ?",
+        "correctAnswer": "Already (ti + verb)",
+        "options": [
+          "Now",
+          "Already (ti + verb)",
+          "Have you eaten?",
+          "I haven't eaten yet"
+        ],
+        "correctAnswerFr": "Déjà (ti + verbe)",
+        "optionsFr": [
+          "Maintenant",
+          "Déjà (ti + verbe)",
+          "As-tu mangé ?",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Ti\" = Already (ti + verb).",
+        "explainFr": "« Ti » = Déjà (ti + verbe)."
+      },
+      {
+        "id": "yo-k6b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tíì\" mean?",
+        "questionFr": "Que veut dire « Tíì » ?",
+        "correctAnswer": "Yet",
+        "options": [
+          "Yet",
+          "Already (ti + verb)",
+          "Have you eaten?",
+          "Now"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Encore",
+          "Déjà (ti + verbe)",
+          "As-tu mangé ?",
+          "Maintenant"
+        ],
+        "explain": "\"Tíì\" = Yet.",
+        "explainFr": "« Tíì » = Encore."
+      },
+      {
+        "id": "yo-k6b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Báyìí\" mean?",
+        "questionFr": "Que veut dire « Báyìí » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "Now",
+          "I haven't eaten yet",
+          "Yet",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Maintenant",
+          "Je n'ai pas encore mangé",
+          "Encore",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Báyìí\" = Now.",
+        "explainFr": "« Báyìí » = Maintenant."
+      },
+      {
+        "id": "yo-k6b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Wá jẹun báyìí.\"",
+        "questionFr": "Fais ce que demande Bísí : « Wá jẹun báyìí. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Báyìí\" = now. Come and eat.",
+        "explainFr": "« Báyìí » = maintenant. Viens manger.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wá jẹun báyìí.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k6b3-q10",
+        "type": "type-answer",
+        "question": "Type \"Already (ti + verb)\" in Yoruba",
+        "questionFr": "Écris « Déjà (ti + verbe) » en yoruba",
+        "correctAnswer": "Ti",
+        "explain": "\"Ti\" = Already (ti + verb).",
+        "explainFr": "« Ti » = Déjà (ti + verbe)."
+      },
+      {
+        "id": "yo-k6b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yet\" in Yoruba?",
+        "questionFr": "Comment dit-on « Encore » en yoruba ?",
+        "correctAnswer": "Tíì",
+        "options": [
+          "Tíì",
+          "Mi ò tíì jẹun",
+          "Ti",
+          "Mo ti jẹun"
+        ],
+        "explain": "\"Tíì\" = Yet.",
+        "explainFr": "« Tíì » = Encore."
+      },
+      {
+        "id": "yo-k6b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Yoruba?",
+        "questionFr": "Comment dit-on « J'ai mangé » en yoruba ?",
+        "correctAnswer": "Mo ti jẹun",
+        "options": [
+          "Báyìí",
+          "Mo ti jẹun",
+          "Tíì",
+          "Ti"
+        ],
+        "explain": "\"Mo ti jẹun\" = I have eaten.",
+        "explainFr": "« Mo ti jẹun » = J'ai mangé."
+      },
+      {
+        "id": "yo-k6b3-q13",
+        "type": "multiple-choice",
+        "question": "Bísí ate at school. What does she answer?",
+        "questionFr": "Bísí a mangé à l'école. Que répond-elle ?",
+        "correctAnswer": "Mo ti jẹun, mà",
+        "options": [
+          "Mo ti jẹun, mà",
+          "Mi ò tíì jẹun, mà",
+          "Ebi ń pa mí",
+          "Mi ò ní owó"
+        ]
+      },
+      {
+        "id": "yo-k6b3-q14",
+        "type": "type-answer",
+        "question": "Type \"Yet\" in Yoruba",
+        "questionFr": "Écris « Encore » en yoruba",
+        "correctAnswer": "Tíì",
+        "explain": "\"Tíì\" = Yet.",
+        "explainFr": "« Tíì » = Encore."
+      },
+      {
+        "id": "yo-k6b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Yoruba?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en yoruba ?",
+        "correctAnswer": "Ṣé o ti jẹun?",
+        "options": [
+          "Báyìí",
+          "Ṣé o ti jẹun?",
+          "Ti",
+          "Mo ti jẹun"
+        ],
+        "explain": "\"Ṣé o ti jẹun?\" is how Yoruba people show they care.",
+        "explainFr": "« Ṣé o ti jẹun ? » montre qu'on tient à quelqu'un."
+      },
+      {
+        "id": "yo-k6b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Now\" in Yoruba?",
+        "questionFr": "Comment dit-on « Maintenant » en yoruba ?",
+        "correctAnswer": "Báyìí",
+        "options": [
+          "Tíì",
+          "Mi ò tíì jẹun",
+          "Báyìí",
+          "Mo ti jẹun"
+        ],
+        "explain": "\"Báyìí\" = Now.",
+        "explainFr": "« Báyìí » = Maintenant."
+      },
+      {
+        "id": "yo-k6b3-q17",
+        "type": "multiple-choice",
+        "question": "Bísí asks: \"Àwa mẹ́rin la ò tíì jẹun. Gbé àwo mẹ́rin wá.\" Give the right number.",
+        "questionFr": "Bísí demande : « Àwa mẹ́rin la ò tíì jẹun. Gbé àwo mẹ́rin wá. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "Four of us haven't eaten: four plates.",
+        "explainFr": "Quatre n'ont pas mangé : quatre assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Àwa mẹ́rin la ò tíì jẹun. Gbé àwo mẹ́rin wá.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "yo-k6b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I haven't eaten yet\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je n'ai pas encore mangé » en yoruba ?",
+        "correctAnswer": "Mi ò tíì jẹun",
+        "options": [
+          "Mo ti jẹun",
+          "Mi ò tíì jẹun",
+          "Ṣé o ti jẹun?",
+          "Tíì"
+        ],
+        "explain": "\"Mi ò tíì jẹun\" = I haven't eaten yet.",
+        "explainFr": "« Mi ò tíì jẹun » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "yo-k6b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Already (ti + verb)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Déjà (ti + verbe) » en yoruba ?",
+        "correctAnswer": "Ti",
+        "options": [
+          "Mo ti jẹun",
+          "Ṣé o ti jẹun?",
+          "Mi ò tíì jẹun",
+          "Ti"
+        ],
+        "explain": "\"Ti\" = Already (ti + verb).",
+        "explainFr": "« Ti » = Déjà (ti + verbe)."
+      },
+      {
+        "id": "yo-k6b3-q20",
+        "type": "type-answer",
+        "question": "Type \"I have eaten\" in Yoruba",
+        "questionFr": "Écris « J'ai mangé » en yoruba",
+        "correctAnswer": "Mo ti jẹun",
+        "explain": "\"Mo ti jẹun\" = I have eaten.",
+        "explainFr": "« Mo ti jẹun » = J'ai mangé."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6b-4",
+    "stageId": "yoruba-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ó dàárọ̀: bedtime",
+    "titleFr": "Ó dàárọ̀ : l'heure du coucher",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6b4-q1",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night has come: close the door.",
+        "explainFr": "La nuit est tombée : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Alẹ́ ti lẹ́. Tì ilẹ̀kùn."
+        }
+      },
+      {
+        "id": "yo-k6b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sùn\" mean?",
+        "questionFr": "Que veut dire « Sùn » ?",
+        "correctAnswer": "Sleep",
+        "options": [
+          "Bed",
+          "Evening, night",
+          "Sleep well",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Lit",
+          "Soir, nuit",
+          "Dors bien",
+          "Dormir"
+        ],
+        "explain": "\"Sùn\" = Sleep.",
+        "explainFr": "« Sùn » = Dormir."
+      },
+      {
+        "id": "yo-k6b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ó dàárọ̀\" mean?",
+        "questionFr": "Que veut dire « Ó dàárọ̀ » ?",
+        "correctAnswer": "Good night (until morning)",
+        "options": [
+          "Good night (until morning)",
+          "Evening, night",
+          "Dream",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Bonne nuit (à demain)",
+        "optionsFr": [
+          "Bonne nuit (à demain)",
+          "Soir, nuit",
+          "Rêve",
+          "Dormir"
+        ],
+        "explain": "\"Ó dàárọ̀\" = until the morning.",
+        "explainFr": "« Ó dàárọ̀ » = jusqu'au matin."
+      },
+      {
+        "id": "yo-k6b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Sùn re o\" mean?",
+        "questionFr": "Que veut dire « Sùn re o » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Sleep",
+          "Dream",
+          "Sleep well",
+          "Good night (until morning)"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Dormir",
+          "Rêve",
+          "Dors bien",
+          "Bonne nuit (à demain)"
+        ],
+        "explain": "\"Sùn re o\" = Sleep well.",
+        "explainFr": "« Sùn re o » = Dors bien."
+      },
+      {
+        "id": "yo-k6b4-q5",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Àkókò oorun\" = time to sleep. Put out the lantern.",
+        "explainFr": "« Àkókò oorun » = l'heure de dormir. Éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ó tó àkókò oorun. Pa fìtílà."
+        }
+      },
+      {
+        "id": "yo-k6b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ibùsùn\" mean?",
+        "questionFr": "Que veut dire « Ibùsùn » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Dream",
+          "Bed",
+          "Good night (until morning)",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Rêve",
+          "Lit",
+          "Bonne nuit (à demain)",
+          "Dormir"
+        ],
+        "explain": "\"Ibùsùn\" = Bed.",
+        "explainFr": "« Ibùsùn » = Lit."
+      },
+      {
+        "id": "yo-k6b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Alẹ́\" mean?",
+        "questionFr": "Que veut dire « Alẹ́ » ?",
+        "correctAnswer": "Evening, night",
+        "options": [
+          "Sleep well",
+          "Evening, night",
+          "Good night (until morning)",
+          "Dream"
+        ],
+        "correctAnswerFr": "Soir, nuit",
+        "optionsFr": [
+          "Dors bien",
+          "Soir, nuit",
+          "Bonne nuit (à demain)",
+          "Rêve"
+        ],
+        "explain": "\"Alẹ́\" = Evening, night.",
+        "explainFr": "« Alẹ́ » = Soir, nuit."
+      },
+      {
+        "id": "yo-k6b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Àlá\" mean?",
+        "questionFr": "Que veut dire « Àlá » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Evening, night",
+          "Dream",
+          "Sleep well",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Soir, nuit",
+          "Rêve",
+          "Dors bien",
+          "Dormir"
+        ],
+        "explain": "\"Àlá\" = Dream.",
+        "explainFr": "« Àlá » = Rêve."
+      },
+      {
+        "id": "yo-k6b4-q9",
+        "type": "multiple-choice",
+        "question": "Màámi says good night. What does she say?",
+        "questionFr": "Màámi dit bonne nuit. Que dit-elle ?",
+        "correctAnswer": "Ó dàárọ̀, sùn re o",
+        "options": [
+          "Ó dàárọ̀, sùn re o",
+          "Ẹ káàárọ̀",
+          "Ẹ kú ọjà",
+          "Ìrìn àjò àlàáfíà"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ó dàárọ̀, sùn re o!",
+          "reply": "Ó dàárọ̀, mà!"
+        }
+      },
+      {
+        "id": "yo-k6b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dream\" in Yoruba?",
+        "questionFr": "Comment dit-on « Rêve » en yoruba ?",
+        "correctAnswer": "Àlá",
+        "options": [
+          "Sùn re o",
+          "Ibùsùn",
+          "Àlá",
+          "Sùn"
+        ],
+        "explain": "\"Àlá\" = Dream.",
+        "explainFr": "« Àlá » = Rêve."
+      },
+      {
+        "id": "yo-k6b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Evening, night\" in Yoruba?",
+        "questionFr": "Comment dit-on « Soir, nuit » en yoruba ?",
+        "correctAnswer": "Alẹ́",
+        "options": [
+          "Sùn",
+          "Àlá",
+          "Sùn re o",
+          "Alẹ́"
+        ],
+        "explain": "\"Alẹ́\" = Evening, night.",
+        "explainFr": "« Alẹ́ » = Soir, nuit."
+      },
+      {
+        "id": "yo-k6b4-q12",
+        "type": "type-answer",
+        "question": "Type \"Sleep\" in Yoruba",
+        "questionFr": "Écris « Dormir » en yoruba",
+        "correctAnswer": "Sùn",
+        "explain": "\"Sùn\" = Sleep.",
+        "explainFr": "« Sùn » = Dormir."
+      },
+      {
+        "id": "yo-k6b4-q13",
+        "type": "multiple-choice",
+        "question": "Túndé wakes up laughing: \"Mo lá àlá kan!\" What happened?",
+        "questionFr": "Túndé se réveille en riant : « Mo lá àlá kan ! » Que s'est-il passé ?",
+        "correctAnswer": "He had a dream",
+        "options": [
+          "He had a dream",
+          "He fell",
+          "He is hungry",
+          "He lost his cap"
+        ],
+        "correctAnswerFr": "Il a fait un rêve",
+        "optionsFr": [
+          "Il a fait un rêve",
+          "Il est tombé",
+          "Il a faim",
+          "Il a perdu son bonnet"
+        ]
+      },
+      {
+        "id": "yo-k6b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep well\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dors bien » en yoruba ?",
+        "correctAnswer": "Sùn re o",
+        "options": [
+          "Ó dàárọ̀",
+          "Sùn",
+          "Ibùsùn",
+          "Sùn re o"
+        ],
+        "explain": "\"Sùn re o\" = Sleep well.",
+        "explainFr": "« Sùn re o » = Dors bien."
+      },
+      {
+        "id": "yo-k6b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good night (until morning)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bonne nuit (à demain) » en yoruba ?",
+        "correctAnswer": "Ó dàárọ̀",
+        "options": [
+          "Ó dàárọ̀",
+          "Sùn re o",
+          "Alẹ́",
+          "Ibùsùn"
+        ],
+        "explain": "\"Ó dàárọ̀\" = until the morning.",
+        "explainFr": "« Ó dàárọ̀ » = jusqu'au matin."
+      },
+      {
+        "id": "yo-k6b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Sleep well\" in Yoruba",
+        "questionFr": "Écris « Dors bien » en yoruba",
+        "correctAnswer": "Sùn re o",
+        "explain": "\"Sùn re o\" = Sleep well.",
+        "explainFr": "« Sùn re o » = Dors bien."
+      },
+      {
+        "id": "yo-k6b4-q17",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "\"Ilẹ̀ ti ṣú\" = it is dark. \"Tan\" = light it.",
+        "explainFr": "« Ilẹ̀ ti ṣú » = il fait nuit. « Tan » = allume.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Ilẹ̀ ti ṣú. Tan fìtílà."
+        }
+      },
+      {
+        "id": "yo-k6b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Yoruba?",
+        "questionFr": "Comment dit-on « Lit » en yoruba ?",
+        "correctAnswer": "Ibùsùn",
+        "options": [
+          "Sùn",
+          "Àlá",
+          "Ibùsùn",
+          "Sùn re o"
+        ],
+        "explain": "\"Ibùsùn\" = Bed.",
+        "explainFr": "« Ibùsùn » = Lit."
+      },
+      {
+        "id": "yo-k6b4-q19",
+        "type": "type-answer",
+        "question": "Type \"Good night (until morning)\" in Yoruba",
+        "questionFr": "Écris « Bonne nuit (à demain) » en yoruba",
+        "correctAnswer": "Ó dàárọ̀",
+        "explain": "\"Ó dàárọ̀\" = until the morning.",
+        "explainFr": "« Ó dàárọ̀ » = jusqu'au matin."
+      },
+      {
+        "id": "yo-k6b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dormir » en yoruba ?",
+        "correctAnswer": "Sùn",
+        "options": [
+          "Sùn re o",
+          "Ibùsùn",
+          "Ó dàárọ̀",
+          "Sùn"
+        ],
+        "explain": "\"Sùn\" = Sleep.",
+        "explainFr": "« Sùn » = Dormir."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6b-5",
+    "stageId": "yoruba-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the routine chest",
+    "titleFr": "Révision : le coffre de la journée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6b5-q1",
+        "type": "multiple-choice",
+        "question": "Bísí ate at school. What does she answer?",
+        "questionFr": "Bísí a mangé à l'école. Que répond-elle ?",
+        "correctAnswer": "Mo ti jẹun, mà",
+        "options": [
+          "Mo ti jẹun, mà",
+          "Mi ò tíì jẹun, mà",
+          "Ebi ń pa mí",
+          "Mi ò ní owó"
+        ]
+      },
+      {
+        "id": "yo-k6b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get up\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se lever » en yoruba ?",
+        "correctAnswer": "Dìde",
+        "options": [
+          "Dìde",
+          "Wọṣọ",
+          "Fọ ehín",
+          "Wẹ̀"
+        ],
+        "explain": "\"Dìde\" = Get up.",
+        "explainFr": "« Dìde » = Se lever."
+      },
+      {
+        "id": "yo-k6b5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Housework, chores\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tâches ménagères » en yoruba ?",
+        "correctAnswer": "Iṣẹ́ ilé",
+        "options": [
+          "Iṣẹ́ ilé",
+          "Pọn omi",
+          "Fọ àwo",
+          "Gbálẹ̀"
+        ],
+        "explain": "\"Iṣẹ́ ilé\" = Housework, chores.",
+        "explainFr": "« Iṣẹ́ ilé » = Tâches ménagères."
+      },
+      {
+        "id": "yo-k6b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣé o ti jẹun?\" mean?",
+        "questionFr": "Que veut dire « Ṣé o ti jẹun? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "I have eaten",
+          "I haven't eaten yet",
+          "Yet",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "Encore",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Ṣé o ti jẹun?\" is how Yoruba people show they care.",
+        "explainFr": "« Ṣé o ti jẹun ? » montre qu'on tient à quelqu'un."
+      },
+      {
+        "id": "yo-k6b5-q5",
+        "type": "type-answer",
+        "question": "Type \"Sweep\" in Yoruba",
+        "questionFr": "Écris « Balayer » en yoruba",
+        "correctAnswer": "Gbálẹ̀",
+        "explain": "\"Gbálẹ̀\" = Sweep.",
+        "explainFr": "« Gbálẹ̀ » = Balayer."
+      },
+      {
+        "id": "yo-k6b5-q6",
+        "type": "multiple-choice",
+        "question": "Then you put on your school clothes. Which word?",
+        "questionFr": "Puis tu mets tes habits d'école. Quel mot ?",
+        "correctAnswer": "Wọṣọ",
+        "options": [
+          "Wọṣọ",
+          "Jí",
+          "Sùn",
+          "Jẹun"
+        ]
+      },
+      {
+        "id": "yo-k6b5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Wá jẹun báyìí.\"",
+        "questionFr": "Fais ce que demande Bísí : « Wá jẹun báyìí. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Báyìí\" = now. Come and eat.",
+        "explainFr": "« Báyìí » = maintenant. Viens manger.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wá jẹun báyìí.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k6b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dormir » en yoruba ?",
+        "correctAnswer": "Sùn",
+        "options": [
+          "Sùn re o",
+          "Ibùsùn",
+          "Ó dàárọ̀",
+          "Sùn"
+        ],
+        "explain": "\"Sùn\" = Sleep.",
+        "explainFr": "« Sùn » = Dormir."
+      },
+      {
+        "id": "yo-k6b5-q9",
+        "type": "type-answer",
+        "question": "Type \"Wash the dishes\" in Yoruba",
+        "questionFr": "Écris « Faire la vaisselle » en yoruba",
+        "correctAnswer": "Fọ àwo",
+        "explain": "\"Fọ àwo\" = Wash the dishes.",
+        "explainFr": "« Fọ àwo » = Faire la vaisselle."
+      },
+      {
+        "id": "yo-k6b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Àárọ̀\" mean?",
+        "questionFr": "Que veut dire « Àárọ̀ » ?",
+        "correctAnswer": "Morning",
+        "options": [
+          "Get up",
+          "Wake up",
+          "Morning",
+          "Get dressed"
+        ],
+        "correctAnswerFr": "Matin",
+        "optionsFr": [
+          "Se lever",
+          "Se réveiller",
+          "Matin",
+          "S'habiller"
+        ],
+        "explain": "\"Àárọ̀\" = Morning.",
+        "explainFr": "« Àárọ̀ » = Matin."
+      },
+      {
+        "id": "yo-k6b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good night (until morning)\" in Yoruba?",
+        "questionFr": "Comment dit-on « Bonne nuit (à demain) » en yoruba ?",
+        "correctAnswer": "Ó dàárọ̀",
+        "options": [
+          "Ó dàárọ̀",
+          "Sùn re o",
+          "Alẹ́",
+          "Ibùsùn"
+        ],
+        "explain": "\"Ó dàárọ̀\" = until the morning.",
+        "explainFr": "« Ó dàárọ̀ » = jusqu'au matin."
+      },
+      {
+        "id": "yo-k6b5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fọ àwo, kí o fi wọ́n sí orí tábìlì.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fọ àwo, kí o fi wọ́n sí orí tábìlì. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Washed plates back on the table.",
+        "explainFr": "Les assiettes lavées sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fọ àwo, kí o fi wọ́n sí orí tábìlì.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6b5-q13",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night has come: close the door.",
+        "explainFr": "La nuit est tombée : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Alẹ́ ti lẹ́. Tì ilẹ̀kùn."
+        }
+      },
+      {
+        "id": "yo-k6b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I haven't eaten yet\" in Yoruba?",
+        "questionFr": "Comment dit-on « Je n'ai pas encore mangé » en yoruba ?",
+        "correctAnswer": "Mi ò tíì jẹun",
+        "options": [
+          "Mo ti jẹun",
+          "Mi ò tíì jẹun",
+          "Ṣé o ti jẹun?",
+          "Tíì"
+        ],
+        "explain": "\"Mi ò tíì jẹun\" = I haven't eaten yet.",
+        "explainFr": "« Mi ò tíì jẹun » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "yo-k6b5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Sùn re o\" mean?",
+        "questionFr": "Que veut dire « Sùn re o » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Sleep",
+          "Dream",
+          "Sleep well",
+          "Good night (until morning)"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Dormir",
+          "Rêve",
+          "Dors bien",
+          "Bonne nuit (à demain)"
+        ],
+        "explain": "\"Sùn re o\" = Sleep well.",
+        "explainFr": "« Sùn re o » = Dors bien."
+      },
+      {
+        "id": "yo-k6b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep well\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dors bien » en yoruba ?",
+        "correctAnswer": "Sùn re o",
+        "options": [
+          "Ó dàárọ̀",
+          "Sùn",
+          "Ibùsùn",
+          "Sùn re o"
+        ],
+        "explain": "\"Sùn re o\" = Sleep well.",
+        "explainFr": "« Sùn re o » = Dors bien."
+      },
+      {
+        "id": "yo-k6b5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Tíì\" mean?",
+        "questionFr": "Que veut dire « Tíì » ?",
+        "correctAnswer": "Yet",
+        "options": [
+          "Yet",
+          "Already (ti + verb)",
+          "Have you eaten?",
+          "Now"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Encore",
+          "Déjà (ti + verbe)",
+          "As-tu mangé ?",
+          "Maintenant"
+        ],
+        "explain": "\"Tíì\" = Yet.",
+        "explainFr": "« Tíì » = Encore."
+      },
+      {
+        "id": "yo-k6b5-q18",
+        "type": "multiple-choice",
+        "question": "Túndé is washing his school shirt. Which chore?",
+        "questionFr": "Túndé lave sa chemise d'école. Quelle tâche ?",
+        "correctAnswer": "Fọ aṣọ",
+        "options": [
+          "Fọ aṣọ",
+          "Gbálẹ̀",
+          "Pọn omi",
+          "Se oúnjẹ"
+        ]
+      },
+      {
+        "id": "yo-k6b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get dressed\" in Yoruba?",
+        "questionFr": "Comment dit-on « S'habiller » en yoruba ?",
+        "correctAnswer": "Wọṣọ",
+        "options": [
+          "Jí",
+          "Wọṣọ",
+          "Fọ ehín",
+          "Wẹ̀"
+        ],
+        "explain": "\"Wọṣọ\" = wear clothes (wọ aṣọ).",
+        "explainFr": "« Wọṣọ » = mettre ses vêtements (wọ aṣọ)."
+      },
+      {
+        "id": "yo-k6b5-q20",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "It's daylight: put out the lantern.",
+        "explainFr": "Il fait jour : éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Ọ̀sán ti dé. Pa fìtílà."
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k6b-6",
+    "stageId": "yoruba-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ọjọ́ kan nílé: a day at home",
+    "titleFr": "Ọjọ́ kan nílé : une journée à la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6b6-q1",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Morning: open the door.",
+        "explainFr": "Le matin : ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Jí! Ṣí ilẹ̀kùn."
+        }
+      },
+      {
+        "id": "yo-k6b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bathe\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se laver » en yoruba ?",
+        "correctAnswer": "Wẹ̀",
+        "options": [
+          "Jí",
+          "Fọ ehín",
+          "Àárọ̀",
+          "Wẹ̀"
+        ],
+        "explain": "\"Wẹ̀\" = Bathe.",
+        "explainFr": "« Wẹ̀ » = Se laver."
+      },
+      {
+        "id": "yo-k6b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get up\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se lever » en yoruba ?",
+        "correctAnswer": "Dìde",
+        "options": [
+          "Dìde",
+          "Wọṣọ",
+          "Fọ ehín",
+          "Wẹ̀"
+        ],
+        "explain": "\"Dìde\" = Get up.",
+        "explainFr": "« Dìde » = Se lever."
+      },
+      {
+        "id": "yo-k6b6-q4",
+        "type": "multiple-choice",
+        "question": "Kneel and greet Màámi:",
+        "questionFr": "Agenouille-toi et salue Màámi :",
+        "correctAnswer": "Ẹ káàárọ̀, mà",
+        "options": [
+          "Ẹ káàárọ̀, mà",
+          "Ó dàárọ̀, mà",
+          "Sùn re o",
+          "Mo yó"
+        ]
+      },
+      {
+        "id": "yo-k6b6-q5",
+        "type": "type-answer",
+        "question": "Type \"Already (ti + verb)\" in Yoruba",
+        "questionFr": "Écris « Déjà (ti + verbe) » en yoruba",
+        "correctAnswer": "Ti",
+        "explain": "\"Ti\" = Already (ti + verb).",
+        "explainFr": "« Ti » = Déjà (ti + verbe)."
+      },
+      {
+        "id": "yo-k6b6-q6",
+        "type": "type-answer",
+        "question": "Type \"Get up\" in Yoruba",
+        "questionFr": "Écris « Se lever » en yoruba",
+        "correctAnswer": "Dìde",
+        "explain": "\"Dìde\" = Get up.",
+        "explainFr": "« Dìde » = Se lever."
+      },
+      {
+        "id": "yo-k6b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Bísí asks: \"Pọn omi wá kí o tó lọ sí ilé-ìwé.\"",
+        "questionFr": "Fais ce que demande Bísí : « Pọn omi wá kí o tó lọ sí ilé-ìwé. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Fetch water before school.",
+        "explainFr": "Puise de l'eau avant l'école.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Pọn omi wá kí o tó lọ sí ilé-ìwé.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "yo-k6b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dormir » en yoruba ?",
+        "correctAnswer": "Sùn",
+        "options": [
+          "Sùn re o",
+          "Ibùsùn",
+          "Ó dàárọ̀",
+          "Sùn"
+        ],
+        "explain": "\"Sùn\" = Sleep.",
+        "explainFr": "« Sùn » = Dormir."
+      },
+      {
+        "id": "yo-k6b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Dìde\" mean?",
+        "questionFr": "Que veut dire « Dìde » ?",
+        "correctAnswer": "Get up",
+        "options": [
+          "Morning",
+          "Wake up",
+          "Get up",
+          "Bathe"
+        ],
+        "correctAnswerFr": "Se lever",
+        "optionsFr": [
+          "Matin",
+          "Se réveiller",
+          "Se lever",
+          "Se laver"
+        ],
+        "explain": "\"Dìde\" = Get up.",
+        "explainFr": "« Dìde » = Se lever."
+      },
+      {
+        "id": "yo-k6b6-q10",
+        "type": "multiple-choice",
+        "question": "After school Màámi asks \"Ṣé o ti jẹun?\" You ate already.",
+        "questionFr": "Après l'école Màámi demande « Ṣé o ti jẹun ? » Tu as déjà mangé.",
+        "correctAnswer": "Mo ti jẹun, mà",
+        "options": [
+          "Mo ti jẹun, mà",
+          "Mi ò tíì jẹun, mà",
+          "Kò sí, mà",
+          "Ó tán, mà"
+        ]
+      },
+      {
+        "id": "yo-k6b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Tíì\" mean?",
+        "questionFr": "Que veut dire « Tíì » ?",
+        "correctAnswer": "Yet",
+        "options": [
+          "Yet",
+          "Already (ti + verb)",
+          "Have you eaten?",
+          "Now"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Encore",
+          "Déjà (ti + verbe)",
+          "As-tu mangé ?",
+          "Maintenant"
+        ],
+        "explain": "\"Tíì\" = Yet.",
+        "explainFr": "« Tíì » = Encore."
+      },
+      {
+        "id": "yo-k6b6-q12",
+        "type": "type-answer",
+        "question": "Type \"Bathe\" in Yoruba",
+        "questionFr": "Écris « Se laver » en yoruba",
+        "correctAnswer": "Wẹ̀",
+        "explain": "\"Wẹ̀\" = Bathe.",
+        "explainFr": "« Wẹ̀ » = Se laver."
+      },
+      {
+        "id": "yo-k6b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fọ àwo, kí o fi wọ́n sí orí tábìlì.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fọ àwo, kí o fi wọ́n sí orí tábìlì. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the firewood on the table",
+          "Put the salt in the fire",
+          "Put the plates in the soup",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le bois sur la table",
+          "Mets le sel dans le feu",
+          "Mets les assiettes dans la soupe",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Dishes done.",
+        "explainFr": "La vaisselle est faite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fọ àwo, kí o fi wọ́n sí orí tábìlì.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6b6-q14",
+        "type": "multiple-choice",
+        "question": "Màámi gives you a broom: \"Gbálẹ̀ ilé.\" What do you do?",
+        "questionFr": "Màámi te donne un balai : « Gbálẹ̀ ilé. » Que fais-tu ?",
+        "correctAnswer": "Sweep the house",
+        "options": [
+          "Sweep the house",
+          "Wash the dishes",
+          "Fetch water",
+          "Cook"
+        ],
+        "correctAnswerFr": "Balayer la maison",
+        "optionsFr": [
+          "Balayer la maison",
+          "Faire la vaisselle",
+          "Puiser de l'eau",
+          "Cuisiner"
+        ]
+      },
+      {
+        "id": "yo-k6b6-q15",
+        "type": "type-answer",
+        "question": "Type \"Wake up\" in Yoruba",
+        "questionFr": "Écris « Se réveiller » en yoruba",
+        "correctAnswer": "Jí",
+        "explain": "\"Jí\" = Wake up.",
+        "explainFr": "« Jí » = Se réveiller."
+      },
+      {
+        "id": "yo-k6b6-q16",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Alẹ́ ti lẹ́. Tì ilẹ̀kùn."
+        }
+      },
+      {
+        "id": "yo-k6b6-q17",
+        "type": "multiple-choice",
+        "question": "He hasn't eaten yet. What does he say?",
+        "questionFr": "Il n'a pas encore mangé. Que dit-il ?",
+        "correctAnswer": "Mi ò tíì jẹun, mà",
+        "options": [
+          "Mi ò tíì jẹun, mà",
+          "Mo ti jẹun, mà",
+          "Mo yó, mà",
+          "Kò sí, mà"
+        ]
+      },
+      {
+        "id": "yo-k6b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Now\" in Yoruba?",
+        "questionFr": "Comment dit-on « Maintenant » en yoruba ?",
+        "correctAnswer": "Báyìí",
+        "options": [
+          "Tíì",
+          "Mi ò tíì jẹun",
+          "Báyìí",
+          "Mo ti jẹun"
+        ],
+        "explain": "\"Báyìí\" = Now.",
+        "explainFr": "« Báyìí » = Maintenant."
+      },
+      {
+        "id": "yo-k6b6-q19",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Good night: lantern out.",
+        "explainFr": "Bonne nuit : éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ó dàárọ̀! Pa fìtílà."
+        }
+      },
+      {
+        "id": "yo-k6b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Mi ò tíì jẹun\" mean?",
+        "questionFr": "Que veut dire « Mi ò tíì jẹun » ?",
+        "correctAnswer": "I haven't eaten yet",
+        "options": [
+          "I have eaten",
+          "Yet",
+          "Have you eaten?",
+          "I haven't eaten yet"
+        ],
+        "correctAnswerFr": "Je n'ai pas encore mangé",
+        "optionsFr": [
+          "J'ai mangé",
+          "Encore",
+          "As-tu mangé ?",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Mi ò tíì jẹun\" = I haven't eaten yet.",
+        "explainFr": "« Mi ò tíì jẹun » = Je n'ai pas encore mangé."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6b-7",
+    "stageId": "yoruba-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò: the routine test",
+    "titleFr": "Ìdánwò : l'épreuve de la journée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6b7-q1",
+        "type": "multiple-choice",
+        "question": "The routine test. What comes first in the morning?",
+        "questionFr": "L'épreuve de la journée. Qu'est-ce qui vient d'abord le matin ?",
+        "correctAnswer": "Jí",
+        "options": [
+          "Jí",
+          "Sùn",
+          "Jẹun alẹ́",
+          "Pa fìtílà"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ìdánwò ni!",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k6b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dream\" in Yoruba?",
+        "questionFr": "Comment dit-on « Rêve » en yoruba ?",
+        "correctAnswer": "Àlá",
+        "options": [
+          "Sùn re o",
+          "Ibùsùn",
+          "Àlá",
+          "Sùn"
+        ],
+        "explain": "\"Àlá\" = Dream.",
+        "explainFr": "« Àlá » = Rêve."
+      },
+      {
+        "id": "yo-k6b7-m2",
+        "type": "multiple-choice",
+        "question": "What do you say to Màámi in the morning? (kneel!)",
+        "questionFr": "Que dis-tu à Màámi le matin ? (à genoux !)",
+        "correctAnswer": "Ẹ káàárọ̀, mà",
+        "options": [
+          "Ẹ káàárọ̀, mà",
+          "Ó dàárọ̀, mà",
+          "Ẹ kú alẹ́, mà",
+          "Mo yó, mà"
+        ]
+      },
+      {
+        "id": "yo-k6b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Iṣẹ́ ilé\" mean?",
+        "questionFr": "Que veut dire « Iṣẹ́ ilé » ?",
+        "correctAnswer": "Housework, chores",
+        "options": [
+          "Housework, chores",
+          "Wash clothes",
+          "Broom",
+          "Fetch water"
+        ],
+        "correctAnswerFr": "Tâches ménagères",
+        "optionsFr": [
+          "Tâches ménagères",
+          "Laver le linge",
+          "Balai",
+          "Puiser de l'eau"
+        ],
+        "explain": "\"Iṣẹ́ ilé\" = Housework, chores.",
+        "explainFr": "« Iṣẹ́ ilé » = Tâches ménagères."
+      },
+      {
+        "id": "yo-k6b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Wẹ̀\" mean?",
+        "questionFr": "Que veut dire « Wẹ̀ » ?",
+        "correctAnswer": "Bathe",
+        "options": [
+          "Get dressed",
+          "Get up",
+          "Bathe",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Se laver",
+        "optionsFr": [
+          "S'habiller",
+          "Se lever",
+          "Se laver",
+          "Se brosser les dents"
+        ],
+        "explain": "\"Wẹ̀\" = Bathe.",
+        "explainFr": "« Wẹ̀ » = Se laver."
+      },
+      {
+        "id": "yo-k6b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Báyìí\" mean?",
+        "questionFr": "Que veut dire « Báyìí » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "Now",
+          "I haven't eaten yet",
+          "Yet",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Maintenant",
+          "Je n'ai pas encore mangé",
+          "Encore",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Báyìí\" = Now.",
+        "explainFr": "« Báyìí » = Maintenant."
+      },
+      {
+        "id": "yo-k6b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Ṣé o ti jẹun?\" mean?",
+        "questionFr": "Que veut dire « Ṣé o ti jẹun? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "I have eaten",
+          "I haven't eaten yet",
+          "Yet",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "Encore",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Ṣé o ti jẹun?\" is how Yoruba people show they care.",
+        "explainFr": "« Ṣé o ti jẹun ? » montre qu'on tient à quelqu'un."
+      },
+      {
+        "id": "yo-k6b7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fọ àwo, kí o fi wọ́n sí orí tábìlì.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fọ àwo, kí o fi wọ́n sí orí tábìlì. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the firewood on the table",
+          "Put the salt in the fire",
+          "Put the plates in the soup",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le bois sur la table",
+          "Mets le sel dans le feu",
+          "Mets les assiettes dans la soupe",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Dishes done.",
+        "explainFr": "La vaisselle est faite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fọ àwo, kí o fi wọ́n sí orí tábìlì.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Now\" in Yoruba?",
+        "questionFr": "Comment dit-on « Maintenant » en yoruba ?",
+        "correctAnswer": "Báyìí",
+        "options": [
+          "Tíì",
+          "Mi ò tíì jẹun",
+          "Báyìí",
+          "Mo ti jẹun"
+        ],
+        "explain": "\"Báyìí\" = Now.",
+        "explainFr": "« Báyìí » = Maintenant."
+      },
+      {
+        "id": "yo-k6b7-m9",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Morning: open the door.",
+        "explainFr": "Le matin : ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Jí! Ṣí ilẹ̀kùn."
+        }
+      },
+      {
+        "id": "yo-k6b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Evening, night\" in Yoruba?",
+        "questionFr": "Comment dit-on « Soir, nuit » en yoruba ?",
+        "correctAnswer": "Alẹ́",
+        "options": [
+          "Sùn",
+          "Àlá",
+          "Sùn re o",
+          "Alẹ́"
+        ],
+        "explain": "\"Alẹ́\" = Evening, night.",
+        "explainFr": "« Alẹ́ » = Soir, nuit."
+      },
+      {
+        "id": "yo-k6b7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Wọṣọ\" mean?",
+        "questionFr": "Que veut dire « Wọṣọ » ?",
+        "correctAnswer": "Get dressed",
+        "options": [
+          "Morning",
+          "Bathe",
+          "Get dressed",
+          "Wake up"
+        ],
+        "correctAnswerFr": "S'habiller",
+        "optionsFr": [
+          "Matin",
+          "Se laver",
+          "S'habiller",
+          "Se réveiller"
+        ],
+        "explain": "\"Wọṣọ\" = wear clothes (wọ aṣọ).",
+        "explainFr": "« Wọṣọ » = mettre ses vêtements (wọ aṣọ)."
+      },
+      {
+        "id": "yo-k6b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Ibùsùn\" mean?",
+        "questionFr": "Que veut dire « Ibùsùn » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Dream",
+          "Bed",
+          "Good night (until morning)",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Rêve",
+          "Lit",
+          "Bonne nuit (à demain)",
+          "Dormir"
+        ],
+        "explain": "\"Ibùsùn\" = Bed.",
+        "explainFr": "« Ibùsùn » = Lit."
+      },
+      {
+        "id": "yo-k6b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Tíì\" mean?",
+        "questionFr": "Que veut dire « Tíì » ?",
+        "correctAnswer": "Yet",
+        "options": [
+          "Yet",
+          "Already (ti + verb)",
+          "Have you eaten?",
+          "Now"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Encore",
+          "Déjà (ti + verbe)",
+          "As-tu mangé ?",
+          "Maintenant"
+        ],
+        "explain": "\"Tíì\" = Yet.",
+        "explainFr": "« Tíì » = Encore."
+      },
+      {
+        "id": "yo-k6b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bathe\" in Yoruba?",
+        "questionFr": "Comment dit-on « Se laver » en yoruba ?",
+        "correctAnswer": "Wẹ̀",
+        "options": [
+          "Jí",
+          "Fọ ehín",
+          "Àárọ̀",
+          "Wẹ̀"
+        ],
+        "explain": "\"Wẹ̀\" = Bathe.",
+        "explainFr": "« Wẹ̀ » = Se laver."
+      },
+      {
+        "id": "yo-k6b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Housework, chores\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tâches ménagères » en yoruba ?",
+        "correctAnswer": "Iṣẹ́ ilé",
+        "options": [
+          "Iṣẹ́ ilé",
+          "Pọn omi",
+          "Fọ àwo",
+          "Gbálẹ̀"
+        ],
+        "explain": "\"Iṣẹ́ ilé\" = Housework, chores.",
+        "explainFr": "« Iṣẹ́ ilé » = Tâches ménagères."
+      },
+      {
+        "id": "yo-k6b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Broom\" in Yoruba?",
+        "questionFr": "Comment dit-on « Balai » en yoruba ?",
+        "correctAnswer": "Ìgbálẹ̀",
+        "options": [
+          "Ìgbálẹ̀",
+          "Iṣẹ́ ilé",
+          "Fọ àwo",
+          "Pọn omi"
+        ],
+        "explain": "\"Ìgbálẹ̀\" = Broom.",
+        "explainFr": "« Ìgbálẹ̀ » = Balai."
+      },
+      {
+        "id": "yo-k6b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Sùn re o\" mean?",
+        "questionFr": "Que veut dire « Sùn re o » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Sleep",
+          "Dream",
+          "Sleep well",
+          "Good night (until morning)"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Dormir",
+          "Rêve",
+          "Dors bien",
+          "Bonne nuit (à demain)"
+        ],
+        "explain": "\"Sùn re o\" = Sleep well.",
+        "explainFr": "« Sùn re o » = Dors bien."
+      },
+      {
+        "id": "yo-k6b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Pọn omi\" mean?",
+        "questionFr": "Que veut dire « Pọn omi » ?",
+        "correctAnswer": "Fetch water",
+        "options": [
+          "Fetch water",
+          "Wash the dishes",
+          "Sweep",
+          "Broom"
+        ],
+        "correctAnswerFr": "Puiser de l'eau",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Faire la vaisselle",
+          "Balayer",
+          "Balai"
+        ],
+        "explain": "\"Pọn omi\" = Fetch water.",
+        "explainFr": "« Pọn omi » = Puiser de l'eau."
+      },
+      {
+        "id": "yo-k6b7-q20",
+        "type": "multiple-choice",
+        "question": "Màámi: \"Ọmọ tó ń ṣiṣẹ́ ni ọ́!\" What are you?",
+        "questionFr": "Màámi : « Ọmọ tó ń ṣiṣẹ́ ni ọ́ ! » Que es-tu ?",
+        "correctAnswer": "A hard-working child",
+        "options": [
+          "A hard-working child",
+          "A lazy child",
+          "A sleepy child",
+          "A lost child"
+        ],
+        "correctAnswerFr": "Un enfant travailleur",
+        "optionsFr": [
+          "Un enfant travailleur",
+          "Un enfant paresseux",
+          "Un enfant endormi",
+          "Un enfant perdu"
+        ],
+        "explain": "\"Ṣiṣẹ́\" = to work.",
+        "explainFr": "« Ṣiṣẹ́ » = travailler.",
+        "talk": {
+          "who": "ada",
+          "line": "Ọmọ tó ń ṣiṣẹ́ ni ọ́!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "yo-k6c-1",
+    "stageId": "yoruba-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Nínú ilé àti níta: inside and outside",
+    "titleFr": "Nínú ilé àti níta : dedans et dehors",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6c1-q1",
+        "type": "multiple-choice",
+        "question": "The children play in the àgbàlá. Where are they?",
+        "questionFr": "Les enfants jouent dans l'àgbàlá. Où sont-ils ?",
+        "correctAnswer": "In the yard",
+        "options": [
+          "In the yard",
+          "In the kitchen",
+          "At school",
+          "In bed"
+        ],
+        "correctAnswerFr": "Dans la cour",
+        "optionsFr": [
+          "Dans la cour",
+          "Dans la cuisine",
+          "À l'école",
+          "Au lit"
+        ]
+      },
+      {
+        "id": "yo-k6c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nínú ilé\" mean?",
+        "questionFr": "Que veut dire « Nínú ilé » ?",
+        "correctAnswer": "Inside the house",
+        "options": [
+          "Door",
+          "Window",
+          "Room",
+          "Inside the house"
+        ],
+        "correctAnswerFr": "Dans la maison",
+        "optionsFr": [
+          "Porte",
+          "Fenêtre",
+          "Chambre, pièce",
+          "Dans la maison"
+        ],
+        "explain": "\"Nínú ilé\" = Inside the house.",
+        "explainFr": "« Nínú ilé » = Dans la maison."
+      },
+      {
+        "id": "yo-k6c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Níta\" mean?",
+        "questionFr": "Que veut dire « Níta » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Window",
+          "Door",
+          "Yard, compound",
+          "Outside"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Fenêtre",
+          "Porte",
+          "Cour",
+          "Dehors"
+        ],
+        "explain": "\"Níta\" = Outside.",
+        "explainFr": "« Níta » = Dehors."
+      },
+      {
+        "id": "yo-k6c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Àgbàlá\" mean?",
+        "questionFr": "Que veut dire « Àgbàlá » ?",
+        "correctAnswer": "Yard, compound",
+        "options": [
+          "Door",
+          "Yard, compound",
+          "Window",
+          "Outside"
+        ],
+        "correctAnswerFr": "Cour",
+        "optionsFr": [
+          "Porte",
+          "Cour",
+          "Fenêtre",
+          "Dehors"
+        ],
+        "explain": "\"Àgbàlá\" = Yard, compound.",
+        "explainFr": "« Àgbàlá » = Cour."
+      },
+      {
+        "id": "yo-k6c1-q5",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Come inside: open the door.",
+        "explainFr": "Entrez : ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ẹ wá sínú ilé! Ṣí ilẹ̀kùn."
+        }
+      },
+      {
+        "id": "yo-k6c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yàrá\" mean?",
+        "questionFr": "Que veut dire « Yàrá » ?",
+        "correctAnswer": "Room",
+        "options": [
+          "Room",
+          "Door",
+          "Window",
+          "Yard, compound"
+        ],
+        "correctAnswerFr": "Chambre, pièce",
+        "optionsFr": [
+          "Chambre, pièce",
+          "Porte",
+          "Fenêtre",
+          "Cour"
+        ],
+        "explain": "\"Yàrá\" = Room.",
+        "explainFr": "« Yàrá » = Chambre, pièce."
+      },
+      {
+        "id": "yo-k6c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ilẹ̀kùn\" mean?",
+        "questionFr": "Que veut dire « Ilẹ̀kùn » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Room",
+          "Yard, compound",
+          "Door",
+          "Window"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Chambre, pièce",
+          "Cour",
+          "Porte",
+          "Fenêtre"
+        ],
+        "explain": "\"Ilẹ̀kùn\" = Door.",
+        "explainFr": "« Ilẹ̀kùn » = Porte."
+      },
+      {
+        "id": "yo-k6c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Fèrèsé\" mean?",
+        "questionFr": "Que veut dire « Fèrèsé » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Yard, compound",
+          "Window",
+          "Outside",
+          "Room"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Cour",
+          "Fenêtre",
+          "Dehors",
+          "Chambre, pièce"
+        ],
+        "explain": "\"Fèrèsé\" = Window.",
+        "explainFr": "« Fèrèsé » = Fenêtre."
+      },
+      {
+        "id": "yo-k6c1-q9",
+        "type": "multiple-choice",
+        "question": "Màámi: \"Ẹ má ṣeré níta lálẹ́.\" What does she mean?",
+        "questionFr": "Màámi : « Ẹ má ṣeré níta lálẹ́. » Que veut-elle dire ?",
+        "correctAnswer": "Don't play outside at night",
+        "options": [
+          "Don't play outside at night",
+          "Play outside all night",
+          "Eat outside",
+          "Sleep in the yard"
+        ],
+        "correctAnswerFr": "Ne jouez pas dehors la nuit",
+        "optionsFr": [
+          "Ne jouez pas dehors la nuit",
+          "Jouez dehors toute la nuit",
+          "Mangez dehors",
+          "Dormez dans la cour"
+        ]
+      },
+      {
+        "id": "yo-k6c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Yard, compound\" in Yoruba",
+        "questionFr": "Écris « Cour » en yoruba",
+        "correctAnswer": "Àgbàlá",
+        "explain": "\"Àgbàlá\" = Yard, compound.",
+        "explainFr": "« Àgbàlá » = Cour."
+      },
+      {
+        "id": "yo-k6c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Room\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chambre, pièce » en yoruba ?",
+        "correctAnswer": "Yàrá",
+        "options": [
+          "Àgbàlá",
+          "Níta",
+          "Ilẹ̀kùn",
+          "Yàrá"
+        ],
+        "explain": "\"Yàrá\" = Room.",
+        "explainFr": "« Yàrá » = Chambre, pièce."
+      },
+      {
+        "id": "yo-k6c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside the house\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dans la maison » en yoruba ?",
+        "correctAnswer": "Nínú ilé",
+        "options": [
+          "Yàrá",
+          "Nínú ilé",
+          "Fèrèsé",
+          "Níta"
+        ],
+        "explain": "\"Nínú ilé\" = Inside the house.",
+        "explainFr": "« Nínú ilé » = Dans la maison."
+      },
+      {
+        "id": "yo-k6c1-q13",
+        "type": "multiple-choice",
+        "question": "Light comes in through the...",
+        "questionFr": "La lumière entre par la...",
+        "correctAnswer": "Fèrèsé",
+        "options": [
+          "Fèrèsé",
+          "Ilẹ̀kùn",
+          "Ìkòkò",
+          "Àpò"
+        ]
+      },
+      {
+        "id": "yo-k6c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Yoruba",
+        "questionFr": "Écris « Dehors » en yoruba",
+        "correctAnswer": "Níta",
+        "explain": "\"Níta\" = Outside.",
+        "explainFr": "« Níta » = Dehors."
+      },
+      {
+        "id": "yo-k6c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yard, compound\" in Yoruba?",
+        "questionFr": "Comment dit-on « Cour » en yoruba ?",
+        "correctAnswer": "Àgbàlá",
+        "options": [
+          "Ilẹ̀kùn",
+          "Nínú ilé",
+          "Yàrá",
+          "Àgbàlá"
+        ],
+        "explain": "\"Àgbàlá\" = Yard, compound.",
+        "explainFr": "« Àgbàlá » = Cour."
+      },
+      {
+        "id": "yo-k6c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Inside the house\" in Yoruba",
+        "questionFr": "Écris « Dans la maison » en yoruba",
+        "correctAnswer": "Nínú ilé",
+        "explain": "\"Nínú ilé\" = Inside the house.",
+        "explainFr": "« Nínú ilé » = Dans la maison."
+      },
+      {
+        "id": "yo-k6c1-q17",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "\"Yàrá mi nìyí\" = this is my room.",
+        "explainFr": "« Yàrá mi nìyí » = voici ma chambre.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Yàrá mi nìyí. Tì ilẹ̀kùn."
+        }
+      },
+      {
+        "id": "yo-k6c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Yoruba?",
+        "questionFr": "Comment dit-on « Fenêtre » en yoruba ?",
+        "correctAnswer": "Fèrèsé",
+        "options": [
+          "Ilẹ̀kùn",
+          "Àgbàlá",
+          "Níta",
+          "Fèrèsé"
+        ],
+        "explain": "\"Fèrèsé\" = Window.",
+        "explainFr": "« Fèrèsé » = Fenêtre."
+      },
+      {
+        "id": "yo-k6c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dehors » en yoruba ?",
+        "correctAnswer": "Níta",
+        "options": [
+          "Nínú ilé",
+          "Àgbàlá",
+          "Níta",
+          "Ilẹ̀kùn"
+        ],
+        "explain": "\"Níta\" = Outside.",
+        "explainFr": "« Níta » = Dehors."
+      },
+      {
+        "id": "yo-k6c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Yoruba?",
+        "questionFr": "Comment dit-on « Porte » en yoruba ?",
+        "correctAnswer": "Ilẹ̀kùn",
+        "options": [
+          "Fèrèsé",
+          "Àgbàlá",
+          "Nínú ilé",
+          "Ilẹ̀kùn"
+        ],
+        "explain": "\"Ilẹ̀kùn\" = Door.",
+        "explainFr": "« Ilẹ̀kùn » = Porte."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6c-2",
+    "stageId": "yoruba-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Àga àti ibùsùn: furniture",
+    "titleFr": "Àga àti ibùsùn : les meubles",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6c2-q1",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "\"Fìtílà\" = lantern. Light it.",
+        "explainFr": "« Fìtílà » = lanterne. Allume-la.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Ẹ jọ̀ọ́, tan fìtílà."
+        }
+      },
+      {
+        "id": "yo-k6c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Àga\" mean?",
+        "questionFr": "Que veut dire « Àga » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Bed",
+          "Woven mat",
+          "Chair",
+          "Bench"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Lit",
+          "Natte",
+          "Chaise",
+          "Banc"
+        ],
+        "explain": "\"Àga\" = Chair.",
+        "explainFr": "« Àga » = Chaise."
+      },
+      {
+        "id": "yo-k6c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ibùsùn\" mean?",
+        "questionFr": "Que veut dire « Ibùsùn » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Bed",
+          "Table",
+          "Woven mat",
+          "Lantern"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Lit",
+          "Table",
+          "Natte",
+          "Lanterne"
+        ],
+        "explain": "\"Ibùsùn\" = Bed.",
+        "explainFr": "« Ibùsùn » = Lit."
+      },
+      {
+        "id": "yo-k6c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tábìlì\" mean?",
+        "questionFr": "Que veut dire « Tábìlì » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Table",
+          "Lantern",
+          "Bench",
+          "Chair"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Table",
+          "Lanterne",
+          "Banc",
+          "Chaise"
+        ],
+        "explain": "\"Tábìlì\" = Table.",
+        "explainFr": "« Tábìlì » = Table."
+      },
+      {
+        "id": "yo-k6c2-q5",
+        "type": "multiple-choice",
+        "question": "Grandma sits on the floor on a woven...",
+        "questionFr": "Grand-mère s'assoit par terre sur une...",
+        "correctAnswer": "Ẹní",
+        "options": [
+          "Ẹní",
+          "Àga",
+          "Ibùsùn",
+          "Fèrèsé"
+        ],
+        "explain": "Ẹní = a woven mat.",
+        "explainFr": "Ẹní = une natte tissée."
+      },
+      {
+        "id": "yo-k6c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹní\" mean?",
+        "questionFr": "Que veut dire « Ẹní » ?",
+        "correctAnswer": "Woven mat",
+        "options": [
+          "Woven mat",
+          "Lantern",
+          "Table",
+          "Chair"
+        ],
+        "correctAnswerFr": "Natte",
+        "optionsFr": [
+          "Natte",
+          "Lanterne",
+          "Table",
+          "Chaise"
+        ],
+        "explain": "\"Ẹní\" = Woven mat.",
+        "explainFr": "« Ẹní » = Natte."
+      },
+      {
+        "id": "yo-k6c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Fìtílà\" mean?",
+        "questionFr": "Que veut dire « Fìtílà » ?",
+        "correctAnswer": "Lantern",
+        "options": [
+          "Table",
+          "Lantern",
+          "Woven mat",
+          "Bench"
+        ],
+        "correctAnswerFr": "Lanterne",
+        "optionsFr": [
+          "Table",
+          "Lanterne",
+          "Natte",
+          "Banc"
+        ],
+        "explain": "\"Fìtílà\" = Lantern.",
+        "explainFr": "« Fìtílà » = Lanterne."
+      },
+      {
+        "id": "yo-k6c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bẹ́ǹṣì\" mean?",
+        "questionFr": "Que veut dire « Bẹ́ǹṣì » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Lantern",
+          "Chair",
+          "Table",
+          "Bench"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Lanterne",
+          "Chaise",
+          "Table",
+          "Banc"
+        ],
+        "explain": "\"Bẹ́ǹṣì\" = Bench.",
+        "explainFr": "« Bẹ́ǹṣì » = Banc."
+      },
+      {
+        "id": "yo-k6c2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi búrẹ́dì sí orí tábìlì.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi búrẹ́dì sí orí tábìlì. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi búrẹ́dì sí orí tábìlì.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chaise » en yoruba ?",
+        "correctAnswer": "Àga",
+        "options": [
+          "Àga",
+          "Bẹ́ǹṣì",
+          "Ibùsùn",
+          "Fìtílà"
+        ],
+        "explain": "\"Àga\" = Chair.",
+        "explainFr": "« Àga » = Chaise."
+      },
+      {
+        "id": "yo-k6c2-q11",
+        "type": "type-answer",
+        "question": "Type \"Bed\" in Yoruba",
+        "questionFr": "Écris « Lit » en yoruba",
+        "correctAnswer": "Ibùsùn",
+        "explain": "\"Ibùsùn\" = Bed.",
+        "explainFr": "« Ibùsùn » = Lit."
+      },
+      {
+        "id": "yo-k6c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Yoruba",
+        "questionFr": "Écris « Table » en yoruba",
+        "correctAnswer": "Tábìlì",
+        "explain": "\"Tábìlì\" = Table.",
+        "explainFr": "« Tábìlì » = Table."
+      },
+      {
+        "id": "yo-k6c2-q13",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Lórí ibùsùn",
+        "options": [
+          "Lórí ibùsùn",
+          "Lórí tábìlì",
+          "Nínú ìkòkò",
+          "Lábẹ́ àga"
+        ]
+      },
+      {
+        "id": "yo-k6c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lantern\" in Yoruba?",
+        "questionFr": "Comment dit-on « Lanterne » en yoruba ?",
+        "correctAnswer": "Fìtílà",
+        "options": [
+          "Tábìlì",
+          "Ẹní",
+          "Àga",
+          "Fìtílà"
+        ],
+        "explain": "\"Fìtílà\" = Lantern.",
+        "explainFr": "« Fìtílà » = Lanterne."
+      },
+      {
+        "id": "yo-k6c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Woven mat\" in Yoruba?",
+        "questionFr": "Comment dit-on « Natte » en yoruba ?",
+        "correctAnswer": "Ẹní",
+        "options": [
+          "Fìtílà",
+          "Tábìlì",
+          "Ẹní",
+          "Bẹ́ǹṣì"
+        ],
+        "explain": "\"Ẹní\" = Woven mat.",
+        "explainFr": "« Ẹní » = Natte."
+      },
+      {
+        "id": "yo-k6c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Yoruba?",
+        "questionFr": "Comment dit-on « Lit » en yoruba ?",
+        "correctAnswer": "Ibùsùn",
+        "options": [
+          "Tábìlì",
+          "Àga",
+          "Ibùsùn",
+          "Bẹ́ǹṣì"
+        ],
+        "explain": "\"Ibùsùn\" = Bed.",
+        "explainFr": "« Ibùsùn » = Lit."
+      },
+      {
+        "id": "yo-k6c2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Túndé says: \"Fi ìrẹsì sábẹ́ bẹ́ǹṣì.\"",
+        "questionFr": "Fais ce que dit Túndé : « Fi ìrẹsì sábẹ́ bẹ́ǹṣì. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the eggs in the basket",
+          "Put the rice on the table",
+          "Put the rice under the bench",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets les œufs dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz sous le banc",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Rice under the bench.",
+        "explainFr": "Le riz sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi ìrẹsì sábẹ́ bẹ́ǹṣì.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Yoruba?",
+        "questionFr": "Comment dit-on « Table » en yoruba ?",
+        "correctAnswer": "Tábìlì",
+        "options": [
+          "Tábìlì",
+          "Bẹ́ǹṣì",
+          "Fìtílà",
+          "Ẹní"
+        ],
+        "explain": "\"Tábìlì\" = Table.",
+        "explainFr": "« Tábìlì » = Table."
+      },
+      {
+        "id": "yo-k6c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bench\" in Yoruba?",
+        "questionFr": "Comment dit-on « Banc » en yoruba ?",
+        "correctAnswer": "Bẹ́ǹṣì",
+        "options": [
+          "Àga",
+          "Bẹ́ǹṣì",
+          "Ibùsùn",
+          "Ẹní"
+        ],
+        "explain": "\"Bẹ́ǹṣì\" = Bench.",
+        "explainFr": "« Bẹ́ǹṣì » = Banc."
+      },
+      {
+        "id": "yo-k6c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Chair\" in Yoruba",
+        "questionFr": "Écris « Chaise » en yoruba",
+        "correctAnswer": "Àga",
+        "explain": "\"Àga\" = Chair.",
+        "explainFr": "« Àga » = Chaise."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6c-3",
+    "stageId": "yoruba-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ẹranko: animals at home",
+    "titleFr": "Ẹranko : les animaux de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6c3-q1",
+        "type": "multiple-choice",
+        "question": "A goat walks into the yard eating Màámi's ẹ̀fọ́! What is it?",
+        "questionFr": "Une chèvre entre dans la cour et mange l'ẹ̀fọ́ de Màámi ! Qu'est-ce que c'est ?",
+        "correctAnswer": "Ewúrẹ́",
+        "options": [
+          "Ewúrẹ́",
+          "Adìẹ",
+          "Ajá",
+          "Ológbò"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Háà! Ewúrẹ́ yìí!",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k6c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ewúrẹ́\" mean?",
+        "questionFr": "Que veut dire « Ewúrẹ́ » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Chicken",
+          "Animal",
+          "Goat",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Poule",
+          "Animal",
+          "Chèvre",
+          "Chat"
+        ],
+        "explain": "\"Ewúrẹ́\" = Goat.",
+        "explainFr": "« Ewúrẹ́ » = Chèvre."
+      },
+      {
+        "id": "yo-k6c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Adìẹ\" mean?",
+        "questionFr": "Que veut dire « Adìẹ » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Animal",
+          "Dog"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Animal",
+          "Chien"
+        ],
+        "explain": "\"Adìẹ\" = Chicken.",
+        "explainFr": "« Adìẹ » = Poule."
+      },
+      {
+        "id": "yo-k6c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ajá\" mean?",
+        "questionFr": "Que veut dire « Ajá » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Goat",
+          "Tortoise",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chèvre",
+          "Tortue",
+          "Chat"
+        ],
+        "explain": "\"Ajá\" = Dog.",
+        "explainFr": "« Ajá » = Chien."
+      },
+      {
+        "id": "yo-k6c3-q5",
+        "type": "multiple-choice",
+        "question": "Which animal lays eggs (ẹyin)?",
+        "questionFr": "Quel animal pond des œufs (ẹyin) ?",
+        "correctAnswer": "Adìẹ",
+        "options": [
+          "Adìẹ",
+          "Ajá",
+          "Ewúrẹ́",
+          "Ológbò"
+        ]
+      },
+      {
+        "id": "yo-k6c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ológbò\" mean?",
+        "questionFr": "Que veut dire « Ológbò » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Tortoise",
+          "Goat",
+          "Chicken",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Tortue",
+          "Chèvre",
+          "Poule",
+          "Chat"
+        ],
+        "explain": "\"Ológbò\" = Cat.",
+        "explainFr": "« Ológbò » = Chat."
+      },
+      {
+        "id": "yo-k6c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Àgùntàn\" mean?",
+        "questionFr": "Que veut dire « Àgùntàn » ?",
+        "correctAnswer": "Sheep",
+        "options": [
+          "Tortoise",
+          "Sheep",
+          "Goat",
+          "Animal"
+        ],
+        "correctAnswerFr": "Mouton",
+        "optionsFr": [
+          "Tortue",
+          "Mouton",
+          "Chèvre",
+          "Animal"
+        ],
+        "explain": "\"Àgùntàn\" = Sheep.",
+        "explainFr": "« Àgùntàn » = Mouton."
+      },
+      {
+        "id": "yo-k6c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹranko\" mean?",
+        "questionFr": "Que veut dire « Ẹranko » ?",
+        "correctAnswer": "Animal",
+        "options": [
+          "Animal",
+          "Tortoise",
+          "Chicken",
+          "Cat"
+        ],
+        "correctAnswerFr": "Animal",
+        "optionsFr": [
+          "Animal",
+          "Tortue",
+          "Poule",
+          "Chat"
+        ],
+        "explain": "\"Ẹranko\" = Animal.",
+        "explainFr": "« Ẹranko » = Animal."
+      },
+      {
+        "id": "yo-k6c3-q9",
+        "type": "multiple-choice",
+        "question": "Which animal guards the house and barks?",
+        "questionFr": "Quel animal garde la maison et aboie ?",
+        "correctAnswer": "Ajá",
+        "options": [
+          "Ajá",
+          "Ológbò",
+          "Àgùntàn",
+          "Ìjàpá"
+        ]
+      },
+      {
+        "id": "yo-k6c3-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ìjàpá\" mean?",
+        "questionFr": "Que veut dire « Ìjàpá » ?",
+        "correctAnswer": "Tortoise",
+        "options": [
+          "Goat",
+          "Tortoise",
+          "Dog",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Tortue",
+        "optionsFr": [
+          "Chèvre",
+          "Tortue",
+          "Chien",
+          "Poule"
+        ],
+        "explain": "\"Ìjàpá\" = tortoise, the trickster of Yoruba folk tales.",
+        "explainFr": "« Ìjàpá » = la tortue, le rusé des contes yoruba."
+      },
+      {
+        "id": "yo-k6c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Yoruba",
+        "questionFr": "Écris « Chèvre » en yoruba",
+        "correctAnswer": "Ewúrẹ́",
+        "explain": "\"Ewúrẹ́\" = Goat.",
+        "explainFr": "« Ewúrẹ́ » = Chèvre."
+      },
+      {
+        "id": "yo-k6c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sheep\" in Yoruba?",
+        "questionFr": "Comment dit-on « Mouton » en yoruba ?",
+        "correctAnswer": "Àgùntàn",
+        "options": [
+          "Ewúrẹ́",
+          "Àgùntàn",
+          "Ìjàpá",
+          "Adìẹ"
+        ],
+        "explain": "\"Àgùntàn\" = Sheep.",
+        "explainFr": "« Àgùntàn » = Mouton."
+      },
+      {
+        "id": "yo-k6c3-q13",
+        "type": "multiple-choice",
+        "question": "Who is the clever trickster in Yoruba stories?",
+        "questionFr": "Qui est le rusé des contes yoruba ?",
+        "correctAnswer": "Ìjàpá",
+        "options": [
+          "Ìjàpá",
+          "Ajá",
+          "Adìẹ",
+          "Ewúrẹ́"
+        ]
+      },
+      {
+        "id": "yo-k6c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chien » en yoruba ?",
+        "correctAnswer": "Ajá",
+        "options": [
+          "Ajá",
+          "Adìẹ",
+          "Àgùntàn",
+          "Ìjàpá"
+        ],
+        "explain": "\"Ajá\" = Dog.",
+        "explainFr": "« Ajá » = Chien."
+      },
+      {
+        "id": "yo-k6c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tortoise\" in Yoruba?",
+        "questionFr": "Comment dit-on « Tortue » en yoruba ?",
+        "correctAnswer": "Ìjàpá",
+        "options": [
+          "Àgùntàn",
+          "Ìjàpá",
+          "Adìẹ",
+          "Ológbò"
+        ],
+        "explain": "\"Ìjàpá\" = tortoise, the trickster of Yoruba folk tales.",
+        "explainFr": "« Ìjàpá » = la tortue, le rusé des contes yoruba."
+      },
+      {
+        "id": "yo-k6c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Animal\" in Yoruba?",
+        "questionFr": "Comment dit-on « Animal » en yoruba ?",
+        "correctAnswer": "Ẹranko",
+        "options": [
+          "Ẹranko",
+          "Adìẹ",
+          "Àgùntàn",
+          "Ajá"
+        ],
+        "explain": "\"Ẹranko\" = Animal.",
+        "explainFr": "« Ẹranko » = Animal."
+      },
+      {
+        "id": "yo-k6c3-q17",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Yoruba.",
+        "questionFr": "Écris « chat » en yoruba.",
+        "correctAnswer": "Ológbò",
+        "acceptedAnswers": [
+          "Ologbo"
+        ]
+      },
+      {
+        "id": "yo-k6c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Yoruba?",
+        "questionFr": "Comment dit-on « Poule » en yoruba ?",
+        "correctAnswer": "Adìẹ",
+        "options": [
+          "Àgùntàn",
+          "Ewúrẹ́",
+          "Ajá",
+          "Adìẹ"
+        ],
+        "explain": "\"Adìẹ\" = Chicken.",
+        "explainFr": "« Adìẹ » = Poule."
+      },
+      {
+        "id": "yo-k6c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chat » en yoruba ?",
+        "correctAnswer": "Ológbò",
+        "options": [
+          "Adìẹ",
+          "Ológbò",
+          "Ìjàpá",
+          "Ajá"
+        ],
+        "explain": "\"Ológbò\" = Cat.",
+        "explainFr": "« Ológbò » = Chat."
+      },
+      {
+        "id": "yo-k6c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chèvre » en yoruba ?",
+        "correctAnswer": "Ewúrẹ́",
+        "options": [
+          "Adìẹ",
+          "Ajá",
+          "Àgùntàn",
+          "Ewúrẹ́"
+        ],
+        "explain": "\"Ewúrẹ́\" = Goat.",
+        "explainFr": "« Ewúrẹ́ » = Chèvre."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6c-4",
+    "stageId": "yoruba-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ibo ló wà? Where things are",
+    "titleFr": "Ibo ló wà ? Où sont les choses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6c4-q1",
+        "type": "multiple-choice",
+        "question": "Túndé: \"Ibo ni fìlà mi wà?\" It is under the chair.",
+        "questionFr": "Túndé : « Ibo ni fìlà mi wà ? » Il est sous la chaise.",
+        "correctAnswer": "Ó wà lábẹ́ àga",
+        "options": [
+          "Ó wà lábẹ́ àga",
+          "Ó wà lórí àga",
+          "Ó wà nínú ìkòkò",
+          "Ó wà níta"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ibo ni fìlà mi wà?",
+          "reply": "Ẹ ṣé!"
+        }
+      },
+      {
+        "id": "yo-k6c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ibo ni ... wà?\" mean?",
+        "questionFr": "Que veut dire « Ibo ni ... wà? » ?",
+        "correctAnswer": "Where is ...?",
+        "options": [
+          "Where is ...?",
+          "On",
+          "Front",
+          "Side, beside"
+        ],
+        "correctAnswerFr": "Où est ... ?",
+        "optionsFr": [
+          "Où est ... ?",
+          "Sur",
+          "Devant",
+          "Côté, à côté"
+        ],
+        "explain": "\"Ibo ni ... wà?\" = Where is ...?",
+        "explainFr": "« Ibo ni ... wà? » = Où est ... ?"
+      },
+      {
+        "id": "yo-k6c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀gbẹ́\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀gbẹ́ » ?",
+        "correctAnswer": "Side, beside",
+        "options": [
+          "Side, beside",
+          "Front",
+          "Back, behind",
+          "Where is ...?"
+        ],
+        "correctAnswerFr": "Côté, à côté",
+        "optionsFr": [
+          "Côté, à côté",
+          "Devant",
+          "Derrière",
+          "Où est ... ?"
+        ],
+        "explain": "\"Ẹ̀gbẹ́\" = Side, beside.",
+        "explainFr": "« Ẹ̀gbẹ́ » = Côté, à côté."
+      },
+      {
+        "id": "yo-k6c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Iwájú\" mean?",
+        "questionFr": "Que veut dire « Iwájú » ?",
+        "correctAnswer": "Front",
+        "options": [
+          "Under",
+          "Front",
+          "Side, beside",
+          "Where is ...?"
+        ],
+        "correctAnswerFr": "Devant",
+        "optionsFr": [
+          "Sous",
+          "Devant",
+          "Côté, à côté",
+          "Où est ... ?"
+        ],
+        "explain": "\"Iwájú\" = Front.",
+        "explainFr": "« Iwájú » = Devant."
+      },
+      {
+        "id": "yo-k6c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi ẹyin sínú apẹ̀rẹ̀.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi ẹyin sínú apẹ̀rẹ̀. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the bread in the basket",
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the oil under the bench"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le pain dans le panier",
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets l'huile sous le banc"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi ẹyin sínú apẹ̀rẹ̀.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀yìn\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀yìn » ?",
+        "correctAnswer": "Back, behind",
+        "options": [
+          "Front",
+          "On",
+          "Back, behind",
+          "Side, beside"
+        ],
+        "correctAnswerFr": "Derrière",
+        "optionsFr": [
+          "Devant",
+          "Sur",
+          "Derrière",
+          "Côté, à côté"
+        ],
+        "explain": "\"Ẹ̀yìn\" = Back, behind.",
+        "explainFr": "« Ẹ̀yìn » = Derrière."
+      },
+      {
+        "id": "yo-k6c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Lórí\" mean?",
+        "questionFr": "Que veut dire « Lórí » ?",
+        "correctAnswer": "On",
+        "options": [
+          "Side, beside",
+          "Under",
+          "Front",
+          "On"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Côté, à côté",
+          "Sous",
+          "Devant",
+          "Sur"
+        ],
+        "explain": "\"Lórí\" = On.",
+        "explainFr": "« Lórí » = Sur."
+      },
+      {
+        "id": "yo-k6c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Lábẹ́\" mean?",
+        "questionFr": "Que veut dire « Lábẹ́ » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "Front",
+          "On",
+          "Where is ...?",
+          "Under"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Devant",
+          "Sur",
+          "Où est ... ?",
+          "Sous"
+        ],
+        "explain": "\"Lábẹ́\" = Under.",
+        "explainFr": "« Lábẹ́ » = Sous."
+      },
+      {
+        "id": "yo-k6c4-q9",
+        "type": "multiple-choice",
+        "question": "The cat sleeps behind the house. Which word?",
+        "questionFr": "Le chat dort derrière la maison. Quel mot ?",
+        "correctAnswer": "Ẹ̀yìn",
+        "options": [
+          "Ẹ̀yìn",
+          "Iwájú",
+          "Lórí",
+          "Nínú"
+        ]
+      },
+      {
+        "id": "yo-k6c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sous » en yoruba ?",
+        "correctAnswer": "Lábẹ́",
+        "options": [
+          "Ẹ̀gbẹ́",
+          "Ibo ni ... wà?",
+          "Ẹ̀yìn",
+          "Lábẹ́"
+        ],
+        "explain": "\"Lábẹ́\" = Under.",
+        "explainFr": "« Lábẹ́ » = Sous."
+      },
+      {
+        "id": "yo-k6c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Side, beside\" in Yoruba?",
+        "questionFr": "Comment dit-on « Côté, à côté » en yoruba ?",
+        "correctAnswer": "Ẹ̀gbẹ́",
+        "options": [
+          "Ẹ̀yìn",
+          "Lábẹ́",
+          "Iwájú",
+          "Ẹ̀gbẹ́"
+        ],
+        "explain": "\"Ẹ̀gbẹ́\" = Side, beside.",
+        "explainFr": "« Ẹ̀gbẹ́ » = Côté, à côté."
+      },
+      {
+        "id": "yo-k6c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Front\" in Yoruba?",
+        "questionFr": "Comment dit-on « Devant » en yoruba ?",
+        "correctAnswer": "Iwájú",
+        "options": [
+          "Ẹ̀yìn",
+          "Ibo ni ... wà?",
+          "Lórí",
+          "Iwájú"
+        ],
+        "explain": "\"Iwájú\" = Front.",
+        "explainFr": "« Iwájú » = Devant."
+      },
+      {
+        "id": "yo-k6c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Olóyè Àjàyí says: \"Fi epo sábẹ́ bẹ́ǹṣì.\"",
+        "questionFr": "Fais ce que dit Olóyè Àjàyí : « Fi epo sábẹ́ bẹ́ǹṣì. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the sugar on the table"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le sucre sur la table"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi epo sábẹ́ bẹ́ǹṣì.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"On\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sur » en yoruba ?",
+        "correctAnswer": "Lórí",
+        "options": [
+          "Lábẹ́",
+          "Ẹ̀yìn",
+          "Ẹ̀gbẹ́",
+          "Lórí"
+        ],
+        "explain": "\"Lórí\" = On.",
+        "explainFr": "« Lórí » = Sur."
+      },
+      {
+        "id": "yo-k6c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Back, behind\" in Yoruba?",
+        "questionFr": "Comment dit-on « Derrière » en yoruba ?",
+        "correctAnswer": "Ẹ̀yìn",
+        "options": [
+          "Lábẹ́",
+          "Ibo ni ... wà?",
+          "Ẹ̀yìn",
+          "Ẹ̀gbẹ́"
+        ],
+        "explain": "\"Ẹ̀yìn\" = Back, behind.",
+        "explainFr": "« Ẹ̀yìn » = Derrière."
+      },
+      {
+        "id": "yo-k6c4-q16",
+        "type": "type-answer",
+        "question": "Type \"Back, behind\" in Yoruba",
+        "questionFr": "Écris « Derrière » en yoruba",
+        "correctAnswer": "Ẹ̀yìn",
+        "explain": "\"Ẹ̀yìn\" = Back, behind.",
+        "explainFr": "« Ẹ̀yìn » = Derrière."
+      },
+      {
+        "id": "yo-k6c4-q17",
+        "type": "multiple-choice",
+        "question": "The goat stands in front of the door. Which word?",
+        "questionFr": "La chèvre est devant la porte. Quel mot ?",
+        "correctAnswer": "Iwájú",
+        "options": [
+          "Iwájú",
+          "Ẹ̀yìn",
+          "Lábẹ́",
+          "Ẹ̀gbẹ́"
+        ]
+      },
+      {
+        "id": "yo-k6c4-q18",
+        "type": "type-answer",
+        "question": "Type \"Side, beside\" in Yoruba",
+        "questionFr": "Écris « Côté, à côté » en yoruba",
+        "correctAnswer": "Ẹ̀gbẹ́",
+        "explain": "\"Ẹ̀gbẹ́\" = Side, beside.",
+        "explainFr": "« Ẹ̀gbẹ́ » = Côté, à côté."
+      },
+      {
+        "id": "yo-k6c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is ...?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Où est ... ? » en yoruba ?",
+        "correctAnswer": "Ibo ni ... wà?",
+        "options": [
+          "Iwájú",
+          "Ẹ̀yìn",
+          "Ẹ̀gbẹ́",
+          "Ibo ni ... wà?"
+        ],
+        "explain": "\"Ibo ni ... wà?\" = Where is ...?",
+        "explainFr": "« Ibo ni ... wà? » = Où est ... ?"
+      },
+      {
+        "id": "yo-k6c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Front\" in Yoruba",
+        "questionFr": "Écris « Devant » en yoruba",
+        "correctAnswer": "Iwájú",
+        "explain": "\"Iwájú\" = Front.",
+        "explainFr": "« Iwájú » = Devant."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6c-5",
+    "stageId": "yoruba-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the house chest",
+    "titleFr": "Révision : le coffre de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6c5-q1",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Lórí ibùsùn",
+        "options": [
+          "Lórí ibùsùn",
+          "Lórí tábìlì",
+          "Nínú ìkòkò",
+          "Lábẹ́ àga"
+        ]
+      },
+      {
+        "id": "yo-k6c5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi ẹyin sínú apẹ̀rẹ̀.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi ẹyin sínú apẹ̀rẹ̀. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the bread in the basket",
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the oil under the bench"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le pain dans le panier",
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets l'huile sous le banc"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi ẹyin sínú apẹ̀rẹ̀.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Níta\" mean?",
+        "questionFr": "Que veut dire « Níta » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Window",
+          "Door",
+          "Yard, compound",
+          "Outside"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Fenêtre",
+          "Porte",
+          "Cour",
+          "Dehors"
+        ],
+        "explain": "\"Níta\" = Outside.",
+        "explainFr": "« Níta » = Dehors."
+      },
+      {
+        "id": "yo-k6c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ológbò\" mean?",
+        "questionFr": "Que veut dire « Ológbò » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Tortoise",
+          "Goat",
+          "Chicken",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Tortue",
+          "Chèvre",
+          "Poule",
+          "Chat"
+        ],
+        "explain": "\"Ológbò\" = Cat.",
+        "explainFr": "« Ológbò » = Chat."
+      },
+      {
+        "id": "yo-k6c5-q5",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Yoruba",
+        "questionFr": "Écris « Dehors » en yoruba",
+        "correctAnswer": "Níta",
+        "explain": "\"Níta\" = Outside.",
+        "explainFr": "« Níta » = Dehors."
+      },
+      {
+        "id": "yo-k6c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"On\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sur » en yoruba ?",
+        "correctAnswer": "Lórí",
+        "options": [
+          "Lábẹ́",
+          "Ẹ̀yìn",
+          "Ẹ̀gbẹ́",
+          "Lórí"
+        ],
+        "explain": "\"Lórí\" = On.",
+        "explainFr": "« Lórí » = Sur."
+      },
+      {
+        "id": "yo-k6c5-q7",
+        "type": "multiple-choice",
+        "question": "Grandma sits on the floor on a woven...",
+        "questionFr": "Grand-mère s'assoit par terre sur une...",
+        "correctAnswer": "Ẹní",
+        "options": [
+          "Ẹní",
+          "Àga",
+          "Ibùsùn",
+          "Fèrèsé"
+        ],
+        "explain": "Ẹní = a woven mat.",
+        "explainFr": "Ẹní = une natte tissée."
+      },
+      {
+        "id": "yo-k6c5-q8",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Come inside: open the door.",
+        "explainFr": "Entrez : ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ẹ wá sínú ilé! Ṣí ilẹ̀kùn."
+        }
+      },
+      {
+        "id": "yo-k6c5-q9",
+        "type": "multiple-choice",
+        "question": "Who is the clever trickster in Yoruba stories?",
+        "questionFr": "Qui est le rusé des contes yoruba ?",
+        "correctAnswer": "Ìjàpá",
+        "options": [
+          "Ìjàpá",
+          "Ajá",
+          "Adìẹ",
+          "Ewúrẹ́"
+        ]
+      },
+      {
+        "id": "yo-k6c5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi búrẹ́dì sí orí tábìlì.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi búrẹ́dì sí orí tábìlì. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi búrẹ́dì sí orí tábìlì.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6c5-q11",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Yoruba",
+        "questionFr": "Écris « Chèvre » en yoruba",
+        "correctAnswer": "Ewúrẹ́",
+        "explain": "\"Ewúrẹ́\" = Goat.",
+        "explainFr": "« Ewúrẹ́ » = Chèvre."
+      },
+      {
+        "id": "yo-k6c5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Àga\" mean?",
+        "questionFr": "Que veut dire « Àga » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Bed",
+          "Woven mat",
+          "Chair",
+          "Bench"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Lit",
+          "Natte",
+          "Chaise",
+          "Banc"
+        ],
+        "explain": "\"Àga\" = Chair.",
+        "explainFr": "« Àga » = Chaise."
+      },
+      {
+        "id": "yo-k6c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Tábìlì\" mean?",
+        "questionFr": "Que veut dire « Tábìlì » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Table",
+          "Lantern",
+          "Bench",
+          "Chair"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Table",
+          "Lanterne",
+          "Banc",
+          "Chaise"
+        ],
+        "explain": "\"Tábìlì\" = Table.",
+        "explainFr": "« Tábìlì » = Table."
+      },
+      {
+        "id": "yo-k6c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Lórí\" mean?",
+        "questionFr": "Que veut dire « Lórí » ?",
+        "correctAnswer": "On",
+        "options": [
+          "Side, beside",
+          "Under",
+          "Front",
+          "On"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Côté, à côté",
+          "Sous",
+          "Devant",
+          "Sur"
+        ],
+        "explain": "\"Lórí\" = On.",
+        "explainFr": "« Lórí » = Sur."
+      },
+      {
+        "id": "yo-k6c5-q15",
+        "type": "multiple-choice",
+        "question": "The cat sleeps behind the house. Which word?",
+        "questionFr": "Le chat dort derrière la maison. Quel mot ?",
+        "correctAnswer": "Ẹ̀yìn",
+        "options": [
+          "Ẹ̀yìn",
+          "Iwájú",
+          "Lórí",
+          "Nínú"
+        ]
+      },
+      {
+        "id": "yo-k6c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Yoruba?",
+        "questionFr": "Comment dit-on « Fenêtre » en yoruba ?",
+        "correctAnswer": "Fèrèsé",
+        "options": [
+          "Ilẹ̀kùn",
+          "Àgbàlá",
+          "Níta",
+          "Fèrèsé"
+        ],
+        "explain": "\"Fèrèsé\" = Window.",
+        "explainFr": "« Fèrèsé » = Fenêtre."
+      },
+      {
+        "id": "yo-k6c5-q17",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Yoruba.",
+        "questionFr": "Écris « chat » en yoruba.",
+        "correctAnswer": "Ológbò",
+        "acceptedAnswers": [
+          "Ologbo"
+        ]
+      },
+      {
+        "id": "yo-k6c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Ajá\" mean?",
+        "questionFr": "Que veut dire « Ajá » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Goat",
+          "Tortoise",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chèvre",
+          "Tortue",
+          "Chat"
+        ],
+        "explain": "\"Ajá\" = Dog.",
+        "explainFr": "« Ajá » = Chien."
+      },
+      {
+        "id": "yo-k6c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Room\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chambre, pièce » en yoruba ?",
+        "correctAnswer": "Yàrá",
+        "options": [
+          "Àgbàlá",
+          "Níta",
+          "Ilẹ̀kùn",
+          "Yàrá"
+        ],
+        "explain": "\"Yàrá\" = Room.",
+        "explainFr": "« Yàrá » = Chambre, pièce."
+      },
+      {
+        "id": "yo-k6c5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Iwájú\" mean?",
+        "questionFr": "Que veut dire « Iwájú » ?",
+        "correctAnswer": "Front",
+        "options": [
+          "Under",
+          "Front",
+          "Side, beside",
+          "Where is ...?"
+        ],
+        "correctAnswerFr": "Devant",
+        "optionsFr": [
+          "Sous",
+          "Devant",
+          "Côté, à côté",
+          "Où est ... ?"
+        ],
+        "explain": "\"Iwájú\" = Front.",
+        "explainFr": "« Iwájú » = Devant."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6c-6",
+    "stageId": "yoruba-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Àgbàlá: a day in the compound",
+    "titleFr": "Àgbàlá : une journée dans la cour",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6c6-q1",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open up to see the yard.",
+        "explainFr": "Ouvre pour voir la cour.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ẹ káàárọ̀! Ṣí ilẹ̀kùn, ká rí àgbàlá."
+        }
+      },
+      {
+        "id": "yo-k6c6-q2",
+        "type": "multiple-choice",
+        "question": "Light comes in through the...",
+        "questionFr": "La lumière entre par la...",
+        "correctAnswer": "Fèrèsé",
+        "options": [
+          "Fèrèsé",
+          "Ilẹ̀kùn",
+          "Ìkòkò",
+          "Àpò"
+        ]
+      },
+      {
+        "id": "yo-k6c6-q3",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Yoruba",
+        "questionFr": "Écris « Chèvre » en yoruba",
+        "correctAnswer": "Ewúrẹ́",
+        "explain": "\"Ewúrẹ́\" = Goat.",
+        "explainFr": "« Ewúrẹ́ » = Chèvre."
+      },
+      {
+        "id": "yo-k6c6-q4",
+        "type": "multiple-choice",
+        "question": "The chickens are out. Bísí shouts \"Adìẹ ti jáde!\" What happened?",
+        "questionFr": "Les poules sont sorties. Bísí crie « Adìẹ ti jáde ! » Que s'est-il passé ?",
+        "correctAnswer": "The chickens got out",
+        "options": [
+          "The chickens got out",
+          "The dog is sleeping",
+          "The goat is eating",
+          "The cat is lost"
+        ],
+        "correctAnswerFr": "Les poules sont sorties",
+        "optionsFr": [
+          "Les poules sont sorties",
+          "Le chien dort",
+          "La chèvre mange",
+          "Le chat est perdu"
+        ]
+      },
+      {
+        "id": "yo-k6c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"On\" in Yoruba?",
+        "questionFr": "Comment dit-on « Sur » en yoruba ?",
+        "correctAnswer": "Lórí",
+        "options": [
+          "Lábẹ́",
+          "Ẹ̀yìn",
+          "Ẹ̀gbẹ́",
+          "Lórí"
+        ],
+        "explain": "\"Lórí\" = On.",
+        "explainFr": "« Lórí » = Sur."
+      },
+      {
+        "id": "yo-k6c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Front\" in Yoruba?",
+        "questionFr": "Comment dit-on « Devant » en yoruba ?",
+        "correctAnswer": "Iwájú",
+        "options": [
+          "Ẹ̀yìn",
+          "Ibo ni ... wà?",
+          "Lórí",
+          "Iwájú"
+        ],
+        "explain": "\"Iwájú\" = Front.",
+        "explainFr": "« Iwájú » = Devant."
+      },
+      {
+        "id": "yo-k6c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi ẹyin adìẹ sínú apẹ̀rẹ̀.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi ẹyin adìẹ sínú apẹ̀rẹ̀. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the rice in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le riz dans le panier"
+        ],
+        "explain": "Collect the eggs.",
+        "explainFr": "Ramasse les œufs.",
+        "act": {
+          "scene": "shop",
+          "line": "Fi ẹyin adìẹ sínú apẹ̀rẹ̀.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bẹ́ǹṣì\" mean?",
+        "questionFr": "Que veut dire « Bẹ́ǹṣì » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Lantern",
+          "Chair",
+          "Table",
+          "Bench"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Lanterne",
+          "Chaise",
+          "Table",
+          "Banc"
+        ],
+        "explain": "\"Bẹ́ǹṣì\" = Bench.",
+        "explainFr": "« Bẹ́ǹṣì » = Banc."
+      },
+      {
+        "id": "yo-k6c6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ológbò\" mean?",
+        "questionFr": "Que veut dire « Ológbò » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Tortoise",
+          "Goat",
+          "Chicken",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Tortue",
+          "Chèvre",
+          "Poule",
+          "Chat"
+        ],
+        "explain": "\"Ológbò\" = Cat.",
+        "explainFr": "« Ológbò » = Chat."
+      },
+      {
+        "id": "yo-k6c6-q10",
+        "type": "multiple-choice",
+        "question": "Where is Màámi? \"Ó wà ní ilé ìdáná.\" Where?",
+        "questionFr": "Où est Màámi ? « Ó wà ní ilé ìdáná. » Où ?",
+        "correctAnswer": "In the kitchen",
+        "options": [
+          "In the kitchen",
+          "In the yard",
+          "At the market",
+          "At school"
+        ],
+        "correctAnswerFr": "Dans la cuisine",
+        "optionsFr": [
+          "Dans la cuisine",
+          "Dans la cour",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "yo-k6c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lantern\" in Yoruba?",
+        "questionFr": "Comment dit-on « Lanterne » en yoruba ?",
+        "correctAnswer": "Fìtílà",
+        "options": [
+          "Tábìlì",
+          "Ẹní",
+          "Àga",
+          "Fìtílà"
+        ],
+        "explain": "\"Fìtílà\" = Lantern.",
+        "explainFr": "« Fìtílà » = Lanterne."
+      },
+      {
+        "id": "yo-k6c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Room\" in Yoruba?",
+        "questionFr": "Comment dit-on « Chambre, pièce » en yoruba ?",
+        "correctAnswer": "Yàrá",
+        "options": [
+          "Àgbàlá",
+          "Níta",
+          "Ilẹ̀kùn",
+          "Yàrá"
+        ],
+        "explain": "\"Yàrá\" = Room.",
+        "explainFr": "« Yàrá » = Chambre, pièce."
+      },
+      {
+        "id": "yo-k6c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi igi sínú iná.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi igi sínú iná. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the salt in the soup",
+          "Put the plates in the fire"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le sel dans la soupe",
+          "Mets les assiettes dans le feu"
+        ],
+        "explain": "Help Màámi: wood on the fire.",
+        "explainFr": "Aide Màámi : du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fi igi sínú iná.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6c6-q14",
+        "type": "multiple-choice",
+        "question": "Which animal guards the house and barks?",
+        "questionFr": "Quel animal garde la maison et aboie ?",
+        "correctAnswer": "Ajá",
+        "options": [
+          "Ajá",
+          "Ológbò",
+          "Àgùntàn",
+          "Ìjàpá"
+        ]
+      },
+      {
+        "id": "yo-k6c6-q15",
+        "type": "type-answer",
+        "question": "Type \"Inside the house\" in Yoruba",
+        "questionFr": "Écris « Dans la maison » en yoruba",
+        "correctAnswer": "Nínú ilé",
+        "explain": "\"Nínú ilé\" = Inside the house.",
+        "explainFr": "« Nínú ilé » = Dans la maison."
+      },
+      {
+        "id": "yo-k6c6-q16",
+        "type": "multiple-choice",
+        "question": "Ìjàpá the tortoise is under the bench! Where?",
+        "questionFr": "Ìjàpá la tortue est sous le banc ! Où ?",
+        "correctAnswer": "Lábẹ́ bẹ́ǹṣì",
+        "options": [
+          "Lábẹ́ bẹ́ǹṣì",
+          "Lórí bẹ́ǹṣì",
+          "Nínú ìkòkò",
+          "Níta"
+        ]
+      },
+      {
+        "id": "yo-k6c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Àga\" mean?",
+        "questionFr": "Que veut dire « Àga » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Bed",
+          "Woven mat",
+          "Chair",
+          "Bench"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Lit",
+          "Natte",
+          "Chaise",
+          "Banc"
+        ],
+        "explain": "\"Àga\" = Chair.",
+        "explainFr": "« Àga » = Chaise."
+      },
+      {
+        "id": "yo-k6c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Ẹ̀yìn\" mean?",
+        "questionFr": "Que veut dire « Ẹ̀yìn » ?",
+        "correctAnswer": "Back, behind",
+        "options": [
+          "Front",
+          "On",
+          "Back, behind",
+          "Side, beside"
+        ],
+        "correctAnswerFr": "Derrière",
+        "optionsFr": [
+          "Devant",
+          "Sur",
+          "Derrière",
+          "Côté, à côté"
+        ],
+        "explain": "\"Ẹ̀yìn\" = Back, behind.",
+        "explainFr": "« Ẹ̀yìn » = Derrière."
+      },
+      {
+        "id": "yo-k6c6-q19",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: lantern out.",
+        "explainFr": "La nuit : éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Alẹ́ ti lẹ́. Pa fìtílà."
+        }
+      },
+      {
+        "id": "yo-k6c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ajá\" mean?",
+        "questionFr": "Que veut dire « Ajá » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Goat",
+          "Tortoise",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chèvre",
+          "Tortue",
+          "Chat"
+        ],
+        "explain": "\"Ajá\" = Dog.",
+        "explainFr": "« Ajá » = Chien."
+      }
+    ]
+  },
+  {
+    "id": "yo-k6c-7",
+    "stageId": "yoruba-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Ìdánwò ilé: the house test",
+    "titleFr": "Ìdánwò ilé : l'épreuve de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "yo-k6c7-q1",
+        "type": "multiple-choice",
+        "question": "The house test. \"Ibo ni ológbò wà?\" The cat is on the bed.",
+        "questionFr": "L'épreuve de la maison. « Ibo ni ológbò wà ? » Le chat est sur le lit.",
+        "correctAnswer": "Ó wà lórí ibùsùn",
+        "options": [
+          "Ó wà lórí ibùsùn",
+          "Ó wà lábẹ́ ibùsùn",
+          "Ó wà níta",
+          "Ó wà nínú ìkòkò"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ibo ni ológbò wà?",
+          "reply": "Ó dáa!"
+        }
+      },
+      {
+        "id": "yo-k6c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Yàrá\" mean?",
+        "questionFr": "Que veut dire « Yàrá » ?",
+        "correctAnswer": "Room",
+        "options": [
+          "Room",
+          "Door",
+          "Window",
+          "Yard, compound"
+        ],
+        "correctAnswerFr": "Chambre, pièce",
+        "optionsFr": [
+          "Chambre, pièce",
+          "Porte",
+          "Fenêtre",
+          "Cour"
+        ],
+        "explain": "\"Yàrá\" = Room.",
+        "explainFr": "« Yàrá » = Chambre, pièce."
+      },
+      {
+        "id": "yo-k6c7-m2",
+        "type": "multiple-choice",
+        "question": "The cat sleeps behind the house. Which word?",
+        "questionFr": "Le chat dort derrière la maison. Quel mot ?",
+        "correctAnswer": "Ẹ̀yìn",
+        "options": [
+          "Ẹ̀yìn",
+          "Iwájú",
+          "Lórí",
+          "Nínú"
+        ]
+      },
+      {
+        "id": "yo-k6c7-m3",
+        "type": "multiple-choice",
+        "question": "Bísí asks you to do something. Tap it in her room.",
+        "questionFr": "Bísí te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open up to see the yard.",
+        "explainFr": "Ouvre pour voir la cour.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ẹ káàárọ̀! Ṣí ilẹ̀kùn, ká rí àgbàlá."
+        }
+      },
+      {
+        "id": "yo-k6c7-m4",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Yoruba.",
+        "questionFr": "Écris « chat » en yoruba.",
+        "correctAnswer": "Ológbò",
+        "acceptedAnswers": [
+          "Ologbo"
+        ]
+      },
+      {
+        "id": "yo-k6c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Yoruba?",
+        "questionFr": "Comment dit-on « Table » en yoruba ?",
+        "correctAnswer": "Tábìlì",
+        "options": [
+          "Tábìlì",
+          "Bẹ́ǹṣì",
+          "Fìtílà",
+          "Ẹní"
+        ],
+        "explain": "\"Tábìlì\" = Table.",
+        "explainFr": "« Tábìlì » = Table."
+      },
+      {
+        "id": "yo-k6c7-m6",
+        "type": "multiple-choice",
+        "question": "Do what Bísí says: \"Fi igi sínú iná.\"",
+        "questionFr": "Fais ce que dit Bísí : « Fi igi sínú iná. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the salt in the soup",
+          "Put the plates in the fire"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le sel dans la soupe",
+          "Mets les assiettes dans le feu"
+        ],
+        "explain": "Help Màámi: wood on the fire.",
+        "explainFr": "Aide Màámi : du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fi igi sínú iná.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "yo-k6c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is ...?\" in Yoruba?",
+        "questionFr": "Comment dit-on « Où est ... ? » en yoruba ?",
+        "correctAnswer": "Ibo ni ... wà?",
+        "options": [
+          "Iwájú",
+          "Ẹ̀yìn",
+          "Ẹ̀gbẹ́",
+          "Ibo ni ... wà?"
+        ],
+        "explain": "\"Ibo ni ... wà?\" = Where is ...?",
+        "explainFr": "« Ibo ni ... wà? » = Où est ... ?"
+      },
+      {
+        "id": "yo-k6c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Nínú ilé\" mean?",
+        "questionFr": "Que veut dire « Nínú ilé » ?",
+        "correctAnswer": "Inside the house",
+        "options": [
+          "Door",
+          "Window",
+          "Room",
+          "Inside the house"
+        ],
+        "correctAnswerFr": "Dans la maison",
+        "optionsFr": [
+          "Porte",
+          "Fenêtre",
+          "Chambre, pièce",
+          "Dans la maison"
+        ],
+        "explain": "\"Nínú ilé\" = Inside the house.",
+        "explainFr": "« Nínú ilé » = Dans la maison."
+      },
+      {
+        "id": "yo-k6c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Lórí\" mean?",
+        "questionFr": "Que veut dire « Lórí » ?",
+        "correctAnswer": "On",
+        "options": [
+          "Side, beside",
+          "Under",
+          "Front",
+          "On"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Côté, à côté",
+          "Sous",
+          "Devant",
+          "Sur"
+        ],
+        "explain": "\"Lórí\" = On.",
+        "explainFr": "« Lórí » = Sur."
+      },
+      {
+        "id": "yo-k6c7-m10",
+        "type": "multiple-choice",
+        "question": "The goat stands in front of the door. Which word?",
+        "questionFr": "La chèvre est devant la porte. Quel mot ?",
+        "correctAnswer": "Iwájú",
+        "options": [
+          "Iwájú",
+          "Ẹ̀yìn",
+          "Lábẹ́",
+          "Ẹ̀gbẹ́"
+        ]
+      },
+      {
+        "id": "yo-k6c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Fèrèsé\" mean?",
+        "questionFr": "Que veut dire « Fèrèsé » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Yard, compound",
+          "Window",
+          "Outside",
+          "Room"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Cour",
+          "Fenêtre",
+          "Dehors",
+          "Chambre, pièce"
+        ],
+        "explain": "\"Fèrèsé\" = Window.",
+        "explainFr": "« Fèrèsé » = Fenêtre."
+      },
+      {
+        "id": "yo-k6c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bench\" in Yoruba?",
+        "questionFr": "Comment dit-on « Banc » en yoruba ?",
+        "correctAnswer": "Bẹ́ǹṣì",
+        "options": [
+          "Àga",
+          "Bẹ́ǹṣì",
+          "Ibùsùn",
+          "Ẹní"
+        ],
+        "explain": "\"Bẹ́ǹṣì\" = Bench.",
+        "explainFr": "« Bẹ́ǹṣì » = Banc."
+      },
+      {
+        "id": "yo-k6c7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Àgùntàn\" mean?",
+        "questionFr": "Que veut dire « Àgùntàn » ?",
+        "correctAnswer": "Sheep",
+        "options": [
+          "Tortoise",
+          "Sheep",
+          "Goat",
+          "Animal"
+        ],
+        "correctAnswerFr": "Mouton",
+        "optionsFr": [
+          "Tortue",
+          "Mouton",
+          "Chèvre",
+          "Animal"
+        ],
+        "explain": "\"Àgùntàn\" = Sheep.",
+        "explainFr": "« Àgùntàn » = Mouton."
+      },
+      {
+        "id": "yo-k6c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside the house\" in Yoruba?",
+        "questionFr": "Comment dit-on « Dans la maison » en yoruba ?",
+        "correctAnswer": "Nínú ilé",
+        "options": [
+          "Yàrá",
+          "Nínú ilé",
+          "Fèrèsé",
+          "Níta"
+        ],
+        "explain": "\"Nínú ilé\" = Inside the house.",
+        "explainFr": "« Nínú ilé » = Dans la maison."
+      },
+      {
+        "id": "yo-k6c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Tábìlì\" mean?",
+        "questionFr": "Que veut dire « Tábìlì » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Table",
+          "Lantern",
+          "Bench",
+          "Chair"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Table",
+          "Lanterne",
+          "Banc",
+          "Chaise"
+        ],
+        "explain": "\"Tábìlì\" = Table.",
+        "explainFr": "« Tábìlì » = Table."
+      },
+      {
+        "id": "yo-k6c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Ibùsùn\" mean?",
+        "questionFr": "Que veut dire « Ibùsùn » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Bed",
+          "Table",
+          "Woven mat",
+          "Lantern"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Lit",
+          "Table",
+          "Natte",
+          "Lanterne"
+        ],
+        "explain": "\"Ibùsùn\" = Bed.",
+        "explainFr": "« Ibùsùn » = Lit."
+      },
+      {
+        "id": "yo-k6c7-m17",
+        "type": "multiple-choice",
+        "question": "Which animal lays eggs (ẹyin)?",
+        "questionFr": "Quel animal pond des œufs (ẹyin) ?",
+        "correctAnswer": "Adìẹ",
+        "options": [
+          "Adìẹ",
+          "Ajá",
+          "Ewúrẹ́",
+          "Ológbò"
+        ]
+      },
+      {
+        "id": "yo-k6c7-m18",
+        "type": "multiple-choice",
+        "question": "Which animal guards the house and barks?",
+        "questionFr": "Quel animal garde la maison et aboie ?",
+        "correctAnswer": "Ajá",
+        "options": [
+          "Ajá",
+          "Ológbò",
+          "Àgùntàn",
+          "Ìjàpá"
+        ]
+      },
+      {
+        "id": "yo-k6c7-q20",
+        "type": "multiple-choice",
+        "question": "Màámi: \"O mọ ilé yìí bí ẹni mọ ẹsẹ̀!\" What does she mean?",
+        "questionFr": "Màámi : « O mọ ilé yìí bí ẹni mọ ẹsẹ̀ ! » Que veut-elle dire ?",
+        "correctAnswer": "You know this house very well",
+        "options": [
+          "You know this house very well",
+          "Your feet are dirty",
+          "You must leave",
+          "You are lost"
+        ],
+        "correctAnswerFr": "Tu connais très bien cette maison",
+        "optionsFr": [
+          "Tu connais très bien cette maison",
+          "Tes pieds sont sales",
+          "Tu dois partir",
+          "Tu es perdu"
+        ],
+        "explain": "\"Like someone knows their own feet\": very, very well.",
+        "explainFr": "« Comme on connaît ses propres pieds » : très, très bien.",
+        "talk": {
+          "who": "ada",
+          "line": "O mọ ilé yìí!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-6
   // <<< new course end
   // (old 'Basic Greetings', 'Please & Thank You', 'Apologies & Forgiveness', 'Welcome & Hospitality', 'Making Polite Requests'
   //  and 'Polite Speech Review' removed 12/11: the new stages 1-2 teach them; git history has them)
