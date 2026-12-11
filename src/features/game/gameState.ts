@@ -171,6 +171,15 @@ export const TITLES: Record<string, [string, string, string]> = {   // id: Igbo,
   okachamara: ['Ọkachamara Ahịa', 'Market expert', 'Expert du marché'],
   osinri: ['Osi Nri', 'Cook', 'Cuisinier'],
   okaokwu: ['Ọkà Okwu', 'Master speaker', 'Maître de la parole'],
+  // Yoruba (12/11): the test of section 1 of each stage gives the title named in its last question (native review)
+  yo_alejo: ['Àlejò', 'Visitor', 'Visiteur'],
+  yo_omoilu: ['Ọmọ Ìlú', 'Child of the town', 'Enfant de la ville'],
+  yo_omoatata: ['Ọmọ Àtàtà', 'Fine, well-raised child', 'Enfant bien élevé'],
+  yo_akekoo: ['Akẹ́kọ̀ọ́ Rere', 'Good student', 'Bon élève'],
+  yo_onisowo: ['Oníṣòwò', 'Trader', 'Commerçant'],
+  yo_omooja: ['Ọmọ Ọjà', 'Child of the market', 'Enfant du marché'],
+  yo_alase: ['Alásè', 'Cook', 'Cuisinier'],
+  yo_omooodua: ['Ọmọ Oòduà', 'Child of Odùduwà', "Enfant d'Odùduwà"],
 };
 /** What the elder says when giving the title (shown on the lesson-complete screen). */
 export const TITLE_LINE: Record<string, [string, string, string]> = {
@@ -181,9 +190,30 @@ export const TITLE_LINE: Record<string, [string, string, string]> = {
   okachamara: ['Ị bụ ọkachamara ahịa!', 'You are a market expert!', 'Tu es un expert du marché !'],
   osinri: ['Ị bụ ezigbo osi nri!', 'You are a real cook!', 'Tu es un vrai cuisinier !'],
   okaokwu: ['Ị bụ ọkà okwu Igbo!', 'You are a master of Igbo words!', 'Tu es un maître de la parole igbo !'],
+  yo_omoilu: ['Ọmọ Ìlú ni ọ́!', 'You are a child of the town!', 'Tu es un enfant de la ville !'],
+  yo_omoatata: ['Ọmọ àtàtà ni ọ́!', 'You are a fine child!', 'Tu es un enfant bien élevé !'],
+  yo_akekoo: ['Akẹ́kọ̀ọ́ rere ni ọ́!', 'You are a good student!', 'Tu es un bon élève !'],
+  yo_onisowo: ['Oníṣòwò ni ọ́!', 'You are a trader!', 'Tu es un commerçant !'],
+  yo_omooja: ['Ọmọ ọjà gidi ni ọ́!', 'You are a real child of the market!', 'Tu es un vrai enfant du marché !'],
+  yo_alase: ['Alásè ni ọ́!', 'You are a cook!', 'Tu es un cuisinier !'],
+  yo_omooodua: ['Ọmọ Oòduà ni ọ́!', 'You are a true child of the Yoruba!', 'Tu es un vrai enfant des Yoruba !'],
 };
-const TITLE_ORDER = ['okaokwu', 'osinri', 'okachamara', 'onyeahia', 'nwaakwukwo', 'ezigbonwa', 'nwaobodo'];             // highest first
-export const currentTitle = (g: GameState) => TITLE_ORDER.find(t => g.titles.includes(t)) ?? 'obia';
+/** Each language's titles, lowest first (index 0 = the title everyone starts with). */
+const LADDERS: Record<string, string[]> = {
+  igbo: ['obia', 'nwaobodo', 'ezigbonwa', 'nwaakwukwo', 'onyeahia', 'okachamara', 'osinri', 'okaokwu'],
+  yoruba: ['yo_alejo', 'yo_omoilu', 'yo_omoatata', 'yo_akekoo', 'yo_onisowo', 'yo_omooja', 'yo_alase', 'yo_omooodua'],
+};
+export const titleLadder = (lang?: string) => LADDERS[lang ?? ''] ?? LADDERS.igbo;
+export const currentTitle = (g: GameState, lang?: string) => {
+  const l = titleLadder(lang);
+  return [...l].reverse().find(t => g.titles.includes(t)) ?? l[0];
+};
+/** Titles given by a lesson itself (languages without a village cast): the test lesson of section 1 of each stage. */
+const LESSON_TITLES: Record<string, Record<string, string>> = {
+  yoruba: { 'yo-lesson-7': 'yo_omoilu', 'yo-k2a-7': 'yo_omoatata', 'yo-k3a-7': 'yo_akekoo', 'yo-k4a-7': 'yo_onisowo',
+            'yo-k5a-7': 'yo_omooja', 'yo-k6a-7': 'yo_alase', 'yo-k7a-7': 'yo_omooodua' },
+};
+export const lessonTitle = (lang: string, lessonId: string): string | undefined => LESSON_TITLES[lang]?.[lessonId];
 
 /** Open a finished lesson's chest once: returns the XP inside (0 if already opened). */
 export function openChest(lang: string, lessonId: string): number {

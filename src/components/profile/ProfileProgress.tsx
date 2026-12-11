@@ -7,9 +7,11 @@ import { useNavigate } from 'react-router-dom';
 import type { AfricanLanguage, UserProgress } from '../../types';
 import { getStagesForLanguage } from '../../data/lessons';
 import { IGBO_WORDS } from '../../data/igboWords';
-import { TITLES, currentTitle, setLearnerName, stars, useGame } from '../../features/game/gameState';
+import { TITLES, currentTitle, titleLadder, setLearnerName, stars, useGame } from '../../features/game/gameState';
 import { castFor, type CastStop } from '../../features/game/stageCast';
-import { AlbumSheet } from '../../features/game/GameSheets';
+import { AlbumSheet, ALBUM_NAME } from '../../features/game/GameSheets';
+import { packOf } from '../../features/langpack/langPack';
+import { wordsOf } from '../../data/langWords';
 import { Avatar } from '../../features/avatar/Avatar';
 import { useAvatar } from '../../features/avatar/avatarState';
 import { PractiseWords } from './PractiseWords';
@@ -22,8 +24,6 @@ interface Props {
   en: boolean;
   onContinue: () => void;
 }
-
-const TITLE_STEPS = ['obia', 'nwaobodo', 'ezigbonwa'];
 
 export function ProfileProgress({ languageId, languageName, progress, en, onContinue }: Props) {
   const game = useGame(languageId);
@@ -44,12 +44,14 @@ export function ProfileProgress({ languageId, languageName, progress, en, onCont
   for (let i = 0; castFor(languageId, i); i++)
     for (let sec = 0; castFor(languageId, i, sec); sec++) casts.push(castFor(languageId, i, sec)!);
   const hasVillage = casts.length > 0;
+  const pack = packOf(languageId);
+  const hasGame = hasVillage || !!pack;          // the word album, accuracy, practise words and titles (Yoruba too, 12/11)
 
   const friends = new Map<string, CastStop>();
   casts.flat().forEach(c => { if (c.kind === 'villager' && c.friend && !friends.has(c.friend)) friends.set(c.friend, c); });
   const chestTotal = casts.flat().filter(c => c.kind === 'chest').length;
 
-  const allWords = hasVillage ? Object.keys(IGBO_WORDS) : [];
+  const allWords = hasGame ? Object.keys(wordsOf(languageId)?.words ?? IGBO_WORDS) : [];
   const starCount = [1, 2, 3].map(n => allWords.filter(w => stars(game.words[w]) === n).length);
   const collected = starCount[0] + starCount[1] + starCount[2];
 
@@ -61,7 +63,7 @@ export function ProfileProgress({ languageId, languageName, progress, en, onCont
   const seen = Object.values(game.words).reduce((a, w) => a + w.seen, 0);
   const accuracy = seen ? Math.round((Object.values(game.words).reduce((a, w) => a + w.right, 0) / seen) * 100) : null;
 
-  const title = TITLES[currentTitle(game)];
+  const title = TITLES[currentTitle(game, languageId)];
   const saveName = () => { setLearnerName(languageId, draft); setEditing(false); };
   const stateOf = (i: number) => {
     const n = stages[i].lessons.filter(l => done.has(l.id)).length;
@@ -89,11 +91,11 @@ export function ProfileProgress({ languageId, languageName, progress, en, onCont
             </form>
           ) : (
             <button className="pp-name" onClick={() => { setDraft(game.name); setEditing(true); }}>
-              {hasVillage && <span className="pp-aha">Aha m bụ</span>}
+              {hasGame && <span className="pp-aha">{languageId === 'yoruba' ? 'Orúkọ mi ni' : 'Aha m bụ'}</span>}
               <b>{game.name || (en ? 'Add your name' : 'Ton prénom')}</b> <span className="pp-pen" aria-hidden="true">✏️</span>
             </button>
           )}
-          {hasVillage && (
+          {hasGame && (
             <span className="pp-title-chip" title={en ? title[1] : title[2]}>🏷️ {title[0]} <small>{en ? title[1] : title[2]}</small></span>
           )}
           <div className="pp-level">
@@ -109,7 +111,7 @@ export function ProfileProgress({ languageId, languageName, progress, en, onCont
         <div className="pp-tile pp-tile--fire"><b>🔥 {progress?.streak ?? 0}</b><small>{en ? 'day streak' : 'jours de suite'}</small></div>
         <div className="pp-tile pp-tile--xp"><b>⭐ {xp.toLocaleString()}</b><small>XP</small></div>
         <div className="pp-tile pp-tile--ls"><b>📚 {lessons}</b><small>{en ? 'lessons' : 'leçons'}</small></div>
-        {hasVillage
+        {hasGame
           ? <div className="pp-tile pp-tile--wd"><b>🎯 {accuracy === null ? '–' : `${accuracy}%`}</b><small>{en ? 'accuracy' : 'précision'}</small></div>
           : <div className="pp-tile pp-tile--wd"><b>❤️ {progress?.hearts ?? 5}</b><small>{en ? 'hearts' : 'cœurs'}</small></div>}
       </div>
@@ -154,14 +156,14 @@ export function ProfileProgress({ languageId, languageName, progress, en, onCont
         )}
       </section>
 
-      {hasVillage && (
+      {hasGame && (
         <>
           {/* ── words to practise (was the old analytics page's "areas for improvement") ── */}
           <PractiseWords languageId={languageId} game={game} en={en} />
 
           {/* ── word album ───────────────────────────────────── */}
           <button className="pp-card pp-album" onClick={() => setAlbum(true)}>
-            <h3 className="pp-h">{en ? 'Word album' : 'Album de mots'} <span className="pp-h-ig">Akwụkwọ Okwu</span></h3>
+            <h3 className="pp-h">{en ? 'Word album' : 'Album de mots'} <span className="pp-h-ig">{ALBUM_NAME[languageId] ?? 'Akwụkwọ Okwu'}</span></h3>
             <div className="pp-row">
               <b>{collected} / {allWords.length} {en ? 'words' : 'mots'}</b>
               <small className="pp-open">{en ? 'Open ›' : 'Ouvrir ›'}</small>
@@ -173,7 +175,7 @@ export function ProfileProgress({ languageId, languageName, progress, en, onCont
           </button>
 
           {/* ── friends ──────────────────────────────────────── */}
-          <section className="pp-card">
+          {hasVillage && <section className="pp-card">
             <h3 className="pp-h">{en ? 'Village friends' : 'Amis du village'}</h3>
             <div className="pp-friends">
               {[...friends.entries()].map(([id, c]) => {
@@ -187,14 +189,14 @@ export function ProfileProgress({ languageId, languageName, progress, en, onCont
                 );
               })}
             </div>
-          </section>
+          </section>}
 
           {/* ── titles ladder ────────────────────────────────── */}
           <section className="pp-card">
             <h3 className="pp-h">{en ? 'Titles' : 'Titres'}</h3>
             <div className="pp-titles">
-              {TITLE_STEPS.map(t => {
-                const got = t === 'obia' || game.titles.includes(t);
+              {titleLadder(languageId).map((t, ti) => {
+                const got = ti === 0 || game.titles.includes(t);
                 return (
                   <div key={t} className={`pp-tl${got ? ' pp-tl--got' : ''}`}>
                     <span aria-hidden="true">{got ? '🏷️' : '🔒'}</span>

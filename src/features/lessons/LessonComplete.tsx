@@ -8,6 +8,7 @@ import { Home } from 'lucide-react';
 import { wordsOf } from '../../data/langWords';
 import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
+import { packOf } from '../langpack/langPack';
 import { QUEST_TEXT, TITLE_LINE, TITLES, useGame } from '../game/gameState';
 import type { CastStop } from '../game/stageCast';
 import { sfxFanfare } from '../game/sfx';
@@ -62,7 +63,7 @@ export function LessonComplete({ interfaceLanguage, xpEarned, onContinue, onBack
   const perfect = recap ? recap.mistakes === 0 : false;
   const accuracy = recap && recap.questions ? Math.round((recap.questions / (recap.questions + recap.mistakes)) * 100) : 100;
   const tLine = recap?.title ? TITLE_LINE[recap.title] : undefined;
-  const thanks = tLine ? tLine[0] : host?.kind === 'chest' ? 'Meghee akpati!' : 'Daalụ!';
+  const thanks = tLine ? tLine[0] : host?.kind === 'chest' ? 'Meghee akpati!' : (packOf(languageId)?.thanks ?? 'Daalụ!');
   const thanksGloss = tLine ? (en ? tLine[1] : tLine[2])
     : host?.kind === 'chest' ? (en ? 'Open the chest! (on the village path)' : 'Ouvre le coffre ! (sur le chemin du village)')
     : (en ? 'Thank you!' : 'Merci !');

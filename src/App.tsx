@@ -15,7 +15,7 @@ import { PrivacyPage } from './components/legal/PrivacyPage';
 import { getLanguageById } from './data/languages';
 import { getStagesForLanguage } from './data/lessons';
 import type { LessonRecap } from './features/lessons/LessonComplete';
-import { recordLesson } from './features/game/gameState';
+import { recordLesson, lessonTitle } from './features/game/gameState';
 import { hostOf } from './features/game/stageCast';
 import { earnEgo, EGO } from './features/avatar/avatarState';
 import { CharacterCreator } from './features/avatar/CharacterCreator';
@@ -148,7 +148,7 @@ function LearnView({
     const secLessons = sec >= 0 ? stages[si].sections![sec].lessons : si >= 0 ? stages[si].lessons : [];
     const slot = secLessons.findIndex(l => l.id === activeLesson.id);
     const host = si >= 0 ? hostOf(language, si, Math.max(0, sec), slot) : undefined;
-    const res = recordLesson(language, activeLesson.id, mistakes, extra?.bestCombo ?? 0, host?.friend, host?.title);
+    const res = recordLesson(language, activeLesson.id, mistakes, extra?.bestCombo ?? 0, host?.friend, host?.title ?? lessonTitle(language, activeLesson.id));
     // ego (in-game money for the character, notes/avatar-creator.md): only from learning
     const firstTime = !(getCurrentProgress().completedLessons || []).includes(activeLesson.id);
     const ego = earnEgo((firstTime ? EGO.lesson : EGO.replay) + (mistakes === 0 ? EGO.perfect : 0) + (res.title ? EGO.title : 0), 'lesson');

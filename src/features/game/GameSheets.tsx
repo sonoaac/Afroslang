@@ -1,7 +1,11 @@
 // Daily quests + the word album (Akwụkwọ Okwu), shown as bottom sheets over the path (notes/game-design.md).
 import { useState } from 'react';
 import { createPortal } from 'react-dom';
-import { IGBO_WORDS } from '../../data/igboWords';
+import { IGBO_WORDS as IGBO_IG } from '../../data/igboWords';
+import { wordsOf } from '../../data/langWords';
+
+/** The word album's name in each language (native review). */
+export const ALBUM_NAME: Record<string, string> = { igbo: 'Akwụkwọ Okwu', yoruba: 'Ìwé Ọ̀rọ̀' };
 import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
 import { claimQuest, QUEST_TEXT, stars, useGame } from './gameState';
@@ -60,12 +64,13 @@ export function QuestsSheet({ languageId, en, streak, onClose, onBonusXp }: {
 
 export function AlbumSheet({ languageId, en, onClose }: { languageId: string; en: boolean; onClose: () => void }) {
   const g = useGame(languageId);
+  const IGBO_WORDS = wordsOf(languageId)?.words ?? IGBO_IG;
   const all = Object.keys(IGBO_WORDS);
   const got = all.filter(w => stars(g.words[w]) > 0)
     .sort((a, b) => stars(g.words[b]) - stars(g.words[a]) || a.localeCompare(b));
   const [show, setShow] = useState<string | null>(null);
   return (
-    <Sheet title="Akwụkwọ Okwu" onClose={onClose} en={en}>
+    <Sheet title={ALBUM_NAME[languageId] ?? 'Akwụkwọ Okwu'} onClose={onClose} en={en}>
       <p className="gs-sub">{en ? 'Your word album' : 'Ton album de mots'} · {got.length} / {all.length} {en ? 'words collected' : 'mots collectés'} · ★ {en ? 'right once' : 'juste 1 fois'} · ★★ 3× · ★★★ 7×</p>
       <div className="gs-bar gs-bar--big"><i style={{ width: `${(got.length / all.length) * 100}%` }} /></div>
       {got.length === 0 && <p className="gs-empty">{en ? 'Answer questions right to collect word cards.' : 'Réponds juste pour collectionner des cartes.'}</p>}

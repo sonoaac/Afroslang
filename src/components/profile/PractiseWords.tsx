@@ -4,12 +4,16 @@
 // Answers go through recordAnswer, the same as lesson answers, so stars go up as you practise.
 import { useMemo, useState } from 'react';
 import { IGBO_WORDS } from '../../data/igboWords';
+import { wordsOf } from '../../data/langWords';
+
+const listOf = (lang?: string) => wordsOf(lang)?.words ?? IGBO_WORDS;
 import { recordAnswer, stars, type GameState } from '../../features/game/gameState';
 
 const short = (m: string) => m.split(/[,(;]/)[0].trim();
 
 /** The weakest words: lowest share right first, then fewest right. Only words not yet at 3 stars. */
-export function weakWords(game: GameState, n = 4): string[] {
+export function weakWords(game: GameState, n = 4, lang?: string): string[] {
+  const IGBO_WORDS = listOf(lang);
   return Object.entries(game.words)
     .filter(([w, s]) => IGBO_WORDS[w] && s.seen > 0 && stars(s) < 3)
     .sort(([, a], [, b]) => a.right / a.seen - b.right / b.seen || a.right - b.right)
@@ -17,7 +21,8 @@ export function weakWords(game: GameState, n = 4): string[] {
     .map(([w]) => w);
 }
 
-function options(word: string, en: boolean): string[] {
+function options(word: string, en: boolean, lang?: string): string[] {
+  const IGBO_WORDS = listOf(lang);
   const right = short(en ? IGBO_WORDS[word].mean : IGBO_WORDS[word].meanFr);
   const pool = Object.entries(IGBO_WORDS)
     .map(([, v]) => short(en ? v.mean : v.meanFr))
@@ -28,12 +33,13 @@ function options(word: string, en: boolean): string[] {
 }
 
 export function PractiseWords({ languageId, game, en }: { languageId: string; game: GameState; en: boolean }) {
-  const weak = useMemo(() => weakWords(game), [game.words]);   // eslint-disable-line react-hooks/exhaustive-deps
+  const IGBO_WORDS = listOf(languageId);
+  const weak = useMemo(() => weakWords(game, 4, languageId), [game.words]);   // eslint-disable-line react-hooks/exhaustive-deps
   const [word, setWord] = useState<string | null>(null);
   const [opts, setOpts] = useState<string[]>([]);
   const [picked, setPicked] = useState<string | null>(null);
 
-  const start = (w: string) => { setWord(w); setOpts(options(w, en)); setPicked(null); };
+  const start = (w: string) => { setWord(w); setOpts(options(w, en, languageId)); setPicked(null); };
   const right = word ? short(en ? IGBO_WORDS[word].mean : IGBO_WORDS[word].meanFr) : '';
   const answer = (o: string) => {
     if (picked || !word) return;

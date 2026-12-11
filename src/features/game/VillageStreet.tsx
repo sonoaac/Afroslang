@@ -59,7 +59,7 @@ export function VillageStreet({ languageId, cast, lessons, isEnglish, isLessonCo
   }, []);
   const claimable = game.quests.filter(q => q.progress >= q.target && !q.claimed).length;
   const wordCount = Object.values(game.words).filter(w => stars(w) > 0).length;
-  const title = TITLES[currentTitle(game)];
+  const title = TITLES[currentTitle(game, 'igbo')];
 
   const tapStop = (stop: CastStop) => {
     sfxPop();
