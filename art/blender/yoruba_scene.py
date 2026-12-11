@@ -15,8 +15,6 @@
 # can't silently drop a Yoruba patch).
 import sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))
-argv = sys.argv[sys.argv.index('--') + 1:]
-scene, rest = argv[0], argv[1:]
 
 PATCHES = {
     'room': ('igbo_room.py', [
@@ -97,12 +95,21 @@ for r in range(4):
     ]),
 }
 
-script, patches = PATCHES[scene]
-path = os.path.join(HERE, script)
-src = open(path, encoding='utf-8').read()
-for old, new in patches:
-    if old not in src:
-        raise SystemExit(f'yoruba_scene: patch not found in {script}: {old[:70]!r}')
-    src = src.replace(old, new)
-sys.argv = ['blender', '--'] + rest
-exec(compile(src, path, 'exec'), {'__name__': '__main__', '__file__': path})
+def patched(scene):
+    """(path, text) of the Igbo scene script with the Yoruba patches for `scene` (also used by yoruba_kitchen_live.py)."""
+    script, patches = PATCHES[scene]
+    path = os.path.join(HERE, script)
+    src = open(path, encoding='utf-8').read()
+    for old, new in patches:
+        if old not in src:
+            raise SystemExit(f'yoruba_scene: patch not found in {script}: {old[:70]!r}')
+        src = src.replace(old, new)
+    return path, src
+
+
+if __name__ == '__main__':
+    argv = sys.argv[sys.argv.index('--') + 1:]
+    scene, rest = argv[0], argv[1:]
+    path, src = patched(scene)
+    sys.argv = ['blender', '--'] + rest
+    exec(compile(src, path, 'exec'), {'__name__': '__main__', '__file__': path})

@@ -8,7 +8,7 @@ import { makeNav, stepWalker, followCam, zOf, zoomFor, AV, NPC, type V, type Box
 import { layers } from '../avatar/avatarCatalog';
 import { useAvatar } from '../avatar/avatarState';
 import { sfxRight, sfxWrong, sfxPop } from '../game/sfx';
-import { dishById, INGREDIENTS, iconOf, type PotLook } from './dishes';
+import { dishById, ingredientsOf, iconOf as iconIn, cookKit, type PotLook } from './dishes';
 import './LiveRoom.css';
 
 interface RoomJson extends RoomBase {
@@ -17,12 +17,8 @@ interface RoomJson extends RoomBase {
 }
 const J = ROOM as unknown as RoomJson;
 const { scr, nearestFree, body, walkTo } = makeNav(J);
-const BASE = '/world/igbo/live';
-const NNE = '/world/igbo/talk/woman';
 type KProp = 'wood' | 'salt' | 'pepper' | 'yam' | 'plate';
 const KPROPS: KProp[] = ['wood', 'salt', 'pepper', 'yam', 'plate'];
-/** Igbo names for the "Mba!" line. Native review. */
-const NAME: Record<string, string> = { yam: 'ji', wood: 'nkụ', salt: 'nnu', pepper: 'ose', plate: 'efere', pot: 'ite', fire: 'ọkụ', table: 'tebụl', nne: 'Nne' };
 const SPOTS = ['yam', 'wood', 'salt', 'pepper', 'plate', 'pot', 'fire', 'table'];
 
 /** which tap the step needs now: a kitchen thing, a basket food ('ing:<id>'), the pot / fire, or Nne */
@@ -36,8 +32,10 @@ function want(goal: string, carry: string | null): string | null {
   return null;                                                    // 'cooked': just wait
 }
 
-export function LiveCook({ dishId, en, onDone }: { dishId: string; en: boolean; onDone: (bonusXp: number) => void }) {
-  const dish = dishById(dishId);
+export function LiveCook({ dishId, lang = 'igbo', en, onDone }: { dishId: string; lang?: string; en: boolean; onDone: (bonusXp: number) => void }) {
+  const dish = dishById(dishId, lang);
+  const kit = cookKit(lang), BASE = kit.base, NNE = kit.cook, NAME = kit.names, INGREDIENTS = ingredientsOf(lang);
+  const iconOf = (id: string) => iconIn(id, lang);
   const look = useAvatar().look;
   const meLayers = useMemo(() => layers(look), [look]);
   const [, redraw] = useReducer((x: number) => x + 1, 0);
@@ -68,7 +66,7 @@ export function LiveCook({ dishId, en, onDone }: { dishId: string; en: boolean; 
     const st = steps[s.step];
     setLastTip({ line: st.ig, t: T(st), tip: st.tip ? T(st.tip) : undefined });
     s.step += 1; sfxPop();
-    if (s.step >= steps.length) { if (s.missed === 0) sfxRight(1); setSay(en ? 'Daalụ! 😊' : 'Daalụ! 😊'); }
+    if (s.step >= steps.length) { if (s.missed === 0) sfxRight(1); setSay(`${kit.thanks} 😊`); }
     redraw();
   };
   // the waiting step cooks by itself (a few seconds of steam)
@@ -85,7 +83,7 @@ export function LiveCook({ dishId, en, onDone }: { dishId: string; en: boolean; 
     if (!started || !cur || s.busy || !need) return;
     if (k !== need) {
       s.missed += 1; sfxWrong(); setGlow(need);
-      setSay('Mba!'); return;
+      setSay(kit.no); return;
     }
     setGlow(null); setSay(null); s.busy = true;
     walkTo(s.me, where(k), () => {
@@ -143,7 +141,7 @@ export function LiveCook({ dishId, en, onDone }: { dishId: string; en: boolean; 
 
   return (
     <div className="lst lck">
-      <p className="lst-kicker">🍲 {en ? 'Cook with Nne · bonus' : 'Cuisine avec Nne · bonus'}</p>
+      <p className="lst-kicker">🍲 {en ? `Cook with ${kit.who} · bonus` : `Cuisine avec ${kit.who} · bonus`}</p>
       <h2 className="lst-line">{started ? (cur ? cur.ig : dish.ig) : `${dish.ig}`}</h2>
       <p className="lst-gloss">{!started ? T(dish) : cur ? `${s.step + 1} / ${steps.length} · ${cur.goal === 'cooked' ? (en ? 'Wait…' : 'Attends…') : (en ? 'Tap the thing, then where it goes.' : 'Touche la chose, puis où elle va.')}`
         : `${T(dish)} · ${en ? 'served' : 'servi'} ${T(dish.served)}`}</p>
@@ -152,7 +150,7 @@ export function LiveCook({ dishId, en, onDone }: { dishId: string; en: boolean; 
       )}
       <div ref={stage} className="lr-stage lst-stage">
         <div ref={world} className="lr-world" style={{ width: `${zoomFor(cam.current.w) * 100}%`, aspectRatio: `${J.w} / ${J.h}` }}>
-          <img className="lr-layer" src={`${BASE}/live.webp`} alt={en ? "Nne's kitchen seen from above" : "La cuisine de Nne vue d'en haut"} draggable={false} />
+          <img className="lr-layer" src={`${BASE}/live.webp`} alt={en ? `${kit.who}'s kitchen seen from above` : `La cuisine de ${kit.who} vue d'en haut`} draggable={false} />
           {s.fire && <><img className="lr-layer lr-fire" src={`${BASE}/live_fire.webp`} alt="" draggable={false} style={{ zIndex: zOf(2.05) }} />
             <span className="lr-glow" style={{ left: `${J.drops.fire[0]}%`, top: `${J.drops.fire[1]}%`, zIndex: zOf(2.06) }} /></>}
           {s.pot && <img className="lr-layer" src={`${BASE}/live_pot_${s.pot}.webp`} alt="" draggable={false} style={{ zIndex: potZ + 1 }} />}
@@ -166,7 +164,7 @@ export function LiveCook({ dishId, en, onDone }: { dishId: string; en: boolean; 
           {KPROPS.map(p => { const st = propStyle(p); return st && <img key={p} className="lr-layer lr-prop" src={`${BASE}/live_${p}.webp`} alt="" draggable={false} style={st} />; })}
           {held && <img className="lr-held" src={held} alt="" draggable={false} style={{ left: `${hand[0]}%`, top: `${hand[1]}%`, zIndex: meZ + 1, width: s.carry === 'dish' ? '7%' : '5.5%' }} />}
           {s.nneHas && <img className="lr-held" src={iconOf(dish.icon)} alt="" draggable={false} style={{ left: `${nneHand[0]}%`, top: `${nneHand[1]}%`, zIndex: nneZ + 1, width: '7%' }} />}
-          <img className="lr-person" src={`${NNE}${done ? '_cheer' : ''}.webp`} alt="Nne" draggable={false}
+          <img className="lr-person" src={`${NNE}${done ? '_cheer' : ''}.webp`} alt={kit.who} draggable={false}
             style={{ left: `${nne.left}%`, top: `${nne.top}%`, height: `${nne.h}%`, zIndex: nneZ, transform: 'scaleX(-1)' }} />
           <div className={`lr-me${s.me.walking ? ' is-walking' : ''}`} style={{ left: `${me.left}%`, top: `${me.top}%`, height: `${me.h}%`, width: `${me.wd}%`, zIndex: meZ }}>
             <div className="lr-me-in" style={{ transform: s.me.face < 0 ? 'scaleX(-1)' : undefined }}>{meLayers.map(src => <img key={src} src={src} alt="" draggable={false} />)}</div>
@@ -174,7 +172,7 @@ export function LiveCook({ dishId, en, onDone }: { dishId: string; en: boolean; 
           {started && SPOTS.map(k => { const b = J.items[k]?.box; if (!b) return null;
             return <button key={k} type="button" className={`lr-spot${glow === k ? ' is-glow' : ''}`} aria-label={NAME[k] ?? k} onClick={() => tap(k)}
               style={{ left: `${b.x0}%`, top: `${b.y0}%`, width: `${b.x1 - b.x0}%`, height: `${b.y1 - b.y0}%`, zIndex: 8000 }} />; })}
-          {started && <button type="button" className={`lr-spot${glow === 'nne' ? ' is-glow' : ''}`} aria-label="Nne" onClick={() => tap('nne')}
+          {started && <button type="button" className={`lr-spot${glow === 'nne' ? ' is-glow' : ''}`} aria-label={kit.who} onClick={() => tap('nne')}
             style={{ left: `${nne.left}%`, top: `${nne.top}%`, width: `${nne.wd}%`, height: `${nne.h}%`, zIndex: 8001 }} />}
           {glow && !glow.startsWith('ing:') && (() => { const b = glow === 'nne' ? null : J.items[glow]?.box;
             const at = b ? { left: `${(b.x0 + b.x1) / 2}%`, top: `${b.y0}%` } : { left: `${nne.x}%`, top: `${nne.top}%` };
@@ -183,7 +181,7 @@ export function LiveCook({ dishId, en, onDone }: { dishId: string; en: boolean; 
         </div>
       </div>
       {started && tray.length > 0 && !done && (
-        <div className="lck-tray" aria-label={en ? "Nne's basket" : 'Le panier de Nne'}>
+        <div className="lck-tray" aria-label={en ? `${kit.who}'s basket` : `Le panier de ${kit.who}`}>
           <span>🧺</span>
           {tray.map(id => (
             <button key={id} type="button" className={glow === `ing:${id}` ? 'is-glow' : ''} onClick={() => tap(`ing:${id}`)}>
@@ -196,7 +194,7 @@ export function LiveCook({ dishId, en, onDone }: { dishId: string; en: boolean; 
         <div className="lck-intro">
           <img src={iconOf(dish.icon)} alt="" />
           <p><b>{T(dish.from)}.</b> {T(dish.about)}</p>
-          <button type="button" className="lst-go" onClick={() => { setStarted(true); sfxPop(); }}>Ka anyị sie ya! <small>{en ? "(let's cook it)" : '(cuisinons-le)'}</small></button>
+          <button type="button" className="lst-go" onClick={() => { setStarted(true); sfxPop(); }}>{kit.go} <small>{en ? "(let's cook it)" : '(cuisinons-le)'}</small></button>
           <button type="button" className="lst-skip" onClick={() => onDone(0)}>{en ? 'Skip' : 'Passer'}</button>
         </div>
       ) : done ? (

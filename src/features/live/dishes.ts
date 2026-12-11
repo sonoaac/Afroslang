@@ -7,8 +7,11 @@
 //   method  the real-life recipe with everything a real cook would add (kept for a later recipe card)
 // Igbo food words from the ELIAS (Harvard) Igbo food lesson; all lines need native review.
 
+import { YO_DISHES, YO_INGREDIENTS } from './dishes_yo';
+
 export type Stall = 'veg' | 'grain' | 'oil';
-export type PotLook = 'broth' | 'oil' | 'egusi' | 'green' | 'red' | 'jollof' | 'cocoyam' | 'onugbu';
+export type PotLook = 'broth' | 'oil' | 'egusi' | 'green' | 'red' | 'jollof' | 'cocoyam' | 'onugbu'
+  | 'water' | 'ewedu' | 'efo' | 'beans' | 'moin' | 'wraps';   // Yoruba (yoruba_kitchen_live.py)
 type T = { en: string; fr: string };
 
 export interface Ingredient { id: string; ig: string; en: string; fr: string; stall: Stall; price: number; words: string[] }
@@ -173,6 +176,17 @@ export const DISHES: Dish[] = [
   },
 ];
 
-export const dishById = (id: string) => DISHES.find(d => d.id === id) ?? DISHES[0];
-
-export const iconOf = (id: string) => `/world/igbo/food/${id}.webp`;
+const DISHES_OF: Record<string, Dish[]> = { igbo: DISHES, yoruba: YO_DISHES };
+const INGREDIENTS_OF: Record<string, Record<string, Ingredient>> = { igbo: INGREDIENTS, yoruba: YO_INGREDIENTS };
+export const dishById = (id: string, lang = 'igbo') => { const l = DISHES_OF[lang] ?? DISHES; return l.find(d => d.id === id) ?? l[0]; };
+export const ingredientsOf = (lang = 'igbo') => INGREDIENTS_OF[lang] ?? INGREDIENTS;
+export const iconOf = (id: string, lang = 'igbo') => `/world/${DISHES_OF[lang] ? lang : 'igbo'}/food/${id}.webp`;
+/** whose kitchen: art, the cook, and the few words LiveCook says (native review) */
+export interface CookKit { base: string; cook: string; who: string; no: string; go: string; thanks: string; names: Record<string, string> }
+export const COOK_KIT: Record<string, CookKit> = {
+  igbo: { base: '/world/igbo/live', cook: '/world/igbo/talk/woman', who: 'Nne', no: 'Mba!', go: 'Ka anyị sie ya!', thanks: 'Daalụ!',
+    names: { yam: 'ji', wood: 'nkụ', salt: 'nnu', pepper: 'ose', plate: 'efere', pot: 'ite', fire: 'ọkụ', table: 'tebụl', nne: 'Nne' } },
+  yoruba: { base: '/world/yoruba/live', cook: '/world/yoruba/talk/maami', who: 'Màámi', no: 'Rárá!', go: 'Ẹ jẹ́ ká se é!', thanks: 'Ẹ ṣé!',
+    names: { yam: 'iṣu', wood: 'igi', salt: 'iyọ̀', pepper: 'ata', plate: 'àwo', pot: 'ìkòkò', fire: 'iná', table: 'tábìlì', nne: 'Màámi' } },
+};
+export const cookKit = (lang = 'igbo') => COOK_KIT[lang] ?? COOK_KIT.igbo;
