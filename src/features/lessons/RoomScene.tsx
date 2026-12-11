@@ -49,7 +49,8 @@ interface Props {
 
 export function RoomScene({ exercise, english, answered, correct, onPick }: Props) {
   const scene = exercise.scene!;
-  const BASE = `${useLangPack().art}/room`;
+  const pack = useLangPack();
+  const BASE = `${pack.art}/room`;
   const [door, setDoor] = useState<Door>(scene.start.door);
   const [lamp, setLamp] = useState(scene.start.lamp);
   const [busy, setBusy] = useState(false);
@@ -86,7 +87,7 @@ export function RoomScene({ exercise, english, answered, correct, onPick }: Prop
   const pose = !answered ? 'woman' : correct ? 'woman_cheer' : 'woman_oops';
   const target: Thing = sceneAction('door', scene.start, english) === (english ? exercise.correctAnswer : (exercise.correctAnswerFr ?? exercise.correctAnswer)) ? 'door' : 'lamp';
   const goal = after(target, scene.start);
-  const bubble = !answered ? scene.line : correct ? 'Daalụ!' : 'Mba!';
+  const bubble = !answered ? scene.line : correct ? pack.thanks : pack.no;
   const bubbleGloss = !answered ? '' : correct ? (english ? 'thank you' : 'merci') : (english ? 'no' : 'non');
 
   return (

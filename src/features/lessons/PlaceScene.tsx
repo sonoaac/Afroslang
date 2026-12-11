@@ -111,7 +111,7 @@ export function PlaceScene({ exercise, english, answered, correct, onPick }: Pro
 
   const who = kind === 'road' ? 'woman' : 'ugo';
   const pose = !answered ? who : correct ? `${who}_cheer` : `${who}_oops`;
-  const bubble = !answered ? place.line : correct ? (kind === 'road' ? 'Ee! Ọ dị mma!' : 'Daalụ!') : 'Mba!';
+  const bubble = !answered ? place.line : correct ? (kind === 'road' ? pack.yesGood : pack.thanks) : pack.no;
   const gloss = !answered ? '' : correct
     ? (kind === 'road' ? (english ? 'yes! good' : 'oui ! bien') : (english ? 'thank you' : 'merci'))
     : (english ? 'no' : 'non');

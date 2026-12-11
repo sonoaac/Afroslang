@@ -327,7 +327,7 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
       transitionDuration: `${carry === p && walking ? walkMs : 320}ms`,
     };
   };
-  const bubble = !answered ? act.line : correct ? 'Ọ dị mma!' : 'Mba!';
+  const bubble = !answered ? act.line : correct ? pack.good : pack.no;
   const gloss = !answered ? '' : correct ? (english ? 'well done' : 'bravo') : (english ? 'no' : 'non');
   const meLayers = useMemo(() => layers(look), [look]);
   const goalSpot = def.actions[goal].spot;

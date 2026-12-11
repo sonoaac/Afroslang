@@ -1,7 +1,7 @@
 import { Exercise, ToneEntry } from '../../types';
 import { CulturalFact } from '../../data/culturalFacts';
 import { getConversationScript } from './conversationScripts';
-import { breakdown } from '../../data/igboWords';
+import { wordsOf } from '../../data/langWords';
 import { VOICE_ON } from '../../utils/voiceSwitch';
 
 // ── Types ─────────────────────────────────────────────────────────────────────
@@ -246,7 +246,8 @@ export function buildEnrichedQueue(
 
     // Transform exercise types based on deterministic position
     // Igbo: only listen / flash the answer when it really is Igbo (not "Hello" or a say-it spelling like "n-DEH-woh")
-    const sayable = languageId !== 'igbo' || !!breakdown(ex.correctAnswer, true);
+    const W = wordsOf(languageId);
+    const sayable = !W || !!W.breakdown(ex.correctAnswer, true);
     if (VOICE_ON && ex.type === 'multiple-choice' && idx % 4 === 2 && sayable) {
       // Every 4th multiple-choice (positions 2, 6, 10…) → audio-match
       queue.push({ ...ex, type: 'audio-match' });

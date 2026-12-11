@@ -156,7 +156,7 @@ export function ActScene({ exercise, english, answered, correct, onPick }: Props
   const teacher = SCHOOL.teacher as Foot;
   const tH = teacher.h / 0.833;
   const pose = !answered ? 'woman' : correct ? 'woman_cheer' : 'woman_oops';
-  const bubble = !answered ? act.line : correct ? 'Ọ dị mma!' : 'Mba!';
+  const bubble = !answered ? act.line : correct ? pack.good : pack.no;
   const gloss = !answered ? '' : correct ? (english ? 'well done' : 'bravo') : (english ? 'no' : 'non');
   const goalBox: Box | null = answered && !correct ? (goal === 'stand' ? null : SCHOOL.spots[SPOT_OF[goal]]) : null;
   const meLayers = useMemo(() => layers(look), [look]);

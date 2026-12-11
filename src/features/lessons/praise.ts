@@ -5,7 +5,7 @@
 // own gloss so the learner picks up a new word on every answer.
 // NOTE: phrases need native review (like the rest of the Igbo world text).
 import type { Exercise } from '../../types';
-import { breakdown, igboPhrase, igboFor, type BrokenWord } from '../../data/igboWords';
+import { wordsOf, type BrokenWord, type LangWords } from '../../data/langWords';
 
 export interface Phrase { say: string; gloss: string; glossFr: string }
 
@@ -78,6 +78,7 @@ export const PRAISE: Record<string, Phrase[]> = {
 // Encouragement on a wrong answer ("try again"); languages without one fall back to English
 export const TRY_AGAIN: Record<string, Phrase> = {
   igbo: { say: 'Nwaa ọzọ!', gloss: 'try again', glossFr: 'essaie encore' },
+  yoruba: { say: 'Gbìyànjú lẹ́ẹ̀kan sí i!', gloss: 'try once more', glossFr: 'essaie encore une fois' },
   swahili: { say: 'Jaribu tena!', gloss: 'try again', glossFr: 'essaie encore' },
   hausa: { say: 'Sake gwadawa!', gloss: 'try again', glossFr: 'essaie encore' },
   zulu: { say: 'Zama futhi!', gloss: 'try again', glossFr: 'essaie encore' },
@@ -123,8 +124,10 @@ export interface GuideLine {
 
 const q2 = (s: string, en: boolean) => (en ? `"${s}"` : `« ${s} »`);
 
-/** Igbo only (for now): the phrase in the language that this exercise is about. */
-export function languageSide(ex: Exercise, answer: string, en: boolean): string | null {
+/** The phrase in the language that this exercise is about (languages with a word list: Igbo, Yoruba). */
+export function languageSide(ex: Exercise, answer: string, en: boolean, W: LangWords | null): string | null {
+  if (!W) return null;
+  const breakdown = W.breakdown;
   if (ex.scene && breakdown(ex.scene.line, en)) return ex.scene.line;
   if (ex.place && breakdown(ex.place.line, en)) return ex.place.line;
   if (ex.act && breakdown(ex.act.line, en)) return ex.act.line;
@@ -136,18 +139,19 @@ export function languageSide(ex: Exercise, answer: string, en: boolean): string 
 }
 
 /** "You picked X: X means Y" for a wrong choice, or null when we can't say for sure. */
-function pickedLine(picked: string, answer: string, en: boolean): string | undefined {
+function pickedLine(picked: string, answer: string, en: boolean, W: LangWords): string | undefined {
+  const breakdown = W.breakdown;
   const p = picked.trim();
   if (!p || p.toLowerCase() === answer.trim().toLowerCase()) return undefined;
-  const ph = igboPhrase(p);
+  const ph = W.phrase(p);
   if (ph) return en ? `You picked ${q2(p, en)}: that means ${q2(ph.mean, en)}.` : `Tu as choisi ${q2(p, en)} : ça veut dire ${q2(ph.meanFr, en)}.`;
   const bw = breakdown(p, en);
   if (bw) {
     const parts = bw.map(w => `${w.word} = ${w.mean}`).join(', ');
     return en ? `You picked ${q2(p, en)}: ${parts}.` : `Tu as choisi ${q2(p, en)} : ${parts}.`;
   }
-  const ig = en ? igboFor(p) : undefined;
-  if (ig) return `${q2(p, en)} would be ${q2((ig.charAt(0).toUpperCase() + ig.slice(1)).replace(/\bigbo\b/g, 'Igbo'), en)} in Igbo.`;
+  const ig = en ? W.forEnglish(p) : undefined;
+  if (ig) return `${q2(p, en)} would be ${q2((ig.charAt(0).toUpperCase() + ig.slice(1)).replace(/\bigbo\b/g, 'Igbo'), en)} in ${W.name}.`;
   return undefined;
 }
 
@@ -155,15 +159,16 @@ function pickedLine(picked: string, answer: string, en: boolean): string | undef
 export function guideLine(languageId: string, ex: Exercise, correct: boolean, answer: string, en: boolean, seed: number, picked = ''): GuideLine {
   const meaning = meaningLine(ex, answer, en);
   const extra: Partial<GuideLine> = {};
-  if (languageId === 'igbo') {
-    const side = languageSide(ex, answer, en);
+  const W = wordsOf(languageId);
+  if (W) {
+    const side = languageSide(ex, answer, en, W);
     if (side) {
-      extra.words = breakdown(side, en) ?? undefined;
+      extra.words = W.breakdown(side, en) ?? undefined;
       extra.wordsOf = side;
-      const ph = igboPhrase(side);
+      const ph = W.phrase(side);
       if (ph?.lit && (extra.words?.length ?? 0) > 1) extra.lit = en ? ph.lit : (ph.litFr ?? ph.lit);
     }
-    if (!correct) extra.picked = pickedLine(picked, answer, en);
+    if (!correct) extra.picked = pickedLine(picked, answer, en, W);
   }
   if (correct) {
     const p = pick(PRAISE[languageId] ?? [{ say: en ? 'Great job!' : 'Bravo !', gloss: '', glossFr: '' }], seed);

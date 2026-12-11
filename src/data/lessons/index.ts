@@ -13,7 +13,7 @@ import { chichewaLessons } from './chichewa';
 import { wolofLessons } from './wolof';
 import { twiLessons } from './twi';
 import { amharicLessons } from './amharic';
-import { getWorld } from '../../features/world/worlds';
+import { stagePlace } from '../../features/world/worlds';
 import type { AfricanLanguage, Exercise, Lesson, Section, Stage } from '../../types';
 
 const STAGE_TEMPLATES: Array<Pick<Stage, 'title' | 'titleFr' | 'color'>> = [
@@ -263,7 +263,7 @@ function createSevenStageCurriculum(languageId: AfricanLanguage): Stage[] {
 
     // a language with a village names each stage after its place (Igbo: Ama Obodo, Obi, ... Iri Ji)
     // and splits it into sections (Village Square: greetings & introductions, greetings through the day, ...)
-    const place = getWorld(languageId)?.places.find(p => p.stageIndex === stageIndex);
+    const place = stagePlace(languageId, stageIndex);
     const names = place?.sections?.length ? place.sections : [{ title: template.title, titleFr: template.titleFr }];
     const tagged = sectionRaw.filter((l: any) => l.stage === stageIndex + 1);
     const count = Math.max(names.length, ...tagged.map((l: any) => l.section as number));

@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 import { moneyWord } from '../live/oneWorld';
 import { InterfaceLanguage } from '../../types';
 import { Home } from 'lucide-react';
-import { IGBO_WORDS } from '../../data/igboWords';
+import { wordsOf } from '../../data/langWords';
 import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
 import { QUEST_TEXT, TITLE_LINE, TITLES, useGame } from '../game/gameState';
@@ -39,6 +39,7 @@ interface LessonCompleteProps {
 export function LessonComplete({ interfaceLanguage, xpEarned, onContinue, onBackToLanguageSelect, languageId, recap }: LessonCompleteProps) {
   const en = interfaceLanguage === 'en';
   const game = useGame(languageId);
+  const WORDS = wordsOf(languageId)?.words ?? {};
   const me = useAvatar();
   const navigate = useNavigate();
   const [xp, setXp] = useState(0);
@@ -120,8 +121,8 @@ export function LessonComplete({ interfaceLanguage, xpEarned, onContinue, onBack
           {recap && recap.newWords.length > 0 && (
             <div className="lc-words">
               {recap.newWords.slice(0, 12).map((w, i) => (
-                <button key={w} style={{ animationDelay: `${0.3 + i * 0.08}s` }} onClick={() => speakIgbo(w, IGBO_WORDS[w]?.say)}>
-                  <b>{w}</b><small>{IGBO_WORDS[w] ? (en ? IGBO_WORDS[w].mean : IGBO_WORDS[w].meanFr).split(/[,(]/)[0] : ''}</small>
+                <button key={w} style={{ animationDelay: `${0.3 + i * 0.08}s` }} onClick={() => speakIgbo(w, WORDS[w]?.say)}>
+                  <b>{w}</b><small>{WORDS[w] ? (en ? WORDS[w].mean : WORDS[w].meanFr).split(/[,(]/)[0] : ''}</small>
                 </button>
               ))}
             </div>

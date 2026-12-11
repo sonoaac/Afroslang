@@ -59,7 +59,7 @@ export function TalkCard({ exercise, english, answered, correct, answer }: Props
       : talk.wave && frame < 8 ? (frame % 2 ? '_waveB' : '_waveA') : '';
   const name = nameFrom(answer, exercise.acceptPrefix);
   const line = answered
-    ? (correct ? (talk.reply ?? '').replace('{name}', name || '') : 'Mba…')
+    ? (correct ? (talk.reply ?? '').replace('{name}', name || '') : pack.no.replace('!', '…'))
     : talk.line;
 
   return (

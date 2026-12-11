@@ -29,7 +29,7 @@ import './LessonPremium.css';
 import { recordAnswer, setLearnerName } from '../game/gameState';
 import { sfxCombo, sfxRight, sfxWrong } from '../game/sfx';
 import { languageSide } from './praise';
-import { breakdown, igboKey } from '../../data/igboWords';
+import { wordsOf } from '../../data/langWords';
 
 // ── Phase type ────────────────────────────────────────────────────────────────
 
@@ -178,8 +178,9 @@ export function LessonScreen({
     setBestCombo(b => Math.max(b, next));
     if (correct && next > 0 && next % 5 === 0) { setComboXp(x => x + 3); setComboPop(next); sfxCombo(); }
     else if (correct) sfxRight(next); else sfxWrong();
-    const side = languageId === 'igbo' ? languageSide(ex, answerText, true) : null;
-    const words = side ? (breakdown(side, true) ?? []).map(w => igboKey(w.word)) : [];
+    const W = wordsOf(languageId);
+    const side = W ? languageSide(ex, answerText, true, W) : null;
+    const words = side && W ? (W.breakdown(side, true) ?? []).map(w => W.key(w.word)) : [];
     const added = recordAnswer(languageId, correct, words, next);
     newWordsRef.current.push(...added.filter(w => !newWordsRef.current.includes(w)));
   };

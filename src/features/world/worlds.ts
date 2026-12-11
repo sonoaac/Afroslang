@@ -140,6 +140,35 @@ const WORLDS: Record<string, WorldDef> = {
   igbo: withArt(IGBO_WORLD, igboArt as WorldArt),
 };
 
+/** A language whose course is being built to the Igbo blueprint but has no village map yet (12/11): its stages still
+ *  take their place names and sections from here. Yoruba: notes/yoruba-plan.md. Names need native review. */
+type StagePlace = Pick<PlaceDef, 'stageIndex' | 'localName' | 'name' | 'nameFr' | 'sections'>;
+const S = (title: string, titleFr: string) => ({ title, titleFr });
+const STAGE_PLANS: Record<string, StagePlace[]> = {
+  yoruba: [
+    { stageIndex: 0, localName: 'Gbàgede ìlú', name: 'Town Square', nameFr: 'Place de la ville',
+      sections: [S('Greetings & Introductions', 'Salutations et présentations'), S('Greetings through the day', 'Les salutations de la journée'), S('Respect: ẹ and ìwọ', 'Le respect : ẹ et ìwọ')] },
+    { stageIndex: 1, localName: 'Ààfin Ọba', name: "The King's Palace", nameFr: 'Le palais du roi',
+      sections: [S('At the palace', 'Au palais'), S('Questions and answers', 'Questions et réponses'), S('Òwe: proverbs', 'Òwe : les proverbes')] },
+    { stageIndex: 2, localName: 'Ilé-ìwé àti ìsọ̀ oúnjẹ', name: 'School and Food Stall', nameFr: 'École et étal de nourriture',
+      sections: [S('School, food and counting', 'École, nourriture et nombres'), S('In the classroom', 'En classe'), S('Numbers 11-20 and age', 'Les nombres de 11 à 20 et l\'âge')] },
+    { stageIndex: 3, localName: 'Ṣọ́ọ̀bù', name: 'Corner Shop', nameFr: 'La boutique',
+      sections: [S('Buying, colours and prices', 'Acheter, couleurs et prix'), S('I want, I have', 'Je veux, j\'ai'), S('Describing things', 'Décrire les choses')] },
+    { stageIndex: 4, localName: 'Ọjà', name: 'The Market', nameFr: 'Le marché',
+      sections: [S('Cloth, market days and the body', 'Tissus, jours de marché et le corps'), S('Health', 'La santé'), S('Getting around', 'Se déplacer')] },
+    { stageIndex: 5, localName: 'Ilé ìdáná Màámi', name: "Màámi's Kitchen", nameFr: 'La cuisine de Màámi',
+      sections: [S('Cooking and Yoruba food', 'Cuisine et plats yoruba'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
+    { stageIndex: 6, localName: 'Ọdún Egúngún', name: 'The Egúngún Festival', nameFr: 'La fête Egúngún',
+      sections: [S('Drums, masquerades and wishes', 'Tambours, mascarades et vœux'), S('Yoruba names and oríkì', 'Prénoms yoruba et oríkì'), S('Àlọ́: folk tales', 'Àlọ́ : les contes')] },
+  ],
+};
+
+/** The place (name + sections) of a stage: from the village map, or from the stage plan. */
+export function stagePlace(languageId: string | undefined, stageIndex: number): StagePlace | null {
+  return getWorld(languageId)?.places.find(p => p.stageIndex === stageIndex)
+    ?? (languageId ? STAGE_PLANS[languageId]?.find(p => p.stageIndex === stageIndex) : undefined) ?? null;
+}
+
 export function getWorld(languageId?: string): WorldDef | null {
   return (languageId && WORLDS[languageId]) || null;
 }

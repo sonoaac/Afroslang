@@ -1,0 +1,63 @@
+# Yoruba versions of the Igbo lesson scenes (12/11, notes/yoruba-plan.md). Same layout + camera as the Igbo script,
+# so every tap box / walk spot in the JSON stays valid; only the look changes (materials, decoration, buildings).
+#
+#   blender -b -P art/blender/yoruba_scene.py -- <scene> <the Igbo script's own args ...>
+#     room  -> igbo_room.py  : Bísí's room: pale blue plaster, àdìrẹ indigo cloth on the bed, a woven ẹní mat
+#     obi   -> igbo_obi.py   : the Ààfin (palace) veranda: red laterite wall, zinc roof instead of thatch, no uli
+#                              painting, carved veranda posts (opó) with figure heads, beaded cushion on the chief's chair
+#
+# A patch = (old text, new text); every old text must be found, or the run stops (so a change in the Igbo script
+# can't silently drop a Yoruba patch).
+import sys, os
+HERE = os.path.dirname(os.path.abspath(__file__))
+argv = sys.argv[sys.argv.index('--') + 1:]
+scene, rest = argv[0], argv[1:]
+
+PATCHES = {
+    'room': ('igbo_room.py', [
+        ("WALL = mat('Wall', '#e9c9a0', rough=0.9)", "WALL = mat('Wall', '#cfe0dc', rough=0.9)"),
+        ("WALL2 = mat('WallLow', '#b9784e', rough=0.9)", "WALL2 = mat('WallLow', '#5f8f8a', rough=0.9)"),
+        ("AKWETE = stripes('Akwete', ['#6e1430', '#d9a520', '#1f5f3a', '#d9a520'], scale=7)",
+         "AKWETE = stripes('Adire', ['#1d2f6b', '#8fa6d6', '#1d2f6b', '#2c4590', '#8fa6d6'], scale=9)"),
+        ("RUG = stripes('Rug', ['#b3121f', '#f1d27a', '#2b3a6b', '#f1d27a'], scale=1.2)",
+         "RUG = stripes('Eni', ['#d8b86a', '#b3121f', '#d8b86a', '#1f6b4a', '#d8b86a'], scale=2.4)"),
+    ]),
+    'obi': ('igbo_obi.py', [
+        ("MUD = noisy('ObiMud', '#b8683a', '#a65a30', scale=9, detail=3, rough=0.95)",
+         "MUD = noisy('PalaceWall', '#b2502c', '#9c4426', scale=9, detail=3, rough=0.95)"),
+        ("MUDL = noisy('ObiMudLight', '#d9a06a', '#cf9560', scale=9, detail=3, rough=0.95)",
+         "MUDL = noisy('PalacePlinth', '#e6dccb', '#d8ccb6', scale=9, detail=3, rough=0.95)"),
+        ("THATCH = noisy('Thatch', '#c9a35a', '#a8823f', scale=60, detail=6, rough=1.0)",
+         "THATCH = stripes('Zinc', ['#b4bbc0', '#80888e', '#b4bbc0', '#9aa2a8'], scale=46)"),
+        ("THATCHD = noisy('ThatchDark', '#8f6b30', '#7a5826', scale=60, detail=6, rough=1.0)",
+         "THATCHD = mat('ZincEdge', '#6f777d', 0.4, metal=0.7)"),
+        ("    if abs(k * 0.62 - DOORX) < 0.7: continue", "    continue"),
+        ("box((0, 2.97, 1.42), (W, 0.02, 0.05), ULI, bevel=0, name='UliLine')",
+         "box((0, 2.97, 0.42), (W, 0.02, 0.05), mat('WhiteBand', '#efe7d8', 0.9), bevel=0, name='Band')"),
+        ("""for x in (-3.6, 3.6):
+    cyl((x, 1.55, 1.15), 0.08, 2.3, WOODD, verts=10, name='Post')""",
+         """for x in (-3.05, 3.05):                                                  # carved veranda posts (opó) with stacked figures
+    cyl((x, 1.55, 1.15), 0.1, 2.3, WOODD, verts=12, name='Post')
+    for z in (0.55, 1.15, 1.75):
+        ball((x, 1.47, z + 0.2), (0.09, 0.08, 0.11), WOOD, name='PostHead')
+        cyl((x, 1.5, z), 0.13, 0.12, WOOD, verts=12, name='PostRing')"""),
+        ("for k in range(4):\n    box((CHX - 0.24 + k * 0.16, CHY + 0.235, 1.2), (0.05, 0.01, 0.3), ULI, bevel=0, name='ChairCarve')",
+         "box((CHX, CHY, 0.5), (0.62, 0.52, 0.06), stripes('Beads', ['#c43c28', '#d9a520', '#1d2f6b', '#f1ebdd'], scale=18), name='BeadCushion')"),
+        ("box((DOORX, 2.97, 0.95), (0.95, 0.04, 1.9), DARK, bevel=0, name='Doorway')",
+         """box((DOORX, 2.97, 0.95), (0.95, 0.04, 1.9), WOODD, bevel=0, name='Doorway')    # carved palace door (ìlẹ̀kùn)
+for r in range(4):
+    for c in (-1, 1):
+        box((DOORX + c * 0.21, 2.94, 0.3 + r * 0.45), (0.32, 0.03, 0.34), WOOD, bevel=0.01, name='DoorPanel')
+        ball((DOORX + c * 0.21, 2.92, 0.3 + r * 0.45), (0.07, 0.03, 0.09), WOODD, name='DoorFigure')"""),
+    ]),
+}
+
+script, patches = PATCHES[scene]
+path = os.path.join(HERE, script)
+src = open(path, encoding='utf-8').read()
+for old, new in patches:
+    if old not in src:
+        raise SystemExit(f'yoruba_scene: patch not found in {script}: {old[:70]!r}')
+    src = src.replace(old, new)
+sys.argv = ['blender', '--'] + rest
+exec(compile(src, path, 'exec'), {'__name__': '__main__', '__file__': path})
