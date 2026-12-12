@@ -1,6 +1,7 @@
 // One word list per language with a full course (12/11): the word cards, "you picked X", the album and
 // `npm run check:language` ask here instead of importing igboWords / yorubaWords directly.
 import { IGBO_WORDS, IGBO_PHRASES, IGBO_ALSO, breakdown as igboBreakdown, igboPhrase, igboFor, igboKey } from './igboWords';
+import { HAUSA_WORDS, HAUSA_PHRASES, HAUSA_ALSO, hausaBreakdown, hausaPhrase, hausaFor, hausaKey } from './hausaWords';
 import { YORUBA_WORDS, YORUBA_PHRASES, YORUBA_ALSO, yorubaBreakdown, yorubaPhrase, yorubaFor, yorubaKey } from './yorubaWords';
 
 export interface Word { mean: string; meanFr: string; say: string }
@@ -27,6 +28,8 @@ const LISTS: Record<string, LangWords> = {
           phrase: igboPhrase, forEnglish: igboFor, key: igboKey, letters: /[ịọụṅ]/i },
   yoruba: { id: 'yoruba', name: 'Yoruba', words: YORUBA_WORDS, phrases: YORUBA_PHRASES, also: YORUBA_ALSO, breakdown: yorubaBreakdown,
             phrase: yorubaPhrase, forEnglish: yorubaFor, key: yorubaKey, letters: /[ẹọṣàáèéìíòóùúńǹ̀́]/i },
+  hausa: { id: 'hausa', name: 'Hausa', words: HAUSA_WORDS, phrases: HAUSA_PHRASES, also: HAUSA_ALSO, breakdown: hausaBreakdown,
+           phrase: hausaPhrase, forEnglish: hausaFor, key: hausaKey, letters: /[ɓɗƙƴ]/i },
 };
 
 export const wordsOf = (lang?: string | null): LangWords | null => (lang ? LISTS[lang] ?? null : null);

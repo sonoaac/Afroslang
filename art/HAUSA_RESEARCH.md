@@ -1,0 +1,38 @@
+# Hausa research notes (12/11, for notes/hausa-plan.md). Every line still needs a native speaker's review.
+
+## Spelling
+Standard Boko (Latin): hooked ɓ ɗ ƙ and ƴ (written 'y in Nigeria), ' = glottal stop (a'a). Everyday writing marks
+neither tone nor vowel length; the course follows that. Say-it guides: CAPS = the stressed / high syllable.
+Masculine / feminine "you": kai / ke (kana / kina, sunanka / sunanki); plural ku. Taught from stage 1.
+
+## Greetings (sources: Wisc LCTL Hausa greetings, Peace Corps Niger lessons, Wikivoyage phrasebook, Omniglot)
+- Sannu = hello (any time; also "sorry / well done" to someone working or hurt). Reply: Yauwa, sannu.
+- Ina kwana? = good morning ("how did you sleep?"), until about noon. Reply: Lafiya lau (fine, in health).
+- Ina wuni? = good afternoon ("how is the day?"). Barka da yamma = good evening. Barka da safe / da rana also heard.
+- Kana lafiya? (to a man) / Kina lafiya? (to a woman) = are you well? -> Lafiya lau / Lafiya ƙalau (very well).
+- Yaya gajiya? = how is the tiredness? -> Ba gajiya (no tiredness). Yaya aiki? -> Aiki da godiya (work, with thanks).
+- Ina gida? / Yaya iyali? = how is home / the family? -> Lafiya lau.
+- Sai da safe = good night (until morning). Sai gobe = see you tomorrow. Sai an jima = see you later.
+- Na gode = thank you. Don Allah = please. Yi haƙuri = sorry, be patient. Ba komai = no problem.
+- Barka da zuwa / Maraba = welcome. Sunana ... = my name is ... Yaya sunanka / sunanki? = what's your name?
+- Spellings differ by region (lafiya / lahiya in Niger).
+
+## Respect
+Children greet elders squatting (boys) or kneeling (girls), eyes lowered, voice low; an elder is greeted first and
+asked after the family. Kunya (modesty, restraint) is a core value. Elders: Malam (sir, teacher), Malama, Baba, Inna,
+Hajiya. Greeting a group or an elder warmly: Sannunku, Ina kwananku.
+Sources: Bradley Univ. anthropology "Nigerian greetings" (citing Schleicher 1997), Five Colleges LangMedia Nigeria.
+
+## Numbers
+ɗaya biyu uku huɗu biyar shida bakwai takwas tara goma; 11-19 = goma sha ɗaya ... goma sha tara; 20 ashirin,
+30 talatin, 40 arba'in, 50 hamsin, 60 sittin, 70 saba'in, 80 tamanin, 90 casa'in, 100 ɗari.
+
+## Setting (art)
+Kano / Zaria / Katsina: mud (laterite) courtyard compounds entered through a zaure (entrance hall), flat roofs with
+zanko horns on the corners, plain outside, decorated inside; crenellated city walls with gates; the Emir's palace
+(Gidan Rumfa in Kano). Sources: Wikipedia Hausa architecture, The History of Art "Hausa".
+
+## Food (stage 6)
+Tuwo shinkafa (soft rice swallow) with miyan kuka (baobab leaf soup with daddawa); miyan taushe (pumpkin soup, with
+masa or tuwo); kosai (peeled-bean fritters, breakfast with koko); masa (rice cakes). Sources: Wikipedia Hausa cuisine,
+Wikibooks Miyan Kuka / Miyan Taushe, EatWellAbi tuwo shinkafa.

@@ -2,172 +2,8605 @@ import { Lesson } from '../../types';
 
 type RawLesson = Omit<Lesson, 'stageId' | 'lessonNumber'> & { level?: number };
 
-export const hausaLessons: RawLesson[] = [
-  // STAGE 1 - MISSION 1: GREETINGS (20 questions, 10 will be randomly selected)
+export const hausaLessons: Array<RawLesson | Lesson> = [
+  // >>> new course (art/lessons/hausa_*.py): stage blocks in order
+  // >>> stage-1 (art/lessons/hausa_stage1.py)
   {
-    id: 'ha-vocab-1',
-    type: 'vocabulary',
-    title: 'Basic Greetings',
-    titleFr: 'Salutations de base',
-    level: 1,
-    xpReward: 10,
-    exercises: [
+    "id": "ha-lesson-1",
+    "stageId": "hausa-stage-1",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Sannu! Meet Musa and Amina",
+    "titleFr": "Sannu ! Rencontre Musa et Amina",
+    "xpReward": 15,
+    "exercises": [
       {
-        id: 'ha-v1',
-        type: 'multiple-choice',
-        question: 'How do you say "Hello" in Hausa?',
-        questionFr: 'Comment dit-on "Bonjour" en Hausa?',
-        correctAnswer: 'Sannu',
-        options: ['Sannu', 'Nagode', 'Sai anjima', 'Yauwa']
+        "id": "ha-l1-q1",
+        "type": "multiple-choice",
+        "question": "Musa waves at you. What is he saying?",
+        "questionFr": "Musa te fait signe. Que dit-il ?",
+        "correctAnswer": "Hello",
+        "options": [
+          "Hello",
+          "Goodbye",
+          "Thank you",
+          "Please"
+        ],
+        "correctAnswerFr": "Bonjour",
+        "optionsFr": [
+          "Bonjour",
+          "Au revoir",
+          "Merci",
+          "S'il te plaît"
+        ],
+        "explain": "\"Sannu!\" = hello! The answer is \"Yauwa, sannu!\" (yes, hello to you too).",
+        "explainFr": "« Sannu ! » = bonjour ! On répond « Yauwa, sannu ! » (oui, bonjour à toi aussi).",
+        "talk": {
+          "who": "ugo",
+          "line": "Sannu!",
+          "wave": true,
+          "reply": "Yauwa, sannu!"
+        }
       },
       {
-        id: 'ha-v2',
-        type: 'multiple-choice',
-        question: 'What does "Sannu" mean?',
-        questionFr: 'Que signifie "Sannu"?',
-        correctAnswer: 'Hello',
-        options: ['Hello', 'Goodbye', 'Thank you', 'Please']
+        "id": "ha-l1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sannu\" mean?",
+        "questionFr": "Que veut dire « Sannu » ?",
+        "correctAnswer": "Hello",
+        "options": [
+          "Hello",
+          "Goodbye",
+          "What is your name?",
+          "Name"
+        ],
+        "correctAnswerFr": "Bonjour",
+        "optionsFr": [
+          "Bonjour",
+          "Au revoir",
+          "Comment tu t'appelles ?",
+          "Nom"
+        ],
+        "explain": "\"Sannu\" = hello, at any time of day. To someone busy or hurt it also means \"well done\" or \"sorry\".",
+        "explainFr": "« Sannu » = bonjour, à toute heure. À quelqu'un d'occupé ou blessé, il veut aussi dire « bravo » ou « désolé »."
       },
       {
-        id: 'ha-v3',
-        type: 'type-answer',
-        question: 'Type the Hausa word for "Goodbye"',
-        questionFr: 'Tapez le mot Hausa pour "Au revoir"',
-        correctAnswer: 'Sai anjima'
+        "id": "ha-l1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ina lafiya?\" mean?",
+        "questionFr": "Que veut dire « Ina lafiya? » ?",
+        "correctAnswer": "How are you?",
+        "options": [
+          "How are you?",
+          "I am fine",
+          "Hello",
+          "Goodbye"
+        ],
+        "correctAnswerFr": "Comment ça va ?",
+        "optionsFr": [
+          "Comment ça va ?",
+          "Ça va bien",
+          "Bonjour",
+          "Au revoir"
+        ],
+        "explain": "\"Ina lafiya?\" = how is your health? It fits anyone, man or woman.",
+        "explainFr": "« Ina lafiya ? » = comment va ta santé ? Ça convient à tout le monde, homme ou femme."
       },
       {
-        id: 'ha-v4',
-        type: 'multiple-choice',
-        question: 'What is "Good morning" in Hausa?',
-        questionFr: 'Comment dit-on "Bonjour" (matin) en Hausa?',
-        correctAnswer: 'Ina kwana',
-        options: ['Ina kwana', 'Ina yini', 'Barka da rana', 'Sannu']
+        "id": "ha-l1-q4",
+        "type": "multiple-choice",
+        "question": "Amina asks you something. What does she want to know?",
+        "questionFr": "Amina te demande quelque chose. Que veut-elle savoir ?",
+        "correctAnswer": "How you are",
+        "options": [
+          "How you are",
+          "Your name",
+          "Where you live",
+          "Your age"
+        ],
+        "correctAnswerFr": "Comment tu vas",
+        "optionsFr": [
+          "Comment tu vas",
+          "Ton nom",
+          "Où tu habites",
+          "Ton âge"
+        ],
+        "explain": "\"Ina lafiya?\" = how are you? (how is your health?)",
+        "explainFr": "« Ina lafiya ? » = comment ça va ?",
+        "talk": {
+          "who": "ada",
+          "line": "Ina lafiya?",
+          "reply": "Lafiya lau!"
+        }
       },
       {
-        id: 'ha-v5',
-        type: 'multiple-choice',
-        question: '"Ina kwana" means:',
-        questionFr: '"Ina kwana" signifie:',
-        correctAnswer: 'Good morning',
-        options: ['Good morning', 'Good afternoon', 'Good evening', 'Hello']
+        "id": "ha-l1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Lafiya lau\" mean?",
+        "questionFr": "Que veut dire « Lafiya lau » ?",
+        "correctAnswer": "I am fine",
+        "options": [
+          "Name",
+          "Hello",
+          "How are you?",
+          "I am fine"
+        ],
+        "correctAnswerFr": "Ça va bien",
+        "optionsFr": [
+          "Nom",
+          "Bonjour",
+          "Comment ça va ?",
+          "Ça va bien"
+        ],
+        "explain": "\"Lafiya\" = health, well-being; \"lau\" = fully: \"in good health\".",
+        "explainFr": "« Lafiya » = santé ; « lau » = tout à fait : « en bonne santé »."
       },
       {
-        id: 'ha-v6',
-        type: 'multiple-choice',
-        question: 'How do you say "Good afternoon" in Hausa?',
-        questionFr: 'Comment dit-on "Bon après-midi" en Hausa?',
-        correctAnswer: 'Ina yini',
-        options: ['Ina yini', 'Ina kwana', 'Barka da rana', 'Sannu']
+        "id": "ha-l1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Suna\" mean?",
+        "questionFr": "Que veut dire « Suna » ?",
+        "correctAnswer": "Name",
+        "options": [
+          "Hello",
+          "I am fine",
+          "Name",
+          "Welcome"
+        ],
+        "correctAnswerFr": "Nom",
+        "optionsFr": [
+          "Bonjour",
+          "Ça va bien",
+          "Nom",
+          "Bienvenue"
+        ],
+        "explain": "\"Suna\" = Name.",
+        "explainFr": "« Suna » = Nom."
       },
       {
-        id: 'ha-v7',
-        type: 'type-answer',
-        question: 'Type "Good evening" in Hausa',
-        questionFr: 'Tapez "Bonsoir" en Hausa',
-        correctAnswer: 'Barka da yamma'
+        "id": "ha-l1-q7",
+        "type": "type-answer",
+        "question": "Answer Amina: tell her you are fine.",
+        "questionFr": "Réponds à Amina : dis-lui que ça va bien.",
+        "correctAnswer": "Lafiya lau",
+        "explain": "\"Lafiya lau\" = I am fine (in good health).",
+        "explainFr": "« Lafiya lau » = ça va bien."
       },
       {
-        id: 'ha-v8',
-        type: 'multiple-choice',
-        question: 'What does "Yaya dai?" mean?',
-        questionFr: 'Que signifie "Yaya dai?"?',
-        correctAnswer: 'How are you?',
-        options: ['How are you?', 'What is your name?', 'Where are you?', 'How old are you?']
+        "id": "ha-l1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yaya sunanka?\" mean?",
+        "questionFr": "Que veut dire « Yaya sunanka? » ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "Name",
+          "Goodbye",
+          "How are you?",
+          "What is your name?"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Nom",
+          "Au revoir",
+          "Comment ça va ?",
+          "Comment tu t'appelles ?"
+        ],
+        "explain": "\"Yaya\" = how, \"sunanka\" = your name (to a boy or man; to a girl: \"sunanki\").",
+        "explainFr": "« Yaya » = comment, « sunanka » = ton nom (à un garçon ; à une fille : « sunanki »)."
       },
       {
-        id: 'ha-v9',
-        type: 'multiple-choice',
-        question: 'How do you respond to "Yaya dai?"',
-        questionFr: 'Comment répondre à "Yaya dai?"?',
-        correctAnswer: 'Lafiya lau',
-        options: ['Lafiya lau', 'Sunana...', 'Ina zaune', 'Ina shekara...']
+        "id": "ha-l1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Barka da zuwa\" mean?",
+        "questionFr": "Que veut dire « Barka da zuwa » ?",
+        "correctAnswer": "Welcome",
+        "options": [
+          "I am fine",
+          "Name",
+          "Hello",
+          "Welcome"
+        ],
+        "correctAnswerFr": "Bienvenue",
+        "optionsFr": [
+          "Ça va bien",
+          "Nom",
+          "Bonjour",
+          "Bienvenue"
+        ],
+        "explain": "\"Barka da zuwa\" = blessings on your coming: welcome.",
+        "explainFr": "« Barka da zuwa » = bénédiction sur ta venue : bienvenue."
       },
       {
-        id: 'ha-v10',
-        type: 'type-answer',
-        question: 'Type "I am fine" in Hausa',
-        questionFr: 'Tapez "Je vais bien" en Hausa',
-        correctAnswer: 'Lafiya lau'
+        "id": "ha-l1-q10",
+        "type": "multiple-choice",
+        "question": "What does Musa ask you?",
+        "questionFr": "Que te demande Musa ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "What is your name?",
+          "How are you?",
+          "Where are you going?",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Comment tu t'appelles ?",
+          "Comment ça va ?",
+          "Où vas-tu ?",
+          "Quel âge as-tu ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Yaya sunanka?"
+        }
       },
       {
-        id: 'ha-v11',
-        type: 'multiple-choice',
-        question: 'What is "Welcome" in Hausa?',
-        questionFr: 'Comment dit-on "Bienvenue" en Hausa?',
-        correctAnswer: 'Barka da zuwa',
-        options: ['Barka da zuwa', 'Sannu', 'Nagode', 'Don Allah']
+        "id": "ha-l1-q11",
+        "type": "type-answer",
+        "question": "Answer Musa with YOUR name: \"Sunana …\"",
+        "questionFr": "Réponds à Musa avec TON prénom : « Sunana … »",
+        "correctAnswer": "Sunana …",
+        "explain": "Sunana … = My name is … (suna = name, -na = my)",
+        "explainFr": "Sunana … = Je m'appelle … (suna = nom, -na = mon)",
+        "acceptPrefix": "Sunana",
+        "talk": {
+          "who": "ugo",
+          "line": "Yaya sunanka?",
+          "reply": "Barka da zuwa, {name}!"
+        }
       },
       {
-        id: 'ha-v12',
-        type: 'multiple-choice',
-        question: '"Barka da zuwa" means:',
-        questionFr: '"Barka da zuwa" signifie:',
-        correctAnswer: 'Welcome',
-        options: ['Hello', 'Welcome', 'Thank you', 'Goodbye']
+        "id": "ha-l1-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Sai an jima\" mean?",
+        "questionFr": "Que veut dire « Sai an jima » ?",
+        "correctAnswer": "Goodbye",
+        "options": [
+          "What is your name?",
+          "I am fine",
+          "Goodbye",
+          "How are you?"
+        ],
+        "correctAnswerFr": "Au revoir",
+        "optionsFr": [
+          "Comment tu t'appelles ?",
+          "Ça va bien",
+          "Au revoir",
+          "Comment ça va ?"
+        ],
+        "explain": "\"Sai an jima\" = until a while from now: see you later, bye.",
+        "explainFr": "« Sai an jima » = à tout à l'heure, au revoir."
       },
       {
-        id: 'ha-v13',
-        type: 'type-answer',
-        question: 'Type "See you later" in Hausa',
-        questionFr: 'Tapez "À bientôt" en Hausa',
-        correctAnswer: 'Sai anjima'
+        "id": "ha-l1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hello\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonjour » en haoussa ?",
+        "correctAnswer": "Sannu",
+        "options": [
+          "Sannu",
+          "Barka da zuwa",
+          "Lafiya lau",
+          "Yaya sunanka?"
+        ],
+        "explain": "\"Sannu\" = hello, at any time of day. To someone busy or hurt it also means \"well done\" or \"sorry\".",
+        "explainFr": "« Sannu » = bonjour, à toute heure. À quelqu'un d'occupé ou blessé, il veut aussi dire « bravo » ou « désolé »."
       },
       {
-        id: 'ha-v14',
-        type: 'multiple-choice',
-        question: 'How do you say "Nice to meet you" in Hausa?',
-        questionFr: 'Comment dit-on "Ravi de vous rencontrer" en Hausa?',
-        correctAnswer: 'Na ji dadin saduwa da ku',
-        options: ['Na ji dadin saduwa da ku', 'Sannu', 'Sai anjima', 'Nagode']
+        "id": "ha-l1-q14",
+        "type": "multiple-choice",
+        "question": "What is Amina telling you?",
+        "questionFr": "Que te dit Amina ?",
+        "correctAnswer": "Her name",
+        "options": [
+          "Her name",
+          "Her age",
+          "Her town",
+          "Her job"
+        ],
+        "correctAnswerFr": "Son prénom",
+        "optionsFr": [
+          "Son prénom",
+          "Son âge",
+          "Sa ville",
+          "Son métier"
+        ],
+        "explain": "\"Sunana Amina\" = my name is Amina.",
+        "explainFr": "« Sunana Amina » = je m'appelle Amina.",
+        "talk": {
+          "who": "ada",
+          "line": "Sunana Amina."
+        }
       },
       {
-        id: 'ha-v15',
-        type: 'multiple-choice',
-        question: 'What does "Na ji dadin saduwa da ku" mean?',
-        questionFr: 'Que signifie "Na ji dadin saduwa da ku"?',
-        correctAnswer: 'Nice to meet you',
-        options: ['Nice to meet you', 'How are you?', 'What is your name?', 'Where are you from?']
+        "id": "ha-l1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is your name?\" in Hausa?",
+        "questionFr": "Comment dit-on « Comment tu t'appelles ? » en haoussa ?",
+        "correctAnswer": "Yaya sunanka?",
+        "options": [
+          "Ina lafiya?",
+          "Lafiya lau",
+          "Sannu",
+          "Yaya sunanka?"
+        ],
+        "explain": "\"Yaya\" = how, \"sunanka\" = your name (to a boy or man; to a girl: \"sunanki\").",
+        "explainFr": "« Yaya » = comment, « sunanka » = ton nom (à un garçon ; à une fille : « sunanki »)."
       },
       {
-        id: 'ha-v16',
-        type: 'type-answer',
-        question: 'Type "Excuse me" in Hausa',
-        questionFr: 'Tapez "Excusez-moi" en Hausa',
-        correctAnswer: 'Gafara dai'
+        "id": "ha-l1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am fine\" in Hausa?",
+        "questionFr": "Comment dit-on « Ça va bien » en haoussa ?",
+        "correctAnswer": "Lafiya lau",
+        "options": [
+          "Lafiya lau",
+          "Barka da zuwa",
+          "Ina lafiya?",
+          "Sannu"
+        ],
+        "explain": "\"Lafiya\" = health, well-being; \"lau\" = fully: \"in good health\".",
+        "explainFr": "« Lafiya » = santé ; « lau » = tout à fait : « en bonne santé »."
       },
       {
-        id: 'ha-v17',
-        type: 'multiple-choice',
-        question: 'How do you say "Please" in Hausa?',
-        questionFr: 'Comment dit-on "S\'il vous plaît" en Hausa?',
-        correctAnswer: 'Don Allah',
-        options: ['Don Allah', 'Nagode', 'Sannu', 'Sai anjima']
+        "id": "ha-l1-q17",
+        "type": "multiple-choice",
+        "question": "In \"Sunana\", which part means \"my\"?",
+        "questionFr": "Dans « Sunana », quelle partie veut dire « mon » ?",
+        "correctAnswer": "-na at the end",
+        "options": [
+          "-na at the end",
+          "Su- at the start",
+          "The whole word",
+          "No part"
+        ],
+        "correctAnswerFr": "-na à la fin",
+        "optionsFr": [
+          "-na à la fin",
+          "Su- au début",
+          "Le mot entier",
+          "Aucune partie"
+        ],
+        "explain": "\"Suna\" = name, \"-na\" = my: suna + na = sunana, my name.",
+        "explainFr": "« Suna » = nom, « -na » = mon : suna + na = sunana, mon nom."
       },
       {
-        id: 'ha-v18',
-        type: 'multiple-choice',
-        question: 'What is "Sorry" in Hausa?',
-        questionFr: 'Comment dit-on "Désolé" en Hausa?',
-        correctAnswer: 'Yi hakuri',
-        options: ['Yi hakuri', 'Don Allah', 'Nagode', 'Sannu']
+        "id": "ha-l1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name\" in Hausa?",
+        "questionFr": "Comment dit-on « Nom » en haoussa ?",
+        "correctAnswer": "Suna",
+        "options": [
+          "Lafiya lau",
+          "Sannu",
+          "Suna",
+          "Yaya sunanka?"
+        ],
+        "explain": "\"Suna\" = Name.",
+        "explainFr": "« Suna » = Nom."
       },
       {
-        id: 'ha-v19',
-        type: 'type-answer',
-        question: 'Type "Thank you very much" in Hausa',
-        questionFr: 'Tapez "Merci beaucoup" en Hausa',
-        correctAnswer: 'Nagode sosai'
+        "id": "ha-l1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"How are you?\" in Hausa?",
+        "questionFr": "Comment dit-on « Comment ça va ? » en haoussa ?",
+        "correctAnswer": "Ina lafiya?",
+        "options": [
+          "Sannu",
+          "Ina lafiya?",
+          "Suna",
+          "Lafiya lau"
+        ],
+        "explain": "\"Ina lafiya?\" = how is your health? It fits anyone, man or woman.",
+        "explainFr": "« Ina lafiya ? » = comment va ta santé ? Ça convient à tout le monde, homme ou femme."
       },
       {
-        id: 'ha-v20',
-        type: 'multiple-choice',
-        question: 'How do you say "You\'re welcome" in Hausa?',
-        questionFr: 'Comment dit-on "De rien" en Hausa?',
-        correctAnswer: 'Ba komai',
-        options: ['Ba komai', 'Sannu', 'Sai anjima', 'Nagode']
+        "id": "ha-l1-q20",
+        "type": "multiple-choice",
+        "question": "Amina is leaving. What does she say?",
+        "questionFr": "Amina s'en va. Que dit-elle ?",
+        "correctAnswer": "Goodbye",
+        "options": [
+          "Goodbye",
+          "Good morning",
+          "Welcome",
+          "Please"
+        ],
+        "correctAnswerFr": "Au revoir",
+        "optionsFr": [
+          "Au revoir",
+          "Bonjour (matin)",
+          "Bienvenue",
+          "S'il te plaît"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Sai an jima!",
+          "wave": true,
+          "reply": "Sai an jima!"
+        }
       }
     ]
   },
+  {
+    "id": "ha-lesson-2",
+    "stageId": "hausa-stage-1",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "A ɗakin Amina: in Amina's room",
+    "titleFr": "A ɗakin Amina : dans la chambre d'Amina",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-l2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙofa\" mean?",
+        "questionFr": "Que veut dire « Ƙofa » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Close",
+          "Door",
+          "Light (switch on)",
+          "Put out (switch off)"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Fermer",
+          "Porte",
+          "Allumer",
+          "Éteindre"
+        ],
+        "explain": "\"Ƙofa\" = Door.",
+        "explainFr": "« Ƙofa » = Porte."
+      },
+      {
+        "id": "ha-l2-q2",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Rufe ƙofa\" = close the door: rufe = close, ƙofa = door.",
+        "explainFr": "« Rufe ƙofa » = ferme la porte : rufe = fermer, ƙofa = porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Don Allah, rufe ƙofa."
+        }
+      },
+      {
+        "id": "ha-l2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Fitila\" mean?",
+        "questionFr": "Que veut dire « Fitila » ?",
+        "correctAnswer": "Lantern",
+        "options": [
+          "Put out (switch off)",
+          "Close",
+          "Lantern",
+          "Light (switch on)"
+        ],
+        "correctAnswerFr": "Lanterne",
+        "optionsFr": [
+          "Éteindre",
+          "Fermer",
+          "Lanterne",
+          "Allumer"
+        ],
+        "explain": "\"Fitila\" = Lantern.",
+        "explainFr": "« Fitila » = Lanterne."
+      },
+      {
+        "id": "ha-l2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗaki\" mean?",
+        "questionFr": "Que veut dire « Ɗaki » ?",
+        "correctAnswer": "Room",
+        "options": [
+          "Door",
+          "Room",
+          "Close",
+          "Open"
+        ],
+        "correctAnswerFr": "Chambre",
+        "optionsFr": [
+          "Porte",
+          "Chambre",
+          "Fermer",
+          "Ouvrir"
+        ],
+        "explain": "\"Ɗaki\" = Room.",
+        "explainFr": "« Ɗaki » = Chambre."
+      },
+      {
+        "id": "ha-l2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Buɗe\" mean?",
+        "questionFr": "Que veut dire « Buɗe » ?",
+        "correctAnswer": "Open",
+        "options": [
+          "Open",
+          "Door",
+          "Light (switch on)",
+          "Lantern"
+        ],
+        "correctAnswerFr": "Ouvrir",
+        "optionsFr": [
+          "Ouvrir",
+          "Porte",
+          "Allumer",
+          "Lanterne"
+        ],
+        "explain": "\"Buɗe\" = Open.",
+        "explainFr": "« Buɗe » = Ouvrir."
+      },
+      {
+        "id": "ha-l2-q6",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Kashe fitila\" = put out the lantern: kashe = put out, fitila = lantern.",
+        "explainFr": "« Kashe fitila » = éteins la lanterne : kashe = éteindre, fitila = lanterne.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Kashe fitila."
+        }
+      },
+      {
+        "id": "ha-l2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Rufe\" mean?",
+        "questionFr": "Que veut dire « Rufe » ?",
+        "correctAnswer": "Close",
+        "options": [
+          "Please",
+          "Room",
+          "Close",
+          "Lantern"
+        ],
+        "correctAnswerFr": "Fermer",
+        "optionsFr": [
+          "S'il te plaît",
+          "Chambre",
+          "Fermer",
+          "Lanterne"
+        ],
+        "explain": "\"Rufe\" = Close.",
+        "explainFr": "« Rufe » = Fermer."
+      },
+      {
+        "id": "ha-l2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kunna\" mean?",
+        "questionFr": "Que veut dire « Kunna » ?",
+        "correctAnswer": "Light (switch on)",
+        "options": [
+          "Light (switch on)",
+          "Please",
+          "Put out (switch off)",
+          "Lantern"
+        ],
+        "correctAnswerFr": "Allumer",
+        "optionsFr": [
+          "Allumer",
+          "S'il te plaît",
+          "Éteindre",
+          "Lanterne"
+        ],
+        "explain": "\"Kunna\" = Light (switch on).",
+        "explainFr": "« Kunna » = Allumer."
+      },
+      {
+        "id": "ha-l2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kashe\" mean?",
+        "questionFr": "Que veut dire « Kashe » ?",
+        "correctAnswer": "Put out (switch off)",
+        "options": [
+          "Open",
+          "Put out (switch off)",
+          "Please",
+          "Door"
+        ],
+        "correctAnswerFr": "Éteindre",
+        "optionsFr": [
+          "Ouvrir",
+          "Éteindre",
+          "S'il te plaît",
+          "Porte"
+        ],
+        "explain": "\"Kashe\" = Put out (switch off).",
+        "explainFr": "« Kashe » = Éteindre."
+      },
+      {
+        "id": "ha-l2-q10",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "\"Buɗe ƙofa\" = open the door: buɗe = open.",
+        "explainFr": "« Buɗe ƙofa » = ouvre la porte : buɗe = ouvrir.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Don Allah, buɗe ƙofa."
+        }
+      },
+      {
+        "id": "ha-l2-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Don Allah\" mean?",
+        "questionFr": "Que veut dire « Don Allah » ?",
+        "correctAnswer": "Please",
+        "options": [
+          "Light (switch on)",
+          "Put out (switch off)",
+          "Door",
+          "Please"
+        ],
+        "correctAnswerFr": "S'il te plaît",
+        "optionsFr": [
+          "Allumer",
+          "Éteindre",
+          "Porte",
+          "S'il te plaît"
+        ],
+        "explain": "\"Don Allah\" = please (\"for God's sake\"), to anyone.",
+        "explainFr": "« Don Allah » = s'il te plaît (« pour Dieu »), à tout le monde."
+      },
+      {
+        "id": "ha-l2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light (switch on)\" in Hausa?",
+        "questionFr": "Comment dit-on « Allumer » en haoussa ?",
+        "correctAnswer": "Kunna",
+        "options": [
+          "Kashe",
+          "Kunna",
+          "Ƙofa",
+          "Buɗe"
+        ],
+        "explain": "\"Kunna\" = Light (switch on).",
+        "explainFr": "« Kunna » = Allumer."
+      },
+      {
+        "id": "ha-l2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Hausa?",
+        "questionFr": "Comment dit-on « Porte » en haoussa ?",
+        "correctAnswer": "Ƙofa",
+        "options": [
+          "Rufe",
+          "Fitila",
+          "Ƙofa",
+          "Don Allah"
+        ],
+        "explain": "\"Ƙofa\" = Door.",
+        "explainFr": "« Ƙofa » = Porte."
+      },
+      {
+        "id": "ha-l2-q14",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "\"Kunna fitila\" = light the lantern: kunna = light, switch on.",
+        "explainFr": "« Kunna fitila » = allume la lanterne : kunna = allumer.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Kunna fitila."
+        }
+      },
+      {
+        "id": "ha-l2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Room\" in Hausa?",
+        "questionFr": "Comment dit-on « Chambre » en haoussa ?",
+        "correctAnswer": "Ɗaki",
+        "options": [
+          "Ɗaki",
+          "Ƙofa",
+          "Don Allah",
+          "Kashe"
+        ],
+        "explain": "\"Ɗaki\" = Room.",
+        "explainFr": "« Ɗaki » = Chambre."
+      },
+      {
+        "id": "ha-l2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lantern\" in Hausa?",
+        "questionFr": "Comment dit-on « Lanterne » en haoussa ?",
+        "correctAnswer": "Fitila",
+        "options": [
+          "Fitila",
+          "Buɗe",
+          "Ɗaki",
+          "Ƙofa"
+        ],
+        "explain": "\"Fitila\" = Lantern.",
+        "explainFr": "« Fitila » = Lanterne."
+      },
+      {
+        "id": "ha-l2-q17",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "\"Don Allah\" can come first or last: it is still please.",
+        "explainFr": "« Don Allah » peut venir au début ou à la fin : c'est toujours s'il te plaît.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Rufe ƙofa, don Allah."
+        }
+      },
+      {
+        "id": "ha-l2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Open\" in Hausa?",
+        "questionFr": "Comment dit-on « Ouvrir » en haoussa ?",
+        "correctAnswer": "Buɗe",
+        "options": [
+          "Ƙofa",
+          "Buɗe",
+          "Kunna",
+          "Ɗaki"
+        ],
+        "explain": "\"Buɗe\" = Open.",
+        "explainFr": "« Buɗe » = Ouvrir."
+      },
+      {
+        "id": "ha-l2-q19",
+        "type": "multiple-choice",
+        "question": "Amina says \"Na gode!\" after you help her. What does it mean?",
+        "questionFr": "Amina dit « Na gode ! » après ton aide. Que veut dire ce mot ?",
+        "correctAnswer": "Thank you",
+        "options": [
+          "Thank you",
+          "Sorry",
+          "Goodbye",
+          "Come here"
+        ],
+        "correctAnswerFr": "Merci",
+        "optionsFr": [
+          "Merci",
+          "Pardon",
+          "Au revoir",
+          "Viens ici"
+        ],
+        "explain": "\"Na gode\" = thank you (\"I thank\"). The answer: \"Ba komai\" (it is nothing).",
+        "explainFr": "« Na gode » = merci (« je remercie »). On répond : « Ba komai » (ce n'est rien).",
+        "talk": {
+          "who": "ada",
+          "line": "Na gode!",
+          "reply": "Ba komai!"
+        }
+      },
+      {
+        "id": "ha-l2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Close\" in Hausa?",
+        "questionFr": "Comment dit-on « Fermer » en haoussa ?",
+        "correctAnswer": "Rufe",
+        "options": [
+          "Kashe",
+          "Fitila",
+          "Buɗe",
+          "Rufe"
+        ],
+        "explain": "\"Rufe\" = Close.",
+        "explainFr": "« Rufe » = Fermer."
+      }
+    ]
+  },
+  {
+    "id": "ha-lesson-3",
+    "stageId": "hausa-stage-1",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Sautuka: sounds and hooked letters",
+    "titleFr": "Sautuka : sons et lettres à crochet",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-l3-q1",
+        "type": "multiple-choice",
+        "question": "Hausa has letters with a hook: ɓ and ɗ. How are they said?",
+        "questionFr": "Le haoussa a des lettres à crochet : ɓ et ɗ. Comment se disent-elles ?",
+        "correctAnswer": "b and d with the throat pulling in",
+        "options": [
+          "b and d with the throat pulling in",
+          "like p and t",
+          "like m and n",
+          "they are silent"
+        ],
+        "correctAnswerFr": "b et d avec la gorge qui aspire",
+        "optionsFr": [
+          "b et d avec la gorge qui aspire",
+          "comme p et t",
+          "comme m et n",
+          "elles sont muettes"
+        ],
+        "explain": "For ɓ and ɗ the voice box drops a little, so the air goes IN: a deeper, \"gulped\" b and d.",
+        "explainFr": "Pour ɓ et ɗ, le larynx descend un peu et l'air rentre : un b et un d plus profonds, « avalés »."
+      },
+      {
+        "id": "ha-l3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗa\" mean?",
+        "questionFr": "Que veut dire « Ɗa » ?",
+        "correctAnswer": "Son",
+        "options": [
+          "I do not understand",
+          "I understand",
+          "Son",
+          "Ground, land"
+        ],
+        "correctAnswerFr": "Fils",
+        "optionsFr": [
+          "Je ne comprends pas",
+          "Je comprends",
+          "Fils",
+          "Sol, pays"
+        ],
+        "explain": "\"Ɗa\" with the hooked ɗ = son.",
+        "explainFr": "« Ɗa » avec le ɗ crochet = fils."
+      },
+      {
+        "id": "ha-l3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Da\" mean?",
+        "questionFr": "Que veut dire « Da » ?",
+        "correctAnswer": "With, and",
+        "options": [
+          "Son",
+          "Please say it again",
+          "Mouse",
+          "With, and"
+        ],
+        "correctAnswerFr": "Avec, et",
+        "optionsFr": [
+          "Fils",
+          "Répète, s'il te plaît",
+          "Souris",
+          "Avec, et"
+        ],
+        "explain": "\"Da\" with a plain d = with, and.",
+        "explainFr": "« Da » avec un d simple = avec, et."
+      },
+      {
+        "id": "ha-l3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙasa\" mean?",
+        "questionFr": "Que veut dire « Ƙasa » ?",
+        "correctAnswer": "Ground, land",
+        "options": [
+          "Please say it again",
+          "I understand",
+          "Ground, land",
+          "Mouse"
+        ],
+        "correctAnswerFr": "Sol, pays",
+        "optionsFr": [
+          "Répète, s'il te plaît",
+          "Je comprends",
+          "Sol, pays",
+          "Souris"
+        ],
+        "explain": "\"Ƙasa\" with ƙ (a hard k from the throat) = ground, land, country.",
+        "explainFr": "« Ƙasa » avec ƙ (un k dur de la gorge) = sol, terre, pays."
+      },
+      {
+        "id": "ha-l3-q5",
+        "type": "multiple-choice",
+        "question": "\"ɗa\" (son) and \"da\" (with): what makes them two different words?",
+        "questionFr": "« ɗa » (fils) et « da » (avec) : qu'est-ce qui en fait deux mots ?",
+        "correctAnswer": "The hooked letter",
+        "options": [
+          "The hooked letter",
+          "The vowel",
+          "How long you say it",
+          "Nothing"
+        ],
+        "correctAnswerFr": "La lettre à crochet",
+        "optionsFr": [
+          "La lettre à crochet",
+          "La voyelle",
+          "La durée",
+          "Rien"
+        ],
+        "explain": "The hook changes the word: ɗa = son, da = with. Never drop the hook.",
+        "explainFr": "Le crochet change le mot : ɗa = fils, da = avec. Ne l'oublie jamais."
+      },
+      {
+        "id": "ha-l3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ɓera\" mean?",
+        "questionFr": "Que veut dire « Ɓera » ?",
+        "correctAnswer": "Mouse",
+        "options": [
+          "Mouse",
+          "Son",
+          "I understand",
+          "With, and"
+        ],
+        "correctAnswerFr": "Souris",
+        "optionsFr": [
+          "Souris",
+          "Fils",
+          "Je comprends",
+          "Avec, et"
+        ],
+        "explain": "\"Ɓera\" with the hooked ɓ = mouse.",
+        "explainFr": "« Ɓera » avec le ɓ crochet = souris."
+      },
+      {
+        "id": "ha-l3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Na gane\" mean?",
+        "questionFr": "Que veut dire « Na gane » ?",
+        "correctAnswer": "I understand",
+        "options": [
+          "With, and",
+          "Son",
+          "Ground, land",
+          "I understand"
+        ],
+        "correctAnswerFr": "Je comprends",
+        "optionsFr": [
+          "Avec, et",
+          "Fils",
+          "Sol, pays",
+          "Je comprends"
+        ],
+        "explain": "\"Na\" = I (did), \"gane\" = understand, see.",
+        "explainFr": "« Na » = je, « gane » = comprendre, voir."
+      },
+      {
+        "id": "ha-l3-q8",
+        "type": "multiple-choice",
+        "question": "How is the letter \"c\" said in Hausa, as in \"ci\" (eat)?",
+        "questionFr": "Comment se dit la lettre « c » en haoussa, comme dans « ci » (manger) ?",
+        "correctAnswer": "Like \"ch\" in \"chair\"",
+        "options": [
+          "Like \"ch\" in \"chair\"",
+          "Like \"k\" in \"kite\"",
+          "Like \"s\" in \"sun\"",
+          "Like \"ts\" in \"cats\""
+        ],
+        "correctAnswerFr": "Comme « tch » dans « tchao »",
+        "optionsFr": [
+          "Comme « tch » dans « tchao »",
+          "Comme « k » dans « kilo »",
+          "Comme « s » dans « sol »",
+          "Comme « ts » dans « tsar »"
+        ]
+      },
+      {
+        "id": "ha-l3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ban gane ba\" mean?",
+        "questionFr": "Que veut dire « Ban gane ba » ?",
+        "correctAnswer": "I do not understand",
+        "options": [
+          "Please say it again",
+          "Ground, land",
+          "I understand",
+          "I do not understand"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Répète, s'il te plaît",
+          "Sol, pays",
+          "Je comprends",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"Ban ... ba\" wraps the word: I did not ... (like French \"ne ... pas\").",
+        "explainFr": "« Ban ... ba » encadre le mot : je n'ai pas ... (comme « ne ... pas »)."
+      },
+      {
+        "id": "ha-l3-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Don Allah, sake faɗa\" mean?",
+        "questionFr": "Que veut dire « Don Allah, sake faɗa » ?",
+        "correctAnswer": "Please say it again",
+        "options": [
+          "I do not understand",
+          "Please say it again",
+          "I understand",
+          "Son"
+        ],
+        "correctAnswerFr": "Répète, s'il te plaît",
+        "optionsFr": [
+          "Je ne comprends pas",
+          "Répète, s'il te plaît",
+          "Je comprends",
+          "Fils"
+        ],
+        "explain": "\"Sake\" = again, \"faɗa\" = say.",
+        "explainFr": "« Sake » = encore, « faɗa » = dire."
+      },
+      {
+        "id": "ha-l3-q11",
+        "type": "multiple-choice",
+        "question": "What does the mark in \"a'a\" (no) stand for?",
+        "questionFr": "Que représente la marque dans « a'a » (non) ?",
+        "correctAnswer": "A short stop in the throat",
+        "options": [
+          "A short stop in the throat",
+          "A long a",
+          "A high tone",
+          "Nothing, it is silent"
+        ],
+        "correctAnswerFr": "Un petit arrêt dans la gorge",
+        "optionsFr": [
+          "Un petit arrêt dans la gorge",
+          "Un a long",
+          "Un ton haut",
+          "Rien, c'est muet"
+        ],
+        "explain": "The ' is a glottal stop, the little catch in the middle of \"uh-oh\".",
+        "explainFr": "Le ' est un coup de glotte, le petit arrêt au milieu de « oh-oh »."
+      },
+      {
+        "id": "ha-l3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I understand\" in Hausa?",
+        "questionFr": "Comment dit-on « Je comprends » en haoussa ?",
+        "correctAnswer": "Na gane",
+        "options": [
+          "Da",
+          "Na gane",
+          "Ɗa",
+          "Ɓera"
+        ],
+        "explain": "\"Na\" = I (did), \"gane\" = understand, see.",
+        "explainFr": "« Na » = je, « gane » = comprendre, voir."
+      },
+      {
+        "id": "ha-l3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Son\" in Hausa?",
+        "questionFr": "Comment dit-on « Fils » en haoussa ?",
+        "correctAnswer": "Ɗa",
+        "options": [
+          "Ɓera",
+          "Ƙasa",
+          "Ɗa",
+          "Don Allah, sake faɗa"
+        ],
+        "explain": "\"Ɗa\" with the hooked ɗ = son.",
+        "explainFr": "« Ɗa » avec le ɗ crochet = fils."
+      },
+      {
+        "id": "ha-l3-q14",
+        "type": "multiple-choice",
+        "question": "How is \"ƙ\" said, as in \"ƙasa\"?",
+        "questionFr": "Comment se dit « ƙ », comme dans « ƙasa » ?",
+        "correctAnswer": "A hard k with a pop from the throat",
+        "options": [
+          "A hard k with a pop from the throat",
+          "Like g in \"go\"",
+          "Like h in \"hat\"",
+          "Like k in \"kite\", nothing more"
+        ],
+        "correctAnswerFr": "Un k dur avec un claquement de la gorge",
+        "optionsFr": [
+          "Un k dur avec un claquement de la gorge",
+          "Comme g dans « gare »",
+          "Comme h anglais",
+          "Comme k dans « kilo », rien de plus"
+        ],
+        "explain": "ƙ is k said with the throat closed, then released: a little pop.",
+        "explainFr": "ƙ est un k dit gorge fermée, puis relâchée : un petit claquement."
+      },
+      {
+        "id": "ha-l3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"With, and\" in Hausa?",
+        "questionFr": "Comment dit-on « Avec, et » en haoussa ?",
+        "correctAnswer": "Da",
+        "options": [
+          "Ban gane ba",
+          "Ɓera",
+          "Ƙasa",
+          "Da"
+        ],
+        "explain": "\"Da\" with a plain d = with, and.",
+        "explainFr": "« Da » avec un d simple = avec, et."
+      },
+      {
+        "id": "ha-l3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I do not understand\" in Hausa?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en haoussa ?",
+        "correctAnswer": "Ban gane ba",
+        "options": [
+          "Ban gane ba",
+          "Da",
+          "Ɓera",
+          "Ƙasa"
+        ],
+        "explain": "\"Ban ... ba\" wraps the word: I did not ... (like French \"ne ... pas\").",
+        "explainFr": "« Ban ... ba » encadre le mot : je n'ai pas ... (comme « ne ... pas »)."
+      },
+      {
+        "id": "ha-l3-q17",
+        "type": "multiple-choice",
+        "question": "Hausa has high and low tones. How does everyday writing show them?",
+        "questionFr": "Le haoussa a des tons hauts et bas. Comment l'écriture courante les montre-t-elle ?",
+        "correctAnswer": "It does not mark them",
+        "options": [
+          "It does not mark them",
+          "With accents on every vowel",
+          "With capital letters",
+          "With numbers"
+        ],
+        "correctAnswerFr": "Elle ne les marque pas",
+        "optionsFr": [
+          "Elle ne les marque pas",
+          "Avec des accents sur chaque voyelle",
+          "Avec des majuscules",
+          "Avec des chiffres"
+        ],
+        "explain": "Hausa is tonal, but tones and long vowels are learnt by ear: dictionaries mark them, everyday writing does not.",
+        "explainFr": "Le haoussa est tonal, mais les tons et les voyelles longues s'apprennent à l'oreille : les dictionnaires les marquent, pas l'écriture courante."
+      },
+      {
+        "id": "ha-l3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ground, land\" in Hausa?",
+        "questionFr": "Comment dit-on « Sol, pays » en haoussa ?",
+        "correctAnswer": "Ƙasa",
+        "options": [
+          "Ƙasa",
+          "Don Allah, sake faɗa",
+          "Ɗa",
+          "Ban gane ba"
+        ],
+        "explain": "\"Ƙasa\" with ƙ (a hard k from the throat) = ground, land, country.",
+        "explainFr": "« Ƙasa » avec ƙ (un k dur de la gorge) = sol, terre, pays."
+      },
+      {
+        "id": "ha-l3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouse\" in Hausa?",
+        "questionFr": "Comment dit-on « Souris » en haoussa ?",
+        "correctAnswer": "Ɓera",
+        "options": [
+          "Ɓera",
+          "Da",
+          "Ban gane ba",
+          "Don Allah, sake faɗa"
+        ],
+        "explain": "\"Ɓera\" with the hooked ɓ = mouse.",
+        "explainFr": "« Ɓera » avec le ɓ crochet = souris."
+      },
+      {
+        "id": "ha-l3-q20",
+        "type": "multiple-choice",
+        "question": "How is \"ts\" said in \"tsaya\" (stop)?",
+        "questionFr": "Comment se dit « ts » dans « tsaya » (arrête) ?",
+        "correctAnswer": "A hard s with a pop from the throat",
+        "options": [
+          "A hard s with a pop from the throat",
+          "Like ts in \"cats\"",
+          "Like z in \"zoo\"",
+          "Like sh in \"shoe\""
+        ],
+        "correctAnswerFr": "Un s dur avec un claquement de la gorge",
+        "optionsFr": [
+          "Un s dur avec un claquement de la gorge",
+          "Comme ts dans « tsar »",
+          "Comme z dans « zoo »",
+          "Comme ch dans « chat »"
+        ],
+        "explain": "Hausa \"ts\" is like ƙ: said with the throat closed, then a pop.",
+        "explainFr": "Le « ts » haoussa est comme ƙ : gorge fermée, puis un claquement."
+      }
+    ]
+  },
+  {
+    "id": "ha-lesson-4",
+    "stageId": "hausa-stage-1",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ina kasuwa take? Finding the way",
+    "titleFr": "Ina kasuwa take ? Trouver le chemin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-l4-q1",
+        "type": "multiple-choice",
+        "question": "Musa is lost. What is he asking?",
+        "questionFr": "Musa est perdu. Que demande-t-il ?",
+        "correctAnswer": "Where is the market?",
+        "options": [
+          "Where is the market?",
+          "Where is the school?",
+          "What is your name?",
+          "How are you?"
+        ],
+        "correctAnswerFr": "Où est le marché ?",
+        "optionsFr": [
+          "Où est le marché ?",
+          "Où est l'école ?",
+          "Comment tu t'appelles ?",
+          "Comment ça va ?"
+        ],
+        "explain": "\"Ina ... take?\" = where is ...? Kasuwa = market.",
+        "explainFr": "« Ina ... take ? » = où est ... ? Kasuwa = marché.",
+        "talk": {
+          "who": "ugo",
+          "line": "Ina kasuwa take?"
+        }
+      },
+      {
+        "id": "ha-l4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kasuwa\" mean?",
+        "questionFr": "Que veut dire « Kasuwa » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Box, chest",
+          "School",
+          "Market",
+          "Chair"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Coffre",
+          "École",
+          "Marché",
+          "Chaise"
+        ],
+        "explain": "\"Kasuwa\" = Market.",
+        "explainFr": "« Kasuwa » = Marché."
+      },
+      {
+        "id": "ha-l4-q3",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Ka wuce gaba\" = go on ahead: the market is in front. (ka = you, to a boy)",
+        "explainFr": "« Ka wuce gaba » = continue tout droit : le marché est devant. (ka = tu, à un garçon)",
+        "place": {
+          "kind": "road",
+          "line": "Ka wuce gaba!"
+        }
+      },
+      {
+        "id": "ha-l4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Gida\" mean?",
+        "questionFr": "Que veut dire « Gida » ?",
+        "correctAnswer": "Home, house",
+        "options": [
+          "Home, house",
+          "Straight on",
+          "Market",
+          "Chair"
+        ],
+        "correctAnswerFr": "Maison",
+        "optionsFr": [
+          "Maison",
+          "Tout droit",
+          "Marché",
+          "Chaise"
+        ],
+        "explain": "\"Gida\" = Home, house.",
+        "explainFr": "« Gida » = Maison."
+      },
+      {
+        "id": "ha-l4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Makaranta\" mean?",
+        "questionFr": "Que veut dire « Makaranta » ?",
+        "correctAnswer": "School",
+        "options": [
+          "Home, house",
+          "School",
+          "Chair",
+          "Box, chest"
+        ],
+        "correctAnswerFr": "École",
+        "optionsFr": [
+          "Maison",
+          "École",
+          "Chaise",
+          "Coffre"
+        ],
+        "explain": "\"Makaranta\" = School.",
+        "explainFr": "« Makaranta » = École."
+      },
+      {
+        "id": "ha-l4-q6",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Ka yi dama\" = go right: the school.",
+        "explainFr": "« Ka yi dama » = va à droite : l'école.",
+        "place": {
+          "kind": "road",
+          "line": "Ka yi dama!"
+        }
+      },
+      {
+        "id": "ha-l4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Dama\" mean?",
+        "questionFr": "Que veut dire « Dama » ?",
+        "correctAnswer": "Right",
+        "options": [
+          "Chair",
+          "Market",
+          "Left",
+          "Right"
+        ],
+        "correctAnswerFr": "Droite",
+        "optionsFr": [
+          "Chaise",
+          "Marché",
+          "Gauche",
+          "Droite"
+        ],
+        "explain": "\"Dama\" = Right.",
+        "explainFr": "« Dama » = Droite."
+      },
+      {
+        "id": "ha-l4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Hagu\" mean?",
+        "questionFr": "Que veut dire « Hagu » ?",
+        "correctAnswer": "Left",
+        "options": [
+          "Home, house",
+          "Market",
+          "Left",
+          "School"
+        ],
+        "correctAnswerFr": "Gauche",
+        "optionsFr": [
+          "Maison",
+          "Marché",
+          "Gauche",
+          "École"
+        ],
+        "explain": "\"Hagu\" = Left.",
+        "explainFr": "« Hagu » = Gauche."
+      },
+      {
+        "id": "ha-l4-q9",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Ka yi hagu\" = go left: home.",
+        "explainFr": "« Ka yi hagu » = va à gauche : la maison.",
+        "place": {
+          "kind": "road",
+          "line": "Ka yi hagu!"
+        }
+      },
+      {
+        "id": "ha-l4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Gaba\" mean?",
+        "questionFr": "Que veut dire « Gaba » ?",
+        "correctAnswer": "Straight on",
+        "options": [
+          "Straight on",
+          "Chair",
+          "Box, chest",
+          "Market"
+        ],
+        "correctAnswerFr": "Tout droit",
+        "optionsFr": [
+          "Tout droit",
+          "Chaise",
+          "Coffre",
+          "Marché"
+        ],
+        "explain": "\"Gaba\" = front, ahead: straight on.",
+        "explainFr": "« Gaba » = devant : tout droit."
+      },
+      {
+        "id": "ha-l4-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Kujera\" mean?",
+        "questionFr": "Que veut dire « Kujera » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Market",
+          "Home, house",
+          "Left",
+          "Chair"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Marché",
+          "Maison",
+          "Gauche",
+          "Chaise"
+        ],
+        "explain": "\"Kujera\" = Chair.",
+        "explainFr": "« Kujera » = Chaise."
+      },
+      {
+        "id": "ha-l4-q12",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Ka koma baya\" = turn back: koma = return, baya = behind.",
+        "explainFr": "« Ka koma baya » = fais demi-tour : koma = revenir, baya = derrière.",
+        "place": {
+          "kind": "road",
+          "line": "Ka koma baya!"
+        }
+      },
+      {
+        "id": "ha-l4-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Akwati\" mean?",
+        "questionFr": "Que veut dire « Akwati » ?",
+        "correctAnswer": "Box, chest",
+        "options": [
+          "Box, chest",
+          "Chair",
+          "School",
+          "Right"
+        ],
+        "correctAnswerFr": "Coffre",
+        "optionsFr": [
+          "Coffre",
+          "Chaise",
+          "École",
+          "Droite"
+        ],
+        "explain": "\"Akwati\" = Box, chest.",
+        "explainFr": "« Akwati » = Coffre."
+      },
+      {
+        "id": "ha-l4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Home, house\" in Hausa?",
+        "questionFr": "Comment dit-on « Maison » en haoussa ?",
+        "correctAnswer": "Gida",
+        "options": [
+          "Gida",
+          "Akwati",
+          "Dama",
+          "Kujera"
+        ],
+        "explain": "\"Gida\" = Home, house.",
+        "explainFr": "« Gida » = Maison."
+      },
+      {
+        "id": "ha-l4-q15",
+        "type": "multiple-choice",
+        "question": "Do what Musa says. Tap where the ball goes.",
+        "questionFr": "Fais ce que dit Musa. Touche où va le ballon.",
+        "correctAnswer": "Put the ball on the chair",
+        "options": [
+          "Put the ball on the chair",
+          "Put the ball under the chair",
+          "Put the ball beside the chair",
+          "Put the ball in the chest"
+        ],
+        "correctAnswerFr": "Mets le ballon sur la chaise",
+        "optionsFr": [
+          "Mets le ballon sur la chaise",
+          "Mets le ballon sous la chaise",
+          "Mets le ballon à côté de la chaise",
+          "Mets le ballon dans le coffre"
+        ],
+        "explain": "\"A kan\" = on top of: on the chair.",
+        "explainFr": "« A kan » = sur : sur la chaise.",
+        "place": {
+          "kind": "ball",
+          "line": "Sa ƙwallo a kan kujera!"
+        }
+      },
+      {
+        "id": "ha-l4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"School\" in Hausa?",
+        "questionFr": "Comment dit-on « École » en haoussa ?",
+        "correctAnswer": "Makaranta",
+        "options": [
+          "Makaranta",
+          "Hagu",
+          "Gida",
+          "Kujera"
+        ],
+        "explain": "\"Makaranta\" = School.",
+        "explainFr": "« Makaranta » = École."
+      },
+      {
+        "id": "ha-l4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Musa says. Tap where the ball goes.",
+        "questionFr": "Fais ce que dit Musa. Touche où va le ballon.",
+        "correctAnswer": "Put the ball under the chair",
+        "options": [
+          "Put the ball on the chair",
+          "Put the ball under the chair",
+          "Put the ball beside the chair",
+          "Put the ball in the chest"
+        ],
+        "correctAnswerFr": "Mets le ballon sous la chaise",
+        "optionsFr": [
+          "Mets le ballon sur la chaise",
+          "Mets le ballon sous la chaise",
+          "Mets le ballon à côté de la chaise",
+          "Mets le ballon dans le coffre"
+        ],
+        "explain": "\"A ƙarƙashin\" = under.",
+        "explainFr": "« A ƙarƙashin » = sous.",
+        "place": {
+          "kind": "ball",
+          "line": "Sa ƙwallo a ƙarƙashin kujera!"
+        }
+      },
+      {
+        "id": "ha-l4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Hausa?",
+        "questionFr": "Comment dit-on « Marché » en haoussa ?",
+        "correctAnswer": "Kasuwa",
+        "options": [
+          "Kasuwa",
+          "Hagu",
+          "Kujera",
+          "Makaranta"
+        ],
+        "explain": "\"Kasuwa\" = Market.",
+        "explainFr": "« Kasuwa » = Marché."
+      },
+      {
+        "id": "ha-l4-q19",
+        "type": "multiple-choice",
+        "question": "Do what Musa says. Tap where the ball goes.",
+        "questionFr": "Fais ce que dit Musa. Touche où va le ballon.",
+        "correctAnswer": "Put the ball in the chest",
+        "options": [
+          "Put the ball on the chair",
+          "Put the ball under the chair",
+          "Put the ball beside the chair",
+          "Put the ball in the chest"
+        ],
+        "correctAnswerFr": "Mets le ballon dans le coffre",
+        "optionsFr": [
+          "Mets le ballon sur la chaise",
+          "Mets le ballon sous la chaise",
+          "Mets le ballon à côté de la chaise",
+          "Mets le ballon dans le coffre"
+        ],
+        "explain": "\"Cikin\" = inside: into the chest.",
+        "explainFr": "« Cikin » = dans : dans le coffre.",
+        "place": {
+          "kind": "ball",
+          "line": "Sa ƙwallo cikin akwati!"
+        }
+      },
+      {
+        "id": "ha-l4-q20",
+        "type": "multiple-choice",
+        "question": "Do what Musa says. Tap where the ball goes.",
+        "questionFr": "Fais ce que dit Musa. Touche où va le ballon.",
+        "correctAnswer": "Put the ball beside the chair",
+        "options": [
+          "Put the ball on the chair",
+          "Put the ball under the chair",
+          "Put the ball beside the chair",
+          "Put the ball in the chest"
+        ],
+        "correctAnswerFr": "Mets le ballon à côté de la chaise",
+        "optionsFr": [
+          "Mets le ballon sur la chaise",
+          "Mets le ballon sous la chaise",
+          "Mets le ballon à côté de la chaise",
+          "Mets le ballon dans le coffre"
+        ],
+        "explain": "\"A gefen\" = beside.",
+        "explainFr": "« A gefen » = à côté de.",
+        "place": {
+          "kind": "ball",
+          "line": "Sa ƙwallo a gefen kujera!"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-lesson-5",
+    "stageId": "hausa-stage-1",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the greetings chest",
+    "titleFr": "Révision : le coffre des salutations",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-l5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Kasuwa\" mean?",
+        "questionFr": "Que veut dire « Kasuwa » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Box, chest",
+          "School",
+          "Market",
+          "Chair"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Coffre",
+          "École",
+          "Marché",
+          "Chaise"
+        ],
+        "explain": "\"Kasuwa\" = Market.",
+        "explainFr": "« Kasuwa » = Marché."
+      },
+      {
+        "id": "ha-l5-q2",
+        "type": "multiple-choice",
+        "question": "How is \"ƙ\" said, as in \"ƙasa\"?",
+        "questionFr": "Comment se dit « ƙ », comme dans « ƙasa » ?",
+        "correctAnswer": "A hard k with a pop from the throat",
+        "options": [
+          "A hard k with a pop from the throat",
+          "Like g in \"go\"",
+          "Like h in \"hat\"",
+          "Like k in \"kite\", nothing more"
+        ],
+        "correctAnswerFr": "Un k dur avec un claquement de la gorge",
+        "optionsFr": [
+          "Un k dur avec un claquement de la gorge",
+          "Comme g dans « gare »",
+          "Comme h anglais",
+          "Comme k dans « kilo », rien de plus"
+        ],
+        "explain": "ƙ is k said with the throat closed, then released: a little pop.",
+        "explainFr": "ƙ est un k dit gorge fermée, puis relâchée : un petit claquement."
+      },
+      {
+        "id": "ha-l5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Hausa?",
+        "questionFr": "Comment dit-on « Porte » en haoussa ?",
+        "correctAnswer": "Ƙofa",
+        "options": [
+          "Rufe",
+          "Fitila",
+          "Ƙofa",
+          "Don Allah"
+        ],
+        "explain": "\"Ƙofa\" = Door.",
+        "explainFr": "« Ƙofa » = Porte."
+      },
+      {
+        "id": "ha-l5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ban gane ba\" mean?",
+        "questionFr": "Que veut dire « Ban gane ba » ?",
+        "correctAnswer": "I do not understand",
+        "options": [
+          "Please say it again",
+          "Ground, land",
+          "I understand",
+          "I do not understand"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Répète, s'il te plaît",
+          "Sol, pays",
+          "Je comprends",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"Ban ... ba\" wraps the word: I did not ... (like French \"ne ... pas\").",
+        "explainFr": "« Ban ... ba » encadre le mot : je n'ai pas ... (comme « ne ... pas »)."
+      },
+      {
+        "id": "ha-l5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Barka da zuwa\" mean?",
+        "questionFr": "Que veut dire « Barka da zuwa » ?",
+        "correctAnswer": "Welcome",
+        "options": [
+          "I am fine",
+          "Name",
+          "Hello",
+          "Welcome"
+        ],
+        "correctAnswerFr": "Bienvenue",
+        "optionsFr": [
+          "Ça va bien",
+          "Nom",
+          "Bonjour",
+          "Bienvenue"
+        ],
+        "explain": "\"Barka da zuwa\" = blessings on your coming: welcome.",
+        "explainFr": "« Barka da zuwa » = bénédiction sur ta venue : bienvenue."
+      },
+      {
+        "id": "ha-l5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"How are you?\" in Hausa?",
+        "questionFr": "Comment dit-on « Comment ça va ? » en haoussa ?",
+        "correctAnswer": "Ina lafiya?",
+        "options": [
+          "Sannu",
+          "Ina lafiya?",
+          "Suna",
+          "Lafiya lau"
+        ],
+        "explain": "\"Ina lafiya?\" = how is your health? It fits anyone, man or woman.",
+        "explainFr": "« Ina lafiya ? » = comment va ta santé ? Ça convient à tout le monde, homme ou femme."
+      },
+      {
+        "id": "ha-l5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Gaba\" mean?",
+        "questionFr": "Que veut dire « Gaba » ?",
+        "correctAnswer": "Straight on",
+        "options": [
+          "Straight on",
+          "Chair",
+          "Box, chest",
+          "Market"
+        ],
+        "correctAnswerFr": "Tout droit",
+        "optionsFr": [
+          "Tout droit",
+          "Chaise",
+          "Coffre",
+          "Marché"
+        ],
+        "explain": "\"Gaba\" = front, ahead: straight on.",
+        "explainFr": "« Gaba » = devant : tout droit."
+      },
+      {
+        "id": "ha-l5-q8",
+        "type": "multiple-choice",
+        "question": "How is \"ts\" said in \"tsaya\" (stop)?",
+        "questionFr": "Comment se dit « ts » dans « tsaya » (arrête) ?",
+        "correctAnswer": "A hard s with a pop from the throat",
+        "options": [
+          "A hard s with a pop from the throat",
+          "Like ts in \"cats\"",
+          "Like z in \"zoo\"",
+          "Like sh in \"shoe\""
+        ],
+        "correctAnswerFr": "Un s dur avec un claquement de la gorge",
+        "optionsFr": [
+          "Un s dur avec un claquement de la gorge",
+          "Comme ts dans « tsar »",
+          "Comme z dans « zoo »",
+          "Comme ch dans « chat »"
+        ],
+        "explain": "Hausa \"ts\" is like ƙ: said with the throat closed, then a pop.",
+        "explainFr": "Le « ts » haoussa est comme ƙ : gorge fermée, puis un claquement."
+      },
+      {
+        "id": "ha-l5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I understand\" in Hausa?",
+        "questionFr": "Comment dit-on « Je comprends » en haoussa ?",
+        "correctAnswer": "Na gane",
+        "options": [
+          "Da",
+          "Na gane",
+          "Ɗa",
+          "Ɓera"
+        ],
+        "explain": "\"Na\" = I (did), \"gane\" = understand, see.",
+        "explainFr": "« Na » = je, « gane » = comprendre, voir."
+      },
+      {
+        "id": "ha-l5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗaki\" mean?",
+        "questionFr": "Que veut dire « Ɗaki » ?",
+        "correctAnswer": "Room",
+        "options": [
+          "Door",
+          "Room",
+          "Close",
+          "Open"
+        ],
+        "correctAnswerFr": "Chambre",
+        "optionsFr": [
+          "Porte",
+          "Chambre",
+          "Fermer",
+          "Ouvrir"
+        ],
+        "explain": "\"Ɗaki\" = Room.",
+        "explainFr": "« Ɗaki » = Chambre."
+      },
+      {
+        "id": "ha-l5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Open\" in Hausa?",
+        "questionFr": "Comment dit-on « Ouvrir » en haoussa ?",
+        "correctAnswer": "Buɗe",
+        "options": [
+          "Ƙofa",
+          "Buɗe",
+          "Kunna",
+          "Ɗaki"
+        ],
+        "explain": "\"Buɗe\" = Open.",
+        "explainFr": "« Buɗe » = Ouvrir."
+      },
+      {
+        "id": "ha-l5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Yaya sunanka?\" mean?",
+        "questionFr": "Que veut dire « Yaya sunanka? » ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "Name",
+          "Goodbye",
+          "How are you?",
+          "What is your name?"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Nom",
+          "Au revoir",
+          "Comment ça va ?",
+          "Comment tu t'appelles ?"
+        ],
+        "explain": "\"Yaya\" = how, \"sunanka\" = your name (to a boy or man; to a girl: \"sunanki\").",
+        "explainFr": "« Yaya » = comment, « sunanka » = ton nom (à un garçon ; à une fille : « sunanki »)."
+      },
+      {
+        "id": "ha-l5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Lafiya lau\" mean?",
+        "questionFr": "Que veut dire « Lafiya lau » ?",
+        "correctAnswer": "I am fine",
+        "options": [
+          "Name",
+          "Hello",
+          "How are you?",
+          "I am fine"
+        ],
+        "correctAnswerFr": "Ça va bien",
+        "optionsFr": [
+          "Nom",
+          "Bonjour",
+          "Comment ça va ?",
+          "Ça va bien"
+        ],
+        "explain": "\"Lafiya\" = health, well-being; \"lau\" = fully: \"in good health\".",
+        "explainFr": "« Lafiya » = santé ; « lau » = tout à fait : « en bonne santé »."
+      },
+      {
+        "id": "ha-l5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hello\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonjour » en haoussa ?",
+        "correctAnswer": "Sannu",
+        "options": [
+          "Sannu",
+          "Barka da zuwa",
+          "Lafiya lau",
+          "Yaya sunanka?"
+        ],
+        "explain": "\"Sannu\" = hello, at any time of day. To someone busy or hurt it also means \"well done\" or \"sorry\".",
+        "explainFr": "« Sannu » = bonjour, à toute heure. À quelqu'un d'occupé ou blessé, il veut aussi dire « bravo » ou « désolé »."
+      },
+      {
+        "id": "ha-l5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Akwati\" mean?",
+        "questionFr": "Que veut dire « Akwati » ?",
+        "correctAnswer": "Box, chest",
+        "options": [
+          "Box, chest",
+          "Chair",
+          "School",
+          "Right"
+        ],
+        "correctAnswerFr": "Coffre",
+        "optionsFr": [
+          "Coffre",
+          "Chaise",
+          "École",
+          "Droite"
+        ],
+        "explain": "\"Akwati\" = Box, chest.",
+        "explainFr": "« Akwati » = Coffre."
+      },
+      {
+        "id": "ha-l5-q16",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "\"Don Allah\" can come first or last: it is still please.",
+        "explainFr": "« Don Allah » peut venir au début ou à la fin : c'est toujours s'il te plaît.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Rufe ƙofa, don Allah."
+        }
+      },
+      {
+        "id": "ha-l5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Hagu\" mean?",
+        "questionFr": "Que veut dire « Hagu » ?",
+        "correctAnswer": "Left",
+        "options": [
+          "Home, house",
+          "Market",
+          "Left",
+          "School"
+        ],
+        "correctAnswerFr": "Gauche",
+        "optionsFr": [
+          "Maison",
+          "Marché",
+          "Gauche",
+          "École"
+        ],
+        "explain": "\"Hagu\" = Left.",
+        "explainFr": "« Hagu » = Gauche."
+      },
+      {
+        "id": "ha-l5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Buɗe\" mean?",
+        "questionFr": "Que veut dire « Buɗe » ?",
+        "correctAnswer": "Open",
+        "options": [
+          "Open",
+          "Door",
+          "Light (switch on)",
+          "Lantern"
+        ],
+        "correctAnswerFr": "Ouvrir",
+        "optionsFr": [
+          "Ouvrir",
+          "Porte",
+          "Allumer",
+          "Lanterne"
+        ],
+        "explain": "\"Buɗe\" = Open.",
+        "explainFr": "« Buɗe » = Ouvrir."
+      },
+      {
+        "id": "ha-l5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Musa says. Tap where the ball goes.",
+        "questionFr": "Fais ce que dit Musa. Touche où va le ballon.",
+        "correctAnswer": "Put the ball under the chair",
+        "options": [
+          "Put the ball on the chair",
+          "Put the ball under the chair",
+          "Put the ball beside the chair",
+          "Put the ball in the chest"
+        ],
+        "correctAnswerFr": "Mets le ballon sous la chaise",
+        "optionsFr": [
+          "Mets le ballon sur la chaise",
+          "Mets le ballon sous la chaise",
+          "Mets le ballon à côté de la chaise",
+          "Mets le ballon dans le coffre"
+        ],
+        "explain": "\"A ƙarƙashin\" = under.",
+        "explainFr": "« A ƙarƙashin » = sous.",
+        "place": {
+          "kind": "ball",
+          "line": "Sa ƙwallo a ƙarƙashin kujera!"
+        }
+      },
+      {
+        "id": "ha-l5-q20",
+        "type": "multiple-choice",
+        "question": "Hausa has letters with a hook: ɓ and ɗ. How are they said?",
+        "questionFr": "Le haoussa a des lettres à crochet : ɓ et ɗ. Comment se disent-elles ?",
+        "correctAnswer": "b and d with the throat pulling in",
+        "options": [
+          "b and d with the throat pulling in",
+          "like p and t",
+          "like m and n",
+          "they are silent"
+        ],
+        "correctAnswerFr": "b et d avec la gorge qui aspire",
+        "optionsFr": [
+          "b et d avec la gorge qui aspire",
+          "comme p et t",
+          "comme m et n",
+          "elles sont muettes"
+        ],
+        "explain": "For ɓ and ɗ the voice box drops a little, so the air goes IN: a deeper, \"gulped\" b and d.",
+        "explainFr": "Pour ɓ et ɗ, le larynx descend un peu et l'air rentre : un b et un d plus profonds, « avalés »."
+      }
+    ]
+  },
+  {
+    "id": "ha-lesson-6",
+    "stageId": "hausa-stage-1",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ina kwana! A day in the town",
+    "titleFr": "Ina kwana ! Une journée en ville",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-l6-q1",
+        "type": "multiple-choice",
+        "question": "7 in the morning. Musa greets you. What does he say?",
+        "questionFr": "7 h du matin. Musa te salue. Que dit-il ?",
+        "correctAnswer": "Good morning",
+        "options": [
+          "Good morning",
+          "Good afternoon",
+          "Good evening",
+          "Good night"
+        ],
+        "correctAnswerFr": "Bonjour (matin)",
+        "optionsFr": [
+          "Bonjour (matin)",
+          "Bon après-midi",
+          "Bonsoir",
+          "Bonne nuit"
+        ],
+        "explain": "\"Ina kwana?\" = good morning (\"how did you sleep?\"). Answer: \"Lafiya lau\".",
+        "explainFr": "« Ina kwana ? » = bonjour (« comment as-tu dormi ? »). Réponse : « Lafiya lau ».",
+        "talk": {
+          "who": "ugo",
+          "line": "Ina kwana!",
+          "wave": true,
+          "reply": "Lafiya lau!"
+        }
+      },
+      {
+        "id": "ha-l6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Yaya sunanka?\" mean?",
+        "questionFr": "Que veut dire « Yaya sunanka? » ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "Name",
+          "Goodbye",
+          "How are you?",
+          "What is your name?"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Nom",
+          "Au revoir",
+          "Comment ça va ?",
+          "Comment tu t'appelles ?"
+        ],
+        "explain": "\"Yaya\" = how, \"sunanka\" = your name (to a boy or man; to a girl: \"sunanki\").",
+        "explainFr": "« Yaya » = comment, « sunanka » = ton nom (à un garçon ; à une fille : « sunanki »)."
+      },
+      {
+        "id": "ha-l6-q3",
+        "type": "type-answer",
+        "question": "Greet Musa back: it is still morning.",
+        "questionFr": "Réponds à Musa : c'est encore le matin.",
+        "correctAnswer": "Ina kwana"
+      },
+      {
+        "id": "ha-l6-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Rufe\" mean?",
+        "questionFr": "Que veut dire « Rufe » ?",
+        "correctAnswer": "Close",
+        "options": [
+          "Please",
+          "Room",
+          "Close",
+          "Lantern"
+        ],
+        "correctAnswerFr": "Fermer",
+        "optionsFr": [
+          "S'il te plaît",
+          "Chambre",
+          "Fermer",
+          "Lanterne"
+        ],
+        "explain": "\"Rufe\" = Close.",
+        "explainFr": "« Rufe » = Fermer."
+      },
+      {
+        "id": "ha-l6-q5",
+        "type": "multiple-choice",
+        "question": "1 pm. Amina is back from the well. What does she say?",
+        "questionFr": "13 h. Amina revient du puits. Que dit-elle ?",
+        "correctAnswer": "Good afternoon",
+        "options": [
+          "Good morning",
+          "Good afternoon",
+          "Good evening",
+          "Good night"
+        ],
+        "correctAnswerFr": "Bon après-midi",
+        "optionsFr": [
+          "Bonjour (matin)",
+          "Bon après-midi",
+          "Bonsoir",
+          "Bonne nuit"
+        ],
+        "explain": "\"Ina wuni?\" = good afternoon (\"how is the day?\").",
+        "explainFr": "« Ina wuni ? » = bon après-midi (« comment va la journée ? »).",
+        "talk": {
+          "who": "ada",
+          "line": "Ina wuni!",
+          "wave": true,
+          "reply": "Lafiya lau!"
+        }
+      },
+      {
+        "id": "ha-l6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"How are you?\" in Hausa?",
+        "questionFr": "Comment dit-on « Comment ça va ? » en haoussa ?",
+        "correctAnswer": "Ina lafiya?",
+        "options": [
+          "Sannu",
+          "Ina lafiya?",
+          "Suna",
+          "Lafiya lau"
+        ],
+        "explain": "\"Ina lafiya?\" = how is your health? It fits anyone, man or woman.",
+        "explainFr": "« Ina lafiya ? » = comment va ta santé ? Ça convient à tout le monde, homme ou femme."
+      },
+      {
+        "id": "ha-l6-q7",
+        "type": "multiple-choice",
+        "question": "You bump into Musa at the well. What do you say?",
+        "questionFr": "Tu bouscules Musa au puits. Que dis-tu ?",
+        "correctAnswer": "Yi haƙuri",
+        "options": [
+          "Yi haƙuri",
+          "Na gode",
+          "Barka da zuwa",
+          "Sai an jima"
+        ],
+        "explain": "\"Yi haƙuri\" = sorry: \"have patience\". Na gode = thank you, Barka da zuwa = welcome, Sai an jima = goodbye.",
+        "explainFr": "« Yi haƙuri » = pardon : « aie de la patience ». Na gode = merci, Barka da zuwa = bienvenue, Sai an jima = au revoir."
+      },
+      {
+        "id": "ha-l6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Makaranta\" mean?",
+        "questionFr": "Que veut dire « Makaranta » ?",
+        "correctAnswer": "School",
+        "options": [
+          "Home, house",
+          "School",
+          "Chair",
+          "Box, chest"
+        ],
+        "correctAnswerFr": "École",
+        "optionsFr": [
+          "Maison",
+          "École",
+          "Chaise",
+          "Coffre"
+        ],
+        "explain": "\"Makaranta\" = School.",
+        "explainFr": "« Makaranta » = École."
+      },
+      {
+        "id": "ha-l6-q9",
+        "type": "multiple-choice",
+        "question": "Amina is thirsty. What does she ask?",
+        "questionFr": "Amina a soif. Que demande-t-elle ?",
+        "correctAnswer": "Please give me water",
+        "options": [
+          "Please give me water",
+          "Where is the water?",
+          "Thank you for the water",
+          "I am going home"
+        ],
+        "correctAnswerFr": "S'il te plaît, donne-moi de l'eau",
+        "optionsFr": [
+          "S'il te plaît, donne-moi de l'eau",
+          "Où est l'eau ?",
+          "Merci pour l'eau",
+          "Je rentre à la maison"
+        ],
+        "explain": "\"Don Allah, ba ni ruwa\": don Allah = please, ba ni = give me, ruwa = water.",
+        "explainFr": "« Don Allah, ba ni ruwa » : don Allah = s'il te plaît, ba ni = donne-moi, ruwa = eau.",
+        "talk": {
+          "who": "ada",
+          "line": "Don Allah, ba ni ruwa.",
+          "reply": "Na gode!"
+        }
+      },
+      {
+        "id": "ha-l6-q10",
+        "type": "type-answer",
+        "question": "Answer Amina: tell her you are fine.",
+        "questionFr": "Réponds à Amina : dis-lui que ça va bien.",
+        "correctAnswer": "Lafiya lau",
+        "explain": "\"Lafiya lau\" = I am fine (in good health).",
+        "explainFr": "« Lafiya lau » = ça va bien."
+      },
+      {
+        "id": "ha-l6-q11",
+        "type": "type-answer",
+        "question": "Amina shares her mangoes with you. Type thank you.",
+        "questionFr": "Amina partage ses mangues avec toi. Écris merci.",
+        "correctAnswer": "Na gode",
+        "explain": "\"Na gode\" = thank you.",
+        "explainFr": "« Na gode » = merci."
+      },
+      {
+        "id": "ha-l6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Kujera\" mean?",
+        "questionFr": "Que veut dire « Kujera » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Market",
+          "Home, house",
+          "Left",
+          "Chair"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Marché",
+          "Maison",
+          "Gauche",
+          "Chaise"
+        ],
+        "explain": "\"Kujera\" = Chair.",
+        "explainFr": "« Kujera » = Chaise."
+      },
+      {
+        "id": "ha-l6-q13",
+        "type": "multiple-choice",
+        "question": "6 pm. Malam Garba, the elder, greets you. What does he say?",
+        "questionFr": "18 h. Malam Garba, l'ancien, te salue. Que dit-il ?",
+        "correctAnswer": "Good evening, my child",
+        "options": [
+          "Good evening, my child",
+          "Good morning, my friend",
+          "Good night, my father",
+          "Welcome to my house"
+        ],
+        "correctAnswerFr": "Bonsoir, mon enfant",
+        "optionsFr": [
+          "Bonsoir, mon enfant",
+          "Bonjour, mon ami",
+          "Bonne nuit, mon père",
+          "Bienvenue chez moi"
+        ],
+        "explain": "\"Barka da yamma\" = good evening, \"ɗana\" = my son, my child. Elders call young people \"ɗana\" (a girl: \"'yata\").",
+        "explainFr": "« Barka da yamma » = bonsoir, « ɗana » = mon fils, mon enfant (une fille : « 'yata »).",
+        "talk": {
+          "who": "elder",
+          "line": "Barka da yamma, ɗana.",
+          "wave": true,
+          "reply": "Yauwa, barka!"
+        }
+      },
+      {
+        "id": "ha-l6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Kasuwa\" mean?",
+        "questionFr": "Que veut dire « Kasuwa » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Box, chest",
+          "School",
+          "Market",
+          "Chair"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Coffre",
+          "École",
+          "Marché",
+          "Chaise"
+        ],
+        "explain": "\"Kasuwa\" = Market.",
+        "explainFr": "« Kasuwa » = Marché."
+      },
+      {
+        "id": "ha-l6-q15",
+        "type": "multiple-choice",
+        "question": "Greet the elder back: it is evening.",
+        "questionFr": "Réponds à l'ancien : c'est le soir.",
+        "correctAnswer": "Barka da yamma",
+        "options": [
+          "Ina kwana",
+          "Ina wuni",
+          "Barka da yamma",
+          "Sai da safe"
+        ],
+        "explain": "Ina kwana = morning, Ina wuni = afternoon, Barka da yamma = evening, Sai da safe = good night.",
+        "explainFr": "Ina kwana = matin, Ina wuni = après-midi, Barka da yamma = soir, Sai da safe = bonne nuit."
+      },
+      {
+        "id": "ha-l6-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"School\" in Hausa?",
+        "questionFr": "Comment dit-on « École » en haoussa ?",
+        "correctAnswer": "Makaranta",
+        "options": [
+          "Makaranta",
+          "Hagu",
+          "Gida",
+          "Kujera"
+        ],
+        "explain": "\"Makaranta\" = School.",
+        "explainFr": "« Makaranta » = École."
+      },
+      {
+        "id": "ha-l6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Kunna\" mean?",
+        "questionFr": "Que veut dire « Kunna » ?",
+        "correctAnswer": "Light (switch on)",
+        "options": [
+          "Light (switch on)",
+          "Please",
+          "Put out (switch off)",
+          "Lantern"
+        ],
+        "correctAnswerFr": "Allumer",
+        "optionsFr": [
+          "Allumer",
+          "S'il te plaît",
+          "Éteindre",
+          "Lanterne"
+        ],
+        "explain": "\"Kunna\" = Light (switch on).",
+        "explainFr": "« Kunna » = Allumer."
+      },
+      {
+        "id": "ha-l6-q18",
+        "type": "multiple-choice",
+        "question": "9 pm. Musa goes home to sleep. What does he say?",
+        "questionFr": "21 h. Musa rentre dormir. Que dit-il ?",
+        "correctAnswer": "Good night",
+        "options": [
+          "Good morning",
+          "Good afternoon",
+          "Good evening",
+          "Good night"
+        ],
+        "correctAnswerFr": "Bonne nuit",
+        "optionsFr": [
+          "Bonjour (matin)",
+          "Bon après-midi",
+          "Bonsoir",
+          "Bonne nuit"
+        ],
+        "explain": "\"Sai da safe\" = good night: \"until the morning\".",
+        "explainFr": "« Sai da safe » = bonne nuit : « jusqu'au matin ».",
+        "talk": {
+          "who": "ugo",
+          "line": "Sai da safe!",
+          "wave": true,
+          "reply": "Sai da safe!"
+        }
+      },
+      {
+        "id": "ha-l6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗaki\" mean?",
+        "questionFr": "Que veut dire « Ɗaki » ?",
+        "correctAnswer": "Room",
+        "options": [
+          "Door",
+          "Room",
+          "Close",
+          "Open"
+        ],
+        "correctAnswerFr": "Chambre",
+        "optionsFr": [
+          "Porte",
+          "Chambre",
+          "Fermer",
+          "Ouvrir"
+        ],
+        "explain": "\"Ɗaki\" = Room.",
+        "explainFr": "« Ɗaki » = Chambre."
+      },
+      {
+        "id": "ha-l6-q20",
+        "type": "multiple-choice",
+        "question": "Amina says \"Sai an jima! Sai gobe.\" What is \"Sai gobe\"?",
+        "questionFr": "Amina dit « Sai an jima ! Sai gobe. » Que veut dire « Sai gobe » ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "See you tomorrow",
+          "Good morning",
+          "Come here",
+          "Sit down"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "À demain",
+          "Bonjour (matin)",
+          "Viens ici",
+          "Assieds-toi"
+        ],
+        "explain": "\"Gobe\" = tomorrow.",
+        "explainFr": "« Gobe » = demain.",
+        "talk": {
+          "who": "ada",
+          "line": "Sai an jima! Sai gobe.",
+          "wave": true,
+          "reply": "Sai gobe!"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-lesson-7",
+    "stageId": "hausa-stage-1",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Jarrabawar Malam: the elder's test",
+    "titleFr": "Jarrabawar Malam : l'épreuve de l'ancien",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-l7-q1",
+        "type": "type-answer",
+        "question": "The elder tests you. Tell him YOUR name: \"Sunana …\"",
+        "questionFr": "L'ancien te met à l'épreuve. Dis-lui TON prénom : « Sunana … »",
+        "correctAnswer": "Sunana …",
+        "explain": "Sunana … = My name is …",
+        "explainFr": "Sunana … = Je m'appelle …",
+        "acceptPrefix": "Sunana",
+        "talk": {
+          "who": "elder",
+          "line": "Barka da zuwa, ɗana! Yaya sunanka?",
+          "wave": true,
+          "reply": "Madalla, {name}!"
+        }
+      },
+      {
+        "id": "ha-l7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Gaba\" mean?",
+        "questionFr": "Que veut dire « Gaba » ?",
+        "correctAnswer": "Straight on",
+        "options": [
+          "Straight on",
+          "Chair",
+          "Box, chest",
+          "Market"
+        ],
+        "correctAnswerFr": "Tout droit",
+        "optionsFr": [
+          "Tout droit",
+          "Chaise",
+          "Coffre",
+          "Marché"
+        ],
+        "explain": "\"Gaba\" = front, ahead: straight on.",
+        "explainFr": "« Gaba » = devant : tout droit."
+      },
+      {
+        "id": "ha-l7-m2",
+        "type": "multiple-choice",
+        "question": "\"ɗa\" (son) and \"da\" (with): what makes them two different words?",
+        "questionFr": "« ɗa » (fils) et « da » (avec) : qu'est-ce qui en fait deux mots ?",
+        "correctAnswer": "The hooked letter",
+        "options": [
+          "The hooked letter",
+          "The vowel",
+          "How long you say it",
+          "Nothing"
+        ],
+        "correctAnswerFr": "La lettre à crochet",
+        "optionsFr": [
+          "La lettre à crochet",
+          "La voyelle",
+          "La durée",
+          "Rien"
+        ],
+        "explain": "The hook changes the word: ɗa = son, da = with. Never drop the hook.",
+        "explainFr": "Le crochet change le mot : ɗa = fils, da = avec. Ne l'oublie jamais."
+      },
+      {
+        "id": "ha-l7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"I understand\" in Hausa?",
+        "questionFr": "Comment dit-on « Je comprends » en haoussa ?",
+        "correctAnswer": "Na gane",
+        "options": [
+          "Da",
+          "Na gane",
+          "Ɗa",
+          "Ɓera"
+        ],
+        "explain": "\"Na\" = I (did), \"gane\" = understand, see.",
+        "explainFr": "« Na » = je, « gane » = comprendre, voir."
+      },
+      {
+        "id": "ha-l7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ground, land\" in Hausa?",
+        "questionFr": "Comment dit-on « Sol, pays » en haoussa ?",
+        "correctAnswer": "Ƙasa",
+        "options": [
+          "Ƙasa",
+          "Don Allah, sake faɗa",
+          "Ɗa",
+          "Ban gane ba"
+        ],
+        "explain": "\"Ƙasa\" with ƙ (a hard k from the throat) = ground, land, country.",
+        "explainFr": "« Ƙasa » avec ƙ (un k dur de la gorge) = sol, terre, pays."
+      },
+      {
+        "id": "ha-l7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Sannu\" mean?",
+        "questionFr": "Que veut dire « Sannu » ?",
+        "correctAnswer": "Hello",
+        "options": [
+          "Hello",
+          "Goodbye",
+          "What is your name?",
+          "Name"
+        ],
+        "correctAnswerFr": "Bonjour",
+        "optionsFr": [
+          "Bonjour",
+          "Au revoir",
+          "Comment tu t'appelles ?",
+          "Nom"
+        ],
+        "explain": "\"Sannu\" = hello, at any time of day. To someone busy or hurt it also means \"well done\" or \"sorry\".",
+        "explainFr": "« Sannu » = bonjour, à toute heure. À quelqu'un d'occupé ou blessé, il veut aussi dire « bravo » ou « désolé »."
+      },
+      {
+        "id": "ha-l7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Yaya sunanka?\" mean?",
+        "questionFr": "Que veut dire « Yaya sunanka? » ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "Name",
+          "Goodbye",
+          "How are you?",
+          "What is your name?"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Nom",
+          "Au revoir",
+          "Comment ça va ?",
+          "Comment tu t'appelles ?"
+        ],
+        "explain": "\"Yaya\" = how, \"sunanka\" = your name (to a boy or man; to a girl: \"sunanki\").",
+        "explainFr": "« Yaya » = comment, « sunanka » = ton nom (à un garçon ; à une fille : « sunanki »)."
+      },
+      {
+        "id": "ha-l7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light (switch on)\" in Hausa?",
+        "questionFr": "Comment dit-on « Allumer » en haoussa ?",
+        "correctAnswer": "Kunna",
+        "options": [
+          "Kashe",
+          "Kunna",
+          "Ƙofa",
+          "Buɗe"
+        ],
+        "explain": "\"Kunna\" = Light (switch on).",
+        "explainFr": "« Kunna » = Allumer."
+      },
+      {
+        "id": "ha-l7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hello\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonjour » en haoussa ?",
+        "correctAnswer": "Sannu",
+        "options": [
+          "Sannu",
+          "Barka da zuwa",
+          "Lafiya lau",
+          "Yaya sunanka?"
+        ],
+        "explain": "\"Sannu\" = hello, at any time of day. To someone busy or hurt it also means \"well done\" or \"sorry\".",
+        "explainFr": "« Sannu » = bonjour, à toute heure. À quelqu'un d'occupé ou blessé, il veut aussi dire « bravo » ou « désolé »."
+      },
+      {
+        "id": "ha-l7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Dama\" mean?",
+        "questionFr": "Que veut dire « Dama » ?",
+        "correctAnswer": "Right",
+        "options": [
+          "Chair",
+          "Market",
+          "Left",
+          "Right"
+        ],
+        "correctAnswerFr": "Droite",
+        "optionsFr": [
+          "Chaise",
+          "Marché",
+          "Gauche",
+          "Droite"
+        ],
+        "explain": "\"Dama\" = Right.",
+        "explainFr": "« Dama » = Droite."
+      },
+      {
+        "id": "ha-l7-m10",
+        "type": "type-answer",
+        "question": "Answer Amina: tell her you are fine.",
+        "questionFr": "Réponds à Amina : dis-lui que ça va bien.",
+        "correctAnswer": "Lafiya lau",
+        "explain": "\"Lafiya lau\" = I am fine (in good health).",
+        "explainFr": "« Lafiya lau » = ça va bien."
+      },
+      {
+        "id": "ha-l7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Son\" in Hausa?",
+        "questionFr": "Comment dit-on « Fils » en haoussa ?",
+        "correctAnswer": "Ɗa",
+        "options": [
+          "Ɓera",
+          "Ƙasa",
+          "Ɗa",
+          "Don Allah, sake faɗa"
+        ],
+        "explain": "\"Ɗa\" with the hooked ɗ = son.",
+        "explainFr": "« Ɗa » avec le ɗ crochet = fils."
+      },
+      {
+        "id": "ha-l7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is your name?\" in Hausa?",
+        "questionFr": "Comment dit-on « Comment tu t'appelles ? » en haoussa ?",
+        "correctAnswer": "Yaya sunanka?",
+        "options": [
+          "Ina lafiya?",
+          "Lafiya lau",
+          "Sannu",
+          "Yaya sunanka?"
+        ],
+        "explain": "\"Yaya\" = how, \"sunanka\" = your name (to a boy or man; to a girl: \"sunanki\").",
+        "explainFr": "« Yaya » = comment, « sunanka » = ton nom (à un garçon ; à une fille : « sunanki »)."
+      },
+      {
+        "id": "ha-l7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Hausa?",
+        "questionFr": "Comment dit-on « Marché » en haoussa ?",
+        "correctAnswer": "Kasuwa",
+        "options": [
+          "Kasuwa",
+          "Hagu",
+          "Kujera",
+          "Makaranta"
+        ],
+        "explain": "\"Kasuwa\" = Market.",
+        "explainFr": "« Kasuwa » = Marché."
+      },
+      {
+        "id": "ha-l7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Hausa?",
+        "questionFr": "Comment dit-on « Porte » en haoussa ?",
+        "correctAnswer": "Ƙofa",
+        "options": [
+          "Rufe",
+          "Fitila",
+          "Ƙofa",
+          "Don Allah"
+        ],
+        "explain": "\"Ƙofa\" = Door.",
+        "explainFr": "« Ƙofa » = Porte."
+      },
+      {
+        "id": "ha-l7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Kashe\" mean?",
+        "questionFr": "Que veut dire « Kashe » ?",
+        "correctAnswer": "Put out (switch off)",
+        "options": [
+          "Open",
+          "Put out (switch off)",
+          "Please",
+          "Door"
+        ],
+        "correctAnswerFr": "Éteindre",
+        "optionsFr": [
+          "Ouvrir",
+          "Éteindre",
+          "S'il te plaît",
+          "Porte"
+        ],
+        "explain": "\"Kashe\" = Put out (switch off).",
+        "explainFr": "« Kashe » = Éteindre."
+      },
+      {
+        "id": "ha-l7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lantern\" in Hausa?",
+        "questionFr": "Comment dit-on « Lanterne » en haoussa ?",
+        "correctAnswer": "Fitila",
+        "options": [
+          "Fitila",
+          "Buɗe",
+          "Ɗaki",
+          "Ƙofa"
+        ],
+        "explain": "\"Fitila\" = Lantern.",
+        "explainFr": "« Fitila » = Lanterne."
+      },
+      {
+        "id": "ha-l7-m17",
+        "type": "multiple-choice",
+        "question": "You bump into Musa at the well. What do you say?",
+        "questionFr": "Tu bouscules Musa au puits. Que dis-tu ?",
+        "correctAnswer": "Yi haƙuri",
+        "options": [
+          "Yi haƙuri",
+          "Na gode",
+          "Barka da zuwa",
+          "Sai an jima"
+        ],
+        "explain": "\"Yi haƙuri\" = sorry: \"have patience\". Na gode = thank you, Barka da zuwa = welcome, Sai an jima = goodbye.",
+        "explainFr": "« Yi haƙuri » = pardon : « aie de la patience ». Na gode = merci, Barka da zuwa = bienvenue, Sai an jima = au revoir."
+      },
+      {
+        "id": "ha-l7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Akwati\" mean?",
+        "questionFr": "Que veut dire « Akwati » ?",
+        "correctAnswer": "Box, chest",
+        "options": [
+          "Box, chest",
+          "Chair",
+          "School",
+          "Right"
+        ],
+        "correctAnswerFr": "Coffre",
+        "optionsFr": [
+          "Coffre",
+          "Chaise",
+          "École",
+          "Droite"
+        ],
+        "explain": "\"Akwati\" = Box, chest.",
+        "explainFr": "« Akwati » = Coffre."
+      },
+      {
+        "id": "ha-l7-q20",
+        "type": "multiple-choice",
+        "question": "The elder is happy with you. What does \"Ka yi ƙoƙari\" mean?",
+        "questionFr": "L'ancien est content. Que veut dire « Ka yi ƙoƙari » ?",
+        "correctAnswer": "You did well",
+        "options": [
+          "You did well",
+          "Go home",
+          "Sit down",
+          "Come back tomorrow"
+        ],
+        "correctAnswerFr": "Tu as bien fait",
+        "optionsFr": [
+          "Tu as bien fait",
+          "Rentre chez toi",
+          "Assieds-toi",
+          "Reviens demain"
+        ],
+        "explain": "\"Ka yi ƙoƙari\" = you made an effort, well done. You are now Ɗan Gari, a child of the town (a girl: 'Yar Gari)!",
+        "explainFr": "« Ka yi ƙoƙari » = tu as fait des efforts, bravo. Te voilà Ɗan Gari, enfant de la ville (une fille : 'Yar Gari) !",
+        "talk": {
+          "who": "elder",
+          "line": "Ka yi ƙoƙari! Yanzu kai ɗan gari ne.",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-s1b-1",
+    "stageId": "hausa-stage-1",
+    "stage": 1,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Safe: the morning",
+    "titleFr": "Safe : le matin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-s1b1-q1",
+        "type": "multiple-choice",
+        "question": "Dawn in the town. Musa comes out of his house. What does he say?",
+        "questionFr": "L'aube en ville. Musa sort de chez lui. Que dit-il ?",
+        "correctAnswer": "Good morning! Did you wake up well?",
+        "options": [
+          "Good morning! Did you wake up well?",
+          "Good night! Sleep well.",
+          "Good afternoon! Are you hungry?",
+          "Welcome! Sit down."
+        ],
+        "correctAnswerFr": "Bonjour ! Tu t'es bien réveillé ?",
+        "optionsFr": [
+          "Bonjour ! Tu t'es bien réveillé ?",
+          "Bonne nuit ! Dors bien.",
+          "Bon après-midi ! Tu as faim ?",
+          "Bienvenue ! Assieds-toi."
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ina kwana! An tashi lafiya?",
+          "wave": true,
+          "reply": "Lafiya lau!"
+        }
+      },
+      {
+        "id": "ha-s1b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Safe\" mean?",
+        "questionFr": "Que veut dire « Safe » ?",
+        "correctAnswer": "Morning",
+        "options": [
+          "Morning blessings",
+          "Morning",
+          "Very well",
+          "Yes"
+        ],
+        "correctAnswerFr": "Matin",
+        "optionsFr": [
+          "Bonne matinée",
+          "Matin",
+          "Très bien",
+          "Oui"
+        ],
+        "explain": "\"Safe\" = Morning.",
+        "explainFr": "« Safe » = Matin."
+      },
+      {
+        "id": "ha-s1b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ina kwana\" mean?",
+        "questionFr": "Que veut dire « Ina kwana » ?",
+        "correctAnswer": "Good morning",
+        "options": [
+          "Did you wake up well?",
+          "Yes",
+          "Good morning",
+          "No"
+        ],
+        "correctAnswerFr": "Bonjour (matin)",
+        "optionsFr": [
+          "Tu t'es bien réveillé ?",
+          "Oui",
+          "Bonjour (matin)",
+          "Non"
+        ],
+        "explain": "\"Ina kwana?\" = how did you sleep? Said until about noon.",
+        "explainFr": "« Ina kwana ? » = comment as-tu dormi ? Jusqu'à midi environ."
+      },
+      {
+        "id": "ha-s1b1-q4",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Gari ya waye\" = the day has dawned. Kashe fitila = put out the lantern.",
+        "explainFr": "« Gari ya waye » = le jour s'est levé. Kashe fitila = éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Gari ya waye. Kashe fitila."
+        }
+      },
+      {
+        "id": "ha-s1b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Barka da safe\" mean?",
+        "questionFr": "Que veut dire « Barka da safe » ?",
+        "correctAnswer": "Morning blessings",
+        "options": [
+          "Morning blessings",
+          "Did you wake up well?",
+          "Very well",
+          "Yes"
+        ],
+        "correctAnswerFr": "Bonne matinée",
+        "optionsFr": [
+          "Bonne matinée",
+          "Tu t'es bien réveillé ?",
+          "Très bien",
+          "Oui"
+        ],
+        "explain": "\"Barka da safe\" = blessings on the morning: another morning greeting.",
+        "explainFr": "« Barka da safe » = bénédiction du matin : une autre salutation du matin."
+      },
+      {
+        "id": "ha-s1b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"An tashi lafiya?\" mean?",
+        "questionFr": "Que veut dire « An tashi lafiya? » ?",
+        "correctAnswer": "Did you wake up well?",
+        "options": [
+          "Morning",
+          "Good morning",
+          "No",
+          "Did you wake up well?"
+        ],
+        "correctAnswerFr": "Tu t'es bien réveillé ?",
+        "optionsFr": [
+          "Matin",
+          "Bonjour (matin)",
+          "Non",
+          "Tu t'es bien réveillé ?"
+        ],
+        "explain": "\"An tashi lafiya?\" = was the waking up in health? It fits anyone.",
+        "explainFr": "« An tashi lafiya ? » = le réveil s'est bien passé ? Ça convient à tout le monde."
+      },
+      {
+        "id": "ha-s1b1-q7",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Morning air: open the door.",
+        "explainFr": "L'air du matin : ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Buɗe ƙofa, don Allah."
+        }
+      },
+      {
+        "id": "ha-s1b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Lafiya ƙalau\" mean?",
+        "questionFr": "Que veut dire « Lafiya ƙalau » ?",
+        "correctAnswer": "Very well",
+        "options": [
+          "Good morning",
+          "Morning",
+          "Very well",
+          "Did you wake up well?"
+        ],
+        "correctAnswerFr": "Très bien",
+        "optionsFr": [
+          "Bonjour (matin)",
+          "Matin",
+          "Très bien",
+          "Tu t'es bien réveillé ?"
+        ],
+        "explain": "\"Ƙalau\" = perfectly: an even happier \"lafiya lau\".",
+        "explainFr": "« Ƙalau » = parfaitement : un « lafiya lau » encore plus content."
+      },
+      {
+        "id": "ha-s1b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ee\" mean?",
+        "questionFr": "Que veut dire « Ee » ?",
+        "correctAnswer": "Yes",
+        "options": [
+          "Very well",
+          "Yes",
+          "Morning blessings",
+          "Good morning"
+        ],
+        "correctAnswerFr": "Oui",
+        "optionsFr": [
+          "Très bien",
+          "Oui",
+          "Bonne matinée",
+          "Bonjour (matin)"
+        ],
+        "explain": "\"Ee\" = Yes.",
+        "explainFr": "« Ee » = Oui."
+      },
+      {
+        "id": "ha-s1b1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ina kwana?\" really ask?",
+        "questionFr": "Que demande vraiment « Ina kwana ? » ?",
+        "correctAnswer": "How did you sleep?",
+        "options": [
+          "How did you sleep?",
+          "Where are you going?",
+          "Did you eat?",
+          "What time is it?"
+        ],
+        "correctAnswerFr": "Comment as-tu dormi ?",
+        "optionsFr": [
+          "Comment as-tu dormi ?",
+          "Où vas-tu ?",
+          "Tu as mangé ?",
+          "Quelle heure est-il ?"
+        ],
+        "explain": "\"Kwana\" = to spend the night: \"how was the night?\" That is why it is a morning greeting.",
+        "explainFr": "« Kwana » = passer la nuit : « comment était la nuit ? » D'où la salutation du matin."
+      },
+      {
+        "id": "ha-s1b1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"A'a\" mean?",
+        "questionFr": "Que veut dire « A'a » ?",
+        "correctAnswer": "No",
+        "options": [
+          "Very well",
+          "No",
+          "Good morning",
+          "Morning"
+        ],
+        "correctAnswerFr": "Non",
+        "optionsFr": [
+          "Très bien",
+          "Non",
+          "Bonjour (matin)",
+          "Matin"
+        ],
+        "explain": "\"A'a\" = No.",
+        "explainFr": "« A'a » = Non."
+      },
+      {
+        "id": "ha-s1b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"No\" in Hausa?",
+        "questionFr": "Comment dit-on « Non » en haoussa ?",
+        "correctAnswer": "A'a",
+        "options": [
+          "Ina kwana",
+          "Barka da safe",
+          "A'a",
+          "Safe"
+        ],
+        "explain": "\"A'a\" = No.",
+        "explainFr": "« A'a » = Non."
+      },
+      {
+        "id": "ha-s1b1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Ina kwana, ɗana. Zauna.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Ina kwana, ɗana. Zauna. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "The elder greets you and says \"Zauna\" = sit down.",
+        "explainFr": "L'ancien te salue et dit « Zauna » = assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Ina kwana, ɗana. Zauna.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-s1b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Morning blessings\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonne matinée » en haoussa ?",
+        "correctAnswer": "Barka da safe",
+        "options": [
+          "Barka da safe",
+          "Ee",
+          "Lafiya ƙalau",
+          "Safe"
+        ],
+        "explain": "\"Barka da safe\" = blessings on the morning: another morning greeting.",
+        "explainFr": "« Barka da safe » = bénédiction du matin : une autre salutation du matin."
+      },
+      {
+        "id": "ha-s1b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Morning\" in Hausa?",
+        "questionFr": "Comment dit-on « Matin » en haoussa ?",
+        "correctAnswer": "Safe",
+        "options": [
+          "Ee",
+          "Barka da safe",
+          "Safe",
+          "An tashi lafiya?"
+        ],
+        "explain": "\"Safe\" = Morning.",
+        "explainFr": "« Safe » = Matin."
+      },
+      {
+        "id": "ha-s1b1-q16",
+        "type": "type-answer",
+        "question": "Answer the elder: very well.",
+        "questionFr": "Réponds à l'ancien : très bien.",
+        "correctAnswer": "Lafiya ƙalau",
+        "talk": {
+          "who": "elder",
+          "line": "An tashi lafiya?",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-s1b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yes\" in Hausa?",
+        "questionFr": "Comment dit-on « Oui » en haoussa ?",
+        "correctAnswer": "Ee",
+        "options": [
+          "Ee",
+          "Lafiya ƙalau",
+          "Barka da safe",
+          "Ina kwana"
+        ],
+        "explain": "\"Ee\" = Yes.",
+        "explainFr": "« Ee » = Oui."
+      },
+      {
+        "id": "ha-s1b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Did you wake up well?\" in Hausa?",
+        "questionFr": "Comment dit-on « Tu t'es bien réveillé ? » en haoussa ?",
+        "correctAnswer": "An tashi lafiya?",
+        "options": [
+          "A'a",
+          "An tashi lafiya?",
+          "Ee",
+          "Ina kwana"
+        ],
+        "explain": "\"An tashi lafiya?\" = was the waking up in health? It fits anyone.",
+        "explainFr": "« An tashi lafiya ? » = le réveil s'est bien passé ? Ça convient à tout le monde."
+      },
+      {
+        "id": "ha-s1b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good morning\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonjour (matin) » en haoussa ?",
+        "correctAnswer": "Ina kwana",
+        "options": [
+          "Lafiya ƙalau",
+          "Ee",
+          "Ina kwana",
+          "An tashi lafiya?"
+        ],
+        "explain": "\"Ina kwana?\" = how did you sleep? Said until about noon.",
+        "explainFr": "« Ina kwana ? » = comment as-tu dormi ? Jusqu'à midi environ."
+      },
+      {
+        "id": "ha-s1b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Very well\" in Hausa?",
+        "questionFr": "Comment dit-on « Très bien » en haoussa ?",
+        "correctAnswer": "Lafiya ƙalau",
+        "options": [
+          "Lafiya ƙalau",
+          "Safe",
+          "Ee",
+          "An tashi lafiya?"
+        ],
+        "explain": "\"Ƙalau\" = perfectly: an even happier \"lafiya lau\".",
+        "explainFr": "« Ƙalau » = parfaitement : un « lafiya lau » encore plus content."
+      }
+    ]
+  },
+  {
+    "id": "ha-s1b-2",
+    "stageId": "hausa-stage-1",
+    "stage": 1,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Rana: the afternoon",
+    "titleFr": "Rana : l'après-midi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-s1b2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Rana\" mean?",
+        "questionFr": "Que veut dire « Rana » ?",
+        "correctAnswer": "Sun, daytime",
+        "options": [
+          "No tiredness",
+          "Welcome back",
+          "Well done at work",
+          "Sun, daytime"
+        ],
+        "correctAnswerFr": "Soleil, journée",
+        "optionsFr": [
+          "Pas de fatigue",
+          "Bon retour",
+          "Bon travail",
+          "Soleil, journée"
+        ],
+        "explain": "\"Rana\" = the sun, and the daytime it brings.",
+        "explainFr": "« Rana » = le soleil, et la journée."
+      },
+      {
+        "id": "ha-s1b2-q2",
+        "type": "multiple-choice",
+        "question": "Noon. Amina greets you in the yard. What does she say?",
+        "questionFr": "Midi. Amina te salue dans la cour. Que dit-elle ?",
+        "correctAnswer": "Good afternoon",
+        "options": [
+          "Good morning",
+          "Good afternoon",
+          "Good evening",
+          "Good night"
+        ],
+        "correctAnswerFr": "Bon après-midi",
+        "optionsFr": [
+          "Bonjour (matin)",
+          "Bon après-midi",
+          "Bonsoir",
+          "Bonne nuit"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ina wuni!",
+          "wave": true,
+          "reply": "Lafiya lau!"
+        }
+      },
+      {
+        "id": "ha-s1b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ina wuni\" mean?",
+        "questionFr": "Que veut dire « Ina wuni » ?",
+        "correctAnswer": "Good afternoon",
+        "options": [
+          "How is the tiredness?",
+          "Good afternoon",
+          "Sun, daytime",
+          "No tiredness"
+        ],
+        "correctAnswerFr": "Bon après-midi",
+        "optionsFr": [
+          "Et la fatigue ?",
+          "Bon après-midi",
+          "Soleil, journée",
+          "Pas de fatigue"
+        ],
+        "explain": "\"Ina wuni?\" = how is the day going? From midday to evening.",
+        "explainFr": "« Ina wuni ? » = comment va la journée ? De midi au soir."
+      },
+      {
+        "id": "ha-s1b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Aiki\" mean?",
+        "questionFr": "Que veut dire « Aiki » ?",
+        "correctAnswer": "Work",
+        "options": [
+          "Work",
+          "Sun, daytime",
+          "Well done at work",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Travail",
+        "optionsFr": [
+          "Travail",
+          "Soleil, journée",
+          "Bon travail",
+          "Bon retour"
+        ],
+        "explain": "\"Aiki\" = Work.",
+        "explainFr": "« Aiki » = Travail."
+      },
+      {
+        "id": "ha-s1b2-q5",
+        "type": "multiple-choice",
+        "question": "Musa is sweeping the yard in the hot sun. What do you say to him?",
+        "questionFr": "Musa balaie la cour sous le soleil. Que lui dis-tu ?",
+        "correctAnswer": "Sannu da aiki",
+        "options": [
+          "Sannu da aiki",
+          "Sai da safe",
+          "Yi haƙuri",
+          "Barka da dawowa"
+        ],
+        "explain": "Sannu da aiki = well done at work. Hausa greets people in what they are doing.",
+        "explainFr": "Sannu da aiki = bon travail. En haoussa, on salue les gens dans ce qu'ils font."
+      },
+      {
+        "id": "ha-s1b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sannu da aiki\" mean?",
+        "questionFr": "Que veut dire « Sannu da aiki » ?",
+        "correctAnswer": "Well done at work",
+        "options": [
+          "Welcome back",
+          "Work",
+          "No tiredness",
+          "Well done at work"
+        ],
+        "correctAnswerFr": "Bon travail",
+        "optionsFr": [
+          "Bon retour",
+          "Travail",
+          "Pas de fatigue",
+          "Bon travail"
+        ],
+        "explain": "\"Sannu da aiki\" greets someone who is working: \"well done, keep going\".",
+        "explainFr": "« Sannu da aiki » salue quelqu'un qui travaille : « bravo, courage »."
+      },
+      {
+        "id": "ha-s1b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yaya gajiya?\" mean?",
+        "questionFr": "Que veut dire « Yaya gajiya? » ?",
+        "correctAnswer": "How is the tiredness?",
+        "options": [
+          "Sun, daytime",
+          "Work",
+          "How is the tiredness?",
+          "Good afternoon"
+        ],
+        "correctAnswerFr": "Et la fatigue ?",
+        "optionsFr": [
+          "Soleil, journée",
+          "Travail",
+          "Et la fatigue ?",
+          "Bon après-midi"
+        ],
+        "explain": "Hausa asks after the tiredness of someone who has worked or travelled.",
+        "explainFr": "On demande des nouvelles de la fatigue de quelqu'un qui a travaillé ou voyagé."
+      },
+      {
+        "id": "ha-s1b2-q8",
+        "type": "multiple-choice",
+        "question": "Musa comes home from school: \"Na dawo!\" What do you answer?",
+        "questionFr": "Musa rentre de l'école : « Na dawo ! » Que réponds-tu ?",
+        "correctAnswer": "Barka da dawowa",
+        "options": [
+          "Barka da dawowa",
+          "Sai an jima",
+          "Yi haƙuri",
+          "Sai da safe"
+        ],
+        "explain": "\"Na dawo\" = I am back. \"Barka da dawowa\" = welcome back.",
+        "explainFr": "« Na dawo » = je suis rentré. « Barka da dawowa » = bon retour.",
+        "talk": {
+          "who": "ugo",
+          "line": "Na dawo!",
+          "wave": true,
+          "reply": "Na gode!"
+        }
+      },
+      {
+        "id": "ha-s1b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ba gajiya\" mean?",
+        "questionFr": "Que veut dire « Ba gajiya » ?",
+        "correctAnswer": "No tiredness",
+        "options": [
+          "Welcome back",
+          "How is the tiredness?",
+          "No tiredness",
+          "Sun, daytime"
+        ],
+        "correctAnswerFr": "Pas de fatigue",
+        "optionsFr": [
+          "Bon retour",
+          "Et la fatigue ?",
+          "Pas de fatigue",
+          "Soleil, journée"
+        ],
+        "explain": "The polite answer: \"no tiredness at all\".",
+        "explainFr": "La réponse polie : « pas de fatigue du tout »."
+      },
+      {
+        "id": "ha-s1b2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Barka da dawowa\" mean?",
+        "questionFr": "Que veut dire « Barka da dawowa » ?",
+        "correctAnswer": "Welcome back",
+        "options": [
+          "Welcome back",
+          "No tiredness",
+          "How is the tiredness?",
+          "Sun, daytime"
+        ],
+        "correctAnswerFr": "Bon retour",
+        "optionsFr": [
+          "Bon retour",
+          "Pas de fatigue",
+          "Et la fatigue ?",
+          "Soleil, journée"
+        ],
+        "explain": "\"Dawowa\" = coming back.",
+        "explainFr": "« Dawowa » = le retour."
+      },
+      {
+        "id": "ha-s1b2-q11",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Zo nan!\"",
+        "questionFr": "Fais ce que dit Amina : « Zo nan! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "\"Zo nan\" = come here: zo = come, nan = here.",
+        "explainFr": "« Zo nan » = viens ici : zo = viens, nan = ici.",
+        "act": {
+          "scene": "obi",
+          "line": "Zo nan!",
+          "npc": "woman",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ha-s1b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work\" in Hausa?",
+        "questionFr": "Comment dit-on « Travail » en haoussa ?",
+        "correctAnswer": "Aiki",
+        "options": [
+          "Aiki",
+          "Ba gajiya",
+          "Ina wuni",
+          "Yaya gajiya?"
+        ],
+        "explain": "\"Aiki\" = Work.",
+        "explainFr": "« Aiki » = Travail."
+      },
+      {
+        "id": "ha-s1b2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"How is the tiredness?\" in Hausa?",
+        "questionFr": "Comment dit-on « Et la fatigue ? » en haoussa ?",
+        "correctAnswer": "Yaya gajiya?",
+        "options": [
+          "Yaya gajiya?",
+          "Ba gajiya",
+          "Sannu da aiki",
+          "Ina wuni"
+        ],
+        "explain": "Hausa asks after the tiredness of someone who has worked or travelled.",
+        "explainFr": "On demande des nouvelles de la fatigue de quelqu'un qui a travaillé ou voyagé."
+      },
+      {
+        "id": "ha-s1b2-q14",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Don Allah, kawo ruwa.\"",
+        "questionFr": "Fais ce que dit Amina : « Don Allah, kawo ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Kawo ruwa\" = bring water: kawo = bring, ruwa = water.",
+        "explainFr": "« Kawo ruwa » = apporte de l'eau : kawo = apporter, ruwa = eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Don Allah, kawo ruwa.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-s1b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sun, daytime\" in Hausa?",
+        "questionFr": "Comment dit-on « Soleil, journée » en haoussa ?",
+        "correctAnswer": "Rana",
+        "options": [
+          "Aiki",
+          "Sannu da aiki",
+          "Rana",
+          "Ba gajiya"
+        ],
+        "explain": "\"Rana\" = the sun, and the daytime it brings.",
+        "explainFr": "« Rana » = le soleil, et la journée."
+      },
+      {
+        "id": "ha-s1b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done at work\" in Hausa?",
+        "questionFr": "Comment dit-on « Bon travail » en haoussa ?",
+        "correctAnswer": "Sannu da aiki",
+        "options": [
+          "Ba gajiya",
+          "Ina wuni",
+          "Barka da dawowa",
+          "Sannu da aiki"
+        ],
+        "explain": "\"Sannu da aiki\" greets someone who is working: \"well done, keep going\".",
+        "explainFr": "« Sannu da aiki » salue quelqu'un qui travaille : « bravo, courage »."
+      },
+      {
+        "id": "ha-s1b2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back\" in Hausa?",
+        "questionFr": "Comment dit-on « Bon retour » en haoussa ?",
+        "correctAnswer": "Barka da dawowa",
+        "options": [
+          "Sannu da aiki",
+          "Ba gajiya",
+          "Barka da dawowa",
+          "Yaya gajiya?"
+        ],
+        "explain": "\"Dawowa\" = coming back.",
+        "explainFr": "« Dawowa » = le retour."
+      },
+      {
+        "id": "ha-s1b2-q18",
+        "type": "multiple-choice",
+        "question": "Malam Garba comes back from the farm. What do you ask him?",
+        "questionFr": "Malam Garba revient de la ferme. Que lui demandes-tu ?",
+        "correctAnswer": "Yaya gajiya?",
+        "options": [
+          "Yaya gajiya?",
+          "Sai da safe",
+          "Na dawo",
+          "Ina kwana?"
+        ],
+        "explain": "After work: \"Yaya gajiya?\" He answers \"Ba gajiya\" (no tiredness), even when he is tired!",
+        "explainFr": "Après le travail : « Yaya gajiya ? » Il répond « Ba gajiya », même s'il est fatigué !",
+        "talk": {
+          "who": "elder",
+          "line": "Ba gajiya!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ha-s1b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good afternoon\" in Hausa?",
+        "questionFr": "Comment dit-on « Bon après-midi » en haoussa ?",
+        "correctAnswer": "Ina wuni",
+        "options": [
+          "Rana",
+          "Ina wuni",
+          "Sannu da aiki",
+          "Ba gajiya"
+        ],
+        "explain": "\"Ina wuni?\" = how is the day going? From midday to evening.",
+        "explainFr": "« Ina wuni ? » = comment va la journée ? De midi au soir."
+      },
+      {
+        "id": "ha-s1b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"No tiredness\" in Hausa?",
+        "questionFr": "Comment dit-on « Pas de fatigue » en haoussa ?",
+        "correctAnswer": "Ba gajiya",
+        "options": [
+          "Sannu da aiki",
+          "Ba gajiya",
+          "Yaya gajiya?",
+          "Barka da dawowa"
+        ],
+        "explain": "The polite answer: \"no tiredness at all\".",
+        "explainFr": "La réponse polie : « pas de fatigue du tout »."
+      }
+    ]
+  },
+  {
+    "id": "ha-s1b-3",
+    "stageId": "hausa-stage-1",
+    "stage": 1,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Yamma da dare: evening and night",
+    "titleFr": "Yamma da dare : le soir et la nuit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-s1b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Yamma\" mean?",
+        "questionFr": "Que veut dire « Yamma » ?",
+        "correctAnswer": "Evening",
+        "options": [
+          "Sleep well",
+          "Evening",
+          "Good evening",
+          "Good night"
+        ],
+        "correctAnswerFr": "Soir",
+        "optionsFr": [
+          "Dors bien",
+          "Soir",
+          "Bonsoir",
+          "Bonne nuit"
+        ],
+        "explain": "\"Yamma\" = Evening.",
+        "explainFr": "« Yamma » = Soir."
+      },
+      {
+        "id": "ha-s1b3-q2",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "\"Dare ya yi\" = night has come. Kunna fitila = light the lantern.",
+        "explainFr": "« Dare ya yi » = la nuit est tombée. Kunna fitila = allume la lanterne.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Dare ya yi. Kunna fitila."
+        }
+      },
+      {
+        "id": "ha-s1b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dare\" mean?",
+        "questionFr": "Que veut dire « Dare » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "My friend",
+          "Good evening",
+          "Evening",
+          "Night"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Mon ami",
+          "Bonsoir",
+          "Soir",
+          "Nuit"
+        ],
+        "explain": "\"Dare\" = Night.",
+        "explainFr": "« Dare » = Nuit."
+      },
+      {
+        "id": "ha-s1b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Barka da yamma\" mean?",
+        "questionFr": "Que veut dire « Barka da yamma » ?",
+        "correctAnswer": "Good evening",
+        "options": [
+          "Evening",
+          "Good evening",
+          "Night",
+          "My friend"
+        ],
+        "correctAnswerFr": "Bonsoir",
+        "optionsFr": [
+          "Soir",
+          "Bonsoir",
+          "Nuit",
+          "Mon ami"
+        ],
+        "explain": "\"Barka da yamma\" = Good evening.",
+        "explainFr": "« Barka da yamma » = Bonsoir."
+      },
+      {
+        "id": "ha-s1b3-q5",
+        "type": "multiple-choice",
+        "question": "6 pm. The elder greets you on his way home. What does he say?",
+        "questionFr": "18 h. L'ancien te salue en rentrant. Que dit-il ?",
+        "correctAnswer": "Good evening",
+        "options": [
+          "Good morning",
+          "Good afternoon",
+          "Good evening",
+          "Good night"
+        ],
+        "correctAnswerFr": "Bonsoir",
+        "optionsFr": [
+          "Bonjour (matin)",
+          "Bon après-midi",
+          "Bonsoir",
+          "Bonne nuit"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Barka da yamma!",
+          "wave": true,
+          "reply": "Yauwa, barka!"
+        }
+      },
+      {
+        "id": "ha-s1b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sai da safe\" mean?",
+        "questionFr": "Que veut dire « Sai da safe » ?",
+        "correctAnswer": "Good night",
+        "options": [
+          "Good night",
+          "Sleep well",
+          "My friend",
+          "Good evening"
+        ],
+        "correctAnswerFr": "Bonne nuit",
+        "optionsFr": [
+          "Bonne nuit",
+          "Dors bien",
+          "Mon ami",
+          "Bonsoir"
+        ],
+        "explain": "\"Sai da safe\" = until the morning: good night.",
+        "explainFr": "« Sai da safe » = jusqu'au matin : bonne nuit."
+      },
+      {
+        "id": "ha-s1b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"A kwana lafiya\" mean?",
+        "questionFr": "Que veut dire « A kwana lafiya » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Good evening",
+          "Sleep well",
+          "Night",
+          "Good night"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Bonsoir",
+          "Dors bien",
+          "Nuit",
+          "Bonne nuit"
+        ],
+        "explain": "\"A kwana lafiya\" = may the night be in health.",
+        "explainFr": "« A kwana lafiya » = que la nuit soit paisible."
+      },
+      {
+        "id": "ha-s1b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Abokina\" mean?",
+        "questionFr": "Que veut dire « Abokina » ?",
+        "correctAnswer": "My friend",
+        "options": [
+          "Night",
+          "Evening",
+          "My friend",
+          "Sleep well"
+        ],
+        "correctAnswerFr": "Mon ami",
+        "optionsFr": [
+          "Nuit",
+          "Soir",
+          "Mon ami",
+          "Dors bien"
+        ],
+        "explain": "\"Aboki\" = friend, \"-na\" = my. A girl says \"ƙawata\" for her girl friend.",
+        "explainFr": "« Aboki » = ami, « -na » = mon. Une fille dit « ƙawata » pour son amie."
+      },
+      {
+        "id": "ha-s1b3-q9",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door, then \"Sai da safe\" = good night.",
+        "explainFr": "La nuit : ferme la porte, puis « Sai da safe » = bonne nuit.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Rufe ƙofa. Sai da safe!"
+        }
+      },
+      {
+        "id": "ha-s1b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"My friend\" in Hausa?",
+        "questionFr": "Comment dit-on « Mon ami » en haoussa ?",
+        "correctAnswer": "Abokina",
+        "options": [
+          "Sai da safe",
+          "Dare",
+          "Abokina",
+          "Barka da yamma"
+        ],
+        "explain": "\"Aboki\" = friend, \"-na\" = my. A girl says \"ƙawata\" for her girl friend.",
+        "explainFr": "« Aboki » = ami, « -na » = mon. Une fille dit « ƙawata » pour son amie."
+      },
+      {
+        "id": "ha-s1b3-q11",
+        "type": "type-answer",
+        "question": "Type \"Night\" in Hausa",
+        "questionFr": "Écris « Nuit » en haoussa",
+        "correctAnswer": "Dare",
+        "explain": "\"Dare\" = Night.",
+        "explainFr": "« Dare » = Nuit."
+      },
+      {
+        "id": "ha-s1b3-q12",
+        "type": "multiple-choice",
+        "question": "Musa goes to bed. What does he wish you?",
+        "questionFr": "Musa va se coucher. Que te souhaite-t-il ?",
+        "correctAnswer": "Good night, sleep well",
+        "options": [
+          "Good night, sleep well",
+          "Good morning, my friend",
+          "Welcome back",
+          "Well done at work"
+        ],
+        "correctAnswerFr": "Bonne nuit, dors bien",
+        "optionsFr": [
+          "Bonne nuit, dors bien",
+          "Bonjour, mon ami",
+          "Bon retour",
+          "Bon travail"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Sai da safe, abokina. A kwana lafiya!",
+          "wave": true,
+          "reply": "Sai da safe!"
+        }
+      },
+      {
+        "id": "ha-s1b3-q13",
+        "type": "type-answer",
+        "question": "Type \"Evening\" in Hausa",
+        "questionFr": "Écris « Soir » en haoussa",
+        "correctAnswer": "Yamma",
+        "explain": "\"Yamma\" = Evening.",
+        "explainFr": "« Yamma » = Soir."
+      },
+      {
+        "id": "ha-s1b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good night\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonne nuit » en haoussa ?",
+        "correctAnswer": "Sai da safe",
+        "options": [
+          "Sai da safe",
+          "A kwana lafiya",
+          "Dare",
+          "Abokina"
+        ],
+        "explain": "\"Sai da safe\" = until the morning: good night.",
+        "explainFr": "« Sai da safe » = jusqu'au matin : bonne nuit."
+      },
+      {
+        "id": "ha-s1b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Evening\" in Hausa?",
+        "questionFr": "Comment dit-on « Soir » en haoussa ?",
+        "correctAnswer": "Yamma",
+        "options": [
+          "Dare",
+          "Sai da safe",
+          "Barka da yamma",
+          "Yamma"
+        ],
+        "explain": "\"Yamma\" = Evening.",
+        "explainFr": "« Yamma » = Soir."
+      },
+      {
+        "id": "ha-s1b3-q16",
+        "type": "multiple-choice",
+        "question": "9 pm. Which greeting is the best fit now?",
+        "questionFr": "21 h. Quelle salutation convient le mieux ?",
+        "correctAnswer": "Sai da safe",
+        "options": [
+          "Ina kwana",
+          "Ina wuni",
+          "Barka da yamma",
+          "Sai da safe"
+        ],
+        "explain": "Late at night, when people part to sleep: Sai da safe.",
+        "explainFr": "Tard le soir, quand on se quitte pour dormir : Sai da safe."
+      },
+      {
+        "id": "ha-s1b3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Hausa?",
+        "questionFr": "Comment dit-on « Nuit » en haoussa ?",
+        "correctAnswer": "Dare",
+        "options": [
+          "Yamma",
+          "Sai da safe",
+          "Dare",
+          "A kwana lafiya"
+        ],
+        "explain": "\"Dare\" = Night.",
+        "explainFr": "« Dare » = Nuit."
+      },
+      {
+        "id": "ha-s1b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good evening\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonsoir » en haoussa ?",
+        "correctAnswer": "Barka da yamma",
+        "options": [
+          "Sai da safe",
+          "Dare",
+          "A kwana lafiya",
+          "Barka da yamma"
+        ],
+        "explain": "\"Barka da yamma\" = Good evening.",
+        "explainFr": "« Barka da yamma » = Bonsoir."
+      },
+      {
+        "id": "ha-s1b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep well\" in Hausa?",
+        "questionFr": "Comment dit-on « Dors bien » en haoussa ?",
+        "correctAnswer": "A kwana lafiya",
+        "options": [
+          "A kwana lafiya",
+          "Yamma",
+          "Abokina",
+          "Sai da safe"
+        ],
+        "explain": "\"A kwana lafiya\" = may the night be in health.",
+        "explainFr": "« A kwana lafiya » = que la nuit soit paisible."
+      },
+      {
+        "id": "ha-s1b3-q20",
+        "type": "type-answer",
+        "question": "Type \"Good evening\" in Hausa",
+        "questionFr": "Écris « Bonsoir » en haoussa",
+        "correctAnswer": "Barka da yamma",
+        "explain": "\"Barka da yamma\" = Good evening.",
+        "explainFr": "« Barka da yamma » = Bonsoir."
+      }
+    ]
+  },
+  {
+    "id": "ha-s1b-4",
+    "stageId": "hausa-stage-1",
+    "stage": 1,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Yau, gobe, jiya: today, tomorrow, yesterday",
+    "titleFr": "Yau, gobe, jiya : aujourd'hui, demain, hier",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-s1b4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Yau\" mean?",
+        "questionFr": "Que veut dire « Yau » ?",
+        "correctAnswer": "Today",
+        "options": [
+          "Tomorrow",
+          "Today",
+          "Every day",
+          "See you tomorrow"
+        ],
+        "correctAnswerFr": "Aujourd'hui",
+        "optionsFr": [
+          "Demain",
+          "Aujourd'hui",
+          "Chaque jour",
+          "À demain"
+        ],
+        "explain": "\"Yau\" = Today.",
+        "explainFr": "« Yau » = Aujourd'hui."
+      },
+      {
+        "id": "ha-s1b4-q2",
+        "type": "multiple-choice",
+        "question": "Amina leaves the market: \"Sai an jima! Sai gobe!\" When will you see her?",
+        "questionFr": "Amina quitte le marché : « Sai an jima ! Sai gobe ! » Quand la reverras-tu ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Tomorrow",
+          "Yesterday",
+          "Today",
+          "Next week"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Demain",
+          "Hier",
+          "Aujourd'hui",
+          "La semaine prochaine"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Sai an jima! Sai gobe!",
+          "wave": true,
+          "reply": "Sai gobe!"
+        }
+      },
+      {
+        "id": "ha-s1b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Gobe\" mean?",
+        "questionFr": "Que veut dire « Gobe » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Yesterday",
+          "Tomorrow",
+          "See you tomorrow",
+          "Week"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Hier",
+          "Demain",
+          "À demain",
+          "Semaine"
+        ],
+        "explain": "\"Gobe\" = Tomorrow.",
+        "explainFr": "« Gobe » = Demain."
+      },
+      {
+        "id": "ha-s1b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Jiya\" mean?",
+        "questionFr": "Que veut dire « Jiya » ?",
+        "correctAnswer": "Yesterday",
+        "options": [
+          "See you tomorrow",
+          "Every day",
+          "Yesterday",
+          "Today"
+        ],
+        "correctAnswerFr": "Hier",
+        "optionsFr": [
+          "À demain",
+          "Chaque jour",
+          "Hier",
+          "Aujourd'hui"
+        ],
+        "explain": "\"Jiya\" = Yesterday.",
+        "explainFr": "« Jiya » = Hier."
+      },
+      {
+        "id": "ha-s1b4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Sai gobe\" mean?",
+        "questionFr": "Que veut dire « Sai gobe » ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "Every day",
+          "Week",
+          "See you tomorrow",
+          "Today"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "Chaque jour",
+          "Semaine",
+          "À demain",
+          "Aujourd'hui"
+        ],
+        "explain": "\"Sai gobe\" = See you tomorrow.",
+        "explainFr": "« Sai gobe » = À demain."
+      },
+      {
+        "id": "ha-s1b4-q6",
+        "type": "multiple-choice",
+        "question": "Musa says \"Na je kasuwa jiya.\" When did he go to the market?",
+        "questionFr": "Musa dit « Na je kasuwa jiya. » Quand est-il allé au marché ?",
+        "correctAnswer": "Yesterday",
+        "options": [
+          "Yesterday",
+          "Today",
+          "Tomorrow",
+          "Every day"
+        ],
+        "correctAnswerFr": "Hier",
+        "optionsFr": [
+          "Hier",
+          "Aujourd'hui",
+          "Demain",
+          "Chaque jour"
+        ],
+        "explain": "\"Na je\" = I went, \"kasuwa\" = (to the) market, \"jiya\" = yesterday.",
+        "explainFr": "« Na je » = je suis allé, « kasuwa » = (au) marché, « jiya » = hier.",
+        "talk": {
+          "who": "ugo",
+          "line": "Na je kasuwa jiya."
+        }
+      },
+      {
+        "id": "ha-s1b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Sai wani lokaci\" mean?",
+        "questionFr": "Que veut dire « Sai wani lokaci » ?",
+        "correctAnswer": "See you another time",
+        "options": [
+          "See you another time",
+          "Today",
+          "Every day",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "À une autre fois",
+        "optionsFr": [
+          "À une autre fois",
+          "Aujourd'hui",
+          "Chaque jour",
+          "Demain"
+        ],
+        "explain": "\"Wani lokaci\" = another time.",
+        "explainFr": "« Wani lokaci » = une autre fois."
+      },
+      {
+        "id": "ha-s1b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kullum\" mean?",
+        "questionFr": "Que veut dire « Kullum » ?",
+        "correctAnswer": "Every day",
+        "options": [
+          "Tomorrow",
+          "See you another time",
+          "Every day",
+          "See you tomorrow"
+        ],
+        "correctAnswerFr": "Chaque jour",
+        "optionsFr": [
+          "Demain",
+          "À une autre fois",
+          "Chaque jour",
+          "À demain"
+        ],
+        "explain": "\"Kullum\" = Every day.",
+        "explainFr": "« Kullum » = Chaque jour."
+      },
+      {
+        "id": "ha-s1b4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mako\" mean?",
+        "questionFr": "Que veut dire « Mako » ?",
+        "correctAnswer": "Week",
+        "options": [
+          "Tomorrow",
+          "See you tomorrow",
+          "Yesterday",
+          "Week"
+        ],
+        "correctAnswerFr": "Semaine",
+        "optionsFr": [
+          "Demain",
+          "À demain",
+          "Hier",
+          "Semaine"
+        ],
+        "explain": "\"Mako\" = Week.",
+        "explainFr": "« Mako » = Semaine."
+      },
+      {
+        "id": "ha-s1b4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Ɗauki kwandona, don Allah.\"",
+        "questionFr": "Fais ce que dit Amina : « Ɗauki kwandona, don Allah. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Ɗauki\" = pick up, \"kwando\" = basket, \"-na\" = my.",
+        "explainFr": "« Ɗauki » = ramasse, « kwando » = panier, « -na » = mon.",
+        "act": {
+          "scene": "obi",
+          "line": "Ɗauki kwandona, don Allah.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-s1b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today\" in Hausa?",
+        "questionFr": "Comment dit-on « Aujourd'hui » en haoussa ?",
+        "correctAnswer": "Yau",
+        "options": [
+          "Yau",
+          "Gobe",
+          "Jiya",
+          "Mako"
+        ],
+        "explain": "\"Yau\" = Today.",
+        "explainFr": "« Yau » = Aujourd'hui."
+      },
+      {
+        "id": "ha-s1b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"See you tomorrow\" in Hausa?",
+        "questionFr": "Comment dit-on « À demain » en haoussa ?",
+        "correctAnswer": "Sai gobe",
+        "options": [
+          "Gobe",
+          "Sai wani lokaci",
+          "Sai gobe",
+          "Kullum"
+        ],
+        "explain": "\"Sai gobe\" = See you tomorrow.",
+        "explainFr": "« Sai gobe » = À demain."
+      },
+      {
+        "id": "ha-s1b4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Week\" in Hausa?",
+        "questionFr": "Comment dit-on « Semaine » en haoussa ?",
+        "correctAnswer": "Mako",
+        "options": [
+          "Mako",
+          "Yau",
+          "Sai gobe",
+          "Kullum"
+        ],
+        "explain": "\"Mako\" = Week.",
+        "explainFr": "« Mako » = Semaine."
+      },
+      {
+        "id": "ha-s1b4-q14",
+        "type": "multiple-choice",
+        "question": "Which word means \"today\"?",
+        "questionFr": "Quel mot veut dire « aujourd'hui » ?",
+        "correctAnswer": "Yau",
+        "options": [
+          "Yau",
+          "Gobe",
+          "Jiya",
+          "Mako"
+        ]
+      },
+      {
+        "id": "ha-s1b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yesterday\" in Hausa?",
+        "questionFr": "Comment dit-on « Hier » en haoussa ?",
+        "correctAnswer": "Jiya",
+        "options": [
+          "Jiya",
+          "Mako",
+          "Gobe",
+          "Sai gobe"
+        ],
+        "explain": "\"Jiya\" = Yesterday.",
+        "explainFr": "« Jiya » = Hier."
+      },
+      {
+        "id": "ha-s1b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Hausa?",
+        "questionFr": "Comment dit-on « Demain » en haoussa ?",
+        "correctAnswer": "Gobe",
+        "options": [
+          "Sai gobe",
+          "Gobe",
+          "Jiya",
+          "Yau"
+        ],
+        "explain": "\"Gobe\" = Tomorrow.",
+        "explainFr": "« Gobe » = Demain."
+      },
+      {
+        "id": "ha-s1b4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Every day\" in Hausa?",
+        "questionFr": "Comment dit-on « Chaque jour » en haoussa ?",
+        "correctAnswer": "Kullum",
+        "options": [
+          "Sai gobe",
+          "Yau",
+          "Kullum",
+          "Sai wani lokaci"
+        ],
+        "explain": "\"Kullum\" = Every day.",
+        "explainFr": "« Kullum » = Chaque jour."
+      },
+      {
+        "id": "ha-s1b4-q18",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Tashi! Mu tafi.\"",
+        "questionFr": "Fais ce que dit Musa : « Tashi! Mu tafi. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "\"Tashi\" = get up. \"Mu tafi\" = let us go.",
+        "explainFr": "« Tashi » = lève-toi. « Mu tafi » = allons-y.",
+        "act": {
+          "scene": "obi",
+          "line": "Tashi! Mu tafi.",
+          "npc": "ugo",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ha-s1b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"See you another time\" in Hausa?",
+        "questionFr": "Comment dit-on « À une autre fois » en haoussa ?",
+        "correctAnswer": "Sai wani lokaci",
+        "options": [
+          "Sai wani lokaci",
+          "Gobe",
+          "Jiya",
+          "Mako"
+        ],
+        "explain": "\"Wani lokaci\" = another time.",
+        "explainFr": "« Wani lokaci » = une autre fois."
+      },
+      {
+        "id": "ha-s1b4-q20",
+        "type": "type-answer",
+        "question": "Type \"Today\" in Hausa",
+        "questionFr": "Écris « Aujourd'hui » en haoussa",
+        "correctAnswer": "Yau",
+        "explain": "\"Yau\" = Today.",
+        "explainFr": "« Yau » = Aujourd'hui."
+      }
+    ]
+  },
+  {
+    "id": "ha-s1b-5",
+    "stageId": "hausa-stage-1",
+    "stage": 1,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the day chest",
+    "titleFr": "Révision : le coffre de la journée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-s1b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"A kwana lafiya\" mean?",
+        "questionFr": "Que veut dire « A kwana lafiya » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Good evening",
+          "Sleep well",
+          "Night",
+          "Good night"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Bonsoir",
+          "Dors bien",
+          "Nuit",
+          "Bonne nuit"
+        ],
+        "explain": "\"A kwana lafiya\" = may the night be in health.",
+        "explainFr": "« A kwana lafiya » = que la nuit soit paisible."
+      },
+      {
+        "id": "ha-s1b5-q2",
+        "type": "type-answer",
+        "question": "Type \"Night\" in Hausa",
+        "questionFr": "Écris « Nuit » en haoussa",
+        "correctAnswer": "Dare",
+        "explain": "\"Dare\" = Night.",
+        "explainFr": "« Dare » = Nuit."
+      },
+      {
+        "id": "ha-s1b5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Morning blessings\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonne matinée » en haoussa ?",
+        "correctAnswer": "Barka da safe",
+        "options": [
+          "Barka da safe",
+          "Ee",
+          "Lafiya ƙalau",
+          "Safe"
+        ],
+        "explain": "\"Barka da safe\" = blessings on the morning: another morning greeting.",
+        "explainFr": "« Barka da safe » = bénédiction du matin : une autre salutation du matin."
+      },
+      {
+        "id": "ha-s1b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Sai da safe\" mean?",
+        "questionFr": "Que veut dire « Sai da safe » ?",
+        "correctAnswer": "Good night",
+        "options": [
+          "Good night",
+          "Sleep well",
+          "My friend",
+          "Good evening"
+        ],
+        "correctAnswerFr": "Bonne nuit",
+        "optionsFr": [
+          "Bonne nuit",
+          "Dors bien",
+          "Mon ami",
+          "Bonsoir"
+        ],
+        "explain": "\"Sai da safe\" = until the morning: good night.",
+        "explainFr": "« Sai da safe » = jusqu'au matin : bonne nuit."
+      },
+      {
+        "id": "ha-s1b5-q5",
+        "type": "type-answer",
+        "question": "Type \"Good evening\" in Hausa",
+        "questionFr": "Écris « Bonsoir » en haoussa",
+        "correctAnswer": "Barka da yamma",
+        "explain": "\"Barka da yamma\" = Good evening.",
+        "explainFr": "« Barka da yamma » = Bonsoir."
+      },
+      {
+        "id": "ha-s1b5-q6",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Gari ya waye\" = the day has dawned. Kashe fitila = put out the lantern.",
+        "explainFr": "« Gari ya waye » = le jour s'est levé. Kashe fitila = éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Gari ya waye. Kashe fitila."
+        }
+      },
+      {
+        "id": "ha-s1b5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Ɗauki kwandona, don Allah.\"",
+        "questionFr": "Fais ce que dit Amina : « Ɗauki kwandona, don Allah. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Ɗauki\" = pick up, \"kwando\" = basket, \"-na\" = my.",
+        "explainFr": "« Ɗauki » = ramasse, « kwando » = panier, « -na » = mon.",
+        "act": {
+          "scene": "obi",
+          "line": "Ɗauki kwandona, don Allah.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-s1b5-q8",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "\"Dare ya yi\" = night has come. Kunna fitila = light the lantern.",
+        "explainFr": "« Dare ya yi » = la nuit est tombée. Kunna fitila = allume la lanterne.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Dare ya yi. Kunna fitila."
+        }
+      },
+      {
+        "id": "ha-s1b5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Did you wake up well?\" in Hausa?",
+        "questionFr": "Comment dit-on « Tu t'es bien réveillé ? » en haoussa ?",
+        "correctAnswer": "An tashi lafiya?",
+        "options": [
+          "A'a",
+          "An tashi lafiya?",
+          "Ee",
+          "Ina kwana"
+        ],
+        "explain": "\"An tashi lafiya?\" = was the waking up in health? It fits anyone.",
+        "explainFr": "« An tashi lafiya ? » = le réveil s'est bien passé ? Ça convient à tout le monde."
+      },
+      {
+        "id": "ha-s1b5-q10",
+        "type": "multiple-choice",
+        "question": "Musa is sweeping the yard in the hot sun. What do you say to him?",
+        "questionFr": "Musa balaie la cour sous le soleil. Que lui dis-tu ?",
+        "correctAnswer": "Sannu da aiki",
+        "options": [
+          "Sannu da aiki",
+          "Sai da safe",
+          "Yi haƙuri",
+          "Barka da dawowa"
+        ],
+        "explain": "Sannu da aiki = well done at work. Hausa greets people in what they are doing.",
+        "explainFr": "Sannu da aiki = bon travail. En haoussa, on salue les gens dans ce qu'ils font."
+      },
+      {
+        "id": "ha-s1b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ina kwana\" mean?",
+        "questionFr": "Que veut dire « Ina kwana » ?",
+        "correctAnswer": "Good morning",
+        "options": [
+          "Did you wake up well?",
+          "Yes",
+          "Good morning",
+          "No"
+        ],
+        "correctAnswerFr": "Bonjour (matin)",
+        "optionsFr": [
+          "Tu t'es bien réveillé ?",
+          "Oui",
+          "Bonjour (matin)",
+          "Non"
+        ],
+        "explain": "\"Ina kwana?\" = how did you sleep? Said until about noon.",
+        "explainFr": "« Ina kwana ? » = comment as-tu dormi ? Jusqu'à midi environ."
+      },
+      {
+        "id": "ha-s1b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Yau\" mean?",
+        "questionFr": "Que veut dire « Yau » ?",
+        "correctAnswer": "Today",
+        "options": [
+          "Tomorrow",
+          "Today",
+          "Every day",
+          "See you tomorrow"
+        ],
+        "correctAnswerFr": "Aujourd'hui",
+        "optionsFr": [
+          "Demain",
+          "Aujourd'hui",
+          "Chaque jour",
+          "À demain"
+        ],
+        "explain": "\"Yau\" = Today.",
+        "explainFr": "« Yau » = Aujourd'hui."
+      },
+      {
+        "id": "ha-s1b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"See you another time\" in Hausa?",
+        "questionFr": "Comment dit-on « À une autre fois » en haoussa ?",
+        "correctAnswer": "Sai wani lokaci",
+        "options": [
+          "Sai wani lokaci",
+          "Gobe",
+          "Jiya",
+          "Mako"
+        ],
+        "explain": "\"Wani lokaci\" = another time.",
+        "explainFr": "« Wani lokaci » = une autre fois."
+      },
+      {
+        "id": "ha-s1b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ee\" mean?",
+        "questionFr": "Que veut dire « Ee » ?",
+        "correctAnswer": "Yes",
+        "options": [
+          "Very well",
+          "Yes",
+          "Morning blessings",
+          "Good morning"
+        ],
+        "correctAnswerFr": "Oui",
+        "optionsFr": [
+          "Très bien",
+          "Oui",
+          "Bonne matinée",
+          "Bonjour (matin)"
+        ],
+        "explain": "\"Ee\" = Yes.",
+        "explainFr": "« Ee » = Oui."
+      },
+      {
+        "id": "ha-s1b5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Gobe\" mean?",
+        "questionFr": "Que veut dire « Gobe » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Yesterday",
+          "Tomorrow",
+          "See you tomorrow",
+          "Week"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Hier",
+          "Demain",
+          "À demain",
+          "Semaine"
+        ],
+        "explain": "\"Gobe\" = Tomorrow.",
+        "explainFr": "« Gobe » = Demain."
+      },
+      {
+        "id": "ha-s1b5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Zo nan!\"",
+        "questionFr": "Fais ce que dit Amina : « Zo nan! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "\"Zo nan\" = come here: zo = come, nan = here.",
+        "explainFr": "« Zo nan » = viens ici : zo = viens, nan = ici.",
+        "act": {
+          "scene": "obi",
+          "line": "Zo nan!",
+          "npc": "woman",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ha-s1b5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yesterday\" in Hausa?",
+        "questionFr": "Comment dit-on « Hier » en haoussa ?",
+        "correctAnswer": "Jiya",
+        "options": [
+          "Jiya",
+          "Mako",
+          "Gobe",
+          "Sai gobe"
+        ],
+        "explain": "\"Jiya\" = Yesterday.",
+        "explainFr": "« Jiya » = Hier."
+      },
+      {
+        "id": "ha-s1b5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Yaya gajiya?\" mean?",
+        "questionFr": "Que veut dire « Yaya gajiya? » ?",
+        "correctAnswer": "How is the tiredness?",
+        "options": [
+          "Sun, daytime",
+          "Work",
+          "How is the tiredness?",
+          "Good afternoon"
+        ],
+        "correctAnswerFr": "Et la fatigue ?",
+        "optionsFr": [
+          "Soleil, journée",
+          "Travail",
+          "Et la fatigue ?",
+          "Bon après-midi"
+        ],
+        "explain": "Hausa asks after the tiredness of someone who has worked or travelled.",
+        "explainFr": "On demande des nouvelles de la fatigue de quelqu'un qui a travaillé ou voyagé."
+      },
+      {
+        "id": "ha-s1b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sun, daytime\" in Hausa?",
+        "questionFr": "Comment dit-on « Soleil, journée » en haoussa ?",
+        "correctAnswer": "Rana",
+        "options": [
+          "Aiki",
+          "Sannu da aiki",
+          "Rana",
+          "Ba gajiya"
+        ],
+        "explain": "\"Rana\" = the sun, and the daytime it brings.",
+        "explainFr": "« Rana » = le soleil, et la journée."
+      },
+      {
+        "id": "ha-s1b5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"No tiredness\" in Hausa?",
+        "questionFr": "Comment dit-on « Pas de fatigue » en haoussa ?",
+        "correctAnswer": "Ba gajiya",
+        "options": [
+          "Sannu da aiki",
+          "Ba gajiya",
+          "Yaya gajiya?",
+          "Barka da dawowa"
+        ],
+        "explain": "The polite answer: \"no tiredness at all\".",
+        "explainFr": "La réponse polie : « pas de fatigue du tout »."
+      }
+    ]
+  },
+  {
+    "id": "ha-s1b-6",
+    "stageId": "hausa-stage-1",
+    "stage": 1,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Rana guda: a day of greetings",
+    "titleFr": "Rana guda : une journée de salutations",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-s1b6-q1",
+        "type": "multiple-choice",
+        "question": "Morning. Musa is up early. What does he say?",
+        "questionFr": "Le matin. Musa est debout tôt. Que dit-il ?",
+        "correctAnswer": "Good morning! Did you wake up well?",
+        "options": [
+          "Good morning! Did you wake up well?",
+          "Good night! Sleep well.",
+          "Welcome back!",
+          "See you tomorrow!"
+        ],
+        "correctAnswerFr": "Bonjour ! Tu t'es bien réveillé ?",
+        "optionsFr": [
+          "Bonjour ! Tu t'es bien réveillé ?",
+          "Bonne nuit ! Dors bien.",
+          "Bon retour !",
+          "À demain !"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ina kwana! An tashi lafiya?",
+          "wave": true,
+          "reply": "Lafiya lau!"
+        }
+      },
+      {
+        "id": "ha-s1b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Aiki\" mean?",
+        "questionFr": "Que veut dire « Aiki » ?",
+        "correctAnswer": "Work",
+        "options": [
+          "Work",
+          "Sun, daytime",
+          "Well done at work",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Travail",
+        "optionsFr": [
+          "Travail",
+          "Soleil, journée",
+          "Bon travail",
+          "Bon retour"
+        ],
+        "explain": "\"Aiki\" = Work.",
+        "explainFr": "« Aiki » = Travail."
+      },
+      {
+        "id": "ha-s1b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"No\" in Hausa?",
+        "questionFr": "Comment dit-on « Non » en haoussa ?",
+        "correctAnswer": "A'a",
+        "options": [
+          "Ina kwana",
+          "Barka da safe",
+          "A'a",
+          "Safe"
+        ],
+        "explain": "\"A'a\" = No.",
+        "explainFr": "« A'a » = Non."
+      },
+      {
+        "id": "ha-s1b6-q4",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "The day has dawned: put out the lantern.",
+        "explainFr": "Le jour s'est levé : éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Gari ya waye. Kashe fitila."
+        }
+      },
+      {
+        "id": "ha-s1b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ina kwana?\" really ask?",
+        "questionFr": "Que demande vraiment « Ina kwana ? » ?",
+        "correctAnswer": "How did you sleep?",
+        "options": [
+          "How did you sleep?",
+          "Where are you going?",
+          "Did you eat?",
+          "What time is it?"
+        ],
+        "correctAnswerFr": "Comment as-tu dormi ?",
+        "optionsFr": [
+          "Comment as-tu dormi ?",
+          "Où vas-tu ?",
+          "Tu as mangé ?",
+          "Quelle heure est-il ?"
+        ],
+        "explain": "\"Kwana\" = to spend the night: \"how was the night?\" That is why it is a morning greeting.",
+        "explainFr": "« Kwana » = passer la nuit : « comment était la nuit ? » D'où la salutation du matin."
+      },
+      {
+        "id": "ha-s1b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mako\" mean?",
+        "questionFr": "Que veut dire « Mako » ?",
+        "correctAnswer": "Week",
+        "options": [
+          "Tomorrow",
+          "See you tomorrow",
+          "Yesterday",
+          "Week"
+        ],
+        "correctAnswerFr": "Semaine",
+        "optionsFr": [
+          "Demain",
+          "À demain",
+          "Hier",
+          "Semaine"
+        ],
+        "explain": "\"Mako\" = Week.",
+        "explainFr": "« Mako » = Semaine."
+      },
+      {
+        "id": "ha-s1b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Ɗana, kawo ruwa, don Allah.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Ɗana, kawo ruwa, don Allah. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "The elder is working in the heat and asks for water.",
+        "explainFr": "L'ancien travaille sous la chaleur et demande de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Ɗana, kawo ruwa, don Allah.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-s1b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yamma\" mean?",
+        "questionFr": "Que veut dire « Yamma » ?",
+        "correctAnswer": "Evening",
+        "options": [
+          "Sleep well",
+          "Evening",
+          "Good evening",
+          "Good night"
+        ],
+        "correctAnswerFr": "Soir",
+        "optionsFr": [
+          "Dors bien",
+          "Soir",
+          "Bonsoir",
+          "Bonne nuit"
+        ],
+        "explain": "\"Yamma\" = Evening.",
+        "explainFr": "« Yamma » = Soir."
+      },
+      {
+        "id": "ha-s1b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"An tashi lafiya?\" mean?",
+        "questionFr": "Que veut dire « An tashi lafiya? » ?",
+        "correctAnswer": "Did you wake up well?",
+        "options": [
+          "Morning",
+          "Good morning",
+          "No",
+          "Did you wake up well?"
+        ],
+        "correctAnswerFr": "Tu t'es bien réveillé ?",
+        "optionsFr": [
+          "Matin",
+          "Bonjour (matin)",
+          "Non",
+          "Tu t'es bien réveillé ?"
+        ],
+        "explain": "\"An tashi lafiya?\" = was the waking up in health? It fits anyone.",
+        "explainFr": "« An tashi lafiya ? » = le réveil s'est bien passé ? Ça convient à tout le monde."
+      },
+      {
+        "id": "ha-s1b6-q10",
+        "type": "multiple-choice",
+        "question": "Amina comes home: \"Na dawo!\" What do you say?",
+        "questionFr": "Amina rentre : « Na dawo ! » Que dis-tu ?",
+        "correctAnswer": "Barka da dawowa",
+        "options": [
+          "Barka da dawowa",
+          "Ina kwana",
+          "Sai da safe",
+          "Yi haƙuri"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Na dawo!",
+          "wave": true,
+          "reply": "Na gode!"
+        }
+      },
+      {
+        "id": "ha-s1b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Jiya\" mean?",
+        "questionFr": "Que veut dire « Jiya » ?",
+        "correctAnswer": "Yesterday",
+        "options": [
+          "See you tomorrow",
+          "Every day",
+          "Yesterday",
+          "Today"
+        ],
+        "correctAnswerFr": "Hier",
+        "optionsFr": [
+          "À demain",
+          "Chaque jour",
+          "Hier",
+          "Aujourd'hui"
+        ],
+        "explain": "\"Jiya\" = Yesterday.",
+        "explainFr": "« Jiya » = Hier."
+      },
+      {
+        "id": "ha-s1b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Yau\" mean?",
+        "questionFr": "Que veut dire « Yau » ?",
+        "correctAnswer": "Today",
+        "options": [
+          "Tomorrow",
+          "Today",
+          "Every day",
+          "See you tomorrow"
+        ],
+        "correctAnswerFr": "Aujourd'hui",
+        "optionsFr": [
+          "Demain",
+          "Aujourd'hui",
+          "Chaque jour",
+          "À demain"
+        ],
+        "explain": "\"Yau\" = Today.",
+        "explainFr": "« Yau » = Aujourd'hui."
+      },
+      {
+        "id": "ha-s1b6-q13",
+        "type": "multiple-choice",
+        "question": "6 pm: the elder walks by.",
+        "questionFr": "18 h : l'ancien passe.",
+        "correctAnswer": "Barka da yamma",
+        "options": [
+          "Ina kwana",
+          "Ina wuni",
+          "Barka da yamma",
+          "Sai da safe"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ɗana!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ha-s1b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Dare\" mean?",
+        "questionFr": "Que veut dire « Dare » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "My friend",
+          "Good evening",
+          "Evening",
+          "Night"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Mon ami",
+          "Bonsoir",
+          "Soir",
+          "Nuit"
+        ],
+        "explain": "\"Dare\" = Night.",
+        "explainFr": "« Dare » = Nuit."
+      },
+      {
+        "id": "ha-s1b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"A kwana lafiya\" mean?",
+        "questionFr": "Que veut dire « A kwana lafiya » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Good evening",
+          "Sleep well",
+          "Night",
+          "Good night"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Bonsoir",
+          "Dors bien",
+          "Nuit",
+          "Bonne nuit"
+        ],
+        "explain": "\"A kwana lafiya\" = may the night be in health.",
+        "explainFr": "« A kwana lafiya » = que la nuit soit paisible."
+      },
+      {
+        "id": "ha-s1b6-q16",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Night has come: light the lantern.",
+        "explainFr": "La nuit est tombée : allume la lanterne.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Dare ya yi. Kunna fitila."
+        }
+      },
+      {
+        "id": "ha-s1b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Hausa?",
+        "questionFr": "Comment dit-on « Nuit » en haoussa ?",
+        "correctAnswer": "Dare",
+        "options": [
+          "Yamma",
+          "Sai da safe",
+          "Dare",
+          "A kwana lafiya"
+        ],
+        "explain": "\"Dare\" = Night.",
+        "explainFr": "« Dare » = Nuit."
+      },
+      {
+        "id": "ha-s1b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"See you tomorrow\" in Hausa?",
+        "questionFr": "Comment dit-on « À demain » en haoussa ?",
+        "correctAnswer": "Sai gobe",
+        "options": [
+          "Gobe",
+          "Sai wani lokaci",
+          "Sai gobe",
+          "Kullum"
+        ],
+        "explain": "\"Sai gobe\" = See you tomorrow.",
+        "explainFr": "« Sai gobe » = À demain."
+      },
+      {
+        "id": "ha-s1b6-q19",
+        "type": "multiple-choice",
+        "question": "Musa goes home. What does he say?",
+        "questionFr": "Musa rentre. Que dit-il ?",
+        "correctAnswer": "Good night, see you tomorrow",
+        "options": [
+          "Good night, see you tomorrow",
+          "Good morning, my friend",
+          "Welcome back",
+          "Well done at work"
+        ],
+        "correctAnswerFr": "Bonne nuit, à demain",
+        "optionsFr": [
+          "Bonne nuit, à demain",
+          "Bonjour, mon ami",
+          "Bon retour",
+          "Bon travail"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Sai da safe! Sai gobe.",
+          "wave": true,
+          "reply": "Sai gobe!"
+        }
+      },
+      {
+        "id": "ha-s1b6-q20",
+        "type": "multiple-choice",
+        "question": "Which word means \"today\"?",
+        "questionFr": "Quel mot veut dire « aujourd'hui » ?",
+        "correctAnswer": "Yau",
+        "options": [
+          "Yau",
+          "Gobe",
+          "Jiya",
+          "Mako"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ha-s1b-7",
+    "stageId": "hausa-stage-1",
+    "stage": 1,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Jarrabawar gaisuwa: the greetings test",
+    "titleFr": "Jarrabawar gaisuwa : l'épreuve des salutations",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-s1b7-q1",
+        "type": "multiple-choice",
+        "question": "The elder tests your greetings. It is morning. What do you say to him?",
+        "questionFr": "L'ancien teste tes salutations. C'est le matin. Que lui dis-tu ?",
+        "correctAnswer": "Ina kwana, Malam",
+        "options": [
+          "Ina kwana, Malam",
+          "Sai da safe",
+          "Barka da yamma",
+          "Ina wuni"
+        ],
+        "explain": "To an elder in the morning: Ina kwana + Malam (sir).",
+        "explainFr": "À un ancien le matin : Ina kwana + Malam (monsieur).",
+        "talk": {
+          "who": "elder",
+          "line": "Ɗana, me ake cewa da safe?",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-s1b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Rana\" mean?",
+        "questionFr": "Que veut dire « Rana » ?",
+        "correctAnswer": "Sun, daytime",
+        "options": [
+          "No tiredness",
+          "Welcome back",
+          "Well done at work",
+          "Sun, daytime"
+        ],
+        "correctAnswerFr": "Soleil, journée",
+        "optionsFr": [
+          "Pas de fatigue",
+          "Bon retour",
+          "Bon travail",
+          "Soleil, journée"
+        ],
+        "explain": "\"Rana\" = the sun, and the daytime it brings.",
+        "explainFr": "« Rana » = le soleil, et la journée."
+      },
+      {
+        "id": "ha-s1b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good night\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonne nuit » en haoussa ?",
+        "correctAnswer": "Sai da safe",
+        "options": [
+          "Sai da safe",
+          "A kwana lafiya",
+          "Dare",
+          "Abokina"
+        ],
+        "explain": "\"Sai da safe\" = until the morning: good night.",
+        "explainFr": "« Sai da safe » = jusqu'au matin : bonne nuit."
+      },
+      {
+        "id": "ha-s1b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Evening\" in Hausa?",
+        "questionFr": "Comment dit-on « Soir » en haoussa ?",
+        "correctAnswer": "Yamma",
+        "options": [
+          "Dare",
+          "Sai da safe",
+          "Barka da yamma",
+          "Yamma"
+        ],
+        "explain": "\"Yamma\" = Evening.",
+        "explainFr": "« Yamma » = Soir."
+      },
+      {
+        "id": "ha-s1b7-m4",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Ɗana, kawo ruwa, don Allah.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Ɗana, kawo ruwa, don Allah. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "The elder is working in the heat and asks for water.",
+        "explainFr": "L'ancien travaille sous la chaleur et demande de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Ɗana, kawo ruwa, don Allah.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-s1b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Sannu da aiki\" mean?",
+        "questionFr": "Que veut dire « Sannu da aiki » ?",
+        "correctAnswer": "Well done at work",
+        "options": [
+          "Welcome back",
+          "Work",
+          "No tiredness",
+          "Well done at work"
+        ],
+        "correctAnswerFr": "Bon travail",
+        "optionsFr": [
+          "Bon retour",
+          "Travail",
+          "Pas de fatigue",
+          "Bon travail"
+        ],
+        "explain": "\"Sannu da aiki\" greets someone who is working: \"well done, keep going\".",
+        "explainFr": "« Sannu da aiki » salue quelqu'un qui travaille : « bravo, courage »."
+      },
+      {
+        "id": "ha-s1b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"A kwana lafiya\" mean?",
+        "questionFr": "Que veut dire « A kwana lafiya » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Good evening",
+          "Sleep well",
+          "Night",
+          "Good night"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Bonsoir",
+          "Dors bien",
+          "Nuit",
+          "Bonne nuit"
+        ],
+        "explain": "\"A kwana lafiya\" = may the night be in health.",
+        "explainFr": "« A kwana lafiya » = que la nuit soit paisible."
+      },
+      {
+        "id": "ha-s1b7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Hausa?",
+        "questionFr": "Comment dit-on « Demain » en haoussa ?",
+        "correctAnswer": "Gobe",
+        "options": [
+          "Sai gobe",
+          "Gobe",
+          "Jiya",
+          "Yau"
+        ],
+        "explain": "\"Gobe\" = Tomorrow.",
+        "explainFr": "« Gobe » = Demain."
+      },
+      {
+        "id": "ha-s1b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Barka da yamma\" mean?",
+        "questionFr": "Que veut dire « Barka da yamma » ?",
+        "correctAnswer": "Good evening",
+        "options": [
+          "Evening",
+          "Good evening",
+          "Night",
+          "My friend"
+        ],
+        "correctAnswerFr": "Bonsoir",
+        "optionsFr": [
+          "Soir",
+          "Bonsoir",
+          "Nuit",
+          "Mon ami"
+        ],
+        "explain": "\"Barka da yamma\" = Good evening.",
+        "explainFr": "« Barka da yamma » = Bonsoir."
+      },
+      {
+        "id": "ha-s1b7-m9",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "The day has dawned: put out the lantern.",
+        "explainFr": "Le jour s'est levé : éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Gari ya waye. Kashe fitila."
+        }
+      },
+      {
+        "id": "ha-s1b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Lafiya ƙalau\" mean?",
+        "questionFr": "Que veut dire « Lafiya ƙalau » ?",
+        "correctAnswer": "Very well",
+        "options": [
+          "Good morning",
+          "Morning",
+          "Very well",
+          "Did you wake up well?"
+        ],
+        "correctAnswerFr": "Très bien",
+        "optionsFr": [
+          "Bonjour (matin)",
+          "Matin",
+          "Très bien",
+          "Tu t'es bien réveillé ?"
+        ],
+        "explain": "\"Ƙalau\" = perfectly: an even happier \"lafiya lau\".",
+        "explainFr": "« Ƙalau » = parfaitement : un « lafiya lau » encore plus content."
+      },
+      {
+        "id": "ha-s1b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Every day\" in Hausa?",
+        "questionFr": "Comment dit-on « Chaque jour » en haoussa ?",
+        "correctAnswer": "Kullum",
+        "options": [
+          "Sai gobe",
+          "Yau",
+          "Kullum",
+          "Sai wani lokaci"
+        ],
+        "explain": "\"Kullum\" = Every day.",
+        "explainFr": "« Kullum » = Chaque jour."
+      },
+      {
+        "id": "ha-s1b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yesterday\" in Hausa?",
+        "questionFr": "Comment dit-on « Hier » en haoussa ?",
+        "correctAnswer": "Jiya",
+        "options": [
+          "Jiya",
+          "Mako",
+          "Gobe",
+          "Sai gobe"
+        ],
+        "explain": "\"Jiya\" = Yesterday.",
+        "explainFr": "« Jiya » = Hier."
+      },
+      {
+        "id": "ha-s1b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Ina kwana?\" really ask?",
+        "questionFr": "Que demande vraiment « Ina kwana ? » ?",
+        "correctAnswer": "How did you sleep?",
+        "options": [
+          "How did you sleep?",
+          "Where are you going?",
+          "Did you eat?",
+          "What time is it?"
+        ],
+        "correctAnswerFr": "Comment as-tu dormi ?",
+        "optionsFr": [
+          "Comment as-tu dormi ?",
+          "Où vas-tu ?",
+          "Tu as mangé ?",
+          "Quelle heure est-il ?"
+        ],
+        "explain": "\"Kwana\" = to spend the night: \"how was the night?\" That is why it is a morning greeting.",
+        "explainFr": "« Kwana » = passer la nuit : « comment était la nuit ? » D'où la salutation du matin."
+      },
+      {
+        "id": "ha-s1b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Ba gajiya\" mean?",
+        "questionFr": "Que veut dire « Ba gajiya » ?",
+        "correctAnswer": "No tiredness",
+        "options": [
+          "Welcome back",
+          "How is the tiredness?",
+          "No tiredness",
+          "Sun, daytime"
+        ],
+        "correctAnswerFr": "Pas de fatigue",
+        "optionsFr": [
+          "Bon retour",
+          "Et la fatigue ?",
+          "Pas de fatigue",
+          "Soleil, journée"
+        ],
+        "explain": "The polite answer: \"no tiredness at all\".",
+        "explainFr": "La réponse polie : « pas de fatigue du tout »."
+      },
+      {
+        "id": "ha-s1b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good afternoon\" in Hausa?",
+        "questionFr": "Comment dit-on « Bon après-midi » en haoussa ?",
+        "correctAnswer": "Ina wuni",
+        "options": [
+          "Rana",
+          "Ina wuni",
+          "Sannu da aiki",
+          "Ba gajiya"
+        ],
+        "explain": "\"Ina wuni?\" = how is the day going? From midday to evening.",
+        "explainFr": "« Ina wuni ? » = comment va la journée ? De midi au soir."
+      },
+      {
+        "id": "ha-s1b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"A'a\" mean?",
+        "questionFr": "Que veut dire « A'a » ?",
+        "correctAnswer": "No",
+        "options": [
+          "Very well",
+          "No",
+          "Good morning",
+          "Morning"
+        ],
+        "correctAnswerFr": "Non",
+        "optionsFr": [
+          "Très bien",
+          "Non",
+          "Bonjour (matin)",
+          "Matin"
+        ],
+        "explain": "\"A'a\" = No.",
+        "explainFr": "« A'a » = Non."
+      },
+      {
+        "id": "ha-s1b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Week\" in Hausa?",
+        "questionFr": "Comment dit-on « Semaine » en haoussa ?",
+        "correctAnswer": "Mako",
+        "options": [
+          "Mako",
+          "Yau",
+          "Sai gobe",
+          "Kullum"
+        ],
+        "explain": "\"Mako\" = Week.",
+        "explainFr": "« Mako » = Semaine."
+      },
+      {
+        "id": "ha-s1b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Safe\" mean?",
+        "questionFr": "Que veut dire « Safe » ?",
+        "correctAnswer": "Morning",
+        "options": [
+          "Morning blessings",
+          "Morning",
+          "Very well",
+          "Yes"
+        ],
+        "correctAnswerFr": "Matin",
+        "optionsFr": [
+          "Bonne matinée",
+          "Matin",
+          "Très bien",
+          "Oui"
+        ],
+        "explain": "\"Safe\" = Morning.",
+        "explainFr": "« Safe » = Matin."
+      },
+      {
+        "id": "ha-s1b7-q20",
+        "type": "multiple-choice",
+        "question": "The elder is proud of you. What does he say?",
+        "questionFr": "L'ancien est fier de toi. Que dit-il ?",
+        "correctAnswer": "You know how to greet",
+        "options": [
+          "You know how to greet",
+          "You are lazy",
+          "You are a stranger",
+          "You are late"
+        ],
+        "correctAnswerFr": "Tu sais saluer",
+        "optionsFr": [
+          "Tu sais saluer",
+          "Tu es paresseux",
+          "Tu es un étranger",
+          "Tu es en retard"
+        ],
+        "explain": "\"Ka iya gaisuwa\" = you know how to greet: the best praise in a Hausa town.",
+        "explainFr": "« Ka iya gaisuwa » = tu sais saluer : le plus beau compliment en ville.",
+        "talk": {
+          "who": "elder",
+          "line": "Ka iya gaisuwa!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-s1c-1",
+    "stageId": "hausa-stage-1",
+    "stage": 1,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kai, ke, ku: who is \"you\"?",
+    "titleFr": "Kai, ke, ku : qui est « tu » ?",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-s1c1-q1",
+        "type": "multiple-choice",
+        "question": "Hausa has three words for \"you\". Which one do you use with Amina?",
+        "questionFr": "Le haoussa a trois mots pour « tu ». Lequel utilises-tu avec Amina ?",
+        "correctAnswer": "Ke",
+        "options": [
+          "Ke",
+          "Kai",
+          "Ku",
+          "Shi"
+        ],
+        "explain": "Amina is a girl: \"ke\". To Musa: \"kai\". To both of them: \"ku\". Shi = he.",
+        "explainFr": "Amina est une fille : « ke ». À Musa : « kai ». Aux deux : « ku ». Shi = il."
+      },
+      {
+        "id": "ha-s1c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Na gode\" mean?",
+        "questionFr": "Que veut dire « Na gode » ?",
+        "correctAnswer": "Thank you",
+        "options": [
+          "No problem",
+          "You (to a girl or woman)",
+          "Thank you",
+          "You (to a boy or man)"
+        ],
+        "correctAnswerFr": "Merci",
+        "optionsFr": [
+          "Pas de souci",
+          "Toi (à une fille)",
+          "Merci",
+          "Toi (à un garçon)"
+        ],
+        "explain": "\"Na gode\" = Thank you.",
+        "explainFr": "« Na gode » = Merci."
+      },
+      {
+        "id": "ha-s1c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yi haƙuri\" mean?",
+        "questionFr": "Que veut dire « Yi haƙuri » ?",
+        "correctAnswer": "Sorry",
+        "options": [
+          "You (to a girl or woman)",
+          "You (to a boy or man)",
+          "You (to a group)",
+          "Sorry"
+        ],
+        "correctAnswerFr": "Pardon",
+        "optionsFr": [
+          "Toi (à une fille)",
+          "Toi (à un garçon)",
+          "Vous",
+          "Pardon"
+        ],
+        "explain": "\"Yi haƙuri\" = have patience: the everyday sorry.",
+        "explainFr": "« Yi haƙuri » = aie de la patience : le pardon de tous les jours."
+      },
+      {
+        "id": "ha-s1c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ba komai\" mean?",
+        "questionFr": "Que veut dire « Ba komai » ?",
+        "correctAnswer": "No problem",
+        "options": [
+          "He",
+          "Sorry",
+          "No problem",
+          "You (to a boy or man)"
+        ],
+        "correctAnswerFr": "Pas de souci",
+        "optionsFr": [
+          "Il",
+          "Pardon",
+          "Pas de souci",
+          "Toi (à un garçon)"
+        ],
+        "explain": "\"Ba komai\" = it is nothing.",
+        "explainFr": "« Ba komai » = ce n'est rien."
+      },
+      {
+        "id": "ha-s1c1-q5",
+        "type": "multiple-choice",
+        "question": "Musa gives you a mango. How do you thank him?",
+        "questionFr": "Musa te donne une mangue. Comment le remercies-tu ?",
+        "correctAnswer": "Na gode",
+        "options": [
+          "Na gode",
+          "Yi haƙuri",
+          "Ba komai",
+          "Sannu da aiki"
+        ],
+        "explain": "\"Karɓa\" = take it. You say \"Na gode\", he says \"Ba komai\".",
+        "explainFr": "« Karɓa » = prends. Tu dis « Na gode », il répond « Ba komai ».",
+        "talk": {
+          "who": "ugo",
+          "line": "Karɓa!",
+          "wave": true,
+          "reply": "Ba komai!"
+        }
+      },
+      {
+        "id": "ha-s1c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kai\" mean?",
+        "questionFr": "Que veut dire « Kai » ?",
+        "correctAnswer": "You (to a boy or man)",
+        "options": [
+          "You (to a group)",
+          "He",
+          "You (to a girl or woman)",
+          "You (to a boy or man)"
+        ],
+        "correctAnswerFr": "Toi (à un garçon)",
+        "optionsFr": [
+          "Vous",
+          "Il",
+          "Toi (à une fille)",
+          "Toi (à un garçon)"
+        ],
+        "explain": "\"Kai\" = you, to a boy or a man. It also means \"head\".",
+        "explainFr": "« Kai » = toi, à un garçon ou un homme. Veut aussi dire « tête »."
+      },
+      {
+        "id": "ha-s1c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ke\" mean?",
+        "questionFr": "Que veut dire « Ke » ?",
+        "correctAnswer": "You (to a girl or woman)",
+        "options": [
+          "Thank you",
+          "You (to a girl or woman)",
+          "He",
+          "Sorry"
+        ],
+        "correctAnswerFr": "Toi (à une fille)",
+        "optionsFr": [
+          "Merci",
+          "Toi (à une fille)",
+          "Il",
+          "Pardon"
+        ],
+        "explain": "\"Ke\" = You (to a girl or woman).",
+        "explainFr": "« Ke » = Toi (à une fille)."
+      },
+      {
+        "id": "ha-s1c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ku\" mean?",
+        "questionFr": "Que veut dire « Ku » ?",
+        "correctAnswer": "You (to a group)",
+        "options": [
+          "You (to a group)",
+          "Thank you",
+          "He",
+          "Sorry"
+        ],
+        "correctAnswerFr": "Vous",
+        "optionsFr": [
+          "Vous",
+          "Merci",
+          "Il",
+          "Pardon"
+        ],
+        "explain": "\"Ku\" = you, to more than one person; also to greet a family warmly.",
+        "explainFr": "« Ku » = vous, à plusieurs ; aussi pour saluer une famille."
+      },
+      {
+        "id": "ha-s1c1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Don Allah, kawo goro.\"",
+        "questionFr": "Fais ce que dit Amina : « Don Allah, kawo goro. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Goro\" = kola nut, offered to welcome guests and elders. Kawo = bring.",
+        "explainFr": "« Goro » = noix de kola, offerte aux invités et aux anciens. Kawo = apporter.",
+        "act": {
+          "scene": "obi",
+          "line": "Don Allah, kawo goro.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-s1c1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Shi\" mean?",
+        "questionFr": "Que veut dire « Shi » ?",
+        "correctAnswer": "He",
+        "options": [
+          "Thank you",
+          "No problem",
+          "You (to a group)",
+          "He"
+        ],
+        "correctAnswerFr": "Il",
+        "optionsFr": [
+          "Merci",
+          "Pas de souci",
+          "Vous",
+          "Il"
+        ],
+        "explain": "\"Shi\" = He.",
+        "explainFr": "« Shi » = Il."
+      },
+      {
+        "id": "ha-s1c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"You (to a boy or man)\" in Hausa?",
+        "questionFr": "Comment dit-on « Toi (à un garçon) » en haoussa ?",
+        "correctAnswer": "Kai",
+        "options": [
+          "Shi",
+          "Ke",
+          "Kai",
+          "Ba komai"
+        ],
+        "explain": "\"Kai\" = you, to a boy or a man. It also means \"head\".",
+        "explainFr": "« Kai » = toi, à un garçon ou un homme. Veut aussi dire « tête »."
+      },
+      {
+        "id": "ha-s1c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"You (to a group)\" in Hausa?",
+        "questionFr": "Comment dit-on « Vous » en haoussa ?",
+        "correctAnswer": "Ku",
+        "options": [
+          "Ku",
+          "Kai",
+          "Na gode",
+          "Shi"
+        ],
+        "explain": "\"Ku\" = you, to more than one person; also to greet a family warmly.",
+        "explainFr": "« Ku » = vous, à plusieurs ; aussi pour saluer une famille."
+      },
+      {
+        "id": "ha-s1c1-q13",
+        "type": "multiple-choice",
+        "question": "You step on the elder's foot. What do you say?",
+        "questionFr": "Tu marches sur le pied de l'ancien. Que dis-tu ?",
+        "correctAnswer": "Yi haƙuri, Malam",
+        "options": [
+          "Yi haƙuri, Malam",
+          "Na gode",
+          "Ba komai",
+          "Barka da dawowa"
+        ],
+        "explain": "To an elder: \"Yi haƙuri\" + \"Malam\".",
+        "explainFr": "À un ancien : « Yi haƙuri » + « Malam »."
+      },
+      {
+        "id": "ha-s1c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Thank you\" in Hausa",
+        "questionFr": "Écris « Merci » en haoussa",
+        "correctAnswer": "Na gode",
+        "explain": "\"Na gode\" = Thank you.",
+        "explainFr": "« Na gode » = Merci."
+      },
+      {
+        "id": "ha-s1c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you\" in Hausa?",
+        "questionFr": "Comment dit-on « Merci » en haoussa ?",
+        "correctAnswer": "Na gode",
+        "options": [
+          "Ke",
+          "Na gode",
+          "Kai",
+          "Ku"
+        ],
+        "explain": "\"Na gode\" = Thank you.",
+        "explainFr": "« Na gode » = Merci."
+      },
+      {
+        "id": "ha-s1c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"He\" in Hausa?",
+        "questionFr": "Comment dit-on « Il » en haoussa ?",
+        "correctAnswer": "Shi",
+        "options": [
+          "Yi haƙuri",
+          "Ku",
+          "Shi",
+          "Kai"
+        ],
+        "explain": "\"Shi\" = He.",
+        "explainFr": "« Shi » = Il."
+      },
+      {
+        "id": "ha-s1c1-q17",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Zauna, ɗana.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Zauna, ɗana. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "The elder tells you to sit: \"zauna\".",
+        "explainFr": "L'ancien te dit de t'asseoir : « zauna ».",
+        "act": {
+          "scene": "obi",
+          "line": "Zauna, ɗana.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-s1c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry\" in Hausa?",
+        "questionFr": "Comment dit-on « Pardon » en haoussa ?",
+        "correctAnswer": "Yi haƙuri",
+        "options": [
+          "Na gode",
+          "Yi haƙuri",
+          "Shi",
+          "Ba komai"
+        ],
+        "explain": "\"Yi haƙuri\" = have patience: the everyday sorry.",
+        "explainFr": "« Yi haƙuri » = aie de la patience : le pardon de tous les jours."
+      },
+      {
+        "id": "ha-s1c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"No problem\" in Hausa?",
+        "questionFr": "Comment dit-on « Pas de souci » en haoussa ?",
+        "correctAnswer": "Ba komai",
+        "options": [
+          "Kai",
+          "Ku",
+          "Na gode",
+          "Ba komai"
+        ],
+        "explain": "\"Ba komai\" = it is nothing.",
+        "explainFr": "« Ba komai » = ce n'est rien."
+      },
+      {
+        "id": "ha-s1c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"You (to a girl or woman)\" in Hausa?",
+        "questionFr": "Comment dit-on « Toi (à une fille) » en haoussa ?",
+        "correctAnswer": "Ke",
+        "options": [
+          "Shi",
+          "Kai",
+          "Ke",
+          "Ba komai"
+        ],
+        "explain": "\"Ke\" = You (to a girl or woman).",
+        "explainFr": "« Ke » = Toi (à une fille)."
+      }
+    ]
+  },
+  {
+    "id": "ha-s1c-2",
+    "stageId": "hausa-stage-1",
+    "stage": 1,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Durƙusawa: greeting elders",
+    "titleFr": "Durƙusawa : saluer les anciens",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-s1c2-q1",
+        "type": "multiple-choice",
+        "question": "Traditionally, how does a Hausa boy greet an elder?",
+        "questionFr": "Traditionnellement, comment un garçon haoussa salue-t-il un ancien ?",
+        "correctAnswer": "He squats down low",
+        "options": [
+          "He squats down low",
+          "He waves from far",
+          "He hugs him",
+          "He says nothing"
+        ],
+        "correctAnswerFr": "Il s'accroupit bas",
+        "optionsFr": [
+          "Il s'accroupit bas",
+          "Il fait signe de loin",
+          "Il le serre dans ses bras",
+          "Il ne dit rien"
+        ],
+        "explain": "He goes down low (durƙusa), eyes lowered, voice soft, and greets first.",
+        "explainFr": "Il s'abaisse (durƙusa), les yeux baissés, la voix douce, et salue le premier."
+      },
+      {
+        "id": "ha-s1c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Durƙusa\" mean?",
+        "questionFr": "Que veut dire « Durƙusa » ?",
+        "correctAnswer": "Kneel, squat down",
+        "options": [
+          "Mother",
+          "Boy",
+          "Kneel, squat down",
+          "Modesty"
+        ],
+        "correctAnswerFr": "S'agenouiller, s'accroupir",
+        "optionsFr": [
+          "Mère",
+          "Garçon",
+          "S'agenouiller, s'accroupir",
+          "Pudeur, retenue"
+        ],
+        "explain": "\"Durƙusa\" = Kneel, squat down.",
+        "explainFr": "« Durƙusa » = S'agenouiller, s'accroupir."
+      },
+      {
+        "id": "ha-s1c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Malam\" mean?",
+        "questionFr": "Que veut dire « Malam » ?",
+        "correctAnswer": "Sir, teacher",
+        "options": [
+          "Sir, teacher",
+          "Girl",
+          "Mother",
+          "Boy"
+        ],
+        "correctAnswerFr": "Monsieur, maître",
+        "optionsFr": [
+          "Monsieur, maître",
+          "Fille",
+          "Mère",
+          "Garçon"
+        ],
+        "explain": "\"Malam\" = sir, and a teacher or learned man.",
+        "explainFr": "« Malam » = monsieur, et un maître, un savant."
+      },
+      {
+        "id": "ha-s1c2-q4",
+        "type": "multiple-choice",
+        "question": "And how does a Hausa girl greet an elder?",
+        "questionFr": "Et comment une fille haoussa salue-t-elle un ancien ?",
+        "correctAnswer": "She kneels",
+        "options": [
+          "She kneels",
+          "She lies flat",
+          "She claps",
+          "She sings"
+        ],
+        "correctAnswerFr": "Elle s'agenouille",
+        "optionsFr": [
+          "Elle s'agenouille",
+          "Elle se couche",
+          "Elle applaudit",
+          "Elle chante"
+        ],
+        "explain": "Amina kneels and says \"Ina kwana, Malam\", without looking straight into his eyes.",
+        "explainFr": "Amina s'agenouille et dit « Ina kwana, Malam », sans le regarder droit dans les yeux."
+      },
+      {
+        "id": "ha-s1c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Malama\" mean?",
+        "questionFr": "Que veut dire « Malama » ?",
+        "correctAnswer": "Madam, teacher",
+        "options": [
+          "Modesty",
+          "Madam, teacher",
+          "Father",
+          "Mother"
+        ],
+        "correctAnswerFr": "Madame, maîtresse",
+        "optionsFr": [
+          "Pudeur, retenue",
+          "Madame, maîtresse",
+          "Père",
+          "Mère"
+        ],
+        "explain": "\"Malama\" = Madam, teacher.",
+        "explainFr": "« Malama » = Madame, maîtresse."
+      },
+      {
+        "id": "ha-s1c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Baba\" mean?",
+        "questionFr": "Que veut dire « Baba » ?",
+        "correctAnswer": "Father",
+        "options": [
+          "Sir, teacher",
+          "Girl",
+          "Father",
+          "Boy"
+        ],
+        "correctAnswerFr": "Père",
+        "optionsFr": [
+          "Monsieur, maître",
+          "Fille",
+          "Père",
+          "Garçon"
+        ],
+        "explain": "\"Baba\" = Father.",
+        "explainFr": "« Baba » = Père."
+      },
+      {
+        "id": "ha-s1c2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Tashi! Malam ya zo.\"",
+        "questionFr": "Fais ce que dit Amina : « Tashi! Malam ya zo. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "When an elder arrives, stand up to greet him. \"Malam ya zo\" = Malam has come.",
+        "explainFr": "Quand un ancien arrive, lève-toi pour le saluer. « Malam ya zo » = Malam est arrivé.",
+        "act": {
+          "scene": "obi",
+          "line": "Tashi! Malam ya zo.",
+          "npc": "woman",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ha-s1c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Inna\" mean?",
+        "questionFr": "Que veut dire « Inna » ?",
+        "correctAnswer": "Mother",
+        "options": [
+          "Father",
+          "Mother",
+          "Sir, teacher",
+          "Girl"
+        ],
+        "correctAnswerFr": "Mère",
+        "optionsFr": [
+          "Père",
+          "Mère",
+          "Monsieur, maître",
+          "Fille"
+        ],
+        "explain": "\"Inna\" = Mother.",
+        "explainFr": "« Inna » = Mère."
+      },
+      {
+        "id": "ha-s1c2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Yaro\" mean?",
+        "questionFr": "Que veut dire « Yaro » ?",
+        "correctAnswer": "Boy",
+        "options": [
+          "Girl",
+          "Madam, teacher",
+          "Boy",
+          "Father"
+        ],
+        "correctAnswerFr": "Garçon",
+        "optionsFr": [
+          "Fille",
+          "Madame, maîtresse",
+          "Garçon",
+          "Père"
+        ],
+        "explain": "\"Yaro\" = Boy.",
+        "explainFr": "« Yaro » = Garçon."
+      },
+      {
+        "id": "ha-s1c2-q10",
+        "type": "type-answer",
+        "question": "Greet Amina's mother: good morning, madam.",
+        "questionFr": "Salue la mère d'Amina : bonjour, madame.",
+        "correctAnswer": "Ina kwana, Malama",
+        "talk": {
+          "who": "ada",
+          "line": "Ga Innata.",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-s1c2-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Yarinya\" mean?",
+        "questionFr": "Que veut dire « Yarinya » ?",
+        "correctAnswer": "Girl",
+        "options": [
+          "Modesty",
+          "Father",
+          "Girl",
+          "Kneel, squat down"
+        ],
+        "correctAnswerFr": "Fille",
+        "optionsFr": [
+          "Pudeur, retenue",
+          "Père",
+          "Fille",
+          "S'agenouiller, s'accroupir"
+        ],
+        "explain": "\"Yarinya\" = Girl.",
+        "explainFr": "« Yarinya » = Fille."
+      },
+      {
+        "id": "ha-s1c2-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Kunya\" mean?",
+        "questionFr": "Que veut dire « Kunya » ?",
+        "correctAnswer": "Modesty",
+        "options": [
+          "Girl",
+          "Mother",
+          "Modesty",
+          "Father"
+        ],
+        "correctAnswerFr": "Pudeur, retenue",
+        "optionsFr": [
+          "Fille",
+          "Mère",
+          "Pudeur, retenue",
+          "Père"
+        ],
+        "explain": "\"Kunya\" = modesty, restraint: a core Hausa value, shown in front of elders.",
+        "explainFr": "« Kunya » = pudeur, retenue : une valeur clé, montrée devant les anciens."
+      },
+      {
+        "id": "ha-s1c2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Boy\" in Hausa?",
+        "questionFr": "Comment dit-on « Garçon » en haoussa ?",
+        "correctAnswer": "Yaro",
+        "options": [
+          "Kunya",
+          "Inna",
+          "Durƙusa",
+          "Yaro"
+        ],
+        "explain": "\"Yaro\" = Boy.",
+        "explainFr": "« Yaro » = Garçon."
+      },
+      {
+        "id": "ha-s1c2-q14",
+        "type": "multiple-choice",
+        "question": "Why do Hausa children greet elders this way?",
+        "questionFr": "Pourquoi les enfants haoussa saluent-ils les anciens ainsi ?",
+        "correctAnswer": "To show respect",
+        "options": [
+          "To show respect",
+          "Because they are tired",
+          "To ask for money",
+          "It is a game"
+        ],
+        "correctAnswerFr": "Pour montrer le respect",
+        "optionsFr": [
+          "Pour montrer le respect",
+          "Parce qu'ils sont fatigués",
+          "Pour demander de l'argent",
+          "C'est un jeu"
+        ],
+        "explain": "Respect (girmamawa) and modesty (kunya) are at the heart of Hausa manners.",
+        "explainFr": "Le respect (girmamawa) et la pudeur (kunya) sont au cœur des manières haoussa."
+      },
+      {
+        "id": "ha-s1c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Madam, teacher\" in Hausa?",
+        "questionFr": "Comment dit-on « Madame, maîtresse » en haoussa ?",
+        "correctAnswer": "Malama",
+        "options": [
+          "Baba",
+          "Malam",
+          "Durƙusa",
+          "Malama"
+        ],
+        "explain": "\"Malama\" = Madam, teacher.",
+        "explainFr": "« Malama » = Madame, maîtresse."
+      },
+      {
+        "id": "ha-s1c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sir, teacher\" in Hausa?",
+        "questionFr": "Comment dit-on « Monsieur, maître » en haoussa ?",
+        "correctAnswer": "Malam",
+        "options": [
+          "Kunya",
+          "Baba",
+          "Inna",
+          "Malam"
+        ],
+        "explain": "\"Malam\" = sir, and a teacher or learned man.",
+        "explainFr": "« Malam » = monsieur, et un maître, un savant."
+      },
+      {
+        "id": "ha-s1c2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Father\" in Hausa?",
+        "questionFr": "Comment dit-on « Père » en haoussa ?",
+        "correctAnswer": "Baba",
+        "options": [
+          "Yaro",
+          "Baba",
+          "Durƙusa",
+          "Kunya"
+        ],
+        "explain": "\"Baba\" = Father.",
+        "explainFr": "« Baba » = Père."
+      },
+      {
+        "id": "ha-s1c2-q18",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Zo nan, ɗana.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Zo nan, ɗana. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "The elder calls you over.",
+        "explainFr": "L'ancien t'appelle.",
+        "act": {
+          "scene": "obi",
+          "line": "Zo nan, ɗana.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-s1c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kneel, squat down\" in Hausa?",
+        "questionFr": "Comment dit-on « S'agenouiller, s'accroupir » en haoussa ?",
+        "correctAnswer": "Durƙusa",
+        "options": [
+          "Malam",
+          "Kunya",
+          "Durƙusa",
+          "Malama"
+        ],
+        "explain": "\"Durƙusa\" = Kneel, squat down.",
+        "explainFr": "« Durƙusa » = S'agenouiller, s'accroupir."
+      },
+      {
+        "id": "ha-s1c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mother\" in Hausa?",
+        "questionFr": "Comment dit-on « Mère » en haoussa ?",
+        "correctAnswer": "Inna",
+        "options": [
+          "Baba",
+          "Malam",
+          "Yarinya",
+          "Inna"
+        ],
+        "explain": "\"Inna\" = Mother.",
+        "explainFr": "« Inna » = Mère."
+      }
+    ]
+  },
+  {
+    "id": "ha-s1c-3",
+    "stageId": "hausa-stage-1",
+    "stage": 1,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Sannu da…: a greeting for every moment",
+    "titleFr": "Sannu da… : une salutation pour chaque moment",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-s1c3-q1",
+        "type": "multiple-choice",
+        "question": "What do greetings that start with \"Sannu da\" do?",
+        "questionFr": "À quoi servent les salutations qui commencent par « Sannu da » ?",
+        "correctAnswer": "Greet someone in what they are doing",
+        "options": [
+          "Greet someone in what they are doing",
+          "Say goodbye forever",
+          "Ask for food",
+          "Count to ten"
+        ],
+        "correctAnswerFr": "Saluer quelqu'un dans ce qu'il fait",
+        "optionsFr": [
+          "Saluer quelqu'un dans ce qu'il fait",
+          "Dire adieu",
+          "Demander à manger",
+          "Compter jusqu'à dix"
+        ],
+        "explain": "\"Sannu da\" + the moment: work, arriving, resting. There is one for almost everything!",
+        "explainFr": "« Sannu da » + le moment : travail, arrivée, repos. Il y en a pour presque tout !"
+      },
+      {
+        "id": "ha-s1c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sannu da aiki\" mean?",
+        "questionFr": "Que veut dire « Sannu da aiki » ?",
+        "correctAnswer": "Well done at work",
+        "options": [
+          "Welcome, as you arrive",
+          "Long time no see",
+          "Greetings as you rest",
+          "Well done at work"
+        ],
+        "correctAnswerFr": "Bon travail",
+        "optionsFr": [
+          "Bienvenue, à l'arrivée",
+          "Ça fait longtemps",
+          "Salut, toi qui te reposes",
+          "Bon travail"
+        ],
+        "explain": "\"Sannu da aiki\" = Well done at work.",
+        "explainFr": "« Sannu da aiki » = Bon travail."
+      },
+      {
+        "id": "ha-s1c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sannu da zuwa\" mean?",
+        "questionFr": "Que veut dire « Sannu da zuwa » ?",
+        "correctAnswer": "Welcome, as you arrive",
+        "options": [
+          "Happy festival (Sallah)",
+          "Welcome, as you arrive",
+          "Well done at work",
+          "Long time no see"
+        ],
+        "correctAnswerFr": "Bienvenue, à l'arrivée",
+        "optionsFr": [
+          "Bonne fête (Sallah)",
+          "Bienvenue, à l'arrivée",
+          "Bon travail",
+          "Ça fait longtemps"
+        ],
+        "explain": "\"Sannu da zuwa\" greets someone the moment they arrive.",
+        "explainFr": "« Sannu da zuwa » salue quelqu'un dès son arrivée."
+      },
+      {
+        "id": "ha-s1c3-q4",
+        "type": "multiple-choice",
+        "question": "You arrive at Amina's home. She calls \"Sannu da zuwa! Shigo!\" What does \"Shigo\" mean?",
+        "questionFr": "Tu arrives chez Amina. Elle dit « Sannu da zuwa ! Shigo ! » Que veut dire « Shigo » ?",
+        "correctAnswer": "Come in",
+        "options": [
+          "Come in",
+          "Go away",
+          "Sit down",
+          "Wait outside"
+        ],
+        "correctAnswerFr": "Entre",
+        "optionsFr": [
+          "Entre",
+          "Va-t'en",
+          "Assieds-toi",
+          "Attends dehors"
+        ],
+        "explain": "Visitors wait at the zaure (the entrance hall) until they are told \"Shigo!\" = come in.",
+        "explainFr": "Les visiteurs attendent au zaure (l'entrée) jusqu'à ce qu'on leur dise « Shigo ! » = entre.",
+        "talk": {
+          "who": "ada",
+          "line": "Sannu da zuwa! Shigo!",
+          "wave": true,
+          "reply": "Na gode!"
+        }
+      },
+      {
+        "id": "ha-s1c3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Sannu da hutawa\" mean?",
+        "questionFr": "Que veut dire « Sannu da hutawa » ?",
+        "correctAnswer": "Greetings as you rest",
+        "options": [
+          "Greetings as you rest",
+          "Happy festival (Sallah)",
+          "Welcome, as you arrive",
+          "Long time no see"
+        ],
+        "correctAnswerFr": "Salut, toi qui te reposes",
+        "optionsFr": [
+          "Salut, toi qui te reposes",
+          "Bonne fête (Sallah)",
+          "Bienvenue, à l'arrivée",
+          "Ça fait longtemps"
+        ],
+        "explain": "\"Hutawa\" = resting: said to people sitting at ease.",
+        "explainFr": "« Hutawa » = repos : aux gens assis tranquilles."
+      },
+      {
+        "id": "ha-s1c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kwana biyu\" mean?",
+        "questionFr": "Que veut dire « Kwana biyu » ?",
+        "correctAnswer": "Long time no see",
+        "options": [
+          "Well done at work",
+          "Long time no see",
+          "Happy festival (Sallah)",
+          "Greetings as you rest"
+        ],
+        "correctAnswerFr": "Ça fait longtemps",
+        "optionsFr": [
+          "Bon travail",
+          "Ça fait longtemps",
+          "Bonne fête (Sallah)",
+          "Salut, toi qui te reposes"
+        ],
+        "explain": "\"Kwana biyu\" = \"two nights\": the friendly way to say it has been a while.",
+        "explainFr": "« Kwana biyu » = « deux nuits » : la façon amicale de dire que ça fait longtemps."
+      },
+      {
+        "id": "ha-s1c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Barka da Sallah\" mean?",
+        "questionFr": "Que veut dire « Barka da Sallah » ?",
+        "correctAnswer": "Happy festival (Sallah)",
+        "options": [
+          "Happy festival (Sallah)",
+          "Well done at work",
+          "Greetings as you rest",
+          "Welcome, as you arrive"
+        ],
+        "correctAnswerFr": "Bonne fête (Sallah)",
+        "optionsFr": [
+          "Bonne fête (Sallah)",
+          "Bon travail",
+          "Salut, toi qui te reposes",
+          "Bienvenue, à l'arrivée"
+        ],
+        "explain": "\"Sallah\" = the big festivals at the end of Ramadan and at Tabaski.",
+        "explainFr": "« Sallah » = les grandes fêtes de fin du Ramadan et de Tabaski."
+      },
+      {
+        "id": "ha-s1c3-q8",
+        "type": "multiple-choice",
+        "question": "You have not seen the elder for a month. What do you say?",
+        "questionFr": "Tu n'as pas vu l'ancien depuis un mois. Que dis-tu ?",
+        "correctAnswer": "Kwana biyu, Malam",
+        "options": [
+          "Kwana biyu, Malam",
+          "Sannu da aiki",
+          "Barka da dawowa",
+          "Sai an jima"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ɗana! Kai ne?",
+          "wave": true,
+          "reply": "Kwana biyu!"
+        }
+      },
+      {
+        "id": "ha-s1c3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ina taya ka murna\" mean?",
+        "questionFr": "Que veut dire « Ina taya ka murna » ?",
+        "correctAnswer": "Congratulations",
+        "options": [
+          "Greetings as you rest",
+          "Long time no see",
+          "Congratulations",
+          "Welcome, as you arrive"
+        ],
+        "correctAnswerFr": "Félicitations",
+        "optionsFr": [
+          "Salut, toi qui te reposes",
+          "Ça fait longtemps",
+          "Félicitations",
+          "Bienvenue, à l'arrivée"
+        ],
+        "explain": "\"Ina taya ka murna\" = I share your joy (to a girl: \"ki\").",
+        "explainFr": "« Ina taya ka murna » = je partage ta joie (à une fille : « ki »)."
+      },
+      {
+        "id": "ha-s1c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Greetings as you rest\" in Hausa?",
+        "questionFr": "Comment dit-on « Salut, toi qui te reposes » en haoussa ?",
+        "correctAnswer": "Sannu da hutawa",
+        "options": [
+          "Barka da Sallah",
+          "Sannu da hutawa",
+          "Sannu da aiki",
+          "Sannu da zuwa"
+        ],
+        "explain": "\"Hutawa\" = resting: said to people sitting at ease.",
+        "explainFr": "« Hutawa » = repos : aux gens assis tranquilles."
+      },
+      {
+        "id": "ha-s1c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Well done at work\" in Hausa",
+        "questionFr": "Écris « Bon travail » en haoussa",
+        "correctAnswer": "Sannu da aiki",
+        "explain": "\"Sannu da aiki\" = Well done at work.",
+        "explainFr": "« Sannu da aiki » = Bon travail."
+      },
+      {
+        "id": "ha-s1c3-q12",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sannu da hutawa! Zauna, don Allah.\"",
+        "questionFr": "Fais ce que dit Amina : « Sannu da hutawa! Zauna, don Allah. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "They are sitting: join them.",
+        "explainFr": "Ils sont assis : rejoins-les.",
+        "act": {
+          "scene": "obi",
+          "line": "Sannu da hutawa! Zauna, don Allah.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-s1c3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done at work\" in Hausa?",
+        "questionFr": "Comment dit-on « Bon travail » en haoussa ?",
+        "correctAnswer": "Sannu da aiki",
+        "options": [
+          "Sannu da aiki",
+          "Ina taya ka murna",
+          "Kwana biyu",
+          "Sannu da zuwa"
+        ],
+        "explain": "\"Sannu da aiki\" = Well done at work.",
+        "explainFr": "« Sannu da aiki » = Bon travail."
+      },
+      {
+        "id": "ha-s1c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Greetings as you rest\" in Hausa",
+        "questionFr": "Écris « Salut, toi qui te reposes » en haoussa",
+        "correctAnswer": "Sannu da hutawa",
+        "explain": "\"Hutawa\" = resting: said to people sitting at ease.",
+        "explainFr": "« Hutawa » = repos : aux gens assis tranquilles."
+      },
+      {
+        "id": "ha-s1c3-q15",
+        "type": "multiple-choice",
+        "question": "Musa passed his exams. What do you tell him?",
+        "questionFr": "Musa a réussi ses examens. Que lui dis-tu ?",
+        "correctAnswer": "Ina taya ka murna!",
+        "options": [
+          "Ina taya ka murna!",
+          "Yi haƙuri!",
+          "Sai da safe!",
+          "Kwana biyu!"
+        ],
+        "explain": "\"Na ci jarrabawa\" = I passed the exam. \"Ina taya ka murna\" = congratulations.",
+        "explainFr": "« Na ci jarrabawa » = j'ai réussi l'examen. « Ina taya ka murna » = félicitations.",
+        "talk": {
+          "who": "ugo",
+          "line": "Na ci jarrabawa!",
+          "wave": true,
+          "reply": "Na gode!"
+        }
+      },
+      {
+        "id": "ha-s1c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Congratulations\" in Hausa?",
+        "questionFr": "Comment dit-on « Félicitations » en haoussa ?",
+        "correctAnswer": "Ina taya ka murna",
+        "options": [
+          "Sannu da aiki",
+          "Ina taya ka murna",
+          "Barka da Sallah",
+          "Kwana biyu"
+        ],
+        "explain": "\"Ina taya ka murna\" = I share your joy (to a girl: \"ki\").",
+        "explainFr": "« Ina taya ka murna » = je partage ta joie (à une fille : « ki »)."
+      },
+      {
+        "id": "ha-s1c3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Long time no see\" in Hausa?",
+        "questionFr": "Comment dit-on « Ça fait longtemps » en haoussa ?",
+        "correctAnswer": "Kwana biyu",
+        "options": [
+          "Sannu da hutawa",
+          "Ina taya ka murna",
+          "Sannu da zuwa",
+          "Kwana biyu"
+        ],
+        "explain": "\"Kwana biyu\" = \"two nights\": the friendly way to say it has been a while.",
+        "explainFr": "« Kwana biyu » = « deux nuits » : la façon amicale de dire que ça fait longtemps."
+      },
+      {
+        "id": "ha-s1c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy festival (Sallah)\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonne fête (Sallah) » en haoussa ?",
+        "correctAnswer": "Barka da Sallah",
+        "options": [
+          "Sannu da hutawa",
+          "Sannu da zuwa",
+          "Barka da Sallah",
+          "Sannu da aiki"
+        ],
+        "explain": "\"Sallah\" = the big festivals at the end of Ramadan and at Tabaski.",
+        "explainFr": "« Sallah » = les grandes fêtes de fin du Ramadan et de Tabaski."
+      },
+      {
+        "id": "ha-s1c3-q19",
+        "type": "type-answer",
+        "question": "Type \"Welcome, as you arrive\" in Hausa",
+        "questionFr": "Écris « Bienvenue, à l'arrivée » en haoussa",
+        "correctAnswer": "Sannu da zuwa",
+        "explain": "\"Sannu da zuwa\" greets someone the moment they arrive.",
+        "explainFr": "« Sannu da zuwa » salue quelqu'un dès son arrivée."
+      },
+      {
+        "id": "ha-s1c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome, as you arrive\" in Hausa?",
+        "questionFr": "Comment dit-on « Bienvenue, à l'arrivée » en haoussa ?",
+        "correctAnswer": "Sannu da zuwa",
+        "options": [
+          "Sannu da hutawa",
+          "Barka da Sallah",
+          "Sannu da zuwa",
+          "Kwana biyu"
+        ],
+        "explain": "\"Sannu da zuwa\" greets someone the moment they arrive.",
+        "explainFr": "« Sannu da zuwa » salue quelqu'un dès son arrivée."
+      }
+    ]
+  },
+  {
+    "id": "ha-s1c-4",
+    "stageId": "hausa-stage-1",
+    "stage": 1,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ina gida? Asking after the family",
+    "titleFr": "Ina gida ? Demander des nouvelles de la famille",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-s1c4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ina gida?\" mean?",
+        "questionFr": "Que veut dire « Ina gida? » ?",
+        "correctAnswer": "How is home?",
+        "options": [
+          "Greet your mother for me",
+          "How is home?",
+          "How is your family?",
+          "They are fine"
+        ],
+        "correctAnswerFr": "Et la maison ?",
+        "optionsFr": [
+          "Salue ta mère pour moi",
+          "Et la maison ?",
+          "Comment va ta famille ?",
+          "Ils vont bien"
+        ],
+        "explain": "\"Ina gida?\" = how is home? It asks after everyone living there.",
+        "explainFr": "« Ina gida ? » = et la maison ? On demande des nouvelles de tous."
+      },
+      {
+        "id": "ha-s1c4-q2",
+        "type": "multiple-choice",
+        "question": "The elder asks: \"Ɗana, ina gida?\" What does he want to know?",
+        "questionFr": "L'ancien demande : « Ɗana, ina gida ? » Que veut-il savoir ?",
+        "correctAnswer": "How your family is",
+        "options": [
+          "How your family is",
+          "Where your house is",
+          "What you ate",
+          "How old you are"
+        ],
+        "correctAnswerFr": "Comment va ta famille",
+        "optionsFr": [
+          "Comment va ta famille",
+          "Où est ta maison",
+          "Ce que tu as mangé",
+          "Quel âge tu as"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ɗana, ina gida?",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-s1c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ina iyali?\" mean?",
+        "questionFr": "Que veut dire « Ina iyali? » ?",
+        "correctAnswer": "How is your family?",
+        "options": [
+          "How is your family?",
+          "How are the children?",
+          "How is home?",
+          "They are fine"
+        ],
+        "correctAnswerFr": "Comment va ta famille ?",
+        "optionsFr": [
+          "Comment va ta famille ?",
+          "Et les enfants ?",
+          "Et la maison ?",
+          "Ils vont bien"
+        ],
+        "explain": "\"Ina iyali?\" = How is your family?",
+        "explainFr": "« Ina iyali? » = Comment va ta famille ?"
+      },
+      {
+        "id": "ha-s1c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Suna lafiya\" mean?",
+        "questionFr": "Que veut dire « Suna lafiya » ?",
+        "correctAnswer": "They are fine",
+        "options": [
+          "How are the children?",
+          "How is home?",
+          "They are fine",
+          "How is your family?"
+        ],
+        "correctAnswerFr": "Ils vont bien",
+        "optionsFr": [
+          "Et les enfants ?",
+          "Et la maison ?",
+          "Ils vont bien",
+          "Comment va ta famille ?"
+        ],
+        "explain": "\"Suna lafiya\" = They are fine.",
+        "explainFr": "« Suna lafiya » = Ils vont bien."
+      },
+      {
+        "id": "ha-s1c4-q5",
+        "type": "type-answer",
+        "question": "Answer the elder: all is well at home.",
+        "questionFr": "Réponds à l'ancien : tout va bien à la maison.",
+        "correctAnswer": "Lafiya lau",
+        "explain": "\"Lafiya lau\" answers every \"Ina ...?\" question: all is well.",
+        "explainFr": "« Lafiya lau » répond à toutes les questions « Ina ... ? » : tout va bien."
+      },
+      {
+        "id": "ha-s1c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ina yara?\" mean?",
+        "questionFr": "Que veut dire « Ina yara? » ?",
+        "correctAnswer": "How are the children?",
+        "options": [
+          "Younger brother",
+          "How is home?",
+          "How are the children?",
+          "How is your family?"
+        ],
+        "correctAnswerFr": "Et les enfants ?",
+        "optionsFr": [
+          "Petit frère",
+          "Et la maison ?",
+          "Et les enfants ?",
+          "Comment va ta famille ?"
+        ],
+        "explain": "\"Ina yara?\" = How are the children?",
+        "explainFr": "« Ina yara? » = Et les enfants ?"
+      },
+      {
+        "id": "ha-s1c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Gaida Inna\" mean?",
+        "questionFr": "Que veut dire « Gaida Inna » ?",
+        "correctAnswer": "Greet your mother for me",
+        "options": [
+          "Younger sister",
+          "Greet your mother for me",
+          "How is your family?",
+          "How is home?"
+        ],
+        "correctAnswerFr": "Salue ta mère pour moi",
+        "optionsFr": [
+          "Petite sœur",
+          "Salue ta mère pour moi",
+          "Comment va ta famille ?",
+          "Et la maison ?"
+        ],
+        "explain": "\"Gaida Inna\" = Greet your mother for me.",
+        "explainFr": "« Gaida Inna » = Salue ta mère pour moi."
+      },
+      {
+        "id": "ha-s1c4-q8",
+        "type": "multiple-choice",
+        "question": "Amina says goodbye: \"Gaida Inna!\" What does she ask you to do?",
+        "questionFr": "Amina te quitte : « Gaida Inna ! » Que te demande-t-elle ?",
+        "correctAnswer": "Greet your mother for her",
+        "options": [
+          "Greet your mother for her",
+          "Call your mother now",
+          "Cook for your mother",
+          "Go to the market"
+        ],
+        "correctAnswerFr": "Saluer ta mère pour elle",
+        "optionsFr": [
+          "Saluer ta mère pour elle",
+          "Appeler ta mère maintenant",
+          "Cuisiner pour ta mère",
+          "Aller au marché"
+        ],
+        "explain": "The answer is \"Za ta ji\" = she will hear (I will pass it on).",
+        "explainFr": "On répond « Za ta ji » = elle l'entendra (je transmettrai).",
+        "talk": {
+          "who": "ada",
+          "line": "Sai an jima! Gaida Inna!",
+          "wave": true,
+          "reply": "Za ta ji!"
+        }
+      },
+      {
+        "id": "ha-s1c4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙane\" mean?",
+        "questionFr": "Que veut dire « Ƙane » ?",
+        "correctAnswer": "Younger brother",
+        "options": [
+          "Younger brother",
+          "Younger sister",
+          "How are the children?",
+          "How is home?"
+        ],
+        "correctAnswerFr": "Petit frère",
+        "optionsFr": [
+          "Petit frère",
+          "Petite sœur",
+          "Et les enfants ?",
+          "Et la maison ?"
+        ],
+        "explain": "\"Ƙane\" = Younger brother.",
+        "explainFr": "« Ƙane » = Petit frère."
+      },
+      {
+        "id": "ha-s1c4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙanwa\" mean?",
+        "questionFr": "Que veut dire « Ƙanwa » ?",
+        "correctAnswer": "Younger sister",
+        "options": [
+          "How is your family?",
+          "Younger sister",
+          "They are fine",
+          "How are the children?"
+        ],
+        "correctAnswerFr": "Petite sœur",
+        "optionsFr": [
+          "Comment va ta famille ?",
+          "Petite sœur",
+          "Ils vont bien",
+          "Et les enfants ?"
+        ],
+        "explain": "\"Ƙanwa\" = Younger sister.",
+        "explainFr": "« Ƙanwa » = Petite sœur."
+      },
+      {
+        "id": "ha-s1c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Greet your mother for me\" in Hausa?",
+        "questionFr": "Comment dit-on « Salue ta mère pour moi » en haoussa ?",
+        "correctAnswer": "Gaida Inna",
+        "options": [
+          "Ƙane",
+          "Ina yara?",
+          "Gaida Inna",
+          "Ina iyali?"
+        ],
+        "explain": "\"Gaida Inna\" = Greet your mother for me.",
+        "explainFr": "« Gaida Inna » = Salue ta mère pour moi."
+      },
+      {
+        "id": "ha-s1c4-q12",
+        "type": "multiple-choice",
+        "question": "Amina is younger than Musa, his little sister. What is she to him?",
+        "questionFr": "Amina est plus jeune que Musa, sa petite sœur. Qu'est-elle pour lui ?",
+        "correctAnswer": "Ƙanwa",
+        "options": [
+          "Ƙanwa",
+          "Ƙane",
+          "Baba",
+          "Inna"
+        ],
+        "explain": "Ƙanwa = younger sister, ƙane = younger brother.",
+        "explainFr": "Ƙanwa = petite sœur, ƙane = petit frère."
+      },
+      {
+        "id": "ha-s1c4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"How are the children?\" in Hausa?",
+        "questionFr": "Comment dit-on « Et les enfants ? » en haoussa ?",
+        "correctAnswer": "Ina yara?",
+        "options": [
+          "Ina yara?",
+          "Ina iyali?",
+          "Ƙane",
+          "Ƙanwa"
+        ],
+        "explain": "\"Ina yara?\" = How are the children?",
+        "explainFr": "« Ina yara? » = Et les enfants ?"
+      },
+      {
+        "id": "ha-s1c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"How is your family?\" in Hausa?",
+        "questionFr": "Comment dit-on « Comment va ta famille ? » en haoussa ?",
+        "correctAnswer": "Ina iyali?",
+        "options": [
+          "Ina iyali?",
+          "Ƙanwa",
+          "Gaida Inna",
+          "Ina yara?"
+        ],
+        "explain": "\"Ina iyali?\" = How is your family?",
+        "explainFr": "« Ina iyali? » = Comment va ta famille ?"
+      },
+      {
+        "id": "ha-s1c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"How is home?\" in Hausa?",
+        "questionFr": "Comment dit-on « Et la maison ? » en haoussa ?",
+        "correctAnswer": "Ina gida?",
+        "options": [
+          "Ina iyali?",
+          "Ƙanwa",
+          "Ina gida?",
+          "Suna lafiya"
+        ],
+        "explain": "\"Ina gida?\" = how is home? It asks after everyone living there.",
+        "explainFr": "« Ina gida ? » = et la maison ? On demande des nouvelles de tous."
+      },
+      {
+        "id": "ha-s1c4-q16",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Kawo wa Baba ruwa.\"",
+        "questionFr": "Fais ce que dit Amina : « Kawo wa Baba ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Kawo wa Baba\" = bring (to) father.",
+        "explainFr": "« Kawo wa Baba » = apporte à père.",
+        "act": {
+          "scene": "obi",
+          "line": "Kawo wa Baba ruwa.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-s1c4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger sister\" in Hausa?",
+        "questionFr": "Comment dit-on « Petite sœur » en haoussa ?",
+        "correctAnswer": "Ƙanwa",
+        "options": [
+          "Ƙane",
+          "Ina iyali?",
+          "Gaida Inna",
+          "Ƙanwa"
+        ],
+        "explain": "\"Ƙanwa\" = Younger sister.",
+        "explainFr": "« Ƙanwa » = Petite sœur."
+      },
+      {
+        "id": "ha-s1c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger brother\" in Hausa?",
+        "questionFr": "Comment dit-on « Petit frère » en haoussa ?",
+        "correctAnswer": "Ƙane",
+        "options": [
+          "Ina iyali?",
+          "Ƙane",
+          "Gaida Inna",
+          "Ina gida?"
+        ],
+        "explain": "\"Ƙane\" = Younger brother.",
+        "explainFr": "« Ƙane » = Petit frère."
+      },
+      {
+        "id": "ha-s1c4-q19",
+        "type": "type-answer",
+        "question": "Type \"How is home?\" in Hausa",
+        "questionFr": "Écris « Et la maison ? » en haoussa",
+        "correctAnswer": "Ina gida",
+        "explain": "\"Ina gida?\" = how is home? It asks after everyone living there.",
+        "explainFr": "« Ina gida ? » = et la maison ? On demande des nouvelles de tous."
+      },
+      {
+        "id": "ha-s1c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"They are fine\" in Hausa?",
+        "questionFr": "Comment dit-on « Ils vont bien » en haoussa ?",
+        "correctAnswer": "Suna lafiya",
+        "options": [
+          "Suna lafiya",
+          "Ƙane",
+          "Gaida Inna",
+          "Ina iyali?"
+        ],
+        "explain": "\"Suna lafiya\" = They are fine.",
+        "explainFr": "« Suna lafiya » = Ils vont bien."
+      }
+    ]
+  },
+  {
+    "id": "ha-s1c-5",
+    "stageId": "hausa-stage-1",
+    "stage": 1,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the respect chest",
+    "titleFr": "Révision : le coffre du respect",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-s1c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome, as you arrive\" in Hausa?",
+        "questionFr": "Comment dit-on « Bienvenue, à l'arrivée » en haoussa ?",
+        "correctAnswer": "Sannu da zuwa",
+        "options": [
+          "Sannu da hutawa",
+          "Barka da Sallah",
+          "Sannu da zuwa",
+          "Kwana biyu"
+        ],
+        "explain": "\"Sannu da zuwa\" greets someone the moment they arrive.",
+        "explainFr": "« Sannu da zuwa » salue quelqu'un dès son arrivée."
+      },
+      {
+        "id": "ha-s1c5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sannu da hutawa! Zauna, don Allah.\"",
+        "questionFr": "Fais ce que dit Amina : « Sannu da hutawa! Zauna, don Allah. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "They are sitting: join them.",
+        "explainFr": "Ils sont assis : rejoins-les.",
+        "act": {
+          "scene": "obi",
+          "line": "Sannu da hutawa! Zauna, don Allah.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-s1c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Na gode\" mean?",
+        "questionFr": "Que veut dire « Na gode » ?",
+        "correctAnswer": "Thank you",
+        "options": [
+          "No problem",
+          "You (to a girl or woman)",
+          "Thank you",
+          "You (to a boy or man)"
+        ],
+        "correctAnswerFr": "Merci",
+        "optionsFr": [
+          "Pas de souci",
+          "Toi (à une fille)",
+          "Merci",
+          "Toi (à un garçon)"
+        ],
+        "explain": "\"Na gode\" = Thank you.",
+        "explainFr": "« Na gode » = Merci."
+      },
+      {
+        "id": "ha-s1c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kwana biyu\" mean?",
+        "questionFr": "Que veut dire « Kwana biyu » ?",
+        "correctAnswer": "Long time no see",
+        "options": [
+          "Well done at work",
+          "Long time no see",
+          "Happy festival (Sallah)",
+          "Greetings as you rest"
+        ],
+        "correctAnswerFr": "Ça fait longtemps",
+        "optionsFr": [
+          "Bon travail",
+          "Ça fait longtemps",
+          "Bonne fête (Sallah)",
+          "Salut, toi qui te reposes"
+        ],
+        "explain": "\"Kwana biyu\" = \"two nights\": the friendly way to say it has been a while.",
+        "explainFr": "« Kwana biyu » = « deux nuits » : la façon amicale de dire que ça fait longtemps."
+      },
+      {
+        "id": "ha-s1c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mother\" in Hausa?",
+        "questionFr": "Comment dit-on « Mère » en haoussa ?",
+        "correctAnswer": "Inna",
+        "options": [
+          "Baba",
+          "Malam",
+          "Yarinya",
+          "Inna"
+        ],
+        "explain": "\"Inna\" = Mother.",
+        "explainFr": "« Inna » = Mère."
+      },
+      {
+        "id": "ha-s1c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Greet your mother for me\" in Hausa?",
+        "questionFr": "Comment dit-on « Salue ta mère pour moi » en haoussa ?",
+        "correctAnswer": "Gaida Inna",
+        "options": [
+          "Ƙane",
+          "Ina yara?",
+          "Gaida Inna",
+          "Ina iyali?"
+        ],
+        "explain": "\"Gaida Inna\" = Greet your mother for me.",
+        "explainFr": "« Gaida Inna » = Salue ta mère pour moi."
+      },
+      {
+        "id": "ha-s1c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Sannu da aiki\" mean?",
+        "questionFr": "Que veut dire « Sannu da aiki » ?",
+        "correctAnswer": "Well done at work",
+        "options": [
+          "Welcome, as you arrive",
+          "Long time no see",
+          "Greetings as you rest",
+          "Well done at work"
+        ],
+        "correctAnswerFr": "Bon travail",
+        "optionsFr": [
+          "Bienvenue, à l'arrivée",
+          "Ça fait longtemps",
+          "Salut, toi qui te reposes",
+          "Bon travail"
+        ],
+        "explain": "\"Sannu da aiki\" = Well done at work.",
+        "explainFr": "« Sannu da aiki » = Bon travail."
+      },
+      {
+        "id": "ha-s1c5-q8",
+        "type": "multiple-choice",
+        "question": "Hausa has three words for \"you\". Which one do you use with Amina?",
+        "questionFr": "Le haoussa a trois mots pour « tu ». Lequel utilises-tu avec Amina ?",
+        "correctAnswer": "Ke",
+        "options": [
+          "Ke",
+          "Kai",
+          "Ku",
+          "Shi"
+        ],
+        "explain": "Amina is a girl: \"ke\". To Musa: \"kai\". To both of them: \"ku\". Shi = he.",
+        "explainFr": "Amina est une fille : « ke ». À Musa : « kai ». Aux deux : « ku ». Shi = il."
+      },
+      {
+        "id": "ha-s1c5-q9",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Tashi! Malam ya zo.\"",
+        "questionFr": "Fais ce que dit Amina : « Tashi! Malam ya zo. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "When an elder arrives, stand up to greet him. \"Malam ya zo\" = Malam has come.",
+        "explainFr": "Quand un ancien arrive, lève-toi pour le saluer. « Malam ya zo » = Malam est arrivé.",
+        "act": {
+          "scene": "obi",
+          "line": "Tashi! Malam ya zo.",
+          "npc": "woman",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ha-s1c5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ina iyali?\" mean?",
+        "questionFr": "Que veut dire « Ina iyali? » ?",
+        "correctAnswer": "How is your family?",
+        "options": [
+          "How is your family?",
+          "How are the children?",
+          "How is home?",
+          "They are fine"
+        ],
+        "correctAnswerFr": "Comment va ta famille ?",
+        "optionsFr": [
+          "Comment va ta famille ?",
+          "Et les enfants ?",
+          "Et la maison ?",
+          "Ils vont bien"
+        ],
+        "explain": "\"Ina iyali?\" = How is your family?",
+        "explainFr": "« Ina iyali? » = Comment va ta famille ?"
+      },
+      {
+        "id": "ha-s1c5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Kunya\" mean?",
+        "questionFr": "Que veut dire « Kunya » ?",
+        "correctAnswer": "Modesty",
+        "options": [
+          "Girl",
+          "Mother",
+          "Modesty",
+          "Father"
+        ],
+        "correctAnswerFr": "Pudeur, retenue",
+        "optionsFr": [
+          "Fille",
+          "Mère",
+          "Pudeur, retenue",
+          "Père"
+        ],
+        "explain": "\"Kunya\" = modesty, restraint: a core Hausa value, shown in front of elders.",
+        "explainFr": "« Kunya » = pudeur, retenue : une valeur clé, montrée devant les anciens."
+      },
+      {
+        "id": "ha-s1c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Boy\" in Hausa?",
+        "questionFr": "Comment dit-on « Garçon » en haoussa ?",
+        "correctAnswer": "Yaro",
+        "options": [
+          "Kunya",
+          "Inna",
+          "Durƙusa",
+          "Yaro"
+        ],
+        "explain": "\"Yaro\" = Boy.",
+        "explainFr": "« Yaro » = Garçon."
+      },
+      {
+        "id": "ha-s1c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙanwa\" mean?",
+        "questionFr": "Que veut dire « Ƙanwa » ?",
+        "correctAnswer": "Younger sister",
+        "options": [
+          "How is your family?",
+          "Younger sister",
+          "They are fine",
+          "How are the children?"
+        ],
+        "correctAnswerFr": "Petite sœur",
+        "optionsFr": [
+          "Comment va ta famille ?",
+          "Petite sœur",
+          "Ils vont bien",
+          "Et les enfants ?"
+        ],
+        "explain": "\"Ƙanwa\" = Younger sister.",
+        "explainFr": "« Ƙanwa » = Petite sœur."
+      },
+      {
+        "id": "ha-s1c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Long time no see\" in Hausa?",
+        "questionFr": "Comment dit-on « Ça fait longtemps » en haoussa ?",
+        "correctAnswer": "Kwana biyu",
+        "options": [
+          "Sannu da hutawa",
+          "Ina taya ka murna",
+          "Sannu da zuwa",
+          "Kwana biyu"
+        ],
+        "explain": "\"Kwana biyu\" = \"two nights\": the friendly way to say it has been a while.",
+        "explainFr": "« Kwana biyu » = « deux nuits » : la façon amicale de dire que ça fait longtemps."
+      },
+      {
+        "id": "ha-s1c5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ku\" mean?",
+        "questionFr": "Que veut dire « Ku » ?",
+        "correctAnswer": "You (to a group)",
+        "options": [
+          "You (to a group)",
+          "Thank you",
+          "He",
+          "Sorry"
+        ],
+        "correctAnswerFr": "Vous",
+        "optionsFr": [
+          "Vous",
+          "Merci",
+          "Il",
+          "Pardon"
+        ],
+        "explain": "\"Ku\" = you, to more than one person; also to greet a family warmly.",
+        "explainFr": "« Ku » = vous, à plusieurs ; aussi pour saluer une famille."
+      },
+      {
+        "id": "ha-s1c5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Zauna, ɗana.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Zauna, ɗana. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "The elder tells you to sit: \"zauna\".",
+        "explainFr": "L'ancien te dit de t'asseoir : « zauna ».",
+        "act": {
+          "scene": "obi",
+          "line": "Zauna, ɗana.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-s1c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Yaro\" mean?",
+        "questionFr": "Que veut dire « Yaro » ?",
+        "correctAnswer": "Boy",
+        "options": [
+          "Girl",
+          "Madam, teacher",
+          "Boy",
+          "Father"
+        ],
+        "correctAnswerFr": "Garçon",
+        "optionsFr": [
+          "Fille",
+          "Madame, maîtresse",
+          "Garçon",
+          "Père"
+        ],
+        "explain": "\"Yaro\" = Boy.",
+        "explainFr": "« Yaro » = Garçon."
+      },
+      {
+        "id": "ha-s1c5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"No problem\" in Hausa?",
+        "questionFr": "Comment dit-on « Pas de souci » en haoussa ?",
+        "correctAnswer": "Ba komai",
+        "options": [
+          "Kai",
+          "Ku",
+          "Na gode",
+          "Ba komai"
+        ],
+        "explain": "\"Ba komai\" = it is nothing.",
+        "explainFr": "« Ba komai » = ce n'est rien."
+      },
+      {
+        "id": "ha-s1c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Ina yara?\" mean?",
+        "questionFr": "Que veut dire « Ina yara? » ?",
+        "correctAnswer": "How are the children?",
+        "options": [
+          "Younger brother",
+          "How is home?",
+          "How are the children?",
+          "How is your family?"
+        ],
+        "correctAnswerFr": "Et les enfants ?",
+        "optionsFr": [
+          "Petit frère",
+          "Et la maison ?",
+          "Et les enfants ?",
+          "Comment va ta famille ?"
+        ],
+        "explain": "\"Ina yara?\" = How are the children?",
+        "explainFr": "« Ina yara? » = Et les enfants ?"
+      },
+      {
+        "id": "ha-s1c5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Kawo wa Baba ruwa.\"",
+        "questionFr": "Fais ce que dit Amina : « Kawo wa Baba ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Kawo wa Baba\" = bring (to) father.",
+        "explainFr": "« Kawo wa Baba » = apporte à père.",
+        "act": {
+          "scene": "obi",
+          "line": "Kawo wa Baba ruwa.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-s1c-6",
+    "stageId": "hausa-stage-1",
+    "stage": 1,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ziyara a Gidan Sarki: a visit to the palace",
+    "titleFr": "Ziyara a Gidan Sarki : une visite au palais",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-s1c6-q1",
+        "type": "multiple-choice",
+        "question": "You reach Gidan Sarki, the Emir's palace. Malam Garba sits at the gate. What do you say?",
+        "questionFr": "Tu arrives au Gidan Sarki, le palais de l'émir. Malam Garba est assis à la porte. Que dis-tu ?",
+        "correctAnswer": "Sannu da hutawa, Malam",
+        "options": [
+          "Sannu da hutawa, Malam",
+          "Barka da dawowa",
+          "Na dawo",
+          "Sai da safe"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Sannu da zuwa, ɗana!",
+          "wave": true,
+          "reply": "Yauwa, Malam!"
+        }
+      },
+      {
+        "id": "ha-s1c6-q2",
+        "type": "multiple-choice",
+        "question": "Hausa has three words for \"you\". Which one do you use with Amina?",
+        "questionFr": "Le haoussa a trois mots pour « tu ». Lequel utilises-tu avec Amina ?",
+        "correctAnswer": "Ke",
+        "options": [
+          "Ke",
+          "Kai",
+          "Ku",
+          "Shi"
+        ],
+        "explain": "Amina is a girl: \"ke\". To Musa: \"kai\". To both of them: \"ku\". Shi = he.",
+        "explainFr": "Amina est une fille : « ke ». À Musa : « kai ». Aux deux : « ku ». Shi = il."
+      },
+      {
+        "id": "ha-s1c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ina taya ka murna\" mean?",
+        "questionFr": "Que veut dire « Ina taya ka murna » ?",
+        "correctAnswer": "Congratulations",
+        "options": [
+          "Greetings as you rest",
+          "Long time no see",
+          "Congratulations",
+          "Welcome, as you arrive"
+        ],
+        "correctAnswerFr": "Félicitations",
+        "optionsFr": [
+          "Salut, toi qui te reposes",
+          "Ça fait longtemps",
+          "Félicitations",
+          "Bienvenue, à l'arrivée"
+        ],
+        "explain": "\"Ina taya ka murna\" = I share your joy (to a girl: \"ki\").",
+        "explainFr": "« Ina taya ka murna » = je partage ta joie (à une fille : « ki »)."
+      },
+      {
+        "id": "ha-s1c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Zo nan, ɗana.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Zo nan, ɗana. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "The elder calls you over.",
+        "explainFr": "L'ancien t'appelle.",
+        "act": {
+          "scene": "obi",
+          "line": "Zo nan, ɗana.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-s1c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ba komai\" mean?",
+        "questionFr": "Que veut dire « Ba komai » ?",
+        "correctAnswer": "No problem",
+        "options": [
+          "He",
+          "Sorry",
+          "No problem",
+          "You (to a boy or man)"
+        ],
+        "correctAnswerFr": "Pas de souci",
+        "optionsFr": [
+          "Il",
+          "Pardon",
+          "Pas de souci",
+          "Toi (à un garçon)"
+        ],
+        "explain": "\"Ba komai\" = it is nothing.",
+        "explainFr": "« Ba komai » = ce n'est rien."
+      },
+      {
+        "id": "ha-s1c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gaida Inna\" mean?",
+        "questionFr": "Que veut dire « Gaida Inna » ?",
+        "correctAnswer": "Greet your mother for me",
+        "options": [
+          "Younger sister",
+          "Greet your mother for me",
+          "How is your family?",
+          "How is home?"
+        ],
+        "correctAnswerFr": "Salue ta mère pour moi",
+        "optionsFr": [
+          "Petite sœur",
+          "Salue ta mère pour moi",
+          "Comment va ta famille ?",
+          "Et la maison ?"
+        ],
+        "explain": "\"Gaida Inna\" = Greet your mother for me.",
+        "explainFr": "« Gaida Inna » = Salue ta mère pour moi."
+      },
+      {
+        "id": "ha-s1c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Zauna.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Zauna. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "Sit when the elder tells you to.",
+        "explainFr": "Assieds-toi quand l'ancien te le dit.",
+        "act": {
+          "scene": "obi",
+          "line": "Zauna.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-s1c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙane\" mean?",
+        "questionFr": "Que veut dire « Ƙane » ?",
+        "correctAnswer": "Younger brother",
+        "options": [
+          "Younger brother",
+          "Younger sister",
+          "How are the children?",
+          "How is home?"
+        ],
+        "correctAnswerFr": "Petit frère",
+        "optionsFr": [
+          "Petit frère",
+          "Petite sœur",
+          "Et les enfants ?",
+          "Et la maison ?"
+        ],
+        "explain": "\"Ƙane\" = Younger brother.",
+        "explainFr": "« Ƙane » = Petit frère."
+      },
+      {
+        "id": "ha-s1c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Greet your mother for me\" in Hausa?",
+        "questionFr": "Comment dit-on « Salue ta mère pour moi » en haoussa ?",
+        "correctAnswer": "Gaida Inna",
+        "options": [
+          "Ƙane",
+          "Ina yara?",
+          "Gaida Inna",
+          "Ina iyali?"
+        ],
+        "explain": "\"Gaida Inna\" = Greet your mother for me.",
+        "explainFr": "« Gaida Inna » = Salue ta mère pour moi."
+      },
+      {
+        "id": "ha-s1c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Don Allah, kawo wa Malam goro.\"",
+        "questionFr": "Fais ce que dit Amina : « Don Allah, kawo wa Malam goro. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Kola (goro) for the elder: welcome and respect.",
+        "explainFr": "La kola (goro) pour l'ancien : accueil et respect.",
+        "act": {
+          "scene": "obi",
+          "line": "Don Allah, kawo wa Malam goro.",
+          "npc": "woman",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ha-s1c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger sister\" in Hausa?",
+        "questionFr": "Comment dit-on « Petite sœur » en haoussa ?",
+        "correctAnswer": "Ƙanwa",
+        "options": [
+          "Ƙane",
+          "Ina iyali?",
+          "Gaida Inna",
+          "Ƙanwa"
+        ],
+        "explain": "\"Ƙanwa\" = Younger sister.",
+        "explainFr": "« Ƙanwa » = Petite sœur."
+      },
+      {
+        "id": "ha-s1c6-q12",
+        "type": "multiple-choice",
+        "question": "What do greetings that start with \"Sannu da\" do?",
+        "questionFr": "À quoi servent les salutations qui commencent par « Sannu da » ?",
+        "correctAnswer": "Greet someone in what they are doing",
+        "options": [
+          "Greet someone in what they are doing",
+          "Say goodbye forever",
+          "Ask for food",
+          "Count to ten"
+        ],
+        "correctAnswerFr": "Saluer quelqu'un dans ce qu'il fait",
+        "optionsFr": [
+          "Saluer quelqu'un dans ce qu'il fait",
+          "Dire adieu",
+          "Demander à manger",
+          "Compter jusqu'à dix"
+        ],
+        "explain": "\"Sannu da\" + the moment: work, arriving, resting. There is one for almost everything!",
+        "explainFr": "« Sannu da » + le moment : travail, arrivée, repos. Il y en a pour presque tout !"
+      },
+      {
+        "id": "ha-s1c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Kawo ruwa.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Kawo ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Bring the elder water.",
+        "explainFr": "Apporte de l'eau à l'ancien.",
+        "act": {
+          "scene": "obi",
+          "line": "Kawo ruwa.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-s1c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ina gida?\" mean?",
+        "questionFr": "Que veut dire « Ina gida? » ?",
+        "correctAnswer": "How is home?",
+        "options": [
+          "Greet your mother for me",
+          "How is home?",
+          "How is your family?",
+          "They are fine"
+        ],
+        "correctAnswerFr": "Et la maison ?",
+        "optionsFr": [
+          "Salue ta mère pour moi",
+          "Et la maison ?",
+          "Comment va ta famille ?",
+          "Ils vont bien"
+        ],
+        "explain": "\"Ina gida?\" = how is home? It asks after everyone living there.",
+        "explainFr": "« Ina gida ? » = et la maison ? On demande des nouvelles de tous."
+      },
+      {
+        "id": "ha-s1c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ku\" mean?",
+        "questionFr": "Que veut dire « Ku » ?",
+        "correctAnswer": "You (to a group)",
+        "options": [
+          "You (to a group)",
+          "Thank you",
+          "He",
+          "Sorry"
+        ],
+        "correctAnswerFr": "Vous",
+        "optionsFr": [
+          "Vous",
+          "Merci",
+          "Il",
+          "Pardon"
+        ],
+        "explain": "\"Ku\" = you, to more than one person; also to greet a family warmly.",
+        "explainFr": "« Ku » = vous, à plusieurs ; aussi pour saluer une famille."
+      },
+      {
+        "id": "ha-s1c6-q16",
+        "type": "type-answer",
+        "question": "The elder asks after your family. Answer: they are fine.",
+        "questionFr": "L'ancien demande des nouvelles de ta famille. Réponds : ils vont bien.",
+        "correctAnswer": "Suna lafiya",
+        "talk": {
+          "who": "elder",
+          "line": "Ina iyali?",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-s1c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Sannu da hutawa\" mean?",
+        "questionFr": "Que veut dire « Sannu da hutawa » ?",
+        "correctAnswer": "Greetings as you rest",
+        "options": [
+          "Greetings as you rest",
+          "Happy festival (Sallah)",
+          "Welcome, as you arrive",
+          "Long time no see"
+        ],
+        "correctAnswerFr": "Salut, toi qui te reposes",
+        "optionsFr": [
+          "Salut, toi qui te reposes",
+          "Bonne fête (Sallah)",
+          "Bienvenue, à l'arrivée",
+          "Ça fait longtemps"
+        ],
+        "explain": "\"Hutawa\" = resting: said to people sitting at ease.",
+        "explainFr": "« Hutawa » = repos : aux gens assis tranquilles."
+      },
+      {
+        "id": "ha-s1c6-q18",
+        "type": "type-answer",
+        "question": "Type \"Welcome, as you arrive\" in Hausa",
+        "questionFr": "Écris « Bienvenue, à l'arrivée » en haoussa",
+        "correctAnswer": "Sannu da zuwa",
+        "explain": "\"Sannu da zuwa\" greets someone the moment they arrive.",
+        "explainFr": "« Sannu da zuwa » salue quelqu'un dès son arrivée."
+      },
+      {
+        "id": "ha-s1c6-q19",
+        "type": "multiple-choice",
+        "question": "You leave the palace. What do you say to the elder?",
+        "questionFr": "Tu quittes le palais. Que dis-tu à l'ancien ?",
+        "correctAnswer": "Sai an jima, Malam",
+        "options": [
+          "Sai an jima, Malam",
+          "Sai an jima",
+          "Na dawo",
+          "Barka da dawowa"
+        ],
+        "explain": "To an elder, add \"Malam\" (sir) or \"Malama\" (madam).",
+        "explainFr": "À un ancien, ajoute « Malam » ou « Malama »."
+      },
+      {
+        "id": "ha-s1c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kneel, squat down\" in Hausa?",
+        "questionFr": "Comment dit-on « S'agenouiller, s'accroupir » en haoussa ?",
+        "correctAnswer": "Durƙusa",
+        "options": [
+          "Malam",
+          "Kunya",
+          "Durƙusa",
+          "Malama"
+        ],
+        "explain": "\"Durƙusa\" = Kneel, squat down.",
+        "explainFr": "« Durƙusa » = S'agenouiller, s'accroupir."
+      }
+    ]
+  },
+  {
+    "id": "ha-s1c-7",
+    "stageId": "hausa-stage-1",
+    "stage": 1,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Jarrabawar girmamawa: the elder's respect test",
+    "titleFr": "Jarrabawar girmamawa : l'épreuve du respect",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-s1c7-q1",
+        "type": "multiple-choice",
+        "question": "The elder's respect test. He walks in while you sit. What do you do first?",
+        "questionFr": "L'épreuve du respect. L'ancien entre alors que tu es assis. Que fais-tu d'abord ?",
+        "correctAnswer": "Stand up and greet him",
+        "options": [
+          "Stand up and greet him",
+          "Stay seated",
+          "Walk away",
+          "Wave from far"
+        ],
+        "correctAnswerFr": "Me lever et le saluer",
+        "optionsFr": [
+          "Me lever et le saluer",
+          "Rester assis",
+          "M'en aller",
+          "Faire signe de loin"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Sannu da hutawa!",
+          "wave": true,
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-s1c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ina iyali?\" mean?",
+        "questionFr": "Que veut dire « Ina iyali? » ?",
+        "correctAnswer": "How is your family?",
+        "options": [
+          "How is your family?",
+          "How are the children?",
+          "How is home?",
+          "They are fine"
+        ],
+        "correctAnswerFr": "Comment va ta famille ?",
+        "optionsFr": [
+          "Comment va ta famille ?",
+          "Et les enfants ?",
+          "Et la maison ?",
+          "Ils vont bien"
+        ],
+        "explain": "\"Ina iyali?\" = How is your family?",
+        "explainFr": "« Ina iyali? » = Comment va ta famille ?"
+      },
+      {
+        "id": "ha-s1c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sir, teacher\" in Hausa?",
+        "questionFr": "Comment dit-on « Monsieur, maître » en haoussa ?",
+        "correctAnswer": "Malam",
+        "options": [
+          "Kunya",
+          "Baba",
+          "Inna",
+          "Malam"
+        ],
+        "explain": "\"Malam\" = sir, and a teacher or learned man.",
+        "explainFr": "« Malam » = monsieur, et un maître, un savant."
+      },
+      {
+        "id": "ha-s1c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Kunya\" mean?",
+        "questionFr": "Que veut dire « Kunya » ?",
+        "correctAnswer": "Modesty",
+        "options": [
+          "Girl",
+          "Mother",
+          "Modesty",
+          "Father"
+        ],
+        "correctAnswerFr": "Pudeur, retenue",
+        "optionsFr": [
+          "Fille",
+          "Mère",
+          "Pudeur, retenue",
+          "Père"
+        ],
+        "explain": "\"Kunya\" = modesty, restraint: a core Hausa value, shown in front of elders.",
+        "explainFr": "« Kunya » = pudeur, retenue : une valeur clé, montrée devant les anciens."
+      },
+      {
+        "id": "ha-s1c7-m4",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Don Allah, kawo wa Malam goro.\"",
+        "questionFr": "Fais ce que dit Amina : « Don Allah, kawo wa Malam goro. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Kola (goro) for the elder: welcome and respect.",
+        "explainFr": "La kola (goro) pour l'ancien : accueil et respect.",
+        "act": {
+          "scene": "obi",
+          "line": "Don Allah, kawo wa Malam goro.",
+          "npc": "woman",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ha-s1c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger sister\" in Hausa?",
+        "questionFr": "Comment dit-on « Petite sœur » en haoussa ?",
+        "correctAnswer": "Ƙanwa",
+        "options": [
+          "Ƙane",
+          "Ina iyali?",
+          "Gaida Inna",
+          "Ƙanwa"
+        ],
+        "explain": "\"Ƙanwa\" = Younger sister.",
+        "explainFr": "« Ƙanwa » = Petite sœur."
+      },
+      {
+        "id": "ha-s1c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Long time no see\" in Hausa?",
+        "questionFr": "Comment dit-on « Ça fait longtemps » en haoussa ?",
+        "correctAnswer": "Kwana biyu",
+        "options": [
+          "Sannu da hutawa",
+          "Ina taya ka murna",
+          "Sannu da zuwa",
+          "Kwana biyu"
+        ],
+        "explain": "\"Kwana biyu\" = \"two nights\": the friendly way to say it has been a while.",
+        "explainFr": "« Kwana biyu » = « deux nuits » : la façon amicale de dire que ça fait longtemps."
+      },
+      {
+        "id": "ha-s1c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Ina gida?\" mean?",
+        "questionFr": "Que veut dire « Ina gida? » ?",
+        "correctAnswer": "How is home?",
+        "options": [
+          "Greet your mother for me",
+          "How is home?",
+          "How is your family?",
+          "They are fine"
+        ],
+        "correctAnswerFr": "Et la maison ?",
+        "optionsFr": [
+          "Salue ta mère pour moi",
+          "Et la maison ?",
+          "Comment va ta famille ?",
+          "Ils vont bien"
+        ],
+        "explain": "\"Ina gida?\" = how is home? It asks after everyone living there.",
+        "explainFr": "« Ina gida ? » = et la maison ? On demande des nouvelles de tous."
+      },
+      {
+        "id": "ha-s1c7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry\" in Hausa?",
+        "questionFr": "Comment dit-on « Pardon » en haoussa ?",
+        "correctAnswer": "Yi haƙuri",
+        "options": [
+          "Na gode",
+          "Yi haƙuri",
+          "Shi",
+          "Ba komai"
+        ],
+        "explain": "\"Yi haƙuri\" = have patience: the everyday sorry.",
+        "explainFr": "« Yi haƙuri » = aie de la patience : le pardon de tous les jours."
+      },
+      {
+        "id": "ha-s1c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Yarinya\" mean?",
+        "questionFr": "Que veut dire « Yarinya » ?",
+        "correctAnswer": "Girl",
+        "options": [
+          "Modesty",
+          "Father",
+          "Girl",
+          "Kneel, squat down"
+        ],
+        "correctAnswerFr": "Fille",
+        "optionsFr": [
+          "Pudeur, retenue",
+          "Père",
+          "Fille",
+          "S'agenouiller, s'accroupir"
+        ],
+        "explain": "\"Yarinya\" = Girl.",
+        "explainFr": "« Yarinya » = Fille."
+      },
+      {
+        "id": "ha-s1c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Sannu da hutawa\" mean?",
+        "questionFr": "Que veut dire « Sannu da hutawa » ?",
+        "correctAnswer": "Greetings as you rest",
+        "options": [
+          "Greetings as you rest",
+          "Happy festival (Sallah)",
+          "Welcome, as you arrive",
+          "Long time no see"
+        ],
+        "correctAnswerFr": "Salut, toi qui te reposes",
+        "optionsFr": [
+          "Salut, toi qui te reposes",
+          "Bonne fête (Sallah)",
+          "Bienvenue, à l'arrivée",
+          "Ça fait longtemps"
+        ],
+        "explain": "\"Hutawa\" = resting: said to people sitting at ease.",
+        "explainFr": "« Hutawa » = repos : aux gens assis tranquilles."
+      },
+      {
+        "id": "ha-s1c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Ba komai\" mean?",
+        "questionFr": "Que veut dire « Ba komai » ?",
+        "correctAnswer": "No problem",
+        "options": [
+          "He",
+          "Sorry",
+          "No problem",
+          "You (to a boy or man)"
+        ],
+        "correctAnswerFr": "Pas de souci",
+        "optionsFr": [
+          "Il",
+          "Pardon",
+          "Pas de souci",
+          "Toi (à un garçon)"
+        ],
+        "explain": "\"Ba komai\" = it is nothing.",
+        "explainFr": "« Ba komai » = ce n'est rien."
+      },
+      {
+        "id": "ha-s1c7-m12",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Kawo ruwa.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Kawo ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Bring the elder water.",
+        "explainFr": "Apporte de l'eau à l'ancien.",
+        "act": {
+          "scene": "obi",
+          "line": "Kawo ruwa.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-s1c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome, as you arrive\" in Hausa?",
+        "questionFr": "Comment dit-on « Bienvenue, à l'arrivée » en haoussa ?",
+        "correctAnswer": "Sannu da zuwa",
+        "options": [
+          "Sannu da hutawa",
+          "Barka da Sallah",
+          "Sannu da zuwa",
+          "Kwana biyu"
+        ],
+        "explain": "\"Sannu da zuwa\" greets someone the moment they arrive.",
+        "explainFr": "« Sannu da zuwa » salue quelqu'un dès son arrivée."
+      },
+      {
+        "id": "ha-s1c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kneel, squat down\" in Hausa?",
+        "questionFr": "Comment dit-on « S'agenouiller, s'accroupir » en haoussa ?",
+        "correctAnswer": "Durƙusa",
+        "options": [
+          "Malam",
+          "Kunya",
+          "Durƙusa",
+          "Malama"
+        ],
+        "explain": "\"Durƙusa\" = Kneel, squat down.",
+        "explainFr": "« Durƙusa » = S'agenouiller, s'accroupir."
+      },
+      {
+        "id": "ha-s1c7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"How is home?\" in Hausa?",
+        "questionFr": "Comment dit-on « Et la maison ? » en haoussa ?",
+        "correctAnswer": "Ina gida?",
+        "options": [
+          "Ina iyali?",
+          "Ƙanwa",
+          "Ina gida?",
+          "Suna lafiya"
+        ],
+        "explain": "\"Ina gida?\" = how is home? It asks after everyone living there.",
+        "explainFr": "« Ina gida ? » = et la maison ? On demande des nouvelles de tous."
+      },
+      {
+        "id": "ha-s1c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Yi haƙuri\" mean?",
+        "questionFr": "Que veut dire « Yi haƙuri » ?",
+        "correctAnswer": "Sorry",
+        "options": [
+          "You (to a girl or woman)",
+          "You (to a boy or man)",
+          "You (to a group)",
+          "Sorry"
+        ],
+        "correctAnswerFr": "Pardon",
+        "optionsFr": [
+          "Toi (à une fille)",
+          "Toi (à un garçon)",
+          "Vous",
+          "Pardon"
+        ],
+        "explain": "\"Yi haƙuri\" = have patience: the everyday sorry.",
+        "explainFr": "« Yi haƙuri » = aie de la patience : le pardon de tous les jours."
+      },
+      {
+        "id": "ha-s1c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"No problem\" in Hausa?",
+        "questionFr": "Comment dit-on « Pas de souci » en haoussa ?",
+        "correctAnswer": "Ba komai",
+        "options": [
+          "Kai",
+          "Ku",
+          "Na gode",
+          "Ba komai"
+        ],
+        "explain": "\"Ba komai\" = it is nothing.",
+        "explainFr": "« Ba komai » = ce n'est rien."
+      },
+      {
+        "id": "ha-s1c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done at work\" in Hausa?",
+        "questionFr": "Comment dit-on « Bon travail » en haoussa ?",
+        "correctAnswer": "Sannu da aiki",
+        "options": [
+          "Sannu da aiki",
+          "Ina taya ka murna",
+          "Kwana biyu",
+          "Sannu da zuwa"
+        ],
+        "explain": "\"Sannu da aiki\" = Well done at work.",
+        "explainFr": "« Sannu da aiki » = Bon travail."
+      },
+      {
+        "id": "ha-s1c7-q20",
+        "type": "multiple-choice",
+        "question": "The elder smiles. What is \"mutumin kirki\"?",
+        "questionFr": "L'ancien sourit. Qu'est-ce qu'un « mutumin kirki » ?",
+        "correctAnswer": "A person of good character",
+        "options": [
+          "A person of good character",
+          "A market trader",
+          "A drummer",
+          "A farmer"
+        ],
+        "correctAnswerFr": "Une personne de bon caractère",
+        "optionsFr": [
+          "Une personne de bon caractère",
+          "Un commerçant",
+          "Un tambourineur",
+          "Un fermier"
+        ],
+        "explain": "\"Mutumin kirki\" = a good, well-mannered person: the Hausa ideal. That is you now!",
+        "explainFr": "« Mutumin kirki » = une personne bonne et bien élevée : l'idéal haoussa. C'est toi maintenant !",
+        "talk": {
+          "who": "elder",
+          "line": "Kai mutumin kirki ne!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-1
+  // <<< new course end
+  // STAGE 1 - MISSION 1: GREETINGS (20 questions, 10 will be randomly selected)
 
   // STAGE 1 - MISSION 2: COMMON PHRASES (20 questions, 10 will be randomly selected)
   {
@@ -1171,66 +9604,8 @@ export const hausaLessons: RawLesson[] = [
   // ─── STAGE 2: POLITE & FORMAL SPEECH ────────────────────────────────────────
 
   // Stage 2, Unit 1: Please & Thank You
-  {
-    id: 'ha-s2-1',
-    type: 'vocabulary',
-    title: 'Please & Thank You',
-    titleFr: 'S\'il vous plaît et merci',
-    xpReward: 10,
-    exercises: [
-      { id: 'ha-s2-1-1', type: 'multiple-choice', question: 'How do you say "Please" in Hausa?', questionFr: 'Comment dit-on "S\'il vous plaît" en Hausa?', correctAnswer: 'Don Allah', options: ['Don Allah', 'Na gode', 'Sai anjima', 'Sannu'] },
-      { id: 'ha-s2-1-2', type: 'multiple-choice', question: 'What does "Na gode" mean?', questionFr: 'Que signifie "Na gode"?', correctAnswer: 'Thank you', options: ['Thank you', 'Goodbye', 'Please', 'Welcome'] },
-      { id: 'ha-s2-1-3', type: 'type-answer', question: 'Type "Thank you" in Hausa', questionFr: 'Tapez "Merci" en Hausa', correctAnswer: 'Na gode' },
-      { id: 'ha-s2-1-4', type: 'multiple-choice', question: 'What does "Babu laifi" mean?', questionFr: 'Que signifie "Babu laifi"?', correctAnswer: 'You\'re welcome', options: ['You\'re welcome', 'Thank you', 'Please', 'Sorry'] },
-      { id: 'ha-s2-1-5', type: 'multiple-choice', question: 'How do you say "Thank you very much" in Hausa?', questionFr: 'Comment dit-on "Merci beaucoup" en Hausa?', correctAnswer: 'Na gode ƙwarai', options: ['Na gode ƙwarai', 'Na gode', 'Madalla', 'Sannu'] },
-      { id: 'ha-s2-1-6', type: 'type-answer', question: 'Type "Please" in Hausa', questionFr: 'Tapez "S\'il vous plaît" en Hausa', correctAnswer: 'Don Allah' },
-      { id: 'ha-s2-1-7', type: 'multiple-choice', question: 'What does "Don Allah" mean?', questionFr: 'Que signifie "Don Allah"?', correctAnswer: 'Please', options: ['Please', 'Thank you', 'Sorry', 'Welcome'] },
-      { id: 'ha-s2-1-8', type: 'multiple-choice', question: 'How do you say "You\'re welcome" in Hausa?', questionFr: 'Comment dit-on "De rien" en Hausa?', correctAnswer: 'Babu laifi', options: ['Babu laifi', 'Na gode', 'Don Allah', 'Madalla'] },
-      { id: 'ha-s2-1-9', type: 'type-answer', question: 'Type "Thank you very much" in Hausa', questionFr: 'Tapez "Merci beaucoup" en Hausa', correctAnswer: 'Na gode ƙwarai' },
-      { id: 'ha-s2-1-10', type: 'multiple-choice', question: '"Na gode" means:', questionFr: '"Na gode" signifie:', correctAnswer: 'Thank you', options: ['Thank you', 'Please', 'Sorry', 'Goodbye'] },
-      { id: 'ha-s2-1-11', type: 'multiple-choice', question: 'How do you respond to "Na gode"?', questionFr: 'Comment répondre à "Na gode"?', correctAnswer: 'Babu laifi', options: ['Babu laifi', 'Don Allah', 'Na gode', 'Sannu'] },
-      { id: 'ha-s2-1-12', type: 'type-answer', question: 'Type "You\'re welcome" in Hausa', questionFr: 'Tapez "De rien" en Hausa', correctAnswer: 'Babu laifi' },
-      { id: 'ha-s2-1-13', type: 'multiple-choice', question: 'What does "Na gode ƙwarai" mean?', questionFr: 'Que signifie "Na gode ƙwarai"?', correctAnswer: 'Thank you very much', options: ['Thank you very much', 'Thank you', 'You\'re welcome', 'Please'] },
-      { id: 'ha-s2-1-14', type: 'multiple-choice', question: '"Madalla" is used to express:', questionFr: '"Madalla" exprime:', correctAnswer: 'Well done / Excellent', options: ['Well done / Excellent', 'Thank you', 'Please', 'Sorry'] },
-      { id: 'ha-s2-1-15', type: 'type-answer', question: 'Type "Well done" in Hausa', questionFr: 'Tapez "Bravo" en Hausa', correctAnswer: 'Madalla' },
-      { id: 'ha-s2-1-16', type: 'multiple-choice', question: 'Which phrase is used to politely ask for something?', questionFr: 'Quelle expression est utilisée pour demander poliment quelque chose?', correctAnswer: 'Don Allah', options: ['Don Allah', 'Na gode', 'Babu laifi', 'Sai anjima'] },
-      { id: 'ha-s2-1-17', type: 'type-answer', question: 'Type "Well done / Excellent" in Hausa', questionFr: 'Tapez "Bravo / Excellent" en Hausa', correctAnswer: 'Madalla' },
-      { id: 'ha-s2-1-18', type: 'multiple-choice', question: 'How do you thank someone formally in Hausa?', questionFr: 'Comment remercie-t-on quelqu\'un formellement en Hausa?', correctAnswer: 'Na gode ƙwarai', options: ['Na gode ƙwarai', 'Sannu', 'Don Allah', 'Madalla'] },
-      { id: 'ha-s2-1-19', type: 'type-answer', question: 'Type "Please (for God\'s sake)" in Hausa', questionFr: 'Tapez "S\'il vous plaît (au nom de Dieu)" en Hausa', correctAnswer: 'Don Allah' },
-      { id: 'ha-s2-1-20', type: 'multiple-choice', question: '"Babu laifi" literally means:', questionFr: '"Babu laifi" signifie littéralement:', correctAnswer: 'No fault / No problem', options: ['No fault / No problem', 'Thank you', 'Please enter', 'Welcome'] }
-    ]
-  },
 
   // Stage 2, Unit 2: Apologies & Forgiveness
-  {
-    id: 'ha-s2-2',
-    type: 'vocabulary',
-    title: 'Apologies & Forgiveness',
-    titleFr: 'Excuses et pardon',
-    xpReward: 10,
-    exercises: [
-      { id: 'ha-s2-2-1', type: 'multiple-choice', question: 'How do you say "Sorry" in Hausa?', questionFr: 'Comment dit-on "Désolé" en Hausa?', correctAnswer: 'Yi haƙuri', options: ['Yi haƙuri', 'Na gode', 'Don Allah', 'Babu laifi'] },
-      { id: 'ha-s2-2-2', type: 'multiple-choice', question: 'What does "Yi haƙuri" mean?', questionFr: 'Que signifie "Yi haƙuri"?', correctAnswer: 'Sorry / Be patient', options: ['Sorry / Be patient', 'Thank you', 'Please', 'Welcome'] },
-      { id: 'ha-s2-2-3', type: 'type-answer', question: 'Type "Sorry" in Hausa', questionFr: 'Tapez "Désolé" en Hausa', correctAnswer: 'Yi haƙuri' },
-      { id: 'ha-s2-2-4', type: 'multiple-choice', question: 'What does "Gafara" mean?', questionFr: 'Que signifie "Gafara"?', correctAnswer: 'Forgiveness / Pardon', options: ['Forgiveness / Pardon', 'Sorry', 'Please', 'Thank you'] },
-      { id: 'ha-s2-2-5', type: 'multiple-choice', question: 'How do you say "Forgive me" in Hausa?', questionFr: 'Comment dit-on "Pardonne-moi" en Hausa?', correctAnswer: 'Gafara da ni', options: ['Gafara da ni', 'Yi haƙuri', 'Babu laifi', 'Don Allah'] },
-      { id: 'ha-s2-2-6', type: 'type-answer', question: 'Type "Forgive me" in Hausa', questionFr: 'Tapez "Pardonne-moi" en Hausa', correctAnswer: 'Gafara da ni' },
-      { id: 'ha-s2-2-7', type: 'multiple-choice', question: 'How do you say "It\'s okay" in Hausa?', questionFr: 'Comment dit-on "C\'est bon" en Hausa?', correctAnswer: 'Yana daidai', options: ['Yana daidai', 'Yi haƙuri', 'Gafara', 'Don Allah'] },
-      { id: 'ha-s2-2-8', type: 'multiple-choice', question: 'What does "Yana daidai" mean?', questionFr: 'Que signifie "Yana daidai"?', correctAnswer: 'It\'s okay / It\'s correct', options: ['It\'s okay / It\'s correct', 'Forgive me', 'Be patient', 'Please'] },
-      { id: 'ha-s2-2-9', type: 'type-answer', question: 'Type "It\'s okay" in Hausa', questionFr: 'Tapez "C\'est bon" en Hausa', correctAnswer: 'Yana daidai' },
-      { id: 'ha-s2-2-10', type: 'multiple-choice', question: '"Gafara da ni" means:', questionFr: '"Gafara da ni" signifie:', correctAnswer: 'Forgive me', options: ['Forgive me', 'Thank you', 'It\'s okay', 'Sorry'] },
-      { id: 'ha-s2-2-11', type: 'multiple-choice', question: 'How do you respond when someone apologizes?', questionFr: 'Comment répondre quand quelqu\'un s\'excuse?', correctAnswer: 'Babu laifi', options: ['Babu laifi', 'Yi haƙuri', 'Gafara', 'Na gode'] },
-      { id: 'ha-s2-2-12', type: 'type-answer', question: 'Type "Forgiveness / Pardon" in Hausa', questionFr: 'Tapez "Pardon / Excuse" en Hausa', correctAnswer: 'Gafara' },
-      { id: 'ha-s2-2-13', type: 'multiple-choice', question: '"Yi haƙuri" literally means:', questionFr: '"Yi haƙuri" signifie littéralement:', correctAnswer: 'Be patient / tolerant', options: ['Be patient / tolerant', 'No problem', 'Forgive me', 'Thank you'] },
-      { id: 'ha-s2-2-14', type: 'multiple-choice', question: 'What do you say to excuse yourself in Hausa?', questionFr: 'Que dit-on pour s\'excuser en Hausa?', correctAnswer: 'Yi haƙuri', options: ['Yi haƙuri', 'Na gode', 'Madalla', 'Sannu'] },
-      { id: 'ha-s2-2-15', type: 'type-answer', question: 'Type "No problem" in Hausa', questionFr: 'Tapez "Pas de problème" en Hausa', correctAnswer: 'Babu laifi' },
-      { id: 'ha-s2-2-16', type: 'multiple-choice', question: 'Which phrase asks for forgiveness?', questionFr: 'Quelle expression demande le pardon?', correctAnswer: 'Gafara da ni', options: ['Gafara da ni', 'Na gode', 'Don Allah', 'Yana daidai'] },
-      { id: 'ha-s2-2-17', type: 'type-answer', question: 'Type "I\'m sorry / Be patient" in Hausa', questionFr: 'Tapez "Désolé / Soyez patient" en Hausa', correctAnswer: 'Yi haƙuri' },
-      { id: 'ha-s2-2-18', type: 'multiple-choice', question: '"Babu laifi" can also mean:', questionFr: '"Babu laifi" peut aussi signifier:', correctAnswer: 'It\'s okay / No problem', options: ['It\'s okay / No problem', 'Forgive me', 'Please', 'Be patient'] },
-      { id: 'ha-s2-2-19', type: 'type-answer', question: 'Type "Forgiveness" in Hausa', questionFr: 'Tapez "Pardon" en Hausa', correctAnswer: 'Gafara' },
-      { id: 'ha-s2-2-20', type: 'multiple-choice', question: 'What does "Gafara" mean?', questionFr: 'Que signifie "Gafara"?', correctAnswer: 'Pardon / Forgiveness', options: ['Pardon / Forgiveness', 'Sorry', 'It\'s okay', 'Be patient'] }
-    ]
-  },
 
   // Stage 2, Unit 3: Yes, No & Agreement
   {
@@ -1264,66 +9639,8 @@ export const hausaLessons: RawLesson[] = [
   },
 
   // Stage 2, Unit 4: Welcome & Hospitality
-  {
-    id: 'ha-s2-4',
-    type: 'vocabulary',
-    title: 'Welcome & Hospitality',
-    titleFr: 'Bienvenue et hospitalité',
-    xpReward: 10,
-    exercises: [
-      { id: 'ha-s2-4-1', type: 'multiple-choice', question: 'How do you say "Welcome" in Hausa?', questionFr: 'Comment dit-on "Bienvenue" en Hausa?', correctAnswer: 'Barka da zuwa', options: ['Barka da zuwa', 'Sannu', 'Na gode', 'Don Allah'] },
-      { id: 'ha-s2-4-2', type: 'multiple-choice', question: 'What does "Barka da zuwa" mean?', questionFr: 'Que signifie "Barka da zuwa"?', correctAnswer: 'Welcome', options: ['Welcome', 'Hello', 'Thank you', 'Goodbye'] },
-      { id: 'ha-s2-4-3', type: 'type-answer', question: 'Type "Welcome" in Hausa', questionFr: 'Tapez "Bienvenue" en Hausa', correctAnswer: 'Barka da zuwa' },
-      { id: 'ha-s2-4-4', type: 'multiple-choice', question: 'How do you say "Come in" in Hausa?', questionFr: 'Comment dit-on "Entrez" en Hausa?', correctAnswer: 'Ka shiga', options: ['Ka shiga', 'Zauna', 'Ka yi ta gida', 'Barka da zuwa'] },
-      { id: 'ha-s2-4-5', type: 'multiple-choice', question: 'What does "Zauna" mean?', questionFr: 'Que signifie "Zauna"?', correctAnswer: 'Sit down', options: ['Sit down', 'Come in', 'Go out', 'Stand up'] },
-      { id: 'ha-s2-4-6', type: 'type-answer', question: 'Type "Sit down" in Hausa', questionFr: 'Tapez "Assieds-toi" en Hausa', correctAnswer: 'Zauna' },
-      { id: 'ha-s2-4-7', type: 'multiple-choice', question: 'How do you say "Make yourself at home"?', questionFr: 'Comment dit-on "Faites comme chez vous"?', correctAnswer: 'Ka saki jiki', options: ['Ka saki jiki', 'Ka shiga', 'Zauna', 'Barka da zuwa'] },
-      { id: 'ha-s2-4-8', type: 'multiple-choice', question: '"Kome lafiya?" means:', questionFr: '"Kome lafiya?" signifie:', correctAnswer: 'Is everything alright?', options: ['Is everything alright?', 'Come in', 'Sit down', 'Welcome'] },
-      { id: 'ha-s2-4-9', type: 'type-answer', question: 'Type "Come in" in Hausa', questionFr: 'Tapez "Entrez" en Hausa', correctAnswer: 'Ka shiga' },
-      { id: 'ha-s2-4-10', type: 'multiple-choice', question: '"Ka saki jiki" means:', questionFr: '"Ka saki jiki" signifie:', correctAnswer: 'Make yourself at home', options: ['Make yourself at home', 'Sit down', 'Come in', 'Is everything alright?'] },
-      { id: 'ha-s2-4-11', type: 'multiple-choice', question: 'What do you say when a guest arrives?', questionFr: 'Que dit-on quand un invité arrive?', correctAnswer: 'Barka da zuwa', options: ['Barka da zuwa', 'Zauna', 'Ka shiga', 'Kome lafiya?'] },
-      { id: 'ha-s2-4-12', type: 'type-answer', question: 'Type "Is everything alright?" in Hausa', questionFr: 'Tapez "Tout va bien?" en Hausa', correctAnswer: 'Kome lafiya?' },
-      { id: 'ha-s2-4-13', type: 'multiple-choice', question: 'What does "Ka shiga" mean?', questionFr: 'Que signifie "Ka shiga"?', correctAnswer: 'Come in', options: ['Come in', 'Sit down', 'Go out', 'Welcome'] },
-      { id: 'ha-s2-4-14', type: 'multiple-choice', question: '"Zauna" is the Hausa word for:', questionFr: '"Zauna" est le mot Hausa pour:', correctAnswer: 'Sit down', options: ['Sit down', 'Come in', 'Stand up', 'Leave'] },
-      { id: 'ha-s2-4-15', type: 'type-answer', question: 'Type "Make yourself at home" in Hausa', questionFr: 'Tapez "Faites comme chez vous" en Hausa', correctAnswer: 'Ka saki jiki' },
-      { id: 'ha-s2-4-16', type: 'multiple-choice', question: 'Which phrase warmly greets an arriving guest?', questionFr: 'Quelle expression accueille chaleureusement un invité?', correctAnswer: 'Barka da zuwa', options: ['Barka da zuwa', 'Zauna', 'Kome lafiya?', 'Yi haƙuri'] },
-      { id: 'ha-s2-4-17', type: 'type-answer', question: 'Type "Sit down / Have a seat" in Hausa', questionFr: 'Tapez "Assieds-toi / Asseyez-vous" en Hausa', correctAnswer: 'Zauna' },
-      { id: 'ha-s2-4-18', type: 'multiple-choice', question: 'What would you say when inviting someone inside?', questionFr: 'Que diriez-vous en invitant quelqu\'un à entrer?', correctAnswer: 'Ka shiga', options: ['Ka shiga', 'Na gode', 'Sai anjima', 'Yi haƙuri'] },
-      { id: 'ha-s2-4-19', type: 'type-answer', question: 'Type "Welcome (on arrival)" in Hausa', questionFr: 'Tapez "Bienvenue (à l\'arrivée)" en Hausa', correctAnswer: 'Barka da zuwa' },
-      { id: 'ha-s2-4-20', type: 'multiple-choice', question: '"Sannu da zuwa" also means:', questionFr: '"Sannu da zuwa" signifie aussi:', correctAnswer: 'Welcome / Hello on arrival', options: ['Welcome / Hello on arrival', 'Goodbye', 'Thank you for coming', 'Sit down'] }
-    ]
-  },
 
   // Stage 2, Unit 5: Making Polite Requests
-  {
-    id: 'ha-s2-5',
-    type: 'vocabulary',
-    title: 'Making Polite Requests',
-    titleFr: 'Faire des demandes polies',
-    xpReward: 10,
-    exercises: [
-      { id: 'ha-s2-5-1', type: 'multiple-choice', question: 'How do you say "I would like" in Hausa?', questionFr: 'Comment dit-on "Je voudrais" en Hausa?', correctAnswer: 'Ina so', options: ['Ina so', 'Ina bukata', 'Don Allah', 'Na gode'] },
-      { id: 'ha-s2-5-2', type: 'multiple-choice', question: 'What does "Ina bukata" mean?', questionFr: 'Que signifie "Ina bukata"?', correctAnswer: 'I need', options: ['I need', 'I want', 'I have', 'I like'] },
-      { id: 'ha-s2-5-3', type: 'type-answer', question: 'Type "I need" in Hausa', questionFr: 'Tapez "J\'ai besoin" en Hausa', correctAnswer: 'Ina bukata' },
-      { id: 'ha-s2-5-4', type: 'multiple-choice', question: 'How do you politely start a request in Hausa?', questionFr: 'Comment commencer poliment une demande en Hausa?', correctAnswer: 'Don Allah...', options: ['Don Allah...', 'Na gode...', 'Sai anjima...', 'Madalla...'] },
-      { id: 'ha-s2-5-5', type: 'multiple-choice', question: '"Zaka iya?" means:', questionFr: '"Zaka iya?" signifie:', correctAnswer: 'Can you? / Are you able to?', options: ['Can you? / Are you able to?', 'Do you want?', 'Do you need?', 'Will you go?'] },
-      { id: 'ha-s2-5-6', type: 'type-answer', question: 'Type "I would like" in Hausa', questionFr: 'Tapez "Je voudrais" en Hausa', correctAnswer: 'Ina so' },
-      { id: 'ha-s2-5-7', type: 'multiple-choice', question: 'How do you say "Can you help me?"', questionFr: 'Comment dit-on "Peux-tu m\'aider?"?', correctAnswer: 'Zaka iya taimaka min?', options: ['Zaka iya taimaka min?', 'Don Allah taimaka', 'Ina bukata taimaka', 'Na gode taimaka'] },
-      { id: 'ha-s2-5-8', type: 'multiple-choice', question: '"Ina neman" means:', questionFr: '"Ina neman" signifie:', correctAnswer: 'I am looking for', options: ['I am looking for', 'I need', 'I want', 'I like'] },
-      { id: 'ha-s2-5-9', type: 'type-answer', question: 'Type "Can you?" in Hausa', questionFr: 'Tapez "Peux-tu?" en Hausa', correctAnswer: 'Zaka iya?' },
-      { id: 'ha-s2-5-10', type: 'multiple-choice', question: '"Ina so" means:', questionFr: '"Ina so" signifie:', correctAnswer: 'I want / I would like', options: ['I want / I would like', 'I need', 'I have', 'I am looking for'] },
-      { id: 'ha-s2-5-11', type: 'multiple-choice', question: 'How do you say "I am looking for..."?', questionFr: 'Comment dit-on "Je cherche..."?', correctAnswer: 'Ina neman...', options: ['Ina neman...', 'Ina so...', 'Ina bukata...', 'Don Allah...'] },
-      { id: 'ha-s2-5-12', type: 'type-answer', question: 'Type "I am looking for" in Hausa', questionFr: 'Tapez "Je cherche" en Hausa', correctAnswer: 'Ina neman' },
-      { id: 'ha-s2-5-13', type: 'multiple-choice', question: 'To say "I want water" in Hausa:', questionFr: 'Pour dire "Je veux de l\'eau" en Hausa:', correctAnswer: 'Ina son ruwa', options: ['Ina son ruwa', 'Ina bukata ruwa', 'Don Allah ruwa', 'Na gode ruwa'] },
-      { id: 'ha-s2-5-14', type: 'multiple-choice', question: 'What does "Don Allah, ka taimaka" mean?', questionFr: 'Que signifie "Don Allah, ka taimaka"?', correctAnswer: 'Please, help me', options: ['Please, help me', 'Thank you, help', 'Welcome, help me', 'Sorry, help me'] },
-      { id: 'ha-s2-5-15', type: 'type-answer', question: 'Type "Please, can you help me?" in Hausa', questionFr: 'Tapez "S\'il vous plaît, peux-tu m\'aider?" en Hausa', correctAnswer: 'Don Allah, zaka iya taimaka min?' },
-      { id: 'ha-s2-5-16', type: 'multiple-choice', question: 'Which phrase means "I need"?', questionFr: 'Quelle expression signifie "J\'ai besoin"?', correctAnswer: 'Ina bukata', options: ['Ina bukata', 'Ina so', 'Ina neman', 'Zaka iya?'] },
-      { id: 'ha-s2-5-17', type: 'type-answer', question: 'Type "I want food" in Hausa', questionFr: 'Tapez "Je veux de la nourriture" en Hausa', correctAnswer: 'Ina son abinci' },
-      { id: 'ha-s2-5-18', type: 'multiple-choice', question: '"Yi min" means:', questionFr: '"Yi min" signifie:', correctAnswer: 'Do for me / Give me', options: ['Do for me / Give me', 'Help me', 'Come to me', 'Talk to me'] },
-      { id: 'ha-s2-5-19', type: 'type-answer', question: 'Type "I need water" in Hausa', questionFr: 'Tapez "J\'ai besoin d\'eau" en Hausa', correctAnswer: 'Ina bukatar ruwa' },
-      { id: 'ha-s2-5-20', type: 'multiple-choice', question: 'How do you say "Please give me" in Hausa?', questionFr: 'Comment dit-on "Donne-moi s\'il te plaît" en Hausa?', correctAnswer: 'Don Allah, ba ni', options: ['Don Allah, ba ni', 'Na gode, ba ni', 'Madalla, ba ni', 'Sannu, ba ni'] }
-    ]
-  },
 
   // Stage 2, Unit 6: Compliments & Encouragement
   {
@@ -1357,33 +9674,4 @@ export const hausaLessons: RawLesson[] = [
   },
 
   // Stage 2, Unit 7: Polite Speech Review
-  {
-    id: 'ha-s2-7',
-    type: 'vocabulary',
-    title: 'Polite Speech Review',
-    titleFr: 'Révision: discours poli',
-    xpReward: 15,
-    exercises: [
-      { id: 'ha-s2-7-1', type: 'multiple-choice', question: 'How do you say "Please" in Hausa?', questionFr: 'Comment dit-on "S\'il vous plaît" en Hausa?', correctAnswer: 'Don Allah', options: ['Don Allah', 'Na gode', 'Yi haƙuri', 'Ee'] },
-      { id: 'ha-s2-7-2', type: 'multiple-choice', question: 'What does "Na gode" mean?', questionFr: 'Que signifie "Na gode"?', correctAnswer: 'Thank you', options: ['Thank you', 'Sorry', 'Welcome', 'Please'] },
-      { id: 'ha-s2-7-3', type: 'type-answer', question: 'Type "Sorry / Be patient" in Hausa', questionFr: 'Tapez "Désolé / Soyez patient" en Hausa', correctAnswer: 'Yi haƙuri' },
-      { id: 'ha-s2-7-4', type: 'multiple-choice', question: '"Babu laifi" means:', questionFr: '"Babu laifi" signifie:', correctAnswer: 'No problem / You\'re welcome', options: ['No problem / You\'re welcome', 'Thank you', 'Please', 'Sorry'] },
-      { id: 'ha-s2-7-5', type: 'multiple-choice', question: 'How do you say "Yes"?', questionFr: 'Comment dit-on "Oui"?', correctAnswer: 'Ee', options: ['Ee', 'A\'a', 'Daidai', 'Tabbas'] },
-      { id: 'ha-s2-7-6', type: 'multiple-choice', question: '"A\'a" means:', questionFr: '"A\'a" signifie:', correctAnswer: 'No', options: ['No', 'Yes', 'Maybe', 'Sorry'] },
-      { id: 'ha-s2-7-7', type: 'type-answer', question: 'Type "Welcome" in Hausa', questionFr: 'Tapez "Bienvenue" en Hausa', correctAnswer: 'Barka da zuwa' },
-      { id: 'ha-s2-7-8', type: 'multiple-choice', question: 'How do you say "I would like"?', questionFr: 'Comment dit-on "Je voudrais"?', correctAnswer: 'Ina so', options: ['Ina so', 'Ina bukata', 'Ina neman', 'Zaka iya?'] },
-      { id: 'ha-s2-7-9', type: 'type-answer', question: 'Type "Well done / Excellent" in Hausa', questionFr: 'Tapez "Bravo / Excellent" en Hausa', correctAnswer: 'Madalla' },
-      { id: 'ha-s2-7-10', type: 'multiple-choice', question: '"Daidai" means:', questionFr: '"Daidai" signifie:', correctAnswer: 'Correct / Right', options: ['Correct / Right', 'Maybe', 'No', 'Sorry'] },
-      { id: 'ha-s2-7-11', type: 'multiple-choice', question: 'How do you say "Forgive me"?', questionFr: 'Comment dit-on "Pardonne-moi"?', correctAnswer: 'Gafara da ni', options: ['Gafara da ni', 'Yi haƙuri', 'Babu laifi', 'Don Allah'] },
-      { id: 'ha-s2-7-12', type: 'type-answer', question: 'Type "Sit down" in Hausa', questionFr: 'Tapez "Assieds-toi" en Hausa', correctAnswer: 'Zauna' },
-      { id: 'ha-s2-7-13', type: 'multiple-choice', question: '"Watakila" means:', questionFr: '"Watakila" signifie:', correctAnswer: 'Maybe / Perhaps', options: ['Maybe / Perhaps', 'Of course', 'Correct', 'Sorry'] },
-      { id: 'ha-s2-7-14', type: 'multiple-choice', question: 'How do you say "Come in"?', questionFr: 'Comment dit-on "Entrez"?', correctAnswer: 'Ka shiga', options: ['Ka shiga', 'Zauna', 'Ka yi ta gida', 'Barka da zuwa'] },
-      { id: 'ha-s2-7-15', type: 'type-answer', question: 'Type "Thank you very much" in Hausa', questionFr: 'Tapez "Merci beaucoup" en Hausa', correctAnswer: 'Na gode ƙwarai' },
-      { id: 'ha-s2-7-16', type: 'multiple-choice', question: '"Yi haƙuri" means:', questionFr: '"Yi haƙuri" signifie:', correctAnswer: 'Sorry / Be patient', options: ['Sorry / Be patient', 'Thank you', 'Welcome', 'Of course'] },
-      { id: 'ha-s2-7-17', type: 'multiple-choice', question: 'How do you say "I am happy"?', questionFr: 'Comment dit-on "Je suis heureux"?', correctAnswer: 'Ina murna', options: ['Ina murna', 'Da kyau', 'Madalla', 'Kana da wayo'] },
-      { id: 'ha-s2-7-18', type: 'type-answer', question: 'Type "I need" in Hausa', questionFr: 'Tapez "J\'ai besoin" en Hausa', correctAnswer: 'Ina bukata' },
-      { id: 'ha-s2-7-19', type: 'multiple-choice', question: '"Tabbas" means:', questionFr: '"Tabbas" signifie:', correctAnswer: 'Of course / Certainly', options: ['Of course / Certainly', 'Maybe', 'No', 'Correct'] },
-      { id: 'ha-s2-7-20', type: 'multiple-choice', question: 'What is "You\'re welcome" in Hausa?', questionFr: 'Qu\'est-ce que "De rien" en Hausa?', correctAnswer: 'Babu laifi', options: ['Babu laifi', 'Na gode ƙwarai', 'Don Allah', 'Madalla'] }
-    ]
-  }
 ];

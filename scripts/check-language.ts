@@ -9,6 +9,7 @@
 // Skill: ClaudeShared/skills/afroslang-language-checks/SKILL.md
 import { igboLessons } from '../src/data/lessons/igbo';
 import { yorubaLessons } from '../src/data/lessons/yoruba';
+import { hausaLessons } from '../src/data/lessons/hausa';
 import { wordsOf, type LangWords } from '../src/data/langWords';
 import { normalizeAnswer } from '../src/utils/answerCheck';
 import type { Exercise } from '../src/types';
@@ -17,6 +18,7 @@ import type { Exercise } from '../src/types';
 const COURSES: [string, { id: string; exercises: Exercise[] }[]][] = [
   ['igbo', igboLessons],
   ['yoruba', (yorubaLessons as { id: string; exercises: Exercise[] }[]).filter(l => /^yo-(lesson-\d|s1[bc]-|k\d)/.test(l.id))],
+  ['hausa', (hausaLessons as { id: string; exercises: Exercise[] }[]).filter(l => /^ha-(lesson-\d|s1[bc]-|k\d)/.test(l.id))],
 ];
 type Level = 'ERROR' | 'WARN';
 const found: { level: Level; check: string; where: string; msg: string }[] = [];
@@ -86,7 +88,7 @@ for (const [lang, LESSONS] of COURSES) {
     lessonKeys.set(key, lesson.id);
     const seen = new Map<string, string>();
     for (const e of ex) {
-      const k = `${e.type}|${lang === 'yoruba' ? W.key(e.question) : normalizeAnswer(e.question)}|${e.scene?.line ?? ""}${e.place?.line ?? ""}`;
+      const k = `${e.type}|${lang !== 'igbo' ? W.key(e.question) : normalizeAnswer(e.question)}|${e.scene?.line ?? ""}${e.place?.line ?? ""}`;
       if (seen.has(k)) add('ERROR', 'repeat', `${lesson.id} / ${e.id}`, `asks the same as ${seen.get(k)}`);
       seen.set(k, e.id);
     }

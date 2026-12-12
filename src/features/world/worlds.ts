@@ -162,6 +162,23 @@ const STAGE_PLANS: Record<string, StagePlace[]> = {
     { stageIndex: 6, localName: 'Ọdún Egúngún', name: 'The Egúngún Festival', nameFr: 'La fête Egúngún',
       sections: [S('Drums, masquerades and wishes', 'Tambours, mascarades et vœux'), S('Yoruba names and oríkì', 'Prénoms yoruba et oríkì'), S('Àlọ́: folk tales', 'Àlọ́ : les contes')] },
   ],
+  // Hausa (12/11, notes/hausa-plan.md): a walled Kano-style city
+  hausa: [
+    { stageIndex: 0, localName: 'Ƙofar gari', name: 'The City Gate', nameFr: 'La porte de la ville',
+      sections: [S('Greetings & Introductions', 'Salutations et présentations'), S('Greetings through the day', 'Les salutations de la journée'), S('Respect: kai, ke and ku', 'Le respect : kai, ke et ku')] },
+    { stageIndex: 1, localName: 'Gidan Sarki', name: "The Emir's Palace", nameFr: "Le palais de l'émir",
+      sections: [S('At the palace', 'Au palais'), S('Questions and answers', 'Questions et réponses'), S('Karin magana: proverbs', 'Karin magana : les proverbes')] },
+    { stageIndex: 2, localName: 'Makaranta da rumfar abinci', name: 'School and Food Stall', nameFr: 'École et étal de nourriture',
+      sections: [S('School, food and counting', 'École, nourriture et nombres'), S('In the classroom', 'En classe'), S('Numbers 11-20 and age', "Les nombres de 11 à 20 et l'âge")] },
+    { stageIndex: 3, localName: 'Shago', name: 'Corner Shop', nameFr: 'La boutique',
+      sections: [S('Buying, colours and prices', 'Acheter, couleurs et prix'), S('I want, I have', "Je veux, j'ai"), S('Describing things', 'Décrire les choses')] },
+    { stageIndex: 4, localName: 'Kasuwa', name: 'The Market', nameFr: 'Le marché',
+      sections: [S('Cloth, market days and the body', 'Tissus, jours de marché et le corps'), S('Health', 'La santé'), S('Getting around', 'Se déplacer')] },
+    { stageIndex: 5, localName: 'Ɗakin girki na Inna', name: "Inna's Kitchen", nameFr: "La cuisine d'Inna",
+      sections: [S('Cooking and Hausa food', 'Cuisine et plats haoussa'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
+    { stageIndex: 6, localName: 'Hawan Sallah', name: 'The Durbar Festival', nameFr: 'La fête du Durbar',
+      sections: [S('Horsemen, drums and wishes', 'Cavaliers, tambours et vœux'), S('Hausa names', 'Les prénoms haoussa'), S('Tatsuniya: folk tales', 'Tatsuniya : les contes')] },
+  ],
 };
 
 /** The Yoruba town map (12/11, art/blender/yoruba_village.py): one place per stage, names + sections from STAGE_PLANS.

@@ -91,7 +91,7 @@ export function ProfileProgress({ languageId, languageName, progress, en, onCont
             </form>
           ) : (
             <button className="pp-name" onClick={() => { setDraft(game.name); setEditing(true); }}>
-              {hasGame && <span className="pp-aha">{languageId === 'yoruba' ? 'Orúkọ mi ni' : 'Aha m bụ'}</span>}
+              {hasGame && <span className="pp-aha">{packOf(languageId)?.myName ?? 'Aha m bụ'}</span>}
               <b>{game.name || (en ? 'Add your name' : 'Ton prénom')}</b> <span className="pp-pen" aria-hidden="true">✏️</span>
             </button>
           )}

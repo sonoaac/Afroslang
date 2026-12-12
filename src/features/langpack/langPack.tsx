@@ -20,6 +20,12 @@ import YO_FOOD from './art/yo_act_food.json';
 import YO_KITCHEN from './art/yo_act_kitchen.json';
 import YO_SHOP from './art/yo_act_shop.json';
 import YO_CLOTH from './art/yo_act_cloth.json';
+import HA_OBI from './art/ha_act_obi.json';
+import HA_SCHOOL from './art/ha_act_school.json';
+import HA_FOOD from './art/ha_act_food.json';
+import HA_KITCHEN from './art/ha_act_kitchen.json';
+import HA_SHOP from './art/ha_act_shop.json';
+import HA_CLOTH from './art/ha_act_cloth.json';
 
 export type Role = 'woman' | 'ugo' | 'elder' | 'obinna';
 export type SceneKey = 'obi' | 'food' | 'kitchen' | 'cloth' | 'shop' | 'school' | 'road' | 'ball';
@@ -55,6 +61,8 @@ export interface LangPack {
   thanks: string;
   /** "Ee! Ọ dị mma!" = yes, that's right */
   yesGood: string;
+  /** "Aha m bụ" = my name is (the profile card) */
+  myName: string;
 }
 
 // ── Igbo (the blueprint) ─────────────────────────────────────────────────────────────────────────────────────────
@@ -85,7 +93,7 @@ export const IGBO_PACK: LangPack = {
   body: { head: 'isi', eye: 'anya', nose: 'imi', mouth: 'ọnụ', ear: 'ntị', hand: 'aka', belly: 'afọ', leg: 'ụkwụ' },
   roadTags: { ahead: ['Ahịa', 'market', 'marché'], left: ['Ụlọ', 'home', 'maison'], right: ['Ụlọ akwụkwọ', 'school', 'école'] },
   chalk: ['a e i ị o ọ u ụ', 'Ndewo!'],
-  no: 'Mba!', good: 'Ọ dị mma!', thanks: 'Daalụ!', yesGood: 'Ee! Ọ dị mma!',
+  no: 'Mba!', good: 'Ọ dị mma!', thanks: 'Daalụ!', yesGood: 'Ee! Ọ dị mma!', myName: 'Aha m bụ',
 };
 
 // ── Yoruba (12/11, notes/yoruba-plan.md; art/blender/yoruba_people.py + yoruba_scene.py) ─────────────────────────
@@ -117,10 +125,40 @@ export const YORUBA_PACK: LangPack = {
   body: { head: 'orí', eye: 'ojú', nose: 'imú', mouth: 'ẹnu', ear: 'etí', hand: 'ọwọ́', belly: 'ikùn', leg: 'ẹsẹ̀' },
   roadTags: { ahead: ['Ọjà', 'market', 'marché'], left: ['Ilé', 'home', 'maison'], right: ['Ilé-ìwé', 'school', 'école'] },
   chalk: ['a e ẹ i o ọ u', 'Ẹ káàárọ̀!'],
-  no: 'Rárá!', good: 'Ó dáa!', thanks: 'Ẹ ṣé!', yesGood: 'Bẹ́ẹ̀ ni! Ó dáa!',
+  no: 'Rárá!', good: 'Ó dáa!', thanks: 'Ẹ ṣé!', yesGood: 'Bẹ́ẹ̀ ni! Ó dáa!', myName: 'Orúkọ mi ni',
 };
 
-const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK };
+// ── Hausa (12/11, notes/hausa-plan.md; art/blender/hausa_people.py + hausa_scene.py) ────────────────────────────
+// Numbers (art/HAUSA_RESEARCH.md): 11-19 = goma sha ..., tens from Arabic (ashirin, talatin ...). NEEDS native review.
+const HA_NUM = ['ɗaya', 'biyu', 'uku', 'huɗu', 'biyar', 'shida', 'bakwai', 'takwas', 'tara', 'goma'];
+const HA_TENS: Record<number, string> = { 20: 'ashirin', 30: 'talatin', 40: "arba'in", 50: 'hamsin', 60: 'sittin', 70: "saba'in", 80: 'tamanin', 90: "casa'in", 100: 'ɗari' };
+export function hausaNumber(n: number): string {
+  if (n >= 1 && n <= 10) return HA_NUM[n - 1];
+  if (n > 10 && n < 20) return `goma sha ${HA_NUM[n - 11]}`;
+  return HA_TENS[n] ?? String(n);
+}
+
+export const HAUSA_PACK: LangPack = {
+  id: 'hausa', name: 'Hausa', art: '/world/hausa',
+  cast: { woman: 'Amina', ugo: 'Musa', elder: 'Malam Garba', obinna: 'Sani' },
+  noPoses: ['obinna'],
+  number: hausaNumber,
+  // every scene is a Hausa render of the Igbo layout (art/blender/hausa_scene.py); the palace front plays the Obi
+  scenes: { ...IGBO_PACK.scenes, obi: HA_OBI, school: HA_SCHOOL, food: HA_FOOD, kitchen: HA_KITCHEN, shop: HA_SHOP, cloth: HA_CLOTH },
+  alt: {
+    obi: ["The front of Gidan Sarki (the Emir's palace)", "Le devant du Gidan Sarki (le palais de l'émir)"],
+    food: ['A food stall (rumfar abinci) after school', "Un étal de nourriture (rumfar abinci) après l'école"],
+    kitchen: ["Inna's kitchen with the fire", "La cuisine d'Inna avec le feu"],
+    cloth: ['A cloth stall at the Kasuwa', 'Un étal de tissus au Kasuwa'],
+    shop: ["Mai Shago's corner shop", 'La boutique de Mai Shago'],
+  },
+  body: { head: 'kai', eye: 'ido', nose: 'hanci', mouth: 'baki', ear: 'kunne', hand: 'hannu', belly: 'ciki', leg: 'ƙafa' },
+  roadTags: { ahead: ['Kasuwa', 'market', 'marché'], left: ['Gida', 'home', 'maison'], right: ['Makaranta', 'school', 'école'] },
+  chalk: ['a e i o u', 'Sannu!'],
+  no: "A'a!", good: 'Da kyau!', thanks: 'Na gode!', yesGood: 'Ee! Da kyau!', myName: 'Sunana',
+};
+
+const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK };
 
 /** the pack of a language, or null when it has no world yet (plain lessons only) */
 export const packOf = (lang?: string | null): LangPack | null => (lang ? PACKS[lang] ?? null : null);
