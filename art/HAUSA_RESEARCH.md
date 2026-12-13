@@ -67,3 +67,13 @@ Wikibooks Miyan Kuka / Miyan Taushe, EatWellAbi tuwo shinkafa.
 - Cloth stall: zane, riga, hula (f.), ɗankwali, takalmi; Kofar Mata dye pits in Kano = indigo; saƙi = hand-woven cloth.
 - Describing: babba / ƙarami (babban, babbar, ƙaramar), sabo / tsoho (tsufa), zafi / sanyi, tsada / araha, nauyi / sauƙi.
 - Native review especially: "Kofi mai launin rawaya", "Ruwan nan da sanyi", "Babban takalmi don ni", "Ka iya bayani".
+
+## Stage 5, the market (12/13)
+- Days (from Arabic): Lahadi, Litinin, Talata, Laraba, Alhamis, Juma'a, Asabar. Market days give place names (Kasuwar Talata).
+- Bargaining: "rage mini" (bring it down for me), "na ƙarshe" (last price), "farashi ɗaya" (fixed price), "Yaya ciniki?" greeting.
+- Body: kai, ido, hanci, baki (≠ baƙi black), kunne, hannu, ciki, ƙafa (f.); "your" = -nka (boy) / -nki (girl): taɓa kanka.
+- Health: ba ni da lafiya, na warke, zazzaɓi (zazzaɓin cizon sauro = malaria), ciwon kai / ciki, asibiti, likita, magani (sha magani),
+  "Allah ya ƙara sauƙi" → Amin; saying "Lafiya uwar jiki".
+- Travel: mota, achaba, keke napep (after NAPEP), bas, doki / dawakai, raƙumi; tsaya, jira ni, sauka, shiga, kuɗin mota, tashar mota;
+  "A sauka lafiya" (safe journey), "Barka da dawowa", "Ina hanya?" → "Lafiya lau".
+- Native review especially: "Takalmi nawa ne suka rage?", "Ba wannan hanya ba ce", "Kanka yana ciwo? Taɓa shi", nas for nurse.

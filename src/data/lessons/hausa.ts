@@ -33133,6 +33133,8067 @@ export const hausaLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-4
+  // >>> stage-5 (art/lessons/hausa_stage5.py)
+  {
+    "id": "ha-k5a-1",
+    "stageId": "hausa-stage-5",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kasuwa: the cloth stall",
+    "titleFr": "Kasuwa : l'étal de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5a1-q1",
+        "type": "multiple-choice",
+        "question": "The kasuwa is full of people. Amina says \"Jama'a sun yi yawa yau!\" What does she mean?",
+        "questionFr": "Le kasuwa est plein de monde. Amina dit « Jama'a sun yi yawa yau ! » Que veut-elle dire ?",
+        "correctAnswer": "There is a big crowd today",
+        "options": [
+          "There is a big crowd today",
+          "The market is closed",
+          "It is raining today",
+          "Everything is cheap"
+        ],
+        "correctAnswerFr": "Il y a foule aujourd'hui",
+        "optionsFr": [
+          "Il y a foule aujourd'hui",
+          "Le marché est fermé",
+          "Il pleut aujourd'hui",
+          "Tout est bon marché"
+        ],
+        "explain": "\"Jama'a\" = people, crowd; \"sun yi yawa\" = they are many.",
+        "explainFr": "« Jama'a » = les gens, la foule ; « sun yi yawa » = ils sont nombreux.",
+        "talk": {
+          "who": "ada",
+          "line": "Jama'a sun yi yawa yau!",
+          "wave": true,
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k5a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kasuwa\" mean?",
+        "questionFr": "Que veut dire « Kasuwa » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Market",
+          "Wax-print cloth",
+          "Trader",
+          "Shiny brocade cloth"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Marché",
+          "Pagne wax",
+          "Commerçant",
+          "Basin brillant"
+        ],
+        "explain": "\"Kasuwa\" = Market.",
+        "explainFr": "« Kasuwa » = Marché."
+      },
+      {
+        "id": "ha-k5a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Atamfa\" mean?",
+        "questionFr": "Que veut dire « Atamfa » ?",
+        "correctAnswer": "Wax-print cloth",
+        "options": [
+          "Market",
+          "Trousers",
+          "Shiny brocade cloth",
+          "Wax-print cloth"
+        ],
+        "correctAnswerFr": "Pagne wax",
+        "optionsFr": [
+          "Marché",
+          "Pantalon",
+          "Basin brillant",
+          "Pagne wax"
+        ],
+        "explain": "\"Atamfa\" = Wax-print cloth.",
+        "explainFr": "« Atamfa » = Pagne wax."
+      },
+      {
+        "id": "ha-k5a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Don Allah, ba ni wannan atamfa.\"",
+        "questionFr": "Fais ce que demande Amina : « Don Allah, ba ni wannan atamfa. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "You help the cloth seller. Give the atamfa.",
+        "explainFr": "Tu aides le marchand de tissus. Donne l'atamfa.",
+        "act": {
+          "scene": "cloth",
+          "line": "Don Allah, ba ni wannan atamfa.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k5a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Shadda\" mean?",
+        "questionFr": "Que veut dire « Shadda » ?",
+        "correctAnswer": "Shiny brocade cloth",
+        "options": [
+          "Shiny brocade cloth",
+          "Wax-print cloth",
+          "Trousers",
+          "Trader"
+        ],
+        "correctAnswerFr": "Basin brillant",
+        "optionsFr": [
+          "Basin brillant",
+          "Pagne wax",
+          "Pantalon",
+          "Commerçant"
+        ],
+        "explain": "\"Shadda\" = the shiny damask men wear for kaftans and the big gown.",
+        "explainFr": "« Shadda » = le basin brillant des hommes, pour les caftans et le grand boubou."
+      },
+      {
+        "id": "ha-k5a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Babbar riga\" mean?",
+        "questionFr": "Que veut dire « Babbar riga » ?",
+        "correctAnswer": "The big gown",
+        "options": [
+          "Crowd, people",
+          "The big gown",
+          "Trousers",
+          "Trader"
+        ],
+        "correctAnswerFr": "Le grand boubou",
+        "optionsFr": [
+          "Foule, gens",
+          "Le grand boubou",
+          "Pantalon",
+          "Commerçant"
+        ],
+        "explain": "\"Babbar riga\" = the big flowing embroidered gown of Hausa men.",
+        "explainFr": "« Babbar riga » = le grand boubou brodé des hommes haoussa."
+      },
+      {
+        "id": "ha-k5a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Ina son sabuwar riga ta shadda.\"",
+        "questionFr": "Fais ce que demande Musa : « Ina son sabuwar riga ta shadda. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "A new shadda gown for Musa.",
+        "explainFr": "Un nouveau boubou en shadda pour Musa.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ina son sabuwar riga ta shadda.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k5a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Wando\" mean?",
+        "questionFr": "Que veut dire « Wando » ?",
+        "correctAnswer": "Trousers",
+        "options": [
+          "Trader",
+          "Trousers",
+          "Shiny brocade cloth",
+          "The big gown"
+        ],
+        "correctAnswerFr": "Pantalon",
+        "optionsFr": [
+          "Commerçant",
+          "Pantalon",
+          "Basin brillant",
+          "Le grand boubou"
+        ],
+        "explain": "\"Wando\" = Trousers.",
+        "explainFr": "« Wando » = Pantalon."
+      },
+      {
+        "id": "ha-k5a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗan kasuwa\" mean?",
+        "questionFr": "Que veut dire « Ɗan kasuwa » ?",
+        "correctAnswer": "Trader",
+        "options": [
+          "Trader",
+          "Wax-print cloth",
+          "The big gown",
+          "Trousers"
+        ],
+        "correctAnswerFr": "Commerçant",
+        "optionsFr": [
+          "Commerçant",
+          "Pagne wax",
+          "Le grand boubou",
+          "Pantalon"
+        ],
+        "explain": "\"Ɗan kasuwa\" = child of the market: a trader.",
+        "explainFr": "« Ɗan kasuwa » = enfant du marché : un commerçant."
+      },
+      {
+        "id": "ha-k5a1-q10",
+        "type": "multiple-choice",
+        "question": "Which cloth is shiny, for men's gowns?",
+        "questionFr": "Quel tissu brillant sert aux boubous des hommes ?",
+        "correctAnswer": "Shadda",
+        "options": [
+          "Shadda",
+          "Atamfa",
+          "Ruwa",
+          "Wuta"
+        ]
+      },
+      {
+        "id": "ha-k5a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Jama'a\" mean?",
+        "questionFr": "Que veut dire « Jama'a » ?",
+        "correctAnswer": "Crowd, people",
+        "options": [
+          "Crowd, people",
+          "Trader",
+          "Wax-print cloth",
+          "Trousers"
+        ],
+        "correctAnswerFr": "Foule, gens",
+        "optionsFr": [
+          "Foule, gens",
+          "Commerçant",
+          "Pagne wax",
+          "Pantalon"
+        ],
+        "explain": "\"Jama'a\" = Crowd, people.",
+        "explainFr": "« Jama'a » = Foule, gens."
+      },
+      {
+        "id": "ha-k5a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Trousers\" in Hausa?",
+        "questionFr": "Comment dit-on « Pantalon » en haoussa ?",
+        "correctAnswer": "Wando",
+        "options": [
+          "Wando",
+          "Ɗan kasuwa",
+          "Shadda",
+          "Atamfa"
+        ],
+        "explain": "\"Wando\" = Trousers.",
+        "explainFr": "« Wando » = Pantalon."
+      },
+      {
+        "id": "ha-k5a1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Hula don mijina, don Allah.\"",
+        "questionFr": "Fais ce que demande Amina : « Hula don mijina, don Allah. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Mijina\" = my husband.",
+        "explainFr": "« Mijina » = mon mari.",
+        "act": {
+          "scene": "cloth",
+          "line": "Hula don mijina, don Allah.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k5a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Trader\" in Hausa?",
+        "questionFr": "Comment dit-on « Commerçant » en haoussa ?",
+        "correctAnswer": "Ɗan kasuwa",
+        "options": [
+          "Atamfa",
+          "Kasuwa",
+          "Jama'a",
+          "Ɗan kasuwa"
+        ],
+        "explain": "\"Ɗan kasuwa\" = child of the market: a trader.",
+        "explainFr": "« Ɗan kasuwa » = enfant du marché : un commerçant."
+      },
+      {
+        "id": "ha-k5a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Hausa?",
+        "questionFr": "Comment dit-on « Marché » en haoussa ?",
+        "correctAnswer": "Kasuwa",
+        "options": [
+          "Shadda",
+          "Kasuwa",
+          "Wando",
+          "Babbar riga"
+        ],
+        "explain": "\"Kasuwa\" = Market.",
+        "explainFr": "« Kasuwa » = Marché."
+      },
+      {
+        "id": "ha-k5a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Takalmi nawa ne suka rage?\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Takalmi nawa ne suka rage? »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Suka rage\" = are left.",
+        "explainFr": "« Suka rage » = il en reste.",
+        "act": {
+          "scene": "cloth",
+          "line": "Takalmi nawa ne suka rage?",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k5a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shiny brocade cloth\" in Hausa?",
+        "questionFr": "Comment dit-on « Basin brillant » en haoussa ?",
+        "correctAnswer": "Shadda",
+        "options": [
+          "Shadda",
+          "Atamfa",
+          "Jama'a",
+          "Wando"
+        ],
+        "explain": "\"Shadda\" = the shiny damask men wear for kaftans and the big gown.",
+        "explainFr": "« Shadda » = le basin brillant des hommes, pour les caftans et le grand boubou."
+      },
+      {
+        "id": "ha-k5a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"The big gown\" in Hausa?",
+        "questionFr": "Comment dit-on « Le grand boubou » en haoussa ?",
+        "correctAnswer": "Babbar riga",
+        "options": [
+          "Jama'a",
+          "Kasuwa",
+          "Shadda",
+          "Babbar riga"
+        ],
+        "explain": "\"Babbar riga\" = the big flowing embroidered gown of Hausa men.",
+        "explainFr": "« Babbar riga » = le grand boubou brodé des hommes haoussa."
+      },
+      {
+        "id": "ha-k5a1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Karɓi kuɗinka, ɗan kasuwa.\"",
+        "questionFr": "Fais ce que demande Musa : « Karɓi kuɗinka, ɗan kasuwa. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the bag",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le sac",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Karɓi kuɗinka, ɗan kasuwa.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ha-k5a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wax-print cloth\" in Hausa?",
+        "questionFr": "Comment dit-on « Pagne wax » en haoussa ?",
+        "correctAnswer": "Atamfa",
+        "options": [
+          "Atamfa",
+          "Shadda",
+          "Babbar riga",
+          "Jama'a"
+        ],
+        "explain": "\"Atamfa\" = Wax-print cloth.",
+        "explainFr": "« Atamfa » = Pagne wax."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5a-2",
+    "stageId": "hausa-stage-5",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kwanakin mako: days of the week",
+    "titleFr": "Kwanakin mako : les jours de la semaine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5a2-q1",
+        "type": "multiple-choice",
+        "question": "Many Hausa towns hold their big market on one day of the week. What is it called?",
+        "questionFr": "Beaucoup de villes haoussa tiennent leur grand marché un jour fixe. Comment l'appelle-t-on ?",
+        "correctAnswer": "Ranar kasuwa",
+        "options": [
+          "Ranar kasuwa",
+          "Ranar haihuwa",
+          "Sai gobe",
+          "Barka da yamma"
+        ],
+        "explain": "\"Ranar kasuwa\" = market day. Some places are even named after it, like towns called \"Kasuwar Talata\" (Tuesday market).",
+        "explainFr": "« Ranar kasuwa » = jour de marché. Certains lieux portent même son nom, comme « Kasuwar Talata » (le marché du mardi)."
+      },
+      {
+        "id": "ha-k5a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Lahadi\" mean?",
+        "questionFr": "Que veut dire « Lahadi » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Thursday",
+          "Wednesday",
+          "Friday",
+          "Sunday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Jeudi",
+          "Mercredi",
+          "Vendredi",
+          "Dimanche"
+        ],
+        "explain": "\"Lahadi\" = Sunday.",
+        "explainFr": "« Lahadi » = Dimanche."
+      },
+      {
+        "id": "ha-k5a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Litinin\" mean?",
+        "questionFr": "Que veut dire « Litinin » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Thursday",
+          "Monday",
+          "Tuesday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Jeudi",
+          "Lundi",
+          "Mardi",
+          "Mercredi"
+        ],
+        "explain": "\"Litinin\" = Monday.",
+        "explainFr": "« Litinin » = Lundi."
+      },
+      {
+        "id": "ha-k5a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Talata\" mean?",
+        "questionFr": "Que veut dire « Talata » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Thursday",
+          "Wednesday",
+          "Sunday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Jeudi",
+          "Mercredi",
+          "Dimanche",
+          "Mardi"
+        ],
+        "explain": "\"Talata\" = Tuesday.",
+        "explainFr": "« Talata » = Mardi."
+      },
+      {
+        "id": "ha-k5a2-q5",
+        "type": "multiple-choice",
+        "question": "Amina: \"Babbar kasuwa ranar Litinin ce.\" When is the big market?",
+        "questionFr": "Amina : « Babbar kasuwa ranar Litinin ce. » Quand est le grand marché ?",
+        "correctAnswer": "On Monday",
+        "options": [
+          "On Monday",
+          "On Sunday",
+          "On Friday",
+          "Every day"
+        ],
+        "correctAnswerFr": "Le lundi",
+        "optionsFr": [
+          "Le lundi",
+          "Le dimanche",
+          "Le vendredi",
+          "Tous les jours"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Babbar kasuwa ranar Litinin ce."
+        }
+      },
+      {
+        "id": "ha-k5a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Laraba\" mean?",
+        "questionFr": "Que veut dire « Laraba » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Monday",
+          "Sunday",
+          "Wednesday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Lundi",
+          "Dimanche",
+          "Mercredi",
+          "Samedi"
+        ],
+        "explain": "\"Laraba\" = Wednesday.",
+        "explainFr": "« Laraba » = Mercredi."
+      },
+      {
+        "id": "ha-k5a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Alhamis\" mean?",
+        "questionFr": "Que veut dire « Alhamis » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Thursday",
+          "Tuesday",
+          "Saturday",
+          "Friday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Jeudi",
+          "Mardi",
+          "Samedi",
+          "Vendredi"
+        ],
+        "explain": "\"Alhamis\" = Thursday.",
+        "explainFr": "« Alhamis » = Jeudi."
+      },
+      {
+        "id": "ha-k5a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Juma'a\" mean?",
+        "questionFr": "Que veut dire « Juma'a » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Sunday",
+          "Saturday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Dimanche",
+          "Samedi",
+          "Lundi"
+        ],
+        "explain": "\"Juma'a\" = Friday.",
+        "explainFr": "« Juma'a » = Vendredi."
+      },
+      {
+        "id": "ha-k5a2-q9",
+        "type": "multiple-choice",
+        "question": "What day comes after Juma'a?",
+        "questionFr": "Quel jour vient après Juma'a ?",
+        "correctAnswer": "Asabar",
+        "options": [
+          "Asabar",
+          "Lahadi",
+          "Litinin",
+          "Laraba"
+        ]
+      },
+      {
+        "id": "ha-k5a2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Asabar\" mean?",
+        "questionFr": "Que veut dire « Asabar » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Saturday",
+          "Monday",
+          "Friday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Samedi",
+          "Lundi",
+          "Vendredi",
+          "Jeudi"
+        ],
+        "explain": "\"Asabar\" = Saturday.",
+        "explainFr": "« Asabar » = Samedi."
+      },
+      {
+        "id": "ha-k5a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Hausa?",
+        "questionFr": "Comment dit-on « Vendredi » en haoussa ?",
+        "correctAnswer": "Juma'a",
+        "options": [
+          "Asabar",
+          "Juma'a",
+          "Litinin",
+          "Lahadi"
+        ],
+        "explain": "\"Juma'a\" = Friday.",
+        "explainFr": "« Juma'a » = Vendredi."
+      },
+      {
+        "id": "ha-k5a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Hausa?",
+        "questionFr": "Comment dit-on « Mardi » en haoussa ?",
+        "correctAnswer": "Talata",
+        "options": [
+          "Laraba",
+          "Asabar",
+          "Alhamis",
+          "Talata"
+        ],
+        "explain": "\"Talata\" = Tuesday.",
+        "explainFr": "« Talata » = Mardi."
+      },
+      {
+        "id": "ha-k5a2-q13",
+        "type": "multiple-choice",
+        "question": "Musa: \"Yau Lahadi ce.\" What day is it?",
+        "questionFr": "Musa : « Yau Lahadi ce. » Quel jour est-ce ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Sunday",
+          "Saturday",
+          "Monday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Dimanche",
+          "Samedi",
+          "Lundi",
+          "Jeudi"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Yau Lahadi ce."
+        }
+      },
+      {
+        "id": "ha-k5a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Hausa?",
+        "questionFr": "Comment dit-on « Samedi » en haoussa ?",
+        "correctAnswer": "Asabar",
+        "options": [
+          "Litinin",
+          "Talata",
+          "Laraba",
+          "Asabar"
+        ],
+        "explain": "\"Asabar\" = Saturday.",
+        "explainFr": "« Asabar » = Samedi."
+      },
+      {
+        "id": "ha-k5a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Hausa?",
+        "questionFr": "Comment dit-on « Mercredi » en haoussa ?",
+        "correctAnswer": "Laraba",
+        "options": [
+          "Laraba",
+          "Lahadi",
+          "Asabar",
+          "Juma'a"
+        ],
+        "explain": "\"Laraba\" = Wednesday.",
+        "explainFr": "« Laraba » = Mercredi."
+      },
+      {
+        "id": "ha-k5a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monday\" in Hausa?",
+        "questionFr": "Comment dit-on « Lundi » en haoussa ?",
+        "correctAnswer": "Litinin",
+        "options": [
+          "Lahadi",
+          "Juma'a",
+          "Alhamis",
+          "Litinin"
+        ],
+        "explain": "\"Litinin\" = Monday.",
+        "explainFr": "« Litinin » = Lundi."
+      },
+      {
+        "id": "ha-k5a2-q17",
+        "type": "multiple-choice",
+        "question": "On Juma'a (Friday) many men go to the big mosque at midday. What is Juma'a?",
+        "questionFr": "Le Juma'a, beaucoup d'hommes vont à la grande mosquée à midi. Qu'est-ce que Juma'a ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Sunday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Dimanche",
+          "Mardi"
+        ]
+      },
+      {
+        "id": "ha-k5a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Hausa?",
+        "questionFr": "Comment dit-on « Jeudi » en haoussa ?",
+        "correctAnswer": "Alhamis",
+        "options": [
+          "Lahadi",
+          "Litinin",
+          "Alhamis",
+          "Asabar"
+        ],
+        "explain": "\"Alhamis\" = Thursday.",
+        "explainFr": "« Alhamis » = Jeudi."
+      },
+      {
+        "id": "ha-k5a2-q19",
+        "type": "type-answer",
+        "question": "Type \"Sunday\" in Hausa",
+        "questionFr": "Écris « Dimanche » en haoussa",
+        "correctAnswer": "Lahadi",
+        "explain": "\"Lahadi\" = Sunday.",
+        "explainFr": "« Lahadi » = Dimanche."
+      },
+      {
+        "id": "ha-k5a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Hausa?",
+        "questionFr": "Comment dit-on « Dimanche » en haoussa ?",
+        "correctAnswer": "Lahadi",
+        "options": [
+          "Laraba",
+          "Lahadi",
+          "Asabar",
+          "Talata"
+        ],
+        "explain": "\"Lahadi\" = Sunday.",
+        "explainFr": "« Lahadi » = Dimanche."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5a-3",
+    "stageId": "hausa-stage-5",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Rage mini: bargaining",
+    "titleFr": "Rage mini : marchander",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5a3-q1",
+        "type": "multiple-choice",
+        "question": "The seller says ₦100. Amina thinks it is too much. What does she say?",
+        "questionFr": "Le vendeur dit 100 ₦. Amina trouve que c'est trop. Que dit-elle ?",
+        "correctAnswer": "Ya yi tsada, rage mini",
+        "options": [
+          "Ya yi tsada, rage mini",
+          "Madalla, karɓa",
+          "Babu",
+          "Ba ni da yara"
+        ],
+        "explain": "Bargaining is normal at the kasuwa: smile and say \"rage mini\" (bring it down for me).",
+        "explainFr": "Marchander est normal au kasuwa : souris et dis « rage mini » (baisse pour moi).",
+        "talk": {
+          "who": "ada",
+          "line": "Naira ɗari?"
+        }
+      },
+      {
+        "id": "ha-k5a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Rage mini\" mean?",
+        "questionFr": "Que veut dire « Rage mini » ?",
+        "correctAnswer": "Bring it down for me",
+        "options": [
+          "I will pay",
+          "One price, fixed",
+          "Bring it down for me",
+          "The last (price)"
+        ],
+        "correctAnswerFr": "Baisse pour moi",
+        "optionsFr": [
+          "Je vais payer",
+          "Prix unique, fixé",
+          "Baisse pour moi",
+          "Le dernier (prix)"
+        ],
+        "explain": "\"Rage\" = reduce, \"mini\" = for me.",
+        "explainFr": "« Rage » = réduire, « mini » = pour moi."
+      },
+      {
+        "id": "ha-k5a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Farashi\" mean?",
+        "questionFr": "Que veut dire « Farashi » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "Bring it down for me",
+          "Price",
+          "I will pay",
+          "The last (price)"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "Baisse pour moi",
+          "Prix",
+          "Je vais payer",
+          "Le dernier (prix)"
+        ],
+        "explain": "\"Farashi\" = Price.",
+        "explainFr": "« Farashi » = Prix."
+      },
+      {
+        "id": "ha-k5a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Na ƙarshe\" mean?",
+        "questionFr": "Que veut dire « Na ƙarshe » ?",
+        "correctAnswer": "The last (price)",
+        "options": [
+          "The last (price)",
+          "I will pay",
+          "One price, fixed",
+          "Pay"
+        ],
+        "correctAnswerFr": "Le dernier (prix)",
+        "optionsFr": [
+          "Le dernier (prix)",
+          "Je vais payer",
+          "Prix unique, fixé",
+          "Payer"
+        ],
+        "explain": "\"Na ƙarshe\" = The last (price).",
+        "explainFr": "« Na ƙarshe » = Le dernier (prix)."
+      },
+      {
+        "id": "ha-k5a3-q5",
+        "type": "multiple-choice",
+        "question": "Ask the seller for the last price.",
+        "questionFr": "Demande au vendeur son dernier prix.",
+        "correctAnswer": "Nawa ne na ƙarshe?",
+        "options": [
+          "Nawa ne na ƙarshe?",
+          "Wane ne na ƙarshe?",
+          "Ina kasuwa?",
+          "Ina kwana?"
+        ]
+      },
+      {
+        "id": "ha-k5a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zan biya\" mean?",
+        "questionFr": "Que veut dire « Zan biya » ?",
+        "correctAnswer": "I will pay",
+        "options": [
+          "The last (price)",
+          "I will pay",
+          "Price",
+          "One price, fixed"
+        ],
+        "correctAnswerFr": "Je vais payer",
+        "optionsFr": [
+          "Le dernier (prix)",
+          "Je vais payer",
+          "Prix",
+          "Prix unique, fixé"
+        ],
+        "explain": "\"Zan biya\" = I will pay.",
+        "explainFr": "« Zan biya » = Je vais payer."
+      },
+      {
+        "id": "ha-k5a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Biya\" mean?",
+        "questionFr": "Que veut dire « Biya » ?",
+        "correctAnswer": "Pay",
+        "options": [
+          "I will pay",
+          "The last (price)",
+          "Price",
+          "Pay"
+        ],
+        "correctAnswerFr": "Payer",
+        "optionsFr": [
+          "Je vais payer",
+          "Le dernier (prix)",
+          "Prix",
+          "Payer"
+        ],
+        "explain": "\"Biya\" = Pay.",
+        "explainFr": "« Biya » = Payer."
+      },
+      {
+        "id": "ha-k5a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Farashi ɗaya\" mean?",
+        "questionFr": "Que veut dire « Farashi ɗaya » ?",
+        "correctAnswer": "One price, fixed",
+        "options": [
+          "Bring it down for me",
+          "One price, fixed",
+          "The last (price)",
+          "Pay"
+        ],
+        "correctAnswerFr": "Prix unique, fixé",
+        "optionsFr": [
+          "Baisse pour moi",
+          "Prix unique, fixé",
+          "Le dernier (prix)",
+          "Payer"
+        ],
+        "explain": "\"Farashi ɗaya\" = One price, fixed.",
+        "explainFr": "« Farashi ɗaya » = Prix unique, fixé."
+      },
+      {
+        "id": "ha-k5a3-q9",
+        "type": "multiple-choice",
+        "question": "Amina offers: \"Zan biya hamsin.\" How much will she pay?",
+        "questionFr": "Amina propose : « Zan biya hamsin. » Combien va-t-elle payer ?",
+        "correctAnswer": "₦50",
+        "options": [
+          "₦50",
+          "₦100",
+          "₦20",
+          "₦5"
+        ]
+      },
+      {
+        "id": "ha-k5a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bring it down for me\" in Hausa?",
+        "questionFr": "Comment dit-on « Baisse pour moi » en haoussa ?",
+        "correctAnswer": "Rage mini",
+        "options": [
+          "Farashi ɗaya",
+          "Farashi",
+          "Rage mini",
+          "Na ƙarshe"
+        ],
+        "explain": "\"Rage\" = reduce, \"mini\" = for me.",
+        "explainFr": "« Rage » = réduire, « mini » = pour moi."
+      },
+      {
+        "id": "ha-k5a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"One price, fixed\" in Hausa?",
+        "questionFr": "Comment dit-on « Prix unique, fixé » en haoussa ?",
+        "correctAnswer": "Farashi ɗaya",
+        "options": [
+          "Farashi",
+          "Zan biya",
+          "Rage mini",
+          "Farashi ɗaya"
+        ],
+        "explain": "\"Farashi ɗaya\" = One price, fixed.",
+        "explainFr": "« Farashi ɗaya » = Prix unique, fixé."
+      },
+      {
+        "id": "ha-k5a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"The last (price)\" in Hausa?",
+        "questionFr": "Comment dit-on « Le dernier (prix) » en haoussa ?",
+        "correctAnswer": "Na ƙarshe",
+        "options": [
+          "Rage mini",
+          "Zan biya",
+          "Farashi",
+          "Na ƙarshe"
+        ],
+        "explain": "\"Na ƙarshe\" = The last (price).",
+        "explainFr": "« Na ƙarshe » = Le dernier (prix)."
+      },
+      {
+        "id": "ha-k5a3-q13",
+        "type": "multiple-choice",
+        "question": "Malam Garba brought things for the shop and says: \"To, kawo sittin.\" Pay with ₦10 notes.",
+        "questionFr": "Malam Garba a livré la boutique et dit : « To, kawo sittin. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "60",
+        "options": [
+          "50",
+          "60",
+          "70",
+          "80"
+        ],
+        "explain": "You meet in the middle: ₦60. \"To\" = OK.",
+        "explainFr": "Vous coupez la poire en deux : 60 ₦. « To » = d'accord.",
+        "act": {
+          "scene": "shop",
+          "line": "To, kawo sittin.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k5a3-q14",
+        "type": "type-answer",
+        "question": "Type \"The last (price)\" in Hausa",
+        "questionFr": "Écris « Le dernier (prix) » en haoussa",
+        "correctAnswer": "Na ƙarshe",
+        "explain": "\"Na ƙarshe\" = The last (price).",
+        "explainFr": "« Na ƙarshe » = Le dernier (prix)."
+      },
+      {
+        "id": "ha-k5a3-q15",
+        "type": "type-answer",
+        "question": "Type \"Price\" in Hausa",
+        "questionFr": "Écris « Prix » en haoussa",
+        "correctAnswer": "Farashi",
+        "explain": "\"Farashi\" = Price.",
+        "explainFr": "« Farashi » = Prix."
+      },
+      {
+        "id": "ha-k5a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Hausa?",
+        "questionFr": "Comment dit-on « Prix » en haoussa ?",
+        "correctAnswer": "Farashi",
+        "options": [
+          "Na ƙarshe",
+          "Farashi",
+          "Zan biya",
+          "Rage mini"
+        ],
+        "explain": "\"Farashi\" = Price.",
+        "explainFr": "« Farashi » = Prix."
+      },
+      {
+        "id": "ha-k5a3-q17",
+        "type": "multiple-choice",
+        "question": "The seller says \"Ba ragi, farashi ɗaya ne.\" What does he mean?",
+        "questionFr": "Le vendeur dit « Ba ragi, farashi ɗaya ne. » Que veut-il dire ?",
+        "correctAnswer": "The price is fixed",
+        "options": [
+          "The price is fixed",
+          "It is free",
+          "It is sold out",
+          "Come back tomorrow"
+        ],
+        "correctAnswerFr": "Le prix est fixé",
+        "optionsFr": [
+          "Le prix est fixé",
+          "C'est gratuit",
+          "C'est épuisé",
+          "Reviens demain"
+        ]
+      },
+      {
+        "id": "ha-k5a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I will pay\" in Hausa?",
+        "questionFr": "Comment dit-on « Je vais payer » en haoussa ?",
+        "correctAnswer": "Zan biya",
+        "options": [
+          "Zan biya",
+          "Biya",
+          "Na ƙarshe",
+          "Farashi ɗaya"
+        ],
+        "explain": "\"Zan biya\" = I will pay.",
+        "explainFr": "« Zan biya » = Je vais payer."
+      },
+      {
+        "id": "ha-k5a3-q19",
+        "type": "type-answer",
+        "question": "Type \"Bring it down for me\" in Hausa",
+        "questionFr": "Écris « Baisse pour moi » en haoussa",
+        "correctAnswer": "Rage mini",
+        "explain": "\"Rage\" = reduce, \"mini\" = for me.",
+        "explainFr": "« Rage » = réduire, « mini » = pour moi."
+      },
+      {
+        "id": "ha-k5a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay\" in Hausa?",
+        "questionFr": "Comment dit-on « Payer » en haoussa ?",
+        "correctAnswer": "Biya",
+        "options": [
+          "Farashi ɗaya",
+          "Biya",
+          "Rage mini",
+          "Farashi"
+        ],
+        "explain": "\"Biya\" = Pay.",
+        "explainFr": "« Biya » = Payer."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5a-4",
+    "stageId": "hausa-stage-5",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Jiki: the body",
+    "titleFr": "Jiki : le corps",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Kai\" mean?",
+        "questionFr": "Que veut dire « Kai » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Belly",
+          "Ear",
+          "Head",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Ventre",
+          "Oreille",
+          "Tête",
+          "Bouche"
+        ],
+        "explain": "\"Kai\" = head; it is also \"you\" (to a boy).",
+        "explainFr": "« Kai » = tête ; c'est aussi « toi » (à un garçon)."
+      },
+      {
+        "id": "ha-k5a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Taɓa kanka.\"",
+        "questionFr": "Fais ce que dit Amina : « Taɓa kanka. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Taɓa\" = touch, \"kanka\" = your head (to a girl: kanki).",
+        "explainFr": "« Taɓa » = touche, « kanka » = ta tête (à une fille : kanki).",
+        "act": {
+          "scene": "body",
+          "line": "Taɓa kanka.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k5a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ido\" mean?",
+        "questionFr": "Que veut dire « Ido » ?",
+        "correctAnswer": "Eye",
+        "options": [
+          "Ear",
+          "Mouth",
+          "Eye",
+          "Head"
+        ],
+        "correctAnswerFr": "Œil",
+        "optionsFr": [
+          "Oreille",
+          "Bouche",
+          "Œil",
+          "Tête"
+        ],
+        "explain": "\"Ido\" = Eye.",
+        "explainFr": "« Ido » = Œil."
+      },
+      {
+        "id": "ha-k5a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Hanci\" mean?",
+        "questionFr": "Que veut dire « Hanci » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Leg, foot",
+          "Nose",
+          "Belly",
+          "Head"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Jambe, pied",
+          "Nez",
+          "Ventre",
+          "Tête"
+        ],
+        "explain": "\"Hanci\" = Nose.",
+        "explainFr": "« Hanci » = Nez."
+      },
+      {
+        "id": "ha-k5a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Taɓa idonka.\"",
+        "questionFr": "Fais ce que dit Musa : « Taɓa idonka. »",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Ido\" = eye.",
+        "explainFr": "« Ido » = œil.",
+        "act": {
+          "scene": "body",
+          "line": "Taɓa idonka.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k5a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Baki\" mean?",
+        "questionFr": "Que veut dire « Baki » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Eye",
+          "Leg, foot",
+          "Head",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Œil",
+          "Jambe, pied",
+          "Tête",
+          "Bouche"
+        ],
+        "explain": "\"Baki\" = mouth; careful, \"baƙi\" with ƙ = black!",
+        "explainFr": "« Baki » = bouche ; attention, « baƙi » avec ƙ = noir !"
+      },
+      {
+        "id": "ha-k5a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kunne\" mean?",
+        "questionFr": "Que veut dire « Kunne » ?",
+        "correctAnswer": "Ear",
+        "options": [
+          "Leg, foot",
+          "Mouth",
+          "Ear",
+          "Belly"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Jambe, pied",
+          "Bouche",
+          "Oreille",
+          "Ventre"
+        ],
+        "explain": "\"Kunne\" = Ear.",
+        "explainFr": "« Kunne » = Oreille."
+      },
+      {
+        "id": "ha-k5a4-q8",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Taɓa hancinka.\"",
+        "questionFr": "Fais ce que dit Amina : « Taɓa hancinka. »",
+        "correctAnswer": "Nose",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Hanci\" = nose.",
+        "explainFr": "« Hanci » = nez.",
+        "act": {
+          "scene": "body",
+          "line": "Taɓa hancinka.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k5a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ciki\" mean?",
+        "questionFr": "Que veut dire « Ciki » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "Mouth",
+          "Eye",
+          "Head",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Bouche",
+          "Œil",
+          "Tête",
+          "Ventre"
+        ],
+        "explain": "\"Ciki\" = Belly.",
+        "explainFr": "« Ciki » = Ventre."
+      },
+      {
+        "id": "ha-k5a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙafa\" mean?",
+        "questionFr": "Que veut dire « Ƙafa » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Mouth",
+          "Belly",
+          "Eye",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Bouche",
+          "Ventre",
+          "Œil",
+          "Jambe, pied"
+        ],
+        "explain": "\"Ƙafa\" = Leg, foot.",
+        "explainFr": "« Ƙafa » = Jambe, pied."
+      },
+      {
+        "id": "ha-k5a4-q11",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Taɓa bakinka.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Taɓa bakinka. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Baki\" = mouth.",
+        "explainFr": "« Baki » = bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Taɓa bakinka.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k5a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Hausa?",
+        "questionFr": "Comment dit-on « Nez » en haoussa ?",
+        "correctAnswer": "Hanci",
+        "options": [
+          "Baki",
+          "Ƙafa",
+          "Kunne",
+          "Hanci"
+        ],
+        "explain": "\"Hanci\" = Nose.",
+        "explainFr": "« Hanci » = Nez."
+      },
+      {
+        "id": "ha-k5a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eye\" in Hausa?",
+        "questionFr": "Comment dit-on « Œil » en haoussa ?",
+        "correctAnswer": "Ido",
+        "options": [
+          "Hanci",
+          "Ciki",
+          "Kunne",
+          "Ido"
+        ],
+        "explain": "\"Ido\" = Eye.",
+        "explainFr": "« Ido » = Œil."
+      },
+      {
+        "id": "ha-k5a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Taɓa kunnenka.\"",
+        "questionFr": "Fais ce que dit Musa : « Taɓa kunnenka. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "\"Kunne\" = ear.",
+        "explainFr": "« Kunne » = oreille.",
+        "act": {
+          "scene": "body",
+          "line": "Taɓa kunnenka.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k5a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Hausa?",
+        "questionFr": "Comment dit-on « Oreille » en haoussa ?",
+        "correctAnswer": "Kunne",
+        "options": [
+          "Kai",
+          "Baki",
+          "Kunne",
+          "Hanci"
+        ],
+        "explain": "\"Kunne\" = Ear.",
+        "explainFr": "« Kunne » = Oreille."
+      },
+      {
+        "id": "ha-k5a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Hausa?",
+        "questionFr": "Comment dit-on « Bouche » en haoussa ?",
+        "correctAnswer": "Baki",
+        "options": [
+          "Ƙafa",
+          "Baki",
+          "Ciki",
+          "Hanci"
+        ],
+        "explain": "\"Baki\" = mouth; careful, \"baƙi\" with ƙ = black!",
+        "explainFr": "« Baki » = bouche ; attention, « baƙi » avec ƙ = noir !"
+      },
+      {
+        "id": "ha-k5a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Nuna mini hannunka.\"",
+        "questionFr": "Fais ce que dit Amina : « Nuna mini hannunka. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Nuna mini\" = show me. Hannu = hand.",
+        "explainFr": "« Nuna mini » = montre-moi. Hannu = main.",
+        "act": {
+          "scene": "body",
+          "line": "Nuna mini hannunka.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k5a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Hausa?",
+        "questionFr": "Comment dit-on « Tête » en haoussa ?",
+        "correctAnswer": "Kai",
+        "options": [
+          "Hanci",
+          "Kai",
+          "Ido",
+          "Ciki"
+        ],
+        "explain": "\"Kai\" = head; it is also \"you\" (to a boy).",
+        "explainFr": "« Kai » = tête ; c'est aussi « toi » (à un garçon)."
+      },
+      {
+        "id": "ha-k5a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Hausa?",
+        "questionFr": "Comment dit-on « Ventre » en haoussa ?",
+        "correctAnswer": "Ciki",
+        "options": [
+          "Ido",
+          "Ciki",
+          "Ƙafa",
+          "Kunne"
+        ],
+        "explain": "\"Ciki\" = Belly.",
+        "explainFr": "« Ciki » = Ventre."
+      },
+      {
+        "id": "ha-k5a4-q20",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Taɓa ƙafarka.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Taɓa ƙafarka. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "\"Ƙafa\" = leg and foot.",
+        "explainFr": "« Ƙafa » = jambe et pied.",
+        "act": {
+          "scene": "body",
+          "line": "Taɓa ƙafarka.",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-k5a-5",
+    "stageId": "hausa-stage-5",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the market chest",
+    "titleFr": "Révision : le coffre du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5a5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Taɓa bakinka.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Taɓa bakinka. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Baki\" = mouth.",
+        "explainFr": "« Baki » = bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Taɓa bakinka.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k5a5-q2",
+        "type": "multiple-choice",
+        "question": "Malam Garba brought things for the shop and says: \"To, kawo sittin.\" Pay with ₦10 notes.",
+        "questionFr": "Malam Garba a livré la boutique et dit : « To, kawo sittin. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "60",
+        "options": [
+          "50",
+          "60",
+          "70",
+          "80"
+        ],
+        "explain": "You meet in the middle: ₦60. \"To\" = OK.",
+        "explainFr": "Vous coupez la poire en deux : 60 ₦. « To » = d'accord.",
+        "act": {
+          "scene": "shop",
+          "line": "To, kawo sittin.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k5a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Hausa?",
+        "questionFr": "Comment dit-on « Samedi » en haoussa ?",
+        "correctAnswer": "Asabar",
+        "options": [
+          "Litinin",
+          "Talata",
+          "Laraba",
+          "Asabar"
+        ],
+        "explain": "\"Asabar\" = Saturday.",
+        "explainFr": "« Asabar » = Samedi."
+      },
+      {
+        "id": "ha-k5a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙafa\" mean?",
+        "questionFr": "Que veut dire « Ƙafa » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Mouth",
+          "Belly",
+          "Eye",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Bouche",
+          "Ventre",
+          "Œil",
+          "Jambe, pied"
+        ],
+        "explain": "\"Ƙafa\" = Leg, foot.",
+        "explainFr": "« Ƙafa » = Jambe, pied."
+      },
+      {
+        "id": "ha-k5a5-q5",
+        "type": "multiple-choice",
+        "question": "Ask the seller for the last price.",
+        "questionFr": "Demande au vendeur son dernier prix.",
+        "correctAnswer": "Nawa ne na ƙarshe?",
+        "options": [
+          "Nawa ne na ƙarshe?",
+          "Wane ne na ƙarshe?",
+          "Ina kasuwa?",
+          "Ina kwana?"
+        ]
+      },
+      {
+        "id": "ha-k5a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bring it down for me\" in Hausa?",
+        "questionFr": "Comment dit-on « Baisse pour moi » en haoussa ?",
+        "correctAnswer": "Rage mini",
+        "options": [
+          "Farashi ɗaya",
+          "Farashi",
+          "Rage mini",
+          "Na ƙarshe"
+        ],
+        "explain": "\"Rage\" = reduce, \"mini\" = for me.",
+        "explainFr": "« Rage » = réduire, « mini » = pour moi."
+      },
+      {
+        "id": "ha-k5a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Hausa?",
+        "questionFr": "Comment dit-on « Dimanche » en haoussa ?",
+        "correctAnswer": "Lahadi",
+        "options": [
+          "Laraba",
+          "Lahadi",
+          "Asabar",
+          "Talata"
+        ],
+        "explain": "\"Lahadi\" = Sunday.",
+        "explainFr": "« Lahadi » = Dimanche."
+      },
+      {
+        "id": "ha-k5a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Babbar riga\" mean?",
+        "questionFr": "Que veut dire « Babbar riga » ?",
+        "correctAnswer": "The big gown",
+        "options": [
+          "Crowd, people",
+          "The big gown",
+          "Trousers",
+          "Trader"
+        ],
+        "correctAnswerFr": "Le grand boubou",
+        "optionsFr": [
+          "Foule, gens",
+          "Le grand boubou",
+          "Pantalon",
+          "Commerçant"
+        ],
+        "explain": "\"Babbar riga\" = the big flowing embroidered gown of Hausa men.",
+        "explainFr": "« Babbar riga » = le grand boubou brodé des hommes haoussa."
+      },
+      {
+        "id": "ha-k5a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shiny brocade cloth\" in Hausa?",
+        "questionFr": "Comment dit-on « Basin brillant » en haoussa ?",
+        "correctAnswer": "Shadda",
+        "options": [
+          "Shadda",
+          "Atamfa",
+          "Jama'a",
+          "Wando"
+        ],
+        "explain": "\"Shadda\" = the shiny damask men wear for kaftans and the big gown.",
+        "explainFr": "« Shadda » = le basin brillant des hommes, pour les caftans et le grand boubou."
+      },
+      {
+        "id": "ha-k5a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Trader\" in Hausa?",
+        "questionFr": "Comment dit-on « Commerçant » en haoussa ?",
+        "correctAnswer": "Ɗan kasuwa",
+        "options": [
+          "Atamfa",
+          "Kasuwa",
+          "Jama'a",
+          "Ɗan kasuwa"
+        ],
+        "explain": "\"Ɗan kasuwa\" = child of the market: a trader.",
+        "explainFr": "« Ɗan kasuwa » = enfant du marché : un commerçant."
+      },
+      {
+        "id": "ha-k5a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Na ƙarshe\" mean?",
+        "questionFr": "Que veut dire « Na ƙarshe » ?",
+        "correctAnswer": "The last (price)",
+        "options": [
+          "The last (price)",
+          "I will pay",
+          "One price, fixed",
+          "Pay"
+        ],
+        "correctAnswerFr": "Le dernier (prix)",
+        "optionsFr": [
+          "Le dernier (prix)",
+          "Je vais payer",
+          "Prix unique, fixé",
+          "Payer"
+        ],
+        "explain": "\"Na ƙarshe\" = The last (price).",
+        "explainFr": "« Na ƙarshe » = Le dernier (prix)."
+      },
+      {
+        "id": "ha-k5a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Hausa?",
+        "questionFr": "Comment dit-on « Mercredi » en haoussa ?",
+        "correctAnswer": "Laraba",
+        "options": [
+          "Laraba",
+          "Lahadi",
+          "Asabar",
+          "Juma'a"
+        ],
+        "explain": "\"Laraba\" = Wednesday.",
+        "explainFr": "« Laraba » = Mercredi."
+      },
+      {
+        "id": "ha-k5a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Ciki\" mean?",
+        "questionFr": "Que veut dire « Ciki » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "Mouth",
+          "Eye",
+          "Head",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Bouche",
+          "Œil",
+          "Tête",
+          "Ventre"
+        ],
+        "explain": "\"Ciki\" = Belly.",
+        "explainFr": "« Ciki » = Ventre."
+      },
+      {
+        "id": "ha-k5a5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Takalmi nawa ne suka rage?\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Takalmi nawa ne suka rage? »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Suka rage\" = are left.",
+        "explainFr": "« Suka rage » = il en reste.",
+        "act": {
+          "scene": "cloth",
+          "line": "Takalmi nawa ne suka rage?",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k5a5-q15",
+        "type": "multiple-choice",
+        "question": "What day comes after Juma'a?",
+        "questionFr": "Quel jour vient après Juma'a ?",
+        "correctAnswer": "Asabar",
+        "options": [
+          "Asabar",
+          "Lahadi",
+          "Litinin",
+          "Laraba"
+        ]
+      },
+      {
+        "id": "ha-k5a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monday\" in Hausa?",
+        "questionFr": "Comment dit-on « Lundi » en haoussa ?",
+        "correctAnswer": "Litinin",
+        "options": [
+          "Lahadi",
+          "Juma'a",
+          "Alhamis",
+          "Litinin"
+        ],
+        "explain": "\"Litinin\" = Monday.",
+        "explainFr": "« Litinin » = Lundi."
+      },
+      {
+        "id": "ha-k5a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Hausa?",
+        "questionFr": "Comment dit-on « Prix » en haoussa ?",
+        "correctAnswer": "Farashi",
+        "options": [
+          "Na ƙarshe",
+          "Farashi",
+          "Zan biya",
+          "Rage mini"
+        ],
+        "explain": "\"Farashi\" = Price.",
+        "explainFr": "« Farashi » = Prix."
+      },
+      {
+        "id": "ha-k5a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Hausa?",
+        "questionFr": "Comment dit-on « Oreille » en haoussa ?",
+        "correctAnswer": "Kunne",
+        "options": [
+          "Kai",
+          "Baki",
+          "Kunne",
+          "Hanci"
+        ],
+        "explain": "\"Kunne\" = Ear.",
+        "explainFr": "« Kunne » = Oreille."
+      },
+      {
+        "id": "ha-k5a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗan kasuwa\" mean?",
+        "questionFr": "Que veut dire « Ɗan kasuwa » ?",
+        "correctAnswer": "Trader",
+        "options": [
+          "Trader",
+          "Wax-print cloth",
+          "The big gown",
+          "Trousers"
+        ],
+        "correctAnswerFr": "Commerçant",
+        "optionsFr": [
+          "Commerçant",
+          "Pagne wax",
+          "Le grand boubou",
+          "Pantalon"
+        ],
+        "explain": "\"Ɗan kasuwa\" = child of the market: a trader.",
+        "explainFr": "« Ɗan kasuwa » = enfant du marché : un commerçant."
+      },
+      {
+        "id": "ha-k5a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ido\" mean?",
+        "questionFr": "Que veut dire « Ido » ?",
+        "correctAnswer": "Eye",
+        "options": [
+          "Ear",
+          "Mouth",
+          "Eye",
+          "Head"
+        ],
+        "correctAnswerFr": "Œil",
+        "optionsFr": [
+          "Oreille",
+          "Bouche",
+          "Œil",
+          "Tête"
+        ],
+        "explain": "\"Ido\" = Eye.",
+        "explainFr": "« Ido » = Œil."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5a-6",
+    "stageId": "hausa-stage-5",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ranar kasuwa: a day at the kasuwa",
+    "titleFr": "Ranar kasuwa : une journée au kasuwa",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5a6-q1",
+        "type": "multiple-choice",
+        "question": "Market day! What do you ask the sellers?",
+        "questionFr": "Jour de marché ! Que demandes-tu aux vendeurs ?",
+        "correctAnswer": "Yaya ciniki?",
+        "options": [
+          "Yaya ciniki?",
+          "Sai da safe!",
+          "Ban gane ba!",
+          "Ina jin yunwa!"
+        ],
+        "explain": "\"Yaya ciniki?\" = how is trade? A friendly market greeting.",
+        "explainFr": "« Yaya ciniki ? » = comment va le commerce ? Une salutation du marché."
+      },
+      {
+        "id": "ha-k5a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kasuwa\" mean?",
+        "questionFr": "Que veut dire « Kasuwa » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Market",
+          "Wax-print cloth",
+          "Trader",
+          "Shiny brocade cloth"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Marché",
+          "Pagne wax",
+          "Commerçant",
+          "Basin brillant"
+        ],
+        "explain": "\"Kasuwa\" = Market.",
+        "explainFr": "« Kasuwa » = Marché."
+      },
+      {
+        "id": "ha-k5a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Hausa?",
+        "questionFr": "Comment dit-on « Vendredi » en haoussa ?",
+        "correctAnswer": "Juma'a",
+        "options": [
+          "Asabar",
+          "Juma'a",
+          "Litinin",
+          "Lahadi"
+        ],
+        "explain": "\"Juma'a\" = Friday.",
+        "explainFr": "« Juma'a » = Vendredi."
+      },
+      {
+        "id": "ha-k5a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ina kwana! Ina son atamfa.\"",
+        "questionFr": "Fais ce que demande Amina : « Ina kwana! Ina son atamfa. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "Amina wants an atamfa wrapper.",
+        "explainFr": "Amina veut un pagne atamfa.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ina kwana! Ina son atamfa.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k5a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Hausa?",
+        "questionFr": "Comment dit-on « Mardi » en haoussa ?",
+        "correctAnswer": "Talata",
+        "options": [
+          "Laraba",
+          "Asabar",
+          "Alhamis",
+          "Talata"
+        ],
+        "explain": "\"Talata\" = Tuesday.",
+        "explainFr": "« Talata » = Mardi."
+      },
+      {
+        "id": "ha-k5a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Hausa?",
+        "questionFr": "Comment dit-on « Dimanche » en haoussa ?",
+        "correctAnswer": "Lahadi",
+        "options": [
+          "Laraba",
+          "Lahadi",
+          "Asabar",
+          "Talata"
+        ],
+        "explain": "\"Lahadi\" = Sunday.",
+        "explainFr": "« Lahadi » = Dimanche."
+      },
+      {
+        "id": "ha-k5a6-q7",
+        "type": "multiple-choice",
+        "question": "It costs ₦80. Amina bargains:",
+        "questionFr": "Ça coûte 80 ₦. Amina marchande :",
+        "correctAnswer": "Don Allah, rage mini",
+        "options": [
+          "Don Allah, rage mini",
+          "Madalla, na gode",
+          "Babu",
+          "Ba na son kuɗi"
+        ]
+      },
+      {
+        "id": "ha-k5a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Hausa?",
+        "questionFr": "Comment dit-on « Samedi » en haoussa ?",
+        "correctAnswer": "Asabar",
+        "options": [
+          "Litinin",
+          "Talata",
+          "Laraba",
+          "Asabar"
+        ],
+        "explain": "\"Asabar\" = Saturday.",
+        "explainFr": "« Asabar » = Samedi."
+      },
+      {
+        "id": "ha-k5a6-q9",
+        "type": "type-answer",
+        "question": "Type \"Price\" in Hausa",
+        "questionFr": "Écris « Prix » en haoussa",
+        "correctAnswer": "Farashi",
+        "explain": "\"Farashi\" = Price.",
+        "explainFr": "« Farashi » = Prix."
+      },
+      {
+        "id": "ha-k5a6-q10",
+        "type": "multiple-choice",
+        "question": "Amina brought things for the shop and says: \"To, hamsin.\" Pay with ₦10 notes.",
+        "questionFr": "Amina a livré la boutique et dit : « To, hamsin. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "The seller agrees: ₦50.",
+        "explainFr": "Le vendeur accepte : 50 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "To, hamsin.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k5a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Baki\" mean?",
+        "questionFr": "Que veut dire « Baki » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Eye",
+          "Leg, foot",
+          "Head",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Œil",
+          "Jambe, pied",
+          "Tête",
+          "Bouche"
+        ],
+        "explain": "\"Baki\" = mouth; careful, \"baƙi\" with ƙ = black!",
+        "explainFr": "« Baki » = bouche ; attention, « baƙi » avec ƙ = noir !"
+      },
+      {
+        "id": "ha-k5a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Hausa?",
+        "questionFr": "Comment dit-on « Jeudi » en haoussa ?",
+        "correctAnswer": "Alhamis",
+        "options": [
+          "Lahadi",
+          "Litinin",
+          "Alhamis",
+          "Asabar"
+        ],
+        "explain": "\"Alhamis\" = Thursday.",
+        "explainFr": "« Alhamis » = Jeudi."
+      },
+      {
+        "id": "ha-k5a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Karɓi kuɗi.\"",
+        "questionFr": "Fais ce que demande Amina : « Karɓi kuɗi. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take Amina's money.",
+        "explainFr": "Prends l'argent d'Amina.",
+        "act": {
+          "scene": "cloth",
+          "line": "Karɓi kuɗi.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ha-k5a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Kai\" mean?",
+        "questionFr": "Que veut dire « Kai » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Belly",
+          "Ear",
+          "Head",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Ventre",
+          "Oreille",
+          "Tête",
+          "Bouche"
+        ],
+        "explain": "\"Kai\" = head; it is also \"you\" (to a boy).",
+        "explainFr": "« Kai » = tête ; c'est aussi « toi » (à un garçon)."
+      },
+      {
+        "id": "ha-k5a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Shadda\" mean?",
+        "questionFr": "Que veut dire « Shadda » ?",
+        "correctAnswer": "Shiny brocade cloth",
+        "options": [
+          "Shiny brocade cloth",
+          "Wax-print cloth",
+          "Trousers",
+          "Trader"
+        ],
+        "correctAnswerFr": "Basin brillant",
+        "optionsFr": [
+          "Basin brillant",
+          "Pagne wax",
+          "Pantalon",
+          "Commerçant"
+        ],
+        "explain": "\"Shadda\" = the shiny damask men wear for kaftans and the big gown.",
+        "explainFr": "« Shadda » = le basin brillant des hommes, pour les caftans et le grand boubou."
+      },
+      {
+        "id": "ha-k5a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Jama'a sun yi yawa! Nuna mini hannunka, kada ka ɓata.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Jama'a sun yi yawa! Nuna mini hannunka, kada ka ɓata. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: hold Malam Garba's hand so you don't get lost.",
+        "explainFr": "Grande foule : tiens la main de Malam Garba pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "Jama'a sun yi yawa! Nuna mini hannunka, kada ka ɓata.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k5a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Atamfa\" mean?",
+        "questionFr": "Que veut dire « Atamfa » ?",
+        "correctAnswer": "Wax-print cloth",
+        "options": [
+          "Market",
+          "Trousers",
+          "Shiny brocade cloth",
+          "Wax-print cloth"
+        ],
+        "correctAnswerFr": "Pagne wax",
+        "optionsFr": [
+          "Marché",
+          "Pantalon",
+          "Basin brillant",
+          "Pagne wax"
+        ],
+        "explain": "\"Atamfa\" = Wax-print cloth.",
+        "explainFr": "« Atamfa » = Pagne wax."
+      },
+      {
+        "id": "ha-k5a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Alhamis\" mean?",
+        "questionFr": "Que veut dire « Alhamis » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Thursday",
+          "Tuesday",
+          "Saturday",
+          "Friday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Jeudi",
+          "Mardi",
+          "Samedi",
+          "Vendredi"
+        ],
+        "explain": "\"Alhamis\" = Thursday.",
+        "explainFr": "« Alhamis » = Jeudi."
+      },
+      {
+        "id": "ha-k5a6-q19",
+        "type": "multiple-choice",
+        "question": "What day comes after Litinin?",
+        "questionFr": "Quel jour vient après Litinin ?",
+        "correctAnswer": "Talata",
+        "options": [
+          "Talata",
+          "Lahadi",
+          "Juma'a",
+          "Asabar"
+        ]
+      },
+      {
+        "id": "ha-k5a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Hanci\" mean?",
+        "questionFr": "Que veut dire « Hanci » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Leg, foot",
+          "Nose",
+          "Belly",
+          "Head"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Jambe, pied",
+          "Nez",
+          "Ventre",
+          "Tête"
+        ],
+        "explain": "\"Hanci\" = Nose.",
+        "explainFr": "« Hanci » = Nez."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5a-7",
+    "stageId": "hausa-stage-5",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Jarrabawar kasuwa: the market test",
+    "titleFr": "Jarrabawar kasuwa : l'épreuve du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5a7-q1",
+        "type": "multiple-choice",
+        "question": "The market test. A seller asks ₦100 for a cap worth ₦40. You say:",
+        "questionFr": "L'épreuve du marché. Un vendeur demande 100 ₦ pour un bonnet à 40 ₦. Tu dis :",
+        "correctAnswer": "Ya yi tsada, rage mini",
+        "options": [
+          "Ya yi tsada, rage mini",
+          "Madalla, karɓa",
+          "Barka da zuwa",
+          "Amin"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Naira ɗari ne.",
+          "reply": "Kai!"
+        }
+      },
+      {
+        "id": "ha-k5a7-m1",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Karɓi kuɗi.\"",
+        "questionFr": "Fais ce que demande Amina : « Karɓi kuɗi. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take Amina's money.",
+        "explainFr": "Prends l'argent d'Amina.",
+        "act": {
+          "scene": "cloth",
+          "line": "Karɓi kuɗi.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ha-k5a7-m2",
+        "type": "type-answer",
+        "question": "Type \"Sunday\" in Hausa",
+        "questionFr": "Écris « Dimanche » en haoussa",
+        "correctAnswer": "Lahadi",
+        "explain": "\"Lahadi\" = Sunday.",
+        "explainFr": "« Lahadi » = Dimanche."
+      },
+      {
+        "id": "ha-k5a7-m3",
+        "type": "multiple-choice",
+        "question": "Amina offers: \"Zan biya hamsin.\" How much will she pay?",
+        "questionFr": "Amina propose : « Zan biya hamsin. » Combien va-t-elle payer ?",
+        "correctAnswer": "₦50",
+        "options": [
+          "₦50",
+          "₦100",
+          "₦20",
+          "₦5"
+        ]
+      },
+      {
+        "id": "ha-k5a7-m4",
+        "type": "type-answer",
+        "question": "Type \"Bring it down for me\" in Hausa",
+        "questionFr": "Écris « Baisse pour moi » en haoussa",
+        "correctAnswer": "Rage mini",
+        "explain": "\"Rage\" = reduce, \"mini\" = for me.",
+        "explainFr": "« Rage » = réduire, « mini » = pour moi."
+      },
+      {
+        "id": "ha-k5a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Talata\" mean?",
+        "questionFr": "Que veut dire « Talata » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Thursday",
+          "Wednesday",
+          "Sunday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Jeudi",
+          "Mercredi",
+          "Dimanche",
+          "Mardi"
+        ],
+        "explain": "\"Talata\" = Tuesday.",
+        "explainFr": "« Talata » = Mardi."
+      },
+      {
+        "id": "ha-k5a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Ido\" mean?",
+        "questionFr": "Que veut dire « Ido » ?",
+        "correctAnswer": "Eye",
+        "options": [
+          "Ear",
+          "Mouth",
+          "Eye",
+          "Head"
+        ],
+        "correctAnswerFr": "Œil",
+        "optionsFr": [
+          "Oreille",
+          "Bouche",
+          "Œil",
+          "Tête"
+        ],
+        "explain": "\"Ido\" = Eye.",
+        "explainFr": "« Ido » = Œil."
+      },
+      {
+        "id": "ha-k5a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Hausa?",
+        "questionFr": "Comment dit-on « Nez » en haoussa ?",
+        "correctAnswer": "Hanci",
+        "options": [
+          "Baki",
+          "Ƙafa",
+          "Kunne",
+          "Hanci"
+        ],
+        "explain": "\"Hanci\" = Nose.",
+        "explainFr": "« Hanci » = Nez."
+      },
+      {
+        "id": "ha-k5a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙafa\" mean?",
+        "questionFr": "Que veut dire « Ƙafa » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Mouth",
+          "Belly",
+          "Eye",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Bouche",
+          "Ventre",
+          "Œil",
+          "Jambe, pied"
+        ],
+        "explain": "\"Ƙafa\" = Leg, foot.",
+        "explainFr": "« Ƙafa » = Jambe, pied."
+      },
+      {
+        "id": "ha-k5a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Hausa?",
+        "questionFr": "Comment dit-on « Dimanche » en haoussa ?",
+        "correctAnswer": "Lahadi",
+        "options": [
+          "Laraba",
+          "Lahadi",
+          "Asabar",
+          "Talata"
+        ],
+        "explain": "\"Lahadi\" = Sunday.",
+        "explainFr": "« Lahadi » = Dimanche."
+      },
+      {
+        "id": "ha-k5a7-m10",
+        "type": "multiple-choice",
+        "question": "What day comes after Juma'a?",
+        "questionFr": "Quel jour vient après Juma'a ?",
+        "correctAnswer": "Asabar",
+        "options": [
+          "Asabar",
+          "Lahadi",
+          "Litinin",
+          "Laraba"
+        ]
+      },
+      {
+        "id": "ha-k5a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"One price, fixed\" in Hausa?",
+        "questionFr": "Comment dit-on « Prix unique, fixé » en haoussa ?",
+        "correctAnswer": "Farashi ɗaya",
+        "options": [
+          "Farashi",
+          "Zan biya",
+          "Rage mini",
+          "Farashi ɗaya"
+        ],
+        "explain": "\"Farashi ɗaya\" = One price, fixed.",
+        "explainFr": "« Farashi ɗaya » = Prix unique, fixé."
+      },
+      {
+        "id": "ha-k5a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗan kasuwa\" mean?",
+        "questionFr": "Que veut dire « Ɗan kasuwa » ?",
+        "correctAnswer": "Trader",
+        "options": [
+          "Trader",
+          "Wax-print cloth",
+          "The big gown",
+          "Trousers"
+        ],
+        "correctAnswerFr": "Commerçant",
+        "optionsFr": [
+          "Commerçant",
+          "Pagne wax",
+          "Le grand boubou",
+          "Pantalon"
+        ],
+        "explain": "\"Ɗan kasuwa\" = child of the market: a trader.",
+        "explainFr": "« Ɗan kasuwa » = enfant du marché : un commerçant."
+      },
+      {
+        "id": "ha-k5a7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Babbar riga\" mean?",
+        "questionFr": "Que veut dire « Babbar riga » ?",
+        "correctAnswer": "The big gown",
+        "options": [
+          "Crowd, people",
+          "The big gown",
+          "Trousers",
+          "Trader"
+        ],
+        "correctAnswerFr": "Le grand boubou",
+        "optionsFr": [
+          "Foule, gens",
+          "Le grand boubou",
+          "Pantalon",
+          "Commerçant"
+        ],
+        "explain": "\"Babbar riga\" = the big flowing embroidered gown of Hausa men.",
+        "explainFr": "« Babbar riga » = le grand boubou brodé des hommes haoussa."
+      },
+      {
+        "id": "ha-k5a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eye\" in Hausa?",
+        "questionFr": "Comment dit-on « Œil » en haoussa ?",
+        "correctAnswer": "Ido",
+        "options": [
+          "Hanci",
+          "Ciki",
+          "Kunne",
+          "Ido"
+        ],
+        "explain": "\"Ido\" = Eye.",
+        "explainFr": "« Ido » = Œil."
+      },
+      {
+        "id": "ha-k5a7-m15",
+        "type": "multiple-choice",
+        "question": "Amina brought things for the shop and says: \"To, hamsin.\" Pay with ₦10 notes.",
+        "questionFr": "Amina a livré la boutique et dit : « To, hamsin. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "The seller agrees: ₦50.",
+        "explainFr": "Le vendeur accepte : 50 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "To, hamsin.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k5a7-m16",
+        "type": "multiple-choice",
+        "question": "Which cloth is shiny, for men's gowns?",
+        "questionFr": "Quel tissu brillant sert aux boubous des hommes ?",
+        "correctAnswer": "Shadda",
+        "options": [
+          "Shadda",
+          "Atamfa",
+          "Ruwa",
+          "Wuta"
+        ]
+      },
+      {
+        "id": "ha-k5a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"The last (price)\" in Hausa?",
+        "questionFr": "Comment dit-on « Le dernier (prix) » en haoussa ?",
+        "correctAnswer": "Na ƙarshe",
+        "options": [
+          "Rage mini",
+          "Zan biya",
+          "Farashi",
+          "Na ƙarshe"
+        ],
+        "explain": "\"Na ƙarshe\" = The last (price).",
+        "explainFr": "« Na ƙarshe » = Le dernier (prix)."
+      },
+      {
+        "id": "ha-k5a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shiny brocade cloth\" in Hausa?",
+        "questionFr": "Comment dit-on « Basin brillant » en haoussa ?",
+        "correctAnswer": "Shadda",
+        "options": [
+          "Shadda",
+          "Atamfa",
+          "Jama'a",
+          "Wando"
+        ],
+        "explain": "\"Shadda\" = the shiny damask men wear for kaftans and the big gown.",
+        "explainFr": "« Shadda » = le basin brillant des hommes, pour les caftans et le grand boubou."
+      },
+      {
+        "id": "ha-k5a7-q20",
+        "type": "multiple-choice",
+        "question": "The sellers laugh: \"Kai ɗan kasuwa ne!\" What are you?",
+        "questionFr": "Les vendeurs rient : « Kai ɗan kasuwa ne ! » Que es-tu ?",
+        "correctAnswer": "A real child of the market",
+        "options": [
+          "A real child of the market",
+          "A lost child",
+          "A rich chief",
+          "A new teacher"
+        ],
+        "correctAnswerFr": "Un vrai enfant du marché",
+        "optionsFr": [
+          "Un vrai enfant du marché",
+          "Un enfant perdu",
+          "Un chef riche",
+          "Un nouvel enseignant"
+        ],
+        "explain": "\"Ɗan kasuwa\" = child of the market, a trader: you know the market now!",
+        "explainFr": "« Ɗan kasuwa » = enfant du marché, commerçant : tu connais le marché maintenant !",
+        "talk": {
+          "who": "ada",
+          "line": "Kai ɗan kasuwa ne!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-k5b-1",
+    "stageId": "hausa-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ba ni da lafiya: feeling ill",
+    "titleFr": "Ba ni da lafiya : être malade",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5b1-q1",
+        "type": "multiple-choice",
+        "question": "Musa looks weak. He says \"Ba ni da lafiya.\" What is wrong?",
+        "questionFr": "Musa a l'air faible. Il dit « Ba ni da lafiya. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "He isn't well",
+        "options": [
+          "He isn't well",
+          "He is hungry",
+          "He is late",
+          "He is happy"
+        ],
+        "correctAnswerFr": "Il ne va pas bien",
+        "optionsFr": [
+          "Il ne va pas bien",
+          "Il a faim",
+          "Il est en retard",
+          "Il est content"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ba ni da lafiya...",
+          "reply": "Na gode."
+        }
+      },
+      {
+        "id": "ha-k5b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ba ni da lafiya\" mean?",
+        "questionFr": "Que veut dire « Ba ni da lafiya » ?",
+        "correctAnswer": "I'm not well",
+        "options": [
+          "Mosquito",
+          "I'm well again",
+          "Fever",
+          "I'm not well"
+        ],
+        "correctAnswerFr": "Je ne vais pas bien",
+        "optionsFr": [
+          "Moustique",
+          "Je suis guéri",
+          "Fièvre",
+          "Je ne vais pas bien"
+        ],
+        "explain": "\"Ba ni da lafiya\" = I do not have health.",
+        "explainFr": "« Ba ni da lafiya » = je n'ai pas la santé."
+      },
+      {
+        "id": "ha-k5b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Na warke\" mean?",
+        "questionFr": "Que veut dire « Na warke » ?",
+        "correctAnswer": "I'm well again",
+        "options": [
+          "Rest",
+          "I'm well again",
+          "Mosquito",
+          "Fever"
+        ],
+        "correctAnswerFr": "Je suis guéri",
+        "optionsFr": [
+          "Se reposer",
+          "Je suis guéri",
+          "Moustique",
+          "Fièvre"
+        ],
+        "explain": "\"Na warke\" = I'm well again.",
+        "explainFr": "« Na warke » = Je suis guéri."
+      },
+      {
+        "id": "ha-k5b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Rashin lafiya\" mean?",
+        "questionFr": "Que veut dire « Rashin lafiya » ?",
+        "correctAnswer": "Illness",
+        "options": [
+          "Mosquito",
+          "Illness",
+          "I'm well again",
+          "I'm not well"
+        ],
+        "correctAnswerFr": "Maladie",
+        "optionsFr": [
+          "Moustique",
+          "Maladie",
+          "Je suis guéri",
+          "Je ne vais pas bien"
+        ],
+        "explain": "\"Rashin lafiya\" = lack of health.",
+        "explainFr": "« Rashin lafiya » = manque de santé."
+      },
+      {
+        "id": "ha-k5b1-q5",
+        "type": "multiple-choice",
+        "question": "What do you tell him?",
+        "questionFr": "Que lui dis-tu ?",
+        "correctAnswer": "Sannu! Je ka huta.",
+        "options": [
+          "Sannu! Je ka huta.",
+          "Yaya ciniki?",
+          "Sai an jima!",
+          "Mu yi rawa!"
+        ],
+        "explain": "\"Sannu\" = sorry for your trouble; \"je ka huta\" = go and rest.",
+        "explainFr": "« Sannu » = courage ; « je ka huta » = va te reposer."
+      },
+      {
+        "id": "ha-k5b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zazzaɓi\" mean?",
+        "questionFr": "Que veut dire « Zazzaɓi » ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "Rest",
+          "I'm not well",
+          "Fever",
+          "Illness"
+        ],
+        "correctAnswerFr": "Fièvre",
+        "optionsFr": [
+          "Se reposer",
+          "Je ne vais pas bien",
+          "Fièvre",
+          "Maladie"
+        ],
+        "explain": "\"Zazzaɓi\" = Fever.",
+        "explainFr": "« Zazzaɓi » = Fièvre."
+      },
+      {
+        "id": "ha-k5b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Sauro\" mean?",
+        "questionFr": "Que veut dire « Sauro » ?",
+        "correctAnswer": "Mosquito",
+        "options": [
+          "Mosquito",
+          "Rest",
+          "I'm not well",
+          "Illness"
+        ],
+        "correctAnswerFr": "Moustique",
+        "optionsFr": [
+          "Moustique",
+          "Se reposer",
+          "Je ne vais pas bien",
+          "Maladie"
+        ],
+        "explain": "\"Sauro\" = Mosquito.",
+        "explainFr": "« Sauro » = Moustique."
+      },
+      {
+        "id": "ha-k5b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Huta\" mean?",
+        "questionFr": "Que veut dire « Huta » ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Illness",
+          "I'm well again",
+          "Fever",
+          "Rest"
+        ],
+        "correctAnswerFr": "Se reposer",
+        "optionsFr": [
+          "Maladie",
+          "Je suis guéri",
+          "Fièvre",
+          "Se reposer"
+        ],
+        "explain": "\"Huta\" = Rest.",
+        "explainFr": "« Huta » = Se reposer."
+      },
+      {
+        "id": "ha-k5b1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Taɓa kanka: yana da zafi?\"",
+        "questionFr": "Fais ce que dit Amina : « Taɓa kanka: yana da zafi? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot head can mean zazzaɓi (fever).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Une tête chaude peut vouloir dire zazzaɓi (fièvre).",
+        "act": {
+          "scene": "body",
+          "line": "Taɓa kanka: yana da zafi?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k5b1-q10",
+        "type": "type-answer",
+        "question": "Type \"Fever\" in Hausa",
+        "questionFr": "Écris « Fièvre » en haoussa",
+        "correctAnswer": "Zazzaɓi",
+        "explain": "\"Zazzaɓi\" = Fever.",
+        "explainFr": "« Zazzaɓi » = Fièvre."
+      },
+      {
+        "id": "ha-k5b1-q11",
+        "type": "type-answer",
+        "question": "Type \"Illness\" in Hausa",
+        "questionFr": "Écris « Maladie » en haoussa",
+        "correctAnswer": "Rashin lafiya",
+        "explain": "\"Rashin lafiya\" = lack of health.",
+        "explainFr": "« Rashin lafiya » = manque de santé."
+      },
+      {
+        "id": "ha-k5b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm well again\" in Hausa?",
+        "questionFr": "Comment dit-on « Je suis guéri » en haoussa ?",
+        "correctAnswer": "Na warke",
+        "options": [
+          "Huta",
+          "Zazzaɓi",
+          "Rashin lafiya",
+          "Na warke"
+        ],
+        "explain": "\"Na warke\" = I'm well again.",
+        "explainFr": "« Na warke » = Je suis guéri."
+      },
+      {
+        "id": "ha-k5b1-q13",
+        "type": "multiple-choice",
+        "question": "Sauro (mosquitoes) bring zazzaɓin cizon sauro. What is it?",
+        "questionFr": "Les sauro (moustiques) apportent le zazzaɓin cizon sauro. Qu'est-ce que c'est ?",
+        "correctAnswer": "Malaria fever",
+        "options": [
+          "Malaria fever",
+          "A cold drink",
+          "A market day",
+          "A drum"
+        ],
+        "correctAnswerFr": "La fièvre du paludisme",
+        "optionsFr": [
+          "La fièvre du paludisme",
+          "Une boisson fraîche",
+          "Un jour de marché",
+          "Un tambour"
+        ],
+        "explain": "\"Zazzaɓin cizon sauro\" = the fever of the mosquito bite: malaria. Sleep under a net!",
+        "explainFr": "« Zazzaɓin cizon sauro » = la fièvre de la piqûre de moustique : le paludisme. Dors sous une moustiquaire !"
+      },
+      {
+        "id": "ha-k5b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fever\" in Hausa?",
+        "questionFr": "Comment dit-on « Fièvre » en haoussa ?",
+        "correctAnswer": "Zazzaɓi",
+        "options": [
+          "Zazzaɓi",
+          "Sauro",
+          "Ba ni da lafiya",
+          "Rashin lafiya"
+        ],
+        "explain": "\"Zazzaɓi\" = Fever.",
+        "explainFr": "« Zazzaɓi » = Fièvre."
+      },
+      {
+        "id": "ha-k5b1-q15",
+        "type": "type-answer",
+        "question": "Type \"I'm well again\" in Hausa",
+        "questionFr": "Écris « Je suis guéri » en haoussa",
+        "correctAnswer": "Na warke",
+        "explain": "\"Na warke\" = I'm well again.",
+        "explainFr": "« Na warke » = Je suis guéri."
+      },
+      {
+        "id": "ha-k5b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest\" in Hausa?",
+        "questionFr": "Comment dit-on « Se reposer » en haoussa ?",
+        "correctAnswer": "Huta",
+        "options": [
+          "Sauro",
+          "Na warke",
+          "Huta",
+          "Rashin lafiya"
+        ],
+        "explain": "\"Huta\" = Rest.",
+        "explainFr": "« Huta » = Se reposer."
+      },
+      {
+        "id": "ha-k5b1-q17",
+        "type": "multiple-choice",
+        "question": "Three days later Musa smiles: \"Na warke!\" How is he?",
+        "questionFr": "Trois jours plus tard Musa sourit : « Na warke ! » Comment va-t-il ?",
+        "correctAnswer": "Well again",
+        "options": [
+          "Well again",
+          "Still ill",
+          "Very tired",
+          "Lost"
+        ],
+        "correctAnswerFr": "Guéri",
+        "optionsFr": [
+          "Guéri",
+          "Toujours malade",
+          "Très fatigué",
+          "Perdu"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Na warke!",
+          "wave": true,
+          "reply": "Alhamdulillahi!"
+        }
+      },
+      {
+        "id": "ha-k5b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mosquito\" in Hausa?",
+        "questionFr": "Comment dit-on « Moustique » en haoussa ?",
+        "correctAnswer": "Sauro",
+        "options": [
+          "Na warke",
+          "Sauro",
+          "Rashin lafiya",
+          "Zazzaɓi"
+        ],
+        "explain": "\"Sauro\" = Mosquito.",
+        "explainFr": "« Sauro » = Moustique."
+      },
+      {
+        "id": "ha-k5b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm not well\" in Hausa?",
+        "questionFr": "Comment dit-on « Je ne vais pas bien » en haoussa ?",
+        "correctAnswer": "Ba ni da lafiya",
+        "options": [
+          "Rashin lafiya",
+          "Huta",
+          "Ba ni da lafiya",
+          "Sauro"
+        ],
+        "explain": "\"Ba ni da lafiya\" = I do not have health.",
+        "explainFr": "« Ba ni da lafiya » = je n'ai pas la santé."
+      },
+      {
+        "id": "ha-k5b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Illness\" in Hausa?",
+        "questionFr": "Comment dit-on « Maladie » en haoussa ?",
+        "correctAnswer": "Rashin lafiya",
+        "options": [
+          "Na warke",
+          "Huta",
+          "Sauro",
+          "Rashin lafiya"
+        ],
+        "explain": "\"Rashin lafiya\" = lack of health.",
+        "explainFr": "« Rashin lafiya » = manque de santé."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5b-2",
+    "stageId": "hausa-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ina yake ciwo? Where it hurts",
+    "titleFr": "Ina yake ciwo ? Où as-tu mal",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5b2-q1",
+        "type": "multiple-choice",
+        "question": "Amina asks you a question at the clinic. What does she want to know?",
+        "questionFr": "Amina te pose une question au dispensaire. Que veut-elle savoir ?",
+        "correctAnswer": "Where it hurts",
+        "options": [
+          "Where it hurts",
+          "Your name",
+          "Your age",
+          "The price"
+        ],
+        "correctAnswerFr": "Où tu as mal",
+        "optionsFr": [
+          "Où tu as mal",
+          "Ton nom",
+          "Ton âge",
+          "Le prix"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ina yake ciwo?"
+        }
+      },
+      {
+        "id": "ha-k5b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ciwo\" mean?",
+        "questionFr": "Que veut dire « Ciwo » ?",
+        "correctAnswer": "Pain, sickness",
+        "options": [
+          "Where does it hurt?",
+          "Tooth",
+          "Pain, sickness",
+          "Headache"
+        ],
+        "correctAnswerFr": "Douleur, mal",
+        "optionsFr": [
+          "Où as-tu mal ?",
+          "Dent",
+          "Douleur, mal",
+          "Mal de tête"
+        ],
+        "explain": "\"Ciwo\" = Pain, sickness.",
+        "explainFr": "« Ciwo » = Douleur, mal."
+      },
+      {
+        "id": "ha-k5b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ciwon kai\" mean?",
+        "questionFr": "Que veut dire « Ciwon kai » ?",
+        "correctAnswer": "Headache",
+        "options": [
+          "Where does it hurt?",
+          "Stomach ache",
+          "Tooth",
+          "Headache"
+        ],
+        "correctAnswerFr": "Mal de tête",
+        "optionsFr": [
+          "Où as-tu mal ?",
+          "Mal de ventre",
+          "Dent",
+          "Mal de tête"
+        ],
+        "explain": "\"Ciwon kai\" = pain of the head.",
+        "explainFr": "« Ciwon kai » = douleur de la tête."
+      },
+      {
+        "id": "ha-k5b2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Kanka yana ciwo? Taɓa shi.\"",
+        "questionFr": "Fais ce que dit Amina : « Kanka yana ciwo? Taɓa shi. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Kaina yana ciwo\" = my head hurts.",
+        "explainFr": "« Kaina yana ciwo » = j'ai mal à la tête.",
+        "act": {
+          "scene": "body",
+          "line": "Kanka yana ciwo? Taɓa shi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k5b2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ciwon ciki\" mean?",
+        "questionFr": "Que veut dire « Ciwon ciki » ?",
+        "correctAnswer": "Stomach ache",
+        "options": [
+          "Headache",
+          "Tooth",
+          "Stomach ache",
+          "Throat"
+        ],
+        "correctAnswerFr": "Mal de ventre",
+        "optionsFr": [
+          "Mal de tête",
+          "Dent",
+          "Mal de ventre",
+          "Gorge"
+        ],
+        "explain": "\"Ciwon ciki\" = Stomach ache.",
+        "explainFr": "« Ciwon ciki » = Mal de ventre."
+      },
+      {
+        "id": "ha-k5b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ina yake ciwo?\" mean?",
+        "questionFr": "Que veut dire « Ina yake ciwo? » ?",
+        "correctAnswer": "Where does it hurt?",
+        "options": [
+          "Tooth",
+          "Stomach ache",
+          "Headache",
+          "Where does it hurt?"
+        ],
+        "correctAnswerFr": "Où as-tu mal ?",
+        "optionsFr": [
+          "Dent",
+          "Mal de ventre",
+          "Mal de tête",
+          "Où as-tu mal ?"
+        ],
+        "explain": "\"Ina yake ciwo?\" = Where does it hurt?",
+        "explainFr": "« Ina yake ciwo? » = Où as-tu mal ?"
+      },
+      {
+        "id": "ha-k5b2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Cikinka yana ciwo? Nuna mini.\"",
+        "questionFr": "Fais ce que dit Amina : « Cikinka yana ciwo? Nuna mini. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Ciki\" = belly.",
+        "explainFr": "« Ciki » = ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Cikinka yana ciwo? Nuna mini.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k5b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Haƙori\" mean?",
+        "questionFr": "Que veut dire « Haƙori » ?",
+        "correctAnswer": "Tooth",
+        "options": [
+          "Throat",
+          "Stomach ache",
+          "Pain, sickness",
+          "Tooth"
+        ],
+        "correctAnswerFr": "Dent",
+        "optionsFr": [
+          "Gorge",
+          "Mal de ventre",
+          "Douleur, mal",
+          "Dent"
+        ],
+        "explain": "\"Haƙori\" = Tooth.",
+        "explainFr": "« Haƙori » = Dent."
+      },
+      {
+        "id": "ha-k5b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Maƙogwaro\" mean?",
+        "questionFr": "Que veut dire « Maƙogwaro » ?",
+        "correctAnswer": "Throat",
+        "options": [
+          "Where does it hurt?",
+          "Stomach ache",
+          "Headache",
+          "Throat"
+        ],
+        "correctAnswerFr": "Gorge",
+        "optionsFr": [
+          "Où as-tu mal ?",
+          "Mal de ventre",
+          "Mal de tête",
+          "Gorge"
+        ],
+        "explain": "\"Maƙogwaro\" = Throat.",
+        "explainFr": "« Maƙogwaro » = Gorge."
+      },
+      {
+        "id": "ha-k5b2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Kunnenka yana ciwo? Taɓa shi.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Kunnenka yana ciwo? Taɓa shi. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "Show the sore ear.",
+        "explainFr": "Montre l'oreille qui fait mal.",
+        "act": {
+          "scene": "body",
+          "line": "Kunnenka yana ciwo? Taɓa shi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k5b2-q11",
+        "type": "type-answer",
+        "question": "Type \"Pain, sickness\" in Hausa",
+        "questionFr": "Écris « Douleur, mal » en haoussa",
+        "correctAnswer": "Ciwo",
+        "explain": "\"Ciwo\" = Pain, sickness.",
+        "explainFr": "« Ciwo » = Douleur, mal."
+      },
+      {
+        "id": "ha-k5b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Headache\" in Hausa?",
+        "questionFr": "Comment dit-on « Mal de tête » en haoussa ?",
+        "correctAnswer": "Ciwon kai",
+        "options": [
+          "Ina yake ciwo?",
+          "Maƙogwaro",
+          "Ciwon ciki",
+          "Ciwon kai"
+        ],
+        "explain": "\"Ciwon kai\" = pain of the head.",
+        "explainFr": "« Ciwon kai » = douleur de la tête."
+      },
+      {
+        "id": "ha-k5b2-q13",
+        "type": "multiple-choice",
+        "question": "Your tooth hurts. What do you say?",
+        "questionFr": "Ta dent te fait mal. Que dis-tu ?",
+        "correctAnswer": "Haƙorina yana ciwo",
+        "options": [
+          "Haƙorina yana ciwo",
+          "Ƙafata tana ciwo",
+          "Ina jin yunwa",
+          "Na gaji"
+        ]
+      },
+      {
+        "id": "ha-k5b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tooth\" in Hausa?",
+        "questionFr": "Comment dit-on « Dent » en haoussa ?",
+        "correctAnswer": "Haƙori",
+        "options": [
+          "Ciwo",
+          "Ciwon kai",
+          "Haƙori",
+          "Ina yake ciwo?"
+        ],
+        "explain": "\"Haƙori\" = Tooth.",
+        "explainFr": "« Haƙori » = Dent."
+      },
+      {
+        "id": "ha-k5b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain, sickness\" in Hausa?",
+        "questionFr": "Comment dit-on « Douleur, mal » en haoussa ?",
+        "correctAnswer": "Ciwo",
+        "options": [
+          "Ciwo",
+          "Haƙori",
+          "Maƙogwaro",
+          "Ina yake ciwo?"
+        ],
+        "explain": "\"Ciwo\" = Pain, sickness.",
+        "explainFr": "« Ciwo » = Douleur, mal."
+      },
+      {
+        "id": "ha-k5b2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Ƙafarka tana ciwo? Taɓa ta.\"",
+        "questionFr": "Fais ce que dit Musa : « Ƙafarka tana ciwo? Taɓa ta. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "Musa fell playing ball: show your sore leg. \"Ƙafa\" is feminine: \"tana\", \"ta\".",
+        "explainFr": "Musa est tombé en jouant : montre ta jambe. « Ƙafa » est féminin : « tana », « ta ».",
+        "act": {
+          "scene": "body",
+          "line": "Ƙafarka tana ciwo? Taɓa ta.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k5b2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Throat\" in Hausa?",
+        "questionFr": "Comment dit-on « Gorge » en haoussa ?",
+        "correctAnswer": "Maƙogwaro",
+        "options": [
+          "Ciwon ciki",
+          "Maƙogwaro",
+          "Ina yake ciwo?",
+          "Haƙori"
+        ],
+        "explain": "\"Maƙogwaro\" = Throat.",
+        "explainFr": "« Maƙogwaro » = Gorge."
+      },
+      {
+        "id": "ha-k5b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where does it hurt?\" in Hausa?",
+        "questionFr": "Comment dit-on « Où as-tu mal ? » en haoussa ?",
+        "correctAnswer": "Ina yake ciwo?",
+        "options": [
+          "Ina yake ciwo?",
+          "Haƙori",
+          "Ciwo",
+          "Ciwon kai"
+        ],
+        "explain": "\"Ina yake ciwo?\" = Where does it hurt?",
+        "explainFr": "« Ina yake ciwo? » = Où as-tu mal ?"
+      },
+      {
+        "id": "ha-k5b2-q19",
+        "type": "multiple-choice",
+        "question": "Your throat is sore. Which word do you need?",
+        "questionFr": "Tu as mal à la gorge. Quel mot te faut-il ?",
+        "correctAnswer": "Maƙogwaro",
+        "options": [
+          "Maƙogwaro",
+          "Haƙori",
+          "Kunne",
+          "Hanci"
+        ]
+      },
+      {
+        "id": "ha-k5b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stomach ache\" in Hausa?",
+        "questionFr": "Comment dit-on « Mal de ventre » en haoussa ?",
+        "correctAnswer": "Ciwon ciki",
+        "options": [
+          "Ciwon ciki",
+          "Maƙogwaro",
+          "Ciwo",
+          "Ina yake ciwo?"
+        ],
+        "explain": "\"Ciwon ciki\" = Stomach ache.",
+        "explainFr": "« Ciwon ciki » = Mal de ventre."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5b-3",
+    "stageId": "hausa-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Asibiti: at the clinic",
+    "titleFr": "Asibiti : au dispensaire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5b3-q1",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Take Musa to the clinic: it is on the right.",
+        "explainFr": "Emmène Musa au dispensaire : c'est à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Asibiti yana dama."
+        }
+      },
+      {
+        "id": "ha-k5b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Asibiti\" mean?",
+        "questionFr": "Que veut dire « Asibiti » ?",
+        "correctAnswer": "Hospital, clinic",
+        "options": [
+          "Drink, take (medicine)",
+          "Hospital, clinic",
+          "Nurse",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Hôpital, dispensaire",
+        "optionsFr": [
+          "Boire, prendre (un médicament)",
+          "Hôpital, dispensaire",
+          "Infirmière",
+          "Médecin"
+        ],
+        "explain": "\"Asibiti\" = Hospital, clinic.",
+        "explainFr": "« Asibiti » = Hôpital, dispensaire."
+      },
+      {
+        "id": "ha-k5b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Likita\" mean?",
+        "questionFr": "Que veut dire « Likita » ?",
+        "correctAnswer": "Doctor",
+        "options": [
+          "Hospital, clinic",
+          "Doctor",
+          "Nurse",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Médecin",
+        "optionsFr": [
+          "Hôpital, dispensaire",
+          "Médecin",
+          "Infirmière",
+          "Médicament"
+        ],
+        "explain": "\"Likita\" = Doctor.",
+        "explainFr": "« Likita » = Médecin."
+      },
+      {
+        "id": "ha-k5b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nas\" mean?",
+        "questionFr": "Que veut dire « Nas » ?",
+        "correctAnswer": "Nurse",
+        "options": [
+          "Doctor",
+          "Drink, take (medicine)",
+          "Nurse",
+          "Hospital, clinic"
+        ],
+        "correctAnswerFr": "Infirmière",
+        "optionsFr": [
+          "Médecin",
+          "Boire, prendre (un médicament)",
+          "Infirmière",
+          "Hôpital, dispensaire"
+        ],
+        "explain": "\"Nas\" = Nurse.",
+        "explainFr": "« Nas » = Infirmière."
+      },
+      {
+        "id": "ha-k5b3-q5",
+        "type": "multiple-choice",
+        "question": "The nurse says \"Ku zauna, likita yana zuwa.\" What happens?",
+        "questionFr": "L'infirmière dit « Ku zauna, likita yana zuwa. » Que se passe-t-il ?",
+        "correctAnswer": "Sit, the doctor is coming",
+        "options": [
+          "Sit, the doctor is coming",
+          "Go home now",
+          "Pay first",
+          "The doctor is gone"
+        ],
+        "correctAnswerFr": "Asseyez-vous, le médecin arrive",
+        "optionsFr": [
+          "Asseyez-vous, le médecin arrive",
+          "Rentrez maintenant",
+          "Payez d'abord",
+          "Le médecin est parti"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ku zauna, likita yana zuwa."
+        }
+      },
+      {
+        "id": "ha-k5b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Magani\" mean?",
+        "questionFr": "Que veut dire « Magani » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Hospital, clinic",
+          "Doctor",
+          "Twice a day",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Hôpital, dispensaire",
+          "Médecin",
+          "Deux fois par jour",
+          "Médicament"
+        ],
+        "explain": "\"Magani\" = Medicine.",
+        "explainFr": "« Magani » = Médicament."
+      },
+      {
+        "id": "ha-k5b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Sha\" mean?",
+        "questionFr": "Que veut dire « Sha » ?",
+        "correctAnswer": "Drink, take (medicine)",
+        "options": [
+          "Medicine",
+          "Nurse",
+          "Drink, take (medicine)",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Boire, prendre (un médicament)",
+        "optionsFr": [
+          "Médicament",
+          "Infirmière",
+          "Boire, prendre (un médicament)",
+          "Médecin"
+        ],
+        "explain": "\"Sha\" = drink; you \"drink\" medicine: sha magani.",
+        "explainFr": "« Sha » = boire ; on « boit » le médicament : sha magani."
+      },
+      {
+        "id": "ha-k5b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sau biyu a rana\" mean?",
+        "questionFr": "Que veut dire « Sau biyu a rana » ?",
+        "correctAnswer": "Twice a day",
+        "options": [
+          "Twice a day",
+          "Medicine",
+          "Hospital, clinic",
+          "Drink, take (medicine)"
+        ],
+        "correctAnswerFr": "Deux fois par jour",
+        "optionsFr": [
+          "Deux fois par jour",
+          "Médicament",
+          "Hôpital, dispensaire",
+          "Boire, prendre (un médicament)"
+        ],
+        "explain": "\"Sau\" = times, \"a rana\" = in a day.",
+        "explainFr": "« Sau » = fois, « a rana » = par jour."
+      },
+      {
+        "id": "ha-k5b3-q9",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Sha maganin nan sau biyu a rana.\" How often?",
+        "questionFr": "Le médecin : « Sha maganin nan sau biyu a rana. » Combien de fois ?",
+        "correctAnswer": "Twice a day",
+        "options": [
+          "Twice a day",
+          "Once a week",
+          "Never",
+          "Ten times a day"
+        ],
+        "correctAnswerFr": "Deux fois par jour",
+        "optionsFr": [
+          "Deux fois par jour",
+          "Une fois par semaine",
+          "Jamais",
+          "Dix fois par jour"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Sha maganin nan sau biyu a rana."
+        }
+      },
+      {
+        "id": "ha-k5b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drink, take (medicine)\" in Hausa?",
+        "questionFr": "Comment dit-on « Boire, prendre (un médicament) » en haoussa ?",
+        "correctAnswer": "Sha",
+        "options": [
+          "Sau biyu a rana",
+          "Sha",
+          "Nas",
+          "Asibiti"
+        ],
+        "explain": "\"Sha\" = drink; you \"drink\" medicine: sha magani.",
+        "explainFr": "« Sha » = boire ; on « boit » le médicament : sha magani."
+      },
+      {
+        "id": "ha-k5b3-q11",
+        "type": "type-answer",
+        "question": "Type \"Nurse\" in Hausa",
+        "questionFr": "Écris « Infirmière » en haoussa",
+        "correctAnswer": "Nas",
+        "explain": "\"Nas\" = Nurse.",
+        "explainFr": "« Nas » = Infirmière."
+      },
+      {
+        "id": "ha-k5b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Hausa?",
+        "questionFr": "Comment dit-on « Médicament » en haoussa ?",
+        "correctAnswer": "Magani",
+        "options": [
+          "Likita",
+          "Nas",
+          "Magani",
+          "Asibiti"
+        ],
+        "explain": "\"Magani\" = Medicine.",
+        "explainFr": "« Magani » = Médicament."
+      },
+      {
+        "id": "ha-k5b3-q13",
+        "type": "multiple-choice",
+        "question": "Amina brought things for the shop and says: \"Kuɗin magani naira arba'in ne.\" Pay with ₦10 notes.",
+        "questionFr": "Amina a livré la boutique et dit : « Kuɗin magani naira arba'in ne. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Pay ₦40 for the medicine.",
+        "explainFr": "Paie 40 ₦ pour le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Kuɗin magani naira arba'in ne.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k5b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Hausa?",
+        "questionFr": "Comment dit-on « Médecin » en haoussa ?",
+        "correctAnswer": "Likita",
+        "options": [
+          "Nas",
+          "Magani",
+          "Sha",
+          "Likita"
+        ],
+        "explain": "\"Likita\" = Doctor.",
+        "explainFr": "« Likita » = Médecin."
+      },
+      {
+        "id": "ha-k5b3-q15",
+        "type": "type-answer",
+        "question": "Type \"Doctor\" in Hausa",
+        "questionFr": "Écris « Médecin » en haoussa",
+        "correctAnswer": "Likita",
+        "explain": "\"Likita\" = Doctor.",
+        "explainFr": "« Likita » = Médecin."
+      },
+      {
+        "id": "ha-k5b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nurse\" in Hausa?",
+        "questionFr": "Comment dit-on « Infirmière » en haoussa ?",
+        "correctAnswer": "Nas",
+        "options": [
+          "Likita",
+          "Asibiti",
+          "Nas",
+          "Magani"
+        ],
+        "explain": "\"Nas\" = Nurse.",
+        "explainFr": "« Nas » = Infirmière."
+      },
+      {
+        "id": "ha-k5b3-q17",
+        "type": "type-answer",
+        "question": "Type \"medicine\" in Hausa.",
+        "questionFr": "Écris « médicament » en haoussa.",
+        "correctAnswer": "Magani"
+      },
+      {
+        "id": "ha-k5b3-q18",
+        "type": "type-answer",
+        "question": "Type \"Hospital, clinic\" in Hausa",
+        "questionFr": "Écris « Hôpital, dispensaire » en haoussa",
+        "correctAnswer": "Asibiti",
+        "explain": "\"Asibiti\" = Hospital, clinic.",
+        "explainFr": "« Asibiti » = Hôpital, dispensaire."
+      },
+      {
+        "id": "ha-k5b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital, clinic\" in Hausa?",
+        "questionFr": "Comment dit-on « Hôpital, dispensaire » en haoussa ?",
+        "correctAnswer": "Asibiti",
+        "options": [
+          "Asibiti",
+          "Sau biyu a rana",
+          "Likita",
+          "Nas"
+        ],
+        "explain": "\"Asibiti\" = Hospital, clinic.",
+        "explainFr": "« Asibiti » = Hôpital, dispensaire."
+      },
+      {
+        "id": "ha-k5b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twice a day\" in Hausa?",
+        "questionFr": "Comment dit-on « Deux fois par jour » en haoussa ?",
+        "correctAnswer": "Sau biyu a rana",
+        "options": [
+          "Sha",
+          "Sau biyu a rana",
+          "Asibiti",
+          "Nas"
+        ],
+        "explain": "\"Sau\" = times, \"a rana\" = in a day.",
+        "explainFr": "« Sau » = fois, « a rana » = par jour."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5b-4",
+    "stageId": "hausa-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Lafiya: staying well",
+    "titleFr": "Lafiya : rester en bonne santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5b4-q1",
+        "type": "multiple-choice",
+        "question": "Malam Garba visits sick Musa: \"Allah ya ƙara sauƙi.\" What does Musa answer?",
+        "questionFr": "Malam Garba rend visite à Musa malade : « Allah ya ƙara sauƙi. » Que répond Musa ?",
+        "correctAnswer": "Amin",
+        "options": [
+          "Amin",
+          "A'a",
+          "Babu",
+          "Ya ƙare"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Allah ya ƙara sauƙi.",
+          "reply": "Amin!"
+        }
+      },
+      {
+        "id": "ha-k5b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Lafiya\" mean?",
+        "questionFr": "Que veut dire « Lafiya » ?",
+        "correctAnswer": "Health",
+        "options": [
+          "Wash",
+          "Health is the mother of the body",
+          "Health",
+          "Cleanliness"
+        ],
+        "correctAnswerFr": "Santé",
+        "optionsFr": [
+          "Laver",
+          "La santé est la mère du corps",
+          "Santé",
+          "Propreté"
+        ],
+        "explain": "\"Lafiya\" = Health.",
+        "explainFr": "« Lafiya » = Santé."
+      },
+      {
+        "id": "ha-k5b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Allah ya ƙara sauƙi\" mean?",
+        "questionFr": "Que veut dire « Allah ya ƙara sauƙi » ?",
+        "correctAnswer": "Get well soon",
+        "options": [
+          "Health is the mother of the body",
+          "Wash",
+          "Get well soon",
+          "Health"
+        ],
+        "correctAnswerFr": "Prompt rétablissement",
+        "optionsFr": [
+          "La santé est la mère du corps",
+          "Laver",
+          "Prompt rétablissement",
+          "Santé"
+        ],
+        "explain": "\"Allah ya ƙara sauƙi\" = may God add relief: said to someone who is ill.",
+        "explainFr": "« Allah ya ƙara sauƙi » = que Dieu ajoute du soulagement : on le dit à un malade."
+      },
+      {
+        "id": "ha-k5b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Amin\" mean?",
+        "questionFr": "Que veut dire « Amin » ?",
+        "correctAnswer": "Amen",
+        "options": [
+          "Amen",
+          "Wash",
+          "Health",
+          "Cleanliness"
+        ],
+        "correctAnswerFr": "Amen",
+        "optionsFr": [
+          "Amen",
+          "Laver",
+          "Santé",
+          "Propreté"
+        ],
+        "explain": "\"Amin\" = Amen.",
+        "explainFr": "« Amin » = Amen."
+      },
+      {
+        "id": "ha-k5b4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Lafiya uwar jiki\" teach?",
+        "questionFr": "Que nous apprend « Lafiya uwar jiki » ?",
+        "correctAnswer": "Health comes first",
+        "options": [
+          "Health comes first",
+          "Money is everything",
+          "Eat a lot",
+          "Sleep late"
+        ],
+        "correctAnswerFr": "La santé passe avant tout",
+        "optionsFr": [
+          "La santé passe avant tout",
+          "L'argent est tout",
+          "Mange beaucoup",
+          "Couche-toi tard"
+        ]
+      },
+      {
+        "id": "ha-k5b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lafiya uwar jiki\" mean?",
+        "questionFr": "Que veut dire « Lafiya uwar jiki » ?",
+        "correctAnswer": "Health is the mother of the body",
+        "options": [
+          "Cleanliness",
+          "Wash",
+          "Health is the mother of the body",
+          "Health"
+        ],
+        "correctAnswerFr": "La santé est la mère du corps",
+        "optionsFr": [
+          "Propreté",
+          "Laver",
+          "La santé est la mère du corps",
+          "Santé"
+        ],
+        "explain": "\"Lafiya uwar jiki\" = health is the mother of the body: a favourite Hausa saying.",
+        "explainFr": "« Lafiya uwar jiki » = la santé est la mère du corps : un dicton haoussa aimé."
+      },
+      {
+        "id": "ha-k5b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Wanke\" mean?",
+        "questionFr": "Que veut dire « Wanke » ?",
+        "correctAnswer": "Wash",
+        "options": [
+          "Cleanliness",
+          "Amen",
+          "Wash",
+          "Health"
+        ],
+        "correctAnswerFr": "Laver",
+        "optionsFr": [
+          "Propreté",
+          "Amen",
+          "Laver",
+          "Santé"
+        ],
+        "explain": "\"Wanke\" = Wash.",
+        "explainFr": "« Wanke » = Laver."
+      },
+      {
+        "id": "ha-k5b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tsabta\" mean?",
+        "questionFr": "Que veut dire « Tsabta » ?",
+        "correctAnswer": "Cleanliness",
+        "options": [
+          "Cleanliness",
+          "Health",
+          "Amen",
+          "Get well soon"
+        ],
+        "correctAnswerFr": "Propreté",
+        "optionsFr": [
+          "Propreté",
+          "Santé",
+          "Amen",
+          "Prompt rétablissement"
+        ],
+        "explain": "\"Tsabta\" = Cleanliness.",
+        "explainFr": "« Tsabta » = Propreté."
+      },
+      {
+        "id": "ha-k5b4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Wanke hannunka kafin ka ci abinci.\"",
+        "questionFr": "Fais ce que dit Amina : « Wanke hannunka kafin ka ci abinci. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Kafin ka ci abinci\" = before you eat. Wash your hands!",
+        "explainFr": "« Kafin ka ci abinci » = avant de manger. Lave-toi les mains !",
+        "act": {
+          "scene": "body",
+          "line": "Wanke hannunka kafin ka ci abinci.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k5b4-q10",
+        "type": "type-answer",
+        "question": "Type \"Health is the mother of the body\" in Hausa",
+        "questionFr": "Écris « La santé est la mère du corps » en haoussa",
+        "correctAnswer": "Lafiya uwar jiki",
+        "explain": "\"Lafiya uwar jiki\" = health is the mother of the body: a favourite Hausa saying.",
+        "explainFr": "« Lafiya uwar jiki » = la santé est la mère du corps : un dicton haoussa aimé."
+      },
+      {
+        "id": "ha-k5b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health is the mother of the body\" in Hausa?",
+        "questionFr": "Comment dit-on « La santé est la mère du corps » en haoussa ?",
+        "correctAnswer": "Lafiya uwar jiki",
+        "options": [
+          "Lafiya uwar jiki",
+          "Allah ya ƙara sauƙi",
+          "Tsabta",
+          "Wanke"
+        ],
+        "explain": "\"Lafiya uwar jiki\" = health is the mother of the body: a favourite Hausa saying.",
+        "explainFr": "« Lafiya uwar jiki » = la santé est la mère du corps : un dicton haoussa aimé."
+      },
+      {
+        "id": "ha-k5b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash\" in Hausa?",
+        "questionFr": "Comment dit-on « Laver » en haoussa ?",
+        "correctAnswer": "Wanke",
+        "options": [
+          "Amin",
+          "Allah ya ƙara sauƙi",
+          "Tsabta",
+          "Wanke"
+        ],
+        "explain": "\"Wanke\" = Wash.",
+        "explainFr": "« Wanke » = Laver."
+      },
+      {
+        "id": "ha-k5b4-q13",
+        "type": "multiple-choice",
+        "question": "Keeping clean is called...",
+        "questionFr": "Être propre se dit...",
+        "correctAnswer": "Tsabta",
+        "options": [
+          "Tsabta",
+          "Zafi",
+          "Tsada",
+          "Nauyi"
+        ]
+      },
+      {
+        "id": "ha-k5b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cleanliness\" in Hausa?",
+        "questionFr": "Comment dit-on « Propreté » en haoussa ?",
+        "correctAnswer": "Tsabta",
+        "options": [
+          "Lafiya uwar jiki",
+          "Lafiya",
+          "Amin",
+          "Tsabta"
+        ],
+        "explain": "\"Tsabta\" = Cleanliness.",
+        "explainFr": "« Tsabta » = Propreté."
+      },
+      {
+        "id": "ha-k5b4-q15",
+        "type": "type-answer",
+        "question": "Type \"Amen\" in Hausa",
+        "questionFr": "Écris « Amen » en haoussa",
+        "correctAnswer": "Amin",
+        "explain": "\"Amin\" = Amen.",
+        "explainFr": "« Amin » = Amen."
+      },
+      {
+        "id": "ha-k5b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get well soon\" in Hausa?",
+        "questionFr": "Comment dit-on « Prompt rétablissement » en haoussa ?",
+        "correctAnswer": "Allah ya ƙara sauƙi",
+        "options": [
+          "Amin",
+          "Lafiya",
+          "Allah ya ƙara sauƙi",
+          "Tsabta"
+        ],
+        "explain": "\"Allah ya ƙara sauƙi\" = may God add relief: said to someone who is ill.",
+        "explainFr": "« Allah ya ƙara sauƙi » = que Dieu ajoute du soulagement : on le dit à un malade."
+      },
+      {
+        "id": "ha-k5b4-q17",
+        "type": "multiple-choice",
+        "question": "Amina is well again: \"Na warke!\" What do you say?",
+        "questionFr": "Amina est guérie : « Na warke ! » Que dis-tu ?",
+        "correctAnswer": "Alhamdulillahi!",
+        "options": [
+          "Alhamdulillahi!",
+          "Yaya ciniki?",
+          "Yi haƙuri!",
+          "Sai an jima!"
+        ],
+        "explain": "\"Alhamdulillahi\" = praise be to God: said for good news.",
+        "explainFr": "« Alhamdulillahi » = louange à Dieu : pour une bonne nouvelle.",
+        "talk": {
+          "who": "ada",
+          "line": "Na warke!",
+          "wave": true,
+          "reply": "Na gode!"
+        }
+      },
+      {
+        "id": "ha-k5b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health\" in Hausa?",
+        "questionFr": "Comment dit-on « Santé » en haoussa ?",
+        "correctAnswer": "Lafiya",
+        "options": [
+          "Lafiya",
+          "Lafiya uwar jiki",
+          "Allah ya ƙara sauƙi",
+          "Amin"
+        ],
+        "explain": "\"Lafiya\" = Health.",
+        "explainFr": "« Lafiya » = Santé."
+      },
+      {
+        "id": "ha-k5b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Amen\" in Hausa?",
+        "questionFr": "Comment dit-on « Amen » en haoussa ?",
+        "correctAnswer": "Amin",
+        "options": [
+          "Lafiya",
+          "Lafiya uwar jiki",
+          "Tsabta",
+          "Amin"
+        ],
+        "explain": "\"Amin\" = Amen.",
+        "explainFr": "« Amin » = Amen."
+      },
+      {
+        "id": "ha-k5b4-q20",
+        "type": "type-answer",
+        "question": "Type \"Health\" in Hausa",
+        "questionFr": "Écris « Santé » en haoussa",
+        "correctAnswer": "Lafiya",
+        "explain": "\"Lafiya\" = Health.",
+        "explainFr": "« Lafiya » = Santé."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5b-5",
+    "stageId": "hausa-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the health chest",
+    "titleFr": "Révision : le coffre de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Maƙogwaro\" mean?",
+        "questionFr": "Que veut dire « Maƙogwaro » ?",
+        "correctAnswer": "Throat",
+        "options": [
+          "Where does it hurt?",
+          "Stomach ache",
+          "Headache",
+          "Throat"
+        ],
+        "correctAnswerFr": "Gorge",
+        "optionsFr": [
+          "Où as-tu mal ?",
+          "Mal de ventre",
+          "Mal de tête",
+          "Gorge"
+        ],
+        "explain": "\"Maƙogwaro\" = Throat.",
+        "explainFr": "« Maƙogwaro » = Gorge."
+      },
+      {
+        "id": "ha-k5b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest\" in Hausa?",
+        "questionFr": "Comment dit-on « Se reposer » en haoussa ?",
+        "correctAnswer": "Huta",
+        "options": [
+          "Sauro",
+          "Na warke",
+          "Huta",
+          "Rashin lafiya"
+        ],
+        "explain": "\"Huta\" = Rest.",
+        "explainFr": "« Huta » = Se reposer."
+      },
+      {
+        "id": "ha-k5b5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Hausa?",
+        "questionFr": "Comment dit-on « Médecin » en haoussa ?",
+        "correctAnswer": "Likita",
+        "options": [
+          "Nas",
+          "Magani",
+          "Sha",
+          "Likita"
+        ],
+        "explain": "\"Likita\" = Doctor.",
+        "explainFr": "« Likita » = Médecin."
+      },
+      {
+        "id": "ha-k5b5-q4",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Take Musa to the clinic: it is on the right.",
+        "explainFr": "Emmène Musa au dispensaire : c'est à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Asibiti yana dama."
+        }
+      },
+      {
+        "id": "ha-k5b5-q5",
+        "type": "type-answer",
+        "question": "Type \"I'm well again\" in Hausa",
+        "questionFr": "Écris « Je suis guéri » en haoussa",
+        "correctAnswer": "Na warke",
+        "explain": "\"Na warke\" = I'm well again.",
+        "explainFr": "« Na warke » = Je suis guéri."
+      },
+      {
+        "id": "ha-k5b5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mosquito\" in Hausa?",
+        "questionFr": "Comment dit-on « Moustique » en haoussa ?",
+        "correctAnswer": "Sauro",
+        "options": [
+          "Na warke",
+          "Sauro",
+          "Rashin lafiya",
+          "Zazzaɓi"
+        ],
+        "explain": "\"Sauro\" = Mosquito.",
+        "explainFr": "« Sauro » = Moustique."
+      },
+      {
+        "id": "ha-k5b5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tooth\" in Hausa?",
+        "questionFr": "Comment dit-on « Dent » en haoussa ?",
+        "correctAnswer": "Haƙori",
+        "options": [
+          "Ciwo",
+          "Ciwon kai",
+          "Haƙori",
+          "Ina yake ciwo?"
+        ],
+        "explain": "\"Haƙori\" = Tooth.",
+        "explainFr": "« Haƙori » = Dent."
+      },
+      {
+        "id": "ha-k5b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Wanke\" mean?",
+        "questionFr": "Que veut dire « Wanke » ?",
+        "correctAnswer": "Wash",
+        "options": [
+          "Cleanliness",
+          "Amen",
+          "Wash",
+          "Health"
+        ],
+        "correctAnswerFr": "Laver",
+        "optionsFr": [
+          "Propreté",
+          "Amen",
+          "Laver",
+          "Santé"
+        ],
+        "explain": "\"Wanke\" = Wash.",
+        "explainFr": "« Wanke » = Laver."
+      },
+      {
+        "id": "ha-k5b5-q9",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Wanke hannunka kafin ka ci abinci.\"",
+        "questionFr": "Fais ce que dit Amina : « Wanke hannunka kafin ka ci abinci. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Kafin ka ci abinci\" = before you eat. Wash your hands!",
+        "explainFr": "« Kafin ka ci abinci » = avant de manger. Lave-toi les mains !",
+        "act": {
+          "scene": "body",
+          "line": "Wanke hannunka kafin ka ci abinci.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k5b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Sau biyu a rana\" mean?",
+        "questionFr": "Que veut dire « Sau biyu a rana » ?",
+        "correctAnswer": "Twice a day",
+        "options": [
+          "Twice a day",
+          "Medicine",
+          "Hospital, clinic",
+          "Drink, take (medicine)"
+        ],
+        "correctAnswerFr": "Deux fois par jour",
+        "optionsFr": [
+          "Deux fois par jour",
+          "Médicament",
+          "Hôpital, dispensaire",
+          "Boire, prendre (un médicament)"
+        ],
+        "explain": "\"Sau\" = times, \"a rana\" = in a day.",
+        "explainFr": "« Sau » = fois, « a rana » = par jour."
+      },
+      {
+        "id": "ha-k5b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Allah ya ƙara sauƙi\" mean?",
+        "questionFr": "Que veut dire « Allah ya ƙara sauƙi » ?",
+        "correctAnswer": "Get well soon",
+        "options": [
+          "Health is the mother of the body",
+          "Wash",
+          "Get well soon",
+          "Health"
+        ],
+        "correctAnswerFr": "Prompt rétablissement",
+        "optionsFr": [
+          "La santé est la mère du corps",
+          "Laver",
+          "Prompt rétablissement",
+          "Santé"
+        ],
+        "explain": "\"Allah ya ƙara sauƙi\" = may God add relief: said to someone who is ill.",
+        "explainFr": "« Allah ya ƙara sauƙi » = que Dieu ajoute du soulagement : on le dit à un malade."
+      },
+      {
+        "id": "ha-k5b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Tsabta\" mean?",
+        "questionFr": "Que veut dire « Tsabta » ?",
+        "correctAnswer": "Cleanliness",
+        "options": [
+          "Cleanliness",
+          "Health",
+          "Amen",
+          "Get well soon"
+        ],
+        "correctAnswerFr": "Propreté",
+        "optionsFr": [
+          "Propreté",
+          "Santé",
+          "Amen",
+          "Prompt rétablissement"
+        ],
+        "explain": "\"Tsabta\" = Cleanliness.",
+        "explainFr": "« Tsabta » = Propreté."
+      },
+      {
+        "id": "ha-k5b5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Kanka yana ciwo? Taɓa shi.\"",
+        "questionFr": "Fais ce que dit Amina : « Kanka yana ciwo? Taɓa shi. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Kaina yana ciwo\" = my head hurts.",
+        "explainFr": "« Kaina yana ciwo » = j'ai mal à la tête.",
+        "act": {
+          "scene": "body",
+          "line": "Kanka yana ciwo? Taɓa shi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k5b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where does it hurt?\" in Hausa?",
+        "questionFr": "Comment dit-on « Où as-tu mal ? » en haoussa ?",
+        "correctAnswer": "Ina yake ciwo?",
+        "options": [
+          "Ina yake ciwo?",
+          "Haƙori",
+          "Ciwo",
+          "Ciwon kai"
+        ],
+        "explain": "\"Ina yake ciwo?\" = Where does it hurt?",
+        "explainFr": "« Ina yake ciwo? » = Où as-tu mal ?"
+      },
+      {
+        "id": "ha-k5b5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Nas\" mean?",
+        "questionFr": "Que veut dire « Nas » ?",
+        "correctAnswer": "Nurse",
+        "options": [
+          "Doctor",
+          "Drink, take (medicine)",
+          "Nurse",
+          "Hospital, clinic"
+        ],
+        "correctAnswerFr": "Infirmière",
+        "optionsFr": [
+          "Médecin",
+          "Boire, prendre (un médicament)",
+          "Infirmière",
+          "Hôpital, dispensaire"
+        ],
+        "explain": "\"Nas\" = Nurse.",
+        "explainFr": "« Nas » = Infirmière."
+      },
+      {
+        "id": "ha-k5b5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Taɓa kanka: yana da zafi?\"",
+        "questionFr": "Fais ce que dit Amina : « Taɓa kanka: yana da zafi? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot head can mean zazzaɓi (fever).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Une tête chaude peut vouloir dire zazzaɓi (fièvre).",
+        "act": {
+          "scene": "body",
+          "line": "Taɓa kanka: yana da zafi?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k5b5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ciwon kai\" mean?",
+        "questionFr": "Que veut dire « Ciwon kai » ?",
+        "correctAnswer": "Headache",
+        "options": [
+          "Where does it hurt?",
+          "Stomach ache",
+          "Tooth",
+          "Headache"
+        ],
+        "correctAnswerFr": "Mal de tête",
+        "optionsFr": [
+          "Où as-tu mal ?",
+          "Mal de ventre",
+          "Dent",
+          "Mal de tête"
+        ],
+        "explain": "\"Ciwon kai\" = pain of the head.",
+        "explainFr": "« Ciwon kai » = douleur de la tête."
+      },
+      {
+        "id": "ha-k5b5-q18",
+        "type": "type-answer",
+        "question": "Type \"Health is the mother of the body\" in Hausa",
+        "questionFr": "Écris « La santé est la mère du corps » en haoussa",
+        "correctAnswer": "Lafiya uwar jiki",
+        "explain": "\"Lafiya uwar jiki\" = health is the mother of the body: a favourite Hausa saying.",
+        "explainFr": "« Lafiya uwar jiki » = la santé est la mère du corps : un dicton haoussa aimé."
+      },
+      {
+        "id": "ha-k5b5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Sauro\" mean?",
+        "questionFr": "Que veut dire « Sauro » ?",
+        "correctAnswer": "Mosquito",
+        "options": [
+          "Mosquito",
+          "Rest",
+          "I'm not well",
+          "Illness"
+        ],
+        "correctAnswerFr": "Moustique",
+        "optionsFr": [
+          "Moustique",
+          "Se reposer",
+          "Je ne vais pas bien",
+          "Maladie"
+        ],
+        "explain": "\"Sauro\" = Mosquito.",
+        "explainFr": "« Sauro » = Moustique."
+      },
+      {
+        "id": "ha-k5b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Magani\" mean?",
+        "questionFr": "Que veut dire « Magani » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Hospital, clinic",
+          "Doctor",
+          "Twice a day",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Hôpital, dispensaire",
+          "Médecin",
+          "Deux fois par jour",
+          "Médicament"
+        ],
+        "explain": "\"Magani\" = Medicine.",
+        "explainFr": "« Magani » = Médicament."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5b-6",
+    "stageId": "hausa-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ranar rashin lafiya: a sick day",
+    "titleFr": "Ranar rashin lafiya : un jour de maladie",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5b6-q1",
+        "type": "multiple-choice",
+        "question": "Morning. Amina: \"Ba ni da lafiya, kaina yana ciwo.\" What is wrong?",
+        "questionFr": "Le matin. Amina : « Ba ni da lafiya, kaina yana ciwo. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "She has a headache",
+        "options": [
+          "She has a headache",
+          "She is hungry",
+          "She lost her bag",
+          "She is late"
+        ],
+        "correctAnswerFr": "Elle a mal à la tête",
+        "optionsFr": [
+          "Elle a mal à la tête",
+          "Elle a faim",
+          "Elle a perdu son sac",
+          "Elle est en retard"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ba ni da lafiya, kaina yana ciwo.",
+          "reply": "Na gode."
+        }
+      },
+      {
+        "id": "ha-k5b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm well again\" in Hausa?",
+        "questionFr": "Comment dit-on « Je suis guéri » en haoussa ?",
+        "correctAnswer": "Na warke",
+        "options": [
+          "Huta",
+          "Zazzaɓi",
+          "Rashin lafiya",
+          "Na warke"
+        ],
+        "explain": "\"Na warke\" = I'm well again.",
+        "explainFr": "« Na warke » = Je suis guéri."
+      },
+      {
+        "id": "ha-k5b6-q3",
+        "type": "type-answer",
+        "question": "Type \"Nurse\" in Hausa",
+        "questionFr": "Écris « Infirmière » en haoussa",
+        "correctAnswer": "Nas",
+        "explain": "\"Nas\" = Nurse.",
+        "explainFr": "« Nas » = Infirmière."
+      },
+      {
+        "id": "ha-k5b6-q4",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Go straight to the clinic.",
+        "explainFr": "Va tout droit au dispensaire.",
+        "place": {
+          "kind": "road",
+          "line": "Mu je asibiti. Ka wuce gaba."
+        }
+      },
+      {
+        "id": "ha-k5b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash\" in Hausa?",
+        "questionFr": "Comment dit-on « Laver » en haoussa ?",
+        "correctAnswer": "Wanke",
+        "options": [
+          "Amin",
+          "Allah ya ƙara sauƙi",
+          "Tsabta",
+          "Wanke"
+        ],
+        "explain": "\"Wanke\" = Wash.",
+        "explainFr": "« Wanke » = Laver."
+      },
+      {
+        "id": "ha-k5b6-q6",
+        "type": "type-answer",
+        "question": "Type \"Hospital, clinic\" in Hausa",
+        "questionFr": "Écris « Hôpital, dispensaire » en haoussa",
+        "correctAnswer": "Asibiti",
+        "explain": "\"Asibiti\" = Hospital, clinic.",
+        "explainFr": "« Asibiti » = Hôpital, dispensaire."
+      },
+      {
+        "id": "ha-k5b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Taɓa kanka, ɗana.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Taɓa kanka, ɗana. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "The doctor checks: touch your head.",
+        "explainFr": "Le médecin vérifie : touche ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Taɓa kanka, ɗana.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k5b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Hausa?",
+        "questionFr": "Comment dit-on « Médicament » en haoussa ?",
+        "correctAnswer": "Magani",
+        "options": [
+          "Likita",
+          "Nas",
+          "Magani",
+          "Asibiti"
+        ],
+        "explain": "\"Magani\" = Medicine.",
+        "explainFr": "« Magani » = Médicament."
+      },
+      {
+        "id": "ha-k5b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Illness\" in Hausa?",
+        "questionFr": "Comment dit-on « Maladie » en haoussa ?",
+        "correctAnswer": "Rashin lafiya",
+        "options": [
+          "Na warke",
+          "Huta",
+          "Sauro",
+          "Rashin lafiya"
+        ],
+        "explain": "\"Rashin lafiya\" = lack of health.",
+        "explainFr": "« Rashin lafiya » = manque de santé."
+      },
+      {
+        "id": "ha-k5b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Buɗe bakinka.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Buɗe bakinka. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Buɗe bakinka\" = open your mouth.",
+        "explainFr": "« Buɗe bakinka » = ouvre la bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Buɗe bakinka.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k5b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Throat\" in Hausa?",
+        "questionFr": "Comment dit-on « Gorge » en haoussa ?",
+        "correctAnswer": "Maƙogwaro",
+        "options": [
+          "Ciwon ciki",
+          "Maƙogwaro",
+          "Ina yake ciwo?",
+          "Haƙori"
+        ],
+        "explain": "\"Maƙogwaro\" = Throat.",
+        "explainFr": "« Maƙogwaro » = Gorge."
+      },
+      {
+        "id": "ha-k5b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Magani\" mean?",
+        "questionFr": "Que veut dire « Magani » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Hospital, clinic",
+          "Doctor",
+          "Twice a day",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Hôpital, dispensaire",
+          "Médecin",
+          "Deux fois par jour",
+          "Médicament"
+        ],
+        "explain": "\"Magani\" = Medicine.",
+        "explainFr": "« Magani » = Médicament."
+      },
+      {
+        "id": "ha-k5b6-q13",
+        "type": "multiple-choice",
+        "question": "Amina brought things for the shop and says: \"Magani naira talatin ne.\" Pay with ₦10 notes.",
+        "questionFr": "Amina a livré la boutique et dit : « Magani naira talatin ne. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Magani naira talatin ne.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k5b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Lafiya uwar jiki\" teach?",
+        "questionFr": "Que nous apprend « Lafiya uwar jiki » ?",
+        "correctAnswer": "Health comes first",
+        "options": [
+          "Health comes first",
+          "Money is everything",
+          "Eat a lot",
+          "Sleep late"
+        ],
+        "correctAnswerFr": "La santé passe avant tout",
+        "optionsFr": [
+          "La santé passe avant tout",
+          "L'argent est tout",
+          "Mange beaucoup",
+          "Couche-toi tard"
+        ]
+      },
+      {
+        "id": "ha-k5b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Zazzaɓi\" mean?",
+        "questionFr": "Que veut dire « Zazzaɓi » ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "Rest",
+          "I'm not well",
+          "Fever",
+          "Illness"
+        ],
+        "correctAnswerFr": "Fièvre",
+        "optionsFr": [
+          "Se reposer",
+          "Je ne vais pas bien",
+          "Fièvre",
+          "Maladie"
+        ],
+        "explain": "\"Zazzaɓi\" = Fever.",
+        "explainFr": "« Zazzaɓi » = Fièvre."
+      },
+      {
+        "id": "ha-k5b6-q16",
+        "type": "multiple-choice",
+        "question": "The doctor says \"Je ki huta.\" What should Amina do?",
+        "questionFr": "Le médecin dit « Je ki huta. » Que doit faire Amina ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Dance",
+          "Go to the market",
+          "Cook"
+        ],
+        "correctAnswerFr": "Se reposer",
+        "optionsFr": [
+          "Se reposer",
+          "Danser",
+          "Aller au marché",
+          "Cuisiner"
+        ],
+        "explain": "\"Je ki huta\" = go and rest (to a girl: ki).",
+        "explainFr": "« Je ki huta » = va te reposer (à une fille : ki)."
+      },
+      {
+        "id": "ha-k5b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Lafiya\" mean?",
+        "questionFr": "Que veut dire « Lafiya » ?",
+        "correctAnswer": "Health",
+        "options": [
+          "Wash",
+          "Health is the mother of the body",
+          "Health",
+          "Cleanliness"
+        ],
+        "correctAnswerFr": "Santé",
+        "optionsFr": [
+          "Laver",
+          "La santé est la mère du corps",
+          "Santé",
+          "Propreté"
+        ],
+        "explain": "\"Lafiya\" = Health.",
+        "explainFr": "« Lafiya » = Santé."
+      },
+      {
+        "id": "ha-k5b6-q18",
+        "type": "multiple-choice",
+        "question": "Your tooth hurts. What do you say?",
+        "questionFr": "Ta dent te fait mal. Que dis-tu ?",
+        "correctAnswer": "Haƙorina yana ciwo",
+        "options": [
+          "Haƙorina yana ciwo",
+          "Ƙafata tana ciwo",
+          "Ina jin yunwa",
+          "Na gaji"
+        ]
+      },
+      {
+        "id": "ha-k5b6-q19",
+        "type": "multiple-choice",
+        "question": "Evening: Amina feels better. What does she say?",
+        "questionFr": "Le soir : Amina va mieux. Que dit-elle ?",
+        "correctAnswer": "Na warke!",
+        "options": [
+          "Na warke!",
+          "Ba ni da lafiya!",
+          "Kaina yana ciwo!",
+          "Ina jin yunwa!"
+        ]
+      },
+      {
+        "id": "ha-k5b6-q20",
+        "type": "multiple-choice",
+        "question": "Keeping clean is called...",
+        "questionFr": "Être propre se dit...",
+        "correctAnswer": "Tsabta",
+        "options": [
+          "Tsabta",
+          "Zafi",
+          "Tsada",
+          "Nauyi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ha-k5b-7",
+    "stageId": "hausa-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Jarrabawar lafiya: the health test",
+    "titleFr": "Jarrabawar lafiya : l'épreuve de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5b7-q1",
+        "type": "multiple-choice",
+        "question": "The health test. The nurse asks \"Ina yake ciwo?\" Your belly hurts.",
+        "questionFr": "L'épreuve. L'infirmière demande « Ina yake ciwo ? » Tu as mal au ventre.",
+        "correctAnswer": "Cikina yana ciwo",
+        "options": [
+          "Cikina yana ciwo",
+          "Kaina yana ciwo",
+          "Ƙafata tana ciwo",
+          "Ina jin yunwa"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ina yake ciwo?",
+          "reply": "Sannu!"
+        }
+      },
+      {
+        "id": "ha-k5b7-m1",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Taɓa kanka, ɗana.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Taɓa kanka, ɗana. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "The doctor checks: touch your head.",
+        "explainFr": "Le médecin vérifie : touche ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Taɓa kanka, ɗana.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k5b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tooth\" in Hausa?",
+        "questionFr": "Comment dit-on « Dent » en haoussa ?",
+        "correctAnswer": "Haƙori",
+        "options": [
+          "Ciwo",
+          "Ciwon kai",
+          "Haƙori",
+          "Ina yake ciwo?"
+        ],
+        "explain": "\"Haƙori\" = Tooth.",
+        "explainFr": "« Haƙori » = Dent."
+      },
+      {
+        "id": "ha-k5b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health\" in Hausa?",
+        "questionFr": "Comment dit-on « Santé » en haoussa ?",
+        "correctAnswer": "Lafiya",
+        "options": [
+          "Lafiya",
+          "Lafiya uwar jiki",
+          "Allah ya ƙara sauƙi",
+          "Amin"
+        ],
+        "explain": "\"Lafiya\" = Health.",
+        "explainFr": "« Lafiya » = Santé."
+      },
+      {
+        "id": "ha-k5b7-m4",
+        "type": "multiple-choice",
+        "question": "Amina brought things for the shop and says: \"Magani naira talatin ne.\" Pay with ₦10 notes.",
+        "questionFr": "Amina a livré la boutique et dit : « Magani naira talatin ne. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Magani naira talatin ne.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k5b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Lafiya\" mean?",
+        "questionFr": "Que veut dire « Lafiya » ?",
+        "correctAnswer": "Health",
+        "options": [
+          "Wash",
+          "Health is the mother of the body",
+          "Health",
+          "Cleanliness"
+        ],
+        "correctAnswerFr": "Santé",
+        "optionsFr": [
+          "Laver",
+          "La santé est la mère du corps",
+          "Santé",
+          "Propreté"
+        ],
+        "explain": "\"Lafiya\" = Health.",
+        "explainFr": "« Lafiya » = Santé."
+      },
+      {
+        "id": "ha-k5b7-m6",
+        "type": "type-answer",
+        "question": "Type \"Nurse\" in Hausa",
+        "questionFr": "Écris « Infirmière » en haoussa",
+        "correctAnswer": "Nas",
+        "explain": "\"Nas\" = Nurse.",
+        "explainFr": "« Nas » = Infirmière."
+      },
+      {
+        "id": "ha-k5b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Zazzaɓi\" mean?",
+        "questionFr": "Que veut dire « Zazzaɓi » ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "Rest",
+          "I'm not well",
+          "Fever",
+          "Illness"
+        ],
+        "correctAnswerFr": "Fièvre",
+        "optionsFr": [
+          "Se reposer",
+          "Je ne vais pas bien",
+          "Fièvre",
+          "Maladie"
+        ],
+        "explain": "\"Zazzaɓi\" = Fever.",
+        "explainFr": "« Zazzaɓi » = Fièvre."
+      },
+      {
+        "id": "ha-k5b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Hausa?",
+        "questionFr": "Comment dit-on « Médecin » en haoussa ?",
+        "correctAnswer": "Likita",
+        "options": [
+          "Nas",
+          "Magani",
+          "Sha",
+          "Likita"
+        ],
+        "explain": "\"Likita\" = Doctor.",
+        "explainFr": "« Likita » = Médecin."
+      },
+      {
+        "id": "ha-k5b7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Allah ya ƙara sauƙi\" mean?",
+        "questionFr": "Que veut dire « Allah ya ƙara sauƙi » ?",
+        "correctAnswer": "Get well soon",
+        "options": [
+          "Health is the mother of the body",
+          "Wash",
+          "Get well soon",
+          "Health"
+        ],
+        "correctAnswerFr": "Prompt rétablissement",
+        "optionsFr": [
+          "La santé est la mère du corps",
+          "Laver",
+          "Prompt rétablissement",
+          "Santé"
+        ],
+        "explain": "\"Allah ya ƙara sauƙi\" = may God add relief: said to someone who is ill.",
+        "explainFr": "« Allah ya ƙara sauƙi » = que Dieu ajoute du soulagement : on le dit à un malade."
+      },
+      {
+        "id": "ha-k5b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Amen\" in Hausa?",
+        "questionFr": "Comment dit-on « Amen » en haoussa ?",
+        "correctAnswer": "Amin",
+        "options": [
+          "Lafiya",
+          "Lafiya uwar jiki",
+          "Tsabta",
+          "Amin"
+        ],
+        "explain": "\"Amin\" = Amen.",
+        "explainFr": "« Amin » = Amen."
+      },
+      {
+        "id": "ha-k5b7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Ba ni da lafiya\" mean?",
+        "questionFr": "Que veut dire « Ba ni da lafiya » ?",
+        "correctAnswer": "I'm not well",
+        "options": [
+          "Mosquito",
+          "I'm well again",
+          "Fever",
+          "I'm not well"
+        ],
+        "correctAnswerFr": "Je ne vais pas bien",
+        "optionsFr": [
+          "Moustique",
+          "Je suis guéri",
+          "Fièvre",
+          "Je ne vais pas bien"
+        ],
+        "explain": "\"Ba ni da lafiya\" = I do not have health.",
+        "explainFr": "« Ba ni da lafiya » = je n'ai pas la santé."
+      },
+      {
+        "id": "ha-k5b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Magani\" mean?",
+        "questionFr": "Que veut dire « Magani » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Hospital, clinic",
+          "Doctor",
+          "Twice a day",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Hôpital, dispensaire",
+          "Médecin",
+          "Deux fois par jour",
+          "Médicament"
+        ],
+        "explain": "\"Magani\" = Medicine.",
+        "explainFr": "« Magani » = Médicament."
+      },
+      {
+        "id": "ha-k5b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where does it hurt?\" in Hausa?",
+        "questionFr": "Comment dit-on « Où as-tu mal ? » en haoussa ?",
+        "correctAnswer": "Ina yake ciwo?",
+        "options": [
+          "Ina yake ciwo?",
+          "Haƙori",
+          "Ciwo",
+          "Ciwon kai"
+        ],
+        "explain": "\"Ina yake ciwo?\" = Where does it hurt?",
+        "explainFr": "« Ina yake ciwo? » = Où as-tu mal ?"
+      },
+      {
+        "id": "ha-k5b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain, sickness\" in Hausa?",
+        "questionFr": "Comment dit-on « Douleur, mal » en haoussa ?",
+        "correctAnswer": "Ciwo",
+        "options": [
+          "Ciwo",
+          "Haƙori",
+          "Maƙogwaro",
+          "Ina yake ciwo?"
+        ],
+        "explain": "\"Ciwo\" = Pain, sickness.",
+        "explainFr": "« Ciwo » = Douleur, mal."
+      },
+      {
+        "id": "ha-k5b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Huta\" mean?",
+        "questionFr": "Que veut dire « Huta » ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Illness",
+          "I'm well again",
+          "Fever",
+          "Rest"
+        ],
+        "correctAnswerFr": "Se reposer",
+        "optionsFr": [
+          "Maladie",
+          "Je suis guéri",
+          "Fièvre",
+          "Se reposer"
+        ],
+        "explain": "\"Huta\" = Rest.",
+        "explainFr": "« Huta » = Se reposer."
+      },
+      {
+        "id": "ha-k5b7-m16",
+        "type": "type-answer",
+        "question": "Type \"Doctor\" in Hausa",
+        "questionFr": "Écris « Médecin » en haoussa",
+        "correctAnswer": "Likita",
+        "explain": "\"Likita\" = Doctor.",
+        "explainFr": "« Likita » = Médecin."
+      },
+      {
+        "id": "ha-k5b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Sauro\" mean?",
+        "questionFr": "Que veut dire « Sauro » ?",
+        "correctAnswer": "Mosquito",
+        "options": [
+          "Mosquito",
+          "Rest",
+          "I'm not well",
+          "Illness"
+        ],
+        "correctAnswerFr": "Moustique",
+        "optionsFr": [
+          "Moustique",
+          "Se reposer",
+          "Je ne vais pas bien",
+          "Maladie"
+        ],
+        "explain": "\"Sauro\" = Mosquito.",
+        "explainFr": "« Sauro » = Moustique."
+      },
+      {
+        "id": "ha-k5b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Haƙori\" mean?",
+        "questionFr": "Que veut dire « Haƙori » ?",
+        "correctAnswer": "Tooth",
+        "options": [
+          "Throat",
+          "Stomach ache",
+          "Pain, sickness",
+          "Tooth"
+        ],
+        "correctAnswerFr": "Dent",
+        "optionsFr": [
+          "Gorge",
+          "Mal de ventre",
+          "Douleur, mal",
+          "Dent"
+        ],
+        "explain": "\"Haƙori\" = Tooth.",
+        "explainFr": "« Haƙori » = Dent."
+      },
+      {
+        "id": "ha-k5b7-q20",
+        "type": "multiple-choice",
+        "question": "The doctor smiles: \"Lafiya uwar jiki!\" Health is the mother of the...",
+        "questionFr": "Le médecin sourit : « Lafiya uwar jiki ! » La santé est la mère du...",
+        "correctAnswer": "Body",
+        "options": [
+          "Body",
+          "Drum",
+          "Market",
+          "Song"
+        ],
+        "correctAnswerFr": "Corps",
+        "optionsFr": [
+          "Corps",
+          "Tambour",
+          "Marché",
+          "Chant"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Lafiya uwar jiki!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-k5c-1",
+    "stageId": "hausa-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Mota da achaba: ways to travel",
+    "titleFr": "Mota da achaba : les moyens de transport",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5c1-q1",
+        "type": "multiple-choice",
+        "question": "Musa is late for the kasuwa. What does he take to beat the traffic?",
+        "questionFr": "Musa est en retard pour le kasuwa. Que prend-il pour éviter les bouchons ?",
+        "correctAnswer": "Achaba",
+        "options": [
+          "Achaba",
+          "Jaka",
+          "Tukunya",
+          "Hula"
+        ],
+        "explain": "Achaba = a motorbike taxi, fast in traffic.",
+        "explainFr": "Achaba = une moto-taxi, rapide dans les bouchons."
+      },
+      {
+        "id": "ha-k5c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mota\" mean?",
+        "questionFr": "Que veut dire « Mota » ?",
+        "correctAnswer": "Car, vehicle",
+        "options": [
+          "Horse",
+          "Car, vehicle",
+          "Tricycle taxi",
+          "Camel"
+        ],
+        "correctAnswerFr": "Voiture, véhicule",
+        "optionsFr": [
+          "Cheval",
+          "Voiture, véhicule",
+          "Tricycle-taxi",
+          "Chameau"
+        ],
+        "explain": "\"Mota\" = Car, vehicle.",
+        "explainFr": "« Mota » = Voiture, véhicule."
+      },
+      {
+        "id": "ha-k5c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Achaba\" mean?",
+        "questionFr": "Que veut dire « Achaba » ?",
+        "correctAnswer": "Motorbike taxi",
+        "options": [
+          "Horse",
+          "Bus",
+          "Motorbike taxi",
+          "Bicycle"
+        ],
+        "correctAnswerFr": "Moto-taxi",
+        "optionsFr": [
+          "Cheval",
+          "Bus",
+          "Moto-taxi",
+          "Vélo"
+        ],
+        "explain": "\"Achaba\" = Motorbike taxi.",
+        "explainFr": "« Achaba » = Moto-taxi."
+      },
+      {
+        "id": "ha-k5c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Keke napep\" mean?",
+        "questionFr": "Que veut dire « Keke napep » ?",
+        "correctAnswer": "Tricycle taxi",
+        "options": [
+          "Horse",
+          "Camel",
+          "Bicycle",
+          "Tricycle taxi"
+        ],
+        "correctAnswerFr": "Tricycle-taxi",
+        "optionsFr": [
+          "Cheval",
+          "Chameau",
+          "Vélo",
+          "Tricycle-taxi"
+        ],
+        "explain": "\"Keke napep\" = the three-wheeled taxi, named after a government scheme (NAPEP).",
+        "explainFr": "« Keke napep » = le taxi à trois roues, d'après un programme du gouvernement (NAPEP)."
+      },
+      {
+        "id": "ha-k5c1-q5",
+        "type": "multiple-choice",
+        "question": "The three-wheeled taxi is called...",
+        "questionFr": "Le taxi à trois roues s'appelle...",
+        "correctAnswer": "Keke napep",
+        "options": [
+          "Keke napep",
+          "Doki",
+          "Mota",
+          "Achaba"
+        ]
+      },
+      {
+        "id": "ha-k5c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Keke\" mean?",
+        "questionFr": "Que veut dire « Keke » ?",
+        "correctAnswer": "Bicycle",
+        "options": [
+          "Tricycle taxi",
+          "Bus",
+          "Car, vehicle",
+          "Bicycle"
+        ],
+        "correctAnswerFr": "Vélo",
+        "optionsFr": [
+          "Tricycle-taxi",
+          "Bus",
+          "Voiture, véhicule",
+          "Vélo"
+        ],
+        "explain": "\"Keke\" = Bicycle.",
+        "explainFr": "« Keke » = Vélo."
+      },
+      {
+        "id": "ha-k5c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bas\" mean?",
+        "questionFr": "Que veut dire « Bas » ?",
+        "correctAnswer": "Bus",
+        "options": [
+          "Bus",
+          "Car, vehicle",
+          "Tricycle taxi",
+          "Horse"
+        ],
+        "correctAnswerFr": "Bus",
+        "optionsFr": [
+          "Bus",
+          "Voiture, véhicule",
+          "Tricycle-taxi",
+          "Cheval"
+        ],
+        "explain": "\"Bas\" = Bus.",
+        "explainFr": "« Bas » = Bus."
+      },
+      {
+        "id": "ha-k5c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Doki\" mean?",
+        "questionFr": "Que veut dire « Doki » ?",
+        "correctAnswer": "Horse",
+        "options": [
+          "Bicycle",
+          "Tricycle taxi",
+          "Horse",
+          "Bus"
+        ],
+        "correctAnswerFr": "Cheval",
+        "optionsFr": [
+          "Vélo",
+          "Tricycle-taxi",
+          "Cheval",
+          "Bus"
+        ],
+        "explain": "\"Doki\" = Horse.",
+        "explainFr": "« Doki » = Cheval."
+      },
+      {
+        "id": "ha-k5c1-q9",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Tashar mota\" = the motor park, bus station: on the left.",
+        "explainFr": "« Tashar mota » = la gare routière : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Tashar mota tana hagu."
+        }
+      },
+      {
+        "id": "ha-k5c1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Raƙumi\" mean?",
+        "questionFr": "Que veut dire « Raƙumi » ?",
+        "correctAnswer": "Camel",
+        "options": [
+          "Camel",
+          "Motorbike taxi",
+          "Bicycle",
+          "Tricycle taxi"
+        ],
+        "correctAnswerFr": "Chameau",
+        "optionsFr": [
+          "Chameau",
+          "Moto-taxi",
+          "Vélo",
+          "Tricycle-taxi"
+        ],
+        "explain": "\"Raƙumi\" = Camel.",
+        "explainFr": "« Raƙumi » = Chameau."
+      },
+      {
+        "id": "ha-k5c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tricycle taxi\" in Hausa?",
+        "questionFr": "Comment dit-on « Tricycle-taxi » en haoussa ?",
+        "correctAnswer": "Keke napep",
+        "options": [
+          "Mota",
+          "Raƙumi",
+          "Keke",
+          "Keke napep"
+        ],
+        "explain": "\"Keke napep\" = the three-wheeled taxi, named after a government scheme (NAPEP).",
+        "explainFr": "« Keke napep » = le taxi à trois roues, d'après un programme du gouvernement (NAPEP)."
+      },
+      {
+        "id": "ha-k5c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Camel\" in Hausa?",
+        "questionFr": "Comment dit-on « Chameau » en haoussa ?",
+        "correctAnswer": "Raƙumi",
+        "options": [
+          "Achaba",
+          "Keke napep",
+          "Doki",
+          "Raƙumi"
+        ],
+        "explain": "\"Raƙumi\" = Camel.",
+        "explainFr": "« Raƙumi » = Chameau."
+      },
+      {
+        "id": "ha-k5c1-q13",
+        "type": "multiple-choice",
+        "question": "Amina: \"Zan tafi da ƙafa.\" How is she going?",
+        "questionFr": "Amina : « Zan tafi da ƙafa. » Comment y va-t-elle ?",
+        "correctAnswer": "On foot",
+        "options": [
+          "On foot",
+          "By car",
+          "By bus",
+          "By motorbike"
+        ],
+        "correctAnswerFr": "À pied",
+        "optionsFr": [
+          "À pied",
+          "En voiture",
+          "En bus",
+          "En moto"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Zan tafi da ƙafa."
+        }
+      },
+      {
+        "id": "ha-k5c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Car, vehicle\" in Hausa",
+        "questionFr": "Écris « Voiture, véhicule » en haoussa",
+        "correctAnswer": "Mota",
+        "explain": "\"Mota\" = Car, vehicle.",
+        "explainFr": "« Mota » = Voiture, véhicule."
+      },
+      {
+        "id": "ha-k5c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car, vehicle\" in Hausa?",
+        "questionFr": "Comment dit-on « Voiture, véhicule » en haoussa ?",
+        "correctAnswer": "Mota",
+        "options": [
+          "Achaba",
+          "Mota",
+          "Raƙumi",
+          "Keke"
+        ],
+        "explain": "\"Mota\" = Car, vehicle.",
+        "explainFr": "« Mota » = Voiture, véhicule."
+      },
+      {
+        "id": "ha-k5c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bicycle\" in Hausa?",
+        "questionFr": "Comment dit-on « Vélo » en haoussa ?",
+        "correctAnswer": "Keke",
+        "options": [
+          "Doki",
+          "Keke napep",
+          "Achaba",
+          "Keke"
+        ],
+        "explain": "\"Keke\" = Bicycle.",
+        "explainFr": "« Keke » = Vélo."
+      },
+      {
+        "id": "ha-k5c1-q17",
+        "type": "multiple-choice",
+        "question": "At the Durbar, the horsemen ride...",
+        "questionFr": "Au Durbar, les cavaliers montent des...",
+        "correctAnswer": "Dawakai (horses)",
+        "options": [
+          "Dawakai (horses)",
+          "Achaba",
+          "Bas",
+          "Keke"
+        ],
+        "correctAnswerFr": "Dawakai (chevaux)",
+        "optionsFr": [
+          "Dawakai (chevaux)",
+          "Achaba",
+          "Bus",
+          "Vélos"
+        ],
+        "explain": "\"Doki\" = horse, plural \"dawakai\". In the far north, traders also travelled with raƙumi (camels).",
+        "explainFr": "« Doki » = cheval, pluriel « dawakai ». Dans le grand nord, les marchands voyageaient aussi à raƙumi (chameau)."
+      },
+      {
+        "id": "ha-k5c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bus\" in Hausa?",
+        "questionFr": "Comment dit-on « Bus » en haoussa ?",
+        "correctAnswer": "Bas",
+        "options": [
+          "Mota",
+          "Raƙumi",
+          "Achaba",
+          "Bas"
+        ],
+        "explain": "\"Bas\" = Bus.",
+        "explainFr": "« Bas » = Bus."
+      },
+      {
+        "id": "ha-k5c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Motorbike taxi\" in Hausa?",
+        "questionFr": "Comment dit-on « Moto-taxi » en haoussa ?",
+        "correctAnswer": "Achaba",
+        "options": [
+          "Bas",
+          "Mota",
+          "Achaba",
+          "Keke napep"
+        ],
+        "explain": "\"Achaba\" = Motorbike taxi.",
+        "explainFr": "« Achaba » = Moto-taxi."
+      },
+      {
+        "id": "ha-k5c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Horse\" in Hausa?",
+        "questionFr": "Comment dit-on « Cheval » en haoussa ?",
+        "correctAnswer": "Doki",
+        "options": [
+          "Bas",
+          "Doki",
+          "Achaba",
+          "Mota"
+        ],
+        "explain": "\"Doki\" = Horse.",
+        "explainFr": "« Doki » = Cheval."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5c-2",
+    "stageId": "hausa-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Nisa da kusa: far and near",
+    "titleFr": "Nisa da kusa : loin et près",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5c2-q1",
+        "type": "multiple-choice",
+        "question": "A visitor asks \"Kasuwa tana da nisa?\" The market is close. You say:",
+        "questionFr": "Un visiteur demande « Kasuwa tana da nisa ? » Le marché est proche. Tu dis :",
+        "correctAnswer": "A'a, tana kusa",
+        "options": [
+          "A'a, tana kusa",
+          "Ee, tana da nisa sosai",
+          "Babu",
+          "Ya yi tsada"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Kasuwa tana da nisa?",
+          "reply": "Na gode!"
+        }
+      },
+      {
+        "id": "ha-k5c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nisa\" mean?",
+        "questionFr": "Que veut dire « Nisa » ?",
+        "correctAnswer": "Distance, far",
+        "options": [
+          "Distance, far",
+          "Near",
+          "Right",
+          "Left"
+        ],
+        "correctAnswerFr": "Distance, loin",
+        "optionsFr": [
+          "Distance, loin",
+          "Près",
+          "Droite",
+          "Gauche"
+        ],
+        "explain": "\"Nisa\" = Distance, far.",
+        "explainFr": "« Nisa » = Distance, loin."
+      },
+      {
+        "id": "ha-k5c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kusa\" mean?",
+        "questionFr": "Que veut dire « Kusa » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Left",
+          "Distance, far",
+          "Near",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Gauche",
+          "Distance, loin",
+          "Près",
+          "Route, chemin"
+        ],
+        "explain": "\"Kusa\" = Near.",
+        "explainFr": "« Kusa » = Près."
+      },
+      {
+        "id": "ha-k5c2-q4",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight on to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Kasuwa tana kusa, ka wuce gaba."
+        }
+      },
+      {
+        "id": "ha-k5c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Hanya\" mean?",
+        "questionFr": "Que veut dire « Hanya » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Road, way",
+          "Right",
+          "Distance, far",
+          "Straight on"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Route, chemin",
+          "Droite",
+          "Distance, loin",
+          "Tout droit"
+        ],
+        "explain": "\"Hanya\" = Road, way.",
+        "explainFr": "« Hanya » = Route, chemin."
+      },
+      {
+        "id": "ha-k5c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dama\" mean?",
+        "questionFr": "Que veut dire « Dama » ?",
+        "correctAnswer": "Right",
+        "options": [
+          "Left",
+          "Near",
+          "Right",
+          "Straight on"
+        ],
+        "correctAnswerFr": "Droite",
+        "optionsFr": [
+          "Gauche",
+          "Près",
+          "Droite",
+          "Tout droit"
+        ],
+        "explain": "\"Dama\" = Right.",
+        "explainFr": "« Dama » = Droite."
+      },
+      {
+        "id": "ha-k5c2-q7",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "School: right.",
+        "explainFr": "L'école : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Makaranta tana dama."
+        }
+      },
+      {
+        "id": "ha-k5c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Hagu\" mean?",
+        "questionFr": "Que veut dire « Hagu » ?",
+        "correctAnswer": "Left",
+        "options": [
+          "Straight on",
+          "Right",
+          "Distance, far",
+          "Left"
+        ],
+        "correctAnswerFr": "Gauche",
+        "optionsFr": [
+          "Tout droit",
+          "Droite",
+          "Distance, loin",
+          "Gauche"
+        ],
+        "explain": "\"Hagu\" = Left.",
+        "explainFr": "« Hagu » = Gauche."
+      },
+      {
+        "id": "ha-k5c2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Gaba\" mean?",
+        "questionFr": "Que veut dire « Gaba » ?",
+        "correctAnswer": "Straight on",
+        "options": [
+          "Distance, far",
+          "Straight on",
+          "Near",
+          "Left"
+        ],
+        "correctAnswerFr": "Tout droit",
+        "optionsFr": [
+          "Distance, loin",
+          "Tout droit",
+          "Près",
+          "Gauche"
+        ],
+        "explain": "\"Gaba\" = Straight on.",
+        "explainFr": "« Gaba » = Tout droit."
+      },
+      {
+        "id": "ha-k5c2-q10",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home: left.",
+        "explainFr": "La maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Gida yana hagu."
+        }
+      },
+      {
+        "id": "ha-k5c2-q11",
+        "type": "type-answer",
+        "question": "Type \"Near\" in Hausa",
+        "questionFr": "Écris « Près » en haoussa",
+        "correctAnswer": "Kusa",
+        "explain": "\"Kusa\" = Near.",
+        "explainFr": "« Kusa » = Près."
+      },
+      {
+        "id": "ha-k5c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Distance, far\" in Hausa?",
+        "questionFr": "Comment dit-on « Distance, loin » en haoussa ?",
+        "correctAnswer": "Nisa",
+        "options": [
+          "Hanya",
+          "Nisa",
+          "Kusa",
+          "Gaba"
+        ],
+        "explain": "\"Nisa\" = Distance, far.",
+        "explainFr": "« Nisa » = Distance, loin."
+      },
+      {
+        "id": "ha-k5c2-q13",
+        "type": "multiple-choice",
+        "question": "Kano is far from Lagos. Which word?",
+        "questionFr": "Kano est loin de Lagos. Quel mot ?",
+        "correctAnswer": "Nisa",
+        "options": [
+          "Nisa",
+          "Kusa",
+          "Gaba",
+          "Zafi"
+        ]
+      },
+      {
+        "id": "ha-k5c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Straight on\" in Hausa?",
+        "questionFr": "Comment dit-on « Tout droit » en haoussa ?",
+        "correctAnswer": "Gaba",
+        "options": [
+          "Dama",
+          "Hagu",
+          "Gaba",
+          "Kusa"
+        ],
+        "explain": "\"Gaba\" = Straight on.",
+        "explainFr": "« Gaba » = Tout droit."
+      },
+      {
+        "id": "ha-k5c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Hausa?",
+        "questionFr": "Comment dit-on « Près » en haoussa ?",
+        "correctAnswer": "Kusa",
+        "options": [
+          "Dama",
+          "Gaba",
+          "Hanya",
+          "Kusa"
+        ],
+        "explain": "\"Kusa\" = Near.",
+        "explainFr": "« Kusa » = Près."
+      },
+      {
+        "id": "ha-k5c2-q16",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Ba wannan hanya ba ce\" = it is not this road.",
+        "explainFr": "« Ba wannan hanya ba ce » = ce n'est pas cette route.",
+        "place": {
+          "kind": "road",
+          "line": "A'a, ba wannan hanya ba ce. Ka koma baya."
+        }
+      },
+      {
+        "id": "ha-k5c2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Right\" in Hausa?",
+        "questionFr": "Comment dit-on « Droite » en haoussa ?",
+        "correctAnswer": "Dama",
+        "options": [
+          "Hanya",
+          "Dama",
+          "Hagu",
+          "Kusa"
+        ],
+        "explain": "\"Dama\" = Right.",
+        "explainFr": "« Dama » = Droite."
+      },
+      {
+        "id": "ha-k5c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Left\" in Hausa?",
+        "questionFr": "Comment dit-on « Gauche » en haoussa ?",
+        "correctAnswer": "Hagu",
+        "options": [
+          "Dama",
+          "Hagu",
+          "Nisa",
+          "Kusa"
+        ],
+        "explain": "\"Hagu\" = Left.",
+        "explainFr": "« Hagu » = Gauche."
+      },
+      {
+        "id": "ha-k5c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Hausa?",
+        "questionFr": "Comment dit-on « Route, chemin » en haoussa ?",
+        "correctAnswer": "Hanya",
+        "options": [
+          "Nisa",
+          "Hanya",
+          "Dama",
+          "Gaba"
+        ],
+        "explain": "\"Hanya\" = Road, way.",
+        "explainFr": "« Hanya » = Route, chemin."
+      },
+      {
+        "id": "ha-k5c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Distance, far\" in Hausa",
+        "questionFr": "Écris « Distance, loin » en haoussa",
+        "correctAnswer": "Nisa",
+        "explain": "\"Nisa\" = Distance, far.",
+        "explainFr": "« Nisa » = Distance, loin."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5c-3",
+    "stageId": "hausa-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Tsaya! On the bus",
+    "titleFr": "Tsaya ! Dans le bus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5c3-q1",
+        "type": "multiple-choice",
+        "question": "You want the achaba to stop. What do you shout?",
+        "questionFr": "Tu veux que la moto s'arrête. Que cries-tu ?",
+        "correctAnswer": "Tsaya!",
+        "options": [
+          "Tsaya!",
+          "Tafi!",
+          "Yi rawa!",
+          "Zo!"
+        ]
+      },
+      {
+        "id": "ha-k5c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tsaya\" mean?",
+        "questionFr": "Que veut dire « Tsaya » ?",
+        "correctAnswer": "Stop",
+        "options": [
+          "Stop",
+          "Fare",
+          "Wait for me",
+          "Quickly"
+        ],
+        "correctAnswerFr": "Arrête",
+        "optionsFr": [
+          "Arrête",
+          "Prix du trajet",
+          "Attends-moi",
+          "Vite"
+        ],
+        "explain": "\"Tsaya\" = Stop.",
+        "explainFr": "« Tsaya » = Arrête."
+      },
+      {
+        "id": "ha-k5c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Jira ni\" mean?",
+        "questionFr": "Que veut dire « Jira ni » ?",
+        "correctAnswer": "Wait for me",
+        "options": [
+          "Fare",
+          "Get off",
+          "Wait for me",
+          "Quickly"
+        ],
+        "correctAnswerFr": "Attends-moi",
+        "optionsFr": [
+          "Prix du trajet",
+          "Descendre",
+          "Attends-moi",
+          "Vite"
+        ],
+        "explain": "\"Jira ni\" = Wait for me.",
+        "explainFr": "« Jira ni » = Attends-moi."
+      },
+      {
+        "id": "ha-k5c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kuɗin mota\" mean?",
+        "questionFr": "Que veut dire « Kuɗin mota » ?",
+        "correctAnswer": "Fare",
+        "options": [
+          "Fare",
+          "Quickly",
+          "Get in, enter",
+          "Get off"
+        ],
+        "correctAnswerFr": "Prix du trajet",
+        "optionsFr": [
+          "Prix du trajet",
+          "Vite",
+          "Monter, entrer",
+          "Descendre"
+        ],
+        "explain": "\"Kuɗin mota\" = money of the vehicle: the fare.",
+        "explainFr": "« Kuɗin mota » = l'argent du véhicule : le prix du trajet."
+      },
+      {
+        "id": "ha-k5c3-q5",
+        "type": "multiple-choice",
+        "question": "Musa runs for the bus: \"Don Allah, ku jira ni!\" What does he want?",
+        "questionFr": "Musa court vers le bus : « Don Allah, ku jira ni ! » Que veut-il ?",
+        "correctAnswer": "Wait for me!",
+        "options": [
+          "Wait for me!",
+          "Go faster!",
+          "Get off!",
+          "Turn left!"
+        ],
+        "correctAnswerFr": "Attendez-moi !",
+        "optionsFr": [
+          "Attendez-moi !",
+          "Plus vite !",
+          "Descendez !",
+          "Tournez à gauche !"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Don Allah, ku jira ni!"
+        }
+      },
+      {
+        "id": "ha-k5c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sauka\" mean?",
+        "questionFr": "Que veut dire « Sauka » ?",
+        "correctAnswer": "Get off",
+        "options": [
+          "Fare",
+          "Get off",
+          "Wait for me",
+          "Get in, enter"
+        ],
+        "correctAnswerFr": "Descendre",
+        "optionsFr": [
+          "Prix du trajet",
+          "Descendre",
+          "Attends-moi",
+          "Monter, entrer"
+        ],
+        "explain": "\"Sauka\" = Get off.",
+        "explainFr": "« Sauka » = Descendre."
+      },
+      {
+        "id": "ha-k5c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Shiga\" mean?",
+        "questionFr": "Que veut dire « Shiga » ?",
+        "correctAnswer": "Get in, enter",
+        "options": [
+          "Stop",
+          "Get in, enter",
+          "Fare",
+          "Quickly"
+        ],
+        "correctAnswerFr": "Monter, entrer",
+        "optionsFr": [
+          "Arrête",
+          "Monter, entrer",
+          "Prix du trajet",
+          "Vite"
+        ],
+        "explain": "\"Shiga\" = Get in, enter.",
+        "explainFr": "« Shiga » = Monter, entrer."
+      },
+      {
+        "id": "ha-k5c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Da sauri\" mean?",
+        "questionFr": "Que veut dire « Da sauri » ?",
+        "correctAnswer": "Quickly",
+        "options": [
+          "Fare",
+          "Get off",
+          "Quickly",
+          "Get in, enter"
+        ],
+        "correctAnswerFr": "Vite",
+        "optionsFr": [
+          "Prix du trajet",
+          "Descendre",
+          "Vite",
+          "Monter, entrer"
+        ],
+        "explain": "\"Da sauri\" = Quickly.",
+        "explainFr": "« Da sauri » = Vite."
+      },
+      {
+        "id": "ha-k5c3-q9",
+        "type": "multiple-choice",
+        "question": "The driver asks \"Ina kuɗin mota?\" What does he want?",
+        "questionFr": "Le chauffeur demande « Ina kuɗin mota ? » Que veut-il ?",
+        "correctAnswer": "The fare",
+        "options": [
+          "The fare",
+          "Your name",
+          "The time",
+          "A seat"
+        ],
+        "correctAnswerFr": "Le prix du trajet",
+        "optionsFr": [
+          "Le prix du trajet",
+          "Ton nom",
+          "L'heure",
+          "Une place"
+        ]
+      },
+      {
+        "id": "ha-k5c3-q10",
+        "type": "type-answer",
+        "question": "Type \"Stop\" in Hausa",
+        "questionFr": "Écris « Arrête » en haoussa",
+        "correctAnswer": "Tsaya",
+        "explain": "\"Tsaya\" = Stop.",
+        "explainFr": "« Tsaya » = Arrête."
+      },
+      {
+        "id": "ha-k5c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Quickly\" in Hausa?",
+        "questionFr": "Comment dit-on « Vite » en haoussa ?",
+        "correctAnswer": "Da sauri",
+        "options": [
+          "Kuɗin mota",
+          "Shiga",
+          "Da sauri",
+          "Tsaya"
+        ],
+        "explain": "\"Da sauri\" = Quickly.",
+        "explainFr": "« Da sauri » = Vite."
+      },
+      {
+        "id": "ha-k5c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get in, enter\" in Hausa?",
+        "questionFr": "Comment dit-on « Monter, entrer » en haoussa ?",
+        "correctAnswer": "Shiga",
+        "options": [
+          "Da sauri",
+          "Kuɗin mota",
+          "Jira ni",
+          "Shiga"
+        ],
+        "explain": "\"Shiga\" = Get in, enter.",
+        "explainFr": "« Shiga » = Monter, entrer."
+      },
+      {
+        "id": "ha-k5c3-q13",
+        "type": "multiple-choice",
+        "question": "Musa brought things for the shop and says: \"Kuɗin mota naira ashirin ne.\" Pay with ₦10 notes.",
+        "questionFr": "Musa a livré la boutique et dit : « Kuɗin mota naira ashirin ne. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "Pay the ₦20 fare.",
+        "explainFr": "Paie le trajet de 20 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Kuɗin mota naira ashirin ne.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k5c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop\" in Hausa?",
+        "questionFr": "Comment dit-on « Arrête » en haoussa ?",
+        "correctAnswer": "Tsaya",
+        "options": [
+          "Jira ni",
+          "Shiga",
+          "Da sauri",
+          "Tsaya"
+        ],
+        "explain": "\"Tsaya\" = Stop.",
+        "explainFr": "« Tsaya » = Arrête."
+      },
+      {
+        "id": "ha-k5c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get off\" in Hausa?",
+        "questionFr": "Comment dit-on « Descendre » en haoussa ?",
+        "correctAnswer": "Sauka",
+        "options": [
+          "Tsaya",
+          "Kuɗin mota",
+          "Jira ni",
+          "Sauka"
+        ],
+        "explain": "\"Sauka\" = Get off.",
+        "explainFr": "« Sauka » = Descendre."
+      },
+      {
+        "id": "ha-k5c3-q16",
+        "type": "type-answer",
+        "question": "Type \"Wait for me\" in Hausa",
+        "questionFr": "Écris « Attends-moi » en haoussa",
+        "correctAnswer": "Jira ni",
+        "explain": "\"Jira ni\" = Wait for me.",
+        "explainFr": "« Jira ni » = Attends-moi."
+      },
+      {
+        "id": "ha-k5c3-q17",
+        "type": "multiple-choice",
+        "question": "You are at the market. Tell the driver you get off here.",
+        "questionFr": "Tu es au marché. Dis au chauffeur que tu descends ici.",
+        "correctAnswer": "Zan sauka nan",
+        "options": [
+          "Zan sauka nan",
+          "Zan shiga",
+          "Ka tafi da sauri",
+          "Babu"
+        ]
+      },
+      {
+        "id": "ha-k5c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare\" in Hausa?",
+        "questionFr": "Comment dit-on « Prix du trajet » en haoussa ?",
+        "correctAnswer": "Kuɗin mota",
+        "options": [
+          "Kuɗin mota",
+          "Tsaya",
+          "Sauka",
+          "Da sauri"
+        ],
+        "explain": "\"Kuɗin mota\" = money of the vehicle: the fare.",
+        "explainFr": "« Kuɗin mota » = l'argent du véhicule : le prix du trajet."
+      },
+      {
+        "id": "ha-k5c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait for me\" in Hausa?",
+        "questionFr": "Comment dit-on « Attends-moi » en haoussa ?",
+        "correctAnswer": "Jira ni",
+        "options": [
+          "Jira ni",
+          "Tsaya",
+          "Da sauri",
+          "Shiga"
+        ],
+        "explain": "\"Jira ni\" = Wait for me.",
+        "explainFr": "« Jira ni » = Attends-moi."
+      },
+      {
+        "id": "ha-k5c3-q20",
+        "type": "type-answer",
+        "question": "Type \"Fare\" in Hausa",
+        "questionFr": "Écris « Prix du trajet » en haoussa",
+        "correctAnswer": "Kuɗin mota",
+        "explain": "\"Kuɗin mota\" = money of the vehicle: the fare.",
+        "explainFr": "« Kuɗin mota » = l'argent du véhicule : le prix du trajet."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5c-4",
+    "stageId": "hausa-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "A sauka lafiya: a safe journey",
+    "titleFr": "A sauka lafiya : bon voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5c4-q1",
+        "type": "multiple-choice",
+        "question": "Amina is going to Kano by bus. What do you say?",
+        "questionFr": "Amina part pour Kano en bus. Que lui dis-tu ?",
+        "correctAnswer": "A sauka lafiya!",
+        "options": [
+          "A sauka lafiya!",
+          "Barka da dawowa!",
+          "Sannu!",
+          "Babu!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Zan tafi Kano!",
+          "wave": true,
+          "reply": "Amin, na gode!"
+        }
+      },
+      {
+        "id": "ha-k5c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tafiya\" mean?",
+        "questionFr": "Que veut dire « Tafiya » ?",
+        "correctAnswer": "Journey, trip; walking",
+        "options": [
+          "Journey, trip; walking",
+          "Town",
+          "How was the road?",
+          "Come back, return"
+        ],
+        "correctAnswerFr": "Voyage ; marche",
+        "optionsFr": [
+          "Voyage ; marche",
+          "Ville",
+          "Comment était la route ?",
+          "Revenir"
+        ],
+        "explain": "\"Tafiya\" = Journey, trip; walking.",
+        "explainFr": "« Tafiya » = Voyage ; marche."
+      },
+      {
+        "id": "ha-k5c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"A sauka lafiya\" mean?",
+        "questionFr": "Que veut dire « A sauka lafiya » ?",
+        "correctAnswer": "Safe journey",
+        "options": [
+          "Welcome back",
+          "Town",
+          "Safe journey",
+          "How was the road?"
+        ],
+        "correctAnswerFr": "Bon voyage",
+        "optionsFr": [
+          "Bon retour",
+          "Ville",
+          "Bon voyage",
+          "Comment était la route ?"
+        ],
+        "explain": "\"A sauka lafiya\" = may you get down (arrive) in health: safe journey!",
+        "explainFr": "« A sauka lafiya » = puisses-tu descendre (arriver) en bonne santé : bon voyage !"
+      },
+      {
+        "id": "ha-k5c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Barka da dawowa\" mean?",
+        "questionFr": "Que veut dire « Barka da dawowa » ?",
+        "correctAnswer": "Welcome back",
+        "options": [
+          "How was the road?",
+          "Safe journey",
+          "Come back, return",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Bon retour",
+        "optionsFr": [
+          "Comment était la route ?",
+          "Bon voyage",
+          "Revenir",
+          "Bon retour"
+        ],
+        "explain": "\"Barka da dawowa\" = Welcome back.",
+        "explainFr": "« Barka da dawowa » = Bon retour."
+      },
+      {
+        "id": "ha-k5c4-q5",
+        "type": "multiple-choice",
+        "question": "She comes back a week later. What do you say now?",
+        "questionFr": "Elle revient une semaine plus tard. Que dis-tu maintenant ?",
+        "correctAnswer": "Barka da dawowa!",
+        "options": [
+          "Barka da dawowa!",
+          "A sauka lafiya!",
+          "Sai an jima!",
+          "Barka da yamma!"
+        ]
+      },
+      {
+        "id": "ha-k5c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ina hanya?\" mean?",
+        "questionFr": "Que veut dire « Ina hanya? » ?",
+        "correctAnswer": "How was the road?",
+        "options": [
+          "Come back, return",
+          "How was the road?",
+          "Town",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Comment était la route ?",
+        "optionsFr": [
+          "Revenir",
+          "Comment était la route ?",
+          "Ville",
+          "Bon retour"
+        ],
+        "explain": "\"Ina hanya?\" = how is the road? Asked to someone back from a trip.",
+        "explainFr": "« Ina hanya ? » = comment est la route ? On le demande au retour d'un voyage."
+      },
+      {
+        "id": "ha-k5c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Gari\" mean?",
+        "questionFr": "Que veut dire « Gari » ?",
+        "correctAnswer": "Town",
+        "options": [
+          "How was the road?",
+          "Safe journey",
+          "Journey, trip; walking",
+          "Town"
+        ],
+        "correctAnswerFr": "Ville",
+        "optionsFr": [
+          "Comment était la route ?",
+          "Bon voyage",
+          "Voyage ; marche",
+          "Ville"
+        ],
+        "explain": "\"Gari\" = Town.",
+        "explainFr": "« Gari » = Ville."
+      },
+      {
+        "id": "ha-k5c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Dawo\" mean?",
+        "questionFr": "Que veut dire « Dawo » ?",
+        "correctAnswer": "Come back, return",
+        "options": [
+          "Town",
+          "Come back, return",
+          "How was the road?",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Revenir",
+        "optionsFr": [
+          "Ville",
+          "Revenir",
+          "Comment était la route ?",
+          "Bon retour"
+        ],
+        "explain": "\"Dawo\" = Come back, return.",
+        "explainFr": "« Dawo » = Revenir."
+      },
+      {
+        "id": "ha-k5c4-q9",
+        "type": "multiple-choice",
+        "question": "Then you ask about her trip: \"Ina hanya?\" What does she answer?",
+        "questionFr": "Puis tu demandes son voyage : « Ina hanya ? » Que répond-elle ?",
+        "correctAnswer": "Lafiya lau",
+        "options": [
+          "Lafiya lau",
+          "Ya yi tsada",
+          "Babu",
+          "Ina jin yunwa"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Lafiya lau!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ha-k5c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back, return\" in Hausa?",
+        "questionFr": "Comment dit-on « Revenir » en haoussa ?",
+        "correctAnswer": "Dawo",
+        "options": [
+          "A sauka lafiya",
+          "Barka da dawowa",
+          "Dawo",
+          "Ina hanya?"
+        ],
+        "explain": "\"Dawo\" = Come back, return.",
+        "explainFr": "« Dawo » = Revenir."
+      },
+      {
+        "id": "ha-k5c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey, trip; walking\" in Hausa?",
+        "questionFr": "Comment dit-on « Voyage ; marche » en haoussa ?",
+        "correctAnswer": "Tafiya",
+        "options": [
+          "Tafiya",
+          "Gari",
+          "A sauka lafiya",
+          "Dawo"
+        ],
+        "explain": "\"Tafiya\" = Journey, trip; walking.",
+        "explainFr": "« Tafiya » = Voyage ; marche."
+      },
+      {
+        "id": "ha-k5c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"How was the road?\" in Hausa?",
+        "questionFr": "Comment dit-on « Comment était la route ? » en haoussa ?",
+        "correctAnswer": "Ina hanya?",
+        "options": [
+          "Dawo",
+          "Ina hanya?",
+          "Barka da dawowa",
+          "A sauka lafiya"
+        ],
+        "explain": "\"Ina hanya?\" = how is the road? Asked to someone back from a trip.",
+        "explainFr": "« Ina hanya ? » = comment est la route ? On le demande au retour d'un voyage."
+      },
+      {
+        "id": "ha-k5c4-q13",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Walk Amina home: left.",
+        "explainFr": "Raccompagne Amina : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Na dawo! Gida yana hagu."
+        }
+      },
+      {
+        "id": "ha-k5c4-q14",
+        "type": "type-answer",
+        "question": "Type \"Safe journey\" in Hausa",
+        "questionFr": "Écris « Bon voyage » en haoussa",
+        "correctAnswer": "A sauka lafiya",
+        "explain": "\"A sauka lafiya\" = may you get down (arrive) in health: safe journey!",
+        "explainFr": "« A sauka lafiya » = puisses-tu descendre (arriver) en bonne santé : bon voyage !"
+      },
+      {
+        "id": "ha-k5c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Journey, trip; walking\" in Hausa",
+        "questionFr": "Écris « Voyage ; marche » en haoussa",
+        "correctAnswer": "Tafiya",
+        "explain": "\"Tafiya\" = Journey, trip; walking.",
+        "explainFr": "« Tafiya » = Voyage ; marche."
+      },
+      {
+        "id": "ha-k5c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Safe journey\" in Hausa?",
+        "questionFr": "Comment dit-on « Bon voyage » en haoussa ?",
+        "correctAnswer": "A sauka lafiya",
+        "options": [
+          "Gari",
+          "Dawo",
+          "A sauka lafiya",
+          "Ina hanya?"
+        ],
+        "explain": "\"A sauka lafiya\" = may you get down (arrive) in health: safe journey!",
+        "explainFr": "« A sauka lafiya » = puisses-tu descendre (arriver) en bonne santé : bon voyage !"
+      },
+      {
+        "id": "ha-k5c4-q17",
+        "type": "multiple-choice",
+        "question": "What does \"tafiya\" mean here: \"Tafiya ta yi daɗi\"?",
+        "questionFr": "Que veut dire « tafiya » ici : « Tafiya ta yi daɗi » ?",
+        "correctAnswer": "The journey",
+        "options": [
+          "The journey",
+          "The bus",
+          "The fare",
+          "The town"
+        ],
+        "correctAnswerFr": "Le voyage",
+        "optionsFr": [
+          "Le voyage",
+          "Le bus",
+          "Le trajet",
+          "La ville"
+        ],
+        "explain": "\"Ta yi daɗi\" = it was pleasant.",
+        "explainFr": "« Ta yi daɗi » = il était agréable."
+      },
+      {
+        "id": "ha-k5c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town\" in Hausa?",
+        "questionFr": "Comment dit-on « Ville » en haoussa ?",
+        "correctAnswer": "Gari",
+        "options": [
+          "Gari",
+          "Barka da dawowa",
+          "Tafiya",
+          "Dawo"
+        ],
+        "explain": "\"Gari\" = Town.",
+        "explainFr": "« Gari » = Ville."
+      },
+      {
+        "id": "ha-k5c4-q19",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Hausa",
+        "questionFr": "Écris « Bon retour » en haoussa",
+        "correctAnswer": "Barka da dawowa",
+        "explain": "\"Barka da dawowa\" = Welcome back.",
+        "explainFr": "« Barka da dawowa » = Bon retour."
+      },
+      {
+        "id": "ha-k5c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back\" in Hausa?",
+        "questionFr": "Comment dit-on « Bon retour » en haoussa ?",
+        "correctAnswer": "Barka da dawowa",
+        "options": [
+          "Barka da dawowa",
+          "Ina hanya?",
+          "Tafiya",
+          "A sauka lafiya"
+        ],
+        "explain": "\"Barka da dawowa\" = Welcome back.",
+        "explainFr": "« Barka da dawowa » = Bon retour."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5c-5",
+    "stageId": "hausa-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the travel chest",
+    "titleFr": "Révision : le coffre du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Bas\" mean?",
+        "questionFr": "Que veut dire « Bas » ?",
+        "correctAnswer": "Bus",
+        "options": [
+          "Bus",
+          "Car, vehicle",
+          "Tricycle taxi",
+          "Horse"
+        ],
+        "correctAnswerFr": "Bus",
+        "optionsFr": [
+          "Bus",
+          "Voiture, véhicule",
+          "Tricycle-taxi",
+          "Cheval"
+        ],
+        "explain": "\"Bas\" = Bus.",
+        "explainFr": "« Bas » = Bus."
+      },
+      {
+        "id": "ha-k5c5-q2",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home: left.",
+        "explainFr": "La maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Gida yana hagu."
+        }
+      },
+      {
+        "id": "ha-k5c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Shiga\" mean?",
+        "questionFr": "Que veut dire « Shiga » ?",
+        "correctAnswer": "Get in, enter",
+        "options": [
+          "Stop",
+          "Get in, enter",
+          "Fare",
+          "Quickly"
+        ],
+        "correctAnswerFr": "Monter, entrer",
+        "optionsFr": [
+          "Arrête",
+          "Monter, entrer",
+          "Prix du trajet",
+          "Vite"
+        ],
+        "explain": "\"Shiga\" = Get in, enter.",
+        "explainFr": "« Shiga » = Monter, entrer."
+      },
+      {
+        "id": "ha-k5c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Jira ni\" mean?",
+        "questionFr": "Que veut dire « Jira ni » ?",
+        "correctAnswer": "Wait for me",
+        "options": [
+          "Fare",
+          "Get off",
+          "Wait for me",
+          "Quickly"
+        ],
+        "correctAnswerFr": "Attends-moi",
+        "optionsFr": [
+          "Prix du trajet",
+          "Descendre",
+          "Attends-moi",
+          "Vite"
+        ],
+        "explain": "\"Jira ni\" = Wait for me.",
+        "explainFr": "« Jira ni » = Attends-moi."
+      },
+      {
+        "id": "ha-k5c5-q5",
+        "type": "type-answer",
+        "question": "Type \"Distance, far\" in Hausa",
+        "questionFr": "Écris « Distance, loin » en haoussa",
+        "correctAnswer": "Nisa",
+        "explain": "\"Nisa\" = Distance, far.",
+        "explainFr": "« Nisa » = Distance, loin."
+      },
+      {
+        "id": "ha-k5c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back, return\" in Hausa?",
+        "questionFr": "Comment dit-on « Revenir » en haoussa ?",
+        "correctAnswer": "Dawo",
+        "options": [
+          "A sauka lafiya",
+          "Barka da dawowa",
+          "Dawo",
+          "Ina hanya?"
+        ],
+        "explain": "\"Dawo\" = Come back, return.",
+        "explainFr": "« Dawo » = Revenir."
+      },
+      {
+        "id": "ha-k5c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"A sauka lafiya\" mean?",
+        "questionFr": "Que veut dire « A sauka lafiya » ?",
+        "correctAnswer": "Safe journey",
+        "options": [
+          "Welcome back",
+          "Town",
+          "Safe journey",
+          "How was the road?"
+        ],
+        "correctAnswerFr": "Bon voyage",
+        "optionsFr": [
+          "Bon retour",
+          "Ville",
+          "Bon voyage",
+          "Comment était la route ?"
+        ],
+        "explain": "\"A sauka lafiya\" = may you get down (arrive) in health: safe journey!",
+        "explainFr": "« A sauka lafiya » = puisses-tu descendre (arriver) en bonne santé : bon voyage !"
+      },
+      {
+        "id": "ha-k5c5-q8",
+        "type": "multiple-choice",
+        "question": "Musa brought things for the shop and says: \"Kuɗin mota naira ashirin ne.\" Pay with ₦10 notes.",
+        "questionFr": "Musa a livré la boutique et dit : « Kuɗin mota naira ashirin ne. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "Pay the ₦20 fare.",
+        "explainFr": "Paie le trajet de 20 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Kuɗin mota naira ashirin ne.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k5c5-q9",
+        "type": "multiple-choice",
+        "question": "Kano is far from Lagos. Which word?",
+        "questionFr": "Kano est loin de Lagos. Quel mot ?",
+        "correctAnswer": "Nisa",
+        "options": [
+          "Nisa",
+          "Kusa",
+          "Gaba",
+          "Zafi"
+        ]
+      },
+      {
+        "id": "ha-k5c5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Tsaya\" mean?",
+        "questionFr": "Que veut dire « Tsaya » ?",
+        "correctAnswer": "Stop",
+        "options": [
+          "Stop",
+          "Fare",
+          "Wait for me",
+          "Quickly"
+        ],
+        "correctAnswerFr": "Arrête",
+        "optionsFr": [
+          "Arrête",
+          "Prix du trajet",
+          "Attends-moi",
+          "Vite"
+        ],
+        "explain": "\"Tsaya\" = Stop.",
+        "explainFr": "« Tsaya » = Arrête."
+      },
+      {
+        "id": "ha-k5c5-q11",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Tashar mota\" = the motor park, bus station: on the left.",
+        "explainFr": "« Tashar mota » = la gare routière : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Tashar mota tana hagu."
+        }
+      },
+      {
+        "id": "ha-k5c5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Mota\" mean?",
+        "questionFr": "Que veut dire « Mota » ?",
+        "correctAnswer": "Car, vehicle",
+        "options": [
+          "Horse",
+          "Car, vehicle",
+          "Tricycle taxi",
+          "Camel"
+        ],
+        "correctAnswerFr": "Voiture, véhicule",
+        "optionsFr": [
+          "Cheval",
+          "Voiture, véhicule",
+          "Tricycle-taxi",
+          "Chameau"
+        ],
+        "explain": "\"Mota\" = Car, vehicle.",
+        "explainFr": "« Mota » = Voiture, véhicule."
+      },
+      {
+        "id": "ha-k5c5-q13",
+        "type": "multiple-choice",
+        "question": "The driver asks \"Ina kuɗin mota?\" What does he want?",
+        "questionFr": "Le chauffeur demande « Ina kuɗin mota ? » Que veut-il ?",
+        "correctAnswer": "The fare",
+        "options": [
+          "The fare",
+          "Your name",
+          "The time",
+          "A seat"
+        ],
+        "correctAnswerFr": "Le prix du trajet",
+        "optionsFr": [
+          "Le prix du trajet",
+          "Ton nom",
+          "L'heure",
+          "Une place"
+        ]
+      },
+      {
+        "id": "ha-k5c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey, trip; walking\" in Hausa?",
+        "questionFr": "Comment dit-on « Voyage ; marche » en haoussa ?",
+        "correctAnswer": "Tafiya",
+        "options": [
+          "Tafiya",
+          "Gari",
+          "A sauka lafiya",
+          "Dawo"
+        ],
+        "explain": "\"Tafiya\" = Journey, trip; walking.",
+        "explainFr": "« Tafiya » = Voyage ; marche."
+      },
+      {
+        "id": "ha-k5c5-q15",
+        "type": "multiple-choice",
+        "question": "Musa is late for the kasuwa. What does he take to beat the traffic?",
+        "questionFr": "Musa est en retard pour le kasuwa. Que prend-il pour éviter les bouchons ?",
+        "correctAnswer": "Achaba",
+        "options": [
+          "Achaba",
+          "Jaka",
+          "Tukunya",
+          "Hula"
+        ],
+        "explain": "Achaba = a motorbike taxi, fast in traffic.",
+        "explainFr": "Achaba = une moto-taxi, rapide dans les bouchons."
+      },
+      {
+        "id": "ha-k5c5-q16",
+        "type": "type-answer",
+        "question": "Type \"Car, vehicle\" in Hausa",
+        "questionFr": "Écris « Voiture, véhicule » en haoussa",
+        "correctAnswer": "Mota",
+        "explain": "\"Mota\" = Car, vehicle.",
+        "explainFr": "« Mota » = Voiture, véhicule."
+      },
+      {
+        "id": "ha-k5c5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Hausa?",
+        "questionFr": "Comment dit-on « Route, chemin » en haoussa ?",
+        "correctAnswer": "Hanya",
+        "options": [
+          "Nisa",
+          "Hanya",
+          "Dama",
+          "Gaba"
+        ],
+        "explain": "\"Hanya\" = Road, way.",
+        "explainFr": "« Hanya » = Route, chemin."
+      },
+      {
+        "id": "ha-k5c5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Hausa?",
+        "questionFr": "Comment dit-on « Près » en haoussa ?",
+        "correctAnswer": "Kusa",
+        "options": [
+          "Dama",
+          "Gaba",
+          "Hanya",
+          "Kusa"
+        ],
+        "explain": "\"Kusa\" = Near.",
+        "explainFr": "« Kusa » = Près."
+      },
+      {
+        "id": "ha-k5c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"How was the road?\" in Hausa?",
+        "questionFr": "Comment dit-on « Comment était la route ? » en haoussa ?",
+        "correctAnswer": "Ina hanya?",
+        "options": [
+          "Dawo",
+          "Ina hanya?",
+          "Barka da dawowa",
+          "A sauka lafiya"
+        ],
+        "explain": "\"Ina hanya?\" = how is the road? Asked to someone back from a trip.",
+        "explainFr": "« Ina hanya ? » = comment est la route ? On le demande au retour d'un voyage."
+      },
+      {
+        "id": "ha-k5c5-q20",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Walk Amina home: left.",
+        "explainFr": "Raccompagne Amina : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Na dawo! Gida yana hagu."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-k5c-6",
+    "stageId": "hausa-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Zuwa babbar kasuwa: to the big market",
+    "titleFr": "Zuwa babbar kasuwa : au grand marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5c6-q1",
+        "type": "multiple-choice",
+        "question": "You go with Musa to the big kasuwa across town. It is far. What do you take?",
+        "questionFr": "Tu vas avec Musa au grand kasuwa de l'autre côté de la ville. C'est loin. Que prends-tu ?",
+        "correctAnswer": "Keke napep",
+        "options": [
+          "Keke napep",
+          "Da ƙafa",
+          "Jaka",
+          "Tukunya"
+        ]
+      },
+      {
+        "id": "ha-k5c6-q2",
+        "type": "multiple-choice",
+        "question": "At the Durbar, the horsemen ride...",
+        "questionFr": "Au Durbar, les cavaliers montent des...",
+        "correctAnswer": "Dawakai (horses)",
+        "options": [
+          "Dawakai (horses)",
+          "Achaba",
+          "Bas",
+          "Keke"
+        ],
+        "correctAnswerFr": "Dawakai (chevaux)",
+        "optionsFr": [
+          "Dawakai (chevaux)",
+          "Achaba",
+          "Bus",
+          "Vélos"
+        ],
+        "explain": "\"Doki\" = horse, plural \"dawakai\". In the far north, traders also travelled with raƙumi (camels).",
+        "explainFr": "« Doki » = cheval, pluriel « dawakai ». Dans le grand nord, les marchands voyageaient aussi à raƙumi (chameau)."
+      },
+      {
+        "id": "ha-k5c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Da sauri\" mean?",
+        "questionFr": "Que veut dire « Da sauri » ?",
+        "correctAnswer": "Quickly",
+        "options": [
+          "Fare",
+          "Get off",
+          "Quickly",
+          "Get in, enter"
+        ],
+        "correctAnswerFr": "Vite",
+        "optionsFr": [
+          "Prix du trajet",
+          "Descendre",
+          "Vite",
+          "Monter, entrer"
+        ],
+        "explain": "\"Da sauri\" = Quickly.",
+        "explainFr": "« Da sauri » = Vite."
+      },
+      {
+        "id": "ha-k5c6-q4",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The motor park is on the right.",
+        "explainFr": "La gare routière est à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Tashar mota tana dama."
+        }
+      },
+      {
+        "id": "ha-k5c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Bas\" mean?",
+        "questionFr": "Que veut dire « Bas » ?",
+        "correctAnswer": "Bus",
+        "options": [
+          "Bus",
+          "Car, vehicle",
+          "Tricycle taxi",
+          "Horse"
+        ],
+        "correctAnswerFr": "Bus",
+        "optionsFr": [
+          "Bus",
+          "Voiture, véhicule",
+          "Tricycle-taxi",
+          "Cheval"
+        ],
+        "explain": "\"Bas\" = Bus.",
+        "explainFr": "« Bas » = Bus."
+      },
+      {
+        "id": "ha-k5c6-q6",
+        "type": "type-answer",
+        "question": "Type \"Safe journey\" in Hausa",
+        "questionFr": "Écris « Bon voyage » en haoussa",
+        "correctAnswer": "A sauka lafiya",
+        "explain": "\"A sauka lafiya\" = may you get down (arrive) in health: safe journey!",
+        "explainFr": "« A sauka lafiya » = puisses-tu descendre (arriver) en bonne santé : bon voyage !"
+      },
+      {
+        "id": "ha-k5c6-q7",
+        "type": "multiple-choice",
+        "question": "The bus is leaving! Musa shouts:",
+        "questionFr": "Le bus part ! Musa crie :",
+        "correctAnswer": "Ku jira mu!",
+        "options": [
+          "Ku jira mu!",
+          "Ku tafi da sauri!",
+          "Ku sauka!",
+          "Na gode!"
+        ],
+        "explain": "\"Jira mu\" = wait for us.",
+        "explainFr": "« Jira mu » = attendez-nous."
+      },
+      {
+        "id": "ha-k5c6-q8",
+        "type": "type-answer",
+        "question": "Type \"Stop\" in Hausa",
+        "questionFr": "Écris « Arrête » en haoussa",
+        "correctAnswer": "Tsaya",
+        "explain": "\"Tsaya\" = Stop.",
+        "explainFr": "« Tsaya » = Arrête."
+      },
+      {
+        "id": "ha-k5c6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"tafiya\" mean here: \"Tafiya ta yi daɗi\"?",
+        "questionFr": "Que veut dire « tafiya » ici : « Tafiya ta yi daɗi » ?",
+        "correctAnswer": "The journey",
+        "options": [
+          "The journey",
+          "The bus",
+          "The fare",
+          "The town"
+        ],
+        "correctAnswerFr": "Le voyage",
+        "optionsFr": [
+          "Le voyage",
+          "Le bus",
+          "Le trajet",
+          "La ville"
+        ],
+        "explain": "\"Ta yi daɗi\" = it was pleasant.",
+        "explainFr": "« Ta yi daɗi » = il était agréable."
+      },
+      {
+        "id": "ha-k5c6-q10",
+        "type": "multiple-choice",
+        "question": "Musa brought things for the shop and says: \"Kuɗin motarmu naira arba'in ne.\" Pay with ₦10 notes.",
+        "questionFr": "Musa a livré la boutique et dit : « Kuɗin motarmu naira arba'in ne. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Two fares: ₦40.",
+        "explainFr": "Deux trajets : 40 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Kuɗin motarmu naira arba'in ne.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k5c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Shiga\" mean?",
+        "questionFr": "Que veut dire « Shiga » ?",
+        "correctAnswer": "Get in, enter",
+        "options": [
+          "Stop",
+          "Get in, enter",
+          "Fare",
+          "Quickly"
+        ],
+        "correctAnswerFr": "Monter, entrer",
+        "optionsFr": [
+          "Arrête",
+          "Monter, entrer",
+          "Prix du trajet",
+          "Vite"
+        ],
+        "explain": "\"Shiga\" = Get in, enter.",
+        "explainFr": "« Shiga » = Monter, entrer."
+      },
+      {
+        "id": "ha-k5c6-q12",
+        "type": "multiple-choice",
+        "question": "You want the achaba to stop. What do you shout?",
+        "questionFr": "Tu veux que la moto s'arrête. Que cries-tu ?",
+        "correctAnswer": "Tsaya!",
+        "options": [
+          "Tsaya!",
+          "Tafi!",
+          "Yi rawa!",
+          "Zo!"
+        ]
+      },
+      {
+        "id": "ha-k5c6-q13",
+        "type": "multiple-choice",
+        "question": "At the market gate, tell the driver:",
+        "questionFr": "À la porte du marché, dis au chauffeur :",
+        "correctAnswer": "Zan sauka nan",
+        "options": [
+          "Zan sauka nan",
+          "Zan shiga",
+          "Barka da zuwa",
+          "Tana da nisa"
+        ]
+      },
+      {
+        "id": "ha-k5c6-q14",
+        "type": "multiple-choice",
+        "question": "Musa is late for the kasuwa. What does he take to beat the traffic?",
+        "questionFr": "Musa est en retard pour le kasuwa. Que prend-il pour éviter les bouchons ?",
+        "correctAnswer": "Achaba",
+        "options": [
+          "Achaba",
+          "Jaka",
+          "Tukunya",
+          "Hula"
+        ],
+        "explain": "Achaba = a motorbike taxi, fast in traffic.",
+        "explainFr": "Achaba = une moto-taxi, rapide dans les bouchons."
+      },
+      {
+        "id": "ha-k5c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car, vehicle\" in Hausa?",
+        "questionFr": "Comment dit-on « Voiture, véhicule » en haoussa ?",
+        "correctAnswer": "Mota",
+        "options": [
+          "Achaba",
+          "Mota",
+          "Raƙumi",
+          "Keke"
+        ],
+        "explain": "\"Mota\" = Car, vehicle.",
+        "explainFr": "« Mota » = Voiture, véhicule."
+      },
+      {
+        "id": "ha-k5c6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Yaya ciniki? Ina son hula.\"",
+        "questionFr": "Fais ce que demande Musa : « Yaya ciniki? Ina son hula. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "Musa buys a cap.",
+        "explainFr": "Musa achète un bonnet.",
+        "act": {
+          "scene": "cloth",
+          "line": "Yaya ciniki? Ina son hula.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k5c6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Straight on\" in Hausa?",
+        "questionFr": "Comment dit-on « Tout droit » en haoussa ?",
+        "correctAnswer": "Gaba",
+        "options": [
+          "Dama",
+          "Hagu",
+          "Gaba",
+          "Kusa"
+        ],
+        "explain": "\"Gaba\" = Straight on.",
+        "explainFr": "« Gaba » = Tout droit."
+      },
+      {
+        "id": "ha-k5c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Keke\" mean?",
+        "questionFr": "Que veut dire « Keke » ?",
+        "correctAnswer": "Bicycle",
+        "options": [
+          "Tricycle taxi",
+          "Bus",
+          "Car, vehicle",
+          "Bicycle"
+        ],
+        "correctAnswerFr": "Vélo",
+        "optionsFr": [
+          "Tricycle-taxi",
+          "Bus",
+          "Voiture, véhicule",
+          "Vélo"
+        ],
+        "explain": "\"Keke\" = Bicycle.",
+        "explainFr": "« Keke » = Vélo."
+      },
+      {
+        "id": "ha-k5c6-q19",
+        "type": "multiple-choice",
+        "question": "Back home, Inna greets you:",
+        "questionFr": "De retour, Inna vous accueille :",
+        "correctAnswer": "Barka da dawowa!",
+        "options": [
+          "Barka da dawowa!",
+          "A sauka lafiya!",
+          "Yaya ciniki?",
+          "Rage mini!"
+        ]
+      },
+      {
+        "id": "ha-k5c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Mota\" mean?",
+        "questionFr": "Que veut dire « Mota » ?",
+        "correctAnswer": "Car, vehicle",
+        "options": [
+          "Horse",
+          "Car, vehicle",
+          "Tricycle taxi",
+          "Camel"
+        ],
+        "correctAnswerFr": "Voiture, véhicule",
+        "optionsFr": [
+          "Cheval",
+          "Voiture, véhicule",
+          "Tricycle-taxi",
+          "Chameau"
+        ],
+        "explain": "\"Mota\" = Car, vehicle.",
+        "explainFr": "« Mota » = Voiture, véhicule."
+      }
+    ]
+  },
+  {
+    "id": "ha-k5c-7",
+    "stageId": "hausa-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Jarrabawar tafiya: the travel test",
+    "titleFr": "Jarrabawar tafiya : l'épreuve du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k5c7-q1",
+        "type": "multiple-choice",
+        "question": "The travel test. The achaba driver goes too far. You shout:",
+        "questionFr": "L'épreuve du voyage. Le conducteur de moto va trop loin. Tu cries :",
+        "correctAnswer": "Tsaya! Zan sauka.",
+        "options": [
+          "Tsaya! Zan sauka.",
+          "Ka tafi da sauri!",
+          "Barka da zuwa!",
+          "A sauka lafiya!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Jarrabawa ce!",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k5c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Hausa?",
+        "questionFr": "Comment dit-on « Route, chemin » en haoussa ?",
+        "correctAnswer": "Hanya",
+        "options": [
+          "Nisa",
+          "Hanya",
+          "Dama",
+          "Gaba"
+        ],
+        "explain": "\"Hanya\" = Road, way.",
+        "explainFr": "« Hanya » = Route, chemin."
+      },
+      {
+        "id": "ha-k5c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Doki\" mean?",
+        "questionFr": "Que veut dire « Doki » ?",
+        "correctAnswer": "Horse",
+        "options": [
+          "Bicycle",
+          "Tricycle taxi",
+          "Horse",
+          "Bus"
+        ],
+        "correctAnswerFr": "Cheval",
+        "optionsFr": [
+          "Vélo",
+          "Tricycle-taxi",
+          "Cheval",
+          "Bus"
+        ],
+        "explain": "\"Doki\" = Horse.",
+        "explainFr": "« Doki » = Cheval."
+      },
+      {
+        "id": "ha-k5c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Dawo\" mean?",
+        "questionFr": "Que veut dire « Dawo » ?",
+        "correctAnswer": "Come back, return",
+        "options": [
+          "Town",
+          "Come back, return",
+          "How was the road?",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Revenir",
+        "optionsFr": [
+          "Ville",
+          "Revenir",
+          "Comment était la route ?",
+          "Bon retour"
+        ],
+        "explain": "\"Dawo\" = Come back, return.",
+        "explainFr": "« Dawo » = Revenir."
+      },
+      {
+        "id": "ha-k5c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Motorbike taxi\" in Hausa?",
+        "questionFr": "Comment dit-on « Moto-taxi » en haoussa ?",
+        "correctAnswer": "Achaba",
+        "options": [
+          "Bas",
+          "Mota",
+          "Achaba",
+          "Keke napep"
+        ],
+        "explain": "\"Achaba\" = Motorbike taxi.",
+        "explainFr": "« Achaba » = Moto-taxi."
+      },
+      {
+        "id": "ha-k5c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"How was the road?\" in Hausa?",
+        "questionFr": "Comment dit-on « Comment était la route ? » en haoussa ?",
+        "correctAnswer": "Ina hanya?",
+        "options": [
+          "Dawo",
+          "Ina hanya?",
+          "Barka da dawowa",
+          "A sauka lafiya"
+        ],
+        "explain": "\"Ina hanya?\" = how is the road? Asked to someone back from a trip.",
+        "explainFr": "« Ina hanya ? » = comment est la route ? On le demande au retour d'un voyage."
+      },
+      {
+        "id": "ha-k5c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get off\" in Hausa?",
+        "questionFr": "Comment dit-on « Descendre » en haoussa ?",
+        "correctAnswer": "Sauka",
+        "options": [
+          "Tsaya",
+          "Kuɗin mota",
+          "Jira ni",
+          "Sauka"
+        ],
+        "explain": "\"Sauka\" = Get off.",
+        "explainFr": "« Sauka » = Descendre."
+      },
+      {
+        "id": "ha-k5c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Right\" in Hausa?",
+        "questionFr": "Comment dit-on « Droite » en haoussa ?",
+        "correctAnswer": "Dama",
+        "options": [
+          "Hanya",
+          "Dama",
+          "Hagu",
+          "Kusa"
+        ],
+        "explain": "\"Dama\" = Right.",
+        "explainFr": "« Dama » = Droite."
+      },
+      {
+        "id": "ha-k5c7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Distance, far\" in Hausa?",
+        "questionFr": "Comment dit-on « Distance, loin » en haoussa ?",
+        "correctAnswer": "Nisa",
+        "options": [
+          "Hanya",
+          "Nisa",
+          "Kusa",
+          "Gaba"
+        ],
+        "explain": "\"Nisa\" = Distance, far.",
+        "explainFr": "« Nisa » = Distance, loin."
+      },
+      {
+        "id": "ha-k5c7-m9",
+        "type": "multiple-choice",
+        "question": "Musa brought things for the shop and says: \"Kuɗin motarmu naira arba'in ne.\" Pay with ₦10 notes.",
+        "questionFr": "Musa a livré la boutique et dit : « Kuɗin motarmu naira arba'in ne. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Two fares: ₦40.",
+        "explainFr": "Deux trajets : 40 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Kuɗin motarmu naira arba'in ne.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k5c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Horse\" in Hausa?",
+        "questionFr": "Comment dit-on « Cheval » en haoussa ?",
+        "correctAnswer": "Doki",
+        "options": [
+          "Bas",
+          "Doki",
+          "Achaba",
+          "Mota"
+        ],
+        "explain": "\"Doki\" = Horse.",
+        "explainFr": "« Doki » = Cheval."
+      },
+      {
+        "id": "ha-k5c7-m11",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The motor park is on the right.",
+        "explainFr": "La gare routière est à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Tashar mota tana dama."
+        }
+      },
+      {
+        "id": "ha-k5c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"tafiya\" mean here: \"Tafiya ta yi daɗi\"?",
+        "questionFr": "Que veut dire « tafiya » ici : « Tafiya ta yi daɗi » ?",
+        "correctAnswer": "The journey",
+        "options": [
+          "The journey",
+          "The bus",
+          "The fare",
+          "The town"
+        ],
+        "correctAnswerFr": "Le voyage",
+        "optionsFr": [
+          "Le voyage",
+          "Le bus",
+          "Le trajet",
+          "La ville"
+        ],
+        "explain": "\"Ta yi daɗi\" = it was pleasant.",
+        "explainFr": "« Ta yi daɗi » = il était agréable."
+      },
+      {
+        "id": "ha-k5c7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Hanya\" mean?",
+        "questionFr": "Que veut dire « Hanya » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Road, way",
+          "Right",
+          "Distance, far",
+          "Straight on"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Route, chemin",
+          "Droite",
+          "Distance, loin",
+          "Tout droit"
+        ],
+        "explain": "\"Hanya\" = Road, way.",
+        "explainFr": "« Hanya » = Route, chemin."
+      },
+      {
+        "id": "ha-k5c7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Tsaya\" mean?",
+        "questionFr": "Que veut dire « Tsaya » ?",
+        "correctAnswer": "Stop",
+        "options": [
+          "Stop",
+          "Fare",
+          "Wait for me",
+          "Quickly"
+        ],
+        "correctAnswerFr": "Arrête",
+        "optionsFr": [
+          "Arrête",
+          "Prix du trajet",
+          "Attends-moi",
+          "Vite"
+        ],
+        "explain": "\"Tsaya\" = Stop.",
+        "explainFr": "« Tsaya » = Arrête."
+      },
+      {
+        "id": "ha-k5c7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Safe journey\" in Hausa?",
+        "questionFr": "Comment dit-on « Bon voyage » en haoussa ?",
+        "correctAnswer": "A sauka lafiya",
+        "options": [
+          "Gari",
+          "Dawo",
+          "A sauka lafiya",
+          "Ina hanya?"
+        ],
+        "explain": "\"A sauka lafiya\" = may you get down (arrive) in health: safe journey!",
+        "explainFr": "« A sauka lafiya » = puisses-tu descendre (arriver) en bonne santé : bon voyage !"
+      },
+      {
+        "id": "ha-k5c7-m16",
+        "type": "multiple-choice",
+        "question": "You want the achaba to stop. What do you shout?",
+        "questionFr": "Tu veux que la moto s'arrête. Que cries-tu ?",
+        "correctAnswer": "Tsaya!",
+        "options": [
+          "Tsaya!",
+          "Tafi!",
+          "Yi rawa!",
+          "Zo!"
+        ]
+      },
+      {
+        "id": "ha-k5c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Camel\" in Hausa?",
+        "questionFr": "Comment dit-on « Chameau » en haoussa ?",
+        "correctAnswer": "Raƙumi",
+        "options": [
+          "Achaba",
+          "Keke napep",
+          "Doki",
+          "Raƙumi"
+        ],
+        "explain": "\"Raƙumi\" = Camel.",
+        "explainFr": "« Raƙumi » = Chameau."
+      },
+      {
+        "id": "ha-k5c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Shiga\" mean?",
+        "questionFr": "Que veut dire « Shiga » ?",
+        "correctAnswer": "Get in, enter",
+        "options": [
+          "Stop",
+          "Get in, enter",
+          "Fare",
+          "Quickly"
+        ],
+        "correctAnswerFr": "Monter, entrer",
+        "optionsFr": [
+          "Arrête",
+          "Monter, entrer",
+          "Prix du trajet",
+          "Vite"
+        ],
+        "explain": "\"Shiga\" = Get in, enter.",
+        "explainFr": "« Shiga » = Monter, entrer."
+      },
+      {
+        "id": "ha-k5c7-q20",
+        "type": "multiple-choice",
+        "question": "Malam Garba: \"Ka san garin nan sosai!\" What do you know?",
+        "questionFr": "Malam Garba : « Ka san garin nan sosai ! » Que connais-tu ?",
+        "correctAnswer": "This town, well",
+        "options": [
+          "This town, well",
+          "Every proverb",
+          "Every song",
+          "Every price"
+        ],
+        "correctAnswerFr": "Bien cette ville",
+        "optionsFr": [
+          "Bien cette ville",
+          "Tous les proverbes",
+          "Toutes les chansons",
+          "Tous les prix"
+        ],
+        "explain": "\"Ka san\" = you know, \"garin nan\" = this town.",
+        "explainFr": "« Ka san » = tu connais, « garin nan » = cette ville.",
+        "talk": {
+          "who": "elder",
+          "line": "Ka san garin nan sosai!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-5
   // <<< new course end
   // STAGE 1 - MISSION 1: GREETINGS (20 questions, 10 will be randomly selected)
 
