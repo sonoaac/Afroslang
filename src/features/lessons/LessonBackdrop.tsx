@@ -5,12 +5,12 @@
 //   stage_N.webp   that stage's place from the village (square, obi, compound, shop, market, kitchen, festival)
 //   sprites        the people of that place, moved by CSS only (dance frames, masquerade sway, breathing)
 // Igbo and Yoruba (12/11, art/blender/yoruba_backdrops.py: granite inselbergs, rust zinc roofs, the Yoruba places)
-// have one; other languages render nothing.
+// and Hausa (12/13, hausa_backdrops.py: Kano plain, red mud + zanko) have one; other languages render nothing.
 import './LessonBackdrop.css';
 
 type Sprite = { src: string; alt?: string; x: number; h: number; anim: 'idle' | 'dance' | 'sway'; flip?: boolean; delay?: number };
 
-const BASE: Record<string, string> = { igbo: '/world/igbo/backdrop', yoruba: '/world/yoruba/backdrop' };
+const BASE: Record<string, string> = { igbo: '/world/igbo/backdrop', yoruba: '/world/yoruba/backdrop', hausa: '/world/hausa/backdrop' };
 // x = horizontal centre (% of the backdrop), h = height (% of the backdrop)
 const PEOPLE: Sprite[][] = [
   /* 1 square: elders greet under the big tree */   [{ src: 'elder', x: 38, h: 34, anim: 'idle' }, { src: 'woman', x: 45, h: 32, anim: 'idle', flip: true, delay: 0.8 }],
@@ -27,10 +27,15 @@ const PEOPLE_YO: Sprite[][] = PEOPLE.map((row, i) => (i === 6
   ? [{ src: 'dancer', x: 33, h: 35, anim: 'dance' }, { src: 'egungun', x: 42, h: 44, anim: 'sway' }, { src: 'dancer', x: 51, h: 35, anim: 'dance', flip: true, delay: 0.3 }]
   : row));
 
+/** Hausa (12/13, art/blender/hausa_backdrops.py): no masquerade; at the Durbar the elder stands between Sani's dancers. */
+const PEOPLE_HA: Sprite[][] = PEOPLE.map((row, i) => (i === 6
+  ? [{ src: 'dancer', x: 33, h: 35, anim: 'dance' }, { src: 'elder', x: 42, h: 35, anim: 'idle', delay: 0.5 }, { src: 'dancer', x: 51, h: 35, anim: 'dance', flip: true, delay: 0.3 }]
+  : row));
+
 export function LessonBackdrop({ languageId, stageId }: { languageId: string; stageId: string }) {
   const IGBO = BASE[languageId];
   if (!IGBO) return null;
-  const people = languageId === 'yoruba' ? PEOPLE_YO : PEOPLE;
+  const people = languageId === 'yoruba' ? PEOPLE_YO : languageId === 'hausa' ? PEOPLE_HA : PEOPLE;
   // localStorage 'afroslang_dev_backdrop' = 1..7 forces a stage (to check the art without playing that far)
   const forced = typeof localStorage !== 'undefined' ? parseInt(localStorage.getItem('afroslang_dev_backdrop') || '', 10) : NaN;
   const n = Math.min(7, Math.max(1, forced || parseInt(stageId.split('-').pop() || '1', 10) || 1));

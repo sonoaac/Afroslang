@@ -8,10 +8,12 @@
 // Igbo food words from the ELIAS (Harvard) Igbo food lesson; all lines need native review.
 
 import { YO_DISHES, YO_INGREDIENTS } from './dishes_yo';
+import { HA_DISHES, HA_INGREDIENTS } from './dishes_ha';
 
 export type Stall = 'veg' | 'grain' | 'oil';
 export type PotLook = 'broth' | 'oil' | 'egusi' | 'green' | 'red' | 'jollof' | 'cocoyam' | 'onugbu'
-  | 'water' | 'ewedu' | 'efo' | 'beans' | 'moin' | 'wraps';   // Yoruba (yoruba_kitchen_live.py)
+  | 'water' | 'ewedu' | 'efo' | 'beans' | 'moin' | 'wraps'   // Yoruba (yoruba_kitchen_live.py)
+  | 'rice' | 'fryoil' | 'kosai' | 'kuka';                     // Hausa (hausa_kitchen_live.py)
 type T = { en: string; fr: string };
 
 export interface Ingredient { id: string; ig: string; en: string; fr: string; stall: Stall; price: number; words: string[] }
@@ -176,8 +178,8 @@ export const DISHES: Dish[] = [
   },
 ];
 
-const DISHES_OF: Record<string, Dish[]> = { igbo: DISHES, yoruba: YO_DISHES };
-const INGREDIENTS_OF: Record<string, Record<string, Ingredient>> = { igbo: INGREDIENTS, yoruba: YO_INGREDIENTS };
+const DISHES_OF: Record<string, Dish[]> = { igbo: DISHES, yoruba: YO_DISHES, hausa: HA_DISHES };
+const INGREDIENTS_OF: Record<string, Record<string, Ingredient>> = { igbo: INGREDIENTS, yoruba: YO_INGREDIENTS, hausa: HA_INGREDIENTS };
 export const dishById = (id: string, lang = 'igbo') => { const l = DISHES_OF[lang] ?? DISHES; return l.find(d => d.id === id) ?? l[0]; };
 export const ingredientsOf = (lang = 'igbo') => INGREDIENTS_OF[lang] ?? INGREDIENTS;
 export const iconOf = (id: string, lang = 'igbo') => `/world/${DISHES_OF[lang] ? lang : 'igbo'}/food/${id}.webp`;
@@ -188,5 +190,7 @@ export const COOK_KIT: Record<string, CookKit> = {
     names: { yam: 'ji', wood: 'nkụ', salt: 'nnu', pepper: 'ose', plate: 'efere', pot: 'ite', fire: 'ọkụ', table: 'tebụl', nne: 'Nne' } },
   yoruba: { base: '/world/yoruba/live', cook: '/world/yoruba/talk/maami', who: 'Màámi', no: 'Rárá!', go: 'Ẹ jẹ́ ká se é!', thanks: 'Ẹ ṣé!',
     names: { yam: 'iṣu', wood: 'igi', salt: 'iyọ̀', pepper: 'ata', plate: 'àwo', pot: 'ìkòkò', fire: 'iná', table: 'tábìlì', nne: 'Màámi' } },
+  hausa: { base: '/world/hausa/live', cook: '/world/hausa/talk/inna', who: 'Inna', no: "A'a!", go: 'Mu dafa!', thanks: 'Na gode!',
+    names: { yam: 'doya', wood: 'itace', salt: 'gishiri', pepper: 'barkono', plate: 'faranti', pot: 'tukunya', fire: 'wuta', table: 'tebur', nne: 'Inna' } },
 };
 export const cookKit = (lang = 'igbo') => COOK_KIT[lang] ?? COOK_KIT.igbo;

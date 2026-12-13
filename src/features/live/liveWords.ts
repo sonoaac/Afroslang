@@ -56,7 +56,9 @@ export interface CookTask { kind: 'cook'; dish: string }
 /** stage 6 (Nne's Kitchen) lessons that each cook one real dish */
 export const COOK_LESSONS: Record<string, string> = { 'ig-s6-1': 'ji', 'ig-s6-3': 'egwusi', 'ig-s6-4': 'jollof', 'ig-s6-6': 'onugbu',
   // Yoruba, Màámi's kitchen (12/11, dishes_yo.ts)
-  'yo-k6a-1': 'iyan', 'yo-k6a-3': 'ewedu', 'yo-k6a-4': 'moinmoin', 'yo-k6a-6': 'eforiro' };
+  'yo-k6a-1': 'iyan', 'yo-k6a-3': 'ewedu', 'yo-k6a-4': 'moinmoin', 'yo-k6a-6': 'eforiro',
+  // Hausa, Inna's kitchen (12/13, dishes_ha.ts)
+  'ha-k6a-1': 'doya', 'ha-k6a-3': 'tuwo', 'ha-k6a-4': 'kosai', 'ha-k6a-6': 'kuka' };
 export const cookFor = (lessonId: string): CookTask | null => {
   const id = Object.keys(COOK_LESSONS).find(k => lessonId === k || lessonId.startsWith(k + '-'));
   return id ? { kind: 'cook', dish: COOK_LESSONS[id] } : null;

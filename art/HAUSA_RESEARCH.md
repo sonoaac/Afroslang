@@ -85,3 +85,16 @@ Wikibooks Miyan Kuka / Miyan Taushe, EatWellAbi tuwo shinkafa.
 - Routine: farka, gari ya waye, yi wanka, goge haƙora, sa tufafi; chores share / ɗebo ruwa / wanke kwanuka; tsintsiya maɗaurinki ɗaya (unity saying).
 - Night: Sai da safe → Allah ya kai mu. House: tsakar gida (courtyard), ƙofa, taga, kujera, tabarma, fitila. Animals: akuya, kaza / kaji, kare, mage (also kyanwa), tunkiya; Gizo the spider + wife Ƙoƙi = trickster tales.
 - Native review especially: "Juya ta a hankali", "Ka san gidan nan kamar tafin hannunka", "Kai mai ƙwazo ne".
+
+## Stage 7, Hawan Sallah (12/13)
+- Durbar (Hawan Sallah): horsemen in front of the Emir's palace after Eid prayers; Hawan Daushe in Kano; kalangu talking drum,
+  the Emir's big state umbrella; greetings "Barka da Sallah" → "Barka kaɗai"; wish "Allah ya maimaita mana" → "Amin".
+- Names: day names Ladi (Sunday girl), Talatu, Jummai, Asabe, Danladi; twins Hassan / Husaini, Hassana / Husaina, child after
+  twins Gambo; Tanko / Kande (boy / girl after many of the other sex); laƙabi nicknames (Audu for Abdullahi, Sule for
+  Sulaiman, Garba); kirari praise names. Naming day (ranar suna) on the 7th day: "Barka da haihuwa", "Allah ya raya".
+- Tatsuniya: teller "Ga ta nan, ga ta nanku!" → "Ta zo mu ji ta!"; "Wata rana …"; Gizo the spider and his wife Ƙoƙi; the
+  ending "Ƙurunƙus" (the tale is cut off). Gizo stories here are examples, not one fixed canon.
+- Town map / backdrops / dishes (12/13): `art/blender/hausa_village_src.py` (Kano look: red-ochre mud, flat roofs with zanko
+  horns, zanen gida relief, neem + baobab; places ha-gate, ha-palace, ha-school, ha-shop, ha-market with Kofar Mata dye pits,
+  ha-kitchen, ha-durbar with the state umbrella), `hausa_backdrops.py` (Kano plain, Dala-like rock hills, millet), dishes in
+  `notes/hausa-dishes.md`.

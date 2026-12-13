@@ -11,6 +11,7 @@
 
 import igboArt from './art/igbo.json';
 import yorubaArt from './art/yoruba.json';
+import hausaArt from './art/hausa.json';
 
 export type PlaceKind = 'square' | 'obi' | 'compound' | 'shop' | 'market' | 'kitchen' | 'festival';
 
@@ -204,6 +205,29 @@ WORLDS.yoruba = withArt({
   road: IGBO_WORLD.road,
   places: STAGE_PLANS.yoruba.map((st, i) => ({ ...st, ...YO_HOSTS[i], roadIndex: 0 })),
 }, yorubaArt as WorldArt);
+
+/** The Hausa city map (12/13, art/blender/hausa_village.py): Kano-style, one place per stage. Lines need native review. */
+const HA_HOSTS: Array<Pick<PlaceDef, 'id' | 'kind' | 'host' | 'hostFr' | 'line' | 'lineEn' | 'lineFr'>> = [
+  { id: 'ha-gate', kind: 'square', host: 'Amina, at the city gate', hostFr: 'Amina, à la porte de la ville',
+    line: 'Ina kwana! Ina gajiya?', lineEn: 'Good morning! How is the tiredness?', lineFr: 'Bonjour ! Et la fatigue ?' },
+  { id: 'ha-palace', kind: 'obi', host: 'Malam Garba at Gidan Sarki', hostFr: 'Malam Garba au Gidan Sarki',
+    line: 'Barka da zuwa Gidan Sarki.', lineEn: "Welcome to the Emir's palace.", lineFr: "Bienvenue au palais de l'émir." },
+  { id: 'ha-school', kind: 'compound', host: 'Malama, the food stall, then the kitchen', hostFr: "Malama, l'étal, puis la cuisine",
+    line: 'Ku tashi! Ɗauki jaka.', lineEn: 'Stand up! Take your bag.', lineFr: 'Levez-vous ! Prends ton sac.' },
+  { id: 'ha-shop', kind: 'shop', host: 'Mai Shago, the shopkeeper', hostFr: 'Mai Shago, le boutiquier',
+    line: 'Me kuke so?', lineEn: 'What do you want?', lineFr: 'Que voulez-vous ?' },
+  { id: 'ha-market', kind: 'market', host: 'The sellers at the Kasuwa', hostFr: 'Les vendeurs du Kasuwa',
+    line: 'Nawa ne?', lineEn: 'How much is it?', lineFr: 'Combien ça coûte ?' },
+  { id: 'ha-kitchen', kind: 'kitchen', host: 'Inna, cooking tuwo', hostFr: 'Inna, qui prépare le tuwo',
+    line: 'Zo ka ci abinci!', lineEn: 'Come and eat!', lineFr: 'Viens manger !' },
+  { id: 'ha-durbar', kind: 'festival', host: 'The whole city', hostFr: 'Toute la ville',
+    line: 'Barka da Sallah!', lineEn: 'Happy Sallah!', lineFr: 'Bonne fête !' },
+];
+WORLDS.hausa = withArt({
+  languageId: 'hausa', title: 'Your city', titleFr: 'Ta ville',
+  road: IGBO_WORLD.road,
+  places: STAGE_PLANS.hausa.map((st, i) => ({ ...st, ...HA_HOSTS[i], roadIndex: 0 })),
+}, hausaArt as WorldArt);
 
 /** The place (name + sections) of a stage: from the village map, or from the stage plan. */
 export function stagePlace(languageId: string | undefined, stageIndex: number): StagePlace | null {
