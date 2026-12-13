@@ -26,6 +26,12 @@ import HA_FOOD from './art/ha_act_food.json';
 import HA_KITCHEN from './art/ha_act_kitchen.json';
 import HA_SHOP from './art/ha_act_shop.json';
 import HA_CLOTH from './art/ha_act_cloth.json';
+import SW_OBI from './art/sw_act_obi.json';
+import SW_SCHOOL from './art/sw_act_school.json';
+import SW_FOOD from './art/sw_act_food.json';
+import SW_KITCHEN from './art/sw_act_kitchen.json';
+import SW_SHOP from './art/sw_act_shop.json';
+import SW_CLOTH from './art/sw_act_cloth.json';
 
 export type Role = 'woman' | 'ugo' | 'elder' | 'obinna';
 export type SceneKey = 'obi' | 'food' | 'kitchen' | 'cloth' | 'shop' | 'school' | 'road' | 'ball';
@@ -158,7 +164,36 @@ export const HAUSA_PACK: LangPack = {
   no: "A'a!", good: 'Da kyau!', thanks: 'Na gode!', yesGood: 'Ee! Da kyau!', myName: 'Sunana',
 };
 
-const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK };
+const SW_NUM = ['moja', 'mbili', 'tatu', 'nne', 'tano', 'sita', 'saba', 'nane', 'tisa', 'kumi'];
+const SW_TENS: Record<number, string> = { 20: 'ishirini', 30: 'thelathini', 40: 'arobaini', 50: 'hamsini', 60: 'sitini', 70: 'sabini', 80: 'themanini', 90: 'tisini', 100: 'mia moja' };
+/** Swahili numbers in the form used with class 9/10 nouns (ndizi tatu, shilingi kumi, sahani mbili) */
+export function swahiliNumber(n: number): string {
+  if (n >= 1 && n <= 10) return SW_NUM[n - 1];
+  if (n > 10 && n < 20) return `kumi na ${SW_NUM[n - 11]}`;
+  return SW_TENS[n] ?? String(n);
+}
+
+export const SWAHILI_PACK: LangPack = {
+  id: 'swahili', name: 'Swahili', art: '/world/swahili',
+  cast: { woman: 'Zawadi', ugo: 'Juma', elder: 'Mzee Bakari', obinna: 'Hamisi' },
+  noPoses: ['obinna'],
+  number: swahiliNumber,
+  // every scene is a Swahili render of the Igbo layout (art/blender/swahili_scene.py); the elder's house plays the Obi
+  scenes: { ...IGBO_PACK.scenes, obi: SW_OBI, school: SW_SCHOOL, food: SW_FOOD, kitchen: SW_KITCHEN, shop: SW_SHOP, cloth: SW_CLOTH },
+  alt: {
+    obi: ["Mzee Bakari's house with the carved door", 'La maison de Mzee Bakari avec la porte sculptée'],
+    food: ['A food stall (kibanda cha chakula) after school', "Un étal de nourriture (kibanda cha chakula) après l'école"],
+    kitchen: ["Mama's kitchen with the fire", 'La cuisine de Mama avec le feu'],
+    cloth: ['A kanga stall at the Sokoni', 'Un étal de kangas au Sokoni'],
+    shop: ["Mama Rehema's duka", 'La boutique de Mama Rehema'],
+  },
+  body: { head: 'kichwa', eye: 'jicho', nose: 'pua', mouth: 'mdomo', ear: 'sikio', hand: 'mkono', belly: 'tumbo', leg: 'mguu' },
+  roadTags: { ahead: ['Sokoni', 'market', 'marché'], left: ['Nyumbani', 'home', 'maison'], right: ['Shuleni', 'school', 'école'] },
+  chalk: ['a e i o u', 'Jambo!'],
+  no: 'Hapana!', good: 'Vizuri!', thanks: 'Asante!', yesGood: 'Ndiyo! Vizuri!', myName: 'Jina langu ni',
+};
+
+const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK };
 
 /** the pack of a language, or null when it has no world yet (plain lessons only) */
 export const packOf = (lang?: string | null): LangPack | null => (lang ? PACKS[lang] ?? null : null);

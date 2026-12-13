@@ -1,4 +1,5 @@
 import { swahiliStages } from './swahili-structured';
+import { swahiliLessons } from './swahili';
 import { igboLessons } from './igbo';
 import { hausaLessons } from './hausa';
 import { yorubaLessons } from './yoruba';
@@ -160,7 +161,7 @@ function createReviewLesson(languageId: AfricanLanguage, stageId: string, stageI
 function rawLessonsForLanguage(languageId: AfricanLanguage): any[] {
   switch (languageId) {
     case 'swahili':
-      return swahiliStages.flatMap(s => s.lessons ?? []);
+      return [...(swahiliLessons as any[]), ...swahiliStages.flatMap(s => s.lessons ?? [])];
     case 'hausa':
       return hausaLessons as any[];
     case 'yoruba':
