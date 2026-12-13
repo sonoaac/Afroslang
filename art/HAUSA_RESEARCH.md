@@ -47,3 +47,13 @@ Wikibooks Miyan Kuka / Miyan Taushe, EatWellAbi tuwo shinkafa.
 - Karin magana (proverbs) used: Rashin sani ya fi dare duhu; Hannu ɗaya ba ya ɗaukar jinka; Haƙuri maganin duniya;
   Sannu sannu ba ta hana zuwa; Zomo ba ya kamuwa daga zaune; Abin da ka shuka shi za ka girba. Forms vary by speaker
   (e.g. "bai hana" / "ba ta hana"): these need a native speaker's check before release.
+
+## Stage 3, school + food stall + numbers (12/13)
+- School: makaranta, malami / malama (teacher; pupils say Malam / Malama), ɗalibi / ɗaliba, allo (board; first the
+  wooden Qur'anic-school slate), alli (chalk), littafi, jaka. Class commands use ku (you all): Ku tashi, Ku zauna, Ku saurara, Ku yi shiru.
+- Writing: Boko (Latin, adds ɓ ɗ ƙ ƴ, no p q v x; loans say f for p: fensir) and Ajami (Hausa in Arabic letters, centuries old).
+- Food stall: masara (corn), barkono (pepper), agade (plantain; ayaba = banana), doya (yam), kuɗi (money), rumfa (stall).
+  Kitchen: itace (firewood), wuta (fire), gishiri (salt), faranti (plate), tukunya (pot); "abinci ya nuna" = the food is cooked.
+- Numbers: same forms for counting and things, after the noun (doya biyu). 11-19 = goma sha ɗaya … goma sha tara
+  ("ten and …"), 20 ashirin. Age: Shekarunka / shekarunki nawa? -> Shekaruna goma. Ranar haihuwa = birthday.
+- Native review especially: agade, "Agade nake so", "Karɓi kuɗi" (grade 2 -i form), "Ka fitar da biro".
