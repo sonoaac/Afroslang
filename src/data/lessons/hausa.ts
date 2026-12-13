@@ -22955,8 +22955,8 @@ export const hausaLessons: Array<RawLesson | Lesson> = [
       {
         "id": "ha-k3c2-q7",
         "type": "multiple-choice",
-        "question": "What does \"Kwai\" mean?",
-        "questionFr": "Que veut dire « Kwai » ?",
+        "question": "What does \"Ƙwai\" mean?",
+        "questionFr": "Que veut dire « Ƙwai » ?",
         "correctAnswer": "Egg",
         "options": [
           "Eleven",
@@ -22971,8 +22971,8 @@ export const hausaLessons: Array<RawLesson | Lesson> = [
           "Treize",
           "Œuf"
         ],
-        "explain": "\"Kwai\" = Egg.",
-        "explainFr": "« Kwai » = Œuf."
+        "explain": "\"Ƙwai\" = Egg.",
+        "explainFr": "« Ƙwai » = Œuf."
       },
       {
         "id": "ha-k3c2-q8",
@@ -22999,8 +22999,8 @@ export const hausaLessons: Array<RawLesson | Lesson> = [
       {
         "id": "ha-k3c2-q9",
         "type": "multiple-choice",
-        "question": "Amina buys \"kwai goma sha biyu\". How many eggs?",
-        "questionFr": "Amina achète « kwai goma sha biyu ». Combien d'œufs ?",
+        "question": "Amina buys \"ƙwai goma sha biyu\". How many eggs?",
+        "questionFr": "Amina achète « ƙwai goma sha biyu ». Combien d'œufs ?",
         "correctAnswer": "12",
         "options": [
           "12",
@@ -23008,11 +23008,11 @@ export const hausaLessons: Array<RawLesson | Lesson> = [
           "20",
           "11"
         ],
-        "explain": "\"Kwai\" = egg(s).",
-        "explainFr": "« Kwai » = œuf(s).",
+        "explain": "\"Ƙwai\" = egg(s).",
+        "explainFr": "« Ƙwai » = œuf(s).",
         "talk": {
           "who": "ada",
-          "line": "Ina son kwai goma sha biyu."
+          "line": "Ina son ƙwai goma sha biyu."
         }
       },
       {
@@ -23020,15 +23020,15 @@ export const hausaLessons: Array<RawLesson | Lesson> = [
         "type": "multiple-choice",
         "question": "How do you say \"Egg\" in Hausa?",
         "questionFr": "Comment dit-on « Œuf » en haoussa ?",
-        "correctAnswer": "Kwai",
+        "correctAnswer": "Ƙwai",
         "options": [
           "Goma sha uku",
-          "Kwai",
+          "Ƙwai",
           "Lamba",
           "Goma sha ɗaya"
         ],
-        "explain": "\"Kwai\" = Egg.",
-        "explainFr": "« Kwai » = Œuf."
+        "explain": "\"Ƙwai\" = Egg.",
+        "explainFr": "« Ƙwai » = Œuf."
       },
       {
         "id": "ha-k3c2-q11",
@@ -23105,7 +23105,7 @@ export const hausaLessons: Array<RawLesson | Lesson> = [
         "correctAnswer": "Goma sha uku",
         "options": [
           "Goma sha uku",
-          "Kwai",
+          "Ƙwai",
           "Goma sha biyu",
           "Goma sha huɗu"
         ],
@@ -24149,15 +24149,15 @@ export const hausaLessons: Array<RawLesson | Lesson> = [
         "type": "multiple-choice",
         "question": "How do you say \"Egg\" in Hausa?",
         "questionFr": "Comment dit-on « Œuf » en haoussa ?",
-        "correctAnswer": "Kwai",
+        "correctAnswer": "Ƙwai",
         "options": [
           "Goma sha uku",
-          "Kwai",
+          "Ƙwai",
           "Lamba",
           "Goma sha ɗaya"
         ],
-        "explain": "\"Kwai\" = Egg.",
-        "explainFr": "« Kwai » = Œuf."
+        "explain": "\"Ƙwai\" = Egg.",
+        "explainFr": "« Ƙwai » = Œuf."
       },
       {
         "id": "ha-k3c5-q20",
@@ -24281,15 +24281,15 @@ export const hausaLessons: Array<RawLesson | Lesson> = [
         "type": "multiple-choice",
         "question": "How do you say \"Egg\" in Hausa?",
         "questionFr": "Comment dit-on « Œuf » en haoussa ?",
-        "correctAnswer": "Kwai",
+        "correctAnswer": "Ƙwai",
         "options": [
           "Goma sha uku",
-          "Kwai",
+          "Ƙwai",
           "Lamba",
           "Goma sha ɗaya"
         ],
-        "explain": "\"Kwai\" = Egg.",
-        "explainFr": "« Kwai » = Œuf."
+        "explain": "\"Ƙwai\" = Egg.",
+        "explainFr": "« Ƙwai » = Œuf."
       },
       {
         "id": "ha-k3c6-q6",
@@ -24352,8 +24352,8 @@ export const hausaLessons: Array<RawLesson | Lesson> = [
       {
         "id": "ha-k3c6-q9",
         "type": "multiple-choice",
-        "question": "What does \"Kwai\" mean?",
-        "questionFr": "Que veut dire « Kwai » ?",
+        "question": "What does \"Ƙwai\" mean?",
+        "questionFr": "Que veut dire « Ƙwai » ?",
         "correctAnswer": "Egg",
         "options": [
           "Eleven",
@@ -24368,8 +24368,8 @@ export const hausaLessons: Array<RawLesson | Lesson> = [
           "Treize",
           "Œuf"
         ],
-        "explain": "\"Kwai\" = Egg.",
-        "explainFr": "« Kwai » = Œuf."
+        "explain": "\"Ƙwai\" = Egg.",
+        "explainFr": "« Ƙwai » = Œuf."
       },
       {
         "id": "ha-k3c6-q10",
@@ -24902,6 +24902,8237 @@ export const hausaLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-3
+  // >>> stage-4 (art/lessons/hausa_stage4.py)
+  {
+    "id": "ha-k4a-1",
+    "stageId": "hausa-stage-4",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Shago: things in the shop",
+    "titleFr": "Shago : les choses de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4a1-q1",
+        "type": "multiple-choice",
+        "question": "You mind Mai Shago's shop. A customer comes in. What do you ask?",
+        "questionFr": "Tu gardes la boutique de Mai Shago. Un client entre. Que demandes-tu ?",
+        "correctAnswer": "Me kuke so?",
+        "options": [
+          "Me kuke so?",
+          "Wane ne?",
+          "Sai an jima!",
+          "Ku zauna."
+        ],
+        "explain": "\"Me kuke so?\" = what do you want? (ku = you, polite). To a boy: \"Me kake so?\", to a girl: \"Me kike so?\"",
+        "explainFr": "« Me kuke so ? » = que voulez-vous ? (ku = vous, poli). À un garçon : « Me kake so ? », à une fille : « Me kike so ? »"
+      },
+      {
+        "id": "ha-k4a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Shago\" mean?",
+        "questionFr": "Que veut dire « Shago » ?",
+        "correctAnswer": "Shop",
+        "options": [
+          "Bread",
+          "Shop",
+          "Egg",
+          "Soap"
+        ],
+        "correctAnswerFr": "Boutique",
+        "optionsFr": [
+          "Pain",
+          "Boutique",
+          "Œuf",
+          "Savon"
+        ],
+        "explain": "\"Shago\" = a small shop; the shopkeeper is \"mai shago\" (owner of the shop).",
+        "explainFr": "« Shago » = une petite boutique ; le boutiquier est « mai shago » (le propriétaire de la boutique)."
+      },
+      {
+        "id": "ha-k4a1-q3",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Ba ni sabulu.\"",
+        "questionFr": "Fais ce que demande Musa : « Ba ni sabulu. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Sabulu\" = soap: the bars at the left of the counter.",
+        "explainFr": "« Sabulu » = savon : les pains à gauche du comptoir.",
+        "act": {
+          "scene": "shop",
+          "line": "Ba ni sabulu.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k4a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Sabulu\" mean?",
+        "questionFr": "Que veut dire « Sabulu » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Sugar",
+          "Soap",
+          "Rice",
+          "Egg"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Sucre",
+          "Savon",
+          "Riz",
+          "Œuf"
+        ],
+        "explain": "\"Sabulu\" = Soap.",
+        "explainFr": "« Sabulu » = Savon."
+      },
+      {
+        "id": "ha-k4a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Burodi\" mean?",
+        "questionFr": "Que veut dire « Burodi » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Palm oil",
+          "Egg",
+          "Bread",
+          "Soap"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Huile de palme",
+          "Œuf",
+          "Pain",
+          "Savon"
+        ],
+        "explain": "\"Burodi\" = Bread.",
+        "explainFr": "« Burodi » = Pain."
+      },
+      {
+        "id": "ha-k4a1-q6",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Don Allah, ba ni burodi.\"",
+        "questionFr": "Fais ce que demande Amina : « Don Allah, ba ni burodi. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Burodi\" = bread.",
+        "explainFr": "« Burodi » = pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Don Allah, ba ni burodi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙwai\" mean?",
+        "questionFr": "Que veut dire « Ƙwai » ?",
+        "correctAnswer": "Egg",
+        "options": [
+          "Egg",
+          "Rice",
+          "Soap",
+          "Bread"
+        ],
+        "correctAnswerFr": "Œuf",
+        "optionsFr": [
+          "Œuf",
+          "Riz",
+          "Savon",
+          "Pain"
+        ],
+        "explain": "\"Ƙwai\" = Egg.",
+        "explainFr": "« Ƙwai » = Œuf."
+      },
+      {
+        "id": "ha-k4a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Man ja\" mean?",
+        "questionFr": "Que veut dire « Man ja » ?",
+        "correctAnswer": "Palm oil",
+        "options": [
+          "Palm oil",
+          "Rice",
+          "Soap",
+          "Egg"
+        ],
+        "correctAnswerFr": "Huile de palme",
+        "optionsFr": [
+          "Huile de palme",
+          "Riz",
+          "Savon",
+          "Œuf"
+        ],
+        "explain": "\"Man ja\" = red oil: palm oil (mai = oil, ja = red).",
+        "explainFr": "« Man ja » = huile rouge : l'huile de palme (mai = huile, ja = rouge)."
+      },
+      {
+        "id": "ha-k4a1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Ina son ƙwai.\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Ina son ƙwai. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Ƙwai\" = eggs: say the ƙ with a pop.",
+        "explainFr": "« Ƙwai » = œufs : dis le ƙ avec un claquement.",
+        "act": {
+          "scene": "shop",
+          "line": "Ina son ƙwai.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k4a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Shinkafa\" mean?",
+        "questionFr": "Que veut dire « Shinkafa » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Palm oil",
+          "Sugar",
+          "Rice",
+          "Soap"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Huile de palme",
+          "Sucre",
+          "Riz",
+          "Savon"
+        ],
+        "explain": "\"Shinkafa\" = Rice.",
+        "explainFr": "« Shinkafa » = Riz."
+      },
+      {
+        "id": "ha-k4a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Sukari\" mean?",
+        "questionFr": "Que veut dire « Sukari » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Rice",
+          "Soap",
+          "Sugar",
+          "Palm oil"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Riz",
+          "Savon",
+          "Sucre",
+          "Huile de palme"
+        ],
+        "explain": "\"Sukari\" = Sugar.",
+        "explainFr": "« Sukari » = Sucre."
+      },
+      {
+        "id": "ha-k4a1-q12",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ba ni man ja.\"",
+        "questionFr": "Fais ce que demande Amina : « Ba ni man ja. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Palm oil for the soup.",
+        "explainFr": "De l'huile de palme pour la sauce.",
+        "act": {
+          "scene": "shop",
+          "line": "Ba ni man ja.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Hausa?",
+        "questionFr": "Comment dit-on « Savon » en haoussa ?",
+        "correctAnswer": "Sabulu",
+        "options": [
+          "Man ja",
+          "Shago",
+          "Sabulu",
+          "Sukari"
+        ],
+        "explain": "\"Sabulu\" = Soap.",
+        "explainFr": "« Sabulu » = Savon."
+      },
+      {
+        "id": "ha-k4a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shop\" in Hausa?",
+        "questionFr": "Comment dit-on « Boutique » en haoussa ?",
+        "correctAnswer": "Shago",
+        "options": [
+          "Shinkafa",
+          "Shago",
+          "Burodi",
+          "Man ja"
+        ],
+        "explain": "\"Shago\" = a small shop; the shopkeeper is \"mai shago\" (owner of the shop).",
+        "explainFr": "« Shago » = une petite boutique ; le boutiquier est « mai shago » (le propriétaire de la boutique)."
+      },
+      {
+        "id": "ha-k4a1-q15",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Shinkafa nake so.\"",
+        "questionFr": "Fais ce que demande Musa : « Shinkafa nake so. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the bread",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "It is rice that I want.",
+        "explainFr": "C'est du riz que je veux.",
+        "act": {
+          "scene": "shop",
+          "line": "Shinkafa nake so.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k4a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Palm oil\" in Hausa?",
+        "questionFr": "Comment dit-on « Huile de palme » en haoussa ?",
+        "correctAnswer": "Man ja",
+        "options": [
+          "Shinkafa",
+          "Man ja",
+          "Ƙwai",
+          "Burodi"
+        ],
+        "explain": "\"Man ja\" = red oil: palm oil (mai = oil, ja = red).",
+        "explainFr": "« Man ja » = huile rouge : l'huile de palme (mai = huile, ja = rouge)."
+      },
+      {
+        "id": "ha-k4a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Hausa?",
+        "questionFr": "Comment dit-on « Riz » en haoussa ?",
+        "correctAnswer": "Shinkafa",
+        "options": [
+          "Sabulu",
+          "Ƙwai",
+          "Shinkafa",
+          "Burodi"
+        ],
+        "explain": "\"Shinkafa\" = Rice.",
+        "explainFr": "« Shinkafa » = Riz."
+      },
+      {
+        "id": "ha-k4a1-q18",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Don Allah, sukari kaɗan.\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Don Allah, sukari kaɗan. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Kaɗan\" = a little.",
+        "explainFr": "« Kaɗan » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Don Allah, sukari kaɗan.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k4a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Hausa?",
+        "questionFr": "Comment dit-on « Pain » en haoussa ?",
+        "correctAnswer": "Burodi",
+        "options": [
+          "Ƙwai",
+          "Burodi",
+          "Sabulu",
+          "Sukari"
+        ],
+        "explain": "\"Burodi\" = Bread.",
+        "explainFr": "« Burodi » = Pain."
+      },
+      {
+        "id": "ha-k4a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Egg\" in Hausa?",
+        "questionFr": "Comment dit-on « Œuf » en haoussa ?",
+        "correctAnswer": "Ƙwai",
+        "options": [
+          "Man ja",
+          "Ƙwai",
+          "Sukari",
+          "Shinkafa"
+        ],
+        "explain": "\"Ƙwai\" = Egg.",
+        "explainFr": "« Ƙwai » = Œuf."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4a-2",
+    "stageId": "hausa-stage-4",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Launi: colours",
+    "titleFr": "Launi : les couleurs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ba ni jan kofi.\"",
+        "questionFr": "Fais ce que demande Amina : « Ba ni jan kofi. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The colour comes BEFORE the thing with -n: ja + n = jan kofi, red cup.",
+        "explainFr": "La couleur vient AVANT la chose avec -n : ja + n = jan kofi, tasse rouge.",
+        "act": {
+          "scene": "shop",
+          "line": "Ba ni jan kofi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Launi\" mean?",
+        "questionFr": "Que veut dire « Launi » ?",
+        "correctAnswer": "Colour",
+        "options": [
+          "Colour",
+          "Yellow",
+          "Cup",
+          "White"
+        ],
+        "correctAnswerFr": "Couleur",
+        "optionsFr": [
+          "Couleur",
+          "Jaune",
+          "Tasse",
+          "Blanc"
+        ],
+        "explain": "\"Launi\" = Colour.",
+        "explainFr": "« Launi » = Couleur."
+      },
+      {
+        "id": "ha-k4a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ja\" mean?",
+        "questionFr": "Que veut dire « Ja » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Black",
+          "Yellow",
+          "Colour",
+          "Red"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Noir",
+          "Jaune",
+          "Couleur",
+          "Rouge"
+        ],
+        "explain": "\"Ja\" = Red.",
+        "explainFr": "« Ja » = Rouge."
+      },
+      {
+        "id": "ha-k4a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Fari\" mean?",
+        "questionFr": "Que veut dire « Fari » ?",
+        "correctAnswer": "White",
+        "options": [
+          "Yellow",
+          "Black",
+          "White",
+          "Colour"
+        ],
+        "correctAnswerFr": "Blanc",
+        "optionsFr": [
+          "Jaune",
+          "Noir",
+          "Blanc",
+          "Couleur"
+        ],
+        "explain": "\"Fari\" = White.",
+        "explainFr": "« Fari » = Blanc."
+      },
+      {
+        "id": "ha-k4a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Farin kofi, don Allah.\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Farin kofi, don Allah. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Fari\" = white: farin kofi.",
+        "explainFr": "« Fari » = blanc : farin kofi.",
+        "act": {
+          "scene": "shop",
+          "line": "Farin kofi, don Allah.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k4a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Baƙi\" mean?",
+        "questionFr": "Que veut dire « Baƙi » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Red",
+          "White",
+          "Black",
+          "Cup"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Rouge",
+          "Blanc",
+          "Noir",
+          "Tasse"
+        ],
+        "explain": "\"Baƙi\" = Black.",
+        "explainFr": "« Baƙi » = Noir."
+      },
+      {
+        "id": "ha-k4a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Rawaya\" mean?",
+        "questionFr": "Que veut dire « Rawaya » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "Red",
+          "Cup",
+          "Yellow",
+          "Black"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Rouge",
+          "Tasse",
+          "Jaune",
+          "Noir"
+        ],
+        "explain": "\"Rawaya\" = Yellow.",
+        "explainFr": "« Rawaya » = Jaune."
+      },
+      {
+        "id": "ha-k4a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kofi\" mean?",
+        "questionFr": "Que veut dire « Kofi » ?",
+        "correctAnswer": "Cup",
+        "options": [
+          "Colour",
+          "Yellow",
+          "Black",
+          "Cup"
+        ],
+        "correctAnswerFr": "Tasse",
+        "optionsFr": [
+          "Couleur",
+          "Jaune",
+          "Noir",
+          "Tasse"
+        ],
+        "explain": "\"Kofi\" = Cup.",
+        "explainFr": "« Kofi » = Tasse."
+      },
+      {
+        "id": "ha-k4a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Ina son baƙin kofi.\"",
+        "questionFr": "Fais ce que demande Musa : « Ina son baƙin kofi. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Baƙi\" = black: baƙin kofi.",
+        "explainFr": "« Baƙi » = noir : baƙin kofi.",
+        "act": {
+          "scene": "shop",
+          "line": "Ina son baƙin kofi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k4a2-q10",
+        "type": "type-answer",
+        "question": "Type \"Red\" in Hausa",
+        "questionFr": "Écris « Rouge » en haoussa",
+        "correctAnswer": "Ja",
+        "explain": "\"Ja\" = Red.",
+        "explainFr": "« Ja » = Rouge."
+      },
+      {
+        "id": "ha-k4a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black\" in Hausa?",
+        "questionFr": "Comment dit-on « Noir » en haoussa ?",
+        "correctAnswer": "Baƙi",
+        "options": [
+          "Fari",
+          "Rawaya",
+          "Kofi",
+          "Baƙi"
+        ],
+        "explain": "\"Baƙi\" = Black.",
+        "explainFr": "« Baƙi » = Noir."
+      },
+      {
+        "id": "ha-k4a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Hausa?",
+        "questionFr": "Comment dit-on « Tasse » en haoussa ?",
+        "correctAnswer": "Kofi",
+        "options": [
+          "Ja",
+          "Baƙi",
+          "Kofi",
+          "Launi"
+        ],
+        "explain": "\"Kofi\" = Cup.",
+        "explainFr": "« Kofi » = Tasse."
+      },
+      {
+        "id": "ha-k4a2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Kofi mai launin rawaya nake so.\"",
+        "questionFr": "Fais ce que demande Amina : « Kofi mai launin rawaya nake so. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Mai launin rawaya\" = with a yellow colour.",
+        "explainFr": "« Mai launin rawaya » = de couleur jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Kofi mai launin rawaya nake so.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Colour\" in Hausa?",
+        "questionFr": "Comment dit-on « Couleur » en haoussa ?",
+        "correctAnswer": "Launi",
+        "options": [
+          "Launi",
+          "Baƙi",
+          "Kofi",
+          "Rawaya"
+        ],
+        "explain": "\"Launi\" = Colour.",
+        "explainFr": "« Launi » = Couleur."
+      },
+      {
+        "id": "ha-k4a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Hausa?",
+        "questionFr": "Comment dit-on « Blanc » en haoussa ?",
+        "correctAnswer": "Fari",
+        "options": [
+          "Launi",
+          "Rawaya",
+          "Fari",
+          "Ja"
+        ],
+        "explain": "\"Fari\" = White.",
+        "explainFr": "« Fari » = Blanc."
+      },
+      {
+        "id": "ha-k4a2-q16",
+        "type": "multiple-choice",
+        "question": "Musa asks \"Wane launi kake so?\" What does he want to know?",
+        "questionFr": "Musa demande « Wane launi kake so ? » Que veut-il savoir ?",
+        "correctAnswer": "Which colour you want",
+        "options": [
+          "Which colour you want",
+          "How much it is",
+          "Where the shop is",
+          "Who you are"
+        ],
+        "correctAnswerFr": "Quelle couleur tu veux",
+        "optionsFr": [
+          "Quelle couleur tu veux",
+          "Combien ça coûte",
+          "Où est la boutique",
+          "Qui tu es"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Wane launi kake so?"
+        }
+      },
+      {
+        "id": "ha-k4a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Hausa?",
+        "questionFr": "Comment dit-on « Jaune » en haoussa ?",
+        "correctAnswer": "Rawaya",
+        "options": [
+          "Kofi",
+          "Ja",
+          "Rawaya",
+          "Fari"
+        ],
+        "explain": "\"Rawaya\" = Yellow.",
+        "explainFr": "« Rawaya » = Jaune."
+      },
+      {
+        "id": "ha-k4a2-q18",
+        "type": "type-answer",
+        "question": "Type \"Colour\" in Hausa",
+        "questionFr": "Écris « Couleur » en haoussa",
+        "correctAnswer": "Launi",
+        "explain": "\"Launi\" = Colour.",
+        "explainFr": "« Launi » = Couleur."
+      },
+      {
+        "id": "ha-k4a2-q19",
+        "type": "multiple-choice",
+        "question": "Blood, ripe pepper and palm oil are all...",
+        "questionFr": "Le sang, le piment mûr et l'huile de palme sont tous...",
+        "correctAnswer": "ja",
+        "options": [
+          "ja",
+          "fari",
+          "baƙi",
+          "rawaya"
+        ]
+      },
+      {
+        "id": "ha-k4a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red\" in Hausa?",
+        "questionFr": "Comment dit-on « Rouge » en haoussa ?",
+        "correctAnswer": "Ja",
+        "options": [
+          "Rawaya",
+          "Ja",
+          "Baƙi",
+          "Launi"
+        ],
+        "explain": "\"Ja\" = Red.",
+        "explainFr": "« Ja » = Rouge."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4a-3",
+    "stageId": "hausa-stage-4",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Nawa ne? Prices in naira",
+    "titleFr": "Nawa ne ? Les prix en naira",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4a3-q1",
+        "type": "multiple-choice",
+        "question": "A customer asks \"Nawa ne?\" What does she want to know?",
+        "questionFr": "Une cliente demande « Nawa ne ? » Que veut-elle savoir ?",
+        "correctAnswer": "How much it is",
+        "options": [
+          "How much it is",
+          "What colour it is",
+          "Where it is",
+          "Who you are"
+        ],
+        "correctAnswerFr": "Combien ça coûte",
+        "optionsFr": [
+          "Combien ça coûte",
+          "De quelle couleur",
+          "Où ça se trouve",
+          "Qui tu es"
+        ],
+        "explain": "\"Nawa ne?\" = how much is it?",
+        "explainFr": "« Nawa ne ? » = c'est combien ?",
+        "talk": {
+          "who": "ada",
+          "line": "Burodi nawa ne?"
+        }
+      },
+      {
+        "id": "ha-k4a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ashirin\" mean?",
+        "questionFr": "Que veut dire « Ashirin » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Twenty",
+          "A hundred",
+          "Naira (money)",
+          "Sixty"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Vingt",
+          "Cent",
+          "Naira (argent)",
+          "Soixante"
+        ],
+        "explain": "\"Ashirin\" = Twenty.",
+        "explainFr": "« Ashirin » = Vingt."
+      },
+      {
+        "id": "ha-k4a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Talatin\" mean?",
+        "questionFr": "Que veut dire « Talatin » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "A hundred",
+          "Thirty",
+          "Sixty",
+          "Naira (money)"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Cent",
+          "Trente",
+          "Soixante",
+          "Naira (argent)"
+        ],
+        "explain": "\"Talatin\" = Thirty.",
+        "explainFr": "« Talatin » = Trente."
+      },
+      {
+        "id": "ha-k4a3-q4",
+        "type": "multiple-choice",
+        "question": "Musa brought things for the shop and says: \"Naira ashirin ne.\" Pay with ₦10 notes.",
+        "questionFr": "Musa a livré la boutique et dit : « Naira ashirin ne. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Naira ashirin\" = ₦20: two ₦10 notes. The number comes after \"naira\".",
+        "explainFr": "« Naira ashirin » = 20 ₦ : deux billets de 10 ₦. Le nombre vient après « naira ».",
+        "act": {
+          "scene": "shop",
+          "line": "Naira ashirin ne.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k4a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Arba'in\" mean?",
+        "questionFr": "Que veut dire « Arba'in » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Forty",
+          "Twenty",
+          "Thirty",
+          "A hundred"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "Quarante",
+          "Vingt",
+          "Trente",
+          "Cent"
+        ],
+        "explain": "\"Arba'in\" = Forty.",
+        "explainFr": "« Arba'in » = Quarante."
+      },
+      {
+        "id": "ha-k4a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Hamsin\" mean?",
+        "questionFr": "Que veut dire « Hamsin » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Forty",
+          "A hundred",
+          "Fifty",
+          "Naira (money)"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Quarante",
+          "Cent",
+          "Cinquante",
+          "Naira (argent)"
+        ],
+        "explain": "\"Hamsin\" = Fifty.",
+        "explainFr": "« Hamsin » = Cinquante."
+      },
+      {
+        "id": "ha-k4a3-q7",
+        "type": "multiple-choice",
+        "question": "Amina brought things for the shop and says: \"Naira talatin, don Allah.\" Pay with ₦10 notes.",
+        "questionFr": "Amina a livré la boutique et dit : « Naira talatin, don Allah. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"Talatin\" = 30.",
+        "explainFr": "« Talatin » = 30.",
+        "act": {
+          "scene": "shop",
+          "line": "Naira talatin, don Allah.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k4a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sittin\" mean?",
+        "questionFr": "Que veut dire « Sittin » ?",
+        "correctAnswer": "Sixty",
+        "options": [
+          "A hundred",
+          "Sixty",
+          "Naira (money)",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Soixante",
+        "optionsFr": [
+          "Cent",
+          "Soixante",
+          "Naira (argent)",
+          "Trente"
+        ],
+        "explain": "\"Sittin\" = Sixty.",
+        "explainFr": "« Sittin » = Soixante."
+      },
+      {
+        "id": "ha-k4a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗari\" mean?",
+        "questionFr": "Que veut dire « Ɗari » ?",
+        "correctAnswer": "A hundred",
+        "options": [
+          "Thirty",
+          "Naira (money)",
+          "Twenty",
+          "A hundred"
+        ],
+        "correctAnswerFr": "Cent",
+        "optionsFr": [
+          "Trente",
+          "Naira (argent)",
+          "Vingt",
+          "Cent"
+        ],
+        "explain": "\"Ɗari\" = A hundred.",
+        "explainFr": "« Ɗari » = Cent."
+      },
+      {
+        "id": "ha-k4a3-q10",
+        "type": "multiple-choice",
+        "question": "Malam Garba brought things for the shop and says: \"Naira arba'in ne.\" Pay with ₦10 notes.",
+        "questionFr": "Malam Garba a livré la boutique et dit : « Naira arba'in ne. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "\"Arba'in\" = 40. Twenty to ninety come from Arabic.",
+        "explainFr": "« Arba'in » = 40. De vingt à quatre-vingt-dix, les mots viennent de l'arabe.",
+        "act": {
+          "scene": "shop",
+          "line": "Naira arba'in ne.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k4a3-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Naira\" mean?",
+        "questionFr": "Que veut dire « Naira » ?",
+        "correctAnswer": "Naira (money)",
+        "options": [
+          "Forty",
+          "Twenty",
+          "A hundred",
+          "Naira (money)"
+        ],
+        "correctAnswerFr": "Naira (argent)",
+        "optionsFr": [
+          "Quarante",
+          "Vingt",
+          "Cent",
+          "Naira (argent)"
+        ],
+        "explain": "\"Naira\" = Naira (money).",
+        "explainFr": "« Naira » = Naira (argent)."
+      },
+      {
+        "id": "ha-k4a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Hausa?",
+        "questionFr": "Comment dit-on « Trente » en haoussa ?",
+        "correctAnswer": "Talatin",
+        "options": [
+          "Talatin",
+          "Hamsin",
+          "Sittin",
+          "Ashirin"
+        ],
+        "explain": "\"Talatin\" = Thirty.",
+        "explainFr": "« Talatin » = Trente."
+      },
+      {
+        "id": "ha-k4a3-q13",
+        "type": "multiple-choice",
+        "question": "Musa brought things for the shop and says: \"Naira hamsin.\" Pay with ₦10 notes.",
+        "questionFr": "Musa a livré la boutique et dit : « Naira hamsin. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "\"Hamsin\" = 50.",
+        "explainFr": "« Hamsin » = 50.",
+        "act": {
+          "scene": "shop",
+          "line": "Naira hamsin.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k4a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifty\" in Hausa?",
+        "questionFr": "Comment dit-on « Cinquante » en haoussa ?",
+        "correctAnswer": "Hamsin",
+        "options": [
+          "Naira",
+          "Arba'in",
+          "Hamsin",
+          "Ɗari"
+        ],
+        "explain": "\"Hamsin\" = Fifty.",
+        "explainFr": "« Hamsin » = Cinquante."
+      },
+      {
+        "id": "ha-k4a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Hausa?",
+        "questionFr": "Comment dit-on « Vingt » en haoussa ?",
+        "correctAnswer": "Ashirin",
+        "options": [
+          "Ɗari",
+          "Sittin",
+          "Ashirin",
+          "Arba'in"
+        ],
+        "explain": "\"Ashirin\" = Twenty.",
+        "explainFr": "« Ashirin » = Vingt."
+      },
+      {
+        "id": "ha-k4a3-q16",
+        "type": "multiple-choice",
+        "question": "Malam Garba brought things for the shop and says: \"Naira sittin ne, ɗana.\" Pay with ₦10 notes.",
+        "questionFr": "Malam Garba a livré la boutique et dit : « Naira sittin ne, ɗana. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "60",
+        "options": [
+          "50",
+          "60",
+          "70",
+          "80"
+        ],
+        "explain": "\"Sittin\" = 60.",
+        "explainFr": "« Sittin » = 60.",
+        "act": {
+          "scene": "shop",
+          "line": "Naira sittin ne, ɗana.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k4a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixty\" in Hausa?",
+        "questionFr": "Comment dit-on « Soixante » en haoussa ?",
+        "correctAnswer": "Sittin",
+        "options": [
+          "Talatin",
+          "Hamsin",
+          "Ashirin",
+          "Sittin"
+        ],
+        "explain": "\"Sittin\" = Sixty.",
+        "explainFr": "« Sittin » = Soixante."
+      },
+      {
+        "id": "ha-k4a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Hausa?",
+        "questionFr": "Comment dit-on « Quarante » en haoussa ?",
+        "correctAnswer": "Arba'in",
+        "options": [
+          "Arba'in",
+          "Ɗari",
+          "Hamsin",
+          "Talatin"
+        ],
+        "explain": "\"Arba'in\" = Forty.",
+        "explainFr": "« Arba'in » = Quarante."
+      },
+      {
+        "id": "ha-k4a3-q19",
+        "type": "multiple-choice",
+        "question": "Amina brought things for the shop and says: \"Duka naira ɗari ne.\" Pay with ₦10 notes.",
+        "questionFr": "Amina a livré la boutique et dit : « Duka naira ɗari ne. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "100",
+        "options": [
+          "70",
+          "80",
+          "90",
+          "100"
+        ],
+        "explain": "\"Duka\" = all of it: ₦100, ten notes!",
+        "explainFr": "« Duka » = le tout : 100 ₦, dix billets !",
+        "act": {
+          "scene": "shop",
+          "line": "Duka naira ɗari ne.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k4a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"A hundred\" in Hausa?",
+        "questionFr": "Comment dit-on « Cent » en haoussa ?",
+        "correctAnswer": "Ɗari",
+        "options": [
+          "Talatin",
+          "Hamsin",
+          "Sittin",
+          "Ɗari"
+        ],
+        "explain": "\"Ɗari\" = A hundred.",
+        "explainFr": "« Ɗari » = Cent."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4a-4",
+    "stageId": "hausa-stage-4",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "A kan, cikin, a ƙarƙashin: on, in, under",
+    "titleFr": "A kan, cikin, a ƙarƙashin : sur, dans, sous",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Sa\" mean?",
+        "questionFr": "Que veut dire « Sa » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Under",
+          "Basket",
+          "Put",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Mettre",
+        "optionsFr": [
+          "Sous",
+          "Panier",
+          "Mettre",
+          "Dans"
+        ],
+        "explain": "\"Sa\" = Put.",
+        "explainFr": "« Sa » = Mettre."
+      },
+      {
+        "id": "ha-k4a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa sabulu a kan tebur.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa sabulu a kan tebur. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the bread on the table",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le pain sur la table",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Tap the soap, then the table. \"A kan\" = on.",
+        "explainFr": "Touche le savon, puis la table. « A kan » = sur.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa sabulu a kan tebur.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k4a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"A kan\" mean?",
+        "questionFr": "Que veut dire « A kan » ?",
+        "correctAnswer": "On (top of)",
+        "options": [
+          "Bench",
+          "On (top of)",
+          "Under",
+          "Table"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Banc",
+          "Sur",
+          "Sous",
+          "Table"
+        ],
+        "explain": "\"A kan\" = On (top of).",
+        "explainFr": "« A kan » = Sur."
+      },
+      {
+        "id": "ha-k4a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Cikin\" mean?",
+        "questionFr": "Que veut dire « Cikin » ?",
+        "correctAnswer": "In, inside",
+        "options": [
+          "In, inside",
+          "Basket",
+          "Put",
+          "Under"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Dans",
+          "Panier",
+          "Mettre",
+          "Sous"
+        ],
+        "explain": "\"Cikin\" = In, inside.",
+        "explainFr": "« Cikin » = Dans."
+      },
+      {
+        "id": "ha-k4a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Sa burodi cikin kwando.\"",
+        "questionFr": "Fais ce que dit Musa : « Sa burodi cikin kwando. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the soap under the bench",
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "\"Cikin\" = into, inside.",
+        "explainFr": "« Cikin » = dans.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa burodi cikin kwando.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k4a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"A ƙarƙashin\" mean?",
+        "questionFr": "Que veut dire « A ƙarƙashin » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "Put",
+          "Under",
+          "Bench",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Mettre",
+          "Sous",
+          "Banc",
+          "Dans"
+        ],
+        "explain": "\"A ƙarƙashin\" = Under.",
+        "explainFr": "« A ƙarƙashin » = Sous."
+      },
+      {
+        "id": "ha-k4a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tebur\" mean?",
+        "questionFr": "Que veut dire « Tebur » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Table",
+          "Bench",
+          "Basket",
+          "Under"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Table",
+          "Banc",
+          "Panier",
+          "Sous"
+        ],
+        "explain": "\"Tebur\" = Table.",
+        "explainFr": "« Tebur » = Table."
+      },
+      {
+        "id": "ha-k4a4-q8",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Sa shinkafa a ƙarƙashin benci.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Sa shinkafa a ƙarƙashin benci. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the oil in the basket",
+          "Put the rice on the table",
+          "Put the rice under the bench",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets l'huile dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz sous le banc",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "\"A ƙarƙashin\" = under. The heavy rice goes under the bench.",
+        "explainFr": "« A ƙarƙashin » = sous. Le riz lourd va sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa shinkafa a ƙarƙashin benci.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k4a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kwando\" mean?",
+        "questionFr": "Que veut dire « Kwando » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "In, inside",
+          "Under",
+          "Table",
+          "Basket"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Dans",
+          "Sous",
+          "Table",
+          "Panier"
+        ],
+        "explain": "\"Kwando\" = Basket.",
+        "explainFr": "« Kwando » = Panier."
+      },
+      {
+        "id": "ha-k4a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Benci\" mean?",
+        "questionFr": "Que veut dire « Benci » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Table",
+          "On (top of)",
+          "In, inside",
+          "Bench"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Table",
+          "Sur",
+          "Dans",
+          "Banc"
+        ],
+        "explain": "\"Benci\" = Bench.",
+        "explainFr": "« Benci » = Banc."
+      },
+      {
+        "id": "ha-k4a4-q11",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa ƙwai cikin kwando, a hankali!\"",
+        "questionFr": "Fais ce que dit Amina : « Sa ƙwai cikin kwando, a hankali! »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the bread in the basket",
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the sugar on the table"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le pain dans le panier",
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets le sucre sur la table"
+        ],
+        "explain": "Eggs in the basket, gently!",
+        "explainFr": "Les œufs dans le panier, doucement !",
+        "act": {
+          "scene": "shop",
+          "line": "Sa ƙwai cikin kwando, a hankali!",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k4a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Hausa?",
+        "questionFr": "Comment dit-on « Table » en haoussa ?",
+        "correctAnswer": "Tebur",
+        "options": [
+          "A kan",
+          "Kwando",
+          "Tebur",
+          "Cikin"
+        ],
+        "explain": "\"Tebur\" = Table.",
+        "explainFr": "« Tebur » = Table."
+      },
+      {
+        "id": "ha-k4a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"In, inside\" in Hausa?",
+        "questionFr": "Comment dit-on « Dans » en haoussa ?",
+        "correctAnswer": "Cikin",
+        "options": [
+          "Sa",
+          "Benci",
+          "Cikin",
+          "A ƙarƙashin"
+        ],
+        "explain": "\"Cikin\" = In, inside.",
+        "explainFr": "« Cikin » = Dans."
+      },
+      {
+        "id": "ha-k4a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Sa man ja a ƙarƙashin benci.\"",
+        "questionFr": "Fais ce que dit Musa : « Sa man ja a ƙarƙashin benci. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the soap in the basket",
+          "Put the oil on the table",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets l'huile sur la table",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa man ja a ƙarƙashin benci.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k4a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Hausa?",
+        "questionFr": "Comment dit-on « Panier » en haoussa ?",
+        "correctAnswer": "Kwando",
+        "options": [
+          "A kan",
+          "Sa",
+          "Cikin",
+          "Kwando"
+        ],
+        "explain": "\"Kwando\" = Basket.",
+        "explainFr": "« Kwando » = Panier."
+      },
+      {
+        "id": "ha-k4a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Hausa?",
+        "questionFr": "Comment dit-on « Sous » en haoussa ?",
+        "correctAnswer": "A ƙarƙashin",
+        "options": [
+          "A ƙarƙashin",
+          "Benci",
+          "Sa",
+          "A kan"
+        ],
+        "explain": "\"A ƙarƙashin\" = Under.",
+        "explainFr": "« A ƙarƙashin » = Sous."
+      },
+      {
+        "id": "ha-k4a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Sa sukari a kan tebur.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Sa sukari a kan tebur. »",
+        "correctAnswer": "Put the sugar on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the eggs under the bench",
+          "Put the sugar on the table",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets le sucre sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets les œufs sous le banc",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Sugar on the table.",
+        "explainFr": "Le sucre sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa sukari a kan tebur.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k4a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"On (top of)\" in Hausa?",
+        "questionFr": "Comment dit-on « Sur » en haoussa ?",
+        "correctAnswer": "A kan",
+        "options": [
+          "Kwando",
+          "Benci",
+          "A kan",
+          "Cikin"
+        ],
+        "explain": "\"A kan\" = On (top of).",
+        "explainFr": "« A kan » = Sur."
+      },
+      {
+        "id": "ha-k4a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Hausa?",
+        "questionFr": "Comment dit-on « Mettre » en haoussa ?",
+        "correctAnswer": "Sa",
+        "options": [
+          "Kwando",
+          "Cikin",
+          "A ƙarƙashin",
+          "Sa"
+        ],
+        "explain": "\"Sa\" = Put.",
+        "explainFr": "« Sa » = Mettre."
+      },
+      {
+        "id": "ha-k4a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bench\" in Hausa?",
+        "questionFr": "Comment dit-on « Banc » en haoussa ?",
+        "correctAnswer": "Benci",
+        "options": [
+          "Benci",
+          "Cikin",
+          "A kan",
+          "Tebur"
+        ],
+        "explain": "\"Benci\" = Bench.",
+        "explainFr": "« Benci » = Banc."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4a-5",
+    "stageId": "hausa-stage-4",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the shop chest",
+    "titleFr": "Révision : le coffre de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4a5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Don Allah, ba ni burodi.\"",
+        "questionFr": "Fais ce que demande Amina : « Don Allah, ba ni burodi. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Burodi\" = bread.",
+        "explainFr": "« Burodi » = pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Don Allah, ba ni burodi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sittin\" mean?",
+        "questionFr": "Que veut dire « Sittin » ?",
+        "correctAnswer": "Sixty",
+        "options": [
+          "A hundred",
+          "Sixty",
+          "Naira (money)",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Soixante",
+        "optionsFr": [
+          "Cent",
+          "Soixante",
+          "Naira (argent)",
+          "Trente"
+        ],
+        "explain": "\"Sittin\" = Sixty.",
+        "explainFr": "« Sittin » = Soixante."
+      },
+      {
+        "id": "ha-k4a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Arba'in\" mean?",
+        "questionFr": "Que veut dire « Arba'in » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Forty",
+          "Twenty",
+          "Thirty",
+          "A hundred"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "Quarante",
+          "Vingt",
+          "Trente",
+          "Cent"
+        ],
+        "explain": "\"Arba'in\" = Forty.",
+        "explainFr": "« Arba'in » = Quarante."
+      },
+      {
+        "id": "ha-k4a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Hausa?",
+        "questionFr": "Comment dit-on « Savon » en haoussa ?",
+        "correctAnswer": "Sabulu",
+        "options": [
+          "Man ja",
+          "Shago",
+          "Sabulu",
+          "Sukari"
+        ],
+        "explain": "\"Sabulu\" = Soap.",
+        "explainFr": "« Sabulu » = Savon."
+      },
+      {
+        "id": "ha-k4a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Hausa?",
+        "questionFr": "Comment dit-on « Riz » en haoussa ?",
+        "correctAnswer": "Shinkafa",
+        "options": [
+          "Sabulu",
+          "Ƙwai",
+          "Shinkafa",
+          "Burodi"
+        ],
+        "explain": "\"Shinkafa\" = Rice.",
+        "explainFr": "« Shinkafa » = Riz."
+      },
+      {
+        "id": "ha-k4a5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Kofi mai launin rawaya nake so.\"",
+        "questionFr": "Fais ce que demande Amina : « Kofi mai launin rawaya nake so. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Mai launin rawaya\" = with a yellow colour.",
+        "explainFr": "« Mai launin rawaya » = de couleur jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Kofi mai launin rawaya nake so.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Cikin\" mean?",
+        "questionFr": "Que veut dire « Cikin » ?",
+        "correctAnswer": "In, inside",
+        "options": [
+          "In, inside",
+          "Basket",
+          "Put",
+          "Under"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Dans",
+          "Panier",
+          "Mettre",
+          "Sous"
+        ],
+        "explain": "\"Cikin\" = In, inside.",
+        "explainFr": "« Cikin » = Dans."
+      },
+      {
+        "id": "ha-k4a5-q8",
+        "type": "multiple-choice",
+        "question": "Blood, ripe pepper and palm oil are all...",
+        "questionFr": "Le sang, le piment mûr et l'huile de palme sont tous...",
+        "correctAnswer": "ja",
+        "options": [
+          "ja",
+          "fari",
+          "baƙi",
+          "rawaya"
+        ]
+      },
+      {
+        "id": "ha-k4a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Hausa?",
+        "questionFr": "Comment dit-on « Vingt » en haoussa ?",
+        "correctAnswer": "Ashirin",
+        "options": [
+          "Ɗari",
+          "Sittin",
+          "Ashirin",
+          "Arba'in"
+        ],
+        "explain": "\"Ashirin\" = Twenty.",
+        "explainFr": "« Ashirin » = Vingt."
+      },
+      {
+        "id": "ha-k4a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Hausa?",
+        "questionFr": "Comment dit-on « Pain » en haoussa ?",
+        "correctAnswer": "Burodi",
+        "options": [
+          "Ƙwai",
+          "Burodi",
+          "Sabulu",
+          "Sukari"
+        ],
+        "explain": "\"Burodi\" = Bread.",
+        "explainFr": "« Burodi » = Pain."
+      },
+      {
+        "id": "ha-k4a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Launi\" mean?",
+        "questionFr": "Que veut dire « Launi » ?",
+        "correctAnswer": "Colour",
+        "options": [
+          "Colour",
+          "Yellow",
+          "Cup",
+          "White"
+        ],
+        "correctAnswerFr": "Couleur",
+        "optionsFr": [
+          "Couleur",
+          "Jaune",
+          "Tasse",
+          "Blanc"
+        ],
+        "explain": "\"Launi\" = Colour.",
+        "explainFr": "« Launi » = Couleur."
+      },
+      {
+        "id": "ha-k4a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black\" in Hausa?",
+        "questionFr": "Comment dit-on « Noir » en haoussa ?",
+        "correctAnswer": "Baƙi",
+        "options": [
+          "Fari",
+          "Rawaya",
+          "Kofi",
+          "Baƙi"
+        ],
+        "explain": "\"Baƙi\" = Black.",
+        "explainFr": "« Baƙi » = Noir."
+      },
+      {
+        "id": "ha-k4a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"In, inside\" in Hausa?",
+        "questionFr": "Comment dit-on « Dans » en haoussa ?",
+        "correctAnswer": "Cikin",
+        "options": [
+          "Sa",
+          "Benci",
+          "Cikin",
+          "A ƙarƙashin"
+        ],
+        "explain": "\"Cikin\" = In, inside.",
+        "explainFr": "« Cikin » = Dans."
+      },
+      {
+        "id": "ha-k4a5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Sa burodi cikin kwando.\"",
+        "questionFr": "Fais ce que dit Musa : « Sa burodi cikin kwando. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the soap under the bench",
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "\"Cikin\" = into, inside.",
+        "explainFr": "« Cikin » = dans.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa burodi cikin kwando.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k4a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Hausa?",
+        "questionFr": "Comment dit-on « Jaune » en haoussa ?",
+        "correctAnswer": "Rawaya",
+        "options": [
+          "Kofi",
+          "Ja",
+          "Rawaya",
+          "Fari"
+        ],
+        "explain": "\"Rawaya\" = Yellow.",
+        "explainFr": "« Rawaya » = Jaune."
+      },
+      {
+        "id": "ha-k4a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bench\" in Hausa?",
+        "questionFr": "Comment dit-on « Banc » en haoussa ?",
+        "correctAnswer": "Benci",
+        "options": [
+          "Benci",
+          "Cikin",
+          "A kan",
+          "Tebur"
+        ],
+        "explain": "\"Benci\" = Bench.",
+        "explainFr": "« Benci » = Banc."
+      },
+      {
+        "id": "ha-k4a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"On (top of)\" in Hausa?",
+        "questionFr": "Comment dit-on « Sur » en haoussa ?",
+        "correctAnswer": "A kan",
+        "options": [
+          "Kwando",
+          "Benci",
+          "A kan",
+          "Cikin"
+        ],
+        "explain": "\"A kan\" = On (top of).",
+        "explainFr": "« A kan » = Sur."
+      },
+      {
+        "id": "ha-k4a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙwai\" mean?",
+        "questionFr": "Que veut dire « Ƙwai » ?",
+        "correctAnswer": "Egg",
+        "options": [
+          "Egg",
+          "Rice",
+          "Soap",
+          "Bread"
+        ],
+        "correctAnswerFr": "Œuf",
+        "optionsFr": [
+          "Œuf",
+          "Riz",
+          "Savon",
+          "Pain"
+        ],
+        "explain": "\"Ƙwai\" = Egg.",
+        "explainFr": "« Ƙwai » = Œuf."
+      },
+      {
+        "id": "ha-k4a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Ashirin\" mean?",
+        "questionFr": "Que veut dire « Ashirin » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Twenty",
+          "A hundred",
+          "Naira (money)",
+          "Sixty"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Vingt",
+          "Cent",
+          "Naira (argent)",
+          "Soixante"
+        ],
+        "explain": "\"Ashirin\" = Twenty.",
+        "explainFr": "« Ashirin » = Vingt."
+      },
+      {
+        "id": "ha-k4a5-q20",
+        "type": "multiple-choice",
+        "question": "Amina brought things for the shop and says: \"Naira talatin, don Allah.\" Pay with ₦10 notes.",
+        "questionFr": "Amina a livré la boutique et dit : « Naira talatin, don Allah. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"Talatin\" = 30.",
+        "explainFr": "« Talatin » = 30.",
+        "act": {
+          "scene": "shop",
+          "line": "Naira talatin, don Allah.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-k4a-6",
+    "stageId": "hausa-stage-4",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Rana a shago: a day in the shop",
+    "titleFr": "Rana a shago : une journée à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4a6-q1",
+        "type": "multiple-choice",
+        "question": "Morning. Mai Shago leaves you the shop. A customer asks for milk, but there is none. What do you say?",
+        "questionFr": "Le matin. Mai Shago te laisse la boutique. Un client veut du lait, mais il n'y en a pas. Que dis-tu ?",
+        "correctAnswer": "Babu, yi haƙuri",
+        "options": [
+          "Babu, yi haƙuri",
+          "Yana can",
+          "Na gode sosai",
+          "Barka da zuwa"
+        ],
+        "explain": "\"Babu\" = there is none. \"Madara\" = milk.",
+        "explainFr": "« Babu » = il n'y en a pas. « Madara » = lait.",
+        "talk": {
+          "who": "elder",
+          "line": "Akwai madara?",
+          "reply": "Ba komai."
+        }
+      },
+      {
+        "id": "ha-k4a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sittin\" mean?",
+        "questionFr": "Que veut dire « Sittin » ?",
+        "correctAnswer": "Sixty",
+        "options": [
+          "A hundred",
+          "Sixty",
+          "Naira (money)",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Soixante",
+        "optionsFr": [
+          "Cent",
+          "Soixante",
+          "Naira (argent)",
+          "Trente"
+        ],
+        "explain": "\"Sittin\" = Sixty.",
+        "explainFr": "« Sittin » = Soixante."
+      },
+      {
+        "id": "ha-k4a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Hausa?",
+        "questionFr": "Comment dit-on « Mettre » en haoussa ?",
+        "correctAnswer": "Sa",
+        "options": [
+          "Kwando",
+          "Cikin",
+          "A ƙarƙashin",
+          "Sa"
+        ],
+        "explain": "\"Sa\" = Put.",
+        "explainFr": "« Sa » = Mettre."
+      },
+      {
+        "id": "ha-k4a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Ba ni burodi da ƙwai.\"",
+        "questionFr": "Fais ce que demande Musa : « Ba ni burodi da ƙwai. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "\"Da\" = and. Bread first.",
+        "explainFr": "« Da » = et. Le pain d'abord.",
+        "act": {
+          "scene": "shop",
+          "line": "Ba ni burodi da ƙwai.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k4a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Hausa?",
+        "questionFr": "Comment dit-on « Jaune » en haoussa ?",
+        "correctAnswer": "Rawaya",
+        "options": [
+          "Kofi",
+          "Ja",
+          "Rawaya",
+          "Fari"
+        ],
+        "explain": "\"Rawaya\" = Yellow.",
+        "explainFr": "« Rawaya » = Jaune."
+      },
+      {
+        "id": "ha-k4a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Shinkafa\" mean?",
+        "questionFr": "Que veut dire « Shinkafa » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Palm oil",
+          "Sugar",
+          "Rice",
+          "Soap"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Huile de palme",
+          "Sucre",
+          "Riz",
+          "Savon"
+        ],
+        "explain": "\"Shinkafa\" = Rice.",
+        "explainFr": "« Shinkafa » = Riz."
+      },
+      {
+        "id": "ha-k4a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Kofi mai launin rawaya, don Allah.\"",
+        "questionFr": "Fais ce que demande Amina : « Kofi mai launin rawaya, don Allah. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The yellow cup.",
+        "explainFr": "La tasse jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Kofi mai launin rawaya, don Allah.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Benci\" mean?",
+        "questionFr": "Que veut dire « Benci » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Table",
+          "On (top of)",
+          "In, inside",
+          "Bench"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Table",
+          "Sur",
+          "Dans",
+          "Banc"
+        ],
+        "explain": "\"Benci\" = Bench.",
+        "explainFr": "« Benci » = Banc."
+      },
+      {
+        "id": "ha-k4a6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Talatin\" mean?",
+        "questionFr": "Que veut dire « Talatin » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "A hundred",
+          "Thirty",
+          "Sixty",
+          "Naira (money)"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Cent",
+          "Trente",
+          "Soixante",
+          "Naira (argent)"
+        ],
+        "explain": "\"Talatin\" = Thirty.",
+        "explainFr": "« Talatin » = Trente."
+      },
+      {
+        "id": "ha-k4a6-q10",
+        "type": "multiple-choice",
+        "question": "Malam Garba brought things for the shop and says: \"Naira arba'in ne.\" Pay with ₦10 notes.",
+        "questionFr": "Malam Garba a livré la boutique et dit : « Naira arba'in ne. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Pay the delivery: ₦40.",
+        "explainFr": "Paie la livraison : 40 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Naira arba'in ne.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k4a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixty\" in Hausa?",
+        "questionFr": "Comment dit-on « Soixante » en haoussa ?",
+        "correctAnswer": "Sittin",
+        "options": [
+          "Talatin",
+          "Hamsin",
+          "Ashirin",
+          "Sittin"
+        ],
+        "explain": "\"Sittin\" = Sixty.",
+        "explainFr": "« Sittin » = Soixante."
+      },
+      {
+        "id": "ha-k4a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Hausa?",
+        "questionFr": "Comment dit-on « Blanc » en haoussa ?",
+        "correctAnswer": "Fari",
+        "options": [
+          "Launi",
+          "Rawaya",
+          "Fari",
+          "Ja"
+        ],
+        "explain": "\"Fari\" = White.",
+        "explainFr": "« Fari » = Blanc."
+      },
+      {
+        "id": "ha-k4a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Sa shinkafa a ƙarƙashin benci.\"",
+        "questionFr": "Fais ce que dit Musa : « Sa shinkafa a ƙarƙashin benci. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the bread on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Put the delivery away.",
+        "explainFr": "Range la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa shinkafa a ƙarƙashin benci.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k4a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"On (top of)\" in Hausa?",
+        "questionFr": "Comment dit-on « Sur » en haoussa ?",
+        "correctAnswer": "A kan",
+        "options": [
+          "Kwando",
+          "Benci",
+          "A kan",
+          "Cikin"
+        ],
+        "explain": "\"A kan\" = On (top of).",
+        "explainFr": "« A kan » = Sur."
+      },
+      {
+        "id": "ha-k4a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Hausa?",
+        "questionFr": "Comment dit-on « Riz » en haoussa ?",
+        "correctAnswer": "Shinkafa",
+        "options": [
+          "Sabulu",
+          "Ƙwai",
+          "Shinkafa",
+          "Burodi"
+        ],
+        "explain": "\"Shinkafa\" = Rice.",
+        "explainFr": "« Shinkafa » = Riz."
+      },
+      {
+        "id": "ha-k4a6-q16",
+        "type": "multiple-choice",
+        "question": "A man wants your ₦50 soap for ₦10. What do you say?",
+        "questionFr": "Un homme veut ton savon à 50 ₦ pour 10 ₦. Que dis-tu ?",
+        "correctAnswer": "A'a, bai isa ba",
+        "options": [
+          "A'a, bai isa ba",
+          "Ee, karɓa",
+          "Barka da zuwa",
+          "Na gane"
+        ],
+        "explain": "\"Bai isa ba\" = it is not enough.",
+        "explainFr": "« Bai isa ba » = ce n'est pas assez."
+      },
+      {
+        "id": "ha-k4a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ja\" mean?",
+        "questionFr": "Que veut dire « Ja » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Black",
+          "Yellow",
+          "Colour",
+          "Red"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Noir",
+          "Jaune",
+          "Couleur",
+          "Rouge"
+        ],
+        "explain": "\"Ja\" = Red.",
+        "explainFr": "« Ja » = Rouge."
+      },
+      {
+        "id": "ha-k4a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Hausa?",
+        "questionFr": "Comment dit-on « Vingt » en haoussa ?",
+        "correctAnswer": "Ashirin",
+        "options": [
+          "Ɗari",
+          "Sittin",
+          "Ashirin",
+          "Arba'in"
+        ],
+        "explain": "\"Ashirin\" = Twenty.",
+        "explainFr": "« Ashirin » = Vingt."
+      },
+      {
+        "id": "ha-k4a6-q19",
+        "type": "multiple-choice",
+        "question": "Mai Shago comes back: \"Na gode, ka yi ƙoƙari!\" What did you do?",
+        "questionFr": "Mai Shago revient : « Na gode, ka yi ƙoƙari ! » Qu'as-tu fait ?",
+        "correctAnswer": "You did well",
+        "options": [
+          "You did well",
+          "You were late",
+          "You lost money",
+          "You broke a cup"
+        ],
+        "correctAnswerFr": "Tu as bien travaillé",
+        "optionsFr": [
+          "Tu as bien travaillé",
+          "Tu étais en retard",
+          "Tu as perdu de l'argent",
+          "Tu as cassé une tasse"
+        ]
+      },
+      {
+        "id": "ha-k4a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red\" in Hausa?",
+        "questionFr": "Comment dit-on « Rouge » en haoussa ?",
+        "correctAnswer": "Ja",
+        "options": [
+          "Rawaya",
+          "Ja",
+          "Baƙi",
+          "Launi"
+        ],
+        "explain": "\"Ja\" = Red.",
+        "explainFr": "« Ja » = Rouge."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4a-7",
+    "stageId": "hausa-stage-4",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Jarrabawar shago: the shop test",
+    "titleFr": "Jarrabawar shago : l'épreuve de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Jarrabawa ce! Ba ni jan kofi.\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Jarrabawa ce! Ba ni jan kofi. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The shop test: Malam Garba wants the red cup.",
+        "explainFr": "L'épreuve de la boutique : Malam Garba veut la tasse rouge.",
+        "act": {
+          "scene": "shop",
+          "line": "Jarrabawa ce! Ba ni jan kofi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k4a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Kwando\" mean?",
+        "questionFr": "Que veut dire « Kwando » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "In, inside",
+          "Under",
+          "Table",
+          "Basket"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Dans",
+          "Sous",
+          "Table",
+          "Panier"
+        ],
+        "explain": "\"Kwando\" = Basket.",
+        "explainFr": "« Kwando » = Panier."
+      },
+      {
+        "id": "ha-k4a7-m2",
+        "type": "type-answer",
+        "question": "Type \"Colour\" in Hausa",
+        "questionFr": "Écris « Couleur » en haoussa",
+        "correctAnswer": "Launi",
+        "explain": "\"Launi\" = Colour.",
+        "explainFr": "« Launi » = Couleur."
+      },
+      {
+        "id": "ha-k4a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Hausa?",
+        "questionFr": "Comment dit-on « Jaune » en haoussa ?",
+        "correctAnswer": "Rawaya",
+        "options": [
+          "Kofi",
+          "Ja",
+          "Rawaya",
+          "Fari"
+        ],
+        "explain": "\"Rawaya\" = Yellow.",
+        "explainFr": "« Rawaya » = Jaune."
+      },
+      {
+        "id": "ha-k4a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Hausa?",
+        "questionFr": "Comment dit-on « Panier » en haoussa ?",
+        "correctAnswer": "Kwando",
+        "options": [
+          "A kan",
+          "Sa",
+          "Cikin",
+          "Kwando"
+        ],
+        "explain": "\"Kwando\" = Basket.",
+        "explainFr": "« Kwando » = Panier."
+      },
+      {
+        "id": "ha-k4a7-m5",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Sa shinkafa a ƙarƙashin benci.\"",
+        "questionFr": "Fais ce que dit Musa : « Sa shinkafa a ƙarƙashin benci. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the bread on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Put the delivery away.",
+        "explainFr": "Range la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa shinkafa a ƙarƙashin benci.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k4a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"A kan\" mean?",
+        "questionFr": "Que veut dire « A kan » ?",
+        "correctAnswer": "On (top of)",
+        "options": [
+          "Bench",
+          "On (top of)",
+          "Under",
+          "Table"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Banc",
+          "Sur",
+          "Sous",
+          "Table"
+        ],
+        "explain": "\"A kan\" = On (top of).",
+        "explainFr": "« A kan » = Sur."
+      },
+      {
+        "id": "ha-k4a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙwai\" mean?",
+        "questionFr": "Que veut dire « Ƙwai » ?",
+        "correctAnswer": "Egg",
+        "options": [
+          "Egg",
+          "Rice",
+          "Soap",
+          "Bread"
+        ],
+        "correctAnswerFr": "Œuf",
+        "optionsFr": [
+          "Œuf",
+          "Riz",
+          "Savon",
+          "Pain"
+        ],
+        "explain": "\"Ƙwai\" = Egg.",
+        "explainFr": "« Ƙwai » = Œuf."
+      },
+      {
+        "id": "ha-k4a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Hausa?",
+        "questionFr": "Comment dit-on « Trente » en haoussa ?",
+        "correctAnswer": "Talatin",
+        "options": [
+          "Talatin",
+          "Hamsin",
+          "Sittin",
+          "Ashirin"
+        ],
+        "explain": "\"Talatin\" = Thirty.",
+        "explainFr": "« Talatin » = Trente."
+      },
+      {
+        "id": "ha-k4a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Naira\" mean?",
+        "questionFr": "Que veut dire « Naira » ?",
+        "correctAnswer": "Naira (money)",
+        "options": [
+          "Forty",
+          "Twenty",
+          "A hundred",
+          "Naira (money)"
+        ],
+        "correctAnswerFr": "Naira (argent)",
+        "optionsFr": [
+          "Quarante",
+          "Vingt",
+          "Cent",
+          "Naira (argent)"
+        ],
+        "explain": "\"Naira\" = Naira (money).",
+        "explainFr": "« Naira » = Naira (argent)."
+      },
+      {
+        "id": "ha-k4a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗari\" mean?",
+        "questionFr": "Que veut dire « Ɗari » ?",
+        "correctAnswer": "A hundred",
+        "options": [
+          "Thirty",
+          "Naira (money)",
+          "Twenty",
+          "A hundred"
+        ],
+        "correctAnswerFr": "Cent",
+        "optionsFr": [
+          "Trente",
+          "Naira (argent)",
+          "Vingt",
+          "Cent"
+        ],
+        "explain": "\"Ɗari\" = A hundred.",
+        "explainFr": "« Ɗari » = Cent."
+      },
+      {
+        "id": "ha-k4a7-m11",
+        "type": "multiple-choice",
+        "question": "Malam Garba brought things for the shop and says: \"Naira arba'in ne.\" Pay with ₦10 notes.",
+        "questionFr": "Malam Garba a livré la boutique et dit : « Naira arba'in ne. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Pay the delivery: ₦40.",
+        "explainFr": "Paie la livraison : 40 ₦.",
+        "act": {
+          "scene": "shop",
+          "line": "Naira arba'in ne.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k4a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Palm oil\" in Hausa?",
+        "questionFr": "Comment dit-on « Huile de palme » en haoussa ?",
+        "correctAnswer": "Man ja",
+        "options": [
+          "Shinkafa",
+          "Man ja",
+          "Ƙwai",
+          "Burodi"
+        ],
+        "explain": "\"Man ja\" = red oil: palm oil (mai = oil, ja = red).",
+        "explainFr": "« Man ja » = huile rouge : l'huile de palme (mai = huile, ja = rouge)."
+      },
+      {
+        "id": "ha-k4a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Hausa?",
+        "questionFr": "Comment dit-on « Pain » en haoussa ?",
+        "correctAnswer": "Burodi",
+        "options": [
+          "Ƙwai",
+          "Burodi",
+          "Sabulu",
+          "Sukari"
+        ],
+        "explain": "\"Burodi\" = Bread.",
+        "explainFr": "« Burodi » = Pain."
+      },
+      {
+        "id": "ha-k4a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Hausa?",
+        "questionFr": "Comment dit-on « Table » en haoussa ?",
+        "correctAnswer": "Tebur",
+        "options": [
+          "A kan",
+          "Kwando",
+          "Tebur",
+          "Cikin"
+        ],
+        "explain": "\"Tebur\" = Table.",
+        "explainFr": "« Tebur » = Table."
+      },
+      {
+        "id": "ha-k4a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Launi\" mean?",
+        "questionFr": "Que veut dire « Launi » ?",
+        "correctAnswer": "Colour",
+        "options": [
+          "Colour",
+          "Yellow",
+          "Cup",
+          "White"
+        ],
+        "correctAnswerFr": "Couleur",
+        "optionsFr": [
+          "Couleur",
+          "Jaune",
+          "Tasse",
+          "Blanc"
+        ],
+        "explain": "\"Launi\" = Colour.",
+        "explainFr": "« Launi » = Couleur."
+      },
+      {
+        "id": "ha-k4a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Ashirin\" mean?",
+        "questionFr": "Que veut dire « Ashirin » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Twenty",
+          "A hundred",
+          "Naira (money)",
+          "Sixty"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Vingt",
+          "Cent",
+          "Naira (argent)",
+          "Soixante"
+        ],
+        "explain": "\"Ashirin\" = Twenty.",
+        "explainFr": "« Ashirin » = Vingt."
+      },
+      {
+        "id": "ha-k4a7-m17",
+        "type": "multiple-choice",
+        "question": "You mind Mai Shago's shop. A customer comes in. What do you ask?",
+        "questionFr": "Tu gardes la boutique de Mai Shago. Un client entre. Que demandes-tu ?",
+        "correctAnswer": "Me kuke so?",
+        "options": [
+          "Me kuke so?",
+          "Wane ne?",
+          "Sai an jima!",
+          "Ku zauna."
+        ],
+        "explain": "\"Me kuke so?\" = what do you want? (ku = you, polite). To a boy: \"Me kake so?\", to a girl: \"Me kike so?\"",
+        "explainFr": "« Me kuke so ? » = que voulez-vous ? (ku = vous, poli). À un garçon : « Me kake so ? », à une fille : « Me kike so ? »"
+      },
+      {
+        "id": "ha-k4a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black\" in Hausa?",
+        "questionFr": "Comment dit-on « Noir » en haoussa ?",
+        "correctAnswer": "Baƙi",
+        "options": [
+          "Fari",
+          "Rawaya",
+          "Kofi",
+          "Baƙi"
+        ],
+        "explain": "\"Baƙi\" = Black.",
+        "explainFr": "« Baƙi » = Noir."
+      },
+      {
+        "id": "ha-k4a7-q20",
+        "type": "multiple-choice",
+        "question": "Mai Shago says \"Kai mai ciniki ne!\" What are you now?",
+        "questionFr": "Mai Shago dit « Kai mai ciniki ne ! » Que es-tu maintenant ?",
+        "correctAnswer": "A trader",
+        "options": [
+          "A trader",
+          "A teacher",
+          "A drummer",
+          "A chief"
+        ],
+        "correctAnswerFr": "Un commerçant",
+        "optionsFr": [
+          "Un commerçant",
+          "Un enseignant",
+          "Un tambourineur",
+          "Un chef"
+        ],
+        "explain": "\"Mai ciniki\" = someone who trades (ciniki = trade, bargaining): your title for this stage!",
+        "explainFr": "« Mai ciniki » = celui qui fait du commerce (ciniki) : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Kai mai ciniki ne!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-k4b-1",
+    "stageId": "hausa-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ina so, ina da: I want, I have",
+    "titleFr": "Ina so, ina da : je veux, j'ai",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4b1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ina son sabulu.\"",
+        "questionFr": "Fais ce que demande Amina : « Ina son sabulu. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne le riz"
+        ],
+        "explain": "\"Ina son\" = I want (son before the thing).",
+        "explainFr": "« Ina son » = je veux (son devant la chose).",
+        "act": {
+          "scene": "shop",
+          "line": "Ina son sabulu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ina so\" mean?",
+        "questionFr": "Que veut dire « Ina so » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "I don't have",
+          "I have",
+          "I want",
+          "I am full"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Je n'ai pas",
+          "J'ai",
+          "Je veux",
+          "J'ai assez mangé"
+        ],
+        "explain": "\"Ina so\" = I want.",
+        "explainFr": "« Ina so » = Je veux."
+      },
+      {
+        "id": "ha-k4b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ba na so\" mean?",
+        "questionFr": "Que veut dire « Ba na so » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "I don't have",
+          "I don't want",
+          "I have",
+          "I am full"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Je n'ai pas",
+          "Je ne veux pas",
+          "J'ai",
+          "J'ai assez mangé"
+        ],
+        "explain": "\"Ba na so\" = I don't want.",
+        "explainFr": "« Ba na so » = Je ne veux pas."
+      },
+      {
+        "id": "ha-k4b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ina da\" mean?",
+        "questionFr": "Que veut dire « Ina da » ?",
+        "correctAnswer": "I have",
+        "options": [
+          "I have",
+          "She wants",
+          "I don't have",
+          "I am full"
+        ],
+        "correctAnswerFr": "J'ai",
+        "optionsFr": [
+          "J'ai",
+          "Elle veut",
+          "Je n'ai pas",
+          "J'ai assez mangé"
+        ],
+        "explain": "\"Ina da\" = I have.",
+        "explainFr": "« Ina da » = J'ai."
+      },
+      {
+        "id": "ha-k4b1-q5",
+        "type": "multiple-choice",
+        "question": "Musa offers you bread, but you are full. What do you say?",
+        "questionFr": "Musa t'offre du pain, mais tu n'as plus faim. Que dis-tu ?",
+        "correctAnswer": "A'a, na gode. Na ƙoshi",
+        "options": [
+          "A'a, na gode. Na ƙoshi",
+          "Ina so sosai",
+          "Ina jin yunwa",
+          "Ban gane ba"
+        ],
+        "explain": "\"Na ƙoshi\" = I am full. Say \"na gode\" to be kind.",
+        "explainFr": "« Na ƙoshi » = j'ai assez mangé. Dis « na gode » pour être gentil.",
+        "talk": {
+          "who": "ugo",
+          "line": "Kana son burodi?",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k4b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ba ni da\" mean?",
+        "questionFr": "Que veut dire « Ba ni da » ?",
+        "correctAnswer": "I don't have",
+        "options": [
+          "I don't have",
+          "I have",
+          "I want",
+          "I am full"
+        ],
+        "correctAnswerFr": "Je n'ai pas",
+        "optionsFr": [
+          "Je n'ai pas",
+          "J'ai",
+          "Je veux",
+          "J'ai assez mangé"
+        ],
+        "explain": "\"Ba ni da\" = I don't have.",
+        "explainFr": "« Ba ni da » = Je n'ai pas."
+      },
+      {
+        "id": "ha-k4b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tana so\" mean?",
+        "questionFr": "Que veut dire « Tana so » ?",
+        "correctAnswer": "She wants",
+        "options": [
+          "She wants",
+          "I don't want",
+          "I have",
+          "I don't have"
+        ],
+        "correctAnswerFr": "Elle veut",
+        "optionsFr": [
+          "Elle veut",
+          "Je ne veux pas",
+          "J'ai",
+          "Je n'ai pas"
+        ],
+        "explain": "\"Tana\" = she is; \"yana\" = he is.",
+        "explainFr": "« Tana » = elle ; « yana » = il."
+      },
+      {
+        "id": "ha-k4b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Na ƙoshi\" mean?",
+        "questionFr": "Que veut dire « Na ƙoshi » ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am full",
+          "I don't want",
+          "I want",
+          "She wants"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "Je ne veux pas",
+          "Je veux",
+          "Elle veut"
+        ],
+        "explain": "\"Na ƙoshi\" = I am full.",
+        "explainFr": "« Na ƙoshi » = J'ai assez mangé."
+      },
+      {
+        "id": "ha-k4b1-q9",
+        "type": "multiple-choice",
+        "question": "Amina says \"Ina da ƙanne biyu.\" What does she have?",
+        "questionFr": "Amina dit « Ina da ƙanne biyu. » Qu'a-t-elle ?",
+        "correctAnswer": "Two younger siblings",
+        "options": [
+          "Two younger siblings",
+          "Two cups",
+          "Two shops",
+          "No siblings"
+        ],
+        "correctAnswerFr": "Deux cadets",
+        "optionsFr": [
+          "Deux cadets",
+          "Deux tasses",
+          "Deux boutiques",
+          "Pas de frères et sœurs"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ina da ƙanne biyu."
+        }
+      },
+      {
+        "id": "ha-k4b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Hausa?",
+        "questionFr": "Comment dit-on « Je veux » en haoussa ?",
+        "correctAnswer": "Ina so",
+        "options": [
+          "Na ƙoshi",
+          "Ina so",
+          "Ina da",
+          "Ba na so"
+        ],
+        "explain": "\"Ina so\" = I want.",
+        "explainFr": "« Ina so » = Je veux."
+      },
+      {
+        "id": "ha-k4b1-q11",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Hausa",
+        "questionFr": "Écris « Je ne veux pas » en haoussa",
+        "correctAnswer": "Ba na so",
+        "explain": "\"Ba na so\" = I don't want.",
+        "explainFr": "« Ba na so » = Je ne veux pas."
+      },
+      {
+        "id": "ha-k4b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"She wants\" in Hausa?",
+        "questionFr": "Comment dit-on « Elle veut » en haoussa ?",
+        "correctAnswer": "Tana so",
+        "options": [
+          "Tana so",
+          "Ina da",
+          "Na ƙoshi",
+          "Ba na so"
+        ],
+        "explain": "\"Tana\" = she is; \"yana\" = he is.",
+        "explainFr": "« Tana » = elle ; « yana » = il."
+      },
+      {
+        "id": "ha-k4b1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Babu sukari a gida. Ina son sukari.\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Babu sukari a gida. Ina son sukari. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"A gida\" = at home.",
+        "explainFr": "« A gida » = à la maison.",
+        "act": {
+          "scene": "shop",
+          "line": "Babu sukari a gida. Ina son sukari.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k4b1-q14",
+        "type": "type-answer",
+        "question": "Type \"I have\" in Hausa",
+        "questionFr": "Écris « J'ai » en haoussa",
+        "correctAnswer": "Ina da",
+        "explain": "\"Ina da\" = I have.",
+        "explainFr": "« Ina da » = J'ai."
+      },
+      {
+        "id": "ha-k4b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Hausa?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en haoussa ?",
+        "correctAnswer": "Ba na so",
+        "options": [
+          "Ba na so",
+          "Ina da",
+          "Ba ni da",
+          "Tana so"
+        ],
+        "explain": "\"Ba na so\" = I don't want.",
+        "explainFr": "« Ba na so » = Je ne veux pas."
+      },
+      {
+        "id": "ha-k4b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have\" in Hausa?",
+        "questionFr": "Comment dit-on « Je n'ai pas » en haoussa ?",
+        "correctAnswer": "Ba ni da",
+        "options": [
+          "Ina so",
+          "Ba ni da",
+          "Ba na so",
+          "Na ƙoshi"
+        ],
+        "explain": "\"Ba ni da\" = I don't have.",
+        "explainFr": "« Ba ni da » = Je n'ai pas."
+      },
+      {
+        "id": "ha-k4b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have\" in Hausa?",
+        "questionFr": "Comment dit-on « J'ai » en haoussa ?",
+        "correctAnswer": "Ina da",
+        "options": [
+          "Na ƙoshi",
+          "Ba ni da",
+          "Ba na so",
+          "Ina da"
+        ],
+        "explain": "\"Ina da\" = I have.",
+        "explainFr": "« Ina da » = J'ai."
+      },
+      {
+        "id": "ha-k4b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am full\" in Hausa?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en haoussa ?",
+        "correctAnswer": "Na ƙoshi",
+        "options": [
+          "Ina so",
+          "Na ƙoshi",
+          "Tana so",
+          "Ba na so"
+        ],
+        "explain": "\"Na ƙoshi\" = I am full.",
+        "explainFr": "« Na ƙoshi » = J'ai assez mangé."
+      },
+      {
+        "id": "ha-k4b1-q19",
+        "type": "type-answer",
+        "question": "Type \"I don't have\" in Hausa",
+        "questionFr": "Écris « Je n'ai pas » en haoussa",
+        "correctAnswer": "Ba ni da",
+        "explain": "\"Ba ni da\" = I don't have.",
+        "explainFr": "« Ba ni da » = Je n'ai pas."
+      },
+      {
+        "id": "ha-k4b1-q20",
+        "type": "type-answer",
+        "question": "Type \"I want\" in Hausa",
+        "questionFr": "Écris « Je veux » en haoussa",
+        "correctAnswer": "Ina so",
+        "explain": "\"Ina so\" = I want.",
+        "explainFr": "« Ina so » = Je veux."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4b-2",
+    "stageId": "hausa-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Saya da sayarwa: buying and selling",
+    "titleFr": "Saya da sayarwa : acheter et vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4b2-q1",
+        "type": "multiple-choice",
+        "question": "Amina says \"Ina so in sayi burodi.\" What does she want to do?",
+        "questionFr": "Amina dit « Ina so in sayi burodi. » Que veut-elle faire ?",
+        "correctAnswer": "Buy bread",
+        "options": [
+          "Buy bread",
+          "Sell bread",
+          "Bake bread",
+          "Eat bread"
+        ],
+        "correctAnswerFr": "Acheter du pain",
+        "optionsFr": [
+          "Acheter du pain",
+          "Vendre du pain",
+          "Faire du pain",
+          "Manger du pain"
+        ],
+        "explain": "\"Sayi\" = buy, the form of \"saya\" before a thing.",
+        "explainFr": "« Sayi » = acheter, la forme de « saya » devant une chose.",
+        "talk": {
+          "who": "ada",
+          "line": "Ina so in sayi burodi."
+        }
+      },
+      {
+        "id": "ha-k4b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Saya\" mean?",
+        "questionFr": "Que veut dire « Saya » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "Buy",
+          "Change (money back)",
+          "Goods, things",
+          "Discount"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "Acheter",
+          "Monnaie (rendue)",
+          "Marchandises, affaires",
+          "Réduction"
+        ],
+        "explain": "\"Saya\" = Buy.",
+        "explainFr": "« Saya » = Acheter."
+      },
+      {
+        "id": "ha-k4b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sayar\" mean?",
+        "questionFr": "Que veut dire « Sayar » ?",
+        "correctAnswer": "Sell",
+        "options": [
+          "Sell",
+          "Buy",
+          "Discount",
+          "Change (money back)"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Vendre",
+          "Acheter",
+          "Réduction",
+          "Monnaie (rendue)"
+        ],
+        "explain": "\"Sayar\" = Sell.",
+        "explainFr": "« Sayar » = Vendre."
+      },
+      {
+        "id": "ha-k4b2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ina so in sayi burodi.\"",
+        "questionFr": "Fais ce que demande Amina : « Ina so in sayi burodi. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Sell her the bread.",
+        "explainFr": "Vends-lui le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Ina so in sayi burodi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4b2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mai saye\" mean?",
+        "questionFr": "Que veut dire « Mai saye » ?",
+        "correctAnswer": "Customer, buyer",
+        "options": [
+          "Goods, things",
+          "Sell",
+          "Customer, buyer",
+          "Discount"
+        ],
+        "correctAnswerFr": "Client, acheteur",
+        "optionsFr": [
+          "Marchandises, affaires",
+          "Vendre",
+          "Client, acheteur",
+          "Réduction"
+        ],
+        "explain": "\"Mai saye\" = Customer, buyer.",
+        "explainFr": "« Mai saye » = Client, acheteur."
+      },
+      {
+        "id": "ha-k4b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kaya\" mean?",
+        "questionFr": "Que veut dire « Kaya » ?",
+        "correctAnswer": "Goods, things",
+        "options": [
+          "Sell",
+          "Customer, buyer",
+          "Change (money back)",
+          "Goods, things"
+        ],
+        "correctAnswerFr": "Marchandises, affaires",
+        "optionsFr": [
+          "Vendre",
+          "Client, acheteur",
+          "Monnaie (rendue)",
+          "Marchandises, affaires"
+        ],
+        "explain": "\"Kaya\" = Goods, things.",
+        "explainFr": "« Kaya » = Marchandises, affaires."
+      },
+      {
+        "id": "ha-k4b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Canji\" mean?",
+        "questionFr": "Que veut dire « Canji » ?",
+        "correctAnswer": "Change (money back)",
+        "options": [
+          "Buy",
+          "Sell",
+          "Change (money back)",
+          "Customer, buyer"
+        ],
+        "correctAnswerFr": "Monnaie (rendue)",
+        "optionsFr": [
+          "Acheter",
+          "Vendre",
+          "Monnaie (rendue)",
+          "Client, acheteur"
+        ],
+        "explain": "\"Canji\" = Change (money back).",
+        "explainFr": "« Canji » = Monnaie (rendue)."
+      },
+      {
+        "id": "ha-k4b2-q8",
+        "type": "multiple-choice",
+        "question": "What does Mai Shago do all day?",
+        "questionFr": "Que fait Mai Shago toute la journée ?",
+        "correctAnswer": "Yana sayar da kaya",
+        "options": [
+          "Yana sayar da kaya",
+          "Yana rawa",
+          "Yana barci",
+          "Yana karatu"
+        ],
+        "explain": "\"Yana sayar da kaya\" = he is selling goods.",
+        "explainFr": "« Yana sayar da kaya » = il vend des marchandises."
+      },
+      {
+        "id": "ha-k4b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ragi\" mean?",
+        "questionFr": "Que veut dire « Ragi » ?",
+        "correctAnswer": "Discount",
+        "options": [
+          "Buy",
+          "Goods, things",
+          "Sell",
+          "Discount"
+        ],
+        "correctAnswerFr": "Réduction",
+        "optionsFr": [
+          "Acheter",
+          "Marchandises, affaires",
+          "Vendre",
+          "Réduction"
+        ],
+        "explain": "\"Ragi\" = Discount.",
+        "explainFr": "« Ragi » = Réduction."
+      },
+      {
+        "id": "ha-k4b2-q10",
+        "type": "type-answer",
+        "question": "Type \"Buy\" in Hausa",
+        "questionFr": "Écris « Acheter » en haoussa",
+        "correctAnswer": "Saya",
+        "explain": "\"Saya\" = Buy.",
+        "explainFr": "« Saya » = Acheter."
+      },
+      {
+        "id": "ha-k4b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer, buyer\" in Hausa?",
+        "questionFr": "Comment dit-on « Client, acheteur » en haoussa ?",
+        "correctAnswer": "Mai saye",
+        "options": [
+          "Saya",
+          "Canji",
+          "Sayar",
+          "Mai saye"
+        ],
+        "explain": "\"Mai saye\" = Customer, buyer.",
+        "explainFr": "« Mai saye » = Client, acheteur."
+      },
+      {
+        "id": "ha-k4b2-q12",
+        "type": "multiple-choice",
+        "question": "Musa brought things for the shop and says: \"Ga canjinka: naira talatin.\" Pay with ₦10 notes.",
+        "questionFr": "Musa a livré la boutique et dit : « Ga canjinka: naira talatin. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Count out the ₦30 change.",
+        "explainFr": "Compte les 30 ₦ de monnaie.",
+        "act": {
+          "scene": "shop",
+          "line": "Ga canjinka: naira talatin.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k4b2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goods, things\" in Hausa?",
+        "questionFr": "Comment dit-on « Marchandises, affaires » en haoussa ?",
+        "correctAnswer": "Kaya",
+        "options": [
+          "Ragi",
+          "Sayar",
+          "Mai saye",
+          "Kaya"
+        ],
+        "explain": "\"Kaya\" = Goods, things.",
+        "explainFr": "« Kaya » = Marchandises, affaires."
+      },
+      {
+        "id": "ha-k4b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Hausa?",
+        "questionFr": "Comment dit-on « Acheter » en haoussa ?",
+        "correctAnswer": "Saya",
+        "options": [
+          "Sayar",
+          "Saya",
+          "Ragi",
+          "Mai saye"
+        ],
+        "explain": "\"Saya\" = Buy.",
+        "explainFr": "« Saya » = Acheter."
+      },
+      {
+        "id": "ha-k4b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sell\" in Hausa?",
+        "questionFr": "Comment dit-on « Vendre » en haoussa ?",
+        "correctAnswer": "Sayar",
+        "options": [
+          "Mai saye",
+          "Kaya",
+          "Sayar",
+          "Canji"
+        ],
+        "explain": "\"Sayar\" = Sell.",
+        "explainFr": "« Sayar » = Vendre."
+      },
+      {
+        "id": "ha-k4b2-q16",
+        "type": "multiple-choice",
+        "question": "A customer asks \"Akwai ragi?\" What is he asking for?",
+        "questionFr": "Un client demande « Akwai ragi ? » Que demande-t-il ?",
+        "correctAnswer": "A discount",
+        "options": [
+          "A discount",
+          "A cup",
+          "Change",
+          "The time"
+        ],
+        "correctAnswerFr": "Une réduction",
+        "optionsFr": [
+          "Une réduction",
+          "Une tasse",
+          "La monnaie",
+          "L'heure"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Akwai ragi?"
+        }
+      },
+      {
+        "id": "ha-k4b2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Discount\" in Hausa?",
+        "questionFr": "Comment dit-on « Réduction » en haoussa ?",
+        "correctAnswer": "Ragi",
+        "options": [
+          "Sayar",
+          "Kaya",
+          "Saya",
+          "Ragi"
+        ],
+        "explain": "\"Ragi\" = Discount.",
+        "explainFr": "« Ragi » = Réduction."
+      },
+      {
+        "id": "ha-k4b2-q18",
+        "type": "type-answer",
+        "question": "Type \"Sell\" in Hausa",
+        "questionFr": "Écris « Vendre » en haoussa",
+        "correctAnswer": "Sayar",
+        "explain": "\"Sayar\" = Sell.",
+        "explainFr": "« Sayar » = Vendre."
+      },
+      {
+        "id": "ha-k4b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change (money back)\" in Hausa?",
+        "questionFr": "Comment dit-on « Monnaie (rendue) » en haoussa ?",
+        "correctAnswer": "Canji",
+        "options": [
+          "Canji",
+          "Saya",
+          "Ragi",
+          "Mai saye"
+        ],
+        "explain": "\"Canji\" = Change (money back).",
+        "explainFr": "« Canji » = Monnaie (rendue)."
+      },
+      {
+        "id": "ha-k4b2-q20",
+        "type": "type-answer",
+        "question": "Type \"Customer, buyer\" in Hausa",
+        "questionFr": "Écris « Client, acheteur » en haoussa",
+        "correctAnswer": "Mai saye",
+        "explain": "\"Mai saye\" = Customer, buyer.",
+        "explainFr": "« Mai saye » = Client, acheteur."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4b-3",
+    "stageId": "hausa-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Nawa da naka: mine and yours",
+    "titleFr": "Nawa da naka : à moi et à toi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4b3-q1",
+        "type": "multiple-choice",
+        "question": "Musa holds up sandals: \"Na wane ne wannan takalmi?\" What is he asking?",
+        "questionFr": "Musa montre des sandales : « Na wane ne wannan takalmi ? » Que demande-t-il ?",
+        "correctAnswer": "Whose is this?",
+        "options": [
+          "Whose is this?",
+          "What is this?",
+          "How much is this?",
+          "Where is this?"
+        ],
+        "correctAnswerFr": "À qui est-ce ?",
+        "optionsFr": [
+          "À qui est-ce ?",
+          "Qu'est-ce que c'est ?",
+          "Combien ça coûte ?",
+          "Où est-ce ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Na wane ne wannan takalmi?"
+        }
+      },
+      {
+        "id": "ha-k4b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nawa\" mean?",
+        "questionFr": "Que veut dire « Nawa » ?",
+        "correctAnswer": "Mine (a masculine thing)",
+        "options": [
+          "Yours (to a boy)",
+          "Mine (a masculine thing)",
+          "Whose is it?",
+          "That"
+        ],
+        "correctAnswerFr": "À moi (chose masculine)",
+        "optionsFr": [
+          "À toi (garçon)",
+          "À moi (chose masculine)",
+          "À qui est-ce ?",
+          "Ça, celui-là"
+        ],
+        "explain": "\"Nawa\" = mine, for a masculine thing; for a feminine thing: \"tawa\". (Said differently, nawa also = how many.)",
+        "explainFr": "« Nawa » = à moi, pour une chose masculine ; pour une chose féminine : « tawa ». (Dit autrement, nawa = combien.)"
+      },
+      {
+        "id": "ha-k4b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tawa\" mean?",
+        "questionFr": "Que veut dire « Tawa » ?",
+        "correctAnswer": "Mine (a feminine thing)",
+        "options": [
+          "Yours (to a boy)",
+          "Ours",
+          "Whose is it?",
+          "Mine (a feminine thing)"
+        ],
+        "correctAnswerFr": "À moi (chose féminine)",
+        "optionsFr": [
+          "À toi (garçon)",
+          "À nous",
+          "À qui est-ce ?",
+          "À moi (chose féminine)"
+        ],
+        "explain": "\"Tawa\" = Mine (a feminine thing).",
+        "explainFr": "« Tawa » = À moi (chose féminine)."
+      },
+      {
+        "id": "ha-k4b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Naka\" mean?",
+        "questionFr": "Que veut dire « Naka » ?",
+        "correctAnswer": "Yours (to a boy)",
+        "options": [
+          "Ours",
+          "Mine (a masculine thing)",
+          "Mine (a feminine thing)",
+          "Yours (to a boy)"
+        ],
+        "correctAnswerFr": "À toi (garçon)",
+        "optionsFr": [
+          "À nous",
+          "À moi (chose masculine)",
+          "À moi (chose féminine)",
+          "À toi (garçon)"
+        ],
+        "explain": "\"Naka\" = Yours (to a boy).",
+        "explainFr": "« Naka » = À toi (garçon)."
+      },
+      {
+        "id": "ha-k4b3-q5",
+        "type": "multiple-choice",
+        "question": "They are your sandals. What do you answer?",
+        "questionFr": "Ce sont tes sandales. Que réponds-tu ?",
+        "correctAnswer": "Nawa ne",
+        "options": [
+          "Nawa ne",
+          "Naka ne",
+          "Namu ne",
+          "Na wane ne"
+        ],
+        "explain": "\"Takalmi\" is masculine, so: nawa ne = it is mine.",
+        "explainFr": "« Takalmi » est masculin, donc : nawa ne = c'est à moi."
+      },
+      {
+        "id": "ha-k4b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Namu\" mean?",
+        "questionFr": "Que veut dire « Namu » ?",
+        "correctAnswer": "Ours",
+        "options": [
+          "Mine (a masculine thing)",
+          "Ours",
+          "Whose is it?",
+          "Mine (a feminine thing)"
+        ],
+        "correctAnswerFr": "À nous",
+        "optionsFr": [
+          "À moi (chose masculine)",
+          "À nous",
+          "À qui est-ce ?",
+          "À moi (chose féminine)"
+        ],
+        "explain": "\"Namu\" = Ours.",
+        "explainFr": "« Namu » = À nous."
+      },
+      {
+        "id": "ha-k4b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Na wane ne?\" mean?",
+        "questionFr": "Que veut dire « Na wane ne? » ?",
+        "correctAnswer": "Whose is it?",
+        "options": [
+          "Ours",
+          "Mine (a masculine thing)",
+          "Whose is it?",
+          "Mine (a feminine thing)"
+        ],
+        "correctAnswerFr": "À qui est-ce ?",
+        "optionsFr": [
+          "À nous",
+          "À moi (chose masculine)",
+          "À qui est-ce ?",
+          "À moi (chose féminine)"
+        ],
+        "explain": "\"Na wane ne?\" = Whose is it?",
+        "explainFr": "« Na wane ne? » = À qui est-ce ?"
+      },
+      {
+        "id": "ha-k4b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Wancan\" mean?",
+        "questionFr": "Que veut dire « Wancan » ?",
+        "correctAnswer": "That",
+        "options": [
+          "Yours (to a boy)",
+          "Whose is it?",
+          "That",
+          "Mine (a feminine thing)"
+        ],
+        "correctAnswerFr": "Ça, celui-là",
+        "optionsFr": [
+          "À toi (garçon)",
+          "À qui est-ce ?",
+          "Ça, celui-là",
+          "À moi (chose féminine)"
+        ],
+        "explain": "\"Wancan\" = That.",
+        "explainFr": "« Wancan » = Ça, celui-là."
+      },
+      {
+        "id": "ha-k4b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Takalmina ne wancan. Ba ni.\"",
+        "questionFr": "Fais ce que demande Musa : « Takalmina ne wancan. Ba ni. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Takalmina\" = my sandals.",
+        "explainFr": "« Takalmina » = mes sandales.",
+        "act": {
+          "scene": "cloth",
+          "line": "Takalmina ne wancan. Ba ni.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k4b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mine (a feminine thing)\" in Hausa?",
+        "questionFr": "Comment dit-on « À moi (chose féminine) » en haoussa ?",
+        "correctAnswer": "Tawa",
+        "options": [
+          "Tawa",
+          "Naka",
+          "Wancan",
+          "Nawa"
+        ],
+        "explain": "\"Tawa\" = Mine (a feminine thing).",
+        "explainFr": "« Tawa » = À moi (chose féminine)."
+      },
+      {
+        "id": "ha-k4b3-q11",
+        "type": "type-answer",
+        "question": "Type \"Mine (a feminine thing)\" in Hausa",
+        "questionFr": "Écris « À moi (chose féminine) » en haoussa",
+        "correctAnswer": "Tawa",
+        "explain": "\"Tawa\" = Mine (a feminine thing).",
+        "explainFr": "« Tawa » = À moi (chose féminine)."
+      },
+      {
+        "id": "ha-k4b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"That\" in Hausa?",
+        "questionFr": "Comment dit-on « Ça, celui-là » en haoussa ?",
+        "correctAnswer": "Wancan",
+        "options": [
+          "Tawa",
+          "Wancan",
+          "Nawa",
+          "Na wane ne?"
+        ],
+        "explain": "\"Wancan\" = That.",
+        "explainFr": "« Wancan » = Ça, celui-là."
+      },
+      {
+        "id": "ha-k4b3-q13",
+        "type": "multiple-choice",
+        "question": "Amina points at her own bag (jaka is feminine): \"___ ce wannan jaka.\"",
+        "questionFr": "Amina montre son propre sac (jaka est féminin) : « ___ ce wannan jaka. »",
+        "correctAnswer": "Tawa",
+        "options": [
+          "Tawa",
+          "Nawa",
+          "Naka",
+          "Namu"
+        ],
+        "explain": "A feminine thing takes \"tawa\" and \"ce\": tawa ce = it is mine.",
+        "explainFr": "Une chose féminine prend « tawa » et « ce » : tawa ce = c'est à moi."
+      },
+      {
+        "id": "ha-k4b3-q14",
+        "type": "type-answer",
+        "question": "Type \"Mine (a masculine thing)\" in Hausa",
+        "questionFr": "Écris « À moi (chose masculine) » en haoussa",
+        "correctAnswer": "Nawa",
+        "explain": "\"Nawa\" = mine, for a masculine thing; for a feminine thing: \"tawa\". (Said differently, nawa also = how many.)",
+        "explainFr": "« Nawa » = à moi, pour une chose masculine ; pour une chose féminine : « tawa ». (Dit autrement, nawa = combien.)"
+      },
+      {
+        "id": "ha-k4b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ours\" in Hausa?",
+        "questionFr": "Comment dit-on « À nous » en haoussa ?",
+        "correctAnswer": "Namu",
+        "options": [
+          "Namu",
+          "Naka",
+          "Tawa",
+          "Na wane ne?"
+        ],
+        "explain": "\"Namu\" = Ours.",
+        "explainFr": "« Namu » = À nous."
+      },
+      {
+        "id": "ha-k4b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose is it?\" in Hausa?",
+        "questionFr": "Comment dit-on « À qui est-ce ? » en haoussa ?",
+        "correctAnswer": "Na wane ne?",
+        "options": [
+          "Tawa",
+          "Wancan",
+          "Na wane ne?",
+          "Namu"
+        ],
+        "explain": "\"Na wane ne?\" = Whose is it?",
+        "explainFr": "« Na wane ne? » = À qui est-ce ?"
+      },
+      {
+        "id": "ha-k4b3-q17",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Jakar Amina ce. Ba ta.\"",
+        "questionFr": "Fais ce que demande Amina : « Jakar Amina ce. Ba ta. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Jakar Amina\" = Amina's bag: the owner comes after the thing. \"Ba ta\" = give her.",
+        "explainFr": "« Jakar Amina » = le sac d'Amina : le propriétaire vient après la chose. « Ba ta » = donne-lui.",
+        "act": {
+          "scene": "cloth",
+          "line": "Jakar Amina ce. Ba ta.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yours (to a boy)\" in Hausa?",
+        "questionFr": "Comment dit-on « À toi (garçon) » en haoussa ?",
+        "correctAnswer": "Naka",
+        "options": [
+          "Naka",
+          "Tawa",
+          "Nawa",
+          "Namu"
+        ],
+        "explain": "\"Naka\" = Yours (to a boy).",
+        "explainFr": "« Naka » = À toi (garçon)."
+      },
+      {
+        "id": "ha-k4b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mine (a masculine thing)\" in Hausa?",
+        "questionFr": "Comment dit-on « À moi (chose masculine) » en haoussa ?",
+        "correctAnswer": "Nawa",
+        "options": [
+          "Tawa",
+          "Nawa",
+          "Naka",
+          "Namu"
+        ],
+        "explain": "\"Nawa\" = mine, for a masculine thing; for a feminine thing: \"tawa\". (Said differently, nawa also = how many.)",
+        "explainFr": "« Nawa » = à moi, pour une chose masculine ; pour une chose féminine : « tawa ». (Dit autrement, nawa = combien.)"
+      },
+      {
+        "id": "ha-k4b3-q20",
+        "type": "type-answer",
+        "question": "Type \"Yours (to a boy)\" in Hausa",
+        "questionFr": "Écris « À toi (garçon) » en haoussa",
+        "correctAnswer": "Naka",
+        "explain": "\"Naka\" = Yours (to a boy).",
+        "explainFr": "« Naka » = À toi (garçon)."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4b-4",
+    "stageId": "hausa-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Babu: there is none",
+    "titleFr": "Babu : il n'y en a pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4b4-q1",
+        "type": "multiple-choice",
+        "question": "A customer: \"Akwai ƙwai?\" There are eggs. What do you say?",
+        "questionFr": "Un client : « Akwai ƙwai ? » Il y a des œufs. Que dis-tu ?",
+        "correctAnswer": "Ee, akwai",
+        "options": [
+          "Ee, akwai",
+          "A'a, babu",
+          "Ya ƙare",
+          "Ban gane ba"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Akwai ƙwai?",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k4b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Akwai\" mean?",
+        "questionFr": "Que veut dire « Akwai » ?",
+        "correctAnswer": "There is",
+        "options": [
+          "It's finished, sold out",
+          "There is",
+          "There isn't any",
+          "Today"
+        ],
+        "correctAnswerFr": "Il y a",
+        "optionsFr": [
+          "C'est fini, épuisé",
+          "Il y a",
+          "Il n'y en a pas",
+          "Aujourd'hui"
+        ],
+        "explain": "\"Akwai\" = There is.",
+        "explainFr": "« Akwai » = Il y a."
+      },
+      {
+        "id": "ha-k4b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Babu\" mean?",
+        "questionFr": "Que veut dire « Babu » ?",
+        "correctAnswer": "There isn't any",
+        "options": [
+          "There isn't any",
+          "There is",
+          "It's finished, sold out",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Il n'y en a pas",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "Il y a",
+          "C'est fini, épuisé",
+          "Demain"
+        ],
+        "explain": "\"Babu\" = There isn't any.",
+        "explainFr": "« Babu » = Il n'y en a pas."
+      },
+      {
+        "id": "ha-k4b4-q4",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Madalla, ba ni ƙwai.\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Madalla, ba ni ƙwai. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "Give him the eggs.",
+        "explainFr": "Donne-lui les œufs.",
+        "act": {
+          "scene": "shop",
+          "line": "Madalla, ba ni ƙwai.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k4b4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ya ƙare\" mean?",
+        "questionFr": "Que veut dire « Ya ƙare » ?",
+        "correctAnswer": "It's finished, sold out",
+        "options": [
+          "There isn't any",
+          "Today",
+          "Milk",
+          "It's finished, sold out"
+        ],
+        "correctAnswerFr": "C'est fini, épuisé",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "Aujourd'hui",
+          "Lait",
+          "C'est fini, épuisé"
+        ],
+        "explain": "\"Ya ƙare\" = It's finished, sold out.",
+        "explainFr": "« Ya ƙare » = C'est fini, épuisé."
+      },
+      {
+        "id": "ha-k4b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Madara\" mean?",
+        "questionFr": "Que veut dire « Madara » ?",
+        "correctAnswer": "Milk",
+        "options": [
+          "There is",
+          "Milk",
+          "Today",
+          "It's finished, sold out"
+        ],
+        "correctAnswerFr": "Lait",
+        "optionsFr": [
+          "Il y a",
+          "Lait",
+          "Aujourd'hui",
+          "C'est fini, épuisé"
+        ],
+        "explain": "\"Madara\" = Milk.",
+        "explainFr": "« Madara » = Lait."
+      },
+      {
+        "id": "ha-k4b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Gobe\" mean?",
+        "questionFr": "Que veut dire « Gobe » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Today",
+          "Tomorrow",
+          "There isn't any",
+          "Milk"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Aujourd'hui",
+          "Demain",
+          "Il n'y en a pas",
+          "Lait"
+        ],
+        "explain": "\"Gobe\" = Tomorrow.",
+        "explainFr": "« Gobe » = Demain."
+      },
+      {
+        "id": "ha-k4b4-q8",
+        "type": "multiple-choice",
+        "question": "All the bread is sold. What do you say?",
+        "questionFr": "Tout le pain est vendu. Que dis-tu ?",
+        "correctAnswer": "Burodi ya ƙare",
+        "options": [
+          "Burodi ya ƙare",
+          "Akwai burodi",
+          "Ina son burodi",
+          "Jan burodi"
+        ],
+        "explain": "\"Ya ƙare\" = it has finished.",
+        "explainFr": "« Ya ƙare » = c'est fini."
+      },
+      {
+        "id": "ha-k4b4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Yau\" mean?",
+        "questionFr": "Que veut dire « Yau » ?",
+        "correctAnswer": "Today",
+        "options": [
+          "Milk",
+          "There is",
+          "Today",
+          "There isn't any"
+        ],
+        "correctAnswerFr": "Aujourd'hui",
+        "optionsFr": [
+          "Lait",
+          "Il y a",
+          "Aujourd'hui",
+          "Il n'y en a pas"
+        ],
+        "explain": "\"Yau\" = Today.",
+        "explainFr": "« Yau » = Aujourd'hui."
+      },
+      {
+        "id": "ha-k4b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today\" in Hausa?",
+        "questionFr": "Comment dit-on « Aujourd'hui » en haoussa ?",
+        "correctAnswer": "Yau",
+        "options": [
+          "Ya ƙare",
+          "Yau",
+          "Madara",
+          "Akwai"
+        ],
+        "explain": "\"Yau\" = Today.",
+        "explainFr": "« Yau » = Aujourd'hui."
+      },
+      {
+        "id": "ha-k4b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It's finished, sold out\" in Hausa?",
+        "questionFr": "Comment dit-on « C'est fini, épuisé » en haoussa ?",
+        "correctAnswer": "Ya ƙare",
+        "options": [
+          "Ya ƙare",
+          "Madara",
+          "Akwai",
+          "Babu"
+        ],
+        "explain": "\"Ya ƙare\" = It's finished, sold out.",
+        "explainFr": "« Ya ƙare » = C'est fini, épuisé."
+      },
+      {
+        "id": "ha-k4b4-q12",
+        "type": "multiple-choice",
+        "question": "The customer asks when bread will come: tell him tomorrow.",
+        "questionFr": "Le client demande quand le pain arrive : dis-lui demain.",
+        "correctAnswer": "Gobe",
+        "options": [
+          "Gobe",
+          "Jiya",
+          "Yau",
+          "Yanzu"
+        ],
+        "explain": "\"Gobe\" = tomorrow, \"jiya\" = yesterday.",
+        "explainFr": "« Gobe » = demain, « jiya » = hier."
+      },
+      {
+        "id": "ha-k4b4-q13",
+        "type": "type-answer",
+        "question": "Type \"It's finished, sold out\" in Hausa",
+        "questionFr": "Écris « C'est fini, épuisé » en haoussa",
+        "correctAnswer": "Ya ƙare",
+        "explain": "\"Ya ƙare\" = It's finished, sold out.",
+        "explainFr": "« Ya ƙare » = C'est fini, épuisé."
+      },
+      {
+        "id": "ha-k4b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is\" in Hausa?",
+        "questionFr": "Comment dit-on « Il y a » en haoussa ?",
+        "correctAnswer": "Akwai",
+        "options": [
+          "Akwai",
+          "Babu",
+          "Yau",
+          "Madara"
+        ],
+        "explain": "\"Akwai\" = There is.",
+        "explainFr": "« Akwai » = Il y a."
+      },
+      {
+        "id": "ha-k4b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Hausa?",
+        "questionFr": "Comment dit-on « Demain » en haoussa ?",
+        "correctAnswer": "Gobe",
+        "options": [
+          "Yau",
+          "Madara",
+          "Gobe",
+          "Ya ƙare"
+        ],
+        "explain": "\"Gobe\" = Tomorrow.",
+        "explainFr": "« Gobe » = Demain."
+      },
+      {
+        "id": "ha-k4b4-q16",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Akwai sabulu? Ba ni ɗaya.\"",
+        "questionFr": "Fais ce que demande Musa : « Akwai sabulu? Ba ni ɗaya. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Ɗaya\" = one (of them).",
+        "explainFr": "« Ɗaya » = un (d'entre eux).",
+        "act": {
+          "scene": "shop",
+          "line": "Akwai sabulu? Ba ni ɗaya.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k4b4-q17",
+        "type": "type-answer",
+        "question": "Type \"There isn't any\" in Hausa",
+        "questionFr": "Écris « Il n'y en a pas » en haoussa",
+        "correctAnswer": "Babu",
+        "explain": "\"Babu\" = There isn't any.",
+        "explainFr": "« Babu » = Il n'y en a pas."
+      },
+      {
+        "id": "ha-k4b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"There isn't any\" in Hausa?",
+        "questionFr": "Comment dit-on « Il n'y en a pas » en haoussa ?",
+        "correctAnswer": "Babu",
+        "options": [
+          "Yau",
+          "Babu",
+          "Ya ƙare",
+          "Akwai"
+        ],
+        "explain": "\"Babu\" = There isn't any.",
+        "explainFr": "« Babu » = Il n'y en a pas."
+      },
+      {
+        "id": "ha-k4b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Milk\" in Hausa?",
+        "questionFr": "Comment dit-on « Lait » en haoussa ?",
+        "correctAnswer": "Madara",
+        "options": [
+          "Yau",
+          "Gobe",
+          "Babu",
+          "Madara"
+        ],
+        "explain": "\"Madara\" = Milk.",
+        "explainFr": "« Madara » = Lait."
+      },
+      {
+        "id": "ha-k4b4-q20",
+        "type": "type-answer",
+        "question": "Type \"There is\" in Hausa",
+        "questionFr": "Écris « Il y a » en haoussa",
+        "correctAnswer": "Akwai",
+        "explain": "\"Akwai\" = There is.",
+        "explainFr": "« Akwai » = Il y a."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4b-5",
+    "stageId": "hausa-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the want chest",
+    "titleFr": "Révision : le coffre des envies",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4b5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose is it?\" in Hausa?",
+        "questionFr": "Comment dit-on « À qui est-ce ? » en haoussa ?",
+        "correctAnswer": "Na wane ne?",
+        "options": [
+          "Tawa",
+          "Wancan",
+          "Na wane ne?",
+          "Namu"
+        ],
+        "explain": "\"Na wane ne?\" = Whose is it?",
+        "explainFr": "« Na wane ne? » = À qui est-ce ?"
+      },
+      {
+        "id": "ha-k4b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mine (a masculine thing)\" in Hausa?",
+        "questionFr": "Comment dit-on « À moi (chose masculine) » en haoussa ?",
+        "correctAnswer": "Nawa",
+        "options": [
+          "Tawa",
+          "Nawa",
+          "Naka",
+          "Namu"
+        ],
+        "explain": "\"Nawa\" = mine, for a masculine thing; for a feminine thing: \"tawa\". (Said differently, nawa also = how many.)",
+        "explainFr": "« Nawa » = à moi, pour une chose masculine ; pour une chose féminine : « tawa ». (Dit autrement, nawa = combien.)"
+      },
+      {
+        "id": "ha-k4b5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Takalmina ne wancan. Ba ni.\"",
+        "questionFr": "Fais ce que demande Musa : « Takalmina ne wancan. Ba ni. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Takalmina\" = my sandals.",
+        "explainFr": "« Takalmina » = mes sandales.",
+        "act": {
+          "scene": "cloth",
+          "line": "Takalmina ne wancan. Ba ni.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k4b5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Hausa?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en haoussa ?",
+        "correctAnswer": "Ba na so",
+        "options": [
+          "Ba na so",
+          "Ina da",
+          "Ba ni da",
+          "Tana so"
+        ],
+        "explain": "\"Ba na so\" = I don't want.",
+        "explainFr": "« Ba na so » = Je ne veux pas."
+      },
+      {
+        "id": "ha-k4b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ba ni da\" mean?",
+        "questionFr": "Que veut dire « Ba ni da » ?",
+        "correctAnswer": "I don't have",
+        "options": [
+          "I don't have",
+          "I have",
+          "I want",
+          "I am full"
+        ],
+        "correctAnswerFr": "Je n'ai pas",
+        "optionsFr": [
+          "Je n'ai pas",
+          "J'ai",
+          "Je veux",
+          "J'ai assez mangé"
+        ],
+        "explain": "\"Ba ni da\" = I don't have.",
+        "explainFr": "« Ba ni da » = Je n'ai pas."
+      },
+      {
+        "id": "ha-k4b5-q6",
+        "type": "type-answer",
+        "question": "Type \"I don't have\" in Hausa",
+        "questionFr": "Écris « Je n'ai pas » en haoussa",
+        "correctAnswer": "Ba ni da",
+        "explain": "\"Ba ni da\" = I don't have.",
+        "explainFr": "« Ba ni da » = Je n'ai pas."
+      },
+      {
+        "id": "ha-k4b5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goods, things\" in Hausa?",
+        "questionFr": "Comment dit-on « Marchandises, affaires » en haoussa ?",
+        "correctAnswer": "Kaya",
+        "options": [
+          "Ragi",
+          "Sayar",
+          "Mai saye",
+          "Kaya"
+        ],
+        "explain": "\"Kaya\" = Goods, things.",
+        "explainFr": "« Kaya » = Marchandises, affaires."
+      },
+      {
+        "id": "ha-k4b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Saya\" mean?",
+        "questionFr": "Que veut dire « Saya » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "Buy",
+          "Change (money back)",
+          "Goods, things",
+          "Discount"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "Acheter",
+          "Monnaie (rendue)",
+          "Marchandises, affaires",
+          "Réduction"
+        ],
+        "explain": "\"Saya\" = Buy.",
+        "explainFr": "« Saya » = Acheter."
+      },
+      {
+        "id": "ha-k4b5-q9",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Madalla, ba ni ƙwai.\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Madalla, ba ni ƙwai. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "Give him the eggs.",
+        "explainFr": "Donne-lui les œufs.",
+        "act": {
+          "scene": "shop",
+          "line": "Madalla, ba ni ƙwai.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k4b5-q10",
+        "type": "multiple-choice",
+        "question": "Musa brought things for the shop and says: \"Ga canjinka: naira talatin.\" Pay with ₦10 notes.",
+        "questionFr": "Musa a livré la boutique et dit : « Ga canjinka: naira talatin. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Count out the ₦30 change.",
+        "explainFr": "Compte les 30 ₦ de monnaie.",
+        "act": {
+          "scene": "shop",
+          "line": "Ga canjinka: naira talatin.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k4b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Milk\" in Hausa?",
+        "questionFr": "Comment dit-on « Lait » en haoussa ?",
+        "correctAnswer": "Madara",
+        "options": [
+          "Yau",
+          "Gobe",
+          "Babu",
+          "Madara"
+        ],
+        "explain": "\"Madara\" = Milk.",
+        "explainFr": "« Madara » = Lait."
+      },
+      {
+        "id": "ha-k4b5-q12",
+        "type": "multiple-choice",
+        "question": "All the bread is sold. What do you say?",
+        "questionFr": "Tout le pain est vendu. Que dis-tu ?",
+        "correctAnswer": "Burodi ya ƙare",
+        "options": [
+          "Burodi ya ƙare",
+          "Akwai burodi",
+          "Ina son burodi",
+          "Jan burodi"
+        ],
+        "explain": "\"Ya ƙare\" = it has finished.",
+        "explainFr": "« Ya ƙare » = c'est fini."
+      },
+      {
+        "id": "ha-k4b5-q13",
+        "type": "type-answer",
+        "question": "Type \"There is\" in Hausa",
+        "questionFr": "Écris « Il y a » en haoussa",
+        "correctAnswer": "Akwai",
+        "explain": "\"Akwai\" = There is.",
+        "explainFr": "« Akwai » = Il y a."
+      },
+      {
+        "id": "ha-k4b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today\" in Hausa?",
+        "questionFr": "Comment dit-on « Aujourd'hui » en haoussa ?",
+        "correctAnswer": "Yau",
+        "options": [
+          "Ya ƙare",
+          "Yau",
+          "Madara",
+          "Akwai"
+        ],
+        "explain": "\"Yau\" = Today.",
+        "explainFr": "« Yau » = Aujourd'hui."
+      },
+      {
+        "id": "ha-k4b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"That\" in Hausa?",
+        "questionFr": "Comment dit-on « Ça, celui-là » en haoussa ?",
+        "correctAnswer": "Wancan",
+        "options": [
+          "Tawa",
+          "Wancan",
+          "Nawa",
+          "Na wane ne?"
+        ],
+        "explain": "\"Wancan\" = That.",
+        "explainFr": "« Wancan » = Ça, celui-là."
+      },
+      {
+        "id": "ha-k4b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Hausa?",
+        "questionFr": "Comment dit-on « Acheter » en haoussa ?",
+        "correctAnswer": "Saya",
+        "options": [
+          "Sayar",
+          "Saya",
+          "Ragi",
+          "Mai saye"
+        ],
+        "explain": "\"Saya\" = Buy.",
+        "explainFr": "« Saya » = Acheter."
+      },
+      {
+        "id": "ha-k4b5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mine (a feminine thing)\" in Hausa?",
+        "questionFr": "Comment dit-on « À moi (chose féminine) » en haoussa ?",
+        "correctAnswer": "Tawa",
+        "options": [
+          "Tawa",
+          "Naka",
+          "Wancan",
+          "Nawa"
+        ],
+        "explain": "\"Tawa\" = Mine (a feminine thing).",
+        "explainFr": "« Tawa » = À moi (chose féminine)."
+      },
+      {
+        "id": "ha-k4b5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Sayar\" mean?",
+        "questionFr": "Que veut dire « Sayar » ?",
+        "correctAnswer": "Sell",
+        "options": [
+          "Sell",
+          "Buy",
+          "Discount",
+          "Change (money back)"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Vendre",
+          "Acheter",
+          "Réduction",
+          "Monnaie (rendue)"
+        ],
+        "explain": "\"Sayar\" = Sell.",
+        "explainFr": "« Sayar » = Vendre."
+      },
+      {
+        "id": "ha-k4b5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Babu sukari a gida. Ina son sukari.\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Babu sukari a gida. Ina son sukari. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"A gida\" = at home.",
+        "explainFr": "« A gida » = à la maison.",
+        "act": {
+          "scene": "shop",
+          "line": "Babu sukari a gida. Ina son sukari.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k4b5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have\" in Hausa?",
+        "questionFr": "Comment dit-on « J'ai » en haoussa ?",
+        "correctAnswer": "Ina da",
+        "options": [
+          "Na ƙoshi",
+          "Ba ni da",
+          "Ba na so",
+          "Ina da"
+        ],
+        "explain": "\"Ina da\" = I have.",
+        "explainFr": "« Ina da » = J'ai."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4b-6",
+    "stageId": "hausa-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Masu saye: a day of customers",
+    "titleFr": "Masu saye : une journée de clients",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4b6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ina kwana! Ina so in sayi shinkafa.\"",
+        "questionFr": "Fais ce que demande Amina : « Ina kwana! Ina so in sayi shinkafa. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "Morning customer.",
+        "explainFr": "Cliente du matin.",
+        "act": {
+          "scene": "shop",
+          "line": "Ina kwana! Ina so in sayi shinkafa.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Discount\" in Hausa?",
+        "questionFr": "Comment dit-on « Réduction » en haoussa ?",
+        "correctAnswer": "Ragi",
+        "options": [
+          "Sayar",
+          "Kaya",
+          "Saya",
+          "Ragi"
+        ],
+        "explain": "\"Ragi\" = Discount.",
+        "explainFr": "« Ragi » = Réduction."
+      },
+      {
+        "id": "ha-k4b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Naka\" mean?",
+        "questionFr": "Que veut dire « Naka » ?",
+        "correctAnswer": "Yours (to a boy)",
+        "options": [
+          "Ours",
+          "Mine (a masculine thing)",
+          "Mine (a feminine thing)",
+          "Yours (to a boy)"
+        ],
+        "correctAnswerFr": "À toi (garçon)",
+        "optionsFr": [
+          "À nous",
+          "À moi (chose masculine)",
+          "À moi (chose féminine)",
+          "À toi (garçon)"
+        ],
+        "explain": "\"Naka\" = Yours (to a boy).",
+        "explainFr": "« Naka » = À toi (garçon)."
+      },
+      {
+        "id": "ha-k4b6-q4",
+        "type": "multiple-choice",
+        "question": "Malam Garba: \"Akwai madara?\" The milk is finished.",
+        "questionFr": "Malam Garba : « Akwai madara ? » Le lait est fini.",
+        "correctAnswer": "Madara ta ƙare, Malam",
+        "options": [
+          "Madara ta ƙare, Malam",
+          "Akwai madara, Malam",
+          "Ina son madara, Malam",
+          "Nawa ne, Malam"
+        ],
+        "explain": "\"Madara\" is feminine, so \"ta ƙare\" (it has finished).",
+        "explainFr": "« Madara » est féminin, donc « ta ƙare » (c'est fini).",
+        "talk": {
+          "who": "elder",
+          "line": "Akwai madara?",
+          "reply": "Ba komai."
+        }
+      },
+      {
+        "id": "ha-k4b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Sayar\" mean?",
+        "questionFr": "Que veut dire « Sayar » ?",
+        "correctAnswer": "Sell",
+        "options": [
+          "Sell",
+          "Buy",
+          "Discount",
+          "Change (money back)"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Vendre",
+          "Acheter",
+          "Réduction",
+          "Monnaie (rendue)"
+        ],
+        "explain": "\"Sayar\" = Sell.",
+        "explainFr": "« Sayar » = Vendre."
+      },
+      {
+        "id": "ha-k4b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Canji\" mean?",
+        "questionFr": "Que veut dire « Canji » ?",
+        "correctAnswer": "Change (money back)",
+        "options": [
+          "Buy",
+          "Sell",
+          "Change (money back)",
+          "Customer, buyer"
+        ],
+        "correctAnswerFr": "Monnaie (rendue)",
+        "optionsFr": [
+          "Acheter",
+          "Vendre",
+          "Monnaie (rendue)",
+          "Client, acheteur"
+        ],
+        "explain": "\"Canji\" = Change (money back).",
+        "explainFr": "« Canji » = Monnaie (rendue)."
+      },
+      {
+        "id": "ha-k4b6-q7",
+        "type": "multiple-choice",
+        "question": "Musa brought things for the shop and says: \"Naira hamsin ne.\" Pay with ₦10 notes.",
+        "questionFr": "Musa a livré la boutique et dit : « Naira hamsin ne. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Pay ₦50 for the delivery.",
+        "explainFr": "Paie 50 ₦ pour la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Naira hamsin ne.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k4b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nawa\" mean?",
+        "questionFr": "Que veut dire « Nawa » ?",
+        "correctAnswer": "Mine (a masculine thing)",
+        "options": [
+          "Yours (to a boy)",
+          "Mine (a masculine thing)",
+          "Whose is it?",
+          "That"
+        ],
+        "correctAnswerFr": "À moi (chose masculine)",
+        "optionsFr": [
+          "À toi (garçon)",
+          "À moi (chose masculine)",
+          "À qui est-ce ?",
+          "Ça, celui-là"
+        ],
+        "explain": "\"Nawa\" = mine, for a masculine thing; for a feminine thing: \"tawa\". (Said differently, nawa also = how many.)",
+        "explainFr": "« Nawa » = à moi, pour une chose masculine ; pour une chose féminine : « tawa ». (Dit autrement, nawa = combien.)"
+      },
+      {
+        "id": "ha-k4b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Babu\" mean?",
+        "questionFr": "Que veut dire « Babu » ?",
+        "correctAnswer": "There isn't any",
+        "options": [
+          "There isn't any",
+          "There is",
+          "It's finished, sold out",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Il n'y en a pas",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "Il y a",
+          "C'est fini, épuisé",
+          "Demain"
+        ],
+        "explain": "\"Babu\" = There isn't any.",
+        "explainFr": "« Babu » = Il n'y en a pas."
+      },
+      {
+        "id": "ha-k4b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Na wane ne wannan ɗankwali? Nawa ne! Ba ni.\"",
+        "questionFr": "Fais ce que demande Amina : « Na wane ne wannan ɗankwali? Nawa ne! Ba ni. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Ɗankwali\" = head-tie. It is Amina's.",
+        "explainFr": "« Ɗankwali » = foulard de tête. C'est celui d'Amina.",
+        "act": {
+          "scene": "cloth",
+          "line": "Na wane ne wannan ɗankwali? Nawa ne! Ba ni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sell\" in Hausa?",
+        "questionFr": "Comment dit-on « Vendre » en haoussa ?",
+        "correctAnswer": "Sayar",
+        "options": [
+          "Mai saye",
+          "Kaya",
+          "Sayar",
+          "Canji"
+        ],
+        "explain": "\"Sayar\" = Sell.",
+        "explainFr": "« Sayar » = Vendre."
+      },
+      {
+        "id": "ha-k4b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Milk\" in Hausa?",
+        "questionFr": "Comment dit-on « Lait » en haoussa ?",
+        "correctAnswer": "Madara",
+        "options": [
+          "Yau",
+          "Gobe",
+          "Babu",
+          "Madara"
+        ],
+        "explain": "\"Madara\" = Milk.",
+        "explainFr": "« Madara » = Lait."
+      },
+      {
+        "id": "ha-k4b6-q13",
+        "type": "multiple-choice",
+        "question": "Musa: \"Ba ni da kuɗi.\" What is his problem?",
+        "questionFr": "Musa : « Ba ni da kuɗi. » Quel est son problème ?",
+        "correctAnswer": "He has no money",
+        "options": [
+          "He has no money",
+          "He is hungry",
+          "He is lost",
+          "He is tired"
+        ],
+        "correctAnswerFr": "Il n'a pas d'argent",
+        "optionsFr": [
+          "Il n'a pas d'argent",
+          "Il a faim",
+          "Il est perdu",
+          "Il est fatigué"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Kai! Ba ni da kuɗi."
+        }
+      },
+      {
+        "id": "ha-k4b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change (money back)\" in Hausa?",
+        "questionFr": "Comment dit-on « Monnaie (rendue) » en haoussa ?",
+        "correctAnswer": "Canji",
+        "options": [
+          "Canji",
+          "Saya",
+          "Ragi",
+          "Mai saye"
+        ],
+        "explain": "\"Canji\" = Change (money back).",
+        "explainFr": "« Canji » = Monnaie (rendue)."
+      },
+      {
+        "id": "ha-k4b6-q15",
+        "type": "type-answer",
+        "question": "Type \"Buy\" in Hausa",
+        "questionFr": "Écris « Acheter » en haoussa",
+        "correctAnswer": "Saya",
+        "explain": "\"Saya\" = Buy.",
+        "explainFr": "« Saya » = Acheter."
+      },
+      {
+        "id": "ha-k4b6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Ina son farin kofi.\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Ina son farin kofi. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "A white cup.",
+        "explainFr": "Une tasse blanche.",
+        "act": {
+          "scene": "shop",
+          "line": "Ina son farin kofi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k4b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Tawa\" mean?",
+        "questionFr": "Que veut dire « Tawa » ?",
+        "correctAnswer": "Mine (a feminine thing)",
+        "options": [
+          "Yours (to a boy)",
+          "Ours",
+          "Whose is it?",
+          "Mine (a feminine thing)"
+        ],
+        "correctAnswerFr": "À moi (chose féminine)",
+        "optionsFr": [
+          "À toi (garçon)",
+          "À nous",
+          "À qui est-ce ?",
+          "À moi (chose féminine)"
+        ],
+        "explain": "\"Tawa\" = Mine (a feminine thing).",
+        "explainFr": "« Tawa » = À moi (chose féminine)."
+      },
+      {
+        "id": "ha-k4b6-q18",
+        "type": "multiple-choice",
+        "question": "What does Mai Shago do all day?",
+        "questionFr": "Que fait Mai Shago toute la journée ?",
+        "correctAnswer": "Yana sayar da kaya",
+        "options": [
+          "Yana sayar da kaya",
+          "Yana rawa",
+          "Yana barci",
+          "Yana karatu"
+        ],
+        "explain": "\"Yana sayar da kaya\" = he is selling goods.",
+        "explainFr": "« Yana sayar da kaya » = il vend des marchandises."
+      },
+      {
+        "id": "ha-k4b6-q19",
+        "type": "multiple-choice",
+        "question": "Closing time: you sold a lot. What do you say?",
+        "questionFr": "La fermeture : tu as beaucoup vendu. Que dis-tu ?",
+        "correctAnswer": "Na sayar da yawa yau!",
+        "options": [
+          "Na sayar da yawa yau!",
+          "Na sayi da yawa yau!",
+          "Babu kome yau!",
+          "Ya ƙare gobe!"
+        ],
+        "explain": "\"Da yawa\" = a lot.",
+        "explainFr": "« Da yawa » = beaucoup."
+      },
+      {
+        "id": "ha-k4b6-q20",
+        "type": "multiple-choice",
+        "question": "Amina points at her own bag (jaka is feminine): \"___ ce wannan jaka.\"",
+        "questionFr": "Amina montre son propre sac (jaka est féminin) : « ___ ce wannan jaka. »",
+        "correctAnswer": "Tawa",
+        "options": [
+          "Tawa",
+          "Nawa",
+          "Naka",
+          "Namu"
+        ],
+        "explain": "A feminine thing takes \"tawa\" and \"ce\": tawa ce = it is mine.",
+        "explainFr": "Une chose féminine prend « tawa » et « ce » : tawa ce = c'est à moi."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4b-7",
+    "stageId": "hausa-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Jarrabawa: the want-and-have test",
+    "titleFr": "Jarrabawa : l'épreuve vouloir-avoir",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4b7-q1",
+        "type": "multiple-choice",
+        "question": "The want-and-have test. A customer: \"Akwai sukari?\" You have some.",
+        "questionFr": "L'épreuve. Un client : « Akwai sukari ? » Tu en as.",
+        "correctAnswer": "Ee, akwai",
+        "options": [
+          "Ee, akwai",
+          "A'a, babu",
+          "Ya ƙare",
+          "Ba na so"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Akwai sukari?",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k4b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is\" in Hausa?",
+        "questionFr": "Comment dit-on « Il y a » en haoussa ?",
+        "correctAnswer": "Akwai",
+        "options": [
+          "Akwai",
+          "Babu",
+          "Yau",
+          "Madara"
+        ],
+        "explain": "\"Akwai\" = There is.",
+        "explainFr": "« Akwai » = Il y a."
+      },
+      {
+        "id": "ha-k4b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have\" in Hausa?",
+        "questionFr": "Comment dit-on « J'ai » en haoussa ?",
+        "correctAnswer": "Ina da",
+        "options": [
+          "Na ƙoshi",
+          "Ba ni da",
+          "Ba na so",
+          "Ina da"
+        ],
+        "explain": "\"Ina da\" = I have.",
+        "explainFr": "« Ina da » = J'ai."
+      },
+      {
+        "id": "ha-k4b7-m3",
+        "type": "type-answer",
+        "question": "Type \"I don't have\" in Hausa",
+        "questionFr": "Écris « Je n'ai pas » en haoussa",
+        "correctAnswer": "Ba ni da",
+        "explain": "\"Ba ni da\" = I don't have.",
+        "explainFr": "« Ba ni da » = Je n'ai pas."
+      },
+      {
+        "id": "ha-k4b7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"She wants\" in Hausa?",
+        "questionFr": "Comment dit-on « Elle veut » en haoussa ?",
+        "correctAnswer": "Tana so",
+        "options": [
+          "Tana so",
+          "Ina da",
+          "Na ƙoshi",
+          "Ba na so"
+        ],
+        "explain": "\"Tana\" = she is; \"yana\" = he is.",
+        "explainFr": "« Tana » = elle ; « yana » = il."
+      },
+      {
+        "id": "ha-k4b7-m5",
+        "type": "multiple-choice",
+        "question": "What does Mai Shago do all day?",
+        "questionFr": "Que fait Mai Shago toute la journée ?",
+        "correctAnswer": "Yana sayar da kaya",
+        "options": [
+          "Yana sayar da kaya",
+          "Yana rawa",
+          "Yana barci",
+          "Yana karatu"
+        ],
+        "explain": "\"Yana sayar da kaya\" = he is selling goods.",
+        "explainFr": "« Yana sayar da kaya » = il vend des marchandises."
+      },
+      {
+        "id": "ha-k4b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Ba ni da\" mean?",
+        "questionFr": "Que veut dire « Ba ni da » ?",
+        "correctAnswer": "I don't have",
+        "options": [
+          "I don't have",
+          "I have",
+          "I want",
+          "I am full"
+        ],
+        "correctAnswerFr": "Je n'ai pas",
+        "optionsFr": [
+          "Je n'ai pas",
+          "J'ai",
+          "Je veux",
+          "J'ai assez mangé"
+        ],
+        "explain": "\"Ba ni da\" = I don't have.",
+        "explainFr": "« Ba ni da » = Je n'ai pas."
+      },
+      {
+        "id": "ha-k4b7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ours\" in Hausa?",
+        "questionFr": "Comment dit-on « À nous » en haoussa ?",
+        "correctAnswer": "Namu",
+        "options": [
+          "Namu",
+          "Naka",
+          "Tawa",
+          "Na wane ne?"
+        ],
+        "explain": "\"Namu\" = Ours.",
+        "explainFr": "« Namu » = À nous."
+      },
+      {
+        "id": "ha-k4b7-m8",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ina kwana! Ina so in sayi shinkafa.\"",
+        "questionFr": "Fais ce que demande Amina : « Ina kwana! Ina so in sayi shinkafa. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "Morning customer.",
+        "explainFr": "Cliente du matin.",
+        "act": {
+          "scene": "shop",
+          "line": "Ina kwana! Ina so in sayi shinkafa.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4b7-m9",
+        "type": "multiple-choice",
+        "question": "All the bread is sold. What do you say?",
+        "questionFr": "Tout le pain est vendu. Que dis-tu ?",
+        "correctAnswer": "Burodi ya ƙare",
+        "options": [
+          "Burodi ya ƙare",
+          "Akwai burodi",
+          "Ina son burodi",
+          "Jan burodi"
+        ],
+        "explain": "\"Ya ƙare\" = it has finished.",
+        "explainFr": "« Ya ƙare » = c'est fini."
+      },
+      {
+        "id": "ha-k4b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Mai saye\" mean?",
+        "questionFr": "Que veut dire « Mai saye » ?",
+        "correctAnswer": "Customer, buyer",
+        "options": [
+          "Goods, things",
+          "Sell",
+          "Customer, buyer",
+          "Discount"
+        ],
+        "correctAnswerFr": "Client, acheteur",
+        "optionsFr": [
+          "Marchandises, affaires",
+          "Vendre",
+          "Client, acheteur",
+          "Réduction"
+        ],
+        "explain": "\"Mai saye\" = Customer, buyer.",
+        "explainFr": "« Mai saye » = Client, acheteur."
+      },
+      {
+        "id": "ha-k4b7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Naka\" mean?",
+        "questionFr": "Que veut dire « Naka » ?",
+        "correctAnswer": "Yours (to a boy)",
+        "options": [
+          "Ours",
+          "Mine (a masculine thing)",
+          "Mine (a feminine thing)",
+          "Yours (to a boy)"
+        ],
+        "correctAnswerFr": "À toi (garçon)",
+        "optionsFr": [
+          "À nous",
+          "À moi (chose masculine)",
+          "À moi (chose féminine)",
+          "À toi (garçon)"
+        ],
+        "explain": "\"Naka\" = Yours (to a boy).",
+        "explainFr": "« Naka » = À toi (garçon)."
+      },
+      {
+        "id": "ha-k4b7-m12",
+        "type": "type-answer",
+        "question": "Type \"It's finished, sold out\" in Hausa",
+        "questionFr": "Écris « C'est fini, épuisé » en haoussa",
+        "correctAnswer": "Ya ƙare",
+        "explain": "\"Ya ƙare\" = It's finished, sold out.",
+        "explainFr": "« Ya ƙare » = C'est fini, épuisé."
+      },
+      {
+        "id": "ha-k4b7-m13",
+        "type": "type-answer",
+        "question": "Type \"Yours (to a boy)\" in Hausa",
+        "questionFr": "Écris « À toi (garçon) » en haoussa",
+        "correctAnswer": "Naka",
+        "explain": "\"Naka\" = Yours (to a boy).",
+        "explainFr": "« Naka » = À toi (garçon)."
+      },
+      {
+        "id": "ha-k4b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Saya\" mean?",
+        "questionFr": "Que veut dire « Saya » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "Buy",
+          "Change (money back)",
+          "Goods, things",
+          "Discount"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "Acheter",
+          "Monnaie (rendue)",
+          "Marchandises, affaires",
+          "Réduction"
+        ],
+        "explain": "\"Saya\" = Buy.",
+        "explainFr": "« Saya » = Acheter."
+      },
+      {
+        "id": "ha-k4b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Hausa?",
+        "questionFr": "Comment dit-on « Demain » en haoussa ?",
+        "correctAnswer": "Gobe",
+        "options": [
+          "Yau",
+          "Madara",
+          "Gobe",
+          "Ya ƙare"
+        ],
+        "explain": "\"Gobe\" = Tomorrow.",
+        "explainFr": "« Gobe » = Demain."
+      },
+      {
+        "id": "ha-k4b7-m16",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Na wane ne wannan ɗankwali? Nawa ne! Ba ni.\"",
+        "questionFr": "Fais ce que demande Amina : « Na wane ne wannan ɗankwali? Nawa ne! Ba ni. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Ɗankwali\" = head-tie. It is Amina's.",
+        "explainFr": "« Ɗankwali » = foulard de tête. C'est celui d'Amina.",
+        "act": {
+          "scene": "cloth",
+          "line": "Na wane ne wannan ɗankwali? Nawa ne! Ba ni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Tawa\" mean?",
+        "questionFr": "Que veut dire « Tawa » ?",
+        "correctAnswer": "Mine (a feminine thing)",
+        "options": [
+          "Yours (to a boy)",
+          "Ours",
+          "Whose is it?",
+          "Mine (a feminine thing)"
+        ],
+        "correctAnswerFr": "À moi (chose féminine)",
+        "optionsFr": [
+          "À toi (garçon)",
+          "À nous",
+          "À qui est-ce ?",
+          "À moi (chose féminine)"
+        ],
+        "explain": "\"Tawa\" = Mine (a feminine thing).",
+        "explainFr": "« Tawa » = À moi (chose féminine)."
+      },
+      {
+        "id": "ha-k4b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goods, things\" in Hausa?",
+        "questionFr": "Comment dit-on « Marchandises, affaires » en haoussa ?",
+        "correctAnswer": "Kaya",
+        "options": [
+          "Ragi",
+          "Sayar",
+          "Mai saye",
+          "Kaya"
+        ],
+        "explain": "\"Kaya\" = Goods, things.",
+        "explainFr": "« Kaya » = Marchandises, affaires."
+      },
+      {
+        "id": "ha-k4b7-q20",
+        "type": "multiple-choice",
+        "question": "Mai Shago: \"Ka iya ciniki!\" What do you know?",
+        "questionFr": "Mai Shago : « Ka iya ciniki ! » Que sais-tu ?",
+        "correctAnswer": "How to trade",
+        "options": [
+          "How to trade",
+          "How to cook",
+          "How to dance",
+          "How to read"
+        ],
+        "correctAnswerFr": "Faire du commerce",
+        "optionsFr": [
+          "Faire du commerce",
+          "Cuisiner",
+          "Danser",
+          "Lire"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ka iya ciniki!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-k4c-1",
+    "stageId": "hausa-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Babba da ƙarami: big and small",
+    "titleFr": "Babba da ƙarami : grand et petit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4c1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Don Allah, ba ni babban zane.\"",
+        "questionFr": "Fais ce que demande Amina : « Don Allah, ba ni babban zane. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le foulard"
+        ],
+        "explain": "At the cloth stall in the kasuwa. \"Babban zane\" = big cloth.",
+        "explainFr": "À l'étal de tissus du kasuwa. « Babban zane » = grand pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Don Allah, ba ni babban zane.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Babba\" mean?",
+        "questionFr": "Que veut dire « Babba » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Small",
+          "Cap",
+          "Big",
+          "Head-tie"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Petit",
+          "Bonnet",
+          "Grand",
+          "Foulard de tête"
+        ],
+        "explain": "\"Babba\" = big; before a thing: babban (m.) / babbar (f.).",
+        "explainFr": "« Babba » = grand ; devant une chose : babban (m.) / babbar (f.)."
+      },
+      {
+        "id": "ha-k4c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙarami\" mean?",
+        "questionFr": "Que veut dire « Ƙarami » ?",
+        "correctAnswer": "Small",
+        "options": [
+          "Small",
+          "Head-tie",
+          "Shirt, gown",
+          "Big"
+        ],
+        "correctAnswerFr": "Petit",
+        "optionsFr": [
+          "Petit",
+          "Foulard de tête",
+          "Chemise, boubou",
+          "Grand"
+        ],
+        "explain": "\"Ƙarami\" = Small.",
+        "explainFr": "« Ƙarami » = Petit."
+      },
+      {
+        "id": "ha-k4c1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Ƙaramar hula don ɗana.\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Ƙaramar hula don ɗana. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "A small cap for his son: \"hula\" is feminine, so \"ƙaramar\".",
+        "explainFr": "Un petit bonnet pour son fils : « hula » est féminin, donc « ƙaramar ».",
+        "act": {
+          "scene": "cloth",
+          "line": "Ƙaramar hula don ɗana.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k4c1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Zane\" mean?",
+        "questionFr": "Que veut dire « Zane » ?",
+        "correctAnswer": "Wrapper cloth",
+        "options": [
+          "Cap",
+          "Wrapper cloth",
+          "Shirt, gown",
+          "Head-tie"
+        ],
+        "correctAnswerFr": "Pagne",
+        "optionsFr": [
+          "Bonnet",
+          "Pagne",
+          "Chemise, boubou",
+          "Foulard de tête"
+        ],
+        "explain": "\"Zane\" = Wrapper cloth.",
+        "explainFr": "« Zane » = Pagne."
+      },
+      {
+        "id": "ha-k4c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Riga\" mean?",
+        "questionFr": "Que veut dire « Riga » ?",
+        "correctAnswer": "Shirt, gown",
+        "options": [
+          "Wrapper cloth",
+          "Cap",
+          "Small",
+          "Shirt, gown"
+        ],
+        "correctAnswerFr": "Chemise, boubou",
+        "optionsFr": [
+          "Pagne",
+          "Bonnet",
+          "Petit",
+          "Chemise, boubou"
+        ],
+        "explain": "\"Riga\" = Shirt, gown.",
+        "explainFr": "« Riga » = Chemise, boubou."
+      },
+      {
+        "id": "ha-k4c1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Ina son wannan riga.\"",
+        "questionFr": "Fais ce que demande Musa : « Ina son wannan riga. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Riga\" = shirt, gown.",
+        "explainFr": "« Riga » = chemise, boubou.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ina son wannan riga.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k4c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Hula\" mean?",
+        "questionFr": "Que veut dire « Hula » ?",
+        "correctAnswer": "Cap",
+        "options": [
+          "Cap",
+          "Big",
+          "Shoes, sandals",
+          "Head-tie"
+        ],
+        "correctAnswerFr": "Bonnet",
+        "optionsFr": [
+          "Bonnet",
+          "Grand",
+          "Chaussures, sandales",
+          "Foulard de tête"
+        ],
+        "explain": "\"Hula\" = Cap.",
+        "explainFr": "« Hula » = Bonnet."
+      },
+      {
+        "id": "ha-k4c1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗankwali\" mean?",
+        "questionFr": "Que veut dire « Ɗankwali » ?",
+        "correctAnswer": "Head-tie",
+        "options": [
+          "Shirt, gown",
+          "Head-tie",
+          "Big",
+          "Small"
+        ],
+        "correctAnswerFr": "Foulard de tête",
+        "optionsFr": [
+          "Chemise, boubou",
+          "Foulard de tête",
+          "Grand",
+          "Petit"
+        ],
+        "explain": "\"Ɗankwali\" = Head-tie.",
+        "explainFr": "« Ɗankwali » = Foulard de tête."
+      },
+      {
+        "id": "ha-k4c1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Babban ɗankwali nake so!\"",
+        "questionFr": "Fais ce que demande Amina : « Babban ɗankwali nake so! »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "A BIG ɗankwali for the wedding!",
+        "explainFr": "Un GRAND ɗankwali pour le mariage !",
+        "act": {
+          "scene": "cloth",
+          "line": "Babban ɗankwali nake so!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4c1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Takalmi\" mean?",
+        "questionFr": "Que veut dire « Takalmi » ?",
+        "correctAnswer": "Shoes, sandals",
+        "options": [
+          "Shoes, sandals",
+          "Wrapper cloth",
+          "Cap",
+          "Small"
+        ],
+        "correctAnswerFr": "Chaussures, sandales",
+        "optionsFr": [
+          "Chaussures, sandales",
+          "Pagne",
+          "Bonnet",
+          "Petit"
+        ],
+        "explain": "\"Takalmi\" = Shoes, sandals.",
+        "explainFr": "« Takalmi » = Chaussures, sandales."
+      },
+      {
+        "id": "ha-k4c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small\" in Hausa?",
+        "questionFr": "Comment dit-on « Petit » en haoussa ?",
+        "correctAnswer": "Ƙarami",
+        "options": [
+          "Riga",
+          "Ƙarami",
+          "Ɗankwali",
+          "Babba"
+        ],
+        "explain": "\"Ƙarami\" = Small.",
+        "explainFr": "« Ƙarami » = Petit."
+      },
+      {
+        "id": "ha-k4c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Takalmina ƙarami ne. Ba ni takalmi.\"",
+        "questionFr": "Fais ce que demande Musa : « Takalmina ƙarami ne. Ba ni takalmi. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Takalmina ƙarami ne\" = my sandals are small.",
+        "explainFr": "« Takalmina ƙarami ne » = mes sandales sont petites.",
+        "act": {
+          "scene": "cloth",
+          "line": "Takalmina ƙarami ne. Ba ni takalmi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k4c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wrapper cloth\" in Hausa?",
+        "questionFr": "Comment dit-on « Pagne » en haoussa ?",
+        "correctAnswer": "Zane",
+        "options": [
+          "Hula",
+          "Ƙarami",
+          "Zane",
+          "Takalmi"
+        ],
+        "explain": "\"Zane\" = Wrapper cloth.",
+        "explainFr": "« Zane » = Pagne."
+      },
+      {
+        "id": "ha-k4c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cap\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonnet » en haoussa ?",
+        "correctAnswer": "Hula",
+        "options": [
+          "Ƙarami",
+          "Ɗankwali",
+          "Babba",
+          "Hula"
+        ],
+        "explain": "\"Hula\" = Cap.",
+        "explainFr": "« Hula » = Bonnet."
+      },
+      {
+        "id": "ha-k4c1-q16",
+        "type": "multiple-choice",
+        "question": "Which is the opposite of \"babba\"?",
+        "questionFr": "Quel est le contraire de « babba » ?",
+        "correctAnswer": "Ƙarami",
+        "options": [
+          "Ƙarami",
+          "Ja",
+          "Sabo",
+          "Zafi"
+        ]
+      },
+      {
+        "id": "ha-k4c1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big\" in Hausa?",
+        "questionFr": "Comment dit-on « Grand » en haoussa ?",
+        "correctAnswer": "Babba",
+        "options": [
+          "Ɗankwali",
+          "Babba",
+          "Hula",
+          "Ƙarami"
+        ],
+        "explain": "\"Babba\" = big; before a thing: babban (m.) / babbar (f.).",
+        "explainFr": "« Babba » = grand ; devant une chose : babban (m.) / babbar (f.)."
+      },
+      {
+        "id": "ha-k4c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-tie\" in Hausa?",
+        "questionFr": "Comment dit-on « Foulard de tête » en haoussa ?",
+        "correctAnswer": "Ɗankwali",
+        "options": [
+          "Ɗankwali",
+          "Babba",
+          "Zane",
+          "Takalmi"
+        ],
+        "explain": "\"Ɗankwali\" = Head-tie.",
+        "explainFr": "« Ɗankwali » = Foulard de tête."
+      },
+      {
+        "id": "ha-k4c1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Karɓi kuɗi.\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Karɓi kuɗi. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Karɓi kuɗi.",
+          "npc": "elder",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ha-k4c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt, gown\" in Hausa?",
+        "questionFr": "Comment dit-on « Chemise, boubou » en haoussa ?",
+        "correctAnswer": "Riga",
+        "options": [
+          "Ɗankwali",
+          "Zane",
+          "Riga",
+          "Takalmi"
+        ],
+        "explain": "\"Riga\" = Shirt, gown.",
+        "explainFr": "« Riga » = Chemise, boubou."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4c-2",
+    "stageId": "hausa-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Sabo: new cloth",
+    "titleFr": "Sabo : du tissu neuf",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4c2-q1",
+        "type": "multiple-choice",
+        "question": "Amina shows her new zane: \"Sabon zane ne!\" What is it?",
+        "questionFr": "Amina montre son nouveau pagne : « Sabon zane ne ! » Qu'est-ce que c'est ?",
+        "correctAnswer": "New cloth",
+        "options": [
+          "New cloth",
+          "Old cloth",
+          "A new cap",
+          "A big bag"
+        ],
+        "correctAnswerFr": "Un tissu neuf",
+        "optionsFr": [
+          "Un tissu neuf",
+          "Un vieux tissu",
+          "Un bonnet neuf",
+          "Un grand sac"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Sabon zane ne!",
+          "wave": true,
+          "reply": "Ya yi kyau!"
+        }
+      },
+      {
+        "id": "ha-k4c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sabo\" mean?",
+        "questionFr": "Que veut dire « Sabo » ?",
+        "correctAnswer": "New",
+        "options": [
+          "Dyeing",
+          "It is beautiful",
+          "Old",
+          "New"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Teinture",
+          "C'est beau",
+          "Vieux",
+          "Neuf"
+        ],
+        "explain": "\"Sabo\" = New.",
+        "explainFr": "« Sabo » = Neuf."
+      },
+      {
+        "id": "ha-k4c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tsoho\" mean?",
+        "questionFr": "Que veut dire « Tsoho » ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "Dyeing",
+          "It is beautiful",
+          "Hand-woven cloth"
+        ],
+        "correctAnswerFr": "Vieux",
+        "optionsFr": [
+          "Vieux",
+          "Teinture",
+          "C'est beau",
+          "Tissu tissé main"
+        ],
+        "explain": "\"Tsoho\" = Old.",
+        "explainFr": "« Tsoho » = Vieux."
+      },
+      {
+        "id": "ha-k4c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kyau\" mean?",
+        "questionFr": "Que veut dire « Kyau » ?",
+        "correctAnswer": "Beauty, goodness",
+        "options": [
+          "It is beautiful",
+          "Beauty, goodness",
+          "Dyeing",
+          "Old"
+        ],
+        "correctAnswerFr": "Beauté",
+        "optionsFr": [
+          "C'est beau",
+          "Beauté",
+          "Teinture",
+          "Vieux"
+        ],
+        "explain": "\"Kyau\" = Beauty, goodness.",
+        "explainFr": "« Kyau » = Beauté."
+      },
+      {
+        "id": "ha-k4c2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Ina son sabon zane don Sallah.\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Ina son sabon zane don Sallah. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Don Sallah\" = for the Sallah festival.",
+        "explainFr": "« Don Sallah » = pour la fête de la Sallah.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ina son sabon zane don Sallah.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k4c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Rini\" mean?",
+        "questionFr": "Que veut dire « Rini » ?",
+        "correctAnswer": "Dyeing",
+        "options": [
+          "Beauty, goodness",
+          "Hand-woven cloth",
+          "Old",
+          "Dyeing"
+        ],
+        "correctAnswerFr": "Teinture",
+        "optionsFr": [
+          "Beauté",
+          "Tissu tissé main",
+          "Vieux",
+          "Teinture"
+        ],
+        "explain": "\"Rini\" = dyeing: Kano's Kofar Mata dye pits have dyed cloth with indigo for centuries.",
+        "explainFr": "« Rini » = la teinture : les fosses de Kofar Mata à Kano teignent le tissu à l'indigo depuis des siècles."
+      },
+      {
+        "id": "ha-k4c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Saƙi\" mean?",
+        "questionFr": "Que veut dire « Saƙi » ?",
+        "correctAnswer": "Hand-woven cloth",
+        "options": [
+          "Hand-woven cloth",
+          "It is beautiful",
+          "Dyeing",
+          "Beauty, goodness"
+        ],
+        "correctAnswerFr": "Tissu tissé main",
+        "optionsFr": [
+          "Tissu tissé main",
+          "C'est beau",
+          "Teinture",
+          "Beauté"
+        ],
+        "explain": "\"Saƙi\" = Hand-woven cloth.",
+        "explainFr": "« Saƙi » = Tissu tissé main."
+      },
+      {
+        "id": "ha-k4c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ya yi kyau\" mean?",
+        "questionFr": "Que veut dire « Ya yi kyau » ?",
+        "correctAnswer": "It is beautiful",
+        "options": [
+          "Dyeing",
+          "It is beautiful",
+          "Old",
+          "New"
+        ],
+        "correctAnswerFr": "C'est beau",
+        "optionsFr": [
+          "Teinture",
+          "C'est beau",
+          "Vieux",
+          "Neuf"
+        ],
+        "explain": "\"Ya yi kyau\" = It is beautiful.",
+        "explainFr": "« Ya yi kyau » = C'est beau."
+      },
+      {
+        "id": "ha-k4c2-q9",
+        "type": "multiple-choice",
+        "question": "What do you say about a beautiful saƙi?",
+        "questionFr": "Que dis-tu d'un beau saƙi ?",
+        "correctAnswer": "Ya yi kyau!",
+        "options": [
+          "Ya yi kyau!",
+          "Ya ƙare!",
+          "Babu!",
+          "Na gaji!"
+        ]
+      },
+      {
+        "id": "ha-k4c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Hausa?",
+        "questionFr": "Comment dit-on « Neuf » en haoussa ?",
+        "correctAnswer": "Sabo",
+        "options": [
+          "Kyau",
+          "Saƙi",
+          "Sabo",
+          "Rini"
+        ],
+        "explain": "\"Sabo\" = New.",
+        "explainFr": "« Sabo » = Neuf."
+      },
+      {
+        "id": "ha-k4c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beauty, goodness\" in Hausa?",
+        "questionFr": "Comment dit-on « Beauté » en haoussa ?",
+        "correctAnswer": "Kyau",
+        "options": [
+          "Ya yi kyau",
+          "Saƙi",
+          "Kyau",
+          "Tsoho"
+        ],
+        "explain": "\"Kyau\" = Beauty, goodness.",
+        "explainFr": "« Kyau » = Beauté."
+      },
+      {
+        "id": "ha-k4c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand-woven cloth\" in Hausa?",
+        "questionFr": "Comment dit-on « Tissu tissé main » en haoussa ?",
+        "correctAnswer": "Saƙi",
+        "options": [
+          "Ya yi kyau",
+          "Rini",
+          "Saƙi",
+          "Kyau"
+        ],
+        "explain": "\"Saƙi\" = Hand-woven cloth.",
+        "explainFr": "« Saƙi » = Tissu tissé main."
+      },
+      {
+        "id": "ha-k4c2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Rigata ta tsufa. Ba ni sabuwa.\"",
+        "questionFr": "Fais ce que demande Musa : « Rigata ta tsufa. Ba ni sabuwa. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Ta tsufa\" = it has got old. \"Sabuwa\" = a new one (feminine).",
+        "explainFr": "« Ta tsufa » = elle a vieilli. « Sabuwa » = une neuve (féminin).",
+        "act": {
+          "scene": "cloth",
+          "line": "Rigata ta tsufa. Ba ni sabuwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k4c2-q14",
+        "type": "type-answer",
+        "question": "Type \"Beauty, goodness\" in Hausa",
+        "questionFr": "Écris « Beauté » en haoussa",
+        "correctAnswer": "Kyau",
+        "explain": "\"Kyau\" = Beauty, goodness.",
+        "explainFr": "« Kyau » = Beauté."
+      },
+      {
+        "id": "ha-k4c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dyeing\" in Hausa?",
+        "questionFr": "Comment dit-on « Teinture » en haoussa ?",
+        "correctAnswer": "Rini",
+        "options": [
+          "Rini",
+          "Tsoho",
+          "Kyau",
+          "Ya yi kyau"
+        ],
+        "explain": "\"Rini\" = dyeing: Kano's Kofar Mata dye pits have dyed cloth with indigo for centuries.",
+        "explainFr": "« Rini » = la teinture : les fosses de Kofar Mata à Kano teignent le tissu à l'indigo depuis des siècles."
+      },
+      {
+        "id": "ha-k4c2-q16",
+        "type": "type-answer",
+        "question": "Type \"New\" in Hausa",
+        "questionFr": "Écris « Neuf » en haoussa",
+        "correctAnswer": "Sabo",
+        "explain": "\"Sabo\" = New.",
+        "explainFr": "« Sabo » = Neuf."
+      },
+      {
+        "id": "ha-k4c2-q17",
+        "type": "multiple-choice",
+        "question": "In the old dye pits of Kano (Kofar Mata), cloth is dyed with...",
+        "questionFr": "Dans les anciennes fosses de teinture de Kano (Kofar Mata), le tissu est teint avec...",
+        "correctAnswer": "Indigo",
+        "options": [
+          "Indigo",
+          "Palm oil",
+          "Milk",
+          "Sugar"
+        ],
+        "correctAnswerFr": "Indigo",
+        "optionsFr": [
+          "Indigo",
+          "L'huile de palme",
+          "Le lait",
+          "Le sucre"
+        ]
+      },
+      {
+        "id": "ha-k4c2-q18",
+        "type": "type-answer",
+        "question": "Type \"Old\" in Hausa",
+        "questionFr": "Écris « Vieux » en haoussa",
+        "correctAnswer": "Tsoho",
+        "explain": "\"Tsoho\" = Old.",
+        "explainFr": "« Tsoho » = Vieux."
+      },
+      {
+        "id": "ha-k4c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is beautiful\" in Hausa?",
+        "questionFr": "Comment dit-on « C'est beau » en haoussa ?",
+        "correctAnswer": "Ya yi kyau",
+        "options": [
+          "Tsoho",
+          "Ya yi kyau",
+          "Kyau",
+          "Saƙi"
+        ],
+        "explain": "\"Ya yi kyau\" = It is beautiful.",
+        "explainFr": "« Ya yi kyau » = C'est beau."
+      },
+      {
+        "id": "ha-k4c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old\" in Hausa?",
+        "questionFr": "Comment dit-on « Vieux » en haoussa ?",
+        "correctAnswer": "Tsoho",
+        "options": [
+          "Rini",
+          "Kyau",
+          "Tsoho",
+          "Ya yi kyau"
+        ],
+        "explain": "\"Tsoho\" = Old.",
+        "explainFr": "« Tsoho » = Vieux."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4c-3",
+    "stageId": "hausa-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Zafi da sanyi: hot and cold",
+    "titleFr": "Zafi da sanyi : chaud et froid",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4c3-q1",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Kula! Tukunya tana da zafi. Kawo ruwan sanyi.\"",
+        "questionFr": "Fais ce que demande Amina : « Kula! Tukunya tana da zafi. Kawo ruwan sanyi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "The pot is hot: bring cold water.",
+        "explainFr": "La marmite est chaude : apporte de l'eau froide.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kula! Tukunya tana da zafi. Kawo ruwan sanyi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zafi\" mean?",
+        "questionFr": "Que veut dire « Zafi » ?",
+        "correctAnswer": "Heat, hot",
+        "options": [
+          "Cold",
+          "Soft swallow (tuwo)",
+          "Heat, hot",
+          "Baobab-leaf soup"
+        ],
+        "correctAnswerFr": "Chaleur, chaud",
+        "optionsFr": [
+          "Froid",
+          "Pâte (tuwo)",
+          "Chaleur, chaud",
+          "Sauce aux feuilles de baobab"
+        ],
+        "explain": "\"Zafi\" = Heat, hot.",
+        "explainFr": "« Zafi » = Chaleur, chaud."
+      },
+      {
+        "id": "ha-k4c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sanyi\" mean?",
+        "questionFr": "Que veut dire « Sanyi » ?",
+        "correctAnswer": "Cold",
+        "options": [
+          "Soft swallow (tuwo)",
+          "Cold",
+          "Heat, hot",
+          "Soup, stew"
+        ],
+        "correctAnswerFr": "Froid",
+        "optionsFr": [
+          "Pâte (tuwo)",
+          "Froid",
+          "Chaleur, chaud",
+          "Sauce, ragoût"
+        ],
+        "explain": "\"Sanyi\" = Cold.",
+        "explainFr": "« Sanyi » = Froid."
+      },
+      {
+        "id": "ha-k4c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Miya\" mean?",
+        "questionFr": "Que veut dire « Miya » ?",
+        "correctAnswer": "Soup, stew",
+        "options": [
+          "Soft swallow (tuwo)",
+          "Soup, stew",
+          "Cold",
+          "Baobab-leaf soup"
+        ],
+        "correctAnswerFr": "Sauce, ragoût",
+        "optionsFr": [
+          "Pâte (tuwo)",
+          "Sauce, ragoût",
+          "Froid",
+          "Sauce aux feuilles de baobab"
+        ],
+        "explain": "\"Miya\" = Soup, stew.",
+        "explainFr": "« Miya » = Sauce, ragoût."
+      },
+      {
+        "id": "ha-k4c3-q5",
+        "type": "multiple-choice",
+        "question": "Musa drinks from the clay pot: \"Ruwan nan da sanyi!\" How is the water?",
+        "questionFr": "Musa boit à la jarre : « Ruwan nan da sanyi ! » Comment est l'eau ?",
+        "correctAnswer": "Cold",
+        "options": [
+          "Cold",
+          "Hot",
+          "Dirty",
+          "Red"
+        ],
+        "correctAnswerFr": "Froide",
+        "optionsFr": [
+          "Froide",
+          "Chaude",
+          "Sale",
+          "Rouge"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ruwan nan da sanyi!",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k4c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Miyan kuka\" mean?",
+        "questionFr": "Que veut dire « Miyan kuka » ?",
+        "correctAnswer": "Baobab-leaf soup",
+        "options": [
+          "Heat, hot",
+          "Baobab-leaf soup",
+          "Soft swallow (tuwo)",
+          "Cold"
+        ],
+        "correctAnswerFr": "Sauce aux feuilles de baobab",
+        "optionsFr": [
+          "Chaleur, chaud",
+          "Sauce aux feuilles de baobab",
+          "Pâte (tuwo)",
+          "Froid"
+        ],
+        "explain": "\"Miyan kuka\" = the green-brown soup of dried baobab leaves, eaten with tuwo.",
+        "explainFr": "« Miyan kuka » = la sauce de feuilles de baobab séchées, mangée avec le tuwo."
+      },
+      {
+        "id": "ha-k4c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tuwo\" mean?",
+        "questionFr": "Que veut dire « Tuwo » ?",
+        "correctAnswer": "Soft swallow (tuwo)",
+        "options": [
+          "Soft swallow (tuwo)",
+          "Be careful",
+          "Cold",
+          "Baobab-leaf soup"
+        ],
+        "correctAnswerFr": "Pâte (tuwo)",
+        "optionsFr": [
+          "Pâte (tuwo)",
+          "Fais attention",
+          "Froid",
+          "Sauce aux feuilles de baobab"
+        ],
+        "explain": "\"Tuwo shinkafa\" = a soft swallow of rice, shaped by hand.",
+        "explainFr": "« Tuwo shinkafa » = une pâte de riz, façonnée à la main."
+      },
+      {
+        "id": "ha-k4c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kula\" mean?",
+        "questionFr": "Que veut dire « Kula » ?",
+        "correctAnswer": "Be careful",
+        "options": [
+          "Cold",
+          "Baobab-leaf soup",
+          "Soft swallow (tuwo)",
+          "Be careful"
+        ],
+        "correctAnswerFr": "Fais attention",
+        "optionsFr": [
+          "Froid",
+          "Sauce aux feuilles de baobab",
+          "Pâte (tuwo)",
+          "Fais attention"
+        ],
+        "explain": "\"Kula\" = Be careful.",
+        "explainFr": "« Kula » = Fais attention."
+      },
+      {
+        "id": "ha-k4c3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Tuwo da miyan kuka sun nuna. Kawo su.\"",
+        "questionFr": "Fais ce que demande Amina : « Tuwo da miyan kuka sun nuna. Kawo su. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Tuwo and miyan kuka are ready.",
+        "explainFr": "Le tuwo et le miyan kuka sont prêts.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tuwo da miyan kuka sun nuna. Kawo su.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4c3-q10",
+        "type": "type-answer",
+        "question": "Type \"Cold\" in Hausa",
+        "questionFr": "Écris « Froid » en haoussa",
+        "correctAnswer": "Sanyi",
+        "explain": "\"Sanyi\" = Cold.",
+        "explainFr": "« Sanyi » = Froid."
+      },
+      {
+        "id": "ha-k4c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold\" in Hausa?",
+        "questionFr": "Comment dit-on « Froid » en haoussa ?",
+        "correctAnswer": "Sanyi",
+        "options": [
+          "Kula",
+          "Sanyi",
+          "Miyan kuka",
+          "Zafi"
+        ],
+        "explain": "\"Sanyi\" = Cold.",
+        "explainFr": "« Sanyi » = Froid."
+      },
+      {
+        "id": "ha-k4c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Soup, stew\" in Hausa",
+        "questionFr": "Écris « Sauce, ragoût » en haoussa",
+        "correctAnswer": "Miya",
+        "explain": "\"Miya\" = Soup, stew.",
+        "explainFr": "« Miya » = Sauce, ragoût."
+      },
+      {
+        "id": "ha-k4c3-q13",
+        "type": "multiple-choice",
+        "question": "The soup just came off the fire. Which word fits?",
+        "questionFr": "La sauce sort du feu. Quel mot convient ?",
+        "correctAnswer": "Zafi",
+        "options": [
+          "Zafi",
+          "Sanyi",
+          "Ƙarami",
+          "Sabo"
+        ]
+      },
+      {
+        "id": "ha-k4c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heat, hot\" in Hausa?",
+        "questionFr": "Comment dit-on « Chaleur, chaud » en haoussa ?",
+        "correctAnswer": "Zafi",
+        "options": [
+          "Zafi",
+          "Sanyi",
+          "Miyan kuka",
+          "Miya"
+        ],
+        "explain": "\"Zafi\" = Heat, hot.",
+        "explainFr": "« Zafi » = Chaleur, chaud."
+      },
+      {
+        "id": "ha-k4c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be careful\" in Hausa?",
+        "questionFr": "Comment dit-on « Fais attention » en haoussa ?",
+        "correctAnswer": "Kula",
+        "options": [
+          "Miyan kuka",
+          "Miya",
+          "Sanyi",
+          "Kula"
+        ],
+        "explain": "\"Kula\" = Be careful.",
+        "explainFr": "« Kula » = Fais attention."
+      },
+      {
+        "id": "ha-k4c3-q16",
+        "type": "type-answer",
+        "question": "Type \"Heat, hot\" in Hausa",
+        "questionFr": "Écris « Chaleur, chaud » en haoussa",
+        "correctAnswer": "Zafi",
+        "explain": "\"Zafi\" = Heat, hot.",
+        "explainFr": "« Zafi » = Chaleur, chaud."
+      },
+      {
+        "id": "ha-k4c3-q17",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ga abinci. Kula, da zafi!\"",
+        "questionFr": "Fais ce que demande Amina : « Ga abinci. Kula, da zafi! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Take your food: careful, it is hot!",
+        "explainFr": "Prends ton plat : attention, c'est chaud !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ga abinci. Kula, da zafi!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soft swallow (tuwo)\" in Hausa?",
+        "questionFr": "Comment dit-on « Pâte (tuwo) » en haoussa ?",
+        "correctAnswer": "Tuwo",
+        "options": [
+          "Miyan kuka",
+          "Sanyi",
+          "Tuwo",
+          "Kula"
+        ],
+        "explain": "\"Tuwo shinkafa\" = a soft swallow of rice, shaped by hand.",
+        "explainFr": "« Tuwo shinkafa » = une pâte de riz, façonnée à la main."
+      },
+      {
+        "id": "ha-k4c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baobab-leaf soup\" in Hausa?",
+        "questionFr": "Comment dit-on « Sauce aux feuilles de baobab » en haoussa ?",
+        "correctAnswer": "Miyan kuka",
+        "options": [
+          "Kula",
+          "Miyan kuka",
+          "Sanyi",
+          "Tuwo"
+        ],
+        "explain": "\"Miyan kuka\" = the green-brown soup of dried baobab leaves, eaten with tuwo.",
+        "explainFr": "« Miyan kuka » = la sauce de feuilles de baobab séchées, mangée avec le tuwo."
+      },
+      {
+        "id": "ha-k4c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soup, stew\" in Hausa?",
+        "questionFr": "Comment dit-on « Sauce, ragoût » en haoussa ?",
+        "correctAnswer": "Miya",
+        "options": [
+          "Zafi",
+          "Sanyi",
+          "Tuwo",
+          "Miya"
+        ],
+        "explain": "\"Miya\" = Soup, stew.",
+        "explainFr": "« Miya » = Sauce, ragoût."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4c-4",
+    "stageId": "hausa-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ya yi tsada: dear, cheap, heavy, light",
+    "titleFr": "Ya yi tsada : cher, bon marché, lourd, léger",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4c4-q1",
+        "type": "multiple-choice",
+        "question": "Amina hears the price of the saƙi: \"Kai! Ya yi tsada!\" What does she think?",
+        "questionFr": "Amina entend le prix du saƙi : « Kai ! Ya yi tsada ! » Que pense-t-elle ?",
+        "correctAnswer": "It's too expensive",
+        "options": [
+          "It's too expensive",
+          "It's too cheap",
+          "It's too big",
+          "It's too heavy"
+        ],
+        "correctAnswerFr": "C'est trop cher",
+        "optionsFr": [
+          "C'est trop cher",
+          "Ce n'est pas assez cher",
+          "C'est trop grand",
+          "C'est trop lourd"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kai! Ya yi tsada!"
+        }
+      },
+      {
+        "id": "ha-k4c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tsada\" mean?",
+        "questionFr": "Que veut dire « Tsada » ?",
+        "correctAnswer": "Expensive, dearness",
+        "options": [
+          "Expensive, dearness",
+          "Light, easy",
+          "A little",
+          "Heavy, weight"
+        ],
+        "correctAnswerFr": "Cher, cherté",
+        "optionsFr": [
+          "Cher, cherté",
+          "Léger, facile",
+          "Un peu",
+          "Lourd, poids"
+        ],
+        "explain": "\"Tsada\" = Expensive, dearness.",
+        "explainFr": "« Tsada » = Cher, cherté."
+      },
+      {
+        "id": "ha-k4c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Araha\" mean?",
+        "questionFr": "Que veut dire « Araha » ?",
+        "correctAnswer": "Cheap, cheapness",
+        "options": [
+          "A little",
+          "A lot, too much",
+          "Cheap, cheapness",
+          "Light, easy"
+        ],
+        "correctAnswerFr": "Bon marché",
+        "optionsFr": [
+          "Un peu",
+          "Beaucoup, trop",
+          "Bon marché",
+          "Léger, facile"
+        ],
+        "explain": "\"Araha\" = Cheap, cheapness.",
+        "explainFr": "« Araha » = Bon marché."
+      },
+      {
+        "id": "ha-k4c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nauyi\" mean?",
+        "questionFr": "Que veut dire « Nauyi » ?",
+        "correctAnswer": "Heavy, weight",
+        "options": [
+          "Light, easy",
+          "A little",
+          "Expensive, dearness",
+          "Heavy, weight"
+        ],
+        "correctAnswerFr": "Lourd, poids",
+        "optionsFr": [
+          "Léger, facile",
+          "Un peu",
+          "Cher, cherté",
+          "Lourd, poids"
+        ],
+        "explain": "\"Nauyi\" = Heavy, weight.",
+        "explainFr": "« Nauyi » = Lourd, poids."
+      },
+      {
+        "id": "ha-k4c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Shinkafa tana da nauyi. Sa ta a ƙarƙashin benci.\"",
+        "questionFr": "Fais ce que dit Musa : « Shinkafa tana da nauyi. Sa ta a ƙarƙashin benci. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the bread under the bench",
+          "Put the rice on the table",
+          "Put the rice under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets le pain sous le banc",
+          "Mets le riz sur la table",
+          "Mets le riz sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "\"Tana da nauyi\" = it has weight: heavy. The rice goes under the bench.",
+        "explainFr": "« Tana da nauyi » = elle a du poids : lourde. Le riz va sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Shinkafa tana da nauyi. Sa ta a ƙarƙashin benci.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k4c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sauƙi\" mean?",
+        "questionFr": "Que veut dire « Sauƙi » ?",
+        "correctAnswer": "Light, easy",
+        "options": [
+          "Expensive, dearness",
+          "A little",
+          "A lot, too much",
+          "Light, easy"
+        ],
+        "correctAnswerFr": "Léger, facile",
+        "optionsFr": [
+          "Cher, cherté",
+          "Un peu",
+          "Beaucoup, trop",
+          "Léger, facile"
+        ],
+        "explain": "\"Sauƙi\" = Light, easy.",
+        "explainFr": "« Sauƙi » = Léger, facile."
+      },
+      {
+        "id": "ha-k4c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Da yawa\" mean?",
+        "questionFr": "Que veut dire « Da yawa » ?",
+        "correctAnswer": "A lot, too much",
+        "options": [
+          "Light, easy",
+          "Cheap, cheapness",
+          "Heavy, weight",
+          "A lot, too much"
+        ],
+        "correctAnswerFr": "Beaucoup, trop",
+        "optionsFr": [
+          "Léger, facile",
+          "Bon marché",
+          "Lourd, poids",
+          "Beaucoup, trop"
+        ],
+        "explain": "\"Da yawa\" = A lot, too much.",
+        "explainFr": "« Da yawa » = Beaucoup, trop."
+      },
+      {
+        "id": "ha-k4c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kaɗan\" mean?",
+        "questionFr": "Que veut dire « Kaɗan » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "A little",
+          "A lot, too much",
+          "Heavy, weight",
+          "Light, easy"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Un peu",
+          "Beaucoup, trop",
+          "Lourd, poids",
+          "Léger, facile"
+        ],
+        "explain": "\"Kaɗan\" = A little.",
+        "explainFr": "« Kaɗan » = Un peu."
+      },
+      {
+        "id": "ha-k4c4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Burodi ba shi da nauyi. Sa shi cikin kwando.\"",
+        "questionFr": "Fais ce que dit Amina : « Burodi ba shi da nauyi. Sa shi cikin kwando. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "\"Ba shi da nauyi\" = it has no weight: light. The bread goes in the basket.",
+        "explainFr": "« Ba shi da nauyi » = il n'a pas de poids : léger. Le pain va dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Burodi ba shi da nauyi. Sa shi cikin kwando.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k4c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light, easy\" in Hausa?",
+        "questionFr": "Comment dit-on « Léger, facile » en haoussa ?",
+        "correctAnswer": "Sauƙi",
+        "options": [
+          "Araha",
+          "Tsada",
+          "Da yawa",
+          "Sauƙi"
+        ],
+        "explain": "\"Sauƙi\" = Light, easy.",
+        "explainFr": "« Sauƙi » = Léger, facile."
+      },
+      {
+        "id": "ha-k4c4-q11",
+        "type": "type-answer",
+        "question": "Type \"Heavy, weight\" in Hausa",
+        "questionFr": "Écris « Lourd, poids » en haoussa",
+        "correctAnswer": "Nauyi",
+        "explain": "\"Nauyi\" = Heavy, weight.",
+        "explainFr": "« Nauyi » = Lourd, poids."
+      },
+      {
+        "id": "ha-k4c4-q12",
+        "type": "type-answer",
+        "question": "Type \"Cheap, cheapness\" in Hausa",
+        "questionFr": "Écris « Bon marché » en haoussa",
+        "correctAnswer": "Araha",
+        "explain": "\"Araha\" = Cheap, cheapness.",
+        "explainFr": "« Araha » = Bon marché."
+      },
+      {
+        "id": "ha-k4c4-q13",
+        "type": "multiple-choice",
+        "question": "Soap for ₦10? That is...",
+        "questionFr": "Du savon pour 10 ₦ ? C'est...",
+        "correctAnswer": "Da araha",
+        "options": [
+          "Da araha",
+          "Ya yi tsada",
+          "Yana da nauyi",
+          "Yana da zafi"
+        ]
+      },
+      {
+        "id": "ha-k4c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cheap, cheapness\" in Hausa?",
+        "questionFr": "Comment dit-on « Bon marché » en haoussa ?",
+        "correctAnswer": "Araha",
+        "options": [
+          "Da yawa",
+          "Sauƙi",
+          "Kaɗan",
+          "Araha"
+        ],
+        "explain": "\"Araha\" = Cheap, cheapness.",
+        "explainFr": "« Araha » = Bon marché."
+      },
+      {
+        "id": "ha-k4c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"A lot, too much\" in Hausa?",
+        "questionFr": "Comment dit-on « Beaucoup, trop » en haoussa ?",
+        "correctAnswer": "Da yawa",
+        "options": [
+          "Sauƙi",
+          "Nauyi",
+          "Da yawa",
+          "Tsada"
+        ],
+        "explain": "\"Da yawa\" = A lot, too much.",
+        "explainFr": "« Da yawa » = Beaucoup, trop."
+      },
+      {
+        "id": "ha-k4c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heavy, weight\" in Hausa?",
+        "questionFr": "Comment dit-on « Lourd, poids » en haoussa ?",
+        "correctAnswer": "Nauyi",
+        "options": [
+          "Nauyi",
+          "Kaɗan",
+          "Sauƙi",
+          "Tsada"
+        ],
+        "explain": "\"Nauyi\" = Heavy, weight.",
+        "explainFr": "« Nauyi » = Lourd, poids."
+      },
+      {
+        "id": "ha-k4c4-q17",
+        "type": "multiple-choice",
+        "question": "Malam Garba brought things for the shop and says: \"Na gode! Ragi: naira talatin kaɗai.\" Pay with ₦10 notes.",
+        "questionFr": "Malam Garba a livré la boutique et dit : « Na gode! Ragi: naira talatin kaɗai. » Paie avec des billets de 10 ₦.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"Kaɗai\" = only: with a discount, only ₦30.",
+        "explainFr": "« Kaɗai » = seulement : avec la réduction, 30 ₦ seulement.",
+        "act": {
+          "scene": "shop",
+          "line": "Na gode! Ragi: naira talatin kaɗai.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ha-k4c4-q18",
+        "type": "type-answer",
+        "question": "Type \"Expensive, dearness\" in Hausa",
+        "questionFr": "Écris « Cher, cherté » en haoussa",
+        "correctAnswer": "Tsada",
+        "explain": "\"Tsada\" = Expensive, dearness.",
+        "explainFr": "« Tsada » = Cher, cherté."
+      },
+      {
+        "id": "ha-k4c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little\" in Hausa?",
+        "questionFr": "Comment dit-on « Un peu » en haoussa ?",
+        "correctAnswer": "Kaɗan",
+        "options": [
+          "Araha",
+          "Sauƙi",
+          "Kaɗan",
+          "Nauyi"
+        ],
+        "explain": "\"Kaɗan\" = A little.",
+        "explainFr": "« Kaɗan » = Un peu."
+      },
+      {
+        "id": "ha-k4c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Expensive, dearness\" in Hausa?",
+        "questionFr": "Comment dit-on « Cher, cherté » en haoussa ?",
+        "correctAnswer": "Tsada",
+        "options": [
+          "Kaɗan",
+          "Nauyi",
+          "Tsada",
+          "Da yawa"
+        ],
+        "explain": "\"Tsada\" = Expensive, dearness.",
+        "explainFr": "« Tsada » = Cher, cherté."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4c-5",
+    "stageId": "hausa-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the describing chest",
+    "titleFr": "Révision : le coffre des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4c5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Ƙaramar hula don ɗana.\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Ƙaramar hula don ɗana. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "A small cap for his son: \"hula\" is feminine, so \"ƙaramar\".",
+        "explainFr": "Un petit bonnet pour son fils : « hula » est féminin, donc « ƙaramar ».",
+        "act": {
+          "scene": "cloth",
+          "line": "Ƙaramar hula don ɗana.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k4c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soup, stew\" in Hausa?",
+        "questionFr": "Comment dit-on « Sauce, ragoût » en haoussa ?",
+        "correctAnswer": "Miya",
+        "options": [
+          "Zafi",
+          "Sanyi",
+          "Tuwo",
+          "Miya"
+        ],
+        "explain": "\"Miya\" = Soup, stew.",
+        "explainFr": "« Miya » = Sauce, ragoût."
+      },
+      {
+        "id": "ha-k4c5-q3",
+        "type": "type-answer",
+        "question": "Type \"Cold\" in Hausa",
+        "questionFr": "Écris « Froid » en haoussa",
+        "correctAnswer": "Sanyi",
+        "explain": "\"Sanyi\" = Cold.",
+        "explainFr": "« Sanyi » = Froid."
+      },
+      {
+        "id": "ha-k4c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Takalmi\" mean?",
+        "questionFr": "Que veut dire « Takalmi » ?",
+        "correctAnswer": "Shoes, sandals",
+        "options": [
+          "Shoes, sandals",
+          "Wrapper cloth",
+          "Cap",
+          "Small"
+        ],
+        "correctAnswerFr": "Chaussures, sandales",
+        "optionsFr": [
+          "Chaussures, sandales",
+          "Pagne",
+          "Bonnet",
+          "Petit"
+        ],
+        "explain": "\"Takalmi\" = Shoes, sandals.",
+        "explainFr": "« Takalmi » = Chaussures, sandales."
+      },
+      {
+        "id": "ha-k4c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beauty, goodness\" in Hausa?",
+        "questionFr": "Comment dit-on « Beauté » en haoussa ?",
+        "correctAnswer": "Kyau",
+        "options": [
+          "Ya yi kyau",
+          "Saƙi",
+          "Kyau",
+          "Tsoho"
+        ],
+        "explain": "\"Kyau\" = Beauty, goodness.",
+        "explainFr": "« Kyau » = Beauté."
+      },
+      {
+        "id": "ha-k4c5-q6",
+        "type": "type-answer",
+        "question": "Type \"Heat, hot\" in Hausa",
+        "questionFr": "Écris « Chaleur, chaud » en haoussa",
+        "correctAnswer": "Zafi",
+        "explain": "\"Zafi\" = Heat, hot.",
+        "explainFr": "« Zafi » = Chaleur, chaud."
+      },
+      {
+        "id": "ha-k4c5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand-woven cloth\" in Hausa?",
+        "questionFr": "Comment dit-on « Tissu tissé main » en haoussa ?",
+        "correctAnswer": "Saƙi",
+        "options": [
+          "Ya yi kyau",
+          "Rini",
+          "Saƙi",
+          "Kyau"
+        ],
+        "explain": "\"Saƙi\" = Hand-woven cloth.",
+        "explainFr": "« Saƙi » = Tissu tissé main."
+      },
+      {
+        "id": "ha-k4c5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ya yi kyau\" mean?",
+        "questionFr": "Que veut dire « Ya yi kyau » ?",
+        "correctAnswer": "It is beautiful",
+        "options": [
+          "Dyeing",
+          "It is beautiful",
+          "Old",
+          "New"
+        ],
+        "correctAnswerFr": "C'est beau",
+        "optionsFr": [
+          "Teinture",
+          "C'est beau",
+          "Vieux",
+          "Neuf"
+        ],
+        "explain": "\"Ya yi kyau\" = It is beautiful.",
+        "explainFr": "« Ya yi kyau » = C'est beau."
+      },
+      {
+        "id": "ha-k4c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cheap, cheapness\" in Hausa?",
+        "questionFr": "Comment dit-on « Bon marché » en haoussa ?",
+        "correctAnswer": "Araha",
+        "options": [
+          "Da yawa",
+          "Sauƙi",
+          "Kaɗan",
+          "Araha"
+        ],
+        "explain": "\"Araha\" = Cheap, cheapness.",
+        "explainFr": "« Araha » = Bon marché."
+      },
+      {
+        "id": "ha-k4c5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ga abinci. Kula, da zafi!\"",
+        "questionFr": "Fais ce que demande Amina : « Ga abinci. Kula, da zafi! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Take your food: careful, it is hot!",
+        "explainFr": "Prends ton plat : attention, c'est chaud !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ga abinci. Kula, da zafi!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4c5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗankwali\" mean?",
+        "questionFr": "Que veut dire « Ɗankwali » ?",
+        "correctAnswer": "Head-tie",
+        "options": [
+          "Shirt, gown",
+          "Head-tie",
+          "Big",
+          "Small"
+        ],
+        "correctAnswerFr": "Foulard de tête",
+        "optionsFr": [
+          "Chemise, boubou",
+          "Foulard de tête",
+          "Grand",
+          "Petit"
+        ],
+        "explain": "\"Ɗankwali\" = Head-tie.",
+        "explainFr": "« Ɗankwali » = Foulard de tête."
+      },
+      {
+        "id": "ha-k4c5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Babba\" mean?",
+        "questionFr": "Que veut dire « Babba » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Small",
+          "Cap",
+          "Big",
+          "Head-tie"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Petit",
+          "Bonnet",
+          "Grand",
+          "Foulard de tête"
+        ],
+        "explain": "\"Babba\" = big; before a thing: babban (m.) / babbar (f.).",
+        "explainFr": "« Babba » = grand ; devant une chose : babban (m.) / babbar (f.)."
+      },
+      {
+        "id": "ha-k4c5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Rigata ta tsufa. Ba ni sabuwa.\"",
+        "questionFr": "Fais ce que demande Musa : « Rigata ta tsufa. Ba ni sabuwa. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Ta tsufa\" = it has got old. \"Sabuwa\" = a new one (feminine).",
+        "explainFr": "« Ta tsufa » = elle a vieilli. « Sabuwa » = une neuve (féminin).",
+        "act": {
+          "scene": "cloth",
+          "line": "Rigata ta tsufa. Ba ni sabuwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k4c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Tsada\" mean?",
+        "questionFr": "Que veut dire « Tsada » ?",
+        "correctAnswer": "Expensive, dearness",
+        "options": [
+          "Expensive, dearness",
+          "Light, easy",
+          "A little",
+          "Heavy, weight"
+        ],
+        "correctAnswerFr": "Cher, cherté",
+        "optionsFr": [
+          "Cher, cherté",
+          "Léger, facile",
+          "Un peu",
+          "Lourd, poids"
+        ],
+        "explain": "\"Tsada\" = Expensive, dearness.",
+        "explainFr": "« Tsada » = Cher, cherté."
+      },
+      {
+        "id": "ha-k4c5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Rini\" mean?",
+        "questionFr": "Que veut dire « Rini » ?",
+        "correctAnswer": "Dyeing",
+        "options": [
+          "Beauty, goodness",
+          "Hand-woven cloth",
+          "Old",
+          "Dyeing"
+        ],
+        "correctAnswerFr": "Teinture",
+        "optionsFr": [
+          "Beauté",
+          "Tissu tissé main",
+          "Vieux",
+          "Teinture"
+        ],
+        "explain": "\"Rini\" = dyeing: Kano's Kofar Mata dye pits have dyed cloth with indigo for centuries.",
+        "explainFr": "« Rini » = la teinture : les fosses de Kofar Mata à Kano teignent le tissu à l'indigo depuis des siècles."
+      },
+      {
+        "id": "ha-k4c5-q16",
+        "type": "multiple-choice",
+        "question": "Which is the opposite of \"babba\"?",
+        "questionFr": "Quel est le contraire de « babba » ?",
+        "correctAnswer": "Ƙarami",
+        "options": [
+          "Ƙarami",
+          "Ja",
+          "Sabo",
+          "Zafi"
+        ]
+      },
+      {
+        "id": "ha-k4c5-q17",
+        "type": "type-answer",
+        "question": "Type \"Soup, stew\" in Hausa",
+        "questionFr": "Écris « Sauce, ragoût » en haoussa",
+        "correctAnswer": "Miya",
+        "explain": "\"Miya\" = Soup, stew.",
+        "explainFr": "« Miya » = Sauce, ragoût."
+      },
+      {
+        "id": "ha-k4c5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Burodi ba shi da nauyi. Sa shi cikin kwando.\"",
+        "questionFr": "Fais ce que dit Amina : « Burodi ba shi da nauyi. Sa shi cikin kwando. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "\"Ba shi da nauyi\" = it has no weight: light. The bread goes in the basket.",
+        "explainFr": "« Ba shi da nauyi » = il n'a pas de poids : léger. Le pain va dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Burodi ba shi da nauyi. Sa shi cikin kwando.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k4c5-q19",
+        "type": "type-answer",
+        "question": "Type \"Heavy, weight\" in Hausa",
+        "questionFr": "Écris « Lourd, poids » en haoussa",
+        "correctAnswer": "Nauyi",
+        "explain": "\"Nauyi\" = Heavy, weight.",
+        "explainFr": "« Nauyi » = Lourd, poids."
+      },
+      {
+        "id": "ha-k4c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Expensive, dearness\" in Hausa?",
+        "questionFr": "Comment dit-on « Cher, cherté » en haoussa ?",
+        "correctAnswer": "Tsada",
+        "options": [
+          "Kaɗan",
+          "Nauyi",
+          "Tsada",
+          "Da yawa"
+        ],
+        "explain": "\"Tsada\" = Expensive, dearness.",
+        "explainFr": "« Tsada » = Cher, cherté."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4c-6",
+    "stageId": "hausa-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ranar kasuwa: a market day",
+    "titleFr": "Ranar kasuwa : un jour de marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4c6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ina kwana! Ina son sabon ɗankwali.\"",
+        "questionFr": "Fais ce que demande Amina : « Ina kwana! Ina son sabon ɗankwali. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "A new ɗankwali for Amina.",
+        "explainFr": "Un nouveau ɗankwali pour Amina.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ina kwana! Ina son sabon ɗankwali.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4c6-q2",
+        "type": "multiple-choice",
+        "question": "In the old dye pits of Kano (Kofar Mata), cloth is dyed with...",
+        "questionFr": "Dans les anciennes fosses de teinture de Kano (Kofar Mata), le tissu est teint avec...",
+        "correctAnswer": "Indigo",
+        "options": [
+          "Indigo",
+          "Palm oil",
+          "Milk",
+          "Sugar"
+        ],
+        "correctAnswerFr": "Indigo",
+        "optionsFr": [
+          "Indigo",
+          "L'huile de palme",
+          "Le lait",
+          "Le sucre"
+        ]
+      },
+      {
+        "id": "ha-k4c6-q3",
+        "type": "type-answer",
+        "question": "Type \"Cheap, cheapness\" in Hausa",
+        "questionFr": "Écris « Bon marché » en haoussa",
+        "correctAnswer": "Araha",
+        "explain": "\"Araha\" = Cheap, cheapness.",
+        "explainFr": "« Araha » = Bon marché."
+      },
+      {
+        "id": "ha-k4c6-q4",
+        "type": "multiple-choice",
+        "question": "She ties it: what do you say?",
+        "questionFr": "Elle l'attache : que dis-tu ?",
+        "correctAnswer": "Ya yi kyau!",
+        "options": [
+          "Ya yi kyau!",
+          "Yana da nauyi!",
+          "Da sanyi!",
+          "Babu!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ya yi kyau?",
+          "wave": true,
+          "reply": "Na gode!"
+        }
+      },
+      {
+        "id": "ha-k4c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗankwali\" mean?",
+        "questionFr": "Que veut dire « Ɗankwali » ?",
+        "correctAnswer": "Head-tie",
+        "options": [
+          "Shirt, gown",
+          "Head-tie",
+          "Big",
+          "Small"
+        ],
+        "correctAnswerFr": "Foulard de tête",
+        "optionsFr": [
+          "Chemise, boubou",
+          "Foulard de tête",
+          "Grand",
+          "Petit"
+        ],
+        "explain": "\"Ɗankwali\" = Head-tie.",
+        "explainFr": "« Ɗankwali » = Foulard de tête."
+      },
+      {
+        "id": "ha-k4c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sauƙi\" mean?",
+        "questionFr": "Que veut dire « Sauƙi » ?",
+        "correctAnswer": "Light, easy",
+        "options": [
+          "Expensive, dearness",
+          "A little",
+          "A lot, too much",
+          "Light, easy"
+        ],
+        "correctAnswerFr": "Léger, facile",
+        "optionsFr": [
+          "Cher, cherté",
+          "Un peu",
+          "Beaucoup, trop",
+          "Léger, facile"
+        ],
+        "explain": "\"Sauƙi\" = Light, easy.",
+        "explainFr": "« Sauƙi » = Léger, facile."
+      },
+      {
+        "id": "ha-k4c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Babban takalmi don ni.\"",
+        "questionFr": "Fais ce que demande Musa : « Babban takalmi don ni. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "Big sandals for Musa.",
+        "explainFr": "De grandes sandales pour Musa.",
+        "act": {
+          "scene": "cloth",
+          "line": "Babban takalmi don ni.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k4c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old\" in Hausa?",
+        "questionFr": "Comment dit-on « Vieux » en haoussa ?",
+        "correctAnswer": "Tsoho",
+        "options": [
+          "Rini",
+          "Kyau",
+          "Tsoho",
+          "Ya yi kyau"
+        ],
+        "explain": "\"Tsoho\" = Old.",
+        "explainFr": "« Tsoho » = Vieux."
+      },
+      {
+        "id": "ha-k4c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Expensive, dearness\" in Hausa?",
+        "questionFr": "Comment dit-on « Cher, cherté » en haoussa ?",
+        "correctAnswer": "Tsada",
+        "options": [
+          "Kaɗan",
+          "Nauyi",
+          "Tsada",
+          "Da yawa"
+        ],
+        "explain": "\"Tsada\" = Expensive, dearness.",
+        "explainFr": "« Tsada » = Cher, cherté."
+      },
+      {
+        "id": "ha-k4c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Sa man ja a ƙarƙashin benci: yana da nauyi.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Sa man ja a ƙarƙashin benci: yana da nauyi. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the eggs under the bench",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice on the table"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets les œufs sous le banc",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sur la table"
+        ],
+        "explain": "The oil is heavy.",
+        "explainFr": "L'huile est lourde.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa man ja a ƙarƙashin benci: yana da nauyi.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k4c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt, gown\" in Hausa?",
+        "questionFr": "Comment dit-on « Chemise, boubou » en haoussa ?",
+        "correctAnswer": "Riga",
+        "options": [
+          "Ɗankwali",
+          "Zane",
+          "Riga",
+          "Takalmi"
+        ],
+        "explain": "\"Riga\" = Shirt, gown.",
+        "explainFr": "« Riga » = Chemise, boubou."
+      },
+      {
+        "id": "ha-k4c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Takalmi\" mean?",
+        "questionFr": "Que veut dire « Takalmi » ?",
+        "correctAnswer": "Shoes, sandals",
+        "options": [
+          "Shoes, sandals",
+          "Wrapper cloth",
+          "Cap",
+          "Small"
+        ],
+        "correctAnswerFr": "Chaussures, sandales",
+        "optionsFr": [
+          "Chaussures, sandales",
+          "Pagne",
+          "Bonnet",
+          "Petit"
+        ],
+        "explain": "\"Takalmi\" = Shoes, sandals.",
+        "explainFr": "« Takalmi » = Chaussures, sandales."
+      },
+      {
+        "id": "ha-k4c6-q13",
+        "type": "multiple-choice",
+        "question": "A small cup of water for ₦100? Malam Garba laughs:",
+        "questionFr": "Une petite tasse d'eau pour 100 ₦ ? Malam Garba rit :",
+        "correctAnswer": "Ya yi tsada!",
+        "options": [
+          "Ya yi tsada!",
+          "Da araha!",
+          "Sauƙi!",
+          "Sabo!"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Naira ɗari? Kai!",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k4c6-q14",
+        "type": "multiple-choice",
+        "question": "Which is the opposite of \"babba\"?",
+        "questionFr": "Quel est le contraire de « babba » ?",
+        "correctAnswer": "Ƙarami",
+        "options": [
+          "Ƙarami",
+          "Ja",
+          "Sabo",
+          "Zafi"
+        ]
+      },
+      {
+        "id": "ha-k4c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Hausa?",
+        "questionFr": "Comment dit-on « Neuf » en haoussa ?",
+        "correctAnswer": "Sabo",
+        "options": [
+          "Kyau",
+          "Saƙi",
+          "Sabo",
+          "Rini"
+        ],
+        "explain": "\"Sabo\" = New.",
+        "explainFr": "« Sabo » = Neuf."
+      },
+      {
+        "id": "ha-k4c6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Miya mai zafi ta nuna. Kawo faranti.\"",
+        "questionFr": "Fais ce que demande Amina : « Miya mai zafi ta nuna. Kawo faranti. »",
+        "correctAnswer": "Bring the plates",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte les assiettes",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Dinner: bring the plates.",
+        "explainFr": "Le dîner : apporte les assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Miya mai zafi ta nuna. Kawo faranti.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4c6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is beautiful\" in Hausa?",
+        "questionFr": "Comment dit-on « C'est beau » en haoussa ?",
+        "correctAnswer": "Ya yi kyau",
+        "options": [
+          "Tsoho",
+          "Ya yi kyau",
+          "Kyau",
+          "Saƙi"
+        ],
+        "explain": "\"Ya yi kyau\" = It is beautiful.",
+        "explainFr": "« Ya yi kyau » = C'est beau."
+      },
+      {
+        "id": "ha-k4c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Kula\" mean?",
+        "questionFr": "Que veut dire « Kula » ?",
+        "correctAnswer": "Be careful",
+        "options": [
+          "Cold",
+          "Baobab-leaf soup",
+          "Soft swallow (tuwo)",
+          "Be careful"
+        ],
+        "correctAnswerFr": "Fais attention",
+        "optionsFr": [
+          "Froid",
+          "Sauce aux feuilles de baobab",
+          "Pâte (tuwo)",
+          "Fais attention"
+        ],
+        "explain": "\"Kula\" = Be careful.",
+        "explainFr": "« Kula » = Fais attention."
+      },
+      {
+        "id": "ha-k4c6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ga abinci! Karɓa, ka zauna.\"",
+        "questionFr": "Fais ce que demande Amina : « Ga abinci! Karɓa, ka zauna. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Eat while it is hot!",
+        "explainFr": "Mange tant que c'est chaud !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ga abinci! Karɓa, ka zauna.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soft swallow (tuwo)\" in Hausa?",
+        "questionFr": "Comment dit-on « Pâte (tuwo) » en haoussa ?",
+        "correctAnswer": "Tuwo",
+        "options": [
+          "Miyan kuka",
+          "Sanyi",
+          "Tuwo",
+          "Kula"
+        ],
+        "explain": "\"Tuwo shinkafa\" = a soft swallow of rice, shaped by hand.",
+        "explainFr": "« Tuwo shinkafa » = une pâte de riz, façonnée à la main."
+      }
+    ]
+  },
+  {
+    "id": "ha-k4c-7",
+    "stageId": "hausa-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Jarrabawa: the describing test",
+    "titleFr": "Jarrabawa : l'épreuve des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k4c7-q1",
+        "type": "multiple-choice",
+        "question": "The describing test. Big and small are...",
+        "questionFr": "L'épreuve. Grand et petit se disent...",
+        "correctAnswer": "Babba da ƙarami",
+        "options": [
+          "Babba da ƙarami",
+          "Zafi da sanyi",
+          "Nauyi da sauƙi",
+          "Sabo da tsoho"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Jarrabawa ce!",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k4c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cap\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonnet » en haoussa ?",
+        "correctAnswer": "Hula",
+        "options": [
+          "Ƙarami",
+          "Ɗankwali",
+          "Babba",
+          "Hula"
+        ],
+        "explain": "\"Hula\" = Cap.",
+        "explainFr": "« Hula » = Bonnet."
+      },
+      {
+        "id": "ha-k4c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wrapper cloth\" in Hausa?",
+        "questionFr": "Comment dit-on « Pagne » en haoussa ?",
+        "correctAnswer": "Zane",
+        "options": [
+          "Hula",
+          "Ƙarami",
+          "Zane",
+          "Takalmi"
+        ],
+        "explain": "\"Zane\" = Wrapper cloth.",
+        "explainFr": "« Zane » = Pagne."
+      },
+      {
+        "id": "ha-k4c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heavy, weight\" in Hausa?",
+        "questionFr": "Comment dit-on « Lourd, poids » en haoussa ?",
+        "correctAnswer": "Nauyi",
+        "options": [
+          "Nauyi",
+          "Kaɗan",
+          "Sauƙi",
+          "Tsada"
+        ],
+        "explain": "\"Nauyi\" = Heavy, weight.",
+        "explainFr": "« Nauyi » = Lourd, poids."
+      },
+      {
+        "id": "ha-k4c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Kula\" mean?",
+        "questionFr": "Que veut dire « Kula » ?",
+        "correctAnswer": "Be careful",
+        "options": [
+          "Cold",
+          "Baobab-leaf soup",
+          "Soft swallow (tuwo)",
+          "Be careful"
+        ],
+        "correctAnswerFr": "Fais attention",
+        "optionsFr": [
+          "Froid",
+          "Sauce aux feuilles de baobab",
+          "Pâte (tuwo)",
+          "Fais attention"
+        ],
+        "explain": "\"Kula\" = Be careful.",
+        "explainFr": "« Kula » = Fais attention."
+      },
+      {
+        "id": "ha-k4c7-m5",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ga abinci! Karɓa, ka zauna.\"",
+        "questionFr": "Fais ce que demande Amina : « Ga abinci! Karɓa, ka zauna. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Eat while it is hot!",
+        "explainFr": "Mange tant que c'est chaud !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ga abinci! Karɓa, ka zauna.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k4c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Sauƙi\" mean?",
+        "questionFr": "Que veut dire « Sauƙi » ?",
+        "correctAnswer": "Light, easy",
+        "options": [
+          "Expensive, dearness",
+          "A little",
+          "A lot, too much",
+          "Light, easy"
+        ],
+        "correctAnswerFr": "Léger, facile",
+        "optionsFr": [
+          "Cher, cherté",
+          "Un peu",
+          "Beaucoup, trop",
+          "Léger, facile"
+        ],
+        "explain": "\"Sauƙi\" = Light, easy.",
+        "explainFr": "« Sauƙi » = Léger, facile."
+      },
+      {
+        "id": "ha-k4c7-m7",
+        "type": "type-answer",
+        "question": "Type \"Beauty, goodness\" in Hausa",
+        "questionFr": "Écris « Beauté » en haoussa",
+        "correctAnswer": "Kyau",
+        "explain": "\"Kyau\" = Beauty, goodness.",
+        "explainFr": "« Kyau » = Beauté."
+      },
+      {
+        "id": "ha-k4c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Rini\" mean?",
+        "questionFr": "Que veut dire « Rini » ?",
+        "correctAnswer": "Dyeing",
+        "options": [
+          "Beauty, goodness",
+          "Hand-woven cloth",
+          "Old",
+          "Dyeing"
+        ],
+        "correctAnswerFr": "Teinture",
+        "optionsFr": [
+          "Beauté",
+          "Tissu tissé main",
+          "Vieux",
+          "Teinture"
+        ],
+        "explain": "\"Rini\" = dyeing: Kano's Kofar Mata dye pits have dyed cloth with indigo for centuries.",
+        "explainFr": "« Rini » = la teinture : les fosses de Kofar Mata à Kano teignent le tissu à l'indigo depuis des siècles."
+      },
+      {
+        "id": "ha-k4c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Sanyi\" mean?",
+        "questionFr": "Que veut dire « Sanyi » ?",
+        "correctAnswer": "Cold",
+        "options": [
+          "Soft swallow (tuwo)",
+          "Cold",
+          "Heat, hot",
+          "Soup, stew"
+        ],
+        "correctAnswerFr": "Froid",
+        "optionsFr": [
+          "Pâte (tuwo)",
+          "Froid",
+          "Chaleur, chaud",
+          "Sauce, ragoût"
+        ],
+        "explain": "\"Sanyi\" = Cold.",
+        "explainFr": "« Sanyi » = Froid."
+      },
+      {
+        "id": "ha-k4c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Hausa?",
+        "questionFr": "Comment dit-on « Neuf » en haoussa ?",
+        "correctAnswer": "Sabo",
+        "options": [
+          "Kyau",
+          "Saƙi",
+          "Sabo",
+          "Rini"
+        ],
+        "explain": "\"Sabo\" = New.",
+        "explainFr": "« Sabo » = Neuf."
+      },
+      {
+        "id": "ha-k4c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Araha\" mean?",
+        "questionFr": "Que veut dire « Araha » ?",
+        "correctAnswer": "Cheap, cheapness",
+        "options": [
+          "A little",
+          "A lot, too much",
+          "Cheap, cheapness",
+          "Light, easy"
+        ],
+        "correctAnswerFr": "Bon marché",
+        "optionsFr": [
+          "Un peu",
+          "Beaucoup, trop",
+          "Bon marché",
+          "Léger, facile"
+        ],
+        "explain": "\"Araha\" = Cheap, cheapness.",
+        "explainFr": "« Araha » = Bon marché."
+      },
+      {
+        "id": "ha-k4c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Zane\" mean?",
+        "questionFr": "Que veut dire « Zane » ?",
+        "correctAnswer": "Wrapper cloth",
+        "options": [
+          "Cap",
+          "Wrapper cloth",
+          "Shirt, gown",
+          "Head-tie"
+        ],
+        "correctAnswerFr": "Pagne",
+        "optionsFr": [
+          "Bonnet",
+          "Pagne",
+          "Chemise, boubou",
+          "Foulard de tête"
+        ],
+        "explain": "\"Zane\" = Wrapper cloth.",
+        "explainFr": "« Zane » = Pagne."
+      },
+      {
+        "id": "ha-k4c7-m13",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Sa man ja a ƙarƙashin benci: yana da nauyi.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Sa man ja a ƙarƙashin benci: yana da nauyi. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the eggs under the bench",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice on the table"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets les œufs sous le banc",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sur la table"
+        ],
+        "explain": "The oil is heavy.",
+        "explainFr": "L'huile est lourde.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa man ja a ƙarƙashin benci: yana da nauyi.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k4c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Expensive, dearness\" in Hausa?",
+        "questionFr": "Comment dit-on « Cher, cherté » en haoussa ?",
+        "correctAnswer": "Tsada",
+        "options": [
+          "Kaɗan",
+          "Nauyi",
+          "Tsada",
+          "Da yawa"
+        ],
+        "explain": "\"Tsada\" = Expensive, dearness.",
+        "explainFr": "« Tsada » = Cher, cherté."
+      },
+      {
+        "id": "ha-k4c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Zafi\" mean?",
+        "questionFr": "Que veut dire « Zafi » ?",
+        "correctAnswer": "Heat, hot",
+        "options": [
+          "Cold",
+          "Soft swallow (tuwo)",
+          "Heat, hot",
+          "Baobab-leaf soup"
+        ],
+        "correctAnswerFr": "Chaleur, chaud",
+        "optionsFr": [
+          "Froid",
+          "Pâte (tuwo)",
+          "Chaleur, chaud",
+          "Sauce aux feuilles de baobab"
+        ],
+        "explain": "\"Zafi\" = Heat, hot.",
+        "explainFr": "« Zafi » = Chaleur, chaud."
+      },
+      {
+        "id": "ha-k4c7-m16",
+        "type": "multiple-choice",
+        "question": "The soup just came off the fire. Which word fits?",
+        "questionFr": "La sauce sort du feu. Quel mot convient ?",
+        "correctAnswer": "Zafi",
+        "options": [
+          "Zafi",
+          "Sanyi",
+          "Ƙarami",
+          "Sabo"
+        ]
+      },
+      {
+        "id": "ha-k4c7-m17",
+        "type": "type-answer",
+        "question": "Type \"New\" in Hausa",
+        "questionFr": "Écris « Neuf » en haoussa",
+        "correctAnswer": "Sabo",
+        "explain": "\"Sabo\" = New.",
+        "explainFr": "« Sabo » = Neuf."
+      },
+      {
+        "id": "ha-k4c7-m18",
+        "type": "multiple-choice",
+        "question": "Which is the opposite of \"babba\"?",
+        "questionFr": "Quel est le contraire de « babba » ?",
+        "correctAnswer": "Ƙarami",
+        "options": [
+          "Ƙarami",
+          "Ja",
+          "Sabo",
+          "Zafi"
+        ]
+      },
+      {
+        "id": "ha-k4c7-q20",
+        "type": "multiple-choice",
+        "question": "Mai Shago: \"Ka iya bayani!\" What can you do?",
+        "questionFr": "Mai Shago : « Ka iya bayani ! » Que sais-tu faire ?",
+        "correctAnswer": "Describe things well",
+        "options": [
+          "Describe things well",
+          "Sleep a lot",
+          "Run fast",
+          "Sing"
+        ],
+        "correctAnswerFr": "Bien décrire les choses",
+        "optionsFr": [
+          "Bien décrire les choses",
+          "Dormir beaucoup",
+          "Courir vite",
+          "Chanter"
+        ],
+        "explain": "\"Bayani\" = explaining, describing.",
+        "explainFr": "« Bayani » = explication, description.",
+        "talk": {
+          "who": "ada",
+          "line": "Ka iya bayani!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-4
   // <<< new course end
   // STAGE 1 - MISSION 1: GREETINGS (20 questions, 10 will be randomly selected)
 

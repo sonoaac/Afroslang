@@ -57,3 +57,13 @@ Wikibooks Miyan Kuka / Miyan Taushe, EatWellAbi tuwo shinkafa.
 - Numbers: same forms for counting and things, after the noun (doya biyu). 11-19 = goma sha ɗaya … goma sha tara
   ("ten and …"), 20 ashirin. Age: Shekarunka / shekarunki nawa? -> Shekaruna goma. Ranar haihuwa = birthday.
 - Native review especially: agade, "Agade nake so", "Karɓi kuɗi" (grade 2 -i form), "Ka fitar da biro".
+
+## Stage 4, the shop (12/13)
+- Shop: shago / mai shago; sabulu, burodi, ƙwai (hooked ƙ; stage 3 had "kwai", fixed), man ja (palm oil), shinkafa, sukari, madara.
+- Colours: ja, fari, baƙi, rawaya (also ruwan ɗorawa); before a noun with -n: jan / farin / baƙin kofi.
+- Money: naira + number (naira ashirin); tens from Arabic: ashirin, talatin, arba'in, hamsin, sittin, ɗari.
+- Possession agrees with the THING: nawa (m.) / tawa (f.) = mine; naka / taki ...; "Na wane ne?" = whose? nawa also = how many.
+- Akwai = there is, babu = there is none, ya / ta ƙare = it's finished. Ina so / ba na so, ina da / ba ni da.
+- Cloth stall: zane, riga, hula (f.), ɗankwali, takalmi; Kofar Mata dye pits in Kano = indigo; saƙi = hand-woven cloth.
+- Describing: babba / ƙarami (babban, babbar, ƙaramar), sabo / tsoho (tsufa), zafi / sanyi, tsada / araha, nauyi / sauƙi.
+- Native review especially: "Kofi mai launin rawaya", "Ruwan nan da sanyi", "Babban takalmi don ni", "Ka iya bayani".
