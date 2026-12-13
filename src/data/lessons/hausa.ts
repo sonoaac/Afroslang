@@ -41194,6 +41194,8003 @@ export const hausaLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-5
+  // >>> stage-6 (art/lessons/hausa_stage6.py)
+  {
+    "id": "ha-k6a-1",
+    "stageId": "hausa-stage-6",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Mu dafa miya: cooking with Amina",
+    "titleFr": "Mu dafa miya : cuisiner avec Amina",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6a1-q1",
+        "type": "multiple-choice",
+        "question": "Amina is in Inna's kitchen. What does she say?",
+        "questionFr": "Amina est dans la cuisine d'Inna. Que dit-elle ?",
+        "correctAnswer": "Come, let's cook soup!",
+        "options": [
+          "Come, let's cook soup!",
+          "Come, let's go to school!",
+          "Come, let's dance!",
+          "Come, let's sleep!"
+        ],
+        "correctAnswerFr": "Viens, faisons la sauce !",
+        "optionsFr": [
+          "Viens, faisons la sauce !",
+          "Viens, allons à l'école !",
+          "Viens, dansons !",
+          "Viens, dormons !"
+        ],
+        "explain": "\"Zo\" = come, \"mu dafa miya\" = let us cook soup.",
+        "explainFr": "« Zo » = viens, « mu dafa miya » = faisons la sauce.",
+        "talk": {
+          "who": "ada",
+          "line": "Zo, mu dafa miya!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ha-k6a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dafa abinci\" mean?",
+        "questionFr": "Que veut dire « Dafa abinci » ?",
+        "correctAnswer": "Cook (food)",
+        "options": [
+          "Salt",
+          "Stir",
+          "Pepper",
+          "Cook (food)"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Sel",
+          "Remuer",
+          "Piment",
+          "Cuisiner"
+        ],
+        "explain": "\"Dafa\" = cook, \"abinci\" = food.",
+        "explainFr": "« Dafa » = cuire, « abinci » = nourriture."
+      },
+      {
+        "id": "ha-k6a1-q3",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa itace cikin wuta.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa itace cikin wuta. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "\"Sa ... cikin\" = put ... into. Tap the wood, then the fire.",
+        "explainFr": "« Sa ... cikin » = mettre ... dans. Touche le bois, puis le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sa itace cikin wuta.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Miya\" mean?",
+        "questionFr": "Que veut dire « Miya » ?",
+        "correctAnswer": "Soup, stew",
+        "options": [
+          "Fire",
+          "Cooking pot",
+          "Cook (food)",
+          "Soup, stew"
+        ],
+        "correctAnswerFr": "Sauce, ragoût",
+        "optionsFr": [
+          "Feu",
+          "Marmite",
+          "Cuisiner",
+          "Sauce, ragoût"
+        ],
+        "explain": "\"Miya\" = Soup, stew.",
+        "explainFr": "« Miya » = Sauce, ragoût."
+      },
+      {
+        "id": "ha-k6a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Wuta\" mean?",
+        "questionFr": "Que veut dire « Wuta » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Pepper",
+          "Fire",
+          "Cooking pot",
+          "Stir"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Piment",
+          "Feu",
+          "Marmite",
+          "Remuer"
+        ],
+        "explain": "\"Wuta\" = Fire.",
+        "explainFr": "« Wuta » = Feu."
+      },
+      {
+        "id": "ha-k6a1-q6",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa gishiri cikin miya.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa gishiri cikin miya. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the salt on the table",
+          "Put the pepper in the soup"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le sel sur la table",
+          "Mets le piment dans la soupe"
+        ],
+        "explain": "\"Cikin miya\" = into the soup: the pot on the fire.",
+        "explainFr": "« Cikin miya » = dans la sauce : la marmite sur le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sa gishiri cikin miya.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Gishiri\" mean?",
+        "questionFr": "Que veut dire « Gishiri » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Salt",
+          "Fire",
+          "Pepper",
+          "Soup, stew"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Sel",
+          "Feu",
+          "Piment",
+          "Sauce, ragoût"
+        ],
+        "explain": "\"Gishiri\" = Salt.",
+        "explainFr": "« Gishiri » = Sel."
+      },
+      {
+        "id": "ha-k6a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Barkono\" mean?",
+        "questionFr": "Que veut dire « Barkono » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Salt",
+          "Cook (food)",
+          "Stir",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Sel",
+          "Cuisiner",
+          "Remuer",
+          "Piment"
+        ],
+        "explain": "\"Barkono\" = Pepper.",
+        "explainFr": "« Barkono » = Piment."
+      },
+      {
+        "id": "ha-k6a1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa barkono cikin miya, don Allah.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa barkono cikin miya, don Allah. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt in the soup",
+          "Put the pepper in the soup",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel dans la soupe",
+          "Mets le piment dans la soupe",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Pepper into the soup.",
+        "explainFr": "Le piment dans la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sa barkono cikin miya, don Allah.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Juya\" mean?",
+        "questionFr": "Que veut dire « Juya » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "Stir",
+          "Soup, stew",
+          "Pepper",
+          "Salt"
+        ],
+        "correctAnswerFr": "Remuer",
+        "optionsFr": [
+          "Remuer",
+          "Sauce, ragoût",
+          "Piment",
+          "Sel"
+        ],
+        "explain": "\"Juya\" = Stir.",
+        "explainFr": "« Juya » = Remuer."
+      },
+      {
+        "id": "ha-k6a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Tukunya\" mean?",
+        "questionFr": "Que veut dire « Tukunya » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Cook (food)",
+          "Fire",
+          "Soup, stew",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Cuisiner",
+          "Feu",
+          "Sauce, ragoût",
+          "Marmite"
+        ],
+        "explain": "\"Tukunya\" = Cooking pot.",
+        "explainFr": "« Tukunya » = Marmite."
+      },
+      {
+        "id": "ha-k6a1-q12",
+        "type": "multiple-choice",
+        "question": "Amina says \"Juya ta a hankali.\" What should you do?",
+        "questionFr": "Amina dit « Juya ta a hankali. » Que dois-tu faire ?",
+        "correctAnswer": "Stir it slowly",
+        "options": [
+          "Stir it slowly",
+          "Eat it fast",
+          "Throw it away",
+          "Sell it"
+        ],
+        "correctAnswerFr": "La remuer doucement",
+        "optionsFr": [
+          "La remuer doucement",
+          "La manger vite",
+          "La jeter",
+          "La vendre"
+        ],
+        "explain": "\"Ta\" = it (miya is feminine); \"a hankali\" = slowly, gently.",
+        "explainFr": "« Ta » = la (miya est féminin) ; « a hankali » = doucement."
+      },
+      {
+        "id": "ha-k6a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Hausa?",
+        "questionFr": "Comment dit-on « Sel » en haoussa ?",
+        "correctAnswer": "Gishiri",
+        "options": [
+          "Juya",
+          "Barkono",
+          "Gishiri",
+          "Dafa abinci"
+        ],
+        "explain": "\"Gishiri\" = Salt.",
+        "explainFr": "« Gishiri » = Sel."
+      },
+      {
+        "id": "ha-k6a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Hausa?",
+        "questionFr": "Comment dit-on « Feu » en haoussa ?",
+        "correctAnswer": "Wuta",
+        "options": [
+          "Tukunya",
+          "Wuta",
+          "Dafa abinci",
+          "Miya"
+        ],
+        "explain": "\"Wuta\" = Fire.",
+        "explainFr": "« Wuta » = Feu."
+      },
+      {
+        "id": "ha-k6a1-q15",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa faranti a kan tebur.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa faranti a kan tebur. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the salt on the table",
+          "Put the pepper on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le sel sur la table",
+          "Mets le piment sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Plates on the table.",
+        "explainFr": "Les assiettes sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sa faranti a kan tebur.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cook (food)\" in Hausa?",
+        "questionFr": "Comment dit-on « Cuisiner » en haoussa ?",
+        "correctAnswer": "Dafa abinci",
+        "options": [
+          "Juya",
+          "Barkono",
+          "Dafa abinci",
+          "Miya"
+        ],
+        "explain": "\"Dafa\" = cook, \"abinci\" = food.",
+        "explainFr": "« Dafa » = cuire, « abinci » = nourriture."
+      },
+      {
+        "id": "ha-k6a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Hausa?",
+        "questionFr": "Comment dit-on « Remuer » en haoussa ?",
+        "correctAnswer": "Juya",
+        "options": [
+          "Dafa abinci",
+          "Miya",
+          "Wuta",
+          "Juya"
+        ],
+        "explain": "\"Juya\" = Stir.",
+        "explainFr": "« Juya » = Remuer."
+      },
+      {
+        "id": "ha-k6a1-q18",
+        "type": "multiple-choice",
+        "question": "Amina asks: \"Mu uku ne. Kawo faranti uku.\" Give the right number.",
+        "questionFr": "Amina demande : « Mu uku ne. Kawo faranti uku. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three people, three plates.",
+        "explainFr": "Trois personnes, trois assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Mu uku ne. Kawo faranti uku.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ha-k6a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Hausa?",
+        "questionFr": "Comment dit-on « Piment » en haoussa ?",
+        "correctAnswer": "Barkono",
+        "options": [
+          "Wuta",
+          "Dafa abinci",
+          "Barkono",
+          "Gishiri"
+        ],
+        "explain": "\"Barkono\" = Pepper.",
+        "explainFr": "« Barkono » = Piment."
+      },
+      {
+        "id": "ha-k6a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soup, stew\" in Hausa?",
+        "questionFr": "Comment dit-on « Sauce, ragoût » en haoussa ?",
+        "correctAnswer": "Miya",
+        "options": [
+          "Tukunya",
+          "Miya",
+          "Juya",
+          "Wuta"
+        ],
+        "explain": "\"Miya\" = Soup, stew.",
+        "explainFr": "« Miya » = Sauce, ragoût."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6a-2",
+    "stageId": "hausa-stage-6",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ina jin yunwa: hungry, thirsty, full",
+    "titleFr": "Ina jin yunwa : faim, soif, rassasié",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Kana jin yunwa? Taɓa cikinka.\"",
+        "questionFr": "Fais ce que dit Amina : « Kana jin yunwa? Taɓa cikinka. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "Hungry? Show your belly.",
+        "explainFr": "Tu as faim ? Montre ton ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Kana jin yunwa? Taɓa cikinka.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k6a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ina jin yunwa\" mean?",
+        "questionFr": "Que veut dire « Ina jin yunwa » ?",
+        "correctAnswer": "I'm hungry",
+        "options": [
+          "I'm hungry",
+          "I'm tired",
+          "I'm sleepy",
+          "I'm happy"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "J'ai faim",
+          "Je suis fatigué",
+          "J'ai sommeil",
+          "Je suis content"
+        ],
+        "explain": "\"Ina jin yunwa\" = I am feeling hunger.",
+        "explainFr": "« Ina jin yunwa » = je sens la faim."
+      },
+      {
+        "id": "ha-k6a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ina jin ƙishirwa\" mean?",
+        "questionFr": "Que veut dire « Ina jin ƙishirwa » ?",
+        "correctAnswer": "I'm thirsty",
+        "options": [
+          "I'm thirsty",
+          "I'm sleepy",
+          "I'm hungry",
+          "I'm happy"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "J'ai soif",
+          "J'ai sommeil",
+          "J'ai faim",
+          "Je suis content"
+        ],
+        "explain": "\"Ina jin ƙishirwa\" = I'm thirsty.",
+        "explainFr": "« Ina jin ƙishirwa » = J'ai soif."
+      },
+      {
+        "id": "ha-k6a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Na ƙoshi\" mean?",
+        "questionFr": "Que veut dire « Na ƙoshi » ?",
+        "correctAnswer": "I'm full",
+        "options": [
+          "I'm tired",
+          "I'm sleepy",
+          "I'm happy",
+          "I'm full"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "Je suis fatigué",
+          "J'ai sommeil",
+          "Je suis content",
+          "J'ai assez mangé"
+        ],
+        "explain": "\"Na ƙoshi\" = I'm full.",
+        "explainFr": "« Na ƙoshi » = J'ai assez mangé."
+      },
+      {
+        "id": "ha-k6a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Ina jin ƙishirwa. Kawo ruwa.\"",
+        "questionFr": "Fais ce que demande Musa : « Ina jin ƙishirwa. Kawo ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Musa is thirsty.",
+        "explainFr": "Musa a soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ina jin ƙishirwa. Kawo ruwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k6a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Na gaji\" mean?",
+        "questionFr": "Que veut dire « Na gaji » ?",
+        "correctAnswer": "I'm tired",
+        "options": [
+          "I'm tired",
+          "I'm hungry",
+          "I'm full",
+          "I'm thirsty"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Je suis fatigué",
+          "J'ai faim",
+          "J'ai assez mangé",
+          "J'ai soif"
+        ],
+        "explain": "\"Na gaji\" = I'm tired.",
+        "explainFr": "« Na gaji » = Je suis fatigué."
+      },
+      {
+        "id": "ha-k6a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ina jin barci\" mean?",
+        "questionFr": "Que veut dire « Ina jin barci » ?",
+        "correctAnswer": "I'm sleepy",
+        "options": [
+          "I'm full",
+          "I'm sleepy",
+          "I'm happy",
+          "I'm tired"
+        ],
+        "correctAnswerFr": "J'ai sommeil",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "J'ai sommeil",
+          "Je suis content",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Ina jin barci\" = I'm sleepy.",
+        "explainFr": "« Ina jin barci » = J'ai sommeil."
+      },
+      {
+        "id": "ha-k6a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ina farin ciki\" mean?",
+        "questionFr": "Que veut dire « Ina farin ciki » ?",
+        "correctAnswer": "I'm happy",
+        "options": [
+          "I'm happy",
+          "I'm thirsty",
+          "I'm sleepy",
+          "I'm hungry"
+        ],
+        "correctAnswerFr": "Je suis content",
+        "optionsFr": [
+          "Je suis content",
+          "J'ai soif",
+          "J'ai sommeil",
+          "J'ai faim"
+        ],
+        "explain": "\"Farin ciki\" = a white belly: happiness!",
+        "explainFr": "« Farin ciki » = un ventre blanc : le bonheur !"
+      },
+      {
+        "id": "ha-k6a2-q9",
+        "type": "multiple-choice",
+        "question": "After two plates of tuwo, Musa says:",
+        "questionFr": "Après deux assiettes de tuwo, Musa dit :",
+        "correctAnswer": "Na ƙoshi!",
+        "options": [
+          "Na ƙoshi!",
+          "Ina jin yunwa!",
+          "Ƙara mini!",
+          "Babu!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Kai, na ƙoshi!",
+          "wave": true,
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k6a2-q10",
+        "type": "type-answer",
+        "question": "Type \"I'm hungry\" in Hausa",
+        "questionFr": "Écris « J'ai faim » en haoussa",
+        "correctAnswer": "Ina jin yunwa",
+        "explain": "\"Ina jin yunwa\" = I am feeling hunger.",
+        "explainFr": "« Ina jin yunwa » = je sens la faim."
+      },
+      {
+        "id": "ha-k6a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm tired\" in Hausa?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en haoussa ?",
+        "correctAnswer": "Na gaji",
+        "options": [
+          "Ina jin ƙishirwa",
+          "Na gaji",
+          "Ina farin ciki",
+          "Ina jin yunwa"
+        ],
+        "explain": "\"Na gaji\" = I'm tired.",
+        "explainFr": "« Na gaji » = Je suis fatigué."
+      },
+      {
+        "id": "ha-k6a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm hungry\" in Hausa?",
+        "questionFr": "Comment dit-on « J'ai faim » en haoussa ?",
+        "correctAnswer": "Ina jin yunwa",
+        "options": [
+          "Na gaji",
+          "Ina farin ciki",
+          "Na ƙoshi",
+          "Ina jin yunwa"
+        ],
+        "explain": "\"Ina jin yunwa\" = I am feeling hunger.",
+        "explainFr": "« Ina jin yunwa » = je sens la faim."
+      },
+      {
+        "id": "ha-k6a2-q13",
+        "type": "multiple-choice",
+        "question": "It is late and your eyes close. What do you say?",
+        "questionFr": "Il est tard et tes yeux se ferment. Que dis-tu ?",
+        "correctAnswer": "Ina jin barci",
+        "options": [
+          "Ina jin barci",
+          "Na ƙoshi",
+          "Ina farin ciki",
+          "Ina jin yunwa"
+        ]
+      },
+      {
+        "id": "ha-k6a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm full\" in Hausa?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en haoussa ?",
+        "correctAnswer": "Na ƙoshi",
+        "options": [
+          "Na ƙoshi",
+          "Ina jin ƙishirwa",
+          "Ina jin yunwa",
+          "Ina jin barci"
+        ],
+        "explain": "\"Na ƙoshi\" = I'm full.",
+        "explainFr": "« Na ƙoshi » = J'ai assez mangé."
+      },
+      {
+        "id": "ha-k6a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm thirsty\" in Hausa?",
+        "questionFr": "Comment dit-on « J'ai soif » en haoussa ?",
+        "correctAnswer": "Ina jin ƙishirwa",
+        "options": [
+          "Ina jin ƙishirwa",
+          "Ina farin ciki",
+          "Na gaji",
+          "Na ƙoshi"
+        ],
+        "explain": "\"Ina jin ƙishirwa\" = I'm thirsty.",
+        "explainFr": "« Ina jin ƙishirwa » = J'ai soif."
+      },
+      {
+        "id": "ha-k6a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm sleepy\" in Hausa?",
+        "questionFr": "Comment dit-on « J'ai sommeil » en haoussa ?",
+        "correctAnswer": "Ina jin barci",
+        "options": [
+          "Na ƙoshi",
+          "Ina farin ciki",
+          "Ina jin ƙishirwa",
+          "Ina jin barci"
+        ],
+        "explain": "\"Ina jin barci\" = I'm sleepy.",
+        "explainFr": "« Ina jin barci » = J'ai sommeil."
+      },
+      {
+        "id": "ha-k6a2-q17",
+        "type": "multiple-choice",
+        "question": "Amina got a gift: \"Ina farin ciki sosai!\" How does she feel?",
+        "questionFr": "Amina a reçu un cadeau : « Ina farin ciki sosai ! » Comment se sent-elle ?",
+        "correctAnswer": "Very happy",
+        "options": [
+          "Very happy",
+          "Very hungry",
+          "Very tired",
+          "Very sad"
+        ],
+        "correctAnswerFr": "Très contente",
+        "optionsFr": [
+          "Très contente",
+          "Très affamée",
+          "Très fatiguée",
+          "Très triste"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ina farin ciki sosai!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ha-k6a2-q18",
+        "type": "type-answer",
+        "question": "Type \"I'm thirsty\" in Hausa",
+        "questionFr": "Écris « J'ai soif » en haoussa",
+        "correctAnswer": "Ina jin ƙishirwa",
+        "explain": "\"Ina jin ƙishirwa\" = I'm thirsty.",
+        "explainFr": "« Ina jin ƙishirwa » = J'ai soif."
+      },
+      {
+        "id": "ha-k6a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm happy\" in Hausa?",
+        "questionFr": "Comment dit-on « Je suis content » en haoussa ?",
+        "correctAnswer": "Ina farin ciki",
+        "options": [
+          "Ina jin ƙishirwa",
+          "Na gaji",
+          "Ina farin ciki",
+          "Ina jin yunwa"
+        ],
+        "explain": "\"Farin ciki\" = a white belly: happiness!",
+        "explainFr": "« Farin ciki » = un ventre blanc : le bonheur !"
+      },
+      {
+        "id": "ha-k6a2-q20",
+        "type": "type-answer",
+        "question": "Type \"I'm full\" in Hausa",
+        "questionFr": "Écris « J'ai assez mangé » en haoussa",
+        "correctAnswer": "Na ƙoshi",
+        "explain": "\"Na ƙoshi\" = I'm full.",
+        "explainFr": "« Na ƙoshi » = J'ai assez mangé."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6a-3",
+    "stageId": "hausa-stage-6",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Abincin Hausa: Hausa food",
+    "titleFr": "Abincin Hausa : la cuisine haoussa",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6a3-q1",
+        "type": "multiple-choice",
+        "question": "Inna pounds and stirs rice until it is soft and thick. What will it become?",
+        "questionFr": "Inna pile et remue le riz jusqu'à ce qu'il soit épais. Que va-t-il devenir ?",
+        "correctAnswer": "Tuwo",
+        "options": [
+          "Tuwo",
+          "Ƙosai",
+          "Wake",
+          "Suya"
+        ],
+        "explain": "Tuwo shinkafa = rice tuwo, shaped by hand and eaten with miya.",
+        "explainFr": "Tuwo shinkafa = tuwo de riz, façonné à la main et mangé avec la sauce."
+      },
+      {
+        "id": "ha-k6a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tuwo\" mean?",
+        "questionFr": "Que veut dire « Tuwo » ?",
+        "correctAnswer": "Soft swallow (tuwo)",
+        "options": [
+          "Baobab-leaf soup",
+          "Spiced grilled meat",
+          "Soft swallow (tuwo)",
+          "Rice cakes"
+        ],
+        "correctAnswerFr": "Pâte (tuwo)",
+        "optionsFr": [
+          "Sauce aux feuilles de baobab",
+          "Brochettes épicées",
+          "Pâte (tuwo)",
+          "Galettes de riz"
+        ],
+        "explain": "\"Tuwo\" = Soft swallow (tuwo).",
+        "explainFr": "« Tuwo » = Pâte (tuwo)."
+      },
+      {
+        "id": "ha-k6a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Miyan kuka\" mean?",
+        "questionFr": "Que veut dire « Miyan kuka » ?",
+        "correctAnswer": "Baobab-leaf soup",
+        "options": [
+          "Baobab-leaf soup",
+          "Beans",
+          "Soft swallow (tuwo)",
+          "Rice cakes"
+        ],
+        "correctAnswerFr": "Sauce aux feuilles de baobab",
+        "optionsFr": [
+          "Sauce aux feuilles de baobab",
+          "Haricots",
+          "Pâte (tuwo)",
+          "Galettes de riz"
+        ],
+        "explain": "\"Miyan kuka\" = Baobab-leaf soup.",
+        "explainFr": "« Miyan kuka » = Sauce aux feuilles de baobab."
+      },
+      {
+        "id": "ha-k6a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Fura da nono\" mean?",
+        "questionFr": "Que veut dire « Fura da nono » ?",
+        "correctAnswer": "Millet balls in fresh milk",
+        "options": [
+          "Rice cakes",
+          "Bean fritters",
+          "Baobab-leaf soup",
+          "Millet balls in fresh milk"
+        ],
+        "correctAnswerFr": "Boules de mil au lait caillé",
+        "optionsFr": [
+          "Galettes de riz",
+          "Beignets de haricots",
+          "Sauce aux feuilles de baobab",
+          "Boules de mil au lait caillé"
+        ],
+        "explain": "\"Fura\" = spiced millet balls, crushed into \"nono\" (soured fresh milk) and drunk: sold by Fulani women.",
+        "explainFr": "« Fura » = boules de mil épicées, écrasées dans le « nono » (lait caillé) et bues : vendues par les femmes peules."
+      },
+      {
+        "id": "ha-k6a3-q5",
+        "type": "multiple-choice",
+        "question": "What is drunk in a calabash: millet balls in fresh milk?",
+        "questionFr": "Que boit-on dans une calebasse : boules de mil dans du lait ?",
+        "correctAnswer": "Fura da nono",
+        "options": [
+          "Fura da nono",
+          "Miyan kuka",
+          "Masa",
+          "Suya"
+        ]
+      },
+      {
+        "id": "ha-k6a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Masa\" mean?",
+        "questionFr": "Que veut dire « Masa » ?",
+        "correctAnswer": "Rice cakes",
+        "options": [
+          "Rice cakes",
+          "Millet balls in fresh milk",
+          "Spiced grilled meat",
+          "Beans"
+        ],
+        "correctAnswerFr": "Galettes de riz",
+        "optionsFr": [
+          "Galettes de riz",
+          "Boules de mil au lait caillé",
+          "Brochettes épicées",
+          "Haricots"
+        ],
+        "explain": "\"Masa\" = Rice cakes.",
+        "explainFr": "« Masa » = Galettes de riz."
+      },
+      {
+        "id": "ha-k6a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙosai\" mean?",
+        "questionFr": "Que veut dire « Ƙosai » ?",
+        "correctAnswer": "Bean fritters",
+        "options": [
+          "Bean fritters",
+          "Beans",
+          "Spiced grilled meat",
+          "Soft swallow (tuwo)"
+        ],
+        "correctAnswerFr": "Beignets de haricots",
+        "optionsFr": [
+          "Beignets de haricots",
+          "Haricots",
+          "Brochettes épicées",
+          "Pâte (tuwo)"
+        ],
+        "explain": "\"Ƙosai\" = Bean fritters.",
+        "explainFr": "« Ƙosai » = Beignets de haricots."
+      },
+      {
+        "id": "ha-k6a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Suya\" mean?",
+        "questionFr": "Que veut dire « Suya » ?",
+        "correctAnswer": "Spiced grilled meat",
+        "options": [
+          "Soft swallow (tuwo)",
+          "Beans",
+          "Spiced grilled meat",
+          "Millet balls in fresh milk"
+        ],
+        "correctAnswerFr": "Brochettes épicées",
+        "optionsFr": [
+          "Pâte (tuwo)",
+          "Haricots",
+          "Brochettes épicées",
+          "Boules de mil au lait caillé"
+        ],
+        "explain": "\"Suya\" = thin beef on sticks with yaji (pepper-peanut spice), grilled at night by the mai suya.",
+        "explainFr": "« Suya » = fines brochettes de bœuf au yaji (épice piment-arachide), grillées le soir par le mai suya."
+      },
+      {
+        "id": "ha-k6a3-q9",
+        "type": "multiple-choice",
+        "question": "Ƙosai is made from...",
+        "questionFr": "Le ƙosai est fait de...",
+        "correctAnswer": "Wake",
+        "options": [
+          "Wake",
+          "Doya",
+          "Shinkafa",
+          "Ƙwai"
+        ],
+        "explain": "Ƙosai = ground beans fried into puffs, often eaten in the morning with koko (millet pap).",
+        "explainFr": "Ƙosai = haricots moulus frits, souvent le matin avec le koko (bouillie de mil)."
+      },
+      {
+        "id": "ha-k6a3-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Wake\" mean?",
+        "questionFr": "Que veut dire « Wake » ?",
+        "correctAnswer": "Beans",
+        "options": [
+          "Beans",
+          "Rice cakes",
+          "Spiced grilled meat",
+          "Baobab-leaf soup"
+        ],
+        "correctAnswerFr": "Haricots",
+        "optionsFr": [
+          "Haricots",
+          "Galettes de riz",
+          "Brochettes épicées",
+          "Sauce aux feuilles de baobab"
+        ],
+        "explain": "\"Wake\" = Beans.",
+        "explainFr": "« Wake » = Haricots."
+      },
+      {
+        "id": "ha-k6a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baobab-leaf soup\" in Hausa?",
+        "questionFr": "Comment dit-on « Sauce aux feuilles de baobab » en haoussa ?",
+        "correctAnswer": "Miyan kuka",
+        "options": [
+          "Ƙosai",
+          "Miyan kuka",
+          "Fura da nono",
+          "Masa"
+        ],
+        "explain": "\"Miyan kuka\" = Baobab-leaf soup.",
+        "explainFr": "« Miyan kuka » = Sauce aux feuilles de baobab."
+      },
+      {
+        "id": "ha-k6a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soft swallow (tuwo)\" in Hausa?",
+        "questionFr": "Comment dit-on « Pâte (tuwo) » en haoussa ?",
+        "correctAnswer": "Tuwo",
+        "options": [
+          "Tuwo",
+          "Miyan kuka",
+          "Ƙosai",
+          "Wake"
+        ],
+        "explain": "\"Tuwo\" = Soft swallow (tuwo).",
+        "explainFr": "« Tuwo » = Pâte (tuwo)."
+      },
+      {
+        "id": "ha-k6a3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Tuwo ya nuna. Kawo shi.\"",
+        "questionFr": "Fais ce que demande Amina : « Tuwo ya nuna. Kawo shi. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "The tuwo is ready.",
+        "explainFr": "Le tuwo est prêt.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tuwo ya nuna. Kawo shi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k6a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Millet balls in fresh milk\" in Hausa?",
+        "questionFr": "Comment dit-on « Boules de mil au lait caillé » en haoussa ?",
+        "correctAnswer": "Fura da nono",
+        "options": [
+          "Suya",
+          "Miyan kuka",
+          "Fura da nono",
+          "Tuwo"
+        ],
+        "explain": "\"Fura\" = spiced millet balls, crushed into \"nono\" (soured fresh milk) and drunk: sold by Fulani women.",
+        "explainFr": "« Fura » = boules de mil épicées, écrasées dans le « nono » (lait caillé) et bues : vendues par les femmes peules."
+      },
+      {
+        "id": "ha-k6a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bean fritters\" in Hausa?",
+        "questionFr": "Comment dit-on « Beignets de haricots » en haoussa ?",
+        "correctAnswer": "Ƙosai",
+        "options": [
+          "Masa",
+          "Fura da nono",
+          "Suya",
+          "Ƙosai"
+        ],
+        "explain": "\"Ƙosai\" = Bean fritters.",
+        "explainFr": "« Ƙosai » = Beignets de haricots."
+      },
+      {
+        "id": "ha-k6a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Spiced grilled meat\" in Hausa?",
+        "questionFr": "Comment dit-on « Brochettes épicées » en haoussa ?",
+        "correctAnswer": "Suya",
+        "options": [
+          "Ƙosai",
+          "Fura da nono",
+          "Suya",
+          "Tuwo"
+        ],
+        "explain": "\"Suya\" = thin beef on sticks with yaji (pepper-peanut spice), grilled at night by the mai suya.",
+        "explainFr": "« Suya » = fines brochettes de bœuf au yaji (épice piment-arachide), grillées le soir par le mai suya."
+      },
+      {
+        "id": "ha-k6a3-q17",
+        "type": "multiple-choice",
+        "question": "Musa asks \"Me za mu ci yau?\" What does he want to know?",
+        "questionFr": "Musa demande « Me za mu ci yau ? » Que veut-il savoir ?",
+        "correctAnswer": "What we will eat today",
+        "options": [
+          "What we will eat today",
+          "Where we will go",
+          "Who will cook",
+          "When school starts"
+        ],
+        "correctAnswerFr": "Ce que nous mangerons",
+        "optionsFr": [
+          "Ce que nous mangerons",
+          "Où nous irons",
+          "Qui va cuisiner",
+          "Quand l'école commence"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Me za mu ci yau?",
+          "reply": "Tuwo!"
+        }
+      },
+      {
+        "id": "ha-k6a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beans\" in Hausa?",
+        "questionFr": "Comment dit-on « Haricots » en haoussa ?",
+        "correctAnswer": "Wake",
+        "options": [
+          "Tuwo",
+          "Miyan kuka",
+          "Wake",
+          "Ƙosai"
+        ],
+        "explain": "\"Wake\" = Beans.",
+        "explainFr": "« Wake » = Haricots."
+      },
+      {
+        "id": "ha-k6a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice cakes\" in Hausa?",
+        "questionFr": "Comment dit-on « Galettes de riz » en haoussa ?",
+        "correctAnswer": "Masa",
+        "options": [
+          "Suya",
+          "Ƙosai",
+          "Masa",
+          "Fura da nono"
+        ],
+        "explain": "\"Masa\" = Rice cakes.",
+        "explainFr": "« Masa » = Galettes de riz."
+      },
+      {
+        "id": "ha-k6a3-q20",
+        "type": "type-answer",
+        "question": "Type \"Soft swallow (tuwo)\" in Hausa",
+        "questionFr": "Écris « Pâte (tuwo) » en haoussa",
+        "correctAnswer": "Tuwo",
+        "explain": "\"Tuwo\" = Soft swallow (tuwo).",
+        "explainFr": "« Tuwo » = Pâte (tuwo)."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6a-4",
+    "stageId": "hausa-stage-6",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Safe, rana, dare: meals",
+    "titleFr": "Safe, rana, dare : les repas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6a4-q1",
+        "type": "multiple-choice",
+        "question": "Koko and ƙosai in the morning. Which meal is it?",
+        "questionFr": "Koko et ƙosai le matin. Quel repas est-ce ?",
+        "correctAnswer": "Karin kumallo",
+        "options": [
+          "Karin kumallo",
+          "Abincin rana",
+          "Abincin dare",
+          "Babu"
+        ]
+      },
+      {
+        "id": "ha-k6a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Karin kumallo\" mean?",
+        "questionFr": "Que veut dire « Karin kumallo » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Eat",
+          "Drink",
+          "Breakfast",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Manger",
+          "Boire",
+          "Petit-déjeuner",
+          "Déjeuner"
+        ],
+        "explain": "\"Karin kumallo\" = breaking the morning hunger.",
+        "explainFr": "« Karin kumallo » = casser la faim du matin."
+      },
+      {
+        "id": "ha-k6a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Abincin rana\" mean?",
+        "questionFr": "Que veut dire « Abincin rana » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Lunch",
+          "Breakfast",
+          "Drink",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Déjeuner",
+          "Petit-déjeuner",
+          "Boire",
+          "Dîner"
+        ],
+        "explain": "\"Abincin rana\" = Lunch.",
+        "explainFr": "« Abincin rana » = Déjeuner."
+      },
+      {
+        "id": "ha-k6a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Abincin dare\" mean?",
+        "questionFr": "Que veut dire « Abincin dare » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Breakfast",
+          "Drink",
+          "Dinner",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Boire",
+          "Dîner",
+          "Déjeuner"
+        ],
+        "explain": "\"Abincin dare\" = Dinner.",
+        "explainFr": "« Abincin dare » = Dîner."
+      },
+      {
+        "id": "ha-k6a4-q5",
+        "type": "multiple-choice",
+        "question": "Amina asks: \"Abincin rana ya yi! Mu biyar ne.\" Give the right number.",
+        "questionFr": "Amina demande : « Abincin rana ya yi! Mu biyar ne. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Abincin rana ya yi! Mu biyar ne.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ha-k6a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Koko\" mean?",
+        "questionFr": "Que veut dire « Koko » ?",
+        "correctAnswer": "Millet pap",
+        "options": [
+          "Millet pap",
+          "Breakfast",
+          "Lunch",
+          "Eat"
+        ],
+        "correctAnswerFr": "Bouillie de mil",
+        "optionsFr": [
+          "Bouillie de mil",
+          "Petit-déjeuner",
+          "Déjeuner",
+          "Manger"
+        ],
+        "explain": "\"Koko\" = Millet pap.",
+        "explainFr": "« Koko » = Bouillie de mil."
+      },
+      {
+        "id": "ha-k6a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ci\" mean?",
+        "questionFr": "Que veut dire « Ci » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "Eat",
+          "Dinner",
+          "Lunch",
+          "Drink"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "Manger",
+          "Dîner",
+          "Déjeuner",
+          "Boire"
+        ],
+        "explain": "\"Ci\" = Eat.",
+        "explainFr": "« Ci » = Manger."
+      },
+      {
+        "id": "ha-k6a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sha\" mean?",
+        "questionFr": "Que veut dire « Sha » ?",
+        "correctAnswer": "Drink",
+        "options": [
+          "Drink",
+          "Millet pap",
+          "Breakfast",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Boire",
+        "optionsFr": [
+          "Boire",
+          "Bouillie de mil",
+          "Petit-déjeuner",
+          "Déjeuner"
+        ],
+        "explain": "\"Sha\" = Drink.",
+        "explainFr": "« Sha » = Boire."
+      },
+      {
+        "id": "ha-k6a4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ka ci abinci? Karɓi abincinka, ka zauna.\"",
+        "questionFr": "Fais ce que demande Amina : « Ka ci abinci? Karɓi abincinka, ka zauna. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Ka ci abinci?\" = have you eaten? A caring question.",
+        "explainFr": "« Ka ci abinci ? » = as-tu mangé ? Une question attentionnée.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ka ci abinci? Karɓi abincinka, ka zauna.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k6a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat\" in Hausa?",
+        "questionFr": "Comment dit-on « Manger » en haoussa ?",
+        "correctAnswer": "Ci",
+        "options": [
+          "Abincin dare",
+          "Ci",
+          "Koko",
+          "Abincin rana"
+        ],
+        "explain": "\"Ci\" = Eat.",
+        "explainFr": "« Ci » = Manger."
+      },
+      {
+        "id": "ha-k6a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Millet pap\" in Hausa?",
+        "questionFr": "Comment dit-on « Bouillie de mil » en haoussa ?",
+        "correctAnswer": "Koko",
+        "options": [
+          "Abincin rana",
+          "Sha",
+          "Koko",
+          "Ci"
+        ],
+        "explain": "\"Koko\" = Millet pap.",
+        "explainFr": "« Koko » = Bouillie de mil."
+      },
+      {
+        "id": "ha-k6a4-q12",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Hausa",
+        "questionFr": "Écris « Déjeuner » en haoussa",
+        "correctAnswer": "Abincin rana",
+        "explain": "\"Abincin rana\" = Lunch.",
+        "explainFr": "« Abincin rana » = Déjeuner."
+      },
+      {
+        "id": "ha-k6a4-q13",
+        "type": "multiple-choice",
+        "question": "Malam Garba: \"Mu ci abincin dare.\" Which meal?",
+        "questionFr": "Malam Garba : « Mu ci abincin dare. » Quel repas ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Dinner",
+          "Breakfast",
+          "Lunch",
+          "A snack"
+        ],
+        "correctAnswerFr": "Le dîner",
+        "optionsFr": [
+          "Le dîner",
+          "Le petit-déjeuner",
+          "Le déjeuner",
+          "Un goûter"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mu ci abincin dare."
+        }
+      },
+      {
+        "id": "ha-k6a4-q14",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Hausa",
+        "questionFr": "Écris « Petit-déjeuner » en haoussa",
+        "correctAnswer": "Karin kumallo",
+        "explain": "\"Karin kumallo\" = breaking the morning hunger.",
+        "explainFr": "« Karin kumallo » = casser la faim du matin."
+      },
+      {
+        "id": "ha-k6a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Hausa?",
+        "questionFr": "Comment dit-on « Déjeuner » en haoussa ?",
+        "correctAnswer": "Abincin rana",
+        "options": [
+          "Abincin dare",
+          "Karin kumallo",
+          "Sha",
+          "Abincin rana"
+        ],
+        "explain": "\"Abincin rana\" = Lunch.",
+        "explainFr": "« Abincin rana » = Déjeuner."
+      },
+      {
+        "id": "ha-k6a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drink\" in Hausa?",
+        "questionFr": "Comment dit-on « Boire » en haoussa ?",
+        "correctAnswer": "Sha",
+        "options": [
+          "Sha",
+          "Abincin dare",
+          "Koko",
+          "Ci"
+        ],
+        "explain": "\"Sha\" = Drink.",
+        "explainFr": "« Sha » = Boire."
+      },
+      {
+        "id": "ha-k6a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Sha ruwa bayan abinci.\"",
+        "questionFr": "Fais ce que demande Musa : « Sha ruwa bayan abinci. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Bayan\" = after.",
+        "explainFr": "« Bayan » = après.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sha ruwa bayan abinci.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k6a4-q18",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Hausa",
+        "questionFr": "Écris « Dîner » en haoussa",
+        "correctAnswer": "Abincin dare",
+        "explain": "\"Abincin dare\" = Dinner.",
+        "explainFr": "« Abincin dare » = Dîner."
+      },
+      {
+        "id": "ha-k6a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Hausa?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en haoussa ?",
+        "correctAnswer": "Karin kumallo",
+        "options": [
+          "Koko",
+          "Abincin dare",
+          "Karin kumallo",
+          "Sha"
+        ],
+        "explain": "\"Karin kumallo\" = breaking the morning hunger.",
+        "explainFr": "« Karin kumallo » = casser la faim du matin."
+      },
+      {
+        "id": "ha-k6a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Hausa?",
+        "questionFr": "Comment dit-on « Dîner » en haoussa ?",
+        "correctAnswer": "Abincin dare",
+        "options": [
+          "Ci",
+          "Abincin dare",
+          "Abincin rana",
+          "Sha"
+        ],
+        "explain": "\"Abincin dare\" = Dinner.",
+        "explainFr": "« Abincin dare » = Dîner."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6a-5",
+    "stageId": "hausa-stage-6",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the kitchen chest",
+    "titleFr": "Révision : le coffre de la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6a5-q1",
+        "type": "multiple-choice",
+        "question": "Amina says \"Juya ta a hankali.\" What should you do?",
+        "questionFr": "Amina dit « Juya ta a hankali. » Que dois-tu faire ?",
+        "correctAnswer": "Stir it slowly",
+        "options": [
+          "Stir it slowly",
+          "Eat it fast",
+          "Throw it away",
+          "Sell it"
+        ],
+        "correctAnswerFr": "La remuer doucement",
+        "optionsFr": [
+          "La remuer doucement",
+          "La manger vite",
+          "La jeter",
+          "La vendre"
+        ],
+        "explain": "\"Ta\" = it (miya is feminine); \"a hankali\" = slowly, gently.",
+        "explainFr": "« Ta » = la (miya est féminin) ; « a hankali » = doucement."
+      },
+      {
+        "id": "ha-k6a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙosai\" mean?",
+        "questionFr": "Que veut dire « Ƙosai » ?",
+        "correctAnswer": "Bean fritters",
+        "options": [
+          "Bean fritters",
+          "Beans",
+          "Spiced grilled meat",
+          "Soft swallow (tuwo)"
+        ],
+        "correctAnswerFr": "Beignets de haricots",
+        "optionsFr": [
+          "Beignets de haricots",
+          "Haricots",
+          "Brochettes épicées",
+          "Pâte (tuwo)"
+        ],
+        "explain": "\"Ƙosai\" = Bean fritters.",
+        "explainFr": "« Ƙosai » = Beignets de haricots."
+      },
+      {
+        "id": "ha-k6a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Miya\" mean?",
+        "questionFr": "Que veut dire « Miya » ?",
+        "correctAnswer": "Soup, stew",
+        "options": [
+          "Fire",
+          "Cooking pot",
+          "Cook (food)",
+          "Soup, stew"
+        ],
+        "correctAnswerFr": "Sauce, ragoût",
+        "optionsFr": [
+          "Feu",
+          "Marmite",
+          "Cuisiner",
+          "Sauce, ragoût"
+        ],
+        "explain": "\"Miya\" = Soup, stew.",
+        "explainFr": "« Miya » = Sauce, ragoût."
+      },
+      {
+        "id": "ha-k6a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Na ƙoshi\" mean?",
+        "questionFr": "Que veut dire « Na ƙoshi » ?",
+        "correctAnswer": "I'm full",
+        "options": [
+          "I'm tired",
+          "I'm sleepy",
+          "I'm happy",
+          "I'm full"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "Je suis fatigué",
+          "J'ai sommeil",
+          "Je suis content",
+          "J'ai assez mangé"
+        ],
+        "explain": "\"Na ƙoshi\" = I'm full.",
+        "explainFr": "« Na ƙoshi » = J'ai assez mangé."
+      },
+      {
+        "id": "ha-k6a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Hausa?",
+        "questionFr": "Comment dit-on « Déjeuner » en haoussa ?",
+        "correctAnswer": "Abincin rana",
+        "options": [
+          "Abincin dare",
+          "Karin kumallo",
+          "Sha",
+          "Abincin rana"
+        ],
+        "explain": "\"Abincin rana\" = Lunch.",
+        "explainFr": "« Abincin rana » = Déjeuner."
+      },
+      {
+        "id": "ha-k6a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm happy\" in Hausa?",
+        "questionFr": "Comment dit-on « Je suis content » en haoussa ?",
+        "correctAnswer": "Ina farin ciki",
+        "options": [
+          "Ina jin ƙishirwa",
+          "Na gaji",
+          "Ina farin ciki",
+          "Ina jin yunwa"
+        ],
+        "explain": "\"Farin ciki\" = a white belly: happiness!",
+        "explainFr": "« Farin ciki » = un ventre blanc : le bonheur !"
+      },
+      {
+        "id": "ha-k6a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Hausa?",
+        "questionFr": "Comment dit-on « Piment » en haoussa ?",
+        "correctAnswer": "Barkono",
+        "options": [
+          "Wuta",
+          "Dafa abinci",
+          "Barkono",
+          "Gishiri"
+        ],
+        "explain": "\"Barkono\" = Pepper.",
+        "explainFr": "« Barkono » = Piment."
+      },
+      {
+        "id": "ha-k6a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice cakes\" in Hausa?",
+        "questionFr": "Comment dit-on « Galettes de riz » en haoussa ?",
+        "correctAnswer": "Masa",
+        "options": [
+          "Suya",
+          "Ƙosai",
+          "Masa",
+          "Fura da nono"
+        ],
+        "explain": "\"Masa\" = Rice cakes.",
+        "explainFr": "« Masa » = Galettes de riz."
+      },
+      {
+        "id": "ha-k6a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Hausa?",
+        "questionFr": "Comment dit-on « Dîner » en haoussa ?",
+        "correctAnswer": "Abincin dare",
+        "options": [
+          "Ci",
+          "Abincin dare",
+          "Abincin rana",
+          "Sha"
+        ],
+        "explain": "\"Abincin dare\" = Dinner.",
+        "explainFr": "« Abincin dare » = Dîner."
+      },
+      {
+        "id": "ha-k6a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm thirsty\" in Hausa?",
+        "questionFr": "Comment dit-on « J'ai soif » en haoussa ?",
+        "correctAnswer": "Ina jin ƙishirwa",
+        "options": [
+          "Ina jin ƙishirwa",
+          "Ina farin ciki",
+          "Na gaji",
+          "Na ƙoshi"
+        ],
+        "explain": "\"Ina jin ƙishirwa\" = I'm thirsty.",
+        "explainFr": "« Ina jin ƙishirwa » = J'ai soif."
+      },
+      {
+        "id": "ha-k6a5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa gishiri cikin miya.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa gishiri cikin miya. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the salt on the table",
+          "Put the pepper in the soup"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le sel sur la table",
+          "Mets le piment dans la soupe"
+        ],
+        "explain": "\"Cikin miya\" = into the soup: the pot on the fire.",
+        "explainFr": "« Cikin miya » = dans la sauce : la marmite sur le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sa gishiri cikin miya.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6a5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Sha ruwa bayan abinci.\"",
+        "questionFr": "Fais ce que demande Musa : « Sha ruwa bayan abinci. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Bayan\" = after.",
+        "explainFr": "« Bayan » = après.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sha ruwa bayan abinci.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k6a5-q13",
+        "type": "type-answer",
+        "question": "Type \"I'm thirsty\" in Hausa",
+        "questionFr": "Écris « J'ai soif » en haoussa",
+        "correctAnswer": "Ina jin ƙishirwa",
+        "explain": "\"Ina jin ƙishirwa\" = I'm thirsty.",
+        "explainFr": "« Ina jin ƙishirwa » = J'ai soif."
+      },
+      {
+        "id": "ha-k6a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Miyan kuka\" mean?",
+        "questionFr": "Que veut dire « Miyan kuka » ?",
+        "correctAnswer": "Baobab-leaf soup",
+        "options": [
+          "Baobab-leaf soup",
+          "Beans",
+          "Soft swallow (tuwo)",
+          "Rice cakes"
+        ],
+        "correctAnswerFr": "Sauce aux feuilles de baobab",
+        "optionsFr": [
+          "Sauce aux feuilles de baobab",
+          "Haricots",
+          "Pâte (tuwo)",
+          "Galettes de riz"
+        ],
+        "explain": "\"Miyan kuka\" = Baobab-leaf soup.",
+        "explainFr": "« Miyan kuka » = Sauce aux feuilles de baobab."
+      },
+      {
+        "id": "ha-k6a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Tukunya\" mean?",
+        "questionFr": "Que veut dire « Tukunya » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Cook (food)",
+          "Fire",
+          "Soup, stew",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Cuisiner",
+          "Feu",
+          "Sauce, ragoût",
+          "Marmite"
+        ],
+        "explain": "\"Tukunya\" = Cooking pot.",
+        "explainFr": "« Tukunya » = Marmite."
+      },
+      {
+        "id": "ha-k6a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Wake\" mean?",
+        "questionFr": "Que veut dire « Wake » ?",
+        "correctAnswer": "Beans",
+        "options": [
+          "Beans",
+          "Rice cakes",
+          "Spiced grilled meat",
+          "Baobab-leaf soup"
+        ],
+        "correctAnswerFr": "Haricots",
+        "optionsFr": [
+          "Haricots",
+          "Galettes de riz",
+          "Brochettes épicées",
+          "Sauce aux feuilles de baobab"
+        ],
+        "explain": "\"Wake\" = Beans.",
+        "explainFr": "« Wake » = Haricots."
+      },
+      {
+        "id": "ha-k6a5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Tuwo ya nuna. Kawo shi.\"",
+        "questionFr": "Fais ce que demande Amina : « Tuwo ya nuna. Kawo shi. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "The tuwo is ready.",
+        "explainFr": "Le tuwo est prêt.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tuwo ya nuna. Kawo shi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k6a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Abincin dare\" mean?",
+        "questionFr": "Que veut dire « Abincin dare » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Breakfast",
+          "Drink",
+          "Dinner",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Boire",
+          "Dîner",
+          "Déjeuner"
+        ],
+        "explain": "\"Abincin dare\" = Dinner.",
+        "explainFr": "« Abincin dare » = Dîner."
+      },
+      {
+        "id": "ha-k6a5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Musa asks: \"Ina jin ƙishirwa. Kawo ruwa.\"",
+        "questionFr": "Fais ce que demande Musa : « Ina jin ƙishirwa. Kawo ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Musa is thirsty.",
+        "explainFr": "Musa a soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ina jin ƙishirwa. Kawo ruwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k6a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Millet pap\" in Hausa?",
+        "questionFr": "Comment dit-on « Bouillie de mil » en haoussa ?",
+        "correctAnswer": "Koko",
+        "options": [
+          "Abincin rana",
+          "Sha",
+          "Koko",
+          "Ci"
+        ],
+        "explain": "\"Koko\" = Millet pap.",
+        "explainFr": "« Koko » = Bouillie de mil."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6a-6",
+    "stageId": "hausa-stage-6",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Abincin iyali: the family dinner",
+    "titleFr": "Abincin iyali : le dîner de famille",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6a6-q1",
+        "type": "multiple-choice",
+        "question": "Friday dinner: the whole family comes. Inna says \"Barka da zuwa!\" Amina answers:",
+        "questionFr": "Dîner du vendredi : toute la famille vient. Inna dit « Barka da zuwa ! » Amina répond :",
+        "correctAnswer": "Yauwa, Inna",
+        "options": [
+          "Yauwa, Inna",
+          "Sai gobe",
+          "Na ƙoshi",
+          "Ban gane ba"
+        ],
+        "explain": "\"Yauwa\" = good, OK: a warm answer to a welcome.",
+        "explainFr": "« Yauwa » = bien, d'accord : une réponse chaleureuse.",
+        "talk": {
+          "who": "ada",
+          "line": "Barka da zuwa, yarana!",
+          "wave": true,
+          "reply": "Yauwa, Inna!"
+        }
+      },
+      {
+        "id": "ha-k6a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ina jin barci\" mean?",
+        "questionFr": "Que veut dire « Ina jin barci » ?",
+        "correctAnswer": "I'm sleepy",
+        "options": [
+          "I'm full",
+          "I'm sleepy",
+          "I'm happy",
+          "I'm tired"
+        ],
+        "correctAnswerFr": "J'ai sommeil",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "J'ai sommeil",
+          "Je suis content",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Ina jin barci\" = I'm sleepy.",
+        "explainFr": "« Ina jin barci » = J'ai sommeil."
+      },
+      {
+        "id": "ha-k6a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Karin kumallo\" mean?",
+        "questionFr": "Que veut dire « Karin kumallo » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Eat",
+          "Drink",
+          "Breakfast",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Manger",
+          "Boire",
+          "Petit-déjeuner",
+          "Déjeuner"
+        ],
+        "explain": "\"Karin kumallo\" = breaking the morning hunger.",
+        "explainFr": "« Karin kumallo » = casser la faim du matin."
+      },
+      {
+        "id": "ha-k6a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa itace cikin wuta.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa itace cikin wuta. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood on the fire.",
+        "explainFr": "Du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sa itace cikin wuta.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soup, stew\" in Hausa?",
+        "questionFr": "Comment dit-on « Sauce, ragoût » en haoussa ?",
+        "correctAnswer": "Miya",
+        "options": [
+          "Tukunya",
+          "Miya",
+          "Juya",
+          "Wuta"
+        ],
+        "explain": "\"Miya\" = Soup, stew.",
+        "explainFr": "« Miya » = Sauce, ragoût."
+      },
+      {
+        "id": "ha-k6a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Wake\" mean?",
+        "questionFr": "Que veut dire « Wake » ?",
+        "correctAnswer": "Beans",
+        "options": [
+          "Beans",
+          "Rice cakes",
+          "Spiced grilled meat",
+          "Baobab-leaf soup"
+        ],
+        "correctAnswerFr": "Haricots",
+        "optionsFr": [
+          "Haricots",
+          "Galettes de riz",
+          "Brochettes épicées",
+          "Sauce aux feuilles de baobab"
+        ],
+        "explain": "\"Wake\" = Beans.",
+        "explainFr": "« Wake » = Haricots."
+      },
+      {
+        "id": "ha-k6a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa barkono da gishiri cikin miya. Barkono da farko.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa barkono da gishiri cikin miya. Barkono da farko. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "\"Da farko\" = first: the pepper first.",
+        "explainFr": "« Da farko » = d'abord : le piment d'abord.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sa barkono da gishiri cikin miya. Barkono da farko.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Hausa?",
+        "questionFr": "Comment dit-on « Sel » en haoussa ?",
+        "correctAnswer": "Gishiri",
+        "options": [
+          "Juya",
+          "Barkono",
+          "Gishiri",
+          "Dafa abinci"
+        ],
+        "explain": "\"Gishiri\" = Salt.",
+        "explainFr": "« Gishiri » = Sel."
+      },
+      {
+        "id": "ha-k6a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Millet balls in fresh milk\" in Hausa?",
+        "questionFr": "Comment dit-on « Boules de mil au lait caillé » en haoussa ?",
+        "correctAnswer": "Fura da nono",
+        "options": [
+          "Suya",
+          "Miyan kuka",
+          "Fura da nono",
+          "Tuwo"
+        ],
+        "explain": "\"Fura\" = spiced millet balls, crushed into \"nono\" (soured fresh milk) and drunk: sold by Fulani women.",
+        "explainFr": "« Fura » = boules de mil épicées, écrasées dans le « nono » (lait caillé) et bues : vendues par les femmes peules."
+      },
+      {
+        "id": "ha-k6a6-q10",
+        "type": "multiple-choice",
+        "question": "Amina asks: \"Mu shida ne. Kawo faranti shida.\" Give the right number.",
+        "questionFr": "Amina demande : « Mu shida ne. Kawo faranti shida. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Mu shida ne. Kawo faranti shida.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ha-k6a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Na gaji\" mean?",
+        "questionFr": "Que veut dire « Na gaji » ?",
+        "correctAnswer": "I'm tired",
+        "options": [
+          "I'm tired",
+          "I'm hungry",
+          "I'm full",
+          "I'm thirsty"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Je suis fatigué",
+          "J'ai faim",
+          "J'ai assez mangé",
+          "J'ai soif"
+        ],
+        "explain": "\"Na gaji\" = I'm tired.",
+        "explainFr": "« Na gaji » = Je suis fatigué."
+      },
+      {
+        "id": "ha-k6a6-q12",
+        "type": "multiple-choice",
+        "question": "Koko and ƙosai in the morning. Which meal is it?",
+        "questionFr": "Koko et ƙosai le matin. Quel repas est-ce ?",
+        "correctAnswer": "Karin kumallo",
+        "options": [
+          "Karin kumallo",
+          "Abincin rana",
+          "Abincin dare",
+          "Babu"
+        ]
+      },
+      {
+        "id": "ha-k6a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Miyan kuka ta nuna. Kawo ta.\"",
+        "questionFr": "Fais ce que demande Amina : « Miyan kuka ta nuna. Kawo ta. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "The miyan kuka is ready.",
+        "explainFr": "Le miyan kuka est prêt.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Miyan kuka ta nuna. Kawo ta.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k6a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baobab-leaf soup\" in Hausa?",
+        "questionFr": "Comment dit-on « Sauce aux feuilles de baobab » en haoussa ?",
+        "correctAnswer": "Miyan kuka",
+        "options": [
+          "Ƙosai",
+          "Miyan kuka",
+          "Fura da nono",
+          "Masa"
+        ],
+        "explain": "\"Miyan kuka\" = Baobab-leaf soup.",
+        "explainFr": "« Miyan kuka » = Sauce aux feuilles de baobab."
+      },
+      {
+        "id": "ha-k6a6-q15",
+        "type": "type-answer",
+        "question": "Type \"I'm hungry\" in Hausa",
+        "questionFr": "Écris « J'ai faim » en haoussa",
+        "correctAnswer": "Ina jin yunwa",
+        "explain": "\"Ina jin yunwa\" = I am feeling hunger.",
+        "explainFr": "« Ina jin yunwa » = je sens la faim."
+      },
+      {
+        "id": "ha-k6a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba asks: \"Karɓi abincinka, ka zauna.\"",
+        "questionFr": "Fais ce que demande Malam Garba : « Karɓi abincinka, ka zauna. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Eat with the elders.",
+        "explainFr": "Mange avec les anciens.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Karɓi abincinka, ka zauna.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k6a6-q17",
+        "type": "multiple-choice",
+        "question": "What is drunk in a calabash: millet balls in fresh milk?",
+        "questionFr": "Que boit-on dans une calebasse : boules de mil dans du lait ?",
+        "correctAnswer": "Fura da nono",
+        "options": [
+          "Fura da nono",
+          "Miyan kuka",
+          "Masa",
+          "Suya"
+        ]
+      },
+      {
+        "id": "ha-k6a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice cakes\" in Hausa?",
+        "questionFr": "Comment dit-on « Galettes de riz » en haoussa ?",
+        "correctAnswer": "Masa",
+        "options": [
+          "Suya",
+          "Ƙosai",
+          "Masa",
+          "Fura da nono"
+        ],
+        "explain": "\"Masa\" = Rice cakes.",
+        "explainFr": "« Masa » = Galettes de riz."
+      },
+      {
+        "id": "ha-k6a6-q19",
+        "type": "multiple-choice",
+        "question": "After dinner Musa says \"Na ƙoshi, na gode Inna!\" Why?",
+        "questionFr": "Après le dîner Musa dit « Na ƙoshi, na gode Inna ! » Pourquoi ?",
+        "correctAnswer": "He is full and thanks the cook",
+        "options": [
+          "He is full and thanks the cook",
+          "He is still hungry",
+          "He wants to sleep",
+          "He is going out"
+        ],
+        "correctAnswerFr": "Il est rassasié et remercie la cuisinière",
+        "optionsFr": [
+          "Il est rassasié et remercie la cuisinière",
+          "Il a encore faim",
+          "Il veut dormir",
+          "Il sort"
+        ]
+      },
+      {
+        "id": "ha-k6a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beans\" in Hausa?",
+        "questionFr": "Comment dit-on « Haricots » en haoussa ?",
+        "correctAnswer": "Wake",
+        "options": [
+          "Tuwo",
+          "Miyan kuka",
+          "Wake",
+          "Ƙosai"
+        ],
+        "explain": "\"Wake\" = Beans.",
+        "explainFr": "« Wake » = Haricots."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6a-7",
+    "stageId": "hausa-stage-6",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Jarrabawar girki: the cook's test",
+    "titleFr": "Jarrabawar girki : l'épreuve du cuisinier",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Jarrabawa ce! Sa gishiri cikin miya.\"",
+        "questionFr": "Fais ce que dit Amina : « Jarrabawa ce! Sa gishiri cikin miya. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the soup",
+          "Put the salt on the table",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans la soupe",
+          "Mets le sel sur la table",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "The cook's test: salt into the soup.",
+        "explainFr": "L'épreuve du cuisinier : le sel dans la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Jarrabawa ce! Sa gishiri cikin miya.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Hausa?",
+        "questionFr": "Comment dit-on « Sel » en haoussa ?",
+        "correctAnswer": "Gishiri",
+        "options": [
+          "Juya",
+          "Barkono",
+          "Gishiri",
+          "Dafa abinci"
+        ],
+        "explain": "\"Gishiri\" = Salt.",
+        "explainFr": "« Gishiri » = Sel."
+      },
+      {
+        "id": "ha-k6a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm hungry\" in Hausa?",
+        "questionFr": "Comment dit-on « J'ai faim » en haoussa ?",
+        "correctAnswer": "Ina jin yunwa",
+        "options": [
+          "Na gaji",
+          "Ina farin ciki",
+          "Na ƙoshi",
+          "Ina jin yunwa"
+        ],
+        "explain": "\"Ina jin yunwa\" = I am feeling hunger.",
+        "explainFr": "« Ina jin yunwa » = je sens la faim."
+      },
+      {
+        "id": "ha-k6a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm full\" in Hausa?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en haoussa ?",
+        "correctAnswer": "Na ƙoshi",
+        "options": [
+          "Na ƙoshi",
+          "Ina jin ƙishirwa",
+          "Ina jin yunwa",
+          "Ina jin barci"
+        ],
+        "explain": "\"Na ƙoshi\" = I'm full.",
+        "explainFr": "« Na ƙoshi » = J'ai assez mangé."
+      },
+      {
+        "id": "ha-k6a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Miya\" mean?",
+        "questionFr": "Que veut dire « Miya » ?",
+        "correctAnswer": "Soup, stew",
+        "options": [
+          "Fire",
+          "Cooking pot",
+          "Cook (food)",
+          "Soup, stew"
+        ],
+        "correctAnswerFr": "Sauce, ragoût",
+        "optionsFr": [
+          "Feu",
+          "Marmite",
+          "Cuisiner",
+          "Sauce, ragoût"
+        ],
+        "explain": "\"Miya\" = Soup, stew.",
+        "explainFr": "« Miya » = Sauce, ragoût."
+      },
+      {
+        "id": "ha-k6a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Barkono\" mean?",
+        "questionFr": "Que veut dire « Barkono » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Salt",
+          "Cook (food)",
+          "Stir",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Sel",
+          "Cuisiner",
+          "Remuer",
+          "Piment"
+        ],
+        "explain": "\"Barkono\" = Pepper.",
+        "explainFr": "« Barkono » = Piment."
+      },
+      {
+        "id": "ha-k6a7-m6",
+        "type": "multiple-choice",
+        "question": "Amina asks: \"Mu shida ne. Kawo faranti shida.\" Give the right number.",
+        "questionFr": "Amina demande : « Mu shida ne. Kawo faranti shida. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Mu shida ne. Kawo faranti shida.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ha-k6a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Millet pap\" in Hausa?",
+        "questionFr": "Comment dit-on « Bouillie de mil » en haoussa ?",
+        "correctAnswer": "Koko",
+        "options": [
+          "Abincin rana",
+          "Sha",
+          "Koko",
+          "Ci"
+        ],
+        "explain": "\"Koko\" = Millet pap.",
+        "explainFr": "« Koko » = Bouillie de mil."
+      },
+      {
+        "id": "ha-k6a7-m8",
+        "type": "multiple-choice",
+        "question": "Koko and ƙosai in the morning. Which meal is it?",
+        "questionFr": "Koko et ƙosai le matin. Quel repas est-ce ?",
+        "correctAnswer": "Karin kumallo",
+        "options": [
+          "Karin kumallo",
+          "Abincin rana",
+          "Abincin dare",
+          "Babu"
+        ]
+      },
+      {
+        "id": "ha-k6a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beans\" in Hausa?",
+        "questionFr": "Comment dit-on « Haricots » en haoussa ?",
+        "correctAnswer": "Wake",
+        "options": [
+          "Tuwo",
+          "Miyan kuka",
+          "Wake",
+          "Ƙosai"
+        ],
+        "explain": "\"Wake\" = Beans.",
+        "explainFr": "« Wake » = Haricots."
+      },
+      {
+        "id": "ha-k6a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Wuta\" mean?",
+        "questionFr": "Que veut dire « Wuta » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Pepper",
+          "Fire",
+          "Cooking pot",
+          "Stir"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Piment",
+          "Feu",
+          "Marmite",
+          "Remuer"
+        ],
+        "explain": "\"Wuta\" = Fire.",
+        "explainFr": "« Wuta » = Feu."
+      },
+      {
+        "id": "ha-k6a7-m11",
+        "type": "multiple-choice",
+        "question": "Ƙosai is made from...",
+        "questionFr": "Le ƙosai est fait de...",
+        "correctAnswer": "Wake",
+        "options": [
+          "Wake",
+          "Doya",
+          "Shinkafa",
+          "Ƙwai"
+        ],
+        "explain": "Ƙosai = ground beans fried into puffs, often eaten in the morning with koko (millet pap).",
+        "explainFr": "Ƙosai = haricots moulus frits, souvent le matin avec le koko (bouillie de mil)."
+      },
+      {
+        "id": "ha-k6a7-m12",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Hausa",
+        "questionFr": "Écris « Petit-déjeuner » en haoussa",
+        "correctAnswer": "Karin kumallo",
+        "explain": "\"Karin kumallo\" = breaking the morning hunger.",
+        "explainFr": "« Karin kumallo » = casser la faim du matin."
+      },
+      {
+        "id": "ha-k6a7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Na gaji\" mean?",
+        "questionFr": "Que veut dire « Na gaji » ?",
+        "correctAnswer": "I'm tired",
+        "options": [
+          "I'm tired",
+          "I'm hungry",
+          "I'm full",
+          "I'm thirsty"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Je suis fatigué",
+          "J'ai faim",
+          "J'ai assez mangé",
+          "J'ai soif"
+        ],
+        "explain": "\"Na gaji\" = I'm tired.",
+        "explainFr": "« Na gaji » = Je suis fatigué."
+      },
+      {
+        "id": "ha-k6a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Miyan kuka\" mean?",
+        "questionFr": "Que veut dire « Miyan kuka » ?",
+        "correctAnswer": "Baobab-leaf soup",
+        "options": [
+          "Baobab-leaf soup",
+          "Beans",
+          "Soft swallow (tuwo)",
+          "Rice cakes"
+        ],
+        "correctAnswerFr": "Sauce aux feuilles de baobab",
+        "optionsFr": [
+          "Sauce aux feuilles de baobab",
+          "Haricots",
+          "Pâte (tuwo)",
+          "Galettes de riz"
+        ],
+        "explain": "\"Miyan kuka\" = Baobab-leaf soup.",
+        "explainFr": "« Miyan kuka » = Sauce aux feuilles de baobab."
+      },
+      {
+        "id": "ha-k6a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Tuwo\" mean?",
+        "questionFr": "Que veut dire « Tuwo » ?",
+        "correctAnswer": "Soft swallow (tuwo)",
+        "options": [
+          "Baobab-leaf soup",
+          "Spiced grilled meat",
+          "Soft swallow (tuwo)",
+          "Rice cakes"
+        ],
+        "correctAnswerFr": "Pâte (tuwo)",
+        "optionsFr": [
+          "Sauce aux feuilles de baobab",
+          "Brochettes épicées",
+          "Pâte (tuwo)",
+          "Galettes de riz"
+        ],
+        "explain": "\"Tuwo\" = Soft swallow (tuwo).",
+        "explainFr": "« Tuwo » = Pâte (tuwo)."
+      },
+      {
+        "id": "ha-k6a7-m16",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa barkono da gishiri cikin miya. Barkono da farko.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa barkono da gishiri cikin miya. Barkono da farko. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "\"Da farko\" = first: the pepper first.",
+        "explainFr": "« Da farko » = d'abord : le piment d'abord.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sa barkono da gishiri cikin miya. Barkono da farko.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Hausa?",
+        "questionFr": "Comment dit-on « Déjeuner » en haoussa ?",
+        "correctAnswer": "Abincin rana",
+        "options": [
+          "Abincin dare",
+          "Karin kumallo",
+          "Sha",
+          "Abincin rana"
+        ],
+        "explain": "\"Abincin rana\" = Lunch.",
+        "explainFr": "« Abincin rana » = Déjeuner."
+      },
+      {
+        "id": "ha-k6a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Ina jin yunwa\" mean?",
+        "questionFr": "Que veut dire « Ina jin yunwa » ?",
+        "correctAnswer": "I'm hungry",
+        "options": [
+          "I'm hungry",
+          "I'm tired",
+          "I'm sleepy",
+          "I'm happy"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "J'ai faim",
+          "Je suis fatigué",
+          "J'ai sommeil",
+          "Je suis content"
+        ],
+        "explain": "\"Ina jin yunwa\" = I am feeling hunger.",
+        "explainFr": "« Ina jin yunwa » = je sens la faim."
+      },
+      {
+        "id": "ha-k6a7-q20",
+        "type": "multiple-choice",
+        "question": "Inna tastes it: \"Kai mai girki ne!\" What are you?",
+        "questionFr": "Inna goûte : « Kai mai girki ne ! » Que es-tu ?",
+        "correctAnswer": "A cook",
+        "options": [
+          "A cook",
+          "A trader",
+          "A teacher",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un cuisinier",
+        "optionsFr": [
+          "Un cuisinier",
+          "Un commerçant",
+          "Un enseignant",
+          "Un tambourineur"
+        ],
+        "explain": "\"Mai girki\" = a cook (girki = cooking): your title for this stage!",
+        "explainFr": "« Mai girki » = un cuisinier (girki = la cuisine) : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Kai mai girki ne!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-k6b-1",
+    "stageId": "hausa-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Farka: the morning",
+    "titleFr": "Farka : le matin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6b1-q1",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Gari ya waye\" = the day has dawned. Open the door.",
+        "explainFr": "« Gari ya waye » = le jour s'est levé. Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ka farka! Gari ya waye. Buɗe ƙofa."
+        }
+      },
+      {
+        "id": "ha-k6b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Farka\" mean?",
+        "questionFr": "Que veut dire « Farka » ?",
+        "correctAnswer": "Wake up",
+        "options": [
+          "Brush your teeth",
+          "Bathe",
+          "Wake up",
+          "Morning"
+        ],
+        "correctAnswerFr": "Se réveiller",
+        "optionsFr": [
+          "Se brosser les dents",
+          "Se laver",
+          "Se réveiller",
+          "Matin"
+        ],
+        "explain": "\"Farka\" = Wake up.",
+        "explainFr": "« Farka » = Se réveiller."
+      },
+      {
+        "id": "ha-k6b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tashi\" mean?",
+        "questionFr": "Que veut dire « Tashi » ?",
+        "correctAnswer": "Get up",
+        "options": [
+          "Bathe",
+          "Morning",
+          "Get up",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Se lever",
+        "optionsFr": [
+          "Se laver",
+          "Matin",
+          "Se lever",
+          "Se brosser les dents"
+        ],
+        "explain": "\"Tashi\" = Get up.",
+        "explainFr": "« Tashi » = Se lever."
+      },
+      {
+        "id": "ha-k6b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Yi wanka\" mean?",
+        "questionFr": "Que veut dire « Yi wanka » ?",
+        "correctAnswer": "Bathe",
+        "options": [
+          "Get up",
+          "Wake up",
+          "Bathe",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Se laver",
+        "optionsFr": [
+          "Se lever",
+          "Se réveiller",
+          "Se laver",
+          "Se brosser les dents"
+        ],
+        "explain": "\"Yi wanka\" = Bathe.",
+        "explainFr": "« Yi wanka » = Se laver."
+      },
+      {
+        "id": "ha-k6b1-q5",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "The sun is out: put out the lantern.",
+        "explainFr": "Le soleil est levé : éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Rana ta fito. Kashe fitila."
+        }
+      },
+      {
+        "id": "ha-k6b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Goge haƙora\" mean?",
+        "questionFr": "Que veut dire « Goge haƙora » ?",
+        "correctAnswer": "Brush your teeth",
+        "options": [
+          "Bathe",
+          "Get up",
+          "Brush your teeth",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Se brosser les dents",
+        "optionsFr": [
+          "Se laver",
+          "Se lever",
+          "Se brosser les dents",
+          "Se réveiller"
+        ],
+        "explain": "\"Goge haƙora\" = Brush your teeth.",
+        "explainFr": "« Goge haƙora » = Se brosser les dents."
+      },
+      {
+        "id": "ha-k6b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Sa tufafi\" mean?",
+        "questionFr": "Que veut dire « Sa tufafi » ?",
+        "correctAnswer": "Get dressed",
+        "options": [
+          "Brush your teeth",
+          "Wake up",
+          "Get dressed",
+          "Morning"
+        ],
+        "correctAnswerFr": "S'habiller",
+        "optionsFr": [
+          "Se brosser les dents",
+          "Se réveiller",
+          "S'habiller",
+          "Matin"
+        ],
+        "explain": "\"Sa tufafi\" = put on clothes.",
+        "explainFr": "« Sa tufafi » = mettre ses vêtements."
+      },
+      {
+        "id": "ha-k6b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Safe\" mean?",
+        "questionFr": "Que veut dire « Safe » ?",
+        "correctAnswer": "Morning",
+        "options": [
+          "Brush your teeth",
+          "Morning",
+          "Get dressed",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Matin",
+        "optionsFr": [
+          "Se brosser les dents",
+          "Matin",
+          "S'habiller",
+          "Se réveiller"
+        ],
+        "explain": "\"Safe\" = Morning.",
+        "explainFr": "« Safe » = Matin."
+      },
+      {
+        "id": "ha-k6b1-q9",
+        "type": "multiple-choice",
+        "question": "Amina: \"Je ka goge haƙoranka, ka yi wanka.\" What two things?",
+        "questionFr": "Amina : « Je ka goge haƙoranka, ka yi wanka. » Quelles deux choses ?",
+        "correctAnswer": "Brush your teeth and bathe",
+        "options": [
+          "Brush your teeth and bathe",
+          "Eat and sleep",
+          "Read and write",
+          "Cook and sell"
+        ],
+        "correctAnswerFr": "Brosse-toi les dents et lave-toi",
+        "optionsFr": [
+          "Brosse-toi les dents et lave-toi",
+          "Mange et dors",
+          "Lis et écris",
+          "Cuisine et vends"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Je ka goge haƙoranka, ka yi wanka."
+        }
+      },
+      {
+        "id": "ha-k6b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get up\" in Hausa?",
+        "questionFr": "Comment dit-on « Se lever » en haoussa ?",
+        "correctAnswer": "Tashi",
+        "options": [
+          "Sa tufafi",
+          "Tashi",
+          "Goge haƙora",
+          "Yi wanka"
+        ],
+        "explain": "\"Tashi\" = Get up.",
+        "explainFr": "« Tashi » = Se lever."
+      },
+      {
+        "id": "ha-k6b1-q11",
+        "type": "type-answer",
+        "question": "Type \"Wake up\" in Hausa",
+        "questionFr": "Écris « Se réveiller » en haoussa",
+        "correctAnswer": "Farka",
+        "explain": "\"Farka\" = Wake up.",
+        "explainFr": "« Farka » = Se réveiller."
+      },
+      {
+        "id": "ha-k6b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Brush your teeth\" in Hausa?",
+        "questionFr": "Comment dit-on « Se brosser les dents » en haoussa ?",
+        "correctAnswer": "Goge haƙora",
+        "options": [
+          "Yi wanka",
+          "Safe",
+          "Tashi",
+          "Goge haƙora"
+        ],
+        "explain": "\"Goge haƙora\" = Brush your teeth.",
+        "explainFr": "« Goge haƙora » = Se brosser les dents."
+      },
+      {
+        "id": "ha-k6b1-q13",
+        "type": "multiple-choice",
+        "question": "Then you put on your school clothes. Which words?",
+        "questionFr": "Puis tu mets tes habits d'école. Quels mots ?",
+        "correctAnswer": "Sa tufafi",
+        "options": [
+          "Sa tufafi",
+          "Farka",
+          "Yi barci",
+          "Ci abinci"
+        ]
+      },
+      {
+        "id": "ha-k6b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get dressed\" in Hausa?",
+        "questionFr": "Comment dit-on « S'habiller » en haoussa ?",
+        "correctAnswer": "Sa tufafi",
+        "options": [
+          "Farka",
+          "Safe",
+          "Sa tufafi",
+          "Yi wanka"
+        ],
+        "explain": "\"Sa tufafi\" = put on clothes.",
+        "explainFr": "« Sa tufafi » = mettre ses vêtements."
+      },
+      {
+        "id": "ha-k6b1-q15",
+        "type": "type-answer",
+        "question": "Type \"Bathe\" in Hausa",
+        "questionFr": "Écris « Se laver » en haoussa",
+        "correctAnswer": "Yi wanka",
+        "explain": "\"Yi wanka\" = Bathe.",
+        "explainFr": "« Yi wanka » = Se laver."
+      },
+      {
+        "id": "ha-k6b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Hausa?",
+        "questionFr": "Comment dit-on « Se réveiller » en haoussa ?",
+        "correctAnswer": "Farka",
+        "options": [
+          "Safe",
+          "Yi wanka",
+          "Goge haƙora",
+          "Farka"
+        ],
+        "explain": "\"Farka\" = Wake up.",
+        "explainFr": "« Farka » = Se réveiller."
+      },
+      {
+        "id": "ha-k6b1-q17",
+        "type": "multiple-choice",
+        "question": "What do you say to Inna in the morning? (squat or kneel!)",
+        "questionFr": "Que dis-tu à Inna le matin ? (accroupi ou à genoux !)",
+        "correctAnswer": "Ina kwana, Inna?",
+        "options": [
+          "Ina kwana, Inna?",
+          "Sai da safe, Inna",
+          "Barka da yamma, Inna",
+          "Na ƙoshi, Inna"
+        ]
+      },
+      {
+        "id": "ha-k6b1-q18",
+        "type": "type-answer",
+        "question": "Type \"Get up\" in Hausa",
+        "questionFr": "Écris « Se lever » en haoussa",
+        "correctAnswer": "Tashi",
+        "explain": "\"Tashi\" = Get up.",
+        "explainFr": "« Tashi » = Se lever."
+      },
+      {
+        "id": "ha-k6b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bathe\" in Hausa?",
+        "questionFr": "Comment dit-on « Se laver » en haoussa ?",
+        "correctAnswer": "Yi wanka",
+        "options": [
+          "Yi wanka",
+          "Sa tufafi",
+          "Farka",
+          "Safe"
+        ],
+        "explain": "\"Yi wanka\" = Bathe.",
+        "explainFr": "« Yi wanka » = Se laver."
+      },
+      {
+        "id": "ha-k6b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Morning\" in Hausa?",
+        "questionFr": "Comment dit-on « Matin » en haoussa ?",
+        "correctAnswer": "Safe",
+        "options": [
+          "Tashi",
+          "Safe",
+          "Yi wanka",
+          "Goge haƙora"
+        ],
+        "explain": "\"Safe\" = Morning.",
+        "explainFr": "« Safe » = Matin."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6b-2",
+    "stageId": "hausa-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Aikin gida: chores",
+    "titleFr": "Aikin gida : les tâches",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6b2-q1",
+        "type": "multiple-choice",
+        "question": "Inna gives you a broom: \"Share gida.\" What do you do?",
+        "questionFr": "Inna te donne un balai : « Share gida. » Que fais-tu ?",
+        "correctAnswer": "Sweep the house",
+        "options": [
+          "Sweep the house",
+          "Wash the dishes",
+          "Fetch water",
+          "Cook"
+        ],
+        "correctAnswerFr": "Balayer la maison",
+        "optionsFr": [
+          "Balayer la maison",
+          "Faire la vaisselle",
+          "Puiser de l'eau",
+          "Cuisiner"
+        ]
+      },
+      {
+        "id": "ha-k6b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Share\" mean?",
+        "questionFr": "Que veut dire « Share » ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "Housework, chores",
+          "Wash clothes",
+          "Sweep",
+          "Broom"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Tâches ménagères",
+          "Laver le linge",
+          "Balayer",
+          "Balai"
+        ],
+        "explain": "\"Share\" = Sweep.",
+        "explainFr": "« Share » = Balayer."
+      },
+      {
+        "id": "ha-k6b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Wanke kwanuka\" mean?",
+        "questionFr": "Que veut dire « Wanke kwanuka » ?",
+        "correctAnswer": "Wash the dishes",
+        "options": [
+          "Fetch water",
+          "Housework, chores",
+          "Wash the dishes",
+          "Sweep"
+        ],
+        "correctAnswerFr": "Faire la vaisselle",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Tâches ménagères",
+          "Faire la vaisselle",
+          "Balayer"
+        ],
+        "explain": "\"Wanke kwanuka\" = Wash the dishes.",
+        "explainFr": "« Wanke kwanuka » = Faire la vaisselle."
+      },
+      {
+        "id": "ha-k6b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗebo ruwa\" mean?",
+        "questionFr": "Que veut dire « Ɗebo ruwa » ?",
+        "correctAnswer": "Fetch water",
+        "options": [
+          "Wash clothes",
+          "Fetch water",
+          "Housework, chores",
+          "Broom"
+        ],
+        "correctAnswerFr": "Puiser de l'eau",
+        "optionsFr": [
+          "Laver le linge",
+          "Puiser de l'eau",
+          "Tâches ménagères",
+          "Balai"
+        ],
+        "explain": "\"Ɗebo ruwa\" = Fetch water.",
+        "explainFr": "« Ɗebo ruwa » = Puiser de l'eau."
+      },
+      {
+        "id": "ha-k6b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ɗebo ruwa, don Allah.\"",
+        "questionFr": "Fais ce que demande Amina : « Ɗebo ruwa, don Allah. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "\"Ɗebo ruwa\" = fetch water.",
+        "explainFr": "« Ɗebo ruwa » = puiser de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ɗebo ruwa, don Allah.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k6b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Wanke tufafi\" mean?",
+        "questionFr": "Que veut dire « Wanke tufafi » ?",
+        "correctAnswer": "Wash clothes",
+        "options": [
+          "Fetch water",
+          "Wash the dishes",
+          "Sweep",
+          "Wash clothes"
+        ],
+        "correctAnswerFr": "Laver le linge",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Faire la vaisselle",
+          "Balayer",
+          "Laver le linge"
+        ],
+        "explain": "\"Wanke tufafi\" = Wash clothes.",
+        "explainFr": "« Wanke tufafi » = Laver le linge."
+      },
+      {
+        "id": "ha-k6b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Aikin gida\" mean?",
+        "questionFr": "Que veut dire « Aikin gida » ?",
+        "correctAnswer": "Housework, chores",
+        "options": [
+          "Wash the dishes",
+          "Housework, chores",
+          "Fetch water",
+          "Broom"
+        ],
+        "correctAnswerFr": "Tâches ménagères",
+        "optionsFr": [
+          "Faire la vaisselle",
+          "Tâches ménagères",
+          "Puiser de l'eau",
+          "Balai"
+        ],
+        "explain": "\"Aikin gida\" = Housework, chores.",
+        "explainFr": "« Aikin gida » = Tâches ménagères."
+      },
+      {
+        "id": "ha-k6b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tsintsiya\" mean?",
+        "questionFr": "Que veut dire « Tsintsiya » ?",
+        "correctAnswer": "Broom",
+        "options": [
+          "Wash the dishes",
+          "Broom",
+          "Fetch water",
+          "Wash clothes"
+        ],
+        "correctAnswerFr": "Balai",
+        "optionsFr": [
+          "Faire la vaisselle",
+          "Balai",
+          "Puiser de l'eau",
+          "Laver le linge"
+        ],
+        "explain": "\"Tsintsiya\" = the broom of bound sticks. \"Tsintsiya maɗaurinki ɗaya\" = a broom bound as one: unity!",
+        "explainFr": "« Tsintsiya » = le balai de tiges liées. « Tsintsiya maɗaurinki ɗaya » = un balai lié en un : l'unité !"
+      },
+      {
+        "id": "ha-k6b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Wanke faranti, ka sa su a kan tebur.\"",
+        "questionFr": "Fais ce que dit Amina : « Wanke faranti, ka sa su a kan tebur. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Washed plates back on the table.",
+        "explainFr": "Les assiettes lavées sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wanke faranti, ka sa su a kan tebur.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash clothes\" in Hausa?",
+        "questionFr": "Comment dit-on « Laver le linge » en haoussa ?",
+        "correctAnswer": "Wanke tufafi",
+        "options": [
+          "Aikin gida",
+          "Ɗebo ruwa",
+          "Wanke tufafi",
+          "Wanke kwanuka"
+        ],
+        "explain": "\"Wanke tufafi\" = Wash clothes.",
+        "explainFr": "« Wanke tufafi » = Laver le linge."
+      },
+      {
+        "id": "ha-k6b2-q11",
+        "type": "type-answer",
+        "question": "Type \"Wash the dishes\" in Hausa",
+        "questionFr": "Écris « Faire la vaisselle » en haoussa",
+        "correctAnswer": "Wanke kwanuka",
+        "explain": "\"Wanke kwanuka\" = Wash the dishes.",
+        "explainFr": "« Wanke kwanuka » = Faire la vaisselle."
+      },
+      {
+        "id": "ha-k6b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Fetch water\" in Hausa",
+        "questionFr": "Écris « Puiser de l'eau » en haoussa",
+        "correctAnswer": "Ɗebo ruwa",
+        "explain": "\"Ɗebo ruwa\" = Fetch water.",
+        "explainFr": "« Ɗebo ruwa » = Puiser de l'eau."
+      },
+      {
+        "id": "ha-k6b2-q13",
+        "type": "multiple-choice",
+        "question": "Musa is washing his school shirt. Which chore?",
+        "questionFr": "Musa lave sa chemise d'école. Quelle tâche ?",
+        "correctAnswer": "Wanke tufafi",
+        "options": [
+          "Wanke tufafi",
+          "Share",
+          "Ɗebo ruwa",
+          "Dafa abinci"
+        ]
+      },
+      {
+        "id": "ha-k6b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fetch water\" in Hausa?",
+        "questionFr": "Comment dit-on « Puiser de l'eau » en haoussa ?",
+        "correctAnswer": "Ɗebo ruwa",
+        "options": [
+          "Share",
+          "Wanke tufafi",
+          "Wanke kwanuka",
+          "Ɗebo ruwa"
+        ],
+        "explain": "\"Ɗebo ruwa\" = Fetch water.",
+        "explainFr": "« Ɗebo ruwa » = Puiser de l'eau."
+      },
+      {
+        "id": "ha-k6b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Broom\" in Hausa?",
+        "questionFr": "Comment dit-on « Balai » en haoussa ?",
+        "correctAnswer": "Tsintsiya",
+        "options": [
+          "Aikin gida",
+          "Wanke tufafi",
+          "Tsintsiya",
+          "Wanke kwanuka"
+        ],
+        "explain": "\"Tsintsiya\" = the broom of bound sticks. \"Tsintsiya maɗaurinki ɗaya\" = a broom bound as one: unity!",
+        "explainFr": "« Tsintsiya » = le balai de tiges liées. « Tsintsiya maɗaurinki ɗaya » = un balai lié en un : l'unité !"
+      },
+      {
+        "id": "ha-k6b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Housework, chores\" in Hausa?",
+        "questionFr": "Comment dit-on « Tâches ménagères » en haoussa ?",
+        "correctAnswer": "Aikin gida",
+        "options": [
+          "Share",
+          "Ɗebo ruwa",
+          "Aikin gida",
+          "Tsintsiya"
+        ],
+        "explain": "\"Aikin gida\" = Housework, chores.",
+        "explainFr": "« Aikin gida » = Tâches ménagères."
+      },
+      {
+        "id": "ha-k6b2-q17",
+        "type": "multiple-choice",
+        "question": "Inna: \"Sannu da aiki!\" after your chores. You answer:",
+        "questionFr": "Inna : « Sannu da aiki ! » après tes tâches. Tu réponds :",
+        "correctAnswer": "Yauwa, na gode",
+        "options": [
+          "Yauwa, na gode",
+          "Ban gane ba",
+          "Ya ƙare",
+          "Ina so"
+        ]
+      },
+      {
+        "id": "ha-k6b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash the dishes\" in Hausa?",
+        "questionFr": "Comment dit-on « Faire la vaisselle » en haoussa ?",
+        "correctAnswer": "Wanke kwanuka",
+        "options": [
+          "Tsintsiya",
+          "Share",
+          "Wanke tufafi",
+          "Wanke kwanuka"
+        ],
+        "explain": "\"Wanke kwanuka\" = Wash the dishes.",
+        "explainFr": "« Wanke kwanuka » = Faire la vaisselle."
+      },
+      {
+        "id": "ha-k6b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sweep\" in Hausa?",
+        "questionFr": "Comment dit-on « Balayer » en haoussa ?",
+        "correctAnswer": "Share",
+        "options": [
+          "Aikin gida",
+          "Share",
+          "Wanke tufafi",
+          "Wanke kwanuka"
+        ],
+        "explain": "\"Share\" = Sweep.",
+        "explainFr": "« Share » = Balayer."
+      },
+      {
+        "id": "ha-k6b2-q20",
+        "type": "type-answer",
+        "question": "Type \"Sweep\" in Hausa",
+        "questionFr": "Écris « Balayer » en haoussa",
+        "correctAnswer": "Share",
+        "explain": "\"Share\" = Sweep.",
+        "explainFr": "« Share » = Balayer."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6b-3",
+    "stageId": "hausa-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ka ci abinci? Have you eaten?",
+    "titleFr": "Ka ci abinci ? As-tu mangé ?",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6b3-q1",
+        "type": "multiple-choice",
+        "question": "Inna asks Musa a question when he comes home. What is she asking?",
+        "questionFr": "Inna pose une question à Musa quand il rentre. Que demande-t-elle ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Have you eaten?",
+          "Where were you?",
+          "Are you tired?",
+          "Who is it?"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "As-tu mangé ?",
+          "Où étais-tu ?",
+          "Es-tu fatigué ?",
+          "Qui est-ce ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Musa, ka ci abinci?"
+        }
+      },
+      {
+        "id": "ha-k6b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ka ci abinci?\" mean?",
+        "questionFr": "Que veut dire « Ka ci abinci? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Yet",
+          "Have you eaten?",
+          "I haven't eaten yet",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "Encore",
+          "As-tu mangé ?",
+          "Je n'ai pas encore mangé",
+          "J'ai mangé"
+        ],
+        "explain": "\"Ka ci abinci?\" (to a girl: \"Kin ci abinci?\") is how people show they care.",
+        "explainFr": "« Ka ci abinci ? » (à une fille : « Kin ci abinci ? ») montre qu'on tient à quelqu'un."
+      },
+      {
+        "id": "ha-k6b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Na ci\" mean?",
+        "questionFr": "Que veut dire « Na ci » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "Yet",
+          "I have eaten",
+          "I haven't eaten yet",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "Encore",
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Na ci\" = I have eaten.",
+        "explainFr": "« Na ci » = J'ai mangé."
+      },
+      {
+        "id": "ha-k6b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ban ci ba tukuna\" mean?",
+        "questionFr": "Que veut dire « Ban ci ba tukuna » ?",
+        "correctAnswer": "I haven't eaten yet",
+        "options": [
+          "I haven't eaten yet",
+          "A moment ago",
+          "Now",
+          "Yet"
+        ],
+        "correctAnswerFr": "Je n'ai pas encore mangé",
+        "optionsFr": [
+          "Je n'ai pas encore mangé",
+          "Tout à l'heure",
+          "Maintenant",
+          "Encore"
+        ],
+        "explain": "\"Ban ci ba tukuna\" = I haven't eaten yet.",
+        "explainFr": "« Ban ci ba tukuna » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "ha-k6b3-q5",
+        "type": "multiple-choice",
+        "question": "He hasn't eaten yet. What does he say?",
+        "questionFr": "Il n'a pas encore mangé. Que dit-il ?",
+        "correctAnswer": "Ban ci ba tukuna, Inna",
+        "options": [
+          "Ban ci ba tukuna, Inna",
+          "Na ci, Inna",
+          "Na ƙoshi, Inna",
+          "Babu, Inna"
+        ]
+      },
+      {
+        "id": "ha-k6b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Tukuna\" mean?",
+        "questionFr": "Que veut dire « Tukuna » ?",
+        "correctAnswer": "Yet",
+        "options": [
+          "Now",
+          "I haven't eaten yet",
+          "Yet",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Maintenant",
+          "Je n'ai pas encore mangé",
+          "Encore",
+          "J'ai mangé"
+        ],
+        "explain": "\"Tukuna\" = Yet.",
+        "explainFr": "« Tukuna » = Encore."
+      },
+      {
+        "id": "ha-k6b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yanzu\" mean?",
+        "questionFr": "Que veut dire « Yanzu » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "Have you eaten?",
+          "Now",
+          "I haven't eaten yet",
+          "Yet"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "As-tu mangé ?",
+          "Maintenant",
+          "Je n'ai pas encore mangé",
+          "Encore"
+        ],
+        "explain": "\"Yanzu\" = Now.",
+        "explainFr": "« Yanzu » = Maintenant."
+      },
+      {
+        "id": "ha-k6b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗazu\" mean?",
+        "questionFr": "Que veut dire « Ɗazu » ?",
+        "correctAnswer": "A moment ago",
+        "options": [
+          "Yet",
+          "I have eaten",
+          "A moment ago",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "Tout à l'heure",
+        "optionsFr": [
+          "Encore",
+          "J'ai mangé",
+          "Tout à l'heure",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Ɗazu\" = A moment ago.",
+        "explainFr": "« Ɗazu » = Tout à l'heure."
+      },
+      {
+        "id": "ha-k6b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Zo ka ci abinci yanzu.\"",
+        "questionFr": "Fais ce que demande Amina : « Zo ka ci abinci yanzu. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Yanzu\" = now. Come and eat.",
+        "explainFr": "« Yanzu » = maintenant. Viens manger.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Zo ka ci abinci yanzu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k6b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I haven't eaten yet\" in Hausa?",
+        "questionFr": "Comment dit-on « Je n'ai pas encore mangé » en haoussa ?",
+        "correctAnswer": "Ban ci ba tukuna",
+        "options": [
+          "Ka ci abinci?",
+          "Ɗazu",
+          "Ban ci ba tukuna",
+          "Na ci"
+        ],
+        "explain": "\"Ban ci ba tukuna\" = I haven't eaten yet.",
+        "explainFr": "« Ban ci ba tukuna » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "ha-k6b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yet\" in Hausa?",
+        "questionFr": "Comment dit-on « Encore » en haoussa ?",
+        "correctAnswer": "Tukuna",
+        "options": [
+          "Tukuna",
+          "Yanzu",
+          "Na ci",
+          "Ɗazu"
+        ],
+        "explain": "\"Tukuna\" = Yet.",
+        "explainFr": "« Tukuna » = Encore."
+      },
+      {
+        "id": "ha-k6b3-q12",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Hausa",
+        "questionFr": "Écris « As-tu mangé ? » en haoussa",
+        "correctAnswer": "Ka ci abinci",
+        "explain": "\"Ka ci abinci?\" (to a girl: \"Kin ci abinci?\") is how people show they care.",
+        "explainFr": "« Ka ci abinci ? » (à une fille : « Kin ci abinci ? ») montre qu'on tient à quelqu'un."
+      },
+      {
+        "id": "ha-k6b3-q13",
+        "type": "multiple-choice",
+        "question": "Amina ate at school ɗazu. What does she answer?",
+        "questionFr": "Amina a mangé à l'école tout à l'heure. Que répond-elle ?",
+        "correctAnswer": "Na ci ɗazu, Inna",
+        "options": [
+          "Na ci ɗazu, Inna",
+          "Ban ci ba tukuna",
+          "Ina jin yunwa",
+          "Ba ni da kuɗi"
+        ]
+      },
+      {
+        "id": "ha-k6b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Hausa?",
+        "questionFr": "Comment dit-on « J'ai mangé » en haoussa ?",
+        "correctAnswer": "Na ci",
+        "options": [
+          "Ban ci ba tukuna",
+          "Na ci",
+          "Ka ci abinci?",
+          "Yanzu"
+        ],
+        "explain": "\"Na ci\" = I have eaten.",
+        "explainFr": "« Na ci » = J'ai mangé."
+      },
+      {
+        "id": "ha-k6b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Now\" in Hausa?",
+        "questionFr": "Comment dit-on « Maintenant » en haoussa ?",
+        "correctAnswer": "Yanzu",
+        "options": [
+          "Yanzu",
+          "Na ci",
+          "Ban ci ba tukuna",
+          "Ɗazu"
+        ],
+        "explain": "\"Yanzu\" = Now.",
+        "explainFr": "« Yanzu » = Maintenant."
+      },
+      {
+        "id": "ha-k6b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"A moment ago\" in Hausa?",
+        "questionFr": "Comment dit-on « Tout à l'heure » en haoussa ?",
+        "correctAnswer": "Ɗazu",
+        "options": [
+          "Na ci",
+          "Ɗazu",
+          "Ban ci ba tukuna",
+          "Tukuna"
+        ],
+        "explain": "\"Ɗazu\" = A moment ago.",
+        "explainFr": "« Ɗazu » = Tout à l'heure."
+      },
+      {
+        "id": "ha-k6b3-q17",
+        "type": "multiple-choice",
+        "question": "Amina asks: \"Mu huɗu ba mu ci ba tukuna. Kawo faranti huɗu.\" Give the right number.",
+        "questionFr": "Amina demande : « Mu huɗu ba mu ci ba tukuna. Kawo faranti huɗu. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "Four of us haven't eaten: four plates.",
+        "explainFr": "Quatre n'ont pas mangé : quatre assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Mu huɗu ba mu ci ba tukuna. Kawo faranti huɗu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ha-k6b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Hausa?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en haoussa ?",
+        "correctAnswer": "Ka ci abinci?",
+        "options": [
+          "Yanzu",
+          "Ɗazu",
+          "Ka ci abinci?",
+          "Na ci"
+        ],
+        "explain": "\"Ka ci abinci?\" (to a girl: \"Kin ci abinci?\") is how people show they care.",
+        "explainFr": "« Ka ci abinci ? » (à une fille : « Kin ci abinci ? ») montre qu'on tient à quelqu'un."
+      },
+      {
+        "id": "ha-k6b3-q19",
+        "type": "type-answer",
+        "question": "Type \"Yet\" in Hausa",
+        "questionFr": "Écris « Encore » en haoussa",
+        "correctAnswer": "Tukuna",
+        "explain": "\"Tukuna\" = Yet.",
+        "explainFr": "« Tukuna » = Encore."
+      },
+      {
+        "id": "ha-k6b3-q20",
+        "type": "type-answer",
+        "question": "Type \"I have eaten\" in Hausa",
+        "questionFr": "Écris « J'ai mangé » en haoussa",
+        "correctAnswer": "Na ci",
+        "explain": "\"Na ci\" = I have eaten.",
+        "explainFr": "« Na ci » = J'ai mangé."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6b-4",
+    "stageId": "hausa-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Sai da safe: bedtime",
+    "titleFr": "Sai da safe : l'heure du coucher",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6b4-q1",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night has come: close the door.",
+        "explainFr": "La nuit est tombée : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Dare ya yi. Rufe ƙofa."
+        }
+      },
+      {
+        "id": "ha-k6b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Barci\" mean?",
+        "questionFr": "Que veut dire « Barci » ?",
+        "correctAnswer": "Sleep",
+        "options": [
+          "May God take us (to morning)",
+          "Good night (until morning)",
+          "Night",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Que Dieu nous y mène",
+          "Bonne nuit (à demain)",
+          "Nuit",
+          "Dormir"
+        ],
+        "explain": "\"Barci\" = Sleep.",
+        "explainFr": "« Barci » = Dormir."
+      },
+      {
+        "id": "ha-k6b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sai da safe\" mean?",
+        "questionFr": "Que veut dire « Sai da safe » ?",
+        "correctAnswer": "Good night (until morning)",
+        "options": [
+          "Night",
+          "May God take us (to morning)",
+          "Bed",
+          "Good night (until morning)"
+        ],
+        "correctAnswerFr": "Bonne nuit (à demain)",
+        "optionsFr": [
+          "Nuit",
+          "Que Dieu nous y mène",
+          "Lit",
+          "Bonne nuit (à demain)"
+        ],
+        "explain": "\"Sai da safe\" = until the morning.",
+        "explainFr": "« Sai da safe » = jusqu'au matin."
+      },
+      {
+        "id": "ha-k6b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Allah ya kai mu\" mean?",
+        "questionFr": "Que veut dire « Allah ya kai mu » ?",
+        "correctAnswer": "May God take us (to morning)",
+        "options": [
+          "Sleep",
+          "Night",
+          "May God take us (to morning)",
+          "Good night (until morning)"
+        ],
+        "correctAnswerFr": "Que Dieu nous y mène",
+        "optionsFr": [
+          "Dormir",
+          "Nuit",
+          "Que Dieu nous y mène",
+          "Bonne nuit (à demain)"
+        ],
+        "explain": "\"Allah ya kai mu\" = May God take us (to morning).",
+        "explainFr": "« Allah ya kai mu » = Que Dieu nous y mène."
+      },
+      {
+        "id": "ha-k6b4-q5",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Lokacin barci\" = time for sleep. Put out the lantern.",
+        "explainFr": "« Lokacin barci » = l'heure de dormir. Éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Lokacin barci ya yi. Kashe fitila."
+        }
+      },
+      {
+        "id": "ha-k6b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gado\" mean?",
+        "questionFr": "Que veut dire « Gado » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Night",
+          "Bed",
+          "Good night (until morning)",
+          "Dream"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Nuit",
+          "Lit",
+          "Bonne nuit (à demain)",
+          "Rêve"
+        ],
+        "explain": "\"Gado\" = Bed.",
+        "explainFr": "« Gado » = Lit."
+      },
+      {
+        "id": "ha-k6b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Dare\" mean?",
+        "questionFr": "Que veut dire « Dare » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "Good night (until morning)",
+          "Sleep",
+          "May God take us (to morning)",
+          "Night"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Bonne nuit (à demain)",
+          "Dormir",
+          "Que Dieu nous y mène",
+          "Nuit"
+        ],
+        "explain": "\"Dare\" = Night.",
+        "explainFr": "« Dare » = Nuit."
+      },
+      {
+        "id": "ha-k6b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mafarki\" mean?",
+        "questionFr": "Que veut dire « Mafarki » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Bed",
+          "Dream",
+          "Sleep",
+          "May God take us (to morning)"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Lit",
+          "Rêve",
+          "Dormir",
+          "Que Dieu nous y mène"
+        ],
+        "explain": "\"Mafarki\" = Dream.",
+        "explainFr": "« Mafarki » = Rêve."
+      },
+      {
+        "id": "ha-k6b4-q9",
+        "type": "multiple-choice",
+        "question": "Inna says good night. What does she say?",
+        "questionFr": "Inna dit bonne nuit. Que dit-elle ?",
+        "correctAnswer": "Sai da safe",
+        "options": [
+          "Sai da safe",
+          "Ina kwana",
+          "Yaya ciniki",
+          "A sauka lafiya"
+        ],
+        "explain": "The answer: \"Allah ya kai mu\" (may God take us to the morning).",
+        "explainFr": "La réponse : « Allah ya kai mu » (que Dieu nous mène au matin).",
+        "talk": {
+          "who": "ada",
+          "line": "Sai da safe!",
+          "reply": "Allah ya kai mu!"
+        }
+      },
+      {
+        "id": "ha-k6b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"May God take us (to morning)\" in Hausa?",
+        "questionFr": "Comment dit-on « Que Dieu nous y mène » en haoussa ?",
+        "correctAnswer": "Allah ya kai mu",
+        "options": [
+          "Allah ya kai mu",
+          "Mafarki",
+          "Gado",
+          "Barci"
+        ],
+        "explain": "\"Allah ya kai mu\" = May God take us (to morning).",
+        "explainFr": "« Allah ya kai mu » = Que Dieu nous y mène."
+      },
+      {
+        "id": "ha-k6b4-q11",
+        "type": "type-answer",
+        "question": "Type \"Sleep\" in Hausa",
+        "questionFr": "Écris « Dormir » en haoussa",
+        "correctAnswer": "Barci",
+        "explain": "\"Barci\" = Sleep.",
+        "explainFr": "« Barci » = Dormir."
+      },
+      {
+        "id": "ha-k6b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dream\" in Hausa?",
+        "questionFr": "Comment dit-on « Rêve » en haoussa ?",
+        "correctAnswer": "Mafarki",
+        "options": [
+          "Dare",
+          "Sai da safe",
+          "Mafarki",
+          "Gado"
+        ],
+        "explain": "\"Mafarki\" = Dream.",
+        "explainFr": "« Mafarki » = Rêve."
+      },
+      {
+        "id": "ha-k6b4-q13",
+        "type": "multiple-choice",
+        "question": "Musa wakes up laughing: \"Na yi mafarki!\" What happened?",
+        "questionFr": "Musa se réveille en riant : « Na yi mafarki ! » Que s'est-il passé ?",
+        "correctAnswer": "He had a dream",
+        "options": [
+          "He had a dream",
+          "He fell",
+          "He is hungry",
+          "He lost his cap"
+        ],
+        "correctAnswerFr": "Il a fait un rêve",
+        "optionsFr": [
+          "Il a fait un rêve",
+          "Il est tombé",
+          "Il a faim",
+          "Il a perdu son bonnet"
+        ]
+      },
+      {
+        "id": "ha-k6b4-q14",
+        "type": "type-answer",
+        "question": "Type \"Bed\" in Hausa",
+        "questionFr": "Écris « Lit » en haoussa",
+        "correctAnswer": "Gado",
+        "explain": "\"Gado\" = Bed.",
+        "explainFr": "« Gado » = Lit."
+      },
+      {
+        "id": "ha-k6b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep\" in Hausa?",
+        "questionFr": "Comment dit-on « Dormir » en haoussa ?",
+        "correctAnswer": "Barci",
+        "options": [
+          "Allah ya kai mu",
+          "Sai da safe",
+          "Gado",
+          "Barci"
+        ],
+        "explain": "\"Barci\" = Sleep.",
+        "explainFr": "« Barci » = Dormir."
+      },
+      {
+        "id": "ha-k6b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Good night (until morning)\" in Hausa",
+        "questionFr": "Écris « Bonne nuit (à demain) » en haoussa",
+        "correctAnswer": "Sai da safe",
+        "explain": "\"Sai da safe\" = until the morning.",
+        "explainFr": "« Sai da safe » = jusqu'au matin."
+      },
+      {
+        "id": "ha-k6b4-q17",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "\"Duhu ya yi\" = it is dark. \"Kunna\" = light it.",
+        "explainFr": "« Duhu ya yi » = il fait noir. « Kunna » = allume.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Duhu ya yi. Kunna fitila."
+        }
+      },
+      {
+        "id": "ha-k6b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good night (until morning)\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonne nuit (à demain) » en haoussa ?",
+        "correctAnswer": "Sai da safe",
+        "options": [
+          "Gado",
+          "Dare",
+          "Sai da safe",
+          "Allah ya kai mu"
+        ],
+        "explain": "\"Sai da safe\" = until the morning.",
+        "explainFr": "« Sai da safe » = jusqu'au matin."
+      },
+      {
+        "id": "ha-k6b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Hausa?",
+        "questionFr": "Comment dit-on « Lit » en haoussa ?",
+        "correctAnswer": "Gado",
+        "options": [
+          "Mafarki",
+          "Sai da safe",
+          "Gado",
+          "Barci"
+        ],
+        "explain": "\"Gado\" = Bed.",
+        "explainFr": "« Gado » = Lit."
+      },
+      {
+        "id": "ha-k6b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Hausa?",
+        "questionFr": "Comment dit-on « Nuit » en haoussa ?",
+        "correctAnswer": "Dare",
+        "options": [
+          "Dare",
+          "Allah ya kai mu",
+          "Gado",
+          "Mafarki"
+        ],
+        "explain": "\"Dare\" = Night.",
+        "explainFr": "« Dare » = Nuit."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6b-5",
+    "stageId": "hausa-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the routine chest",
+    "titleFr": "Révision : le coffre de la journée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Sai da safe\" mean?",
+        "questionFr": "Que veut dire « Sai da safe » ?",
+        "correctAnswer": "Good night (until morning)",
+        "options": [
+          "Night",
+          "May God take us (to morning)",
+          "Bed",
+          "Good night (until morning)"
+        ],
+        "correctAnswerFr": "Bonne nuit (à demain)",
+        "optionsFr": [
+          "Nuit",
+          "Que Dieu nous y mène",
+          "Lit",
+          "Bonne nuit (à demain)"
+        ],
+        "explain": "\"Sai da safe\" = until the morning.",
+        "explainFr": "« Sai da safe » = jusqu'au matin."
+      },
+      {
+        "id": "ha-k6b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ka ci abinci?\" mean?",
+        "questionFr": "Que veut dire « Ka ci abinci? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Yet",
+          "Have you eaten?",
+          "I haven't eaten yet",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "Encore",
+          "As-tu mangé ?",
+          "Je n'ai pas encore mangé",
+          "J'ai mangé"
+        ],
+        "explain": "\"Ka ci abinci?\" (to a girl: \"Kin ci abinci?\") is how people show they care.",
+        "explainFr": "« Ka ci abinci ? » (à une fille : « Kin ci abinci ? ») montre qu'on tient à quelqu'un."
+      },
+      {
+        "id": "ha-k6b5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Morning\" in Hausa?",
+        "questionFr": "Comment dit-on « Matin » en haoussa ?",
+        "correctAnswer": "Safe",
+        "options": [
+          "Tashi",
+          "Safe",
+          "Yi wanka",
+          "Goge haƙora"
+        ],
+        "explain": "\"Safe\" = Morning.",
+        "explainFr": "« Safe » = Matin."
+      },
+      {
+        "id": "ha-k6b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Yi wanka\" mean?",
+        "questionFr": "Que veut dire « Yi wanka » ?",
+        "correctAnswer": "Bathe",
+        "options": [
+          "Get up",
+          "Wake up",
+          "Bathe",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Se laver",
+        "optionsFr": [
+          "Se lever",
+          "Se réveiller",
+          "Se laver",
+          "Se brosser les dents"
+        ],
+        "explain": "\"Yi wanka\" = Bathe.",
+        "explainFr": "« Yi wanka » = Se laver."
+      },
+      {
+        "id": "ha-k6b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Hausa?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en haoussa ?",
+        "correctAnswer": "Ka ci abinci?",
+        "options": [
+          "Yanzu",
+          "Ɗazu",
+          "Ka ci abinci?",
+          "Na ci"
+        ],
+        "explain": "\"Ka ci abinci?\" (to a girl: \"Kin ci abinci?\") is how people show they care.",
+        "explainFr": "« Ka ci abinci ? » (à une fille : « Kin ci abinci ? ») montre qu'on tient à quelqu'un."
+      },
+      {
+        "id": "ha-k6b5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Wanke faranti, ka sa su a kan tebur.\"",
+        "questionFr": "Fais ce que dit Amina : « Wanke faranti, ka sa su a kan tebur. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Washed plates back on the table.",
+        "explainFr": "Les assiettes lavées sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wanke faranti, ka sa su a kan tebur.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗazu\" mean?",
+        "questionFr": "Que veut dire « Ɗazu » ?",
+        "correctAnswer": "A moment ago",
+        "options": [
+          "Yet",
+          "I have eaten",
+          "A moment ago",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "Tout à l'heure",
+        "optionsFr": [
+          "Encore",
+          "J'ai mangé",
+          "Tout à l'heure",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Ɗazu\" = A moment ago.",
+        "explainFr": "« Ɗazu » = Tout à l'heure."
+      },
+      {
+        "id": "ha-k6b5-q8",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Lokacin barci\" = time for sleep. Put out the lantern.",
+        "explainFr": "« Lokacin barci » = l'heure de dormir. Éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Lokacin barci ya yi. Kashe fitila."
+        }
+      },
+      {
+        "id": "ha-k6b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Gado\" mean?",
+        "questionFr": "Que veut dire « Gado » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Night",
+          "Bed",
+          "Good night (until morning)",
+          "Dream"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Nuit",
+          "Lit",
+          "Bonne nuit (à demain)",
+          "Rêve"
+        ],
+        "explain": "\"Gado\" = Bed.",
+        "explainFr": "« Gado » = Lit."
+      },
+      {
+        "id": "ha-k6b5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good night (until morning)\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonne nuit (à demain) » en haoussa ?",
+        "correctAnswer": "Sai da safe",
+        "options": [
+          "Gado",
+          "Dare",
+          "Sai da safe",
+          "Allah ya kai mu"
+        ],
+        "explain": "\"Sai da safe\" = until the morning.",
+        "explainFr": "« Sai da safe » = jusqu'au matin."
+      },
+      {
+        "id": "ha-k6b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Share\" mean?",
+        "questionFr": "Que veut dire « Share » ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "Housework, chores",
+          "Wash clothes",
+          "Sweep",
+          "Broom"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Tâches ménagères",
+          "Laver le linge",
+          "Balayer",
+          "Balai"
+        ],
+        "explain": "\"Share\" = Sweep.",
+        "explainFr": "« Share » = Balayer."
+      },
+      {
+        "id": "ha-k6b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep\" in Hausa?",
+        "questionFr": "Comment dit-on « Dormir » en haoussa ?",
+        "correctAnswer": "Barci",
+        "options": [
+          "Allah ya kai mu",
+          "Sai da safe",
+          "Gado",
+          "Barci"
+        ],
+        "explain": "\"Barci\" = Sleep.",
+        "explainFr": "« Barci » = Dormir."
+      },
+      {
+        "id": "ha-k6b5-q13",
+        "type": "type-answer",
+        "question": "Type \"Get up\" in Hausa",
+        "questionFr": "Écris « Se lever » en haoussa",
+        "correctAnswer": "Tashi",
+        "explain": "\"Tashi\" = Get up.",
+        "explainFr": "« Tashi » = Se lever."
+      },
+      {
+        "id": "ha-k6b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Now\" in Hausa?",
+        "questionFr": "Comment dit-on « Maintenant » en haoussa ?",
+        "correctAnswer": "Yanzu",
+        "options": [
+          "Yanzu",
+          "Na ci",
+          "Ban ci ba tukuna",
+          "Ɗazu"
+        ],
+        "explain": "\"Yanzu\" = Now.",
+        "explainFr": "« Yanzu » = Maintenant."
+      },
+      {
+        "id": "ha-k6b5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Tashi\" mean?",
+        "questionFr": "Que veut dire « Tashi » ?",
+        "correctAnswer": "Get up",
+        "options": [
+          "Bathe",
+          "Morning",
+          "Get up",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Se lever",
+        "optionsFr": [
+          "Se laver",
+          "Matin",
+          "Se lever",
+          "Se brosser les dents"
+        ],
+        "explain": "\"Tashi\" = Get up.",
+        "explainFr": "« Tashi » = Se lever."
+      },
+      {
+        "id": "ha-k6b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Broom\" in Hausa?",
+        "questionFr": "Comment dit-on « Balai » en haoussa ?",
+        "correctAnswer": "Tsintsiya",
+        "options": [
+          "Aikin gida",
+          "Wanke tufafi",
+          "Tsintsiya",
+          "Wanke kwanuka"
+        ],
+        "explain": "\"Tsintsiya\" = the broom of bound sticks. \"Tsintsiya maɗaurinki ɗaya\" = a broom bound as one: unity!",
+        "explainFr": "« Tsintsiya » = le balai de tiges liées. « Tsintsiya maɗaurinki ɗaya » = un balai lié en un : l'unité !"
+      },
+      {
+        "id": "ha-k6b5-q17",
+        "type": "type-answer",
+        "question": "Type \"Fetch water\" in Hausa",
+        "questionFr": "Écris « Puiser de l'eau » en haoussa",
+        "correctAnswer": "Ɗebo ruwa",
+        "explain": "\"Ɗebo ruwa\" = Fetch water.",
+        "explainFr": "« Ɗebo ruwa » = Puiser de l'eau."
+      },
+      {
+        "id": "ha-k6b5-q18",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Gari ya waye\" = the day has dawned. Open the door.",
+        "explainFr": "« Gari ya waye » = le jour s'est levé. Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ka farka! Gari ya waye. Buɗe ƙofa."
+        }
+      },
+      {
+        "id": "ha-k6b5-q19",
+        "type": "multiple-choice",
+        "question": "Inna: \"Sannu da aiki!\" after your chores. You answer:",
+        "questionFr": "Inna : « Sannu da aiki ! » après tes tâches. Tu réponds :",
+        "correctAnswer": "Yauwa, na gode",
+        "options": [
+          "Yauwa, na gode",
+          "Ban gane ba",
+          "Ya ƙare",
+          "Ina so"
+        ]
+      },
+      {
+        "id": "ha-k6b5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Zo ka ci abinci yanzu.\"",
+        "questionFr": "Fais ce que demande Amina : « Zo ka ci abinci yanzu. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Yanzu\" = now. Come and eat.",
+        "explainFr": "« Yanzu » = maintenant. Viens manger.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Zo ka ci abinci yanzu.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-k6b-6",
+    "stageId": "hausa-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Rana a gida: a day at home",
+    "titleFr": "Rana a gida : une journée à la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6b6-q1",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Morning: open the door.",
+        "explainFr": "Le matin : ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ka farka! Buɗe ƙofa."
+        }
+      },
+      {
+        "id": "ha-k6b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Now\" in Hausa?",
+        "questionFr": "Comment dit-on « Maintenant » en haoussa ?",
+        "correctAnswer": "Yanzu",
+        "options": [
+          "Yanzu",
+          "Na ci",
+          "Ban ci ba tukuna",
+          "Ɗazu"
+        ],
+        "explain": "\"Yanzu\" = Now.",
+        "explainFr": "« Yanzu » = Maintenant."
+      },
+      {
+        "id": "ha-k6b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dream\" in Hausa?",
+        "questionFr": "Comment dit-on « Rêve » en haoussa ?",
+        "correctAnswer": "Mafarki",
+        "options": [
+          "Dare",
+          "Sai da safe",
+          "Mafarki",
+          "Gado"
+        ],
+        "explain": "\"Mafarki\" = Dream.",
+        "explainFr": "« Mafarki » = Rêve."
+      },
+      {
+        "id": "ha-k6b6-q4",
+        "type": "multiple-choice",
+        "question": "Greet Inna:",
+        "questionFr": "Salue Inna :",
+        "correctAnswer": "Ina kwana, Inna?",
+        "options": [
+          "Ina kwana, Inna?",
+          "Sai da safe, Inna",
+          "Allah ya kai mu",
+          "Na ƙoshi"
+        ]
+      },
+      {
+        "id": "ha-k6b6-q5",
+        "type": "type-answer",
+        "question": "Type \"Get up\" in Hausa",
+        "questionFr": "Écris « Se lever » en haoussa",
+        "correctAnswer": "Tashi",
+        "explain": "\"Tashi\" = Get up.",
+        "explainFr": "« Tashi » = Se lever."
+      },
+      {
+        "id": "ha-k6b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gado\" mean?",
+        "questionFr": "Que veut dire « Gado » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Night",
+          "Bed",
+          "Good night (until morning)",
+          "Dream"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Nuit",
+          "Lit",
+          "Bonne nuit (à demain)",
+          "Rêve"
+        ],
+        "explain": "\"Gado\" = Bed.",
+        "explainFr": "« Gado » = Lit."
+      },
+      {
+        "id": "ha-k6b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Amina asks: \"Ɗebo ruwa kafin ka tafi makaranta.\"",
+        "questionFr": "Fais ce que demande Amina : « Ɗebo ruwa kafin ka tafi makaranta. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Fetch water before school.",
+        "explainFr": "Puise de l'eau avant l'école.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ɗebo ruwa kafin ka tafi makaranta.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k6b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tukuna\" mean?",
+        "questionFr": "Que veut dire « Tukuna » ?",
+        "correctAnswer": "Yet",
+        "options": [
+          "Now",
+          "I haven't eaten yet",
+          "Yet",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Maintenant",
+          "Je n'ai pas encore mangé",
+          "Encore",
+          "J'ai mangé"
+        ],
+        "explain": "\"Tukuna\" = Yet.",
+        "explainFr": "« Tukuna » = Encore."
+      },
+      {
+        "id": "ha-k6b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Hausa?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en haoussa ?",
+        "correctAnswer": "Ka ci abinci?",
+        "options": [
+          "Yanzu",
+          "Ɗazu",
+          "Ka ci abinci?",
+          "Na ci"
+        ],
+        "explain": "\"Ka ci abinci?\" (to a girl: \"Kin ci abinci?\") is how people show they care.",
+        "explainFr": "« Ka ci abinci ? » (à une fille : « Kin ci abinci ? ») montre qu'on tient à quelqu'un."
+      },
+      {
+        "id": "ha-k6b6-q10",
+        "type": "multiple-choice",
+        "question": "After school Inna asks \"Ka ci abinci?\" You ate already.",
+        "questionFr": "Après l'école Inna demande « Ka ci abinci ? » Tu as déjà mangé.",
+        "correctAnswer": "Na ci, Inna",
+        "options": [
+          "Na ci, Inna",
+          "Ban ci ba tukuna, Inna",
+          "Babu, Inna",
+          "Ya ƙare, Inna"
+        ]
+      },
+      {
+        "id": "ha-k6b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Hausa?",
+        "questionFr": "Comment dit-on « Se réveiller » en haoussa ?",
+        "correctAnswer": "Farka",
+        "options": [
+          "Safe",
+          "Yi wanka",
+          "Goge haƙora",
+          "Farka"
+        ],
+        "explain": "\"Farka\" = Wake up.",
+        "explainFr": "« Farka » = Se réveiller."
+      },
+      {
+        "id": "ha-k6b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Sai da safe\" mean?",
+        "questionFr": "Que veut dire « Sai da safe » ?",
+        "correctAnswer": "Good night (until morning)",
+        "options": [
+          "Night",
+          "May God take us (to morning)",
+          "Bed",
+          "Good night (until morning)"
+        ],
+        "correctAnswerFr": "Bonne nuit (à demain)",
+        "optionsFr": [
+          "Nuit",
+          "Que Dieu nous y mène",
+          "Lit",
+          "Bonne nuit (à demain)"
+        ],
+        "explain": "\"Sai da safe\" = until the morning.",
+        "explainFr": "« Sai da safe » = jusqu'au matin."
+      },
+      {
+        "id": "ha-k6b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Wanke faranti, ka sa su a kan tebur.\"",
+        "questionFr": "Fais ce que dit Amina : « Wanke faranti, ka sa su a kan tebur. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the firewood on the table",
+          "Put the salt in the fire",
+          "Put the plates in the soup",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le bois sur la table",
+          "Mets le sel dans le feu",
+          "Mets les assiettes dans la soupe",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Dishes done.",
+        "explainFr": "La vaisselle est faite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wanke faranti, ka sa su a kan tebur.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6b6-q14",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Hausa",
+        "questionFr": "Écris « As-tu mangé ? » en haoussa",
+        "correctAnswer": "Ka ci abinci",
+        "explain": "\"Ka ci abinci?\" (to a girl: \"Kin ci abinci?\") is how people show they care.",
+        "explainFr": "« Ka ci abinci ? » (à une fille : « Kin ci abinci ? ») montre qu'on tient à quelqu'un."
+      },
+      {
+        "id": "ha-k6b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ban ci ba tukuna\" mean?",
+        "questionFr": "Que veut dire « Ban ci ba tukuna » ?",
+        "correctAnswer": "I haven't eaten yet",
+        "options": [
+          "I haven't eaten yet",
+          "A moment ago",
+          "Now",
+          "Yet"
+        ],
+        "correctAnswerFr": "Je n'ai pas encore mangé",
+        "optionsFr": [
+          "Je n'ai pas encore mangé",
+          "Tout à l'heure",
+          "Maintenant",
+          "Encore"
+        ],
+        "explain": "\"Ban ci ba tukuna\" = I haven't eaten yet.",
+        "explainFr": "« Ban ci ba tukuna » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "ha-k6b6-q16",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Dare ya yi. Rufe ƙofa."
+        }
+      },
+      {
+        "id": "ha-k6b6-q17",
+        "type": "type-answer",
+        "question": "Type \"Yet\" in Hausa",
+        "questionFr": "Écris « Encore » en haoussa",
+        "correctAnswer": "Tukuna",
+        "explain": "\"Tukuna\" = Yet.",
+        "explainFr": "« Tukuna » = Encore."
+      },
+      {
+        "id": "ha-k6b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Aikin gida\" mean?",
+        "questionFr": "Que veut dire « Aikin gida » ?",
+        "correctAnswer": "Housework, chores",
+        "options": [
+          "Wash the dishes",
+          "Housework, chores",
+          "Fetch water",
+          "Broom"
+        ],
+        "correctAnswerFr": "Tâches ménagères",
+        "optionsFr": [
+          "Faire la vaisselle",
+          "Tâches ménagères",
+          "Puiser de l'eau",
+          "Balai"
+        ],
+        "explain": "\"Aikin gida\" = Housework, chores.",
+        "explainFr": "« Aikin gida » = Tâches ménagères."
+      },
+      {
+        "id": "ha-k6b6-q19",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Good night: lantern out.",
+        "explainFr": "Bonne nuit : éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Sai da safe! Kashe fitila."
+        }
+      },
+      {
+        "id": "ha-k6b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Broom\" in Hausa?",
+        "questionFr": "Comment dit-on « Balai » en haoussa ?",
+        "correctAnswer": "Tsintsiya",
+        "options": [
+          "Aikin gida",
+          "Wanke tufafi",
+          "Tsintsiya",
+          "Wanke kwanuka"
+        ],
+        "explain": "\"Tsintsiya\" = the broom of bound sticks. \"Tsintsiya maɗaurinki ɗaya\" = a broom bound as one: unity!",
+        "explainFr": "« Tsintsiya » = le balai de tiges liées. « Tsintsiya maɗaurinki ɗaya » = un balai lié en un : l'unité !"
+      }
+    ]
+  },
+  {
+    "id": "ha-k6b-7",
+    "stageId": "hausa-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Jarrabawa: the routine test",
+    "titleFr": "Jarrabawa : l'épreuve de la journée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6b7-q1",
+        "type": "multiple-choice",
+        "question": "The routine test. What comes first in the morning?",
+        "questionFr": "L'épreuve de la journée. Qu'est-ce qui vient d'abord le matin ?",
+        "correctAnswer": "Farka",
+        "options": [
+          "Farka",
+          "Barci",
+          "Abincin dare",
+          "Kashe fitila"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Jarrabawa ce!",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k6b7-m1",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Good night: lantern out.",
+        "explainFr": "Bonne nuit : éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Sai da safe! Kashe fitila."
+        }
+      },
+      {
+        "id": "ha-k6b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yet\" in Hausa?",
+        "questionFr": "Comment dit-on « Encore » en haoussa ?",
+        "correctAnswer": "Tukuna",
+        "options": [
+          "Tukuna",
+          "Yanzu",
+          "Na ci",
+          "Ɗazu"
+        ],
+        "explain": "\"Tukuna\" = Yet.",
+        "explainFr": "« Tukuna » = Encore."
+      },
+      {
+        "id": "ha-k6b7-m3",
+        "type": "type-answer",
+        "question": "Type \"Sweep\" in Hausa",
+        "questionFr": "Écris « Balayer » en haoussa",
+        "correctAnswer": "Share",
+        "explain": "\"Share\" = Sweep.",
+        "explainFr": "« Share » = Balayer."
+      },
+      {
+        "id": "ha-k6b7-m4",
+        "type": "multiple-choice",
+        "question": "Musa wakes up laughing: \"Na yi mafarki!\" What happened?",
+        "questionFr": "Musa se réveille en riant : « Na yi mafarki ! » Que s'est-il passé ?",
+        "correctAnswer": "He had a dream",
+        "options": [
+          "He had a dream",
+          "He fell",
+          "He is hungry",
+          "He lost his cap"
+        ],
+        "correctAnswerFr": "Il a fait un rêve",
+        "optionsFr": [
+          "Il a fait un rêve",
+          "Il est tombé",
+          "Il a faim",
+          "Il a perdu son bonnet"
+        ]
+      },
+      {
+        "id": "ha-k6b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get dressed\" in Hausa?",
+        "questionFr": "Comment dit-on « S'habiller » en haoussa ?",
+        "correctAnswer": "Sa tufafi",
+        "options": [
+          "Farka",
+          "Safe",
+          "Sa tufafi",
+          "Yi wanka"
+        ],
+        "explain": "\"Sa tufafi\" = put on clothes.",
+        "explainFr": "« Sa tufafi » = mettre ses vêtements."
+      },
+      {
+        "id": "ha-k6b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗebo ruwa\" mean?",
+        "questionFr": "Que veut dire « Ɗebo ruwa » ?",
+        "correctAnswer": "Fetch water",
+        "options": [
+          "Wash clothes",
+          "Fetch water",
+          "Housework, chores",
+          "Broom"
+        ],
+        "correctAnswerFr": "Puiser de l'eau",
+        "optionsFr": [
+          "Laver le linge",
+          "Puiser de l'eau",
+          "Tâches ménagères",
+          "Balai"
+        ],
+        "explain": "\"Ɗebo ruwa\" = Fetch water.",
+        "explainFr": "« Ɗebo ruwa » = Puiser de l'eau."
+      },
+      {
+        "id": "ha-k6b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Ban ci ba tukuna\" mean?",
+        "questionFr": "Que veut dire « Ban ci ba tukuna » ?",
+        "correctAnswer": "I haven't eaten yet",
+        "options": [
+          "I haven't eaten yet",
+          "A moment ago",
+          "Now",
+          "Yet"
+        ],
+        "correctAnswerFr": "Je n'ai pas encore mangé",
+        "optionsFr": [
+          "Je n'ai pas encore mangé",
+          "Tout à l'heure",
+          "Maintenant",
+          "Encore"
+        ],
+        "explain": "\"Ban ci ba tukuna\" = I haven't eaten yet.",
+        "explainFr": "« Ban ci ba tukuna » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "ha-k6b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Na ci\" mean?",
+        "questionFr": "Que veut dire « Na ci » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "Yet",
+          "I have eaten",
+          "I haven't eaten yet",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "Encore",
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Na ci\" = I have eaten.",
+        "explainFr": "« Na ci » = J'ai mangé."
+      },
+      {
+        "id": "ha-k6b7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Wanke kwanuka\" mean?",
+        "questionFr": "Que veut dire « Wanke kwanuka » ?",
+        "correctAnswer": "Wash the dishes",
+        "options": [
+          "Fetch water",
+          "Housework, chores",
+          "Wash the dishes",
+          "Sweep"
+        ],
+        "correctAnswerFr": "Faire la vaisselle",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Tâches ménagères",
+          "Faire la vaisselle",
+          "Balayer"
+        ],
+        "explain": "\"Wanke kwanuka\" = Wash the dishes.",
+        "explainFr": "« Wanke kwanuka » = Faire la vaisselle."
+      },
+      {
+        "id": "ha-k6b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash clothes\" in Hausa?",
+        "questionFr": "Comment dit-on « Laver le linge » en haoussa ?",
+        "correctAnswer": "Wanke tufafi",
+        "options": [
+          "Aikin gida",
+          "Ɗebo ruwa",
+          "Wanke tufafi",
+          "Wanke kwanuka"
+        ],
+        "explain": "\"Wanke tufafi\" = Wash clothes.",
+        "explainFr": "« Wanke tufafi » = Laver le linge."
+      },
+      {
+        "id": "ha-k6b7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Sai da safe\" mean?",
+        "questionFr": "Que veut dire « Sai da safe » ?",
+        "correctAnswer": "Good night (until morning)",
+        "options": [
+          "Night",
+          "May God take us (to morning)",
+          "Bed",
+          "Good night (until morning)"
+        ],
+        "correctAnswerFr": "Bonne nuit (à demain)",
+        "optionsFr": [
+          "Nuit",
+          "Que Dieu nous y mène",
+          "Lit",
+          "Bonne nuit (à demain)"
+        ],
+        "explain": "\"Sai da safe\" = until the morning.",
+        "explainFr": "« Sai da safe » = jusqu'au matin."
+      },
+      {
+        "id": "ha-k6b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Gado\" mean?",
+        "questionFr": "Que veut dire « Gado » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Night",
+          "Bed",
+          "Good night (until morning)",
+          "Dream"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Nuit",
+          "Lit",
+          "Bonne nuit (à demain)",
+          "Rêve"
+        ],
+        "explain": "\"Gado\" = Bed.",
+        "explainFr": "« Gado » = Lit."
+      },
+      {
+        "id": "ha-k6b7-m13",
+        "type": "type-answer",
+        "question": "Type \"Yet\" in Hausa",
+        "questionFr": "Écris « Encore » en haoussa",
+        "correctAnswer": "Tukuna",
+        "explain": "\"Tukuna\" = Yet.",
+        "explainFr": "« Tukuna » = Encore."
+      },
+      {
+        "id": "ha-k6b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Morning\" in Hausa?",
+        "questionFr": "Comment dit-on « Matin » en haoussa ?",
+        "correctAnswer": "Safe",
+        "options": [
+          "Tashi",
+          "Safe",
+          "Yi wanka",
+          "Goge haƙora"
+        ],
+        "explain": "\"Safe\" = Morning.",
+        "explainFr": "« Safe » = Matin."
+      },
+      {
+        "id": "ha-k6b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Safe\" mean?",
+        "questionFr": "Que veut dire « Safe » ?",
+        "correctAnswer": "Morning",
+        "options": [
+          "Brush your teeth",
+          "Morning",
+          "Get dressed",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Matin",
+        "optionsFr": [
+          "Se brosser les dents",
+          "Matin",
+          "S'habiller",
+          "Se réveiller"
+        ],
+        "explain": "\"Safe\" = Morning.",
+        "explainFr": "« Safe » = Matin."
+      },
+      {
+        "id": "ha-k6b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Mafarki\" mean?",
+        "questionFr": "Que veut dire « Mafarki » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Bed",
+          "Dream",
+          "Sleep",
+          "May God take us (to morning)"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Lit",
+          "Rêve",
+          "Dormir",
+          "Que Dieu nous y mène"
+        ],
+        "explain": "\"Mafarki\" = Dream.",
+        "explainFr": "« Mafarki » = Rêve."
+      },
+      {
+        "id": "ha-k6b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get up\" in Hausa?",
+        "questionFr": "Comment dit-on « Se lever » en haoussa ?",
+        "correctAnswer": "Tashi",
+        "options": [
+          "Sa tufafi",
+          "Tashi",
+          "Goge haƙora",
+          "Yi wanka"
+        ],
+        "explain": "\"Tashi\" = Get up.",
+        "explainFr": "« Tashi » = Se lever."
+      },
+      {
+        "id": "ha-k6b7-m18",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Wanke faranti, ka sa su a kan tebur.\"",
+        "questionFr": "Fais ce que dit Amina : « Wanke faranti, ka sa su a kan tebur. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the firewood on the table",
+          "Put the salt in the fire",
+          "Put the plates in the soup",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le bois sur la table",
+          "Mets le sel dans le feu",
+          "Mets les assiettes dans la soupe",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Dishes done.",
+        "explainFr": "La vaisselle est faite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wanke faranti, ka sa su a kan tebur.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6b7-q20",
+        "type": "multiple-choice",
+        "question": "Inna: \"Kai mai ƙwazo ne!\" What are you?",
+        "questionFr": "Inna : « Kai mai ƙwazo ne ! » Que es-tu ?",
+        "correctAnswer": "A hard-working child",
+        "options": [
+          "A hard-working child",
+          "A lazy child",
+          "A sleepy child",
+          "A lost child"
+        ],
+        "correctAnswerFr": "Un enfant travailleur",
+        "optionsFr": [
+          "Un enfant travailleur",
+          "Un enfant paresseux",
+          "Un enfant endormi",
+          "Un enfant perdu"
+        ],
+        "explain": "\"Ƙwazo\" = hard work, effort.",
+        "explainFr": "« Ƙwazo » = l'ardeur au travail.",
+        "talk": {
+          "who": "ada",
+          "line": "Kai mai ƙwazo ne!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-k6c-1",
+    "stageId": "hausa-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Cikin gida da waje: inside and outside",
+    "titleFr": "Cikin gida da waje : dedans et dehors",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6c1-q1",
+        "type": "multiple-choice",
+        "question": "The children play in the tsakar gida. Where are they?",
+        "questionFr": "Les enfants jouent dans la tsakar gida. Où sont-ils ?",
+        "correctAnswer": "In the courtyard",
+        "options": [
+          "In the courtyard",
+          "In the kitchen",
+          "At school",
+          "In bed"
+        ],
+        "correctAnswerFr": "Dans la cour",
+        "optionsFr": [
+          "Dans la cour",
+          "Dans la cuisine",
+          "À l'école",
+          "Au lit"
+        ]
+      },
+      {
+        "id": "ha-k6c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Cikin gida\" mean?",
+        "questionFr": "Que veut dire « Cikin gida » ?",
+        "correctAnswer": "Inside the house",
+        "options": [
+          "Inside the house",
+          "Window",
+          "Courtyard",
+          "Room"
+        ],
+        "correctAnswerFr": "Dans la maison",
+        "optionsFr": [
+          "Dans la maison",
+          "Fenêtre",
+          "Cour intérieure",
+          "Chambre, pièce"
+        ],
+        "explain": "\"Cikin gida\" = Inside the house.",
+        "explainFr": "« Cikin gida » = Dans la maison."
+      },
+      {
+        "id": "ha-k6c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Waje\" mean?",
+        "questionFr": "Que veut dire « Waje » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Outside",
+          "Inside the house",
+          "Room",
+          "Door"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Dehors",
+          "Dans la maison",
+          "Chambre, pièce",
+          "Porte"
+        ],
+        "explain": "\"Waje\" = Outside.",
+        "explainFr": "« Waje » = Dehors."
+      },
+      {
+        "id": "ha-k6c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tsakar gida\" mean?",
+        "questionFr": "Que veut dire « Tsakar gida » ?",
+        "correctAnswer": "Courtyard",
+        "options": [
+          "Courtyard",
+          "Outside",
+          "Door",
+          "Inside the house"
+        ],
+        "correctAnswerFr": "Cour intérieure",
+        "optionsFr": [
+          "Cour intérieure",
+          "Dehors",
+          "Porte",
+          "Dans la maison"
+        ],
+        "explain": "\"Tsakar gida\" = the middle of the compound: the open yard inside the walls.",
+        "explainFr": "« Tsakar gida » = le milieu de la concession : la cour à l'intérieur des murs."
+      },
+      {
+        "id": "ha-k6c1-q5",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Come inside: open the door.",
+        "explainFr": "Entrez : ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ku shigo cikin gida! Buɗe ƙofa."
+        }
+      },
+      {
+        "id": "ha-k6c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗaki\" mean?",
+        "questionFr": "Que veut dire « Ɗaki » ?",
+        "correctAnswer": "Room",
+        "options": [
+          "Inside the house",
+          "Room",
+          "Courtyard",
+          "Door"
+        ],
+        "correctAnswerFr": "Chambre, pièce",
+        "optionsFr": [
+          "Dans la maison",
+          "Chambre, pièce",
+          "Cour intérieure",
+          "Porte"
+        ],
+        "explain": "\"Ɗaki\" = Room.",
+        "explainFr": "« Ɗaki » = Chambre, pièce."
+      },
+      {
+        "id": "ha-k6c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙofa\" mean?",
+        "questionFr": "Que veut dire « Ƙofa » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Door",
+          "Outside",
+          "Room",
+          "Courtyard"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Porte",
+          "Dehors",
+          "Chambre, pièce",
+          "Cour intérieure"
+        ],
+        "explain": "\"Ƙofa\" = Door.",
+        "explainFr": "« Ƙofa » = Porte."
+      },
+      {
+        "id": "ha-k6c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Taga\" mean?",
+        "questionFr": "Que veut dire « Taga » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Room",
+          "Window",
+          "Door",
+          "Courtyard"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Chambre, pièce",
+          "Fenêtre",
+          "Porte",
+          "Cour intérieure"
+        ],
+        "explain": "\"Taga\" = Window.",
+        "explainFr": "« Taga » = Fenêtre."
+      },
+      {
+        "id": "ha-k6c1-q9",
+        "type": "multiple-choice",
+        "question": "Inna: \"Kada ku yi wasa a waje da dare.\" What does she mean?",
+        "questionFr": "Inna : « Kada ku yi wasa a waje da dare. » Que veut-elle dire ?",
+        "correctAnswer": "Don't play outside at night",
+        "options": [
+          "Don't play outside at night",
+          "Play outside all night",
+          "Eat outside",
+          "Sleep in the yard"
+        ],
+        "correctAnswerFr": "Ne jouez pas dehors la nuit",
+        "optionsFr": [
+          "Ne jouez pas dehors la nuit",
+          "Jouez dehors toute la nuit",
+          "Mangez dehors",
+          "Dormez dans la cour"
+        ]
+      },
+      {
+        "id": "ha-k6c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Courtyard\" in Hausa",
+        "questionFr": "Écris « Cour intérieure » en haoussa",
+        "correctAnswer": "Tsakar gida",
+        "explain": "\"Tsakar gida\" = the middle of the compound: the open yard inside the walls.",
+        "explainFr": "« Tsakar gida » = le milieu de la concession : la cour à l'intérieur des murs."
+      },
+      {
+        "id": "ha-k6c1-q11",
+        "type": "type-answer",
+        "question": "Type \"Inside the house\" in Hausa",
+        "questionFr": "Écris « Dans la maison » en haoussa",
+        "correctAnswer": "Cikin gida",
+        "explain": "\"Cikin gida\" = Inside the house.",
+        "explainFr": "« Cikin gida » = Dans la maison."
+      },
+      {
+        "id": "ha-k6c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Courtyard\" in Hausa?",
+        "questionFr": "Comment dit-on « Cour intérieure » en haoussa ?",
+        "correctAnswer": "Tsakar gida",
+        "options": [
+          "Taga",
+          "Tsakar gida",
+          "Waje",
+          "Ɗaki"
+        ],
+        "explain": "\"Tsakar gida\" = the middle of the compound: the open yard inside the walls.",
+        "explainFr": "« Tsakar gida » = le milieu de la concession : la cour à l'intérieur des murs."
+      },
+      {
+        "id": "ha-k6c1-q13",
+        "type": "multiple-choice",
+        "question": "Light comes in through the...",
+        "questionFr": "La lumière entre par la...",
+        "correctAnswer": "Taga",
+        "options": [
+          "Taga",
+          "Ƙofa",
+          "Tukunya",
+          "Jaka"
+        ]
+      },
+      {
+        "id": "ha-k6c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Room\" in Hausa?",
+        "questionFr": "Comment dit-on « Chambre, pièce » en haoussa ?",
+        "correctAnswer": "Ɗaki",
+        "options": [
+          "Ɗaki",
+          "Taga",
+          "Waje",
+          "Ƙofa"
+        ],
+        "explain": "\"Ɗaki\" = Room.",
+        "explainFr": "« Ɗaki » = Chambre, pièce."
+      },
+      {
+        "id": "ha-k6c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside the house\" in Hausa?",
+        "questionFr": "Comment dit-on « Dans la maison » en haoussa ?",
+        "correctAnswer": "Cikin gida",
+        "options": [
+          "Ƙofa",
+          "Ɗaki",
+          "Cikin gida",
+          "Waje"
+        ],
+        "explain": "\"Cikin gida\" = Inside the house.",
+        "explainFr": "« Cikin gida » = Dans la maison."
+      },
+      {
+        "id": "ha-k6c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Hausa?",
+        "questionFr": "Comment dit-on « Dehors » en haoussa ?",
+        "correctAnswer": "Waje",
+        "options": [
+          "Tsakar gida",
+          "Waje",
+          "Ɗaki",
+          "Taga"
+        ],
+        "explain": "\"Waje\" = Outside.",
+        "explainFr": "« Waje » = Dehors."
+      },
+      {
+        "id": "ha-k6c1-q17",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "\"Wannan ɗakina ne\" = this is my room.",
+        "explainFr": "« Wannan ɗakina ne » = voici ma chambre.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Wannan ɗakina ne. Rufe ƙofa."
+        }
+      },
+      {
+        "id": "ha-k6c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Hausa?",
+        "questionFr": "Comment dit-on « Fenêtre » en haoussa ?",
+        "correctAnswer": "Taga",
+        "options": [
+          "Tsakar gida",
+          "Waje",
+          "Ɗaki",
+          "Taga"
+        ],
+        "explain": "\"Taga\" = Window.",
+        "explainFr": "« Taga » = Fenêtre."
+      },
+      {
+        "id": "ha-k6c1-q19",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Hausa",
+        "questionFr": "Écris « Dehors » en haoussa",
+        "correctAnswer": "Waje",
+        "explain": "\"Waje\" = Outside.",
+        "explainFr": "« Waje » = Dehors."
+      },
+      {
+        "id": "ha-k6c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Hausa?",
+        "questionFr": "Comment dit-on « Porte » en haoussa ?",
+        "correctAnswer": "Ƙofa",
+        "options": [
+          "Waje",
+          "Ƙofa",
+          "Ɗaki",
+          "Tsakar gida"
+        ],
+        "explain": "\"Ƙofa\" = Door.",
+        "explainFr": "« Ƙofa » = Porte."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6c-2",
+    "stageId": "hausa-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kujera da gado: furniture",
+    "titleFr": "Kujera da gado : les meubles",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6c2-q1",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "\"Fitila\" = lantern. Light it.",
+        "explainFr": "« Fitila » = lanterne. Allume-la.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Don Allah, kunna fitila."
+        }
+      },
+      {
+        "id": "ha-k6c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kujera\" mean?",
+        "questionFr": "Que veut dire « Kujera » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Bench",
+          "Bed",
+          "Woven mat",
+          "Chair"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Banc",
+          "Lit",
+          "Natte",
+          "Chaise"
+        ],
+        "explain": "\"Kujera\" = Chair.",
+        "explainFr": "« Kujera » = Chaise."
+      },
+      {
+        "id": "ha-k6c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Gado\" mean?",
+        "questionFr": "Que veut dire « Gado » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Bed",
+          "Woven mat",
+          "Bench",
+          "Table"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Lit",
+          "Natte",
+          "Banc",
+          "Table"
+        ],
+        "explain": "\"Gado\" = Bed.",
+        "explainFr": "« Gado » = Lit."
+      },
+      {
+        "id": "ha-k6c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tebur\" mean?",
+        "questionFr": "Que veut dire « Tebur » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Bench",
+          "Table",
+          "Bed",
+          "Woven mat"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Banc",
+          "Table",
+          "Lit",
+          "Natte"
+        ],
+        "explain": "\"Tebur\" = Table.",
+        "explainFr": "« Tebur » = Table."
+      },
+      {
+        "id": "ha-k6c2-q5",
+        "type": "multiple-choice",
+        "question": "Grandma sits on the floor on a woven...",
+        "questionFr": "Grand-mère s'assoit par terre sur une...",
+        "correctAnswer": "Tabarma",
+        "options": [
+          "Tabarma",
+          "Kujera",
+          "Gado",
+          "Taga"
+        ],
+        "explain": "Tabarma = a woven mat.",
+        "explainFr": "Tabarma = une natte tissée."
+      },
+      {
+        "id": "ha-k6c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Tabarma\" mean?",
+        "questionFr": "Que veut dire « Tabarma » ?",
+        "correctAnswer": "Woven mat",
+        "options": [
+          "Woven mat",
+          "Chair",
+          "Bench",
+          "Table"
+        ],
+        "correctAnswerFr": "Natte",
+        "optionsFr": [
+          "Natte",
+          "Chaise",
+          "Banc",
+          "Table"
+        ],
+        "explain": "\"Tabarma\" = Woven mat.",
+        "explainFr": "« Tabarma » = Natte."
+      },
+      {
+        "id": "ha-k6c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Fitila\" mean?",
+        "questionFr": "Que veut dire « Fitila » ?",
+        "correctAnswer": "Lantern, lamp",
+        "options": [
+          "Bed",
+          "Table",
+          "Woven mat",
+          "Lantern, lamp"
+        ],
+        "correctAnswerFr": "Lanterne",
+        "optionsFr": [
+          "Lit",
+          "Table",
+          "Natte",
+          "Lanterne"
+        ],
+        "explain": "\"Fitila\" = Lantern, lamp.",
+        "explainFr": "« Fitila » = Lanterne."
+      },
+      {
+        "id": "ha-k6c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Benci\" mean?",
+        "questionFr": "Que veut dire « Benci » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Bench",
+          "Chair",
+          "Bed",
+          "Lantern, lamp"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Banc",
+          "Chaise",
+          "Lit",
+          "Lanterne"
+        ],
+        "explain": "\"Benci\" = Bench.",
+        "explainFr": "« Benci » = Banc."
+      },
+      {
+        "id": "ha-k6c2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa burodi a kan tebur.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa burodi a kan tebur. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa burodi a kan tebur.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6c2-q10",
+        "type": "type-answer",
+        "question": "Type \"Chair\" in Hausa",
+        "questionFr": "Écris « Chaise » en haoussa",
+        "correctAnswer": "Kujera",
+        "explain": "\"Kujera\" = Chair.",
+        "explainFr": "« Kujera » = Chaise."
+      },
+      {
+        "id": "ha-k6c2-q11",
+        "type": "type-answer",
+        "question": "Type \"Bed\" in Hausa",
+        "questionFr": "Écris « Lit » en haoussa",
+        "correctAnswer": "Gado",
+        "explain": "\"Gado\" = Bed.",
+        "explainFr": "« Gado » = Lit."
+      },
+      {
+        "id": "ha-k6c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Hausa?",
+        "questionFr": "Comment dit-on « Lit » en haoussa ?",
+        "correctAnswer": "Gado",
+        "options": [
+          "Fitila",
+          "Tebur",
+          "Gado",
+          "Tabarma"
+        ],
+        "explain": "\"Gado\" = Bed.",
+        "explainFr": "« Gado » = Lit."
+      },
+      {
+        "id": "ha-k6c2-q13",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "A kan gado",
+        "options": [
+          "A kan gado",
+          "A kan tebur",
+          "Cikin tukunya",
+          "A ƙarƙashin kujera"
+        ]
+      },
+      {
+        "id": "ha-k6c2-q14",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Hausa",
+        "questionFr": "Écris « Table » en haoussa",
+        "correctAnswer": "Tebur",
+        "explain": "\"Tebur\" = Table.",
+        "explainFr": "« Tebur » = Table."
+      },
+      {
+        "id": "ha-k6c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair\" in Hausa?",
+        "questionFr": "Comment dit-on « Chaise » en haoussa ?",
+        "correctAnswer": "Kujera",
+        "options": [
+          "Benci",
+          "Fitila",
+          "Kujera",
+          "Tebur"
+        ],
+        "explain": "\"Kujera\" = Chair.",
+        "explainFr": "« Kujera » = Chaise."
+      },
+      {
+        "id": "ha-k6c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bench\" in Hausa?",
+        "questionFr": "Comment dit-on « Banc » en haoussa ?",
+        "correctAnswer": "Benci",
+        "options": [
+          "Fitila",
+          "Tabarma",
+          "Tebur",
+          "Benci"
+        ],
+        "explain": "\"Benci\" = Bench.",
+        "explainFr": "« Benci » = Banc."
+      },
+      {
+        "id": "ha-k6c2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Sa shinkafa a ƙarƙashin benci.\"",
+        "questionFr": "Fais ce que dit Musa : « Sa shinkafa a ƙarƙashin benci. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the eggs in the basket",
+          "Put the rice on the table",
+          "Put the rice under the bench",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets les œufs dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz sous le banc",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Rice under the bench.",
+        "explainFr": "Le riz sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa shinkafa a ƙarƙashin benci.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lantern, lamp\" in Hausa?",
+        "questionFr": "Comment dit-on « Lanterne » en haoussa ?",
+        "correctAnswer": "Fitila",
+        "options": [
+          "Fitila",
+          "Kujera",
+          "Tabarma",
+          "Tebur"
+        ],
+        "explain": "\"Fitila\" = Lantern, lamp.",
+        "explainFr": "« Fitila » = Lanterne."
+      },
+      {
+        "id": "ha-k6c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Hausa?",
+        "questionFr": "Comment dit-on « Table » en haoussa ?",
+        "correctAnswer": "Tebur",
+        "options": [
+          "Fitila",
+          "Gado",
+          "Tabarma",
+          "Tebur"
+        ],
+        "explain": "\"Tebur\" = Table.",
+        "explainFr": "« Tebur » = Table."
+      },
+      {
+        "id": "ha-k6c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Woven mat\" in Hausa?",
+        "questionFr": "Comment dit-on « Natte » en haoussa ?",
+        "correctAnswer": "Tabarma",
+        "options": [
+          "Benci",
+          "Kujera",
+          "Tebur",
+          "Tabarma"
+        ],
+        "explain": "\"Tabarma\" = Woven mat.",
+        "explainFr": "« Tabarma » = Natte."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6c-3",
+    "stageId": "hausa-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Dabbobi: animals at home",
+    "titleFr": "Dabbobi : les animaux de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6c3-q1",
+        "type": "multiple-choice",
+        "question": "A goat walks into the yard eating Inna's vegetables! What is it?",
+        "questionFr": "Une chèvre entre dans la cour et mange les légumes d'Inna ! Qu'est-ce que c'est ?",
+        "correctAnswer": "Akuya",
+        "options": [
+          "Akuya",
+          "Kaza",
+          "Kare",
+          "Mage"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kai! Wannan akuya!",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k6c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Akuya\" mean?",
+        "questionFr": "Que veut dire « Akuya » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Dog",
+          "Chicken",
+          "Goat",
+          "Animal"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Chien",
+          "Poule",
+          "Chèvre",
+          "Animal"
+        ],
+        "explain": "\"Akuya\" = Goat.",
+        "explainFr": "« Akuya » = Chèvre."
+      },
+      {
+        "id": "ha-k6c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kaza\" mean?",
+        "questionFr": "Que veut dire « Kaza » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Goat",
+          "Chicken",
+          "Animal",
+          "Dog"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Chèvre",
+          "Poule",
+          "Animal",
+          "Chien"
+        ],
+        "explain": "\"Kaza\" = Chicken.",
+        "explainFr": "« Kaza » = Poule."
+      },
+      {
+        "id": "ha-k6c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kare\" mean?",
+        "questionFr": "Que veut dire « Kare » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Spider (Gizo of the tales)",
+          "Dog",
+          "Animal",
+          "Sheep"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Araignée (Gizo des contes)",
+          "Chien",
+          "Animal",
+          "Mouton"
+        ],
+        "explain": "\"Kare\" = Dog.",
+        "explainFr": "« Kare » = Chien."
+      },
+      {
+        "id": "ha-k6c3-q5",
+        "type": "multiple-choice",
+        "question": "Which animal lays eggs (ƙwai)?",
+        "questionFr": "Quel animal pond des œufs (ƙwai) ?",
+        "correctAnswer": "Kaza",
+        "options": [
+          "Kaza",
+          "Kare",
+          "Akuya",
+          "Mage"
+        ]
+      },
+      {
+        "id": "ha-k6c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mage\" mean?",
+        "questionFr": "Que veut dire « Mage » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Chicken",
+          "Cat",
+          "Goat",
+          "Animal"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Poule",
+          "Chat",
+          "Chèvre",
+          "Animal"
+        ],
+        "explain": "\"Mage\" = Cat.",
+        "explainFr": "« Mage » = Chat."
+      },
+      {
+        "id": "ha-k6c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tunkiya\" mean?",
+        "questionFr": "Que veut dire « Tunkiya » ?",
+        "correctAnswer": "Sheep",
+        "options": [
+          "Cat",
+          "Goat",
+          "Spider (Gizo of the tales)",
+          "Sheep"
+        ],
+        "correctAnswerFr": "Mouton",
+        "optionsFr": [
+          "Chat",
+          "Chèvre",
+          "Araignée (Gizo des contes)",
+          "Mouton"
+        ],
+        "explain": "\"Tunkiya\" = Sheep.",
+        "explainFr": "« Tunkiya » = Mouton."
+      },
+      {
+        "id": "ha-k6c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Dabba\" mean?",
+        "questionFr": "Que veut dire « Dabba » ?",
+        "correctAnswer": "Animal",
+        "options": [
+          "Goat",
+          "Spider (Gizo of the tales)",
+          "Cat",
+          "Animal"
+        ],
+        "correctAnswerFr": "Animal",
+        "optionsFr": [
+          "Chèvre",
+          "Araignée (Gizo des contes)",
+          "Chat",
+          "Animal"
+        ],
+        "explain": "\"Dabba\" = Animal.",
+        "explainFr": "« Dabba » = Animal."
+      },
+      {
+        "id": "ha-k6c3-q9",
+        "type": "multiple-choice",
+        "question": "Which animal guards the house and barks?",
+        "questionFr": "Quel animal garde la maison et aboie ?",
+        "correctAnswer": "Kare",
+        "options": [
+          "Kare",
+          "Mage",
+          "Tunkiya",
+          "Gizo"
+        ]
+      },
+      {
+        "id": "ha-k6c3-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Gizo\" mean?",
+        "questionFr": "Que veut dire « Gizo » ?",
+        "correctAnswer": "Spider (Gizo of the tales)",
+        "options": [
+          "Spider (Gizo of the tales)",
+          "Chicken",
+          "Goat",
+          "Sheep"
+        ],
+        "correctAnswerFr": "Araignée (Gizo des contes)",
+        "optionsFr": [
+          "Araignée (Gizo des contes)",
+          "Poule",
+          "Chèvre",
+          "Mouton"
+        ],
+        "explain": "\"Gizo\" = the spider, the trickster of Hausa folk tales, with his wife Ƙoƙi.",
+        "explainFr": "« Gizo » = l'araignée, le rusé des contes haoussa, avec sa femme Ƙoƙi."
+      },
+      {
+        "id": "ha-k6c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sheep\" in Hausa?",
+        "questionFr": "Comment dit-on « Mouton » en haoussa ?",
+        "correctAnswer": "Tunkiya",
+        "options": [
+          "Gizo",
+          "Mage",
+          "Dabba",
+          "Tunkiya"
+        ],
+        "explain": "\"Tunkiya\" = Sheep.",
+        "explainFr": "« Tunkiya » = Mouton."
+      },
+      {
+        "id": "ha-k6c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat\" in Hausa?",
+        "questionFr": "Comment dit-on « Chèvre » en haoussa ?",
+        "correctAnswer": "Akuya",
+        "options": [
+          "Tunkiya",
+          "Dabba",
+          "Akuya",
+          "Kaza"
+        ],
+        "explain": "\"Akuya\" = Goat.",
+        "explainFr": "« Akuya » = Chèvre."
+      },
+      {
+        "id": "ha-k6c3-q13",
+        "type": "multiple-choice",
+        "question": "Who is the clever trickster in Hausa stories?",
+        "questionFr": "Qui est le rusé des contes haoussa ?",
+        "correctAnswer": "Gizo",
+        "options": [
+          "Gizo",
+          "Kare",
+          "Kaza",
+          "Akuya"
+        ]
+      },
+      {
+        "id": "ha-k6c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Hausa?",
+        "questionFr": "Comment dit-on « Chien » en haoussa ?",
+        "correctAnswer": "Kare",
+        "options": [
+          "Tunkiya",
+          "Gizo",
+          "Kare",
+          "Akuya"
+        ],
+        "explain": "\"Kare\" = Dog.",
+        "explainFr": "« Kare » = Chien."
+      },
+      {
+        "id": "ha-k6c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Spider (Gizo of the tales)\" in Hausa?",
+        "questionFr": "Comment dit-on « Araignée (Gizo des contes) » en haoussa ?",
+        "correctAnswer": "Gizo",
+        "options": [
+          "Kaza",
+          "Gizo",
+          "Mage",
+          "Akuya"
+        ],
+        "explain": "\"Gizo\" = the spider, the trickster of Hausa folk tales, with his wife Ƙoƙi.",
+        "explainFr": "« Gizo » = l'araignée, le rusé des contes haoussa, avec sa femme Ƙoƙi."
+      },
+      {
+        "id": "ha-k6c3-q16",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Hausa",
+        "questionFr": "Écris « Chèvre » en haoussa",
+        "correctAnswer": "Akuya",
+        "explain": "\"Akuya\" = Goat.",
+        "explainFr": "« Akuya » = Chèvre."
+      },
+      {
+        "id": "ha-k6c3-q17",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Hausa.",
+        "questionFr": "Écris « chat » en haoussa.",
+        "correctAnswer": "Mage",
+        "acceptedAnswers": [
+          "Kyanwa"
+        ]
+      },
+      {
+        "id": "ha-k6c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Hausa?",
+        "questionFr": "Comment dit-on « Poule » en haoussa ?",
+        "correctAnswer": "Kaza",
+        "options": [
+          "Akuya",
+          "Kaza",
+          "Mage",
+          "Tunkiya"
+        ],
+        "explain": "\"Kaza\" = Chicken.",
+        "explainFr": "« Kaza » = Poule."
+      },
+      {
+        "id": "ha-k6c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Animal\" in Hausa?",
+        "questionFr": "Comment dit-on « Animal » en haoussa ?",
+        "correctAnswer": "Dabba",
+        "options": [
+          "Mage",
+          "Kare",
+          "Dabba",
+          "Tunkiya"
+        ],
+        "explain": "\"Dabba\" = Animal.",
+        "explainFr": "« Dabba » = Animal."
+      },
+      {
+        "id": "ha-k6c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Hausa?",
+        "questionFr": "Comment dit-on « Chat » en haoussa ?",
+        "correctAnswer": "Mage",
+        "options": [
+          "Mage",
+          "Gizo",
+          "Kaza",
+          "Dabba"
+        ],
+        "explain": "\"Mage\" = Cat.",
+        "explainFr": "« Mage » = Chat."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6c-4",
+    "stageId": "hausa-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ina yake? Where things are",
+    "titleFr": "Ina yake ? Où sont les choses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6c4-q1",
+        "type": "multiple-choice",
+        "question": "Musa: \"Ina hulata take?\" It is under the chair.",
+        "questionFr": "Musa : « Ina hulata take ? » Il est sous la chaise.",
+        "correctAnswer": "Tana ƙarƙashin kujera",
+        "options": [
+          "Tana ƙarƙashin kujera",
+          "Tana kan kujera",
+          "Tana cikin tukunya",
+          "Tana waje"
+        ],
+        "explain": "\"Hula\" is feminine, so \"take\" and \"tana\".",
+        "explainFr": "« Hula » est féminin, donc « take » et « tana ».",
+        "talk": {
+          "who": "ugo",
+          "line": "Ina hulata take?",
+          "reply": "Na gode!"
+        }
+      },
+      {
+        "id": "ha-k6c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ina ... yake?\" mean?",
+        "questionFr": "Que veut dire « Ina ... yake? » ?",
+        "correctAnswer": "Where is ...?",
+        "options": [
+          "In front of",
+          "Where is ...?",
+          "Under",
+          "On"
+        ],
+        "correctAnswerFr": "Où est ... ?",
+        "optionsFr": [
+          "Devant",
+          "Où est ... ?",
+          "Sous",
+          "Sur"
+        ],
+        "explain": "\"Ina ... yake?\" = Where is ...?",
+        "explainFr": "« Ina ... yake? » = Où est ... ?"
+      },
+      {
+        "id": "ha-k6c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Gefe\" mean?",
+        "questionFr": "Que veut dire « Gefe » ?",
+        "correctAnswer": "Side, beside",
+        "options": [
+          "Where is ...?",
+          "Side, beside",
+          "On",
+          "Under"
+        ],
+        "correctAnswerFr": "Côté, à côté",
+        "optionsFr": [
+          "Où est ... ?",
+          "Côté, à côté",
+          "Sur",
+          "Sous"
+        ],
+        "explain": "\"Gefe\" = Side, beside.",
+        "explainFr": "« Gefe » = Côté, à côté."
+      },
+      {
+        "id": "ha-k6c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Gaban\" mean?",
+        "questionFr": "Que veut dire « Gaban » ?",
+        "correctAnswer": "In front of",
+        "options": [
+          "Behind; after",
+          "Where is ...?",
+          "Under",
+          "In front of"
+        ],
+        "correctAnswerFr": "Devant",
+        "optionsFr": [
+          "Derrière ; après",
+          "Où est ... ?",
+          "Sous",
+          "Devant"
+        ],
+        "explain": "\"Gaban\" = In front of.",
+        "explainFr": "« Gaban » = Devant."
+      },
+      {
+        "id": "ha-k6c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa ƙwai cikin kwando.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa ƙwai cikin kwando. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the bread in the basket",
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the oil under the bench"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le pain dans le panier",
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets l'huile sous le banc"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa ƙwai cikin kwando.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bayan\" mean?",
+        "questionFr": "Que veut dire « Bayan » ?",
+        "correctAnswer": "Behind; after",
+        "options": [
+          "Under",
+          "Where is ...?",
+          "On",
+          "Behind; after"
+        ],
+        "correctAnswerFr": "Derrière ; après",
+        "optionsFr": [
+          "Sous",
+          "Où est ... ?",
+          "Sur",
+          "Derrière ; après"
+        ],
+        "explain": "\"Bayan\" = Behind; after.",
+        "explainFr": "« Bayan » = Derrière ; après."
+      },
+      {
+        "id": "ha-k6c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"A kan\" mean?",
+        "questionFr": "Que veut dire « A kan » ?",
+        "correctAnswer": "On",
+        "options": [
+          "Behind; after",
+          "Side, beside",
+          "On",
+          "Under"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Derrière ; après",
+          "Côté, à côté",
+          "Sur",
+          "Sous"
+        ],
+        "explain": "\"A kan\" = On.",
+        "explainFr": "« A kan » = Sur."
+      },
+      {
+        "id": "ha-k6c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"A ƙarƙashin\" mean?",
+        "questionFr": "Que veut dire « A ƙarƙashin » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "On",
+          "Behind; after",
+          "Under",
+          "Side, beside"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Sur",
+          "Derrière ; après",
+          "Sous",
+          "Côté, à côté"
+        ],
+        "explain": "\"A ƙarƙashin\" = Under.",
+        "explainFr": "« A ƙarƙashin » = Sous."
+      },
+      {
+        "id": "ha-k6c4-q9",
+        "type": "multiple-choice",
+        "question": "The cat sleeps behind the house. Which word?",
+        "questionFr": "Le chat dort derrière la maison. Quel mot ?",
+        "correctAnswer": "Bayan",
+        "options": [
+          "Bayan",
+          "Gaban",
+          "A kan",
+          "Cikin"
+        ]
+      },
+      {
+        "id": "ha-k6c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Hausa?",
+        "questionFr": "Comment dit-on « Sous » en haoussa ?",
+        "correctAnswer": "A ƙarƙashin",
+        "options": [
+          "Ina ... yake?",
+          "Bayan",
+          "A ƙarƙashin",
+          "Gaban"
+        ],
+        "explain": "\"A ƙarƙashin\" = Under.",
+        "explainFr": "« A ƙarƙashin » = Sous."
+      },
+      {
+        "id": "ha-k6c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Side, beside\" in Hausa?",
+        "questionFr": "Comment dit-on « Côté, à côté » en haoussa ?",
+        "correctAnswer": "Gefe",
+        "options": [
+          "A kan",
+          "Bayan",
+          "A ƙarƙashin",
+          "Gefe"
+        ],
+        "explain": "\"Gefe\" = Side, beside.",
+        "explainFr": "« Gefe » = Côté, à côté."
+      },
+      {
+        "id": "ha-k6c4-q12",
+        "type": "type-answer",
+        "question": "Type \"Side, beside\" in Hausa",
+        "questionFr": "Écris « Côté, à côté » en haoussa",
+        "correctAnswer": "Gefe",
+        "explain": "\"Gefe\" = Side, beside.",
+        "explainFr": "« Gefe » = Côté, à côté."
+      },
+      {
+        "id": "ha-k6c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Sa man ja a ƙarƙashin benci.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Sa man ja a ƙarƙashin benci. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the sugar on the table"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le sucre sur la table"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa man ja a ƙarƙashin benci.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is ...?\" in Hausa?",
+        "questionFr": "Comment dit-on « Où est ... ? » en haoussa ?",
+        "correctAnswer": "Ina ... yake?",
+        "options": [
+          "Gefe",
+          "Ina ... yake?",
+          "Gaban",
+          "A kan"
+        ],
+        "explain": "\"Ina ... yake?\" = Where is ...?",
+        "explainFr": "« Ina ... yake? » = Où est ... ?"
+      },
+      {
+        "id": "ha-k6c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Behind; after\" in Hausa?",
+        "questionFr": "Comment dit-on « Derrière ; après » en haoussa ?",
+        "correctAnswer": "Bayan",
+        "options": [
+          "Gefe",
+          "Gaban",
+          "Bayan",
+          "A kan"
+        ],
+        "explain": "\"Bayan\" = Behind; after.",
+        "explainFr": "« Bayan » = Derrière ; après."
+      },
+      {
+        "id": "ha-k6c4-q16",
+        "type": "type-answer",
+        "question": "Type \"Where is ...?\" in Hausa",
+        "questionFr": "Écris « Où est ... ? » en haoussa",
+        "correctAnswer": "Ina ... yake",
+        "explain": "\"Ina ... yake?\" = Where is ...?",
+        "explainFr": "« Ina ... yake? » = Où est ... ?"
+      },
+      {
+        "id": "ha-k6c4-q17",
+        "type": "multiple-choice",
+        "question": "The goat stands in front of the door. Which word?",
+        "questionFr": "La chèvre est devant la porte. Quel mot ?",
+        "correctAnswer": "Gaban",
+        "options": [
+          "Gaban",
+          "Bayan",
+          "A ƙarƙashin",
+          "Gefe"
+        ]
+      },
+      {
+        "id": "ha-k6c4-q18",
+        "type": "type-answer",
+        "question": "Type \"In front of\" in Hausa",
+        "questionFr": "Écris « Devant » en haoussa",
+        "correctAnswer": "Gaban",
+        "explain": "\"Gaban\" = In front of.",
+        "explainFr": "« Gaban » = Devant."
+      },
+      {
+        "id": "ha-k6c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"On\" in Hausa?",
+        "questionFr": "Comment dit-on « Sur » en haoussa ?",
+        "correctAnswer": "A kan",
+        "options": [
+          "Ina ... yake?",
+          "Gaban",
+          "A ƙarƙashin",
+          "A kan"
+        ],
+        "explain": "\"A kan\" = On.",
+        "explainFr": "« A kan » = Sur."
+      },
+      {
+        "id": "ha-k6c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"In front of\" in Hausa?",
+        "questionFr": "Comment dit-on « Devant » en haoussa ?",
+        "correctAnswer": "Gaban",
+        "options": [
+          "Gaban",
+          "Bayan",
+          "Ina ... yake?",
+          "A ƙarƙashin"
+        ],
+        "explain": "\"Gaban\" = In front of.",
+        "explainFr": "« Gaban » = Devant."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6c-5",
+    "stageId": "hausa-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the house chest",
+    "titleFr": "Révision : le coffre de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is ...?\" in Hausa?",
+        "questionFr": "Comment dit-on « Où est ... ? » en haoussa ?",
+        "correctAnswer": "Ina ... yake?",
+        "options": [
+          "Gefe",
+          "Ina ... yake?",
+          "Gaban",
+          "A kan"
+        ],
+        "explain": "\"Ina ... yake?\" = Where is ...?",
+        "explainFr": "« Ina ... yake? » = Où est ... ?"
+      },
+      {
+        "id": "ha-k6c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside the house\" in Hausa?",
+        "questionFr": "Comment dit-on « Dans la maison » en haoussa ?",
+        "correctAnswer": "Cikin gida",
+        "options": [
+          "Ƙofa",
+          "Ɗaki",
+          "Cikin gida",
+          "Waje"
+        ],
+        "explain": "\"Cikin gida\" = Inside the house.",
+        "explainFr": "« Cikin gida » = Dans la maison."
+      },
+      {
+        "id": "ha-k6c5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa ƙwai cikin kwando.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa ƙwai cikin kwando. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the bread in the basket",
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the oil under the bench"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le pain dans le panier",
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets l'huile sous le banc"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa ƙwai cikin kwando.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Dabba\" mean?",
+        "questionFr": "Que veut dire « Dabba » ?",
+        "correctAnswer": "Animal",
+        "options": [
+          "Goat",
+          "Spider (Gizo of the tales)",
+          "Cat",
+          "Animal"
+        ],
+        "correctAnswerFr": "Animal",
+        "optionsFr": [
+          "Chèvre",
+          "Araignée (Gizo des contes)",
+          "Chat",
+          "Animal"
+        ],
+        "explain": "\"Dabba\" = Animal.",
+        "explainFr": "« Dabba » = Animal."
+      },
+      {
+        "id": "ha-k6c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Woven mat\" in Hausa?",
+        "questionFr": "Comment dit-on « Natte » en haoussa ?",
+        "correctAnswer": "Tabarma",
+        "options": [
+          "Benci",
+          "Kujera",
+          "Tebur",
+          "Tabarma"
+        ],
+        "explain": "\"Tabarma\" = Woven mat.",
+        "explainFr": "« Tabarma » = Natte."
+      },
+      {
+        "id": "ha-k6c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Hausa?",
+        "questionFr": "Comment dit-on « Dehors » en haoussa ?",
+        "correctAnswer": "Waje",
+        "options": [
+          "Tsakar gida",
+          "Waje",
+          "Ɗaki",
+          "Taga"
+        ],
+        "explain": "\"Waje\" = Outside.",
+        "explainFr": "« Waje » = Dehors."
+      },
+      {
+        "id": "ha-k6c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙofa\" mean?",
+        "questionFr": "Que veut dire « Ƙofa » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Door",
+          "Outside",
+          "Room",
+          "Courtyard"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Porte",
+          "Dehors",
+          "Chambre, pièce",
+          "Cour intérieure"
+        ],
+        "explain": "\"Ƙofa\" = Door.",
+        "explainFr": "« Ƙofa » = Porte."
+      },
+      {
+        "id": "ha-k6c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Room\" in Hausa?",
+        "questionFr": "Comment dit-on « Chambre, pièce » en haoussa ?",
+        "correctAnswer": "Ɗaki",
+        "options": [
+          "Ɗaki",
+          "Taga",
+          "Waje",
+          "Ƙofa"
+        ],
+        "explain": "\"Ɗaki\" = Room.",
+        "explainFr": "« Ɗaki » = Chambre, pièce."
+      },
+      {
+        "id": "ha-k6c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Tebur\" mean?",
+        "questionFr": "Que veut dire « Tebur » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Bench",
+          "Table",
+          "Bed",
+          "Woven mat"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Banc",
+          "Table",
+          "Lit",
+          "Natte"
+        ],
+        "explain": "\"Tebur\" = Table.",
+        "explainFr": "« Tebur » = Table."
+      },
+      {
+        "id": "ha-k6c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Hausa?",
+        "questionFr": "Comment dit-on « Table » en haoussa ?",
+        "correctAnswer": "Tebur",
+        "options": [
+          "Fitila",
+          "Gado",
+          "Tabarma",
+          "Tebur"
+        ],
+        "explain": "\"Tebur\" = Table.",
+        "explainFr": "« Tebur » = Table."
+      },
+      {
+        "id": "ha-k6c5-q11",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "\"Wannan ɗakina ne\" = this is my room.",
+        "explainFr": "« Wannan ɗakina ne » = voici ma chambre.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Wannan ɗakina ne. Rufe ƙofa."
+        }
+      },
+      {
+        "id": "ha-k6c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Hausa?",
+        "questionFr": "Comment dit-on « Poule » en haoussa ?",
+        "correctAnswer": "Kaza",
+        "options": [
+          "Akuya",
+          "Kaza",
+          "Mage",
+          "Tunkiya"
+        ],
+        "explain": "\"Kaza\" = Chicken.",
+        "explainFr": "« Kaza » = Poule."
+      },
+      {
+        "id": "ha-k6c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Mage\" mean?",
+        "questionFr": "Que veut dire « Mage » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Chicken",
+          "Cat",
+          "Goat",
+          "Animal"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Poule",
+          "Chat",
+          "Chèvre",
+          "Animal"
+        ],
+        "explain": "\"Mage\" = Cat.",
+        "explainFr": "« Mage » = Chat."
+      },
+      {
+        "id": "ha-k6c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Side, beside\" in Hausa?",
+        "questionFr": "Comment dit-on « Côté, à côté » en haoussa ?",
+        "correctAnswer": "Gefe",
+        "options": [
+          "A kan",
+          "Bayan",
+          "A ƙarƙashin",
+          "Gefe"
+        ],
+        "explain": "\"Gefe\" = Side, beside.",
+        "explainFr": "« Gefe » = Côté, à côté."
+      },
+      {
+        "id": "ha-k6c5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Kare\" mean?",
+        "questionFr": "Que veut dire « Kare » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Spider (Gizo of the tales)",
+          "Dog",
+          "Animal",
+          "Sheep"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Araignée (Gizo des contes)",
+          "Chien",
+          "Animal",
+          "Mouton"
+        ],
+        "explain": "\"Kare\" = Dog.",
+        "explainFr": "« Kare » = Chien."
+      },
+      {
+        "id": "ha-k6c5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Sa shinkafa a ƙarƙashin benci.\"",
+        "questionFr": "Fais ce que dit Musa : « Sa shinkafa a ƙarƙashin benci. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the eggs in the basket",
+          "Put the rice on the table",
+          "Put the rice under the bench",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets les œufs dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz sous le banc",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Rice under the bench.",
+        "explainFr": "Le riz sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa shinkafa a ƙarƙashin benci.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6c5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Behind; after\" in Hausa?",
+        "questionFr": "Comment dit-on « Derrière ; après » en haoussa ?",
+        "correctAnswer": "Bayan",
+        "options": [
+          "Gefe",
+          "Gaban",
+          "Bayan",
+          "A kan"
+        ],
+        "explain": "\"Bayan\" = Behind; after.",
+        "explainFr": "« Bayan » = Derrière ; après."
+      },
+      {
+        "id": "ha-k6c5-q18",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Hausa",
+        "questionFr": "Écris « Chèvre » en haoussa",
+        "correctAnswer": "Akuya",
+        "explain": "\"Akuya\" = Goat.",
+        "explainFr": "« Akuya » = Chèvre."
+      },
+      {
+        "id": "ha-k6c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Kujera\" mean?",
+        "questionFr": "Que veut dire « Kujera » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Bench",
+          "Bed",
+          "Woven mat",
+          "Chair"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Banc",
+          "Lit",
+          "Natte",
+          "Chaise"
+        ],
+        "explain": "\"Kujera\" = Chair.",
+        "explainFr": "« Kujera » = Chaise."
+      },
+      {
+        "id": "ha-k6c5-q20",
+        "type": "type-answer",
+        "question": "Type \"In front of\" in Hausa",
+        "questionFr": "Écris « Devant » en haoussa",
+        "correctAnswer": "Gaban",
+        "explain": "\"Gaban\" = In front of.",
+        "explainFr": "« Gaban » = Devant."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6c-6",
+    "stageId": "hausa-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Tsakar gida: a day in the compound",
+    "titleFr": "Tsakar gida : une journée dans la cour",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6c6-q1",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open up to see the courtyard.",
+        "explainFr": "Ouvre pour voir la cour.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ina kwana! Buɗe ƙofa, mu ga tsakar gida."
+        }
+      },
+      {
+        "id": "ha-k6c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tebur\" mean?",
+        "questionFr": "Que veut dire « Tebur » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Bench",
+          "Table",
+          "Bed",
+          "Woven mat"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Banc",
+          "Table",
+          "Lit",
+          "Natte"
+        ],
+        "explain": "\"Tebur\" = Table.",
+        "explainFr": "« Tebur » = Table."
+      },
+      {
+        "id": "ha-k6c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙofa\" mean?",
+        "questionFr": "Que veut dire « Ƙofa » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Door",
+          "Outside",
+          "Room",
+          "Courtyard"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Porte",
+          "Dehors",
+          "Chambre, pièce",
+          "Cour intérieure"
+        ],
+        "explain": "\"Ƙofa\" = Door.",
+        "explainFr": "« Ƙofa » = Porte."
+      },
+      {
+        "id": "ha-k6c6-q4",
+        "type": "multiple-choice",
+        "question": "The chickens are out. Amina shouts \"Kaji sun fita!\" What happened?",
+        "questionFr": "Les poules sont sorties. Amina crie « Kaji sun fita ! » Que s'est-il passé ?",
+        "correctAnswer": "The chickens got out",
+        "options": [
+          "The chickens got out",
+          "The dog is sleeping",
+          "The goat is eating",
+          "The cat is lost"
+        ],
+        "correctAnswerFr": "Les poules sont sorties",
+        "optionsFr": [
+          "Les poules sont sorties",
+          "Le chien dort",
+          "La chèvre mange",
+          "Le chat est perdu"
+        ],
+        "explain": "\"Kaji\" = chickens (plural of kaza).",
+        "explainFr": "« Kaji » = des poules (pluriel de kaza)."
+      },
+      {
+        "id": "ha-k6c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Side, beside\" in Hausa?",
+        "questionFr": "Comment dit-on « Côté, à côté » en haoussa ?",
+        "correctAnswer": "Gefe",
+        "options": [
+          "A kan",
+          "Bayan",
+          "A ƙarƙashin",
+          "Gefe"
+        ],
+        "explain": "\"Gefe\" = Side, beside.",
+        "explainFr": "« Gefe » = Côté, à côté."
+      },
+      {
+        "id": "ha-k6c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gado\" mean?",
+        "questionFr": "Que veut dire « Gado » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Bed",
+          "Woven mat",
+          "Bench",
+          "Table"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Lit",
+          "Natte",
+          "Banc",
+          "Table"
+        ],
+        "explain": "\"Gado\" = Bed.",
+        "explainFr": "« Gado » = Lit."
+      },
+      {
+        "id": "ha-k6c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa ƙwan kaza cikin kwando.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa ƙwan kaza cikin kwando. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the rice in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le riz dans le panier"
+        ],
+        "explain": "Collect the eggs.",
+        "explainFr": "Ramasse les œufs.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa ƙwan kaza cikin kwando.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6c6-q8",
+        "type": "multiple-choice",
+        "question": "The children play in the tsakar gida. Where are they?",
+        "questionFr": "Les enfants jouent dans la tsakar gida. Où sont-ils ?",
+        "correctAnswer": "In the courtyard",
+        "options": [
+          "In the courtyard",
+          "In the kitchen",
+          "At school",
+          "In bed"
+        ],
+        "correctAnswerFr": "Dans la cour",
+        "optionsFr": [
+          "Dans la cour",
+          "Dans la cuisine",
+          "À l'école",
+          "Au lit"
+        ]
+      },
+      {
+        "id": "ha-k6c6-q9",
+        "type": "type-answer",
+        "question": "Type \"Chair\" in Hausa",
+        "questionFr": "Écris « Chaise » en haoussa",
+        "correctAnswer": "Kujera",
+        "explain": "\"Kujera\" = Chair.",
+        "explainFr": "« Kujera » = Chaise."
+      },
+      {
+        "id": "ha-k6c6-q10",
+        "type": "multiple-choice",
+        "question": "Where is Inna? \"Tana ɗakin girki.\" Where?",
+        "questionFr": "Où est Inna ? « Tana ɗakin girki. » Où ?",
+        "correctAnswer": "In the kitchen",
+        "options": [
+          "In the kitchen",
+          "In the yard",
+          "At the market",
+          "At school"
+        ],
+        "correctAnswerFr": "Dans la cuisine",
+        "optionsFr": [
+          "Dans la cuisine",
+          "Dans la cour",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "ha-k6c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Bayan\" mean?",
+        "questionFr": "Que veut dire « Bayan » ?",
+        "correctAnswer": "Behind; after",
+        "options": [
+          "Under",
+          "Where is ...?",
+          "On",
+          "Behind; after"
+        ],
+        "correctAnswerFr": "Derrière ; après",
+        "optionsFr": [
+          "Sous",
+          "Où est ... ?",
+          "Sur",
+          "Derrière ; après"
+        ],
+        "explain": "\"Bayan\" = Behind; after.",
+        "explainFr": "« Bayan » = Derrière ; après."
+      },
+      {
+        "id": "ha-k6c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sheep\" in Hausa?",
+        "questionFr": "Comment dit-on « Mouton » en haoussa ?",
+        "correctAnswer": "Tunkiya",
+        "options": [
+          "Gizo",
+          "Mage",
+          "Dabba",
+          "Tunkiya"
+        ],
+        "explain": "\"Tunkiya\" = Sheep.",
+        "explainFr": "« Tunkiya » = Mouton."
+      },
+      {
+        "id": "ha-k6c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa itace cikin wuta.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa itace cikin wuta. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the salt in the soup",
+          "Put the plates in the fire"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le sel dans la soupe",
+          "Mets les assiettes dans le feu"
+        ],
+        "explain": "Help Inna: wood on the fire.",
+        "explainFr": "Aide Inna : du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sa itace cikin wuta.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6c6-q14",
+        "type": "multiple-choice",
+        "question": "Who is the clever trickster in Hausa stories?",
+        "questionFr": "Qui est le rusé des contes haoussa ?",
+        "correctAnswer": "Gizo",
+        "options": [
+          "Gizo",
+          "Kare",
+          "Kaza",
+          "Akuya"
+        ]
+      },
+      {
+        "id": "ha-k6c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside the house\" in Hausa?",
+        "questionFr": "Comment dit-on « Dans la maison » en haoussa ?",
+        "correctAnswer": "Cikin gida",
+        "options": [
+          "Ƙofa",
+          "Ɗaki",
+          "Cikin gida",
+          "Waje"
+        ],
+        "explain": "\"Cikin gida\" = Inside the house.",
+        "explainFr": "« Cikin gida » = Dans la maison."
+      },
+      {
+        "id": "ha-k6c6-q16",
+        "type": "multiple-choice",
+        "question": "Gizo the spider is under the bench! Where?",
+        "questionFr": "Gizo l'araignée est sous le banc ! Où ?",
+        "correctAnswer": "A ƙarƙashin benci",
+        "options": [
+          "A ƙarƙashin benci",
+          "A kan benci",
+          "Cikin tukunya",
+          "Waje"
+        ]
+      },
+      {
+        "id": "ha-k6c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Waje\" mean?",
+        "questionFr": "Que veut dire « Waje » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Outside",
+          "Inside the house",
+          "Room",
+          "Door"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Dehors",
+          "Dans la maison",
+          "Chambre, pièce",
+          "Porte"
+        ],
+        "explain": "\"Waje\" = Outside.",
+        "explainFr": "« Waje » = Dehors."
+      },
+      {
+        "id": "ha-k6c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Woven mat\" in Hausa?",
+        "questionFr": "Comment dit-on « Natte » en haoussa ?",
+        "correctAnswer": "Tabarma",
+        "options": [
+          "Benci",
+          "Kujera",
+          "Tebur",
+          "Tabarma"
+        ],
+        "explain": "\"Tabarma\" = Woven mat.",
+        "explainFr": "« Tabarma » = Natte."
+      },
+      {
+        "id": "ha-k6c6-q19",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: lantern out.",
+        "explainFr": "La nuit : éteins la lanterne.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Dare ya yi. Kashe fitila."
+        }
+      },
+      {
+        "id": "ha-k6c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"A ƙarƙashin\" mean?",
+        "questionFr": "Que veut dire « A ƙarƙashin » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "On",
+          "Behind; after",
+          "Under",
+          "Side, beside"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Sur",
+          "Derrière ; après",
+          "Sous",
+          "Côté, à côté"
+        ],
+        "explain": "\"A ƙarƙashin\" = Under.",
+        "explainFr": "« A ƙarƙashin » = Sous."
+      }
+    ]
+  },
+  {
+    "id": "ha-k6c-7",
+    "stageId": "hausa-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Jarrabawar gida: the house test",
+    "titleFr": "Jarrabawar gida : l'épreuve de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k6c7-q1",
+        "type": "multiple-choice",
+        "question": "The house test. \"Ina mage take?\" The cat is on the bed.",
+        "questionFr": "L'épreuve de la maison. « Ina mage take ? » Le chat est sur le lit.",
+        "correctAnswer": "Tana kan gado",
+        "options": [
+          "Tana kan gado",
+          "Tana ƙarƙashin gado",
+          "Tana waje",
+          "Tana cikin tukunya"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ina mage take?",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k6c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Hausa?",
+        "questionFr": "Comment dit-on « Lit » en haoussa ?",
+        "correctAnswer": "Gado",
+        "options": [
+          "Fitila",
+          "Tebur",
+          "Gado",
+          "Tabarma"
+        ],
+        "explain": "\"Gado\" = Bed.",
+        "explainFr": "« Gado » = Lit."
+      },
+      {
+        "id": "ha-k6c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Hausa?",
+        "questionFr": "Comment dit-on « Dehors » en haoussa ?",
+        "correctAnswer": "Waje",
+        "options": [
+          "Tsakar gida",
+          "Waje",
+          "Ɗaki",
+          "Taga"
+        ],
+        "explain": "\"Waje\" = Outside.",
+        "explainFr": "« Waje » = Dehors."
+      },
+      {
+        "id": "ha-k6c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Hausa?",
+        "questionFr": "Comment dit-on « Porte » en haoussa ?",
+        "correctAnswer": "Ƙofa",
+        "options": [
+          "Waje",
+          "Ƙofa",
+          "Ɗaki",
+          "Tsakar gida"
+        ],
+        "explain": "\"Ƙofa\" = Door.",
+        "explainFr": "« Ƙofa » = Porte."
+      },
+      {
+        "id": "ha-k6c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Spider (Gizo of the tales)\" in Hausa?",
+        "questionFr": "Comment dit-on « Araignée (Gizo des contes) » en haoussa ?",
+        "correctAnswer": "Gizo",
+        "options": [
+          "Kaza",
+          "Gizo",
+          "Mage",
+          "Akuya"
+        ],
+        "explain": "\"Gizo\" = the spider, the trickster of Hausa folk tales, with his wife Ƙoƙi.",
+        "explainFr": "« Gizo » = l'araignée, le rusé des contes haoussa, avec sa femme Ƙoƙi."
+      },
+      {
+        "id": "ha-k6c7-m5",
+        "type": "multiple-choice",
+        "question": "Amina asks you to do something. Tap it in her room.",
+        "questionFr": "Amina te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open up to see the courtyard.",
+        "explainFr": "Ouvre pour voir la cour.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ina kwana! Buɗe ƙofa, mu ga tsakar gida."
+        }
+      },
+      {
+        "id": "ha-k6c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Tunkiya\" mean?",
+        "questionFr": "Que veut dire « Tunkiya » ?",
+        "correctAnswer": "Sheep",
+        "options": [
+          "Cat",
+          "Goat",
+          "Spider (Gizo of the tales)",
+          "Sheep"
+        ],
+        "correctAnswerFr": "Mouton",
+        "optionsFr": [
+          "Chat",
+          "Chèvre",
+          "Araignée (Gizo des contes)",
+          "Mouton"
+        ],
+        "explain": "\"Tunkiya\" = Sheep.",
+        "explainFr": "« Tunkiya » = Mouton."
+      },
+      {
+        "id": "ha-k6c7-m7",
+        "type": "type-answer",
+        "question": "Type \"Chair\" in Hausa",
+        "questionFr": "Écris « Chaise » en haoussa",
+        "correctAnswer": "Kujera",
+        "explain": "\"Kujera\" = Chair.",
+        "explainFr": "« Kujera » = Chaise."
+      },
+      {
+        "id": "ha-k6c7-m8",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Sa ƙwan kaza cikin kwando.\"",
+        "questionFr": "Fais ce que dit Amina : « Sa ƙwan kaza cikin kwando. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the rice in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le riz dans le panier"
+        ],
+        "explain": "Collect the eggs.",
+        "explainFr": "Ramasse les œufs.",
+        "act": {
+          "scene": "shop",
+          "line": "Sa ƙwan kaza cikin kwando.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ha-k6c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Courtyard\" in Hausa?",
+        "questionFr": "Comment dit-on « Cour intérieure » en haoussa ?",
+        "correctAnswer": "Tsakar gida",
+        "options": [
+          "Taga",
+          "Tsakar gida",
+          "Waje",
+          "Ɗaki"
+        ],
+        "explain": "\"Tsakar gida\" = the middle of the compound: the open yard inside the walls.",
+        "explainFr": "« Tsakar gida » = le milieu de la concession : la cour à l'intérieur des murs."
+      },
+      {
+        "id": "ha-k6c7-m10",
+        "type": "type-answer",
+        "question": "Type \"Side, beside\" in Hausa",
+        "questionFr": "Écris « Côté, à côté » en haoussa",
+        "correctAnswer": "Gefe",
+        "explain": "\"Gefe\" = Side, beside.",
+        "explainFr": "« Gefe » = Côté, à côté."
+      },
+      {
+        "id": "ha-k6c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Hausa?",
+        "questionFr": "Comment dit-on « Chien » en haoussa ?",
+        "correctAnswer": "Kare",
+        "options": [
+          "Tunkiya",
+          "Gizo",
+          "Kare",
+          "Akuya"
+        ],
+        "explain": "\"Kare\" = Dog.",
+        "explainFr": "« Kare » = Chien."
+      },
+      {
+        "id": "ha-k6c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"A kan\" mean?",
+        "questionFr": "Que veut dire « A kan » ?",
+        "correctAnswer": "On",
+        "options": [
+          "Behind; after",
+          "Side, beside",
+          "On",
+          "Under"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Derrière ; après",
+          "Côté, à côté",
+          "Sur",
+          "Sous"
+        ],
+        "explain": "\"A kan\" = On.",
+        "explainFr": "« A kan » = Sur."
+      },
+      {
+        "id": "ha-k6c7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Kujera\" mean?",
+        "questionFr": "Que veut dire « Kujera » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Bench",
+          "Bed",
+          "Woven mat",
+          "Chair"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Banc",
+          "Lit",
+          "Natte",
+          "Chaise"
+        ],
+        "explain": "\"Kujera\" = Chair.",
+        "explainFr": "« Kujera » = Chaise."
+      },
+      {
+        "id": "ha-k6c7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Kare\" mean?",
+        "questionFr": "Que veut dire « Kare » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Spider (Gizo of the tales)",
+          "Dog",
+          "Animal",
+          "Sheep"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Araignée (Gizo des contes)",
+          "Chien",
+          "Animal",
+          "Mouton"
+        ],
+        "explain": "\"Kare\" = Dog.",
+        "explainFr": "« Kare » = Chien."
+      },
+      {
+        "id": "ha-k6c7-m15",
+        "type": "multiple-choice",
+        "question": "Grandma sits on the floor on a woven...",
+        "questionFr": "Grand-mère s'assoit par terre sur une...",
+        "correctAnswer": "Tabarma",
+        "options": [
+          "Tabarma",
+          "Kujera",
+          "Gado",
+          "Taga"
+        ],
+        "explain": "Tabarma = a woven mat.",
+        "explainFr": "Tabarma = une natte tissée."
+      },
+      {
+        "id": "ha-k6c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Cikin gida\" mean?",
+        "questionFr": "Que veut dire « Cikin gida » ?",
+        "correctAnswer": "Inside the house",
+        "options": [
+          "Inside the house",
+          "Window",
+          "Courtyard",
+          "Room"
+        ],
+        "correctAnswerFr": "Dans la maison",
+        "optionsFr": [
+          "Dans la maison",
+          "Fenêtre",
+          "Cour intérieure",
+          "Chambre, pièce"
+        ],
+        "explain": "\"Cikin gida\" = Inside the house.",
+        "explainFr": "« Cikin gida » = Dans la maison."
+      },
+      {
+        "id": "ha-k6c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is ...?\" in Hausa?",
+        "questionFr": "Comment dit-on « Où est ... ? » en haoussa ?",
+        "correctAnswer": "Ina ... yake?",
+        "options": [
+          "Gefe",
+          "Ina ... yake?",
+          "Gaban",
+          "A kan"
+        ],
+        "explain": "\"Ina ... yake?\" = Where is ...?",
+        "explainFr": "« Ina ... yake? » = Où est ... ?"
+      },
+      {
+        "id": "ha-k6c7-m18",
+        "type": "type-answer",
+        "question": "Type \"Where is ...?\" in Hausa",
+        "questionFr": "Écris « Où est ... ? » en haoussa",
+        "correctAnswer": "Ina ... yake",
+        "explain": "\"Ina ... yake?\" = Where is ...?",
+        "explainFr": "« Ina ... yake? » = Où est ... ?"
+      },
+      {
+        "id": "ha-k6c7-q20",
+        "type": "multiple-choice",
+        "question": "Inna: \"Ka san gidan nan kamar tafin hannunka!\" What does she mean?",
+        "questionFr": "Inna : « Ka san gidan nan kamar tafin hannunka ! » Que veut-elle dire ?",
+        "correctAnswer": "You know this house very well",
+        "options": [
+          "You know this house very well",
+          "Your hands are dirty",
+          "You must leave",
+          "You are lost"
+        ],
+        "correctAnswerFr": "Tu connais très bien cette maison",
+        "optionsFr": [
+          "Tu connais très bien cette maison",
+          "Tes mains sont sales",
+          "Tu dois partir",
+          "Tu es perdu"
+        ],
+        "explain": "\"Like the palm of your hand\": very, very well.",
+        "explainFr": "« Comme la paume de ta main » : très, très bien.",
+        "talk": {
+          "who": "ada",
+          "line": "Ka san gidan nan!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-6
   // <<< new course end
   // STAGE 1 - MISSION 1: GREETINGS (20 questions, 10 will be randomly selected)
 

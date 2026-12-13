@@ -77,3 +77,11 @@ Wikibooks Miyan Kuka / Miyan Taushe, EatWellAbi tuwo shinkafa.
 - Travel: mota, achaba, keke napep (after NAPEP), bas, doki / dawakai, raƙumi; tsaya, jira ni, sauka, shiga, kuɗin mota, tashar mota;
   "A sauka lafiya" (safe journey), "Barka da dawowa", "Ina hanya?" → "Lafiya lau".
 - Native review especially: "Takalmi nawa ne suka rage?", "Ba wannan hanya ba ce", "Kanka yana ciwo? Taɓa shi", nas for nurse.
+
+## Stage 6, Inna's kitchen (12/13)
+- Feelings: ina jin yunwa / ƙishirwa / barci (I feel hunger / thirst / sleep), na ƙoshi, na gaji, ina farin ciki (white belly = happy).
+- Food: tuwo shinkafa, miyan kuka, fura da nono (Fulani women sell it), masa, ƙosai + koko for breakfast, suya with yaji, wake.
+- Meals: karin kumallo (breakfast), abincin rana, abincin dare. "Ka / Kin ci abinci?" = caring question.
+- Routine: farka, gari ya waye, yi wanka, goge haƙora, sa tufafi; chores share / ɗebo ruwa / wanke kwanuka; tsintsiya maɗaurinki ɗaya (unity saying).
+- Night: Sai da safe → Allah ya kai mu. House: tsakar gida (courtyard), ƙofa, taga, kujera, tabarma, fitila. Animals: akuya, kaza / kaji, kare, mage (also kyanwa), tunkiya; Gizo the spider + wife Ƙoƙi = trickster tales.
+- Native review especially: "Juya ta a hankali", "Ka san gidan nan kamar tafin hannunka", "Kai mai ƙwazo ne".
