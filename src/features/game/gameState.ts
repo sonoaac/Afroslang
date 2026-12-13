@@ -207,6 +207,7 @@ export const TITLE_LINE: Record<string, [string, string, string]> = {
   yo_alase: ['Alásè ni ọ́!', 'You are a cook!', 'Tu es un cuisinier !'],
   yo_omooodua: ['Ọmọ Oòduà ni ọ́!', 'You are a true child of the Yoruba!', 'Tu es un vrai enfant des Yoruba !'],
   ha_dangari: ['Yanzu kai ɗan gari ne!', 'Now you are a child of the town!', 'Te voilà enfant de la ville !'],
+  ha_maiyadabi: ['Kai mai ladabi ne!', 'You have good manners!', 'Tu es bien élevé !'],
 };
 /** Each language's titles, lowest first (index 0 = the title everyone starts with). */
 const LADDERS: Record<string, string[]> = {
@@ -223,7 +224,7 @@ export const currentTitle = (g: GameState, lang?: string) => {
 const LESSON_TITLES: Record<string, Record<string, string>> = {
   yoruba: { 'yo-lesson-7': 'yo_omoilu', 'yo-k2a-7': 'yo_omoatata', 'yo-k3a-7': 'yo_akekoo', 'yo-k4a-7': 'yo_onisowo',
             'yo-k5a-7': 'yo_omooja', 'yo-k6a-7': 'yo_alase', 'yo-k7a-7': 'yo_omooodua' },
-  hausa: { 'ha-lesson-7': 'ha_dangari' },
+  hausa: { 'ha-lesson-7': 'ha_dangari', 'ha-k2a-7': 'ha_maiyadabi' },
 };
 export const lessonTitle = (lang: string, lessonId: string): string | undefined => LESSON_TITLES[lang]?.[lessonId];
 

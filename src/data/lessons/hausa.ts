@@ -8599,6 +8599,8209 @@ export const hausaLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-1
+  // >>> stage-2 (art/lessons/hausa_stage2.py)
+  {
+    "id": "ha-k2a-1",
+    "stageId": "hausa-stage-2",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Barka da zuwa Gidan Sarki: welcome to the palace",
+    "titleFr": "Barka da zuwa Gidan Sarki : bienvenue au palais",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2a1-q1",
+        "type": "multiple-choice",
+        "question": "Amina meets you at the palace gate. What does she say?",
+        "questionFr": "Amina t'accueille à la porte du palais. Que dit-elle ?",
+        "correctAnswer": "Welcome to the palace",
+        "options": [
+          "Welcome to the palace",
+          "Goodbye, my friend",
+          "Where is the market?",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Bienvenue au palais",
+        "optionsFr": [
+          "Bienvenue au palais",
+          "Au revoir, mon ami",
+          "Où est le marché ?",
+          "Assieds-toi"
+        ],
+        "explain": "\"Barka da zuwa Gidan Sarki\" = welcome to the palace. Gidan Sarki = the house of the Sarki (emir): in Kano it is Gidan Rumfa.",
+        "explainFr": "« Barka da zuwa Gidan Sarki » = bienvenue au palais. Gidan Sarki = la maison du Sarki (l'émir) : à Kano, c'est Gidan Rumfa.",
+        "talk": {
+          "who": "ada",
+          "line": "Barka da zuwa Gidan Sarki!",
+          "wave": true,
+          "reply": "Na gode!"
+        }
+      },
+      {
+        "id": "ha-k2a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Fada\" mean?",
+        "questionFr": "Que veut dire « Fada » ?",
+        "correctAnswer": "Palace court",
+        "options": [
+          "May your life be long",
+          "King, emir",
+          "Palace court",
+          "Welcome (to a guest)"
+        ],
+        "correctAnswerFr": "Cour du palais",
+        "optionsFr": [
+          "Longue vie à toi",
+          "Roi, émir",
+          "Cour du palais",
+          "Bienvenue (à un invité)"
+        ],
+        "explain": "\"Fada\" = the emir's court, where people come to greet him and bring their cases.",
+        "explainFr": "« Fada » = la cour de l'émir, où l'on vient le saluer et présenter ses affaires."
+      },
+      {
+        "id": "ha-k2a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sarki\" mean?",
+        "questionFr": "Que veut dire « Sarki » ?",
+        "correctAnswer": "King, emir",
+        "options": [
+          "King, emir",
+          "Welcome (to a guest)",
+          "Guest, stranger",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Roi, émir",
+        "optionsFr": [
+          "Roi, émir",
+          "Bienvenue (à un invité)",
+          "Invité, étranger",
+          "Assieds-toi"
+        ],
+        "explain": "\"Sarki\" = King, emir.",
+        "explainFr": "« Sarki » = Roi, émir."
+      },
+      {
+        "id": "ha-k2a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Shigo. Zauna.\"",
+        "questionFr": "Fais ce que dit Amina : « Shigo. Zauna. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Amina lets you in and asks you to sit: shigo = come in, zauna = sit.",
+        "explainFr": "Amina te fait entrer et te demande de t'asseoir : shigo = entre, zauna = assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Shigo. Zauna.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k2a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Shigo\" mean?",
+        "questionFr": "Que veut dire « Shigo » ?",
+        "correctAnswer": "Come in",
+        "options": [
+          "Come in",
+          "King, emir",
+          "Palace court",
+          "Welcome (to a guest)"
+        ],
+        "correctAnswerFr": "Entre",
+        "optionsFr": [
+          "Entre",
+          "Roi, émir",
+          "Cour du palais",
+          "Bienvenue (à un invité)"
+        ],
+        "explain": "\"Shigo\" = Come in.",
+        "explainFr": "« Shigo » = Entre."
+      },
+      {
+        "id": "ha-k2a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zauna\" mean?",
+        "questionFr": "Que veut dire « Zauna » ?",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Come in",
+          "Sit down",
+          "Welcome (to a guest)",
+          "King, emir"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Entre",
+          "Assieds-toi",
+          "Bienvenue (à un invité)",
+          "Roi, émir"
+        ],
+        "explain": "\"Zauna\" = Sit down.",
+        "explainFr": "« Zauna » = Assieds-toi."
+      },
+      {
+        "id": "ha-k2a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Baƙo\" mean?",
+        "questionFr": "Que veut dire « Baƙo » ?",
+        "correctAnswer": "Guest, stranger",
+        "options": [
+          "King, emir",
+          "Palace court",
+          "Come in",
+          "Guest, stranger"
+        ],
+        "correctAnswerFr": "Invité, étranger",
+        "optionsFr": [
+          "Roi, émir",
+          "Cour du palais",
+          "Entre",
+          "Invité, étranger"
+        ],
+        "explain": "\"Baƙo\" = Guest, stranger.",
+        "explainFr": "« Baƙo » = Invité, étranger."
+      },
+      {
+        "id": "ha-k2a1-q8",
+        "type": "multiple-choice",
+        "question": "Who lives in the Gidan Sarki?",
+        "questionFr": "Qui habite le Gidan Sarki ?",
+        "correctAnswer": "The emir",
+        "options": [
+          "The emir",
+          "The market women",
+          "The school teacher",
+          "Nobody"
+        ],
+        "correctAnswerFr": "L'émir",
+        "optionsFr": [
+          "L'émir",
+          "Les commerçantes",
+          "L'instituteur",
+          "Personne"
+        ]
+      },
+      {
+        "id": "ha-k2a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Maraba\" mean?",
+        "questionFr": "Que veut dire « Maraba » ?",
+        "correctAnswer": "Welcome (to a guest)",
+        "options": [
+          "Welcome (to a guest)",
+          "Palace court",
+          "King, emir",
+          "May your life be long"
+        ],
+        "correctAnswerFr": "Bienvenue (à un invité)",
+        "optionsFr": [
+          "Bienvenue (à un invité)",
+          "Cour du palais",
+          "Roi, émir",
+          "Longue vie à toi"
+        ],
+        "explain": "\"Maraba\" = welcome: said to a guest who has arrived.",
+        "explainFr": "« Maraba » = bienvenue : à un invité qui arrive."
+      },
+      {
+        "id": "ha-k2a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ranka ya daɗe\" mean?",
+        "questionFr": "Que veut dire « Ranka ya daɗe » ?",
+        "correctAnswer": "May your life be long",
+        "options": [
+          "Palace court",
+          "King, emir",
+          "May your life be long",
+          "Come in"
+        ],
+        "correctAnswerFr": "Longue vie à toi",
+        "optionsFr": [
+          "Cour du palais",
+          "Roi, émir",
+          "Longue vie à toi",
+          "Entre"
+        ],
+        "explain": "\"Ranka ya daɗe\" = may your life be long: how you greet an emir, a chief or an important man.",
+        "explainFr": "« Ranka ya daɗe » = que ta vie soit longue : la salutation pour un émir, un chef ou un homme important."
+      },
+      {
+        "id": "ha-k2a1-q11",
+        "type": "multiple-choice",
+        "question": "Malam Garba welcomes you to the fada. What do you answer?",
+        "questionFr": "Malam Garba te reçoit à la fada. Que réponds-tu ?",
+        "correctAnswer": "Na gode, ranka ya daɗe",
+        "options": [
+          "Na gode, ranka ya daɗe",
+          "Sai an jima",
+          "Ba komai",
+          "Sai da safe"
+        ],
+        "explain": "At the palace, thank a man of rank with \"Na gode\" + \"ranka ya daɗe\" (may your life be long).",
+        "explainFr": "Au palais, on remercie un homme de rang avec « Na gode » + « ranka ya daɗe » (longue vie à toi).",
+        "talk": {
+          "who": "elder",
+          "line": "Maraba da baƙo!",
+          "wave": true,
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k2a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guest, stranger\" in Hausa?",
+        "questionFr": "Comment dit-on « Invité, étranger » en haoussa ?",
+        "correctAnswer": "Baƙo",
+        "options": [
+          "Sarki",
+          "Baƙo",
+          "Zauna",
+          "Shigo"
+        ],
+        "explain": "\"Baƙo\" = Guest, stranger.",
+        "explainFr": "« Baƙo » = Invité, étranger."
+      },
+      {
+        "id": "ha-k2a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down\" in Hausa?",
+        "questionFr": "Comment dit-on « Assieds-toi » en haoussa ?",
+        "correctAnswer": "Zauna",
+        "options": [
+          "Fada",
+          "Ranka ya daɗe",
+          "Maraba",
+          "Zauna"
+        ],
+        "explain": "\"Zauna\" = Sit down.",
+        "explainFr": "« Zauna » = Assieds-toi."
+      },
+      {
+        "id": "ha-k2a1-q14",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Zo nan, ɗana.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Zo nan, ɗana. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "Malam Garba calls you to him.",
+        "explainFr": "Malam Garba t'appelle.",
+        "act": {
+          "scene": "obi",
+          "line": "Zo nan, ɗana.",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ha-k2a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come in\" in Hausa?",
+        "questionFr": "Comment dit-on « Entre » en haoussa ?",
+        "correctAnswer": "Shigo",
+        "options": [
+          "Shigo",
+          "Baƙo",
+          "Ranka ya daɗe",
+          "Sarki"
+        ],
+        "explain": "\"Shigo\" = Come in.",
+        "explainFr": "« Shigo » = Entre."
+      },
+      {
+        "id": "ha-k2a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Palace court\" in Hausa?",
+        "questionFr": "Comment dit-on « Cour du palais » en haoussa ?",
+        "correctAnswer": "Fada",
+        "options": [
+          "Zauna",
+          "Shigo",
+          "Ranka ya daɗe",
+          "Fada"
+        ],
+        "explain": "\"Fada\" = the emir's court, where people come to greet him and bring their cases.",
+        "explainFr": "« Fada » = la cour de l'émir, où l'on vient le saluer et présenter ses affaires."
+      },
+      {
+        "id": "ha-k2a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Don Allah, kawo wa baƙo ruwa.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Don Allah, kawo wa baƙo ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Water for the guest: the first thing a Hausa host offers. \"Kawo wa baƙo\" = bring (to) the guest.",
+        "explainFr": "De l'eau pour l'invité : la première chose qu'on offre. « Kawo wa baƙo » = apporte à l'invité.",
+        "act": {
+          "scene": "obi",
+          "line": "Don Allah, kawo wa baƙo ruwa.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k2a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome (to a guest)\" in Hausa?",
+        "questionFr": "Comment dit-on « Bienvenue (à un invité) » en haoussa ?",
+        "correctAnswer": "Maraba",
+        "options": [
+          "Baƙo",
+          "Maraba",
+          "Fada",
+          "Shigo"
+        ],
+        "explain": "\"Maraba\" = welcome: said to a guest who has arrived.",
+        "explainFr": "« Maraba » = bienvenue : à un invité qui arrive."
+      },
+      {
+        "id": "ha-k2a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"May your life be long\" in Hausa?",
+        "questionFr": "Comment dit-on « Longue vie à toi » en haoussa ?",
+        "correctAnswer": "Ranka ya daɗe",
+        "options": [
+          "Ranka ya daɗe",
+          "Fada",
+          "Sarki",
+          "Baƙo"
+        ],
+        "explain": "\"Ranka ya daɗe\" = may your life be long: how you greet an emir, a chief or an important man.",
+        "explainFr": "« Ranka ya daɗe » = que ta vie soit longue : la salutation pour un émir, un chef ou un homme important."
+      },
+      {
+        "id": "ha-k2a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"King, emir\" in Hausa?",
+        "questionFr": "Comment dit-on « Roi, émir » en haoussa ?",
+        "correctAnswer": "Sarki",
+        "options": [
+          "Sarki",
+          "Maraba",
+          "Zauna",
+          "Baƙo"
+        ],
+        "explain": "\"Sarki\" = King, emir.",
+        "explainFr": "« Sarki » = Roi, émir."
+      }
+    ]
+  },
+  {
+    "id": "ha-k2a-2",
+    "stageId": "hausa-stage-2",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Don Allah da Na gode: please and thank you",
+    "titleFr": "Don Allah da Na gode : s'il te plaît et merci",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2a2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Don Allah\" mean?",
+        "questionFr": "Que veut dire « Don Allah » ?",
+        "correctAnswer": "Please",
+        "options": [
+          "Give me",
+          "Water",
+          "Please",
+          "Take it"
+        ],
+        "correctAnswerFr": "S'il te plaît",
+        "optionsFr": [
+          "Donne-moi",
+          "Eau",
+          "S'il te plaît",
+          "Prends"
+        ],
+        "explain": "\"Don Allah\" = Please.",
+        "explainFr": "« Don Allah » = S'il te plaît."
+      },
+      {
+        "id": "ha-k2a2-q2",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Don Allah, kawo ruwa.\"",
+        "questionFr": "Fais ce que dit Musa : « Don Allah, kawo ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Apporte l'igname"
+        ],
+        "explain": "\"Kawo ruwa\" = bring water.",
+        "explainFr": "« Kawo ruwa » = apporte de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Don Allah, kawo ruwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k2a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Na gode sosai\" mean?",
+        "questionFr": "Que veut dire « Na gode sosai » ?",
+        "correctAnswer": "Thank you very much",
+        "options": [
+          "Please",
+          "Yam",
+          "Thank you very much",
+          "Take it"
+        ],
+        "correctAnswerFr": "Merci beaucoup",
+        "optionsFr": [
+          "S'il te plaît",
+          "Igname",
+          "Merci beaucoup",
+          "Prends"
+        ],
+        "explain": "\"Sosai\" = very much, a lot.",
+        "explainFr": "« Sosai » = beaucoup."
+      },
+      {
+        "id": "ha-k2a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ba komai\" mean?",
+        "questionFr": "Que veut dire « Ba komai » ?",
+        "correctAnswer": "You're welcome",
+        "options": [
+          "Please",
+          "Give me",
+          "Yam",
+          "You're welcome"
+        ],
+        "correctAnswerFr": "De rien",
+        "optionsFr": [
+          "S'il te plaît",
+          "Donne-moi",
+          "Igname",
+          "De rien"
+        ],
+        "explain": "\"Ba komai\" = it is nothing: the answer to Na gode.",
+        "explainFr": "« Ba komai » = ce n'est rien : la réponse à Na gode."
+      },
+      {
+        "id": "ha-k2a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Don Allah, kawo doya.\"",
+        "questionFr": "Fais ce que dit Musa : « Don Allah, kawo doya. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Bring water",
+          "Take the yam",
+          "Bring the yam",
+          "Dance"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Apporte l'igname",
+          "Danse"
+        ],
+        "explain": "\"Doya\" = yam. Kawo = bring.",
+        "explainFr": "« Doya » = igname. Kawo = apporter.",
+        "act": {
+          "scene": "obi",
+          "line": "Don Allah, kawo doya.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k2a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ba ni\" mean?",
+        "questionFr": "Que veut dire « Ba ni » ?",
+        "correctAnswer": "Give me",
+        "options": [
+          "Take it",
+          "Yam",
+          "Give me",
+          "Thank you very much"
+        ],
+        "correctAnswerFr": "Donne-moi",
+        "optionsFr": [
+          "Prends",
+          "Igname",
+          "Donne-moi",
+          "Merci beaucoup"
+        ],
+        "explain": "\"Ba ni\" = Give me.",
+        "explainFr": "« Ba ni » = Donne-moi."
+      },
+      {
+        "id": "ha-k2a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Karɓa\" mean?",
+        "questionFr": "Que veut dire « Karɓa » ?",
+        "correctAnswer": "Take it",
+        "options": [
+          "Thank you very much",
+          "Water",
+          "Please",
+          "Take it"
+        ],
+        "correctAnswerFr": "Prends",
+        "optionsFr": [
+          "Merci beaucoup",
+          "Eau",
+          "S'il te plaît",
+          "Prends"
+        ],
+        "explain": "\"Karɓa\" = Take it.",
+        "explainFr": "« Karɓa » = Prends."
+      },
+      {
+        "id": "ha-k2a2-q8",
+        "type": "multiple-choice",
+        "question": "Musa thanks you: \"Na gode sosai!\" What do you answer?",
+        "questionFr": "Musa te remercie : « Na gode sosai ! » Que réponds-tu ?",
+        "correctAnswer": "Ba komai",
+        "options": [
+          "Ba komai",
+          "Yi haƙuri",
+          "Sai an jima",
+          "Don Allah"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Na gode sosai!",
+          "wave": true,
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k2a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Doya\" mean?",
+        "questionFr": "Que veut dire « Doya » ?",
+        "correctAnswer": "Yam",
+        "options": [
+          "Yam",
+          "Give me",
+          "Take it",
+          "You're welcome"
+        ],
+        "correctAnswerFr": "Igname",
+        "optionsFr": [
+          "Igname",
+          "Donne-moi",
+          "Prends",
+          "De rien"
+        ],
+        "explain": "\"Doya\" = Yam.",
+        "explainFr": "« Doya » = Igname."
+      },
+      {
+        "id": "ha-k2a2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ruwa\" mean?",
+        "questionFr": "Que veut dire « Ruwa » ?",
+        "correctAnswer": "Water",
+        "options": [
+          "Water",
+          "Thank you very much",
+          "Take it",
+          "Yam"
+        ],
+        "correctAnswerFr": "Eau",
+        "optionsFr": [
+          "Eau",
+          "Merci beaucoup",
+          "Prends",
+          "Igname"
+        ],
+        "explain": "\"Ruwa\" = Water.",
+        "explainFr": "« Ruwa » = Eau."
+      },
+      {
+        "id": "ha-k2a2-q11",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Ga doya. Karɓa.\"",
+        "questionFr": "Fais ce que dit Musa : « Ga doya. Karɓa. »",
+        "correctAnswer": "Take the yam",
+        "options": [
+          "Bring water",
+          "Take the yam",
+          "Bring the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Prends l'igname",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Apporte l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Ga\" = here is, \"karɓa\" = take (it is offered to you).",
+        "explainFr": "« Ga » = voici, « karɓa » = prends (on te l'offre).",
+        "act": {
+          "scene": "obi",
+          "line": "Ga doya. Karɓa.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "yam"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ha-k2a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me\" in Hausa?",
+        "questionFr": "Comment dit-on « Donne-moi » en haoussa ?",
+        "correctAnswer": "Ba ni",
+        "options": [
+          "Doya",
+          "Ba ni",
+          "Don Allah",
+          "Ba komai"
+        ],
+        "explain": "\"Ba ni\" = Give me.",
+        "explainFr": "« Ba ni » = Donne-moi."
+      },
+      {
+        "id": "ha-k2a2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Water\" in Hausa?",
+        "questionFr": "Comment dit-on « Eau » en haoussa ?",
+        "correctAnswer": "Ruwa",
+        "options": [
+          "Doya",
+          "Karɓa",
+          "Ba ni",
+          "Ruwa"
+        ],
+        "explain": "\"Ruwa\" = Water.",
+        "explainFr": "« Ruwa » = Eau."
+      },
+      {
+        "id": "ha-k2a2-q14",
+        "type": "multiple-choice",
+        "question": "Which words make a request polite?",
+        "questionFr": "Quels mots rendent une demande polie ?",
+        "correctAnswer": "Don Allah",
+        "options": [
+          "Don Allah",
+          "Yi haƙuri",
+          "A'a",
+          "Ee"
+        ]
+      },
+      {
+        "id": "ha-k2a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you very much\" in Hausa?",
+        "questionFr": "Comment dit-on « Merci beaucoup » en haoussa ?",
+        "correctAnswer": "Na gode sosai",
+        "options": [
+          "Karɓa",
+          "Ruwa",
+          "Na gode sosai",
+          "Ba ni"
+        ],
+        "explain": "\"Sosai\" = very much, a lot.",
+        "explainFr": "« Sosai » = beaucoup."
+      },
+      {
+        "id": "ha-k2a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam\" in Hausa?",
+        "questionFr": "Comment dit-on « Igname » en haoussa ?",
+        "correctAnswer": "Doya",
+        "options": [
+          "Don Allah",
+          "Na gode sosai",
+          "Ba ni",
+          "Doya"
+        ],
+        "explain": "\"Doya\" = Yam.",
+        "explainFr": "« Doya » = Igname."
+      },
+      {
+        "id": "ha-k2a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take it\" in Hausa?",
+        "questionFr": "Comment dit-on « Prends » en haoussa ?",
+        "correctAnswer": "Karɓa",
+        "options": [
+          "Na gode sosai",
+          "Ba komai",
+          "Karɓa",
+          "Don Allah"
+        ],
+        "explain": "\"Karɓa\" = Take it.",
+        "explainFr": "« Karɓa » = Prends."
+      },
+      {
+        "id": "ha-k2a2-q18",
+        "type": "type-answer",
+        "question": "Answer Malam Garba's \"Na gode\": you are welcome.",
+        "questionFr": "Réponds au « Na gode » de Malam Garba : de rien.",
+        "correctAnswer": "Ba komai",
+        "talk": {
+          "who": "elder",
+          "line": "Na gode, ɗana.",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k2a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"You're welcome\" in Hausa?",
+        "questionFr": "Comment dit-on « De rien » en haoussa ?",
+        "correctAnswer": "Ba komai",
+        "options": [
+          "Karɓa",
+          "Ba komai",
+          "Doya",
+          "Ba ni"
+        ],
+        "explain": "\"Ba komai\" = it is nothing: the answer to Na gode.",
+        "explainFr": "« Ba komai » = ce n'est rien : la réponse à Na gode."
+      },
+      {
+        "id": "ha-k2a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Please\" in Hausa?",
+        "questionFr": "Comment dit-on « S'il te plaît » en haoussa ?",
+        "correctAnswer": "Don Allah",
+        "options": [
+          "Doya",
+          "Ruwa",
+          "Na gode sosai",
+          "Don Allah"
+        ],
+        "explain": "\"Don Allah\" = Please.",
+        "explainFr": "« Don Allah » = S'il te plaît."
+      }
+    ]
+  },
+  {
+    "id": "ha-k2a-3",
+    "stageId": "hausa-stage-2",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Sannu da Yi haƙuri: saying sorry",
+    "titleFr": "Sannu da Yi haƙuri : dire pardon",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2a3-q1",
+        "type": "multiple-choice",
+        "question": "Amina trips and her basket falls. What do you say to her?",
+        "questionFr": "Amina trébuche et son panier tombe. Que lui dis-tu ?",
+        "correctAnswer": "Sannu",
+        "options": [
+          "Sannu",
+          "Na gode",
+          "Maraba",
+          "Sai gobe"
+        ],
+        "explain": "\"Sannu\" is hello, AND \"sorry for your trouble\" to someone who fell, works hard or is ill.",
+        "explainFr": "« Sannu » veut dire bonjour, ET « désolé pour toi » à quelqu'un qui tombe, travaille dur ou est malade.",
+        "talk": {
+          "who": "ada",
+          "line": "Kwandona ya faɗi!",
+          "reply": "Na gode!"
+        }
+      },
+      {
+        "id": "ha-k2a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Yi haƙuri\" mean?",
+        "questionFr": "Que veut dire « Yi haƙuri » ?",
+        "correctAnswer": "Sorry (my fault)",
+        "options": [
+          "Basket",
+          "Sorry (my fault)",
+          "Orange",
+          "Fall"
+        ],
+        "correctAnswerFr": "Pardon (ma faute)",
+        "optionsFr": [
+          "Panier",
+          "Pardon (ma faute)",
+          "Orange",
+          "Tomber"
+        ],
+        "explain": "\"Yi haƙuri\" = have patience: sorry when YOU did something wrong.",
+        "explainFr": "« Yi haƙuri » = aie de la patience : pardon quand c'est TOI qui as mal fait."
+      },
+      {
+        "id": "ha-k2a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Faɗi\" mean?",
+        "questionFr": "Que veut dire « Faɗi » ?",
+        "correctAnswer": "Fall",
+        "options": [
+          "Fall",
+          "I am tired",
+          "Sorry (my fault)",
+          "Basket"
+        ],
+        "correctAnswerFr": "Tomber",
+        "optionsFr": [
+          "Tomber",
+          "Je suis fatigué",
+          "Pardon (ma faute)",
+          "Panier"
+        ],
+        "explain": "\"Faɗi\" = Fall.",
+        "explainFr": "« Faɗi » = Tomber."
+      },
+      {
+        "id": "ha-k2a3-q4",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Don Allah, ɗauki kwandona.\"",
+        "questionFr": "Fais ce que dit Amina : « Don Allah, ɗauki kwandona. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "Help her: pick up the basket.",
+        "explainFr": "Aide-la : ramasse le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Don Allah, ɗauki kwandona.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k2a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kwando\" mean?",
+        "questionFr": "Que veut dire « Kwando » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Basket",
+          "Sorry (my fault)",
+          "Foot, leg",
+          "Fall"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Panier",
+          "Pardon (ma faute)",
+          "Pied, jambe",
+          "Tomber"
+        ],
+        "explain": "\"Kwando\" = Basket.",
+        "explainFr": "« Kwando » = Panier."
+      },
+      {
+        "id": "ha-k2a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙafa\" mean?",
+        "questionFr": "Que veut dire « Ƙafa » ?",
+        "correctAnswer": "Foot, leg",
+        "options": [
+          "Basket",
+          "Orange",
+          "Fall",
+          "Foot, leg"
+        ],
+        "correctAnswerFr": "Pied, jambe",
+        "optionsFr": [
+          "Panier",
+          "Orange",
+          "Tomber",
+          "Pied, jambe"
+        ],
+        "explain": "\"Ƙafa\" = Foot, leg.",
+        "explainFr": "« Ƙafa » = Pied, jambe."
+      },
+      {
+        "id": "ha-k2a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Lemu\" mean?",
+        "questionFr": "Que veut dire « Lemu » ?",
+        "correctAnswer": "Orange",
+        "options": [
+          "Foot, leg",
+          "Basket",
+          "Orange",
+          "Sorry (my fault)"
+        ],
+        "correctAnswerFr": "Orange",
+        "optionsFr": [
+          "Pied, jambe",
+          "Panier",
+          "Orange",
+          "Pardon (ma faute)"
+        ],
+        "explain": "\"Lemu\" = Orange.",
+        "explainFr": "« Lemu » = Orange."
+      },
+      {
+        "id": "ha-k2a3-q8",
+        "type": "multiple-choice",
+        "question": "You step on Malam Garba's foot. What do you say?",
+        "questionFr": "Tu marches sur le pied de Malam Garba. Que dis-tu ?",
+        "correctAnswer": "Yi haƙuri, Malam",
+        "options": [
+          "Yi haƙuri, Malam",
+          "Sannu da zuwa",
+          "Na gode",
+          "Ba komai"
+        ],
+        "explain": "It was YOUR fault: \"Yi haƙuri\" (have patience, forgive me). \"Sannu\" is for someone else's trouble.",
+        "explainFr": "C'est TA faute : « Yi haƙuri » (pardonne-moi). « Sannu » est pour le malheur des autres."
+      },
+      {
+        "id": "ha-k2a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Na gaji\" mean?",
+        "questionFr": "Que veut dire « Na gaji » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "Basket",
+          "Orange",
+          "I am tired",
+          "Foot, leg"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Panier",
+          "Orange",
+          "Je suis fatigué",
+          "Pied, jambe"
+        ],
+        "explain": "\"Na gaji\" = I got tired: I am tired.",
+        "explainFr": "« Na gaji » = je me suis fatigué : je suis fatigué."
+      },
+      {
+        "id": "ha-k2a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry (my fault)\" in Hausa?",
+        "questionFr": "Comment dit-on « Pardon (ma faute) » en haoussa ?",
+        "correctAnswer": "Yi haƙuri",
+        "options": [
+          "Lemu",
+          "Na gaji",
+          "Yi haƙuri",
+          "Faɗi"
+        ],
+        "explain": "\"Yi haƙuri\" = have patience: sorry when YOU did something wrong.",
+        "explainFr": "« Yi haƙuri » = aie de la patience : pardon quand c'est TOI qui as mal fait."
+      },
+      {
+        "id": "ha-k2a3-q11",
+        "type": "multiple-choice",
+        "question": "Malam Garba smiles and answers. What does he mean?",
+        "questionFr": "Malam Garba sourit et répond. Que veut-il dire ?",
+        "correctAnswer": "It's nothing",
+        "options": [
+          "It's nothing",
+          "Go away",
+          "Thank you",
+          "Come here"
+        ],
+        "correctAnswerFr": "Ce n'est rien",
+        "optionsFr": [
+          "Ce n'est rien",
+          "Va-t'en",
+          "Merci",
+          "Viens ici"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ba komai, ɗana.",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k2a3-q12",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Hausa",
+        "questionFr": "Écris « Panier » en haoussa",
+        "correctAnswer": "Kwando",
+        "explain": "\"Kwando\" = Basket.",
+        "explainFr": "« Kwando » = Panier."
+      },
+      {
+        "id": "ha-k2a3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Foot, leg\" in Hausa?",
+        "questionFr": "Comment dit-on « Pied, jambe » en haoussa ?",
+        "correctAnswer": "Ƙafa",
+        "options": [
+          "Faɗi",
+          "Lemu",
+          "Yi haƙuri",
+          "Ƙafa"
+        ],
+        "explain": "\"Ƙafa\" = Foot, leg.",
+        "explainFr": "« Ƙafa » = Pied, jambe."
+      },
+      {
+        "id": "ha-k2a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fall\" in Hausa?",
+        "questionFr": "Comment dit-on « Tomber » en haoussa ?",
+        "correctAnswer": "Faɗi",
+        "options": [
+          "Faɗi",
+          "Lemu",
+          "Kwando",
+          "Na gaji"
+        ],
+        "explain": "\"Faɗi\" = Fall.",
+        "explainFr": "« Faɗi » = Tomber."
+      },
+      {
+        "id": "ha-k2a3-q15",
+        "type": "multiple-choice",
+        "question": "Musa comes back tired from the farm. What do you tell him?",
+        "questionFr": "Musa rentre fatigué de la ferme. Que lui dis-tu ?",
+        "correctAnswer": "Sannu da aiki!",
+        "options": [
+          "Sannu da aiki!",
+          "Yi haƙuri!",
+          "Ba komai!",
+          "Sai an jima!"
+        ],
+        "explain": "\"Na gaji\" = I am tired. \"Sannu da aiki\" = well done for the work: kind words for a tired worker.",
+        "explainFr": "« Na gaji » = je suis fatigué. « Sannu da aiki » = bravo pour le travail : des mots gentils pour qui est fatigué.",
+        "talk": {
+          "who": "ugo",
+          "line": "Na dawo. Na gaji!",
+          "reply": "Yauwa, na gode!"
+        }
+      },
+      {
+        "id": "ha-k2a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Hausa?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en haoussa ?",
+        "correctAnswer": "Na gaji",
+        "options": [
+          "Na gaji",
+          "Yi haƙuri",
+          "Kwando",
+          "Ƙafa"
+        ],
+        "explain": "\"Na gaji\" = I got tired: I am tired.",
+        "explainFr": "« Na gaji » = je me suis fatigué : je suis fatigué."
+      },
+      {
+        "id": "ha-k2a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Hausa?",
+        "questionFr": "Comment dit-on « Panier » en haoussa ?",
+        "correctAnswer": "Kwando",
+        "options": [
+          "Kwando",
+          "Lemu",
+          "Yi haƙuri",
+          "Faɗi"
+        ],
+        "explain": "\"Kwando\" = Basket.",
+        "explainFr": "« Kwando » = Panier."
+      },
+      {
+        "id": "ha-k2a3-q18",
+        "type": "type-answer",
+        "question": "Type \"Sorry (my fault)\" in Hausa",
+        "questionFr": "Écris « Pardon (ma faute) » en haoussa",
+        "correctAnswer": "Yi haƙuri",
+        "explain": "\"Yi haƙuri\" = have patience: sorry when YOU did something wrong.",
+        "explainFr": "« Yi haƙuri » = aie de la patience : pardon quand c'est TOI qui as mal fait."
+      },
+      {
+        "id": "ha-k2a3-q19",
+        "type": "type-answer",
+        "question": "Type \"Fall\" in Hausa",
+        "questionFr": "Écris « Tomber » en haoussa",
+        "correctAnswer": "Faɗi",
+        "explain": "\"Faɗi\" = Fall.",
+        "explainFr": "« Faɗi » = Tomber."
+      },
+      {
+        "id": "ha-k2a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Orange\" in Hausa?",
+        "questionFr": "Comment dit-on « Orange » en haoussa ?",
+        "correctAnswer": "Lemu",
+        "options": [
+          "Lemu",
+          "Ƙafa",
+          "Yi haƙuri",
+          "Faɗi"
+        ],
+        "explain": "\"Lemu\" = Orange.",
+        "explainFr": "« Lemu » = Orange."
+      }
+    ]
+  },
+  {
+    "id": "ha-k2a-4",
+    "stageId": "hausa-stage-2",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kalangun Sani: Sani's drum",
+    "titleFr": "Kalangun Sani : le tambour de Sani",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2a4-q1",
+        "type": "multiple-choice",
+        "question": "Sani arrives with his kalangu. What does he say?",
+        "questionFr": "Sani arrive avec son kalangu. Que dit-il ?",
+        "correctAnswer": "Let's dance!",
+        "options": [
+          "Let's dance!",
+          "Let's eat!",
+          "Let's sleep!",
+          "Let's go home!"
+        ],
+        "correctAnswerFr": "Dansons !",
+        "optionsFr": [
+          "Dansons !",
+          "Mangeons !",
+          "Dormons !",
+          "Rentrons !"
+        ],
+        "explain": "\"Mu yi rawa\" = let us dance. His kalangu is a talking drum: it copies the high and low tones of Hausa words.",
+        "explainFr": "« Mu yi rawa » = dansons. Son kalangu est un tambour parlant : il imite les tons hauts et bas du haoussa.",
+        "talk": {
+          "who": "obinna",
+          "line": "Mu yi rawa!",
+          "wave": true,
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k2a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ganga\" mean?",
+        "questionFr": "Que veut dire « Ganga » ?",
+        "correctAnswer": "Drum",
+        "options": [
+          "Talking drum",
+          "Stand up",
+          "Stop, wait",
+          "Drum"
+        ],
+        "correctAnswerFr": "Tambour",
+        "optionsFr": [
+          "Tambour parlant",
+          "Lève-toi",
+          "Arrête, attends",
+          "Tambour"
+        ],
+        "explain": "\"Ganga\" = Drum.",
+        "explainFr": "« Ganga » = Tambour."
+      },
+      {
+        "id": "ha-k2a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kalangu\" mean?",
+        "questionFr": "Que veut dire « Kalangu » ?",
+        "correctAnswer": "Talking drum",
+        "options": [
+          "Together",
+          "Drumming, music",
+          "Stand up",
+          "Talking drum"
+        ],
+        "correctAnswerFr": "Tambour parlant",
+        "optionsFr": [
+          "Ensemble",
+          "Musique, rythme",
+          "Lève-toi",
+          "Tambour parlant"
+        ],
+        "explain": "\"Kalangu\" = the hourglass talking drum: squeezing its strings changes the note.",
+        "explainFr": "« Kalangu » = le tambour d'aisselle en sablier : serrer les cordes change la note."
+      },
+      {
+        "id": "ha-k2a4-q4",
+        "type": "multiple-choice",
+        "question": "Do what Sani says: \"Tashi!\"",
+        "questionFr": "Fais ce que dit Sani : « Tashi! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Go left"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Va à gauche"
+        ],
+        "explain": "\"Tashi\" = stand up.",
+        "explainFr": "« Tashi » = lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Tashi!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ha-k2a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Rawa\" mean?",
+        "questionFr": "Que veut dire « Rawa » ?",
+        "correctAnswer": "Dance",
+        "options": [
+          "Talking drum",
+          "Drumming, music",
+          "Together",
+          "Dance"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Tambour parlant",
+          "Musique, rythme",
+          "Ensemble",
+          "Danse"
+        ],
+        "explain": "\"Rawa\" = Dance.",
+        "explainFr": "« Rawa » = Danse."
+      },
+      {
+        "id": "ha-k2a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kiɗa\" mean?",
+        "questionFr": "Que veut dire « Kiɗa » ?",
+        "correctAnswer": "Drumming, music",
+        "options": [
+          "Drumming, music",
+          "Together",
+          "Stand up",
+          "Stop, wait"
+        ],
+        "correctAnswerFr": "Musique, rythme",
+        "optionsFr": [
+          "Musique, rythme",
+          "Ensemble",
+          "Lève-toi",
+          "Arrête, attends"
+        ],
+        "explain": "\"Kiɗa\" = Drumming, music.",
+        "explainFr": "« Kiɗa » = Musique, rythme."
+      },
+      {
+        "id": "ha-k2a4-q7",
+        "type": "multiple-choice",
+        "question": "Do what Sani says: \"Zo nan!\"",
+        "questionFr": "Fais ce que dit Sani : « Zo nan! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring the kola",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte la kola",
+          "Va à droite"
+        ],
+        "explain": "\"Zo nan\" = come here.",
+        "explainFr": "« Zo nan » = viens ici.",
+        "act": {
+          "scene": "obi",
+          "line": "Zo nan!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ha-k2a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tsaya\" mean?",
+        "questionFr": "Que veut dire « Tsaya » ?",
+        "correctAnswer": "Stop, wait",
+        "options": [
+          "Drumming, music",
+          "Stop, wait",
+          "Drum",
+          "Talking drum"
+        ],
+        "correctAnswerFr": "Arrête, attends",
+        "optionsFr": [
+          "Musique, rythme",
+          "Arrête, attends",
+          "Tambour",
+          "Tambour parlant"
+        ],
+        "explain": "\"Tsaya\" = Stop, wait.",
+        "explainFr": "« Tsaya » = Arrête, attends."
+      },
+      {
+        "id": "ha-k2a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Tashi\" mean?",
+        "questionFr": "Que veut dire « Tashi » ?",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Stand up",
+          "Dance",
+          "Drum",
+          "Together"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Lève-toi",
+          "Danse",
+          "Tambour",
+          "Ensemble"
+        ],
+        "explain": "\"Tashi\" = Stand up.",
+        "explainFr": "« Tashi » = Lève-toi."
+      },
+      {
+        "id": "ha-k2a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Sani says: \"Yi dama!\"",
+        "questionFr": "Fais ce que dit Sani : « Yi dama! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Yi dama\" = go (to the) right.",
+        "explainFr": "« Yi dama » = va à droite.",
+        "act": {
+          "scene": "obi",
+          "line": "Yi dama!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ha-k2a4-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Tare\" mean?",
+        "questionFr": "Que veut dire « Tare » ?",
+        "correctAnswer": "Together",
+        "options": [
+          "Dance",
+          "Drum",
+          "Drumming, music",
+          "Together"
+        ],
+        "correctAnswerFr": "Ensemble",
+        "optionsFr": [
+          "Danse",
+          "Tambour",
+          "Musique, rythme",
+          "Ensemble"
+        ],
+        "explain": "\"Tare\" = Together.",
+        "explainFr": "« Tare » = Ensemble."
+      },
+      {
+        "id": "ha-k2a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dance\" in Hausa?",
+        "questionFr": "Comment dit-on « Danse » en haoussa ?",
+        "correctAnswer": "Rawa",
+        "options": [
+          "Tashi",
+          "Tsaya",
+          "Rawa",
+          "Ganga"
+        ],
+        "explain": "\"Rawa\" = Dance.",
+        "explainFr": "« Rawa » = Danse."
+      },
+      {
+        "id": "ha-k2a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Sani says: \"Yi hagu!\"",
+        "questionFr": "Fais ce que dit Sani : « Yi hagu! »",
+        "correctAnswer": "Go left",
+        "options": [
+          "Sit down",
+          "Bring the kola",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte la kola",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Yi hagu\" = go (to the) left.",
+        "explainFr": "« Yi hagu » = va à gauche.",
+        "act": {
+          "scene": "obi",
+          "line": "Yi hagu!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ha-k2a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop, wait\" in Hausa?",
+        "questionFr": "Comment dit-on « Arrête, attends » en haoussa ?",
+        "correctAnswer": "Tsaya",
+        "options": [
+          "Tashi",
+          "Kalangu",
+          "Rawa",
+          "Tsaya"
+        ],
+        "explain": "\"Tsaya\" = Stop, wait.",
+        "explainFr": "« Tsaya » = Arrête, attends."
+      },
+      {
+        "id": "ha-k2a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up\" in Hausa?",
+        "questionFr": "Comment dit-on « Lève-toi » en haoussa ?",
+        "correctAnswer": "Tashi",
+        "options": [
+          "Kiɗa",
+          "Tsaya",
+          "Tashi",
+          "Ganga"
+        ],
+        "explain": "\"Tashi\" = Stand up.",
+        "explainFr": "« Tashi » = Lève-toi."
+      },
+      {
+        "id": "ha-k2a4-q16",
+        "type": "multiple-choice",
+        "question": "Do what Sani says: \"Yi rawa!\"",
+        "questionFr": "Fais ce que dit Sani : « Yi rawa! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Yi rawa\" = dance!",
+        "explainFr": "« Yi rawa » = danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Yi rawa!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ha-k2a4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drumming, music\" in Hausa?",
+        "questionFr": "Comment dit-on « Musique, rythme » en haoussa ?",
+        "correctAnswer": "Kiɗa",
+        "options": [
+          "Tare",
+          "Kalangu",
+          "Rawa",
+          "Kiɗa"
+        ],
+        "explain": "\"Kiɗa\" = Drumming, music.",
+        "explainFr": "« Kiɗa » = Musique, rythme."
+      },
+      {
+        "id": "ha-k2a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drum\" in Hausa?",
+        "questionFr": "Comment dit-on « Tambour » en haoussa ?",
+        "correctAnswer": "Ganga",
+        "options": [
+          "Kalangu",
+          "Tare",
+          "Ganga",
+          "Tsaya"
+        ],
+        "explain": "\"Ganga\" = Drum.",
+        "explainFr": "« Ganga » = Tambour."
+      },
+      {
+        "id": "ha-k2a4-q19",
+        "type": "multiple-choice",
+        "question": "Do what Sani says: \"Madalla! Zauna yanzu.\"",
+        "questionFr": "Fais ce que dit Sani : « Madalla! Zauna yanzu. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Dance"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Danse"
+        ],
+        "explain": "\"Yanzu\" = now.",
+        "explainFr": "« Yanzu » = maintenant.",
+        "act": {
+          "scene": "obi",
+          "line": "Madalla! Zauna yanzu.",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ha-k2a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Talking drum\" in Hausa?",
+        "questionFr": "Comment dit-on « Tambour parlant » en haoussa ?",
+        "correctAnswer": "Kalangu",
+        "options": [
+          "Rawa",
+          "Kiɗa",
+          "Kalangu",
+          "Ganga"
+        ],
+        "explain": "\"Kalangu\" = the hourglass talking drum: squeezing its strings changes the note.",
+        "explainFr": "« Kalangu » = le tambour d'aisselle en sablier : serrer les cordes change la note."
+      }
+    ]
+  },
+  {
+    "id": "ha-k2a-5",
+    "stageId": "hausa-stage-2",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the palace chest",
+    "titleFr": "Révision : le coffre du palais",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2a5-q1",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Hausa",
+        "questionFr": "Écris « Panier » en haoussa",
+        "correctAnswer": "Kwando",
+        "explain": "\"Kwando\" = Basket.",
+        "explainFr": "« Kwando » = Panier."
+      },
+      {
+        "id": "ha-k2a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Please\" in Hausa?",
+        "questionFr": "Comment dit-on « S'il te plaît » en haoussa ?",
+        "correctAnswer": "Don Allah",
+        "options": [
+          "Doya",
+          "Ruwa",
+          "Na gode sosai",
+          "Don Allah"
+        ],
+        "explain": "\"Don Allah\" = Please.",
+        "explainFr": "« Don Allah » = S'il te plaît."
+      },
+      {
+        "id": "ha-k2a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guest, stranger\" in Hausa?",
+        "questionFr": "Comment dit-on « Invité, étranger » en haoussa ?",
+        "correctAnswer": "Baƙo",
+        "options": [
+          "Sarki",
+          "Baƙo",
+          "Zauna",
+          "Shigo"
+        ],
+        "explain": "\"Baƙo\" = Guest, stranger.",
+        "explainFr": "« Baƙo » = Invité, étranger."
+      },
+      {
+        "id": "ha-k2a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop, wait\" in Hausa?",
+        "questionFr": "Comment dit-on « Arrête, attends » en haoussa ?",
+        "correctAnswer": "Tsaya",
+        "options": [
+          "Tashi",
+          "Kalangu",
+          "Rawa",
+          "Tsaya"
+        ],
+        "explain": "\"Tsaya\" = Stop, wait.",
+        "explainFr": "« Tsaya » = Arrête, attends."
+      },
+      {
+        "id": "ha-k2a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ganga\" mean?",
+        "questionFr": "Que veut dire « Ganga » ?",
+        "correctAnswer": "Drum",
+        "options": [
+          "Talking drum",
+          "Stand up",
+          "Stop, wait",
+          "Drum"
+        ],
+        "correctAnswerFr": "Tambour",
+        "optionsFr": [
+          "Tambour parlant",
+          "Lève-toi",
+          "Arrête, attends",
+          "Tambour"
+        ],
+        "explain": "\"Ganga\" = Drum.",
+        "explainFr": "« Ganga » = Tambour."
+      },
+      {
+        "id": "ha-k2a5-q6",
+        "type": "type-answer",
+        "question": "Type \"Fall\" in Hausa",
+        "questionFr": "Écris « Tomber » en haoussa",
+        "correctAnswer": "Faɗi",
+        "explain": "\"Faɗi\" = Fall.",
+        "explainFr": "« Faɗi » = Tomber."
+      },
+      {
+        "id": "ha-k2a5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Don Allah, ɗauki kwandona.\"",
+        "questionFr": "Fais ce que dit Amina : « Don Allah, ɗauki kwandona. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "Help her: pick up the basket.",
+        "explainFr": "Aide-la : ramasse le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Don Allah, ɗauki kwandona.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k2a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Water\" in Hausa?",
+        "questionFr": "Comment dit-on « Eau » en haoussa ?",
+        "correctAnswer": "Ruwa",
+        "options": [
+          "Doya",
+          "Karɓa",
+          "Ba ni",
+          "Ruwa"
+        ],
+        "explain": "\"Ruwa\" = Water.",
+        "explainFr": "« Ruwa » = Eau."
+      },
+      {
+        "id": "ha-k2a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Lemu\" mean?",
+        "questionFr": "Que veut dire « Lemu » ?",
+        "correctAnswer": "Orange",
+        "options": [
+          "Foot, leg",
+          "Basket",
+          "Orange",
+          "Sorry (my fault)"
+        ],
+        "correctAnswerFr": "Orange",
+        "optionsFr": [
+          "Pied, jambe",
+          "Panier",
+          "Orange",
+          "Pardon (ma faute)"
+        ],
+        "explain": "\"Lemu\" = Orange.",
+        "explainFr": "« Lemu » = Orange."
+      },
+      {
+        "id": "ha-k2a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up\" in Hausa?",
+        "questionFr": "Comment dit-on « Lève-toi » en haoussa ?",
+        "correctAnswer": "Tashi",
+        "options": [
+          "Kiɗa",
+          "Tsaya",
+          "Tashi",
+          "Ganga"
+        ],
+        "explain": "\"Tashi\" = Stand up.",
+        "explainFr": "« Tashi » = Lève-toi."
+      },
+      {
+        "id": "ha-k2a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Orange\" in Hausa?",
+        "questionFr": "Comment dit-on « Orange » en haoussa ?",
+        "correctAnswer": "Lemu",
+        "options": [
+          "Lemu",
+          "Ƙafa",
+          "Yi haƙuri",
+          "Faɗi"
+        ],
+        "explain": "\"Lemu\" = Orange.",
+        "explainFr": "« Lemu » = Orange."
+      },
+      {
+        "id": "ha-k2a5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Don Allah, kawo doya.\"",
+        "questionFr": "Fais ce que dit Musa : « Don Allah, kawo doya. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Bring water",
+          "Take the yam",
+          "Bring the yam",
+          "Dance"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Apporte l'igname",
+          "Danse"
+        ],
+        "explain": "\"Doya\" = yam. Kawo = bring.",
+        "explainFr": "« Doya » = igname. Kawo = apporter.",
+        "act": {
+          "scene": "obi",
+          "line": "Don Allah, kawo doya.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k2a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Ba komai\" mean?",
+        "questionFr": "Que veut dire « Ba komai » ?",
+        "correctAnswer": "You're welcome",
+        "options": [
+          "Please",
+          "Give me",
+          "Yam",
+          "You're welcome"
+        ],
+        "correctAnswerFr": "De rien",
+        "optionsFr": [
+          "S'il te plaît",
+          "Donne-moi",
+          "Igname",
+          "De rien"
+        ],
+        "explain": "\"Ba komai\" = it is nothing: the answer to Na gode.",
+        "explainFr": "« Ba komai » = ce n'est rien : la réponse à Na gode."
+      },
+      {
+        "id": "ha-k2a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"May your life be long\" in Hausa?",
+        "questionFr": "Comment dit-on « Longue vie à toi » en haoussa ?",
+        "correctAnswer": "Ranka ya daɗe",
+        "options": [
+          "Ranka ya daɗe",
+          "Fada",
+          "Sarki",
+          "Baƙo"
+        ],
+        "explain": "\"Ranka ya daɗe\" = may your life be long: how you greet an emir, a chief or an important man.",
+        "explainFr": "« Ranka ya daɗe » = que ta vie soit longue : la salutation pour un émir, un chef ou un homme important."
+      },
+      {
+        "id": "ha-k2a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam\" in Hausa?",
+        "questionFr": "Comment dit-on « Igname » en haoussa ?",
+        "correctAnswer": "Doya",
+        "options": [
+          "Don Allah",
+          "Na gode sosai",
+          "Ba ni",
+          "Doya"
+        ],
+        "explain": "\"Doya\" = Yam.",
+        "explainFr": "« Doya » = Igname."
+      },
+      {
+        "id": "ha-k2a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drumming, music\" in Hausa?",
+        "questionFr": "Comment dit-on « Musique, rythme » en haoussa ?",
+        "correctAnswer": "Kiɗa",
+        "options": [
+          "Tare",
+          "Kalangu",
+          "Rawa",
+          "Kiɗa"
+        ],
+        "explain": "\"Kiɗa\" = Drumming, music.",
+        "explainFr": "« Kiɗa » = Musique, rythme."
+      },
+      {
+        "id": "ha-k2a5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Sani says: \"Yi hagu!\"",
+        "questionFr": "Fais ce que dit Sani : « Yi hagu! »",
+        "correctAnswer": "Go left",
+        "options": [
+          "Sit down",
+          "Bring the kola",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte la kola",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Yi hagu\" = go (to the) left.",
+        "explainFr": "« Yi hagu » = va à gauche.",
+        "act": {
+          "scene": "obi",
+          "line": "Yi hagu!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ha-k2a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Zauna\" mean?",
+        "questionFr": "Que veut dire « Zauna » ?",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Come in",
+          "Sit down",
+          "Welcome (to a guest)",
+          "King, emir"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Entre",
+          "Assieds-toi",
+          "Bienvenue (à un invité)",
+          "Roi, émir"
+        ],
+        "explain": "\"Zauna\" = Sit down.",
+        "explainFr": "« Zauna » = Assieds-toi."
+      },
+      {
+        "id": "ha-k2a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down\" in Hausa?",
+        "questionFr": "Comment dit-on « Assieds-toi » en haoussa ?",
+        "correctAnswer": "Zauna",
+        "options": [
+          "Fada",
+          "Ranka ya daɗe",
+          "Maraba",
+          "Zauna"
+        ],
+        "explain": "\"Zauna\" = Sit down.",
+        "explainFr": "« Zauna » = Assieds-toi."
+      },
+      {
+        "id": "ha-k2a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Don Allah, kawo wa baƙo ruwa.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Don Allah, kawo wa baƙo ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Water for the guest: the first thing a Hausa host offers. \"Kawo wa baƙo\" = bring (to) the guest.",
+        "explainFr": "De l'eau pour l'invité : la première chose qu'on offre. « Kawo wa baƙo » = apporte à l'invité.",
+        "act": {
+          "scene": "obi",
+          "line": "Don Allah, kawo wa baƙo ruwa.",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-k2a-6",
+    "stageId": "hausa-stage-2",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Goro: the kola nut",
+    "titleFr": "Goro : la noix de kola",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2a6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Don Allah, kawo goro.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Don Allah, kawo goro. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Malam Garba asks for the kola.",
+        "explainFr": "Malam Garba demande la kola.",
+        "act": {
+          "scene": "obi",
+          "line": "Don Allah, kawo goro.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k2a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Goro\" mean?",
+        "questionFr": "Que veut dire « Goro » ?",
+        "correctAnswer": "Kola nut",
+        "options": [
+          "Amen",
+          "Elder",
+          "Kola nut",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Noix de kola",
+        "optionsFr": [
+          "Amen",
+          "Ancien",
+          "Noix de kola",
+          "Bénédiction"
+        ],
+        "explain": "\"Goro\" = kola nut: given as a gift of welcome and respect, at weddings and naming days too.",
+        "explainFr": "« Goro » = noix de kola : un cadeau de bienvenue et de respect, aussi aux mariages et aux baptêmes."
+      },
+      {
+        "id": "ha-k2a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Raba\" mean?",
+        "questionFr": "Que veut dire « Raba » ?",
+        "correctAnswer": "Share",
+        "options": [
+          "Amen",
+          "Elder",
+          "Share",
+          "Kola nut"
+        ],
+        "correctAnswerFr": "Partager",
+        "optionsFr": [
+          "Amen",
+          "Ancien",
+          "Partager",
+          "Noix de kola"
+        ],
+        "explain": "\"Raba\" = Share.",
+        "explainFr": "« Raba » = Partager."
+      },
+      {
+        "id": "ha-k2a6-q4",
+        "type": "multiple-choice",
+        "question": "Why does Malam Garba give kola to his guests?",
+        "questionFr": "Pourquoi Malam Garba donne-t-il de la kola à ses invités ?",
+        "correctAnswer": "To welcome them",
+        "options": [
+          "To welcome them",
+          "To sell it",
+          "To plant it",
+          "To throw it away"
+        ],
+        "correctAnswerFr": "Pour les accueillir",
+        "optionsFr": [
+          "Pour les accueillir",
+          "Pour la vendre",
+          "Pour la planter",
+          "Pour la jeter"
+        ]
+      },
+      {
+        "id": "ha-k2a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Addu'a\" mean?",
+        "questionFr": "Que veut dire « Addu'a » ?",
+        "correctAnswer": "Prayer",
+        "options": [
+          "Prayer",
+          "Amen",
+          "Blessing",
+          "Elder"
+        ],
+        "correctAnswerFr": "Prière",
+        "optionsFr": [
+          "Prière",
+          "Amen",
+          "Bénédiction",
+          "Ancien"
+        ],
+        "explain": "\"Addu'a\" = Prayer.",
+        "explainFr": "« Addu'a » = Prière."
+      },
+      {
+        "id": "ha-k2a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Amin\" mean?",
+        "questionFr": "Que veut dire « Amin » ?",
+        "correctAnswer": "Amen",
+        "options": [
+          "Elder",
+          "Amen",
+          "Kola nut",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Amen",
+        "optionsFr": [
+          "Ancien",
+          "Amen",
+          "Noix de kola",
+          "Bénédiction"
+        ],
+        "explain": "\"Amin\" answers a prayer or a blessing: so be it.",
+        "explainFr": "« Amin » répond à une prière ou une bénédiction : ainsi soit-il."
+      },
+      {
+        "id": "ha-k2a6-q7",
+        "type": "multiple-choice",
+        "question": "Malam Garba prays: \"Allah ya ba mu lafiya.\" What do you answer?",
+        "questionFr": "Malam Garba prie : « Allah ya ba mu lafiya. » Que réponds-tu ?",
+        "correctAnswer": "Amin!",
+        "options": [
+          "Amin!",
+          "A'a!",
+          "Yi haƙuri!",
+          "Sai an jima!"
+        ],
+        "explain": "\"Allah ya ba mu lafiya\" = may God give us health. You answer \"Amin!\" = so be it.",
+        "explainFr": "« Allah ya ba mu lafiya » = que Dieu nous donne la santé. On répond « Amin ! » = ainsi soit-il.",
+        "talk": {
+          "who": "elder",
+          "line": "Allah ya ba mu lafiya.",
+          "reply": "Amin!"
+        }
+      },
+      {
+        "id": "ha-k2a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Albarka\" mean?",
+        "questionFr": "Que veut dire « Albarka » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Share",
+          "Blessing",
+          "Elder",
+          "Amen"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Partager",
+          "Bénédiction",
+          "Ancien",
+          "Amen"
+        ],
+        "explain": "\"Albarka\" = Blessing.",
+        "explainFr": "« Albarka » = Bénédiction."
+      },
+      {
+        "id": "ha-k2a6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Dattijo\" mean?",
+        "questionFr": "Que veut dire « Dattijo » ?",
+        "correctAnswer": "Elder",
+        "options": [
+          "Amen",
+          "Prayer",
+          "Share",
+          "Elder"
+        ],
+        "correctAnswerFr": "Ancien",
+        "optionsFr": [
+          "Amen",
+          "Prière",
+          "Partager",
+          "Ancien"
+        ],
+        "explain": "\"Dattijo\" = Elder.",
+        "explainFr": "« Dattijo » = Ancien."
+      },
+      {
+        "id": "ha-k2a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Zauna, mu raba goro.\"",
+        "questionFr": "Fais ce que dit Amina : « Zauna, mu raba goro. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Mu raba goro\" = let us share the kola.",
+        "explainFr": "« Mu raba goro » = partageons la kola.",
+        "act": {
+          "scene": "obi",
+          "line": "Zauna, mu raba goro.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k2a6-q11",
+        "type": "type-answer",
+        "question": "Type \"Kola nut\" in Hausa",
+        "questionFr": "Écris « Noix de kola » en haoussa",
+        "correctAnswer": "Goro",
+        "explain": "\"Goro\" = kola nut: given as a gift of welcome and respect, at weddings and naming days too.",
+        "explainFr": "« Goro » = noix de kola : un cadeau de bienvenue et de respect, aussi aux mariages et aux baptêmes."
+      },
+      {
+        "id": "ha-k2a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Prayer\" in Hausa?",
+        "questionFr": "Comment dit-on « Prière » en haoussa ?",
+        "correctAnswer": "Addu'a",
+        "options": [
+          "Amin",
+          "Dattijo",
+          "Addu'a",
+          "Albarka"
+        ],
+        "explain": "\"Addu'a\" = Prayer.",
+        "explainFr": "« Addu'a » = Prière."
+      },
+      {
+        "id": "ha-k2a6-q13",
+        "type": "multiple-choice",
+        "question": "At a Hausa wedding the families share goro. What does it show?",
+        "questionFr": "À un mariage haoussa, les familles partagent le goro. Que montre-t-il ?",
+        "correctAnswer": "Respect and friendship",
+        "options": [
+          "Respect and friendship",
+          "That it is time to sleep",
+          "That the food is ready",
+          "Anger"
+        ],
+        "correctAnswerFr": "Le respect et l'amitié",
+        "optionsFr": [
+          "Le respect et l'amitié",
+          "Qu'il est l'heure de dormir",
+          "Que le repas est prêt",
+          "La colère"
+        ],
+        "explain": "Kola (goro) goes with greetings, weddings and naming days: a small gift that says respect.",
+        "explainFr": "La kola (goro) accompagne salutations, mariages et baptêmes : un petit cadeau qui dit le respect."
+      },
+      {
+        "id": "ha-k2a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kola nut\" in Hausa?",
+        "questionFr": "Comment dit-on « Noix de kola » en haoussa ?",
+        "correctAnswer": "Goro",
+        "options": [
+          "Amin",
+          "Dattijo",
+          "Goro",
+          "Raba"
+        ],
+        "explain": "\"Goro\" = kola nut: given as a gift of welcome and respect, at weddings and naming days too.",
+        "explainFr": "« Goro » = noix de kola : un cadeau de bienvenue et de respect, aussi aux mariages et aux baptêmes."
+      },
+      {
+        "id": "ha-k2a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Elder\" in Hausa?",
+        "questionFr": "Comment dit-on « Ancien » en haoussa ?",
+        "correctAnswer": "Dattijo",
+        "options": [
+          "Albarka",
+          "Goro",
+          "Dattijo",
+          "Raba"
+        ],
+        "explain": "\"Dattijo\" = Elder.",
+        "explainFr": "« Dattijo » = Ancien."
+      },
+      {
+        "id": "ha-k2a6-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Hausa?",
+        "questionFr": "Comment dit-on « Bénédiction » en haoussa ?",
+        "correctAnswer": "Albarka",
+        "options": [
+          "Albarka",
+          "Addu'a",
+          "Dattijo",
+          "Goro"
+        ],
+        "explain": "\"Albarka\" = Blessing.",
+        "explainFr": "« Albarka » = Bénédiction."
+      },
+      {
+        "id": "ha-k2a6-q17",
+        "type": "type-answer",
+        "question": "Malam Garba blesses you. Answer him: amen.",
+        "questionFr": "Malam Garba te bénit. Réponds-lui : amen.",
+        "correctAnswer": "Amin",
+        "explain": "\"Allah ya sa albarka\" = may God put a blessing (on it).",
+        "explainFr": "« Allah ya sa albarka » = que Dieu y mette sa bénédiction.",
+        "talk": {
+          "who": "elder",
+          "line": "Allah ya sa albarka.",
+          "reply": "Amin!"
+        }
+      },
+      {
+        "id": "ha-k2a6-q18",
+        "type": "type-answer",
+        "question": "Type \"Share\" in Hausa",
+        "questionFr": "Écris « Partager » en haoussa",
+        "correctAnswer": "Raba",
+        "explain": "\"Raba\" = Share.",
+        "explainFr": "« Raba » = Partager."
+      },
+      {
+        "id": "ha-k2a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Amen\" in Hausa?",
+        "questionFr": "Comment dit-on « Amen » en haoussa ?",
+        "correctAnswer": "Amin",
+        "options": [
+          "Amin",
+          "Dattijo",
+          "Raba",
+          "Albarka"
+        ],
+        "explain": "\"Amin\" answers a prayer or a blessing: so be it.",
+        "explainFr": "« Amin » répond à une prière ou une bénédiction : ainsi soit-il."
+      },
+      {
+        "id": "ha-k2a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share\" in Hausa?",
+        "questionFr": "Comment dit-on « Partager » en haoussa ?",
+        "correctAnswer": "Raba",
+        "options": [
+          "Addu'a",
+          "Raba",
+          "Amin",
+          "Albarka"
+        ],
+        "explain": "\"Raba\" = Share.",
+        "explainFr": "« Raba » = Partager."
+      }
+    ]
+  },
+  {
+    "id": "ha-k2a-7",
+    "stageId": "hausa-stage-2",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "A fadar Sarki: the emir's court",
+    "titleFr": "A fadar Sarki : la cour de l'émir",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2a7-q1",
+        "type": "multiple-choice",
+        "question": "The emir's court (fada). A chief turns to you. What do you say first?",
+        "questionFr": "La cour de l'émir (fada). Un chef se tourne vers toi. Que dis-tu d'abord ?",
+        "correctAnswer": "Ranka ya daɗe",
+        "options": [
+          "Ranka ya daɗe",
+          "Ba komai",
+          "Karɓa",
+          "Sai gobe"
+        ],
+        "explain": "To a man of rank at the fada: \"Ranka ya daɗe\", may your life be long.",
+        "explainFr": "À un homme de rang à la fada : « Ranka ya daɗe », longue vie à toi.",
+        "talk": {
+          "who": "elder",
+          "line": "Shigo, ɗana!",
+          "wave": true,
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k2a7-m1",
+        "type": "multiple-choice",
+        "question": "Do what Sani says: \"Yi dama!\"",
+        "questionFr": "Fais ce que dit Sani : « Yi dama! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Yi dama\" = go (to the) right.",
+        "explainFr": "« Yi dama » = va à droite.",
+        "act": {
+          "scene": "obi",
+          "line": "Yi dama!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ha-k2a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"You're welcome\" in Hausa?",
+        "questionFr": "Comment dit-on « De rien » en haoussa ?",
+        "correctAnswer": "Ba komai",
+        "options": [
+          "Karɓa",
+          "Ba komai",
+          "Doya",
+          "Ba ni"
+        ],
+        "explain": "\"Ba komai\" = it is nothing: the answer to Na gode.",
+        "explainFr": "« Ba komai » = ce n'est rien : la réponse à Na gode."
+      },
+      {
+        "id": "ha-k2a7-m3",
+        "type": "multiple-choice",
+        "question": "Do what Sani says: \"Zo nan!\"",
+        "questionFr": "Fais ce que dit Sani : « Zo nan! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring the kola",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte la kola",
+          "Va à droite"
+        ],
+        "explain": "\"Zo nan\" = come here.",
+        "explainFr": "« Zo nan » = viens ici.",
+        "act": {
+          "scene": "obi",
+          "line": "Zo nan!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ha-k2a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"May your life be long\" in Hausa?",
+        "questionFr": "Comment dit-on « Longue vie à toi » en haoussa ?",
+        "correctAnswer": "Ranka ya daɗe",
+        "options": [
+          "Ranka ya daɗe",
+          "Fada",
+          "Sarki",
+          "Baƙo"
+        ],
+        "explain": "\"Ranka ya daɗe\" = may your life be long: how you greet an emir, a chief or an important man.",
+        "explainFr": "« Ranka ya daɗe » = que ta vie soit longue : la salutation pour un émir, un chef ou un homme important."
+      },
+      {
+        "id": "ha-k2a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Addu'a\" mean?",
+        "questionFr": "Que veut dire « Addu'a » ?",
+        "correctAnswer": "Prayer",
+        "options": [
+          "Prayer",
+          "Amen",
+          "Blessing",
+          "Elder"
+        ],
+        "correctAnswerFr": "Prière",
+        "optionsFr": [
+          "Prière",
+          "Amen",
+          "Bénédiction",
+          "Ancien"
+        ],
+        "explain": "\"Addu'a\" = Prayer.",
+        "explainFr": "« Addu'a » = Prière."
+      },
+      {
+        "id": "ha-k2a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Shigo\" mean?",
+        "questionFr": "Que veut dire « Shigo » ?",
+        "correctAnswer": "Come in",
+        "options": [
+          "Come in",
+          "King, emir",
+          "Palace court",
+          "Welcome (to a guest)"
+        ],
+        "correctAnswerFr": "Entre",
+        "optionsFr": [
+          "Entre",
+          "Roi, émir",
+          "Cour du palais",
+          "Bienvenue (à un invité)"
+        ],
+        "explain": "\"Shigo\" = Come in.",
+        "explainFr": "« Shigo » = Entre."
+      },
+      {
+        "id": "ha-k2a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Amen\" in Hausa?",
+        "questionFr": "Comment dit-on « Amen » en haoussa ?",
+        "correctAnswer": "Amin",
+        "options": [
+          "Amin",
+          "Dattijo",
+          "Raba",
+          "Albarka"
+        ],
+        "explain": "\"Amin\" answers a prayer or a blessing: so be it.",
+        "explainFr": "« Amin » répond à une prière ou une bénédiction : ainsi soit-il."
+      },
+      {
+        "id": "ha-k2a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take it\" in Hausa?",
+        "questionFr": "Comment dit-on « Prends » en haoussa ?",
+        "correctAnswer": "Karɓa",
+        "options": [
+          "Na gode sosai",
+          "Ba komai",
+          "Karɓa",
+          "Don Allah"
+        ],
+        "explain": "\"Karɓa\" = Take it.",
+        "explainFr": "« Karɓa » = Prends."
+      },
+      {
+        "id": "ha-k2a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam\" in Hausa?",
+        "questionFr": "Comment dit-on « Igname » en haoussa ?",
+        "correctAnswer": "Doya",
+        "options": [
+          "Don Allah",
+          "Na gode sosai",
+          "Ba ni",
+          "Doya"
+        ],
+        "explain": "\"Doya\" = Yam.",
+        "explainFr": "« Doya » = Igname."
+      },
+      {
+        "id": "ha-k2a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Kwando\" mean?",
+        "questionFr": "Que veut dire « Kwando » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Basket",
+          "Sorry (my fault)",
+          "Foot, leg",
+          "Fall"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Panier",
+          "Pardon (ma faute)",
+          "Pied, jambe",
+          "Tomber"
+        ],
+        "explain": "\"Kwando\" = Basket.",
+        "explainFr": "« Kwando » = Panier."
+      },
+      {
+        "id": "ha-k2a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Lemu\" mean?",
+        "questionFr": "Que veut dire « Lemu » ?",
+        "correctAnswer": "Orange",
+        "options": [
+          "Foot, leg",
+          "Basket",
+          "Orange",
+          "Sorry (my fault)"
+        ],
+        "correctAnswerFr": "Orange",
+        "optionsFr": [
+          "Pied, jambe",
+          "Panier",
+          "Orange",
+          "Pardon (ma faute)"
+        ],
+        "explain": "\"Lemu\" = Orange.",
+        "explainFr": "« Lemu » = Orange."
+      },
+      {
+        "id": "ha-k2a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry (my fault)\" in Hausa?",
+        "questionFr": "Comment dit-on « Pardon (ma faute) » en haoussa ?",
+        "correctAnswer": "Yi haƙuri",
+        "options": [
+          "Lemu",
+          "Na gaji",
+          "Yi haƙuri",
+          "Faɗi"
+        ],
+        "explain": "\"Yi haƙuri\" = have patience: sorry when YOU did something wrong.",
+        "explainFr": "« Yi haƙuri » = aie de la patience : pardon quand c'est TOI qui as mal fait."
+      },
+      {
+        "id": "ha-k2a7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙafa\" mean?",
+        "questionFr": "Que veut dire « Ƙafa » ?",
+        "correctAnswer": "Foot, leg",
+        "options": [
+          "Basket",
+          "Orange",
+          "Fall",
+          "Foot, leg"
+        ],
+        "correctAnswerFr": "Pied, jambe",
+        "optionsFr": [
+          "Panier",
+          "Orange",
+          "Tomber",
+          "Pied, jambe"
+        ],
+        "explain": "\"Ƙafa\" = Foot, leg.",
+        "explainFr": "« Ƙafa » = Pied, jambe."
+      },
+      {
+        "id": "ha-k2a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Ranka ya daɗe\" mean?",
+        "questionFr": "Que veut dire « Ranka ya daɗe » ?",
+        "correctAnswer": "May your life be long",
+        "options": [
+          "Palace court",
+          "King, emir",
+          "May your life be long",
+          "Come in"
+        ],
+        "correctAnswerFr": "Longue vie à toi",
+        "optionsFr": [
+          "Cour du palais",
+          "Roi, émir",
+          "Longue vie à toi",
+          "Entre"
+        ],
+        "explain": "\"Ranka ya daɗe\" = may your life be long: how you greet an emir, a chief or an important man.",
+        "explainFr": "« Ranka ya daɗe » = que ta vie soit longue : la salutation pour un émir, un chef ou un homme important."
+      },
+      {
+        "id": "ha-k2a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Don Allah\" mean?",
+        "questionFr": "Que veut dire « Don Allah » ?",
+        "correctAnswer": "Please",
+        "options": [
+          "Give me",
+          "Water",
+          "Please",
+          "Take it"
+        ],
+        "correctAnswerFr": "S'il te plaît",
+        "optionsFr": [
+          "Donne-moi",
+          "Eau",
+          "S'il te plaît",
+          "Prends"
+        ],
+        "explain": "\"Don Allah\" = Please.",
+        "explainFr": "« Don Allah » = S'il te plaît."
+      },
+      {
+        "id": "ha-k2a7-m16",
+        "type": "multiple-choice",
+        "question": "Why does Malam Garba give kola to his guests?",
+        "questionFr": "Pourquoi Malam Garba donne-t-il de la kola à ses invités ?",
+        "correctAnswer": "To welcome them",
+        "options": [
+          "To welcome them",
+          "To sell it",
+          "To plant it",
+          "To throw it away"
+        ],
+        "correctAnswerFr": "Pour les accueillir",
+        "optionsFr": [
+          "Pour les accueillir",
+          "Pour la vendre",
+          "Pour la planter",
+          "Pour la jeter"
+        ]
+      },
+      {
+        "id": "ha-k2a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Elder\" in Hausa?",
+        "questionFr": "Comment dit-on « Ancien » en haoussa ?",
+        "correctAnswer": "Dattijo",
+        "options": [
+          "Albarka",
+          "Goro",
+          "Dattijo",
+          "Raba"
+        ],
+        "explain": "\"Dattijo\" = Elder.",
+        "explainFr": "« Dattijo » = Ancien."
+      },
+      {
+        "id": "ha-k2a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"King, emir\" in Hausa?",
+        "questionFr": "Comment dit-on « Roi, émir » en haoussa ?",
+        "correctAnswer": "Sarki",
+        "options": [
+          "Sarki",
+          "Maraba",
+          "Zauna",
+          "Baƙo"
+        ],
+        "explain": "\"Sarki\" = King, emir.",
+        "explainFr": "« Sarki » = Roi, émir."
+      },
+      {
+        "id": "ha-k2a7-q20",
+        "type": "multiple-choice",
+        "question": "The elders are pleased. What is \"ladabi\"?",
+        "questionFr": "Les anciens sont contents. Qu'est-ce que « ladabi » ?",
+        "correctAnswer": "Good manners, politeness",
+        "options": [
+          "Good manners, politeness",
+          "Rudeness",
+          "A king",
+          "A guest"
+        ],
+        "correctAnswerFr": "Les bonnes manières, la politesse",
+        "optionsFr": [
+          "Les bonnes manières, la politesse",
+          "L'impolitesse",
+          "Un roi",
+          "Un invité"
+        ],
+        "explain": "\"Mai ladabi\" = a person with good manners: the title of this stage! (a girl: \"mai ladabi\" too)",
+        "explainFr": "« Mai ladabi » = une personne bien élevée : le titre de cette étape ! (une fille aussi : « mai ladabi »)",
+        "talk": {
+          "who": "elder",
+          "line": "Madalla! Kai mai ladabi ne!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-k2b-1",
+    "stageId": "hausa-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Wane ne? Mene ne? Who and what",
+    "titleFr": "Wane ne ? Mene ne ? Qui et quoi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2b1-q1",
+        "type": "multiple-choice",
+        "question": "Someone knocks at the palace door. What does Malam Garba ask?",
+        "questionFr": "On frappe à la porte du palais. Que demande Malam Garba ?",
+        "correctAnswer": "Who is it?",
+        "options": [
+          "Who is it?",
+          "What is this?",
+          "Where are you?",
+          "Why?"
+        ],
+        "correctAnswerFr": "Qui est-ce ?",
+        "optionsFr": [
+          "Qui est-ce ?",
+          "Qu'est-ce que c'est ?",
+          "Où es-tu ?",
+          "Pourquoi ?"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Wane ne?",
+          "reply": "Shigo!"
+        }
+      },
+      {
+        "id": "ha-k2b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Wane ne?\" mean?",
+        "questionFr": "Que veut dire « Wane ne? » ?",
+        "correctAnswer": "Who is it?",
+        "options": [
+          "What is this?",
+          "Who is it?",
+          "What is it?",
+          "My friend"
+        ],
+        "correctAnswerFr": "Qui est-ce ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est que ça ?",
+          "Qui est-ce ?",
+          "Qu'est-ce que c'est ?",
+          "Mon ami"
+        ],
+        "explain": "\"Wane ne?\" = who is it? (for a woman: \"Wace ce?\")",
+        "explainFr": "« Wane ne ? » = qui est-ce ? (pour une femme : « Wace ce ? »)"
+      },
+      {
+        "id": "ha-k2b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mene ne?\" mean?",
+        "questionFr": "Que veut dire « Mene ne? » ?",
+        "correctAnswer": "What is it?",
+        "options": [
+          "What is this?",
+          "What is it?",
+          "It is me",
+          "Who is it?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est que ça ?",
+          "Qu'est-ce que c'est ?",
+          "C'est moi",
+          "Qui est-ce ?"
+        ],
+        "explain": "\"Mene ne?\" = What is it?",
+        "explainFr": "« Mene ne? » = Qu'est-ce que c'est ?"
+      },
+      {
+        "id": "ha-k2b1-q4",
+        "type": "type-answer",
+        "question": "Answer Malam Garba: it is you (write \"It is me\").",
+        "questionFr": "Réponds à Malam Garba : c'est toi (écris « C'est moi »).",
+        "correctAnswer": "Ni ne",
+        "explain": "\"Ni\" = me, \"ne\" = it is.",
+        "explainFr": "« Ni » = moi, « ne » = c'est."
+      },
+      {
+        "id": "ha-k2b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mene ne wannan?\" mean?",
+        "questionFr": "Que veut dire « Mene ne wannan? » ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is it?",
+          "Who is it?",
+          "My friend",
+          "What is this?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est que ça ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Qui est-ce ?",
+          "Mon ami",
+          "Qu'est-ce que c'est que ça ?"
+        ],
+        "explain": "\"Wannan\" = this.",
+        "explainFr": "« Wannan » = ceci."
+      },
+      {
+        "id": "ha-k2b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ni ne\" mean?",
+        "questionFr": "Que veut dire « Ni ne » ?",
+        "correctAnswer": "It is me",
+        "options": [
+          "It is me",
+          "My friend",
+          "Who is it?",
+          "My younger brother"
+        ],
+        "correctAnswerFr": "C'est moi",
+        "optionsFr": [
+          "C'est moi",
+          "Mon ami",
+          "Qui est-ce ?",
+          "Mon petit frère"
+        ],
+        "explain": "\"Ni ne\" = It is me.",
+        "explainFr": "« Ni ne » = C'est moi."
+      },
+      {
+        "id": "ha-k2b1-q7",
+        "type": "multiple-choice",
+        "question": "Amina points at the kola. What is she asking?",
+        "questionFr": "Amina montre la kola. Que demande-t-elle ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is this?",
+          "Who is it?",
+          "Where is it?",
+          "How many?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est que ça ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est que ça ?",
+          "Qui est-ce ?",
+          "Où est-ce ?",
+          "Combien ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mene ne wannan?",
+          "reply": "Goro ne!"
+        }
+      },
+      {
+        "id": "ha-k2b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mutum\" mean?",
+        "questionFr": "Que veut dire « Mutum » ?",
+        "correctAnswer": "Person",
+        "options": [
+          "Person",
+          "It is me",
+          "My friend",
+          "Who is it?"
+        ],
+        "correctAnswerFr": "Personne",
+        "optionsFr": [
+          "Personne",
+          "C'est moi",
+          "Mon ami",
+          "Qui est-ce ?"
+        ],
+        "explain": "\"Mutum\" = Person.",
+        "explainFr": "« Mutum » = Personne."
+      },
+      {
+        "id": "ha-k2b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙanena\" mean?",
+        "questionFr": "Que veut dire « Ƙanena » ?",
+        "correctAnswer": "My younger brother",
+        "options": [
+          "It is me",
+          "What is this?",
+          "My younger brother",
+          "Person"
+        ],
+        "correctAnswerFr": "Mon petit frère",
+        "optionsFr": [
+          "C'est moi",
+          "Qu'est-ce que c'est que ça ?",
+          "Mon petit frère",
+          "Personne"
+        ],
+        "explain": "\"Ƙanena\" = My younger brother.",
+        "explainFr": "« Ƙanena » = Mon petit frère."
+      },
+      {
+        "id": "ha-k2b1-q10",
+        "type": "multiple-choice",
+        "question": "What is the answer to \"Mene ne wannan?\" about the kola?",
+        "questionFr": "Quelle est la réponse à « Mene ne wannan ? » pour la kola ?",
+        "correctAnswer": "Goro ne",
+        "options": [
+          "Goro ne",
+          "Amina ce",
+          "Sai an jima",
+          "Ba komai"
+        ],
+        "explain": "\"Goro ne\" = it is kola. \"ne\" after a man's or a thing's name, \"ce\" after a woman's.",
+        "explainFr": "« Goro ne » = c'est de la kola. « ne » après un nom masculin, « ce » après un nom féminin."
+      },
+      {
+        "id": "ha-k2b1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Abokina\" mean?",
+        "questionFr": "Que veut dire « Abokina » ?",
+        "correctAnswer": "My friend",
+        "options": [
+          "My younger brother",
+          "Who is it?",
+          "My friend",
+          "What is this?"
+        ],
+        "correctAnswerFr": "Mon ami",
+        "optionsFr": [
+          "Mon petit frère",
+          "Qui est-ce ?",
+          "Mon ami",
+          "Qu'est-ce que c'est que ça ?"
+        ],
+        "explain": "\"Abokina\" = My friend.",
+        "explainFr": "« Abokina » = Mon ami."
+      },
+      {
+        "id": "ha-k2b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"My friend\" in Hausa?",
+        "questionFr": "Comment dit-on « Mon ami » en haoussa ?",
+        "correctAnswer": "Abokina",
+        "options": [
+          "Abokina",
+          "Wane ne?",
+          "Mutum",
+          "Ni ne"
+        ],
+        "explain": "\"Abokina\" = My friend.",
+        "explainFr": "« Abokina » = Mon ami."
+      },
+      {
+        "id": "ha-k2b1-q13",
+        "type": "multiple-choice",
+        "question": "Musa shows you a boy: \"Wane ne wannan?\" What does Musa answer himself?",
+        "questionFr": "Musa te montre un garçon : « Wane ne wannan ? » Que répond Musa ?",
+        "correctAnswer": "This is my younger brother",
+        "options": [
+          "This is my younger brother",
+          "This is my father",
+          "This is the emir",
+          "This is a guest"
+        ],
+        "correctAnswerFr": "Voici mon petit frère",
+        "optionsFr": [
+          "Voici mon petit frère",
+          "Voici mon père",
+          "Voici l'émir",
+          "Voici un invité"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ƙanena ne.",
+          "reply": "Sannu!"
+        }
+      },
+      {
+        "id": "ha-k2b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"My younger brother\" in Hausa?",
+        "questionFr": "Comment dit-on « Mon petit frère » en haoussa ?",
+        "correctAnswer": "Ƙanena",
+        "options": [
+          "Mutum",
+          "Ƙanena",
+          "Ni ne",
+          "Mene ne?"
+        ],
+        "explain": "\"Ƙanena\" = My younger brother.",
+        "explainFr": "« Ƙanena » = Mon petit frère."
+      },
+      {
+        "id": "ha-k2b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who is it?\" in Hausa?",
+        "questionFr": "Comment dit-on « Qui est-ce ? » en haoussa ?",
+        "correctAnswer": "Wane ne?",
+        "options": [
+          "Mene ne wannan?",
+          "Ni ne",
+          "Wane ne?",
+          "Ƙanena"
+        ],
+        "explain": "\"Wane ne?\" = who is it? (for a woman: \"Wace ce?\")",
+        "explainFr": "« Wane ne ? » = qui est-ce ? (pour une femme : « Wace ce ? »)"
+      },
+      {
+        "id": "ha-k2b1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Mene ne wannan? Kawo shi.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Mene ne wannan? Kawo shi. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Kawo shi\" = bring it.",
+        "explainFr": "« Kawo shi » = apporte-le.",
+        "act": {
+          "scene": "obi",
+          "line": "Mene ne wannan? Kawo shi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k2b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Person\" in Hausa?",
+        "questionFr": "Comment dit-on « Personne » en haoussa ?",
+        "correctAnswer": "Mutum",
+        "options": [
+          "Wane ne?",
+          "Mutum",
+          "Mene ne?",
+          "Ƙanena"
+        ],
+        "explain": "\"Mutum\" = Person.",
+        "explainFr": "« Mutum » = Personne."
+      },
+      {
+        "id": "ha-k2b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is me\" in Hausa?",
+        "questionFr": "Comment dit-on « C'est moi » en haoussa ?",
+        "correctAnswer": "Ni ne",
+        "options": [
+          "Ni ne",
+          "Mutum",
+          "Ƙanena",
+          "Mene ne wannan?"
+        ],
+        "explain": "\"Ni ne\" = It is me.",
+        "explainFr": "« Ni ne » = C'est moi."
+      },
+      {
+        "id": "ha-k2b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is this?\" in Hausa?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est que ça ? » en haoussa ?",
+        "correctAnswer": "Mene ne wannan?",
+        "options": [
+          "Abokina",
+          "Mutum",
+          "Mene ne wannan?",
+          "Ni ne"
+        ],
+        "explain": "\"Wannan\" = this.",
+        "explainFr": "« Wannan » = ceci."
+      },
+      {
+        "id": "ha-k2b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is it?\" in Hausa?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en haoussa ?",
+        "correctAnswer": "Mene ne?",
+        "options": [
+          "Mene ne?",
+          "Ƙanena",
+          "Abokina",
+          "Mutum"
+        ],
+        "explain": "\"Mene ne?\" = What is it?",
+        "explainFr": "« Mene ne? » = Qu'est-ce que c'est ?"
+      }
+    ]
+  },
+  {
+    "id": "ha-k2b-2",
+    "stageId": "hausa-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ina? Where",
+    "titleFr": "Ina ? Où",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2b2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ina?\" mean?",
+        "questionFr": "Que veut dire « Ina? » ?",
+        "correctAnswer": "Where?",
+        "options": [
+          "Where?",
+          "There",
+          "Here",
+          "Far"
+        ],
+        "correctAnswerFr": "Où ?",
+        "optionsFr": [
+          "Où ?",
+          "Là-bas",
+          "Ici",
+          "Loin"
+        ],
+        "explain": "\"Ina?\" = Where?",
+        "explainFr": "« Ina? » = Où ?"
+      },
+      {
+        "id": "ha-k2b2-q2",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The market is straight ahead: \"tana gaba\" = it is in front.",
+        "explainFr": "Le marché est tout droit : « tana gaba » = il est devant.",
+        "place": {
+          "kind": "road",
+          "line": "Kasuwa tana gaba. Ka wuce!"
+        }
+      },
+      {
+        "id": "ha-k2b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nan\" mean?",
+        "questionFr": "Que veut dire « Nan » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Far",
+          "Near",
+          "Here",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Loin",
+          "Près",
+          "Ici",
+          "Route, chemin"
+        ],
+        "explain": "\"Nan\" = Here.",
+        "explainFr": "« Nan » = Ici."
+      },
+      {
+        "id": "ha-k2b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Can\" mean?",
+        "questionFr": "Que veut dire « Can » ?",
+        "correctAnswer": "There",
+        "options": [
+          "It is over there",
+          "Road, way",
+          "There",
+          "Here"
+        ],
+        "correctAnswerFr": "Là-bas",
+        "optionsFr": [
+          "C'est là-bas",
+          "Route, chemin",
+          "Là-bas",
+          "Ici"
+        ],
+        "explain": "\"Can\" = There.",
+        "explainFr": "« Can » = Là-bas."
+      },
+      {
+        "id": "ha-k2b2-q5",
+        "type": "multiple-choice",
+        "question": "Musa asks \"Ina makaranta take?\" What does he want?",
+        "questionFr": "Musa demande « Ina makaranta take ? » Que veut-il ?",
+        "correctAnswer": "The way to school",
+        "options": [
+          "The way to school",
+          "The way home",
+          "Some water",
+          "The time"
+        ],
+        "correctAnswerFr": "Le chemin de l'école",
+        "optionsFr": [
+          "Le chemin de l'école",
+          "Le chemin de la maison",
+          "De l'eau",
+          "L'heure"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ina makaranta take?"
+        }
+      },
+      {
+        "id": "ha-k2b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yana can\" mean?",
+        "questionFr": "Que veut dire « Yana can » ?",
+        "correctAnswer": "It is over there",
+        "options": [
+          "It is over there",
+          "Where?",
+          "Road, way",
+          "Near"
+        ],
+        "correctAnswerFr": "C'est là-bas",
+        "optionsFr": [
+          "C'est là-bas",
+          "Où ?",
+          "Route, chemin",
+          "Près"
+        ],
+        "explain": "\"Yana can\" = he / it is over there (for a woman or a feminine thing: \"tana can\").",
+        "explainFr": "« Yana can » = il est là-bas (au féminin : « tana can »)."
+      },
+      {
+        "id": "ha-k2b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Hanya\" mean?",
+        "questionFr": "Que veut dire « Hanya » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Far",
+          "Road, way",
+          "Near",
+          "There"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Loin",
+          "Route, chemin",
+          "Près",
+          "Là-bas"
+        ],
+        "explain": "\"Hanya\" = Road, way.",
+        "explainFr": "« Hanya » = Route, chemin."
+      },
+      {
+        "id": "ha-k2b2-q8",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The school is on the right.",
+        "explainFr": "L'école est à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Makaranta tana dama."
+        }
+      },
+      {
+        "id": "ha-k2b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kusa\" mean?",
+        "questionFr": "Que veut dire « Kusa » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Here",
+          "There",
+          "Road, way",
+          "Near"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Ici",
+          "Là-bas",
+          "Route, chemin",
+          "Près"
+        ],
+        "explain": "\"Kusa\" = Near.",
+        "explainFr": "« Kusa » = Près."
+      },
+      {
+        "id": "ha-k2b2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Nesa\" mean?",
+        "questionFr": "Que veut dire « Nesa » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Near",
+          "Here",
+          "Far",
+          "There"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Près",
+          "Ici",
+          "Loin",
+          "Là-bas"
+        ],
+        "explain": "\"Nesa\" = Far.",
+        "explainFr": "« Nesa » = Loin."
+      },
+      {
+        "id": "ha-k2b2-q11",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home is on the left: \"gida\" takes \"yana\" (masculine).",
+        "explainFr": "La maison est à gauche : « gida » prend « yana » (masculin).",
+        "place": {
+          "kind": "road",
+          "line": "Gida yana hagu."
+        }
+      },
+      {
+        "id": "ha-k2b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Hausa?",
+        "questionFr": "Comment dit-on « Route, chemin » en haoussa ?",
+        "correctAnswer": "Hanya",
+        "options": [
+          "Ina?",
+          "Hanya",
+          "Nesa",
+          "Nan"
+        ],
+        "explain": "\"Hanya\" = Road, way.",
+        "explainFr": "« Hanya » = Route, chemin."
+      },
+      {
+        "id": "ha-k2b2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"There\" in Hausa?",
+        "questionFr": "Comment dit-on « Là-bas » en haoussa ?",
+        "correctAnswer": "Can",
+        "options": [
+          "Can",
+          "Ina?",
+          "Nan",
+          "Hanya"
+        ],
+        "explain": "\"Can\" = There.",
+        "explainFr": "« Can » = Là-bas."
+      },
+      {
+        "id": "ha-k2b2-q14",
+        "type": "multiple-choice",
+        "question": "Amina asks where Malam Garba is. The answer is \"Yana can\". Where is he?",
+        "questionFr": "Amina demande où est Malam Garba. Réponse : « Yana can ». Où est-il ?",
+        "correctAnswer": "Over there",
+        "options": [
+          "Over there",
+          "Here",
+          "At school",
+          "Nowhere"
+        ],
+        "correctAnswerFr": "Là-bas",
+        "optionsFr": [
+          "Là-bas",
+          "Ici",
+          "À l'école",
+          "Nulle part"
+        ]
+      },
+      {
+        "id": "ha-k2b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Hausa?",
+        "questionFr": "Comment dit-on « Ici » en haoussa ?",
+        "correctAnswer": "Nan",
+        "options": [
+          "Hanya",
+          "Nan",
+          "Yana can",
+          "Ina?"
+        ],
+        "explain": "\"Nan\" = Here.",
+        "explainFr": "« Nan » = Ici."
+      },
+      {
+        "id": "ha-k2b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Hausa?",
+        "questionFr": "Comment dit-on « Loin » en haoussa ?",
+        "correctAnswer": "Nesa",
+        "options": [
+          "Hanya",
+          "Nesa",
+          "Kusa",
+          "Ina?"
+        ],
+        "explain": "\"Nesa\" = Far.",
+        "explainFr": "« Nesa » = Loin."
+      },
+      {
+        "id": "ha-k2b2-q17",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Ka koma baya\" = go back.",
+        "explainFr": "« Ka koma baya » = reviens en arrière.",
+        "place": {
+          "kind": "road",
+          "line": "A'a! Ka koma baya."
+        }
+      },
+      {
+        "id": "ha-k2b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Hausa?",
+        "questionFr": "Comment dit-on « Près » en haoussa ?",
+        "correctAnswer": "Kusa",
+        "options": [
+          "Hanya",
+          "Yana can",
+          "Kusa",
+          "Nan"
+        ],
+        "explain": "\"Kusa\" = Near.",
+        "explainFr": "« Kusa » = Près."
+      },
+      {
+        "id": "ha-k2b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is over there\" in Hausa?",
+        "questionFr": "Comment dit-on « C'est là-bas » en haoussa ?",
+        "correctAnswer": "Yana can",
+        "options": [
+          "Yana can",
+          "Can",
+          "Nan",
+          "Ina?"
+        ],
+        "explain": "\"Yana can\" = he / it is over there (for a woman or a feminine thing: \"tana can\").",
+        "explainFr": "« Yana can » = il est là-bas (au féminin : « tana can »)."
+      },
+      {
+        "id": "ha-k2b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where?\" in Hausa?",
+        "questionFr": "Comment dit-on « Où ? » en haoussa ?",
+        "correctAnswer": "Ina?",
+        "options": [
+          "Yana can",
+          "Ina?",
+          "Can",
+          "Hanya"
+        ],
+        "explain": "\"Ina?\" = Where?",
+        "explainFr": "« Ina? » = Où ?"
+      }
+    ]
+  },
+  {
+    "id": "ha-k2b-3",
+    "stageId": "hausa-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Yaushe? Nawa? When and how many",
+    "titleFr": "Yaushe ? Nawa ? Quand et combien",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Nawa?\" mean?",
+        "questionFr": "Que veut dire « Nawa? » ?",
+        "correctAnswer": "How many?",
+        "options": [
+          "Four",
+          "How many?",
+          "Five",
+          "Two"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Quatre",
+          "Combien ?",
+          "Cinq",
+          "Deux"
+        ],
+        "explain": "\"Nawa?\" = How many?",
+        "explainFr": "« Nawa? » = Combien ?"
+      },
+      {
+        "id": "ha-k2b3-q2",
+        "type": "multiple-choice",
+        "question": "Malam Garba asks: \"Ba ni doya ɗaya.\" Give the right number.",
+        "questionFr": "Malam Garba demande : « Ba ni doya ɗaya. » Donne le bon nombre.",
+        "correctAnswer": "1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "\"Ɗaya\" = one: doya ɗaya = one yam. The number comes AFTER the thing.",
+        "explainFr": "« Ɗaya » = un : doya ɗaya = une igname. Le nombre vient APRÈS la chose.",
+        "act": {
+          "scene": "obi",
+          "line": "Ba ni doya ɗaya.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "ha-k2b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yaushe?\" mean?",
+        "questionFr": "Que veut dire « Yaushe? » ?",
+        "correctAnswer": "When?",
+        "options": [
+          "When?",
+          "Five",
+          "How many?",
+          "One"
+        ],
+        "correctAnswerFr": "Quand ?",
+        "optionsFr": [
+          "Quand ?",
+          "Cinq",
+          "Combien ?",
+          "Un"
+        ],
+        "explain": "\"Yaushe?\" = When?",
+        "explainFr": "« Yaushe? » = Quand ?"
+      },
+      {
+        "id": "ha-k2b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗaya\" mean?",
+        "questionFr": "Que veut dire « Ɗaya » ?",
+        "correctAnswer": "One",
+        "options": [
+          "One",
+          "When?",
+          "Two",
+          "How many?"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Un",
+          "Quand ?",
+          "Deux",
+          "Combien ?"
+        ],
+        "explain": "\"Ɗaya\" = One.",
+        "explainFr": "« Ɗaya » = Un."
+      },
+      {
+        "id": "ha-k2b3-q5",
+        "type": "multiple-choice",
+        "question": "Amina asks: \"Ba ni doya biyu.\" Give the right number.",
+        "questionFr": "Amina demande : « Ba ni doya biyu. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Doya biyu = two yams.",
+        "explainFr": "Doya biyu = deux ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Ba ni doya biyu.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "ha-k2b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Biyu\" mean?",
+        "questionFr": "Que veut dire « Biyu » ?",
+        "correctAnswer": "Two",
+        "options": [
+          "Two",
+          "Five",
+          "Four",
+          "When?"
+        ],
+        "correctAnswerFr": "Deux",
+        "optionsFr": [
+          "Deux",
+          "Cinq",
+          "Quatre",
+          "Quand ?"
+        ],
+        "explain": "\"Biyu\" = Two.",
+        "explainFr": "« Biyu » = Deux."
+      },
+      {
+        "id": "ha-k2b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Uku\" mean?",
+        "questionFr": "Que veut dire « Uku » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "Three",
+          "When?",
+          "Four",
+          "Two"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Trois",
+          "Quand ?",
+          "Quatre",
+          "Deux"
+        ],
+        "explain": "\"Uku\" = Three.",
+        "explainFr": "« Uku » = Trois."
+      },
+      {
+        "id": "ha-k2b3-q8",
+        "type": "multiple-choice",
+        "question": "Musa asks: \"Doya uku, don Allah.\" Give the right number.",
+        "questionFr": "Musa demande : « Doya uku, don Allah. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Doya uku = three yams.",
+        "explainFr": "Doya uku = trois ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Doya uku, don Allah.",
+          "npc": "ugo",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "ha-k2b3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Huɗu\" mean?",
+        "questionFr": "Que veut dire « Huɗu » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Four",
+          "Two",
+          "Three",
+          "One"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Quatre",
+          "Deux",
+          "Trois",
+          "Un"
+        ],
+        "explain": "\"Huɗu\" = Four.",
+        "explainFr": "« Huɗu » = Quatre."
+      },
+      {
+        "id": "ha-k2b3-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Biyar\" mean?",
+        "questionFr": "Que veut dire « Biyar » ?",
+        "correctAnswer": "Five",
+        "options": [
+          "Three",
+          "Two",
+          "Four",
+          "Five"
+        ],
+        "correctAnswerFr": "Cinq",
+        "optionsFr": [
+          "Trois",
+          "Deux",
+          "Quatre",
+          "Cinq"
+        ],
+        "explain": "\"Biyar\" = Five.",
+        "explainFr": "« Biyar » = Cinq."
+      },
+      {
+        "id": "ha-k2b3-q11",
+        "type": "multiple-choice",
+        "question": "Malam Garba asks \"Yaushe za ku dawo?\" What does he want to know?",
+        "questionFr": "Malam Garba demande « Yaushe za ku dawo ? » Que veut-il savoir ?",
+        "correctAnswer": "When you will come back",
+        "options": [
+          "When you will come back",
+          "Where you live",
+          "How many yams",
+          "Who you are"
+        ],
+        "correctAnswerFr": "Quand vous reviendrez",
+        "optionsFr": [
+          "Quand vous reviendrez",
+          "Où tu habites",
+          "Combien d'ignames",
+          "Qui tu es"
+        ],
+        "explain": "\"Yaushe\" = when, \"za ku dawo\" = you (polite) will come back.",
+        "explainFr": "« Yaushe » = quand, « za ku dawo » = vous reviendrez.",
+        "talk": {
+          "who": "elder",
+          "line": "Yaushe za ku dawo?",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k2b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"One\" in Hausa?",
+        "questionFr": "Comment dit-on « Un » en haoussa ?",
+        "correctAnswer": "Ɗaya",
+        "options": [
+          "Ɗaya",
+          "Biyu",
+          "Yaushe?",
+          "Biyar"
+        ],
+        "explain": "\"Ɗaya\" = One.",
+        "explainFr": "« Ɗaya » = Un."
+      },
+      {
+        "id": "ha-k2b3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"How many?\" in Hausa?",
+        "questionFr": "Comment dit-on « Combien ? » en haoussa ?",
+        "correctAnswer": "Nawa?",
+        "options": [
+          "Biyu",
+          "Nawa?",
+          "Huɗu",
+          "Yaushe?"
+        ],
+        "explain": "\"Nawa?\" = How many?",
+        "explainFr": "« Nawa? » = Combien ?"
+      },
+      {
+        "id": "ha-k2b3-q14",
+        "type": "multiple-choice",
+        "question": "Malam Garba asks: \"Ina son doya huɗu.\" Give the right number.",
+        "questionFr": "Malam Garba demande : « Ina son doya huɗu. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Ina son\" = I want. Doya huɗu = four yams.",
+        "explainFr": "« Ina son » = je veux. Doya huɗu = quatre ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Ina son doya huɗu.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "ha-k2b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"When?\" in Hausa?",
+        "questionFr": "Comment dit-on « Quand ? » en haoussa ?",
+        "correctAnswer": "Yaushe?",
+        "options": [
+          "Nawa?",
+          "Yaushe?",
+          "Biyu",
+          "Ɗaya"
+        ],
+        "explain": "\"Yaushe?\" = When?",
+        "explainFr": "« Yaushe? » = Quand ?"
+      },
+      {
+        "id": "ha-k2b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Hausa?",
+        "questionFr": "Comment dit-on « Trois » en haoussa ?",
+        "correctAnswer": "Uku",
+        "options": [
+          "Huɗu",
+          "Biyar",
+          "Uku",
+          "Nawa?"
+        ],
+        "explain": "\"Uku\" = Three.",
+        "explainFr": "« Uku » = Trois."
+      },
+      {
+        "id": "ha-k2b3-q17",
+        "type": "type-answer",
+        "question": "Answer Malam Garba: you will come back tomorrow. Type \"tomorrow\".",
+        "questionFr": "Réponds à Malam Garba : tu reviendras demain. Écris « demain ».",
+        "correctAnswer": "Gobe"
+      },
+      {
+        "id": "ha-k2b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Hausa?",
+        "questionFr": "Comment dit-on « Quatre » en haoussa ?",
+        "correctAnswer": "Huɗu",
+        "options": [
+          "Huɗu",
+          "Biyu",
+          "Biyar",
+          "Nawa?"
+        ],
+        "explain": "\"Huɗu\" = Four.",
+        "explainFr": "« Huɗu » = Quatre."
+      },
+      {
+        "id": "ha-k2b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Hausa?",
+        "questionFr": "Comment dit-on « Deux » en haoussa ?",
+        "correctAnswer": "Biyu",
+        "options": [
+          "Yaushe?",
+          "Nawa?",
+          "Biyu",
+          "Uku"
+        ],
+        "explain": "\"Biyu\" = Two.",
+        "explainFr": "« Biyu » = Deux."
+      },
+      {
+        "id": "ha-k2b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five\" in Hausa?",
+        "questionFr": "Comment dit-on « Cinq » en haoussa ?",
+        "correctAnswer": "Biyar",
+        "options": [
+          "Biyu",
+          "Biyar",
+          "Ɗaya",
+          "Nawa?"
+        ],
+        "explain": "\"Biyar\" = Five.",
+        "explainFr": "« Biyar » = Cinq."
+      }
+    ]
+  },
+  {
+    "id": "ha-k2b-4",
+    "stageId": "hausa-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Don me? Why and because",
+    "titleFr": "Don me ? Pourquoi et parce que",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2b4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Me ya faru?\" mean?",
+        "questionFr": "Que veut dire « Me ya faru? » ?",
+        "correctAnswer": "What happened?",
+        "options": [
+          "I want",
+          "I am hungry",
+          "Why?",
+          "What happened?"
+        ],
+        "correctAnswerFr": "Qu'est-ce qui s'est passé ?",
+        "optionsFr": [
+          "Je veux",
+          "J'ai faim",
+          "Pourquoi ?",
+          "Qu'est-ce qui s'est passé ?"
+        ],
+        "explain": "\"Me ya faru?\" = what has happened? = what is wrong?",
+        "explainFr": "« Me ya faru ? » = qu'est-ce qui est arrivé ? = qu'est-ce qui ne va pas ?"
+      },
+      {
+        "id": "ha-k2b4-q2",
+        "type": "multiple-choice",
+        "question": "Amina looks sad. What do you ask her?",
+        "questionFr": "Amina a l'air triste. Que lui demandes-tu ?",
+        "correctAnswer": "Me ya faru?",
+        "options": [
+          "Me ya faru?",
+          "Wane ne?",
+          "Nawa?",
+          "Ina?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Na gaji...",
+          "reply": "Na gode!"
+        }
+      },
+      {
+        "id": "ha-k2b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Don me?\" mean?",
+        "questionFr": "Que veut dire « Don me? » ?",
+        "correctAnswer": "Why?",
+        "options": [
+          "I am hungry",
+          "I am thirsty",
+          "Because",
+          "Why?"
+        ],
+        "correctAnswerFr": "Pourquoi ?",
+        "optionsFr": [
+          "J'ai faim",
+          "J'ai soif",
+          "Parce que",
+          "Pourquoi ?"
+        ],
+        "explain": "\"Don me?\" = for what? = why?",
+        "explainFr": "« Don me ? » = pour quoi ? = pourquoi ?"
+      },
+      {
+        "id": "ha-k2b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Saboda\" mean?",
+        "questionFr": "Que veut dire « Saboda » ?",
+        "correctAnswer": "Because",
+        "options": [
+          "I am thirsty",
+          "Because",
+          "Why?",
+          "I want"
+        ],
+        "correctAnswerFr": "Parce que",
+        "optionsFr": [
+          "J'ai soif",
+          "Parce que",
+          "Pourquoi ?",
+          "Je veux"
+        ],
+        "explain": "\"Saboda\" = Because.",
+        "explainFr": "« Saboda » = Parce que."
+      },
+      {
+        "id": "ha-k2b4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Ina jin ƙishirwa. Kawo ruwa.\"",
+        "questionFr": "Fais ce que dit Amina : « Ina jin ƙishirwa. Kawo ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "She is thirsty: bring water.",
+        "explainFr": "Elle a soif : apporte de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Ina jin ƙishirwa. Kawo ruwa.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k2b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ina jin yunwa\" mean?",
+        "questionFr": "Que veut dire « Ina jin yunwa » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "I am hungry",
+          "I am thirsty",
+          "I want",
+          "Because"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "J'ai faim",
+          "J'ai soif",
+          "Je veux",
+          "Parce que"
+        ],
+        "explain": "\"Ina jin yunwa\" = I am feeling hunger: I am hungry.",
+        "explainFr": "« Ina jin yunwa » = je sens la faim : j'ai faim."
+      },
+      {
+        "id": "ha-k2b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ina jin ƙishirwa\" mean?",
+        "questionFr": "Que veut dire « Ina jin ƙishirwa » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "I am thirsty",
+          "Why?",
+          "Because",
+          "I want"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "J'ai soif",
+          "Pourquoi ?",
+          "Parce que",
+          "Je veux"
+        ],
+        "explain": "\"Ina jin ƙishirwa\" = I am thirsty.",
+        "explainFr": "« Ina jin ƙishirwa » = J'ai soif."
+      },
+      {
+        "id": "ha-k2b4-q8",
+        "type": "multiple-choice",
+        "question": "Musa: \"Ina so in ci abinci saboda ina jin yunwa.\" Why does he want to eat?",
+        "questionFr": "Musa : « Ina so in ci abinci saboda ina jin yunwa. » Pourquoi veut-il manger ?",
+        "correctAnswer": "Because he is hungry",
+        "options": [
+          "Because he is hungry",
+          "Because he is tired",
+          "Because it is late",
+          "Because he is cold"
+        ],
+        "correctAnswerFr": "Parce qu'il a faim",
+        "optionsFr": [
+          "Parce qu'il a faim",
+          "Parce qu'il est fatigué",
+          "Parce qu'il est tard",
+          "Parce qu'il a froid"
+        ],
+        "explain": "\"In ci abinci\" = that I eat food.",
+        "explainFr": "« In ci abinci » = que je mange.",
+        "talk": {
+          "who": "ugo",
+          "line": "Ina so in ci abinci saboda ina jin yunwa."
+        }
+      },
+      {
+        "id": "ha-k2b4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ina so\" mean?",
+        "questionFr": "Que veut dire « Ina so » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "Why?",
+          "Because",
+          "I want",
+          "What happened?"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Pourquoi ?",
+          "Parce que",
+          "Je veux",
+          "Qu'est-ce qui s'est passé ?"
+        ],
+        "explain": "\"Ina so\" = I want.",
+        "explainFr": "« Ina so » = Je veux."
+      },
+      {
+        "id": "ha-k2b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"What happened?\" in Hausa?",
+        "questionFr": "Comment dit-on « Qu'est-ce qui s'est passé ? » en haoussa ?",
+        "correctAnswer": "Me ya faru?",
+        "options": [
+          "Ina so",
+          "Don me?",
+          "Me ya faru?",
+          "Ina jin yunwa"
+        ],
+        "explain": "\"Me ya faru?\" = what has happened? = what is wrong?",
+        "explainFr": "« Me ya faru ? » = qu'est-ce qui est arrivé ? = qu'est-ce qui ne va pas ?"
+      },
+      {
+        "id": "ha-k2b4-q11",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Kun gaji? Ku zauna.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Kun gaji? Ku zauna. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Kun gaji?\" = are you (all) tired? Then sit. \"Ku\" = you, polite.",
+        "explainFr": "« Kun gaji ? » = vous êtes fatigués ? Alors asseyez-vous. « Ku » = vous, poli.",
+        "act": {
+          "scene": "obi",
+          "line": "Kun gaji? Ku zauna.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k2b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Why?\" in Hausa?",
+        "questionFr": "Comment dit-on « Pourquoi ? » en haoussa ?",
+        "correctAnswer": "Don me?",
+        "options": [
+          "Saboda",
+          "Ina jin yunwa",
+          "Don me?",
+          "Ina jin ƙishirwa"
+        ],
+        "explain": "\"Don me?\" = for what? = why?",
+        "explainFr": "« Don me ? » = pour quoi ? = pourquoi ?"
+      },
+      {
+        "id": "ha-k2b4-q13",
+        "type": "type-answer",
+        "question": "Type \"Because\" in Hausa",
+        "questionFr": "Écris « Parce que » en haoussa",
+        "correctAnswer": "Saboda",
+        "explain": "\"Saboda\" = Because.",
+        "explainFr": "« Saboda » = Parce que."
+      },
+      {
+        "id": "ha-k2b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Hausa?",
+        "questionFr": "Comment dit-on « Je veux » en haoussa ?",
+        "correctAnswer": "Ina so",
+        "options": [
+          "Ina jin ƙishirwa",
+          "Don me?",
+          "Ina so",
+          "Me ya faru?"
+        ],
+        "explain": "\"Ina so\" = I want.",
+        "explainFr": "« Ina so » = Je veux."
+      },
+      {
+        "id": "ha-k2b4-q15",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Ina jin yunwa. Kawo doya.\"",
+        "questionFr": "Fais ce que dit Musa : « Ina jin yunwa. Kawo doya. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Apporte l'igname"
+        ],
+        "explain": "He is hungry: bring the yam.",
+        "explainFr": "Il a faim : apporte l'igname.",
+        "act": {
+          "scene": "obi",
+          "line": "Ina jin yunwa. Kawo doya.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k2b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Hausa?",
+        "questionFr": "Comment dit-on « J'ai faim » en haoussa ?",
+        "correctAnswer": "Ina jin yunwa",
+        "options": [
+          "Ina so",
+          "Ina jin yunwa",
+          "Me ya faru?",
+          "Saboda"
+        ],
+        "explain": "\"Ina jin yunwa\" = I am feeling hunger: I am hungry.",
+        "explainFr": "« Ina jin yunwa » = je sens la faim : j'ai faim."
+      },
+      {
+        "id": "ha-k2b4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Hausa?",
+        "questionFr": "Comment dit-on « J'ai soif » en haoussa ?",
+        "correctAnswer": "Ina jin ƙishirwa",
+        "options": [
+          "Saboda",
+          "Ina jin yunwa",
+          "Ina jin ƙishirwa",
+          "Ina so"
+        ],
+        "explain": "\"Ina jin ƙishirwa\" = I am thirsty.",
+        "explainFr": "« Ina jin ƙishirwa » = J'ai soif."
+      },
+      {
+        "id": "ha-k2b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Because\" in Hausa?",
+        "questionFr": "Comment dit-on « Parce que » en haoussa ?",
+        "correctAnswer": "Saboda",
+        "options": [
+          "Don me?",
+          "Ina jin yunwa",
+          "Saboda",
+          "Ina so"
+        ],
+        "explain": "\"Saboda\" = Because.",
+        "explainFr": "« Saboda » = Parce que."
+      },
+      {
+        "id": "ha-k2b4-q19",
+        "type": "type-answer",
+        "question": "Type \"Why?\" in Hausa",
+        "questionFr": "Écris « Pourquoi ? » en haoussa",
+        "correctAnswer": "Don me",
+        "explain": "\"Don me?\" = for what? = why?",
+        "explainFr": "« Don me ? » = pour quoi ? = pourquoi ?"
+      },
+      {
+        "id": "ha-k2b4-q20",
+        "type": "type-answer",
+        "question": "Type \"What happened?\" in Hausa",
+        "questionFr": "Écris « Qu'est-ce qui s'est passé ? » en haoussa",
+        "correctAnswer": "Me ya faru",
+        "explain": "\"Me ya faru?\" = what has happened? = what is wrong?",
+        "explainFr": "« Me ya faru ? » = qu'est-ce qui est arrivé ? = qu'est-ce qui ne va pas ?"
+      }
+    ]
+  },
+  {
+    "id": "ha-k2b-5",
+    "stageId": "hausa-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the question chest",
+    "titleFr": "Révision : le coffre des questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2b5-q1",
+        "type": "multiple-choice",
+        "question": "What is the answer to \"Mene ne wannan?\" about the kola?",
+        "questionFr": "Quelle est la réponse à « Mene ne wannan ? » pour la kola ?",
+        "correctAnswer": "Goro ne",
+        "options": [
+          "Goro ne",
+          "Amina ce",
+          "Sai an jima",
+          "Ba komai"
+        ],
+        "explain": "\"Goro ne\" = it is kola. \"ne\" after a man's or a thing's name, \"ce\" after a woman's.",
+        "explainFr": "« Goro ne » = c'est de la kola. « ne » après un nom masculin, « ce » après un nom féminin."
+      },
+      {
+        "id": "ha-k2b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is me\" in Hausa?",
+        "questionFr": "Comment dit-on « C'est moi » en haoussa ?",
+        "correctAnswer": "Ni ne",
+        "options": [
+          "Ni ne",
+          "Mutum",
+          "Ƙanena",
+          "Mene ne wannan?"
+        ],
+        "explain": "\"Ni ne\" = It is me.",
+        "explainFr": "« Ni ne » = C'est moi."
+      },
+      {
+        "id": "ha-k2b5-q3",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Ka koma baya\" = go back.",
+        "explainFr": "« Ka koma baya » = reviens en arrière.",
+        "place": {
+          "kind": "road",
+          "line": "A'a! Ka koma baya."
+        }
+      },
+      {
+        "id": "ha-k2b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Saboda\" mean?",
+        "questionFr": "Que veut dire « Saboda » ?",
+        "correctAnswer": "Because",
+        "options": [
+          "I am thirsty",
+          "Because",
+          "Why?",
+          "I want"
+        ],
+        "correctAnswerFr": "Parce que",
+        "optionsFr": [
+          "J'ai soif",
+          "Parce que",
+          "Pourquoi ?",
+          "Je veux"
+        ],
+        "explain": "\"Saboda\" = Because.",
+        "explainFr": "« Saboda » = Parce que."
+      },
+      {
+        "id": "ha-k2b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Me ya faru?\" mean?",
+        "questionFr": "Que veut dire « Me ya faru? » ?",
+        "correctAnswer": "What happened?",
+        "options": [
+          "I want",
+          "I am hungry",
+          "Why?",
+          "What happened?"
+        ],
+        "correctAnswerFr": "Qu'est-ce qui s'est passé ?",
+        "optionsFr": [
+          "Je veux",
+          "J'ai faim",
+          "Pourquoi ?",
+          "Qu'est-ce qui s'est passé ?"
+        ],
+        "explain": "\"Me ya faru?\" = what has happened? = what is wrong?",
+        "explainFr": "« Me ya faru ? » = qu'est-ce qui est arrivé ? = qu'est-ce qui ne va pas ?"
+      },
+      {
+        "id": "ha-k2b5-q6",
+        "type": "multiple-choice",
+        "question": "Amina asks where Malam Garba is. The answer is \"Yana can\". Where is he?",
+        "questionFr": "Amina demande où est Malam Garba. Réponse : « Yana can ». Où est-il ?",
+        "correctAnswer": "Over there",
+        "options": [
+          "Over there",
+          "Here",
+          "At school",
+          "Nowhere"
+        ],
+        "correctAnswerFr": "Là-bas",
+        "optionsFr": [
+          "Là-bas",
+          "Ici",
+          "À l'école",
+          "Nulle part"
+        ]
+      },
+      {
+        "id": "ha-k2b5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"My younger brother\" in Hausa?",
+        "questionFr": "Comment dit-on « Mon petit frère » en haoussa ?",
+        "correctAnswer": "Ƙanena",
+        "options": [
+          "Mutum",
+          "Ƙanena",
+          "Ni ne",
+          "Mene ne?"
+        ],
+        "explain": "\"Ƙanena\" = My younger brother.",
+        "explainFr": "« Ƙanena » = Mon petit frère."
+      },
+      {
+        "id": "ha-k2b5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Ina jin yunwa. Kawo doya.\"",
+        "questionFr": "Fais ce que dit Musa : « Ina jin yunwa. Kawo doya. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Apporte l'igname"
+        ],
+        "explain": "He is hungry: bring the yam.",
+        "explainFr": "Il a faim : apporte l'igname.",
+        "act": {
+          "scene": "obi",
+          "line": "Ina jin yunwa. Kawo doya.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k2b5-q9",
+        "type": "type-answer",
+        "question": "Type \"Because\" in Hausa",
+        "questionFr": "Écris « Parce que » en haoussa",
+        "correctAnswer": "Saboda",
+        "explain": "\"Saboda\" = Because.",
+        "explainFr": "« Saboda » = Parce que."
+      },
+      {
+        "id": "ha-k2b5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Why?\" in Hausa?",
+        "questionFr": "Comment dit-on « Pourquoi ? » en haoussa ?",
+        "correctAnswer": "Don me?",
+        "options": [
+          "Saboda",
+          "Ina jin yunwa",
+          "Don me?",
+          "Ina jin ƙishirwa"
+        ],
+        "explain": "\"Don me?\" = for what? = why?",
+        "explainFr": "« Don me ? » = pour quoi ? = pourquoi ?"
+      },
+      {
+        "id": "ha-k2b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Can\" mean?",
+        "questionFr": "Que veut dire « Can » ?",
+        "correctAnswer": "There",
+        "options": [
+          "It is over there",
+          "Road, way",
+          "There",
+          "Here"
+        ],
+        "correctAnswerFr": "Là-bas",
+        "optionsFr": [
+          "C'est là-bas",
+          "Route, chemin",
+          "Là-bas",
+          "Ici"
+        ],
+        "explain": "\"Can\" = There.",
+        "explainFr": "« Can » = Là-bas."
+      },
+      {
+        "id": "ha-k2b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is over there\" in Hausa?",
+        "questionFr": "Comment dit-on « C'est là-bas » en haoussa ?",
+        "correctAnswer": "Yana can",
+        "options": [
+          "Yana can",
+          "Can",
+          "Nan",
+          "Ina?"
+        ],
+        "explain": "\"Yana can\" = he / it is over there (for a woman or a feminine thing: \"tana can\").",
+        "explainFr": "« Yana can » = il est là-bas (au féminin : « tana can »)."
+      },
+      {
+        "id": "ha-k2b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Hausa?",
+        "questionFr": "Comment dit-on « Quatre » en haoussa ?",
+        "correctAnswer": "Huɗu",
+        "options": [
+          "Huɗu",
+          "Biyu",
+          "Biyar",
+          "Nawa?"
+        ],
+        "explain": "\"Huɗu\" = Four.",
+        "explainFr": "« Huɗu » = Quatre."
+      },
+      {
+        "id": "ha-k2b5-q14",
+        "type": "multiple-choice",
+        "question": "Malam Garba asks: \"Ba ni doya ɗaya.\" Give the right number.",
+        "questionFr": "Malam Garba demande : « Ba ni doya ɗaya. » Donne le bon nombre.",
+        "correctAnswer": "1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "\"Ɗaya\" = one: doya ɗaya = one yam. The number comes AFTER the thing.",
+        "explainFr": "« Ɗaya » = un : doya ɗaya = une igname. Le nombre vient APRÈS la chose.",
+        "act": {
+          "scene": "obi",
+          "line": "Ba ni doya ɗaya.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "ha-k2b5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Yaushe?\" mean?",
+        "questionFr": "Que veut dire « Yaushe? » ?",
+        "correctAnswer": "When?",
+        "options": [
+          "When?",
+          "Five",
+          "How many?",
+          "One"
+        ],
+        "correctAnswerFr": "Quand ?",
+        "optionsFr": [
+          "Quand ?",
+          "Cinq",
+          "Combien ?",
+          "Un"
+        ],
+        "explain": "\"Yaushe?\" = When?",
+        "explainFr": "« Yaushe? » = Quand ?"
+      },
+      {
+        "id": "ha-k2b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"How many?\" in Hausa?",
+        "questionFr": "Comment dit-on « Combien ? » en haoussa ?",
+        "correctAnswer": "Nawa?",
+        "options": [
+          "Biyu",
+          "Nawa?",
+          "Huɗu",
+          "Yaushe?"
+        ],
+        "explain": "\"Nawa?\" = How many?",
+        "explainFr": "« Nawa? » = Combien ?"
+      },
+      {
+        "id": "ha-k2b5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five\" in Hausa?",
+        "questionFr": "Comment dit-on « Cinq » en haoussa ?",
+        "correctAnswer": "Biyar",
+        "options": [
+          "Biyu",
+          "Biyar",
+          "Ɗaya",
+          "Nawa?"
+        ],
+        "explain": "\"Biyar\" = Five.",
+        "explainFr": "« Biyar » = Cinq."
+      },
+      {
+        "id": "ha-k2b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"My friend\" in Hausa?",
+        "questionFr": "Comment dit-on « Mon ami » en haoussa ?",
+        "correctAnswer": "Abokina",
+        "options": [
+          "Abokina",
+          "Wane ne?",
+          "Mutum",
+          "Ni ne"
+        ],
+        "explain": "\"Abokina\" = My friend.",
+        "explainFr": "« Abokina » = Mon ami."
+      },
+      {
+        "id": "ha-k2b5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Mene ne wannan? Kawo shi.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Mene ne wannan? Kawo shi. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Kawo shi\" = bring it.",
+        "explainFr": "« Kawo shi » = apporte-le.",
+        "act": {
+          "scene": "obi",
+          "line": "Mene ne wannan? Kawo shi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k2b5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Hausa?",
+        "questionFr": "Comment dit-on « Route, chemin » en haoussa ?",
+        "correctAnswer": "Hanya",
+        "options": [
+          "Ina?",
+          "Hanya",
+          "Nesa",
+          "Nan"
+        ],
+        "explain": "\"Hanya\" = Road, way.",
+        "explainFr": "« Hanya » = Route, chemin."
+      }
+    ]
+  },
+  {
+    "id": "ha-k2b-6",
+    "stageId": "hausa-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Tambayoyi a Gidan Sarki: questions at the palace",
+    "titleFr": "Tambayoyi a Gidan Sarki : questions au palais",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2b6-q1",
+        "type": "multiple-choice",
+        "question": "You knock at the palace. \"Wane ne?\" What do you answer?",
+        "questionFr": "Tu frappes au palais. « Wane ne ? » Que réponds-tu ?",
+        "correctAnswer": "Ni ne",
+        "options": [
+          "Ni ne",
+          "Yana can",
+          "Nawa?",
+          "Me ya faru?"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Wane ne?",
+          "reply": "Shigo!"
+        }
+      },
+      {
+        "id": "ha-k2b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ina?\" mean?",
+        "questionFr": "Que veut dire « Ina? » ?",
+        "correctAnswer": "Where?",
+        "options": [
+          "Where?",
+          "There",
+          "Here",
+          "Far"
+        ],
+        "correctAnswerFr": "Où ?",
+        "optionsFr": [
+          "Où ?",
+          "Là-bas",
+          "Ici",
+          "Loin"
+        ],
+        "explain": "\"Ina?\" = Where?",
+        "explainFr": "« Ina? » = Où ?"
+      },
+      {
+        "id": "ha-k2b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mene ne wannan?\" mean?",
+        "questionFr": "Que veut dire « Mene ne wannan? » ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is it?",
+          "Who is it?",
+          "My friend",
+          "What is this?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est que ça ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Qui est-ce ?",
+          "Mon ami",
+          "Qu'est-ce que c'est que ça ?"
+        ],
+        "explain": "\"Wannan\" = this.",
+        "explainFr": "« Wannan » = ceci."
+      },
+      {
+        "id": "ha-k2b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Zo nan. Mene ne wannan?\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Zo nan. Mene ne wannan? »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Go to Malam Garba.",
+        "explainFr": "Va vers Malam Garba.",
+        "act": {
+          "scene": "obi",
+          "line": "Zo nan. Mene ne wannan?",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k2b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"There\" in Hausa?",
+        "questionFr": "Comment dit-on « Là-bas » en haoussa ?",
+        "correctAnswer": "Can",
+        "options": [
+          "Can",
+          "Ina?",
+          "Nan",
+          "Hanya"
+        ],
+        "explain": "\"Can\" = There.",
+        "explainFr": "« Can » = Là-bas."
+      },
+      {
+        "id": "ha-k2b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Uku\" mean?",
+        "questionFr": "Que veut dire « Uku » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "Three",
+          "When?",
+          "Four",
+          "Two"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Trois",
+          "Quand ?",
+          "Quatre",
+          "Deux"
+        ],
+        "explain": "\"Uku\" = Three.",
+        "explainFr": "« Uku » = Trois."
+      },
+      {
+        "id": "ha-k2b6-q7",
+        "type": "multiple-choice",
+        "question": "Amina asks: \"Kawo doya biyu.\" Give the right number.",
+        "questionFr": "Amina demande : « Kawo doya biyu. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Two yams.",
+        "explainFr": "Deux ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Kawo doya biyu.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "ha-k2b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yaushe?\" mean?",
+        "questionFr": "Que veut dire « Yaushe? » ?",
+        "correctAnswer": "When?",
+        "options": [
+          "When?",
+          "Five",
+          "How many?",
+          "One"
+        ],
+        "correctAnswerFr": "Quand ?",
+        "optionsFr": [
+          "Quand ?",
+          "Cinq",
+          "Combien ?",
+          "Un"
+        ],
+        "explain": "\"Yaushe?\" = When?",
+        "explainFr": "« Yaushe? » = Quand ?"
+      },
+      {
+        "id": "ha-k2b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Nesa\" mean?",
+        "questionFr": "Que veut dire « Nesa » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Near",
+          "Here",
+          "Far",
+          "There"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Près",
+          "Ici",
+          "Loin",
+          "Là-bas"
+        ],
+        "explain": "\"Nesa\" = Far.",
+        "explainFr": "« Nesa » = Loin."
+      },
+      {
+        "id": "ha-k2b6-q10",
+        "type": "multiple-choice",
+        "question": "Show Musa the way. Tap the road.",
+        "questionFr": "Montre le chemin à Musa. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Market: straight on.",
+        "explainFr": "Le marché : tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Kasuwa tana gaba. Ka wuce!"
+        }
+      },
+      {
+        "id": "ha-k2b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗaya\" mean?",
+        "questionFr": "Que veut dire « Ɗaya » ?",
+        "correctAnswer": "One",
+        "options": [
+          "One",
+          "When?",
+          "Two",
+          "How many?"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Un",
+          "Quand ?",
+          "Deux",
+          "Combien ?"
+        ],
+        "explain": "\"Ɗaya\" = One.",
+        "explainFr": "« Ɗaya » = Un."
+      },
+      {
+        "id": "ha-k2b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ina jin yunwa\" mean?",
+        "questionFr": "Que veut dire « Ina jin yunwa » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "I am hungry",
+          "I am thirsty",
+          "I want",
+          "Because"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "J'ai faim",
+          "J'ai soif",
+          "Je veux",
+          "Parce que"
+        ],
+        "explain": "\"Ina jin yunwa\" = I am feeling hunger: I am hungry.",
+        "explainFr": "« Ina jin yunwa » = je sens la faim : j'ai faim."
+      },
+      {
+        "id": "ha-k2b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Ina jin ƙishirwa! Kawo ruwa.\"",
+        "questionFr": "Fais ce que dit Musa : « Ina jin ƙishirwa! Kawo ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Musa is thirsty.",
+        "explainFr": "Musa a soif.",
+        "act": {
+          "scene": "obi",
+          "line": "Ina jin ƙishirwa! Kawo ruwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k2b6-q14",
+        "type": "multiple-choice",
+        "question": "What is the answer to \"Mene ne wannan?\" about the kola?",
+        "questionFr": "Quelle est la réponse à « Mene ne wannan ? » pour la kola ?",
+        "correctAnswer": "Goro ne",
+        "options": [
+          "Goro ne",
+          "Amina ce",
+          "Sai an jima",
+          "Ba komai"
+        ],
+        "explain": "\"Goro ne\" = it is kola. \"ne\" after a man's or a thing's name, \"ce\" after a woman's.",
+        "explainFr": "« Goro ne » = c'est de la kola. « ne » après un nom masculin, « ce » après un nom féminin."
+      },
+      {
+        "id": "ha-k2b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙanena\" mean?",
+        "questionFr": "Que veut dire « Ƙanena » ?",
+        "correctAnswer": "My younger brother",
+        "options": [
+          "It is me",
+          "What is this?",
+          "My younger brother",
+          "Person"
+        ],
+        "correctAnswerFr": "Mon petit frère",
+        "optionsFr": [
+          "C'est moi",
+          "Qu'est-ce que c'est que ça ?",
+          "Mon petit frère",
+          "Personne"
+        ],
+        "explain": "\"Ƙanena\" = My younger brother.",
+        "explainFr": "« Ƙanena » = Mon petit frère."
+      },
+      {
+        "id": "ha-k2b6-q16",
+        "type": "multiple-choice",
+        "question": "Malam Garba asks: \"Ina son doya uku.\" Give the right number.",
+        "questionFr": "Malam Garba demande : « Ina son doya uku. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three yams for Malam Garba.",
+        "explainFr": "Trois ignames pour Malam Garba.",
+        "act": {
+          "scene": "obi",
+          "line": "Ina son doya uku.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "ha-k2b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Hausa?",
+        "questionFr": "Comment dit-on « Je veux » en haoussa ?",
+        "correctAnswer": "Ina so",
+        "options": [
+          "Ina jin ƙishirwa",
+          "Don me?",
+          "Ina so",
+          "Me ya faru?"
+        ],
+        "explain": "\"Ina so\" = I want.",
+        "explainFr": "« Ina so » = Je veux."
+      },
+      {
+        "id": "ha-k2b6-q18",
+        "type": "type-answer",
+        "question": "Type \"What happened?\" in Hausa",
+        "questionFr": "Écris « Qu'est-ce qui s'est passé ? » en haoussa",
+        "correctAnswer": "Me ya faru",
+        "explain": "\"Me ya faru?\" = what has happened? = what is wrong?",
+        "explainFr": "« Me ya faru ? » = qu'est-ce qui est arrivé ? = qu'est-ce qui ne va pas ?"
+      },
+      {
+        "id": "ha-k2b6-q19",
+        "type": "multiple-choice",
+        "question": "Evening. Sani asks \"Yaushe za mu yi rawa?\" What is he asking?",
+        "questionFr": "Le soir. Sani demande « Yaushe za mu yi rawa ? » Que demande-t-il ?",
+        "correctAnswer": "When we will dance",
+        "options": [
+          "When we will dance",
+          "Where the drum is",
+          "Who will dance",
+          "Why we dance"
+        ],
+        "correctAnswerFr": "Quand on dansera",
+        "optionsFr": [
+          "Quand on dansera",
+          "Où est le tambour",
+          "Qui va danser",
+          "Pourquoi on danse"
+        ],
+        "talk": {
+          "who": "obinna",
+          "line": "Yaushe za mu yi rawa?"
+        }
+      },
+      {
+        "id": "ha-k2b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Because\" in Hausa?",
+        "questionFr": "Comment dit-on « Parce que » en haoussa ?",
+        "correctAnswer": "Saboda",
+        "options": [
+          "Don me?",
+          "Ina jin yunwa",
+          "Saboda",
+          "Ina so"
+        ],
+        "explain": "\"Saboda\" = Because.",
+        "explainFr": "« Saboda » = Parce que."
+      }
+    ]
+  },
+  {
+    "id": "ha-k2b-7",
+    "stageId": "hausa-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Jarrabawar tambaya: the question test",
+    "titleFr": "Jarrabawar tambaya : l'épreuve des questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2b7-q1",
+        "type": "multiple-choice",
+        "question": "Malam Garba's question test. He points at the kola: \"Mene ne wannan?\"",
+        "questionFr": "L'épreuve des questions. Malam Garba montre la kola : « Mene ne wannan ? »",
+        "correctAnswer": "Goro ne",
+        "options": [
+          "Goro ne",
+          "Wane ne",
+          "Yana can",
+          "Ni ne"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mene ne wannan?",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k2b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is it?\" in Hausa?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en haoussa ?",
+        "correctAnswer": "Mene ne?",
+        "options": [
+          "Mene ne?",
+          "Ƙanena",
+          "Abokina",
+          "Mutum"
+        ],
+        "explain": "\"Mene ne?\" = What is it?",
+        "explainFr": "« Mene ne? » = Qu'est-ce que c'est ?"
+      },
+      {
+        "id": "ha-k2b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Hausa?",
+        "questionFr": "Comment dit-on « Loin » en haoussa ?",
+        "correctAnswer": "Nesa",
+        "options": [
+          "Hanya",
+          "Nesa",
+          "Kusa",
+          "Ina?"
+        ],
+        "explain": "\"Nesa\" = Far.",
+        "explainFr": "« Nesa » = Loin."
+      },
+      {
+        "id": "ha-k2b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Hausa?",
+        "questionFr": "Comment dit-on « Je veux » en haoussa ?",
+        "correctAnswer": "Ina so",
+        "options": [
+          "Ina jin ƙishirwa",
+          "Don me?",
+          "Ina so",
+          "Me ya faru?"
+        ],
+        "explain": "\"Ina so\" = I want.",
+        "explainFr": "« Ina so » = Je veux."
+      },
+      {
+        "id": "ha-k2b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗaya\" mean?",
+        "questionFr": "Que veut dire « Ɗaya » ?",
+        "correctAnswer": "One",
+        "options": [
+          "One",
+          "When?",
+          "Two",
+          "How many?"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Un",
+          "Quand ?",
+          "Deux",
+          "Combien ?"
+        ],
+        "explain": "\"Ɗaya\" = One.",
+        "explainFr": "« Ɗaya » = Un."
+      },
+      {
+        "id": "ha-k2b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Ina so\" mean?",
+        "questionFr": "Que veut dire « Ina so » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "Why?",
+          "Because",
+          "I want",
+          "What happened?"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Pourquoi ?",
+          "Parce que",
+          "Je veux",
+          "Qu'est-ce qui s'est passé ?"
+        ],
+        "explain": "\"Ina so\" = I want.",
+        "explainFr": "« Ina so » = Je veux."
+      },
+      {
+        "id": "ha-k2b7-m6",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Ina jin ƙishirwa! Kawo ruwa.\"",
+        "questionFr": "Fais ce que dit Musa : « Ina jin ƙishirwa! Kawo ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Musa is thirsty.",
+        "explainFr": "Musa a soif.",
+        "act": {
+          "scene": "obi",
+          "line": "Ina jin ƙishirwa! Kawo ruwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k2b7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Zo nan. Mene ne wannan?\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Zo nan. Mene ne wannan? »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Go to Malam Garba.",
+        "explainFr": "Va vers Malam Garba.",
+        "act": {
+          "scene": "obi",
+          "line": "Zo nan. Mene ne wannan?",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k2b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Hausa?",
+        "questionFr": "Comment dit-on « Trois » en haoussa ?",
+        "correctAnswer": "Uku",
+        "options": [
+          "Huɗu",
+          "Biyar",
+          "Uku",
+          "Nawa?"
+        ],
+        "explain": "\"Uku\" = Three.",
+        "explainFr": "« Uku » = Trois."
+      },
+      {
+        "id": "ha-k2b7-m9",
+        "type": "multiple-choice",
+        "question": "What is the answer to \"Mene ne wannan?\" about the kola?",
+        "questionFr": "Quelle est la réponse à « Mene ne wannan ? » pour la kola ?",
+        "correctAnswer": "Goro ne",
+        "options": [
+          "Goro ne",
+          "Amina ce",
+          "Sai an jima",
+          "Ba komai"
+        ],
+        "explain": "\"Goro ne\" = it is kola. \"ne\" after a man's or a thing's name, \"ce\" after a woman's.",
+        "explainFr": "« Goro ne » = c'est de la kola. « ne » après un nom masculin, « ce » après un nom féminin."
+      },
+      {
+        "id": "ha-k2b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Ina jin ƙishirwa\" mean?",
+        "questionFr": "Que veut dire « Ina jin ƙishirwa » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "I am thirsty",
+          "Why?",
+          "Because",
+          "I want"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "J'ai soif",
+          "Pourquoi ?",
+          "Parce que",
+          "Je veux"
+        ],
+        "explain": "\"Ina jin ƙishirwa\" = I am thirsty.",
+        "explainFr": "« Ina jin ƙishirwa » = J'ai soif."
+      },
+      {
+        "id": "ha-k2b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Person\" in Hausa?",
+        "questionFr": "Comment dit-on « Personne » en haoussa ?",
+        "correctAnswer": "Mutum",
+        "options": [
+          "Wane ne?",
+          "Mutum",
+          "Mene ne?",
+          "Ƙanena"
+        ],
+        "explain": "\"Mutum\" = Person.",
+        "explainFr": "« Mutum » = Personne."
+      },
+      {
+        "id": "ha-k2b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"My friend\" in Hausa?",
+        "questionFr": "Comment dit-on « Mon ami » en haoussa ?",
+        "correctAnswer": "Abokina",
+        "options": [
+          "Abokina",
+          "Wane ne?",
+          "Mutum",
+          "Ni ne"
+        ],
+        "explain": "\"Abokina\" = My friend.",
+        "explainFr": "« Abokina » = Mon ami."
+      },
+      {
+        "id": "ha-k2b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Hausa?",
+        "questionFr": "Comment dit-on « Près » en haoussa ?",
+        "correctAnswer": "Kusa",
+        "options": [
+          "Hanya",
+          "Yana can",
+          "Kusa",
+          "Nan"
+        ],
+        "explain": "\"Kusa\" = Near.",
+        "explainFr": "« Kusa » = Près."
+      },
+      {
+        "id": "ha-k2b7-m14",
+        "type": "multiple-choice",
+        "question": "Amina asks where Malam Garba is. The answer is \"Yana can\". Where is he?",
+        "questionFr": "Amina demande où est Malam Garba. Réponse : « Yana can ». Où est-il ?",
+        "correctAnswer": "Over there",
+        "options": [
+          "Over there",
+          "Here",
+          "At school",
+          "Nowhere"
+        ],
+        "correctAnswerFr": "Là-bas",
+        "optionsFr": [
+          "Là-bas",
+          "Ici",
+          "À l'école",
+          "Nulle part"
+        ]
+      },
+      {
+        "id": "ha-k2b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where?\" in Hausa?",
+        "questionFr": "Comment dit-on « Où ? » en haoussa ?",
+        "correctAnswer": "Ina?",
+        "options": [
+          "Yana can",
+          "Ina?",
+          "Can",
+          "Hanya"
+        ],
+        "explain": "\"Ina?\" = Where?",
+        "explainFr": "« Ina? » = Où ?"
+      },
+      {
+        "id": "ha-k2b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"How many?\" in Hausa?",
+        "questionFr": "Comment dit-on « Combien ? » en haoussa ?",
+        "correctAnswer": "Nawa?",
+        "options": [
+          "Biyu",
+          "Nawa?",
+          "Huɗu",
+          "Yaushe?"
+        ],
+        "explain": "\"Nawa?\" = How many?",
+        "explainFr": "« Nawa? » = Combien ?"
+      },
+      {
+        "id": "ha-k2b7-m17",
+        "type": "type-answer",
+        "question": "Type \"Because\" in Hausa",
+        "questionFr": "Écris « Parce que » en haoussa",
+        "correctAnswer": "Saboda",
+        "explain": "\"Saboda\" = Because.",
+        "explainFr": "« Saboda » = Parce que."
+      },
+      {
+        "id": "ha-k2b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Hausa?",
+        "questionFr": "Comment dit-on « Deux » en haoussa ?",
+        "correctAnswer": "Biyu",
+        "options": [
+          "Yaushe?",
+          "Nawa?",
+          "Biyu",
+          "Uku"
+        ],
+        "explain": "\"Biyu\" = Two.",
+        "explainFr": "« Biyu » = Deux."
+      },
+      {
+        "id": "ha-k2b7-q20",
+        "type": "multiple-choice",
+        "question": "Malam Garba is proud. What does \"Ka iya tambaya\" mean?",
+        "questionFr": "Malam Garba est fier. Que veut dire « Ka iya tambaya » ?",
+        "correctAnswer": "You know how to ask questions",
+        "options": [
+          "You know how to ask questions",
+          "You ask too much",
+          "You know the emir",
+          "You must go home"
+        ],
+        "correctAnswerFr": "Tu sais poser des questions",
+        "optionsFr": [
+          "Tu sais poser des questions",
+          "Tu demandes trop",
+          "Tu connais l'émir",
+          "Tu dois rentrer"
+        ],
+        "explain": "\"Tambaya\" = question, \"ka iya\" = you can, you know how.",
+        "explainFr": "« Tambaya » = question, « ka iya » = tu sais.",
+        "talk": {
+          "who": "elder",
+          "line": "Ka iya tambaya, ɗana!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ha-k2c-1",
+    "stageId": "hausa-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Karin magana: what proverbs are",
+    "titleFr": "Karin magana : ce que sont les proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2c1-q1",
+        "type": "multiple-choice",
+        "question": "Malam Garba says: \"Rashin sani ya fi dare duhu.\" What is darker than night?",
+        "questionFr": "Malam Garba dit : « Rashin sani ya fi dare duhu. » Qu'est-ce qui est plus sombre que la nuit ?",
+        "correctAnswer": "Not knowing",
+        "options": [
+          "Not knowing",
+          "The palace",
+          "The drum",
+          "The market"
+        ],
+        "correctAnswerFr": "Ne pas savoir",
+        "optionsFr": [
+          "Ne pas savoir",
+          "Le palais",
+          "Le tambour",
+          "Le marché"
+        ],
+        "explain": "\"Rashin sani\" = lack of knowing, \"ya fi dare duhu\" = is darker than night: so keep learning!",
+        "explainFr": "« Rashin sani » = le manque de savoir, « ya fi dare duhu » = est plus sombre que la nuit : alors continue d'apprendre !",
+        "talk": {
+          "who": "elder",
+          "line": "Rashin sani ya fi dare duhu.",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k2c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Karin magana\" mean?",
+        "questionFr": "Que veut dire « Karin magana » ?",
+        "correctAnswer": "Proverb",
+        "options": [
+          "Speech, talk",
+          "Meaning",
+          "Proverb",
+          "Knowing, knowledge"
+        ],
+        "correctAnswerFr": "Proverbe",
+        "optionsFr": [
+          "Parole",
+          "Sens",
+          "Proverbe",
+          "Savoir"
+        ],
+        "explain": "\"Karin magana\" = a proverb: a few words that carry a lot of meaning.",
+        "explainFr": "« Karin magana » = un proverbe : peu de mots qui portent beaucoup de sens."
+      },
+      {
+        "id": "ha-k2c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Magana\" mean?",
+        "questionFr": "Que veut dire « Magana » ?",
+        "correctAnswer": "Speech, talk",
+        "options": [
+          "Proverb",
+          "Wisdom",
+          "Speech, talk",
+          "Knowing, knowledge"
+        ],
+        "correctAnswerFr": "Parole",
+        "optionsFr": [
+          "Proverbe",
+          "Sagesse",
+          "Parole",
+          "Savoir"
+        ],
+        "explain": "\"Magana\" = Speech, talk.",
+        "explainFr": "« Magana » = Parole."
+      },
+      {
+        "id": "ha-k2c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Hikima\" mean?",
+        "questionFr": "Que veut dire « Hikima » ?",
+        "correctAnswer": "Wisdom",
+        "options": [
+          "Speech, talk",
+          "Proverb",
+          "Wisdom",
+          "Knowing, knowledge"
+        ],
+        "correctAnswerFr": "Sagesse",
+        "optionsFr": [
+          "Parole",
+          "Proverbe",
+          "Sagesse",
+          "Savoir"
+        ],
+        "explain": "\"Hikima\" = Wisdom.",
+        "explainFr": "« Hikima » = Sagesse."
+      },
+      {
+        "id": "ha-k2c1-q5",
+        "type": "multiple-choice",
+        "question": "What is a \"karin magana\"?",
+        "questionFr": "Qu'est-ce qu'une « karin magana » ?",
+        "correctAnswer": "A proverb",
+        "options": [
+          "A proverb",
+          "A drum",
+          "A song for babies",
+          "A kind of food"
+        ],
+        "correctAnswerFr": "Un proverbe",
+        "optionsFr": [
+          "Un proverbe",
+          "Un tambour",
+          "Une berceuse",
+          "Une sorte de plat"
+        ],
+        "explain": "Hausa speakers use karin magana all the time: in talk, in songs, on the back of lorries.",
+        "explainFr": "Les Haoussas utilisent les karin magana tout le temps : en parlant, dans les chansons, à l'arrière des camions."
+      },
+      {
+        "id": "ha-k2c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ma'ana\" mean?",
+        "questionFr": "Que veut dire « Ma'ana » ?",
+        "correctAnswer": "Meaning",
+        "options": [
+          "Speech, talk",
+          "Meaning",
+          "Knowing, knowledge",
+          "Darkness"
+        ],
+        "correctAnswerFr": "Sens",
+        "optionsFr": [
+          "Parole",
+          "Sens",
+          "Savoir",
+          "Obscurité"
+        ],
+        "explain": "\"Ma'ana\" = Meaning.",
+        "explainFr": "« Ma'ana » = Sens."
+      },
+      {
+        "id": "ha-k2c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Sani\" mean?",
+        "questionFr": "Que veut dire « Sani » ?",
+        "correctAnswer": "Knowing, knowledge",
+        "options": [
+          "Proverb",
+          "Darkness",
+          "Meaning",
+          "Knowing, knowledge"
+        ],
+        "correctAnswerFr": "Savoir",
+        "optionsFr": [
+          "Proverbe",
+          "Obscurité",
+          "Sens",
+          "Savoir"
+        ],
+        "explain": "\"Sani\" = knowing (it is also a boy's name, like our drummer).",
+        "explainFr": "« Sani » = le savoir (c'est aussi un prénom, comme notre tambourineur)."
+      },
+      {
+        "id": "ha-k2c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Duhu\" mean?",
+        "questionFr": "Que veut dire « Duhu » ?",
+        "correctAnswer": "Darkness",
+        "options": [
+          "Knowing, knowledge",
+          "Speech, talk",
+          "Proverb",
+          "Darkness"
+        ],
+        "correctAnswerFr": "Obscurité",
+        "optionsFr": [
+          "Savoir",
+          "Parole",
+          "Proverbe",
+          "Obscurité"
+        ],
+        "explain": "\"Duhu\" = Darkness.",
+        "explainFr": "« Duhu » = Obscurité."
+      },
+      {
+        "id": "ha-k2c1-q9",
+        "type": "multiple-choice",
+        "question": "Who uses proverbs the most at the palace?",
+        "questionFr": "Qui utilise le plus les proverbes au palais ?",
+        "correctAnswer": "The elders",
+        "options": [
+          "The elders",
+          "Babies",
+          "Animals",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Les anciens",
+        "optionsFr": [
+          "Les anciens",
+          "Les bébés",
+          "Les animaux",
+          "Personne"
+        ],
+        "explain": "Proverbs show hikima (wisdom): the elders teach with them, and a young person listens.",
+        "explainFr": "Les proverbes montrent la hikima (sagesse) : les anciens enseignent avec, les jeunes écoutent."
+      },
+      {
+        "id": "ha-k2c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Proverb\" in Hausa",
+        "questionFr": "Écris « Proverbe » en haoussa",
+        "correctAnswer": "Karin magana",
+        "explain": "\"Karin magana\" = a proverb: a few words that carry a lot of meaning.",
+        "explainFr": "« Karin magana » = un proverbe : peu de mots qui portent beaucoup de sens."
+      },
+      {
+        "id": "ha-k2c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Proverb\" in Hausa?",
+        "questionFr": "Comment dit-on « Proverbe » en haoussa ?",
+        "correctAnswer": "Karin magana",
+        "options": [
+          "Ma'ana",
+          "Hikima",
+          "Karin magana",
+          "Magana"
+        ],
+        "explain": "\"Karin magana\" = a proverb: a few words that carry a lot of meaning.",
+        "explainFr": "« Karin magana » = un proverbe : peu de mots qui portent beaucoup de sens."
+      },
+      {
+        "id": "ha-k2c1-q12",
+        "type": "type-answer",
+        "question": "Type \"Wisdom\" in Hausa",
+        "questionFr": "Écris « Sagesse » en haoussa",
+        "correctAnswer": "Hikima",
+        "explain": "\"Hikima\" = Wisdom.",
+        "explainFr": "« Hikima » = Sagesse."
+      },
+      {
+        "id": "ha-k2c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Zauna, mu yi magana.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Zauna, mu yi magana. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Mu yi magana\" = let us talk.",
+        "explainFr": "« Mu yi magana » = parlons.",
+        "act": {
+          "scene": "obi",
+          "line": "Zauna, mu yi magana.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k2c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom\" in Hausa?",
+        "questionFr": "Comment dit-on « Sagesse » en haoussa ?",
+        "correctAnswer": "Hikima",
+        "options": [
+          "Hikima",
+          "Sani",
+          "Duhu",
+          "Magana"
+        ],
+        "explain": "\"Hikima\" = Wisdom.",
+        "explainFr": "« Hikima » = Sagesse."
+      },
+      {
+        "id": "ha-k2c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Darkness\" in Hausa?",
+        "questionFr": "Comment dit-on « Obscurité » en haoussa ?",
+        "correctAnswer": "Duhu",
+        "options": [
+          "Ma'ana",
+          "Magana",
+          "Karin magana",
+          "Duhu"
+        ],
+        "explain": "\"Duhu\" = Darkness.",
+        "explainFr": "« Duhu » = Obscurité."
+      },
+      {
+        "id": "ha-k2c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Speech, talk\" in Hausa",
+        "questionFr": "Écris « Parole » en haoussa",
+        "correctAnswer": "Magana",
+        "explain": "\"Magana\" = Speech, talk.",
+        "explainFr": "« Magana » = Parole."
+      },
+      {
+        "id": "ha-k2c1-q17",
+        "type": "multiple-choice",
+        "question": "What does \"ma'ana\" mean when Amina asks about a proverb?",
+        "questionFr": "Que veut dire « ma'ana » quand Amina pose une question sur un proverbe ?",
+        "correctAnswer": "meaning",
+        "options": [
+          "meaning",
+          "horse",
+          "king",
+          "drum"
+        ],
+        "correctAnswerFr": "sens",
+        "optionsFr": [
+          "sens",
+          "cheval",
+          "roi",
+          "tambour"
+        ]
+      },
+      {
+        "id": "ha-k2c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Speech, talk\" in Hausa?",
+        "questionFr": "Comment dit-on « Parole » en haoussa ?",
+        "correctAnswer": "Magana",
+        "options": [
+          "Sani",
+          "Magana",
+          "Ma'ana",
+          "Duhu"
+        ],
+        "explain": "\"Magana\" = Speech, talk.",
+        "explainFr": "« Magana » = Parole."
+      },
+      {
+        "id": "ha-k2c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meaning\" in Hausa?",
+        "questionFr": "Comment dit-on « Sens » en haoussa ?",
+        "correctAnswer": "Ma'ana",
+        "options": [
+          "Magana",
+          "Ma'ana",
+          "Karin magana",
+          "Hikima"
+        ],
+        "explain": "\"Ma'ana\" = Meaning.",
+        "explainFr": "« Ma'ana » = Sens."
+      },
+      {
+        "id": "ha-k2c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Knowing, knowledge\" in Hausa?",
+        "questionFr": "Comment dit-on « Savoir » en haoussa ?",
+        "correctAnswer": "Sani",
+        "options": [
+          "Karin magana",
+          "Duhu",
+          "Sani",
+          "Hikima"
+        ],
+        "explain": "\"Sani\" = knowing (it is also a boy's name, like our drummer).",
+        "explainFr": "« Sani » = le savoir (c'est aussi un prénom, comme notre tambourineur)."
+      }
+    ]
+  },
+  {
+    "id": "ha-k2c-2",
+    "stageId": "hausa-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Hannu ɗaya: together we are strong",
+    "titleFr": "Hannu ɗaya : l'union fait la force",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2c2-q1",
+        "type": "multiple-choice",
+        "question": "Sani says: \"Hannu ɗaya ba ya ɗaukar jinka.\" What is it about?",
+        "questionFr": "Sani dit : « Hannu ɗaya ba ya ɗaukar jinka. » De quoi parle-t-il ?",
+        "correctAnswer": "Unity: together we are strong",
+        "options": [
+          "Unity: together we are strong",
+          "Washing your hands",
+          "Beating a drum",
+          "Counting fingers"
+        ],
+        "correctAnswerFr": "L'unité : ensemble on est forts",
+        "optionsFr": [
+          "L'unité : ensemble on est forts",
+          "Se laver les mains",
+          "Battre le tambour",
+          "Compter ses doigts"
+        ],
+        "explain": "\"One hand can't lift a thatch roof\": it takes many people. Unity is strength (haɗin kai).",
+        "explainFr": "« Une seule main ne soulève pas un toit de chaume » : il faut beaucoup de monde. L'union fait la force (haɗin kai).",
+        "talk": {
+          "who": "obinna",
+          "line": "Hannu ɗaya ba ya ɗaukar jinka!",
+          "wave": true,
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k2c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Hannu\" mean?",
+        "questionFr": "Que veut dire « Hannu » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Hand",
+          "Lift, carry",
+          "Together",
+          "Strength"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Main",
+          "Soulever, porter",
+          "Ensemble",
+          "Force"
+        ],
+        "explain": "\"Hannu\" = Hand.",
+        "explainFr": "« Hannu » = Main."
+      },
+      {
+        "id": "ha-k2c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Jinka\" mean?",
+        "questionFr": "Que veut dire « Jinka » ?",
+        "correctAnswer": "Thatch roof",
+        "options": [
+          "Unity",
+          "Together",
+          "Strength",
+          "Thatch roof"
+        ],
+        "correctAnswerFr": "Toit de chaume",
+        "optionsFr": [
+          "Unité",
+          "Ensemble",
+          "Force",
+          "Toit de chaume"
+        ],
+        "explain": "\"Jinka\" = a thatch roof (or a big bundle of thatch).",
+        "explainFr": "« Jinka » = un toit de chaume (ou une grosse botte de chaume)."
+      },
+      {
+        "id": "ha-k2c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Haɗin kai\" mean?",
+        "questionFr": "Que veut dire « Haɗin kai » ?",
+        "correctAnswer": "Unity",
+        "options": [
+          "Together",
+          "Unity",
+          "Hand",
+          "Lift, carry"
+        ],
+        "correctAnswerFr": "Unité",
+        "optionsFr": [
+          "Ensemble",
+          "Unité",
+          "Main",
+          "Soulever, porter"
+        ],
+        "explain": "\"Haɗin kai\" = joining heads: unity.",
+        "explainFr": "« Haɗin kai » = joindre les têtes : l'unité."
+      },
+      {
+        "id": "ha-k2c2-q5",
+        "type": "multiple-choice",
+        "question": "In the proverb, what is the one hand like?",
+        "questionFr": "Dans le proverbe, à quoi ressemble la main seule ?",
+        "correctAnswer": "One person working alone",
+        "options": [
+          "One person working alone",
+          "A drum",
+          "A king",
+          "A yam"
+        ],
+        "correctAnswerFr": "Une personne qui travaille seule",
+        "optionsFr": [
+          "Une personne qui travaille seule",
+          "Un tambour",
+          "Un roi",
+          "Une igname"
+        ]
+      },
+      {
+        "id": "ha-k2c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙarfi\" mean?",
+        "questionFr": "Que veut dire « Ƙarfi » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Thatch roof",
+          "Hand",
+          "Unity",
+          "Strength"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Toit de chaume",
+          "Main",
+          "Unité",
+          "Force"
+        ],
+        "explain": "\"Ƙarfi\" = Strength.",
+        "explainFr": "« Ƙarfi » = Force."
+      },
+      {
+        "id": "ha-k2c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ɗauka\" mean?",
+        "questionFr": "Que veut dire « Ɗauka » ?",
+        "correctAnswer": "Lift, carry",
+        "options": [
+          "Lift, carry",
+          "Unity",
+          "Together",
+          "Thatch roof"
+        ],
+        "correctAnswerFr": "Soulever, porter",
+        "optionsFr": [
+          "Soulever, porter",
+          "Unité",
+          "Ensemble",
+          "Toit de chaume"
+        ],
+        "explain": "\"Ɗauka\" = Lift, carry.",
+        "explainFr": "« Ɗauka » = Soulever, porter."
+      },
+      {
+        "id": "ha-k2c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tare\" mean?",
+        "questionFr": "Que veut dire « Tare » ?",
+        "correctAnswer": "Together",
+        "options": [
+          "Together",
+          "Thatch roof",
+          "Lift, carry",
+          "Strength"
+        ],
+        "correctAnswerFr": "Ensemble",
+        "optionsFr": [
+          "Ensemble",
+          "Toit de chaume",
+          "Soulever, porter",
+          "Force"
+        ],
+        "explain": "\"Tare\" = Together.",
+        "explainFr": "« Tare » = Ensemble."
+      },
+      {
+        "id": "ha-k2c2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Sani says: \"Mu yi rawa tare!\"",
+        "questionFr": "Fais ce que dit Sani : « Mu yi rawa tare! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Tare\" = together: dance together.",
+        "explainFr": "« Tare » = ensemble : dansez ensemble.",
+        "act": {
+          "scene": "obi",
+          "line": "Mu yi rawa tare!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ha-k2c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thatch roof\" in Hausa?",
+        "questionFr": "Comment dit-on « Toit de chaume » en haoussa ?",
+        "correctAnswer": "Jinka",
+        "options": [
+          "Jinka",
+          "Ƙarfi",
+          "Haɗin kai",
+          "Hannu"
+        ],
+        "explain": "\"Jinka\" = a thatch roof (or a big bundle of thatch).",
+        "explainFr": "« Jinka » = un toit de chaume (ou une grosse botte de chaume)."
+      },
+      {
+        "id": "ha-k2c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lift, carry\" in Hausa?",
+        "questionFr": "Comment dit-on « Soulever, porter » en haoussa ?",
+        "correctAnswer": "Ɗauka",
+        "options": [
+          "Ɗauka",
+          "Hannu",
+          "Ƙarfi",
+          "Jinka"
+        ],
+        "explain": "\"Ɗauka\" = Lift, carry.",
+        "explainFr": "« Ɗauka » = Soulever, porter."
+      },
+      {
+        "id": "ha-k2c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Unity\" in Hausa",
+        "questionFr": "Écris « Unité » en haoussa",
+        "correctAnswer": "Haɗin kai",
+        "explain": "\"Haɗin kai\" = joining heads: unity.",
+        "explainFr": "« Haɗin kai » = joindre les têtes : l'unité."
+      },
+      {
+        "id": "ha-k2c2-q13",
+        "type": "multiple-choice",
+        "question": "Amina and Musa carry the big basket together. Which proverb fits?",
+        "questionFr": "Amina et Musa portent le gros panier ensemble. Quel proverbe convient ?",
+        "correctAnswer": "Hannu ɗaya ba ya ɗaukar jinka",
+        "options": [
+          "Hannu ɗaya ba ya ɗaukar jinka",
+          "Rashin sani ya fi dare duhu",
+          "Sai an jima",
+          "Ba komai"
+        ]
+      },
+      {
+        "id": "ha-k2c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Unity\" in Hausa?",
+        "questionFr": "Comment dit-on « Unité » en haoussa ?",
+        "correctAnswer": "Haɗin kai",
+        "options": [
+          "Hannu",
+          "Ƙarfi",
+          "Jinka",
+          "Haɗin kai"
+        ],
+        "explain": "\"Haɗin kai\" = joining heads: unity.",
+        "explainFr": "« Haɗin kai » = joindre les têtes : l'unité."
+      },
+      {
+        "id": "ha-k2c2-q15",
+        "type": "type-answer",
+        "question": "Type \"Thatch roof\" in Hausa",
+        "questionFr": "Écris « Toit de chaume » en haoussa",
+        "correctAnswer": "Jinka",
+        "explain": "\"Jinka\" = a thatch roof (or a big bundle of thatch).",
+        "explainFr": "« Jinka » = un toit de chaume (ou une grosse botte de chaume)."
+      },
+      {
+        "id": "ha-k2c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Together\" in Hausa?",
+        "questionFr": "Comment dit-on « Ensemble » en haoussa ?",
+        "correctAnswer": "Tare",
+        "options": [
+          "Ƙarfi",
+          "Tare",
+          "Ɗauka",
+          "Haɗin kai"
+        ],
+        "explain": "\"Tare\" = Together.",
+        "explainFr": "« Tare » = Ensemble."
+      },
+      {
+        "id": "ha-k2c2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Ɗauki kwando, mu ɗauka tare.\"",
+        "questionFr": "Fais ce que dit Amina : « Ɗauki kwando, mu ɗauka tare. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry it together.",
+        "explainFr": "Portez-le ensemble.",
+        "act": {
+          "scene": "obi",
+          "line": "Ɗauki kwando, mu ɗauka tare.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k2c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Hausa?",
+        "questionFr": "Comment dit-on « Force » en haoussa ?",
+        "correctAnswer": "Ƙarfi",
+        "options": [
+          "Haɗin kai",
+          "Hannu",
+          "Ƙarfi",
+          "Ɗauka"
+        ],
+        "explain": "\"Ƙarfi\" = Strength.",
+        "explainFr": "« Ƙarfi » = Force."
+      },
+      {
+        "id": "ha-k2c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand\" in Hausa?",
+        "questionFr": "Comment dit-on « Main » en haoussa ?",
+        "correctAnswer": "Hannu",
+        "options": [
+          "Tare",
+          "Ƙarfi",
+          "Hannu",
+          "Haɗin kai"
+        ],
+        "explain": "\"Hannu\" = Hand.",
+        "explainFr": "« Hannu » = Main."
+      },
+      {
+        "id": "ha-k2c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Hand\" in Hausa",
+        "questionFr": "Écris « Main » en haoussa",
+        "correctAnswer": "Hannu",
+        "explain": "\"Hannu\" = Hand.",
+        "explainFr": "« Hannu » = Main."
+      }
+    ]
+  },
+  {
+    "id": "ha-k2c-3",
+    "stageId": "hausa-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Haƙuri maganin duniya: patience",
+    "titleFr": "Haƙuri maganin duniya : la patience",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2c3-q1",
+        "type": "multiple-choice",
+        "question": "Amina's grandmother says \"Haƙuri maganin duniya.\" What does it mean?",
+        "questionFr": "La grand-mère d'Amina dit « Haƙuri maganin duniya. » Que veut dire ce proverbe ?",
+        "correctAnswer": "Patience is the cure for everything",
+        "options": [
+          "Patience is the cure for everything",
+          "Medicine is expensive",
+          "The world is big",
+          "Talk is cheap"
+        ],
+        "correctAnswerFr": "La patience guérit tout",
+        "optionsFr": [
+          "La patience guérit tout",
+          "Les remèdes coûtent cher",
+          "Le monde est grand",
+          "Les paroles ne coûtent rien"
+        ],
+        "explain": "\"Haƙuri\" = patience, \"maganin duniya\" = the medicine of the world: patience cures the world's troubles.",
+        "explainFr": "« Haƙuri » = patience, « maganin duniya » = le remède du monde : la patience guérit les soucis du monde.",
+        "talk": {
+          "who": "ada",
+          "line": "Haƙuri maganin duniya!",
+          "reply": "Gaskiya ne!"
+        }
+      },
+      {
+        "id": "ha-k2c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Haƙuri\" mean?",
+        "questionFr": "Que veut dire « Haƙuri » ?",
+        "correctAnswer": "Patience",
+        "options": [
+          "Patience",
+          "Pride, arrogance",
+          "World",
+          "Goodness, kindness"
+        ],
+        "correctAnswerFr": "Patience",
+        "optionsFr": [
+          "Patience",
+          "Orgueil",
+          "Monde",
+          "Bonté"
+        ],
+        "explain": "\"Haƙuri\" = Patience.",
+        "explainFr": "« Haƙuri » = Patience."
+      },
+      {
+        "id": "ha-k2c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Magani\" mean?",
+        "questionFr": "Que veut dire « Magani » ?",
+        "correctAnswer": "Medicine, cure",
+        "options": [
+          "Patience",
+          "Goodness, kindness",
+          "Medicine, cure",
+          "Character"
+        ],
+        "correctAnswerFr": "Remède",
+        "optionsFr": [
+          "Patience",
+          "Bonté",
+          "Remède",
+          "Caractère"
+        ],
+        "explain": "\"Magani\" = Medicine, cure.",
+        "explainFr": "« Magani » = Remède."
+      },
+      {
+        "id": "ha-k2c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Duniya\" mean?",
+        "questionFr": "Que veut dire « Duniya » ?",
+        "correctAnswer": "World",
+        "options": [
+          "Medicine, cure",
+          "Character",
+          "World",
+          "Patience"
+        ],
+        "correctAnswerFr": "Monde",
+        "optionsFr": [
+          "Remède",
+          "Caractère",
+          "Monde",
+          "Patience"
+        ],
+        "explain": "\"Duniya\" = World.",
+        "explainFr": "« Duniya » = Monde."
+      },
+      {
+        "id": "ha-k2c3-q5",
+        "type": "multiple-choice",
+        "question": "Malam Garba says \"Sannu sannu ba ta hana zuwa.\" What does slowly-slowly NOT stop?",
+        "questionFr": "Malam Garba dit « Sannu sannu ba ta hana zuwa. » Qu'est-ce que « doucement » n'empêche PAS ?",
+        "correctAnswer": "Arriving",
+        "options": [
+          "Arriving",
+          "Eating",
+          "Sleeping",
+          "Talking"
+        ],
+        "correctAnswerFr": "D'arriver",
+        "optionsFr": [
+          "D'arriver",
+          "De manger",
+          "De dormir",
+          "De parler"
+        ],
+        "explain": "Here \"sannu sannu\" = slowly, slowly: going slowly still gets you there.",
+        "explainFr": "Ici « sannu sannu » = doucement, doucement : en allant doucement, on arrive quand même.",
+        "talk": {
+          "who": "elder",
+          "line": "Sannu sannu ba ta hana zuwa.",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k2c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Hali\" mean?",
+        "questionFr": "Que veut dire « Hali » ?",
+        "correctAnswer": "Character",
+        "options": [
+          "Character",
+          "Goodness, kindness",
+          "Patience",
+          "Medicine, cure"
+        ],
+        "correctAnswerFr": "Caractère",
+        "optionsFr": [
+          "Caractère",
+          "Bonté",
+          "Patience",
+          "Remède"
+        ],
+        "explain": "\"Hali\" = Character.",
+        "explainFr": "« Hali » = Caractère."
+      },
+      {
+        "id": "ha-k2c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kirki\" mean?",
+        "questionFr": "Que veut dire « Kirki » ?",
+        "correctAnswer": "Goodness, kindness",
+        "options": [
+          "Character",
+          "Patience",
+          "World",
+          "Goodness, kindness"
+        ],
+        "correctAnswerFr": "Bonté",
+        "optionsFr": [
+          "Caractère",
+          "Patience",
+          "Monde",
+          "Bonté"
+        ],
+        "explain": "\"Kirki\" = Goodness, kindness.",
+        "explainFr": "« Kirki » = Bonté."
+      },
+      {
+        "id": "ha-k2c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Girman kai\" mean?",
+        "questionFr": "Que veut dire « Girman kai » ?",
+        "correctAnswer": "Pride, arrogance",
+        "options": [
+          "Goodness, kindness",
+          "World",
+          "Character",
+          "Pride, arrogance"
+        ],
+        "correctAnswerFr": "Orgueil",
+        "optionsFr": [
+          "Bonté",
+          "Monde",
+          "Caractère",
+          "Orgueil"
+        ],
+        "explain": "\"Girman kai\" = bigness of head: arrogance.",
+        "explainFr": "« Girman kai » = grosseur de tête : l'orgueil."
+      },
+      {
+        "id": "ha-k2c3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Tsaya! Yi haƙuri, zauna.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Tsaya! Yi haƙuri, zauna. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Yi haƙuri\" here = be patient: sit and wait.",
+        "explainFr": "« Yi haƙuri » ici = sois patient : assieds-toi et attends.",
+        "act": {
+          "scene": "obi",
+          "line": "Tsaya! Yi haƙuri, zauna.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k2c3-q10",
+        "type": "type-answer",
+        "question": "Type \"Medicine, cure\" in Hausa",
+        "questionFr": "Écris « Remède » en haoussa",
+        "correctAnswer": "Magani",
+        "explain": "\"Magani\" = Medicine, cure.",
+        "explainFr": "« Magani » = Remède."
+      },
+      {
+        "id": "ha-k2c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pride, arrogance\" in Hausa?",
+        "questionFr": "Comment dit-on « Orgueil » en haoussa ?",
+        "correctAnswer": "Girman kai",
+        "options": [
+          "Magani",
+          "Hali",
+          "Girman kai",
+          "Haƙuri"
+        ],
+        "explain": "\"Girman kai\" = bigness of head: arrogance.",
+        "explainFr": "« Girman kai » = grosseur de tête : l'orgueil."
+      },
+      {
+        "id": "ha-k2c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goodness, kindness\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonté » en haoussa ?",
+        "correctAnswer": "Kirki",
+        "options": [
+          "Haƙuri",
+          "Girman kai",
+          "Magani",
+          "Kirki"
+        ],
+        "explain": "\"Kirki\" = Goodness, kindness.",
+        "explainFr": "« Kirki » = Bonté."
+      },
+      {
+        "id": "ha-k2c3-q13",
+        "type": "multiple-choice",
+        "question": "Musa shares his food with a guest. Which word fits him?",
+        "questionFr": "Musa partage son repas avec un invité. Quel mot lui convient ?",
+        "correctAnswer": "Kirki",
+        "options": [
+          "Kirki",
+          "Girman kai",
+          "Duhu",
+          "Ganga"
+        ]
+      },
+      {
+        "id": "ha-k2c3-q14",
+        "type": "type-answer",
+        "question": "Type \"World\" in Hausa",
+        "questionFr": "Écris « Monde » en haoussa",
+        "correctAnswer": "Duniya",
+        "explain": "\"Duniya\" = World.",
+        "explainFr": "« Duniya » = Monde."
+      },
+      {
+        "id": "ha-k2c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Patience\" in Hausa",
+        "questionFr": "Écris « Patience » en haoussa",
+        "correctAnswer": "Haƙuri",
+        "explain": "\"Haƙuri\" = Patience.",
+        "explainFr": "« Haƙuri » = Patience."
+      },
+      {
+        "id": "ha-k2c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"World\" in Hausa?",
+        "questionFr": "Comment dit-on « Monde » en haoussa ?",
+        "correctAnswer": "Duniya",
+        "options": [
+          "Magani",
+          "Haƙuri",
+          "Girman kai",
+          "Duniya"
+        ],
+        "explain": "\"Duniya\" = World.",
+        "explainFr": "« Duniya » = Monde."
+      },
+      {
+        "id": "ha-k2c3-q17",
+        "type": "multiple-choice",
+        "question": "Which is the OPPOSITE of good character?",
+        "questionFr": "Quel est le CONTRAIRE du bon caractère ?",
+        "correctAnswer": "Girman kai",
+        "options": [
+          "Girman kai",
+          "Haƙuri",
+          "Kirki",
+          "Hikima"
+        ],
+        "explain": "Girman kai = pride, arrogance.",
+        "explainFr": "Girman kai = orgueil."
+      },
+      {
+        "id": "ha-k2c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Patience\" in Hausa?",
+        "questionFr": "Comment dit-on « Patience » en haoussa ?",
+        "correctAnswer": "Haƙuri",
+        "options": [
+          "Haƙuri",
+          "Magani",
+          "Duniya",
+          "Kirki"
+        ],
+        "explain": "\"Haƙuri\" = Patience.",
+        "explainFr": "« Haƙuri » = Patience."
+      },
+      {
+        "id": "ha-k2c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine, cure\" in Hausa?",
+        "questionFr": "Comment dit-on « Remède » en haoussa ?",
+        "correctAnswer": "Magani",
+        "options": [
+          "Haƙuri",
+          "Hali",
+          "Magani",
+          "Kirki"
+        ],
+        "explain": "\"Magani\" = Medicine, cure.",
+        "explainFr": "« Magani » = Remède."
+      },
+      {
+        "id": "ha-k2c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Character\" in Hausa?",
+        "questionFr": "Comment dit-on « Caractère » en haoussa ?",
+        "correctAnswer": "Hali",
+        "options": [
+          "Haƙuri",
+          "Hali",
+          "Duniya",
+          "Magani"
+        ],
+        "explain": "\"Hali\" = Character.",
+        "explainFr": "« Hali » = Caractère."
+      }
+    ]
+  },
+  {
+    "id": "ha-k2c-4",
+    "stageId": "hausa-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Zomo da gona: effort and harvest",
+    "titleFr": "Zomo da gona : effort et récolte",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2c4-q1",
+        "type": "multiple-choice",
+        "question": "Malam Garba: \"Zomo ba ya kamuwa daga zaune.\" What does it teach?",
+        "questionFr": "Malam Garba : « Zomo ba ya kamuwa daga zaune. » Que nous apprend ce proverbe ?",
+        "correctAnswer": "You must get up and work for what you want",
+        "options": [
+          "You must get up and work for what you want",
+          "Hares are lazy",
+          "Never sit down",
+          "Do not eat hare"
+        ],
+        "correctAnswerFr": "Il faut se lever et travailler pour ce qu'on veut",
+        "optionsFr": [
+          "Il faut se lever et travailler pour ce qu'on veut",
+          "Les lièvres sont paresseux",
+          "Ne t'assieds jamais",
+          "Ne mange pas de lièvre"
+        ],
+        "explain": "\"A hare is not caught by someone sitting down\": nothing comes without effort (ƙoƙari).",
+        "explainFr": "« On n'attrape pas le lièvre en restant assis » : rien ne vient sans effort (ƙoƙari).",
+        "talk": {
+          "who": "elder",
+          "line": "Zomo ba ya kamuwa daga zaune.",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k2c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zomo\" mean?",
+        "questionFr": "Que veut dire « Zomo » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Harvest",
+          "Effort",
+          "Hare",
+          "Sow, plant"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Récolter",
+          "Effort",
+          "Lièvre",
+          "Semer, planter"
+        ],
+        "explain": "\"Zomo\" = Hare.",
+        "explainFr": "« Zomo » = Lièvre."
+      },
+      {
+        "id": "ha-k2c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Shuka\" mean?",
+        "questionFr": "Que veut dire « Shuka » ?",
+        "correctAnswer": "Sow, plant",
+        "options": [
+          "Farming",
+          "Sow, plant",
+          "Effort",
+          "Farm"
+        ],
+        "correctAnswerFr": "Semer, planter",
+        "optionsFr": [
+          "Agriculture",
+          "Semer, planter",
+          "Effort",
+          "Champ"
+        ],
+        "explain": "\"Shuka\" = Sow, plant.",
+        "explainFr": "« Shuka » = Semer, planter."
+      },
+      {
+        "id": "ha-k2c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Girba\" mean?",
+        "questionFr": "Que veut dire « Girba » ?",
+        "correctAnswer": "Harvest",
+        "options": [
+          "Farming",
+          "Farm",
+          "Effort",
+          "Harvest"
+        ],
+        "correctAnswerFr": "Récolter",
+        "optionsFr": [
+          "Agriculture",
+          "Champ",
+          "Effort",
+          "Récolter"
+        ],
+        "explain": "\"Girba\" = Harvest.",
+        "explainFr": "« Girba » = Récolter."
+      },
+      {
+        "id": "ha-k2c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Tashi! Mu je gona.\"",
+        "questionFr": "Fais ce que dit Musa : « Tashi! Mu je gona. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Mu je gona\" = let us go to the farm.",
+        "explainFr": "« Mu je gona » = allons au champ.",
+        "act": {
+          "scene": "obi",
+          "line": "Tashi! Mu je gona.",
+          "npc": "ugo",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ha-k2c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gona\" mean?",
+        "questionFr": "Que veut dire « Gona » ?",
+        "correctAnswer": "Farm",
+        "options": [
+          "Farm",
+          "Hare",
+          "Sow, plant",
+          "Farming"
+        ],
+        "correctAnswerFr": "Champ",
+        "optionsFr": [
+          "Champ",
+          "Lièvre",
+          "Semer, planter",
+          "Agriculture"
+        ],
+        "explain": "\"Gona\" = Farm.",
+        "explainFr": "« Gona » = Champ."
+      },
+      {
+        "id": "ha-k2c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Noma\" mean?",
+        "questionFr": "Que veut dire « Noma » ?",
+        "correctAnswer": "Farming",
+        "options": [
+          "Sow, plant",
+          "Effort",
+          "Farming",
+          "Harvest"
+        ],
+        "correctAnswerFr": "Agriculture",
+        "optionsFr": [
+          "Semer, planter",
+          "Effort",
+          "Agriculture",
+          "Récolter"
+        ],
+        "explain": "\"Noma\" = Farming.",
+        "explainFr": "« Noma » = Agriculture."
+      },
+      {
+        "id": "ha-k2c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙoƙari\" mean?",
+        "questionFr": "Que veut dire « Ƙoƙari » ?",
+        "correctAnswer": "Effort",
+        "options": [
+          "Effort",
+          "Sow, plant",
+          "Hare",
+          "Farm"
+        ],
+        "correctAnswerFr": "Effort",
+        "optionsFr": [
+          "Effort",
+          "Semer, planter",
+          "Lièvre",
+          "Champ"
+        ],
+        "explain": "\"Ƙoƙari\" = Effort.",
+        "explainFr": "« Ƙoƙari » = Effort."
+      },
+      {
+        "id": "ha-k2c4-q9",
+        "type": "multiple-choice",
+        "question": "\"Abin da ka shuka, shi za ka girba.\" What will you harvest?",
+        "questionFr": "« Abin da ka shuka, shi za ka girba. » Que vas-tu récolter ?",
+        "correctAnswer": "What you planted",
+        "options": [
+          "What you planted",
+          "Nothing",
+          "Your friend's yams",
+          "Only kola"
+        ],
+        "correctAnswerFr": "Ce que tu as planté",
+        "optionsFr": [
+          "Ce que tu as planté",
+          "Rien",
+          "Les ignames de ton ami",
+          "Seulement de la kola"
+        ],
+        "explain": "\"What you sow is what you will harvest\": good deeds bring good, bad deeds bring bad.",
+        "explainFr": "« Ce que tu sèmes, c'est ce que tu récolteras » : le bien appelle le bien, le mal appelle le mal."
+      },
+      {
+        "id": "ha-k2c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sow, plant\" in Hausa?",
+        "questionFr": "Comment dit-on « Semer, planter » en haoussa ?",
+        "correctAnswer": "Shuka",
+        "options": [
+          "Shuka",
+          "Ƙoƙari",
+          "Zomo",
+          "Noma"
+        ],
+        "explain": "\"Shuka\" = Sow, plant.",
+        "explainFr": "« Shuka » = Semer, planter."
+      },
+      {
+        "id": "ha-k2c4-q11",
+        "type": "type-answer",
+        "question": "Type \"Sow, plant\" in Hausa",
+        "questionFr": "Écris « Semer, planter » en haoussa",
+        "correctAnswer": "Shuka",
+        "explain": "\"Shuka\" = Sow, plant.",
+        "explainFr": "« Shuka » = Semer, planter."
+      },
+      {
+        "id": "ha-k2c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Farm\" in Hausa?",
+        "questionFr": "Comment dit-on « Champ » en haoussa ?",
+        "correctAnswer": "Gona",
+        "options": [
+          "Shuka",
+          "Noma",
+          "Gona",
+          "Zomo"
+        ],
+        "explain": "\"Gona\" = Farm.",
+        "explainFr": "« Gona » = Champ."
+      },
+      {
+        "id": "ha-k2c4-q13",
+        "type": "multiple-choice",
+        "question": "Which proverb tells a lazy boy to get up and try?",
+        "questionFr": "Quel proverbe dit à un garçon paresseux de se lever et d'essayer ?",
+        "correctAnswer": "Zomo ba ya kamuwa daga zaune",
+        "options": [
+          "Zomo ba ya kamuwa daga zaune",
+          "Haƙuri maganin duniya",
+          "Rashin sani ya fi dare duhu",
+          "Ba komai"
+        ]
+      },
+      {
+        "id": "ha-k2c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Harvest\" in Hausa?",
+        "questionFr": "Comment dit-on « Récolter » en haoussa ?",
+        "correctAnswer": "Girba",
+        "options": [
+          "Zomo",
+          "Girba",
+          "Gona",
+          "Shuka"
+        ],
+        "explain": "\"Girba\" = Harvest.",
+        "explainFr": "« Girba » = Récolter."
+      },
+      {
+        "id": "ha-k2c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Effort\" in Hausa?",
+        "questionFr": "Comment dit-on « Effort » en haoussa ?",
+        "correctAnswer": "Ƙoƙari",
+        "options": [
+          "Ƙoƙari",
+          "Zomo",
+          "Shuka",
+          "Gona"
+        ],
+        "explain": "\"Ƙoƙari\" = Effort.",
+        "explainFr": "« Ƙoƙari » = Effort."
+      },
+      {
+        "id": "ha-k2c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Hausa?",
+        "questionFr": "Comment dit-on « Lièvre » en haoussa ?",
+        "correctAnswer": "Zomo",
+        "options": [
+          "Girba",
+          "Shuka",
+          "Zomo",
+          "Gona"
+        ],
+        "explain": "\"Zomo\" = Hare.",
+        "explainFr": "« Zomo » = Lièvre."
+      },
+      {
+        "id": "ha-k2c4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Ga doya daga gona. Karɓa.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Ga doya daga gona. Karɓa. »",
+        "correctAnswer": "Take the yam",
+        "options": [
+          "Bring water",
+          "Take the yam",
+          "Bring the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Prends l'igname",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Apporte l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "Malam Garba gives you a yam from his farm: take it.",
+        "explainFr": "Malam Garba te donne une igname de son champ : prends-la.",
+        "act": {
+          "scene": "obi",
+          "line": "Ga doya daga gona. Karɓa.",
+          "npc": "elder",
+          "start": {
+            "held": [
+              "yam"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ha-k2c4-q18",
+        "type": "type-answer",
+        "question": "Type \"Hare\" in Hausa",
+        "questionFr": "Écris « Lièvre » en haoussa",
+        "correctAnswer": "Zomo",
+        "explain": "\"Zomo\" = Hare.",
+        "explainFr": "« Zomo » = Lièvre."
+      },
+      {
+        "id": "ha-k2c4-q19",
+        "type": "type-answer",
+        "question": "Type \"Harvest\" in Hausa",
+        "questionFr": "Écris « Récolter » en haoussa",
+        "correctAnswer": "Girba",
+        "explain": "\"Girba\" = Harvest.",
+        "explainFr": "« Girba » = Récolter."
+      },
+      {
+        "id": "ha-k2c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Farming\" in Hausa?",
+        "questionFr": "Comment dit-on « Agriculture » en haoussa ?",
+        "correctAnswer": "Noma",
+        "options": [
+          "Ƙoƙari",
+          "Zomo",
+          "Noma",
+          "Shuka"
+        ],
+        "explain": "\"Noma\" = Farming.",
+        "explainFr": "« Noma » = Agriculture."
+      }
+    ]
+  },
+  {
+    "id": "ha-k2c-5",
+    "stageId": "hausa-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the proverb chest",
+    "titleFr": "Révision : le coffre des proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2c5-q1",
+        "type": "type-answer",
+        "question": "Type \"Patience\" in Hausa",
+        "questionFr": "Écris « Patience » en haoussa",
+        "correctAnswer": "Haƙuri",
+        "explain": "\"Haƙuri\" = Patience.",
+        "explainFr": "« Haƙuri » = Patience."
+      },
+      {
+        "id": "ha-k2c5-q2",
+        "type": "type-answer",
+        "question": "Type \"Wisdom\" in Hausa",
+        "questionFr": "Écris « Sagesse » en haoussa",
+        "correctAnswer": "Hikima",
+        "explain": "\"Hikima\" = Wisdom.",
+        "explainFr": "« Hikima » = Sagesse."
+      },
+      {
+        "id": "ha-k2c5-q3",
+        "type": "multiple-choice",
+        "question": "In the proverb, what is the one hand like?",
+        "questionFr": "Dans le proverbe, à quoi ressemble la main seule ?",
+        "correctAnswer": "One person working alone",
+        "options": [
+          "One person working alone",
+          "A drum",
+          "A king",
+          "A yam"
+        ],
+        "correctAnswerFr": "Une personne qui travaille seule",
+        "optionsFr": [
+          "Une personne qui travaille seule",
+          "Un tambour",
+          "Un roi",
+          "Une igname"
+        ]
+      },
+      {
+        "id": "ha-k2c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zomo\" mean?",
+        "questionFr": "Que veut dire « Zomo » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Harvest",
+          "Effort",
+          "Hare",
+          "Sow, plant"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Récolter",
+          "Effort",
+          "Lièvre",
+          "Semer, planter"
+        ],
+        "explain": "\"Zomo\" = Hare.",
+        "explainFr": "« Zomo » = Lièvre."
+      },
+      {
+        "id": "ha-k2c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ƙarfi\" mean?",
+        "questionFr": "Que veut dire « Ƙarfi » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Thatch roof",
+          "Hand",
+          "Unity",
+          "Strength"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Toit de chaume",
+          "Main",
+          "Unité",
+          "Force"
+        ],
+        "explain": "\"Ƙarfi\" = Strength.",
+        "explainFr": "« Ƙarfi » = Force."
+      },
+      {
+        "id": "ha-k2c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Proverb\" in Hausa?",
+        "questionFr": "Comment dit-on « Proverbe » en haoussa ?",
+        "correctAnswer": "Karin magana",
+        "options": [
+          "Ma'ana",
+          "Hikima",
+          "Karin magana",
+          "Magana"
+        ],
+        "explain": "\"Karin magana\" = a proverb: a few words that carry a lot of meaning.",
+        "explainFr": "« Karin magana » = un proverbe : peu de mots qui portent beaucoup de sens."
+      },
+      {
+        "id": "ha-k2c5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Tsaya! Yi haƙuri, zauna.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Tsaya! Yi haƙuri, zauna. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Yi haƙuri\" here = be patient: sit and wait.",
+        "explainFr": "« Yi haƙuri » ici = sois patient : assieds-toi et attends.",
+        "act": {
+          "scene": "obi",
+          "line": "Tsaya! Yi haƙuri, zauna.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k2c5-q8",
+        "type": "multiple-choice",
+        "question": "Amina and Musa carry the big basket together. Which proverb fits?",
+        "questionFr": "Amina et Musa portent le gros panier ensemble. Quel proverbe convient ?",
+        "correctAnswer": "Hannu ɗaya ba ya ɗaukar jinka",
+        "options": [
+          "Hannu ɗaya ba ya ɗaukar jinka",
+          "Rashin sani ya fi dare duhu",
+          "Sai an jima",
+          "Ba komai"
+        ]
+      },
+      {
+        "id": "ha-k2c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Hannu\" mean?",
+        "questionFr": "Que veut dire « Hannu » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Hand",
+          "Lift, carry",
+          "Together",
+          "Strength"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Main",
+          "Soulever, porter",
+          "Ensemble",
+          "Force"
+        ],
+        "explain": "\"Hannu\" = Hand.",
+        "explainFr": "« Hannu » = Main."
+      },
+      {
+        "id": "ha-k2c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Harvest\" in Hausa?",
+        "questionFr": "Comment dit-on « Récolter » en haoussa ?",
+        "correctAnswer": "Girba",
+        "options": [
+          "Zomo",
+          "Girba",
+          "Gona",
+          "Shuka"
+        ],
+        "explain": "\"Girba\" = Harvest.",
+        "explainFr": "« Girba » = Récolter."
+      },
+      {
+        "id": "ha-k2c5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Zauna, mu yi magana.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Zauna, mu yi magana. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Mu yi magana\" = let us talk.",
+        "explainFr": "« Mu yi magana » = parlons.",
+        "act": {
+          "scene": "obi",
+          "line": "Zauna, mu yi magana.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k2c5-q12",
+        "type": "type-answer",
+        "question": "Type \"Medicine, cure\" in Hausa",
+        "questionFr": "Écris « Remède » en haoussa",
+        "correctAnswer": "Magani",
+        "explain": "\"Magani\" = Medicine, cure.",
+        "explainFr": "« Magani » = Remède."
+      },
+      {
+        "id": "ha-k2c5-q13",
+        "type": "multiple-choice",
+        "question": "Which proverb tells a lazy boy to get up and try?",
+        "questionFr": "Quel proverbe dit à un garçon paresseux de se lever et d'essayer ?",
+        "correctAnswer": "Zomo ba ya kamuwa daga zaune",
+        "options": [
+          "Zomo ba ya kamuwa daga zaune",
+          "Haƙuri maganin duniya",
+          "Rashin sani ya fi dare duhu",
+          "Ba komai"
+        ]
+      },
+      {
+        "id": "ha-k2c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Character\" in Hausa?",
+        "questionFr": "Comment dit-on « Caractère » en haoussa ?",
+        "correctAnswer": "Hali",
+        "options": [
+          "Haƙuri",
+          "Hali",
+          "Duniya",
+          "Magani"
+        ],
+        "explain": "\"Hali\" = Character.",
+        "explainFr": "« Hali » = Caractère."
+      },
+      {
+        "id": "ha-k2c5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Ga doya daga gona. Karɓa.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Ga doya daga gona. Karɓa. »",
+        "correctAnswer": "Take the yam",
+        "options": [
+          "Bring water",
+          "Take the yam",
+          "Bring the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Prends l'igname",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Apporte l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "Malam Garba gives you a yam from his farm: take it.",
+        "explainFr": "Malam Garba te donne une igname de son champ : prends-la.",
+        "act": {
+          "scene": "obi",
+          "line": "Ga doya daga gona. Karɓa.",
+          "npc": "elder",
+          "start": {
+            "held": [
+              "yam"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ha-k2c5-q16",
+        "type": "type-answer",
+        "question": "Type \"Speech, talk\" in Hausa",
+        "questionFr": "Écris « Parole » en haoussa",
+        "correctAnswer": "Magana",
+        "explain": "\"Magana\" = Speech, talk.",
+        "explainFr": "« Magana » = Parole."
+      },
+      {
+        "id": "ha-k2c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ma'ana\" mean?",
+        "questionFr": "Que veut dire « Ma'ana » ?",
+        "correctAnswer": "Meaning",
+        "options": [
+          "Speech, talk",
+          "Meaning",
+          "Knowing, knowledge",
+          "Darkness"
+        ],
+        "correctAnswerFr": "Sens",
+        "optionsFr": [
+          "Parole",
+          "Sens",
+          "Savoir",
+          "Obscurité"
+        ],
+        "explain": "\"Ma'ana\" = Meaning.",
+        "explainFr": "« Ma'ana » = Sens."
+      },
+      {
+        "id": "ha-k2c5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Farming\" in Hausa?",
+        "questionFr": "Comment dit-on « Agriculture » en haoussa ?",
+        "correctAnswer": "Noma",
+        "options": [
+          "Ƙoƙari",
+          "Zomo",
+          "Noma",
+          "Shuka"
+        ],
+        "explain": "\"Noma\" = Farming.",
+        "explainFr": "« Noma » = Agriculture."
+      },
+      {
+        "id": "ha-k2c5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Ɗauki kwando, mu ɗauka tare.\"",
+        "questionFr": "Fais ce que dit Amina : « Ɗauki kwando, mu ɗauka tare. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry it together.",
+        "explainFr": "Portez-le ensemble.",
+        "act": {
+          "scene": "obi",
+          "line": "Ɗauki kwando, mu ɗauka tare.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k2c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goodness, kindness\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonté » en haoussa ?",
+        "correctAnswer": "Kirki",
+        "options": [
+          "Haƙuri",
+          "Girman kai",
+          "Magani",
+          "Kirki"
+        ],
+        "explain": "\"Kirki\" = Goodness, kindness.",
+        "explainFr": "« Kirki » = Bonté."
+      }
+    ]
+  },
+  {
+    "id": "ha-k2c-6",
+    "stageId": "hausa-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Karin magana da dare: proverbs at night",
+    "titleFr": "Karin magana da dare : proverbes la nuit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2c6-q1",
+        "type": "multiple-choice",
+        "question": "Night at the palace. The elders tell proverbs. Malam Garba starts: \"Rashin sani...\" What comes next?",
+        "questionFr": "La nuit au palais. Les anciens disent des proverbes. Malam Garba commence : « Rashin sani... » Quelle est la suite ?",
+        "correctAnswer": "is darker than night",
+        "options": [
+          "is darker than night",
+          "is the cure for everything",
+          "can not lift a roof",
+          "is not caught sitting down"
+        ],
+        "correctAnswerFr": "est plus sombre que la nuit",
+        "optionsFr": [
+          "est plus sombre que la nuit",
+          "guérit tout",
+          "ne soulève pas un toit",
+          "ne s'attrape pas assis"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Rashin sani...",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k2c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zomo\" mean?",
+        "questionFr": "Que veut dire « Zomo » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Harvest",
+          "Effort",
+          "Hare",
+          "Sow, plant"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Récolter",
+          "Effort",
+          "Lièvre",
+          "Semer, planter"
+        ],
+        "explain": "\"Zomo\" = Hare.",
+        "explainFr": "« Zomo » = Lièvre."
+      },
+      {
+        "id": "ha-k2c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand\" in Hausa?",
+        "questionFr": "Comment dit-on « Main » en haoussa ?",
+        "correctAnswer": "Hannu",
+        "options": [
+          "Tare",
+          "Ƙarfi",
+          "Hannu",
+          "Haɗin kai"
+        ],
+        "explain": "\"Hannu\" = Hand.",
+        "explainFr": "« Hannu » = Main."
+      },
+      {
+        "id": "ha-k2c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Amina says: \"Zauna, mu ji karin magana.\"",
+        "questionFr": "Fais ce que dit Amina : « Zauna, mu ji karin magana. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "\"Mu ji\" = let us hear.",
+        "explainFr": "« Mu ji » = écoutons.",
+        "act": {
+          "scene": "obi",
+          "line": "Zauna, mu ji karin magana.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ha-k2c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thatch roof\" in Hausa?",
+        "questionFr": "Comment dit-on « Toit de chaume » en haoussa ?",
+        "correctAnswer": "Jinka",
+        "options": [
+          "Jinka",
+          "Ƙarfi",
+          "Haɗin kai",
+          "Hannu"
+        ],
+        "explain": "\"Jinka\" = a thatch roof (or a big bundle of thatch).",
+        "explainFr": "« Jinka » = un toit de chaume (ou une grosse botte de chaume)."
+      },
+      {
+        "id": "ha-k2c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ma'ana\" mean?",
+        "questionFr": "Que veut dire « Ma'ana » ?",
+        "correctAnswer": "Meaning",
+        "options": [
+          "Speech, talk",
+          "Meaning",
+          "Knowing, knowledge",
+          "Darkness"
+        ],
+        "correctAnswerFr": "Sens",
+        "optionsFr": [
+          "Parole",
+          "Sens",
+          "Savoir",
+          "Obscurité"
+        ],
+        "explain": "\"Ma'ana\" = Meaning.",
+        "explainFr": "« Ma'ana » = Sens."
+      },
+      {
+        "id": "ha-k2c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Kawo wa dattijo goro.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Kawo wa dattijo goro. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Kola for the elders.",
+        "explainFr": "La kola pour les anciens.",
+        "act": {
+          "scene": "obi",
+          "line": "Kawo wa dattijo goro.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k2c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lift, carry\" in Hausa?",
+        "questionFr": "Comment dit-on « Soulever, porter » en haoussa ?",
+        "correctAnswer": "Ɗauka",
+        "options": [
+          "Ɗauka",
+          "Hannu",
+          "Ƙarfi",
+          "Jinka"
+        ],
+        "explain": "\"Ɗauka\" = Lift, carry.",
+        "explainFr": "« Ɗauka » = Soulever, porter."
+      },
+      {
+        "id": "ha-k2c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Proverb\" in Hausa?",
+        "questionFr": "Comment dit-on « Proverbe » en haoussa ?",
+        "correctAnswer": "Karin magana",
+        "options": [
+          "Ma'ana",
+          "Hikima",
+          "Karin magana",
+          "Magana"
+        ],
+        "explain": "\"Karin magana\" = a proverb: a few words that carry a lot of meaning.",
+        "explainFr": "« Karin magana » = un proverbe : peu de mots qui portent beaucoup de sens."
+      },
+      {
+        "id": "ha-k2c6-q10",
+        "type": "multiple-choice",
+        "question": "Sani drums and says \"Hannu ɗaya...\" What is the proverb about?",
+        "questionFr": "Sani joue et dit « Hannu ɗaya... » De quoi parle le proverbe ?",
+        "correctAnswer": "Unity",
+        "options": [
+          "Unity",
+          "Food",
+          "Sleep",
+          "Money"
+        ],
+        "correctAnswerFr": "L'unité",
+        "optionsFr": [
+          "L'unité",
+          "La nourriture",
+          "Le sommeil",
+          "L'argent"
+        ],
+        "talk": {
+          "who": "obinna",
+          "line": "Hannu ɗaya ba ya ɗaukar jinka!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ha-k2c6-q11",
+        "type": "type-answer",
+        "question": "Type \"World\" in Hausa",
+        "questionFr": "Écris « Monde » en haoussa",
+        "correctAnswer": "Duniya",
+        "explain": "\"Duniya\" = World.",
+        "explainFr": "« Duniya » = Monde."
+      },
+      {
+        "id": "ha-k2c6-q12",
+        "type": "type-answer",
+        "question": "Type \"Wisdom\" in Hausa",
+        "questionFr": "Écris « Sagesse » en haoussa",
+        "correctAnswer": "Hikima",
+        "explain": "\"Hikima\" = Wisdom.",
+        "explainFr": "« Hikima » = Sagesse."
+      },
+      {
+        "id": "ha-k2c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Ina jin ƙishirwa. Kawo ruwa.\"",
+        "questionFr": "Fais ce que dit Musa : « Ina jin ƙishirwa. Kawo ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Musa is thirsty after the drumming.",
+        "explainFr": "Musa a soif après la musique.",
+        "act": {
+          "scene": "obi",
+          "line": "Ina jin ƙishirwa. Kawo ruwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k2c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Duhu\" mean?",
+        "questionFr": "Que veut dire « Duhu » ?",
+        "correctAnswer": "Darkness",
+        "options": [
+          "Knowing, knowledge",
+          "Speech, talk",
+          "Proverb",
+          "Darkness"
+        ],
+        "correctAnswerFr": "Obscurité",
+        "optionsFr": [
+          "Savoir",
+          "Parole",
+          "Proverbe",
+          "Obscurité"
+        ],
+        "explain": "\"Duhu\" = Darkness.",
+        "explainFr": "« Duhu » = Obscurité."
+      },
+      {
+        "id": "ha-k2c6-q15",
+        "type": "type-answer",
+        "question": "Type \"Sow, plant\" in Hausa",
+        "questionFr": "Écris « Semer, planter » en haoussa",
+        "correctAnswer": "Shuka",
+        "explain": "\"Shuka\" = Sow, plant.",
+        "explainFr": "« Shuka » = Semer, planter."
+      },
+      {
+        "id": "ha-k2c6-q16",
+        "type": "multiple-choice",
+        "question": "Amina waits calmly for her turn. Malam Garba says \"Haƙuri maganin duniya.\" Why?",
+        "questionFr": "Amina attend calmement son tour. Malam Garba dit « Haƙuri maganin duniya. » Pourquoi ?",
+        "correctAnswer": "She is patient",
+        "options": [
+          "She is patient",
+          "Her clothes are new",
+          "She is tall",
+          "She is rich"
+        ],
+        "correctAnswerFr": "Elle est patiente",
+        "optionsFr": [
+          "Elle est patiente",
+          "Ses habits sont neufs",
+          "Elle est grande",
+          "Elle est riche"
+        ]
+      },
+      {
+        "id": "ha-k2c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Jinka\" mean?",
+        "questionFr": "Que veut dire « Jinka » ?",
+        "correctAnswer": "Thatch roof",
+        "options": [
+          "Unity",
+          "Together",
+          "Strength",
+          "Thatch roof"
+        ],
+        "correctAnswerFr": "Toit de chaume",
+        "optionsFr": [
+          "Unité",
+          "Ensemble",
+          "Force",
+          "Toit de chaume"
+        ],
+        "explain": "\"Jinka\" = a thatch roof (or a big bundle of thatch).",
+        "explainFr": "« Jinka » = un toit de chaume (ou une grosse botte de chaume)."
+      },
+      {
+        "id": "ha-k2c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Darkness\" in Hausa?",
+        "questionFr": "Comment dit-on « Obscurité » en haoussa ?",
+        "correctAnswer": "Duhu",
+        "options": [
+          "Ma'ana",
+          "Magana",
+          "Karin magana",
+          "Duhu"
+        ],
+        "explain": "\"Duhu\" = Darkness.",
+        "explainFr": "« Duhu » = Obscurité."
+      },
+      {
+        "id": "ha-k2c6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Tashi. Sai da safe!\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Tashi. Sai da safe! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Stand to say good night to Malam Garba.",
+        "explainFr": "Lève-toi pour dire bonne nuit à Malam Garba.",
+        "act": {
+          "scene": "obi",
+          "line": "Tashi. Sai da safe!",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ha-k2c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Haɗin kai\" mean?",
+        "questionFr": "Que veut dire « Haɗin kai » ?",
+        "correctAnswer": "Unity",
+        "options": [
+          "Together",
+          "Unity",
+          "Hand",
+          "Lift, carry"
+        ],
+        "correctAnswerFr": "Unité",
+        "optionsFr": [
+          "Ensemble",
+          "Unité",
+          "Main",
+          "Soulever, porter"
+        ],
+        "explain": "\"Haɗin kai\" = joining heads: unity.",
+        "explainFr": "« Haɗin kai » = joindre les têtes : l'unité."
+      }
+    ]
+  },
+  {
+    "id": "ha-k2c-7",
+    "stageId": "hausa-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Jarrabawar karin magana: the proverb test",
+    "titleFr": "Jarrabawar karin magana : l'épreuve des proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ha-k2c7-q1",
+        "type": "multiple-choice",
+        "question": "Malam Garba's proverb test: \"Haƙuri maganin...\"",
+        "questionFr": "L'épreuve des proverbes : « Haƙuri maganin... »",
+        "correctAnswer": "duniya",
+        "options": [
+          "duniya",
+          "jinka",
+          "hannu",
+          "ganga"
+        ],
+        "explain": "Haƙuri maganin duniya = patience is the cure for (all) the world.",
+        "explainFr": "Haƙuri maganin duniya = la patience guérit le monde.",
+        "talk": {
+          "who": "elder",
+          "line": "Haƙuri maganin...?",
+          "reply": "Madalla!"
+        }
+      },
+      {
+        "id": "ha-k2c7-m1",
+        "type": "type-answer",
+        "question": "Type \"Unity\" in Hausa",
+        "questionFr": "Écris « Unité » en haoussa",
+        "correctAnswer": "Haɗin kai",
+        "explain": "\"Haɗin kai\" = joining heads: unity.",
+        "explainFr": "« Haɗin kai » = joindre les têtes : l'unité."
+      },
+      {
+        "id": "ha-k2c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Hikima\" mean?",
+        "questionFr": "Que veut dire « Hikima » ?",
+        "correctAnswer": "Wisdom",
+        "options": [
+          "Speech, talk",
+          "Proverb",
+          "Wisdom",
+          "Knowing, knowledge"
+        ],
+        "correctAnswerFr": "Sagesse",
+        "optionsFr": [
+          "Parole",
+          "Proverbe",
+          "Sagesse",
+          "Savoir"
+        ],
+        "explain": "\"Hikima\" = Wisdom.",
+        "explainFr": "« Hikima » = Sagesse."
+      },
+      {
+        "id": "ha-k2c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Knowing, knowledge\" in Hausa?",
+        "questionFr": "Comment dit-on « Savoir » en haoussa ?",
+        "correctAnswer": "Sani",
+        "options": [
+          "Karin magana",
+          "Duhu",
+          "Sani",
+          "Hikima"
+        ],
+        "explain": "\"Sani\" = knowing (it is also a boy's name, like our drummer).",
+        "explainFr": "« Sani » = le savoir (c'est aussi un prénom, comme notre tambourineur)."
+      },
+      {
+        "id": "ha-k2c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand\" in Hausa?",
+        "questionFr": "Comment dit-on « Main » en haoussa ?",
+        "correctAnswer": "Hannu",
+        "options": [
+          "Tare",
+          "Ƙarfi",
+          "Hannu",
+          "Haɗin kai"
+        ],
+        "explain": "\"Hannu\" = Hand.",
+        "explainFr": "« Hannu » = Main."
+      },
+      {
+        "id": "ha-k2c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Effort\" in Hausa?",
+        "questionFr": "Comment dit-on « Effort » en haoussa ?",
+        "correctAnswer": "Ƙoƙari",
+        "options": [
+          "Ƙoƙari",
+          "Zomo",
+          "Shuka",
+          "Gona"
+        ],
+        "explain": "\"Ƙoƙari\" = Effort.",
+        "explainFr": "« Ƙoƙari » = Effort."
+      },
+      {
+        "id": "ha-k2c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Farming\" in Hausa?",
+        "questionFr": "Comment dit-on « Agriculture » en haoussa ?",
+        "correctAnswer": "Noma",
+        "options": [
+          "Ƙoƙari",
+          "Zomo",
+          "Noma",
+          "Shuka"
+        ],
+        "explain": "\"Noma\" = Farming.",
+        "explainFr": "« Noma » = Agriculture."
+      },
+      {
+        "id": "ha-k2c7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Musa says: \"Ina jin ƙishirwa. Kawo ruwa.\"",
+        "questionFr": "Fais ce que dit Musa : « Ina jin ƙishirwa. Kawo ruwa. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Musa is thirsty after the drumming.",
+        "explainFr": "Musa a soif après la musique.",
+        "act": {
+          "scene": "obi",
+          "line": "Ina jin ƙishirwa. Kawo ruwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ha-k2c7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sow, plant\" in Hausa?",
+        "questionFr": "Comment dit-on « Semer, planter » en haoussa ?",
+        "correctAnswer": "Shuka",
+        "options": [
+          "Shuka",
+          "Ƙoƙari",
+          "Zomo",
+          "Noma"
+        ],
+        "explain": "\"Shuka\" = Sow, plant.",
+        "explainFr": "« Shuka » = Semer, planter."
+      },
+      {
+        "id": "ha-k2c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Magana\" mean?",
+        "questionFr": "Que veut dire « Magana » ?",
+        "correctAnswer": "Speech, talk",
+        "options": [
+          "Proverb",
+          "Wisdom",
+          "Speech, talk",
+          "Knowing, knowledge"
+        ],
+        "correctAnswerFr": "Parole",
+        "optionsFr": [
+          "Proverbe",
+          "Sagesse",
+          "Parole",
+          "Savoir"
+        ],
+        "explain": "\"Magana\" = Speech, talk.",
+        "explainFr": "« Magana » = Parole."
+      },
+      {
+        "id": "ha-k2c7-m10",
+        "type": "type-answer",
+        "question": "Type \"Patience\" in Hausa",
+        "questionFr": "Écris « Patience » en haoussa",
+        "correctAnswer": "Haƙuri",
+        "explain": "\"Haƙuri\" = Patience.",
+        "explainFr": "« Haƙuri » = Patience."
+      },
+      {
+        "id": "ha-k2c7-m11",
+        "type": "type-answer",
+        "question": "Type \"Harvest\" in Hausa",
+        "questionFr": "Écris « Récolter » en haoussa",
+        "correctAnswer": "Girba",
+        "explain": "\"Girba\" = Harvest.",
+        "explainFr": "« Girba » = Récolter."
+      },
+      {
+        "id": "ha-k2c7-m12",
+        "type": "type-answer",
+        "question": "Type \"Proverb\" in Hausa",
+        "questionFr": "Écris « Proverbe » en haoussa",
+        "correctAnswer": "Karin magana",
+        "explain": "\"Karin magana\" = a proverb: a few words that carry a lot of meaning.",
+        "explainFr": "« Karin magana » = un proverbe : peu de mots qui portent beaucoup de sens."
+      },
+      {
+        "id": "ha-k2c7-m13",
+        "type": "type-answer",
+        "question": "Type \"World\" in Hausa",
+        "questionFr": "Écris « Monde » en haoussa",
+        "correctAnswer": "Duniya",
+        "explain": "\"Duniya\" = World.",
+        "explainFr": "« Duniya » = Monde."
+      },
+      {
+        "id": "ha-k2c7-m14",
+        "type": "multiple-choice",
+        "question": "Do what Malam Garba says: \"Kawo wa dattijo goro.\"",
+        "questionFr": "Fais ce que dit Malam Garba : « Kawo wa dattijo goro. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Kola for the elders.",
+        "explainFr": "La kola pour les anciens.",
+        "act": {
+          "scene": "obi",
+          "line": "Kawo wa dattijo goro.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ha-k2c7-m15",
+        "type": "type-answer",
+        "question": "Type \"Thatch roof\" in Hausa",
+        "questionFr": "Écris « Toit de chaume » en haoussa",
+        "correctAnswer": "Jinka",
+        "explain": "\"Jinka\" = a thatch roof (or a big bundle of thatch).",
+        "explainFr": "« Jinka » = un toit de chaume (ou une grosse botte de chaume)."
+      },
+      {
+        "id": "ha-k2c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Haɗin kai\" mean?",
+        "questionFr": "Que veut dire « Haɗin kai » ?",
+        "correctAnswer": "Unity",
+        "options": [
+          "Together",
+          "Unity",
+          "Hand",
+          "Lift, carry"
+        ],
+        "correctAnswerFr": "Unité",
+        "optionsFr": [
+          "Ensemble",
+          "Unité",
+          "Main",
+          "Soulever, porter"
+        ],
+        "explain": "\"Haɗin kai\" = joining heads: unity.",
+        "explainFr": "« Haɗin kai » = joindre les têtes : l'unité."
+      },
+      {
+        "id": "ha-k2c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Patience\" in Hausa?",
+        "questionFr": "Comment dit-on « Patience » en haoussa ?",
+        "correctAnswer": "Haƙuri",
+        "options": [
+          "Haƙuri",
+          "Magani",
+          "Duniya",
+          "Kirki"
+        ],
+        "explain": "\"Haƙuri\" = Patience.",
+        "explainFr": "« Haƙuri » = Patience."
+      },
+      {
+        "id": "ha-k2c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goodness, kindness\" in Hausa?",
+        "questionFr": "Comment dit-on « Bonté » en haoussa ?",
+        "correctAnswer": "Kirki",
+        "options": [
+          "Haƙuri",
+          "Girman kai",
+          "Magani",
+          "Kirki"
+        ],
+        "explain": "\"Kirki\" = Goodness, kindness.",
+        "explainFr": "« Kirki » = Bonté."
+      },
+      {
+        "id": "ha-k2c7-q20",
+        "type": "multiple-choice",
+        "question": "Malam Garba laughs: \"Kai mai hikima ne!\" What are you?",
+        "questionFr": "Malam Garba rit : « Kai mai hikima ne ! » Que es-tu ?",
+        "correctAnswer": "A wise person",
+        "options": [
+          "A wise person",
+          "A drummer",
+          "A trader",
+          "A stranger"
+        ],
+        "correctAnswerFr": "Une personne sage",
+        "optionsFr": [
+          "Une personne sage",
+          "Un tambourineur",
+          "Un commerçant",
+          "Un étranger"
+        ],
+        "explain": "\"Mai hikima\" = someone with wisdom (hikima).",
+        "explainFr": "« Mai hikima » = quelqu'un qui a de la sagesse (hikima).",
+        "talk": {
+          "who": "elder",
+          "line": "Kai mai hikima ne!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-2
   // <<< new course end
   // STAGE 1 - MISSION 1: GREETINGS (20 questions, 10 will be randomly selected)
 

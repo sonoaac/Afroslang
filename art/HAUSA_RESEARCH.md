@@ -36,3 +36,14 @@ zanko horns on the corners, plain outside, decorated inside; crenellated city wa
 Tuwo shinkafa (soft rice swallow) with miyan kuka (baobab leaf soup with daddawa); miyan taushe (pumpkin soup, with
 masa or tuwo); kosai (peeled-bean fritters, breakfast with koko); masa (rice cakes). Sources: Wikipedia Hausa cuisine,
 Wikibooks Miyan Kuka / Miyan Taushe, EatWellAbi tuwo shinkafa.
+
+## Stage 2, Gidan Sarki (12/13)
+- Ranka ya daɗe = "may your life be long": the greeting / address for an emir, a chief or a man of rank (fada = the emir's court).
+- Maraba = welcome to a guest (baƙo); offering water first is the host's custom. Goro (kola) = a gift of welcome and
+  respect, also shared at weddings and naming days. Blessings ("Allah ya ba mu lafiya", "Allah ya sa albarka") -> Amin.
+- Sorry: sannu = sympathy for someone else's trouble; yi haƙuri = I did wrong, forgive me. Ba komai = it's nothing.
+- Questions: wane ne? (who, m.) / wace ce? (f.), mene ne? (what), ina? (where), yaushe? (when), nawa? (how many / much),
+  me ya faru? (what happened), don me? (why), saboda (because). Yana / tana can = he / she is over there.
+- Karin magana (proverbs) used: Rashin sani ya fi dare duhu; Hannu ɗaya ba ya ɗaukar jinka; Haƙuri maganin duniya;
+  Sannu sannu ba ta hana zuwa; Zomo ba ya kamuwa daga zaune; Abin da ka shuka shi za ka girba. Forms vary by speaker
+  (e.g. "bai hana" / "ba ta hana"): these need a native speaker's check before release.
