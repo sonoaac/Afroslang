@@ -16059,6 +16059,7977 @@ export const lingalaLessons: Lesson[] = [
     ]
   },
   // <<< stage-2
+  // >>> stage-3 (art/lessons/lingala_stage3.py)
+  {
+    "id": "ln-k3a-1",
+    "stageId": "lingala-stage-3",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Eteyelo: at school",
+    "titleFr": "Eteyelo : à l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Botelema!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Botelema! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Class starts: \"Botelema!\" = stand up (all of you). Tap yourself.",
+        "explainFr": "La classe commence : « Botelema ! » = levez-vous. Touche-toi.",
+        "act": {
+          "scene": "school",
+          "line": "Botelema!"
+        }
+      },
+      {
+        "id": "ln-k3a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Molakisi\" mean?",
+        "questionFr": "Que veut dire « Molakisi » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Chalk",
+          "Teacher",
+          "Board",
+          "Class, classroom"
+        ],
+        "correctAnswerFr": "Enseignant(e)",
+        "optionsFr": [
+          "Craie",
+          "Enseignant(e)",
+          "Tableau",
+          "Classe"
+        ],
+        "explain": "\"Molakisi\" = teacher: from kolakisa = to show, to teach.",
+        "explainFr": "« Molakisi » = enseignant : de kolakisa = montrer, enseigner."
+      },
+      {
+        "id": "ln-k3a1-q3",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Mbote, Tata molakisi",
+        "options": [
+          "Mbote, Tata molakisi",
+          "Kende malamu",
+          "Tikala malamu",
+          "Te"
+        ],
+        "explain": "\"Tata molakisi\" = sir teacher, \"Mama molakisi\" = madam teacher. The class says it together.",
+        "explainFr": "« Tata molakisi » = monsieur, « Mama molakisi » = madame. Toute la classe le dit."
+      },
+      {
+        "id": "ln-k3a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Moyekoli\" mean?",
+        "questionFr": "Que veut dire « Moyekoli » ?",
+        "correctAnswer": "Student",
+        "options": [
+          "Class, classroom",
+          "Student",
+          "Bag",
+          "Board"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Classe",
+          "Élève",
+          "Sac",
+          "Tableau"
+        ],
+        "explain": "\"Moyekoli\" = student: from koyekola = to learn.",
+        "explainFr": "« Moyekoli » = élève : de koyekola = apprendre."
+      },
+      {
+        "id": "ln-k3a1-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bofanda.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bofanda. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "\"Bofanda\" = sit down (all of you). Tap your bench.",
+        "explainFr": "« Bofanda » = asseyez-vous. Touche ton banc.",
+        "act": {
+          "scene": "school",
+          "line": "Bofanda.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "ln-k3a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Saki\" mean?",
+        "questionFr": "Que veut dire « Saki » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Board",
+          "Book",
+          "Bag",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Tableau",
+          "Livre",
+          "Sac",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Saki\" = Bag.",
+        "explainFr": "« Saki » = Sac."
+      },
+      {
+        "id": "ln-k3a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tablo\" mean?",
+        "questionFr": "Que veut dire « Tablo » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Bag",
+          "Teacher",
+          "Board",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Sac",
+          "Enseignant(e)",
+          "Tableau",
+          "Craie"
+        ],
+        "explain": "\"Tablo\" = Board.",
+        "explainFr": "« Tablo » = Tableau."
+      },
+      {
+        "id": "ln-k3a1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Zwa saki na yo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Zwa saki na yo. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Zwa\" = take, \"saki na yo\" = your bag.",
+        "explainFr": "« Zwa » = prends, « saki na yo » = ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Zwa saki na yo."
+        }
+      },
+      {
+        "id": "ln-k3a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Buku\" mean?",
+        "questionFr": "Que veut dire « Buku » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Chalk",
+          "Bag",
+          "Board",
+          "Book"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Craie",
+          "Sac",
+          "Tableau",
+          "Livre"
+        ],
+        "explain": "\"Buku\" = Book.",
+        "explainFr": "« Buku » = Livre."
+      },
+      {
+        "id": "ln-k3a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Kreyo\" mean?",
+        "questionFr": "Que veut dire « Kreyo » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Bag",
+          "Book",
+          "Chalk",
+          "Student"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Sac",
+          "Livre",
+          "Craie",
+          "Élève"
+        ],
+        "explain": "\"Kreyo\" = Chalk.",
+        "explainFr": "« Kreyo » = Craie."
+      },
+      {
+        "id": "ln-k3a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Lakisa tablo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Lakisa tablo. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"Lakisa\" = point at, show.",
+        "explainFr": "« Lakisa » = montre.",
+        "act": {
+          "scene": "school",
+          "line": "Lakisa tablo."
+        }
+      },
+      {
+        "id": "ln-k3a1-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Kelasi\" mean?",
+        "questionFr": "Que veut dire « Kelasi » ?",
+        "correctAnswer": "Class, classroom",
+        "options": [
+          "Student",
+          "Board",
+          "Class, classroom",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Classe",
+        "optionsFr": [
+          "Élève",
+          "Tableau",
+          "Classe",
+          "Craie"
+        ],
+        "explain": "\"Kelasi\" = Class, classroom.",
+        "explainFr": "« Kelasi » = Classe."
+      },
+      {
+        "id": "ln-k3a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board\" in Lingala?",
+        "questionFr": "Comment dit-on « Tableau » en lingala ?",
+        "correctAnswer": "Tablo",
+        "options": [
+          "Kelasi",
+          "Moyekoli",
+          "Tablo",
+          "Molakisi"
+        ],
+        "explain": "\"Tablo\" = Board.",
+        "explainFr": "« Tablo » = Tableau."
+      },
+      {
+        "id": "ln-k3a1-q14",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Pangusa tablo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Pangusa tablo. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Pangusa\" = wipe. Fetch the duster from the table.",
+        "explainFr": "« Pangusa » = efface. Va chercher la brosse.",
+        "act": {
+          "scene": "school",
+          "line": "Pangusa tablo."
+        }
+      },
+      {
+        "id": "ln-k3a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Lingala?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en lingala ?",
+        "correctAnswer": "Molakisi",
+        "options": [
+          "Moyekoli",
+          "Buku",
+          "Tablo",
+          "Molakisi"
+        ],
+        "explain": "\"Molakisi\" = teacher: from kolakisa = to show, to teach.",
+        "explainFr": "« Molakisi » = enseignant : de kolakisa = montrer, enseigner."
+      },
+      {
+        "id": "ln-k3a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book\" in Lingala?",
+        "questionFr": "Comment dit-on « Livre » en lingala ?",
+        "correctAnswer": "Buku",
+        "options": [
+          "Moyekoli",
+          "Saki",
+          "Buku",
+          "Kelasi"
+        ],
+        "explain": "\"Buku\" = Book.",
+        "explainFr": "« Buku » = Livre."
+      },
+      {
+        "id": "ln-k3a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Koma kombo na yo na tablo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Koma kombo na yo na tablo. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Koma\" = write, \"kombo na yo\" = your name, \"na tablo\" = on the board.",
+        "explainFr": "« Koma » = écris, « kombo na yo » = ton nom, « na tablo » = au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Koma kombo na yo na tablo.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "ln-k3a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Lingala?",
+        "questionFr": "Comment dit-on « Élève » en lingala ?",
+        "correctAnswer": "Moyekoli",
+        "options": [
+          "Kelasi",
+          "Moyekoli",
+          "Molakisi",
+          "Buku"
+        ],
+        "explain": "\"Moyekoli\" = student: from koyekola = to learn.",
+        "explainFr": "« Moyekoli » = élève : de koyekola = apprendre."
+      },
+      {
+        "id": "ln-k3a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Lingala?",
+        "questionFr": "Comment dit-on « Sac » en lingala ?",
+        "correctAnswer": "Saki",
+        "options": [
+          "Kelasi",
+          "Saki",
+          "Molakisi",
+          "Tablo"
+        ],
+        "explain": "\"Saki\" = Bag.",
+        "explainFr": "« Saki » = Sac."
+      },
+      {
+        "id": "ln-k3a1-q20",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fungola buku na yo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fungola buku na yo. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Fungola\" = open (like the door at home).",
+        "explainFr": "« Fungola » = ouvre (comme la porte à la maison).",
+        "act": {
+          "scene": "school",
+          "line": "Fungola buku na yo."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k3a-2",
+    "stageId": "lingala-stage-3",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Esengo's food stall",
+    "titleFr": "L'étal d'Esengo",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Palado, pesa ngai masangu.\"",
+        "questionFr": "Fais ce que demande Esengo : « Palado, pesa ngai masangu. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Pesa ngai masangu\" = give me corn.",
+        "explainFr": "« Pesa ngai masangu » = donne-moi du maïs.",
+        "act": {
+          "scene": "food",
+          "line": "Palado, pesa ngai masangu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k3a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Masangu\" mean?",
+        "questionFr": "Que veut dire « Masangu » ?",
+        "correctAnswer": "Corn, maize",
+        "options": [
+          "Plantain",
+          "Food",
+          "Corn, maize",
+          "Money"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Banane plantain",
+          "Nourriture",
+          "Maïs",
+          "Argent"
+        ],
+        "explain": "\"Masangu\" = maize: roasted corn is a Kinshasa street snack.",
+        "explainFr": "« Masangu » = maïs : grillé, c'est un en-cas de Kinshasa."
+      },
+      {
+        "id": "ln-k3a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Pilipili\" mean?",
+        "questionFr": "Que veut dire « Pilipili » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Corn, maize",
+          "How much is it?",
+          "Small market, stall",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Maïs",
+          "Combien ça coûte ?",
+          "Petit marché, étal",
+          "Piment"
+        ],
+        "explain": "\"Pilipili\" = Pepper.",
+        "explainFr": "« Pilipili » = Piment."
+      },
+      {
+        "id": "ln-k3a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Pesa ngai pilipili.\"",
+        "questionFr": "Fais ce que demande Kiese : « Pesa ngai pilipili. »",
+        "correctAnswer": "Give the pepper",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne le piment",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Pilipili\" = pepper.",
+        "explainFr": "« Pilipili » = piment.",
+        "act": {
+          "scene": "food",
+          "line": "Pesa ngai pilipili.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k3a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Likemba\" mean?",
+        "questionFr": "Que veut dire « Likemba » ?",
+        "correctAnswer": "Plantain",
+        "options": [
+          "Food",
+          "Small market, stall",
+          "Plantain",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Banane plantain",
+        "optionsFr": [
+          "Nourriture",
+          "Petit marché, étal",
+          "Banane plantain",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Likemba\" = one plantain, \"makemba\" = plantains.",
+        "explainFr": "« Likemba » = une banane plantain, « makemba » = des plantains."
+      },
+      {
+        "id": "ln-k3a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mbongo\" mean?",
+        "questionFr": "Que veut dire « Mbongo » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "How much is it?",
+          "Money",
+          "Corn, maize",
+          "Food"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Combien ça coûte ?",
+          "Argent",
+          "Maïs",
+          "Nourriture"
+        ],
+        "explain": "\"Mbongo\" = Money.",
+        "explainFr": "« Mbongo » = Argent."
+      },
+      {
+        "id": "ln-k3a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Nalingi likemba, palado.\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Nalingi likemba, palado. »",
+        "correctAnswer": "Give the plantain",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne la banane plantain",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Nalingi\" = I want, \"likemba\" = plantain.",
+        "explainFr": "« Nalingi » = je veux, « likemba » = plantain.",
+        "act": {
+          "scene": "food",
+          "line": "Nalingi likemba, palado.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k3a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bilei\" mean?",
+        "questionFr": "Que veut dire « Bilei » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Corn, maize",
+          "Small market, stall",
+          "Money",
+          "Food"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Maïs",
+          "Petit marché, étal",
+          "Argent",
+          "Nourriture"
+        ],
+        "explain": "\"Bilei\" = Food.",
+        "explainFr": "« Bilei » = Nourriture."
+      },
+      {
+        "id": "ln-k3a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ntalo boni?\" mean?",
+        "questionFr": "Que veut dire « Ntalo boni? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "How much is it?",
+          "Pepper",
+          "Food",
+          "Plantain"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Combien ça coûte ?",
+          "Piment",
+          "Nourriture",
+          "Banane plantain"
+        ],
+        "explain": "\"Ntalo\" = price, \"boni\" = how much.",
+        "explainFr": "« Ntalo » = prix, « boni » = combien."
+      },
+      {
+        "id": "ln-k3a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Zwa mbongo.\"",
+        "questionFr": "Fais ce que demande Esengo : « Zwa mbongo. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Zwa mbongo\" = take the money.",
+        "explainFr": "« Zwa mbongo » = prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Zwa mbongo.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ln-k3a2-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Wenze\" mean?",
+        "questionFr": "Que veut dire « Wenze » ?",
+        "correctAnswer": "Small market, stall",
+        "options": [
+          "Corn, maize",
+          "Small market, stall",
+          "How much is it?",
+          "Money"
+        ],
+        "correctAnswerFr": "Petit marché, étal",
+        "optionsFr": [
+          "Maïs",
+          "Petit marché, étal",
+          "Combien ça coûte ?",
+          "Argent"
+        ],
+        "explain": "\"Wenze\" = Small market, stall.",
+        "explainFr": "« Wenze » = Petit marché, étal."
+      },
+      {
+        "id": "ln-k3a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plantain\" in Lingala?",
+        "questionFr": "Comment dit-on « Banane plantain » en lingala ?",
+        "correctAnswer": "Likemba",
+        "options": [
+          "Likemba",
+          "Bilei",
+          "Ntalo boni?",
+          "Masangu"
+        ],
+        "explain": "\"Likemba\" = one plantain, \"makemba\" = plantains.",
+        "explainFr": "« Likemba » = une banane plantain, « makemba » = des plantains."
+      },
+      {
+        "id": "ln-k3a2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Pesa ngai mbala, mwana na ngai.\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Pesa ngai mbala, mwana na ngai. »",
+        "correctAnswer": "Give the yam",
+        "options": [
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne l'igname",
+        "optionsFr": [
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Mbala\" = yam (the big root on the stall).",
+        "explainFr": "« Mbala » = igname.",
+        "act": {
+          "scene": "food",
+          "line": "Pesa ngai mbala, mwana na ngai.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k3a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Lingala?",
+        "questionFr": "Comment dit-on « Argent » en lingala ?",
+        "correctAnswer": "Mbongo",
+        "options": [
+          "Ntalo boni?",
+          "Wenze",
+          "Mbongo",
+          "Bilei"
+        ],
+        "explain": "\"Mbongo\" = Money.",
+        "explainFr": "« Mbongo » = Argent."
+      },
+      {
+        "id": "ln-k3a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Lingala?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en lingala ?",
+        "correctAnswer": "Ntalo boni?",
+        "options": [
+          "Mbongo",
+          "Ntalo boni?",
+          "Bilei",
+          "Wenze"
+        ],
+        "explain": "\"Ntalo\" = price, \"boni\" = how much.",
+        "explainFr": "« Ntalo » = prix, « boni » = combien."
+      },
+      {
+        "id": "ln-k3a2-q16",
+        "type": "multiple-choice",
+        "question": "A customer asks \"Ntalo boni?\" What does she want to know?",
+        "questionFr": "Une cliente demande « Ntalo boni ? » Que veut-elle savoir ?",
+        "correctAnswer": "The price",
+        "options": [
+          "The price",
+          "Your name",
+          "The time",
+          "The way home"
+        ],
+        "correctAnswerFr": "Le prix",
+        "optionsFr": [
+          "Le prix",
+          "Ton nom",
+          "L'heure",
+          "Le chemin de la maison"
+        ],
+        "explain": "\"Ntalo boni?\" = how much is it? The answer is in Congolese francs: \"Falanga nkoto moko\" = one thousand francs.",
+        "explainFr": "« Ntalo boni ? » = combien ? On répond en francs congolais : « Falanga nkoto moko » = mille francs.",
+        "talk": {
+          "who": "ada",
+          "line": "Ntalo boni?",
+          "reply": "Falanga nkoto moko!"
+        }
+      },
+      {
+        "id": "ln-k3a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Lingala?",
+        "questionFr": "Comment dit-on « Nourriture » en lingala ?",
+        "correctAnswer": "Bilei",
+        "options": [
+          "Bilei",
+          "Pilipili",
+          "Masangu",
+          "Likemba"
+        ],
+        "explain": "\"Bilei\" = Food.",
+        "explainFr": "« Bilei » = Nourriture."
+      },
+      {
+        "id": "ln-k3a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, maize\" in Lingala?",
+        "questionFr": "Comment dit-on « Maïs » en lingala ?",
+        "correctAnswer": "Masangu",
+        "options": [
+          "Pilipili",
+          "Mbongo",
+          "Masangu",
+          "Wenze"
+        ],
+        "explain": "\"Masangu\" = maize: roasted corn is a Kinshasa street snack.",
+        "explainFr": "« Masangu » = maïs : grillé, c'est un en-cas de Kinshasa."
+      },
+      {
+        "id": "ln-k3a2-q19",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Matondi! Zwa mbongo.\"",
+        "questionFr": "Fais ce que demande Kiese : « Matondi! Zwa mbongo. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Last customer: take the money. Well done at the stall!",
+        "explainFr": "Dernier client : prends l'argent. Bravo à l'étal !",
+        "act": {
+          "scene": "food",
+          "line": "Matondi! Zwa mbongo.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ln-k3a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Lingala?",
+        "questionFr": "Comment dit-on « Piment » en lingala ?",
+        "correctAnswer": "Pilipili",
+        "options": [
+          "Likemba",
+          "Pilipili",
+          "Wenze",
+          "Ntalo boni?"
+        ],
+        "explain": "\"Pilipili\" = Pepper.",
+        "explainFr": "« Pilipili » = Piment."
+      }
+    ]
+  },
+  {
+    "id": "ln-k3a-3",
+    "stageId": "lingala-stage-3",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Kuku: in Mama's kitchen",
+    "titleFr": "Kuku : dans la cuisine de Maman",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3a3-q1",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Memela ngai nkoni.\"",
+        "questionFr": "Fais ce que demande Esengo : « Memela ngai nkoni. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "\"Nkoni\" = firewood, for the fire.",
+        "explainFr": "« Nkoni » = bois de chauffe, pour le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela ngai nkoni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k3a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nkoni\" mean?",
+        "questionFr": "Que veut dire « Nkoni » ?",
+        "correctAnswer": "Firewood",
+        "options": [
+          "Kitchen",
+          "Firewood",
+          "Come and eat",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Bois de chauffe",
+        "optionsFr": [
+          "Cuisine",
+          "Bois de chauffe",
+          "Viens manger",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Nkoni\" = Firewood.",
+        "explainFr": "« Nkoni » = Bois de chauffe."
+      },
+      {
+        "id": "ln-k3a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mungwa\" mean?",
+        "questionFr": "Que veut dire « Mungwa » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "The food is cooked",
+          "Salt",
+          "Plate",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Sel",
+          "Assiette",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Mungwa\" = Salt.",
+        "explainFr": "« Mungwa » = Sel."
+      },
+      {
+        "id": "ln-k3a3-q4",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Memela ngai mungwa.\"",
+        "questionFr": "Fais ce que demande Esengo : « Memela ngai mungwa. »",
+        "correctAnswer": "Bring the salt",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte le sel",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Mungwa\" = salt.",
+        "explainFr": "« Mungwa » = sel.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela ngai mungwa.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k3a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Sani\" mean?",
+        "questionFr": "Que veut dire « Sani » ?",
+        "correctAnswer": "Plate",
+        "options": [
+          "Plate",
+          "Come and eat",
+          "The food is cooked",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Assiette",
+          "Viens manger",
+          "Le repas est cuit",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Sani\" = Plate.",
+        "explainFr": "« Sani » = Assiette."
+      },
+      {
+        "id": "ln-k3a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kuku\" mean?",
+        "questionFr": "Que veut dire « Kuku » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Salt",
+          "Kitchen",
+          "The food is cooked",
+          "Come and eat"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Sel",
+          "Cuisine",
+          "Le repas est cuit",
+          "Viens manger"
+        ],
+        "explain": "\"Kuku\" = kitchen (from French cuisine).",
+        "explainFr": "« Kuku » = cuisine (du français)."
+      },
+      {
+        "id": "ln-k3a3-q7",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Memela ngai pilipili.\"",
+        "questionFr": "Fais ce que demande Esengo : « Memela ngai pilipili. »",
+        "correctAnswer": "Bring the pepper",
+        "options": [
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring water",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Apporte le piment",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte de l'eau",
+          "Lève-toi"
+        ],
+        "explain": "\"Pilipili\" = pepper: for the sauce.",
+        "explainFr": "« Pilipili » = piment : pour la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela ngai pilipili.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k3a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Moto\" mean?",
+        "questionFr": "Que veut dire « Moto » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Come and eat",
+          "Kitchen",
+          "The food is cooked",
+          "Fire"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Viens manger",
+          "Cuisine",
+          "Le repas est cuit",
+          "Feu"
+        ],
+        "explain": "\"Moto\" = fire; the same letters also mean person and head.",
+        "explainFr": "« Moto » = feu ; les mêmes lettres veulent aussi dire personne et tête."
+      },
+      {
+        "id": "ln-k3a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Bilei ebeli\" mean?",
+        "questionFr": "Que veut dire « Bilei ebeli » ?",
+        "correctAnswer": "The food is cooked",
+        "options": [
+          "Plate",
+          "The food is cooked",
+          "Firewood",
+          "Salt"
+        ],
+        "correctAnswerFr": "Le repas est cuit",
+        "optionsFr": [
+          "Assiette",
+          "Le repas est cuit",
+          "Bois de chauffe",
+          "Sel"
+        ],
+        "explain": "\"Ebeli\" = it is cooked, ripe.",
+        "explainFr": "« Ebeli » = c'est cuit, mûr."
+      },
+      {
+        "id": "ln-k3a3-q10",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Memela ngai mai.\"",
+        "questionFr": "Fais ce que demande Kiese : « Memela ngai mai. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Mai\" = water.",
+        "explainFr": "« Mai » = eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela ngai mai.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k3a3-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Yaka kolia\" mean?",
+        "questionFr": "Que veut dire « Yaka kolia » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "The food is cooked",
+          "Salt",
+          "Come and eat",
+          "Plate"
+        ],
+        "correctAnswerFr": "Viens manger",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Sel",
+          "Viens manger",
+          "Assiette"
+        ],
+        "explain": "\"Yaka kolia\" = come and eat: the call to every meal.",
+        "explainFr": "« Yaka kolia » = viens manger : l'appel à chaque repas."
+      },
+      {
+        "id": "ln-k3a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Lingala?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en lingala ?",
+        "correctAnswer": "Nkoni",
+        "options": [
+          "Moto",
+          "Nkoni",
+          "Kuku",
+          "Sani"
+        ],
+        "explain": "\"Nkoni\" = Firewood.",
+        "explainFr": "« Nkoni » = Bois de chauffe."
+      },
+      {
+        "id": "ln-k3a3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Memela ngai sani.\"",
+        "questionFr": "Fais ce que demande Esengo : « Memela ngai sani. »",
+        "correctAnswer": "Bring the plates",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte les assiettes",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Sani\" = plate.",
+        "explainFr": "« Sani » = assiette.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela ngai sani.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k3a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate\" in Lingala?",
+        "questionFr": "Comment dit-on « Assiette » en lingala ?",
+        "correctAnswer": "Sani",
+        "options": [
+          "Yaka kolia",
+          "Sani",
+          "Nkoni",
+          "Kuku"
+        ],
+        "explain": "\"Sani\" = Plate.",
+        "explainFr": "« Sani » = Assiette."
+      },
+      {
+        "id": "ln-k3a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"The food is cooked\" in Lingala?",
+        "questionFr": "Comment dit-on « Le repas est cuit » en lingala ?",
+        "correctAnswer": "Bilei ebeli",
+        "options": [
+          "Moto",
+          "Bilei ebeli",
+          "Kuku",
+          "Yaka kolia"
+        ],
+        "explain": "\"Ebeli\" = it is cooked, ripe.",
+        "explainFr": "« Ebeli » = c'est cuit, mûr."
+      },
+      {
+        "id": "ln-k3a3-q16",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Bilei ebeli. Memela yango.\"",
+        "questionFr": "Fais ce que demande Esengo : « Bilei ebeli. Memela yango. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Bilei ebeli\" = the food is cooked; \"memela yango\" = bring it.",
+        "explainFr": "« Bilei ebeli » = le repas est cuit ; « memela yango » = apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bilei ebeli. Memela yango.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k3a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Lingala?",
+        "questionFr": "Comment dit-on « Cuisine » en lingala ?",
+        "correctAnswer": "Kuku",
+        "options": [
+          "Yaka kolia",
+          "Moto",
+          "Kuku",
+          "Mungwa"
+        ],
+        "explain": "\"Kuku\" = kitchen (from French cuisine).",
+        "explainFr": "« Kuku » = cuisine (du français)."
+      },
+      {
+        "id": "ln-k3a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Lingala?",
+        "questionFr": "Comment dit-on « Sel » en lingala ?",
+        "correctAnswer": "Mungwa",
+        "options": [
+          "Bilei ebeli",
+          "Mungwa",
+          "Kuku",
+          "Nkoni"
+        ],
+        "explain": "\"Mungwa\" = Salt.",
+        "explainFr": "« Mungwa » = Sel."
+      },
+      {
+        "id": "ln-k3a3-q19",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Yaka kolia! Zwa, fanda.\"",
+        "questionFr": "Fais ce que demande Esengo : « Yaka kolia! Zwa, fanda. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Yaka kolia\" = come and eat; \"zwa, fanda\" = take it and sit.",
+        "explainFr": "« Yaka kolia » = viens manger ; « zwa, fanda » = prends-le et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Yaka kolia! Zwa, fanda.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k3a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Lingala?",
+        "questionFr": "Comment dit-on « Feu » en lingala ?",
+        "correctAnswer": "Moto",
+        "options": [
+          "Nkoni",
+          "Moto",
+          "Sani",
+          "Mungwa"
+        ],
+        "explain": "\"Moto\" = fire; the same letters also mean person and head.",
+        "explainFr": "« Moto » = feu ; les mêmes lettres veulent aussi dire personne et tête."
+      }
+    ]
+  },
+  {
+    "id": "ln-k3a-4",
+    "stageId": "lingala-stage-3",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kotanga: counting to ten",
+    "titleFr": "Kotanga : compter jusqu'à dix",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Motoba\" mean?",
+        "questionFr": "Que veut dire « Motoba » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Count, read",
+          "Nine",
+          "Eight",
+          "Six"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Compte, lis",
+          "Neuf",
+          "Huit",
+          "Six"
+        ],
+        "explain": "\"Motoba\" = Six.",
+        "explainFr": "« Motoba » = Six."
+      },
+      {
+        "id": "ln-k3a4-q2",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Pesa ngai makemba mibale.\" Give the right number.",
+        "questionFr": "Esengo demande : « Pesa ngai makemba mibale. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Makemba mibale = two plantains. The number comes AFTER the thing.",
+        "explainFr": "Makemba mibale = deux plantains. Le nombre vient APRÈS la chose.",
+        "act": {
+          "scene": "food",
+          "line": "Pesa ngai makemba mibale.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ln-k3a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nsambo\" mean?",
+        "questionFr": "Que veut dire « Nsambo » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Count, read",
+          "Six",
+          "Eight",
+          "Seven"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Compte, lis",
+          "Six",
+          "Huit",
+          "Sept"
+        ],
+        "explain": "\"Nsambo\" = Seven.",
+        "explainFr": "« Nsambo » = Sept."
+      },
+      {
+        "id": "ln-k3a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mwambe\" mean?",
+        "questionFr": "Que veut dire « Mwambe » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Seven",
+          "Eight",
+          "Nine",
+          "Ten"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Sept",
+          "Huit",
+          "Neuf",
+          "Dix"
+        ],
+        "explain": "\"Mwambe\" = eight, and also the palm-nut sauce (moambe).",
+        "explainFr": "« Mwambe » = huit, et aussi la sauce de noix de palme (moambe)."
+      },
+      {
+        "id": "ln-k3a4-q5",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe asks: \"Makemba misato, palado.\" Give the right number.",
+        "questionFr": "Koko Ndombe demande : « Makemba misato, palado. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three plantains.",
+        "explainFr": "Trois plantains.",
+        "act": {
+          "scene": "food",
+          "line": "Makemba misato, palado.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ln-k3a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Libwa\" mean?",
+        "questionFr": "Que veut dire « Libwa » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Eight",
+          "Nine",
+          "Count, read",
+          "Seven"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Huit",
+          "Neuf",
+          "Compte, lis",
+          "Sept"
+        ],
+        "explain": "\"Libwa\" = Nine.",
+        "explainFr": "« Libwa » = Neuf."
+      },
+      {
+        "id": "ln-k3a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi\" mean?",
+        "questionFr": "Que veut dire « Zomi » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Ten",
+          "Eight",
+          "Count, read",
+          "Seven"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Dix",
+          "Huit",
+          "Compte, lis",
+          "Sept"
+        ],
+        "explain": "\"Zomi\" = Ten.",
+        "explainFr": "« Zomi » = Dix."
+      },
+      {
+        "id": "ln-k3a4-q8",
+        "type": "multiple-choice",
+        "question": "Kiese asks: \"Nalingi pilipili minei.\" Give the right number.",
+        "questionFr": "Kiese demande : « Nalingi pilipili minei. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Minei\" = four.",
+        "explainFr": "« Minei » = quatre.",
+        "act": {
+          "scene": "food",
+          "line": "Nalingi pilipili minei.",
+          "npc": "ugo",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "ln-k3a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Tanga\" mean?",
+        "questionFr": "Que veut dire « Tanga » ?",
+        "correctAnswer": "Count, read",
+        "options": [
+          "Count, read",
+          "Nine",
+          "Six",
+          "Seven"
+        ],
+        "correctAnswerFr": "Compte, lis",
+        "optionsFr": [
+          "Compte, lis",
+          "Neuf",
+          "Six",
+          "Sept"
+        ],
+        "explain": "\"Kotanga\" = to count, and to read.",
+        "explainFr": "« Kotanga » = compter, et lire."
+      },
+      {
+        "id": "ln-k3a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Lingala?",
+        "questionFr": "Comment dit-on « Huit » en lingala ?",
+        "correctAnswer": "Mwambe",
+        "options": [
+          "Motoba",
+          "Libwa",
+          "Tanga",
+          "Mwambe"
+        ],
+        "explain": "\"Mwambe\" = eight, and also the palm-nut sauce (moambe).",
+        "explainFr": "« Mwambe » = huit, et aussi la sauce de noix de palme (moambe)."
+      },
+      {
+        "id": "ln-k3a4-q11",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Memela ngai sani mitano.\" Give the right number.",
+        "questionFr": "Esengo demande : « Memela ngai sani mitano. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the family dinner.",
+        "explainFr": "Cinq assiettes pour le dîner.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela ngai sani mitano.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ln-k3a4-q12",
+        "type": "type-answer",
+        "question": "Type \"Six\" in Lingala",
+        "questionFr": "Écris « Six » en lingala",
+        "correctAnswer": "Motoba",
+        "explain": "\"Motoba\" = Six.",
+        "explainFr": "« Motoba » = Six."
+      },
+      {
+        "id": "ln-k3a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten\" in Lingala?",
+        "questionFr": "Comment dit-on « Dix » en lingala ?",
+        "correctAnswer": "Zomi",
+        "options": [
+          "Mwambe",
+          "Zomi",
+          "Motoba",
+          "Libwa"
+        ],
+        "explain": "\"Zomi\" = Ten.",
+        "explainFr": "« Zomi » = Dix."
+      },
+      {
+        "id": "ln-k3a4-q14",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe asks: \"Pesa ngai pilipili motoba.\" Give the right number.",
+        "questionFr": "Koko Ndombe demande : « Pesa ngai pilipili motoba. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "\"Motoba\" = six.",
+        "explainFr": "« Motoba » = six.",
+        "act": {
+          "scene": "food",
+          "line": "Pesa ngai pilipili motoba.",
+          "npc": "elder",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "ln-k3a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven\" in Lingala?",
+        "questionFr": "Comment dit-on « Sept » en lingala ?",
+        "correctAnswer": "Nsambo",
+        "options": [
+          "Mwambe",
+          "Libwa",
+          "Motoba",
+          "Nsambo"
+        ],
+        "explain": "\"Nsambo\" = Seven.",
+        "explainFr": "« Nsambo » = Sept."
+      },
+      {
+        "id": "ln-k3a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Lingala?",
+        "questionFr": "Comment dit-on « Neuf » en lingala ?",
+        "correctAnswer": "Libwa",
+        "options": [
+          "Motoba",
+          "Mwambe",
+          "Nsambo",
+          "Libwa"
+        ],
+        "explain": "\"Libwa\" = Nine.",
+        "explainFr": "« Libwa » = Neuf."
+      },
+      {
+        "id": "ln-k3a4-q17",
+        "type": "multiple-choice",
+        "question": "Kiese asks: \"Makemba nsambo, mwana na ngai!\" Give the right number.",
+        "questionFr": "Kiese demande : « Makemba nsambo, mwana na ngai! » Donne le bon nombre.",
+        "correctAnswer": "7",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "explain": "\"Nsambo\" = seven.",
+        "explainFr": "« Nsambo » = sept.",
+        "act": {
+          "scene": "food",
+          "line": "Makemba nsambo, mwana na ngai!",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ln-k3a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count, read\" in Lingala?",
+        "questionFr": "Comment dit-on « Compte, lis » en lingala ?",
+        "correctAnswer": "Tanga",
+        "options": [
+          "Tanga",
+          "Mwambe",
+          "Libwa",
+          "Motoba"
+        ],
+        "explain": "\"Kotanga\" = to count, and to read.",
+        "explainFr": "« Kotanga » = compter, et lire."
+      },
+      {
+        "id": "ln-k3a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six\" in Lingala?",
+        "questionFr": "Comment dit-on « Six » en lingala ?",
+        "correctAnswer": "Motoba",
+        "options": [
+          "Tanga",
+          "Zomi",
+          "Motoba",
+          "Nsambo"
+        ],
+        "explain": "\"Motoba\" = Six.",
+        "explainFr": "« Motoba » = Six."
+      },
+      {
+        "id": "ln-k3a4-q20",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Pilipili zomi, palado.\" Give the right number.",
+        "questionFr": "Esengo demande : « Pilipili zomi, palado. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Zomi\" = ten. You can count to ten!",
+        "explainFr": "« Zomi » = dix. Tu sais compter jusqu'à dix !",
+        "act": {
+          "scene": "food",
+          "line": "Pilipili zomi, palado.",
+          "npc": "woman",
+          "count": "pepper"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k3a-5",
+    "stageId": "lingala-stage-3",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the school chest",
+    "titleFr": "Révision : le coffre de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Lingala?",
+        "questionFr": "Comment dit-on « Huit » en lingala ?",
+        "correctAnswer": "Mwambe",
+        "options": [
+          "Motoba",
+          "Libwa",
+          "Tanga",
+          "Mwambe"
+        ],
+        "explain": "\"Mwambe\" = eight, and also the palm-nut sauce (moambe).",
+        "explainFr": "« Mwambe » = huit, et aussi la sauce de noix de palme (moambe)."
+      },
+      {
+        "id": "ln-k3a5-q2",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Mbote, Tata molakisi",
+        "options": [
+          "Mbote, Tata molakisi",
+          "Kende malamu",
+          "Tikala malamu",
+          "Te"
+        ],
+        "explain": "\"Tata molakisi\" = sir teacher, \"Mama molakisi\" = madam teacher. The class says it together.",
+        "explainFr": "« Tata molakisi » = monsieur, « Mama molakisi » = madame. Toute la classe le dit."
+      },
+      {
+        "id": "ln-k3a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Molakisi\" mean?",
+        "questionFr": "Que veut dire « Molakisi » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Chalk",
+          "Teacher",
+          "Board",
+          "Class, classroom"
+        ],
+        "correctAnswerFr": "Enseignant(e)",
+        "optionsFr": [
+          "Craie",
+          "Enseignant(e)",
+          "Tableau",
+          "Classe"
+        ],
+        "explain": "\"Molakisi\" = teacher: from kolakisa = to show, to teach.",
+        "explainFr": "« Molakisi » = enseignant : de kolakisa = montrer, enseigner."
+      },
+      {
+        "id": "ln-k3a5-q4",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Palado, pesa ngai masangu.\"",
+        "questionFr": "Fais ce que demande Esengo : « Palado, pesa ngai masangu. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Pesa ngai masangu\" = give me corn.",
+        "explainFr": "« Pesa ngai masangu » = donne-moi du maïs.",
+        "act": {
+          "scene": "food",
+          "line": "Palado, pesa ngai masangu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k3a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Lingala?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en lingala ?",
+        "correctAnswer": "Ntalo boni?",
+        "options": [
+          "Mbongo",
+          "Ntalo boni?",
+          "Bilei",
+          "Wenze"
+        ],
+        "explain": "\"Ntalo\" = price, \"boni\" = how much.",
+        "explainFr": "« Ntalo » = prix, « boni » = combien."
+      },
+      {
+        "id": "ln-k3a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten\" in Lingala?",
+        "questionFr": "Comment dit-on « Dix » en lingala ?",
+        "correctAnswer": "Zomi",
+        "options": [
+          "Mwambe",
+          "Zomi",
+          "Motoba",
+          "Libwa"
+        ],
+        "explain": "\"Zomi\" = Ten.",
+        "explainFr": "« Zomi » = Dix."
+      },
+      {
+        "id": "ln-k3a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tanga\" mean?",
+        "questionFr": "Que veut dire « Tanga » ?",
+        "correctAnswer": "Count, read",
+        "options": [
+          "Count, read",
+          "Nine",
+          "Six",
+          "Seven"
+        ],
+        "correctAnswerFr": "Compte, lis",
+        "optionsFr": [
+          "Compte, lis",
+          "Neuf",
+          "Six",
+          "Sept"
+        ],
+        "explain": "\"Kotanga\" = to count, and to read.",
+        "explainFr": "« Kotanga » = compter, et lire."
+      },
+      {
+        "id": "ln-k3a5-q8",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Memela ngai sani mitano.\" Give the right number.",
+        "questionFr": "Esengo demande : « Memela ngai sani mitano. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the family dinner.",
+        "explainFr": "Cinq assiettes pour le dîner.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela ngai sani mitano.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ln-k3a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Lingala?",
+        "questionFr": "Comment dit-on « Neuf » en lingala ?",
+        "correctAnswer": "Libwa",
+        "options": [
+          "Motoba",
+          "Mwambe",
+          "Nsambo",
+          "Libwa"
+        ],
+        "explain": "\"Libwa\" = Nine.",
+        "explainFr": "« Libwa » = Neuf."
+      },
+      {
+        "id": "ln-k3a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Tablo\" mean?",
+        "questionFr": "Que veut dire « Tablo » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Bag",
+          "Teacher",
+          "Board",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Sac",
+          "Enseignant(e)",
+          "Tableau",
+          "Craie"
+        ],
+        "explain": "\"Tablo\" = Board.",
+        "explainFr": "« Tablo » = Tableau."
+      },
+      {
+        "id": "ln-k3a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Mbongo\" mean?",
+        "questionFr": "Que veut dire « Mbongo » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "How much is it?",
+          "Money",
+          "Corn, maize",
+          "Food"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Combien ça coûte ?",
+          "Argent",
+          "Maïs",
+          "Nourriture"
+        ],
+        "explain": "\"Mbongo\" = Money.",
+        "explainFr": "« Mbongo » = Argent."
+      },
+      {
+        "id": "ln-k3a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Mungwa\" mean?",
+        "questionFr": "Que veut dire « Mungwa » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "The food is cooked",
+          "Salt",
+          "Plate",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Sel",
+          "Assiette",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Mungwa\" = Salt.",
+        "explainFr": "« Mungwa » = Sel."
+      },
+      {
+        "id": "ln-k3a5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Bilei ebeli. Memela yango.\"",
+        "questionFr": "Fais ce que demande Esengo : « Bilei ebeli. Memela yango. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Bilei ebeli\" = the food is cooked; \"memela yango\" = bring it.",
+        "explainFr": "« Bilei ebeli » = le repas est cuit ; « memela yango » = apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bilei ebeli. Memela yango.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k3a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Wenze\" mean?",
+        "questionFr": "Que veut dire « Wenze » ?",
+        "correctAnswer": "Small market, stall",
+        "options": [
+          "Corn, maize",
+          "Small market, stall",
+          "How much is it?",
+          "Money"
+        ],
+        "correctAnswerFr": "Petit marché, étal",
+        "optionsFr": [
+          "Maïs",
+          "Petit marché, étal",
+          "Combien ça coûte ?",
+          "Argent"
+        ],
+        "explain": "\"Wenze\" = Small market, stall.",
+        "explainFr": "« Wenze » = Petit marché, étal."
+      },
+      {
+        "id": "ln-k3a5-q15",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Pangusa tablo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Pangusa tablo. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Pangusa\" = wipe. Fetch the duster from the table.",
+        "explainFr": "« Pangusa » = efface. Va chercher la brosse.",
+        "act": {
+          "scene": "school",
+          "line": "Pangusa tablo."
+        }
+      },
+      {
+        "id": "ln-k3a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Lingala?",
+        "questionFr": "Comment dit-on « Feu » en lingala ?",
+        "correctAnswer": "Moto",
+        "options": [
+          "Nkoni",
+          "Moto",
+          "Sani",
+          "Mungwa"
+        ],
+        "explain": "\"Moto\" = fire; the same letters also mean person and head.",
+        "explainFr": "« Moto » = feu ; les mêmes lettres veulent aussi dire personne et tête."
+      },
+      {
+        "id": "ln-k3a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Lingala?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en lingala ?",
+        "correctAnswer": "Nkoni",
+        "options": [
+          "Moto",
+          "Nkoni",
+          "Kuku",
+          "Sani"
+        ],
+        "explain": "\"Nkoni\" = Firewood.",
+        "explainFr": "« Nkoni » = Bois de chauffe."
+      },
+      {
+        "id": "ln-k3a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Sani\" mean?",
+        "questionFr": "Que veut dire « Sani » ?",
+        "correctAnswer": "Plate",
+        "options": [
+          "Plate",
+          "Come and eat",
+          "The food is cooked",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Assiette",
+          "Viens manger",
+          "Le repas est cuit",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Sani\" = Plate.",
+        "explainFr": "« Sani » = Assiette."
+      },
+      {
+        "id": "ln-k3a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Ntalo boni?\" mean?",
+        "questionFr": "Que veut dire « Ntalo boni? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "How much is it?",
+          "Pepper",
+          "Food",
+          "Plantain"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Combien ça coûte ?",
+          "Piment",
+          "Nourriture",
+          "Banane plantain"
+        ],
+        "explain": "\"Ntalo\" = price, \"boni\" = how much.",
+        "explainFr": "« Ntalo » = prix, « boni » = combien."
+      },
+      {
+        "id": "ln-k3a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Kelasi\" mean?",
+        "questionFr": "Que veut dire « Kelasi » ?",
+        "correctAnswer": "Class, classroom",
+        "options": [
+          "Student",
+          "Board",
+          "Class, classroom",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Classe",
+        "optionsFr": [
+          "Élève",
+          "Tableau",
+          "Classe",
+          "Craie"
+        ],
+        "explain": "\"Kelasi\" = Class, classroom.",
+        "explainFr": "« Kelasi » = Classe."
+      }
+    ]
+  },
+  {
+    "id": "ln-k3a-6",
+    "stageId": "lingala-stage-3",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "School, stall and home: a full day",
+    "titleFr": "L'école, l'étal et la maison : une journée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3a6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Botelema! Mbote!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Botelema! Mbote! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Morning at school: stand up for the teacher.",
+        "explainFr": "Le matin à l'école : lève-toi pour l'enseignant.",
+        "act": {
+          "scene": "school",
+          "line": "Botelema! Mbote!"
+        }
+      },
+      {
+        "id": "ln-k3a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kreyo\" mean?",
+        "questionFr": "Que veut dire « Kreyo » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Bag",
+          "Book",
+          "Chalk",
+          "Student"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Sac",
+          "Livre",
+          "Craie",
+          "Élève"
+        ],
+        "explain": "\"Kreyo\" = Chalk.",
+        "explainFr": "« Kreyo » = Craie."
+      },
+      {
+        "id": "ln-k3a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bilei\" mean?",
+        "questionFr": "Que veut dire « Bilei » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Corn, maize",
+          "Small market, stall",
+          "Money",
+          "Food"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Maïs",
+          "Petit marché, étal",
+          "Argent",
+          "Nourriture"
+        ],
+        "explain": "\"Bilei\" = Food.",
+        "explainFr": "« Bilei » = Nourriture."
+      },
+      {
+        "id": "ln-k3a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fungola buku na yo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fungola buku na yo. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book.",
+        "explainFr": "Ouvre ton livre.",
+        "act": {
+          "scene": "school",
+          "line": "Fungola buku na yo."
+        }
+      },
+      {
+        "id": "ln-k3a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Motoba\" mean?",
+        "questionFr": "Que veut dire « Motoba » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Count, read",
+          "Nine",
+          "Eight",
+          "Six"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Compte, lis",
+          "Neuf",
+          "Huit",
+          "Six"
+        ],
+        "explain": "\"Motoba\" = Six.",
+        "explainFr": "« Motoba » = Six."
+      },
+      {
+        "id": "ln-k3a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count, read\" in Lingala?",
+        "questionFr": "Comment dit-on « Compte, lis » en lingala ?",
+        "correctAnswer": "Tanga",
+        "options": [
+          "Tanga",
+          "Mwambe",
+          "Libwa",
+          "Motoba"
+        ],
+        "explain": "\"Kotanga\" = to count, and to read.",
+        "explainFr": "« Kotanga » = compter, et lire."
+      },
+      {
+        "id": "ln-k3a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Pesa ngai masangu.\"",
+        "questionFr": "Fais ce que demande Kiese : « Pesa ngai masangu. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "After school, at Esengo's stall.",
+        "explainFr": "Après l'école, à l'étal d'Esengo.",
+        "act": {
+          "scene": "food",
+          "line": "Pesa ngai masangu.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k3a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mwambe\" mean?",
+        "questionFr": "Que veut dire « Mwambe » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Seven",
+          "Eight",
+          "Nine",
+          "Ten"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Sept",
+          "Huit",
+          "Neuf",
+          "Dix"
+        ],
+        "explain": "\"Mwambe\" = eight, and also the palm-nut sauce (moambe).",
+        "explainFr": "« Mwambe » = huit, et aussi la sauce de noix de palme (moambe)."
+      },
+      {
+        "id": "ln-k3a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Lingala?",
+        "questionFr": "Comment dit-on « Élève » en lingala ?",
+        "correctAnswer": "Moyekoli",
+        "options": [
+          "Kelasi",
+          "Moyekoli",
+          "Molakisi",
+          "Buku"
+        ],
+        "explain": "\"Moyekoli\" = student: from koyekola = to learn.",
+        "explainFr": "« Moyekoli » = élève : de koyekola = apprendre."
+      },
+      {
+        "id": "ln-k3a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Zwa mbongo.\"",
+        "questionFr": "Fais ce que demande Kiese : « Zwa mbongo. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Zwa mbongo.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ln-k3a6-q11",
+        "type": "type-answer",
+        "question": "Type \"Six\" in Lingala",
+        "questionFr": "Écris « Six » en lingala",
+        "correctAnswer": "Motoba",
+        "explain": "\"Motoba\" = Six.",
+        "explainFr": "« Motoba » = Six."
+      },
+      {
+        "id": "ln-k3a6-q12",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe asks: \"Pesa ngai makemba misato.\" Give the right number.",
+        "questionFr": "Koko Ndombe demande : « Pesa ngai makemba misato. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three plantains.",
+        "explainFr": "Trois plantains.",
+        "act": {
+          "scene": "food",
+          "line": "Pesa ngai makemba misato.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ln-k3a6-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate\" in Lingala?",
+        "questionFr": "Comment dit-on « Assiette » en lingala ?",
+        "correctAnswer": "Sani",
+        "options": [
+          "Yaka kolia",
+          "Sani",
+          "Nkoni",
+          "Kuku"
+        ],
+        "explain": "\"Sani\" = Plate.",
+        "explainFr": "« Sani » = Assiette."
+      },
+      {
+        "id": "ln-k3a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Libwa\" mean?",
+        "questionFr": "Que veut dire « Libwa » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Eight",
+          "Nine",
+          "Count, read",
+          "Seven"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Huit",
+          "Neuf",
+          "Compte, lis",
+          "Sept"
+        ],
+        "explain": "\"Libwa\" = Nine.",
+        "explainFr": "« Libwa » = Neuf."
+      },
+      {
+        "id": "ln-k3a6-q15",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Memela ngai nkoni.\"",
+        "questionFr": "Fais ce que demande Esengo : « Memela ngai nkoni. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Home: Mama needs firewood.",
+        "explainFr": "À la maison : Maman a besoin de bois.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela ngai nkoni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k3a6-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Mungwa\" mean?",
+        "questionFr": "Que veut dire « Mungwa » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "The food is cooked",
+          "Salt",
+          "Plate",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Sel",
+          "Assiette",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Mungwa\" = Salt.",
+        "explainFr": "« Mungwa » = Sel."
+      },
+      {
+        "id": "ln-k3a6-q17",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Tozali bato minei. Memela sani minei.\" Give the right number.",
+        "questionFr": "Esengo demande : « Tozali bato minei. Memela sani minei. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Tozali bato minei\" = we are four people.",
+        "explainFr": "« Tozali bato minei » = nous sommes quatre.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tozali bato minei. Memela sani minei.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ln-k3a6-q18",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Mbote, Tata molakisi",
+        "options": [
+          "Mbote, Tata molakisi",
+          "Kende malamu",
+          "Tikala malamu",
+          "Te"
+        ],
+        "explain": "\"Tata molakisi\" = sir teacher, \"Mama molakisi\" = madam teacher. The class says it together.",
+        "explainFr": "« Tata molakisi » = monsieur, « Mama molakisi » = madame. Toute la classe le dit."
+      },
+      {
+        "id": "ln-k3a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, maize\" in Lingala?",
+        "questionFr": "Comment dit-on « Maïs » en lingala ?",
+        "correctAnswer": "Masangu",
+        "options": [
+          "Pilipili",
+          "Mbongo",
+          "Masangu",
+          "Wenze"
+        ],
+        "explain": "\"Masangu\" = maize: roasted corn is a Kinshasa street snack.",
+        "explainFr": "« Masangu » = maïs : grillé, c'est un en-cas de Kinshasa."
+      },
+      {
+        "id": "ln-k3a6-q20",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Yaka kolia! Zwa, fanda.\"",
+        "questionFr": "Fais ce que demande Esengo : « Yaka kolia! Zwa, fanda. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner: come and eat!",
+        "explainFr": "Le dîner : viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Yaka kolia! Zwa, fanda.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k3a-7",
+    "stageId": "lingala-stage-3",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The school test",
+    "titleFr": "L'épreuve de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3a7-q1",
+        "type": "multiple-choice",
+        "question": "The school test. The teacher: \"Tanga banda moko tii zomi.\" What must you do?",
+        "questionFr": "L'épreuve de l'école. L'enseignant : « Tanga banda moko tii zomi. » Que dois-tu faire ?",
+        "correctAnswer": "Count from one to ten",
+        "options": [
+          "Count from one to ten",
+          "Write your name",
+          "Go home",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Compter de un à dix",
+        "optionsFr": [
+          "Compter de un à dix",
+          "Écrire ton nom",
+          "Rentrer",
+          "T'asseoir"
+        ],
+        "explain": "\"Tanga\" = count, \"banda ... tii\" = from ... to.",
+        "explainFr": "« Tanga » = compte, « banda ... tii » = de ... à.",
+        "talk": {
+          "who": "elder",
+          "line": "Tanga banda moko tii zomi.",
+          "reply": "Malamu!"
+        }
+      },
+      {
+        "id": "ln-k3a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"The food is cooked\" in Lingala?",
+        "questionFr": "Comment dit-on « Le repas est cuit » en lingala ?",
+        "correctAnswer": "Bilei ebeli",
+        "options": [
+          "Moto",
+          "Bilei ebeli",
+          "Kuku",
+          "Yaka kolia"
+        ],
+        "explain": "\"Ebeli\" = it is cooked, ripe.",
+        "explainFr": "« Ebeli » = c'est cuit, mûr."
+      },
+      {
+        "id": "ln-k3a7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Tablo\" mean?",
+        "questionFr": "Que veut dire « Tablo » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Bag",
+          "Teacher",
+          "Board",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Sac",
+          "Enseignant(e)",
+          "Tableau",
+          "Craie"
+        ],
+        "explain": "\"Tablo\" = Board.",
+        "explainFr": "« Tablo » = Tableau."
+      },
+      {
+        "id": "ln-k3a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Ntalo boni?\" mean?",
+        "questionFr": "Que veut dire « Ntalo boni? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "How much is it?",
+          "Pepper",
+          "Food",
+          "Plantain"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Combien ça coûte ?",
+          "Piment",
+          "Nourriture",
+          "Banane plantain"
+        ],
+        "explain": "\"Ntalo\" = price, \"boni\" = how much.",
+        "explainFr": "« Ntalo » = prix, « boni » = combien."
+      },
+      {
+        "id": "ln-k3a7-m4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fungola buku na yo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fungola buku na yo. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book.",
+        "explainFr": "Ouvre ton livre.",
+        "act": {
+          "scene": "school",
+          "line": "Fungola buku na yo."
+        }
+      },
+      {
+        "id": "ln-k3a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Libwa\" mean?",
+        "questionFr": "Que veut dire « Libwa » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Eight",
+          "Nine",
+          "Count, read",
+          "Seven"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Huit",
+          "Neuf",
+          "Compte, lis",
+          "Sept"
+        ],
+        "explain": "\"Libwa\" = Nine.",
+        "explainFr": "« Libwa » = Neuf."
+      },
+      {
+        "id": "ln-k3a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Lingala?",
+        "questionFr": "Comment dit-on « Élève » en lingala ?",
+        "correctAnswer": "Moyekoli",
+        "options": [
+          "Kelasi",
+          "Moyekoli",
+          "Molakisi",
+          "Buku"
+        ],
+        "explain": "\"Moyekoli\" = student: from koyekola = to learn.",
+        "explainFr": "« Moyekoli » = élève : de koyekola = apprendre."
+      },
+      {
+        "id": "ln-k3a7-m7",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Botelema! Mbote!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Botelema! Mbote! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Morning at school: stand up for the teacher.",
+        "explainFr": "Le matin à l'école : lève-toi pour l'enseignant.",
+        "act": {
+          "scene": "school",
+          "line": "Botelema! Mbote!"
+        }
+      },
+      {
+        "id": "ln-k3a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Sani\" mean?",
+        "questionFr": "Que veut dire « Sani » ?",
+        "correctAnswer": "Plate",
+        "options": [
+          "Plate",
+          "Come and eat",
+          "The food is cooked",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Assiette",
+          "Viens manger",
+          "Le repas est cuit",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Sani\" = Plate.",
+        "explainFr": "« Sani » = Assiette."
+      },
+      {
+        "id": "ln-k3a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Lingala?",
+        "questionFr": "Comment dit-on « Cuisine » en lingala ?",
+        "correctAnswer": "Kuku",
+        "options": [
+          "Yaka kolia",
+          "Moto",
+          "Kuku",
+          "Mungwa"
+        ],
+        "explain": "\"Kuku\" = kitchen (from French cuisine).",
+        "explainFr": "« Kuku » = cuisine (du français)."
+      },
+      {
+        "id": "ln-k3a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Lingala?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en lingala ?",
+        "correctAnswer": "Nkoni",
+        "options": [
+          "Moto",
+          "Nkoni",
+          "Kuku",
+          "Sani"
+        ],
+        "explain": "\"Nkoni\" = Firewood.",
+        "explainFr": "« Nkoni » = Bois de chauffe."
+      },
+      {
+        "id": "ln-k3a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board\" in Lingala?",
+        "questionFr": "Comment dit-on « Tableau » en lingala ?",
+        "correctAnswer": "Tablo",
+        "options": [
+          "Kelasi",
+          "Moyekoli",
+          "Tablo",
+          "Molakisi"
+        ],
+        "explain": "\"Tablo\" = Board.",
+        "explainFr": "« Tablo » = Tableau."
+      },
+      {
+        "id": "ln-k3a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Lingala?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en lingala ?",
+        "correctAnswer": "Ntalo boni?",
+        "options": [
+          "Mbongo",
+          "Ntalo boni?",
+          "Bilei",
+          "Wenze"
+        ],
+        "explain": "\"Ntalo\" = price, \"boni\" = how much.",
+        "explainFr": "« Ntalo » = prix, « boni » = combien."
+      },
+      {
+        "id": "ln-k3a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count, read\" in Lingala?",
+        "questionFr": "Comment dit-on « Compte, lis » en lingala ?",
+        "correctAnswer": "Tanga",
+        "options": [
+          "Tanga",
+          "Mwambe",
+          "Libwa",
+          "Motoba"
+        ],
+        "explain": "\"Kotanga\" = to count, and to read.",
+        "explainFr": "« Kotanga » = compter, et lire."
+      },
+      {
+        "id": "ln-k3a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten\" in Lingala?",
+        "questionFr": "Comment dit-on « Dix » en lingala ?",
+        "correctAnswer": "Zomi",
+        "options": [
+          "Mwambe",
+          "Zomi",
+          "Motoba",
+          "Libwa"
+        ],
+        "explain": "\"Zomi\" = Ten.",
+        "explainFr": "« Zomi » = Dix."
+      },
+      {
+        "id": "ln-k3a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, maize\" in Lingala?",
+        "questionFr": "Comment dit-on « Maïs » en lingala ?",
+        "correctAnswer": "Masangu",
+        "options": [
+          "Pilipili",
+          "Mbongo",
+          "Masangu",
+          "Wenze"
+        ],
+        "explain": "\"Masangu\" = maize: roasted corn is a Kinshasa street snack.",
+        "explainFr": "« Masangu » = maïs : grillé, c'est un en-cas de Kinshasa."
+      },
+      {
+        "id": "ln-k3a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Molakisi\" mean?",
+        "questionFr": "Que veut dire « Molakisi » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Chalk",
+          "Teacher",
+          "Board",
+          "Class, classroom"
+        ],
+        "correctAnswerFr": "Enseignant(e)",
+        "optionsFr": [
+          "Craie",
+          "Enseignant(e)",
+          "Tableau",
+          "Classe"
+        ],
+        "explain": "\"Molakisi\" = teacher: from kolakisa = to show, to teach.",
+        "explainFr": "« Molakisi » = enseignant : de kolakisa = montrer, enseigner."
+      },
+      {
+        "id": "ln-k3a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Lingala?",
+        "questionFr": "Comment dit-on « Nourriture » en lingala ?",
+        "correctAnswer": "Bilei",
+        "options": [
+          "Bilei",
+          "Pilipili",
+          "Masangu",
+          "Likemba"
+        ],
+        "explain": "\"Bilei\" = Food.",
+        "explainFr": "« Bilei » = Nourriture."
+      },
+      {
+        "id": "ln-k3a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six\" in Lingala?",
+        "questionFr": "Comment dit-on « Six » en lingala ?",
+        "correctAnswer": "Motoba",
+        "options": [
+          "Tanga",
+          "Zomi",
+          "Motoba",
+          "Nsambo"
+        ],
+        "explain": "\"Motoba\" = Six.",
+        "explainFr": "« Motoba » = Six."
+      },
+      {
+        "id": "ln-k3a7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Ozali moyekoli malamu!\" What are you?",
+        "questionFr": "L'enseignant : « Ozali moyekoli malamu ! » Que es-tu ?",
+        "correctAnswer": "A good student",
+        "options": [
+          "A good student",
+          "A late student",
+          "A teacher",
+          "A trader"
+        ],
+        "correctAnswerFr": "Un bon élève",
+        "optionsFr": [
+          "Un bon élève",
+          "Un élève en retard",
+          "Un enseignant",
+          "Un commerçant"
+        ],
+        "explain": "\"Moyekoli malamu\" = a good student: your title for this stage!",
+        "explainFr": "« Moyekoli malamu » = un bon élève : ton titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Ozali moyekoli malamu!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k3b-1",
+    "stageId": "lingala-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kotanga, kokoma: read and write",
+    "titleFr": "Kotanga, kokoma : lire et écrire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3b1-q1",
+        "type": "multiple-choice",
+        "question": "The teacher says \"Tanga buku.\" What must you do?",
+        "questionFr": "L'enseignant dit « Tanga buku. » Que dois-tu faire ?",
+        "correctAnswer": "Read the book",
+        "options": [
+          "Read the book",
+          "Close the book",
+          "Write a letter",
+          "Go home"
+        ],
+        "correctAnswerFr": "Lire le livre",
+        "optionsFr": [
+          "Lire le livre",
+          "Fermer le livre",
+          "Écrire une lettre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "ln-k3b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kotanga\" mean?",
+        "questionFr": "Que veut dire « Kotanga » ?",
+        "correctAnswer": "To read, to count",
+        "options": [
+          "To learn",
+          "To write",
+          "To read, to count",
+          "Letter, paper, document"
+        ],
+        "correctAnswerFr": "Lire, compter",
+        "optionsFr": [
+          "Apprendre",
+          "Écrire",
+          "Lire, compter",
+          "Lettre, papier"
+        ],
+        "explain": "\"Kotanga\" = To read, to count.",
+        "explainFr": "« Kotanga » = Lire, compter."
+      },
+      {
+        "id": "ln-k3b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kokoma\" mean?",
+        "questionFr": "Que veut dire « Kokoma » ?",
+        "correctAnswer": "To write",
+        "options": [
+          "Lesson",
+          "Letter, paper, document",
+          "To write",
+          "To learn"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Leçon",
+          "Lettre, papier",
+          "Écrire",
+          "Apprendre"
+        ],
+        "explain": "\"Kokoma\" = To write.",
+        "explainFr": "« Kokoma » = Écrire."
+      },
+      {
+        "id": "ln-k3b1-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fungola buku na yo, tanga.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fungola buku na yo, tanga. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book and read.",
+        "explainFr": "Ouvre ton livre et lis.",
+        "act": {
+          "scene": "school",
+          "line": "Fungola buku na yo, tanga."
+        }
+      },
+      {
+        "id": "ln-k3b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Koyekola\" mean?",
+        "questionFr": "Que veut dire « Koyekola » ?",
+        "correctAnswer": "To learn",
+        "options": [
+          "To write",
+          "Pencil",
+          "To learn",
+          "To read, to count"
+        ],
+        "correctAnswerFr": "Apprendre",
+        "optionsFr": [
+          "Écrire",
+          "Crayon",
+          "Apprendre",
+          "Lire, compter"
+        ],
+        "explain": "\"Koyekola\" = To learn.",
+        "explainFr": "« Koyekola » = Apprendre."
+      },
+      {
+        "id": "ln-k3b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mokanda\" mean?",
+        "questionFr": "Que veut dire « Mokanda » ?",
+        "correctAnswer": "Letter, paper, document",
+        "options": [
+          "To read, to count",
+          "Letter, paper, document",
+          "Pencil",
+          "Lesson"
+        ],
+        "correctAnswerFr": "Lettre, papier",
+        "optionsFr": [
+          "Lire, compter",
+          "Lettre, papier",
+          "Crayon",
+          "Leçon"
+        ],
+        "explain": "\"Mokanda\" = Letter, paper, document.",
+        "explainFr": "« Mokanda » = Lettre, papier."
+      },
+      {
+        "id": "ln-k3b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Krayo\" mean?",
+        "questionFr": "Que veut dire « Krayo » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "To read, to count",
+          "Letter, paper, document",
+          "Pencil",
+          "Lesson"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Lire, compter",
+          "Lettre, papier",
+          "Crayon",
+          "Leçon"
+        ],
+        "explain": "\"Krayo\" = Pencil.",
+        "explainFr": "« Krayo » = Crayon."
+      },
+      {
+        "id": "ln-k3b1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Koma kombo na yo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Koma kombo na yo. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Koma kombo na yo\" = write your name.",
+        "explainFr": "« Koma kombo na yo » = écris ton nom.",
+        "act": {
+          "scene": "school",
+          "line": "Koma kombo na yo.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "ln-k3b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Liteya\" mean?",
+        "questionFr": "Que veut dire « Liteya » ?",
+        "correctAnswer": "Lesson",
+        "options": [
+          "Pencil",
+          "Lesson",
+          "To learn",
+          "To read, to count"
+        ],
+        "correctAnswerFr": "Leçon",
+        "optionsFr": [
+          "Crayon",
+          "Leçon",
+          "Apprendre",
+          "Lire, compter"
+        ],
+        "explain": "\"Liteya\" = Lesson.",
+        "explainFr": "« Liteya » = Leçon."
+      },
+      {
+        "id": "ln-k3b1-q10",
+        "type": "type-answer",
+        "question": "Type \"To learn\" in Lingala",
+        "questionFr": "Écris « Apprendre » en lingala",
+        "correctAnswer": "Koyekola",
+        "explain": "\"Koyekola\" = To learn.",
+        "explainFr": "« Koyekola » = Apprendre."
+      },
+      {
+        "id": "ln-k3b1-q11",
+        "type": "type-answer",
+        "question": "Type \"To read, to count\" in Lingala",
+        "questionFr": "Écris « Lire, compter » en lingala",
+        "correctAnswer": "Kotanga",
+        "explain": "\"Kotanga\" = To read, to count.",
+        "explainFr": "« Kotanga » = Lire, compter."
+      },
+      {
+        "id": "ln-k3b1-q12",
+        "type": "multiple-choice",
+        "question": "Esengo: \"Nazali koyekola Lingala.\" What is she doing?",
+        "questionFr": "Esengo : « Nazali koyekola Lingala. » Que fait-elle ?",
+        "correctAnswer": "Learning Lingala",
+        "options": [
+          "Learning Lingala",
+          "Cooking",
+          "Selling corn",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Elle apprend le lingala",
+        "optionsFr": [
+          "Elle apprend le lingala",
+          "Elle cuisine",
+          "Elle vend du maïs",
+          "Elle dort"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Nazali koyekola Lingala!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ln-k3b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter, paper, document\" in Lingala?",
+        "questionFr": "Comment dit-on « Lettre, papier » en lingala ?",
+        "correctAnswer": "Mokanda",
+        "options": [
+          "Kotanga",
+          "Krayo",
+          "Mokanda",
+          "Kokoma"
+        ],
+        "explain": "\"Mokanda\" = Letter, paper, document.",
+        "explainFr": "« Mokanda » = Lettre, papier."
+      },
+      {
+        "id": "ln-k3b1-q14",
+        "type": "type-answer",
+        "question": "Type \"To write\" in Lingala",
+        "questionFr": "Écris « Écrire » en lingala",
+        "correctAnswer": "Kokoma",
+        "explain": "\"Kokoma\" = To write.",
+        "explainFr": "« Kokoma » = Écrire."
+      },
+      {
+        "id": "ln-k3b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"To learn\" in Lingala?",
+        "questionFr": "Comment dit-on « Apprendre » en lingala ?",
+        "correctAnswer": "Koyekola",
+        "options": [
+          "Koyekola",
+          "Kotanga",
+          "Mokanda",
+          "Kokoma"
+        ],
+        "explain": "\"Koyekola\" = To learn.",
+        "explainFr": "« Koyekola » = Apprendre."
+      },
+      {
+        "id": "ln-k3b1-q16",
+        "type": "multiple-choice",
+        "question": "You need something to write with. What do you ask for?",
+        "questionFr": "Il te faut de quoi écrire. Que demandes-tu ?",
+        "correctAnswer": "Krayo",
+        "options": [
+          "Krayo",
+          "Balo",
+          "Likemba",
+          "Nkoni"
+        ]
+      },
+      {
+        "id": "ln-k3b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lesson\" in Lingala?",
+        "questionFr": "Comment dit-on « Leçon » en lingala ?",
+        "correctAnswer": "Liteya",
+        "options": [
+          "Kokoma",
+          "Liteya",
+          "Kotanga",
+          "Krayo"
+        ],
+        "explain": "\"Liteya\" = Lesson.",
+        "explainFr": "« Liteya » = Leçon."
+      },
+      {
+        "id": "ln-k3b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Lingala?",
+        "questionFr": "Comment dit-on « Crayon » en lingala ?",
+        "correctAnswer": "Krayo",
+        "options": [
+          "Liteya",
+          "Krayo",
+          "Kokoma",
+          "Kotanga"
+        ],
+        "explain": "\"Krayo\" = Pencil.",
+        "explainFr": "« Krayo » = Crayon."
+      },
+      {
+        "id": "ln-k3b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"To read, to count\" in Lingala?",
+        "questionFr": "Comment dit-on « Lire, compter » en lingala ?",
+        "correctAnswer": "Kotanga",
+        "options": [
+          "Mokanda",
+          "Kotanga",
+          "Koyekola",
+          "Krayo"
+        ],
+        "explain": "\"Kotanga\" = To read, to count.",
+        "explainFr": "« Kotanga » = Lire, compter."
+      },
+      {
+        "id": "ln-k3b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"To write\" in Lingala?",
+        "questionFr": "Comment dit-on « Écrire » en lingala ?",
+        "correctAnswer": "Kokoma",
+        "options": [
+          "Krayo",
+          "Kokoma",
+          "Kotanga",
+          "Koyekola"
+        ],
+        "explain": "\"Kokoma\" = To write.",
+        "explainFr": "« Kokoma » = Écrire."
+      }
+    ]
+  },
+  {
+    "id": "ln-k3b-2",
+    "stageId": "lingala-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Boyoka! Bokanga minoko! Class commands",
+    "titleFr": "Boyoka ! Bokanga minoko ! Les ordres de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3b2-q1",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"Bokanga minoko!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « Bokanga minoko ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "ln-k3b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Boyoka\" mean?",
+        "questionFr": "Que veut dire « Boyoka » ?",
+        "correctAnswer": "Listen (all of you)",
+        "options": [
+          "Sit down (all of you)",
+          "Be quiet (all of you)",
+          "Listen (all of you)",
+          "Well done (you)"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Taisez-vous",
+          "Écoutez",
+          "Bravo (toi)"
+        ],
+        "explain": "\"Bo-\" = all of you: Boyoka = listen, everyone.",
+        "explainFr": "« Bo- » = vous tous : Boyoka = écoutez."
+      },
+      {
+        "id": "ln-k3b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bokanga minoko\" mean?",
+        "questionFr": "Que veut dire « Bokanga minoko » ?",
+        "correctAnswer": "Be quiet (all of you)",
+        "options": [
+          "Well done, all",
+          "Stand up (all of you)",
+          "Be quiet (all of you)",
+          "Well done (you)"
+        ],
+        "correctAnswerFr": "Taisez-vous",
+        "optionsFr": [
+          "Bravo à tous",
+          "Levez-vous",
+          "Taisez-vous",
+          "Bravo (toi)"
+        ],
+        "explain": "\"Bokanga minoko\" = close your mouths.",
+        "explainFr": "« Bokanga minoko » = fermez vos bouches."
+      },
+      {
+        "id": "ln-k3b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Botelema\" mean?",
+        "questionFr": "Que veut dire « Botelema » ?",
+        "correctAnswer": "Stand up (all of you)",
+        "options": [
+          "Well done (you)",
+          "Well done, all",
+          "Stand up (all of you)",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Levez-vous",
+        "optionsFr": [
+          "Bravo (toi)",
+          "Bravo à tous",
+          "Levez-vous",
+          "Écoutez"
+        ],
+        "explain": "\"Botelema\" = Stand up (all of you).",
+        "explainFr": "« Botelema » = Levez-vous."
+      },
+      {
+        "id": "ln-k3b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Botelema!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Botelema! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Stand up, everyone.",
+        "explainFr": "Levez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Botelema!"
+        }
+      },
+      {
+        "id": "ln-k3b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bofanda\" mean?",
+        "questionFr": "Que veut dire « Bofanda » ?",
+        "correctAnswer": "Sit down (all of you)",
+        "options": [
+          "Stand up (all of you)",
+          "Sit down (all of you)",
+          "Well done (you)",
+          "Be quiet (all of you)"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "Levez-vous",
+          "Asseyez-vous",
+          "Bravo (toi)",
+          "Taisez-vous"
+        ],
+        "explain": "\"Bofanda\" = Sit down (all of you).",
+        "explainFr": "« Bofanda » = Asseyez-vous."
+      },
+      {
+        "id": "ln-k3b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bosali malamu\" mean?",
+        "questionFr": "Que veut dire « Bosali malamu » ?",
+        "correctAnswer": "Well done, all",
+        "options": [
+          "Stand up (all of you)",
+          "Well done (you)",
+          "Sit down (all of you)",
+          "Well done, all"
+        ],
+        "correctAnswerFr": "Bravo à tous",
+        "optionsFr": [
+          "Levez-vous",
+          "Bravo (toi)",
+          "Asseyez-vous",
+          "Bravo à tous"
+        ],
+        "explain": "\"Bosali malamu\" = you (all) did well.",
+        "explainFr": "« Bosali malamu » = vous avez bien fait."
+      },
+      {
+        "id": "ln-k3b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Osali malamu\" mean?",
+        "questionFr": "Que veut dire « Osali malamu » ?",
+        "correctAnswer": "Well done (you)",
+        "options": [
+          "Stand up (all of you)",
+          "Well done (you)",
+          "Be quiet (all of you)",
+          "Sit down (all of you)"
+        ],
+        "correctAnswerFr": "Bravo (toi)",
+        "optionsFr": [
+          "Levez-vous",
+          "Bravo (toi)",
+          "Taisez-vous",
+          "Asseyez-vous"
+        ],
+        "explain": "\"Osali malamu\" = Well done (you).",
+        "explainFr": "« Osali malamu » = Bravo (toi)."
+      },
+      {
+        "id": "ln-k3b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bofanda.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bofanda. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Sit down, everyone.",
+        "explainFr": "Asseyez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Bofanda.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "ln-k3b2-q10",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Lingala",
+        "questionFr": "Écris « Écoutez » en lingala",
+        "correctAnswer": "Boyoka",
+        "explain": "\"Bo-\" = all of you: Boyoka = listen, everyone.",
+        "explainFr": "« Bo- » = vous tous : Boyoka = écoutez."
+      },
+      {
+        "id": "ln-k3b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up (all of you)\" in Lingala?",
+        "questionFr": "Comment dit-on « Levez-vous » en lingala ?",
+        "correctAnswer": "Botelema",
+        "options": [
+          "Boyoka",
+          "Bosali malamu",
+          "Bofanda",
+          "Botelema"
+        ],
+        "explain": "\"Botelema\" = Stand up (all of you).",
+        "explainFr": "« Botelema » = Levez-vous."
+      },
+      {
+        "id": "ln-k3b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Stand up (all of you)\" in Lingala",
+        "questionFr": "Écris « Levez-vous » en lingala",
+        "correctAnswer": "Botelema",
+        "explain": "\"Botelema\" = Stand up (all of you).",
+        "explainFr": "« Botelema » = Levez-vous."
+      },
+      {
+        "id": "ln-k3b2-q13",
+        "type": "multiple-choice",
+        "question": "You answer well. The teacher says \"Osali malamu!\" What do you answer?",
+        "questionFr": "Tu réponds bien. L'enseignant dit « Osali malamu ! » Que réponds-tu ?",
+        "correctAnswer": "Matondi, Tata",
+        "options": [
+          "Matondi, Tata",
+          "Osali malamu",
+          "Te",
+          "Limbisa ngai"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Osali malamu!",
+          "wave": true,
+          "reply": "Matondi, Tata!"
+        }
+      },
+      {
+        "id": "ln-k3b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Lingala?",
+        "questionFr": "Comment dit-on « Taisez-vous » en lingala ?",
+        "correctAnswer": "Bokanga minoko",
+        "options": [
+          "Bofanda",
+          "Botelema",
+          "Bokanga minoko",
+          "Osali malamu"
+        ],
+        "explain": "\"Bokanga minoko\" = close your mouths.",
+        "explainFr": "« Bokanga minoko » = fermez vos bouches."
+      },
+      {
+        "id": "ln-k3b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Lingala?",
+        "questionFr": "Comment dit-on « Écoutez » en lingala ?",
+        "correctAnswer": "Boyoka",
+        "options": [
+          "Bofanda",
+          "Botelema",
+          "Boyoka",
+          "Bosali malamu"
+        ],
+        "explain": "\"Bo-\" = all of you: Boyoka = listen, everyone.",
+        "explainFr": "« Bo- » = vous tous : Boyoka = écoutez."
+      },
+      {
+        "id": "ln-k3b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done, all\" in Lingala?",
+        "questionFr": "Comment dit-on « Bravo à tous » en lingala ?",
+        "correctAnswer": "Bosali malamu",
+        "options": [
+          "Bokanga minoko",
+          "Boyoka",
+          "Bofanda",
+          "Bosali malamu"
+        ],
+        "explain": "\"Bosali malamu\" = you (all) did well.",
+        "explainFr": "« Bosali malamu » = vous avez bien fait."
+      },
+      {
+        "id": "ln-k3b2-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Boyoka! Lakisa tablo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Boyoka! Lakisa tablo. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "Listen, and point at the board.",
+        "explainFr": "Écoutez, et montre le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Boyoka! Lakisa tablo."
+        }
+      },
+      {
+        "id": "ln-k3b2-q18",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Lingala",
+        "questionFr": "Écris « Taisez-vous » en lingala",
+        "correctAnswer": "Bokanga minoko",
+        "explain": "\"Bokanga minoko\" = close your mouths.",
+        "explainFr": "« Bokanga minoko » = fermez vos bouches."
+      },
+      {
+        "id": "ln-k3b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (all of you)\" in Lingala?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en lingala ?",
+        "correctAnswer": "Bofanda",
+        "options": [
+          "Boyoka",
+          "Osali malamu",
+          "Bofanda",
+          "Bosali malamu"
+        ],
+        "explain": "\"Bofanda\" = Sit down (all of you).",
+        "explainFr": "« Bofanda » = Asseyez-vous."
+      },
+      {
+        "id": "ln-k3b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done (you)\" in Lingala?",
+        "questionFr": "Comment dit-on « Bravo (toi) » en lingala ?",
+        "correctAnswer": "Osali malamu",
+        "options": [
+          "Botelema",
+          "Boyoka",
+          "Osali malamu",
+          "Bokanga minoko"
+        ],
+        "explain": "\"Osali malamu\" = Well done (you).",
+        "explainFr": "« Osali malamu » = Bravo (toi)."
+      }
+    ]
+  },
+  {
+    "id": "ln-k3b-3",
+    "stageId": "lingala-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Nayebi te: when you do not know",
+    "titleFr": "Nayebi te : quand tu ne sais pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Nayebi te\" mean?",
+        "questionFr": "Que veut dire « Nayebi te » ?",
+        "correctAnswer": "I don't know",
+        "options": [
+          "I do not understand",
+          "Say it again",
+          "I have a question",
+          "I don't know"
+        ],
+        "correctAnswerFr": "Je ne sais pas",
+        "optionsFr": [
+          "Je ne comprends pas",
+          "Répète",
+          "J'ai une question",
+          "Je ne sais pas"
+        ],
+        "explain": "\"Nayebi\" = I know; \"te\" at the end makes it not.",
+        "explainFr": "« Nayebi » = je sais ; « te » à la fin fait la négation."
+      },
+      {
+        "id": "ln-k3b3-q2",
+        "type": "multiple-choice",
+        "question": "The teacher asks a hard question. You have no idea. What do you say?",
+        "questionFr": "L'enseignant pose une question difficile. Tu n'en sais rien. Que dis-tu ?",
+        "correctAnswer": "Nayebi te",
+        "options": [
+          "Nayebi te",
+          "Nayebi",
+          "Osali malamu",
+          "Matondi"
+        ]
+      },
+      {
+        "id": "ln-k3b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nayebi\" mean?",
+        "questionFr": "Que veut dire « Nayebi » ?",
+        "correctAnswer": "I know",
+        "options": [
+          "Say it again",
+          "I have a question",
+          "Slowly",
+          "I know"
+        ],
+        "correctAnswerFr": "Je sais",
+        "optionsFr": [
+          "Répète",
+          "J'ai une question",
+          "Doucement",
+          "Je sais"
+        ],
+        "explain": "\"Nayebi\" = I know.",
+        "explainFr": "« Nayebi » = Je sais."
+      },
+      {
+        "id": "ln-k3b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nasosoli te\" mean?",
+        "questionFr": "Que veut dire « Nasosoli te » ?",
+        "correctAnswer": "I do not understand",
+        "options": [
+          "I have a question",
+          "I know",
+          "Say it again",
+          "I do not understand"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "J'ai une question",
+          "Je sais",
+          "Répète",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"Nasosoli te\" = I do not understand.",
+        "explainFr": "« Nasosoli te » = Je ne comprends pas."
+      },
+      {
+        "id": "ln-k3b3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na motuna\" mean?",
+        "questionFr": "Que veut dire « Nazali na motuna » ?",
+        "correctAnswer": "I have a question",
+        "options": [
+          "Say it again",
+          "I have a question",
+          "Slowly",
+          "I know"
+        ],
+        "correctAnswerFr": "J'ai une question",
+        "optionsFr": [
+          "Répète",
+          "J'ai une question",
+          "Doucement",
+          "Je sais"
+        ],
+        "explain": "\"Motuna\" = a question.",
+        "explainFr": "« Motuna » = une question."
+      },
+      {
+        "id": "ln-k3b3-q6",
+        "type": "multiple-choice",
+        "question": "You put up your hand to ask something. What do you say?",
+        "questionFr": "Tu lèves la main pour demander quelque chose. Que dis-tu ?",
+        "correctAnswer": "Tata, nazali na motuna",
+        "options": [
+          "Tata, nazali na motuna",
+          "Tata, kende malamu",
+          "Tata, tikala malamu",
+          "Tata, zwa"
+        ]
+      },
+      {
+        "id": "ln-k3b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Loba lisusu\" mean?",
+        "questionFr": "Que veut dire « Loba lisusu » ?",
+        "correctAnswer": "Say it again",
+        "options": [
+          "I do not understand",
+          "Say it again",
+          "I have a question",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Répète",
+        "optionsFr": [
+          "Je ne comprends pas",
+          "Répète",
+          "J'ai une question",
+          "Doucement"
+        ],
+        "explain": "\"Loba lisusu\" = Say it again.",
+        "explainFr": "« Loba lisusu » = Répète."
+      },
+      {
+        "id": "ln-k3b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Malembe\" mean?",
+        "questionFr": "Que veut dire « Malembe » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "I know",
+          "I don't know",
+          "I have a question",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Je sais",
+          "Je ne sais pas",
+          "J'ai une question",
+          "Doucement"
+        ],
+        "explain": "\"Malembe\" = Slowly.",
+        "explainFr": "« Malembe » = Doucement."
+      },
+      {
+        "id": "ln-k3b3-q9",
+        "type": "type-answer",
+        "question": "Type \"I know\" in Lingala",
+        "questionFr": "Écris « Je sais » en lingala",
+        "correctAnswer": "Nayebi",
+        "explain": "\"Nayebi\" = I know.",
+        "explainFr": "« Nayebi » = Je sais."
+      },
+      {
+        "id": "ln-k3b3-q10",
+        "type": "multiple-choice",
+        "question": "The teacher speaks too fast. What do you say?",
+        "questionFr": "L'enseignant parle trop vite. Que dis-tu ?",
+        "correctAnswer": "Palado, loba lisusu malembe",
+        "options": [
+          "Palado, loba lisusu malembe",
+          "Nayebi te",
+          "Osali malamu",
+          "Bokanga minoko"
+        ]
+      },
+      {
+        "id": "ln-k3b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Lingala?",
+        "questionFr": "Comment dit-on « Je sais » en lingala ?",
+        "correctAnswer": "Nayebi",
+        "options": [
+          "Nayebi",
+          "Loba lisusu",
+          "Nayebi te",
+          "Nazali na motuna"
+        ],
+        "explain": "\"Nayebi\" = I know.",
+        "explainFr": "« Nayebi » = Je sais."
+      },
+      {
+        "id": "ln-k3b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I do not understand\" in Lingala?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en lingala ?",
+        "correctAnswer": "Nasosoli te",
+        "options": [
+          "Nayebi te",
+          "Nasosoli te",
+          "Malembe",
+          "Nayebi"
+        ],
+        "explain": "\"Nasosoli te\" = I do not understand.",
+        "explainFr": "« Nasosoli te » = Je ne comprends pas."
+      },
+      {
+        "id": "ln-k3b3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Lingala?",
+        "questionFr": "Comment dit-on « Doucement » en lingala ?",
+        "correctAnswer": "Malembe",
+        "options": [
+          "Nayebi",
+          "Loba lisusu",
+          "Nasosoli te",
+          "Malembe"
+        ],
+        "explain": "\"Malembe\" = Slowly.",
+        "explainFr": "« Malembe » = Doucement."
+      },
+      {
+        "id": "ln-k3b3-q14",
+        "type": "type-answer",
+        "question": "Tell the teacher you do not understand.",
+        "questionFr": "Dis à l'enseignant que tu ne comprends pas.",
+        "correctAnswer": "Nasosoli te"
+      },
+      {
+        "id": "ln-k3b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Say it again\" in Lingala?",
+        "questionFr": "Comment dit-on « Répète » en lingala ?",
+        "correctAnswer": "Loba lisusu",
+        "options": [
+          "Nayebi te",
+          "Nazali na motuna",
+          "Loba lisusu",
+          "Nasosoli te"
+        ],
+        "explain": "\"Loba lisusu\" = Say it again.",
+        "explainFr": "« Loba lisusu » = Répète."
+      },
+      {
+        "id": "ln-k3b3-q16",
+        "type": "type-answer",
+        "question": "Type \"I don't know\" in Lingala",
+        "questionFr": "Écris « Je ne sais pas » en lingala",
+        "correctAnswer": "Nayebi te",
+        "explain": "\"Nayebi\" = I know; \"te\" at the end makes it not.",
+        "explainFr": "« Nayebi » = je sais ; « te » à la fin fait la négation."
+      },
+      {
+        "id": "ln-k3b3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't know\" in Lingala?",
+        "questionFr": "Comment dit-on « Je ne sais pas » en lingala ?",
+        "correctAnswer": "Nayebi te",
+        "options": [
+          "Nayebi te",
+          "Nasosoli te",
+          "Loba lisusu",
+          "Malembe"
+        ],
+        "explain": "\"Nayebi\" = I know; \"te\" at the end makes it not.",
+        "explainFr": "« Nayebi » = je sais ; « te » à la fin fait la négation."
+      },
+      {
+        "id": "ln-k3b3-q18",
+        "type": "multiple-choice",
+        "question": "Now you know the answer. What do you say?",
+        "questionFr": "Maintenant tu connais la réponse. Que dis-tu ?",
+        "correctAnswer": "Nayebi",
+        "options": [
+          "Nayebi",
+          "Nayebi te",
+          "Nasosoli te",
+          "Loba lisusu"
+        ]
+      },
+      {
+        "id": "ln-k3b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have a question\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai une question » en lingala ?",
+        "correctAnswer": "Nazali na motuna",
+        "options": [
+          "Malembe",
+          "Nazali na motuna",
+          "Nasosoli te",
+          "Nayebi te"
+        ],
+        "explain": "\"Motuna\" = a question.",
+        "explainFr": "« Motuna » = une question."
+      },
+      {
+        "id": "ln-k3b3-q20",
+        "type": "type-answer",
+        "question": "Type \"I do not understand\" in Lingala",
+        "questionFr": "Écris « Je ne comprends pas » en lingala",
+        "correctAnswer": "Nasosoli te",
+        "explain": "\"Nasosoli te\" = I do not understand.",
+        "explainFr": "« Nasosoli te » = Je ne comprends pas."
+      }
+    ]
+  },
+  {
+    "id": "ln-k3b-4",
+    "stageId": "lingala-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ozali na krayo? School things",
+    "titleFr": "Ozali na krayo ? Les affaires d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3b4-q1",
+        "type": "multiple-choice",
+        "question": "Kiese: \"Ozali na krayo?\" What does he ask?",
+        "questionFr": "Kiese : « Ozali na krayo ? » Que demande-t-il ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Do you have a pencil?",
+          "Is this your book?",
+          "Where is the school?",
+          "Are you hungry?"
+        ],
+        "correctAnswerFr": "As-tu un crayon ?",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "C'est ton livre ?",
+          "Où est l'école ?",
+          "As-tu faim ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ozali na krayo?",
+          "reply": "Iyo, nazali na yango!"
+        }
+      },
+      {
+        "id": "ln-k3b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ozali na krayo?\" mean?",
+        "questionFr": "Que veut dire « Ozali na krayo? » ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Do you have a pencil?",
+          "Table, desk",
+          "I don't have it",
+          "Break time"
+        ],
+        "correctAnswerFr": "As-tu un crayon ?",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "Table, bureau",
+          "Je ne l'ai pas",
+          "La récréation"
+        ],
+        "explain": "\"Ozali na\" = you have (you are with).",
+        "explainFr": "« Ozali na » = tu as (tu es avec)."
+      },
+      {
+        "id": "ln-k3b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na yango\" mean?",
+        "questionFr": "Que veut dire « Nazali na yango » ?",
+        "correctAnswer": "I have it",
+        "options": [
+          "Do you have a pencil?",
+          "Lend me",
+          "I have it",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Je l'ai",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "Prête-moi",
+          "Je l'ai",
+          "Table, bureau"
+        ],
+        "explain": "\"Nazali na yango\" = I have it.",
+        "explainFr": "« Nazali na yango » = Je l'ai."
+      },
+      {
+        "id": "ln-k3b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na yango te\" mean?",
+        "questionFr": "Que veut dire « Nazali na yango te » ?",
+        "correctAnswer": "I don't have it",
+        "options": [
+          "I have it",
+          "Lend me",
+          "Break time",
+          "I don't have it"
+        ],
+        "correctAnswerFr": "Je ne l'ai pas",
+        "optionsFr": [
+          "Je l'ai",
+          "Prête-moi",
+          "La récréation",
+          "Je ne l'ai pas"
+        ],
+        "explain": "\"Nazali na yango te\" = I don't have it.",
+        "explainFr": "« Nazali na yango te » = Je ne l'ai pas."
+      },
+      {
+        "id": "ln-k3b4-q5",
+        "type": "multiple-choice",
+        "question": "You have no pencil. What do you answer?",
+        "questionFr": "Tu n'as pas de crayon. Que réponds-tu ?",
+        "correctAnswer": "Te, nazali na yango te",
+        "options": [
+          "Te, nazali na yango te",
+          "Iyo, nazali na yango",
+          "Nayebi",
+          "Osali malamu"
+        ]
+      },
+      {
+        "id": "ln-k3b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Defisa ngai\" mean?",
+        "questionFr": "Que veut dire « Defisa ngai » ?",
+        "correctAnswer": "Lend me",
+        "options": [
+          "I have it",
+          "Lend me",
+          "Break time",
+          "I don't have it"
+        ],
+        "correctAnswerFr": "Prête-moi",
+        "optionsFr": [
+          "Je l'ai",
+          "Prête-moi",
+          "La récréation",
+          "Je ne l'ai pas"
+        ],
+        "explain": "\"Defisa ngai\" = Lend me.",
+        "explainFr": "« Defisa ngai » = Prête-moi."
+      },
+      {
+        "id": "ln-k3b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mesa\" mean?",
+        "questionFr": "Que veut dire « Mesa » ?",
+        "correctAnswer": "Table, desk",
+        "options": [
+          "I have it",
+          "Break time",
+          "Lend me",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Table, bureau",
+        "optionsFr": [
+          "Je l'ai",
+          "La récréation",
+          "Prête-moi",
+          "Table, bureau"
+        ],
+        "explain": "\"Mesa\" = Table, desk.",
+        "explainFr": "« Mesa » = Table, bureau."
+      },
+      {
+        "id": "ln-k3b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ntango ya kopema\" mean?",
+        "questionFr": "Que veut dire « Ntango ya kopema » ?",
+        "correctAnswer": "Break time",
+        "options": [
+          "I have it",
+          "Break time",
+          "I don't have it",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "La récréation",
+        "optionsFr": [
+          "Je l'ai",
+          "La récréation",
+          "Je ne l'ai pas",
+          "Table, bureau"
+        ],
+        "explain": "\"Kopema\" = to rest, to breathe.",
+        "explainFr": "« Kopema » = se reposer, respirer."
+      },
+      {
+        "id": "ln-k3b4-q9",
+        "type": "multiple-choice",
+        "question": "Esengo: \"Defisa ngai krayo na yo.\" What does she want?",
+        "questionFr": "Esengo : « Defisa ngai krayo na yo. » Que veut-elle ?",
+        "correctAnswer": "To borrow your pencil",
+        "options": [
+          "To borrow your pencil",
+          "To buy your book",
+          "To sit at your desk",
+          "To go home"
+        ],
+        "correctAnswerFr": "Emprunter ton crayon",
+        "optionsFr": [
+          "Emprunter ton crayon",
+          "Acheter ton livre",
+          "S'asseoir à ton bureau",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "ln-k3b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lend me\" in Lingala?",
+        "questionFr": "Comment dit-on « Prête-moi » en lingala ?",
+        "correctAnswer": "Defisa ngai",
+        "options": [
+          "Ntango ya kopema",
+          "Nazali na yango te",
+          "Defisa ngai",
+          "Ozali na krayo?"
+        ],
+        "explain": "\"Defisa ngai\" = Lend me.",
+        "explainFr": "« Defisa ngai » = Prête-moi."
+      },
+      {
+        "id": "ln-k3b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you have a pencil?\" in Lingala?",
+        "questionFr": "Comment dit-on « As-tu un crayon ? » en lingala ?",
+        "correctAnswer": "Ozali na krayo?",
+        "options": [
+          "Nazali na yango",
+          "Ntango ya kopema",
+          "Ozali na krayo?",
+          "Defisa ngai"
+        ],
+        "explain": "\"Ozali na\" = you have (you are with).",
+        "explainFr": "« Ozali na » = tu as (tu es avec)."
+      },
+      {
+        "id": "ln-k3b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have it\" in Lingala?",
+        "questionFr": "Comment dit-on « Je ne l'ai pas » en lingala ?",
+        "correctAnswer": "Nazali na yango te",
+        "options": [
+          "Nazali na yango te",
+          "Nazali na yango",
+          "Mesa",
+          "Ozali na krayo?"
+        ],
+        "explain": "\"Nazali na yango te\" = I don't have it.",
+        "explainFr": "« Nazali na yango te » = Je ne l'ai pas."
+      },
+      {
+        "id": "ln-k3b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ntango ya kopema! Zwa saki na yo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Ntango ya kopema! Zwa saki na yo. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time has come: take your bag.",
+        "explainFr": "C'est la récréation : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Ntango ya kopema! Zwa saki na yo."
+        }
+      },
+      {
+        "id": "ln-k3b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Break time\" in Lingala?",
+        "questionFr": "Comment dit-on « La récréation » en lingala ?",
+        "correctAnswer": "Ntango ya kopema",
+        "options": [
+          "Mesa",
+          "Defisa ngai",
+          "Nazali na yango",
+          "Ntango ya kopema"
+        ],
+        "explain": "\"Kopema\" = to rest, to breathe.",
+        "explainFr": "« Kopema » = se reposer, respirer."
+      },
+      {
+        "id": "ln-k3b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table, desk\" in Lingala?",
+        "questionFr": "Comment dit-on « Table, bureau » en lingala ?",
+        "correctAnswer": "Mesa",
+        "options": [
+          "Defisa ngai",
+          "Mesa",
+          "Nazali na yango te",
+          "Ozali na krayo?"
+        ],
+        "explain": "\"Mesa\" = Table, desk.",
+        "explainFr": "« Mesa » = Table, bureau."
+      },
+      {
+        "id": "ln-k3b4-q16",
+        "type": "type-answer",
+        "question": "Type \"I have it\" in Lingala",
+        "questionFr": "Écris « Je l'ai » en lingala",
+        "correctAnswer": "Nazali na yango",
+        "explain": "\"Nazali na yango\" = I have it.",
+        "explainFr": "« Nazali na yango » = Je l'ai."
+      },
+      {
+        "id": "ln-k3b4-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Palado, pangusa tablo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Palado, pangusa tablo. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Wipe the board, please.",
+        "explainFr": "Efface le tableau, s'il te plaît.",
+        "act": {
+          "scene": "school",
+          "line": "Palado, pangusa tablo."
+        }
+      },
+      {
+        "id": "ln-k3b4-q18",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pencil?\" in Lingala",
+        "questionFr": "Écris « As-tu un crayon ? » en lingala",
+        "correctAnswer": "Ozali na krayo",
+        "explain": "\"Ozali na\" = you have (you are with).",
+        "explainFr": "« Ozali na » = tu as (tu es avec)."
+      },
+      {
+        "id": "ln-k3b4-q19",
+        "type": "type-answer",
+        "question": "Type \"Lend me\" in Lingala",
+        "questionFr": "Écris « Prête-moi » en lingala",
+        "correctAnswer": "Defisa ngai",
+        "explain": "\"Defisa ngai\" = Lend me.",
+        "explainFr": "« Defisa ngai » = Prête-moi."
+      },
+      {
+        "id": "ln-k3b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have it\" in Lingala?",
+        "questionFr": "Comment dit-on « Je l'ai » en lingala ?",
+        "correctAnswer": "Nazali na yango",
+        "options": [
+          "Defisa ngai",
+          "Ntango ya kopema",
+          "Nazali na yango",
+          "Nazali na yango te"
+        ],
+        "explain": "\"Nazali na yango\" = I have it.",
+        "explainFr": "« Nazali na yango » = Je l'ai."
+      }
+    ]
+  },
+  {
+    "id": "ln-k3b-5",
+    "stageId": "lingala-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the classroom chest",
+    "titleFr": "Révision : le coffre de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3b5-q1",
+        "type": "multiple-choice",
+        "question": "Esengo: \"Defisa ngai krayo na yo.\" What does she want?",
+        "questionFr": "Esengo : « Defisa ngai krayo na yo. » Que veut-elle ?",
+        "correctAnswer": "To borrow your pencil",
+        "options": [
+          "To borrow your pencil",
+          "To buy your book",
+          "To sit at your desk",
+          "To go home"
+        ],
+        "correctAnswerFr": "Emprunter ton crayon",
+        "optionsFr": [
+          "Emprunter ton crayon",
+          "Acheter ton livre",
+          "S'asseoir à ton bureau",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "ln-k3b5-q2",
+        "type": "type-answer",
+        "question": "Type \"I have it\" in Lingala",
+        "questionFr": "Écris « Je l'ai » en lingala",
+        "correctAnswer": "Nazali na yango",
+        "explain": "\"Nazali na yango\" = I have it.",
+        "explainFr": "« Nazali na yango » = Je l'ai."
+      },
+      {
+        "id": "ln-k3b5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Say it again\" in Lingala?",
+        "questionFr": "Comment dit-on « Répète » en lingala ?",
+        "correctAnswer": "Loba lisusu",
+        "options": [
+          "Nayebi te",
+          "Nazali na motuna",
+          "Loba lisusu",
+          "Nasosoli te"
+        ],
+        "explain": "\"Loba lisusu\" = Say it again.",
+        "explainFr": "« Loba lisusu » = Répète."
+      },
+      {
+        "id": "ln-k3b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Loba lisusu\" mean?",
+        "questionFr": "Que veut dire « Loba lisusu » ?",
+        "correctAnswer": "Say it again",
+        "options": [
+          "I do not understand",
+          "Say it again",
+          "I have a question",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Répète",
+        "optionsFr": [
+          "Je ne comprends pas",
+          "Répète",
+          "J'ai une question",
+          "Doucement"
+        ],
+        "explain": "\"Loba lisusu\" = Say it again.",
+        "explainFr": "« Loba lisusu » = Répète."
+      },
+      {
+        "id": "ln-k3b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Malembe\" mean?",
+        "questionFr": "Que veut dire « Malembe » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "I know",
+          "I don't know",
+          "I have a question",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Je sais",
+          "Je ne sais pas",
+          "J'ai une question",
+          "Doucement"
+        ],
+        "explain": "\"Malembe\" = Slowly.",
+        "explainFr": "« Malembe » = Doucement."
+      },
+      {
+        "id": "ln-k3b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mokanda\" mean?",
+        "questionFr": "Que veut dire « Mokanda » ?",
+        "correctAnswer": "Letter, paper, document",
+        "options": [
+          "To read, to count",
+          "Letter, paper, document",
+          "Pencil",
+          "Lesson"
+        ],
+        "correctAnswerFr": "Lettre, papier",
+        "optionsFr": [
+          "Lire, compter",
+          "Lettre, papier",
+          "Crayon",
+          "Leçon"
+        ],
+        "explain": "\"Mokanda\" = Letter, paper, document.",
+        "explainFr": "« Mokanda » = Lettre, papier."
+      },
+      {
+        "id": "ln-k3b5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lend me\" in Lingala?",
+        "questionFr": "Comment dit-on « Prête-moi » en lingala ?",
+        "correctAnswer": "Defisa ngai",
+        "options": [
+          "Ntango ya kopema",
+          "Nazali na yango te",
+          "Defisa ngai",
+          "Ozali na krayo?"
+        ],
+        "explain": "\"Defisa ngai\" = Lend me.",
+        "explainFr": "« Defisa ngai » = Prête-moi."
+      },
+      {
+        "id": "ln-k3b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Lingala?",
+        "questionFr": "Comment dit-on « Écoutez » en lingala ?",
+        "correctAnswer": "Boyoka",
+        "options": [
+          "Bofanda",
+          "Botelema",
+          "Boyoka",
+          "Bosali malamu"
+        ],
+        "explain": "\"Bo-\" = all of you: Boyoka = listen, everyone.",
+        "explainFr": "« Bo- » = vous tous : Boyoka = écoutez."
+      },
+      {
+        "id": "ln-k3b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Bofanda\" mean?",
+        "questionFr": "Que veut dire « Bofanda » ?",
+        "correctAnswer": "Sit down (all of you)",
+        "options": [
+          "Stand up (all of you)",
+          "Sit down (all of you)",
+          "Well done (you)",
+          "Be quiet (all of you)"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "Levez-vous",
+          "Asseyez-vous",
+          "Bravo (toi)",
+          "Taisez-vous"
+        ],
+        "explain": "\"Bofanda\" = Sit down (all of you).",
+        "explainFr": "« Bofanda » = Asseyez-vous."
+      },
+      {
+        "id": "ln-k3b5-q10",
+        "type": "type-answer",
+        "question": "Type \"To read, to count\" in Lingala",
+        "questionFr": "Écris « Lire, compter » en lingala",
+        "correctAnswer": "Kotanga",
+        "explain": "\"Kotanga\" = To read, to count.",
+        "explainFr": "« Kotanga » = Lire, compter."
+      },
+      {
+        "id": "ln-k3b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na yango te\" mean?",
+        "questionFr": "Que veut dire « Nazali na yango te » ?",
+        "correctAnswer": "I don't have it",
+        "options": [
+          "I have it",
+          "Lend me",
+          "Break time",
+          "I don't have it"
+        ],
+        "correctAnswerFr": "Je ne l'ai pas",
+        "optionsFr": [
+          "Je l'ai",
+          "Prête-moi",
+          "La récréation",
+          "Je ne l'ai pas"
+        ],
+        "explain": "\"Nazali na yango te\" = I don't have it.",
+        "explainFr": "« Nazali na yango te » = Je ne l'ai pas."
+      },
+      {
+        "id": "ln-k3b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Lingala?",
+        "questionFr": "Comment dit-on « Doucement » en lingala ?",
+        "correctAnswer": "Malembe",
+        "options": [
+          "Nayebi",
+          "Loba lisusu",
+          "Nasosoli te",
+          "Malembe"
+        ],
+        "explain": "\"Malembe\" = Slowly.",
+        "explainFr": "« Malembe » = Doucement."
+      },
+      {
+        "id": "ln-k3b5-q13",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"Bokanga minoko!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « Bokanga minoko ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "ln-k3b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Botelema\" mean?",
+        "questionFr": "Que veut dire « Botelema » ?",
+        "correctAnswer": "Stand up (all of you)",
+        "options": [
+          "Well done (you)",
+          "Well done, all",
+          "Stand up (all of you)",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Levez-vous",
+        "optionsFr": [
+          "Bravo (toi)",
+          "Bravo à tous",
+          "Levez-vous",
+          "Écoutez"
+        ],
+        "explain": "\"Botelema\" = Stand up (all of you).",
+        "explainFr": "« Botelema » = Levez-vous."
+      },
+      {
+        "id": "ln-k3b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"To learn\" in Lingala?",
+        "questionFr": "Comment dit-on « Apprendre » en lingala ?",
+        "correctAnswer": "Koyekola",
+        "options": [
+          "Koyekola",
+          "Kotanga",
+          "Mokanda",
+          "Kokoma"
+        ],
+        "explain": "\"Koyekola\" = To learn.",
+        "explainFr": "« Koyekola » = Apprendre."
+      },
+      {
+        "id": "ln-k3b5-q16",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Boyoka! Lakisa tablo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Boyoka! Lakisa tablo. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "Listen, and point at the board.",
+        "explainFr": "Écoutez, et montre le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Boyoka! Lakisa tablo."
+        }
+      },
+      {
+        "id": "ln-k3b5-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ntango ya kopema! Zwa saki na yo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Ntango ya kopema! Zwa saki na yo. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time has come: take your bag.",
+        "explainFr": "C'est la récréation : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Ntango ya kopema! Zwa saki na yo."
+        }
+      },
+      {
+        "id": "ln-k3b5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Krayo\" mean?",
+        "questionFr": "Que veut dire « Krayo » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "To read, to count",
+          "Letter, paper, document",
+          "Pencil",
+          "Lesson"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Lire, compter",
+          "Lettre, papier",
+          "Crayon",
+          "Leçon"
+        ],
+        "explain": "\"Krayo\" = Pencil.",
+        "explainFr": "« Krayo » = Crayon."
+      },
+      {
+        "id": "ln-k3b5-q19",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fungola buku na yo, tanga.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fungola buku na yo, tanga. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book and read.",
+        "explainFr": "Ouvre ton livre et lis.",
+        "act": {
+          "scene": "school",
+          "line": "Fungola buku na yo, tanga."
+        }
+      },
+      {
+        "id": "ln-k3b5-q20",
+        "type": "multiple-choice",
+        "question": "You put up your hand to ask something. What do you say?",
+        "questionFr": "Tu lèves la main pour demander quelque chose. Que dis-tu ?",
+        "correctAnswer": "Tata, nazali na motuna",
+        "options": [
+          "Tata, nazali na motuna",
+          "Tata, kende malamu",
+          "Tata, tikala malamu",
+          "Tata, zwa"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ln-k3b-6",
+    "stageId": "lingala-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A school day",
+    "titleFr": "Une journée d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3b6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Boyoka! Botelema!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Boyoka! Botelema! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Listen: stand up!",
+        "explainFr": "Écoutez : levez-vous !",
+        "act": {
+          "scene": "school",
+          "line": "Boyoka! Botelema!"
+        }
+      },
+      {
+        "id": "ln-k3b6-q2",
+        "type": "type-answer",
+        "question": "Type \"To learn\" in Lingala",
+        "questionFr": "Écris « Apprendre » en lingala",
+        "correctAnswer": "Koyekola",
+        "explain": "\"Koyekola\" = To learn.",
+        "explainFr": "« Koyekola » = Apprendre."
+      },
+      {
+        "id": "ln-k3b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na yango\" mean?",
+        "questionFr": "Que veut dire « Nazali na yango » ?",
+        "correctAnswer": "I have it",
+        "options": [
+          "Do you have a pencil?",
+          "Lend me",
+          "I have it",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Je l'ai",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "Prête-moi",
+          "Je l'ai",
+          "Table, bureau"
+        ],
+        "explain": "\"Nazali na yango\" = I have it.",
+        "explainFr": "« Nazali na yango » = Je l'ai."
+      },
+      {
+        "id": "ln-k3b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bofanda, bofungola babuku.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bofanda, bofungola babuku. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Sit and open your books.",
+        "explainFr": "Asseyez-vous et ouvrez vos livres.",
+        "act": {
+          "scene": "school",
+          "line": "Bofanda, bofungola babuku."
+        }
+      },
+      {
+        "id": "ln-k3b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done, all\" in Lingala?",
+        "questionFr": "Comment dit-on « Bravo à tous » en lingala ?",
+        "correctAnswer": "Bosali malamu",
+        "options": [
+          "Bokanga minoko",
+          "Boyoka",
+          "Bofanda",
+          "Bosali malamu"
+        ],
+        "explain": "\"Bosali malamu\" = you (all) did well.",
+        "explainFr": "« Bosali malamu » = vous avez bien fait."
+      },
+      {
+        "id": "ln-k3b6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lesson\" in Lingala?",
+        "questionFr": "Comment dit-on « Leçon » en lingala ?",
+        "correctAnswer": "Liteya",
+        "options": [
+          "Kokoma",
+          "Liteya",
+          "Kotanga",
+          "Krayo"
+        ],
+        "explain": "\"Liteya\" = Lesson.",
+        "explainFr": "« Liteya » = Leçon."
+      },
+      {
+        "id": "ln-k3b6-q7",
+        "type": "multiple-choice",
+        "question": "Esengo has no pencil. What does she ask you?",
+        "questionFr": "Esengo n'a pas de crayon. Que te demande-t-elle ?",
+        "correctAnswer": "Defisa ngai krayo",
+        "options": [
+          "Defisa ngai krayo",
+          "Bokanga minoko",
+          "Osali malamu",
+          "Nayebi te"
+        ]
+      },
+      {
+        "id": "ln-k3b6-q8",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pencil?\" in Lingala",
+        "questionFr": "Écris « As-tu un crayon ? » en lingala",
+        "correctAnswer": "Ozali na krayo",
+        "explain": "\"Ozali na\" = you have (you are with).",
+        "explainFr": "« Ozali na » = tu as (tu es avec)."
+      },
+      {
+        "id": "ln-k3b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have a question\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai une question » en lingala ?",
+        "correctAnswer": "Nazali na motuna",
+        "options": [
+          "Malembe",
+          "Nazali na motuna",
+          "Nasosoli te",
+          "Nayebi te"
+        ],
+        "explain": "\"Motuna\" = a question.",
+        "explainFr": "« Motuna » = une question."
+      },
+      {
+        "id": "ln-k3b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Koma kombo na yo na tablo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Koma kombo na yo na tablo. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Write your name on the board.",
+        "explainFr": "Écris ton nom au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Koma kombo na yo na tablo.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "ln-k3b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Break time\" in Lingala?",
+        "questionFr": "Comment dit-on « La récréation » en lingala ?",
+        "correctAnswer": "Ntango ya kopema",
+        "options": [
+          "Mesa",
+          "Defisa ngai",
+          "Nazali na yango",
+          "Ntango ya kopema"
+        ],
+        "explain": "\"Kopema\" = to rest, to breathe.",
+        "explainFr": "« Kopema » = se reposer, respirer."
+      },
+      {
+        "id": "ln-k3b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Say it again\" in Lingala?",
+        "questionFr": "Comment dit-on « Répète » en lingala ?",
+        "correctAnswer": "Loba lisusu",
+        "options": [
+          "Nayebi te",
+          "Nazali na motuna",
+          "Loba lisusu",
+          "Nasosoli te"
+        ],
+        "explain": "\"Loba lisusu\" = Say it again.",
+        "explainFr": "« Loba lisusu » = Répète."
+      },
+      {
+        "id": "ln-k3b6-q13",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Osali malamu!\" You answer:",
+        "questionFr": "L'enseignant : « Osali malamu ! » Tu réponds :",
+        "correctAnswer": "Matondi",
+        "options": [
+          "Matondi",
+          "Osali malamu",
+          "Limbisa ngai",
+          "Te"
+        ]
+      },
+      {
+        "id": "ln-k3b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done (you)\" in Lingala?",
+        "questionFr": "Comment dit-on « Bravo (toi) » en lingala ?",
+        "correctAnswer": "Osali malamu",
+        "options": [
+          "Botelema",
+          "Boyoka",
+          "Osali malamu",
+          "Bokanga minoko"
+        ],
+        "explain": "\"Osali malamu\" = Well done (you).",
+        "explainFr": "« Osali malamu » = Bravo (toi)."
+      },
+      {
+        "id": "ln-k3b6-q15",
+        "type": "type-answer",
+        "question": "Type \"I have it\" in Lingala",
+        "questionFr": "Écris « Je l'ai » en lingala",
+        "correctAnswer": "Nazali na yango",
+        "explain": "\"Nazali na yango\" = I have it.",
+        "explainFr": "« Nazali na yango » = Je l'ai."
+      },
+      {
+        "id": "ln-k3b6-q16",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ntango ya kopema! Zwa saki na yo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Ntango ya kopema! Zwa saki na yo. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time: take your bag.",
+        "explainFr": "La récré : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Ntango ya kopema! Zwa saki na yo."
+        }
+      },
+      {
+        "id": "ln-k3b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Kotanga\" mean?",
+        "questionFr": "Que veut dire « Kotanga » ?",
+        "correctAnswer": "To read, to count",
+        "options": [
+          "To learn",
+          "To write",
+          "To read, to count",
+          "Letter, paper, document"
+        ],
+        "correctAnswerFr": "Lire, compter",
+        "optionsFr": [
+          "Apprendre",
+          "Écrire",
+          "Lire, compter",
+          "Lettre, papier"
+        ],
+        "explain": "\"Kotanga\" = To read, to count.",
+        "explainFr": "« Kotanga » = Lire, compter."
+      },
+      {
+        "id": "ln-k3b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Kokoma\" mean?",
+        "questionFr": "Que veut dire « Kokoma » ?",
+        "correctAnswer": "To write",
+        "options": [
+          "Lesson",
+          "Letter, paper, document",
+          "To write",
+          "To learn"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Leçon",
+          "Lettre, papier",
+          "Écrire",
+          "Apprendre"
+        ],
+        "explain": "\"Kokoma\" = To write.",
+        "explainFr": "« Kokoma » = Écrire."
+      },
+      {
+        "id": "ln-k3b6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Krayo\" mean?",
+        "questionFr": "Que veut dire « Krayo » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "To read, to count",
+          "Letter, paper, document",
+          "Pencil",
+          "Lesson"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Lire, compter",
+          "Lettre, papier",
+          "Crayon",
+          "Leçon"
+        ],
+        "explain": "\"Krayo\" = Pencil.",
+        "explainFr": "« Krayo » = Crayon."
+      },
+      {
+        "id": "ln-k3b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Bokanga minoko\" mean?",
+        "questionFr": "Que veut dire « Bokanga minoko » ?",
+        "correctAnswer": "Be quiet (all of you)",
+        "options": [
+          "Well done, all",
+          "Stand up (all of you)",
+          "Be quiet (all of you)",
+          "Well done (you)"
+        ],
+        "correctAnswerFr": "Taisez-vous",
+        "optionsFr": [
+          "Bravo à tous",
+          "Levez-vous",
+          "Taisez-vous",
+          "Bravo (toi)"
+        ],
+        "explain": "\"Bokanga minoko\" = close your mouths.",
+        "explainFr": "« Bokanga minoko » = fermez vos bouches."
+      }
+    ]
+  },
+  {
+    "id": "ln-k3b-7",
+    "stageId": "lingala-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The classroom test",
+    "titleFr": "L'épreuve de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3b7-q1",
+        "type": "multiple-choice",
+        "question": "The classroom test. The teacher asks a word you do not know. Best answer?",
+        "questionFr": "L'épreuve de la classe. L'enseignant demande un mot que tu ne connais pas. Meilleure réponse ?",
+        "correctAnswer": "Nayebi te, palado loba lisusu",
+        "options": [
+          "Nayebi te, palado loba lisusu",
+          "Osali malamu",
+          "Bokanga minoko",
+          "Kende malamu"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Nzete ezali nini?"
+        }
+      },
+      {
+        "id": "ln-k3b7-m1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ntango ya kopema! Zwa saki na yo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Ntango ya kopema! Zwa saki na yo. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time: take your bag.",
+        "explainFr": "La récré : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Ntango ya kopema! Zwa saki na yo."
+        }
+      },
+      {
+        "id": "ln-k3b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Ozali na krayo?\" mean?",
+        "questionFr": "Que veut dire « Ozali na krayo? » ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Do you have a pencil?",
+          "Table, desk",
+          "I don't have it",
+          "Break time"
+        ],
+        "correctAnswerFr": "As-tu un crayon ?",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "Table, bureau",
+          "Je ne l'ai pas",
+          "La récréation"
+        ],
+        "explain": "\"Ozali na\" = you have (you are with).",
+        "explainFr": "« Ozali na » = tu as (tu es avec)."
+      },
+      {
+        "id": "ln-k3b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Bosali malamu\" mean?",
+        "questionFr": "Que veut dire « Bosali malamu » ?",
+        "correctAnswer": "Well done, all",
+        "options": [
+          "Stand up (all of you)",
+          "Well done (you)",
+          "Sit down (all of you)",
+          "Well done, all"
+        ],
+        "correctAnswerFr": "Bravo à tous",
+        "optionsFr": [
+          "Levez-vous",
+          "Bravo (toi)",
+          "Asseyez-vous",
+          "Bravo à tous"
+        ],
+        "explain": "\"Bosali malamu\" = you (all) did well.",
+        "explainFr": "« Bosali malamu » = vous avez bien fait."
+      },
+      {
+        "id": "ln-k3b7-m4",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Lingala",
+        "questionFr": "Écris « Écoutez » en lingala",
+        "correctAnswer": "Boyoka",
+        "explain": "\"Bo-\" = all of you: Boyoka = listen, everyone.",
+        "explainFr": "« Bo- » = vous tous : Boyoka = écoutez."
+      },
+      {
+        "id": "ln-k3b7-m5",
+        "type": "type-answer",
+        "question": "Tell the teacher you do not understand.",
+        "questionFr": "Dis à l'enseignant que tu ne comprends pas.",
+        "correctAnswer": "Nasosoli te"
+      },
+      {
+        "id": "ln-k3b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Mokanda\" mean?",
+        "questionFr": "Que veut dire « Mokanda » ?",
+        "correctAnswer": "Letter, paper, document",
+        "options": [
+          "To read, to count",
+          "Letter, paper, document",
+          "Pencil",
+          "Lesson"
+        ],
+        "correctAnswerFr": "Lettre, papier",
+        "optionsFr": [
+          "Lire, compter",
+          "Lettre, papier",
+          "Crayon",
+          "Leçon"
+        ],
+        "explain": "\"Mokanda\" = Letter, paper, document.",
+        "explainFr": "« Mokanda » = Lettre, papier."
+      },
+      {
+        "id": "ln-k3b7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have it\" in Lingala?",
+        "questionFr": "Comment dit-on « Je l'ai » en lingala ?",
+        "correctAnswer": "Nazali na yango",
+        "options": [
+          "Defisa ngai",
+          "Ntango ya kopema",
+          "Nazali na yango",
+          "Nazali na yango te"
+        ],
+        "explain": "\"Nazali na yango\" = I have it.",
+        "explainFr": "« Nazali na yango » = Je l'ai."
+      },
+      {
+        "id": "ln-k3b7-m8",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pencil?\" in Lingala",
+        "questionFr": "Écris « As-tu un crayon ? » en lingala",
+        "correctAnswer": "Ozali na krayo",
+        "explain": "\"Ozali na\" = you have (you are with).",
+        "explainFr": "« Ozali na » = tu as (tu es avec)."
+      },
+      {
+        "id": "ln-k3b7-m9",
+        "type": "multiple-choice",
+        "question": "You need something to write with. What do you ask for?",
+        "questionFr": "Il te faut de quoi écrire. Que demandes-tu ?",
+        "correctAnswer": "Krayo",
+        "options": [
+          "Krayo",
+          "Balo",
+          "Likemba",
+          "Nkoni"
+        ]
+      },
+      {
+        "id": "ln-k3b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Krayo\" mean?",
+        "questionFr": "Que veut dire « Krayo » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "To read, to count",
+          "Letter, paper, document",
+          "Pencil",
+          "Lesson"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Lire, compter",
+          "Lettre, papier",
+          "Crayon",
+          "Leçon"
+        ],
+        "explain": "\"Krayo\" = Pencil.",
+        "explainFr": "« Krayo » = Crayon."
+      },
+      {
+        "id": "ln-k3b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Lingala?",
+        "questionFr": "Comment dit-on « Doucement » en lingala ?",
+        "correctAnswer": "Malembe",
+        "options": [
+          "Nayebi",
+          "Loba lisusu",
+          "Nasosoli te",
+          "Malembe"
+        ],
+        "explain": "\"Malembe\" = Slowly.",
+        "explainFr": "« Malembe » = Doucement."
+      },
+      {
+        "id": "ln-k3b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Osali malamu\" mean?",
+        "questionFr": "Que veut dire « Osali malamu » ?",
+        "correctAnswer": "Well done (you)",
+        "options": [
+          "Stand up (all of you)",
+          "Well done (you)",
+          "Be quiet (all of you)",
+          "Sit down (all of you)"
+        ],
+        "correctAnswerFr": "Bravo (toi)",
+        "optionsFr": [
+          "Levez-vous",
+          "Bravo (toi)",
+          "Taisez-vous",
+          "Asseyez-vous"
+        ],
+        "explain": "\"Osali malamu\" = Well done (you).",
+        "explainFr": "« Osali malamu » = Bravo (toi)."
+      },
+      {
+        "id": "ln-k3b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Koyekola\" mean?",
+        "questionFr": "Que veut dire « Koyekola » ?",
+        "correctAnswer": "To learn",
+        "options": [
+          "To write",
+          "Pencil",
+          "To learn",
+          "To read, to count"
+        ],
+        "correctAnswerFr": "Apprendre",
+        "optionsFr": [
+          "Écrire",
+          "Crayon",
+          "Apprendre",
+          "Lire, compter"
+        ],
+        "explain": "\"Koyekola\" = To learn.",
+        "explainFr": "« Koyekola » = Apprendre."
+      },
+      {
+        "id": "ln-k3b7-m14",
+        "type": "type-answer",
+        "question": "Type \"I don't know\" in Lingala",
+        "questionFr": "Écris « Je ne sais pas » en lingala",
+        "correctAnswer": "Nayebi te",
+        "explain": "\"Nayebi\" = I know; \"te\" at the end makes it not.",
+        "explainFr": "« Nayebi » = je sais ; « te » à la fin fait la négation."
+      },
+      {
+        "id": "ln-k3b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have a question\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai une question » en lingala ?",
+        "correctAnswer": "Nazali na motuna",
+        "options": [
+          "Malembe",
+          "Nazali na motuna",
+          "Nasosoli te",
+          "Nayebi te"
+        ],
+        "explain": "\"Motuna\" = a question.",
+        "explainFr": "« Motuna » = une question."
+      },
+      {
+        "id": "ln-k3b7-m16",
+        "type": "multiple-choice",
+        "question": "Esengo: \"Defisa ngai krayo na yo.\" What does she want?",
+        "questionFr": "Esengo : « Defisa ngai krayo na yo. » Que veut-elle ?",
+        "correctAnswer": "To borrow your pencil",
+        "options": [
+          "To borrow your pencil",
+          "To buy your book",
+          "To sit at your desk",
+          "To go home"
+        ],
+        "correctAnswerFr": "Emprunter ton crayon",
+        "optionsFr": [
+          "Emprunter ton crayon",
+          "Acheter ton livre",
+          "S'asseoir à ton bureau",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "ln-k3b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Bofanda\" mean?",
+        "questionFr": "Que veut dire « Bofanda » ?",
+        "correctAnswer": "Sit down (all of you)",
+        "options": [
+          "Stand up (all of you)",
+          "Sit down (all of you)",
+          "Well done (you)",
+          "Be quiet (all of you)"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "Levez-vous",
+          "Asseyez-vous",
+          "Bravo (toi)",
+          "Taisez-vous"
+        ],
+        "explain": "\"Bofanda\" = Sit down (all of you).",
+        "explainFr": "« Bofanda » = Asseyez-vous."
+      },
+      {
+        "id": "ln-k3b7-m18",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bofanda, bofungola babuku.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bofanda, bofungola babuku. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Sit and open your books.",
+        "explainFr": "Asseyez-vous et ouvrez vos livres.",
+        "act": {
+          "scene": "school",
+          "line": "Bofanda, bofungola babuku."
+        }
+      },
+      {
+        "id": "ln-k3b7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher smiles: \"Oyekoli malamu!\" What does he say?",
+        "questionFr": "L'enseignant sourit : « Oyekoli malamu ! » Que dit-il ?",
+        "correctAnswer": "You learned well!",
+        "options": [
+          "You learned well!",
+          "You are late!",
+          "Go home!",
+          "Be quiet!"
+        ],
+        "correctAnswerFr": "Tu as bien appris !",
+        "optionsFr": [
+          "Tu as bien appris !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Tais-toi !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Oyekoli malamu!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k3c-1",
+    "stageId": "lingala-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Zomi na moko: numbers 8-15",
+    "titleFr": "Zomi na moko : les nombres 8-15",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3c1-q1",
+        "type": "multiple-choice",
+        "question": "How is \"eleven\" made in Lingala?",
+        "questionFr": "Comment se forme « onze » en lingala ?",
+        "correctAnswer": "Ten and one: zomi na moko",
+        "options": [
+          "Ten and one: zomi na moko",
+          "Two fives",
+          "A new word",
+          "Twenty minus nine"
+        ],
+        "correctAnswerFr": "Dix et un : zomi na moko",
+        "optionsFr": [
+          "Dix et un : zomi na moko",
+          "Deux cinq",
+          "Un mot nouveau",
+          "Vingt moins neuf"
+        ]
+      },
+      {
+        "id": "ln-k3c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi na moko\" mean?",
+        "questionFr": "Que veut dire « Zomi na moko » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Eleven",
+          "Eight",
+          "Fourteen",
+          "Thirteen"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Onze",
+          "Huit",
+          "Quatorze",
+          "Treize"
+        ],
+        "explain": "\"Zomi na moko\" = ten and one: eleven.",
+        "explainFr": "« Zomi na moko » = dix et un : onze."
+      },
+      {
+        "id": "ln-k3c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi na mibale\" mean?",
+        "questionFr": "Que veut dire « Zomi na mibale » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Twelve",
+          "Eight",
+          "Fifteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Douze",
+          "Huit",
+          "Quinze",
+          "Onze"
+        ],
+        "explain": "\"Zomi na mibale\" = Twelve.",
+        "explainFr": "« Zomi na mibale » = Douze."
+      },
+      {
+        "id": "ln-k3c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi na misato\" mean?",
+        "questionFr": "Que veut dire « Zomi na misato » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Eight",
+          "Fourteen",
+          "Fifteen",
+          "Thirteen"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Huit",
+          "Quatorze",
+          "Quinze",
+          "Treize"
+        ],
+        "explain": "\"Zomi na misato\" = Thirteen.",
+        "explainFr": "« Zomi na misato » = Treize."
+      },
+      {
+        "id": "ln-k3c1-q5",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Pesa ngai makemba mwambe.\" Give the right number.",
+        "questionFr": "Esengo demande : « Pesa ngai makemba mwambe. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Mwambe\" = eight.",
+        "explainFr": "« Mwambe » = huit.",
+        "act": {
+          "scene": "food",
+          "line": "Pesa ngai makemba mwambe.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ln-k3c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi na minei\" mean?",
+        "questionFr": "Que veut dire « Zomi na minei » ?",
+        "correctAnswer": "Fourteen",
+        "options": [
+          "Fourteen",
+          "Eleven",
+          "Fifteen",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Quatorze",
+        "optionsFr": [
+          "Quatorze",
+          "Onze",
+          "Quinze",
+          "Douze"
+        ],
+        "explain": "\"Zomi na minei\" = Fourteen.",
+        "explainFr": "« Zomi na minei » = Quatorze."
+      },
+      {
+        "id": "ln-k3c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi na mitano\" mean?",
+        "questionFr": "Que veut dire « Zomi na mitano » ?",
+        "correctAnswer": "Fifteen",
+        "options": [
+          "Thirteen",
+          "Twelve",
+          "Fifteen",
+          "Eight"
+        ],
+        "correctAnswerFr": "Quinze",
+        "optionsFr": [
+          "Treize",
+          "Douze",
+          "Quinze",
+          "Huit"
+        ],
+        "explain": "\"Zomi na mitano\" = Fifteen.",
+        "explainFr": "« Zomi na mitano » = Quinze."
+      },
+      {
+        "id": "ln-k3c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mwambe\" mean?",
+        "questionFr": "Que veut dire « Mwambe » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Eight",
+          "Thirteen",
+          "Fourteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Huit",
+          "Treize",
+          "Quatorze",
+          "Onze"
+        ],
+        "explain": "\"Mwambe\" = Eight.",
+        "explainFr": "« Mwambe » = Huit."
+      },
+      {
+        "id": "ln-k3c1-q9",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe asks: \"Pilipili libwa, palado.\" Give the right number.",
+        "questionFr": "Koko Ndombe demande : « Pilipili libwa, palado. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Libwa\" = nine.",
+        "explainFr": "« Libwa » = neuf.",
+        "act": {
+          "scene": "food",
+          "line": "Pilipili libwa, palado.",
+          "npc": "elder",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "ln-k3c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twelve\" in Lingala?",
+        "questionFr": "Comment dit-on « Douze » en lingala ?",
+        "correctAnswer": "Zomi na mibale",
+        "options": [
+          "Zomi na mitano",
+          "Zomi na moko",
+          "Zomi na mibale",
+          "Zomi na misato"
+        ],
+        "explain": "\"Zomi na mibale\" = Twelve.",
+        "explainFr": "« Zomi na mibale » = Douze."
+      },
+      {
+        "id": "ln-k3c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Lingala?",
+        "questionFr": "Comment dit-on « Quinze » en lingala ?",
+        "correctAnswer": "Zomi na mitano",
+        "options": [
+          "Zomi na minei",
+          "Zomi na misato",
+          "Mwambe",
+          "Zomi na mitano"
+        ],
+        "explain": "\"Zomi na mitano\" = Fifteen.",
+        "explainFr": "« Zomi na mitano » = Quinze."
+      },
+      {
+        "id": "ln-k3c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven\" in Lingala?",
+        "questionFr": "Comment dit-on « Onze » en lingala ?",
+        "correctAnswer": "Zomi na moko",
+        "options": [
+          "Zomi na moko",
+          "Mwambe",
+          "Zomi na mitano",
+          "Zomi na mibale"
+        ],
+        "explain": "\"Zomi na moko\" = ten and one: eleven.",
+        "explainFr": "« Zomi na moko » = dix et un : onze."
+      },
+      {
+        "id": "ln-k3c1-q13",
+        "type": "multiple-choice",
+        "question": "What is \"zomi na mibale\"?",
+        "questionFr": "Que vaut « zomi na mibale » ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "ln-k3c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fourteen\" in Lingala?",
+        "questionFr": "Comment dit-on « Quatorze » en lingala ?",
+        "correctAnswer": "Zomi na minei",
+        "options": [
+          "Zomi na mitano",
+          "Zomi na mibale",
+          "Zomi na minei",
+          "Mwambe"
+        ],
+        "explain": "\"Zomi na minei\" = Fourteen.",
+        "explainFr": "« Zomi na minei » = Quatorze."
+      },
+      {
+        "id": "ln-k3c1-q15",
+        "type": "type-answer",
+        "question": "Type \"Eleven\" in Lingala",
+        "questionFr": "Écris « Onze » en lingala",
+        "correctAnswer": "Zomi na moko",
+        "explain": "\"Zomi na moko\" = ten and one: eleven.",
+        "explainFr": "« Zomi na moko » = dix et un : onze."
+      },
+      {
+        "id": "ln-k3c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Twelve\" in Lingala",
+        "questionFr": "Écris « Douze » en lingala",
+        "correctAnswer": "Zomi na mibale",
+        "explain": "\"Zomi na mibale\" = Twelve.",
+        "explainFr": "« Zomi na mibale » = Douze."
+      },
+      {
+        "id": "ln-k3c1-q17",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Memela ngai sani zomi.\" Give the right number.",
+        "questionFr": "Esengo demande : « Memela ngai sani zomi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates: a big family!",
+        "explainFr": "Dix assiettes : une grande famille !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela ngai sani zomi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ln-k3c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Lingala?",
+        "questionFr": "Comment dit-on « Huit » en lingala ?",
+        "correctAnswer": "Mwambe",
+        "options": [
+          "Zomi na misato",
+          "Mwambe",
+          "Zomi na moko",
+          "Zomi na minei"
+        ],
+        "explain": "\"Mwambe\" = Eight.",
+        "explainFr": "« Mwambe » = Huit."
+      },
+      {
+        "id": "ln-k3c1-q19",
+        "type": "type-answer",
+        "question": "Type \"Thirteen\" in Lingala",
+        "questionFr": "Écris « Treize » en lingala",
+        "correctAnswer": "Zomi na misato",
+        "explain": "\"Zomi na misato\" = Thirteen.",
+        "explainFr": "« Zomi na misato » = Treize."
+      },
+      {
+        "id": "ln-k3c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Lingala?",
+        "questionFr": "Comment dit-on « Treize » en lingala ?",
+        "correctAnswer": "Zomi na misato",
+        "options": [
+          "Zomi na misato",
+          "Zomi na minei",
+          "Zomi na mitano",
+          "Zomi na mibale"
+        ],
+        "explain": "\"Zomi na misato\" = Thirteen.",
+        "explainFr": "« Zomi na misato » = Treize."
+      }
+    ]
+  },
+  {
+    "id": "ln-k3c-2",
+    "stageId": "lingala-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ntuku mibale: numbers to twenty",
+    "titleFr": "Ntuku mibale : les nombres jusqu'à vingt",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi na motoba\" mean?",
+        "questionFr": "Que veut dire « Zomi na motoba » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Twenty",
+          "Sixteen",
+          "Seventeen",
+          "Nineteen"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Vingt",
+          "Seize",
+          "Dix-sept",
+          "Dix-neuf"
+        ],
+        "explain": "\"Zomi na motoba\" = Sixteen.",
+        "explainFr": "« Zomi na motoba » = Seize."
+      },
+      {
+        "id": "ln-k3c2-q2",
+        "type": "multiple-choice",
+        "question": "Which number is \"ntuku mibale\"?",
+        "questionFr": "Quel nombre est « ntuku mibale » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "10"
+        ]
+      },
+      {
+        "id": "ln-k3c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi na nsambo\" mean?",
+        "questionFr": "Que veut dire « Zomi na nsambo » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Eighteen",
+          "Twenty",
+          "Seventeen",
+          "All, everything"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Dix-huit",
+          "Vingt",
+          "Dix-sept",
+          "Tout"
+        ],
+        "explain": "\"Zomi na nsambo\" = Seventeen.",
+        "explainFr": "« Zomi na nsambo » = Dix-sept."
+      },
+      {
+        "id": "ln-k3c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi na mwambe\" mean?",
+        "questionFr": "Que veut dire « Zomi na mwambe » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Sixteen",
+          "Twenty",
+          "Eighteen",
+          "All, everything"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Seize",
+          "Vingt",
+          "Dix-huit",
+          "Tout"
+        ],
+        "explain": "\"Zomi na mwambe\" = Eighteen.",
+        "explainFr": "« Zomi na mwambe » = Dix-huit."
+      },
+      {
+        "id": "ln-k3c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi na libwa\" mean?",
+        "questionFr": "Que veut dire « Zomi na libwa » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "Nineteen",
+          "Eighteen",
+          "Twenty",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Dix-neuf",
+          "Dix-huit",
+          "Vingt",
+          "Dix-sept"
+        ],
+        "explain": "\"Zomi na libwa\" = Nineteen.",
+        "explainFr": "« Zomi na libwa » = Dix-neuf."
+      },
+      {
+        "id": "ln-k3c2-q6",
+        "type": "multiple-choice",
+        "question": "Count on: zomi na mitano, zomi na motoba, ...?",
+        "questionFr": "Continue : zomi na mitano, zomi na motoba, ... ?",
+        "correctAnswer": "Zomi na nsambo",
+        "options": [
+          "Zomi na nsambo",
+          "Zomi na minei",
+          "Ntuku mibale",
+          "Zomi na moko"
+        ]
+      },
+      {
+        "id": "ln-k3c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ntuku mibale\" mean?",
+        "questionFr": "Que veut dire « Ntuku mibale » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Nineteen",
+          "All, everything",
+          "Twenty",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Dix-neuf",
+          "Tout",
+          "Vingt",
+          "Seize"
+        ],
+        "explain": "\"Ntuku mibale\" = two tens: twenty.",
+        "explainFr": "« Ntuku mibale » = deux dizaines : vingt."
+      },
+      {
+        "id": "ln-k3c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nyonso\" mean?",
+        "questionFr": "Que veut dire « Nyonso » ?",
+        "correctAnswer": "All, everything",
+        "options": [
+          "All, everything",
+          "Seventeen",
+          "Nineteen",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Tout",
+        "optionsFr": [
+          "Tout",
+          "Dix-sept",
+          "Dix-neuf",
+          "Seize"
+        ],
+        "explain": "\"Nyonso\" = All, everything.",
+        "explainFr": "« Nyonso » = Tout."
+      },
+      {
+        "id": "ln-k3c2-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Lingala?",
+        "questionFr": "Comment dit-on « Dix-sept » en lingala ?",
+        "correctAnswer": "Zomi na nsambo",
+        "options": [
+          "Zomi na mwambe",
+          "Nyonso",
+          "Zomi na nsambo",
+          "Zomi na motoba"
+        ],
+        "explain": "\"Zomi na nsambo\" = Seventeen.",
+        "explainFr": "« Zomi na nsambo » = Dix-sept."
+      },
+      {
+        "id": "ln-k3c2-q10",
+        "type": "multiple-choice",
+        "question": "Esengo has 19 oranges. How does she say 19?",
+        "questionFr": "Esengo a 19 oranges. Comment dit-elle 19 ?",
+        "correctAnswer": "Zomi na libwa",
+        "options": [
+          "Zomi na libwa",
+          "Zomi na mwambe",
+          "Libwa",
+          "Ntuku mibale"
+        ]
+      },
+      {
+        "id": "ln-k3c2-q11",
+        "type": "type-answer",
+        "question": "Type \"Eighteen\" in Lingala",
+        "questionFr": "Écris « Dix-huit » en lingala",
+        "correctAnswer": "Zomi na mwambe",
+        "explain": "\"Zomi na mwambe\" = Eighteen.",
+        "explainFr": "« Zomi na mwambe » = Dix-huit."
+      },
+      {
+        "id": "ln-k3c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Sixteen\" in Lingala",
+        "questionFr": "Écris « Seize » en lingala",
+        "correctAnswer": "Zomi na motoba",
+        "explain": "\"Zomi na motoba\" = Sixteen.",
+        "explainFr": "« Zomi na motoba » = Seize."
+      },
+      {
+        "id": "ln-k3c2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Lingala?",
+        "questionFr": "Comment dit-on « Vingt » en lingala ?",
+        "correctAnswer": "Ntuku mibale",
+        "options": [
+          "Zomi na motoba",
+          "Zomi na nsambo",
+          "Ntuku mibale",
+          "Zomi na mwambe"
+        ],
+        "explain": "\"Ntuku mibale\" = two tens: twenty.",
+        "explainFr": "« Ntuku mibale » = deux dizaines : vingt."
+      },
+      {
+        "id": "ln-k3c2-q14",
+        "type": "type-answer",
+        "question": "Type \"twenty\" in Lingala.",
+        "questionFr": "Écris « vingt » en lingala.",
+        "correctAnswer": "Ntuku mibale"
+      },
+      {
+        "id": "ln-k3c2-q15",
+        "type": "type-answer",
+        "question": "Type \"Seventeen\" in Lingala",
+        "questionFr": "Écris « Dix-sept » en lingala",
+        "correctAnswer": "Zomi na nsambo",
+        "explain": "\"Zomi na nsambo\" = Seventeen.",
+        "explainFr": "« Zomi na nsambo » = Dix-sept."
+      },
+      {
+        "id": "ln-k3c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Lingala?",
+        "questionFr": "Comment dit-on « Dix-huit » en lingala ?",
+        "correctAnswer": "Zomi na mwambe",
+        "options": [
+          "Zomi na libwa",
+          "Ntuku mibale",
+          "Nyonso",
+          "Zomi na mwambe"
+        ],
+        "explain": "\"Zomi na mwambe\" = Eighteen.",
+        "explainFr": "« Zomi na mwambe » = Dix-huit."
+      },
+      {
+        "id": "ln-k3c2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Lingala?",
+        "questionFr": "Comment dit-on « Seize » en lingala ?",
+        "correctAnswer": "Zomi na motoba",
+        "options": [
+          "Zomi na libwa",
+          "Zomi na mwambe",
+          "Nyonso",
+          "Zomi na motoba"
+        ],
+        "explain": "\"Zomi na motoba\" = Sixteen.",
+        "explainFr": "« Zomi na motoba » = Seize."
+      },
+      {
+        "id": "ln-k3c2-q18",
+        "type": "multiple-choice",
+        "question": "\"Biso nyonso tozali ntuku mibale.\" How many are you?",
+        "questionFr": "« Biso nyonso tozali ntuku mibale. » Combien êtes-vous ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "10",
+          "2"
+        ],
+        "explain": "\"Biso nyonso\" = all of us.",
+        "explainFr": "« Biso nyonso » = nous tous."
+      },
+      {
+        "id": "ln-k3c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Lingala?",
+        "questionFr": "Comment dit-on « Dix-neuf » en lingala ?",
+        "correctAnswer": "Zomi na libwa",
+        "options": [
+          "Zomi na libwa",
+          "Zomi na motoba",
+          "Zomi na mwambe",
+          "Zomi na nsambo"
+        ],
+        "explain": "\"Zomi na libwa\" = Nineteen.",
+        "explainFr": "« Zomi na libwa » = Dix-neuf."
+      },
+      {
+        "id": "ln-k3c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"All, everything\" in Lingala?",
+        "questionFr": "Comment dit-on « Tout » en lingala ?",
+        "correctAnswer": "Nyonso",
+        "options": [
+          "Nyonso",
+          "Zomi na nsambo",
+          "Zomi na libwa",
+          "Zomi na motoba"
+        ],
+        "explain": "\"Nyonso\" = All, everything.",
+        "explainFr": "« Nyonso » = Tout."
+      }
+    ]
+  },
+  {
+    "id": "ln-k3c-3",
+    "stageId": "lingala-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ozali na mibu boni? How old are you?",
+    "titleFr": "Ozali na mibu boni ? Quel âge as-tu ?",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3c3-q1",
+        "type": "multiple-choice",
+        "question": "Kiese: \"Ozali na mibu boni?\" What does he ask?",
+        "questionFr": "Kiese : « Ozali na mibu boni ? » Que demande-t-il ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "How old are you?",
+          "What is your name?",
+          "Where do you live?",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Comment tu t'appelles ?",
+          "Où habites-tu ?",
+          "Combien ça coûte ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ozali na mibu boni?",
+          "reply": "Nazali na mibu zomi na mibale!"
+        }
+      },
+      {
+        "id": "ln-k3c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ozali na mibu boni?\" mean?",
+        "questionFr": "Que veut dire « Ozali na mibu boni? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "How old are you?",
+          "Older brother or sister",
+          "I am ... years old",
+          "Year"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Grand frère, grande sœur",
+          "J'ai ... ans",
+          "Année"
+        ],
+        "explain": "\"Ozali na mibu boni?\" = you are with how many years?",
+        "explainFr": "« Ozali na mibu boni ? » = tu as combien d'années ?"
+      },
+      {
+        "id": "ln-k3c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na mibu\" mean?",
+        "questionFr": "Que veut dire « Nazali na mibu » ?",
+        "correctAnswer": "I am ... years old",
+        "options": [
+          "I am ... years old",
+          "How old are you?",
+          "Older brother or sister",
+          "Younger brother or sister"
+        ],
+        "correctAnswerFr": "J'ai ... ans",
+        "optionsFr": [
+          "J'ai ... ans",
+          "Quel âge as-tu ?",
+          "Grand frère, grande sœur",
+          "Petit frère, petite sœur"
+        ],
+        "explain": "\"Nazali na mibu zomi\" = I am ten.",
+        "explainFr": "« Nazali na mibu zomi » = j'ai dix ans."
+      },
+      {
+        "id": "ln-k3c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mibu\" mean?",
+        "questionFr": "Que veut dire « Mibu » ?",
+        "correctAnswer": "Years",
+        "options": [
+          "Years",
+          "Older brother or sister",
+          "I am ... years old",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Ans",
+        "optionsFr": [
+          "Ans",
+          "Grand frère, grande sœur",
+          "J'ai ... ans",
+          "Quel âge as-tu ?"
+        ],
+        "explain": "\"Mibu\" = Years.",
+        "explainFr": "« Mibu » = Ans."
+      },
+      {
+        "id": "ln-k3c3-q5",
+        "type": "multiple-choice",
+        "question": "Kiese: \"Nazali na mibu zomi na mibale.\" How old is he?",
+        "questionFr": "Kiese : « Nazali na mibu zomi na mibale. » Quel âge a-t-il ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "ln-k3c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mobu\" mean?",
+        "questionFr": "Que veut dire « Mobu » ?",
+        "correctAnswer": "Year",
+        "options": [
+          "How old are you?",
+          "Older brother or sister",
+          "Years",
+          "Year"
+        ],
+        "correctAnswerFr": "Année",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Grand frère, grande sœur",
+          "Ans",
+          "Année"
+        ],
+        "explain": "\"Mobu\" = Year.",
+        "explainFr": "« Mobu » = Année."
+      },
+      {
+        "id": "ln-k3c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yaya\" mean?",
+        "questionFr": "Que veut dire « Yaya » ?",
+        "correctAnswer": "Older brother or sister",
+        "options": [
+          "Younger brother or sister",
+          "I am ... years old",
+          "Older brother or sister",
+          "Year"
+        ],
+        "correctAnswerFr": "Grand frère, grande sœur",
+        "optionsFr": [
+          "Petit frère, petite sœur",
+          "J'ai ... ans",
+          "Grand frère, grande sœur",
+          "Année"
+        ],
+        "explain": "\"Yaya\" = Older brother or sister.",
+        "explainFr": "« Yaya » = Grand frère, grande sœur."
+      },
+      {
+        "id": "ln-k3c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Leki\" mean?",
+        "questionFr": "Que veut dire « Leki » ?",
+        "correctAnswer": "Younger brother or sister",
+        "options": [
+          "Older brother or sister",
+          "I am ... years old",
+          "How old are you?",
+          "Younger brother or sister"
+        ],
+        "correctAnswerFr": "Petit frère, petite sœur",
+        "optionsFr": [
+          "Grand frère, grande sœur",
+          "J'ai ... ans",
+          "Quel âge as-tu ?",
+          "Petit frère, petite sœur"
+        ],
+        "explain": "\"Leki\" = Younger brother or sister.",
+        "explainFr": "« Leki » = Petit frère, petite sœur."
+      },
+      {
+        "id": "ln-k3c3-q9",
+        "type": "type-answer",
+        "question": "Say you are ten years old.",
+        "questionFr": "Dis que tu as dix ans.",
+        "correctAnswer": "Nazali na mibu zomi"
+      },
+      {
+        "id": "ln-k3c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger brother or sister\" in Lingala?",
+        "questionFr": "Comment dit-on « Petit frère, petite sœur » en lingala ?",
+        "correctAnswer": "Leki",
+        "options": [
+          "Yaya",
+          "Leki",
+          "Ozali na mibu boni?",
+          "Nazali na mibu"
+        ],
+        "explain": "\"Leki\" = Younger brother or sister.",
+        "explainFr": "« Leki » = Petit frère, petite sœur."
+      },
+      {
+        "id": "ln-k3c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Years\" in Lingala?",
+        "questionFr": "Comment dit-on « Ans » en lingala ?",
+        "correctAnswer": "Mibu",
+        "options": [
+          "Mibu",
+          "Yaya",
+          "Mobu",
+          "Nazali na mibu"
+        ],
+        "explain": "\"Mibu\" = Years.",
+        "explainFr": "« Mibu » = Ans."
+      },
+      {
+        "id": "ln-k3c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Year\" in Lingala",
+        "questionFr": "Écris « Année » en lingala",
+        "correctAnswer": "Mobu",
+        "explain": "\"Mobu\" = Year.",
+        "explainFr": "« Mobu » = Année."
+      },
+      {
+        "id": "ln-k3c3-q13",
+        "type": "multiple-choice",
+        "question": "Esengo is 14, Kiese 12. Who is the \"yaya\"?",
+        "questionFr": "Esengo a 14 ans, Kiese 12. Qui est le « yaya » ?",
+        "correctAnswer": "Esengo",
+        "options": [
+          "Esengo",
+          "Kiese",
+          "Both",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Esengo",
+        "optionsFr": [
+          "Esengo",
+          "Kiese",
+          "Les deux",
+          "Personne"
+        ],
+        "explain": "\"Yaya\" = the older one: Esengo. Kiese is her \"leki\".",
+        "explainFr": "« Yaya » = l'aînée : Esengo. Kiese est son « leki »."
+      },
+      {
+        "id": "ln-k3c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Year\" in Lingala?",
+        "questionFr": "Comment dit-on « Année » en lingala ?",
+        "correctAnswer": "Mobu",
+        "options": [
+          "Mobu",
+          "Yaya",
+          "Mibu",
+          "Ozali na mibu boni?"
+        ],
+        "explain": "\"Mobu\" = Year.",
+        "explainFr": "« Mobu » = Année."
+      },
+      {
+        "id": "ln-k3c3-q15",
+        "type": "type-answer",
+        "question": "Type \"I am ... years old\" in Lingala",
+        "questionFr": "Écris « J'ai ... ans » en lingala",
+        "correctAnswer": "Nazali na mibu",
+        "explain": "\"Nazali na mibu zomi\" = I am ten.",
+        "explainFr": "« Nazali na mibu zomi » = j'ai dix ans."
+      },
+      {
+        "id": "ln-k3c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older brother or sister\" in Lingala?",
+        "questionFr": "Comment dit-on « Grand frère, grande sœur » en lingala ?",
+        "correctAnswer": "Yaya",
+        "options": [
+          "Yaya",
+          "Mibu",
+          "Leki",
+          "Mobu"
+        ],
+        "explain": "\"Yaya\" = Older brother or sister.",
+        "explainFr": "« Yaya » = Grand frère, grande sœur."
+      },
+      {
+        "id": "ln-k3c3-q17",
+        "type": "multiple-choice",
+        "question": "Koko: \"Nazali na mibu ntuku nsambo.\" Is he young?",
+        "questionFr": "Koko : « Nazali na mibu ntuku nsambo. » Est-il jeune ?",
+        "correctAnswer": "No, he is 70",
+        "options": [
+          "No, he is 70",
+          "Yes, he is 7",
+          "Yes, he is 17",
+          "No, he is 20"
+        ],
+        "correctAnswerFr": "Non, il a 70 ans",
+        "optionsFr": [
+          "Non, il a 70 ans",
+          "Oui, il a 7 ans",
+          "Oui, il a 17 ans",
+          "Non, il a 20 ans"
+        ],
+        "explain": "\"Ntuku nsambo\" = seven tens: seventy.",
+        "explainFr": "« Ntuku nsambo » = sept dizaines : soixante-dix."
+      },
+      {
+        "id": "ln-k3c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Lingala?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en lingala ?",
+        "correctAnswer": "Ozali na mibu boni?",
+        "options": [
+          "Leki",
+          "Mobu",
+          "Ozali na mibu boni?",
+          "Nazali na mibu"
+        ],
+        "explain": "\"Ozali na mibu boni?\" = you are with how many years?",
+        "explainFr": "« Ozali na mibu boni ? » = tu as combien d'années ?"
+      },
+      {
+        "id": "ln-k3c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ... years old\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai ... ans » en lingala ?",
+        "correctAnswer": "Nazali na mibu",
+        "options": [
+          "Nazali na mibu",
+          "Ozali na mibu boni?",
+          "Leki",
+          "Yaya"
+        ],
+        "explain": "\"Nazali na mibu zomi\" = I am ten.",
+        "explainFr": "« Nazali na mibu zomi » = j'ai dix ans."
+      },
+      {
+        "id": "ln-k3c3-q20",
+        "type": "type-answer",
+        "question": "Type \"Years\" in Lingala",
+        "questionFr": "Écris « Ans » en lingala",
+        "correctAnswer": "Mibu",
+        "explain": "\"Mibu\" = Years.",
+        "explainFr": "« Mibu » = Ans."
+      }
+    ]
+  },
+  {
+    "id": "ln-k3c-4",
+    "stageId": "lingala-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Mbotama malamu! Birthdays",
+    "titleFr": "Mbotama malamu ! Les anniversaires",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3c4-q1",
+        "type": "multiple-choice",
+        "question": "Esengo: \"Lelo ezali mokolo ya mbotama na ngai!\" What do you say?",
+        "questionFr": "Esengo : « Lelo ezali mokolo ya mbotama na ngai ! » Que dis-tu ?",
+        "correctAnswer": "Mbotama malamu!",
+        "options": [
+          "Mbotama malamu!",
+          "Kende malamu!",
+          "Limbisa ngai!",
+          "Bokanga minoko!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Lelo ezali mokolo ya mbotama na ngai!",
+          "wave": true,
+          "reply": "Matondi!"
+        }
+      },
+      {
+        "id": "ln-k3c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mokolo ya mbotama\" mean?",
+        "questionFr": "Que veut dire « Mokolo ya mbotama » ?",
+        "correctAnswer": "Birthday",
+        "options": [
+          "Birthday",
+          "Joy",
+          "Today is my birthday",
+          "God bless you"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Anniversaire",
+          "Joie",
+          "Aujourd'hui c'est mon anniversaire",
+          "Que Dieu te bénisse"
+        ],
+        "explain": "\"Mokolo\" = day, \"mbotama\" = birth.",
+        "explainFr": "« Mokolo » = jour, « mbotama » = naissance."
+      },
+      {
+        "id": "ln-k3c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mbotama malamu\" mean?",
+        "questionFr": "Que veut dire « Mbotama malamu » ?",
+        "correctAnswer": "Happy birthday",
+        "options": [
+          "Birthday",
+          "Happy birthday",
+          "Today is my birthday",
+          "Gift"
+        ],
+        "correctAnswerFr": "Joyeux anniversaire",
+        "optionsFr": [
+          "Anniversaire",
+          "Joyeux anniversaire",
+          "Aujourd'hui c'est mon anniversaire",
+          "Cadeau"
+        ],
+        "explain": "\"Mbotama malamu\" = Happy birthday.",
+        "explainFr": "« Mbotama malamu » = Joyeux anniversaire."
+      },
+      {
+        "id": "ln-k3c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nzambe apambola yo\" mean?",
+        "questionFr": "Que veut dire « Nzambe apambola yo » ?",
+        "correctAnswer": "God bless you",
+        "options": [
+          "Birthday",
+          "Joy",
+          "God bless you",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Que Dieu te bénisse",
+        "optionsFr": [
+          "Anniversaire",
+          "Joie",
+          "Que Dieu te bénisse",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Nzambe apambola yo\" = may God bless you: said at birthdays and feasts.",
+        "explainFr": "« Nzambe apambola yo » = que Dieu te bénisse : aux anniversaires et aux fêtes."
+      },
+      {
+        "id": "ln-k3c4-q5",
+        "type": "multiple-choice",
+        "question": "You give Esengo a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Esengo. Comment ça se dit ?",
+        "correctAnswer": "Likabo",
+        "options": [
+          "Likabo",
+          "Esengo",
+          "Mbotama",
+          "Mobu"
+        ]
+      },
+      {
+        "id": "ln-k3c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Likabo\" mean?",
+        "questionFr": "Que veut dire « Likabo » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Happy birthday",
+          "Gift",
+          "Birthday",
+          "God bless you"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Joyeux anniversaire",
+          "Cadeau",
+          "Anniversaire",
+          "Que Dieu te bénisse"
+        ],
+        "explain": "\"Likabo\" = Gift.",
+        "explainFr": "« Likabo » = Cadeau."
+      },
+      {
+        "id": "ln-k3c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Esengo\" mean?",
+        "questionFr": "Que veut dire « Esengo » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "God bless you",
+          "Birthday",
+          "Today is my birthday",
+          "Joy"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Que Dieu te bénisse",
+          "Anniversaire",
+          "Aujourd'hui c'est mon anniversaire",
+          "Joie"
+        ],
+        "explain": "\"Esengo\" = joy: it is also a name, like our Esengo.",
+        "explainFr": "« Esengo » = joie : c'est aussi un prénom, comme notre Esengo."
+      },
+      {
+        "id": "ln-k3c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Lelo ezali mokolo ya mbotama na ngai\" mean?",
+        "questionFr": "Que veut dire « Lelo ezali mokolo ya mbotama na ngai » ?",
+        "correctAnswer": "Today is my birthday",
+        "options": [
+          "Today is my birthday",
+          "Gift",
+          "Happy birthday",
+          "Birthday"
+        ],
+        "correctAnswerFr": "Aujourd'hui c'est mon anniversaire",
+        "optionsFr": [
+          "Aujourd'hui c'est mon anniversaire",
+          "Cadeau",
+          "Joyeux anniversaire",
+          "Anniversaire"
+        ],
+        "explain": "\"Lelo ezali mokolo ya mbotama na ngai\" = Today is my birthday.",
+        "explainFr": "« Lelo ezali mokolo ya mbotama na ngai » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "ln-k3c4-q9",
+        "type": "multiple-choice",
+        "question": "Esengo is 13 today. How does she say it?",
+        "questionFr": "Esengo a 13 ans aujourd'hui. Comment le dit-elle ?",
+        "correctAnswer": "Nazali na mibu zomi na misato",
+        "options": [
+          "Nazali na mibu zomi na misato",
+          "Nazali na mibu misato",
+          "Nazali na mibu ntuku misato",
+          "Nazali na mibu zomi"
+        ]
+      },
+      {
+        "id": "ln-k3c4-q10",
+        "type": "type-answer",
+        "question": "Type \"God bless you\" in Lingala",
+        "questionFr": "Écris « Que Dieu te bénisse » en lingala",
+        "correctAnswer": "Nzambe apambola yo",
+        "explain": "\"Nzambe apambola yo\" = may God bless you: said at birthdays and feasts.",
+        "explainFr": "« Nzambe apambola yo » = que Dieu te bénisse : aux anniversaires et aux fêtes."
+      },
+      {
+        "id": "ln-k3c4-q11",
+        "type": "type-answer",
+        "question": "Type \"Birthday\" in Lingala",
+        "questionFr": "Écris « Anniversaire » en lingala",
+        "correctAnswer": "Mokolo ya mbotama",
+        "explain": "\"Mokolo\" = day, \"mbotama\" = birth.",
+        "explainFr": "« Mokolo » = jour, « mbotama » = naissance."
+      },
+      {
+        "id": "ln-k3c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Lingala?",
+        "questionFr": "Comment dit-on « Cadeau » en lingala ?",
+        "correctAnswer": "Likabo",
+        "options": [
+          "Likabo",
+          "Mbotama malamu",
+          "Mokolo ya mbotama",
+          "Esengo"
+        ],
+        "explain": "\"Likabo\" = Gift.",
+        "explainFr": "« Likabo » = Cadeau."
+      },
+      {
+        "id": "ln-k3c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Memela bilei, ezali mokolo ya mbotama ya Esengo!\"",
+        "questionFr": "Fais ce que demande Esengo : « Memela bilei, ezali mokolo ya mbotama ya Esengo! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "A birthday meal: bring the food.",
+        "explainFr": "Un repas d'anniversaire : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela bilei, ezali mokolo ya mbotama ya Esengo!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k3c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Lingala?",
+        "questionFr": "Comment dit-on « Joie » en lingala ?",
+        "correctAnswer": "Esengo",
+        "options": [
+          "Esengo",
+          "Mokolo ya mbotama",
+          "Lelo ezali mokolo ya mbotama na ngai",
+          "Nzambe apambola yo"
+        ],
+        "explain": "\"Esengo\" = joy: it is also a name, like our Esengo.",
+        "explainFr": "« Esengo » = joie : c'est aussi un prénom, comme notre Esengo."
+      },
+      {
+        "id": "ln-k3c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy birthday\" in Lingala?",
+        "questionFr": "Comment dit-on « Joyeux anniversaire » en lingala ?",
+        "correctAnswer": "Mbotama malamu",
+        "options": [
+          "Likabo",
+          "Lelo ezali mokolo ya mbotama na ngai",
+          "Mbotama malamu",
+          "Nzambe apambola yo"
+        ],
+        "explain": "\"Mbotama malamu\" = Happy birthday.",
+        "explainFr": "« Mbotama malamu » = Joyeux anniversaire."
+      },
+      {
+        "id": "ln-k3c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birthday\" in Lingala?",
+        "questionFr": "Comment dit-on « Anniversaire » en lingala ?",
+        "correctAnswer": "Mokolo ya mbotama",
+        "options": [
+          "Likabo",
+          "Esengo",
+          "Mokolo ya mbotama",
+          "Lelo ezali mokolo ya mbotama na ngai"
+        ],
+        "explain": "\"Mokolo\" = day, \"mbotama\" = birth.",
+        "explainFr": "« Mokolo » = jour, « mbotama » = naissance."
+      },
+      {
+        "id": "ln-k3c4-q17",
+        "type": "type-answer",
+        "question": "Wish Esengo a happy birthday.",
+        "questionFr": "Souhaite un joyeux anniversaire à Esengo.",
+        "correctAnswer": "Mbotama malamu"
+      },
+      {
+        "id": "ln-k3c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today is my birthday\" in Lingala?",
+        "questionFr": "Comment dit-on « Aujourd'hui c'est mon anniversaire » en lingala ?",
+        "correctAnswer": "Lelo ezali mokolo ya mbotama na ngai",
+        "options": [
+          "Likabo",
+          "Mbotama malamu",
+          "Nzambe apambola yo",
+          "Lelo ezali mokolo ya mbotama na ngai"
+        ],
+        "explain": "\"Lelo ezali mokolo ya mbotama na ngai\" = Today is my birthday.",
+        "explainFr": "« Lelo ezali mokolo ya mbotama na ngai » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "ln-k3c4-q19",
+        "type": "type-answer",
+        "question": "Type \"Happy birthday\" in Lingala",
+        "questionFr": "Écris « Joyeux anniversaire » en lingala",
+        "correctAnswer": "Mbotama malamu",
+        "explain": "\"Mbotama malamu\" = Happy birthday.",
+        "explainFr": "« Mbotama malamu » = Joyeux anniversaire."
+      },
+      {
+        "id": "ln-k3c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"God bless you\" in Lingala?",
+        "questionFr": "Comment dit-on « Que Dieu te bénisse » en lingala ?",
+        "correctAnswer": "Nzambe apambola yo",
+        "options": [
+          "Lelo ezali mokolo ya mbotama na ngai",
+          "Likabo",
+          "Mokolo ya mbotama",
+          "Nzambe apambola yo"
+        ],
+        "explain": "\"Nzambe apambola yo\" = may God bless you: said at birthdays and feasts.",
+        "explainFr": "« Nzambe apambola yo » = que Dieu te bénisse : aux anniversaires et aux fêtes."
+      }
+    ]
+  },
+  {
+    "id": "ln-k3c-5",
+    "stageId": "lingala-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the numbers chest",
+    "titleFr": "Révision : le coffre des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Lingala?",
+        "questionFr": "Comment dit-on « Huit » en lingala ?",
+        "correctAnswer": "Mwambe",
+        "options": [
+          "Zomi na misato",
+          "Mwambe",
+          "Zomi na moko",
+          "Zomi na minei"
+        ],
+        "explain": "\"Mwambe\" = Eight.",
+        "explainFr": "« Mwambe » = Huit."
+      },
+      {
+        "id": "ln-k3c5-q2",
+        "type": "multiple-choice",
+        "question": "How is \"eleven\" made in Lingala?",
+        "questionFr": "Comment se forme « onze » en lingala ?",
+        "correctAnswer": "Ten and one: zomi na moko",
+        "options": [
+          "Ten and one: zomi na moko",
+          "Two fives",
+          "A new word",
+          "Twenty minus nine"
+        ],
+        "correctAnswerFr": "Dix et un : zomi na moko",
+        "optionsFr": [
+          "Dix et un : zomi na moko",
+          "Deux cinq",
+          "Un mot nouveau",
+          "Vingt moins neuf"
+        ]
+      },
+      {
+        "id": "ln-k3c5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Memela bilei, ezali mokolo ya mbotama ya Esengo!\"",
+        "questionFr": "Fais ce que demande Esengo : « Memela bilei, ezali mokolo ya mbotama ya Esengo! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "A birthday meal: bring the food.",
+        "explainFr": "Un repas d'anniversaire : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela bilei, ezali mokolo ya mbotama ya Esengo!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k3c5-q4",
+        "type": "type-answer",
+        "question": "Type \"Eighteen\" in Lingala",
+        "questionFr": "Écris « Dix-huit » en lingala",
+        "correctAnswer": "Zomi na mwambe",
+        "explain": "\"Zomi na mwambe\" = Eighteen.",
+        "explainFr": "« Zomi na mwambe » = Dix-huit."
+      },
+      {
+        "id": "ln-k3c5-q5",
+        "type": "type-answer",
+        "question": "Type \"Sixteen\" in Lingala",
+        "questionFr": "Écris « Seize » en lingala",
+        "correctAnswer": "Zomi na motoba",
+        "explain": "\"Zomi na motoba\" = Sixteen.",
+        "explainFr": "« Zomi na motoba » = Seize."
+      },
+      {
+        "id": "ln-k3c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na mibu\" mean?",
+        "questionFr": "Que veut dire « Nazali na mibu » ?",
+        "correctAnswer": "I am ... years old",
+        "options": [
+          "I am ... years old",
+          "How old are you?",
+          "Older brother or sister",
+          "Younger brother or sister"
+        ],
+        "correctAnswerFr": "J'ai ... ans",
+        "optionsFr": [
+          "J'ai ... ans",
+          "Quel âge as-tu ?",
+          "Grand frère, grande sœur",
+          "Petit frère, petite sœur"
+        ],
+        "explain": "\"Nazali na mibu zomi\" = I am ten.",
+        "explainFr": "« Nazali na mibu zomi » = j'ai dix ans."
+      },
+      {
+        "id": "ln-k3c5-q7",
+        "type": "multiple-choice",
+        "question": "Esengo has 19 oranges. How does she say 19?",
+        "questionFr": "Esengo a 19 oranges. Comment dit-elle 19 ?",
+        "correctAnswer": "Zomi na libwa",
+        "options": [
+          "Zomi na libwa",
+          "Zomi na mwambe",
+          "Libwa",
+          "Ntuku mibale"
+        ]
+      },
+      {
+        "id": "ln-k3c5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nzambe apambola yo\" mean?",
+        "questionFr": "Que veut dire « Nzambe apambola yo » ?",
+        "correctAnswer": "God bless you",
+        "options": [
+          "Birthday",
+          "Joy",
+          "God bless you",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Que Dieu te bénisse",
+        "optionsFr": [
+          "Anniversaire",
+          "Joie",
+          "Que Dieu te bénisse",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Nzambe apambola yo\" = may God bless you: said at birthdays and feasts.",
+        "explainFr": "« Nzambe apambola yo » = que Dieu te bénisse : aux anniversaires et aux fêtes."
+      },
+      {
+        "id": "ln-k3c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy birthday\" in Lingala?",
+        "questionFr": "Comment dit-on « Joyeux anniversaire » en lingala ?",
+        "correctAnswer": "Mbotama malamu",
+        "options": [
+          "Likabo",
+          "Lelo ezali mokolo ya mbotama na ngai",
+          "Mbotama malamu",
+          "Nzambe apambola yo"
+        ],
+        "explain": "\"Mbotama malamu\" = Happy birthday.",
+        "explainFr": "« Mbotama malamu » = Joyeux anniversaire."
+      },
+      {
+        "id": "ln-k3c5-q10",
+        "type": "multiple-choice",
+        "question": "You give Esengo a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Esengo. Comment ça se dit ?",
+        "correctAnswer": "Likabo",
+        "options": [
+          "Likabo",
+          "Esengo",
+          "Mbotama",
+          "Mobu"
+        ]
+      },
+      {
+        "id": "ln-k3c5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Lelo ezali mokolo ya mbotama na ngai\" mean?",
+        "questionFr": "Que veut dire « Lelo ezali mokolo ya mbotama na ngai » ?",
+        "correctAnswer": "Today is my birthday",
+        "options": [
+          "Today is my birthday",
+          "Gift",
+          "Happy birthday",
+          "Birthday"
+        ],
+        "correctAnswerFr": "Aujourd'hui c'est mon anniversaire",
+        "optionsFr": [
+          "Aujourd'hui c'est mon anniversaire",
+          "Cadeau",
+          "Joyeux anniversaire",
+          "Anniversaire"
+        ],
+        "explain": "\"Lelo ezali mokolo ya mbotama na ngai\" = Today is my birthday.",
+        "explainFr": "« Lelo ezali mokolo ya mbotama na ngai » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "ln-k3c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Lingala?",
+        "questionFr": "Comment dit-on « Seize » en lingala ?",
+        "correctAnswer": "Zomi na motoba",
+        "options": [
+          "Zomi na libwa",
+          "Zomi na mwambe",
+          "Nyonso",
+          "Zomi na motoba"
+        ],
+        "explain": "\"Zomi na motoba\" = Sixteen.",
+        "explainFr": "« Zomi na motoba » = Seize."
+      },
+      {
+        "id": "ln-k3c5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Year\" in Lingala?",
+        "questionFr": "Comment dit-on « Année » en lingala ?",
+        "correctAnswer": "Mobu",
+        "options": [
+          "Mobu",
+          "Yaya",
+          "Mibu",
+          "Ozali na mibu boni?"
+        ],
+        "explain": "\"Mobu\" = Year.",
+        "explainFr": "« Mobu » = Année."
+      },
+      {
+        "id": "ln-k3c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven\" in Lingala?",
+        "questionFr": "Comment dit-on « Onze » en lingala ?",
+        "correctAnswer": "Zomi na moko",
+        "options": [
+          "Zomi na moko",
+          "Mwambe",
+          "Zomi na mitano",
+          "Zomi na mibale"
+        ],
+        "explain": "\"Zomi na moko\" = ten and one: eleven.",
+        "explainFr": "« Zomi na moko » = dix et un : onze."
+      },
+      {
+        "id": "ln-k3c5-q15",
+        "type": "multiple-choice",
+        "question": "Koko: \"Nazali na mibu ntuku nsambo.\" Is he young?",
+        "questionFr": "Koko : « Nazali na mibu ntuku nsambo. » Est-il jeune ?",
+        "correctAnswer": "No, he is 70",
+        "options": [
+          "No, he is 70",
+          "Yes, he is 7",
+          "Yes, he is 17",
+          "No, he is 20"
+        ],
+        "correctAnswerFr": "Non, il a 70 ans",
+        "optionsFr": [
+          "Non, il a 70 ans",
+          "Oui, il a 7 ans",
+          "Oui, il a 17 ans",
+          "Non, il a 20 ans"
+        ],
+        "explain": "\"Ntuku nsambo\" = seven tens: seventy.",
+        "explainFr": "« Ntuku nsambo » = sept dizaines : soixante-dix."
+      },
+      {
+        "id": "ln-k3c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Lingala?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en lingala ?",
+        "correctAnswer": "Ozali na mibu boni?",
+        "options": [
+          "Leki",
+          "Mobu",
+          "Ozali na mibu boni?",
+          "Nazali na mibu"
+        ],
+        "explain": "\"Ozali na mibu boni?\" = you are with how many years?",
+        "explainFr": "« Ozali na mibu boni ? » = tu as combien d'années ?"
+      },
+      {
+        "id": "ln-k3c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi na mibale\" mean?",
+        "questionFr": "Que veut dire « Zomi na mibale » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Twelve",
+          "Eight",
+          "Fifteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Douze",
+          "Huit",
+          "Quinze",
+          "Onze"
+        ],
+        "explain": "\"Zomi na mibale\" = Twelve.",
+        "explainFr": "« Zomi na mibale » = Douze."
+      },
+      {
+        "id": "ln-k3c5-q18",
+        "type": "multiple-choice",
+        "question": "Esengo is 14, Kiese 12. Who is the \"yaya\"?",
+        "questionFr": "Esengo a 14 ans, Kiese 12. Qui est le « yaya » ?",
+        "correctAnswer": "Esengo",
+        "options": [
+          "Esengo",
+          "Kiese",
+          "Both",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Esengo",
+        "optionsFr": [
+          "Esengo",
+          "Kiese",
+          "Les deux",
+          "Personne"
+        ],
+        "explain": "\"Yaya\" = the older one: Esengo. Kiese is her \"leki\".",
+        "explainFr": "« Yaya » = l'aînée : Esengo. Kiese est son « leki »."
+      },
+      {
+        "id": "ln-k3c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi na mwambe\" mean?",
+        "questionFr": "Que veut dire « Zomi na mwambe » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Sixteen",
+          "Twenty",
+          "Eighteen",
+          "All, everything"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Seize",
+          "Vingt",
+          "Dix-huit",
+          "Tout"
+        ],
+        "explain": "\"Zomi na mwambe\" = Eighteen.",
+        "explainFr": "« Zomi na mwambe » = Dix-huit."
+      },
+      {
+        "id": "ln-k3c5-q20",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe asks: \"Pilipili libwa, palado.\" Give the right number.",
+        "questionFr": "Koko Ndombe demande : « Pilipili libwa, palado. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Libwa\" = nine.",
+        "explainFr": "« Libwa » = neuf.",
+        "act": {
+          "scene": "food",
+          "line": "Pilipili libwa, palado.",
+          "npc": "elder",
+          "count": "pepper"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k3c-6",
+    "stageId": "lingala-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Esengo's birthday",
+    "titleFr": "L'anniversaire d'Esengo",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3c6-q1",
+        "type": "multiple-choice",
+        "question": "Esengo's birthday party. Kiese asks her \"Ozali na mibu boni?\" She is 13. What does she say?",
+        "questionFr": "La fête d'Esengo. Kiese lui demande « Ozali na mibu boni ? » Elle a 13 ans. Que dit-elle ?",
+        "correctAnswer": "Nazali na mibu zomi na misato",
+        "options": [
+          "Nazali na mibu zomi na misato",
+          "Nazali na mibu zomi na motoba",
+          "Nazali na mibu ntuku mibale",
+          "Nayebi te"
+        ]
+      },
+      {
+        "id": "ln-k3c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Lingala?",
+        "questionFr": "Comment dit-on « Vingt » en lingala ?",
+        "correctAnswer": "Ntuku mibale",
+        "options": [
+          "Zomi na motoba",
+          "Zomi na nsambo",
+          "Ntuku mibale",
+          "Zomi na mwambe"
+        ],
+        "explain": "\"Ntuku mibale\" = two tens: twenty.",
+        "explainFr": "« Ntuku mibale » = deux dizaines : vingt."
+      },
+      {
+        "id": "ln-k3c6-q3",
+        "type": "multiple-choice",
+        "question": "Koko: \"Nazali na mibu ntuku nsambo.\" Is he young?",
+        "questionFr": "Koko : « Nazali na mibu ntuku nsambo. » Est-il jeune ?",
+        "correctAnswer": "No, he is 70",
+        "options": [
+          "No, he is 70",
+          "Yes, he is 7",
+          "Yes, he is 17",
+          "No, he is 20"
+        ],
+        "correctAnswerFr": "Non, il a 70 ans",
+        "optionsFr": [
+          "Non, il a 70 ans",
+          "Oui, il a 7 ans",
+          "Oui, il a 17 ans",
+          "Non, il a 20 ans"
+        ],
+        "explain": "\"Ntuku nsambo\" = seven tens: seventy.",
+        "explainFr": "« Ntuku nsambo » = sept dizaines : soixante-dix."
+      },
+      {
+        "id": "ln-k3c6-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birthday\" in Lingala?",
+        "questionFr": "Comment dit-on « Anniversaire » en lingala ?",
+        "correctAnswer": "Mokolo ya mbotama",
+        "options": [
+          "Likabo",
+          "Esengo",
+          "Mokolo ya mbotama",
+          "Lelo ezali mokolo ya mbotama na ngai"
+        ],
+        "explain": "\"Mokolo\" = day, \"mbotama\" = birth.",
+        "explainFr": "« Mokolo » = jour, « mbotama » = naissance."
+      },
+      {
+        "id": "ln-k3c6-q5",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Memela ngai sani zomi.\" Give the right number.",
+        "questionFr": "Esengo demande : « Memela ngai sani zomi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela ngai sani zomi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ln-k3c6-q6",
+        "type": "type-answer",
+        "question": "Wish Esengo a happy birthday.",
+        "questionFr": "Souhaite un joyeux anniversaire à Esengo.",
+        "correctAnswer": "Mbotama malamu"
+      },
+      {
+        "id": "ln-k3c6-q7",
+        "type": "type-answer",
+        "question": "Type \"Eleven\" in Lingala",
+        "questionFr": "Écris « Onze » en lingala",
+        "correctAnswer": "Zomi na moko",
+        "explain": "\"Zomi na moko\" = ten and one: eleven.",
+        "explainFr": "« Zomi na moko » = dix et un : onze."
+      },
+      {
+        "id": "ln-k3c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Lingala?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en lingala ?",
+        "correctAnswer": "Ozali na mibu boni?",
+        "options": [
+          "Leki",
+          "Mobu",
+          "Ozali na mibu boni?",
+          "Nazali na mibu"
+        ],
+        "explain": "\"Ozali na mibu boni?\" = you are with how many years?",
+        "explainFr": "« Ozali na mibu boni ? » = tu as combien d'années ?"
+      },
+      {
+        "id": "ln-k3c6-q9",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Pesa ngai makemba mwambe.\" Give the right number.",
+        "questionFr": "Esengo demande : « Pesa ngai makemba mwambe. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight plantains to fry.",
+        "explainFr": "Huit plantains à frire.",
+        "act": {
+          "scene": "food",
+          "line": "Pesa ngai makemba mwambe.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ln-k3c6-q10",
+        "type": "type-answer",
+        "question": "Type \"God bless you\" in Lingala",
+        "questionFr": "Écris « Que Dieu te bénisse » en lingala",
+        "correctAnswer": "Nzambe apambola yo",
+        "explain": "\"Nzambe apambola yo\" = may God bless you: said at birthdays and feasts.",
+        "explainFr": "« Nzambe apambola yo » = que Dieu te bénisse : aux anniversaires et aux fêtes."
+      },
+      {
+        "id": "ln-k3c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Lingala?",
+        "questionFr": "Comment dit-on « Huit » en lingala ?",
+        "correctAnswer": "Mwambe",
+        "options": [
+          "Zomi na misato",
+          "Mwambe",
+          "Zomi na moko",
+          "Zomi na minei"
+        ],
+        "explain": "\"Mwambe\" = Eight.",
+        "explainFr": "« Mwambe » = Huit."
+      },
+      {
+        "id": "ln-k3c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi na nsambo\" mean?",
+        "questionFr": "Que veut dire « Zomi na nsambo » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Eighteen",
+          "Twenty",
+          "Seventeen",
+          "All, everything"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Dix-huit",
+          "Vingt",
+          "Dix-sept",
+          "Tout"
+        ],
+        "explain": "\"Zomi na nsambo\" = Seventeen.",
+        "explainFr": "« Zomi na nsambo » = Dix-sept."
+      },
+      {
+        "id": "ln-k3c6-q13",
+        "type": "multiple-choice",
+        "question": "Everyone sings for Esengo. What do they say?",
+        "questionFr": "Tout le monde chante pour Esengo. Que disent-ils ?",
+        "correctAnswer": "Mbotama malamu",
+        "options": [
+          "Mbotama malamu",
+          "Kende malamu",
+          "Tikala malamu",
+          "Limbisa ngai"
+        ]
+      },
+      {
+        "id": "ln-k3c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Nyonso\" mean?",
+        "questionFr": "Que veut dire « Nyonso » ?",
+        "correctAnswer": "All, everything",
+        "options": [
+          "All, everything",
+          "Seventeen",
+          "Nineteen",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Tout",
+        "optionsFr": [
+          "Tout",
+          "Dix-sept",
+          "Dix-neuf",
+          "Seize"
+        ],
+        "explain": "\"Nyonso\" = All, everything.",
+        "explainFr": "« Nyonso » = Tout."
+      },
+      {
+        "id": "ln-k3c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ... years old\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai ... ans » en lingala ?",
+        "correctAnswer": "Nazali na mibu",
+        "options": [
+          "Nazali na mibu",
+          "Ozali na mibu boni?",
+          "Leki",
+          "Yaya"
+        ],
+        "explain": "\"Nazali na mibu zomi\" = I am ten.",
+        "explainFr": "« Nazali na mibu zomi » = j'ai dix ans."
+      },
+      {
+        "id": "ln-k3c6-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Ozali na mibu boni?\" mean?",
+        "questionFr": "Que veut dire « Ozali na mibu boni? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "How old are you?",
+          "Older brother or sister",
+          "I am ... years old",
+          "Year"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Grand frère, grande sœur",
+          "J'ai ... ans",
+          "Année"
+        ],
+        "explain": "\"Ozali na mibu boni?\" = you are with how many years?",
+        "explainFr": "« Ozali na mibu boni ? » = tu as combien d'années ?"
+      },
+      {
+        "id": "ln-k3c6-q17",
+        "type": "multiple-choice",
+        "question": "20 friends come. How many?",
+        "questionFr": "20 amis viennent. Combien ?",
+        "correctAnswer": "Ntuku mibale",
+        "options": [
+          "Ntuku mibale",
+          "Zomi na mibale",
+          "Zomi",
+          "Zomi na mitano"
+        ]
+      },
+      {
+        "id": "ln-k3c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi na mwambe\" mean?",
+        "questionFr": "Que veut dire « Zomi na mwambe » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Sixteen",
+          "Twenty",
+          "Eighteen",
+          "All, everything"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Seize",
+          "Vingt",
+          "Dix-huit",
+          "Tout"
+        ],
+        "explain": "\"Zomi na mwambe\" = Eighteen.",
+        "explainFr": "« Zomi na mwambe » = Dix-huit."
+      },
+      {
+        "id": "ln-k3c6-q19",
+        "type": "multiple-choice",
+        "question": "You give Esengo a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Esengo. Comment ça se dit ?",
+        "correctAnswer": "Likabo",
+        "options": [
+          "Likabo",
+          "Esengo",
+          "Mbotama",
+          "Mobu"
+        ]
+      },
+      {
+        "id": "ln-k3c6-q20",
+        "type": "multiple-choice",
+        "question": "Count on: zomi na mitano, zomi na motoba, ...?",
+        "questionFr": "Continue : zomi na mitano, zomi na motoba, ... ?",
+        "correctAnswer": "Zomi na nsambo",
+        "options": [
+          "Zomi na nsambo",
+          "Zomi na minei",
+          "Ntuku mibale",
+          "Zomi na moko"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ln-k3c-7",
+    "stageId": "lingala-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The numbers test",
+    "titleFr": "L'épreuve des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k3c7-q1",
+        "type": "multiple-choice",
+        "question": "The numbers test. The teacher writes 15. What is it?",
+        "questionFr": "L'épreuve des nombres. L'enseignant écrit 15. Qu'est-ce que c'est ?",
+        "correctAnswer": "Zomi na mitano",
+        "options": [
+          "Zomi na mitano",
+          "Zomi na minei",
+          "Mitano",
+          "Ntuku mibale"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Oyo ezali boni?"
+        }
+      },
+      {
+        "id": "ln-k3c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Year\" in Lingala?",
+        "questionFr": "Comment dit-on « Année » en lingala ?",
+        "correctAnswer": "Mobu",
+        "options": [
+          "Mobu",
+          "Yaya",
+          "Mibu",
+          "Ozali na mibu boni?"
+        ],
+        "explain": "\"Mobu\" = Year.",
+        "explainFr": "« Mobu » = Année."
+      },
+      {
+        "id": "ln-k3c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Lingala?",
+        "questionFr": "Comment dit-on « Cadeau » en lingala ?",
+        "correctAnswer": "Likabo",
+        "options": [
+          "Likabo",
+          "Mbotama malamu",
+          "Mokolo ya mbotama",
+          "Esengo"
+        ],
+        "explain": "\"Likabo\" = Gift.",
+        "explainFr": "« Likabo » = Cadeau."
+      },
+      {
+        "id": "ln-k3c7-m3",
+        "type": "type-answer",
+        "question": "Type \"I am ... years old\" in Lingala",
+        "questionFr": "Écris « J'ai ... ans » en lingala",
+        "correctAnswer": "Nazali na mibu",
+        "explain": "\"Nazali na mibu zomi\" = I am ten.",
+        "explainFr": "« Nazali na mibu zomi » = j'ai dix ans."
+      },
+      {
+        "id": "ln-k3c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Nyonso\" mean?",
+        "questionFr": "Que veut dire « Nyonso » ?",
+        "correctAnswer": "All, everything",
+        "options": [
+          "All, everything",
+          "Seventeen",
+          "Nineteen",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Tout",
+        "optionsFr": [
+          "Tout",
+          "Dix-sept",
+          "Dix-neuf",
+          "Seize"
+        ],
+        "explain": "\"Nyonso\" = All, everything.",
+        "explainFr": "« Nyonso » = Tout."
+      },
+      {
+        "id": "ln-k3c7-m5",
+        "type": "multiple-choice",
+        "question": "How is \"eleven\" made in Lingala?",
+        "questionFr": "Comment se forme « onze » en lingala ?",
+        "correctAnswer": "Ten and one: zomi na moko",
+        "options": [
+          "Ten and one: zomi na moko",
+          "Two fives",
+          "A new word",
+          "Twenty minus nine"
+        ],
+        "correctAnswerFr": "Dix et un : zomi na moko",
+        "optionsFr": [
+          "Dix et un : zomi na moko",
+          "Deux cinq",
+          "Un mot nouveau",
+          "Vingt moins neuf"
+        ]
+      },
+      {
+        "id": "ln-k3c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"All, everything\" in Lingala?",
+        "questionFr": "Comment dit-on « Tout » en lingala ?",
+        "correctAnswer": "Nyonso",
+        "options": [
+          "Nyonso",
+          "Zomi na nsambo",
+          "Zomi na libwa",
+          "Zomi na motoba"
+        ],
+        "explain": "\"Nyonso\" = All, everything.",
+        "explainFr": "« Nyonso » = Tout."
+      },
+      {
+        "id": "ln-k3c7-m7",
+        "type": "multiple-choice",
+        "question": "You give Esengo a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Esengo. Comment ça se dit ?",
+        "correctAnswer": "Likabo",
+        "options": [
+          "Likabo",
+          "Esengo",
+          "Mbotama",
+          "Mobu"
+        ]
+      },
+      {
+        "id": "ln-k3c7-m8",
+        "type": "type-answer",
+        "question": "Type \"Happy birthday\" in Lingala",
+        "questionFr": "Écris « Joyeux anniversaire » en lingala",
+        "correctAnswer": "Mbotama malamu",
+        "explain": "\"Mbotama malamu\" = Happy birthday.",
+        "explainFr": "« Mbotama malamu » = Joyeux anniversaire."
+      },
+      {
+        "id": "ln-k3c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven\" in Lingala?",
+        "questionFr": "Comment dit-on « Onze » en lingala ?",
+        "correctAnswer": "Zomi na moko",
+        "options": [
+          "Zomi na moko",
+          "Mwambe",
+          "Zomi na mitano",
+          "Zomi na mibale"
+        ],
+        "explain": "\"Zomi na moko\" = ten and one: eleven.",
+        "explainFr": "« Zomi na moko » = dix et un : onze."
+      },
+      {
+        "id": "ln-k3c7-m10",
+        "type": "multiple-choice",
+        "question": "Kiese: \"Nazali na mibu zomi na mibale.\" How old is he?",
+        "questionFr": "Kiese : « Nazali na mibu zomi na mibale. » Quel âge a-t-il ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "ln-k3c7-m11",
+        "type": "multiple-choice",
+        "question": "Esengo has 19 oranges. How does she say 19?",
+        "questionFr": "Esengo a 19 oranges. Comment dit-elle 19 ?",
+        "correctAnswer": "Zomi na libwa",
+        "options": [
+          "Zomi na libwa",
+          "Zomi na mwambe",
+          "Libwa",
+          "Ntuku mibale"
+        ]
+      },
+      {
+        "id": "ln-k3c7-m12",
+        "type": "multiple-choice",
+        "question": "What is \"zomi na mibale\"?",
+        "questionFr": "Que vaut « zomi na mibale » ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "ln-k3c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Lingala?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en lingala ?",
+        "correctAnswer": "Ozali na mibu boni?",
+        "options": [
+          "Leki",
+          "Mobu",
+          "Ozali na mibu boni?",
+          "Nazali na mibu"
+        ],
+        "explain": "\"Ozali na mibu boni?\" = you are with how many years?",
+        "explainFr": "« Ozali na mibu boni ? » = tu as combien d'années ?"
+      },
+      {
+        "id": "ln-k3c7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Zomi na mitano\" mean?",
+        "questionFr": "Que veut dire « Zomi na mitano » ?",
+        "correctAnswer": "Fifteen",
+        "options": [
+          "Thirteen",
+          "Twelve",
+          "Fifteen",
+          "Eight"
+        ],
+        "correctAnswerFr": "Quinze",
+        "optionsFr": [
+          "Treize",
+          "Douze",
+          "Quinze",
+          "Huit"
+        ],
+        "explain": "\"Zomi na mitano\" = Fifteen.",
+        "explainFr": "« Zomi na mitano » = Quinze."
+      },
+      {
+        "id": "ln-k3c7-m15",
+        "type": "type-answer",
+        "question": "Type \"Sixteen\" in Lingala",
+        "questionFr": "Écris « Seize » en lingala",
+        "correctAnswer": "Zomi na motoba",
+        "explain": "\"Zomi na motoba\" = Sixteen.",
+        "explainFr": "« Zomi na motoba » = Seize."
+      },
+      {
+        "id": "ln-k3c7-m16",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Pesa ngai makemba mwambe.\" Give the right number.",
+        "questionFr": "Esengo demande : « Pesa ngai makemba mwambe. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight plantains to fry.",
+        "explainFr": "Huit plantains à frire.",
+        "act": {
+          "scene": "food",
+          "line": "Pesa ngai makemba mwambe.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ln-k3c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Nzambe apambola yo\" mean?",
+        "questionFr": "Que veut dire « Nzambe apambola yo » ?",
+        "correctAnswer": "God bless you",
+        "options": [
+          "Birthday",
+          "Joy",
+          "God bless you",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Que Dieu te bénisse",
+        "optionsFr": [
+          "Anniversaire",
+          "Joie",
+          "Que Dieu te bénisse",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Nzambe apambola yo\" = may God bless you: said at birthdays and feasts.",
+        "explainFr": "« Nzambe apambola yo » = que Dieu te bénisse : aux anniversaires et aux fêtes."
+      },
+      {
+        "id": "ln-k3c7-m18",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Memela ngai sani zomi.\" Give the right number.",
+        "questionFr": "Esengo demande : « Memela ngai sani zomi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela ngai sani zomi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ln-k3c7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Oyebi kotanga!\" What does he say?",
+        "questionFr": "L'enseignant : « Oyebi kotanga ! » Que dit-il ?",
+        "correctAnswer": "You know how to count!",
+        "options": [
+          "You know how to count!",
+          "You are hungry!",
+          "Go home!",
+          "Close the book!"
+        ],
+        "correctAnswerFr": "Tu sais compter !",
+        "optionsFr": [
+          "Tu sais compter !",
+          "Tu as faim !",
+          "Rentre !",
+          "Ferme le livre !"
+        ],
+        "explain": "\"Kotanga\" = to count (and to read).",
+        "explainFr": "« Kotanga » = compter (et lire).",
+        "talk": {
+          "who": "elder",
+          "line": "Oyebi kotanga!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-3
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {

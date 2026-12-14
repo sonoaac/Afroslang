@@ -140,6 +140,20 @@ export const LINGALA_WORDS: Record<string, LingalaWord> = {
   'tika':       { mean: 'leave it, never mind', meanFr: "laisse, ce n'est rien", say: 'TEE-kah' },
   'yoka':       { mean: 'listen, hear', meanFr: 'écoute', say: 'YOH-kah' },
   'zamba':      { mean: 'forest', meanFr: 'forêt', say: 'ZAHM-bah' },
+  // ── ln3. NEEDS native review. ──
+  'banda':      { mean: 'from, since; start', meanFr: 'depuis, à partir de ; commence', say: 'BAHN-dah' },
+  'kotanga':    { mean: 'to count, to read', meanFr: 'compter, lire', say: 'koh-TAHN-gah' },
+  'koyekola':   { mean: 'to learn', meanFr: 'apprendre', say: 'koh-yeh-KOH-lah' },
+  'krayo':      { mean: 'pencil', meanFr: 'crayon', say: 'krah-YOH' },
+  'lingala':    { mean: 'Lingala (the language)', meanFr: 'le lingala', say: 'leen-GAH-lah' },
+  'mbotama':    { mean: 'birth', meanFr: 'naissance', say: 'mboh-TAH-mah' },
+  'mibu':       { mean: 'years', meanFr: 'ans, années', say: 'MEE-boo' },
+  'moyekoli':   { mean: 'student', meanFr: 'élève', say: 'moh-yeh-KOH-lee' },
+  'ntalo':      { mean: 'price', meanFr: 'prix', say: 'NTAH-loh' },
+  'oyekoli':    { mean: 'you learned', meanFr: 'tu as appris', say: 'oh-yeh-KOH-lee' },
+  'tanga':      { mean: 'count, read', meanFr: 'compte, lis', say: 'TAHN-gah' },
+  'tii':        { mean: 'until, up to', meanFr: "jusqu'à", say: 'TEE' },
+  'zomi':       { mean: 'ten', meanFr: 'dix', say: 'ZOH-mee' },
 }
 
 export interface LingalaPhrase { mean: string; meanFr: string; lit?: string; litFr?: string }
@@ -197,6 +211,8 @@ export const LINGALA_PHRASES: Record<string, LingalaPhrase> = {
   'Moto oyo atunaka nzela abungaka te': { mean: 'Whoever asks the way does not get lost', meanFr: 'Qui demande le chemin ne se perd pas', lit: 'person who asks way gets lost not', litFr: 'personne qui demande chemin se perd pas' },
   'Mbula enokelaka moto moko te': { mean: 'Rain does not fall on one person only', meanFr: 'La pluie ne tombe pas sur une seule personne', lit: 'rain falls on person one not', litFr: 'pluie tombe sur personne une pas' },
   'Ndeko ya solo ayebanaka na mpasi': { mean: 'A true friend is known in hard times', meanFr: 'On reconnaît un vrai ami dans les difficultés', lit: 'friend of truth is known in hardship', litFr: 'ami de vérité se connaît dans la peine' },
+  // ln3, NEEDS native review
+
 }
 
 /** Words with more than one meaning: the other meaning must never be offered as a WRONG option. */
