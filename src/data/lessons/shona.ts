@@ -39838,6 +39838,7776 @@ export const shonaLessons: Lesson[] = [
     ]
   },
   // <<< stage-5
+  // >>> stage-6 (art/lessons/shona_stage6.py)
+  {
+    "id": "sn-k6a-1",
+    "stageId": "shona-stage-6",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Tibike! Cooking with Amai",
+    "titleFr": "Tibike ! Cuisiner avec Amai",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6a1-q1",
+        "type": "multiple-choice",
+        "question": "Rufaro is in Amai's kitchen: \"Huya, tibike!\" What does she say?",
+        "questionFr": "Rufaro est dans la cuisine d'Amai : « Huya, tibike ! » Que dit-elle ?",
+        "correctAnswer": "Come, let's cook!",
+        "options": [
+          "Come, let's cook!",
+          "Come, let's go to school!",
+          "Come, let's dance!",
+          "Come, let's sleep!"
+        ],
+        "correctAnswerFr": "Viens, cuisinons !",
+        "optionsFr": [
+          "Viens, cuisinons !",
+          "Viens, allons à l'école !",
+          "Viens, dansons !",
+          "Viens, dormons !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Huya, tibike!",
+          "wave": true,
+          "reply": "Zvakanaka!"
+        }
+      },
+      {
+        "id": "sn-k6a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kubika\" mean?",
+        "questionFr": "Que veut dire « Kubika » ?",
+        "correctAnswer": "To cook",
+        "options": [
+          "Stir",
+          "To cook",
+          "In the fire",
+          "Pot"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Remue",
+          "Cuisiner",
+          "Dans le feu",
+          "Marmite"
+        ],
+        "explain": "\"Kubika\" = To cook.",
+        "explainFr": "« Kubika » = Cuisiner."
+      },
+      {
+        "id": "sn-k6a1-q3",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa huni mumoto.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa huni mumoto. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "\"Isa ... mumoto\" = put in the fire.",
+        "explainFr": "« Isa ... mumoto » = mets dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Isa huni mumoto.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mumoto\" mean?",
+        "questionFr": "Que veut dire « Mumoto » ?",
+        "correctAnswer": "In the fire",
+        "options": [
+          "Pot",
+          "Pour",
+          "On the table",
+          "In the fire"
+        ],
+        "correctAnswerFr": "Dans le feu",
+        "optionsFr": [
+          "Marmite",
+          "Verse",
+          "Sur la table",
+          "Dans le feu"
+        ],
+        "explain": "\"Moto\" = fire, \"mu-\" = in.",
+        "explainFr": "« Moto » = feu, « mu- » = dans."
+      },
+      {
+        "id": "sn-k6a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Runga\" mean?",
+        "questionFr": "Que veut dire « Runga » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "To cook",
+          "Pour",
+          "Stir",
+          "Pot"
+        ],
+        "correctAnswerFr": "Remue",
+        "optionsFr": [
+          "Cuisiner",
+          "Verse",
+          "Remue",
+          "Marmite"
+        ],
+        "explain": "\"Kurunga\" = to stir: sadza is stirred hard with a wooden stick (mugoti).",
+        "explainFr": "« Kurunga » = remuer : le sadza se remue fort avec un bâton (mugoti)."
+      },
+      {
+        "id": "sn-k6a1-q6",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Dira munyu muhari.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Dira munyu muhari. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the salt on the table",
+          "Put the pepper in the soup"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le sel sur la table",
+          "Mets le piment dans la soupe"
+        ],
+        "explain": "\"Dira ... muhari\" = pour into the pot.",
+        "explainFr": "« Dira ... muhari » = verse dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Dira munyu muhari.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Hari\" mean?",
+        "questionFr": "Que veut dire « Hari » ?",
+        "correctAnswer": "Pot",
+        "options": [
+          "Stir",
+          "On the table",
+          "Pot",
+          "Pour"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Remue",
+          "Sur la table",
+          "Marmite",
+          "Verse"
+        ],
+        "explain": "\"Hari\" = Pot.",
+        "explainFr": "« Hari » = Marmite."
+      },
+      {
+        "id": "sn-k6a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Dira\" mean?",
+        "questionFr": "Que veut dire « Dira » ?",
+        "correctAnswer": "Pour",
+        "options": [
+          "Stir",
+          "Pour",
+          "To cook",
+          "On the table"
+        ],
+        "correctAnswerFr": "Verse",
+        "optionsFr": [
+          "Remue",
+          "Verse",
+          "Cuisiner",
+          "Sur la table"
+        ],
+        "explain": "\"Dira\" = Pour.",
+        "explainFr": "« Dira » = Verse."
+      },
+      {
+        "id": "sn-k6a1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa mhiripiri muhari.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa mhiripiri muhari. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt in the soup",
+          "Put the pepper in the soup",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel dans la soupe",
+          "Mets le piment dans la soupe",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Pepper into the pot.",
+        "explainFr": "Le piment dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Isa mhiripiri muhari.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Patafura\" mean?",
+        "questionFr": "Que veut dire « Patafura » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "Stir",
+          "Pour",
+          "On the table",
+          "To cook"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Remue",
+          "Verse",
+          "Sur la table",
+          "Cuisiner"
+        ],
+        "explain": "\"Patafura\" = On the table.",
+        "explainFr": "« Patafura » = Sur la table."
+      },
+      {
+        "id": "sn-k6a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To cook\" in Shona?",
+        "questionFr": "Comment dit-on « Cuisiner » en shona ?",
+        "correctAnswer": "Kubika",
+        "options": [
+          "Mumoto",
+          "Runga",
+          "Kubika",
+          "Patafura"
+        ],
+        "explain": "\"Kubika\" = To cook.",
+        "explainFr": "« Kubika » = Cuisiner."
+      },
+      {
+        "id": "sn-k6a1-q12",
+        "type": "multiple-choice",
+        "question": "Amai says \"Runga sadza.\" What do you do?",
+        "questionFr": "Amai dit « Runga sadza. » Que fais-tu ?",
+        "correctAnswer": "Stir the sadza",
+        "options": [
+          "Stir the sadza",
+          "Drink the sadza",
+          "Throw the sadza",
+          "Sell the sadza"
+        ],
+        "correctAnswerFr": "Remuer le sadza",
+        "optionsFr": [
+          "Remuer le sadza",
+          "Boire le sadza",
+          "Jeter le sadza",
+          "Vendre le sadza"
+        ]
+      },
+      {
+        "id": "sn-k6a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the table\" in Shona?",
+        "questionFr": "Comment dit-on « Sur la table » en shona ?",
+        "correctAnswer": "Patafura",
+        "options": [
+          "Hari",
+          "Dira",
+          "Kubika",
+          "Patafura"
+        ],
+        "explain": "\"Patafura\" = On the table.",
+        "explainFr": "« Patafura » = Sur la table."
+      },
+      {
+        "id": "sn-k6a1-q14",
+        "type": "type-answer",
+        "question": "Type \"To cook\" in Shona",
+        "questionFr": "Écris « Cuisiner » en shona",
+        "correctAnswer": "Kubika",
+        "explain": "\"Kubika\" = To cook.",
+        "explainFr": "« Kubika » = Cuisiner."
+      },
+      {
+        "id": "sn-k6a1-q15",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa ndiro patafura.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa ndiro patafura. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the salt on the table",
+          "Put the pepper on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le sel sur la table",
+          "Mets le piment sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Plates on the table.",
+        "explainFr": "Les assiettes sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Isa ndiro patafura.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"In the fire\" in Shona?",
+        "questionFr": "Comment dit-on « Dans le feu » en shona ?",
+        "correctAnswer": "Mumoto",
+        "options": [
+          "Dira",
+          "Mumoto",
+          "Runga",
+          "Patafura"
+        ],
+        "explain": "\"Moto\" = fire, \"mu-\" = in.",
+        "explainFr": "« Moto » = feu, « mu- » = dans."
+      },
+      {
+        "id": "sn-k6a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Shona?",
+        "questionFr": "Comment dit-on « Remue » en shona ?",
+        "correctAnswer": "Runga",
+        "options": [
+          "Runga",
+          "Hari",
+          "Kubika",
+          "Dira"
+        ],
+        "explain": "\"Kurunga\" = to stir: sadza is stirred hard with a wooden stick (mugoti).",
+        "explainFr": "« Kurunga » = remuer : le sadza se remue fort avec un bâton (mugoti)."
+      },
+      {
+        "id": "sn-k6a1-q18",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Tiri vanhu vatatu. Ndiunzire ndiro nhatu.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Tiri vanhu vatatu. Ndiunzire ndiro nhatu. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three people, three plates (\"ndiro nhatu\").",
+        "explainFr": "Trois personnes, trois assiettes (« ndiro nhatu »).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tiri vanhu vatatu. Ndiunzire ndiro nhatu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k6a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pot\" in Shona?",
+        "questionFr": "Comment dit-on « Marmite » en shona ?",
+        "correctAnswer": "Hari",
+        "options": [
+          "Hari",
+          "Runga",
+          "Mumoto",
+          "Kubika"
+        ],
+        "explain": "\"Hari\" = Pot.",
+        "explainFr": "« Hari » = Marmite."
+      },
+      {
+        "id": "sn-k6a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pour\" in Shona?",
+        "questionFr": "Comment dit-on « Verse » en shona ?",
+        "correctAnswer": "Dira",
+        "options": [
+          "Patafura",
+          "Kubika",
+          "Mumoto",
+          "Dira"
+        ],
+        "explain": "\"Dira\" = Pour.",
+        "explainFr": "« Dira » = Verse."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6a-2",
+    "stageId": "shona-stage-6",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ndine nzara: hungry, thirsty, full",
+    "titleFr": "Ndine nzara : faim, soif, rassasié",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6a2-q1",
+        "type": "multiple-choice",
+        "question": "Tinashe holds his belly: \"Ndine nzara!\" What does he need?",
+        "questionFr": "Tinashe se tient le ventre : « Ndine nzara ! » De quoi a-t-il besoin ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Food",
+          "Water",
+          "Sleep",
+          "Money"
+        ],
+        "correctAnswerFr": "De la nourriture",
+        "optionsFr": [
+          "De la nourriture",
+          "De l'eau",
+          "Dormir",
+          "De l'argent"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ndine nzara!"
+        }
+      },
+      {
+        "id": "sn-k6a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine nzara\" mean?",
+        "questionFr": "Que veut dire « Ndine nzara » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "I am tired",
+          "I am hungry",
+          "To eat, food",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Je suis fatigué",
+          "J'ai faim",
+          "Manger, nourriture",
+          "J'ai soif"
+        ],
+        "explain": "\"Ndine nzara\" = I have hunger.",
+        "explainFr": "« Ndine nzara » = j'ai la faim."
+      },
+      {
+        "id": "sn-k6a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine nyota\" mean?",
+        "questionFr": "Que veut dire « Ndine nyota » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "I am full",
+          "I am hungry",
+          "To drink",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "J'ai faim",
+          "Boire",
+          "J'ai soif"
+        ],
+        "explain": "\"Ndine nyota\" = I am thirsty.",
+        "explainFr": "« Ndine nyota » = J'ai soif."
+      },
+      {
+        "id": "sn-k6a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndaguta\" mean?",
+        "questionFr": "Que veut dire « Ndaguta » ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "To eat, food",
+          "I am thirsty",
+          "I am tired",
+          "I am full"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "Manger, nourriture",
+          "J'ai soif",
+          "Je suis fatigué",
+          "J'ai assez mangé"
+        ],
+        "explain": "\"Ndaguta\" = I am satisfied, full.",
+        "explainFr": "« Ndaguta » = je suis rassasié."
+      },
+      {
+        "id": "sn-k6a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndine nyota. Ndiunzire mvura.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndine nyota. Ndiunzire mvura. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Ndine nyota\" = I am thirsty.",
+        "explainFr": "« Ndine nyota » = j'ai soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndine nyota. Ndiunzire mvura.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k6a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndaneta\" mean?",
+        "questionFr": "Que veut dire « Ndaneta » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "I am tired",
+          "I am hungry",
+          "To drink",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Je suis fatigué",
+          "J'ai faim",
+          "Boire",
+          "J'ai soif"
+        ],
+        "explain": "\"Ndaneta\" = I am tired.",
+        "explainFr": "« Ndaneta » = Je suis fatigué."
+      },
+      {
+        "id": "sn-k6a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kudya\" mean?",
+        "questionFr": "Que veut dire « Kudya » ?",
+        "correctAnswer": "To eat, food",
+        "options": [
+          "I am hungry",
+          "I am thirsty",
+          "I am tired",
+          "To eat, food"
+        ],
+        "correctAnswerFr": "Manger, nourriture",
+        "optionsFr": [
+          "J'ai faim",
+          "J'ai soif",
+          "Je suis fatigué",
+          "Manger, nourriture"
+        ],
+        "explain": "\"Kudya\" = To eat, food.",
+        "explainFr": "« Kudya » = Manger, nourriture."
+      },
+      {
+        "id": "sn-k6a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kunwa\" mean?",
+        "questionFr": "Que veut dire « Kunwa » ?",
+        "correctAnswer": "To drink",
+        "options": [
+          "I am thirsty",
+          "To eat, food",
+          "To drink",
+          "I am full"
+        ],
+        "correctAnswerFr": "Boire",
+        "optionsFr": [
+          "J'ai soif",
+          "Manger, nourriture",
+          "Boire",
+          "J'ai assez mangé"
+        ],
+        "explain": "\"Kunwa\" = To drink.",
+        "explainFr": "« Kunwa » = Boire."
+      },
+      {
+        "id": "sn-k6a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Dumbu rako raguta here? Ndiratidze.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Dumbu rako raguta here? Ndiratidze. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Raguta\" = it is full: show your belly.",
+        "explainFr": "« Raguta » = il est plein : montre ton ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Dumbu rako raguta here? Ndiratidze.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k6a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Shona?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en shona ?",
+        "correctAnswer": "Ndaneta",
+        "options": [
+          "Ndine nzara",
+          "Kudya",
+          "Ndaneta",
+          "Ndine nyota"
+        ],
+        "explain": "\"Ndaneta\" = I am tired.",
+        "explainFr": "« Ndaneta » = Je suis fatigué."
+      },
+      {
+        "id": "sn-k6a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am full\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en shona ?",
+        "correctAnswer": "Ndaguta",
+        "options": [
+          "Kudya",
+          "Ndine nzara",
+          "Ndaguta",
+          "Ndine nyota"
+        ],
+        "explain": "\"Ndaguta\" = I am satisfied, full.",
+        "explainFr": "« Ndaguta » = je suis rassasié."
+      },
+      {
+        "id": "sn-k6a2-q12",
+        "type": "type-answer",
+        "question": "Type \"I am hungry\" in Shona",
+        "questionFr": "Écris « J'ai faim » en shona",
+        "correctAnswer": "Ndine nzara",
+        "explain": "\"Ndine nzara\" = I have hunger.",
+        "explainFr": "« Ndine nzara » = j'ai la faim."
+      },
+      {
+        "id": "sn-k6a2-q13",
+        "type": "multiple-choice",
+        "question": "Amai offers more sadza. You are full. What do you say?",
+        "questionFr": "Amai propose encore du sadza. Tu as assez mangé. Que dis-tu ?",
+        "correctAnswer": "Kwete, ndaguta, tatenda",
+        "options": [
+          "Kwete, ndaguta, tatenda",
+          "Hongu, ndine nzara",
+          "Ndine nyota",
+          "Ndaneta"
+        ]
+      },
+      {
+        "id": "sn-k6a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"To eat, food\" in Shona?",
+        "questionFr": "Comment dit-on « Manger, nourriture » en shona ?",
+        "correctAnswer": "Kudya",
+        "options": [
+          "Ndine nyota",
+          "Ndaneta",
+          "Ndaguta",
+          "Kudya"
+        ],
+        "explain": "\"Kudya\" = To eat, food.",
+        "explainFr": "« Kudya » = Manger, nourriture."
+      },
+      {
+        "id": "sn-k6a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"To drink\" in Shona?",
+        "questionFr": "Comment dit-on « Boire » en shona ?",
+        "correctAnswer": "Kunwa",
+        "options": [
+          "Kudya",
+          "Ndaneta",
+          "Ndine nzara",
+          "Kunwa"
+        ],
+        "explain": "\"Kunwa\" = To drink.",
+        "explainFr": "« Kunwa » = Boire."
+      },
+      {
+        "id": "sn-k6a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai soif » en shona ?",
+        "correctAnswer": "Ndine nyota",
+        "options": [
+          "Ndaguta",
+          "Kunwa",
+          "Ndine nyota",
+          "Ndine nzara"
+        ],
+        "explain": "\"Ndine nyota\" = I am thirsty.",
+        "explainFr": "« Ndine nyota » = J'ai soif."
+      },
+      {
+        "id": "sn-k6a2-q17",
+        "type": "type-answer",
+        "question": "Say you are hungry.",
+        "questionFr": "Dis que tu as faim.",
+        "correctAnswer": "Ndine nzara"
+      },
+      {
+        "id": "sn-k6a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai faim » en shona ?",
+        "correctAnswer": "Ndine nzara",
+        "options": [
+          "Kudya",
+          "Ndine nzara",
+          "Kunwa",
+          "Ndaneta"
+        ],
+        "explain": "\"Ndine nzara\" = I have hunger.",
+        "explainFr": "« Ndine nzara » = j'ai la faim."
+      },
+      {
+        "id": "sn-k6a2-q19",
+        "type": "type-answer",
+        "question": "Type \"I am full\" in Shona",
+        "questionFr": "Écris « J'ai assez mangé » en shona",
+        "correctAnswer": "Ndaguta",
+        "explain": "\"Ndaguta\" = I am satisfied, full.",
+        "explainFr": "« Ndaguta » = je suis rassasié."
+      },
+      {
+        "id": "sn-k6a2-q20",
+        "type": "type-answer",
+        "question": "Type \"I am thirsty\" in Shona",
+        "questionFr": "Écris « J'ai soif » en shona",
+        "correctAnswer": "Ndine nyota",
+        "explain": "\"Ndine nyota\" = I am thirsty.",
+        "explainFr": "« Ndine nyota » = J'ai soif."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6a-3",
+    "stageId": "shona-stage-6",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Sadza, dovi, nyama: Zimbabwean food",
+    "titleFr": "Sadza, dovi, nyama : la cuisine zimbabwéenne",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6a3-q1",
+        "type": "multiple-choice",
+        "question": "Amai stirs maize meal into boiling water until it is thick. Which dish is she making?",
+        "questionFr": "Amai remue de la farine de maïs dans l'eau bouillante jusqu'à ce que ce soit épais. Quel plat prépare-t-elle ?",
+        "correctAnswer": "Sadza",
+        "options": [
+          "Sadza",
+          "Dovi",
+          "Nyama",
+          "Huku"
+        ]
+      },
+      {
+        "id": "sn-k6a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sadza\" mean?",
+        "questionFr": "Que veut dire « Sadza » ?",
+        "correctAnswer": "Maize porridge",
+        "options": [
+          "Meat",
+          "Peanut butter",
+          "Maize porridge",
+          "Mortar"
+        ],
+        "correctAnswerFr": "Bouillie de maïs",
+        "optionsFr": [
+          "Viande",
+          "Beurre d'arachide",
+          "Bouillie de maïs",
+          "Mortier"
+        ],
+        "explain": "\"Sadza\" = thick maize porridge, eaten every day with the fingers and a relish.",
+        "explainFr": "« Sadza » = bouillie épaisse de maïs, mangée chaque jour avec les doigts et une sauce."
+      },
+      {
+        "id": "sn-k6a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dovi\" mean?",
+        "questionFr": "Que veut dire « Dovi » ?",
+        "correctAnswer": "Peanut butter",
+        "options": [
+          "Peanut butter",
+          "Meat",
+          "Mortar",
+          "Maize porridge"
+        ],
+        "correctAnswerFr": "Beurre d'arachide",
+        "optionsFr": [
+          "Beurre d'arachide",
+          "Viande",
+          "Mortier",
+          "Bouillie de maïs"
+        ],
+        "explain": "\"Dovi\" = ground peanuts: greens and rice are cooked \"une dovi\", with peanut butter.",
+        "explainFr": "« Dovi » = arachides moulues : légumes et riz se cuisent « une dovi », au beurre d'arachide."
+      },
+      {
+        "id": "sn-k6a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nyama\" mean?",
+        "questionFr": "Que veut dire « Nyama » ?",
+        "correctAnswer": "Meat",
+        "options": [
+          "Rice with peanut butter",
+          "Peanut butter",
+          "Maize porridge",
+          "Meat"
+        ],
+        "correctAnswerFr": "Viande",
+        "optionsFr": [
+          "Riz au beurre d'arachide",
+          "Beurre d'arachide",
+          "Bouillie de maïs",
+          "Viande"
+        ],
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "sn-k6a3-q5",
+        "type": "multiple-choice",
+        "question": "Which is made from ground peanuts?",
+        "questionFr": "Lequel est fait d'arachides moulues ?",
+        "correctAnswer": "Dovi",
+        "options": [
+          "Dovi",
+          "Sadza",
+          "Nyama",
+          "Duri"
+        ]
+      },
+      {
+        "id": "sn-k6a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Huku\" mean?",
+        "questionFr": "Que veut dire « Huku » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Rice with peanut butter",
+          "Chicken",
+          "Mortar",
+          "Meat"
+        ],
+        "correctAnswerFr": "Poulet",
+        "optionsFr": [
+          "Riz au beurre d'arachide",
+          "Poulet",
+          "Mortier",
+          "Viande"
+        ],
+        "explain": "\"Huku\" = Chicken.",
+        "explainFr": "« Huku » = Poulet."
+      },
+      {
+        "id": "sn-k6a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mupunga une dovi\" mean?",
+        "questionFr": "Que veut dire « Mupunga une dovi » ?",
+        "correctAnswer": "Rice with peanut butter",
+        "options": [
+          "Peanut butter",
+          "Rice with peanut butter",
+          "Maize porridge",
+          "Meat"
+        ],
+        "correctAnswerFr": "Riz au beurre d'arachide",
+        "optionsFr": [
+          "Beurre d'arachide",
+          "Riz au beurre d'arachide",
+          "Bouillie de maïs",
+          "Viande"
+        ],
+        "explain": "\"Mupunga une dovi\" = Rice with peanut butter.",
+        "explainFr": "« Mupunga une dovi » = Riz au beurre d'arachide."
+      },
+      {
+        "id": "sn-k6a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Duri\" mean?",
+        "questionFr": "Que veut dire « Duri » ?",
+        "correctAnswer": "Mortar",
+        "options": [
+          "Peanut butter",
+          "Rice with peanut butter",
+          "Meat",
+          "Mortar"
+        ],
+        "correctAnswerFr": "Mortier",
+        "optionsFr": [
+          "Beurre d'arachide",
+          "Riz au beurre d'arachide",
+          "Viande",
+          "Mortier"
+        ],
+        "explain": "\"Duri\" = Mortar.",
+        "explainFr": "« Duri » = Mortier."
+      },
+      {
+        "id": "sn-k6a3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire nyama.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire nyama. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Nyama\" = meat: bring the food.",
+        "explainFr": "« Nyama » = viande : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire nyama.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k6a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Shona?",
+        "questionFr": "Comment dit-on « Viande » en shona ?",
+        "correctAnswer": "Nyama",
+        "options": [
+          "Nyama",
+          "Duri",
+          "Huku",
+          "Sadza"
+        ],
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "sn-k6a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mortar\" in Shona?",
+        "questionFr": "Comment dit-on « Mortier » en shona ?",
+        "correctAnswer": "Duri",
+        "options": [
+          "Dovi",
+          "Nyama",
+          "Duri",
+          "Sadza"
+        ],
+        "explain": "\"Duri\" = Mortar.",
+        "explainFr": "« Duri » = Mortier."
+      },
+      {
+        "id": "sn-k6a3-q12",
+        "type": "type-answer",
+        "question": "Type \"Maize porridge\" in Shona",
+        "questionFr": "Écris « Bouillie de maïs » en shona",
+        "correctAnswer": "Sadza",
+        "explain": "\"Sadza\" = thick maize porridge, eaten every day with the fingers and a relish.",
+        "explainFr": "« Sadza » = bouillie épaisse de maïs, mangée chaque jour avec les doigts et une sauce."
+      },
+      {
+        "id": "sn-k6a3-q13",
+        "type": "multiple-choice",
+        "question": "Rice cooked with peanut butter. What is it?",
+        "questionFr": "Du riz cuit au beurre d'arachide. Qu'est-ce que c'est ?",
+        "correctAnswer": "Mupunga une dovi",
+        "options": [
+          "Mupunga une dovi",
+          "Sadza",
+          "Muriwo",
+          "Nyama"
+        ]
+      },
+      {
+        "id": "sn-k6a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice with peanut butter\" in Shona?",
+        "questionFr": "Comment dit-on « Riz au beurre d'arachide » en shona ?",
+        "correctAnswer": "Mupunga une dovi",
+        "options": [
+          "Sadza",
+          "Huku",
+          "Mupunga une dovi",
+          "Duri"
+        ],
+        "explain": "\"Mupunga une dovi\" = Rice with peanut butter.",
+        "explainFr": "« Mupunga une dovi » = Riz au beurre d'arachide."
+      },
+      {
+        "id": "sn-k6a3-q15",
+        "type": "type-answer",
+        "question": "Type \"Meat\" in Shona",
+        "questionFr": "Écris « Viande » en shona",
+        "correctAnswer": "Nyama",
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "sn-k6a3-q16",
+        "type": "type-answer",
+        "question": "Type \"Peanut butter\" in Shona",
+        "questionFr": "Écris « Beurre d'arachide » en shona",
+        "correctAnswer": "Dovi",
+        "explain": "\"Dovi\" = ground peanuts: greens and rice are cooked \"une dovi\", with peanut butter.",
+        "explainFr": "« Dovi » = arachides moulues : légumes et riz se cuisent « une dovi », au beurre d'arachide."
+      },
+      {
+        "id": "sn-k6a3-q17",
+        "type": "multiple-choice",
+        "question": "\"Huku\" is ...?",
+        "questionFr": "« Huku » est ... ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Beans",
+          "Fish",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Du poulet",
+        "optionsFr": [
+          "Du poulet",
+          "Des haricots",
+          "Du poisson",
+          "Du piment"
+        ]
+      },
+      {
+        "id": "sn-k6a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Shona?",
+        "questionFr": "Comment dit-on « Poulet » en shona ?",
+        "correctAnswer": "Huku",
+        "options": [
+          "Huku",
+          "Dovi",
+          "Sadza",
+          "Nyama"
+        ],
+        "explain": "\"Huku\" = Chicken.",
+        "explainFr": "« Huku » = Poulet."
+      },
+      {
+        "id": "sn-k6a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Maize porridge\" in Shona?",
+        "questionFr": "Comment dit-on « Bouillie de maïs » en shona ?",
+        "correctAnswer": "Sadza",
+        "options": [
+          "Huku",
+          "Duri",
+          "Nyama",
+          "Sadza"
+        ],
+        "explain": "\"Sadza\" = thick maize porridge, eaten every day with the fingers and a relish.",
+        "explainFr": "« Sadza » = bouillie épaisse de maïs, mangée chaque jour avec les doigts et une sauce."
+      },
+      {
+        "id": "sn-k6a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Peanut butter\" in Shona?",
+        "questionFr": "Comment dit-on « Beurre d'arachide » en shona ?",
+        "correctAnswer": "Dovi",
+        "options": [
+          "Duri",
+          "Huku",
+          "Sadza",
+          "Dovi"
+        ],
+        "explain": "\"Dovi\" = ground peanuts: greens and rice are cooked \"une dovi\", with peanut butter.",
+        "explainFr": "« Dovi » = arachides moulues : légumes et riz se cuisent « une dovi », au beurre d'arachide."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6a-4",
+    "stageId": "shona-stage-6",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Chisvusvuro to dinner: meals",
+    "titleFr": "Du petit-déjeuner au dîner : les repas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6a4-q1",
+        "type": "multiple-choice",
+        "question": "Early morning, Rufaro has tea and bread. Which meal is it?",
+        "questionFr": "Tôt le matin, Rufaro prend du thé et du pain. Quel repas ?",
+        "correctAnswer": "Chisvusvuro",
+        "options": [
+          "Chisvusvuro",
+          "Kudya kwemasikati",
+          "Kudya kwemanheru",
+          "Makorokoto"
+        ]
+      },
+      {
+        "id": "sn-k6a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Chisvusvuro\" mean?",
+        "questionFr": "Que veut dire « Chisvusvuro » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Breakfast",
+          "Come, let us eat",
+          "Let's eat",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Viens manger avec nous",
+          "Mangeons",
+          "Déjeuner"
+        ],
+        "explain": "\"Chisvusvuro\" = Breakfast.",
+        "explainFr": "« Chisvusvuro » = Petit-déjeuner."
+      },
+      {
+        "id": "sn-k6a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kudya kwemasikati\" mean?",
+        "questionFr": "Que veut dire « Kudya kwemasikati » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Dinner",
+          "Tea and bread",
+          "Come, let us eat",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Dîner",
+          "Thé et pain",
+          "Viens manger avec nous",
+          "Déjeuner"
+        ],
+        "explain": "\"Kudya kwemasikati\" = Lunch.",
+        "explainFr": "« Kudya kwemasikati » = Déjeuner."
+      },
+      {
+        "id": "sn-k6a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kudya kwemanheru\" mean?",
+        "questionFr": "Que veut dire « Kudya kwemanheru » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Tea and bread",
+          "Lunch",
+          "Let's eat",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Thé et pain",
+          "Déjeuner",
+          "Mangeons",
+          "Dîner"
+        ],
+        "explain": "\"Kudya kwemanheru\" = Dinner.",
+        "explainFr": "« Kudya kwemanheru » = Dîner."
+      },
+      {
+        "id": "sn-k6a4-q5",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Kudya kwemasikati! Tiri vanhu vashanu.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Kudya kwemasikati! Tiri vanhu vashanu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kudya kwemasikati! Tiri vanhu vashanu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k6a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Tii nechingwa\" mean?",
+        "questionFr": "Que veut dire « Tii nechingwa » ?",
+        "correctAnswer": "Tea and bread",
+        "options": [
+          "Tea and bread",
+          "Come, let us eat",
+          "Dinner",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Thé et pain",
+        "optionsFr": [
+          "Thé et pain",
+          "Viens manger avec nous",
+          "Dîner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Tii nechingwa\" = tea and bread: a common breakfast; porridge (bota) is another.",
+        "explainFr": "« Tii nechingwa » = thé et pain : un petit-déjeuner courant ; la bouillie (bota) en est un autre."
+      },
+      {
+        "id": "sn-k6a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ngatidye\" mean?",
+        "questionFr": "Que veut dire « Ngatidye » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Tea and bread",
+          "Dinner",
+          "Let's eat",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Thé et pain",
+          "Dîner",
+          "Mangeons",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Ngatidye\" = Let's eat.",
+        "explainFr": "« Ngatidye » = Mangeons."
+      },
+      {
+        "id": "sn-k6a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Huya tidye\" mean?",
+        "questionFr": "Que veut dire « Huya tidye » ?",
+        "correctAnswer": "Come, let us eat",
+        "options": [
+          "Come, let us eat",
+          "Tea and bread",
+          "Lunch",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Viens manger avec nous",
+        "optionsFr": [
+          "Viens manger avec nous",
+          "Thé et pain",
+          "Déjeuner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Huya tidye\" = Come, let us eat.",
+        "explainFr": "« Huya tidye » = Viens manger avec nous."
+      },
+      {
+        "id": "sn-k6a4-q9",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Shona custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume shona : que dis-tu ?",
+        "correctAnswer": "Huya tidye",
+        "options": [
+          "Huya tidye",
+          "Enda kumba",
+          "Ndaguta",
+          "Rwendo rwakanaka"
+        ],
+        "explain": "You invite a passer-by to eat (\"huya tidye\"); they often answer \"Tatenda, ndaguta\".",
+        "explainFr": "On invite un passant (« huya tidye ») ; il répond souvent « Tatenda, ndaguta »."
+      },
+      {
+        "id": "sn-k6a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Shona?",
+        "questionFr": "Comment dit-on « Dîner » en shona ?",
+        "correctAnswer": "Kudya kwemanheru",
+        "options": [
+          "Kudya kwemanheru",
+          "Huya tidye",
+          "Tii nechingwa",
+          "Ngatidye"
+        ],
+        "explain": "\"Kudya kwemanheru\" = Dinner.",
+        "explainFr": "« Kudya kwemanheru » = Dîner."
+      },
+      {
+        "id": "sn-k6a4-q11",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Shona",
+        "questionFr": "Écris « Déjeuner » en shona",
+        "correctAnswer": "Kudya kwemasikati",
+        "explain": "\"Kudya kwemasikati\" = Lunch.",
+        "explainFr": "« Kudya kwemasikati » = Déjeuner."
+      },
+      {
+        "id": "sn-k6a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Shona?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en shona ?",
+        "correctAnswer": "Chisvusvuro",
+        "options": [
+          "Kudya kwemasikati",
+          "Tii nechingwa",
+          "Chisvusvuro",
+          "Huya tidye"
+        ],
+        "explain": "\"Chisvusvuro\" = Breakfast.",
+        "explainFr": "« Chisvusvuro » = Petit-déjeuner."
+      },
+      {
+        "id": "sn-k6a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Kudya kwemanheru kwaibva. Huyai mudye!\"",
+        "questionFr": "Fais ce que demande Rufaro : « Kudya kwemanheru kwaibva. Huyai mudye! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner is ready: take it and sit.",
+        "explainFr": "Le dîner est prêt : prends et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kudya kwemanheru kwaibva. Huyai mudye!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k6a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Shona?",
+        "questionFr": "Comment dit-on « Déjeuner » en shona ?",
+        "correctAnswer": "Kudya kwemasikati",
+        "options": [
+          "Huya tidye",
+          "Chisvusvuro",
+          "Tii nechingwa",
+          "Kudya kwemasikati"
+        ],
+        "explain": "\"Kudya kwemasikati\" = Lunch.",
+        "explainFr": "« Kudya kwemasikati » = Déjeuner."
+      },
+      {
+        "id": "sn-k6a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's eat\" in Shona?",
+        "questionFr": "Comment dit-on « Mangeons » en shona ?",
+        "correctAnswer": "Ngatidye",
+        "options": [
+          "Ngatidye",
+          "Kudya kwemasikati",
+          "Kudya kwemanheru",
+          "Chisvusvuro"
+        ],
+        "explain": "\"Ngatidye\" = Let's eat.",
+        "explainFr": "« Ngatidye » = Mangeons."
+      },
+      {
+        "id": "sn-k6a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come, let us eat\" in Shona?",
+        "questionFr": "Comment dit-on « Viens manger avec nous » en shona ?",
+        "correctAnswer": "Huya tidye",
+        "options": [
+          "Ngatidye",
+          "Huya tidye",
+          "Tii nechingwa",
+          "Chisvusvuro"
+        ],
+        "explain": "\"Huya tidye\" = Come, let us eat.",
+        "explainFr": "« Huya tidye » = Viens manger avec nous."
+      },
+      {
+        "id": "sn-k6a4-q17",
+        "type": "type-answer",
+        "question": "Say \"let's eat\".",
+        "questionFr": "Dis « mangeons ».",
+        "correctAnswer": "Ngatidye"
+      },
+      {
+        "id": "sn-k6a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tea and bread\" in Shona?",
+        "questionFr": "Comment dit-on « Thé et pain » en shona ?",
+        "correctAnswer": "Tii nechingwa",
+        "options": [
+          "Tii nechingwa",
+          "Kudya kwemanheru",
+          "Chisvusvuro",
+          "Ngatidye"
+        ],
+        "explain": "\"Tii nechingwa\" = tea and bread: a common breakfast; porridge (bota) is another.",
+        "explainFr": "« Tii nechingwa » = thé et pain : un petit-déjeuner courant ; la bouillie (bota) en est un autre."
+      },
+      {
+        "id": "sn-k6a4-q19",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Shona",
+        "questionFr": "Écris « Dîner » en shona",
+        "correctAnswer": "Kudya kwemanheru",
+        "explain": "\"Kudya kwemanheru\" = Dinner.",
+        "explainFr": "« Kudya kwemanheru » = Dîner."
+      },
+      {
+        "id": "sn-k6a4-q20",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Shona",
+        "questionFr": "Écris « Petit-déjeuner » en shona",
+        "correctAnswer": "Chisvusvuro",
+        "explain": "\"Chisvusvuro\" = Breakfast.",
+        "explainFr": "« Chisvusvuro » = Petit-déjeuner."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6a-5",
+    "stageId": "shona-stage-6",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the kitchen chest",
+    "titleFr": "Révision : le coffre de la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6a5-q1",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Kudya kwemasikati! Tiri vanhu vashanu.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Kudya kwemasikati! Tiri vanhu vashanu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kudya kwemasikati! Tiri vanhu vashanu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k6a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine nyota\" mean?",
+        "questionFr": "Que veut dire « Ndine nyota » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "I am full",
+          "I am hungry",
+          "To drink",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "J'ai faim",
+          "Boire",
+          "J'ai soif"
+        ],
+        "explain": "\"Ndine nyota\" = I am thirsty.",
+        "explainFr": "« Ndine nyota » = J'ai soif."
+      },
+      {
+        "id": "sn-k6a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am full\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en shona ?",
+        "correctAnswer": "Ndaguta",
+        "options": [
+          "Kudya",
+          "Ndine nzara",
+          "Ndaguta",
+          "Ndine nyota"
+        ],
+        "explain": "\"Ndaguta\" = I am satisfied, full.",
+        "explainFr": "« Ndaguta » = je suis rassasié."
+      },
+      {
+        "id": "sn-k6a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Shona?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en shona ?",
+        "correctAnswer": "Chisvusvuro",
+        "options": [
+          "Kudya kwemasikati",
+          "Tii nechingwa",
+          "Chisvusvuro",
+          "Huya tidye"
+        ],
+        "explain": "\"Chisvusvuro\" = Breakfast.",
+        "explainFr": "« Chisvusvuro » = Petit-déjeuner."
+      },
+      {
+        "id": "sn-k6a5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Dumbu rako raguta here? Ndiratidze.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Dumbu rako raguta here? Ndiratidze. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Raguta\" = it is full: show your belly.",
+        "explainFr": "« Raguta » = il est plein : montre ton ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Dumbu rako raguta here? Ndiratidze.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k6a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pour\" in Shona?",
+        "questionFr": "Comment dit-on « Verse » en shona ?",
+        "correctAnswer": "Dira",
+        "options": [
+          "Patafura",
+          "Kubika",
+          "Mumoto",
+          "Dira"
+        ],
+        "explain": "\"Dira\" = Pour.",
+        "explainFr": "« Dira » = Verse."
+      },
+      {
+        "id": "sn-k6a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Hari\" mean?",
+        "questionFr": "Que veut dire « Hari » ?",
+        "correctAnswer": "Pot",
+        "options": [
+          "Stir",
+          "On the table",
+          "Pot",
+          "Pour"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Remue",
+          "Sur la table",
+          "Marmite",
+          "Verse"
+        ],
+        "explain": "\"Hari\" = Pot.",
+        "explainFr": "« Hari » = Marmite."
+      },
+      {
+        "id": "sn-k6a5-q8",
+        "type": "type-answer",
+        "question": "Type \"To cook\" in Shona",
+        "questionFr": "Écris « Cuisiner » en shona",
+        "correctAnswer": "Kubika",
+        "explain": "\"Kubika\" = To cook.",
+        "explainFr": "« Kubika » = Cuisiner."
+      },
+      {
+        "id": "sn-k6a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"To cook\" in Shona?",
+        "questionFr": "Comment dit-on « Cuisiner » en shona ?",
+        "correctAnswer": "Kubika",
+        "options": [
+          "Mumoto",
+          "Runga",
+          "Kubika",
+          "Patafura"
+        ],
+        "explain": "\"Kubika\" = To cook.",
+        "explainFr": "« Kubika » = Cuisiner."
+      },
+      {
+        "id": "sn-k6a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai faim » en shona ?",
+        "correctAnswer": "Ndine nzara",
+        "options": [
+          "Kudya",
+          "Ndine nzara",
+          "Kunwa",
+          "Ndaneta"
+        ],
+        "explain": "\"Ndine nzara\" = I have hunger.",
+        "explainFr": "« Ndine nzara » = j'ai la faim."
+      },
+      {
+        "id": "sn-k6a5-q11",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Tiri vanhu vatatu. Ndiunzire ndiro nhatu.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Tiri vanhu vatatu. Ndiunzire ndiro nhatu. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three people, three plates (\"ndiro nhatu\").",
+        "explainFr": "Trois personnes, trois assiettes (« ndiro nhatu »).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tiri vanhu vatatu. Ndiunzire ndiro nhatu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k6a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Peanut butter\" in Shona?",
+        "questionFr": "Comment dit-on « Beurre d'arachide » en shona ?",
+        "correctAnswer": "Dovi",
+        "options": [
+          "Duri",
+          "Huku",
+          "Sadza",
+          "Dovi"
+        ],
+        "explain": "\"Dovi\" = ground peanuts: greens and rice are cooked \"une dovi\", with peanut butter.",
+        "explainFr": "« Dovi » = arachides moulues : légumes et riz se cuisent « une dovi », au beurre d'arachide."
+      },
+      {
+        "id": "sn-k6a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Mupunga une dovi\" mean?",
+        "questionFr": "Que veut dire « Mupunga une dovi » ?",
+        "correctAnswer": "Rice with peanut butter",
+        "options": [
+          "Peanut butter",
+          "Rice with peanut butter",
+          "Maize porridge",
+          "Meat"
+        ],
+        "correctAnswerFr": "Riz au beurre d'arachide",
+        "optionsFr": [
+          "Beurre d'arachide",
+          "Riz au beurre d'arachide",
+          "Bouillie de maïs",
+          "Viande"
+        ],
+        "explain": "\"Mupunga une dovi\" = Rice with peanut butter.",
+        "explainFr": "« Mupunga une dovi » = Riz au beurre d'arachide."
+      },
+      {
+        "id": "sn-k6a5-q14",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Shona custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume shona : que dis-tu ?",
+        "correctAnswer": "Huya tidye",
+        "options": [
+          "Huya tidye",
+          "Enda kumba",
+          "Ndaguta",
+          "Rwendo rwakanaka"
+        ],
+        "explain": "You invite a passer-by to eat (\"huya tidye\"); they often answer \"Tatenda, ndaguta\".",
+        "explainFr": "On invite un passant (« huya tidye ») ; il répond souvent « Tatenda, ndaguta »."
+      },
+      {
+        "id": "sn-k6a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Huya tidye\" mean?",
+        "questionFr": "Que veut dire « Huya tidye » ?",
+        "correctAnswer": "Come, let us eat",
+        "options": [
+          "Come, let us eat",
+          "Tea and bread",
+          "Lunch",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Viens manger avec nous",
+        "optionsFr": [
+          "Viens manger avec nous",
+          "Thé et pain",
+          "Déjeuner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Huya tidye\" = Come, let us eat.",
+        "explainFr": "« Huya tidye » = Viens manger avec nous."
+      },
+      {
+        "id": "sn-k6a5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire nyama.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire nyama. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Nyama\" = meat: bring the food.",
+        "explainFr": "« Nyama » = viande : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire nyama.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k6a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice with peanut butter\" in Shona?",
+        "questionFr": "Comment dit-on « Riz au beurre d'arachide » en shona ?",
+        "correctAnswer": "Mupunga une dovi",
+        "options": [
+          "Sadza",
+          "Huku",
+          "Mupunga une dovi",
+          "Duri"
+        ],
+        "explain": "\"Mupunga une dovi\" = Rice with peanut butter.",
+        "explainFr": "« Mupunga une dovi » = Riz au beurre d'arachide."
+      },
+      {
+        "id": "sn-k6a5-q18",
+        "type": "multiple-choice",
+        "question": "Amai stirs maize meal into boiling water until it is thick. Which dish is she making?",
+        "questionFr": "Amai remue de la farine de maïs dans l'eau bouillante jusqu'à ce que ce soit épais. Quel plat prépare-t-elle ?",
+        "correctAnswer": "Sadza",
+        "options": [
+          "Sadza",
+          "Dovi",
+          "Nyama",
+          "Huku"
+        ]
+      },
+      {
+        "id": "sn-k6a5-q19",
+        "type": "type-answer",
+        "question": "Type \"I am hungry\" in Shona",
+        "questionFr": "Écris « J'ai faim » en shona",
+        "correctAnswer": "Ndine nzara",
+        "explain": "\"Ndine nzara\" = I have hunger.",
+        "explainFr": "« Ndine nzara » = j'ai la faim."
+      },
+      {
+        "id": "sn-k6a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Tii nechingwa\" mean?",
+        "questionFr": "Que veut dire « Tii nechingwa » ?",
+        "correctAnswer": "Tea and bread",
+        "options": [
+          "Tea and bread",
+          "Come, let us eat",
+          "Dinner",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Thé et pain",
+        "optionsFr": [
+          "Thé et pain",
+          "Viens manger avec nous",
+          "Dîner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Tii nechingwa\" = tea and bread: a common breakfast; porridge (bota) is another.",
+        "explainFr": "« Tii nechingwa » = thé et pain : un petit-déjeuner courant ; la bouillie (bota) en est un autre."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6a-6",
+    "stageId": "shona-stage-6",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Sunday family dinner",
+    "titleFr": "Le dîner du dimanche",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6a6-q1",
+        "type": "multiple-choice",
+        "question": "Sunday: the whole family comes. Amai: \"Nhasi tichabika sadza nemuriwo!\" What will you cook?",
+        "questionFr": "Dimanche : toute la famille vient. Amai : « Nhasi tichabika sadza nemuriwo ! » Que cuisinez-vous ?",
+        "correctAnswer": "Sadza and greens",
+        "options": [
+          "Sadza and greens",
+          "Bread and tea",
+          "Only meat",
+          "Rice"
+        ],
+        "correctAnswerFr": "Sadza et légumes",
+        "optionsFr": [
+          "Sadza et légumes",
+          "Pain et thé",
+          "Seulement de la viande",
+          "Du riz"
+        ]
+      },
+      {
+        "id": "sn-k6a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pour\" in Shona?",
+        "questionFr": "Comment dit-on « Verse » en shona ?",
+        "correctAnswer": "Dira",
+        "options": [
+          "Patafura",
+          "Kubika",
+          "Mumoto",
+          "Dira"
+        ],
+        "explain": "\"Dira\" = Pour.",
+        "explainFr": "« Dira » = Verse."
+      },
+      {
+        "id": "sn-k6a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dovi\" mean?",
+        "questionFr": "Que veut dire « Dovi » ?",
+        "correctAnswer": "Peanut butter",
+        "options": [
+          "Peanut butter",
+          "Meat",
+          "Mortar",
+          "Maize porridge"
+        ],
+        "correctAnswerFr": "Beurre d'arachide",
+        "optionsFr": [
+          "Beurre d'arachide",
+          "Viande",
+          "Mortier",
+          "Bouillie de maïs"
+        ],
+        "explain": "\"Dovi\" = ground peanuts: greens and rice are cooked \"une dovi\", with peanut butter.",
+        "explainFr": "« Dovi » = arachides moulues : légumes et riz se cuisent « une dovi », au beurre d'arachide."
+      },
+      {
+        "id": "sn-k6a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa huni mumoto.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa huni mumoto. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood on the fire.",
+        "explainFr": "Du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Isa huni mumoto.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6a6-q5",
+        "type": "type-answer",
+        "question": "Type \"I am hungry\" in Shona",
+        "questionFr": "Écris « J'ai faim » en shona",
+        "correctAnswer": "Ndine nzara",
+        "explain": "\"Ndine nzara\" = I have hunger.",
+        "explainFr": "« Ndine nzara » = j'ai la faim."
+      },
+      {
+        "id": "sn-k6a6-q6",
+        "type": "multiple-choice",
+        "question": "Rice cooked with peanut butter. What is it?",
+        "questionFr": "Du riz cuit au beurre d'arachide. Qu'est-ce que c'est ?",
+        "correctAnswer": "Mupunga une dovi",
+        "options": [
+          "Mupunga une dovi",
+          "Sadza",
+          "Muriwo",
+          "Nyama"
+        ]
+      },
+      {
+        "id": "sn-k6a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa mhiripiri muhari.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa mhiripiri muhari. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "Pepper into the pot.",
+        "explainFr": "Le piment dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Isa mhiripiri muhari.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Patafura\" mean?",
+        "questionFr": "Que veut dire « Patafura » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "Stir",
+          "Pour",
+          "On the table",
+          "To cook"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Remue",
+          "Verse",
+          "Sur la table",
+          "Cuisiner"
+        ],
+        "explain": "\"Patafura\" = On the table.",
+        "explainFr": "« Patafura » = Sur la table."
+      },
+      {
+        "id": "sn-k6a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Maize porridge\" in Shona?",
+        "questionFr": "Comment dit-on « Bouillie de maïs » en shona ?",
+        "correctAnswer": "Sadza",
+        "options": [
+          "Huku",
+          "Duri",
+          "Nyama",
+          "Sadza"
+        ],
+        "explain": "\"Sadza\" = thick maize porridge, eaten every day with the fingers and a relish.",
+        "explainFr": "« Sadza » = bouillie épaisse de maïs, mangée chaque jour avec les doigts et une sauce."
+      },
+      {
+        "id": "sn-k6a6-q10",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Tiri vanhu vatanhatu. Ndiunzire ndiro nhanhatu.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Tiri vanhu vatanhatu. Ndiunzire ndiro nhanhatu. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tiri vanhu vatanhatu. Ndiunzire ndiro nhanhatu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k6a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To drink\" in Shona?",
+        "questionFr": "Comment dit-on « Boire » en shona ?",
+        "correctAnswer": "Kunwa",
+        "options": [
+          "Kudya",
+          "Ndaneta",
+          "Ndine nzara",
+          "Kunwa"
+        ],
+        "explain": "\"Kunwa\" = To drink.",
+        "explainFr": "« Kunwa » = Boire."
+      },
+      {
+        "id": "sn-k6a6-q12",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Shona custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume shona : que dis-tu ?",
+        "correctAnswer": "Huya tidye",
+        "options": [
+          "Huya tidye",
+          "Enda kumba",
+          "Ndaguta",
+          "Rwendo rwakanaka"
+        ],
+        "explain": "You invite a passer-by to eat (\"huya tidye\"); they often answer \"Tatenda, ndaguta\".",
+        "explainFr": "On invite un passant (« huya tidye ») ; il répond souvent « Tatenda, ndaguta »."
+      },
+      {
+        "id": "sn-k6a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Chikafu chaibva. Chiunze.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Chikafu chaibva. Chiunze. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the food.",
+        "explainFr": "Apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Chikafu chaibva. Chiunze.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k6a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come, let us eat\" in Shona?",
+        "questionFr": "Comment dit-on « Viens manger avec nous » en shona ?",
+        "correctAnswer": "Huya tidye",
+        "options": [
+          "Ngatidye",
+          "Huya tidye",
+          "Tii nechingwa",
+          "Chisvusvuro"
+        ],
+        "explain": "\"Huya tidye\" = Come, let us eat.",
+        "explainFr": "« Huya tidye » = Viens manger avec nous."
+      },
+      {
+        "id": "sn-k6a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's eat\" in Shona?",
+        "questionFr": "Comment dit-on « Mangeons » en shona ?",
+        "correctAnswer": "Ngatidye",
+        "options": [
+          "Ngatidye",
+          "Kudya kwemasikati",
+          "Kudya kwemanheru",
+          "Chisvusvuro"
+        ],
+        "explain": "\"Ngatidye\" = Let's eat.",
+        "explainFr": "« Ngatidye » = Mangeons."
+      },
+      {
+        "id": "sn-k6a6-q16",
+        "type": "multiple-choice",
+        "question": "After the meal Sekuru says \"Ndaguta!\" What does it mean?",
+        "questionFr": "Après le repas Sekuru dit « Ndaguta ! » Que veut-il dire ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am full",
+          "I am hungry",
+          "I am tired",
+          "I am sick"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "J'ai faim",
+          "Je suis fatigué",
+          "Je suis malade"
+        ]
+      },
+      {
+        "id": "sn-k6a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Shona?",
+        "questionFr": "Comment dit-on « Remue » en shona ?",
+        "correctAnswer": "Runga",
+        "options": [
+          "Runga",
+          "Hari",
+          "Kubika",
+          "Dira"
+        ],
+        "explain": "\"Kurunga\" = to stir: sadza is stirred hard with a wooden stick (mugoti).",
+        "explainFr": "« Kurunga » = remuer : le sadza se remue fort avec un bâton (mugoti)."
+      },
+      {
+        "id": "sn-k6a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Runga\" mean?",
+        "questionFr": "Que veut dire « Runga » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "To cook",
+          "Pour",
+          "Stir",
+          "Pot"
+        ],
+        "correctAnswerFr": "Remue",
+        "optionsFr": [
+          "Cuisiner",
+          "Verse",
+          "Remue",
+          "Marmite"
+        ],
+        "explain": "\"Kurunga\" = to stir: sadza is stirred hard with a wooden stick (mugoti).",
+        "explainFr": "« Kurunga » = remuer : le sadza se remue fort avec un bâton (mugoti)."
+      },
+      {
+        "id": "sn-k6a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am full\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en shona ?",
+        "correctAnswer": "Ndaguta",
+        "options": [
+          "Kudya",
+          "Ndine nzara",
+          "Ndaguta",
+          "Ndine nyota"
+        ],
+        "explain": "\"Ndaguta\" = I am satisfied, full.",
+        "explainFr": "« Ndaguta » = je suis rassasié."
+      },
+      {
+        "id": "sn-k6a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Mumoto\" mean?",
+        "questionFr": "Que veut dire « Mumoto » ?",
+        "correctAnswer": "In the fire",
+        "options": [
+          "Pot",
+          "Pour",
+          "On the table",
+          "In the fire"
+        ],
+        "correctAnswerFr": "Dans le feu",
+        "optionsFr": [
+          "Marmite",
+          "Verse",
+          "Sur la table",
+          "Dans le feu"
+        ],
+        "explain": "\"Moto\" = fire, \"mu-\" = in.",
+        "explainFr": "« Moto » = feu, « mu- » = dans."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6a-7",
+    "stageId": "shona-stage-6",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Amai's cooking test",
+    "titleFr": "L'épreuve de cuisine d'Amai",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Edza! Dira munyu muhari.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Edza! Dira munyu muhari. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the soup",
+          "Put the salt on the table",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans la soupe",
+          "Mets le sel sur la table",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Amai's test (edza = try): salt into the pot.",
+        "explainFr": "L'épreuve d'Amai (edza = essaie) : le sel dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Edza! Dira munyu muhari.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine nzara\" mean?",
+        "questionFr": "Que veut dire « Ndine nzara » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "I am tired",
+          "I am hungry",
+          "To eat, food",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Je suis fatigué",
+          "J'ai faim",
+          "Manger, nourriture",
+          "J'ai soif"
+        ],
+        "explain": "\"Ndine nzara\" = I have hunger.",
+        "explainFr": "« Ndine nzara » = j'ai la faim."
+      },
+      {
+        "id": "sn-k6a7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Mupunga une dovi\" mean?",
+        "questionFr": "Que veut dire « Mupunga une dovi » ?",
+        "correctAnswer": "Rice with peanut butter",
+        "options": [
+          "Peanut butter",
+          "Rice with peanut butter",
+          "Maize porridge",
+          "Meat"
+        ],
+        "correctAnswerFr": "Riz au beurre d'arachide",
+        "optionsFr": [
+          "Beurre d'arachide",
+          "Riz au beurre d'arachide",
+          "Bouillie de maïs",
+          "Viande"
+        ],
+        "explain": "\"Mupunga une dovi\" = Rice with peanut butter.",
+        "explainFr": "« Mupunga une dovi » = Riz au beurre d'arachide."
+      },
+      {
+        "id": "sn-k6a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the table\" in Shona?",
+        "questionFr": "Comment dit-on « Sur la table » en shona ?",
+        "correctAnswer": "Patafura",
+        "options": [
+          "Hari",
+          "Dira",
+          "Kubika",
+          "Patafura"
+        ],
+        "explain": "\"Patafura\" = On the table.",
+        "explainFr": "« Patafura » = Sur la table."
+      },
+      {
+        "id": "sn-k6a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Dira\" mean?",
+        "questionFr": "Que veut dire « Dira » ?",
+        "correctAnswer": "Pour",
+        "options": [
+          "Stir",
+          "Pour",
+          "To cook",
+          "On the table"
+        ],
+        "correctAnswerFr": "Verse",
+        "optionsFr": [
+          "Remue",
+          "Verse",
+          "Cuisiner",
+          "Sur la table"
+        ],
+        "explain": "\"Dira\" = Pour.",
+        "explainFr": "« Dira » = Verse."
+      },
+      {
+        "id": "sn-k6a7-m5",
+        "type": "type-answer",
+        "question": "Type \"Meat\" in Shona",
+        "questionFr": "Écris « Viande » en shona",
+        "correctAnswer": "Nyama",
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "sn-k6a7-m6",
+        "type": "type-answer",
+        "question": "Type \"Peanut butter\" in Shona",
+        "questionFr": "Écris « Beurre d'arachide » en shona",
+        "correctAnswer": "Dovi",
+        "explain": "\"Dovi\" = ground peanuts: greens and rice are cooked \"une dovi\", with peanut butter.",
+        "explainFr": "« Dovi » = arachides moulues : légumes et riz se cuisent « une dovi », au beurre d'arachide."
+      },
+      {
+        "id": "sn-k6a7-m7",
+        "type": "type-answer",
+        "question": "Type \"I am full\" in Shona",
+        "questionFr": "Écris « J'ai assez mangé » en shona",
+        "correctAnswer": "Ndaguta",
+        "explain": "\"Ndaguta\" = I am satisfied, full.",
+        "explainFr": "« Ndaguta » = je suis rassasié."
+      },
+      {
+        "id": "sn-k6a7-m8",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Tiri vanhu vatanhatu. Ndiunzire ndiro nhanhatu.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Tiri vanhu vatanhatu. Ndiunzire ndiro nhanhatu. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tiri vanhu vatanhatu. Ndiunzire ndiro nhanhatu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k6a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"To eat, food\" in Shona?",
+        "questionFr": "Comment dit-on « Manger, nourriture » en shona ?",
+        "correctAnswer": "Kudya",
+        "options": [
+          "Ndine nyota",
+          "Ndaneta",
+          "Ndaguta",
+          "Kudya"
+        ],
+        "explain": "\"Kudya\" = To eat, food.",
+        "explainFr": "« Kudya » = Manger, nourriture."
+      },
+      {
+        "id": "sn-k6a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Tii nechingwa\" mean?",
+        "questionFr": "Que veut dire « Tii nechingwa » ?",
+        "correctAnswer": "Tea and bread",
+        "options": [
+          "Tea and bread",
+          "Come, let us eat",
+          "Dinner",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Thé et pain",
+        "optionsFr": [
+          "Thé et pain",
+          "Viens manger avec nous",
+          "Dîner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Tii nechingwa\" = tea and bread: a common breakfast; porridge (bota) is another.",
+        "explainFr": "« Tii nechingwa » = thé et pain : un petit-déjeuner courant ; la bouillie (bota) en est un autre."
+      },
+      {
+        "id": "sn-k6a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Mumoto\" mean?",
+        "questionFr": "Que veut dire « Mumoto » ?",
+        "correctAnswer": "In the fire",
+        "options": [
+          "Pot",
+          "Pour",
+          "On the table",
+          "In the fire"
+        ],
+        "correctAnswerFr": "Dans le feu",
+        "optionsFr": [
+          "Marmite",
+          "Verse",
+          "Sur la table",
+          "Dans le feu"
+        ],
+        "explain": "\"Moto\" = fire, \"mu-\" = in.",
+        "explainFr": "« Moto » = feu, « mu- » = dans."
+      },
+      {
+        "id": "sn-k6a7-m12",
+        "type": "type-answer",
+        "question": "Say you are hungry.",
+        "questionFr": "Dis que tu as faim.",
+        "correctAnswer": "Ndine nzara"
+      },
+      {
+        "id": "sn-k6a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pot\" in Shona?",
+        "questionFr": "Comment dit-on « Marmite » en shona ?",
+        "correctAnswer": "Hari",
+        "options": [
+          "Hari",
+          "Runga",
+          "Mumoto",
+          "Kubika"
+        ],
+        "explain": "\"Hari\" = Pot.",
+        "explainFr": "« Hari » = Marmite."
+      },
+      {
+        "id": "sn-k6a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Ngatidye\" mean?",
+        "questionFr": "Que veut dire « Ngatidye » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Tea and bread",
+          "Dinner",
+          "Let's eat",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Thé et pain",
+          "Dîner",
+          "Mangeons",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Ngatidye\" = Let's eat.",
+        "explainFr": "« Ngatidye » = Mangeons."
+      },
+      {
+        "id": "sn-k6a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tea and bread\" in Shona?",
+        "questionFr": "Comment dit-on « Thé et pain » en shona ?",
+        "correctAnswer": "Tii nechingwa",
+        "options": [
+          "Tii nechingwa",
+          "Kudya kwemanheru",
+          "Chisvusvuro",
+          "Ngatidye"
+        ],
+        "explain": "\"Tii nechingwa\" = tea and bread: a common breakfast; porridge (bota) is another.",
+        "explainFr": "« Tii nechingwa » = thé et pain : un petit-déjeuner courant ; la bouillie (bota) en est un autre."
+      },
+      {
+        "id": "sn-k6a7-m16",
+        "type": "type-answer",
+        "question": "Type \"Maize porridge\" in Shona",
+        "questionFr": "Écris « Bouillie de maïs » en shona",
+        "correctAnswer": "Sadza",
+        "explain": "\"Sadza\" = thick maize porridge, eaten every day with the fingers and a relish.",
+        "explainFr": "« Sadza » = bouillie épaisse de maïs, mangée chaque jour avec les doigts et une sauce."
+      },
+      {
+        "id": "sn-k6a7-m17",
+        "type": "type-answer",
+        "question": "Say \"let's eat\".",
+        "questionFr": "Dis « mangeons ».",
+        "correctAnswer": "Ngatidye"
+      },
+      {
+        "id": "sn-k6a7-m18",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Chikafu chaibva. Chiunze.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Chikafu chaibva. Chiunze. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the food.",
+        "explainFr": "Apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Chikafu chaibva. Chiunze.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k6a7-q20",
+        "type": "multiple-choice",
+        "question": "Amai tastes: \"Uri mubiki!\" What are you?",
+        "questionFr": "Amai goûte : « Uri mubiki ! » Que es-tu ?",
+        "correctAnswer": "A cook",
+        "options": [
+          "A cook",
+          "A trader",
+          "A drummer",
+          "A guest"
+        ],
+        "correctAnswerFr": "Un cuisinier",
+        "optionsFr": [
+          "Un cuisinier",
+          "Un commerçant",
+          "Un tambourineur",
+          "Un invité"
+        ],
+        "explain": "\"Mubiki\" = a cook: your title for this stage!",
+        "explainFr": "« Mubiki » = un cuisinier : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Waita zvakanaka! Uri mubiki!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k6b-1",
+    "stageId": "shona-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Muka! Kwaedza: waking up",
+    "titleFr": "Muka ! Kwaedza : le réveil",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6b1-q1",
+        "type": "multiple-choice",
+        "question": "Amai knocks: \"Rufaro, muka! Kwaedza!\" What does she want?",
+        "questionFr": "Amai frappe : « Rufaro, muka ! Kwaedza ! » Que veut-elle ?",
+        "correctAnswer": "Rufaro to wake up",
+        "options": [
+          "Rufaro to wake up",
+          "Rufaro to sleep",
+          "Rufaro to cook",
+          "Rufaro to leave"
+        ],
+        "correctAnswerFr": "Que Rufaro se réveille",
+        "optionsFr": [
+          "Que Rufaro se réveille",
+          "Que Rufaro dorme",
+          "Que Rufaro cuisine",
+          "Que Rufaro parte"
+        ]
+      },
+      {
+        "id": "sn-k6b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Muka\" mean?",
+        "questionFr": "Que veut dire « Muka » ?",
+        "correctAnswer": "Wake up",
+        "options": [
+          "Lamp, light",
+          "Wake up",
+          "Open the door",
+          "It is morning (day has broken)"
+        ],
+        "correctAnswerFr": "Réveille-toi",
+        "optionsFr": [
+          "Lampe, lumière",
+          "Réveille-toi",
+          "Ouvre la porte",
+          "Le jour est levé"
+        ],
+        "explain": "\"Muka\" = Wake up.",
+        "explainFr": "« Muka » = Réveille-toi."
+      },
+      {
+        "id": "sn-k6b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kwaedza\" mean?",
+        "questionFr": "Que veut dire « Kwaedza » ?",
+        "correctAnswer": "It is morning (day has broken)",
+        "options": [
+          "Open the door",
+          "Turn off the light",
+          "Wake up",
+          "It is morning (day has broken)"
+        ],
+        "correctAnswerFr": "Le jour est levé",
+        "optionsFr": [
+          "Ouvre la porte",
+          "Éteins la lumière",
+          "Réveille-toi",
+          "Le jour est levé"
+        ],
+        "explain": "\"Kwaedza\" = It is morning (day has broken).",
+        "explainFr": "« Kwaedza » = Le jour est levé."
+      },
+      {
+        "id": "sn-k6b1-q4",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "It is morning: put out the lamp.",
+        "explainFr": "Le jour s'est levé : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Kwaedza. Dzima rambi."
+        }
+      },
+      {
+        "id": "sn-k6b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Rambi\" mean?",
+        "questionFr": "Que veut dire « Rambi » ?",
+        "correctAnswer": "Lamp, light",
+        "options": [
+          "Lamp, light",
+          "Door",
+          "Wake up",
+          "It is morning (day has broken)"
+        ],
+        "correctAnswerFr": "Lampe, lumière",
+        "optionsFr": [
+          "Lampe, lumière",
+          "Porte",
+          "Réveille-toi",
+          "Le jour est levé"
+        ],
+        "explain": "\"Rambi\" = Lamp, light.",
+        "explainFr": "« Rambi » = Lampe, lumière."
+      },
+      {
+        "id": "sn-k6b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dzima rambi\" mean?",
+        "questionFr": "Que veut dire « Dzima rambi » ?",
+        "correctAnswer": "Turn off the light",
+        "options": [
+          "It is morning (day has broken)",
+          "Wake up",
+          "Turn off the light",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Éteins la lumière",
+        "optionsFr": [
+          "Le jour est levé",
+          "Réveille-toi",
+          "Éteins la lumière",
+          "Ouvre la porte"
+        ],
+        "explain": "\"Dzima rambi\" = Turn off the light.",
+        "explainFr": "« Dzima rambi » = Éteins la lumière."
+      },
+      {
+        "id": "sn-k6b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Vhura musuwo\" mean?",
+        "questionFr": "Que veut dire « Vhura musuwo » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Wake up",
+          "Turn off the light",
+          "Door"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Ouvre la porte",
+          "Réveille-toi",
+          "Éteins la lumière",
+          "Porte"
+        ],
+        "explain": "\"Vhura musuwo\" = Open the door.",
+        "explainFr": "« Vhura musuwo » = Ouvre la porte."
+      },
+      {
+        "id": "sn-k6b1-q8",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door for the morning air.",
+        "explainFr": "Ouvre la porte pour l'air du matin.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Vhura musuwo, ndapota."
+        }
+      },
+      {
+        "id": "sn-k6b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Musuwo\" mean?",
+        "questionFr": "Que veut dire « Musuwo » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Lamp, light",
+          "It is morning (day has broken)",
+          "Door",
+          "Turn off the light"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Lampe, lumière",
+          "Le jour est levé",
+          "Porte",
+          "Éteins la lumière"
+        ],
+        "explain": "\"Musuwo\" = Door.",
+        "explainFr": "« Musuwo » = Porte."
+      },
+      {
+        "id": "sn-k6b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Shona?",
+        "questionFr": "Comment dit-on « Porte » en shona ?",
+        "correctAnswer": "Musuwo",
+        "options": [
+          "Muka",
+          "Dzima rambi",
+          "Kwaedza",
+          "Musuwo"
+        ],
+        "explain": "\"Musuwo\" = Door.",
+        "explainFr": "« Musuwo » = Porte."
+      },
+      {
+        "id": "sn-k6b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is morning (day has broken)\" in Shona?",
+        "questionFr": "Comment dit-on « Le jour est levé » en shona ?",
+        "correctAnswer": "Kwaedza",
+        "options": [
+          "Kwaedza",
+          "Musuwo",
+          "Rambi",
+          "Dzima rambi"
+        ],
+        "explain": "\"Kwaedza\" = It is morning (day has broken).",
+        "explainFr": "« Kwaedza » = Le jour est levé."
+      },
+      {
+        "id": "sn-k6b1-q12",
+        "type": "multiple-choice",
+        "question": "Rufaro answers Amai in the morning. Which greeting?",
+        "questionFr": "Rufaro répond à Amai le matin. Quelle salutation ?",
+        "correctAnswer": "Mangwanani, Amai. Mamuka sei?",
+        "options": [
+          "Mangwanani, Amai. Mamuka sei?",
+          "Murare zvakanaka, Amai",
+          "Manheru, Amai",
+          "Rwendo rwakanaka, Amai"
+        ]
+      },
+      {
+        "id": "sn-k6b1-q13",
+        "type": "type-answer",
+        "question": "Type \"Lamp, light\" in Shona",
+        "questionFr": "Écris « Lampe, lumière » en shona",
+        "correctAnswer": "Rambi",
+        "explain": "\"Rambi\" = Lamp, light.",
+        "explainFr": "« Rambi » = Lampe, lumière."
+      },
+      {
+        "id": "sn-k6b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Shona?",
+        "questionFr": "Comment dit-on « Réveille-toi » en shona ?",
+        "correctAnswer": "Muka",
+        "options": [
+          "Dzima rambi",
+          "Kwaedza",
+          "Muka",
+          "Vhura musuwo"
+        ],
+        "explain": "\"Muka\" = Wake up.",
+        "explainFr": "« Muka » = Réveille-toi."
+      },
+      {
+        "id": "sn-k6b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lamp, light\" in Shona?",
+        "questionFr": "Comment dit-on « Lampe, lumière » en shona ?",
+        "correctAnswer": "Rambi",
+        "options": [
+          "Musuwo",
+          "Rambi",
+          "Kwaedza",
+          "Dzima rambi"
+        ],
+        "explain": "\"Rambi\" = Lamp, light.",
+        "explainFr": "« Rambi » = Lampe, lumière."
+      },
+      {
+        "id": "sn-k6b1-q16",
+        "type": "type-answer",
+        "question": "Say \"wake up\".",
+        "questionFr": "Dis « réveille-toi ».",
+        "correctAnswer": "Muka"
+      },
+      {
+        "id": "sn-k6b1-q17",
+        "type": "type-answer",
+        "question": "Type \"Wake up\" in Shona",
+        "questionFr": "Écris « Réveille-toi » en shona",
+        "correctAnswer": "Muka",
+        "explain": "\"Muka\" = Wake up.",
+        "explainFr": "« Muka » = Réveille-toi."
+      },
+      {
+        "id": "sn-k6b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn off the light\" in Shona?",
+        "questionFr": "Comment dit-on « Éteins la lumière » en shona ?",
+        "correctAnswer": "Dzima rambi",
+        "options": [
+          "Dzima rambi",
+          "Kwaedza",
+          "Rambi",
+          "Musuwo"
+        ],
+        "explain": "\"Dzima rambi\" = Turn off the light.",
+        "explainFr": "« Dzima rambi » = Éteins la lumière."
+      },
+      {
+        "id": "sn-k6b1-q19",
+        "type": "type-answer",
+        "question": "Type \"It is morning (day has broken)\" in Shona",
+        "questionFr": "Écris « Le jour est levé » en shona",
+        "correctAnswer": "Kwaedza",
+        "explain": "\"Kwaedza\" = It is morning (day has broken).",
+        "explainFr": "« Kwaedza » = Le jour est levé."
+      },
+      {
+        "id": "sn-k6b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Open the door\" in Shona?",
+        "questionFr": "Comment dit-on « Ouvre la porte » en shona ?",
+        "correctAnswer": "Vhura musuwo",
+        "options": [
+          "Kwaedza",
+          "Muka",
+          "Vhura musuwo",
+          "Musuwo"
+        ],
+        "explain": "\"Vhura musuwo\" = Open the door.",
+        "explainFr": "« Vhura musuwo » = Ouvre la porte."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6b-2",
+    "stageId": "shona-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kugeza, kutsvaira: morning chores",
+    "titleFr": "Kugeza, kutsvaira : les corvées du matin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6b2-q1",
+        "type": "multiple-choice",
+        "question": "First thing in the morning, Tinashe sweeps the yard. What is he doing?",
+        "questionFr": "Tôt le matin, Tinashe balaie la cour. Que fait-il ?",
+        "correctAnswer": "Ari kutsvaira",
+        "options": [
+          "Ari kutsvaira",
+          "Ari kugeza",
+          "Ari kudya",
+          "Ari kurara"
+        ],
+        "explain": "\"Ari kutsvaira\" = he is sweeping. Children sweep the yard (chivanze) before school.",
+        "explainFr": "« Ari kutsvaira » = il balaie. Les enfants balaient la cour (chivanze) avant l'école."
+      },
+      {
+        "id": "sn-k6b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kugeza\" mean?",
+        "questionFr": "Que veut dire « Kugeza » ?",
+        "correctAnswer": "To wash, bathe",
+        "options": [
+          "To wash, bathe",
+          "Put on, wear",
+          "Brush your teeth",
+          "To sweep"
+        ],
+        "correctAnswerFr": "Se laver",
+        "optionsFr": [
+          "Se laver",
+          "Mets (un vêtement)",
+          "Brosse-toi les dents",
+          "Balayer"
+        ],
+        "explain": "\"Kugeza\" = To wash, bathe.",
+        "explainFr": "« Kugeza » = Se laver."
+      },
+      {
+        "id": "sn-k6b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kwesha mazino\" mean?",
+        "questionFr": "Que veut dire « Kwesha mazino » ?",
+        "correctAnswer": "Brush your teeth",
+        "options": [
+          "Work, chore",
+          "To wash, bathe",
+          "Put on, wear",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Brosse-toi les dents",
+        "optionsFr": [
+          "Travail, corvée",
+          "Se laver",
+          "Mets (un vêtement)",
+          "Brosse-toi les dents"
+        ],
+        "explain": "\"Kwesha mazino\" = Brush your teeth.",
+        "explainFr": "« Kwesha mazino » = Brosse-toi les dents."
+      },
+      {
+        "id": "sn-k6b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kutsvaira\" mean?",
+        "questionFr": "Que veut dire « Kutsvaira » ?",
+        "correctAnswer": "To sweep",
+        "options": [
+          "To sweep",
+          "Put on, wear",
+          "To fetch water",
+          "Work, chore"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Balayer",
+          "Mets (un vêtement)",
+          "Puiser de l'eau",
+          "Travail, corvée"
+        ],
+        "explain": "\"Kutsvaira\" = To sweep.",
+        "explainFr": "« Kutsvaira » = Balayer."
+      },
+      {
+        "id": "sn-k6b2-q5",
+        "type": "multiple-choice",
+        "question": "Amai: \"Enda unogeza!\" What should you do?",
+        "questionFr": "Amai : « Enda unogeza ! » Que dois-tu faire ?",
+        "correctAnswer": "Go and bathe",
+        "options": [
+          "Go and bathe",
+          "Go to sleep",
+          "Go to school",
+          "Go and eat"
+        ],
+        "correctAnswerFr": "Aller te laver",
+        "optionsFr": [
+          "Aller te laver",
+          "Aller dormir",
+          "Aller à l'école",
+          "Aller manger"
+        ]
+      },
+      {
+        "id": "sn-k6b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Pfeka\" mean?",
+        "questionFr": "Que veut dire « Pfeka » ?",
+        "correctAnswer": "Put on, wear",
+        "options": [
+          "To fetch water",
+          "Work, chore",
+          "Put on, wear",
+          "To sweep"
+        ],
+        "correctAnswerFr": "Mets (un vêtement)",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Travail, corvée",
+          "Mets (un vêtement)",
+          "Balayer"
+        ],
+        "explain": "\"Pfeka\" = Put on, wear.",
+        "explainFr": "« Pfeka » = Mets (un vêtement)."
+      },
+      {
+        "id": "sn-k6b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kuchera mvura\" mean?",
+        "questionFr": "Que veut dire « Kuchera mvura » ?",
+        "correctAnswer": "To fetch water",
+        "options": [
+          "To sweep",
+          "To fetch water",
+          "Put on, wear",
+          "Work, chore"
+        ],
+        "correctAnswerFr": "Puiser de l'eau",
+        "optionsFr": [
+          "Balayer",
+          "Puiser de l'eau",
+          "Mets (un vêtement)",
+          "Travail, corvée"
+        ],
+        "explain": "\"Kuchera mvura\" = To fetch water.",
+        "explainFr": "« Kuchera mvura » = Puiser de l'eau."
+      },
+      {
+        "id": "sn-k6b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Basa\" mean?",
+        "questionFr": "Que veut dire « Basa » ?",
+        "correctAnswer": "Work, chore",
+        "options": [
+          "Work, chore",
+          "To sweep",
+          "Put on, wear",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Travail, corvée",
+        "optionsFr": [
+          "Travail, corvée",
+          "Balayer",
+          "Mets (un vêtement)",
+          "Brosse-toi les dents"
+        ],
+        "explain": "\"Basa\" = Work, chore.",
+        "explainFr": "« Basa » = Travail, corvée."
+      },
+      {
+        "id": "sn-k6b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Enda unochera mvura, uiunze.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Enda unochera mvura, uiunze. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Kuchera mvura\" = fetch water: bring the water.",
+        "explainFr": "« Kuchera mvura » = puiser de l'eau : apporte l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Enda unochera mvura, uiunze.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k6b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sweep\" in Shona?",
+        "questionFr": "Comment dit-on « Balayer » en shona ?",
+        "correctAnswer": "Kutsvaira",
+        "options": [
+          "Kutsvaira",
+          "Basa",
+          "Pfeka",
+          "Kugeza"
+        ],
+        "explain": "\"Kutsvaira\" = To sweep.",
+        "explainFr": "« Kutsvaira » = Balayer."
+      },
+      {
+        "id": "sn-k6b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Brush your teeth\" in Shona?",
+        "questionFr": "Comment dit-on « Brosse-toi les dents » en shona ?",
+        "correctAnswer": "Kwesha mazino",
+        "options": [
+          "Kuchera mvura",
+          "Pfeka",
+          "Kwesha mazino",
+          "Kutsvaira"
+        ],
+        "explain": "\"Kwesha mazino\" = Brush your teeth.",
+        "explainFr": "« Kwesha mazino » = Brosse-toi les dents."
+      },
+      {
+        "id": "sn-k6b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Shona?",
+        "questionFr": "Comment dit-on « Travail, corvée » en shona ?",
+        "correctAnswer": "Basa",
+        "options": [
+          "Basa",
+          "Pfeka",
+          "Kutsvaira",
+          "Kuchera mvura"
+        ],
+        "explain": "\"Basa\" = Work, chore.",
+        "explainFr": "« Basa » = Travail, corvée."
+      },
+      {
+        "id": "sn-k6b2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Kwesha mazino. Ndiratidze muromo wako.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Kwesha mazino. Ndiratidze muromo wako. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Brushed? Show your mouth.",
+        "explainFr": "Brossé ? Montre ta bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Kwesha mazino. Ndiratidze muromo wako.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k6b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"To fetch water\" in Shona?",
+        "questionFr": "Comment dit-on « Puiser de l'eau » en shona ?",
+        "correctAnswer": "Kuchera mvura",
+        "options": [
+          "Kuchera mvura",
+          "Basa",
+          "Pfeka",
+          "Kutsvaira"
+        ],
+        "explain": "\"Kuchera mvura\" = To fetch water.",
+        "explainFr": "« Kuchera mvura » = Puiser de l'eau."
+      },
+      {
+        "id": "sn-k6b2-q15",
+        "type": "type-answer",
+        "question": "Type \"To wash, bathe\" in Shona",
+        "questionFr": "Écris « Se laver » en shona",
+        "correctAnswer": "Kugeza",
+        "explain": "\"Kugeza\" = To wash, bathe.",
+        "explainFr": "« Kugeza » = Se laver."
+      },
+      {
+        "id": "sn-k6b2-q16",
+        "type": "type-answer",
+        "question": "Type \"Brush your teeth\" in Shona",
+        "questionFr": "Écris « Brosse-toi les dents » en shona",
+        "correctAnswer": "Kwesha mazino",
+        "explain": "\"Kwesha mazino\" = Brush your teeth.",
+        "explainFr": "« Kwesha mazino » = Brosse-toi les dents."
+      },
+      {
+        "id": "sn-k6b2-q17",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which word?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quel mot ?",
+        "correctAnswer": "Pfeka",
+        "options": [
+          "Pfeka",
+          "Kutsvaira",
+          "Kugeza",
+          "Kudya"
+        ]
+      },
+      {
+        "id": "sn-k6b2-q18",
+        "type": "type-answer",
+        "question": "Type \"To sweep\" in Shona",
+        "questionFr": "Écris « Balayer » en shona",
+        "correctAnswer": "Kutsvaira",
+        "explain": "\"Kutsvaira\" = To sweep.",
+        "explainFr": "« Kutsvaira » = Balayer."
+      },
+      {
+        "id": "sn-k6b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"To wash, bathe\" in Shona?",
+        "questionFr": "Comment dit-on « Se laver » en shona ?",
+        "correctAnswer": "Kugeza",
+        "options": [
+          "Kugeza",
+          "Kuchera mvura",
+          "Pfeka",
+          "Kutsvaira"
+        ],
+        "explain": "\"Kugeza\" = To wash, bathe.",
+        "explainFr": "« Kugeza » = Se laver."
+      },
+      {
+        "id": "sn-k6b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on, wear\" in Shona?",
+        "questionFr": "Comment dit-on « Mets (un vêtement) » en shona ?",
+        "correctAnswer": "Pfeka",
+        "options": [
+          "Kugeza",
+          "Pfeka",
+          "Kuchera mvura",
+          "Kwesha mazino"
+        ],
+        "explain": "\"Pfeka\" = Put on, wear.",
+        "explainFr": "« Pfeka » = Mets (un vêtement)."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6b-3",
+    "stageId": "shona-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Wadya here? After school",
+    "titleFr": "Wadya here ? Après l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6b3-q1",
+        "type": "multiple-choice",
+        "question": "Tinashe comes home from school. Amai asks \"Wadya here?\" What does she want to know?",
+        "questionFr": "Tinashe rentre de l'école. Amai demande « Wadya here ? » Que veut-elle savoir ?",
+        "correctAnswer": "If he has eaten",
+        "options": [
+          "If he has eaten",
+          "If he has slept",
+          "If he has money",
+          "If he is sick"
+        ],
+        "correctAnswerFr": "S'il a mangé",
+        "optionsFr": [
+          "S'il a mangé",
+          "S'il a dormi",
+          "S'il a de l'argent",
+          "S'il est malade"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Wadya here?",
+          "reply": "Kwete, handisati ndadya!"
+        }
+      },
+      {
+        "id": "sn-k6b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Wadya here?\" mean?",
+        "questionFr": "Que veut dire « Wadya here? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "I want to sleep",
+          "I have eaten",
+          "I have not eaten yet",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "Je veux dormir",
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Wadya here?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Wadya here ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "sn-k6b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndadya\" mean?",
+        "questionFr": "Que veut dire « Ndadya » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "I have eaten",
+          "I have not eaten yet",
+          "Have you eaten?",
+          "Sleep, lie down"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "As-tu mangé ?",
+          "Dors, couche-toi"
+        ],
+        "explain": "\"Ndadya\" = I have eaten.",
+        "explainFr": "« Ndadya » = J'ai mangé."
+      },
+      {
+        "id": "sn-k6b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Handisati ndadya\" mean?",
+        "questionFr": "Que veut dire « Handisati ndadya » ?",
+        "correctAnswer": "I have not eaten yet",
+        "options": [
+          "I have not eaten yet",
+          "Have you eaten?",
+          "I want to sleep",
+          "I am back home"
+        ],
+        "correctAnswerFr": "Je n'ai pas encore mangé",
+        "optionsFr": [
+          "Je n'ai pas encore mangé",
+          "As-tu mangé ?",
+          "Je veux dormir",
+          "Je suis rentré"
+        ],
+        "explain": "\"Handisati ndadya\" = I have not eaten yet.",
+        "explainFr": "« Handisati ndadya » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "sn-k6b3-q5",
+        "type": "multiple-choice",
+        "question": "You ate at school. What do you answer?",
+        "questionFr": "Tu as mangé à l'école. Que réponds-tu ?",
+        "correctAnswer": "Hongu, ndadya",
+        "options": [
+          "Hongu, ndadya",
+          "Kwete, handisati ndadya",
+          "Ndaneta",
+          "Ndadzoka kumba"
+        ]
+      },
+      {
+        "id": "sn-k6b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndadzoka kumba\" mean?",
+        "questionFr": "Que veut dire « Ndadzoka kumba » ?",
+        "correctAnswer": "I am back home",
+        "options": [
+          "I want to sleep",
+          "I have eaten",
+          "I have not eaten yet",
+          "I am back home"
+        ],
+        "correctAnswerFr": "Je suis rentré",
+        "optionsFr": [
+          "Je veux dormir",
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "Je suis rentré"
+        ],
+        "explain": "\"Ndadzoka kumba\" = I am back home.",
+        "explainFr": "« Ndadzoka kumba » = Je suis rentré."
+      },
+      {
+        "id": "sn-k6b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ndinoda kurara\" mean?",
+        "questionFr": "Que veut dire « Ndinoda kurara » ?",
+        "correctAnswer": "I want to sleep",
+        "options": [
+          "Have you eaten?",
+          "I want to sleep",
+          "I am back home",
+          "I have not eaten yet"
+        ],
+        "correctAnswerFr": "Je veux dormir",
+        "optionsFr": [
+          "As-tu mangé ?",
+          "Je veux dormir",
+          "Je suis rentré",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Ndinoda kurara\" = I want to sleep.",
+        "explainFr": "« Ndinoda kurara » = Je veux dormir."
+      },
+      {
+        "id": "sn-k6b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Rara\" mean?",
+        "questionFr": "Que veut dire « Rara » ?",
+        "correctAnswer": "Sleep, lie down",
+        "options": [
+          "I have eaten",
+          "Sleep, lie down",
+          "I am back home",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "Dors, couche-toi",
+        "optionsFr": [
+          "J'ai mangé",
+          "Dors, couche-toi",
+          "Je suis rentré",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Rara\" = Sleep, lie down.",
+        "explainFr": "« Rara » = Dors, couche-toi."
+      },
+      {
+        "id": "sn-k6b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Hausati wadya? Huya udye!\"",
+        "questionFr": "Fais ce que demande Rufaro : « Hausati wadya? Huya udye! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten yet? Come and eat!",
+        "explainFr": "Pas encore mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Hausati wadya? Huya udye!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k6b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep, lie down\" in Shona?",
+        "questionFr": "Comment dit-on « Dors, couche-toi » en shona ?",
+        "correctAnswer": "Rara",
+        "options": [
+          "Wadya here?",
+          "Rara",
+          "Handisati ndadya",
+          "Ndinoda kurara"
+        ],
+        "explain": "\"Rara\" = Sleep, lie down.",
+        "explainFr": "« Rara » = Dors, couche-toi."
+      },
+      {
+        "id": "sn-k6b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am back home\" in Shona?",
+        "questionFr": "Comment dit-on « Je suis rentré » en shona ?",
+        "correctAnswer": "Ndadzoka kumba",
+        "options": [
+          "Wadya here?",
+          "Ndadzoka kumba",
+          "Ndinoda kurara",
+          "Handisati ndadya"
+        ],
+        "explain": "\"Ndadzoka kumba\" = I am back home.",
+        "explainFr": "« Ndadzoka kumba » = Je suis rentré."
+      },
+      {
+        "id": "sn-k6b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want to sleep\" in Shona?",
+        "questionFr": "Comment dit-on « Je veux dormir » en shona ?",
+        "correctAnswer": "Ndinoda kurara",
+        "options": [
+          "Handisati ndadya",
+          "Wadya here?",
+          "Ndadzoka kumba",
+          "Ndinoda kurara"
+        ],
+        "explain": "\"Ndinoda kurara\" = I want to sleep.",
+        "explainFr": "« Ndinoda kurara » = Je veux dormir."
+      },
+      {
+        "id": "sn-k6b3-q13",
+        "type": "multiple-choice",
+        "question": "Rufaro yawns: \"Ndaneta, ndinoda kurara.\" What does she want?",
+        "questionFr": "Rufaro bâille : « Ndaneta, ndinoda kurara. » Que veut-elle ?",
+        "correctAnswer": "To sleep",
+        "options": [
+          "To sleep",
+          "To eat",
+          "To dance",
+          "To shop"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Dormir",
+          "Manger",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "sn-k6b3-q14",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Shona",
+        "questionFr": "Écris « As-tu mangé ? » en shona",
+        "correctAnswer": "Wadya here",
+        "explain": "\"Wadya here?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Wadya here ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "sn-k6b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Shona?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en shona ?",
+        "correctAnswer": "Wadya here?",
+        "options": [
+          "Handisati ndadya",
+          "Ndadya",
+          "Ndinoda kurara",
+          "Wadya here?"
+        ],
+        "explain": "\"Wadya here?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Wadya here ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "sn-k6b3-q16",
+        "type": "type-answer",
+        "question": "Type \"I have not eaten yet\" in Shona",
+        "questionFr": "Écris « Je n'ai pas encore mangé » en shona",
+        "correctAnswer": "Handisati ndadya",
+        "explain": "\"Handisati ndadya\" = I have not eaten yet.",
+        "explainFr": "« Handisati ndadya » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "sn-k6b3-q17",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "Ndadya"
+      },
+      {
+        "id": "sn-k6b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have not eaten yet\" in Shona?",
+        "questionFr": "Comment dit-on « Je n'ai pas encore mangé » en shona ?",
+        "correctAnswer": "Handisati ndadya",
+        "options": [
+          "Ndinoda kurara",
+          "Wadya here?",
+          "Handisati ndadya",
+          "Ndadzoka kumba"
+        ],
+        "explain": "\"Handisati ndadya\" = I have not eaten yet.",
+        "explainFr": "« Handisati ndadya » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "sn-k6b3-q19",
+        "type": "type-answer",
+        "question": "Type \"I have eaten\" in Shona",
+        "questionFr": "Écris « J'ai mangé » en shona",
+        "correctAnswer": "Ndadya",
+        "explain": "\"Ndadya\" = I have eaten.",
+        "explainFr": "« Ndadya » = J'ai mangé."
+      },
+      {
+        "id": "sn-k6b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai mangé » en shona ?",
+        "correctAnswer": "Ndadya",
+        "options": [
+          "Rara",
+          "Ndadya",
+          "Ndadzoka kumba",
+          "Ndinoda kurara"
+        ],
+        "explain": "\"Ndadya\" = I have eaten.",
+        "explainFr": "« Ndadya » = J'ai mangé."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6b-4",
+    "stageId": "shona-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Rara zvakanaka: bedtime",
+    "titleFr": "Rara zvakanaka : le coucher",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6b4-q1",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "It is dark: light the lamp.",
+        "explainFr": "Il fait nuit : allume la lampe.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Kwasviba. Batidza rambi."
+        }
+      },
+      {
+        "id": "sn-k6b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Rara zvakanaka\" mean?",
+        "questionFr": "Que veut dire « Rara zvakanaka » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Dream",
+          "Sleep well",
+          "Close the door",
+          "See you tomorrow"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Rêve",
+          "Dors bien",
+          "Ferme la porte",
+          "À demain"
+        ],
+        "explain": "\"Rara zvakanaka\" to a friend; to an elder or a parent say \"Murare zvakanaka\".",
+        "explainFr": "« Rara zvakanaka » à un ami ; à un aîné ou un parent dis « Murare zvakanaka »."
+      },
+      {
+        "id": "sn-k6b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Batidza rambi\" mean?",
+        "questionFr": "Que veut dire « Batidza rambi » ?",
+        "correctAnswer": "Turn on the light",
+        "options": [
+          "See you tomorrow",
+          "Night",
+          "Turn on the light",
+          "Sleep well"
+        ],
+        "correctAnswerFr": "Allume la lumière",
+        "optionsFr": [
+          "À demain",
+          "Nuit",
+          "Allume la lumière",
+          "Dors bien"
+        ],
+        "explain": "\"Batidza rambi\" = Turn on the light.",
+        "explainFr": "« Batidza rambi » = Allume la lumière."
+      },
+      {
+        "id": "sn-k6b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Vhara musuwo\" mean?",
+        "questionFr": "Que veut dire « Vhara musuwo » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Dream",
+          "Sleep well",
+          "Night"
+        ],
+        "correctAnswerFr": "Ferme la porte",
+        "optionsFr": [
+          "Ferme la porte",
+          "Rêve",
+          "Dors bien",
+          "Nuit"
+        ],
+        "explain": "\"Vhara musuwo\" = Close the door.",
+        "explainFr": "« Vhara musuwo » = Ferme la porte."
+      },
+      {
+        "id": "sn-k6b4-q5",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Close the door for the night.",
+        "explainFr": "Ferme la porte pour la nuit.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Vhara musuwo."
+        }
+      },
+      {
+        "id": "sn-k6b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Usiku\" mean?",
+        "questionFr": "Que veut dire « Usiku » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "Night",
+          "Turn on the light",
+          "Dream",
+          "Sleep well"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Nuit",
+          "Allume la lumière",
+          "Rêve",
+          "Dors bien"
+        ],
+        "explain": "\"Usiku\" = Night.",
+        "explainFr": "« Usiku » = Nuit."
+      },
+      {
+        "id": "sn-k6b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tichaonana mangwana\" mean?",
+        "questionFr": "Que veut dire « Tichaonana mangwana » ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "Sleep well",
+          "See you tomorrow",
+          "Dream",
+          "Turn on the light"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "Dors bien",
+          "À demain",
+          "Rêve",
+          "Allume la lumière"
+        ],
+        "explain": "\"Tichaonana mangwana\" = See you tomorrow.",
+        "explainFr": "« Tichaonana mangwana » = À demain."
+      },
+      {
+        "id": "sn-k6b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Chiroto\" mean?",
+        "questionFr": "Que veut dire « Chiroto » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "See you tomorrow",
+          "Turn on the light",
+          "Dream",
+          "Sleep well"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "À demain",
+          "Allume la lumière",
+          "Rêve",
+          "Dors bien"
+        ],
+        "explain": "\"Chiroto\" = Dream.",
+        "explainFr": "« Chiroto » = Rêve."
+      },
+      {
+        "id": "sn-k6b4-q9",
+        "type": "multiple-choice",
+        "question": "Amai goes to bed. What do you say?",
+        "questionFr": "Amai va se coucher. Que dis-tu ?",
+        "correctAnswer": "Murare zvakanaka, Amai",
+        "options": [
+          "Murare zvakanaka, Amai",
+          "Mhoro, Amai",
+          "Rwendo rwakanaka, Amai",
+          "Waita zvakanaka, Amai"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ndava kurara.",
+          "reply": "Murare zvakanaka!"
+        }
+      },
+      {
+        "id": "sn-k6b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Shona?",
+        "questionFr": "Comment dit-on « Nuit » en shona ?",
+        "correctAnswer": "Usiku",
+        "options": [
+          "Batidza rambi",
+          "Vhara musuwo",
+          "Usiku",
+          "Tichaonana mangwana"
+        ],
+        "explain": "\"Usiku\" = Night.",
+        "explainFr": "« Usiku » = Nuit."
+      },
+      {
+        "id": "sn-k6b4-q11",
+        "type": "type-answer",
+        "question": "Type \"Turn on the light\" in Shona",
+        "questionFr": "Écris « Allume la lumière » en shona",
+        "correctAnswer": "Batidza rambi",
+        "explain": "\"Batidza rambi\" = Turn on the light.",
+        "explainFr": "« Batidza rambi » = Allume la lumière."
+      },
+      {
+        "id": "sn-k6b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dream\" in Shona?",
+        "questionFr": "Comment dit-on « Rêve » en shona ?",
+        "correctAnswer": "Chiroto",
+        "options": [
+          "Batidza rambi",
+          "Chiroto",
+          "Tichaonana mangwana",
+          "Vhara musuwo"
+        ],
+        "explain": "\"Chiroto\" = Dream.",
+        "explainFr": "« Chiroto » = Rêve."
+      },
+      {
+        "id": "sn-k6b4-q13",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Lamp off and sleep.",
+        "explainFr": "Éteins la lampe et dors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Dzima rambi, rara."
+        }
+      },
+      {
+        "id": "sn-k6b4-q14",
+        "type": "type-answer",
+        "question": "Type \"Sleep well\" in Shona",
+        "questionFr": "Écris « Dors bien » en shona",
+        "correctAnswer": "Rara zvakanaka",
+        "explain": "\"Rara zvakanaka\" to a friend; to an elder or a parent say \"Murare zvakanaka\".",
+        "explainFr": "« Rara zvakanaka » à un ami ; à un aîné ou un parent dis « Murare zvakanaka »."
+      },
+      {
+        "id": "sn-k6b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn on the light\" in Shona?",
+        "questionFr": "Comment dit-on « Allume la lumière » en shona ?",
+        "correctAnswer": "Batidza rambi",
+        "options": [
+          "Tichaonana mangwana",
+          "Batidza rambi",
+          "Rara zvakanaka",
+          "Chiroto"
+        ],
+        "explain": "\"Batidza rambi\" = Turn on the light.",
+        "explainFr": "« Batidza rambi » = Allume la lumière."
+      },
+      {
+        "id": "sn-k6b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep well\" in Shona?",
+        "questionFr": "Comment dit-on « Dors bien » en shona ?",
+        "correctAnswer": "Rara zvakanaka",
+        "options": [
+          "Chiroto",
+          "Tichaonana mangwana",
+          "Usiku",
+          "Rara zvakanaka"
+        ],
+        "explain": "\"Rara zvakanaka\" to a friend; to an elder or a parent say \"Murare zvakanaka\".",
+        "explainFr": "« Rara zvakanaka » à un ami ; à un aîné ou un parent dis « Murare zvakanaka »."
+      },
+      {
+        "id": "sn-k6b4-q17",
+        "type": "multiple-choice",
+        "question": "\"Tichaonana mangwana!\" means ...?",
+        "questionFr": "« Tichaonana mangwana ! » veut dire ... ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "See you tomorrow",
+          "Good morning",
+          "Welcome",
+          "Well done"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "À demain",
+          "Bonjour",
+          "Bienvenue",
+          "Bravo"
+        ]
+      },
+      {
+        "id": "sn-k6b4-q18",
+        "type": "type-answer",
+        "question": "Type \"Close the door\" in Shona",
+        "questionFr": "Écris « Ferme la porte » en shona",
+        "correctAnswer": "Vhara musuwo",
+        "explain": "\"Vhara musuwo\" = Close the door.",
+        "explainFr": "« Vhara musuwo » = Ferme la porte."
+      },
+      {
+        "id": "sn-k6b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Close the door\" in Shona?",
+        "questionFr": "Comment dit-on « Ferme la porte » en shona ?",
+        "correctAnswer": "Vhara musuwo",
+        "options": [
+          "Usiku",
+          "Batidza rambi",
+          "Vhara musuwo",
+          "Rara zvakanaka"
+        ],
+        "explain": "\"Vhara musuwo\" = Close the door.",
+        "explainFr": "« Vhara musuwo » = Ferme la porte."
+      },
+      {
+        "id": "sn-k6b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"See you tomorrow\" in Shona?",
+        "questionFr": "Comment dit-on « À demain » en shona ?",
+        "correctAnswer": "Tichaonana mangwana",
+        "options": [
+          "Batidza rambi",
+          "Vhara musuwo",
+          "Usiku",
+          "Tichaonana mangwana"
+        ],
+        "explain": "\"Tichaonana mangwana\" = See you tomorrow.",
+        "explainFr": "« Tichaonana mangwana » = À demain."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6b-5",
+    "stageId": "shona-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the routine chest",
+    "titleFr": "Révision : le coffre de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6b5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"See you tomorrow\" in Shona?",
+        "questionFr": "Comment dit-on « À demain » en shona ?",
+        "correctAnswer": "Tichaonana mangwana",
+        "options": [
+          "Batidza rambi",
+          "Vhara musuwo",
+          "Usiku",
+          "Tichaonana mangwana"
+        ],
+        "explain": "\"Tichaonana mangwana\" = See you tomorrow.",
+        "explainFr": "« Tichaonana mangwana » = À demain."
+      },
+      {
+        "id": "sn-k6b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want to sleep\" in Shona?",
+        "questionFr": "Comment dit-on « Je veux dormir » en shona ?",
+        "correctAnswer": "Ndinoda kurara",
+        "options": [
+          "Handisati ndadya",
+          "Wadya here?",
+          "Ndadzoka kumba",
+          "Ndinoda kurara"
+        ],
+        "explain": "\"Ndinoda kurara\" = I want to sleep.",
+        "explainFr": "« Ndinoda kurara » = Je veux dormir."
+      },
+      {
+        "id": "sn-k6b5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Hausati wadya? Huya udye!\"",
+        "questionFr": "Fais ce que demande Rufaro : « Hausati wadya? Huya udye! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten yet? Come and eat!",
+        "explainFr": "Pas encore mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Hausati wadya? Huya udye!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k6b5-q4",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door for the morning air.",
+        "explainFr": "Ouvre la porte pour l'air du matin.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Vhura musuwo, ndapota."
+        }
+      },
+      {
+        "id": "sn-k6b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Shona?",
+        "questionFr": "Comment dit-on « Travail, corvée » en shona ?",
+        "correctAnswer": "Basa",
+        "options": [
+          "Basa",
+          "Pfeka",
+          "Kutsvaira",
+          "Kuchera mvura"
+        ],
+        "explain": "\"Basa\" = Work, chore.",
+        "explainFr": "« Basa » = Travail, corvée."
+      },
+      {
+        "id": "sn-k6b5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am back home\" in Shona?",
+        "questionFr": "Comment dit-on « Je suis rentré » en shona ?",
+        "correctAnswer": "Ndadzoka kumba",
+        "options": [
+          "Wadya here?",
+          "Ndadzoka kumba",
+          "Ndinoda kurara",
+          "Handisati ndadya"
+        ],
+        "explain": "\"Ndadzoka kumba\" = I am back home.",
+        "explainFr": "« Ndadzoka kumba » = Je suis rentré."
+      },
+      {
+        "id": "sn-k6b5-q7",
+        "type": "type-answer",
+        "question": "Type \"Close the door\" in Shona",
+        "questionFr": "Écris « Ferme la porte » en shona",
+        "correctAnswer": "Vhara musuwo",
+        "explain": "\"Vhara musuwo\" = Close the door.",
+        "explainFr": "« Vhara musuwo » = Ferme la porte."
+      },
+      {
+        "id": "sn-k6b5-q8",
+        "type": "multiple-choice",
+        "question": "Amai knocks: \"Rufaro, muka! Kwaedza!\" What does she want?",
+        "questionFr": "Amai frappe : « Rufaro, muka ! Kwaedza ! » Que veut-elle ?",
+        "correctAnswer": "Rufaro to wake up",
+        "options": [
+          "Rufaro to wake up",
+          "Rufaro to sleep",
+          "Rufaro to cook",
+          "Rufaro to leave"
+        ],
+        "correctAnswerFr": "Que Rufaro se réveille",
+        "optionsFr": [
+          "Que Rufaro se réveille",
+          "Que Rufaro dorme",
+          "Que Rufaro cuisine",
+          "Que Rufaro parte"
+        ]
+      },
+      {
+        "id": "sn-k6b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Musuwo\" mean?",
+        "questionFr": "Que veut dire « Musuwo » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Lamp, light",
+          "It is morning (day has broken)",
+          "Door",
+          "Turn off the light"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Lampe, lumière",
+          "Le jour est levé",
+          "Porte",
+          "Éteins la lumière"
+        ],
+        "explain": "\"Musuwo\" = Door.",
+        "explainFr": "« Musuwo » = Porte."
+      },
+      {
+        "id": "sn-k6b5-q10",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Shona",
+        "questionFr": "Écris « As-tu mangé ? » en shona",
+        "correctAnswer": "Wadya here",
+        "explain": "\"Wadya here?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Wadya here ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "sn-k6b5-q11",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "Ndadya"
+      },
+      {
+        "id": "sn-k6b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Rara zvakanaka\" mean?",
+        "questionFr": "Que veut dire « Rara zvakanaka » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Dream",
+          "Sleep well",
+          "Close the door",
+          "See you tomorrow"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Rêve",
+          "Dors bien",
+          "Ferme la porte",
+          "À demain"
+        ],
+        "explain": "\"Rara zvakanaka\" to a friend; to an elder or a parent say \"Murare zvakanaka\".",
+        "explainFr": "« Rara zvakanaka » à un ami ; à un aîné ou un parent dis « Murare zvakanaka »."
+      },
+      {
+        "id": "sn-k6b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Shona?",
+        "questionFr": "Comment dit-on « Porte » en shona ?",
+        "correctAnswer": "Musuwo",
+        "options": [
+          "Muka",
+          "Dzima rambi",
+          "Kwaedza",
+          "Musuwo"
+        ],
+        "explain": "\"Musuwo\" = Door.",
+        "explainFr": "« Musuwo » = Porte."
+      },
+      {
+        "id": "sn-k6b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Pfeka\" mean?",
+        "questionFr": "Que veut dire « Pfeka » ?",
+        "correctAnswer": "Put on, wear",
+        "options": [
+          "To fetch water",
+          "Work, chore",
+          "Put on, wear",
+          "To sweep"
+        ],
+        "correctAnswerFr": "Mets (un vêtement)",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Travail, corvée",
+          "Mets (un vêtement)",
+          "Balayer"
+        ],
+        "explain": "\"Pfeka\" = Put on, wear.",
+        "explainFr": "« Pfeka » = Mets (un vêtement)."
+      },
+      {
+        "id": "sn-k6b5-q15",
+        "type": "type-answer",
+        "question": "Type \"To sweep\" in Shona",
+        "questionFr": "Écris « Balayer » en shona",
+        "correctAnswer": "Kutsvaira",
+        "explain": "\"Kutsvaira\" = To sweep.",
+        "explainFr": "« Kutsvaira » = Balayer."
+      },
+      {
+        "id": "sn-k6b5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Kwaedza\" mean?",
+        "questionFr": "Que veut dire « Kwaedza » ?",
+        "correctAnswer": "It is morning (day has broken)",
+        "options": [
+          "Open the door",
+          "Turn off the light",
+          "Wake up",
+          "It is morning (day has broken)"
+        ],
+        "correctAnswerFr": "Le jour est levé",
+        "optionsFr": [
+          "Ouvre la porte",
+          "Éteins la lumière",
+          "Réveille-toi",
+          "Le jour est levé"
+        ],
+        "explain": "\"Kwaedza\" = It is morning (day has broken).",
+        "explainFr": "« Kwaedza » = Le jour est levé."
+      },
+      {
+        "id": "sn-k6b5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn on the light\" in Shona?",
+        "questionFr": "Comment dit-on « Allume la lumière » en shona ?",
+        "correctAnswer": "Batidza rambi",
+        "options": [
+          "Tichaonana mangwana",
+          "Batidza rambi",
+          "Rara zvakanaka",
+          "Chiroto"
+        ],
+        "explain": "\"Batidza rambi\" = Turn on the light.",
+        "explainFr": "« Batidza rambi » = Allume la lumière."
+      },
+      {
+        "id": "sn-k6b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"To fetch water\" in Shona?",
+        "questionFr": "Comment dit-on « Puiser de l'eau » en shona ?",
+        "correctAnswer": "Kuchera mvura",
+        "options": [
+          "Kuchera mvura",
+          "Basa",
+          "Pfeka",
+          "Kutsvaira"
+        ],
+        "explain": "\"Kuchera mvura\" = To fetch water.",
+        "explainFr": "« Kuchera mvura » = Puiser de l'eau."
+      },
+      {
+        "id": "sn-k6b5-q19",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Lamp off and sleep.",
+        "explainFr": "Éteins la lampe et dors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Dzima rambi, rara."
+        }
+      },
+      {
+        "id": "sn-k6b5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Kwesha mazino. Ndiratidze muromo wako.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Kwesha mazino. Ndiratidze muromo wako. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Brushed? Show your mouth.",
+        "explainFr": "Brossé ? Montre ta bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Kwesha mazino. Ndiratidze muromo wako.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k6b-6",
+    "stageId": "shona-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day in Rufaro's house",
+    "titleFr": "Une journée chez Rufaro",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6b6-q1",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Morning: lamp off.",
+        "explainFr": "Le matin : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Rufaro, muka! Dzima rambi."
+        }
+      },
+      {
+        "id": "sn-k6b6-q2",
+        "type": "multiple-choice",
+        "question": "Amai knocks: \"Rufaro, muka! Kwaedza!\" What does she want?",
+        "questionFr": "Amai frappe : « Rufaro, muka ! Kwaedza ! » Que veut-elle ?",
+        "correctAnswer": "Rufaro to wake up",
+        "options": [
+          "Rufaro to wake up",
+          "Rufaro to sleep",
+          "Rufaro to cook",
+          "Rufaro to leave"
+        ],
+        "correctAnswerFr": "Que Rufaro se réveille",
+        "optionsFr": [
+          "Que Rufaro se réveille",
+          "Que Rufaro dorme",
+          "Que Rufaro cuisine",
+          "Que Rufaro parte"
+        ]
+      },
+      {
+        "id": "sn-k6b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Shona?",
+        "questionFr": "Comment dit-on « Réveille-toi » en shona ?",
+        "correctAnswer": "Muka",
+        "options": [
+          "Dzima rambi",
+          "Kwaedza",
+          "Muka",
+          "Vhura musuwo"
+        ],
+        "explain": "\"Muka\" = Wake up.",
+        "explainFr": "« Muka » = Réveille-toi."
+      },
+      {
+        "id": "sn-k6b6-q4",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door.",
+        "explainFr": "Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Vhura musuwo."
+        }
+      },
+      {
+        "id": "sn-k6b6-q5",
+        "type": "multiple-choice",
+        "question": "\"Tichaonana mangwana!\" means ...?",
+        "questionFr": "« Tichaonana mangwana ! » veut dire ... ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "See you tomorrow",
+          "Good morning",
+          "Welcome",
+          "Well done"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "À demain",
+          "Bonjour",
+          "Bienvenue",
+          "Bravo"
+        ]
+      },
+      {
+        "id": "sn-k6b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Chiroto\" mean?",
+        "questionFr": "Que veut dire « Chiroto » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "See you tomorrow",
+          "Turn on the light",
+          "Dream",
+          "Sleep well"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "À demain",
+          "Allume la lumière",
+          "Rêve",
+          "Dors bien"
+        ],
+        "explain": "\"Chiroto\" = Dream.",
+        "explainFr": "« Chiroto » = Rêve."
+      },
+      {
+        "id": "sn-k6b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Enda unochera mvura.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Enda unochera mvura. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Enda unochera mvura.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k6b6-q8",
+        "type": "type-answer",
+        "question": "Type \"Lamp, light\" in Shona",
+        "questionFr": "Écris « Lampe, lumière » en shona",
+        "correctAnswer": "Rambi",
+        "explain": "\"Rambi\" = Lamp, light.",
+        "explainFr": "« Rambi » = Lampe, lumière."
+      },
+      {
+        "id": "sn-k6b6-q9",
+        "type": "type-answer",
+        "question": "Type \"To sweep\" in Shona",
+        "questionFr": "Écris « Balayer » en shona",
+        "correctAnswer": "Kutsvaira",
+        "explain": "\"Kutsvaira\" = To sweep.",
+        "explainFr": "« Kutsvaira » = Balayer."
+      },
+      {
+        "id": "sn-k6b6-q10",
+        "type": "multiple-choice",
+        "question": "After school: \"Wadya here?\" You have not eaten. You say:",
+        "questionFr": "Après l'école : « Wadya here ? » Tu n'as pas mangé. Tu dis :",
+        "correctAnswer": "Kwete, handisati ndadya",
+        "options": [
+          "Kwete, handisati ndadya",
+          "Hongu, ndadya",
+          "Ndaguta",
+          "Rara zvakanaka"
+        ]
+      },
+      {
+        "id": "sn-k6b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn on the light\" in Shona?",
+        "questionFr": "Comment dit-on « Allume la lumière » en shona ?",
+        "correctAnswer": "Batidza rambi",
+        "options": [
+          "Tichaonana mangwana",
+          "Batidza rambi",
+          "Rara zvakanaka",
+          "Chiroto"
+        ],
+        "explain": "\"Batidza rambi\" = Turn on the light.",
+        "explainFr": "« Batidza rambi » = Allume la lumière."
+      },
+      {
+        "id": "sn-k6b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Brush your teeth\" in Shona?",
+        "questionFr": "Comment dit-on « Brosse-toi les dents » en shona ?",
+        "correctAnswer": "Kwesha mazino",
+        "options": [
+          "Kuchera mvura",
+          "Pfeka",
+          "Kwesha mazino",
+          "Kutsvaira"
+        ],
+        "explain": "\"Kwesha mazino\" = Brush your teeth.",
+        "explainFr": "« Kwesha mazino » = Brosse-toi les dents."
+      },
+      {
+        "id": "sn-k6b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Huya udye!\"",
+        "questionFr": "Fais ce que demande Rufaro : « Huya udye! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Come and eat.",
+        "explainFr": "Viens manger.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Huya udye!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k6b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Musuwo\" mean?",
+        "questionFr": "Que veut dire « Musuwo » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Lamp, light",
+          "It is morning (day has broken)",
+          "Door",
+          "Turn off the light"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Lampe, lumière",
+          "Le jour est levé",
+          "Porte",
+          "Éteins la lumière"
+        ],
+        "explain": "\"Musuwo\" = Door.",
+        "explainFr": "« Musuwo » = Porte."
+      },
+      {
+        "id": "sn-k6b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Vhura musuwo\" mean?",
+        "questionFr": "Que veut dire « Vhura musuwo » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Wake up",
+          "Turn off the light",
+          "Door"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Ouvre la porte",
+          "Réveille-toi",
+          "Éteins la lumière",
+          "Porte"
+        ],
+        "explain": "\"Vhura musuwo\" = Open the door.",
+        "explainFr": "« Vhura musuwo » = Ouvre la porte."
+      },
+      {
+        "id": "sn-k6b6-q16",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Usiku. Vhara musuwo."
+        }
+      },
+      {
+        "id": "sn-k6b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sweep\" in Shona?",
+        "questionFr": "Comment dit-on « Balayer » en shona ?",
+        "correctAnswer": "Kutsvaira",
+        "options": [
+          "Kutsvaira",
+          "Basa",
+          "Pfeka",
+          "Kugeza"
+        ],
+        "explain": "\"Kutsvaira\" = To sweep.",
+        "explainFr": "« Kutsvaira » = Balayer."
+      },
+      {
+        "id": "sn-k6b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Basa\" mean?",
+        "questionFr": "Que veut dire « Basa » ?",
+        "correctAnswer": "Work, chore",
+        "options": [
+          "Work, chore",
+          "To sweep",
+          "Put on, wear",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Travail, corvée",
+        "optionsFr": [
+          "Travail, corvée",
+          "Balayer",
+          "Mets (un vêtement)",
+          "Brosse-toi les dents"
+        ],
+        "explain": "\"Basa\" = Work, chore.",
+        "explainFr": "« Basa » = Travail, corvée."
+      },
+      {
+        "id": "sn-k6b6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Ndadzoka kumba\" mean?",
+        "questionFr": "Que veut dire « Ndadzoka kumba » ?",
+        "correctAnswer": "I am back home",
+        "options": [
+          "I want to sleep",
+          "I have eaten",
+          "I have not eaten yet",
+          "I am back home"
+        ],
+        "correctAnswerFr": "Je suis rentré",
+        "optionsFr": [
+          "Je veux dormir",
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "Je suis rentré"
+        ],
+        "explain": "\"Ndadzoka kumba\" = I am back home.",
+        "explainFr": "« Ndadzoka kumba » = Je suis rentré."
+      },
+      {
+        "id": "sn-k6b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Shona?",
+        "questionFr": "Comment dit-on « Travail, corvée » en shona ?",
+        "correctAnswer": "Basa",
+        "options": [
+          "Basa",
+          "Pfeka",
+          "Kutsvaira",
+          "Kuchera mvura"
+        ],
+        "explain": "\"Basa\" = Work, chore.",
+        "explainFr": "« Basa » = Travail, corvée."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6b-7",
+    "stageId": "shona-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The routine test",
+    "titleFr": "L'épreuve de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6b7-q1",
+        "type": "multiple-choice",
+        "question": "The routine test. Put the day in order: wake up, bathe, eat, sleep.",
+        "questionFr": "L'épreuve de la routine. Mets la journée dans l'ordre : réveil, toilette, repas, sommeil.",
+        "correctAnswer": "Muka, geza, idya, rara",
+        "options": [
+          "Muka, geza, idya, rara",
+          "Rara, idya, geza, muka",
+          "Idya, rara, muka, geza",
+          "Geza, rara, muka, idya"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ndiratidze zuva rako."
+        }
+      },
+      {
+        "id": "sn-k6b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Tichaonana mangwana\" mean?",
+        "questionFr": "Que veut dire « Tichaonana mangwana » ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "Sleep well",
+          "See you tomorrow",
+          "Dream",
+          "Turn on the light"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "Dors bien",
+          "À demain",
+          "Rêve",
+          "Allume la lumière"
+        ],
+        "explain": "\"Tichaonana mangwana\" = See you tomorrow.",
+        "explainFr": "« Tichaonana mangwana » = À demain."
+      },
+      {
+        "id": "sn-k6b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Usiku\" mean?",
+        "questionFr": "Que veut dire « Usiku » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "Night",
+          "Turn on the light",
+          "Dream",
+          "Sleep well"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Nuit",
+          "Allume la lumière",
+          "Rêve",
+          "Dors bien"
+        ],
+        "explain": "\"Usiku\" = Night.",
+        "explainFr": "« Usiku » = Nuit."
+      },
+      {
+        "id": "sn-k6b7-m3",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Usiku. Vhara musuwo."
+        }
+      },
+      {
+        "id": "sn-k6b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Chiroto\" mean?",
+        "questionFr": "Que veut dire « Chiroto » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "See you tomorrow",
+          "Turn on the light",
+          "Dream",
+          "Sleep well"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "À demain",
+          "Allume la lumière",
+          "Rêve",
+          "Dors bien"
+        ],
+        "explain": "\"Chiroto\" = Dream.",
+        "explainFr": "« Chiroto » = Rêve."
+      },
+      {
+        "id": "sn-k6b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"To wash, bathe\" in Shona?",
+        "questionFr": "Comment dit-on « Se laver » en shona ?",
+        "correctAnswer": "Kugeza",
+        "options": [
+          "Kugeza",
+          "Kuchera mvura",
+          "Pfeka",
+          "Kutsvaira"
+        ],
+        "explain": "\"Kugeza\" = To wash, bathe.",
+        "explainFr": "« Kugeza » = Se laver."
+      },
+      {
+        "id": "sn-k6b7-m6",
+        "type": "multiple-choice",
+        "question": "You ate at school. What do you answer?",
+        "questionFr": "Tu as mangé à l'école. Que réponds-tu ?",
+        "correctAnswer": "Hongu, ndadya",
+        "options": [
+          "Hongu, ndadya",
+          "Kwete, handisati ndadya",
+          "Ndaneta",
+          "Ndadzoka kumba"
+        ]
+      },
+      {
+        "id": "sn-k6b7-m7",
+        "type": "type-answer",
+        "question": "Type \"To wash, bathe\" in Shona",
+        "questionFr": "Écris « Se laver » en shona",
+        "correctAnswer": "Kugeza",
+        "explain": "\"Kugeza\" = To wash, bathe.",
+        "explainFr": "« Kugeza » = Se laver."
+      },
+      {
+        "id": "sn-k6b7-m8",
+        "type": "type-answer",
+        "question": "Type \"Wake up\" in Shona",
+        "questionFr": "Écris « Réveille-toi » en shona",
+        "correctAnswer": "Muka",
+        "explain": "\"Muka\" = Wake up.",
+        "explainFr": "« Muka » = Réveille-toi."
+      },
+      {
+        "id": "sn-k6b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Brush your teeth\" in Shona?",
+        "questionFr": "Comment dit-on « Brosse-toi les dents » en shona ?",
+        "correctAnswer": "Kwesha mazino",
+        "options": [
+          "Kuchera mvura",
+          "Pfeka",
+          "Kwesha mazino",
+          "Kutsvaira"
+        ],
+        "explain": "\"Kwesha mazino\" = Brush your teeth.",
+        "explainFr": "« Kwesha mazino » = Brosse-toi les dents."
+      },
+      {
+        "id": "sn-k6b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Ndadya\" mean?",
+        "questionFr": "Que veut dire « Ndadya » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "I have eaten",
+          "I have not eaten yet",
+          "Have you eaten?",
+          "Sleep, lie down"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "J'ai mangé",
+          "Je n'ai pas encore mangé",
+          "As-tu mangé ?",
+          "Dors, couche-toi"
+        ],
+        "explain": "\"Ndadya\" = I have eaten.",
+        "explainFr": "« Ndadya » = J'ai mangé."
+      },
+      {
+        "id": "sn-k6b7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Enda unochera mvura.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Enda unochera mvura. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Enda unochera mvura.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k6b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Vhara musuwo\" mean?",
+        "questionFr": "Que veut dire « Vhara musuwo » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Dream",
+          "Sleep well",
+          "Night"
+        ],
+        "correctAnswerFr": "Ferme la porte",
+        "optionsFr": [
+          "Ferme la porte",
+          "Rêve",
+          "Dors bien",
+          "Nuit"
+        ],
+        "explain": "\"Vhara musuwo\" = Close the door.",
+        "explainFr": "« Vhara musuwo » = Ferme la porte."
+      },
+      {
+        "id": "sn-k6b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Muka\" mean?",
+        "questionFr": "Que veut dire « Muka » ?",
+        "correctAnswer": "Wake up",
+        "options": [
+          "Lamp, light",
+          "Wake up",
+          "Open the door",
+          "It is morning (day has broken)"
+        ],
+        "correctAnswerFr": "Réveille-toi",
+        "optionsFr": [
+          "Lampe, lumière",
+          "Réveille-toi",
+          "Ouvre la porte",
+          "Le jour est levé"
+        ],
+        "explain": "\"Muka\" = Wake up.",
+        "explainFr": "« Muka » = Réveille-toi."
+      },
+      {
+        "id": "sn-k6b7-m14",
+        "type": "type-answer",
+        "question": "Say \"wake up\".",
+        "questionFr": "Dis « réveille-toi ».",
+        "correctAnswer": "Muka"
+      },
+      {
+        "id": "sn-k6b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on, wear\" in Shona?",
+        "questionFr": "Comment dit-on « Mets (un vêtement) » en shona ?",
+        "correctAnswer": "Pfeka",
+        "options": [
+          "Kugeza",
+          "Pfeka",
+          "Kuchera mvura",
+          "Kwesha mazino"
+        ],
+        "explain": "\"Pfeka\" = Put on, wear.",
+        "explainFr": "« Pfeka » = Mets (un vêtement)."
+      },
+      {
+        "id": "sn-k6b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Handisati ndadya\" mean?",
+        "questionFr": "Que veut dire « Handisati ndadya » ?",
+        "correctAnswer": "I have not eaten yet",
+        "options": [
+          "I have not eaten yet",
+          "Have you eaten?",
+          "I want to sleep",
+          "I am back home"
+        ],
+        "correctAnswerFr": "Je n'ai pas encore mangé",
+        "optionsFr": [
+          "Je n'ai pas encore mangé",
+          "As-tu mangé ?",
+          "Je veux dormir",
+          "Je suis rentré"
+        ],
+        "explain": "\"Handisati ndadya\" = I have not eaten yet.",
+        "explainFr": "« Handisati ndadya » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "sn-k6b7-m17",
+        "type": "multiple-choice",
+        "question": "Amai knocks: \"Rufaro, muka! Kwaedza!\" What does she want?",
+        "questionFr": "Amai frappe : « Rufaro, muka ! Kwaedza ! » Que veut-elle ?",
+        "correctAnswer": "Rufaro to wake up",
+        "options": [
+          "Rufaro to wake up",
+          "Rufaro to sleep",
+          "Rufaro to cook",
+          "Rufaro to leave"
+        ],
+        "correctAnswerFr": "Que Rufaro se réveille",
+        "optionsFr": [
+          "Que Rufaro se réveille",
+          "Que Rufaro dorme",
+          "Que Rufaro cuisine",
+          "Que Rufaro parte"
+        ]
+      },
+      {
+        "id": "sn-k6b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Ndinoda kurara\" mean?",
+        "questionFr": "Que veut dire « Ndinoda kurara » ?",
+        "correctAnswer": "I want to sleep",
+        "options": [
+          "Have you eaten?",
+          "I want to sleep",
+          "I am back home",
+          "I have not eaten yet"
+        ],
+        "correctAnswerFr": "Je veux dormir",
+        "optionsFr": [
+          "As-tu mangé ?",
+          "Je veux dormir",
+          "Je suis rentré",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Ndinoda kurara\" = I want to sleep.",
+        "explainFr": "« Ndinoda kurara » = Je veux dormir."
+      },
+      {
+        "id": "sn-k6b7-q20",
+        "type": "multiple-choice",
+        "question": "Amai: \"Unoita zvinhu zvakanaka!\" What does she say?",
+        "questionFr": "Amai : « Unoita zvinhu zvakanaka ! » Que dit-elle ?",
+        "correctAnswer": "You do things well!",
+        "options": [
+          "You do things well!",
+          "You are dirty!",
+          "You are late!",
+          "Go to sleep!"
+        ],
+        "correctAnswerFr": "Tu fais bien les choses !",
+        "optionsFr": [
+          "Tu fais bien les choses !",
+          "Tu es sale !",
+          "Tu es en retard !",
+          "Va dormir !"
+        ],
+        "explain": "\"Unoita\" = you do, \"zvinhu\" = things.",
+        "explainFr": "« Unoita » = tu fais, « zvinhu » = les choses.",
+        "talk": {
+          "who": "ada",
+          "line": "Unoita zvinhu zvakanaka!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k6c-1",
+    "stageId": "shona-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Mukati, panze: inside and outside",
+    "titleFr": "Mukati, panze : dedans et dehors",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6c1-q1",
+        "type": "multiple-choice",
+        "question": "In the village, several huts stand around one swept yard. What is the whole home called?",
+        "questionFr": "Au village, plusieurs cases entourent une cour balayée. Comment se dit tout le chez-soi ?",
+        "correctAnswer": "Musha",
+        "options": [
+          "Musha",
+          "Mubhedha",
+          "Musuwo",
+          "Rambi"
+        ]
+      },
+      {
+        "id": "sn-k6c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Imba\" mean?",
+        "questionFr": "Que veut dire « Imba » ?",
+        "correctAnswer": "House, hut",
+        "options": [
+          "Bedroom",
+          "Homestead",
+          "House, hut",
+          "Bed"
+        ],
+        "correctAnswerFr": "Maison, case",
+        "optionsFr": [
+          "Chambre",
+          "Concession",
+          "Maison, case",
+          "Lit"
+        ],
+        "explain": "\"Imba\" = House, hut.",
+        "explainFr": "« Imba » = Maison, case."
+      },
+      {
+        "id": "sn-k6c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mukati\" mean?",
+        "questionFr": "Que veut dire « Mukati » ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Homestead",
+          "Outside",
+          "Inside",
+          "Bedroom"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Concession",
+          "Dehors",
+          "Dedans",
+          "Chambre"
+        ],
+        "explain": "\"Mukati\" = Inside.",
+        "explainFr": "« Mukati » = Dedans."
+      },
+      {
+        "id": "sn-k6c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Panze\" mean?",
+        "questionFr": "Que veut dire « Panze » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Outside",
+          "House, hut",
+          "Homestead",
+          "Bedroom"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Dehors",
+          "Maison, case",
+          "Concession",
+          "Chambre"
+        ],
+        "explain": "\"Panze\" = Outside.",
+        "explainFr": "« Panze » = Dehors."
+      },
+      {
+        "id": "sn-k6c1-q5",
+        "type": "multiple-choice",
+        "question": "It is raining. Amai: \"Huya mukati!\" Where should you go?",
+        "questionFr": "Il pleut. Amai : « Huya mukati ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "sn-k6c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Musha\" mean?",
+        "questionFr": "Que veut dire « Musha » ?",
+        "correctAnswer": "Homestead",
+        "options": [
+          "Inside",
+          "Bed",
+          "Homestead",
+          "House, hut"
+        ],
+        "correctAnswerFr": "Concession",
+        "optionsFr": [
+          "Dedans",
+          "Lit",
+          "Concession",
+          "Maison, case"
+        ],
+        "explain": "\"Musha\" = the family homestead: round huts and houses around a swept yard (chivanze).",
+        "explainFr": "« Musha » = la concession familiale : cases rondes et maisons autour d'une cour balayée (chivanze)."
+      },
+      {
+        "id": "sn-k6c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Imba yekurara\" mean?",
+        "questionFr": "Que veut dire « Imba yekurara » ?",
+        "correctAnswer": "Bedroom",
+        "options": [
+          "Homestead",
+          "House, hut",
+          "Inside",
+          "Bedroom"
+        ],
+        "correctAnswerFr": "Chambre",
+        "optionsFr": [
+          "Concession",
+          "Maison, case",
+          "Dedans",
+          "Chambre"
+        ],
+        "explain": "\"Imba yekurara\" = Bedroom.",
+        "explainFr": "« Imba yekurara » = Chambre."
+      },
+      {
+        "id": "sn-k6c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mubhedha\" mean?",
+        "questionFr": "Que veut dire « Mubhedha » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Homestead",
+          "Inside",
+          "Bed",
+          "House, hut"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Concession",
+          "Dedans",
+          "Lit",
+          "Maison, case"
+        ],
+        "explain": "\"Mubhedha\" = Bed.",
+        "explainFr": "« Mubhedha » = Lit."
+      },
+      {
+        "id": "sn-k6c1-q9",
+        "type": "multiple-choice",
+        "question": "The children play ... (outside)",
+        "questionFr": "Les enfants jouent ... (dehors)",
+        "correctAnswer": "Panze",
+        "options": [
+          "Panze",
+          "Mukati",
+          "Pamubhedha",
+          "Muhari"
+        ]
+      },
+      {
+        "id": "sn-k6c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bedroom\" in Shona?",
+        "questionFr": "Comment dit-on « Chambre » en shona ?",
+        "correctAnswer": "Imba yekurara",
+        "options": [
+          "Mukati",
+          "Imba yekurara",
+          "Musha",
+          "Panze"
+        ],
+        "explain": "\"Imba yekurara\" = Bedroom.",
+        "explainFr": "« Imba yekurara » = Chambre."
+      },
+      {
+        "id": "sn-k6c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"House, hut\" in Shona?",
+        "questionFr": "Comment dit-on « Maison, case » en shona ?",
+        "correctAnswer": "Imba",
+        "options": [
+          "Mubhedha",
+          "Imba yekurara",
+          "Imba",
+          "Musha"
+        ],
+        "explain": "\"Imba\" = House, hut.",
+        "explainFr": "« Imba » = Maison, case."
+      },
+      {
+        "id": "sn-k6c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Shona?",
+        "questionFr": "Comment dit-on « Lit » en shona ?",
+        "correctAnswer": "Mubhedha",
+        "options": [
+          "Panze",
+          "Mubhedha",
+          "Imba yekurara",
+          "Mukati"
+        ],
+        "explain": "\"Mubhedha\" = Bed.",
+        "explainFr": "« Mubhedha » = Lit."
+      },
+      {
+        "id": "sn-k6c1-q13",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Kutamba\" = to play: open the door and go out.",
+        "explainFr": "« Kutamba » = jouer : ouvre la porte et sors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Enda unotamba panze. Vhura musuwo."
+        }
+      },
+      {
+        "id": "sn-k6c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Shona",
+        "questionFr": "Écris « Dehors » en shona",
+        "correctAnswer": "Panze",
+        "explain": "\"Panze\" = Outside.",
+        "explainFr": "« Panze » = Dehors."
+      },
+      {
+        "id": "sn-k6c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Homestead\" in Shona?",
+        "questionFr": "Comment dit-on « Concession » en shona ?",
+        "correctAnswer": "Musha",
+        "options": [
+          "Musha",
+          "Imba",
+          "Mukati",
+          "Panze"
+        ],
+        "explain": "\"Musha\" = the family homestead: round huts and houses around a swept yard (chivanze).",
+        "explainFr": "« Musha » = la concession familiale : cases rondes et maisons autour d'une cour balayée (chivanze)."
+      },
+      {
+        "id": "sn-k6c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Shona?",
+        "questionFr": "Comment dit-on « Dehors » en shona ?",
+        "correctAnswer": "Panze",
+        "options": [
+          "Imba",
+          "Panze",
+          "Musha",
+          "Mubhedha"
+        ],
+        "explain": "\"Panze\" = Outside.",
+        "explainFr": "« Panze » = Dehors."
+      },
+      {
+        "id": "sn-k6c1-q17",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Pamubhedha",
+        "options": [
+          "Pamubhedha",
+          "Muhari",
+          "Pamusika",
+          "Mumoto"
+        ],
+        "explain": "\"Pamubhedha\" = on the bed.",
+        "explainFr": "« Pamubhedha » = sur le lit."
+      },
+      {
+        "id": "sn-k6c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside\" in Shona?",
+        "questionFr": "Comment dit-on « Dedans » en shona ?",
+        "correctAnswer": "Mukati",
+        "options": [
+          "Panze",
+          "Mubhedha",
+          "Imba",
+          "Mukati"
+        ],
+        "explain": "\"Mukati\" = Inside.",
+        "explainFr": "« Mukati » = Dedans."
+      },
+      {
+        "id": "sn-k6c1-q19",
+        "type": "type-answer",
+        "question": "Type \"Inside\" in Shona",
+        "questionFr": "Écris « Dedans » en shona",
+        "correctAnswer": "Mukati",
+        "explain": "\"Mukati\" = Inside.",
+        "explainFr": "« Mukati » = Dedans."
+      },
+      {
+        "id": "sn-k6c1-q20",
+        "type": "type-answer",
+        "question": "Type \"House, hut\" in Shona",
+        "questionFr": "Écris « Maison, case » en shona",
+        "correctAnswer": "Imba",
+        "explain": "\"Imba\" = House, hut.",
+        "explainFr": "« Imba » = Maison, case."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6c-2",
+    "stageId": "shona-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Chigaro, tafura: furniture",
+    "titleFr": "Chigaro, tafura : les meubles",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Chigaro\" mean?",
+        "questionFr": "Que veut dire « Chigaro » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Chair",
+          "Shelf",
+          "Basket",
+          "Table"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Chaise",
+          "Étagère",
+          "Panier",
+          "Table"
+        ],
+        "explain": "\"Chigaro\" = Chair.",
+        "explainFr": "« Chigaro » = Chaise."
+      },
+      {
+        "id": "sn-k6c2-q2",
+        "type": "multiple-choice",
+        "question": "Sekuru comes in. The best chair is free. Who sits there?",
+        "questionFr": "Sekuru entre. La meilleure chaise est libre. Qui s'y assoit ?",
+        "correctAnswer": "Sekuru, the elder",
+        "options": [
+          "Sekuru, the elder",
+          "The youngest child",
+          "Nobody ever",
+          "The goat"
+        ],
+        "correctAnswerFr": "Sekuru, l'ancien",
+        "optionsFr": [
+          "Sekuru, l'ancien",
+          "Le plus jeune",
+          "Jamais personne",
+          "La chèvre"
+        ]
+      },
+      {
+        "id": "sn-k6c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tafura\" mean?",
+        "questionFr": "Que veut dire « Tafura » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Basket",
+          "Table",
+          "Chair",
+          "Window"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Panier",
+          "Table",
+          "Chaise",
+          "Fenêtre"
+        ],
+        "explain": "\"Tafura\" = Table.",
+        "explainFr": "« Tafura » = Table."
+      },
+      {
+        "id": "sn-k6c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tswanda\" mean?",
+        "questionFr": "Que veut dire « Tswanda » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Shelf",
+          "Window",
+          "Basket",
+          "Table"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Étagère",
+          "Fenêtre",
+          "Panier",
+          "Table"
+        ],
+        "explain": "\"Tswanda\" = Basket.",
+        "explainFr": "« Tswanda » = Panier."
+      },
+      {
+        "id": "sn-k6c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Hwindo\" mean?",
+        "questionFr": "Que veut dire « Hwindo » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Basket",
+          "Chair",
+          "Window",
+          "Grandfather's chair"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Panier",
+          "Chaise",
+          "Fenêtre",
+          "La chaise de Sekuru"
+        ],
+        "explain": "\"Hwindo\" = Window.",
+        "explainFr": "« Hwindo » = Fenêtre."
+      },
+      {
+        "id": "sn-k6c2-q6",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa sipo patafura.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa sipo patafura. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "Soap on the table.",
+        "explainFr": "Le savon sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa sipo patafura.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Sherufu\" mean?",
+        "questionFr": "Que veut dire « Sherufu » ?",
+        "correctAnswer": "Shelf",
+        "options": [
+          "Shelf",
+          "Chair",
+          "Basket",
+          "Grandfather's chair"
+        ],
+        "correctAnswerFr": "Étagère",
+        "optionsFr": [
+          "Étagère",
+          "Chaise",
+          "Panier",
+          "La chaise de Sekuru"
+        ],
+        "explain": "\"Sherufu\" = Shelf.",
+        "explainFr": "« Sherufu » = Étagère."
+      },
+      {
+        "id": "sn-k6c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Chigaro chaSekuru\" mean?",
+        "questionFr": "Que veut dire « Chigaro chaSekuru » ?",
+        "correctAnswer": "Grandfather's chair",
+        "options": [
+          "Chair",
+          "Basket",
+          "Grandfather's chair",
+          "Table"
+        ],
+        "correctAnswerFr": "La chaise de Sekuru",
+        "optionsFr": [
+          "Chaise",
+          "Panier",
+          "La chaise de Sekuru",
+          "Table"
+        ],
+        "explain": "\"Chigaro chaSekuru\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Chigaro chaSekuru » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "sn-k6c2-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair\" in Shona?",
+        "questionFr": "Comment dit-on « Chaise » en shona ?",
+        "correctAnswer": "Chigaro",
+        "options": [
+          "Chigaro",
+          "Sherufu",
+          "Hwindo",
+          "Tswanda"
+        ],
+        "explain": "\"Chigaro\" = Chair.",
+        "explainFr": "« Chigaro » = Chaise."
+      },
+      {
+        "id": "sn-k6c2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa chingwa mutswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa chingwa mutswanda. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "Bread in the basket.",
+        "explainFr": "Le pain dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa chingwa mutswanda.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Shona?",
+        "questionFr": "Comment dit-on « Table » en shona ?",
+        "correctAnswer": "Tafura",
+        "options": [
+          "Tswanda",
+          "Chigaro chaSekuru",
+          "Tafura",
+          "Sherufu"
+        ],
+        "explain": "\"Tafura\" = Table.",
+        "explainFr": "« Tafura » = Table."
+      },
+      {
+        "id": "sn-k6c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Shona",
+        "questionFr": "Écris « Panier » en shona",
+        "correctAnswer": "Tswanda",
+        "explain": "\"Tswanda\" = Basket.",
+        "explainFr": "« Tswanda » = Panier."
+      },
+      {
+        "id": "sn-k6c2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shelf\" in Shona?",
+        "questionFr": "Comment dit-on « Étagère » en shona ?",
+        "correctAnswer": "Sherufu",
+        "options": [
+          "Sherufu",
+          "Hwindo",
+          "Tafura",
+          "Chigaro"
+        ],
+        "explain": "\"Sherufu\" = Shelf.",
+        "explainFr": "« Sherufu » = Étagère."
+      },
+      {
+        "id": "sn-k6c2-q14",
+        "type": "multiple-choice",
+        "question": "Rufaro looks out at the rain. What does she open?",
+        "questionFr": "Rufaro regarde la pluie dehors. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Hwindo",
+        "options": [
+          "Hwindo",
+          "Hari",
+          "Mubhedha",
+          "Chigaro"
+        ]
+      },
+      {
+        "id": "sn-k6c2-q15",
+        "type": "type-answer",
+        "question": "Type \"Chair\" in Shona",
+        "questionFr": "Écris « Chaise » en shona",
+        "correctAnswer": "Chigaro",
+        "explain": "\"Chigaro\" = Chair.",
+        "explainFr": "« Chigaro » = Chaise."
+      },
+      {
+        "id": "sn-k6c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Shona?",
+        "questionFr": "Comment dit-on « Fenêtre » en shona ?",
+        "correctAnswer": "Hwindo",
+        "options": [
+          "Sherufu",
+          "Chigaro",
+          "Chigaro chaSekuru",
+          "Hwindo"
+        ],
+        "explain": "\"Hwindo\" = Window.",
+        "explainFr": "« Hwindo » = Fenêtre."
+      },
+      {
+        "id": "sn-k6c2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grandfather's chair\" in Shona?",
+        "questionFr": "Comment dit-on « La chaise de Sekuru » en shona ?",
+        "correctAnswer": "Chigaro chaSekuru",
+        "options": [
+          "Hwindo",
+          "Tafura",
+          "Chigaro chaSekuru",
+          "Chigaro"
+        ],
+        "explain": "\"Chigaro chaSekuru\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Chigaro chaSekuru » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "sn-k6c2-q18",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Isa mafuta pasi pechigaro.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Isa mafuta pasi pechigaro. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa mafuta pasi pechigaro.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Shona?",
+        "questionFr": "Comment dit-on « Panier » en shona ?",
+        "correctAnswer": "Tswanda",
+        "options": [
+          "Chigaro",
+          "Chigaro chaSekuru",
+          "Hwindo",
+          "Tswanda"
+        ],
+        "explain": "\"Tswanda\" = Basket.",
+        "explainFr": "« Tswanda » = Panier."
+      },
+      {
+        "id": "sn-k6c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Shona",
+        "questionFr": "Écris « Table » en shona",
+        "correctAnswer": "Tafura",
+        "explain": "\"Tafura\" = Table.",
+        "explainFr": "« Tafura » = Table."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6c-3",
+    "stageId": "shona-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Mbudzi, huku, tsuro: animals",
+    "titleFr": "Mbudzi, huku, tsuro : les animaux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6c3-q1",
+        "type": "multiple-choice",
+        "question": "Which animal says \"baa\" in the yard?",
+        "questionFr": "Quel animal fait « bêê » dans la cour ?",
+        "correctAnswer": "Mbudzi",
+        "options": [
+          "Mbudzi",
+          "Huku",
+          "Imbwa",
+          "Katsi"
+        ]
+      },
+      {
+        "id": "sn-k6c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mbudzi\" mean?",
+        "questionFr": "Que veut dire « Mbudzi » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Goat",
+          "Cow",
+          "Chicken",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Chèvre",
+          "Vache",
+          "Poule",
+          "Chat"
+        ],
+        "explain": "\"Mbudzi\" = Goat.",
+        "explainFr": "« Mbudzi » = Chèvre."
+      },
+      {
+        "id": "sn-k6c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Huku\" mean?",
+        "questionFr": "Que veut dire « Huku » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Hare",
+          "Cat",
+          "Dog"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Poule",
+          "Lièvre",
+          "Chat",
+          "Chien"
+        ],
+        "explain": "\"Huku\" = Chicken.",
+        "explainFr": "« Huku » = Poule."
+      },
+      {
+        "id": "sn-k6c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Imbwa\" mean?",
+        "questionFr": "Que veut dire « Imbwa » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Chicken",
+          "Cat",
+          "Cow",
+          "Dog"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Poule",
+          "Chat",
+          "Vache",
+          "Chien"
+        ],
+        "explain": "\"Imbwa\" = Dog.",
+        "explainFr": "« Imbwa » = Chien."
+      },
+      {
+        "id": "sn-k6c3-q5",
+        "type": "multiple-choice",
+        "question": "The huku wakes everyone at dawn. What is it?",
+        "questionFr": "La huku réveille tout le monde à l'aube. Qu'est-ce que c'est ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Cat",
+          "Cow"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Chat",
+          "Vache"
+        ]
+      },
+      {
+        "id": "sn-k6c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Katsi\" mean?",
+        "questionFr": "Que veut dire « Katsi » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Cat",
+          "Goat",
+          "Chicken",
+          "Dog"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Chat",
+          "Chèvre",
+          "Poule",
+          "Chien"
+        ],
+        "explain": "\"Katsi\" = Cat.",
+        "explainFr": "« Katsi » = Chat."
+      },
+      {
+        "id": "sn-k6c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tsuro\" mean?",
+        "questionFr": "Que veut dire « Tsuro » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Dog",
+          "Goat",
+          "Hare",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Chien",
+          "Chèvre",
+          "Lièvre",
+          "Poule"
+        ],
+        "explain": "\"Tsuro\" = hare: the clever hero of many Shona tales.",
+        "explainFr": "« Tsuro » = lièvre : le héros rusé de beaucoup de contes shona."
+      },
+      {
+        "id": "sn-k6c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mombe\" mean?",
+        "questionFr": "Que veut dire « Mombe » ?",
+        "correctAnswer": "Cow",
+        "options": [
+          "Cat",
+          "Cow",
+          "Dog",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Vache",
+        "optionsFr": [
+          "Chat",
+          "Vache",
+          "Chien",
+          "Poule"
+        ],
+        "explain": "\"Mombe\" = cattle: kept in the kraal (danga) near the homestead.",
+        "explainFr": "« Mombe » = bétail : gardé dans l'enclos (danga) près de la concession."
+      },
+      {
+        "id": "sn-k6c3-q9",
+        "type": "multiple-choice",
+        "question": "Which animal is the clever hero of Shona tales?",
+        "questionFr": "Quel animal est le héros rusé des contes shona ?",
+        "correctAnswer": "Tsuro",
+        "options": [
+          "Tsuro",
+          "Imbwa",
+          "Mombe",
+          "Mbudzi"
+        ]
+      },
+      {
+        "id": "sn-k6c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat\" in Shona?",
+        "questionFr": "Comment dit-on « Chèvre » en shona ?",
+        "correctAnswer": "Mbudzi",
+        "options": [
+          "Tsuro",
+          "Imbwa",
+          "Mombe",
+          "Mbudzi"
+        ],
+        "explain": "\"Mbudzi\" = Goat.",
+        "explainFr": "« Mbudzi » = Chèvre."
+      },
+      {
+        "id": "sn-k6c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Shona",
+        "questionFr": "Écris « Chien » en shona",
+        "correctAnswer": "Imbwa",
+        "explain": "\"Imbwa\" = Dog.",
+        "explainFr": "« Imbwa » = Chien."
+      },
+      {
+        "id": "sn-k6c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Chicken\" in Shona",
+        "questionFr": "Écris « Poule » en shona",
+        "correctAnswer": "Huku",
+        "explain": "\"Huku\" = Chicken.",
+        "explainFr": "« Huku » = Poule."
+      },
+      {
+        "id": "sn-k6c3-q13",
+        "type": "multiple-choice",
+        "question": "The imbwa guards the house. What is it?",
+        "questionFr": "L'imbwa garde la maison. Qu'est-ce que c'est ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Cat",
+          "Hare",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chat",
+          "Lièvre",
+          "Chèvre"
+        ]
+      },
+      {
+        "id": "sn-k6c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Shona?",
+        "questionFr": "Comment dit-on « Poule » en shona ?",
+        "correctAnswer": "Huku",
+        "options": [
+          "Tsuro",
+          "Mombe",
+          "Huku",
+          "Imbwa"
+        ],
+        "explain": "\"Huku\" = Chicken.",
+        "explainFr": "« Huku » = Poule."
+      },
+      {
+        "id": "sn-k6c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Shona?",
+        "questionFr": "Comment dit-on « Chien » en shona ?",
+        "correctAnswer": "Imbwa",
+        "options": [
+          "Tsuro",
+          "Imbwa",
+          "Mbudzi",
+          "Mombe"
+        ],
+        "explain": "\"Imbwa\" = Dog.",
+        "explainFr": "« Imbwa » = Chien."
+      },
+      {
+        "id": "sn-k6c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Shona?",
+        "questionFr": "Comment dit-on « Lièvre » en shona ?",
+        "correctAnswer": "Tsuro",
+        "options": [
+          "Imbwa",
+          "Tsuro",
+          "Katsi",
+          "Mombe"
+        ],
+        "explain": "\"Tsuro\" = hare: the clever hero of many Shona tales.",
+        "explainFr": "« Tsuro » = lièvre : le héros rusé de beaucoup de contes shona."
+      },
+      {
+        "id": "sn-k6c3-q17",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Shona.",
+        "questionFr": "Écris « chat » en shona.",
+        "correctAnswer": "Katsi"
+      },
+      {
+        "id": "sn-k6c3-q18",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Shona",
+        "questionFr": "Écris « Chèvre » en shona",
+        "correctAnswer": "Mbudzi",
+        "explain": "\"Mbudzi\" = Goat.",
+        "explainFr": "« Mbudzi » = Chèvre."
+      },
+      {
+        "id": "sn-k6c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cow\" in Shona?",
+        "questionFr": "Comment dit-on « Vache » en shona ?",
+        "correctAnswer": "Mombe",
+        "options": [
+          "Imbwa",
+          "Katsi",
+          "Huku",
+          "Mombe"
+        ],
+        "explain": "\"Mombe\" = cattle: kept in the kraal (danga) near the homestead.",
+        "explainFr": "« Mombe » = bétail : gardé dans l'enclos (danga) près de la concession."
+      },
+      {
+        "id": "sn-k6c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Shona?",
+        "questionFr": "Comment dit-on « Chat » en shona ?",
+        "correctAnswer": "Katsi",
+        "options": [
+          "Mbudzi",
+          "Katsi",
+          "Imbwa",
+          "Huku"
+        ],
+        "explain": "\"Katsi\" = Cat.",
+        "explainFr": "« Katsi » = Chat."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6c-4",
+    "stageId": "shona-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Iri kupi? Where things are",
+    "titleFr": "Iri kupi ? Où sont les choses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6c4-q1",
+        "type": "multiple-choice",
+        "question": "Amai: \"Tswanda yangu iri kupi?\" It is on the table. What do you say?",
+        "questionFr": "Amai : « Tswanda yangu iri kupi ? » Il est sur la table. Que dis-tu ?",
+        "correctAnswer": "Iri patafura",
+        "options": [
+          "Iri patafura",
+          "Iri mutswanda",
+          "Iri pasi pechigaro",
+          "Iri kure"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Tswanda yangu iri kupi?"
+        }
+      },
+      {
+        "id": "sn-k6c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Iri kupi?\" mean?",
+        "questionFr": "Que veut dire « Iri kupi? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "Where is it?",
+          "It is under the chair",
+          "It is on the table",
+          "Beside"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "Où est-ce ?",
+          "C'est sous la chaise",
+          "C'est sur la table",
+          "À côté"
+        ],
+        "explain": "\"Iri kupi?\" = where is it? The first part changes with the thing: munyu uri kupi?, chingwa chiri kupi?",
+        "explainFr": "« Iri kupi ? » = où est-ce ? Le début change avec la chose : munyu uri kupi ?, chingwa chiri kupi ?"
+      },
+      {
+        "id": "sn-k6c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Iri patafura\" mean?",
+        "questionFr": "Que veut dire « Iri patafura » ?",
+        "correctAnswer": "It is on the table",
+        "options": [
+          "It is under the chair",
+          "Beside",
+          "It is in the basket",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "C'est sur la table",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "À côté",
+          "C'est dans le panier",
+          "C'est sur la table"
+        ],
+        "explain": "\"Iri patafura\" = It is on the table.",
+        "explainFr": "« Iri patafura » = C'est sur la table."
+      },
+      {
+        "id": "sn-k6c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Iri mutswanda\" mean?",
+        "questionFr": "Que veut dire « Iri mutswanda » ?",
+        "correctAnswer": "It is in the basket",
+        "options": [
+          "Where is it?",
+          "It is in the basket",
+          "In front",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "C'est dans le panier",
+        "optionsFr": [
+          "Où est-ce ?",
+          "C'est dans le panier",
+          "Devant",
+          "C'est sur la table"
+        ],
+        "explain": "\"Iri mutswanda\" = It is in the basket.",
+        "explainFr": "« Iri mutswanda » = C'est dans le panier."
+      },
+      {
+        "id": "sn-k6c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa mazai mutswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa mazai mutswanda. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa mazai mutswanda.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Iri pasi pechigaro\" mean?",
+        "questionFr": "Que veut dire « Iri pasi pechigaro » ?",
+        "correctAnswer": "It is under the chair",
+        "options": [
+          "Beside",
+          "In front",
+          "It is under the chair",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "C'est sous la chaise",
+        "optionsFr": [
+          "À côté",
+          "Devant",
+          "C'est sous la chaise",
+          "Où est-ce ?"
+        ],
+        "explain": "\"Iri pasi pechigaro\" = It is under the chair.",
+        "explainFr": "« Iri pasi pechigaro » = C'est sous la chaise."
+      },
+      {
+        "id": "sn-k6c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Padivi\" mean?",
+        "questionFr": "Que veut dire « Padivi » ?",
+        "correctAnswer": "Beside",
+        "options": [
+          "Beside",
+          "In front",
+          "It is under the chair",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "À côté",
+        "optionsFr": [
+          "À côté",
+          "Devant",
+          "C'est sous la chaise",
+          "Où est-ce ?"
+        ],
+        "explain": "\"Padivi\" = Beside.",
+        "explainFr": "« Padivi » = À côté."
+      },
+      {
+        "id": "sn-k6c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pamberi\" mean?",
+        "questionFr": "Que veut dire « Pamberi » ?",
+        "correctAnswer": "In front",
+        "options": [
+          "Beside",
+          "It is in the basket",
+          "It is on the table",
+          "In front"
+        ],
+        "correctAnswerFr": "Devant",
+        "optionsFr": [
+          "À côté",
+          "C'est dans le panier",
+          "C'est sur la table",
+          "Devant"
+        ],
+        "explain": "\"Pamberi\" = In front.",
+        "explainFr": "« Pamberi » = Devant."
+      },
+      {
+        "id": "sn-k6c4-q9",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the chair. Which is right?",
+        "questionFr": "Le chat dort sous la chaise. Lequel est juste ?",
+        "correctAnswer": "Katsi iri kurara pasi pechigaro",
+        "options": [
+          "Katsi iri kurara pasi pechigaro",
+          "Katsi iri kurara patafura",
+          "Katsi iri kurara mutswanda",
+          "Katsi iri kumusika"
+        ]
+      },
+      {
+        "id": "sn-k6c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Shona?",
+        "questionFr": "Comment dit-on « C'est sur la table » en shona ?",
+        "correctAnswer": "Iri patafura",
+        "options": [
+          "Iri mutswanda",
+          "Pamberi",
+          "Padivi",
+          "Iri patafura"
+        ],
+        "explain": "\"Iri patafura\" = It is on the table.",
+        "explainFr": "« Iri patafura » = C'est sur la table."
+      },
+      {
+        "id": "sn-k6c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"In front\" in Shona?",
+        "questionFr": "Comment dit-on « Devant » en shona ?",
+        "correctAnswer": "Pamberi",
+        "options": [
+          "Iri patafura",
+          "Pamberi",
+          "Iri mutswanda",
+          "Iri kupi?"
+        ],
+        "explain": "\"Pamberi\" = In front.",
+        "explainFr": "« Pamberi » = Devant."
+      },
+      {
+        "id": "sn-k6c4-q12",
+        "type": "type-answer",
+        "question": "Type \"It is in the basket\" in Shona",
+        "questionFr": "Écris « C'est dans le panier » en shona",
+        "correctAnswer": "Iri mutswanda",
+        "explain": "\"Iri mutswanda\" = It is in the basket.",
+        "explainFr": "« Iri mutswanda » = C'est dans le panier."
+      },
+      {
+        "id": "sn-k6c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa shuga pasi pechigaro.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa shuga pasi pechigaro. »",
+        "correctAnswer": "Put the sugar under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar under the bench.",
+        "explainFr": "Le sucre sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa shuga pasi pechigaro.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Shona?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en shona ?",
+        "correctAnswer": "Iri kupi?",
+        "options": [
+          "Padivi",
+          "Iri kupi?",
+          "Iri patafura",
+          "Pamberi"
+        ],
+        "explain": "\"Iri kupi?\" = where is it? The first part changes with the thing: munyu uri kupi?, chingwa chiri kupi?",
+        "explainFr": "« Iri kupi ? » = où est-ce ? Le début change avec la chose : munyu uri kupi ?, chingwa chiri kupi ?"
+      },
+      {
+        "id": "sn-k6c4-q15",
+        "type": "type-answer",
+        "question": "Type \"It is on the table\" in Shona",
+        "questionFr": "Écris « C'est sur la table » en shona",
+        "correctAnswer": "Iri patafura",
+        "explain": "\"Iri patafura\" = It is on the table.",
+        "explainFr": "« Iri patafura » = C'est sur la table."
+      },
+      {
+        "id": "sn-k6c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beside\" in Shona?",
+        "questionFr": "Comment dit-on « À côté » en shona ?",
+        "correctAnswer": "Padivi",
+        "options": [
+          "Iri patafura",
+          "Pamberi",
+          "Padivi",
+          "Iri mutswanda"
+        ],
+        "explain": "\"Padivi\" = Beside.",
+        "explainFr": "« Padivi » = À côté."
+      },
+      {
+        "id": "sn-k6c4-q17",
+        "type": "multiple-choice",
+        "question": "Tinashe stands beside Rufaro. Which word?",
+        "questionFr": "Tinashe est debout à côté de Rufaro. Quel mot ?",
+        "correctAnswer": "Padivi",
+        "options": [
+          "Padivi",
+          "Pamberi",
+          "Pasi",
+          "Mukati"
+        ]
+      },
+      {
+        "id": "sn-k6c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is in the basket\" in Shona?",
+        "questionFr": "Comment dit-on « C'est dans le panier » en shona ?",
+        "correctAnswer": "Iri mutswanda",
+        "options": [
+          "Iri pasi pechigaro",
+          "Iri mutswanda",
+          "Pamberi",
+          "Padivi"
+        ],
+        "explain": "\"Iri mutswanda\" = It is in the basket.",
+        "explainFr": "« Iri mutswanda » = C'est dans le panier."
+      },
+      {
+        "id": "sn-k6c4-q19",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Shona",
+        "questionFr": "Écris « Où est-ce ? » en shona",
+        "correctAnswer": "Iri kupi",
+        "explain": "\"Iri kupi?\" = where is it? The first part changes with the thing: munyu uri kupi?, chingwa chiri kupi?",
+        "explainFr": "« Iri kupi ? » = où est-ce ? Le début change avec la chose : munyu uri kupi ?, chingwa chiri kupi ?"
+      },
+      {
+        "id": "sn-k6c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is under the chair\" in Shona?",
+        "questionFr": "Comment dit-on « C'est sous la chaise » en shona ?",
+        "correctAnswer": "Iri pasi pechigaro",
+        "options": [
+          "Padivi",
+          "Iri mutswanda",
+          "Iri kupi?",
+          "Iri pasi pechigaro"
+        ],
+        "explain": "\"Iri pasi pechigaro\" = It is under the chair.",
+        "explainFr": "« Iri pasi pechigaro » = C'est sous la chaise."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6c-5",
+    "stageId": "shona-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the house chest",
+    "titleFr": "Révision : le coffre de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6c5-q1",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Shona",
+        "questionFr": "Écris « Chien » en shona",
+        "correctAnswer": "Imbwa",
+        "explain": "\"Imbwa\" = Dog.",
+        "explainFr": "« Imbwa » = Chien."
+      },
+      {
+        "id": "sn-k6c5-q2",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Shona",
+        "questionFr": "Écris « Où est-ce ? » en shona",
+        "correctAnswer": "Iri kupi",
+        "explain": "\"Iri kupi?\" = where is it? The first part changes with the thing: munyu uri kupi?, chingwa chiri kupi?",
+        "explainFr": "« Iri kupi ? » = où est-ce ? Le début change avec la chose : munyu uri kupi ?, chingwa chiri kupi ?"
+      },
+      {
+        "id": "sn-k6c5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa mazai mutswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa mazai mutswanda. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa mazai mutswanda.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Shona?",
+        "questionFr": "Comment dit-on « Lit » en shona ?",
+        "correctAnswer": "Mubhedha",
+        "options": [
+          "Panze",
+          "Mubhedha",
+          "Imba yekurara",
+          "Mukati"
+        ],
+        "explain": "\"Mubhedha\" = Bed.",
+        "explainFr": "« Mubhedha » = Lit."
+      },
+      {
+        "id": "sn-k6c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Shona?",
+        "questionFr": "Comment dit-on « C'est sur la table » en shona ?",
+        "correctAnswer": "Iri patafura",
+        "options": [
+          "Iri mutswanda",
+          "Pamberi",
+          "Padivi",
+          "Iri patafura"
+        ],
+        "explain": "\"Iri patafura\" = It is on the table.",
+        "explainFr": "« Iri patafura » = C'est sur la table."
+      },
+      {
+        "id": "sn-k6c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Iri patafura\" mean?",
+        "questionFr": "Que veut dire « Iri patafura » ?",
+        "correctAnswer": "It is on the table",
+        "options": [
+          "It is under the chair",
+          "Beside",
+          "It is in the basket",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "C'est sur la table",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "À côté",
+          "C'est dans le panier",
+          "C'est sur la table"
+        ],
+        "explain": "\"Iri patafura\" = It is on the table.",
+        "explainFr": "« Iri patafura » = C'est sur la table."
+      },
+      {
+        "id": "sn-k6c5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Shona?",
+        "questionFr": "Comment dit-on « Chien » en shona ?",
+        "correctAnswer": "Imbwa",
+        "options": [
+          "Tsuro",
+          "Imbwa",
+          "Mbudzi",
+          "Mombe"
+        ],
+        "explain": "\"Imbwa\" = Dog.",
+        "explainFr": "« Imbwa » = Chien."
+      },
+      {
+        "id": "sn-k6c5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pamberi\" mean?",
+        "questionFr": "Que veut dire « Pamberi » ?",
+        "correctAnswer": "In front",
+        "options": [
+          "Beside",
+          "It is in the basket",
+          "It is on the table",
+          "In front"
+        ],
+        "correctAnswerFr": "Devant",
+        "optionsFr": [
+          "À côté",
+          "C'est dans le panier",
+          "C'est sur la table",
+          "Devant"
+        ],
+        "explain": "\"Pamberi\" = In front.",
+        "explainFr": "« Pamberi » = Devant."
+      },
+      {
+        "id": "sn-k6c5-q9",
+        "type": "multiple-choice",
+        "question": "Which animal says \"baa\" in the yard?",
+        "questionFr": "Quel animal fait « bêê » dans la cour ?",
+        "correctAnswer": "Mbudzi",
+        "options": [
+          "Mbudzi",
+          "Huku",
+          "Imbwa",
+          "Katsi"
+        ]
+      },
+      {
+        "id": "sn-k6c5-q10",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Kutamba\" = to play: open the door and go out.",
+        "explainFr": "« Kutamba » = jouer : ouvre la porte et sors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Enda unotamba panze. Vhura musuwo."
+        }
+      },
+      {
+        "id": "sn-k6c5-q11",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Shona",
+        "questionFr": "Écris « Panier » en shona",
+        "correctAnswer": "Tswanda",
+        "explain": "\"Tswanda\" = Basket.",
+        "explainFr": "« Tswanda » = Panier."
+      },
+      {
+        "id": "sn-k6c5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Imbwa\" mean?",
+        "questionFr": "Que veut dire « Imbwa » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Chicken",
+          "Cat",
+          "Cow",
+          "Dog"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Poule",
+          "Chat",
+          "Vache",
+          "Chien"
+        ],
+        "explain": "\"Imbwa\" = Dog.",
+        "explainFr": "« Imbwa » = Chien."
+      },
+      {
+        "id": "sn-k6c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Tafura\" mean?",
+        "questionFr": "Que veut dire « Tafura » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Basket",
+          "Table",
+          "Chair",
+          "Window"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Panier",
+          "Table",
+          "Chaise",
+          "Fenêtre"
+        ],
+        "explain": "\"Tafura\" = Table.",
+        "explainFr": "« Tafura » = Table."
+      },
+      {
+        "id": "sn-k6c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Shona?",
+        "questionFr": "Comment dit-on « Panier » en shona ?",
+        "correctAnswer": "Tswanda",
+        "options": [
+          "Chigaro",
+          "Chigaro chaSekuru",
+          "Hwindo",
+          "Tswanda"
+        ],
+        "explain": "\"Tswanda\" = Basket.",
+        "explainFr": "« Tswanda » = Panier."
+      },
+      {
+        "id": "sn-k6c5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Isa mafuta pasi pechigaro.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Isa mafuta pasi pechigaro. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa mafuta pasi pechigaro.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Mukati\" mean?",
+        "questionFr": "Que veut dire « Mukati » ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Homestead",
+          "Outside",
+          "Inside",
+          "Bedroom"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Concession",
+          "Dehors",
+          "Dedans",
+          "Chambre"
+        ],
+        "explain": "\"Mukati\" = Inside.",
+        "explainFr": "« Mukati » = Dedans."
+      },
+      {
+        "id": "sn-k6c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Panze\" mean?",
+        "questionFr": "Que veut dire « Panze » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Outside",
+          "House, hut",
+          "Homestead",
+          "Bedroom"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Dehors",
+          "Maison, case",
+          "Concession",
+          "Chambre"
+        ],
+        "explain": "\"Panze\" = Outside.",
+        "explainFr": "« Panze » = Dehors."
+      },
+      {
+        "id": "sn-k6c5-q18",
+        "type": "multiple-choice",
+        "question": "Sekuru comes in. The best chair is free. Who sits there?",
+        "questionFr": "Sekuru entre. La meilleure chaise est libre. Qui s'y assoit ?",
+        "correctAnswer": "Sekuru, the elder",
+        "options": [
+          "Sekuru, the elder",
+          "The youngest child",
+          "Nobody ever",
+          "The goat"
+        ],
+        "correctAnswerFr": "Sekuru, l'ancien",
+        "optionsFr": [
+          "Sekuru, l'ancien",
+          "Le plus jeune",
+          "Jamais personne",
+          "La chèvre"
+        ]
+      },
+      {
+        "id": "sn-k6c5-q19",
+        "type": "multiple-choice",
+        "question": "It is raining. Amai: \"Huya mukati!\" Where should you go?",
+        "questionFr": "Il pleut. Amai : « Huya mukati ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "sn-k6c5-q20",
+        "type": "multiple-choice",
+        "question": "Which animal is the clever hero of Shona tales?",
+        "questionFr": "Quel animal est le héros rusé des contes shona ?",
+        "correctAnswer": "Tsuro",
+        "options": [
+          "Tsuro",
+          "Imbwa",
+          "Mombe",
+          "Mbudzi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sn-k6c-6",
+    "stageId": "shona-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Saturday cleaning",
+    "titleFr": "Le ménage du samedi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6c6-q1",
+        "type": "multiple-choice",
+        "question": "Saturday cleaning! Amai: \"Tsvaira chivanze.\" Where do you sweep?",
+        "questionFr": "Ménage du samedi ! Amai : « Tsvaira chivanze. » Où balaies-tu ?",
+        "correctAnswer": "The yard",
+        "options": [
+          "The yard",
+          "The road",
+          "The market",
+          "The school"
+        ],
+        "correctAnswerFr": "La cour",
+        "optionsFr": [
+          "La cour",
+          "La route",
+          "Le marché",
+          "L'école"
+        ]
+      },
+      {
+        "id": "sn-k6c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Hwindo\" mean?",
+        "questionFr": "Que veut dire « Hwindo » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Basket",
+          "Chair",
+          "Window",
+          "Grandfather's chair"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Panier",
+          "Chaise",
+          "Fenêtre",
+          "La chaise de Sekuru"
+        ],
+        "explain": "\"Hwindo\" = Window.",
+        "explainFr": "« Hwindo » = Fenêtre."
+      },
+      {
+        "id": "sn-k6c6-q3",
+        "type": "multiple-choice",
+        "question": "Which animal says \"baa\" in the yard?",
+        "questionFr": "Quel animal fait « bêê » dans la cour ?",
+        "correctAnswer": "Mbudzi",
+        "options": [
+          "Mbudzi",
+          "Huku",
+          "Imbwa",
+          "Katsi"
+        ]
+      },
+      {
+        "id": "sn-k6c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa chingwa patafura.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa chingwa patafura. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa chingwa patafura.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Iri mutswanda\" mean?",
+        "questionFr": "Que veut dire « Iri mutswanda » ?",
+        "correctAnswer": "It is in the basket",
+        "options": [
+          "Where is it?",
+          "It is in the basket",
+          "In front",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "C'est dans le panier",
+        "optionsFr": [
+          "Où est-ce ?",
+          "C'est dans le panier",
+          "Devant",
+          "C'est sur la table"
+        ],
+        "explain": "\"Iri mutswanda\" = It is in the basket.",
+        "explainFr": "« Iri mutswanda » = C'est dans le panier."
+      },
+      {
+        "id": "sn-k6c6-q6",
+        "type": "multiple-choice",
+        "question": "Rufaro looks out at the rain. What does she open?",
+        "questionFr": "Rufaro regarde la pluie dehors. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Hwindo",
+        "options": [
+          "Hwindo",
+          "Hari",
+          "Mubhedha",
+          "Chigaro"
+        ]
+      },
+      {
+        "id": "sn-k6c6-q7",
+        "type": "multiple-choice",
+        "question": "The goat came into the hut! Where must it go?",
+        "questionFr": "La chèvre est entrée dans la case ! Où doit-elle aller ?",
+        "correctAnswer": "Panze",
+        "options": [
+          "Panze",
+          "Mukati",
+          "Pamubhedha",
+          "Muhari"
+        ]
+      },
+      {
+        "id": "sn-k6c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Shona?",
+        "questionFr": "Comment dit-on « C'est sur la table » en shona ?",
+        "correctAnswer": "Iri patafura",
+        "options": [
+          "Iri mutswanda",
+          "Pamberi",
+          "Padivi",
+          "Iri patafura"
+        ],
+        "explain": "\"Iri patafura\" = It is on the table.",
+        "explainFr": "« Iri patafura » = C'est sur la table."
+      },
+      {
+        "id": "sn-k6c6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Iri patafura\" mean?",
+        "questionFr": "Que veut dire « Iri patafura » ?",
+        "correctAnswer": "It is on the table",
+        "options": [
+          "It is under the chair",
+          "Beside",
+          "It is in the basket",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "C'est sur la table",
+        "optionsFr": [
+          "C'est sous la chaise",
+          "À côté",
+          "C'est dans le panier",
+          "C'est sur la table"
+        ],
+        "explain": "\"Iri patafura\" = It is on the table.",
+        "explainFr": "« Iri patafura » = C'est sur la table."
+      },
+      {
+        "id": "sn-k6c6-q10",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open the door to let the goat out (\"ibude\" = so it goes out).",
+        "explainFr": "Ouvre la porte pour faire sortir la chèvre (« ibude » = qu'elle sorte).",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Vhura musuwo, mbudzi ibude."
+        }
+      },
+      {
+        "id": "sn-k6c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Shona?",
+        "questionFr": "Comment dit-on « Dehors » en shona ?",
+        "correctAnswer": "Panze",
+        "options": [
+          "Imba",
+          "Panze",
+          "Musha",
+          "Mubhedha"
+        ],
+        "explain": "\"Panze\" = Outside.",
+        "explainFr": "« Panze » = Dehors."
+      },
+      {
+        "id": "sn-k6c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cow\" in Shona?",
+        "questionFr": "Comment dit-on « Vache » en shona ?",
+        "correctAnswer": "Mombe",
+        "options": [
+          "Imbwa",
+          "Katsi",
+          "Huku",
+          "Mombe"
+        ],
+        "explain": "\"Mombe\" = cattle: kept in the kraal (danga) near the homestead.",
+        "explainFr": "« Mombe » = bétail : gardé dans l'enclos (danga) près de la concession."
+      },
+      {
+        "id": "sn-k6c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa mafuta pasi pechigaro.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa mafuta pasi pechigaro. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa mafuta pasi pechigaro.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6c6-q14",
+        "type": "multiple-choice",
+        "question": "In the village, several huts stand around one swept yard. What is the whole home called?",
+        "questionFr": "Au village, plusieurs cases entourent une cour balayée. Comment se dit tout le chez-soi ?",
+        "correctAnswer": "Musha",
+        "options": [
+          "Musha",
+          "Mubhedha",
+          "Musuwo",
+          "Rambi"
+        ]
+      },
+      {
+        "id": "sn-k6c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Tsuro\" mean?",
+        "questionFr": "Que veut dire « Tsuro » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Dog",
+          "Goat",
+          "Hare",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Chien",
+          "Chèvre",
+          "Lièvre",
+          "Poule"
+        ],
+        "explain": "\"Tsuro\" = hare: the clever hero of many Shona tales.",
+        "explainFr": "« Tsuro » = lièvre : le héros rusé de beaucoup de contes shona."
+      },
+      {
+        "id": "sn-k6c6-q16",
+        "type": "multiple-choice",
+        "question": "Clean house! Amai: \"Waita zvakanaka!\" You answer:",
+        "questionFr": "Maison propre ! Amai : « Waita zvakanaka ! » Tu réponds :",
+        "correctAnswer": "Tatenda, Amai",
+        "options": [
+          "Tatenda, Amai",
+          "Waita zvakanaka",
+          "Rara zvakanaka",
+          "Ndaguta"
+        ]
+      },
+      {
+        "id": "sn-k6c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Padivi\" mean?",
+        "questionFr": "Que veut dire « Padivi » ?",
+        "correctAnswer": "Beside",
+        "options": [
+          "Beside",
+          "In front",
+          "It is under the chair",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "À côté",
+        "optionsFr": [
+          "À côté",
+          "Devant",
+          "C'est sous la chaise",
+          "Où est-ce ?"
+        ],
+        "explain": "\"Padivi\" = Beside.",
+        "explainFr": "« Padivi » = À côté."
+      },
+      {
+        "id": "sn-k6c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Shona?",
+        "questionFr": "Comment dit-on « Lièvre » en shona ?",
+        "correctAnswer": "Tsuro",
+        "options": [
+          "Imbwa",
+          "Tsuro",
+          "Katsi",
+          "Mombe"
+        ],
+        "explain": "\"Tsuro\" = hare: the clever hero of many Shona tales.",
+        "explainFr": "« Tsuro » = lièvre : le héros rusé de beaucoup de contes shona."
+      },
+      {
+        "id": "sn-k6c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shelf\" in Shona?",
+        "questionFr": "Comment dit-on « Étagère » en shona ?",
+        "correctAnswer": "Sherufu",
+        "options": [
+          "Sherufu",
+          "Hwindo",
+          "Tafura",
+          "Chigaro"
+        ],
+        "explain": "\"Sherufu\" = Shelf.",
+        "explainFr": "« Sherufu » = Étagère."
+      },
+      {
+        "id": "sn-k6c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Katsi\" mean?",
+        "questionFr": "Que veut dire « Katsi » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Cat",
+          "Goat",
+          "Chicken",
+          "Dog"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Chat",
+          "Chèvre",
+          "Poule",
+          "Chien"
+        ],
+        "explain": "\"Katsi\" = Cat.",
+        "explainFr": "« Katsi » = Chat."
+      }
+    ]
+  },
+  {
+    "id": "sn-k6c-7",
+    "stageId": "shona-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The house test",
+    "titleFr": "L'épreuve de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k6c7-q1",
+        "type": "multiple-choice",
+        "question": "The house test. Amai cannot find the salt. It is in the basket. Tell her.",
+        "questionFr": "L'épreuve de la maison. Amai ne trouve pas le sel. Il est dans le panier. Dis-le-lui.",
+        "correctAnswer": "Uri mutswanda",
+        "options": [
+          "Uri mutswanda",
+          "Uri patafura",
+          "Uri pasi pechigaro",
+          "Uri panze"
+        ],
+        "explain": "\"Munyu uri kupi?\" -> \"Uri mutswanda\": with munyu, \"iri\" becomes \"uri\".",
+        "explainFr": "« Munyu uri kupi ? » -> « Uri mutswanda » : avec munyu, « iri » devient « uri ».",
+        "talk": {
+          "who": "ada",
+          "line": "Munyu uri kupi?"
+        }
+      },
+      {
+        "id": "sn-k6c7-m1",
+        "type": "multiple-choice",
+        "question": "The huku wakes everyone at dawn. What is it?",
+        "questionFr": "La huku réveille tout le monde à l'aube. Qu'est-ce que c'est ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Cat",
+          "Cow"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Chat",
+          "Vache"
+        ]
+      },
+      {
+        "id": "sn-k6c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Huku\" mean?",
+        "questionFr": "Que veut dire « Huku » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Hare",
+          "Cat",
+          "Dog"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Poule",
+          "Lièvre",
+          "Chat",
+          "Chien"
+        ],
+        "explain": "\"Huku\" = Chicken.",
+        "explainFr": "« Huku » = Poule."
+      },
+      {
+        "id": "sn-k6c7-m3",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa mafuta pasi pechigaro.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa mafuta pasi pechigaro. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa mafuta pasi pechigaro.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k6c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Imba\" mean?",
+        "questionFr": "Que veut dire « Imba » ?",
+        "correctAnswer": "House, hut",
+        "options": [
+          "Bedroom",
+          "Homestead",
+          "House, hut",
+          "Bed"
+        ],
+        "correctAnswerFr": "Maison, case",
+        "optionsFr": [
+          "Chambre",
+          "Concession",
+          "Maison, case",
+          "Lit"
+        ],
+        "explain": "\"Imba\" = House, hut.",
+        "explainFr": "« Imba » = Maison, case."
+      },
+      {
+        "id": "sn-k6c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Iri kupi?\" mean?",
+        "questionFr": "Que veut dire « Iri kupi? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "Where is it?",
+          "It is under the chair",
+          "It is on the table",
+          "Beside"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "Où est-ce ?",
+          "C'est sous la chaise",
+          "C'est sur la table",
+          "À côté"
+        ],
+        "explain": "\"Iri kupi?\" = where is it? The first part changes with the thing: munyu uri kupi?, chingwa chiri kupi?",
+        "explainFr": "« Iri kupi ? » = où est-ce ? Le début change avec la chose : munyu uri kupi ?, chingwa chiri kupi ?"
+      },
+      {
+        "id": "sn-k6c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bedroom\" in Shona?",
+        "questionFr": "Comment dit-on « Chambre » en shona ?",
+        "correctAnswer": "Imba yekurara",
+        "options": [
+          "Mukati",
+          "Imba yekurara",
+          "Musha",
+          "Panze"
+        ],
+        "explain": "\"Imba yekurara\" = Bedroom.",
+        "explainFr": "« Imba yekurara » = Chambre."
+      },
+      {
+        "id": "sn-k6c7-m7",
+        "type": "multiple-choice",
+        "question": "It is raining. Amai: \"Huya mukati!\" Where should you go?",
+        "questionFr": "Il pleut. Amai : « Huya mukati ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "sn-k6c7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Shona?",
+        "questionFr": "Comment dit-on « C'est sur la table » en shona ?",
+        "correctAnswer": "Iri patafura",
+        "options": [
+          "Iri mutswanda",
+          "Pamberi",
+          "Padivi",
+          "Iri patafura"
+        ],
+        "explain": "\"Iri patafura\" = It is on the table.",
+        "explainFr": "« Iri patafura » = C'est sur la table."
+      },
+      {
+        "id": "sn-k6c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"In front\" in Shona?",
+        "questionFr": "Comment dit-on « Devant » en shona ?",
+        "correctAnswer": "Pamberi",
+        "options": [
+          "Iri patafura",
+          "Pamberi",
+          "Iri mutswanda",
+          "Iri kupi?"
+        ],
+        "explain": "\"Pamberi\" = In front.",
+        "explainFr": "« Pamberi » = Devant."
+      },
+      {
+        "id": "sn-k6c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Chigaro chaSekuru\" mean?",
+        "questionFr": "Que veut dire « Chigaro chaSekuru » ?",
+        "correctAnswer": "Grandfather's chair",
+        "options": [
+          "Chair",
+          "Basket",
+          "Grandfather's chair",
+          "Table"
+        ],
+        "correctAnswerFr": "La chaise de Sekuru",
+        "optionsFr": [
+          "Chaise",
+          "Panier",
+          "La chaise de Sekuru",
+          "Table"
+        ],
+        "explain": "\"Chigaro chaSekuru\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Chigaro chaSekuru » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "sn-k6c7-m11",
+        "type": "multiple-choice",
+        "question": "Rufaro asks you to do something. Tap it in her room.",
+        "questionFr": "Rufaro te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open the door to let the goat out (\"ibude\" = so it goes out).",
+        "explainFr": "Ouvre la porte pour faire sortir la chèvre (« ibude » = qu'elle sorte).",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Vhura musuwo, mbudzi ibude."
+        }
+      },
+      {
+        "id": "sn-k6c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Iri pasi pechigaro\" mean?",
+        "questionFr": "Que veut dire « Iri pasi pechigaro » ?",
+        "correctAnswer": "It is under the chair",
+        "options": [
+          "Beside",
+          "In front",
+          "It is under the chair",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "C'est sous la chaise",
+        "optionsFr": [
+          "À côté",
+          "Devant",
+          "C'est sous la chaise",
+          "Où est-ce ?"
+        ],
+        "explain": "\"Iri pasi pechigaro\" = It is under the chair.",
+        "explainFr": "« Iri pasi pechigaro » = C'est sous la chaise."
+      },
+      {
+        "id": "sn-k6c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Shona?",
+        "questionFr": "Comment dit-on « Chat » en shona ?",
+        "correctAnswer": "Katsi",
+        "options": [
+          "Mbudzi",
+          "Katsi",
+          "Imbwa",
+          "Huku"
+        ],
+        "explain": "\"Katsi\" = Cat.",
+        "explainFr": "« Katsi » = Chat."
+      },
+      {
+        "id": "sn-k6c7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Musha\" mean?",
+        "questionFr": "Que veut dire « Musha » ?",
+        "correctAnswer": "Homestead",
+        "options": [
+          "Inside",
+          "Bed",
+          "Homestead",
+          "House, hut"
+        ],
+        "correctAnswerFr": "Concession",
+        "optionsFr": [
+          "Dedans",
+          "Lit",
+          "Concession",
+          "Maison, case"
+        ],
+        "explain": "\"Musha\" = the family homestead: round huts and houses around a swept yard (chivanze).",
+        "explainFr": "« Musha » = la concession familiale : cases rondes et maisons autour d'une cour balayée (chivanze)."
+      },
+      {
+        "id": "sn-k6c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Sherufu\" mean?",
+        "questionFr": "Que veut dire « Sherufu » ?",
+        "correctAnswer": "Shelf",
+        "options": [
+          "Shelf",
+          "Chair",
+          "Basket",
+          "Grandfather's chair"
+        ],
+        "correctAnswerFr": "Étagère",
+        "optionsFr": [
+          "Étagère",
+          "Chaise",
+          "Panier",
+          "La chaise de Sekuru"
+        ],
+        "explain": "\"Sherufu\" = Shelf.",
+        "explainFr": "« Sherufu » = Étagère."
+      },
+      {
+        "id": "sn-k6c7-m16",
+        "type": "type-answer",
+        "question": "Type \"Chair\" in Shona",
+        "questionFr": "Écris « Chaise » en shona",
+        "correctAnswer": "Chigaro",
+        "explain": "\"Chigaro\" = Chair.",
+        "explainFr": "« Chigaro » = Chaise."
+      },
+      {
+        "id": "sn-k6c7-m17",
+        "type": "multiple-choice",
+        "question": "Rufaro looks out at the rain. What does she open?",
+        "questionFr": "Rufaro regarde la pluie dehors. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Hwindo",
+        "options": [
+          "Hwindo",
+          "Hari",
+          "Mubhedha",
+          "Chigaro"
+        ]
+      },
+      {
+        "id": "sn-k6c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Tsuro\" mean?",
+        "questionFr": "Que veut dire « Tsuro » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Dog",
+          "Goat",
+          "Hare",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Chien",
+          "Chèvre",
+          "Lièvre",
+          "Poule"
+        ],
+        "explain": "\"Tsuro\" = hare: the clever hero of many Shona tales.",
+        "explainFr": "« Tsuro » = lièvre : le héros rusé de beaucoup de contes shona."
+      },
+      {
+        "id": "sn-k6c7-q20",
+        "type": "multiple-choice",
+        "question": "Amai: \"Unoziva imba iyi zvakanaka!\" What does she say?",
+        "questionFr": "Amai : « Unoziva imba iyi zvakanaka ! » Que dit-elle ?",
+        "correctAnswer": "You know this house well!",
+        "options": [
+          "You know this house well!",
+          "You are lost!",
+          "Go outside!",
+          "Feed the goat!"
+        ],
+        "correctAnswerFr": "Tu connais bien cette maison !",
+        "optionsFr": [
+          "Tu connais bien cette maison !",
+          "Tu es perdu !",
+          "Va dehors !",
+          "Nourris la chèvre !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Unoziva imba iyi zvakanaka!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-6
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
