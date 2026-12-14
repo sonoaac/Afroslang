@@ -32,6 +32,12 @@ import SW_FOOD from './art/sw_act_food.json';
 import SW_KITCHEN from './art/sw_act_kitchen.json';
 import SW_SHOP from './art/sw_act_shop.json';
 import SW_CLOTH from './art/sw_act_cloth.json';
+import ZU_OBI from './art/zu_act_obi.json';
+import ZU_SCHOOL from './art/zu_act_school.json';
+import ZU_FOOD from './art/zu_act_food.json';
+import ZU_KITCHEN from './art/zu_act_kitchen.json';
+import ZU_SHOP from './art/zu_act_shop.json';
+import ZU_CLOTH from './art/zu_act_cloth.json';
 
 export type Role = 'woman' | 'ugo' | 'elder' | 'obinna';
 export type SceneKey = 'obi' | 'food' | 'kitchen' | 'cloth' | 'shop' | 'school' | 'road' | 'ball';
@@ -195,7 +201,39 @@ export const SWAHILI_PACK: LangPack = {
   no: 'Hapana!', good: 'Vizuri!', thanks: 'Asante!', yesGood: 'Ndiyo! Vizuri!', myName: 'Jina langu ni', cur: 'Sh ',
 };
 
-const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK };
+const ZU_NUM = ['kunye', 'kubili', 'kuthathu', 'kune', 'kuhlanu', 'isithupha', 'isikhombisa', 'isishiyagalombili', 'isishiyagalolunye', 'ishumi'];
+const ZU_TEEN = ['nanye', 'nambili', 'nantathu', 'nane', 'nanhlanu', 'nesithupha', 'nesikhombisa', 'nesishiyagalombili', 'nesishiyagalolunye'];
+const ZU_TENS: Record<number, string> = { 20: 'amashumi amabili', 30: 'amashumi amathathu', 40: 'amashumi amane', 50: 'amashumi amahlanu',
+  60: 'amashumi ayisithupha', 70: 'amashumi ayisikhombisa', 80: 'amashumi ayisishiyagalombili', 90: 'amashumi ayisishiyagalolunye', 100: 'ikhulu' };
+/** Zulu counting words (kunye, kubili ...; 11-19 = ishumi nanye ...). Numbers with nouns agree, and prices are often
+ *  said in English: the lessons teach the counting forms (native review). */
+export function zuluNumber(n: number): string {
+  if (n >= 1 && n <= 10) return ZU_NUM[n - 1];
+  if (n > 10 && n < 20) return `ishumi ${ZU_TEEN[n - 11]}`;
+  return ZU_TENS[n] ?? String(n);
+}
+
+export const ZULU_PACK: LangPack = {
+  id: 'zulu', name: 'Zulu', art: '/world/zulu',
+  cast: { woman: 'Nomsa', ugo: 'Sipho', elder: 'Mkhulu Ndlovu', obinna: 'Themba' },
+  noPoses: ['obinna'],
+  number: zuluNumber,
+  // every scene is a Zulu render of the Igbo layout (art/blender/zulu_scene.py); Mkhulu's rondavel plays the Obi
+  scenes: { ...IGBO_PACK.scenes, obi: ZU_OBI, school: ZU_SCHOOL, food: ZU_FOOD, kitchen: ZU_KITCHEN, shop: ZU_SHOP, cloth: ZU_CLOTH },
+  alt: {
+    obi: ["Mkhulu Ndlovu's rondavel", 'La case ronde de Mkhulu Ndlovu'],
+    food: ['A food stall after school', "Un étal de nourriture après l'école"],
+    kitchen: ["Mama's kitchen hut with the fire", 'La case-cuisine de Mama avec le feu'],
+    cloth: ['An isishweshwe cloth stall at the market', "Un étal de tissu isishweshwe au marché"],
+    shop: ["Baba Dube's spaza shop", 'La boutique spaza de Baba Dube'],
+  },
+  body: { head: 'ikhanda', eye: 'iso', nose: 'ikhala', mouth: 'umlomo', ear: 'indlebe', hand: 'isandla', belly: 'isisu', leg: 'umlenze' },
+  roadTags: { ahead: ['Emakethe', 'market', 'marché'], left: ['Ekhaya', 'home', 'maison'], right: ['Esikoleni', 'school', 'école'] },
+  chalk: ['a e i o u', 'Sawubona!'],
+  no: 'Cha!', good: 'Kuhle!', thanks: 'Ngiyabonga!', yesGood: 'Yebo! Kuhle!', myName: 'Igama lami ngu', cur: 'R ',
+};
+
+const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK, zulu: ZULU_PACK };
 
 /** the pack of a language, or null when it has no world yet (plain lessons only) */
 export const packOf = (lang?: string | null): LangPack | null => (lang ? PACKS[lang] ?? null : null);

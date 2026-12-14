@@ -3,6 +3,7 @@
 import { IGBO_WORDS, IGBO_PHRASES, IGBO_ALSO, breakdown as igboBreakdown, igboPhrase, igboFor, igboKey } from './igboWords';
 import { HAUSA_WORDS, HAUSA_PHRASES, HAUSA_ALSO, hausaBreakdown, hausaPhrase, hausaFor, hausaKey } from './hausaWords';
 import { SWAHILI_WORDS, SWAHILI_PHRASES, SWAHILI_ALSO, swahiliBreakdown, swahiliPhrase, swahiliFor, swahiliKey } from './swahiliWords';
+import { ZULU_WORDS, ZULU_PHRASES, ZULU_ALSO, zuluBreakdown, zuluPhrase, zuluFor, zuluKey } from './zuluWords';
 import { YORUBA_WORDS, YORUBA_PHRASES, YORUBA_ALSO, yorubaBreakdown, yorubaPhrase, yorubaFor, yorubaKey } from './yorubaWords';
 
 export interface Word { mean: string; meanFr: string; say: string }
@@ -34,6 +35,9 @@ const LISTS: Record<string, LangWords> = {
   // Swahili has no letters of its own: only a full word-by-word match marks text as Swahili
   swahili: { id: 'swahili', name: 'Swahili', words: SWAHILI_WORDS, phrases: SWAHILI_PHRASES, also: SWAHILI_ALSO, breakdown: swahiliBreakdown,
              phrase: swahiliPhrase, forEnglish: swahiliFor, key: swahiliKey, letters: /(?!)/ },
+  // Zulu: no letters of its own either (clicks are plain c q x)
+  zulu: { id: 'zulu', name: 'Zulu', words: ZULU_WORDS, phrases: ZULU_PHRASES, also: ZULU_ALSO, breakdown: zuluBreakdown,
+          phrase: zuluPhrase, forEnglish: zuluFor, key: zuluKey, letters: /(?!)/ },
 };
 
 export const wordsOf = (lang?: string | null): LangWords | null => (lang ? LISTS[lang] ?? null : null);

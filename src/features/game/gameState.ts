@@ -198,6 +198,15 @@ export const TITLES: Record<string, [string, string, string]> = {   // id: Igbo,
   sw_mwenyejisoko: ['Mwenyeji wa Soko', 'Market local', 'Habitué du marché'],
   sw_mpishi: ['Mpishi', 'Cook', 'Cuisinier'],
   sw_bingwa: ['Bingwa wa Kiswahili', 'Swahili champion', 'Champion du swahili'],
+  // Zulu (notes/zulu-plan.md; native review)
+  zu_isivakashi: ['Isivakashi', 'Visitor', 'Visiteur'],
+  zu_ilungu: ['Ilungu Lomuzi', 'Member of the homestead', 'Membre du foyer'],
+  zu_onenhlonipho: ['Onenhlonipho', 'Respectful one', 'Personne respectueuse'],
+  zu_umfundi: ['Umfundi', 'Student', 'Élève'],
+  zu_umthengisi: ['Umthengisi', 'Trader', 'Commerçant'],
+  zu_umthengi: ['Umthengi Ohlakaniphile', 'Clever shopper', 'Acheteur malin'],
+  zu_umpheki: ['Umpheki', 'Cook', 'Cuisinier'],
+  zu_ingcweti: ['Ingcweti YesiZulu', 'Zulu expert', 'Expert du zoulou'],
 };
 /** What the elder says when giving the title (shown on the lesson-complete screen). */
 export const TITLE_LINE: Record<string, [string, string, string]> = {
@@ -229,12 +238,20 @@ export const TITLE_LINE: Record<string, [string, string, string]> = {
   sw_mwenyejisoko: ['Wewe ni mwenyeji wa soko!', 'You are a market local!', 'Tu es un habitué du marché !'],
   sw_mpishi: ['Wewe ni mpishi!', 'You are a cook!', 'Tu es cuisinier !'],
   sw_bingwa: ['Sasa wewe ni bingwa wa Kiswahili!', 'Now you are a Swahili champion!', 'Te voilà champion du swahili !'],
+  zu_ilungu: ['Manje ungowomuzi!', 'Now you belong to the homestead!', 'Te voilà du foyer !'],
+  zu_onenhlonipho: ['Unenhlonipho!', 'You are respectful!', 'Tu es respectueux !'],
+  zu_umfundi: ['Ungumfundi ohlakaniphile!', 'You are a clever student!', 'Tu es un élève doué !'],
+  zu_umthengisi: ['Ungumthengisi!', 'You are a trader!', 'Tu es commerçant !'],
+  zu_umthengi: ['Ungumthengi ohlakaniphile!', 'You are a clever shopper!', 'Tu es un acheteur malin !'],
+  zu_umpheki: ['Ungumpheki!', 'You are a cook!', 'Tu es cuisinier !'],
+  zu_ingcweti: ['Manje uyingcweti yesiZulu!', 'Now you are a Zulu expert!', 'Te voilà expert du zoulou !'],
 };
 /** Each language's titles, lowest first (index 0 = the title everyone starts with). */
 const LADDERS: Record<string, string[]> = {
   igbo: ['obia', 'nwaobodo', 'ezigbonwa', 'nwaakwukwo', 'onyeahia', 'okachamara', 'osinri', 'okaokwu'],
   yoruba: ['yo_alejo', 'yo_omoilu', 'yo_omoatata', 'yo_akekoo', 'yo_onisowo', 'yo_omooja', 'yo_alase', 'yo_omooodua'],
   hausa: ['ha_bako', 'ha_dangari', 'ha_maiyadabi', 'ha_dalibi', 'ha_maiciniki', 'ha_dankasuwa', 'ha_maigirki', 'ha_sarkinmagana'],
+  zulu: ['zu_isivakashi', 'zu_ilungu', 'zu_onenhlonipho', 'zu_umfundi', 'zu_umthengisi', 'zu_umthengi', 'zu_umpheki', 'zu_ingcweti'],
   swahili: ['sw_mgeni', 'sw_mwenyeji', 'sw_mwenyeadabu', 'sw_mwanafunzi', 'sw_mfanyabiashara', 'sw_mwenyejisoko', 'sw_mpishi', 'sw_bingwa'],
 };
 export const titleLadder = (lang?: string) => LADDERS[lang ?? ''] ?? LADDERS.igbo;
@@ -247,6 +264,7 @@ const LESSON_TITLES: Record<string, Record<string, string>> = {
   yoruba: { 'yo-lesson-7': 'yo_omoilu', 'yo-k2a-7': 'yo_omoatata', 'yo-k3a-7': 'yo_akekoo', 'yo-k4a-7': 'yo_onisowo',
             'yo-k5a-7': 'yo_omooja', 'yo-k6a-7': 'yo_alase', 'yo-k7a-7': 'yo_omooodua' },
   hausa: { 'ha-lesson-7': 'ha_dangari', 'ha-k2a-7': 'ha_maiyadabi', 'ha-k3a-7': 'ha_dalibi', 'ha-k4a-7': 'ha_maiciniki', 'ha-k5a-7': 'ha_dankasuwa', 'ha-k6a-7': 'ha_maigirki', 'ha-k7a-7': 'ha_sarkinmagana' },
+  zulu: { 'zu-lesson-7': 'zu_ilungu', 'zu-k2a-7': 'zu_onenhlonipho', 'zu-k3a-7': 'zu_umfundi', 'zu-k4a-7': 'zu_umthengisi', 'zu-k5a-7': 'zu_umthengi', 'zu-k6a-7': 'zu_umpheki', 'zu-k7a-7': 'zu_ingcweti' },
   swahili: { 'sw-lesson-7': 'sw_mwenyeji', 'sw-k2a-7': 'sw_mwenyeadabu', 'sw-k3a-7': 'sw_mwanafunzi', 'sw-k4a-7': 'sw_mfanyabiashara', 'sw-k5a-7': 'sw_mwenyejisoko', 'sw-k6a-7': 'sw_mpishi', 'sw-k7a-7': 'sw_bingwa' },
 };
 export const lessonTitle = (lang: string, lessonId: string): string | undefined => LESSON_TITLES[lang]?.[lessonId];
