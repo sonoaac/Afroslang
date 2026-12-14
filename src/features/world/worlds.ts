@@ -15,6 +15,7 @@ import hausaArt from './art/hausa.json';
 import swahiliArt from './art/swahili.json';
 import zuluArt from './art/zulu.json';
 import twiArt from './art/twi.json';
+import lingalaArt from './art/lingala.json';
 
 export type PlaceKind = 'square' | 'obi' | 'compound' | 'shop' | 'market' | 'kitchen' | 'festival';
 
@@ -231,6 +232,21 @@ const STAGE_PLANS: Record<string, StagePlace[]> = {
       sections: [S('Cooking and Akan food', 'Cuisine et plats akan'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
     { stageIndex: 6, localName: 'Akwasidae', name: 'Akwasidae Festival', nameFr: 'La fête Akwasidae',
       sections: [S('Drums, dance and wishes', 'Tambours, danse et vœux'), S('Akan names', 'Les noms akan'), S('Anansesɛm: Ananse stories', "Anansesɛm : les contes d'Ananse")] },
+  ],  lingala: [
+    { stageIndex: 0, localName: 'Balabala', name: 'The Street', nameFr: 'La rue',
+      sections: [S('Greetings & Introductions', 'Salutations et présentations'), S('Greetings through the day', 'Les salutations de la journée'), S('Formal and everyday', 'Formel et familier')] },
+    { stageIndex: 1, localName: 'Lopango ya Koko', name: "Koko's Compound", nameFr: 'La parcelle de Koko',
+      sections: [S("At Koko's compound", 'Chez Koko'), S('Questions and answers', 'Questions et réponses'), S('Masese: sayings', 'Masese : les proverbes')] },
+    { stageIndex: 2, localName: 'Eteyelo na wenze', name: 'School and Food Stall', nameFr: 'École et étal de nourriture',
+      sections: [S('School, food and counting', 'École, nourriture et nombres'), S('In the classroom', 'En classe'), S('Numbers 11-20 and age', "Les nombres de 11 à 20 et l'âge")] },
+    { stageIndex: 3, localName: 'Magazini ya Mama Nsimba', name: "Mama Nsimba's Shop", nameFr: 'La boutique de Mama Nsimba',
+      sections: [S('Buying, colours and prices', 'Acheter, couleurs et prix'), S('I want, I have', "Je veux, j'ai"), S('Describing things', 'Décrire les choses')] },
+    { stageIndex: 4, localName: 'Zando monene', name: 'The Big Market', nameFr: 'Le grand marché',
+      sections: [S('Cloth, days of the week and the body', 'Tissus, jours de la semaine et le corps'), S('Health', 'La santé'), S('Getting around', 'Se déplacer')] },
+    { stageIndex: 5, localName: 'Kuku ya Mama', name: "Mama's Kitchen", nameFr: 'La cuisine de Maman',
+      sections: [S('Cooking and Congolese food', 'Cuisine et plats congolais'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
+    { stageIndex: 6, localName: 'Lipanda', name: 'Independence Day', nameFr: "La fête de l'Indépendance",
+      sections: [S('Music, dance and wishes', 'Musique, danse et vœux'), S('Congolese names', 'Les prénoms congolais'), S('Masapo: folk tales', 'Masapo : les contes')] },
   ],
 };
 
@@ -359,3 +375,26 @@ export function stagePlace(languageId: string | undefined, stageIndex: number): 
 export function getWorld(languageId?: string): WorldDef | null {
   return (languageId && WORLDS[languageId]) || null;
 }
+
+/** The Lingala town map (12/14, art/blender/lingala_village.py): a Kinshasa quarter, one place per stage. Lines need native review. */
+const LN_HOSTS: Array<Pick<PlaceDef, 'id' | 'kind' | 'host' | 'hostFr' | 'line' | 'lineEn' | 'lineFr'>> = [
+  { id: 'ln-street', kind: 'square', host: 'Esengo, under the mango tree', hostFr: 'Esengo, sous le manguier',
+    line: 'Mbote! Sango nini?', lineEn: 'Hello! What news?', lineFr: 'Bonjour ! Quoi de neuf ?' },
+  { id: 'ln-lopango', kind: 'obi', host: 'Koko Ndombe at his compound', hostFr: 'Koko Ndombe dans sa parcelle',
+    line: 'Boyei malamu, mwana na ngai.', lineEn: 'Welcome, my child.', lineFr: 'Bienvenue, mon enfant.' },
+  { id: 'ln-school', kind: 'compound', host: 'The school, the food stall, then the kitchen', hostFr: "L'école, l'étal, puis la cuisine",
+    line: 'Botelema! Zwa saki na yo.', lineEn: 'Stand up! Take your bag.', lineFr: 'Levez-vous ! Prends ton sac.' },
+  { id: 'ln-magazini', kind: 'shop', host: 'Mama Nsimba, at her shop', hostFr: 'Mama Nsimba, à sa boutique',
+    line: 'Olingi nini?', lineEn: 'What do you want?', lineFr: 'Que veux-tu ?' },
+  { id: 'ln-zando', kind: 'market', host: 'The sellers at the big market', hostFr: 'Les vendeuses du grand marché',
+    line: 'Ntalo boni?', lineEn: 'How much is it?', lineFr: 'Combien ça coûte ?' },
+  { id: 'ln-kitchen', kind: 'kitchen', host: 'Mama, pounding pondu', hostFr: 'Maman, qui pile le pondu',
+    line: 'Yaka kolia!', lineEn: 'Come and eat!', lineFr: 'Viens manger !' },
+  { id: 'ln-festival', kind: 'festival', host: 'The whole quarter', hostFr: 'Tout le quartier',
+    line: 'Feti malamu!', lineEn: 'Happy festival!', lineFr: 'Bonne fête !' },
+];
+WORLDS.lingala = withArt({
+  languageId: 'lingala', title: 'Your town', titleFr: 'Ta ville',
+  road: IGBO_WORLD.road,
+  places: STAGE_PLANS.lingala.map((st, i) => ({ ...st, ...LN_HOSTS[i], roadIndex: 0 })),
+}, lingalaArt as WorldArt);
