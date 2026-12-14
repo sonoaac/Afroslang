@@ -23991,6 +23991,8046 @@ export const shonaLessons: Lesson[] = [
     ]
   },
   // <<< stage-3
+  // >>> stage-4 (art/lessons/shona_stage4.py)
+  {
+    "id": "sn-k4a-1",
+    "stageId": "shona-stage-4",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Mai Moyo's shop: what is for sale",
+    "titleFr": "La boutique de Mai Moyo : ce qui est à vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndapota, ndipe sipo.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndapota, ndipe sipo. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Sipo\" = soap.",
+        "explainFr": "« Sipo » = savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndapota, ndipe sipo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sipo\" mean?",
+        "questionFr": "Que veut dire « Sipo » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Eggs",
+          "Sugar",
+          "Seller",
+          "Soap"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Œufs",
+          "Sucre",
+          "Vendeur",
+          "Savon"
+        ],
+        "explain": "\"Sipo\" = Soap.",
+        "explainFr": "« Sipo » = Savon."
+      },
+      {
+        "id": "sn-k4a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Chingwa\" mean?",
+        "questionFr": "Que veut dire « Chingwa » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Seller",
+          "Eggs",
+          "Sugar",
+          "Bread"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Vendeur",
+          "Œufs",
+          "Sucre",
+          "Pain"
+        ],
+        "explain": "\"Chingwa\" = Bread.",
+        "explainFr": "« Chingwa » = Pain."
+      },
+      {
+        "id": "sn-k4a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndipe chingwa.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndipe chingwa. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Chingwa\" = bread.",
+        "explainFr": "« Chingwa » = pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipe chingwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k4a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mazai\" mean?",
+        "questionFr": "Que veut dire « Mazai » ?",
+        "correctAnswer": "Eggs",
+        "options": [
+          "Soap",
+          "Oil",
+          "Eggs",
+          "Bread"
+        ],
+        "correctAnswerFr": "Œufs",
+        "optionsFr": [
+          "Savon",
+          "Huile",
+          "Œufs",
+          "Pain"
+        ],
+        "explain": "\"Zai\" = one egg, \"mazai\" = eggs.",
+        "explainFr": "« Zai » = un œuf, « mazai » = des œufs."
+      },
+      {
+        "id": "sn-k4a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mafuta\" mean?",
+        "questionFr": "Que veut dire « Mafuta » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Soap",
+          "Sugar",
+          "Oil",
+          "Bread"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Savon",
+          "Sucre",
+          "Huile",
+          "Pain"
+        ],
+        "explain": "\"Mafuta\" = cooking oil.",
+        "explainFr": "« Mafuta » = huile de cuisine."
+      },
+      {
+        "id": "sn-k4a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Ndinoda mazai.\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Ndinoda mazai. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Mazai\" = eggs.",
+        "explainFr": "« Mazai » = œufs.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndinoda mazai.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k4a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mupunga\" mean?",
+        "questionFr": "Que veut dire « Mupunga » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Bread",
+          "Soap",
+          "Rice",
+          "Oil"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Pain",
+          "Savon",
+          "Riz",
+          "Huile"
+        ],
+        "explain": "\"Mupunga\" = Rice.",
+        "explainFr": "« Mupunga » = Riz."
+      },
+      {
+        "id": "sn-k4a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Shuga\" mean?",
+        "questionFr": "Que veut dire « Shuga » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Eggs",
+          "Sugar",
+          "Bread",
+          "Oil"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Œufs",
+          "Sucre",
+          "Pain",
+          "Huile"
+        ],
+        "explain": "\"Shuga\" = Sugar.",
+        "explainFr": "« Shuga » = Sucre."
+      },
+      {
+        "id": "sn-k4a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Ndipe mafuta, mwana wangu.\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Ndipe mafuta, mwana wangu. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "\"Mafuta\" = oil.",
+        "explainFr": "« Mafuta » = huile.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipe mafuta, mwana wangu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k4a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Mutengesi\" mean?",
+        "questionFr": "Que veut dire « Mutengesi » ?",
+        "correctAnswer": "Seller",
+        "options": [
+          "Rice",
+          "Soap",
+          "Seller",
+          "Oil"
+        ],
+        "correctAnswerFr": "Vendeur",
+        "optionsFr": [
+          "Riz",
+          "Savon",
+          "Vendeur",
+          "Huile"
+        ],
+        "explain": "\"Mutengesi\" = seller: from kutengesa = to sell.",
+        "explainFr": "« Mutengesi » = vendeur : de kutengesa = vendre."
+      },
+      {
+        "id": "sn-k4a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Shona?",
+        "questionFr": "Comment dit-on « Pain » en shona ?",
+        "correctAnswer": "Chingwa",
+        "options": [
+          "Chingwa",
+          "Shuga",
+          "Mupunga",
+          "Mazai"
+        ],
+        "explain": "\"Chingwa\" = Bread.",
+        "explainFr": "« Chingwa » = Pain."
+      },
+      {
+        "id": "sn-k4a1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Mupunga uripo here? Ndipe.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Mupunga uripo here? Ndipe. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the bread",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Mupunga uripo here?\" = is there rice? \"Ndipe\" = give me.",
+        "explainFr": "« Mupunga uripo here ? » = il y a du riz ? « Ndipe » = donne-moi.",
+        "act": {
+          "scene": "shop",
+          "line": "Mupunga uripo here? Ndipe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Shona?",
+        "questionFr": "Comment dit-on « Savon » en shona ?",
+        "correctAnswer": "Sipo",
+        "options": [
+          "Sipo",
+          "Chingwa",
+          "Shuga",
+          "Mutengesi"
+        ],
+        "explain": "\"Sipo\" = Soap.",
+        "explainFr": "« Sipo » = Savon."
+      },
+      {
+        "id": "sn-k4a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sugar\" in Shona?",
+        "questionFr": "Comment dit-on « Sucre » en shona ?",
+        "correctAnswer": "Shuga",
+        "options": [
+          "Shuga",
+          "Mutengesi",
+          "Mupunga",
+          "Sipo"
+        ],
+        "explain": "\"Shuga\" = Sugar.",
+        "explainFr": "« Shuga » = Sucre."
+      },
+      {
+        "id": "sn-k4a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndipe shuga shoma.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndipe shuga shoma. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Shuga\" = sugar, \"shoma\" = a little.",
+        "explainFr": "« Shuga » = sucre, « shoma » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipe shuga shoma.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k4a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Shona?",
+        "questionFr": "Comment dit-on « Riz » en shona ?",
+        "correctAnswer": "Mupunga",
+        "options": [
+          "Mupunga",
+          "Mazai",
+          "Sipo",
+          "Shuga"
+        ],
+        "explain": "\"Mupunga\" = Rice.",
+        "explainFr": "« Mupunga » = Riz."
+      },
+      {
+        "id": "sn-k4a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eggs\" in Shona?",
+        "questionFr": "Comment dit-on « Œufs » en shona ?",
+        "correctAnswer": "Mazai",
+        "options": [
+          "Mafuta",
+          "Sipo",
+          "Mazai",
+          "Mupunga"
+        ],
+        "explain": "\"Zai\" = one egg, \"mazai\" = eggs.",
+        "explainFr": "« Zai » = un œuf, « mazai » = des œufs."
+      },
+      {
+        "id": "sn-k4a1-q19",
+        "type": "multiple-choice",
+        "question": "Mai Moyo says \"Uri mutengesi akanaka!\" What are you?",
+        "questionFr": "Mai Moyo dit « Uri mutengesi akanaka ! » Que es-tu ?",
+        "correctAnswer": "A good seller",
+        "options": [
+          "A good seller",
+          "A good cook",
+          "A teacher",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un bon vendeur",
+        "optionsFr": [
+          "Un bon vendeur",
+          "Un bon cuisinier",
+          "Un enseignant",
+          "Un tambourineur"
+        ]
+      },
+      {
+        "id": "sn-k4a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Shona?",
+        "questionFr": "Comment dit-on « Huile » en shona ?",
+        "correctAnswer": "Mafuta",
+        "options": [
+          "Shuga",
+          "Mazai",
+          "Sipo",
+          "Mafuta"
+        ],
+        "explain": "\"Mafuta\" = cooking oil.",
+        "explainFr": "« Mafuta » = huile de cuisine."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4a-2",
+    "stageId": "shona-stage-4",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Tsvuku, chena, nhema: colours",
+    "titleFr": "Tsvuku, chena, nhema : les couleurs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndipe kapu tsvuku.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndipe kapu tsvuku. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kapu tsvuku\" = the red cup: the colour comes after.",
+        "explainFr": "« Kapu tsvuku » = la tasse rouge : la couleur vient après.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipe kapu tsvuku.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tsvuku\" mean?",
+        "questionFr": "Que veut dire « Tsvuku » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Red",
+          "White",
+          "Green",
+          "Black"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Rouge",
+          "Blanc",
+          "Vert",
+          "Noir"
+        ],
+        "explain": "The colour comes after the thing: \"kapu tsvuku\" = a red cup.",
+        "explainFr": "La couleur vient après la chose : « kapu tsvuku » = une tasse rouge."
+      },
+      {
+        "id": "sn-k4a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Chena\" mean?",
+        "questionFr": "Que veut dire « Chena » ?",
+        "correctAnswer": "White",
+        "options": [
+          "Yellow",
+          "Black",
+          "White",
+          "Cup"
+        ],
+        "correctAnswerFr": "Blanc",
+        "optionsFr": [
+          "Jaune",
+          "Noir",
+          "Blanc",
+          "Tasse"
+        ],
+        "explain": "\"Chena\" = White.",
+        "explainFr": "« Chena » = Blanc."
+      },
+      {
+        "id": "sn-k4a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Ndinoda kapu chena.\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Ndinoda kapu chena. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Chena\" = white.",
+        "explainFr": "« Chena » = blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndinoda kapu chena.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k4a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Nhema\" mean?",
+        "questionFr": "Que veut dire « Nhema » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Green",
+          "Yellow",
+          "Cup",
+          "Black"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Vert",
+          "Jaune",
+          "Tasse",
+          "Noir"
+        ],
+        "explain": "\"Nhema\" = Black.",
+        "explainFr": "« Nhema » = Noir."
+      },
+      {
+        "id": "sn-k4a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yero\" mean?",
+        "questionFr": "Que veut dire « Yero » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "Red",
+          "Cup",
+          "Green",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Rouge",
+          "Tasse",
+          "Vert",
+          "Jaune"
+        ],
+        "explain": "\"Yero\" = yellow: a word from English that everyone uses.",
+        "explainFr": "« Yero » = jaune : un mot venu de l'anglais que tout le monde emploie."
+      },
+      {
+        "id": "sn-k4a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Kapu nhema, ndapota.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Kapu nhema, ndapota. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Nhema\" = black.",
+        "explainFr": "« Nhema » = noir.",
+        "act": {
+          "scene": "shop",
+          "line": "Kapu nhema, ndapota.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k4a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Girini\" mean?",
+        "questionFr": "Que veut dire « Girini » ?",
+        "correctAnswer": "Green",
+        "options": [
+          "Yellow",
+          "Cup",
+          "Green",
+          "Red"
+        ],
+        "correctAnswerFr": "Vert",
+        "optionsFr": [
+          "Jaune",
+          "Tasse",
+          "Vert",
+          "Rouge"
+        ],
+        "explain": "\"Girini\" = green: also said \"-svibirira\".",
+        "explainFr": "« Girini » = vert : on dit aussi « -svibirira »."
+      },
+      {
+        "id": "sn-k4a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kapu\" mean?",
+        "questionFr": "Que veut dire « Kapu » ?",
+        "correctAnswer": "Cup",
+        "options": [
+          "Green",
+          "White",
+          "Yellow",
+          "Cup"
+        ],
+        "correctAnswerFr": "Tasse",
+        "optionsFr": [
+          "Vert",
+          "Blanc",
+          "Jaune",
+          "Tasse"
+        ],
+        "explain": "\"Kapu\" = Cup.",
+        "explainFr": "« Kapu » = Tasse."
+      },
+      {
+        "id": "sn-k4a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndipe kapu yero.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndipe kapu yero. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Yero\" = yellow.",
+        "explainFr": "« Yero » = jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipe kapu yero.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black\" in Shona?",
+        "questionFr": "Comment dit-on « Noir » en shona ?",
+        "correctAnswer": "Nhema",
+        "options": [
+          "Nhema",
+          "Kapu",
+          "Tsvuku",
+          "Chena"
+        ],
+        "explain": "\"Nhema\" = Black.",
+        "explainFr": "« Nhema » = Noir."
+      },
+      {
+        "id": "sn-k4a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Shona?",
+        "questionFr": "Comment dit-on « Tasse » en shona ?",
+        "correctAnswer": "Kapu",
+        "options": [
+          "Nhema",
+          "Girini",
+          "Kapu",
+          "Tsvuku"
+        ],
+        "explain": "\"Kapu\" = Cup.",
+        "explainFr": "« Kapu » = Tasse."
+      },
+      {
+        "id": "sn-k4a2-q13",
+        "type": "multiple-choice",
+        "question": "Zimbabwe's flag has green, yellow, red and black stripes, a red star and a yellow bird. Which word is red?",
+        "questionFr": "Le drapeau du Zimbabwe a des bandes vertes, jaunes, rouges et noires, une étoile rouge et un oiseau jaune. Quel mot veut dire rouge ?",
+        "correctAnswer": "Tsvuku",
+        "options": [
+          "Tsvuku",
+          "Chena",
+          "Yero",
+          "Nhema"
+        ],
+        "explain": "The bird on the flag is the Zimbabwe bird, carved in stone at Great Zimbabwe near Masvingo.",
+        "explainFr": "L'oiseau du drapeau est l'oiseau du Zimbabwe, sculpté dans la pierre au Grand Zimbabwe, près de Masvingo."
+      },
+      {
+        "id": "sn-k4a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green\" in Shona?",
+        "questionFr": "Comment dit-on « Vert » en shona ?",
+        "correctAnswer": "Girini",
+        "options": [
+          "Chena",
+          "Girini",
+          "Yero",
+          "Kapu"
+        ],
+        "explain": "\"Girini\" = green: also said \"-svibirira\".",
+        "explainFr": "« Girini » = vert : on dit aussi « -svibirira »."
+      },
+      {
+        "id": "sn-k4a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Shona?",
+        "questionFr": "Comment dit-on « Jaune » en shona ?",
+        "correctAnswer": "Yero",
+        "options": [
+          "Kapu",
+          "Tsvuku",
+          "Girini",
+          "Yero"
+        ],
+        "explain": "\"Yero\" = yellow: a word from English that everyone uses.",
+        "explainFr": "« Yero » = jaune : un mot venu de l'anglais que tout le monde emploie."
+      },
+      {
+        "id": "sn-k4a2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Kapu tsvuku, kwete chena.\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Kapu tsvuku, kwete chena. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kwete\" = no, not: the red one, not the white one.",
+        "explainFr": "« Kwete » = non, pas : la rouge, pas la blanche.",
+        "act": {
+          "scene": "shop",
+          "line": "Kapu tsvuku, kwete chena.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k4a2-q17",
+        "type": "type-answer",
+        "question": "Type \"Red\" in Shona",
+        "questionFr": "Écris « Rouge » en shona",
+        "correctAnswer": "Tsvuku",
+        "explain": "The colour comes after the thing: \"kapu tsvuku\" = a red cup.",
+        "explainFr": "La couleur vient après la chose : « kapu tsvuku » = une tasse rouge."
+      },
+      {
+        "id": "sn-k4a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red\" in Shona?",
+        "questionFr": "Comment dit-on « Rouge » en shona ?",
+        "correctAnswer": "Tsvuku",
+        "options": [
+          "Nhema",
+          "Tsvuku",
+          "Girini",
+          "Yero"
+        ],
+        "explain": "The colour comes after the thing: \"kapu tsvuku\" = a red cup.",
+        "explainFr": "La couleur vient après la chose : « kapu tsvuku » = une tasse rouge."
+      },
+      {
+        "id": "sn-k4a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Shona?",
+        "questionFr": "Comment dit-on « Blanc » en shona ?",
+        "correctAnswer": "Chena",
+        "options": [
+          "Chena",
+          "Kapu",
+          "Tsvuku",
+          "Yero"
+        ],
+        "explain": "\"Chena\" = White.",
+        "explainFr": "« Chena » = Blanc."
+      },
+      {
+        "id": "sn-k4a2-q20",
+        "type": "type-answer",
+        "question": "Type \"White\" in Shona",
+        "questionFr": "Écris « Blanc » en shona",
+        "correctAnswer": "Chena",
+        "explain": "\"Chena\" = White.",
+        "explainFr": "« Chena » = Blanc."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4a-3",
+    "stageId": "shona-stage-4",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Madhora: paying in dollars",
+    "titleFr": "Madhora : payer en dollars",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4a3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Madhora\" mean?",
+        "questionFr": "Que veut dire « Madhora » ?",
+        "correctAnswer": "Dollars",
+        "options": [
+          "Dollars",
+          "Thirty",
+          "Pay",
+          "Give me the change"
+        ],
+        "correctAnswerFr": "Dollars",
+        "optionsFr": [
+          "Dollars",
+          "Trente",
+          "Paie",
+          "Rends-moi la monnaie"
+        ],
+        "explain": "Zimbabwe uses US dollars every day: \"dhora\" = one dollar, \"madhora\" = dollars.",
+        "explainFr": "Le Zimbabwe utilise le dollar américain : « dhora » = un dollar, « madhora » = des dollars."
+      },
+      {
+        "id": "sn-k4a3-q2",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba brought things for the shop and says: \"Madhora makumi maviri.\" Pay with $10 notes.",
+        "questionFr": "Sekuru Shumba a livré la boutique et dit : « Madhora makumi maviri. » Paie avec des billets de 10 $.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Madhora makumi maviri\" = twenty dollars: two $10 notes.",
+        "explainFr": "« Madhora makumi maviri » = vingt dollars : deux billets de 10.",
+        "act": {
+          "scene": "shop",
+          "line": "Madhora makumi maviri.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k4a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi matatu\" mean?",
+        "questionFr": "Que veut dire « Makumi matatu » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Pay",
+          "Thirty",
+          "Fifty",
+          "Dollars"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Paie",
+          "Trente",
+          "Cinquante",
+          "Dollars"
+        ],
+        "explain": "\"Makumi matatu\" = Thirty.",
+        "explainFr": "« Makumi matatu » = Trente."
+      },
+      {
+        "id": "sn-k4a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi mana\" mean?",
+        "questionFr": "Que veut dire « Makumi mana » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Forty",
+          "Pay",
+          "Dollars",
+          "Give me the change"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "Quarante",
+          "Paie",
+          "Dollars",
+          "Rends-moi la monnaie"
+        ],
+        "explain": "\"Makumi mana\" = Forty.",
+        "explainFr": "« Makumi mana » = Quarante."
+      },
+      {
+        "id": "sn-k4a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi mashanu\" mean?",
+        "questionFr": "Que veut dire « Makumi mashanu » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Dollars",
+          "Fifty",
+          "Forty",
+          "Pay"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Dollars",
+          "Cinquante",
+          "Quarante",
+          "Paie"
+        ],
+        "explain": "\"Makumi mashanu\" = Fifty.",
+        "explainFr": "« Makumi mashanu » = Cinquante."
+      },
+      {
+        "id": "sn-k4a3-q6",
+        "type": "multiple-choice",
+        "question": "Rufaro brought things for the shop and says: \"Bhadhara madhora makumi matatu.\" Pay with $10 notes.",
+        "questionFr": "Rufaro a livré la boutique et dit : « Bhadhara madhora makumi matatu. » Paie avec des billets de 10 $.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"Makumi matatu\" = thirty.",
+        "explainFr": "« Makumi matatu » = trente.",
+        "act": {
+          "scene": "shop",
+          "line": "Bhadhara madhora makumi matatu.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k4a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bhadhara\" mean?",
+        "questionFr": "Que veut dire « Bhadhara » ?",
+        "correctAnswer": "Pay",
+        "options": [
+          "Thirty",
+          "Give me the change",
+          "Pay",
+          "Forty"
+        ],
+        "correctAnswerFr": "Paie",
+        "optionsFr": [
+          "Trente",
+          "Rends-moi la monnaie",
+          "Paie",
+          "Quarante"
+        ],
+        "explain": "\"Bhadhara\" = Pay.",
+        "explainFr": "« Bhadhara » = Paie."
+      },
+      {
+        "id": "sn-k4a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndipe chenji\" mean?",
+        "questionFr": "Que veut dire « Ndipe chenji » ?",
+        "correctAnswer": "Give me the change",
+        "options": [
+          "Give me the change",
+          "Pay",
+          "Fifty",
+          "Forty"
+        ],
+        "correctAnswerFr": "Rends-moi la monnaie",
+        "optionsFr": [
+          "Rends-moi la monnaie",
+          "Paie",
+          "Cinquante",
+          "Quarante"
+        ],
+        "explain": "\"Ndipe chenji\" = Give me the change.",
+        "explainFr": "« Ndipe chenji » = Rends-moi la monnaie."
+      },
+      {
+        "id": "sn-k4a3-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me the change\" in Shona?",
+        "questionFr": "Comment dit-on « Rends-moi la monnaie » en shona ?",
+        "correctAnswer": "Ndipe chenji",
+        "options": [
+          "Makumi mana",
+          "Ndipe chenji",
+          "Madhora",
+          "Makumi matatu"
+        ],
+        "explain": "\"Ndipe chenji\" = Give me the change.",
+        "explainFr": "« Ndipe chenji » = Rends-moi la monnaie."
+      },
+      {
+        "id": "sn-k4a3-q10",
+        "type": "multiple-choice",
+        "question": "Tinashe brought things for the shop and says: \"Zvese madhora makumi mana.\" Pay with $10 notes.",
+        "questionFr": "Tinashe a livré la boutique et dit : « Zvese madhora makumi mana. » Paie avec des billets de 10 $.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "\"Zvese\" = all of it: forty dollars.",
+        "explainFr": "« Zvese » = le tout : quarante dollars.",
+        "act": {
+          "scene": "shop",
+          "line": "Zvese madhora makumi mana.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k4a3-q11",
+        "type": "type-answer",
+        "question": "Type \"Dollars\" in Shona",
+        "questionFr": "Écris « Dollars » en shona",
+        "correctAnswer": "Madhora",
+        "explain": "Zimbabwe uses US dollars every day: \"dhora\" = one dollar, \"madhora\" = dollars.",
+        "explainFr": "Le Zimbabwe utilise le dollar américain : « dhora » = un dollar, « madhora » = des dollars."
+      },
+      {
+        "id": "sn-k4a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Shona?",
+        "questionFr": "Comment dit-on « Quarante » en shona ?",
+        "correctAnswer": "Makumi mana",
+        "options": [
+          "Makumi matatu",
+          "Makumi mana",
+          "Makumi mashanu",
+          "Ndipe chenji"
+        ],
+        "explain": "\"Makumi mana\" = Forty.",
+        "explainFr": "« Makumi mana » = Quarante."
+      },
+      {
+        "id": "sn-k4a3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dollars\" in Shona?",
+        "questionFr": "Comment dit-on « Dollars » en shona ?",
+        "correctAnswer": "Madhora",
+        "options": [
+          "Makumi mashanu",
+          "Ndipe chenji",
+          "Makumi matatu",
+          "Madhora"
+        ],
+        "explain": "Zimbabwe uses US dollars every day: \"dhora\" = one dollar, \"madhora\" = dollars.",
+        "explainFr": "Le Zimbabwe utilise le dollar américain : « dhora » = un dollar, « madhora » = des dollars."
+      },
+      {
+        "id": "sn-k4a3-q14",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba brought things for the shop and says: \"Madhora makumi mashanu.\" Pay with $10 notes.",
+        "questionFr": "Sekuru Shumba a livré la boutique et dit : « Madhora makumi mashanu. » Paie avec des billets de 10 $.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "\"Makumi mashanu\" = fifty.",
+        "explainFr": "« Makumi mashanu » = cinquante.",
+        "act": {
+          "scene": "shop",
+          "line": "Madhora makumi mashanu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k4a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Shona?",
+        "questionFr": "Comment dit-on « Trente » en shona ?",
+        "correctAnswer": "Makumi matatu",
+        "options": [
+          "Makumi mana",
+          "Makumi matatu",
+          "Bhadhara",
+          "Ndipe chenji"
+        ],
+        "explain": "\"Makumi matatu\" = Thirty.",
+        "explainFr": "« Makumi matatu » = Trente."
+      },
+      {
+        "id": "sn-k4a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifty\" in Shona?",
+        "questionFr": "Comment dit-on « Cinquante » en shona ?",
+        "correctAnswer": "Makumi mashanu",
+        "options": [
+          "Bhadhara",
+          "Ndipe chenji",
+          "Madhora",
+          "Makumi mashanu"
+        ],
+        "explain": "\"Makumi mashanu\" = Fifty.",
+        "explainFr": "« Makumi mashanu » = Cinquante."
+      },
+      {
+        "id": "sn-k4a3-q17",
+        "type": "multiple-choice",
+        "question": "You paid too much. What do you ask for?",
+        "questionFr": "Tu as trop payé. Que demandes-tu ?",
+        "correctAnswer": "Ndipe chenji",
+        "options": [
+          "Ndipe chenji",
+          "Ndipe sipo",
+          "Bhadhara",
+          "Fambai zvakanaka"
+        ],
+        "explain": "\"Chenji\" = change (the money back).",
+        "explainFr": "« Chenji » = la monnaie."
+      },
+      {
+        "id": "sn-k4a3-q18",
+        "type": "type-answer",
+        "question": "Type \"Forty\" in Shona",
+        "questionFr": "Écris « Quarante » en shona",
+        "correctAnswer": "Makumi mana",
+        "explain": "\"Makumi mana\" = Forty.",
+        "explainFr": "« Makumi mana » = Quarante."
+      },
+      {
+        "id": "sn-k4a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay\" in Shona?",
+        "questionFr": "Comment dit-on « Paie » en shona ?",
+        "correctAnswer": "Bhadhara",
+        "options": [
+          "Makumi mashanu",
+          "Bhadhara",
+          "Ndipe chenji",
+          "Makumi mana"
+        ],
+        "explain": "\"Bhadhara\" = Pay.",
+        "explainFr": "« Bhadhara » = Paie."
+      },
+      {
+        "id": "sn-k4a3-q20",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Shona",
+        "questionFr": "Écris « Trente » en shona",
+        "correctAnswer": "Makumi matatu",
+        "explain": "\"Makumi matatu\" = Thirty.",
+        "explainFr": "« Makumi matatu » = Trente."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4a-4",
+    "stageId": "shona-stage-4",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Pamusoro, mukati, pasi: on, in, under",
+    "titleFr": "Pamusoro, mukati, pasi : sur, dans, sous",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Pamusoro pe\" mean?",
+        "questionFr": "Que veut dire « Pamusoro pe » ?",
+        "correctAnswer": "On, on top of",
+        "options": [
+          "Table",
+          "Basket",
+          "Put",
+          "On, on top of"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Table",
+          "Panier",
+          "Mets",
+          "Sur"
+        ],
+        "explain": "\"Pamusoro pe\" = On, on top of.",
+        "explainFr": "« Pamusoro pe » = Sur."
+      },
+      {
+        "id": "sn-k4a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa sipo patafura.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa sipo patafura. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "\"Patafura\" = on the table.",
+        "explainFr": "« Patafura » = sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa sipo patafura.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k4a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mukati me\" mean?",
+        "questionFr": "Que veut dire « Mukati me » ?",
+        "correctAnswer": "In, inside",
+        "options": [
+          "On, on top of",
+          "Put",
+          "In, inside",
+          "Under"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Sur",
+          "Mets",
+          "Dans",
+          "Sous"
+        ],
+        "explain": "\"Mukati me\" = In, inside.",
+        "explainFr": "« Mukati me » = Dans."
+      },
+      {
+        "id": "sn-k4a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Pasi pe\" mean?",
+        "questionFr": "Que veut dire « Pasi pe » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "On, on top of",
+          "In, inside",
+          "Under",
+          "Basket"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Sur",
+          "Dans",
+          "Sous",
+          "Panier"
+        ],
+        "explain": "\"Pasi pe\" = Under.",
+        "explainFr": "« Pasi pe » = Sous."
+      },
+      {
+        "id": "sn-k4a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Isa\" mean?",
+        "questionFr": "Que veut dire « Isa » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Put",
+          "Under",
+          "Basket",
+          "On, on top of"
+        ],
+        "correctAnswerFr": "Mets",
+        "optionsFr": [
+          "Mets",
+          "Sous",
+          "Panier",
+          "Sur"
+        ],
+        "explain": "\"Isa ... patafura\" = put on the table, \"isa ... mutswanda\" = put in the basket, \"isa ... pasi pechigaro\" = put under the bench.",
+        "explainFr": "« Isa ... patafura » = mets sur la table, « isa ... mutswanda » = mets dans le panier, « isa ... pasi pechigaro » = mets sous le banc."
+      },
+      {
+        "id": "sn-k4a4-q6",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa chingwa mutswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa chingwa mutswanda. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "\"Mutswanda\" = in the basket.",
+        "explainFr": "« Mutswanda » = dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa chingwa mutswanda.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k4a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tafura\" mean?",
+        "questionFr": "Que veut dire « Tafura » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "On, on top of",
+          "Table",
+          "In, inside",
+          "Basket"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Sur",
+          "Table",
+          "Dans",
+          "Panier"
+        ],
+        "explain": "\"Tafura\" = Table.",
+        "explainFr": "« Tafura » = Table."
+      },
+      {
+        "id": "sn-k4a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tswanda\" mean?",
+        "questionFr": "Que veut dire « Tswanda » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Table",
+          "Under",
+          "Basket",
+          "Put"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Table",
+          "Sous",
+          "Panier",
+          "Mets"
+        ],
+        "explain": "\"Tswanda\" = Basket.",
+        "explainFr": "« Tswanda » = Panier."
+      },
+      {
+        "id": "sn-k4a4-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Shona?",
+        "questionFr": "Comment dit-on « Mets » en shona ?",
+        "correctAnswer": "Isa",
+        "options": [
+          "Tswanda",
+          "Mukati me",
+          "Pamusoro pe",
+          "Isa"
+        ],
+        "explain": "\"Isa ... patafura\" = put on the table, \"isa ... mutswanda\" = put in the basket, \"isa ... pasi pechigaro\" = put under the bench.",
+        "explainFr": "« Isa ... patafura » = mets sur la table, « isa ... mutswanda » = mets dans le panier, « isa ... pasi pechigaro » = mets sous le banc."
+      },
+      {
+        "id": "sn-k4a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Isa mafuta pasi pechigaro.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Isa mafuta pasi pechigaro. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "\"Pasi pechigaro\" = under the bench.",
+        "explainFr": "« Pasi pechigaro » = sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa mafuta pasi pechigaro.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k4a4-q11",
+        "type": "type-answer",
+        "question": "Type \"On, on top of\" in Shona",
+        "questionFr": "Écris « Sur » en shona",
+        "correctAnswer": "Pamusoro pe",
+        "explain": "\"Pamusoro pe\" = On, on top of.",
+        "explainFr": "« Pamusoro pe » = Sur."
+      },
+      {
+        "id": "sn-k4a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Shona?",
+        "questionFr": "Comment dit-on « Sous » en shona ?",
+        "correctAnswer": "Pasi pe",
+        "options": [
+          "Tswanda",
+          "Pasi pe",
+          "Tafura",
+          "Pamusoro pe"
+        ],
+        "explain": "\"Pasi pe\" = Under.",
+        "explainFr": "« Pasi pe » = Sous."
+      },
+      {
+        "id": "sn-k4a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"On, on top of\" in Shona?",
+        "questionFr": "Comment dit-on « Sur » en shona ?",
+        "correctAnswer": "Pamusoro pe",
+        "options": [
+          "Pamusoro pe",
+          "Tswanda",
+          "Isa",
+          "Tafura"
+        ],
+        "explain": "\"Pamusoro pe\" = On, on top of.",
+        "explainFr": "« Pamusoro pe » = Sur."
+      },
+      {
+        "id": "sn-k4a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe says: \"Isa mazai patafura, zvishoma nezvishoma!\"",
+        "questionFr": "Fais ce que dit Tinashe : « Isa mazai patafura, zvishoma nezvishoma! »",
+        "correctAnswer": "Put the eggs on the table",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar on the table"
+        ],
+        "correctAnswerFr": "Mets les œufs sur la table",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre sur la table"
+        ],
+        "explain": "Eggs on the table: slowly!",
+        "explainFr": "Les œufs sur la table : doucement !",
+        "act": {
+          "scene": "shop",
+          "line": "Isa mazai patafura, zvishoma nezvishoma!",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k4a4-q15",
+        "type": "type-answer",
+        "question": "Type \"Under\" in Shona",
+        "questionFr": "Écris « Sous » en shona",
+        "correctAnswer": "Pasi pe",
+        "explain": "\"Pasi pe\" = Under.",
+        "explainFr": "« Pasi pe » = Sous."
+      },
+      {
+        "id": "sn-k4a4-q16",
+        "type": "type-answer",
+        "question": "Type \"In, inside\" in Shona",
+        "questionFr": "Écris « Dans » en shona",
+        "correctAnswer": "Mukati me",
+        "explain": "\"Mukati me\" = In, inside.",
+        "explainFr": "« Mukati me » = Dans."
+      },
+      {
+        "id": "sn-k4a4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"In, inside\" in Shona?",
+        "questionFr": "Comment dit-on « Dans » en shona ?",
+        "correctAnswer": "Mukati me",
+        "options": [
+          "Tafura",
+          "Pasi pe",
+          "Tswanda",
+          "Mukati me"
+        ],
+        "explain": "\"Mukati me\" = In, inside.",
+        "explainFr": "« Mukati me » = Dans."
+      },
+      {
+        "id": "sn-k4a4-q18",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa shuga mutswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa shuga mutswanda. »",
+        "correctAnswer": "Put the sugar in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar in the basket.",
+        "explainFr": "Le sucre dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa shuga mutswanda.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k4a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Shona?",
+        "questionFr": "Comment dit-on « Table » en shona ?",
+        "correctAnswer": "Tafura",
+        "options": [
+          "Mukati me",
+          "Tswanda",
+          "Isa",
+          "Tafura"
+        ],
+        "explain": "\"Tafura\" = Table.",
+        "explainFr": "« Tafura » = Table."
+      },
+      {
+        "id": "sn-k4a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Shona?",
+        "questionFr": "Comment dit-on « Panier » en shona ?",
+        "correctAnswer": "Tswanda",
+        "options": [
+          "Tswanda",
+          "Mukati me",
+          "Isa",
+          "Tafura"
+        ],
+        "explain": "\"Tswanda\" = Basket.",
+        "explainFr": "« Tswanda » = Panier."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4a-5",
+    "stageId": "shona-stage-4",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the shop chest",
+    "titleFr": "Révision : le coffre de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Pamusoro pe\" mean?",
+        "questionFr": "Que veut dire « Pamusoro pe » ?",
+        "correctAnswer": "On, on top of",
+        "options": [
+          "Table",
+          "Basket",
+          "Put",
+          "On, on top of"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Table",
+          "Panier",
+          "Mets",
+          "Sur"
+        ],
+        "explain": "\"Pamusoro pe\" = On, on top of.",
+        "explainFr": "« Pamusoro pe » = Sur."
+      },
+      {
+        "id": "sn-k4a5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Ndinoda mazai.\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Ndinoda mazai. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Mazai\" = eggs.",
+        "explainFr": "« Mazai » = œufs.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndinoda mazai.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k4a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi mana\" mean?",
+        "questionFr": "Que veut dire « Makumi mana » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Forty",
+          "Pay",
+          "Dollars",
+          "Give me the change"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "Quarante",
+          "Paie",
+          "Dollars",
+          "Rends-moi la monnaie"
+        ],
+        "explain": "\"Makumi mana\" = Forty.",
+        "explainFr": "« Makumi mana » = Quarante."
+      },
+      {
+        "id": "sn-k4a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Isa\" mean?",
+        "questionFr": "Que veut dire « Isa » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Put",
+          "Under",
+          "Basket",
+          "On, on top of"
+        ],
+        "correctAnswerFr": "Mets",
+        "optionsFr": [
+          "Mets",
+          "Sous",
+          "Panier",
+          "Sur"
+        ],
+        "explain": "\"Isa ... patafura\" = put on the table, \"isa ... mutswanda\" = put in the basket, \"isa ... pasi pechigaro\" = put under the bench.",
+        "explainFr": "« Isa ... patafura » = mets sur la table, « isa ... mutswanda » = mets dans le panier, « isa ... pasi pechigaro » = mets sous le banc."
+      },
+      {
+        "id": "sn-k4a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Shona?",
+        "questionFr": "Comment dit-on « Panier » en shona ?",
+        "correctAnswer": "Tswanda",
+        "options": [
+          "Tswanda",
+          "Mukati me",
+          "Isa",
+          "Tafura"
+        ],
+        "explain": "\"Tswanda\" = Basket.",
+        "explainFr": "« Tswanda » = Panier."
+      },
+      {
+        "id": "sn-k4a5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa sipo patafura.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa sipo patafura. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "\"Patafura\" = on the table.",
+        "explainFr": "« Patafura » = sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa sipo patafura.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k4a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kapu\" mean?",
+        "questionFr": "Que veut dire « Kapu » ?",
+        "correctAnswer": "Cup",
+        "options": [
+          "Green",
+          "White",
+          "Yellow",
+          "Cup"
+        ],
+        "correctAnswerFr": "Tasse",
+        "optionsFr": [
+          "Vert",
+          "Blanc",
+          "Jaune",
+          "Tasse"
+        ],
+        "explain": "\"Kapu\" = Cup.",
+        "explainFr": "« Kapu » = Tasse."
+      },
+      {
+        "id": "sn-k4a5-q8",
+        "type": "type-answer",
+        "question": "Type \"Dollars\" in Shona",
+        "questionFr": "Écris « Dollars » en shona",
+        "correctAnswer": "Madhora",
+        "explain": "Zimbabwe uses US dollars every day: \"dhora\" = one dollar, \"madhora\" = dollars.",
+        "explainFr": "Le Zimbabwe utilise le dollar américain : « dhora » = un dollar, « madhora » = des dollars."
+      },
+      {
+        "id": "sn-k4a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Shona?",
+        "questionFr": "Comment dit-on « Huile » en shona ?",
+        "correctAnswer": "Mafuta",
+        "options": [
+          "Shuga",
+          "Mazai",
+          "Sipo",
+          "Mafuta"
+        ],
+        "explain": "\"Mafuta\" = cooking oil.",
+        "explainFr": "« Mafuta » = huile de cuisine."
+      },
+      {
+        "id": "sn-k4a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Chena\" mean?",
+        "questionFr": "Que veut dire « Chena » ?",
+        "correctAnswer": "White",
+        "options": [
+          "Yellow",
+          "Black",
+          "White",
+          "Cup"
+        ],
+        "correctAnswerFr": "Blanc",
+        "optionsFr": [
+          "Jaune",
+          "Noir",
+          "Blanc",
+          "Tasse"
+        ],
+        "explain": "\"Chena\" = White.",
+        "explainFr": "« Chena » = Blanc."
+      },
+      {
+        "id": "sn-k4a5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Ndinoda kapu chena.\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Ndinoda kapu chena. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Chena\" = white.",
+        "explainFr": "« Chena » = blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndinoda kapu chena.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k4a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sugar\" in Shona?",
+        "questionFr": "Comment dit-on « Sucre » en shona ?",
+        "correctAnswer": "Shuga",
+        "options": [
+          "Shuga",
+          "Mutengesi",
+          "Mupunga",
+          "Sipo"
+        ],
+        "explain": "\"Shuga\" = Sugar.",
+        "explainFr": "« Shuga » = Sucre."
+      },
+      {
+        "id": "sn-k4a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Shona?",
+        "questionFr": "Comment dit-on « Quarante » en shona ?",
+        "correctAnswer": "Makumi mana",
+        "options": [
+          "Makumi matatu",
+          "Makumi mana",
+          "Makumi mashanu",
+          "Ndipe chenji"
+        ],
+        "explain": "\"Makumi mana\" = Forty.",
+        "explainFr": "« Makumi mana » = Quarante."
+      },
+      {
+        "id": "sn-k4a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Pasi pe\" mean?",
+        "questionFr": "Que veut dire « Pasi pe » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "On, on top of",
+          "In, inside",
+          "Under",
+          "Basket"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Sur",
+          "Dans",
+          "Sous",
+          "Panier"
+        ],
+        "explain": "\"Pasi pe\" = Under.",
+        "explainFr": "« Pasi pe » = Sous."
+      },
+      {
+        "id": "sn-k4a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Shona?",
+        "questionFr": "Comment dit-on « Trente » en shona ?",
+        "correctAnswer": "Makumi matatu",
+        "options": [
+          "Makumi mana",
+          "Makumi matatu",
+          "Bhadhara",
+          "Ndipe chenji"
+        ],
+        "explain": "\"Makumi matatu\" = Thirty.",
+        "explainFr": "« Makumi matatu » = Trente."
+      },
+      {
+        "id": "sn-k4a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Shona?",
+        "questionFr": "Comment dit-on « Savon » en shona ?",
+        "correctAnswer": "Sipo",
+        "options": [
+          "Sipo",
+          "Chingwa",
+          "Shuga",
+          "Mutengesi"
+        ],
+        "explain": "\"Sipo\" = Soap.",
+        "explainFr": "« Sipo » = Savon."
+      },
+      {
+        "id": "sn-k4a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Girini\" mean?",
+        "questionFr": "Que veut dire « Girini » ?",
+        "correctAnswer": "Green",
+        "options": [
+          "Yellow",
+          "Cup",
+          "Green",
+          "Red"
+        ],
+        "correctAnswerFr": "Vert",
+        "optionsFr": [
+          "Jaune",
+          "Tasse",
+          "Vert",
+          "Rouge"
+        ],
+        "explain": "\"Girini\" = green: also said \"-svibirira\".",
+        "explainFr": "« Girini » = vert : on dit aussi « -svibirira »."
+      },
+      {
+        "id": "sn-k4a5-q18",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba brought things for the shop and says: \"Madhora makumi maviri.\" Pay with $10 notes.",
+        "questionFr": "Sekuru Shumba a livré la boutique et dit : « Madhora makumi maviri. » Paie avec des billets de 10 $.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Madhora makumi maviri\" = twenty dollars: two $10 notes.",
+        "explainFr": "« Madhora makumi maviri » = vingt dollars : deux billets de 10.",
+        "act": {
+          "scene": "shop",
+          "line": "Madhora makumi maviri.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k4a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Mafuta\" mean?",
+        "questionFr": "Que veut dire « Mafuta » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Soap",
+          "Sugar",
+          "Oil",
+          "Bread"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Savon",
+          "Sucre",
+          "Huile",
+          "Pain"
+        ],
+        "explain": "\"Mafuta\" = cooking oil.",
+        "explainFr": "« Mafuta » = huile de cuisine."
+      },
+      {
+        "id": "sn-k4a5-q20",
+        "type": "type-answer",
+        "question": "Type \"White\" in Shona",
+        "questionFr": "Écris « Blanc » en shona",
+        "correctAnswer": "Chena",
+        "explain": "\"Chena\" = White.",
+        "explainFr": "« Chena » = Blanc."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4a-6",
+    "stageId": "shona-stage-4",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day at the shop",
+    "titleFr": "Une journée à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4a6-q1",
+        "type": "multiple-choice",
+        "question": "Mai Moyo opens her shop: \"Mhoro! Huya undibatsire.\" What does she want?",
+        "questionFr": "Mai Moyo ouvre sa boutique : « Mhoro ! Huya undibatsire. » Que veut-elle ?",
+        "correctAnswer": "Help",
+        "options": [
+          "Help",
+          "Money",
+          "Water",
+          "A song"
+        ],
+        "correctAnswerFr": "De l'aide",
+        "optionsFr": [
+          "De l'aide",
+          "De l'argent",
+          "De l'eau",
+          "Une chanson"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mhoro! Huya undibatsire.",
+          "wave": true
+        }
+      },
+      {
+        "id": "sn-k4a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me the change\" in Shona?",
+        "questionFr": "Comment dit-on « Rends-moi la monnaie » en shona ?",
+        "correctAnswer": "Ndipe chenji",
+        "options": [
+          "Makumi mana",
+          "Ndipe chenji",
+          "Madhora",
+          "Makumi matatu"
+        ],
+        "explain": "\"Ndipe chenji\" = Give me the change.",
+        "explainFr": "« Ndipe chenji » = Rends-moi la monnaie."
+      },
+      {
+        "id": "sn-k4a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Shona?",
+        "questionFr": "Comment dit-on « Sous » en shona ?",
+        "correctAnswer": "Pasi pe",
+        "options": [
+          "Tswanda",
+          "Pasi pe",
+          "Tafura",
+          "Pamusoro pe"
+        ],
+        "explain": "\"Pasi pe\" = Under.",
+        "explainFr": "« Pasi pe » = Sous."
+      },
+      {
+        "id": "sn-k4a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndipe chingwa nemazai... chingwa kutanga.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndipe chingwa nemazai... chingwa kutanga. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Bread first (\"kutanga\" = first).",
+        "explainFr": "Le pain d'abord (« kutanga » = d'abord).",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipe chingwa nemazai... chingwa kutanga.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k4a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Shuga\" mean?",
+        "questionFr": "Que veut dire « Shuga » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Eggs",
+          "Sugar",
+          "Bread",
+          "Oil"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Œufs",
+          "Sucre",
+          "Pain",
+          "Huile"
+        ],
+        "explain": "\"Shuga\" = Sugar.",
+        "explainFr": "« Shuga » = Sucre."
+      },
+      {
+        "id": "sn-k4a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Pamusoro pe\" mean?",
+        "questionFr": "Que veut dire « Pamusoro pe » ?",
+        "correctAnswer": "On, on top of",
+        "options": [
+          "Table",
+          "Basket",
+          "Put",
+          "On, on top of"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Table",
+          "Panier",
+          "Mets",
+          "Sur"
+        ],
+        "explain": "\"Pamusoro pe\" = On, on top of.",
+        "explainFr": "« Pamusoro pe » = Sur."
+      },
+      {
+        "id": "sn-k4a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Kapu yero.\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Kapu yero. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The yellow cup.",
+        "explainFr": "La tasse jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Kapu yero.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k4a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tafura\" mean?",
+        "questionFr": "Que veut dire « Tafura » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "On, on top of",
+          "Table",
+          "In, inside",
+          "Basket"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Sur",
+          "Table",
+          "Dans",
+          "Panier"
+        ],
+        "explain": "\"Tafura\" = Table.",
+        "explainFr": "« Tafura » = Table."
+      },
+      {
+        "id": "sn-k4a6-q9",
+        "type": "type-answer",
+        "question": "Type \"Dollars\" in Shona",
+        "questionFr": "Écris « Dollars » en shona",
+        "correctAnswer": "Madhora",
+        "explain": "Zimbabwe uses US dollars every day: \"dhora\" = one dollar, \"madhora\" = dollars.",
+        "explainFr": "Le Zimbabwe utilise le dollar américain : « dhora » = un dollar, « madhora » = des dollars."
+      },
+      {
+        "id": "sn-k4a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa mupunga mutswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa mupunga mutswanda. »",
+        "correctAnswer": "Put the rice in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the rice on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Rice in the basket.",
+        "explainFr": "Le riz dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa mupunga mutswanda.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k4a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi matatu\" mean?",
+        "questionFr": "Que veut dire « Makumi matatu » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Pay",
+          "Thirty",
+          "Fifty",
+          "Dollars"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Paie",
+          "Trente",
+          "Cinquante",
+          "Dollars"
+        ],
+        "explain": "\"Makumi matatu\" = Thirty.",
+        "explainFr": "« Makumi matatu » = Trente."
+      },
+      {
+        "id": "sn-k4a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Shona?",
+        "questionFr": "Comment dit-on « Mets » en shona ?",
+        "correctAnswer": "Isa",
+        "options": [
+          "Tswanda",
+          "Mukati me",
+          "Pamusoro pe",
+          "Isa"
+        ],
+        "explain": "\"Isa ... patafura\" = put on the table, \"isa ... mutswanda\" = put in the basket, \"isa ... pasi pechigaro\" = put under the bench.",
+        "explainFr": "« Isa ... patafura » = mets sur la table, « isa ... mutswanda » = mets dans le panier, « isa ... pasi pechigaro » = mets sous le banc."
+      },
+      {
+        "id": "sn-k4a6-q13",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba brought things for the shop and says: \"Madhora makumi matatu.\" Pay with $10 notes.",
+        "questionFr": "Sekuru Shumba a livré la boutique et dit : « Madhora makumi matatu. » Paie avec des billets de 10 $.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Thirty dollars for the delivery.",
+        "explainFr": "Trente dollars pour la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Madhora makumi matatu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k4a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Mafuta\" mean?",
+        "questionFr": "Que veut dire « Mafuta » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Soap",
+          "Sugar",
+          "Oil",
+          "Bread"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Savon",
+          "Sucre",
+          "Huile",
+          "Pain"
+        ],
+        "explain": "\"Mafuta\" = cooking oil.",
+        "explainFr": "« Mafuta » = huile de cuisine."
+      },
+      {
+        "id": "sn-k4a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi mashanu\" mean?",
+        "questionFr": "Que veut dire « Makumi mashanu » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Dollars",
+          "Fifty",
+          "Forty",
+          "Pay"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Dollars",
+          "Cinquante",
+          "Quarante",
+          "Paie"
+        ],
+        "explain": "\"Makumi mashanu\" = Fifty.",
+        "explainFr": "« Makumi mashanu » = Cinquante."
+      },
+      {
+        "id": "sn-k4a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndipe mafuta.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndipe mafuta. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Oil for the relish.",
+        "explainFr": "De l'huile pour la sauce.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndipe mafuta.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ndipe chenji\" mean?",
+        "questionFr": "Que veut dire « Ndipe chenji » ?",
+        "correctAnswer": "Give me the change",
+        "options": [
+          "Give me the change",
+          "Pay",
+          "Fifty",
+          "Forty"
+        ],
+        "correctAnswerFr": "Rends-moi la monnaie",
+        "optionsFr": [
+          "Rends-moi la monnaie",
+          "Paie",
+          "Cinquante",
+          "Quarante"
+        ],
+        "explain": "\"Ndipe chenji\" = Give me the change.",
+        "explainFr": "« Ndipe chenji » = Rends-moi la monnaie."
+      },
+      {
+        "id": "sn-k4a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Tsvuku\" mean?",
+        "questionFr": "Que veut dire « Tsvuku » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Red",
+          "White",
+          "Green",
+          "Black"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Rouge",
+          "Blanc",
+          "Vert",
+          "Noir"
+        ],
+        "explain": "The colour comes after the thing: \"kapu tsvuku\" = a red cup.",
+        "explainFr": "La couleur vient après la chose : « kapu tsvuku » = une tasse rouge."
+      },
+      {
+        "id": "sn-k4a6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire ndiro, tidye!\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire ndiro, tidye! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Tidye\" = let us eat: lunch at the shop.",
+        "explainFr": "« Tidye » = mangeons : le déjeuner à la boutique.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire ndiro, tidye!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Bhadhara\" mean?",
+        "questionFr": "Que veut dire « Bhadhara » ?",
+        "correctAnswer": "Pay",
+        "options": [
+          "Thirty",
+          "Give me the change",
+          "Pay",
+          "Forty"
+        ],
+        "correctAnswerFr": "Paie",
+        "optionsFr": [
+          "Trente",
+          "Rends-moi la monnaie",
+          "Paie",
+          "Quarante"
+        ],
+        "explain": "\"Bhadhara\" = Pay.",
+        "explainFr": "« Bhadhara » = Paie."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4a-7",
+    "stageId": "shona-stage-4",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The shop test",
+    "titleFr": "L'épreuve de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4a7-q1",
+        "type": "multiple-choice",
+        "question": "The shop test. A woman wants the white cup and some soap. What does she say?",
+        "questionFr": "L'épreuve de la boutique. Une femme veut la tasse blanche et du savon. Que dit-elle ?",
+        "correctAnswer": "Ndipe kapu chena nesipo",
+        "options": [
+          "Ndipe kapu chena nesipo",
+          "Ndipe kapu nhema nechingwa",
+          "Ndipe mupunga nemafuta",
+          "Ndipe mazai"
+        ],
+        "explain": "\"Ne-\" joined to the next word = and: kapu chena NE-sipo.",
+        "explainFr": "« Ne- » collé au mot suivant = et : kapu chena NE-sipo.",
+        "talk": {
+          "who": "ada",
+          "line": "Ndapota..."
+        }
+      },
+      {
+        "id": "sn-k4a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Shona?",
+        "questionFr": "Comment dit-on « Quarante » en shona ?",
+        "correctAnswer": "Makumi mana",
+        "options": [
+          "Makumi matatu",
+          "Makumi mana",
+          "Makumi mashanu",
+          "Ndipe chenji"
+        ],
+        "explain": "\"Makumi mana\" = Forty.",
+        "explainFr": "« Makumi mana » = Quarante."
+      },
+      {
+        "id": "sn-k4a7-m2",
+        "type": "type-answer",
+        "question": "Type \"Dollars\" in Shona",
+        "questionFr": "Écris « Dollars » en shona",
+        "correctAnswer": "Madhora",
+        "explain": "Zimbabwe uses US dollars every day: \"dhora\" = one dollar, \"madhora\" = dollars.",
+        "explainFr": "Le Zimbabwe utilise le dollar américain : « dhora » = un dollar, « madhora » = des dollars."
+      },
+      {
+        "id": "sn-k4a7-m3",
+        "type": "type-answer",
+        "question": "Type \"On, on top of\" in Shona",
+        "questionFr": "Écris « Sur » en shona",
+        "correctAnswer": "Pamusoro pe",
+        "explain": "\"Pamusoro pe\" = On, on top of.",
+        "explainFr": "« Pamusoro pe » = Sur."
+      },
+      {
+        "id": "sn-k4a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Chena\" mean?",
+        "questionFr": "Que veut dire « Chena » ?",
+        "correctAnswer": "White",
+        "options": [
+          "Yellow",
+          "Black",
+          "White",
+          "Cup"
+        ],
+        "correctAnswerFr": "Blanc",
+        "optionsFr": [
+          "Jaune",
+          "Noir",
+          "Blanc",
+          "Tasse"
+        ],
+        "explain": "\"Chena\" = White.",
+        "explainFr": "« Chena » = Blanc."
+      },
+      {
+        "id": "sn-k4a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Mutengesi\" mean?",
+        "questionFr": "Que veut dire « Mutengesi » ?",
+        "correctAnswer": "Seller",
+        "options": [
+          "Rice",
+          "Soap",
+          "Seller",
+          "Oil"
+        ],
+        "correctAnswerFr": "Vendeur",
+        "optionsFr": [
+          "Riz",
+          "Savon",
+          "Vendeur",
+          "Huile"
+        ],
+        "explain": "\"Mutengesi\" = seller: from kutengesa = to sell.",
+        "explainFr": "« Mutengesi » = vendeur : de kutengesa = vendre."
+      },
+      {
+        "id": "sn-k4a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Sipo\" mean?",
+        "questionFr": "Que veut dire « Sipo » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Eggs",
+          "Sugar",
+          "Seller",
+          "Soap"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Œufs",
+          "Sucre",
+          "Vendeur",
+          "Savon"
+        ],
+        "explain": "\"Sipo\" = Soap.",
+        "explainFr": "« Sipo » = Savon."
+      },
+      {
+        "id": "sn-k4a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Shona?",
+        "questionFr": "Comment dit-on « Huile » en shona ?",
+        "correctAnswer": "Mafuta",
+        "options": [
+          "Shuga",
+          "Mazai",
+          "Sipo",
+          "Mafuta"
+        ],
+        "explain": "\"Mafuta\" = cooking oil.",
+        "explainFr": "« Mafuta » = huile de cuisine."
+      },
+      {
+        "id": "sn-k4a7-m8",
+        "type": "type-answer",
+        "question": "Type \"Under\" in Shona",
+        "questionFr": "Écris « Sous » en shona",
+        "correctAnswer": "Pasi pe",
+        "explain": "\"Pasi pe\" = Under.",
+        "explainFr": "« Pasi pe » = Sous."
+      },
+      {
+        "id": "sn-k4a7-m9",
+        "type": "multiple-choice",
+        "question": "Zimbabwe's flag has green, yellow, red and black stripes, a red star and a yellow bird. Which word is red?",
+        "questionFr": "Le drapeau du Zimbabwe a des bandes vertes, jaunes, rouges et noires, une étoile rouge et un oiseau jaune. Quel mot veut dire rouge ?",
+        "correctAnswer": "Tsvuku",
+        "options": [
+          "Tsvuku",
+          "Chena",
+          "Yero",
+          "Nhema"
+        ],
+        "explain": "The bird on the flag is the Zimbabwe bird, carved in stone at Great Zimbabwe near Masvingo.",
+        "explainFr": "L'oiseau du drapeau est l'oiseau du Zimbabwe, sculpté dans la pierre au Grand Zimbabwe, près de Masvingo."
+      },
+      {
+        "id": "sn-k4a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Yero\" mean?",
+        "questionFr": "Que veut dire « Yero » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "Red",
+          "Cup",
+          "Green",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Rouge",
+          "Tasse",
+          "Vert",
+          "Jaune"
+        ],
+        "explain": "\"Yero\" = yellow: a word from English that everyone uses.",
+        "explainFr": "« Yero » = jaune : un mot venu de l'anglais que tout le monde emploie."
+      },
+      {
+        "id": "sn-k4a7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa mupunga mutswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa mupunga mutswanda. »",
+        "correctAnswer": "Put the rice in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the rice on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Rice in the basket.",
+        "explainFr": "Le riz dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa mupunga mutswanda.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k4a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eggs\" in Shona?",
+        "questionFr": "Comment dit-on « Œufs » en shona ?",
+        "correctAnswer": "Mazai",
+        "options": [
+          "Mafuta",
+          "Sipo",
+          "Mazai",
+          "Mupunga"
+        ],
+        "explain": "\"Zai\" = one egg, \"mazai\" = eggs.",
+        "explainFr": "« Zai » = un œuf, « mazai » = des œufs."
+      },
+      {
+        "id": "sn-k4a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Shona?",
+        "questionFr": "Comment dit-on « Mets » en shona ?",
+        "correctAnswer": "Isa",
+        "options": [
+          "Tswanda",
+          "Mukati me",
+          "Pamusoro pe",
+          "Isa"
+        ],
+        "explain": "\"Isa ... patafura\" = put on the table, \"isa ... mutswanda\" = put in the basket, \"isa ... pasi pechigaro\" = put under the bench.",
+        "explainFr": "« Isa ... patafura » = mets sur la table, « isa ... mutswanda » = mets dans le panier, « isa ... pasi pechigaro » = mets sous le banc."
+      },
+      {
+        "id": "sn-k4a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi mana\" mean?",
+        "questionFr": "Que veut dire « Makumi mana » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Forty",
+          "Pay",
+          "Dollars",
+          "Give me the change"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "Quarante",
+          "Paie",
+          "Dollars",
+          "Rends-moi la monnaie"
+        ],
+        "explain": "\"Makumi mana\" = Forty.",
+        "explainFr": "« Makumi mana » = Quarante."
+      },
+      {
+        "id": "sn-k4a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Madhora\" mean?",
+        "questionFr": "Que veut dire « Madhora » ?",
+        "correctAnswer": "Dollars",
+        "options": [
+          "Dollars",
+          "Thirty",
+          "Pay",
+          "Give me the change"
+        ],
+        "correctAnswerFr": "Dollars",
+        "optionsFr": [
+          "Dollars",
+          "Trente",
+          "Paie",
+          "Rends-moi la monnaie"
+        ],
+        "explain": "Zimbabwe uses US dollars every day: \"dhora\" = one dollar, \"madhora\" = dollars.",
+        "explainFr": "Le Zimbabwe utilise le dollar américain : « dhora » = un dollar, « madhora » = des dollars."
+      },
+      {
+        "id": "sn-k4a7-m16",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire ndiro, tidye!\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire ndiro, tidye! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Tidye\" = let us eat: lunch at the shop.",
+        "explainFr": "« Tidye » = mangeons : le déjeuner à la boutique.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire ndiro, tidye!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Shona?",
+        "questionFr": "Comment dit-on « Tasse » en shona ?",
+        "correctAnswer": "Kapu",
+        "options": [
+          "Nhema",
+          "Girini",
+          "Kapu",
+          "Tsvuku"
+        ],
+        "explain": "\"Kapu\" = Cup.",
+        "explainFr": "« Kapu » = Tasse."
+      },
+      {
+        "id": "sn-k4a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Isa\" mean?",
+        "questionFr": "Que veut dire « Isa » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Put",
+          "Under",
+          "Basket",
+          "On, on top of"
+        ],
+        "correctAnswerFr": "Mets",
+        "optionsFr": [
+          "Mets",
+          "Sous",
+          "Panier",
+          "Sur"
+        ],
+        "explain": "\"Isa ... patafura\" = put on the table, \"isa ... mutswanda\" = put in the basket, \"isa ... pasi pechigaro\" = put under the bench.",
+        "explainFr": "« Isa ... patafura » = mets sur la table, « isa ... mutswanda » = mets dans le panier, « isa ... pasi pechigaro » = mets sous le banc."
+      },
+      {
+        "id": "sn-k4a7-q20",
+        "type": "multiple-choice",
+        "question": "Mai Moyo: \"Uri mutengesi!\" What are you now?",
+        "questionFr": "Mai Moyo : « Uri mutengesi ! » Que es-tu maintenant ?",
+        "correctAnswer": "A seller",
+        "options": [
+          "A seller",
+          "A teacher",
+          "A cook",
+          "A guest"
+        ],
+        "correctAnswerFr": "Un vendeur",
+        "optionsFr": [
+          "Un vendeur",
+          "Un enseignant",
+          "Un cuisinier",
+          "Un invité"
+        ],
+        "explain": "\"Mutengesi\" = a seller: your title for this stage!",
+        "explainFr": "« Mutengesi » = un vendeur : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Waita zvakanaka! Uri mutengesi!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k4b-1",
+    "stageId": "shona-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ndinoda, handidi: I want, I don't want",
+    "titleFr": "Ndinoda, handidi : je veux, je ne veux pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4b1-q1",
+        "type": "multiple-choice",
+        "question": "Mai Moyo asks a child \"Unoda chii?\" What does she ask?",
+        "questionFr": "Mai Moyo demande à un enfant « Unoda chii ? » Que demande-t-elle ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "Where do you live?",
+          "How old are you?",
+          "Who are you?"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Où habites-tu ?",
+          "Quel âge as-tu ?",
+          "Qui es-tu ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Unoda chii?",
+          "reply": "Ndinoda chingwa!"
+        }
+      },
+      {
+        "id": "sn-k4b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndinoda\" mean?",
+        "questionFr": "Que veut dire « Ndinoda » ?",
+        "correctAnswer": "I want, I like",
+        "options": [
+          "I don't want",
+          "What do you want?",
+          "I want, I like",
+          "Some"
+        ],
+        "correctAnswerFr": "Je veux, j'aime",
+        "optionsFr": [
+          "Je ne veux pas",
+          "Que veux-tu ?",
+          "Je veux, j'aime",
+          "Un peu, certains"
+        ],
+        "explain": "\"Ndinoda\" = I want, I like.",
+        "explainFr": "« Ndinoda » = Je veux, j'aime."
+      },
+      {
+        "id": "sn-k4b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Handidi\" mean?",
+        "questionFr": "Que veut dire « Handidi » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "I want, I like",
+          "A lot, many",
+          "I don't want",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Je veux, j'aime",
+          "Beaucoup",
+          "Je ne veux pas",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Ndinoda\" = I want; \"handidi\" = I do not want (ha- at the start again).",
+        "explainFr": "« Ndinoda » = je veux ; « handidi » = je ne veux pas (encore ha- au début)."
+      },
+      {
+        "id": "sn-k4b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Unoda chii?\" mean?",
+        "questionFr": "Que veut dire « Unoda chii? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "Some",
+          "What do you want?",
+          "I want, I like",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Un peu, certains",
+          "Que veux-tu ?",
+          "Je veux, j'aime",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Unoda chii?\" = What do you want?",
+        "explainFr": "« Unoda chii? » = Que veux-tu ?"
+      },
+      {
+        "id": "sn-k4b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndinoda shuga shoma.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndinoda shuga shoma. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Shoma\" = a little.",
+        "explainFr": "« Shoma » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndinoda shuga shoma.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k4b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zvimwe\" mean?",
+        "questionFr": "Que veut dire « Zvimwe » ?",
+        "correctAnswer": "Some",
+        "options": [
+          "What do you want?",
+          "Some",
+          "A little",
+          "I want, I like"
+        ],
+        "correctAnswerFr": "Un peu, certains",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Un peu, certains",
+          "Un peu",
+          "Je veux, j'aime"
+        ],
+        "explain": "\"Zvimwe\" = Some.",
+        "explainFr": "« Zvimwe » = Un peu, certains."
+      },
+      {
+        "id": "sn-k4b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Shoma\" mean?",
+        "questionFr": "Que veut dire « Shoma » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "I want, I like",
+          "I don't want",
+          "Some",
+          "A little"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Je veux, j'aime",
+          "Je ne veux pas",
+          "Un peu, certains",
+          "Un peu"
+        ],
+        "explain": "\"Shoma\" = A little.",
+        "explainFr": "« Shoma » = Un peu."
+      },
+      {
+        "id": "sn-k4b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Zvakawanda\" mean?",
+        "questionFr": "Que veut dire « Zvakawanda » ?",
+        "correctAnswer": "A lot, many",
+        "options": [
+          "What do you want?",
+          "A lot, many",
+          "I don't want",
+          "I want, I like"
+        ],
+        "correctAnswerFr": "Beaucoup",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Beaucoup",
+          "Je ne veux pas",
+          "Je veux, j'aime"
+        ],
+        "explain": "\"Zvakawanda\" = A lot, many.",
+        "explainFr": "« Zvakawanda » = Beaucoup."
+      },
+      {
+        "id": "sn-k4b1-q9",
+        "type": "multiple-choice",
+        "question": "You are offered very hot chilli relish, but you do not want it. What do you say?",
+        "questionFr": "On te propose une sauce très pimentée, mais tu n'en veux pas. Que dis-tu ?",
+        "correctAnswer": "Kwete, handidi, tatenda",
+        "options": [
+          "Kwete, handidi, tatenda",
+          "Hongu, ndinoda",
+          "Ndipe zvimwe",
+          "Ndine urombo"
+        ],
+        "explain": "\"Handidi\" = I don't want; add \"tatenda\" to be kind.",
+        "explainFr": "« Handidi » = je ne veux pas ; ajoute « tatenda » pour être gentil."
+      },
+      {
+        "id": "sn-k4b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little\" in Shona?",
+        "questionFr": "Comment dit-on « Un peu » en shona ?",
+        "correctAnswer": "Shoma",
+        "options": [
+          "Shoma",
+          "Zvimwe",
+          "Zvakawanda",
+          "Ndinoda"
+        ],
+        "explain": "\"Shoma\" = A little.",
+        "explainFr": "« Shoma » = Un peu."
+      },
+      {
+        "id": "sn-k4b1-q11",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Shona",
+        "questionFr": "Écris « Que veux-tu ? » en shona",
+        "correctAnswer": "Unoda chii",
+        "explain": "\"Unoda chii?\" = What do you want?",
+        "explainFr": "« Unoda chii? » = Que veux-tu ?"
+      },
+      {
+        "id": "sn-k4b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Shona?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en shona ?",
+        "correctAnswer": "Handidi",
+        "options": [
+          "Shoma",
+          "Handidi",
+          "Unoda chii?",
+          "Zvakawanda"
+        ],
+        "explain": "\"Ndinoda\" = I want; \"handidi\" = I do not want (ha- at the start again).",
+        "explainFr": "« Ndinoda » = je veux ; « handidi » = je ne veux pas (encore ha- au début)."
+      },
+      {
+        "id": "sn-k4b1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Ndinoda mazai akawanda!\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Ndinoda mazai akawanda! »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Akawanda\" = a lot (it agrees with mazai).",
+        "explainFr": "« Akawanda » = beaucoup (s'accorde avec mazai).",
+        "act": {
+          "scene": "shop",
+          "line": "Ndinoda mazai akawanda!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k4b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Some\" in Shona?",
+        "questionFr": "Comment dit-on « Un peu, certains » en shona ?",
+        "correctAnswer": "Zvimwe",
+        "options": [
+          "Zvimwe",
+          "Zvakawanda",
+          "Shoma",
+          "Ndinoda"
+        ],
+        "explain": "\"Zvimwe\" = Some.",
+        "explainFr": "« Zvimwe » = Un peu, certains."
+      },
+      {
+        "id": "sn-k4b1-q15",
+        "type": "type-answer",
+        "question": "Type \"I want, I like\" in Shona",
+        "questionFr": "Écris « Je veux, j'aime » en shona",
+        "correctAnswer": "Ndinoda",
+        "explain": "\"Ndinoda\" = I want, I like.",
+        "explainFr": "« Ndinoda » = Je veux, j'aime."
+      },
+      {
+        "id": "sn-k4b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"A lot, many\" in Shona?",
+        "questionFr": "Comment dit-on « Beaucoup » en shona ?",
+        "correctAnswer": "Zvakawanda",
+        "options": [
+          "Unoda chii?",
+          "Zvimwe",
+          "Zvakawanda",
+          "Shoma"
+        ],
+        "explain": "\"Zvakawanda\" = A lot, many.",
+        "explainFr": "« Zvakawanda » = Beaucoup."
+      },
+      {
+        "id": "sn-k4b1-q17",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "Ndinoda mupunga"
+      },
+      {
+        "id": "sn-k4b1-q18",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Shona",
+        "questionFr": "Écris « Je ne veux pas » en shona",
+        "correctAnswer": "Handidi",
+        "explain": "\"Ndinoda\" = I want; \"handidi\" = I do not want (ha- at the start again).",
+        "explainFr": "« Ndinoda » = je veux ; « handidi » = je ne veux pas (encore ha- au début)."
+      },
+      {
+        "id": "sn-k4b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want, I like\" in Shona?",
+        "questionFr": "Comment dit-on « Je veux, j'aime » en shona ?",
+        "correctAnswer": "Ndinoda",
+        "options": [
+          "Shoma",
+          "Zvakawanda",
+          "Ndinoda",
+          "Unoda chii?"
+        ],
+        "explain": "\"Ndinoda\" = I want, I like.",
+        "explainFr": "« Ndinoda » = Je veux, j'aime."
+      },
+      {
+        "id": "sn-k4b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Shona?",
+        "questionFr": "Comment dit-on « Que veux-tu ? » en shona ?",
+        "correctAnswer": "Unoda chii?",
+        "options": [
+          "Zvakawanda",
+          "Unoda chii?",
+          "Shoma",
+          "Handidi"
+        ],
+        "explain": "\"Unoda chii?\" = What do you want?",
+        "explainFr": "« Unoda chii? » = Que veux-tu ?"
+      }
+    ]
+  },
+  {
+    "id": "sn-k4b-2",
+    "stageId": "shona-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ndine mari: having, buying, selling",
+    "titleFr": "Ndine mari : avoir, acheter, vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4b2-q1",
+        "type": "multiple-choice",
+        "question": "Tinashe wants bread but says \"Handina mari.\" What is his problem?",
+        "questionFr": "Tinashe veut du pain mais dit « Handina mari. » Quel est son problème ?",
+        "correctAnswer": "He has no money",
+        "options": [
+          "He has no money",
+          "He is not hungry",
+          "He is lost",
+          "He is tired"
+        ],
+        "correctAnswerFr": "Il n'a pas d'argent",
+        "optionsFr": [
+          "Il n'a pas d'argent",
+          "Il n'a pas faim",
+          "Il est perdu",
+          "Il est fatigué"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Handina mari..."
+        }
+      },
+      {
+        "id": "sn-k4b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine mari\" mean?",
+        "questionFr": "Que veut dire « Ndine mari » ?",
+        "correctAnswer": "I have money",
+        "options": [
+          "He, she sells",
+          "To buy",
+          "I have money",
+          "I am buying"
+        ],
+        "correctAnswerFr": "J'ai de l'argent",
+        "optionsFr": [
+          "Il, elle vend",
+          "Acheter",
+          "J'ai de l'argent",
+          "J'achète"
+        ],
+        "explain": "\"Ndine mari\" = I have money.",
+        "explainFr": "« Ndine mari » = J'ai de l'argent."
+      },
+      {
+        "id": "sn-k4b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Handina mari\" mean?",
+        "questionFr": "Que veut dire « Handina mari » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "I have money",
+          "He, she sells",
+          "To sell",
+          "I don't have money"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "J'ai de l'argent",
+          "Il, elle vend",
+          "Vendre",
+          "Je n'ai pas d'argent"
+        ],
+        "explain": "\"Handina mari\" = I don't have money.",
+        "explainFr": "« Handina mari » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "sn-k4b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kutenga\" mean?",
+        "questionFr": "Que veut dire « Kutenga » ?",
+        "correctAnswer": "To buy",
+        "options": [
+          "To buy",
+          "I am buying",
+          "I have money",
+          "He, she sells"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "Acheter",
+          "J'achète",
+          "J'ai de l'argent",
+          "Il, elle vend"
+        ],
+        "explain": "\"Kutenga\" = To buy.",
+        "explainFr": "« Kutenga » = Acheter."
+      },
+      {
+        "id": "sn-k4b2-q5",
+        "type": "multiple-choice",
+        "question": "Which word means \"to sell\"?",
+        "questionFr": "Quel mot veut dire « vendre » ?",
+        "correctAnswer": "Kutengesa",
+        "options": [
+          "Kutengesa",
+          "Kutenga",
+          "Kubhadhara",
+          "Kuisa"
+        ]
+      },
+      {
+        "id": "sn-k4b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kutengesa\" mean?",
+        "questionFr": "Que veut dire « Kutengesa » ?",
+        "correctAnswer": "To sell",
+        "options": [
+          "To sell",
+          "He, she sells",
+          "To buy",
+          "I am buying"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Vendre",
+          "Il, elle vend",
+          "Acheter",
+          "J'achète"
+        ],
+        "explain": "\"Kutenga\" = buy, \"kutengesa\" = sell (make someone buy).",
+        "explainFr": "« Kutenga » = acheter, « kutengesa » = vendre (faire acheter)."
+      },
+      {
+        "id": "sn-k4b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ndiri kutenga\" mean?",
+        "questionFr": "Que veut dire « Ndiri kutenga » ?",
+        "correctAnswer": "I am buying",
+        "options": [
+          "To buy",
+          "He, she sells",
+          "I don't have money",
+          "I am buying"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "Acheter",
+          "Il, elle vend",
+          "Je n'ai pas d'argent",
+          "J'achète"
+        ],
+        "explain": "\"Ndiri kutenga\" = I am buying.",
+        "explainFr": "« Ndiri kutenga » = J'achète."
+      },
+      {
+        "id": "sn-k4b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Anotengesa\" mean?",
+        "questionFr": "Que veut dire « Anotengesa » ?",
+        "correctAnswer": "He, she sells",
+        "options": [
+          "He, she sells",
+          "To sell",
+          "I have money",
+          "I don't have money"
+        ],
+        "correctAnswerFr": "Il, elle vend",
+        "optionsFr": [
+          "Il, elle vend",
+          "Vendre",
+          "J'ai de l'argent",
+          "Je n'ai pas d'argent"
+        ],
+        "explain": "\"Anotengesa\" = He, she sells.",
+        "explainFr": "« Anotengesa » = Il, elle vend."
+      },
+      {
+        "id": "sn-k4b2-q9",
+        "type": "multiple-choice",
+        "question": "\"Mai Moyo anotengesa chingwa.\" What does she do?",
+        "questionFr": "« Mai Moyo anotengesa chingwa. » Que fait-elle ?",
+        "correctAnswer": "She sells bread",
+        "options": [
+          "She sells bread",
+          "She buys bread",
+          "She eats bread",
+          "She bakes bread"
+        ],
+        "correctAnswerFr": "Elle vend du pain",
+        "optionsFr": [
+          "Elle vend du pain",
+          "Elle achète du pain",
+          "Elle mange du pain",
+          "Elle fait du pain"
+        ]
+      },
+      {
+        "id": "sn-k4b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sell\" in Shona?",
+        "questionFr": "Comment dit-on « Vendre » en shona ?",
+        "correctAnswer": "Kutengesa",
+        "options": [
+          "Kutengesa",
+          "Anotengesa",
+          "Ndiri kutenga",
+          "Ndine mari"
+        ],
+        "explain": "\"Kutenga\" = buy, \"kutengesa\" = sell (make someone buy).",
+        "explainFr": "« Kutenga » = acheter, « kutengesa » = vendre (faire acheter)."
+      },
+      {
+        "id": "sn-k4b2-q11",
+        "type": "type-answer",
+        "question": "Type \"I don't have money\" in Shona",
+        "questionFr": "Écris « Je n'ai pas d'argent » en shona",
+        "correctAnswer": "Handina mari",
+        "explain": "\"Handina mari\" = I don't have money.",
+        "explainFr": "« Handina mari » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "sn-k4b2-q12",
+        "type": "type-answer",
+        "question": "Type \"I have money\" in Shona",
+        "questionFr": "Écris « J'ai de l'argent » en shona",
+        "correctAnswer": "Ndine mari",
+        "explain": "\"Ndine mari\" = I have money.",
+        "explainFr": "« Ndine mari » = J'ai de l'argent."
+      },
+      {
+        "id": "sn-k4b2-q13",
+        "type": "multiple-choice",
+        "question": "Rufaro brought things for the shop and says: \"Une mari here? Bhadhara madhora makumi maviri.\" Pay with $10 notes.",
+        "questionFr": "Rufaro a livré la boutique et dit : « Une mari here? Bhadhara madhora makumi maviri. » Paie avec des billets de 10 $.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Une mari here?\" = do you have money?",
+        "explainFr": "« Une mari here ? » = as-tu de l'argent ?",
+        "act": {
+          "scene": "shop",
+          "line": "Une mari here? Bhadhara madhora makumi maviri.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k4b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"To buy\" in Shona?",
+        "questionFr": "Comment dit-on « Acheter » en shona ?",
+        "correctAnswer": "Kutenga",
+        "options": [
+          "Kutenga",
+          "Kutengesa",
+          "Anotengesa",
+          "Ndine mari"
+        ],
+        "explain": "\"Kutenga\" = To buy.",
+        "explainFr": "« Kutenga » = Acheter."
+      },
+      {
+        "id": "sn-k4b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have money\" in Shona?",
+        "questionFr": "Comment dit-on « Je n'ai pas d'argent » en shona ?",
+        "correctAnswer": "Handina mari",
+        "options": [
+          "Kutenga",
+          "Ndiri kutenga",
+          "Handina mari",
+          "Kutengesa"
+        ],
+        "explain": "\"Handina mari\" = I don't have money.",
+        "explainFr": "« Handina mari » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "sn-k4b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"He, she sells\" in Shona?",
+        "questionFr": "Comment dit-on « Il, elle vend » en shona ?",
+        "correctAnswer": "Anotengesa",
+        "options": [
+          "Anotengesa",
+          "Kutengesa",
+          "Ndine mari",
+          "Handina mari"
+        ],
+        "explain": "\"Anotengesa\" = He, she sells.",
+        "explainFr": "« Anotengesa » = Il, elle vend."
+      },
+      {
+        "id": "sn-k4b2-q17",
+        "type": "type-answer",
+        "question": "Say you have money.",
+        "questionFr": "Dis que tu as de l'argent.",
+        "correctAnswer": "Ndine mari"
+      },
+      {
+        "id": "sn-k4b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en shona ?",
+        "correctAnswer": "Ndine mari",
+        "options": [
+          "Ndine mari",
+          "Kutengesa",
+          "Kutenga",
+          "Handina mari"
+        ],
+        "explain": "\"Ndine mari\" = I have money.",
+        "explainFr": "« Ndine mari » = J'ai de l'argent."
+      },
+      {
+        "id": "sn-k4b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am buying\" in Shona?",
+        "questionFr": "Comment dit-on « J'achète » en shona ?",
+        "correctAnswer": "Ndiri kutenga",
+        "options": [
+          "Ndine mari",
+          "Kutenga",
+          "Handina mari",
+          "Ndiri kutenga"
+        ],
+        "explain": "\"Ndiri kutenga\" = I am buying.",
+        "explainFr": "« Ndiri kutenga » = J'achète."
+      },
+      {
+        "id": "sn-k4b2-q20",
+        "type": "type-answer",
+        "question": "Type \"To buy\" in Shona",
+        "questionFr": "Écris « Acheter » en shona",
+        "correctAnswer": "Kutenga",
+        "explain": "\"Kutenga\" = To buy.",
+        "explainFr": "« Kutenga » = Acheter."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4b-3",
+    "stageId": "shona-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Zviripo, zvapera: there is, sold out",
+    "titleFr": "Zviripo, zvapera : il y en a, épuisé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4b3-q1",
+        "type": "multiple-choice",
+        "question": "Sekuru asks \"Mazai aripo here?\" There are eggs. What do you answer?",
+        "questionFr": "Sekuru demande « Mazai aripo here ? » Il y a des œufs. Que réponds-tu ?",
+        "correctAnswer": "Hongu, aripo",
+        "options": [
+          "Hongu, aripo",
+          "Kwete, hazvipo",
+          "Zvapera",
+          "Handidi"
+        ],
+        "explain": "\"Aripo\" = they are here: it agrees with mazai.",
+        "explainFr": "« Aripo » = ils sont là : s'accorde avec mazai.",
+        "talk": {
+          "who": "elder",
+          "line": "Mazai aripo here?"
+        }
+      },
+      {
+        "id": "sn-k4b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zviripo\" mean?",
+        "questionFr": "Que veut dire « Zviripo » ?",
+        "correctAnswer": "There is some",
+        "options": [
+          "There is none",
+          "There is some",
+          "It is finished",
+          "Come back tomorrow"
+        ],
+        "correctAnswerFr": "Il y en a",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "Il y en a",
+          "C'est fini",
+          "Reviens demain"
+        ],
+        "explain": "\"Zviripo\" = There is some.",
+        "explainFr": "« Zviripo » = Il y en a."
+      },
+      {
+        "id": "sn-k4b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Hazvipo\" mean?",
+        "questionFr": "Que veut dire « Hazvipo » ?",
+        "correctAnswer": "There is none",
+        "options": [
+          "Come back",
+          "There is none",
+          "It is finished",
+          "There is some"
+        ],
+        "correctAnswerFr": "Il n'y en a pas",
+        "optionsFr": [
+          "Reviens",
+          "Il n'y en a pas",
+          "C'est fini",
+          "Il y en a"
+        ],
+        "explain": "\"Hazvipo\" = There is none.",
+        "explainFr": "« Hazvipo » = Il n'y en a pas."
+      },
+      {
+        "id": "sn-k4b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zvapera\" mean?",
+        "questionFr": "Que veut dire « Zvapera » ?",
+        "correctAnswer": "It is finished",
+        "options": [
+          "Tomorrow",
+          "Come back tomorrow",
+          "It is finished",
+          "There is some"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "Demain",
+          "Reviens demain",
+          "C'est fini",
+          "Il y en a"
+        ],
+        "explain": "\"Zvapera\" = It is finished.",
+        "explainFr": "« Zvapera » = C'est fini."
+      },
+      {
+        "id": "sn-k4b3-q5",
+        "type": "multiple-choice",
+        "question": "All the bread is sold. What does Mai Moyo say?",
+        "questionFr": "Tout le pain est vendu. Que dit Mai Moyo ?",
+        "correctAnswer": "Chingwa chapera",
+        "options": [
+          "Chingwa chapera",
+          "Chingwa chiripo",
+          "Ndinoda chingwa",
+          "Ndiri kutenga chingwa"
+        ],
+        "explain": "\"Chapera\" = it is finished, sold out (zvapera agrees with chingwa).",
+        "explainFr": "« Chapera » = c'est fini, épuisé."
+      },
+      {
+        "id": "sn-k4b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mangwana\" mean?",
+        "questionFr": "Que veut dire « Mangwana » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "There is none",
+          "Tomorrow",
+          "There is some",
+          "Come back"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "Demain",
+          "Il y en a",
+          "Reviens"
+        ],
+        "explain": "\"Mangwana\" = tomorrow; \"mangwanani\" = morning.",
+        "explainFr": "« Mangwana » = demain ; « mangwanani » = le matin."
+      },
+      {
+        "id": "sn-k4b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Dzoka\" mean?",
+        "questionFr": "Que veut dire « Dzoka » ?",
+        "correctAnswer": "Come back",
+        "options": [
+          "Tomorrow",
+          "Come back tomorrow",
+          "There is none",
+          "Come back"
+        ],
+        "correctAnswerFr": "Reviens",
+        "optionsFr": [
+          "Demain",
+          "Reviens demain",
+          "Il n'y en a pas",
+          "Reviens"
+        ],
+        "explain": "\"Dzoka\" = Come back.",
+        "explainFr": "« Dzoka » = Reviens."
+      },
+      {
+        "id": "sn-k4b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Dzoka mangwana\" mean?",
+        "questionFr": "Que veut dire « Dzoka mangwana » ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "It is finished",
+          "Come back",
+          "Come back tomorrow",
+          "There is some"
+        ],
+        "correctAnswerFr": "Reviens demain",
+        "optionsFr": [
+          "C'est fini",
+          "Reviens",
+          "Reviens demain",
+          "Il y en a"
+        ],
+        "explain": "\"Dzoka mangwana\" = Come back tomorrow.",
+        "explainFr": "« Dzoka mangwana » = Reviens demain."
+      },
+      {
+        "id": "sn-k4b3-q9",
+        "type": "multiple-choice",
+        "question": "\"Mupunga hauna. Dzoka mangwana.\" What should the customer do?",
+        "questionFr": "« Mupunga hauna. Dzoka mangwana. » Que doit faire le client ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Pay now",
+          "Take the rice",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Revenir demain",
+        "optionsFr": [
+          "Revenir demain",
+          "Payer maintenant",
+          "Prendre le riz",
+          "S'asseoir"
+        ]
+      },
+      {
+        "id": "sn-k4b3-q10",
+        "type": "type-answer",
+        "question": "Type \"There is none\" in Shona",
+        "questionFr": "Écris « Il n'y en a pas » en shona",
+        "correctAnswer": "Hazvipo",
+        "explain": "\"Hazvipo\" = There is none.",
+        "explainFr": "« Hazvipo » = Il n'y en a pas."
+      },
+      {
+        "id": "sn-k4b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is none\" in Shona?",
+        "questionFr": "Comment dit-on « Il n'y en a pas » en shona ?",
+        "correctAnswer": "Hazvipo",
+        "options": [
+          "Hazvipo",
+          "Zviripo",
+          "Dzoka",
+          "Mangwana"
+        ],
+        "explain": "\"Hazvipo\" = There is none.",
+        "explainFr": "« Hazvipo » = Il n'y en a pas."
+      },
+      {
+        "id": "sn-k4b3-q12",
+        "type": "type-answer",
+        "question": "Type \"There is some\" in Shona",
+        "questionFr": "Écris « Il y en a » en shona",
+        "correctAnswer": "Zviripo",
+        "explain": "\"Zviripo\" = There is some.",
+        "explainFr": "« Zviripo » = Il y en a."
+      },
+      {
+        "id": "sn-k4b3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Sipo iripo here? Ndipe imwe.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Sipo iripo here? Ndipe imwe. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "There is soap: give her one (\"imwe\" = one).",
+        "explainFr": "Il y a du savon : donne-lui en un (« imwe » = un).",
+        "act": {
+          "scene": "shop",
+          "line": "Sipo iripo here? Ndipe imwe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back tomorrow\" in Shona?",
+        "questionFr": "Comment dit-on « Reviens demain » en shona ?",
+        "correctAnswer": "Dzoka mangwana",
+        "options": [
+          "Dzoka mangwana",
+          "Zviripo",
+          "Dzoka",
+          "Zvapera"
+        ],
+        "explain": "\"Dzoka mangwana\" = Come back tomorrow.",
+        "explainFr": "« Dzoka mangwana » = Reviens demain."
+      },
+      {
+        "id": "sn-k4b3-q15",
+        "type": "type-answer",
+        "question": "Type \"It is finished\" in Shona",
+        "questionFr": "Écris « C'est fini » en shona",
+        "correctAnswer": "Zvapera",
+        "explain": "\"Zvapera\" = It is finished.",
+        "explainFr": "« Zvapera » = C'est fini."
+      },
+      {
+        "id": "sn-k4b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Shona?",
+        "questionFr": "Comment dit-on « Demain » en shona ?",
+        "correctAnswer": "Mangwana",
+        "options": [
+          "Dzoka",
+          "Zviripo",
+          "Mangwana",
+          "Hazvipo"
+        ],
+        "explain": "\"Mangwana\" = tomorrow; \"mangwanani\" = morning.",
+        "explainFr": "« Mangwana » = demain ; « mangwanani » = le matin."
+      },
+      {
+        "id": "sn-k4b3-q17",
+        "type": "type-answer",
+        "question": "Say \"it is finished\".",
+        "questionFr": "Dis « c'est fini ».",
+        "correctAnswer": "Zvapera"
+      },
+      {
+        "id": "sn-k4b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is finished\" in Shona?",
+        "questionFr": "Comment dit-on « C'est fini » en shona ?",
+        "correctAnswer": "Zvapera",
+        "options": [
+          "Mangwana",
+          "Dzoka",
+          "Hazvipo",
+          "Zvapera"
+        ],
+        "explain": "\"Zvapera\" = It is finished.",
+        "explainFr": "« Zvapera » = C'est fini."
+      },
+      {
+        "id": "sn-k4b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is some\" in Shona?",
+        "questionFr": "Comment dit-on « Il y en a » en shona ?",
+        "correctAnswer": "Zviripo",
+        "options": [
+          "Zviripo",
+          "Dzoka mangwana",
+          "Dzoka",
+          "Mangwana"
+        ],
+        "explain": "\"Zviripo\" = There is some.",
+        "explainFr": "« Zviripo » = Il y en a."
+      },
+      {
+        "id": "sn-k4b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back\" in Shona?",
+        "questionFr": "Comment dit-on « Reviens » en shona ?",
+        "correctAnswer": "Dzoka",
+        "options": [
+          "Dzoka",
+          "Mangwana",
+          "Dzoka mangwana",
+          "Zviripo"
+        ],
+        "explain": "\"Dzoka\" = Come back.",
+        "explainFr": "« Dzoka » = Reviens."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4b-4",
+    "stageId": "shona-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ndezvangu, ndezvako: mine and yours",
+    "titleFr": "Ndezvangu, ndezvako : à moi et à toi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4b4-q1",
+        "type": "multiple-choice",
+        "question": "A bag is left in the shop. Mai Moyo asks \"Ichi ndezvani?\" What does she ask?",
+        "questionFr": "Un sac est oublié à la boutique. Mai Moyo demande « Ichi ndezvani ? » Que demande-t-elle ?",
+        "correctAnswer": "Whose is this?",
+        "options": [
+          "Whose is this?",
+          "What is this?",
+          "How much is this?",
+          "Where is this?"
+        ],
+        "correctAnswerFr": "À qui est-ce ?",
+        "optionsFr": [
+          "À qui est-ce ?",
+          "Qu'est-ce que c'est ?",
+          "Combien ça coûte ?",
+          "Où est-ce ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ichi ndezvani?",
+          "reply": "Ndezvangu!"
+        }
+      },
+      {
+        "id": "sn-k4b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndezvangu\" mean?",
+        "questionFr": "Que veut dire « Ndezvangu » ?",
+        "correctAnswer": "It is mine",
+        "options": [
+          "It is yours",
+          "This",
+          "It is mine",
+          "Whose is it?"
+        ],
+        "correctAnswerFr": "C'est à moi",
+        "optionsFr": [
+          "C'est à toi",
+          "Ceci",
+          "C'est à moi",
+          "C'est à qui ?"
+        ],
+        "explain": "\"Ndezvangu\" = It is mine.",
+        "explainFr": "« Ndezvangu » = C'est à moi."
+      },
+      {
+        "id": "sn-k4b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndezvako\" mean?",
+        "questionFr": "Que veut dire « Ndezvako » ?",
+        "correctAnswer": "It is yours",
+        "options": [
+          "That",
+          "This",
+          "It is yours",
+          "Whose is it?"
+        ],
+        "correctAnswerFr": "C'est à toi",
+        "optionsFr": [
+          "Cela",
+          "Ceci",
+          "C'est à toi",
+          "C'est à qui ?"
+        ],
+        "explain": "\"Ndezvako\" = It is yours.",
+        "explainFr": "« Ndezvako » = C'est à toi."
+      },
+      {
+        "id": "sn-k4b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndezvani?\" mean?",
+        "questionFr": "Que veut dire « Ndezvani? » ?",
+        "correctAnswer": "Whose is it?",
+        "options": [
+          "Whose is it?",
+          "That",
+          "It is yours",
+          "This"
+        ],
+        "correctAnswerFr": "C'est à qui ?",
+        "optionsFr": [
+          "C'est à qui ?",
+          "Cela",
+          "C'est à toi",
+          "Ceci"
+        ],
+        "explain": "\"Ndezvani?\" = Whose is it?",
+        "explainFr": "« Ndezvani? » = C'est à qui ?"
+      },
+      {
+        "id": "sn-k4b4-q5",
+        "type": "multiple-choice",
+        "question": "The bag is yours. What do you say?",
+        "questionFr": "Le sac est à toi. Que dis-tu ?",
+        "correctAnswer": "Ndezvangu, bhegi rangu",
+        "options": [
+          "Ndezvangu, bhegi rangu",
+          "Ndezvako",
+          "Zvapera",
+          "Handidi"
+        ]
+      },
+      {
+        "id": "sn-k4b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ichi\" mean?",
+        "questionFr": "Que veut dire « Ichi » ?",
+        "correctAnswer": "This",
+        "options": [
+          "Whose is it?",
+          "That",
+          "This",
+          "It is mine"
+        ],
+        "correctAnswerFr": "Ceci",
+        "optionsFr": [
+          "C'est à qui ?",
+          "Cela",
+          "Ceci",
+          "C'est à moi"
+        ],
+        "explain": "\"Ichi\" = This.",
+        "explainFr": "« Ichi » = Ceci."
+      },
+      {
+        "id": "sn-k4b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Icho\" mean?",
+        "questionFr": "Que veut dire « Icho » ?",
+        "correctAnswer": "That",
+        "options": [
+          "This",
+          "That",
+          "My bag",
+          "It is yours"
+        ],
+        "correctAnswerFr": "Cela",
+        "optionsFr": [
+          "Ceci",
+          "Cela",
+          "Mon sac",
+          "C'est à toi"
+        ],
+        "explain": "\"Icho\" = That.",
+        "explainFr": "« Icho » = Cela."
+      },
+      {
+        "id": "sn-k4b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bhegi rangu\" mean?",
+        "questionFr": "Que veut dire « Bhegi rangu » ?",
+        "correctAnswer": "My bag",
+        "options": [
+          "This",
+          "It is yours",
+          "It is mine",
+          "My bag"
+        ],
+        "correctAnswerFr": "Mon sac",
+        "optionsFr": [
+          "Ceci",
+          "C'est à toi",
+          "C'est à moi",
+          "Mon sac"
+        ],
+        "explain": "\"Bhegi rangu\" = My bag.",
+        "explainFr": "« Bhegi rangu » = Mon sac."
+      },
+      {
+        "id": "sn-k4b4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Kapu iyi ndeyangu. Ndipe.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Kapu iyi ndeyangu. Ndipe. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kapu iyi\" = this cup (the red one he points at).",
+        "explainFr": "« Kapu iyi » = cette tasse (la rouge).",
+        "act": {
+          "scene": "shop",
+          "line": "Kapu iyi ndeyangu. Ndipe.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k4b4-q10",
+        "type": "type-answer",
+        "question": "Type \"Whose is it?\" in Shona",
+        "questionFr": "Écris « C'est à qui ? » en shona",
+        "correctAnswer": "Ndezvani",
+        "explain": "\"Ndezvani?\" = Whose is it?",
+        "explainFr": "« Ndezvani? » = C'est à qui ?"
+      },
+      {
+        "id": "sn-k4b4-q11",
+        "type": "type-answer",
+        "question": "Type \"It is mine\" in Shona",
+        "questionFr": "Écris « C'est à moi » en shona",
+        "correctAnswer": "Ndezvangu",
+        "explain": "\"Ndezvangu\" = It is mine.",
+        "explainFr": "« Ndezvangu » = C'est à moi."
+      },
+      {
+        "id": "sn-k4b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose is it?\" in Shona?",
+        "questionFr": "Comment dit-on « C'est à qui ? » en shona ?",
+        "correctAnswer": "Ndezvani?",
+        "options": [
+          "Bhegi rangu",
+          "Ndezvani?",
+          "Icho",
+          "Ndezvangu"
+        ],
+        "explain": "\"Ndezvani?\" = Whose is it?",
+        "explainFr": "« Ndezvani? » = C'est à qui ?"
+      },
+      {
+        "id": "sn-k4b4-q13",
+        "type": "multiple-choice",
+        "question": "\"Chingwa ichi ndechako.\" Whose bread?",
+        "questionFr": "« Chingwa ichi ndechako. » À qui est le pain ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "Mine",
+          "Nobody's",
+          "Sekuru's"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "À moi",
+          "À personne",
+          "À Sekuru"
+        ]
+      },
+      {
+        "id": "sn-k4b4-q14",
+        "type": "type-answer",
+        "question": "Type \"It is yours\" in Shona",
+        "questionFr": "Écris « C'est à toi » en shona",
+        "correctAnswer": "Ndezvako",
+        "explain": "\"Ndezvako\" = It is yours.",
+        "explainFr": "« Ndezvako » = C'est à toi."
+      },
+      {
+        "id": "sn-k4b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"That\" in Shona?",
+        "questionFr": "Comment dit-on « Cela » en shona ?",
+        "correctAnswer": "Icho",
+        "options": [
+          "Ndezvani?",
+          "Icho",
+          "Bhegi rangu",
+          "Ichi"
+        ],
+        "explain": "\"Icho\" = That.",
+        "explainFr": "« Icho » = Cela."
+      },
+      {
+        "id": "sn-k4b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is yours\" in Shona?",
+        "questionFr": "Comment dit-on « C'est à toi » en shona ?",
+        "correctAnswer": "Ndezvako",
+        "options": [
+          "Ndezvangu",
+          "Ndezvako",
+          "Bhegi rangu",
+          "Ichi"
+        ],
+        "explain": "\"Ndezvako\" = It is yours.",
+        "explainFr": "« Ndezvako » = C'est à toi."
+      },
+      {
+        "id": "sn-k4b4-q17",
+        "type": "type-answer",
+        "question": "Say \"it is mine\".",
+        "questionFr": "Dis « c'est à moi ».",
+        "correctAnswer": "Ndezvangu"
+      },
+      {
+        "id": "sn-k4b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"This\" in Shona?",
+        "questionFr": "Comment dit-on « Ceci » en shona ?",
+        "correctAnswer": "Ichi",
+        "options": [
+          "Icho",
+          "Ichi",
+          "Bhegi rangu",
+          "Ndezvani?"
+        ],
+        "explain": "\"Ichi\" = This.",
+        "explainFr": "« Ichi » = Ceci."
+      },
+      {
+        "id": "sn-k4b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is mine\" in Shona?",
+        "questionFr": "Comment dit-on « C'est à moi » en shona ?",
+        "correctAnswer": "Ndezvangu",
+        "options": [
+          "Bhegi rangu",
+          "Ichi",
+          "Ndezvangu",
+          "Ndezvani?"
+        ],
+        "explain": "\"Ndezvangu\" = It is mine.",
+        "explainFr": "« Ndezvangu » = C'est à moi."
+      },
+      {
+        "id": "sn-k4b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"My bag\" in Shona?",
+        "questionFr": "Comment dit-on « Mon sac » en shona ?",
+        "correctAnswer": "Bhegi rangu",
+        "options": [
+          "Icho",
+          "Bhegi rangu",
+          "Ndezvangu",
+          "Ichi"
+        ],
+        "explain": "\"Bhegi rangu\" = My bag.",
+        "explainFr": "« Bhegi rangu » = Mon sac."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4b-5",
+    "stageId": "shona-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the wants chest",
+    "titleFr": "Révision : le coffre des envies",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4b5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Ndinoda mazai akawanda!\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Ndinoda mazai akawanda! »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Akawanda\" = a lot (it agrees with mazai).",
+        "explainFr": "« Akawanda » = beaucoup (s'accorde avec mazai).",
+        "act": {
+          "scene": "shop",
+          "line": "Ndinoda mazai akawanda!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k4b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Hazvipo\" mean?",
+        "questionFr": "Que veut dire « Hazvipo » ?",
+        "correctAnswer": "There is none",
+        "options": [
+          "Come back",
+          "There is none",
+          "It is finished",
+          "There is some"
+        ],
+        "correctAnswerFr": "Il n'y en a pas",
+        "optionsFr": [
+          "Reviens",
+          "Il n'y en a pas",
+          "C'est fini",
+          "Il y en a"
+        ],
+        "explain": "\"Hazvipo\" = There is none.",
+        "explainFr": "« Hazvipo » = Il n'y en a pas."
+      },
+      {
+        "id": "sn-k4b5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"He, she sells\" in Shona?",
+        "questionFr": "Comment dit-on « Il, elle vend » en shona ?",
+        "correctAnswer": "Anotengesa",
+        "options": [
+          "Anotengesa",
+          "Kutengesa",
+          "Ndine mari",
+          "Handina mari"
+        ],
+        "explain": "\"Anotengesa\" = He, she sells.",
+        "explainFr": "« Anotengesa » = Il, elle vend."
+      },
+      {
+        "id": "sn-k4b5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Shona?",
+        "questionFr": "Comment dit-on « Demain » en shona ?",
+        "correctAnswer": "Mangwana",
+        "options": [
+          "Dzoka",
+          "Zviripo",
+          "Mangwana",
+          "Hazvipo"
+        ],
+        "explain": "\"Mangwana\" = tomorrow; \"mangwanani\" = morning.",
+        "explainFr": "« Mangwana » = demain ; « mangwanani » = le matin."
+      },
+      {
+        "id": "sn-k4b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Handina mari\" mean?",
+        "questionFr": "Que veut dire « Handina mari » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "I have money",
+          "He, she sells",
+          "To sell",
+          "I don't have money"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "J'ai de l'argent",
+          "Il, elle vend",
+          "Vendre",
+          "Je n'ai pas d'argent"
+        ],
+        "explain": "\"Handina mari\" = I don't have money.",
+        "explainFr": "« Handina mari » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "sn-k4b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zvimwe\" mean?",
+        "questionFr": "Que veut dire « Zvimwe » ?",
+        "correctAnswer": "Some",
+        "options": [
+          "What do you want?",
+          "Some",
+          "A little",
+          "I want, I like"
+        ],
+        "correctAnswerFr": "Un peu, certains",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Un peu, certains",
+          "Un peu",
+          "Je veux, j'aime"
+        ],
+        "explain": "\"Zvimwe\" = Some.",
+        "explainFr": "« Zvimwe » = Un peu, certains."
+      },
+      {
+        "id": "sn-k4b5-q7",
+        "type": "type-answer",
+        "question": "Type \"Whose is it?\" in Shona",
+        "questionFr": "Écris « C'est à qui ? » en shona",
+        "correctAnswer": "Ndezvani",
+        "explain": "\"Ndezvani?\" = Whose is it?",
+        "explainFr": "« Ndezvani? » = C'est à qui ?"
+      },
+      {
+        "id": "sn-k4b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is yours\" in Shona?",
+        "questionFr": "Comment dit-on « C'est à toi » en shona ?",
+        "correctAnswer": "Ndezvako",
+        "options": [
+          "Ndezvangu",
+          "Ndezvako",
+          "Bhegi rangu",
+          "Ichi"
+        ],
+        "explain": "\"Ndezvako\" = It is yours.",
+        "explainFr": "« Ndezvako » = C'est à toi."
+      },
+      {
+        "id": "sn-k4b5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is mine\" in Shona?",
+        "questionFr": "Comment dit-on « C'est à moi » en shona ?",
+        "correctAnswer": "Ndezvangu",
+        "options": [
+          "Bhegi rangu",
+          "Ichi",
+          "Ndezvangu",
+          "Ndezvani?"
+        ],
+        "explain": "\"Ndezvangu\" = It is mine.",
+        "explainFr": "« Ndezvangu » = C'est à moi."
+      },
+      {
+        "id": "sn-k4b5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"To buy\" in Shona?",
+        "questionFr": "Comment dit-on « Acheter » en shona ?",
+        "correctAnswer": "Kutenga",
+        "options": [
+          "Kutenga",
+          "Kutengesa",
+          "Anotengesa",
+          "Ndine mari"
+        ],
+        "explain": "\"Kutenga\" = To buy.",
+        "explainFr": "« Kutenga » = Acheter."
+      },
+      {
+        "id": "sn-k4b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Shona?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en shona ?",
+        "correctAnswer": "Handidi",
+        "options": [
+          "Shoma",
+          "Handidi",
+          "Unoda chii?",
+          "Zvakawanda"
+        ],
+        "explain": "\"Ndinoda\" = I want; \"handidi\" = I do not want (ha- at the start again).",
+        "explainFr": "« Ndinoda » = je veux ; « handidi » = je ne veux pas (encore ha- au début)."
+      },
+      {
+        "id": "sn-k4b5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Kapu iyi ndeyangu. Ndipe.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Kapu iyi ndeyangu. Ndipe. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kapu iyi\" = this cup (the red one he points at).",
+        "explainFr": "« Kapu iyi » = cette tasse (la rouge).",
+        "act": {
+          "scene": "shop",
+          "line": "Kapu iyi ndeyangu. Ndipe.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k4b5-q13",
+        "type": "type-answer",
+        "question": "Type \"I want, I like\" in Shona",
+        "questionFr": "Écris « Je veux, j'aime » en shona",
+        "correctAnswer": "Ndinoda",
+        "explain": "\"Ndinoda\" = I want, I like.",
+        "explainFr": "« Ndinoda » = Je veux, j'aime."
+      },
+      {
+        "id": "sn-k4b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Anotengesa\" mean?",
+        "questionFr": "Que veut dire « Anotengesa » ?",
+        "correctAnswer": "He, she sells",
+        "options": [
+          "He, she sells",
+          "To sell",
+          "I have money",
+          "I don't have money"
+        ],
+        "correctAnswerFr": "Il, elle vend",
+        "optionsFr": [
+          "Il, elle vend",
+          "Vendre",
+          "J'ai de l'argent",
+          "Je n'ai pas d'argent"
+        ],
+        "explain": "\"Anotengesa\" = He, she sells.",
+        "explainFr": "« Anotengesa » = Il, elle vend."
+      },
+      {
+        "id": "sn-k4b5-q15",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "Ndinoda mupunga"
+      },
+      {
+        "id": "sn-k4b5-q16",
+        "type": "multiple-choice",
+        "question": "Rufaro brought things for the shop and says: \"Une mari here? Bhadhara madhora makumi maviri.\" Pay with $10 notes.",
+        "questionFr": "Rufaro a livré la boutique et dit : « Une mari here? Bhadhara madhora makumi maviri. » Paie avec des billets de 10 $.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Une mari here?\" = do you have money?",
+        "explainFr": "« Une mari here ? » = as-tu de l'argent ?",
+        "act": {
+          "scene": "shop",
+          "line": "Une mari here? Bhadhara madhora makumi maviri.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k4b5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Sipo iripo here? Ndipe imwe.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Sipo iripo here? Ndipe imwe. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "There is soap: give her one (\"imwe\" = one).",
+        "explainFr": "Il y a du savon : donne-lui en un (« imwe » = un).",
+        "act": {
+          "scene": "shop",
+          "line": "Sipo iripo here? Ndipe imwe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4b5-q18",
+        "type": "type-answer",
+        "question": "Say \"it is mine\".",
+        "questionFr": "Dis « c'est à moi ».",
+        "correctAnswer": "Ndezvangu"
+      },
+      {
+        "id": "sn-k4b5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Zviripo\" mean?",
+        "questionFr": "Que veut dire « Zviripo » ?",
+        "correctAnswer": "There is some",
+        "options": [
+          "There is none",
+          "There is some",
+          "It is finished",
+          "Come back tomorrow"
+        ],
+        "correctAnswerFr": "Il y en a",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "Il y en a",
+          "C'est fini",
+          "Reviens demain"
+        ],
+        "explain": "\"Zviripo\" = There is some.",
+        "explainFr": "« Zviripo » = Il y en a."
+      },
+      {
+        "id": "sn-k4b5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back\" in Shona?",
+        "questionFr": "Comment dit-on « Reviens » en shona ?",
+        "correctAnswer": "Dzoka",
+        "options": [
+          "Dzoka",
+          "Mangwana",
+          "Dzoka mangwana",
+          "Zviripo"
+        ],
+        "explain": "\"Dzoka\" = Come back.",
+        "explainFr": "« Dzoka » = Reviens."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4b-6",
+    "stageId": "shona-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A busy afternoon at the shop",
+    "titleFr": "Un après-midi chargé à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4b6-q1",
+        "type": "multiple-choice",
+        "question": "A child comes in: \"Ndinoda chingwa, asi handina mari.\" What does it mean?",
+        "questionFr": "Un enfant entre : « Ndinoda chingwa, asi handina mari. » Que veut-il dire ?",
+        "correctAnswer": "I want bread, but I have no money",
+        "options": [
+          "I want bread, but I have no money",
+          "I have bread and money",
+          "I sell bread",
+          "I do not want bread"
+        ],
+        "correctAnswerFr": "Je veux du pain, mais je n'ai pas d'argent",
+        "optionsFr": [
+          "Je veux du pain, mais je n'ai pas d'argent",
+          "J'ai du pain et de l'argent",
+          "Je vends du pain",
+          "Je ne veux pas de pain"
+        ],
+        "explain": "\"Asi\" = but.",
+        "explainFr": "« Asi » = mais."
+      },
+      {
+        "id": "sn-k4b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en shona ?",
+        "correctAnswer": "Ndine mari",
+        "options": [
+          "Ndine mari",
+          "Kutengesa",
+          "Kutenga",
+          "Handina mari"
+        ],
+        "explain": "\"Ndine mari\" = I have money.",
+        "explainFr": "« Ndine mari » = J'ai de l'argent."
+      },
+      {
+        "id": "sn-k4b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dzoka mangwana\" mean?",
+        "questionFr": "Que veut dire « Dzoka mangwana » ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "It is finished",
+          "Come back",
+          "Come back tomorrow",
+          "There is some"
+        ],
+        "correctAnswerFr": "Reviens demain",
+        "optionsFr": [
+          "C'est fini",
+          "Reviens",
+          "Reviens demain",
+          "Il y en a"
+        ],
+        "explain": "\"Dzoka mangwana\" = Come back tomorrow.",
+        "explainFr": "« Dzoka mangwana » = Reviens demain."
+      },
+      {
+        "id": "sn-k4b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Tora chingwa ichi, chipo.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Tora chingwa ichi, chipo. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Mai Moyo gives it as a gift (\"chipo\"): hand him the bread.",
+        "explainFr": "Mai Moyo l'offre (« chipo ») : donne-lui le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Tora chingwa ichi, chipo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back tomorrow\" in Shona?",
+        "questionFr": "Comment dit-on « Reviens demain » en shona ?",
+        "correctAnswer": "Dzoka mangwana",
+        "options": [
+          "Dzoka mangwana",
+          "Zviripo",
+          "Dzoka",
+          "Zvapera"
+        ],
+        "explain": "\"Dzoka mangwana\" = Come back tomorrow.",
+        "explainFr": "« Dzoka mangwana » = Reviens demain."
+      },
+      {
+        "id": "sn-k4b6-q6",
+        "type": "multiple-choice",
+        "question": "You are offered very hot chilli relish, but you do not want it. What do you say?",
+        "questionFr": "On te propose une sauce très pimentée, mais tu n'en veux pas. Que dis-tu ?",
+        "correctAnswer": "Kwete, handidi, tatenda",
+        "options": [
+          "Kwete, handidi, tatenda",
+          "Hongu, ndinoda",
+          "Ndipe zvimwe",
+          "Ndine urombo"
+        ],
+        "explain": "\"Handidi\" = I don't want; add \"tatenda\" to be kind.",
+        "explainFr": "« Handidi » = je ne veux pas ; ajoute « tatenda » pour être gentil."
+      },
+      {
+        "id": "sn-k4b6-q7",
+        "type": "multiple-choice",
+        "question": "Sekuru asks for sugar. It is sold out. What do you say?",
+        "questionFr": "Sekuru demande du sucre. Il n'y en a plus. Que dis-tu ?",
+        "correctAnswer": "Shuga yapera, Sekuru",
+        "options": [
+          "Shuga yapera, Sekuru",
+          "Shuga iripo, Sekuru",
+          "Ndinoda shuga, Sekuru",
+          "Ndezvangu, Sekuru"
+        ]
+      },
+      {
+        "id": "sn-k4b6-q8",
+        "type": "type-answer",
+        "question": "Type \"I have money\" in Shona",
+        "questionFr": "Écris « J'ai de l'argent » en shona",
+        "correctAnswer": "Ndine mari",
+        "explain": "\"Ndine mari\" = I have money.",
+        "explainFr": "« Ndine mari » = J'ai de l'argent."
+      },
+      {
+        "id": "sn-k4b6-q9",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Shona",
+        "questionFr": "Écris « Que veux-tu ? » en shona",
+        "correctAnswer": "Unoda chii",
+        "explain": "\"Unoda chii?\" = What do you want?",
+        "explainFr": "« Unoda chii? » = Que veux-tu ?"
+      },
+      {
+        "id": "sn-k4b6-q10",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba brought things for the shop and says: \"Une mari here? Madhora makumi mana.\" Pay with $10 notes.",
+        "questionFr": "Sekuru Shumba a livré la boutique et dit : « Une mari here? Madhora makumi mana. » Paie avec des billets de 10 $.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty dollars.",
+        "explainFr": "Quarante dollars.",
+        "act": {
+          "scene": "shop",
+          "line": "Une mari here? Madhora makumi mana.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k4b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"This\" in Shona?",
+        "questionFr": "Comment dit-on « Ceci » en shona ?",
+        "correctAnswer": "Ichi",
+        "options": [
+          "Icho",
+          "Ichi",
+          "Bhegi rangu",
+          "Ndezvani?"
+        ],
+        "explain": "\"Ichi\" = This.",
+        "explainFr": "« Ichi » = Ceci."
+      },
+      {
+        "id": "sn-k4b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Unoda chii?\" mean?",
+        "questionFr": "Que veut dire « Unoda chii? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "Some",
+          "What do you want?",
+          "I want, I like",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Un peu, certains",
+          "Que veux-tu ?",
+          "Je veux, j'aime",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Unoda chii?\" = What do you want?",
+        "explainFr": "« Unoda chii? » = Que veux-tu ?"
+      },
+      {
+        "id": "sn-k4b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa sipo pasi pechigaro.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa sipo pasi pechigaro. »",
+        "correctAnswer": "Put the soap under the bench",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sous le banc",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sous le banc"
+        ],
+        "explain": "Soap under the bench.",
+        "explainFr": "Le savon sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa sipo pasi pechigaro.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k4b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Anotengesa\" mean?",
+        "questionFr": "Que veut dire « Anotengesa » ?",
+        "correctAnswer": "He, she sells",
+        "options": [
+          "He, she sells",
+          "To sell",
+          "I have money",
+          "I don't have money"
+        ],
+        "correctAnswerFr": "Il, elle vend",
+        "optionsFr": [
+          "Il, elle vend",
+          "Vendre",
+          "J'ai de l'argent",
+          "Je n'ai pas d'argent"
+        ],
+        "explain": "\"Anotengesa\" = He, she sells.",
+        "explainFr": "« Anotengesa » = Il, elle vend."
+      },
+      {
+        "id": "sn-k4b6-q15",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Shona",
+        "questionFr": "Écris « Je ne veux pas » en shona",
+        "correctAnswer": "Handidi",
+        "explain": "\"Ndinoda\" = I want; \"handidi\" = I do not want (ha- at the start again).",
+        "explainFr": "« Ndinoda » = je veux ; « handidi » = je ne veux pas (encore ha- au début)."
+      },
+      {
+        "id": "sn-k4b6-q16",
+        "type": "multiple-choice",
+        "question": "Closing time. Mai Moyo: \"Nhasi ndatengesa zvakawanda!\" How was the day?",
+        "questionFr": "La fermeture. Mai Moyo : « Nhasi ndatengesa zvakawanda ! » Comment était la journée ?",
+        "correctAnswer": "She sold a lot",
+        "options": [
+          "She sold a lot",
+          "She bought a lot",
+          "She slept a lot",
+          "She sold nothing"
+        ],
+        "correctAnswerFr": "Elle a beaucoup vendu",
+        "optionsFr": [
+          "Elle a beaucoup vendu",
+          "Elle a beaucoup acheté",
+          "Elle a beaucoup dormi",
+          "Elle n'a rien vendu"
+        ]
+      },
+      {
+        "id": "sn-k4b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"A lot, many\" in Shona?",
+        "questionFr": "Comment dit-on « Beaucoup » en shona ?",
+        "correctAnswer": "Zvakawanda",
+        "options": [
+          "Unoda chii?",
+          "Zvimwe",
+          "Zvakawanda",
+          "Shoma"
+        ],
+        "explain": "\"Zvakawanda\" = A lot, many.",
+        "explainFr": "« Zvakawanda » = Beaucoup."
+      },
+      {
+        "id": "sn-k4b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"That\" in Shona?",
+        "questionFr": "Comment dit-on « Cela » en shona ?",
+        "correctAnswer": "Icho",
+        "options": [
+          "Ndezvani?",
+          "Icho",
+          "Bhegi rangu",
+          "Ichi"
+        ],
+        "explain": "\"Icho\" = That.",
+        "explainFr": "« Icho » = Cela."
+      },
+      {
+        "id": "sn-k4b6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Handidi\" mean?",
+        "questionFr": "Que veut dire « Handidi » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "I want, I like",
+          "A lot, many",
+          "I don't want",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Je veux, j'aime",
+          "Beaucoup",
+          "Je ne veux pas",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Ndinoda\" = I want; \"handidi\" = I do not want (ha- at the start again).",
+        "explainFr": "« Ndinoda » = je veux ; « handidi » = je ne veux pas (encore ha- au début)."
+      },
+      {
+        "id": "sn-k4b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Some\" in Shona?",
+        "questionFr": "Comment dit-on « Un peu, certains » en shona ?",
+        "correctAnswer": "Zvimwe",
+        "options": [
+          "Zvimwe",
+          "Zvakawanda",
+          "Shoma",
+          "Ndinoda"
+        ],
+        "explain": "\"Zvimwe\" = Some.",
+        "explainFr": "« Zvimwe » = Un peu, certains."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4b-7",
+    "stageId": "shona-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The trader test",
+    "titleFr": "L'épreuve du commerçant",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4b7-q1",
+        "type": "multiple-choice",
+        "question": "The trader test. A customer: \"Mupunga uripo here?\" There is none. Best answer?",
+        "questionFr": "L'épreuve du commerçant. Un client : « Mupunga uripo here ? » Il n'y en a pas. Meilleure réponse ?",
+        "correctAnswer": "Kwete, hazvipo. Dzoka mangwana",
+        "options": [
+          "Kwete, hazvipo. Dzoka mangwana",
+          "Hongu, uripo",
+          "Ndinoda mupunga",
+          "Ndezvangu"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mupunga uripo here?"
+        }
+      },
+      {
+        "id": "sn-k4b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"That\" in Shona?",
+        "questionFr": "Comment dit-on « Cela » en shona ?",
+        "correctAnswer": "Icho",
+        "options": [
+          "Ndezvani?",
+          "Icho",
+          "Bhegi rangu",
+          "Ichi"
+        ],
+        "explain": "\"Icho\" = That.",
+        "explainFr": "« Icho » = Cela."
+      },
+      {
+        "id": "sn-k4b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndiri kutenga\" mean?",
+        "questionFr": "Que veut dire « Ndiri kutenga » ?",
+        "correctAnswer": "I am buying",
+        "options": [
+          "To buy",
+          "He, she sells",
+          "I don't have money",
+          "I am buying"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "Acheter",
+          "Il, elle vend",
+          "Je n'ai pas d'argent",
+          "J'achète"
+        ],
+        "explain": "\"Ndiri kutenga\" = I am buying.",
+        "explainFr": "« Ndiri kutenga » = J'achète."
+      },
+      {
+        "id": "sn-k4b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Handidi\" mean?",
+        "questionFr": "Que veut dire « Handidi » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "I want, I like",
+          "A lot, many",
+          "I don't want",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Je veux, j'aime",
+          "Beaucoup",
+          "Je ne veux pas",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Ndinoda\" = I want; \"handidi\" = I do not want (ha- at the start again).",
+        "explainFr": "« Ndinoda » = je veux ; « handidi » = je ne veux pas (encore ha- au début)."
+      },
+      {
+        "id": "sn-k4b7-m4",
+        "type": "type-answer",
+        "question": "Type \"I don't have money\" in Shona",
+        "questionFr": "Écris « Je n'ai pas d'argent » en shona",
+        "correctAnswer": "Handina mari",
+        "explain": "\"Handina mari\" = I don't have money.",
+        "explainFr": "« Handina mari » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "sn-k4b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Shoma\" mean?",
+        "questionFr": "Que veut dire « Shoma » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "I want, I like",
+          "I don't want",
+          "Some",
+          "A little"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Je veux, j'aime",
+          "Je ne veux pas",
+          "Un peu, certains",
+          "Un peu"
+        ],
+        "explain": "\"Shoma\" = A little.",
+        "explainFr": "« Shoma » = Un peu."
+      },
+      {
+        "id": "sn-k4b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndezvangu\" mean?",
+        "questionFr": "Que veut dire « Ndezvangu » ?",
+        "correctAnswer": "It is mine",
+        "options": [
+          "It is yours",
+          "This",
+          "It is mine",
+          "Whose is it?"
+        ],
+        "correctAnswerFr": "C'est à moi",
+        "optionsFr": [
+          "C'est à toi",
+          "Ceci",
+          "C'est à moi",
+          "C'est à qui ?"
+        ],
+        "explain": "\"Ndezvangu\" = It is mine.",
+        "explainFr": "« Ndezvangu » = C'est à moi."
+      },
+      {
+        "id": "sn-k4b7-m7",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "Ndinoda mupunga"
+      },
+      {
+        "id": "sn-k4b7-m8",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Tora chingwa ichi, chipo.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Tora chingwa ichi, chipo. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Mai Moyo gives it as a gift (\"chipo\"): hand him the bread.",
+        "explainFr": "Mai Moyo l'offre (« chipo ») : donne-lui le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Tora chingwa ichi, chipo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose is it?\" in Shona?",
+        "questionFr": "Comment dit-on « C'est à qui ? » en shona ?",
+        "correctAnswer": "Ndezvani?",
+        "options": [
+          "Bhegi rangu",
+          "Ndezvani?",
+          "Icho",
+          "Ndezvangu"
+        ],
+        "explain": "\"Ndezvani?\" = Whose is it?",
+        "explainFr": "« Ndezvani? » = C'est à qui ?"
+      },
+      {
+        "id": "sn-k4b7-m10",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Shona",
+        "questionFr": "Écris « Que veux-tu ? » en shona",
+        "correctAnswer": "Unoda chii",
+        "explain": "\"Unoda chii?\" = What do you want?",
+        "explainFr": "« Unoda chii? » = Que veux-tu ?"
+      },
+      {
+        "id": "sn-k4b7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Dzoka mangwana\" mean?",
+        "questionFr": "Que veut dire « Dzoka mangwana » ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "It is finished",
+          "Come back",
+          "Come back tomorrow",
+          "There is some"
+        ],
+        "correctAnswerFr": "Reviens demain",
+        "optionsFr": [
+          "C'est fini",
+          "Reviens",
+          "Reviens demain",
+          "Il y en a"
+        ],
+        "explain": "\"Dzoka mangwana\" = Come back tomorrow.",
+        "explainFr": "« Dzoka mangwana » = Reviens demain."
+      },
+      {
+        "id": "sn-k4b7-m12",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa sipo pasi pechigaro.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa sipo pasi pechigaro. »",
+        "correctAnswer": "Put the soap under the bench",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sous le banc",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sous le banc"
+        ],
+        "explain": "Soap under the bench.",
+        "explainFr": "Le savon sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Isa sipo pasi pechigaro.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k4b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Handina mari\" mean?",
+        "questionFr": "Que veut dire « Handina mari » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "I have money",
+          "He, she sells",
+          "To sell",
+          "I don't have money"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "J'ai de l'argent",
+          "Il, elle vend",
+          "Vendre",
+          "Je n'ai pas d'argent"
+        ],
+        "explain": "\"Handina mari\" = I don't have money.",
+        "explainFr": "« Handina mari » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "sn-k4b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Dzoka\" mean?",
+        "questionFr": "Que veut dire « Dzoka » ?",
+        "correctAnswer": "Come back",
+        "options": [
+          "Tomorrow",
+          "Come back tomorrow",
+          "There is none",
+          "Come back"
+        ],
+        "correctAnswerFr": "Reviens",
+        "optionsFr": [
+          "Demain",
+          "Reviens demain",
+          "Il n'y en a pas",
+          "Reviens"
+        ],
+        "explain": "\"Dzoka\" = Come back.",
+        "explainFr": "« Dzoka » = Reviens."
+      },
+      {
+        "id": "sn-k4b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Shona?",
+        "questionFr": "Comment dit-on « Demain » en shona ?",
+        "correctAnswer": "Mangwana",
+        "options": [
+          "Dzoka",
+          "Zviripo",
+          "Mangwana",
+          "Hazvipo"
+        ],
+        "explain": "\"Mangwana\" = tomorrow; \"mangwanani\" = morning.",
+        "explainFr": "« Mangwana » = demain ; « mangwanani » = le matin."
+      },
+      {
+        "id": "sn-k4b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Ndezvako\" mean?",
+        "questionFr": "Que veut dire « Ndezvako » ?",
+        "correctAnswer": "It is yours",
+        "options": [
+          "That",
+          "This",
+          "It is yours",
+          "Whose is it?"
+        ],
+        "correctAnswerFr": "C'est à toi",
+        "optionsFr": [
+          "Cela",
+          "Ceci",
+          "C'est à toi",
+          "C'est à qui ?"
+        ],
+        "explain": "\"Ndezvako\" = It is yours.",
+        "explainFr": "« Ndezvako » = C'est à toi."
+      },
+      {
+        "id": "sn-k4b7-m17",
+        "type": "multiple-choice",
+        "question": "Which word means \"to sell\"?",
+        "questionFr": "Quel mot veut dire « vendre » ?",
+        "correctAnswer": "Kutengesa",
+        "options": [
+          "Kutengesa",
+          "Kutenga",
+          "Kubhadhara",
+          "Kuisa"
+        ]
+      },
+      {
+        "id": "sn-k4b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Zvapera\" mean?",
+        "questionFr": "Que veut dire « Zvapera » ?",
+        "correctAnswer": "It is finished",
+        "options": [
+          "Tomorrow",
+          "Come back tomorrow",
+          "It is finished",
+          "There is some"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "Demain",
+          "Reviens demain",
+          "C'est fini",
+          "Il y en a"
+        ],
+        "explain": "\"Zvapera\" = It is finished.",
+        "explainFr": "« Zvapera » = C'est fini."
+      },
+      {
+        "id": "sn-k4b7-q20",
+        "type": "multiple-choice",
+        "question": "Mai Moyo: \"Unoziva kutengesa!\" What does she say?",
+        "questionFr": "Mai Moyo : « Unoziva kutengesa ! » Que dit-elle ?",
+        "correctAnswer": "You know how to sell!",
+        "options": [
+          "You know how to sell!",
+          "You are late!",
+          "Go home!",
+          "Buy bread!"
+        ],
+        "correctAnswerFr": "Tu sais vendre !",
+        "optionsFr": [
+          "Tu sais vendre !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète du pain !"
+        ],
+        "explain": "\"Unoziva\" = you know, \"kutengesa\" = to sell.",
+        "explainFr": "« Unoziva » = tu sais, « kutengesa » = vendre.",
+        "talk": {
+          "who": "ada",
+          "line": "Unoziva kutengesa!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k4c-1",
+    "stageId": "shona-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Huru, diki: big and small",
+    "titleFr": "Huru, diki : grand et petit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4c1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndipe zambia huru.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndipe zambia huru. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Zambia huru\" = the big wrap cloth.",
+        "explainFr": "« Zambia huru » = le grand pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipe zambia huru.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Huru\" mean?",
+        "questionFr": "Que veut dire « Huru » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Big",
+          "Hat, cap",
+          "Wrap cloth",
+          "Shirt"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Grand",
+          "Chapeau, bonnet",
+          "Pagne",
+          "Chemise"
+        ],
+        "explain": "\"Huru\" = big; it changes with the thing: zambia huru, bhegi guru.",
+        "explainFr": "« Huru » = grand ; il change avec la chose : zambia huru, bhegi guru."
+      },
+      {
+        "id": "sn-k4c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Diki\" mean?",
+        "questionFr": "Que veut dire « Diki » ?",
+        "correctAnswer": "Small",
+        "options": [
+          "Big",
+          "Cloth",
+          "Shirt",
+          "Small"
+        ],
+        "correctAnswerFr": "Petit",
+        "optionsFr": [
+          "Grand",
+          "Tissu",
+          "Chemise",
+          "Petit"
+        ],
+        "explain": "\"Diki\" = Small.",
+        "explainFr": "« Diki » = Petit."
+      },
+      {
+        "id": "sn-k4c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Jira\" mean?",
+        "questionFr": "Que veut dire « Jira » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Hat, cap",
+          "Small",
+          "Wrap cloth",
+          "Cloth"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Petit",
+          "Pagne",
+          "Tissu"
+        ],
+        "explain": "\"Jira\" = Cloth.",
+        "explainFr": "« Jira » = Tissu."
+      },
+      {
+        "id": "sn-k4c1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndinoda ngowani diki.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndinoda ngowani diki. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Ngowani diki\" = the small cap.",
+        "explainFr": "« Ngowani diki » = le petit bonnet.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndinoda ngowani diki.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k4c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zambia\" mean?",
+        "questionFr": "Que veut dire « Zambia » ?",
+        "correctAnswer": "Wrap cloth",
+        "options": [
+          "Big",
+          "Cloth",
+          "Wrap cloth",
+          "Small"
+        ],
+        "correctAnswerFr": "Pagne",
+        "optionsFr": [
+          "Grand",
+          "Tissu",
+          "Pagne",
+          "Petit"
+        ],
+        "explain": "\"Zambia\" = the bright printed wrap women tie over a skirt or carry a baby in.",
+        "explainFr": "« Zambia » = le pagne imprimé que les femmes nouent ou utilisent pour porter un bébé."
+      },
+      {
+        "id": "sn-k4c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Hembe\" mean?",
+        "questionFr": "Que veut dire « Hembe » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "Big",
+          "Shirt",
+          "Cloth",
+          "Hat, cap"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Grand",
+          "Chemise",
+          "Tissu",
+          "Chapeau, bonnet"
+        ],
+        "explain": "\"Hembe\" = Shirt.",
+        "explainFr": "« Hembe » = Chemise."
+      },
+      {
+        "id": "sn-k4c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ngowani\" mean?",
+        "questionFr": "Que veut dire « Ngowani » ?",
+        "correctAnswer": "Hat, cap",
+        "options": [
+          "Hat, cap",
+          "Wrap cloth",
+          "Cloth",
+          "Small"
+        ],
+        "correctAnswerFr": "Chapeau, bonnet",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Pagne",
+          "Tissu",
+          "Petit"
+        ],
+        "explain": "\"Ngowani\" = Hat, cap.",
+        "explainFr": "« Ngowani » = Chapeau, bonnet."
+      },
+      {
+        "id": "sn-k4c1-q9",
+        "type": "multiple-choice",
+        "question": "Which cloth do women wrap and carry babies in?",
+        "questionFr": "Quel tissu les femmes nouent-elles pour porter les bébés ?",
+        "correctAnswer": "Zambia",
+        "options": [
+          "Zambia",
+          "Sipo",
+          "Chingwa",
+          "Kapu"
+        ]
+      },
+      {
+        "id": "sn-k4c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Big\" in Shona",
+        "questionFr": "Écris « Grand » en shona",
+        "correctAnswer": "Huru",
+        "explain": "\"Huru\" = big; it changes with the thing: zambia huru, bhegi guru.",
+        "explainFr": "« Huru » = grand ; il change avec la chose : zambia huru, bhegi guru."
+      },
+      {
+        "id": "sn-k4c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth\" in Shona?",
+        "questionFr": "Comment dit-on « Tissu » en shona ?",
+        "correctAnswer": "Jira",
+        "options": [
+          "Huru",
+          "Zambia",
+          "Hembe",
+          "Jira"
+        ],
+        "explain": "\"Jira\" = Cloth.",
+        "explainFr": "« Jira » = Tissu."
+      },
+      {
+        "id": "sn-k4c1-q12",
+        "type": "type-answer",
+        "question": "Type \"Cloth\" in Shona",
+        "questionFr": "Écris « Tissu » en shona",
+        "correctAnswer": "Jira",
+        "explain": "\"Jira\" = Cloth.",
+        "explainFr": "« Jira » = Tissu."
+      },
+      {
+        "id": "sn-k4c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Ndipe hembe.\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Ndipe hembe. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Hembe\" = shirt.",
+        "explainFr": "« Hembe » = chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipe hembe.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k4c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small\" in Shona?",
+        "questionFr": "Comment dit-on « Petit » en shona ?",
+        "correctAnswer": "Diki",
+        "options": [
+          "Diki",
+          "Huru",
+          "Hembe",
+          "Ngowani"
+        ],
+        "explain": "\"Diki\" = Small.",
+        "explainFr": "« Diki » = Petit."
+      },
+      {
+        "id": "sn-k4c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Shona?",
+        "questionFr": "Comment dit-on « Chemise » en shona ?",
+        "correctAnswer": "Hembe",
+        "options": [
+          "Zambia",
+          "Diki",
+          "Ngowani",
+          "Hembe"
+        ],
+        "explain": "\"Hembe\" = Shirt.",
+        "explainFr": "« Hembe » = Chemise."
+      },
+      {
+        "id": "sn-k4c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wrap cloth\" in Shona?",
+        "questionFr": "Comment dit-on « Pagne » en shona ?",
+        "correctAnswer": "Zambia",
+        "options": [
+          "Zambia",
+          "Jira",
+          "Ngowani",
+          "Diki"
+        ],
+        "explain": "\"Zambia\" = the bright printed wrap women tie over a skirt or carry a baby in.",
+        "explainFr": "« Zambia » = le pagne imprimé que les femmes nouent ou utilisent pour porter un bébé."
+      },
+      {
+        "id": "sn-k4c1-q17",
+        "type": "multiple-choice",
+        "question": "An elephant is ... ?",
+        "questionFr": "Un éléphant est ... ?",
+        "correctAnswer": "Huru",
+        "options": [
+          "Huru",
+          "Diki",
+          "Chena",
+          "Zvapera"
+        ]
+      },
+      {
+        "id": "sn-k4c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big\" in Shona?",
+        "questionFr": "Comment dit-on « Grand » en shona ?",
+        "correctAnswer": "Huru",
+        "options": [
+          "Hembe",
+          "Jira",
+          "Ngowani",
+          "Huru"
+        ],
+        "explain": "\"Huru\" = big; it changes with the thing: zambia huru, bhegi guru.",
+        "explainFr": "« Huru » = grand ; il change avec la chose : zambia huru, bhegi guru."
+      },
+      {
+        "id": "sn-k4c1-q19",
+        "type": "type-answer",
+        "question": "Type \"Small\" in Shona",
+        "questionFr": "Écris « Petit » en shona",
+        "correctAnswer": "Diki",
+        "explain": "\"Diki\" = Small.",
+        "explainFr": "« Diki » = Petit."
+      },
+      {
+        "id": "sn-k4c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hat, cap\" in Shona?",
+        "questionFr": "Comment dit-on « Chapeau, bonnet » en shona ?",
+        "correctAnswer": "Ngowani",
+        "options": [
+          "Diki",
+          "Zambia",
+          "Ngowani",
+          "Hembe"
+        ],
+        "explain": "\"Ngowani\" = Hat, cap.",
+        "explainFr": "« Ngowani » = Chapeau, bonnet."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4c-2",
+    "stageId": "shona-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Itsva, yekare: new and old at the zambia stall",
+    "titleFr": "Itsva, yekare : neuf et vieux au stand de pagnes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4c2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndinoda shangu itsva.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndinoda shangu itsva. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Shangu itsva\" = new shoes.",
+        "explainFr": "« Shangu itsva » = des chaussures neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndinoda shangu itsva.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Itsva\" mean?",
+        "questionFr": "Que veut dire « Itsva » ?",
+        "correctAnswer": "It is new",
+        "options": [
+          "Old (things)",
+          "It is beautiful",
+          "It is new",
+          "Look"
+        ],
+        "correctAnswerFr": "C'est neuf",
+        "optionsFr": [
+          "Vieux (objets)",
+          "C'est beau",
+          "C'est neuf",
+          "Regarde"
+        ],
+        "explain": "\"Itsva\" = It is new.",
+        "explainFr": "« Itsva » = C'est neuf."
+      },
+      {
+        "id": "sn-k4c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yekare\" mean?",
+        "questionFr": "Que veut dire « Yekare » ?",
+        "correctAnswer": "Old (things)",
+        "options": [
+          "Old (things)",
+          "Head-tie",
+          "It is new",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "Vieux (objets)",
+        "optionsFr": [
+          "Vieux (objets)",
+          "Foulard",
+          "C'est neuf",
+          "C'est beau"
+        ],
+        "explain": "\"Yekare\" = Old (things).",
+        "explainFr": "« Yekare » = Vieux (objets)."
+      },
+      {
+        "id": "sn-k4c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Shangu\" mean?",
+        "questionFr": "Que veut dire « Shangu » ?",
+        "correctAnswer": "Shoes, sandals",
+        "options": [
+          "Look",
+          "Old (things)",
+          "It is new",
+          "Shoes, sandals"
+        ],
+        "correctAnswerFr": "Chaussures, sandales",
+        "optionsFr": [
+          "Regarde",
+          "Vieux (objets)",
+          "C'est neuf",
+          "Chaussures, sandales"
+        ],
+        "explain": "\"Shangu\" = Shoes, sandals.",
+        "explainFr": "« Shangu » = Chaussures, sandales."
+      },
+      {
+        "id": "sn-k4c2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Ndipe dhuku, rakanaka!\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Ndipe dhuku, rakanaka! »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Dhuku\" = head-tie; \"rakanaka\" = it is beautiful (agrees with dhuku).",
+        "explainFr": "« Dhuku » = foulard ; « rakanaka » = il est beau.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipe dhuku, rakanaka!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k4c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dhuku\" mean?",
+        "questionFr": "Que veut dire « Dhuku » ?",
+        "correctAnswer": "Head-tie",
+        "options": [
+          "Head-tie",
+          "It is new",
+          "Old (things)",
+          "Shoes, sandals"
+        ],
+        "correctAnswerFr": "Foulard",
+        "optionsFr": [
+          "Foulard",
+          "C'est neuf",
+          "Vieux (objets)",
+          "Chaussures, sandales"
+        ],
+        "explain": "\"Dhuku\" = Head-tie.",
+        "explainFr": "« Dhuku » = Foulard."
+      },
+      {
+        "id": "sn-k4c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yakanaka\" mean?",
+        "questionFr": "Que veut dire « Yakanaka » ?",
+        "correctAnswer": "It is beautiful",
+        "options": [
+          "Old (things)",
+          "It is beautiful",
+          "Shoes, sandals",
+          "It is new"
+        ],
+        "correctAnswerFr": "C'est beau",
+        "optionsFr": [
+          "Vieux (objets)",
+          "C'est beau",
+          "Chaussures, sandales",
+          "C'est neuf"
+        ],
+        "explain": "\"Yakanaka\" = It is beautiful.",
+        "explainFr": "« Yakanaka » = C'est beau."
+      },
+      {
+        "id": "sn-k4c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tarisa\" mean?",
+        "questionFr": "Que veut dire « Tarisa » ?",
+        "correctAnswer": "Look",
+        "options": [
+          "Head-tie",
+          "Look",
+          "Shoes, sandals",
+          "Old (things)"
+        ],
+        "correctAnswerFr": "Regarde",
+        "optionsFr": [
+          "Foulard",
+          "Regarde",
+          "Chaussures, sandales",
+          "Vieux (objets)"
+        ],
+        "explain": "\"Tarisa\" = Look.",
+        "explainFr": "« Tarisa » = Regarde."
+      },
+      {
+        "id": "sn-k4c2-q9",
+        "type": "multiple-choice",
+        "question": "\"Shangu dzangu ndedzekare.\" What are her shoes like?",
+        "questionFr": "« Shangu dzangu ndedzekare. » Comment sont ses chaussures ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Red"
+        ],
+        "correctAnswerFr": "Vieilles",
+        "optionsFr": [
+          "Vieilles",
+          "Neuves",
+          "Grandes",
+          "Rouges"
+        ]
+      },
+      {
+        "id": "sn-k4c2-q10",
+        "type": "type-answer",
+        "question": "Type \"It is new\" in Shona",
+        "questionFr": "Écris « C'est neuf » en shona",
+        "correctAnswer": "Itsva",
+        "explain": "\"Itsva\" = It is new.",
+        "explainFr": "« Itsva » = C'est neuf."
+      },
+      {
+        "id": "sn-k4c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is beautiful\" in Shona?",
+        "questionFr": "Comment dit-on « C'est beau » en shona ?",
+        "correctAnswer": "Yakanaka",
+        "options": [
+          "Tarisa",
+          "Itsva",
+          "Dhuku",
+          "Yakanaka"
+        ],
+        "explain": "\"Yakanaka\" = It is beautiful.",
+        "explainFr": "« Yakanaka » = C'est beau."
+      },
+      {
+        "id": "sn-k4c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old (things)\" in Shona?",
+        "questionFr": "Comment dit-on « Vieux (objets) » en shona ?",
+        "correctAnswer": "Yekare",
+        "options": [
+          "Shangu",
+          "Tarisa",
+          "Yekare",
+          "Itsva"
+        ],
+        "explain": "\"Yekare\" = Old (things).",
+        "explainFr": "« Yekare » = Vieux (objets)."
+      },
+      {
+        "id": "sn-k4c2-q13",
+        "type": "multiple-choice",
+        "question": "Rufaro holds up a zambia: \"Tarisa! Yakanaka!\" What does she say?",
+        "questionFr": "Rufaro montre un pagne : « Tarisa ! Yakanaka ! » Que dit-elle ?",
+        "correctAnswer": "Look! It is beautiful!",
+        "options": [
+          "Look! It is beautiful!",
+          "Look! It is old!",
+          "Buy it now!",
+          "It is finished!"
+        ],
+        "correctAnswerFr": "Regarde ! C'est beau !",
+        "optionsFr": [
+          "Regarde ! C'est beau !",
+          "Regarde ! C'est vieux !",
+          "Achète-le !",
+          "C'est fini !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Tarisa! Yakanaka!",
+          "wave": true
+        }
+      },
+      {
+        "id": "sn-k4c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-tie\" in Shona?",
+        "questionFr": "Comment dit-on « Foulard » en shona ?",
+        "correctAnswer": "Dhuku",
+        "options": [
+          "Shangu",
+          "Yekare",
+          "Yakanaka",
+          "Dhuku"
+        ],
+        "explain": "\"Dhuku\" = Head-tie.",
+        "explainFr": "« Dhuku » = Foulard."
+      },
+      {
+        "id": "sn-k4c2-q15",
+        "type": "type-answer",
+        "question": "Type \"Old (things)\" in Shona",
+        "questionFr": "Écris « Vieux (objets) » en shona",
+        "correctAnswer": "Yekare",
+        "explain": "\"Yekare\" = Old (things).",
+        "explainFr": "« Yekare » = Vieux (objets)."
+      },
+      {
+        "id": "sn-k4c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is new\" in Shona?",
+        "questionFr": "Comment dit-on « C'est neuf » en shona ?",
+        "correctAnswer": "Itsva",
+        "options": [
+          "Yekare",
+          "Dhuku",
+          "Itsva",
+          "Shangu"
+        ],
+        "explain": "\"Itsva\" = It is new.",
+        "explainFr": "« Itsva » = C'est neuf."
+      },
+      {
+        "id": "sn-k4c2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Tora mari.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Tora mari. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Sold: take the money.",
+        "explainFr": "Vendu : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Tora mari.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sn-k4c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shoes, sandals\" in Shona?",
+        "questionFr": "Comment dit-on « Chaussures, sandales » en shona ?",
+        "correctAnswer": "Shangu",
+        "options": [
+          "Dhuku",
+          "Shangu",
+          "Yakanaka",
+          "Tarisa"
+        ],
+        "explain": "\"Shangu\" = Shoes, sandals.",
+        "explainFr": "« Shangu » = Chaussures, sandales."
+      },
+      {
+        "id": "sn-k4c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look\" in Shona?",
+        "questionFr": "Comment dit-on « Regarde » en shona ?",
+        "correctAnswer": "Tarisa",
+        "options": [
+          "Yakanaka",
+          "Tarisa",
+          "Dhuku",
+          "Yekare"
+        ],
+        "explain": "\"Tarisa\" = Look.",
+        "explainFr": "« Tarisa » = Regarde."
+      },
+      {
+        "id": "sn-k4c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Shoes, sandals\" in Shona",
+        "questionFr": "Écris « Chaussures, sandales » en shona",
+        "correctAnswer": "Shangu",
+        "explain": "\"Shangu\" = Shoes, sandals.",
+        "explainFr": "« Shangu » = Chaussures, sandales."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4c-3",
+    "stageId": "shona-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Zvinopisa, zvinotonhora: hot and cold",
+    "titleFr": "Zvinopisa, zvinotonhora : chaud et froid",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4c3-q1",
+        "type": "multiple-choice",
+        "question": "Tinashe tastes the relish too fast: \"Zvinopisa!\" What happened?",
+        "questionFr": "Tinashe goûte la sauce trop vite : « Zvinopisa ! » Que se passe-t-il ?",
+        "correctAnswer": "It is hot",
+        "options": [
+          "It is hot",
+          "It is cold",
+          "It is old",
+          "It is finished"
+        ],
+        "correctAnswerFr": "C'est chaud",
+        "optionsFr": [
+          "C'est chaud",
+          "C'est froid",
+          "C'est vieux",
+          "C'est fini"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Zvinopisa!"
+        }
+      },
+      {
+        "id": "sn-k4c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zvinopisa\" mean?",
+        "questionFr": "Que veut dire « Zvinopisa » ?",
+        "correctAnswer": "It is hot",
+        "options": [
+          "Greens, relish",
+          "It is hot",
+          "Sadza",
+          "To be cold"
+        ],
+        "correctAnswerFr": "C'est chaud",
+        "optionsFr": [
+          "Légumes, sauce",
+          "C'est chaud",
+          "Sadza",
+          "Être froid"
+        ],
+        "explain": "\"Kupisa\" = to be hot: \"zvinopisa\" = it is hot (food, water).",
+        "explainFr": "« Kupisa » = être chaud : « zvinopisa » = c'est chaud."
+      },
+      {
+        "id": "sn-k4c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Zvinotonhora\" mean?",
+        "questionFr": "Que veut dire « Zvinotonhora » ?",
+        "correctAnswer": "It is cold",
+        "options": [
+          "Sadza",
+          "It is cold",
+          "Greens, relish",
+          "To be cold"
+        ],
+        "correctAnswerFr": "C'est froid",
+        "optionsFr": [
+          "Sadza",
+          "C'est froid",
+          "Légumes, sauce",
+          "Être froid"
+        ],
+        "explain": "\"Zvinotonhora\" = It is cold.",
+        "explainFr": "« Zvinotonhora » = C'est froid."
+      },
+      {
+        "id": "sn-k4c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Muriwo\" mean?",
+        "questionFr": "Que veut dire « Muriwo » ?",
+        "correctAnswer": "Greens, relish",
+        "options": [
+          "It is hot",
+          "Sadza",
+          "Greens, relish",
+          "Cold water"
+        ],
+        "correctAnswerFr": "Légumes, sauce",
+        "optionsFr": [
+          "C'est chaud",
+          "Sadza",
+          "Légumes, sauce",
+          "Eau froide"
+        ],
+        "explain": "\"Muriwo\" = the green-leaf relish eaten with sadza.",
+        "explainFr": "« Muriwo » = la sauce de feuilles vertes mangée avec le sadza."
+      },
+      {
+        "id": "sn-k4c3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Muriwo watonhora. Ndiunzire huni.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Muriwo watonhora. Ndiunzire huni. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "The relish has gone cold: bring firewood to warm it.",
+        "explainFr": "La sauce est froide : apporte du bois pour la chauffer.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Muriwo watonhora. Ndiunzire huni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sadza\" mean?",
+        "questionFr": "Que veut dire « Sadza » ?",
+        "correctAnswer": "Sadza",
+        "options": [
+          "Cold water",
+          "It is cold",
+          "Sadza",
+          "It is hot"
+        ],
+        "correctAnswerFr": "Sadza",
+        "optionsFr": [
+          "Eau froide",
+          "C'est froid",
+          "Sadza",
+          "C'est chaud"
+        ],
+        "explain": "\"Sadza\" = thick white maize porridge: the meal of every day in Zimbabwe.",
+        "explainFr": "« Sadza » = bouillie épaisse de maïs blanc : le repas de tous les jours au Zimbabwe."
+      },
+      {
+        "id": "sn-k4c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mvura inotonhora\" mean?",
+        "questionFr": "Que veut dire « Mvura inotonhora » ?",
+        "correctAnswer": "Cold water",
+        "options": [
+          "Greens, relish",
+          "Cold water",
+          "It is cold",
+          "Sadza"
+        ],
+        "correctAnswerFr": "Eau froide",
+        "optionsFr": [
+          "Légumes, sauce",
+          "Eau froide",
+          "C'est froid",
+          "Sadza"
+        ],
+        "explain": "\"Mvura inotonhora\" = Cold water.",
+        "explainFr": "« Mvura inotonhora » = Eau froide."
+      },
+      {
+        "id": "sn-k4c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kutonhora\" mean?",
+        "questionFr": "Que veut dire « Kutonhora » ?",
+        "correctAnswer": "To be cold",
+        "options": [
+          "It is cold",
+          "To be cold",
+          "Sadza",
+          "Greens, relish"
+        ],
+        "correctAnswerFr": "Être froid",
+        "optionsFr": [
+          "C'est froid",
+          "Être froid",
+          "Sadza",
+          "Légumes, sauce"
+        ],
+        "explain": "\"Kutonhora\" = To be cold.",
+        "explainFr": "« Kutonhora » = Être froid."
+      },
+      {
+        "id": "sn-k4c3-q9",
+        "type": "multiple-choice",
+        "question": "A hot day. What do you ask for?",
+        "questionFr": "Une journée chaude. Que demandes-tu ?",
+        "correctAnswer": "Mvura inotonhora",
+        "options": [
+          "Mvura inotonhora",
+          "Muriwo unopisa",
+          "Huni",
+          "Zambia huru"
+        ]
+      },
+      {
+        "id": "sn-k4c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold water\" in Shona?",
+        "questionFr": "Comment dit-on « Eau froide » en shona ?",
+        "correctAnswer": "Mvura inotonhora",
+        "options": [
+          "Mvura inotonhora",
+          "Muriwo",
+          "Zvinotonhora",
+          "Zvinopisa"
+        ],
+        "explain": "\"Mvura inotonhora\" = Cold water.",
+        "explainFr": "« Mvura inotonhora » = Eau froide."
+      },
+      {
+        "id": "sn-k4c3-q11",
+        "type": "type-answer",
+        "question": "Type \"It is hot\" in Shona",
+        "questionFr": "Écris « C'est chaud » en shona",
+        "correctAnswer": "Zvinopisa",
+        "explain": "\"Kupisa\" = to be hot: \"zvinopisa\" = it is hot (food, water).",
+        "explainFr": "« Kupisa » = être chaud : « zvinopisa » = c'est chaud."
+      },
+      {
+        "id": "sn-k4c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"To be cold\" in Shona?",
+        "questionFr": "Comment dit-on « Être froid » en shona ?",
+        "correctAnswer": "Kutonhora",
+        "options": [
+          "Zvinotonhora",
+          "Zvinopisa",
+          "Mvura inotonhora",
+          "Kutonhora"
+        ],
+        "explain": "\"Kutonhora\" = To be cold.",
+        "explainFr": "« Kutonhora » = Être froid."
+      },
+      {
+        "id": "sn-k4c3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire sadza nemuriwo.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire sadza nemuriwo. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the sadza and relish.",
+        "explainFr": "Apporte le sadza et la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire sadza nemuriwo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4c3-q14",
+        "type": "type-answer",
+        "question": "Type \"It is cold\" in Shona",
+        "questionFr": "Écris « C'est froid » en shona",
+        "correctAnswer": "Zvinotonhora",
+        "explain": "\"Zvinotonhora\" = It is cold.",
+        "explainFr": "« Zvinotonhora » = C'est froid."
+      },
+      {
+        "id": "sn-k4c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sadza\" in Shona?",
+        "questionFr": "Comment dit-on « Sadza » en shona ?",
+        "correctAnswer": "Sadza",
+        "options": [
+          "Kutonhora",
+          "Sadza",
+          "Zvinotonhora",
+          "Zvinopisa"
+        ],
+        "explain": "\"Sadza\" = thick white maize porridge: the meal of every day in Zimbabwe.",
+        "explainFr": "« Sadza » = bouillie épaisse de maïs blanc : le repas de tous les jours au Zimbabwe."
+      },
+      {
+        "id": "sn-k4c3-q16",
+        "type": "type-answer",
+        "question": "Type \"Greens, relish\" in Shona",
+        "questionFr": "Écris « Légumes, sauce » en shona",
+        "correctAnswer": "Muriwo",
+        "explain": "\"Muriwo\" = the green-leaf relish eaten with sadza.",
+        "explainFr": "« Muriwo » = la sauce de feuilles vertes mangée avec le sadza."
+      },
+      {
+        "id": "sn-k4c3-q17",
+        "type": "type-answer",
+        "question": "Say \"it is cold\".",
+        "questionFr": "Dis « c'est froid ».",
+        "correctAnswer": "Zvinotonhora"
+      },
+      {
+        "id": "sn-k4c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Greens, relish\" in Shona?",
+        "questionFr": "Comment dit-on « Légumes, sauce » en shona ?",
+        "correctAnswer": "Muriwo",
+        "options": [
+          "Sadza",
+          "Mvura inotonhora",
+          "Zvinotonhora",
+          "Muriwo"
+        ],
+        "explain": "\"Muriwo\" = the green-leaf relish eaten with sadza.",
+        "explainFr": "« Muriwo » = la sauce de feuilles vertes mangée avec le sadza."
+      },
+      {
+        "id": "sn-k4c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is hot\" in Shona?",
+        "questionFr": "Comment dit-on « C'est chaud » en shona ?",
+        "correctAnswer": "Zvinopisa",
+        "options": [
+          "Zvinopisa",
+          "Zvinotonhora",
+          "Mvura inotonhora",
+          "Muriwo"
+        ],
+        "explain": "\"Kupisa\" = to be hot: \"zvinopisa\" = it is hot (food, water).",
+        "explainFr": "« Kupisa » = être chaud : « zvinopisa » = c'est chaud."
+      },
+      {
+        "id": "sn-k4c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cold\" in Shona?",
+        "questionFr": "Comment dit-on « C'est froid » en shona ?",
+        "correctAnswer": "Zvinotonhora",
+        "options": [
+          "Zvinotonhora",
+          "Mvura inotonhora",
+          "Zvinopisa",
+          "Kutonhora"
+        ],
+        "explain": "\"Zvinotonhora\" = It is cold.",
+        "explainFr": "« Zvinotonhora » = C'est froid."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4c-4",
+    "stageId": "shona-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Zvinodhura: dear, cheap, heavy, light",
+    "titleFr": "Zvinodhura : cher, pas cher, lourd, léger",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4c4-q1",
+        "type": "multiple-choice",
+        "question": "The zambia is 50 dollars. Rufaro gasps: \"Zvinodhura!\" What does she mean?",
+        "questionFr": "Le pagne coûte 50 dollars. Rufaro s'exclame : « Zvinodhura ! » Que veut-elle dire ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "It is cheap",
+          "It is heavy",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "Ce n'est pas cher",
+          "C'est lourd",
+          "C'est beau"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Zvinodhura!"
+        }
+      },
+      {
+        "id": "sn-k4c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zvinodhura\" mean?",
+        "questionFr": "Que veut dire « Zvinodhura » ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "It is heavy",
+          "It is light",
+          "Price"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "C'est lourd",
+          "C'est léger",
+          "Prix"
+        ],
+        "explain": "\"Zvinodhura\" = It is expensive.",
+        "explainFr": "« Zvinodhura » = C'est cher."
+      },
+      {
+        "id": "sn-k4c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Zvakachipa\" mean?",
+        "questionFr": "Que veut dire « Zvakachipa » ?",
+        "correctAnswer": "It is cheap",
+        "options": [
+          "It is heavy",
+          "It is expensive",
+          "It is cheap",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "Ce n'est pas cher",
+        "optionsFr": [
+          "C'est lourd",
+          "C'est cher",
+          "Ce n'est pas cher",
+          "Baisse le prix"
+        ],
+        "explain": "\"Zvakachipa\" = It is cheap.",
+        "explainFr": "« Zvakachipa » = Ce n'est pas cher."
+      },
+      {
+        "id": "sn-k4c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Deredza mutengo\" mean?",
+        "questionFr": "Que veut dire « Deredza mutengo » ?",
+        "correctAnswer": "Lower the price",
+        "options": [
+          "It is light",
+          "Lower the price",
+          "It is cheap",
+          "It is heavy"
+        ],
+        "correctAnswerFr": "Baisse le prix",
+        "optionsFr": [
+          "C'est léger",
+          "Baisse le prix",
+          "Ce n'est pas cher",
+          "C'est lourd"
+        ],
+        "explain": "\"Deredza mutengo\" = Lower the price.",
+        "explainFr": "« Deredza mutengo » = Baisse le prix."
+      },
+      {
+        "id": "sn-k4c4-q5",
+        "type": "multiple-choice",
+        "question": "Rufaro wants a lower price. What does she say?",
+        "questionFr": "Rufaro veut un prix plus bas. Que dit-elle ?",
+        "correctAnswer": "Deredza mutengo",
+        "options": [
+          "Deredza mutengo",
+          "Zvakachipa",
+          "Ndipe chenji",
+          "Yakanaka"
+        ],
+        "explain": "\"Deredza mutengo\" = bring the price down.",
+        "explainFr": "« Deredza mutengo » = baisse le prix."
+      },
+      {
+        "id": "sn-k4c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zvinorema\" mean?",
+        "questionFr": "Que veut dire « Zvinorema » ?",
+        "correctAnswer": "It is heavy",
+        "options": [
+          "It is expensive",
+          "Price",
+          "It is heavy",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "C'est lourd",
+        "optionsFr": [
+          "C'est cher",
+          "Prix",
+          "C'est lourd",
+          "Baisse le prix"
+        ],
+        "explain": "\"Zvinorema\" = It is heavy.",
+        "explainFr": "« Zvinorema » = C'est lourd."
+      },
+      {
+        "id": "sn-k4c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Zvakareruka\" mean?",
+        "questionFr": "Que veut dire « Zvakareruka » ?",
+        "correctAnswer": "It is light",
+        "options": [
+          "Lower the price",
+          "It is light",
+          "It is expensive",
+          "Price"
+        ],
+        "correctAnswerFr": "C'est léger",
+        "optionsFr": [
+          "Baisse le prix",
+          "C'est léger",
+          "C'est cher",
+          "Prix"
+        ],
+        "explain": "\"Zvakareruka\" = It is light.",
+        "explainFr": "« Zvakareruka » = C'est léger."
+      },
+      {
+        "id": "sn-k4c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mutengo\" mean?",
+        "questionFr": "Que veut dire « Mutengo » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "Price",
+          "Lower the price",
+          "It is cheap",
+          "It is light"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "Prix",
+          "Baisse le prix",
+          "Ce n'est pas cher",
+          "C'est léger"
+        ],
+        "explain": "\"Mutengo\" = Price.",
+        "explainFr": "« Mutengo » = Prix."
+      },
+      {
+        "id": "sn-k4c4-q9",
+        "type": "multiple-choice",
+        "question": "Tinashe lifts the rice sack: \"Zvinorema!\" How is it?",
+        "questionFr": "Tinashe soulève le sac de riz : « Zvinorema ! » Comment est-il ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Heavy",
+          "Light",
+          "Cheap",
+          "Cold"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Lourd",
+          "Léger",
+          "Pas cher",
+          "Froid"
+        ]
+      },
+      {
+        "id": "sn-k4c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price\" in Shona?",
+        "questionFr": "Comment dit-on « Baisse le prix » en shona ?",
+        "correctAnswer": "Deredza mutengo",
+        "options": [
+          "Zvakareruka",
+          "Zvinodhura",
+          "Mutengo",
+          "Deredza mutengo"
+        ],
+        "explain": "\"Deredza mutengo\" = Lower the price.",
+        "explainFr": "« Deredza mutengo » = Baisse le prix."
+      },
+      {
+        "id": "sn-k4c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is light\" in Shona?",
+        "questionFr": "Comment dit-on « C'est léger » en shona ?",
+        "correctAnswer": "Zvakareruka",
+        "options": [
+          "Mutengo",
+          "Zvakareruka",
+          "Zvinorema",
+          "Deredza mutengo"
+        ],
+        "explain": "\"Zvakareruka\" = It is light.",
+        "explainFr": "« Zvakareruka » = C'est léger."
+      },
+      {
+        "id": "sn-k4c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cheap\" in Shona?",
+        "questionFr": "Comment dit-on « Ce n'est pas cher » en shona ?",
+        "correctAnswer": "Zvakachipa",
+        "options": [
+          "Mutengo",
+          "Zvinorema",
+          "Deredza mutengo",
+          "Zvakachipa"
+        ],
+        "explain": "\"Zvakachipa\" = It is cheap.",
+        "explainFr": "« Zvakachipa » = Ce n'est pas cher."
+      },
+      {
+        "id": "sn-k4c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Zvakachipa! Ndipe zambia.\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Zvakachipa! Ndipe zambia. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "A cheap price: he buys the cloth.",
+        "explainFr": "Un bon prix : il achète le pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Zvakachipa! Ndipe zambia.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k4c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Shona?",
+        "questionFr": "Comment dit-on « Prix » en shona ?",
+        "correctAnswer": "Mutengo",
+        "options": [
+          "Deredza mutengo",
+          "Mutengo",
+          "Zvakareruka",
+          "Zvinorema"
+        ],
+        "explain": "\"Mutengo\" = Price.",
+        "explainFr": "« Mutengo » = Prix."
+      },
+      {
+        "id": "sn-k4c4-q15",
+        "type": "type-answer",
+        "question": "Type \"It is expensive\" in Shona",
+        "questionFr": "Écris « C'est cher » en shona",
+        "correctAnswer": "Zvinodhura",
+        "explain": "\"Zvinodhura\" = It is expensive.",
+        "explainFr": "« Zvinodhura » = C'est cher."
+      },
+      {
+        "id": "sn-k4c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is heavy\" in Shona?",
+        "questionFr": "Comment dit-on « C'est lourd » en shona ?",
+        "correctAnswer": "Zvinorema",
+        "options": [
+          "Zvinodhura",
+          "Zvakareruka",
+          "Deredza mutengo",
+          "Zvinorema"
+        ],
+        "explain": "\"Zvinorema\" = It is heavy.",
+        "explainFr": "« Zvinorema » = C'est lourd."
+      },
+      {
+        "id": "sn-k4c4-q17",
+        "type": "multiple-choice",
+        "question": "A feather is ... ?",
+        "questionFr": "Une plume est ... ?",
+        "correctAnswer": "Zvakareruka",
+        "options": [
+          "Zvakareruka",
+          "Zvinorema",
+          "Zvinodhura",
+          "Zvinopisa"
+        ]
+      },
+      {
+        "id": "sn-k4c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is expensive\" in Shona?",
+        "questionFr": "Comment dit-on « C'est cher » en shona ?",
+        "correctAnswer": "Zvinodhura",
+        "options": [
+          "Zvinodhura",
+          "Deredza mutengo",
+          "Zvinorema",
+          "Zvakareruka"
+        ],
+        "explain": "\"Zvinodhura\" = It is expensive.",
+        "explainFr": "« Zvinodhura » = C'est cher."
+      },
+      {
+        "id": "sn-k4c4-q19",
+        "type": "type-answer",
+        "question": "Type \"It is cheap\" in Shona",
+        "questionFr": "Écris « Ce n'est pas cher » en shona",
+        "correctAnswer": "Zvakachipa",
+        "explain": "\"Zvakachipa\" = It is cheap.",
+        "explainFr": "« Zvakachipa » = Ce n'est pas cher."
+      },
+      {
+        "id": "sn-k4c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Lower the price\" in Shona",
+        "questionFr": "Écris « Baisse le prix » en shona",
+        "correctAnswer": "Deredza mutengo",
+        "explain": "\"Deredza mutengo\" = Lower the price.",
+        "explainFr": "« Deredza mutengo » = Baisse le prix."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4c-5",
+    "stageId": "shona-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the describing chest",
+    "titleFr": "Révision : le coffre des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Zvinotonhora\" mean?",
+        "questionFr": "Que veut dire « Zvinotonhora » ?",
+        "correctAnswer": "It is cold",
+        "options": [
+          "Sadza",
+          "It is cold",
+          "Greens, relish",
+          "To be cold"
+        ],
+        "correctAnswerFr": "C'est froid",
+        "optionsFr": [
+          "Sadza",
+          "C'est froid",
+          "Légumes, sauce",
+          "Être froid"
+        ],
+        "explain": "\"Zvinotonhora\" = It is cold.",
+        "explainFr": "« Zvinotonhora » = C'est froid."
+      },
+      {
+        "id": "sn-k4c5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Tora mari.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Tora mari. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Sold: take the money.",
+        "explainFr": "Vendu : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Tora mari.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sn-k4c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look\" in Shona?",
+        "questionFr": "Comment dit-on « Regarde » en shona ?",
+        "correctAnswer": "Tarisa",
+        "options": [
+          "Yakanaka",
+          "Tarisa",
+          "Dhuku",
+          "Yekare"
+        ],
+        "explain": "\"Tarisa\" = Look.",
+        "explainFr": "« Tarisa » = Regarde."
+      },
+      {
+        "id": "sn-k4c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Shona?",
+        "questionFr": "Comment dit-on « Prix » en shona ?",
+        "correctAnswer": "Mutengo",
+        "options": [
+          "Deredza mutengo",
+          "Mutengo",
+          "Zvakareruka",
+          "Zvinorema"
+        ],
+        "explain": "\"Mutengo\" = Price.",
+        "explainFr": "« Mutengo » = Prix."
+      },
+      {
+        "id": "sn-k4c5-q5",
+        "type": "type-answer",
+        "question": "Type \"It is expensive\" in Shona",
+        "questionFr": "Écris « C'est cher » en shona",
+        "correctAnswer": "Zvinodhura",
+        "explain": "\"Zvinodhura\" = It is expensive.",
+        "explainFr": "« Zvinodhura » = C'est cher."
+      },
+      {
+        "id": "sn-k4c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Huru\" mean?",
+        "questionFr": "Que veut dire « Huru » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Big",
+          "Hat, cap",
+          "Wrap cloth",
+          "Shirt"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Grand",
+          "Chapeau, bonnet",
+          "Pagne",
+          "Chemise"
+        ],
+        "explain": "\"Huru\" = big; it changes with the thing: zambia huru, bhegi guru.",
+        "explainFr": "« Huru » = grand ; il change avec la chose : zambia huru, bhegi guru."
+      },
+      {
+        "id": "sn-k4c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Jira\" mean?",
+        "questionFr": "Que veut dire « Jira » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Hat, cap",
+          "Small",
+          "Wrap cloth",
+          "Cloth"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Petit",
+          "Pagne",
+          "Tissu"
+        ],
+        "explain": "\"Jira\" = Cloth.",
+        "explainFr": "« Jira » = Tissu."
+      },
+      {
+        "id": "sn-k4c5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Shangu\" mean?",
+        "questionFr": "Que veut dire « Shangu » ?",
+        "correctAnswer": "Shoes, sandals",
+        "options": [
+          "Look",
+          "Old (things)",
+          "It is new",
+          "Shoes, sandals"
+        ],
+        "correctAnswerFr": "Chaussures, sandales",
+        "optionsFr": [
+          "Regarde",
+          "Vieux (objets)",
+          "C'est neuf",
+          "Chaussures, sandales"
+        ],
+        "explain": "\"Shangu\" = Shoes, sandals.",
+        "explainFr": "« Shangu » = Chaussures, sandales."
+      },
+      {
+        "id": "sn-k4c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price\" in Shona?",
+        "questionFr": "Comment dit-on « Baisse le prix » en shona ?",
+        "correctAnswer": "Deredza mutengo",
+        "options": [
+          "Zvakareruka",
+          "Zvinodhura",
+          "Mutengo",
+          "Deredza mutengo"
+        ],
+        "explain": "\"Deredza mutengo\" = Lower the price.",
+        "explainFr": "« Deredza mutengo » = Baisse le prix."
+      },
+      {
+        "id": "sn-k4c5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Zvinorema\" mean?",
+        "questionFr": "Que veut dire « Zvinorema » ?",
+        "correctAnswer": "It is heavy",
+        "options": [
+          "It is expensive",
+          "Price",
+          "It is heavy",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "C'est lourd",
+        "optionsFr": [
+          "C'est cher",
+          "Prix",
+          "C'est lourd",
+          "Baisse le prix"
+        ],
+        "explain": "\"Zvinorema\" = It is heavy.",
+        "explainFr": "« Zvinorema » = C'est lourd."
+      },
+      {
+        "id": "sn-k4c5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Hembe\" mean?",
+        "questionFr": "Que veut dire « Hembe » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "Big",
+          "Shirt",
+          "Cloth",
+          "Hat, cap"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Grand",
+          "Chemise",
+          "Tissu",
+          "Chapeau, bonnet"
+        ],
+        "explain": "\"Hembe\" = Shirt.",
+        "explainFr": "« Hembe » = Chemise."
+      },
+      {
+        "id": "sn-k4c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Greens, relish\" in Shona?",
+        "questionFr": "Comment dit-on « Légumes, sauce » en shona ?",
+        "correctAnswer": "Muriwo",
+        "options": [
+          "Sadza",
+          "Mvura inotonhora",
+          "Zvinotonhora",
+          "Muriwo"
+        ],
+        "explain": "\"Muriwo\" = the green-leaf relish eaten with sadza.",
+        "explainFr": "« Muriwo » = la sauce de feuilles vertes mangée avec le sadza."
+      },
+      {
+        "id": "sn-k4c5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is beautiful\" in Shona?",
+        "questionFr": "Comment dit-on « C'est beau » en shona ?",
+        "correctAnswer": "Yakanaka",
+        "options": [
+          "Tarisa",
+          "Itsva",
+          "Dhuku",
+          "Yakanaka"
+        ],
+        "explain": "\"Yakanaka\" = It is beautiful.",
+        "explainFr": "« Yakanaka » = C'est beau."
+      },
+      {
+        "id": "sn-k4c5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Ndipe hembe.\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Ndipe hembe. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Hembe\" = shirt.",
+        "explainFr": "« Hembe » = chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipe hembe.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k4c5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Zvakachipa! Ndipe zambia.\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Zvakachipa! Ndipe zambia. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "A cheap price: he buys the cloth.",
+        "explainFr": "Un bon prix : il achète le pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Zvakachipa! Ndipe zambia.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k4c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small\" in Shona?",
+        "questionFr": "Comment dit-on « Petit » en shona ?",
+        "correctAnswer": "Diki",
+        "options": [
+          "Diki",
+          "Huru",
+          "Hembe",
+          "Ngowani"
+        ],
+        "explain": "\"Diki\" = Small.",
+        "explainFr": "« Diki » = Petit."
+      },
+      {
+        "id": "sn-k4c5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-tie\" in Shona?",
+        "questionFr": "Comment dit-on « Foulard » en shona ?",
+        "correctAnswer": "Dhuku",
+        "options": [
+          "Shangu",
+          "Yekare",
+          "Yakanaka",
+          "Dhuku"
+        ],
+        "explain": "\"Dhuku\" = Head-tie.",
+        "explainFr": "« Dhuku » = Foulard."
+      },
+      {
+        "id": "sn-k4c5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire sadza nemuriwo.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire sadza nemuriwo. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the sadza and relish.",
+        "explainFr": "Apporte le sadza et la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire sadza nemuriwo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4c5-q19",
+        "type": "type-answer",
+        "question": "Say \"it is cold\".",
+        "questionFr": "Dis « c'est froid ».",
+        "correctAnswer": "Zvinotonhora"
+      },
+      {
+        "id": "sn-k4c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cold\" in Shona?",
+        "questionFr": "Comment dit-on « C'est froid » en shona ?",
+        "correctAnswer": "Zvinotonhora",
+        "options": [
+          "Zvinotonhora",
+          "Mvura inotonhora",
+          "Zvinopisa",
+          "Kutonhora"
+        ],
+        "explain": "\"Zvinotonhora\" = It is cold.",
+        "explainFr": "« Zvinotonhora » = C'est froid."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4c-6",
+    "stageId": "shona-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Shopping at the zambia stall",
+    "titleFr": "Les courses au stand de pagnes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4c6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndipe zambia huru.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndipe zambia huru. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The big wrap cloth.",
+        "explainFr": "Le grand pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipe zambia huru.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Shona?",
+        "questionFr": "Comment dit-on « Chemise » en shona ?",
+        "correctAnswer": "Hembe",
+        "options": [
+          "Zambia",
+          "Diki",
+          "Ngowani",
+          "Hembe"
+        ],
+        "explain": "\"Hembe\" = Shirt.",
+        "explainFr": "« Hembe » = Chemise."
+      },
+      {
+        "id": "sn-k4c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mutengo\" mean?",
+        "questionFr": "Que veut dire « Mutengo » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "Price",
+          "Lower the price",
+          "It is cheap",
+          "It is light"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "Prix",
+          "Baisse le prix",
+          "Ce n'est pas cher",
+          "C'est léger"
+        ],
+        "explain": "\"Mutengo\" = Price.",
+        "explainFr": "« Mutengo » = Prix."
+      },
+      {
+        "id": "sn-k4c6-q4",
+        "type": "multiple-choice",
+        "question": "Rufaro: \"Zvinodhura. Deredza mutengo!\" What is she doing?",
+        "questionFr": "Rufaro : « Zvinodhura. Deredza mutengo ! » Que fait-elle ?",
+        "correctAnswer": "Bargaining",
+        "options": [
+          "Bargaining",
+          "Singing",
+          "Cooking",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Elle marchande",
+        "optionsFr": [
+          "Elle marchande",
+          "Elle chante",
+          "Elle cuisine",
+          "Elle dort"
+        ]
+      },
+      {
+        "id": "sn-k4c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mvura inotonhora\" mean?",
+        "questionFr": "Que veut dire « Mvura inotonhora » ?",
+        "correctAnswer": "Cold water",
+        "options": [
+          "Greens, relish",
+          "Cold water",
+          "It is cold",
+          "Sadza"
+        ],
+        "correctAnswerFr": "Eau froide",
+        "optionsFr": [
+          "Légumes, sauce",
+          "Eau froide",
+          "C'est froid",
+          "Sadza"
+        ],
+        "explain": "\"Mvura inotonhora\" = Cold water.",
+        "explainFr": "« Mvura inotonhora » = Eau froide."
+      },
+      {
+        "id": "sn-k4c6-q6",
+        "type": "type-answer",
+        "question": "Type \"Shoes, sandals\" in Shona",
+        "questionFr": "Écris « Chaussures, sandales » en shona",
+        "correctAnswer": "Shangu",
+        "explain": "\"Shangu\" = Shoes, sandals.",
+        "explainFr": "« Shangu » = Chaussures, sandales."
+      },
+      {
+        "id": "sn-k4c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndinoda shangu itsva.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndinoda shangu itsva. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "New shoes.",
+        "explainFr": "Des chaussures neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndinoda shangu itsva.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k4c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old (things)\" in Shona?",
+        "questionFr": "Comment dit-on « Vieux (objets) » en shona ?",
+        "correctAnswer": "Yekare",
+        "options": [
+          "Shangu",
+          "Tarisa",
+          "Yekare",
+          "Itsva"
+        ],
+        "explain": "\"Yekare\" = Old (things).",
+        "explainFr": "« Yekare » = Vieux (objets)."
+      },
+      {
+        "id": "sn-k4c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cheap\" in Shona?",
+        "questionFr": "Comment dit-on « Ce n'est pas cher » en shona ?",
+        "correctAnswer": "Zvakachipa",
+        "options": [
+          "Mutengo",
+          "Zvinorema",
+          "Deredza mutengo",
+          "Zvakachipa"
+        ],
+        "explain": "\"Zvakachipa\" = It is cheap.",
+        "explainFr": "« Zvakachipa » = Ce n'est pas cher."
+      },
+      {
+        "id": "sn-k4c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Tora mari.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Tora mari. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Tora mari.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sn-k4c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Jira\" mean?",
+        "questionFr": "Que veut dire « Jira » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Hat, cap",
+          "Small",
+          "Wrap cloth",
+          "Cloth"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Petit",
+          "Pagne",
+          "Tissu"
+        ],
+        "explain": "\"Jira\" = Cloth.",
+        "explainFr": "« Jira » = Tissu."
+      },
+      {
+        "id": "sn-k4c6-q12",
+        "type": "type-answer",
+        "question": "Type \"It is expensive\" in Shona",
+        "questionFr": "Écris « C'est cher » en shona",
+        "correctAnswer": "Zvinodhura",
+        "explain": "\"Zvinodhura\" = It is expensive.",
+        "explainFr": "« Zvinodhura » = C'est cher."
+      },
+      {
+        "id": "sn-k4c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire mvura inotonhora, kuri kupisa nhasi.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire mvura inotonhora, kuri kupisa nhasi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "A hot day: bring cold water.",
+        "explainFr": "Une journée chaude : apporte de l'eau froide.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire mvura inotonhora, kuri kupisa nhasi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4c6-q14",
+        "type": "multiple-choice",
+        "question": "\"Shangu dzangu ndedzekare.\" What are her shoes like?",
+        "questionFr": "« Shangu dzangu ndedzekare. » Comment sont ses chaussures ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Red"
+        ],
+        "correctAnswerFr": "Vieilles",
+        "optionsFr": [
+          "Vieilles",
+          "Neuves",
+          "Grandes",
+          "Rouges"
+        ]
+      },
+      {
+        "id": "sn-k4c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look\" in Shona?",
+        "questionFr": "Comment dit-on « Regarde » en shona ?",
+        "correctAnswer": "Tarisa",
+        "options": [
+          "Yakanaka",
+          "Tarisa",
+          "Dhuku",
+          "Yekare"
+        ],
+        "explain": "\"Tarisa\" = Look.",
+        "explainFr": "« Tarisa » = Regarde."
+      },
+      {
+        "id": "sn-k4c6-q16",
+        "type": "multiple-choice",
+        "question": "The bag of rice \"zvinorema\". Who helps Tinashe carry it?",
+        "questionFr": "Le sac de riz « zvinorema ». Qui aide Tinashe à le porter ?",
+        "correctAnswer": "You",
+        "options": [
+          "You",
+          "Nobody",
+          "The goat",
+          "The wind"
+        ],
+        "correctAnswerFr": "Toi",
+        "optionsFr": [
+          "Toi",
+          "Personne",
+          "La chèvre",
+          "Le vent"
+        ]
+      },
+      {
+        "id": "sn-k4c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Zvinodhura\" mean?",
+        "questionFr": "Que veut dire « Zvinodhura » ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "It is heavy",
+          "It is light",
+          "Price"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "C'est lourd",
+          "C'est léger",
+          "Prix"
+        ],
+        "explain": "\"Zvinodhura\" = It is expensive.",
+        "explainFr": "« Zvinodhura » = C'est cher."
+      },
+      {
+        "id": "sn-k4c6-q18",
+        "type": "multiple-choice",
+        "question": "A feather is ... ?",
+        "questionFr": "Une plume est ... ?",
+        "correctAnswer": "Zvakareruka",
+        "options": [
+          "Zvakareruka",
+          "Zvinorema",
+          "Zvinodhura",
+          "Zvinopisa"
+        ]
+      },
+      {
+        "id": "sn-k4c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Greens, relish\" in Shona?",
+        "questionFr": "Comment dit-on « Légumes, sauce » en shona ?",
+        "correctAnswer": "Muriwo",
+        "options": [
+          "Sadza",
+          "Mvura inotonhora",
+          "Zvinotonhora",
+          "Muriwo"
+        ],
+        "explain": "\"Muriwo\" = the green-leaf relish eaten with sadza.",
+        "explainFr": "« Muriwo » = la sauce de feuilles vertes mangée avec le sadza."
+      },
+      {
+        "id": "sn-k4c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Diki\" mean?",
+        "questionFr": "Que veut dire « Diki » ?",
+        "correctAnswer": "Small",
+        "options": [
+          "Big",
+          "Cloth",
+          "Shirt",
+          "Small"
+        ],
+        "correctAnswerFr": "Petit",
+        "optionsFr": [
+          "Grand",
+          "Tissu",
+          "Chemise",
+          "Petit"
+        ],
+        "explain": "\"Diki\" = Small.",
+        "explainFr": "« Diki » = Petit."
+      }
+    ]
+  },
+  {
+    "id": "sn-k4c-7",
+    "stageId": "shona-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The describing test",
+    "titleFr": "L'épreuve des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k4c7-q1",
+        "type": "multiple-choice",
+        "question": "The describing test. A big, new, beautiful zambia. Which is right?",
+        "questionFr": "L'épreuve des descriptions. Un grand pagne neuf et beau. Lequel est juste ?",
+        "correctAnswer": "Zambia huru itsva, yakanaka",
+        "options": [
+          "Zambia huru itsva, yakanaka",
+          "Zambia diki yekare",
+          "Zambia inopisa",
+          "Zambia yapera"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Tarisa zambia iyi!",
+          "wave": true
+        }
+      },
+      {
+        "id": "sn-k4c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Hembe\" mean?",
+        "questionFr": "Que veut dire « Hembe » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "Big",
+          "Shirt",
+          "Cloth",
+          "Hat, cap"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Grand",
+          "Chemise",
+          "Tissu",
+          "Chapeau, bonnet"
+        ],
+        "explain": "\"Hembe\" = Shirt.",
+        "explainFr": "« Hembe » = Chemise."
+      },
+      {
+        "id": "sn-k4c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cold\" in Shona?",
+        "questionFr": "Comment dit-on « C'est froid » en shona ?",
+        "correctAnswer": "Zvinotonhora",
+        "options": [
+          "Zvinotonhora",
+          "Mvura inotonhora",
+          "Zvinopisa",
+          "Kutonhora"
+        ],
+        "explain": "\"Zvinotonhora\" = It is cold.",
+        "explainFr": "« Zvinotonhora » = C'est froid."
+      },
+      {
+        "id": "sn-k4c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Yekare\" mean?",
+        "questionFr": "Que veut dire « Yekare » ?",
+        "correctAnswer": "Old (things)",
+        "options": [
+          "Old (things)",
+          "Head-tie",
+          "It is new",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "Vieux (objets)",
+        "optionsFr": [
+          "Vieux (objets)",
+          "Foulard",
+          "C'est neuf",
+          "C'est beau"
+        ],
+        "explain": "\"Yekare\" = Old (things).",
+        "explainFr": "« Yekare » = Vieux (objets)."
+      },
+      {
+        "id": "sn-k4c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Muriwo\" mean?",
+        "questionFr": "Que veut dire « Muriwo » ?",
+        "correctAnswer": "Greens, relish",
+        "options": [
+          "It is hot",
+          "Sadza",
+          "Greens, relish",
+          "Cold water"
+        ],
+        "correctAnswerFr": "Légumes, sauce",
+        "optionsFr": [
+          "C'est chaud",
+          "Sadza",
+          "Légumes, sauce",
+          "Eau froide"
+        ],
+        "explain": "\"Muriwo\" = the green-leaf relish eaten with sadza.",
+        "explainFr": "« Muriwo » = la sauce de feuilles vertes mangée avec le sadza."
+      },
+      {
+        "id": "sn-k4c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is heavy\" in Shona?",
+        "questionFr": "Comment dit-on « C'est lourd » en shona ?",
+        "correctAnswer": "Zvinorema",
+        "options": [
+          "Zvinodhura",
+          "Zvakareruka",
+          "Deredza mutengo",
+          "Zvinorema"
+        ],
+        "explain": "\"Zvinorema\" = It is heavy.",
+        "explainFr": "« Zvinorema » = C'est lourd."
+      },
+      {
+        "id": "sn-k4c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shoes, sandals\" in Shona?",
+        "questionFr": "Comment dit-on « Chaussures, sandales » en shona ?",
+        "correctAnswer": "Shangu",
+        "options": [
+          "Dhuku",
+          "Shangu",
+          "Yakanaka",
+          "Tarisa"
+        ],
+        "explain": "\"Shangu\" = Shoes, sandals.",
+        "explainFr": "« Shangu » = Chaussures, sandales."
+      },
+      {
+        "id": "sn-k4c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Diki\" mean?",
+        "questionFr": "Que veut dire « Diki » ?",
+        "correctAnswer": "Small",
+        "options": [
+          "Big",
+          "Cloth",
+          "Shirt",
+          "Small"
+        ],
+        "correctAnswerFr": "Petit",
+        "optionsFr": [
+          "Grand",
+          "Tissu",
+          "Chemise",
+          "Petit"
+        ],
+        "explain": "\"Diki\" = Small.",
+        "explainFr": "« Diki » = Petit."
+      },
+      {
+        "id": "sn-k4c7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is hot\" in Shona?",
+        "questionFr": "Comment dit-on « C'est chaud » en shona ?",
+        "correctAnswer": "Zvinopisa",
+        "options": [
+          "Zvinopisa",
+          "Zvinotonhora",
+          "Mvura inotonhora",
+          "Muriwo"
+        ],
+        "explain": "\"Kupisa\" = to be hot: \"zvinopisa\" = it is hot (food, water).",
+        "explainFr": "« Kupisa » = être chaud : « zvinopisa » = c'est chaud."
+      },
+      {
+        "id": "sn-k4c7-m9",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Tora mari.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Tora mari. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Tora mari.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sn-k4c7-m10",
+        "type": "type-answer",
+        "question": "Type \"Lower the price\" in Shona",
+        "questionFr": "Écris « Baisse le prix » en shona",
+        "correctAnswer": "Deredza mutengo",
+        "explain": "\"Deredza mutengo\" = Lower the price.",
+        "explainFr": "« Deredza mutengo » = Baisse le prix."
+      },
+      {
+        "id": "sn-k4c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Jira\" mean?",
+        "questionFr": "Que veut dire « Jira » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Hat, cap",
+          "Small",
+          "Wrap cloth",
+          "Cloth"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Petit",
+          "Pagne",
+          "Tissu"
+        ],
+        "explain": "\"Jira\" = Cloth.",
+        "explainFr": "« Jira » = Tissu."
+      },
+      {
+        "id": "sn-k4c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look\" in Shona?",
+        "questionFr": "Comment dit-on « Regarde » en shona ?",
+        "correctAnswer": "Tarisa",
+        "options": [
+          "Yakanaka",
+          "Tarisa",
+          "Dhuku",
+          "Yekare"
+        ],
+        "explain": "\"Tarisa\" = Look.",
+        "explainFr": "« Tarisa » = Regarde."
+      },
+      {
+        "id": "sn-k4c7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Zvakachipa\" mean?",
+        "questionFr": "Que veut dire « Zvakachipa » ?",
+        "correctAnswer": "It is cheap",
+        "options": [
+          "It is heavy",
+          "It is expensive",
+          "It is cheap",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "Ce n'est pas cher",
+        "optionsFr": [
+          "C'est lourd",
+          "C'est cher",
+          "Ce n'est pas cher",
+          "Baisse le prix"
+        ],
+        "explain": "\"Zvakachipa\" = It is cheap.",
+        "explainFr": "« Zvakachipa » = Ce n'est pas cher."
+      },
+      {
+        "id": "sn-k4c7-m14",
+        "type": "type-answer",
+        "question": "Type \"It is cheap\" in Shona",
+        "questionFr": "Écris « Ce n'est pas cher » en shona",
+        "correctAnswer": "Zvakachipa",
+        "explain": "\"Zvakachipa\" = It is cheap.",
+        "explainFr": "« Zvakachipa » = Ce n'est pas cher."
+      },
+      {
+        "id": "sn-k4c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Huru\" mean?",
+        "questionFr": "Que veut dire « Huru » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Big",
+          "Hat, cap",
+          "Wrap cloth",
+          "Shirt"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Grand",
+          "Chapeau, bonnet",
+          "Pagne",
+          "Chemise"
+        ],
+        "explain": "\"Huru\" = big; it changes with the thing: zambia huru, bhegi guru.",
+        "explainFr": "« Huru » = grand ; il change avec la chose : zambia huru, bhegi guru."
+      },
+      {
+        "id": "sn-k4c7-m16",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndipe zambia huru.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndipe zambia huru. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The big wrap cloth.",
+        "explainFr": "Le grand pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipe zambia huru.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k4c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Greens, relish\" in Shona?",
+        "questionFr": "Comment dit-on « Légumes, sauce » en shona ?",
+        "correctAnswer": "Muriwo",
+        "options": [
+          "Sadza",
+          "Mvura inotonhora",
+          "Zvinotonhora",
+          "Muriwo"
+        ],
+        "explain": "\"Muriwo\" = the green-leaf relish eaten with sadza.",
+        "explainFr": "« Muriwo » = la sauce de feuilles vertes mangée avec le sadza."
+      },
+      {
+        "id": "sn-k4c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-tie\" in Shona?",
+        "questionFr": "Comment dit-on « Foulard » en shona ?",
+        "correctAnswer": "Dhuku",
+        "options": [
+          "Shangu",
+          "Yekare",
+          "Yakanaka",
+          "Dhuku"
+        ],
+        "explain": "\"Dhuku\" = Head-tie.",
+        "explainFr": "« Dhuku » = Foulard."
+      },
+      {
+        "id": "sn-k4c7-q20",
+        "type": "multiple-choice",
+        "question": "Mai Moyo: \"Unoziva kutsanangura zvinhu!\" What does she say?",
+        "questionFr": "Mai Moyo : « Unoziva kutsanangura zvinhu ! » Que dit-elle ?",
+        "correctAnswer": "You can describe things!",
+        "options": [
+          "You can describe things!",
+          "You are late!",
+          "Go home!",
+          "Buy the cloth!"
+        ],
+        "correctAnswerFr": "Tu sais décrire les choses !",
+        "optionsFr": [
+          "Tu sais décrire les choses !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète le pagne !"
+        ],
+        "explain": "\"Zvinhu\" = things, \"kutsanangura\" = to explain, describe.",
+        "explainFr": "« Zvinhu » = les choses, « kutsanangura » = expliquer, décrire.",
+        "talk": {
+          "who": "ada",
+          "line": "Unoziva kutsanangura zvinhu!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-4
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
