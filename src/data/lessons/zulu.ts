@@ -40513,6 +40513,7847 @@ export const zuluLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-5
+  // >>> stage-6 (art/lessons/zulu_stage6.py)
+  {
+    "id": "zu-k6a-1",
+    "stageId": "zulu-stage-6",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Sipheke! Cooking with Mama",
+    "titleFr": "Sipheke ! Cuisiner avec Maman",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6a1-q1",
+        "type": "multiple-choice",
+        "question": "Nomsa is in Mama's kitchen. What does she say?",
+        "questionFr": "Nomsa est dans la cuisine de Maman. Que dit-elle ?",
+        "correctAnswer": "Come, let's cook!",
+        "options": [
+          "Come, let's cook!",
+          "Come, let's go to school!",
+          "Come, let's dance!",
+          "Come, let's sleep!"
+        ],
+        "correctAnswerFr": "Viens, cuisinons !",
+        "optionsFr": [
+          "Viens, cuisinons !",
+          "Viens, allons à l'école !",
+          "Viens, dansons !",
+          "Viens, dormons !"
+        ],
+        "explain": "\"Woza\" = come, \"sipheke\" = let us cook.",
+        "explainFr": "« Woza » = viens, « sipheke » = cuisinons.",
+        "talk": {
+          "who": "ada",
+          "line": "Woza, sipheke!",
+          "wave": true
+        }
+      },
+      {
+        "id": "zu-k6a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Pheka\" mean?",
+        "questionFr": "Que veut dire « Pheka » ?",
+        "correctAnswer": "Cook",
+        "options": [
+          "Put in",
+          "Stir",
+          "Cook",
+          "In the fire"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Mets dedans",
+          "Remue",
+          "Cuisine",
+          "Dans le feu"
+        ],
+        "explain": "\"Pheka\" = Cook.",
+        "explainFr": "« Pheka » = Cuisine."
+      },
+      {
+        "id": "zu-k6a1-q3",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Faka izinkuni emlilweni.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Faka izinkuni emlilweni. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "\"Faka\" = put in, \"emlilweni\" = in the fire. Tap the wood, then the fire.",
+        "explainFr": "« Faka » = mets, « emlilweni » = dans le feu. Touche le bois, puis le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Faka izinkuni emlilweni.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Emlilweni\" mean?",
+        "questionFr": "Que veut dire « Emlilweni » ?",
+        "correctAnswer": "In the fire",
+        "options": [
+          "Stir",
+          "Pot",
+          "In the fire",
+          "On the table"
+        ],
+        "correctAnswerFr": "Dans le feu",
+        "optionsFr": [
+          "Remue",
+          "Marmite",
+          "Dans le feu",
+          "Sur la table"
+        ],
+        "explain": "\"Umlilo\" = fire, \"emlilweni\" = in the fire (e- ... -ini = in).",
+        "explainFr": "« Umlilo » = feu, « emlilweni » = dans le feu (e- ... -ini = dans)."
+      },
+      {
+        "id": "zu-k6a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Govuza\" mean?",
+        "questionFr": "Que veut dire « Govuza » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "Pot",
+          "In the fire",
+          "Cook",
+          "Stir"
+        ],
+        "correctAnswerFr": "Remue",
+        "optionsFr": [
+          "Marmite",
+          "Dans le feu",
+          "Cuisine",
+          "Remue"
+        ],
+        "explain": "\"Govuza\" = Stir.",
+        "explainFr": "« Govuza » = Remue."
+      },
+      {
+        "id": "zu-k6a1-q6",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Faka usawoti esitshulwini.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Faka usawoti esitshulwini. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the salt on the table",
+          "Put the pepper in the soup"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le sel sur la table",
+          "Mets le piment dans la soupe"
+        ],
+        "explain": "\"Esitshulwini\" = into the stew: the pot on the fire.",
+        "explainFr": "« Esitshulwini » = dans le ragoût : la marmite sur le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Faka usawoti esitshulwini.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ibhodwe\" mean?",
+        "questionFr": "Que veut dire « Ibhodwe » ?",
+        "correctAnswer": "Pot",
+        "options": [
+          "In the fire",
+          "Stir",
+          "Pot",
+          "On the table"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Dans le feu",
+          "Remue",
+          "Marmite",
+          "Sur la table"
+        ],
+        "explain": "\"Ibhodwe\" = the cooking pot; the black three-legged pot sits right on the fire.",
+        "explainFr": "« Ibhodwe » = la marmite ; la marmite noire à trois pieds va directement sur le feu."
+      },
+      {
+        "id": "zu-k6a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Faka\" mean?",
+        "questionFr": "Que veut dire « Faka » ?",
+        "correctAnswer": "Put in",
+        "options": [
+          "Put in",
+          "In the fire",
+          "Pot",
+          "On the table"
+        ],
+        "correctAnswerFr": "Mets dedans",
+        "optionsFr": [
+          "Mets dedans",
+          "Dans le feu",
+          "Marmite",
+          "Sur la table"
+        ],
+        "explain": "\"Faka\" = Put in.",
+        "explainFr": "« Faka » = Mets dedans."
+      },
+      {
+        "id": "zu-k6a1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Faka upelepele esitshulwini, ngicela.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Faka upelepele esitshulwini, ngicela. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt in the soup",
+          "Put the pepper in the soup",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel dans la soupe",
+          "Mets le piment dans la soupe",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Pepper into the stew.",
+        "explainFr": "Le piment dans le ragoût.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Faka upelepele esitshulwini, ngicela.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Etafuleni\" mean?",
+        "questionFr": "Que veut dire « Etafuleni » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "In the fire",
+          "Put in",
+          "On the table",
+          "Pot"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Dans le feu",
+          "Mets dedans",
+          "Sur la table",
+          "Marmite"
+        ],
+        "explain": "\"Etafuleni\" = On the table.",
+        "explainFr": "« Etafuleni » = Sur la table."
+      },
+      {
+        "id": "zu-k6a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pot\" in Zulu?",
+        "questionFr": "Comment dit-on « Marmite » en zoulou ?",
+        "correctAnswer": "Ibhodwe",
+        "options": [
+          "Faka",
+          "Pheka",
+          "Ibhodwe",
+          "Emlilweni"
+        ],
+        "explain": "\"Ibhodwe\" = the cooking pot; the black three-legged pot sits right on the fire.",
+        "explainFr": "« Ibhodwe » = la marmite ; la marmite noire à trois pieds va directement sur le feu."
+      },
+      {
+        "id": "zu-k6a1-q12",
+        "type": "multiple-choice",
+        "question": "Nomsa says \"Govuza kancane.\" What should you do?",
+        "questionFr": "Nomsa dit « Govuza kancane. » Que dois-tu faire ?",
+        "correctAnswer": "Stir it slowly",
+        "options": [
+          "Stir it slowly",
+          "Eat it fast",
+          "Throw it away",
+          "Sell it"
+        ],
+        "correctAnswerFr": "La remuer doucement",
+        "optionsFr": [
+          "La remuer doucement",
+          "La manger vite",
+          "La jeter",
+          "La vendre"
+        ]
+      },
+      {
+        "id": "zu-k6a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Zulu?",
+        "questionFr": "Comment dit-on « Remue » en zoulou ?",
+        "correctAnswer": "Govuza",
+        "options": [
+          "Faka",
+          "Etafuleni",
+          "Govuza",
+          "Pheka"
+        ],
+        "explain": "\"Govuza\" = Stir.",
+        "explainFr": "« Govuza » = Remue."
+      },
+      {
+        "id": "zu-k6a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cook\" in Zulu?",
+        "questionFr": "Comment dit-on « Cuisine » en zoulou ?",
+        "correctAnswer": "Pheka",
+        "options": [
+          "Ibhodwe",
+          "Pheka",
+          "Govuza",
+          "Emlilweni"
+        ],
+        "explain": "\"Pheka\" = Cook.",
+        "explainFr": "« Pheka » = Cuisine."
+      },
+      {
+        "id": "zu-k6a1-q15",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Beka amapuleti etafuleni.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Beka amapuleti etafuleni. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the salt on the table",
+          "Put the pepper on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le sel sur la table",
+          "Mets le piment sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Plates on the table.",
+        "explainFr": "Les assiettes sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Beka amapuleti etafuleni.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put in\" in Zulu?",
+        "questionFr": "Comment dit-on « Mets dedans » en zoulou ?",
+        "correctAnswer": "Faka",
+        "options": [
+          "Ibhodwe",
+          "Govuza",
+          "Emlilweni",
+          "Faka"
+        ],
+        "explain": "\"Faka\" = Put in.",
+        "explainFr": "« Faka » = Mets dedans."
+      },
+      {
+        "id": "zu-k6a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"In the fire\" in Zulu?",
+        "questionFr": "Comment dit-on « Dans le feu » en zoulou ?",
+        "correctAnswer": "Emlilweni",
+        "options": [
+          "Govuza",
+          "Faka",
+          "Emlilweni",
+          "Etafuleni"
+        ],
+        "explain": "\"Umlilo\" = fire, \"emlilweni\" = in the fire (e- ... -ini = in).",
+        "explainFr": "« Umlilo » = feu, « emlilweni » = dans le feu (e- ... -ini = dans)."
+      },
+      {
+        "id": "zu-k6a1-q18",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Sibathathu. Letha amapuleti amathathu.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Sibathathu. Letha amapuleti amathathu. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three people, three plates.",
+        "explainFr": "Trois personnes, trois assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sibathathu. Letha amapuleti amathathu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k6a1-q19",
+        "type": "type-answer",
+        "question": "Type \"Cook\" in Zulu",
+        "questionFr": "Écris « Cuisine » en zoulou",
+        "correctAnswer": "Pheka",
+        "explain": "\"Pheka\" = Cook.",
+        "explainFr": "« Pheka » = Cuisine."
+      },
+      {
+        "id": "zu-k6a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the table\" in Zulu?",
+        "questionFr": "Comment dit-on « Sur la table » en zoulou ?",
+        "correctAnswer": "Etafuleni",
+        "options": [
+          "Ibhodwe",
+          "Govuza",
+          "Etafuleni",
+          "Faka"
+        ],
+        "explain": "\"Etafuleni\" = On the table.",
+        "explainFr": "« Etafuleni » = Sur la table."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6a-2",
+    "stageId": "zulu-stage-6",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ngilambile: hungry, thirsty, full",
+    "titleFr": "Ngilambile : faim, soif, rassasié",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6a2-q1",
+        "type": "multiple-choice",
+        "question": "Sipho comes home from school: \"Ngilambile!\" How is he?",
+        "questionFr": "Sipho rentre de l'école : « Ngilambile ! » Comment va-t-il ?",
+        "correctAnswer": "Hungry",
+        "options": [
+          "Hungry",
+          "Thirsty",
+          "Full",
+          "Sick"
+        ],
+        "correctAnswerFr": "Il a faim",
+        "optionsFr": [
+          "Il a faim",
+          "Il a soif",
+          "Il a assez mangé",
+          "Il est malade"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Mama, ngilambile!"
+        }
+      },
+      {
+        "id": "zu-k6a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ngilambile\" mean?",
+        "questionFr": "Que veut dire « Ngilambile » ?",
+        "correctAnswer": "I'm hungry",
+        "options": [
+          "That's enough",
+          "I'm hungry",
+          "I'm thirsty",
+          "Some more"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "C'est assez",
+          "J'ai faim",
+          "J'ai soif",
+          "Encore"
+        ],
+        "explain": "\"Ngilambile\" = I'm hungry.",
+        "explainFr": "« Ngilambile » = J'ai faim."
+      },
+      {
+        "id": "zu-k6a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ngomile\" mean?",
+        "questionFr": "Que veut dire « Ngomile » ?",
+        "correctAnswer": "I'm thirsty",
+        "options": [
+          "I'm hungry",
+          "I'm thirsty",
+          "Some more",
+          "Eat"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "J'ai faim",
+          "J'ai soif",
+          "Encore",
+          "Manger"
+        ],
+        "explain": "\"Ngomile\" = I'm thirsty.",
+        "explainFr": "« Ngomile » = J'ai soif."
+      },
+      {
+        "id": "zu-k6a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ngisuthi\" mean?",
+        "questionFr": "Que veut dire « Ngisuthi » ?",
+        "correctAnswer": "I'm full",
+        "options": [
+          "I'm thirsty",
+          "Some more",
+          "I'm full",
+          "I'm hungry"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai soif",
+          "Encore",
+          "J'ai assez mangé",
+          "J'ai faim"
+        ],
+        "explain": "\"Ngisuthi\" = I'm full.",
+        "explainFr": "« Ngisuthi » = J'ai assez mangé."
+      },
+      {
+        "id": "zu-k6a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Ulambile? Thinta isisu sakho.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Ulambile? Thinta isisu sakho. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "Hungry? Touch your belly.",
+        "explainFr": "Tu as faim ? Touche ton ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Ulambile? Thinta isisu sakho.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k6a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dla\" mean?",
+        "questionFr": "Que veut dire « Dla » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "That's enough",
+          "Eat",
+          "I'm thirsty",
+          "I'm full"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "C'est assez",
+          "Manger",
+          "J'ai soif",
+          "J'ai assez mangé"
+        ],
+        "explain": "\"Dla\" = Eat.",
+        "explainFr": "« Dla » = Manger."
+      },
+      {
+        "id": "zu-k6a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Okunye\" mean?",
+        "questionFr": "Que veut dire « Okunye » ?",
+        "correctAnswer": "Some more",
+        "options": [
+          "Some more",
+          "I'm full",
+          "I'm thirsty",
+          "That's enough"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Encore",
+          "J'ai assez mangé",
+          "J'ai soif",
+          "C'est assez"
+        ],
+        "explain": "\"Okunye\" = Some more.",
+        "explainFr": "« Okunye » = Encore."
+      },
+      {
+        "id": "zu-k6a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kwanele\" mean?",
+        "questionFr": "Que veut dire « Kwanele » ?",
+        "correctAnswer": "That's enough",
+        "options": [
+          "That's enough",
+          "Eat",
+          "I'm hungry",
+          "I'm full"
+        ],
+        "correctAnswerFr": "C'est assez",
+        "optionsFr": [
+          "C'est assez",
+          "Manger",
+          "J'ai faim",
+          "J'ai assez mangé"
+        ],
+        "explain": "\"Kwanele\" = That's enough.",
+        "explainFr": "« Kwanele » = C'est assez."
+      },
+      {
+        "id": "zu-k6a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Womile? Phuza amanzi.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Womile? Phuza amanzi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Thirsty? Drink water.",
+        "explainFr": "Soif ? Bois de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Womile? Phuza amanzi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k6a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Some more\" in Zulu?",
+        "questionFr": "Comment dit-on « Encore » en zoulou ?",
+        "correctAnswer": "Okunye",
+        "options": [
+          "Ngisuthi",
+          "Ngomile",
+          "Okunye",
+          "Ngilambile"
+        ],
+        "explain": "\"Okunye\" = Some more.",
+        "explainFr": "« Okunye » = Encore."
+      },
+      {
+        "id": "zu-k6a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm thirsty\" in Zulu?",
+        "questionFr": "Comment dit-on « J'ai soif » en zoulou ?",
+        "correctAnswer": "Ngomile",
+        "options": [
+          "Dla",
+          "Ngilambile",
+          "Ngisuthi",
+          "Ngomile"
+        ],
+        "explain": "\"Ngomile\" = I'm thirsty.",
+        "explainFr": "« Ngomile » = J'ai soif."
+      },
+      {
+        "id": "zu-k6a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm hungry\" in Zulu?",
+        "questionFr": "Comment dit-on « J'ai faim » en zoulou ?",
+        "correctAnswer": "Ngilambile",
+        "options": [
+          "Dla",
+          "Ngisuthi",
+          "Ngilambile",
+          "Okunye"
+        ],
+        "explain": "\"Ngilambile\" = I'm hungry.",
+        "explainFr": "« Ngilambile » = J'ai faim."
+      },
+      {
+        "id": "zu-k6a2-q13",
+        "type": "multiple-choice",
+        "question": "Mama offers more food. You are full. You say:",
+        "questionFr": "Maman propose encore à manger. Tu as assez mangé. Tu dis :",
+        "correctAnswer": "Ngiyabonga, ngisuthi",
+        "options": [
+          "Ngiyabonga, ngisuthi",
+          "Ngilambile kakhulu",
+          "Ngicela okunye",
+          "Angazi"
+        ]
+      },
+      {
+        "id": "zu-k6a2-q14",
+        "type": "type-answer",
+        "question": "Type \"I'm full\" in Zulu",
+        "questionFr": "Écris « J'ai assez mangé » en zoulou",
+        "correctAnswer": "Ngisuthi",
+        "explain": "\"Ngisuthi\" = I'm full.",
+        "explainFr": "« Ngisuthi » = J'ai assez mangé."
+      },
+      {
+        "id": "zu-k6a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"That's enough\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est assez » en zoulou ?",
+        "correctAnswer": "Kwanele",
+        "options": [
+          "Kwanele",
+          "Dla",
+          "Okunye",
+          "Ngomile"
+        ],
+        "explain": "\"Kwanele\" = That's enough.",
+        "explainFr": "« Kwanele » = C'est assez."
+      },
+      {
+        "id": "zu-k6a2-q16",
+        "type": "type-answer",
+        "question": "Type \"I'm thirsty\" in Zulu",
+        "questionFr": "Écris « J'ai soif » en zoulou",
+        "correctAnswer": "Ngomile",
+        "explain": "\"Ngomile\" = I'm thirsty.",
+        "explainFr": "« Ngomile » = J'ai soif."
+      },
+      {
+        "id": "zu-k6a2-q17",
+        "type": "multiple-choice",
+        "question": "Themba wants more food. What does he say?",
+        "questionFr": "Themba veut encore à manger. Que dit-il ?",
+        "correctAnswer": "Ngicela okunye",
+        "options": [
+          "Ngicela okunye",
+          "Kwanele",
+          "Ngisuthi",
+          "Sala kahle"
+        ]
+      },
+      {
+        "id": "zu-k6a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm full\" in Zulu?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en zoulou ?",
+        "correctAnswer": "Ngisuthi",
+        "options": [
+          "Kwanele",
+          "Dla",
+          "Okunye",
+          "Ngisuthi"
+        ],
+        "explain": "\"Ngisuthi\" = I'm full.",
+        "explainFr": "« Ngisuthi » = J'ai assez mangé."
+      },
+      {
+        "id": "zu-k6a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat\" in Zulu?",
+        "questionFr": "Comment dit-on « Manger » en zoulou ?",
+        "correctAnswer": "Dla",
+        "options": [
+          "Okunye",
+          "Ngilambile",
+          "Kwanele",
+          "Dla"
+        ],
+        "explain": "\"Dla\" = Eat.",
+        "explainFr": "« Dla » = Manger."
+      },
+      {
+        "id": "zu-k6a2-q20",
+        "type": "type-answer",
+        "question": "Type \"I'm hungry\" in Zulu",
+        "questionFr": "Écris « J'ai faim » en zoulou",
+        "correctAnswer": "Ngilambile",
+        "explain": "\"Ngilambile\" = I'm hungry.",
+        "explainFr": "« Ngilambile » = J'ai faim."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6a-3",
+    "stageId": "zulu-stage-6",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ukudla kwesiZulu: Zulu food",
+    "titleFr": "Ukudla kwesiZulu : la cuisine zouloue",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6a3-q1",
+        "type": "multiple-choice",
+        "question": "Mama cooks pumpkin with maize meal. What is it?",
+        "questionFr": "Maman cuit de la courge avec de la farine de maïs. Qu'est-ce que c'est ?",
+        "correctAnswer": "Isijingi",
+        "options": [
+          "Isijingi",
+          "Ujeqe",
+          "Inyama",
+          "Amasi"
+        ]
+      },
+      {
+        "id": "zu-k6a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Isijingi\" mean?",
+        "questionFr": "Que veut dire « Isijingi » ?",
+        "correctAnswer": "Pumpkin and maize porridge",
+        "options": [
+          "Pumpkin and maize porridge",
+          "Samp and beans",
+          "Meat",
+          "Beans"
+        ],
+        "correctAnswerFr": "Bouillie de courge et maïs",
+        "optionsFr": [
+          "Bouillie de courge et maïs",
+          "Maïs concassé et haricots",
+          "Viande",
+          "Haricots"
+        ],
+        "explain": "\"Isijingi\" = pumpkin cooked with maize meal: sweet, soft and orange.",
+        "explainFr": "« Isijingi » = courge cuite avec de la farine de maïs : douce et orange."
+      },
+      {
+        "id": "zu-k6a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Umngqusho\" mean?",
+        "questionFr": "Que veut dire « Umngqusho » ?",
+        "correctAnswer": "Samp and beans",
+        "options": [
+          "Samp and beans",
+          "Steamed bread",
+          "Wild greens",
+          "Beans"
+        ],
+        "correctAnswerFr": "Maïs concassé et haricots",
+        "optionsFr": [
+          "Maïs concassé et haricots",
+          "Pain cuit à la vapeur",
+          "Légumes verts sauvages",
+          "Haricots"
+        ],
+        "explain": "\"Umngqusho\" = samp (crushed dried maize) cooked slowly with beans.",
+        "explainFr": "« Umngqusho » = maïs séché concassé cuit lentement avec des haricots."
+      },
+      {
+        "id": "zu-k6a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ujeqe\" mean?",
+        "questionFr": "Que veut dire « Ujeqe » ?",
+        "correctAnswer": "Steamed bread",
+        "options": [
+          "Samp and beans",
+          "Meat",
+          "Steamed bread",
+          "Wild greens"
+        ],
+        "correctAnswerFr": "Pain cuit à la vapeur",
+        "optionsFr": [
+          "Maïs concassé et haricots",
+          "Viande",
+          "Pain cuit à la vapeur",
+          "Légumes verts sauvages"
+        ],
+        "explain": "\"Ujeqe\" = Steamed bread.",
+        "explainFr": "« Ujeqe » = Pain cuit à la vapeur."
+      },
+      {
+        "id": "zu-k6a3-q5",
+        "type": "multiple-choice",
+        "question": "For a big family day Mama cooks crushed maize with beans for hours. What is it?",
+        "questionFr": "Pour une grande journée de famille, Maman cuit du maïs concassé avec des haricots pendant des heures. Qu'est-ce que c'est ?",
+        "correctAnswer": "Umngqusho",
+        "options": [
+          "Umngqusho",
+          "Ujeqe",
+          "Imifino",
+          "Itiye"
+        ]
+      },
+      {
+        "id": "zu-k6a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Inyama\" mean?",
+        "questionFr": "Que veut dire « Inyama » ?",
+        "correctAnswer": "Meat",
+        "options": [
+          "Steamed bread",
+          "Samp and beans",
+          "Meat",
+          "Wild greens"
+        ],
+        "correctAnswerFr": "Viande",
+        "optionsFr": [
+          "Pain cuit à la vapeur",
+          "Maïs concassé et haricots",
+          "Viande",
+          "Légumes verts sauvages"
+        ],
+        "explain": "\"Inyama\" = Meat.",
+        "explainFr": "« Inyama » = Viande."
+      },
+      {
+        "id": "zu-k6a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Imifino\" mean?",
+        "questionFr": "Que veut dire « Imifino » ?",
+        "correctAnswer": "Wild greens",
+        "options": [
+          "Wild greens",
+          "Meat",
+          "Samp and beans",
+          "Beans"
+        ],
+        "correctAnswerFr": "Légumes verts sauvages",
+        "optionsFr": [
+          "Légumes verts sauvages",
+          "Viande",
+          "Maïs concassé et haricots",
+          "Haricots"
+        ],
+        "explain": "\"Imifino\" = Wild greens.",
+        "explainFr": "« Imifino » = Légumes verts sauvages."
+      },
+      {
+        "id": "zu-k6a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ubhontshisi\" mean?",
+        "questionFr": "Que veut dire « Ubhontshisi » ?",
+        "correctAnswer": "Beans",
+        "options": [
+          "Steamed bread",
+          "Meat",
+          "Wild greens",
+          "Beans"
+        ],
+        "correctAnswerFr": "Haricots",
+        "optionsFr": [
+          "Pain cuit à la vapeur",
+          "Viande",
+          "Légumes verts sauvages",
+          "Haricots"
+        ],
+        "explain": "\"Ubhontshisi\" = Beans.",
+        "explainFr": "« Ubhontshisi » = Haricots."
+      },
+      {
+        "id": "zu-k6a3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Uphuthu luvuthiwe. Lulethe.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Uphuthu luvuthiwe. Lulethe. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "The porridge is cooked: bring it.",
+        "explainFr": "La bouillie est cuite : apporte-la.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Uphuthu luvuthiwe. Lulethe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k6a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Zulu?",
+        "questionFr": "Comment dit-on « Viande » en zoulou ?",
+        "correctAnswer": "Inyama",
+        "options": [
+          "Imifino",
+          "Inyama",
+          "Isijingi",
+          "Umngqusho"
+        ],
+        "explain": "\"Inyama\" = Meat.",
+        "explainFr": "« Inyama » = Viande."
+      },
+      {
+        "id": "zu-k6a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Samp and beans\" in Zulu?",
+        "questionFr": "Comment dit-on « Maïs concassé et haricots » en zoulou ?",
+        "correctAnswer": "Umngqusho",
+        "options": [
+          "Isijingi",
+          "Inyama",
+          "Imifino",
+          "Umngqusho"
+        ],
+        "explain": "\"Umngqusho\" = samp (crushed dried maize) cooked slowly with beans.",
+        "explainFr": "« Umngqusho » = maïs séché concassé cuit lentement avec des haricots."
+      },
+      {
+        "id": "zu-k6a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Steamed bread\" in Zulu?",
+        "questionFr": "Comment dit-on « Pain cuit à la vapeur » en zoulou ?",
+        "correctAnswer": "Ujeqe",
+        "options": [
+          "Isijingi",
+          "Ubhontshisi",
+          "Ujeqe",
+          "Imifino"
+        ],
+        "explain": "\"Ujeqe\" = Steamed bread.",
+        "explainFr": "« Ujeqe » = Pain cuit à la vapeur."
+      },
+      {
+        "id": "zu-k6a3-q13",
+        "type": "multiple-choice",
+        "question": "Uphuthu with sour milk is a favourite. What is the sour milk?",
+        "questionFr": "Uphuthu avec du lait caillé, un régal. Comment dit-on lait caillé ?",
+        "correctAnswer": "Amasi",
+        "options": [
+          "Amasi",
+          "Ujeqe",
+          "Inyama",
+          "Umngqusho"
+        ],
+        "explain": "Amasi is milk left to sour in a gourd or pot; mixed with crumbly uphuthu it is a classic Zulu meal.",
+        "explainFr": "L'amasi est du lait laissé cailler ; avec l'uphuthu émietté, c'est un plat zoulou classique."
+      },
+      {
+        "id": "zu-k6a3-q14",
+        "type": "type-answer",
+        "question": "Type \"Samp and beans\" in Zulu",
+        "questionFr": "Écris « Maïs concassé et haricots » en zoulou",
+        "correctAnswer": "Umngqusho",
+        "explain": "\"Umngqusho\" = samp (crushed dried maize) cooked slowly with beans.",
+        "explainFr": "« Umngqusho » = maïs séché concassé cuit lentement avec des haricots."
+      },
+      {
+        "id": "zu-k6a3-q15",
+        "type": "type-answer",
+        "question": "Type \"Pumpkin and maize porridge\" in Zulu",
+        "questionFr": "Écris « Bouillie de courge et maïs » en zoulou",
+        "correctAnswer": "Isijingi",
+        "explain": "\"Isijingi\" = pumpkin cooked with maize meal: sweet, soft and orange.",
+        "explainFr": "« Isijingi » = courge cuite avec de la farine de maïs : douce et orange."
+      },
+      {
+        "id": "zu-k6a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pumpkin and maize porridge\" in Zulu?",
+        "questionFr": "Comment dit-on « Bouillie de courge et maïs » en zoulou ?",
+        "correctAnswer": "Isijingi",
+        "options": [
+          "Isijingi",
+          "Umngqusho",
+          "Ubhontshisi",
+          "Inyama"
+        ],
+        "explain": "\"Isijingi\" = pumpkin cooked with maize meal: sweet, soft and orange.",
+        "explainFr": "« Isijingi » = courge cuite avec de la farine de maïs : douce et orange."
+      },
+      {
+        "id": "zu-k6a3-q17",
+        "type": "type-answer",
+        "question": "Tell Mama what you want: meat.",
+        "questionFr": "Dis à Maman ce que tu veux : de la viande.",
+        "correctAnswer": "Ngifuna inyama"
+      },
+      {
+        "id": "zu-k6a3-q18",
+        "type": "type-answer",
+        "question": "Type \"Steamed bread\" in Zulu",
+        "questionFr": "Écris « Pain cuit à la vapeur » en zoulou",
+        "correctAnswer": "Ujeqe",
+        "explain": "\"Ujeqe\" = Steamed bread.",
+        "explainFr": "« Ujeqe » = Pain cuit à la vapeur."
+      },
+      {
+        "id": "zu-k6a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beans\" in Zulu?",
+        "questionFr": "Comment dit-on « Haricots » en zoulou ?",
+        "correctAnswer": "Ubhontshisi",
+        "options": [
+          "Ubhontshisi",
+          "Inyama",
+          "Umngqusho",
+          "Imifino"
+        ],
+        "explain": "\"Ubhontshisi\" = Beans.",
+        "explainFr": "« Ubhontshisi » = Haricots."
+      },
+      {
+        "id": "zu-k6a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wild greens\" in Zulu?",
+        "questionFr": "Comment dit-on « Légumes verts sauvages » en zoulou ?",
+        "correctAnswer": "Imifino",
+        "options": [
+          "Isijingi",
+          "Umngqusho",
+          "Imifino",
+          "Ubhontshisi"
+        ],
+        "explain": "\"Imifino\" = Wild greens.",
+        "explainFr": "« Imifino » = Légumes verts sauvages."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6a-4",
+    "stageId": "zulu-stage-6",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ukudla kosuku: meals of the day",
+    "titleFr": "Ukudla kosuku : les repas de la journée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6a4-q1",
+        "type": "multiple-choice",
+        "question": "Mama: \"Ukudla kwasekuseni! Itiye nesinkwa.\" Which meal?",
+        "questionFr": "Maman : « Ukudla kwasekuseni ! Itiye nesinkwa. » Quel repas ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Breakfast",
+          "Lunch",
+          "Dinner",
+          "A party"
+        ],
+        "correctAnswerFr": "Le petit-déjeuner",
+        "optionsFr": [
+          "Le petit-déjeuner",
+          "Le déjeuner",
+          "Le dîner",
+          "Une fête"
+        ]
+      },
+      {
+        "id": "zu-k6a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ukudla kwasekuseni\" mean?",
+        "questionFr": "Que veut dire « Ukudla kwasekuseni » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Bowl, dish",
+          "With both hands",
+          "Lunch",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Bol, plat",
+          "À deux mains",
+          "Déjeuner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Ukudla kwasekuseni\" = the food of the morning.",
+        "explainFr": "« Ukudla kwasekuseni » = la nourriture du matin."
+      },
+      {
+        "id": "zu-k6a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ukudla kwasemini\" mean?",
+        "questionFr": "Que veut dire « Ukudla kwasemini » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Breakfast",
+          "Lunch",
+          "Bowl, dish",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Déjeuner",
+          "Bol, plat",
+          "Dîner"
+        ],
+        "explain": "\"Ukudla kwasemini\" = Lunch.",
+        "explainFr": "« Ukudla kwasemini » = Déjeuner."
+      },
+      {
+        "id": "zu-k6a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ukudla kwakusihlwa\" mean?",
+        "questionFr": "Que veut dire « Ukudla kwakusihlwa » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "With both hands",
+          "Let's eat",
+          "Dinner",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "À deux mains",
+          "Mangeons",
+          "Dîner",
+          "Déjeuner"
+        ],
+        "explain": "\"Ukudla kwakusihlwa\" = Dinner.",
+        "explainFr": "« Ukudla kwakusihlwa » = Dîner."
+      },
+      {
+        "id": "zu-k6a4-q5",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Ukudla kwasemini! Sibahlanu.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Ukudla kwasemini! Sibahlanu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ukudla kwasemini! Sibahlanu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k6a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Masidle\" mean?",
+        "questionFr": "Que veut dire « Masidle » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Lunch",
+          "Bowl, dish",
+          "Let's eat",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Déjeuner",
+          "Bol, plat",
+          "Mangeons",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Masidle\" = Let's eat.",
+        "explainFr": "« Masidle » = Mangeons."
+      },
+      {
+        "id": "zu-k6a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Isitsha\" mean?",
+        "questionFr": "Que veut dire « Isitsha » ?",
+        "correctAnswer": "Bowl, dish",
+        "options": [
+          "Breakfast",
+          "Bowl, dish",
+          "Let's eat",
+          "With both hands"
+        ],
+        "correctAnswerFr": "Bol, plat",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Bol, plat",
+          "Mangeons",
+          "À deux mains"
+        ],
+        "explain": "\"Isitsha\" = Bowl, dish.",
+        "explainFr": "« Isitsha » = Bol, plat."
+      },
+      {
+        "id": "zu-k6a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ngezandla zombili\" mean?",
+        "questionFr": "Que veut dire « Ngezandla zombili » ?",
+        "correctAnswer": "With both hands",
+        "options": [
+          "Lunch",
+          "Let's eat",
+          "Bowl, dish",
+          "With both hands"
+        ],
+        "correctAnswerFr": "À deux mains",
+        "optionsFr": [
+          "Déjeuner",
+          "Mangeons",
+          "Bol, plat",
+          "À deux mains"
+        ],
+        "explain": "\"Ngezandla zombili\" = With both hands.",
+        "explainFr": "« Ngezandla zombili » = À deux mains."
+      },
+      {
+        "id": "zu-k6a4-q9",
+        "type": "multiple-choice",
+        "question": "A neighbour walks past while you eat. What do you say?",
+        "questionFr": "Un voisin passe pendant que tu manges. Que dis-tu ?",
+        "correctAnswer": "Woza udle!",
+        "options": [
+          "Woza udle!",
+          "Sala kahle!",
+          "Ngicela ukwehla lapha!",
+          "Uxolo!"
+        ],
+        "explain": "Inviting a passer-by to share the food is good manners.",
+        "explainFr": "Inviter un passant à partager le repas est poli."
+      },
+      {
+        "id": "zu-k6a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"With both hands\" in Zulu?",
+        "questionFr": "Comment dit-on « À deux mains » en zoulou ?",
+        "correctAnswer": "Ngezandla zombili",
+        "options": [
+          "Masidle",
+          "Ngezandla zombili",
+          "Isitsha",
+          "Ukudla kwasekuseni"
+        ],
+        "explain": "\"Ngezandla zombili\" = With both hands.",
+        "explainFr": "« Ngezandla zombili » = À deux mains."
+      },
+      {
+        "id": "zu-k6a4-q11",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Zulu",
+        "questionFr": "Écris « Petit-déjeuner » en zoulou",
+        "correctAnswer": "Ukudla kwasekuseni",
+        "explain": "\"Ukudla kwasekuseni\" = the food of the morning.",
+        "explainFr": "« Ukudla kwasekuseni » = la nourriture du matin."
+      },
+      {
+        "id": "zu-k6a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bowl, dish\" in Zulu?",
+        "questionFr": "Comment dit-on « Bol, plat » en zoulou ?",
+        "correctAnswer": "Isitsha",
+        "options": [
+          "Masidle",
+          "Isitsha",
+          "Ngezandla zombili",
+          "Ukudla kwasekuseni"
+        ],
+        "explain": "\"Isitsha\" = Bowl, dish.",
+        "explainFr": "« Isitsha » = Bol, plat."
+      },
+      {
+        "id": "zu-k6a4-q13",
+        "type": "multiple-choice",
+        "question": "Mkhulu passes you a dish. How do you take it?",
+        "questionFr": "Mkhulu te passe un plat. Comment le prends-tu ?",
+        "correctAnswer": "Ngezandla zombili",
+        "options": [
+          "Ngezandla zombili",
+          "With one finger",
+          "With your foot",
+          "You leave it"
+        ],
+        "correctAnswerFr": "Ngezandla zombili",
+        "optionsFr": [
+          "Ngezandla zombili",
+          "Avec un doigt",
+          "Avec le pied",
+          "Tu le laisses"
+        ],
+        "explain": "Take things from an elder with both hands, or with the right hand touching the left arm: it shows respect.",
+        "explainFr": "On prend ce que donne un ancien à deux mains : c'est du respect."
+      },
+      {
+        "id": "zu-k6a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Zulu?",
+        "questionFr": "Comment dit-on « Déjeuner » en zoulou ?",
+        "correctAnswer": "Ukudla kwasemini",
+        "options": [
+          "Ngezandla zombili",
+          "Ukudla kwasekuseni",
+          "Ukudla kwasemini",
+          "Masidle"
+        ],
+        "explain": "\"Ukudla kwasemini\" = Lunch.",
+        "explainFr": "« Ukudla kwasemini » = Déjeuner."
+      },
+      {
+        "id": "zu-k6a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Zulu?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en zoulou ?",
+        "correctAnswer": "Ukudla kwasekuseni",
+        "options": [
+          "Masidle",
+          "Ukudla kwasekuseni",
+          "Isitsha",
+          "Ngezandla zombili"
+        ],
+        "explain": "\"Ukudla kwasekuseni\" = the food of the morning.",
+        "explainFr": "« Ukudla kwasekuseni » = la nourriture du matin."
+      },
+      {
+        "id": "zu-k6a4-q16",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Zulu",
+        "questionFr": "Écris « Dîner » en zoulou",
+        "correctAnswer": "Ukudla kwakusihlwa",
+        "explain": "\"Ukudla kwakusihlwa\" = Dinner.",
+        "explainFr": "« Ukudla kwakusihlwa » = Dîner."
+      },
+      {
+        "id": "zu-k6a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Ukudla kwakusihlwa! Thatha, uhlale. Masidle!\"",
+        "questionFr": "Fais ce que demande Nomsa : « Ukudla kwakusihlwa! Thatha, uhlale. Masidle! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner: let us eat!",
+        "explainFr": "Le dîner : mangeons !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ukudla kwakusihlwa! Thatha, uhlale. Masidle!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k6a4-q18",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Zulu",
+        "questionFr": "Écris « Déjeuner » en zoulou",
+        "correctAnswer": "Ukudla kwasemini",
+        "explain": "\"Ukudla kwasemini\" = Lunch.",
+        "explainFr": "« Ukudla kwasemini » = Déjeuner."
+      },
+      {
+        "id": "zu-k6a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's eat\" in Zulu?",
+        "questionFr": "Comment dit-on « Mangeons » en zoulou ?",
+        "correctAnswer": "Masidle",
+        "options": [
+          "Isitsha",
+          "Ngezandla zombili",
+          "Masidle",
+          "Ukudla kwasekuseni"
+        ],
+        "explain": "\"Masidle\" = Let's eat.",
+        "explainFr": "« Masidle » = Mangeons."
+      },
+      {
+        "id": "zu-k6a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Zulu?",
+        "questionFr": "Comment dit-on « Dîner » en zoulou ?",
+        "correctAnswer": "Ukudla kwakusihlwa",
+        "options": [
+          "Masidle",
+          "Ukudla kwasemini",
+          "Ukudla kwakusihlwa",
+          "Ukudla kwasekuseni"
+        ],
+        "explain": "\"Ukudla kwakusihlwa\" = Dinner.",
+        "explainFr": "« Ukudla kwakusihlwa » = Dîner."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6a-5",
+    "stageId": "zulu-stage-6",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the kitchen chest",
+    "titleFr": "Révision : le coffre de la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the table\" in Zulu?",
+        "questionFr": "Comment dit-on « Sur la table » en zoulou ?",
+        "correctAnswer": "Etafuleni",
+        "options": [
+          "Ibhodwe",
+          "Govuza",
+          "Etafuleni",
+          "Faka"
+        ],
+        "explain": "\"Etafuleni\" = On the table.",
+        "explainFr": "« Etafuleni » = Sur la table."
+      },
+      {
+        "id": "zu-k6a5-q2",
+        "type": "multiple-choice",
+        "question": "Mama cooks pumpkin with maize meal. What is it?",
+        "questionFr": "Maman cuit de la courge avec de la farine de maïs. Qu'est-ce que c'est ?",
+        "correctAnswer": "Isijingi",
+        "options": [
+          "Isijingi",
+          "Ujeqe",
+          "Inyama",
+          "Amasi"
+        ]
+      },
+      {
+        "id": "zu-k6a5-q3",
+        "type": "type-answer",
+        "question": "Type \"Cook\" in Zulu",
+        "questionFr": "Écris « Cuisine » en zoulou",
+        "correctAnswer": "Pheka",
+        "explain": "\"Pheka\" = Cook.",
+        "explainFr": "« Pheka » = Cuisine."
+      },
+      {
+        "id": "zu-k6a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pot\" in Zulu?",
+        "questionFr": "Comment dit-on « Marmite » en zoulou ?",
+        "correctAnswer": "Ibhodwe",
+        "options": [
+          "Faka",
+          "Pheka",
+          "Ibhodwe",
+          "Emlilweni"
+        ],
+        "explain": "\"Ibhodwe\" = the cooking pot; the black three-legged pot sits right on the fire.",
+        "explainFr": "« Ibhodwe » = la marmite ; la marmite noire à trois pieds va directement sur le feu."
+      },
+      {
+        "id": "zu-k6a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Umngqusho\" mean?",
+        "questionFr": "Que veut dire « Umngqusho » ?",
+        "correctAnswer": "Samp and beans",
+        "options": [
+          "Samp and beans",
+          "Steamed bread",
+          "Wild greens",
+          "Beans"
+        ],
+        "correctAnswerFr": "Maïs concassé et haricots",
+        "optionsFr": [
+          "Maïs concassé et haricots",
+          "Pain cuit à la vapeur",
+          "Légumes verts sauvages",
+          "Haricots"
+        ],
+        "explain": "\"Umngqusho\" = samp (crushed dried maize) cooked slowly with beans.",
+        "explainFr": "« Umngqusho » = maïs séché concassé cuit lentement avec des haricots."
+      },
+      {
+        "id": "zu-k6a5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Womile? Phuza amanzi.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Womile? Phuza amanzi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Thirsty? Drink water.",
+        "explainFr": "Soif ? Bois de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Womile? Phuza amanzi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k6a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beans\" in Zulu?",
+        "questionFr": "Comment dit-on « Haricots » en zoulou ?",
+        "correctAnswer": "Ubhontshisi",
+        "options": [
+          "Ubhontshisi",
+          "Inyama",
+          "Umngqusho",
+          "Imifino"
+        ],
+        "explain": "\"Ubhontshisi\" = Beans.",
+        "explainFr": "« Ubhontshisi » = Haricots."
+      },
+      {
+        "id": "zu-k6a5-q8",
+        "type": "multiple-choice",
+        "question": "A neighbour walks past while you eat. What do you say?",
+        "questionFr": "Un voisin passe pendant que tu manges. Que dis-tu ?",
+        "correctAnswer": "Woza udle!",
+        "options": [
+          "Woza udle!",
+          "Sala kahle!",
+          "Ngicela ukwehla lapha!",
+          "Uxolo!"
+        ],
+        "explain": "Inviting a passer-by to share the food is good manners.",
+        "explainFr": "Inviter un passant à partager le repas est poli."
+      },
+      {
+        "id": "zu-k6a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ngomile\" mean?",
+        "questionFr": "Que veut dire « Ngomile » ?",
+        "correctAnswer": "I'm thirsty",
+        "options": [
+          "I'm hungry",
+          "I'm thirsty",
+          "Some more",
+          "Eat"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "J'ai faim",
+          "J'ai soif",
+          "Encore",
+          "Manger"
+        ],
+        "explain": "\"Ngomile\" = I'm thirsty.",
+        "explainFr": "« Ngomile » = J'ai soif."
+      },
+      {
+        "id": "zu-k6a5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Faka upelepele esitshulwini, ngicela.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Faka upelepele esitshulwini, ngicela. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt in the soup",
+          "Put the pepper in the soup",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel dans la soupe",
+          "Mets le piment dans la soupe",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Pepper into the stew.",
+        "explainFr": "Le piment dans le ragoût.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Faka upelepele esitshulwini, ngicela.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6a5-q11",
+        "type": "multiple-choice",
+        "question": "Nomsa says \"Govuza kancane.\" What should you do?",
+        "questionFr": "Nomsa dit « Govuza kancane. » Que dois-tu faire ?",
+        "correctAnswer": "Stir it slowly",
+        "options": [
+          "Stir it slowly",
+          "Eat it fast",
+          "Throw it away",
+          "Sell it"
+        ],
+        "correctAnswerFr": "La remuer doucement",
+        "optionsFr": [
+          "La remuer doucement",
+          "La manger vite",
+          "La jeter",
+          "La vendre"
+        ]
+      },
+      {
+        "id": "zu-k6a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Isitsha\" mean?",
+        "questionFr": "Que veut dire « Isitsha » ?",
+        "correctAnswer": "Bowl, dish",
+        "options": [
+          "Breakfast",
+          "Bowl, dish",
+          "Let's eat",
+          "With both hands"
+        ],
+        "correctAnswerFr": "Bol, plat",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Bol, plat",
+          "Mangeons",
+          "À deux mains"
+        ],
+        "explain": "\"Isitsha\" = Bowl, dish.",
+        "explainFr": "« Isitsha » = Bol, plat."
+      },
+      {
+        "id": "zu-k6a5-q13",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Ukudla kwasemini! Sibahlanu.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Ukudla kwasemini! Sibahlanu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ukudla kwasemini! Sibahlanu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k6a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ukudla kwasekuseni\" mean?",
+        "questionFr": "Que veut dire « Ukudla kwasekuseni » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Bowl, dish",
+          "With both hands",
+          "Lunch",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Bol, plat",
+          "À deux mains",
+          "Déjeuner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Ukudla kwasekuseni\" = the food of the morning.",
+        "explainFr": "« Ukudla kwasekuseni » = la nourriture du matin."
+      },
+      {
+        "id": "zu-k6a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Dla\" mean?",
+        "questionFr": "Que veut dire « Dla » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "That's enough",
+          "Eat",
+          "I'm thirsty",
+          "I'm full"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "C'est assez",
+          "Manger",
+          "J'ai soif",
+          "J'ai assez mangé"
+        ],
+        "explain": "\"Dla\" = Eat.",
+        "explainFr": "« Dla » = Manger."
+      },
+      {
+        "id": "zu-k6a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Okunye\" mean?",
+        "questionFr": "Que veut dire « Okunye » ?",
+        "correctAnswer": "Some more",
+        "options": [
+          "Some more",
+          "I'm full",
+          "I'm thirsty",
+          "That's enough"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Encore",
+          "J'ai assez mangé",
+          "J'ai soif",
+          "C'est assez"
+        ],
+        "explain": "\"Okunye\" = Some more.",
+        "explainFr": "« Okunye » = Encore."
+      },
+      {
+        "id": "zu-k6a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Steamed bread\" in Zulu?",
+        "questionFr": "Comment dit-on « Pain cuit à la vapeur » en zoulou ?",
+        "correctAnswer": "Ujeqe",
+        "options": [
+          "Isijingi",
+          "Ubhontshisi",
+          "Ujeqe",
+          "Imifino"
+        ],
+        "explain": "\"Ujeqe\" = Steamed bread.",
+        "explainFr": "« Ujeqe » = Pain cuit à la vapeur."
+      },
+      {
+        "id": "zu-k6a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat\" in Zulu?",
+        "questionFr": "Comment dit-on « Manger » en zoulou ?",
+        "correctAnswer": "Dla",
+        "options": [
+          "Okunye",
+          "Ngilambile",
+          "Kwanele",
+          "Dla"
+        ],
+        "explain": "\"Dla\" = Eat.",
+        "explainFr": "« Dla » = Manger."
+      },
+      {
+        "id": "zu-k6a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Zulu?",
+        "questionFr": "Comment dit-on « Dîner » en zoulou ?",
+        "correctAnswer": "Ukudla kwakusihlwa",
+        "options": [
+          "Masidle",
+          "Ukudla kwasemini",
+          "Ukudla kwakusihlwa",
+          "Ukudla kwasekuseni"
+        ],
+        "explain": "\"Ukudla kwakusihlwa\" = Dinner.",
+        "explainFr": "« Ukudla kwakusihlwa » = Dîner."
+      },
+      {
+        "id": "zu-k6a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Uphuthu luvuthiwe. Lulethe.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Uphuthu luvuthiwe. Lulethe. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "The porridge is cooked: bring it.",
+        "explainFr": "La bouillie est cuite : apporte-la.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Uphuthu luvuthiwe. Lulethe.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zu-k6a-6",
+    "stageId": "zulu-stage-6",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ukudla komndeni: family dinner",
+    "titleFr": "Ukudla komndeni : le dîner de famille",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6a6-q1",
+        "type": "multiple-choice",
+        "question": "Family dinner tonight. Nomsa: \"Woza, sipheke!\" What do you do?",
+        "questionFr": "Dîner de famille ce soir. Nomsa : « Woza, sipheke ! » Que fais-tu ?",
+        "correctAnswer": "Help her cook",
+        "options": [
+          "Help her cook",
+          "Go to sleep",
+          "Go to school",
+          "Go shopping"
+        ],
+        "correctAnswerFr": "L'aider à cuisiner",
+        "optionsFr": [
+          "L'aider à cuisiner",
+          "Aller dormir",
+          "Aller à l'école",
+          "Faire les courses"
+        ]
+      },
+      {
+        "id": "zu-k6a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ujeqe\" mean?",
+        "questionFr": "Que veut dire « Ujeqe » ?",
+        "correctAnswer": "Steamed bread",
+        "options": [
+          "Samp and beans",
+          "Meat",
+          "Steamed bread",
+          "Wild greens"
+        ],
+        "correctAnswerFr": "Pain cuit à la vapeur",
+        "optionsFr": [
+          "Maïs concassé et haricots",
+          "Viande",
+          "Pain cuit à la vapeur",
+          "Légumes verts sauvages"
+        ],
+        "explain": "\"Ujeqe\" = Steamed bread.",
+        "explainFr": "« Ujeqe » = Pain cuit à la vapeur."
+      },
+      {
+        "id": "zu-k6a6-q3",
+        "type": "multiple-choice",
+        "question": "For a big family day Mama cooks crushed maize with beans for hours. What is it?",
+        "questionFr": "Pour une grande journée de famille, Maman cuit du maïs concassé avec des haricots pendant des heures. Qu'est-ce que c'est ?",
+        "correctAnswer": "Umngqusho",
+        "options": [
+          "Umngqusho",
+          "Ujeqe",
+          "Imifino",
+          "Itiye"
+        ]
+      },
+      {
+        "id": "zu-k6a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Faka izinkuni emlilweni.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Faka izinkuni emlilweni. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood on the fire.",
+        "explainFr": "Du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Faka izinkuni emlilweni.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6a6-q5",
+        "type": "multiple-choice",
+        "question": "Mama offers more food. You are full. You say:",
+        "questionFr": "Maman propose encore à manger. Tu as assez mangé. Tu dis :",
+        "correctAnswer": "Ngiyabonga, ngisuthi",
+        "options": [
+          "Ngiyabonga, ngisuthi",
+          "Ngilambile kakhulu",
+          "Ngicela okunye",
+          "Angazi"
+        ]
+      },
+      {
+        "id": "zu-k6a6-q6",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Zulu",
+        "questionFr": "Écris « Déjeuner » en zoulou",
+        "correctAnswer": "Ukudla kwasemini",
+        "explain": "\"Ukudla kwasemini\" = Lunch.",
+        "explainFr": "« Ukudla kwasemini » = Déjeuner."
+      },
+      {
+        "id": "zu-k6a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Faka upelepele esitshulwini.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Faka upelepele esitshulwini. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "Pepper into the stew.",
+        "explainFr": "Le piment dans le ragoût.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Faka upelepele esitshulwini.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"With both hands\" in Zulu?",
+        "questionFr": "Comment dit-on « À deux mains » en zoulou ?",
+        "correctAnswer": "Ngezandla zombili",
+        "options": [
+          "Masidle",
+          "Ngezandla zombili",
+          "Isitsha",
+          "Ukudla kwasekuseni"
+        ],
+        "explain": "\"Ngezandla zombili\" = With both hands.",
+        "explainFr": "« Ngezandla zombili » = À deux mains."
+      },
+      {
+        "id": "zu-k6a6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Imifino\" mean?",
+        "questionFr": "Que veut dire « Imifino » ?",
+        "correctAnswer": "Wild greens",
+        "options": [
+          "Wild greens",
+          "Meat",
+          "Samp and beans",
+          "Beans"
+        ],
+        "correctAnswerFr": "Légumes verts sauvages",
+        "optionsFr": [
+          "Légumes verts sauvages",
+          "Viande",
+          "Maïs concassé et haricots",
+          "Haricots"
+        ],
+        "explain": "\"Imifino\" = Wild greens.",
+        "explainFr": "« Imifino » = Légumes verts sauvages."
+      },
+      {
+        "id": "zu-k6a6-q10",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Siyisithupha. Letha amapuleti ayisithupha.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Siyisithupha. Letha amapuleti ayisithupha. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Siyisithupha. Letha amapuleti ayisithupha.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k6a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Pheka\" mean?",
+        "questionFr": "Que veut dire « Pheka » ?",
+        "correctAnswer": "Cook",
+        "options": [
+          "Put in",
+          "Stir",
+          "Cook",
+          "In the fire"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Mets dedans",
+          "Remue",
+          "Cuisine",
+          "Dans le feu"
+        ],
+        "explain": "\"Pheka\" = Cook.",
+        "explainFr": "« Pheka » = Cuisine."
+      },
+      {
+        "id": "zu-k6a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ukudla kwakusihlwa\" mean?",
+        "questionFr": "Que veut dire « Ukudla kwakusihlwa » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "With both hands",
+          "Let's eat",
+          "Dinner",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "À deux mains",
+          "Mangeons",
+          "Dîner",
+          "Déjeuner"
+        ],
+        "explain": "\"Ukudla kwakusihlwa\" = Dinner.",
+        "explainFr": "« Ukudla kwakusihlwa » = Dîner."
+      },
+      {
+        "id": "zu-k6a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Uphuthu luvuthiwe. Lulethe.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Uphuthu luvuthiwe. Lulethe. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the porridge.",
+        "explainFr": "Apporte la bouillie.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Uphuthu luvuthiwe. Lulethe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k6a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Some more\" in Zulu?",
+        "questionFr": "Comment dit-on « Encore » en zoulou ?",
+        "correctAnswer": "Okunye",
+        "options": [
+          "Ngisuthi",
+          "Ngomile",
+          "Okunye",
+          "Ngilambile"
+        ],
+        "explain": "\"Okunye\" = Some more.",
+        "explainFr": "« Okunye » = Encore."
+      },
+      {
+        "id": "zu-k6a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Steamed bread\" in Zulu?",
+        "questionFr": "Comment dit-on « Pain cuit à la vapeur » en zoulou ?",
+        "correctAnswer": "Ujeqe",
+        "options": [
+          "Isijingi",
+          "Ubhontshisi",
+          "Ujeqe",
+          "Imifino"
+        ],
+        "explain": "\"Ujeqe\" = Steamed bread.",
+        "explainFr": "« Ujeqe » = Pain cuit à la vapeur."
+      },
+      {
+        "id": "zu-k6a6-q16",
+        "type": "multiple-choice",
+        "question": "Mkhulu passes the door. You call:",
+        "questionFr": "Mkhulu passe devant la porte. Tu l'appelles :",
+        "correctAnswer": "Woza udle, Mkhulu!",
+        "options": [
+          "Woza udle, Mkhulu!",
+          "Sala kahle, Mkhulu!",
+          "Ngicela ukwehla lapha!",
+          "Malini?"
+        ]
+      },
+      {
+        "id": "zu-k6a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm hungry\" in Zulu?",
+        "questionFr": "Comment dit-on « J'ai faim » en zoulou ?",
+        "correctAnswer": "Ngilambile",
+        "options": [
+          "Dla",
+          "Ngisuthi",
+          "Ngilambile",
+          "Okunye"
+        ],
+        "explain": "\"Ngilambile\" = I'm hungry.",
+        "explainFr": "« Ngilambile » = J'ai faim."
+      },
+      {
+        "id": "zu-k6a6-q18",
+        "type": "type-answer",
+        "question": "Type \"I'm hungry\" in Zulu",
+        "questionFr": "Écris « J'ai faim » en zoulou",
+        "correctAnswer": "Ngilambile",
+        "explain": "\"Ngilambile\" = I'm hungry.",
+        "explainFr": "« Ngilambile » = J'ai faim."
+      },
+      {
+        "id": "zu-k6a6-q19",
+        "type": "multiple-choice",
+        "question": "After dinner Sipho says \"Ngisuthi!\" How is he?",
+        "questionFr": "Après le dîner, Sipho dit « Ngisuthi ! » Comment va-t-il ?",
+        "correctAnswer": "Full",
+        "options": [
+          "Full",
+          "Hungry",
+          "Thirsty",
+          "Lost"
+        ],
+        "correctAnswerFr": "Rassasié",
+        "optionsFr": [
+          "Rassasié",
+          "Affamé",
+          "Assoiffé",
+          "Perdu"
+        ]
+      },
+      {
+        "id": "zu-k6a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'm full\" in Zulu?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en zoulou ?",
+        "correctAnswer": "Ngisuthi",
+        "options": [
+          "Kwanele",
+          "Dla",
+          "Okunye",
+          "Ngisuthi"
+        ],
+        "explain": "\"Ngisuthi\" = I'm full.",
+        "explainFr": "« Ngisuthi » = J'ai assez mangé."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6a-7",
+    "stageId": "zulu-stage-6",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo sompheki: the cook's test",
+    "titleFr": "Isivivinyo sompheki : l'épreuve du cuisinier",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Isivivinyo! Faka usawoti esitshulwini.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Isivivinyo! Faka usawoti esitshulwini. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the soup",
+          "Put the salt on the table",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans la soupe",
+          "Mets le sel sur la table",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "The cook's test: salt into the stew.",
+        "explainFr": "L'épreuve du cuisinier : le sel dans le ragoût.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Isivivinyo! Faka usawoti esitshulwini.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cook\" in Zulu?",
+        "questionFr": "Comment dit-on « Cuisine » en zoulou ?",
+        "correctAnswer": "Pheka",
+        "options": [
+          "Ibhodwe",
+          "Pheka",
+          "Govuza",
+          "Emlilweni"
+        ],
+        "explain": "\"Pheka\" = Cook.",
+        "explainFr": "« Pheka » = Cuisine."
+      },
+      {
+        "id": "zu-k6a7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Emlilweni\" mean?",
+        "questionFr": "Que veut dire « Emlilweni » ?",
+        "correctAnswer": "In the fire",
+        "options": [
+          "Stir",
+          "Pot",
+          "In the fire",
+          "On the table"
+        ],
+        "correctAnswerFr": "Dans le feu",
+        "optionsFr": [
+          "Remue",
+          "Marmite",
+          "Dans le feu",
+          "Sur la table"
+        ],
+        "explain": "\"Umlilo\" = fire, \"emlilweni\" = in the fire (e- ... -ini = in).",
+        "explainFr": "« Umlilo » = feu, « emlilweni » = dans le feu (e- ... -ini = dans)."
+      },
+      {
+        "id": "zu-k6a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Zulu?",
+        "questionFr": "Comment dit-on « Viande » en zoulou ?",
+        "correctAnswer": "Inyama",
+        "options": [
+          "Imifino",
+          "Inyama",
+          "Isijingi",
+          "Umngqusho"
+        ],
+        "explain": "\"Inyama\" = Meat.",
+        "explainFr": "« Inyama » = Viande."
+      },
+      {
+        "id": "zu-k6a7-m4",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Siyisithupha. Letha amapuleti ayisithupha.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Siyisithupha. Letha amapuleti ayisithupha. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Siyisithupha. Letha amapuleti ayisithupha.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k6a7-m5",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Faka izinkuni emlilweni.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Faka izinkuni emlilweni. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood on the fire.",
+        "explainFr": "Du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Faka izinkuni emlilweni.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6a7-m6",
+        "type": "multiple-choice",
+        "question": "Mama: \"Ukudla kwasekuseni! Itiye nesinkwa.\" Which meal?",
+        "questionFr": "Maman : « Ukudla kwasekuseni ! Itiye nesinkwa. » Quel repas ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Breakfast",
+          "Lunch",
+          "Dinner",
+          "A party"
+        ],
+        "correctAnswerFr": "Le petit-déjeuner",
+        "optionsFr": [
+          "Le petit-déjeuner",
+          "Le déjeuner",
+          "Le dîner",
+          "Une fête"
+        ]
+      },
+      {
+        "id": "zu-k6a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Umngqusho\" mean?",
+        "questionFr": "Que veut dire « Umngqusho » ?",
+        "correctAnswer": "Samp and beans",
+        "options": [
+          "Samp and beans",
+          "Steamed bread",
+          "Wild greens",
+          "Beans"
+        ],
+        "correctAnswerFr": "Maïs concassé et haricots",
+        "optionsFr": [
+          "Maïs concassé et haricots",
+          "Pain cuit à la vapeur",
+          "Légumes verts sauvages",
+          "Haricots"
+        ],
+        "explain": "\"Umngqusho\" = samp (crushed dried maize) cooked slowly with beans.",
+        "explainFr": "« Umngqusho » = maïs séché concassé cuit lentement avec des haricots."
+      },
+      {
+        "id": "zu-k6a7-m8",
+        "type": "multiple-choice",
+        "question": "Mama offers more food. You are full. You say:",
+        "questionFr": "Maman propose encore à manger. Tu as assez mangé. Tu dis :",
+        "correctAnswer": "Ngiyabonga, ngisuthi",
+        "options": [
+          "Ngiyabonga, ngisuthi",
+          "Ngilambile kakhulu",
+          "Ngicela okunye",
+          "Angazi"
+        ]
+      },
+      {
+        "id": "zu-k6a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Ukudla kwasekuseni\" mean?",
+        "questionFr": "Que veut dire « Ukudla kwasekuseni » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Bowl, dish",
+          "With both hands",
+          "Lunch",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Bol, plat",
+          "À deux mains",
+          "Déjeuner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Ukudla kwasekuseni\" = the food of the morning.",
+        "explainFr": "« Ukudla kwasekuseni » = la nourriture du matin."
+      },
+      {
+        "id": "zu-k6a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Samp and beans\" in Zulu?",
+        "questionFr": "Comment dit-on « Maïs concassé et haricots » en zoulou ?",
+        "correctAnswer": "Umngqusho",
+        "options": [
+          "Isijingi",
+          "Inyama",
+          "Imifino",
+          "Umngqusho"
+        ],
+        "explain": "\"Umngqusho\" = samp (crushed dried maize) cooked slowly with beans.",
+        "explainFr": "« Umngqusho » = maïs séché concassé cuit lentement avec des haricots."
+      },
+      {
+        "id": "zu-k6a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Steamed bread\" in Zulu?",
+        "questionFr": "Comment dit-on « Pain cuit à la vapeur » en zoulou ?",
+        "correctAnswer": "Ujeqe",
+        "options": [
+          "Isijingi",
+          "Ubhontshisi",
+          "Ujeqe",
+          "Imifino"
+        ],
+        "explain": "\"Ujeqe\" = Steamed bread.",
+        "explainFr": "« Ujeqe » = Pain cuit à la vapeur."
+      },
+      {
+        "id": "zu-k6a7-m12",
+        "type": "type-answer",
+        "question": "Type \"Cook\" in Zulu",
+        "questionFr": "Écris « Cuisine » en zoulou",
+        "correctAnswer": "Pheka",
+        "explain": "\"Pheka\" = Cook.",
+        "explainFr": "« Pheka » = Cuisine."
+      },
+      {
+        "id": "zu-k6a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Zulu?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en zoulou ?",
+        "correctAnswer": "Ukudla kwasekuseni",
+        "options": [
+          "Masidle",
+          "Ukudla kwasekuseni",
+          "Isitsha",
+          "Ngezandla zombili"
+        ],
+        "explain": "\"Ukudla kwasekuseni\" = the food of the morning.",
+        "explainFr": "« Ukudla kwasekuseni » = la nourriture du matin."
+      },
+      {
+        "id": "zu-k6a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Ngisuthi\" mean?",
+        "questionFr": "Que veut dire « Ngisuthi » ?",
+        "correctAnswer": "I'm full",
+        "options": [
+          "I'm thirsty",
+          "Some more",
+          "I'm full",
+          "I'm hungry"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai soif",
+          "Encore",
+          "J'ai assez mangé",
+          "J'ai faim"
+        ],
+        "explain": "\"Ngisuthi\" = I'm full.",
+        "explainFr": "« Ngisuthi » = J'ai assez mangé."
+      },
+      {
+        "id": "zu-k6a7-m15",
+        "type": "type-answer",
+        "question": "Type \"I'm full\" in Zulu",
+        "questionFr": "Écris « J'ai assez mangé » en zoulou",
+        "correctAnswer": "Ngisuthi",
+        "explain": "\"Ngisuthi\" = I'm full.",
+        "explainFr": "« Ngisuthi » = J'ai assez mangé."
+      },
+      {
+        "id": "zu-k6a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Masidle\" mean?",
+        "questionFr": "Que veut dire « Masidle » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Lunch",
+          "Bowl, dish",
+          "Let's eat",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Déjeuner",
+          "Bol, plat",
+          "Mangeons",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Masidle\" = Let's eat.",
+        "explainFr": "« Masidle » = Mangeons."
+      },
+      {
+        "id": "zu-k6a7-m17",
+        "type": "multiple-choice",
+        "question": "Nomsa says \"Govuza kancane.\" What should you do?",
+        "questionFr": "Nomsa dit « Govuza kancane. » Que dois-tu faire ?",
+        "correctAnswer": "Stir it slowly",
+        "options": [
+          "Stir it slowly",
+          "Eat it fast",
+          "Throw it away",
+          "Sell it"
+        ],
+        "correctAnswerFr": "La remuer doucement",
+        "optionsFr": [
+          "La remuer doucement",
+          "La manger vite",
+          "La jeter",
+          "La vendre"
+        ]
+      },
+      {
+        "id": "zu-k6a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Okunye\" mean?",
+        "questionFr": "Que veut dire « Okunye » ?",
+        "correctAnswer": "Some more",
+        "options": [
+          "Some more",
+          "I'm full",
+          "I'm thirsty",
+          "That's enough"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Encore",
+          "J'ai assez mangé",
+          "J'ai soif",
+          "C'est assez"
+        ],
+        "explain": "\"Okunye\" = Some more.",
+        "explainFr": "« Okunye » = Encore."
+      },
+      {
+        "id": "zu-k6a7-q20",
+        "type": "multiple-choice",
+        "question": "Mama tastes: \"Ungumpheki onekhono!\" What are you?",
+        "questionFr": "Maman goûte : « Ungumpheki onekhono ! » Que es-tu ?",
+        "correctAnswer": "A skilled cook",
+        "options": [
+          "A skilled cook",
+          "A clever student",
+          "A trader",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un cuisinier doué",
+        "optionsFr": [
+          "Un cuisinier doué",
+          "Un élève doué",
+          "Un commerçant",
+          "Un tambourineur"
+        ],
+        "explain": "\"Umpheki\" = cook. Your new title!",
+        "explainFr": "« Umpheki » = cuisinier. Ton nouveau titre !"
+      }
+    ]
+  },
+  {
+    "id": "zu-k6b-1",
+    "stageId": "zulu-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Vuka! Waking up",
+    "titleFr": "Vuka ! Le réveil",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6b1-q1",
+        "type": "multiple-choice",
+        "question": "Dawn. Mama calls into the room: \"Vuka!\" What does she want?",
+        "questionFr": "L'aube. Maman appelle dans la chambre : « Vuka ! » Que veut-elle ?",
+        "correctAnswer": "You to wake up",
+        "options": [
+          "You to wake up",
+          "You to sleep",
+          "You to eat",
+          "You to sing"
+        ],
+        "correctAnswerFr": "Que tu te réveilles",
+        "optionsFr": [
+          "Que tu te réveilles",
+          "Que tu dormes",
+          "Que tu manges",
+          "Que tu chantes"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Vuka! Sekusile!",
+          "wave": true
+        }
+      },
+      {
+        "id": "zu-k6b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Vuka\" mean?",
+        "questionFr": "Que veut dire « Vuka » ?",
+        "correctAnswer": "Wake up",
+        "options": [
+          "Wake up",
+          "Brush your teeth",
+          "Wash, bathe",
+          "Get dressed"
+        ],
+        "correctAnswerFr": "Réveille-toi",
+        "optionsFr": [
+          "Réveille-toi",
+          "Brosse-toi les dents",
+          "Lave-toi",
+          "Habille-toi"
+        ],
+        "explain": "\"Vuka\" = Wake up.",
+        "explainFr": "« Vuka » = Réveille-toi."
+      },
+      {
+        "id": "zu-k6b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Geza ubuso\" mean?",
+        "questionFr": "Que veut dire « Geza ubuso » ?",
+        "correctAnswer": "Wash your face",
+        "options": [
+          "Wake up",
+          "Wash your face",
+          "Brush your teeth",
+          "Get dressed"
+        ],
+        "correctAnswerFr": "Lave-toi le visage",
+        "optionsFr": [
+          "Réveille-toi",
+          "Lave-toi le visage",
+          "Brosse-toi les dents",
+          "Habille-toi"
+        ],
+        "explain": "\"Geza ubuso\" = Wash your face.",
+        "explainFr": "« Geza ubuso » = Lave-toi le visage."
+      },
+      {
+        "id": "zu-k6b1-q4",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "It is morning: put out the lamp.",
+        "explainFr": "Le jour s'est levé : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Sekusile. Cisha isibani."
+        }
+      },
+      {
+        "id": "zu-k6b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Xubha amazinyo\" mean?",
+        "questionFr": "Que veut dire « Xubha amazinyo » ?",
+        "correctAnswer": "Brush your teeth",
+        "options": [
+          "Get dressed",
+          "Wash, bathe",
+          "Brush your teeth",
+          "Wash your face"
+        ],
+        "correctAnswerFr": "Brosse-toi les dents",
+        "optionsFr": [
+          "Habille-toi",
+          "Lave-toi",
+          "Brosse-toi les dents",
+          "Lave-toi le visage"
+        ],
+        "explain": "\"Xubha amazinyo\" = Brush your teeth.",
+        "explainFr": "« Xubha amazinyo » = Brosse-toi les dents."
+      },
+      {
+        "id": "zu-k6b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gqoka\" mean?",
+        "questionFr": "Que veut dire « Gqoka » ?",
+        "correctAnswer": "Get dressed",
+        "options": [
+          "Brush your teeth",
+          "Wash, bathe",
+          "Get dressed",
+          "Wash your face"
+        ],
+        "correctAnswerFr": "Habille-toi",
+        "optionsFr": [
+          "Brosse-toi les dents",
+          "Lave-toi",
+          "Habille-toi",
+          "Lave-toi le visage"
+        ],
+        "explain": "\"Gqoka\" = Get dressed.",
+        "explainFr": "« Gqoka » = Habille-toi."
+      },
+      {
+        "id": "zu-k6b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Geza\" mean?",
+        "questionFr": "Que veut dire « Geza » ?",
+        "correctAnswer": "Wash, bathe",
+        "options": [
+          "Wash your face",
+          "Brush your teeth",
+          "Wash, bathe",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Lave-toi",
+        "optionsFr": [
+          "Lave-toi le visage",
+          "Brosse-toi les dents",
+          "Lave-toi",
+          "Réveille-toi"
+        ],
+        "explain": "\"Geza\" = Wash, bathe.",
+        "explainFr": "« Geza » = Lave-toi."
+      },
+      {
+        "id": "zu-k6b1-q8",
+        "type": "multiple-choice",
+        "question": "After you wake up, what do you do with your toothbrush?",
+        "questionFr": "Après le réveil, que fais-tu avec ta brosse à dents ?",
+        "correctAnswer": "Xubha amazinyo",
+        "options": [
+          "Xubha amazinyo",
+          "Geza izitsha",
+          "Shanela",
+          "Bhala"
+        ]
+      },
+      {
+        "id": "zu-k6b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Iyunifomu\" mean?",
+        "questionFr": "Que veut dire « Iyunifomu » ?",
+        "correctAnswer": "School uniform",
+        "options": [
+          "School uniform",
+          "Wash, bathe",
+          "Brush your teeth",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Uniforme d'école",
+        "optionsFr": [
+          "Uniforme d'école",
+          "Lave-toi",
+          "Brosse-toi les dents",
+          "Réveille-toi"
+        ],
+        "explain": "\"Iyunifomu\" = School uniform.",
+        "explainFr": "« Iyunifomu » = Uniforme d'école."
+      },
+      {
+        "id": "zu-k6b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"School uniform\" in Zulu?",
+        "questionFr": "Comment dit-on « Uniforme d'école » en zoulou ?",
+        "correctAnswer": "Iyunifomu",
+        "options": [
+          "Vuka",
+          "Iyunifomu",
+          "Geza",
+          "Gqoka"
+        ],
+        "explain": "\"Iyunifomu\" = School uniform.",
+        "explainFr": "« Iyunifomu » = Uniforme d'école."
+      },
+      {
+        "id": "zu-k6b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Zulu?",
+        "questionFr": "Comment dit-on « Réveille-toi » en zoulou ?",
+        "correctAnswer": "Vuka",
+        "options": [
+          "Vuka",
+          "Iyunifomu",
+          "Geza",
+          "Gqoka"
+        ],
+        "explain": "\"Vuka\" = Wake up.",
+        "explainFr": "« Vuka » = Réveille-toi."
+      },
+      {
+        "id": "zu-k6b1-q12",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door for the morning air.",
+        "explainFr": "Ouvre la porte pour l'air du matin.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Vula umnyango, ngicela."
+        }
+      },
+      {
+        "id": "zu-k6b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get dressed\" in Zulu?",
+        "questionFr": "Comment dit-on « Habille-toi » en zoulou ?",
+        "correctAnswer": "Gqoka",
+        "options": [
+          "Gqoka",
+          "Iyunifomu",
+          "Geza",
+          "Geza ubuso"
+        ],
+        "explain": "\"Gqoka\" = Get dressed.",
+        "explainFr": "« Gqoka » = Habille-toi."
+      },
+      {
+        "id": "zu-k6b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash, bathe\" in Zulu?",
+        "questionFr": "Comment dit-on « Lave-toi » en zoulou ?",
+        "correctAnswer": "Geza",
+        "options": [
+          "Vuka",
+          "Gqoka",
+          "Geza",
+          "Xubha amazinyo"
+        ],
+        "explain": "\"Geza\" = Wash, bathe.",
+        "explainFr": "« Geza » = Lave-toi."
+      },
+      {
+        "id": "zu-k6b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Brush your teeth\" in Zulu?",
+        "questionFr": "Comment dit-on « Brosse-toi les dents » en zoulou ?",
+        "correctAnswer": "Xubha amazinyo",
+        "options": [
+          "Geza",
+          "Geza ubuso",
+          "Iyunifomu",
+          "Xubha amazinyo"
+        ],
+        "explain": "\"Xubha amazinyo\" = Brush your teeth.",
+        "explainFr": "« Xubha amazinyo » = Brosse-toi les dents."
+      },
+      {
+        "id": "zu-k6b1-q16",
+        "type": "multiple-choice",
+        "question": "Mama: \"Gqoka iyunifomu yakho, siye esikoleni.\" What do you put on?",
+        "questionFr": "Maman : « Gqoka iyunifomu yakho, siye esikoleni. » Que mets-tu ?",
+        "correctAnswer": "Your school uniform",
+        "options": [
+          "Your school uniform",
+          "Your shweshwe dress",
+          "Your shoes only",
+          "A hat"
+        ],
+        "correctAnswerFr": "Ton uniforme d'école",
+        "optionsFr": [
+          "Ton uniforme d'école",
+          "Ta robe shweshwe",
+          "Seulement tes chaussures",
+          "Un chapeau"
+        ]
+      },
+      {
+        "id": "zu-k6b1-q17",
+        "type": "type-answer",
+        "question": "Type \"Brush your teeth\" in Zulu",
+        "questionFr": "Écris « Brosse-toi les dents » en zoulou",
+        "correctAnswer": "Xubha amazinyo",
+        "explain": "\"Xubha amazinyo\" = Brush your teeth.",
+        "explainFr": "« Xubha amazinyo » = Brosse-toi les dents."
+      },
+      {
+        "id": "zu-k6b1-q18",
+        "type": "type-answer",
+        "question": "Type \"Wake up\" in Zulu",
+        "questionFr": "Écris « Réveille-toi » en zoulou",
+        "correctAnswer": "Vuka",
+        "explain": "\"Vuka\" = Wake up.",
+        "explainFr": "« Vuka » = Réveille-toi."
+      },
+      {
+        "id": "zu-k6b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash your face\" in Zulu?",
+        "questionFr": "Comment dit-on « Lave-toi le visage » en zoulou ?",
+        "correctAnswer": "Geza ubuso",
+        "options": [
+          "Gqoka",
+          "Xubha amazinyo",
+          "Geza ubuso",
+          "Geza"
+        ],
+        "explain": "\"Geza ubuso\" = Wash your face.",
+        "explainFr": "« Geza ubuso » = Lave-toi le visage."
+      },
+      {
+        "id": "zu-k6b1-q20",
+        "type": "type-answer",
+        "question": "Type \"Wash your face\" in Zulu",
+        "questionFr": "Écris « Lave-toi le visage » en zoulou",
+        "correctAnswer": "Geza ubuso",
+        "explain": "\"Geza ubuso\" = Wash your face.",
+        "explainFr": "« Geza ubuso » = Lave-toi le visage."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6b-2",
+    "stageId": "zulu-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Imisebenzi yasekhaya: chores",
+    "titleFr": "Imisebenzi yasekhaya : les corvées",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6b2-q1",
+        "type": "multiple-choice",
+        "question": "Nomsa has an umshanelo in her hand. What will she do?",
+        "questionFr": "Nomsa a un umshanelo à la main. Que va-t-elle faire ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "Sweep",
+          "Cook",
+          "Read",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Balayer",
+          "Cuisiner",
+          "Lire",
+          "Dormir"
+        ]
+      },
+      {
+        "id": "zu-k6b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Shanela\" mean?",
+        "questionFr": "Que veut dire « Shanela » ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "Fetch water",
+          "Work, chore",
+          "Sweep",
+          "Wash the dishes"
+        ],
+        "correctAnswerFr": "Balaie",
+        "optionsFr": [
+          "Va chercher de l'eau",
+          "Travail, corvée",
+          "Balaie",
+          "Lave la vaisselle"
+        ],
+        "explain": "\"Shanela\" = Sweep.",
+        "explainFr": "« Shanela » = Balaie."
+      },
+      {
+        "id": "zu-k6b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Geza izitsha\" mean?",
+        "questionFr": "Que veut dire « Geza izitsha » ?",
+        "correctAnswer": "Wash the dishes",
+        "options": [
+          "Help",
+          "Wash the dishes",
+          "Work, chore",
+          "Broom"
+        ],
+        "correctAnswerFr": "Lave la vaisselle",
+        "optionsFr": [
+          "Aide",
+          "Lave la vaisselle",
+          "Travail, corvée",
+          "Balai"
+        ],
+        "explain": "\"Geza izitsha\" = Wash the dishes.",
+        "explainFr": "« Geza izitsha » = Lave la vaisselle."
+      },
+      {
+        "id": "zu-k6b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kha amanzi\" mean?",
+        "questionFr": "Que veut dire « Kha amanzi » ?",
+        "correctAnswer": "Fetch water",
+        "options": [
+          "Fetch water",
+          "Broom",
+          "Help",
+          "Work, chore"
+        ],
+        "correctAnswerFr": "Va chercher de l'eau",
+        "optionsFr": [
+          "Va chercher de l'eau",
+          "Balai",
+          "Aide",
+          "Travail, corvée"
+        ],
+        "explain": "\"Kha amanzi\" = Fetch water.",
+        "explainFr": "« Kha amanzi » = Va chercher de l'eau."
+      },
+      {
+        "id": "zu-k6b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Kha amanzi, ngicela.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Kha amanzi, ngicela. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Kha amanzi, ngicela.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k6b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Siza\" mean?",
+        "questionFr": "Que veut dire « Siza » ?",
+        "correctAnswer": "Help",
+        "options": [
+          "Help",
+          "Sweep",
+          "Fetch water",
+          "Wash the dishes"
+        ],
+        "correctAnswerFr": "Aide",
+        "optionsFr": [
+          "Aide",
+          "Balaie",
+          "Va chercher de l'eau",
+          "Lave la vaisselle"
+        ],
+        "explain": "\"Siza\" = Help.",
+        "explainFr": "« Siza » = Aide."
+      },
+      {
+        "id": "zu-k6b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Umsebenzi\" mean?",
+        "questionFr": "Que veut dire « Umsebenzi » ?",
+        "correctAnswer": "Work, chore",
+        "options": [
+          "Sweep",
+          "Work, chore",
+          "Broom",
+          "Wash the dishes"
+        ],
+        "correctAnswerFr": "Travail, corvée",
+        "optionsFr": [
+          "Balaie",
+          "Travail, corvée",
+          "Balai",
+          "Lave la vaisselle"
+        ],
+        "explain": "\"Umsebenzi\" = Work, chore.",
+        "explainFr": "« Umsebenzi » = Travail, corvée."
+      },
+      {
+        "id": "zu-k6b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Umshanelo\" mean?",
+        "questionFr": "Que veut dire « Umshanelo » ?",
+        "correctAnswer": "Broom",
+        "options": [
+          "Sweep",
+          "Help",
+          "Broom",
+          "Wash the dishes"
+        ],
+        "correctAnswerFr": "Balai",
+        "optionsFr": [
+          "Balaie",
+          "Aide",
+          "Balai",
+          "Lave la vaisselle"
+        ],
+        "explain": "\"Umshanelo\" = Broom.",
+        "explainFr": "« Umshanelo » = Balai."
+      },
+      {
+        "id": "zu-k6b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Ngisize! Thwala ubhasikidi.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Ngisize! Thwala ubhasikidi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Ngisize\" = help me.",
+        "explainFr": "« Ngisize » = aide-moi.",
+        "act": {
+          "scene": "obi",
+          "line": "Ngisize! Thwala ubhasikidi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k6b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sweep\" in Zulu?",
+        "questionFr": "Comment dit-on « Balaie » en zoulou ?",
+        "correctAnswer": "Shanela",
+        "options": [
+          "Kha amanzi",
+          "Shanela",
+          "Umshanelo",
+          "Umsebenzi"
+        ],
+        "explain": "\"Shanela\" = Sweep.",
+        "explainFr": "« Shanela » = Balaie."
+      },
+      {
+        "id": "zu-k6b2-q11",
+        "type": "type-answer",
+        "question": "Type \"Sweep\" in Zulu",
+        "questionFr": "Écris « Balaie » en zoulou",
+        "correctAnswer": "Shanela",
+        "explain": "\"Shanela\" = Sweep.",
+        "explainFr": "« Shanela » = Balaie."
+      },
+      {
+        "id": "zu-k6b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Zulu?",
+        "questionFr": "Comment dit-on « Travail, corvée » en zoulou ?",
+        "correctAnswer": "Umsebenzi",
+        "options": [
+          "Geza izitsha",
+          "Umsebenzi",
+          "Shanela",
+          "Kha amanzi"
+        ],
+        "explain": "\"Umsebenzi\" = Work, chore.",
+        "explainFr": "« Umsebenzi » = Travail, corvée."
+      },
+      {
+        "id": "zu-k6b2-q13",
+        "type": "multiple-choice",
+        "question": "After dinner Mama says \"Gezani izitsha.\" What must the children do?",
+        "questionFr": "Après le dîner, Maman dit « Gezani izitsha. » Que doivent faire les enfants ?",
+        "correctAnswer": "Wash the dishes",
+        "options": [
+          "Wash the dishes",
+          "Go to bed",
+          "Sweep outside",
+          "Buy bread"
+        ],
+        "correctAnswerFr": "Laver la vaisselle",
+        "optionsFr": [
+          "Laver la vaisselle",
+          "Aller au lit",
+          "Balayer dehors",
+          "Acheter du pain"
+        ]
+      },
+      {
+        "id": "zu-k6b2-q14",
+        "type": "type-answer",
+        "question": "Type \"Wash the dishes\" in Zulu",
+        "questionFr": "Écris « Lave la vaisselle » en zoulou",
+        "correctAnswer": "Geza izitsha",
+        "explain": "\"Geza izitsha\" = Wash the dishes.",
+        "explainFr": "« Geza izitsha » = Lave la vaisselle."
+      },
+      {
+        "id": "zu-k6b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Help\" in Zulu?",
+        "questionFr": "Comment dit-on « Aide » en zoulou ?",
+        "correctAnswer": "Siza",
+        "options": [
+          "Kha amanzi",
+          "Shanela",
+          "Umsebenzi",
+          "Siza"
+        ],
+        "explain": "\"Siza\" = Help.",
+        "explainFr": "« Siza » = Aide."
+      },
+      {
+        "id": "zu-k6b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash the dishes\" in Zulu?",
+        "questionFr": "Comment dit-on « Lave la vaisselle » en zoulou ?",
+        "correctAnswer": "Geza izitsha",
+        "options": [
+          "Siza",
+          "Geza izitsha",
+          "Umshanelo",
+          "Kha amanzi"
+        ],
+        "explain": "\"Geza izitsha\" = Wash the dishes.",
+        "explainFr": "« Geza izitsha » = Lave la vaisselle."
+      },
+      {
+        "id": "zu-k6b2-q17",
+        "type": "multiple-choice",
+        "question": "Sipho finishes his chores: \"Umsebenzi uphelile!\" What happened?",
+        "questionFr": "Sipho finit ses corvées : « Umsebenzi uphelile ! » Que s'est-il passé ?",
+        "correctAnswer": "The work is done",
+        "options": [
+          "The work is done",
+          "He lost his job",
+          "He is tired",
+          "He is late"
+        ],
+        "correctAnswerFr": "Le travail est fini",
+        "optionsFr": [
+          "Le travail est fini",
+          "Il a perdu son travail",
+          "Il est fatigué",
+          "Il est en retard"
+        ]
+      },
+      {
+        "id": "zu-k6b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fetch water\" in Zulu?",
+        "questionFr": "Comment dit-on « Va chercher de l'eau » en zoulou ?",
+        "correctAnswer": "Kha amanzi",
+        "options": [
+          "Umsebenzi",
+          "Umshanelo",
+          "Kha amanzi",
+          "Shanela"
+        ],
+        "explain": "\"Kha amanzi\" = Fetch water.",
+        "explainFr": "« Kha amanzi » = Va chercher de l'eau."
+      },
+      {
+        "id": "zu-k6b2-q19",
+        "type": "type-answer",
+        "question": "Type \"Fetch water\" in Zulu",
+        "questionFr": "Écris « Va chercher de l'eau » en zoulou",
+        "correctAnswer": "Kha amanzi",
+        "explain": "\"Kha amanzi\" = Fetch water.",
+        "explainFr": "« Kha amanzi » = Va chercher de l'eau."
+      },
+      {
+        "id": "zu-k6b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Broom\" in Zulu?",
+        "questionFr": "Comment dit-on « Balai » en zoulou ?",
+        "correctAnswer": "Umshanelo",
+        "options": [
+          "Siza",
+          "Kha amanzi",
+          "Shanela",
+          "Umshanelo"
+        ],
+        "explain": "\"Umshanelo\" = Broom.",
+        "explainFr": "« Umshanelo » = Balai."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6b-3",
+    "stageId": "zulu-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Usudlile? Have you eaten?",
+    "titleFr": "Usudlile ? As-tu mangé ?",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6b3-q1",
+        "type": "multiple-choice",
+        "question": "Mkhulu asks \"Usudlile?\" What does he want to know?",
+        "questionFr": "Mkhulu demande « Usudlile ? » Que veut-il savoir ?",
+        "correctAnswer": "If you have eaten",
+        "options": [
+          "If you have eaten",
+          "If you are sick",
+          "Where you live",
+          "Your age"
+        ],
+        "correctAnswerFr": "Si tu as mangé",
+        "optionsFr": [
+          "Si tu as mangé",
+          "Si tu es malade",
+          "Où tu habites",
+          "Ton âge"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Usudlile, mntanami?",
+          "reply": "Sengidlile, Mkhulu!"
+        }
+      },
+      {
+        "id": "zu-k6b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Usudlile?\" mean?",
+        "questionFr": "Que veut dire « Usudlile? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Very early",
+          "Have you eaten?",
+          "Now",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "Très tôt",
+          "As-tu mangé ?",
+          "Maintenant",
+          "J'ai mangé"
+        ],
+        "explain": "\"Usudlile?\" = have you eaten already? A caring question, like a greeting.",
+        "explainFr": "« Usudlile ? » = as-tu déjà mangé ? Une question attentionnée, comme une salutation."
+      },
+      {
+        "id": "zu-k6b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sengidlile\" mean?",
+        "questionFr": "Que veut dire « Sengidlile » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "Very early",
+          "I have eaten",
+          "Now",
+          "I haven't eaten yet"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "Très tôt",
+          "J'ai mangé",
+          "Maintenant",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Sengidlile\" = I have eaten.",
+        "explainFr": "« Sengidlile » = J'ai mangé."
+      },
+      {
+        "id": "zu-k6b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Angikadli\" mean?",
+        "questionFr": "Que veut dire « Angikadli » ?",
+        "correctAnswer": "I haven't eaten yet",
+        "options": [
+          "Now",
+          "I have eaten",
+          "Later",
+          "I haven't eaten yet"
+        ],
+        "correctAnswerFr": "Je n'ai pas encore mangé",
+        "optionsFr": [
+          "Maintenant",
+          "J'ai mangé",
+          "Plus tard",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Angikadli\" = I haven't eaten yet.",
+        "explainFr": "« Angikadli » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "zu-k6b3-q5",
+        "type": "type-answer",
+        "question": "Answer: I have eaten.",
+        "questionFr": "Réponds : j'ai mangé.",
+        "correctAnswer": "Sengidlile"
+      },
+      {
+        "id": "zu-k6b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Manje\" mean?",
+        "questionFr": "Que veut dire « Manje » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "I haven't eaten yet",
+          "Have you eaten?",
+          "Now",
+          "Later"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Je n'ai pas encore mangé",
+          "As-tu mangé ?",
+          "Maintenant",
+          "Plus tard"
+        ],
+        "explain": "\"Manje\" = Now.",
+        "explainFr": "« Manje » = Maintenant."
+      },
+      {
+        "id": "zu-k6b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kamuva\" mean?",
+        "questionFr": "Que veut dire « Kamuva » ?",
+        "correctAnswer": "Later",
+        "options": [
+          "Now",
+          "I have eaten",
+          "Later",
+          "I haven't eaten yet"
+        ],
+        "correctAnswerFr": "Plus tard",
+        "optionsFr": [
+          "Maintenant",
+          "J'ai mangé",
+          "Plus tard",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Kamuva\" = Later.",
+        "explainFr": "« Kamuva » = Plus tard."
+      },
+      {
+        "id": "zu-k6b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ekuseni kakhulu\" mean?",
+        "questionFr": "Que veut dire « Ekuseni kakhulu » ?",
+        "correctAnswer": "Very early",
+        "options": [
+          "Now",
+          "Very early",
+          "Later",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "Très tôt",
+        "optionsFr": [
+          "Maintenant",
+          "Très tôt",
+          "Plus tard",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Ekuseni kakhulu\" = Very early.",
+        "explainFr": "« Ekuseni kakhulu » = Très tôt."
+      },
+      {
+        "id": "zu-k6b3-q9",
+        "type": "multiple-choice",
+        "question": "You have NOT eaten yet. What do you answer?",
+        "questionFr": "Tu n'as PAS encore mangé. Que réponds-tu ?",
+        "correctAnswer": "Angikadli",
+        "options": [
+          "Angikadli",
+          "Sengidlile",
+          "Ngisuthi",
+          "Kwanele"
+        ]
+      },
+      {
+        "id": "zu-k6b3-q10",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Zulu",
+        "questionFr": "Écris « As-tu mangé ? » en zoulou",
+        "correctAnswer": "Usudlile",
+        "explain": "\"Usudlile?\" = have you eaten already? A caring question, like a greeting.",
+        "explainFr": "« Usudlile ? » = as-tu déjà mangé ? Une question attentionnée, comme une salutation."
+      },
+      {
+        "id": "zu-k6b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Later\" in Zulu?",
+        "questionFr": "Comment dit-on « Plus tard » en zoulou ?",
+        "correctAnswer": "Kamuva",
+        "options": [
+          "Ekuseni kakhulu",
+          "Angikadli",
+          "Usudlile?",
+          "Kamuva"
+        ],
+        "explain": "\"Kamuva\" = Later.",
+        "explainFr": "« Kamuva » = Plus tard."
+      },
+      {
+        "id": "zu-k6b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Very early\" in Zulu?",
+        "questionFr": "Comment dit-on « Très tôt » en zoulou ?",
+        "correctAnswer": "Ekuseni kakhulu",
+        "options": [
+          "Kamuva",
+          "Ekuseni kakhulu",
+          "Usudlile?",
+          "Angikadli"
+        ],
+        "explain": "\"Ekuseni kakhulu\" = Very early.",
+        "explainFr": "« Ekuseni kakhulu » = Très tôt."
+      },
+      {
+        "id": "zu-k6b3-q13",
+        "type": "multiple-choice",
+        "question": "Mama: \"Sizodla kamuva.\" When will you eat?",
+        "questionFr": "Maman : « Sizodla kamuva. » Quand mangerez-vous ?",
+        "correctAnswer": "Later",
+        "options": [
+          "Later",
+          "Right now",
+          "Yesterday",
+          "Never"
+        ],
+        "correctAnswerFr": "Plus tard",
+        "optionsFr": [
+          "Plus tard",
+          "Tout de suite",
+          "Hier",
+          "Jamais"
+        ]
+      },
+      {
+        "id": "zu-k6b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I haven't eaten yet\" in Zulu?",
+        "questionFr": "Comment dit-on « Je n'ai pas encore mangé » en zoulou ?",
+        "correctAnswer": "Angikadli",
+        "options": [
+          "Angikadli",
+          "Usudlile?",
+          "Ekuseni kakhulu",
+          "Sengidlile"
+        ],
+        "explain": "\"Angikadli\" = I haven't eaten yet.",
+        "explainFr": "« Angikadli » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "zu-k6b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Zulu?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en zoulou ?",
+        "correctAnswer": "Usudlile?",
+        "options": [
+          "Usudlile?",
+          "Sengidlile",
+          "Angikadli",
+          "Manje"
+        ],
+        "explain": "\"Usudlile?\" = have you eaten already? A caring question, like a greeting.",
+        "explainFr": "« Usudlile ? » = as-tu déjà mangé ? Une question attentionnée, comme une salutation."
+      },
+      {
+        "id": "zu-k6b3-q16",
+        "type": "type-answer",
+        "question": "Type \"I haven't eaten yet\" in Zulu",
+        "questionFr": "Écris « Je n'ai pas encore mangé » en zoulou",
+        "correctAnswer": "Angikadli",
+        "explain": "\"Angikadli\" = I haven't eaten yet.",
+        "explainFr": "« Angikadli » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "zu-k6b3-q17",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Woza manje!\"",
+        "questionFr": "Fais ce que dit Nomsa : « Woza manje! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "\"Manje\" = now.",
+        "explainFr": "« Manje » = maintenant.",
+        "act": {
+          "scene": "obi",
+          "line": "Woza manje!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k6b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Zulu?",
+        "questionFr": "Comment dit-on « J'ai mangé » en zoulou ?",
+        "correctAnswer": "Sengidlile",
+        "options": [
+          "Kamuva",
+          "Sengidlile",
+          "Usudlile?",
+          "Manje"
+        ],
+        "explain": "\"Sengidlile\" = I have eaten.",
+        "explainFr": "« Sengidlile » = J'ai mangé."
+      },
+      {
+        "id": "zu-k6b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Now\" in Zulu?",
+        "questionFr": "Comment dit-on « Maintenant » en zoulou ?",
+        "correctAnswer": "Manje",
+        "options": [
+          "Manje",
+          "Kamuva",
+          "Usudlile?",
+          "Sengidlile"
+        ],
+        "explain": "\"Manje\" = Now.",
+        "explainFr": "« Manje » = Maintenant."
+      },
+      {
+        "id": "zu-k6b3-q20",
+        "type": "type-answer",
+        "question": "Type \"I have eaten\" in Zulu",
+        "questionFr": "Écris « J'ai mangé » en zoulou",
+        "correctAnswer": "Sengidlile",
+        "explain": "\"Sengidlile\" = I have eaten.",
+        "explainFr": "« Sengidlile » = J'ai mangé."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6b-4",
+    "stageId": "zulu-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Lala kahle: bedtime",
+    "titleFr": "Lala kahle : l'heure du coucher",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6b4-q1",
+        "type": "multiple-choice",
+        "question": "Mama: \"Yisikhathi sokulala!\" What time is it?",
+        "questionFr": "Maman : « Yisikhathi sokulala ! » Quelle heure est-il ?",
+        "correctAnswer": "Bedtime",
+        "options": [
+          "Bedtime",
+          "Breakfast time",
+          "School time",
+          "Market time"
+        ],
+        "correctAnswerFr": "L'heure du coucher",
+        "optionsFr": [
+          "L'heure du coucher",
+          "L'heure du petit-déjeuner",
+          "L'heure de l'école",
+          "L'heure du marché"
+        ]
+      },
+      {
+        "id": "zu-k6b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Umbhede\" mean?",
+        "questionFr": "Que veut dire « Umbhede » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Dream",
+          "Candle",
+          "Bed",
+          "Sweet dreams"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Rêve",
+          "Bougie",
+          "Lit",
+          "Beaux rêves"
+        ],
+        "explain": "\"Umbhede\" = Bed.",
+        "explainFr": "« Umbhede » = Lit."
+      },
+      {
+        "id": "zu-k6b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Lala\" mean?",
+        "questionFr": "Que veut dire « Lala » ?",
+        "correctAnswer": "Sleep",
+        "options": [
+          "Bedtime",
+          "Dream",
+          "Sleep",
+          "Candle"
+        ],
+        "correctAnswerFr": "Dors",
+        "optionsFr": [
+          "L'heure du coucher",
+          "Rêve",
+          "Dors",
+          "Bougie"
+        ],
+        "explain": "\"Lala\" = Sleep.",
+        "explainFr": "« Lala » = Dors."
+      },
+      {
+        "id": "zu-k6b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Iphupho\" mean?",
+        "questionFr": "Que veut dire « Iphupho » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Bed",
+          "Dream",
+          "Sleep",
+          "Sweet dreams"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Lit",
+          "Rêve",
+          "Dors",
+          "Beaux rêves"
+        ],
+        "explain": "\"Iphupho\" = Dream.",
+        "explainFr": "« Iphupho » = Rêve."
+      },
+      {
+        "id": "zu-k6b4-q5",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Kusebusuku. Vala umnyango."
+        }
+      },
+      {
+        "id": "zu-k6b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Amaphupho amahle\" mean?",
+        "questionFr": "Que veut dire « Amaphupho amahle » ?",
+        "correctAnswer": "Sweet dreams",
+        "options": [
+          "Bed",
+          "Dream",
+          "Sweet dreams",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Beaux rêves",
+        "optionsFr": [
+          "Lit",
+          "Rêve",
+          "Beaux rêves",
+          "Dors"
+        ],
+        "explain": "\"Amaphupho amahle\" = Sweet dreams.",
+        "explainFr": "« Amaphupho amahle » = Beaux rêves."
+      },
+      {
+        "id": "zu-k6b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhanyisi\" mean?",
+        "questionFr": "Que veut dire « Ikhanyisi » ?",
+        "correctAnswer": "Candle",
+        "options": [
+          "Sweet dreams",
+          "Bedtime",
+          "Candle",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Bougie",
+        "optionsFr": [
+          "Beaux rêves",
+          "L'heure du coucher",
+          "Bougie",
+          "Dors"
+        ],
+        "explain": "\"Ikhanyisi\" = Candle.",
+        "explainFr": "« Ikhanyisi » = Bougie."
+      },
+      {
+        "id": "zu-k6b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Isikhathi sokulala\" mean?",
+        "questionFr": "Que veut dire « Isikhathi sokulala » ?",
+        "correctAnswer": "Bedtime",
+        "options": [
+          "Candle",
+          "Bedtime",
+          "Sweet dreams",
+          "Sleep"
+        ],
+        "correctAnswerFr": "L'heure du coucher",
+        "optionsFr": [
+          "Bougie",
+          "L'heure du coucher",
+          "Beaux rêves",
+          "Dors"
+        ],
+        "explain": "\"Isikhathi sokulala\" = the time of sleeping.",
+        "explainFr": "« Isikhathi sokulala » = le moment de dormir."
+      },
+      {
+        "id": "zu-k6b4-q9",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Embhedeni",
+        "options": [
+          "Embhedeni",
+          "Ebhodweni",
+          "Emakethe",
+          "Esitolo"
+        ],
+        "explain": "\"Embhedeni\" = in the bed.",
+        "explainFr": "« Embhedeni » = dans le lit."
+      },
+      {
+        "id": "zu-k6b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dream\" in Zulu?",
+        "questionFr": "Comment dit-on « Rêve » en zoulou ?",
+        "correctAnswer": "Iphupho",
+        "options": [
+          "Iphupho",
+          "Ikhanyisi",
+          "Isikhathi sokulala",
+          "Umbhede"
+        ],
+        "explain": "\"Iphupho\" = Dream.",
+        "explainFr": "« Iphupho » = Rêve."
+      },
+      {
+        "id": "zu-k6b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sweet dreams\" in Zulu?",
+        "questionFr": "Comment dit-on « Beaux rêves » en zoulou ?",
+        "correctAnswer": "Amaphupho amahle",
+        "options": [
+          "Amaphupho amahle",
+          "Iphupho",
+          "Isikhathi sokulala",
+          "Lala"
+        ],
+        "explain": "\"Amaphupho amahle\" = Sweet dreams.",
+        "explainFr": "« Amaphupho amahle » = Beaux rêves."
+      },
+      {
+        "id": "zu-k6b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Candle\" in Zulu?",
+        "questionFr": "Comment dit-on « Bougie » en zoulou ?",
+        "correctAnswer": "Ikhanyisi",
+        "options": [
+          "Lala",
+          "Iphupho",
+          "Isikhathi sokulala",
+          "Ikhanyisi"
+        ],
+        "explain": "\"Ikhanyisi\" = Candle.",
+        "explainFr": "« Ikhanyisi » = Bougie."
+      },
+      {
+        "id": "zu-k6b4-q13",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Lamp off, sleep well.",
+        "explainFr": "Éteins la lampe, dors bien.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Cisha isibani. Lala kahle."
+        }
+      },
+      {
+        "id": "zu-k6b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bedtime\" in Zulu?",
+        "questionFr": "Comment dit-on « L'heure du coucher » en zoulou ?",
+        "correctAnswer": "Isikhathi sokulala",
+        "options": [
+          "Iphupho",
+          "Umbhede",
+          "Isikhathi sokulala",
+          "Amaphupho amahle"
+        ],
+        "explain": "\"Isikhathi sokulala\" = the time of sleeping.",
+        "explainFr": "« Isikhathi sokulala » = le moment de dormir."
+      },
+      {
+        "id": "zu-k6b4-q15",
+        "type": "type-answer",
+        "question": "Type \"Dream\" in Zulu",
+        "questionFr": "Écris « Rêve » en zoulou",
+        "correctAnswer": "Iphupho",
+        "explain": "\"Iphupho\" = Dream.",
+        "explainFr": "« Iphupho » = Rêve."
+      },
+      {
+        "id": "zu-k6b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Bed\" in Zulu",
+        "questionFr": "Écris « Lit » en zoulou",
+        "correctAnswer": "Umbhede",
+        "explain": "\"Umbhede\" = Bed.",
+        "explainFr": "« Umbhede » = Lit."
+      },
+      {
+        "id": "zu-k6b4-q17",
+        "type": "multiple-choice",
+        "question": "Nomsa says \"Lala kahle! Ube namaphupho amahle!\" What does she wish?",
+        "questionFr": "Nomsa dit « Lala kahle ! Ube namaphupho amahle ! » Que souhaite-t-elle ?",
+        "correctAnswer": "Good night and sweet dreams",
+        "options": [
+          "Good night and sweet dreams",
+          "Good morning",
+          "Get well soon",
+          "Have a good trip"
+        ],
+        "correctAnswerFr": "Bonne nuit et beaux rêves",
+        "optionsFr": [
+          "Bonne nuit et beaux rêves",
+          "Bonjour",
+          "Guéris vite",
+          "Bon voyage"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Lala kahle! Ube namaphupho amahle!",
+          "wave": true,
+          "reply": "Nawe!"
+        }
+      },
+      {
+        "id": "zu-k6b4-q18",
+        "type": "type-answer",
+        "question": "Type \"Sleep\" in Zulu",
+        "questionFr": "Écris « Dors » en zoulou",
+        "correctAnswer": "Lala",
+        "explain": "\"Lala\" = Sleep.",
+        "explainFr": "« Lala » = Dors."
+      },
+      {
+        "id": "zu-k6b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Zulu?",
+        "questionFr": "Comment dit-on « Lit » en zoulou ?",
+        "correctAnswer": "Umbhede",
+        "options": [
+          "Lala",
+          "Isikhathi sokulala",
+          "Umbhede",
+          "Ikhanyisi"
+        ],
+        "explain": "\"Umbhede\" = Bed.",
+        "explainFr": "« Umbhede » = Lit."
+      },
+      {
+        "id": "zu-k6b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep\" in Zulu?",
+        "questionFr": "Comment dit-on « Dors » en zoulou ?",
+        "correctAnswer": "Lala",
+        "options": [
+          "Amaphupho amahle",
+          "Iphupho",
+          "Umbhede",
+          "Lala"
+        ],
+        "explain": "\"Lala\" = Sleep.",
+        "explainFr": "« Lala » = Dors."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6b-5",
+    "stageId": "zulu-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the routine chest",
+    "titleFr": "Révision : le coffre de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6b5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash your face\" in Zulu?",
+        "questionFr": "Comment dit-on « Lave-toi le visage » en zoulou ?",
+        "correctAnswer": "Geza ubuso",
+        "options": [
+          "Gqoka",
+          "Xubha amazinyo",
+          "Geza ubuso",
+          "Geza"
+        ],
+        "explain": "\"Geza ubuso\" = Wash your face.",
+        "explainFr": "« Geza ubuso » = Lave-toi le visage."
+      },
+      {
+        "id": "zu-k6b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Usudlile?\" mean?",
+        "questionFr": "Que veut dire « Usudlile? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Very early",
+          "Have you eaten?",
+          "Now",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "Très tôt",
+          "As-tu mangé ?",
+          "Maintenant",
+          "J'ai mangé"
+        ],
+        "explain": "\"Usudlile?\" = have you eaten already? A caring question, like a greeting.",
+        "explainFr": "« Usudlile ? » = as-tu déjà mangé ? Une question attentionnée, comme une salutation."
+      },
+      {
+        "id": "zu-k6b5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Manje\" mean?",
+        "questionFr": "Que veut dire « Manje » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "I haven't eaten yet",
+          "Have you eaten?",
+          "Now",
+          "Later"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Je n'ai pas encore mangé",
+          "As-tu mangé ?",
+          "Maintenant",
+          "Plus tard"
+        ],
+        "explain": "\"Manje\" = Now.",
+        "explainFr": "« Manje » = Maintenant."
+      },
+      {
+        "id": "zu-k6b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Umbhede\" mean?",
+        "questionFr": "Que veut dire « Umbhede » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Dream",
+          "Candle",
+          "Bed",
+          "Sweet dreams"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Rêve",
+          "Bougie",
+          "Lit",
+          "Beaux rêves"
+        ],
+        "explain": "\"Umbhede\" = Bed.",
+        "explainFr": "« Umbhede » = Lit."
+      },
+      {
+        "id": "zu-k6b5-q5",
+        "type": "type-answer",
+        "question": "Type \"Wash the dishes\" in Zulu",
+        "questionFr": "Écris « Lave la vaisselle » en zoulou",
+        "correctAnswer": "Geza izitsha",
+        "explain": "\"Geza izitsha\" = Wash the dishes.",
+        "explainFr": "« Geza izitsha » = Lave la vaisselle."
+      },
+      {
+        "id": "zu-k6b5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Ngisize! Thwala ubhasikidi.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Ngisize! Thwala ubhasikidi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Ngisize\" = help me.",
+        "explainFr": "« Ngisize » = aide-moi.",
+        "act": {
+          "scene": "obi",
+          "line": "Ngisize! Thwala ubhasikidi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k6b5-q7",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "It is morning: put out the lamp.",
+        "explainFr": "Le jour s'est levé : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Sekusile. Cisha isibani."
+        }
+      },
+      {
+        "id": "zu-k6b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sweet dreams\" in Zulu?",
+        "questionFr": "Comment dit-on « Beaux rêves » en zoulou ?",
+        "correctAnswer": "Amaphupho amahle",
+        "options": [
+          "Amaphupho amahle",
+          "Iphupho",
+          "Isikhathi sokulala",
+          "Lala"
+        ],
+        "explain": "\"Amaphupho amahle\" = Sweet dreams.",
+        "explainFr": "« Amaphupho amahle » = Beaux rêves."
+      },
+      {
+        "id": "zu-k6b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Gqoka\" mean?",
+        "questionFr": "Que veut dire « Gqoka » ?",
+        "correctAnswer": "Get dressed",
+        "options": [
+          "Brush your teeth",
+          "Wash, bathe",
+          "Get dressed",
+          "Wash your face"
+        ],
+        "correctAnswerFr": "Habille-toi",
+        "optionsFr": [
+          "Brosse-toi les dents",
+          "Lave-toi",
+          "Habille-toi",
+          "Lave-toi le visage"
+        ],
+        "explain": "\"Gqoka\" = Get dressed.",
+        "explainFr": "« Gqoka » = Habille-toi."
+      },
+      {
+        "id": "zu-k6b5-q10",
+        "type": "multiple-choice",
+        "question": "You have NOT eaten yet. What do you answer?",
+        "questionFr": "Tu n'as PAS encore mangé. Que réponds-tu ?",
+        "correctAnswer": "Angikadli",
+        "options": [
+          "Angikadli",
+          "Sengidlile",
+          "Ngisuthi",
+          "Kwanele"
+        ]
+      },
+      {
+        "id": "zu-k6b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Geza\" mean?",
+        "questionFr": "Que veut dire « Geza » ?",
+        "correctAnswer": "Wash, bathe",
+        "options": [
+          "Wash your face",
+          "Brush your teeth",
+          "Wash, bathe",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Lave-toi",
+        "optionsFr": [
+          "Lave-toi le visage",
+          "Brosse-toi les dents",
+          "Lave-toi",
+          "Réveille-toi"
+        ],
+        "explain": "\"Geza\" = Wash, bathe.",
+        "explainFr": "« Geza » = Lave-toi."
+      },
+      {
+        "id": "zu-k6b5-q12",
+        "type": "type-answer",
+        "question": "Type \"I have eaten\" in Zulu",
+        "questionFr": "Écris « J'ai mangé » en zoulou",
+        "correctAnswer": "Sengidlile",
+        "explain": "\"Sengidlile\" = I have eaten.",
+        "explainFr": "« Sengidlile » = J'ai mangé."
+      },
+      {
+        "id": "zu-k6b5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Umshanelo\" mean?",
+        "questionFr": "Que veut dire « Umshanelo » ?",
+        "correctAnswer": "Broom",
+        "options": [
+          "Sweep",
+          "Help",
+          "Broom",
+          "Wash the dishes"
+        ],
+        "correctAnswerFr": "Balai",
+        "optionsFr": [
+          "Balaie",
+          "Aide",
+          "Balai",
+          "Lave la vaisselle"
+        ],
+        "explain": "\"Umshanelo\" = Broom.",
+        "explainFr": "« Umshanelo » = Balai."
+      },
+      {
+        "id": "zu-k6b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Shanela\" mean?",
+        "questionFr": "Que veut dire « Shanela » ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "Fetch water",
+          "Work, chore",
+          "Sweep",
+          "Wash the dishes"
+        ],
+        "correctAnswerFr": "Balaie",
+        "optionsFr": [
+          "Va chercher de l'eau",
+          "Travail, corvée",
+          "Balaie",
+          "Lave la vaisselle"
+        ],
+        "explain": "\"Shanela\" = Sweep.",
+        "explainFr": "« Shanela » = Balaie."
+      },
+      {
+        "id": "zu-k6b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep\" in Zulu?",
+        "questionFr": "Comment dit-on « Dors » en zoulou ?",
+        "correctAnswer": "Lala",
+        "options": [
+          "Amaphupho amahle",
+          "Iphupho",
+          "Umbhede",
+          "Lala"
+        ],
+        "explain": "\"Lala\" = Sleep.",
+        "explainFr": "« Lala » = Dors."
+      },
+      {
+        "id": "zu-k6b5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Amaphupho amahle\" mean?",
+        "questionFr": "Que veut dire « Amaphupho amahle » ?",
+        "correctAnswer": "Sweet dreams",
+        "options": [
+          "Bed",
+          "Dream",
+          "Sweet dreams",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Beaux rêves",
+        "optionsFr": [
+          "Lit",
+          "Rêve",
+          "Beaux rêves",
+          "Dors"
+        ],
+        "explain": "\"Amaphupho amahle\" = Sweet dreams.",
+        "explainFr": "« Amaphupho amahle » = Beaux rêves."
+      },
+      {
+        "id": "zu-k6b5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Iyunifomu\" mean?",
+        "questionFr": "Que veut dire « Iyunifomu » ?",
+        "correctAnswer": "School uniform",
+        "options": [
+          "School uniform",
+          "Wash, bathe",
+          "Brush your teeth",
+          "Wake up"
+        ],
+        "correctAnswerFr": "Uniforme d'école",
+        "optionsFr": [
+          "Uniforme d'école",
+          "Lave-toi",
+          "Brosse-toi les dents",
+          "Réveille-toi"
+        ],
+        "explain": "\"Iyunifomu\" = School uniform.",
+        "explainFr": "« Iyunifomu » = Uniforme d'école."
+      },
+      {
+        "id": "zu-k6b5-q18",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Kusebusuku. Vala umnyango."
+        }
+      },
+      {
+        "id": "zu-k6b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sweep\" in Zulu?",
+        "questionFr": "Comment dit-on « Balaie » en zoulou ?",
+        "correctAnswer": "Shanela",
+        "options": [
+          "Kha amanzi",
+          "Shanela",
+          "Umshanelo",
+          "Umsebenzi"
+        ],
+        "explain": "\"Shanela\" = Sweep.",
+        "explainFr": "« Shanela » = Balaie."
+      },
+      {
+        "id": "zu-k6b5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Woza manje!\"",
+        "questionFr": "Fais ce que dit Nomsa : « Woza manje! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "\"Manje\" = now.",
+        "explainFr": "« Manje » = maintenant.",
+        "act": {
+          "scene": "obi",
+          "line": "Woza manje!",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zu-k6b-6",
+    "stageId": "zulu-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Usuku lonke ekhaya: a whole day at home",
+    "titleFr": "Usuku lonke ekhaya : une journée à la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6b6-q1",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Wake up: lamp off.",
+        "explainFr": "Réveille-toi : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Vuka! Cisha isibani."
+        }
+      },
+      {
+        "id": "zu-k6b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep\" in Zulu?",
+        "questionFr": "Comment dit-on « Dors » en zoulou ?",
+        "correctAnswer": "Lala",
+        "options": [
+          "Amaphupho amahle",
+          "Iphupho",
+          "Umbhede",
+          "Lala"
+        ],
+        "explain": "\"Lala\" = Sleep.",
+        "explainFr": "« Lala » = Dors."
+      },
+      {
+        "id": "zu-k6b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Usudlile?\" mean?",
+        "questionFr": "Que veut dire « Usudlile? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Very early",
+          "Have you eaten?",
+          "Now",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "Très tôt",
+          "As-tu mangé ?",
+          "Maintenant",
+          "J'ai mangé"
+        ],
+        "explain": "\"Usudlile?\" = have you eaten already? A caring question, like a greeting.",
+        "explainFr": "« Usudlile ? » = as-tu déjà mangé ? Une question attentionnée, comme une salutation."
+      },
+      {
+        "id": "zu-k6b6-q4",
+        "type": "multiple-choice",
+        "question": "First: brush your teeth. In Zulu:",
+        "questionFr": "D'abord : brosse-toi les dents. En zoulou :",
+        "correctAnswer": "Xubha amazinyo",
+        "options": [
+          "Xubha amazinyo",
+          "Geza izitsha",
+          "Shanela",
+          "Lala"
+        ]
+      },
+      {
+        "id": "zu-k6b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Shanela\" mean?",
+        "questionFr": "Que veut dire « Shanela » ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "Fetch water",
+          "Work, chore",
+          "Sweep",
+          "Wash the dishes"
+        ],
+        "correctAnswerFr": "Balaie",
+        "optionsFr": [
+          "Va chercher de l'eau",
+          "Travail, corvée",
+          "Balaie",
+          "Lave la vaisselle"
+        ],
+        "explain": "\"Shanela\" = Sweep.",
+        "explainFr": "« Shanela » = Balaie."
+      },
+      {
+        "id": "zu-k6b6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"I haven't eaten yet\" in Zulu?",
+        "questionFr": "Comment dit-on « Je n'ai pas encore mangé » en zoulou ?",
+        "correctAnswer": "Angikadli",
+        "options": [
+          "Angikadli",
+          "Usudlile?",
+          "Ekuseni kakhulu",
+          "Sengidlile"
+        ],
+        "explain": "\"Angikadli\" = I haven't eaten yet.",
+        "explainFr": "« Angikadli » = Je n'ai pas encore mangé."
+      },
+      {
+        "id": "zu-k6b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Kha amanzi, ngicela.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Kha amanzi, ngicela. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Morning chore: water.",
+        "explainFr": "Corvée du matin : l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Kha amanzi, ngicela.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k6b6-q8",
+        "type": "type-answer",
+        "question": "Type \"Dream\" in Zulu",
+        "questionFr": "Écris « Rêve » en zoulou",
+        "correctAnswer": "Iphupho",
+        "explain": "\"Iphupho\" = Dream.",
+        "explainFr": "« Iphupho » = Rêve."
+      },
+      {
+        "id": "zu-k6b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ekuseni kakhulu\" mean?",
+        "questionFr": "Que veut dire « Ekuseni kakhulu » ?",
+        "correctAnswer": "Very early",
+        "options": [
+          "Now",
+          "Very early",
+          "Later",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "Très tôt",
+        "optionsFr": [
+          "Maintenant",
+          "Très tôt",
+          "Plus tard",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Ekuseni kakhulu\" = Very early.",
+        "explainFr": "« Ekuseni kakhulu » = Très tôt."
+      },
+      {
+        "id": "zu-k6b6-q10",
+        "type": "multiple-choice",
+        "question": "Mkhulu: \"Usudlile?\" You had breakfast:",
+        "questionFr": "Mkhulu : « Usudlile ? » Tu as pris le petit-déjeuner :",
+        "correctAnswer": "Sengidlile, Mkhulu",
+        "options": [
+          "Sengidlile, Mkhulu",
+          "Angikadli",
+          "Ngilambile",
+          "Angazi"
+        ]
+      },
+      {
+        "id": "zu-k6b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Amaphupho amahle\" mean?",
+        "questionFr": "Que veut dire « Amaphupho amahle » ?",
+        "correctAnswer": "Sweet dreams",
+        "options": [
+          "Bed",
+          "Dream",
+          "Sweet dreams",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Beaux rêves",
+        "optionsFr": [
+          "Lit",
+          "Rêve",
+          "Beaux rêves",
+          "Dors"
+        ],
+        "explain": "\"Amaphupho amahle\" = Sweet dreams.",
+        "explainFr": "« Amaphupho amahle » = Beaux rêves."
+      },
+      {
+        "id": "zu-k6b6-q12",
+        "type": "type-answer",
+        "question": "Type \"Brush your teeth\" in Zulu",
+        "questionFr": "Écris « Brosse-toi les dents » en zoulou",
+        "correctAnswer": "Xubha amazinyo",
+        "explain": "\"Xubha amazinyo\" = Brush your teeth.",
+        "explainFr": "« Xubha amazinyo » = Brosse-toi les dents."
+      },
+      {
+        "id": "zu-k6b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Ngisize! Thwala ubhasikidi.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Ngisize! Thwala ubhasikidi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "Help Nomsa.",
+        "explainFr": "Aide Nomsa.",
+        "act": {
+          "scene": "obi",
+          "line": "Ngisize! Thwala ubhasikidi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k6b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash your face\" in Zulu?",
+        "questionFr": "Comment dit-on « Lave-toi le visage » en zoulou ?",
+        "correctAnswer": "Geza ubuso",
+        "options": [
+          "Gqoka",
+          "Xubha amazinyo",
+          "Geza ubuso",
+          "Geza"
+        ],
+        "explain": "\"Geza ubuso\" = Wash your face.",
+        "explainFr": "« Geza ubuso » = Lave-toi le visage."
+      },
+      {
+        "id": "zu-k6b6-q15",
+        "type": "type-answer",
+        "question": "Type \"Wash the dishes\" in Zulu",
+        "questionFr": "Écris « Lave la vaisselle » en zoulou",
+        "correctAnswer": "Geza izitsha",
+        "explain": "\"Geza izitsha\" = Wash the dishes.",
+        "explainFr": "« Geza izitsha » = Lave la vaisselle."
+      },
+      {
+        "id": "zu-k6b6-q16",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Kusebusuku. Vala umnyango."
+        }
+      },
+      {
+        "id": "zu-k6b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash the dishes\" in Zulu?",
+        "questionFr": "Comment dit-on « Lave la vaisselle » en zoulou ?",
+        "correctAnswer": "Geza izitsha",
+        "options": [
+          "Siza",
+          "Geza izitsha",
+          "Umshanelo",
+          "Kha amanzi"
+        ],
+        "explain": "\"Geza izitsha\" = Wash the dishes.",
+        "explainFr": "« Geza izitsha » = Lave la vaisselle."
+      },
+      {
+        "id": "zu-k6b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fetch water\" in Zulu?",
+        "questionFr": "Comment dit-on « Va chercher de l'eau » en zoulou ?",
+        "correctAnswer": "Kha amanzi",
+        "options": [
+          "Umsebenzi",
+          "Umshanelo",
+          "Kha amanzi",
+          "Shanela"
+        ],
+        "explain": "\"Kha amanzi\" = Fetch water.",
+        "explainFr": "« Kha amanzi » = Va chercher de l'eau."
+      },
+      {
+        "id": "zu-k6b6-q19",
+        "type": "multiple-choice",
+        "question": "Bedtime. Mama says \"Lala kahle!\" You answer:",
+        "questionFr": "L'heure du coucher. Maman dit « Lala kahle ! » Tu réponds :",
+        "correctAnswer": "Nawe, Mama!",
+        "options": [
+          "Nawe, Mama!",
+          "Ngena, Mama!",
+          "Sengidlile!",
+          "Malini?"
+        ]
+      },
+      {
+        "id": "zu-k6b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Kha amanzi\" mean?",
+        "questionFr": "Que veut dire « Kha amanzi » ?",
+        "correctAnswer": "Fetch water",
+        "options": [
+          "Fetch water",
+          "Broom",
+          "Help",
+          "Work, chore"
+        ],
+        "correctAnswerFr": "Va chercher de l'eau",
+        "optionsFr": [
+          "Va chercher de l'eau",
+          "Balai",
+          "Aide",
+          "Travail, corvée"
+        ],
+        "explain": "\"Kha amanzi\" = Fetch water.",
+        "explainFr": "« Kha amanzi » = Va chercher de l'eau."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6b-7",
+    "stageId": "zulu-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo sasekhaya: the routine test",
+    "titleFr": "Isivivinyo sasekhaya : l'épreuve de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6b7-q1",
+        "type": "multiple-choice",
+        "question": "The routine test. Put them in order: morning first.",
+        "questionFr": "L'épreuve de la routine. Dans l'ordre : le matin d'abord.",
+        "correctAnswer": "Vuka, xubha amazinyo, dla, lala",
+        "options": [
+          "Vuka, xubha amazinyo, dla, lala",
+          "Lala, dla, vuka, xubha amazinyo",
+          "Dla, lala, vuka, xubha amazinyo",
+          "Xubha amazinyo, lala, vuka, dla"
+        ]
+      },
+      {
+        "id": "zu-k6b7-m1",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Ngisize! Thwala ubhasikidi.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Ngisize! Thwala ubhasikidi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "Help Nomsa.",
+        "explainFr": "Aide Nomsa.",
+        "act": {
+          "scene": "obi",
+          "line": "Ngisize! Thwala ubhasikidi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k6b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"School uniform\" in Zulu?",
+        "questionFr": "Comment dit-on « Uniforme d'école » en zoulou ?",
+        "correctAnswer": "Iyunifomu",
+        "options": [
+          "Vuka",
+          "Iyunifomu",
+          "Geza",
+          "Gqoka"
+        ],
+        "explain": "\"Iyunifomu\" = School uniform.",
+        "explainFr": "« Iyunifomu » = Uniforme d'école."
+      },
+      {
+        "id": "zu-k6b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Zulu?",
+        "questionFr": "Comment dit-on « Travail, corvée » en zoulou ?",
+        "correctAnswer": "Umsebenzi",
+        "options": [
+          "Geza izitsha",
+          "Umsebenzi",
+          "Shanela",
+          "Kha amanzi"
+        ],
+        "explain": "\"Umsebenzi\" = Work, chore.",
+        "explainFr": "« Umsebenzi » = Travail, corvée."
+      },
+      {
+        "id": "zu-k6b7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Zulu?",
+        "questionFr": "Comment dit-on « Lit » en zoulou ?",
+        "correctAnswer": "Umbhede",
+        "options": [
+          "Lala",
+          "Isikhathi sokulala",
+          "Umbhede",
+          "Ikhanyisi"
+        ],
+        "explain": "\"Umbhede\" = Bed.",
+        "explainFr": "« Umbhede » = Lit."
+      },
+      {
+        "id": "zu-k6b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Kamuva\" mean?",
+        "questionFr": "Que veut dire « Kamuva » ?",
+        "correctAnswer": "Later",
+        "options": [
+          "Now",
+          "I have eaten",
+          "Later",
+          "I haven't eaten yet"
+        ],
+        "correctAnswerFr": "Plus tard",
+        "optionsFr": [
+          "Maintenant",
+          "J'ai mangé",
+          "Plus tard",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Kamuva\" = Later.",
+        "explainFr": "« Kamuva » = Plus tard."
+      },
+      {
+        "id": "zu-k6b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Candle\" in Zulu?",
+        "questionFr": "Comment dit-on « Bougie » en zoulou ?",
+        "correctAnswer": "Ikhanyisi",
+        "options": [
+          "Lala",
+          "Iphupho",
+          "Isikhathi sokulala",
+          "Ikhanyisi"
+        ],
+        "explain": "\"Ikhanyisi\" = Candle.",
+        "explainFr": "« Ikhanyisi » = Bougie."
+      },
+      {
+        "id": "zu-k6b7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Zulu?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en zoulou ?",
+        "correctAnswer": "Usudlile?",
+        "options": [
+          "Usudlile?",
+          "Sengidlile",
+          "Angikadli",
+          "Manje"
+        ],
+        "explain": "\"Usudlile?\" = have you eaten already? A caring question, like a greeting.",
+        "explainFr": "« Usudlile ? » = as-tu déjà mangé ? Une question attentionnée, comme une salutation."
+      },
+      {
+        "id": "zu-k6b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhanyisi\" mean?",
+        "questionFr": "Que veut dire « Ikhanyisi » ?",
+        "correctAnswer": "Candle",
+        "options": [
+          "Sweet dreams",
+          "Bedtime",
+          "Candle",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Bougie",
+        "optionsFr": [
+          "Beaux rêves",
+          "L'heure du coucher",
+          "Bougie",
+          "Dors"
+        ],
+        "explain": "\"Ikhanyisi\" = Candle.",
+        "explainFr": "« Ikhanyisi » = Bougie."
+      },
+      {
+        "id": "zu-k6b7-m9",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Kha amanzi, ngicela.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Kha amanzi, ngicela. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Morning chore: water.",
+        "explainFr": "Corvée du matin : l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Kha amanzi, ngicela.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k6b7-m10",
+        "type": "multiple-choice",
+        "question": "Mama: \"Gqoka iyunifomu yakho, siye esikoleni.\" What do you put on?",
+        "questionFr": "Maman : « Gqoka iyunifomu yakho, siye esikoleni. » Que mets-tu ?",
+        "correctAnswer": "Your school uniform",
+        "options": [
+          "Your school uniform",
+          "Your shweshwe dress",
+          "Your shoes only",
+          "A hat"
+        ],
+        "correctAnswerFr": "Ton uniforme d'école",
+        "optionsFr": [
+          "Ton uniforme d'école",
+          "Ta robe shweshwe",
+          "Seulement tes chaussures",
+          "Un chapeau"
+        ]
+      },
+      {
+        "id": "zu-k6b7-m11",
+        "type": "type-answer",
+        "question": "Type \"Wash the dishes\" in Zulu",
+        "questionFr": "Écris « Lave la vaisselle » en zoulou",
+        "correctAnswer": "Geza izitsha",
+        "explain": "\"Geza izitsha\" = Wash the dishes.",
+        "explainFr": "« Geza izitsha » = Lave la vaisselle."
+      },
+      {
+        "id": "zu-k6b7-m12",
+        "type": "type-answer",
+        "question": "Type \"Bed\" in Zulu",
+        "questionFr": "Écris « Lit » en zoulou",
+        "correctAnswer": "Umbhede",
+        "explain": "\"Umbhede\" = Bed.",
+        "explainFr": "« Umbhede » = Lit."
+      },
+      {
+        "id": "zu-k6b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Siza\" mean?",
+        "questionFr": "Que veut dire « Siza » ?",
+        "correctAnswer": "Help",
+        "options": [
+          "Help",
+          "Sweep",
+          "Fetch water",
+          "Wash the dishes"
+        ],
+        "correctAnswerFr": "Aide",
+        "optionsFr": [
+          "Aide",
+          "Balaie",
+          "Va chercher de l'eau",
+          "Lave la vaisselle"
+        ],
+        "explain": "\"Siza\" = Help.",
+        "explainFr": "« Siza » = Aide."
+      },
+      {
+        "id": "zu-k6b7-m14",
+        "type": "type-answer",
+        "question": "Type \"Fetch water\" in Zulu",
+        "questionFr": "Écris « Va chercher de l'eau » en zoulou",
+        "correctAnswer": "Kha amanzi",
+        "explain": "\"Kha amanzi\" = Fetch water.",
+        "explainFr": "« Kha amanzi » = Va chercher de l'eau."
+      },
+      {
+        "id": "zu-k6b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Manje\" mean?",
+        "questionFr": "Que veut dire « Manje » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "I haven't eaten yet",
+          "Have you eaten?",
+          "Now",
+          "Later"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Je n'ai pas encore mangé",
+          "As-tu mangé ?",
+          "Maintenant",
+          "Plus tard"
+        ],
+        "explain": "\"Manje\" = Now.",
+        "explainFr": "« Manje » = Maintenant."
+      },
+      {
+        "id": "zu-k6b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Zulu?",
+        "questionFr": "Comment dit-on « Réveille-toi » en zoulou ?",
+        "correctAnswer": "Vuka",
+        "options": [
+          "Vuka",
+          "Iyunifomu",
+          "Geza",
+          "Gqoka"
+        ],
+        "explain": "\"Vuka\" = Wake up.",
+        "explainFr": "« Vuka » = Réveille-toi."
+      },
+      {
+        "id": "zu-k6b7-m17",
+        "type": "type-answer",
+        "question": "Type \"Wash your face\" in Zulu",
+        "questionFr": "Écris « Lave-toi le visage » en zoulou",
+        "correctAnswer": "Geza ubuso",
+        "explain": "\"Geza ubuso\" = Wash your face.",
+        "explainFr": "« Geza ubuso » = Lave-toi le visage."
+      },
+      {
+        "id": "zu-k6b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Sengidlile\" mean?",
+        "questionFr": "Que veut dire « Sengidlile » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "Very early",
+          "I have eaten",
+          "Now",
+          "I haven't eaten yet"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "Très tôt",
+          "J'ai mangé",
+          "Maintenant",
+          "Je n'ai pas encore mangé"
+        ],
+        "explain": "\"Sengidlile\" = I have eaten.",
+        "explainFr": "« Sengidlile » = J'ai mangé."
+      },
+      {
+        "id": "zu-k6b7-q20",
+        "type": "multiple-choice",
+        "question": "Mama: \"Uyingane esizayo!\" What are you?",
+        "questionFr": "Maman : « Uyingane esizayo ! » Que es-tu ?",
+        "correctAnswer": "A helpful child",
+        "options": [
+          "A helpful child",
+          "A lazy child",
+          "A sick child",
+          "A late child"
+        ],
+        "correctAnswerFr": "Un enfant serviable",
+        "optionsFr": [
+          "Un enfant serviable",
+          "Un enfant paresseux",
+          "Un enfant malade",
+          "Un enfant en retard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zu-k6c-1",
+    "stageId": "zulu-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ngaphakathi nangaphandle: inside and outside",
+    "titleFr": "Ngaphakathi nangaphandle : dedans et dehors",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6c1-q1",
+        "type": "multiple-choice",
+        "question": "Mama: \"Bantwana, dlalani ngaphandle!\" Where should the children play?",
+        "questionFr": "Maman : « Bantwana, dlalani ngaphandle ! » Où les enfants doivent-ils jouer ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Outside",
+          "Inside",
+          "In bed",
+          "In the kitchen"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Dehors",
+          "Dedans",
+          "Au lit",
+          "À la cuisine"
+        ]
+      },
+      {
+        "id": "zu-k6c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ngaphandle\" mean?",
+        "questionFr": "Que veut dire « Ngaphandle » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Roof",
+          "Yard",
+          "Stairs",
+          "Outside"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Toit",
+          "Cour",
+          "Escalier",
+          "Dehors"
+        ],
+        "explain": "\"Ngaphandle\" = Outside.",
+        "explainFr": "« Ngaphandle » = Dehors."
+      },
+      {
+        "id": "zu-k6c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Igceke\" mean?",
+        "questionFr": "Que veut dire « Igceke » ?",
+        "correctAnswer": "Yard",
+        "options": [
+          "Yard",
+          "Cattle enclosure",
+          "Outside",
+          "Roof"
+        ],
+        "correctAnswerFr": "Cour",
+        "optionsFr": [
+          "Cour",
+          "Enclos à bétail",
+          "Dehors",
+          "Toit"
+        ],
+        "explain": "\"Igceke\" = Yard.",
+        "explainFr": "« Igceke » = Cour."
+      },
+      {
+        "id": "zu-k6c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Isibaya\" mean?",
+        "questionFr": "Que veut dire « Isibaya » ?",
+        "correctAnswer": "Cattle enclosure",
+        "options": [
+          "Cattle enclosure",
+          "Stairs",
+          "Outside",
+          "Roof"
+        ],
+        "correctAnswerFr": "Enclos à bétail",
+        "optionsFr": [
+          "Enclos à bétail",
+          "Escalier",
+          "Dehors",
+          "Toit"
+        ],
+        "explain": "\"Isibaya\" = the round cattle kraal at the heart of a Zulu homestead (umuzi).",
+        "explainFr": "« Isibaya » = l'enclos rond du bétail, au cœur du village familial zoulou (umuzi)."
+      },
+      {
+        "id": "zu-k6c1-q5",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Rain: close the door and stay inside.",
+        "explainFr": "La pluie : ferme la porte et restons dedans.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Liyana! Vala umnyango, sihlale ngaphakathi."
+        }
+      },
+      {
+        "id": "zu-k6c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Iwindi\" mean?",
+        "questionFr": "Que veut dire « Iwindi » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Outside",
+          "Yard",
+          "Roof",
+          "Window"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Dehors",
+          "Cour",
+          "Toit",
+          "Fenêtre"
+        ],
+        "explain": "\"Iwindi\" = Window.",
+        "explainFr": "« Iwindi » = Fenêtre."
+      },
+      {
+        "id": "zu-k6c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Uphahla\" mean?",
+        "questionFr": "Que veut dire « Uphahla » ?",
+        "correctAnswer": "Roof",
+        "options": [
+          "Window",
+          "Cattle enclosure",
+          "Roof",
+          "Stairs"
+        ],
+        "correctAnswerFr": "Toit",
+        "optionsFr": [
+          "Fenêtre",
+          "Enclos à bétail",
+          "Toit",
+          "Escalier"
+        ],
+        "explain": "\"Uphahla\" = Roof.",
+        "explainFr": "« Uphahla » = Toit."
+      },
+      {
+        "id": "zu-k6c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Izitebhisi\" mean?",
+        "questionFr": "Que veut dire « Izitebhisi » ?",
+        "correctAnswer": "Stairs",
+        "options": [
+          "Window",
+          "Cattle enclosure",
+          "Roof",
+          "Stairs"
+        ],
+        "correctAnswerFr": "Escalier",
+        "optionsFr": [
+          "Fenêtre",
+          "Enclos à bétail",
+          "Toit",
+          "Escalier"
+        ],
+        "explain": "\"Izitebhisi\" = Stairs.",
+        "explainFr": "« Izitebhisi » = Escalier."
+      },
+      {
+        "id": "zu-k6c1-q9",
+        "type": "multiple-choice",
+        "question": "In a Zulu homestead, the cattle sleep in a round enclosure in the middle. What is it?",
+        "questionFr": "Dans un umuzi zoulou, le bétail dort dans un enclos rond au centre. Qu'est-ce que c'est ?",
+        "correctAnswer": "Isibaya",
+        "options": [
+          "Isibaya",
+          "Igceke",
+          "Uphahla",
+          "Isikole"
+        ]
+      },
+      {
+        "id": "zu-k6c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Zulu?",
+        "questionFr": "Comment dit-on « Dehors » en zoulou ?",
+        "correctAnswer": "Ngaphandle",
+        "options": [
+          "Iwindi",
+          "Isibaya",
+          "Ngaphandle",
+          "Igceke"
+        ],
+        "explain": "\"Ngaphandle\" = Outside.",
+        "explainFr": "« Ngaphandle » = Dehors."
+      },
+      {
+        "id": "zu-k6c1-q11",
+        "type": "type-answer",
+        "question": "Type \"Yard\" in Zulu",
+        "questionFr": "Écris « Cour » en zoulou",
+        "correctAnswer": "Igceke",
+        "explain": "\"Igceke\" = Yard.",
+        "explainFr": "« Igceke » = Cour."
+      },
+      {
+        "id": "zu-k6c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cattle enclosure\" in Zulu?",
+        "questionFr": "Comment dit-on « Enclos à bétail » en zoulou ?",
+        "correctAnswer": "Isibaya",
+        "options": [
+          "Uphahla",
+          "Iwindi",
+          "Igceke",
+          "Isibaya"
+        ],
+        "explain": "\"Isibaya\" = the round cattle kraal at the heart of a Zulu homestead (umuzi).",
+        "explainFr": "« Isibaya » = l'enclos rond du bétail, au cœur du village familial zoulou (umuzi)."
+      },
+      {
+        "id": "zu-k6c1-q13",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Dark inside: lamp on.",
+        "explainFr": "Il fait sombre dedans : allume la lampe.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Kumnyama ngaphakathi. Khanyisa isibani."
+        }
+      },
+      {
+        "id": "zu-k6c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stairs\" in Zulu?",
+        "questionFr": "Comment dit-on « Escalier » en zoulou ?",
+        "correctAnswer": "Izitebhisi",
+        "options": [
+          "Iwindi",
+          "Izitebhisi",
+          "Igceke",
+          "Uphahla"
+        ],
+        "explain": "\"Izitebhisi\" = Stairs.",
+        "explainFr": "« Izitebhisi » = Escalier."
+      },
+      {
+        "id": "zu-k6c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yard\" in Zulu?",
+        "questionFr": "Comment dit-on « Cour » en zoulou ?",
+        "correctAnswer": "Igceke",
+        "options": [
+          "Izitebhisi",
+          "Iwindi",
+          "Isibaya",
+          "Igceke"
+        ],
+        "explain": "\"Igceke\" = Yard.",
+        "explainFr": "« Igceke » = Cour."
+      },
+      {
+        "id": "zu-k6c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Zulu?",
+        "questionFr": "Comment dit-on « Fenêtre » en zoulou ?",
+        "correctAnswer": "Iwindi",
+        "options": [
+          "Izitebhisi",
+          "Igceke",
+          "Isibaya",
+          "Iwindi"
+        ],
+        "explain": "\"Iwindi\" = Window.",
+        "explainFr": "« Iwindi » = Fenêtre."
+      },
+      {
+        "id": "zu-k6c1-q17",
+        "type": "multiple-choice",
+        "question": "Sipho looks out of the house without opening the door. Through the ...",
+        "questionFr": "Sipho regarde dehors sans ouvrir la porte. Par la ...",
+        "correctAnswer": "Iwindi",
+        "options": [
+          "Iwindi",
+          "Uphahla",
+          "Isibaya",
+          "Umbhede"
+        ]
+      },
+      {
+        "id": "zu-k6c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Zulu",
+        "questionFr": "Écris « Dehors » en zoulou",
+        "correctAnswer": "Ngaphandle",
+        "explain": "\"Ngaphandle\" = Outside.",
+        "explainFr": "« Ngaphandle » = Dehors."
+      },
+      {
+        "id": "zu-k6c1-q19",
+        "type": "type-answer",
+        "question": "Type \"Cattle enclosure\" in Zulu",
+        "questionFr": "Écris « Enclos à bétail » en zoulou",
+        "correctAnswer": "Isibaya",
+        "explain": "\"Isibaya\" = the round cattle kraal at the heart of a Zulu homestead (umuzi).",
+        "explainFr": "« Isibaya » = l'enclos rond du bétail, au cœur du village familial zoulou (umuzi)."
+      },
+      {
+        "id": "zu-k6c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Roof\" in Zulu?",
+        "questionFr": "Comment dit-on « Toit » en zoulou ?",
+        "correctAnswer": "Uphahla",
+        "options": [
+          "Ngaphandle",
+          "Iwindi",
+          "Isibaya",
+          "Uphahla"
+        ],
+        "explain": "\"Uphahla\" = Roof.",
+        "explainFr": "« Uphahla » = Toit."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6c-2",
+    "stageId": "zulu-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Izinto zasendlini: furniture",
+    "titleFr": "Izinto zasendlini : les meubles",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6c2-q1",
+        "type": "multiple-choice",
+        "question": "Guests sit on the floor on a woven grass mat. What is it?",
+        "questionFr": "Les invités s'assoient par terre sur une natte d'herbe. Qu'est-ce que c'est ?",
+        "correctAnswer": "Icansi",
+        "options": [
+          "Icansi",
+          "Ikhabethe",
+          "Isibuko",
+          "Umbhede"
+        ]
+      },
+      {
+        "id": "zu-k6c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhabethe\" mean?",
+        "questionFr": "Que veut dire « Ikhabethe » ?",
+        "correctAnswer": "Cupboard",
+        "options": [
+          "Woven grass mat",
+          "Chair",
+          "Pillow",
+          "Cupboard"
+        ],
+        "correctAnswerFr": "Placard",
+        "optionsFr": [
+          "Natte d'herbe tressée",
+          "Chaise",
+          "Oreiller",
+          "Placard"
+        ],
+        "explain": "\"Ikhabethe\" = Cupboard.",
+        "explainFr": "« Ikhabethe » = Placard."
+      },
+      {
+        "id": "zu-k6c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Icansi\" mean?",
+        "questionFr": "Que veut dire « Icansi » ?",
+        "correctAnswer": "Woven grass mat",
+        "options": [
+          "Chair",
+          "Woven grass mat",
+          "Cupboard",
+          "Bed"
+        ],
+        "correctAnswerFr": "Natte d'herbe tressée",
+        "optionsFr": [
+          "Chaise",
+          "Natte d'herbe tressée",
+          "Placard",
+          "Lit"
+        ],
+        "explain": "\"Icansi\" = the grass mat people sit and sleep on; women weave them.",
+        "explainFr": "« Icansi » = la natte d'herbe pour s'asseoir et dormir ; les femmes les tissent."
+      },
+      {
+        "id": "zu-k6c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Isibuko\" mean?",
+        "questionFr": "Que veut dire « Isibuko » ?",
+        "correctAnswer": "Mirror",
+        "options": [
+          "Pillow",
+          "Mirror",
+          "Chair",
+          "Cupboard"
+        ],
+        "correctAnswerFr": "Miroir",
+        "optionsFr": [
+          "Oreiller",
+          "Miroir",
+          "Chaise",
+          "Placard"
+        ],
+        "explain": "\"Isibuko\" = Mirror.",
+        "explainFr": "« Isibuko » = Miroir."
+      },
+      {
+        "id": "zu-k6c2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Hlala esitulweni.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Hlala esitulweni. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Esitulweni\" = on the chair.",
+        "explainFr": "« Esitulweni » = sur la chaise.",
+        "act": {
+          "scene": "obi",
+          "line": "Hlala esitulweni.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k6c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Umcamelo\" mean?",
+        "questionFr": "Que veut dire « Umcamelo » ?",
+        "correctAnswer": "Pillow",
+        "options": [
+          "Mirror",
+          "Cupboard",
+          "Pillow",
+          "Woven grass mat"
+        ],
+        "correctAnswerFr": "Oreiller",
+        "optionsFr": [
+          "Miroir",
+          "Placard",
+          "Oreiller",
+          "Natte d'herbe tressée"
+        ],
+        "explain": "\"Umcamelo\" = Pillow.",
+        "explainFr": "« Umcamelo » = Oreiller."
+      },
+      {
+        "id": "zu-k6c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Isitulo\" mean?",
+        "questionFr": "Que veut dire « Isitulo » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Mirror",
+          "Cupboard",
+          "Woven grass mat",
+          "Chair"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Miroir",
+          "Placard",
+          "Natte d'herbe tressée",
+          "Chaise"
+        ],
+        "explain": "\"Isitulo\" = Chair.",
+        "explainFr": "« Isitulo » = Chaise."
+      },
+      {
+        "id": "zu-k6c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Umbhede\" mean?",
+        "questionFr": "Que veut dire « Umbhede » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Chair",
+          "Pillow",
+          "Cupboard",
+          "Bed"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Chaise",
+          "Oreiller",
+          "Placard",
+          "Lit"
+        ],
+        "explain": "\"Umbhede\" = Bed.",
+        "explainFr": "« Umbhede » = Lit."
+      },
+      {
+        "id": "zu-k6c2-q9",
+        "type": "multiple-choice",
+        "question": "Nomsa looks at her new shweshwe dress in the ...",
+        "questionFr": "Nomsa regarde sa nouvelle robe shweshwe dans le ...",
+        "correctAnswer": "Isibuko",
+        "options": [
+          "Isibuko",
+          "Umcamelo",
+          "Icansi",
+          "Ikhabethe"
+        ]
+      },
+      {
+        "id": "zu-k6c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cupboard\" in Zulu?",
+        "questionFr": "Comment dit-on « Placard » en zoulou ?",
+        "correctAnswer": "Ikhabethe",
+        "options": [
+          "Ikhabethe",
+          "Isitulo",
+          "Icansi",
+          "Umcamelo"
+        ],
+        "explain": "\"Ikhabethe\" = Cupboard.",
+        "explainFr": "« Ikhabethe » = Placard."
+      },
+      {
+        "id": "zu-k6c2-q11",
+        "type": "type-answer",
+        "question": "Type \"Mirror\" in Zulu",
+        "questionFr": "Écris « Miroir » en zoulou",
+        "correctAnswer": "Isibuko",
+        "explain": "\"Isibuko\" = Mirror.",
+        "explainFr": "« Isibuko » = Miroir."
+      },
+      {
+        "id": "zu-k6c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair\" in Zulu?",
+        "questionFr": "Comment dit-on « Chaise » en zoulou ?",
+        "correctAnswer": "Isitulo",
+        "options": [
+          "Ikhabethe",
+          "Umbhede",
+          "Isitulo",
+          "Isibuko"
+        ],
+        "explain": "\"Isitulo\" = Chair.",
+        "explainFr": "« Isitulo » = Chaise."
+      },
+      {
+        "id": "zu-k6c2-q13",
+        "type": "multiple-choice",
+        "question": "\"Inyanga\" has more than one meaning. Which group is right?",
+        "questionFr": "« Inyanga » a plusieurs sens. Quel groupe est juste ?",
+        "correctAnswer": "Moon, month and healer",
+        "options": [
+          "Moon, month and healer",
+          "Bed, chair and mat",
+          "Cup, plate and pot",
+          "Door, window and roof"
+        ],
+        "correctAnswerFr": "Lune, mois et guérisseur",
+        "optionsFr": [
+          "Lune, mois et guérisseur",
+          "Lit, chaise et natte",
+          "Tasse, assiette et marmite",
+          "Porte, fenêtre et toit"
+        ]
+      },
+      {
+        "id": "zu-k6c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Woven grass mat\" in Zulu?",
+        "questionFr": "Comment dit-on « Natte d'herbe tressée » en zoulou ?",
+        "correctAnswer": "Icansi",
+        "options": [
+          "Umcamelo",
+          "Isibuko",
+          "Ikhabethe",
+          "Icansi"
+        ],
+        "explain": "\"Icansi\" = the grass mat people sit and sleep on; women weave them.",
+        "explainFr": "« Icansi » = la natte d'herbe pour s'asseoir et dormir ; les femmes les tissent."
+      },
+      {
+        "id": "zu-k6c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Zulu?",
+        "questionFr": "Comment dit-on « Lit » en zoulou ?",
+        "correctAnswer": "Umbhede",
+        "options": [
+          "Umbhede",
+          "Umcamelo",
+          "Isibuko",
+          "Icansi"
+        ],
+        "explain": "\"Umbhede\" = Bed.",
+        "explainFr": "« Umbhede » = Lit."
+      },
+      {
+        "id": "zu-k6c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pillow\" in Zulu?",
+        "questionFr": "Comment dit-on « Oreiller » en zoulou ?",
+        "correctAnswer": "Umcamelo",
+        "options": [
+          "Isibuko",
+          "Isitulo",
+          "Umbhede",
+          "Umcamelo"
+        ],
+        "explain": "\"Umcamelo\" = Pillow.",
+        "explainFr": "« Umcamelo » = Oreiller."
+      },
+      {
+        "id": "zu-k6c2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Sukuma embhedeni!\"",
+        "questionFr": "Fais ce que dit Nomsa : « Sukuma embhedeni! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Embhedeni\" = (out of) the bed.",
+        "explainFr": "« Embhedeni » = (hors du) lit.",
+        "act": {
+          "scene": "obi",
+          "line": "Sukuma embhedeni!",
+          "npc": "woman",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "zu-k6c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mirror\" in Zulu?",
+        "questionFr": "Comment dit-on « Miroir » en zoulou ?",
+        "correctAnswer": "Isibuko",
+        "options": [
+          "Isitulo",
+          "Isibuko",
+          "Umbhede",
+          "Ikhabethe"
+        ],
+        "explain": "\"Isibuko\" = Mirror.",
+        "explainFr": "« Isibuko » = Miroir."
+      },
+      {
+        "id": "zu-k6c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Woven grass mat\" in Zulu",
+        "questionFr": "Écris « Natte d'herbe tressée » en zoulou",
+        "correctAnswer": "Icansi",
+        "explain": "\"Icansi\" = the grass mat people sit and sleep on; women weave them.",
+        "explainFr": "« Icansi » = la natte d'herbe pour s'asseoir et dormir ; les femmes les tissent."
+      },
+      {
+        "id": "zu-k6c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Cupboard\" in Zulu",
+        "questionFr": "Écris « Placard » en zoulou",
+        "correctAnswer": "Ikhabethe",
+        "explain": "\"Ikhabethe\" = Cupboard.",
+        "explainFr": "« Ikhabethe » = Placard."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6c-3",
+    "stageId": "zulu-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Izilwane: animals",
+    "titleFr": "Izilwane : les animaux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6c3-q1",
+        "type": "multiple-choice",
+        "question": "Something says \"meow\" by the door. What is it?",
+        "questionFr": "Quelque chose fait « miaou » près de la porte. Qu'est-ce que c'est ?",
+        "correctAnswer": "Ikati",
+        "options": [
+          "Ikati",
+          "Inja",
+          "Inkukhu",
+          "Imbuzi"
+        ]
+      },
+      {
+        "id": "zu-k6c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ikati\" mean?",
+        "questionFr": "Que veut dire « Ikati » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Dog",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Chien",
+          "Chat"
+        ],
+        "explain": "\"Ikati\" = Cat.",
+        "explainFr": "« Ikati » = Chat."
+      },
+      {
+        "id": "zu-k6c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Inja\" mean?",
+        "questionFr": "Que veut dire « Inja » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Bird",
+          "Dog"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Oiseau",
+          "Chien"
+        ],
+        "explain": "\"Inja\" = Dog.",
+        "explainFr": "« Inja » = Chien."
+      },
+      {
+        "id": "zu-k6c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Inkukhu\" mean?",
+        "questionFr": "Que veut dire « Inkukhu » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Bird",
+          "Cat",
+          "Chicken",
+          "Goat"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Oiseau",
+          "Chat",
+          "Poule",
+          "Chèvre"
+        ],
+        "explain": "\"Inkukhu\" = Chicken.",
+        "explainFr": "« Inkukhu » = Poule."
+      },
+      {
+        "id": "zu-k6c3-q5",
+        "type": "multiple-choice",
+        "question": "The inkukhu lays eggs in the yard. What is an inkukhu?",
+        "questionFr": "L'inkukhu pond des œufs dans la cour. Qu'est-ce qu'une inkukhu ?",
+        "correctAnswer": "A chicken",
+        "options": [
+          "A chicken",
+          "A goat",
+          "A dog",
+          "A cat"
+        ],
+        "correctAnswerFr": "Une poule",
+        "optionsFr": [
+          "Une poule",
+          "Une chèvre",
+          "Un chien",
+          "Un chat"
+        ]
+      },
+      {
+        "id": "zu-k6c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Imbuzi\" mean?",
+        "questionFr": "Que veut dire « Imbuzi » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Dog",
+          "Goat",
+          "Cat",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Chien",
+          "Chèvre",
+          "Chat",
+          "Poule"
+        ],
+        "explain": "\"Imbuzi\" = Goat.",
+        "explainFr": "« Imbuzi » = Chèvre."
+      },
+      {
+        "id": "zu-k6c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Inkomo\" mean?",
+        "questionFr": "Que veut dire « Inkomo » ?",
+        "correctAnswer": "Cow, cattle",
+        "options": [
+          "Cow, cattle",
+          "Goat",
+          "Dog",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Vache, bétail",
+        "optionsFr": [
+          "Vache, bétail",
+          "Chèvre",
+          "Chien",
+          "Poule"
+        ],
+        "explain": "\"Inkomo\" = cow; cattle were a family's wealth, given as ilobolo at a wedding.",
+        "explainFr": "« Inkomo » = vache ; le bétail était la richesse de la famille, donné comme ilobolo au mariage."
+      },
+      {
+        "id": "zu-k6c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Inyoni\" mean?",
+        "questionFr": "Que veut dire « Inyoni » ?",
+        "correctAnswer": "Bird",
+        "options": [
+          "Cow, cattle",
+          "Chicken",
+          "Bird",
+          "Goat"
+        ],
+        "correctAnswerFr": "Oiseau",
+        "optionsFr": [
+          "Vache, bétail",
+          "Poule",
+          "Oiseau",
+          "Chèvre"
+        ],
+        "explain": "\"Inyoni\" = Bird.",
+        "explainFr": "« Inyoni » = Oiseau."
+      },
+      {
+        "id": "zu-k6c3-q9",
+        "type": "multiple-choice",
+        "question": "Sipho points at the sky: \"Inyoni!\" What does he see?",
+        "questionFr": "Sipho montre le ciel : « Inyoni ! » Que voit-il ?",
+        "correctAnswer": "A bird",
+        "options": [
+          "A bird",
+          "A cow",
+          "A boat",
+          "A car"
+        ],
+        "correctAnswerFr": "Un oiseau",
+        "optionsFr": [
+          "Un oiseau",
+          "Une vache",
+          "Un bateau",
+          "Une voiture"
+        ]
+      },
+      {
+        "id": "zu-k6c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat\" in Zulu?",
+        "questionFr": "Comment dit-on « Chèvre » en zoulou ?",
+        "correctAnswer": "Imbuzi",
+        "options": [
+          "Inkomo",
+          "Inyoni",
+          "Imbuzi",
+          "Ikati"
+        ],
+        "explain": "\"Imbuzi\" = Goat.",
+        "explainFr": "« Imbuzi » = Chèvre."
+      },
+      {
+        "id": "zu-k6c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bird\" in Zulu?",
+        "questionFr": "Comment dit-on « Oiseau » en zoulou ?",
+        "correctAnswer": "Inyoni",
+        "options": [
+          "Imbuzi",
+          "Ikati",
+          "Inyoni",
+          "Inja"
+        ],
+        "explain": "\"Inyoni\" = Bird.",
+        "explainFr": "« Inyoni » = Oiseau."
+      },
+      {
+        "id": "zu-k6c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Zulu",
+        "questionFr": "Écris « Chien » en zoulou",
+        "correctAnswer": "Inja",
+        "explain": "\"Inja\" = Dog.",
+        "explainFr": "« Inja » = Chien."
+      },
+      {
+        "id": "zu-k6c3-q13",
+        "type": "multiple-choice",
+        "question": "Which animal sleeps in the isibaya and gives milk for amasi?",
+        "questionFr": "Quel animal dort dans l'isibaya et donne le lait de l'amasi ?",
+        "correctAnswer": "Inkomo",
+        "options": [
+          "Inkomo",
+          "Ikati",
+          "Inkukhu",
+          "Inyoni"
+        ]
+      },
+      {
+        "id": "zu-k6c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cow, cattle\" in Zulu?",
+        "questionFr": "Comment dit-on « Vache, bétail » en zoulou ?",
+        "correctAnswer": "Inkomo",
+        "options": [
+          "Imbuzi",
+          "Inyoni",
+          "Inkukhu",
+          "Inkomo"
+        ],
+        "explain": "\"Inkomo\" = cow; cattle were a family's wealth, given as ilobolo at a wedding.",
+        "explainFr": "« Inkomo » = vache ; le bétail était la richesse de la famille, donné comme ilobolo au mariage."
+      },
+      {
+        "id": "zu-k6c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Chicken\" in Zulu",
+        "questionFr": "Écris « Poule » en zoulou",
+        "correctAnswer": "Inkukhu",
+        "explain": "\"Inkukhu\" = Chicken.",
+        "explainFr": "« Inkukhu » = Poule."
+      },
+      {
+        "id": "zu-k6c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Zulu?",
+        "questionFr": "Comment dit-on « Chien » en zoulou ?",
+        "correctAnswer": "Inja",
+        "options": [
+          "Ikati",
+          "Inkomo",
+          "Inja",
+          "Imbuzi"
+        ],
+        "explain": "\"Inja\" = Dog.",
+        "explainFr": "« Inja » = Chien."
+      },
+      {
+        "id": "zu-k6c3-q17",
+        "type": "multiple-choice",
+        "question": "The imbuzi eats Mama's imifino! What is it?",
+        "questionFr": "L'imbuzi mange les imifino de Maman ! Qu'est-ce que c'est ?",
+        "correctAnswer": "A goat",
+        "options": [
+          "A goat",
+          "A cow",
+          "A dog",
+          "A bird"
+        ],
+        "correctAnswerFr": "Une chèvre",
+        "optionsFr": [
+          "Une chèvre",
+          "Une vache",
+          "Un chien",
+          "Un oiseau"
+        ]
+      },
+      {
+        "id": "zu-k6c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Zulu?",
+        "questionFr": "Comment dit-on « Chat » en zoulou ?",
+        "correctAnswer": "Ikati",
+        "options": [
+          "Ikati",
+          "Imbuzi",
+          "Inkomo",
+          "Inja"
+        ],
+        "explain": "\"Ikati\" = Cat.",
+        "explainFr": "« Ikati » = Chat."
+      },
+      {
+        "id": "zu-k6c3-q19",
+        "type": "type-answer",
+        "question": "Type \"Cat\" in Zulu",
+        "questionFr": "Écris « Chat » en zoulou",
+        "correctAnswer": "Ikati",
+        "explain": "\"Ikati\" = Cat.",
+        "explainFr": "« Ikati » = Chat."
+      },
+      {
+        "id": "zu-k6c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Zulu?",
+        "questionFr": "Comment dit-on « Poule » en zoulou ?",
+        "correctAnswer": "Inkukhu",
+        "options": [
+          "Inyoni",
+          "Inkukhu",
+          "Imbuzi",
+          "Ikati"
+        ],
+        "explain": "\"Inkukhu\" = Chicken.",
+        "explainFr": "« Inkukhu » = Poule."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6c-4",
+    "stageId": "zulu-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ikuphi? Where things are",
+    "titleFr": "Ikuphi ? Où sont les choses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6c4-q1",
+        "type": "multiple-choice",
+        "question": "Nomsa: \"Ikati likuphi?\" \"Lingaphansi kwesitulo.\" Where is the cat?",
+        "questionFr": "Nomsa : « Ikati likuphi ? » « Lingaphansi kwesitulo. » Où est le chat ?",
+        "correctAnswer": "Under the chair",
+        "options": [
+          "Under the chair",
+          "On the table",
+          "In the basket",
+          "Behind the door"
+        ],
+        "correctAnswerFr": "Sous la chaise",
+        "optionsFr": [
+          "Sous la chaise",
+          "Sur la table",
+          "Dans le panier",
+          "Derrière la porte"
+        ]
+      },
+      {
+        "id": "zu-k6c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ikuphi?\" mean?",
+        "questionFr": "Que veut dire « Ikuphi? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "Over there",
+          "Behind",
+          "Where is it?",
+          "Next to"
+        ],
+        "correctAnswerFr": "Où est-elle ?",
+        "optionsFr": [
+          "Là-bas",
+          "Derrière",
+          "Où est-elle ?",
+          "À côté de"
+        ],
+        "explain": "\"Ikuphi?\" = Where is it?",
+        "explainFr": "« Ikuphi? » = Où est-elle ?"
+      },
+      {
+        "id": "zu-k6c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Uphi?\" mean?",
+        "questionFr": "Que veut dire « Uphi? » ?",
+        "correctAnswer": "Where is he / she?",
+        "options": [
+          "Where is it?",
+          "Where is he / she?",
+          "Next to",
+          "Over there"
+        ],
+        "correctAnswerFr": "Où est-il / elle ?",
+        "optionsFr": [
+          "Où est-elle ?",
+          "Où est-il / elle ?",
+          "À côté de",
+          "Là-bas"
+        ],
+        "explain": "\"Uphi?\" for a person (u-), \"ikuphi?\" for an i- thing: the word takes the class.",
+        "explainFr": "« Uphi ? » pour une personne, « ikuphi ? » pour une chose en i- : le mot prend la classe."
+      },
+      {
+        "id": "zu-k6c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Lapha\" mean?",
+        "questionFr": "Que veut dire « Lapha » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Here",
+          "Where is it?",
+          "Behind",
+          "Where is he / she?"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Ici",
+          "Où est-elle ?",
+          "Derrière",
+          "Où est-il / elle ?"
+        ],
+        "explain": "\"Lapha\" = Here.",
+        "explainFr": "« Lapha » = Ici."
+      },
+      {
+        "id": "zu-k6c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Beka isinkwa phezu kwetafula.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Beka isinkwa phezu kwetafula. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread under the bench",
+          "Put the eggs on the table",
+          "Put the oil in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table",
+          "Mets l'huile dans le panier"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Beka isinkwa phezu kwetafula.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Laphaya\" mean?",
+        "questionFr": "Que veut dire « Laphaya » ?",
+        "correctAnswer": "Over there",
+        "options": [
+          "Here",
+          "Where is he / she?",
+          "Behind",
+          "Over there"
+        ],
+        "correctAnswerFr": "Là-bas",
+        "optionsFr": [
+          "Ici",
+          "Où est-il / elle ?",
+          "Derrière",
+          "Là-bas"
+        ],
+        "explain": "\"Laphaya\" = Over there.",
+        "explainFr": "« Laphaya » = Là-bas."
+      },
+      {
+        "id": "zu-k6c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Eduze ne-\" mean?",
+        "questionFr": "Que veut dire « Eduze ne- » ?",
+        "correctAnswer": "Next to",
+        "options": [
+          "Here",
+          "Over there",
+          "Where is it?",
+          "Next to"
+        ],
+        "correctAnswerFr": "À côté de",
+        "optionsFr": [
+          "Ici",
+          "Là-bas",
+          "Où est-elle ?",
+          "À côté de"
+        ],
+        "explain": "\"Eduze ne-\" = Next to.",
+        "explainFr": "« Eduze ne- » = À côté de."
+      },
+      {
+        "id": "zu-k6c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ngemuva kwe-\" mean?",
+        "questionFr": "Que veut dire « Ngemuva kwe- » ?",
+        "correctAnswer": "Behind",
+        "options": [
+          "Behind",
+          "Over there",
+          "Here",
+          "Where is he / she?"
+        ],
+        "correctAnswerFr": "Derrière",
+        "optionsFr": [
+          "Derrière",
+          "Là-bas",
+          "Ici",
+          "Où est-il / elle ?"
+        ],
+        "explain": "\"Ngemuva kwe-\" = Behind.",
+        "explainFr": "« Ngemuva kwe- » = Derrière."
+      },
+      {
+        "id": "zu-k6c4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Sipho says: \"Beka amaqanda ebhasikidini.\"",
+        "questionFr": "Fais ce que dit Sipho : « Beka amaqanda ebhasikidini. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the soap under the bench",
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the oil in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets l'huile dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Beka amaqanda ebhasikidini.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Over there\" in Zulu?",
+        "questionFr": "Comment dit-on « Là-bas » en zoulou ?",
+        "correctAnswer": "Laphaya",
+        "options": [
+          "Ikuphi?",
+          "Laphaya",
+          "Ngemuva kwe-",
+          "Uphi?"
+        ],
+        "explain": "\"Laphaya\" = Over there.",
+        "explainFr": "« Laphaya » = Là-bas."
+      },
+      {
+        "id": "zu-k6c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is he / she?\" in Zulu?",
+        "questionFr": "Comment dit-on « Où est-il / elle ? » en zoulou ?",
+        "correctAnswer": "Uphi?",
+        "options": [
+          "Ikuphi?",
+          "Ngemuva kwe-",
+          "Lapha",
+          "Uphi?"
+        ],
+        "explain": "\"Uphi?\" for a person (u-), \"ikuphi?\" for an i- thing: the word takes the class.",
+        "explainFr": "« Uphi ? » pour une personne, « ikuphi ? » pour une chose en i- : le mot prend la classe."
+      },
+      {
+        "id": "zu-k6c4-q12",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Zulu",
+        "questionFr": "Écris « Où est-elle ? » en zoulou",
+        "correctAnswer": "Ikuphi",
+        "explain": "\"Ikuphi?\" = Where is it?",
+        "explainFr": "« Ikuphi? » = Où est-elle ?"
+      },
+      {
+        "id": "zu-k6c4-q13",
+        "type": "multiple-choice",
+        "question": "\"Inja ingemuva kwendlu.\" Where is the dog?",
+        "questionFr": "« Inja ingemuva kwendlu. » Où est le chien ?",
+        "correctAnswer": "Behind the house",
+        "options": [
+          "Behind the house",
+          "In the house",
+          "On the roof",
+          "At school"
+        ],
+        "correctAnswerFr": "Derrière la maison",
+        "optionsFr": [
+          "Derrière la maison",
+          "Dans la maison",
+          "Sur le toit",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "zu-k6c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Zulu?",
+        "questionFr": "Comment dit-on « Où est-elle ? » en zoulou ?",
+        "correctAnswer": "Ikuphi?",
+        "options": [
+          "Lapha",
+          "Laphaya",
+          "Ikuphi?",
+          "Uphi?"
+        ],
+        "explain": "\"Ikuphi?\" = Where is it?",
+        "explainFr": "« Ikuphi? » = Où est-elle ?"
+      },
+      {
+        "id": "zu-k6c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Where is he / she?\" in Zulu",
+        "questionFr": "Écris « Où est-il / elle ? » en zoulou",
+        "correctAnswer": "Uphi",
+        "explain": "\"Uphi?\" for a person (u-), \"ikuphi?\" for an i- thing: the word takes the class.",
+        "explainFr": "« Uphi ? » pour une personne, « ikuphi ? » pour une chose en i- : le mot prend la classe."
+      },
+      {
+        "id": "zu-k6c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Zulu?",
+        "questionFr": "Comment dit-on « Ici » en zoulou ?",
+        "correctAnswer": "Lapha",
+        "options": [
+          "Ikuphi?",
+          "Lapha",
+          "Ngemuva kwe-",
+          "Eduze ne-"
+        ],
+        "explain": "\"Lapha\" = Here.",
+        "explainFr": "« Lapha » = Ici."
+      },
+      {
+        "id": "zu-k6c4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Beka irayisi ngaphansi kwebhentshi.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Beka irayisi ngaphansi kwebhentshi. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the bread on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Rice under the bench.",
+        "explainFr": "Le riz sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Beka irayisi ngaphansi kwebhentshi.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Next to\" in Zulu?",
+        "questionFr": "Comment dit-on « À côté de » en zoulou ?",
+        "correctAnswer": "Eduze ne-",
+        "options": [
+          "Ngemuva kwe-",
+          "Eduze ne-",
+          "Uphi?",
+          "Laphaya"
+        ],
+        "explain": "\"Eduze ne-\" = Next to.",
+        "explainFr": "« Eduze ne- » = À côté de."
+      },
+      {
+        "id": "zu-k6c4-q19",
+        "type": "type-answer",
+        "question": "Type \"Here\" in Zulu",
+        "questionFr": "Écris « Ici » en zoulou",
+        "correctAnswer": "Lapha",
+        "explain": "\"Lapha\" = Here.",
+        "explainFr": "« Lapha » = Ici."
+      },
+      {
+        "id": "zu-k6c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Behind\" in Zulu?",
+        "questionFr": "Comment dit-on « Derrière » en zoulou ?",
+        "correctAnswer": "Ngemuva kwe-",
+        "options": [
+          "Lapha",
+          "Ikuphi?",
+          "Ngemuva kwe-",
+          "Eduze ne-"
+        ],
+        "explain": "\"Ngemuva kwe-\" = Behind.",
+        "explainFr": "« Ngemuva kwe- » = Derrière."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6c-5",
+    "stageId": "zulu-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the house chest",
+    "titleFr": "Révision : le coffre de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Eduze ne-\" mean?",
+        "questionFr": "Que veut dire « Eduze ne- » ?",
+        "correctAnswer": "Next to",
+        "options": [
+          "Here",
+          "Over there",
+          "Where is it?",
+          "Next to"
+        ],
+        "correctAnswerFr": "À côté de",
+        "optionsFr": [
+          "Ici",
+          "Là-bas",
+          "Où est-elle ?",
+          "À côté de"
+        ],
+        "explain": "\"Eduze ne-\" = Next to.",
+        "explainFr": "« Eduze ne- » = À côté de."
+      },
+      {
+        "id": "zu-k6c5-q2",
+        "type": "type-answer",
+        "question": "Type \"Mirror\" in Zulu",
+        "questionFr": "Écris « Miroir » en zoulou",
+        "correctAnswer": "Isibuko",
+        "explain": "\"Isibuko\" = Mirror.",
+        "explainFr": "« Isibuko » = Miroir."
+      },
+      {
+        "id": "zu-k6c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Laphaya\" mean?",
+        "questionFr": "Que veut dire « Laphaya » ?",
+        "correctAnswer": "Over there",
+        "options": [
+          "Here",
+          "Where is he / she?",
+          "Behind",
+          "Over there"
+        ],
+        "correctAnswerFr": "Là-bas",
+        "optionsFr": [
+          "Ici",
+          "Où est-il / elle ?",
+          "Derrière",
+          "Là-bas"
+        ],
+        "explain": "\"Laphaya\" = Over there.",
+        "explainFr": "« Laphaya » = Là-bas."
+      },
+      {
+        "id": "zu-k6c5-q4",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Zulu",
+        "questionFr": "Écris « Où est-elle ? » en zoulou",
+        "correctAnswer": "Ikuphi",
+        "explain": "\"Ikuphi?\" = Where is it?",
+        "explainFr": "« Ikuphi? » = Où est-elle ?"
+      },
+      {
+        "id": "zu-k6c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ngaphandle\" mean?",
+        "questionFr": "Que veut dire « Ngaphandle » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Roof",
+          "Yard",
+          "Stairs",
+          "Outside"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Toit",
+          "Cour",
+          "Escalier",
+          "Dehors"
+        ],
+        "explain": "\"Ngaphandle\" = Outside.",
+        "explainFr": "« Ngaphandle » = Dehors."
+      },
+      {
+        "id": "zu-k6c5-q6",
+        "type": "multiple-choice",
+        "question": "Which animal sleeps in the isibaya and gives milk for amasi?",
+        "questionFr": "Quel animal dort dans l'isibaya et donne le lait de l'amasi ?",
+        "correctAnswer": "Inkomo",
+        "options": [
+          "Inkomo",
+          "Ikati",
+          "Inkukhu",
+          "Inyoni"
+        ]
+      },
+      {
+        "id": "zu-k6c5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Zulu?",
+        "questionFr": "Comment dit-on « Poule » en zoulou ?",
+        "correctAnswer": "Inkukhu",
+        "options": [
+          "Inyoni",
+          "Inkukhu",
+          "Imbuzi",
+          "Ikati"
+        ],
+        "explain": "\"Inkukhu\" = Chicken.",
+        "explainFr": "« Inkukhu » = Poule."
+      },
+      {
+        "id": "zu-k6c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Over there\" in Zulu?",
+        "questionFr": "Comment dit-on « Là-bas » en zoulou ?",
+        "correctAnswer": "Laphaya",
+        "options": [
+          "Ikuphi?",
+          "Laphaya",
+          "Ngemuva kwe-",
+          "Uphi?"
+        ],
+        "explain": "\"Laphaya\" = Over there.",
+        "explainFr": "« Laphaya » = Là-bas."
+      },
+      {
+        "id": "zu-k6c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair\" in Zulu?",
+        "questionFr": "Comment dit-on « Chaise » en zoulou ?",
+        "correctAnswer": "Isitulo",
+        "options": [
+          "Ikhabethe",
+          "Umbhede",
+          "Isitulo",
+          "Isibuko"
+        ],
+        "explain": "\"Isitulo\" = Chair.",
+        "explainFr": "« Isitulo » = Chaise."
+      },
+      {
+        "id": "zu-k6c5-q10",
+        "type": "multiple-choice",
+        "question": "Sipho looks out of the house without opening the door. Through the ...",
+        "questionFr": "Sipho regarde dehors sans ouvrir la porte. Par la ...",
+        "correctAnswer": "Iwindi",
+        "options": [
+          "Iwindi",
+          "Uphahla",
+          "Isibaya",
+          "Umbhede"
+        ]
+      },
+      {
+        "id": "zu-k6c5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Sipho says: \"Beka amaqanda ebhasikidini.\"",
+        "questionFr": "Fais ce que dit Sipho : « Beka amaqanda ebhasikidini. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the soap under the bench",
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the oil in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets l'huile dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Beka amaqanda ebhasikidini.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cupboard\" in Zulu?",
+        "questionFr": "Comment dit-on « Placard » en zoulou ?",
+        "correctAnswer": "Ikhabethe",
+        "options": [
+          "Ikhabethe",
+          "Isitulo",
+          "Icansi",
+          "Umcamelo"
+        ],
+        "explain": "\"Ikhabethe\" = Cupboard.",
+        "explainFr": "« Ikhabethe » = Placard."
+      },
+      {
+        "id": "zu-k6c5-q13",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Zulu",
+        "questionFr": "Écris « Dehors » en zoulou",
+        "correctAnswer": "Ngaphandle",
+        "explain": "\"Ngaphandle\" = Outside.",
+        "explainFr": "« Ngaphandle » = Dehors."
+      },
+      {
+        "id": "zu-k6c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bird\" in Zulu?",
+        "questionFr": "Comment dit-on « Oiseau » en zoulou ?",
+        "correctAnswer": "Inyoni",
+        "options": [
+          "Imbuzi",
+          "Ikati",
+          "Inyoni",
+          "Inja"
+        ],
+        "explain": "\"Inyoni\" = Bird.",
+        "explainFr": "« Inyoni » = Oiseau."
+      },
+      {
+        "id": "zu-k6c5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Hlala esitulweni.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Hlala esitulweni. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Esitulweni\" = on the chair.",
+        "explainFr": "« Esitulweni » = sur la chaise.",
+        "act": {
+          "scene": "obi",
+          "line": "Hlala esitulweni.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k6c5-q16",
+        "type": "type-answer",
+        "question": "Type \"Yard\" in Zulu",
+        "questionFr": "Écris « Cour » en zoulou",
+        "correctAnswer": "Igceke",
+        "explain": "\"Igceke\" = Yard.",
+        "explainFr": "« Igceke » = Cour."
+      },
+      {
+        "id": "zu-k6c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ikati\" mean?",
+        "questionFr": "Que veut dire « Ikati » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Dog",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Chien",
+          "Chat"
+        ],
+        "explain": "\"Ikati\" = Cat.",
+        "explainFr": "« Ikati » = Chat."
+      },
+      {
+        "id": "zu-k6c5-q18",
+        "type": "multiple-choice",
+        "question": "\"Inyanga\" has more than one meaning. Which group is right?",
+        "questionFr": "« Inyanga » a plusieurs sens. Quel groupe est juste ?",
+        "correctAnswer": "Moon, month and healer",
+        "options": [
+          "Moon, month and healer",
+          "Bed, chair and mat",
+          "Cup, plate and pot",
+          "Door, window and roof"
+        ],
+        "correctAnswerFr": "Lune, mois et guérisseur",
+        "optionsFr": [
+          "Lune, mois et guérisseur",
+          "Lit, chaise et natte",
+          "Tasse, assiette et marmite",
+          "Porte, fenêtre et toit"
+        ]
+      },
+      {
+        "id": "zu-k6c5-q19",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Dark inside: lamp on.",
+        "explainFr": "Il fait sombre dedans : allume la lampe.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Kumnyama ngaphakathi. Khanyisa isibani."
+        }
+      },
+      {
+        "id": "zu-k6c5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Inkukhu\" mean?",
+        "questionFr": "Que veut dire « Inkukhu » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Bird",
+          "Cat",
+          "Chicken",
+          "Goat"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Oiseau",
+          "Chat",
+          "Poule",
+          "Chèvre"
+        ],
+        "explain": "\"Inkukhu\" = Chicken.",
+        "explainFr": "« Inkukhu » = Poule."
+      }
+    ]
+  },
+  {
+    "id": "zu-k6c-6",
+    "stageId": "zulu-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ukuhlela indlu: tidying the house",
+    "titleFr": "Ukuhlela indlu : ranger la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6c6-q1",
+        "type": "multiple-choice",
+        "question": "Tidying the house. Mama: \"Ikati likuphi?\" It is under the bed:",
+        "questionFr": "On range la maison. Maman : « Ikati likuphi ? » Il est sous le lit :",
+        "correctAnswer": "Lingaphansi kombhede",
+        "options": [
+          "Lingaphansi kombhede",
+          "Liphezu kwetafula",
+          "Lisemakethe",
+          "Cha"
+        ]
+      },
+      {
+        "id": "zu-k6c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Zulu?",
+        "questionFr": "Comment dit-on « Lit » en zoulou ?",
+        "correctAnswer": "Umbhede",
+        "options": [
+          "Umbhede",
+          "Umcamelo",
+          "Isibuko",
+          "Icansi"
+        ],
+        "explain": "\"Umbhede\" = Bed.",
+        "explainFr": "« Umbhede » = Lit."
+      },
+      {
+        "id": "zu-k6c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cow, cattle\" in Zulu?",
+        "questionFr": "Comment dit-on « Vache, bétail » en zoulou ?",
+        "correctAnswer": "Inkomo",
+        "options": [
+          "Imbuzi",
+          "Inyoni",
+          "Inkukhu",
+          "Inkomo"
+        ],
+        "explain": "\"Inkomo\" = cow; cattle were a family's wealth, given as ilobolo at a wedding.",
+        "explainFr": "« Inkomo » = vache ; le bétail était la richesse de la famille, donné comme ilobolo au mariage."
+      },
+      {
+        "id": "zu-k6c6-q4",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door.",
+        "explainFr": "Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Vula umnyango."
+        }
+      },
+      {
+        "id": "zu-k6c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Zulu?",
+        "questionFr": "Comment dit-on « Chat » en zoulou ?",
+        "correctAnswer": "Ikati",
+        "options": [
+          "Ikati",
+          "Imbuzi",
+          "Inkomo",
+          "Inja"
+        ],
+        "explain": "\"Ikati\" = Cat.",
+        "explainFr": "« Ikati » = Chat."
+      },
+      {
+        "id": "zu-k6c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is he / she?\" in Zulu?",
+        "questionFr": "Comment dit-on « Où est-il / elle ? » en zoulou ?",
+        "correctAnswer": "Uphi?",
+        "options": [
+          "Ikuphi?",
+          "Ngemuva kwe-",
+          "Lapha",
+          "Uphi?"
+        ],
+        "explain": "\"Uphi?\" for a person (u-), \"ikuphi?\" for an i- thing: the word takes the class.",
+        "explainFr": "« Uphi ? » pour une personne, « ikuphi ? » pour une chose en i- : le mot prend la classe."
+      },
+      {
+        "id": "zu-k6c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Beka insipho phezu kwetafula.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Beka insipho phezu kwetafula. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the bread on the table",
+          "Put the eggs under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le pain sur la table",
+          "Mets les œufs sous le banc"
+        ],
+        "explain": "Soap on the table.",
+        "explainFr": "Le savon sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Beka insipho phezu kwetafula.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6c6-q8",
+        "type": "multiple-choice",
+        "question": "\"Inja ingemuva kwendlu.\" Where is the dog?",
+        "questionFr": "« Inja ingemuva kwendlu. » Où est le chien ?",
+        "correctAnswer": "Behind the house",
+        "options": [
+          "Behind the house",
+          "In the house",
+          "On the roof",
+          "At school"
+        ],
+        "correctAnswerFr": "Derrière la maison",
+        "optionsFr": [
+          "Derrière la maison",
+          "Dans la maison",
+          "Sur le toit",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "zu-k6c6-q9",
+        "type": "type-answer",
+        "question": "Type \"Where is he / she?\" in Zulu",
+        "questionFr": "Écris « Où est-il / elle ? » en zoulou",
+        "correctAnswer": "Uphi",
+        "explain": "\"Uphi?\" for a person (u-), \"ikuphi?\" for an i- thing: the word takes the class.",
+        "explainFr": "« Uphi ? » pour une personne, « ikuphi ? » pour une chose en i- : le mot prend la classe."
+      },
+      {
+        "id": "zu-k6c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Hlala esitulweni.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Hlala esitulweni. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit on the chair.",
+        "explainFr": "Assieds-toi sur la chaise.",
+        "act": {
+          "scene": "obi",
+          "line": "Hlala esitulweni.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k6c6-q11",
+        "type": "multiple-choice",
+        "question": "Nomsa: \"Ikati likuphi?\" \"Lingaphansi kwesitulo.\" Where is the cat?",
+        "questionFr": "Nomsa : « Ikati likuphi ? » « Lingaphansi kwesitulo. » Où est le chat ?",
+        "correctAnswer": "Under the chair",
+        "options": [
+          "Under the chair",
+          "On the table",
+          "In the basket",
+          "Behind the door"
+        ],
+        "correctAnswerFr": "Sous la chaise",
+        "optionsFr": [
+          "Sous la chaise",
+          "Sur la table",
+          "Dans le panier",
+          "Derrière la porte"
+        ]
+      },
+      {
+        "id": "zu-k6c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Icansi\" mean?",
+        "questionFr": "Que veut dire « Icansi » ?",
+        "correctAnswer": "Woven grass mat",
+        "options": [
+          "Chair",
+          "Woven grass mat",
+          "Cupboard",
+          "Bed"
+        ],
+        "correctAnswerFr": "Natte d'herbe tressée",
+        "optionsFr": [
+          "Chaise",
+          "Natte d'herbe tressée",
+          "Placard",
+          "Lit"
+        ],
+        "explain": "\"Icansi\" = the grass mat people sit and sleep on; women weave them.",
+        "explainFr": "« Icansi » = la natte d'herbe pour s'asseoir et dormir ; les femmes les tissent."
+      },
+      {
+        "id": "zu-k6c6-q13",
+        "type": "multiple-choice",
+        "question": "The goat is in the yard! Where?",
+        "questionFr": "La chèvre est dans la cour ! Où ?",
+        "correctAnswer": "Egcekeni",
+        "options": [
+          "Egcekeni",
+          "Ekhabetheni",
+          "Embhedeni",
+          "Ophahleni"
+        ],
+        "explain": "\"Egcekeni\" = in the yard.",
+        "explainFr": "« Egcekeni » = dans la cour."
+      },
+      {
+        "id": "zu-k6c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhabethe\" mean?",
+        "questionFr": "Que veut dire « Ikhabethe » ?",
+        "correctAnswer": "Cupboard",
+        "options": [
+          "Woven grass mat",
+          "Chair",
+          "Pillow",
+          "Cupboard"
+        ],
+        "correctAnswerFr": "Placard",
+        "optionsFr": [
+          "Natte d'herbe tressée",
+          "Chaise",
+          "Oreiller",
+          "Placard"
+        ],
+        "explain": "\"Ikhabethe\" = Cupboard.",
+        "explainFr": "« Ikhabethe » = Placard."
+      },
+      {
+        "id": "zu-k6c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Zulu?",
+        "questionFr": "Comment dit-on « Ici » en zoulou ?",
+        "correctAnswer": "Lapha",
+        "options": [
+          "Ikuphi?",
+          "Lapha",
+          "Ngemuva kwe-",
+          "Eduze ne-"
+        ],
+        "explain": "\"Lapha\" = Here.",
+        "explainFr": "« Lapha » = Ici."
+      },
+      {
+        "id": "zu-k6c6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Sipho says: \"Beka amafutha ngaphansi kwebhentshi.\"",
+        "questionFr": "Fais ce que dit Sipho : « Beka amafutha ngaphansi kwebhentshi. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the oil on the table",
+          "Put the oil under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets l'huile sur la table",
+          "Mets l'huile sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Beka amafutha ngaphansi kwebhentshi.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k6c6-q17",
+        "type": "multiple-choice",
+        "question": "The imbuzi eats Mama's imifino! What is it?",
+        "questionFr": "L'imbuzi mange les imifino de Maman ! Qu'est-ce que c'est ?",
+        "correctAnswer": "A goat",
+        "options": [
+          "A goat",
+          "A cow",
+          "A dog",
+          "A bird"
+        ],
+        "correctAnswerFr": "Une chèvre",
+        "optionsFr": [
+          "Une chèvre",
+          "Une vache",
+          "Un chien",
+          "Un oiseau"
+        ]
+      },
+      {
+        "id": "zu-k6c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Inkomo\" mean?",
+        "questionFr": "Que veut dire « Inkomo » ?",
+        "correctAnswer": "Cow, cattle",
+        "options": [
+          "Cow, cattle",
+          "Goat",
+          "Dog",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Vache, bétail",
+        "optionsFr": [
+          "Vache, bétail",
+          "Chèvre",
+          "Chien",
+          "Poule"
+        ],
+        "explain": "\"Inkomo\" = cow; cattle were a family's wealth, given as ilobolo at a wedding.",
+        "explainFr": "« Inkomo » = vache ; le bétail était la richesse de la famille, donné comme ilobolo au mariage."
+      },
+      {
+        "id": "zu-k6c6-q19",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Work done: lamp off.",
+        "explainFr": "Travail fini : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Umsebenzi uphelile. Cisha isibani."
+        }
+      },
+      {
+        "id": "zu-k6c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Zulu?",
+        "questionFr": "Comment dit-on « Où est-elle ? » en zoulou ?",
+        "correctAnswer": "Ikuphi?",
+        "options": [
+          "Lapha",
+          "Laphaya",
+          "Ikuphi?",
+          "Uphi?"
+        ],
+        "explain": "\"Ikuphi?\" = Where is it?",
+        "explainFr": "« Ikuphi? » = Où est-elle ?"
+      }
+    ]
+  },
+  {
+    "id": "zu-k6c-7",
+    "stageId": "zulu-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo sendlu: the house test",
+    "titleFr": "Isivivinyo sendlu : l'épreuve de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k6c7-q1",
+        "type": "multiple-choice",
+        "question": "The house test. \"Inkukhu ikuphi?\" It is outside:",
+        "questionFr": "L'épreuve de la maison. « Inkukhu ikuphi ? » Elle est dehors :",
+        "correctAnswer": "Ingaphandle",
+        "options": [
+          "Ingaphandle",
+          "Isebhodweni",
+          "Isesikoleni",
+          "Isetafuleni"
+        ]
+      },
+      {
+        "id": "zu-k6c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Laphaya\" mean?",
+        "questionFr": "Que veut dire « Laphaya » ?",
+        "correctAnswer": "Over there",
+        "options": [
+          "Here",
+          "Where is he / she?",
+          "Behind",
+          "Over there"
+        ],
+        "correctAnswerFr": "Là-bas",
+        "optionsFr": [
+          "Ici",
+          "Où est-il / elle ?",
+          "Derrière",
+          "Là-bas"
+        ],
+        "explain": "\"Laphaya\" = Over there.",
+        "explainFr": "« Laphaya » = Là-bas."
+      },
+      {
+        "id": "zu-k6c7-m2",
+        "type": "type-answer",
+        "question": "Type \"Cupboard\" in Zulu",
+        "questionFr": "Écris « Placard » en zoulou",
+        "correctAnswer": "Ikhabethe",
+        "explain": "\"Ikhabethe\" = Cupboard.",
+        "explainFr": "« Ikhabethe » = Placard."
+      },
+      {
+        "id": "zu-k6c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mirror\" in Zulu?",
+        "questionFr": "Comment dit-on « Miroir » en zoulou ?",
+        "correctAnswer": "Isibuko",
+        "options": [
+          "Isitulo",
+          "Isibuko",
+          "Umbhede",
+          "Ikhabethe"
+        ],
+        "explain": "\"Isibuko\" = Mirror.",
+        "explainFr": "« Isibuko » = Miroir."
+      },
+      {
+        "id": "zu-k6c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Lapha\" mean?",
+        "questionFr": "Que veut dire « Lapha » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Here",
+          "Where is it?",
+          "Behind",
+          "Where is he / she?"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Ici",
+          "Où est-elle ?",
+          "Derrière",
+          "Où est-il / elle ?"
+        ],
+        "explain": "\"Lapha\" = Here.",
+        "explainFr": "« Lapha » = Ici."
+      },
+      {
+        "id": "zu-k6c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Imbuzi\" mean?",
+        "questionFr": "Que veut dire « Imbuzi » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Dog",
+          "Goat",
+          "Cat",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Chien",
+          "Chèvre",
+          "Chat",
+          "Poule"
+        ],
+        "explain": "\"Imbuzi\" = Goat.",
+        "explainFr": "« Imbuzi » = Chèvre."
+      },
+      {
+        "id": "zu-k6c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Izitebhisi\" mean?",
+        "questionFr": "Que veut dire « Izitebhisi » ?",
+        "correctAnswer": "Stairs",
+        "options": [
+          "Window",
+          "Cattle enclosure",
+          "Roof",
+          "Stairs"
+        ],
+        "correctAnswerFr": "Escalier",
+        "optionsFr": [
+          "Fenêtre",
+          "Enclos à bétail",
+          "Toit",
+          "Escalier"
+        ],
+        "explain": "\"Izitebhisi\" = Stairs.",
+        "explainFr": "« Izitebhisi » = Escalier."
+      },
+      {
+        "id": "zu-k6c7-m7",
+        "type": "multiple-choice",
+        "question": "The imbuzi eats Mama's imifino! What is it?",
+        "questionFr": "L'imbuzi mange les imifino de Maman ! Qu'est-ce que c'est ?",
+        "correctAnswer": "A goat",
+        "options": [
+          "A goat",
+          "A cow",
+          "A dog",
+          "A bird"
+        ],
+        "correctAnswerFr": "Une chèvre",
+        "optionsFr": [
+          "Une chèvre",
+          "Une vache",
+          "Un chien",
+          "Un oiseau"
+        ]
+      },
+      {
+        "id": "zu-k6c7-m8",
+        "type": "multiple-choice",
+        "question": "Sipho looks out of the house without opening the door. Through the ...",
+        "questionFr": "Sipho regarde dehors sans ouvrir la porte. Par la ...",
+        "correctAnswer": "Iwindi",
+        "options": [
+          "Iwindi",
+          "Uphahla",
+          "Isibaya",
+          "Umbhede"
+        ]
+      },
+      {
+        "id": "zu-k6c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Zulu?",
+        "questionFr": "Comment dit-on « Fenêtre » en zoulou ?",
+        "correctAnswer": "Iwindi",
+        "options": [
+          "Izitebhisi",
+          "Igceke",
+          "Isibaya",
+          "Iwindi"
+        ],
+        "explain": "\"Iwindi\" = Window.",
+        "explainFr": "« Iwindi » = Fenêtre."
+      },
+      {
+        "id": "zu-k6c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair\" in Zulu?",
+        "questionFr": "Comment dit-on « Chaise » en zoulou ?",
+        "correctAnswer": "Isitulo",
+        "options": [
+          "Ikhabethe",
+          "Umbhede",
+          "Isitulo",
+          "Isibuko"
+        ],
+        "explain": "\"Isitulo\" = Chair.",
+        "explainFr": "« Isitulo » = Chaise."
+      },
+      {
+        "id": "zu-k6c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stairs\" in Zulu?",
+        "questionFr": "Comment dit-on « Escalier » en zoulou ?",
+        "correctAnswer": "Izitebhisi",
+        "options": [
+          "Iwindi",
+          "Izitebhisi",
+          "Igceke",
+          "Uphahla"
+        ],
+        "explain": "\"Izitebhisi\" = Stairs.",
+        "explainFr": "« Izitebhisi » = Escalier."
+      },
+      {
+        "id": "zu-k6c7-m12",
+        "type": "type-answer",
+        "question": "Type \"Where is he / she?\" in Zulu",
+        "questionFr": "Écris « Où est-il / elle ? » en zoulou",
+        "correctAnswer": "Uphi",
+        "explain": "\"Uphi?\" for a person (u-), \"ikuphi?\" for an i- thing: the word takes the class.",
+        "explainFr": "« Uphi ? » pour une personne, « ikuphi ? » pour une chose en i- : le mot prend la classe."
+      },
+      {
+        "id": "zu-k6c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Zulu?",
+        "questionFr": "Comment dit-on « Poule » en zoulou ?",
+        "correctAnswer": "Inkukhu",
+        "options": [
+          "Inyoni",
+          "Inkukhu",
+          "Imbuzi",
+          "Ikati"
+        ],
+        "explain": "\"Inkukhu\" = Chicken.",
+        "explainFr": "« Inkukhu » = Poule."
+      },
+      {
+        "id": "zu-k6c7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Ngemuva kwe-\" mean?",
+        "questionFr": "Que veut dire « Ngemuva kwe- » ?",
+        "correctAnswer": "Behind",
+        "options": [
+          "Behind",
+          "Over there",
+          "Here",
+          "Where is he / she?"
+        ],
+        "correctAnswerFr": "Derrière",
+        "optionsFr": [
+          "Derrière",
+          "Là-bas",
+          "Ici",
+          "Où est-il / elle ?"
+        ],
+        "explain": "\"Ngemuva kwe-\" = Behind.",
+        "explainFr": "« Ngemuva kwe- » = Derrière."
+      },
+      {
+        "id": "zu-k6c7-m15",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door.",
+        "explainFr": "Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Vula umnyango."
+        }
+      },
+      {
+        "id": "zu-k6c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Umbhede\" mean?",
+        "questionFr": "Que veut dire « Umbhede » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Chair",
+          "Pillow",
+          "Cupboard",
+          "Bed"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Chaise",
+          "Oreiller",
+          "Placard",
+          "Lit"
+        ],
+        "explain": "\"Umbhede\" = Bed.",
+        "explainFr": "« Umbhede » = Lit."
+      },
+      {
+        "id": "zu-k6c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Ikati\" mean?",
+        "questionFr": "Que veut dire « Ikati » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Dog",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Chien",
+          "Chat"
+        ],
+        "explain": "\"Ikati\" = Cat.",
+        "explainFr": "« Ikati » = Chat."
+      },
+      {
+        "id": "zu-k6c7-m18",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Hlala esitulweni.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Hlala esitulweni. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit on the chair.",
+        "explainFr": "Assieds-toi sur la chaise.",
+        "act": {
+          "scene": "obi",
+          "line": "Hlala esitulweni.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k6c7-q20",
+        "type": "multiple-choice",
+        "question": "Mama: \"Uyalazi ikhaya lethu kahle!\" What do you know well?",
+        "questionFr": "Maman : « Uyalazi ikhaya lethu kahle ! » Que connais-tu bien ?",
+        "correctAnswer": "Our home",
+        "options": [
+          "Our home",
+          "The school",
+          "The sea",
+          "The market"
+        ],
+        "correctAnswerFr": "Notre maison",
+        "optionsFr": [
+          "Notre maison",
+          "L'école",
+          "La mer",
+          "Le marché"
+        ]
+      }
+    ]
+  },
+  // <<< stage-6
   // <<< new course end
   // STAGE 1 - MISSION 1: GREETINGS (20 questions, 10 will be randomly selected)
   {
