@@ -127,9 +127,9 @@ A6 = day('tw-k5a6-', [
 A7 = boss('tw-k5a7-',
           m(None, 'The market test. A seller asks 100 cedis for a smock worth 60. Best answer?', "L'épreuve du marché. Une vendeuse demande 100 cédis pour une blouse qui en vaut 60. Meilleure réponse ?",
             'Ne bo yɛ den, te so kakra', ['Ne bo yɛ den, te so kakra', 'Ɛyɛ, ma me', 'Mempɛ batakari', 'Ma me nsesa'], talk=talk('woman', 'Sidi ɔha!', False)),
-          m(None, 'The seller laughs: "Woyɛ Kejetiani!" What are you?', 'La vendeuse rit : « Woyɛ Kejetiani ! » Que es-tu ?', 'A Kejetia market person',
-            ['A Kejetia market person', 'A stranger', 'A drummer', 'A teacher'], ['Un habitué de Kejetia', 'Un étranger', 'Un tambourineur', 'Un enseignant'],
-            ex='"Kejetiani" = one of Kejetia: your title for this stage!', exf="« Kejetiani » = quelqu'un de Kejetia : ton titre !", talk=talk('woman', 'Woyɛ Kejetiani!', True)),
+          m(None, 'The seller laughs: "Woyɛ Kejetia ba!" What are you?', 'La vendeuse rit : « Woyɛ Kejetia ba ! » Que es-tu ?', 'A child of Kejetia market',
+            ['A child of Kejetia market', 'A stranger', 'A drummer', 'A teacher'], ['Un enfant de Kejetia', 'Un étranger', 'Un tambourineur', 'Un enseignant'],
+            ex='"Kejetia ba" = child of Kejetia: your title for this stage!', exf="« Kejetia ba » = enfant de Kejetia : ton titre !", talk=talk('woman', 'Woyɛ Kejetia ba!', True)),
           [A1, A2, A3, A4], A6)
 
 S1 = [('tw-k5a-1', 'Kejetia: at the cloth stall', 'Kejetia : au stand de tissus', A1),
