@@ -40,5 +40,5 @@ Somali = Somalia, Mooré = Burkina Faso, Amharic = Ethiopia, Arabic (Egyptian) =
 Hausa / Yoruba = Nigeria (correct as is). Check every reused render for other country marks (money, signs) too.
 
 ## Progress
-- 12/14: Hausa, Swahili, Zulu, Twi and Lingala are at full Igbo depth (147 lessons, town map with the right flag,
-  backdrops, 4 dishes in stage 6, titles). Next: Shona (Zimbabwe flag).
+- 12/14: Hausa, Swahili, Zulu, Twi, Lingala and Shona are at full Igbo depth (147 lessons, town map with the right flag,
+  backdrops, 4 dishes in stage 6, titles). Next: Chichewa (Malawi flag).
