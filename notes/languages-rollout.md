@@ -31,3 +31,10 @@ user's decisions: ask when we get there.
 - Arabic = **Egyptian Arabic**, set in a Cairo neighbourhood; Arabic script + Latin say-it guide.
 - Berber = **Latin letters** (Kabyle / Amazigh Latin spelling with ɛ ɣ ḥ ṛ ...).
 - User 12/13: "i need you not stopping until all languages are at igbo stage" -> go language to language, commit each stage locally.
+
+## Shared art that is country-specific (12/13, user: "there is a Nigeria flag in the world picture for Swahili")
+The Igbo school (`place_school_market` in igbo_village.py, reused by every town map + backdrop) flies the NIGERIAN flag.
+Every non-Nigerian language must swap it in its `<lang>_village_src.py` (Swahili / Lamu: Kenya). Planned flags:
+Zulu = South Africa, Twi = Ghana, Lingala = DR Congo, Shona = Zimbabwe, Chichewa = Malawi, Wolof = Senegal,
+Somali = Somalia, Mooré = Burkina Faso, Amharic = Ethiopia, Arabic (Egyptian) = Egypt, Berber = Morocco.
+Hausa / Yoruba = Nigeria (correct as is). Check every reused render for other country marks (money, signs) too.

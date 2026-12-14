@@ -232,6 +232,16 @@ def source():
     assert src.count(marker) == 1
     src = src.replace('def place_school_market(c):', 'def _igbo_school_market(c):', 1)
     src = src.replace("    stall(c + RIGHT * 2.4 - BACK * 0.9, M['gold'], 'tomato')", "    stall(c + RIGHT * 2.4 - BACK * 0.9, M['blue'], 'tomato')", 1)
+    # Lamu is in Kenya: the school flies the Kenyan flag (black / red / green bands with white edges), not the Nigerian one
+    nga = """    for k, col in enumerate(('#1f8a4c', '#f4f1e8', '#1f8a4c')):
+        box((f.x + 0.2 + k * 0.27, f.y, 2.85), (0.27, 0.03, 0.55), mat('Flag' + str(k), col, vary=0.02), bv=0)"""
+    ken = """    for k, (col, hh) in enumerate((('#141414', 0.16), ('#f4f1e8', 0.03), ('#b8222a', 0.16), ('#f4f1e8', 0.03), ('#1f7a3c', 0.16))):
+        zz = 3.1 - sum(h for _, h in (('', 0.16), ('', 0.03), ('', 0.16), ('', 0.03), ('', 0.16))[:k]) - hh / 2
+        box((f.x + 0.6, f.y, zz), (0.81, 0.03, hh), mat('KenyaFlag' + str(k), col, vary=0.02), bv=0)
+    ball((f.x + 0.6, f.y - 0.02, 2.85), (0.09, 0.02, 0.2), mat('KenyaShield', '#b8222a', vary=0.02), sub=2)   # the shield"""
+    if nga not in src:
+        raise SystemExit('swahili_village_src: flag code not found in igbo_village.py')
+    src = src.replace(nga, ken, 1)
     # round trees -> mango
     src = src.replace("            round_tree(p, random.uniform(0.85, 1.2))",
                       "            mango(p, random.uniform(0.8, 1.05))", 1)
