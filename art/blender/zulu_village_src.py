@@ -98,7 +98,7 @@ def place_obi(c):
     ball((h.x, h.y, 0.9), (2.0, 2.0, 2.3), M['grass'], sub=3)                                   # the beehive dome
     for k in range(6):                                                                         # binding rings of grass rope
         ball((h.x, h.y, 0.25 + k * 0.4), (2.02 - k * 0.05 * k, 2.02 - k * 0.05 * k, 0.05), M['woodDark'], sub=2)
-    box((h.x, h.y - 1.95, 0.4), (0.7, 0.3, 0.8), M['hideDark'], bv=0.15)                       # low arched doorway
+    ball((h.x, h.y - 1.85, 0.0), (0.42, 0.3, 0.78), M['hideDark'], sub=2)                      # low arched doorway
     cyl((h.x, h.y, 0.02), 2.3, 0.04, M['swept'], verts=32)
     k = c + RIGHT * 2.0 + BACK * 0.2                                                           # isibaya: a ring of posts
     for n in range(22):
