@@ -207,6 +207,15 @@ export const TITLES: Record<string, [string, string, string]> = {   // id: Igbo,
   zu_umthengi: ['Umthengi Ohlakaniphile', 'Clever shopper', 'Acheteur malin'],
   zu_umpheki: ['Umpheki', 'Cook', 'Cuisinier'],
   zu_ingcweti: ['Ingcweti YesiZulu', 'Zulu expert', 'Expert du zoulou'],
+  // Twi (notes/twi-plan.md; native review)
+  tw_ohoho: ['Ɔhɔhoɔ', 'Visitor', 'Visiteur'],
+  tw_kuromba: ['Kurom Ba', 'Child of the town', 'Enfant de la ville'],
+  tw_onipapa: ['Onipa Pa', 'Good person', 'Personne de bien'],
+  tw_sukuuni: ['Sukuuni', 'Student', 'Élève'],
+  tw_odwadini: ['Odwadini', 'Trader', 'Commerçant'],
+  tw_kejetiaba: ['Kejetia Ba', 'Child of Kejetia market', 'Enfant du marché de Kejetia'],
+  tw_aduannoafo: ['Aduannoafoɔ', 'Cook', 'Cuisinier'],
+  tw_nimdefo: ['Twi Kasa Nimdefoɔ', 'Twi expert', 'Expert du twi'],
 };
 /** What the elder says when giving the title (shown on the lesson-complete screen). */
 export const TITLE_LINE: Record<string, [string, string, string]> = {
@@ -245,6 +254,13 @@ export const TITLE_LINE: Record<string, [string, string, string]> = {
   zu_umthengi: ['Ungumthengi ohlakaniphile!', 'You are a clever shopper!', 'Tu es un acheteur malin !'],
   zu_umpheki: ['Ungumpheki!', 'You are a cook!', 'Tu es cuisinier !'],
   zu_ingcweti: ['Manje uyingcweti yesiZulu!', 'Now you are a Zulu expert!', 'Te voilà expert du zoulou !'],
+  tw_kuromba: ['Seesei woyɛ kurom ba!', 'Now you are a child of the town!', 'Te voilà enfant de la ville !'],
+  tw_onipapa: ['Woyɛ onipa pa!', 'You are a good person!', 'Tu es une personne de bien !'],
+  tw_sukuuni: ['Woyɛ sukuuni pa!', 'You are a good student!', 'Tu es un bon élève !'],
+  tw_odwadini: ['Woyɛ odwadini!', 'You are a trader!', 'Tu es commerçant !'],
+  tw_kejetiaba: ['Woyɛ Kejetia ba!', 'You are a child of Kejetia market!', 'Tu es un enfant du marché de Kejetia !'],
+  tw_aduannoafo: ['Woyɛ aduannoafoɔ!', 'You are a cook!', 'Tu es cuisinier !'],
+  tw_nimdefo: ['Seesei woyɛ Twi kasa nimdefoɔ!', 'Now you are a Twi expert!', 'Te voilà expert du twi !'],
 };
 /** Each language's titles, lowest first (index 0 = the title everyone starts with). */
 const LADDERS: Record<string, string[]> = {
@@ -252,6 +268,7 @@ const LADDERS: Record<string, string[]> = {
   yoruba: ['yo_alejo', 'yo_omoilu', 'yo_omoatata', 'yo_akekoo', 'yo_onisowo', 'yo_omooja', 'yo_alase', 'yo_omooodua'],
   hausa: ['ha_bako', 'ha_dangari', 'ha_maiyadabi', 'ha_dalibi', 'ha_maiciniki', 'ha_dankasuwa', 'ha_maigirki', 'ha_sarkinmagana'],
   zulu: ['zu_isivakashi', 'zu_ilungu', 'zu_onenhlonipho', 'zu_umfundi', 'zu_umthengisi', 'zu_umthengi', 'zu_umpheki', 'zu_ingcweti'],
+  twi: ['tw_ohoho', 'tw_kuromba', 'tw_onipapa', 'tw_sukuuni', 'tw_odwadini', 'tw_kejetiaba', 'tw_aduannoafo', 'tw_nimdefo'],
   swahili: ['sw_mgeni', 'sw_mwenyeji', 'sw_mwenyeadabu', 'sw_mwanafunzi', 'sw_mfanyabiashara', 'sw_mwenyejisoko', 'sw_mpishi', 'sw_bingwa'],
 };
 export const titleLadder = (lang?: string) => LADDERS[lang ?? ''] ?? LADDERS.igbo;
@@ -265,6 +282,7 @@ const LESSON_TITLES: Record<string, Record<string, string>> = {
             'yo-k5a-7': 'yo_omooja', 'yo-k6a-7': 'yo_alase', 'yo-k7a-7': 'yo_omooodua' },
   hausa: { 'ha-lesson-7': 'ha_dangari', 'ha-k2a-7': 'ha_maiyadabi', 'ha-k3a-7': 'ha_dalibi', 'ha-k4a-7': 'ha_maiciniki', 'ha-k5a-7': 'ha_dankasuwa', 'ha-k6a-7': 'ha_maigirki', 'ha-k7a-7': 'ha_sarkinmagana' },
   zulu: { 'zu-lesson-7': 'zu_ilungu', 'zu-k2a-7': 'zu_onenhlonipho', 'zu-k3a-7': 'zu_umfundi', 'zu-k4a-7': 'zu_umthengisi', 'zu-k5a-7': 'zu_umthengi', 'zu-k6a-7': 'zu_umpheki', 'zu-k7a-7': 'zu_ingcweti' },
+  twi: { 'tw-lesson-7': 'tw_kuromba', 'tw-k2a-7': 'tw_onipapa', 'tw-k3a-7': 'tw_sukuuni', 'tw-k4a-7': 'tw_odwadini', 'tw-k5a-7': 'tw_kejetiaba', 'tw-k6a-7': 'tw_aduannoafo', 'tw-k7a-7': 'tw_nimdefo' },
   swahili: { 'sw-lesson-7': 'sw_mwenyeji', 'sw-k2a-7': 'sw_mwenyeadabu', 'sw-k3a-7': 'sw_mwanafunzi', 'sw-k4a-7': 'sw_mfanyabiashara', 'sw-k5a-7': 'sw_mwenyejisoko', 'sw-k6a-7': 'sw_mpishi', 'sw-k7a-7': 'sw_bingwa' },
 };
 export const lessonTitle = (lang: string, lessonId: string): string | undefined => LESSON_TITLES[lang]?.[lessonId];

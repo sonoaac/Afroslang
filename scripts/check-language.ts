@@ -12,6 +12,7 @@ import { yorubaLessons } from '../src/data/lessons/yoruba';
 import { hausaLessons } from '../src/data/lessons/hausa';
 import { swahiliLessons } from '../src/data/lessons/swahili';
 import { zuluLessons } from '../src/data/lessons/zulu';
+import { twiLessons } from '../src/data/lessons/twi';
 import { wordsOf, type LangWords } from '../src/data/langWords';
 import { normalizeAnswer } from '../src/utils/answerCheck';
 import type { Exercise } from '../src/types';
@@ -23,6 +24,7 @@ const COURSES: [string, { id: string; exercises: Exercise[] }[]][] = [
   ['hausa', (hausaLessons as { id: string; exercises: Exercise[] }[]).filter(l => /^ha-(lesson-\d|s1[bc]-|k\d)/.test(l.id))],
   ['swahili', (swahiliLessons as { id: string; exercises: Exercise[] }[]).filter(l => /^sw-(lesson-\d|s1[bc]-|k\d)/.test(l.id))],
   ['zulu', (zuluLessons as { id: string; exercises: Exercise[] }[]).filter(l => /^zu-(lesson-\d|s1[bc]-|k\d)/.test(l.id))],
+  ['twi', (twiLessons as { id: string; exercises: Exercise[] }[]).filter(l => /^tw-(lesson-\d|s1[bc]-|k\d)/.test(l.id))],
 ];
 type Level = 'ERROR' | 'WARN';
 const found: { level: Level; check: string; where: string; msg: string }[] = [];

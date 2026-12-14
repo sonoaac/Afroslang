@@ -38,6 +38,12 @@ import ZU_FOOD from './art/zu_act_food.json';
 import ZU_KITCHEN from './art/zu_act_kitchen.json';
 import ZU_SHOP from './art/zu_act_shop.json';
 import ZU_CLOTH from './art/zu_act_cloth.json';
+import TW_OBI from './art/tw_act_obi.json';
+import TW_SCHOOL from './art/tw_act_school.json';
+import TW_FOOD from './art/tw_act_food.json';
+import TW_KITCHEN from './art/tw_act_kitchen.json';
+import TW_SHOP from './art/tw_act_shop.json';
+import TW_CLOTH from './art/tw_act_cloth.json';
 
 export type Role = 'woman' | 'ugo' | 'elder' | 'obinna';
 export type SceneKey = 'obi' | 'food' | 'kitchen' | 'cloth' | 'shop' | 'school' | 'road' | 'ball';
@@ -233,7 +239,38 @@ export const ZULU_PACK: LangPack = {
   no: 'Cha!', good: 'Kuhle!', thanks: 'Ngiyabonga!', yesGood: 'Yebo! Kuhle!', myName: 'Igama lami ngu', cur: 'R ',
 };
 
-const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK, zulu: ZULU_PACK };
+const TW_NUM = ['baako', 'mmienu', 'mmiɛnsa', 'ɛnan', 'enum', 'nsia', 'nson', 'nwɔtwe', 'nkron', 'du'];
+const TW_TEEN = ['dubaako', 'dummienu', 'dummiɛnsa', 'dunan', 'dunum', 'dunsia', 'dunson', 'dunwɔtwe', 'dunkron'];
+const TW_TENS: Record<number, string> = { 20: 'aduonu', 30: 'aduasa', 40: 'aduanan', 50: 'aduonum', 60: 'aduosia', 70: 'aduoson',
+  80: 'aduowɔtwe', 90: 'aduokron', 100: 'ɔha' };
+/** Twi (Asante) counting words: baako, mmienu ...; 11-19 = du + the unit (dubaako); 20 aduonu (native review) */
+export function twiNumber(n: number): string {
+  if (n >= 1 && n <= 10) return TW_NUM[n - 1];
+  if (n > 10 && n < 20) return TW_TEEN[n - 11];
+  return TW_TENS[n] ?? String(n);
+}
+
+export const TWI_PACK: LangPack = {
+  id: 'twi', name: 'Twi', art: '/world/twi',
+  cast: { woman: 'Ama', ugo: 'Kwabena', elder: 'Nana Owusu', obinna: 'Kofi' },
+  noPoses: ['obinna'],
+  number: twiNumber,
+  // every scene is an Asante render of the Igbo layout (art/blender/twi_scene.py); Nana Owusu's palace veranda plays the Obi
+  scenes: { ...IGBO_PACK.scenes, obi: TW_OBI, school: TW_SCHOOL, food: TW_FOOD, kitchen: TW_KITCHEN, shop: TW_SHOP, cloth: TW_CLOTH },
+  alt: {
+    obi: ["Nana Owusu's palace veranda with adinkra reliefs", 'La véranda du palais de Nana Owusu avec ses reliefs adinkra'],
+    food: ['A food stall after school', "Un étal de nourriture après l'école"],
+    kitchen: ["Maame's kitchen with the fire", 'La cuisine de Maame avec le feu'],
+    cloth: ['A kente cloth stall at Kejetia market', 'Un étal de kente au marché de Kejetia'],
+    shop: ["Maame Esi's kiosk", 'Le kiosque de Maame Esi'],
+  },
+  body: { head: 'ti', eye: 'ani', nose: 'hwene', mouth: 'ano', ear: 'aso', hand: 'nsa', belly: 'yafunu', leg: 'nan' },
+  roadTags: { ahead: ['Dwam', 'market', 'marché'], left: ['Fie', 'home', 'maison'], right: ['Sukuu', 'school', 'école'] },
+  chalk: ['a e ɛ i o ɔ u', 'Maakye!'],
+  no: 'Daabi!', good: 'Ɛyɛ!', thanks: 'Medaase!', yesGood: 'Aane! Ɛyɛ!', myName: 'Me din de', cur: 'GH₵ ',
+};
+
+const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK, zulu: ZULU_PACK, twi: TWI_PACK };
 
 /** the pack of a language, or null when it has no world yet (plain lessons only) */
 export const packOf = (lang?: string | null): LangPack | null => (lang ? PACKS[lang] ?? null : null);
