@@ -39757,6 +39757,7803 @@ export const lingalaLessons: Lesson[] = [
     ]
   },
   // <<< stage-5
+  // >>> stage-6 (art/lessons/lingala_stage6.py)
+  {
+    "id": "ln-k6a-1",
+    "stageId": "lingala-stage-6",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Tolamba! Cooking with Mama",
+    "titleFr": "Tolamba ! Cuisiner avec Maman",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6a1-q1",
+        "type": "multiple-choice",
+        "question": "Esengo is in Mama's kitchen: \"Yaka, tolamba bilei!\" What does she say?",
+        "questionFr": "Esengo est dans la cuisine de Maman : « Yaka, tolamba bilei ! » Que dit-elle ?",
+        "correctAnswer": "Come, let's cook!",
+        "options": [
+          "Come, let's cook!",
+          "Come, let's go to school!",
+          "Come, let's dance!",
+          "Come, let's sleep!"
+        ],
+        "correctAnswerFr": "Viens, cuisinons !",
+        "optionsFr": [
+          "Viens, cuisinons !",
+          "Viens, allons à l'école !",
+          "Viens, dansons !",
+          "Viens, dormons !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Yaka, tolamba bilei!",
+          "wave": true,
+          "reply": "Malamu!"
+        }
+      },
+      {
+        "id": "ln-k6a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kolamba\" mean?",
+        "questionFr": "Que veut dire « Kolamba » ?",
+        "correctAnswer": "To cook",
+        "options": [
+          "To cook",
+          "Pour",
+          "Pot",
+          "Stir"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Cuisiner",
+          "Verse",
+          "Marmite",
+          "Remue"
+        ],
+        "explain": "\"Kolamba\" = To cook.",
+        "explainFr": "« Kolamba » = Cuisiner."
+      },
+      {
+        "id": "ln-k6a1-q3",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia nkoni na moto.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia nkoni na moto. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "\"Tia ... na moto\" = put in the fire.",
+        "explainFr": "« Tia ... na moto » = mets dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tia nkoni na moto.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Na moto\" mean?",
+        "questionFr": "Que veut dire « Na moto » ?",
+        "correctAnswer": "In the fire",
+        "options": [
+          "Pot",
+          "Pour",
+          "In the fire",
+          "Stir"
+        ],
+        "correctAnswerFr": "Dans le feu",
+        "optionsFr": [
+          "Marmite",
+          "Verse",
+          "Dans le feu",
+          "Remue"
+        ],
+        "explain": "\"Moto\" = fire, \"na\" = in, on.",
+        "explainFr": "« Moto » = feu, « na » = dans, sur."
+      },
+      {
+        "id": "ln-k6a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ningisa\" mean?",
+        "questionFr": "Que veut dire « Ningisa » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "Pot",
+          "On the table",
+          "In the fire",
+          "Stir"
+        ],
+        "correctAnswerFr": "Remue",
+        "optionsFr": [
+          "Marmite",
+          "Sur la table",
+          "Dans le feu",
+          "Remue"
+        ],
+        "explain": "\"Ningisa\" = Stir.",
+        "explainFr": "« Ningisa » = Remue."
+      },
+      {
+        "id": "ln-k6a1-q6",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Sopa mungwa na kati ya sosi.\"",
+        "questionFr": "Fais ce que dit Esengo : « Sopa mungwa na kati ya sosi. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the salt on the table",
+          "Put the pepper in the soup"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le sel sur la table",
+          "Mets le piment dans la soupe"
+        ],
+        "explain": "\"Sopa ... na kati ya sosi\" = pour into the sauce.",
+        "explainFr": "« Sopa ... na kati ya sosi » = verse dans la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sopa mungwa na kati ya sosi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nzungu\" mean?",
+        "questionFr": "Que veut dire « Nzungu » ?",
+        "correctAnswer": "Pot",
+        "options": [
+          "Pot",
+          "Stir",
+          "In the fire",
+          "Pour"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Marmite",
+          "Remue",
+          "Dans le feu",
+          "Verse"
+        ],
+        "explain": "\"Nzungu\" = Pot.",
+        "explainFr": "« Nzungu » = Marmite."
+      },
+      {
+        "id": "ln-k6a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sopa\" mean?",
+        "questionFr": "Que veut dire « Sopa » ?",
+        "correctAnswer": "Pour",
+        "options": [
+          "Stir",
+          "On the table",
+          "Pour",
+          "To cook"
+        ],
+        "correctAnswerFr": "Verse",
+        "optionsFr": [
+          "Remue",
+          "Sur la table",
+          "Verse",
+          "Cuisiner"
+        ],
+        "explain": "\"Sopa\" = Pour.",
+        "explainFr": "« Sopa » = Verse."
+      },
+      {
+        "id": "ln-k6a1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia pilipili na kati ya sosi.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia pilipili na kati ya sosi. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt in the soup",
+          "Put the pepper in the soup",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel dans la soupe",
+          "Mets le piment dans la soupe",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Pepper into the sauce.",
+        "explainFr": "Le piment dans la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tia pilipili na kati ya sosi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Likolo ya mesa\" mean?",
+        "questionFr": "Que veut dire « Likolo ya mesa » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "On the table",
+          "In the fire",
+          "Stir",
+          "Pot"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Sur la table",
+          "Dans le feu",
+          "Remue",
+          "Marmite"
+        ],
+        "explain": "\"Likolo ya mesa\" = On the table.",
+        "explainFr": "« Likolo ya mesa » = Sur la table."
+      },
+      {
+        "id": "ln-k6a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the table\" in Lingala?",
+        "questionFr": "Comment dit-on « Sur la table » en lingala ?",
+        "correctAnswer": "Likolo ya mesa",
+        "options": [
+          "Nzungu",
+          "Likolo ya mesa",
+          "Sopa",
+          "Ningisa"
+        ],
+        "explain": "\"Likolo ya mesa\" = On the table.",
+        "explainFr": "« Likolo ya mesa » = Sur la table."
+      },
+      {
+        "id": "ln-k6a1-q12",
+        "type": "multiple-choice",
+        "question": "Mama says \"Ningisa sosi.\" What do you do?",
+        "questionFr": "Maman dit « Ningisa sosi. » Que fais-tu ?",
+        "correctAnswer": "Stir the sauce",
+        "options": [
+          "Stir the sauce",
+          "Drink the sauce",
+          "Throw the sauce",
+          "Sell the sauce"
+        ],
+        "correctAnswerFr": "Remuer la sauce",
+        "optionsFr": [
+          "Remuer la sauce",
+          "Boire la sauce",
+          "Jeter la sauce",
+          "Vendre la sauce"
+        ]
+      },
+      {
+        "id": "ln-k6a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"To cook\" in Lingala?",
+        "questionFr": "Comment dit-on « Cuisiner » en lingala ?",
+        "correctAnswer": "Kolamba",
+        "options": [
+          "Na moto",
+          "Ningisa",
+          "Likolo ya mesa",
+          "Kolamba"
+        ],
+        "explain": "\"Kolamba\" = To cook.",
+        "explainFr": "« Kolamba » = Cuisiner."
+      },
+      {
+        "id": "ln-k6a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pour\" in Lingala?",
+        "questionFr": "Comment dit-on « Verse » en lingala ?",
+        "correctAnswer": "Sopa",
+        "options": [
+          "Sopa",
+          "Likolo ya mesa",
+          "Ningisa",
+          "Kolamba"
+        ],
+        "explain": "\"Sopa\" = Pour.",
+        "explainFr": "« Sopa » = Verse."
+      },
+      {
+        "id": "ln-k6a1-q15",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia sani likolo ya mesa.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia sani likolo ya mesa. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the salt on the table",
+          "Put the pepper on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le sel sur la table",
+          "Mets le piment sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Plates on the table.",
+        "explainFr": "Les assiettes sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tia sani likolo ya mesa.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pot\" in Lingala?",
+        "questionFr": "Comment dit-on « Marmite » en lingala ?",
+        "correctAnswer": "Nzungu",
+        "options": [
+          "Ningisa",
+          "Sopa",
+          "Nzungu",
+          "Likolo ya mesa"
+        ],
+        "explain": "\"Nzungu\" = Pot.",
+        "explainFr": "« Nzungu » = Marmite."
+      },
+      {
+        "id": "ln-k6a1-q17",
+        "type": "type-answer",
+        "question": "Type \"To cook\" in Lingala",
+        "questionFr": "Écris « Cuisiner » en lingala",
+        "correctAnswer": "Kolamba",
+        "explain": "\"Kolamba\" = To cook.",
+        "explainFr": "« Kolamba » = Cuisiner."
+      },
+      {
+        "id": "ln-k6a1-q18",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Tozali bato misato. Memela sani misato.\" Give the right number.",
+        "questionFr": "Esengo demande : « Tozali bato misato. Memela sani misato. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three people, three plates.",
+        "explainFr": "Trois personnes, trois assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tozali bato misato. Memela sani misato.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ln-k6a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"In the fire\" in Lingala?",
+        "questionFr": "Comment dit-on « Dans le feu » en lingala ?",
+        "correctAnswer": "Na moto",
+        "options": [
+          "Ningisa",
+          "Kolamba",
+          "Likolo ya mesa",
+          "Na moto"
+        ],
+        "explain": "\"Moto\" = fire, \"na\" = in, on.",
+        "explainFr": "« Moto » = feu, « na » = dans, sur."
+      },
+      {
+        "id": "ln-k6a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Lingala?",
+        "questionFr": "Comment dit-on « Remue » en lingala ?",
+        "correctAnswer": "Ningisa",
+        "options": [
+          "Likolo ya mesa",
+          "Ningisa",
+          "Na moto",
+          "Sopa"
+        ],
+        "explain": "\"Ningisa\" = Stir.",
+        "explainFr": "« Ningisa » = Remue."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6a-2",
+    "stageId": "lingala-stage-6",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Nazali na nzala: hungry, thirsty, full",
+    "titleFr": "Nazali na nzala : faim, soif, rassasié",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6a2-q1",
+        "type": "multiple-choice",
+        "question": "Kiese holds his belly: \"Nazali na nzala!\" What does he need?",
+        "questionFr": "Kiese se tient le ventre : « Nazali na nzala ! » De quoi a-t-il besoin ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Food",
+          "Water",
+          "Sleep",
+          "Money"
+        ],
+        "correctAnswerFr": "De la nourriture",
+        "optionsFr": [
+          "De la nourriture",
+          "De l'eau",
+          "Dormir",
+          "De l'argent"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Nazali na nzala!"
+        }
+      },
+      {
+        "id": "ln-k6a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na nzala\" mean?",
+        "questionFr": "Que veut dire « Nazali na nzala » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "To eat",
+          "I am tired",
+          "To drink",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Manger",
+          "Je suis fatigué",
+          "Boire",
+          "J'ai faim"
+        ],
+        "explain": "\"Nazali na nzala\" = I am hungry.",
+        "explainFr": "« Nazali na nzala » = J'ai faim."
+      },
+      {
+        "id": "ln-k6a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na posa ya mai\" mean?",
+        "questionFr": "Que veut dire « Nazali na posa ya mai » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "I am thirsty",
+          "To drink",
+          "I am tired",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "J'ai soif",
+          "Boire",
+          "Je suis fatigué",
+          "J'ai faim"
+        ],
+        "explain": "\"Posa ya mai\" = a longing for water: thirst.",
+        "explainFr": "« Posa ya mai » = l'envie d'eau : la soif."
+      },
+      {
+        "id": "ln-k6a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Natondi\" mean?",
+        "questionFr": "Que veut dire « Natondi » ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am thirsty",
+          "To drink",
+          "I am full",
+          "I am tired"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai soif",
+          "Boire",
+          "J'ai assez mangé",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Natondi\" = I am filled up.",
+        "explainFr": "« Natondi » = je suis rempli."
+      },
+      {
+        "id": "ln-k6a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Nazali na posa ya mai. Memela ngai mai.\"",
+        "questionFr": "Fais ce que demande Kiese : « Nazali na posa ya mai. Memela ngai mai. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Nazali na posa ya mai\" = I am thirsty.",
+        "explainFr": "« Nazali na posa ya mai » = j'ai soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Nazali na posa ya mai. Memela ngai mai.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k6a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nalembi\" mean?",
+        "questionFr": "Que veut dire « Nalembi » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "I am thirsty",
+          "I am full",
+          "I am hungry",
+          "I am tired"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "J'ai soif",
+          "J'ai assez mangé",
+          "J'ai faim",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Nalembi\" = I am tired.",
+        "explainFr": "« Nalembi » = Je suis fatigué."
+      },
+      {
+        "id": "ln-k6a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kolia\" mean?",
+        "questionFr": "Que veut dire « Kolia » ?",
+        "correctAnswer": "To eat",
+        "options": [
+          "I am hungry",
+          "To eat",
+          "I am thirsty",
+          "I am tired"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "J'ai faim",
+          "Manger",
+          "J'ai soif",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Kolia\" = To eat.",
+        "explainFr": "« Kolia » = Manger."
+      },
+      {
+        "id": "ln-k6a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Komela\" mean?",
+        "questionFr": "Que veut dire « Komela » ?",
+        "correctAnswer": "To drink",
+        "options": [
+          "To eat",
+          "I am full",
+          "To drink",
+          "I am tired"
+        ],
+        "correctAnswerFr": "Boire",
+        "optionsFr": [
+          "Manger",
+          "J'ai assez mangé",
+          "Boire",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Komela\" = To drink.",
+        "explainFr": "« Komela » = Boire."
+      },
+      {
+        "id": "ln-k6a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Libumu na yo etondi? Lakisa ngai.\"",
+        "questionFr": "Fais ce que dit Esengo : « Libumu na yo etondi? Lakisa ngai. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Etondi\" = it is full: show your belly.",
+        "explainFr": "« Etondi » = il est plein : montre ton ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Libumu na yo etondi? Lakisa ngai.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am full\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en lingala ?",
+        "correctAnswer": "Natondi",
+        "options": [
+          "Komela",
+          "Nalembi",
+          "Kolia",
+          "Natondi"
+        ],
+        "explain": "\"Natondi\" = I am filled up.",
+        "explainFr": "« Natondi » = je suis rempli."
+      },
+      {
+        "id": "ln-k6a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To eat\" in Lingala?",
+        "questionFr": "Comment dit-on « Manger » en lingala ?",
+        "correctAnswer": "Kolia",
+        "options": [
+          "Kolia",
+          "Nazali na posa ya mai",
+          "Natondi",
+          "Nalembi"
+        ],
+        "explain": "\"Kolia\" = To eat.",
+        "explainFr": "« Kolia » = Manger."
+      },
+      {
+        "id": "ln-k6a2-q12",
+        "type": "type-answer",
+        "question": "Type \"I am hungry\" in Lingala",
+        "questionFr": "Écris « J'ai faim » en lingala",
+        "correctAnswer": "Nazali na nzala",
+        "explain": "\"Nazali na nzala\" = I am hungry.",
+        "explainFr": "« Nazali na nzala » = J'ai faim."
+      },
+      {
+        "id": "ln-k6a2-q13",
+        "type": "multiple-choice",
+        "question": "Mama offers more fufu. You are full. What do you say?",
+        "questionFr": "Maman propose encore du foufou. Tu as assez mangé. Que dis-tu ?",
+        "correctAnswer": "Te, natondi, matondi",
+        "options": [
+          "Te, natondi, matondi",
+          "Iyo, nazali na nzala",
+          "Nazali na posa ya mai",
+          "Nalembi"
+        ]
+      },
+      {
+        "id": "ln-k6a2-q14",
+        "type": "type-answer",
+        "question": "Type \"I am full\" in Lingala",
+        "questionFr": "Écris « J'ai assez mangé » en lingala",
+        "correctAnswer": "Natondi",
+        "explain": "\"Natondi\" = I am filled up.",
+        "explainFr": "« Natondi » = je suis rempli."
+      },
+      {
+        "id": "ln-k6a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai soif » en lingala ?",
+        "correctAnswer": "Nazali na posa ya mai",
+        "options": [
+          "Nazali na posa ya mai",
+          "Kolia",
+          "Natondi",
+          "Komela"
+        ],
+        "explain": "\"Posa ya mai\" = a longing for water: thirst.",
+        "explainFr": "« Posa ya mai » = l'envie d'eau : la soif."
+      },
+      {
+        "id": "ln-k6a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"To drink\" in Lingala?",
+        "questionFr": "Comment dit-on « Boire » en lingala ?",
+        "correctAnswer": "Komela",
+        "options": [
+          "Komela",
+          "Nazali na nzala",
+          "Natondi",
+          "Nazali na posa ya mai"
+        ],
+        "explain": "\"Komela\" = To drink.",
+        "explainFr": "« Komela » = Boire."
+      },
+      {
+        "id": "ln-k6a2-q17",
+        "type": "type-answer",
+        "question": "Say you are hungry.",
+        "questionFr": "Dis que tu as faim.",
+        "correctAnswer": "Nazali na nzala"
+      },
+      {
+        "id": "ln-k6a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai faim » en lingala ?",
+        "correctAnswer": "Nazali na nzala",
+        "options": [
+          "Kolia",
+          "Nazali na nzala",
+          "Komela",
+          "Natondi"
+        ],
+        "explain": "\"Nazali na nzala\" = I am hungry.",
+        "explainFr": "« Nazali na nzala » = J'ai faim."
+      },
+      {
+        "id": "ln-k6a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Lingala?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en lingala ?",
+        "correctAnswer": "Nalembi",
+        "options": [
+          "Nazali na nzala",
+          "Natondi",
+          "Nalembi",
+          "Komela"
+        ],
+        "explain": "\"Nalembi\" = I am tired.",
+        "explainFr": "« Nalembi » = Je suis fatigué."
+      },
+      {
+        "id": "ln-k6a2-q20",
+        "type": "type-answer",
+        "question": "Type \"I am tired\" in Lingala",
+        "questionFr": "Écris « Je suis fatigué » en lingala",
+        "correctAnswer": "Nalembi",
+        "explain": "\"Nalembi\" = I am tired.",
+        "explainFr": "« Nalembi » = Je suis fatigué."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6a-3",
+    "stageId": "lingala-stage-6",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Pondu, madesu, kwanga: Congolese food",
+    "titleFr": "Pondu, madesu, kwanga : la cuisine congolaise",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6a3-q1",
+        "type": "multiple-choice",
+        "question": "Mama pounds cassava leaves in a mortar. Which dish is she making?",
+        "questionFr": "Maman pile des feuilles de manioc dans un mortier. Quel plat prépare-t-elle ?",
+        "correctAnswer": "Pondu",
+        "options": [
+          "Pondu",
+          "Madesu",
+          "Kwanga",
+          "Mbisi"
+        ]
+      },
+      {
+        "id": "ln-k6a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Pondu\" mean?",
+        "questionFr": "Que veut dire « Pondu » ?",
+        "correctAnswer": "Cassava leaves",
+        "options": [
+          "Chicken in palm-nut sauce",
+          "Beans",
+          "Fish",
+          "Cassava leaves"
+        ],
+        "correctAnswerFr": "Feuilles de manioc",
+        "optionsFr": [
+          "Poulet à la moambe",
+          "Haricots",
+          "Poisson",
+          "Feuilles de manioc"
+        ],
+        "explain": "\"Pondu\" = cassava leaves, pounded in the mortar (eboko) and cooked with palm oil and fish.",
+        "explainFr": "« Pondu » = feuilles de manioc, pilées dans le mortier (eboko) et cuites avec huile de palme et poisson."
+      },
+      {
+        "id": "ln-k6a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Madesu\" mean?",
+        "questionFr": "Que veut dire « Madesu » ?",
+        "correctAnswer": "Beans",
+        "options": [
+          "Fish",
+          "Cassava bread",
+          "Beans",
+          "Mortar"
+        ],
+        "correctAnswerFr": "Haricots",
+        "optionsFr": [
+          "Poisson",
+          "Chikwangue",
+          "Haricots",
+          "Mortier"
+        ],
+        "explain": "\"Madesu\" = Beans.",
+        "explainFr": "« Madesu » = Haricots."
+      },
+      {
+        "id": "ln-k6a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kwanga\" mean?",
+        "questionFr": "Que veut dire « Kwanga » ?",
+        "correctAnswer": "Cassava bread",
+        "options": [
+          "Cassava leaves",
+          "Beans",
+          "Fish",
+          "Cassava bread"
+        ],
+        "correctAnswerFr": "Chikwangue",
+        "optionsFr": [
+          "Feuilles de manioc",
+          "Haricots",
+          "Poisson",
+          "Chikwangue"
+        ],
+        "explain": "\"Kwanga\" = fermented cassava dough wrapped and steamed in leaves.",
+        "explainFr": "« Kwanga » = pâte de manioc fermentée, cuite à la vapeur dans des feuilles."
+      },
+      {
+        "id": "ln-k6a3-q5",
+        "type": "multiple-choice",
+        "question": "Which sauce is made from palm nuts?",
+        "questionFr": "Quelle sauce est faite de noix de palme ?",
+        "correctAnswer": "Mwambe",
+        "options": [
+          "Mwambe",
+          "Madesu",
+          "Pondu",
+          "Kwanga"
+        ]
+      },
+      {
+        "id": "ln-k6a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mbisi\" mean?",
+        "questionFr": "Que veut dire « Mbisi » ?",
+        "correctAnswer": "Fish",
+        "options": [
+          "Cassava bread",
+          "Mortar",
+          "Beans",
+          "Fish"
+        ],
+        "correctAnswerFr": "Poisson",
+        "optionsFr": [
+          "Chikwangue",
+          "Mortier",
+          "Haricots",
+          "Poisson"
+        ],
+        "explain": "\"Mbisi\" = Fish.",
+        "explainFr": "« Mbisi » = Poisson."
+      },
+      {
+        "id": "ln-k6a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nsoso na mwambe\" mean?",
+        "questionFr": "Que veut dire « Nsoso na mwambe » ?",
+        "correctAnswer": "Chicken in palm-nut sauce",
+        "options": [
+          "Cassava bread",
+          "Chicken in palm-nut sauce",
+          "Cassava leaves",
+          "Beans"
+        ],
+        "correctAnswerFr": "Poulet à la moambe",
+        "optionsFr": [
+          "Chikwangue",
+          "Poulet à la moambe",
+          "Feuilles de manioc",
+          "Haricots"
+        ],
+        "explain": "\"Mwambe\" (moambe) = the palm-nut sauce: chicken moambe is the national dish.",
+        "explainFr": "« Mwambe » (moambe) = la sauce de noix de palme : le poulet moambe est le plat national."
+      },
+      {
+        "id": "ln-k6a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Eboko\" mean?",
+        "questionFr": "Que veut dire « Eboko » ?",
+        "correctAnswer": "Mortar",
+        "options": [
+          "Fish",
+          "Beans",
+          "Mortar",
+          "Cassava bread"
+        ],
+        "correctAnswerFr": "Mortier",
+        "optionsFr": [
+          "Poisson",
+          "Haricots",
+          "Mortier",
+          "Chikwangue"
+        ],
+        "explain": "\"Eboko\" = Mortar.",
+        "explainFr": "« Eboko » = Mortier."
+      },
+      {
+        "id": "ln-k6a3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Memela madesu.\"",
+        "questionFr": "Fais ce que demande Esengo : « Memela madesu. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Madesu\" = beans: bring the food.",
+        "explainFr": "« Madesu » = haricots : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela madesu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6a3-q10",
+        "type": "type-answer",
+        "question": "Type \"Beans\" in Lingala",
+        "questionFr": "Écris « Haricots » en lingala",
+        "correctAnswer": "Madesu",
+        "explain": "\"Madesu\" = Beans.",
+        "explainFr": "« Madesu » = Haricots."
+      },
+      {
+        "id": "ln-k6a3-q11",
+        "type": "type-answer",
+        "question": "Type \"Cassava leaves\" in Lingala",
+        "questionFr": "Écris « Feuilles de manioc » en lingala",
+        "correctAnswer": "Pondu",
+        "explain": "\"Pondu\" = cassava leaves, pounded in the mortar (eboko) and cooked with palm oil and fish.",
+        "explainFr": "« Pondu » = feuilles de manioc, pilées dans le mortier (eboko) et cuites avec huile de palme et poisson."
+      },
+      {
+        "id": "ln-k6a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken in palm-nut sauce\" in Lingala?",
+        "questionFr": "Comment dit-on « Poulet à la moambe » en lingala ?",
+        "correctAnswer": "Nsoso na mwambe",
+        "options": [
+          "Nsoso na mwambe",
+          "Eboko",
+          "Madesu",
+          "Mbisi"
+        ],
+        "explain": "\"Mwambe\" (moambe) = the palm-nut sauce: chicken moambe is the national dish.",
+        "explainFr": "« Mwambe » (moambe) = la sauce de noix de palme : le poulet moambe est le plat national."
+      },
+      {
+        "id": "ln-k6a3-q13",
+        "type": "multiple-choice",
+        "question": "A long cassava bread steamed in leaves. What is it?",
+        "questionFr": "Un long pain de manioc cuit dans des feuilles. Qu'est-ce que c'est ?",
+        "correctAnswer": "Kwanga",
+        "options": [
+          "Kwanga",
+          "Pondu",
+          "Fufu",
+          "Madesu"
+        ]
+      },
+      {
+        "id": "ln-k6a3-q14",
+        "type": "type-answer",
+        "question": "Type \"Cassava bread\" in Lingala",
+        "questionFr": "Écris « Chikwangue » en lingala",
+        "correctAnswer": "Kwanga",
+        "explain": "\"Kwanga\" = fermented cassava dough wrapped and steamed in leaves.",
+        "explainFr": "« Kwanga » = pâte de manioc fermentée, cuite à la vapeur dans des feuilles."
+      },
+      {
+        "id": "ln-k6a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mortar\" in Lingala?",
+        "questionFr": "Comment dit-on « Mortier » en lingala ?",
+        "correctAnswer": "Eboko",
+        "options": [
+          "Kwanga",
+          "Pondu",
+          "Eboko",
+          "Mbisi"
+        ],
+        "explain": "\"Eboko\" = Mortar.",
+        "explainFr": "« Eboko » = Mortier."
+      },
+      {
+        "id": "ln-k6a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fish\" in Lingala?",
+        "questionFr": "Comment dit-on « Poisson » en lingala ?",
+        "correctAnswer": "Mbisi",
+        "options": [
+          "Eboko",
+          "Mbisi",
+          "Pondu",
+          "Madesu"
+        ],
+        "explain": "\"Mbisi\" = Fish.",
+        "explainFr": "« Mbisi » = Poisson."
+      },
+      {
+        "id": "ln-k6a3-q17",
+        "type": "multiple-choice",
+        "question": "\"Mbisi\" is ...?",
+        "questionFr": "« Mbisi » est ... ?",
+        "correctAnswer": "Fish",
+        "options": [
+          "Fish",
+          "Beans",
+          "Chicken",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Du poisson",
+        "optionsFr": [
+          "Du poisson",
+          "Des haricots",
+          "Du poulet",
+          "Du piment"
+        ]
+      },
+      {
+        "id": "ln-k6a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cassava bread\" in Lingala?",
+        "questionFr": "Comment dit-on « Chikwangue » en lingala ?",
+        "correctAnswer": "Kwanga",
+        "options": [
+          "Madesu",
+          "Eboko",
+          "Kwanga",
+          "Mbisi"
+        ],
+        "explain": "\"Kwanga\" = fermented cassava dough wrapped and steamed in leaves.",
+        "explainFr": "« Kwanga » = pâte de manioc fermentée, cuite à la vapeur dans des feuilles."
+      },
+      {
+        "id": "ln-k6a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beans\" in Lingala?",
+        "questionFr": "Comment dit-on « Haricots » en lingala ?",
+        "correctAnswer": "Madesu",
+        "options": [
+          "Mbisi",
+          "Madesu",
+          "Eboko",
+          "Nsoso na mwambe"
+        ],
+        "explain": "\"Madesu\" = Beans.",
+        "explainFr": "« Madesu » = Haricots."
+      },
+      {
+        "id": "ln-k6a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cassava leaves\" in Lingala?",
+        "questionFr": "Comment dit-on « Feuilles de manioc » en lingala ?",
+        "correctAnswer": "Pondu",
+        "options": [
+          "Nsoso na mwambe",
+          "Kwanga",
+          "Pondu",
+          "Madesu"
+        ],
+        "explain": "\"Pondu\" = cassava leaves, pounded in the mortar (eboko) and cooked with palm oil and fish.",
+        "explainFr": "« Pondu » = feuilles de manioc, pilées dans le mortier (eboko) et cuites avec huile de palme et poisson."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6a-4",
+    "stageId": "lingala-stage-6",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ntongo, moi, mpokwa: meals",
+    "titleFr": "Ntongo, moi, mpokwa : les repas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6a4-q1",
+        "type": "multiple-choice",
+        "question": "Early morning, Esengo has bread and tea. Which meal is it?",
+        "questionFr": "Tôt le matin, Esengo prend du pain et du thé. Quel repas ?",
+        "correctAnswer": "Bilei ya ntongo",
+        "options": [
+          "Bilei ya ntongo",
+          "Bilei ya moi",
+          "Bilei ya mpokwa",
+          "Mbotama"
+        ]
+      },
+      {
+        "id": "ln-k6a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Bilei ya ntongo\" mean?",
+        "questionFr": "Que veut dire « Bilei ya ntongo » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Breakfast",
+          "Let's eat",
+          "Dinner",
+          "Come, let us eat"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Mangeons",
+          "Dîner",
+          "Viens manger avec nous"
+        ],
+        "explain": "\"Bilei ya ntongo\" = Breakfast.",
+        "explainFr": "« Bilei ya ntongo » = Petit-déjeuner."
+      },
+      {
+        "id": "ln-k6a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bilei ya moi\" mean?",
+        "questionFr": "Que veut dire « Bilei ya moi » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Breakfast",
+          "Let's eat",
+          "Lunch",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Mangeons",
+          "Déjeuner",
+          "Dîner"
+        ],
+        "explain": "\"Bilei ya moi\" = Lunch.",
+        "explainFr": "« Bilei ya moi » = Déjeuner."
+      },
+      {
+        "id": "ln-k6a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Bilei ya mpokwa\" mean?",
+        "questionFr": "Que veut dire « Bilei ya mpokwa » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Come, let us eat",
+          "Let's eat",
+          "Dinner",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Viens manger avec nous",
+          "Mangeons",
+          "Dîner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Bilei ya mpokwa\" = Dinner.",
+        "explainFr": "« Bilei ya mpokwa » = Dîner."
+      },
+      {
+        "id": "ln-k6a4-q5",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Bilei ya moi! Tozali bato mitano.\" Give the right number.",
+        "questionFr": "Esengo demande : « Bilei ya moi! Tozali bato mitano. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bilei ya moi! Tozali bato mitano.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ln-k6a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mampa na ti\" mean?",
+        "questionFr": "Que veut dire « Mampa na ti » ?",
+        "correctAnswer": "Bread and tea",
+        "options": [
+          "Bread and tea",
+          "Let's eat",
+          "Breakfast",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Pain et thé",
+        "optionsFr": [
+          "Pain et thé",
+          "Mangeons",
+          "Petit-déjeuner",
+          "Dîner"
+        ],
+        "explain": "\"Mampa na ti\" = bread and sweet tea: a Kinshasa breakfast.",
+        "explainFr": "« Mampa na ti » = pain et thé sucré : un petit-déjeuner à Kinshasa."
+      },
+      {
+        "id": "ln-k6a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tolia\" mean?",
+        "questionFr": "Que veut dire « Tolia » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Lunch",
+          "Let's eat",
+          "Bread and tea",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Déjeuner",
+          "Mangeons",
+          "Pain et thé",
+          "Dîner"
+        ],
+        "explain": "\"Tolia\" = Let's eat.",
+        "explainFr": "« Tolia » = Mangeons."
+      },
+      {
+        "id": "ln-k6a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yaka tolia\" mean?",
+        "questionFr": "Que veut dire « Yaka tolia » ?",
+        "correctAnswer": "Come, let us eat",
+        "options": [
+          "Bread and tea",
+          "Come, let us eat",
+          "Dinner",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Viens manger avec nous",
+        "optionsFr": [
+          "Pain et thé",
+          "Viens manger avec nous",
+          "Dîner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Yaka tolia\" = Come, let us eat.",
+        "explainFr": "« Yaka tolia » = Viens manger avec nous."
+      },
+      {
+        "id": "ln-k6a4-q9",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Congolese custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume congolaise : que dis-tu ?",
+        "correctAnswer": "Yaka tolia",
+        "options": [
+          "Yaka tolia",
+          "Kende na ndako",
+          "Natondi",
+          "Mobembo malamu"
+        ],
+        "explain": "You invite a passer-by to eat (\"yaka tolia\"); they often answer \"Matondi, natondi\".",
+        "explainFr": "On invite un passant (« yaka tolia ») ; il répond souvent « Matondi, natondi »."
+      },
+      {
+        "id": "ln-k6a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread and tea\" in Lingala?",
+        "questionFr": "Comment dit-on « Pain et thé » en lingala ?",
+        "correctAnswer": "Mampa na ti",
+        "options": [
+          "Tolia",
+          "Bilei ya mpokwa",
+          "Yaka tolia",
+          "Mampa na ti"
+        ],
+        "explain": "\"Mampa na ti\" = bread and sweet tea: a Kinshasa breakfast.",
+        "explainFr": "« Mampa na ti » = pain et thé sucré : un petit-déjeuner à Kinshasa."
+      },
+      {
+        "id": "ln-k6a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's eat\" in Lingala?",
+        "questionFr": "Comment dit-on « Mangeons » en lingala ?",
+        "correctAnswer": "Tolia",
+        "options": [
+          "Yaka tolia",
+          "Bilei ya mpokwa",
+          "Bilei ya ntongo",
+          "Tolia"
+        ],
+        "explain": "\"Tolia\" = Let's eat.",
+        "explainFr": "« Tolia » = Mangeons."
+      },
+      {
+        "id": "ln-k6a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come, let us eat\" in Lingala?",
+        "questionFr": "Comment dit-on « Viens manger avec nous » en lingala ?",
+        "correctAnswer": "Yaka tolia",
+        "options": [
+          "Bilei ya mpokwa",
+          "Yaka tolia",
+          "Bilei ya ntongo",
+          "Tolia"
+        ],
+        "explain": "\"Yaka tolia\" = Come, let us eat.",
+        "explainFr": "« Yaka tolia » = Viens manger avec nous."
+      },
+      {
+        "id": "ln-k6a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Bilei ya mpokwa ebeli. Yaka kolia!\"",
+        "questionFr": "Fais ce que demande Esengo : « Bilei ya mpokwa ebeli. Yaka kolia! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner is ready: take it and sit.",
+        "explainFr": "Le dîner est prêt : prends et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bilei ya mpokwa ebeli. Yaka kolia!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Lingala?",
+        "questionFr": "Comment dit-on « Dîner » en lingala ?",
+        "correctAnswer": "Bilei ya mpokwa",
+        "options": [
+          "Bilei ya ntongo",
+          "Bilei ya moi",
+          "Bilei ya mpokwa",
+          "Yaka tolia"
+        ],
+        "explain": "\"Bilei ya mpokwa\" = Dinner.",
+        "explainFr": "« Bilei ya mpokwa » = Dîner."
+      },
+      {
+        "id": "ln-k6a4-q15",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Lingala",
+        "questionFr": "Écris « Déjeuner » en lingala",
+        "correctAnswer": "Bilei ya moi",
+        "explain": "\"Bilei ya moi\" = Lunch.",
+        "explainFr": "« Bilei ya moi » = Déjeuner."
+      },
+      {
+        "id": "ln-k6a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Lingala?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en lingala ?",
+        "correctAnswer": "Bilei ya ntongo",
+        "options": [
+          "Mampa na ti",
+          "Tolia",
+          "Bilei ya ntongo",
+          "Yaka tolia"
+        ],
+        "explain": "\"Bilei ya ntongo\" = Breakfast.",
+        "explainFr": "« Bilei ya ntongo » = Petit-déjeuner."
+      },
+      {
+        "id": "ln-k6a4-q17",
+        "type": "type-answer",
+        "question": "Say \"let's eat\".",
+        "questionFr": "Dis « mangeons ».",
+        "correctAnswer": "Tolia"
+      },
+      {
+        "id": "ln-k6a4-q18",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Lingala",
+        "questionFr": "Écris « Petit-déjeuner » en lingala",
+        "correctAnswer": "Bilei ya ntongo",
+        "explain": "\"Bilei ya ntongo\" = Breakfast.",
+        "explainFr": "« Bilei ya ntongo » = Petit-déjeuner."
+      },
+      {
+        "id": "ln-k6a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Lingala?",
+        "questionFr": "Comment dit-on « Déjeuner » en lingala ?",
+        "correctAnswer": "Bilei ya moi",
+        "options": [
+          "Tolia",
+          "Bilei ya moi",
+          "Yaka tolia",
+          "Bilei ya ntongo"
+        ],
+        "explain": "\"Bilei ya moi\" = Lunch.",
+        "explainFr": "« Bilei ya moi » = Déjeuner."
+      },
+      {
+        "id": "ln-k6a4-q20",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Lingala",
+        "questionFr": "Écris « Dîner » en lingala",
+        "correctAnswer": "Bilei ya mpokwa",
+        "explain": "\"Bilei ya mpokwa\" = Dinner.",
+        "explainFr": "« Bilei ya mpokwa » = Dîner."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6a-5",
+    "stageId": "lingala-stage-6",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the kitchen chest",
+    "titleFr": "Révision : le coffre de la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Natondi\" mean?",
+        "questionFr": "Que veut dire « Natondi » ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am thirsty",
+          "To drink",
+          "I am full",
+          "I am tired"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai soif",
+          "Boire",
+          "J'ai assez mangé",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Natondi\" = I am filled up.",
+        "explainFr": "« Natondi » = je suis rempli."
+      },
+      {
+        "id": "ln-k6a5-q2",
+        "type": "type-answer",
+        "question": "Type \"I am full\" in Lingala",
+        "questionFr": "Écris « J'ai assez mangé » en lingala",
+        "correctAnswer": "Natondi",
+        "explain": "\"Natondi\" = I am filled up.",
+        "explainFr": "« Natondi » = je suis rempli."
+      },
+      {
+        "id": "ln-k6a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come, let us eat\" in Lingala?",
+        "questionFr": "Comment dit-on « Viens manger avec nous » en lingala ?",
+        "correctAnswer": "Yaka tolia",
+        "options": [
+          "Bilei ya mpokwa",
+          "Yaka tolia",
+          "Bilei ya ntongo",
+          "Tolia"
+        ],
+        "explain": "\"Yaka tolia\" = Come, let us eat.",
+        "explainFr": "« Yaka tolia » = Viens manger avec nous."
+      },
+      {
+        "id": "ln-k6a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kwanga\" mean?",
+        "questionFr": "Que veut dire « Kwanga » ?",
+        "correctAnswer": "Cassava bread",
+        "options": [
+          "Cassava leaves",
+          "Beans",
+          "Fish",
+          "Cassava bread"
+        ],
+        "correctAnswerFr": "Chikwangue",
+        "optionsFr": [
+          "Feuilles de manioc",
+          "Haricots",
+          "Poisson",
+          "Chikwangue"
+        ],
+        "explain": "\"Kwanga\" = fermented cassava dough wrapped and steamed in leaves.",
+        "explainFr": "« Kwanga » = pâte de manioc fermentée, cuite à la vapeur dans des feuilles."
+      },
+      {
+        "id": "ln-k6a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Likolo ya mesa\" mean?",
+        "questionFr": "Que veut dire « Likolo ya mesa » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "On the table",
+          "In the fire",
+          "Stir",
+          "Pot"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Sur la table",
+          "Dans le feu",
+          "Remue",
+          "Marmite"
+        ],
+        "explain": "\"Likolo ya mesa\" = On the table.",
+        "explainFr": "« Likolo ya mesa » = Sur la table."
+      },
+      {
+        "id": "ln-k6a5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Libumu na yo etondi? Lakisa ngai.\"",
+        "questionFr": "Fais ce que dit Esengo : « Libumu na yo etondi? Lakisa ngai. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Etondi\" = it is full: show your belly.",
+        "explainFr": "« Etondi » = il est plein : montre ton ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Libumu na yo etondi? Lakisa ngai.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Sopa\" mean?",
+        "questionFr": "Que veut dire « Sopa » ?",
+        "correctAnswer": "Pour",
+        "options": [
+          "Stir",
+          "On the table",
+          "Pour",
+          "To cook"
+        ],
+        "correctAnswerFr": "Verse",
+        "optionsFr": [
+          "Remue",
+          "Sur la table",
+          "Verse",
+          "Cuisiner"
+        ],
+        "explain": "\"Sopa\" = Pour.",
+        "explainFr": "« Sopa » = Verse."
+      },
+      {
+        "id": "ln-k6a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread and tea\" in Lingala?",
+        "questionFr": "Comment dit-on « Pain et thé » en lingala ?",
+        "correctAnswer": "Mampa na ti",
+        "options": [
+          "Tolia",
+          "Bilei ya mpokwa",
+          "Yaka tolia",
+          "Mampa na ti"
+        ],
+        "explain": "\"Mampa na ti\" = bread and sweet tea: a Kinshasa breakfast.",
+        "explainFr": "« Mampa na ti » = pain et thé sucré : un petit-déjeuner à Kinshasa."
+      },
+      {
+        "id": "ln-k6a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kolamba\" mean?",
+        "questionFr": "Que veut dire « Kolamba » ?",
+        "correctAnswer": "To cook",
+        "options": [
+          "To cook",
+          "Pour",
+          "Pot",
+          "Stir"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Cuisiner",
+          "Verse",
+          "Marmite",
+          "Remue"
+        ],
+        "explain": "\"Kolamba\" = To cook.",
+        "explainFr": "« Kolamba » = Cuisiner."
+      },
+      {
+        "id": "ln-k6a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai faim » en lingala ?",
+        "correctAnswer": "Nazali na nzala",
+        "options": [
+          "Kolia",
+          "Nazali na nzala",
+          "Komela",
+          "Natondi"
+        ],
+        "explain": "\"Nazali na nzala\" = I am hungry.",
+        "explainFr": "« Nazali na nzala » = J'ai faim."
+      },
+      {
+        "id": "ln-k6a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fish\" in Lingala?",
+        "questionFr": "Comment dit-on « Poisson » en lingala ?",
+        "correctAnswer": "Mbisi",
+        "options": [
+          "Eboko",
+          "Mbisi",
+          "Pondu",
+          "Madesu"
+        ],
+        "explain": "\"Mbisi\" = Fish.",
+        "explainFr": "« Mbisi » = Poisson."
+      },
+      {
+        "id": "ln-k6a5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Bilei ya mpokwa ebeli. Yaka kolia!\"",
+        "questionFr": "Fais ce que demande Esengo : « Bilei ya mpokwa ebeli. Yaka kolia! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner is ready: take it and sit.",
+        "explainFr": "Le dîner est prêt : prends et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bilei ya mpokwa ebeli. Yaka kolia!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6a5-q13",
+        "type": "multiple-choice",
+        "question": "Mama offers more fufu. You are full. What do you say?",
+        "questionFr": "Maman propose encore du foufou. Tu as assez mangé. Que dis-tu ?",
+        "correctAnswer": "Te, natondi, matondi",
+        "options": [
+          "Te, natondi, matondi",
+          "Iyo, nazali na nzala",
+          "Nazali na posa ya mai",
+          "Nalembi"
+        ]
+      },
+      {
+        "id": "ln-k6a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ningisa\" mean?",
+        "questionFr": "Que veut dire « Ningisa » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "Pot",
+          "On the table",
+          "In the fire",
+          "Stir"
+        ],
+        "correctAnswerFr": "Remue",
+        "optionsFr": [
+          "Marmite",
+          "Sur la table",
+          "Dans le feu",
+          "Remue"
+        ],
+        "explain": "\"Ningisa\" = Stir.",
+        "explainFr": "« Ningisa » = Remue."
+      },
+      {
+        "id": "ln-k6a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Eboko\" mean?",
+        "questionFr": "Que veut dire « Eboko » ?",
+        "correctAnswer": "Mortar",
+        "options": [
+          "Fish",
+          "Beans",
+          "Mortar",
+          "Cassava bread"
+        ],
+        "correctAnswerFr": "Mortier",
+        "optionsFr": [
+          "Poisson",
+          "Haricots",
+          "Mortier",
+          "Chikwangue"
+        ],
+        "explain": "\"Eboko\" = Mortar.",
+        "explainFr": "« Eboko » = Mortier."
+      },
+      {
+        "id": "ln-k6a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Bilei ya mpokwa\" mean?",
+        "questionFr": "Que veut dire « Bilei ya mpokwa » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Come, let us eat",
+          "Let's eat",
+          "Dinner",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Viens manger avec nous",
+          "Mangeons",
+          "Dîner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Bilei ya mpokwa\" = Dinner.",
+        "explainFr": "« Bilei ya mpokwa » = Dîner."
+      },
+      {
+        "id": "ln-k6a5-q17",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Tozali bato misato. Memela sani misato.\" Give the right number.",
+        "questionFr": "Esengo demande : « Tozali bato misato. Memela sani misato. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three people, three plates.",
+        "explainFr": "Trois personnes, trois assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tozali bato misato. Memela sani misato.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ln-k6a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's eat\" in Lingala?",
+        "questionFr": "Comment dit-on « Mangeons » en lingala ?",
+        "correctAnswer": "Tolia",
+        "options": [
+          "Yaka tolia",
+          "Bilei ya mpokwa",
+          "Bilei ya ntongo",
+          "Tolia"
+        ],
+        "explain": "\"Tolia\" = Let's eat.",
+        "explainFr": "« Tolia » = Mangeons."
+      },
+      {
+        "id": "ln-k6a5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Memela madesu.\"",
+        "questionFr": "Fais ce que demande Esengo : « Memela madesu. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Madesu\" = beans: bring the food.",
+        "explainFr": "« Madesu » = haricots : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela madesu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beans\" in Lingala?",
+        "questionFr": "Comment dit-on « Haricots » en lingala ?",
+        "correctAnswer": "Madesu",
+        "options": [
+          "Mbisi",
+          "Madesu",
+          "Eboko",
+          "Nsoso na mwambe"
+        ],
+        "explain": "\"Madesu\" = Beans.",
+        "explainFr": "« Madesu » = Haricots."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6a-6",
+    "stageId": "lingala-stage-6",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Sunday family dinner",
+    "titleFr": "Le dîner du dimanche",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6a6-q1",
+        "type": "multiple-choice",
+        "question": "Sunday: the whole family comes. Mama: \"Lelo tokolamba fufu na pondu!\" What will you cook?",
+        "questionFr": "Dimanche : toute la famille vient. Maman : « Lelo tokolamba fufu na pondu ! » Que cuisinez-vous ?",
+        "correctAnswer": "Fufu and cassava leaves",
+        "options": [
+          "Fufu and cassava leaves",
+          "Bread and tea",
+          "Beans only",
+          "Rice"
+        ],
+        "correctAnswerFr": "Foufou et pondu",
+        "optionsFr": [
+          "Foufou et pondu",
+          "Pain et thé",
+          "Seulement des haricots",
+          "Du riz"
+        ]
+      },
+      {
+        "id": "ln-k6a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na nzala\" mean?",
+        "questionFr": "Que veut dire « Nazali na nzala » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "To eat",
+          "I am tired",
+          "To drink",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Manger",
+          "Je suis fatigué",
+          "Boire",
+          "J'ai faim"
+        ],
+        "explain": "\"Nazali na nzala\" = I am hungry.",
+        "explainFr": "« Nazali na nzala » = J'ai faim."
+      },
+      {
+        "id": "ln-k6a6-q3",
+        "type": "multiple-choice",
+        "question": "Mama offers more fufu. You are full. What do you say?",
+        "questionFr": "Maman propose encore du foufou. Tu as assez mangé. Que dis-tu ?",
+        "correctAnswer": "Te, natondi, matondi",
+        "options": [
+          "Te, natondi, matondi",
+          "Iyo, nazali na nzala",
+          "Nazali na posa ya mai",
+          "Nalembi"
+        ]
+      },
+      {
+        "id": "ln-k6a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia nkoni na moto.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia nkoni na moto. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood on the fire.",
+        "explainFr": "Du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tia nkoni na moto.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6a6-q5",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Congolese custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume congolaise : que dis-tu ?",
+        "correctAnswer": "Yaka tolia",
+        "options": [
+          "Yaka tolia",
+          "Kende na ndako",
+          "Natondi",
+          "Mobembo malamu"
+        ],
+        "explain": "You invite a passer-by to eat (\"yaka tolia\"); they often answer \"Matondi, natondi\".",
+        "explainFr": "On invite un passant (« yaka tolia ») ; il répond souvent « Matondi, natondi »."
+      },
+      {
+        "id": "ln-k6a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Na moto\" mean?",
+        "questionFr": "Que veut dire « Na moto » ?",
+        "correctAnswer": "In the fire",
+        "options": [
+          "Pot",
+          "Pour",
+          "In the fire",
+          "Stir"
+        ],
+        "correctAnswerFr": "Dans le feu",
+        "optionsFr": [
+          "Marmite",
+          "Verse",
+          "Dans le feu",
+          "Remue"
+        ],
+        "explain": "\"Moto\" = fire, \"na\" = in, on.",
+        "explainFr": "« Moto » = feu, « na » = dans, sur."
+      },
+      {
+        "id": "ln-k6a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia pilipili na kati ya sosi.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia pilipili na kati ya sosi. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "Pepper into the sauce.",
+        "explainFr": "Le piment dans la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tia pilipili na kati ya sosi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6a6-q8",
+        "type": "type-answer",
+        "question": "Type \"Beans\" in Lingala",
+        "questionFr": "Écris « Haricots » en lingala",
+        "correctAnswer": "Madesu",
+        "explain": "\"Madesu\" = Beans.",
+        "explainFr": "« Madesu » = Haricots."
+      },
+      {
+        "id": "ln-k6a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai faim » en lingala ?",
+        "correctAnswer": "Nazali na nzala",
+        "options": [
+          "Kolia",
+          "Nazali na nzala",
+          "Komela",
+          "Natondi"
+        ],
+        "explain": "\"Nazali na nzala\" = I am hungry.",
+        "explainFr": "« Nazali na nzala » = J'ai faim."
+      },
+      {
+        "id": "ln-k6a6-q10",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Tozali bato motoba. Memela sani motoba.\" Give the right number.",
+        "questionFr": "Esengo demande : « Tozali bato motoba. Memela sani motoba. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tozali bato motoba. Memela sani motoba.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ln-k6a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Bilei ya moi\" mean?",
+        "questionFr": "Que veut dire « Bilei ya moi » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Breakfast",
+          "Let's eat",
+          "Lunch",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Mangeons",
+          "Déjeuner",
+          "Dîner"
+        ],
+        "explain": "\"Bilei ya moi\" = Lunch.",
+        "explainFr": "« Bilei ya moi » = Déjeuner."
+      },
+      {
+        "id": "ln-k6a6-q12",
+        "type": "multiple-choice",
+        "question": "\"Mbisi\" is ...?",
+        "questionFr": "« Mbisi » est ... ?",
+        "correctAnswer": "Fish",
+        "options": [
+          "Fish",
+          "Beans",
+          "Chicken",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Du poisson",
+        "optionsFr": [
+          "Du poisson",
+          "Des haricots",
+          "Du poulet",
+          "Du piment"
+        ]
+      },
+      {
+        "id": "ln-k6a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Bilei ebeli. Memela yango.\"",
+        "questionFr": "Fais ce que demande Esengo : « Bilei ebeli. Memela yango. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the food.",
+        "explainFr": "Apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bilei ebeli. Memela yango.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"To drink\" in Lingala?",
+        "questionFr": "Comment dit-on « Boire » en lingala ?",
+        "correctAnswer": "Komela",
+        "options": [
+          "Komela",
+          "Nazali na nzala",
+          "Natondi",
+          "Nazali na posa ya mai"
+        ],
+        "explain": "\"Komela\" = To drink.",
+        "explainFr": "« Komela » = Boire."
+      },
+      {
+        "id": "ln-k6a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"In the fire\" in Lingala?",
+        "questionFr": "Comment dit-on « Dans le feu » en lingala ?",
+        "correctAnswer": "Na moto",
+        "options": [
+          "Ningisa",
+          "Kolamba",
+          "Likolo ya mesa",
+          "Na moto"
+        ],
+        "explain": "\"Moto\" = fire, \"na\" = in, on.",
+        "explainFr": "« Moto » = feu, « na » = dans, sur."
+      },
+      {
+        "id": "ln-k6a6-q16",
+        "type": "multiple-choice",
+        "question": "After the meal Koko says \"Natondi!\" What does it mean?",
+        "questionFr": "Après le repas Koko dit « Natondi ! » Que veut-il dire ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am full",
+          "I am hungry",
+          "I am tired",
+          "I am sick"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "J'ai faim",
+          "Je suis fatigué",
+          "Je suis malade"
+        ]
+      },
+      {
+        "id": "ln-k6a6-q17",
+        "type": "type-answer",
+        "question": "Say \"let's eat\".",
+        "questionFr": "Dis « mangeons ».",
+        "correctAnswer": "Tolia"
+      },
+      {
+        "id": "ln-k6a6-q18",
+        "type": "multiple-choice",
+        "question": "Early morning, Esengo has bread and tea. Which meal is it?",
+        "questionFr": "Tôt le matin, Esengo prend du pain et du thé. Quel repas ?",
+        "correctAnswer": "Bilei ya ntongo",
+        "options": [
+          "Bilei ya ntongo",
+          "Bilei ya moi",
+          "Bilei ya mpokwa",
+          "Mbotama"
+        ]
+      },
+      {
+        "id": "ln-k6a6-q19",
+        "type": "type-answer",
+        "question": "Type \"I am full\" in Lingala",
+        "questionFr": "Écris « J'ai assez mangé » en lingala",
+        "correctAnswer": "Natondi",
+        "explain": "\"Natondi\" = I am filled up.",
+        "explainFr": "« Natondi » = je suis rempli."
+      },
+      {
+        "id": "ln-k6a6-q20",
+        "type": "multiple-choice",
+        "question": "Which sauce is made from palm nuts?",
+        "questionFr": "Quelle sauce est faite de noix de palme ?",
+        "correctAnswer": "Mwambe",
+        "options": [
+          "Mwambe",
+          "Madesu",
+          "Pondu",
+          "Kwanga"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ln-k6a-7",
+    "stageId": "lingala-stage-6",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Mama's cooking test",
+    "titleFr": "L'épreuve de cuisine de Maman",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Komeka! Sopa mungwa na kati ya sosi.\"",
+        "questionFr": "Fais ce que dit Esengo : « Komeka! Sopa mungwa na kati ya sosi. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the soup",
+          "Put the salt on the table",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans la soupe",
+          "Mets le sel sur la table",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Mama's test (komeka = to try): salt into the sauce.",
+        "explainFr": "L'épreuve de Maman (komeka = essayer) : le sel dans la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Komeka! Sopa mungwa na kati ya sosi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Bilei ya moi\" mean?",
+        "questionFr": "Que veut dire « Bilei ya moi » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Breakfast",
+          "Let's eat",
+          "Lunch",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Petit-déjeuner",
+          "Mangeons",
+          "Déjeuner",
+          "Dîner"
+        ],
+        "explain": "\"Bilei ya moi\" = Lunch.",
+        "explainFr": "« Bilei ya moi » = Déjeuner."
+      },
+      {
+        "id": "ln-k6a7-m2",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia nkoni na moto.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia nkoni na moto. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood on the fire.",
+        "explainFr": "Du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tia nkoni na moto.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cassava bread\" in Lingala?",
+        "questionFr": "Comment dit-on « Chikwangue » en lingala ?",
+        "correctAnswer": "Kwanga",
+        "options": [
+          "Madesu",
+          "Eboko",
+          "Kwanga",
+          "Mbisi"
+        ],
+        "explain": "\"Kwanga\" = fermented cassava dough wrapped and steamed in leaves.",
+        "explainFr": "« Kwanga » = pâte de manioc fermentée, cuite à la vapeur dans des feuilles."
+      },
+      {
+        "id": "ln-k6a7-m4",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia pilipili na kati ya sosi.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia pilipili na kati ya sosi. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "Pepper into the sauce.",
+        "explainFr": "Le piment dans la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tia pilipili na kati ya sosi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na nzala\" mean?",
+        "questionFr": "Que veut dire « Nazali na nzala » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "To eat",
+          "I am tired",
+          "To drink",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Manger",
+          "Je suis fatigué",
+          "Boire",
+          "J'ai faim"
+        ],
+        "explain": "\"Nazali na nzala\" = I am hungry.",
+        "explainFr": "« Nazali na nzala » = J'ai faim."
+      },
+      {
+        "id": "ln-k6a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Kolamba\" mean?",
+        "questionFr": "Que veut dire « Kolamba » ?",
+        "correctAnswer": "To cook",
+        "options": [
+          "To cook",
+          "Pour",
+          "Pot",
+          "Stir"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Cuisiner",
+          "Verse",
+          "Marmite",
+          "Remue"
+        ],
+        "explain": "\"Kolamba\" = To cook.",
+        "explainFr": "« Kolamba » = Cuisiner."
+      },
+      {
+        "id": "ln-k6a7-m7",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Lingala",
+        "questionFr": "Écris « Déjeuner » en lingala",
+        "correctAnswer": "Bilei ya moi",
+        "explain": "\"Bilei ya moi\" = Lunch.",
+        "explainFr": "« Bilei ya moi » = Déjeuner."
+      },
+      {
+        "id": "ln-k6a7-m8",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Lingala",
+        "questionFr": "Écris « Dîner » en lingala",
+        "correctAnswer": "Bilei ya mpokwa",
+        "explain": "\"Bilei ya mpokwa\" = Dinner.",
+        "explainFr": "« Bilei ya mpokwa » = Dîner."
+      },
+      {
+        "id": "ln-k6a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"To cook\" in Lingala?",
+        "questionFr": "Comment dit-on « Cuisiner » en lingala ?",
+        "correctAnswer": "Kolamba",
+        "options": [
+          "Na moto",
+          "Ningisa",
+          "Likolo ya mesa",
+          "Kolamba"
+        ],
+        "explain": "\"Kolamba\" = To cook.",
+        "explainFr": "« Kolamba » = Cuisiner."
+      },
+      {
+        "id": "ln-k6a7-m10",
+        "type": "multiple-choice",
+        "question": "Which sauce is made from palm nuts?",
+        "questionFr": "Quelle sauce est faite de noix de palme ?",
+        "correctAnswer": "Mwambe",
+        "options": [
+          "Mwambe",
+          "Madesu",
+          "Pondu",
+          "Kwanga"
+        ]
+      },
+      {
+        "id": "ln-k6a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Eboko\" mean?",
+        "questionFr": "Que veut dire « Eboko » ?",
+        "correctAnswer": "Mortar",
+        "options": [
+          "Fish",
+          "Beans",
+          "Mortar",
+          "Cassava bread"
+        ],
+        "correctAnswerFr": "Mortier",
+        "optionsFr": [
+          "Poisson",
+          "Haricots",
+          "Mortier",
+          "Chikwangue"
+        ],
+        "explain": "\"Eboko\" = Mortar.",
+        "explainFr": "« Eboko » = Mortier."
+      },
+      {
+        "id": "ln-k6a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Na moto\" mean?",
+        "questionFr": "Que veut dire « Na moto » ?",
+        "correctAnswer": "In the fire",
+        "options": [
+          "Pot",
+          "Pour",
+          "In the fire",
+          "Stir"
+        ],
+        "correctAnswerFr": "Dans le feu",
+        "optionsFr": [
+          "Marmite",
+          "Verse",
+          "Dans le feu",
+          "Remue"
+        ],
+        "explain": "\"Moto\" = fire, \"na\" = in, on.",
+        "explainFr": "« Moto » = feu, « na » = dans, sur."
+      },
+      {
+        "id": "ln-k6a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Lingala?",
+        "questionFr": "Comment dit-on « Remue » en lingala ?",
+        "correctAnswer": "Ningisa",
+        "options": [
+          "Likolo ya mesa",
+          "Ningisa",
+          "Na moto",
+          "Sopa"
+        ],
+        "explain": "\"Ningisa\" = Stir.",
+        "explainFr": "« Ningisa » = Remue."
+      },
+      {
+        "id": "ln-k6a7-m14",
+        "type": "multiple-choice",
+        "question": "A long cassava bread steamed in leaves. What is it?",
+        "questionFr": "Un long pain de manioc cuit dans des feuilles. Qu'est-ce que c'est ?",
+        "correctAnswer": "Kwanga",
+        "options": [
+          "Kwanga",
+          "Pondu",
+          "Fufu",
+          "Madesu"
+        ]
+      },
+      {
+        "id": "ln-k6a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Natondi\" mean?",
+        "questionFr": "Que veut dire « Natondi » ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am thirsty",
+          "To drink",
+          "I am full",
+          "I am tired"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai soif",
+          "Boire",
+          "J'ai assez mangé",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Natondi\" = I am filled up.",
+        "explainFr": "« Natondi » = je suis rempli."
+      },
+      {
+        "id": "ln-k6a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Kolia\" mean?",
+        "questionFr": "Que veut dire « Kolia » ?",
+        "correctAnswer": "To eat",
+        "options": [
+          "I am hungry",
+          "To eat",
+          "I am thirsty",
+          "I am tired"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "J'ai faim",
+          "Manger",
+          "J'ai soif",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Kolia\" = To eat.",
+        "explainFr": "« Kolia » = Manger."
+      },
+      {
+        "id": "ln-k6a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Yaka tolia\" mean?",
+        "questionFr": "Que veut dire « Yaka tolia » ?",
+        "correctAnswer": "Come, let us eat",
+        "options": [
+          "Bread and tea",
+          "Come, let us eat",
+          "Dinner",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Viens manger avec nous",
+        "optionsFr": [
+          "Pain et thé",
+          "Viens manger avec nous",
+          "Dîner",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Yaka tolia\" = Come, let us eat.",
+        "explainFr": "« Yaka tolia » = Viens manger avec nous."
+      },
+      {
+        "id": "ln-k6a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai faim » en lingala ?",
+        "correctAnswer": "Nazali na nzala",
+        "options": [
+          "Kolia",
+          "Nazali na nzala",
+          "Komela",
+          "Natondi"
+        ],
+        "explain": "\"Nazali na nzala\" = I am hungry.",
+        "explainFr": "« Nazali na nzala » = J'ai faim."
+      },
+      {
+        "id": "ln-k6a7-q20",
+        "type": "multiple-choice",
+        "question": "Mama tastes: \"Ozali molambi!\" What are you?",
+        "questionFr": "Maman goûte : « Ozali molambi ! » Que es-tu ?",
+        "correctAnswer": "A cook",
+        "options": [
+          "A cook",
+          "A trader",
+          "A drummer",
+          "A guest"
+        ],
+        "correctAnswerFr": "Un cuisinier",
+        "optionsFr": [
+          "Un cuisinier",
+          "Un commerçant",
+          "Un tambourineur",
+          "Un invité"
+        ],
+        "explain": "\"Molambi\" = a cook: your title for this stage!",
+        "explainFr": "« Molambi » = un cuisinier : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Osali malamu! Ozali molambi!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k6b-1",
+    "stageId": "lingala-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Lamuka! Ntongo etani: waking up",
+    "titleFr": "Lamuka ! Ntongo etani : le réveil",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6b1-q1",
+        "type": "multiple-choice",
+        "question": "Mama knocks: \"Esengo, lamuka! Ntongo etani!\" What does she want?",
+        "questionFr": "Maman frappe : « Esengo, lamuka ! Ntongo etani ! » Que veut-elle ?",
+        "correctAnswer": "Esengo to wake up",
+        "options": [
+          "Esengo to wake up",
+          "Esengo to sleep",
+          "Esengo to cook",
+          "Esengo to leave"
+        ],
+        "correctAnswerFr": "Qu'Esengo se réveille",
+        "optionsFr": [
+          "Qu'Esengo se réveille",
+          "Qu'Esengo dorme",
+          "Qu'Esengo cuisine",
+          "Qu'Esengo parte"
+        ]
+      },
+      {
+        "id": "ln-k6b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Lamuka\" mean?",
+        "questionFr": "Que veut dire « Lamuka » ?",
+        "correctAnswer": "Wake up",
+        "options": [
+          "It is morning (day has broken)",
+          "Wake up",
+          "Open the door",
+          "Lamp, light"
+        ],
+        "correctAnswerFr": "Réveille-toi",
+        "optionsFr": [
+          "Le jour est levé",
+          "Réveille-toi",
+          "Ouvre la porte",
+          "Lampe, lumière"
+        ],
+        "explain": "\"Lamuka\" = Wake up.",
+        "explainFr": "« Lamuka » = Réveille-toi."
+      },
+      {
+        "id": "ln-k6b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ntongo etani\" mean?",
+        "questionFr": "Que veut dire « Ntongo etani » ?",
+        "correctAnswer": "It is morning (day has broken)",
+        "options": [
+          "It is morning (day has broken)",
+          "Wake up",
+          "Door",
+          "Turn off the light"
+        ],
+        "correctAnswerFr": "Le jour est levé",
+        "optionsFr": [
+          "Le jour est levé",
+          "Réveille-toi",
+          "Porte",
+          "Éteins la lumière"
+        ],
+        "explain": "\"Ntongo etani\" = It is morning (day has broken).",
+        "explainFr": "« Ntongo etani » = Le jour est levé."
+      },
+      {
+        "id": "ln-k6b1-q4",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "It is morning: put out the lamp.",
+        "explainFr": "Le jour s'est levé : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ntongo etani. Boma mwinda."
+        }
+      },
+      {
+        "id": "ln-k6b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mwinda\" mean?",
+        "questionFr": "Que veut dire « Mwinda » ?",
+        "correctAnswer": "Lamp, light",
+        "options": [
+          "Wake up",
+          "Lamp, light",
+          "It is morning (day has broken)",
+          "Door"
+        ],
+        "correctAnswerFr": "Lampe, lumière",
+        "optionsFr": [
+          "Réveille-toi",
+          "Lampe, lumière",
+          "Le jour est levé",
+          "Porte"
+        ],
+        "explain": "\"Mwinda\" = Lamp, light.",
+        "explainFr": "« Mwinda » = Lampe, lumière."
+      },
+      {
+        "id": "ln-k6b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Boma mwinda\" mean?",
+        "questionFr": "Que veut dire « Boma mwinda » ?",
+        "correctAnswer": "Turn off the light",
+        "options": [
+          "It is morning (day has broken)",
+          "Open the door",
+          "Door",
+          "Turn off the light"
+        ],
+        "correctAnswerFr": "Éteins la lumière",
+        "optionsFr": [
+          "Le jour est levé",
+          "Ouvre la porte",
+          "Porte",
+          "Éteins la lumière"
+        ],
+        "explain": "\"Boma mwinda\" = Turn off the light.",
+        "explainFr": "« Boma mwinda » = Éteins la lumière."
+      },
+      {
+        "id": "ln-k6b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Fungola ekuke\" mean?",
+        "questionFr": "Que veut dire « Fungola ekuke » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Lamp, light",
+          "It is morning (day has broken)",
+          "Door",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Lampe, lumière",
+          "Le jour est levé",
+          "Porte",
+          "Ouvre la porte"
+        ],
+        "explain": "\"Fungola ekuke\" = Open the door.",
+        "explainFr": "« Fungola ekuke » = Ouvre la porte."
+      },
+      {
+        "id": "ln-k6b1-q8",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door for the morning air.",
+        "explainFr": "Ouvre la porte pour l'air du matin.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Fungola ekuke, palado."
+        }
+      },
+      {
+        "id": "ln-k6b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ekuke\" mean?",
+        "questionFr": "Que veut dire « Ekuke » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Door",
+          "Wake up",
+          "Lamp, light",
+          "It is morning (day has broken)"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Porte",
+          "Réveille-toi",
+          "Lampe, lumière",
+          "Le jour est levé"
+        ],
+        "explain": "\"Ekuke\" = Door.",
+        "explainFr": "« Ekuke » = Porte."
+      },
+      {
+        "id": "ln-k6b1-q10",
+        "type": "type-answer",
+        "question": "Type \"It is morning (day has broken)\" in Lingala",
+        "questionFr": "Écris « Le jour est levé » en lingala",
+        "correctAnswer": "Ntongo etani",
+        "explain": "\"Ntongo etani\" = It is morning (day has broken).",
+        "explainFr": "« Ntongo etani » = Le jour est levé."
+      },
+      {
+        "id": "ln-k6b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is morning (day has broken)\" in Lingala?",
+        "questionFr": "Comment dit-on « Le jour est levé » en lingala ?",
+        "correctAnswer": "Ntongo etani",
+        "options": [
+          "Fungola ekuke",
+          "Boma mwinda",
+          "Ntongo etani",
+          "Lamuka"
+        ],
+        "explain": "\"Ntongo etani\" = It is morning (day has broken).",
+        "explainFr": "« Ntongo etani » = Le jour est levé."
+      },
+      {
+        "id": "ln-k6b1-q12",
+        "type": "multiple-choice",
+        "question": "Esengo answers Mama in the morning. Which greeting?",
+        "questionFr": "Esengo répond à Maman le matin. Quelle salutation ?",
+        "correctAnswer": "Mbote, Mama. Olamuki malamu?",
+        "options": [
+          "Mbote, Mama. Olamuki malamu?",
+          "Butu malamu, Mama",
+          "Mpokwa malamu, Mama",
+          "Mobembo malamu, Mama"
+        ]
+      },
+      {
+        "id": "ln-k6b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lamp, light\" in Lingala?",
+        "questionFr": "Comment dit-on « Lampe, lumière » en lingala ?",
+        "correctAnswer": "Mwinda",
+        "options": [
+          "Mwinda",
+          "Lamuka",
+          "Ntongo etani",
+          "Fungola ekuke"
+        ],
+        "explain": "\"Mwinda\" = Lamp, light.",
+        "explainFr": "« Mwinda » = Lampe, lumière."
+      },
+      {
+        "id": "ln-k6b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn off the light\" in Lingala?",
+        "questionFr": "Comment dit-on « Éteins la lumière » en lingala ?",
+        "correctAnswer": "Boma mwinda",
+        "options": [
+          "Fungola ekuke",
+          "Lamuka",
+          "Boma mwinda",
+          "Ntongo etani"
+        ],
+        "explain": "\"Boma mwinda\" = Turn off the light.",
+        "explainFr": "« Boma mwinda » = Éteins la lumière."
+      },
+      {
+        "id": "ln-k6b1-q15",
+        "type": "type-answer",
+        "question": "Type \"Lamp, light\" in Lingala",
+        "questionFr": "Écris « Lampe, lumière » en lingala",
+        "correctAnswer": "Mwinda",
+        "explain": "\"Mwinda\" = Lamp, light.",
+        "explainFr": "« Mwinda » = Lampe, lumière."
+      },
+      {
+        "id": "ln-k6b1-q16",
+        "type": "type-answer",
+        "question": "Say \"wake up\".",
+        "questionFr": "Dis « réveille-toi ».",
+        "correctAnswer": "Lamuka"
+      },
+      {
+        "id": "ln-k6b1-q17",
+        "type": "type-answer",
+        "question": "Type \"Wake up\" in Lingala",
+        "questionFr": "Écris « Réveille-toi » en lingala",
+        "correctAnswer": "Lamuka",
+        "explain": "\"Lamuka\" = Wake up.",
+        "explainFr": "« Lamuka » = Réveille-toi."
+      },
+      {
+        "id": "ln-k6b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Open the door\" in Lingala?",
+        "questionFr": "Comment dit-on « Ouvre la porte » en lingala ?",
+        "correctAnswer": "Fungola ekuke",
+        "options": [
+          "Fungola ekuke",
+          "Ntongo etani",
+          "Mwinda",
+          "Ekuke"
+        ],
+        "explain": "\"Fungola ekuke\" = Open the door.",
+        "explainFr": "« Fungola ekuke » = Ouvre la porte."
+      },
+      {
+        "id": "ln-k6b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Lingala?",
+        "questionFr": "Comment dit-on « Porte » en lingala ?",
+        "correctAnswer": "Ekuke",
+        "options": [
+          "Fungola ekuke",
+          "Ekuke",
+          "Lamuka",
+          "Boma mwinda"
+        ],
+        "explain": "\"Ekuke\" = Door.",
+        "explainFr": "« Ekuke » = Porte."
+      },
+      {
+        "id": "ln-k6b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Lingala?",
+        "questionFr": "Comment dit-on « Réveille-toi » en lingala ?",
+        "correctAnswer": "Lamuka",
+        "options": [
+          "Lamuka",
+          "Ekuke",
+          "Boma mwinda",
+          "Fungola ekuke"
+        ],
+        "explain": "\"Lamuka\" = Wake up.",
+        "explainFr": "« Lamuka » = Réveille-toi."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6b-2",
+    "stageId": "lingala-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kosukola, kokomba: morning chores",
+    "titleFr": "Kosukola, kokomba : les corvées du matin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6b2-q1",
+        "type": "multiple-choice",
+        "question": "First thing in the morning, Kiese sweeps the yard. What is he doing?",
+        "questionFr": "Tôt le matin, Kiese balaie la cour. Que fait-il ?",
+        "correctAnswer": "Azali kokomba",
+        "options": [
+          "Azali kokomba",
+          "Azali kosukola",
+          "Azali kolia",
+          "Azali kolala"
+        ],
+        "explain": "\"Azali kokomba\" = he is sweeping. Children sweep the lopango before school.",
+        "explainFr": "« Azali kokomba » = il balaie. Les enfants balaient la parcelle avant l'école."
+      },
+      {
+        "id": "ln-k6b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kosukola\" mean?",
+        "questionFr": "Que veut dire « Kosukola » ?",
+        "correctAnswer": "To wash, bathe",
+        "options": [
+          "To wash, bathe",
+          "Brush your teeth",
+          "Work, chore",
+          "Put on, wear"
+        ],
+        "correctAnswerFr": "Se laver",
+        "optionsFr": [
+          "Se laver",
+          "Brosse-toi les dents",
+          "Travail, corvée",
+          "Mets (un vêtement)"
+        ],
+        "explain": "\"Kosukola\" = To wash, bathe.",
+        "explainFr": "« Kosukola » = Se laver."
+      },
+      {
+        "id": "ln-k6b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sukola mino\" mean?",
+        "questionFr": "Que veut dire « Sukola mino » ?",
+        "correctAnswer": "Brush your teeth",
+        "options": [
+          "Brush your teeth",
+          "To sweep",
+          "To wash, bathe",
+          "To fetch water"
+        ],
+        "correctAnswerFr": "Brosse-toi les dents",
+        "optionsFr": [
+          "Brosse-toi les dents",
+          "Balayer",
+          "Se laver",
+          "Puiser de l'eau"
+        ],
+        "explain": "\"Sukola mino\" = wash the teeth.",
+        "explainFr": "« Sukola mino » = lave les dents."
+      },
+      {
+        "id": "ln-k6b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kokomba\" mean?",
+        "questionFr": "Que veut dire « Kokomba » ?",
+        "correctAnswer": "To sweep",
+        "options": [
+          "Brush your teeth",
+          "To fetch water",
+          "To sweep",
+          "To wash, bathe"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Brosse-toi les dents",
+          "Puiser de l'eau",
+          "Balayer",
+          "Se laver"
+        ],
+        "explain": "\"Kokomba\" = To sweep.",
+        "explainFr": "« Kokomba » = Balayer."
+      },
+      {
+        "id": "ln-k6b2-q5",
+        "type": "multiple-choice",
+        "question": "Mama: \"Kende kosukola!\" What should you do?",
+        "questionFr": "Maman : « Kende kosukola ! » Que dois-tu faire ?",
+        "correctAnswer": "Go and bathe",
+        "options": [
+          "Go and bathe",
+          "Go to sleep",
+          "Go to school",
+          "Go and eat"
+        ],
+        "correctAnswerFr": "Aller te laver",
+        "optionsFr": [
+          "Aller te laver",
+          "Aller dormir",
+          "Aller à l'école",
+          "Aller manger"
+        ]
+      },
+      {
+        "id": "ln-k6b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lata\" mean?",
+        "questionFr": "Que veut dire « Lata » ?",
+        "correctAnswer": "Put on, wear",
+        "options": [
+          "Work, chore",
+          "To sweep",
+          "To wash, bathe",
+          "Put on, wear"
+        ],
+        "correctAnswerFr": "Mets (un vêtement)",
+        "optionsFr": [
+          "Travail, corvée",
+          "Balayer",
+          "Se laver",
+          "Mets (un vêtement)"
+        ],
+        "explain": "\"Lata\" = Put on, wear.",
+        "explainFr": "« Lata » = Mets (un vêtement)."
+      },
+      {
+        "id": "ln-k6b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kotoka mai\" mean?",
+        "questionFr": "Que veut dire « Kotoka mai » ?",
+        "correctAnswer": "To fetch water",
+        "options": [
+          "Brush your teeth",
+          "To fetch water",
+          "Put on, wear",
+          "To wash, bathe"
+        ],
+        "correctAnswerFr": "Puiser de l'eau",
+        "optionsFr": [
+          "Brosse-toi les dents",
+          "Puiser de l'eau",
+          "Mets (un vêtement)",
+          "Se laver"
+        ],
+        "explain": "\"Kotoka mai\" = To fetch water.",
+        "explainFr": "« Kotoka mai » = Puiser de l'eau."
+      },
+      {
+        "id": "ln-k6b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mosala\" mean?",
+        "questionFr": "Que veut dire « Mosala » ?",
+        "correctAnswer": "Work, chore",
+        "options": [
+          "Work, chore",
+          "Put on, wear",
+          "To sweep",
+          "To wash, bathe"
+        ],
+        "correctAnswerFr": "Travail, corvée",
+        "optionsFr": [
+          "Travail, corvée",
+          "Mets (un vêtement)",
+          "Balayer",
+          "Se laver"
+        ],
+        "explain": "\"Mosala\" = Work, chore.",
+        "explainFr": "« Mosala » = Travail, corvée."
+      },
+      {
+        "id": "ln-k6b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Kende kotoka mai, memela yango.\"",
+        "questionFr": "Fais ce que demande Esengo : « Kende kotoka mai, memela yango. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Kotoka mai\" = fetch water: bring the water.",
+        "explainFr": "« Kotoka mai » = puiser de l'eau : apporte l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kende kotoka mai, memela yango.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Brush your teeth\" in Lingala?",
+        "questionFr": "Comment dit-on « Brosse-toi les dents » en lingala ?",
+        "correctAnswer": "Sukola mino",
+        "options": [
+          "Lata",
+          "Kotoka mai",
+          "Kokomba",
+          "Sukola mino"
+        ],
+        "explain": "\"Sukola mino\" = wash the teeth.",
+        "explainFr": "« Sukola mino » = lave les dents."
+      },
+      {
+        "id": "ln-k6b2-q11",
+        "type": "type-answer",
+        "question": "Type \"To sweep\" in Lingala",
+        "questionFr": "Écris « Balayer » en lingala",
+        "correctAnswer": "Kokomba",
+        "explain": "\"Kokomba\" = To sweep.",
+        "explainFr": "« Kokomba » = Balayer."
+      },
+      {
+        "id": "ln-k6b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Brush your teeth\" in Lingala",
+        "questionFr": "Écris « Brosse-toi les dents » en lingala",
+        "correctAnswer": "Sukola mino",
+        "explain": "\"Sukola mino\" = wash the teeth.",
+        "explainFr": "« Sukola mino » = lave les dents."
+      },
+      {
+        "id": "ln-k6b2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Sukola mino. Lakisa ngai monoko na yo.\"",
+        "questionFr": "Fais ce que dit Esengo : « Sukola mino. Lakisa ngai monoko na yo. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Brushed? Show your mouth.",
+        "explainFr": "Brossé ? Montre ta bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Sukola mino. Lakisa ngai monoko na yo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on, wear\" in Lingala?",
+        "questionFr": "Comment dit-on « Mets (un vêtement) » en lingala ?",
+        "correctAnswer": "Lata",
+        "options": [
+          "Lata",
+          "Mosala",
+          "Kosukola",
+          "Kotoka mai"
+        ],
+        "explain": "\"Lata\" = Put on, wear.",
+        "explainFr": "« Lata » = Mets (un vêtement)."
+      },
+      {
+        "id": "ln-k6b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"To wash, bathe\" in Lingala?",
+        "questionFr": "Comment dit-on « Se laver » en lingala ?",
+        "correctAnswer": "Kosukola",
+        "options": [
+          "Kotoka mai",
+          "Kosukola",
+          "Lata",
+          "Kokomba"
+        ],
+        "explain": "\"Kosukola\" = To wash, bathe.",
+        "explainFr": "« Kosukola » = Se laver."
+      },
+      {
+        "id": "ln-k6b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Lingala?",
+        "questionFr": "Comment dit-on « Travail, corvée » en lingala ?",
+        "correctAnswer": "Mosala",
+        "options": [
+          "Sukola mino",
+          "Mosala",
+          "Kotoka mai",
+          "Kokomba"
+        ],
+        "explain": "\"Mosala\" = Work, chore.",
+        "explainFr": "« Mosala » = Travail, corvée."
+      },
+      {
+        "id": "ln-k6b2-q17",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which word?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quel mot ?",
+        "correctAnswer": "Lata",
+        "options": [
+          "Lata",
+          "Kokomba",
+          "Kosukola",
+          "Kolia"
+        ]
+      },
+      {
+        "id": "ln-k6b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sweep\" in Lingala?",
+        "questionFr": "Comment dit-on « Balayer » en lingala ?",
+        "correctAnswer": "Kokomba",
+        "options": [
+          "Lata",
+          "Sukola mino",
+          "Kotoka mai",
+          "Kokomba"
+        ],
+        "explain": "\"Kokomba\" = To sweep.",
+        "explainFr": "« Kokomba » = Balayer."
+      },
+      {
+        "id": "ln-k6b2-q19",
+        "type": "type-answer",
+        "question": "Type \"To wash, bathe\" in Lingala",
+        "questionFr": "Écris « Se laver » en lingala",
+        "correctAnswer": "Kosukola",
+        "explain": "\"Kosukola\" = To wash, bathe.",
+        "explainFr": "« Kosukola » = Se laver."
+      },
+      {
+        "id": "ln-k6b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"To fetch water\" in Lingala?",
+        "questionFr": "Comment dit-on « Puiser de l'eau » en lingala ?",
+        "correctAnswer": "Kotoka mai",
+        "options": [
+          "Kotoka mai",
+          "Lata",
+          "Kosukola",
+          "Mosala"
+        ],
+        "explain": "\"Kotoka mai\" = To fetch water.",
+        "explainFr": "« Kotoka mai » = Puiser de l'eau."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6b-3",
+    "stageId": "lingala-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Olei? After school",
+    "titleFr": "Olei ? Après l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6b3-q1",
+        "type": "multiple-choice",
+        "question": "Kiese comes home from school. Mama asks \"Olei?\" What does she want to know?",
+        "questionFr": "Kiese rentre de l'école. Maman demande « Olei ? » Que veut-elle savoir ?",
+        "correctAnswer": "If he has eaten",
+        "options": [
+          "If he has eaten",
+          "If he has slept",
+          "If he has money",
+          "If he is sick"
+        ],
+        "correctAnswerFr": "S'il a mangé",
+        "optionsFr": [
+          "S'il a mangé",
+          "S'il a dormi",
+          "S'il a de l'argent",
+          "S'il est malade"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Olei?",
+          "reply": "Te, nalei te!"
+        }
+      },
+      {
+        "id": "ln-k6b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Olei?\" mean?",
+        "questionFr": "Que veut dire « Olei? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Have you eaten?",
+          "I have eaten",
+          "I have not eaten",
+          "I am back home"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "As-tu mangé ?",
+          "J'ai mangé",
+          "Je n'ai pas mangé",
+          "Je suis rentré"
+        ],
+        "explain": "\"Olei?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Olei ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "ln-k6b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nalei\" mean?",
+        "questionFr": "Que veut dire « Nalei » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "Sleep, lie down",
+          "I want to sleep",
+          "Have you eaten?",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "Dors, couche-toi",
+          "Je veux dormir",
+          "As-tu mangé ?",
+          "J'ai mangé"
+        ],
+        "explain": "\"Nalei\" = I have eaten.",
+        "explainFr": "« Nalei » = J'ai mangé."
+      },
+      {
+        "id": "ln-k6b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nalei te\" mean?",
+        "questionFr": "Que veut dire « Nalei te » ?",
+        "correctAnswer": "I have not eaten",
+        "options": [
+          "Sleep, lie down",
+          "I have eaten",
+          "I have not eaten",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "Je n'ai pas mangé",
+        "optionsFr": [
+          "Dors, couche-toi",
+          "J'ai mangé",
+          "Je n'ai pas mangé",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Nalei te\" = I have not eaten.",
+        "explainFr": "« Nalei te » = Je n'ai pas mangé."
+      },
+      {
+        "id": "ln-k6b3-q5",
+        "type": "multiple-choice",
+        "question": "You ate at school. What do you answer?",
+        "questionFr": "Tu as mangé à l'école. Que réponds-tu ?",
+        "correctAnswer": "Iyo, nalei",
+        "options": [
+          "Iyo, nalei",
+          "Te, nalei te",
+          "Nalembi",
+          "Nazongi na ndako"
+        ]
+      },
+      {
+        "id": "ln-k6b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nazongi na ndako\" mean?",
+        "questionFr": "Que veut dire « Nazongi na ndako » ?",
+        "correctAnswer": "I am back home",
+        "options": [
+          "I am back home",
+          "I have eaten",
+          "I want to sleep",
+          "Sleep, lie down"
+        ],
+        "correctAnswerFr": "Je suis rentré",
+        "optionsFr": [
+          "Je suis rentré",
+          "J'ai mangé",
+          "Je veux dormir",
+          "Dors, couche-toi"
+        ],
+        "explain": "\"Nazongi na ndako\" = I am back home.",
+        "explainFr": "« Nazongi na ndako » = Je suis rentré."
+      },
+      {
+        "id": "ln-k6b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nalingi kolala\" mean?",
+        "questionFr": "Que veut dire « Nalingi kolala » ?",
+        "correctAnswer": "I want to sleep",
+        "options": [
+          "I want to sleep",
+          "Have you eaten?",
+          "Sleep, lie down",
+          "I have not eaten"
+        ],
+        "correctAnswerFr": "Je veux dormir",
+        "optionsFr": [
+          "Je veux dormir",
+          "As-tu mangé ?",
+          "Dors, couche-toi",
+          "Je n'ai pas mangé"
+        ],
+        "explain": "\"Nalingi kolala\" = I want to sleep.",
+        "explainFr": "« Nalingi kolala » = Je veux dormir."
+      },
+      {
+        "id": "ln-k6b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Lala\" mean?",
+        "questionFr": "Que veut dire « Lala » ?",
+        "correctAnswer": "Sleep, lie down",
+        "options": [
+          "I have eaten",
+          "I am back home",
+          "I want to sleep",
+          "Sleep, lie down"
+        ],
+        "correctAnswerFr": "Dors, couche-toi",
+        "optionsFr": [
+          "J'ai mangé",
+          "Je suis rentré",
+          "Je veux dormir",
+          "Dors, couche-toi"
+        ],
+        "explain": "\"Lala\" = Sleep, lie down.",
+        "explainFr": "« Lala » = Dors, couche-toi."
+      },
+      {
+        "id": "ln-k6b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Olei te? Yaka kolia!\"",
+        "questionFr": "Fais ce que demande Esengo : « Olei te? Yaka kolia! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten yet? Come and eat!",
+        "explainFr": "Pas encore mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Olei te? Yaka kolia!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want to sleep\" in Lingala?",
+        "questionFr": "Comment dit-on « Je veux dormir » en lingala ?",
+        "correctAnswer": "Nalingi kolala",
+        "options": [
+          "Nalei",
+          "Nalingi kolala",
+          "Lala",
+          "Nazongi na ndako"
+        ],
+        "explain": "\"Nalingi kolala\" = I want to sleep.",
+        "explainFr": "« Nalingi kolala » = Je veux dormir."
+      },
+      {
+        "id": "ln-k6b3-q11",
+        "type": "type-answer",
+        "question": "Type \"I have eaten\" in Lingala",
+        "questionFr": "Écris « J'ai mangé » en lingala",
+        "correctAnswer": "Nalei",
+        "explain": "\"Nalei\" = I have eaten.",
+        "explainFr": "« Nalei » = J'ai mangé."
+      },
+      {
+        "id": "ln-k6b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have not eaten\" in Lingala?",
+        "questionFr": "Comment dit-on « Je n'ai pas mangé » en lingala ?",
+        "correctAnswer": "Nalei te",
+        "options": [
+          "Olei?",
+          "Lala",
+          "Nalei te",
+          "Nazongi na ndako"
+        ],
+        "explain": "\"Nalei te\" = I have not eaten.",
+        "explainFr": "« Nalei te » = Je n'ai pas mangé."
+      },
+      {
+        "id": "ln-k6b3-q13",
+        "type": "multiple-choice",
+        "question": "Esengo yawns: \"Nalembi, nalingi kolala.\" What does she want?",
+        "questionFr": "Esengo bâille : « Nalembi, nalingi kolala. » Que veut-elle ?",
+        "correctAnswer": "To sleep",
+        "options": [
+          "To sleep",
+          "To eat",
+          "To dance",
+          "To shop"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Dormir",
+          "Manger",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "ln-k6b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai mangé » en lingala ?",
+        "correctAnswer": "Nalei",
+        "options": [
+          "Nazongi na ndako",
+          "Nalei",
+          "Nalei te",
+          "Nalingi kolala"
+        ],
+        "explain": "\"Nalei\" = I have eaten.",
+        "explainFr": "« Nalei » = J'ai mangé."
+      },
+      {
+        "id": "ln-k6b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep, lie down\" in Lingala?",
+        "questionFr": "Comment dit-on « Dors, couche-toi » en lingala ?",
+        "correctAnswer": "Lala",
+        "options": [
+          "Nalei",
+          "Nalingi kolala",
+          "Lala",
+          "Nalei te"
+        ],
+        "explain": "\"Lala\" = Sleep, lie down.",
+        "explainFr": "« Lala » = Dors, couche-toi."
+      },
+      {
+        "id": "ln-k6b3-q16",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Lingala",
+        "questionFr": "Écris « As-tu mangé ? » en lingala",
+        "correctAnswer": "Olei",
+        "explain": "\"Olei?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Olei ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "ln-k6b3-q17",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "Nalei"
+      },
+      {
+        "id": "ln-k6b3-q18",
+        "type": "type-answer",
+        "question": "Type \"I have not eaten\" in Lingala",
+        "questionFr": "Écris « Je n'ai pas mangé » en lingala",
+        "correctAnswer": "Nalei te",
+        "explain": "\"Nalei te\" = I have not eaten.",
+        "explainFr": "« Nalei te » = Je n'ai pas mangé."
+      },
+      {
+        "id": "ln-k6b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am back home\" in Lingala?",
+        "questionFr": "Comment dit-on « Je suis rentré » en lingala ?",
+        "correctAnswer": "Nazongi na ndako",
+        "options": [
+          "Nazongi na ndako",
+          "Nalei te",
+          "Nalei",
+          "Nalingi kolala"
+        ],
+        "explain": "\"Nazongi na ndako\" = I am back home.",
+        "explainFr": "« Nazongi na ndako » = Je suis rentré."
+      },
+      {
+        "id": "ln-k6b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Lingala?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en lingala ?",
+        "correctAnswer": "Olei?",
+        "options": [
+          "Nalei",
+          "Nalingi kolala",
+          "Lala",
+          "Olei?"
+        ],
+        "explain": "\"Olei?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Olei ? » = as-tu mangé ? Un signe d'attention."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6b-4",
+    "stageId": "lingala-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Lala malamu: bedtime",
+    "titleFr": "Lala malamu : le coucher",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6b4-q1",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Night has come: light the lamp.",
+        "explainFr": "La nuit est venue : allume la lampe.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Butu ekomi. Pelisa mwinda."
+        }
+      },
+      {
+        "id": "ln-k6b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Lala malamu\" mean?",
+        "questionFr": "Que veut dire « Lala malamu » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Sleep well",
+          "Close the door",
+          "Turn on the light",
+          "Dream"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Dors bien",
+          "Ferme la porte",
+          "Allume la lumière",
+          "Rêve"
+        ],
+        "explain": "\"Lala malamu\" = Sleep well.",
+        "explainFr": "« Lala malamu » = Dors bien."
+      },
+      {
+        "id": "ln-k6b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Pelisa mwinda\" mean?",
+        "questionFr": "Que veut dire « Pelisa mwinda » ?",
+        "correctAnswer": "Turn on the light",
+        "options": [
+          "Close the door",
+          "Dream",
+          "Night",
+          "Turn on the light"
+        ],
+        "correctAnswerFr": "Allume la lumière",
+        "optionsFr": [
+          "Ferme la porte",
+          "Rêve",
+          "Nuit",
+          "Allume la lumière"
+        ],
+        "explain": "\"Pelisa mwinda\" = Turn on the light.",
+        "explainFr": "« Pelisa mwinda » = Allume la lumière."
+      },
+      {
+        "id": "ln-k6b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kanga ekuke\" mean?",
+        "questionFr": "Que veut dire « Kanga ekuke » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Sleep well",
+          "Turn on the light",
+          "Close the door",
+          "See you tomorrow"
+        ],
+        "correctAnswerFr": "Ferme la porte",
+        "optionsFr": [
+          "Dors bien",
+          "Allume la lumière",
+          "Ferme la porte",
+          "À demain"
+        ],
+        "explain": "\"Kanga ekuke\" = Close the door.",
+        "explainFr": "« Kanga ekuke » = Ferme la porte."
+      },
+      {
+        "id": "ln-k6b4-q5",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Close the door for the night.",
+        "explainFr": "Ferme la porte pour la nuit.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Kanga ekuke."
+        }
+      },
+      {
+        "id": "ln-k6b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Butu\" mean?",
+        "questionFr": "Que veut dire « Butu » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "Close the door",
+          "Night",
+          "Dream",
+          "Sleep well"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Ferme la porte",
+          "Nuit",
+          "Rêve",
+          "Dors bien"
+        ],
+        "explain": "\"Butu\" = Night.",
+        "explainFr": "« Butu » = Nuit."
+      },
+      {
+        "id": "ln-k6b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tokomonana lobi\" mean?",
+        "questionFr": "Que veut dire « Tokomonana lobi » ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "Sleep well",
+          "Night",
+          "See you tomorrow",
+          "Close the door"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "Dors bien",
+          "Nuit",
+          "À demain",
+          "Ferme la porte"
+        ],
+        "explain": "\"Tokomonana lobi\" = See you tomorrow.",
+        "explainFr": "« Tokomonana lobi » = À demain."
+      },
+      {
+        "id": "ln-k6b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndoto\" mean?",
+        "questionFr": "Que veut dire « Ndoto » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Dream",
+          "Sleep well",
+          "See you tomorrow",
+          "Turn on the light"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Rêve",
+          "Dors bien",
+          "À demain",
+          "Allume la lumière"
+        ],
+        "explain": "\"Ndoto\" = Dream.",
+        "explainFr": "« Ndoto » = Rêve."
+      },
+      {
+        "id": "ln-k6b4-q9",
+        "type": "multiple-choice",
+        "question": "Mama goes to bed. What do you say?",
+        "questionFr": "Maman va se coucher. Que dis-tu ?",
+        "correctAnswer": "Lala malamu, Mama",
+        "options": [
+          "Lala malamu, Mama",
+          "Mbote, Mama",
+          "Mobembo malamu, Mama",
+          "Osali malamu, Mama"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Nakei kolala.",
+          "reply": "Lala malamu!"
+        }
+      },
+      {
+        "id": "ln-k6b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Close the door\" in Lingala?",
+        "questionFr": "Comment dit-on « Ferme la porte » en lingala ?",
+        "correctAnswer": "Kanga ekuke",
+        "options": [
+          "Ndoto",
+          "Butu",
+          "Pelisa mwinda",
+          "Kanga ekuke"
+        ],
+        "explain": "\"Kanga ekuke\" = Close the door.",
+        "explainFr": "« Kanga ekuke » = Ferme la porte."
+      },
+      {
+        "id": "ln-k6b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Lingala?",
+        "questionFr": "Comment dit-on « Nuit » en lingala ?",
+        "correctAnswer": "Butu",
+        "options": [
+          "Lala malamu",
+          "Butu",
+          "Ndoto",
+          "Pelisa mwinda"
+        ],
+        "explain": "\"Butu\" = Night.",
+        "explainFr": "« Butu » = Nuit."
+      },
+      {
+        "id": "ln-k6b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dream\" in Lingala?",
+        "questionFr": "Comment dit-on « Rêve » en lingala ?",
+        "correctAnswer": "Ndoto",
+        "options": [
+          "Ndoto",
+          "Lala malamu",
+          "Kanga ekuke",
+          "Butu"
+        ],
+        "explain": "\"Ndoto\" = Dream.",
+        "explainFr": "« Ndoto » = Rêve."
+      },
+      {
+        "id": "ln-k6b4-q13",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Lamp off and sleep.",
+        "explainFr": "Éteins la lampe et dors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Boma mwinda, lala."
+        }
+      },
+      {
+        "id": "ln-k6b4-q14",
+        "type": "type-answer",
+        "question": "Type \"Sleep well\" in Lingala",
+        "questionFr": "Écris « Dors bien » en lingala",
+        "correctAnswer": "Lala malamu",
+        "explain": "\"Lala malamu\" = Sleep well.",
+        "explainFr": "« Lala malamu » = Dors bien."
+      },
+      {
+        "id": "ln-k6b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep well\" in Lingala?",
+        "questionFr": "Comment dit-on « Dors bien » en lingala ?",
+        "correctAnswer": "Lala malamu",
+        "options": [
+          "Kanga ekuke",
+          "Butu",
+          "Lala malamu",
+          "Ndoto"
+        ],
+        "explain": "\"Lala malamu\" = Sleep well.",
+        "explainFr": "« Lala malamu » = Dors bien."
+      },
+      {
+        "id": "ln-k6b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Turn on the light\" in Lingala",
+        "questionFr": "Écris « Allume la lumière » en lingala",
+        "correctAnswer": "Pelisa mwinda",
+        "explain": "\"Pelisa mwinda\" = Turn on the light.",
+        "explainFr": "« Pelisa mwinda » = Allume la lumière."
+      },
+      {
+        "id": "ln-k6b4-q17",
+        "type": "multiple-choice",
+        "question": "\"Tokomonana lobi!\" means ...?",
+        "questionFr": "« Tokomonana lobi ! » veut dire ... ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "See you tomorrow",
+          "Good morning",
+          "Welcome",
+          "Well done"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "À demain",
+          "Bonjour",
+          "Bienvenue",
+          "Bravo"
+        ]
+      },
+      {
+        "id": "ln-k6b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn on the light\" in Lingala?",
+        "questionFr": "Comment dit-on « Allume la lumière » en lingala ?",
+        "correctAnswer": "Pelisa mwinda",
+        "options": [
+          "Ndoto",
+          "Butu",
+          "Pelisa mwinda",
+          "Kanga ekuke"
+        ],
+        "explain": "\"Pelisa mwinda\" = Turn on the light.",
+        "explainFr": "« Pelisa mwinda » = Allume la lumière."
+      },
+      {
+        "id": "ln-k6b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"See you tomorrow\" in Lingala?",
+        "questionFr": "Comment dit-on « À demain » en lingala ?",
+        "correctAnswer": "Tokomonana lobi",
+        "options": [
+          "Kanga ekuke",
+          "Tokomonana lobi",
+          "Ndoto",
+          "Lala malamu"
+        ],
+        "explain": "\"Tokomonana lobi\" = See you tomorrow.",
+        "explainFr": "« Tokomonana lobi » = À demain."
+      },
+      {
+        "id": "ln-k6b4-q20",
+        "type": "type-answer",
+        "question": "Type \"Close the door\" in Lingala",
+        "questionFr": "Écris « Ferme la porte » en lingala",
+        "correctAnswer": "Kanga ekuke",
+        "explain": "\"Kanga ekuke\" = Close the door.",
+        "explainFr": "« Kanga ekuke » = Ferme la porte."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6b-5",
+    "stageId": "lingala-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the routine chest",
+    "titleFr": "Révision : le coffre de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6b5-q1",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door for the morning air.",
+        "explainFr": "Ouvre la porte pour l'air du matin.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Fungola ekuke, palado."
+        }
+      },
+      {
+        "id": "ln-k6b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Brush your teeth\" in Lingala?",
+        "questionFr": "Comment dit-on « Brosse-toi les dents » en lingala ?",
+        "correctAnswer": "Sukola mino",
+        "options": [
+          "Lata",
+          "Kotoka mai",
+          "Kokomba",
+          "Sukola mino"
+        ],
+        "explain": "\"Sukola mino\" = wash the teeth.",
+        "explainFr": "« Sukola mino » = lave les dents."
+      },
+      {
+        "id": "ln-k6b5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndoto\" mean?",
+        "questionFr": "Que veut dire « Ndoto » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Dream",
+          "Sleep well",
+          "See you tomorrow",
+          "Turn on the light"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Rêve",
+          "Dors bien",
+          "À demain",
+          "Allume la lumière"
+        ],
+        "explain": "\"Ndoto\" = Dream.",
+        "explainFr": "« Ndoto » = Rêve."
+      },
+      {
+        "id": "ln-k6b5-q4",
+        "type": "type-answer",
+        "question": "Type \"Brush your teeth\" in Lingala",
+        "questionFr": "Écris « Brosse-toi les dents » en lingala",
+        "correctAnswer": "Sukola mino",
+        "explain": "\"Sukola mino\" = wash the teeth.",
+        "explainFr": "« Sukola mino » = lave les dents."
+      },
+      {
+        "id": "ln-k6b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep well\" in Lingala?",
+        "questionFr": "Comment dit-on « Dors bien » en lingala ?",
+        "correctAnswer": "Lala malamu",
+        "options": [
+          "Kanga ekuke",
+          "Butu",
+          "Lala malamu",
+          "Ndoto"
+        ],
+        "explain": "\"Lala malamu\" = Sleep well.",
+        "explainFr": "« Lala malamu » = Dors bien."
+      },
+      {
+        "id": "ln-k6b5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Olei te? Yaka kolia!\"",
+        "questionFr": "Fais ce que demande Esengo : « Olei te? Yaka kolia! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten yet? Come and eat!",
+        "explainFr": "Pas encore mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Olei te? Yaka kolia!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kanga ekuke\" mean?",
+        "questionFr": "Que veut dire « Kanga ekuke » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Sleep well",
+          "Turn on the light",
+          "Close the door",
+          "See you tomorrow"
+        ],
+        "correctAnswerFr": "Ferme la porte",
+        "optionsFr": [
+          "Dors bien",
+          "Allume la lumière",
+          "Ferme la porte",
+          "À demain"
+        ],
+        "explain": "\"Kanga ekuke\" = Close the door.",
+        "explainFr": "« Kanga ekuke » = Ferme la porte."
+      },
+      {
+        "id": "ln-k6b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nalingi kolala\" mean?",
+        "questionFr": "Que veut dire « Nalingi kolala » ?",
+        "correctAnswer": "I want to sleep",
+        "options": [
+          "I want to sleep",
+          "Have you eaten?",
+          "Sleep, lie down",
+          "I have not eaten"
+        ],
+        "correctAnswerFr": "Je veux dormir",
+        "optionsFr": [
+          "Je veux dormir",
+          "As-tu mangé ?",
+          "Dors, couche-toi",
+          "Je n'ai pas mangé"
+        ],
+        "explain": "\"Nalingi kolala\" = I want to sleep.",
+        "explainFr": "« Nalingi kolala » = Je veux dormir."
+      },
+      {
+        "id": "ln-k6b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mwinda\" mean?",
+        "questionFr": "Que veut dire « Mwinda » ?",
+        "correctAnswer": "Lamp, light",
+        "options": [
+          "Wake up",
+          "Lamp, light",
+          "It is morning (day has broken)",
+          "Door"
+        ],
+        "correctAnswerFr": "Lampe, lumière",
+        "optionsFr": [
+          "Réveille-toi",
+          "Lampe, lumière",
+          "Le jour est levé",
+          "Porte"
+        ],
+        "explain": "\"Mwinda\" = Lamp, light.",
+        "explainFr": "« Mwinda » = Lampe, lumière."
+      },
+      {
+        "id": "ln-k6b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Kosukola\" mean?",
+        "questionFr": "Que veut dire « Kosukola » ?",
+        "correctAnswer": "To wash, bathe",
+        "options": [
+          "To wash, bathe",
+          "Brush your teeth",
+          "Work, chore",
+          "Put on, wear"
+        ],
+        "correctAnswerFr": "Se laver",
+        "optionsFr": [
+          "Se laver",
+          "Brosse-toi les dents",
+          "Travail, corvée",
+          "Mets (un vêtement)"
+        ],
+        "explain": "\"Kosukola\" = To wash, bathe.",
+        "explainFr": "« Kosukola » = Se laver."
+      },
+      {
+        "id": "ln-k6b5-q11",
+        "type": "type-answer",
+        "question": "Type \"It is morning (day has broken)\" in Lingala",
+        "questionFr": "Écris « Le jour est levé » en lingala",
+        "correctAnswer": "Ntongo etani",
+        "explain": "\"Ntongo etani\" = It is morning (day has broken).",
+        "explainFr": "« Ntongo etani » = Le jour est levé."
+      },
+      {
+        "id": "ln-k6b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Olei?\" mean?",
+        "questionFr": "Que veut dire « Olei? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Have you eaten?",
+          "I have eaten",
+          "I have not eaten",
+          "I am back home"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "As-tu mangé ?",
+          "J'ai mangé",
+          "Je n'ai pas mangé",
+          "Je suis rentré"
+        ],
+        "explain": "\"Olei?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Olei ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "ln-k6b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn off the light\" in Lingala?",
+        "questionFr": "Comment dit-on « Éteins la lumière » en lingala ?",
+        "correctAnswer": "Boma mwinda",
+        "options": [
+          "Fungola ekuke",
+          "Lamuka",
+          "Boma mwinda",
+          "Ntongo etani"
+        ],
+        "explain": "\"Boma mwinda\" = Turn off the light.",
+        "explainFr": "« Boma mwinda » = Éteins la lumière."
+      },
+      {
+        "id": "ln-k6b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Boma mwinda\" mean?",
+        "questionFr": "Que veut dire « Boma mwinda » ?",
+        "correctAnswer": "Turn off the light",
+        "options": [
+          "It is morning (day has broken)",
+          "Open the door",
+          "Door",
+          "Turn off the light"
+        ],
+        "correctAnswerFr": "Éteins la lumière",
+        "optionsFr": [
+          "Le jour est levé",
+          "Ouvre la porte",
+          "Porte",
+          "Éteins la lumière"
+        ],
+        "explain": "\"Boma mwinda\" = Turn off the light.",
+        "explainFr": "« Boma mwinda » = Éteins la lumière."
+      },
+      {
+        "id": "ln-k6b5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Kende kotoka mai, memela yango.\"",
+        "questionFr": "Fais ce que demande Esengo : « Kende kotoka mai, memela yango. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Kotoka mai\" = fetch water: bring the water.",
+        "explainFr": "« Kotoka mai » = puiser de l'eau : apporte l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kende kotoka mai, memela yango.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6b5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Lala malamu\" mean?",
+        "questionFr": "Que veut dire « Lala malamu » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Sleep well",
+          "Close the door",
+          "Turn on the light",
+          "Dream"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Dors bien",
+          "Ferme la porte",
+          "Allume la lumière",
+          "Rêve"
+        ],
+        "explain": "\"Lala malamu\" = Sleep well.",
+        "explainFr": "« Lala malamu » = Dors bien."
+      },
+      {
+        "id": "ln-k6b5-q17",
+        "type": "type-answer",
+        "question": "Type \"To sweep\" in Lingala",
+        "questionFr": "Écris « Balayer » en lingala",
+        "correctAnswer": "Kokomba",
+        "explain": "\"Kokomba\" = To sweep.",
+        "explainFr": "« Kokomba » = Balayer."
+      },
+      {
+        "id": "ln-k6b5-q18",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "Nalei"
+      },
+      {
+        "id": "ln-k6b5-q19",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Close the door for the night.",
+        "explainFr": "Ferme la porte pour la nuit.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Kanga ekuke."
+        }
+      },
+      {
+        "id": "ln-k6b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Nazongi na ndako\" mean?",
+        "questionFr": "Que veut dire « Nazongi na ndako » ?",
+        "correctAnswer": "I am back home",
+        "options": [
+          "I am back home",
+          "I have eaten",
+          "I want to sleep",
+          "Sleep, lie down"
+        ],
+        "correctAnswerFr": "Je suis rentré",
+        "optionsFr": [
+          "Je suis rentré",
+          "J'ai mangé",
+          "Je veux dormir",
+          "Dors, couche-toi"
+        ],
+        "explain": "\"Nazongi na ndako\" = I am back home.",
+        "explainFr": "« Nazongi na ndako » = Je suis rentré."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6b-6",
+    "stageId": "lingala-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day in Esengo's house",
+    "titleFr": "Une journée chez Esengo",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6b6-q1",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Morning: lamp off.",
+        "explainFr": "Le matin : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Esengo, lamuka! Boma mwinda."
+        }
+      },
+      {
+        "id": "ln-k6b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"To fetch water\" in Lingala?",
+        "questionFr": "Comment dit-on « Puiser de l'eau » en lingala ?",
+        "correctAnswer": "Kotoka mai",
+        "options": [
+          "Kotoka mai",
+          "Lata",
+          "Kosukola",
+          "Mosala"
+        ],
+        "explain": "\"Kotoka mai\" = To fetch water.",
+        "explainFr": "« Kotoka mai » = Puiser de l'eau."
+      },
+      {
+        "id": "ln-k6b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nalei te\" mean?",
+        "questionFr": "Que veut dire « Nalei te » ?",
+        "correctAnswer": "I have not eaten",
+        "options": [
+          "Sleep, lie down",
+          "I have eaten",
+          "I have not eaten",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "Je n'ai pas mangé",
+        "optionsFr": [
+          "Dors, couche-toi",
+          "J'ai mangé",
+          "Je n'ai pas mangé",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Nalei te\" = I have not eaten.",
+        "explainFr": "« Nalei te » = Je n'ai pas mangé."
+      },
+      {
+        "id": "ln-k6b6-q4",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door.",
+        "explainFr": "Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Fungola ekuke."
+        }
+      },
+      {
+        "id": "ln-k6b6-q5",
+        "type": "type-answer",
+        "question": "Type \"Sleep well\" in Lingala",
+        "questionFr": "Écris « Dors bien » en lingala",
+        "correctAnswer": "Lala malamu",
+        "explain": "\"Lala malamu\" = Sleep well.",
+        "explainFr": "« Lala malamu » = Dors bien."
+      },
+      {
+        "id": "ln-k6b6-q6",
+        "type": "type-answer",
+        "question": "Type \"Brush your teeth\" in Lingala",
+        "questionFr": "Écris « Brosse-toi les dents » en lingala",
+        "correctAnswer": "Sukola mino",
+        "explain": "\"Sukola mino\" = wash the teeth.",
+        "explainFr": "« Sukola mino » = lave les dents."
+      },
+      {
+        "id": "ln-k6b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Kende kotoka mai.\"",
+        "questionFr": "Fais ce que demande Esengo : « Kende kotoka mai. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kende kotoka mai.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai mangé » en lingala ?",
+        "correctAnswer": "Nalei",
+        "options": [
+          "Nazongi na ndako",
+          "Nalei",
+          "Nalei te",
+          "Nalingi kolala"
+        ],
+        "explain": "\"Nalei\" = I have eaten.",
+        "explainFr": "« Nalei » = J'ai mangé."
+      },
+      {
+        "id": "ln-k6b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Lingala?",
+        "questionFr": "Comment dit-on « Réveille-toi » en lingala ?",
+        "correctAnswer": "Lamuka",
+        "options": [
+          "Lamuka",
+          "Ekuke",
+          "Boma mwinda",
+          "Fungola ekuke"
+        ],
+        "explain": "\"Lamuka\" = Wake up.",
+        "explainFr": "« Lamuka » = Réveille-toi."
+      },
+      {
+        "id": "ln-k6b6-q10",
+        "type": "multiple-choice",
+        "question": "After school: \"Olei?\" You have not eaten. You say:",
+        "questionFr": "Après l'école : « Olei ? » Tu n'as pas mangé. Tu dis :",
+        "correctAnswer": "Te, nalei te",
+        "options": [
+          "Te, nalei te",
+          "Iyo, nalei",
+          "Natondi",
+          "Lala malamu"
+        ]
+      },
+      {
+        "id": "ln-k6b6-q11",
+        "type": "multiple-choice",
+        "question": "\"Tokomonana lobi!\" means ...?",
+        "questionFr": "« Tokomonana lobi ! » veut dire ... ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "See you tomorrow",
+          "Good morning",
+          "Welcome",
+          "Well done"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "À demain",
+          "Bonjour",
+          "Bienvenue",
+          "Bravo"
+        ]
+      },
+      {
+        "id": "ln-k6b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Lingala?",
+        "questionFr": "Comment dit-on « Travail, corvée » en lingala ?",
+        "correctAnswer": "Mosala",
+        "options": [
+          "Sukola mino",
+          "Mosala",
+          "Kotoka mai",
+          "Kokomba"
+        ],
+        "explain": "\"Mosala\" = Work, chore.",
+        "explainFr": "« Mosala » = Travail, corvée."
+      },
+      {
+        "id": "ln-k6b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Yaka kolia!\"",
+        "questionFr": "Fais ce que demande Esengo : « Yaka kolia! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Come and eat.",
+        "explainFr": "Viens manger.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Yaka kolia!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Pelisa mwinda\" mean?",
+        "questionFr": "Que veut dire « Pelisa mwinda » ?",
+        "correctAnswer": "Turn on the light",
+        "options": [
+          "Close the door",
+          "Dream",
+          "Night",
+          "Turn on the light"
+        ],
+        "correctAnswerFr": "Allume la lumière",
+        "optionsFr": [
+          "Ferme la porte",
+          "Rêve",
+          "Nuit",
+          "Allume la lumière"
+        ],
+        "explain": "\"Pelisa mwinda\" = Turn on the light.",
+        "explainFr": "« Pelisa mwinda » = Allume la lumière."
+      },
+      {
+        "id": "ln-k6b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ndoto\" mean?",
+        "questionFr": "Que veut dire « Ndoto » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Dream",
+          "Sleep well",
+          "See you tomorrow",
+          "Turn on the light"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Rêve",
+          "Dors bien",
+          "À demain",
+          "Allume la lumière"
+        ],
+        "explain": "\"Ndoto\" = Dream.",
+        "explainFr": "« Ndoto » = Rêve."
+      },
+      {
+        "id": "ln-k6b6-q16",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Butu. Kanga ekuke."
+        }
+      },
+      {
+        "id": "ln-k6b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Sukola mino\" mean?",
+        "questionFr": "Que veut dire « Sukola mino » ?",
+        "correctAnswer": "Brush your teeth",
+        "options": [
+          "Brush your teeth",
+          "To sweep",
+          "To wash, bathe",
+          "To fetch water"
+        ],
+        "correctAnswerFr": "Brosse-toi les dents",
+        "optionsFr": [
+          "Brosse-toi les dents",
+          "Balayer",
+          "Se laver",
+          "Puiser de l'eau"
+        ],
+        "explain": "\"Sukola mino\" = wash the teeth.",
+        "explainFr": "« Sukola mino » = lave les dents."
+      },
+      {
+        "id": "ln-k6b6-q18",
+        "type": "type-answer",
+        "question": "Type \"Wake up\" in Lingala",
+        "questionFr": "Écris « Réveille-toi » en lingala",
+        "correctAnswer": "Lamuka",
+        "explain": "\"Lamuka\" = Wake up.",
+        "explainFr": "« Lamuka » = Réveille-toi."
+      },
+      {
+        "id": "ln-k6b6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Fungola ekuke\" mean?",
+        "questionFr": "Que veut dire « Fungola ekuke » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Lamp, light",
+          "It is morning (day has broken)",
+          "Door",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Lampe, lumière",
+          "Le jour est levé",
+          "Porte",
+          "Ouvre la porte"
+        ],
+        "explain": "\"Fungola ekuke\" = Open the door.",
+        "explainFr": "« Fungola ekuke » = Ouvre la porte."
+      },
+      {
+        "id": "ln-k6b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on, wear\" in Lingala?",
+        "questionFr": "Comment dit-on « Mets (un vêtement) » en lingala ?",
+        "correctAnswer": "Lata",
+        "options": [
+          "Lata",
+          "Mosala",
+          "Kosukola",
+          "Kotoka mai"
+        ],
+        "explain": "\"Lata\" = Put on, wear.",
+        "explainFr": "« Lata » = Mets (un vêtement)."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6b-7",
+    "stageId": "lingala-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The routine test",
+    "titleFr": "L'épreuve de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6b7-q1",
+        "type": "multiple-choice",
+        "question": "The routine test. Put the day in order: wake up, bathe, eat, sleep.",
+        "questionFr": "L'épreuve de la routine. Mets la journée dans l'ordre : réveil, toilette, repas, sommeil.",
+        "correctAnswer": "Lamuka, sukola, lia, lala",
+        "options": [
+          "Lamuka, sukola, lia, lala",
+          "Lala, lia, sukola, lamuka",
+          "Lia, lala, lamuka, sukola",
+          "Sukola, lala, lamuka, lia"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Lakisa ngai mokolo na yo."
+        }
+      },
+      {
+        "id": "ln-k6b7-m1",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door.",
+        "explainFr": "Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Fungola ekuke."
+        }
+      },
+      {
+        "id": "ln-k6b7-m2",
+        "type": "multiple-choice",
+        "question": "Esengo answers Mama in the morning. Which greeting?",
+        "questionFr": "Esengo répond à Maman le matin. Quelle salutation ?",
+        "correctAnswer": "Mbote, Mama. Olamuki malamu?",
+        "options": [
+          "Mbote, Mama. Olamuki malamu?",
+          "Butu malamu, Mama",
+          "Mpokwa malamu, Mama",
+          "Mobembo malamu, Mama"
+        ]
+      },
+      {
+        "id": "ln-k6b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndoto\" mean?",
+        "questionFr": "Que veut dire « Ndoto » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Dream",
+          "Sleep well",
+          "See you tomorrow",
+          "Turn on the light"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Rêve",
+          "Dors bien",
+          "À demain",
+          "Allume la lumière"
+        ],
+        "explain": "\"Ndoto\" = Dream.",
+        "explainFr": "« Ndoto » = Rêve."
+      },
+      {
+        "id": "ln-k6b7-m4",
+        "type": "multiple-choice",
+        "question": "\"Tokomonana lobi!\" means ...?",
+        "questionFr": "« Tokomonana lobi ! » veut dire ... ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "See you tomorrow",
+          "Good morning",
+          "Welcome",
+          "Well done"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "À demain",
+          "Bonjour",
+          "Bienvenue",
+          "Bravo"
+        ]
+      },
+      {
+        "id": "ln-k6b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Lala\" mean?",
+        "questionFr": "Que veut dire « Lala » ?",
+        "correctAnswer": "Sleep, lie down",
+        "options": [
+          "I have eaten",
+          "I am back home",
+          "I want to sleep",
+          "Sleep, lie down"
+        ],
+        "correctAnswerFr": "Dors, couche-toi",
+        "optionsFr": [
+          "J'ai mangé",
+          "Je suis rentré",
+          "Je veux dormir",
+          "Dors, couche-toi"
+        ],
+        "explain": "\"Lala\" = Sleep, lie down.",
+        "explainFr": "« Lala » = Dors, couche-toi."
+      },
+      {
+        "id": "ln-k6b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Fungola ekuke\" mean?",
+        "questionFr": "Que veut dire « Fungola ekuke » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Lamp, light",
+          "It is morning (day has broken)",
+          "Door",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Lampe, lumière",
+          "Le jour est levé",
+          "Porte",
+          "Ouvre la porte"
+        ],
+        "explain": "\"Fungola ekuke\" = Open the door.",
+        "explainFr": "« Fungola ekuke » = Ouvre la porte."
+      },
+      {
+        "id": "ln-k6b7-m7",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Lingala",
+        "questionFr": "Écris « As-tu mangé ? » en lingala",
+        "correctAnswer": "Olei",
+        "explain": "\"Olei?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Olei ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "ln-k6b7-m8",
+        "type": "type-answer",
+        "question": "Type \"Sleep well\" in Lingala",
+        "questionFr": "Écris « Dors bien » en lingala",
+        "correctAnswer": "Lala malamu",
+        "explain": "\"Lala malamu\" = Sleep well.",
+        "explainFr": "« Lala malamu » = Dors bien."
+      },
+      {
+        "id": "ln-k6b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Lingala?",
+        "questionFr": "Comment dit-on « Réveille-toi » en lingala ?",
+        "correctAnswer": "Lamuka",
+        "options": [
+          "Lamuka",
+          "Ekuke",
+          "Boma mwinda",
+          "Fungola ekuke"
+        ],
+        "explain": "\"Lamuka\" = Wake up.",
+        "explainFr": "« Lamuka » = Réveille-toi."
+      },
+      {
+        "id": "ln-k6b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Lingala?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en lingala ?",
+        "correctAnswer": "Olei?",
+        "options": [
+          "Nalei",
+          "Nalingi kolala",
+          "Lala",
+          "Olei?"
+        ],
+        "explain": "\"Olei?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Olei ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "ln-k6b7-m11",
+        "type": "type-answer",
+        "question": "Type \"Close the door\" in Lingala",
+        "questionFr": "Écris « Ferme la porte » en lingala",
+        "correctAnswer": "Kanga ekuke",
+        "explain": "\"Kanga ekuke\" = Close the door.",
+        "explainFr": "« Kanga ekuke » = Ferme la porte."
+      },
+      {
+        "id": "ln-k6b7-m12",
+        "type": "type-answer",
+        "question": "Type \"It is morning (day has broken)\" in Lingala",
+        "questionFr": "Écris « Le jour est levé » en lingala",
+        "correctAnswer": "Ntongo etani",
+        "explain": "\"Ntongo etani\" = It is morning (day has broken).",
+        "explainFr": "« Ntongo etani » = Le jour est levé."
+      },
+      {
+        "id": "ln-k6b7-m13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Yaka kolia!\"",
+        "questionFr": "Fais ce que demande Esengo : « Yaka kolia! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Come and eat.",
+        "explainFr": "Viens manger.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Yaka kolia!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k6b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep, lie down\" in Lingala?",
+        "questionFr": "Comment dit-on « Dors, couche-toi » en lingala ?",
+        "correctAnswer": "Lala",
+        "options": [
+          "Nalei",
+          "Nalingi kolala",
+          "Lala",
+          "Nalei te"
+        ],
+        "explain": "\"Lala\" = Sleep, lie down.",
+        "explainFr": "« Lala » = Dors, couche-toi."
+      },
+      {
+        "id": "ln-k6b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sweep\" in Lingala?",
+        "questionFr": "Comment dit-on « Balayer » en lingala ?",
+        "correctAnswer": "Kokomba",
+        "options": [
+          "Lata",
+          "Sukola mino",
+          "Kotoka mai",
+          "Kokomba"
+        ],
+        "explain": "\"Kokomba\" = To sweep.",
+        "explainFr": "« Kokomba » = Balayer."
+      },
+      {
+        "id": "ln-k6b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Sukola mino\" mean?",
+        "questionFr": "Que veut dire « Sukola mino » ?",
+        "correctAnswer": "Brush your teeth",
+        "options": [
+          "Brush your teeth",
+          "To sweep",
+          "To wash, bathe",
+          "To fetch water"
+        ],
+        "correctAnswerFr": "Brosse-toi les dents",
+        "optionsFr": [
+          "Brosse-toi les dents",
+          "Balayer",
+          "Se laver",
+          "Puiser de l'eau"
+        ],
+        "explain": "\"Sukola mino\" = wash the teeth.",
+        "explainFr": "« Sukola mino » = lave les dents."
+      },
+      {
+        "id": "ln-k6b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Lata\" mean?",
+        "questionFr": "Que veut dire « Lata » ?",
+        "correctAnswer": "Put on, wear",
+        "options": [
+          "Work, chore",
+          "To sweep",
+          "To wash, bathe",
+          "Put on, wear"
+        ],
+        "correctAnswerFr": "Mets (un vêtement)",
+        "optionsFr": [
+          "Travail, corvée",
+          "Balayer",
+          "Se laver",
+          "Mets (un vêtement)"
+        ],
+        "explain": "\"Lata\" = Put on, wear.",
+        "explainFr": "« Lata » = Mets (un vêtement)."
+      },
+      {
+        "id": "ln-k6b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Kokomba\" mean?",
+        "questionFr": "Que veut dire « Kokomba » ?",
+        "correctAnswer": "To sweep",
+        "options": [
+          "Brush your teeth",
+          "To fetch water",
+          "To sweep",
+          "To wash, bathe"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Brosse-toi les dents",
+          "Puiser de l'eau",
+          "Balayer",
+          "Se laver"
+        ],
+        "explain": "\"Kokomba\" = To sweep.",
+        "explainFr": "« Kokomba » = Balayer."
+      },
+      {
+        "id": "ln-k6b7-q20",
+        "type": "multiple-choice",
+        "question": "Mama: \"Osalaka makambo malamu!\" What does she say?",
+        "questionFr": "Maman : « Osalaka makambo malamu ! » Que dit-elle ?",
+        "correctAnswer": "You do things well!",
+        "options": [
+          "You do things well!",
+          "You are dirty!",
+          "You are late!",
+          "Go to sleep!"
+        ],
+        "correctAnswerFr": "Tu fais bien les choses !",
+        "optionsFr": [
+          "Tu fais bien les choses !",
+          "Tu es sale !",
+          "Tu es en retard !",
+          "Va dormir !"
+        ],
+        "explain": "\"Osalaka\" = you (always) do, \"makambo\" = things, matters.",
+        "explainFr": "« Osalaka » = tu fais (toujours), « makambo » = les choses.",
+        "talk": {
+          "who": "ada",
+          "line": "Osalaka makambo malamu!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k6c-1",
+    "stageId": "lingala-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Na kati, libanda: inside and outside",
+    "titleFr": "Na kati, libanda : dedans et dehors",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6c1-q1",
+        "type": "multiple-choice",
+        "question": "In Kinshasa several houses share one walled yard. What is it called?",
+        "questionFr": "À Kinshasa plusieurs maisons partagent une cour fermée. Comment ça se dit ?",
+        "correctAnswer": "Lopango",
+        "options": [
+          "Lopango",
+          "Mbeto",
+          "Ekuke",
+          "Mwinda"
+        ]
+      },
+      {
+        "id": "ln-k6c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndako\" mean?",
+        "questionFr": "Que veut dire « Ndako » ?",
+        "correctAnswer": "House, home",
+        "options": [
+          "Outside",
+          "Inside",
+          "House, home",
+          "Bedroom"
+        ],
+        "correctAnswerFr": "Maison",
+        "optionsFr": [
+          "Dehors",
+          "Dedans",
+          "Maison",
+          "Chambre"
+        ],
+        "explain": "\"Ndako\" = House, home.",
+        "explainFr": "« Ndako » = Maison."
+      },
+      {
+        "id": "ln-k6c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Na kati\" mean?",
+        "questionFr": "Que veut dire « Na kati » ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Bedroom",
+          "House, home",
+          "Inside",
+          "Outside"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Chambre",
+          "Maison",
+          "Dedans",
+          "Dehors"
+        ],
+        "explain": "\"Na kati\" = Inside.",
+        "explainFr": "« Na kati » = Dedans."
+      },
+      {
+        "id": "ln-k6c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Libanda\" mean?",
+        "questionFr": "Que veut dire « Libanda » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Inside",
+          "Outside",
+          "Bed",
+          "Compound, yard"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Lit",
+          "Parcelle, cour"
+        ],
+        "explain": "\"Libanda\" = Outside.",
+        "explainFr": "« Libanda » = Dehors."
+      },
+      {
+        "id": "ln-k6c1-q5",
+        "type": "multiple-choice",
+        "question": "It is raining. Mama: \"Yaka na kati!\" Where should you go?",
+        "questionFr": "Il pleut. Maman : « Yaka na kati ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "ln-k6c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lopango\" mean?",
+        "questionFr": "Que veut dire « Lopango » ?",
+        "correctAnswer": "Compound, yard",
+        "options": [
+          "Inside",
+          "Compound, yard",
+          "Bedroom",
+          "Outside"
+        ],
+        "correctAnswerFr": "Parcelle, cour",
+        "optionsFr": [
+          "Dedans",
+          "Parcelle, cour",
+          "Chambre",
+          "Dehors"
+        ],
+        "explain": "\"Lopango\" = the family compound: several houses around a yard behind a wall.",
+        "explainFr": "« Lopango » = la parcelle : plusieurs maisons autour d'une cour, derrière un mur."
+      },
+      {
+        "id": "ln-k6c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Suku\" mean?",
+        "questionFr": "Que veut dire « Suku » ?",
+        "correctAnswer": "Bedroom",
+        "options": [
+          "House, home",
+          "Bed",
+          "Bedroom",
+          "Inside"
+        ],
+        "correctAnswerFr": "Chambre",
+        "optionsFr": [
+          "Maison",
+          "Lit",
+          "Chambre",
+          "Dedans"
+        ],
+        "explain": "\"Suku\" = Bedroom.",
+        "explainFr": "« Suku » = Chambre."
+      },
+      {
+        "id": "ln-k6c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mbeto\" mean?",
+        "questionFr": "Que veut dire « Mbeto » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Bed",
+          "House, home",
+          "Compound, yard",
+          "Outside"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Lit",
+          "Maison",
+          "Parcelle, cour",
+          "Dehors"
+        ],
+        "explain": "\"Mbeto\" = Bed.",
+        "explainFr": "« Mbeto » = Lit."
+      },
+      {
+        "id": "ln-k6c1-q9",
+        "type": "multiple-choice",
+        "question": "The children play ... (outside)",
+        "questionFr": "Les enfants jouent ... (dehors)",
+        "correctAnswer": "Libanda",
+        "options": [
+          "Libanda",
+          "Na kati",
+          "Na mbeto",
+          "Na kuku"
+        ]
+      },
+      {
+        "id": "ln-k6c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Compound, yard\" in Lingala?",
+        "questionFr": "Comment dit-on « Parcelle, cour » en lingala ?",
+        "correctAnswer": "Lopango",
+        "options": [
+          "Lopango",
+          "Suku",
+          "Na kati",
+          "Mbeto"
+        ],
+        "explain": "\"Lopango\" = the family compound: several houses around a yard behind a wall.",
+        "explainFr": "« Lopango » = la parcelle : plusieurs maisons autour d'une cour, derrière un mur."
+      },
+      {
+        "id": "ln-k6c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bedroom\" in Lingala?",
+        "questionFr": "Comment dit-on « Chambre » en lingala ?",
+        "correctAnswer": "Suku",
+        "options": [
+          "Ndako",
+          "Lopango",
+          "Suku",
+          "Libanda"
+        ],
+        "explain": "\"Suku\" = Bedroom.",
+        "explainFr": "« Suku » = Chambre."
+      },
+      {
+        "id": "ln-k6c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Lingala?",
+        "questionFr": "Comment dit-on « Dehors » en lingala ?",
+        "correctAnswer": "Libanda",
+        "options": [
+          "Lopango",
+          "Libanda",
+          "Mbeto",
+          "Suku"
+        ],
+        "explain": "\"Libanda\" = Outside.",
+        "explainFr": "« Libanda » = Dehors."
+      },
+      {
+        "id": "ln-k6c1-q13",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Kosakana\" = to play: open the door and go out.",
+        "explainFr": "« Kosakana » = jouer : ouvre la porte et sors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Kende kosakana na libanda. Fungola ekuke."
+        }
+      },
+      {
+        "id": "ln-k6c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Lingala?",
+        "questionFr": "Comment dit-on « Lit » en lingala ?",
+        "correctAnswer": "Mbeto",
+        "options": [
+          "Mbeto",
+          "Lopango",
+          "Libanda",
+          "Suku"
+        ],
+        "explain": "\"Mbeto\" = Bed.",
+        "explainFr": "« Mbeto » = Lit."
+      },
+      {
+        "id": "ln-k6c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside\" in Lingala?",
+        "questionFr": "Comment dit-on « Dedans » en lingala ?",
+        "correctAnswer": "Na kati",
+        "options": [
+          "Mbeto",
+          "Lopango",
+          "Na kati",
+          "Suku"
+        ],
+        "explain": "\"Na kati\" = Inside.",
+        "explainFr": "« Na kati » = Dedans."
+      },
+      {
+        "id": "ln-k6c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Inside\" in Lingala",
+        "questionFr": "Écris « Dedans » en lingala",
+        "correctAnswer": "Na kati",
+        "explain": "\"Na kati\" = Inside.",
+        "explainFr": "« Na kati » = Dedans."
+      },
+      {
+        "id": "ln-k6c1-q17",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Na mbeto",
+        "options": [
+          "Na mbeto",
+          "Na kuku",
+          "Na zando",
+          "Na moto"
+        ],
+        "explain": "\"Na mbeto\" = in bed.",
+        "explainFr": "« Na mbeto » = au lit."
+      },
+      {
+        "id": "ln-k6c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Lingala",
+        "questionFr": "Écris « Dehors » en lingala",
+        "correctAnswer": "Libanda",
+        "explain": "\"Libanda\" = Outside.",
+        "explainFr": "« Libanda » = Dehors."
+      },
+      {
+        "id": "ln-k6c1-q19",
+        "type": "type-answer",
+        "question": "Type \"House, home\" in Lingala",
+        "questionFr": "Écris « Maison » en lingala",
+        "correctAnswer": "Ndako",
+        "explain": "\"Ndako\" = House, home.",
+        "explainFr": "« Ndako » = Maison."
+      },
+      {
+        "id": "ln-k6c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"House, home\" in Lingala?",
+        "questionFr": "Comment dit-on « Maison » en lingala ?",
+        "correctAnswer": "Ndako",
+        "options": [
+          "Suku",
+          "Na kati",
+          "Mbeto",
+          "Ndako"
+        ],
+        "explain": "\"Ndako\" = House, home.",
+        "explainFr": "« Ndako » = Maison."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6c-2",
+    "stageId": "lingala-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kiti, mesa: furniture",
+    "titleFr": "Kiti, mesa : les meubles",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Kiti\" mean?",
+        "questionFr": "Que veut dire « Kiti » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Basket",
+          "Chair",
+          "Table",
+          "Shelf"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Panier",
+          "Chaise",
+          "Table",
+          "Étagère"
+        ],
+        "explain": "\"Kiti\" = Chair.",
+        "explainFr": "« Kiti » = Chaise."
+      },
+      {
+        "id": "ln-k6c2-q2",
+        "type": "multiple-choice",
+        "question": "Koko comes in. The best chair is free. Who sits there?",
+        "questionFr": "Koko entre. La meilleure chaise est libre. Qui s'y assoit ?",
+        "correctAnswer": "Koko, the elder",
+        "options": [
+          "Koko, the elder",
+          "The youngest child",
+          "Nobody ever",
+          "The goat"
+        ],
+        "correctAnswerFr": "Koko, l'ancien",
+        "optionsFr": [
+          "Koko, l'ancien",
+          "Le plus jeune",
+          "Jamais personne",
+          "La chèvre"
+        ]
+      },
+      {
+        "id": "ln-k6c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mesa\" mean?",
+        "questionFr": "Que veut dire « Mesa » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Window",
+          "Basket",
+          "Grandfather's chair",
+          "Table"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Fenêtre",
+          "Panier",
+          "La chaise de Koko",
+          "Table"
+        ],
+        "explain": "\"Mesa\" = Table.",
+        "explainFr": "« Mesa » = Table."
+      },
+      {
+        "id": "ln-k6c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kitunga\" mean?",
+        "questionFr": "Que veut dire « Kitunga » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Grandfather's chair",
+          "Window",
+          "Basket",
+          "Table"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "La chaise de Koko",
+          "Fenêtre",
+          "Panier",
+          "Table"
+        ],
+        "explain": "\"Kitunga\" = Basket.",
+        "explainFr": "« Kitunga » = Panier."
+      },
+      {
+        "id": "ln-k6c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Lininisa\" mean?",
+        "questionFr": "Que veut dire « Lininisa » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Window",
+          "Table",
+          "Chair",
+          "Grandfather's chair"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Fenêtre",
+          "Table",
+          "Chaise",
+          "La chaise de Koko"
+        ],
+        "explain": "\"Lininisa\" = Window.",
+        "explainFr": "« Lininisa » = Fenêtre."
+      },
+      {
+        "id": "ln-k6c2-q6",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia sabuni likolo ya mesa.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia sabuni likolo ya mesa. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "Soap on the table.",
+        "explainFr": "Le savon sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia sabuni likolo ya mesa.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Etando\" mean?",
+        "questionFr": "Que veut dire « Etando » ?",
+        "correctAnswer": "Shelf",
+        "options": [
+          "Shelf",
+          "Basket",
+          "Table",
+          "Window"
+        ],
+        "correctAnswerFr": "Étagère",
+        "optionsFr": [
+          "Étagère",
+          "Panier",
+          "Table",
+          "Fenêtre"
+        ],
+        "explain": "\"Etando\" = Shelf.",
+        "explainFr": "« Etando » = Étagère."
+      },
+      {
+        "id": "ln-k6c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kiti ya Koko\" mean?",
+        "questionFr": "Que veut dire « Kiti ya Koko » ?",
+        "correctAnswer": "Grandfather's chair",
+        "options": [
+          "Window",
+          "Shelf",
+          "Table",
+          "Grandfather's chair"
+        ],
+        "correctAnswerFr": "La chaise de Koko",
+        "optionsFr": [
+          "Fenêtre",
+          "Étagère",
+          "Table",
+          "La chaise de Koko"
+        ],
+        "explain": "\"Kiti ya Koko\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Kiti ya Koko » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "ln-k6c2-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grandfather's chair\" in Lingala?",
+        "questionFr": "Comment dit-on « La chaise de Koko » en lingala ?",
+        "correctAnswer": "Kiti ya Koko",
+        "options": [
+          "Kiti ya Koko",
+          "Etando",
+          "Kitunga",
+          "Kiti"
+        ],
+        "explain": "\"Kiti ya Koko\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Kiti ya Koko » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "ln-k6c2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia mampa na kati ya kitunga.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia mampa na kati ya kitunga. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "Bread in the basket.",
+        "explainFr": "Le pain dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia mampa na kati ya kitunga.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Lingala?",
+        "questionFr": "Comment dit-on « Panier » en lingala ?",
+        "correctAnswer": "Kitunga",
+        "options": [
+          "Kitunga",
+          "Lininisa",
+          "Kiti ya Koko",
+          "Etando"
+        ],
+        "explain": "\"Kitunga\" = Basket.",
+        "explainFr": "« Kitunga » = Panier."
+      },
+      {
+        "id": "ln-k6c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Lingala?",
+        "questionFr": "Comment dit-on « Table » en lingala ?",
+        "correctAnswer": "Mesa",
+        "options": [
+          "Kitunga",
+          "Kiti ya Koko",
+          "Mesa",
+          "Kiti"
+        ],
+        "explain": "\"Mesa\" = Table.",
+        "explainFr": "« Mesa » = Table."
+      },
+      {
+        "id": "ln-k6c2-q13",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Lingala",
+        "questionFr": "Écris « Panier » en lingala",
+        "correctAnswer": "Kitunga",
+        "explain": "\"Kitunga\" = Basket.",
+        "explainFr": "« Kitunga » = Panier."
+      },
+      {
+        "id": "ln-k6c2-q14",
+        "type": "multiple-choice",
+        "question": "Esengo looks out to see the rain. What does she open?",
+        "questionFr": "Esengo regarde dehors la pluie. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Lininisa",
+        "options": [
+          "Lininisa",
+          "Nzungu",
+          "Mbeto",
+          "Kiti"
+        ]
+      },
+      {
+        "id": "ln-k6c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair\" in Lingala?",
+        "questionFr": "Comment dit-on « Chaise » en lingala ?",
+        "correctAnswer": "Kiti",
+        "options": [
+          "Mesa",
+          "Kiti",
+          "Kiti ya Koko",
+          "Etando"
+        ],
+        "explain": "\"Kiti\" = Chair.",
+        "explainFr": "« Kiti » = Chaise."
+      },
+      {
+        "id": "ln-k6c2-q16",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Lingala",
+        "questionFr": "Écris « Table » en lingala",
+        "correctAnswer": "Mesa",
+        "explain": "\"Mesa\" = Table.",
+        "explainFr": "« Mesa » = Table."
+      },
+      {
+        "id": "ln-k6c2-q17",
+        "type": "type-answer",
+        "question": "Type \"Chair\" in Lingala",
+        "questionFr": "Écris « Chaise » en lingala",
+        "correctAnswer": "Kiti",
+        "explain": "\"Kiti\" = Chair.",
+        "explainFr": "« Kiti » = Chaise."
+      },
+      {
+        "id": "ln-k6c2-q18",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Tia mafuta na nse ya kiti.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Tia mafuta na nse ya kiti. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia mafuta na nse ya kiti.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shelf\" in Lingala?",
+        "questionFr": "Comment dit-on « Étagère » en lingala ?",
+        "correctAnswer": "Etando",
+        "options": [
+          "Etando",
+          "Kiti ya Koko",
+          "Kitunga",
+          "Kiti"
+        ],
+        "explain": "\"Etando\" = Shelf.",
+        "explainFr": "« Etando » = Étagère."
+      },
+      {
+        "id": "ln-k6c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Lingala?",
+        "questionFr": "Comment dit-on « Fenêtre » en lingala ?",
+        "correctAnswer": "Lininisa",
+        "options": [
+          "Kiti",
+          "Lininisa",
+          "Kitunga",
+          "Etando"
+        ],
+        "explain": "\"Lininisa\" = Window.",
+        "explainFr": "« Lininisa » = Fenêtre."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6c-3",
+    "stageId": "lingala-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ntaba, nsoso, koba: animals",
+    "titleFr": "Ntaba, nsoso, koba : les animaux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6c3-q1",
+        "type": "multiple-choice",
+        "question": "Which animal says \"baa\" in the yard?",
+        "questionFr": "Quel animal fait « bêê » dans la cour ?",
+        "correctAnswer": "Ntaba",
+        "options": [
+          "Ntaba",
+          "Nsoso",
+          "Mbwa",
+          "Pusu"
+        ]
+      },
+      {
+        "id": "ln-k6c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ntaba\" mean?",
+        "questionFr": "Que veut dire « Ntaba » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Chicken",
+          "Dog",
+          "Cat",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Poule",
+          "Chien",
+          "Chat",
+          "Chèvre"
+        ],
+        "explain": "\"Ntaba\" = Goat.",
+        "explainFr": "« Ntaba » = Chèvre."
+      },
+      {
+        "id": "ln-k6c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nsoso\" mean?",
+        "questionFr": "Que veut dire « Nsoso » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Goat",
+          "Cow",
+          "Chicken",
+          "Dog"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Chèvre",
+          "Vache",
+          "Poule",
+          "Chien"
+        ],
+        "explain": "\"Nsoso\" = Chicken.",
+        "explainFr": "« Nsoso » = Poule."
+      },
+      {
+        "id": "ln-k6c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mbwa\" mean?",
+        "questionFr": "Que veut dire « Mbwa » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Chicken",
+          "Cow",
+          "Cat",
+          "Dog"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Poule",
+          "Vache",
+          "Chat",
+          "Chien"
+        ],
+        "explain": "\"Mbwa\" = Dog.",
+        "explainFr": "« Mbwa » = Chien."
+      },
+      {
+        "id": "ln-k6c3-q5",
+        "type": "multiple-choice",
+        "question": "The nsoso wakes everyone at dawn. What is it?",
+        "questionFr": "La nsoso réveille tout le monde à l'aube. Qu'est-ce que c'est ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Cat",
+          "Cow"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Chat",
+          "Vache"
+        ]
+      },
+      {
+        "id": "ln-k6c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Pusu\" mean?",
+        "questionFr": "Que veut dire « Pusu » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Cat",
+          "Chicken",
+          "Tortoise",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Chat",
+          "Poule",
+          "Tortue",
+          "Chèvre"
+        ],
+        "explain": "\"Pusu\" = Cat.",
+        "explainFr": "« Pusu » = Chat."
+      },
+      {
+        "id": "ln-k6c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Koba\" mean?",
+        "questionFr": "Que veut dire « Koba » ?",
+        "correctAnswer": "Tortoise",
+        "options": [
+          "Cat",
+          "Tortoise",
+          "Chicken",
+          "Dog"
+        ],
+        "correctAnswerFr": "Tortue",
+        "optionsFr": [
+          "Chat",
+          "Tortue",
+          "Poule",
+          "Chien"
+        ],
+        "explain": "\"Koba\" = tortoise: the clever hero of many Congolese tales.",
+        "explainFr": "« Koba » = tortue : le héros rusé de beaucoup de contes congolais."
+      },
+      {
+        "id": "ln-k6c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ngombe\" mean?",
+        "questionFr": "Que veut dire « Ngombe » ?",
+        "correctAnswer": "Cow",
+        "options": [
+          "Cow",
+          "Tortoise",
+          "Dog",
+          "Cat"
+        ],
+        "correctAnswerFr": "Vache",
+        "optionsFr": [
+          "Vache",
+          "Tortue",
+          "Chien",
+          "Chat"
+        ],
+        "explain": "\"Ngombe\" = Cow.",
+        "explainFr": "« Ngombe » = Vache."
+      },
+      {
+        "id": "ln-k6c3-q9",
+        "type": "multiple-choice",
+        "question": "Which animal is the clever hero of Congolese tales?",
+        "questionFr": "Quel animal est le héros rusé des contes congolais ?",
+        "correctAnswer": "Koba",
+        "options": [
+          "Koba",
+          "Mbwa",
+          "Ngombe",
+          "Ntaba"
+        ]
+      },
+      {
+        "id": "ln-k6c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tortoise\" in Lingala?",
+        "questionFr": "Comment dit-on « Tortue » en lingala ?",
+        "correctAnswer": "Koba",
+        "options": [
+          "Ngombe",
+          "Ntaba",
+          "Nsoso",
+          "Koba"
+        ],
+        "explain": "\"Koba\" = tortoise: the clever hero of many Congolese tales.",
+        "explainFr": "« Koba » = tortue : le héros rusé de beaucoup de contes congolais."
+      },
+      {
+        "id": "ln-k6c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Lingala",
+        "questionFr": "Écris « Chien » en lingala",
+        "correctAnswer": "Mbwa",
+        "explain": "\"Mbwa\" = Dog.",
+        "explainFr": "« Mbwa » = Chien."
+      },
+      {
+        "id": "ln-k6c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Lingala?",
+        "questionFr": "Comment dit-on « Poule » en lingala ?",
+        "correctAnswer": "Nsoso",
+        "options": [
+          "Koba",
+          "Ngombe",
+          "Mbwa",
+          "Nsoso"
+        ],
+        "explain": "\"Nsoso\" = Chicken.",
+        "explainFr": "« Nsoso » = Poule."
+      },
+      {
+        "id": "ln-k6c3-q13",
+        "type": "multiple-choice",
+        "question": "The mbwa guards the house. What is it?",
+        "questionFr": "Le mbwa garde la maison. Qu'est-ce que c'est ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Cat",
+          "Tortoise",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chat",
+          "Tortue",
+          "Chèvre"
+        ]
+      },
+      {
+        "id": "ln-k6c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cow\" in Lingala?",
+        "questionFr": "Comment dit-on « Vache » en lingala ?",
+        "correctAnswer": "Ngombe",
+        "options": [
+          "Pusu",
+          "Ngombe",
+          "Mbwa",
+          "Nsoso"
+        ],
+        "explain": "\"Ngombe\" = Cow.",
+        "explainFr": "« Ngombe » = Vache."
+      },
+      {
+        "id": "ln-k6c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Chicken\" in Lingala",
+        "questionFr": "Écris « Poule » en lingala",
+        "correctAnswer": "Nsoso",
+        "explain": "\"Nsoso\" = Chicken.",
+        "explainFr": "« Nsoso » = Poule."
+      },
+      {
+        "id": "ln-k6c3-q16",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Lingala",
+        "questionFr": "Écris « Chèvre » en lingala",
+        "correctAnswer": "Ntaba",
+        "explain": "\"Ntaba\" = Goat.",
+        "explainFr": "« Ntaba » = Chèvre."
+      },
+      {
+        "id": "ln-k6c3-q17",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Lingala.",
+        "questionFr": "Écris « chat » en lingala.",
+        "correctAnswer": "Pusu"
+      },
+      {
+        "id": "ln-k6c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Lingala?",
+        "questionFr": "Comment dit-on « Chat » en lingala ?",
+        "correctAnswer": "Pusu",
+        "options": [
+          "Nsoso",
+          "Pusu",
+          "Ngombe",
+          "Ntaba"
+        ],
+        "explain": "\"Pusu\" = Cat.",
+        "explainFr": "« Pusu » = Chat."
+      },
+      {
+        "id": "ln-k6c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Lingala?",
+        "questionFr": "Comment dit-on « Chien » en lingala ?",
+        "correctAnswer": "Mbwa",
+        "options": [
+          "Koba",
+          "Mbwa",
+          "Pusu",
+          "Nsoso"
+        ],
+        "explain": "\"Mbwa\" = Dog.",
+        "explainFr": "« Mbwa » = Chien."
+      },
+      {
+        "id": "ln-k6c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat\" in Lingala?",
+        "questionFr": "Comment dit-on « Chèvre » en lingala ?",
+        "correctAnswer": "Ntaba",
+        "options": [
+          "Pusu",
+          "Ngombe",
+          "Ntaba",
+          "Koba"
+        ],
+        "explain": "\"Ntaba\" = Goat.",
+        "explainFr": "« Ntaba » = Chèvre."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6c-4",
+    "stageId": "lingala-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ezali wapi? Where things are",
+    "titleFr": "Ezali wapi ? Où sont les choses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6c4-q1",
+        "type": "multiple-choice",
+        "question": "Mama: \"Kitunga na ngai ezali wapi?\" It is on the table. What do you say?",
+        "questionFr": "Maman : « Kitunga na ngai ezali wapi ? » Il est sur la table. Que dis-tu ?",
+        "correctAnswer": "Ezali likolo ya mesa",
+        "options": [
+          "Ezali likolo ya mesa",
+          "Ezali na kati ya kitunga",
+          "Ezali na nse ya kiti",
+          "Ezali mosika"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kitunga na ngai ezali wapi?"
+        }
+      },
+      {
+        "id": "ln-k6c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali wapi?\" mean?",
+        "questionFr": "Que veut dire « Ezali wapi? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "Beside",
+          "It is under the chair",
+          "Where is it?",
+          "In front, first"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "À côté",
+          "C'est sous la chaise",
+          "Où est-ce ?",
+          "Devant, d'abord"
+        ],
+        "explain": "\"Ezali wapi?\" = Where is it?",
+        "explainFr": "« Ezali wapi? » = Où est-ce ?"
+      },
+      {
+        "id": "ln-k6c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali likolo ya mesa\" mean?",
+        "questionFr": "Que veut dire « Ezali likolo ya mesa » ?",
+        "correctAnswer": "It is on the table",
+        "options": [
+          "Where is it?",
+          "In front, first",
+          "Beside",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "C'est sur la table",
+        "optionsFr": [
+          "Où est-ce ?",
+          "Devant, d'abord",
+          "À côté",
+          "C'est sur la table"
+        ],
+        "explain": "\"Ezali likolo ya mesa\" = It is on the table.",
+        "explainFr": "« Ezali likolo ya mesa » = C'est sur la table."
+      },
+      {
+        "id": "ln-k6c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali na kati ya kitunga\" mean?",
+        "questionFr": "Que veut dire « Ezali na kati ya kitunga » ?",
+        "correctAnswer": "It is in the basket",
+        "options": [
+          "Where is it?",
+          "It is in the basket",
+          "Beside",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "C'est dans le panier",
+        "optionsFr": [
+          "Où est-ce ?",
+          "C'est dans le panier",
+          "À côté",
+          "C'est sur la table"
+        ],
+        "explain": "\"Ezali na kati ya kitunga\" = It is in the basket.",
+        "explainFr": "« Ezali na kati ya kitunga » = C'est dans le panier."
+      },
+      {
+        "id": "ln-k6c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia maki na kati ya kitunga.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia maki na kati ya kitunga. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia maki na kati ya kitunga.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali na nse ya kiti\" mean?",
+        "questionFr": "Que veut dire « Ezali na nse ya kiti » ?",
+        "correctAnswer": "It is under the chair",
+        "options": [
+          "Where is it?",
+          "It is under the chair",
+          "It is on the table",
+          "Beside"
+        ],
+        "correctAnswerFr": "C'est sous la chaise",
+        "optionsFr": [
+          "Où est-ce ?",
+          "C'est sous la chaise",
+          "C'est sur la table",
+          "À côté"
+        ],
+        "explain": "\"Ezali na nse ya kiti\" = It is under the chair.",
+        "explainFr": "« Ezali na nse ya kiti » = C'est sous la chaise."
+      },
+      {
+        "id": "ln-k6c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pembeni\" mean?",
+        "questionFr": "Que veut dire « Pembeni » ?",
+        "correctAnswer": "Beside",
+        "options": [
+          "Beside",
+          "It is under the chair",
+          "It is in the basket",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "À côté",
+        "optionsFr": [
+          "À côté",
+          "C'est sous la chaise",
+          "C'est dans le panier",
+          "Où est-ce ?"
+        ],
+        "explain": "\"Pembeni\" = Beside.",
+        "explainFr": "« Pembeni » = À côté."
+      },
+      {
+        "id": "ln-k6c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Liboso\" mean?",
+        "questionFr": "Que veut dire « Liboso » ?",
+        "correctAnswer": "In front, first",
+        "options": [
+          "Beside",
+          "It is in the basket",
+          "It is on the table",
+          "In front, first"
+        ],
+        "correctAnswerFr": "Devant, d'abord",
+        "optionsFr": [
+          "À côté",
+          "C'est dans le panier",
+          "C'est sur la table",
+          "Devant, d'abord"
+        ],
+        "explain": "\"Liboso\" = In front, first.",
+        "explainFr": "« Liboso » = Devant, d'abord."
+      },
+      {
+        "id": "ln-k6c4-q9",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the chair. Which is right?",
+        "questionFr": "Le chat dort sous la chaise. Lequel est juste ?",
+        "correctAnswer": "Pusu ezali kolala na nse ya kiti",
+        "options": [
+          "Pusu ezali kolala na nse ya kiti",
+          "Pusu ezali kolala likolo ya mesa",
+          "Pusu ezali kolala na kati ya kitunga",
+          "Pusu ezali na zando"
+        ]
+      },
+      {
+        "id": "ln-k6c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Lingala?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en lingala ?",
+        "correctAnswer": "Ezali wapi?",
+        "options": [
+          "Ezali na nse ya kiti",
+          "Liboso",
+          "Ezali wapi?",
+          "Pembeni"
+        ],
+        "explain": "\"Ezali wapi?\" = Where is it?",
+        "explainFr": "« Ezali wapi? » = Où est-ce ?"
+      },
+      {
+        "id": "ln-k6c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is under the chair\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est sous la chaise » en lingala ?",
+        "correctAnswer": "Ezali na nse ya kiti",
+        "options": [
+          "Ezali na kati ya kitunga",
+          "Ezali na nse ya kiti",
+          "Pembeni",
+          "Ezali wapi?"
+        ],
+        "explain": "\"Ezali na nse ya kiti\" = It is under the chair.",
+        "explainFr": "« Ezali na nse ya kiti » = C'est sous la chaise."
+      },
+      {
+        "id": "ln-k6c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is in the basket\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est dans le panier » en lingala ?",
+        "correctAnswer": "Ezali na kati ya kitunga",
+        "options": [
+          "Pembeni",
+          "Liboso",
+          "Ezali na nse ya kiti",
+          "Ezali na kati ya kitunga"
+        ],
+        "explain": "\"Ezali na kati ya kitunga\" = It is in the basket.",
+        "explainFr": "« Ezali na kati ya kitunga » = C'est dans le panier."
+      },
+      {
+        "id": "ln-k6c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia sukali na nse ya kiti.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia sukali na nse ya kiti. »",
+        "correctAnswer": "Put the sugar under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar under the bench.",
+        "explainFr": "Le sucre sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia sukali na nse ya kiti.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beside\" in Lingala?",
+        "questionFr": "Comment dit-on « À côté » en lingala ?",
+        "correctAnswer": "Pembeni",
+        "options": [
+          "Ezali na kati ya kitunga",
+          "Ezali na nse ya kiti",
+          "Pembeni",
+          "Liboso"
+        ],
+        "explain": "\"Pembeni\" = Beside.",
+        "explainFr": "« Pembeni » = À côté."
+      },
+      {
+        "id": "ln-k6c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"In front, first\" in Lingala?",
+        "questionFr": "Comment dit-on « Devant, d'abord » en lingala ?",
+        "correctAnswer": "Liboso",
+        "options": [
+          "Ezali na nse ya kiti",
+          "Pembeni",
+          "Liboso",
+          "Ezali wapi?"
+        ],
+        "explain": "\"Liboso\" = In front, first.",
+        "explainFr": "« Liboso » = Devant, d'abord."
+      },
+      {
+        "id": "ln-k6c4-q16",
+        "type": "type-answer",
+        "question": "Type \"Beside\" in Lingala",
+        "questionFr": "Écris « À côté » en lingala",
+        "correctAnswer": "Pembeni",
+        "explain": "\"Pembeni\" = Beside.",
+        "explainFr": "« Pembeni » = À côté."
+      },
+      {
+        "id": "ln-k6c4-q17",
+        "type": "multiple-choice",
+        "question": "Kiese stands beside Esengo. Which word?",
+        "questionFr": "Kiese est debout à côté d'Esengo. Quel mot ?",
+        "correctAnswer": "Pembeni",
+        "options": [
+          "Pembeni",
+          "Liboso",
+          "Na nse",
+          "Na kati"
+        ]
+      },
+      {
+        "id": "ln-k6c4-q18",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Lingala",
+        "questionFr": "Écris « Où est-ce ? » en lingala",
+        "correctAnswer": "Ezali wapi",
+        "explain": "\"Ezali wapi?\" = Where is it?",
+        "explainFr": "« Ezali wapi? » = Où est-ce ?"
+      },
+      {
+        "id": "ln-k6c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est sur la table » en lingala ?",
+        "correctAnswer": "Ezali likolo ya mesa",
+        "options": [
+          "Ezali na kati ya kitunga",
+          "Ezali likolo ya mesa",
+          "Ezali wapi?",
+          "Ezali na nse ya kiti"
+        ],
+        "explain": "\"Ezali likolo ya mesa\" = It is on the table.",
+        "explainFr": "« Ezali likolo ya mesa » = C'est sur la table."
+      },
+      {
+        "id": "ln-k6c4-q20",
+        "type": "type-answer",
+        "question": "Type \"In front, first\" in Lingala",
+        "questionFr": "Écris « Devant, d'abord » en lingala",
+        "correctAnswer": "Liboso",
+        "explain": "\"Liboso\" = In front, first.",
+        "explainFr": "« Liboso » = Devant, d'abord."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6c-5",
+    "stageId": "lingala-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the house chest",
+    "titleFr": "Révision : le coffre de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Kitunga\" mean?",
+        "questionFr": "Que veut dire « Kitunga » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Grandfather's chair",
+          "Window",
+          "Basket",
+          "Table"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "La chaise de Koko",
+          "Fenêtre",
+          "Panier",
+          "Table"
+        ],
+        "explain": "\"Kitunga\" = Basket.",
+        "explainFr": "« Kitunga » = Panier."
+      },
+      {
+        "id": "ln-k6c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is in the basket\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est dans le panier » en lingala ?",
+        "correctAnswer": "Ezali na kati ya kitunga",
+        "options": [
+          "Pembeni",
+          "Liboso",
+          "Ezali na nse ya kiti",
+          "Ezali na kati ya kitunga"
+        ],
+        "explain": "\"Ezali na kati ya kitunga\" = It is in the basket.",
+        "explainFr": "« Ezali na kati ya kitunga » = C'est dans le panier."
+      },
+      {
+        "id": "ln-k6c5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia mampa na kati ya kitunga.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia mampa na kati ya kitunga. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "Bread in the basket.",
+        "explainFr": "Le pain dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia mampa na kati ya kitunga.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali na nse ya kiti\" mean?",
+        "questionFr": "Que veut dire « Ezali na nse ya kiti » ?",
+        "correctAnswer": "It is under the chair",
+        "options": [
+          "Where is it?",
+          "It is under the chair",
+          "It is on the table",
+          "Beside"
+        ],
+        "correctAnswerFr": "C'est sous la chaise",
+        "optionsFr": [
+          "Où est-ce ?",
+          "C'est sous la chaise",
+          "C'est sur la table",
+          "À côté"
+        ],
+        "explain": "\"Ezali na nse ya kiti\" = It is under the chair.",
+        "explainFr": "« Ezali na nse ya kiti » = C'est sous la chaise."
+      },
+      {
+        "id": "ln-k6c5-q5",
+        "type": "type-answer",
+        "question": "Type \"House, home\" in Lingala",
+        "questionFr": "Écris « Maison » en lingala",
+        "correctAnswer": "Ndako",
+        "explain": "\"Ndako\" = House, home.",
+        "explainFr": "« Ndako » = Maison."
+      },
+      {
+        "id": "ln-k6c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside\" in Lingala?",
+        "questionFr": "Comment dit-on « Dedans » en lingala ?",
+        "correctAnswer": "Na kati",
+        "options": [
+          "Mbeto",
+          "Lopango",
+          "Na kati",
+          "Suku"
+        ],
+        "explain": "\"Na kati\" = Inside.",
+        "explainFr": "« Na kati » = Dedans."
+      },
+      {
+        "id": "ln-k6c5-q7",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Na mbeto",
+        "options": [
+          "Na mbeto",
+          "Na kuku",
+          "Na zando",
+          "Na moto"
+        ],
+        "explain": "\"Na mbeto\" = in bed.",
+        "explainFr": "« Na mbeto » = au lit."
+      },
+      {
+        "id": "ln-k6c5-q8",
+        "type": "multiple-choice",
+        "question": "Esengo looks out to see the rain. What does she open?",
+        "questionFr": "Esengo regarde dehors la pluie. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Lininisa",
+        "options": [
+          "Lininisa",
+          "Nzungu",
+          "Mbeto",
+          "Kiti"
+        ]
+      },
+      {
+        "id": "ln-k6c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Liboso\" mean?",
+        "questionFr": "Que veut dire « Liboso » ?",
+        "correctAnswer": "In front, first",
+        "options": [
+          "Beside",
+          "It is in the basket",
+          "It is on the table",
+          "In front, first"
+        ],
+        "correctAnswerFr": "Devant, d'abord",
+        "optionsFr": [
+          "À côté",
+          "C'est dans le panier",
+          "C'est sur la table",
+          "Devant, d'abord"
+        ],
+        "explain": "\"Liboso\" = In front, first.",
+        "explainFr": "« Liboso » = Devant, d'abord."
+      },
+      {
+        "id": "ln-k6c5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia maki na kati ya kitunga.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia maki na kati ya kitunga. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia maki na kati ya kitunga.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat\" in Lingala?",
+        "questionFr": "Comment dit-on « Chèvre » en lingala ?",
+        "correctAnswer": "Ntaba",
+        "options": [
+          "Pusu",
+          "Ngombe",
+          "Ntaba",
+          "Koba"
+        ],
+        "explain": "\"Ntaba\" = Goat.",
+        "explainFr": "« Ntaba » = Chèvre."
+      },
+      {
+        "id": "ln-k6c5-q12",
+        "type": "multiple-choice",
+        "question": "Which animal is the clever hero of Congolese tales?",
+        "questionFr": "Quel animal est le héros rusé des contes congolais ?",
+        "correctAnswer": "Koba",
+        "options": [
+          "Koba",
+          "Mbwa",
+          "Ngombe",
+          "Ntaba"
+        ]
+      },
+      {
+        "id": "ln-k6c5-q13",
+        "type": "type-answer",
+        "question": "Type \"In front, first\" in Lingala",
+        "questionFr": "Écris « Devant, d'abord » en lingala",
+        "correctAnswer": "Liboso",
+        "explain": "\"Liboso\" = In front, first.",
+        "explainFr": "« Liboso » = Devant, d'abord."
+      },
+      {
+        "id": "ln-k6c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tortoise\" in Lingala?",
+        "questionFr": "Comment dit-on « Tortue » en lingala ?",
+        "correctAnswer": "Koba",
+        "options": [
+          "Ngombe",
+          "Ntaba",
+          "Nsoso",
+          "Koba"
+        ],
+        "explain": "\"Koba\" = tortoise: the clever hero of many Congolese tales.",
+        "explainFr": "« Koba » = tortue : le héros rusé de beaucoup de contes congolais."
+      },
+      {
+        "id": "ln-k6c5-q15",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Kosakana\" = to play: open the door and go out.",
+        "explainFr": "« Kosakana » = jouer : ouvre la porte et sors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Kende kosakana na libanda. Fungola ekuke."
+        }
+      },
+      {
+        "id": "ln-k6c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Ndako\" mean?",
+        "questionFr": "Que veut dire « Ndako » ?",
+        "correctAnswer": "House, home",
+        "options": [
+          "Outside",
+          "Inside",
+          "House, home",
+          "Bedroom"
+        ],
+        "correctAnswerFr": "Maison",
+        "optionsFr": [
+          "Dehors",
+          "Dedans",
+          "Maison",
+          "Chambre"
+        ],
+        "explain": "\"Ndako\" = House, home.",
+        "explainFr": "« Ndako » = Maison."
+      },
+      {
+        "id": "ln-k6c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ngombe\" mean?",
+        "questionFr": "Que veut dire « Ngombe » ?",
+        "correctAnswer": "Cow",
+        "options": [
+          "Cow",
+          "Tortoise",
+          "Dog",
+          "Cat"
+        ],
+        "correctAnswerFr": "Vache",
+        "optionsFr": [
+          "Vache",
+          "Tortue",
+          "Chien",
+          "Chat"
+        ],
+        "explain": "\"Ngombe\" = Cow.",
+        "explainFr": "« Ngombe » = Vache."
+      },
+      {
+        "id": "ln-k6c5-q18",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Lingala",
+        "questionFr": "Écris « Chien » en lingala",
+        "correctAnswer": "Mbwa",
+        "explain": "\"Mbwa\" = Dog.",
+        "explainFr": "« Mbwa » = Chien."
+      },
+      {
+        "id": "ln-k6c5-q19",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Lingala",
+        "questionFr": "Écris « Panier » en lingala",
+        "correctAnswer": "Kitunga",
+        "explain": "\"Kitunga\" = Basket.",
+        "explainFr": "« Kitunga » = Panier."
+      },
+      {
+        "id": "ln-k6c5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Etando\" mean?",
+        "questionFr": "Que veut dire « Etando » ?",
+        "correctAnswer": "Shelf",
+        "options": [
+          "Shelf",
+          "Basket",
+          "Table",
+          "Window"
+        ],
+        "correctAnswerFr": "Étagère",
+        "optionsFr": [
+          "Étagère",
+          "Panier",
+          "Table",
+          "Fenêtre"
+        ],
+        "explain": "\"Etando\" = Shelf.",
+        "explainFr": "« Etando » = Étagère."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6c-6",
+    "stageId": "lingala-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Saturday cleaning",
+    "titleFr": "Le ménage du samedi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6c6-q1",
+        "type": "multiple-choice",
+        "question": "Saturday cleaning! Mama: \"Komba lopango.\" Where do you sweep?",
+        "questionFr": "Ménage du samedi ! Maman : « Komba lopango. » Où balaies-tu ?",
+        "correctAnswer": "The yard",
+        "options": [
+          "The yard",
+          "The road",
+          "The market",
+          "The school"
+        ],
+        "correctAnswerFr": "La cour",
+        "optionsFr": [
+          "La cour",
+          "La route",
+          "Le marché",
+          "L'école"
+        ]
+      },
+      {
+        "id": "ln-k6c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Lingala?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en lingala ?",
+        "correctAnswer": "Ezali wapi?",
+        "options": [
+          "Ezali na nse ya kiti",
+          "Liboso",
+          "Ezali wapi?",
+          "Pembeni"
+        ],
+        "explain": "\"Ezali wapi?\" = Where is it?",
+        "explainFr": "« Ezali wapi? » = Où est-ce ?"
+      },
+      {
+        "id": "ln-k6c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cow\" in Lingala?",
+        "questionFr": "Comment dit-on « Vache » en lingala ?",
+        "correctAnswer": "Ngombe",
+        "options": [
+          "Pusu",
+          "Ngombe",
+          "Mbwa",
+          "Nsoso"
+        ],
+        "explain": "\"Ngombe\" = Cow.",
+        "explainFr": "« Ngombe » = Vache."
+      },
+      {
+        "id": "ln-k6c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia mampa likolo ya mesa.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia mampa likolo ya mesa. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia mampa likolo ya mesa.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6c6-q5",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Lingala",
+        "questionFr": "Écris « Chèvre » en lingala",
+        "correctAnswer": "Ntaba",
+        "explain": "\"Ntaba\" = Goat.",
+        "explainFr": "« Ntaba » = Chèvre."
+      },
+      {
+        "id": "ln-k6c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lopango\" mean?",
+        "questionFr": "Que veut dire « Lopango » ?",
+        "correctAnswer": "Compound, yard",
+        "options": [
+          "Inside",
+          "Compound, yard",
+          "Bedroom",
+          "Outside"
+        ],
+        "correctAnswerFr": "Parcelle, cour",
+        "optionsFr": [
+          "Dedans",
+          "Parcelle, cour",
+          "Chambre",
+          "Dehors"
+        ],
+        "explain": "\"Lopango\" = the family compound: several houses around a yard behind a wall.",
+        "explainFr": "« Lopango » = la parcelle : plusieurs maisons autour d'une cour, derrière un mur."
+      },
+      {
+        "id": "ln-k6c6-q7",
+        "type": "multiple-choice",
+        "question": "The goat came into the room! Where must it go?",
+        "questionFr": "La chèvre est entrée dans la pièce ! Où doit-elle aller ?",
+        "correctAnswer": "Libanda",
+        "options": [
+          "Libanda",
+          "Na kati",
+          "Na mbeto",
+          "Na kuku"
+        ]
+      },
+      {
+        "id": "ln-k6c6-q8",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Lingala",
+        "questionFr": "Écris « Chien » en lingala",
+        "correctAnswer": "Mbwa",
+        "explain": "\"Mbwa\" = Dog.",
+        "explainFr": "« Mbwa » = Chien."
+      },
+      {
+        "id": "ln-k6c6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ndako\" mean?",
+        "questionFr": "Que veut dire « Ndako » ?",
+        "correctAnswer": "House, home",
+        "options": [
+          "Outside",
+          "Inside",
+          "House, home",
+          "Bedroom"
+        ],
+        "correctAnswerFr": "Maison",
+        "optionsFr": [
+          "Dehors",
+          "Dedans",
+          "Maison",
+          "Chambre"
+        ],
+        "explain": "\"Ndako\" = House, home.",
+        "explainFr": "« Ndako » = Maison."
+      },
+      {
+        "id": "ln-k6c6-q10",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open the door to let the goat out (\"ebima\" = so it goes out).",
+        "explainFr": "Ouvre la porte pour faire sortir la chèvre (« ebima » = qu'elle sorte).",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Fungola ekuke, ntaba ebima."
+        }
+      },
+      {
+        "id": "ln-k6c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"In front, first\" in Lingala?",
+        "questionFr": "Comment dit-on « Devant, d'abord » en lingala ?",
+        "correctAnswer": "Liboso",
+        "options": [
+          "Ezali na nse ya kiti",
+          "Pembeni",
+          "Liboso",
+          "Ezali wapi?"
+        ],
+        "explain": "\"Liboso\" = In front, first.",
+        "explainFr": "« Liboso » = Devant, d'abord."
+      },
+      {
+        "id": "ln-k6c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Kiti\" mean?",
+        "questionFr": "Que veut dire « Kiti » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Basket",
+          "Chair",
+          "Table",
+          "Shelf"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "Panier",
+          "Chaise",
+          "Table",
+          "Étagère"
+        ],
+        "explain": "\"Kiti\" = Chair.",
+        "explainFr": "« Kiti » = Chaise."
+      },
+      {
+        "id": "ln-k6c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia mafuta na nse ya kiti.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia mafuta na nse ya kiti. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia mafuta na nse ya kiti.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6c6-q14",
+        "type": "multiple-choice",
+        "question": "Koko comes in. The best chair is free. Who sits there?",
+        "questionFr": "Koko entre. La meilleure chaise est libre. Qui s'y assoit ?",
+        "correctAnswer": "Koko, the elder",
+        "options": [
+          "Koko, the elder",
+          "The youngest child",
+          "Nobody ever",
+          "The goat"
+        ],
+        "correctAnswerFr": "Koko, l'ancien",
+        "optionsFr": [
+          "Koko, l'ancien",
+          "Le plus jeune",
+          "Jamais personne",
+          "La chèvre"
+        ]
+      },
+      {
+        "id": "ln-k6c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Libanda\" mean?",
+        "questionFr": "Que veut dire « Libanda » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Inside",
+          "Outside",
+          "Bed",
+          "Compound, yard"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Lit",
+          "Parcelle, cour"
+        ],
+        "explain": "\"Libanda\" = Outside.",
+        "explainFr": "« Libanda » = Dehors."
+      },
+      {
+        "id": "ln-k6c6-q16",
+        "type": "multiple-choice",
+        "question": "Clean house! Mama: \"Osali malamu!\" You answer:",
+        "questionFr": "Maison propre ! Maman : « Osali malamu ! » Tu réponds :",
+        "correctAnswer": "Matondi, Mama",
+        "options": [
+          "Matondi, Mama",
+          "Osali malamu",
+          "Lala malamu",
+          "Natondi"
+        ]
+      },
+      {
+        "id": "ln-k6c6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is under the chair\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est sous la chaise » en lingala ?",
+        "correctAnswer": "Ezali na nse ya kiti",
+        "options": [
+          "Ezali na kati ya kitunga",
+          "Ezali na nse ya kiti",
+          "Pembeni",
+          "Ezali wapi?"
+        ],
+        "explain": "\"Ezali na nse ya kiti\" = It is under the chair.",
+        "explainFr": "« Ezali na nse ya kiti » = C'est sous la chaise."
+      },
+      {
+        "id": "ln-k6c6-q18",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Lingala",
+        "questionFr": "Écris « Où est-ce ? » en lingala",
+        "correctAnswer": "Ezali wapi",
+        "explain": "\"Ezali wapi?\" = Where is it?",
+        "explainFr": "« Ezali wapi? » = Où est-ce ?"
+      },
+      {
+        "id": "ln-k6c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Lingala?",
+        "questionFr": "Comment dit-on « Chien » en lingala ?",
+        "correctAnswer": "Mbwa",
+        "options": [
+          "Koba",
+          "Mbwa",
+          "Pusu",
+          "Nsoso"
+        ],
+        "explain": "\"Mbwa\" = Dog.",
+        "explainFr": "« Mbwa » = Chien."
+      },
+      {
+        "id": "ln-k6c6-q20",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Lingala",
+        "questionFr": "Écris « Dehors » en lingala",
+        "correctAnswer": "Libanda",
+        "explain": "\"Libanda\" = Outside.",
+        "explainFr": "« Libanda » = Dehors."
+      }
+    ]
+  },
+  {
+    "id": "ln-k6c-7",
+    "stageId": "lingala-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The house test",
+    "titleFr": "L'épreuve de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k6c7-q1",
+        "type": "multiple-choice",
+        "question": "The house test. Mama cannot find the salt. It is in the basket. Tell her.",
+        "questionFr": "L'épreuve de la maison. Maman ne trouve pas le sel. Il est dans le panier. Dis-le-lui.",
+        "correctAnswer": "Ezali na kati ya kitunga",
+        "options": [
+          "Ezali na kati ya kitunga",
+          "Ezali likolo ya mesa",
+          "Ezali na nse ya kiti",
+          "Ezali libanda"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mungwa ezali wapi?"
+        }
+      },
+      {
+        "id": "ln-k6c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Lopango\" mean?",
+        "questionFr": "Que veut dire « Lopango » ?",
+        "correctAnswer": "Compound, yard",
+        "options": [
+          "Inside",
+          "Compound, yard",
+          "Bedroom",
+          "Outside"
+        ],
+        "correctAnswerFr": "Parcelle, cour",
+        "optionsFr": [
+          "Dedans",
+          "Parcelle, cour",
+          "Chambre",
+          "Dehors"
+        ],
+        "explain": "\"Lopango\" = the family compound: several houses around a yard behind a wall.",
+        "explainFr": "« Lopango » = la parcelle : plusieurs maisons autour d'une cour, derrière un mur."
+      },
+      {
+        "id": "ln-k6c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shelf\" in Lingala?",
+        "questionFr": "Comment dit-on « Étagère » en lingala ?",
+        "correctAnswer": "Etando",
+        "options": [
+          "Etando",
+          "Kiti ya Koko",
+          "Kitunga",
+          "Kiti"
+        ],
+        "explain": "\"Etando\" = Shelf.",
+        "explainFr": "« Etando » = Étagère."
+      },
+      {
+        "id": "ln-k6c7-m3",
+        "type": "multiple-choice",
+        "question": "Esengo looks out to see the rain. What does she open?",
+        "questionFr": "Esengo regarde dehors la pluie. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Lininisa",
+        "options": [
+          "Lininisa",
+          "Nzungu",
+          "Mbeto",
+          "Kiti"
+        ]
+      },
+      {
+        "id": "ln-k6c7-m4",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia mafuta na nse ya kiti.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia mafuta na nse ya kiti. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia mafuta na nse ya kiti.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k6c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali likolo ya mesa\" mean?",
+        "questionFr": "Que veut dire « Ezali likolo ya mesa » ?",
+        "correctAnswer": "It is on the table",
+        "options": [
+          "Where is it?",
+          "In front, first",
+          "Beside",
+          "It is on the table"
+        ],
+        "correctAnswerFr": "C'est sur la table",
+        "optionsFr": [
+          "Où est-ce ?",
+          "Devant, d'abord",
+          "À côté",
+          "C'est sur la table"
+        ],
+        "explain": "\"Ezali likolo ya mesa\" = It is on the table.",
+        "explainFr": "« Ezali likolo ya mesa » = C'est sur la table."
+      },
+      {
+        "id": "ln-k6c7-m6",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the chair. Which is right?",
+        "questionFr": "Le chat dort sous la chaise. Lequel est juste ?",
+        "correctAnswer": "Pusu ezali kolala na nse ya kiti",
+        "options": [
+          "Pusu ezali kolala na nse ya kiti",
+          "Pusu ezali kolala likolo ya mesa",
+          "Pusu ezali kolala na kati ya kitunga",
+          "Pusu ezali na zando"
+        ]
+      },
+      {
+        "id": "ln-k6c7-m7",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Lingala",
+        "questionFr": "Écris « Chèvre » en lingala",
+        "correctAnswer": "Ntaba",
+        "explain": "\"Ntaba\" = Goat.",
+        "explainFr": "« Ntaba » = Chèvre."
+      },
+      {
+        "id": "ln-k6c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ngombe\" mean?",
+        "questionFr": "Que veut dire « Ngombe » ?",
+        "correctAnswer": "Cow",
+        "options": [
+          "Cow",
+          "Tortoise",
+          "Dog",
+          "Cat"
+        ],
+        "correctAnswerFr": "Vache",
+        "optionsFr": [
+          "Vache",
+          "Tortue",
+          "Chien",
+          "Chat"
+        ],
+        "explain": "\"Ngombe\" = Cow.",
+        "explainFr": "« Ngombe » = Vache."
+      },
+      {
+        "id": "ln-k6c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Libanda\" mean?",
+        "questionFr": "Que veut dire « Libanda » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Inside",
+          "Outside",
+          "Bed",
+          "Compound, yard"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Lit",
+          "Parcelle, cour"
+        ],
+        "explain": "\"Libanda\" = Outside.",
+        "explainFr": "« Libanda » = Dehors."
+      },
+      {
+        "id": "ln-k6c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Ndako\" mean?",
+        "questionFr": "Que veut dire « Ndako » ?",
+        "correctAnswer": "House, home",
+        "options": [
+          "Outside",
+          "Inside",
+          "House, home",
+          "Bedroom"
+        ],
+        "correctAnswerFr": "Maison",
+        "optionsFr": [
+          "Dehors",
+          "Dedans",
+          "Maison",
+          "Chambre"
+        ],
+        "explain": "\"Ndako\" = House, home.",
+        "explainFr": "« Ndako » = Maison."
+      },
+      {
+        "id": "ln-k6c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali na nse ya kiti\" mean?",
+        "questionFr": "Que veut dire « Ezali na nse ya kiti » ?",
+        "correctAnswer": "It is under the chair",
+        "options": [
+          "Where is it?",
+          "It is under the chair",
+          "It is on the table",
+          "Beside"
+        ],
+        "correctAnswerFr": "C'est sous la chaise",
+        "optionsFr": [
+          "Où est-ce ?",
+          "C'est sous la chaise",
+          "C'est sur la table",
+          "À côté"
+        ],
+        "explain": "\"Ezali na nse ya kiti\" = It is under the chair.",
+        "explainFr": "« Ezali na nse ya kiti » = C'est sous la chaise."
+      },
+      {
+        "id": "ln-k6c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Etando\" mean?",
+        "questionFr": "Que veut dire « Etando » ?",
+        "correctAnswer": "Shelf",
+        "options": [
+          "Shelf",
+          "Basket",
+          "Table",
+          "Window"
+        ],
+        "correctAnswerFr": "Étagère",
+        "optionsFr": [
+          "Étagère",
+          "Panier",
+          "Table",
+          "Fenêtre"
+        ],
+        "explain": "\"Etando\" = Shelf.",
+        "explainFr": "« Etando » = Étagère."
+      },
+      {
+        "id": "ln-k6c7-m13",
+        "type": "multiple-choice",
+        "question": "It is raining. Mama: \"Yaka na kati!\" Where should you go?",
+        "questionFr": "Il pleut. Maman : « Yaka na kati ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "ln-k6c7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Pembeni\" mean?",
+        "questionFr": "Que veut dire « Pembeni » ?",
+        "correctAnswer": "Beside",
+        "options": [
+          "Beside",
+          "It is under the chair",
+          "It is in the basket",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "À côté",
+        "optionsFr": [
+          "À côté",
+          "C'est sous la chaise",
+          "C'est dans le panier",
+          "Où est-ce ?"
+        ],
+        "explain": "\"Pembeni\" = Beside.",
+        "explainFr": "« Pembeni » = À côté."
+      },
+      {
+        "id": "ln-k6c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Nsoso\" mean?",
+        "questionFr": "Que veut dire « Nsoso » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Goat",
+          "Cow",
+          "Chicken",
+          "Dog"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Chèvre",
+          "Vache",
+          "Poule",
+          "Chien"
+        ],
+        "explain": "\"Nsoso\" = Chicken.",
+        "explainFr": "« Nsoso » = Poule."
+      },
+      {
+        "id": "ln-k6c7-m16",
+        "type": "multiple-choice",
+        "question": "Koko comes in. The best chair is free. Who sits there?",
+        "questionFr": "Koko entre. La meilleure chaise est libre. Qui s'y assoit ?",
+        "correctAnswer": "Koko, the elder",
+        "options": [
+          "Koko, the elder",
+          "The youngest child",
+          "Nobody ever",
+          "The goat"
+        ],
+        "correctAnswerFr": "Koko, l'ancien",
+        "optionsFr": [
+          "Koko, l'ancien",
+          "Le plus jeune",
+          "Jamais personne",
+          "La chèvre"
+        ]
+      },
+      {
+        "id": "ln-k6c7-m17",
+        "type": "multiple-choice",
+        "question": "Esengo asks you to do something. Tap it in her room.",
+        "questionFr": "Esengo te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open the door to let the goat out (\"ebima\" = so it goes out).",
+        "explainFr": "Ouvre la porte pour faire sortir la chèvre (« ebima » = qu'elle sorte).",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Fungola ekuke, ntaba ebima."
+        }
+      },
+      {
+        "id": "ln-k6c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Pusu\" mean?",
+        "questionFr": "Que veut dire « Pusu » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Cat",
+          "Chicken",
+          "Tortoise",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Chat",
+          "Poule",
+          "Tortue",
+          "Chèvre"
+        ],
+        "explain": "\"Pusu\" = Cat.",
+        "explainFr": "« Pusu » = Chat."
+      },
+      {
+        "id": "ln-k6c7-q20",
+        "type": "multiple-choice",
+        "question": "Mama: \"Oyebi ndako oyo malamu!\" What does she say?",
+        "questionFr": "Maman : « Oyebi ndako oyo malamu ! » Que dit-elle ?",
+        "correctAnswer": "You know this house well!",
+        "options": [
+          "You know this house well!",
+          "You are lost!",
+          "Go outside!",
+          "Feed the goat!"
+        ],
+        "correctAnswerFr": "Tu connais bien cette maison !",
+        "optionsFr": [
+          "Tu connais bien cette maison !",
+          "Tu es perdu !",
+          "Va dehors !",
+          "Nourris la chèvre !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Oyebi ndako oyo malamu!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-6
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
