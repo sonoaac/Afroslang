@@ -16392,6 +16392,8034 @@ export const twiLessons: Lesson[] = [
     ]
   },
   // <<< stage-2
+  // >>> stage-3 (art/lessons/twi_stage3.py)
+  {
+    "id": "tw-k3a-1",
+    "stageId": "twi-stage-3",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Sukuu: at school",
+    "titleFr": "Sukuu : à l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Mo nsɔre!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Mo nsɔre! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Class starts: \"Mo nsɔre!\" = stand up (all of you). Tap yourself.",
+        "explainFr": "La classe commence : « Mo nsɔre ! » = levez-vous. Touche-toi.",
+        "act": {
+          "scene": "school",
+          "line": "Mo nsɔre!"
+        }
+      },
+      {
+        "id": "tw-k3a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Okyerɛkyerɛfoɔ\" mean?",
+        "questionFr": "Que veut dire « Okyerɛkyerɛfoɔ » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Book",
+          "Chalk",
+          "Student",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Enseignant(e)",
+        "optionsFr": [
+          "Livre",
+          "Craie",
+          "Élève",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Okyerɛkyerɛfoɔ\" = teacher: from kyerɛ = teach, show.",
+        "explainFr": "« Okyerɛkyerɛfoɔ » = enseignant : de kyerɛ = enseigner."
+      },
+      {
+        "id": "tw-k3a1-q3",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Maakye, Owura",
+        "options": [
+          "Maakye, Owura",
+          "Da yie",
+          "Nante yie",
+          "Daabi"
+        ],
+        "explain": "\"Owura\" = sir (a man teacher), \"Awuraa\" = madam. The class says it together.",
+        "explainFr": "« Owura » = monsieur (un enseignant), « Awuraa » = madame. Toute la classe le dit."
+      },
+      {
+        "id": "tw-k3a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Sukuuni\" mean?",
+        "questionFr": "Que veut dire « Sukuuni » ?",
+        "correctAnswer": "Student",
+        "options": [
+          "Student",
+          "Teacher",
+          "Board",
+          "Book"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Élève",
+          "Enseignant(e)",
+          "Tableau",
+          "Livre"
+        ],
+        "explain": "\"Sukuuni\" = Student.",
+        "explainFr": "« Sukuuni » = Élève."
+      },
+      {
+        "id": "tw-k3a1-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Montena ase.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Montena ase. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "\"Montena ase\" = sit down (all of you). Tap your bench.",
+        "explainFr": "« Montena ase » = asseyez-vous. Touche ton banc.",
+        "act": {
+          "scene": "school",
+          "line": "Montena ase.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "tw-k3a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kotokuo\" mean?",
+        "questionFr": "Que veut dire « Kotokuo » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Teacher",
+          "Chalk",
+          "Student",
+          "Bag"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Enseignant(e)",
+          "Craie",
+          "Élève",
+          "Sac"
+        ],
+        "explain": "\"Kotokuo\" = Bag.",
+        "explainFr": "« Kotokuo » = Sac."
+      },
+      {
+        "id": "tw-k3a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bɔɔd\" mean?",
+        "questionFr": "Que veut dire « Bɔɔd » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Board",
+          "Book",
+          "Chalk",
+          "Bag"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Tableau",
+          "Livre",
+          "Craie",
+          "Sac"
+        ],
+        "explain": "\"Bɔɔd\" = Board.",
+        "explainFr": "« Bɔɔd » = Tableau."
+      },
+      {
+        "id": "tw-k3a1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fa wo kotokuo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fa wo kotokuo. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Fa\" = take, \"wo kotokuo\" = your bag.",
+        "explainFr": "« Fa » = prends, « wo kotokuo » = ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Fa wo kotokuo."
+        }
+      },
+      {
+        "id": "tw-k3a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Nwoma\" mean?",
+        "questionFr": "Que veut dire « Nwoma » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Student",
+          "Teacher",
+          "Book",
+          "Board"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Élève",
+          "Enseignant(e)",
+          "Livre",
+          "Tableau"
+        ],
+        "explain": "\"Nwoma\" = Book.",
+        "explainFr": "« Nwoma » = Livre."
+      },
+      {
+        "id": "tw-k3a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Hyire\" mean?",
+        "questionFr": "Que veut dire « Hyire » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Bag",
+          "Classroom",
+          "Teacher",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Sac",
+          "Salle de classe",
+          "Enseignant(e)",
+          "Craie"
+        ],
+        "explain": "\"Hyire\" = white clay, chalk.",
+        "explainFr": "« Hyire » = argile blanche, craie."
+      },
+      {
+        "id": "tw-k3a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kyerɛ bɔɔd no.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kyerɛ bɔɔd no. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"Kyerɛ\" = point at, show.",
+        "explainFr": "« Kyerɛ » = montre.",
+        "act": {
+          "scene": "school",
+          "line": "Kyerɛ bɔɔd no."
+        }
+      },
+      {
+        "id": "tw-k3a1-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Adesuadan\" mean?",
+        "questionFr": "Que veut dire « Adesuadan » ?",
+        "correctAnswer": "Classroom",
+        "options": [
+          "Chalk",
+          "Classroom",
+          "Bag",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Salle de classe",
+        "optionsFr": [
+          "Craie",
+          "Salle de classe",
+          "Sac",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Adesua\" = learning, \"dan\" = room.",
+        "explainFr": "« Adesua » = apprentissage, « dan » = salle."
+      },
+      {
+        "id": "tw-k3a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Twi?",
+        "questionFr": "Comment dit-on « Élève » en twi ?",
+        "correctAnswer": "Sukuuni",
+        "options": [
+          "Bɔɔd",
+          "Sukuuni",
+          "Okyerɛkyerɛfoɔ",
+          "Hyire"
+        ],
+        "explain": "\"Sukuuni\" = Student.",
+        "explainFr": "« Sukuuni » = Élève."
+      },
+      {
+        "id": "tw-k3a1-q14",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Popa bɔɔd no.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Popa bɔɔd no. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Popa\" = wipe. Fetch the duster from the table.",
+        "explainFr": "« Popa » = efface. Va chercher la brosse.",
+        "act": {
+          "scene": "school",
+          "line": "Popa bɔɔd no."
+        }
+      },
+      {
+        "id": "tw-k3a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board\" in Twi?",
+        "questionFr": "Comment dit-on « Tableau » en twi ?",
+        "correctAnswer": "Bɔɔd",
+        "options": [
+          "Okyerɛkyerɛfoɔ",
+          "Bɔɔd",
+          "Hyire",
+          "Nwoma"
+        ],
+        "explain": "\"Bɔɔd\" = Board.",
+        "explainFr": "« Bɔɔd » = Tableau."
+      },
+      {
+        "id": "tw-k3a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Twi?",
+        "questionFr": "Comment dit-on « Sac » en twi ?",
+        "correctAnswer": "Kotokuo",
+        "options": [
+          "Sukuuni",
+          "Kotokuo",
+          "Okyerɛkyerɛfoɔ",
+          "Nwoma"
+        ],
+        "explain": "\"Kotokuo\" = Bag.",
+        "explainFr": "« Kotokuo » = Sac."
+      },
+      {
+        "id": "tw-k3a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kyerɛw wo din wɔ bɔɔd no so.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kyerɛw wo din wɔ bɔɔd no so. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Kyerɛw\" = write, \"wo din\" = your name, \"wɔ bɔɔd no so\" = on the board.",
+        "explainFr": "« Kyerɛw » = écris, « wo din » = ton nom, « wɔ bɔɔd no so » = au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Kyerɛw wo din wɔ bɔɔd no so.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "tw-k3a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Twi?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en twi ?",
+        "correctAnswer": "Okyerɛkyerɛfoɔ",
+        "options": [
+          "Nwoma",
+          "Bɔɔd",
+          "Okyerɛkyerɛfoɔ",
+          "Adesuadan"
+        ],
+        "explain": "\"Okyerɛkyerɛfoɔ\" = teacher: from kyerɛ = teach, show.",
+        "explainFr": "« Okyerɛkyerɛfoɔ » = enseignant : de kyerɛ = enseigner."
+      },
+      {
+        "id": "tw-k3a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book\" in Twi?",
+        "questionFr": "Comment dit-on « Livre » en twi ?",
+        "correctAnswer": "Nwoma",
+        "options": [
+          "Okyerɛkyerɛfoɔ",
+          "Sukuuni",
+          "Nwoma",
+          "Hyire"
+        ],
+        "explain": "\"Nwoma\" = Book.",
+        "explainFr": "« Nwoma » = Livre."
+      },
+      {
+        "id": "tw-k3a1-q20",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bue wo nwoma.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bue wo nwoma. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Bue\" = open (like the door at home).",
+        "explainFr": "« Bue » = ouvre (comme la porte à la maison).",
+        "act": {
+          "scene": "school",
+          "line": "Bue wo nwoma."
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k3a-2",
+    "stageId": "twi-stage-3",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ama's food stall",
+    "titleFr": "L'étal d'Ama",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Mepa wo kyɛw, ma me aburoo.\"",
+        "questionFr": "Fais ce que demande Ama : « Mepa wo kyɛw, ma me aburoo. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Ma me aburoo\" = give me corn.",
+        "explainFr": "« Ma me aburoo » = donne-moi du maïs.",
+        "act": {
+          "scene": "food",
+          "line": "Mepa wo kyɛw, ma me aburoo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k3a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Aburoo\" mean?",
+        "questionFr": "Que veut dire « Aburoo » ?",
+        "correctAnswer": "Corn, maize",
+        "options": [
+          "Market, stall",
+          "How much is it?",
+          "Money",
+          "Corn, maize"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Marché, étal",
+          "Combien ça coûte ?",
+          "Argent",
+          "Maïs"
+        ],
+        "explain": "\"Aburoo\" = maize: roasted corn with coconut is a street snack.",
+        "explainFr": "« Aburoo » = maïs : grillé avec de la noix de coco, c'est un en-cas."
+      },
+      {
+        "id": "tw-k3a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mako\" mean?",
+        "questionFr": "Que veut dire « Mako » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Money",
+          "Plantain",
+          "Corn, maize",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Argent",
+          "Banane plantain",
+          "Maïs",
+          "Piment"
+        ],
+        "explain": "\"Mako\" = Pepper.",
+        "explainFr": "« Mako » = Piment."
+      },
+      {
+        "id": "tw-k3a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Ma me mako.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Ma me mako. »",
+        "correctAnswer": "Give the pepper",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne le piment",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Mako\" = pepper.",
+        "explainFr": "« Mako » = piment.",
+        "act": {
+          "scene": "food",
+          "line": "Ma me mako.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k3a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Brɔdeɛ\" mean?",
+        "questionFr": "Que veut dire « Brɔdeɛ » ?",
+        "correctAnswer": "Plantain",
+        "options": [
+          "Pepper",
+          "Food",
+          "Market, stall",
+          "Plantain"
+        ],
+        "correctAnswerFr": "Banane plantain",
+        "optionsFr": [
+          "Piment",
+          "Nourriture",
+          "Marché, étal",
+          "Banane plantain"
+        ],
+        "explain": "\"Brɔdeɛ\" = Plantain.",
+        "explainFr": "« Brɔdeɛ » = Banane plantain."
+      },
+      {
+        "id": "tw-k3a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sika\" mean?",
+        "questionFr": "Que veut dire « Sika » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Plantain",
+          "Food",
+          "Pepper",
+          "Money"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Banane plantain",
+          "Nourriture",
+          "Piment",
+          "Argent"
+        ],
+        "explain": "\"Sika\" = money, and gold.",
+        "explainFr": "« Sika » = argent, et or."
+      },
+      {
+        "id": "tw-k3a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Mepɛ brɔdeɛ, mepa wo kyɛw.\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Mepɛ brɔdeɛ, mepa wo kyɛw. »",
+        "correctAnswer": "Give the plantain",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne la banane plantain",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Mepɛ\" = I want, \"brɔdeɛ\" = plantain.",
+        "explainFr": "« Mepɛ » = je veux, « brɔdeɛ » = plantain.",
+        "act": {
+          "scene": "food",
+          "line": "Mepɛ brɔdeɛ, mepa wo kyɛw.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k3a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Aduane\" mean?",
+        "questionFr": "Que veut dire « Aduane » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Food",
+          "How much is it?",
+          "Market, stall",
+          "Money"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Nourriture",
+          "Combien ça coûte ?",
+          "Marché, étal",
+          "Argent"
+        ],
+        "explain": "\"Aduane\" = Food.",
+        "explainFr": "« Aduane » = Nourriture."
+      },
+      {
+        "id": "tw-k3a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ sɛn?\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ sɛn? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "Money",
+          "How much is it?",
+          "Food",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Argent",
+          "Combien ça coûte ?",
+          "Nourriture",
+          "Piment"
+        ],
+        "explain": "\"Ɛyɛ sɛn?\" = How much is it?",
+        "explainFr": "« Ɛyɛ sɛn? » = Combien ça coûte ?"
+      },
+      {
+        "id": "tw-k3a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Gye sika no.\"",
+        "questionFr": "Fais ce que demande Ama : « Gye sika no. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Gye sika no\" = take the money.",
+        "explainFr": "« Gye sika no » = prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Gye sika no.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "tw-k3a2-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Dwa\" mean?",
+        "questionFr": "Que veut dire « Dwa » ?",
+        "correctAnswer": "Market, stall",
+        "options": [
+          "Food",
+          "Pepper",
+          "Corn, maize",
+          "Market, stall"
+        ],
+        "correctAnswerFr": "Marché, étal",
+        "optionsFr": [
+          "Nourriture",
+          "Piment",
+          "Maïs",
+          "Marché, étal"
+        ],
+        "explain": "\"Dwa\" = Market, stall.",
+        "explainFr": "« Dwa » = Marché, étal."
+      },
+      {
+        "id": "tw-k3a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, maize\" in Twi?",
+        "questionFr": "Comment dit-on « Maïs » en twi ?",
+        "correctAnswer": "Aburoo",
+        "options": [
+          "Aburoo",
+          "Mako",
+          "Brɔdeɛ",
+          "Sika"
+        ],
+        "explain": "\"Aburoo\" = maize: roasted corn with coconut is a street snack.",
+        "explainFr": "« Aburoo » = maïs : grillé avec de la noix de coco, c'est un en-cas."
+      },
+      {
+        "id": "tw-k3a2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Ma me bayerɛ, me ba.\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Ma me bayerɛ, me ba. »",
+        "correctAnswer": "Give the yam",
+        "options": [
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne l'igname",
+        "optionsFr": [
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Bayerɛ\" = yam (the big root on the stall).",
+        "explainFr": "« Bayerɛ » = igname.",
+        "act": {
+          "scene": "food",
+          "line": "Ma me bayerɛ, me ba.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k3a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plantain\" in Twi?",
+        "questionFr": "Comment dit-on « Banane plantain » en twi ?",
+        "correctAnswer": "Brɔdeɛ",
+        "options": [
+          "Aduane",
+          "Dwa",
+          "Brɔdeɛ",
+          "Mako"
+        ],
+        "explain": "\"Brɔdeɛ\" = Plantain.",
+        "explainFr": "« Brɔdeɛ » = Banane plantain."
+      },
+      {
+        "id": "tw-k3a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Twi?",
+        "questionFr": "Comment dit-on « Piment » en twi ?",
+        "correctAnswer": "Mako",
+        "options": [
+          "Brɔdeɛ",
+          "Dwa",
+          "Mako",
+          "Ɛyɛ sɛn?"
+        ],
+        "explain": "\"Mako\" = Pepper.",
+        "explainFr": "« Mako » = Piment."
+      },
+      {
+        "id": "tw-k3a2-q16",
+        "type": "multiple-choice",
+        "question": "A customer asks \"Ɛyɛ sɛn?\" What does she want to know?",
+        "questionFr": "Une cliente demande « Ɛyɛ sɛn ? » Que veut-elle savoir ?",
+        "correctAnswer": "The price",
+        "options": [
+          "The price",
+          "Your name",
+          "The time",
+          "The way home"
+        ],
+        "correctAnswerFr": "Le prix",
+        "optionsFr": [
+          "Le prix",
+          "Ton nom",
+          "L'heure",
+          "Le chemin de la maison"
+        ],
+        "explain": "\"Ɛyɛ sɛn?\" = how much is it? The answer is in cedis: \"Sidi enum\" = five cedis.",
+        "explainFr": "« Ɛyɛ sɛn ? » = combien ? On répond en cédis : « Sidi enum » = cinq cédis.",
+        "talk": {
+          "who": "ada",
+          "line": "Ɛyɛ sɛn?",
+          "reply": "Sidi enum!"
+        }
+      },
+      {
+        "id": "tw-k3a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Twi?",
+        "questionFr": "Comment dit-on « Nourriture » en twi ?",
+        "correctAnswer": "Aduane",
+        "options": [
+          "Mako",
+          "Aduane",
+          "Dwa",
+          "Ɛyɛ sɛn?"
+        ],
+        "explain": "\"Aduane\" = Food.",
+        "explainFr": "« Aduane » = Nourriture."
+      },
+      {
+        "id": "tw-k3a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Twi?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en twi ?",
+        "correctAnswer": "Ɛyɛ sɛn?",
+        "options": [
+          "Sika",
+          "Ɛyɛ sɛn?",
+          "Mako",
+          "Brɔdeɛ"
+        ],
+        "explain": "\"Ɛyɛ sɛn?\" = How much is it?",
+        "explainFr": "« Ɛyɛ sɛn? » = Combien ça coûte ?"
+      },
+      {
+        "id": "tw-k3a2-q19",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Medaase! Gye sika no.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Medaase! Gye sika no. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Last customer: take the money. Well done at the stall!",
+        "explainFr": "Dernier client : prends l'argent. Bravo à l'étal !",
+        "act": {
+          "scene": "food",
+          "line": "Medaase! Gye sika no.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "tw-k3a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Twi?",
+        "questionFr": "Comment dit-on « Argent » en twi ?",
+        "correctAnswer": "Sika",
+        "options": [
+          "Brɔdeɛ",
+          "Sika",
+          "Dwa",
+          "Ɛyɛ sɛn?"
+        ],
+        "explain": "\"Sika\" = money, and gold.",
+        "explainFr": "« Sika » = argent, et or."
+      }
+    ]
+  },
+  {
+    "id": "tw-k3a-3",
+    "stageId": "twi-stage-3",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Gyaade: in Maame's kitchen",
+    "titleFr": "Gyaade : dans la cuisine de Maame",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3a3-q1",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Fa nnyina bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Fa nnyina bra. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "\"Nnyina\" = firewood, for the fire.",
+        "explainFr": "« Nnyina » = bois de chauffe, pour le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa nnyina bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k3a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nnyina\" mean?",
+        "questionFr": "Que veut dire « Nnyina » ?",
+        "correctAnswer": "Firewood",
+        "options": [
+          "Plate",
+          "Fire",
+          "Kitchen",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Bois de chauffe",
+        "optionsFr": [
+          "Assiette",
+          "Feu",
+          "Cuisine",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Nnyina\" = Firewood.",
+        "explainFr": "« Nnyina » = Bois de chauffe."
+      },
+      {
+        "id": "tw-k3a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nkyene\" mean?",
+        "questionFr": "Que veut dire « Nkyene » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Firewood",
+          "Fire",
+          "Salt",
+          "Come and eat"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Feu",
+          "Sel",
+          "Viens manger"
+        ],
+        "explain": "\"Nkyene\" = Salt.",
+        "explainFr": "« Nkyene » = Sel."
+      },
+      {
+        "id": "tw-k3a3-q4",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Fa nkyene bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Fa nkyene bra. »",
+        "correctAnswer": "Bring the salt",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte le sel",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Nkyene\" = salt.",
+        "explainFr": "« Nkyene » = sel.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa nkyene bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k3a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Prɛte\" mean?",
+        "questionFr": "Que veut dire « Prɛte » ?",
+        "correctAnswer": "Plate",
+        "options": [
+          "Come and eat",
+          "Kitchen",
+          "The food is ready",
+          "Plate"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Viens manger",
+          "Cuisine",
+          "Le repas est prêt",
+          "Assiette"
+        ],
+        "explain": "\"Prɛte\" = Plate.",
+        "explainFr": "« Prɛte » = Assiette."
+      },
+      {
+        "id": "tw-k3a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gyaade\" mean?",
+        "questionFr": "Que veut dire « Gyaade » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Fire",
+          "Kitchen",
+          "Salt",
+          "Come and eat"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Feu",
+          "Cuisine",
+          "Sel",
+          "Viens manger"
+        ],
+        "explain": "\"Gya\" = fire, \"gyaade\" = the fire place, kitchen.",
+        "explainFr": "« Gya » = feu, « gyaade » = la cuisine."
+      },
+      {
+        "id": "tw-k3a3-q7",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Fa mako bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Fa mako bra. »",
+        "correctAnswer": "Bring the pepper",
+        "options": [
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring water",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Apporte le piment",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte de l'eau",
+          "Lève-toi"
+        ],
+        "explain": "\"Mako\" = pepper: for the soup.",
+        "explainFr": "« Mako » = piment : pour la soupe.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa mako bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k3a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gya\" mean?",
+        "questionFr": "Que veut dire « Gya » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Firewood",
+          "Plate",
+          "The food is ready",
+          "Fire"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Assiette",
+          "Le repas est prêt",
+          "Feu"
+        ],
+        "explain": "\"Gya\" = Fire.",
+        "explainFr": "« Gya » = Feu."
+      },
+      {
+        "id": "tw-k3a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Aduane no ahyɛ\" mean?",
+        "questionFr": "Que veut dire « Aduane no ahyɛ » ?",
+        "correctAnswer": "The food is ready",
+        "options": [
+          "Plate",
+          "The food is ready",
+          "Come and eat",
+          "Salt"
+        ],
+        "correctAnswerFr": "Le repas est prêt",
+        "optionsFr": [
+          "Assiette",
+          "Le repas est prêt",
+          "Viens manger",
+          "Sel"
+        ],
+        "explain": "\"Aduane no ahyɛ\" = The food is ready.",
+        "explainFr": "« Aduane no ahyɛ » = Le repas est prêt."
+      },
+      {
+        "id": "tw-k3a3-q10",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Fa nsuo bra.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Fa nsuo bra. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Nsuo\" = water.",
+        "explainFr": "« Nsuo » = eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa nsuo bra.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k3a3-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Bra bɛdidi\" mean?",
+        "questionFr": "Que veut dire « Bra bɛdidi » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "Firewood",
+          "The food is ready",
+          "Come and eat",
+          "Plate"
+        ],
+        "correctAnswerFr": "Viens manger",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Le repas est prêt",
+          "Viens manger",
+          "Assiette"
+        ],
+        "explain": "\"Bra bɛdidi\" = come and eat: the call to every meal.",
+        "explainFr": "« Bra bɛdidi » = viens manger : l'appel à chaque repas."
+      },
+      {
+        "id": "tw-k3a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Twi?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en twi ?",
+        "correctAnswer": "Nnyina",
+        "options": [
+          "Prɛte",
+          "Nnyina",
+          "Bra bɛdidi",
+          "Aduane no ahyɛ"
+        ],
+        "explain": "\"Nnyina\" = Firewood.",
+        "explainFr": "« Nnyina » = Bois de chauffe."
+      },
+      {
+        "id": "tw-k3a3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Fa prɛte no bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Fa prɛte no bra. »",
+        "correctAnswer": "Bring the plates",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte les assiettes",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Prɛte\" = plate.",
+        "explainFr": "« Prɛte » = assiette.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa prɛte no bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k3a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate\" in Twi?",
+        "questionFr": "Comment dit-on « Assiette » en twi ?",
+        "correctAnswer": "Prɛte",
+        "options": [
+          "Aduane no ahyɛ",
+          "Prɛte",
+          "Bra bɛdidi",
+          "Gyaade"
+        ],
+        "explain": "\"Prɛte\" = Plate.",
+        "explainFr": "« Prɛte » = Assiette."
+      },
+      {
+        "id": "tw-k3a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"The food is ready\" in Twi?",
+        "questionFr": "Comment dit-on « Le repas est prêt » en twi ?",
+        "correctAnswer": "Aduane no ahyɛ",
+        "options": [
+          "Aduane no ahyɛ",
+          "Prɛte",
+          "Bra bɛdidi",
+          "Nkyene"
+        ],
+        "explain": "\"Aduane no ahyɛ\" = The food is ready.",
+        "explainFr": "« Aduane no ahyɛ » = Le repas est prêt."
+      },
+      {
+        "id": "tw-k3a3-q16",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Aduane no ahyɛ. Fa bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Aduane no ahyɛ. Fa bra. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Aduane no ahyɛ\" = the food is ready; \"fa bra\" = bring it.",
+        "explainFr": "« Aduane no ahyɛ » = le repas est prêt ; « fa bra » = apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Aduane no ahyɛ. Fa bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k3a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Twi?",
+        "questionFr": "Comment dit-on « Sel » en twi ?",
+        "correctAnswer": "Nkyene",
+        "options": [
+          "Gya",
+          "Aduane no ahyɛ",
+          "Nkyene",
+          "Prɛte"
+        ],
+        "explain": "\"Nkyene\" = Salt.",
+        "explainFr": "« Nkyene » = Sel."
+      },
+      {
+        "id": "tw-k3a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Twi?",
+        "questionFr": "Comment dit-on « Cuisine » en twi ?",
+        "correctAnswer": "Gyaade",
+        "options": [
+          "Gyaade",
+          "Aduane no ahyɛ",
+          "Nkyene",
+          "Gya"
+        ],
+        "explain": "\"Gya\" = fire, \"gyaade\" = the fire place, kitchen.",
+        "explainFr": "« Gya » = feu, « gyaade » = la cuisine."
+      },
+      {
+        "id": "tw-k3a3-q19",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Bra bɛdidi! Fa, na tena ase.\"",
+        "questionFr": "Fais ce que demande Ama : « Bra bɛdidi! Fa, na tena ase. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Bra bɛdidi\" = come and eat; \"fa, na tena ase\" = take it and sit.",
+        "explainFr": "« Bra bɛdidi » = viens manger ; « fa, na tena ase » = prends-le et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bra bɛdidi! Fa, na tena ase.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k3a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Twi?",
+        "questionFr": "Comment dit-on « Feu » en twi ?",
+        "correctAnswer": "Gya",
+        "options": [
+          "Aduane no ahyɛ",
+          "Nnyina",
+          "Gyaade",
+          "Gya"
+        ],
+        "explain": "\"Gya\" = Fire.",
+        "explainFr": "« Gya » = Feu."
+      }
+    ]
+  },
+  {
+    "id": "tw-k3a-4",
+    "stageId": "twi-stage-3",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kan: counting to ten",
+    "titleFr": "Kan : compter jusqu'à dix",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Nsia\" mean?",
+        "questionFr": "Que veut dire « Nsia » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Seven",
+          "Six",
+          "Count",
+          "Ten"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Sept",
+          "Six",
+          "Compter",
+          "Dix"
+        ],
+        "explain": "\"Nsia\" = Six.",
+        "explainFr": "« Nsia » = Six."
+      },
+      {
+        "id": "tw-k3a4-q2",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Ma me brɔdeɛ mmienu.\" Give the right number.",
+        "questionFr": "Ama demande : « Ma me brɔdeɛ mmienu. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Brɔdeɛ mmienu = two plantains. The number comes AFTER the thing.",
+        "explainFr": "Brɔdeɛ mmienu = deux plantains. Le nombre vient APRÈS la chose.",
+        "act": {
+          "scene": "food",
+          "line": "Ma me brɔdeɛ mmienu.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "tw-k3a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nson\" mean?",
+        "questionFr": "Que veut dire « Nson » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Nine",
+          "Eight",
+          "Six",
+          "Seven"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Neuf",
+          "Huit",
+          "Six",
+          "Sept"
+        ],
+        "explain": "\"Nson\" = Seven.",
+        "explainFr": "« Nson » = Sept."
+      },
+      {
+        "id": "tw-k3a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nwɔtwe\" mean?",
+        "questionFr": "Que veut dire « Nwɔtwe » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Six",
+          "Eight",
+          "Seven",
+          "Ten"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Six",
+          "Huit",
+          "Sept",
+          "Dix"
+        ],
+        "explain": "\"Nwɔtwe\" = Eight.",
+        "explainFr": "« Nwɔtwe » = Huit."
+      },
+      {
+        "id": "tw-k3a4-q5",
+        "type": "multiple-choice",
+        "question": "Nana Owusu asks: \"Brɔdeɛ mmiɛnsa, mepa wo kyɛw.\" Give the right number.",
+        "questionFr": "Nana Owusu demande : « Brɔdeɛ mmiɛnsa, mepa wo kyɛw. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three plantains.",
+        "explainFr": "Trois plantains.",
+        "act": {
+          "scene": "food",
+          "line": "Brɔdeɛ mmiɛnsa, mepa wo kyɛw.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "tw-k3a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nkron\" mean?",
+        "questionFr": "Que veut dire « Nkron » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Six",
+          "Ten",
+          "Nine",
+          "Seven"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Six",
+          "Dix",
+          "Neuf",
+          "Sept"
+        ],
+        "explain": "\"Nkron\" = Nine.",
+        "explainFr": "« Nkron » = Neuf."
+      },
+      {
+        "id": "tw-k3a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Du\" mean?",
+        "questionFr": "Que veut dire « Du » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Count",
+          "Eight",
+          "Ten",
+          "Seven"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Compter",
+          "Huit",
+          "Dix",
+          "Sept"
+        ],
+        "explain": "\"Du\" = Ten.",
+        "explainFr": "« Du » = Dix."
+      },
+      {
+        "id": "tw-k3a4-q8",
+        "type": "multiple-choice",
+        "question": "Kwabena asks: \"Mepɛ mako ɛnan.\" Give the right number.",
+        "questionFr": "Kwabena demande : « Mepɛ mako ɛnan. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Ɛnan\" = four.",
+        "explainFr": "« Ɛnan » = quatre.",
+        "act": {
+          "scene": "food",
+          "line": "Mepɛ mako ɛnan.",
+          "npc": "ugo",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "tw-k3a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kan\" mean?",
+        "questionFr": "Que veut dire « Kan » ?",
+        "correctAnswer": "Count",
+        "options": [
+          "Nine",
+          "Six",
+          "Count",
+          "Seven"
+        ],
+        "correctAnswerFr": "Compter",
+        "optionsFr": [
+          "Neuf",
+          "Six",
+          "Compter",
+          "Sept"
+        ],
+        "explain": "\"Kan\" = Count.",
+        "explainFr": "« Kan » = Compter."
+      },
+      {
+        "id": "tw-k3a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Twi?",
+        "questionFr": "Comment dit-on « Huit » en twi ?",
+        "correctAnswer": "Nwɔtwe",
+        "options": [
+          "Kan",
+          "Nwɔtwe",
+          "Du",
+          "Nson"
+        ],
+        "explain": "\"Nwɔtwe\" = Eight.",
+        "explainFr": "« Nwɔtwe » = Huit."
+      },
+      {
+        "id": "tw-k3a4-q11",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Fa prɛte enum bra.\" Give the right number.",
+        "questionFr": "Ama demande : « Fa prɛte enum bra. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the family dinner.",
+        "explainFr": "Cinq assiettes pour le dîner.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa prɛte enum bra.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "tw-k3a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six\" in Twi?",
+        "questionFr": "Comment dit-on « Six » en twi ?",
+        "correctAnswer": "Nsia",
+        "options": [
+          "Nkron",
+          "Kan",
+          "Nsia",
+          "Du"
+        ],
+        "explain": "\"Nsia\" = Six.",
+        "explainFr": "« Nsia » = Six."
+      },
+      {
+        "id": "tw-k3a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven\" in Twi?",
+        "questionFr": "Comment dit-on « Sept » en twi ?",
+        "correctAnswer": "Nson",
+        "options": [
+          "Kan",
+          "Du",
+          "Nwɔtwe",
+          "Nson"
+        ],
+        "explain": "\"Nson\" = Seven.",
+        "explainFr": "« Nson » = Sept."
+      },
+      {
+        "id": "tw-k3a4-q14",
+        "type": "multiple-choice",
+        "question": "Nana Owusu asks: \"Ma me mako nsia.\" Give the right number.",
+        "questionFr": "Nana Owusu demande : « Ma me mako nsia. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "\"Nsia\" = six.",
+        "explainFr": "« Nsia » = six.",
+        "act": {
+          "scene": "food",
+          "line": "Ma me mako nsia.",
+          "npc": "elder",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "tw-k3a4-q15",
+        "type": "type-answer",
+        "question": "Type \"Six\" in Twi",
+        "questionFr": "Écris « Six » en twi",
+        "correctAnswer": "Nsia",
+        "explain": "\"Nsia\" = Six.",
+        "explainFr": "« Nsia » = Six."
+      },
+      {
+        "id": "tw-k3a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Twi?",
+        "questionFr": "Comment dit-on « Neuf » en twi ?",
+        "correctAnswer": "Nkron",
+        "options": [
+          "Nkron",
+          "Nwɔtwe",
+          "Du",
+          "Kan"
+        ],
+        "explain": "\"Nkron\" = Nine.",
+        "explainFr": "« Nkron » = Neuf."
+      },
+      {
+        "id": "tw-k3a4-q17",
+        "type": "multiple-choice",
+        "question": "Kwabena asks: \"Brɔdeɛ nson, me ba!\" Give the right number.",
+        "questionFr": "Kwabena demande : « Brɔdeɛ nson, me ba! » Donne le bon nombre.",
+        "correctAnswer": "7",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "explain": "\"Nson\" = seven.",
+        "explainFr": "« Nson » = sept.",
+        "act": {
+          "scene": "food",
+          "line": "Brɔdeɛ nson, me ba!",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "tw-k3a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten\" in Twi?",
+        "questionFr": "Comment dit-on « Dix » en twi ?",
+        "correctAnswer": "Du",
+        "options": [
+          "Kan",
+          "Nwɔtwe",
+          "Nsia",
+          "Du"
+        ],
+        "explain": "\"Du\" = Ten.",
+        "explainFr": "« Du » = Dix."
+      },
+      {
+        "id": "tw-k3a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count\" in Twi?",
+        "questionFr": "Comment dit-on « Compter » en twi ?",
+        "correctAnswer": "Kan",
+        "options": [
+          "Nwɔtwe",
+          "Kan",
+          "Nson",
+          "Du"
+        ],
+        "explain": "\"Kan\" = Count.",
+        "explainFr": "« Kan » = Compter."
+      },
+      {
+        "id": "tw-k3a4-q20",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Mako du, mepa wo kyɛw.\" Give the right number.",
+        "questionFr": "Ama demande : « Mako du, mepa wo kyɛw. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Du\" = ten. You can count to ten!",
+        "explainFr": "« Du » = dix. Tu sais compter jusqu'à dix !",
+        "act": {
+          "scene": "food",
+          "line": "Mako du, mepa wo kyɛw.",
+          "npc": "woman",
+          "count": "pepper"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k3a-5",
+    "stageId": "twi-stage-3",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the school chest",
+    "titleFr": "Révision : le coffre de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3a5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Gye sika no.\"",
+        "questionFr": "Fais ce que demande Ama : « Gye sika no. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Gye sika no\" = take the money.",
+        "explainFr": "« Gye sika no » = prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Gye sika no.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "tw-k3a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Gya\" mean?",
+        "questionFr": "Que veut dire « Gya » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Firewood",
+          "Plate",
+          "The food is ready",
+          "Fire"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Assiette",
+          "Le repas est prêt",
+          "Feu"
+        ],
+        "explain": "\"Gya\" = Fire.",
+        "explainFr": "« Gya » = Feu."
+      },
+      {
+        "id": "tw-k3a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Gyaade\" mean?",
+        "questionFr": "Que veut dire « Gyaade » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Fire",
+          "Kitchen",
+          "Salt",
+          "Come and eat"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Feu",
+          "Cuisine",
+          "Sel",
+          "Viens manger"
+        ],
+        "explain": "\"Gya\" = fire, \"gyaade\" = the fire place, kitchen.",
+        "explainFr": "« Gya » = feu, « gyaade » = la cuisine."
+      },
+      {
+        "id": "tw-k3a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten\" in Twi?",
+        "questionFr": "Comment dit-on « Dix » en twi ?",
+        "correctAnswer": "Du",
+        "options": [
+          "Kan",
+          "Nwɔtwe",
+          "Nsia",
+          "Du"
+        ],
+        "explain": "\"Du\" = Ten.",
+        "explainFr": "« Du » = Dix."
+      },
+      {
+        "id": "tw-k3a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six\" in Twi?",
+        "questionFr": "Comment dit-on « Six » en twi ?",
+        "correctAnswer": "Nsia",
+        "options": [
+          "Nkron",
+          "Kan",
+          "Nsia",
+          "Du"
+        ],
+        "explain": "\"Nsia\" = Six.",
+        "explainFr": "« Nsia » = Six."
+      },
+      {
+        "id": "tw-k3a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Twi?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en twi ?",
+        "correctAnswer": "Okyerɛkyerɛfoɔ",
+        "options": [
+          "Nwoma",
+          "Bɔɔd",
+          "Okyerɛkyerɛfoɔ",
+          "Adesuadan"
+        ],
+        "explain": "\"Okyerɛkyerɛfoɔ\" = teacher: from kyerɛ = teach, show.",
+        "explainFr": "« Okyerɛkyerɛfoɔ » = enseignant : de kyerɛ = enseigner."
+      },
+      {
+        "id": "tw-k3a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Prɛte\" mean?",
+        "questionFr": "Que veut dire « Prɛte » ?",
+        "correctAnswer": "Plate",
+        "options": [
+          "Come and eat",
+          "Kitchen",
+          "The food is ready",
+          "Plate"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Viens manger",
+          "Cuisine",
+          "Le repas est prêt",
+          "Assiette"
+        ],
+        "explain": "\"Prɛte\" = Plate.",
+        "explainFr": "« Prɛte » = Assiette."
+      },
+      {
+        "id": "tw-k3a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board\" in Twi?",
+        "questionFr": "Comment dit-on « Tableau » en twi ?",
+        "correctAnswer": "Bɔɔd",
+        "options": [
+          "Okyerɛkyerɛfoɔ",
+          "Bɔɔd",
+          "Hyire",
+          "Nwoma"
+        ],
+        "explain": "\"Bɔɔd\" = Board.",
+        "explainFr": "« Bɔɔd » = Tableau."
+      },
+      {
+        "id": "tw-k3a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ sɛn?\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ sɛn? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "Money",
+          "How much is it?",
+          "Food",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Argent",
+          "Combien ça coûte ?",
+          "Nourriture",
+          "Piment"
+        ],
+        "explain": "\"Ɛyɛ sɛn?\" = How much is it?",
+        "explainFr": "« Ɛyɛ sɛn? » = Combien ça coûte ?"
+      },
+      {
+        "id": "tw-k3a5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Aduane no ahyɛ. Fa bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Aduane no ahyɛ. Fa bra. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Aduane no ahyɛ\" = the food is ready; \"fa bra\" = bring it.",
+        "explainFr": "« Aduane no ahyɛ » = le repas est prêt ; « fa bra » = apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Aduane no ahyɛ. Fa bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k3a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Nsia\" mean?",
+        "questionFr": "Que veut dire « Nsia » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Seven",
+          "Six",
+          "Count",
+          "Ten"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Sept",
+          "Six",
+          "Compter",
+          "Dix"
+        ],
+        "explain": "\"Nsia\" = Six.",
+        "explainFr": "« Nsia » = Six."
+      },
+      {
+        "id": "tw-k3a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Twi?",
+        "questionFr": "Comment dit-on « Argent » en twi ?",
+        "correctAnswer": "Sika",
+        "options": [
+          "Brɔdeɛ",
+          "Sika",
+          "Dwa",
+          "Ɛyɛ sɛn?"
+        ],
+        "explain": "\"Sika\" = money, and gold.",
+        "explainFr": "« Sika » = argent, et or."
+      },
+      {
+        "id": "tw-k3a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Twi?",
+        "questionFr": "Comment dit-on « Huit » en twi ?",
+        "correctAnswer": "Nwɔtwe",
+        "options": [
+          "Kan",
+          "Nwɔtwe",
+          "Du",
+          "Nson"
+        ],
+        "explain": "\"Nwɔtwe\" = Eight.",
+        "explainFr": "« Nwɔtwe » = Huit."
+      },
+      {
+        "id": "tw-k3a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Twi?",
+        "questionFr": "Comment dit-on « Sac » en twi ?",
+        "correctAnswer": "Kotokuo",
+        "options": [
+          "Sukuuni",
+          "Kotokuo",
+          "Okyerɛkyerɛfoɔ",
+          "Nwoma"
+        ],
+        "explain": "\"Kotokuo\" = Bag.",
+        "explainFr": "« Kotokuo » = Sac."
+      },
+      {
+        "id": "tw-k3a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Adesuadan\" mean?",
+        "questionFr": "Que veut dire « Adesuadan » ?",
+        "correctAnswer": "Classroom",
+        "options": [
+          "Chalk",
+          "Classroom",
+          "Bag",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Salle de classe",
+        "optionsFr": [
+          "Craie",
+          "Salle de classe",
+          "Sac",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Adesua\" = learning, \"dan\" = room.",
+        "explainFr": "« Adesua » = apprentissage, « dan » = salle."
+      },
+      {
+        "id": "tw-k3a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Twi?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en twi ?",
+        "correctAnswer": "Ɛyɛ sɛn?",
+        "options": [
+          "Sika",
+          "Ɛyɛ sɛn?",
+          "Mako",
+          "Brɔdeɛ"
+        ],
+        "explain": "\"Ɛyɛ sɛn?\" = How much is it?",
+        "explainFr": "« Ɛyɛ sɛn? » = Combien ça coûte ?"
+      },
+      {
+        "id": "tw-k3a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, maize\" in Twi?",
+        "questionFr": "Comment dit-on « Maïs » en twi ?",
+        "correctAnswer": "Aburoo",
+        "options": [
+          "Aburoo",
+          "Mako",
+          "Brɔdeɛ",
+          "Sika"
+        ],
+        "explain": "\"Aburoo\" = maize: roasted corn with coconut is a street snack.",
+        "explainFr": "« Aburoo » = maïs : grillé avec de la noix de coco, c'est un en-cas."
+      },
+      {
+        "id": "tw-k3a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Nnyina\" mean?",
+        "questionFr": "Que veut dire « Nnyina » ?",
+        "correctAnswer": "Firewood",
+        "options": [
+          "Plate",
+          "Fire",
+          "Kitchen",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Bois de chauffe",
+        "optionsFr": [
+          "Assiette",
+          "Feu",
+          "Cuisine",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Nnyina\" = Firewood.",
+        "explainFr": "« Nnyina » = Bois de chauffe."
+      },
+      {
+        "id": "tw-k3a5-q19",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Fa prɛte enum bra.\" Give the right number.",
+        "questionFr": "Ama demande : « Fa prɛte enum bra. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the family dinner.",
+        "explainFr": "Cinq assiettes pour le dîner.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa prɛte enum bra.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "tw-k3a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bue wo nwoma.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bue wo nwoma. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Bue\" = open (like the door at home).",
+        "explainFr": "« Bue » = ouvre (comme la porte à la maison).",
+        "act": {
+          "scene": "school",
+          "line": "Bue wo nwoma."
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k3a-6",
+    "stageId": "twi-stage-3",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "School, stall and home: a full day",
+    "titleFr": "L'école, l'étal et la maison : une journée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3a6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Mo nsɔre! Maakye!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Mo nsɔre! Maakye! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Morning at school: stand up for the teacher.",
+        "explainFr": "Le matin à l'école : lève-toi pour l'enseignant.",
+        "act": {
+          "scene": "school",
+          "line": "Mo nsɔre! Maakye!"
+        }
+      },
+      {
+        "id": "tw-k3a6-q2",
+        "type": "type-answer",
+        "question": "Type \"Six\" in Twi",
+        "questionFr": "Écris « Six » en twi",
+        "correctAnswer": "Nsia",
+        "explain": "\"Nsia\" = Six.",
+        "explainFr": "« Nsia » = Six."
+      },
+      {
+        "id": "tw-k3a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nson\" mean?",
+        "questionFr": "Que veut dire « Nson » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Nine",
+          "Eight",
+          "Six",
+          "Seven"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Neuf",
+          "Huit",
+          "Six",
+          "Sept"
+        ],
+        "explain": "\"Nson\" = Seven.",
+        "explainFr": "« Nson » = Sept."
+      },
+      {
+        "id": "tw-k3a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bue wo nwoma.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bue wo nwoma. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book.",
+        "explainFr": "Ouvre ton livre.",
+        "act": {
+          "scene": "school",
+          "line": "Bue wo nwoma."
+        }
+      },
+      {
+        "id": "tw-k3a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Twi?",
+        "questionFr": "Comment dit-on « Sac » en twi ?",
+        "correctAnswer": "Kotokuo",
+        "options": [
+          "Sukuuni",
+          "Kotokuo",
+          "Okyerɛkyerɛfoɔ",
+          "Nwoma"
+        ],
+        "explain": "\"Kotokuo\" = Bag.",
+        "explainFr": "« Kotokuo » = Sac."
+      },
+      {
+        "id": "tw-k3a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Twi?",
+        "questionFr": "Comment dit-on « Sel » en twi ?",
+        "correctAnswer": "Nkyene",
+        "options": [
+          "Gya",
+          "Aduane no ahyɛ",
+          "Nkyene",
+          "Prɛte"
+        ],
+        "explain": "\"Nkyene\" = Salt.",
+        "explainFr": "« Nkyene » = Sel."
+      },
+      {
+        "id": "tw-k3a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Ma me aburoo.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Ma me aburoo. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "After school, at Ama's stall.",
+        "explainFr": "Après l'école, à l'étal d'Ama.",
+        "act": {
+          "scene": "food",
+          "line": "Ma me aburoo.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k3a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sukuuni\" mean?",
+        "questionFr": "Que veut dire « Sukuuni » ?",
+        "correctAnswer": "Student",
+        "options": [
+          "Student",
+          "Teacher",
+          "Board",
+          "Book"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Élève",
+          "Enseignant(e)",
+          "Tableau",
+          "Livre"
+        ],
+        "explain": "\"Sukuuni\" = Student.",
+        "explainFr": "« Sukuuni » = Élève."
+      },
+      {
+        "id": "tw-k3a6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Adesuadan\" mean?",
+        "questionFr": "Que veut dire « Adesuadan » ?",
+        "correctAnswer": "Classroom",
+        "options": [
+          "Chalk",
+          "Classroom",
+          "Bag",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Salle de classe",
+        "optionsFr": [
+          "Craie",
+          "Salle de classe",
+          "Sac",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Adesua\" = learning, \"dan\" = room.",
+        "explainFr": "« Adesua » = apprentissage, « dan » = salle."
+      },
+      {
+        "id": "tw-k3a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Gye sika no.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Gye sika no. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Gye sika no.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "tw-k3a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Mako\" mean?",
+        "questionFr": "Que veut dire « Mako » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Money",
+          "Plantain",
+          "Corn, maize",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Argent",
+          "Banane plantain",
+          "Maïs",
+          "Piment"
+        ],
+        "explain": "\"Mako\" = Pepper.",
+        "explainFr": "« Mako » = Piment."
+      },
+      {
+        "id": "tw-k3a6-q12",
+        "type": "multiple-choice",
+        "question": "Nana Owusu asks: \"Ma me brɔdeɛ mmiɛnsa.\" Give the right number.",
+        "questionFr": "Nana Owusu demande : « Ma me brɔdeɛ mmiɛnsa. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three plantains.",
+        "explainFr": "Trois plantains.",
+        "act": {
+          "scene": "food",
+          "line": "Ma me brɔdeɛ mmiɛnsa.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "tw-k3a6-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Twi?",
+        "questionFr": "Comment dit-on « Huit » en twi ?",
+        "correctAnswer": "Nwɔtwe",
+        "options": [
+          "Kan",
+          "Nwɔtwe",
+          "Du",
+          "Nson"
+        ],
+        "explain": "\"Nwɔtwe\" = Eight.",
+        "explainFr": "« Nwɔtwe » = Huit."
+      },
+      {
+        "id": "tw-k3a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Twi?",
+        "questionFr": "Comment dit-on « Cuisine » en twi ?",
+        "correctAnswer": "Gyaade",
+        "options": [
+          "Gyaade",
+          "Aduane no ahyɛ",
+          "Nkyene",
+          "Gya"
+        ],
+        "explain": "\"Gya\" = fire, \"gyaade\" = the fire place, kitchen.",
+        "explainFr": "« Gya » = feu, « gyaade » = la cuisine."
+      },
+      {
+        "id": "tw-k3a6-q15",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Fa nnyina bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Fa nnyina bra. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Home: Maame needs firewood.",
+        "explainFr": "À la maison : Maame a besoin de bois.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa nnyina bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k3a6-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Prɛte\" mean?",
+        "questionFr": "Que veut dire « Prɛte » ?",
+        "correctAnswer": "Plate",
+        "options": [
+          "Come and eat",
+          "Kitchen",
+          "The food is ready",
+          "Plate"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Viens manger",
+          "Cuisine",
+          "Le repas est prêt",
+          "Assiette"
+        ],
+        "explain": "\"Prɛte\" = Plate.",
+        "explainFr": "« Prɛte » = Assiette."
+      },
+      {
+        "id": "tw-k3a6-q17",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Yɛyɛ baanan. Fa prɛte ɛnan bra.\" Give the right number.",
+        "questionFr": "Ama demande : « Yɛyɛ baanan. Fa prɛte ɛnan bra. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Yɛyɛ baanan\" = we are four.",
+        "explainFr": "« Yɛyɛ baanan » = nous sommes quatre.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Yɛyɛ baanan. Fa prɛte ɛnan bra.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "tw-k3a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven\" in Twi?",
+        "questionFr": "Comment dit-on « Sept » en twi ?",
+        "correctAnswer": "Nson",
+        "options": [
+          "Kan",
+          "Du",
+          "Nwɔtwe",
+          "Nson"
+        ],
+        "explain": "\"Nson\" = Seven.",
+        "explainFr": "« Nson » = Sept."
+      },
+      {
+        "id": "tw-k3a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plantain\" in Twi?",
+        "questionFr": "Comment dit-on « Banane plantain » en twi ?",
+        "correctAnswer": "Brɔdeɛ",
+        "options": [
+          "Aduane",
+          "Dwa",
+          "Brɔdeɛ",
+          "Mako"
+        ],
+        "explain": "\"Brɔdeɛ\" = Plantain.",
+        "explainFr": "« Brɔdeɛ » = Banane plantain."
+      },
+      {
+        "id": "tw-k3a6-q20",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Bra bɛdidi! Fa, na tena ase.\"",
+        "questionFr": "Fais ce que demande Ama : « Bra bɛdidi! Fa, na tena ase. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner: come and eat!",
+        "explainFr": "Le dîner : viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bra bɛdidi! Fa, na tena ase.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k3a-7",
+    "stageId": "twi-stage-3",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The school test",
+    "titleFr": "L'épreuve de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3a7-q1",
+        "type": "multiple-choice",
+        "question": "The school test. The teacher: \"Kan fi baako kɔsi du.\" What must you do?",
+        "questionFr": "L'épreuve de l'école. L'enseignant : « Kan fi baako kɔsi du. » Que dois-tu faire ?",
+        "correctAnswer": "Count from one to ten",
+        "options": [
+          "Count from one to ten",
+          "Write your name",
+          "Go home",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Compter de un à dix",
+        "optionsFr": [
+          "Compter de un à dix",
+          "Écrire ton nom",
+          "Rentrer",
+          "T'asseoir"
+        ],
+        "explain": "\"Kan\" = count, \"fi ... kɔsi\" = from ... to.",
+        "explainFr": "« Kan » = compte, « fi ... kɔsi » = de ... à.",
+        "talk": {
+          "who": "elder",
+          "line": "Kan fi baako kɔsi du.",
+          "reply": "Ɛyɛ!"
+        }
+      },
+      {
+        "id": "tw-k3a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Twi?",
+        "questionFr": "Comment dit-on « Nourriture » en twi ?",
+        "correctAnswer": "Aduane",
+        "options": [
+          "Mako",
+          "Aduane",
+          "Dwa",
+          "Ɛyɛ sɛn?"
+        ],
+        "explain": "\"Aduane\" = Food.",
+        "explainFr": "« Aduane » = Nourriture."
+      },
+      {
+        "id": "tw-k3a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Twi?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en twi ?",
+        "correctAnswer": "Nnyina",
+        "options": [
+          "Prɛte",
+          "Nnyina",
+          "Bra bɛdidi",
+          "Aduane no ahyɛ"
+        ],
+        "explain": "\"Nnyina\" = Firewood.",
+        "explainFr": "« Nnyina » = Bois de chauffe."
+      },
+      {
+        "id": "tw-k3a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Nkron\" mean?",
+        "questionFr": "Que veut dire « Nkron » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Six",
+          "Ten",
+          "Nine",
+          "Seven"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Six",
+          "Dix",
+          "Neuf",
+          "Sept"
+        ],
+        "explain": "\"Nkron\" = Nine.",
+        "explainFr": "« Nkron » = Neuf."
+      },
+      {
+        "id": "tw-k3a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Adesuadan\" mean?",
+        "questionFr": "Que veut dire « Adesuadan » ?",
+        "correctAnswer": "Classroom",
+        "options": [
+          "Chalk",
+          "Classroom",
+          "Bag",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Salle de classe",
+        "optionsFr": [
+          "Craie",
+          "Salle de classe",
+          "Sac",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Adesua\" = learning, \"dan\" = room.",
+        "explainFr": "« Adesua » = apprentissage, « dan » = salle."
+      },
+      {
+        "id": "tw-k3a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Nnyina\" mean?",
+        "questionFr": "Que veut dire « Nnyina » ?",
+        "correctAnswer": "Firewood",
+        "options": [
+          "Plate",
+          "Fire",
+          "Kitchen",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Bois de chauffe",
+        "optionsFr": [
+          "Assiette",
+          "Feu",
+          "Cuisine",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Nnyina\" = Firewood.",
+        "explainFr": "« Nnyina » = Bois de chauffe."
+      },
+      {
+        "id": "tw-k3a7-m6",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Yɛyɛ baanan. Fa prɛte ɛnan bra.\" Give the right number.",
+        "questionFr": "Ama demande : « Yɛyɛ baanan. Fa prɛte ɛnan bra. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Yɛyɛ baanan\" = we are four.",
+        "explainFr": "« Yɛyɛ baanan » = nous sommes quatre.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Yɛyɛ baanan. Fa prɛte ɛnan bra.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "tw-k3a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Hyire\" mean?",
+        "questionFr": "Que veut dire « Hyire » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Bag",
+          "Classroom",
+          "Teacher",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Sac",
+          "Salle de classe",
+          "Enseignant(e)",
+          "Craie"
+        ],
+        "explain": "\"Hyire\" = white clay, chalk.",
+        "explainFr": "« Hyire » = argile blanche, craie."
+      },
+      {
+        "id": "tw-k3a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Twi?",
+        "questionFr": "Comment dit-on « Élève » en twi ?",
+        "correctAnswer": "Sukuuni",
+        "options": [
+          "Bɔɔd",
+          "Sukuuni",
+          "Okyerɛkyerɛfoɔ",
+          "Hyire"
+        ],
+        "explain": "\"Sukuuni\" = Student.",
+        "explainFr": "« Sukuuni » = Élève."
+      },
+      {
+        "id": "tw-k3a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Prɛte\" mean?",
+        "questionFr": "Que veut dire « Prɛte » ?",
+        "correctAnswer": "Plate",
+        "options": [
+          "Come and eat",
+          "Kitchen",
+          "The food is ready",
+          "Plate"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Viens manger",
+          "Cuisine",
+          "Le repas est prêt",
+          "Assiette"
+        ],
+        "explain": "\"Prɛte\" = Plate.",
+        "explainFr": "« Prɛte » = Assiette."
+      },
+      {
+        "id": "tw-k3a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count\" in Twi?",
+        "questionFr": "Comment dit-on « Compter » en twi ?",
+        "correctAnswer": "Kan",
+        "options": [
+          "Nwɔtwe",
+          "Kan",
+          "Nson",
+          "Du"
+        ],
+        "explain": "\"Kan\" = Count.",
+        "explainFr": "« Kan » = Compter."
+      },
+      {
+        "id": "tw-k3a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Aduane\" mean?",
+        "questionFr": "Que veut dire « Aduane » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Food",
+          "How much is it?",
+          "Market, stall",
+          "Money"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Nourriture",
+          "Combien ça coûte ?",
+          "Marché, étal",
+          "Argent"
+        ],
+        "explain": "\"Aduane\" = Food.",
+        "explainFr": "« Aduane » = Nourriture."
+      },
+      {
+        "id": "tw-k3a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ sɛn?\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ sɛn? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "Money",
+          "How much is it?",
+          "Food",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Argent",
+          "Combien ça coûte ?",
+          "Nourriture",
+          "Piment"
+        ],
+        "explain": "\"Ɛyɛ sɛn?\" = How much is it?",
+        "explainFr": "« Ɛyɛ sɛn? » = Combien ça coûte ?"
+      },
+      {
+        "id": "tw-k3a7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Du\" mean?",
+        "questionFr": "Que veut dire « Du » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Count",
+          "Eight",
+          "Ten",
+          "Seven"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Compter",
+          "Huit",
+          "Dix",
+          "Sept"
+        ],
+        "explain": "\"Du\" = Ten.",
+        "explainFr": "« Du » = Dix."
+      },
+      {
+        "id": "tw-k3a7-m14",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Ma me aburoo.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Ma me aburoo. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "After school, at Ama's stall.",
+        "explainFr": "Après l'école, à l'étal d'Ama.",
+        "act": {
+          "scene": "food",
+          "line": "Ma me aburoo.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k3a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Twi?",
+        "questionFr": "Comment dit-on « Huit » en twi ?",
+        "correctAnswer": "Nwɔtwe",
+        "options": [
+          "Kan",
+          "Nwɔtwe",
+          "Du",
+          "Nson"
+        ],
+        "explain": "\"Nwɔtwe\" = Eight.",
+        "explainFr": "« Nwɔtwe » = Huit."
+      },
+      {
+        "id": "tw-k3a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Nwoma\" mean?",
+        "questionFr": "Que veut dire « Nwoma » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Student",
+          "Teacher",
+          "Book",
+          "Board"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Élève",
+          "Enseignant(e)",
+          "Livre",
+          "Tableau"
+        ],
+        "explain": "\"Nwoma\" = Book.",
+        "explainFr": "« Nwoma » = Livre."
+      },
+      {
+        "id": "tw-k3a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Aburoo\" mean?",
+        "questionFr": "Que veut dire « Aburoo » ?",
+        "correctAnswer": "Corn, maize",
+        "options": [
+          "Market, stall",
+          "How much is it?",
+          "Money",
+          "Corn, maize"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Marché, étal",
+          "Combien ça coûte ?",
+          "Argent",
+          "Maïs"
+        ],
+        "explain": "\"Aburoo\" = maize: roasted corn with coconut is a street snack.",
+        "explainFr": "« Aburoo » = maïs : grillé avec de la noix de coco, c'est un en-cas."
+      },
+      {
+        "id": "tw-k3a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Nkyene\" mean?",
+        "questionFr": "Que veut dire « Nkyene » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Firewood",
+          "Fire",
+          "Salt",
+          "Come and eat"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Feu",
+          "Sel",
+          "Viens manger"
+        ],
+        "explain": "\"Nkyene\" = Salt.",
+        "explainFr": "« Nkyene » = Sel."
+      },
+      {
+        "id": "tw-k3a7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Woyɛ sukuuni pa!\" What are you?",
+        "questionFr": "L'enseignant : « Woyɛ sukuuni pa ! » Que es-tu ?",
+        "correctAnswer": "A good student",
+        "options": [
+          "A good student",
+          "A late student",
+          "A teacher",
+          "A trader"
+        ],
+        "correctAnswerFr": "Un bon élève",
+        "optionsFr": [
+          "Un bon élève",
+          "Un élève en retard",
+          "Un enseignant",
+          "Un commerçant"
+        ],
+        "explain": "\"Sukuuni pa\" = a good student: your title for this stage!",
+        "explainFr": "« Sukuuni pa » = un bon élève : ton titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Woyɛ sukuuni pa!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k3b-1",
+    "stageId": "twi-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kenkan, kyerɛw: read and write",
+    "titleFr": "Kenkan, kyerɛw : lire et écrire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3b1-q1",
+        "type": "multiple-choice",
+        "question": "The teacher says \"Kenkan nwoma no.\" What must you do?",
+        "questionFr": "L'enseignant dit « Kenkan nwoma no. » Que dois-tu faire ?",
+        "correctAnswer": "Read the book",
+        "options": [
+          "Read the book",
+          "Close the book",
+          "Write a letter",
+          "Go home"
+        ],
+        "correctAnswerFr": "Lire le livre",
+        "optionsFr": [
+          "Lire le livre",
+          "Fermer le livre",
+          "Écrire une lettre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "tw-k3b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kenkan\" mean?",
+        "questionFr": "Que veut dire « Kenkan » ?",
+        "correctAnswer": "Read",
+        "options": [
+          "Paper, letter",
+          "Read",
+          "Lesson, learning",
+          "Write"
+        ],
+        "correctAnswerFr": "Lire",
+        "optionsFr": [
+          "Papier, lettre",
+          "Lire",
+          "Leçon, apprentissage",
+          "Écrire"
+        ],
+        "explain": "\"Kenkan\" = Read.",
+        "explainFr": "« Kenkan » = Lire."
+      },
+      {
+        "id": "tw-k3b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kyerɛw\" mean?",
+        "questionFr": "Que veut dire « Kyerɛw » ?",
+        "correctAnswer": "Write",
+        "options": [
+          "Lesson, learning",
+          "Write",
+          "Read",
+          "Pencil"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Leçon, apprentissage",
+          "Écrire",
+          "Lire",
+          "Crayon"
+        ],
+        "explain": "\"Kyerɛw\" = Write.",
+        "explainFr": "« Kyerɛw » = Écrire."
+      },
+      {
+        "id": "tw-k3b1-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bue wo nwoma, na kenkan.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bue wo nwoma, na kenkan. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book and read.",
+        "explainFr": "Ouvre ton livre et lis.",
+        "act": {
+          "scene": "school",
+          "line": "Bue wo nwoma, na kenkan."
+        }
+      },
+      {
+        "id": "tw-k3b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Sua\" mean?",
+        "questionFr": "Que veut dire « Sua » ?",
+        "correctAnswer": "Learn, study",
+        "options": [
+          "Pencil",
+          "Lesson, learning",
+          "Read",
+          "Learn, study"
+        ],
+        "correctAnswerFr": "Apprendre",
+        "optionsFr": [
+          "Crayon",
+          "Leçon, apprentissage",
+          "Lire",
+          "Apprendre"
+        ],
+        "explain": "\"Sua\" = Learn, study.",
+        "explainFr": "« Sua » = Apprendre."
+      },
+      {
+        "id": "tw-k3b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Krataa\" mean?",
+        "questionFr": "Que veut dire « Krataa » ?",
+        "correctAnswer": "Paper, letter",
+        "options": [
+          "Write",
+          "Learn, study",
+          "Pencil",
+          "Paper, letter"
+        ],
+        "correctAnswerFr": "Papier, lettre",
+        "optionsFr": [
+          "Écrire",
+          "Apprendre",
+          "Crayon",
+          "Papier, lettre"
+        ],
+        "explain": "\"Krataa\" = Paper, letter.",
+        "explainFr": "« Krataa » = Papier, lettre."
+      },
+      {
+        "id": "tw-k3b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pɛnsɛl\" mean?",
+        "questionFr": "Que veut dire « Pɛnsɛl » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "Lesson, learning",
+          "Learn, study",
+          "Pencil",
+          "Write"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Leçon, apprentissage",
+          "Apprendre",
+          "Crayon",
+          "Écrire"
+        ],
+        "explain": "\"Pɛnsɛl\" = Pencil.",
+        "explainFr": "« Pɛnsɛl » = Crayon."
+      },
+      {
+        "id": "tw-k3b1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kyerɛw wo din.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kyerɛw wo din. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Kyerɛw wo din\" = write your name.",
+        "explainFr": "« Kyerɛw wo din » = écris ton nom.",
+        "act": {
+          "scene": "school",
+          "line": "Kyerɛw wo din.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "tw-k3b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Adesua\" mean?",
+        "questionFr": "Que veut dire « Adesua » ?",
+        "correctAnswer": "Lesson, learning",
+        "options": [
+          "Paper, letter",
+          "Lesson, learning",
+          "Learn, study",
+          "Pencil"
+        ],
+        "correctAnswerFr": "Leçon, apprentissage",
+        "optionsFr": [
+          "Papier, lettre",
+          "Leçon, apprentissage",
+          "Apprendre",
+          "Crayon"
+        ],
+        "explain": "\"Adesua\" = Lesson, learning.",
+        "explainFr": "« Adesua » = Leçon, apprentissage."
+      },
+      {
+        "id": "tw-k3b1-q10",
+        "type": "type-answer",
+        "question": "Type \"Write\" in Twi",
+        "questionFr": "Écris « Écrire » en twi",
+        "correctAnswer": "Kyerɛw",
+        "explain": "\"Kyerɛw\" = Write.",
+        "explainFr": "« Kyerɛw » = Écrire."
+      },
+      {
+        "id": "tw-k3b1-q11",
+        "type": "type-answer",
+        "question": "Type \"Learn, study\" in Twi",
+        "questionFr": "Écris « Apprendre » en twi",
+        "correctAnswer": "Sua",
+        "explain": "\"Sua\" = Learn, study.",
+        "explainFr": "« Sua » = Apprendre."
+      },
+      {
+        "id": "tw-k3b1-q12",
+        "type": "multiple-choice",
+        "question": "Ama: \"Mesua Twi.\" What is she doing?",
+        "questionFr": "Ama : « Mesua Twi. » Que fait-elle ?",
+        "correctAnswer": "Learning Twi",
+        "options": [
+          "Learning Twi",
+          "Cooking",
+          "Selling corn",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Elle apprend le twi",
+        "optionsFr": [
+          "Elle apprend le twi",
+          "Elle cuisine",
+          "Elle vend du maïs",
+          "Elle dort"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mesua Twi!",
+          "wave": true
+        }
+      },
+      {
+        "id": "tw-k3b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Read\" in Twi?",
+        "questionFr": "Comment dit-on « Lire » en twi ?",
+        "correctAnswer": "Kenkan",
+        "options": [
+          "Kenkan",
+          "Sua",
+          "Adesua",
+          "Kyerɛw"
+        ],
+        "explain": "\"Kenkan\" = Read.",
+        "explainFr": "« Kenkan » = Lire."
+      },
+      {
+        "id": "tw-k3b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Write\" in Twi?",
+        "questionFr": "Comment dit-on « Écrire » en twi ?",
+        "correctAnswer": "Kyerɛw",
+        "options": [
+          "Kyerɛw",
+          "Adesua",
+          "Pɛnsɛl",
+          "Krataa"
+        ],
+        "explain": "\"Kyerɛw\" = Write.",
+        "explainFr": "« Kyerɛw » = Écrire."
+      },
+      {
+        "id": "tw-k3b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Paper, letter\" in Twi?",
+        "questionFr": "Comment dit-on « Papier, lettre » en twi ?",
+        "correctAnswer": "Krataa",
+        "options": [
+          "Krataa",
+          "Kenkan",
+          "Sua",
+          "Kyerɛw"
+        ],
+        "explain": "\"Krataa\" = Paper, letter.",
+        "explainFr": "« Krataa » = Papier, lettre."
+      },
+      {
+        "id": "tw-k3b1-q16",
+        "type": "multiple-choice",
+        "question": "You need something to write with. What do you ask for?",
+        "questionFr": "Il te faut de quoi écrire. Que demandes-tu ?",
+        "correctAnswer": "Pɛnsɛl",
+        "options": [
+          "Pɛnsɛl",
+          "Bɔɔl",
+          "Brɔdeɛ",
+          "Nnyina"
+        ]
+      },
+      {
+        "id": "tw-k3b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Twi?",
+        "questionFr": "Comment dit-on « Crayon » en twi ?",
+        "correctAnswer": "Pɛnsɛl",
+        "options": [
+          "Krataa",
+          "Sua",
+          "Pɛnsɛl",
+          "Kyerɛw"
+        ],
+        "explain": "\"Pɛnsɛl\" = Pencil.",
+        "explainFr": "« Pɛnsɛl » = Crayon."
+      },
+      {
+        "id": "tw-k3b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lesson, learning\" in Twi?",
+        "questionFr": "Comment dit-on « Leçon, apprentissage » en twi ?",
+        "correctAnswer": "Adesua",
+        "options": [
+          "Sua",
+          "Adesua",
+          "Kenkan",
+          "Pɛnsɛl"
+        ],
+        "explain": "\"Adesua\" = Lesson, learning.",
+        "explainFr": "« Adesua » = Leçon, apprentissage."
+      },
+      {
+        "id": "tw-k3b1-q19",
+        "type": "type-answer",
+        "question": "Type \"Read\" in Twi",
+        "questionFr": "Écris « Lire » en twi",
+        "correctAnswer": "Kenkan",
+        "explain": "\"Kenkan\" = Read.",
+        "explainFr": "« Kenkan » = Lire."
+      },
+      {
+        "id": "tw-k3b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Learn, study\" in Twi?",
+        "questionFr": "Comment dit-on « Apprendre » en twi ?",
+        "correctAnswer": "Sua",
+        "options": [
+          "Krataa",
+          "Sua",
+          "Kenkan",
+          "Pɛnsɛl"
+        ],
+        "explain": "\"Sua\" = Learn, study.",
+        "explainFr": "« Sua » = Apprendre."
+      }
+    ]
+  },
+  {
+    "id": "tw-k3b-2",
+    "stageId": "twi-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Montie! Monyɛ dinn! Class commands",
+    "titleFr": "Montie ! Monyɛ dinn ! Les ordres de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3b2-q1",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"Monyɛ dinn!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « Monyɛ dinn ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "tw-k3b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Montie\" mean?",
+        "questionFr": "Que veut dire « Montie » ?",
+        "correctAnswer": "Listen (all of you)",
+        "options": [
+          "Sit down (all of you)",
+          "Well done, all",
+          "Listen (all of you)",
+          "Stand up (all of you)"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Bravo à tous",
+          "Écoutez",
+          "Levez-vous"
+        ],
+        "explain": "\"Mon-\" = all of you: Montie = listen, everyone.",
+        "explainFr": "« Mon- » = vous tous : Montie = écoutez."
+      },
+      {
+        "id": "tw-k3b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Monyɛ dinn\" mean?",
+        "questionFr": "Que veut dire « Monyɛ dinn » ?",
+        "correctAnswer": "Be quiet (all of you)",
+        "options": [
+          "Sit down (all of you)",
+          "Be quiet (all of you)",
+          "Well done",
+          "Well done, all"
+        ],
+        "correctAnswerFr": "Taisez-vous",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Taisez-vous",
+          "Bravo",
+          "Bravo à tous"
+        ],
+        "explain": "\"Monyɛ dinn\" = Be quiet (all of you).",
+        "explainFr": "« Monyɛ dinn » = Taisez-vous."
+      },
+      {
+        "id": "tw-k3b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mo nsɔre\" mean?",
+        "questionFr": "Que veut dire « Mo nsɔre » ?",
+        "correctAnswer": "Stand up (all of you)",
+        "options": [
+          "Sit down (all of you)",
+          "Stand up (all of you)",
+          "Be quiet (all of you)",
+          "Well done"
+        ],
+        "correctAnswerFr": "Levez-vous",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Levez-vous",
+          "Taisez-vous",
+          "Bravo"
+        ],
+        "explain": "\"Mo nsɔre\" = Stand up (all of you).",
+        "explainFr": "« Mo nsɔre » = Levez-vous."
+      },
+      {
+        "id": "tw-k3b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Mo nsɔre!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Mo nsɔre! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Stand up, everyone.",
+        "explainFr": "Levez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Mo nsɔre!"
+        }
+      },
+      {
+        "id": "tw-k3b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Montena ase\" mean?",
+        "questionFr": "Que veut dire « Montena ase » ?",
+        "correctAnswer": "Sit down (all of you)",
+        "options": [
+          "Sit down (all of you)",
+          "Be quiet (all of you)",
+          "Well done",
+          "Stand up (all of you)"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Taisez-vous",
+          "Bravo",
+          "Levez-vous"
+        ],
+        "explain": "\"Montena ase\" = Sit down (all of you).",
+        "explainFr": "« Montena ase » = Asseyez-vous."
+      },
+      {
+        "id": "tw-k3b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mo ne adwuma\" mean?",
+        "questionFr": "Que veut dire « Mo ne adwuma » ?",
+        "correctAnswer": "Well done, all",
+        "options": [
+          "Listen (all of you)",
+          "Well done",
+          "Well done, all",
+          "Stand up (all of you)"
+        ],
+        "correctAnswerFr": "Bravo à tous",
+        "optionsFr": [
+          "Écoutez",
+          "Bravo",
+          "Bravo à tous",
+          "Levez-vous"
+        ],
+        "explain": "\"Mo ne adwuma\" = (you all) with the work: well done.",
+        "explainFr": "« Mo ne adwuma » = bravo (pour le travail)."
+      },
+      {
+        "id": "tw-k3b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ayekoo\" mean?",
+        "questionFr": "Que veut dire « Ayekoo » ?",
+        "correctAnswer": "Well done",
+        "options": [
+          "Well done, all",
+          "Well done",
+          "Sit down (all of you)",
+          "Be quiet (all of you)"
+        ],
+        "correctAnswerFr": "Bravo",
+        "optionsFr": [
+          "Bravo à tous",
+          "Bravo",
+          "Asseyez-vous",
+          "Taisez-vous"
+        ],
+        "explain": "\"Ayekoo!\" = well done! The answer: \"Yaa yɛ!\"",
+        "explainFr": "« Ayekoo ! » = bravo ! La réponse : « Yaa yɛ ! »"
+      },
+      {
+        "id": "tw-k3b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Montena ase.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Montena ase. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Sit down, everyone.",
+        "explainFr": "Asseyez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Montena ase.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "tw-k3b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (all of you)\" in Twi?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en twi ?",
+        "correctAnswer": "Montena ase",
+        "options": [
+          "Mo nsɔre",
+          "Montena ase",
+          "Montie",
+          "Mo ne adwuma"
+        ],
+        "explain": "\"Montena ase\" = Sit down (all of you).",
+        "explainFr": "« Montena ase » = Asseyez-vous."
+      },
+      {
+        "id": "tw-k3b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done\" in Twi?",
+        "questionFr": "Comment dit-on « Bravo » en twi ?",
+        "correctAnswer": "Ayekoo",
+        "options": [
+          "Ayekoo",
+          "Mo nsɔre",
+          "Montie",
+          "Monyɛ dinn"
+        ],
+        "explain": "\"Ayekoo!\" = well done! The answer: \"Yaa yɛ!\"",
+        "explainFr": "« Ayekoo ! » = bravo ! La réponse : « Yaa yɛ ! »"
+      },
+      {
+        "id": "tw-k3b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Stand up (all of you)\" in Twi",
+        "questionFr": "Écris « Levez-vous » en twi",
+        "correctAnswer": "Mo nsɔre",
+        "explain": "\"Mo nsɔre\" = Stand up (all of you).",
+        "explainFr": "« Mo nsɔre » = Levez-vous."
+      },
+      {
+        "id": "tw-k3b2-q13",
+        "type": "multiple-choice",
+        "question": "You answer well. The teacher says \"Ayekoo!\" What do you answer?",
+        "questionFr": "Tu réponds bien. L'enseignant dit « Ayekoo ! » Que réponds-tu ?",
+        "correctAnswer": "Yaa yɛ",
+        "options": [
+          "Yaa yɛ",
+          "Ayekoo",
+          "Daabi",
+          "Kafra"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ayekoo!",
+          "wave": true,
+          "reply": "Yaa yɛ!"
+        }
+      },
+      {
+        "id": "tw-k3b2-q14",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Twi",
+        "questionFr": "Écris « Taisez-vous » en twi",
+        "correctAnswer": "Monyɛ dinn",
+        "explain": "\"Monyɛ dinn\" = Be quiet (all of you).",
+        "explainFr": "« Monyɛ dinn » = Taisez-vous."
+      },
+      {
+        "id": "tw-k3b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Twi?",
+        "questionFr": "Comment dit-on « Taisez-vous » en twi ?",
+        "correctAnswer": "Monyɛ dinn",
+        "options": [
+          "Ayekoo",
+          "Mo ne adwuma",
+          "Montena ase",
+          "Monyɛ dinn"
+        ],
+        "explain": "\"Monyɛ dinn\" = Be quiet (all of you).",
+        "explainFr": "« Monyɛ dinn » = Taisez-vous."
+      },
+      {
+        "id": "tw-k3b2-q16",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Twi",
+        "questionFr": "Écris « Écoutez » en twi",
+        "correctAnswer": "Montie",
+        "explain": "\"Mon-\" = all of you: Montie = listen, everyone.",
+        "explainFr": "« Mon- » = vous tous : Montie = écoutez."
+      },
+      {
+        "id": "tw-k3b2-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Montie! Kyerɛ bɔɔd no.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Montie! Kyerɛ bɔɔd no. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "Listen, and point at the board.",
+        "explainFr": "Écoutez, et montre le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Montie! Kyerɛ bɔɔd no."
+        }
+      },
+      {
+        "id": "tw-k3b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done, all\" in Twi?",
+        "questionFr": "Comment dit-on « Bravo à tous » en twi ?",
+        "correctAnswer": "Mo ne adwuma",
+        "options": [
+          "Ayekoo",
+          "Mo nsɔre",
+          "Montena ase",
+          "Mo ne adwuma"
+        ],
+        "explain": "\"Mo ne adwuma\" = (you all) with the work: well done.",
+        "explainFr": "« Mo ne adwuma » = bravo (pour le travail)."
+      },
+      {
+        "id": "tw-k3b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Twi?",
+        "questionFr": "Comment dit-on « Écoutez » en twi ?",
+        "correctAnswer": "Montie",
+        "options": [
+          "Mo ne adwuma",
+          "Ayekoo",
+          "Monyɛ dinn",
+          "Montie"
+        ],
+        "explain": "\"Mon-\" = all of you: Montie = listen, everyone.",
+        "explainFr": "« Mon- » = vous tous : Montie = écoutez."
+      },
+      {
+        "id": "tw-k3b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up (all of you)\" in Twi?",
+        "questionFr": "Comment dit-on « Levez-vous » en twi ?",
+        "correctAnswer": "Mo nsɔre",
+        "options": [
+          "Ayekoo",
+          "Montena ase",
+          "Monyɛ dinn",
+          "Mo nsɔre"
+        ],
+        "explain": "\"Mo nsɔre\" = Stand up (all of you).",
+        "explainFr": "« Mo nsɔre » = Levez-vous."
+      }
+    ]
+  },
+  {
+    "id": "tw-k3b-3",
+    "stageId": "twi-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Mennim: when you do not know",
+    "titleFr": "Mennim : quand tu ne sais pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Mennim\" mean?",
+        "questionFr": "Que veut dire « Mennim » ?",
+        "correctAnswer": "I don't know",
+        "options": [
+          "I know",
+          "I have a question",
+          "I don't know",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Je ne sais pas",
+        "optionsFr": [
+          "Je sais",
+          "J'ai une question",
+          "Je ne sais pas",
+          "Doucement"
+        ],
+        "explain": "\"Menim\" = I know, \"mennim\" = I do not know.",
+        "explainFr": "« Menim » = je sais, « mennim » = je ne sais pas."
+      },
+      {
+        "id": "tw-k3b3-q2",
+        "type": "multiple-choice",
+        "question": "The teacher asks a hard question. You have no idea. What do you say?",
+        "questionFr": "L'enseignant pose une question difficile. Tu n'en sais rien. Que dis-tu ?",
+        "correctAnswer": "Mennim",
+        "options": [
+          "Mennim",
+          "Menim",
+          "Ayekoo",
+          "Medaase"
+        ]
+      },
+      {
+        "id": "tw-k3b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Menim\" mean?",
+        "questionFr": "Que veut dire « Menim » ?",
+        "correctAnswer": "I know",
+        "options": [
+          "I do not understand",
+          "I have a question",
+          "I know",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Je sais",
+        "optionsFr": [
+          "Je ne comprends pas",
+          "J'ai une question",
+          "Je sais",
+          "Répète"
+        ],
+        "explain": "\"Menim\" = I know.",
+        "explainFr": "« Menim » = Je sais."
+      },
+      {
+        "id": "tw-k3b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mente aseɛ\" mean?",
+        "questionFr": "Que veut dire « Mente aseɛ » ?",
+        "correctAnswer": "I do not understand",
+        "options": [
+          "I do not understand",
+          "Slowly",
+          "I have a question",
+          "I know"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je ne comprends pas",
+          "Doucement",
+          "J'ai une question",
+          "Je sais"
+        ],
+        "explain": "\"Mente aseɛ\" = I do not understand.",
+        "explainFr": "« Mente aseɛ » = Je ne comprends pas."
+      },
+      {
+        "id": "tw-k3b3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mebisa asɛm\" mean?",
+        "questionFr": "Que veut dire « Mebisa asɛm » ?",
+        "correctAnswer": "I have a question",
+        "options": [
+          "I do not understand",
+          "I have a question",
+          "I don't know",
+          "Slowly"
+        ],
+        "correctAnswerFr": "J'ai une question",
+        "optionsFr": [
+          "Je ne comprends pas",
+          "J'ai une question",
+          "Je ne sais pas",
+          "Doucement"
+        ],
+        "explain": "\"Mebisa asɛm\" = I ask a thing.",
+        "explainFr": "« Mebisa asɛm » = je pose une question."
+      },
+      {
+        "id": "tw-k3b3-q6",
+        "type": "multiple-choice",
+        "question": "You put up your hand to ask something. What do you say?",
+        "questionFr": "Tu lèves la main pour demander quelque chose. Que dis-tu ?",
+        "correctAnswer": "Owura, mebisa asɛm",
+        "options": [
+          "Owura, mebisa asɛm",
+          "Owura, da yie",
+          "Owura, nante yie",
+          "Owura, gye"
+        ]
+      },
+      {
+        "id": "tw-k3b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ka bio\" mean?",
+        "questionFr": "Que veut dire « Ka bio » ?",
+        "correctAnswer": "Say it again",
+        "options": [
+          "I have a question",
+          "I know",
+          "I do not understand",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Répète",
+        "optionsFr": [
+          "J'ai une question",
+          "Je sais",
+          "Je ne comprends pas",
+          "Répète"
+        ],
+        "explain": "\"Ka bio\" = Say it again.",
+        "explainFr": "« Ka bio » = Répète."
+      },
+      {
+        "id": "tw-k3b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Brɛoo\" mean?",
+        "questionFr": "Que veut dire « Brɛoo » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "I don't know",
+          "Say it again",
+          "I do not understand",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Répète",
+          "Je ne comprends pas",
+          "Doucement"
+        ],
+        "explain": "\"Brɛoo\" = Slowly.",
+        "explainFr": "« Brɛoo » = Doucement."
+      },
+      {
+        "id": "tw-k3b3-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Twi?",
+        "questionFr": "Comment dit-on « Je sais » en twi ?",
+        "correctAnswer": "Menim",
+        "options": [
+          "Mente aseɛ",
+          "Brɛoo",
+          "Mebisa asɛm",
+          "Menim"
+        ],
+        "explain": "\"Menim\" = I know.",
+        "explainFr": "« Menim » = Je sais."
+      },
+      {
+        "id": "tw-k3b3-q10",
+        "type": "multiple-choice",
+        "question": "The teacher speaks too fast. What do you say?",
+        "questionFr": "L'enseignant parle trop vite. Que dis-tu ?",
+        "correctAnswer": "Mepa wo kyɛw, ka bio brɛoo",
+        "options": [
+          "Mepa wo kyɛw, ka bio brɛoo",
+          "Mennim",
+          "Ayekoo",
+          "Monyɛ dinn"
+        ]
+      },
+      {
+        "id": "tw-k3b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have a question\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai une question » en twi ?",
+        "correctAnswer": "Mebisa asɛm",
+        "options": [
+          "Brɛoo",
+          "Mente aseɛ",
+          "Ka bio",
+          "Mebisa asɛm"
+        ],
+        "explain": "\"Mebisa asɛm\" = I ask a thing.",
+        "explainFr": "« Mebisa asɛm » = je pose une question."
+      },
+      {
+        "id": "tw-k3b3-q12",
+        "type": "type-answer",
+        "question": "Type \"I know\" in Twi",
+        "questionFr": "Écris « Je sais » en twi",
+        "correctAnswer": "Menim",
+        "explain": "\"Menim\" = I know.",
+        "explainFr": "« Menim » = Je sais."
+      },
+      {
+        "id": "tw-k3b3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Twi?",
+        "questionFr": "Comment dit-on « Doucement » en twi ?",
+        "correctAnswer": "Brɛoo",
+        "options": [
+          "Brɛoo",
+          "Mente aseɛ",
+          "Ka bio",
+          "Menim"
+        ],
+        "explain": "\"Brɛoo\" = Slowly.",
+        "explainFr": "« Brɛoo » = Doucement."
+      },
+      {
+        "id": "tw-k3b3-q14",
+        "type": "type-answer",
+        "question": "Tell the teacher you do not understand.",
+        "questionFr": "Dis à l'enseignant que tu ne comprends pas.",
+        "correctAnswer": "Mente aseɛ"
+      },
+      {
+        "id": "tw-k3b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Say it again\" in Twi?",
+        "questionFr": "Comment dit-on « Répète » en twi ?",
+        "correctAnswer": "Ka bio",
+        "options": [
+          "Mebisa asɛm",
+          "Ka bio",
+          "Menim",
+          "Mente aseɛ"
+        ],
+        "explain": "\"Ka bio\" = Say it again.",
+        "explainFr": "« Ka bio » = Répète."
+      },
+      {
+        "id": "tw-k3b3-q16",
+        "type": "type-answer",
+        "question": "Type \"I don't know\" in Twi",
+        "questionFr": "Écris « Je ne sais pas » en twi",
+        "correctAnswer": "Mennim",
+        "explain": "\"Menim\" = I know, \"mennim\" = I do not know.",
+        "explainFr": "« Menim » = je sais, « mennim » = je ne sais pas."
+      },
+      {
+        "id": "tw-k3b3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't know\" in Twi?",
+        "questionFr": "Comment dit-on « Je ne sais pas » en twi ?",
+        "correctAnswer": "Mennim",
+        "options": [
+          "Mente aseɛ",
+          "Menim",
+          "Mennim",
+          "Mebisa asɛm"
+        ],
+        "explain": "\"Menim\" = I know, \"mennim\" = I do not know.",
+        "explainFr": "« Menim » = je sais, « mennim » = je ne sais pas."
+      },
+      {
+        "id": "tw-k3b3-q18",
+        "type": "multiple-choice",
+        "question": "Now you know the answer. What do you say?",
+        "questionFr": "Maintenant tu connais la réponse. Que dis-tu ?",
+        "correctAnswer": "Menim",
+        "options": [
+          "Menim",
+          "Mennim",
+          "Mente aseɛ",
+          "Ka bio"
+        ]
+      },
+      {
+        "id": "tw-k3b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I do not understand\" in Twi?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en twi ?",
+        "correctAnswer": "Mente aseɛ",
+        "options": [
+          "Menim",
+          "Brɛoo",
+          "Mente aseɛ",
+          "Mennim"
+        ],
+        "explain": "\"Mente aseɛ\" = I do not understand.",
+        "explainFr": "« Mente aseɛ » = Je ne comprends pas."
+      },
+      {
+        "id": "tw-k3b3-q20",
+        "type": "type-answer",
+        "question": "Type \"I do not understand\" in Twi",
+        "questionFr": "Écris « Je ne comprends pas » en twi",
+        "correctAnswer": "Mente aseɛ",
+        "explain": "\"Mente aseɛ\" = I do not understand.",
+        "explainFr": "« Mente aseɛ » = Je ne comprends pas."
+      }
+    ]
+  },
+  {
+    "id": "tw-k3b-4",
+    "stageId": "twi-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Wowɔ pɛnsɛl? School things",
+    "titleFr": "Wowɔ pɛnsɛl ? Les affaires d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3b4-q1",
+        "type": "multiple-choice",
+        "question": "Kwabena: \"Wowɔ pɛnsɛl?\" What does he ask?",
+        "questionFr": "Kwabena : « Wowɔ pɛnsɛl ? » Que demande-t-il ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Do you have a pencil?",
+          "Is this your book?",
+          "Where is the school?",
+          "Are you hungry?"
+        ],
+        "correctAnswerFr": "As-tu un crayon ?",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "C'est ton livre ?",
+          "Où est l'école ?",
+          "As-tu faim ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Wowɔ pɛnsɛl?",
+          "reply": "Aane, mewɔ!"
+        }
+      },
+      {
+        "id": "tw-k3b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Wowɔ pɛnsɛl?\" mean?",
+        "questionFr": "Que veut dire « Wowɔ pɛnsɛl? » ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Table, desk",
+          "Break time",
+          "Lend me",
+          "Do you have a pencil?"
+        ],
+        "correctAnswerFr": "As-tu un crayon ?",
+        "optionsFr": [
+          "Table, bureau",
+          "La récréation",
+          "Prête-moi",
+          "As-tu un crayon ?"
+        ],
+        "explain": "\"Wowɔ\" = you have.",
+        "explainFr": "« Wowɔ » = tu as."
+      },
+      {
+        "id": "tw-k3b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mewɔ\" mean?",
+        "questionFr": "Que veut dire « Mewɔ » ?",
+        "correctAnswer": "I have",
+        "options": [
+          "Do you have a pencil?",
+          "I have",
+          "I don't have",
+          "Lend me"
+        ],
+        "correctAnswerFr": "J'ai",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "J'ai",
+          "Je n'ai pas",
+          "Prête-moi"
+        ],
+        "explain": "\"Mewɔ\" = I have.",
+        "explainFr": "« Mewɔ » = J'ai."
+      },
+      {
+        "id": "tw-k3b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Menni\" mean?",
+        "questionFr": "Que veut dire « Menni » ?",
+        "correctAnswer": "I don't have",
+        "options": [
+          "Break time",
+          "Table, desk",
+          "Do you have a pencil?",
+          "I don't have"
+        ],
+        "correctAnswerFr": "Je n'ai pas",
+        "optionsFr": [
+          "La récréation",
+          "Table, bureau",
+          "As-tu un crayon ?",
+          "Je n'ai pas"
+        ],
+        "explain": "\"Menni\" = I don't have.",
+        "explainFr": "« Menni » = Je n'ai pas."
+      },
+      {
+        "id": "tw-k3b4-q5",
+        "type": "multiple-choice",
+        "question": "You have no pencil. What do you answer?",
+        "questionFr": "Tu n'as pas de crayon. Que réponds-tu ?",
+        "correctAnswer": "Daabi, menni",
+        "options": [
+          "Daabi, menni",
+          "Aane, mewɔ",
+          "Menim",
+          "Ayekoo"
+        ]
+      },
+      {
+        "id": "tw-k3b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bosea me\" mean?",
+        "questionFr": "Que veut dire « Bosea me » ?",
+        "correctAnswer": "Lend me",
+        "options": [
+          "Table, desk",
+          "Lend me",
+          "Do you have a pencil?",
+          "Break time"
+        ],
+        "correctAnswerFr": "Prête-moi",
+        "optionsFr": [
+          "Table, bureau",
+          "Prête-moi",
+          "As-tu un crayon ?",
+          "La récréation"
+        ],
+        "explain": "\"Bosea me\" = Lend me.",
+        "explainFr": "« Bosea me » = Prête-moi."
+      },
+      {
+        "id": "tw-k3b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛpono\" mean?",
+        "questionFr": "Que veut dire « Ɛpono » ?",
+        "correctAnswer": "Table, desk",
+        "options": [
+          "I have",
+          "Table, desk",
+          "Break time",
+          "I don't have"
+        ],
+        "correctAnswerFr": "Table, bureau",
+        "optionsFr": [
+          "J'ai",
+          "Table, bureau",
+          "La récréation",
+          "Je n'ai pas"
+        ],
+        "explain": "\"Ɛpono\" = Table, desk.",
+        "explainFr": "« Ɛpono » = Table, bureau."
+      },
+      {
+        "id": "tw-k3b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ahomegyeɛ\" mean?",
+        "questionFr": "Que veut dire « Ahomegyeɛ » ?",
+        "correctAnswer": "Break time",
+        "options": [
+          "I don't have",
+          "Lend me",
+          "Do you have a pencil?",
+          "Break time"
+        ],
+        "correctAnswerFr": "La récréation",
+        "optionsFr": [
+          "Je n'ai pas",
+          "Prête-moi",
+          "As-tu un crayon ?",
+          "La récréation"
+        ],
+        "explain": "\"Ahomegyeɛ\" = Break time.",
+        "explainFr": "« Ahomegyeɛ » = La récréation."
+      },
+      {
+        "id": "tw-k3b4-q9",
+        "type": "multiple-choice",
+        "question": "Ama: \"Bosea me wo pɛnsɛl.\" What does she want?",
+        "questionFr": "Ama : « Bosea me wo pɛnsɛl. » Que veut-elle ?",
+        "correctAnswer": "To borrow your pencil",
+        "options": [
+          "To borrow your pencil",
+          "To buy your book",
+          "To sit at your desk",
+          "To go home"
+        ],
+        "correctAnswerFr": "Emprunter ton crayon",
+        "optionsFr": [
+          "Emprunter ton crayon",
+          "Acheter ton livre",
+          "S'asseoir à ton bureau",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "tw-k3b4-q10",
+        "type": "type-answer",
+        "question": "Type \"I have\" in Twi",
+        "questionFr": "Écris « J'ai » en twi",
+        "correctAnswer": "Mewɔ",
+        "explain": "\"Mewɔ\" = I have.",
+        "explainFr": "« Mewɔ » = J'ai."
+      },
+      {
+        "id": "tw-k3b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have\" in Twi?",
+        "questionFr": "Comment dit-on « Je n'ai pas » en twi ?",
+        "correctAnswer": "Menni",
+        "options": [
+          "Ɛpono",
+          "Ahomegyeɛ",
+          "Menni",
+          "Bosea me"
+        ],
+        "explain": "\"Menni\" = I don't have.",
+        "explainFr": "« Menni » = Je n'ai pas."
+      },
+      {
+        "id": "tw-k3b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lend me\" in Twi?",
+        "questionFr": "Comment dit-on « Prête-moi » en twi ?",
+        "correctAnswer": "Bosea me",
+        "options": [
+          "Ɛpono",
+          "Bosea me",
+          "Mewɔ",
+          "Ahomegyeɛ"
+        ],
+        "explain": "\"Bosea me\" = Lend me.",
+        "explainFr": "« Bosea me » = Prête-moi."
+      },
+      {
+        "id": "tw-k3b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fa wo kotokuo, ahomegyeɛ aduru.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fa wo kotokuo, ahomegyeɛ aduru. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Ahomegyeɛ aduru\" = break time has come.",
+        "explainFr": "« Ahomegyeɛ aduru » = c'est la récréation.",
+        "act": {
+          "scene": "school",
+          "line": "Fa wo kotokuo, ahomegyeɛ aduru."
+        }
+      },
+      {
+        "id": "tw-k3b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Break time\" in Twi?",
+        "questionFr": "Comment dit-on « La récréation » en twi ?",
+        "correctAnswer": "Ahomegyeɛ",
+        "options": [
+          "Ɛpono",
+          "Menni",
+          "Mewɔ",
+          "Ahomegyeɛ"
+        ],
+        "explain": "\"Ahomegyeɛ\" = Break time.",
+        "explainFr": "« Ahomegyeɛ » = La récréation."
+      },
+      {
+        "id": "tw-k3b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you have a pencil?\" in Twi?",
+        "questionFr": "Comment dit-on « As-tu un crayon ? » en twi ?",
+        "correctAnswer": "Wowɔ pɛnsɛl?",
+        "options": [
+          "Mewɔ",
+          "Menni",
+          "Ahomegyeɛ",
+          "Wowɔ pɛnsɛl?"
+        ],
+        "explain": "\"Wowɔ\" = you have.",
+        "explainFr": "« Wowɔ » = tu as."
+      },
+      {
+        "id": "tw-k3b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pencil?\" in Twi",
+        "questionFr": "Écris « As-tu un crayon ? » en twi",
+        "correctAnswer": "Wowɔ pɛnsɛl",
+        "explain": "\"Wowɔ\" = you have.",
+        "explainFr": "« Wowɔ » = tu as."
+      },
+      {
+        "id": "tw-k3b4-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Popa bɔɔd no, mepa wo kyɛw.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Popa bɔɔd no, mepa wo kyɛw. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Wipe the board, please.",
+        "explainFr": "Efface le tableau, s'il te plaît.",
+        "act": {
+          "scene": "school",
+          "line": "Popa bɔɔd no, mepa wo kyɛw."
+        }
+      },
+      {
+        "id": "tw-k3b4-q18",
+        "type": "type-answer",
+        "question": "Type \"I don't have\" in Twi",
+        "questionFr": "Écris « Je n'ai pas » en twi",
+        "correctAnswer": "Menni",
+        "explain": "\"Menni\" = I don't have.",
+        "explainFr": "« Menni » = Je n'ai pas."
+      },
+      {
+        "id": "tw-k3b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table, desk\" in Twi?",
+        "questionFr": "Comment dit-on « Table, bureau » en twi ?",
+        "correctAnswer": "Ɛpono",
+        "options": [
+          "Ahomegyeɛ",
+          "Ɛpono",
+          "Mewɔ",
+          "Menni"
+        ],
+        "explain": "\"Ɛpono\" = Table, desk.",
+        "explainFr": "« Ɛpono » = Table, bureau."
+      },
+      {
+        "id": "tw-k3b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai » en twi ?",
+        "correctAnswer": "Mewɔ",
+        "options": [
+          "Mewɔ",
+          "Menni",
+          "Bosea me",
+          "Wowɔ pɛnsɛl?"
+        ],
+        "explain": "\"Mewɔ\" = I have.",
+        "explainFr": "« Mewɔ » = J'ai."
+      }
+    ]
+  },
+  {
+    "id": "tw-k3b-5",
+    "stageId": "twi-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the classroom chest",
+    "titleFr": "Révision : le coffre de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Menni\" mean?",
+        "questionFr": "Que veut dire « Menni » ?",
+        "correctAnswer": "I don't have",
+        "options": [
+          "Break time",
+          "Table, desk",
+          "Do you have a pencil?",
+          "I don't have"
+        ],
+        "correctAnswerFr": "Je n'ai pas",
+        "optionsFr": [
+          "La récréation",
+          "Table, bureau",
+          "As-tu un crayon ?",
+          "Je n'ai pas"
+        ],
+        "explain": "\"Menni\" = I don't have.",
+        "explainFr": "« Menni » = Je n'ai pas."
+      },
+      {
+        "id": "tw-k3b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Monyɛ dinn\" mean?",
+        "questionFr": "Que veut dire « Monyɛ dinn » ?",
+        "correctAnswer": "Be quiet (all of you)",
+        "options": [
+          "Sit down (all of you)",
+          "Be quiet (all of you)",
+          "Well done",
+          "Well done, all"
+        ],
+        "correctAnswerFr": "Taisez-vous",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Taisez-vous",
+          "Bravo",
+          "Bravo à tous"
+        ],
+        "explain": "\"Monyɛ dinn\" = Be quiet (all of you).",
+        "explainFr": "« Monyɛ dinn » = Taisez-vous."
+      },
+      {
+        "id": "tw-k3b5-q3",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Popa bɔɔd no, mepa wo kyɛw.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Popa bɔɔd no, mepa wo kyɛw. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Wipe the board, please.",
+        "explainFr": "Efface le tableau, s'il te plaît.",
+        "act": {
+          "scene": "school",
+          "line": "Popa bɔɔd no, mepa wo kyɛw."
+        }
+      },
+      {
+        "id": "tw-k3b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Brɛoo\" mean?",
+        "questionFr": "Que veut dire « Brɛoo » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "I don't know",
+          "Say it again",
+          "I do not understand",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Répète",
+          "Je ne comprends pas",
+          "Doucement"
+        ],
+        "explain": "\"Brɛoo\" = Slowly.",
+        "explainFr": "« Brɛoo » = Doucement."
+      },
+      {
+        "id": "tw-k3b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have\" in Twi?",
+        "questionFr": "Comment dit-on « Je n'ai pas » en twi ?",
+        "correctAnswer": "Menni",
+        "options": [
+          "Ɛpono",
+          "Ahomegyeɛ",
+          "Menni",
+          "Bosea me"
+        ],
+        "explain": "\"Menni\" = I don't have.",
+        "explainFr": "« Menni » = Je n'ai pas."
+      },
+      {
+        "id": "tw-k3b5-q6",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Montena ase.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Montena ase. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Sit down, everyone.",
+        "explainFr": "Asseyez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Montena ase.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "tw-k3b5-q7",
+        "type": "type-answer",
+        "question": "Type \"Read\" in Twi",
+        "questionFr": "Écris « Lire » en twi",
+        "correctAnswer": "Kenkan",
+        "explain": "\"Kenkan\" = Read.",
+        "explainFr": "« Kenkan » = Lire."
+      },
+      {
+        "id": "tw-k3b5-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bue wo nwoma, na kenkan.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bue wo nwoma, na kenkan. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book and read.",
+        "explainFr": "Ouvre ton livre et lis.",
+        "act": {
+          "scene": "school",
+          "line": "Bue wo nwoma, na kenkan."
+        }
+      },
+      {
+        "id": "tw-k3b5-q9",
+        "type": "multiple-choice",
+        "question": "Now you know the answer. What do you say?",
+        "questionFr": "Maintenant tu connais la réponse. Que dis-tu ?",
+        "correctAnswer": "Menim",
+        "options": [
+          "Menim",
+          "Mennim",
+          "Mente aseɛ",
+          "Ka bio"
+        ]
+      },
+      {
+        "id": "tw-k3b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Mennim\" mean?",
+        "questionFr": "Que veut dire « Mennim » ?",
+        "correctAnswer": "I don't know",
+        "options": [
+          "I know",
+          "I have a question",
+          "I don't know",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Je ne sais pas",
+        "optionsFr": [
+          "Je sais",
+          "J'ai une question",
+          "Je ne sais pas",
+          "Doucement"
+        ],
+        "explain": "\"Menim\" = I know, \"mennim\" = I do not know.",
+        "explainFr": "« Menim » = je sais, « mennim » = je ne sais pas."
+      },
+      {
+        "id": "tw-k3b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Say it again\" in Twi?",
+        "questionFr": "Comment dit-on « Répète » en twi ?",
+        "correctAnswer": "Ka bio",
+        "options": [
+          "Mebisa asɛm",
+          "Ka bio",
+          "Menim",
+          "Mente aseɛ"
+        ],
+        "explain": "\"Ka bio\" = Say it again.",
+        "explainFr": "« Ka bio » = Répète."
+      },
+      {
+        "id": "tw-k3b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Kenkan\" mean?",
+        "questionFr": "Que veut dire « Kenkan » ?",
+        "correctAnswer": "Read",
+        "options": [
+          "Paper, letter",
+          "Read",
+          "Lesson, learning",
+          "Write"
+        ],
+        "correctAnswerFr": "Lire",
+        "optionsFr": [
+          "Papier, lettre",
+          "Lire",
+          "Leçon, apprentissage",
+          "Écrire"
+        ],
+        "explain": "\"Kenkan\" = Read.",
+        "explainFr": "« Kenkan » = Lire."
+      },
+      {
+        "id": "tw-k3b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done, all\" in Twi?",
+        "questionFr": "Comment dit-on « Bravo à tous » en twi ?",
+        "correctAnswer": "Mo ne adwuma",
+        "options": [
+          "Ayekoo",
+          "Mo nsɔre",
+          "Montena ase",
+          "Mo ne adwuma"
+        ],
+        "explain": "\"Mo ne adwuma\" = (you all) with the work: well done.",
+        "explainFr": "« Mo ne adwuma » = bravo (pour le travail)."
+      },
+      {
+        "id": "tw-k3b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Mewɔ\" mean?",
+        "questionFr": "Que veut dire « Mewɔ » ?",
+        "correctAnswer": "I have",
+        "options": [
+          "Do you have a pencil?",
+          "I have",
+          "I don't have",
+          "Lend me"
+        ],
+        "correctAnswerFr": "J'ai",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "J'ai",
+          "Je n'ai pas",
+          "Prête-moi"
+        ],
+        "explain": "\"Mewɔ\" = I have.",
+        "explainFr": "« Mewɔ » = J'ai."
+      },
+      {
+        "id": "tw-k3b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Write\" in Twi?",
+        "questionFr": "Comment dit-on « Écrire » en twi ?",
+        "correctAnswer": "Kyerɛw",
+        "options": [
+          "Kyerɛw",
+          "Adesua",
+          "Pɛnsɛl",
+          "Krataa"
+        ],
+        "explain": "\"Kyerɛw\" = Write.",
+        "explainFr": "« Kyerɛw » = Écrire."
+      },
+      {
+        "id": "tw-k3b5-q16",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Twi",
+        "questionFr": "Écris « Taisez-vous » en twi",
+        "correctAnswer": "Monyɛ dinn",
+        "explain": "\"Monyɛ dinn\" = Be quiet (all of you).",
+        "explainFr": "« Monyɛ dinn » = Taisez-vous."
+      },
+      {
+        "id": "tw-k3b5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table, desk\" in Twi?",
+        "questionFr": "Comment dit-on « Table, bureau » en twi ?",
+        "correctAnswer": "Ɛpono",
+        "options": [
+          "Ahomegyeɛ",
+          "Ɛpono",
+          "Mewɔ",
+          "Menni"
+        ],
+        "explain": "\"Ɛpono\" = Table, desk.",
+        "explainFr": "« Ɛpono » = Table, bureau."
+      },
+      {
+        "id": "tw-k3b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I do not understand\" in Twi?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en twi ?",
+        "correctAnswer": "Mente aseɛ",
+        "options": [
+          "Menim",
+          "Brɛoo",
+          "Mente aseɛ",
+          "Mennim"
+        ],
+        "explain": "\"Mente aseɛ\" = I do not understand.",
+        "explainFr": "« Mente aseɛ » = Je ne comprends pas."
+      },
+      {
+        "id": "tw-k3b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Twi?",
+        "questionFr": "Comment dit-on « Écoutez » en twi ?",
+        "correctAnswer": "Montie",
+        "options": [
+          "Mo ne adwuma",
+          "Ayekoo",
+          "Monyɛ dinn",
+          "Montie"
+        ],
+        "explain": "\"Mon-\" = all of you: Montie = listen, everyone.",
+        "explainFr": "« Mon- » = vous tous : Montie = écoutez."
+      },
+      {
+        "id": "tw-k3b5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Paper, letter\" in Twi?",
+        "questionFr": "Comment dit-on « Papier, lettre » en twi ?",
+        "correctAnswer": "Krataa",
+        "options": [
+          "Krataa",
+          "Kenkan",
+          "Sua",
+          "Kyerɛw"
+        ],
+        "explain": "\"Krataa\" = Paper, letter.",
+        "explainFr": "« Krataa » = Papier, lettre."
+      }
+    ]
+  },
+  {
+    "id": "tw-k3b-6",
+    "stageId": "twi-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A school day",
+    "titleFr": "Une journée d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3b6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Montie! Mo nsɔre!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Montie! Mo nsɔre! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Listen: stand up!",
+        "explainFr": "Écoutez : levez-vous !",
+        "act": {
+          "scene": "school",
+          "line": "Montie! Mo nsɔre!"
+        }
+      },
+      {
+        "id": "tw-k3b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Montie\" mean?",
+        "questionFr": "Que veut dire « Montie » ?",
+        "correctAnswer": "Listen (all of you)",
+        "options": [
+          "Sit down (all of you)",
+          "Well done, all",
+          "Listen (all of you)",
+          "Stand up (all of you)"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Bravo à tous",
+          "Écoutez",
+          "Levez-vous"
+        ],
+        "explain": "\"Mon-\" = all of you: Montie = listen, everyone.",
+        "explainFr": "« Mon- » = vous tous : Montie = écoutez."
+      },
+      {
+        "id": "tw-k3b6-q3",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"Monyɛ dinn!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « Monyɛ dinn ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "tw-k3b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Montena ase, na bue mo nwoma.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Montena ase, na bue mo nwoma. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Sit and open your books.",
+        "explainFr": "Asseyez-vous et ouvrez vos livres.",
+        "act": {
+          "scene": "school",
+          "line": "Montena ase, na bue mo nwoma."
+        }
+      },
+      {
+        "id": "tw-k3b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Wowɔ pɛnsɛl?\" mean?",
+        "questionFr": "Que veut dire « Wowɔ pɛnsɛl? » ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Table, desk",
+          "Break time",
+          "Lend me",
+          "Do you have a pencil?"
+        ],
+        "correctAnswerFr": "As-tu un crayon ?",
+        "optionsFr": [
+          "Table, bureau",
+          "La récréation",
+          "Prête-moi",
+          "As-tu un crayon ?"
+        ],
+        "explain": "\"Wowɔ\" = you have.",
+        "explainFr": "« Wowɔ » = tu as."
+      },
+      {
+        "id": "tw-k3b6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Twi?",
+        "questionFr": "Comment dit-on « Crayon » en twi ?",
+        "correctAnswer": "Pɛnsɛl",
+        "options": [
+          "Krataa",
+          "Sua",
+          "Pɛnsɛl",
+          "Kyerɛw"
+        ],
+        "explain": "\"Pɛnsɛl\" = Pencil.",
+        "explainFr": "« Pɛnsɛl » = Crayon."
+      },
+      {
+        "id": "tw-k3b6-q7",
+        "type": "multiple-choice",
+        "question": "Ama has no pencil. What does she ask you?",
+        "questionFr": "Ama n'a pas de crayon. Que te demande-t-elle ?",
+        "correctAnswer": "Bosea me wo pɛnsɛl",
+        "options": [
+          "Bosea me wo pɛnsɛl",
+          "Monyɛ dinn",
+          "Ayekoo",
+          "Mennim"
+        ]
+      },
+      {
+        "id": "tw-k3b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai » en twi ?",
+        "correctAnswer": "Mewɔ",
+        "options": [
+          "Mewɔ",
+          "Menni",
+          "Bosea me",
+          "Wowɔ pɛnsɛl?"
+        ],
+        "explain": "\"Mewɔ\" = I have.",
+        "explainFr": "« Mewɔ » = J'ai."
+      },
+      {
+        "id": "tw-k3b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Krataa\" mean?",
+        "questionFr": "Que veut dire « Krataa » ?",
+        "correctAnswer": "Paper, letter",
+        "options": [
+          "Write",
+          "Learn, study",
+          "Pencil",
+          "Paper, letter"
+        ],
+        "correctAnswerFr": "Papier, lettre",
+        "optionsFr": [
+          "Écrire",
+          "Apprendre",
+          "Crayon",
+          "Papier, lettre"
+        ],
+        "explain": "\"Krataa\" = Paper, letter.",
+        "explainFr": "« Krataa » = Papier, lettre."
+      },
+      {
+        "id": "tw-k3b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kyerɛw wo din wɔ bɔɔd no so.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kyerɛw wo din wɔ bɔɔd no so. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Write your name on the board.",
+        "explainFr": "Écris ton nom au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Kyerɛw wo din wɔ bɔɔd no so.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "tw-k3b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Write\" in Twi?",
+        "questionFr": "Comment dit-on « Écrire » en twi ?",
+        "correctAnswer": "Kyerɛw",
+        "options": [
+          "Kyerɛw",
+          "Adesua",
+          "Pɛnsɛl",
+          "Krataa"
+        ],
+        "explain": "\"Kyerɛw\" = Write.",
+        "explainFr": "« Kyerɛw » = Écrire."
+      },
+      {
+        "id": "tw-k3b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't know\" in Twi?",
+        "questionFr": "Comment dit-on « Je ne sais pas » en twi ?",
+        "correctAnswer": "Mennim",
+        "options": [
+          "Mente aseɛ",
+          "Menim",
+          "Mennim",
+          "Mebisa asɛm"
+        ],
+        "explain": "\"Menim\" = I know, \"mennim\" = I do not know.",
+        "explainFr": "« Menim » = je sais, « mennim » = je ne sais pas."
+      },
+      {
+        "id": "tw-k3b6-q13",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Ayekoo!\" You answer:",
+        "questionFr": "L'enseignant : « Ayekoo ! » Tu réponds :",
+        "correctAnswer": "Yaa yɛ",
+        "options": [
+          "Yaa yɛ",
+          "Ayekoo",
+          "Kafra",
+          "Daabi"
+        ]
+      },
+      {
+        "id": "tw-k3b6-q14",
+        "type": "multiple-choice",
+        "question": "You put up your hand to ask something. What do you say?",
+        "questionFr": "Tu lèves la main pour demander quelque chose. Que dis-tu ?",
+        "correctAnswer": "Owura, mebisa asɛm",
+        "options": [
+          "Owura, mebisa asɛm",
+          "Owura, da yie",
+          "Owura, nante yie",
+          "Owura, gye"
+        ]
+      },
+      {
+        "id": "tw-k3b6-q15",
+        "type": "multiple-choice",
+        "question": "Ama: \"Bosea me wo pɛnsɛl.\" What does she want?",
+        "questionFr": "Ama : « Bosea me wo pɛnsɛl. » Que veut-elle ?",
+        "correctAnswer": "To borrow your pencil",
+        "options": [
+          "To borrow your pencil",
+          "To buy your book",
+          "To sit at your desk",
+          "To go home"
+        ],
+        "correctAnswerFr": "Emprunter ton crayon",
+        "optionsFr": [
+          "Emprunter ton crayon",
+          "Acheter ton livre",
+          "S'asseoir à ton bureau",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "tw-k3b6-q16",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ahomegyeɛ! Fa wo kotokuo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Ahomegyeɛ! Fa wo kotokuo. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time: take your bag.",
+        "explainFr": "La récré : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Ahomegyeɛ! Fa wo kotokuo."
+        }
+      },
+      {
+        "id": "tw-k3b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Monyɛ dinn\" mean?",
+        "questionFr": "Que veut dire « Monyɛ dinn » ?",
+        "correctAnswer": "Be quiet (all of you)",
+        "options": [
+          "Sit down (all of you)",
+          "Be quiet (all of you)",
+          "Well done",
+          "Well done, all"
+        ],
+        "correctAnswerFr": "Taisez-vous",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Taisez-vous",
+          "Bravo",
+          "Bravo à tous"
+        ],
+        "explain": "\"Monyɛ dinn\" = Be quiet (all of you).",
+        "explainFr": "« Monyɛ dinn » = Taisez-vous."
+      },
+      {
+        "id": "tw-k3b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Paper, letter\" in Twi?",
+        "questionFr": "Comment dit-on « Papier, lettre » en twi ?",
+        "correctAnswer": "Krataa",
+        "options": [
+          "Krataa",
+          "Kenkan",
+          "Sua",
+          "Kyerɛw"
+        ],
+        "explain": "\"Krataa\" = Paper, letter.",
+        "explainFr": "« Krataa » = Papier, lettre."
+      },
+      {
+        "id": "tw-k3b6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Mo nsɔre\" mean?",
+        "questionFr": "Que veut dire « Mo nsɔre » ?",
+        "correctAnswer": "Stand up (all of you)",
+        "options": [
+          "Sit down (all of you)",
+          "Stand up (all of you)",
+          "Be quiet (all of you)",
+          "Well done"
+        ],
+        "correctAnswerFr": "Levez-vous",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Levez-vous",
+          "Taisez-vous",
+          "Bravo"
+        ],
+        "explain": "\"Mo nsɔre\" = Stand up (all of you).",
+        "explainFr": "« Mo nsɔre » = Levez-vous."
+      },
+      {
+        "id": "tw-k3b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Twi?",
+        "questionFr": "Comment dit-on « Taisez-vous » en twi ?",
+        "correctAnswer": "Monyɛ dinn",
+        "options": [
+          "Ayekoo",
+          "Mo ne adwuma",
+          "Montena ase",
+          "Monyɛ dinn"
+        ],
+        "explain": "\"Monyɛ dinn\" = Be quiet (all of you).",
+        "explainFr": "« Monyɛ dinn » = Taisez-vous."
+      }
+    ]
+  },
+  {
+    "id": "tw-k3b-7",
+    "stageId": "twi-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The classroom test",
+    "titleFr": "L'épreuve de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3b7-q1",
+        "type": "multiple-choice",
+        "question": "The classroom test. The teacher asks a word you do not know. Best answer?",
+        "questionFr": "L'épreuve de la classe. L'enseignant demande un mot que tu ne connais pas. Meilleure réponse ?",
+        "correctAnswer": "Mennim, mepa wo kyɛw ka bio",
+        "options": [
+          "Mennim, mepa wo kyɛw ka bio",
+          "Ayekoo",
+          "Monyɛ dinn",
+          "Nante yie"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ɛdeɛn ne \"dua\"?"
+        }
+      },
+      {
+        "id": "tw-k3b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Adesua\" mean?",
+        "questionFr": "Que veut dire « Adesua » ?",
+        "correctAnswer": "Lesson, learning",
+        "options": [
+          "Paper, letter",
+          "Lesson, learning",
+          "Learn, study",
+          "Pencil"
+        ],
+        "correctAnswerFr": "Leçon, apprentissage",
+        "optionsFr": [
+          "Papier, lettre",
+          "Leçon, apprentissage",
+          "Apprendre",
+          "Crayon"
+        ],
+        "explain": "\"Adesua\" = Lesson, learning.",
+        "explainFr": "« Adesua » = Leçon, apprentissage."
+      },
+      {
+        "id": "tw-k3b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Paper, letter\" in Twi?",
+        "questionFr": "Comment dit-on « Papier, lettre » en twi ?",
+        "correctAnswer": "Krataa",
+        "options": [
+          "Krataa",
+          "Kenkan",
+          "Sua",
+          "Kyerɛw"
+        ],
+        "explain": "\"Krataa\" = Paper, letter.",
+        "explainFr": "« Krataa » = Papier, lettre."
+      },
+      {
+        "id": "tw-k3b7-m3",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Twi",
+        "questionFr": "Écris « Écoutez » en twi",
+        "correctAnswer": "Montie",
+        "explain": "\"Mon-\" = all of you: Montie = listen, everyone.",
+        "explainFr": "« Mon- » = vous tous : Montie = écoutez."
+      },
+      {
+        "id": "tw-k3b7-m4",
+        "type": "type-answer",
+        "question": "Type \"Learn, study\" in Twi",
+        "questionFr": "Écris « Apprendre » en twi",
+        "correctAnswer": "Sua",
+        "explain": "\"Sua\" = Learn, study.",
+        "explainFr": "« Sua » = Apprendre."
+      },
+      {
+        "id": "tw-k3b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Mennim\" mean?",
+        "questionFr": "Que veut dire « Mennim » ?",
+        "correctAnswer": "I don't know",
+        "options": [
+          "I know",
+          "I have a question",
+          "I don't know",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Je ne sais pas",
+        "optionsFr": [
+          "Je sais",
+          "J'ai une question",
+          "Je ne sais pas",
+          "Doucement"
+        ],
+        "explain": "\"Menim\" = I know, \"mennim\" = I do not know.",
+        "explainFr": "« Menim » = je sais, « mennim » = je ne sais pas."
+      },
+      {
+        "id": "tw-k3b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lend me\" in Twi?",
+        "questionFr": "Comment dit-on « Prête-moi » en twi ?",
+        "correctAnswer": "Bosea me",
+        "options": [
+          "Ɛpono",
+          "Bosea me",
+          "Mewɔ",
+          "Ahomegyeɛ"
+        ],
+        "explain": "\"Bosea me\" = Lend me.",
+        "explainFr": "« Bosea me » = Prête-moi."
+      },
+      {
+        "id": "tw-k3b7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't know\" in Twi?",
+        "questionFr": "Comment dit-on « Je ne sais pas » en twi ?",
+        "correctAnswer": "Mennim",
+        "options": [
+          "Mente aseɛ",
+          "Menim",
+          "Mennim",
+          "Mebisa asɛm"
+        ],
+        "explain": "\"Menim\" = I know, \"mennim\" = I do not know.",
+        "explainFr": "« Menim » = je sais, « mennim » = je ne sais pas."
+      },
+      {
+        "id": "tw-k3b7-m8",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pencil?\" in Twi",
+        "questionFr": "Écris « As-tu un crayon ? » en twi",
+        "correctAnswer": "Wowɔ pɛnsɛl",
+        "explain": "\"Wowɔ\" = you have.",
+        "explainFr": "« Wowɔ » = tu as."
+      },
+      {
+        "id": "tw-k3b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table, desk\" in Twi?",
+        "questionFr": "Comment dit-on « Table, bureau » en twi ?",
+        "correctAnswer": "Ɛpono",
+        "options": [
+          "Ahomegyeɛ",
+          "Ɛpono",
+          "Mewɔ",
+          "Menni"
+        ],
+        "explain": "\"Ɛpono\" = Table, desk.",
+        "explainFr": "« Ɛpono » = Table, bureau."
+      },
+      {
+        "id": "tw-k3b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Kyerɛw\" mean?",
+        "questionFr": "Que veut dire « Kyerɛw » ?",
+        "correctAnswer": "Write",
+        "options": [
+          "Lesson, learning",
+          "Write",
+          "Read",
+          "Pencil"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Leçon, apprentissage",
+          "Écrire",
+          "Lire",
+          "Crayon"
+        ],
+        "explain": "\"Kyerɛw\" = Write.",
+        "explainFr": "« Kyerɛw » = Écrire."
+      },
+      {
+        "id": "tw-k3b7-m11",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"Monyɛ dinn!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « Monyɛ dinn ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "tw-k3b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Menni\" mean?",
+        "questionFr": "Que veut dire « Menni » ?",
+        "correctAnswer": "I don't have",
+        "options": [
+          "Break time",
+          "Table, desk",
+          "Do you have a pencil?",
+          "I don't have"
+        ],
+        "correctAnswerFr": "Je n'ai pas",
+        "optionsFr": [
+          "La récréation",
+          "Table, bureau",
+          "As-tu un crayon ?",
+          "Je n'ai pas"
+        ],
+        "explain": "\"Menni\" = I don't have.",
+        "explainFr": "« Menni » = Je n'ai pas."
+      },
+      {
+        "id": "tw-k3b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (all of you)\" in Twi?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en twi ?",
+        "correctAnswer": "Montena ase",
+        "options": [
+          "Mo nsɔre",
+          "Montena ase",
+          "Montie",
+          "Mo ne adwuma"
+        ],
+        "explain": "\"Montena ase\" = Sit down (all of you).",
+        "explainFr": "« Montena ase » = Asseyez-vous."
+      },
+      {
+        "id": "tw-k3b7-m14",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Montena ase, na bue mo nwoma.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Montena ase, na bue mo nwoma. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Sit and open your books.",
+        "explainFr": "Asseyez-vous et ouvrez vos livres.",
+        "act": {
+          "scene": "school",
+          "line": "Montena ase, na bue mo nwoma."
+        }
+      },
+      {
+        "id": "tw-k3b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Twi?",
+        "questionFr": "Comment dit-on « Je sais » en twi ?",
+        "correctAnswer": "Menim",
+        "options": [
+          "Mente aseɛ",
+          "Brɛoo",
+          "Mebisa asɛm",
+          "Menim"
+        ],
+        "explain": "\"Menim\" = I know.",
+        "explainFr": "« Menim » = Je sais."
+      },
+      {
+        "id": "tw-k3b7-m16",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Montie! Mo nsɔre!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Montie! Mo nsɔre! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Listen: stand up!",
+        "explainFr": "Écoutez : levez-vous !",
+        "act": {
+          "scene": "school",
+          "line": "Montie! Mo nsɔre!"
+        }
+      },
+      {
+        "id": "tw-k3b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Twi?",
+        "questionFr": "Comment dit-on « Taisez-vous » en twi ?",
+        "correctAnswer": "Monyɛ dinn",
+        "options": [
+          "Ayekoo",
+          "Mo ne adwuma",
+          "Montena ase",
+          "Monyɛ dinn"
+        ],
+        "explain": "\"Monyɛ dinn\" = Be quiet (all of you).",
+        "explainFr": "« Monyɛ dinn » = Taisez-vous."
+      },
+      {
+        "id": "tw-k3b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Twi?",
+        "questionFr": "Comment dit-on « Doucement » en twi ?",
+        "correctAnswer": "Brɛoo",
+        "options": [
+          "Brɛoo",
+          "Mente aseɛ",
+          "Ka bio",
+          "Menim"
+        ],
+        "explain": "\"Brɛoo\" = Slowly.",
+        "explainFr": "« Brɛoo » = Doucement."
+      },
+      {
+        "id": "tw-k3b7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher smiles: \"Wosua adeɛ yie!\" What does he say?",
+        "questionFr": "L'enseignant sourit : « Wosua adeɛ yie ! » Que dit-il ?",
+        "correctAnswer": "You learn well!",
+        "options": [
+          "You learn well!",
+          "You are late!",
+          "Go home!",
+          "Be quiet!"
+        ],
+        "correctAnswerFr": "Tu apprends bien !",
+        "optionsFr": [
+          "Tu apprends bien !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Tais-toi !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Wosua adeɛ yie!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k3c-1",
+    "stageId": "twi-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Dubaako: numbers 8-15",
+    "titleFr": "Dubaako : les nombres 8-15",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3c1-q1",
+        "type": "multiple-choice",
+        "question": "How is \"eleven\" made in Twi?",
+        "questionFr": "Comment se forme « onze » en twi ?",
+        "correctAnswer": "Ten + one: dubaako",
+        "options": [
+          "Ten + one: dubaako",
+          "Two fives",
+          "A new word",
+          "Twenty minus nine"
+        ],
+        "correctAnswerFr": "Dix + un : dubaako",
+        "optionsFr": [
+          "Dix + un : dubaako",
+          "Deux cinq",
+          "Un mot nouveau",
+          "Vingt moins neuf"
+        ]
+      },
+      {
+        "id": "tw-k3c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dubaako\" mean?",
+        "questionFr": "Que veut dire « Dubaako » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Eleven",
+          "Fifteen",
+          "Fourteen",
+          "Eight"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Onze",
+          "Quinze",
+          "Quatorze",
+          "Huit"
+        ],
+        "explain": "\"Du-baako\" = ten-one: eleven.",
+        "explainFr": "« Du-baako » = dix-un : onze."
+      },
+      {
+        "id": "tw-k3c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dummienu\" mean?",
+        "questionFr": "Que veut dire « Dummienu » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Thirteen",
+          "Twelve",
+          "Fourteen",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Treize",
+          "Douze",
+          "Quatorze",
+          "Quinze"
+        ],
+        "explain": "\"Dummienu\" = Twelve.",
+        "explainFr": "« Dummienu » = Douze."
+      },
+      {
+        "id": "tw-k3c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Dummiɛnsa\" mean?",
+        "questionFr": "Que veut dire « Dummiɛnsa » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Fifteen",
+          "Twelve",
+          "Thirteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Quinze",
+          "Douze",
+          "Treize",
+          "Onze"
+        ],
+        "explain": "\"Dummiɛnsa\" = Thirteen.",
+        "explainFr": "« Dummiɛnsa » = Treize."
+      },
+      {
+        "id": "tw-k3c1-q5",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Ma me brɔdeɛ nwɔtwe.\" Give the right number.",
+        "questionFr": "Ama demande : « Ma me brɔdeɛ nwɔtwe. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Nwɔtwe\" = eight.",
+        "explainFr": "« Nwɔtwe » = huit.",
+        "act": {
+          "scene": "food",
+          "line": "Ma me brɔdeɛ nwɔtwe.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "tw-k3c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dunan\" mean?",
+        "questionFr": "Que veut dire « Dunan » ?",
+        "correctAnswer": "Fourteen",
+        "options": [
+          "Fifteen",
+          "Eleven",
+          "Fourteen",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Quatorze",
+        "optionsFr": [
+          "Quinze",
+          "Onze",
+          "Quatorze",
+          "Douze"
+        ],
+        "explain": "\"Dunan\" = Fourteen.",
+        "explainFr": "« Dunan » = Quatorze."
+      },
+      {
+        "id": "tw-k3c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Dunum\" mean?",
+        "questionFr": "Que veut dire « Dunum » ?",
+        "correctAnswer": "Fifteen",
+        "options": [
+          "Fifteen",
+          "Twelve",
+          "Fourteen",
+          "Eight"
+        ],
+        "correctAnswerFr": "Quinze",
+        "optionsFr": [
+          "Quinze",
+          "Douze",
+          "Quatorze",
+          "Huit"
+        ],
+        "explain": "\"Dunum\" = Fifteen.",
+        "explainFr": "« Dunum » = Quinze."
+      },
+      {
+        "id": "tw-k3c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nwɔtwe\" mean?",
+        "questionFr": "Que veut dire « Nwɔtwe » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Thirteen",
+          "Twelve",
+          "Fifteen",
+          "Eight"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Treize",
+          "Douze",
+          "Quinze",
+          "Huit"
+        ],
+        "explain": "\"Nwɔtwe\" = Eight.",
+        "explainFr": "« Nwɔtwe » = Huit."
+      },
+      {
+        "id": "tw-k3c1-q9",
+        "type": "multiple-choice",
+        "question": "Nana Owusu asks: \"Mako nkron, mepa wo kyɛw.\" Give the right number.",
+        "questionFr": "Nana Owusu demande : « Mako nkron, mepa wo kyɛw. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Nkron\" = nine.",
+        "explainFr": "« Nkron » = neuf.",
+        "act": {
+          "scene": "food",
+          "line": "Mako nkron, mepa wo kyɛw.",
+          "npc": "elder",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "tw-k3c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Twi?",
+        "questionFr": "Comment dit-on « Huit » en twi ?",
+        "correctAnswer": "Nwɔtwe",
+        "options": [
+          "Dunum",
+          "Dummiɛnsa",
+          "Dubaako",
+          "Nwɔtwe"
+        ],
+        "explain": "\"Nwɔtwe\" = Eight.",
+        "explainFr": "« Nwɔtwe » = Huit."
+      },
+      {
+        "id": "tw-k3c1-q11",
+        "type": "type-answer",
+        "question": "Type \"Twelve\" in Twi",
+        "questionFr": "Écris « Douze » en twi",
+        "correctAnswer": "Dummienu",
+        "explain": "\"Dummienu\" = Twelve.",
+        "explainFr": "« Dummienu » = Douze."
+      },
+      {
+        "id": "tw-k3c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Twi?",
+        "questionFr": "Comment dit-on « Treize » en twi ?",
+        "correctAnswer": "Dummiɛnsa",
+        "options": [
+          "Nwɔtwe",
+          "Dubaako",
+          "Dummiɛnsa",
+          "Dunan"
+        ],
+        "explain": "\"Dummiɛnsa\" = Thirteen.",
+        "explainFr": "« Dummiɛnsa » = Treize."
+      },
+      {
+        "id": "tw-k3c1-q13",
+        "type": "multiple-choice",
+        "question": "What is \"dummienu\"?",
+        "questionFr": "Que vaut « dummienu » ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "tw-k3c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Thirteen\" in Twi",
+        "questionFr": "Écris « Treize » en twi",
+        "correctAnswer": "Dummiɛnsa",
+        "explain": "\"Dummiɛnsa\" = Thirteen.",
+        "explainFr": "« Dummiɛnsa » = Treize."
+      },
+      {
+        "id": "tw-k3c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fourteen\" in Twi?",
+        "questionFr": "Comment dit-on « Quatorze » en twi ?",
+        "correctAnswer": "Dunan",
+        "options": [
+          "Dubaako",
+          "Dunan",
+          "Nwɔtwe",
+          "Dummiɛnsa"
+        ],
+        "explain": "\"Dunan\" = Fourteen.",
+        "explainFr": "« Dunan » = Quatorze."
+      },
+      {
+        "id": "tw-k3c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Eleven\" in Twi",
+        "questionFr": "Écris « Onze » en twi",
+        "correctAnswer": "Dubaako",
+        "explain": "\"Du-baako\" = ten-one: eleven.",
+        "explainFr": "« Du-baako » = dix-un : onze."
+      },
+      {
+        "id": "tw-k3c1-q17",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Fa prɛte du bra.\" Give the right number.",
+        "questionFr": "Ama demande : « Fa prɛte du bra. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates: a big family!",
+        "explainFr": "Dix assiettes : une grande famille !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa prɛte du bra.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "tw-k3c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twelve\" in Twi?",
+        "questionFr": "Comment dit-on « Douze » en twi ?",
+        "correctAnswer": "Dummienu",
+        "options": [
+          "Nwɔtwe",
+          "Dunan",
+          "Dummiɛnsa",
+          "Dummienu"
+        ],
+        "explain": "\"Dummienu\" = Twelve.",
+        "explainFr": "« Dummienu » = Douze."
+      },
+      {
+        "id": "tw-k3c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven\" in Twi?",
+        "questionFr": "Comment dit-on « Onze » en twi ?",
+        "correctAnswer": "Dubaako",
+        "options": [
+          "Dummiɛnsa",
+          "Dunan",
+          "Dunum",
+          "Dubaako"
+        ],
+        "explain": "\"Du-baako\" = ten-one: eleven.",
+        "explainFr": "« Du-baako » = dix-un : onze."
+      },
+      {
+        "id": "tw-k3c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Twi?",
+        "questionFr": "Comment dit-on « Quinze » en twi ?",
+        "correctAnswer": "Dunum",
+        "options": [
+          "Dunum",
+          "Dunan",
+          "Dubaako",
+          "Nwɔtwe"
+        ],
+        "explain": "\"Dunum\" = Fifteen.",
+        "explainFr": "« Dunum » = Quinze."
+      }
+    ]
+  },
+  {
+    "id": "tw-k3c-2",
+    "stageId": "twi-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Aduonu: numbers to twenty",
+    "titleFr": "Aduonu : les nombres jusqu'à vingt",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Dunsia\" mean?",
+        "questionFr": "Que veut dire « Dunsia » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Sixteen",
+          "Seventeen",
+          "Twenty",
+          "Eighteen"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Seize",
+          "Dix-sept",
+          "Vingt",
+          "Dix-huit"
+        ],
+        "explain": "\"Dunsia\" = Sixteen.",
+        "explainFr": "« Dunsia » = Seize."
+      },
+      {
+        "id": "tw-k3c2-q2",
+        "type": "multiple-choice",
+        "question": "Which number is \"aduonu\"?",
+        "questionFr": "Quel nombre est « aduonu » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "10"
+        ]
+      },
+      {
+        "id": "tw-k3c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dunson\" mean?",
+        "questionFr": "Que veut dire « Dunson » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Eighteen",
+          "Nineteen",
+          "Seventeen",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Dix-huit",
+          "Dix-neuf",
+          "Dix-sept",
+          "Seize"
+        ],
+        "explain": "\"Dunson\" = Seventeen.",
+        "explainFr": "« Dunson » = Dix-sept."
+      },
+      {
+        "id": "tw-k3c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Dunwɔtwe\" mean?",
+        "questionFr": "Que veut dire « Dunwɔtwe » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "All, everything",
+          "Sixteen",
+          "Twenty",
+          "Eighteen"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Tout",
+          "Seize",
+          "Vingt",
+          "Dix-huit"
+        ],
+        "explain": "\"Dunwɔtwe\" = Eighteen.",
+        "explainFr": "« Dunwɔtwe » = Dix-huit."
+      },
+      {
+        "id": "tw-k3c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Dunkron\" mean?",
+        "questionFr": "Que veut dire « Dunkron » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "Sixteen",
+          "Twenty",
+          "Seventeen",
+          "Nineteen"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Seize",
+          "Vingt",
+          "Dix-sept",
+          "Dix-neuf"
+        ],
+        "explain": "\"Dunkron\" = Nineteen.",
+        "explainFr": "« Dunkron » = Dix-neuf."
+      },
+      {
+        "id": "tw-k3c2-q6",
+        "type": "multiple-choice",
+        "question": "Count on: dunum, dunsia, ...?",
+        "questionFr": "Continue : dunum, dunsia, ... ?",
+        "correctAnswer": "Dunson",
+        "options": [
+          "Dunson",
+          "Dunan",
+          "Aduonu",
+          "Dubaako"
+        ]
+      },
+      {
+        "id": "tw-k3c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Aduonu\" mean?",
+        "questionFr": "Que veut dire « Aduonu » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Eighteen",
+          "Seventeen",
+          "Sixteen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Dix-huit",
+          "Dix-sept",
+          "Seize",
+          "Vingt"
+        ],
+        "explain": "\"Aduonu\" = twenty: a new word, not \"two tens\".",
+        "explainFr": "« Aduonu » = vingt : un mot nouveau."
+      },
+      {
+        "id": "tw-k3c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nyinaa\" mean?",
+        "questionFr": "Que veut dire « Nyinaa » ?",
+        "correctAnswer": "All, everything",
+        "options": [
+          "Twenty",
+          "Seventeen",
+          "All, everything",
+          "Eighteen"
+        ],
+        "correctAnswerFr": "Tout",
+        "optionsFr": [
+          "Vingt",
+          "Dix-sept",
+          "Tout",
+          "Dix-huit"
+        ],
+        "explain": "\"Nyinaa\" = All, everything.",
+        "explainFr": "« Nyinaa » = Tout."
+      },
+      {
+        "id": "tw-k3c2-q9",
+        "type": "type-answer",
+        "question": "Type \"Eighteen\" in Twi",
+        "questionFr": "Écris « Dix-huit » en twi",
+        "correctAnswer": "Dunwɔtwe",
+        "explain": "\"Dunwɔtwe\" = Eighteen.",
+        "explainFr": "« Dunwɔtwe » = Dix-huit."
+      },
+      {
+        "id": "tw-k3c2-q10",
+        "type": "multiple-choice",
+        "question": "Ama has 19 oranges. How does she say 19?",
+        "questionFr": "Ama a 19 oranges. Comment dit-elle 19 ?",
+        "correctAnswer": "Dunkron",
+        "options": [
+          "Dunkron",
+          "Dunwɔtwe",
+          "Nkron",
+          "Aduonu"
+        ]
+      },
+      {
+        "id": "tw-k3c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Twi?",
+        "questionFr": "Comment dit-on « Dix-sept » en twi ?",
+        "correctAnswer": "Dunson",
+        "options": [
+          "Dunsia",
+          "Dunson",
+          "Dunwɔtwe",
+          "Nyinaa"
+        ],
+        "explain": "\"Dunson\" = Seventeen.",
+        "explainFr": "« Dunson » = Dix-sept."
+      },
+      {
+        "id": "tw-k3c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Twi?",
+        "questionFr": "Comment dit-on « Seize » en twi ?",
+        "correctAnswer": "Dunsia",
+        "options": [
+          "Dunsia",
+          "Aduonu",
+          "Dunson",
+          "Dunkron"
+        ],
+        "explain": "\"Dunsia\" = Sixteen.",
+        "explainFr": "« Dunsia » = Seize."
+      },
+      {
+        "id": "tw-k3c2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Twi?",
+        "questionFr": "Comment dit-on « Dix-huit » en twi ?",
+        "correctAnswer": "Dunwɔtwe",
+        "options": [
+          "Dunsia",
+          "Aduonu",
+          "Nyinaa",
+          "Dunwɔtwe"
+        ],
+        "explain": "\"Dunwɔtwe\" = Eighteen.",
+        "explainFr": "« Dunwɔtwe » = Dix-huit."
+      },
+      {
+        "id": "tw-k3c2-q14",
+        "type": "type-answer",
+        "question": "Type \"twenty\" in Twi.",
+        "questionFr": "Écris « vingt » en twi.",
+        "correctAnswer": "Aduonu"
+      },
+      {
+        "id": "tw-k3c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Twi?",
+        "questionFr": "Comment dit-on « Vingt » en twi ?",
+        "correctAnswer": "Aduonu",
+        "options": [
+          "Aduonu",
+          "Dunkron",
+          "Dunsia",
+          "Dunwɔtwe"
+        ],
+        "explain": "\"Aduonu\" = twenty: a new word, not \"two tens\".",
+        "explainFr": "« Aduonu » = vingt : un mot nouveau."
+      },
+      {
+        "id": "tw-k3c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"All, everything\" in Twi?",
+        "questionFr": "Comment dit-on « Tout » en twi ?",
+        "correctAnswer": "Nyinaa",
+        "options": [
+          "Dunsia",
+          "Nyinaa",
+          "Aduonu",
+          "Dunson"
+        ],
+        "explain": "\"Nyinaa\" = All, everything.",
+        "explainFr": "« Nyinaa » = Tout."
+      },
+      {
+        "id": "tw-k3c2-q17",
+        "type": "type-answer",
+        "question": "Type \"Sixteen\" in Twi",
+        "questionFr": "Écris « Seize » en twi",
+        "correctAnswer": "Dunsia",
+        "explain": "\"Dunsia\" = Sixteen.",
+        "explainFr": "« Dunsia » = Seize."
+      },
+      {
+        "id": "tw-k3c2-q18",
+        "type": "multiple-choice",
+        "question": "\"Yɛn nyinaa yɛ aduonu.\" How many are you?",
+        "questionFr": "« Yɛn nyinaa yɛ aduonu. » Combien êtes-vous ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "10",
+          "2"
+        ],
+        "explain": "\"Yɛn nyinaa\" = all of us.",
+        "explainFr": "« Yɛn nyinaa » = nous tous."
+      },
+      {
+        "id": "tw-k3c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Twi?",
+        "questionFr": "Comment dit-on « Dix-neuf » en twi ?",
+        "correctAnswer": "Dunkron",
+        "options": [
+          "Dunwɔtwe",
+          "Dunson",
+          "Dunsia",
+          "Dunkron"
+        ],
+        "explain": "\"Dunkron\" = Nineteen.",
+        "explainFr": "« Dunkron » = Dix-neuf."
+      },
+      {
+        "id": "tw-k3c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Seventeen\" in Twi",
+        "questionFr": "Écris « Dix-sept » en twi",
+        "correctAnswer": "Dunson",
+        "explain": "\"Dunson\" = Seventeen.",
+        "explainFr": "« Dunson » = Dix-sept."
+      }
+    ]
+  },
+  {
+    "id": "tw-k3c-3",
+    "stageId": "twi-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Wadi mfeɛ sɛn? How old are you?",
+    "titleFr": "Wadi mfeɛ sɛn ? Quel âge as-tu ?",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3c3-q1",
+        "type": "multiple-choice",
+        "question": "Kwabena: \"Wadi mfeɛ sɛn?\" What does he ask?",
+        "questionFr": "Kwabena : « Wadi mfeɛ sɛn ? » Que demande-t-il ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "How old are you?",
+          "What is your name?",
+          "Where do you live?",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Comment tu t'appelles ?",
+          "Où habites-tu ?",
+          "Combien ça coûte ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Wadi mfeɛ sɛn?",
+          "reply": "Madi mfeɛ dummienu!"
+        }
+      },
+      {
+        "id": "tw-k3c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Wadi mfeɛ sɛn?\" mean?",
+        "questionFr": "Que veut dire « Wadi mfeɛ sɛn? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "How old are you?",
+          "Younger, small",
+          "I am ... years old",
+          "Older, elder"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Cadet, petit",
+          "J'ai ... ans",
+          "Aîné"
+        ],
+        "explain": "\"Wadi mfeɛ sɛn?\" = how many years have you eaten?",
+        "explainFr": "« Wadi mfeɛ sɛn ? » = combien d'années as-tu mangées ?"
+      },
+      {
+        "id": "tw-k3c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Madi mfeɛ\" mean?",
+        "questionFr": "Que veut dire « Madi mfeɛ » ?",
+        "correctAnswer": "I am ... years old",
+        "options": [
+          "Older, elder",
+          "Younger, small",
+          "Years",
+          "I am ... years old"
+        ],
+        "correctAnswerFr": "J'ai ... ans",
+        "optionsFr": [
+          "Aîné",
+          "Cadet, petit",
+          "Ans",
+          "J'ai ... ans"
+        ],
+        "explain": "\"Madi mfeɛ du\" = I am ten (I have eaten ten years).",
+        "explainFr": "« Madi mfeɛ du » = j'ai dix ans."
+      },
+      {
+        "id": "tw-k3c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mfeɛ\" mean?",
+        "questionFr": "Que veut dire « Mfeɛ » ?",
+        "correctAnswer": "Years",
+        "options": [
+          "Years",
+          "How old are you?",
+          "Younger, small",
+          "Older, elder"
+        ],
+        "correctAnswerFr": "Ans",
+        "optionsFr": [
+          "Ans",
+          "Quel âge as-tu ?",
+          "Cadet, petit",
+          "Aîné"
+        ],
+        "explain": "\"Mfeɛ\" = Years.",
+        "explainFr": "« Mfeɛ » = Ans."
+      },
+      {
+        "id": "tw-k3c3-q5",
+        "type": "multiple-choice",
+        "question": "Kwabena: \"Madi mfeɛ dummienu.\" How old is he?",
+        "questionFr": "Kwabena : « Madi mfeɛ dummienu. » Quel âge a-t-il ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "tw-k3c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Afe\" mean?",
+        "questionFr": "Que veut dire « Afe » ?",
+        "correctAnswer": "Year",
+        "options": [
+          "I am ... years old",
+          "Year",
+          "How old are you?",
+          "Years"
+        ],
+        "correctAnswerFr": "Année",
+        "optionsFr": [
+          "J'ai ... ans",
+          "Année",
+          "Quel âge as-tu ?",
+          "Ans"
+        ],
+        "explain": "\"Afe\" = Year.",
+        "explainFr": "« Afe » = Année."
+      },
+      {
+        "id": "tw-k3c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Panin\" mean?",
+        "questionFr": "Que veut dire « Panin » ?",
+        "correctAnswer": "Older, elder",
+        "options": [
+          "I am ... years old",
+          "Older, elder",
+          "Younger, small",
+          "Years"
+        ],
+        "correctAnswerFr": "Aîné",
+        "optionsFr": [
+          "J'ai ... ans",
+          "Aîné",
+          "Cadet, petit",
+          "Ans"
+        ],
+        "explain": "\"Panin\" = Older, elder.",
+        "explainFr": "« Panin » = Aîné."
+      },
+      {
+        "id": "tw-k3c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kumaa\" mean?",
+        "questionFr": "Que veut dire « Kumaa » ?",
+        "correctAnswer": "Younger, small",
+        "options": [
+          "I am ... years old",
+          "Year",
+          "How old are you?",
+          "Younger, small"
+        ],
+        "correctAnswerFr": "Cadet, petit",
+        "optionsFr": [
+          "J'ai ... ans",
+          "Année",
+          "Quel âge as-tu ?",
+          "Cadet, petit"
+        ],
+        "explain": "\"Kumaa\" = Younger, small.",
+        "explainFr": "« Kumaa » = Cadet, petit."
+      },
+      {
+        "id": "tw-k3c3-q9",
+        "type": "type-answer",
+        "question": "Say you are ten years old.",
+        "questionFr": "Dis que tu as dix ans.",
+        "correctAnswer": "Madi mfeɛ du"
+      },
+      {
+        "id": "tw-k3c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older, elder\" in Twi?",
+        "questionFr": "Comment dit-on « Aîné » en twi ?",
+        "correctAnswer": "Panin",
+        "options": [
+          "Wadi mfeɛ sɛn?",
+          "Afe",
+          "Panin",
+          "Mfeɛ"
+        ],
+        "explain": "\"Panin\" = Older, elder.",
+        "explainFr": "« Panin » = Aîné."
+      },
+      {
+        "id": "tw-k3c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Years\" in Twi",
+        "questionFr": "Écris « Ans » en twi",
+        "correctAnswer": "Mfeɛ",
+        "explain": "\"Mfeɛ\" = Years.",
+        "explainFr": "« Mfeɛ » = Ans."
+      },
+      {
+        "id": "tw-k3c3-q12",
+        "type": "type-answer",
+        "question": "Type \"How old are you?\" in Twi",
+        "questionFr": "Écris « Quel âge as-tu ? » en twi",
+        "correctAnswer": "Wadi mfeɛ sɛn",
+        "explain": "\"Wadi mfeɛ sɛn?\" = how many years have you eaten?",
+        "explainFr": "« Wadi mfeɛ sɛn ? » = combien d'années as-tu mangées ?"
+      },
+      {
+        "id": "tw-k3c3-q13",
+        "type": "multiple-choice",
+        "question": "Ama is 14, Kwabena 12. Who is \"panin\"?",
+        "questionFr": "Ama a 14 ans, Kwabena 12. Qui est « panin » ?",
+        "correctAnswer": "Ama",
+        "options": [
+          "Ama",
+          "Kwabena",
+          "Both",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Ama",
+        "optionsFr": [
+          "Ama",
+          "Kwabena",
+          "Les deux",
+          "Personne"
+        ],
+        "explain": "\"Panin\" = the older one: Ama.",
+        "explainFr": "« Panin » = l'aîné : Ama."
+      },
+      {
+        "id": "tw-k3c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Year\" in Twi?",
+        "questionFr": "Comment dit-on « Année » en twi ?",
+        "correctAnswer": "Afe",
+        "options": [
+          "Mfeɛ",
+          "Afe",
+          "Kumaa",
+          "Madi mfeɛ"
+        ],
+        "explain": "\"Afe\" = Year.",
+        "explainFr": "« Afe » = Année."
+      },
+      {
+        "id": "tw-k3c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Twi?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en twi ?",
+        "correctAnswer": "Wadi mfeɛ sɛn?",
+        "options": [
+          "Panin",
+          "Wadi mfeɛ sɛn?",
+          "Madi mfeɛ",
+          "Mfeɛ"
+        ],
+        "explain": "\"Wadi mfeɛ sɛn?\" = how many years have you eaten?",
+        "explainFr": "« Wadi mfeɛ sɛn ? » = combien d'années as-tu mangées ?"
+      },
+      {
+        "id": "tw-k3c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ... years old\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai ... ans » en twi ?",
+        "correctAnswer": "Madi mfeɛ",
+        "options": [
+          "Wadi mfeɛ sɛn?",
+          "Kumaa",
+          "Madi mfeɛ",
+          "Panin"
+        ],
+        "explain": "\"Madi mfeɛ du\" = I am ten (I have eaten ten years).",
+        "explainFr": "« Madi mfeɛ du » = j'ai dix ans."
+      },
+      {
+        "id": "tw-k3c3-q17",
+        "type": "multiple-choice",
+        "question": "Nana: \"Madi mfeɛ aduonson.\" Is he young?",
+        "questionFr": "Nana : « Madi mfeɛ aduonson. » Est-il jeune ?",
+        "correctAnswer": "No, he is 70",
+        "options": [
+          "No, he is 70",
+          "Yes, he is 7",
+          "Yes, he is 17",
+          "No, he is 20"
+        ],
+        "correctAnswerFr": "Non, il a 70 ans",
+        "optionsFr": [
+          "Non, il a 70 ans",
+          "Oui, il a 7 ans",
+          "Oui, il a 17 ans",
+          "Non, il a 20 ans"
+        ],
+        "explain": "\"Aduonson\" = seventy.",
+        "explainFr": "« Aduonson » = soixante-dix."
+      },
+      {
+        "id": "tw-k3c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger, small\" in Twi?",
+        "questionFr": "Comment dit-on « Cadet, petit » en twi ?",
+        "correctAnswer": "Kumaa",
+        "options": [
+          "Kumaa",
+          "Mfeɛ",
+          "Madi mfeɛ",
+          "Afe"
+        ],
+        "explain": "\"Kumaa\" = Younger, small.",
+        "explainFr": "« Kumaa » = Cadet, petit."
+      },
+      {
+        "id": "tw-k3c3-q19",
+        "type": "type-answer",
+        "question": "Type \"I am ... years old\" in Twi",
+        "questionFr": "Écris « J'ai ... ans » en twi",
+        "correctAnswer": "Madi mfeɛ",
+        "explain": "\"Madi mfeɛ du\" = I am ten (I have eaten ten years).",
+        "explainFr": "« Madi mfeɛ du » = j'ai dix ans."
+      },
+      {
+        "id": "tw-k3c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Years\" in Twi?",
+        "questionFr": "Comment dit-on « Ans » en twi ?",
+        "correctAnswer": "Mfeɛ",
+        "options": [
+          "Kumaa",
+          "Mfeɛ",
+          "Afe",
+          "Madi mfeɛ"
+        ],
+        "explain": "\"Mfeɛ\" = Years.",
+        "explainFr": "« Mfeɛ » = Ans."
+      }
+    ]
+  },
+  {
+    "id": "tw-k3c-4",
+    "stageId": "twi-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Awoda pa! Birthdays",
+    "titleFr": "Awoda pa ! Les anniversaires",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3c4-q1",
+        "type": "multiple-choice",
+        "question": "Ama: \"Ɛnnɛ yɛ me awoda!\" What do you say?",
+        "questionFr": "Ama : « Ɛnnɛ yɛ me awoda ! » Que dis-tu ?",
+        "correctAnswer": "Awoda pa!",
+        "options": [
+          "Awoda pa!",
+          "Da yie!",
+          "Kafra!",
+          "Due!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ɛnnɛ yɛ me awoda!",
+          "wave": true,
+          "reply": "Medaase!"
+        }
+      },
+      {
+        "id": "tw-k3c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Awoda\" mean?",
+        "questionFr": "Que veut dire « Awoda » ?",
+        "correctAnswer": "Birthday",
+        "options": [
+          "Joy, fun",
+          "Gift",
+          "Many happy returns",
+          "Birthday"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Joie",
+          "Cadeau",
+          "Encore beaucoup d'années",
+          "Anniversaire"
+        ],
+        "explain": "\"Awo\" = birth, \"da\" = day.",
+        "explainFr": "« Awo » = naissance, « da » = jour."
+      },
+      {
+        "id": "tw-k3c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Awoda pa\" mean?",
+        "questionFr": "Que veut dire « Awoda pa » ?",
+        "correctAnswer": "Happy birthday",
+        "options": [
+          "Birthday",
+          "Joy, fun",
+          "Happy birthday",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Joyeux anniversaire",
+        "optionsFr": [
+          "Anniversaire",
+          "Joie",
+          "Joyeux anniversaire",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Awoda pa\" = Happy birthday.",
+        "explainFr": "« Awoda pa » = Joyeux anniversaire."
+      },
+      {
+        "id": "tw-k3c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Afe nkɔ mmɛto yɛn\" mean?",
+        "questionFr": "Que veut dire « Afe nkɔ mmɛto yɛn » ?",
+        "correctAnswer": "Many happy returns",
+        "options": [
+          "Many happy returns",
+          "Happy birthday",
+          "Joy, fun",
+          "Birthday"
+        ],
+        "correctAnswerFr": "Encore beaucoup d'années",
+        "optionsFr": [
+          "Encore beaucoup d'années",
+          "Joyeux anniversaire",
+          "Joie",
+          "Anniversaire"
+        ],
+        "explain": "\"May the year come and find us\": said at birthdays and festivals.",
+        "explainFr": "« Que l'année revienne nous trouver » : pour les anniversaires et les fêtes."
+      },
+      {
+        "id": "tw-k3c4-q5",
+        "type": "multiple-choice",
+        "question": "You give Ama a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Ama. Comment ça se dit ?",
+        "correctAnswer": "Akyɛdeɛ",
+        "options": [
+          "Akyɛdeɛ",
+          "Anigyeɛ",
+          "Awoda",
+          "Afe"
+        ]
+      },
+      {
+        "id": "tw-k3c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Akyɛdeɛ\" mean?",
+        "questionFr": "Que veut dire « Akyɛdeɛ » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Today is my birthday",
+          "Gift",
+          "Joy, fun",
+          "Birthday"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Aujourd'hui c'est mon anniversaire",
+          "Cadeau",
+          "Joie",
+          "Anniversaire"
+        ],
+        "explain": "\"Akyɛdeɛ\" = Gift.",
+        "explainFr": "« Akyɛdeɛ » = Cadeau."
+      },
+      {
+        "id": "tw-k3c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Anigyeɛ\" mean?",
+        "questionFr": "Que veut dire « Anigyeɛ » ?",
+        "correctAnswer": "Joy, fun",
+        "options": [
+          "Birthday",
+          "Many happy returns",
+          "Joy, fun",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Anniversaire",
+          "Encore beaucoup d'années",
+          "Joie",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Anigyeɛ\" = Joy, fun.",
+        "explainFr": "« Anigyeɛ » = Joie."
+      },
+      {
+        "id": "tw-k3c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛnnɛ yɛ me awoda\" mean?",
+        "questionFr": "Que veut dire « Ɛnnɛ yɛ me awoda » ?",
+        "correctAnswer": "Today is my birthday",
+        "options": [
+          "Birthday",
+          "Joy, fun",
+          "Today is my birthday",
+          "Happy birthday"
+        ],
+        "correctAnswerFr": "Aujourd'hui c'est mon anniversaire",
+        "optionsFr": [
+          "Anniversaire",
+          "Joie",
+          "Aujourd'hui c'est mon anniversaire",
+          "Joyeux anniversaire"
+        ],
+        "explain": "\"Ɛnnɛ yɛ me awoda\" = Today is my birthday.",
+        "explainFr": "« Ɛnnɛ yɛ me awoda » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "tw-k3c4-q9",
+        "type": "multiple-choice",
+        "question": "Ama is 13 today. How does she say it?",
+        "questionFr": "Ama a 13 ans aujourd'hui. Comment le dit-elle ?",
+        "correctAnswer": "Madi mfeɛ dummiɛnsa",
+        "options": [
+          "Madi mfeɛ dummiɛnsa",
+          "Madi mfeɛ mmiɛnsa",
+          "Madi mfeɛ aduasa",
+          "Madi mfeɛ du"
+        ]
+      },
+      {
+        "id": "tw-k3c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Twi?",
+        "questionFr": "Comment dit-on « Cadeau » en twi ?",
+        "correctAnswer": "Akyɛdeɛ",
+        "options": [
+          "Awoda",
+          "Akyɛdeɛ",
+          "Awoda pa",
+          "Afe nkɔ mmɛto yɛn"
+        ],
+        "explain": "\"Akyɛdeɛ\" = Gift.",
+        "explainFr": "« Akyɛdeɛ » = Cadeau."
+      },
+      {
+        "id": "tw-k3c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today is my birthday\" in Twi?",
+        "questionFr": "Comment dit-on « Aujourd'hui c'est mon anniversaire » en twi ?",
+        "correctAnswer": "Ɛnnɛ yɛ me awoda",
+        "options": [
+          "Afe nkɔ mmɛto yɛn",
+          "Ɛnnɛ yɛ me awoda",
+          "Awoda",
+          "Akyɛdeɛ"
+        ],
+        "explain": "\"Ɛnnɛ yɛ me awoda\" = Today is my birthday.",
+        "explainFr": "« Ɛnnɛ yɛ me awoda » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "tw-k3c4-q12",
+        "type": "type-answer",
+        "question": "Type \"Happy birthday\" in Twi",
+        "questionFr": "Écris « Joyeux anniversaire » en twi",
+        "correctAnswer": "Awoda pa",
+        "explain": "\"Awoda pa\" = Happy birthday.",
+        "explainFr": "« Awoda pa » = Joyeux anniversaire."
+      },
+      {
+        "id": "tw-k3c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Fa aduane no bra, ɛyɛ Ama awoda!\"",
+        "questionFr": "Fais ce que demande Ama : « Fa aduane no bra, ɛyɛ Ama awoda! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "A birthday meal: bring the food.",
+        "explainFr": "Un repas d'anniversaire : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa aduane no bra, ɛyɛ Ama awoda!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k3c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birthday\" in Twi?",
+        "questionFr": "Comment dit-on « Anniversaire » en twi ?",
+        "correctAnswer": "Awoda",
+        "options": [
+          "Awoda",
+          "Afe nkɔ mmɛto yɛn",
+          "Akyɛdeɛ",
+          "Anigyeɛ"
+        ],
+        "explain": "\"Awo\" = birth, \"da\" = day.",
+        "explainFr": "« Awo » = naissance, « da » = jour."
+      },
+      {
+        "id": "tw-k3c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Birthday\" in Twi",
+        "questionFr": "Écris « Anniversaire » en twi",
+        "correctAnswer": "Awoda",
+        "explain": "\"Awo\" = birth, \"da\" = day.",
+        "explainFr": "« Awo » = naissance, « da » = jour."
+      },
+      {
+        "id": "tw-k3c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Many happy returns\" in Twi?",
+        "questionFr": "Comment dit-on « Encore beaucoup d'années » en twi ?",
+        "correctAnswer": "Afe nkɔ mmɛto yɛn",
+        "options": [
+          "Afe nkɔ mmɛto yɛn",
+          "Akyɛdeɛ",
+          "Ɛnnɛ yɛ me awoda",
+          "Anigyeɛ"
+        ],
+        "explain": "\"May the year come and find us\": said at birthdays and festivals.",
+        "explainFr": "« Que l'année revienne nous trouver » : pour les anniversaires et les fêtes."
+      },
+      {
+        "id": "tw-k3c4-q17",
+        "type": "type-answer",
+        "question": "Wish Ama a happy birthday.",
+        "questionFr": "Souhaite un joyeux anniversaire à Ama.",
+        "correctAnswer": "Awoda pa"
+      },
+      {
+        "id": "tw-k3c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy birthday\" in Twi?",
+        "questionFr": "Comment dit-on « Joyeux anniversaire » en twi ?",
+        "correctAnswer": "Awoda pa",
+        "options": [
+          "Awoda pa",
+          "Awoda",
+          "Ɛnnɛ yɛ me awoda",
+          "Akyɛdeɛ"
+        ],
+        "explain": "\"Awoda pa\" = Happy birthday.",
+        "explainFr": "« Awoda pa » = Joyeux anniversaire."
+      },
+      {
+        "id": "tw-k3c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy, fun\" in Twi?",
+        "questionFr": "Comment dit-on « Joie » en twi ?",
+        "correctAnswer": "Anigyeɛ",
+        "options": [
+          "Awoda",
+          "Anigyeɛ",
+          "Ɛnnɛ yɛ me awoda",
+          "Awoda pa"
+        ],
+        "explain": "\"Anigyeɛ\" = Joy, fun.",
+        "explainFr": "« Anigyeɛ » = Joie."
+      },
+      {
+        "id": "tw-k3c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Twi",
+        "questionFr": "Écris « Cadeau » en twi",
+        "correctAnswer": "Akyɛdeɛ",
+        "explain": "\"Akyɛdeɛ\" = Gift.",
+        "explainFr": "« Akyɛdeɛ » = Cadeau."
+      }
+    ]
+  },
+  {
+    "id": "tw-k3c-5",
+    "stageId": "twi-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the numbers chest",
+    "titleFr": "Révision : le coffre des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3c5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Fa aduane no bra, ɛyɛ Ama awoda!\"",
+        "questionFr": "Fais ce que demande Ama : « Fa aduane no bra, ɛyɛ Ama awoda! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "A birthday meal: bring the food.",
+        "explainFr": "Un repas d'anniversaire : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa aduane no bra, ɛyɛ Ama awoda!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k3c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ... years old\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai ... ans » en twi ?",
+        "correctAnswer": "Madi mfeɛ",
+        "options": [
+          "Wadi mfeɛ sɛn?",
+          "Kumaa",
+          "Madi mfeɛ",
+          "Panin"
+        ],
+        "explain": "\"Madi mfeɛ du\" = I am ten (I have eaten ten years).",
+        "explainFr": "« Madi mfeɛ du » = j'ai dix ans."
+      },
+      {
+        "id": "tw-k3c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Twi?",
+        "questionFr": "Comment dit-on « Treize » en twi ?",
+        "correctAnswer": "Dummiɛnsa",
+        "options": [
+          "Nwɔtwe",
+          "Dubaako",
+          "Dummiɛnsa",
+          "Dunan"
+        ],
+        "explain": "\"Dummiɛnsa\" = Thirteen.",
+        "explainFr": "« Dummiɛnsa » = Treize."
+      },
+      {
+        "id": "tw-k3c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Anigyeɛ\" mean?",
+        "questionFr": "Que veut dire « Anigyeɛ » ?",
+        "correctAnswer": "Joy, fun",
+        "options": [
+          "Birthday",
+          "Many happy returns",
+          "Joy, fun",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Anniversaire",
+          "Encore beaucoup d'années",
+          "Joie",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Anigyeɛ\" = Joy, fun.",
+        "explainFr": "« Anigyeɛ » = Joie."
+      },
+      {
+        "id": "tw-k3c5-q5",
+        "type": "multiple-choice",
+        "question": "You give Ama a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Ama. Comment ça se dit ?",
+        "correctAnswer": "Akyɛdeɛ",
+        "options": [
+          "Akyɛdeɛ",
+          "Anigyeɛ",
+          "Awoda",
+          "Afe"
+        ]
+      },
+      {
+        "id": "tw-k3c5-q6",
+        "type": "multiple-choice",
+        "question": "Count on: dunum, dunsia, ...?",
+        "questionFr": "Continue : dunum, dunsia, ... ?",
+        "correctAnswer": "Dunson",
+        "options": [
+          "Dunson",
+          "Dunan",
+          "Aduonu",
+          "Dubaako"
+        ]
+      },
+      {
+        "id": "tw-k3c5-q7",
+        "type": "type-answer",
+        "question": "Type \"Sixteen\" in Twi",
+        "questionFr": "Écris « Seize » en twi",
+        "correctAnswer": "Dunsia",
+        "explain": "\"Dunsia\" = Sixteen.",
+        "explainFr": "« Dunsia » = Seize."
+      },
+      {
+        "id": "tw-k3c5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Dummiɛnsa\" mean?",
+        "questionFr": "Que veut dire « Dummiɛnsa » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Fifteen",
+          "Twelve",
+          "Thirteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Quinze",
+          "Douze",
+          "Treize",
+          "Onze"
+        ],
+        "explain": "\"Dummiɛnsa\" = Thirteen.",
+        "explainFr": "« Dummiɛnsa » = Treize."
+      },
+      {
+        "id": "tw-k3c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Dummienu\" mean?",
+        "questionFr": "Que veut dire « Dummienu » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Thirteen",
+          "Twelve",
+          "Fourteen",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Treize",
+          "Douze",
+          "Quatorze",
+          "Quinze"
+        ],
+        "explain": "\"Dummienu\" = Twelve.",
+        "explainFr": "« Dummienu » = Douze."
+      },
+      {
+        "id": "tw-k3c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Year\" in Twi?",
+        "questionFr": "Comment dit-on « Année » en twi ?",
+        "correctAnswer": "Afe",
+        "options": [
+          "Mfeɛ",
+          "Afe",
+          "Kumaa",
+          "Madi mfeɛ"
+        ],
+        "explain": "\"Afe\" = Year.",
+        "explainFr": "« Afe » = Année."
+      },
+      {
+        "id": "tw-k3c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Years\" in Twi?",
+        "questionFr": "Comment dit-on « Ans » en twi ?",
+        "correctAnswer": "Mfeɛ",
+        "options": [
+          "Kumaa",
+          "Mfeɛ",
+          "Afe",
+          "Madi mfeɛ"
+        ],
+        "explain": "\"Mfeɛ\" = Years.",
+        "explainFr": "« Mfeɛ » = Ans."
+      },
+      {
+        "id": "tw-k3c5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Dunkron\" mean?",
+        "questionFr": "Que veut dire « Dunkron » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "Sixteen",
+          "Twenty",
+          "Seventeen",
+          "Nineteen"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Seize",
+          "Vingt",
+          "Dix-sept",
+          "Dix-neuf"
+        ],
+        "explain": "\"Dunkron\" = Nineteen.",
+        "explainFr": "« Dunkron » = Dix-neuf."
+      },
+      {
+        "id": "tw-k3c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Wadi mfeɛ sɛn?\" mean?",
+        "questionFr": "Que veut dire « Wadi mfeɛ sɛn? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "How old are you?",
+          "Younger, small",
+          "I am ... years old",
+          "Older, elder"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Cadet, petit",
+          "J'ai ... ans",
+          "Aîné"
+        ],
+        "explain": "\"Wadi mfeɛ sɛn?\" = how many years have you eaten?",
+        "explainFr": "« Wadi mfeɛ sɛn ? » = combien d'années as-tu mangées ?"
+      },
+      {
+        "id": "tw-k3c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven\" in Twi?",
+        "questionFr": "Comment dit-on « Onze » en twi ?",
+        "correctAnswer": "Dubaako",
+        "options": [
+          "Dummiɛnsa",
+          "Dunan",
+          "Dunum",
+          "Dubaako"
+        ],
+        "explain": "\"Du-baako\" = ten-one: eleven.",
+        "explainFr": "« Du-baako » = dix-un : onze."
+      },
+      {
+        "id": "tw-k3c5-q15",
+        "type": "type-answer",
+        "question": "Type \"Eighteen\" in Twi",
+        "questionFr": "Écris « Dix-huit » en twi",
+        "correctAnswer": "Dunwɔtwe",
+        "explain": "\"Dunwɔtwe\" = Eighteen.",
+        "explainFr": "« Dunwɔtwe » = Dix-huit."
+      },
+      {
+        "id": "tw-k3c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy, fun\" in Twi?",
+        "questionFr": "Comment dit-on « Joie » en twi ?",
+        "correctAnswer": "Anigyeɛ",
+        "options": [
+          "Awoda",
+          "Anigyeɛ",
+          "Ɛnnɛ yɛ me awoda",
+          "Awoda pa"
+        ],
+        "explain": "\"Anigyeɛ\" = Joy, fun.",
+        "explainFr": "« Anigyeɛ » = Joie."
+      },
+      {
+        "id": "tw-k3c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Mfeɛ\" mean?",
+        "questionFr": "Que veut dire « Mfeɛ » ?",
+        "correctAnswer": "Years",
+        "options": [
+          "Years",
+          "How old are you?",
+          "Younger, small",
+          "Older, elder"
+        ],
+        "correctAnswerFr": "Ans",
+        "optionsFr": [
+          "Ans",
+          "Quel âge as-tu ?",
+          "Cadet, petit",
+          "Aîné"
+        ],
+        "explain": "\"Mfeɛ\" = Years.",
+        "explainFr": "« Mfeɛ » = Ans."
+      },
+      {
+        "id": "tw-k3c5-q18",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Twi",
+        "questionFr": "Écris « Cadeau » en twi",
+        "correctAnswer": "Akyɛdeɛ",
+        "explain": "\"Akyɛdeɛ\" = Gift.",
+        "explainFr": "« Akyɛdeɛ » = Cadeau."
+      },
+      {
+        "id": "tw-k3c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Dunson\" mean?",
+        "questionFr": "Que veut dire « Dunson » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Eighteen",
+          "Nineteen",
+          "Seventeen",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Dix-huit",
+          "Dix-neuf",
+          "Dix-sept",
+          "Seize"
+        ],
+        "explain": "\"Dunson\" = Seventeen.",
+        "explainFr": "« Dunson » = Dix-sept."
+      },
+      {
+        "id": "tw-k3c5-q20",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Fa prɛte du bra.\" Give the right number.",
+        "questionFr": "Ama demande : « Fa prɛte du bra. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates: a big family!",
+        "explainFr": "Dix assiettes : une grande famille !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa prɛte du bra.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k3c-6",
+    "stageId": "twi-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ama's birthday",
+    "titleFr": "L'anniversaire d'Ama",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3c6-q1",
+        "type": "multiple-choice",
+        "question": "Ama's birthday party. Kwabena asks Ama \"Wadi mfeɛ sɛn?\" She is 13. What does she say?",
+        "questionFr": "La fête d'Ama. Kwabena lui demande « Wadi mfeɛ sɛn ? » Elle a 13 ans. Que dit-elle ?",
+        "correctAnswer": "Madi mfeɛ dummiɛnsa",
+        "options": [
+          "Madi mfeɛ dummiɛnsa",
+          "Madi mfeɛ dunsia",
+          "Madi mfeɛ aduonu",
+          "Mennim"
+        ]
+      },
+      {
+        "id": "tw-k3c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dunwɔtwe\" mean?",
+        "questionFr": "Que veut dire « Dunwɔtwe » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "All, everything",
+          "Sixteen",
+          "Twenty",
+          "Eighteen"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Tout",
+          "Seize",
+          "Vingt",
+          "Dix-huit"
+        ],
+        "explain": "\"Dunwɔtwe\" = Eighteen.",
+        "explainFr": "« Dunwɔtwe » = Dix-huit."
+      },
+      {
+        "id": "tw-k3c6-q3",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Twi",
+        "questionFr": "Écris « Cadeau » en twi",
+        "correctAnswer": "Akyɛdeɛ",
+        "explain": "\"Akyɛdeɛ\" = Gift.",
+        "explainFr": "« Akyɛdeɛ » = Cadeau."
+      },
+      {
+        "id": "tw-k3c6-q4",
+        "type": "multiple-choice",
+        "question": "Ama is 13 today. How does she say it?",
+        "questionFr": "Ama a 13 ans aujourd'hui. Comment le dit-elle ?",
+        "correctAnswer": "Madi mfeɛ dummiɛnsa",
+        "options": [
+          "Madi mfeɛ dummiɛnsa",
+          "Madi mfeɛ mmiɛnsa",
+          "Madi mfeɛ aduasa",
+          "Madi mfeɛ du"
+        ]
+      },
+      {
+        "id": "tw-k3c6-q5",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Fa prɛte du bra.\" Give the right number.",
+        "questionFr": "Ama demande : « Fa prɛte du bra. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa prɛte du bra.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "tw-k3c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy, fun\" in Twi?",
+        "questionFr": "Comment dit-on « Joie » en twi ?",
+        "correctAnswer": "Anigyeɛ",
+        "options": [
+          "Awoda",
+          "Anigyeɛ",
+          "Ɛnnɛ yɛ me awoda",
+          "Awoda pa"
+        ],
+        "explain": "\"Anigyeɛ\" = Joy, fun.",
+        "explainFr": "« Anigyeɛ » = Joie."
+      },
+      {
+        "id": "tw-k3c6-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nwɔtwe\" mean?",
+        "questionFr": "Que veut dire « Nwɔtwe » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Thirteen",
+          "Twelve",
+          "Fifteen",
+          "Eight"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Treize",
+          "Douze",
+          "Quinze",
+          "Huit"
+        ],
+        "explain": "\"Nwɔtwe\" = Eight.",
+        "explainFr": "« Nwɔtwe » = Huit."
+      },
+      {
+        "id": "tw-k3c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Twi?",
+        "questionFr": "Comment dit-on « Dix-sept » en twi ?",
+        "correctAnswer": "Dunson",
+        "options": [
+          "Dunsia",
+          "Dunson",
+          "Dunwɔtwe",
+          "Nyinaa"
+        ],
+        "explain": "\"Dunson\" = Seventeen.",
+        "explainFr": "« Dunson » = Dix-sept."
+      },
+      {
+        "id": "tw-k3c6-q9",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Ma me brɔdeɛ nwɔtwe.\" Give the right number.",
+        "questionFr": "Ama demande : « Ma me brɔdeɛ nwɔtwe. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight plantains for kelewele.",
+        "explainFr": "Huit plantains pour le kelewele.",
+        "act": {
+          "scene": "food",
+          "line": "Ma me brɔdeɛ nwɔtwe.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "tw-k3c6-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy birthday\" in Twi?",
+        "questionFr": "Comment dit-on « Joyeux anniversaire » en twi ?",
+        "correctAnswer": "Awoda pa",
+        "options": [
+          "Awoda pa",
+          "Awoda",
+          "Ɛnnɛ yɛ me awoda",
+          "Akyɛdeɛ"
+        ],
+        "explain": "\"Awoda pa\" = Happy birthday.",
+        "explainFr": "« Awoda pa » = Joyeux anniversaire."
+      },
+      {
+        "id": "tw-k3c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Twi?",
+        "questionFr": "Comment dit-on « Dix-huit » en twi ?",
+        "correctAnswer": "Dunwɔtwe",
+        "options": [
+          "Dunsia",
+          "Aduonu",
+          "Nyinaa",
+          "Dunwɔtwe"
+        ],
+        "explain": "\"Dunwɔtwe\" = Eighteen.",
+        "explainFr": "« Dunwɔtwe » = Dix-huit."
+      },
+      {
+        "id": "tw-k3c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Nyinaa\" mean?",
+        "questionFr": "Que veut dire « Nyinaa » ?",
+        "correctAnswer": "All, everything",
+        "options": [
+          "Twenty",
+          "Seventeen",
+          "All, everything",
+          "Eighteen"
+        ],
+        "correctAnswerFr": "Tout",
+        "optionsFr": [
+          "Vingt",
+          "Dix-sept",
+          "Tout",
+          "Dix-huit"
+        ],
+        "explain": "\"Nyinaa\" = All, everything.",
+        "explainFr": "« Nyinaa » = Tout."
+      },
+      {
+        "id": "tw-k3c6-q13",
+        "type": "multiple-choice",
+        "question": "Everyone sings for Ama. What do they say?",
+        "questionFr": "Tout le monde chante pour Ama. Que disent-ils ?",
+        "correctAnswer": "Awoda pa",
+        "options": [
+          "Awoda pa",
+          "Da yie",
+          "Nante yie",
+          "Kafra"
+        ]
+      },
+      {
+        "id": "tw-k3c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Year\" in Twi?",
+        "questionFr": "Comment dit-on « Année » en twi ?",
+        "correctAnswer": "Afe",
+        "options": [
+          "Mfeɛ",
+          "Afe",
+          "Kumaa",
+          "Madi mfeɛ"
+        ],
+        "explain": "\"Afe\" = Year.",
+        "explainFr": "« Afe » = Année."
+      },
+      {
+        "id": "tw-k3c6-q15",
+        "type": "type-answer",
+        "question": "Type \"Years\" in Twi",
+        "questionFr": "Écris « Ans » en twi",
+        "correctAnswer": "Mfeɛ",
+        "explain": "\"Mfeɛ\" = Years.",
+        "explainFr": "« Mfeɛ » = Ans."
+      },
+      {
+        "id": "tw-k3c6-q16",
+        "type": "type-answer",
+        "question": "Type \"I am ... years old\" in Twi",
+        "questionFr": "Écris « J'ai ... ans » en twi",
+        "correctAnswer": "Madi mfeɛ",
+        "explain": "\"Madi mfeɛ du\" = I am ten (I have eaten ten years).",
+        "explainFr": "« Madi mfeɛ du » = j'ai dix ans."
+      },
+      {
+        "id": "tw-k3c6-q17",
+        "type": "multiple-choice",
+        "question": "20 friends come. How many?",
+        "questionFr": "20 amis viennent. Combien ?",
+        "correctAnswer": "Aduonu",
+        "options": [
+          "Aduonu",
+          "Dummienu",
+          "Du",
+          "Dunum"
+        ]
+      },
+      {
+        "id": "tw-k3c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Dunsia\" mean?",
+        "questionFr": "Que veut dire « Dunsia » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Sixteen",
+          "Seventeen",
+          "Twenty",
+          "Eighteen"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Seize",
+          "Dix-sept",
+          "Vingt",
+          "Dix-huit"
+        ],
+        "explain": "\"Dunsia\" = Sixteen.",
+        "explainFr": "« Dunsia » = Seize."
+      },
+      {
+        "id": "tw-k3c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Twi?",
+        "questionFr": "Comment dit-on « Treize » en twi ?",
+        "correctAnswer": "Dummiɛnsa",
+        "options": [
+          "Nwɔtwe",
+          "Dubaako",
+          "Dummiɛnsa",
+          "Dunan"
+        ],
+        "explain": "\"Dummiɛnsa\" = Thirteen.",
+        "explainFr": "« Dummiɛnsa » = Treize."
+      },
+      {
+        "id": "tw-k3c6-q20",
+        "type": "type-answer",
+        "question": "Type \"twenty\" in Twi.",
+        "questionFr": "Écris « vingt » en twi.",
+        "correctAnswer": "Aduonu"
+      }
+    ]
+  },
+  {
+    "id": "tw-k3c-7",
+    "stageId": "twi-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The numbers test",
+    "titleFr": "L'épreuve des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k3c7-q1",
+        "type": "multiple-choice",
+        "question": "The numbers test. The teacher writes 15. What is it?",
+        "questionFr": "L'épreuve des nombres. L'enseignant écrit 15. Qu'est-ce que c'est ?",
+        "correctAnswer": "Dunum",
+        "options": [
+          "Dunum",
+          "Dunan",
+          "Enum",
+          "Aduonu"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ɛyɛ ahe?"
+        }
+      },
+      {
+        "id": "tw-k3c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Akyɛdeɛ\" mean?",
+        "questionFr": "Que veut dire « Akyɛdeɛ » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Today is my birthday",
+          "Gift",
+          "Joy, fun",
+          "Birthday"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Aujourd'hui c'est mon anniversaire",
+          "Cadeau",
+          "Joie",
+          "Anniversaire"
+        ],
+        "explain": "\"Akyɛdeɛ\" = Gift.",
+        "explainFr": "« Akyɛdeɛ » = Cadeau."
+      },
+      {
+        "id": "tw-k3c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Twi?",
+        "questionFr": "Comment dit-on « Dix-sept » en twi ?",
+        "correctAnswer": "Dunson",
+        "options": [
+          "Dunsia",
+          "Dunson",
+          "Dunwɔtwe",
+          "Nyinaa"
+        ],
+        "explain": "\"Dunson\" = Seventeen.",
+        "explainFr": "« Dunson » = Dix-sept."
+      },
+      {
+        "id": "tw-k3c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛnnɛ yɛ me awoda\" mean?",
+        "questionFr": "Que veut dire « Ɛnnɛ yɛ me awoda » ?",
+        "correctAnswer": "Today is my birthday",
+        "options": [
+          "Birthday",
+          "Joy, fun",
+          "Today is my birthday",
+          "Happy birthday"
+        ],
+        "correctAnswerFr": "Aujourd'hui c'est mon anniversaire",
+        "optionsFr": [
+          "Anniversaire",
+          "Joie",
+          "Aujourd'hui c'est mon anniversaire",
+          "Joyeux anniversaire"
+        ],
+        "explain": "\"Ɛnnɛ yɛ me awoda\" = Today is my birthday.",
+        "explainFr": "« Ɛnnɛ yɛ me awoda » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "tw-k3c7-m4",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Fa prɛte du bra.\" Give the right number.",
+        "questionFr": "Ama demande : « Fa prɛte du bra. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa prɛte du bra.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "tw-k3c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Twi?",
+        "questionFr": "Comment dit-on « Dix-huit » en twi ?",
+        "correctAnswer": "Dunwɔtwe",
+        "options": [
+          "Dunsia",
+          "Aduonu",
+          "Nyinaa",
+          "Dunwɔtwe"
+        ],
+        "explain": "\"Dunwɔtwe\" = Eighteen.",
+        "explainFr": "« Dunwɔtwe » = Dix-huit."
+      },
+      {
+        "id": "tw-k3c7-m6",
+        "type": "type-answer",
+        "question": "Type \"Thirteen\" in Twi",
+        "questionFr": "Écris « Treize » en twi",
+        "correctAnswer": "Dummiɛnsa",
+        "explain": "\"Dummiɛnsa\" = Thirteen.",
+        "explainFr": "« Dummiɛnsa » = Treize."
+      },
+      {
+        "id": "tw-k3c7-m7",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Ma me brɔdeɛ nwɔtwe.\" Give the right number.",
+        "questionFr": "Ama demande : « Ma me brɔdeɛ nwɔtwe. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight plantains for kelewele.",
+        "explainFr": "Huit plantains pour le kelewele.",
+        "act": {
+          "scene": "food",
+          "line": "Ma me brɔdeɛ nwɔtwe.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "tw-k3c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Kumaa\" mean?",
+        "questionFr": "Que veut dire « Kumaa » ?",
+        "correctAnswer": "Younger, small",
+        "options": [
+          "I am ... years old",
+          "Year",
+          "How old are you?",
+          "Younger, small"
+        ],
+        "correctAnswerFr": "Cadet, petit",
+        "optionsFr": [
+          "J'ai ... ans",
+          "Année",
+          "Quel âge as-tu ?",
+          "Cadet, petit"
+        ],
+        "explain": "\"Kumaa\" = Younger, small.",
+        "explainFr": "« Kumaa » = Cadet, petit."
+      },
+      {
+        "id": "tw-k3c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Awoda\" mean?",
+        "questionFr": "Que veut dire « Awoda » ?",
+        "correctAnswer": "Birthday",
+        "options": [
+          "Joy, fun",
+          "Gift",
+          "Many happy returns",
+          "Birthday"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Joie",
+          "Cadeau",
+          "Encore beaucoup d'années",
+          "Anniversaire"
+        ],
+        "explain": "\"Awo\" = birth, \"da\" = day.",
+        "explainFr": "« Awo » = naissance, « da » = jour."
+      },
+      {
+        "id": "tw-k3c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Dunsia\" mean?",
+        "questionFr": "Que veut dire « Dunsia » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Sixteen",
+          "Seventeen",
+          "Twenty",
+          "Eighteen"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Seize",
+          "Dix-sept",
+          "Vingt",
+          "Dix-huit"
+        ],
+        "explain": "\"Dunsia\" = Sixteen.",
+        "explainFr": "« Dunsia » = Seize."
+      },
+      {
+        "id": "tw-k3c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Nwɔtwe\" mean?",
+        "questionFr": "Que veut dire « Nwɔtwe » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Thirteen",
+          "Twelve",
+          "Fifteen",
+          "Eight"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Treize",
+          "Douze",
+          "Quinze",
+          "Huit"
+        ],
+        "explain": "\"Nwɔtwe\" = Eight.",
+        "explainFr": "« Nwɔtwe » = Huit."
+      },
+      {
+        "id": "tw-k3c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older, elder\" in Twi?",
+        "questionFr": "Comment dit-on « Aîné » en twi ?",
+        "correctAnswer": "Panin",
+        "options": [
+          "Wadi mfeɛ sɛn?",
+          "Afe",
+          "Panin",
+          "Mfeɛ"
+        ],
+        "explain": "\"Panin\" = Older, elder.",
+        "explainFr": "« Panin » = Aîné."
+      },
+      {
+        "id": "tw-k3c7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Dunum\" mean?",
+        "questionFr": "Que veut dire « Dunum » ?",
+        "correctAnswer": "Fifteen",
+        "options": [
+          "Fifteen",
+          "Twelve",
+          "Fourteen",
+          "Eight"
+        ],
+        "correctAnswerFr": "Quinze",
+        "optionsFr": [
+          "Quinze",
+          "Douze",
+          "Quatorze",
+          "Huit"
+        ],
+        "explain": "\"Dunum\" = Fifteen.",
+        "explainFr": "« Dunum » = Quinze."
+      },
+      {
+        "id": "tw-k3c7-m14",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Twi",
+        "questionFr": "Écris « Cadeau » en twi",
+        "correctAnswer": "Akyɛdeɛ",
+        "explain": "\"Akyɛdeɛ\" = Gift.",
+        "explainFr": "« Akyɛdeɛ » = Cadeau."
+      },
+      {
+        "id": "tw-k3c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Afe\" mean?",
+        "questionFr": "Que veut dire « Afe » ?",
+        "correctAnswer": "Year",
+        "options": [
+          "I am ... years old",
+          "Year",
+          "How old are you?",
+          "Years"
+        ],
+        "correctAnswerFr": "Année",
+        "optionsFr": [
+          "J'ai ... ans",
+          "Année",
+          "Quel âge as-tu ?",
+          "Ans"
+        ],
+        "explain": "\"Afe\" = Year.",
+        "explainFr": "« Afe » = Année."
+      },
+      {
+        "id": "tw-k3c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Wadi mfeɛ sɛn?\" mean?",
+        "questionFr": "Que veut dire « Wadi mfeɛ sɛn? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "How old are you?",
+          "Younger, small",
+          "I am ... years old",
+          "Older, elder"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Cadet, petit",
+          "J'ai ... ans",
+          "Aîné"
+        ],
+        "explain": "\"Wadi mfeɛ sɛn?\" = how many years have you eaten?",
+        "explainFr": "« Wadi mfeɛ sɛn ? » = combien d'années as-tu mangées ?"
+      },
+      {
+        "id": "tw-k3c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Dunan\" mean?",
+        "questionFr": "Que veut dire « Dunan » ?",
+        "correctAnswer": "Fourteen",
+        "options": [
+          "Fifteen",
+          "Eleven",
+          "Fourteen",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Quatorze",
+        "optionsFr": [
+          "Quinze",
+          "Onze",
+          "Quatorze",
+          "Douze"
+        ],
+        "explain": "\"Dunan\" = Fourteen.",
+        "explainFr": "« Dunan » = Quatorze."
+      },
+      {
+        "id": "tw-k3c7-m18",
+        "type": "multiple-choice",
+        "question": "Ama has 19 oranges. How does she say 19?",
+        "questionFr": "Ama a 19 oranges. Comment dit-elle 19 ?",
+        "correctAnswer": "Dunkron",
+        "options": [
+          "Dunkron",
+          "Dunwɔtwe",
+          "Nkron",
+          "Aduonu"
+        ]
+      },
+      {
+        "id": "tw-k3c7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Wonim nkontabuo!\" What does he say?",
+        "questionFr": "L'enseignant : « Wonim nkontabuo ! » Que dit-il ?",
+        "correctAnswer": "You know numbers!",
+        "options": [
+          "You know numbers!",
+          "You are hungry!",
+          "Go home!",
+          "Read the book!"
+        ],
+        "correctAnswerFr": "Tu connais les nombres !",
+        "optionsFr": [
+          "Tu connais les nombres !",
+          "Tu as faim !",
+          "Rentre !",
+          "Lis le livre !"
+        ],
+        "explain": "\"Nkontabuo\" = counting, numbers.",
+        "explainFr": "« Nkontabuo » = le calcul, les nombres.",
+        "talk": {
+          "who": "elder",
+          "line": "Wonim nkontabuo!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-3
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
