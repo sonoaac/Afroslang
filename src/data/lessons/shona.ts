@@ -8021,6 +8021,8011 @@ export const shonaLessons: Lesson[] = [
     ]
   },
   // <<< stage-1
+  // >>> stage-2 (art/lessons/shona_stage2.py)
+  {
+    "id": "sn-k2a-1",
+    "stageId": "shona-stage-2",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Mauya! Arriving at Sekuru's dare",
+    "titleFr": "Mauya ! Arriver au dare de Sekuru",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2a1-q1",
+        "type": "multiple-choice",
+        "question": "You reach Sekuru Shumba's home. He greets you at the dare. What does he say?",
+        "questionFr": "Tu arrives chez Sekuru Shumba. Il t'accueille au dare. Que dit-il ?",
+        "correctAnswer": "Welcome",
+        "options": [
+          "Welcome",
+          "Goodbye",
+          "Sorry",
+          "Go away"
+        ],
+        "correctAnswerFr": "Bienvenue",
+        "optionsFr": [
+          "Bienvenue",
+          "Au revoir",
+          "Pardon",
+          "Va-t-en"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mauya, mwana wangu!",
+          "wave": true,
+          "reply": "Tatenda, Sekuru!"
+        }
+      },
+      {
+        "id": "sn-k2a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dare\" mean?",
+        "questionFr": "Que veut dire « Dare » ?",
+        "correctAnswer": "Meeting place of the elders",
+        "options": [
+          "Sit down",
+          "Come in",
+          "Elder, older person",
+          "Meeting place of the elders"
+        ],
+        "correctAnswerFr": "Lieu de réunion des anciens",
+        "optionsFr": [
+          "Assieds-toi",
+          "Entre",
+          "Ancien, aîné",
+          "Lieu de réunion des anciens"
+        ],
+        "explain": "\"Dare\" = where the elders sit and talk, by the hut or under a tree.",
+        "explainFr": "« Dare » = là où les anciens s'assoient et parlent, près de la case ou sous un arbre."
+      },
+      {
+        "id": "sn-k2a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mukuru\" mean?",
+        "questionFr": "Que veut dire « Mukuru » ?",
+        "correctAnswer": "Elder, older person",
+        "options": [
+          "Sit down",
+          "Meeting place of the elders",
+          "Guest, visitor",
+          "Elder, older person"
+        ],
+        "correctAnswerFr": "Ancien, aîné",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lieu de réunion des anciens",
+          "Invité, visiteur",
+          "Ancien, aîné"
+        ],
+        "explain": "\"Mukuru\" = Elder, older person.",
+        "explainFr": "« Mukuru » = Ancien, aîné."
+      },
+      {
+        "id": "sn-k2a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Mauya. Gara pasi.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Mauya. Gara pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "The elder welcomes you and asks you to sit.",
+        "explainFr": "L'ancien t'accueille et te demande de t'asseoir.",
+        "act": {
+          "scene": "obi",
+          "line": "Mauya. Gara pasi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mauya\" mean?",
+        "questionFr": "Que veut dire « Mauya » ?",
+        "correctAnswer": "Welcome",
+        "options": [
+          "Elder, older person",
+          "Come in",
+          "Welcome",
+          "Guest, visitor"
+        ],
+        "correctAnswerFr": "Bienvenue",
+        "optionsFr": [
+          "Ancien, aîné",
+          "Entre",
+          "Bienvenue",
+          "Invité, visiteur"
+        ],
+        "explain": "\"Mauya\" = Welcome.",
+        "explainFr": "« Mauya » = Bienvenue."
+      },
+      {
+        "id": "sn-k2a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gara pasi\" mean?",
+        "questionFr": "Que veut dire « Gara pasi » ?",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Welcome",
+          "Sit down",
+          "Guest, visitor",
+          "Meeting place of the elders"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Bienvenue",
+          "Assieds-toi",
+          "Invité, visiteur",
+          "Lieu de réunion des anciens"
+        ],
+        "explain": "\"Gara\" = sit, stay, live; \"pasi\" = down.",
+        "explainFr": "« Gara » = s'asseoir, rester, habiter ; « pasi » = en bas."
+      },
+      {
+        "id": "sn-k2a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Muenzi\" mean?",
+        "questionFr": "Que veut dire « Muenzi » ?",
+        "correctAnswer": "Guest, visitor",
+        "options": [
+          "Guest, visitor",
+          "Sit down",
+          "Welcome",
+          "Meeting place of the elders"
+        ],
+        "correctAnswerFr": "Invité, visiteur",
+        "optionsFr": [
+          "Invité, visiteur",
+          "Assieds-toi",
+          "Bienvenue",
+          "Lieu de réunion des anciens"
+        ],
+        "explain": "\"Muenzi\" = Guest, visitor.",
+        "explainFr": "« Muenzi » = Invité, visiteur."
+      },
+      {
+        "id": "sn-k2a1-q8",
+        "type": "multiple-choice",
+        "question": "A guest sits down in a Shona home. What comes first?",
+        "questionFr": "Un invité s'assoit dans une maison shona. Que vient-il en premier ?",
+        "correctAnswer": "Water to drink",
+        "options": [
+          "Water to drink",
+          "A bill to pay",
+          "A song",
+          "A test"
+        ],
+        "correctAnswerFr": "De l'eau à boire",
+        "optionsFr": [
+          "De l'eau à boire",
+          "Une note à payer",
+          "Une chanson",
+          "Un examen"
+        ],
+        "explain": "The host offers water and a seat first, then the greetings, then asks why you have come.",
+        "explainFr": "L'hôte offre d'abord de l'eau et un siège, puis les salutations, puis demande pourquoi tu viens."
+      },
+      {
+        "id": "sn-k2a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Pinda\" mean?",
+        "questionFr": "Que veut dire « Pinda » ?",
+        "correctAnswer": "Come in",
+        "options": [
+          "Sit down",
+          "Come in",
+          "Elder, older person",
+          "Meeting place of the elders"
+        ],
+        "correctAnswerFr": "Entre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Entre",
+          "Ancien, aîné",
+          "Lieu de réunion des anciens"
+        ],
+        "explain": "\"Pinda\" = Come in.",
+        "explainFr": "« Pinda » = Entre."
+      },
+      {
+        "id": "sn-k2a1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome\" in Shona?",
+        "questionFr": "Comment dit-on « Bienvenue » en shona ?",
+        "correctAnswer": "Mauya",
+        "options": [
+          "Gara pasi",
+          "Mauya",
+          "Pinda",
+          "Dare"
+        ],
+        "explain": "\"Mauya\" = Welcome.",
+        "explainFr": "« Mauya » = Bienvenue."
+      },
+      {
+        "id": "sn-k2a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Huya nemvura yemuenzi.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Huya nemvura yemuenzi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Yemuenzi\" = for the guest.",
+        "explainFr": "« Yemuenzi » = pour l'invité.",
+        "act": {
+          "scene": "obi",
+          "line": "Huya nemvura yemuenzi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k2a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come in\" in Shona?",
+        "questionFr": "Comment dit-on « Entre » en shona ?",
+        "correctAnswer": "Pinda",
+        "options": [
+          "Pinda",
+          "Mukuru",
+          "Muenzi",
+          "Mauya"
+        ],
+        "explain": "\"Pinda\" = Come in.",
+        "explainFr": "« Pinda » = Entre."
+      },
+      {
+        "id": "sn-k2a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down\" in Shona?",
+        "questionFr": "Comment dit-on « Assieds-toi » en shona ?",
+        "correctAnswer": "Gara pasi",
+        "options": [
+          "Mukuru",
+          "Dare",
+          "Mauya",
+          "Gara pasi"
+        ],
+        "explain": "\"Gara\" = sit, stay, live; \"pasi\" = down.",
+        "explainFr": "« Gara » = s'asseoir, rester, habiter ; « pasi » = en bas."
+      },
+      {
+        "id": "sn-k2a1-q14",
+        "type": "multiple-choice",
+        "question": "Sekuru says \"Pinda!\" at the door. What does he mean?",
+        "questionFr": "Sekuru dit « Pinda ! » à la porte. Que veut-il dire ?",
+        "correctAnswer": "Come in",
+        "options": [
+          "Come in",
+          "Go away",
+          "Sit down",
+          "Wait"
+        ],
+        "correctAnswerFr": "Entre",
+        "optionsFr": [
+          "Entre",
+          "Va-t-en",
+          "Assieds-toi",
+          "Attends"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Pinda!",
+          "wave": true
+        }
+      },
+      {
+        "id": "sn-k2a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Elder, older person\" in Shona?",
+        "questionFr": "Comment dit-on « Ancien, aîné » en shona ?",
+        "correctAnswer": "Mukuru",
+        "options": [
+          "Muenzi",
+          "Gara pasi",
+          "Mukuru",
+          "Pinda"
+        ],
+        "explain": "\"Mukuru\" = Elder, older person.",
+        "explainFr": "« Mukuru » = Ancien, aîné."
+      },
+      {
+        "id": "sn-k2a1-q16",
+        "type": "type-answer",
+        "question": "Type \"Meeting place of the elders\" in Shona",
+        "questionFr": "Écris « Lieu de réunion des anciens » en shona",
+        "correctAnswer": "Dare",
+        "explain": "\"Dare\" = where the elders sit and talk, by the hut or under a tree.",
+        "explainFr": "« Dare » = là où les anciens s'assoient et parlent, près de la case ou sous un arbre."
+      },
+      {
+        "id": "sn-k2a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Huya pano, muenzi.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Huya pano, muenzi. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Ramasse le panier"
+        ],
+        "explain": "Rufaro calls the guest over: you!",
+        "explainFr": "Rufaro appelle l'invité : toi !",
+        "act": {
+          "scene": "obi",
+          "line": "Huya pano, muenzi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k2a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meeting place of the elders\" in Shona?",
+        "questionFr": "Comment dit-on « Lieu de réunion des anciens » en shona ?",
+        "correctAnswer": "Dare",
+        "options": [
+          "Dare",
+          "Mauya",
+          "Muenzi",
+          "Gara pasi"
+        ],
+        "explain": "\"Dare\" = where the elders sit and talk, by the hut or under a tree.",
+        "explainFr": "« Dare » = là où les anciens s'assoient et parlent, près de la case ou sous un arbre."
+      },
+      {
+        "id": "sn-k2a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guest, visitor\" in Shona?",
+        "questionFr": "Comment dit-on « Invité, visiteur » en shona ?",
+        "correctAnswer": "Muenzi",
+        "options": [
+          "Gara pasi",
+          "Mauya",
+          "Pinda",
+          "Muenzi"
+        ],
+        "explain": "\"Muenzi\" = Guest, visitor.",
+        "explainFr": "« Muenzi » = Invité, visiteur."
+      },
+      {
+        "id": "sn-k2a1-q20",
+        "type": "type-answer",
+        "question": "Type \"Elder, older person\" in Shona",
+        "questionFr": "Écris « Ancien, aîné » en shona",
+        "correctAnswer": "Mukuru",
+        "explain": "\"Mukuru\" = Elder, older person.",
+        "explainFr": "« Mukuru » = Ancien, aîné."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2a-2",
+    "stageId": "shona-stage-2",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ndapota na Tatenda: please and thank you",
+    "titleFr": "Ndapota na Tatenda : s'il te plaît et merci",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Ndapota, ndipe mvura, mwana wangu.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Ndapota, ndipe mvura, mwana wangu. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Ndipe mvura\" = give me water: the elder asks politely.",
+        "explainFr": "« Ndipe mvura » = donne-moi de l'eau : l'ancien demande poliment.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndapota, ndipe mvura, mwana wangu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndinokumbira\" mean?",
+        "questionFr": "Que veut dire « Ndinokumbira » ?",
+        "correctAnswer": "Please, I ask you",
+        "options": [
+          "Thank you (for your help)",
+          "Take",
+          "No problem, you're welcome",
+          "Please, I ask you"
+        ],
+        "correctAnswerFr": "Je vous en prie",
+        "optionsFr": [
+          "Merci (pour ton aide)",
+          "Prends",
+          "Pas de problème, de rien",
+          "Je vous en prie"
+        ],
+        "explain": "\"Ndinokumbira\" = I ask: a very polite please.",
+        "explainFr": "« Ndinokumbira » = je demande : un s'il te plaît très poli."
+      },
+      {
+        "id": "sn-k2a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Maita basa\" mean?",
+        "questionFr": "Que veut dire « Maita basa » ?",
+        "correctAnswer": "Thank you (for your help)",
+        "options": [
+          "No problem, you're welcome",
+          "Taro root",
+          "Please, I ask you",
+          "Thank you (for your help)"
+        ],
+        "correctAnswerFr": "Merci (pour ton aide)",
+        "optionsFr": [
+          "Pas de problème, de rien",
+          "Taro (racine)",
+          "Je vous en prie",
+          "Merci (pour ton aide)"
+        ],
+        "explain": "\"Maita basa\" = you have done work: thank you for what you did.",
+        "explainFr": "« Maita basa » = vous avez fait du travail : merci pour ce que tu as fait."
+      },
+      {
+        "id": "sn-k2a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Hazvina basa\" mean?",
+        "questionFr": "Que veut dire « Hazvina basa » ?",
+        "correctAnswer": "No problem, you're welcome",
+        "options": [
+          "Take",
+          "No problem, you're welcome",
+          "Please, I ask you",
+          "Thank you (for your help)"
+        ],
+        "correctAnswerFr": "Pas de problème, de rien",
+        "optionsFr": [
+          "Prends",
+          "Pas de problème, de rien",
+          "Je vous en prie",
+          "Merci (pour ton aide)"
+        ],
+        "explain": "\"Hazvina basa\" = No problem, you're welcome.",
+        "explainFr": "« Hazvina basa » = Pas de problème, de rien."
+      },
+      {
+        "id": "sn-k2a2-q5",
+        "type": "multiple-choice",
+        "question": "Sekuru says \"Maita basa!\" What do you answer?",
+        "questionFr": "Sekuru dit « Maita basa ! » Que réponds-tu ?",
+        "correctAnswer": "Hazvina basa",
+        "options": [
+          "Hazvina basa",
+          "Mauya",
+          "Gara pasi",
+          "Ndine urombo"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Maita basa!",
+          "wave": true,
+          "reply": "Hazvina basa, Sekuru!"
+        }
+      },
+      {
+        "id": "sn-k2a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dhumbe\" mean?",
+        "questionFr": "Que veut dire « Dhumbe » ?",
+        "correctAnswer": "Taro root",
+        "options": [
+          "Bring me",
+          "No problem, you're welcome",
+          "Taro root",
+          "Thank you (for your help)"
+        ],
+        "correctAnswerFr": "Taro (racine)",
+        "optionsFr": [
+          "Apporte-moi",
+          "Pas de problème, de rien",
+          "Taro (racine)",
+          "Merci (pour ton aide)"
+        ],
+        "explain": "\"Dhumbe\" (plural madhumbe) = taro, a root eaten boiled.",
+        "explainFr": "« Dhumbe » (pluriel madhumbe) = le taro, une racine qu'on mange bouillie."
+      },
+      {
+        "id": "sn-k2a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ndiunzire\" mean?",
+        "questionFr": "Que veut dire « Ndiunzire » ?",
+        "correctAnswer": "Bring me",
+        "options": [
+          "Take",
+          "Please, I ask you",
+          "Bring me",
+          "Taro root"
+        ],
+        "correctAnswerFr": "Apporte-moi",
+        "optionsFr": [
+          "Prends",
+          "Je vous en prie",
+          "Apporte-moi",
+          "Taro (racine)"
+        ],
+        "explain": "\"Ndiunzire\" = Bring me.",
+        "explainFr": "« Ndiunzire » = Apporte-moi."
+      },
+      {
+        "id": "sn-k2a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tora\" mean?",
+        "questionFr": "Que veut dire « Tora » ?",
+        "correctAnswer": "Take",
+        "options": [
+          "Please, I ask you",
+          "No problem, you're welcome",
+          "Take",
+          "Taro root"
+        ],
+        "correctAnswerFr": "Prends",
+        "optionsFr": [
+          "Je vous en prie",
+          "Pas de problème, de rien",
+          "Prends",
+          "Taro (racine)"
+        ],
+        "explain": "\"Tora\" = Take.",
+        "explainFr": "« Tora » = Prends."
+      },
+      {
+        "id": "sn-k2a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Ndapota, ndiunzire dhumbe.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Ndapota, ndiunzire dhumbe. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte l'igname"
+        ],
+        "explain": "\"Ndiunzire dhumbe\" = bring me the taro.",
+        "explainFr": "« Ndiunzire dhumbe » = apporte-moi le taro.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndapota, ndiunzire dhumbe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k2a2-q10",
+        "type": "type-answer",
+        "question": "Type \"No problem, you're welcome\" in Shona",
+        "questionFr": "Écris « Pas de problème, de rien » en shona",
+        "correctAnswer": "Hazvina basa",
+        "explain": "\"Hazvina basa\" = No problem, you're welcome.",
+        "explainFr": "« Hazvina basa » = Pas de problème, de rien."
+      },
+      {
+        "id": "sn-k2a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Please, I ask you\" in Shona?",
+        "questionFr": "Comment dit-on « Je vous en prie » en shona ?",
+        "correctAnswer": "Ndinokumbira",
+        "options": [
+          "Maita basa",
+          "Ndinokumbira",
+          "Tora",
+          "Hazvina basa"
+        ],
+        "explain": "\"Ndinokumbira\" = I ask: a very polite please.",
+        "explainFr": "« Ndinokumbira » = je demande : un s'il te plaît très poli."
+      },
+      {
+        "id": "sn-k2a2-q12",
+        "type": "type-answer",
+        "question": "Type \"Please, I ask you\" in Shona",
+        "questionFr": "Écris « Je vous en prie » en shona",
+        "correctAnswer": "Ndinokumbira",
+        "explain": "\"Ndinokumbira\" = I ask: a very polite please.",
+        "explainFr": "« Ndinokumbira » = je demande : un s'il te plaît très poli."
+      },
+      {
+        "id": "sn-k2a2-q13",
+        "type": "multiple-choice",
+        "question": "Tinashe hands you a taro root: \"Tora!\" What does he mean?",
+        "questionFr": "Tinashe te tend un taro : « Tora ! » Que veut-il dire ?",
+        "correctAnswer": "Take it",
+        "options": [
+          "Take it",
+          "Throw it",
+          "Cook it",
+          "Sell it"
+        ],
+        "correctAnswerFr": "Prends-le",
+        "optionsFr": [
+          "Prends-le",
+          "Lance-le",
+          "Cuis-le",
+          "Vends-le"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Tora!",
+          "reply": "Tatenda!"
+        }
+      },
+      {
+        "id": "sn-k2a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take\" in Shona?",
+        "questionFr": "Comment dit-on « Prends » en shona ?",
+        "correctAnswer": "Tora",
+        "options": [
+          "Maita basa",
+          "Hazvina basa",
+          "Ndiunzire",
+          "Tora"
+        ],
+        "explain": "\"Tora\" = Take.",
+        "explainFr": "« Tora » = Prends."
+      },
+      {
+        "id": "sn-k2a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bring me\" in Shona?",
+        "questionFr": "Comment dit-on « Apporte-moi » en shona ?",
+        "correctAnswer": "Ndiunzire",
+        "options": [
+          "Dhumbe",
+          "Hazvina basa",
+          "Ndinokumbira",
+          "Ndiunzire"
+        ],
+        "explain": "\"Ndiunzire\" = Bring me.",
+        "explainFr": "« Ndiunzire » = Apporte-moi."
+      },
+      {
+        "id": "sn-k2a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"No problem, you're welcome\" in Shona?",
+        "questionFr": "Comment dit-on « Pas de problème, de rien » en shona ?",
+        "correctAnswer": "Hazvina basa",
+        "options": [
+          "Ndinokumbira",
+          "Maita basa",
+          "Hazvina basa",
+          "Ndiunzire"
+        ],
+        "explain": "\"Hazvina basa\" = No problem, you're welcome.",
+        "explainFr": "« Hazvina basa » = Pas de problème, de rien."
+      },
+      {
+        "id": "sn-k2a2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Ndinokumbira, tora tswanda yangu.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Ndinokumbira, tora tswanda yangu. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Take the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "Help her: take her basket.",
+        "explainFr": "Aide-la : prends son panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndinokumbira, tora tswanda yangu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k2a2-q18",
+        "type": "type-answer",
+        "question": "Type \"Thank you (for your help)\" in Shona",
+        "questionFr": "Écris « Merci (pour ton aide) » en shona",
+        "correctAnswer": "Maita basa",
+        "explain": "\"Maita basa\" = you have done work: thank you for what you did.",
+        "explainFr": "« Maita basa » = vous avez fait du travail : merci pour ce que tu as fait."
+      },
+      {
+        "id": "sn-k2a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you (for your help)\" in Shona?",
+        "questionFr": "Comment dit-on « Merci (pour ton aide) » en shona ?",
+        "correctAnswer": "Maita basa",
+        "options": [
+          "Hazvina basa",
+          "Maita basa",
+          "Ndinokumbira",
+          "Dhumbe"
+        ],
+        "explain": "\"Maita basa\" = you have done work: thank you for what you did.",
+        "explainFr": "« Maita basa » = vous avez fait du travail : merci pour ce que tu as fait."
+      },
+      {
+        "id": "sn-k2a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Taro root\" in Shona?",
+        "questionFr": "Comment dit-on « Taro (racine) » en shona ?",
+        "correctAnswer": "Dhumbe",
+        "options": [
+          "Maita basa",
+          "Ndiunzire",
+          "Dhumbe",
+          "Tora"
+        ],
+        "explain": "\"Dhumbe\" (plural madhumbe) = taro, a root eaten boiled.",
+        "explainFr": "« Dhumbe » (pluriel madhumbe) = le taro, une racine qu'on mange bouillie."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2a-3",
+    "stageId": "shona-stage-2",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ndine urombo! Saying sorry",
+    "titleFr": "Ndine urombo ! Demander pardon",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2a3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine urombo\" mean?",
+        "questionFr": "Que veut dire « Ndine urombo » ?",
+        "correctAnswer": "Sorry",
+        "options": [
+          "It fell",
+          "I am hurt",
+          "Sorry",
+          "Do not worry"
+        ],
+        "correctAnswerFr": "Pardon, désolé",
+        "optionsFr": [
+          "Ça est tombé",
+          "J'ai mal",
+          "Pardon, désolé",
+          "Ne t'inquiète pas"
+        ],
+        "explain": "\"Ndine urombo\" = Sorry.",
+        "explainFr": "« Ndine urombo » = Pardon, désolé."
+      },
+      {
+        "id": "sn-k2a3-q2",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Tswanda yadonha! Ndapota, nhonga tswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Tswanda yadonha! Ndapota, nhonga tswanda. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Yadonha\" = it fell; \"nhonga\" = pick up.",
+        "explainFr": "« Yadonha » = c'est tombé ; « nhonga » = ramasse.",
+        "act": {
+          "scene": "obi",
+          "line": "Tswanda yadonha! Ndapota, nhonga tswanda.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k2a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndakanganisa\" mean?",
+        "questionFr": "Que veut dire « Ndakanganisa » ?",
+        "correctAnswer": "I made a mistake",
+        "options": [
+          "It fell",
+          "I am hurt",
+          "So sorry",
+          "I made a mistake"
+        ],
+        "correctAnswerFr": "Je me suis trompé",
+        "optionsFr": [
+          "Ça est tombé",
+          "J'ai mal",
+          "Vraiment désolé",
+          "Je me suis trompé"
+        ],
+        "explain": "\"Nda-kanganisa\" = I spoiled it, I got it wrong.",
+        "explainFr": "« Nda-kanganisa » = j'ai gâché, je me suis trompé."
+      },
+      {
+        "id": "sn-k2a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Yadonha\" mean?",
+        "questionFr": "Que veut dire « Yadonha » ?",
+        "correctAnswer": "It fell",
+        "options": [
+          "It fell",
+          "I made a mistake",
+          "Sorry",
+          "Do not worry"
+        ],
+        "correctAnswerFr": "Ça est tombé",
+        "optionsFr": [
+          "Ça est tombé",
+          "Je me suis trompé",
+          "Pardon, désolé",
+          "Ne t'inquiète pas"
+        ],
+        "explain": "\"Yadonha\" = It fell.",
+        "explainFr": "« Yadonha » = Ça est tombé."
+      },
+      {
+        "id": "sn-k2a3-q5",
+        "type": "multiple-choice",
+        "question": "You knock over Sekuru's cup. What do you say?",
+        "questionFr": "Tu renverses la tasse de Sekuru. Que dis-tu ?",
+        "correctAnswer": "Ndine urombo, Sekuru",
+        "options": [
+          "Ndine urombo, Sekuru",
+          "Pepi chaizvo, Sekuru",
+          "Mauya, Sekuru",
+          "Pinda, Sekuru"
+        ],
+        "explain": "Your own mistake: \"Ndine urombo\" = I am sorry. \"Pepi\" is for someone else's pain.",
+        "explainFr": "Ta propre erreur : « Ndine urombo » = je suis désolé. « Pepi » est pour la peine d'un autre."
+      },
+      {
+        "id": "sn-k2a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndarwadziwa\" mean?",
+        "questionFr": "Que veut dire « Ndarwadziwa » ?",
+        "correctAnswer": "I am hurt",
+        "options": [
+          "I am hurt",
+          "It fell",
+          "Do not worry",
+          "I made a mistake"
+        ],
+        "correctAnswerFr": "J'ai mal",
+        "optionsFr": [
+          "J'ai mal",
+          "Ça est tombé",
+          "Ne t'inquiète pas",
+          "Je me suis trompé"
+        ],
+        "explain": "\"Ndarwadziwa\" = I am hurt.",
+        "explainFr": "« Ndarwadziwa » = J'ai mal."
+      },
+      {
+        "id": "sn-k2a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Usanetseke\" mean?",
+        "questionFr": "Que veut dire « Usanetseke » ?",
+        "correctAnswer": "Do not worry",
+        "options": [
+          "Do not worry",
+          "I made a mistake",
+          "I am hurt",
+          "So sorry"
+        ],
+        "correctAnswerFr": "Ne t'inquiète pas",
+        "optionsFr": [
+          "Ne t'inquiète pas",
+          "Je me suis trompé",
+          "J'ai mal",
+          "Vraiment désolé"
+        ],
+        "explain": "\"Usanetseke\" = do not trouble yourself, never mind.",
+        "explainFr": "« Usanetseke » = ne te tracasse pas, ce n'est rien."
+      },
+      {
+        "id": "sn-k2a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pepi chaizvo\" mean?",
+        "questionFr": "Que veut dire « Pepi chaizvo » ?",
+        "correctAnswer": "So sorry",
+        "options": [
+          "I am hurt",
+          "So sorry",
+          "I made a mistake",
+          "Do not worry"
+        ],
+        "correctAnswerFr": "Vraiment désolé",
+        "optionsFr": [
+          "J'ai mal",
+          "Vraiment désolé",
+          "Je me suis trompé",
+          "Ne t'inquiète pas"
+        ],
+        "explain": "\"Pepi chaizvo\" = So sorry.",
+        "explainFr": "« Pepi chaizvo » = Vraiment désolé."
+      },
+      {
+        "id": "sn-k2a3-q9",
+        "type": "multiple-choice",
+        "question": "Sekuru answers \"Usanetseke, hazvina basa.\" What does he mean?",
+        "questionFr": "Sekuru répond « Usanetseke, hazvina basa. » Que veut-il dire ?",
+        "correctAnswer": "Never mind, no problem",
+        "options": [
+          "Never mind, no problem",
+          "Go home now",
+          "Pay for the cup",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Ce n'est rien, pas de problème",
+        "optionsFr": [
+          "Ce n'est rien, pas de problème",
+          "Rentre maintenant",
+          "Paie la tasse",
+          "Répète"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Usanetseke, hazvina basa."
+        }
+      },
+      {
+        "id": "sn-k2a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry\" in Shona?",
+        "questionFr": "Comment dit-on « Pardon, désolé » en shona ?",
+        "correctAnswer": "Ndine urombo",
+        "options": [
+          "Pepi chaizvo",
+          "Ndarwadziwa",
+          "Ndakanganisa",
+          "Ndine urombo"
+        ],
+        "explain": "\"Ndine urombo\" = Sorry.",
+        "explainFr": "« Ndine urombo » = Pardon, désolé."
+      },
+      {
+        "id": "sn-k2a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do not worry\" in Shona?",
+        "questionFr": "Comment dit-on « Ne t'inquiète pas » en shona ?",
+        "correctAnswer": "Usanetseke",
+        "options": [
+          "Ndine urombo",
+          "Pepi chaizvo",
+          "Usanetseke",
+          "Ndakanganisa"
+        ],
+        "explain": "\"Usanetseke\" = do not trouble yourself, never mind.",
+        "explainFr": "« Usanetseke » = ne te tracasse pas, ce n'est rien."
+      },
+      {
+        "id": "sn-k2a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hurt\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai mal » en shona ?",
+        "correctAnswer": "Ndarwadziwa",
+        "options": [
+          "Ndarwadziwa",
+          "Ndine urombo",
+          "Yadonha",
+          "Usanetseke"
+        ],
+        "explain": "\"Ndarwadziwa\" = I am hurt.",
+        "explainFr": "« Ndarwadziwa » = J'ai mal."
+      },
+      {
+        "id": "sn-k2a3-q13",
+        "type": "multiple-choice",
+        "question": "You gave the wrong answer. What do you say?",
+        "questionFr": "Tu as donné la mauvaise réponse. Que dis-tu ?",
+        "correctAnswer": "Ndakanganisa",
+        "options": [
+          "Ndakanganisa",
+          "Yadonha",
+          "Pinda",
+          "Tora"
+        ]
+      },
+      {
+        "id": "sn-k2a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I made a mistake\" in Shona?",
+        "questionFr": "Comment dit-on « Je me suis trompé » en shona ?",
+        "correctAnswer": "Ndakanganisa",
+        "options": [
+          "Ndine urombo",
+          "Usanetseke",
+          "Ndarwadziwa",
+          "Ndakanganisa"
+        ],
+        "explain": "\"Nda-kanganisa\" = I spoiled it, I got it wrong.",
+        "explainFr": "« Nda-kanganisa » = j'ai gâché, je me suis trompé."
+      },
+      {
+        "id": "sn-k2a3-q15",
+        "type": "type-answer",
+        "question": "Type \"I made a mistake\" in Shona",
+        "questionFr": "Écris « Je me suis trompé » en shona",
+        "correctAnswer": "Ndakanganisa",
+        "explain": "\"Nda-kanganisa\" = I spoiled it, I got it wrong.",
+        "explainFr": "« Nda-kanganisa » = j'ai gâché, je me suis trompé."
+      },
+      {
+        "id": "sn-k2a3-q16",
+        "type": "type-answer",
+        "question": "Type \"It fell\" in Shona",
+        "questionFr": "Écris « Ça est tombé » en shona",
+        "correctAnswer": "Yadonha",
+        "explain": "\"Yadonha\" = It fell.",
+        "explainFr": "« Yadonha » = Ça est tombé."
+      },
+      {
+        "id": "sn-k2a3-q17",
+        "type": "multiple-choice",
+        "question": "Rufaro cut her finger in the kitchen. What do you say?",
+        "questionFr": "Rufaro s'est coupé le doigt à la cuisine. Que dis-tu ?",
+        "correctAnswer": "Pepi chaizvo",
+        "options": [
+          "Pepi chaizvo",
+          "Ndakanganisa",
+          "Hazvina basa",
+          "Pinda"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ndarwadziwa!",
+          "reply": "Pepi chaizvo!"
+        }
+      },
+      {
+        "id": "sn-k2a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It fell\" in Shona?",
+        "questionFr": "Comment dit-on « Ça est tombé » en shona ?",
+        "correctAnswer": "Yadonha",
+        "options": [
+          "Yadonha",
+          "Pepi chaizvo",
+          "Usanetseke",
+          "Ndakanganisa"
+        ],
+        "explain": "\"Yadonha\" = It fell.",
+        "explainFr": "« Yadonha » = Ça est tombé."
+      },
+      {
+        "id": "sn-k2a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"So sorry\" in Shona?",
+        "questionFr": "Comment dit-on « Vraiment désolé » en shona ?",
+        "correctAnswer": "Pepi chaizvo",
+        "options": [
+          "Pepi chaizvo",
+          "Ndarwadziwa",
+          "Ndakanganisa",
+          "Yadonha"
+        ],
+        "explain": "\"Pepi chaizvo\" = So sorry.",
+        "explainFr": "« Pepi chaizvo » = Vraiment désolé."
+      },
+      {
+        "id": "sn-k2a3-q20",
+        "type": "type-answer",
+        "question": "Type \"Sorry\" in Shona",
+        "questionFr": "Écris « Pardon, désolé » en shona",
+        "correctAnswer": "Ndine urombo",
+        "explain": "\"Ndine urombo\" = Sorry.",
+        "explainFr": "« Ndine urombo » = Pardon, désolé."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2a-4",
+    "stageId": "shona-stage-2",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Huya! Enda! Farai's ngoma and the dance",
+    "titleFr": "Huya ! Enda ! Le ngoma de Farai et la danse",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2a4-q1",
+        "type": "multiple-choice",
+        "question": "Farai beats the ngoma and calls \"Ngatitambe!\" What does he want?",
+        "questionFr": "Farai frappe le ngoma et crie « Ngatitambe ! » Que veut-il ?",
+        "correctAnswer": "To dance together",
+        "options": [
+          "To dance together",
+          "To eat together",
+          "To go to sleep",
+          "To be quiet"
+        ],
+        "correctAnswerFr": "Danser ensemble",
+        "optionsFr": [
+          "Danser ensemble",
+          "Manger ensemble",
+          "Aller dormir",
+          "Se taire"
+        ],
+        "explain": "\"Ngatitambe\" = let us dance. The Mbende Jerusarema dance and mbira music are on the UNESCO heritage lists.",
+        "explainFr": "« Ngatitambe » = dansons. La danse Mbende Jerusarema et la musique mbira sont au patrimoine de l'UNESCO."
+      },
+      {
+        "id": "sn-k2a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ngoma\" mean?",
+        "questionFr": "Que veut dire « Ngoma » ?",
+        "correctAnswer": "Drum",
+        "options": [
+          "Come",
+          "Music",
+          "Drum",
+          "Go"
+        ],
+        "correctAnswerFr": "Tambour",
+        "optionsFr": [
+          "Viens",
+          "Musique",
+          "Tambour",
+          "Va"
+        ],
+        "explain": "\"Ngoma\" = Drum.",
+        "explainFr": "« Ngoma » = Tambour."
+      },
+      {
+        "id": "sn-k2a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tamba\" mean?",
+        "questionFr": "Que veut dire « Tamba » ?",
+        "correctAnswer": "Dance, play",
+        "options": [
+          "Dance, play",
+          "Come",
+          "Mbira, thumb piano",
+          "Music"
+        ],
+        "correctAnswerFr": "Danse, joue",
+        "optionsFr": [
+          "Danse, joue",
+          "Viens",
+          "Mbira, piano à pouces",
+          "Musique"
+        ],
+        "explain": "\"Tamba\" = dance! \"Ngatitambe\" = let us dance.",
+        "explainFr": "« Tamba » = danse ! « Ngatitambe » = dansons."
+      },
+      {
+        "id": "sn-k2a4-q4",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Simuka!\"",
+        "questionFr": "Fais ce que dit Farai : « Simuka! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Go left"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Va à gauche"
+        ],
+        "explain": "\"Simuka\" = stand up.",
+        "explainFr": "« Simuka » = lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Simuka!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "sn-k2a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mbira\" mean?",
+        "questionFr": "Que veut dire « Mbira » ?",
+        "correctAnswer": "Mbira, thumb piano",
+        "options": [
+          "Go",
+          "Stand up",
+          "Drum",
+          "Mbira, thumb piano"
+        ],
+        "correctAnswerFr": "Mbira, piano à pouces",
+        "optionsFr": [
+          "Va",
+          "Lève-toi",
+          "Tambour",
+          "Mbira, piano à pouces"
+        ],
+        "explain": "\"Mbira\" = metal keys on a wooden board, played with the thumbs.",
+        "explainFr": "« Mbira » = des lames de métal sur une planche, jouées avec les pouces."
+      },
+      {
+        "id": "sn-k2a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mimhanzi\" mean?",
+        "questionFr": "Que veut dire « Mimhanzi » ?",
+        "correctAnswer": "Music",
+        "options": [
+          "Music",
+          "Go",
+          "Stand up",
+          "Come"
+        ],
+        "correctAnswerFr": "Musique",
+        "optionsFr": [
+          "Musique",
+          "Va",
+          "Lève-toi",
+          "Viens"
+        ],
+        "explain": "\"Mimhanzi\" = Music.",
+        "explainFr": "« Mimhanzi » = Musique."
+      },
+      {
+        "id": "sn-k2a4-q7",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Huya pano!\"",
+        "questionFr": "Fais ce que dit Farai : « Huya pano! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Pick up the basket",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Ramasse le panier",
+          "Va à droite"
+        ],
+        "explain": "\"Huya pano\" = come here.",
+        "explainFr": "« Huya pano » = viens ici.",
+        "act": {
+          "scene": "obi",
+          "line": "Huya pano!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sn-k2a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Simuka\" mean?",
+        "questionFr": "Que veut dire « Simuka » ?",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Stand up",
+          "Go",
+          "Come",
+          "Music"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Lève-toi",
+          "Va",
+          "Viens",
+          "Musique"
+        ],
+        "explain": "\"Simuka\" = Stand up.",
+        "explainFr": "« Simuka » = Lève-toi."
+      },
+      {
+        "id": "sn-k2a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Huya\" mean?",
+        "questionFr": "Que veut dire « Huya » ?",
+        "correctAnswer": "Come",
+        "options": [
+          "Stand up",
+          "Drum",
+          "Come",
+          "Mbira, thumb piano"
+        ],
+        "correctAnswerFr": "Viens",
+        "optionsFr": [
+          "Lève-toi",
+          "Tambour",
+          "Viens",
+          "Mbira, piano à pouces"
+        ],
+        "explain": "\"Huya\" = Come.",
+        "explainFr": "« Huya » = Viens."
+      },
+      {
+        "id": "sn-k2a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Enda kurudyi!\"",
+        "questionFr": "Fais ce que dit Farai : « Enda kurudyi! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Kurudyi\" = to the right.",
+        "explainFr": "« Kurudyi » = à droite.",
+        "act": {
+          "scene": "obi",
+          "line": "Enda kurudyi!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sn-k2a4-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Enda\" mean?",
+        "questionFr": "Que veut dire « Enda » ?",
+        "correctAnswer": "Go",
+        "options": [
+          "Stand up",
+          "Go",
+          "Mbira, thumb piano",
+          "Music"
+        ],
+        "correctAnswerFr": "Va",
+        "optionsFr": [
+          "Lève-toi",
+          "Va",
+          "Mbira, piano à pouces",
+          "Musique"
+        ],
+        "explain": "\"Enda\" = Go.",
+        "explainFr": "« Enda » = Va."
+      },
+      {
+        "id": "sn-k2a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come\" in Shona?",
+        "questionFr": "Comment dit-on « Viens » en shona ?",
+        "correctAnswer": "Huya",
+        "options": [
+          "Ngoma",
+          "Tamba",
+          "Mimhanzi",
+          "Huya"
+        ],
+        "explain": "\"Huya\" = Come.",
+        "explainFr": "« Huya » = Viens."
+      },
+      {
+        "id": "sn-k2a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Enda kuruboshwe!\"",
+        "questionFr": "Fais ce que dit Farai : « Enda kuruboshwe! »",
+        "correctAnswer": "Go left",
+        "options": [
+          "Sit down",
+          "Pick up the basket",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Assieds-toi",
+          "Ramasse le panier",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Kuruboshwe\" = to the left.",
+        "explainFr": "« Kuruboshwe » = à gauche.",
+        "act": {
+          "scene": "obi",
+          "line": "Enda kuruboshwe!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sn-k2a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mbira, thumb piano\" in Shona?",
+        "questionFr": "Comment dit-on « Mbira, piano à pouces » en shona ?",
+        "correctAnswer": "Mbira",
+        "options": [
+          "Mimhanzi",
+          "Mbira",
+          "Simuka",
+          "Huya"
+        ],
+        "explain": "\"Mbira\" = metal keys on a wooden board, played with the thumbs.",
+        "explainFr": "« Mbira » = des lames de métal sur une planche, jouées avec les pouces."
+      },
+      {
+        "id": "sn-k2a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Music\" in Shona?",
+        "questionFr": "Comment dit-on « Musique » en shona ?",
+        "correctAnswer": "Mimhanzi",
+        "options": [
+          "Mimhanzi",
+          "Mbira",
+          "Huya",
+          "Tamba"
+        ],
+        "explain": "\"Mimhanzi\" = Music.",
+        "explainFr": "« Mimhanzi » = Musique."
+      },
+      {
+        "id": "sn-k2a4-q16",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Tamba Jerusarema!\"",
+        "questionFr": "Fais ce que dit Farai : « Tamba Jerusarema! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Tamba Jerusarema!\" = dance the Jerusarema!",
+        "explainFr": "« Tamba Jerusarema ! » = danse le Jerusarema !",
+        "act": {
+          "scene": "obi",
+          "line": "Tamba Jerusarema!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sn-k2a4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drum\" in Shona?",
+        "questionFr": "Comment dit-on « Tambour » en shona ?",
+        "correctAnswer": "Ngoma",
+        "options": [
+          "Simuka",
+          "Ngoma",
+          "Enda",
+          "Huya"
+        ],
+        "explain": "\"Ngoma\" = Drum.",
+        "explainFr": "« Ngoma » = Tambour."
+      },
+      {
+        "id": "sn-k2a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dance, play\" in Shona?",
+        "questionFr": "Comment dit-on « Danse, joue » en shona ?",
+        "correctAnswer": "Tamba",
+        "options": [
+          "Mbira",
+          "Tamba",
+          "Ngoma",
+          "Huya"
+        ],
+        "explain": "\"Tamba\" = dance! \"Ngatitambe\" = let us dance.",
+        "explainFr": "« Tamba » = danse ! « Ngatitambe » = dansons."
+      },
+      {
+        "id": "sn-k2a4-q19",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Zvakanaka! Zvino gara pasi.\"",
+        "questionFr": "Fais ce que dit Farai : « Zvakanaka! Zvino gara pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Dance"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Danse"
+        ],
+        "explain": "\"Zvino\" = now.",
+        "explainFr": "« Zvino » = maintenant.",
+        "act": {
+          "scene": "obi",
+          "line": "Zvakanaka! Zvino gara pasi.",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sn-k2a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up\" in Shona?",
+        "questionFr": "Comment dit-on « Lève-toi » en shona ?",
+        "correctAnswer": "Simuka",
+        "options": [
+          "Huya",
+          "Mimhanzi",
+          "Ngoma",
+          "Simuka"
+        ],
+        "explain": "\"Simuka\" = Stand up.",
+        "explainFr": "« Simuka » = Lève-toi."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2a-5",
+    "stageId": "shona-stage-2",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the dare chest",
+    "titleFr": "Révision : le coffre du dare",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drum\" in Shona?",
+        "questionFr": "Comment dit-on « Tambour » en shona ?",
+        "correctAnswer": "Ngoma",
+        "options": [
+          "Simuka",
+          "Ngoma",
+          "Enda",
+          "Huya"
+        ],
+        "explain": "\"Ngoma\" = Drum.",
+        "explainFr": "« Ngoma » = Tambour."
+      },
+      {
+        "id": "sn-k2a5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Ndapota, ndipe mvura, mwana wangu.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Ndapota, ndipe mvura, mwana wangu. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Ndipe mvura\" = give me water: the elder asks politely.",
+        "explainFr": "« Ndipe mvura » = donne-moi de l'eau : l'ancien demande poliment.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndapota, ndipe mvura, mwana wangu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mauya\" mean?",
+        "questionFr": "Que veut dire « Mauya » ?",
+        "correctAnswer": "Welcome",
+        "options": [
+          "Elder, older person",
+          "Come in",
+          "Welcome",
+          "Guest, visitor"
+        ],
+        "correctAnswerFr": "Bienvenue",
+        "optionsFr": [
+          "Ancien, aîné",
+          "Entre",
+          "Bienvenue",
+          "Invité, visiteur"
+        ],
+        "explain": "\"Mauya\" = Welcome.",
+        "explainFr": "« Mauya » = Bienvenue."
+      },
+      {
+        "id": "sn-k2a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine urombo\" mean?",
+        "questionFr": "Que veut dire « Ndine urombo » ?",
+        "correctAnswer": "Sorry",
+        "options": [
+          "It fell",
+          "I am hurt",
+          "Sorry",
+          "Do not worry"
+        ],
+        "correctAnswerFr": "Pardon, désolé",
+        "optionsFr": [
+          "Ça est tombé",
+          "J'ai mal",
+          "Pardon, désolé",
+          "Ne t'inquiète pas"
+        ],
+        "explain": "\"Ndine urombo\" = Sorry.",
+        "explainFr": "« Ndine urombo » = Pardon, désolé."
+      },
+      {
+        "id": "sn-k2a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do not worry\" in Shona?",
+        "questionFr": "Comment dit-on « Ne t'inquiète pas » en shona ?",
+        "correctAnswer": "Usanetseke",
+        "options": [
+          "Ndine urombo",
+          "Pepi chaizvo",
+          "Usanetseke",
+          "Ndakanganisa"
+        ],
+        "explain": "\"Usanetseke\" = do not trouble yourself, never mind.",
+        "explainFr": "« Usanetseke » = ne te tracasse pas, ce n'est rien."
+      },
+      {
+        "id": "sn-k2a5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Tswanda yadonha! Ndapota, nhonga tswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Tswanda yadonha! Ndapota, nhonga tswanda. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Yadonha\" = it fell; \"nhonga\" = pick up.",
+        "explainFr": "« Yadonha » = c'est tombé ; « nhonga » = ramasse.",
+        "act": {
+          "scene": "obi",
+          "line": "Tswanda yadonha! Ndapota, nhonga tswanda.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k2a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meeting place of the elders\" in Shona?",
+        "questionFr": "Comment dit-on « Lieu de réunion des anciens » en shona ?",
+        "correctAnswer": "Dare",
+        "options": [
+          "Dare",
+          "Mauya",
+          "Muenzi",
+          "Gara pasi"
+        ],
+        "explain": "\"Dare\" = where the elders sit and talk, by the hut or under a tree.",
+        "explainFr": "« Dare » = là où les anciens s'assoient et parlent, près de la case ou sous un arbre."
+      },
+      {
+        "id": "sn-k2a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Hazvina basa\" mean?",
+        "questionFr": "Que veut dire « Hazvina basa » ?",
+        "correctAnswer": "No problem, you're welcome",
+        "options": [
+          "Take",
+          "No problem, you're welcome",
+          "Please, I ask you",
+          "Thank you (for your help)"
+        ],
+        "correctAnswerFr": "Pas de problème, de rien",
+        "optionsFr": [
+          "Prends",
+          "Pas de problème, de rien",
+          "Je vous en prie",
+          "Merci (pour ton aide)"
+        ],
+        "explain": "\"Hazvina basa\" = No problem, you're welcome.",
+        "explainFr": "« Hazvina basa » = Pas de problème, de rien."
+      },
+      {
+        "id": "sn-k2a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Maita basa\" mean?",
+        "questionFr": "Que veut dire « Maita basa » ?",
+        "correctAnswer": "Thank you (for your help)",
+        "options": [
+          "No problem, you're welcome",
+          "Taro root",
+          "Please, I ask you",
+          "Thank you (for your help)"
+        ],
+        "correctAnswerFr": "Merci (pour ton aide)",
+        "optionsFr": [
+          "Pas de problème, de rien",
+          "Taro (racine)",
+          "Je vous en prie",
+          "Merci (pour ton aide)"
+        ],
+        "explain": "\"Maita basa\" = you have done work: thank you for what you did.",
+        "explainFr": "« Maita basa » = vous avez fait du travail : merci pour ce que tu as fait."
+      },
+      {
+        "id": "sn-k2a5-q10",
+        "type": "type-answer",
+        "question": "Type \"Sorry\" in Shona",
+        "questionFr": "Écris « Pardon, désolé » en shona",
+        "correctAnswer": "Ndine urombo",
+        "explain": "\"Ndine urombo\" = Sorry.",
+        "explainFr": "« Ndine urombo » = Pardon, désolé."
+      },
+      {
+        "id": "sn-k2a5-q11",
+        "type": "type-answer",
+        "question": "Type \"Elder, older person\" in Shona",
+        "questionFr": "Écris « Ancien, aîné » en shona",
+        "correctAnswer": "Mukuru",
+        "explain": "\"Mukuru\" = Elder, older person.",
+        "explainFr": "« Mukuru » = Ancien, aîné."
+      },
+      {
+        "id": "sn-k2a5-q12",
+        "type": "type-answer",
+        "question": "Type \"Please, I ask you\" in Shona",
+        "questionFr": "Écris « Je vous en prie » en shona",
+        "correctAnswer": "Ndinokumbira",
+        "explain": "\"Ndinokumbira\" = I ask: a very polite please.",
+        "explainFr": "« Ndinokumbira » = je demande : un s'il te plaît très poli."
+      },
+      {
+        "id": "sn-k2a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Huya\" mean?",
+        "questionFr": "Que veut dire « Huya » ?",
+        "correctAnswer": "Come",
+        "options": [
+          "Stand up",
+          "Drum",
+          "Come",
+          "Mbira, thumb piano"
+        ],
+        "correctAnswerFr": "Viens",
+        "optionsFr": [
+          "Lève-toi",
+          "Tambour",
+          "Viens",
+          "Mbira, piano à pouces"
+        ],
+        "explain": "\"Huya\" = Come.",
+        "explainFr": "« Huya » = Viens."
+      },
+      {
+        "id": "sn-k2a5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Mauya. Gara pasi.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Mauya. Gara pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "The elder welcomes you and asks you to sit.",
+        "explainFr": "L'ancien t'accueille et te demande de t'asseoir.",
+        "act": {
+          "scene": "obi",
+          "line": "Mauya. Gara pasi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2a5-q15",
+        "type": "type-answer",
+        "question": "Type \"I made a mistake\" in Shona",
+        "questionFr": "Écris « Je me suis trompé » en shona",
+        "correctAnswer": "Ndakanganisa",
+        "explain": "\"Nda-kanganisa\" = I spoiled it, I got it wrong.",
+        "explainFr": "« Nda-kanganisa » = j'ai gâché, je me suis trompé."
+      },
+      {
+        "id": "sn-k2a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Please, I ask you\" in Shona?",
+        "questionFr": "Comment dit-on « Je vous en prie » en shona ?",
+        "correctAnswer": "Ndinokumbira",
+        "options": [
+          "Maita basa",
+          "Ndinokumbira",
+          "Tora",
+          "Hazvina basa"
+        ],
+        "explain": "\"Ndinokumbira\" = I ask: a very polite please.",
+        "explainFr": "« Ndinokumbira » = je demande : un s'il te plaît très poli."
+      },
+      {
+        "id": "sn-k2a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Tamba\" mean?",
+        "questionFr": "Que veut dire « Tamba » ?",
+        "correctAnswer": "Dance, play",
+        "options": [
+          "Dance, play",
+          "Come",
+          "Mbira, thumb piano",
+          "Music"
+        ],
+        "correctAnswerFr": "Danse, joue",
+        "optionsFr": [
+          "Danse, joue",
+          "Viens",
+          "Mbira, piano à pouces",
+          "Musique"
+        ],
+        "explain": "\"Tamba\" = dance! \"Ngatitambe\" = let us dance.",
+        "explainFr": "« Tamba » = danse ! « Ngatitambe » = dansons."
+      },
+      {
+        "id": "sn-k2a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Mimhanzi\" mean?",
+        "questionFr": "Que veut dire « Mimhanzi » ?",
+        "correctAnswer": "Music",
+        "options": [
+          "Music",
+          "Go",
+          "Stand up",
+          "Come"
+        ],
+        "correctAnswerFr": "Musique",
+        "optionsFr": [
+          "Musique",
+          "Va",
+          "Lève-toi",
+          "Viens"
+        ],
+        "explain": "\"Mimhanzi\" = Music.",
+        "explainFr": "« Mimhanzi » = Musique."
+      },
+      {
+        "id": "sn-k2a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guest, visitor\" in Shona?",
+        "questionFr": "Comment dit-on « Invité, visiteur » en shona ?",
+        "correctAnswer": "Muenzi",
+        "options": [
+          "Gara pasi",
+          "Mauya",
+          "Pinda",
+          "Muenzi"
+        ],
+        "explain": "\"Muenzi\" = Guest, visitor.",
+        "explainFr": "« Muenzi » = Invité, visiteur."
+      },
+      {
+        "id": "sn-k2a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Zvakanaka! Zvino gara pasi.\"",
+        "questionFr": "Fais ce que dit Farai : « Zvakanaka! Zvino gara pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Dance"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Danse"
+        ],
+        "explain": "\"Zvino\" = now.",
+        "explainFr": "« Zvino » = maintenant.",
+        "act": {
+          "scene": "obi",
+          "line": "Zvakanaka! Zvino gara pasi.",
+          "npc": "obinna"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k2a-6",
+    "stageId": "shona-stage-2",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Manheru padare: an evening at Sekuru's",
+    "titleFr": "Manheru padare : une soirée chez Sekuru",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2a6-q1",
+        "type": "multiple-choice",
+        "question": "Evening at Sekuru's dare. He greets you. What do you answer?",
+        "questionFr": "Le soir au dare de Sekuru. Il te salue. Que réponds-tu ?",
+        "correctAnswer": "Manheru, Sekuru",
+        "options": [
+          "Manheru, Sekuru",
+          "Manheru, shamwari",
+          "Murare zvakanaka",
+          "Tora"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Manheru, mwana wangu!",
+          "wave": true,
+          "reply": "Mauya!"
+        }
+      },
+      {
+        "id": "sn-k2a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Taro root\" in Shona?",
+        "questionFr": "Comment dit-on « Taro (racine) » en shona ?",
+        "correctAnswer": "Dhumbe",
+        "options": [
+          "Maita basa",
+          "Ndiunzire",
+          "Dhumbe",
+          "Tora"
+        ],
+        "explain": "\"Dhumbe\" (plural madhumbe) = taro, a root eaten boiled.",
+        "explainFr": "« Dhumbe » (pluriel madhumbe) = le taro, une racine qu'on mange bouillie."
+      },
+      {
+        "id": "sn-k2a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"No problem, you're welcome\" in Shona?",
+        "questionFr": "Comment dit-on « Pas de problème, de rien » en shona ?",
+        "correctAnswer": "Hazvina basa",
+        "options": [
+          "Ndinokumbira",
+          "Maita basa",
+          "Hazvina basa",
+          "Ndiunzire"
+        ],
+        "explain": "\"Hazvina basa\" = No problem, you're welcome.",
+        "explainFr": "« Hazvina basa » = Pas de problème, de rien."
+      },
+      {
+        "id": "sn-k2a6-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Gara pasi\" mean?",
+        "questionFr": "Que veut dire « Gara pasi » ?",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Welcome",
+          "Sit down",
+          "Guest, visitor",
+          "Meeting place of the elders"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Bienvenue",
+          "Assieds-toi",
+          "Invité, visiteur",
+          "Lieu de réunion des anciens"
+        ],
+        "explain": "\"Gara\" = sit, stay, live; \"pasi\" = down.",
+        "explainFr": "« Gara » = s'asseoir, rester, habiter ; « pasi » = en bas."
+      },
+      {
+        "id": "sn-k2a6-q5",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Gara pasi.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Gara pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit when you are told.",
+        "explainFr": "Assieds-toi quand on te le dit.",
+        "act": {
+          "scene": "obi",
+          "line": "Gara pasi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2a6-q6",
+        "type": "type-answer",
+        "question": "Type \"No problem, you're welcome\" in Shona",
+        "questionFr": "Écris « Pas de problème, de rien » en shona",
+        "correctAnswer": "Hazvina basa",
+        "explain": "\"Hazvina basa\" = No problem, you're welcome.",
+        "explainFr": "« Hazvina basa » = Pas de problème, de rien."
+      },
+      {
+        "id": "sn-k2a6-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Music\" in Shona?",
+        "questionFr": "Comment dit-on « Musique » en shona ?",
+        "correctAnswer": "Mimhanzi",
+        "options": [
+          "Mimhanzi",
+          "Mbira",
+          "Huya",
+          "Tamba"
+        ],
+        "explain": "\"Mimhanzi\" = Music.",
+        "explainFr": "« Mimhanzi » = Musique."
+      },
+      {
+        "id": "sn-k2a6-q8",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Huya nemvura yevaenzi.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Huya nemvura yevaenzi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Vaenzi\" = guests (many).",
+        "explainFr": "« Vaenzi » = les invités.",
+        "act": {
+          "scene": "obi",
+          "line": "Huya nemvura yevaenzi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k2a6-q9",
+        "type": "type-answer",
+        "question": "Type \"Elder, older person\" in Shona",
+        "questionFr": "Écris « Ancien, aîné » en shona",
+        "correctAnswer": "Mukuru",
+        "explain": "\"Mukuru\" = Elder, older person.",
+        "explainFr": "« Mukuru » = Ancien, aîné."
+      },
+      {
+        "id": "sn-k2a6-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Muenzi\" mean?",
+        "questionFr": "Que veut dire « Muenzi » ?",
+        "correctAnswer": "Guest, visitor",
+        "options": [
+          "Guest, visitor",
+          "Sit down",
+          "Welcome",
+          "Meeting place of the elders"
+        ],
+        "correctAnswerFr": "Invité, visiteur",
+        "optionsFr": [
+          "Invité, visiteur",
+          "Assieds-toi",
+          "Bienvenue",
+          "Lieu de réunion des anciens"
+        ],
+        "explain": "\"Muenzi\" = Guest, visitor.",
+        "explainFr": "« Muenzi » = Invité, visiteur."
+      },
+      {
+        "id": "sn-k2a6-q11",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Ndapota, ndiunzire dhumbe.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Ndapota, ndiunzire dhumbe. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte l'igname"
+        ],
+        "explain": "The elder asks for the taro.",
+        "explainFr": "L'ancien demande le taro.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndapota, ndiunzire dhumbe.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Mukuru\" mean?",
+        "questionFr": "Que veut dire « Mukuru » ?",
+        "correctAnswer": "Elder, older person",
+        "options": [
+          "Sit down",
+          "Meeting place of the elders",
+          "Guest, visitor",
+          "Elder, older person"
+        ],
+        "correctAnswerFr": "Ancien, aîné",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lieu de réunion des anciens",
+          "Invité, visiteur",
+          "Ancien, aîné"
+        ],
+        "explain": "\"Mukuru\" = Elder, older person.",
+        "explainFr": "« Mukuru » = Ancien, aîné."
+      },
+      {
+        "id": "sn-k2a6-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"It fell\" in Shona?",
+        "questionFr": "Comment dit-on « Ça est tombé » en shona ?",
+        "correctAnswer": "Yadonha",
+        "options": [
+          "Yadonha",
+          "Pepi chaizvo",
+          "Usanetseke",
+          "Ndakanganisa"
+        ],
+        "explain": "\"Yadonha\" = It fell.",
+        "explainFr": "« Yadonha » = Ça est tombé."
+      },
+      {
+        "id": "sn-k2a6-q14",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Simuka! Tamba!\"",
+        "questionFr": "Fais ce que dit Farai : « Simuka! Tamba! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Farai plays: dance!",
+        "explainFr": "Farai joue : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Simuka! Tamba!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sn-k2a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dance, play\" in Shona?",
+        "questionFr": "Comment dit-on « Danse, joue » en shona ?",
+        "correctAnswer": "Tamba",
+        "options": [
+          "Mbira",
+          "Tamba",
+          "Ngoma",
+          "Huya"
+        ],
+        "explain": "\"Tamba\" = dance! \"Ngatitambe\" = let us dance.",
+        "explainFr": "« Tamba » = danse ! « Ngatitambe » = dansons."
+      },
+      {
+        "id": "sn-k2a6-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Mbira\" mean?",
+        "questionFr": "Que veut dire « Mbira » ?",
+        "correctAnswer": "Mbira, thumb piano",
+        "options": [
+          "Go",
+          "Stand up",
+          "Drum",
+          "Mbira, thumb piano"
+        ],
+        "correctAnswerFr": "Mbira, piano à pouces",
+        "optionsFr": [
+          "Va",
+          "Lève-toi",
+          "Tambour",
+          "Mbira, piano à pouces"
+        ],
+        "explain": "\"Mbira\" = metal keys on a wooden board, played with the thumbs.",
+        "explainFr": "« Mbira » = des lames de métal sur une planche, jouées avec les pouces."
+      },
+      {
+        "id": "sn-k2a6-q17",
+        "type": "multiple-choice",
+        "question": "You step on Tinashe's foot while dancing. What do you say?",
+        "questionFr": "Tu marches sur le pied de Tinashe en dansant. Que dis-tu ?",
+        "correctAnswer": "Ndine urombo",
+        "options": [
+          "Ndine urombo",
+          "Mauya",
+          "Pinda",
+          "Tamba"
+        ]
+      },
+      {
+        "id": "sn-k2a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bring me\" in Shona?",
+        "questionFr": "Comment dit-on « Apporte-moi » en shona ?",
+        "correctAnswer": "Ndiunzire",
+        "options": [
+          "Dhumbe",
+          "Hazvina basa",
+          "Ndinokumbira",
+          "Ndiunzire"
+        ],
+        "explain": "\"Ndiunzire\" = Bring me.",
+        "explainFr": "« Ndiunzire » = Apporte-moi."
+      },
+      {
+        "id": "sn-k2a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up\" in Shona?",
+        "questionFr": "Comment dit-on « Lève-toi » en shona ?",
+        "correctAnswer": "Simuka",
+        "options": [
+          "Huya",
+          "Mimhanzi",
+          "Ngoma",
+          "Simuka"
+        ],
+        "explain": "\"Simuka\" = Stand up.",
+        "explainFr": "« Simuka » = Lève-toi."
+      },
+      {
+        "id": "sn-k2a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Hazvina basa\" mean?",
+        "questionFr": "Que veut dire « Hazvina basa » ?",
+        "correctAnswer": "No problem, you're welcome",
+        "options": [
+          "Take",
+          "No problem, you're welcome",
+          "Please, I ask you",
+          "Thank you (for your help)"
+        ],
+        "correctAnswerFr": "Pas de problème, de rien",
+        "optionsFr": [
+          "Prends",
+          "Pas de problème, de rien",
+          "Je vous en prie",
+          "Merci (pour ton aide)"
+        ],
+        "explain": "\"Hazvina basa\" = No problem, you're welcome.",
+        "explainFr": "« Hazvina basa » = Pas de problème, de rien."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2a-7",
+    "stageId": "shona-stage-2",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Sekuru Shumba's test",
+    "titleFr": "L'épreuve de Sekuru Shumba",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2a7-q1",
+        "type": "multiple-choice",
+        "question": "Sekuru's test. You arrive while Sekuru and two old men sit at the dare. What do you do?",
+        "questionFr": "L'épreuve de Sekuru. Tu arrives quand Sekuru et deux vieillards sont assis au dare. Que fais-tu ?",
+        "correctAnswer": "Greet them all: Mhoroi mese",
+        "options": [
+          "Greet them all: Mhoroi mese",
+          "Greet only the youngest",
+          "Say nothing and sit",
+          "Shout Wakadii from the path"
+        ],
+        "correctAnswerFr": "Les saluer tous : Mhoroi mese",
+        "optionsFr": [
+          "Les saluer tous : Mhoroi mese",
+          "Saluer seulement le plus jeune",
+          "Ne rien dire et s'asseoir",
+          "Crier Wakadii du chemin"
+        ],
+        "explain": "Walk up, lower yourself, clap softly and greet them all: \"Mhoroi mese\" (mese = all of you).",
+        "explainFr": "Approche, fais-toi petit, tape doucement des mains et salue-les tous : « Mhoroi mese » (mese = vous tous).",
+        "talk": {
+          "who": "elder",
+          "line": "Mauya, mwana wangu!",
+          "wave": true,
+          "reply": "Tatenda!"
+        }
+      },
+      {
+        "id": "sn-k2a7-m1",
+        "type": "type-answer",
+        "question": "Type \"Sorry\" in Shona",
+        "questionFr": "Écris « Pardon, désolé » en shona",
+        "correctAnswer": "Ndine urombo",
+        "explain": "\"Ndine urombo\" = Sorry.",
+        "explainFr": "« Ndine urombo » = Pardon, désolé."
+      },
+      {
+        "id": "sn-k2a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you (for your help)\" in Shona?",
+        "questionFr": "Comment dit-on « Merci (pour ton aide) » en shona ?",
+        "correctAnswer": "Maita basa",
+        "options": [
+          "Hazvina basa",
+          "Maita basa",
+          "Ndinokumbira",
+          "Dhumbe"
+        ],
+        "explain": "\"Maita basa\" = you have done work: thank you for what you did.",
+        "explainFr": "« Maita basa » = vous avez fait du travail : merci pour ce que tu as fait."
+      },
+      {
+        "id": "sn-k2a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sorry\" in Shona?",
+        "questionFr": "Comment dit-on « Pardon, désolé » en shona ?",
+        "correctAnswer": "Ndine urombo",
+        "options": [
+          "Pepi chaizvo",
+          "Ndarwadziwa",
+          "Ndakanganisa",
+          "Ndine urombo"
+        ],
+        "explain": "\"Ndine urombo\" = Sorry.",
+        "explainFr": "« Ndine urombo » = Pardon, désolé."
+      },
+      {
+        "id": "sn-k2a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Hazvina basa\" mean?",
+        "questionFr": "Que veut dire « Hazvina basa » ?",
+        "correctAnswer": "No problem, you're welcome",
+        "options": [
+          "Take",
+          "No problem, you're welcome",
+          "Please, I ask you",
+          "Thank you (for your help)"
+        ],
+        "correctAnswerFr": "Pas de problème, de rien",
+        "optionsFr": [
+          "Prends",
+          "Pas de problème, de rien",
+          "Je vous en prie",
+          "Merci (pour ton aide)"
+        ],
+        "explain": "\"Hazvina basa\" = No problem, you're welcome.",
+        "explainFr": "« Hazvina basa » = Pas de problème, de rien."
+      },
+      {
+        "id": "sn-k2a7-m5",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Gara pasi.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Gara pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit when you are told.",
+        "explainFr": "Assieds-toi quand on te le dit.",
+        "act": {
+          "scene": "obi",
+          "line": "Gara pasi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"It fell\" in Shona?",
+        "questionFr": "Comment dit-on « Ça est tombé » en shona ?",
+        "correctAnswer": "Yadonha",
+        "options": [
+          "Yadonha",
+          "Pepi chaizvo",
+          "Usanetseke",
+          "Ndakanganisa"
+        ],
+        "explain": "\"Yadonha\" = It fell.",
+        "explainFr": "« Yadonha » = Ça est tombé."
+      },
+      {
+        "id": "sn-k2a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Elder, older person\" in Shona?",
+        "questionFr": "Comment dit-on « Ancien, aîné » en shona ?",
+        "correctAnswer": "Mukuru",
+        "options": [
+          "Muenzi",
+          "Gara pasi",
+          "Mukuru",
+          "Pinda"
+        ],
+        "explain": "\"Mukuru\" = Elder, older person.",
+        "explainFr": "« Mukuru » = Ancien, aîné."
+      },
+      {
+        "id": "sn-k2a7-m8",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Ndapota, ndiunzire dhumbe.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Ndapota, ndiunzire dhumbe. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte l'igname"
+        ],
+        "explain": "The elder asks for the taro.",
+        "explainFr": "L'ancien demande le taro.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndapota, ndiunzire dhumbe.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Tamba\" mean?",
+        "questionFr": "Que veut dire « Tamba » ?",
+        "correctAnswer": "Dance, play",
+        "options": [
+          "Dance, play",
+          "Come",
+          "Mbira, thumb piano",
+          "Music"
+        ],
+        "correctAnswerFr": "Danse, joue",
+        "optionsFr": [
+          "Danse, joue",
+          "Viens",
+          "Mbira, piano à pouces",
+          "Musique"
+        ],
+        "explain": "\"Tamba\" = dance! \"Ngatitambe\" = let us dance.",
+        "explainFr": "« Tamba » = danse ! « Ngatitambe » = dansons."
+      },
+      {
+        "id": "sn-k2a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Maita basa\" mean?",
+        "questionFr": "Que veut dire « Maita basa » ?",
+        "correctAnswer": "Thank you (for your help)",
+        "options": [
+          "No problem, you're welcome",
+          "Taro root",
+          "Please, I ask you",
+          "Thank you (for your help)"
+        ],
+        "correctAnswerFr": "Merci (pour ton aide)",
+        "optionsFr": [
+          "Pas de problème, de rien",
+          "Taro (racine)",
+          "Je vous en prie",
+          "Merci (pour ton aide)"
+        ],
+        "explain": "\"Maita basa\" = you have done work: thank you for what you did.",
+        "explainFr": "« Maita basa » = vous avez fait du travail : merci pour ce que tu as fait."
+      },
+      {
+        "id": "sn-k2a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Ngoma\" mean?",
+        "questionFr": "Que veut dire « Ngoma » ?",
+        "correctAnswer": "Drum",
+        "options": [
+          "Come",
+          "Music",
+          "Drum",
+          "Go"
+        ],
+        "correctAnswerFr": "Tambour",
+        "optionsFr": [
+          "Viens",
+          "Musique",
+          "Tambour",
+          "Va"
+        ],
+        "explain": "\"Ngoma\" = Drum.",
+        "explainFr": "« Ngoma » = Tambour."
+      },
+      {
+        "id": "sn-k2a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Mukuru\" mean?",
+        "questionFr": "Que veut dire « Mukuru » ?",
+        "correctAnswer": "Elder, older person",
+        "options": [
+          "Sit down",
+          "Meeting place of the elders",
+          "Guest, visitor",
+          "Elder, older person"
+        ],
+        "correctAnswerFr": "Ancien, aîné",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lieu de réunion des anciens",
+          "Invité, visiteur",
+          "Ancien, aîné"
+        ],
+        "explain": "\"Mukuru\" = Elder, older person.",
+        "explainFr": "« Mukuru » = Ancien, aîné."
+      },
+      {
+        "id": "sn-k2a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Music\" in Shona?",
+        "questionFr": "Comment dit-on « Musique » en shona ?",
+        "correctAnswer": "Mimhanzi",
+        "options": [
+          "Mimhanzi",
+          "Mbira",
+          "Huya",
+          "Tamba"
+        ],
+        "explain": "\"Mimhanzi\" = Music.",
+        "explainFr": "« Mimhanzi » = Musique."
+      },
+      {
+        "id": "sn-k2a7-m14",
+        "type": "multiple-choice",
+        "question": "Farai beats the ngoma and calls \"Ngatitambe!\" What does he want?",
+        "questionFr": "Farai frappe le ngoma et crie « Ngatitambe ! » Que veut-il ?",
+        "correctAnswer": "To dance together",
+        "options": [
+          "To dance together",
+          "To eat together",
+          "To go to sleep",
+          "To be quiet"
+        ],
+        "correctAnswerFr": "Danser ensemble",
+        "optionsFr": [
+          "Danser ensemble",
+          "Manger ensemble",
+          "Aller dormir",
+          "Se taire"
+        ],
+        "explain": "\"Ngatitambe\" = let us dance. The Mbende Jerusarema dance and mbira music are on the UNESCO heritage lists.",
+        "explainFr": "« Ngatitambe » = dansons. La danse Mbende Jerusarema et la musique mbira sont au patrimoine de l'UNESCO."
+      },
+      {
+        "id": "sn-k2a7-m15",
+        "type": "type-answer",
+        "question": "Type \"Thank you (for your help)\" in Shona",
+        "questionFr": "Écris « Merci (pour ton aide) » en shona",
+        "correctAnswer": "Maita basa",
+        "explain": "\"Maita basa\" = you have done work: thank you for what you did.",
+        "explainFr": "« Maita basa » = vous avez fait du travail : merci pour ce que tu as fait."
+      },
+      {
+        "id": "sn-k2a7-m16",
+        "type": "multiple-choice",
+        "question": "You gave the wrong answer. What do you say?",
+        "questionFr": "Tu as donné la mauvaise réponse. Que dis-tu ?",
+        "correctAnswer": "Ndakanganisa",
+        "options": [
+          "Ndakanganisa",
+          "Yadonha",
+          "Pinda",
+          "Tora"
+        ]
+      },
+      {
+        "id": "sn-k2a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meeting place of the elders\" in Shona?",
+        "questionFr": "Comment dit-on « Lieu de réunion des anciens » en shona ?",
+        "correctAnswer": "Dare",
+        "options": [
+          "Dare",
+          "Mauya",
+          "Muenzi",
+          "Gara pasi"
+        ],
+        "explain": "\"Dare\" = where the elders sit and talk, by the hut or under a tree.",
+        "explainFr": "« Dare » = là où les anciens s'assoient et parlent, près de la case ou sous un arbre."
+      },
+      {
+        "id": "sn-k2a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Pinda\" mean?",
+        "questionFr": "Que veut dire « Pinda » ?",
+        "correctAnswer": "Come in",
+        "options": [
+          "Sit down",
+          "Come in",
+          "Elder, older person",
+          "Meeting place of the elders"
+        ],
+        "correctAnswerFr": "Entre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Entre",
+          "Ancien, aîné",
+          "Lieu de réunion des anciens"
+        ],
+        "explain": "\"Pinda\" = Come in.",
+        "explainFr": "« Pinda » = Entre."
+      },
+      {
+        "id": "sn-k2a7-q20",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba: \"Uri mwana akanaka!\" What are you?",
+        "questionFr": "Sekuru Shumba : « Uri mwana akanaka ! » Que es-tu ?",
+        "correctAnswer": "A good child",
+        "options": [
+          "A good child",
+          "A hungry child",
+          "A late child",
+          "A lost child"
+        ],
+        "correctAnswerFr": "Un bon enfant",
+        "optionsFr": [
+          "Un bon enfant",
+          "Un enfant affamé",
+          "Un enfant en retard",
+          "Un enfant perdu"
+        ],
+        "explain": "\"Mwana akanaka\" = a good child: your title for this stage!",
+        "explainFr": "« Mwana akanaka » = un bon enfant : ton titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Zvakanaka! Uri mwana akanaka!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k2b-1",
+    "stageId": "shona-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ani? Chii? Who and what",
+    "titleFr": "Ani ? Chii ? Qui et quoi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2b1-q1",
+        "type": "multiple-choice",
+        "question": "Someone knocks. Rufaro asks \"Ndiani?\" What does she want to know?",
+        "questionFr": "On frappe. Rufaro demande « Ndiani ? » Que veut-elle savoir ?",
+        "correctAnswer": "Who it is",
+        "options": [
+          "Who it is",
+          "What time it is",
+          "Where it is",
+          "How much it is"
+        ],
+        "correctAnswerFr": "Qui c'est",
+        "optionsFr": [
+          "Qui c'est",
+          "Quelle heure il est",
+          "Où c'est",
+          "Combien ça coûte"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ndiani?",
+          "reply": "Ndini!"
+        }
+      },
+      {
+        "id": "sn-k2b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ani?\" mean?",
+        "questionFr": "Que veut dire « Ani? » ?",
+        "correctAnswer": "Who?",
+        "options": [
+          "This",
+          "Who?",
+          "What?",
+          "It is true, that is right"
+        ],
+        "correctAnswerFr": "Qui ?",
+        "optionsFr": [
+          "Ceci",
+          "Qui ?",
+          "Quoi ?",
+          "C'est vrai"
+        ],
+        "explain": "\"Ani?\" = Who?",
+        "explainFr": "« Ani? » = Qui ?"
+      },
+      {
+        "id": "sn-k2b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Chii?\" mean?",
+        "questionFr": "Que veut dire « Chii? » ?",
+        "correctAnswer": "What?",
+        "options": [
+          "It is true, that is right",
+          "This",
+          "What?",
+          "What is this?"
+        ],
+        "correctAnswerFr": "Quoi ?",
+        "optionsFr": [
+          "C'est vrai",
+          "Ceci",
+          "Quoi ?",
+          "Qu'est-ce que c'est ?"
+        ],
+        "explain": "\"Chii?\" = What?",
+        "explainFr": "« Chii? » = Quoi ?"
+      },
+      {
+        "id": "sn-k2b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ichi chii?\" mean?",
+        "questionFr": "Que veut dire « Ichi chii? » ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "Who?",
+          "What?",
+          "What is this?",
+          "Who is it?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qui ?",
+          "Quoi ?",
+          "Qu'est-ce que c'est ?",
+          "Qui est-ce ?"
+        ],
+        "explain": "\"Ichi\" = this (thing).",
+        "explainFr": "« Ichi » = ceci."
+      },
+      {
+        "id": "sn-k2b1-q5",
+        "type": "multiple-choice",
+        "question": "Tinashe holds up a strange fruit: \"Ichi chii?\" What does he ask?",
+        "questionFr": "Tinashe montre un fruit étrange : « Ichi chii ? » Que demande-t-il ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is this?",
+          "Who is this?",
+          "Where is it?",
+          "Why?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Qui est-ce ?",
+          "Où est-ce ?",
+          "Pourquoi ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ichi chii?"
+        }
+      },
+      {
+        "id": "sn-k2b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndiani?\" mean?",
+        "questionFr": "Que veut dire « Ndiani? » ?",
+        "correctAnswer": "Who is it?",
+        "options": [
+          "Who is it?",
+          "What is this?",
+          "It is true, that is right",
+          "What?"
+        ],
+        "correctAnswerFr": "Qui est-ce ?",
+        "optionsFr": [
+          "Qui est-ce ?",
+          "Qu'est-ce que c'est ?",
+          "C'est vrai",
+          "Quoi ?"
+        ],
+        "explain": "\"Ndiani?\" = Who is it?",
+        "explainFr": "« Ndiani? » = Qui est-ce ?"
+      },
+      {
+        "id": "sn-k2b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ichi\" mean?",
+        "questionFr": "Que veut dire « Ichi » ?",
+        "correctAnswer": "This",
+        "options": [
+          "What is this?",
+          "This",
+          "What?",
+          "It is true, that is right"
+        ],
+        "correctAnswerFr": "Ceci",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Ceci",
+          "Quoi ?",
+          "C'est vrai"
+        ],
+        "explain": "\"Ichi\" = This.",
+        "explainFr": "« Ichi » = Ceci."
+      },
+      {
+        "id": "sn-k2b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ichokwadi\" mean?",
+        "questionFr": "Que veut dire « Ichokwadi » ?",
+        "correctAnswer": "It is true, that is right",
+        "options": [
+          "Who is it?",
+          "It is true, that is right",
+          "This",
+          "What?"
+        ],
+        "correctAnswerFr": "C'est vrai",
+        "optionsFr": [
+          "Qui est-ce ?",
+          "C'est vrai",
+          "Ceci",
+          "Quoi ?"
+        ],
+        "explain": "\"Chokwadi\" = truth.",
+        "explainFr": "« Chokwadi » = la vérité."
+      },
+      {
+        "id": "sn-k2b1-q9",
+        "type": "multiple-choice",
+        "question": "Rufaro: \"Uyu ndi Sekuru Shumba?\" You agree. What do you say?",
+        "questionFr": "Rufaro : « Uyu ndi Sekuru Shumba ? » Tu es d'accord. Que dis-tu ?",
+        "correctAnswer": "Hongu, ichokwadi",
+        "options": [
+          "Hongu, ichokwadi",
+          "Kwete",
+          "Ndine urombo",
+          "Tora"
+        ],
+        "explain": "\"Uyu\" = this (person); \"ichokwadi\" = it is true.",
+        "explainFr": "« Uyu » = celui-ci ; « ichokwadi » = c'est vrai."
+      },
+      {
+        "id": "sn-k2b1-q10",
+        "type": "type-answer",
+        "question": "Type \"What is this?\" in Shona",
+        "questionFr": "Écris « Qu'est-ce que c'est ? » en shona",
+        "correctAnswer": "Ichi chii",
+        "explain": "\"Ichi\" = this (thing).",
+        "explainFr": "« Ichi » = ceci."
+      },
+      {
+        "id": "sn-k2b1-q11",
+        "type": "type-answer",
+        "question": "Type \"Who?\" in Shona",
+        "questionFr": "Écris « Qui ? » en shona",
+        "correctAnswer": "Ani",
+        "explain": "\"Ani?\" = Who?",
+        "explainFr": "« Ani? » = Qui ?"
+      },
+      {
+        "id": "sn-k2b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who?\" in Shona?",
+        "questionFr": "Comment dit-on « Qui ? » en shona ?",
+        "correctAnswer": "Ani?",
+        "options": [
+          "Chii?",
+          "Ani?",
+          "Ichi",
+          "Ndiani?"
+        ],
+        "explain": "\"Ani?\" = Who?",
+        "explainFr": "« Ani? » = Qui ?"
+      },
+      {
+        "id": "sn-k2b1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Ndapota, ndipe kapu iyi.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Ndapota, ndipe kapu iyi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Kapu iyi\" = this cup.",
+        "explainFr": "« Kapu iyi » = cette tasse.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndapota, ndipe kapu iyi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"This\" in Shona?",
+        "questionFr": "Comment dit-on « Ceci » en shona ?",
+        "correctAnswer": "Ichi",
+        "options": [
+          "Ani?",
+          "Ichi chii?",
+          "Ichi",
+          "Ndiani?"
+        ],
+        "explain": "\"Ichi\" = This.",
+        "explainFr": "« Ichi » = Ceci."
+      },
+      {
+        "id": "sn-k2b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"What?\" in Shona?",
+        "questionFr": "Comment dit-on « Quoi ? » en shona ?",
+        "correctAnswer": "Chii?",
+        "options": [
+          "Ani?",
+          "Ichi chii?",
+          "Chii?",
+          "Ndiani?"
+        ],
+        "explain": "\"Chii?\" = What?",
+        "explainFr": "« Chii? » = Quoi ?"
+      },
+      {
+        "id": "sn-k2b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who is it?\" in Shona?",
+        "questionFr": "Comment dit-on « Qui est-ce ? » en shona ?",
+        "correctAnswer": "Ndiani?",
+        "options": [
+          "Ichi",
+          "Ichi chii?",
+          "Ndiani?",
+          "Ichokwadi"
+        ],
+        "explain": "\"Ndiani?\" = Who is it?",
+        "explainFr": "« Ndiani? » = Qui est-ce ?"
+      },
+      {
+        "id": "sn-k2b1-q17",
+        "type": "multiple-choice",
+        "question": "Which word asks \"who?\"",
+        "questionFr": "Quel mot demande « qui ? »",
+        "correctAnswer": "Ani",
+        "options": [
+          "Ani",
+          "Chii",
+          "Kupi",
+          "Mangani"
+        ]
+      },
+      {
+        "id": "sn-k2b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is this?\" in Shona?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en shona ?",
+        "correctAnswer": "Ichi chii?",
+        "options": [
+          "Ichokwadi",
+          "Ichi chii?",
+          "Chii?",
+          "Ani?"
+        ],
+        "explain": "\"Ichi\" = this (thing).",
+        "explainFr": "« Ichi » = ceci."
+      },
+      {
+        "id": "sn-k2b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is true, that is right\" in Shona?",
+        "questionFr": "Comment dit-on « C'est vrai » en shona ?",
+        "correctAnswer": "Ichokwadi",
+        "options": [
+          "Ichi chii?",
+          "Ichi",
+          "Ichokwadi",
+          "Ndiani?"
+        ],
+        "explain": "\"Chokwadi\" = truth.",
+        "explainFr": "« Chokwadi » = la vérité."
+      },
+      {
+        "id": "sn-k2b1-q20",
+        "type": "type-answer",
+        "question": "Type \"What?\" in Shona",
+        "questionFr": "Écris « Quoi ? » en shona",
+        "correctAnswer": "Chii",
+        "explain": "\"Chii?\" = What?",
+        "explainFr": "« Chii? » = Quoi ?"
+      }
+    ]
+  },
+  {
+    "id": "sn-k2b-2",
+    "stageId": "shona-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kupi? Where, near and far",
+    "titleFr": "Kupi ? Où, près et loin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2b2-q1",
+        "type": "multiple-choice",
+        "question": "Tinashe meets you on the path: \"Uri kuenda kupi?\" What does he ask?",
+        "questionFr": "Tinashe te croise sur le chemin : « Uri kuenda kupi ? » Que demande-t-il ?",
+        "correctAnswer": "Where are you going?",
+        "options": [
+          "Where are you going?",
+          "Where is the market?",
+          "Who are you?",
+          "How are you?"
+        ],
+        "correctAnswerFr": "Où vas-tu ?",
+        "optionsFr": [
+          "Où vas-tu ?",
+          "Où est le marché ?",
+          "Qui es-tu ?",
+          "Comment vas-tu ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Uri kuenda kupi?",
+          "reply": "Ndiri kuenda kumba!"
+        }
+      },
+      {
+        "id": "sn-k2b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kupi?\" mean?",
+        "questionFr": "Que veut dire « Kupi? » ?",
+        "correctAnswer": "Where?",
+        "options": [
+          "I am going home",
+          "Where?",
+          "Where is it?",
+          "Near, close by"
+        ],
+        "correctAnswerFr": "Où ?",
+        "optionsFr": [
+          "Je rentre à la maison",
+          "Où ?",
+          "Où est-ce ?",
+          "Tout près"
+        ],
+        "explain": "\"Kupi?\" = Where?",
+        "explainFr": "« Kupi? » = Où ?"
+      },
+      {
+        "id": "sn-k2b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Chiri kupi?\" mean?",
+        "questionFr": "Que veut dire « Chiri kupi? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "I am going home",
+          "Where?",
+          "Where is it?",
+          "Where are you going?"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "Je rentre à la maison",
+          "Où ?",
+          "Où est-ce ?",
+          "Où vas-tu ?"
+        ],
+        "explain": "\"Chiri kupi?\" = Where is it?",
+        "explainFr": "« Chiri kupi? » = Où est-ce ?"
+      },
+      {
+        "id": "sn-k2b2-q4",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Chikoro chiri kurudyi\" = the school is on the right. \"Ikoko\" = there.",
+        "explainFr": "« Chikoro chiri kurudyi » = l'école est à droite. « Ikoko » = là-bas.",
+        "place": {
+          "kind": "road",
+          "line": "Chikoro chiri kurudyi. Enda ikoko!"
+        }
+      },
+      {
+        "id": "sn-k2b2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Uri kuenda kupi?\" mean?",
+        "questionFr": "Que veut dire « Uri kuenda kupi? » ?",
+        "correctAnswer": "Where are you going?",
+        "options": [
+          "Where is it?",
+          "Near, close by",
+          "Far",
+          "Where are you going?"
+        ],
+        "correctAnswerFr": "Où vas-tu ?",
+        "optionsFr": [
+          "Où est-ce ?",
+          "Tout près",
+          "Loin",
+          "Où vas-tu ?"
+        ],
+        "explain": "\"Uri kuenda\" = you are going.",
+        "explainFr": "« Uri kuenda » = tu es en train d'aller."
+      },
+      {
+        "id": "sn-k2b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndiri kuenda kumba\" mean?",
+        "questionFr": "Que veut dire « Ndiri kuenda kumba » ?",
+        "correctAnswer": "I am going home",
+        "options": [
+          "Near, close by",
+          "Where?",
+          "I am going home",
+          "Where are you going?"
+        ],
+        "correctAnswerFr": "Je rentre à la maison",
+        "optionsFr": [
+          "Tout près",
+          "Où ?",
+          "Je rentre à la maison",
+          "Où vas-tu ?"
+        ],
+        "explain": "\"Ndiri kuenda kumba\" = I am going home.",
+        "explainFr": "« Ndiri kuenda kumba » = Je rentre à la maison."
+      },
+      {
+        "id": "sn-k2b2-q7",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The market: go straight on.",
+        "explainFr": "Le marché : va tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Musika? Enda wakananga!"
+        }
+      },
+      {
+        "id": "sn-k2b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pedyo\" mean?",
+        "questionFr": "Que veut dire « Pedyo » ?",
+        "correctAnswer": "Near, close by",
+        "options": [
+          "Near, close by",
+          "Where is it?",
+          "Far",
+          "Where?"
+        ],
+        "correctAnswerFr": "Tout près",
+        "optionsFr": [
+          "Tout près",
+          "Où est-ce ?",
+          "Loin",
+          "Où ?"
+        ],
+        "explain": "\"Pedyo\" = Near, close by.",
+        "explainFr": "« Pedyo » = Tout près."
+      },
+      {
+        "id": "sn-k2b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kure\" mean?",
+        "questionFr": "Que veut dire « Kure » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Near, close by",
+          "Where are you going?",
+          "Far",
+          "I am going home"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Tout près",
+          "Où vas-tu ?",
+          "Loin",
+          "Je rentre à la maison"
+        ],
+        "explain": "\"Kure\" = Far.",
+        "explainFr": "« Kure » = Loin."
+      },
+      {
+        "id": "sn-k2b2-q10",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Kumba kwako\" = your home: on the left.",
+        "explainFr": "« Kumba kwako » = ta maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Kumba kwako kuri kuruboshwe."
+        }
+      },
+      {
+        "id": "sn-k2b2-q11",
+        "type": "type-answer",
+        "question": "Type \"Where?\" in Shona",
+        "questionFr": "Écris « Où ? » en shona",
+        "correctAnswer": "Kupi",
+        "explain": "\"Kupi?\" = Where?",
+        "explainFr": "« Kupi? » = Où ?"
+      },
+      {
+        "id": "sn-k2b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Shona?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en shona ?",
+        "correctAnswer": "Chiri kupi?",
+        "options": [
+          "Uri kuenda kupi?",
+          "Chiri kupi?",
+          "Pedyo",
+          "Kure"
+        ],
+        "explain": "\"Chiri kupi?\" = Where is it?",
+        "explainFr": "« Chiri kupi? » = Où est-ce ?"
+      },
+      {
+        "id": "sn-k2b2-q13",
+        "type": "multiple-choice",
+        "question": "Is the market near? Rufaro: \"Kwete, uri kure.\" What does she mean?",
+        "questionFr": "Le marché est-il près ? Rufaro : « Kwete, uri kure. » Que veut-elle dire ?",
+        "correctAnswer": "No, it is far",
+        "options": [
+          "No, it is far",
+          "Yes, it is near",
+          "It is closed",
+          "It is new"
+        ],
+        "correctAnswerFr": "Non, c'est loin",
+        "optionsFr": [
+          "Non, c'est loin",
+          "Oui, c'est près",
+          "C'est fermé",
+          "C'est nouveau"
+        ]
+      },
+      {
+        "id": "sn-k2b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where?\" in Shona?",
+        "questionFr": "Comment dit-on « Où ? » en shona ?",
+        "correctAnswer": "Kupi?",
+        "options": [
+          "Ndiri kuenda kumba",
+          "Kure",
+          "Kupi?",
+          "Pedyo"
+        ],
+        "explain": "\"Kupi?\" = Where?",
+        "explainFr": "« Kupi? » = Où ?"
+      },
+      {
+        "id": "sn-k2b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near, close by\" in Shona?",
+        "questionFr": "Comment dit-on « Tout près » en shona ?",
+        "correctAnswer": "Pedyo",
+        "options": [
+          "Uri kuenda kupi?",
+          "Chiri kupi?",
+          "Pedyo",
+          "Ndiri kuenda kumba"
+        ],
+        "explain": "\"Pedyo\" = Near, close by.",
+        "explainFr": "« Pedyo » = Tout près."
+      },
+      {
+        "id": "sn-k2b2-q16",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Warasika\" = you are lost: go back.",
+        "explainFr": "« Warasika » = tu es perdu : fais demi-tour.",
+        "place": {
+          "kind": "road",
+          "line": "Warasika! Dzoka!"
+        }
+      },
+      {
+        "id": "sn-k2b2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where are you going?\" in Shona?",
+        "questionFr": "Comment dit-on « Où vas-tu ? » en shona ?",
+        "correctAnswer": "Uri kuenda kupi?",
+        "options": [
+          "Chiri kupi?",
+          "Uri kuenda kupi?",
+          "Pedyo",
+          "Kure"
+        ],
+        "explain": "\"Uri kuenda\" = you are going.",
+        "explainFr": "« Uri kuenda » = tu es en train d'aller."
+      },
+      {
+        "id": "sn-k2b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Shona?",
+        "questionFr": "Comment dit-on « Loin » en shona ?",
+        "correctAnswer": "Kure",
+        "options": [
+          "Pedyo",
+          "Kure",
+          "Chiri kupi?",
+          "Uri kuenda kupi?"
+        ],
+        "explain": "\"Kure\" = Far.",
+        "explainFr": "« Kure » = Loin."
+      },
+      {
+        "id": "sn-k2b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am going home\" in Shona?",
+        "questionFr": "Comment dit-on « Je rentre à la maison » en shona ?",
+        "correctAnswer": "Ndiri kuenda kumba",
+        "options": [
+          "Uri kuenda kupi?",
+          "Kure",
+          "Ndiri kuenda kumba",
+          "Pedyo"
+        ],
+        "explain": "\"Ndiri kuenda kumba\" = I am going home.",
+        "explainFr": "« Ndiri kuenda kumba » = Je rentre à la maison."
+      },
+      {
+        "id": "sn-k2b2-q20",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Shona",
+        "questionFr": "Écris « Où est-ce ? » en shona",
+        "correctAnswer": "Chiri kupi",
+        "explain": "\"Chiri kupi?\" = Where is it?",
+        "explainFr": "« Chiri kupi? » = Où est-ce ?"
+      }
+    ]
+  },
+  {
+    "id": "sn-k2b-3",
+    "stageId": "shona-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Mangani? Counting taro at Sekuru's",
+    "titleFr": "Mangani ? Compter les taros chez Sekuru",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Mangani?\" mean?",
+        "questionFr": "Que veut dire « Mangani? » ?",
+        "correctAnswer": "How many?",
+        "options": [
+          "How many?",
+          "Four",
+          "Five",
+          "Two"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Combien ?",
+          "Quatre",
+          "Cinq",
+          "Deux"
+        ],
+        "explain": "\"Mangani\" = how many (for things like madhumbe).",
+        "explainFr": "« Mangani » = combien (pour des choses comme madhumbe)."
+      },
+      {
+        "id": "sn-k2b3-q2",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba asks: \"Ndipe dhumbe rimwe.\" Give the right number.",
+        "questionFr": "Sekuru Shumba demande : « Ndipe dhumbe rimwe. » Donne le bon nombre.",
+        "correctAnswer": "1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "\"Rimwe\" = one: dhumbe rimwe = one taro. The number comes AFTER the thing and agrees with it.",
+        "explainFr": "« Rimwe » = un : dhumbe rimwe = un taro. Le nombre vient APRÈS la chose et s'accorde avec elle.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndipe dhumbe rimwe.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "sn-k2b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Rimwe\" mean?",
+        "questionFr": "Que veut dire « Rimwe » ?",
+        "correctAnswer": "One",
+        "options": [
+          "One",
+          "Five",
+          "Four",
+          "How many?"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Un",
+          "Cinq",
+          "Quatre",
+          "Combien ?"
+        ],
+        "explain": "\"Rimwe\" = one (dhumbe rimwe). Counting aloud: potsi, piri, tatu...",
+        "explainFr": "« Rimwe » = un (dhumbe rimwe). Pour compter : potsi, piri, tatu..."
+      },
+      {
+        "id": "sn-k2b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Maviri\" mean?",
+        "questionFr": "Que veut dire « Maviri » ?",
+        "correctAnswer": "Two",
+        "options": [
+          "Five",
+          "How many?",
+          "Two",
+          "Three"
+        ],
+        "correctAnswerFr": "Deux",
+        "optionsFr": [
+          "Cinq",
+          "Combien ?",
+          "Deux",
+          "Trois"
+        ],
+        "explain": "\"Maviri\" = Two.",
+        "explainFr": "« Maviri » = Deux."
+      },
+      {
+        "id": "sn-k2b3-q5",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Ndiunzire madhumbe maviri.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Ndiunzire madhumbe maviri. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Madhumbe maviri = two taro roots.",
+        "explainFr": "Madhumbe maviri = deux taros.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndiunzire madhumbe maviri.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "sn-k2b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Matatu\" mean?",
+        "questionFr": "Que veut dire « Matatu » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "One",
+          "How many?",
+          "Three",
+          "Two"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Un",
+          "Combien ?",
+          "Trois",
+          "Deux"
+        ],
+        "explain": "\"Matatu\" = Three.",
+        "explainFr": "« Matatu » = Trois."
+      },
+      {
+        "id": "sn-k2b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mana\" mean?",
+        "questionFr": "Que veut dire « Mana » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Two",
+          "Five",
+          "How many?",
+          "Four"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Deux",
+          "Cinq",
+          "Combien ?",
+          "Quatre"
+        ],
+        "explain": "\"Mana\" = Four.",
+        "explainFr": "« Mana » = Quatre."
+      },
+      {
+        "id": "sn-k2b3-q8",
+        "type": "multiple-choice",
+        "question": "Tinashe asks: \"Madhumbe matatu, ndapota.\" Give the right number.",
+        "questionFr": "Tinashe demande : « Madhumbe matatu, ndapota. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Madhumbe matatu = three taro roots.",
+        "explainFr": "Madhumbe matatu = trois taros.",
+        "act": {
+          "scene": "obi",
+          "line": "Madhumbe matatu, ndapota.",
+          "npc": "ugo",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "sn-k2b3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mashanu\" mean?",
+        "questionFr": "Que veut dire « Mashanu » ?",
+        "correctAnswer": "Five",
+        "options": [
+          "Four",
+          "Five",
+          "Three",
+          "Two"
+        ],
+        "correctAnswerFr": "Cinq",
+        "optionsFr": [
+          "Quatre",
+          "Cinq",
+          "Trois",
+          "Deux"
+        ],
+        "explain": "\"Mashanu\" = Five.",
+        "explainFr": "« Mashanu » = Cinq."
+      },
+      {
+        "id": "sn-k2b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Shona?",
+        "questionFr": "Comment dit-on « Quatre » en shona ?",
+        "correctAnswer": "Mana",
+        "options": [
+          "Mangani?",
+          "Maviri",
+          "Mana",
+          "Rimwe"
+        ],
+        "explain": "\"Mana\" = Four.",
+        "explainFr": "« Mana » = Quatre."
+      },
+      {
+        "id": "sn-k2b3-q11",
+        "type": "multiple-choice",
+        "question": "Sekuru asks \"Une madhumbe mangani?\" What does he want to know?",
+        "questionFr": "Sekuru demande « Une madhumbe mangani ? » Que veut-il savoir ?",
+        "correctAnswer": "How many taro roots you have",
+        "options": [
+          "How many taro roots you have",
+          "Where the taro is",
+          "Who cooked the taro",
+          "If the taro is good"
+        ],
+        "correctAnswerFr": "Combien de taros tu as",
+        "optionsFr": [
+          "Combien de taros tu as",
+          "Où est le taro",
+          "Qui a cuit le taro",
+          "Si le taro est bon"
+        ],
+        "explain": "\"Une\" = you have, \"mangani\" = how many.",
+        "explainFr": "« Une » = tu as, « mangani » = combien."
+      },
+      {
+        "id": "sn-k2b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Shona?",
+        "questionFr": "Comment dit-on « Deux » en shona ?",
+        "correctAnswer": "Maviri",
+        "options": [
+          "Rimwe",
+          "Mangani?",
+          "Maviri",
+          "Mana"
+        ],
+        "explain": "\"Maviri\" = Two.",
+        "explainFr": "« Maviri » = Deux."
+      },
+      {
+        "id": "sn-k2b3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"One\" in Shona?",
+        "questionFr": "Comment dit-on « Un » en shona ?",
+        "correctAnswer": "Rimwe",
+        "options": [
+          "Mana",
+          "Matatu",
+          "Rimwe",
+          "Mangani?"
+        ],
+        "explain": "\"Rimwe\" = one (dhumbe rimwe). Counting aloud: potsi, piri, tatu...",
+        "explainFr": "« Rimwe » = un (dhumbe rimwe). Pour compter : potsi, piri, tatu..."
+      },
+      {
+        "id": "sn-k2b3-q14",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba asks: \"Ndinoda madhumbe mana.\" Give the right number.",
+        "questionFr": "Sekuru Shumba demande : « Ndinoda madhumbe mana. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Ndinoda\" = I want. Madhumbe mana = four taro roots.",
+        "explainFr": "« Ndinoda » = je veux. Madhumbe mana = quatre taros.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndinoda madhumbe mana.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "sn-k2b3-q15",
+        "type": "type-answer",
+        "question": "Type \"How many?\" in Shona",
+        "questionFr": "Écris « Combien ? » en shona",
+        "correctAnswer": "Mangani",
+        "explain": "\"Mangani\" = how many (for things like madhumbe).",
+        "explainFr": "« Mangani » = combien (pour des choses comme madhumbe)."
+      },
+      {
+        "id": "sn-k2b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five\" in Shona?",
+        "questionFr": "Comment dit-on « Cinq » en shona ?",
+        "correctAnswer": "Mashanu",
+        "options": [
+          "Mangani?",
+          "Maviri",
+          "Matatu",
+          "Mashanu"
+        ],
+        "explain": "\"Mashanu\" = Five.",
+        "explainFr": "« Mashanu » = Cinq."
+      },
+      {
+        "id": "sn-k2b3-q17",
+        "type": "type-answer",
+        "question": "Type \"One\" in Shona",
+        "questionFr": "Écris « Un » en shona",
+        "correctAnswer": "Rimwe",
+        "explain": "\"Rimwe\" = one (dhumbe rimwe). Counting aloud: potsi, piri, tatu...",
+        "explainFr": "« Rimwe » = un (dhumbe rimwe). Pour compter : potsi, piri, tatu..."
+      },
+      {
+        "id": "sn-k2b3-q18",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Ndiunzire madhumbe mashanu.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Ndiunzire madhumbe mashanu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Madhumbe mashanu = five taro roots.",
+        "explainFr": "Madhumbe mashanu = cinq taros.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndiunzire madhumbe mashanu.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "sn-k2b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"How many?\" in Shona?",
+        "questionFr": "Comment dit-on « Combien ? » en shona ?",
+        "correctAnswer": "Mangani?",
+        "options": [
+          "Mana",
+          "Mashanu",
+          "Matatu",
+          "Mangani?"
+        ],
+        "explain": "\"Mangani\" = how many (for things like madhumbe).",
+        "explainFr": "« Mangani » = combien (pour des choses comme madhumbe)."
+      },
+      {
+        "id": "sn-k2b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Shona?",
+        "questionFr": "Comment dit-on « Trois » en shona ?",
+        "correctAnswer": "Matatu",
+        "options": [
+          "Rimwe",
+          "Mana",
+          "Matatu",
+          "Mashanu"
+        ],
+        "explain": "\"Matatu\" = Three.",
+        "explainFr": "« Matatu » = Trois."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2b-4",
+    "stageId": "shona-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Rini? Nei? When and why",
+    "titleFr": "Rini ? Nei ? Quand et pourquoi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2b4-q1",
+        "type": "multiple-choice",
+        "question": "Rufaro: \"Uchauya rini?\" What does she ask?",
+        "questionFr": "Rufaro : « Uchauya rini ? » Que demande-t-elle ?",
+        "correctAnswer": "When will you come?",
+        "options": [
+          "When will you come?",
+          "Why did you come?",
+          "Who came?",
+          "Where are you?"
+        ],
+        "correctAnswerFr": "Quand viendras-tu ?",
+        "optionsFr": [
+          "Quand viendras-tu ?",
+          "Pourquoi es-tu venu ?",
+          "Qui est venu ?",
+          "Où es-tu ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Uchauya rini?",
+          "reply": "Mangwana!"
+        }
+      },
+      {
+        "id": "sn-k2b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Rini?\" mean?",
+        "questionFr": "Que veut dire « Rini? » ?",
+        "correctAnswer": "When?",
+        "options": [
+          "Rain is coming",
+          "When?",
+          "Now",
+          "Why?"
+        ],
+        "correctAnswerFr": "Quand ?",
+        "optionsFr": [
+          "La pluie arrive",
+          "Quand ?",
+          "Maintenant",
+          "Pourquoi ?"
+        ],
+        "explain": "\"Rini?\" = When?",
+        "explainFr": "« Rini? » = Quand ?"
+      },
+      {
+        "id": "sn-k2b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nei?\" mean?",
+        "questionFr": "Que veut dire « Nei? » ?",
+        "correctAnswer": "Why?",
+        "options": [
+          "Rain is coming",
+          "Because",
+          "Why?",
+          "Now"
+        ],
+        "correctAnswerFr": "Pourquoi ?",
+        "optionsFr": [
+          "La pluie arrive",
+          "Parce que",
+          "Pourquoi ?",
+          "Maintenant"
+        ],
+        "explain": "\"Nei?\" = Why?",
+        "explainFr": "« Nei? » = Pourquoi ?"
+      },
+      {
+        "id": "sn-k2b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nokuti\" mean?",
+        "questionFr": "Que veut dire « Nokuti » ?",
+        "correctAnswer": "Because",
+        "options": [
+          "Rain is coming",
+          "When?",
+          "Because",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "Parce que",
+        "optionsFr": [
+          "La pluie arrive",
+          "Quand ?",
+          "Parce que",
+          "J'ai faim"
+        ],
+        "explain": "\"Nokuti\" = Because.",
+        "explainFr": "« Nokuti » = Parce que."
+      },
+      {
+        "id": "sn-k2b4-q5",
+        "type": "multiple-choice",
+        "question": "Tinashe: \"Uri kuchema nei?\" What does he ask?",
+        "questionFr": "Tinashe : « Uri kuchema nei ? » Que demande-t-il ?",
+        "correctAnswer": "Why are you crying?",
+        "options": [
+          "Why are you crying?",
+          "When are you crying?",
+          "Who is crying?",
+          "Are you eating?"
+        ],
+        "correctAnswerFr": "Pourquoi pleures-tu ?",
+        "optionsFr": [
+          "Pourquoi pleures-tu ?",
+          "Quand pleures-tu ?",
+          "Qui pleure ?",
+          "Tu manges ?"
+        ]
+      },
+      {
+        "id": "sn-k2b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mvura iri kuuya\" mean?",
+        "questionFr": "Que veut dire « Mvura iri kuuya » ?",
+        "correctAnswer": "Rain is coming",
+        "options": [
+          "Why?",
+          "Because",
+          "I am hungry",
+          "Rain is coming"
+        ],
+        "correctAnswerFr": "La pluie arrive",
+        "optionsFr": [
+          "Pourquoi ?",
+          "Parce que",
+          "J'ai faim",
+          "La pluie arrive"
+        ],
+        "explain": "\"Mvura\" = water AND rain.",
+        "explainFr": "« Mvura » = l'eau ET la pluie."
+      },
+      {
+        "id": "sn-k2b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine nzara\" mean?",
+        "questionFr": "Que veut dire « Ndine nzara » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "Why?",
+          "I am hungry",
+          "Rain is coming",
+          "Because"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Pourquoi ?",
+          "J'ai faim",
+          "La pluie arrive",
+          "Parce que"
+        ],
+        "explain": "\"Ndine nzara\" = I have hunger: I am hungry.",
+        "explainFr": "« Ndine nzara » = j'ai la faim : j'ai faim."
+      },
+      {
+        "id": "sn-k2b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Zvino\" mean?",
+        "questionFr": "Que veut dire « Zvino » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "Because",
+          "Why?",
+          "When?",
+          "Now"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Parce que",
+          "Pourquoi ?",
+          "Quand ?",
+          "Maintenant"
+        ],
+        "explain": "\"Zvino\" = Now.",
+        "explainFr": "« Zvino » = Maintenant."
+      },
+      {
+        "id": "sn-k2b4-q9",
+        "type": "multiple-choice",
+        "question": "\"Ndiri kuenda kumba nokuti ndine nzara.\" Why is he going home?",
+        "questionFr": "« Ndiri kuenda kumba nokuti ndine nzara. » Pourquoi rentre-t-il ?",
+        "correctAnswer": "He is hungry",
+        "options": [
+          "He is hungry",
+          "He is tired",
+          "It is raining",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il a faim",
+        "optionsFr": [
+          "Il a faim",
+          "Il est fatigué",
+          "Il pleut",
+          "Il est en retard"
+        ],
+        "explain": "\"Nokuti\" = because; \"ndine nzara\" = I am hungry.",
+        "explainFr": "« Nokuti » = parce que ; « ndine nzara » = j'ai faim."
+      },
+      {
+        "id": "sn-k2b4-q10",
+        "type": "type-answer",
+        "question": "Type \"Because\" in Shona",
+        "questionFr": "Écris « Parce que » en shona",
+        "correctAnswer": "Nokuti",
+        "explain": "\"Nokuti\" = Because.",
+        "explainFr": "« Nokuti » = Parce que."
+      },
+      {
+        "id": "sn-k2b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Why?\" in Shona?",
+        "questionFr": "Comment dit-on « Pourquoi ? » en shona ?",
+        "correctAnswer": "Nei?",
+        "options": [
+          "Mvura iri kuuya",
+          "Nei?",
+          "Ndine nzara",
+          "Rini?"
+        ],
+        "explain": "\"Nei?\" = Why?",
+        "explainFr": "« Nei? » = Pourquoi ?"
+      },
+      {
+        "id": "sn-k2b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"When?\" in Shona?",
+        "questionFr": "Comment dit-on « Quand ? » en shona ?",
+        "correctAnswer": "Rini?",
+        "options": [
+          "Ndine nzara",
+          "Rini?",
+          "Nokuti",
+          "Nei?"
+        ],
+        "explain": "\"Rini?\" = When?",
+        "explainFr": "« Rini? » = Quand ?"
+      },
+      {
+        "id": "sn-k2b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Mvura iri kuuya! Tora tswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Mvura iri kuuya! Tora tswanda. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Take the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Mvura iri kuuya\" = the rain is coming: take the basket in.",
+        "explainFr": "« Mvura iri kuuya » = la pluie arrive : rentre le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Mvura iri kuuya! Tora tswanda.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k2b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Now\" in Shona?",
+        "questionFr": "Comment dit-on « Maintenant » en shona ?",
+        "correctAnswer": "Zvino",
+        "options": [
+          "Rini?",
+          "Zvino",
+          "Nei?",
+          "Ndine nzara"
+        ],
+        "explain": "\"Zvino\" = Now.",
+        "explainFr": "« Zvino » = Maintenant."
+      },
+      {
+        "id": "sn-k2b4-q15",
+        "type": "type-answer",
+        "question": "Type \"Why?\" in Shona",
+        "questionFr": "Écris « Pourquoi ? » en shona",
+        "correctAnswer": "Nei",
+        "explain": "\"Nei?\" = Why?",
+        "explainFr": "« Nei? » = Pourquoi ?"
+      },
+      {
+        "id": "sn-k2b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Because\" in Shona?",
+        "questionFr": "Comment dit-on « Parce que » en shona ?",
+        "correctAnswer": "Nokuti",
+        "options": [
+          "Zvino",
+          "Mvura iri kuuya",
+          "Nokuti",
+          "Rini?"
+        ],
+        "explain": "\"Nokuti\" = Because.",
+        "explainFr": "« Nokuti » = Parce que."
+      },
+      {
+        "id": "sn-k2b4-q17",
+        "type": "multiple-choice",
+        "question": "Which word means \"because\"?",
+        "questionFr": "Quel mot veut dire « parce que » ?",
+        "correctAnswer": "Nokuti",
+        "options": [
+          "Nokuti",
+          "Kupi",
+          "Zvino",
+          "Ani"
+        ]
+      },
+      {
+        "id": "sn-k2b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai faim » en shona ?",
+        "correctAnswer": "Ndine nzara",
+        "options": [
+          "Mvura iri kuuya",
+          "Ndine nzara",
+          "Nokuti",
+          "Nei?"
+        ],
+        "explain": "\"Ndine nzara\" = I have hunger: I am hungry.",
+        "explainFr": "« Ndine nzara » = j'ai la faim : j'ai faim."
+      },
+      {
+        "id": "sn-k2b4-q19",
+        "type": "type-answer",
+        "question": "Type \"When?\" in Shona",
+        "questionFr": "Écris « Quand ? » en shona",
+        "correctAnswer": "Rini",
+        "explain": "\"Rini?\" = When?",
+        "explainFr": "« Rini? » = Quand ?"
+      },
+      {
+        "id": "sn-k2b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rain is coming\" in Shona?",
+        "questionFr": "Comment dit-on « La pluie arrive » en shona ?",
+        "correctAnswer": "Mvura iri kuuya",
+        "options": [
+          "Nei?",
+          "Mvura iri kuuya",
+          "Ndine nzara",
+          "Rini?"
+        ],
+        "explain": "\"Mvura\" = water AND rain.",
+        "explainFr": "« Mvura » = l'eau ET la pluie."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2b-5",
+    "stageId": "shona-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the questions chest",
+    "titleFr": "Révision : le coffre des questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2b5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"This\" in Shona?",
+        "questionFr": "Comment dit-on « Ceci » en shona ?",
+        "correctAnswer": "Ichi",
+        "options": [
+          "Ani?",
+          "Ichi chii?",
+          "Ichi",
+          "Ndiani?"
+        ],
+        "explain": "\"Ichi\" = This.",
+        "explainFr": "« Ichi » = Ceci."
+      },
+      {
+        "id": "sn-k2b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mangani?\" mean?",
+        "questionFr": "Que veut dire « Mangani? » ?",
+        "correctAnswer": "How many?",
+        "options": [
+          "How many?",
+          "Four",
+          "Five",
+          "Two"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Combien ?",
+          "Quatre",
+          "Cinq",
+          "Deux"
+        ],
+        "explain": "\"Mangani\" = how many (for things like madhumbe).",
+        "explainFr": "« Mangani » = combien (pour des choses comme madhumbe)."
+      },
+      {
+        "id": "sn-k2b5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Mvura iri kuuya! Tora tswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Mvura iri kuuya! Tora tswanda. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Take the yam",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Prends l'igname",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Mvura iri kuuya\" = the rain is coming: take the basket in.",
+        "explainFr": "« Mvura iri kuuya » = la pluie arrive : rentre le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Mvura iri kuuya! Tora tswanda.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k2b5-q4",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Chikoro chiri kurudyi\" = the school is on the right. \"Ikoko\" = there.",
+        "explainFr": "« Chikoro chiri kurudyi » = l'école est à droite. « Ikoko » = là-bas.",
+        "place": {
+          "kind": "road",
+          "line": "Chikoro chiri kurudyi. Enda ikoko!"
+        }
+      },
+      {
+        "id": "sn-k2b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Shona?",
+        "questionFr": "Comment dit-on « Quatre » en shona ?",
+        "correctAnswer": "Mana",
+        "options": [
+          "Mangani?",
+          "Maviri",
+          "Mana",
+          "Rimwe"
+        ],
+        "explain": "\"Mana\" = Four.",
+        "explainFr": "« Mana » = Quatre."
+      },
+      {
+        "id": "sn-k2b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine nzara\" mean?",
+        "questionFr": "Que veut dire « Ndine nzara » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "Why?",
+          "I am hungry",
+          "Rain is coming",
+          "Because"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Pourquoi ?",
+          "J'ai faim",
+          "La pluie arrive",
+          "Parce que"
+        ],
+        "explain": "\"Ndine nzara\" = I have hunger: I am hungry.",
+        "explainFr": "« Ndine nzara » = j'ai la faim : j'ai faim."
+      },
+      {
+        "id": "sn-k2b5-q7",
+        "type": "multiple-choice",
+        "question": "Tinashe: \"Uri kuchema nei?\" What does he ask?",
+        "questionFr": "Tinashe : « Uri kuchema nei ? » Que demande-t-il ?",
+        "correctAnswer": "Why are you crying?",
+        "options": [
+          "Why are you crying?",
+          "When are you crying?",
+          "Who is crying?",
+          "Are you eating?"
+        ],
+        "correctAnswerFr": "Pourquoi pleures-tu ?",
+        "optionsFr": [
+          "Pourquoi pleures-tu ?",
+          "Quand pleures-tu ?",
+          "Qui pleure ?",
+          "Tu manges ?"
+        ]
+      },
+      {
+        "id": "sn-k2b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kure\" mean?",
+        "questionFr": "Que veut dire « Kure » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Near, close by",
+          "Where are you going?",
+          "Far",
+          "I am going home"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Tout près",
+          "Où vas-tu ?",
+          "Loin",
+          "Je rentre à la maison"
+        ],
+        "explain": "\"Kure\" = Far.",
+        "explainFr": "« Kure » = Loin."
+      },
+      {
+        "id": "sn-k2b5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who?\" in Shona?",
+        "questionFr": "Comment dit-on « Qui ? » en shona ?",
+        "correctAnswer": "Ani?",
+        "options": [
+          "Chii?",
+          "Ani?",
+          "Ichi",
+          "Ndiani?"
+        ],
+        "explain": "\"Ani?\" = Who?",
+        "explainFr": "« Ani? » = Qui ?"
+      },
+      {
+        "id": "sn-k2b5-q10",
+        "type": "multiple-choice",
+        "question": "Sekuru asks \"Une madhumbe mangani?\" What does he want to know?",
+        "questionFr": "Sekuru demande « Une madhumbe mangani ? » Que veut-il savoir ?",
+        "correctAnswer": "How many taro roots you have",
+        "options": [
+          "How many taro roots you have",
+          "Where the taro is",
+          "Who cooked the taro",
+          "If the taro is good"
+        ],
+        "correctAnswerFr": "Combien de taros tu as",
+        "optionsFr": [
+          "Combien de taros tu as",
+          "Où est le taro",
+          "Qui a cuit le taro",
+          "Si le taro est bon"
+        ],
+        "explain": "\"Une\" = you have, \"mangani\" = how many.",
+        "explainFr": "« Une » = tu as, « mangani » = combien."
+      },
+      {
+        "id": "sn-k2b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Now\" in Shona?",
+        "questionFr": "Comment dit-on « Maintenant » en shona ?",
+        "correctAnswer": "Zvino",
+        "options": [
+          "Rini?",
+          "Zvino",
+          "Nei?",
+          "Ndine nzara"
+        ],
+        "explain": "\"Zvino\" = Now.",
+        "explainFr": "« Zvino » = Maintenant."
+      },
+      {
+        "id": "sn-k2b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ndiri kuenda kumba\" mean?",
+        "questionFr": "Que veut dire « Ndiri kuenda kumba » ?",
+        "correctAnswer": "I am going home",
+        "options": [
+          "Near, close by",
+          "Where?",
+          "I am going home",
+          "Where are you going?"
+        ],
+        "correctAnswerFr": "Je rentre à la maison",
+        "optionsFr": [
+          "Tout près",
+          "Où ?",
+          "Je rentre à la maison",
+          "Où vas-tu ?"
+        ],
+        "explain": "\"Ndiri kuenda kumba\" = I am going home.",
+        "explainFr": "« Ndiri kuenda kumba » = Je rentre à la maison."
+      },
+      {
+        "id": "sn-k2b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who is it?\" in Shona?",
+        "questionFr": "Comment dit-on « Qui est-ce ? » en shona ?",
+        "correctAnswer": "Ndiani?",
+        "options": [
+          "Ichi",
+          "Ichi chii?",
+          "Ndiani?",
+          "Ichokwadi"
+        ],
+        "explain": "\"Ndiani?\" = Who is it?",
+        "explainFr": "« Ndiani? » = Qui est-ce ?"
+      },
+      {
+        "id": "sn-k2b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Rini?\" mean?",
+        "questionFr": "Que veut dire « Rini? » ?",
+        "correctAnswer": "When?",
+        "options": [
+          "Rain is coming",
+          "When?",
+          "Now",
+          "Why?"
+        ],
+        "correctAnswerFr": "Quand ?",
+        "optionsFr": [
+          "La pluie arrive",
+          "Quand ?",
+          "Maintenant",
+          "Pourquoi ?"
+        ],
+        "explain": "\"Rini?\" = When?",
+        "explainFr": "« Rini? » = Quand ?"
+      },
+      {
+        "id": "sn-k2b5-q15",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba asks: \"Ndipe dhumbe rimwe.\" Give the right number.",
+        "questionFr": "Sekuru Shumba demande : « Ndipe dhumbe rimwe. » Donne le bon nombre.",
+        "correctAnswer": "1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "\"Rimwe\" = one: dhumbe rimwe = one taro. The number comes AFTER the thing and agrees with it.",
+        "explainFr": "« Rimwe » = un : dhumbe rimwe = un taro. Le nombre vient APRÈS la chose et s'accorde avec elle.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndipe dhumbe rimwe.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "sn-k2b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Shona?",
+        "questionFr": "Comment dit-on « Trois » en shona ?",
+        "correctAnswer": "Matatu",
+        "options": [
+          "Rimwe",
+          "Mana",
+          "Matatu",
+          "Mashanu"
+        ],
+        "explain": "\"Matatu\" = Three.",
+        "explainFr": "« Matatu » = Trois."
+      },
+      {
+        "id": "sn-k2b5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where?\" in Shona?",
+        "questionFr": "Comment dit-on « Où ? » en shona ?",
+        "correctAnswer": "Kupi?",
+        "options": [
+          "Ndiri kuenda kumba",
+          "Kure",
+          "Kupi?",
+          "Pedyo"
+        ],
+        "explain": "\"Kupi?\" = Where?",
+        "explainFr": "« Kupi? » = Où ?"
+      },
+      {
+        "id": "sn-k2b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Shona?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en shona ?",
+        "correctAnswer": "Chiri kupi?",
+        "options": [
+          "Uri kuenda kupi?",
+          "Chiri kupi?",
+          "Pedyo",
+          "Kure"
+        ],
+        "explain": "\"Chiri kupi?\" = Where is it?",
+        "explainFr": "« Chiri kupi? » = Où est-ce ?"
+      },
+      {
+        "id": "sn-k2b5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Ndapota, ndipe kapu iyi.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Ndapota, ndipe kapu iyi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Kapu iyi\" = this cup.",
+        "explainFr": "« Kapu iyi » = cette tasse.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndapota, ndipe kapu iyi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2b5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is true, that is right\" in Shona?",
+        "questionFr": "Comment dit-on « C'est vrai » en shona ?",
+        "correctAnswer": "Ichokwadi",
+        "options": [
+          "Ichi chii?",
+          "Ichi",
+          "Ichokwadi",
+          "Ndiani?"
+        ],
+        "explain": "\"Chokwadi\" = truth.",
+        "explainFr": "« Chokwadi » = la vérité."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2b-6",
+    "stageId": "shona-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Mibvunzo padare: questions at the dare",
+    "titleFr": "Mibvunzo padare : des questions au dare",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2b6-q1",
+        "type": "multiple-choice",
+        "question": "Tinashe: \"Uri kuenda kupi?\" You are going to the market. What do you say?",
+        "questionFr": "Tinashe : « Uri kuenda kupi ? » Tu vas au marché. Que dis-tu ?",
+        "correctAnswer": "Ndiri kuenda kumusika",
+        "options": [
+          "Ndiri kuenda kumusika",
+          "Ndiri kuenda kumba",
+          "Ndiri kuenda kuchikoro",
+          "Ndiani"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Uri kuenda kupi?"
+        }
+      },
+      {
+        "id": "sn-k2b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai faim » en shona ?",
+        "correctAnswer": "Ndine nzara",
+        "options": [
+          "Mvura iri kuuya",
+          "Ndine nzara",
+          "Nokuti",
+          "Nei?"
+        ],
+        "explain": "\"Ndine nzara\" = I have hunger: I am hungry.",
+        "explainFr": "« Ndine nzara » = j'ai la faim : j'ai faim."
+      },
+      {
+        "id": "sn-k2b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Now\" in Shona?",
+        "questionFr": "Comment dit-on « Maintenant » en shona ?",
+        "correctAnswer": "Zvino",
+        "options": [
+          "Rini?",
+          "Zvino",
+          "Nei?",
+          "Ndine nzara"
+        ],
+        "explain": "\"Zvino\" = Now.",
+        "explainFr": "« Zvino » = Maintenant."
+      },
+      {
+        "id": "sn-k2b6-q4",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight on to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Enda wakananga!"
+        }
+      },
+      {
+        "id": "sn-k2b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Shona?",
+        "questionFr": "Comment dit-on « Loin » en shona ?",
+        "correctAnswer": "Kure",
+        "options": [
+          "Pedyo",
+          "Kure",
+          "Chiri kupi?",
+          "Uri kuenda kupi?"
+        ],
+        "explain": "\"Kure\" = Far.",
+        "explainFr": "« Kure » = Loin."
+      },
+      {
+        "id": "sn-k2b6-q6",
+        "type": "multiple-choice",
+        "question": "Which word asks \"who?\"",
+        "questionFr": "Quel mot demande « qui ? »",
+        "correctAnswer": "Ani",
+        "options": [
+          "Ani",
+          "Chii",
+          "Kupi",
+          "Mangani"
+        ]
+      },
+      {
+        "id": "sn-k2b6-q7",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Ndipe madhumbe maviri.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Ndipe madhumbe maviri. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Two taro roots.",
+        "explainFr": "Deux taros.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndipe madhumbe maviri.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "sn-k2b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five\" in Shona?",
+        "questionFr": "Comment dit-on « Cinq » en shona ?",
+        "correctAnswer": "Mashanu",
+        "options": [
+          "Mangani?",
+          "Maviri",
+          "Matatu",
+          "Mashanu"
+        ],
+        "explain": "\"Mashanu\" = Five.",
+        "explainFr": "« Mashanu » = Cinq."
+      },
+      {
+        "id": "sn-k2b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am going home\" in Shona?",
+        "questionFr": "Comment dit-on « Je rentre à la maison » en shona ?",
+        "correctAnswer": "Ndiri kuenda kumba",
+        "options": [
+          "Uri kuenda kupi?",
+          "Kure",
+          "Ndiri kuenda kumba",
+          "Pedyo"
+        ],
+        "explain": "\"Ndiri kuenda kumba\" = I am going home.",
+        "explainFr": "« Ndiri kuenda kumba » = Je rentre à la maison."
+      },
+      {
+        "id": "sn-k2b6-q10",
+        "type": "multiple-choice",
+        "question": "Sekuru holds up his walking stick: \"Ichi chii?\" What is he asking?",
+        "questionFr": "Sekuru lève sa canne : « Ichi chii ? » Que demande-t-il ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is this?",
+          "Who is this?",
+          "How many?",
+          "When?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Qui est-ce ?",
+          "Combien ?",
+          "Quand ?"
+        ]
+      },
+      {
+        "id": "sn-k2b6-q11",
+        "type": "type-answer",
+        "question": "Type \"Who?\" in Shona",
+        "questionFr": "Écris « Qui ? » en shona",
+        "correctAnswer": "Ani",
+        "explain": "\"Ani?\" = Who?",
+        "explainFr": "« Ani? » = Qui ?"
+      },
+      {
+        "id": "sn-k2b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Zvino\" mean?",
+        "questionFr": "Que veut dire « Zvino » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "Because",
+          "Why?",
+          "When?",
+          "Now"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Parce que",
+          "Pourquoi ?",
+          "Quand ?",
+          "Maintenant"
+        ],
+        "explain": "\"Zvino\" = Now.",
+        "explainFr": "« Zvino » = Maintenant."
+      },
+      {
+        "id": "sn-k2b6-q13",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Left to go home (\"dzokera\" = go back to).",
+        "explainFr": "À gauche pour rentrer (« dzokera » = retourner à).",
+        "place": {
+          "kind": "road",
+          "line": "Enda kuruboshwe, dzokera kumba."
+        }
+      },
+      {
+        "id": "sn-k2b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ichi chii?\" mean?",
+        "questionFr": "Que veut dire « Ichi chii? » ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "Who?",
+          "What?",
+          "What is this?",
+          "Who is it?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qui ?",
+          "Quoi ?",
+          "Qu'est-ce que c'est ?",
+          "Qui est-ce ?"
+        ],
+        "explain": "\"Ichi\" = this (thing).",
+        "explainFr": "« Ichi » = ceci."
+      },
+      {
+        "id": "sn-k2b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"One\" in Shona?",
+        "questionFr": "Comment dit-on « Un » en shona ?",
+        "correctAnswer": "Rimwe",
+        "options": [
+          "Mana",
+          "Matatu",
+          "Rimwe",
+          "Mangani?"
+        ],
+        "explain": "\"Rimwe\" = one (dhumbe rimwe). Counting aloud: potsi, piri, tatu...",
+        "explainFr": "« Rimwe » = un (dhumbe rimwe). Pour compter : potsi, piri, tatu..."
+      },
+      {
+        "id": "sn-k2b6-q16",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba asks: \"Ndinoda madhumbe matatu.\" Give the right number.",
+        "questionFr": "Sekuru Shumba demande : « Ndinoda madhumbe matatu. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three taro roots for Sekuru.",
+        "explainFr": "Trois taros pour Sekuru.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndinoda madhumbe matatu.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "sn-k2b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Nokuti\" mean?",
+        "questionFr": "Que veut dire « Nokuti » ?",
+        "correctAnswer": "Because",
+        "options": [
+          "Rain is coming",
+          "When?",
+          "Because",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "Parce que",
+        "optionsFr": [
+          "La pluie arrive",
+          "Quand ?",
+          "Parce que",
+          "J'ai faim"
+        ],
+        "explain": "\"Nokuti\" = Because.",
+        "explainFr": "« Nokuti » = Parce que."
+      },
+      {
+        "id": "sn-k2b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Mangani?\" mean?",
+        "questionFr": "Que veut dire « Mangani? » ?",
+        "correctAnswer": "How many?",
+        "options": [
+          "How many?",
+          "Four",
+          "Five",
+          "Two"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Combien ?",
+          "Quatre",
+          "Cinq",
+          "Deux"
+        ],
+        "explain": "\"Mangani\" = how many (for things like madhumbe).",
+        "explainFr": "« Mangani » = combien (pour des choses comme madhumbe)."
+      },
+      {
+        "id": "sn-k2b6-q19",
+        "type": "multiple-choice",
+        "question": "\"Wauya nei?\" The best answer:",
+        "questionFr": "« Wauya nei ? » La meilleure réponse :",
+        "correctAnswer": "Nokuti ndinoda kukuona",
+        "options": [
+          "Nokuti ndinoda kukuona",
+          "Mangani",
+          "Ani",
+          "Ichi chii"
+        ],
+        "explain": "\"Wauya nei?\" = why did you come? \"Because I want to see you.\"",
+        "explainFr": "« Wauya nei ? » = pourquoi es-tu venu ? « Parce que je veux te voir. »"
+      },
+      {
+        "id": "sn-k2b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ichi\" mean?",
+        "questionFr": "Que veut dire « Ichi » ?",
+        "correctAnswer": "This",
+        "options": [
+          "What is this?",
+          "This",
+          "What?",
+          "It is true, that is right"
+        ],
+        "correctAnswerFr": "Ceci",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Ceci",
+          "Quoi ?",
+          "C'est vrai"
+        ],
+        "explain": "\"Ichi\" = This.",
+        "explainFr": "« Ichi » = Ceci."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2b-7",
+    "stageId": "shona-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The questions test",
+    "titleFr": "L'épreuve des questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2b7-q1",
+        "type": "multiple-choice",
+        "question": "The questions test. Sekuru points at the market path: \"Musika uri kupi?\" Where is it?",
+        "questionFr": "L'épreuve des questions. Sekuru montre le chemin du marché : « Musika uri kupi ? » Où est-il ?",
+        "correctAnswer": "Straight ahead",
+        "options": [
+          "Straight ahead",
+          "On the left",
+          "On the right",
+          "Behind you"
+        ],
+        "correctAnswerFr": "Tout droit",
+        "optionsFr": [
+          "Tout droit",
+          "À gauche",
+          "À droite",
+          "Derrière toi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Musika uri kupi?"
+        }
+      },
+      {
+        "id": "sn-k2b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ichi chii?\" mean?",
+        "questionFr": "Que veut dire « Ichi chii? » ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "Who?",
+          "What?",
+          "What is this?",
+          "Who is it?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qui ?",
+          "Quoi ?",
+          "Qu'est-ce que c'est ?",
+          "Qui est-ce ?"
+        ],
+        "explain": "\"Ichi\" = this (thing).",
+        "explainFr": "« Ichi » = ceci."
+      },
+      {
+        "id": "sn-k2b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is true, that is right\" in Shona?",
+        "questionFr": "Comment dit-on « C'est vrai » en shona ?",
+        "correctAnswer": "Ichokwadi",
+        "options": [
+          "Ichi chii?",
+          "Ichi",
+          "Ichokwadi",
+          "Ndiani?"
+        ],
+        "explain": "\"Chokwadi\" = truth.",
+        "explainFr": "« Chokwadi » = la vérité."
+      },
+      {
+        "id": "sn-k2b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Uri kuenda kupi?\" mean?",
+        "questionFr": "Que veut dire « Uri kuenda kupi? » ?",
+        "correctAnswer": "Where are you going?",
+        "options": [
+          "Where is it?",
+          "Near, close by",
+          "Far",
+          "Where are you going?"
+        ],
+        "correctAnswerFr": "Où vas-tu ?",
+        "optionsFr": [
+          "Où est-ce ?",
+          "Tout près",
+          "Loin",
+          "Où vas-tu ?"
+        ],
+        "explain": "\"Uri kuenda\" = you are going.",
+        "explainFr": "« Uri kuenda » = tu es en train d'aller."
+      },
+      {
+        "id": "sn-k2b7-m4",
+        "type": "multiple-choice",
+        "question": "\"Ndiri kuenda kumba nokuti ndine nzara.\" Why is he going home?",
+        "questionFr": "« Ndiri kuenda kumba nokuti ndine nzara. » Pourquoi rentre-t-il ?",
+        "correctAnswer": "He is hungry",
+        "options": [
+          "He is hungry",
+          "He is tired",
+          "It is raining",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il a faim",
+        "optionsFr": [
+          "Il a faim",
+          "Il est fatigué",
+          "Il pleut",
+          "Il est en retard"
+        ],
+        "explain": "\"Nokuti\" = because; \"ndine nzara\" = I am hungry.",
+        "explainFr": "« Nokuti » = parce que ; « ndine nzara » = j'ai faim."
+      },
+      {
+        "id": "sn-k2b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Nei?\" mean?",
+        "questionFr": "Que veut dire « Nei? » ?",
+        "correctAnswer": "Why?",
+        "options": [
+          "Rain is coming",
+          "Because",
+          "Why?",
+          "Now"
+        ],
+        "correctAnswerFr": "Pourquoi ?",
+        "optionsFr": [
+          "La pluie arrive",
+          "Parce que",
+          "Pourquoi ?",
+          "Maintenant"
+        ],
+        "explain": "\"Nei?\" = Why?",
+        "explainFr": "« Nei? » = Pourquoi ?"
+      },
+      {
+        "id": "sn-k2b7-m6",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba asks: \"Ndinoda madhumbe matatu.\" Give the right number.",
+        "questionFr": "Sekuru Shumba demande : « Ndinoda madhumbe matatu. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three taro roots for Sekuru.",
+        "explainFr": "Trois taros pour Sekuru.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndinoda madhumbe matatu.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "sn-k2b7-m7",
+        "type": "type-answer",
+        "question": "Type \"What is this?\" in Shona",
+        "questionFr": "Écris « Qu'est-ce que c'est ? » en shona",
+        "correctAnswer": "Ichi chii",
+        "explain": "\"Ichi\" = this (thing).",
+        "explainFr": "« Ichi » = ceci."
+      },
+      {
+        "id": "sn-k2b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine nzara\" mean?",
+        "questionFr": "Que veut dire « Ndine nzara » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "Why?",
+          "I am hungry",
+          "Rain is coming",
+          "Because"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Pourquoi ?",
+          "J'ai faim",
+          "La pluie arrive",
+          "Parce que"
+        ],
+        "explain": "\"Ndine nzara\" = I have hunger: I am hungry.",
+        "explainFr": "« Ndine nzara » = j'ai la faim : j'ai faim."
+      },
+      {
+        "id": "sn-k2b7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Pedyo\" mean?",
+        "questionFr": "Que veut dire « Pedyo » ?",
+        "correctAnswer": "Near, close by",
+        "options": [
+          "Near, close by",
+          "Where is it?",
+          "Far",
+          "Where?"
+        ],
+        "correctAnswerFr": "Tout près",
+        "optionsFr": [
+          "Tout près",
+          "Où est-ce ?",
+          "Loin",
+          "Où ?"
+        ],
+        "explain": "\"Pedyo\" = Near, close by.",
+        "explainFr": "« Pedyo » = Tout près."
+      },
+      {
+        "id": "sn-k2b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"One\" in Shona?",
+        "questionFr": "Comment dit-on « Un » en shona ?",
+        "correctAnswer": "Rimwe",
+        "options": [
+          "Mana",
+          "Matatu",
+          "Rimwe",
+          "Mangani?"
+        ],
+        "explain": "\"Rimwe\" = one (dhumbe rimwe). Counting aloud: potsi, piri, tatu...",
+        "explainFr": "« Rimwe » = un (dhumbe rimwe). Pour compter : potsi, piri, tatu..."
+      },
+      {
+        "id": "sn-k2b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Shona?",
+        "questionFr": "Comment dit-on « Quatre » en shona ?",
+        "correctAnswer": "Mana",
+        "options": [
+          "Mangani?",
+          "Maviri",
+          "Mana",
+          "Rimwe"
+        ],
+        "explain": "\"Mana\" = Four.",
+        "explainFr": "« Mana » = Quatre."
+      },
+      {
+        "id": "sn-k2b7-m12",
+        "type": "multiple-choice",
+        "question": "Which word asks \"who?\"",
+        "questionFr": "Quel mot demande « qui ? »",
+        "correctAnswer": "Ani",
+        "options": [
+          "Ani",
+          "Chii",
+          "Kupi",
+          "Mangani"
+        ]
+      },
+      {
+        "id": "sn-k2b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Mangani?\" mean?",
+        "questionFr": "Que veut dire « Mangani? » ?",
+        "correctAnswer": "How many?",
+        "options": [
+          "How many?",
+          "Four",
+          "Five",
+          "Two"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Combien ?",
+          "Quatre",
+          "Cinq",
+          "Deux"
+        ],
+        "explain": "\"Mangani\" = how many (for things like madhumbe).",
+        "explainFr": "« Mangani » = combien (pour des choses comme madhumbe)."
+      },
+      {
+        "id": "sn-k2b7-m14",
+        "type": "multiple-choice",
+        "question": "Is the market near? Rufaro: \"Kwete, uri kure.\" What does she mean?",
+        "questionFr": "Le marché est-il près ? Rufaro : « Kwete, uri kure. » Que veut-elle dire ?",
+        "correctAnswer": "No, it is far",
+        "options": [
+          "No, it is far",
+          "Yes, it is near",
+          "It is closed",
+          "It is new"
+        ],
+        "correctAnswerFr": "Non, c'est loin",
+        "optionsFr": [
+          "Non, c'est loin",
+          "Oui, c'est près",
+          "C'est fermé",
+          "C'est nouveau"
+        ]
+      },
+      {
+        "id": "sn-k2b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Mvura iri kuuya\" mean?",
+        "questionFr": "Que veut dire « Mvura iri kuuya » ?",
+        "correctAnswer": "Rain is coming",
+        "options": [
+          "Why?",
+          "Because",
+          "I am hungry",
+          "Rain is coming"
+        ],
+        "correctAnswerFr": "La pluie arrive",
+        "optionsFr": [
+          "Pourquoi ?",
+          "Parce que",
+          "J'ai faim",
+          "La pluie arrive"
+        ],
+        "explain": "\"Mvura\" = water AND rain.",
+        "explainFr": "« Mvura » = l'eau ET la pluie."
+      },
+      {
+        "id": "sn-k2b7-m16",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Ndipe madhumbe maviri.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Ndipe madhumbe maviri. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Two taro roots.",
+        "explainFr": "Deux taros.",
+        "act": {
+          "scene": "obi",
+          "line": "Ndipe madhumbe maviri.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "sn-k2b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Shona?",
+        "questionFr": "Comment dit-on « Deux » en shona ?",
+        "correctAnswer": "Maviri",
+        "options": [
+          "Rimwe",
+          "Mangani?",
+          "Maviri",
+          "Mana"
+        ],
+        "explain": "\"Maviri\" = Two.",
+        "explainFr": "« Maviri » = Deux."
+      },
+      {
+        "id": "sn-k2b7-m18",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Shona",
+        "questionFr": "Écris « Où est-ce ? » en shona",
+        "correctAnswer": "Chiri kupi",
+        "explain": "\"Chiri kupi?\" = Where is it?",
+        "explainFr": "« Chiri kupi? » = Où est-ce ?"
+      },
+      {
+        "id": "sn-k2b7-q20",
+        "type": "multiple-choice",
+        "question": "Sekuru nods: \"Unoziva kubvunza!\" What does he say?",
+        "questionFr": "Sekuru hoche la tête : « Unoziva kubvunza ! » Que dit-il ?",
+        "correctAnswer": "You know how to ask!",
+        "options": [
+          "You know how to ask!",
+          "You are lost!",
+          "Go home!",
+          "Bring the taro!"
+        ],
+        "correctAnswerFr": "Tu sais poser des questions !",
+        "optionsFr": [
+          "Tu sais poser des questions !",
+          "Tu es perdu !",
+          "Rentre !",
+          "Apporte le taro !"
+        ],
+        "explain": "\"Unoziva\" = you know, \"kubvunza\" = to ask.",
+        "explainFr": "« Unoziva » = tu sais, « kubvunza » = demander.",
+        "talk": {
+          "who": "elder",
+          "line": "Unoziva kubvunza!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k2c-1",
+    "stageId": "shona-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Tsumo: what proverbs are",
+    "titleFr": "Tsumo : ce que sont les proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2c1-q1",
+        "type": "multiple-choice",
+        "question": "Sekuru says \"Teerera tsumo iyi.\" What is he going to do?",
+        "questionFr": "Sekuru dit « Teerera tsumo iyi. » Que va-t-il faire ?",
+        "correctAnswer": "Tell a proverb",
+        "options": [
+          "Tell a proverb",
+          "Go to sleep",
+          "Cook",
+          "Leave"
+        ],
+        "correctAnswerFr": "Dire un proverbe",
+        "optionsFr": [
+          "Dire un proverbe",
+          "Aller dormir",
+          "Cuisiner",
+          "Partir"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Teerera tsumo iyi, mwana wangu."
+        }
+      },
+      {
+        "id": "sn-k2c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tsumo\" mean?",
+        "questionFr": "Que veut dire « Tsumo » ?",
+        "correctAnswer": "A proverb, saying",
+        "options": [
+          "A proverb, saying",
+          "Wisdom",
+          "Cleverness",
+          "Listen"
+        ],
+        "correctAnswerFr": "Un proverbe",
+        "optionsFr": [
+          "Un proverbe",
+          "Sagesse",
+          "Intelligence",
+          "Écoute"
+        ],
+        "explain": "\"Tsumo\" = a proverb (one or many).",
+        "explainFr": "« Tsumo » = un proverbe (un ou plusieurs)."
+      },
+      {
+        "id": "sn-k2c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Huchenjeri\" mean?",
+        "questionFr": "Que veut dire « Huchenjeri » ?",
+        "correctAnswer": "Wisdom",
+        "options": [
+          "Listen",
+          "A proverb, saying",
+          "The elders",
+          "Wisdom"
+        ],
+        "correctAnswerFr": "Sagesse",
+        "optionsFr": [
+          "Écoute",
+          "Un proverbe",
+          "Les anciens",
+          "Sagesse"
+        ],
+        "explain": "\"Huchenjeri\" = Wisdom.",
+        "explainFr": "« Huchenjeri » = Sagesse."
+      },
+      {
+        "id": "sn-k2c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ungwaru\" mean?",
+        "questionFr": "Que veut dire « Ungwaru » ?",
+        "correctAnswer": "Cleverness",
+        "options": [
+          "The elders",
+          "The ancestors",
+          "A proverb, saying",
+          "Cleverness"
+        ],
+        "correctAnswerFr": "Intelligence",
+        "optionsFr": [
+          "Les anciens",
+          "Les ancêtres",
+          "Un proverbe",
+          "Intelligence"
+        ],
+        "explain": "\"Ungwaru\" = Cleverness.",
+        "explainFr": "« Ungwaru » = Intelligence."
+      },
+      {
+        "id": "sn-k2c1-q5",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Tsumo dzinobva kumadzitateguru.\" What does he mean?",
+        "questionFr": "Sekuru : « Tsumo dzinobva kumadzitateguru. » Que veut-il dire ?",
+        "correctAnswer": "Proverbs come from the ancestors",
+        "options": [
+          "Proverbs come from the ancestors",
+          "Proverbs are for children only",
+          "Proverbs are songs",
+          "Proverbs are new"
+        ],
+        "correctAnswerFr": "Les proverbes viennent des ancêtres",
+        "optionsFr": [
+          "Les proverbes viennent des ancêtres",
+          "Les proverbes sont pour les enfants",
+          "Les proverbes sont des chansons",
+          "Les proverbes sont nouveaux"
+        ]
+      },
+      {
+        "id": "sn-k2c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Madzitateguru\" mean?",
+        "questionFr": "Que veut dire « Madzitateguru » ?",
+        "correctAnswer": "The ancestors",
+        "options": [
+          "The ancestors",
+          "Wisdom",
+          "The elders",
+          "Listen"
+        ],
+        "correctAnswerFr": "Les ancêtres",
+        "optionsFr": [
+          "Les ancêtres",
+          "Sagesse",
+          "Les anciens",
+          "Écoute"
+        ],
+        "explain": "\"Madzitateguru\" = the forefathers, the ancestors.",
+        "explainFr": "« Madzitateguru » = les aïeux, les ancêtres."
+      },
+      {
+        "id": "sn-k2c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Teerera\" mean?",
+        "questionFr": "Que veut dire « Teerera » ?",
+        "correctAnswer": "Listen",
+        "options": [
+          "Cleverness",
+          "Listen",
+          "A proverb, saying",
+          "The ancestors"
+        ],
+        "correctAnswerFr": "Écoute",
+        "optionsFr": [
+          "Intelligence",
+          "Écoute",
+          "Un proverbe",
+          "Les ancêtres"
+        ],
+        "explain": "\"Teerera\" = Listen.",
+        "explainFr": "« Teerera » = Écoute."
+      },
+      {
+        "id": "sn-k2c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Vakuru\" mean?",
+        "questionFr": "Que veut dire « Vakuru » ?",
+        "correctAnswer": "The elders",
+        "options": [
+          "A proverb, saying",
+          "Listen",
+          "Cleverness",
+          "The elders"
+        ],
+        "correctAnswerFr": "Les anciens",
+        "optionsFr": [
+          "Un proverbe",
+          "Écoute",
+          "Intelligence",
+          "Les anciens"
+        ],
+        "explain": "\"Vakuru\" = The elders.",
+        "explainFr": "« Vakuru » = Les anciens."
+      },
+      {
+        "id": "sn-k2c1-q9",
+        "type": "multiple-choice",
+        "question": "Who usually speaks in proverbs at the dare?",
+        "questionFr": "Qui parle souvent en proverbes au dare ?",
+        "correctAnswer": "The elders",
+        "options": [
+          "The elders",
+          "The babies",
+          "Nobody",
+          "Only strangers"
+        ],
+        "correctAnswerFr": "Les anciens",
+        "optionsFr": [
+          "Les anciens",
+          "Les bébés",
+          "Personne",
+          "Seulement les étrangers"
+        ],
+        "explain": "At the dare the vakuru (elders) use tsumo to give advice without pointing at anyone: listen for the meaning.",
+        "explainFr": "Au dare, les vakuru (anciens) utilisent les tsumo pour conseiller sans viser personne : écoute le sens."
+      },
+      {
+        "id": "sn-k2c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"A proverb, saying\" in Shona?",
+        "questionFr": "Comment dit-on « Un proverbe » en shona ?",
+        "correctAnswer": "Tsumo",
+        "options": [
+          "Madzitateguru",
+          "Ungwaru",
+          "Tsumo",
+          "Vakuru"
+        ],
+        "explain": "\"Tsumo\" = a proverb (one or many).",
+        "explainFr": "« Tsumo » = un proverbe (un ou plusieurs)."
+      },
+      {
+        "id": "sn-k2c1-q11",
+        "type": "type-answer",
+        "question": "Type \"A proverb, saying\" in Shona",
+        "questionFr": "Écris « Un proverbe » en shona",
+        "correctAnswer": "Tsumo",
+        "explain": "\"Tsumo\" = a proverb (one or many).",
+        "explainFr": "« Tsumo » = un proverbe (un ou plusieurs)."
+      },
+      {
+        "id": "sn-k2c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"The elders\" in Shona?",
+        "questionFr": "Comment dit-on « Les anciens » en shona ?",
+        "correctAnswer": "Vakuru",
+        "options": [
+          "Vakuru",
+          "Tsumo",
+          "Teerera",
+          "Ungwaru"
+        ],
+        "explain": "\"Vakuru\" = The elders.",
+        "explainFr": "« Vakuru » = Les anciens."
+      },
+      {
+        "id": "sn-k2c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Gara pasi, teerera tsumo.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Gara pasi, teerera tsumo. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Gara pasi, teerera\" = sit and listen.",
+        "explainFr": "« Gara pasi, teerera » = assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Gara pasi, teerera tsumo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"The ancestors\" in Shona?",
+        "questionFr": "Comment dit-on « Les ancêtres » en shona ?",
+        "correctAnswer": "Madzitateguru",
+        "options": [
+          "Tsumo",
+          "Teerera",
+          "Huchenjeri",
+          "Madzitateguru"
+        ],
+        "explain": "\"Madzitateguru\" = the forefathers, the ancestors.",
+        "explainFr": "« Madzitateguru » = les aïeux, les ancêtres."
+      },
+      {
+        "id": "sn-k2c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cleverness\" in Shona?",
+        "questionFr": "Comment dit-on « Intelligence » en shona ?",
+        "correctAnswer": "Ungwaru",
+        "options": [
+          "Vakuru",
+          "Teerera",
+          "Ungwaru",
+          "Madzitateguru"
+        ],
+        "explain": "\"Ungwaru\" = Cleverness.",
+        "explainFr": "« Ungwaru » = Intelligence."
+      },
+      {
+        "id": "sn-k2c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom\" in Shona?",
+        "questionFr": "Comment dit-on « Sagesse » en shona ?",
+        "correctAnswer": "Huchenjeri",
+        "options": [
+          "Huchenjeri",
+          "Tsumo",
+          "Vakuru",
+          "Madzitateguru"
+        ],
+        "explain": "\"Huchenjeri\" = Wisdom.",
+        "explainFr": "« Huchenjeri » = Sagesse."
+      },
+      {
+        "id": "sn-k2c1-q17",
+        "type": "multiple-choice",
+        "question": "Which word means \"wisdom\"?",
+        "questionFr": "Quel mot veut dire « sagesse » ?",
+        "correctAnswer": "Huchenjeri",
+        "options": [
+          "Huchenjeri",
+          "Mvura",
+          "Ngoma",
+          "Dare"
+        ]
+      },
+      {
+        "id": "sn-k2c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Wisdom\" in Shona",
+        "questionFr": "Écris « Sagesse » en shona",
+        "correctAnswer": "Huchenjeri",
+        "explain": "\"Huchenjeri\" = Wisdom.",
+        "explainFr": "« Huchenjeri » = Sagesse."
+      },
+      {
+        "id": "sn-k2c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen\" in Shona?",
+        "questionFr": "Comment dit-on « Écoute » en shona ?",
+        "correctAnswer": "Teerera",
+        "options": [
+          "Huchenjeri",
+          "Madzitateguru",
+          "Vakuru",
+          "Teerera"
+        ],
+        "explain": "\"Teerera\" = Listen.",
+        "explainFr": "« Teerera » = Écoute."
+      },
+      {
+        "id": "sn-k2c1-q20",
+        "type": "type-answer",
+        "question": "Type \"Cleverness\" in Shona",
+        "questionFr": "Écris « Intelligence » en shona",
+        "correctAnswer": "Ungwaru",
+        "explain": "\"Ungwaru\" = Cleverness.",
+        "explainFr": "« Ungwaru » = Intelligence."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2c-2",
+    "stageId": "shona-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Chara chimwe: together we are strong",
+    "titleFr": "Chara chimwe : ensemble nous sommes forts",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2c2-q1",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Chara chimwe hachitswanyi inda.\" What does it say?",
+        "questionFr": "Sekuru : « Chara chimwe hachitswanyi inda. » Que dit-il ?",
+        "correctAnswer": "One thumb cannot crush a louse",
+        "options": [
+          "One thumb cannot crush a louse",
+          "Wash your hands",
+          "Lice are small",
+          "Cut your nails"
+        ],
+        "correctAnswerFr": "Un seul pouce ne peut pas écraser un pou",
+        "optionsFr": [
+          "Un seul pouce ne peut pas écraser un pou",
+          "Lave-toi les mains",
+          "Les poux sont petits",
+          "Coupe tes ongles"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Chara chimwe hachitswanyi inda."
+        }
+      },
+      {
+        "id": "sn-k2c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Chara\" mean?",
+        "questionFr": "Que veut dire « Chara » ?",
+        "correctAnswer": "Thumb",
+        "options": [
+          "Strength",
+          "Thumb",
+          "Together",
+          "It does not crush"
+        ],
+        "correctAnswerFr": "Pouce",
+        "optionsFr": [
+          "Force",
+          "Pouce",
+          "Ensemble",
+          "Il n'écrase pas"
+        ],
+        "explain": "\"Chara\" = Thumb.",
+        "explainFr": "« Chara » = Pouce."
+      },
+      {
+        "id": "sn-k2c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Inda\" mean?",
+        "questionFr": "Que veut dire « Inda » ?",
+        "correctAnswer": "Louse",
+        "options": [
+          "Louse",
+          "Strength",
+          "Together",
+          "Thumb"
+        ],
+        "correctAnswerFr": "Pou",
+        "optionsFr": [
+          "Pou",
+          "Force",
+          "Ensemble",
+          "Pouce"
+        ],
+        "explain": "\"Inda\" = Louse.",
+        "explainFr": "« Inda » = Pou."
+      },
+      {
+        "id": "sn-k2c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Hachitswanyi\" mean?",
+        "questionFr": "Que veut dire « Hachitswanyi » ?",
+        "correctAnswer": "It does not crush",
+        "options": [
+          "It does not crush",
+          "Strength",
+          "Louse",
+          "Together"
+        ],
+        "correctAnswerFr": "Il n'écrase pas",
+        "optionsFr": [
+          "Il n'écrase pas",
+          "Force",
+          "Pou",
+          "Ensemble"
+        ],
+        "explain": "\"Hachitswanyi\" = It does not crush.",
+        "explainFr": "« Hachitswanyi » = Il n'écrase pas."
+      },
+      {
+        "id": "sn-k2c2-q5",
+        "type": "multiple-choice",
+        "question": "What does the proverb teach?",
+        "questionFr": "Que nous apprend ce proverbe ?",
+        "correctAnswer": "Together we are strong",
+        "options": [
+          "Together we are strong",
+          "Stay alone",
+          "Thumbs are strong",
+          "Never help others"
+        ],
+        "correctAnswerFr": "Ensemble nous sommes forts",
+        "optionsFr": [
+          "Ensemble nous sommes forts",
+          "Reste seul",
+          "Les pouces sont forts",
+          "N'aide jamais les autres"
+        ],
+        "explain": "You need two thumbs to crush a louse: one person alone cannot do everything. \"Pamwe chete\" = together.",
+        "explainFr": "Il faut deux pouces pour écraser un pou : seul, on ne peut pas tout faire. « Pamwe chete » = ensemble."
+      },
+      {
+        "id": "sn-k2c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Chara chimwe hachitswanyi inda\" mean?",
+        "questionFr": "Que veut dire « Chara chimwe hachitswanyi inda » ?",
+        "correctAnswer": "One thumb cannot crush a louse",
+        "options": [
+          "Strength",
+          "One thumb cannot crush a louse",
+          "Thumb",
+          "It does not crush"
+        ],
+        "correctAnswerFr": "Un seul pouce ne peut pas écraser un pou",
+        "optionsFr": [
+          "Force",
+          "Un seul pouce ne peut pas écraser un pou",
+          "Pouce",
+          "Il n'écrase pas"
+        ],
+        "explain": "\"Chara chimwe hachitswanyi inda\" = One thumb cannot crush a louse.",
+        "explainFr": "« Chara chimwe hachitswanyi inda » = Un seul pouce ne peut pas écraser un pou."
+      },
+      {
+        "id": "sn-k2c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pamwe chete\" mean?",
+        "questionFr": "Que veut dire « Pamwe chete » ?",
+        "correctAnswer": "Together",
+        "options": [
+          "Together",
+          "Thumb",
+          "It does not crush",
+          "One thumb cannot crush a louse"
+        ],
+        "correctAnswerFr": "Ensemble",
+        "optionsFr": [
+          "Ensemble",
+          "Pouce",
+          "Il n'écrase pas",
+          "Un seul pouce ne peut pas écraser un pou"
+        ],
+        "explain": "\"Pamwe chete\" = Together.",
+        "explainFr": "« Pamwe chete » = Ensemble."
+      },
+      {
+        "id": "sn-k2c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Simba\" mean?",
+        "questionFr": "Que veut dire « Simba » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Thumb",
+          "Louse",
+          "It does not crush"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Pouce",
+          "Pou",
+          "Il n'écrase pas"
+        ],
+        "explain": "\"Simba\" = Strength.",
+        "explainFr": "« Simba » = Force."
+      },
+      {
+        "id": "sn-k2c2-q9",
+        "type": "multiple-choice",
+        "question": "The whole village helps to fix Sekuru's roof. Which proverb fits?",
+        "questionFr": "Tout le village aide à réparer le toit de Sekuru. Quel proverbe convient ?",
+        "correctAnswer": "Chara chimwe hachitswanyi inda",
+        "options": [
+          "Chara chimwe hachitswanyi inda",
+          "Mvura iri kuuya",
+          "Ndine nzara",
+          "Hazvina basa"
+        ]
+      },
+      {
+        "id": "sn-k2c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Shona?",
+        "questionFr": "Comment dit-on « Force » en shona ?",
+        "correctAnswer": "Simba",
+        "options": [
+          "Simba",
+          "Chara",
+          "Hachitswanyi",
+          "Inda"
+        ],
+        "explain": "\"Simba\" = Strength.",
+        "explainFr": "« Simba » = Force."
+      },
+      {
+        "id": "sn-k2c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It does not crush\" in Shona?",
+        "questionFr": "Comment dit-on « Il n'écrase pas » en shona ?",
+        "correctAnswer": "Hachitswanyi",
+        "options": [
+          "Simba",
+          "Pamwe chete",
+          "Chara chimwe hachitswanyi inda",
+          "Hachitswanyi"
+        ],
+        "explain": "\"Hachitswanyi\" = It does not crush.",
+        "explainFr": "« Hachitswanyi » = Il n'écrase pas."
+      },
+      {
+        "id": "sn-k2c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thumb\" in Shona?",
+        "questionFr": "Comment dit-on « Pouce » en shona ?",
+        "correctAnswer": "Chara",
+        "options": [
+          "Simba",
+          "Inda",
+          "Chara",
+          "Chara chimwe hachitswanyi inda"
+        ],
+        "explain": "\"Chara\" = Thumb.",
+        "explainFr": "« Chara » = Pouce."
+      },
+      {
+        "id": "sn-k2c2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Huya, tishande pamwe chete.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Huya, tishande pamwe chete. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Tishande pamwe chete\" = let us work together.",
+        "explainFr": "« Tishande pamwe chete » = travaillons ensemble.",
+        "act": {
+          "scene": "obi",
+          "line": "Huya, tishande pamwe chete.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k2c2-q14",
+        "type": "type-answer",
+        "question": "Type \"Louse\" in Shona",
+        "questionFr": "Écris « Pou » en shona",
+        "correctAnswer": "Inda",
+        "explain": "\"Inda\" = Louse.",
+        "explainFr": "« Inda » = Pou."
+      },
+      {
+        "id": "sn-k2c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Together\" in Shona?",
+        "questionFr": "Comment dit-on « Ensemble » en shona ?",
+        "correctAnswer": "Pamwe chete",
+        "options": [
+          "Hachitswanyi",
+          "Pamwe chete",
+          "Chara",
+          "Inda"
+        ],
+        "explain": "\"Pamwe chete\" = Together.",
+        "explainFr": "« Pamwe chete » = Ensemble."
+      },
+      {
+        "id": "sn-k2c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"One thumb cannot crush a louse\" in Shona?",
+        "questionFr": "Comment dit-on « Un seul pouce ne peut pas écraser un pou » en shona ?",
+        "correctAnswer": "Chara chimwe hachitswanyi inda",
+        "options": [
+          "Pamwe chete",
+          "Inda",
+          "Hachitswanyi",
+          "Chara chimwe hachitswanyi inda"
+        ],
+        "explain": "\"Chara chimwe hachitswanyi inda\" = One thumb cannot crush a louse.",
+        "explainFr": "« Chara chimwe hachitswanyi inda » = Un seul pouce ne peut pas écraser un pou."
+      },
+      {
+        "id": "sn-k2c2-q17",
+        "type": "multiple-choice",
+        "question": "Which words mean \"together\"?",
+        "questionFr": "Quels mots veulent dire « ensemble » ?",
+        "correctAnswer": "Pamwe chete",
+        "options": [
+          "Pamwe chete",
+          "Chara",
+          "Inda",
+          "Kure"
+        ]
+      },
+      {
+        "id": "sn-k2c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Louse\" in Shona?",
+        "questionFr": "Comment dit-on « Pou » en shona ?",
+        "correctAnswer": "Inda",
+        "options": [
+          "Inda",
+          "Chara chimwe hachitswanyi inda",
+          "Hachitswanyi",
+          "Simba"
+        ],
+        "explain": "\"Inda\" = Louse.",
+        "explainFr": "« Inda » = Pou."
+      },
+      {
+        "id": "sn-k2c2-q19",
+        "type": "type-answer",
+        "question": "Type \"It does not crush\" in Shona",
+        "questionFr": "Écris « Il n'écrase pas » en shona",
+        "correctAnswer": "Hachitswanyi",
+        "explain": "\"Hachitswanyi\" = It does not crush.",
+        "explainFr": "« Hachitswanyi » = Il n'écrase pas."
+      },
+      {
+        "id": "sn-k2c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Thumb\" in Shona",
+        "questionFr": "Écris « Pouce » en shona",
+        "correctAnswer": "Chara",
+        "explain": "\"Chara\" = Thumb.",
+        "explainFr": "« Chara » = Pouce."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2c-3",
+    "stageId": "shona-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Mubvunzi haarasiki: ask the way",
+    "titleFr": "Mubvunzi haarasiki : demande le chemin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2c3-q1",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Mubvunzi haarasiki.\" What does it say?",
+        "questionFr": "Sekuru : « Mubvunzi haarasiki. » Que dit-il ?",
+        "correctAnswer": "Whoever asks does not get lost",
+        "options": [
+          "Whoever asks does not get lost",
+          "Roads are long",
+          "Never ask anything",
+          "Stay at home"
+        ],
+        "correctAnswerFr": "Qui demande ne se perd pas",
+        "optionsFr": [
+          "Qui demande ne se perd pas",
+          "Les routes sont longues",
+          "Ne demande jamais rien",
+          "Reste à la maison"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mubvunzi haarasiki."
+        }
+      },
+      {
+        "id": "sn-k2c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nzira\" mean?",
+        "questionFr": "Que veut dire « Nzira » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Road, way",
+          "Person",
+          "One who asks",
+          "Whoever asks does not get lost"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Route, chemin",
+          "Personne",
+          "Celui qui demande",
+          "Qui demande ne se perd pas"
+        ],
+        "explain": "\"Nzira\" = Road, way.",
+        "explainFr": "« Nzira » = Route, chemin."
+      },
+      {
+        "id": "sn-k2c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kubvunza\" mean?",
+        "questionFr": "Que veut dire « Kubvunza » ?",
+        "correctAnswer": "To ask",
+        "options": [
+          "One who asks",
+          "Person",
+          "To ask",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Demander",
+        "optionsFr": [
+          "Celui qui demande",
+          "Personne",
+          "Demander",
+          "Route, chemin"
+        ],
+        "explain": "\"Kubvunza\" = To ask.",
+        "explainFr": "« Kubvunza » = Demander."
+      },
+      {
+        "id": "sn-k2c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mubvunzi\" mean?",
+        "questionFr": "Que veut dire « Mubvunzi » ?",
+        "correctAnswer": "One who asks",
+        "options": [
+          "One who asks",
+          "To ask",
+          "Whoever asks does not get lost",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Celui qui demande",
+        "optionsFr": [
+          "Celui qui demande",
+          "Demander",
+          "Qui demande ne se perd pas",
+          "Route, chemin"
+        ],
+        "explain": "\"Mubvunzi\" = One who asks.",
+        "explainFr": "« Mubvunzi » = Celui qui demande."
+      },
+      {
+        "id": "sn-k2c3-q5",
+        "type": "multiple-choice",
+        "question": "What does the proverb teach?",
+        "questionFr": "Que nous apprend ce proverbe ?",
+        "correctAnswer": "Asking questions is wise",
+        "options": [
+          "Asking questions is wise",
+          "Questions are rude",
+          "Walk fast",
+          "Only elders can ask"
+        ],
+        "correctAnswerFr": "Poser des questions est sage",
+        "optionsFr": [
+          "Poser des questions est sage",
+          "Les questions sont impolies",
+          "Marche vite",
+          "Seuls les anciens peuvent demander"
+        ]
+      },
+      {
+        "id": "sn-k2c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Haarasiki\" mean?",
+        "questionFr": "Que veut dire « Haarasiki » ?",
+        "correctAnswer": "Does not get lost",
+        "options": [
+          "Does not get lost",
+          "Whoever asks does not get lost",
+          "Road, way",
+          "One who asks"
+        ],
+        "correctAnswerFr": "Ne se perd pas",
+        "optionsFr": [
+          "Ne se perd pas",
+          "Qui demande ne se perd pas",
+          "Route, chemin",
+          "Celui qui demande"
+        ],
+        "explain": "\"Haarasiki\" = Does not get lost.",
+        "explainFr": "« Haarasiki » = Ne se perd pas."
+      },
+      {
+        "id": "sn-k2c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Munhu\" mean?",
+        "questionFr": "Que veut dire « Munhu » ?",
+        "correctAnswer": "Person",
+        "options": [
+          "One who asks",
+          "Whoever asks does not get lost",
+          "To ask",
+          "Person"
+        ],
+        "correctAnswerFr": "Personne",
+        "optionsFr": [
+          "Celui qui demande",
+          "Qui demande ne se perd pas",
+          "Demander",
+          "Personne"
+        ],
+        "explain": "\"Munhu\" = Person.",
+        "explainFr": "« Munhu » = Personne."
+      },
+      {
+        "id": "sn-k2c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mubvunzi haarasiki\" mean?",
+        "questionFr": "Que veut dire « Mubvunzi haarasiki » ?",
+        "correctAnswer": "Whoever asks does not get lost",
+        "options": [
+          "To ask",
+          "One who asks",
+          "Whoever asks does not get lost",
+          "Person"
+        ],
+        "correctAnswerFr": "Qui demande ne se perd pas",
+        "optionsFr": [
+          "Demander",
+          "Celui qui demande",
+          "Qui demande ne se perd pas",
+          "Personne"
+        ],
+        "explain": "\"Mubvunzi haarasiki\" = Whoever asks does not get lost.",
+        "explainFr": "« Mubvunzi haarasiki » = Qui demande ne se perd pas."
+      },
+      {
+        "id": "sn-k2c3-q9",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Wabvunza nzira\" = you asked the way: good! Go straight.",
+        "explainFr": "« Wabvunza nzira » = tu as demandé le chemin : bien ! Va tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Wabvunza nzira? Zvakanaka! Enda wakananga."
+        }
+      },
+      {
+        "id": "sn-k2c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Person\" in Shona?",
+        "questionFr": "Comment dit-on « Personne » en shona ?",
+        "correctAnswer": "Munhu",
+        "options": [
+          "Mubvunzi",
+          "Nzira",
+          "Munhu",
+          "Haarasiki"
+        ],
+        "explain": "\"Munhu\" = Person.",
+        "explainFr": "« Munhu » = Personne."
+      },
+      {
+        "id": "sn-k2c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To ask\" in Shona?",
+        "questionFr": "Comment dit-on « Demander » en shona ?",
+        "correctAnswer": "Kubvunza",
+        "options": [
+          "Kubvunza",
+          "Mubvunzi",
+          "Nzira",
+          "Munhu"
+        ],
+        "explain": "\"Kubvunza\" = To ask.",
+        "explainFr": "« Kubvunza » = Demander."
+      },
+      {
+        "id": "sn-k2c3-q12",
+        "type": "type-answer",
+        "question": "Type \"One who asks\" in Shona",
+        "questionFr": "Écris « Celui qui demande » en shona",
+        "correctAnswer": "Mubvunzi",
+        "explain": "\"Mubvunzi\" = One who asks.",
+        "explainFr": "« Mubvunzi » = Celui qui demande."
+      },
+      {
+        "id": "sn-k2c3-q13",
+        "type": "multiple-choice",
+        "question": "You don't understand the teacher. Which proverb tells you to ask?",
+        "questionFr": "Tu ne comprends pas le maître. Quel proverbe te dit de demander ?",
+        "correctAnswer": "Mubvunzi haarasiki",
+        "options": [
+          "Mubvunzi haarasiki",
+          "Chara chimwe hachitswanyi inda",
+          "Mvura iri kuuya",
+          "Hazvina basa"
+        ]
+      },
+      {
+        "id": "sn-k2c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Road, way\" in Shona",
+        "questionFr": "Écris « Route, chemin » en shona",
+        "correctAnswer": "Nzira",
+        "explain": "\"Nzira\" = Road, way.",
+        "explainFr": "« Nzira » = Route, chemin."
+      },
+      {
+        "id": "sn-k2c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Does not get lost\" in Shona?",
+        "questionFr": "Comment dit-on « Ne se perd pas » en shona ?",
+        "correctAnswer": "Haarasiki",
+        "options": [
+          "Kubvunza",
+          "Haarasiki",
+          "Munhu",
+          "Mubvunzi"
+        ],
+        "explain": "\"Haarasiki\" = Does not get lost.",
+        "explainFr": "« Haarasiki » = Ne se perd pas."
+      },
+      {
+        "id": "sn-k2c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whoever asks does not get lost\" in Shona?",
+        "questionFr": "Comment dit-on « Qui demande ne se perd pas » en shona ?",
+        "correctAnswer": "Mubvunzi haarasiki",
+        "options": [
+          "Haarasiki",
+          "Mubvunzi haarasiki",
+          "Munhu",
+          "Nzira"
+        ],
+        "explain": "\"Mubvunzi haarasiki\" = Whoever asks does not get lost.",
+        "explainFr": "« Mubvunzi haarasiki » = Qui demande ne se perd pas."
+      },
+      {
+        "id": "sn-k2c3-q17",
+        "type": "multiple-choice",
+        "question": "Which word means \"road, way\"?",
+        "questionFr": "Quel mot veut dire « route, chemin » ?",
+        "correctAnswer": "Nzira",
+        "options": [
+          "Nzira",
+          "Chara",
+          "Inda",
+          "Dare"
+        ]
+      },
+      {
+        "id": "sn-k2c3-q18",
+        "type": "type-answer",
+        "question": "Type \"To ask\" in Shona",
+        "questionFr": "Écris « Demander » en shona",
+        "correctAnswer": "Kubvunza",
+        "explain": "\"Kubvunza\" = To ask.",
+        "explainFr": "« Kubvunza » = Demander."
+      },
+      {
+        "id": "sn-k2c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Shona?",
+        "questionFr": "Comment dit-on « Route, chemin » en shona ?",
+        "correctAnswer": "Nzira",
+        "options": [
+          "Kubvunza",
+          "Nzira",
+          "Mubvunzi haarasiki",
+          "Mubvunzi"
+        ],
+        "explain": "\"Nzira\" = Road, way.",
+        "explainFr": "« Nzira » = Route, chemin."
+      },
+      {
+        "id": "sn-k2c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"One who asks\" in Shona?",
+        "questionFr": "Comment dit-on « Celui qui demande » en shona ?",
+        "correctAnswer": "Mubvunzi",
+        "options": [
+          "Mubvunzi haarasiki",
+          "Kubvunza",
+          "Haarasiki",
+          "Mubvunzi"
+        ],
+        "explain": "\"Mubvunzi\" = One who asks.",
+        "explainFr": "« Mubvunzi » = Celui qui demande."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2c-4",
+    "stageId": "shona-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kugara hunzwana: living together, and the truth",
+    "titleFr": "Kugara hunzwana : vivre ensemble, et la vérité",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2c4-q1",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Kugara hunzwana.\" What does it mean?",
+        "questionFr": "Sekuru : « Kugara hunzwana. » Que veut-il dire ?",
+        "correctAnswer": "To live together, people must understand each other",
+        "options": [
+          "To live together, people must understand each other",
+          "Stay alone",
+          "Always sit down",
+          "Never talk"
+        ],
+        "correctAnswerFr": "Pour vivre ensemble, il faut se comprendre",
+        "optionsFr": [
+          "Pour vivre ensemble, il faut se comprendre",
+          "Reste seul",
+          "Assieds-toi toujours",
+          "Ne parle jamais"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Kugara hunzwana."
+        }
+      },
+      {
+        "id": "sn-k2c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kugara\" mean?",
+        "questionFr": "Que veut dire « Kugara » ?",
+        "correctAnswer": "To live, to stay",
+        "options": [
+          "Horns",
+          "Living together means understanding each other",
+          "To live, to stay",
+          "Cannot be wrapped up"
+        ],
+        "correctAnswerFr": "Vivre, rester",
+        "optionsFr": [
+          "Cornes",
+          "Vivre ensemble, c'est se comprendre",
+          "Vivre, rester",
+          "Ne peut pas être emballé"
+        ],
+        "explain": "\"Kugara\" = To live, to stay.",
+        "explainFr": "« Kugara » = Vivre, rester."
+      },
+      {
+        "id": "sn-k2c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Hunzwana\" mean?",
+        "questionFr": "Que veut dire « Hunzwana » ?",
+        "correctAnswer": "Understanding each other",
+        "options": [
+          "Understanding each other",
+          "Horns",
+          "What has horns cannot be wrapped up",
+          "Cannot be wrapped up"
+        ],
+        "correctAnswerFr": "Se comprendre",
+        "optionsFr": [
+          "Se comprendre",
+          "Cornes",
+          "Ce qui a des cornes ne peut pas être emballé",
+          "Ne peut pas être emballé"
+        ],
+        "explain": "\"Hunzwana\" = Understanding each other.",
+        "explainFr": "« Hunzwana » = Se comprendre."
+      },
+      {
+        "id": "sn-k2c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kugara hunzwana\" mean?",
+        "questionFr": "Que veut dire « Kugara hunzwana » ?",
+        "correctAnswer": "Living together means understanding each other",
+        "options": [
+          "Living together means understanding each other",
+          "Understanding each other",
+          "What has horns cannot be wrapped up",
+          "Cannot be wrapped up"
+        ],
+        "correctAnswerFr": "Vivre ensemble, c'est se comprendre",
+        "optionsFr": [
+          "Vivre ensemble, c'est se comprendre",
+          "Se comprendre",
+          "Ce qui a des cornes ne peut pas être emballé",
+          "Ne peut pas être emballé"
+        ],
+        "explain": "\"Kugara hunzwana\" = Living together means understanding each other.",
+        "explainFr": "« Kugara hunzwana » = Vivre ensemble, c'est se comprendre."
+      },
+      {
+        "id": "sn-k2c4-q5",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Rina manyanga hariputirwe.\" What does it say?",
+        "questionFr": "Sekuru : « Rina manyanga hariputirwe. » Que dit-il ?",
+        "correctAnswer": "The truth always comes out",
+        "options": [
+          "The truth always comes out",
+          "Cows have horns",
+          "Wrap your gifts",
+          "Hide everything"
+        ],
+        "correctAnswerFr": "La vérité finit toujours par sortir",
+        "optionsFr": [
+          "La vérité finit toujours par sortir",
+          "Les vaches ont des cornes",
+          "Emballe tes cadeaux",
+          "Cache tout"
+        ],
+        "explain": "An animal with horns cannot be hidden in a cloth: a secret or a lie shows in the end.",
+        "explainFr": "Un animal à cornes ne se cache pas dans un tissu : un secret ou un mensonge finit par se voir."
+      },
+      {
+        "id": "sn-k2c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Manyanga\" mean?",
+        "questionFr": "Que veut dire « Manyanga » ?",
+        "correctAnswer": "Horns",
+        "options": [
+          "What has horns cannot be wrapped up",
+          "Understanding each other",
+          "Horns",
+          "Living together means understanding each other"
+        ],
+        "correctAnswerFr": "Cornes",
+        "optionsFr": [
+          "Ce qui a des cornes ne peut pas être emballé",
+          "Se comprendre",
+          "Cornes",
+          "Vivre ensemble, c'est se comprendre"
+        ],
+        "explain": "\"Manyanga\" = Horns.",
+        "explainFr": "« Manyanga » = Cornes."
+      },
+      {
+        "id": "sn-k2c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Hariputirwe\" mean?",
+        "questionFr": "Que veut dire « Hariputirwe » ?",
+        "correctAnswer": "Cannot be wrapped up",
+        "options": [
+          "Living together means understanding each other",
+          "Understanding each other",
+          "Horns",
+          "Cannot be wrapped up"
+        ],
+        "correctAnswerFr": "Ne peut pas être emballé",
+        "optionsFr": [
+          "Vivre ensemble, c'est se comprendre",
+          "Se comprendre",
+          "Cornes",
+          "Ne peut pas être emballé"
+        ],
+        "explain": "\"Hariputirwe\" = Cannot be wrapped up.",
+        "explainFr": "« Hariputirwe » = Ne peut pas être emballé."
+      },
+      {
+        "id": "sn-k2c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Rina manyanga hariputirwe\" mean?",
+        "questionFr": "Que veut dire « Rina manyanga hariputirwe » ?",
+        "correctAnswer": "What has horns cannot be wrapped up",
+        "options": [
+          "Understanding each other",
+          "Horns",
+          "What has horns cannot be wrapped up",
+          "Cannot be wrapped up"
+        ],
+        "correctAnswerFr": "Ce qui a des cornes ne peut pas être emballé",
+        "optionsFr": [
+          "Se comprendre",
+          "Cornes",
+          "Ce qui a des cornes ne peut pas être emballé",
+          "Ne peut pas être emballé"
+        ],
+        "explain": "\"Rina manyanga hariputirwe\" = What has horns cannot be wrapped up.",
+        "explainFr": "« Rina manyanga hariputirwe » = Ce qui a des cornes ne peut pas être emballé."
+      },
+      {
+        "id": "sn-k2c4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Mvura iri kuuya! Ndiunzire tswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Mvura iri kuuya! Ndiunzire tswanda. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "The rain is coming: help Rufaro with her basket.",
+        "explainFr": "La pluie arrive : aide Rufaro avec son panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Mvura iri kuuya! Ndiunzire tswanda.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k2c4-q10",
+        "type": "type-answer",
+        "question": "Type \"To live, to stay\" in Shona",
+        "questionFr": "Écris « Vivre, rester » en shona",
+        "correctAnswer": "Kugara",
+        "explain": "\"Kugara\" = To live, to stay.",
+        "explainFr": "« Kugara » = Vivre, rester."
+      },
+      {
+        "id": "sn-k2c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Living together means understanding each other\" in Shona?",
+        "questionFr": "Comment dit-on « Vivre ensemble, c'est se comprendre » en shona ?",
+        "correctAnswer": "Kugara hunzwana",
+        "options": [
+          "Hunzwana",
+          "Kugara",
+          "Kugara hunzwana",
+          "Hariputirwe"
+        ],
+        "explain": "\"Kugara hunzwana\" = Living together means understanding each other.",
+        "explainFr": "« Kugara hunzwana » = Vivre ensemble, c'est se comprendre."
+      },
+      {
+        "id": "sn-k2c4-q12",
+        "type": "type-answer",
+        "question": "Type \"Understanding each other\" in Shona",
+        "questionFr": "Écris « Se comprendre » en shona",
+        "correctAnswer": "Hunzwana",
+        "explain": "\"Hunzwana\" = Understanding each other.",
+        "explainFr": "« Hunzwana » = Se comprendre."
+      },
+      {
+        "id": "sn-k2c4-q13",
+        "type": "multiple-choice",
+        "question": "Tinashe broke a pot and hid it, but everyone sees the pieces. Which proverb fits?",
+        "questionFr": "Tinashe a cassé un pot et l'a caché, mais tout le monde voit les morceaux. Quel proverbe convient ?",
+        "correctAnswer": "Rina manyanga hariputirwe",
+        "options": [
+          "Rina manyanga hariputirwe",
+          "Mubvunzi haarasiki",
+          "Chara chimwe hachitswanyi inda",
+          "Mvura iri kuuya"
+        ]
+      },
+      {
+        "id": "sn-k2c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"What has horns cannot be wrapped up\" in Shona?",
+        "questionFr": "Comment dit-on « Ce qui a des cornes ne peut pas être emballé » en shona ?",
+        "correctAnswer": "Rina manyanga hariputirwe",
+        "options": [
+          "Rina manyanga hariputirwe",
+          "Hunzwana",
+          "Hariputirwe",
+          "Kugara"
+        ],
+        "explain": "\"Rina manyanga hariputirwe\" = What has horns cannot be wrapped up.",
+        "explainFr": "« Rina manyanga hariputirwe » = Ce qui a des cornes ne peut pas être emballé."
+      },
+      {
+        "id": "sn-k2c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Understanding each other\" in Shona?",
+        "questionFr": "Comment dit-on « Se comprendre » en shona ?",
+        "correctAnswer": "Hunzwana",
+        "options": [
+          "Kugara hunzwana",
+          "Kugara",
+          "Hunzwana",
+          "Manyanga"
+        ],
+        "explain": "\"Hunzwana\" = Understanding each other.",
+        "explainFr": "« Hunzwana » = Se comprendre."
+      },
+      {
+        "id": "sn-k2c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cannot be wrapped up\" in Shona?",
+        "questionFr": "Comment dit-on « Ne peut pas être emballé » en shona ?",
+        "correctAnswer": "Hariputirwe",
+        "options": [
+          "Hunzwana",
+          "Rina manyanga hariputirwe",
+          "Hariputirwe",
+          "Kugara hunzwana"
+        ],
+        "explain": "\"Hariputirwe\" = Cannot be wrapped up.",
+        "explainFr": "« Hariputirwe » = Ne peut pas être emballé."
+      },
+      {
+        "id": "sn-k2c4-q17",
+        "type": "multiple-choice",
+        "question": "Which word means \"horns\"?",
+        "questionFr": "Quel mot veut dire « cornes » ?",
+        "correctAnswer": "Manyanga",
+        "options": [
+          "Manyanga",
+          "Inda",
+          "Nzira",
+          "Huchenjeri"
+        ]
+      },
+      {
+        "id": "sn-k2c4-q18",
+        "type": "type-answer",
+        "question": "Type \"Living together means understanding each other\" in Shona",
+        "questionFr": "Écris « Vivre ensemble, c'est se comprendre » en shona",
+        "correctAnswer": "Kugara hunzwana",
+        "explain": "\"Kugara hunzwana\" = Living together means understanding each other.",
+        "explainFr": "« Kugara hunzwana » = Vivre ensemble, c'est se comprendre."
+      },
+      {
+        "id": "sn-k2c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Horns\" in Shona?",
+        "questionFr": "Comment dit-on « Cornes » en shona ?",
+        "correctAnswer": "Manyanga",
+        "options": [
+          "Kugara",
+          "Hunzwana",
+          "Kugara hunzwana",
+          "Manyanga"
+        ],
+        "explain": "\"Manyanga\" = Horns.",
+        "explainFr": "« Manyanga » = Cornes."
+      },
+      {
+        "id": "sn-k2c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"To live, to stay\" in Shona?",
+        "questionFr": "Comment dit-on « Vivre, rester » en shona ?",
+        "correctAnswer": "Kugara",
+        "options": [
+          "Hariputirwe",
+          "Kugara hunzwana",
+          "Kugara",
+          "Manyanga"
+        ],
+        "explain": "\"Kugara\" = To live, to stay.",
+        "explainFr": "« Kugara » = Vivre, rester."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2c-5",
+    "stageId": "shona-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the proverbs chest",
+    "titleFr": "Révision : le coffre des proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2c5-q1",
+        "type": "multiple-choice",
+        "question": "Which word means \"road, way\"?",
+        "questionFr": "Quel mot veut dire « route, chemin » ?",
+        "correctAnswer": "Nzira",
+        "options": [
+          "Nzira",
+          "Chara",
+          "Inda",
+          "Dare"
+        ]
+      },
+      {
+        "id": "sn-k2c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cannot be wrapped up\" in Shona?",
+        "questionFr": "Comment dit-on « Ne peut pas être emballé » en shona ?",
+        "correctAnswer": "Hariputirwe",
+        "options": [
+          "Hunzwana",
+          "Rina manyanga hariputirwe",
+          "Hariputirwe",
+          "Kugara hunzwana"
+        ],
+        "explain": "\"Hariputirwe\" = Cannot be wrapped up.",
+        "explainFr": "« Hariputirwe » = Ne peut pas être emballé."
+      },
+      {
+        "id": "sn-k2c5-q3",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Wabvunza nzira\" = you asked the way: good! Go straight.",
+        "explainFr": "« Wabvunza nzira » = tu as demandé le chemin : bien ! Va tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Wabvunza nzira? Zvakanaka! Enda wakananga."
+        }
+      },
+      {
+        "id": "sn-k2c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"To live, to stay\" in Shona?",
+        "questionFr": "Comment dit-on « Vivre, rester » en shona ?",
+        "correctAnswer": "Kugara",
+        "options": [
+          "Hariputirwe",
+          "Kugara hunzwana",
+          "Kugara",
+          "Manyanga"
+        ],
+        "explain": "\"Kugara\" = To live, to stay.",
+        "explainFr": "« Kugara » = Vivre, rester."
+      },
+      {
+        "id": "sn-k2c5-q5",
+        "type": "multiple-choice",
+        "question": "What does the proverb teach?",
+        "questionFr": "Que nous apprend ce proverbe ?",
+        "correctAnswer": "Asking questions is wise",
+        "options": [
+          "Asking questions is wise",
+          "Questions are rude",
+          "Walk fast",
+          "Only elders can ask"
+        ],
+        "correctAnswerFr": "Poser des questions est sage",
+        "optionsFr": [
+          "Poser des questions est sage",
+          "Les questions sont impolies",
+          "Marche vite",
+          "Seuls les anciens peuvent demander"
+        ]
+      },
+      {
+        "id": "sn-k2c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Munhu\" mean?",
+        "questionFr": "Que veut dire « Munhu » ?",
+        "correctAnswer": "Person",
+        "options": [
+          "One who asks",
+          "Whoever asks does not get lost",
+          "To ask",
+          "Person"
+        ],
+        "correctAnswerFr": "Personne",
+        "optionsFr": [
+          "Celui qui demande",
+          "Qui demande ne se perd pas",
+          "Demander",
+          "Personne"
+        ],
+        "explain": "\"Munhu\" = Person.",
+        "explainFr": "« Munhu » = Personne."
+      },
+      {
+        "id": "sn-k2c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Simba\" mean?",
+        "questionFr": "Que veut dire « Simba » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Thumb",
+          "Louse",
+          "It does not crush"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Pouce",
+          "Pou",
+          "Il n'écrase pas"
+        ],
+        "explain": "\"Simba\" = Strength.",
+        "explainFr": "« Simba » = Force."
+      },
+      {
+        "id": "sn-k2c5-q8",
+        "type": "multiple-choice",
+        "question": "Which word means \"wisdom\"?",
+        "questionFr": "Quel mot veut dire « sagesse » ?",
+        "correctAnswer": "Huchenjeri",
+        "options": [
+          "Huchenjeri",
+          "Mvura",
+          "Ngoma",
+          "Dare"
+        ]
+      },
+      {
+        "id": "sn-k2c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Louse\" in Shona?",
+        "questionFr": "Comment dit-on « Pou » en shona ?",
+        "correctAnswer": "Inda",
+        "options": [
+          "Inda",
+          "Chara chimwe hachitswanyi inda",
+          "Hachitswanyi",
+          "Simba"
+        ],
+        "explain": "\"Inda\" = Louse.",
+        "explainFr": "« Inda » = Pou."
+      },
+      {
+        "id": "sn-k2c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"One who asks\" in Shona?",
+        "questionFr": "Comment dit-on « Celui qui demande » en shona ?",
+        "correctAnswer": "Mubvunzi",
+        "options": [
+          "Mubvunzi haarasiki",
+          "Kubvunza",
+          "Haarasiki",
+          "Mubvunzi"
+        ],
+        "explain": "\"Mubvunzi\" = One who asks.",
+        "explainFr": "« Mubvunzi » = Celui qui demande."
+      },
+      {
+        "id": "sn-k2c5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Huya, tishande pamwe chete.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Huya, tishande pamwe chete. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Tishande pamwe chete\" = let us work together.",
+        "explainFr": "« Tishande pamwe chete » = travaillons ensemble.",
+        "act": {
+          "scene": "obi",
+          "line": "Huya, tishande pamwe chete.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k2c5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Mvura iri kuuya! Ndiunzire tswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Mvura iri kuuya! Ndiunzire tswanda. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "The rain is coming: help Rufaro with her basket.",
+        "explainFr": "La pluie arrive : aide Rufaro avec son panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Mvura iri kuuya! Ndiunzire tswanda.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k2c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Hachitswanyi\" mean?",
+        "questionFr": "Que veut dire « Hachitswanyi » ?",
+        "correctAnswer": "It does not crush",
+        "options": [
+          "It does not crush",
+          "Strength",
+          "Louse",
+          "Together"
+        ],
+        "correctAnswerFr": "Il n'écrase pas",
+        "optionsFr": [
+          "Il n'écrase pas",
+          "Force",
+          "Pou",
+          "Ensemble"
+        ],
+        "explain": "\"Hachitswanyi\" = It does not crush.",
+        "explainFr": "« Hachitswanyi » = Il n'écrase pas."
+      },
+      {
+        "id": "sn-k2c5-q14",
+        "type": "type-answer",
+        "question": "Type \"Cleverness\" in Shona",
+        "questionFr": "Écris « Intelligence » en shona",
+        "correctAnswer": "Ungwaru",
+        "explain": "\"Ungwaru\" = Cleverness.",
+        "explainFr": "« Ungwaru » = Intelligence."
+      },
+      {
+        "id": "sn-k2c5-q15",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Rina manyanga hariputirwe.\" What does it say?",
+        "questionFr": "Sekuru : « Rina manyanga hariputirwe. » Que dit-il ?",
+        "correctAnswer": "The truth always comes out",
+        "options": [
+          "The truth always comes out",
+          "Cows have horns",
+          "Wrap your gifts",
+          "Hide everything"
+        ],
+        "correctAnswerFr": "La vérité finit toujours par sortir",
+        "optionsFr": [
+          "La vérité finit toujours par sortir",
+          "Les vaches ont des cornes",
+          "Emballe tes cadeaux",
+          "Cache tout"
+        ],
+        "explain": "An animal with horns cannot be hidden in a cloth: a secret or a lie shows in the end.",
+        "explainFr": "Un animal à cornes ne se cache pas dans un tissu : un secret ou un mensonge finit par se voir."
+      },
+      {
+        "id": "sn-k2c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen\" in Shona?",
+        "questionFr": "Comment dit-on « Écoute » en shona ?",
+        "correctAnswer": "Teerera",
+        "options": [
+          "Huchenjeri",
+          "Madzitateguru",
+          "Vakuru",
+          "Teerera"
+        ],
+        "explain": "\"Teerera\" = Listen.",
+        "explainFr": "« Teerera » = Écoute."
+      },
+      {
+        "id": "sn-k2c5-q17",
+        "type": "type-answer",
+        "question": "Type \"Wisdom\" in Shona",
+        "questionFr": "Écris « Sagesse » en shona",
+        "correctAnswer": "Huchenjeri",
+        "explain": "\"Huchenjeri\" = Wisdom.",
+        "explainFr": "« Huchenjeri » = Sagesse."
+      },
+      {
+        "id": "sn-k2c5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Gara pasi, teerera tsumo.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Gara pasi, teerera tsumo. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Gara pasi, teerera\" = sit and listen.",
+        "explainFr": "« Gara pasi, teerera » = assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Gara pasi, teerera tsumo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It does not crush\" in Shona?",
+        "questionFr": "Comment dit-on « Il n'écrase pas » en shona ?",
+        "correctAnswer": "Hachitswanyi",
+        "options": [
+          "Simba",
+          "Pamwe chete",
+          "Chara chimwe hachitswanyi inda",
+          "Hachitswanyi"
+        ],
+        "explain": "\"Hachitswanyi\" = It does not crush.",
+        "explainFr": "« Hachitswanyi » = Il n'écrase pas."
+      },
+      {
+        "id": "sn-k2c5-q20",
+        "type": "type-answer",
+        "question": "Type \"Understanding each other\" in Shona",
+        "questionFr": "Écris « Se comprendre » en shona",
+        "correctAnswer": "Hunzwana",
+        "explain": "\"Hunzwana\" = Understanding each other.",
+        "explainFr": "« Hunzwana » = Se comprendre."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2c-6",
+    "stageId": "shona-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Tsumo usiku: proverbs at night",
+    "titleFr": "Tsumo usiku : des proverbes la nuit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2c6-q1",
+        "type": "multiple-choice",
+        "question": "Night at Sekuru's. He says \"Teerera tsumo.\" What will he do?",
+        "questionFr": "La nuit chez Sekuru. Il dit « Teerera tsumo. » Que va-t-il faire ?",
+        "correctAnswer": "Tell proverbs",
+        "options": [
+          "Tell proverbs",
+          "Sleep",
+          "Cook",
+          "Leave"
+        ],
+        "correctAnswerFr": "Dire des proverbes",
+        "optionsFr": [
+          "Dire des proverbes",
+          "Dormir",
+          "Cuisiner",
+          "Partir"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Teerera tsumo, mwana wangu."
+        }
+      },
+      {
+        "id": "sn-k2c6-q2",
+        "type": "multiple-choice",
+        "question": "Which word means \"wisdom\"?",
+        "questionFr": "Quel mot veut dire « sagesse » ?",
+        "correctAnswer": "Huchenjeri",
+        "options": [
+          "Huchenjeri",
+          "Mvura",
+          "Ngoma",
+          "Dare"
+        ]
+      },
+      {
+        "id": "sn-k2c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Shona?",
+        "questionFr": "Comment dit-on « Force » en shona ?",
+        "correctAnswer": "Simba",
+        "options": [
+          "Simba",
+          "Chara",
+          "Hachitswanyi",
+          "Inda"
+        ],
+        "explain": "\"Simba\" = Strength.",
+        "explainFr": "« Simba » = Force."
+      },
+      {
+        "id": "sn-k2c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Gara pasi, teerera.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Gara pasi, teerera. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Gara pasi, teerera.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thumb\" in Shona?",
+        "questionFr": "Comment dit-on « Pouce » en shona ?",
+        "correctAnswer": "Chara",
+        "options": [
+          "Simba",
+          "Inda",
+          "Chara",
+          "Chara chimwe hachitswanyi inda"
+        ],
+        "explain": "\"Chara\" = Thumb.",
+        "explainFr": "« Chara » = Pouce."
+      },
+      {
+        "id": "sn-k2c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Munhu\" mean?",
+        "questionFr": "Que veut dire « Munhu » ?",
+        "correctAnswer": "Person",
+        "options": [
+          "One who asks",
+          "Whoever asks does not get lost",
+          "To ask",
+          "Person"
+        ],
+        "correctAnswerFr": "Personne",
+        "optionsFr": [
+          "Celui qui demande",
+          "Qui demande ne se perd pas",
+          "Demander",
+          "Personne"
+        ],
+        "explain": "\"Munhu\" = Person.",
+        "explainFr": "« Munhu » = Personne."
+      },
+      {
+        "id": "sn-k2c6-q7",
+        "type": "multiple-choice",
+        "question": "Three friends build a stall together. Which proverb fits?",
+        "questionFr": "Trois amis construisent un étal ensemble. Quel proverbe convient ?",
+        "correctAnswer": "Chara chimwe hachitswanyi inda",
+        "options": [
+          "Chara chimwe hachitswanyi inda",
+          "Mubvunzi haarasiki",
+          "Rina manyanga hariputirwe",
+          "Mvura iri kuuya"
+        ]
+      },
+      {
+        "id": "sn-k2c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Hachitswanyi\" mean?",
+        "questionFr": "Que veut dire « Hachitswanyi » ?",
+        "correctAnswer": "It does not crush",
+        "options": [
+          "It does not crush",
+          "Strength",
+          "Louse",
+          "Together"
+        ],
+        "correctAnswerFr": "Il n'écrase pas",
+        "optionsFr": [
+          "Il n'écrase pas",
+          "Force",
+          "Pou",
+          "Ensemble"
+        ],
+        "explain": "\"Hachitswanyi\" = It does not crush.",
+        "explainFr": "« Hachitswanyi » = Il n'écrase pas."
+      },
+      {
+        "id": "sn-k2c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Understanding each other\" in Shona?",
+        "questionFr": "Comment dit-on « Se comprendre » en shona ?",
+        "correctAnswer": "Hunzwana",
+        "options": [
+          "Kugara hunzwana",
+          "Kugara",
+          "Hunzwana",
+          "Manyanga"
+        ],
+        "explain": "\"Hunzwana\" = Understanding each other.",
+        "explainFr": "« Hunzwana » = Se comprendre."
+      },
+      {
+        "id": "sn-k2c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Huya nemvura.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Huya nemvura. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Talking makes the elder thirsty.",
+        "explainFr": "Parler donne soif à l'ancien.",
+        "act": {
+          "scene": "obi",
+          "line": "Huya nemvura.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Does not get lost\" in Shona?",
+        "questionFr": "Comment dit-on « Ne se perd pas » en shona ?",
+        "correctAnswer": "Haarasiki",
+        "options": [
+          "Kubvunza",
+          "Haarasiki",
+          "Munhu",
+          "Mubvunzi"
+        ],
+        "explain": "\"Haarasiki\" = Does not get lost.",
+        "explainFr": "« Haarasiki » = Ne se perd pas."
+      },
+      {
+        "id": "sn-k2c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"The ancestors\" in Shona?",
+        "questionFr": "Comment dit-on « Les ancêtres » en shona ?",
+        "correctAnswer": "Madzitateguru",
+        "options": [
+          "Tsumo",
+          "Teerera",
+          "Huchenjeri",
+          "Madzitateguru"
+        ],
+        "explain": "\"Madzitateguru\" = the forefathers, the ancestors.",
+        "explainFr": "« Madzitateguru » = les aïeux, les ancêtres."
+      },
+      {
+        "id": "sn-k2c6-q13",
+        "type": "multiple-choice",
+        "question": "You are new in Harare and ask people the way. Which proverb fits?",
+        "questionFr": "Tu es nouveau à Harare et tu demandes le chemin. Quel proverbe convient ?",
+        "correctAnswer": "Mubvunzi haarasiki",
+        "options": [
+          "Mubvunzi haarasiki",
+          "Chara chimwe hachitswanyi inda",
+          "Kugara hunzwana",
+          "Hazvina basa"
+        ]
+      },
+      {
+        "id": "sn-k2c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Haarasiki\" mean?",
+        "questionFr": "Que veut dire « Haarasiki » ?",
+        "correctAnswer": "Does not get lost",
+        "options": [
+          "Does not get lost",
+          "Whoever asks does not get lost",
+          "Road, way",
+          "One who asks"
+        ],
+        "correctAnswerFr": "Ne se perd pas",
+        "optionsFr": [
+          "Ne se perd pas",
+          "Qui demande ne se perd pas",
+          "Route, chemin",
+          "Celui qui demande"
+        ],
+        "explain": "\"Haarasiki\" = Does not get lost.",
+        "explainFr": "« Haarasiki » = Ne se perd pas."
+      },
+      {
+        "id": "sn-k2c6-q15",
+        "type": "type-answer",
+        "question": "Type \"Living together means understanding each other\" in Shona",
+        "questionFr": "Écris « Vivre ensemble, c'est se comprendre » en shona",
+        "correctAnswer": "Kugara hunzwana",
+        "explain": "\"Kugara hunzwana\" = Living together means understanding each other.",
+        "explainFr": "« Kugara hunzwana » = Vivre ensemble, c'est se comprendre."
+      },
+      {
+        "id": "sn-k2c6-q16",
+        "type": "multiple-choice",
+        "question": "Two brothers keep arguing, and Sekuru tells them to listen to each other. Which proverb fits?",
+        "questionFr": "Deux frères se disputent, et Sekuru leur dit de s'écouter. Quel proverbe convient ?",
+        "correctAnswer": "Kugara hunzwana",
+        "options": [
+          "Kugara hunzwana",
+          "Mubvunzi haarasiki",
+          "Ndine nzara",
+          "Uri kuenda kupi"
+        ]
+      },
+      {
+        "id": "sn-k2c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Mubvunzi\" mean?",
+        "questionFr": "Que veut dire « Mubvunzi » ?",
+        "correctAnswer": "One who asks",
+        "options": [
+          "One who asks",
+          "To ask",
+          "Whoever asks does not get lost",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Celui qui demande",
+        "optionsFr": [
+          "Celui qui demande",
+          "Demander",
+          "Qui demande ne se perd pas",
+          "Route, chemin"
+        ],
+        "explain": "\"Mubvunzi\" = One who asks.",
+        "explainFr": "« Mubvunzi » = Celui qui demande."
+      },
+      {
+        "id": "sn-k2c6-q18",
+        "type": "type-answer",
+        "question": "Type \"Wisdom\" in Shona",
+        "questionFr": "Écris « Sagesse » en shona",
+        "correctAnswer": "Huchenjeri",
+        "explain": "\"Huchenjeri\" = Wisdom.",
+        "explainFr": "« Huchenjeri » = Sagesse."
+      },
+      {
+        "id": "sn-k2c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Person\" in Shona?",
+        "questionFr": "Comment dit-on « Personne » en shona ?",
+        "correctAnswer": "Munhu",
+        "options": [
+          "Mubvunzi",
+          "Nzira",
+          "Munhu",
+          "Haarasiki"
+        ],
+        "explain": "\"Munhu\" = Person.",
+        "explainFr": "« Munhu » = Personne."
+      },
+      {
+        "id": "sn-k2c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Kubvunza\" mean?",
+        "questionFr": "Que veut dire « Kubvunza » ?",
+        "correctAnswer": "To ask",
+        "options": [
+          "One who asks",
+          "Person",
+          "To ask",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Demander",
+        "optionsFr": [
+          "Celui qui demande",
+          "Personne",
+          "Demander",
+          "Route, chemin"
+        ],
+        "explain": "\"Kubvunza\" = To ask.",
+        "explainFr": "« Kubvunza » = Demander."
+      }
+    ]
+  },
+  {
+    "id": "sn-k2c-7",
+    "stageId": "shona-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The proverbs test",
+    "titleFr": "L'épreuve des proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k2c7-q1",
+        "type": "multiple-choice",
+        "question": "The proverbs test. Sekuru: \"Chara chimwe...\" Finish it.",
+        "questionFr": "L'épreuve des proverbes. Sekuru : « Chara chimwe... » Termine-le.",
+        "correctAnswer": "Chara chimwe hachitswanyi inda",
+        "options": [
+          "Chara chimwe hachitswanyi inda",
+          "Chara chimwe haarasiki",
+          "Chara chimwe hariputirwe",
+          "Chara chimwe hunzwana"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Chara chimwe..."
+        }
+      },
+      {
+        "id": "sn-k2c7-m1",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Tsumo dzinobva kumadzitateguru.\" What does he mean?",
+        "questionFr": "Sekuru : « Tsumo dzinobva kumadzitateguru. » Que veut-il dire ?",
+        "correctAnswer": "Proverbs come from the ancestors",
+        "options": [
+          "Proverbs come from the ancestors",
+          "Proverbs are for children only",
+          "Proverbs are songs",
+          "Proverbs are new"
+        ],
+        "correctAnswerFr": "Les proverbes viennent des ancêtres",
+        "optionsFr": [
+          "Les proverbes viennent des ancêtres",
+          "Les proverbes sont pour les enfants",
+          "Les proverbes sont des chansons",
+          "Les proverbes sont nouveaux"
+        ]
+      },
+      {
+        "id": "sn-k2c7-m2",
+        "type": "type-answer",
+        "question": "Type \"Cleverness\" in Shona",
+        "questionFr": "Écris « Intelligence » en shona",
+        "correctAnswer": "Ungwaru",
+        "explain": "\"Ungwaru\" = Cleverness.",
+        "explainFr": "« Ungwaru » = Intelligence."
+      },
+      {
+        "id": "sn-k2c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Person\" in Shona?",
+        "questionFr": "Comment dit-on « Personne » en shona ?",
+        "correctAnswer": "Munhu",
+        "options": [
+          "Mubvunzi",
+          "Nzira",
+          "Munhu",
+          "Haarasiki"
+        ],
+        "explain": "\"Munhu\" = Person.",
+        "explainFr": "« Munhu » = Personne."
+      },
+      {
+        "id": "sn-k2c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen\" in Shona?",
+        "questionFr": "Comment dit-on « Écoute » en shona ?",
+        "correctAnswer": "Teerera",
+        "options": [
+          "Huchenjeri",
+          "Madzitateguru",
+          "Vakuru",
+          "Teerera"
+        ],
+        "explain": "\"Teerera\" = Listen.",
+        "explainFr": "« Teerera » = Écoute."
+      },
+      {
+        "id": "sn-k2c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Chara chimwe hachitswanyi inda\" mean?",
+        "questionFr": "Que veut dire « Chara chimwe hachitswanyi inda » ?",
+        "correctAnswer": "One thumb cannot crush a louse",
+        "options": [
+          "Strength",
+          "One thumb cannot crush a louse",
+          "Thumb",
+          "It does not crush"
+        ],
+        "correctAnswerFr": "Un seul pouce ne peut pas écraser un pou",
+        "optionsFr": [
+          "Force",
+          "Un seul pouce ne peut pas écraser un pou",
+          "Pouce",
+          "Il n'écrase pas"
+        ],
+        "explain": "\"Chara chimwe hachitswanyi inda\" = One thumb cannot crush a louse.",
+        "explainFr": "« Chara chimwe hachitswanyi inda » = Un seul pouce ne peut pas écraser un pou."
+      },
+      {
+        "id": "sn-k2c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Haarasiki\" mean?",
+        "questionFr": "Que veut dire « Haarasiki » ?",
+        "correctAnswer": "Does not get lost",
+        "options": [
+          "Does not get lost",
+          "Whoever asks does not get lost",
+          "Road, way",
+          "One who asks"
+        ],
+        "correctAnswerFr": "Ne se perd pas",
+        "optionsFr": [
+          "Ne se perd pas",
+          "Qui demande ne se perd pas",
+          "Route, chemin",
+          "Celui qui demande"
+        ],
+        "explain": "\"Haarasiki\" = Does not get lost.",
+        "explainFr": "« Haarasiki » = Ne se perd pas."
+      },
+      {
+        "id": "sn-k2c7-m7",
+        "type": "type-answer",
+        "question": "Type \"A proverb, saying\" in Shona",
+        "questionFr": "Écris « Un proverbe » en shona",
+        "correctAnswer": "Tsumo",
+        "explain": "\"Tsumo\" = a proverb (one or many).",
+        "explainFr": "« Tsumo » = un proverbe (un ou plusieurs)."
+      },
+      {
+        "id": "sn-k2c7-m8",
+        "type": "multiple-choice",
+        "question": "You don't understand the teacher. Which proverb tells you to ask?",
+        "questionFr": "Tu ne comprends pas le maître. Quel proverbe te dit de demander ?",
+        "correctAnswer": "Mubvunzi haarasiki",
+        "options": [
+          "Mubvunzi haarasiki",
+          "Chara chimwe hachitswanyi inda",
+          "Mvura iri kuuya",
+          "Hazvina basa"
+        ]
+      },
+      {
+        "id": "sn-k2c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Mubvunzi\" mean?",
+        "questionFr": "Que veut dire « Mubvunzi » ?",
+        "correctAnswer": "One who asks",
+        "options": [
+          "One who asks",
+          "To ask",
+          "Whoever asks does not get lost",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Celui qui demande",
+        "optionsFr": [
+          "Celui qui demande",
+          "Demander",
+          "Qui demande ne se perd pas",
+          "Route, chemin"
+        ],
+        "explain": "\"Mubvunzi\" = One who asks.",
+        "explainFr": "« Mubvunzi » = Celui qui demande."
+      },
+      {
+        "id": "sn-k2c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Hachitswanyi\" mean?",
+        "questionFr": "Que veut dire « Hachitswanyi » ?",
+        "correctAnswer": "It does not crush",
+        "options": [
+          "It does not crush",
+          "Strength",
+          "Louse",
+          "Together"
+        ],
+        "correctAnswerFr": "Il n'écrase pas",
+        "optionsFr": [
+          "Il n'écrase pas",
+          "Force",
+          "Pou",
+          "Ensemble"
+        ],
+        "explain": "\"Hachitswanyi\" = It does not crush.",
+        "explainFr": "« Hachitswanyi » = Il n'écrase pas."
+      },
+      {
+        "id": "sn-k2c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Pamwe chete\" mean?",
+        "questionFr": "Que veut dire « Pamwe chete » ?",
+        "correctAnswer": "Together",
+        "options": [
+          "Together",
+          "Thumb",
+          "It does not crush",
+          "One thumb cannot crush a louse"
+        ],
+        "correctAnswerFr": "Ensemble",
+        "optionsFr": [
+          "Ensemble",
+          "Pouce",
+          "Il n'écrase pas",
+          "Un seul pouce ne peut pas écraser un pou"
+        ],
+        "explain": "\"Pamwe chete\" = Together.",
+        "explainFr": "« Pamwe chete » = Ensemble."
+      },
+      {
+        "id": "sn-k2c7-m12",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Rina manyanga hariputirwe.\" What does it say?",
+        "questionFr": "Sekuru : « Rina manyanga hariputirwe. » Que dit-il ?",
+        "correctAnswer": "The truth always comes out",
+        "options": [
+          "The truth always comes out",
+          "Cows have horns",
+          "Wrap your gifts",
+          "Hide everything"
+        ],
+        "correctAnswerFr": "La vérité finit toujours par sortir",
+        "optionsFr": [
+          "La vérité finit toujours par sortir",
+          "Les vaches ont des cornes",
+          "Emballe tes cadeaux",
+          "Cache tout"
+        ],
+        "explain": "An animal with horns cannot be hidden in a cloth: a secret or a lie shows in the end.",
+        "explainFr": "Un animal à cornes ne se cache pas dans un tissu : un secret ou un mensonge finit par se voir."
+      },
+      {
+        "id": "sn-k2c7-m13",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Gara pasi, teerera.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Gara pasi, teerera. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Gara pasi, teerera.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Horns\" in Shona?",
+        "questionFr": "Comment dit-on « Cornes » en shona ?",
+        "correctAnswer": "Manyanga",
+        "options": [
+          "Kugara",
+          "Hunzwana",
+          "Kugara hunzwana",
+          "Manyanga"
+        ],
+        "explain": "\"Manyanga\" = Horns.",
+        "explainFr": "« Manyanga » = Cornes."
+      },
+      {
+        "id": "sn-k2c7-m15",
+        "type": "type-answer",
+        "question": "Type \"To live, to stay\" in Shona",
+        "questionFr": "Écris « Vivre, rester » en shona",
+        "correctAnswer": "Kugara",
+        "explain": "\"Kugara\" = To live, to stay.",
+        "explainFr": "« Kugara » = Vivre, rester."
+      },
+      {
+        "id": "sn-k2c7-m16",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Huya nemvura.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Huya nemvura. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Talking makes the elder thirsty.",
+        "explainFr": "Parler donne soif à l'ancien.",
+        "act": {
+          "scene": "obi",
+          "line": "Huya nemvura.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k2c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Hunzwana\" mean?",
+        "questionFr": "Que veut dire « Hunzwana » ?",
+        "correctAnswer": "Understanding each other",
+        "options": [
+          "Understanding each other",
+          "Horns",
+          "What has horns cannot be wrapped up",
+          "Cannot be wrapped up"
+        ],
+        "correctAnswerFr": "Se comprendre",
+        "optionsFr": [
+          "Se comprendre",
+          "Cornes",
+          "Ce qui a des cornes ne peut pas être emballé",
+          "Ne peut pas être emballé"
+        ],
+        "explain": "\"Hunzwana\" = Understanding each other.",
+        "explainFr": "« Hunzwana » = Se comprendre."
+      },
+      {
+        "id": "sn-k2c7-m18",
+        "type": "type-answer",
+        "question": "Type \"Louse\" in Shona",
+        "questionFr": "Écris « Pou » en shona",
+        "correctAnswer": "Inda",
+        "explain": "\"Inda\" = Louse.",
+        "explainFr": "« Inda » = Pou."
+      },
+      {
+        "id": "sn-k2c7-q20",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Une huchenjeri!\" What does he say?",
+        "questionFr": "Sekuru : « Une huchenjeri ! » Que dit-il ?",
+        "correctAnswer": "You have wisdom!",
+        "options": [
+          "You have wisdom!",
+          "You are late!",
+          "You are a thumb!",
+          "You forgot!"
+        ],
+        "correctAnswerFr": "Tu as de la sagesse !",
+        "optionsFr": [
+          "Tu as de la sagesse !",
+          "Tu es en retard !",
+          "Tu es un pouce !",
+          "Tu as oublié !"
+        ],
+        "explain": "\"Une\" = you have, \"huchenjeri\" = wisdom.",
+        "explainFr": "« Une » = tu as, « huchenjeri » = sagesse.",
+        "talk": {
+          "who": "elder",
+          "line": "Une huchenjeri, mwana wangu!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-2
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
