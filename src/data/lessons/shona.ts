@@ -32031,6 +32031,7813 @@ export const shonaLessons: Lesson[] = [
     ]
   },
   // <<< stage-4
+  // >>> stage-5 (art/lessons/shona_stage5.py)
+  {
+    "id": "sn-k5a-1",
+    "stageId": "shona-stage-5",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Musika mukuru: at the cloth stall",
+    "titleFr": "Musika mukuru : au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndapota, ndipe zambia.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndapota, ndipe zambia. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The zambia is the queen of cloths at the market.",
+        "explainFr": "Le zambia est la reine des tissus au marché.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndapota, ndipe zambia.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k5a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Musika mukuru\" mean?",
+        "questionFr": "Que veut dire « Musika mukuru » ?",
+        "correctAnswer": "The big market",
+        "options": [
+          "The big market",
+          "Customer",
+          "Clothes",
+          "To wear, to dress"
+        ],
+        "correctAnswerFr": "Le grand marché",
+        "optionsFr": [
+          "Le grand marché",
+          "Client",
+          "Vêtements",
+          "S'habiller, porter"
+        ],
+        "explain": "\"Musika mukuru\" = the big market. Mbare Musika in Harare is the biggest market in Zimbabwe.",
+        "explainFr": "« Musika mukuru » = le grand marché. Mbare Musika à Harare est le plus grand marché du Zimbabwe."
+      },
+      {
+        "id": "sn-k5a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Zvipfeko\" mean?",
+        "questionFr": "Que veut dire « Zvipfeko » ?",
+        "correctAnswer": "Clothes",
+        "options": [
+          "Clothes",
+          "Buy",
+          "The big market",
+          "Customer"
+        ],
+        "correctAnswerFr": "Vêtements",
+        "optionsFr": [
+          "Vêtements",
+          "Achète",
+          "Le grand marché",
+          "Client"
+        ],
+        "explain": "\"Zvipfeko\" = Clothes.",
+        "explainFr": "« Zvipfeko » = Vêtements."
+      },
+      {
+        "id": "sn-k5a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Ndinoda hembe iyi.\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Ndinoda hembe iyi. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Hembe iyi\" = this shirt.",
+        "explainFr": "« Hembe iyi » = cette chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndinoda hembe iyi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k5a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kupfeka\" mean?",
+        "questionFr": "Que veut dire « Kupfeka » ?",
+        "correctAnswer": "To wear, to dress",
+        "options": [
+          "Customer",
+          "Clothes",
+          "Buy",
+          "To wear, to dress"
+        ],
+        "correctAnswerFr": "S'habiller, porter",
+        "optionsFr": [
+          "Client",
+          "Vêtements",
+          "Achète",
+          "S'habiller, porter"
+        ],
+        "explain": "\"Kupfeka zvakanaka\" = to dress well.",
+        "explainFr": "« Kupfeka zvakanaka » = bien s'habiller."
+      },
+      {
+        "id": "sn-k5a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Tenga\" mean?",
+        "questionFr": "Que veut dire « Tenga » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "To wear, to dress",
+          "Pocket, small bag",
+          "Buy",
+          "Customer"
+        ],
+        "correctAnswerFr": "Achète",
+        "optionsFr": [
+          "S'habiller, porter",
+          "Poche, petit sac",
+          "Achète",
+          "Client"
+        ],
+        "explain": "\"Tenga\" = Buy.",
+        "explainFr": "« Tenga » = Achète."
+      },
+      {
+        "id": "sn-k5a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndipe bhegi.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndipe bhegi. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Bhegi\" = bag.",
+        "explainFr": "« Bhegi » = sac.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipe bhegi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k5a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mutengi\" mean?",
+        "questionFr": "Que veut dire « Mutengi » ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "To wear, to dress",
+          "The big market",
+          "Customer",
+          "Pocket, small bag"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "S'habiller, porter",
+          "Le grand marché",
+          "Client",
+          "Poche, petit sac"
+        ],
+        "explain": "\"Mutengi\" = customer (the one who buys); \"mutengesi\" = seller.",
+        "explainFr": "« Mutengi » = client (celui qui achète) ; « mutengesi » = vendeur."
+      },
+      {
+        "id": "sn-k5a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Homwe\" mean?",
+        "questionFr": "Que veut dire « Homwe » ?",
+        "correctAnswer": "Pocket, small bag",
+        "options": [
+          "Clothes",
+          "Pocket, small bag",
+          "To wear, to dress",
+          "The big market"
+        ],
+        "correctAnswerFr": "Poche, petit sac",
+        "optionsFr": [
+          "Vêtements",
+          "Poche, petit sac",
+          "S'habiller, porter",
+          "Le grand marché"
+        ],
+        "explain": "\"Homwe\" = Pocket, small bag.",
+        "explainFr": "« Homwe » = Poche, petit sac."
+      },
+      {
+        "id": "sn-k5a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Dhuku rakanaka, ndapota.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Dhuku rakanaka, ndapota. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Rakanaka\" = pretty: the pretty head-tie.",
+        "explainFr": "« Rakanaka » = joli : le joli foulard.",
+        "act": {
+          "scene": "cloth",
+          "line": "Dhuku rakanaka, ndapota.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k5a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"The big market\" in Shona?",
+        "questionFr": "Comment dit-on « Le grand marché » en shona ?",
+        "correctAnswer": "Musika mukuru",
+        "options": [
+          "Musika mukuru",
+          "Kupfeka",
+          "Mutengi",
+          "Tenga"
+        ],
+        "explain": "\"Musika mukuru\" = the big market. Mbare Musika in Harare is the biggest market in Zimbabwe.",
+        "explainFr": "« Musika mukuru » = le grand marché. Mbare Musika à Harare est le plus grand marché du Zimbabwe."
+      },
+      {
+        "id": "sn-k5a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer\" in Shona?",
+        "questionFr": "Comment dit-on « Client » en shona ?",
+        "correctAnswer": "Mutengi",
+        "options": [
+          "Musika mukuru",
+          "Tenga",
+          "Zvipfeko",
+          "Mutengi"
+        ],
+        "explain": "\"Mutengi\" = customer (the one who buys); \"mutengesi\" = seller.",
+        "explainFr": "« Mutengi » = client (celui qui achète) ; « mutengesi » = vendeur."
+      },
+      {
+        "id": "sn-k5a1-q13",
+        "type": "multiple-choice",
+        "question": "A seller calls you \"Mutengi!\" What does it mean?",
+        "questionFr": "Une vendeuse t'appelle « Mutengi ! » Que veut-il dire ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Customer",
+          "Thief",
+          "Teacher",
+          "Stranger"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Client",
+          "Voleur",
+          "Enseignant",
+          "Étranger"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mutengi, huya!",
+          "wave": true,
+          "reply": "Mhoro!"
+        }
+      },
+      {
+        "id": "sn-k5a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clothes\" in Shona?",
+        "questionFr": "Comment dit-on « Vêtements » en shona ?",
+        "correctAnswer": "Zvipfeko",
+        "options": [
+          "Tenga",
+          "Zvipfeko",
+          "Mutengi",
+          "Homwe"
+        ],
+        "explain": "\"Zvipfeko\" = Clothes.",
+        "explainFr": "« Zvipfeko » = Vêtements."
+      },
+      {
+        "id": "sn-k5a1-q15",
+        "type": "type-answer",
+        "question": "Type \"The big market\" in Shona",
+        "questionFr": "Écris « Le grand marché » en shona",
+        "correctAnswer": "Musika mukuru",
+        "explain": "\"Musika mukuru\" = the big market. Mbare Musika in Harare is the biggest market in Zimbabwe.",
+        "explainFr": "« Musika mukuru » = le grand marché. Mbare Musika à Harare est le plus grand marché du Zimbabwe."
+      },
+      {
+        "id": "sn-k5a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Tora mari, mutengi.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Tora mari, mutengi. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Tora mari, mutengi.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sn-k5a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pocket, small bag\" in Shona?",
+        "questionFr": "Comment dit-on « Poche, petit sac » en shona ?",
+        "correctAnswer": "Homwe",
+        "options": [
+          "Kupfeka",
+          "Musika mukuru",
+          "Homwe",
+          "Mutengi"
+        ],
+        "explain": "\"Homwe\" = Pocket, small bag.",
+        "explainFr": "« Homwe » = Poche, petit sac."
+      },
+      {
+        "id": "sn-k5a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"To wear, to dress\" in Shona?",
+        "questionFr": "Comment dit-on « S'habiller, porter » en shona ?",
+        "correctAnswer": "Kupfeka",
+        "options": [
+          "Zvipfeko",
+          "Tenga",
+          "Mutengi",
+          "Kupfeka"
+        ],
+        "explain": "\"Kupfeka zvakanaka\" = to dress well.",
+        "explainFr": "« Kupfeka zvakanaka » = bien s'habiller."
+      },
+      {
+        "id": "sn-k5a1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndinoda shangu idzi.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndinoda shangu idzi. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "The shoes (\"idzi\" = these).",
+        "explainFr": "Les chaussures (« idzi » = celles-ci).",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndinoda shangu idzi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k5a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Shona?",
+        "questionFr": "Comment dit-on « Achète » en shona ?",
+        "correctAnswer": "Tenga",
+        "options": [
+          "Musika mukuru",
+          "Kupfeka",
+          "Tenga",
+          "Mutengi"
+        ],
+        "explain": "\"Tenga\" = Buy.",
+        "explainFr": "« Tenga » = Achète."
+      }
+    ]
+  },
+  {
+    "id": "sn-k5a-2",
+    "stageId": "shona-stage-5",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Muvhuro to Svondo: the days",
+    "titleFr": "Muvhuro à Svondo : les jours",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5a2-q1",
+        "type": "multiple-choice",
+        "question": "Shona days after Monday are counted: Chipiri = the second. Which day is Chipiri?",
+        "questionFr": "En shona les jours après lundi se comptent : Chipiri = le deuxième. Quel jour est Chipiri ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Tuesday",
+          "Sunday",
+          "Friday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Mardi",
+          "Dimanche",
+          "Vendredi",
+          "Mercredi"
+        ],
+        "explain": "Chipiri 2, Chitatu 3, China 4, Chishanu 5: like the numbers piri, tatu, ina, shanu.",
+        "explainFr": "Chipiri 2, Chitatu 3, China 4, Chishanu 5 : comme les nombres piri, tatu, ina, shanu."
+      },
+      {
+        "id": "sn-k5a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Muvhuro\" mean?",
+        "questionFr": "Que veut dire « Muvhuro » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Sunday, week",
+          "Saturday",
+          "Monday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Dimanche, semaine",
+          "Samedi",
+          "Lundi",
+          "Mardi"
+        ],
+        "explain": "\"Muvhuro\" = Monday: the day the week opens.",
+        "explainFr": "« Muvhuro » = lundi : le jour où la semaine s'ouvre."
+      },
+      {
+        "id": "sn-k5a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Chipiri\" mean?",
+        "questionFr": "Que veut dire « Chipiri » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Tuesday",
+          "Wednesday",
+          "Saturday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Mardi",
+          "Mercredi",
+          "Samedi",
+          "Lundi"
+        ],
+        "explain": "\"Chipiri\" = the second (day).",
+        "explainFr": "« Chipiri » = le deuxième (jour)."
+      },
+      {
+        "id": "sn-k5a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Chitatu\" mean?",
+        "questionFr": "Que veut dire « Chitatu » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Tuesday",
+          "Thursday",
+          "Friday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Mardi",
+          "Jeudi",
+          "Vendredi",
+          "Mercredi"
+        ],
+        "explain": "\"Chitatu\" = Wednesday.",
+        "explainFr": "« Chitatu » = Mercredi."
+      },
+      {
+        "id": "sn-k5a2-q5",
+        "type": "multiple-choice",
+        "question": "Nhasi iMuvhuro. Mangwana i ...?",
+        "questionFr": "Nhasi iMuvhuro. Mangwana i ... ?",
+        "correctAnswer": "Chipiri",
+        "options": [
+          "Chipiri",
+          "Svondo",
+          "Chishanu",
+          "Mugovera"
+        ],
+        "explain": "Today Monday, tomorrow Tuesday.",
+        "explainFr": "Aujourd'hui lundi, demain mardi."
+      },
+      {
+        "id": "sn-k5a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"China\" mean?",
+        "questionFr": "Que veut dire « China » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Thursday",
+          "Monday",
+          "Sunday, week",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Jeudi",
+          "Lundi",
+          "Dimanche, semaine",
+          "Mardi"
+        ],
+        "explain": "\"China\" = Thursday.",
+        "explainFr": "« China » = Jeudi."
+      },
+      {
+        "id": "sn-k5a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Chishanu\" mean?",
+        "questionFr": "Que veut dire « Chishanu » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Saturday",
+          "Tuesday",
+          "Friday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Samedi",
+          "Mardi",
+          "Vendredi",
+          "Jeudi"
+        ],
+        "explain": "\"Chishanu\" = Friday.",
+        "explainFr": "« Chishanu » = Vendredi."
+      },
+      {
+        "id": "sn-k5a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mugovera\" mean?",
+        "questionFr": "Que veut dire « Mugovera » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Tuesday",
+          "Wednesday",
+          "Friday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Mardi",
+          "Mercredi",
+          "Vendredi",
+          "Samedi"
+        ],
+        "explain": "\"Mugovera\" = Saturday.",
+        "explainFr": "« Mugovera » = Samedi."
+      },
+      {
+        "id": "sn-k5a2-q9",
+        "type": "multiple-choice",
+        "question": "The family goes to church on Sunday. Which day?",
+        "questionFr": "La famille va à l'église le dimanche. Quel jour ?",
+        "correctAnswer": "Svondo",
+        "options": [
+          "Svondo",
+          "Mugovera",
+          "Muvhuro",
+          "China"
+        ]
+      },
+      {
+        "id": "sn-k5a2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Svondo\" mean?",
+        "questionFr": "Que veut dire « Svondo » ?",
+        "correctAnswer": "Sunday, week",
+        "options": [
+          "Tuesday",
+          "Sunday, week",
+          "Saturday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Dimanche, semaine",
+        "optionsFr": [
+          "Mardi",
+          "Dimanche, semaine",
+          "Samedi",
+          "Lundi"
+        ],
+        "explain": "\"Svondo\" = Sunday, the day of church; it also means a week.",
+        "explainFr": "« Svondo » = dimanche, le jour de l'église ; il veut aussi dire une semaine."
+      },
+      {
+        "id": "sn-k5a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monday\" in Shona?",
+        "questionFr": "Comment dit-on « Lundi » en shona ?",
+        "correctAnswer": "Muvhuro",
+        "options": [
+          "Chipiri",
+          "Muvhuro",
+          "Chishanu",
+          "Chitatu"
+        ],
+        "explain": "\"Muvhuro\" = Monday: the day the week opens.",
+        "explainFr": "« Muvhuro » = lundi : le jour où la semaine s'ouvre."
+      },
+      {
+        "id": "sn-k5a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Shona?",
+        "questionFr": "Comment dit-on « Mercredi » en shona ?",
+        "correctAnswer": "Chitatu",
+        "options": [
+          "Chishanu",
+          "Chitatu",
+          "Svondo",
+          "Chipiri"
+        ],
+        "explain": "\"Chitatu\" = Wednesday.",
+        "explainFr": "« Chitatu » = Mercredi."
+      },
+      {
+        "id": "sn-k5a2-q13",
+        "type": "multiple-choice",
+        "question": "Friday is day five. Which day?",
+        "questionFr": "Vendredi est le jour cinq. Lequel ?",
+        "correctAnswer": "Chishanu",
+        "options": [
+          "Chishanu",
+          "Chitatu",
+          "Mugovera",
+          "Svondo"
+        ]
+      },
+      {
+        "id": "sn-k5a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Shona?",
+        "questionFr": "Comment dit-on « Mardi » en shona ?",
+        "correctAnswer": "Chipiri",
+        "options": [
+          "Muvhuro",
+          "Mugovera",
+          "Chishanu",
+          "Chipiri"
+        ],
+        "explain": "\"Chipiri\" = the second (day).",
+        "explainFr": "« Chipiri » = le deuxième (jour)."
+      },
+      {
+        "id": "sn-k5a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Shona?",
+        "questionFr": "Comment dit-on « Jeudi » en shona ?",
+        "correctAnswer": "China",
+        "options": [
+          "China",
+          "Chishanu",
+          "Mugovera",
+          "Chipiri"
+        ],
+        "explain": "\"China\" = Thursday.",
+        "explainFr": "« China » = Jeudi."
+      },
+      {
+        "id": "sn-k5a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Shona?",
+        "questionFr": "Comment dit-on « Vendredi » en shona ?",
+        "correctAnswer": "Chishanu",
+        "options": [
+          "Chitatu",
+          "China",
+          "Chishanu",
+          "Svondo"
+        ],
+        "explain": "\"Chishanu\" = Friday.",
+        "explainFr": "« Chishanu » = Vendredi."
+      },
+      {
+        "id": "sn-k5a2-q17",
+        "type": "type-answer",
+        "question": "Type \"Saturday\" in Shona.",
+        "questionFr": "Écris « samedi » en shona.",
+        "correctAnswer": "Mugovera"
+      },
+      {
+        "id": "sn-k5a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday, week\" in Shona?",
+        "questionFr": "Comment dit-on « Dimanche, semaine » en shona ?",
+        "correctAnswer": "Svondo",
+        "options": [
+          "Mugovera",
+          "Svondo",
+          "Muvhuro",
+          "China"
+        ],
+        "explain": "\"Svondo\" = Sunday, the day of church; it also means a week.",
+        "explainFr": "« Svondo » = dimanche, le jour de l'église ; il veut aussi dire une semaine."
+      },
+      {
+        "id": "sn-k5a2-q19",
+        "type": "type-answer",
+        "question": "Type \"Monday\" in Shona",
+        "questionFr": "Écris « Lundi » en shona",
+        "correctAnswer": "Muvhuro",
+        "explain": "\"Muvhuro\" = Monday: the day the week opens.",
+        "explainFr": "« Muvhuro » = lundi : le jour où la semaine s'ouvre."
+      },
+      {
+        "id": "sn-k5a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Shona?",
+        "questionFr": "Comment dit-on « Samedi » en shona ?",
+        "correctAnswer": "Mugovera",
+        "options": [
+          "Chipiri",
+          "Muvhuro",
+          "Mugovera",
+          "Chitatu"
+        ],
+        "explain": "\"Mugovera\" = Saturday.",
+        "explainFr": "« Mugovera » = Samedi."
+      }
+    ]
+  },
+  {
+    "id": "sn-k5a-3",
+    "stageId": "shona-stage-5",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Deredza! Bargaining",
+    "titleFr": "Deredza ! Marchander",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5a3-q1",
+        "type": "multiple-choice",
+        "question": "The zambia is 30 dollars. You think it is too much. What do you say?",
+        "questionFr": "Le pagne coûte 30 dollars. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "Zvakawandisa, deredza",
+        "options": [
+          "Zvakawandisa, deredza",
+          "Ndipe chenji",
+          "Yakanaka",
+          "Tatenda"
+        ]
+      },
+      {
+        "id": "sn-k5a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Deredza\" mean?",
+        "questionFr": "Que veut dire « Deredza » ?",
+        "correctAnswer": "Lower it",
+        "options": [
+          "I cannot",
+          "Lower it",
+          "It is too much",
+          "A little extra"
+        ],
+        "correctAnswerFr": "Baisse",
+        "optionsFr": [
+          "Je ne peux pas",
+          "Baisse",
+          "C'est trop",
+          "Un petit plus"
+        ],
+        "explain": "\"Deredza\" = Lower it.",
+        "explainFr": "« Deredza » = Baisse."
+      },
+      {
+        "id": "sn-k5a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mbasera\" mean?",
+        "questionFr": "Que veut dire « Mbasera » ?",
+        "correctAnswer": "A little extra",
+        "options": [
+          "It is too much",
+          "A little extra",
+          "To pay",
+          "I cannot"
+        ],
+        "correctAnswerFr": "Un petit plus",
+        "optionsFr": [
+          "C'est trop",
+          "Un petit plus",
+          "Payer",
+          "Je ne peux pas"
+        ],
+        "explain": "\"Mbasera\" = the little extra a seller adds for a good customer.",
+        "explainFr": "« Mbasera » = le petit plus qu'un vendeur ajoute pour un bon client."
+      },
+      {
+        "id": "sn-k5a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndabvuma\" mean?",
+        "questionFr": "Que veut dire « Ndabvuma » ?",
+        "correctAnswer": "I agree, deal",
+        "options": [
+          "It is too much",
+          "Lower it",
+          "I agree, deal",
+          "To pay"
+        ],
+        "correctAnswerFr": "D'accord, marché conclu",
+        "optionsFr": [
+          "C'est trop",
+          "Baisse",
+          "D'accord, marché conclu",
+          "Payer"
+        ],
+        "explain": "\"Ndabvuma\" = I agree, deal.",
+        "explainFr": "« Ndabvuma » = D'accord, marché conclu."
+      },
+      {
+        "id": "sn-k5a3-q5",
+        "type": "multiple-choice",
+        "question": "The seller: \"Handigoni kuderedza.\" What does she mean?",
+        "questionFr": "La vendeuse : « Handigoni kuderedza. » Que veut-elle dire ?",
+        "correctAnswer": "I cannot lower it",
+        "options": [
+          "I cannot lower it",
+          "I will lower it",
+          "It is free",
+          "Come tomorrow"
+        ],
+        "correctAnswerFr": "Je ne peux pas baisser",
+        "optionsFr": [
+          "Je ne peux pas baisser",
+          "Je vais baisser",
+          "C'est gratuit",
+          "Reviens demain"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Handigoni kuderedza."
+        }
+      },
+      {
+        "id": "sn-k5a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Handigoni\" mean?",
+        "questionFr": "Que veut dire « Handigoni » ?",
+        "correctAnswer": "I cannot",
+        "options": [
+          "Lower it",
+          "I cannot",
+          "I agree, deal",
+          "To pay"
+        ],
+        "correctAnswerFr": "Je ne peux pas",
+        "optionsFr": [
+          "Baisse",
+          "Je ne peux pas",
+          "D'accord, marché conclu",
+          "Payer"
+        ],
+        "explain": "\"Handigoni\" = I cannot.",
+        "explainFr": "« Handigoni » = Je ne peux pas."
+      },
+      {
+        "id": "sn-k5a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Zvakawandisa\" mean?",
+        "questionFr": "Que veut dire « Zvakawandisa » ?",
+        "correctAnswer": "It is too much",
+        "options": [
+          "I agree, deal",
+          "It is too much",
+          "Lower it",
+          "I cannot"
+        ],
+        "correctAnswerFr": "C'est trop",
+        "optionsFr": [
+          "D'accord, marché conclu",
+          "C'est trop",
+          "Baisse",
+          "Je ne peux pas"
+        ],
+        "explain": "\"Zvakawandisa\" = It is too much.",
+        "explainFr": "« Zvakawandisa » = C'est trop."
+      },
+      {
+        "id": "sn-k5a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kubhadhara\" mean?",
+        "questionFr": "Que veut dire « Kubhadhara » ?",
+        "correctAnswer": "To pay",
+        "options": [
+          "To pay",
+          "I cannot",
+          "Lower it",
+          "A little extra"
+        ],
+        "correctAnswerFr": "Payer",
+        "optionsFr": [
+          "Payer",
+          "Je ne peux pas",
+          "Baisse",
+          "Un petit plus"
+        ],
+        "explain": "\"Kubhadhara\" = To pay.",
+        "explainFr": "« Kubhadhara » = Payer."
+      },
+      {
+        "id": "sn-k5a3-q9",
+        "type": "multiple-choice",
+        "question": "Rufaro brought things for the shop and says: \"Ndabvuma, bhadhara madhora makumi matatu.\" Pay with $10 notes.",
+        "questionFr": "Rufaro a livré la boutique et dit : « Ndabvuma, bhadhara madhora makumi matatu. » Paie avec des billets de 10 $.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Deal: thirty dollars.",
+        "explainFr": "Marché conclu : trente dollars.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndabvuma, bhadhara madhora makumi matatu.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k5a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"To pay\" in Shona?",
+        "questionFr": "Comment dit-on « Payer » en shona ?",
+        "correctAnswer": "Kubhadhara",
+        "options": [
+          "Kubhadhara",
+          "Mbasera",
+          "Zvakawandisa",
+          "Deredza"
+        ],
+        "explain": "\"Kubhadhara\" = To pay.",
+        "explainFr": "« Kubhadhara » = Payer."
+      },
+      {
+        "id": "sn-k5a3-q11",
+        "type": "type-answer",
+        "question": "Type \"I agree, deal\" in Shona",
+        "questionFr": "Écris « D'accord, marché conclu » en shona",
+        "correctAnswer": "Ndabvuma",
+        "explain": "\"Ndabvuma\" = I agree, deal.",
+        "explainFr": "« Ndabvuma » = D'accord, marché conclu."
+      },
+      {
+        "id": "sn-k5a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little extra\" in Shona?",
+        "questionFr": "Comment dit-on « Un petit plus » en shona ?",
+        "correctAnswer": "Mbasera",
+        "options": [
+          "Ndabvuma",
+          "Deredza",
+          "Zvakawandisa",
+          "Mbasera"
+        ],
+        "explain": "\"Mbasera\" = the little extra a seller adds for a good customer.",
+        "explainFr": "« Mbasera » = le petit plus qu'un vendeur ajoute pour un bon client."
+      },
+      {
+        "id": "sn-k5a3-q13",
+        "type": "multiple-choice",
+        "question": "You buy a lot. You smile and ask for a little extra. What do you say?",
+        "questionFr": "Tu achètes beaucoup. Tu souris et demandes un petit plus. Que dis-tu ?",
+        "correctAnswer": "Ndipe mbasera",
+        "options": [
+          "Ndipe mbasera",
+          "Deredza",
+          "Handigoni",
+          "Zvapera"
+        ]
+      },
+      {
+        "id": "sn-k5a3-q14",
+        "type": "type-answer",
+        "question": "Type \"A little extra\" in Shona",
+        "questionFr": "Écris « Un petit plus » en shona",
+        "correctAnswer": "Mbasera",
+        "explain": "\"Mbasera\" = the little extra a seller adds for a good customer.",
+        "explainFr": "« Mbasera » = le petit plus qu'un vendeur ajoute pour un bon client."
+      },
+      {
+        "id": "sn-k5a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I agree, deal\" in Shona?",
+        "questionFr": "Comment dit-on « D'accord, marché conclu » en shona ?",
+        "correctAnswer": "Ndabvuma",
+        "options": [
+          "Zvakawandisa",
+          "Deredza",
+          "Mbasera",
+          "Ndabvuma"
+        ],
+        "explain": "\"Ndabvuma\" = I agree, deal.",
+        "explainFr": "« Ndabvuma » = D'accord, marché conclu."
+      },
+      {
+        "id": "sn-k5a3-q16",
+        "type": "type-answer",
+        "question": "Type \"Lower it\" in Shona",
+        "questionFr": "Écris « Baisse » en shona",
+        "correctAnswer": "Deredza",
+        "explain": "\"Deredza\" = Lower it.",
+        "explainFr": "« Deredza » = Baisse."
+      },
+      {
+        "id": "sn-k5a3-q17",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba brought things for the shop and says: \"Zvese madhora makumi mashanu.\" Pay with $10 notes.",
+        "questionFr": "Sekuru Shumba a livré la boutique et dit : « Zvese madhora makumi mashanu. » Paie avec des billets de 10 $.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Fifty dollars in all.",
+        "explainFr": "Cinquante dollars en tout.",
+        "act": {
+          "scene": "shop",
+          "line": "Zvese madhora makumi mashanu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k5a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I cannot\" in Shona?",
+        "questionFr": "Comment dit-on « Je ne peux pas » en shona ?",
+        "correctAnswer": "Handigoni",
+        "options": [
+          "Handigoni",
+          "Mbasera",
+          "Deredza",
+          "Kubhadhara"
+        ],
+        "explain": "\"Handigoni\" = I cannot.",
+        "explainFr": "« Handigoni » = Je ne peux pas."
+      },
+      {
+        "id": "sn-k5a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is too much\" in Shona?",
+        "questionFr": "Comment dit-on « C'est trop » en shona ?",
+        "correctAnswer": "Zvakawandisa",
+        "options": [
+          "Zvakawandisa",
+          "Mbasera",
+          "Kubhadhara",
+          "Handigoni"
+        ],
+        "explain": "\"Zvakawandisa\" = It is too much.",
+        "explainFr": "« Zvakawandisa » = C'est trop."
+      },
+      {
+        "id": "sn-k5a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower it\" in Shona?",
+        "questionFr": "Comment dit-on « Baisse » en shona ?",
+        "correctAnswer": "Deredza",
+        "options": [
+          "Mbasera",
+          "Ndabvuma",
+          "Handigoni",
+          "Deredza"
+        ],
+        "explain": "\"Deredza\" = Lower it.",
+        "explainFr": "« Deredza » = Baisse."
+      }
+    ]
+  },
+  {
+    "id": "sn-k5a-4",
+    "stageId": "shona-stage-5",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Musoro, maziso, ruoko: the body",
+    "titleFr": "Musoro, maziso, ruoko : le corps",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Musoro\" mean?",
+        "questionFr": "Que veut dire « Musoro » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Nose",
+          "Leg, foot",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Nez",
+          "Jambe, pied",
+          "Yeux"
+        ],
+        "explain": "\"Musoro\" = Head.",
+        "explainFr": "« Musoro » = Tête."
+      },
+      {
+        "id": "sn-k5a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Bata musoro wako.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Bata musoro wako. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Bata\" = hold, touch; \"musoro wako\" = your head.",
+        "explainFr": "« Bata » = tiens, touche ; « musoro wako » = ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Bata musoro wako.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k5a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Maziso\" mean?",
+        "questionFr": "Que veut dire « Maziso » ?",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Hand, arm",
+          "Ear",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Main, bras",
+          "Oreille",
+          "Yeux"
+        ],
+        "explain": "\"Ziso\" = an eye, \"maziso\" = eyes.",
+        "explainFr": "« Ziso » = un œil, « maziso » = des yeux."
+      },
+      {
+        "id": "sn-k5a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mhino\" mean?",
+        "questionFr": "Que veut dire « Mhino » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Head",
+          "Hand, arm",
+          "Mouth",
+          "Nose"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Tête",
+          "Main, bras",
+          "Bouche",
+          "Nez"
+        ],
+        "explain": "\"Mhino\" = Nose.",
+        "explainFr": "« Mhino » = Nez."
+      },
+      {
+        "id": "sn-k5a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe says: \"Bata maziso ako.\"",
+        "questionFr": "Fais ce que dit Tinashe : « Bata maziso ako. »",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Maziso\" = eyes.",
+        "explainFr": "« Maziso » = yeux.",
+        "act": {
+          "scene": "body",
+          "line": "Bata maziso ako.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k5a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Muromo\" mean?",
+        "questionFr": "Que veut dire « Muromo » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Mouth",
+          "Hand, arm",
+          "Leg, foot",
+          "Head"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Bouche",
+          "Main, bras",
+          "Jambe, pied",
+          "Tête"
+        ],
+        "explain": "\"Muromo\" = Mouth.",
+        "explainFr": "« Muromo » = Bouche."
+      },
+      {
+        "id": "sn-k5a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nzeve\" mean?",
+        "questionFr": "Que veut dire « Nzeve » ?",
+        "correctAnswer": "Ear",
+        "options": [
+          "Ear",
+          "Head",
+          "Hand, arm",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Oreille",
+          "Tête",
+          "Main, bras",
+          "Bouche"
+        ],
+        "explain": "\"Nzeve\" = Ear.",
+        "explainFr": "« Nzeve » = Oreille."
+      },
+      {
+        "id": "sn-k5a4-q8",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Bata mhino yako.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Bata mhino yako. »",
+        "correctAnswer": "Nose",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Mhino\" = nose.",
+        "explainFr": "« Mhino » = nez.",
+        "act": {
+          "scene": "body",
+          "line": "Bata mhino yako.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k5a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ruoko\" mean?",
+        "questionFr": "Que veut dire « Ruoko » ?",
+        "correctAnswer": "Hand, arm",
+        "options": [
+          "Nose",
+          "Mouth",
+          "Ear",
+          "Hand, arm"
+        ],
+        "correctAnswerFr": "Main, bras",
+        "optionsFr": [
+          "Nez",
+          "Bouche",
+          "Oreille",
+          "Main, bras"
+        ],
+        "explain": "\"Ruoko\" = Hand, arm.",
+        "explainFr": "« Ruoko » = Main, bras."
+      },
+      {
+        "id": "sn-k5a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Gumbo\" mean?",
+        "questionFr": "Que veut dire « Gumbo » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Ear",
+          "Hand, arm",
+          "Mouth",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Oreille",
+          "Main, bras",
+          "Bouche",
+          "Jambe, pied"
+        ],
+        "explain": "\"Gumbo\" = Leg, foot.",
+        "explainFr": "« Gumbo » = Jambe, pied."
+      },
+      {
+        "id": "sn-k5a4-q11",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Bata muromo wako.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Bata muromo wako. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Muromo\" = mouth.",
+        "explainFr": "« Muromo » = bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Bata muromo wako.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k5a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Shona?",
+        "questionFr": "Comment dit-on « Tête » en shona ?",
+        "correctAnswer": "Musoro",
+        "options": [
+          "Ruoko",
+          "Mhino",
+          "Musoro",
+          "Gumbo"
+        ],
+        "explain": "\"Musoro\" = Head.",
+        "explainFr": "« Musoro » = Tête."
+      },
+      {
+        "id": "sn-k5a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand, arm\" in Shona?",
+        "questionFr": "Comment dit-on « Main, bras » en shona ?",
+        "correctAnswer": "Ruoko",
+        "options": [
+          "Maziso",
+          "Gumbo",
+          "Muromo",
+          "Ruoko"
+        ],
+        "explain": "\"Ruoko\" = Hand, arm.",
+        "explainFr": "« Ruoko » = Main, bras."
+      },
+      {
+        "id": "sn-k5a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe says: \"Bata nzeve yako.\"",
+        "questionFr": "Fais ce que dit Tinashe : « Bata nzeve yako. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "\"Nzeve\" = ear.",
+        "explainFr": "« Nzeve » = oreille.",
+        "act": {
+          "scene": "body",
+          "line": "Bata nzeve yako.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k5a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Shona?",
+        "questionFr": "Comment dit-on « Bouche » en shona ?",
+        "correctAnswer": "Muromo",
+        "options": [
+          "Musoro",
+          "Muromo",
+          "Gumbo",
+          "Mhino"
+        ],
+        "explain": "\"Muromo\" = Mouth.",
+        "explainFr": "« Muromo » = Bouche."
+      },
+      {
+        "id": "sn-k5a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eyes\" in Shona?",
+        "questionFr": "Comment dit-on « Yeux » en shona ?",
+        "correctAnswer": "Maziso",
+        "options": [
+          "Nzeve",
+          "Ruoko",
+          "Maziso",
+          "Musoro"
+        ],
+        "explain": "\"Ziso\" = an eye, \"maziso\" = eyes.",
+        "explainFr": "« Ziso » = un œil, « maziso » = des yeux."
+      },
+      {
+        "id": "sn-k5a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Ndiratidze ruoko rwako.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Ndiratidze ruoko rwako. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Ndiratidze\" = show me. Ruoko = hand.",
+        "explainFr": "« Ndiratidze » = montre-moi. Ruoko = main.",
+        "act": {
+          "scene": "body",
+          "line": "Ndiratidze ruoko rwako.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k5a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Shona?",
+        "questionFr": "Comment dit-on « Oreille » en shona ?",
+        "correctAnswer": "Nzeve",
+        "options": [
+          "Ruoko",
+          "Nzeve",
+          "Maziso",
+          "Musoro"
+        ],
+        "explain": "\"Nzeve\" = Ear.",
+        "explainFr": "« Nzeve » = Oreille."
+      },
+      {
+        "id": "sn-k5a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Shona?",
+        "questionFr": "Comment dit-on « Nez » en shona ?",
+        "correctAnswer": "Mhino",
+        "options": [
+          "Mhino",
+          "Maziso",
+          "Nzeve",
+          "Muromo"
+        ],
+        "explain": "\"Mhino\" = Nose.",
+        "explainFr": "« Mhino » = Nez."
+      },
+      {
+        "id": "sn-k5a4-q20",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Bata gumbo rako.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Bata gumbo rako. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "\"Gumbo\" = leg and foot.",
+        "explainFr": "« Gumbo » = jambe et pied.",
+        "act": {
+          "scene": "body",
+          "line": "Bata gumbo rako.",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k5a-5",
+    "stageId": "shona-stage-5",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the market chest",
+    "titleFr": "Révision : le coffre du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eyes\" in Shona?",
+        "questionFr": "Comment dit-on « Yeux » en shona ?",
+        "correctAnswer": "Maziso",
+        "options": [
+          "Nzeve",
+          "Ruoko",
+          "Maziso",
+          "Musoro"
+        ],
+        "explain": "\"Ziso\" = an eye, \"maziso\" = eyes.",
+        "explainFr": "« Ziso » = un œil, « maziso » = des yeux."
+      },
+      {
+        "id": "sn-k5a5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Dhuku rakanaka, ndapota.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Dhuku rakanaka, ndapota. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Rakanaka\" = pretty: the pretty head-tie.",
+        "explainFr": "« Rakanaka » = joli : le joli foulard.",
+        "act": {
+          "scene": "cloth",
+          "line": "Dhuku rakanaka, ndapota.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k5a5-q3",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba brought things for the shop and says: \"Zvese madhora makumi mashanu.\" Pay with $10 notes.",
+        "questionFr": "Sekuru Shumba a livré la boutique et dit : « Zvese madhora makumi mashanu. » Paie avec des billets de 10 $.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Fifty dollars in all.",
+        "explainFr": "Cinquante dollars en tout.",
+        "act": {
+          "scene": "shop",
+          "line": "Zvese madhora makumi mashanu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k5a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Shona?",
+        "questionFr": "Comment dit-on « Tête » en shona ?",
+        "correctAnswer": "Musoro",
+        "options": [
+          "Ruoko",
+          "Mhino",
+          "Musoro",
+          "Gumbo"
+        ],
+        "explain": "\"Musoro\" = Head.",
+        "explainFr": "« Musoro » = Tête."
+      },
+      {
+        "id": "sn-k5a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Gumbo\" mean?",
+        "questionFr": "Que veut dire « Gumbo » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Ear",
+          "Hand, arm",
+          "Mouth",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Oreille",
+          "Main, bras",
+          "Bouche",
+          "Jambe, pied"
+        ],
+        "explain": "\"Gumbo\" = Leg, foot.",
+        "explainFr": "« Gumbo » = Jambe, pied."
+      },
+      {
+        "id": "sn-k5a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Shona?",
+        "questionFr": "Comment dit-on « Achète » en shona ?",
+        "correctAnswer": "Tenga",
+        "options": [
+          "Musika mukuru",
+          "Kupfeka",
+          "Tenga",
+          "Mutengi"
+        ],
+        "explain": "\"Tenga\" = Buy.",
+        "explainFr": "« Tenga » = Achète."
+      },
+      {
+        "id": "sn-k5a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Shona?",
+        "questionFr": "Comment dit-on « Vendredi » en shona ?",
+        "correctAnswer": "Chishanu",
+        "options": [
+          "Chitatu",
+          "China",
+          "Chishanu",
+          "Svondo"
+        ],
+        "explain": "\"Chishanu\" = Friday.",
+        "explainFr": "« Chishanu » = Vendredi."
+      },
+      {
+        "id": "sn-k5a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday, week\" in Shona?",
+        "questionFr": "Comment dit-on « Dimanche, semaine » en shona ?",
+        "correctAnswer": "Svondo",
+        "options": [
+          "Mugovera",
+          "Svondo",
+          "Muvhuro",
+          "China"
+        ],
+        "explain": "\"Svondo\" = Sunday, the day of church; it also means a week.",
+        "explainFr": "« Svondo » = dimanche, le jour de l'église ; il veut aussi dire une semaine."
+      },
+      {
+        "id": "sn-k5a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pocket, small bag\" in Shona?",
+        "questionFr": "Comment dit-on « Poche, petit sac » en shona ?",
+        "correctAnswer": "Homwe",
+        "options": [
+          "Kupfeka",
+          "Musika mukuru",
+          "Homwe",
+          "Mutengi"
+        ],
+        "explain": "\"Homwe\" = Pocket, small bag.",
+        "explainFr": "« Homwe » = Poche, petit sac."
+      },
+      {
+        "id": "sn-k5a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Homwe\" mean?",
+        "questionFr": "Que veut dire « Homwe » ?",
+        "correctAnswer": "Pocket, small bag",
+        "options": [
+          "Clothes",
+          "Pocket, small bag",
+          "To wear, to dress",
+          "The big market"
+        ],
+        "correctAnswerFr": "Poche, petit sac",
+        "optionsFr": [
+          "Vêtements",
+          "Poche, petit sac",
+          "S'habiller, porter",
+          "Le grand marché"
+        ],
+        "explain": "\"Homwe\" = Pocket, small bag.",
+        "explainFr": "« Homwe » = Poche, petit sac."
+      },
+      {
+        "id": "sn-k5a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To pay\" in Shona?",
+        "questionFr": "Comment dit-on « Payer » en shona ?",
+        "correctAnswer": "Kubhadhara",
+        "options": [
+          "Kubhadhara",
+          "Mbasera",
+          "Zvakawandisa",
+          "Deredza"
+        ],
+        "explain": "\"Kubhadhara\" = To pay.",
+        "explainFr": "« Kubhadhara » = Payer."
+      },
+      {
+        "id": "sn-k5a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Mugovera\" mean?",
+        "questionFr": "Que veut dire « Mugovera » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Tuesday",
+          "Wednesday",
+          "Friday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Mardi",
+          "Mercredi",
+          "Vendredi",
+          "Samedi"
+        ],
+        "explain": "\"Mugovera\" = Saturday.",
+        "explainFr": "« Mugovera » = Samedi."
+      },
+      {
+        "id": "sn-k5a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Shona?",
+        "questionFr": "Comment dit-on « Mercredi » en shona ?",
+        "correctAnswer": "Chitatu",
+        "options": [
+          "Chishanu",
+          "Chitatu",
+          "Svondo",
+          "Chipiri"
+        ],
+        "explain": "\"Chitatu\" = Wednesday.",
+        "explainFr": "« Chitatu » = Mercredi."
+      },
+      {
+        "id": "sn-k5a5-q14",
+        "type": "type-answer",
+        "question": "Type \"Monday\" in Shona",
+        "questionFr": "Écris « Lundi » en shona",
+        "correctAnswer": "Muvhuro",
+        "explain": "\"Muvhuro\" = Monday: the day the week opens.",
+        "explainFr": "« Muvhuro » = lundi : le jour où la semaine s'ouvre."
+      },
+      {
+        "id": "sn-k5a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Musoro\" mean?",
+        "questionFr": "Que veut dire « Musoro » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Nose",
+          "Leg, foot",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Nez",
+          "Jambe, pied",
+          "Yeux"
+        ],
+        "explain": "\"Musoro\" = Head.",
+        "explainFr": "« Musoro » = Tête."
+      },
+      {
+        "id": "sn-k5a5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Bata mhino yako.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Bata mhino yako. »",
+        "correctAnswer": "Nose",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Mhino\" = nose.",
+        "explainFr": "« Mhino » = nez.",
+        "act": {
+          "scene": "body",
+          "line": "Bata mhino yako.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k5a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is too much\" in Shona?",
+        "questionFr": "Comment dit-on « C'est trop » en shona ?",
+        "correctAnswer": "Zvakawandisa",
+        "options": [
+          "Zvakawandisa",
+          "Mbasera",
+          "Kubhadhara",
+          "Handigoni"
+        ],
+        "explain": "\"Zvakawandisa\" = It is too much.",
+        "explainFr": "« Zvakawandisa » = C'est trop."
+      },
+      {
+        "id": "sn-k5a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I agree, deal\" in Shona?",
+        "questionFr": "Comment dit-on « D'accord, marché conclu » en shona ?",
+        "correctAnswer": "Ndabvuma",
+        "options": [
+          "Zvakawandisa",
+          "Deredza",
+          "Mbasera",
+          "Ndabvuma"
+        ],
+        "explain": "\"Ndabvuma\" = I agree, deal.",
+        "explainFr": "« Ndabvuma » = D'accord, marché conclu."
+      },
+      {
+        "id": "sn-k5a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer\" in Shona?",
+        "questionFr": "Comment dit-on « Client » en shona ?",
+        "correctAnswer": "Mutengi",
+        "options": [
+          "Musika mukuru",
+          "Tenga",
+          "Zvipfeko",
+          "Mutengi"
+        ],
+        "explain": "\"Mutengi\" = customer (the one who buys); \"mutengesi\" = seller.",
+        "explainFr": "« Mutengi » = client (celui qui achète) ; « mutengesi » = vendeur."
+      },
+      {
+        "id": "sn-k5a5-q20",
+        "type": "type-answer",
+        "question": "Type \"A little extra\" in Shona",
+        "questionFr": "Écris « Un petit plus » en shona",
+        "correctAnswer": "Mbasera",
+        "explain": "\"Mbasera\" = the little extra a seller adds for a good customer.",
+        "explainFr": "« Mbasera » = le petit plus qu'un vendeur ajoute pour un bon client."
+      }
+    ]
+  },
+  {
+    "id": "sn-k5a-6",
+    "stageId": "shona-stage-5",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A Saturday at the big market",
+    "titleFr": "Un samedi au grand marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5a6-q1",
+        "type": "multiple-choice",
+        "question": "Saturday morning: Rufaro says \"Ngatiende kumusika mukuru!\" What does she want?",
+        "questionFr": "Samedi matin : Rufaro dit « Ngatiende kumusika mukuru ! » Que veut-elle ?",
+        "correctAnswer": "To go to the big market",
+        "options": [
+          "To go to the big market",
+          "To sleep",
+          "To cook",
+          "To go to school"
+        ],
+        "correctAnswerFr": "Aller au grand marché",
+        "optionsFr": [
+          "Aller au grand marché",
+          "Dormir",
+          "Cuisiner",
+          "Aller à l'école"
+        ],
+        "explain": "\"Ngatiende\" = let us go.",
+        "explainFr": "« Ngatiende » = allons-y.",
+        "talk": {
+          "who": "ada",
+          "line": "Ngatiende kumusika mukuru!",
+          "wave": true
+        }
+      },
+      {
+        "id": "sn-k5a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Muvhuro\" mean?",
+        "questionFr": "Que veut dire « Muvhuro » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Sunday, week",
+          "Saturday",
+          "Monday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Dimanche, semaine",
+          "Samedi",
+          "Lundi",
+          "Mardi"
+        ],
+        "explain": "\"Muvhuro\" = Monday: the day the week opens.",
+        "explainFr": "« Muvhuro » = lundi : le jour où la semaine s'ouvre."
+      },
+      {
+        "id": "sn-k5a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Shona?",
+        "questionFr": "Comment dit-on « Mardi » en shona ?",
+        "correctAnswer": "Chipiri",
+        "options": [
+          "Muvhuro",
+          "Mugovera",
+          "Chishanu",
+          "Chipiri"
+        ],
+        "explain": "\"Chipiri\" = the second (day).",
+        "explainFr": "« Chipiri » = le deuxième (jour)."
+      },
+      {
+        "id": "sn-k5a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndapota, ndipe zambia.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndapota, ndipe zambia. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The zambia.",
+        "explainFr": "Le pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndapota, ndipe zambia.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k5a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Maziso\" mean?",
+        "questionFr": "Que veut dire « Maziso » ?",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Hand, arm",
+          "Ear",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Main, bras",
+          "Oreille",
+          "Yeux"
+        ],
+        "explain": "\"Ziso\" = an eye, \"maziso\" = eyes.",
+        "explainFr": "« Ziso » = un œil, « maziso » = des yeux."
+      },
+      {
+        "id": "sn-k5a6-q6",
+        "type": "multiple-choice",
+        "question": "The family goes to church on Sunday. Which day?",
+        "questionFr": "La famille va à l'église le dimanche. Quel jour ?",
+        "correctAnswer": "Svondo",
+        "options": [
+          "Svondo",
+          "Mugovera",
+          "Muvhuro",
+          "China"
+        ]
+      },
+      {
+        "id": "sn-k5a6-q7",
+        "type": "multiple-choice",
+        "question": "Too dear! What do you say?",
+        "questionFr": "Trop cher ! Que dis-tu ?",
+        "correctAnswer": "Zvakawandisa, deredza",
+        "options": [
+          "Zvakawandisa, deredza",
+          "Ndipe chenji",
+          "Handigoni",
+          "Ngatiende"
+        ]
+      },
+      {
+        "id": "sn-k5a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gumbo\" mean?",
+        "questionFr": "Que veut dire « Gumbo » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Ear",
+          "Hand, arm",
+          "Mouth",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Oreille",
+          "Main, bras",
+          "Bouche",
+          "Jambe, pied"
+        ],
+        "explain": "\"Gumbo\" = Leg, foot.",
+        "explainFr": "« Gumbo » = Jambe, pied."
+      },
+      {
+        "id": "sn-k5a6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Chitatu\" mean?",
+        "questionFr": "Que veut dire « Chitatu » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Tuesday",
+          "Thursday",
+          "Friday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Mardi",
+          "Jeudi",
+          "Vendredi",
+          "Mercredi"
+        ],
+        "explain": "\"Chitatu\" = Wednesday.",
+        "explainFr": "« Chitatu » = Mercredi."
+      },
+      {
+        "id": "sn-k5a6-q10",
+        "type": "multiple-choice",
+        "question": "Rufaro brought things for the shop and says: \"Ndabvuma, madhora makumi mana.\" Pay with $10 notes.",
+        "questionFr": "Rufaro a livré la boutique et dit : « Ndabvuma, madhora makumi mana. » Paie avec des billets de 10 $.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty dollars.",
+        "explainFr": "Quarante dollars.",
+        "act": {
+          "scene": "shop",
+          "line": "Ndabvuma, madhora makumi mana.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k5a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday, week\" in Shona?",
+        "questionFr": "Comment dit-on « Dimanche, semaine » en shona ?",
+        "correctAnswer": "Svondo",
+        "options": [
+          "Mugovera",
+          "Svondo",
+          "Muvhuro",
+          "China"
+        ],
+        "explain": "\"Svondo\" = Sunday, the day of church; it also means a week.",
+        "explainFr": "« Svondo » = dimanche, le jour de l'église ; il veut aussi dire une semaine."
+      },
+      {
+        "id": "sn-k5a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Shona?",
+        "questionFr": "Comment dit-on « Samedi » en shona ?",
+        "correctAnswer": "Mugovera",
+        "options": [
+          "Chipiri",
+          "Muvhuro",
+          "Mugovera",
+          "Chitatu"
+        ],
+        "explain": "\"Mugovera\" = Saturday.",
+        "explainFr": "« Mugovera » = Samedi."
+      },
+      {
+        "id": "sn-k5a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Vanhu vakawanda! Ndiratidze ruoko rwako.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Vanhu vakawanda! Ndiratidze ruoko rwako. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: give Sekuru your hand so you don't get lost.",
+        "explainFr": "Grande foule : donne la main à Sekuru pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "Vanhu vakawanda! Ndiratidze ruoko rwako.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k5a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Handigoni\" mean?",
+        "questionFr": "Que veut dire « Handigoni » ?",
+        "correctAnswer": "I cannot",
+        "options": [
+          "Lower it",
+          "I cannot",
+          "I agree, deal",
+          "To pay"
+        ],
+        "correctAnswerFr": "Je ne peux pas",
+        "optionsFr": [
+          "Baisse",
+          "Je ne peux pas",
+          "D'accord, marché conclu",
+          "Payer"
+        ],
+        "explain": "\"Handigoni\" = I cannot.",
+        "explainFr": "« Handigoni » = Je ne peux pas."
+      },
+      {
+        "id": "sn-k5a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I agree, deal\" in Shona?",
+        "questionFr": "Comment dit-on « D'accord, marché conclu » en shona ?",
+        "correctAnswer": "Ndabvuma",
+        "options": [
+          "Zvakawandisa",
+          "Deredza",
+          "Mbasera",
+          "Ndabvuma"
+        ],
+        "explain": "\"Ndabvuma\" = I agree, deal.",
+        "explainFr": "« Ndabvuma » = D'accord, marché conclu."
+      },
+      {
+        "id": "sn-k5a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndinoda shangu idzi.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndinoda shangu idzi. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "New shoes for Tinashe.",
+        "explainFr": "Des chaussures pour Tinashe.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndinoda shangu idzi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k5a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Shona?",
+        "questionFr": "Comment dit-on « Jeudi » en shona ?",
+        "correctAnswer": "China",
+        "options": [
+          "China",
+          "Chishanu",
+          "Mugovera",
+          "Chipiri"
+        ],
+        "explain": "\"China\" = Thursday.",
+        "explainFr": "« China » = Jeudi."
+      },
+      {
+        "id": "sn-k5a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little extra\" in Shona?",
+        "questionFr": "Comment dit-on « Un petit plus » en shona ?",
+        "correctAnswer": "Mbasera",
+        "options": [
+          "Ndabvuma",
+          "Deredza",
+          "Zvakawandisa",
+          "Mbasera"
+        ],
+        "explain": "\"Mbasera\" = the little extra a seller adds for a good customer.",
+        "explainFr": "« Mbasera » = le petit plus qu'un vendeur ajoute pour un bon client."
+      },
+      {
+        "id": "sn-k5a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand, arm\" in Shona?",
+        "questionFr": "Comment dit-on « Main, bras » en shona ?",
+        "correctAnswer": "Ruoko",
+        "options": [
+          "Maziso",
+          "Gumbo",
+          "Muromo",
+          "Ruoko"
+        ],
+        "explain": "\"Ruoko\" = Hand, arm.",
+        "explainFr": "« Ruoko » = Main, bras."
+      },
+      {
+        "id": "sn-k5a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ruoko\" mean?",
+        "questionFr": "Que veut dire « Ruoko » ?",
+        "correctAnswer": "Hand, arm",
+        "options": [
+          "Nose",
+          "Mouth",
+          "Ear",
+          "Hand, arm"
+        ],
+        "correctAnswerFr": "Main, bras",
+        "optionsFr": [
+          "Nez",
+          "Bouche",
+          "Oreille",
+          "Main, bras"
+        ],
+        "explain": "\"Ruoko\" = Hand, arm.",
+        "explainFr": "« Ruoko » = Main, bras."
+      }
+    ]
+  },
+  {
+    "id": "sn-k5a-7",
+    "stageId": "shona-stage-5",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The market test",
+    "titleFr": "L'épreuve du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5a7-q1",
+        "type": "multiple-choice",
+        "question": "The market test. A seller asks 50 dollars for a shirt worth 30. Best answer?",
+        "questionFr": "L'épreuve du marché. Une vendeuse demande 50 dollars pour une chemise qui en vaut 30. Meilleure réponse ?",
+        "correctAnswer": "Zvinodhura, deredza zvishoma",
+        "options": [
+          "Zvinodhura, deredza zvishoma",
+          "Ndabvuma, ndipe",
+          "Handidi hembe",
+          "Ndipe chenji"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Madhora makumi mashanu!"
+        }
+      },
+      {
+        "id": "sn-k5a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Shona?",
+        "questionFr": "Comment dit-on « Bouche » en shona ?",
+        "correctAnswer": "Muromo",
+        "options": [
+          "Musoro",
+          "Muromo",
+          "Gumbo",
+          "Mhino"
+        ],
+        "explain": "\"Muromo\" = Mouth.",
+        "explainFr": "« Muromo » = Bouche."
+      },
+      {
+        "id": "sn-k5a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Shona?",
+        "questionFr": "Comment dit-on « Tête » en shona ?",
+        "correctAnswer": "Musoro",
+        "options": [
+          "Ruoko",
+          "Mhino",
+          "Musoro",
+          "Gumbo"
+        ],
+        "explain": "\"Musoro\" = Head.",
+        "explainFr": "« Musoro » = Tête."
+      },
+      {
+        "id": "sn-k5a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Mutengi\" mean?",
+        "questionFr": "Que veut dire « Mutengi » ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "To wear, to dress",
+          "The big market",
+          "Customer",
+          "Pocket, small bag"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "S'habiller, porter",
+          "Le grand marché",
+          "Client",
+          "Poche, petit sac"
+        ],
+        "explain": "\"Mutengi\" = customer (the one who buys); \"mutengesi\" = seller.",
+        "explainFr": "« Mutengi » = client (celui qui achète) ; « mutengesi » = vendeur."
+      },
+      {
+        "id": "sn-k5a7-m4",
+        "type": "multiple-choice",
+        "question": "The zambia is 30 dollars. You think it is too much. What do you say?",
+        "questionFr": "Le pagne coûte 30 dollars. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "Zvakawandisa, deredza",
+        "options": [
+          "Zvakawandisa, deredza",
+          "Ndipe chenji",
+          "Yakanaka",
+          "Tatenda"
+        ]
+      },
+      {
+        "id": "sn-k5a7-m5",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndinoda shangu idzi.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndinoda shangu idzi. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "New shoes for Tinashe.",
+        "explainFr": "Des chaussures pour Tinashe.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndinoda shangu idzi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k5a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little extra\" in Shona?",
+        "questionFr": "Comment dit-on « Un petit plus » en shona ?",
+        "correctAnswer": "Mbasera",
+        "options": [
+          "Ndabvuma",
+          "Deredza",
+          "Zvakawandisa",
+          "Mbasera"
+        ],
+        "explain": "\"Mbasera\" = the little extra a seller adds for a good customer.",
+        "explainFr": "« Mbasera » = le petit plus qu'un vendeur ajoute pour un bon client."
+      },
+      {
+        "id": "sn-k5a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Chipiri\" mean?",
+        "questionFr": "Que veut dire « Chipiri » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Tuesday",
+          "Wednesday",
+          "Saturday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Mardi",
+          "Mercredi",
+          "Samedi",
+          "Lundi"
+        ],
+        "explain": "\"Chipiri\" = the second (day).",
+        "explainFr": "« Chipiri » = le deuxième (jour)."
+      },
+      {
+        "id": "sn-k5a7-m8",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Vanhu vakawanda! Ndiratidze ruoko rwako.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Vanhu vakawanda! Ndiratidze ruoko rwako. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: give Sekuru your hand so you don't get lost.",
+        "explainFr": "Grande foule : donne la main à Sekuru pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "Vanhu vakawanda! Ndiratidze ruoko rwako.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k5a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Zvakawandisa\" mean?",
+        "questionFr": "Que veut dire « Zvakawandisa » ?",
+        "correctAnswer": "It is too much",
+        "options": [
+          "I agree, deal",
+          "It is too much",
+          "Lower it",
+          "I cannot"
+        ],
+        "correctAnswerFr": "C'est trop",
+        "optionsFr": [
+          "D'accord, marché conclu",
+          "C'est trop",
+          "Baisse",
+          "Je ne peux pas"
+        ],
+        "explain": "\"Zvakawandisa\" = It is too much.",
+        "explainFr": "« Zvakawandisa » = C'est trop."
+      },
+      {
+        "id": "sn-k5a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Shona?",
+        "questionFr": "Comment dit-on « Samedi » en shona ?",
+        "correctAnswer": "Mugovera",
+        "options": [
+          "Chipiri",
+          "Muvhuro",
+          "Mugovera",
+          "Chitatu"
+        ],
+        "explain": "\"Mugovera\" = Saturday.",
+        "explainFr": "« Mugovera » = Samedi."
+      },
+      {
+        "id": "sn-k5a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Musoro\" mean?",
+        "questionFr": "Que veut dire « Musoro » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Nose",
+          "Leg, foot",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Nez",
+          "Jambe, pied",
+          "Yeux"
+        ],
+        "explain": "\"Musoro\" = Head.",
+        "explainFr": "« Musoro » = Tête."
+      },
+      {
+        "id": "sn-k5a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Mugovera\" mean?",
+        "questionFr": "Que veut dire « Mugovera » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Tuesday",
+          "Wednesday",
+          "Friday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Mardi",
+          "Mercredi",
+          "Vendredi",
+          "Samedi"
+        ],
+        "explain": "\"Mugovera\" = Saturday.",
+        "explainFr": "« Mugovera » = Samedi."
+      },
+      {
+        "id": "sn-k5a7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Tenga\" mean?",
+        "questionFr": "Que veut dire « Tenga » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "To wear, to dress",
+          "Pocket, small bag",
+          "Buy",
+          "Customer"
+        ],
+        "correctAnswerFr": "Achète",
+        "optionsFr": [
+          "S'habiller, porter",
+          "Poche, petit sac",
+          "Achète",
+          "Client"
+        ],
+        "explain": "\"Tenga\" = Buy.",
+        "explainFr": "« Tenga » = Achète."
+      },
+      {
+        "id": "sn-k5a7-m14",
+        "type": "multiple-choice",
+        "question": "The family goes to church on Sunday. Which day?",
+        "questionFr": "La famille va à l'église le dimanche. Quel jour ?",
+        "correctAnswer": "Svondo",
+        "options": [
+          "Svondo",
+          "Mugovera",
+          "Muvhuro",
+          "China"
+        ]
+      },
+      {
+        "id": "sn-k5a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pocket, small bag\" in Shona?",
+        "questionFr": "Comment dit-on « Poche, petit sac » en shona ?",
+        "correctAnswer": "Homwe",
+        "options": [
+          "Kupfeka",
+          "Musika mukuru",
+          "Homwe",
+          "Mutengi"
+        ],
+        "explain": "\"Homwe\" = Pocket, small bag.",
+        "explainFr": "« Homwe » = Poche, petit sac."
+      },
+      {
+        "id": "sn-k5a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Shona?",
+        "questionFr": "Comment dit-on « Nez » en shona ?",
+        "correctAnswer": "Mhino",
+        "options": [
+          "Mhino",
+          "Maziso",
+          "Nzeve",
+          "Muromo"
+        ],
+        "explain": "\"Mhino\" = Nose.",
+        "explainFr": "« Mhino » = Nez."
+      },
+      {
+        "id": "sn-k5a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Shona?",
+        "questionFr": "Comment dit-on « Achète » en shona ?",
+        "correctAnswer": "Tenga",
+        "options": [
+          "Musika mukuru",
+          "Kupfeka",
+          "Tenga",
+          "Mutengi"
+        ],
+        "explain": "\"Tenga\" = Buy.",
+        "explainFr": "« Tenga » = Achète."
+      },
+      {
+        "id": "sn-k5a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I cannot\" in Shona?",
+        "questionFr": "Comment dit-on « Je ne peux pas » en shona ?",
+        "correctAnswer": "Handigoni",
+        "options": [
+          "Handigoni",
+          "Mbasera",
+          "Deredza",
+          "Kubhadhara"
+        ],
+        "explain": "\"Handigoni\" = I cannot.",
+        "explainFr": "« Handigoni » = Je ne peux pas."
+      },
+      {
+        "id": "sn-k5a7-q20",
+        "type": "multiple-choice",
+        "question": "The seller laughs: \"Uri mwana wemusika!\" What are you?",
+        "questionFr": "La vendeuse rit : « Uri mwana wemusika ! » Que es-tu ?",
+        "correctAnswer": "A child of the market",
+        "options": [
+          "A child of the market",
+          "A stranger",
+          "A drummer",
+          "A teacher"
+        ],
+        "correctAnswerFr": "Un enfant du marché",
+        "optionsFr": [
+          "Un enfant du marché",
+          "Un étranger",
+          "Un tambourineur",
+          "Un enseignant"
+        ],
+        "explain": "\"Mwana wemusika\" = child of the market: your title for this stage!",
+        "explainFr": "« Mwana wemusika » = enfant du marché : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Uri mwana wemusika!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k5b-1",
+    "stageId": "shona-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ndiri kurwara: I am sick",
+    "titleFr": "Ndiri kurwara : je suis malade",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5b1-q1",
+        "type": "multiple-choice",
+        "question": "Tinashe looks pale: \"Ndiri kurwara.\" What is wrong?",
+        "questionFr": "Tinashe est pâle : « Ndiri kurwara. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "He is sick",
+        "options": [
+          "He is sick",
+          "He is hungry",
+          "He is happy",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il est malade",
+        "optionsFr": [
+          "Il est malade",
+          "Il a faim",
+          "Il est content",
+          "Il est en retard"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ndiri kurwara..."
+        }
+      },
+      {
+        "id": "sn-k5b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndiri kurwara\" mean?",
+        "questionFr": "Que veut dire « Ndiri kurwara » ?",
+        "correctAnswer": "I am sick",
+        "options": [
+          "I am sick",
+          "Fever",
+          "Sickness",
+          "I am well, strong"
+        ],
+        "correctAnswerFr": "Je suis malade",
+        "optionsFr": [
+          "Je suis malade",
+          "Fièvre",
+          "Maladie",
+          "Je vais bien, je suis fort"
+        ],
+        "explain": "\"Kurwara\" = to be sick: \"ndiri kurwara\" = I am sick.",
+        "explainFr": "« Kurwara » = être malade : « ndiri kurwara » = je suis malade."
+      },
+      {
+        "id": "sn-k5b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Chirwere\" mean?",
+        "questionFr": "Que veut dire « Chirwere » ?",
+        "correctAnswer": "Sickness",
+        "options": [
+          "I am well, strong",
+          "Sickness",
+          "I am sick",
+          "Body"
+        ],
+        "correctAnswerFr": "Maladie",
+        "optionsFr": [
+          "Je vais bien, je suis fort",
+          "Maladie",
+          "Je suis malade",
+          "Corps"
+        ],
+        "explain": "\"Chirwere\" = Sickness.",
+        "explainFr": "« Chirwere » = Maladie."
+      },
+      {
+        "id": "sn-k5b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Fivha\" mean?",
+        "questionFr": "Que veut dire « Fivha » ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "I am tired",
+          "I am well, strong",
+          "Sickness",
+          "Fever"
+        ],
+        "correctAnswerFr": "Fièvre",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Je vais bien, je suis fort",
+          "Maladie",
+          "Fièvre"
+        ],
+        "explain": "\"Fivha\" = fever (often malaria in the rainy season).",
+        "explainFr": "« Fivha » = fièvre (souvent le paludisme à la saison des pluies)."
+      },
+      {
+        "id": "sn-k5b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Bata musoro wako. Unopisa here?\"",
+        "questionFr": "Fais ce que dit Rufaro : « Bata musoro wako. Unopisa here? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot body can mean fivha (fever).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Un corps chaud peut vouloir dire la fièvre.",
+        "act": {
+          "scene": "body",
+          "line": "Bata musoro wako. Unopisa here?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k5b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndaneta\" mean?",
+        "questionFr": "Que veut dire « Ndaneta » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "Sickness",
+          "I am tired",
+          "I am sick",
+          "Fever"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Maladie",
+          "Je suis fatigué",
+          "Je suis malade",
+          "Fièvre"
+        ],
+        "explain": "\"Ndaneta\" = I am tired.",
+        "explainFr": "« Ndaneta » = Je suis fatigué."
+      },
+      {
+        "id": "sn-k5b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Muviri\" mean?",
+        "questionFr": "Que veut dire « Muviri » ?",
+        "correctAnswer": "Body",
+        "options": [
+          "Body",
+          "Fever",
+          "I am well, strong",
+          "I am sick"
+        ],
+        "correctAnswerFr": "Corps",
+        "optionsFr": [
+          "Corps",
+          "Fièvre",
+          "Je vais bien, je suis fort",
+          "Je suis malade"
+        ],
+        "explain": "\"Muviri\" = Body.",
+        "explainFr": "« Muviri » = Corps."
+      },
+      {
+        "id": "sn-k5b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndakasimba\" mean?",
+        "questionFr": "Que veut dire « Ndakasimba » ?",
+        "correctAnswer": "I am well, strong",
+        "options": [
+          "I am well, strong",
+          "I am sick",
+          "Fever",
+          "Body"
+        ],
+        "correctAnswerFr": "Je vais bien, je suis fort",
+        "optionsFr": [
+          "Je vais bien, je suis fort",
+          "Je suis malade",
+          "Fièvre",
+          "Corps"
+        ],
+        "explain": "\"Ndakasimba\" = I am well, strong.",
+        "explainFr": "« Ndakasimba » = Je vais bien, je suis fort."
+      },
+      {
+        "id": "sn-k5b1-q9",
+        "type": "multiple-choice",
+        "question": "Rufaro asks \"Wakadii?\" You feel fine and strong. What do you say?",
+        "questionFr": "Rufaro demande « Wakadii ? » Tu vas bien. Que dis-tu ?",
+        "correctAnswer": "Ndakasimba",
+        "options": [
+          "Ndakasimba",
+          "Ndiri kurwara",
+          "Ndaneta",
+          "Chirwere"
+        ]
+      },
+      {
+        "id": "sn-k5b1-q10",
+        "type": "type-answer",
+        "question": "Type \"I am sick\" in Shona",
+        "questionFr": "Écris « Je suis malade » en shona",
+        "correctAnswer": "Ndiri kurwara",
+        "explain": "\"Kurwara\" = to be sick: \"ndiri kurwara\" = I am sick.",
+        "explainFr": "« Kurwara » = être malade : « ndiri kurwara » = je suis malade."
+      },
+      {
+        "id": "sn-k5b1-q11",
+        "type": "type-answer",
+        "question": "Type \"Sickness\" in Shona",
+        "questionFr": "Écris « Maladie » en shona",
+        "correctAnswer": "Chirwere",
+        "explain": "\"Chirwere\" = Sickness.",
+        "explainFr": "« Chirwere » = Maladie."
+      },
+      {
+        "id": "sn-k5b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am sick\" in Shona?",
+        "questionFr": "Comment dit-on « Je suis malade » en shona ?",
+        "correctAnswer": "Ndiri kurwara",
+        "options": [
+          "Ndakasimba",
+          "Muviri",
+          "Fivha",
+          "Ndiri kurwara"
+        ],
+        "explain": "\"Kurwara\" = to be sick: \"ndiri kurwara\" = I am sick.",
+        "explainFr": "« Kurwara » = être malade : « ndiri kurwara » = je suis malade."
+      },
+      {
+        "id": "sn-k5b1-q13",
+        "type": "multiple-choice",
+        "question": "\"Fivha\" is common in the rainy season. What is it?",
+        "questionFr": "« Fivha » est courant à la saison des pluies. Qu'est-ce que c'est ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "Fever",
+          "A food",
+          "A dance",
+          "A cloth"
+        ],
+        "correctAnswerFr": "La fièvre",
+        "optionsFr": [
+          "La fièvre",
+          "Un plat",
+          "Une danse",
+          "Un tissu"
+        ]
+      },
+      {
+        "id": "sn-k5b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am well, strong\" in Shona?",
+        "questionFr": "Comment dit-on « Je vais bien, je suis fort » en shona ?",
+        "correctAnswer": "Ndakasimba",
+        "options": [
+          "Muviri",
+          "Fivha",
+          "Ndakasimba",
+          "Ndiri kurwara"
+        ],
+        "explain": "\"Ndakasimba\" = I am well, strong.",
+        "explainFr": "« Ndakasimba » = Je vais bien, je suis fort."
+      },
+      {
+        "id": "sn-k5b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Body\" in Shona?",
+        "questionFr": "Comment dit-on « Corps » en shona ?",
+        "correctAnswer": "Muviri",
+        "options": [
+          "Ndakasimba",
+          "Ndiri kurwara",
+          "Muviri",
+          "Chirwere"
+        ],
+        "explain": "\"Muviri\" = Body.",
+        "explainFr": "« Muviri » = Corps."
+      },
+      {
+        "id": "sn-k5b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sickness\" in Shona?",
+        "questionFr": "Comment dit-on « Maladie » en shona ?",
+        "correctAnswer": "Chirwere",
+        "options": [
+          "Ndiri kurwara",
+          "Chirwere",
+          "Ndakasimba",
+          "Fivha"
+        ],
+        "explain": "\"Chirwere\" = Sickness.",
+        "explainFr": "« Chirwere » = Maladie."
+      },
+      {
+        "id": "sn-k5b1-q17",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "Ndaneta"
+      },
+      {
+        "id": "sn-k5b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fever\" in Shona?",
+        "questionFr": "Comment dit-on « Fièvre » en shona ?",
+        "correctAnswer": "Fivha",
+        "options": [
+          "Chirwere",
+          "Muviri",
+          "Fivha",
+          "Ndiri kurwara"
+        ],
+        "explain": "\"Fivha\" = fever (often malaria in the rainy season).",
+        "explainFr": "« Fivha » = fièvre (souvent le paludisme à la saison des pluies)."
+      },
+      {
+        "id": "sn-k5b1-q19",
+        "type": "type-answer",
+        "question": "Type \"Fever\" in Shona",
+        "questionFr": "Écris « Fièvre » en shona",
+        "correctAnswer": "Fivha",
+        "explain": "\"Fivha\" = fever (often malaria in the rainy season).",
+        "explainFr": "« Fivha » = fièvre (souvent le paludisme à la saison des pluies)."
+      },
+      {
+        "id": "sn-k5b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Shona?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en shona ?",
+        "correctAnswer": "Ndaneta",
+        "options": [
+          "Muviri",
+          "Ndaneta",
+          "Ndakasimba",
+          "Ndiri kurwara"
+        ],
+        "explain": "\"Ndaneta\" = I am tired.",
+        "explainFr": "« Ndaneta » = Je suis fatigué."
+      }
+    ]
+  },
+  {
+    "id": "sn-k5b-2",
+    "stageId": "shona-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kunorwadza kupi? Where it hurts",
+    "titleFr": "Kunorwadza kupi ? Où tu as mal",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5b2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Musoro unorwadza\" mean?",
+        "questionFr": "Que veut dire « Musoro unorwadza » ?",
+        "correctAnswer": "My head hurts",
+        "options": [
+          "Belly",
+          "Pain",
+          "Where does it hurt?",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "Ventre",
+          "Douleur",
+          "Où as-tu mal ?",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"... unorwadza\" = ... hurts: \"musoro unorwadza\" = the head hurts.",
+        "explainFr": "« ... unorwadza » = ... fait mal : « musoro unorwadza » = la tête fait mal."
+      },
+      {
+        "id": "sn-k5b2-q2",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Musoro unorwadza here? Ubate.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Musoro unorwadza here? Ubate. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Does your head hurt? Touch it.",
+        "explainFr": "Tu as mal à la tête ? Touche-la.",
+        "act": {
+          "scene": "body",
+          "line": "Musoro unorwadza here? Ubate.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k5b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dumbu rinorwadza\" mean?",
+        "questionFr": "Que veut dire « Dumbu rinorwadza » ?",
+        "correctAnswer": "My belly hurts",
+        "options": [
+          "I fell down",
+          "My belly hurts",
+          "Belly",
+          "Where does it hurt?"
+        ],
+        "correctAnswerFr": "J'ai mal au ventre",
+        "optionsFr": [
+          "Je suis tombé",
+          "J'ai mal au ventre",
+          "Ventre",
+          "Où as-tu mal ?"
+        ],
+        "explain": "\"Dumbu rinorwadza\" = My belly hurts.",
+        "explainFr": "« Dumbu rinorwadza » = J'ai mal au ventre."
+      },
+      {
+        "id": "sn-k5b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Dumbu\" mean?",
+        "questionFr": "Que veut dire « Dumbu » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "Where does it hurt?",
+          "My belly hurts",
+          "Belly",
+          "Pain"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Où as-tu mal ?",
+          "J'ai mal au ventre",
+          "Ventre",
+          "Douleur"
+        ],
+        "explain": "\"Dumbu\" = Belly.",
+        "explainFr": "« Dumbu » = Ventre."
+      },
+      {
+        "id": "sn-k5b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Dumbu rinorwadza here? Ndiratidze.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Dumbu rinorwadza here? Ndiratidze. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Dumbu\" = belly.",
+        "explainFr": "« Dumbu » = ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Dumbu rinorwadza here? Ndiratidze.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k5b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kunorwadza kupi?\" mean?",
+        "questionFr": "Que veut dire « Kunorwadza kupi? » ?",
+        "correctAnswer": "Where does it hurt?",
+        "options": [
+          "Belly",
+          "Pain",
+          "My head hurts",
+          "Where does it hurt?"
+        ],
+        "correctAnswerFr": "Où as-tu mal ?",
+        "optionsFr": [
+          "Ventre",
+          "Douleur",
+          "J'ai mal à la tête",
+          "Où as-tu mal ?"
+        ],
+        "explain": "\"Kunorwadza kupi?\" = Where does it hurt?",
+        "explainFr": "« Kunorwadza kupi? » = Où as-tu mal ?"
+      },
+      {
+        "id": "sn-k5b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Marwadzo\" mean?",
+        "questionFr": "Que veut dire « Marwadzo » ?",
+        "correctAnswer": "Pain",
+        "options": [
+          "I fell down",
+          "Belly",
+          "My head hurts",
+          "Pain"
+        ],
+        "correctAnswerFr": "Douleur",
+        "optionsFr": [
+          "Je suis tombé",
+          "Ventre",
+          "J'ai mal à la tête",
+          "Douleur"
+        ],
+        "explain": "\"Marwadzo\" = Pain.",
+        "explainFr": "« Marwadzo » = Douleur."
+      },
+      {
+        "id": "sn-k5b2-q8",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe says: \"Wawa! Gumbo rinorwadza here? Ndiratidze.\"",
+        "questionFr": "Fais ce que dit Tinashe : « Wawa! Gumbo rinorwadza here? Ndiratidze. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "Tinashe fell: does your leg hurt?",
+        "explainFr": "Tinashe est tombé : ta jambe fait mal ?",
+        "act": {
+          "scene": "body",
+          "line": "Wawa! Gumbo rinorwadza here? Ndiratidze.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k5b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ndawa\" mean?",
+        "questionFr": "Que veut dire « Ndawa » ?",
+        "correctAnswer": "I fell down",
+        "options": [
+          "My belly hurts",
+          "Pain",
+          "I fell down",
+          "Belly"
+        ],
+        "correctAnswerFr": "Je suis tombé",
+        "optionsFr": [
+          "J'ai mal au ventre",
+          "Douleur",
+          "Je suis tombé",
+          "Ventre"
+        ],
+        "explain": "\"Ndawa\" = I fell down.",
+        "explainFr": "« Ndawa » = Je suis tombé."
+      },
+      {
+        "id": "sn-k5b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I fell down\" in Shona?",
+        "questionFr": "Comment dit-on « Je suis tombé » en shona ?",
+        "correctAnswer": "Ndawa",
+        "options": [
+          "Dumbu rinorwadza",
+          "Ndawa",
+          "Kunorwadza kupi?",
+          "Musoro unorwadza"
+        ],
+        "explain": "\"Ndawa\" = I fell down.",
+        "explainFr": "« Ndawa » = Je suis tombé."
+      },
+      {
+        "id": "sn-k5b2-q11",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Nzeve inorwadza here? Ibate.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Nzeve inorwadza here? Ibate. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "Earache?",
+        "explainFr": "Mal à l'oreille ?",
+        "act": {
+          "scene": "body",
+          "line": "Nzeve inorwadza here? Ibate.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k5b2-q12",
+        "type": "type-answer",
+        "question": "Type \"My head hurts\" in Shona",
+        "questionFr": "Écris « J'ai mal à la tête » en shona",
+        "correctAnswer": "Musoro unorwadza",
+        "explain": "\"... unorwadza\" = ... hurts: \"musoro unorwadza\" = the head hurts.",
+        "explainFr": "« ... unorwadza » = ... fait mal : « musoro unorwadza » = la tête fait mal."
+      },
+      {
+        "id": "sn-k5b2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain\" in Shona?",
+        "questionFr": "Comment dit-on « Douleur » en shona ?",
+        "correctAnswer": "Marwadzo",
+        "options": [
+          "Marwadzo",
+          "Ndawa",
+          "Musoro unorwadza",
+          "Dumbu rinorwadza"
+        ],
+        "explain": "\"Marwadzo\" = Pain.",
+        "explainFr": "« Marwadzo » = Douleur."
+      },
+      {
+        "id": "sn-k5b2-q14",
+        "type": "multiple-choice",
+        "question": "The doctor asks \"Kunorwadza kupi?\" What does she want?",
+        "questionFr": "Le médecin demande « Kunorwadza kupi ? » Que veut-elle ?",
+        "correctAnswer": "Where it hurts",
+        "options": [
+          "Where it hurts",
+          "Your name",
+          "Your money",
+          "Your age"
+        ],
+        "correctAnswerFr": "Où tu as mal",
+        "optionsFr": [
+          "Où tu as mal",
+          "Ton nom",
+          "Ton argent",
+          "Ton âge"
+        ]
+      },
+      {
+        "id": "sn-k5b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"My belly hurts\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai mal au ventre » en shona ?",
+        "correctAnswer": "Dumbu rinorwadza",
+        "options": [
+          "Kunorwadza kupi?",
+          "Dumbu rinorwadza",
+          "Musoro unorwadza",
+          "Dumbu"
+        ],
+        "explain": "\"Dumbu rinorwadza\" = My belly hurts.",
+        "explainFr": "« Dumbu rinorwadza » = J'ai mal au ventre."
+      },
+      {
+        "id": "sn-k5b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where does it hurt?\" in Shona?",
+        "questionFr": "Comment dit-on « Où as-tu mal ? » en shona ?",
+        "correctAnswer": "Kunorwadza kupi?",
+        "options": [
+          "Dumbu rinorwadza",
+          "Ndawa",
+          "Dumbu",
+          "Kunorwadza kupi?"
+        ],
+        "explain": "\"Kunorwadza kupi?\" = Where does it hurt?",
+        "explainFr": "« Kunorwadza kupi? » = Où as-tu mal ?"
+      },
+      {
+        "id": "sn-k5b2-q17",
+        "type": "type-answer",
+        "question": "Say your head hurts.",
+        "questionFr": "Dis que tu as mal à la tête.",
+        "correctAnswer": "Musoro unorwadza"
+      },
+      {
+        "id": "sn-k5b2-q18",
+        "type": "type-answer",
+        "question": "Type \"My belly hurts\" in Shona",
+        "questionFr": "Écris « J'ai mal au ventre » en shona",
+        "correctAnswer": "Dumbu rinorwadza",
+        "explain": "\"Dumbu rinorwadza\" = My belly hurts.",
+        "explainFr": "« Dumbu rinorwadza » = J'ai mal au ventre."
+      },
+      {
+        "id": "sn-k5b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Shona?",
+        "questionFr": "Comment dit-on « Ventre » en shona ?",
+        "correctAnswer": "Dumbu",
+        "options": [
+          "Musoro unorwadza",
+          "Dumbu",
+          "Dumbu rinorwadza",
+          "Ndawa"
+        ],
+        "explain": "\"Dumbu\" = Belly.",
+        "explainFr": "« Dumbu » = Ventre."
+      },
+      {
+        "id": "sn-k5b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"My head hurts\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai mal à la tête » en shona ?",
+        "correctAnswer": "Musoro unorwadza",
+        "options": [
+          "Marwadzo",
+          "Dumbu rinorwadza",
+          "Musoro unorwadza",
+          "Kunorwadza kupi?"
+        ],
+        "explain": "\"... unorwadza\" = ... hurts: \"musoro unorwadza\" = the head hurts.",
+        "explainFr": "« ... unorwadza » = ... fait mal : « musoro unorwadza » = la tête fait mal."
+      }
+    ]
+  },
+  {
+    "id": "sn-k5b-3",
+    "stageId": "shona-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Chipatara: doctor and medicine",
+    "titleFr": "Chipatara : médecin et médicament",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5b3-q1",
+        "type": "multiple-choice",
+        "question": "You have a high fever. Where do you go?",
+        "questionFr": "Tu as une forte fièvre. Où vas-tu ?",
+        "correctAnswer": "Chipatara",
+        "options": [
+          "Chipatara",
+          "Musika",
+          "Chikoro",
+          "Imba yekubikira"
+        ]
+      },
+      {
+        "id": "sn-k5b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Chipatara\" mean?",
+        "questionFr": "Que veut dire « Chipatara » ?",
+        "correctAnswer": "Hospital, clinic",
+        "options": [
+          "Sick person, patient",
+          "Take the medicine",
+          "Hospital, clinic",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Hôpital, clinique",
+        "optionsFr": [
+          "Malade, patient",
+          "Prends le médicament",
+          "Hôpital, clinique",
+          "Médecin"
+        ],
+        "explain": "\"Chipatara\" = Hospital, clinic.",
+        "explainFr": "« Chipatara » = Hôpital, clinique."
+      },
+      {
+        "id": "sn-k5b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Chiremba\" mean?",
+        "questionFr": "Que veut dire « Chiremba » ?",
+        "correctAnswer": "Doctor",
+        "options": [
+          "Doctor",
+          "Medicine",
+          "Rest",
+          "Sick person, patient"
+        ],
+        "correctAnswerFr": "Médecin",
+        "optionsFr": [
+          "Médecin",
+          "Médicament",
+          "Repose-toi",
+          "Malade, patient"
+        ],
+        "explain": "\"Chiremba\" = Doctor.",
+        "explainFr": "« Chiremba » = Médecin."
+      },
+      {
+        "id": "sn-k5b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mushonga\" mean?",
+        "questionFr": "Que veut dire « Mushonga » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Doctor",
+          "Take the medicine",
+          "Medicine",
+          "Hospital, clinic"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Médecin",
+          "Prends le médicament",
+          "Médicament",
+          "Hôpital, clinique"
+        ],
+        "explain": "\"Mushonga\" = Medicine.",
+        "explainFr": "« Mushonga » = Médicament."
+      },
+      {
+        "id": "sn-k5b3-q5",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Inwa mushonga uyu katatu pazuva.\" What must you do?",
+        "questionFr": "Le médecin : « Inwa mushonga uyu katatu pazuva. » Que dois-tu faire ?",
+        "correctAnswer": "Take this medicine three times a day",
+        "options": [
+          "Take this medicine three times a day",
+          "Eat three times a day",
+          "Come back in three days",
+          "Sleep for three days"
+        ],
+        "correctAnswerFr": "Prendre ce médicament trois fois par jour",
+        "optionsFr": [
+          "Prendre ce médicament trois fois par jour",
+          "Manger trois fois par jour",
+          "Revenir dans trois jours",
+          "Dormir trois jours"
+        ],
+        "explain": "\"Katatu\" = three times; \"pazuva\" = a day.",
+        "explainFr": "« Katatu » = trois fois ; « pazuva » = par jour."
+      },
+      {
+        "id": "sn-k5b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Inwa mushonga\" mean?",
+        "questionFr": "Que veut dire « Inwa mushonga » ?",
+        "correctAnswer": "Take the medicine",
+        "options": [
+          "Doctor",
+          "Sick person, patient",
+          "Hospital, clinic",
+          "Take the medicine"
+        ],
+        "correctAnswerFr": "Prends le médicament",
+        "optionsFr": [
+          "Médecin",
+          "Malade, patient",
+          "Hôpital, clinique",
+          "Prends le médicament"
+        ],
+        "explain": "\"Inwa\" = drink: medicine is \"drunk\" in Shona.",
+        "explainFr": "« Inwa » = bois : on « boit » un médicament en shona."
+      },
+      {
+        "id": "sn-k5b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Zorora\" mean?",
+        "questionFr": "Que veut dire « Zorora » ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Medicine",
+          "Hospital, clinic",
+          "Sick person, patient"
+        ],
+        "correctAnswerFr": "Repose-toi",
+        "optionsFr": [
+          "Repose-toi",
+          "Médicament",
+          "Hôpital, clinique",
+          "Malade, patient"
+        ],
+        "explain": "\"Zorora\" = Rest.",
+        "explainFr": "« Zorora » = Repose-toi."
+      },
+      {
+        "id": "sn-k5b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Murwere\" mean?",
+        "questionFr": "Que veut dire « Murwere » ?",
+        "correctAnswer": "Sick person, patient",
+        "options": [
+          "Medicine",
+          "Rest",
+          "Sick person, patient",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Malade, patient",
+        "optionsFr": [
+          "Médicament",
+          "Repose-toi",
+          "Malade, patient",
+          "Médecin"
+        ],
+        "explain": "\"Murwere\" = Sick person, patient.",
+        "explainFr": "« Murwere » = Malade, patient."
+      },
+      {
+        "id": "sn-k5b3-q9",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba brought things for the shop and says: \"Mushonga madhora makumi maviri.\" Pay with $10 notes.",
+        "questionFr": "Sekuru Shumba a livré la boutique et dit : « Mushonga madhora makumi maviri. » Paie avec des billets de 10 $.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The medicine costs twenty dollars.",
+        "explainFr": "Le médicament coûte vingt dollars.",
+        "act": {
+          "scene": "shop",
+          "line": "Mushonga madhora makumi maviri.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k5b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest\" in Shona?",
+        "questionFr": "Comment dit-on « Repose-toi » en shona ?",
+        "correctAnswer": "Zorora",
+        "options": [
+          "Zorora",
+          "Chiremba",
+          "Mushonga",
+          "Inwa mushonga"
+        ],
+        "explain": "\"Zorora\" = Rest.",
+        "explainFr": "« Zorora » = Repose-toi."
+      },
+      {
+        "id": "sn-k5b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Shona?",
+        "questionFr": "Comment dit-on « Médicament » en shona ?",
+        "correctAnswer": "Mushonga",
+        "options": [
+          "Murwere",
+          "Chiremba",
+          "Chipatara",
+          "Mushonga"
+        ],
+        "explain": "\"Mushonga\" = Medicine.",
+        "explainFr": "« Mushonga » = Médicament."
+      },
+      {
+        "id": "sn-k5b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sick person, patient\" in Shona?",
+        "questionFr": "Comment dit-on « Malade, patient » en shona ?",
+        "correctAnswer": "Murwere",
+        "options": [
+          "Murwere",
+          "Inwa mushonga",
+          "Zorora",
+          "Mushonga"
+        ],
+        "explain": "\"Murwere\" = Sick person, patient.",
+        "explainFr": "« Murwere » = Malade, patient."
+      },
+      {
+        "id": "sn-k5b3-q13",
+        "type": "multiple-choice",
+        "question": "The doctor says \"Zorora!\" What should you do?",
+        "questionFr": "Le médecin dit « Zorora ! » Que dois-tu faire ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Run",
+          "Dance",
+          "Shop"
+        ],
+        "correctAnswerFr": "Te reposer",
+        "optionsFr": [
+          "Te reposer",
+          "Courir",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "sn-k5b3-q14",
+        "type": "type-answer",
+        "question": "Type \"Medicine\" in Shona",
+        "questionFr": "Écris « Médicament » en shona",
+        "correctAnswer": "Mushonga",
+        "explain": "\"Mushonga\" = Medicine.",
+        "explainFr": "« Mushonga » = Médicament."
+      },
+      {
+        "id": "sn-k5b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take the medicine\" in Shona?",
+        "questionFr": "Comment dit-on « Prends le médicament » en shona ?",
+        "correctAnswer": "Inwa mushonga",
+        "options": [
+          "Inwa mushonga",
+          "Chiremba",
+          "Mushonga",
+          "Zorora"
+        ],
+        "explain": "\"Inwa\" = drink: medicine is \"drunk\" in Shona.",
+        "explainFr": "« Inwa » = bois : on « boit » un médicament en shona."
+      },
+      {
+        "id": "sn-k5b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital, clinic\" in Shona?",
+        "questionFr": "Comment dit-on « Hôpital, clinique » en shona ?",
+        "correctAnswer": "Chipatara",
+        "options": [
+          "Zorora",
+          "Mushonga",
+          "Inwa mushonga",
+          "Chipatara"
+        ],
+        "explain": "\"Chipatara\" = Hospital, clinic.",
+        "explainFr": "« Chipatara » = Hôpital, clinique."
+      },
+      {
+        "id": "sn-k5b3-q17",
+        "type": "multiple-choice",
+        "question": "Who works at the chipatara?",
+        "questionFr": "Qui travaille au chipatara ?",
+        "correctAnswer": "Chiremba",
+        "options": [
+          "Chiremba",
+          "Mutengesi",
+          "Mudzidzisi",
+          "Mutengi"
+        ]
+      },
+      {
+        "id": "sn-k5b3-q18",
+        "type": "type-answer",
+        "question": "Type \"Doctor\" in Shona",
+        "questionFr": "Écris « Médecin » en shona",
+        "correctAnswer": "Chiremba",
+        "explain": "\"Chiremba\" = Doctor.",
+        "explainFr": "« Chiremba » = Médecin."
+      },
+      {
+        "id": "sn-k5b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Shona?",
+        "questionFr": "Comment dit-on « Médecin » en shona ?",
+        "correctAnswer": "Chiremba",
+        "options": [
+          "Inwa mushonga",
+          "Zorora",
+          "Murwere",
+          "Chiremba"
+        ],
+        "explain": "\"Chiremba\" = Doctor.",
+        "explainFr": "« Chiremba » = Médecin."
+      },
+      {
+        "id": "sn-k5b3-q20",
+        "type": "type-answer",
+        "question": "Type \"Hospital, clinic\" in Shona",
+        "questionFr": "Écris « Hôpital, clinique » en shona",
+        "correctAnswer": "Chipatara",
+        "explain": "\"Chipatara\" = Hospital, clinic.",
+        "explainFr": "« Chipatara » = Hôpital, clinique."
+      }
+    ]
+  },
+  {
+    "id": "sn-k5b-4",
+    "stageId": "shona-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Pora zvakanaka: get well",
+    "titleFr": "Pora zvakanaka : bon rétablissement",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5b4-q1",
+        "type": "multiple-choice",
+        "question": "Tinashe is sick. What do you wish him?",
+        "questionFr": "Tinashe est malade. Que lui souhaites-tu ?",
+        "correctAnswer": "Pora zvakanaka",
+        "options": [
+          "Pora zvakanaka",
+          "Makorokoto",
+          "Waita zvakanaka",
+          "Famba zvakanaka"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ndiri kurwara...",
+          "reply": "Tatenda!"
+        }
+      },
+      {
+        "id": "sn-k5b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Pora zvakanaka\" mean?",
+        "questionFr": "Que veut dire « Pora zvakanaka » ?",
+        "correctAnswer": "Get well soon",
+        "options": [
+          "Strength",
+          "Get well soon",
+          "I feel better now",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Bon rétablissement",
+        "optionsFr": [
+          "Force",
+          "Bon rétablissement",
+          "Je vais mieux maintenant",
+          "Ça fait mal"
+        ],
+        "explain": "\"Pora zvakanaka\" = heal well: said to someone who is sick.",
+        "explainFr": "« Pora zvakanaka » = guéris bien : à quelqu'un de malade."
+      },
+      {
+        "id": "sn-k5b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Simba\" mean?",
+        "questionFr": "Que veut dire « Simba » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Come and see me",
+          "Strength",
+          "I feel better now",
+          "Health"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Viens me voir",
+          "Force",
+          "Je vais mieux maintenant",
+          "Santé"
+        ],
+        "explain": "\"Simba\" = Strength.",
+        "explainFr": "« Simba » = Force."
+      },
+      {
+        "id": "sn-k5b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zvinorwadza\" mean?",
+        "questionFr": "Que veut dire « Zvinorwadza » ?",
+        "correctAnswer": "It hurts",
+        "options": [
+          "Strength",
+          "Come and see me",
+          "Health",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Ça fait mal",
+        "optionsFr": [
+          "Force",
+          "Viens me voir",
+          "Santé",
+          "Ça fait mal"
+        ],
+        "explain": "\"Zvinorwadza\" = It hurts.",
+        "explainFr": "« Zvinorwadza » = Ça fait mal."
+      },
+      {
+        "id": "sn-k5b4-q5",
+        "type": "multiple-choice",
+        "question": "Three days later Tinashe smiles: \"Ndava nani!\" How is he?",
+        "questionFr": "Trois jours plus tard Tinashe sourit : « Ndava nani ! » Comment va-t-il ?",
+        "correctAnswer": "Better",
+        "options": [
+          "Better",
+          "Worse",
+          "Hungry",
+          "Lost"
+        ],
+        "correctAnswerFr": "Mieux",
+        "optionsFr": [
+          "Mieux",
+          "Plus mal",
+          "Il a faim",
+          "Perdu"
+        ]
+      },
+      {
+        "id": "sn-k5b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Utano\" mean?",
+        "questionFr": "Que veut dire « Utano » ?",
+        "correctAnswer": "Health",
+        "options": [
+          "Get well soon",
+          "Come and see me",
+          "I feel better now",
+          "Health"
+        ],
+        "correctAnswerFr": "Santé",
+        "optionsFr": [
+          "Bon rétablissement",
+          "Viens me voir",
+          "Je vais mieux maintenant",
+          "Santé"
+        ],
+        "explain": "\"Utano\" = Health.",
+        "explainFr": "« Utano » = Santé."
+      },
+      {
+        "id": "sn-k5b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ndava nani\" mean?",
+        "questionFr": "Que veut dire « Ndava nani » ?",
+        "correctAnswer": "I feel better now",
+        "options": [
+          "Get well soon",
+          "Health",
+          "I feel better now",
+          "Strength"
+        ],
+        "correctAnswerFr": "Je vais mieux maintenant",
+        "optionsFr": [
+          "Bon rétablissement",
+          "Santé",
+          "Je vais mieux maintenant",
+          "Force"
+        ],
+        "explain": "\"Ndava nani\" = I feel better now.",
+        "explainFr": "« Ndava nani » = Je vais mieux maintenant."
+      },
+      {
+        "id": "sn-k5b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Huya undione\" mean?",
+        "questionFr": "Que veut dire « Huya undione » ?",
+        "correctAnswer": "Come and see me",
+        "options": [
+          "Get well soon",
+          "Strength",
+          "Come and see me",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Viens me voir",
+        "optionsFr": [
+          "Bon rétablissement",
+          "Force",
+          "Viens me voir",
+          "Ça fait mal"
+        ],
+        "explain": "\"Huya undione\" = Come and see me.",
+        "explainFr": "« Huya undione » = Viens me voir."
+      },
+      {
+        "id": "sn-k5b4-q9",
+        "type": "multiple-choice",
+        "question": "What is \"simba\"?",
+        "questionFr": "Qu'est-ce que « simba » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Medicine",
+          "Pain",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Médicament",
+          "Douleur",
+          "Médecin"
+        ]
+      },
+      {
+        "id": "sn-k5b4-q10",
+        "type": "type-answer",
+        "question": "Type \"Get well soon\" in Shona",
+        "questionFr": "Écris « Bon rétablissement » en shona",
+        "correctAnswer": "Pora zvakanaka",
+        "explain": "\"Pora zvakanaka\" = heal well: said to someone who is sick.",
+        "explainFr": "« Pora zvakanaka » = guéris bien : à quelqu'un de malade."
+      },
+      {
+        "id": "sn-k5b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come and see me\" in Shona?",
+        "questionFr": "Comment dit-on « Viens me voir » en shona ?",
+        "correctAnswer": "Huya undione",
+        "options": [
+          "Ndava nani",
+          "Simba",
+          "Pora zvakanaka",
+          "Huya undione"
+        ],
+        "explain": "\"Huya undione\" = Come and see me.",
+        "explainFr": "« Huya undione » = Viens me voir."
+      },
+      {
+        "id": "sn-k5b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health\" in Shona?",
+        "questionFr": "Comment dit-on « Santé » en shona ?",
+        "correctAnswer": "Utano",
+        "options": [
+          "Huya undione",
+          "Simba",
+          "Ndava nani",
+          "Utano"
+        ],
+        "explain": "\"Utano\" = Health.",
+        "explainFr": "« Utano » = Santé."
+      },
+      {
+        "id": "sn-k5b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Ndiratidze ruoko rwako, ndichakubatsira.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Ndiratidze ruoko rwako, ndichakubatsira. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Ndichakubatsira\" = I will help you.",
+        "explainFr": "« Ndichakubatsira » = je vais t'aider.",
+        "act": {
+          "scene": "body",
+          "line": "Ndiratidze ruoko rwako, ndichakubatsira.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k5b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I feel better now\" in Shona?",
+        "questionFr": "Comment dit-on « Je vais mieux maintenant » en shona ?",
+        "correctAnswer": "Ndava nani",
+        "options": [
+          "Simba",
+          "Zvinorwadza",
+          "Utano",
+          "Ndava nani"
+        ],
+        "explain": "\"Ndava nani\" = I feel better now.",
+        "explainFr": "« Ndava nani » = Je vais mieux maintenant."
+      },
+      {
+        "id": "sn-k5b4-q15",
+        "type": "type-answer",
+        "question": "Type \"It hurts\" in Shona",
+        "questionFr": "Écris « Ça fait mal » en shona",
+        "correctAnswer": "Zvinorwadza",
+        "explain": "\"Zvinorwadza\" = It hurts.",
+        "explainFr": "« Zvinorwadza » = Ça fait mal."
+      },
+      {
+        "id": "sn-k5b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get well soon\" in Shona?",
+        "questionFr": "Comment dit-on « Bon rétablissement » en shona ?",
+        "correctAnswer": "Pora zvakanaka",
+        "options": [
+          "Pora zvakanaka",
+          "Simba",
+          "Zvinorwadza",
+          "Huya undione"
+        ],
+        "explain": "\"Pora zvakanaka\" = heal well: said to someone who is sick.",
+        "explainFr": "« Pora zvakanaka » = guéris bien : à quelqu'un de malade."
+      },
+      {
+        "id": "sn-k5b4-q17",
+        "type": "type-answer",
+        "question": "Wish someone a quick recovery.",
+        "questionFr": "Souhaite un bon rétablissement.",
+        "correctAnswer": "Pora zvakanaka"
+      },
+      {
+        "id": "sn-k5b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It hurts\" in Shona?",
+        "questionFr": "Comment dit-on « Ça fait mal » en shona ?",
+        "correctAnswer": "Zvinorwadza",
+        "options": [
+          "Simba",
+          "Ndava nani",
+          "Huya undione",
+          "Zvinorwadza"
+        ],
+        "explain": "\"Zvinorwadza\" = It hurts.",
+        "explainFr": "« Zvinorwadza » = Ça fait mal."
+      },
+      {
+        "id": "sn-k5b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Shona?",
+        "questionFr": "Comment dit-on « Force » en shona ?",
+        "correctAnswer": "Simba",
+        "options": [
+          "Huya undione",
+          "Utano",
+          "Simba",
+          "Ndava nani"
+        ],
+        "explain": "\"Simba\" = Strength.",
+        "explainFr": "« Simba » = Force."
+      },
+      {
+        "id": "sn-k5b4-q20",
+        "type": "type-answer",
+        "question": "Type \"Strength\" in Shona",
+        "questionFr": "Écris « Force » en shona",
+        "correctAnswer": "Simba",
+        "explain": "\"Simba\" = Strength.",
+        "explainFr": "« Simba » = Force."
+      }
+    ]
+  },
+  {
+    "id": "sn-k5b-5",
+    "stageId": "shona-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the health chest",
+    "titleFr": "Révision : le coffre de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5b5-q1",
+        "type": "type-answer",
+        "question": "Type \"Fever\" in Shona",
+        "questionFr": "Écris « Fièvre » en shona",
+        "correctAnswer": "Fivha",
+        "explain": "\"Fivha\" = fever (often malaria in the rainy season).",
+        "explainFr": "« Fivha » = fièvre (souvent le paludisme à la saison des pluies)."
+      },
+      {
+        "id": "sn-k5b5-q2",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "Ndaneta"
+      },
+      {
+        "id": "sn-k5b5-q3",
+        "type": "type-answer",
+        "question": "Type \"Sickness\" in Shona",
+        "questionFr": "Écris « Maladie » en shona",
+        "correctAnswer": "Chirwere",
+        "explain": "\"Chirwere\" = Sickness.",
+        "explainFr": "« Chirwere » = Maladie."
+      },
+      {
+        "id": "sn-k5b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndawa\" mean?",
+        "questionFr": "Que veut dire « Ndawa » ?",
+        "correctAnswer": "I fell down",
+        "options": [
+          "My belly hurts",
+          "Pain",
+          "I fell down",
+          "Belly"
+        ],
+        "correctAnswerFr": "Je suis tombé",
+        "optionsFr": [
+          "J'ai mal au ventre",
+          "Douleur",
+          "Je suis tombé",
+          "Ventre"
+        ],
+        "explain": "\"Ndawa\" = I fell down.",
+        "explainFr": "« Ndawa » = Je suis tombé."
+      },
+      {
+        "id": "sn-k5b5-q5",
+        "type": "multiple-choice",
+        "question": "Who works at the chipatara?",
+        "questionFr": "Qui travaille au chipatara ?",
+        "correctAnswer": "Chiremba",
+        "options": [
+          "Chiremba",
+          "Mutengesi",
+          "Mudzidzisi",
+          "Mutengi"
+        ]
+      },
+      {
+        "id": "sn-k5b5-q6",
+        "type": "type-answer",
+        "question": "Type \"My head hurts\" in Shona",
+        "questionFr": "Écris « J'ai mal à la tête » en shona",
+        "correctAnswer": "Musoro unorwadza",
+        "explain": "\"... unorwadza\" = ... hurts: \"musoro unorwadza\" = the head hurts.",
+        "explainFr": "« ... unorwadza » = ... fait mal : « musoro unorwadza » = la tête fait mal."
+      },
+      {
+        "id": "sn-k5b5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital, clinic\" in Shona?",
+        "questionFr": "Comment dit-on « Hôpital, clinique » en shona ?",
+        "correctAnswer": "Chipatara",
+        "options": [
+          "Zorora",
+          "Mushonga",
+          "Inwa mushonga",
+          "Chipatara"
+        ],
+        "explain": "\"Chipatara\" = Hospital, clinic.",
+        "explainFr": "« Chipatara » = Hôpital, clinique."
+      },
+      {
+        "id": "sn-k5b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Dumbu rinorwadza\" mean?",
+        "questionFr": "Que veut dire « Dumbu rinorwadza » ?",
+        "correctAnswer": "My belly hurts",
+        "options": [
+          "I fell down",
+          "My belly hurts",
+          "Belly",
+          "Where does it hurt?"
+        ],
+        "correctAnswerFr": "J'ai mal au ventre",
+        "optionsFr": [
+          "Je suis tombé",
+          "J'ai mal au ventre",
+          "Ventre",
+          "Où as-tu mal ?"
+        ],
+        "explain": "\"Dumbu rinorwadza\" = My belly hurts.",
+        "explainFr": "« Dumbu rinorwadza » = J'ai mal au ventre."
+      },
+      {
+        "id": "sn-k5b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Chipatara\" mean?",
+        "questionFr": "Que veut dire « Chipatara » ?",
+        "correctAnswer": "Hospital, clinic",
+        "options": [
+          "Sick person, patient",
+          "Take the medicine",
+          "Hospital, clinic",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Hôpital, clinique",
+        "optionsFr": [
+          "Malade, patient",
+          "Prends le médicament",
+          "Hôpital, clinique",
+          "Médecin"
+        ],
+        "explain": "\"Chipatara\" = Hospital, clinic.",
+        "explainFr": "« Chipatara » = Hôpital, clinique."
+      },
+      {
+        "id": "sn-k5b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ndava nani\" mean?",
+        "questionFr": "Que veut dire « Ndava nani » ?",
+        "correctAnswer": "I feel better now",
+        "options": [
+          "Get well soon",
+          "Health",
+          "I feel better now",
+          "Strength"
+        ],
+        "correctAnswerFr": "Je vais mieux maintenant",
+        "optionsFr": [
+          "Bon rétablissement",
+          "Santé",
+          "Je vais mieux maintenant",
+          "Force"
+        ],
+        "explain": "\"Ndava nani\" = I feel better now.",
+        "explainFr": "« Ndava nani » = Je vais mieux maintenant."
+      },
+      {
+        "id": "sn-k5b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Dumbu\" mean?",
+        "questionFr": "Que veut dire « Dumbu » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "Where does it hurt?",
+          "My belly hurts",
+          "Belly",
+          "Pain"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Où as-tu mal ?",
+          "J'ai mal au ventre",
+          "Ventre",
+          "Douleur"
+        ],
+        "explain": "\"Dumbu\" = Belly.",
+        "explainFr": "« Dumbu » = Ventre."
+      },
+      {
+        "id": "sn-k5b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Chiremba\" mean?",
+        "questionFr": "Que veut dire « Chiremba » ?",
+        "correctAnswer": "Doctor",
+        "options": [
+          "Doctor",
+          "Medicine",
+          "Rest",
+          "Sick person, patient"
+        ],
+        "correctAnswerFr": "Médecin",
+        "optionsFr": [
+          "Médecin",
+          "Médicament",
+          "Repose-toi",
+          "Malade, patient"
+        ],
+        "explain": "\"Chiremba\" = Doctor.",
+        "explainFr": "« Chiremba » = Médecin."
+      },
+      {
+        "id": "sn-k5b5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Ndiratidze ruoko rwako, ndichakubatsira.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Ndiratidze ruoko rwako, ndichakubatsira. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Ndichakubatsira\" = I will help you.",
+        "explainFr": "« Ndichakubatsira » = je vais t'aider.",
+        "act": {
+          "scene": "body",
+          "line": "Ndiratidze ruoko rwako, ndichakubatsira.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k5b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sickness\" in Shona?",
+        "questionFr": "Comment dit-on « Maladie » en shona ?",
+        "correctAnswer": "Chirwere",
+        "options": [
+          "Ndiri kurwara",
+          "Chirwere",
+          "Ndakasimba",
+          "Fivha"
+        ],
+        "explain": "\"Chirwere\" = Sickness.",
+        "explainFr": "« Chirwere » = Maladie."
+      },
+      {
+        "id": "sn-k5b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come and see me\" in Shona?",
+        "questionFr": "Comment dit-on « Viens me voir » en shona ?",
+        "correctAnswer": "Huya undione",
+        "options": [
+          "Ndava nani",
+          "Simba",
+          "Pora zvakanaka",
+          "Huya undione"
+        ],
+        "explain": "\"Huya undione\" = Come and see me.",
+        "explainFr": "« Huya undione » = Viens me voir."
+      },
+      {
+        "id": "sn-k5b5-q16",
+        "type": "multiple-choice",
+        "question": "What is \"simba\"?",
+        "questionFr": "Qu'est-ce que « simba » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Medicine",
+          "Pain",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Médicament",
+          "Douleur",
+          "Médecin"
+        ]
+      },
+      {
+        "id": "sn-k5b5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Utano\" mean?",
+        "questionFr": "Que veut dire « Utano » ?",
+        "correctAnswer": "Health",
+        "options": [
+          "Get well soon",
+          "Come and see me",
+          "I feel better now",
+          "Health"
+        ],
+        "correctAnswerFr": "Santé",
+        "optionsFr": [
+          "Bon rétablissement",
+          "Viens me voir",
+          "Je vais mieux maintenant",
+          "Santé"
+        ],
+        "explain": "\"Utano\" = Health.",
+        "explainFr": "« Utano » = Santé."
+      },
+      {
+        "id": "sn-k5b5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Bata musoro wako. Unopisa here?\"",
+        "questionFr": "Fais ce que dit Rufaro : « Bata musoro wako. Unopisa here? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot body can mean fivha (fever).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Un corps chaud peut vouloir dire la fièvre.",
+        "act": {
+          "scene": "body",
+          "line": "Bata musoro wako. Unopisa here?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k5b5-q19",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba brought things for the shop and says: \"Mushonga madhora makumi maviri.\" Pay with $10 notes.",
+        "questionFr": "Sekuru Shumba a livré la boutique et dit : « Mushonga madhora makumi maviri. » Paie avec des billets de 10 $.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The medicine costs twenty dollars.",
+        "explainFr": "Le médicament coûte vingt dollars.",
+        "act": {
+          "scene": "shop",
+          "line": "Mushonga madhora makumi maviri.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k5b5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Nzeve inorwadza here? Ibate.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Nzeve inorwadza here? Ibate. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "Earache?",
+        "explainFr": "Mal à l'oreille ?",
+        "act": {
+          "scene": "body",
+          "line": "Nzeve inorwadza here? Ibate.",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k5b-6",
+    "stageId": "shona-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day at the clinic",
+    "titleFr": "Une journée à la clinique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5b6-q1",
+        "type": "multiple-choice",
+        "question": "Rufaro wakes up: \"Ndiri kurwara, musoro unorwadza.\" What is wrong?",
+        "questionFr": "Rufaro se réveille : « Ndiri kurwara, musoro unorwadza. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "She is sick, her head hurts",
+        "options": [
+          "She is sick, her head hurts",
+          "She is hungry",
+          "She is happy",
+          "She is late"
+        ],
+        "correctAnswerFr": "Elle est malade, elle a mal à la tête",
+        "optionsFr": [
+          "Elle est malade, elle a mal à la tête",
+          "Elle a faim",
+          "Elle est contente",
+          "Elle est en retard"
+        ]
+      },
+      {
+        "id": "sn-k5b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Murwere\" mean?",
+        "questionFr": "Que veut dire « Murwere » ?",
+        "correctAnswer": "Sick person, patient",
+        "options": [
+          "Medicine",
+          "Rest",
+          "Sick person, patient",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Malade, patient",
+        "optionsFr": [
+          "Médicament",
+          "Repose-toi",
+          "Malade, patient",
+          "Médecin"
+        ],
+        "explain": "\"Murwere\" = Sick person, patient.",
+        "explainFr": "« Murwere » = Malade, patient."
+      },
+      {
+        "id": "sn-k5b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Marwadzo\" mean?",
+        "questionFr": "Que veut dire « Marwadzo » ?",
+        "correctAnswer": "Pain",
+        "options": [
+          "I fell down",
+          "Belly",
+          "My head hurts",
+          "Pain"
+        ],
+        "correctAnswerFr": "Douleur",
+        "optionsFr": [
+          "Je suis tombé",
+          "Ventre",
+          "J'ai mal à la tête",
+          "Douleur"
+        ],
+        "explain": "\"Marwadzo\" = Pain.",
+        "explainFr": "« Marwadzo » = Douleur."
+      },
+      {
+        "id": "sn-k5b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Bata musoro wako.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Bata musoro wako. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Amai checks: feel your head.",
+        "explainFr": "Amai vérifie : touche ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Bata musoro wako.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k5b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fever\" in Shona?",
+        "questionFr": "Comment dit-on « Fièvre » en shona ?",
+        "correctAnswer": "Fivha",
+        "options": [
+          "Chirwere",
+          "Muviri",
+          "Fivha",
+          "Ndiri kurwara"
+        ],
+        "explain": "\"Fivha\" = fever (often malaria in the rainy season).",
+        "explainFr": "« Fivha » = fièvre (souvent le paludisme à la saison des pluies)."
+      },
+      {
+        "id": "sn-k5b6-q6",
+        "type": "type-answer",
+        "question": "Type \"Hospital, clinic\" in Shona",
+        "questionFr": "Écris « Hôpital, clinique » en shona",
+        "correctAnswer": "Chipatara",
+        "explain": "\"Chipatara\" = Hospital, clinic.",
+        "explainFr": "« Chipatara » = Hôpital, clinique."
+      },
+      {
+        "id": "sn-k5b6-q7",
+        "type": "multiple-choice",
+        "question": "Hot head! Where do you take Rufaro?",
+        "questionFr": "Tête chaude ! Où emmènes-tu Rufaro ?",
+        "correctAnswer": "Chipatara",
+        "options": [
+          "Chipatara",
+          "Musika",
+          "Chikoro",
+          "Imba yekubikira"
+        ]
+      },
+      {
+        "id": "sn-k5b6-q8",
+        "type": "type-answer",
+        "question": "Type \"Sickness\" in Shona",
+        "questionFr": "Écris « Maladie » en shona",
+        "correctAnswer": "Chirwere",
+        "explain": "\"Chirwere\" = Sickness.",
+        "explainFr": "« Chirwere » = Maladie."
+      },
+      {
+        "id": "sn-k5b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Shona?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en shona ?",
+        "correctAnswer": "Ndaneta",
+        "options": [
+          "Muviri",
+          "Ndaneta",
+          "Ndakasimba",
+          "Ndiri kurwara"
+        ],
+        "explain": "\"Ndaneta\" = I am tired.",
+        "explainFr": "« Ndaneta » = Je suis fatigué."
+      },
+      {
+        "id": "sn-k5b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Kunorwadza kupi? Ndiratidze.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Kunorwadza kupi? Ndiratidze. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "The doctor asks where it hurts: the belly.",
+        "explainFr": "Le médecin demande où ça fait mal : le ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Kunorwadza kupi? Ndiratidze.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k5b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health\" in Shona?",
+        "questionFr": "Comment dit-on « Santé » en shona ?",
+        "correctAnswer": "Utano",
+        "options": [
+          "Huya undione",
+          "Simba",
+          "Ndava nani",
+          "Utano"
+        ],
+        "explain": "\"Utano\" = Health.",
+        "explainFr": "« Utano » = Santé."
+      },
+      {
+        "id": "sn-k5b6-q12",
+        "type": "type-answer",
+        "question": "Type \"Medicine\" in Shona",
+        "questionFr": "Écris « Médicament » en shona",
+        "correctAnswer": "Mushonga",
+        "explain": "\"Mushonga\" = Medicine.",
+        "explainFr": "« Mushonga » = Médicament."
+      },
+      {
+        "id": "sn-k5b6-q13",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba brought things for the shop and says: \"Mushonga madhora makumi matatu.\" Pay with $10 notes.",
+        "questionFr": "Sekuru Shumba a livré la boutique et dit : « Mushonga madhora makumi matatu. » Paie avec des billets de 10 $.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Mushonga madhora makumi matatu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k5b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Muviri\" mean?",
+        "questionFr": "Que veut dire « Muviri » ?",
+        "correctAnswer": "Body",
+        "options": [
+          "Body",
+          "Fever",
+          "I am well, strong",
+          "I am sick"
+        ],
+        "correctAnswerFr": "Corps",
+        "optionsFr": [
+          "Corps",
+          "Fièvre",
+          "Je vais bien, je suis fort",
+          "Je suis malade"
+        ],
+        "explain": "\"Muviri\" = Body.",
+        "explainFr": "« Muviri » = Corps."
+      },
+      {
+        "id": "sn-k5b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Fivha\" mean?",
+        "questionFr": "Que veut dire « Fivha » ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "I am tired",
+          "I am well, strong",
+          "Sickness",
+          "Fever"
+        ],
+        "correctAnswerFr": "Fièvre",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Je vais bien, je suis fort",
+          "Maladie",
+          "Fièvre"
+        ],
+        "explain": "\"Fivha\" = fever (often malaria in the rainy season).",
+        "explainFr": "« Fivha » = fièvre (souvent le paludisme à la saison des pluies)."
+      },
+      {
+        "id": "sn-k5b6-q16",
+        "type": "multiple-choice",
+        "question": "You leave. What do you say to Rufaro?",
+        "questionFr": "Tu pars. Que dis-tu à Rufaro ?",
+        "correctAnswer": "Pora zvakanaka",
+        "options": [
+          "Pora zvakanaka",
+          "Makorokoto",
+          "Deredza",
+          "Ndipe mbasera"
+        ]
+      },
+      {
+        "id": "sn-k5b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Dumbu rinorwadza\" mean?",
+        "questionFr": "Que veut dire « Dumbu rinorwadza » ?",
+        "correctAnswer": "My belly hurts",
+        "options": [
+          "I fell down",
+          "My belly hurts",
+          "Belly",
+          "Where does it hurt?"
+        ],
+        "correctAnswerFr": "J'ai mal au ventre",
+        "optionsFr": [
+          "Je suis tombé",
+          "J'ai mal au ventre",
+          "Ventre",
+          "Où as-tu mal ?"
+        ],
+        "explain": "\"Dumbu rinorwadza\" = My belly hurts.",
+        "explainFr": "« Dumbu rinorwadza » = J'ai mal au ventre."
+      },
+      {
+        "id": "sn-k5b6-q18",
+        "type": "type-answer",
+        "question": "Type \"It hurts\" in Shona",
+        "questionFr": "Écris « Ça fait mal » en shona",
+        "correctAnswer": "Zvinorwadza",
+        "explain": "\"Zvinorwadza\" = It hurts.",
+        "explainFr": "« Zvinorwadza » = Ça fait mal."
+      },
+      {
+        "id": "sn-k5b6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Simba\" mean?",
+        "questionFr": "Que veut dire « Simba » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Come and see me",
+          "Strength",
+          "I feel better now",
+          "Health"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Viens me voir",
+          "Force",
+          "Je vais mieux maintenant",
+          "Santé"
+        ],
+        "explain": "\"Simba\" = Strength.",
+        "explainFr": "« Simba » = Force."
+      },
+      {
+        "id": "sn-k5b6-q20",
+        "type": "multiple-choice",
+        "question": "You have a high fever. Where do you go?",
+        "questionFr": "Tu as une forte fièvre. Où vas-tu ?",
+        "correctAnswer": "Chipatara",
+        "options": [
+          "Chipatara",
+          "Musika",
+          "Chikoro",
+          "Imba yekubikira"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sn-k5b-7",
+    "stageId": "shona-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The health test",
+    "titleFr": "L'épreuve de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5b7-q1",
+        "type": "multiple-choice",
+        "question": "The health test. Your belly hurts. Tell the doctor.",
+        "questionFr": "L'épreuve de la santé. Tu as mal au ventre. Dis-le au médecin.",
+        "correctAnswer": "Dumbu rinorwadza",
+        "options": [
+          "Dumbu rinorwadza",
+          "Musoro unorwadza",
+          "Ndakasimba",
+          "Ndaneta"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Kunorwadza kupi?"
+        }
+      },
+      {
+        "id": "sn-k5b7-m1",
+        "type": "multiple-choice",
+        "question": "Who works at the chipatara?",
+        "questionFr": "Qui travaille au chipatara ?",
+        "correctAnswer": "Chiremba",
+        "options": [
+          "Chiremba",
+          "Mutengesi",
+          "Mudzidzisi",
+          "Mutengi"
+        ]
+      },
+      {
+        "id": "sn-k5b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Fivha\" mean?",
+        "questionFr": "Que veut dire « Fivha » ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "I am tired",
+          "I am well, strong",
+          "Sickness",
+          "Fever"
+        ],
+        "correctAnswerFr": "Fièvre",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Je vais bien, je suis fort",
+          "Maladie",
+          "Fièvre"
+        ],
+        "explain": "\"Fivha\" = fever (often malaria in the rainy season).",
+        "explainFr": "« Fivha » = fièvre (souvent le paludisme à la saison des pluies)."
+      },
+      {
+        "id": "sn-k5b7-m3",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba brought things for the shop and says: \"Mushonga madhora makumi matatu.\" Pay with $10 notes.",
+        "questionFr": "Sekuru Shumba a livré la boutique et dit : « Mushonga madhora makumi matatu. » Paie avec des billets de 10 $.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Mushonga madhora makumi matatu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k5b7-m4",
+        "type": "multiple-choice",
+        "question": "The doctor asks \"Kunorwadza kupi?\" What does she want?",
+        "questionFr": "Le médecin demande « Kunorwadza kupi ? » Que veut-elle ?",
+        "correctAnswer": "Where it hurts",
+        "options": [
+          "Where it hurts",
+          "Your name",
+          "Your money",
+          "Your age"
+        ],
+        "correctAnswerFr": "Où tu as mal",
+        "optionsFr": [
+          "Où tu as mal",
+          "Ton nom",
+          "Ton argent",
+          "Ton âge"
+        ]
+      },
+      {
+        "id": "sn-k5b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Dumbu\" mean?",
+        "questionFr": "Que veut dire « Dumbu » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "Where does it hurt?",
+          "My belly hurts",
+          "Belly",
+          "Pain"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Où as-tu mal ?",
+          "J'ai mal au ventre",
+          "Ventre",
+          "Douleur"
+        ],
+        "explain": "\"Dumbu\" = Belly.",
+        "explainFr": "« Dumbu » = Ventre."
+      },
+      {
+        "id": "sn-k5b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sick person, patient\" in Shona?",
+        "questionFr": "Comment dit-on « Malade, patient » en shona ?",
+        "correctAnswer": "Murwere",
+        "options": [
+          "Murwere",
+          "Inwa mushonga",
+          "Zorora",
+          "Mushonga"
+        ],
+        "explain": "\"Murwere\" = Sick person, patient.",
+        "explainFr": "« Murwere » = Malade, patient."
+      },
+      {
+        "id": "sn-k5b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Huya undione\" mean?",
+        "questionFr": "Que veut dire « Huya undione » ?",
+        "correctAnswer": "Come and see me",
+        "options": [
+          "Get well soon",
+          "Strength",
+          "Come and see me",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Viens me voir",
+        "optionsFr": [
+          "Bon rétablissement",
+          "Force",
+          "Viens me voir",
+          "Ça fait mal"
+        ],
+        "explain": "\"Huya undione\" = Come and see me.",
+        "explainFr": "« Huya undione » = Viens me voir."
+      },
+      {
+        "id": "sn-k5b7-m8",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "Ndaneta"
+      },
+      {
+        "id": "sn-k5b7-m9",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Bata musoro wako.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Bata musoro wako. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Amai checks: feel your head.",
+        "explainFr": "Amai vérifie : touche ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Bata musoro wako.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k5b7-m10",
+        "type": "type-answer",
+        "question": "Type \"Doctor\" in Shona",
+        "questionFr": "Écris « Médecin » en shona",
+        "correctAnswer": "Chiremba",
+        "explain": "\"Chiremba\" = Doctor.",
+        "explainFr": "« Chiremba » = Médecin."
+      },
+      {
+        "id": "sn-k5b7-m11",
+        "type": "type-answer",
+        "question": "Type \"Sickness\" in Shona",
+        "questionFr": "Écris « Maladie » en shona",
+        "correctAnswer": "Chirwere",
+        "explain": "\"Chirwere\" = Sickness.",
+        "explainFr": "« Chirwere » = Maladie."
+      },
+      {
+        "id": "sn-k5b7-m12",
+        "type": "multiple-choice",
+        "question": "What is \"simba\"?",
+        "questionFr": "Qu'est-ce que « simba » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Medicine",
+          "Pain",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Médicament",
+          "Douleur",
+          "Médecin"
+        ]
+      },
+      {
+        "id": "sn-k5b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get well soon\" in Shona?",
+        "questionFr": "Comment dit-on « Bon rétablissement » en shona ?",
+        "correctAnswer": "Pora zvakanaka",
+        "options": [
+          "Pora zvakanaka",
+          "Simba",
+          "Zvinorwadza",
+          "Huya undione"
+        ],
+        "explain": "\"Pora zvakanaka\" = heal well: said to someone who is sick.",
+        "explainFr": "« Pora zvakanaka » = guéris bien : à quelqu'un de malade."
+      },
+      {
+        "id": "sn-k5b7-m14",
+        "type": "type-answer",
+        "question": "Type \"My head hurts\" in Shona",
+        "questionFr": "Écris « J'ai mal à la tête » en shona",
+        "correctAnswer": "Musoro unorwadza",
+        "explain": "\"... unorwadza\" = ... hurts: \"musoro unorwadza\" = the head hurts.",
+        "explainFr": "« ... unorwadza » = ... fait mal : « musoro unorwadza » = la tête fait mal."
+      },
+      {
+        "id": "sn-k5b7-m15",
+        "type": "type-answer",
+        "question": "Type \"Fever\" in Shona",
+        "questionFr": "Écris « Fièvre » en shona",
+        "correctAnswer": "Fivha",
+        "explain": "\"Fivha\" = fever (often malaria in the rainy season).",
+        "explainFr": "« Fivha » = fièvre (souvent le paludisme à la saison des pluies)."
+      },
+      {
+        "id": "sn-k5b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Pora zvakanaka\" mean?",
+        "questionFr": "Que veut dire « Pora zvakanaka » ?",
+        "correctAnswer": "Get well soon",
+        "options": [
+          "Strength",
+          "Get well soon",
+          "I feel better now",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Bon rétablissement",
+        "optionsFr": [
+          "Force",
+          "Bon rétablissement",
+          "Je vais mieux maintenant",
+          "Ça fait mal"
+        ],
+        "explain": "\"Pora zvakanaka\" = heal well: said to someone who is sick.",
+        "explainFr": "« Pora zvakanaka » = guéris bien : à quelqu'un de malade."
+      },
+      {
+        "id": "sn-k5b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Musoro unorwadza\" mean?",
+        "questionFr": "Que veut dire « Musoro unorwadza » ?",
+        "correctAnswer": "My head hurts",
+        "options": [
+          "Belly",
+          "Pain",
+          "Where does it hurt?",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "Ventre",
+          "Douleur",
+          "Où as-tu mal ?",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"... unorwadza\" = ... hurts: \"musoro unorwadza\" = the head hurts.",
+        "explainFr": "« ... unorwadza » = ... fait mal : « musoro unorwadza » = la tête fait mal."
+      },
+      {
+        "id": "sn-k5b7-m18",
+        "type": "multiple-choice",
+        "question": "You have a high fever. Where do you go?",
+        "questionFr": "Tu as une forte fièvre. Où vas-tu ?",
+        "correctAnswer": "Chipatara",
+        "options": [
+          "Chipatara",
+          "Musika",
+          "Chikoro",
+          "Imba yekubikira"
+        ]
+      },
+      {
+        "id": "sn-k5b7-q20",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Unozvichengeta zvakanaka!\" What does he say?",
+        "questionFr": "Le médecin : « Unozvichengeta zvakanaka ! » Que dit-il ?",
+        "correctAnswer": "You take good care of yourself!",
+        "options": [
+          "You take good care of yourself!",
+          "You are very sick!",
+          "Go to the market!",
+          "Buy a shirt!"
+        ],
+        "correctAnswerFr": "Tu prends bien soin de toi !",
+        "optionsFr": [
+          "Tu prends bien soin de toi !",
+          "Tu es très malade !",
+          "Va au marché !",
+          "Achète une chemise !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Unozvichengeta zvakanaka!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k5c-1",
+    "stageId": "shona-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kombi, bhazi: getting around",
+    "titleFr": "Kombi, bhazi : se déplacer",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5c1-q1",
+        "type": "multiple-choice",
+        "question": "A conductor shouts \"Masvingo! Masvingo!\" from a minibus. What is the minibus called?",
+        "questionFr": "Un receveur crie « Masvingo ! Masvingo ! » depuis un minibus. Comment ça se dit ?",
+        "correctAnswer": "Kombi",
+        "options": [
+          "Kombi",
+          "Rori",
+          "Motokari",
+          "Mugwagwa"
+        ]
+      },
+      {
+        "id": "sn-k5c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kombi\" mean?",
+        "questionFr": "Que veut dire « Kombi » ?",
+        "correctAnswer": "Minibus taxi",
+        "options": [
+          "Bus",
+          "Truck",
+          "Car",
+          "Minibus taxi"
+        ],
+        "correctAnswerFr": "Minibus",
+        "optionsFr": [
+          "Bus",
+          "Camion",
+          "Voiture",
+          "Minibus"
+        ],
+        "explain": "\"Kombi\" = the minibus taxi: a conductor (hwindi) shouts where it goes.",
+        "explainFr": "« Kombi » = le minibus : un receveur (hwindi) crie la destination."
+      },
+      {
+        "id": "sn-k5c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Motokari\" mean?",
+        "questionFr": "Que veut dire « Motokari » ?",
+        "correctAnswer": "Car",
+        "options": [
+          "Journey, trip",
+          "Car",
+          "Bus",
+          "Truck"
+        ],
+        "correctAnswerFr": "Voiture",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Bus",
+          "Camion"
+        ],
+        "explain": "\"Motokari\" = Car.",
+        "explainFr": "« Motokari » = Voiture."
+      },
+      {
+        "id": "sn-k5c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Bhazi\" mean?",
+        "questionFr": "Que veut dire « Bhazi » ?",
+        "correctAnswer": "Bus",
+        "options": [
+          "Journey, trip",
+          "Truck",
+          "Bus",
+          "Minibus taxi"
+        ],
+        "correctAnswerFr": "Bus",
+        "optionsFr": [
+          "Voyage",
+          "Camion",
+          "Bus",
+          "Minibus"
+        ],
+        "explain": "\"Bhazi\" = the big bus between towns.",
+        "explainFr": "« Bhazi » = le grand bus entre les villes."
+      },
+      {
+        "id": "sn-k5c1-q5",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Chiteshi chekombi\" = the minibus stop, on the right.",
+        "explainFr": "« Chiteshi chekombi » = l'arrêt du minibus, à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Chiteshi chekombi chiri kurudyi."
+        }
+      },
+      {
+        "id": "sn-k5c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Rori\" mean?",
+        "questionFr": "Que veut dire « Rori » ?",
+        "correctAnswer": "Truck",
+        "options": [
+          "Car",
+          "Journey, trip",
+          "Truck",
+          "Minibus taxi"
+        ],
+        "correctAnswerFr": "Camion",
+        "optionsFr": [
+          "Voiture",
+          "Voyage",
+          "Camion",
+          "Minibus"
+        ],
+        "explain": "\"Rori\" = Truck.",
+        "explainFr": "« Rori » = Camion."
+      },
+      {
+        "id": "sn-k5c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mugwagwa\" mean?",
+        "questionFr": "Que veut dire « Mugwagwa » ?",
+        "correctAnswer": "Road",
+        "options": [
+          "Road",
+          "Bus",
+          "Journey, trip",
+          "Minibus taxi"
+        ],
+        "correctAnswerFr": "Route",
+        "optionsFr": [
+          "Route",
+          "Bus",
+          "Voyage",
+          "Minibus"
+        ],
+        "explain": "\"Mugwagwa\" = Road.",
+        "explainFr": "« Mugwagwa » = Route."
+      },
+      {
+        "id": "sn-k5c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Rwendo\" mean?",
+        "questionFr": "Que veut dire « Rwendo » ?",
+        "correctAnswer": "Journey, trip",
+        "options": [
+          "Bus",
+          "Journey, trip",
+          "Truck",
+          "Road"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Bus",
+          "Voyage",
+          "Camion",
+          "Route"
+        ],
+        "explain": "\"Rwendo\" = Journey, trip.",
+        "explainFr": "« Rwendo » = Voyage."
+      },
+      {
+        "id": "sn-k5c1-q9",
+        "type": "multiple-choice",
+        "question": "You travel to a far town with big bags. Which is the long-distance one?",
+        "questionFr": "Tu pars pour une ville lointaine avec de gros sacs. Lequel fait les longs trajets ?",
+        "correctAnswer": "Bhazi",
+        "options": [
+          "Bhazi",
+          "Rori",
+          "Gumbo",
+          "Mugwagwa"
+        ]
+      },
+      {
+        "id": "sn-k5c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Minibus taxi\" in Shona?",
+        "questionFr": "Comment dit-on « Minibus » en shona ?",
+        "correctAnswer": "Kombi",
+        "options": [
+          "Mugwagwa",
+          "Kombi",
+          "Motokari",
+          "Rwendo"
+        ],
+        "explain": "\"Kombi\" = the minibus taxi: a conductor (hwindi) shouts where it goes.",
+        "explainFr": "« Kombi » = le minibus : un receveur (hwindi) crie la destination."
+      },
+      {
+        "id": "sn-k5c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Truck\" in Shona?",
+        "questionFr": "Comment dit-on « Camion » en shona ?",
+        "correctAnswer": "Rori",
+        "options": [
+          "Rori",
+          "Motokari",
+          "Rwendo",
+          "Bhazi"
+        ],
+        "explain": "\"Rori\" = Truck.",
+        "explainFr": "« Rori » = Camion."
+      },
+      {
+        "id": "sn-k5c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road\" in Shona?",
+        "questionFr": "Comment dit-on « Route » en shona ?",
+        "correctAnswer": "Mugwagwa",
+        "options": [
+          "Bhazi",
+          "Mugwagwa",
+          "Rwendo",
+          "Kombi"
+        ],
+        "explain": "\"Mugwagwa\" = Road.",
+        "explainFr": "« Mugwagwa » = Route."
+      },
+      {
+        "id": "sn-k5c1-q13",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Tevera mugwagwa\" = follow the road: go straight to the market.",
+        "explainFr": "« Tevera mugwagwa » = suis la route : tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Tevera mugwagwa, enda wakananga kumusika."
+        }
+      },
+      {
+        "id": "sn-k5c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Minibus taxi\" in Shona",
+        "questionFr": "Écris « Minibus » en shona",
+        "correctAnswer": "Kombi",
+        "explain": "\"Kombi\" = the minibus taxi: a conductor (hwindi) shouts where it goes.",
+        "explainFr": "« Kombi » = le minibus : un receveur (hwindi) crie la destination."
+      },
+      {
+        "id": "sn-k5c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bus\" in Shona?",
+        "questionFr": "Comment dit-on « Bus » en shona ?",
+        "correctAnswer": "Bhazi",
+        "options": [
+          "Kombi",
+          "Mugwagwa",
+          "Bhazi",
+          "Rori"
+        ],
+        "explain": "\"Bhazi\" = the big bus between towns.",
+        "explainFr": "« Bhazi » = le grand bus entre les villes."
+      },
+      {
+        "id": "sn-k5c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey, trip\" in Shona?",
+        "questionFr": "Comment dit-on « Voyage » en shona ?",
+        "correctAnswer": "Rwendo",
+        "options": [
+          "Rori",
+          "Rwendo",
+          "Kombi",
+          "Mugwagwa"
+        ],
+        "explain": "\"Rwendo\" = Journey, trip.",
+        "explainFr": "« Rwendo » = Voyage."
+      },
+      {
+        "id": "sn-k5c1-q17",
+        "type": "multiple-choice",
+        "question": "\"Rwendo\" means ...?",
+        "questionFr": "« Rwendo » veut dire ... ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "Journey",
+          "Car",
+          "Road",
+          "Market"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Route",
+          "Marché"
+        ]
+      },
+      {
+        "id": "sn-k5c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Shona",
+        "questionFr": "Écris « Voiture » en shona",
+        "correctAnswer": "Motokari",
+        "explain": "\"Motokari\" = Car.",
+        "explainFr": "« Motokari » = Voiture."
+      },
+      {
+        "id": "sn-k5c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car\" in Shona?",
+        "questionFr": "Comment dit-on « Voiture » en shona ?",
+        "correctAnswer": "Motokari",
+        "options": [
+          "Rori",
+          "Motokari",
+          "Rwendo",
+          "Kombi"
+        ],
+        "explain": "\"Motokari\" = Car.",
+        "explainFr": "« Motokari » = Voiture."
+      },
+      {
+        "id": "sn-k5c1-q20",
+        "type": "type-answer",
+        "question": "Type \"Bus\" in Shona",
+        "questionFr": "Écris « Bus » en shona",
+        "correctAnswer": "Bhazi",
+        "explain": "\"Bhazi\" = the big bus between towns.",
+        "explainFr": "« Bhazi » = le grand bus entre les villes."
+      }
+    ]
+  },
+  {
+    "id": "sn-k5c-2",
+    "stageId": "shona-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Pedyo, kure: near and far",
+    "titleFr": "Pedyo, kure : près et loin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5c2-q1",
+        "type": "multiple-choice",
+        "question": "Sekuru's house is two minutes away. Rufaro: \"Iri pedyo, famba netsoka.\" What should you do?",
+        "questionFr": "La maison de Sekuru est à deux minutes. Rufaro : « Iri pedyo, famba netsoka. » Que dois-tu faire ?",
+        "correctAnswer": "Walk, it is near",
+        "options": [
+          "Walk, it is near",
+          "Take a bus",
+          "Wait",
+          "Go home"
+        ],
+        "correctAnswerFr": "Marcher, c'est près",
+        "optionsFr": [
+          "Marcher, c'est près",
+          "Prendre un bus",
+          "Attendre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "sn-k5c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Pedyo\" mean?",
+        "questionFr": "Que veut dire « Pedyo » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Slowly",
+          "It will take long",
+          "Near",
+          "Hurry, quickly"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Doucement",
+          "Ça va prendre du temps",
+          "Près",
+          "Dépêche-toi, vite"
+        ],
+        "explain": "\"Pedyo\" = Near.",
+        "explainFr": "« Pedyo » = Près."
+      },
+      {
+        "id": "sn-k5c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kure kwazvo\" mean?",
+        "questionFr": "Que veut dire « Kure kwazvo » ?",
+        "correctAnswer": "Very far",
+        "options": [
+          "Very far",
+          "Slowly",
+          "It will take long",
+          "Near"
+        ],
+        "correctAnswerFr": "Très loin",
+        "optionsFr": [
+          "Très loin",
+          "Doucement",
+          "Ça va prendre du temps",
+          "Près"
+        ],
+        "explain": "\"Kure kwazvo\" = Very far.",
+        "explainFr": "« Kure kwazvo » = Très loin."
+      },
+      {
+        "id": "sn-k5c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Netsoka\" mean?",
+        "questionFr": "Que veut dire « Netsoka » ?",
+        "correctAnswer": "On foot",
+        "options": [
+          "Slowly",
+          "Near",
+          "On foot",
+          "Very far"
+        ],
+        "correctAnswerFr": "À pied",
+        "optionsFr": [
+          "Doucement",
+          "Près",
+          "À pied",
+          "Très loin"
+        ],
+        "explain": "\"Netsoka\" = with the foot: on foot.",
+        "explainFr": "« Netsoka » = avec le pied : à pied."
+      },
+      {
+        "id": "sn-k5c2-q5",
+        "type": "multiple-choice",
+        "question": "Harare is far from the village. Which fits?",
+        "questionFr": "Harare est loin du village. Lequel convient ?",
+        "correctAnswer": "Kure kwazvo",
+        "options": [
+          "Kure kwazvo",
+          "Pedyo",
+          "Netsoka",
+          "Chimbidza"
+        ]
+      },
+      {
+        "id": "sn-k5c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zvichatora nguva\" mean?",
+        "questionFr": "Que veut dire « Zvichatora nguva » ?",
+        "correctAnswer": "It will take long",
+        "options": [
+          "Slowly",
+          "Very far",
+          "Near",
+          "It will take long"
+        ],
+        "correctAnswerFr": "Ça va prendre du temps",
+        "optionsFr": [
+          "Doucement",
+          "Très loin",
+          "Près",
+          "Ça va prendre du temps"
+        ],
+        "explain": "\"Zvichatora nguva\" = It will take long.",
+        "explainFr": "« Zvichatora nguva » = Ça va prendre du temps."
+      },
+      {
+        "id": "sn-k5c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Chimbidza\" mean?",
+        "questionFr": "Que veut dire « Chimbidza » ?",
+        "correctAnswer": "Hurry, quickly",
+        "options": [
+          "Hurry, quickly",
+          "Near",
+          "Slowly",
+          "It will take long"
+        ],
+        "correctAnswerFr": "Dépêche-toi, vite",
+        "optionsFr": [
+          "Dépêche-toi, vite",
+          "Près",
+          "Doucement",
+          "Ça va prendre du temps"
+        ],
+        "explain": "\"Chimbidza\" = Hurry, quickly.",
+        "explainFr": "« Chimbidza » = Dépêche-toi, vite."
+      },
+      {
+        "id": "sn-k5c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Zvishoma nezvishoma\" mean?",
+        "questionFr": "Que veut dire « Zvishoma nezvishoma » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "Slowly",
+          "Near",
+          "On foot",
+          "Very far"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Doucement",
+          "Près",
+          "À pied",
+          "Très loin"
+        ],
+        "explain": "\"Zvishoma nezvishoma\" = Slowly.",
+        "explainFr": "« Zvishoma nezvishoma » = Doucement."
+      },
+      {
+        "id": "sn-k5c2-q9",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Near: go left on foot.",
+        "explainFr": "Près : à gauche, à pied.",
+        "place": {
+          "kind": "road",
+          "line": "Iri pedyo. Enda kuruboshwe netsoka."
+        }
+      },
+      {
+        "id": "sn-k5c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Shona?",
+        "questionFr": "Comment dit-on « Doucement » en shona ?",
+        "correctAnswer": "Zvishoma nezvishoma",
+        "options": [
+          "Zvishoma nezvishoma",
+          "Zvichatora nguva",
+          "Chimbidza",
+          "Pedyo"
+        ],
+        "explain": "\"Zvishoma nezvishoma\" = Slowly.",
+        "explainFr": "« Zvishoma nezvishoma » = Doucement."
+      },
+      {
+        "id": "sn-k5c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Shona?",
+        "questionFr": "Comment dit-on « Près » en shona ?",
+        "correctAnswer": "Pedyo",
+        "options": [
+          "Pedyo",
+          "Kure kwazvo",
+          "Netsoka",
+          "Chimbidza"
+        ],
+        "explain": "\"Pedyo\" = Near.",
+        "explainFr": "« Pedyo » = Près."
+      },
+      {
+        "id": "sn-k5c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Very far\" in Shona",
+        "questionFr": "Écris « Très loin » en shona",
+        "correctAnswer": "Kure kwazvo",
+        "explain": "\"Kure kwazvo\" = Very far.",
+        "explainFr": "« Kure kwazvo » = Très loin."
+      },
+      {
+        "id": "sn-k5c2-q13",
+        "type": "multiple-choice",
+        "question": "The kombi goes too fast. What do you say?",
+        "questionFr": "Le kombi va trop vite. Que dis-tu ?",
+        "correctAnswer": "Zvishoma nezvishoma!",
+        "options": [
+          "Zvishoma nezvishoma!",
+          "Chimbidza!",
+          "Zvichatora nguva",
+          "Netsoka"
+        ]
+      },
+      {
+        "id": "sn-k5c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"On foot\" in Shona?",
+        "questionFr": "Comment dit-on « À pied » en shona ?",
+        "correctAnswer": "Netsoka",
+        "options": [
+          "Kure kwazvo",
+          "Pedyo",
+          "Netsoka",
+          "Chimbidza"
+        ],
+        "explain": "\"Netsoka\" = with the foot: on foot.",
+        "explainFr": "« Netsoka » = avec le pied : à pied."
+      },
+      {
+        "id": "sn-k5c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hurry, quickly\" in Shona?",
+        "questionFr": "Comment dit-on « Dépêche-toi, vite » en shona ?",
+        "correctAnswer": "Chimbidza",
+        "options": [
+          "Netsoka",
+          "Kure kwazvo",
+          "Chimbidza",
+          "Zvichatora nguva"
+        ],
+        "explain": "\"Chimbidza\" = Hurry, quickly.",
+        "explainFr": "« Chimbidza » = Dépêche-toi, vite."
+      },
+      {
+        "id": "sn-k5c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Very far\" in Shona?",
+        "questionFr": "Comment dit-on « Très loin » en shona ?",
+        "correctAnswer": "Kure kwazvo",
+        "options": [
+          "Zvishoma nezvishoma",
+          "Kure kwazvo",
+          "Zvichatora nguva",
+          "Netsoka"
+        ],
+        "explain": "\"Kure kwazvo\" = Very far.",
+        "explainFr": "« Kure kwazvo » = Très loin."
+      },
+      {
+        "id": "sn-k5c2-q17",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Lost: turn back.",
+        "explainFr": "Perdu : fais demi-tour.",
+        "place": {
+          "kind": "road",
+          "line": "Warasika? Dzoka."
+        }
+      },
+      {
+        "id": "sn-k5c2-q18",
+        "type": "type-answer",
+        "question": "Type \"On foot\" in Shona",
+        "questionFr": "Écris « À pied » en shona",
+        "correctAnswer": "Netsoka",
+        "explain": "\"Netsoka\" = with the foot: on foot.",
+        "explainFr": "« Netsoka » = avec le pied : à pied."
+      },
+      {
+        "id": "sn-k5c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Near\" in Shona",
+        "questionFr": "Écris « Près » en shona",
+        "correctAnswer": "Pedyo",
+        "explain": "\"Pedyo\" = Near.",
+        "explainFr": "« Pedyo » = Près."
+      },
+      {
+        "id": "sn-k5c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It will take long\" in Shona?",
+        "questionFr": "Comment dit-on « Ça va prendre du temps » en shona ?",
+        "correctAnswer": "Zvichatora nguva",
+        "options": [
+          "Zvishoma nezvishoma",
+          "Zvichatora nguva",
+          "Chimbidza",
+          "Pedyo"
+        ],
+        "explain": "\"Zvichatora nguva\" = It will take long.",
+        "explainFr": "« Zvichatora nguva » = Ça va prendre du temps."
+      }
+    ]
+  },
+  {
+    "id": "sn-k5c-3",
+    "stageId": "shona-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ndichaburuka pano! On the kombi",
+    "titleFr": "Ndichaburuka pano ! Dans le kombi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5c3-q1",
+        "type": "multiple-choice",
+        "question": "The kombi reaches your stop. What do you say?",
+        "questionFr": "Le kombi arrive à ton arrêt. Que dis-tu ?",
+        "correctAnswer": "Ndichaburuka pano!",
+        "options": [
+          "Ndichaburuka pano!",
+          "Ndimirire!",
+          "Chimbidza!",
+          "Mauya!"
+        ]
+      },
+      {
+        "id": "sn-k5c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndichaburuka pano\" mean?",
+        "questionFr": "Que veut dire « Ndichaburuka pano » ?",
+        "correctAnswer": "I will get off here",
+        "options": [
+          "I will get off here",
+          "Fare",
+          "Stop, station",
+          "Wait for me"
+        ],
+        "correctAnswerFr": "Je descends ici",
+        "optionsFr": [
+          "Je descends ici",
+          "Le prix du trajet",
+          "Arrêt, gare",
+          "Attends-moi"
+        ],
+        "explain": "\"Kuburuka\" = to get down: \"ndichaburuka pano\" = I will get off here.",
+        "explainFr": "« Kuburuka » = descendre : « ndichaburuka pano » = je descends ici."
+      },
+      {
+        "id": "sn-k5c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mira pano\" mean?",
+        "questionFr": "Que veut dire « Mira pano » ?",
+        "correctAnswer": "Stop here",
+        "options": [
+          "Here",
+          "Stop here",
+          "I will get off here",
+          "Fare"
+        ],
+        "correctAnswerFr": "Arrête-toi ici",
+        "optionsFr": [
+          "Ici",
+          "Arrête-toi ici",
+          "Je descends ici",
+          "Le prix du trajet"
+        ],
+        "explain": "\"Mira pano\" = Stop here.",
+        "explainFr": "« Mira pano » = Arrête-toi ici."
+      },
+      {
+        "id": "sn-k5c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndimirire\" mean?",
+        "questionFr": "Que veut dire « Ndimirire » ?",
+        "correctAnswer": "Wait for me",
+        "options": [
+          "Wait for me",
+          "Stop, station",
+          "Fare",
+          "Stop here"
+        ],
+        "correctAnswerFr": "Attends-moi",
+        "optionsFr": [
+          "Attends-moi",
+          "Arrêt, gare",
+          "Le prix du trajet",
+          "Arrête-toi ici"
+        ],
+        "explain": "\"Ndimirire\" = Wait for me.",
+        "explainFr": "« Ndimirire » = Attends-moi."
+      },
+      {
+        "id": "sn-k5c3-q5",
+        "type": "multiple-choice",
+        "question": "Tinashe brought things for the shop and says: \"Mari yekombi madhora gumi.\" Pay with $10 notes.",
+        "questionFr": "Tinashe a livré la boutique et dit : « Mari yekombi madhora gumi. » Paie avec des billets de 10 $.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Mari yekombi\" = the fare: ten dollars.",
+        "explainFr": "« Mari yekombi » = le prix du trajet : dix dollars.",
+        "act": {
+          "scene": "shop",
+          "line": "Mari yekombi madhora gumi.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k5c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mari yekombi\" mean?",
+        "questionFr": "Que veut dire « Mari yekombi » ?",
+        "correctAnswer": "Fare",
+        "options": [
+          "Here",
+          "Wait for me",
+          "Fare",
+          "I will get off here"
+        ],
+        "correctAnswerFr": "Le prix du trajet",
+        "optionsFr": [
+          "Ici",
+          "Attends-moi",
+          "Le prix du trajet",
+          "Je descends ici"
+        ],
+        "explain": "\"Mari yekombi\" = kombi money: the fare.",
+        "explainFr": "« Mari yekombi » = l'argent du kombi : le prix du trajet."
+      },
+      {
+        "id": "sn-k5c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Chiteshi\" mean?",
+        "questionFr": "Que veut dire « Chiteshi » ?",
+        "correctAnswer": "Stop, station",
+        "options": [
+          "I will get off here",
+          "Here",
+          "Fare",
+          "Stop, station"
+        ],
+        "correctAnswerFr": "Arrêt, gare",
+        "optionsFr": [
+          "Je descends ici",
+          "Ici",
+          "Le prix du trajet",
+          "Arrêt, gare"
+        ],
+        "explain": "\"Chiteshi\" = Stop, station.",
+        "explainFr": "« Chiteshi » = Arrêt, gare."
+      },
+      {
+        "id": "sn-k5c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pano\" mean?",
+        "questionFr": "Que veut dire « Pano » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Stop here",
+          "Wait for me",
+          "Here",
+          "Stop, station"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Arrête-toi ici",
+          "Attends-moi",
+          "Ici",
+          "Arrêt, gare"
+        ],
+        "explain": "\"Pano\" = Here.",
+        "explainFr": "« Pano » = Ici."
+      },
+      {
+        "id": "sn-k5c3-q9",
+        "type": "multiple-choice",
+        "question": "You are running to the kombi. What do you shout?",
+        "questionFr": "Tu cours vers le kombi. Que cries-tu ?",
+        "correctAnswer": "Ndimirire!",
+        "options": [
+          "Ndimirire!",
+          "Ndichaburuka pano!",
+          "Mira pano!",
+          "Zvichatora nguva!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Chimbidza! Kombi iri kuenda!"
+        }
+      },
+      {
+        "id": "sn-k5c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I will get off here\" in Shona?",
+        "questionFr": "Comment dit-on « Je descends ici » en shona ?",
+        "correctAnswer": "Ndichaburuka pano",
+        "options": [
+          "Mira pano",
+          "Ndichaburuka pano",
+          "Chiteshi",
+          "Ndimirire"
+        ],
+        "explain": "\"Kuburuka\" = to get down: \"ndichaburuka pano\" = I will get off here.",
+        "explainFr": "« Kuburuka » = descendre : « ndichaburuka pano » = je descends ici."
+      },
+      {
+        "id": "sn-k5c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Shona?",
+        "questionFr": "Comment dit-on « Ici » en shona ?",
+        "correctAnswer": "Pano",
+        "options": [
+          "Ndimirire",
+          "Mari yekombi",
+          "Mira pano",
+          "Pano"
+        ],
+        "explain": "\"Pano\" = Here.",
+        "explainFr": "« Pano » = Ici."
+      },
+      {
+        "id": "sn-k5c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait for me\" in Shona?",
+        "questionFr": "Comment dit-on « Attends-moi » en shona ?",
+        "correctAnswer": "Ndimirire",
+        "options": [
+          "Pano",
+          "Ndimirire",
+          "Mira pano",
+          "Chiteshi"
+        ],
+        "explain": "\"Ndimirire\" = Wait for me.",
+        "explainFr": "« Ndimirire » = Attends-moi."
+      },
+      {
+        "id": "sn-k5c3-q13",
+        "type": "multiple-choice",
+        "question": "The car must stop at the gate. What do you say?",
+        "questionFr": "La voiture doit s'arrêter au portail. Que dis-tu ?",
+        "correctAnswer": "Mira pano",
+        "options": [
+          "Mira pano",
+          "Enda wakananga",
+          "Ndimirire",
+          "Chimbidza"
+        ]
+      },
+      {
+        "id": "sn-k5c3-q14",
+        "type": "type-answer",
+        "question": "Type \"I will get off here\" in Shona",
+        "questionFr": "Écris « Je descends ici » en shona",
+        "correctAnswer": "Ndichaburuka pano",
+        "explain": "\"Kuburuka\" = to get down: \"ndichaburuka pano\" = I will get off here.",
+        "explainFr": "« Kuburuka » = descendre : « ndichaburuka pano » = je descends ici."
+      },
+      {
+        "id": "sn-k5c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Stop here\" in Shona",
+        "questionFr": "Écris « Arrête-toi ici » en shona",
+        "correctAnswer": "Mira pano",
+        "explain": "\"Mira pano\" = Stop here.",
+        "explainFr": "« Mira pano » = Arrête-toi ici."
+      },
+      {
+        "id": "sn-k5c3-q16",
+        "type": "type-answer",
+        "question": "Type \"Wait for me\" in Shona",
+        "questionFr": "Écris « Attends-moi » en shona",
+        "correctAnswer": "Ndimirire",
+        "explain": "\"Ndimirire\" = Wait for me.",
+        "explainFr": "« Ndimirire » = Attends-moi."
+      },
+      {
+        "id": "sn-k5c3-q17",
+        "type": "multiple-choice",
+        "question": "Tinashe brought things for the shop and says: \"Tiri vaviri, mari yekombi madhora makumi maviri.\" Pay with $10 notes.",
+        "questionFr": "Tinashe a livré la boutique et dit : « Tiri vaviri, mari yekombi madhora makumi maviri. » Paie avec des billets de 10 $.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Tiri vaviri\" = we are two: twenty dollars.",
+        "explainFr": "« Tiri vaviri » = nous sommes deux : vingt dollars.",
+        "act": {
+          "scene": "shop",
+          "line": "Tiri vaviri, mari yekombi madhora makumi maviri.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k5c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop here\" in Shona?",
+        "questionFr": "Comment dit-on « Arrête-toi ici » en shona ?",
+        "correctAnswer": "Mira pano",
+        "options": [
+          "Pano",
+          "Ndichaburuka pano",
+          "Mira pano",
+          "Ndimirire"
+        ],
+        "explain": "\"Mira pano\" = Stop here.",
+        "explainFr": "« Mira pano » = Arrête-toi ici."
+      },
+      {
+        "id": "sn-k5c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop, station\" in Shona?",
+        "questionFr": "Comment dit-on « Arrêt, gare » en shona ?",
+        "correctAnswer": "Chiteshi",
+        "options": [
+          "Chiteshi",
+          "Mira pano",
+          "Pano",
+          "Ndichaburuka pano"
+        ],
+        "explain": "\"Chiteshi\" = Stop, station.",
+        "explainFr": "« Chiteshi » = Arrêt, gare."
+      },
+      {
+        "id": "sn-k5c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare\" in Shona?",
+        "questionFr": "Comment dit-on « Le prix du trajet » en shona ?",
+        "correctAnswer": "Mari yekombi",
+        "options": [
+          "Ndichaburuka pano",
+          "Ndimirire",
+          "Pano",
+          "Mari yekombi"
+        ],
+        "explain": "\"Mari yekombi\" = kombi money: the fare.",
+        "explainFr": "« Mari yekombi » = l'argent du kombi : le prix du trajet."
+      }
+    ]
+  },
+  {
+    "id": "sn-k5c-4",
+    "stageId": "shona-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Rwendo rwakanaka, wadzoka? Leaving and arriving",
+    "titleFr": "Rwendo rwakanaka, wadzoka ? Partir et arriver",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5c4-q1",
+        "type": "multiple-choice",
+        "question": "Tinashe leaves for Harare. What do you say?",
+        "questionFr": "Tinashe part pour Harare. Que dis-tu ?",
+        "correctAnswer": "Rwendo rwakanaka",
+        "options": [
+          "Rwendo rwakanaka",
+          "Mauya zvakanaka",
+          "Ndadzoka",
+          "Mira pano"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ndiri kuenda kuHarare!",
+          "wave": true,
+          "reply": "Tatenda!"
+        }
+      },
+      {
+        "id": "sn-k5c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Rwendo rwakanaka\" mean?",
+        "questionFr": "Que veut dire « Rwendo rwakanaka » ?",
+        "correctAnswer": "Safe journey",
+        "options": [
+          "Welcome back",
+          "Safe journey",
+          "Home village",
+          "You are back?"
+        ],
+        "correctAnswerFr": "Bon voyage",
+        "optionsFr": [
+          "Bon retour",
+          "Bon voyage",
+          "Le village natal",
+          "Tu es rentré ?"
+        ],
+        "explain": "\"Rwendo rwakanaka\" = Safe journey.",
+        "explainFr": "« Rwendo rwakanaka » = Bon voyage."
+      },
+      {
+        "id": "sn-k5c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mauya zvakanaka\" mean?",
+        "questionFr": "Que veut dire « Mauya zvakanaka » ?",
+        "correctAnswer": "Welcome back",
+        "options": [
+          "Town, city",
+          "Safe journey",
+          "You are back?",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Bon retour",
+        "optionsFr": [
+          "Ville",
+          "Bon voyage",
+          "Tu es rentré ?",
+          "Bon retour"
+        ],
+        "explain": "\"Mauya zvakanaka\" = Welcome back.",
+        "explainFr": "« Mauya zvakanaka » = Bon retour."
+      },
+      {
+        "id": "sn-k5c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Wadzoka?\" mean?",
+        "questionFr": "Que veut dire « Wadzoka? » ?",
+        "correctAnswer": "You are back?",
+        "options": [
+          "Welcome back",
+          "I am back",
+          "You are back?",
+          "Home village"
+        ],
+        "correctAnswerFr": "Tu es rentré ?",
+        "optionsFr": [
+          "Bon retour",
+          "Je suis rentré",
+          "Tu es rentré ?",
+          "Le village natal"
+        ],
+        "explain": "\"Wadzoka?\" = you are back? A warm welcome home. Answer \"Hongu, ndadzoka\".",
+        "explainFr": "« Wadzoka ? » = tu es rentré ? Un bon accueil. Réponds « Hongu, ndadzoka »."
+      },
+      {
+        "id": "sn-k5c4-q5",
+        "type": "multiple-choice",
+        "question": "Tinashe comes back. Amai says \"Wadzoka?\" What does he answer?",
+        "questionFr": "Tinashe revient. Amai dit « Wadzoka ? » Que répond-il ?",
+        "correctAnswer": "Hongu, ndadzoka",
+        "options": [
+          "Hongu, ndadzoka",
+          "Kwete, ndichaburuka pano",
+          "Rwendo rwakanaka",
+          "Ndimirire"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Wadzoka?",
+          "wave": true,
+          "reply": "Hongu, ndadzoka!"
+        }
+      },
+      {
+        "id": "sn-k5c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndadzoka\" mean?",
+        "questionFr": "Que veut dire « Ndadzoka » ?",
+        "correctAnswer": "I am back",
+        "options": [
+          "You are back?",
+          "Safe journey",
+          "I am back",
+          "Home village"
+        ],
+        "correctAnswerFr": "Je suis rentré",
+        "optionsFr": [
+          "Tu es rentré ?",
+          "Bon voyage",
+          "Je suis rentré",
+          "Le village natal"
+        ],
+        "explain": "\"Ndadzoka\" = I am back.",
+        "explainFr": "« Ndadzoka » = Je suis rentré."
+      },
+      {
+        "id": "sn-k5c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Guta\" mean?",
+        "questionFr": "Que veut dire « Guta » ?",
+        "correctAnswer": "Town, city",
+        "options": [
+          "Town, city",
+          "Home village",
+          "You are back?",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Ville",
+        "optionsFr": [
+          "Ville",
+          "Le village natal",
+          "Tu es rentré ?",
+          "Bon retour"
+        ],
+        "explain": "\"Guta\" = Town, city.",
+        "explainFr": "« Guta » = Ville."
+      },
+      {
+        "id": "sn-k5c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kumusha\" mean?",
+        "questionFr": "Que veut dire « Kumusha » ?",
+        "correctAnswer": "Home village",
+        "options": [
+          "Home village",
+          "You are back?",
+          "I am back",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Le village natal",
+        "optionsFr": [
+          "Le village natal",
+          "Tu es rentré ?",
+          "Je suis rentré",
+          "Bon retour"
+        ],
+        "explain": "\"Kumusha\" = home in the village, where the family comes from.",
+        "explainFr": "« Kumusha » = le chez-soi au village, d'où vient la famille."
+      },
+      {
+        "id": "sn-k5c4-q9",
+        "type": "multiple-choice",
+        "question": "Harare is a big ...?",
+        "questionFr": "Harare est une grande ... ?",
+        "correctAnswer": "Guta",
+        "options": [
+          "Guta",
+          "Kumusha",
+          "Mugwagwa",
+          "Chiteshi"
+        ]
+      },
+      {
+        "id": "sn-k5c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"You are back?\" in Shona?",
+        "questionFr": "Comment dit-on « Tu es rentré ? » en shona ?",
+        "correctAnswer": "Wadzoka?",
+        "options": [
+          "Guta",
+          "Mauya zvakanaka",
+          "Wadzoka?",
+          "Ndadzoka"
+        ],
+        "explain": "\"Wadzoka?\" = you are back? A warm welcome home. Answer \"Hongu, ndadzoka\".",
+        "explainFr": "« Wadzoka ? » = tu es rentré ? Un bon accueil. Réponds « Hongu, ndadzoka »."
+      },
+      {
+        "id": "sn-k5c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back\" in Shona?",
+        "questionFr": "Comment dit-on « Bon retour » en shona ?",
+        "correctAnswer": "Mauya zvakanaka",
+        "options": [
+          "Kumusha",
+          "Rwendo rwakanaka",
+          "Guta",
+          "Mauya zvakanaka"
+        ],
+        "explain": "\"Mauya zvakanaka\" = Welcome back.",
+        "explainFr": "« Mauya zvakanaka » = Bon retour."
+      },
+      {
+        "id": "sn-k5c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Safe journey\" in Shona?",
+        "questionFr": "Comment dit-on « Bon voyage » en shona ?",
+        "correctAnswer": "Rwendo rwakanaka",
+        "options": [
+          "Mauya zvakanaka",
+          "Wadzoka?",
+          "Rwendo rwakanaka",
+          "Guta"
+        ],
+        "explain": "\"Rwendo rwakanaka\" = Safe journey.",
+        "explainFr": "« Rwendo rwakanaka » = Bon voyage."
+      },
+      {
+        "id": "sn-k5c4-q13",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The village road: right.",
+        "explainFr": "La route du village : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Mugwagwa wekumusha, enda kurudyi."
+        }
+      },
+      {
+        "id": "sn-k5c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am back\" in Shona?",
+        "questionFr": "Comment dit-on « Je suis rentré » en shona ?",
+        "correctAnswer": "Ndadzoka",
+        "options": [
+          "Guta",
+          "Rwendo rwakanaka",
+          "Mauya zvakanaka",
+          "Ndadzoka"
+        ],
+        "explain": "\"Ndadzoka\" = I am back.",
+        "explainFr": "« Ndadzoka » = Je suis rentré."
+      },
+      {
+        "id": "sn-k5c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town, city\" in Shona?",
+        "questionFr": "Comment dit-on « Ville » en shona ?",
+        "correctAnswer": "Guta",
+        "options": [
+          "Kumusha",
+          "Ndadzoka",
+          "Guta",
+          "Rwendo rwakanaka"
+        ],
+        "explain": "\"Guta\" = Town, city.",
+        "explainFr": "« Guta » = Ville."
+      },
+      {
+        "id": "sn-k5c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Home village\" in Shona?",
+        "questionFr": "Comment dit-on « Le village natal » en shona ?",
+        "correctAnswer": "Kumusha",
+        "options": [
+          "Guta",
+          "Kumusha",
+          "Rwendo rwakanaka",
+          "Wadzoka?"
+        ],
+        "explain": "\"Kumusha\" = home in the village, where the family comes from.",
+        "explainFr": "« Kumusha » = le chez-soi au village, d'où vient la famille."
+      },
+      {
+        "id": "sn-k5c4-q17",
+        "type": "type-answer",
+        "question": "Wish someone a safe journey.",
+        "questionFr": "Souhaite bon voyage.",
+        "correctAnswer": "Rwendo rwakanaka"
+      },
+      {
+        "id": "sn-k5c4-q18",
+        "type": "type-answer",
+        "question": "Type \"You are back?\" in Shona",
+        "questionFr": "Écris « Tu es rentré ? » en shona",
+        "correctAnswer": "Wadzoka",
+        "explain": "\"Wadzoka?\" = you are back? A warm welcome home. Answer \"Hongu, ndadzoka\".",
+        "explainFr": "« Wadzoka ? » = tu es rentré ? Un bon accueil. Réponds « Hongu, ndadzoka »."
+      },
+      {
+        "id": "sn-k5c4-q19",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Shona",
+        "questionFr": "Écris « Bon retour » en shona",
+        "correctAnswer": "Mauya zvakanaka",
+        "explain": "\"Mauya zvakanaka\" = Welcome back.",
+        "explainFr": "« Mauya zvakanaka » = Bon retour."
+      },
+      {
+        "id": "sn-k5c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Safe journey\" in Shona",
+        "questionFr": "Écris « Bon voyage » en shona",
+        "correctAnswer": "Rwendo rwakanaka",
+        "explain": "\"Rwendo rwakanaka\" = Safe journey.",
+        "explainFr": "« Rwendo rwakanaka » = Bon voyage."
+      }
+    ]
+  },
+  {
+    "id": "sn-k5c-5",
+    "stageId": "shona-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the travel chest",
+    "titleFr": "Révision : le coffre du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Zvishoma nezvishoma\" mean?",
+        "questionFr": "Que veut dire « Zvishoma nezvishoma » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "Slowly",
+          "Near",
+          "On foot",
+          "Very far"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Doucement",
+          "Près",
+          "À pied",
+          "Très loin"
+        ],
+        "explain": "\"Zvishoma nezvishoma\" = Slowly.",
+        "explainFr": "« Zvishoma nezvishoma » = Doucement."
+      },
+      {
+        "id": "sn-k5c5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Pedyo\" mean?",
+        "questionFr": "Que veut dire « Pedyo » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Slowly",
+          "It will take long",
+          "Near",
+          "Hurry, quickly"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Doucement",
+          "Ça va prendre du temps",
+          "Près",
+          "Dépêche-toi, vite"
+        ],
+        "explain": "\"Pedyo\" = Near.",
+        "explainFr": "« Pedyo » = Près."
+      },
+      {
+        "id": "sn-k5c5-q3",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Chiteshi chekombi\" = the minibus stop, on the right.",
+        "explainFr": "« Chiteshi chekombi » = l'arrêt du minibus, à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Chiteshi chekombi chiri kurudyi."
+        }
+      },
+      {
+        "id": "sn-k5c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Safe journey\" in Shona?",
+        "questionFr": "Comment dit-on « Bon voyage » en shona ?",
+        "correctAnswer": "Rwendo rwakanaka",
+        "options": [
+          "Mauya zvakanaka",
+          "Wadzoka?",
+          "Rwendo rwakanaka",
+          "Guta"
+        ],
+        "explain": "\"Rwendo rwakanaka\" = Safe journey.",
+        "explainFr": "« Rwendo rwakanaka » = Bon voyage."
+      },
+      {
+        "id": "sn-k5c5-q5",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Near: go left on foot.",
+        "explainFr": "Près : à gauche, à pied.",
+        "place": {
+          "kind": "road",
+          "line": "Iri pedyo. Enda kuruboshwe netsoka."
+        }
+      },
+      {
+        "id": "sn-k5c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndadzoka\" mean?",
+        "questionFr": "Que veut dire « Ndadzoka » ?",
+        "correctAnswer": "I am back",
+        "options": [
+          "You are back?",
+          "Safe journey",
+          "I am back",
+          "Home village"
+        ],
+        "correctAnswerFr": "Je suis rentré",
+        "optionsFr": [
+          "Tu es rentré ?",
+          "Bon voyage",
+          "Je suis rentré",
+          "Le village natal"
+        ],
+        "explain": "\"Ndadzoka\" = I am back.",
+        "explainFr": "« Ndadzoka » = Je suis rentré."
+      },
+      {
+        "id": "sn-k5c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Rwendo\" mean?",
+        "questionFr": "Que veut dire « Rwendo » ?",
+        "correctAnswer": "Journey, trip",
+        "options": [
+          "Bus",
+          "Journey, trip",
+          "Truck",
+          "Road"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Bus",
+          "Voyage",
+          "Camion",
+          "Route"
+        ],
+        "explain": "\"Rwendo\" = Journey, trip.",
+        "explainFr": "« Rwendo » = Voyage."
+      },
+      {
+        "id": "sn-k5c5-q8",
+        "type": "type-answer",
+        "question": "Type \"Wait for me\" in Shona",
+        "questionFr": "Écris « Attends-moi » en shona",
+        "correctAnswer": "Ndimirire",
+        "explain": "\"Ndimirire\" = Wait for me.",
+        "explainFr": "« Ndimirire » = Attends-moi."
+      },
+      {
+        "id": "sn-k5c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mari yekombi\" mean?",
+        "questionFr": "Que veut dire « Mari yekombi » ?",
+        "correctAnswer": "Fare",
+        "options": [
+          "Here",
+          "Wait for me",
+          "Fare",
+          "I will get off here"
+        ],
+        "correctAnswerFr": "Le prix du trajet",
+        "optionsFr": [
+          "Ici",
+          "Attends-moi",
+          "Le prix du trajet",
+          "Je descends ici"
+        ],
+        "explain": "\"Mari yekombi\" = kombi money: the fare.",
+        "explainFr": "« Mari yekombi » = l'argent du kombi : le prix du trajet."
+      },
+      {
+        "id": "sn-k5c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare\" in Shona?",
+        "questionFr": "Comment dit-on « Le prix du trajet » en shona ?",
+        "correctAnswer": "Mari yekombi",
+        "options": [
+          "Ndichaburuka pano",
+          "Ndimirire",
+          "Pano",
+          "Mari yekombi"
+        ],
+        "explain": "\"Mari yekombi\" = kombi money: the fare.",
+        "explainFr": "« Mari yekombi » = l'argent du kombi : le prix du trajet."
+      },
+      {
+        "id": "sn-k5c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Shona?",
+        "questionFr": "Comment dit-on « Près » en shona ?",
+        "correctAnswer": "Pedyo",
+        "options": [
+          "Pedyo",
+          "Kure kwazvo",
+          "Netsoka",
+          "Chimbidza"
+        ],
+        "explain": "\"Pedyo\" = Near.",
+        "explainFr": "« Pedyo » = Près."
+      },
+      {
+        "id": "sn-k5c5-q12",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The village road: right.",
+        "explainFr": "La route du village : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Mugwagwa wekumusha, enda kurudyi."
+        }
+      },
+      {
+        "id": "sn-k5c5-q13",
+        "type": "type-answer",
+        "question": "Type \"You are back?\" in Shona",
+        "questionFr": "Écris « Tu es rentré ? » en shona",
+        "correctAnswer": "Wadzoka",
+        "explain": "\"Wadzoka?\" = you are back? A warm welcome home. Answer \"Hongu, ndadzoka\".",
+        "explainFr": "« Wadzoka ? » = tu es rentré ? Un bon accueil. Réponds « Hongu, ndadzoka »."
+      },
+      {
+        "id": "sn-k5c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Mauya zvakanaka\" mean?",
+        "questionFr": "Que veut dire « Mauya zvakanaka » ?",
+        "correctAnswer": "Welcome back",
+        "options": [
+          "Town, city",
+          "Safe journey",
+          "You are back?",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Bon retour",
+        "optionsFr": [
+          "Ville",
+          "Bon voyage",
+          "Tu es rentré ?",
+          "Bon retour"
+        ],
+        "explain": "\"Mauya zvakanaka\" = Welcome back.",
+        "explainFr": "« Mauya zvakanaka » = Bon retour."
+      },
+      {
+        "id": "sn-k5c5-q15",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Shona",
+        "questionFr": "Écris « Voiture » en shona",
+        "correctAnswer": "Motokari",
+        "explain": "\"Motokari\" = Car.",
+        "explainFr": "« Motokari » = Voiture."
+      },
+      {
+        "id": "sn-k5c5-q16",
+        "type": "multiple-choice",
+        "question": "You travel to a far town with big bags. Which is the long-distance one?",
+        "questionFr": "Tu pars pour une ville lointaine avec de gros sacs. Lequel fait les longs trajets ?",
+        "correctAnswer": "Bhazi",
+        "options": [
+          "Bhazi",
+          "Rori",
+          "Gumbo",
+          "Mugwagwa"
+        ]
+      },
+      {
+        "id": "sn-k5c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Chiteshi\" mean?",
+        "questionFr": "Que veut dire « Chiteshi » ?",
+        "correctAnswer": "Stop, station",
+        "options": [
+          "I will get off here",
+          "Here",
+          "Fare",
+          "Stop, station"
+        ],
+        "correctAnswerFr": "Arrêt, gare",
+        "optionsFr": [
+          "Je descends ici",
+          "Ici",
+          "Le prix du trajet",
+          "Arrêt, gare"
+        ],
+        "explain": "\"Chiteshi\" = Stop, station.",
+        "explainFr": "« Chiteshi » = Arrêt, gare."
+      },
+      {
+        "id": "sn-k5c5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey, trip\" in Shona?",
+        "questionFr": "Comment dit-on « Voyage » en shona ?",
+        "correctAnswer": "Rwendo",
+        "options": [
+          "Rori",
+          "Rwendo",
+          "Kombi",
+          "Mugwagwa"
+        ],
+        "explain": "\"Rwendo\" = Journey, trip.",
+        "explainFr": "« Rwendo » = Voyage."
+      },
+      {
+        "id": "sn-k5c5-q19",
+        "type": "multiple-choice",
+        "question": "Tinashe brought things for the shop and says: \"Mari yekombi madhora gumi.\" Pay with $10 notes.",
+        "questionFr": "Tinashe a livré la boutique et dit : « Mari yekombi madhora gumi. » Paie avec des billets de 10 $.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Mari yekombi\" = the fare: ten dollars.",
+        "explainFr": "« Mari yekombi » = le prix du trajet : dix dollars.",
+        "act": {
+          "scene": "shop",
+          "line": "Mari yekombi madhora gumi.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k5c5-q20",
+        "type": "multiple-choice",
+        "question": "Harare is far from the village. Which fits?",
+        "questionFr": "Harare est loin du village. Lequel convient ?",
+        "correctAnswer": "Kure kwazvo",
+        "options": [
+          "Kure kwazvo",
+          "Pedyo",
+          "Netsoka",
+          "Chimbidza"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sn-k5c-6",
+    "stageId": "shona-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A trip to the big market",
+    "titleFr": "Un voyage au grand marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5c6-q1",
+        "type": "multiple-choice",
+        "question": "You go to the big market by kombi. The conductor shouts. Which kombi?",
+        "questionFr": "Tu vas au grand marché en kombi. Le receveur crie. Quel kombi ?",
+        "correctAnswer": "The one shouting \"Musika!\"",
+        "options": [
+          "The one shouting \"Musika!\"",
+          "The one shouting \"Bulawayo!\"",
+          "Any kombi",
+          "No kombi"
+        ],
+        "correctAnswerFr": "Celui qui crie « Musika ! »",
+        "optionsFr": [
+          "Celui qui crie « Musika ! »",
+          "Celui qui crie « Bulawayo ! »",
+          "N'importe lequel",
+          "Aucun"
+        ]
+      },
+      {
+        "id": "sn-k5c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Truck\" in Shona?",
+        "questionFr": "Comment dit-on « Camion » en shona ?",
+        "correctAnswer": "Rori",
+        "options": [
+          "Rori",
+          "Motokari",
+          "Rwendo",
+          "Bhazi"
+        ],
+        "explain": "\"Rori\" = Truck.",
+        "explainFr": "« Rori » = Camion."
+      },
+      {
+        "id": "sn-k5c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop here\" in Shona?",
+        "questionFr": "Comment dit-on « Arrête-toi ici » en shona ?",
+        "correctAnswer": "Mira pano",
+        "options": [
+          "Pano",
+          "Ndichaburuka pano",
+          "Mira pano",
+          "Ndimirire"
+        ],
+        "explain": "\"Mira pano\" = Stop here.",
+        "explainFr": "« Mira pano » = Arrête-toi ici."
+      },
+      {
+        "id": "sn-k5c6-q4",
+        "type": "multiple-choice",
+        "question": "Tinashe brought things for the shop and says: \"Mari yekombi madhora gumi.\" Pay with $10 notes.",
+        "questionFr": "Tinashe a livré la boutique et dit : « Mari yekombi madhora gumi. » Paie avec des billets de 10 $.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The fare.",
+        "explainFr": "Le prix du trajet.",
+        "act": {
+          "scene": "shop",
+          "line": "Mari yekombi madhora gumi.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k5c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Rwendo rwakanaka\" mean?",
+        "questionFr": "Que veut dire « Rwendo rwakanaka » ?",
+        "correctAnswer": "Safe journey",
+        "options": [
+          "Welcome back",
+          "Safe journey",
+          "Home village",
+          "You are back?"
+        ],
+        "correctAnswerFr": "Bon voyage",
+        "optionsFr": [
+          "Bon retour",
+          "Bon voyage",
+          "Le village natal",
+          "Tu es rentré ?"
+        ],
+        "explain": "\"Rwendo rwakanaka\" = Safe journey.",
+        "explainFr": "« Rwendo rwakanaka » = Bon voyage."
+      },
+      {
+        "id": "sn-k5c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Very far\" in Shona?",
+        "questionFr": "Comment dit-on « Très loin » en shona ?",
+        "correctAnswer": "Kure kwazvo",
+        "options": [
+          "Zvishoma nezvishoma",
+          "Kure kwazvo",
+          "Zvichatora nguva",
+          "Netsoka"
+        ],
+        "explain": "\"Kure kwazvo\" = Very far.",
+        "explainFr": "« Kure kwazvo » = Très loin."
+      },
+      {
+        "id": "sn-k5c6-q7",
+        "type": "multiple-choice",
+        "question": "Your stop! You say:",
+        "questionFr": "Ton arrêt ! Tu dis :",
+        "correctAnswer": "Ndichaburuka pano!",
+        "options": [
+          "Ndichaburuka pano!",
+          "Ndimirire!",
+          "Rwendo rwakanaka!",
+          "Mauya!"
+        ]
+      },
+      {
+        "id": "sn-k5c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kumusha\" mean?",
+        "questionFr": "Que veut dire « Kumusha » ?",
+        "correctAnswer": "Home village",
+        "options": [
+          "Home village",
+          "You are back?",
+          "I am back",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Le village natal",
+        "optionsFr": [
+          "Le village natal",
+          "Tu es rentré ?",
+          "Je suis rentré",
+          "Bon retour"
+        ],
+        "explain": "\"Kumusha\" = home in the village, where the family comes from.",
+        "explainFr": "« Kumusha » = le chez-soi au village, d'où vient la famille."
+      },
+      {
+        "id": "sn-k5c6-q9",
+        "type": "multiple-choice",
+        "question": "A conductor shouts \"Masvingo! Masvingo!\" from a minibus. What is the minibus called?",
+        "questionFr": "Un receveur crie « Masvingo ! Masvingo ! » depuis un minibus. Comment ça se dit ?",
+        "correctAnswer": "Kombi",
+        "options": [
+          "Kombi",
+          "Rori",
+          "Motokari",
+          "Mugwagwa"
+        ]
+      },
+      {
+        "id": "sn-k5c6-q10",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Musika, enda wakananga!"
+        }
+      },
+      {
+        "id": "sn-k5c6-q11",
+        "type": "type-answer",
+        "question": "Type \"I will get off here\" in Shona",
+        "questionFr": "Écris « Je descends ici » en shona",
+        "correctAnswer": "Ndichaburuka pano",
+        "explain": "\"Kuburuka\" = to get down: \"ndichaburuka pano\" = I will get off here.",
+        "explainFr": "« Kuburuka » = descendre : « ndichaburuka pano » = je descends ici."
+      },
+      {
+        "id": "sn-k5c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Bhazi\" mean?",
+        "questionFr": "Que veut dire « Bhazi » ?",
+        "correctAnswer": "Bus",
+        "options": [
+          "Journey, trip",
+          "Truck",
+          "Bus",
+          "Minibus taxi"
+        ],
+        "correctAnswerFr": "Bus",
+        "optionsFr": [
+          "Voyage",
+          "Camion",
+          "Bus",
+          "Minibus"
+        ],
+        "explain": "\"Bhazi\" = the big bus between towns.",
+        "explainFr": "« Bhazi » = le grand bus entre les villes."
+      },
+      {
+        "id": "sn-k5c6-q13",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home: left.",
+        "explainFr": "La maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Dzokera kumba, enda kuruboshwe."
+        }
+      },
+      {
+        "id": "sn-k5c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Zvishoma nezvishoma\" mean?",
+        "questionFr": "Que veut dire « Zvishoma nezvishoma » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "Slowly",
+          "Near",
+          "On foot",
+          "Very far"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Doucement",
+          "Près",
+          "À pied",
+          "Très loin"
+        ],
+        "explain": "\"Zvishoma nezvishoma\" = Slowly.",
+        "explainFr": "« Zvishoma nezvishoma » = Doucement."
+      },
+      {
+        "id": "sn-k5c6-q15",
+        "type": "multiple-choice",
+        "question": "Harare is a big ...?",
+        "questionFr": "Harare est une grande ... ?",
+        "correctAnswer": "Guta",
+        "options": [
+          "Guta",
+          "Kumusha",
+          "Mugwagwa",
+          "Chiteshi"
+        ]
+      },
+      {
+        "id": "sn-k5c6-q16",
+        "type": "multiple-choice",
+        "question": "Amai at the door: \"Wadzoka?\"",
+        "questionFr": "Amai à la porte : « Wadzoka ? »",
+        "correctAnswer": "Hongu, ndadzoka",
+        "options": [
+          "Hongu, ndadzoka",
+          "Rwendo rwakanaka",
+          "Ndichaburuka pano",
+          "Chimbidza"
+        ]
+      },
+      {
+        "id": "sn-k5c6-q17",
+        "type": "multiple-choice",
+        "question": "The kombi reaches your stop. What do you say?",
+        "questionFr": "Le kombi arrive à ton arrêt. Que dis-tu ?",
+        "correctAnswer": "Ndichaburuka pano!",
+        "options": [
+          "Ndichaburuka pano!",
+          "Ndimirire!",
+          "Chimbidza!",
+          "Mauya!"
+        ]
+      },
+      {
+        "id": "sn-k5c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Mari yekombi\" mean?",
+        "questionFr": "Que veut dire « Mari yekombi » ?",
+        "correctAnswer": "Fare",
+        "options": [
+          "Here",
+          "Wait for me",
+          "Fare",
+          "I will get off here"
+        ],
+        "correctAnswerFr": "Le prix du trajet",
+        "optionsFr": [
+          "Ici",
+          "Attends-moi",
+          "Le prix du trajet",
+          "Je descends ici"
+        ],
+        "explain": "\"Mari yekombi\" = kombi money: the fare.",
+        "explainFr": "« Mari yekombi » = l'argent du kombi : le prix du trajet."
+      },
+      {
+        "id": "sn-k5c6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Rwendo\" mean?",
+        "questionFr": "Que veut dire « Rwendo » ?",
+        "correctAnswer": "Journey, trip",
+        "options": [
+          "Bus",
+          "Journey, trip",
+          "Truck",
+          "Road"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Bus",
+          "Voyage",
+          "Camion",
+          "Route"
+        ],
+        "explain": "\"Rwendo\" = Journey, trip.",
+        "explainFr": "« Rwendo » = Voyage."
+      },
+      {
+        "id": "sn-k5c6-q20",
+        "type": "type-answer",
+        "question": "Type \"Bus\" in Shona",
+        "questionFr": "Écris « Bus » en shona",
+        "correctAnswer": "Bhazi",
+        "explain": "\"Bhazi\" = the big bus between towns.",
+        "explainFr": "« Bhazi » = le grand bus entre les villes."
+      }
+    ]
+  },
+  {
+    "id": "sn-k5c-7",
+    "stageId": "shona-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The travel test",
+    "titleFr": "L'épreuve du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k5c7-q1",
+        "type": "multiple-choice",
+        "question": "The travel test. You want the kombi to wait. What do you shout?",
+        "questionFr": "L'épreuve du voyage. Tu veux que le kombi attende. Que cries-tu ?",
+        "correctAnswer": "Ndimirire!",
+        "options": [
+          "Ndimirire!",
+          "Ndichaburuka pano!",
+          "Rwendo rwakanaka!",
+          "Zvishoma nezvishoma!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Kombi iri kuenda!"
+        }
+      },
+      {
+        "id": "sn-k5c7-m1",
+        "type": "type-answer",
+        "question": "Type \"You are back?\" in Shona",
+        "questionFr": "Écris « Tu es rentré ? » en shona",
+        "correctAnswer": "Wadzoka",
+        "explain": "\"Wadzoka?\" = you are back? A warm welcome home. Answer \"Hongu, ndadzoka\".",
+        "explainFr": "« Wadzoka ? » = tu es rentré ? Un bon accueil. Réponds « Hongu, ndadzoka »."
+      },
+      {
+        "id": "sn-k5c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Pano\" mean?",
+        "questionFr": "Que veut dire « Pano » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Stop here",
+          "Wait for me",
+          "Here",
+          "Stop, station"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Arrête-toi ici",
+          "Attends-moi",
+          "Ici",
+          "Arrêt, gare"
+        ],
+        "explain": "\"Pano\" = Here.",
+        "explainFr": "« Pano » = Ici."
+      },
+      {
+        "id": "sn-k5c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Shona?",
+        "questionFr": "Comment dit-on « Ici » en shona ?",
+        "correctAnswer": "Pano",
+        "options": [
+          "Ndimirire",
+          "Mari yekombi",
+          "Mira pano",
+          "Pano"
+        ],
+        "explain": "\"Pano\" = Here.",
+        "explainFr": "« Pano » = Ici."
+      },
+      {
+        "id": "sn-k5c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Mauya zvakanaka\" mean?",
+        "questionFr": "Que veut dire « Mauya zvakanaka » ?",
+        "correctAnswer": "Welcome back",
+        "options": [
+          "Town, city",
+          "Safe journey",
+          "You are back?",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Bon retour",
+        "optionsFr": [
+          "Ville",
+          "Bon voyage",
+          "Tu es rentré ?",
+          "Bon retour"
+        ],
+        "explain": "\"Mauya zvakanaka\" = Welcome back.",
+        "explainFr": "« Mauya zvakanaka » = Bon retour."
+      },
+      {
+        "id": "sn-k5c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Mugwagwa\" mean?",
+        "questionFr": "Que veut dire « Mugwagwa » ?",
+        "correctAnswer": "Road",
+        "options": [
+          "Road",
+          "Bus",
+          "Journey, trip",
+          "Minibus taxi"
+        ],
+        "correctAnswerFr": "Route",
+        "optionsFr": [
+          "Route",
+          "Bus",
+          "Voyage",
+          "Minibus"
+        ],
+        "explain": "\"Mugwagwa\" = Road.",
+        "explainFr": "« Mugwagwa » = Route."
+      },
+      {
+        "id": "sn-k5c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey, trip\" in Shona?",
+        "questionFr": "Comment dit-on « Voyage » en shona ?",
+        "correctAnswer": "Rwendo",
+        "options": [
+          "Rori",
+          "Rwendo",
+          "Kombi",
+          "Mugwagwa"
+        ],
+        "explain": "\"Rwendo\" = Journey, trip.",
+        "explainFr": "« Rwendo » = Voyage."
+      },
+      {
+        "id": "sn-k5c7-m7",
+        "type": "multiple-choice",
+        "question": "Tinashe brought things for the shop and says: \"Mari yekombi madhora gumi.\" Pay with $10 notes.",
+        "questionFr": "Tinashe a livré la boutique et dit : « Mari yekombi madhora gumi. » Paie avec des billets de 10 $.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The fare.",
+        "explainFr": "Le prix du trajet.",
+        "act": {
+          "scene": "shop",
+          "line": "Mari yekombi madhora gumi.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sn-k5c7-m8",
+        "type": "multiple-choice",
+        "question": "Harare is far from the village. Which fits?",
+        "questionFr": "Harare est loin du village. Lequel convient ?",
+        "correctAnswer": "Kure kwazvo",
+        "options": [
+          "Kure kwazvo",
+          "Pedyo",
+          "Netsoka",
+          "Chimbidza"
+        ]
+      },
+      {
+        "id": "sn-k5c7-m9",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Shona",
+        "questionFr": "Écris « Bon retour » en shona",
+        "correctAnswer": "Mauya zvakanaka",
+        "explain": "\"Mauya zvakanaka\" = Welcome back.",
+        "explainFr": "« Mauya zvakanaka » = Bon retour."
+      },
+      {
+        "id": "sn-k5c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Kombi\" mean?",
+        "questionFr": "Que veut dire « Kombi » ?",
+        "correctAnswer": "Minibus taxi",
+        "options": [
+          "Bus",
+          "Truck",
+          "Car",
+          "Minibus taxi"
+        ],
+        "correctAnswerFr": "Minibus",
+        "optionsFr": [
+          "Bus",
+          "Camion",
+          "Voiture",
+          "Minibus"
+        ],
+        "explain": "\"Kombi\" = the minibus taxi: a conductor (hwindi) shouts where it goes.",
+        "explainFr": "« Kombi » = le minibus : un receveur (hwindi) crie la destination."
+      },
+      {
+        "id": "sn-k5c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Shona?",
+        "questionFr": "Comment dit-on « Près » en shona ?",
+        "correctAnswer": "Pedyo",
+        "options": [
+          "Pedyo",
+          "Kure kwazvo",
+          "Netsoka",
+          "Chimbidza"
+        ],
+        "explain": "\"Pedyo\" = Near.",
+        "explainFr": "« Pedyo » = Près."
+      },
+      {
+        "id": "sn-k5c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait for me\" in Shona?",
+        "questionFr": "Comment dit-on « Attends-moi » en shona ?",
+        "correctAnswer": "Ndimirire",
+        "options": [
+          "Pano",
+          "Ndimirire",
+          "Mira pano",
+          "Chiteshi"
+        ],
+        "explain": "\"Ndimirire\" = Wait for me.",
+        "explainFr": "« Ndimirire » = Attends-moi."
+      },
+      {
+        "id": "sn-k5c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop here\" in Shona?",
+        "questionFr": "Comment dit-on « Arrête-toi ici » en shona ?",
+        "correctAnswer": "Mira pano",
+        "options": [
+          "Pano",
+          "Ndichaburuka pano",
+          "Mira pano",
+          "Ndimirire"
+        ],
+        "explain": "\"Mira pano\" = Stop here.",
+        "explainFr": "« Mira pano » = Arrête-toi ici."
+      },
+      {
+        "id": "sn-k5c7-m14",
+        "type": "multiple-choice",
+        "question": "\"Rwendo\" means ...?",
+        "questionFr": "« Rwendo » veut dire ... ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "Journey",
+          "Car",
+          "Road",
+          "Market"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Route",
+          "Marché"
+        ]
+      },
+      {
+        "id": "sn-k5c7-m15",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Musika, enda wakananga!"
+        }
+      },
+      {
+        "id": "sn-k5c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Zvichatora nguva\" mean?",
+        "questionFr": "Que veut dire « Zvichatora nguva » ?",
+        "correctAnswer": "It will take long",
+        "options": [
+          "Slowly",
+          "Very far",
+          "Near",
+          "It will take long"
+        ],
+        "correctAnswerFr": "Ça va prendre du temps",
+        "optionsFr": [
+          "Doucement",
+          "Très loin",
+          "Près",
+          "Ça va prendre du temps"
+        ],
+        "explain": "\"Zvichatora nguva\" = It will take long.",
+        "explainFr": "« Zvichatora nguva » = Ça va prendre du temps."
+      },
+      {
+        "id": "sn-k5c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back\" in Shona?",
+        "questionFr": "Comment dit-on « Bon retour » en shona ?",
+        "correctAnswer": "Mauya zvakanaka",
+        "options": [
+          "Kumusha",
+          "Rwendo rwakanaka",
+          "Guta",
+          "Mauya zvakanaka"
+        ],
+        "explain": "\"Mauya zvakanaka\" = Welcome back.",
+        "explainFr": "« Mauya zvakanaka » = Bon retour."
+      },
+      {
+        "id": "sn-k5c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hurry, quickly\" in Shona?",
+        "questionFr": "Comment dit-on « Dépêche-toi, vite » en shona ?",
+        "correctAnswer": "Chimbidza",
+        "options": [
+          "Netsoka",
+          "Kure kwazvo",
+          "Chimbidza",
+          "Zvichatora nguva"
+        ],
+        "explain": "\"Chimbidza\" = Hurry, quickly.",
+        "explainFr": "« Chimbidza » = Dépêche-toi, vite."
+      },
+      {
+        "id": "sn-k5c7-q20",
+        "type": "multiple-choice",
+        "question": "Tinashe: \"Unoziva nzira!\" What does he say?",
+        "questionFr": "Tinashe : « Unoziva nzira ! » Que dit-il ?",
+        "correctAnswer": "You know the way!",
+        "options": [
+          "You know the way!",
+          "You are lost!",
+          "Pay the fare!",
+          "Go home!"
+        ],
+        "correctAnswerFr": "Tu connais le chemin !",
+        "optionsFr": [
+          "Tu connais le chemin !",
+          "Tu es perdu !",
+          "Paie le trajet !",
+          "Rentre !"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Unoziva nzira!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-5
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
