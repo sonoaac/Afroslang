@@ -24420,6 +24420,7941 @@ export const twiLessons: Lesson[] = [
     ]
   },
   // <<< stage-3
+  // >>> stage-4 (art/lessons/twi_stage4.py)
+  {
+    "id": "tw-k4a-1",
+    "stageId": "twi-stage-4",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Maame Esi's kiosk: what is for sale",
+    "titleFr": "Le kiosque de Maame Esi : ce qui est à vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Mepa wo kyɛw, ma me samina.\"",
+        "questionFr": "Fais ce que demande Ama : « Mepa wo kyɛw, ma me samina. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Samina\" = soap.",
+        "explainFr": "« Samina » = savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Mepa wo kyɛw, ma me samina.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Samina\" mean?",
+        "questionFr": "Que veut dire « Samina » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Eggs",
+          "Soap",
+          "Oil",
+          "Bread"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Œufs",
+          "Savon",
+          "Huile",
+          "Pain"
+        ],
+        "explain": "\"Samina\" = Soap.",
+        "explainFr": "« Samina » = Savon."
+      },
+      {
+        "id": "tw-k4a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Paanoo\" mean?",
+        "questionFr": "Que veut dire « Paanoo » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Sugar",
+          "Bread",
+          "Eggs",
+          "Soap"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Sucre",
+          "Pain",
+          "Œufs",
+          "Savon"
+        ],
+        "explain": "\"Paanoo\" = Bread.",
+        "explainFr": "« Paanoo » = Pain."
+      },
+      {
+        "id": "tw-k4a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Ma me paanoo.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Ma me paanoo. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Paanoo\" = bread.",
+        "explainFr": "« Paanoo » = pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Ma me paanoo.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k4a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Nkesua\" mean?",
+        "questionFr": "Que veut dire « Nkesua » ?",
+        "correctAnswer": "Eggs",
+        "options": [
+          "Eggs",
+          "Rice",
+          "Soap",
+          "Oil"
+        ],
+        "correctAnswerFr": "Œufs",
+        "optionsFr": [
+          "Œufs",
+          "Riz",
+          "Savon",
+          "Huile"
+        ],
+        "explain": "\"Nkesua\" = Eggs.",
+        "explainFr": "« Nkesua » = Œufs."
+      },
+      {
+        "id": "tw-k4a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ngo\" mean?",
+        "questionFr": "Que veut dire « Ngo » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Trader, seller",
+          "Oil",
+          "Sugar",
+          "Bread"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Commerçant",
+          "Huile",
+          "Sucre",
+          "Pain"
+        ],
+        "explain": "\"Ngo\" = oil; \"ngo kɔkɔɔ\" = red palm oil.",
+        "explainFr": "« Ngo » = huile ; « ngo kɔkɔɔ » = huile de palme rouge."
+      },
+      {
+        "id": "tw-k4a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Mepɛ nkesua.\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Mepɛ nkesua. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Nkesua\" = eggs.",
+        "explainFr": "« Nkesua » = œufs.",
+        "act": {
+          "scene": "shop",
+          "line": "Mepɛ nkesua.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k4a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛmo\" mean?",
+        "questionFr": "Que veut dire « Ɛmo » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Bread",
+          "Rice",
+          "Soap",
+          "Trader, seller"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Pain",
+          "Riz",
+          "Savon",
+          "Commerçant"
+        ],
+        "explain": "\"Ɛmo\" = Rice.",
+        "explainFr": "« Ɛmo » = Riz."
+      },
+      {
+        "id": "tw-k4a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Asikyire\" mean?",
+        "questionFr": "Que veut dire « Asikyire » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Sugar",
+          "Bread",
+          "Eggs",
+          "Trader, seller"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Sucre",
+          "Pain",
+          "Œufs",
+          "Commerçant"
+        ],
+        "explain": "\"Asikyire\" = Sugar.",
+        "explainFr": "« Asikyire » = Sucre."
+      },
+      {
+        "id": "tw-k4a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Ma me ngo, me ba.\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Ma me ngo, me ba. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "\"Ngo\" = oil.",
+        "explainFr": "« Ngo » = huile.",
+        "act": {
+          "scene": "shop",
+          "line": "Ma me ngo, me ba.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k4a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔdwadini\" mean?",
+        "questionFr": "Que veut dire « Ɔdwadini » ?",
+        "correctAnswer": "Trader, seller",
+        "options": [
+          "Trader, seller",
+          "Oil",
+          "Eggs",
+          "Soap"
+        ],
+        "correctAnswerFr": "Commerçant",
+        "optionsFr": [
+          "Commerçant",
+          "Huile",
+          "Œufs",
+          "Savon"
+        ],
+        "explain": "\"Ɔdwadini\" = Trader, seller.",
+        "explainFr": "« Ɔdwadini » = Commerçant."
+      },
+      {
+        "id": "tw-k4a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Twi?",
+        "questionFr": "Comment dit-on « Savon » en twi ?",
+        "correctAnswer": "Samina",
+        "options": [
+          "Nkesua",
+          "Ɔdwadini",
+          "Asikyire",
+          "Samina"
+        ],
+        "explain": "\"Samina\" = Soap.",
+        "explainFr": "« Samina » = Savon."
+      },
+      {
+        "id": "tw-k4a1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Ɛmo wɔ hɔ? Ma me bi.\"",
+        "questionFr": "Fais ce que demande Ama : « Ɛmo wɔ hɔ? Ma me bi. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the bread",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Ɛmo wɔ hɔ?\" = is there rice? \"Ma me bi\" = give me some.",
+        "explainFr": "« Ɛmo wɔ hɔ ? » = il y a du riz ? « Ma me bi » = donne-m'en.",
+        "act": {
+          "scene": "shop",
+          "line": "Ɛmo wɔ hɔ? Ma me bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Twi?",
+        "questionFr": "Comment dit-on « Huile » en twi ?",
+        "correctAnswer": "Ngo",
+        "options": [
+          "Asikyire",
+          "Paanoo",
+          "Ngo",
+          "Ɛmo"
+        ],
+        "explain": "\"Ngo\" = oil; \"ngo kɔkɔɔ\" = red palm oil.",
+        "explainFr": "« Ngo » = huile ; « ngo kɔkɔɔ » = huile de palme rouge."
+      },
+      {
+        "id": "tw-k4a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Twi?",
+        "questionFr": "Comment dit-on « Riz » en twi ?",
+        "correctAnswer": "Ɛmo",
+        "options": [
+          "Nkesua",
+          "Samina",
+          "Ɛmo",
+          "Asikyire"
+        ],
+        "explain": "\"Ɛmo\" = Rice.",
+        "explainFr": "« Ɛmo » = Riz."
+      },
+      {
+        "id": "tw-k4a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Ma me asikyire kakra.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Ma me asikyire kakra. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Asikyire\" = sugar, \"kakra\" = a little.",
+        "explainFr": "« Asikyire » = sucre, « kakra » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Ma me asikyire kakra.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k4a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eggs\" in Twi?",
+        "questionFr": "Comment dit-on « Œufs » en twi ?",
+        "correctAnswer": "Nkesua",
+        "options": [
+          "Ɔdwadini",
+          "Nkesua",
+          "Asikyire",
+          "Paanoo"
+        ],
+        "explain": "\"Nkesua\" = Eggs.",
+        "explainFr": "« Nkesua » = Œufs."
+      },
+      {
+        "id": "tw-k4a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sugar\" in Twi?",
+        "questionFr": "Comment dit-on « Sucre » en twi ?",
+        "correctAnswer": "Asikyire",
+        "options": [
+          "Asikyire",
+          "Paanoo",
+          "Ɛmo",
+          "Ɔdwadini"
+        ],
+        "explain": "\"Asikyire\" = Sugar.",
+        "explainFr": "« Asikyire » = Sucre."
+      },
+      {
+        "id": "tw-k4a1-q19",
+        "type": "multiple-choice",
+        "question": "Maame Esi says \"Woyɛ ɔdwadini pa!\" What are you?",
+        "questionFr": "Maame Esi dit « Woyɛ ɔdwadini pa ! » Que es-tu ?",
+        "correctAnswer": "A good seller",
+        "options": [
+          "A good seller",
+          "A good cook",
+          "A teacher",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un bon vendeur",
+        "optionsFr": [
+          "Un bon vendeur",
+          "Un bon cuisinier",
+          "Un enseignant",
+          "Un tambourineur"
+        ]
+      },
+      {
+        "id": "tw-k4a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Twi?",
+        "questionFr": "Comment dit-on « Pain » en twi ?",
+        "correctAnswer": "Paanoo",
+        "options": [
+          "Ɛmo",
+          "Ɔdwadini",
+          "Nkesua",
+          "Paanoo"
+        ],
+        "explain": "\"Paanoo\" = Bread.",
+        "explainFr": "« Paanoo » = Pain."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4a-2",
+    "stageId": "twi-stage-4",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kɔkɔɔ, fitaa, tuntum: colours",
+    "titleFr": "Kɔkɔɔ, fitaa, tuntum : les couleurs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Ma me kuruwa kɔkɔɔ no.\"",
+        "questionFr": "Fais ce que demande Ama : « Ma me kuruwa kɔkɔɔ no. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kuruwa kɔkɔɔ\" = the red cup: the colour comes after.",
+        "explainFr": "« Kuruwa kɔkɔɔ » = la tasse rouge : la couleur vient après.",
+        "act": {
+          "scene": "shop",
+          "line": "Ma me kuruwa kɔkɔɔ no.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kɔkɔɔ\" mean?",
+        "questionFr": "Que veut dire « Kɔkɔɔ » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Red",
+          "Green",
+          "Black",
+          "Cup"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Rouge",
+          "Vert",
+          "Noir",
+          "Tasse"
+        ],
+        "explain": "\"Kɔkɔɔ\" = Red.",
+        "explainFr": "« Kɔkɔɔ » = Rouge."
+      },
+      {
+        "id": "tw-k4a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Fitaa\" mean?",
+        "questionFr": "Que veut dire « Fitaa » ?",
+        "correctAnswer": "White",
+        "options": [
+          "Green",
+          "Black",
+          "White",
+          "Cup"
+        ],
+        "correctAnswerFr": "Blanc",
+        "optionsFr": [
+          "Vert",
+          "Noir",
+          "Blanc",
+          "Tasse"
+        ],
+        "explain": "\"Fitaa\" = White.",
+        "explainFr": "« Fitaa » = Blanc."
+      },
+      {
+        "id": "tw-k4a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Mepɛ kuruwa fitaa no.\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Mepɛ kuruwa fitaa no. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Fitaa\" = white.",
+        "explainFr": "« Fitaa » = blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "Mepɛ kuruwa fitaa no.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k4a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Tuntum\" mean?",
+        "questionFr": "Que veut dire « Tuntum » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Red",
+          "Black",
+          "Cup",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Rouge",
+          "Noir",
+          "Tasse",
+          "Jaune"
+        ],
+        "explain": "\"Tuntum\" = Black.",
+        "explainFr": "« Tuntum » = Noir."
+      },
+      {
+        "id": "tw-k4a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Akokɔsrade\" mean?",
+        "questionFr": "Que veut dire « Akokɔsrade » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "Black",
+          "Yellow",
+          "White",
+          "Cup"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Noir",
+          "Jaune",
+          "Blanc",
+          "Tasse"
+        ],
+        "explain": "\"Akokɔ srade\" = chicken fat: the yellow colour.",
+        "explainFr": "« Akokɔ srade » = graisse de poulet : le jaune."
+      },
+      {
+        "id": "tw-k4a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Kuruwa tuntum no, mepa wo kyɛw.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Kuruwa tuntum no, mepa wo kyɛw. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Tuntum\" = black.",
+        "explainFr": "« Tuntum » = noir.",
+        "act": {
+          "scene": "shop",
+          "line": "Kuruwa tuntum no, mepa wo kyɛw.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k4a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ahabammono\" mean?",
+        "questionFr": "Que veut dire « Ahabammono » ?",
+        "correctAnswer": "Green",
+        "options": [
+          "Green",
+          "Yellow",
+          "Black",
+          "White"
+        ],
+        "correctAnswerFr": "Vert",
+        "optionsFr": [
+          "Vert",
+          "Jaune",
+          "Noir",
+          "Blanc"
+        ],
+        "explain": "\"Ahabammono\" = fresh leaf: green.",
+        "explainFr": "« Ahabammono » = feuille fraîche : vert."
+      },
+      {
+        "id": "tw-k4a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kuruwa\" mean?",
+        "questionFr": "Que veut dire « Kuruwa » ?",
+        "correctAnswer": "Cup",
+        "options": [
+          "White",
+          "Cup",
+          "Green",
+          "Black"
+        ],
+        "correctAnswerFr": "Tasse",
+        "optionsFr": [
+          "Blanc",
+          "Tasse",
+          "Vert",
+          "Noir"
+        ],
+        "explain": "\"Kuruwa\" = Cup.",
+        "explainFr": "« Kuruwa » = Tasse."
+      },
+      {
+        "id": "tw-k4a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Ma me kuruwa akokɔsrade no.\"",
+        "questionFr": "Fais ce que demande Ama : « Ma me kuruwa akokɔsrade no. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Akokɔsrade\" = yellow.",
+        "explainFr": "« Akokɔsrade » = jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Ma me kuruwa akokɔsrade no.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4a2-q11",
+        "type": "type-answer",
+        "question": "Type \"White\" in Twi",
+        "questionFr": "Écris « Blanc » en twi",
+        "correctAnswer": "Fitaa",
+        "explain": "\"Fitaa\" = White.",
+        "explainFr": "« Fitaa » = Blanc."
+      },
+      {
+        "id": "tw-k4a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Twi?",
+        "questionFr": "Comment dit-on « Jaune » en twi ?",
+        "correctAnswer": "Akokɔsrade",
+        "options": [
+          "Ahabammono",
+          "Kɔkɔɔ",
+          "Tuntum",
+          "Akokɔsrade"
+        ],
+        "explain": "\"Akokɔ srade\" = chicken fat: the yellow colour.",
+        "explainFr": "« Akokɔ srade » = graisse de poulet : le jaune."
+      },
+      {
+        "id": "tw-k4a2-q13",
+        "type": "multiple-choice",
+        "question": "Ghana's flag is red, yellow and green. Which word is green?",
+        "questionFr": "Le drapeau du Ghana est rouge, jaune et vert. Quel mot veut dire vert ?",
+        "correctAnswer": "Ahabammono",
+        "options": [
+          "Ahabammono",
+          "Kɔkɔɔ",
+          "Akokɔsrade",
+          "Tuntum"
+        ],
+        "explain": "The black star in the middle: nsoromma tuntum.",
+        "explainFr": "L'étoile noire au milieu : nsoromma tuntum."
+      },
+      {
+        "id": "tw-k4a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green\" in Twi?",
+        "questionFr": "Comment dit-on « Vert » en twi ?",
+        "correctAnswer": "Ahabammono",
+        "options": [
+          "Kɔkɔɔ",
+          "Ahabammono",
+          "Fitaa",
+          "Akokɔsrade"
+        ],
+        "explain": "\"Ahabammono\" = fresh leaf: green.",
+        "explainFr": "« Ahabammono » = feuille fraîche : vert."
+      },
+      {
+        "id": "tw-k4a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Twi?",
+        "questionFr": "Comment dit-on « Tasse » en twi ?",
+        "correctAnswer": "Kuruwa",
+        "options": [
+          "Tuntum",
+          "Kuruwa",
+          "Ahabammono",
+          "Akokɔsrade"
+        ],
+        "explain": "\"Kuruwa\" = Cup.",
+        "explainFr": "« Kuruwa » = Tasse."
+      },
+      {
+        "id": "tw-k4a2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Kuruwa kɔkɔɔ no, ɛnyɛ fitaa no.\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Kuruwa kɔkɔɔ no, ɛnyɛ fitaa no. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Ɛnyɛ\" = not: the red one, not the white one.",
+        "explainFr": "« Ɛnyɛ » = pas : la rouge, pas la blanche.",
+        "act": {
+          "scene": "shop",
+          "line": "Kuruwa kɔkɔɔ no, ɛnyɛ fitaa no.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k4a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red\" in Twi?",
+        "questionFr": "Comment dit-on « Rouge » en twi ?",
+        "correctAnswer": "Kɔkɔɔ",
+        "options": [
+          "Kuruwa",
+          "Kɔkɔɔ",
+          "Ahabammono",
+          "Fitaa"
+        ],
+        "explain": "\"Kɔkɔɔ\" = Red.",
+        "explainFr": "« Kɔkɔɔ » = Rouge."
+      },
+      {
+        "id": "tw-k4a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black\" in Twi?",
+        "questionFr": "Comment dit-on « Noir » en twi ?",
+        "correctAnswer": "Tuntum",
+        "options": [
+          "Tuntum",
+          "Kuruwa",
+          "Ahabammono",
+          "Kɔkɔɔ"
+        ],
+        "explain": "\"Tuntum\" = Black.",
+        "explainFr": "« Tuntum » = Noir."
+      },
+      {
+        "id": "tw-k4a2-q19",
+        "type": "type-answer",
+        "question": "Type \"Red\" in Twi",
+        "questionFr": "Écris « Rouge » en twi",
+        "correctAnswer": "Kɔkɔɔ",
+        "explain": "\"Kɔkɔɔ\" = Red.",
+        "explainFr": "« Kɔkɔɔ » = Rouge."
+      },
+      {
+        "id": "tw-k4a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Twi?",
+        "questionFr": "Comment dit-on « Blanc » en twi ?",
+        "correctAnswer": "Fitaa",
+        "options": [
+          "Akokɔsrade",
+          "Ahabammono",
+          "Kuruwa",
+          "Fitaa"
+        ],
+        "explain": "\"Fitaa\" = White.",
+        "explainFr": "« Fitaa » = Blanc."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4a-3",
+    "stageId": "twi-stage-4",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Sidi: paying in cedis",
+    "titleFr": "Sidi : payer en cédis",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4a3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Sidi\" mean?",
+        "questionFr": "Que veut dire « Sidi » ?",
+        "correctAnswer": "Cedi",
+        "options": [
+          "Change (money back)",
+          "Cedi",
+          "Forty",
+          "Fifty"
+        ],
+        "correctAnswerFr": "Cédi",
+        "optionsFr": [
+          "La monnaie",
+          "Cédi",
+          "Quarante",
+          "Cinquante"
+        ],
+        "explain": "\"Sidi\" = the cedi, Ghana's money (GH₵); 100 pesewas = 1 cedi.",
+        "explainFr": "« Sidi » = le cédi, la monnaie du Ghana ; 100 pesewas = 1 cédi."
+      },
+      {
+        "id": "tw-k4a3-q2",
+        "type": "multiple-choice",
+        "question": "Nana Owusu brought things for the shop and says: \"Ɛyɛ sidi aduonu.\" Pay with GH₵10 notes.",
+        "questionFr": "Nana Owusu a livré la boutique et dit : « Ɛyɛ sidi aduonu. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Sidi aduonu\" = twenty cedis: two GH₵10 notes.",
+        "explainFr": "« Sidi aduonu » = vingt cédis : deux billets de 10.",
+        "act": {
+          "scene": "shop",
+          "line": "Ɛyɛ sidi aduonu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k4a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Aduasa\" mean?",
+        "questionFr": "Que veut dire « Aduasa » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Change (money back)",
+          "Forty",
+          "Thirty",
+          "Pay"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "La monnaie",
+          "Quarante",
+          "Trente",
+          "Payer"
+        ],
+        "explain": "\"Aduasa\" = Thirty.",
+        "explainFr": "« Aduasa » = Trente."
+      },
+      {
+        "id": "tw-k4a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Aduanan\" mean?",
+        "questionFr": "Que veut dire « Aduanan » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Cedi",
+          "Pay",
+          "Fifty",
+          "Forty"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "Cédi",
+          "Payer",
+          "Cinquante",
+          "Quarante"
+        ],
+        "explain": "\"Aduanan\" = Forty.",
+        "explainFr": "« Aduanan » = Quarante."
+      },
+      {
+        "id": "tw-k4a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Aduonum\" mean?",
+        "questionFr": "Que veut dire « Aduonum » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Change (money back)",
+          "Pay",
+          "Forty",
+          "Fifty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "La monnaie",
+          "Payer",
+          "Quarante",
+          "Cinquante"
+        ],
+        "explain": "\"Aduonum\" = Fifty.",
+        "explainFr": "« Aduonum » = Cinquante."
+      },
+      {
+        "id": "tw-k4a3-q6",
+        "type": "multiple-choice",
+        "question": "Ama brought things for the shop and says: \"Tua sidi aduasa.\" Pay with GH₵10 notes.",
+        "questionFr": "Ama a livré la boutique et dit : « Tua sidi aduasa. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"Aduasa\" = thirty.",
+        "explainFr": "« Aduasa » = trente.",
+        "act": {
+          "scene": "shop",
+          "line": "Tua sidi aduasa.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k4a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tua ka\" mean?",
+        "questionFr": "Que veut dire « Tua ka » ?",
+        "correctAnswer": "Pay",
+        "options": [
+          "Cedi",
+          "Forty",
+          "Change (money back)",
+          "Pay"
+        ],
+        "correctAnswerFr": "Payer",
+        "optionsFr": [
+          "Cédi",
+          "Quarante",
+          "La monnaie",
+          "Payer"
+        ],
+        "explain": "\"Tua ka\" = pay the debt: pay.",
+        "explainFr": "« Tua ka » = payer la dette : payer."
+      },
+      {
+        "id": "tw-k4a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nsesa\" mean?",
+        "questionFr": "Que veut dire « Nsesa » ?",
+        "correctAnswer": "Change (money back)",
+        "options": [
+          "Forty",
+          "Thirty",
+          "Change (money back)",
+          "Cedi"
+        ],
+        "correctAnswerFr": "La monnaie",
+        "optionsFr": [
+          "Quarante",
+          "Trente",
+          "La monnaie",
+          "Cédi"
+        ],
+        "explain": "\"Nsesa\" = Change (money back).",
+        "explainFr": "« Nsesa » = La monnaie."
+      },
+      {
+        "id": "tw-k4a3-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cedi\" in Twi?",
+        "questionFr": "Comment dit-on « Cédi » en twi ?",
+        "correctAnswer": "Sidi",
+        "options": [
+          "Tua ka",
+          "Aduasa",
+          "Sidi",
+          "Aduanan"
+        ],
+        "explain": "\"Sidi\" = the cedi, Ghana's money (GH₵); 100 pesewas = 1 cedi.",
+        "explainFr": "« Sidi » = le cédi, la monnaie du Ghana ; 100 pesewas = 1 cédi."
+      },
+      {
+        "id": "tw-k4a3-q10",
+        "type": "multiple-choice",
+        "question": "Kwabena brought things for the shop and says: \"Ne nyinaa yɛ sidi aduanan.\" Pay with GH₵10 notes.",
+        "questionFr": "Kwabena a livré la boutique et dit : « Ne nyinaa yɛ sidi aduanan. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "\"Ne nyinaa\" = all of it: forty cedis.",
+        "explainFr": "« Ne nyinaa » = le tout : quarante cédis.",
+        "act": {
+          "scene": "shop",
+          "line": "Ne nyinaa yɛ sidi aduanan.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k4a3-q11",
+        "type": "type-answer",
+        "question": "Type \"Forty\" in Twi",
+        "questionFr": "Écris « Quarante » en twi",
+        "correctAnswer": "Aduanan",
+        "explain": "\"Aduanan\" = Forty.",
+        "explainFr": "« Aduanan » = Quarante."
+      },
+      {
+        "id": "tw-k4a3-q12",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Twi",
+        "questionFr": "Écris « Trente » en twi",
+        "correctAnswer": "Aduasa",
+        "explain": "\"Aduasa\" = Thirty.",
+        "explainFr": "« Aduasa » = Trente."
+      },
+      {
+        "id": "tw-k4a3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Twi?",
+        "questionFr": "Comment dit-on « Quarante » en twi ?",
+        "correctAnswer": "Aduanan",
+        "options": [
+          "Aduanan",
+          "Aduasa",
+          "Tua ka",
+          "Aduonum"
+        ],
+        "explain": "\"Aduanan\" = Forty.",
+        "explainFr": "« Aduanan » = Quarante."
+      },
+      {
+        "id": "tw-k4a3-q14",
+        "type": "multiple-choice",
+        "question": "Nana Owusu brought things for the shop and says: \"Ɛyɛ sidi aduonum.\" Pay with GH₵10 notes.",
+        "questionFr": "Nana Owusu a livré la boutique et dit : « Ɛyɛ sidi aduonum. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "\"Aduonum\" = fifty.",
+        "explainFr": "« Aduonum » = cinquante.",
+        "act": {
+          "scene": "shop",
+          "line": "Ɛyɛ sidi aduonum.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k4a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifty\" in Twi?",
+        "questionFr": "Comment dit-on « Cinquante » en twi ?",
+        "correctAnswer": "Aduonum",
+        "options": [
+          "Aduasa",
+          "Aduanan",
+          "Aduonum",
+          "Tua ka"
+        ],
+        "explain": "\"Aduonum\" = Fifty.",
+        "explainFr": "« Aduonum » = Cinquante."
+      },
+      {
+        "id": "tw-k4a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Twi?",
+        "questionFr": "Comment dit-on « Trente » en twi ?",
+        "correctAnswer": "Aduasa",
+        "options": [
+          "Nsesa",
+          "Sidi",
+          "Tua ka",
+          "Aduasa"
+        ],
+        "explain": "\"Aduasa\" = Thirty.",
+        "explainFr": "« Aduasa » = Trente."
+      },
+      {
+        "id": "tw-k4a3-q17",
+        "type": "multiple-choice",
+        "question": "You paid too much. What do you ask for?",
+        "questionFr": "Tu as trop payé. Que demandes-tu ?",
+        "correctAnswer": "Ma me nsesa",
+        "options": [
+          "Ma me nsesa",
+          "Ma me samina",
+          "Tua ka",
+          "Da yie"
+        ],
+        "explain": "\"Nsesa\" = change, the money back.",
+        "explainFr": "« Nsesa » = la monnaie."
+      },
+      {
+        "id": "tw-k4a3-q18",
+        "type": "type-answer",
+        "question": "Type \"Cedi\" in Twi",
+        "questionFr": "Écris « Cédi » en twi",
+        "correctAnswer": "Sidi",
+        "explain": "\"Sidi\" = the cedi, Ghana's money (GH₵); 100 pesewas = 1 cedi.",
+        "explainFr": "« Sidi » = le cédi, la monnaie du Ghana ; 100 pesewas = 1 cédi."
+      },
+      {
+        "id": "tw-k4a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay\" in Twi?",
+        "questionFr": "Comment dit-on « Payer » en twi ?",
+        "correctAnswer": "Tua ka",
+        "options": [
+          "Aduanan",
+          "Nsesa",
+          "Aduonum",
+          "Tua ka"
+        ],
+        "explain": "\"Tua ka\" = pay the debt: pay.",
+        "explainFr": "« Tua ka » = payer la dette : payer."
+      },
+      {
+        "id": "tw-k4a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change (money back)\" in Twi?",
+        "questionFr": "Comment dit-on « La monnaie » en twi ?",
+        "correctAnswer": "Nsesa",
+        "options": [
+          "Nsesa",
+          "Tua ka",
+          "Sidi",
+          "Aduonum"
+        ],
+        "explain": "\"Nsesa\" = Change (money back).",
+        "explainFr": "« Nsesa » = La monnaie."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4a-4",
+    "stageId": "twi-stage-4",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "So, mu, ase: on, in, under",
+    "titleFr": "So, mu, ase : sur, dans, sous",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"So\" mean?",
+        "questionFr": "Que veut dire « So » ?",
+        "correctAnswer": "On",
+        "options": [
+          "On",
+          "Put",
+          "Under",
+          "Table"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Sur",
+          "Mettre",
+          "Sous",
+          "Table"
+        ],
+        "explain": "\"So\" = On.",
+        "explainFr": "« So » = Sur."
+      },
+      {
+        "id": "tw-k4a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To samina no ɛpono no so.\"",
+        "questionFr": "Fais ce que dit Ama : « To samina no ɛpono no so. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "\"Ɛpono no so\" = on the table.",
+        "explainFr": "« Ɛpono no so » = sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "To samina no ɛpono no so.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k4a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mu\" mean?",
+        "questionFr": "Que veut dire « Mu » ?",
+        "correctAnswer": "In",
+        "options": [
+          "In",
+          "Basket",
+          "On",
+          "Under"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Dans",
+          "Panier",
+          "Sur",
+          "Sous"
+        ],
+        "explain": "\"Mu\" = In.",
+        "explainFr": "« Mu » = Dans."
+      },
+      {
+        "id": "tw-k4a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ase\" mean?",
+        "questionFr": "Que veut dire « Ase » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "Under",
+          "In",
+          "Put",
+          "Basket"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Sous",
+          "Dans",
+          "Mettre",
+          "Panier"
+        ],
+        "explain": "\"Ase\" = Under.",
+        "explainFr": "« Ase » = Sous."
+      },
+      {
+        "id": "tw-k4a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"To\" mean?",
+        "questionFr": "Que veut dire « To » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Basket",
+          "Under",
+          "Put",
+          "On"
+        ],
+        "correctAnswerFr": "Mettre",
+        "optionsFr": [
+          "Panier",
+          "Sous",
+          "Mettre",
+          "Sur"
+        ],
+        "explain": "\"To ... so\" = put on, \"to ... mu\" = put in, \"to ... ase\" = put under.",
+        "explainFr": "« To ... so » = mettre sur, « to ... mu » = mettre dans, « to ... ase » = mettre sous."
+      },
+      {
+        "id": "tw-k4a4-q6",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To paanoo no kɛntɛn no mu.\"",
+        "questionFr": "Fais ce que dit Ama : « To paanoo no kɛntɛn no mu. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "\"Kɛntɛn no mu\" = in the basket.",
+        "explainFr": "« Kɛntɛn no mu » = dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "To paanoo no kɛntɛn no mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k4a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛpono\" mean?",
+        "questionFr": "Que veut dire « Ɛpono » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "On",
+          "Under",
+          "Basket",
+          "Table"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Sur",
+          "Sous",
+          "Panier",
+          "Table"
+        ],
+        "explain": "\"Ɛpono\" = Table.",
+        "explainFr": "« Ɛpono » = Table."
+      },
+      {
+        "id": "tw-k4a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kɛntɛn\" mean?",
+        "questionFr": "Que veut dire « Kɛntɛn » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "In",
+          "Basket",
+          "On",
+          "Under"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Dans",
+          "Panier",
+          "Sur",
+          "Sous"
+        ],
+        "explain": "\"Kɛntɛn\" = Basket.",
+        "explainFr": "« Kɛntɛn » = Panier."
+      },
+      {
+        "id": "tw-k4a4-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"On\" in Twi?",
+        "questionFr": "Comment dit-on « Sur » en twi ?",
+        "correctAnswer": "So",
+        "options": [
+          "So",
+          "To",
+          "Kɛntɛn",
+          "Ɛpono"
+        ],
+        "explain": "\"So\" = On.",
+        "explainFr": "« So » = Sur."
+      },
+      {
+        "id": "tw-k4a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"To ngo no akonnwa no ase.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « To ngo no akonnwa no ase. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "\"Akonnwa no ase\" = under the bench.",
+        "explainFr": "« Akonnwa no ase » = sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "To ngo no akonnwa no ase.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k4a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Twi?",
+        "questionFr": "Comment dit-on « Table » en twi ?",
+        "correctAnswer": "Ɛpono",
+        "options": [
+          "Kɛntɛn",
+          "Ɛpono",
+          "So",
+          "Ase"
+        ],
+        "explain": "\"Ɛpono\" = Table.",
+        "explainFr": "« Ɛpono » = Table."
+      },
+      {
+        "id": "tw-k4a4-q12",
+        "type": "type-answer",
+        "question": "Type \"In\" in Twi",
+        "questionFr": "Écris « Dans » en twi",
+        "correctAnswer": "Mu",
+        "explain": "\"Mu\" = In.",
+        "explainFr": "« Mu » = Dans."
+      },
+      {
+        "id": "tw-k4a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"In\" in Twi?",
+        "questionFr": "Comment dit-on « Dans » en twi ?",
+        "correctAnswer": "Mu",
+        "options": [
+          "Ɛpono",
+          "Mu",
+          "So",
+          "Kɛntɛn"
+        ],
+        "explain": "\"Mu\" = In.",
+        "explainFr": "« Mu » = Dans."
+      },
+      {
+        "id": "tw-k4a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena says: \"To nkesua no ɛpono no so, brɛoo!\"",
+        "questionFr": "Fais ce que dit Kwabena : « To nkesua no ɛpono no so, brɛoo! »",
+        "correctAnswer": "Put the eggs on the table",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar on the table"
+        ],
+        "correctAnswerFr": "Mets les œufs sur la table",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre sur la table"
+        ],
+        "explain": "Eggs on the table: slowly!",
+        "explainFr": "Les œufs sur la table : doucement !",
+        "act": {
+          "scene": "shop",
+          "line": "To nkesua no ɛpono no so, brɛoo!",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k4a4-q15",
+        "type": "type-answer",
+        "question": "Type \"Under\" in Twi",
+        "questionFr": "Écris « Sous » en twi",
+        "correctAnswer": "Ase",
+        "explain": "\"Ase\" = Under.",
+        "explainFr": "« Ase » = Sous."
+      },
+      {
+        "id": "tw-k4a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Twi?",
+        "questionFr": "Comment dit-on « Mettre » en twi ?",
+        "correctAnswer": "To",
+        "options": [
+          "Ɛpono",
+          "So",
+          "To",
+          "Ase"
+        ],
+        "explain": "\"To ... so\" = put on, \"to ... mu\" = put in, \"to ... ase\" = put under.",
+        "explainFr": "« To ... so » = mettre sur, « to ... mu » = mettre dans, « to ... ase » = mettre sous."
+      },
+      {
+        "id": "tw-k4a4-q17",
+        "type": "type-answer",
+        "question": "Type \"On\" in Twi",
+        "questionFr": "Écris « Sur » en twi",
+        "correctAnswer": "So",
+        "explain": "\"So\" = On.",
+        "explainFr": "« So » = Sur."
+      },
+      {
+        "id": "tw-k4a4-q18",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To asikyire no kɛntɛn no mu.\"",
+        "questionFr": "Fais ce que dit Ama : « To asikyire no kɛntɛn no mu. »",
+        "correctAnswer": "Put the sugar in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar in the basket.",
+        "explainFr": "Le sucre dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "To asikyire no kɛntɛn no mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k4a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Twi?",
+        "questionFr": "Comment dit-on « Sous » en twi ?",
+        "correctAnswer": "Ase",
+        "options": [
+          "To",
+          "So",
+          "Mu",
+          "Ase"
+        ],
+        "explain": "\"Ase\" = Under.",
+        "explainFr": "« Ase » = Sous."
+      },
+      {
+        "id": "tw-k4a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Twi?",
+        "questionFr": "Comment dit-on « Panier » en twi ?",
+        "correctAnswer": "Kɛntɛn",
+        "options": [
+          "Kɛntɛn",
+          "To",
+          "Mu",
+          "Ɛpono"
+        ],
+        "explain": "\"Kɛntɛn\" = Basket.",
+        "explainFr": "« Kɛntɛn » = Panier."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4a-5",
+    "stageId": "twi-stage-4",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the kiosk chest",
+    "titleFr": "Révision : le coffre du kiosque",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Nkesua\" mean?",
+        "questionFr": "Que veut dire « Nkesua » ?",
+        "correctAnswer": "Eggs",
+        "options": [
+          "Eggs",
+          "Rice",
+          "Soap",
+          "Oil"
+        ],
+        "correctAnswerFr": "Œufs",
+        "optionsFr": [
+          "Œufs",
+          "Riz",
+          "Savon",
+          "Huile"
+        ],
+        "explain": "\"Nkesua\" = Eggs.",
+        "explainFr": "« Nkesua » = Œufs."
+      },
+      {
+        "id": "tw-k4a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"On\" in Twi?",
+        "questionFr": "Comment dit-on « Sur » en twi ?",
+        "correctAnswer": "So",
+        "options": [
+          "So",
+          "To",
+          "Kɛntɛn",
+          "Ɛpono"
+        ],
+        "explain": "\"So\" = On.",
+        "explainFr": "« So » = Sur."
+      },
+      {
+        "id": "tw-k4a5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To asikyire no kɛntɛn no mu.\"",
+        "questionFr": "Fais ce que dit Ama : « To asikyire no kɛntɛn no mu. »",
+        "correctAnswer": "Put the sugar in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar in the basket.",
+        "explainFr": "Le sucre dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "To asikyire no kɛntɛn no mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k4a5-q4",
+        "type": "multiple-choice",
+        "question": "Nana Owusu brought things for the shop and says: \"Ɛyɛ sidi aduonu.\" Pay with GH₵10 notes.",
+        "questionFr": "Nana Owusu a livré la boutique et dit : « Ɛyɛ sidi aduonu. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Sidi aduonu\" = twenty cedis: two GH₵10 notes.",
+        "explainFr": "« Sidi aduonu » = vingt cédis : deux billets de 10.",
+        "act": {
+          "scene": "shop",
+          "line": "Ɛyɛ sidi aduonu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k4a5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Ma me asikyire kakra.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Ma me asikyire kakra. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Asikyire\" = sugar, \"kakra\" = a little.",
+        "explainFr": "« Asikyire » = sucre, « kakra » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Ma me asikyire kakra.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k4a5-q6",
+        "type": "type-answer",
+        "question": "Type \"Red\" in Twi",
+        "questionFr": "Écris « Rouge » en twi",
+        "correctAnswer": "Kɔkɔɔ",
+        "explain": "\"Kɔkɔɔ\" = Red.",
+        "explainFr": "« Kɔkɔɔ » = Rouge."
+      },
+      {
+        "id": "tw-k4a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change (money back)\" in Twi?",
+        "questionFr": "Comment dit-on « La monnaie » en twi ?",
+        "correctAnswer": "Nsesa",
+        "options": [
+          "Nsesa",
+          "Tua ka",
+          "Sidi",
+          "Aduonum"
+        ],
+        "explain": "\"Nsesa\" = Change (money back).",
+        "explainFr": "« Nsesa » = La monnaie."
+      },
+      {
+        "id": "tw-k4a5-q8",
+        "type": "multiple-choice",
+        "question": "Ghana's flag is red, yellow and green. Which word is green?",
+        "questionFr": "Le drapeau du Ghana est rouge, jaune et vert. Quel mot veut dire vert ?",
+        "correctAnswer": "Ahabammono",
+        "options": [
+          "Ahabammono",
+          "Kɔkɔɔ",
+          "Akokɔsrade",
+          "Tuntum"
+        ],
+        "explain": "The black star in the middle: nsoromma tuntum.",
+        "explainFr": "L'étoile noire au milieu : nsoromma tuntum."
+      },
+      {
+        "id": "tw-k4a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Sidi\" mean?",
+        "questionFr": "Que veut dire « Sidi » ?",
+        "correctAnswer": "Cedi",
+        "options": [
+          "Change (money back)",
+          "Cedi",
+          "Forty",
+          "Fifty"
+        ],
+        "correctAnswerFr": "Cédi",
+        "optionsFr": [
+          "La monnaie",
+          "Cédi",
+          "Quarante",
+          "Cinquante"
+        ],
+        "explain": "\"Sidi\" = the cedi, Ghana's money (GH₵); 100 pesewas = 1 cedi.",
+        "explainFr": "« Sidi » = le cédi, la monnaie du Ghana ; 100 pesewas = 1 cédi."
+      },
+      {
+        "id": "tw-k4a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛmo\" mean?",
+        "questionFr": "Que veut dire « Ɛmo » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Bread",
+          "Rice",
+          "Soap",
+          "Trader, seller"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Pain",
+          "Riz",
+          "Savon",
+          "Commerçant"
+        ],
+        "explain": "\"Ɛmo\" = Rice.",
+        "explainFr": "« Ɛmo » = Riz."
+      },
+      {
+        "id": "tw-k4a5-q11",
+        "type": "type-answer",
+        "question": "Type \"In\" in Twi",
+        "questionFr": "Écris « Dans » en twi",
+        "correctAnswer": "Mu",
+        "explain": "\"Mu\" = In.",
+        "explainFr": "« Mu » = Dans."
+      },
+      {
+        "id": "tw-k4a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ase\" mean?",
+        "questionFr": "Que veut dire « Ase » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "Under",
+          "In",
+          "Put",
+          "Basket"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Sous",
+          "Dans",
+          "Mettre",
+          "Panier"
+        ],
+        "explain": "\"Ase\" = Under.",
+        "explainFr": "« Ase » = Sous."
+      },
+      {
+        "id": "tw-k4a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eggs\" in Twi?",
+        "questionFr": "Comment dit-on « Œufs » en twi ?",
+        "correctAnswer": "Nkesua",
+        "options": [
+          "Ɔdwadini",
+          "Nkesua",
+          "Asikyire",
+          "Paanoo"
+        ],
+        "explain": "\"Nkesua\" = Eggs.",
+        "explainFr": "« Nkesua » = Œufs."
+      },
+      {
+        "id": "tw-k4a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sugar\" in Twi?",
+        "questionFr": "Comment dit-on « Sucre » en twi ?",
+        "correctAnswer": "Asikyire",
+        "options": [
+          "Asikyire",
+          "Paanoo",
+          "Ɛmo",
+          "Ɔdwadini"
+        ],
+        "explain": "\"Asikyire\" = Sugar.",
+        "explainFr": "« Asikyire » = Sucre."
+      },
+      {
+        "id": "tw-k4a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Twi?",
+        "questionFr": "Comment dit-on « Tasse » en twi ?",
+        "correctAnswer": "Kuruwa",
+        "options": [
+          "Tuntum",
+          "Kuruwa",
+          "Ahabammono",
+          "Akokɔsrade"
+        ],
+        "explain": "\"Kuruwa\" = Cup.",
+        "explainFr": "« Kuruwa » = Tasse."
+      },
+      {
+        "id": "tw-k4a5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Kuruwa kɔkɔɔ no, ɛnyɛ fitaa no.\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Kuruwa kɔkɔɔ no, ɛnyɛ fitaa no. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Ɛnyɛ\" = not: the red one, not the white one.",
+        "explainFr": "« Ɛnyɛ » = pas : la rouge, pas la blanche.",
+        "act": {
+          "scene": "shop",
+          "line": "Kuruwa kɔkɔɔ no, ɛnyɛ fitaa no.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k4a5-q17",
+        "type": "type-answer",
+        "question": "Type \"Cedi\" in Twi",
+        "questionFr": "Écris « Cédi » en twi",
+        "correctAnswer": "Sidi",
+        "explain": "\"Sidi\" = the cedi, Ghana's money (GH₵); 100 pesewas = 1 cedi.",
+        "explainFr": "« Sidi » = le cédi, la monnaie du Ghana ; 100 pesewas = 1 cédi."
+      },
+      {
+        "id": "tw-k4a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Twi?",
+        "questionFr": "Comment dit-on « Sous » en twi ?",
+        "correctAnswer": "Ase",
+        "options": [
+          "To",
+          "So",
+          "Mu",
+          "Ase"
+        ],
+        "explain": "\"Ase\" = Under.",
+        "explainFr": "« Ase » = Sous."
+      },
+      {
+        "id": "tw-k4a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Kɔkɔɔ\" mean?",
+        "questionFr": "Que veut dire « Kɔkɔɔ » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Red",
+          "Green",
+          "Black",
+          "Cup"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Rouge",
+          "Vert",
+          "Noir",
+          "Tasse"
+        ],
+        "explain": "\"Kɔkɔɔ\" = Red.",
+        "explainFr": "« Kɔkɔɔ » = Rouge."
+      },
+      {
+        "id": "tw-k4a5-q20",
+        "type": "multiple-choice",
+        "question": "You paid too much. What do you ask for?",
+        "questionFr": "Tu as trop payé. Que demandes-tu ?",
+        "correctAnswer": "Ma me nsesa",
+        "options": [
+          "Ma me nsesa",
+          "Ma me samina",
+          "Tua ka",
+          "Da yie"
+        ],
+        "explain": "\"Nsesa\" = change, the money back.",
+        "explainFr": "« Nsesa » = la monnaie."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4a-6",
+    "stageId": "twi-stage-4",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day at the kiosk",
+    "titleFr": "Une journée au kiosque",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4a6-q1",
+        "type": "multiple-choice",
+        "question": "Maame Esi opens her kiosk: \"Maakye! Bra, boa me.\" What does she want?",
+        "questionFr": "Maame Esi ouvre son kiosque : « Maakye ! Bra, boa me. » Que veut-elle ?",
+        "correctAnswer": "Help",
+        "options": [
+          "Help",
+          "Money",
+          "Water",
+          "A song"
+        ],
+        "correctAnswerFr": "De l'aide",
+        "optionsFr": [
+          "De l'aide",
+          "De l'argent",
+          "De l'eau",
+          "Une chanson"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Maakye! Bra, boa me.",
+          "wave": true
+        }
+      },
+      {
+        "id": "tw-k4a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"On\" in Twi?",
+        "questionFr": "Comment dit-on « Sur » en twi ?",
+        "correctAnswer": "So",
+        "options": [
+          "So",
+          "To",
+          "Kɛntɛn",
+          "Ɛpono"
+        ],
+        "explain": "\"So\" = On.",
+        "explainFr": "« So » = Sur."
+      },
+      {
+        "id": "tw-k4a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green\" in Twi?",
+        "questionFr": "Comment dit-on « Vert » en twi ?",
+        "correctAnswer": "Ahabammono",
+        "options": [
+          "Kɔkɔɔ",
+          "Ahabammono",
+          "Fitaa",
+          "Akokɔsrade"
+        ],
+        "explain": "\"Ahabammono\" = fresh leaf: green.",
+        "explainFr": "« Ahabammono » = feuille fraîche : vert."
+      },
+      {
+        "id": "tw-k4a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Ma me paanoo ne nkesua... paanoo kan.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Ma me paanoo ne nkesua... paanoo kan. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Bread first (\"kan\" = first).",
+        "explainFr": "Le pain d'abord (« kan » = d'abord).",
+        "act": {
+          "scene": "shop",
+          "line": "Ma me paanoo ne nkesua... paanoo kan.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k4a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛmo\" mean?",
+        "questionFr": "Que veut dire « Ɛmo » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Bread",
+          "Rice",
+          "Soap",
+          "Trader, seller"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Pain",
+          "Riz",
+          "Savon",
+          "Commerçant"
+        ],
+        "explain": "\"Ɛmo\" = Rice.",
+        "explainFr": "« Ɛmo » = Riz."
+      },
+      {
+        "id": "tw-k4a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red\" in Twi?",
+        "questionFr": "Comment dit-on « Rouge » en twi ?",
+        "correctAnswer": "Kɔkɔɔ",
+        "options": [
+          "Kuruwa",
+          "Kɔkɔɔ",
+          "Ahabammono",
+          "Fitaa"
+        ],
+        "explain": "\"Kɔkɔɔ\" = Red.",
+        "explainFr": "« Kɔkɔɔ » = Rouge."
+      },
+      {
+        "id": "tw-k4a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Kuruwa akokɔsrade no.\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Kuruwa akokɔsrade no. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The yellow cup.",
+        "explainFr": "La tasse jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Kuruwa akokɔsrade no.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k4a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change (money back)\" in Twi?",
+        "questionFr": "Comment dit-on « La monnaie » en twi ?",
+        "correctAnswer": "Nsesa",
+        "options": [
+          "Nsesa",
+          "Tua ka",
+          "Sidi",
+          "Aduonum"
+        ],
+        "explain": "\"Nsesa\" = Change (money back).",
+        "explainFr": "« Nsesa » = La monnaie."
+      },
+      {
+        "id": "tw-k4a6-q9",
+        "type": "multiple-choice",
+        "question": "You paid too much. What do you ask for?",
+        "questionFr": "Tu as trop payé. Que demandes-tu ?",
+        "correctAnswer": "Ma me nsesa",
+        "options": [
+          "Ma me nsesa",
+          "Ma me samina",
+          "Tua ka",
+          "Da yie"
+        ],
+        "explain": "\"Nsesa\" = change, the money back.",
+        "explainFr": "« Nsesa » = la monnaie."
+      },
+      {
+        "id": "tw-k4a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To ɛmo no kɛntɛn no mu.\"",
+        "questionFr": "Fais ce que dit Ama : « To ɛmo no kɛntɛn no mu. »",
+        "correctAnswer": "Put the rice in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the rice on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Rice in the basket.",
+        "explainFr": "Le riz dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "To ɛmo no kɛntɛn no mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k4a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Asikyire\" mean?",
+        "questionFr": "Que veut dire « Asikyire » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Sugar",
+          "Bread",
+          "Eggs",
+          "Trader, seller"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Sucre",
+          "Pain",
+          "Œufs",
+          "Commerçant"
+        ],
+        "explain": "\"Asikyire\" = Sugar.",
+        "explainFr": "« Asikyire » = Sucre."
+      },
+      {
+        "id": "tw-k4a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ahabammono\" mean?",
+        "questionFr": "Que veut dire « Ahabammono » ?",
+        "correctAnswer": "Green",
+        "options": [
+          "Green",
+          "Yellow",
+          "Black",
+          "White"
+        ],
+        "correctAnswerFr": "Vert",
+        "optionsFr": [
+          "Vert",
+          "Jaune",
+          "Noir",
+          "Blanc"
+        ],
+        "explain": "\"Ahabammono\" = fresh leaf: green.",
+        "explainFr": "« Ahabammono » = feuille fraîche : vert."
+      },
+      {
+        "id": "tw-k4a6-q13",
+        "type": "multiple-choice",
+        "question": "Nana Owusu brought things for the shop and says: \"Ɛyɛ sidi aduasa.\" Pay with GH₵10 notes.",
+        "questionFr": "Nana Owusu a livré la boutique et dit : « Ɛyɛ sidi aduasa. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Thirty cedis for the delivery.",
+        "explainFr": "Trente cédis pour la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Ɛyɛ sidi aduasa.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k4a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay\" in Twi?",
+        "questionFr": "Comment dit-on « Payer » en twi ?",
+        "correctAnswer": "Tua ka",
+        "options": [
+          "Aduanan",
+          "Nsesa",
+          "Aduonum",
+          "Tua ka"
+        ],
+        "explain": "\"Tua ka\" = pay the debt: pay.",
+        "explainFr": "« Tua ka » = payer la dette : payer."
+      },
+      {
+        "id": "tw-k4a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"In\" in Twi?",
+        "questionFr": "Comment dit-on « Dans » en twi ?",
+        "correctAnswer": "Mu",
+        "options": [
+          "Ɛpono",
+          "Mu",
+          "So",
+          "Kɛntɛn"
+        ],
+        "explain": "\"Mu\" = In.",
+        "explainFr": "« Mu » = Dans."
+      },
+      {
+        "id": "tw-k4a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Ma me ngo.\"",
+        "questionFr": "Fais ce que demande Ama : « Ma me ngo. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Oil for the soup.",
+        "explainFr": "De l'huile pour la soupe.",
+        "act": {
+          "scene": "shop",
+          "line": "Ma me ngo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Tuntum\" mean?",
+        "questionFr": "Que veut dire « Tuntum » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Red",
+          "Black",
+          "Cup",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Rouge",
+          "Noir",
+          "Tasse",
+          "Jaune"
+        ],
+        "explain": "\"Tuntum\" = Black.",
+        "explainFr": "« Tuntum » = Noir."
+      },
+      {
+        "id": "tw-k4a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Kɛntɛn\" mean?",
+        "questionFr": "Que veut dire « Kɛntɛn » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "In",
+          "Basket",
+          "On",
+          "Under"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Dans",
+          "Panier",
+          "Sur",
+          "Sous"
+        ],
+        "explain": "\"Kɛntɛn\" = Basket.",
+        "explainFr": "« Kɛntɛn » = Panier."
+      },
+      {
+        "id": "tw-k4a6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Fa aduane no bra, yɛnni!\"",
+        "questionFr": "Fais ce que demande Ama : « Fa aduane no bra, yɛnni! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Yɛnni\" = let us eat: lunch at the kiosk.",
+        "explainFr": "« Yɛnni » = mangeons : le déjeuner au kiosque.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa aduane no bra, yɛnni!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Akokɔsrade\" mean?",
+        "questionFr": "Que veut dire « Akokɔsrade » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "Black",
+          "Yellow",
+          "White",
+          "Cup"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Noir",
+          "Jaune",
+          "Blanc",
+          "Tasse"
+        ],
+        "explain": "\"Akokɔ srade\" = chicken fat: the yellow colour.",
+        "explainFr": "« Akokɔ srade » = graisse de poulet : le jaune."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4a-7",
+    "stageId": "twi-stage-4",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The kiosk test",
+    "titleFr": "L'épreuve du kiosque",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4a7-q1",
+        "type": "multiple-choice",
+        "question": "The kiosk test. A woman wants the white cup and some soap. What does she say?",
+        "questionFr": "L'épreuve du kiosque. Une femme veut la tasse blanche et du savon. Que dit-elle ?",
+        "correctAnswer": "Ma me kuruwa fitaa ne samina",
+        "options": [
+          "Ma me kuruwa fitaa ne samina",
+          "Ma me kuruwa tuntum ne paanoo",
+          "Ma me ɛmo ne ngo",
+          "Ma me nkesua"
+        ],
+        "explain": "\"Ne\" = and: the white cup AND soap.",
+        "explainFr": "« Ne » = et : la tasse blanche ET du savon.",
+        "talk": {
+          "who": "ada",
+          "line": "Mepa wo kyɛw..."
+        }
+      },
+      {
+        "id": "tw-k4a7-m1",
+        "type": "type-answer",
+        "question": "Type \"On\" in Twi",
+        "questionFr": "Écris « Sur » en twi",
+        "correctAnswer": "So",
+        "explain": "\"So\" = On.",
+        "explainFr": "« So » = Sur."
+      },
+      {
+        "id": "tw-k4a7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Ase\" mean?",
+        "questionFr": "Que veut dire « Ase » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "Under",
+          "In",
+          "Put",
+          "Basket"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Sous",
+          "Dans",
+          "Mettre",
+          "Panier"
+        ],
+        "explain": "\"Ase\" = Under.",
+        "explainFr": "« Ase » = Sous."
+      },
+      {
+        "id": "tw-k4a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Twi?",
+        "questionFr": "Comment dit-on « Tasse » en twi ?",
+        "correctAnswer": "Kuruwa",
+        "options": [
+          "Tuntum",
+          "Kuruwa",
+          "Ahabammono",
+          "Akokɔsrade"
+        ],
+        "explain": "\"Kuruwa\" = Cup.",
+        "explainFr": "« Kuruwa » = Tasse."
+      },
+      {
+        "id": "tw-k4a7-m4",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Twi",
+        "questionFr": "Écris « Trente » en twi",
+        "correctAnswer": "Aduasa",
+        "explain": "\"Aduasa\" = Thirty.",
+        "explainFr": "« Aduasa » = Trente."
+      },
+      {
+        "id": "tw-k4a7-m5",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Fa aduane no bra, yɛnni!\"",
+        "questionFr": "Fais ce que demande Ama : « Fa aduane no bra, yɛnni! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Yɛnni\" = let us eat: lunch at the kiosk.",
+        "explainFr": "« Yɛnni » = mangeons : le déjeuner au kiosque.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa aduane no bra, yɛnni!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Twi?",
+        "questionFr": "Comment dit-on « Riz » en twi ?",
+        "correctAnswer": "Ɛmo",
+        "options": [
+          "Nkesua",
+          "Samina",
+          "Ɛmo",
+          "Asikyire"
+        ],
+        "explain": "\"Ɛmo\" = Rice.",
+        "explainFr": "« Ɛmo » = Riz."
+      },
+      {
+        "id": "tw-k4a7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Ma me ngo.\"",
+        "questionFr": "Fais ce que demande Ama : « Ma me ngo. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Oil for the soup.",
+        "explainFr": "De l'huile pour la soupe.",
+        "act": {
+          "scene": "shop",
+          "line": "Ma me ngo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4a7-m8",
+        "type": "type-answer",
+        "question": "Type \"White\" in Twi",
+        "questionFr": "Écris « Blanc » en twi",
+        "correctAnswer": "Fitaa",
+        "explain": "\"Fitaa\" = White.",
+        "explainFr": "« Fitaa » = Blanc."
+      },
+      {
+        "id": "tw-k4a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black\" in Twi?",
+        "questionFr": "Comment dit-on « Noir » en twi ?",
+        "correctAnswer": "Tuntum",
+        "options": [
+          "Tuntum",
+          "Kuruwa",
+          "Ahabammono",
+          "Kɔkɔɔ"
+        ],
+        "explain": "\"Tuntum\" = Black.",
+        "explainFr": "« Tuntum » = Noir."
+      },
+      {
+        "id": "tw-k4a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Kɛntɛn\" mean?",
+        "questionFr": "Que veut dire « Kɛntɛn » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "In",
+          "Basket",
+          "On",
+          "Under"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Dans",
+          "Panier",
+          "Sur",
+          "Sous"
+        ],
+        "explain": "\"Kɛntɛn\" = Basket.",
+        "explainFr": "« Kɛntɛn » = Panier."
+      },
+      {
+        "id": "tw-k4a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Twi?",
+        "questionFr": "Comment dit-on « Trente » en twi ?",
+        "correctAnswer": "Aduasa",
+        "options": [
+          "Nsesa",
+          "Sidi",
+          "Tua ka",
+          "Aduasa"
+        ],
+        "explain": "\"Aduasa\" = Thirty.",
+        "explainFr": "« Aduasa » = Trente."
+      },
+      {
+        "id": "tw-k4a7-m12",
+        "type": "multiple-choice",
+        "question": "Maame Esi says \"Woyɛ ɔdwadini pa!\" What are you?",
+        "questionFr": "Maame Esi dit « Woyɛ ɔdwadini pa ! » Que es-tu ?",
+        "correctAnswer": "A good seller",
+        "options": [
+          "A good seller",
+          "A good cook",
+          "A teacher",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un bon vendeur",
+        "optionsFr": [
+          "Un bon vendeur",
+          "Un bon cuisinier",
+          "Un enseignant",
+          "Un tambourineur"
+        ]
+      },
+      {
+        "id": "tw-k4a7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Kɔkɔɔ\" mean?",
+        "questionFr": "Que veut dire « Kɔkɔɔ » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Red",
+          "Green",
+          "Black",
+          "Cup"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Rouge",
+          "Vert",
+          "Noir",
+          "Tasse"
+        ],
+        "explain": "\"Kɔkɔɔ\" = Red.",
+        "explainFr": "« Kɔkɔɔ » = Rouge."
+      },
+      {
+        "id": "tw-k4a7-m14",
+        "type": "type-answer",
+        "question": "Type \"In\" in Twi",
+        "questionFr": "Écris « Dans » en twi",
+        "correctAnswer": "Mu",
+        "explain": "\"Mu\" = In.",
+        "explainFr": "« Mu » = Dans."
+      },
+      {
+        "id": "tw-k4a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Nkesua\" mean?",
+        "questionFr": "Que veut dire « Nkesua » ?",
+        "correctAnswer": "Eggs",
+        "options": [
+          "Eggs",
+          "Rice",
+          "Soap",
+          "Oil"
+        ],
+        "correctAnswerFr": "Œufs",
+        "optionsFr": [
+          "Œufs",
+          "Riz",
+          "Savon",
+          "Huile"
+        ],
+        "explain": "\"Nkesua\" = Eggs.",
+        "explainFr": "« Nkesua » = Œufs."
+      },
+      {
+        "id": "tw-k4a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔdwadini\" mean?",
+        "questionFr": "Que veut dire « Ɔdwadini » ?",
+        "correctAnswer": "Trader, seller",
+        "options": [
+          "Trader, seller",
+          "Oil",
+          "Eggs",
+          "Soap"
+        ],
+        "correctAnswerFr": "Commerçant",
+        "optionsFr": [
+          "Commerçant",
+          "Huile",
+          "Œufs",
+          "Savon"
+        ],
+        "explain": "\"Ɔdwadini\" = Trader, seller.",
+        "explainFr": "« Ɔdwadini » = Commerçant."
+      },
+      {
+        "id": "tw-k4a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Sidi\" mean?",
+        "questionFr": "Que veut dire « Sidi » ?",
+        "correctAnswer": "Cedi",
+        "options": [
+          "Change (money back)",
+          "Cedi",
+          "Forty",
+          "Fifty"
+        ],
+        "correctAnswerFr": "Cédi",
+        "optionsFr": [
+          "La monnaie",
+          "Cédi",
+          "Quarante",
+          "Cinquante"
+        ],
+        "explain": "\"Sidi\" = the cedi, Ghana's money (GH₵); 100 pesewas = 1 cedi.",
+        "explainFr": "« Sidi » = le cédi, la monnaie du Ghana ; 100 pesewas = 1 cédi."
+      },
+      {
+        "id": "tw-k4a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change (money back)\" in Twi?",
+        "questionFr": "Comment dit-on « La monnaie » en twi ?",
+        "correctAnswer": "Nsesa",
+        "options": [
+          "Nsesa",
+          "Tua ka",
+          "Sidi",
+          "Aduonum"
+        ],
+        "explain": "\"Nsesa\" = Change (money back).",
+        "explainFr": "« Nsesa » = La monnaie."
+      },
+      {
+        "id": "tw-k4a7-q20",
+        "type": "multiple-choice",
+        "question": "Maame Esi: \"Woyɛ odwadini!\" What are you now?",
+        "questionFr": "Maame Esi : « Woyɛ odwadini ! » Que es-tu maintenant ?",
+        "correctAnswer": "A trader",
+        "options": [
+          "A trader",
+          "A teacher",
+          "A cook",
+          "A guest"
+        ],
+        "correctAnswerFr": "Un commerçant",
+        "optionsFr": [
+          "Un commerçant",
+          "Un enseignant",
+          "Un cuisinier",
+          "Un invité"
+        ],
+        "explain": "\"Odwadini\" = a trader: your title for this stage!",
+        "explainFr": "« Odwadini » = un commerçant : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Ayekoo! Woyɛ odwadini!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k4b-1",
+    "stageId": "twi-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Mepɛ, mempɛ: I want, I don't want",
+    "titleFr": "Mepɛ, mempɛ : je veux, je ne veux pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4b1-q1",
+        "type": "multiple-choice",
+        "question": "Maame Esi asks a child \"Wopɛ dɛn?\" What does she ask?",
+        "questionFr": "Maame Esi demande à un enfant « Wopɛ dɛn ? » Que demande-t-elle ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "Where do you live?",
+          "How old are you?",
+          "Who are you?"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Où habites-tu ?",
+          "Quel âge as-tu ?",
+          "Qui es-tu ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Wopɛ dɛn?",
+          "reply": "Mepɛ paanoo!"
+        }
+      },
+      {
+        "id": "tw-k4b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mepɛ\" mean?",
+        "questionFr": "Que veut dire « Mepɛ » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "A little",
+          "Some",
+          "A lot, many",
+          "I want"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Un peu",
+          "Un peu, quelques",
+          "Beaucoup",
+          "Je veux"
+        ],
+        "explain": "\"Mepɛ\" = I want.",
+        "explainFr": "« Mepɛ » = Je veux."
+      },
+      {
+        "id": "tw-k4b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mempɛ\" mean?",
+        "questionFr": "Que veut dire « Mempɛ » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "A lot, many",
+          "I don't want",
+          "What do you want?",
+          "A little"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Beaucoup",
+          "Je ne veux pas",
+          "Que veux-tu ?",
+          "Un peu"
+        ],
+        "explain": "\"Me-m-pɛ\": the m makes it NOT.",
+        "explainFr": "« Me-m-pɛ » : le m rend la phrase négative."
+      },
+      {
+        "id": "tw-k4b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Wopɛ dɛn?\" mean?",
+        "questionFr": "Que veut dire « Wopɛ dɛn? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "I don't want",
+          "I want",
+          "Some"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Je ne veux pas",
+          "Je veux",
+          "Un peu, quelques"
+        ],
+        "explain": "\"Wopɛ dɛn?\" = What do you want?",
+        "explainFr": "« Wopɛ dɛn? » = Que veux-tu ?"
+      },
+      {
+        "id": "tw-k4b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Mepɛ asikyire kakra.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Mepɛ asikyire kakra. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Kakra\" = a little.",
+        "explainFr": "« Kakra » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Mepɛ asikyire kakra.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k4b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bi\" mean?",
+        "questionFr": "Que veut dire « Bi » ?",
+        "correctAnswer": "Some",
+        "options": [
+          "I want",
+          "A lot, many",
+          "Some",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Un peu, quelques",
+        "optionsFr": [
+          "Je veux",
+          "Beaucoup",
+          "Un peu, quelques",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Bi\" = Some.",
+        "explainFr": "« Bi » = Un peu, quelques."
+      },
+      {
+        "id": "tw-k4b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kakra\" mean?",
+        "questionFr": "Que veut dire « Kakra » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "A lot, many",
+          "I want",
+          "Some",
+          "A little"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Beaucoup",
+          "Je veux",
+          "Un peu, quelques",
+          "Un peu"
+        ],
+        "explain": "\"Kakra\" = A little.",
+        "explainFr": "« Kakra » = Un peu."
+      },
+      {
+        "id": "tw-k4b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pii\" mean?",
+        "questionFr": "Que veut dire « Pii » ?",
+        "correctAnswer": "A lot, many",
+        "options": [
+          "I don't want",
+          "I want",
+          "A lot, many",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Beaucoup",
+        "optionsFr": [
+          "Je ne veux pas",
+          "Je veux",
+          "Beaucoup",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Pii\" = A lot, many.",
+        "explainFr": "« Pii » = Beaucoup."
+      },
+      {
+        "id": "tw-k4b1-q9",
+        "type": "multiple-choice",
+        "question": "You are offered pepper soup, but you do not want it. What do you say?",
+        "questionFr": "On te propose une soupe pimentée, mais tu n'en veux pas. Que dis-tu ?",
+        "correctAnswer": "Daabi, mempɛ",
+        "options": [
+          "Daabi, mempɛ",
+          "Aane, mepɛ",
+          "Ma me bi",
+          "Medaase pii"
+        ],
+        "explain": "\"Mempɛ\" = I don't want; add \"medaase\" to be kind.",
+        "explainFr": "« Mempɛ » = je ne veux pas ; ajoute « medaase » pour être gentil."
+      },
+      {
+        "id": "tw-k4b1-q10",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Twi",
+        "questionFr": "Écris « Que veux-tu ? » en twi",
+        "correctAnswer": "Wopɛ dɛn",
+        "explain": "\"Wopɛ dɛn?\" = What do you want?",
+        "explainFr": "« Wopɛ dɛn? » = Que veux-tu ?"
+      },
+      {
+        "id": "tw-k4b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little\" in Twi?",
+        "questionFr": "Comment dit-on « Un peu » en twi ?",
+        "correctAnswer": "Kakra",
+        "options": [
+          "Mepɛ",
+          "Kakra",
+          "Bi",
+          "Pii"
+        ],
+        "explain": "\"Kakra\" = A little.",
+        "explainFr": "« Kakra » = Un peu."
+      },
+      {
+        "id": "tw-k4b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Some\" in Twi?",
+        "questionFr": "Comment dit-on « Un peu, quelques » en twi ?",
+        "correctAnswer": "Bi",
+        "options": [
+          "Mempɛ",
+          "Kakra",
+          "Wopɛ dɛn?",
+          "Bi"
+        ],
+        "explain": "\"Bi\" = Some.",
+        "explainFr": "« Bi » = Un peu, quelques."
+      },
+      {
+        "id": "tw-k4b1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Mepɛ nkesua pii!\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Mepɛ nkesua pii! »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Pii\" = a lot.",
+        "explainFr": "« Pii » = beaucoup.",
+        "act": {
+          "scene": "shop",
+          "line": "Mepɛ nkesua pii!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k4b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Twi?",
+        "questionFr": "Comment dit-on « Je veux » en twi ?",
+        "correctAnswer": "Mepɛ",
+        "options": [
+          "Mempɛ",
+          "Pii",
+          "Mepɛ",
+          "Bi"
+        ],
+        "explain": "\"Mepɛ\" = I want.",
+        "explainFr": "« Mepɛ » = Je veux."
+      },
+      {
+        "id": "tw-k4b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"A lot, many\" in Twi?",
+        "questionFr": "Comment dit-on « Beaucoup » en twi ?",
+        "correctAnswer": "Pii",
+        "options": [
+          "Mepɛ",
+          "Kakra",
+          "Pii",
+          "Mempɛ"
+        ],
+        "explain": "\"Pii\" = A lot, many.",
+        "explainFr": "« Pii » = Beaucoup."
+      },
+      {
+        "id": "tw-k4b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Twi?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en twi ?",
+        "correctAnswer": "Mempɛ",
+        "options": [
+          "Mempɛ",
+          "Mepɛ",
+          "Pii",
+          "Kakra"
+        ],
+        "explain": "\"Me-m-pɛ\": the m makes it NOT.",
+        "explainFr": "« Me-m-pɛ » : le m rend la phrase négative."
+      },
+      {
+        "id": "tw-k4b1-q17",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "Mepɛ ɛmo"
+      },
+      {
+        "id": "tw-k4b1-q18",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Twi",
+        "questionFr": "Écris « Je ne veux pas » en twi",
+        "correctAnswer": "Mempɛ",
+        "explain": "\"Me-m-pɛ\": the m makes it NOT.",
+        "explainFr": "« Me-m-pɛ » : le m rend la phrase négative."
+      },
+      {
+        "id": "tw-k4b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Twi?",
+        "questionFr": "Comment dit-on « Que veux-tu ? » en twi ?",
+        "correctAnswer": "Wopɛ dɛn?",
+        "options": [
+          "Wopɛ dɛn?",
+          "Kakra",
+          "Mepɛ",
+          "Bi"
+        ],
+        "explain": "\"Wopɛ dɛn?\" = What do you want?",
+        "explainFr": "« Wopɛ dɛn? » = Que veux-tu ?"
+      },
+      {
+        "id": "tw-k4b1-q20",
+        "type": "type-answer",
+        "question": "Type \"I want\" in Twi",
+        "questionFr": "Écris « Je veux » en twi",
+        "correctAnswer": "Mepɛ",
+        "explain": "\"Mepɛ\" = I want.",
+        "explainFr": "« Mepɛ » = Je veux."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4b-2",
+    "stageId": "twi-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Mewɔ sika: having, buying, selling",
+    "titleFr": "Mewɔ sika : avoir, acheter, vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4b2-q1",
+        "type": "multiple-choice",
+        "question": "Kwabena wants bread but says \"Menni sika.\" What is his problem?",
+        "questionFr": "Kwabena veut du pain mais dit « Menni sika. » Quel est son problème ?",
+        "correctAnswer": "He has no money",
+        "options": [
+          "He has no money",
+          "He is not hungry",
+          "He is lost",
+          "He is tired"
+        ],
+        "correctAnswerFr": "Il n'a pas d'argent",
+        "optionsFr": [
+          "Il n'a pas d'argent",
+          "Il n'a pas faim",
+          "Il est perdu",
+          "Il est fatigué"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Menni sika..."
+        }
+      },
+      {
+        "id": "tw-k4b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mewɔ sika\" mean?",
+        "questionFr": "Que veut dire « Mewɔ sika » ?",
+        "correctAnswer": "I have money",
+        "options": [
+          "I buy",
+          "I have money",
+          "I don't have money",
+          "He, she sells"
+        ],
+        "correctAnswerFr": "J'ai de l'argent",
+        "optionsFr": [
+          "J'achète",
+          "J'ai de l'argent",
+          "Je n'ai pas d'argent",
+          "Il, elle vend"
+        ],
+        "explain": "\"Mewɔ sika\" = I have money.",
+        "explainFr": "« Mewɔ sika » = J'ai de l'argent."
+      },
+      {
+        "id": "tw-k4b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Menni sika\" mean?",
+        "questionFr": "Que veut dire « Menni sika » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "I don't have money",
+          "I have money",
+          "Sell",
+          "He, she sells"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "J'ai de l'argent",
+          "Vendre",
+          "Il, elle vend"
+        ],
+        "explain": "\"Menni sika\" = I don't have money.",
+        "explainFr": "« Menni sika » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "tw-k4b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tɔ\" mean?",
+        "questionFr": "Que veut dire « Tɔ » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "I buy",
+          "Buy",
+          "I don't have money",
+          "He, she sells"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "J'achète",
+          "Acheter",
+          "Je n'ai pas d'argent",
+          "Il, elle vend"
+        ],
+        "explain": "\"Tɔ\" = Buy.",
+        "explainFr": "« Tɔ » = Acheter."
+      },
+      {
+        "id": "tw-k4b2-q5",
+        "type": "multiple-choice",
+        "question": "Which word means \"sell\"?",
+        "questionFr": "Quel mot veut dire « vendre » ?",
+        "correctAnswer": "Tɔn",
+        "options": [
+          "Tɔn",
+          "Tɔ",
+          "Tua",
+          "To"
+        ]
+      },
+      {
+        "id": "tw-k4b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Tɔn\" mean?",
+        "questionFr": "Que veut dire « Tɔn » ?",
+        "correctAnswer": "Sell",
+        "options": [
+          "I have money",
+          "Sell",
+          "I buy",
+          "He, she sells"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "J'ai de l'argent",
+          "Vendre",
+          "J'achète",
+          "Il, elle vend"
+        ],
+        "explain": "\"Tɔ\" = buy, \"tɔn\" = sell: one letter apart!",
+        "explainFr": "« Tɔ » = acheter, « tɔn » = vendre : une lettre d'écart !"
+      },
+      {
+        "id": "tw-k4b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Metɔ\" mean?",
+        "questionFr": "Que veut dire « Metɔ » ?",
+        "correctAnswer": "I buy",
+        "options": [
+          "I don't have money",
+          "Sell",
+          "He, she sells",
+          "I buy"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Vendre",
+          "Il, elle vend",
+          "J'achète"
+        ],
+        "explain": "\"Metɔ\" = I buy.",
+        "explainFr": "« Metɔ » = J'achète."
+      },
+      {
+        "id": "tw-k4b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔtɔn\" mean?",
+        "questionFr": "Que veut dire « Ɔtɔn » ?",
+        "correctAnswer": "He, she sells",
+        "options": [
+          "Sell",
+          "I don't have money",
+          "He, she sells",
+          "I have money"
+        ],
+        "correctAnswerFr": "Il, elle vend",
+        "optionsFr": [
+          "Vendre",
+          "Je n'ai pas d'argent",
+          "Il, elle vend",
+          "J'ai de l'argent"
+        ],
+        "explain": "\"Ɔtɔn\" = He, she sells.",
+        "explainFr": "« Ɔtɔn » = Il, elle vend."
+      },
+      {
+        "id": "tw-k4b2-q9",
+        "type": "multiple-choice",
+        "question": "\"Maame Esi tɔn paanoo.\" What does she do?",
+        "questionFr": "« Maame Esi tɔn paanoo. » Que fait-elle ?",
+        "correctAnswer": "She sells bread",
+        "options": [
+          "She sells bread",
+          "She buys bread",
+          "She eats bread",
+          "She bakes bread"
+        ],
+        "correctAnswerFr": "Elle vend du pain",
+        "optionsFr": [
+          "Elle vend du pain",
+          "Elle achète du pain",
+          "Elle mange du pain",
+          "Elle fait du pain"
+        ]
+      },
+      {
+        "id": "tw-k4b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en twi ?",
+        "correctAnswer": "Mewɔ sika",
+        "options": [
+          "Menni sika",
+          "Tɔ",
+          "Ɔtɔn",
+          "Mewɔ sika"
+        ],
+        "explain": "\"Mewɔ sika\" = I have money.",
+        "explainFr": "« Mewɔ sika » = J'ai de l'argent."
+      },
+      {
+        "id": "tw-k4b2-q11",
+        "type": "type-answer",
+        "question": "Type \"I have money\" in Twi",
+        "questionFr": "Écris « J'ai de l'argent » en twi",
+        "correctAnswer": "Mewɔ sika",
+        "explain": "\"Mewɔ sika\" = I have money.",
+        "explainFr": "« Mewɔ sika » = J'ai de l'argent."
+      },
+      {
+        "id": "tw-k4b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I buy\" in Twi?",
+        "questionFr": "Comment dit-on « J'achète » en twi ?",
+        "correctAnswer": "Metɔ",
+        "options": [
+          "Metɔ",
+          "Tɔ",
+          "Tɔn",
+          "Menni sika"
+        ],
+        "explain": "\"Metɔ\" = I buy.",
+        "explainFr": "« Metɔ » = J'achète."
+      },
+      {
+        "id": "tw-k4b2-q13",
+        "type": "multiple-choice",
+        "question": "Ama brought things for the shop and says: \"Wowɔ sika? Tua sidi aduonu.\" Pay with GH₵10 notes.",
+        "questionFr": "Ama a livré la boutique et dit : « Wowɔ sika? Tua sidi aduonu. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Wowɔ sika?\" = do you have money?",
+        "explainFr": "« Wowɔ sika ? » = as-tu de l'argent ?",
+        "act": {
+          "scene": "shop",
+          "line": "Wowɔ sika? Tua sidi aduonu.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k4b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have money\" in Twi?",
+        "questionFr": "Comment dit-on « Je n'ai pas d'argent » en twi ?",
+        "correctAnswer": "Menni sika",
+        "options": [
+          "Tɔ",
+          "Menni sika",
+          "Tɔn",
+          "Ɔtɔn"
+        ],
+        "explain": "\"Menni sika\" = I don't have money.",
+        "explainFr": "« Menni sika » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "tw-k4b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sell\" in Twi?",
+        "questionFr": "Comment dit-on « Vendre » en twi ?",
+        "correctAnswer": "Tɔn",
+        "options": [
+          "Tɔ",
+          "Mewɔ sika",
+          "Menni sika",
+          "Tɔn"
+        ],
+        "explain": "\"Tɔ\" = buy, \"tɔn\" = sell: one letter apart!",
+        "explainFr": "« Tɔ » = acheter, « tɔn » = vendre : une lettre d'écart !"
+      },
+      {
+        "id": "tw-k4b2-q16",
+        "type": "type-answer",
+        "question": "Type \"I don't have money\" in Twi",
+        "questionFr": "Écris « Je n'ai pas d'argent » en twi",
+        "correctAnswer": "Menni sika",
+        "explain": "\"Menni sika\" = I don't have money.",
+        "explainFr": "« Menni sika » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "tw-k4b2-q17",
+        "type": "type-answer",
+        "question": "Say you have money.",
+        "questionFr": "Dis que tu as de l'argent.",
+        "correctAnswer": "Mewɔ sika"
+      },
+      {
+        "id": "tw-k4b2-q18",
+        "type": "type-answer",
+        "question": "Type \"Buy\" in Twi",
+        "questionFr": "Écris « Acheter » en twi",
+        "correctAnswer": "Tɔ",
+        "explain": "\"Tɔ\" = Buy.",
+        "explainFr": "« Tɔ » = Acheter."
+      },
+      {
+        "id": "tw-k4b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Twi?",
+        "questionFr": "Comment dit-on « Acheter » en twi ?",
+        "correctAnswer": "Tɔ",
+        "options": [
+          "Tɔ",
+          "Tɔn",
+          "Menni sika",
+          "Mewɔ sika"
+        ],
+        "explain": "\"Tɔ\" = Buy.",
+        "explainFr": "« Tɔ » = Acheter."
+      },
+      {
+        "id": "tw-k4b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"He, she sells\" in Twi?",
+        "questionFr": "Comment dit-on « Il, elle vend » en twi ?",
+        "correctAnswer": "Ɔtɔn",
+        "options": [
+          "Mewɔ sika",
+          "Tɔn",
+          "Ɔtɔn",
+          "Metɔ"
+        ],
+        "explain": "\"Ɔtɔn\" = He, she sells.",
+        "explainFr": "« Ɔtɔn » = Il, elle vend."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4b-3",
+    "stageId": "twi-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ɛwɔ hɔ, asa: there is, sold out",
+    "titleFr": "Ɛwɔ hɔ, asa : il y en a, épuisé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4b3-q1",
+        "type": "multiple-choice",
+        "question": "Nana asks \"Nkesua wɔ hɔ?\" There are eggs. What do you answer?",
+        "questionFr": "Nana demande « Nkesua wɔ hɔ ? » Il y a des œufs. Que réponds-tu ?",
+        "correctAnswer": "Aane, ɛwɔ hɔ",
+        "options": [
+          "Aane, ɛwɔ hɔ",
+          "Daabi, enni hɔ",
+          "Asa",
+          "Mempɛ"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Nkesua wɔ hɔ?"
+        }
+      },
+      {
+        "id": "tw-k4b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛwɔ hɔ\" mean?",
+        "questionFr": "Que veut dire « Ɛwɔ hɔ » ?",
+        "correctAnswer": "There is some",
+        "options": [
+          "Come tomorrow",
+          "There",
+          "There is some",
+          "It is finished"
+        ],
+        "correctAnswerFr": "Il y en a",
+        "optionsFr": [
+          "Reviens demain",
+          "Là",
+          "Il y en a",
+          "C'est fini"
+        ],
+        "explain": "\"Ɛwɔ hɔ\" = There is some.",
+        "explainFr": "« Ɛwɔ hɔ » = Il y en a."
+      },
+      {
+        "id": "tw-k4b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Enni hɔ\" mean?",
+        "questionFr": "Que veut dire « Enni hɔ » ?",
+        "correctAnswer": "There is none",
+        "options": [
+          "Tomorrow",
+          "Come tomorrow",
+          "There is none",
+          "There"
+        ],
+        "correctAnswerFr": "Il n'y en a pas",
+        "optionsFr": [
+          "Demain",
+          "Reviens demain",
+          "Il n'y en a pas",
+          "Là"
+        ],
+        "explain": "\"Enni hɔ\" = There is none.",
+        "explainFr": "« Enni hɔ » = Il n'y en a pas."
+      },
+      {
+        "id": "tw-k4b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Asa\" mean?",
+        "questionFr": "Que veut dire « Asa » ?",
+        "correctAnswer": "It is finished",
+        "options": [
+          "Tomorrow",
+          "There",
+          "It is finished",
+          "There is some"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "Demain",
+          "Là",
+          "C'est fini",
+          "Il y en a"
+        ],
+        "explain": "\"Asa\" = It is finished.",
+        "explainFr": "« Asa » = C'est fini."
+      },
+      {
+        "id": "tw-k4b3-q5",
+        "type": "multiple-choice",
+        "question": "All the bread is sold. What does Maame Esi say?",
+        "questionFr": "Tout le pain est vendu. Que dit Maame Esi ?",
+        "correctAnswer": "Paanoo no asa",
+        "options": [
+          "Paanoo no asa",
+          "Paanoo no wɔ hɔ",
+          "Mepɛ paanoo",
+          "Metɔ paanoo"
+        ],
+        "explain": "\"Asa\" = it is finished, sold out.",
+        "explainFr": "« Asa » = c'est fini, épuisé."
+      },
+      {
+        "id": "tw-k4b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Hɔ\" mean?",
+        "questionFr": "Que veut dire « Hɔ » ?",
+        "correctAnswer": "There",
+        "options": [
+          "There",
+          "There is none",
+          "There is some",
+          "It is finished"
+        ],
+        "correctAnswerFr": "Là",
+        "optionsFr": [
+          "Là",
+          "Il n'y en a pas",
+          "Il y en a",
+          "C'est fini"
+        ],
+        "explain": "\"Hɔ\" = There.",
+        "explainFr": "« Hɔ » = Là."
+      },
+      {
+        "id": "tw-k4b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔkyena\" mean?",
+        "questionFr": "Que veut dire « Ɔkyena » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Tomorrow",
+          "There",
+          "Come tomorrow",
+          "It is finished"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Demain",
+          "Là",
+          "Reviens demain",
+          "C'est fini"
+        ],
+        "explain": "\"Ɔkyena\" = Tomorrow.",
+        "explainFr": "« Ɔkyena » = Demain."
+      },
+      {
+        "id": "tw-k4b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bra ɔkyena\" mean?",
+        "questionFr": "Que veut dire « Bra ɔkyena » ?",
+        "correctAnswer": "Come tomorrow",
+        "options": [
+          "It is finished",
+          "Come tomorrow",
+          "There is none",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Reviens demain",
+        "optionsFr": [
+          "C'est fini",
+          "Reviens demain",
+          "Il n'y en a pas",
+          "Demain"
+        ],
+        "explain": "\"Bra ɔkyena\" = Come tomorrow.",
+        "explainFr": "« Bra ɔkyena » = Reviens demain."
+      },
+      {
+        "id": "tw-k4b3-q9",
+        "type": "multiple-choice",
+        "question": "\"Ɛmo enni hɔ. Bra ɔkyena.\" What should the customer do?",
+        "questionFr": "« Ɛmo enni hɔ. Bra ɔkyena. » Que doit faire le client ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Pay now",
+          "Take the rice",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Revenir demain",
+        "optionsFr": [
+          "Revenir demain",
+          "Payer maintenant",
+          "Prendre le riz",
+          "S'asseoir"
+        ]
+      },
+      {
+        "id": "tw-k4b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come tomorrow\" in Twi?",
+        "questionFr": "Comment dit-on « Reviens demain » en twi ?",
+        "correctAnswer": "Bra ɔkyena",
+        "options": [
+          "Bra ɔkyena",
+          "Asa",
+          "Ɛwɔ hɔ",
+          "Enni hɔ"
+        ],
+        "explain": "\"Bra ɔkyena\" = Come tomorrow.",
+        "explainFr": "« Bra ɔkyena » = Reviens demain."
+      },
+      {
+        "id": "tw-k4b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is none\" in Twi?",
+        "questionFr": "Comment dit-on « Il n'y en a pas » en twi ?",
+        "correctAnswer": "Enni hɔ",
+        "options": [
+          "Bra ɔkyena",
+          "Enni hɔ",
+          "Hɔ",
+          "Ɛwɔ hɔ"
+        ],
+        "explain": "\"Enni hɔ\" = There is none.",
+        "explainFr": "« Enni hɔ » = Il n'y en a pas."
+      },
+      {
+        "id": "tw-k4b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"There\" in Twi?",
+        "questionFr": "Comment dit-on « Là » en twi ?",
+        "correctAnswer": "Hɔ",
+        "options": [
+          "Ɔkyena",
+          "Asa",
+          "Bra ɔkyena",
+          "Hɔ"
+        ],
+        "explain": "\"Hɔ\" = There.",
+        "explainFr": "« Hɔ » = Là."
+      },
+      {
+        "id": "tw-k4b3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Samina wɔ hɔ? Ma me baako.\"",
+        "questionFr": "Fais ce que demande Ama : « Samina wɔ hɔ? Ma me baako. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "There is soap: give her one.",
+        "explainFr": "Il y a du savon : donne-lui en un.",
+        "act": {
+          "scene": "shop",
+          "line": "Samina wɔ hɔ? Ma me baako.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4b3-q14",
+        "type": "type-answer",
+        "question": "Type \"It is finished\" in Twi",
+        "questionFr": "Écris « C'est fini » en twi",
+        "correctAnswer": "Asa",
+        "explain": "\"Asa\" = It is finished.",
+        "explainFr": "« Asa » = C'est fini."
+      },
+      {
+        "id": "tw-k4b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is some\" in Twi?",
+        "questionFr": "Comment dit-on « Il y en a » en twi ?",
+        "correctAnswer": "Ɛwɔ hɔ",
+        "options": [
+          "Bra ɔkyena",
+          "Enni hɔ",
+          "Asa",
+          "Ɛwɔ hɔ"
+        ],
+        "explain": "\"Ɛwɔ hɔ\" = There is some.",
+        "explainFr": "« Ɛwɔ hɔ » = Il y en a."
+      },
+      {
+        "id": "tw-k4b3-q16",
+        "type": "type-answer",
+        "question": "Type \"There is some\" in Twi",
+        "questionFr": "Écris « Il y en a » en twi",
+        "correctAnswer": "Ɛwɔ hɔ",
+        "explain": "\"Ɛwɔ hɔ\" = There is some.",
+        "explainFr": "« Ɛwɔ hɔ » = Il y en a."
+      },
+      {
+        "id": "tw-k4b3-q17",
+        "type": "type-answer",
+        "question": "Say \"it is finished\".",
+        "questionFr": "Dis « c'est fini ».",
+        "correctAnswer": "Asa"
+      },
+      {
+        "id": "tw-k4b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Twi?",
+        "questionFr": "Comment dit-on « Demain » en twi ?",
+        "correctAnswer": "Ɔkyena",
+        "options": [
+          "Ɛwɔ hɔ",
+          "Hɔ",
+          "Ɔkyena",
+          "Asa"
+        ],
+        "explain": "\"Ɔkyena\" = Tomorrow.",
+        "explainFr": "« Ɔkyena » = Demain."
+      },
+      {
+        "id": "tw-k4b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is finished\" in Twi?",
+        "questionFr": "Comment dit-on « C'est fini » en twi ?",
+        "correctAnswer": "Asa",
+        "options": [
+          "Asa",
+          "Ɔkyena",
+          "Bra ɔkyena",
+          "Hɔ"
+        ],
+        "explain": "\"Asa\" = It is finished.",
+        "explainFr": "« Asa » = C'est fini."
+      },
+      {
+        "id": "tw-k4b3-q20",
+        "type": "type-answer",
+        "question": "Type \"There is none\" in Twi",
+        "questionFr": "Écris « Il n'y en a pas » en twi",
+        "correctAnswer": "Enni hɔ",
+        "explain": "\"Enni hɔ\" = There is none.",
+        "explainFr": "« Enni hɔ » = Il n'y en a pas."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4b-4",
+    "stageId": "twi-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Me deɛ, wo deɛ: mine and yours",
+    "titleFr": "Me deɛ, wo deɛ : à moi et à toi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4b4-q1",
+        "type": "multiple-choice",
+        "question": "A bag is left in the kiosk. Maame Esi asks \"Hena deɛ ni?\" What does she ask?",
+        "questionFr": "Un sac est oublié au kiosque. Maame Esi demande « Hena deɛ ni ? » Que demande-t-elle ?",
+        "correctAnswer": "Whose is this?",
+        "options": [
+          "Whose is this?",
+          "What is this?",
+          "How much is this?",
+          "Where is this?"
+        ],
+        "correctAnswerFr": "À qui est-ce ?",
+        "optionsFr": [
+          "À qui est-ce ?",
+          "Qu'est-ce que c'est ?",
+          "Combien ça coûte ?",
+          "Où est-ce ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Hena deɛ ni?",
+          "reply": "Ɛyɛ me deɛ!"
+        }
+      },
+      {
+        "id": "tw-k4b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Me deɛ\" mean?",
+        "questionFr": "Que veut dire « Me deɛ » ?",
+        "correctAnswer": "Mine",
+        "options": [
+          "That",
+          "This",
+          "Whose?",
+          "Mine"
+        ],
+        "correctAnswerFr": "À moi",
+        "optionsFr": [
+          "Cela",
+          "Ceci",
+          "À qui ?",
+          "À moi"
+        ],
+        "explain": "\"Me deɛ\" = Mine.",
+        "explainFr": "« Me deɛ » = À moi."
+      },
+      {
+        "id": "tw-k4b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Wo deɛ\" mean?",
+        "questionFr": "Que veut dire « Wo deɛ » ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Mine",
+          "Whose?",
+          "Yours",
+          "That"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À moi",
+          "À qui ?",
+          "À toi",
+          "Cela"
+        ],
+        "explain": "\"Wo deɛ\" = Yours.",
+        "explainFr": "« Wo deɛ » = À toi."
+      },
+      {
+        "id": "tw-k4b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Hena deɛ?\" mean?",
+        "questionFr": "Que veut dire « Hena deɛ? » ?",
+        "correctAnswer": "Whose?",
+        "options": [
+          "Mine",
+          "Yours",
+          "Whose?",
+          "It is mine"
+        ],
+        "correctAnswerFr": "À qui ?",
+        "optionsFr": [
+          "À moi",
+          "À toi",
+          "À qui ?",
+          "C'est à moi"
+        ],
+        "explain": "\"Hena deɛ?\" = Whose?",
+        "explainFr": "« Hena deɛ? » = À qui ?"
+      },
+      {
+        "id": "tw-k4b4-q5",
+        "type": "multiple-choice",
+        "question": "The bag is yours. What do you say?",
+        "questionFr": "Le sac est à toi. Que dis-tu ?",
+        "correctAnswer": "Ɛyɛ me deɛ",
+        "options": [
+          "Ɛyɛ me deɛ",
+          "Ɛyɛ wo deɛ",
+          "Asa",
+          "Mempɛ"
+        ]
+      },
+      {
+        "id": "tw-k4b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ me deɛ\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ me deɛ » ?",
+        "correctAnswer": "It is mine",
+        "options": [
+          "It is mine",
+          "Mine",
+          "This",
+          "Whose?"
+        ],
+        "correctAnswerFr": "C'est à moi",
+        "optionsFr": [
+          "C'est à moi",
+          "À moi",
+          "Ceci",
+          "À qui ?"
+        ],
+        "explain": "\"Ɛyɛ me deɛ\" = It is mine.",
+        "explainFr": "« Ɛyɛ me deɛ » = C'est à moi."
+      },
+      {
+        "id": "tw-k4b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Saa\" mean?",
+        "questionFr": "Que veut dire « Saa » ?",
+        "correctAnswer": "That",
+        "options": [
+          "That",
+          "This",
+          "Yours",
+          "Whose?"
+        ],
+        "correctAnswerFr": "Cela",
+        "optionsFr": [
+          "Cela",
+          "Ceci",
+          "À toi",
+          "À qui ?"
+        ],
+        "explain": "\"Saa\" = That.",
+        "explainFr": "« Saa » = Cela."
+      },
+      {
+        "id": "tw-k4b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yi\" mean?",
+        "questionFr": "Que veut dire « Yi » ?",
+        "correctAnswer": "This",
+        "options": [
+          "This",
+          "It is mine",
+          "That",
+          "Yours"
+        ],
+        "correctAnswerFr": "Ceci",
+        "optionsFr": [
+          "Ceci",
+          "C'est à moi",
+          "Cela",
+          "À toi"
+        ],
+        "explain": "\"Yi\" = This.",
+        "explainFr": "« Yi » = Ceci."
+      },
+      {
+        "id": "tw-k4b4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Kuruwa yi yɛ me deɛ. Ma me.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Kuruwa yi yɛ me deɛ. Ma me. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kuruwa yi\" = this cup (the red one in his hand).",
+        "explainFr": "« Kuruwa yi » = cette tasse (la rouge).",
+        "act": {
+          "scene": "shop",
+          "line": "Kuruwa yi yɛ me deɛ. Ma me.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k4b4-q10",
+        "type": "type-answer",
+        "question": "Type \"Whose?\" in Twi",
+        "questionFr": "Écris « À qui ? » en twi",
+        "correctAnswer": "Hena deɛ",
+        "explain": "\"Hena deɛ?\" = Whose?",
+        "explainFr": "« Hena deɛ? » = À qui ?"
+      },
+      {
+        "id": "tw-k4b4-q11",
+        "type": "type-answer",
+        "question": "Type \"Yours\" in Twi",
+        "questionFr": "Écris « À toi » en twi",
+        "correctAnswer": "Wo deɛ",
+        "explain": "\"Wo deɛ\" = Yours.",
+        "explainFr": "« Wo deɛ » = À toi."
+      },
+      {
+        "id": "tw-k4b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yours\" in Twi?",
+        "questionFr": "Comment dit-on « À toi » en twi ?",
+        "correctAnswer": "Wo deɛ",
+        "options": [
+          "Me deɛ",
+          "Ɛyɛ me deɛ",
+          "Yi",
+          "Wo deɛ"
+        ],
+        "explain": "\"Wo deɛ\" = Yours.",
+        "explainFr": "« Wo deɛ » = À toi."
+      },
+      {
+        "id": "tw-k4b4-q13",
+        "type": "multiple-choice",
+        "question": "\"Paanoo yi yɛ wo deɛ.\" Whose bread?",
+        "questionFr": "« Paanoo yi yɛ wo deɛ. » À qui est le pain ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "Mine",
+          "Nobody's",
+          "Nana's"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "À moi",
+          "À personne",
+          "À Nana"
+        ]
+      },
+      {
+        "id": "tw-k4b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mine\" in Twi?",
+        "questionFr": "Comment dit-on « À moi » en twi ?",
+        "correctAnswer": "Me deɛ",
+        "options": [
+          "Wo deɛ",
+          "Me deɛ",
+          "Ɛyɛ me deɛ",
+          "Hena deɛ?"
+        ],
+        "explain": "\"Me deɛ\" = Mine.",
+        "explainFr": "« Me deɛ » = À moi."
+      },
+      {
+        "id": "tw-k4b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose?\" in Twi?",
+        "questionFr": "Comment dit-on « À qui ? » en twi ?",
+        "correctAnswer": "Hena deɛ?",
+        "options": [
+          "Me deɛ",
+          "Hena deɛ?",
+          "Ɛyɛ me deɛ",
+          "Wo deɛ"
+        ],
+        "explain": "\"Hena deɛ?\" = Whose?",
+        "explainFr": "« Hena deɛ? » = À qui ?"
+      },
+      {
+        "id": "tw-k4b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is mine\" in Twi?",
+        "questionFr": "Comment dit-on « C'est à moi » en twi ?",
+        "correctAnswer": "Ɛyɛ me deɛ",
+        "options": [
+          "Yi",
+          "Ɛyɛ me deɛ",
+          "Saa",
+          "Hena deɛ?"
+        ],
+        "explain": "\"Ɛyɛ me deɛ\" = It is mine.",
+        "explainFr": "« Ɛyɛ me deɛ » = C'est à moi."
+      },
+      {
+        "id": "tw-k4b4-q17",
+        "type": "type-answer",
+        "question": "Say \"it is mine\".",
+        "questionFr": "Dis « c'est à moi ».",
+        "correctAnswer": "Ɛyɛ me deɛ"
+      },
+      {
+        "id": "tw-k4b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"This\" in Twi?",
+        "questionFr": "Comment dit-on « Ceci » en twi ?",
+        "correctAnswer": "Yi",
+        "options": [
+          "Wo deɛ",
+          "Hena deɛ?",
+          "Saa",
+          "Yi"
+        ],
+        "explain": "\"Yi\" = This.",
+        "explainFr": "« Yi » = Ceci."
+      },
+      {
+        "id": "tw-k4b4-q19",
+        "type": "type-answer",
+        "question": "Type \"Mine\" in Twi",
+        "questionFr": "Écris « À moi » en twi",
+        "correctAnswer": "Me deɛ",
+        "explain": "\"Me deɛ\" = Mine.",
+        "explainFr": "« Me deɛ » = À moi."
+      },
+      {
+        "id": "tw-k4b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"That\" in Twi?",
+        "questionFr": "Comment dit-on « Cela » en twi ?",
+        "correctAnswer": "Saa",
+        "options": [
+          "Hena deɛ?",
+          "Me deɛ",
+          "Saa",
+          "Ɛyɛ me deɛ"
+        ],
+        "explain": "\"Saa\" = That.",
+        "explainFr": "« Saa » = Cela."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4b-5",
+    "stageId": "twi-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the wants chest",
+    "titleFr": "Révision : le coffre des envies",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4b5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en twi ?",
+        "correctAnswer": "Mewɔ sika",
+        "options": [
+          "Menni sika",
+          "Tɔ",
+          "Ɔtɔn",
+          "Mewɔ sika"
+        ],
+        "explain": "\"Mewɔ sika\" = I have money.",
+        "explainFr": "« Mewɔ sika » = J'ai de l'argent."
+      },
+      {
+        "id": "tw-k4b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Asa\" mean?",
+        "questionFr": "Que veut dire « Asa » ?",
+        "correctAnswer": "It is finished",
+        "options": [
+          "Tomorrow",
+          "There",
+          "It is finished",
+          "There is some"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "Demain",
+          "Là",
+          "C'est fini",
+          "Il y en a"
+        ],
+        "explain": "\"Asa\" = It is finished.",
+        "explainFr": "« Asa » = C'est fini."
+      },
+      {
+        "id": "tw-k4b5-q3",
+        "type": "type-answer",
+        "question": "Type \"It is finished\" in Twi",
+        "questionFr": "Écris « C'est fini » en twi",
+        "correctAnswer": "Asa",
+        "explain": "\"Asa\" = It is finished.",
+        "explainFr": "« Asa » = C'est fini."
+      },
+      {
+        "id": "tw-k4b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Saa\" mean?",
+        "questionFr": "Que veut dire « Saa » ?",
+        "correctAnswer": "That",
+        "options": [
+          "That",
+          "This",
+          "Yours",
+          "Whose?"
+        ],
+        "correctAnswerFr": "Cela",
+        "optionsFr": [
+          "Cela",
+          "Ceci",
+          "À toi",
+          "À qui ?"
+        ],
+        "explain": "\"Saa\" = That.",
+        "explainFr": "« Saa » = Cela."
+      },
+      {
+        "id": "tw-k4b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mepɛ\" mean?",
+        "questionFr": "Que veut dire « Mepɛ » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "A little",
+          "Some",
+          "A lot, many",
+          "I want"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Un peu",
+          "Un peu, quelques",
+          "Beaucoup",
+          "Je veux"
+        ],
+        "explain": "\"Mepɛ\" = I want.",
+        "explainFr": "« Mepɛ » = Je veux."
+      },
+      {
+        "id": "tw-k4b5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Twi?",
+        "questionFr": "Comment dit-on « Que veux-tu ? » en twi ?",
+        "correctAnswer": "Wopɛ dɛn?",
+        "options": [
+          "Wopɛ dɛn?",
+          "Kakra",
+          "Mepɛ",
+          "Bi"
+        ],
+        "explain": "\"Wopɛ dɛn?\" = What do you want?",
+        "explainFr": "« Wopɛ dɛn? » = Que veux-tu ?"
+      },
+      {
+        "id": "tw-k4b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Hɔ\" mean?",
+        "questionFr": "Que veut dire « Hɔ » ?",
+        "correctAnswer": "There",
+        "options": [
+          "There",
+          "There is none",
+          "There is some",
+          "It is finished"
+        ],
+        "correctAnswerFr": "Là",
+        "optionsFr": [
+          "Là",
+          "Il n'y en a pas",
+          "Il y en a",
+          "C'est fini"
+        ],
+        "explain": "\"Hɔ\" = There.",
+        "explainFr": "« Hɔ » = Là."
+      },
+      {
+        "id": "tw-k4b5-q8",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "Mepɛ ɛmo"
+      },
+      {
+        "id": "tw-k4b5-q9",
+        "type": "type-answer",
+        "question": "Say you have money.",
+        "questionFr": "Dis que tu as de l'argent.",
+        "correctAnswer": "Mewɔ sika"
+      },
+      {
+        "id": "tw-k4b5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have money\" in Twi?",
+        "questionFr": "Comment dit-on « Je n'ai pas d'argent » en twi ?",
+        "correctAnswer": "Menni sika",
+        "options": [
+          "Tɔ",
+          "Menni sika",
+          "Tɔn",
+          "Ɔtɔn"
+        ],
+        "explain": "\"Menni sika\" = I don't have money.",
+        "explainFr": "« Menni sika » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "tw-k4b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Wo deɛ\" mean?",
+        "questionFr": "Que veut dire « Wo deɛ » ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Mine",
+          "Whose?",
+          "Yours",
+          "That"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À moi",
+          "À qui ?",
+          "À toi",
+          "Cela"
+        ],
+        "explain": "\"Wo deɛ\" = Yours.",
+        "explainFr": "« Wo deɛ » = À toi."
+      },
+      {
+        "id": "tw-k4b5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Mepɛ nkesua pii!\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Mepɛ nkesua pii! »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Pii\" = a lot.",
+        "explainFr": "« Pii » = beaucoup.",
+        "act": {
+          "scene": "shop",
+          "line": "Mepɛ nkesua pii!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k4b5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Kuruwa yi yɛ me deɛ. Ma me.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Kuruwa yi yɛ me deɛ. Ma me. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kuruwa yi\" = this cup (the red one in his hand).",
+        "explainFr": "« Kuruwa yi » = cette tasse (la rouge).",
+        "act": {
+          "scene": "shop",
+          "line": "Kuruwa yi yɛ me deɛ. Ma me.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k4b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose?\" in Twi?",
+        "questionFr": "Comment dit-on « À qui ? » en twi ?",
+        "correctAnswer": "Hena deɛ?",
+        "options": [
+          "Me deɛ",
+          "Hena deɛ?",
+          "Ɛyɛ me deɛ",
+          "Wo deɛ"
+        ],
+        "explain": "\"Hena deɛ?\" = Whose?",
+        "explainFr": "« Hena deɛ? » = À qui ?"
+      },
+      {
+        "id": "tw-k4b5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Samina wɔ hɔ? Ma me baako.\"",
+        "questionFr": "Fais ce que demande Ama : « Samina wɔ hɔ? Ma me baako. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "There is soap: give her one.",
+        "explainFr": "Il y a du savon : donne-lui en un.",
+        "act": {
+          "scene": "shop",
+          "line": "Samina wɔ hɔ? Ma me baako.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4b5-q16",
+        "type": "type-answer",
+        "question": "Type \"Whose?\" in Twi",
+        "questionFr": "Écris « À qui ? » en twi",
+        "correctAnswer": "Hena deɛ",
+        "explain": "\"Hena deɛ?\" = Whose?",
+        "explainFr": "« Hena deɛ? » = À qui ?"
+      },
+      {
+        "id": "tw-k4b5-q17",
+        "type": "type-answer",
+        "question": "Type \"There is some\" in Twi",
+        "questionFr": "Écris « Il y en a » en twi",
+        "correctAnswer": "Ɛwɔ hɔ",
+        "explain": "\"Ɛwɔ hɔ\" = There is some.",
+        "explainFr": "« Ɛwɔ hɔ » = Il y en a."
+      },
+      {
+        "id": "tw-k4b5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Bi\" mean?",
+        "questionFr": "Que veut dire « Bi » ?",
+        "correctAnswer": "Some",
+        "options": [
+          "I want",
+          "A lot, many",
+          "Some",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Un peu, quelques",
+        "optionsFr": [
+          "Je veux",
+          "Beaucoup",
+          "Un peu, quelques",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Bi\" = Some.",
+        "explainFr": "« Bi » = Un peu, quelques."
+      },
+      {
+        "id": "tw-k4b5-q19",
+        "type": "multiple-choice",
+        "question": "Ama brought things for the shop and says: \"Wowɔ sika? Tua sidi aduonu.\" Pay with GH₵10 notes.",
+        "questionFr": "Ama a livré la boutique et dit : « Wowɔ sika? Tua sidi aduonu. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Wowɔ sika?\" = do you have money?",
+        "explainFr": "« Wowɔ sika ? » = as-tu de l'argent ?",
+        "act": {
+          "scene": "shop",
+          "line": "Wowɔ sika? Tua sidi aduonu.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k4b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Metɔ\" mean?",
+        "questionFr": "Que veut dire « Metɔ » ?",
+        "correctAnswer": "I buy",
+        "options": [
+          "I don't have money",
+          "Sell",
+          "He, she sells",
+          "I buy"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Vendre",
+          "Il, elle vend",
+          "J'achète"
+        ],
+        "explain": "\"Metɔ\" = I buy.",
+        "explainFr": "« Metɔ » = J'achète."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4b-6",
+    "stageId": "twi-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A busy afternoon at the kiosk",
+    "titleFr": "Un après-midi chargé au kiosque",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4b6-q1",
+        "type": "multiple-choice",
+        "question": "A child comes in: \"Mepɛ paanoo, nanso menni sika.\" What does it mean?",
+        "questionFr": "Un enfant entre : « Mepɛ paanoo, nanso menni sika. » Que veut-il dire ?",
+        "correctAnswer": "I want bread, but I have no money",
+        "options": [
+          "I want bread, but I have no money",
+          "I have bread and money",
+          "I sell bread",
+          "I do not want bread"
+        ],
+        "correctAnswerFr": "Je veux du pain, mais je n'ai pas d'argent",
+        "optionsFr": [
+          "Je veux du pain, mais je n'ai pas d'argent",
+          "J'ai du pain et de l'argent",
+          "Je vends du pain",
+          "Je ne veux pas de pain"
+        ],
+        "explain": "\"Nanso\" = but.",
+        "explainFr": "« Nanso » = mais."
+      },
+      {
+        "id": "tw-k4b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Wopɛ dɛn?\" mean?",
+        "questionFr": "Que veut dire « Wopɛ dɛn? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "I don't want",
+          "I want",
+          "Some"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Je ne veux pas",
+          "Je veux",
+          "Un peu, quelques"
+        ],
+        "explain": "\"Wopɛ dɛn?\" = What do you want?",
+        "explainFr": "« Wopɛ dɛn? » = Que veux-tu ?"
+      },
+      {
+        "id": "tw-k4b6-q3",
+        "type": "type-answer",
+        "question": "Type \"There is some\" in Twi",
+        "questionFr": "Écris « Il y en a » en twi",
+        "correctAnswer": "Ɛwɔ hɔ",
+        "explain": "\"Ɛwɔ hɔ\" = There is some.",
+        "explainFr": "« Ɛwɔ hɔ » = Il y en a."
+      },
+      {
+        "id": "tw-k4b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Gye paanoo yi, ɛyɛ akyɛdeɛ.\"",
+        "questionFr": "Fais ce que demande Ama : « Gye paanoo yi, ɛyɛ akyɛdeɛ. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Maame Esi gives it as a gift: hand him the bread.",
+        "explainFr": "Maame Esi l'offre : donne-lui le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Gye paanoo yi, ɛyɛ akyɛdeɛ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Some\" in Twi?",
+        "questionFr": "Comment dit-on « Un peu, quelques » en twi ?",
+        "correctAnswer": "Bi",
+        "options": [
+          "Mempɛ",
+          "Kakra",
+          "Wopɛ dɛn?",
+          "Bi"
+        ],
+        "explain": "\"Bi\" = Some.",
+        "explainFr": "« Bi » = Un peu, quelques."
+      },
+      {
+        "id": "tw-k4b6-q6",
+        "type": "multiple-choice",
+        "question": "All the bread is sold. What does Maame Esi say?",
+        "questionFr": "Tout le pain est vendu. Que dit Maame Esi ?",
+        "correctAnswer": "Paanoo no asa",
+        "options": [
+          "Paanoo no asa",
+          "Paanoo no wɔ hɔ",
+          "Mepɛ paanoo",
+          "Metɔ paanoo"
+        ],
+        "explain": "\"Asa\" = it is finished, sold out.",
+        "explainFr": "« Asa » = c'est fini, épuisé."
+      },
+      {
+        "id": "tw-k4b6-q7",
+        "type": "multiple-choice",
+        "question": "Nana asks for sugar. It is sold out. What do you say?",
+        "questionFr": "Nana demande du sucre. Il n'y en a plus. Que dis-tu ?",
+        "correctAnswer": "Asikyire no asa, Nana",
+        "options": [
+          "Asikyire no asa, Nana",
+          "Asikyire wɔ hɔ, Nana",
+          "Mepɛ asikyire, Nana",
+          "Ɛyɛ me deɛ, Nana"
+        ]
+      },
+      {
+        "id": "tw-k4b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Menni sika\" mean?",
+        "questionFr": "Que veut dire « Menni sika » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "I don't have money",
+          "I have money",
+          "Sell",
+          "He, she sells"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "J'ai de l'argent",
+          "Vendre",
+          "Il, elle vend"
+        ],
+        "explain": "\"Menni sika\" = I don't have money.",
+        "explainFr": "« Menni sika » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "tw-k4b6-q9",
+        "type": "multiple-choice",
+        "question": "\"Maame Esi tɔn paanoo.\" What does she do?",
+        "questionFr": "« Maame Esi tɔn paanoo. » Que fait-elle ?",
+        "correctAnswer": "She sells bread",
+        "options": [
+          "She sells bread",
+          "She buys bread",
+          "She eats bread",
+          "She bakes bread"
+        ],
+        "correctAnswerFr": "Elle vend du pain",
+        "optionsFr": [
+          "Elle vend du pain",
+          "Elle achète du pain",
+          "Elle mange du pain",
+          "Elle fait du pain"
+        ]
+      },
+      {
+        "id": "tw-k4b6-q10",
+        "type": "multiple-choice",
+        "question": "Nana Owusu brought things for the shop and says: \"Wowɔ sika? Ɛyɛ sidi aduanan.\" Pay with GH₵10 notes.",
+        "questionFr": "Nana Owusu a livré la boutique et dit : « Wowɔ sika? Ɛyɛ sidi aduanan. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty cedis.",
+        "explainFr": "Quarante cédis.",
+        "act": {
+          "scene": "shop",
+          "line": "Wowɔ sika? Ɛyɛ sidi aduanan.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k4b6-q11",
+        "type": "type-answer",
+        "question": "Say you have money.",
+        "questionFr": "Dis que tu as de l'argent.",
+        "correctAnswer": "Mewɔ sika"
+      },
+      {
+        "id": "tw-k4b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Hena deɛ?\" mean?",
+        "questionFr": "Que veut dire « Hena deɛ? » ?",
+        "correctAnswer": "Whose?",
+        "options": [
+          "Mine",
+          "Yours",
+          "Whose?",
+          "It is mine"
+        ],
+        "correctAnswerFr": "À qui ?",
+        "optionsFr": [
+          "À moi",
+          "À toi",
+          "À qui ?",
+          "C'est à moi"
+        ],
+        "explain": "\"Hena deɛ?\" = Whose?",
+        "explainFr": "« Hena deɛ? » = À qui ?"
+      },
+      {
+        "id": "tw-k4b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To samina no akonnwa no ase.\"",
+        "questionFr": "Fais ce que dit Ama : « To samina no akonnwa no ase. »",
+        "correctAnswer": "Put the soap under the bench",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sous le banc",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sous le banc"
+        ],
+        "explain": "Soap under the bench.",
+        "explainFr": "Le savon sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "To samina no akonnwa no ase.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k4b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Enni hɔ\" mean?",
+        "questionFr": "Que veut dire « Enni hɔ » ?",
+        "correctAnswer": "There is none",
+        "options": [
+          "Tomorrow",
+          "Come tomorrow",
+          "There is none",
+          "There"
+        ],
+        "correctAnswerFr": "Il n'y en a pas",
+        "optionsFr": [
+          "Demain",
+          "Reviens demain",
+          "Il n'y en a pas",
+          "Là"
+        ],
+        "explain": "\"Enni hɔ\" = There is none.",
+        "explainFr": "« Enni hɔ » = Il n'y en a pas."
+      },
+      {
+        "id": "tw-k4b6-q15",
+        "type": "type-answer",
+        "question": "Type \"I want\" in Twi",
+        "questionFr": "Écris « Je veux » en twi",
+        "correctAnswer": "Mepɛ",
+        "explain": "\"Mepɛ\" = I want.",
+        "explainFr": "« Mepɛ » = Je veux."
+      },
+      {
+        "id": "tw-k4b6-q16",
+        "type": "multiple-choice",
+        "question": "Closing time. Maame Esi: \"Ɛnnɛ metɔn pii!\" How was the day?",
+        "questionFr": "La fermeture. Maame Esi : « Ɛnnɛ metɔn pii ! » Comment était la journée ?",
+        "correctAnswer": "She sold a lot",
+        "options": [
+          "She sold a lot",
+          "She bought a lot",
+          "She slept a lot",
+          "She sold nothing"
+        ],
+        "correctAnswerFr": "Elle a beaucoup vendu",
+        "optionsFr": [
+          "Elle a beaucoup vendu",
+          "Elle a beaucoup acheté",
+          "Elle a beaucoup dormi",
+          "Elle n'a rien vendu"
+        ]
+      },
+      {
+        "id": "tw-k4b6-q17",
+        "type": "multiple-choice",
+        "question": "Which word means \"sell\"?",
+        "questionFr": "Quel mot veut dire « vendre » ?",
+        "correctAnswer": "Tɔn",
+        "options": [
+          "Tɔn",
+          "Tɔ",
+          "Tua",
+          "To"
+        ]
+      },
+      {
+        "id": "tw-k4b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Bra ɔkyena\" mean?",
+        "questionFr": "Que veut dire « Bra ɔkyena » ?",
+        "correctAnswer": "Come tomorrow",
+        "options": [
+          "It is finished",
+          "Come tomorrow",
+          "There is none",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Reviens demain",
+        "optionsFr": [
+          "C'est fini",
+          "Reviens demain",
+          "Il n'y en a pas",
+          "Demain"
+        ],
+        "explain": "\"Bra ɔkyena\" = Come tomorrow.",
+        "explainFr": "« Bra ɔkyena » = Reviens demain."
+      },
+      {
+        "id": "tw-k4b6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Twi?",
+        "questionFr": "Comment dit-on « Que veux-tu ? » en twi ?",
+        "correctAnswer": "Wopɛ dɛn?",
+        "options": [
+          "Wopɛ dɛn?",
+          "Kakra",
+          "Mepɛ",
+          "Bi"
+        ],
+        "explain": "\"Wopɛ dɛn?\" = What do you want?",
+        "explainFr": "« Wopɛ dɛn? » = Que veux-tu ?"
+      },
+      {
+        "id": "tw-k4b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Yi\" mean?",
+        "questionFr": "Que veut dire « Yi » ?",
+        "correctAnswer": "This",
+        "options": [
+          "This",
+          "It is mine",
+          "That",
+          "Yours"
+        ],
+        "correctAnswerFr": "Ceci",
+        "optionsFr": [
+          "Ceci",
+          "C'est à moi",
+          "Cela",
+          "À toi"
+        ],
+        "explain": "\"Yi\" = This.",
+        "explainFr": "« Yi » = Ceci."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4b-7",
+    "stageId": "twi-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The trader test",
+    "titleFr": "L'épreuve du commerçant",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4b7-q1",
+        "type": "multiple-choice",
+        "question": "The trader test. A customer: \"Ɛmo wɔ hɔ?\" There is none. Best answer?",
+        "questionFr": "L'épreuve du commerçant. Un client : « Ɛmo wɔ hɔ ? » Il n'y en a pas. Meilleure réponse ?",
+        "correctAnswer": "Daabi, enni hɔ. Bra ɔkyena",
+        "options": [
+          "Daabi, enni hɔ. Bra ɔkyena",
+          "Aane, ɛwɔ hɔ",
+          "Mepɛ ɛmo",
+          "Ɛyɛ me deɛ"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ɛmo wɔ hɔ?"
+        }
+      },
+      {
+        "id": "tw-k4b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔkyena\" mean?",
+        "questionFr": "Que veut dire « Ɔkyena » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Tomorrow",
+          "There",
+          "Come tomorrow",
+          "It is finished"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Demain",
+          "Là",
+          "Reviens demain",
+          "C'est fini"
+        ],
+        "explain": "\"Ɔkyena\" = Tomorrow.",
+        "explainFr": "« Ɔkyena » = Demain."
+      },
+      {
+        "id": "tw-k4b7-m2",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Gye paanoo yi, ɛyɛ akyɛdeɛ.\"",
+        "questionFr": "Fais ce que demande Ama : « Gye paanoo yi, ɛyɛ akyɛdeɛ. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Maame Esi gives it as a gift: hand him the bread.",
+        "explainFr": "Maame Esi l'offre : donne-lui le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Gye paanoo yi, ɛyɛ akyɛdeɛ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is some\" in Twi?",
+        "questionFr": "Comment dit-on « Il y en a » en twi ?",
+        "correctAnswer": "Ɛwɔ hɔ",
+        "options": [
+          "Bra ɔkyena",
+          "Enni hɔ",
+          "Asa",
+          "Ɛwɔ hɔ"
+        ],
+        "explain": "\"Ɛwɔ hɔ\" = There is some.",
+        "explainFr": "« Ɛwɔ hɔ » = Il y en a."
+      },
+      {
+        "id": "tw-k4b7-m4",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "Mepɛ ɛmo"
+      },
+      {
+        "id": "tw-k4b7-m5",
+        "type": "type-answer",
+        "question": "Type \"There is some\" in Twi",
+        "questionFr": "Écris « Il y en a » en twi",
+        "correctAnswer": "Ɛwɔ hɔ",
+        "explain": "\"Ɛwɔ hɔ\" = There is some.",
+        "explainFr": "« Ɛwɔ hɔ » = Il y en a."
+      },
+      {
+        "id": "tw-k4b7-m6",
+        "type": "type-answer",
+        "question": "Type \"Buy\" in Twi",
+        "questionFr": "Écris « Acheter » en twi",
+        "correctAnswer": "Tɔ",
+        "explain": "\"Tɔ\" = Buy.",
+        "explainFr": "« Tɔ » = Acheter."
+      },
+      {
+        "id": "tw-k4b7-m7",
+        "type": "multiple-choice",
+        "question": "Nana Owusu brought things for the shop and says: \"Wowɔ sika? Ɛyɛ sidi aduanan.\" Pay with GH₵10 notes.",
+        "questionFr": "Nana Owusu a livré la boutique et dit : « Wowɔ sika? Ɛyɛ sidi aduanan. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty cedis.",
+        "explainFr": "Quarante cédis.",
+        "act": {
+          "scene": "shop",
+          "line": "Wowɔ sika? Ɛyɛ sidi aduanan.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k4b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Metɔ\" mean?",
+        "questionFr": "Que veut dire « Metɔ » ?",
+        "correctAnswer": "I buy",
+        "options": [
+          "I don't have money",
+          "Sell",
+          "He, she sells",
+          "I buy"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Vendre",
+          "Il, elle vend",
+          "J'achète"
+        ],
+        "explain": "\"Metɔ\" = I buy.",
+        "explainFr": "« Metɔ » = J'achète."
+      },
+      {
+        "id": "tw-k4b7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Mepɛ\" mean?",
+        "questionFr": "Que veut dire « Mepɛ » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "A little",
+          "Some",
+          "A lot, many",
+          "I want"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Un peu",
+          "Un peu, quelques",
+          "Beaucoup",
+          "Je veux"
+        ],
+        "explain": "\"Mepɛ\" = I want.",
+        "explainFr": "« Mepɛ » = Je veux."
+      },
+      {
+        "id": "tw-k4b7-m10",
+        "type": "multiple-choice",
+        "question": "The bag is yours. What do you say?",
+        "questionFr": "Le sac est à toi. Que dis-tu ?",
+        "correctAnswer": "Ɛyɛ me deɛ",
+        "options": [
+          "Ɛyɛ me deɛ",
+          "Ɛyɛ wo deɛ",
+          "Asa",
+          "Mempɛ"
+        ]
+      },
+      {
+        "id": "tw-k4b7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛwɔ hɔ\" mean?",
+        "questionFr": "Que veut dire « Ɛwɔ hɔ » ?",
+        "correctAnswer": "There is some",
+        "options": [
+          "Come tomorrow",
+          "There",
+          "There is some",
+          "It is finished"
+        ],
+        "correctAnswerFr": "Il y en a",
+        "optionsFr": [
+          "Reviens demain",
+          "Là",
+          "Il y en a",
+          "C'est fini"
+        ],
+        "explain": "\"Ɛwɔ hɔ\" = There is some.",
+        "explainFr": "« Ɛwɔ hɔ » = Il y en a."
+      },
+      {
+        "id": "tw-k4b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sell\" in Twi?",
+        "questionFr": "Comment dit-on « Vendre » en twi ?",
+        "correctAnswer": "Tɔn",
+        "options": [
+          "Tɔ",
+          "Mewɔ sika",
+          "Menni sika",
+          "Tɔn"
+        ],
+        "explain": "\"Tɔ\" = buy, \"tɔn\" = sell: one letter apart!",
+        "explainFr": "« Tɔ » = acheter, « tɔn » = vendre : une lettre d'écart !"
+      },
+      {
+        "id": "tw-k4b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Kakra\" mean?",
+        "questionFr": "Que veut dire « Kakra » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "A lot, many",
+          "I want",
+          "Some",
+          "A little"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Beaucoup",
+          "Je veux",
+          "Un peu, quelques",
+          "Un peu"
+        ],
+        "explain": "\"Kakra\" = A little.",
+        "explainFr": "« Kakra » = Un peu."
+      },
+      {
+        "id": "tw-k4b7-m14",
+        "type": "type-answer",
+        "question": "Type \"Mine\" in Twi",
+        "questionFr": "Écris « À moi » en twi",
+        "correctAnswer": "Me deɛ",
+        "explain": "\"Me deɛ\" = Mine.",
+        "explainFr": "« Me deɛ » = À moi."
+      },
+      {
+        "id": "tw-k4b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose?\" in Twi?",
+        "questionFr": "Comment dit-on « À qui ? » en twi ?",
+        "correctAnswer": "Hena deɛ?",
+        "options": [
+          "Me deɛ",
+          "Hena deɛ?",
+          "Ɛyɛ me deɛ",
+          "Wo deɛ"
+        ],
+        "explain": "\"Hena deɛ?\" = Whose?",
+        "explainFr": "« Hena deɛ? » = À qui ?"
+      },
+      {
+        "id": "tw-k4b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Bi\" mean?",
+        "questionFr": "Que veut dire « Bi » ?",
+        "correctAnswer": "Some",
+        "options": [
+          "I want",
+          "A lot, many",
+          "Some",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Un peu, quelques",
+        "optionsFr": [
+          "Je veux",
+          "Beaucoup",
+          "Un peu, quelques",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Bi\" = Some.",
+        "explainFr": "« Bi » = Un peu, quelques."
+      },
+      {
+        "id": "tw-k4b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"This\" in Twi?",
+        "questionFr": "Comment dit-on « Ceci » en twi ?",
+        "correctAnswer": "Yi",
+        "options": [
+          "Wo deɛ",
+          "Hena deɛ?",
+          "Saa",
+          "Yi"
+        ],
+        "explain": "\"Yi\" = This.",
+        "explainFr": "« Yi » = Ceci."
+      },
+      {
+        "id": "tw-k4b7-m18",
+        "type": "type-answer",
+        "question": "Say you have money.",
+        "questionFr": "Dis que tu as de l'argent.",
+        "correctAnswer": "Mewɔ sika"
+      },
+      {
+        "id": "tw-k4b7-q20",
+        "type": "multiple-choice",
+        "question": "Maame Esi: \"Wonim dwadie!\" What does she say?",
+        "questionFr": "Maame Esi : « Wonim dwadie ! » Que dit-elle ?",
+        "correctAnswer": "You know trading!",
+        "options": [
+          "You know trading!",
+          "You are late!",
+          "Go home!",
+          "Buy bread!"
+        ],
+        "correctAnswerFr": "Tu connais le commerce !",
+        "optionsFr": [
+          "Tu connais le commerce !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète du pain !"
+        ],
+        "explain": "\"Dwadie\" = trading, business.",
+        "explainFr": "« Dwadie » = le commerce.",
+        "talk": {
+          "who": "ada",
+          "line": "Wonim dwadie!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k4c-1",
+    "stageId": "twi-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kɛseɛ, ketewa: big and small",
+    "titleFr": "Kɛseɛ, ketewa : grand et petit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4c1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Ma me ntoma kɛseɛ no.\"",
+        "questionFr": "Fais ce que demande Ama : « Ma me ntoma kɛseɛ no. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Ntoma kɛseɛ\" = the big cloth.",
+        "explainFr": "« Ntoma kɛseɛ » = le grand tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ma me ntoma kɛseɛ no.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kɛseɛ\" mean?",
+        "questionFr": "Que veut dire « Kɛseɛ » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Big",
+          "Cloth",
+          "Hat, cap",
+          "Small"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Grand",
+          "Tissu",
+          "Chapeau, bonnet",
+          "Petit"
+        ],
+        "explain": "\"Kɛseɛ\" = Big.",
+        "explainFr": "« Kɛseɛ » = Grand."
+      },
+      {
+        "id": "tw-k4c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ketewa\" mean?",
+        "questionFr": "Que veut dire « Ketewa » ?",
+        "correctAnswer": "Small",
+        "options": [
+          "Shirt, dress",
+          "Small",
+          "Cloth",
+          "Big"
+        ],
+        "correctAnswerFr": "Petit",
+        "optionsFr": [
+          "Chemise, robe",
+          "Petit",
+          "Tissu",
+          "Grand"
+        ],
+        "explain": "\"Ketewa\" = Small.",
+        "explainFr": "« Ketewa » = Petit."
+      },
+      {
+        "id": "tw-k4c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ntoma\" mean?",
+        "questionFr": "Que veut dire « Ntoma » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Hat, cap",
+          "Small",
+          "Cloth",
+          "Shirt, dress"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Petit",
+          "Tissu",
+          "Chemise, robe"
+        ],
+        "explain": "\"Ntoma\" = Cloth.",
+        "explainFr": "« Ntoma » = Tissu."
+      },
+      {
+        "id": "tw-k4c1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Mepɛ kyɛ ketewa no.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Mepɛ kyɛ ketewa no. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Kyɛ ketewa\" = the small cap.",
+        "explainFr": "« Kyɛ ketewa » = le petit bonnet.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mepɛ kyɛ ketewa no.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k4c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kente\" mean?",
+        "questionFr": "Que veut dire « Kente » ?",
+        "correctAnswer": "Kente cloth",
+        "options": [
+          "Cloth",
+          "Hat, cap",
+          "Kente cloth",
+          "Shirt, dress"
+        ],
+        "correctAnswerFr": "Tissu kente",
+        "optionsFr": [
+          "Tissu",
+          "Chapeau, bonnet",
+          "Tissu kente",
+          "Chemise, robe"
+        ],
+        "explain": "\"Kente\" = the woven Asante cloth of narrow strips, from Bonwire.",
+        "explainFr": "« Kente » = le tissu tissé ashanti, en bandes étroites, de Bonwire."
+      },
+      {
+        "id": "tw-k4c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Atadeɛ\" mean?",
+        "questionFr": "Que veut dire « Atadeɛ » ?",
+        "correctAnswer": "Shirt, dress",
+        "options": [
+          "Shirt, dress",
+          "Small",
+          "Cloth",
+          "Hat, cap"
+        ],
+        "correctAnswerFr": "Chemise, robe",
+        "optionsFr": [
+          "Chemise, robe",
+          "Petit",
+          "Tissu",
+          "Chapeau, bonnet"
+        ],
+        "explain": "\"Atadeɛ\" = Shirt, dress.",
+        "explainFr": "« Atadeɛ » = Chemise, robe."
+      },
+      {
+        "id": "tw-k4c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kyɛ\" mean?",
+        "questionFr": "Que veut dire « Kyɛ » ?",
+        "correctAnswer": "Hat, cap",
+        "options": [
+          "Big",
+          "Kente cloth",
+          "Hat, cap",
+          "Small"
+        ],
+        "correctAnswerFr": "Chapeau, bonnet",
+        "optionsFr": [
+          "Grand",
+          "Tissu kente",
+          "Chapeau, bonnet",
+          "Petit"
+        ],
+        "explain": "\"Kyɛ\" = Hat, cap.",
+        "explainFr": "« Kyɛ » = Chapeau, bonnet."
+      },
+      {
+        "id": "tw-k4c1-q9",
+        "type": "multiple-choice",
+        "question": "Which cloth is woven in narrow strips at Bonwire?",
+        "questionFr": "Quel tissu est tissé en bandes étroites à Bonwire ?",
+        "correctAnswer": "Kente",
+        "options": [
+          "Kente",
+          "Samina",
+          "Paanoo",
+          "Kuruwa"
+        ]
+      },
+      {
+        "id": "tw-k4c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big\" in Twi?",
+        "questionFr": "Comment dit-on « Grand » en twi ?",
+        "correctAnswer": "Kɛseɛ",
+        "options": [
+          "Atadeɛ",
+          "Ntoma",
+          "Kɛseɛ",
+          "Ketewa"
+        ],
+        "explain": "\"Kɛseɛ\" = Big.",
+        "explainFr": "« Kɛseɛ » = Grand."
+      },
+      {
+        "id": "tw-k4c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt, dress\" in Twi?",
+        "questionFr": "Comment dit-on « Chemise, robe » en twi ?",
+        "correctAnswer": "Atadeɛ",
+        "options": [
+          "Kɛseɛ",
+          "Kyɛ",
+          "Atadeɛ",
+          "Ketewa"
+        ],
+        "explain": "\"Atadeɛ\" = Shirt, dress.",
+        "explainFr": "« Atadeɛ » = Chemise, robe."
+      },
+      {
+        "id": "tw-k4c1-q12",
+        "type": "type-answer",
+        "question": "Type \"Big\" in Twi",
+        "questionFr": "Écris « Grand » en twi",
+        "correctAnswer": "Kɛseɛ",
+        "explain": "\"Kɛseɛ\" = Big.",
+        "explainFr": "« Kɛseɛ » = Grand."
+      },
+      {
+        "id": "tw-k4c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Ma me atadeɛ no.\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Ma me atadeɛ no. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Atadeɛ\" = shirt.",
+        "explainFr": "« Atadeɛ » = chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ma me atadeɛ no.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k4c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hat, cap\" in Twi?",
+        "questionFr": "Comment dit-on « Chapeau, bonnet » en twi ?",
+        "correctAnswer": "Kyɛ",
+        "options": [
+          "Ketewa",
+          "Kente",
+          "Kyɛ",
+          "Kɛseɛ"
+        ],
+        "explain": "\"Kyɛ\" = Hat, cap.",
+        "explainFr": "« Kyɛ » = Chapeau, bonnet."
+      },
+      {
+        "id": "tw-k4c1-q15",
+        "type": "type-answer",
+        "question": "Type \"Small\" in Twi",
+        "questionFr": "Écris « Petit » en twi",
+        "correctAnswer": "Ketewa",
+        "explain": "\"Ketewa\" = Small.",
+        "explainFr": "« Ketewa » = Petit."
+      },
+      {
+        "id": "tw-k4c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Cloth\" in Twi",
+        "questionFr": "Écris « Tissu » en twi",
+        "correctAnswer": "Ntoma",
+        "explain": "\"Ntoma\" = Cloth.",
+        "explainFr": "« Ntoma » = Tissu."
+      },
+      {
+        "id": "tw-k4c1-q17",
+        "type": "multiple-choice",
+        "question": "An elephant is ... ?",
+        "questionFr": "Un éléphant est ... ?",
+        "correctAnswer": "Kɛseɛ",
+        "options": [
+          "Kɛseɛ",
+          "Ketewa",
+          "Fitaa",
+          "Asa"
+        ]
+      },
+      {
+        "id": "tw-k4c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small\" in Twi?",
+        "questionFr": "Comment dit-on « Petit » en twi ?",
+        "correctAnswer": "Ketewa",
+        "options": [
+          "Kyɛ",
+          "Kente",
+          "Kɛseɛ",
+          "Ketewa"
+        ],
+        "explain": "\"Ketewa\" = Small.",
+        "explainFr": "« Ketewa » = Petit."
+      },
+      {
+        "id": "tw-k4c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth\" in Twi?",
+        "questionFr": "Comment dit-on « Tissu » en twi ?",
+        "correctAnswer": "Ntoma",
+        "options": [
+          "Kɛseɛ",
+          "Kente",
+          "Ntoma",
+          "Kyɛ"
+        ],
+        "explain": "\"Ntoma\" = Cloth.",
+        "explainFr": "« Ntoma » = Tissu."
+      },
+      {
+        "id": "tw-k4c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kente cloth\" in Twi?",
+        "questionFr": "Comment dit-on « Tissu kente » en twi ?",
+        "correctAnswer": "Kente",
+        "options": [
+          "Atadeɛ",
+          "Kyɛ",
+          "Kente",
+          "Ntoma"
+        ],
+        "explain": "\"Kente\" = the woven Asante cloth of narrow strips, from Bonwire.",
+        "explainFr": "« Kente » = le tissu tissé ashanti, en bandes étroites, de Bonwire."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4c-2",
+    "stageId": "twi-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Foforɔ, dada: new and old at the kente stall",
+    "titleFr": "Foforɔ, dada : neuf et vieux au stand de kente",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4c2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Mepɛ mpaboa foforɔ.\"",
+        "questionFr": "Fais ce que demande Ama : « Mepɛ mpaboa foforɔ. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Mpaboa foforɔ\" = new sandals.",
+        "explainFr": "« Mpaboa foforɔ » = des sandales neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mepɛ mpaboa foforɔ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Foforɔ\" mean?",
+        "questionFr": "Que veut dire « Foforɔ » ?",
+        "correctAnswer": "New",
+        "options": [
+          "It is beautiful",
+          "Look",
+          "Sandals, shoes",
+          "New"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "C'est beau",
+          "Regarde",
+          "Sandales, chaussures",
+          "Neuf"
+        ],
+        "explain": "\"Foforɔ\" = New.",
+        "explainFr": "« Foforɔ » = Neuf."
+      },
+      {
+        "id": "tw-k4c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dada\" mean?",
+        "questionFr": "Que veut dire « Dada » ?",
+        "correctAnswer": "Old (things)",
+        "options": [
+          "Look",
+          "Old (things)",
+          "Head-tie",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "Vieux (objets)",
+        "optionsFr": [
+          "Regarde",
+          "Vieux (objets)",
+          "Foulard",
+          "C'est beau"
+        ],
+        "explain": "\"Dada\" = Old (things).",
+        "explainFr": "« Dada » = Vieux (objets)."
+      },
+      {
+        "id": "tw-k4c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mpaboa\" mean?",
+        "questionFr": "Que veut dire « Mpaboa » ?",
+        "correctAnswer": "Sandals, shoes",
+        "options": [
+          "New",
+          "It is beautiful",
+          "Sandals, shoes",
+          "Look"
+        ],
+        "correctAnswerFr": "Sandales, chaussures",
+        "optionsFr": [
+          "Neuf",
+          "C'est beau",
+          "Sandales, chaussures",
+          "Regarde"
+        ],
+        "explain": "\"Mpaboa\" = Sandals, shoes.",
+        "explainFr": "« Mpaboa » = Sandales, chaussures."
+      },
+      {
+        "id": "tw-k4c2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Ma me duku no, ɛyɛ fɛ!\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Ma me duku no, ɛyɛ fɛ! »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Duku\" = head-tie; \"ɛyɛ fɛ\" = it is beautiful.",
+        "explainFr": "« Duku » = foulard ; « ɛyɛ fɛ » = c'est beau.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ma me duku no, ɛyɛ fɛ!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k4c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Duku\" mean?",
+        "questionFr": "Que veut dire « Duku » ?",
+        "correctAnswer": "Head-tie",
+        "options": [
+          "Old (things)",
+          "Look",
+          "Sandals, shoes",
+          "Head-tie"
+        ],
+        "correctAnswerFr": "Foulard",
+        "optionsFr": [
+          "Vieux (objets)",
+          "Regarde",
+          "Sandales, chaussures",
+          "Foulard"
+        ],
+        "explain": "\"Duku\" = Head-tie.",
+        "explainFr": "« Duku » = Foulard."
+      },
+      {
+        "id": "tw-k4c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ fɛ\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ fɛ » ?",
+        "correctAnswer": "It is beautiful",
+        "options": [
+          "Head-tie",
+          "New",
+          "It is beautiful",
+          "Look"
+        ],
+        "correctAnswerFr": "C'est beau",
+        "optionsFr": [
+          "Foulard",
+          "Neuf",
+          "C'est beau",
+          "Regarde"
+        ],
+        "explain": "\"Ɛyɛ fɛ\" = It is beautiful.",
+        "explainFr": "« Ɛyɛ fɛ » = C'est beau."
+      },
+      {
+        "id": "tw-k4c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Hwɛ\" mean?",
+        "questionFr": "Que veut dire « Hwɛ » ?",
+        "correctAnswer": "Look",
+        "options": [
+          "Head-tie",
+          "Look",
+          "Old (things)",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "Regarde",
+        "optionsFr": [
+          "Foulard",
+          "Regarde",
+          "Vieux (objets)",
+          "C'est beau"
+        ],
+        "explain": "\"Hwɛ\" = Look.",
+        "explainFr": "« Hwɛ » = Regarde."
+      },
+      {
+        "id": "tw-k4c2-q9",
+        "type": "multiple-choice",
+        "question": "\"Me mpaboa yɛ dada.\" What are her sandals like?",
+        "questionFr": "« Me mpaboa yɛ dada. » Comment sont ses sandales ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Red"
+        ],
+        "correctAnswerFr": "Vieilles",
+        "optionsFr": [
+          "Vieilles",
+          "Neuves",
+          "Grandes",
+          "Rouges"
+        ]
+      },
+      {
+        "id": "tw-k4c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old (things)\" in Twi?",
+        "questionFr": "Comment dit-on « Vieux (objets) » en twi ?",
+        "correctAnswer": "Dada",
+        "options": [
+          "Dada",
+          "Duku",
+          "Hwɛ",
+          "Ɛyɛ fɛ"
+        ],
+        "explain": "\"Dada\" = Old (things).",
+        "explainFr": "« Dada » = Vieux (objets)."
+      },
+      {
+        "id": "tw-k4c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-tie\" in Twi?",
+        "questionFr": "Comment dit-on « Foulard » en twi ?",
+        "correctAnswer": "Duku",
+        "options": [
+          "Ɛyɛ fɛ",
+          "Dada",
+          "Mpaboa",
+          "Duku"
+        ],
+        "explain": "\"Duku\" = Head-tie.",
+        "explainFr": "« Duku » = Foulard."
+      },
+      {
+        "id": "tw-k4c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look\" in Twi?",
+        "questionFr": "Comment dit-on « Regarde » en twi ?",
+        "correctAnswer": "Hwɛ",
+        "options": [
+          "Mpaboa",
+          "Dada",
+          "Ɛyɛ fɛ",
+          "Hwɛ"
+        ],
+        "explain": "\"Hwɛ\" = Look.",
+        "explainFr": "« Hwɛ » = Regarde."
+      },
+      {
+        "id": "tw-k4c2-q13",
+        "type": "multiple-choice",
+        "question": "Ama holds up a kente: \"Hwɛ! Ɛyɛ fɛ!\" What does she say?",
+        "questionFr": "Ama montre un kente : « Hwɛ ! Ɛyɛ fɛ ! » Que dit-elle ?",
+        "correctAnswer": "Look! It is beautiful!",
+        "options": [
+          "Look! It is beautiful!",
+          "Look! It is old!",
+          "Buy it now!",
+          "It is finished!"
+        ],
+        "correctAnswerFr": "Regarde ! C'est beau !",
+        "optionsFr": [
+          "Regarde ! C'est beau !",
+          "Regarde ! C'est vieux !",
+          "Achète-le !",
+          "C'est fini !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Hwɛ! Ɛyɛ fɛ!",
+          "wave": true
+        }
+      },
+      {
+        "id": "tw-k4c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Twi?",
+        "questionFr": "Comment dit-on « Neuf » en twi ?",
+        "correctAnswer": "Foforɔ",
+        "options": [
+          "Dada",
+          "Foforɔ",
+          "Hwɛ",
+          "Mpaboa"
+        ],
+        "explain": "\"Foforɔ\" = New.",
+        "explainFr": "« Foforɔ » = Neuf."
+      },
+      {
+        "id": "tw-k4c2-q15",
+        "type": "type-answer",
+        "question": "Type \"New\" in Twi",
+        "questionFr": "Écris « Neuf » en twi",
+        "correctAnswer": "Foforɔ",
+        "explain": "\"Foforɔ\" = New.",
+        "explainFr": "« Foforɔ » = Neuf."
+      },
+      {
+        "id": "tw-k4c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sandals, shoes\" in Twi?",
+        "questionFr": "Comment dit-on « Sandales, chaussures » en twi ?",
+        "correctAnswer": "Mpaboa",
+        "options": [
+          "Ɛyɛ fɛ",
+          "Mpaboa",
+          "Foforɔ",
+          "Dada"
+        ],
+        "explain": "\"Mpaboa\" = Sandals, shoes.",
+        "explainFr": "« Mpaboa » = Sandales, chaussures."
+      },
+      {
+        "id": "tw-k4c2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Gye sika no.\"",
+        "questionFr": "Fais ce que demande Ama : « Gye sika no. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Sold: take the money.",
+        "explainFr": "Vendu : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Gye sika no.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "tw-k4c2-q18",
+        "type": "type-answer",
+        "question": "Type \"Sandals, shoes\" in Twi",
+        "questionFr": "Écris « Sandales, chaussures » en twi",
+        "correctAnswer": "Mpaboa",
+        "explain": "\"Mpaboa\" = Sandals, shoes.",
+        "explainFr": "« Mpaboa » = Sandales, chaussures."
+      },
+      {
+        "id": "tw-k4c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Old (things)\" in Twi",
+        "questionFr": "Écris « Vieux (objets) » en twi",
+        "correctAnswer": "Dada",
+        "explain": "\"Dada\" = Old (things).",
+        "explainFr": "« Dada » = Vieux (objets)."
+      },
+      {
+        "id": "tw-k4c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is beautiful\" in Twi?",
+        "questionFr": "Comment dit-on « C'est beau » en twi ?",
+        "correctAnswer": "Ɛyɛ fɛ",
+        "options": [
+          "Hwɛ",
+          "Foforɔ",
+          "Duku",
+          "Ɛyɛ fɛ"
+        ],
+        "explain": "\"Ɛyɛ fɛ\" = It is beautiful.",
+        "explainFr": "« Ɛyɛ fɛ » = C'est beau."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4c-3",
+    "stageId": "twi-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Hyew, nwini: hot and cold",
+    "titleFr": "Hyew, nwini : chaud et froid",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4c3-q1",
+        "type": "multiple-choice",
+        "question": "Kwabena tastes the soup too fast: \"Ɛyɛ hyew!\" What happened?",
+        "questionFr": "Kwabena goûte la soupe trop vite : « Ɛyɛ hyew ! » Que se passe-t-il ?",
+        "correctAnswer": "It is hot",
+        "options": [
+          "It is hot",
+          "It is cold",
+          "It is old",
+          "It is finished"
+        ],
+        "correctAnswerFr": "C'est chaud",
+        "optionsFr": [
+          "C'est chaud",
+          "C'est froid",
+          "C'est vieux",
+          "C'est fini"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ɛyɛ hyew!"
+        }
+      },
+      {
+        "id": "tw-k4c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ hyew\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ hyew » ?",
+        "correctAnswer": "It is hot",
+        "options": [
+          "It is cold",
+          "Soup",
+          "It is hot",
+          "Cold water"
+        ],
+        "correctAnswerFr": "C'est chaud",
+        "optionsFr": [
+          "C'est froid",
+          "Soupe",
+          "C'est chaud",
+          "Eau froide"
+        ],
+        "explain": "\"Ɛyɛ hyew\" = It is hot.",
+        "explainFr": "« Ɛyɛ hyew » = C'est chaud."
+      },
+      {
+        "id": "tw-k4c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ nwini\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ nwini » ?",
+        "correctAnswer": "It is cold",
+        "options": [
+          "Hot",
+          "Fufu",
+          "It is cold",
+          "Soup"
+        ],
+        "correctAnswerFr": "C'est froid",
+        "optionsFr": [
+          "Chaud",
+          "Foufou",
+          "C'est froid",
+          "Soupe"
+        ],
+        "explain": "\"Ɛyɛ nwini\" = It is cold.",
+        "explainFr": "« Ɛyɛ nwini » = C'est froid."
+      },
+      {
+        "id": "tw-k4c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nkwan\" mean?",
+        "questionFr": "Que veut dire « Nkwan » ?",
+        "correctAnswer": "Soup",
+        "options": [
+          "Soup",
+          "Fufu",
+          "It is cold",
+          "It is hot"
+        ],
+        "correctAnswerFr": "Soupe",
+        "optionsFr": [
+          "Soupe",
+          "Foufou",
+          "C'est froid",
+          "C'est chaud"
+        ],
+        "explain": "\"Nkwan\" = soup: the heart of an Akan meal, eaten with fufu.",
+        "explainFr": "« Nkwan » = la soupe : le cœur d'un repas akan, avec le foufou."
+      },
+      {
+        "id": "tw-k4c3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Nkwan no ayɛ nwini. Fa nnyina bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Nkwan no ayɛ nwini. Fa nnyina bra. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "The soup is cold: bring firewood to warm it.",
+        "explainFr": "La soupe est froide : apporte du bois pour la chauffer.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Nkwan no ayɛ nwini. Fa nnyina bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Fufuo\" mean?",
+        "questionFr": "Que veut dire « Fufuo » ?",
+        "correctAnswer": "Fufu",
+        "options": [
+          "Fufu",
+          "Hot",
+          "Soup",
+          "It is cold"
+        ],
+        "correctAnswerFr": "Foufou",
+        "optionsFr": [
+          "Foufou",
+          "Chaud",
+          "Soupe",
+          "C'est froid"
+        ],
+        "explain": "\"Fufuo\" = pounded cassava and plantain.",
+        "explainFr": "« Fufuo » = manioc et plantain pilés."
+      },
+      {
+        "id": "tw-k4c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nsuo nwini\" mean?",
+        "questionFr": "Que veut dire « Nsuo nwini » ?",
+        "correctAnswer": "Cold water",
+        "options": [
+          "Soup",
+          "Cold water",
+          "Hot",
+          "It is hot"
+        ],
+        "correctAnswerFr": "Eau froide",
+        "optionsFr": [
+          "Soupe",
+          "Eau froide",
+          "Chaud",
+          "C'est chaud"
+        ],
+        "explain": "\"Nsuo nwini\" = Cold water.",
+        "explainFr": "« Nsuo nwini » = Eau froide."
+      },
+      {
+        "id": "tw-k4c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Hyew\" mean?",
+        "questionFr": "Que veut dire « Hyew » ?",
+        "correctAnswer": "Hot",
+        "options": [
+          "Soup",
+          "Hot",
+          "It is cold",
+          "It is hot"
+        ],
+        "correctAnswerFr": "Chaud",
+        "optionsFr": [
+          "Soupe",
+          "Chaud",
+          "C'est froid",
+          "C'est chaud"
+        ],
+        "explain": "\"Hyew\" = Hot.",
+        "explainFr": "« Hyew » = Chaud."
+      },
+      {
+        "id": "tw-k4c3-q9",
+        "type": "multiple-choice",
+        "question": "A hot day. What do you ask for?",
+        "questionFr": "Une journée chaude. Que demandes-tu ?",
+        "correctAnswer": "Nsuo nwini",
+        "options": [
+          "Nsuo nwini",
+          "Nkwan hyew",
+          "Nnyina",
+          "Ntoma kɛseɛ"
+        ]
+      },
+      {
+        "id": "tw-k4c3-q10",
+        "type": "type-answer",
+        "question": "Type \"It is cold\" in Twi",
+        "questionFr": "Écris « C'est froid » en twi",
+        "correctAnswer": "Ɛyɛ nwini",
+        "explain": "\"Ɛyɛ nwini\" = It is cold.",
+        "explainFr": "« Ɛyɛ nwini » = C'est froid."
+      },
+      {
+        "id": "tw-k4c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold water\" in Twi?",
+        "questionFr": "Comment dit-on « Eau froide » en twi ?",
+        "correctAnswer": "Nsuo nwini",
+        "options": [
+          "Hyew",
+          "Ɛyɛ hyew",
+          "Nsuo nwini",
+          "Nkwan"
+        ],
+        "explain": "\"Nsuo nwini\" = Cold water.",
+        "explainFr": "« Nsuo nwini » = Eau froide."
+      },
+      {
+        "id": "tw-k4c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fufu\" in Twi?",
+        "questionFr": "Comment dit-on « Foufou » en twi ?",
+        "correctAnswer": "Fufuo",
+        "options": [
+          "Hyew",
+          "Fufuo",
+          "Nsuo nwini",
+          "Nkwan"
+        ],
+        "explain": "\"Fufuo\" = pounded cassava and plantain.",
+        "explainFr": "« Fufuo » = manioc et plantain pilés."
+      },
+      {
+        "id": "tw-k4c3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Fa fufuo ne nkwan no bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Fa fufuo ne nkwan no bra. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the fufu and soup.",
+        "explainFr": "Apporte le foufou et la soupe.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa fufuo ne nkwan no bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is hot\" in Twi?",
+        "questionFr": "Comment dit-on « C'est chaud » en twi ?",
+        "correctAnswer": "Ɛyɛ hyew",
+        "options": [
+          "Hyew",
+          "Ɛyɛ hyew",
+          "Nkwan",
+          "Ɛyɛ nwini"
+        ],
+        "explain": "\"Ɛyɛ hyew\" = It is hot.",
+        "explainFr": "« Ɛyɛ hyew » = C'est chaud."
+      },
+      {
+        "id": "tw-k4c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot\" in Twi?",
+        "questionFr": "Comment dit-on « Chaud » en twi ?",
+        "correctAnswer": "Hyew",
+        "options": [
+          "Ɛyɛ nwini",
+          "Hyew",
+          "Nsuo nwini",
+          "Ɛyɛ hyew"
+        ],
+        "explain": "\"Hyew\" = Hot.",
+        "explainFr": "« Hyew » = Chaud."
+      },
+      {
+        "id": "tw-k4c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cold\" in Twi?",
+        "questionFr": "Comment dit-on « C'est froid » en twi ?",
+        "correctAnswer": "Ɛyɛ nwini",
+        "options": [
+          "Ɛyɛ nwini",
+          "Hyew",
+          "Ɛyɛ hyew",
+          "Nkwan"
+        ],
+        "explain": "\"Ɛyɛ nwini\" = It is cold.",
+        "explainFr": "« Ɛyɛ nwini » = C'est froid."
+      },
+      {
+        "id": "tw-k4c3-q17",
+        "type": "type-answer",
+        "question": "Say \"it is cold\".",
+        "questionFr": "Dis « c'est froid ».",
+        "correctAnswer": "Ɛyɛ nwini"
+      },
+      {
+        "id": "tw-k4c3-q18",
+        "type": "type-answer",
+        "question": "Type \"It is hot\" in Twi",
+        "questionFr": "Écris « C'est chaud » en twi",
+        "correctAnswer": "Ɛyɛ hyew",
+        "explain": "\"Ɛyɛ hyew\" = It is hot.",
+        "explainFr": "« Ɛyɛ hyew » = C'est chaud."
+      },
+      {
+        "id": "tw-k4c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soup\" in Twi?",
+        "questionFr": "Comment dit-on « Soupe » en twi ?",
+        "correctAnswer": "Nkwan",
+        "options": [
+          "Ɛyɛ hyew",
+          "Fufuo",
+          "Ɛyɛ nwini",
+          "Nkwan"
+        ],
+        "explain": "\"Nkwan\" = soup: the heart of an Akan meal, eaten with fufu.",
+        "explainFr": "« Nkwan » = la soupe : le cœur d'un repas akan, avec le foufou."
+      },
+      {
+        "id": "tw-k4c3-q20",
+        "type": "type-answer",
+        "question": "Type \"Soup\" in Twi",
+        "questionFr": "Écris « Soupe » en twi",
+        "correctAnswer": "Nkwan",
+        "explain": "\"Nkwan\" = soup: the heart of an Akan meal, eaten with fufu.",
+        "explainFr": "« Nkwan » = la soupe : le cœur d'un repas akan, avec le foufou."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4c-4",
+    "stageId": "twi-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ne bo yɛ den: dear, cheap, heavy, light",
+    "titleFr": "Ne bo yɛ den : cher, pas cher, lourd, léger",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4c4-q1",
+        "type": "multiple-choice",
+        "question": "The kente is 500 cedis. Ama gasps: \"Ne bo yɛ den!\" What does she mean?",
+        "questionFr": "Le kente coûte 500 cédis. Ama s'exclame : « Ne bo yɛ den ! » Que veut-elle dire ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "It is cheap",
+          "It is heavy",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "Ce n'est pas cher",
+          "C'est lourd",
+          "C'est beau"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ne bo yɛ den!"
+        }
+      },
+      {
+        "id": "tw-k4c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ne bo yɛ den\" mean?",
+        "questionFr": "Que veut dire « Ne bo yɛ den » ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "It is light",
+          "It is cheap",
+          "It is heavy"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "C'est léger",
+          "Ce n'est pas cher",
+          "C'est lourd"
+        ],
+        "explain": "\"Ne bo yɛ den\" = its price is hard: expensive.",
+        "explainFr": "« Ne bo yɛ den » = son prix est dur : cher."
+      },
+      {
+        "id": "tw-k4c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ne bo yɛ mmerɛ\" mean?",
+        "questionFr": "Que veut dire « Ne bo yɛ mmerɛ » ?",
+        "correctAnswer": "It is cheap",
+        "options": [
+          "It is heavy",
+          "It is cheap",
+          "It is light",
+          "Lower the price a little"
+        ],
+        "correctAnswerFr": "Ce n'est pas cher",
+        "optionsFr": [
+          "C'est lourd",
+          "Ce n'est pas cher",
+          "C'est léger",
+          "Baisse un peu le prix"
+        ],
+        "explain": "\"Mmerɛ\" = soft: a soft price = cheap.",
+        "explainFr": "« Mmerɛ » = doux : un prix doux = pas cher."
+      },
+      {
+        "id": "tw-k4c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Te so kakra\" mean?",
+        "questionFr": "Que veut dire « Te so kakra » ?",
+        "correctAnswer": "Lower the price a little",
+        "options": [
+          "Lower the price a little",
+          "It is expensive",
+          "It is light",
+          "Price"
+        ],
+        "correctAnswerFr": "Baisse un peu le prix",
+        "optionsFr": [
+          "Baisse un peu le prix",
+          "C'est cher",
+          "C'est léger",
+          "Prix"
+        ],
+        "explain": "\"Te so kakra\" = Lower the price a little.",
+        "explainFr": "« Te so kakra » = Baisse un peu le prix."
+      },
+      {
+        "id": "tw-k4c4-q5",
+        "type": "multiple-choice",
+        "question": "Ama wants a lower price. What does she say?",
+        "questionFr": "Ama veut un prix plus bas. Que dit-elle ?",
+        "correctAnswer": "Te so kakra",
+        "options": [
+          "Te so kakra",
+          "Ne bo yɛ mmerɛ",
+          "Ma me nsesa",
+          "Ɛyɛ fɛ"
+        ],
+        "explain": "\"Te so kakra\" = cut it down a little: please lower the price.",
+        "explainFr": "« Te so kakra » = baisse un peu."
+      },
+      {
+        "id": "tw-k4c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Emu yɛ duru\" mean?",
+        "questionFr": "Que veut dire « Emu yɛ duru » ?",
+        "correctAnswer": "It is heavy",
+        "options": [
+          "It is expensive",
+          "Price",
+          "It is heavy",
+          "Lower the price a little"
+        ],
+        "correctAnswerFr": "C'est lourd",
+        "optionsFr": [
+          "C'est cher",
+          "Prix",
+          "C'est lourd",
+          "Baisse un peu le prix"
+        ],
+        "explain": "\"Emu yɛ duru\" = It is heavy.",
+        "explainFr": "« Emu yɛ duru » = C'est lourd."
+      },
+      {
+        "id": "tw-k4c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ hare\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ hare » ?",
+        "correctAnswer": "It is light",
+        "options": [
+          "It is expensive",
+          "Price",
+          "It is cheap",
+          "It is light"
+        ],
+        "correctAnswerFr": "C'est léger",
+        "optionsFr": [
+          "C'est cher",
+          "Prix",
+          "Ce n'est pas cher",
+          "C'est léger"
+        ],
+        "explain": "\"Ɛyɛ hare\" = It is light.",
+        "explainFr": "« Ɛyɛ hare » = C'est léger."
+      },
+      {
+        "id": "tw-k4c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bo\" mean?",
+        "questionFr": "Que veut dire « Bo » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "It is expensive",
+          "Lower the price a little",
+          "Price",
+          "It is light"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "C'est cher",
+          "Baisse un peu le prix",
+          "Prix",
+          "C'est léger"
+        ],
+        "explain": "\"Bo\" = Price.",
+        "explainFr": "« Bo » = Prix."
+      },
+      {
+        "id": "tw-k4c4-q9",
+        "type": "multiple-choice",
+        "question": "Kwabena lifts the rice sack: \"Emu yɛ duru!\" How is it?",
+        "questionFr": "Kwabena soulève le sac de riz : « Emu yɛ duru ! » Comment est-il ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Heavy",
+          "Light",
+          "Cheap",
+          "Cold"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Lourd",
+          "Léger",
+          "Pas cher",
+          "Froid"
+        ]
+      },
+      {
+        "id": "tw-k4c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Lower the price a little\" in Twi",
+        "questionFr": "Écris « Baisse un peu le prix » en twi",
+        "correctAnswer": "Te so kakra",
+        "explain": "\"Te so kakra\" = Lower the price a little.",
+        "explainFr": "« Te so kakra » = Baisse un peu le prix."
+      },
+      {
+        "id": "tw-k4c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Twi?",
+        "questionFr": "Comment dit-on « Prix » en twi ?",
+        "correctAnswer": "Bo",
+        "options": [
+          "Te so kakra",
+          "Ne bo yɛ den",
+          "Ne bo yɛ mmerɛ",
+          "Bo"
+        ],
+        "explain": "\"Bo\" = Price.",
+        "explainFr": "« Bo » = Prix."
+      },
+      {
+        "id": "tw-k4c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is light\" in Twi?",
+        "questionFr": "Comment dit-on « C'est léger » en twi ?",
+        "correctAnswer": "Ɛyɛ hare",
+        "options": [
+          "Ne bo yɛ mmerɛ",
+          "Te so kakra",
+          "Ne bo yɛ den",
+          "Ɛyɛ hare"
+        ],
+        "explain": "\"Ɛyɛ hare\" = It is light.",
+        "explainFr": "« Ɛyɛ hare » = C'est léger."
+      },
+      {
+        "id": "tw-k4c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Ne bo yɛ mmerɛ! Ma me ntoma no.\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Ne bo yɛ mmerɛ! Ma me ntoma no. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "A cheap price: he buys the cloth.",
+        "explainFr": "Un bon prix : il achète le tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ne bo yɛ mmerɛ! Ma me ntoma no.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k4c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is expensive\" in Twi?",
+        "questionFr": "Comment dit-on « C'est cher » en twi ?",
+        "correctAnswer": "Ne bo yɛ den",
+        "options": [
+          "Te so kakra",
+          "Bo",
+          "Ɛyɛ hare",
+          "Ne bo yɛ den"
+        ],
+        "explain": "\"Ne bo yɛ den\" = its price is hard: expensive.",
+        "explainFr": "« Ne bo yɛ den » = son prix est dur : cher."
+      },
+      {
+        "id": "tw-k4c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price a little\" in Twi?",
+        "questionFr": "Comment dit-on « Baisse un peu le prix » en twi ?",
+        "correctAnswer": "Te so kakra",
+        "options": [
+          "Te so kakra",
+          "Ne bo yɛ mmerɛ",
+          "Ɛyɛ hare",
+          "Emu yɛ duru"
+        ],
+        "explain": "\"Te so kakra\" = Lower the price a little.",
+        "explainFr": "« Te so kakra » = Baisse un peu le prix."
+      },
+      {
+        "id": "tw-k4c4-q16",
+        "type": "type-answer",
+        "question": "Type \"It is light\" in Twi",
+        "questionFr": "Écris « C'est léger » en twi",
+        "correctAnswer": "Ɛyɛ hare",
+        "explain": "\"Ɛyɛ hare\" = It is light.",
+        "explainFr": "« Ɛyɛ hare » = C'est léger."
+      },
+      {
+        "id": "tw-k4c4-q17",
+        "type": "multiple-choice",
+        "question": "A feather is ... ?",
+        "questionFr": "Une plume est ... ?",
+        "correctAnswer": "Ɛyɛ hare",
+        "options": [
+          "Ɛyɛ hare",
+          "Emu yɛ duru",
+          "Ne bo yɛ den",
+          "Ɛyɛ hyew"
+        ]
+      },
+      {
+        "id": "tw-k4c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cheap\" in Twi?",
+        "questionFr": "Comment dit-on « Ce n'est pas cher » en twi ?",
+        "correctAnswer": "Ne bo yɛ mmerɛ",
+        "options": [
+          "Ne bo yɛ mmerɛ",
+          "Te so kakra",
+          "Emu yɛ duru",
+          "Ne bo yɛ den"
+        ],
+        "explain": "\"Mmerɛ\" = soft: a soft price = cheap.",
+        "explainFr": "« Mmerɛ » = doux : un prix doux = pas cher."
+      },
+      {
+        "id": "tw-k4c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is heavy\" in Twi?",
+        "questionFr": "Comment dit-on « C'est lourd » en twi ?",
+        "correctAnswer": "Emu yɛ duru",
+        "options": [
+          "Emu yɛ duru",
+          "Ne bo yɛ mmerɛ",
+          "Ne bo yɛ den",
+          "Te so kakra"
+        ],
+        "explain": "\"Emu yɛ duru\" = It is heavy.",
+        "explainFr": "« Emu yɛ duru » = C'est lourd."
+      },
+      {
+        "id": "tw-k4c4-q20",
+        "type": "type-answer",
+        "question": "Type \"It is heavy\" in Twi",
+        "questionFr": "Écris « C'est lourd » en twi",
+        "correctAnswer": "Emu yɛ duru",
+        "explain": "\"Emu yɛ duru\" = It is heavy.",
+        "explainFr": "« Emu yɛ duru » = C'est lourd."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4c-5",
+    "stageId": "twi-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the describing chest",
+    "titleFr": "Révision : le coffre des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4c5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Ne bo yɛ mmerɛ! Ma me ntoma no.\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Ne bo yɛ mmerɛ! Ma me ntoma no. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "A cheap price: he buys the cloth.",
+        "explainFr": "Un bon prix : il achète le tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ne bo yɛ mmerɛ! Ma me ntoma no.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k4c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soup\" in Twi?",
+        "questionFr": "Comment dit-on « Soupe » en twi ?",
+        "correctAnswer": "Nkwan",
+        "options": [
+          "Ɛyɛ hyew",
+          "Fufuo",
+          "Ɛyɛ nwini",
+          "Nkwan"
+        ],
+        "explain": "\"Nkwan\" = soup: the heart of an Akan meal, eaten with fufu.",
+        "explainFr": "« Nkwan » = la soupe : le cœur d'un repas akan, avec le foufou."
+      },
+      {
+        "id": "tw-k4c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is hot\" in Twi?",
+        "questionFr": "Comment dit-on « C'est chaud » en twi ?",
+        "correctAnswer": "Ɛyɛ hyew",
+        "options": [
+          "Hyew",
+          "Ɛyɛ hyew",
+          "Nkwan",
+          "Ɛyɛ nwini"
+        ],
+        "explain": "\"Ɛyɛ hyew\" = It is hot.",
+        "explainFr": "« Ɛyɛ hyew » = C'est chaud."
+      },
+      {
+        "id": "tw-k4c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Twi?",
+        "questionFr": "Comment dit-on « Neuf » en twi ?",
+        "correctAnswer": "Foforɔ",
+        "options": [
+          "Dada",
+          "Foforɔ",
+          "Hwɛ",
+          "Mpaboa"
+        ],
+        "explain": "\"Foforɔ\" = New.",
+        "explainFr": "« Foforɔ » = Neuf."
+      },
+      {
+        "id": "tw-k4c5-q5",
+        "type": "type-answer",
+        "question": "Type \"Soup\" in Twi",
+        "questionFr": "Écris « Soupe » en twi",
+        "correctAnswer": "Nkwan",
+        "explain": "\"Nkwan\" = soup: the heart of an Akan meal, eaten with fufu.",
+        "explainFr": "« Nkwan » = la soupe : le cœur d'un repas akan, avec le foufou."
+      },
+      {
+        "id": "tw-k4c5-q6",
+        "type": "type-answer",
+        "question": "Type \"New\" in Twi",
+        "questionFr": "Écris « Neuf » en twi",
+        "correctAnswer": "Foforɔ",
+        "explain": "\"Foforɔ\" = New.",
+        "explainFr": "« Foforɔ » = Neuf."
+      },
+      {
+        "id": "tw-k4c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mpaboa\" mean?",
+        "questionFr": "Que veut dire « Mpaboa » ?",
+        "correctAnswer": "Sandals, shoes",
+        "options": [
+          "New",
+          "It is beautiful",
+          "Sandals, shoes",
+          "Look"
+        ],
+        "correctAnswerFr": "Sandales, chaussures",
+        "optionsFr": [
+          "Neuf",
+          "C'est beau",
+          "Sandales, chaussures",
+          "Regarde"
+        ],
+        "explain": "\"Mpaboa\" = Sandals, shoes.",
+        "explainFr": "« Mpaboa » = Sandales, chaussures."
+      },
+      {
+        "id": "tw-k4c5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Nkwan no ayɛ nwini. Fa nnyina bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Nkwan no ayɛ nwini. Fa nnyina bra. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "The soup is cold: bring firewood to warm it.",
+        "explainFr": "La soupe est froide : apporte du bois pour la chauffer.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Nkwan no ayɛ nwini. Fa nnyina bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4c5-q9",
+        "type": "type-answer",
+        "question": "Type \"Cloth\" in Twi",
+        "questionFr": "Écris « Tissu » en twi",
+        "correctAnswer": "Ntoma",
+        "explain": "\"Ntoma\" = Cloth.",
+        "explainFr": "« Ntoma » = Tissu."
+      },
+      {
+        "id": "tw-k4c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold water\" in Twi?",
+        "questionFr": "Comment dit-on « Eau froide » en twi ?",
+        "correctAnswer": "Nsuo nwini",
+        "options": [
+          "Hyew",
+          "Ɛyɛ hyew",
+          "Nsuo nwini",
+          "Nkwan"
+        ],
+        "explain": "\"Nsuo nwini\" = Cold water.",
+        "explainFr": "« Nsuo nwini » = Eau froide."
+      },
+      {
+        "id": "tw-k4c5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Kyɛ\" mean?",
+        "questionFr": "Que veut dire « Kyɛ » ?",
+        "correctAnswer": "Hat, cap",
+        "options": [
+          "Big",
+          "Kente cloth",
+          "Hat, cap",
+          "Small"
+        ],
+        "correctAnswerFr": "Chapeau, bonnet",
+        "optionsFr": [
+          "Grand",
+          "Tissu kente",
+          "Chapeau, bonnet",
+          "Petit"
+        ],
+        "explain": "\"Kyɛ\" = Hat, cap.",
+        "explainFr": "« Kyɛ » = Chapeau, bonnet."
+      },
+      {
+        "id": "tw-k4c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Twi?",
+        "questionFr": "Comment dit-on « Prix » en twi ?",
+        "correctAnswer": "Bo",
+        "options": [
+          "Te so kakra",
+          "Ne bo yɛ den",
+          "Ne bo yɛ mmerɛ",
+          "Bo"
+        ],
+        "explain": "\"Bo\" = Price.",
+        "explainFr": "« Bo » = Prix."
+      },
+      {
+        "id": "tw-k4c5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price a little\" in Twi?",
+        "questionFr": "Comment dit-on « Baisse un peu le prix » en twi ?",
+        "correctAnswer": "Te so kakra",
+        "options": [
+          "Te so kakra",
+          "Ne bo yɛ mmerɛ",
+          "Ɛyɛ hare",
+          "Emu yɛ duru"
+        ],
+        "explain": "\"Te so kakra\" = Lower the price a little.",
+        "explainFr": "« Te so kakra » = Baisse un peu le prix."
+      },
+      {
+        "id": "tw-k4c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is light\" in Twi?",
+        "questionFr": "Comment dit-on « C'est léger » en twi ?",
+        "correctAnswer": "Ɛyɛ hare",
+        "options": [
+          "Ne bo yɛ mmerɛ",
+          "Te so kakra",
+          "Ne bo yɛ den",
+          "Ɛyɛ hare"
+        ],
+        "explain": "\"Ɛyɛ hare\" = It is light.",
+        "explainFr": "« Ɛyɛ hare » = C'est léger."
+      },
+      {
+        "id": "tw-k4c5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Mepɛ kyɛ ketewa no.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Mepɛ kyɛ ketewa no. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Kyɛ ketewa\" = the small cap.",
+        "explainFr": "« Kyɛ ketewa » = le petit bonnet.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mepɛ kyɛ ketewa no.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k4c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Kɛseɛ\" mean?",
+        "questionFr": "Que veut dire « Kɛseɛ » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Big",
+          "Cloth",
+          "Hat, cap",
+          "Small"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Grand",
+          "Tissu",
+          "Chapeau, bonnet",
+          "Petit"
+        ],
+        "explain": "\"Kɛseɛ\" = Big.",
+        "explainFr": "« Kɛseɛ » = Grand."
+      },
+      {
+        "id": "tw-k4c5-q17",
+        "type": "multiple-choice",
+        "question": "A feather is ... ?",
+        "questionFr": "Une plume est ... ?",
+        "correctAnswer": "Ɛyɛ hare",
+        "options": [
+          "Ɛyɛ hare",
+          "Emu yɛ duru",
+          "Ne bo yɛ den",
+          "Ɛyɛ hyew"
+        ]
+      },
+      {
+        "id": "tw-k4c5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Ma me duku no, ɛyɛ fɛ!\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Ma me duku no, ɛyɛ fɛ! »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Duku\" = head-tie; \"ɛyɛ fɛ\" = it is beautiful.",
+        "explainFr": "« Duku » = foulard ; « ɛyɛ fɛ » = c'est beau.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ma me duku no, ɛyɛ fɛ!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k4c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Foforɔ\" mean?",
+        "questionFr": "Que veut dire « Foforɔ » ?",
+        "correctAnswer": "New",
+        "options": [
+          "It is beautiful",
+          "Look",
+          "Sandals, shoes",
+          "New"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "C'est beau",
+          "Regarde",
+          "Sandales, chaussures",
+          "Neuf"
+        ],
+        "explain": "\"Foforɔ\" = New.",
+        "explainFr": "« Foforɔ » = Neuf."
+      },
+      {
+        "id": "tw-k4c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kente cloth\" in Twi?",
+        "questionFr": "Comment dit-on « Tissu kente » en twi ?",
+        "correctAnswer": "Kente",
+        "options": [
+          "Atadeɛ",
+          "Kyɛ",
+          "Kente",
+          "Ntoma"
+        ],
+        "explain": "\"Kente\" = the woven Asante cloth of narrow strips, from Bonwire.",
+        "explainFr": "« Kente » = le tissu tissé ashanti, en bandes étroites, de Bonwire."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4c-6",
+    "stageId": "twi-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Shopping at the kente stall",
+    "titleFr": "Les courses au stand de kente",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4c6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Ma me ntoma kɛseɛ no.\"",
+        "questionFr": "Fais ce que demande Ama : « Ma me ntoma kɛseɛ no. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The big cloth.",
+        "explainFr": "Le grand tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ma me ntoma kɛseɛ no.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nsuo nwini\" mean?",
+        "questionFr": "Que veut dire « Nsuo nwini » ?",
+        "correctAnswer": "Cold water",
+        "options": [
+          "Soup",
+          "Cold water",
+          "Hot",
+          "It is hot"
+        ],
+        "correctAnswerFr": "Eau froide",
+        "optionsFr": [
+          "Soupe",
+          "Eau froide",
+          "Chaud",
+          "C'est chaud"
+        ],
+        "explain": "\"Nsuo nwini\" = Cold water.",
+        "explainFr": "« Nsuo nwini » = Eau froide."
+      },
+      {
+        "id": "tw-k4c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cheap\" in Twi?",
+        "questionFr": "Comment dit-on « Ce n'est pas cher » en twi ?",
+        "correctAnswer": "Ne bo yɛ mmerɛ",
+        "options": [
+          "Ne bo yɛ mmerɛ",
+          "Te so kakra",
+          "Emu yɛ duru",
+          "Ne bo yɛ den"
+        ],
+        "explain": "\"Mmerɛ\" = soft: a soft price = cheap.",
+        "explainFr": "« Mmerɛ » = doux : un prix doux = pas cher."
+      },
+      {
+        "id": "tw-k4c6-q4",
+        "type": "multiple-choice",
+        "question": "Ama: \"Ne bo yɛ den. Te so kakra!\" What is she doing?",
+        "questionFr": "Ama : « Ne bo yɛ den. Te so kakra ! » Que fait-elle ?",
+        "correctAnswer": "Bargaining",
+        "options": [
+          "Bargaining",
+          "Singing",
+          "Cooking",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Elle marchande",
+        "optionsFr": [
+          "Elle marchande",
+          "Elle chante",
+          "Elle cuisine",
+          "Elle dort"
+        ]
+      },
+      {
+        "id": "tw-k4c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold water\" in Twi?",
+        "questionFr": "Comment dit-on « Eau froide » en twi ?",
+        "correctAnswer": "Nsuo nwini",
+        "options": [
+          "Hyew",
+          "Ɛyɛ hyew",
+          "Nsuo nwini",
+          "Nkwan"
+        ],
+        "explain": "\"Nsuo nwini\" = Cold water.",
+        "explainFr": "« Nsuo nwini » = Eau froide."
+      },
+      {
+        "id": "tw-k4c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ne bo yɛ den\" mean?",
+        "questionFr": "Que veut dire « Ne bo yɛ den » ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "It is light",
+          "It is cheap",
+          "It is heavy"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "C'est léger",
+          "Ce n'est pas cher",
+          "C'est lourd"
+        ],
+        "explain": "\"Ne bo yɛ den\" = its price is hard: expensive.",
+        "explainFr": "« Ne bo yɛ den » = son prix est dur : cher."
+      },
+      {
+        "id": "tw-k4c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Mepɛ mpaboa foforɔ.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Mepɛ mpaboa foforɔ. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "New sandals.",
+        "explainFr": "Des sandales neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mepɛ mpaboa foforɔ.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k4c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Dada\" mean?",
+        "questionFr": "Que veut dire « Dada » ?",
+        "correctAnswer": "Old (things)",
+        "options": [
+          "Look",
+          "Old (things)",
+          "Head-tie",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "Vieux (objets)",
+        "optionsFr": [
+          "Regarde",
+          "Vieux (objets)",
+          "Foulard",
+          "C'est beau"
+        ],
+        "explain": "\"Dada\" = Old (things).",
+        "explainFr": "« Dada » = Vieux (objets)."
+      },
+      {
+        "id": "tw-k4c6-q9",
+        "type": "type-answer",
+        "question": "Type \"Old (things)\" in Twi",
+        "questionFr": "Écris « Vieux (objets) » en twi",
+        "correctAnswer": "Dada",
+        "explain": "\"Dada\" = Old (things).",
+        "explainFr": "« Dada » = Vieux (objets)."
+      },
+      {
+        "id": "tw-k4c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Gye sika no.\"",
+        "questionFr": "Fais ce que demande Ama : « Gye sika no. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Gye sika no.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "tw-k4c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ntoma\" mean?",
+        "questionFr": "Que veut dire « Ntoma » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Hat, cap",
+          "Small",
+          "Cloth",
+          "Shirt, dress"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Petit",
+          "Tissu",
+          "Chemise, robe"
+        ],
+        "explain": "\"Ntoma\" = Cloth.",
+        "explainFr": "« Ntoma » = Tissu."
+      },
+      {
+        "id": "tw-k4c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ketewa\" mean?",
+        "questionFr": "Que veut dire « Ketewa » ?",
+        "correctAnswer": "Small",
+        "options": [
+          "Shirt, dress",
+          "Small",
+          "Cloth",
+          "Big"
+        ],
+        "correctAnswerFr": "Petit",
+        "optionsFr": [
+          "Chemise, robe",
+          "Petit",
+          "Tissu",
+          "Grand"
+        ],
+        "explain": "\"Ketewa\" = Small.",
+        "explainFr": "« Ketewa » = Petit."
+      },
+      {
+        "id": "tw-k4c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Fa nsuo nwini bra, ɛyɛ hyew nnɛ.\"",
+        "questionFr": "Fais ce que demande Ama : « Fa nsuo nwini bra, ɛyɛ hyew nnɛ. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "A hot day: bring cold water.",
+        "explainFr": "Une journée chaude : apporte de l'eau froide.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa nsuo nwini bra, ɛyɛ hyew nnɛ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ne bo yɛ mmerɛ\" mean?",
+        "questionFr": "Que veut dire « Ne bo yɛ mmerɛ » ?",
+        "correctAnswer": "It is cheap",
+        "options": [
+          "It is heavy",
+          "It is cheap",
+          "It is light",
+          "Lower the price a little"
+        ],
+        "correctAnswerFr": "Ce n'est pas cher",
+        "optionsFr": [
+          "C'est lourd",
+          "Ce n'est pas cher",
+          "C'est léger",
+          "Baisse un peu le prix"
+        ],
+        "explain": "\"Mmerɛ\" = soft: a soft price = cheap.",
+        "explainFr": "« Mmerɛ » = doux : un prix doux = pas cher."
+      },
+      {
+        "id": "tw-k4c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Nkwan\" mean?",
+        "questionFr": "Que veut dire « Nkwan » ?",
+        "correctAnswer": "Soup",
+        "options": [
+          "Soup",
+          "Fufu",
+          "It is cold",
+          "It is hot"
+        ],
+        "correctAnswerFr": "Soupe",
+        "optionsFr": [
+          "Soupe",
+          "Foufou",
+          "C'est froid",
+          "C'est chaud"
+        ],
+        "explain": "\"Nkwan\" = soup: the heart of an Akan meal, eaten with fufu.",
+        "explainFr": "« Nkwan » = la soupe : le cœur d'un repas akan, avec le foufou."
+      },
+      {
+        "id": "tw-k4c6-q16",
+        "type": "multiple-choice",
+        "question": "The bag of rice \"emu yɛ duru\". Who helps Kwabena carry it?",
+        "questionFr": "Le sac de riz « emu yɛ duru ». Qui aide Kwabena à le porter ?",
+        "correctAnswer": "You",
+        "options": [
+          "You",
+          "Nobody",
+          "The goat",
+          "The wind"
+        ],
+        "correctAnswerFr": "Toi",
+        "optionsFr": [
+          "Toi",
+          "Personne",
+          "La chèvre",
+          "Le vent"
+        ]
+      },
+      {
+        "id": "tw-k4c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Fufuo\" mean?",
+        "questionFr": "Que veut dire « Fufuo » ?",
+        "correctAnswer": "Fufu",
+        "options": [
+          "Fufu",
+          "Hot",
+          "Soup",
+          "It is cold"
+        ],
+        "correctAnswerFr": "Foufou",
+        "optionsFr": [
+          "Foufou",
+          "Chaud",
+          "Soupe",
+          "C'est froid"
+        ],
+        "explain": "\"Fufuo\" = pounded cassava and plantain.",
+        "explainFr": "« Fufuo » = manioc et plantain pilés."
+      },
+      {
+        "id": "tw-k4c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hat, cap\" in Twi?",
+        "questionFr": "Comment dit-on « Chapeau, bonnet » en twi ?",
+        "correctAnswer": "Kyɛ",
+        "options": [
+          "Ketewa",
+          "Kente",
+          "Kyɛ",
+          "Kɛseɛ"
+        ],
+        "explain": "\"Kyɛ\" = Hat, cap.",
+        "explainFr": "« Kyɛ » = Chapeau, bonnet."
+      },
+      {
+        "id": "tw-k4c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Twi?",
+        "questionFr": "Comment dit-on « Prix » en twi ?",
+        "correctAnswer": "Bo",
+        "options": [
+          "Te so kakra",
+          "Ne bo yɛ den",
+          "Ne bo yɛ mmerɛ",
+          "Bo"
+        ],
+        "explain": "\"Bo\" = Price.",
+        "explainFr": "« Bo » = Prix."
+      },
+      {
+        "id": "tw-k4c6-q20",
+        "type": "type-answer",
+        "question": "Type \"It is heavy\" in Twi",
+        "questionFr": "Écris « C'est lourd » en twi",
+        "correctAnswer": "Emu yɛ duru",
+        "explain": "\"Emu yɛ duru\" = It is heavy.",
+        "explainFr": "« Emu yɛ duru » = C'est lourd."
+      }
+    ]
+  },
+  {
+    "id": "tw-k4c-7",
+    "stageId": "twi-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The describing test",
+    "titleFr": "L'épreuve des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k4c7-q1",
+        "type": "multiple-choice",
+        "question": "The describing test. A big, new, beautiful kente. Which is right?",
+        "questionFr": "L'épreuve des descriptions. Un grand kente neuf et beau. Lequel est juste ?",
+        "correctAnswer": "Kente kɛseɛ foforɔ, ɛyɛ fɛ",
+        "options": [
+          "Kente kɛseɛ foforɔ, ɛyɛ fɛ",
+          "Kente ketewa dada",
+          "Kente hyew",
+          "Kente asa"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Hwɛ kente yi!",
+          "wave": true
+        }
+      },
+      {
+        "id": "tw-k4c7-m1",
+        "type": "multiple-choice",
+        "question": "\"Me mpaboa yɛ dada.\" What are her sandals like?",
+        "questionFr": "« Me mpaboa yɛ dada. » Comment sont ses sandales ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Red"
+        ],
+        "correctAnswerFr": "Vieilles",
+        "optionsFr": [
+          "Vieilles",
+          "Neuves",
+          "Grandes",
+          "Rouges"
+        ]
+      },
+      {
+        "id": "tw-k4c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Twi?",
+        "questionFr": "Comment dit-on « Neuf » en twi ?",
+        "correctAnswer": "Foforɔ",
+        "options": [
+          "Dada",
+          "Foforɔ",
+          "Hwɛ",
+          "Mpaboa"
+        ],
+        "explain": "\"Foforɔ\" = New.",
+        "explainFr": "« Foforɔ » = Neuf."
+      },
+      {
+        "id": "tw-k4c7-m3",
+        "type": "type-answer",
+        "question": "Type \"Small\" in Twi",
+        "questionFr": "Écris « Petit » en twi",
+        "correctAnswer": "Ketewa",
+        "explain": "\"Ketewa\" = Small.",
+        "explainFr": "« Ketewa » = Petit."
+      },
+      {
+        "id": "tw-k4c7-m4",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Ma me ntoma kɛseɛ no.\"",
+        "questionFr": "Fais ce que demande Ama : « Ma me ntoma kɛseɛ no. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The big cloth.",
+        "explainFr": "Le grand tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ma me ntoma kɛseɛ no.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k4c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cheap\" in Twi?",
+        "questionFr": "Comment dit-on « Ce n'est pas cher » en twi ?",
+        "correctAnswer": "Ne bo yɛ mmerɛ",
+        "options": [
+          "Ne bo yɛ mmerɛ",
+          "Te so kakra",
+          "Emu yɛ duru",
+          "Ne bo yɛ den"
+        ],
+        "explain": "\"Mmerɛ\" = soft: a soft price = cheap.",
+        "explainFr": "« Mmerɛ » = doux : un prix doux = pas cher."
+      },
+      {
+        "id": "tw-k4c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Te so kakra\" mean?",
+        "questionFr": "Que veut dire « Te so kakra » ?",
+        "correctAnswer": "Lower the price a little",
+        "options": [
+          "Lower the price a little",
+          "It is expensive",
+          "It is light",
+          "Price"
+        ],
+        "correctAnswerFr": "Baisse un peu le prix",
+        "optionsFr": [
+          "Baisse un peu le prix",
+          "C'est cher",
+          "C'est léger",
+          "Prix"
+        ],
+        "explain": "\"Te so kakra\" = Lower the price a little.",
+        "explainFr": "« Te so kakra » = Baisse un peu le prix."
+      },
+      {
+        "id": "tw-k4c7-m7",
+        "type": "type-answer",
+        "question": "Type \"It is light\" in Twi",
+        "questionFr": "Écris « C'est léger » en twi",
+        "correctAnswer": "Ɛyɛ hare",
+        "explain": "\"Ɛyɛ hare\" = It is light.",
+        "explainFr": "« Ɛyɛ hare » = C'est léger."
+      },
+      {
+        "id": "tw-k4c7-m8",
+        "type": "type-answer",
+        "question": "Type \"It is cold\" in Twi",
+        "questionFr": "Écris « C'est froid » en twi",
+        "correctAnswer": "Ɛyɛ nwini",
+        "explain": "\"Ɛyɛ nwini\" = It is cold.",
+        "explainFr": "« Ɛyɛ nwini » = C'est froid."
+      },
+      {
+        "id": "tw-k4c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Ntoma\" mean?",
+        "questionFr": "Que veut dire « Ntoma » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Hat, cap",
+          "Small",
+          "Cloth",
+          "Shirt, dress"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Petit",
+          "Tissu",
+          "Chemise, robe"
+        ],
+        "explain": "\"Ntoma\" = Cloth.",
+        "explainFr": "« Ntoma » = Tissu."
+      },
+      {
+        "id": "tw-k4c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Nsuo nwini\" mean?",
+        "questionFr": "Que veut dire « Nsuo nwini » ?",
+        "correctAnswer": "Cold water",
+        "options": [
+          "Soup",
+          "Cold water",
+          "Hot",
+          "It is hot"
+        ],
+        "correctAnswerFr": "Eau froide",
+        "optionsFr": [
+          "Soupe",
+          "Eau froide",
+          "Chaud",
+          "C'est chaud"
+        ],
+        "explain": "\"Nsuo nwini\" = Cold water.",
+        "explainFr": "« Nsuo nwini » = Eau froide."
+      },
+      {
+        "id": "tw-k4c7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Mepɛ mpaboa foforɔ.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Mepɛ mpaboa foforɔ. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "New sandals.",
+        "explainFr": "Des sandales neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mepɛ mpaboa foforɔ.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k4c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soup\" in Twi?",
+        "questionFr": "Comment dit-on « Soupe » en twi ?",
+        "correctAnswer": "Nkwan",
+        "options": [
+          "Ɛyɛ hyew",
+          "Fufuo",
+          "Ɛyɛ nwini",
+          "Nkwan"
+        ],
+        "explain": "\"Nkwan\" = soup: the heart of an Akan meal, eaten with fufu.",
+        "explainFr": "« Nkwan » = la soupe : le cœur d'un repas akan, avec le foufou."
+      },
+      {
+        "id": "tw-k4c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is hot\" in Twi?",
+        "questionFr": "Comment dit-on « C'est chaud » en twi ?",
+        "correctAnswer": "Ɛyɛ hyew",
+        "options": [
+          "Hyew",
+          "Ɛyɛ hyew",
+          "Nkwan",
+          "Ɛyɛ nwini"
+        ],
+        "explain": "\"Ɛyɛ hyew\" = It is hot.",
+        "explainFr": "« Ɛyɛ hyew » = C'est chaud."
+      },
+      {
+        "id": "tw-k4c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old (things)\" in Twi?",
+        "questionFr": "Comment dit-on « Vieux (objets) » en twi ?",
+        "correctAnswer": "Dada",
+        "options": [
+          "Dada",
+          "Duku",
+          "Hwɛ",
+          "Ɛyɛ fɛ"
+        ],
+        "explain": "\"Dada\" = Old (things).",
+        "explainFr": "« Dada » = Vieux (objets)."
+      },
+      {
+        "id": "tw-k4c7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt, dress\" in Twi?",
+        "questionFr": "Comment dit-on « Chemise, robe » en twi ?",
+        "correctAnswer": "Atadeɛ",
+        "options": [
+          "Kɛseɛ",
+          "Kyɛ",
+          "Atadeɛ",
+          "Ketewa"
+        ],
+        "explain": "\"Atadeɛ\" = Shirt, dress.",
+        "explainFr": "« Atadeɛ » = Chemise, robe."
+      },
+      {
+        "id": "tw-k4c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look\" in Twi?",
+        "questionFr": "Comment dit-on « Regarde » en twi ?",
+        "correctAnswer": "Hwɛ",
+        "options": [
+          "Mpaboa",
+          "Dada",
+          "Ɛyɛ fɛ",
+          "Hwɛ"
+        ],
+        "explain": "\"Hwɛ\" = Look.",
+        "explainFr": "« Hwɛ » = Regarde."
+      },
+      {
+        "id": "tw-k4c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hat, cap\" in Twi?",
+        "questionFr": "Comment dit-on « Chapeau, bonnet » en twi ?",
+        "correctAnswer": "Kyɛ",
+        "options": [
+          "Ketewa",
+          "Kente",
+          "Kyɛ",
+          "Kɛseɛ"
+        ],
+        "explain": "\"Kyɛ\" = Hat, cap.",
+        "explainFr": "« Kyɛ » = Chapeau, bonnet."
+      },
+      {
+        "id": "tw-k4c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ hare\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ hare » ?",
+        "correctAnswer": "It is light",
+        "options": [
+          "It is expensive",
+          "Price",
+          "It is cheap",
+          "It is light"
+        ],
+        "correctAnswerFr": "C'est léger",
+        "optionsFr": [
+          "C'est cher",
+          "Prix",
+          "Ce n'est pas cher",
+          "C'est léger"
+        ],
+        "explain": "\"Ɛyɛ hare\" = It is light.",
+        "explainFr": "« Ɛyɛ hare » = C'est léger."
+      },
+      {
+        "id": "tw-k4c7-q20",
+        "type": "multiple-choice",
+        "question": "Maame Esi: \"Wonim nneɛma kyerɛ!\" What does she say?",
+        "questionFr": "Maame Esi : « Wonim nneɛma kyerɛ ! » Que dit-elle ?",
+        "correctAnswer": "You can describe things!",
+        "options": [
+          "You can describe things!",
+          "You are late!",
+          "Go home!",
+          "Buy the cloth!"
+        ],
+        "correctAnswerFr": "Tu sais décrire les choses !",
+        "optionsFr": [
+          "Tu sais décrire les choses !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète le tissu !"
+        ],
+        "explain": "\"Nneɛma\" = things.",
+        "explainFr": "« Nneɛma » = les choses.",
+        "talk": {
+          "who": "ada",
+          "line": "Wonim nneɛma kyerɛ!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-4
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
