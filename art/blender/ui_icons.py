@@ -12,7 +12,6 @@ args = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
 OUT = os.path.abspath(args[0] if args else 'ui_icons_out')
 SIZE = int(args[1]) if len(args) > 1 else 256
 ONLY = set(args[2].split(',')) if len(args) > 2 and args[2] != 'all' else None
-os.makedirs(OUT, exist_ok=True)
 
 
 def lin(hexs):
@@ -285,12 +284,14 @@ def frame(sc, name):
     sc.camera = cam
 
 
-for name, build in ICONS.items():
-    if ONLY and name not in ONLY:
-        continue
-    sc = setup()
-    build()
-    frame(sc, name)
-    sc.render.filepath = os.path.join(OUT, f'{name}.webp')
-    bpy.ops.render.render(write_still=True)
-    print('icon', name)
+if __name__ == '__main__' and not os.environ.get('UI_ICONS_LIB'):
+    os.makedirs(OUT, exist_ok=True)
+    for name, build in ICONS.items():
+        if ONLY and name not in ONLY:
+            continue
+        sc = setup()
+        build()
+        frame(sc, name)
+        sc.render.filepath = os.path.join(OUT, f'{name}.webp')
+        bpy.ops.render.render(write_still=True)
+        print('icon', name)
