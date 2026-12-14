@@ -16464,5 +16464,8141 @@ export const swahiliLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-2
+  // >>> stage-3 (art/lessons/swahili_stage3.py)
+  {
+    "id": "sw-k3a-1",
+    "stageId": "swahili-stage-3",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Shuleni: at school",
+    "titleFr": "Shuleni : à l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Simameni!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Simameni! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Class starts: \"Simameni!\" = stand up (to the whole class: -eni). Tap yourself.",
+        "explainFr": "La classe commence : « Simameni ! » = levez-vous (à toute la classe : -eni). Touche-toi.",
+        "act": {
+          "scene": "school",
+          "line": "Simameni!"
+        }
+      },
+      {
+        "id": "sw-k3a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mwalimu\" mean?",
+        "questionFr": "Que veut dire « Mwalimu » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Classroom",
+          "Teacher",
+          "Book",
+          "Bag"
+        ],
+        "correctAnswerFr": "Enseignant(e)",
+        "optionsFr": [
+          "Salle de classe",
+          "Enseignant(e)",
+          "Livre",
+          "Sac"
+        ],
+        "explain": "\"Mwalimu\" = teacher, for a man or a woman. Pupils simply call them \"Mwalimu\".",
+        "explainFr": "« Mwalimu » = enseignant ou enseignante. Les élèves disent simplement « Mwalimu »."
+      },
+      {
+        "id": "sw-k3a1-q3",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Shikamoo, Mwalimu",
+        "options": [
+          "Shikamoo, Mwalimu",
+          "Usiku mwema",
+          "Kwa heri",
+          "Poa"
+        ],
+        "explain": "Pupils greet the teacher with respect: \"Shikamoo, Mwalimu!\" The teacher answers \"Marahaba!\"",
+        "explainFr": "Les élèves saluent l'enseignant avec respect : « Shikamoo, Mwalimu ! » Il répond « Marahaba ! »"
+      },
+      {
+        "id": "sw-k3a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mwanafunzi\" mean?",
+        "questionFr": "Que veut dire « Mwanafunzi » ?",
+        "correctAnswer": "Student",
+        "options": [
+          "Teacher",
+          "Student",
+          "Classroom",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Enseignant(e)",
+          "Élève",
+          "Salle de classe",
+          "Craie"
+        ],
+        "explain": "\"Mwanafunzi\" = Student.",
+        "explainFr": "« Mwanafunzi » = Élève."
+      },
+      {
+        "id": "sw-k3a1-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kaeni.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kaeni. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "\"Kaeni\" = sit down (all of you). Tap your bench.",
+        "explainFr": "« Kaeni » = asseyez-vous. Touche ton banc.",
+        "act": {
+          "scene": "school",
+          "line": "Kaeni.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "sw-k3a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mkoba\" mean?",
+        "questionFr": "Que veut dire « Mkoba » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Teacher",
+          "Bag",
+          "Chalk",
+          "Classroom"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Enseignant(e)",
+          "Sac",
+          "Craie",
+          "Salle de classe"
+        ],
+        "explain": "\"Mkoba\" = Bag.",
+        "explainFr": "« Mkoba » = Sac."
+      },
+      {
+        "id": "sw-k3a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ubao\" mean?",
+        "questionFr": "Que veut dire « Ubao » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Board",
+          "Book",
+          "Classroom",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Tableau",
+          "Livre",
+          "Salle de classe",
+          "Craie"
+        ],
+        "explain": "\"Ubao\" = Board.",
+        "explainFr": "« Ubao » = Tableau."
+      },
+      {
+        "id": "sw-k3a1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Chukua mkoba wako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Chukua mkoba wako. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Chukua\" = take, \"mkoba wako\" = your bag.",
+        "explainFr": "« Chukua » = prends, « mkoba wako » = ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Chukua mkoba wako."
+        }
+      },
+      {
+        "id": "sw-k3a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kitabu\" mean?",
+        "questionFr": "Que veut dire « Kitabu » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Board",
+          "Chalk",
+          "Teacher",
+          "Book"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Tableau",
+          "Craie",
+          "Enseignant(e)",
+          "Livre"
+        ],
+        "explain": "\"Kitabu\" (from Arabic kitab); many: \"vitabu\".",
+        "explainFr": "« Kitabu » (de l'arabe kitab) ; plusieurs : « vitabu »."
+      },
+      {
+        "id": "sw-k3a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Chaki\" mean?",
+        "questionFr": "Que veut dire « Chaki » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Classroom",
+          "Student",
+          "Bag",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Salle de classe",
+          "Élève",
+          "Sac",
+          "Craie"
+        ],
+        "explain": "\"Chaki\" = Chalk.",
+        "explainFr": "« Chaki » = Craie."
+      },
+      {
+        "id": "sw-k3a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Onyesha ubao.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Onyesha ubao. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"Onyesha\" = show, point at.",
+        "explainFr": "« Onyesha » = montre.",
+        "act": {
+          "scene": "school",
+          "line": "Onyesha ubao."
+        }
+      },
+      {
+        "id": "sw-k3a1-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Darasa\" mean?",
+        "questionFr": "Que veut dire « Darasa » ?",
+        "correctAnswer": "Classroom",
+        "options": [
+          "Classroom",
+          "Teacher",
+          "Board",
+          "Student"
+        ],
+        "correctAnswerFr": "Salle de classe",
+        "optionsFr": [
+          "Salle de classe",
+          "Enseignant(e)",
+          "Tableau",
+          "Élève"
+        ],
+        "explain": "\"Darasa\" = Classroom.",
+        "explainFr": "« Darasa » = Salle de classe."
+      },
+      {
+        "id": "sw-k3a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Swahili?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en swahili ?",
+        "correctAnswer": "Mwalimu",
+        "options": [
+          "Mwanafunzi",
+          "Mkoba",
+          "Mwalimu",
+          "Darasa"
+        ],
+        "explain": "\"Mwalimu\" = teacher, for a man or a woman. Pupils simply call them \"Mwalimu\".",
+        "explainFr": "« Mwalimu » = enseignant ou enseignante. Les élèves disent simplement « Mwalimu »."
+      },
+      {
+        "id": "sw-k3a1-q14",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Futa ubao.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Futa ubao. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Futa\" = wipe. Fetch the duster from the table.",
+        "explainFr": "« Futa » = efface. Va chercher la brosse.",
+        "act": {
+          "scene": "school",
+          "line": "Futa ubao."
+        }
+      },
+      {
+        "id": "sw-k3a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book\" in Swahili?",
+        "questionFr": "Comment dit-on « Livre » en swahili ?",
+        "correctAnswer": "Kitabu",
+        "options": [
+          "Kitabu",
+          "Ubao",
+          "Mkoba",
+          "Chaki"
+        ],
+        "explain": "\"Kitabu\" (from Arabic kitab); many: \"vitabu\".",
+        "explainFr": "« Kitabu » (de l'arabe kitab) ; plusieurs : « vitabu »."
+      },
+      {
+        "id": "sw-k3a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Swahili?",
+        "questionFr": "Comment dit-on « Élève » en swahili ?",
+        "correctAnswer": "Mwanafunzi",
+        "options": [
+          "Kitabu",
+          "Mwanafunzi",
+          "Mkoba",
+          "Chaki"
+        ],
+        "explain": "\"Mwanafunzi\" = Student.",
+        "explainFr": "« Mwanafunzi » = Élève."
+      },
+      {
+        "id": "sw-k3a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Andika jina lako ubaoni.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Andika jina lako ubaoni. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Andika\" = write, \"jina lako\" = your name, \"ubaoni\" = on the board.",
+        "explainFr": "« Andika » = écris, « jina lako » = ton nom, « ubaoni » = au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Andika jina lako ubaoni.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "sw-k3a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board\" in Swahili?",
+        "questionFr": "Comment dit-on « Tableau » en swahili ?",
+        "correctAnswer": "Ubao",
+        "options": [
+          "Mkoba",
+          "Darasa",
+          "Mwalimu",
+          "Ubao"
+        ],
+        "explain": "\"Ubao\" = Board.",
+        "explainFr": "« Ubao » = Tableau."
+      },
+      {
+        "id": "sw-k3a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Swahili?",
+        "questionFr": "Comment dit-on « Sac » en swahili ?",
+        "correctAnswer": "Mkoba",
+        "options": [
+          "Darasa",
+          "Mkoba",
+          "Chaki",
+          "Mwanafunzi"
+        ],
+        "explain": "\"Mkoba\" = Bag.",
+        "explainFr": "« Mkoba » = Sac."
+      },
+      {
+        "id": "sw-k3a1-q20",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fungua kitabu.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fungua kitabu. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Fungua\" = open (like the door at home).",
+        "explainFr": "« Fungua » = ouvre (comme la porte à la maison).",
+        "act": {
+          "scene": "school",
+          "line": "Fungua kitabu."
+        }
+      }
+    ]
+  },
+  {
+    "id": "sw-k3a-2",
+    "stageId": "swahili-stage-3",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kibanda cha chakula: at the food stall",
+    "titleFr": "Kibanda cha chakula : à l'étal",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Tafadhali, nipe mahindi.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Tafadhali, nipe mahindi. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Nipe mahindi\" = give me corn: roasted corn is a coast street snack.",
+        "explainFr": "« Nipe mahindi » = donne-moi du maïs : le maïs grillé est un en-cas de rue.",
+        "act": {
+          "scene": "food",
+          "line": "Tafadhali, nipe mahindi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k3a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mahindi\" mean?",
+        "questionFr": "Que veut dire « Mahindi » ?",
+        "correctAnswer": "Corn",
+        "options": [
+          "Pepper",
+          "Food",
+          "Corn",
+          "Stall, hut"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Piment",
+          "Nourriture",
+          "Maïs",
+          "Étal, cabane"
+        ],
+        "explain": "\"Mahindi\" = Corn.",
+        "explainFr": "« Mahindi » = Maïs."
+      },
+      {
+        "id": "sw-k3a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Pilipili\" mean?",
+        "questionFr": "Que veut dire « Pilipili » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Yam",
+          "Stall, hut",
+          "Pepper",
+          "Banana, plantain"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Igname",
+          "Étal, cabane",
+          "Piment",
+          "Banane, plantain"
+        ],
+        "explain": "\"Pilipili\" = Pepper.",
+        "explainFr": "« Pilipili » = Piment."
+      },
+      {
+        "id": "sw-k3a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Nipe pilipili.\"",
+        "questionFr": "Fais ce que demande Juma : « Nipe pilipili. »",
+        "correctAnswer": "Give the pepper",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne le piment",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Pilipili\" = pepper.",
+        "explainFr": "« Pilipili » = piment.",
+        "act": {
+          "scene": "food",
+          "line": "Nipe pilipili.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sw-k3a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ndizi\" mean?",
+        "questionFr": "Que veut dire « Ndizi » ?",
+        "correctAnswer": "Banana, plantain",
+        "options": [
+          "Banana, plantain",
+          "Money",
+          "Pepper",
+          "Stall, hut"
+        ],
+        "correctAnswerFr": "Banane, plantain",
+        "optionsFr": [
+          "Banane, plantain",
+          "Argent",
+          "Piment",
+          "Étal, cabane"
+        ],
+        "explain": "\"Ndizi\" = banana; cooking plantains are \"ndizi mbichi\" (green bananas).",
+        "explainFr": "« Ndizi » = banane ; les plantains à cuire sont « ndizi mbichi » (bananes vertes)."
+      },
+      {
+        "id": "sw-k3a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kiazi kikuu\" mean?",
+        "questionFr": "Que veut dire « Kiazi kikuu » ?",
+        "correctAnswer": "Yam",
+        "options": [
+          "Banana, plantain",
+          "Yam",
+          "Pepper",
+          "Money"
+        ],
+        "correctAnswerFr": "Igname",
+        "optionsFr": [
+          "Banane, plantain",
+          "Igname",
+          "Piment",
+          "Argent"
+        ],
+        "explain": "\"Kiazi kikuu\" = the big tuber: yam.",
+        "explainFr": "« Kiazi kikuu » = le gros tubercule : igname."
+      },
+      {
+        "id": "sw-k3a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Nataka ndizi, tafadhali.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Nataka ndizi, tafadhali. »",
+        "correctAnswer": "Give the plantain",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne la banane plantain",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Nataka\" = I want, \"ndizi\" = plantain.",
+        "explainFr": "« Nataka » = je veux, « ndizi » = plantain.",
+        "act": {
+          "scene": "food",
+          "line": "Nataka ndizi, tafadhali.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k3a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pesa\" mean?",
+        "questionFr": "Que veut dire « Pesa » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Corn",
+          "Money",
+          "Stall, hut",
+          "Food"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Maïs",
+          "Argent",
+          "Étal, cabane",
+          "Nourriture"
+        ],
+        "explain": "\"Pesa\" = Money.",
+        "explainFr": "« Pesa » = Argent."
+      },
+      {
+        "id": "sw-k3a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Chakula\" mean?",
+        "questionFr": "Que veut dire « Chakula » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Food",
+          "Banana, plantain",
+          "Money",
+          "Yam"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Nourriture",
+          "Banane, plantain",
+          "Argent",
+          "Igname"
+        ],
+        "explain": "\"Chakula\" = Food.",
+        "explainFr": "« Chakula » = Nourriture."
+      },
+      {
+        "id": "sw-k3a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Chukua pesa.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Chukua pesa. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Chukua pesa\" = take the money.",
+        "explainFr": "« Chukua pesa » = prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Chukua pesa.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sw-k3a2-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Kibanda\" mean?",
+        "questionFr": "Que veut dire « Kibanda » ?",
+        "correctAnswer": "Stall, hut",
+        "options": [
+          "Banana, plantain",
+          "Stall, hut",
+          "Corn",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Étal, cabane",
+        "optionsFr": [
+          "Banane, plantain",
+          "Étal, cabane",
+          "Maïs",
+          "Piment"
+        ],
+        "explain": "\"Kibanda\" = Stall, hut.",
+        "explainFr": "« Kibanda » = Étal, cabane."
+      },
+      {
+        "id": "sw-k3a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Swahili?",
+        "questionFr": "Comment dit-on « Nourriture » en swahili ?",
+        "correctAnswer": "Chakula",
+        "options": [
+          "Pesa",
+          "Kibanda",
+          "Chakula",
+          "Kiazi kikuu"
+        ],
+        "explain": "\"Chakula\" = Food.",
+        "explainFr": "« Chakula » = Nourriture."
+      },
+      {
+        "id": "sw-k3a2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Nipe kiazi kikuu, mwanangu.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Nipe kiazi kikuu, mwanangu. »",
+        "correctAnswer": "Give the yam",
+        "options": [
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne l'igname",
+        "optionsFr": [
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Kiazi kikuu\" = yam.",
+        "explainFr": "« Kiazi kikuu » = igname.",
+        "act": {
+          "scene": "food",
+          "line": "Nipe kiazi kikuu, mwanangu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k3a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Banana, plantain\" in Swahili?",
+        "questionFr": "Comment dit-on « Banane, plantain » en swahili ?",
+        "correctAnswer": "Ndizi",
+        "options": [
+          "Chakula",
+          "Kibanda",
+          "Mahindi",
+          "Ndizi"
+        ],
+        "explain": "\"Ndizi\" = banana; cooking plantains are \"ndizi mbichi\" (green bananas).",
+        "explainFr": "« Ndizi » = banane ; les plantains à cuire sont « ndizi mbichi » (bananes vertes)."
+      },
+      {
+        "id": "sw-k3a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn\" in Swahili?",
+        "questionFr": "Comment dit-on « Maïs » en swahili ?",
+        "correctAnswer": "Mahindi",
+        "options": [
+          "Kibanda",
+          "Pilipili",
+          "Mahindi",
+          "Pesa"
+        ],
+        "explain": "\"Mahindi\" = Corn.",
+        "explainFr": "« Mahindi » = Maïs."
+      },
+      {
+        "id": "sw-k3a2-q16",
+        "type": "multiple-choice",
+        "question": "A customer asks \"Bei gani?\" What does she want to know?",
+        "questionFr": "Une cliente demande « Bei gani ? » Que veut-elle savoir ?",
+        "correctAnswer": "The price",
+        "options": [
+          "The price",
+          "Your name",
+          "The time",
+          "The way home"
+        ],
+        "correctAnswerFr": "Le prix",
+        "optionsFr": [
+          "Le prix",
+          "Ton nom",
+          "L'heure",
+          "Le chemin de la maison"
+        ],
+        "explain": "\"Bei\" = price, \"gani\" = what: what price?",
+        "explainFr": "« Bei » = prix, « gani » = quel : quel prix ?",
+        "talk": {
+          "who": "ada",
+          "line": "Bei gani?",
+          "reply": "Shilingi kumi!"
+        }
+      },
+      {
+        "id": "sw-k3a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam\" in Swahili?",
+        "questionFr": "Comment dit-on « Igname » en swahili ?",
+        "correctAnswer": "Kiazi kikuu",
+        "options": [
+          "Kibanda",
+          "Mahindi",
+          "Kiazi kikuu",
+          "Chakula"
+        ],
+        "explain": "\"Kiazi kikuu\" = the big tuber: yam.",
+        "explainFr": "« Kiazi kikuu » = le gros tubercule : igname."
+      },
+      {
+        "id": "sw-k3a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Swahili?",
+        "questionFr": "Comment dit-on « Piment » en swahili ?",
+        "correctAnswer": "Pilipili",
+        "options": [
+          "Chakula",
+          "Kibanda",
+          "Ndizi",
+          "Pilipili"
+        ],
+        "explain": "\"Pilipili\" = Pepper.",
+        "explainFr": "« Pilipili » = Piment."
+      },
+      {
+        "id": "sw-k3a2-q19",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Asante! Chukua pesa.\"",
+        "questionFr": "Fais ce que demande Juma : « Asante! Chukua pesa. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Last customer: take the money. Well done at the stall!",
+        "explainFr": "Dernier client : prends l'argent. Bravo à l'étal !",
+        "act": {
+          "scene": "food",
+          "line": "Asante! Chukua pesa.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sw-k3a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Swahili?",
+        "questionFr": "Comment dit-on « Argent » en swahili ?",
+        "correctAnswer": "Pesa",
+        "options": [
+          "Chakula",
+          "Mahindi",
+          "Kibanda",
+          "Pesa"
+        ],
+        "explain": "\"Pesa\" = Money.",
+        "explainFr": "« Pesa » = Argent."
+      }
+    ]
+  },
+  {
+    "id": "sw-k3a-3",
+    "stageId": "swahili-stage-3",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Jikoni: in the kitchen",
+    "titleFr": "Jikoni : à la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3a3-q1",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Lete kuni kwa moto.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Lete kuni kwa moto. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "\"Lete kuni\" = bring firewood, \"kwa moto\" = for the fire.",
+        "explainFr": "« Lete kuni » = apporte du bois, « kwa moto » = pour le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lete kuni kwa moto.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k3a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Jiko\" mean?",
+        "questionFr": "Que veut dire « Jiko » ?",
+        "correctAnswer": "Kitchen, stove",
+        "options": [
+          "Cooking pot",
+          "It is cooked",
+          "Firewood",
+          "Kitchen, stove"
+        ],
+        "correctAnswerFr": "Cuisine, foyer",
+        "optionsFr": [
+          "Marmite",
+          "C'est cuit",
+          "Bois de chauffe",
+          "Cuisine, foyer"
+        ],
+        "explain": "\"Jiko\" = Kitchen, stove.",
+        "explainFr": "« Jiko » = Cuisine, foyer."
+      },
+      {
+        "id": "sw-k3a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kuni\" mean?",
+        "questionFr": "Que veut dire « Kuni » ?",
+        "correctAnswer": "Firewood",
+        "options": [
+          "Firewood",
+          "Plate",
+          "Kitchen, stove",
+          "Stew, curry"
+        ],
+        "correctAnswerFr": "Bois de chauffe",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Assiette",
+          "Cuisine, foyer",
+          "Sauce, ragoût"
+        ],
+        "explain": "\"Kuni\" = Firewood.",
+        "explainFr": "« Kuni » = Bois de chauffe."
+      },
+      {
+        "id": "sw-k3a3-q4",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Lete chumvi.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Lete chumvi. »",
+        "correctAnswer": "Bring the salt",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte le sel",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Chumvi\" = salt.",
+        "explainFr": "« Chumvi » = sel.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lete chumvi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k3a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Chumvi\" mean?",
+        "questionFr": "Que veut dire « Chumvi » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "It is cooked",
+          "Salt",
+          "Stew, curry",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "C'est cuit",
+          "Sel",
+          "Sauce, ragoût",
+          "Marmite"
+        ],
+        "explain": "\"Chumvi\" = Salt.",
+        "explainFr": "« Chumvi » = Sel."
+      },
+      {
+        "id": "sw-k3a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sahani\" mean?",
+        "questionFr": "Que veut dire « Sahani » ?",
+        "correctAnswer": "Plate",
+        "options": [
+          "Stew, curry",
+          "Firewood",
+          "It is cooked",
+          "Plate"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Sauce, ragoût",
+          "Bois de chauffe",
+          "C'est cuit",
+          "Assiette"
+        ],
+        "explain": "\"Sahani\" = Plate.",
+        "explainFr": "« Sahani » = Assiette."
+      },
+      {
+        "id": "sw-k3a3-q7",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Lete pilipili.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Lete pilipili. »",
+        "correctAnswer": "Bring the pepper",
+        "options": [
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring water",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Apporte le piment",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte de l'eau",
+          "Lève-toi"
+        ],
+        "explain": "\"Pilipili\" = pepper: for the mchuzi.",
+        "explainFr": "« Pilipili » = piment : pour le mchuzi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lete pilipili.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k3a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sufuria\" mean?",
+        "questionFr": "Que veut dire « Sufuria » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Plate",
+          "Cooking pot",
+          "Firewood",
+          "Salt"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Assiette",
+          "Marmite",
+          "Bois de chauffe",
+          "Sel"
+        ],
+        "explain": "\"Sufuria\" = Cooking pot.",
+        "explainFr": "« Sufuria » = Marmite."
+      },
+      {
+        "id": "sw-k3a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kimeiva\" mean?",
+        "questionFr": "Que veut dire « Kimeiva » ?",
+        "correctAnswer": "It is cooked",
+        "options": [
+          "It is cooked",
+          "Firewood",
+          "Salt",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "C'est cuit",
+        "optionsFr": [
+          "C'est cuit",
+          "Bois de chauffe",
+          "Sel",
+          "Marmite"
+        ],
+        "explain": "\"Chakula kimeiva\" = the food is cooked, ready.",
+        "explainFr": "« Chakula kimeiva » = la nourriture est cuite."
+      },
+      {
+        "id": "sw-k3a3-q10",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Lete maji.\"",
+        "questionFr": "Fais ce que demande Juma : « Lete maji. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Maji\" = water.",
+        "explainFr": "« Maji » = eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lete maji.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sw-k3a3-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Mchuzi\" mean?",
+        "questionFr": "Que veut dire « Mchuzi » ?",
+        "correctAnswer": "Stew, curry",
+        "options": [
+          "It is cooked",
+          "Stew, curry",
+          "Kitchen, stove",
+          "Plate"
+        ],
+        "correctAnswerFr": "Sauce, ragoût",
+        "optionsFr": [
+          "C'est cuit",
+          "Sauce, ragoût",
+          "Cuisine, foyer",
+          "Assiette"
+        ],
+        "explain": "\"Mchuzi\" = the stew or curry served with rice or ugali; coast mchuzi has coconut.",
+        "explainFr": "« Mchuzi » = la sauce servie avec le riz ou l'ugali ; sur la côte, à la noix de coco."
+      },
+      {
+        "id": "sw-k3a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Swahili?",
+        "questionFr": "Comment dit-on « Sel » en swahili ?",
+        "correctAnswer": "Chumvi",
+        "options": [
+          "Sahani",
+          "Sufuria",
+          "Chumvi",
+          "Mchuzi"
+        ],
+        "explain": "\"Chumvi\" = Salt.",
+        "explainFr": "« Chumvi » = Sel."
+      },
+      {
+        "id": "sw-k3a3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Lete sahani.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Lete sahani. »",
+        "correctAnswer": "Bring the plates",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte les assiettes",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Sahani\" = plate(s).",
+        "explainFr": "« Sahani » = assiette(s).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lete sahani.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k3a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate\" in Swahili?",
+        "questionFr": "Comment dit-on « Assiette » en swahili ?",
+        "correctAnswer": "Sahani",
+        "options": [
+          "Jiko",
+          "Kuni",
+          "Sahani",
+          "Chumvi"
+        ],
+        "explain": "\"Sahani\" = Plate.",
+        "explainFr": "« Sahani » = Assiette."
+      },
+      {
+        "id": "sw-k3a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cooked\" in Swahili?",
+        "questionFr": "Comment dit-on « C'est cuit » en swahili ?",
+        "correctAnswer": "Kimeiva",
+        "options": [
+          "Sahani",
+          "Mchuzi",
+          "Kimeiva",
+          "Jiko"
+        ],
+        "explain": "\"Chakula kimeiva\" = the food is cooked, ready.",
+        "explainFr": "« Chakula kimeiva » = la nourriture est cuite."
+      },
+      {
+        "id": "sw-k3a3-q16",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Chakula kimeiva. Kilete.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Chakula kimeiva. Kilete. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Kimeiva\" = it is cooked; \"kilete\" = bring it.",
+        "explainFr": "« Kimeiva » = c'est cuit ; « kilete » = apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Chakula kimeiva. Kilete.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k3a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Swahili?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en swahili ?",
+        "correctAnswer": "Kuni",
+        "options": [
+          "Kuni",
+          "Kimeiva",
+          "Jiko",
+          "Mchuzi"
+        ],
+        "explain": "\"Kuni\" = Firewood.",
+        "explainFr": "« Kuni » = Bois de chauffe."
+      },
+      {
+        "id": "sw-k3a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cooking pot\" in Swahili?",
+        "questionFr": "Comment dit-on « Marmite » en swahili ?",
+        "correctAnswer": "Sufuria",
+        "options": [
+          "Sufuria",
+          "Jiko",
+          "Chumvi",
+          "Kuni"
+        ],
+        "explain": "\"Sufuria\" = Cooking pot.",
+        "explainFr": "« Sufuria » = Marmite."
+      },
+      {
+        "id": "sw-k3a3-q19",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Karibu chakula! Chukua, ukae.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Karibu chakula! Chukua, ukae. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Karibu chakula\" = come and eat; \"chukua, ukae\" = take it and sit.",
+        "explainFr": "« Karibu chakula » = viens manger ; « chukua, ukae » = prends et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Karibu chakula! Chukua, ukae.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k3a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen, stove\" in Swahili?",
+        "questionFr": "Comment dit-on « Cuisine, foyer » en swahili ?",
+        "correctAnswer": "Jiko",
+        "options": [
+          "Mchuzi",
+          "Jiko",
+          "Kimeiva",
+          "Sahani"
+        ],
+        "explain": "\"Jiko\" = Kitchen, stove.",
+        "explainFr": "« Jiko » = Cuisine, foyer."
+      }
+    ]
+  },
+  {
+    "id": "sw-k3a-4",
+    "stageId": "swahili-stage-3",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Hesabu: counting 1-10",
+    "titleFr": "Hesabu : compter jusqu'à 10",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Moja\" mean?",
+        "questionFr": "Que veut dire « Moja » ?",
+        "correctAnswer": "One",
+        "options": [
+          "Seven",
+          "Two",
+          "One",
+          "Four"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Sept",
+          "Deux",
+          "Un",
+          "Quatre"
+        ],
+        "explain": "\"Moja\" = One.",
+        "explainFr": "« Moja » = Un."
+      },
+      {
+        "id": "sw-k3a4-q2",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Nipe ndizi mbili.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Nipe ndizi mbili. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Ndizi mbili = two plantains. The number comes AFTER the thing.",
+        "explainFr": "Ndizi mbili = deux plantains. Le nombre vient APRÈS la chose.",
+        "act": {
+          "scene": "food",
+          "line": "Nipe ndizi mbili.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sw-k3a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mbili\" mean?",
+        "questionFr": "Que veut dire « Mbili » ?",
+        "correctAnswer": "Two",
+        "options": [
+          "Five",
+          "Two",
+          "Four",
+          "Three"
+        ],
+        "correctAnswerFr": "Deux",
+        "optionsFr": [
+          "Cinq",
+          "Deux",
+          "Quatre",
+          "Trois"
+        ],
+        "explain": "\"Mbili\" = Two.",
+        "explainFr": "« Mbili » = Deux."
+      },
+      {
+        "id": "sw-k3a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tatu\" mean?",
+        "questionFr": "Que veut dire « Tatu » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "One",
+          "Six",
+          "Five",
+          "Three"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Un",
+          "Six",
+          "Cinq",
+          "Trois"
+        ],
+        "explain": "\"Tatu\" = Three.",
+        "explainFr": "« Tatu » = Trois."
+      },
+      {
+        "id": "sw-k3a4-q5",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari asks: \"Ndizi tatu, tafadhali.\" Give the right number.",
+        "questionFr": "Mzee Bakari demande : « Ndizi tatu, tafadhali. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three plantains.",
+        "explainFr": "Trois plantains.",
+        "act": {
+          "scene": "food",
+          "line": "Ndizi tatu, tafadhali.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sw-k3a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nne\" mean?",
+        "questionFr": "Que veut dire « Nne » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Four",
+          "Three",
+          "Seven",
+          "Five"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Quatre",
+          "Trois",
+          "Sept",
+          "Cinq"
+        ],
+        "explain": "\"Nne\" = Four.",
+        "explainFr": "« Nne » = Quatre."
+      },
+      {
+        "id": "sw-k3a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tano\" mean?",
+        "questionFr": "Que veut dire « Tano » ?",
+        "correctAnswer": "Five",
+        "options": [
+          "Two",
+          "Five",
+          "Four",
+          "Ten"
+        ],
+        "correctAnswerFr": "Cinq",
+        "optionsFr": [
+          "Deux",
+          "Cinq",
+          "Quatre",
+          "Dix"
+        ],
+        "explain": "\"Tano\" = Five.",
+        "explainFr": "« Tano » = Cinq."
+      },
+      {
+        "id": "sw-k3a4-q8",
+        "type": "multiple-choice",
+        "question": "Juma asks: \"Nataka pilipili nne.\" Give the right number.",
+        "questionFr": "Juma demande : « Nataka pilipili nne. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Nne\" = four.",
+        "explainFr": "« Nne » = quatre.",
+        "act": {
+          "scene": "food",
+          "line": "Nataka pilipili nne.",
+          "npc": "ugo",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "sw-k3a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Sita\" mean?",
+        "questionFr": "Que veut dire « Sita » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Ten",
+          "Six",
+          "One",
+          "Seven"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Dix",
+          "Six",
+          "Un",
+          "Sept"
+        ],
+        "explain": "\"Sita\" = Six.",
+        "explainFr": "« Sita » = Six."
+      },
+      {
+        "id": "sw-k3a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Saba\" mean?",
+        "questionFr": "Que veut dire « Saba » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Seven",
+          "Two",
+          "Four",
+          "Five"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Sept",
+          "Deux",
+          "Quatre",
+          "Cinq"
+        ],
+        "explain": "\"Saba\" = Seven.",
+        "explainFr": "« Saba » = Sept."
+      },
+      {
+        "id": "sw-k3a4-q11",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Lete sahani tano.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Lete sahani tano. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the family dinner.",
+        "explainFr": "Cinq assiettes pour le dîner.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lete sahani tano.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sw-k3a4-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Kumi\" mean?",
+        "questionFr": "Que veut dire « Kumi » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Five",
+          "Two",
+          "One",
+          "Ten"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Cinq",
+          "Deux",
+          "Un",
+          "Dix"
+        ],
+        "explain": "\"Kumi\" = Ten.",
+        "explainFr": "« Kumi » = Dix."
+      },
+      {
+        "id": "sw-k3a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Swahili?",
+        "questionFr": "Comment dit-on « Trois » en swahili ?",
+        "correctAnswer": "Tatu",
+        "options": [
+          "Kumi",
+          "Sita",
+          "Moja",
+          "Tatu"
+        ],
+        "explain": "\"Tatu\" = Three.",
+        "explainFr": "« Tatu » = Trois."
+      },
+      {
+        "id": "sw-k3a4-q14",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari asks: \"Nipe pilipili sita.\" Give the right number.",
+        "questionFr": "Mzee Bakari demande : « Nipe pilipili sita. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "\"Sita\" = six.",
+        "explainFr": "« Sita » = six.",
+        "act": {
+          "scene": "food",
+          "line": "Nipe pilipili sita.",
+          "npc": "elder",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "sw-k3a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Swahili?",
+        "questionFr": "Comment dit-on « Quatre » en swahili ?",
+        "correctAnswer": "Nne",
+        "options": [
+          "Nne",
+          "Sita",
+          "Saba",
+          "Mbili"
+        ],
+        "explain": "\"Nne\" = Four.",
+        "explainFr": "« Nne » = Quatre."
+      },
+      {
+        "id": "sw-k3a4-q16",
+        "type": "multiple-choice",
+        "question": "Count on: tano, sita, saba, nane, ... What comes next?",
+        "questionFr": "Continue : tano, sita, saba, nane, ... Quel nombre vient ensuite ?",
+        "correctAnswer": "Tisa",
+        "options": [
+          "Tisa",
+          "Kumi",
+          "Nne",
+          "Moja"
+        ],
+        "explain": "nane = 8, tisa = 9, kumi = 10.",
+        "explainFr": "nane = 8, tisa = 9, kumi = 10."
+      },
+      {
+        "id": "sw-k3a4-q17",
+        "type": "multiple-choice",
+        "question": "Juma asks: \"Ndizi saba, mwanangu!\" Give the right number.",
+        "questionFr": "Juma demande : « Ndizi saba, mwanangu! » Donne le bon nombre.",
+        "correctAnswer": "7",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "explain": "\"Saba\" = seven.",
+        "explainFr": "« Saba » = sept.",
+        "act": {
+          "scene": "food",
+          "line": "Ndizi saba, mwanangu!",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sw-k3a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Swahili?",
+        "questionFr": "Comment dit-on « Deux » en swahili ?",
+        "correctAnswer": "Mbili",
+        "options": [
+          "Saba",
+          "Nne",
+          "Tano",
+          "Mbili"
+        ],
+        "explain": "\"Mbili\" = Two.",
+        "explainFr": "« Mbili » = Deux."
+      },
+      {
+        "id": "sw-k3a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"One\" in Swahili?",
+        "questionFr": "Comment dit-on « Un » en swahili ?",
+        "correctAnswer": "Moja",
+        "options": [
+          "Nne",
+          "Sita",
+          "Moja",
+          "Mbili"
+        ],
+        "explain": "\"Moja\" = One.",
+        "explainFr": "« Moja » = Un."
+      },
+      {
+        "id": "sw-k3a4-q20",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Pilipili kumi, tafadhali.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Pilipili kumi, tafadhali. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Kumi\" = ten. You can count to ten!",
+        "explainFr": "« Kumi » = dix. Tu sais compter jusqu'à dix !",
+        "act": {
+          "scene": "food",
+          "line": "Pilipili kumi, tafadhali.",
+          "npc": "woman",
+          "count": "pepper"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sw-k3a-5",
+    "stageId": "swahili-stage-3",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the school chest",
+    "titleFr": "Révision : le coffre de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3a5-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Onyesha ubao.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Onyesha ubao. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"Onyesha\" = show, point at.",
+        "explainFr": "« Onyesha » = montre.",
+        "act": {
+          "scene": "school",
+          "line": "Onyesha ubao."
+        }
+      },
+      {
+        "id": "sw-k3a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nne\" mean?",
+        "questionFr": "Que veut dire « Nne » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Four",
+          "Three",
+          "Seven",
+          "Five"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Quatre",
+          "Trois",
+          "Sept",
+          "Cinq"
+        ],
+        "explain": "\"Nne\" = Four.",
+        "explainFr": "« Nne » = Quatre."
+      },
+      {
+        "id": "sw-k3a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Swahili?",
+        "questionFr": "Comment dit-on « Piment » en swahili ?",
+        "correctAnswer": "Pilipili",
+        "options": [
+          "Chakula",
+          "Kibanda",
+          "Ndizi",
+          "Pilipili"
+        ],
+        "explain": "\"Pilipili\" = Pepper.",
+        "explainFr": "« Pilipili » = Piment."
+      },
+      {
+        "id": "sw-k3a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn\" in Swahili?",
+        "questionFr": "Comment dit-on « Maïs » en swahili ?",
+        "correctAnswer": "Mahindi",
+        "options": [
+          "Kibanda",
+          "Pilipili",
+          "Mahindi",
+          "Pesa"
+        ],
+        "explain": "\"Mahindi\" = Corn.",
+        "explainFr": "« Mahindi » = Maïs."
+      },
+      {
+        "id": "sw-k3a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Sufuria\" mean?",
+        "questionFr": "Que veut dire « Sufuria » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Plate",
+          "Cooking pot",
+          "Firewood",
+          "Salt"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Assiette",
+          "Marmite",
+          "Bois de chauffe",
+          "Sel"
+        ],
+        "explain": "\"Sufuria\" = Cooking pot.",
+        "explainFr": "« Sufuria » = Marmite."
+      },
+      {
+        "id": "sw-k3a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mwalimu\" mean?",
+        "questionFr": "Que veut dire « Mwalimu » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Classroom",
+          "Teacher",
+          "Book",
+          "Bag"
+        ],
+        "correctAnswerFr": "Enseignant(e)",
+        "optionsFr": [
+          "Salle de classe",
+          "Enseignant(e)",
+          "Livre",
+          "Sac"
+        ],
+        "explain": "\"Mwalimu\" = teacher, for a man or a woman. Pupils simply call them \"Mwalimu\".",
+        "explainFr": "« Mwalimu » = enseignant ou enseignante. Les élèves disent simplement « Mwalimu »."
+      },
+      {
+        "id": "sw-k3a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Swahili?",
+        "questionFr": "Comment dit-on « Élève » en swahili ?",
+        "correctAnswer": "Mwanafunzi",
+        "options": [
+          "Kitabu",
+          "Mwanafunzi",
+          "Mkoba",
+          "Chaki"
+        ],
+        "explain": "\"Mwanafunzi\" = Student.",
+        "explainFr": "« Mwanafunzi » = Élève."
+      },
+      {
+        "id": "sw-k3a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Swahili?",
+        "questionFr": "Comment dit-on « Sac » en swahili ?",
+        "correctAnswer": "Mkoba",
+        "options": [
+          "Darasa",
+          "Mkoba",
+          "Chaki",
+          "Mwanafunzi"
+        ],
+        "explain": "\"Mkoba\" = Bag.",
+        "explainFr": "« Mkoba » = Sac."
+      },
+      {
+        "id": "sw-k3a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Jiko\" mean?",
+        "questionFr": "Que veut dire « Jiko » ?",
+        "correctAnswer": "Kitchen, stove",
+        "options": [
+          "Cooking pot",
+          "It is cooked",
+          "Firewood",
+          "Kitchen, stove"
+        ],
+        "correctAnswerFr": "Cuisine, foyer",
+        "optionsFr": [
+          "Marmite",
+          "C'est cuit",
+          "Bois de chauffe",
+          "Cuisine, foyer"
+        ],
+        "explain": "\"Jiko\" = Kitchen, stove.",
+        "explainFr": "« Jiko » = Cuisine, foyer."
+      },
+      {
+        "id": "sw-k3a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Tano\" mean?",
+        "questionFr": "Que veut dire « Tano » ?",
+        "correctAnswer": "Five",
+        "options": [
+          "Two",
+          "Five",
+          "Four",
+          "Ten"
+        ],
+        "correctAnswerFr": "Cinq",
+        "optionsFr": [
+          "Deux",
+          "Cinq",
+          "Quatre",
+          "Dix"
+        ],
+        "explain": "\"Tano\" = Five.",
+        "explainFr": "« Tano » = Cinq."
+      },
+      {
+        "id": "sw-k3a5-q11",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Pilipili kumi, tafadhali.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Pilipili kumi, tafadhali. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Kumi\" = ten. You can count to ten!",
+        "explainFr": "« Kumi » = dix. Tu sais compter jusqu'à dix !",
+        "act": {
+          "scene": "food",
+          "line": "Pilipili kumi, tafadhali.",
+          "npc": "woman",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "sw-k3a5-q12",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Shikamoo, Mwalimu",
+        "options": [
+          "Shikamoo, Mwalimu",
+          "Usiku mwema",
+          "Kwa heri",
+          "Poa"
+        ],
+        "explain": "Pupils greet the teacher with respect: \"Shikamoo, Mwalimu!\" The teacher answers \"Marahaba!\"",
+        "explainFr": "Les élèves saluent l'enseignant avec respect : « Shikamoo, Mwalimu ! » Il répond « Marahaba ! »"
+      },
+      {
+        "id": "sw-k3a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Moja\" mean?",
+        "questionFr": "Que veut dire « Moja » ?",
+        "correctAnswer": "One",
+        "options": [
+          "Seven",
+          "Two",
+          "One",
+          "Four"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Sept",
+          "Deux",
+          "Un",
+          "Quatre"
+        ],
+        "explain": "\"Moja\" = One.",
+        "explainFr": "« Moja » = Un."
+      },
+      {
+        "id": "sw-k3a5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Lete chumvi.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Lete chumvi. »",
+        "correctAnswer": "Bring the salt",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte le sel",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Chumvi\" = salt.",
+        "explainFr": "« Chumvi » = sel.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lete chumvi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k3a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Kimeiva\" mean?",
+        "questionFr": "Que veut dire « Kimeiva » ?",
+        "correctAnswer": "It is cooked",
+        "options": [
+          "It is cooked",
+          "Firewood",
+          "Salt",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "C'est cuit",
+        "optionsFr": [
+          "C'est cuit",
+          "Bois de chauffe",
+          "Sel",
+          "Marmite"
+        ],
+        "explain": "\"Chakula kimeiva\" = the food is cooked, ready.",
+        "explainFr": "« Chakula kimeiva » = la nourriture est cuite."
+      },
+      {
+        "id": "sw-k3a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Mahindi\" mean?",
+        "questionFr": "Que veut dire « Mahindi » ?",
+        "correctAnswer": "Corn",
+        "options": [
+          "Pepper",
+          "Food",
+          "Corn",
+          "Stall, hut"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Piment",
+          "Nourriture",
+          "Maïs",
+          "Étal, cabane"
+        ],
+        "explain": "\"Mahindi\" = Corn.",
+        "explainFr": "« Mahindi » = Maïs."
+      },
+      {
+        "id": "sw-k3a5-q17",
+        "type": "multiple-choice",
+        "question": "Count on: tano, sita, saba, nane, ... What comes next?",
+        "questionFr": "Continue : tano, sita, saba, nane, ... Quel nombre vient ensuite ?",
+        "correctAnswer": "Tisa",
+        "options": [
+          "Tisa",
+          "Kumi",
+          "Nne",
+          "Moja"
+        ],
+        "explain": "nane = 8, tisa = 9, kumi = 10.",
+        "explainFr": "nane = 8, tisa = 9, kumi = 10."
+      },
+      {
+        "id": "sw-k3a5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Asante! Chukua pesa.\"",
+        "questionFr": "Fais ce que demande Juma : « Asante! Chukua pesa. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Last customer: take the money. Well done at the stall!",
+        "explainFr": "Dernier client : prends l'argent. Bravo à l'étal !",
+        "act": {
+          "scene": "food",
+          "line": "Asante! Chukua pesa.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sw-k3a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate\" in Swahili?",
+        "questionFr": "Comment dit-on « Assiette » en swahili ?",
+        "correctAnswer": "Sahani",
+        "options": [
+          "Jiko",
+          "Kuni",
+          "Sahani",
+          "Chumvi"
+        ],
+        "explain": "\"Sahani\" = Plate.",
+        "explainFr": "« Sahani » = Assiette."
+      },
+      {
+        "id": "sw-k3a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Pilipili\" mean?",
+        "questionFr": "Que veut dire « Pilipili » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Yam",
+          "Stall, hut",
+          "Pepper",
+          "Banana, plantain"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Igname",
+          "Étal, cabane",
+          "Piment",
+          "Banane, plantain"
+        ],
+        "explain": "\"Pilipili\" = Pepper.",
+        "explainFr": "« Pilipili » = Piment."
+      }
+    ]
+  },
+  {
+    "id": "sw-k3a-6",
+    "stageId": "swahili-stage-3",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Siku ya shule: a school day",
+    "titleFr": "Siku ya shule : une journée d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3a6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Habari za asubuhi! Kaeni.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Habari za asubuhi! Kaeni. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Morning: class starts.",
+        "explainFr": "Le matin : la classe commence.",
+        "act": {
+          "scene": "school",
+          "line": "Habari za asubuhi! Kaeni.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "sw-k3a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mchuzi\" mean?",
+        "questionFr": "Que veut dire « Mchuzi » ?",
+        "correctAnswer": "Stew, curry",
+        "options": [
+          "It is cooked",
+          "Stew, curry",
+          "Kitchen, stove",
+          "Plate"
+        ],
+        "correctAnswerFr": "Sauce, ragoût",
+        "optionsFr": [
+          "C'est cuit",
+          "Sauce, ragoût",
+          "Cuisine, foyer",
+          "Assiette"
+        ],
+        "explain": "\"Mchuzi\" = the stew or curry served with rice or ugali; coast mchuzi has coconut.",
+        "explainFr": "« Mchuzi » = la sauce servie avec le riz ou l'ugali ; sur la côte, à la noix de coco."
+      },
+      {
+        "id": "sw-k3a6-q3",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fungua kitabu.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fungua kitabu. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Reading time.",
+        "explainFr": "L'heure de la lecture.",
+        "act": {
+          "scene": "school",
+          "line": "Fungua kitabu."
+        }
+      },
+      {
+        "id": "sw-k3a6-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"One\" in Swahili?",
+        "questionFr": "Comment dit-on « Un » en swahili ?",
+        "correctAnswer": "Moja",
+        "options": [
+          "Nne",
+          "Sita",
+          "Moja",
+          "Mbili"
+        ],
+        "explain": "\"Moja\" = One.",
+        "explainFr": "« Moja » = Un."
+      },
+      {
+        "id": "sw-k3a6-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Andika jina lako ubaoni.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Andika jina lako ubaoni. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Your turn at the board.",
+        "explainFr": "Ton tour au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Andika jina lako ubaoni.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "sw-k3a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nne\" mean?",
+        "questionFr": "Que veut dire « Nne » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Four",
+          "Three",
+          "Seven",
+          "Five"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Quatre",
+          "Trois",
+          "Sept",
+          "Cinq"
+        ],
+        "explain": "\"Nne\" = Four.",
+        "explainFr": "« Nne » = Quatre."
+      },
+      {
+        "id": "sw-k3a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kwa heri! Chukua mkoba wako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kwa heri! Chukua mkoba wako. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Home time: take your bag.",
+        "explainFr": "L'heure de rentrer : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Kwa heri! Chukua mkoba wako."
+        }
+      },
+      {
+        "id": "sw-k3a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pesa\" mean?",
+        "questionFr": "Que veut dire « Pesa » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Corn",
+          "Money",
+          "Stall, hut",
+          "Food"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Maïs",
+          "Argent",
+          "Étal, cabane",
+          "Nourriture"
+        ],
+        "explain": "\"Pesa\" = Money.",
+        "explainFr": "« Pesa » = Argent."
+      },
+      {
+        "id": "sw-k3a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Swahili?",
+        "questionFr": "Comment dit-on « Élève » en swahili ?",
+        "correctAnswer": "Mwanafunzi",
+        "options": [
+          "Kitabu",
+          "Mwanafunzi",
+          "Mkoba",
+          "Chaki"
+        ],
+        "explain": "\"Mwanafunzi\" = Student.",
+        "explainFr": "« Mwanafunzi » = Élève."
+      },
+      {
+        "id": "sw-k3a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Nipe mahindi, tafadhali.\"",
+        "questionFr": "Fais ce que demande Juma : « Nipe mahindi, tafadhali. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "Afternoon at the stall.",
+        "explainFr": "L'après-midi à l'étal.",
+        "act": {
+          "scene": "food",
+          "line": "Nipe mahindi, tafadhali.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sw-k3a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Pilipili\" mean?",
+        "questionFr": "Que veut dire « Pilipili » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Yam",
+          "Stall, hut",
+          "Pepper",
+          "Banana, plantain"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Igname",
+          "Étal, cabane",
+          "Piment",
+          "Banane, plantain"
+        ],
+        "explain": "\"Pilipili\" = Pepper.",
+        "explainFr": "« Pilipili » = Piment."
+      },
+      {
+        "id": "sw-k3a6-q12",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari asks: \"Nipe ndizi tatu.\" Give the right number.",
+        "questionFr": "Mzee Bakari demande : « Nipe ndizi tatu. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three plantains.",
+        "explainFr": "Trois plantains.",
+        "act": {
+          "scene": "food",
+          "line": "Nipe ndizi tatu.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sw-k3a6-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Swahili?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en swahili ?",
+        "correctAnswer": "Mwalimu",
+        "options": [
+          "Mwanafunzi",
+          "Mkoba",
+          "Mwalimu",
+          "Darasa"
+        ],
+        "explain": "\"Mwalimu\" = teacher, for a man or a woman. Pupils simply call them \"Mwalimu\".",
+        "explainFr": "« Mwalimu » = enseignant ou enseignante. Les élèves disent simplement « Mwalimu »."
+      },
+      {
+        "id": "sw-k3a6-q14",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Chukua pesa.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Chukua pesa. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Chukua pesa.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sw-k3a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Mwalimu\" mean?",
+        "questionFr": "Que veut dire « Mwalimu » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Classroom",
+          "Teacher",
+          "Book",
+          "Bag"
+        ],
+        "correctAnswerFr": "Enseignant(e)",
+        "optionsFr": [
+          "Salle de classe",
+          "Enseignant(e)",
+          "Livre",
+          "Sac"
+        ],
+        "explain": "\"Mwalimu\" = teacher, for a man or a woman. Pupils simply call them \"Mwalimu\".",
+        "explainFr": "« Mwalimu » = enseignant ou enseignante. Les élèves disent simplement « Mwalimu »."
+      },
+      {
+        "id": "sw-k3a6-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Chakula\" mean?",
+        "questionFr": "Que veut dire « Chakula » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Food",
+          "Banana, plantain",
+          "Money",
+          "Yam"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Nourriture",
+          "Banane, plantain",
+          "Argent",
+          "Igname"
+        ],
+        "explain": "\"Chakula\" = Food.",
+        "explainFr": "« Chakula » = Nourriture."
+      },
+      {
+        "id": "sw-k3a6-q17",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Tuko wanne. Lete sahani nne.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Tuko wanne. Lete sahani nne. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Tuko wanne\" = we are four.",
+        "explainFr": "« Tuko wanne » = nous sommes quatre.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tuko wanne. Lete sahani nne.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sw-k3a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Tatu\" mean?",
+        "questionFr": "Que veut dire « Tatu » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "One",
+          "Six",
+          "Five",
+          "Three"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Un",
+          "Six",
+          "Cinq",
+          "Trois"
+        ],
+        "explain": "\"Tatu\" = Three.",
+        "explainFr": "« Tatu » = Trois."
+      },
+      {
+        "id": "sw-k3a6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Chumvi\" mean?",
+        "questionFr": "Que veut dire « Chumvi » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "It is cooked",
+          "Salt",
+          "Stew, curry",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "C'est cuit",
+          "Sel",
+          "Sauce, ragoût",
+          "Marmite"
+        ],
+        "explain": "\"Chumvi\" = Salt.",
+        "explainFr": "« Chumvi » = Sel."
+      },
+      {
+        "id": "sw-k3a6-q20",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Karibu chakula! Chukua, ukae. Tule!\"",
+        "questionFr": "Fais ce que demande Zawadi : « Karibu chakula! Chukua, ukae. Tule! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner: \"Tule!\" = let us eat!",
+        "explainFr": "Le dîner : « Tule ! » = mangeons !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Karibu chakula! Chukua, ukae. Tule!",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sw-k3a-7",
+    "stageId": "swahili-stage-3",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Mtihani: the school test",
+    "titleFr": "Mtihani : l'examen de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Habari za asubuhi! Simameni. Leo ni mtihani.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Habari za asubuhi! Simameni. Leo ni mtihani. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Leo ni mtihani\" = today is a test. Stand up!",
+        "explainFr": "« Leo ni mtihani » = aujourd'hui, c'est l'examen. Lève-toi !",
+        "act": {
+          "scene": "school",
+          "line": "Habari za asubuhi! Simameni. Leo ni mtihani."
+        }
+      },
+      {
+        "id": "sw-k3a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Pesa\" mean?",
+        "questionFr": "Que veut dire « Pesa » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Corn",
+          "Money",
+          "Stall, hut",
+          "Food"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Maïs",
+          "Argent",
+          "Étal, cabane",
+          "Nourriture"
+        ],
+        "explain": "\"Pesa\" = Money.",
+        "explainFr": "« Pesa » = Argent."
+      },
+      {
+        "id": "sw-k3a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book\" in Swahili?",
+        "questionFr": "Comment dit-on « Livre » en swahili ?",
+        "correctAnswer": "Kitabu",
+        "options": [
+          "Kitabu",
+          "Ubao",
+          "Mkoba",
+          "Chaki"
+        ],
+        "explain": "\"Kitabu\" (from Arabic kitab); many: \"vitabu\".",
+        "explainFr": "« Kitabu » (de l'arabe kitab) ; plusieurs : « vitabu »."
+      },
+      {
+        "id": "sw-k3a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cooked\" in Swahili?",
+        "questionFr": "Comment dit-on « C'est cuit » en swahili ?",
+        "correctAnswer": "Kimeiva",
+        "options": [
+          "Sahani",
+          "Mchuzi",
+          "Kimeiva",
+          "Jiko"
+        ],
+        "explain": "\"Chakula kimeiva\" = the food is cooked, ready.",
+        "explainFr": "« Chakula kimeiva » = la nourriture est cuite."
+      },
+      {
+        "id": "sw-k3a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Mbili\" mean?",
+        "questionFr": "Que veut dire « Mbili » ?",
+        "correctAnswer": "Two",
+        "options": [
+          "Five",
+          "Two",
+          "Four",
+          "Three"
+        ],
+        "correctAnswerFr": "Deux",
+        "optionsFr": [
+          "Cinq",
+          "Deux",
+          "Quatre",
+          "Trois"
+        ],
+        "explain": "\"Mbili\" = Two.",
+        "explainFr": "« Mbili » = Deux."
+      },
+      {
+        "id": "sw-k3a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Mkoba\" mean?",
+        "questionFr": "Que veut dire « Mkoba » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Teacher",
+          "Bag",
+          "Chalk",
+          "Classroom"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Enseignant(e)",
+          "Sac",
+          "Craie",
+          "Salle de classe"
+        ],
+        "explain": "\"Mkoba\" = Bag.",
+        "explainFr": "« Mkoba » = Sac."
+      },
+      {
+        "id": "sw-k3a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Kuni\" mean?",
+        "questionFr": "Que veut dire « Kuni » ?",
+        "correctAnswer": "Firewood",
+        "options": [
+          "Firewood",
+          "Plate",
+          "Kitchen, stove",
+          "Stew, curry"
+        ],
+        "correctAnswerFr": "Bois de chauffe",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Assiette",
+          "Cuisine, foyer",
+          "Sauce, ragoût"
+        ],
+        "explain": "\"Kuni\" = Firewood.",
+        "explainFr": "« Kuni » = Bois de chauffe."
+      },
+      {
+        "id": "sw-k3a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Swahili?",
+        "questionFr": "Comment dit-on « Argent » en swahili ?",
+        "correctAnswer": "Pesa",
+        "options": [
+          "Chakula",
+          "Mahindi",
+          "Kibanda",
+          "Pesa"
+        ],
+        "explain": "\"Pesa\" = Money.",
+        "explainFr": "« Pesa » = Argent."
+      },
+      {
+        "id": "sw-k3a7-m8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Andika jina lako ubaoni.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Andika jina lako ubaoni. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Your turn at the board.",
+        "explainFr": "Ton tour au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Andika jina lako ubaoni.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "sw-k3a7-m9",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Shikamoo, Mwalimu",
+        "options": [
+          "Shikamoo, Mwalimu",
+          "Usiku mwema",
+          "Kwa heri",
+          "Poa"
+        ],
+        "explain": "Pupils greet the teacher with respect: \"Shikamoo, Mwalimu!\" The teacher answers \"Marahaba!\"",
+        "explainFr": "Les élèves saluent l'enseignant avec respect : « Shikamoo, Mwalimu ! » Il répond « Marahaba ! »"
+      },
+      {
+        "id": "sw-k3a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Nne\" mean?",
+        "questionFr": "Que veut dire « Nne » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Four",
+          "Three",
+          "Seven",
+          "Five"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Quatre",
+          "Trois",
+          "Sept",
+          "Cinq"
+        ],
+        "explain": "\"Nne\" = Four.",
+        "explainFr": "« Nne » = Quatre."
+      },
+      {
+        "id": "sw-k3a7-m11",
+        "type": "multiple-choice",
+        "question": "Count on: tano, sita, saba, nane, ... What comes next?",
+        "questionFr": "Continue : tano, sita, saba, nane, ... Quel nombre vient ensuite ?",
+        "correctAnswer": "Tisa",
+        "options": [
+          "Tisa",
+          "Kumi",
+          "Nne",
+          "Moja"
+        ],
+        "explain": "nane = 8, tisa = 9, kumi = 10.",
+        "explainFr": "nane = 8, tisa = 9, kumi = 10."
+      },
+      {
+        "id": "sw-k3a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen, stove\" in Swahili?",
+        "questionFr": "Comment dit-on « Cuisine, foyer » en swahili ?",
+        "correctAnswer": "Jiko",
+        "options": [
+          "Mchuzi",
+          "Jiko",
+          "Kimeiva",
+          "Sahani"
+        ],
+        "explain": "\"Jiko\" = Kitchen, stove.",
+        "explainFr": "« Jiko » = Cuisine, foyer."
+      },
+      {
+        "id": "sw-k3a7-m13",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kwa heri! Chukua mkoba wako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kwa heri! Chukua mkoba wako. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Home time: take your bag.",
+        "explainFr": "L'heure de rentrer : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Kwa heri! Chukua mkoba wako."
+        }
+      },
+      {
+        "id": "sw-k3a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Chakula\" mean?",
+        "questionFr": "Que veut dire « Chakula » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Food",
+          "Banana, plantain",
+          "Money",
+          "Yam"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Nourriture",
+          "Banane, plantain",
+          "Argent",
+          "Igname"
+        ],
+        "explain": "\"Chakula\" = Food.",
+        "explainFr": "« Chakula » = Nourriture."
+      },
+      {
+        "id": "sw-k3a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Ubao\" mean?",
+        "questionFr": "Que veut dire « Ubao » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Board",
+          "Book",
+          "Classroom",
+          "Chalk"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Tableau",
+          "Livre",
+          "Salle de classe",
+          "Craie"
+        ],
+        "explain": "\"Ubao\" = Board.",
+        "explainFr": "« Ubao » = Tableau."
+      },
+      {
+        "id": "sw-k3a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Swahili?",
+        "questionFr": "Comment dit-on « Nourriture » en swahili ?",
+        "correctAnswer": "Chakula",
+        "options": [
+          "Pesa",
+          "Kibanda",
+          "Chakula",
+          "Kiazi kikuu"
+        ],
+        "explain": "\"Chakula\" = Food.",
+        "explainFr": "« Chakula » = Nourriture."
+      },
+      {
+        "id": "sw-k3a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Chumvi\" mean?",
+        "questionFr": "Que veut dire « Chumvi » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "It is cooked",
+          "Salt",
+          "Stew, curry",
+          "Cooking pot"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "C'est cuit",
+          "Sel",
+          "Sauce, ragoût",
+          "Marmite"
+        ],
+        "explain": "\"Chumvi\" = Salt.",
+        "explainFr": "« Chumvi » = Sel."
+      },
+      {
+        "id": "sw-k3a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Swahili?",
+        "questionFr": "Comment dit-on « Deux » en swahili ?",
+        "correctAnswer": "Mbili",
+        "options": [
+          "Saba",
+          "Nne",
+          "Tano",
+          "Mbili"
+        ],
+        "explain": "\"Mbili\" = Two.",
+        "explainFr": "« Mbili » = Deux."
+      },
+      {
+        "id": "sw-k3a7-q20",
+        "type": "multiple-choice",
+        "question": "Mwalimu smiles: \"Wewe ni mwanafunzi hodari!\" What are you?",
+        "questionFr": "Mwalimu sourit : « Wewe ni mwanafunzi hodari ! » Que es-tu ?",
+        "correctAnswer": "A clever student",
+        "options": [
+          "A clever student",
+          "A late student",
+          "A new teacher",
+          "A trader"
+        ],
+        "correctAnswerFr": "Un élève doué",
+        "optionsFr": [
+          "Un élève doué",
+          "Un élève en retard",
+          "Un nouvel enseignant",
+          "Un commerçant"
+        ],
+        "explain": "\"Hodari\" = clever, skilful, brave. You are now Mwanafunzi!",
+        "explainFr": "« Hodari » = doué, habile, courageux. Te voilà Mwanafunzi !"
+      }
+    ]
+  },
+  {
+    "id": "sw-k3b-1",
+    "stageId": "swahili-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Soma na andika: read and write",
+    "titleFr": "Soma na andika : lire et écrire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3b1-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fungua kitabu, ukisome.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fungua kitabu, ukisome. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Ukisome\" = and read it.",
+        "explainFr": "« Ukisome » = et lis-le.",
+        "act": {
+          "scene": "school",
+          "line": "Fungua kitabu, ukisome."
+        }
+      },
+      {
+        "id": "sw-k3b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Soma\" mean?",
+        "questionFr": "Que veut dire « Soma » ?",
+        "correctAnswer": "Read",
+        "options": [
+          "Write",
+          "Read",
+          "Word",
+          "Letter (of the alphabet)"
+        ],
+        "correctAnswerFr": "Lis",
+        "optionsFr": [
+          "Écris",
+          "Lis",
+          "Mot",
+          "Lettre (de l'alphabet)"
+        ],
+        "explain": "\"Soma\" = Read.",
+        "explainFr": "« Soma » = Lis."
+      },
+      {
+        "id": "sw-k3b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Andika\" mean?",
+        "questionFr": "Que veut dire « Andika » ?",
+        "correctAnswer": "Write",
+        "options": [
+          "Word",
+          "Exercise book",
+          "Write",
+          "Letter (of the alphabet)"
+        ],
+        "correctAnswerFr": "Écris",
+        "optionsFr": [
+          "Mot",
+          "Cahier",
+          "Écris",
+          "Lettre (de l'alphabet)"
+        ],
+        "explain": "\"Andika\" = Write.",
+        "explainFr": "« Andika » = Écris."
+      },
+      {
+        "id": "sw-k3b1-q4",
+        "type": "multiple-choice",
+        "question": "Swahili today is written in which letters?",
+        "questionFr": "Le swahili s'écrit aujourd'hui avec quelles lettres ?",
+        "correctAnswer": "Latin letters (a b c)",
+        "options": [
+          "Latin letters (a b c)",
+          "Only Arabic letters",
+          "Chinese characters",
+          "It is never written"
+        ],
+        "correctAnswerFr": "Lettres latines (a b c)",
+        "optionsFr": [
+          "Lettres latines (a b c)",
+          "Seulement en lettres arabes",
+          "Caractères chinois",
+          "Il ne s'écrit jamais"
+        ],
+        "explain": "Swahili poems were first written in Arabic script on the coast; since the 1800s schools use Latin letters.",
+        "explainFr": "Les poèmes swahili s'écrivaient d'abord en lettres arabes sur la côte ; depuis le XIXe siècle, l'école utilise les lettres latines."
+      },
+      {
+        "id": "sw-k3b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kalamu\" mean?",
+        "questionFr": "Que veut dire « Kalamu » ?",
+        "correctAnswer": "Pen",
+        "options": [
+          "Letter (of the alphabet)",
+          "Read",
+          "Pen",
+          "Write"
+        ],
+        "correctAnswerFr": "Stylo",
+        "optionsFr": [
+          "Lettre (de l'alphabet)",
+          "Lis",
+          "Stylo",
+          "Écris"
+        ],
+        "explain": "\"Kalamu\" = Pen.",
+        "explainFr": "« Kalamu » = Stylo."
+      },
+      {
+        "id": "sw-k3b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Daftari\" mean?",
+        "questionFr": "Que veut dire « Daftari » ?",
+        "correctAnswer": "Exercise book",
+        "options": [
+          "Pen",
+          "Exercise book",
+          "Word",
+          "Write"
+        ],
+        "correctAnswerFr": "Cahier",
+        "optionsFr": [
+          "Stylo",
+          "Cahier",
+          "Mot",
+          "Écris"
+        ],
+        "explain": "\"Daftari\" = Exercise book.",
+        "explainFr": "« Daftari » = Cahier."
+      },
+      {
+        "id": "sw-k3b1-q7",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Andika jina lako ubaoni.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Andika jina lako ubaoni. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Andika\" = write.",
+        "explainFr": "« Andika » = écris.",
+        "act": {
+          "scene": "school",
+          "line": "Andika jina lako ubaoni.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "sw-k3b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Herufi\" mean?",
+        "questionFr": "Que veut dire « Herufi » ?",
+        "correctAnswer": "Letter (of the alphabet)",
+        "options": [
+          "Exercise book",
+          "Letter (of the alphabet)",
+          "Read",
+          "Write"
+        ],
+        "correctAnswerFr": "Lettre (de l'alphabet)",
+        "optionsFr": [
+          "Cahier",
+          "Lettre (de l'alphabet)",
+          "Lis",
+          "Écris"
+        ],
+        "explain": "\"Herufi\" = Letter (of the alphabet).",
+        "explainFr": "« Herufi » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "sw-k3b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Neno\" mean?",
+        "questionFr": "Que veut dire « Neno » ?",
+        "correctAnswer": "Word",
+        "options": [
+          "Word",
+          "Letter (of the alphabet)",
+          "Pen",
+          "Exercise book"
+        ],
+        "correctAnswerFr": "Mot",
+        "optionsFr": [
+          "Mot",
+          "Lettre (de l'alphabet)",
+          "Stylo",
+          "Cahier"
+        ],
+        "explain": "\"Neno\" = word; many: \"maneno\".",
+        "explainFr": "« Neno » = mot ; plusieurs : « maneno »."
+      },
+      {
+        "id": "sw-k3b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Word\" in Swahili?",
+        "questionFr": "Comment dit-on « Mot » en swahili ?",
+        "correctAnswer": "Neno",
+        "options": [
+          "Daftari",
+          "Neno",
+          "Andika",
+          "Soma"
+        ],
+        "explain": "\"Neno\" = word; many: \"maneno\".",
+        "explainFr": "« Neno » = mot ; plusieurs : « maneno »."
+      },
+      {
+        "id": "sw-k3b1-q11",
+        "type": "multiple-choice",
+        "question": "Mwalimu: \"Someni kwa sauti.\" What must the class do?",
+        "questionFr": "Mwalimu : « Someni kwa sauti. » Que doit faire la classe ?",
+        "correctAnswer": "Read out loud",
+        "options": [
+          "Read out loud",
+          "Write quietly",
+          "Go outside",
+          "Close the books"
+        ],
+        "correctAnswerFr": "Lire à voix haute",
+        "optionsFr": [
+          "Lire à voix haute",
+          "Écrire en silence",
+          "Sortir",
+          "Fermer les livres"
+        ],
+        "explain": "\"Someni\" = read (all of you), \"kwa sauti\" = with voice: out loud.",
+        "explainFr": "« Someni » = lisez, « kwa sauti » = avec la voix : à voix haute."
+      },
+      {
+        "id": "sw-k3b1-q12",
+        "type": "type-answer",
+        "question": "Type \"Write\" in Swahili",
+        "questionFr": "Écris « Écris » en swahili",
+        "correctAnswer": "Andika",
+        "explain": "\"Andika\" = Write.",
+        "explainFr": "« Andika » = Écris."
+      },
+      {
+        "id": "sw-k3b1-q13",
+        "type": "type-answer",
+        "question": "Type \"Read\" in Swahili",
+        "questionFr": "Écris « Lis » en swahili",
+        "correctAnswer": "Soma",
+        "explain": "\"Soma\" = Read.",
+        "explainFr": "« Soma » = Lis."
+      },
+      {
+        "id": "sw-k3b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Read\" in Swahili?",
+        "questionFr": "Comment dit-on « Lis » en swahili ?",
+        "correctAnswer": "Soma",
+        "options": [
+          "Herufi",
+          "Neno",
+          "Andika",
+          "Soma"
+        ],
+        "explain": "\"Soma\" = Read.",
+        "explainFr": "« Soma » = Lis."
+      },
+      {
+        "id": "sw-k3b1-q15",
+        "type": "multiple-choice",
+        "question": "Which one do you write WITH: kalamu or daftari?",
+        "questionFr": "Avec lequel écris-tu : kalamu ou daftari ?",
+        "correctAnswer": "Kalamu",
+        "options": [
+          "Kalamu",
+          "Daftari",
+          "Herufi",
+          "Neno"
+        ],
+        "explain": "Kalamu = pen; daftari = exercise book (you write IN it).",
+        "explainFr": "Kalamu = stylo ; daftari = cahier (on écrit DEDANS)."
+      },
+      {
+        "id": "sw-k3b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pen\" in Swahili?",
+        "questionFr": "Comment dit-on « Stylo » en swahili ?",
+        "correctAnswer": "Kalamu",
+        "options": [
+          "Kalamu",
+          "Soma",
+          "Daftari",
+          "Herufi"
+        ],
+        "explain": "\"Kalamu\" = Pen.",
+        "explainFr": "« Kalamu » = Stylo."
+      },
+      {
+        "id": "sw-k3b1-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Futa ubao.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Futa ubao. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Wipe the board.",
+        "explainFr": "Efface le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Futa ubao."
+        }
+      },
+      {
+        "id": "sw-k3b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter (of the alphabet)\" in Swahili?",
+        "questionFr": "Comment dit-on « Lettre (de l'alphabet) » en swahili ?",
+        "correctAnswer": "Herufi",
+        "options": [
+          "Herufi",
+          "Soma",
+          "Neno",
+          "Andika"
+        ],
+        "explain": "\"Herufi\" = Letter (of the alphabet).",
+        "explainFr": "« Herufi » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "sw-k3b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Exercise book\" in Swahili?",
+        "questionFr": "Comment dit-on « Cahier » en swahili ?",
+        "correctAnswer": "Daftari",
+        "options": [
+          "Andika",
+          "Daftari",
+          "Neno",
+          "Soma"
+        ],
+        "explain": "\"Daftari\" = Exercise book.",
+        "explainFr": "« Daftari » = Cahier."
+      },
+      {
+        "id": "sw-k3b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Write\" in Swahili?",
+        "questionFr": "Comment dit-on « Écris » en swahili ?",
+        "correctAnswer": "Andika",
+        "options": [
+          "Herufi",
+          "Soma",
+          "Andika",
+          "Daftari"
+        ],
+        "explain": "\"Andika\" = Write.",
+        "explainFr": "« Andika » = Écris."
+      }
+    ]
+  },
+  {
+    "id": "sw-k3b-2",
+    "stageId": "swahili-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Sikilizeni! Listen, I do not understand",
+    "titleFr": "Sikilizeni ! Écoutez, je ne comprends pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3b2-q1",
+        "type": "multiple-choice",
+        "question": "The class is noisy. Mwalimu says \"Nyamazeni!\" What does she want?",
+        "questionFr": "La classe est bruyante. Mwalimu dit « Nyamazeni ! » Que veut-elle ?",
+        "correctAnswer": "Quiet",
+        "options": [
+          "Quiet",
+          "Singing",
+          "Running",
+          "Eating"
+        ],
+        "correctAnswerFr": "Du silence",
+        "optionsFr": [
+          "Du silence",
+          "Des chants",
+          "Des courses",
+          "Manger"
+        ]
+      },
+      {
+        "id": "sw-k3b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sikilizeni\" mean?",
+        "questionFr": "Que veut dire « Sikilizeni » ?",
+        "correctAnswer": "Listen (all of you)",
+        "options": [
+          "Slowly",
+          "I know",
+          "Listen (all of you)",
+          "I don't know"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Lentement",
+          "Je sais",
+          "Écoutez",
+          "Je ne sais pas"
+        ],
+        "explain": "\"Sikilizeni\" = Listen (all of you).",
+        "explainFr": "« Sikilizeni » = Écoutez."
+      },
+      {
+        "id": "sw-k3b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nyamazeni\" mean?",
+        "questionFr": "Que veut dire « Nyamazeni » ?",
+        "correctAnswer": "Be quiet (all of you)",
+        "options": [
+          "I know",
+          "Be quiet (all of you)",
+          "Slowly",
+          "I don't understand"
+        ],
+        "correctAnswerFr": "Taisez-vous",
+        "optionsFr": [
+          "Je sais",
+          "Taisez-vous",
+          "Lentement",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"Nyamazeni\" = Be quiet (all of you).",
+        "explainFr": "« Nyamazeni » = Taisez-vous."
+      },
+      {
+        "id": "sw-k3b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Sijui\" mean?",
+        "questionFr": "Que veut dire « Sijui » ?",
+        "correctAnswer": "I don't know",
+        "options": [
+          "Slowly",
+          "I don't know",
+          "I know",
+          "Be quiet (all of you)"
+        ],
+        "correctAnswerFr": "Je ne sais pas",
+        "optionsFr": [
+          "Lentement",
+          "Je ne sais pas",
+          "Je sais",
+          "Taisez-vous"
+        ],
+        "explain": "\"Sijui\" = I do not know; \"Najua\" = I know.",
+        "explainFr": "« Sijui » = je ne sais pas ; « Najua » = je sais."
+      },
+      {
+        "id": "sw-k3b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kaeni, msikilize.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kaeni, msikilize. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "\"Msikilize\" = and listen (all of you).",
+        "explainFr": "« Msikilize » = et écoutez.",
+        "act": {
+          "scene": "school",
+          "line": "Kaeni, msikilize.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "sw-k3b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Najua\" mean?",
+        "questionFr": "Que veut dire « Najua » ?",
+        "correctAnswer": "I know",
+        "options": [
+          "Listen (all of you)",
+          "I know",
+          "I don't know",
+          "I don't understand"
+        ],
+        "correctAnswerFr": "Je sais",
+        "optionsFr": [
+          "Écoutez",
+          "Je sais",
+          "Je ne sais pas",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"Najua\" = I know.",
+        "explainFr": "« Najua » = Je sais."
+      },
+      {
+        "id": "sw-k3b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Sielewi\" mean?",
+        "questionFr": "Que veut dire « Sielewi » ?",
+        "correctAnswer": "I don't understand",
+        "options": [
+          "I don't know",
+          "I don't understand",
+          "Listen (all of you)",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Je ne comprends pas",
+          "Écoutez",
+          "Lentement"
+        ],
+        "explain": "\"Sielewi\" = I don't understand.",
+        "explainFr": "« Sielewi » = Je ne comprends pas."
+      },
+      {
+        "id": "sw-k3b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Polepole\" mean?",
+        "questionFr": "Que veut dire « Polepole » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "Listen (all of you)",
+          "I don't know",
+          "I don't understand",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Lentement",
+        "optionsFr": [
+          "Écoutez",
+          "Je ne sais pas",
+          "Je ne comprends pas",
+          "Lentement"
+        ],
+        "explain": "\"Polepole\" = Slowly.",
+        "explainFr": "« Polepole » = Lentement."
+      },
+      {
+        "id": "sw-k3b2-q9",
+        "type": "multiple-choice",
+        "question": "Mwalimu asks a question and you have no idea. What do you say?",
+        "questionFr": "Mwalimu pose une question et tu n'en as aucune idée. Que dis-tu ?",
+        "correctAnswer": "Sijui",
+        "options": [
+          "Sijui",
+          "Najua",
+          "Poa",
+          "Hodi"
+        ]
+      },
+      {
+        "id": "sw-k3b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't know\" in Swahili?",
+        "questionFr": "Comment dit-on « Je ne sais pas » en swahili ?",
+        "correctAnswer": "Sijui",
+        "options": [
+          "Sielewi",
+          "Polepole",
+          "Sikilizeni",
+          "Sijui"
+        ],
+        "explain": "\"Sijui\" = I do not know; \"Najua\" = I know.",
+        "explainFr": "« Sijui » = je ne sais pas ; « Najua » = je sais."
+      },
+      {
+        "id": "sw-k3b2-q11",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Swahili",
+        "questionFr": "Écris « Taisez-vous » en swahili",
+        "correctAnswer": "Nyamazeni",
+        "explain": "\"Nyamazeni\" = Be quiet (all of you).",
+        "explainFr": "« Nyamazeni » = Taisez-vous."
+      },
+      {
+        "id": "sw-k3b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Swahili?",
+        "questionFr": "Comment dit-on « Taisez-vous » en swahili ?",
+        "correctAnswer": "Nyamazeni",
+        "options": [
+          "Najua",
+          "Sielewi",
+          "Nyamazeni",
+          "Sijui"
+        ],
+        "explain": "\"Nyamazeni\" = Be quiet (all of you).",
+        "explainFr": "« Nyamazeni » = Taisez-vous."
+      },
+      {
+        "id": "sw-k3b2-q13",
+        "type": "multiple-choice",
+        "question": "Mwalimu speaks too fast. What do you ask?",
+        "questionFr": "Mwalimu parle trop vite. Que demandes-tu ?",
+        "correctAnswer": "Polepole, tafadhali",
+        "options": [
+          "Polepole, tafadhali",
+          "Haraka, tafadhali",
+          "Kwa heri",
+          "Karibu"
+        ]
+      },
+      {
+        "id": "sw-k3b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Swahili?",
+        "questionFr": "Comment dit-on « Écoutez » en swahili ?",
+        "correctAnswer": "Sikilizeni",
+        "options": [
+          "Polepole",
+          "Sielewi",
+          "Sikilizeni",
+          "Nyamazeni"
+        ],
+        "explain": "\"Sikilizeni\" = Listen (all of you).",
+        "explainFr": "« Sikilizeni » = Écoutez."
+      },
+      {
+        "id": "sw-k3b2-q15",
+        "type": "type-answer",
+        "question": "Type \"I don't know\" in Swahili",
+        "questionFr": "Écris « Je ne sais pas » en swahili",
+        "correctAnswer": "Sijui",
+        "explain": "\"Sijui\" = I do not know; \"Najua\" = I know.",
+        "explainFr": "« Sijui » = je ne sais pas ; « Najua » = je sais."
+      },
+      {
+        "id": "sw-k3b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Swahili?",
+        "questionFr": "Comment dit-on « Je sais » en swahili ?",
+        "correctAnswer": "Najua",
+        "options": [
+          "Najua",
+          "Sikilizeni",
+          "Nyamazeni",
+          "Sijui"
+        ],
+        "explain": "\"Najua\" = I know.",
+        "explainFr": "« Najua » = Je sais."
+      },
+      {
+        "id": "sw-k3b2-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Onyesha jibu ubaoni.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Onyesha jibu ubaoni. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "Point at the answer on the board.",
+        "explainFr": "Montre la réponse au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Onyesha jibu ubaoni."
+        }
+      },
+      {
+        "id": "sw-k3b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Swahili?",
+        "questionFr": "Comment dit-on « Lentement » en swahili ?",
+        "correctAnswer": "Polepole",
+        "options": [
+          "Najua",
+          "Sijui",
+          "Sielewi",
+          "Polepole"
+        ],
+        "explain": "\"Polepole\" = Slowly.",
+        "explainFr": "« Polepole » = Lentement."
+      },
+      {
+        "id": "sw-k3b2-q19",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Swahili",
+        "questionFr": "Écris « Écoutez » en swahili",
+        "correctAnswer": "Sikilizeni",
+        "explain": "\"Sikilizeni\" = Listen (all of you).",
+        "explainFr": "« Sikilizeni » = Écoutez."
+      },
+      {
+        "id": "sw-k3b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't understand\" in Swahili?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en swahili ?",
+        "correctAnswer": "Sielewi",
+        "options": [
+          "Najua",
+          "Sielewi",
+          "Sijui",
+          "Sikilizeni"
+        ],
+        "explain": "\"Sielewi\" = I don't understand.",
+        "explainFr": "« Sielewi » = Je ne comprends pas."
+      }
+    ]
+  },
+  {
+    "id": "sw-k3b-3",
+    "stageId": "swahili-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Swali na jibu: questions and answers",
+    "titleFr": "Swali na jibu : questions et réponses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3b3-q1",
+        "type": "multiple-choice",
+        "question": "You want to ask Mwalimu something. What do you say first?",
+        "questionFr": "Tu veux demander quelque chose à Mwalimu. Que dis-tu d'abord ?",
+        "correctAnswer": "Naomba kuuliza swali",
+        "options": [
+          "Naomba kuuliza swali",
+          "Nyamazeni",
+          "Kwa heri",
+          "Lala salama"
+        ],
+        "explain": "\"Naomba kuuliza swali\" = may I ask a question.",
+        "explainFr": "« Naomba kuuliza swali » = puis-je poser une question."
+      },
+      {
+        "id": "sw-k3b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Swali\" mean?",
+        "questionFr": "Que veut dire « Swali » ?",
+        "correctAnswer": "Question",
+        "options": [
+          "Ask",
+          "Mistake",
+          "Question",
+          "Answer"
+        ],
+        "correctAnswerFr": "Question",
+        "optionsFr": [
+          "Demande",
+          "Erreur",
+          "Question",
+          "Réponse"
+        ],
+        "explain": "\"Swali\" = Question.",
+        "explainFr": "« Swali » = Question."
+      },
+      {
+        "id": "sw-k3b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Jibu\" mean?",
+        "questionFr": "Que veut dire « Jibu » ?",
+        "correctAnswer": "Answer",
+        "options": [
+          "Mistake",
+          "Right, OK",
+          "Question",
+          "Answer"
+        ],
+        "correctAnswerFr": "Réponse",
+        "optionsFr": [
+          "Erreur",
+          "C'est juste, d'accord",
+          "Question",
+          "Réponse"
+        ],
+        "explain": "\"Jibu\" = Answer.",
+        "explainFr": "« Jibu » = Réponse."
+      },
+      {
+        "id": "sw-k3b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Sawa\" mean?",
+        "questionFr": "Que veut dire « Sawa » ?",
+        "correctAnswer": "Right, OK",
+        "options": [
+          "Mistake",
+          "Ask",
+          "Right, OK",
+          "Question"
+        ],
+        "correctAnswerFr": "C'est juste, d'accord",
+        "optionsFr": [
+          "Erreur",
+          "Demande",
+          "C'est juste, d'accord",
+          "Question"
+        ],
+        "explain": "\"Sawa\" = Right, OK.",
+        "explainFr": "« Sawa » = C'est juste, d'accord."
+      },
+      {
+        "id": "sw-k3b3-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Una swali? Simama.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Una swali? Simama. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Una swali?\" = do you have a question? Stand to ask it.",
+        "explainFr": "« Una swali ? » = tu as une question ? Lève-toi pour la poser.",
+        "act": {
+          "scene": "school",
+          "line": "Una swali? Simama."
+        }
+      },
+      {
+        "id": "sw-k3b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kosa\" mean?",
+        "questionFr": "Que veut dire « Kosa » ?",
+        "correctAnswer": "Mistake",
+        "options": [
+          "Mistake",
+          "Try again",
+          "Question",
+          "Right, OK"
+        ],
+        "correctAnswerFr": "Erreur",
+        "optionsFr": [
+          "Erreur",
+          "Réessaie",
+          "Question",
+          "C'est juste, d'accord"
+        ],
+        "explain": "\"Kosa\" = Mistake.",
+        "explainFr": "« Kosa » = Erreur."
+      },
+      {
+        "id": "sw-k3b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Uliza\" mean?",
+        "questionFr": "Que veut dire « Uliza » ?",
+        "correctAnswer": "Ask",
+        "options": [
+          "Mistake",
+          "Try again",
+          "Answer",
+          "Ask"
+        ],
+        "correctAnswerFr": "Demande",
+        "optionsFr": [
+          "Erreur",
+          "Réessaie",
+          "Réponse",
+          "Demande"
+        ],
+        "explain": "\"Uliza\" = Ask.",
+        "explainFr": "« Uliza » = Demande."
+      },
+      {
+        "id": "sw-k3b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Jaribu tena\" mean?",
+        "questionFr": "Que veut dire « Jaribu tena » ?",
+        "correctAnswer": "Try again",
+        "options": [
+          "Try again",
+          "Right, OK",
+          "Answer",
+          "Mistake"
+        ],
+        "correctAnswerFr": "Réessaie",
+        "optionsFr": [
+          "Réessaie",
+          "C'est juste, d'accord",
+          "Réponse",
+          "Erreur"
+        ],
+        "explain": "\"Jaribu tena\" = Try again.",
+        "explainFr": "« Jaribu tena » = Réessaie."
+      },
+      {
+        "id": "sw-k3b3-q9",
+        "type": "multiple-choice",
+        "question": "You answer and Mwalimu says \"Sawa kabisa!\" Was it right?",
+        "questionFr": "Tu réponds et Mwalimu dit « Sawa kabisa ! » Était-ce juste ?",
+        "correctAnswer": "Yes, exactly right",
+        "options": [
+          "Yes, exactly right",
+          "No, it was wrong",
+          "She did not hear",
+          "It is home time"
+        ],
+        "correctAnswerFr": "Oui, tout à fait juste",
+        "optionsFr": [
+          "Oui, tout à fait juste",
+          "Non, c'était faux",
+          "Elle n'a pas entendu",
+          "C'est l'heure de rentrer"
+        ]
+      },
+      {
+        "id": "sw-k3b3-q10",
+        "type": "type-answer",
+        "question": "Type \"Answer\" in Swahili",
+        "questionFr": "Écris « Réponse » en swahili",
+        "correctAnswer": "Jibu",
+        "explain": "\"Jibu\" = Answer.",
+        "explainFr": "« Jibu » = Réponse."
+      },
+      {
+        "id": "sw-k3b3-q11",
+        "type": "type-answer",
+        "question": "Type \"Right, OK\" in Swahili",
+        "questionFr": "Écris « C'est juste, d'accord » en swahili",
+        "correctAnswer": "Sawa",
+        "explain": "\"Sawa\" = Right, OK.",
+        "explainFr": "« Sawa » = C'est juste, d'accord."
+      },
+      {
+        "id": "sw-k3b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Right, OK\" in Swahili?",
+        "questionFr": "Comment dit-on « C'est juste, d'accord » en swahili ?",
+        "correctAnswer": "Sawa",
+        "options": [
+          "Jaribu tena",
+          "Sawa",
+          "Uliza",
+          "Jibu"
+        ],
+        "explain": "\"Sawa\" = Right, OK.",
+        "explainFr": "« Sawa » = C'est juste, d'accord."
+      },
+      {
+        "id": "sw-k3b3-q13",
+        "type": "multiple-choice",
+        "question": "Juma makes a mistake. Mwalimu says \"Si kitu.\" What does she mean?",
+        "questionFr": "Juma fait une erreur. Mwalimu dit « Si kitu. » Que veut-elle dire ?",
+        "correctAnswer": "It's nothing, don't worry",
+        "options": [
+          "It's nothing, don't worry",
+          "Go home",
+          "Be quiet",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Ce n'est rien, pas de souci",
+        "optionsFr": [
+          "Ce n'est rien, pas de souci",
+          "Rentre",
+          "Tais-toi",
+          "Assieds-toi"
+        ]
+      },
+      {
+        "id": "sw-k3b3-q14",
+        "type": "type-answer",
+        "question": "Type \"Question\" in Swahili",
+        "questionFr": "Écris « Question » en swahili",
+        "correctAnswer": "Swali",
+        "explain": "\"Swali\" = Question.",
+        "explainFr": "« Swali » = Question."
+      },
+      {
+        "id": "sw-k3b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ask\" in Swahili?",
+        "questionFr": "Comment dit-on « Demande » en swahili ?",
+        "correctAnswer": "Uliza",
+        "options": [
+          "Sawa",
+          "Jaribu tena",
+          "Uliza",
+          "Swali"
+        ],
+        "explain": "\"Uliza\" = Ask.",
+        "explainFr": "« Uliza » = Demande."
+      },
+      {
+        "id": "sw-k3b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mistake\" in Swahili?",
+        "questionFr": "Comment dit-on « Erreur » en swahili ?",
+        "correctAnswer": "Kosa",
+        "options": [
+          "Sawa",
+          "Swali",
+          "Uliza",
+          "Kosa"
+        ],
+        "explain": "\"Kosa\" = Mistake.",
+        "explainFr": "« Kosa » = Erreur."
+      },
+      {
+        "id": "sw-k3b3-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Andika jibu ubaoni.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Andika jibu ubaoni. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Write the answer on the board.",
+        "explainFr": "Écris la réponse au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Andika jibu ubaoni.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "sw-k3b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Answer\" in Swahili?",
+        "questionFr": "Comment dit-on « Réponse » en swahili ?",
+        "correctAnswer": "Jibu",
+        "options": [
+          "Kosa",
+          "Jibu",
+          "Swali",
+          "Jaribu tena"
+        ],
+        "explain": "\"Jibu\" = Answer.",
+        "explainFr": "« Jibu » = Réponse."
+      },
+      {
+        "id": "sw-k3b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Question\" in Swahili?",
+        "questionFr": "Comment dit-on « Question » en swahili ?",
+        "correctAnswer": "Swali",
+        "options": [
+          "Jibu",
+          "Kosa",
+          "Swali",
+          "Sawa"
+        ],
+        "explain": "\"Swali\" = Question.",
+        "explainFr": "« Swali » = Question."
+      },
+      {
+        "id": "sw-k3b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Try again\" in Swahili?",
+        "questionFr": "Comment dit-on « Réessaie » en swahili ?",
+        "correctAnswer": "Jaribu tena",
+        "options": [
+          "Kosa",
+          "Jibu",
+          "Jaribu tena",
+          "Uliza"
+        ],
+        "explain": "\"Jaribu tena\" = Try again.",
+        "explainFr": "« Jaribu tena » = Réessaie."
+      }
+    ]
+  },
+  {
+    "id": "sw-k3b-4",
+    "stageId": "swahili-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Vitu vya shule: school things",
+    "titleFr": "Vitu vya shule : les affaires d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3b4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Meza\" mean?",
+        "questionFr": "Que veut dire « Meza » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Table",
+          "Break time",
+          "Eraser",
+          "Pencil"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Table",
+          "Récréation",
+          "Gomme",
+          "Crayon"
+        ],
+        "explain": "\"Meza\" = Table.",
+        "explainFr": "« Meza » = Table."
+      },
+      {
+        "id": "sw-k3b4-q2",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Chukua mkoba, utoe penseli.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Chukua mkoba, utoe penseli. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Utoe\" = and take out. First, take your bag.",
+        "explainFr": "« Utoe » = et sors. D'abord, prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Chukua mkoba, utoe penseli."
+        }
+      },
+      {
+        "id": "sw-k3b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kifutio\" mean?",
+        "questionFr": "Que veut dire « Kifutio » ?",
+        "correctAnswer": "Eraser",
+        "options": [
+          "Eraser",
+          "Bell",
+          "Ruler",
+          "Pencil"
+        ],
+        "correctAnswerFr": "Gomme",
+        "optionsFr": [
+          "Gomme",
+          "Cloche",
+          "Règle",
+          "Crayon"
+        ],
+        "explain": "\"Kifutio\" = Eraser.",
+        "explainFr": "« Kifutio » = Gomme."
+      },
+      {
+        "id": "sw-k3b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Rula\" mean?",
+        "questionFr": "Que veut dire « Rula » ?",
+        "correctAnswer": "Ruler",
+        "options": [
+          "Table",
+          "Break time",
+          "Eraser",
+          "Ruler"
+        ],
+        "correctAnswerFr": "Règle",
+        "optionsFr": [
+          "Table",
+          "Récréation",
+          "Gomme",
+          "Règle"
+        ],
+        "explain": "\"Rula\" = Ruler.",
+        "explainFr": "« Rula » = Règle."
+      },
+      {
+        "id": "sw-k3b4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Penseli\" mean?",
+        "questionFr": "Que veut dire « Penseli » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "Eraser",
+          "Ruler",
+          "Bell",
+          "Pencil"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Gomme",
+          "Règle",
+          "Cloche",
+          "Crayon"
+        ],
+        "explain": "\"Penseli\" = Pencil.",
+        "explainFr": "« Penseli » = Crayon."
+      },
+      {
+        "id": "sw-k3b4-q6",
+        "type": "multiple-choice",
+        "question": "The kengele rings at 10. What time is it?",
+        "questionFr": "La kengele sonne à 10 h. Quelle heure est-ce ?",
+        "correctAnswer": "Break time",
+        "options": [
+          "Break time",
+          "Bedtime",
+          "Market day",
+          "Prayer time"
+        ],
+        "correctAnswerFr": "La récréation",
+        "optionsFr": [
+          "La récréation",
+          "L'heure du coucher",
+          "Jour de marché",
+          "L'heure de la prière"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Kengele! Mapumziko!",
+          "wave": true,
+          "reply": "Twende!"
+        }
+      },
+      {
+        "id": "sw-k3b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mapumziko\" mean?",
+        "questionFr": "Que veut dire « Mapumziko » ?",
+        "correctAnswer": "Break time",
+        "options": [
+          "Pencil",
+          "Break time",
+          "Eraser",
+          "Bell"
+        ],
+        "correctAnswerFr": "Récréation",
+        "optionsFr": [
+          "Crayon",
+          "Récréation",
+          "Gomme",
+          "Cloche"
+        ],
+        "explain": "\"Mapumziko\" = Break time.",
+        "explainFr": "« Mapumziko » = Récréation."
+      },
+      {
+        "id": "sw-k3b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kengele\" mean?",
+        "questionFr": "Que veut dire « Kengele » ?",
+        "correctAnswer": "Bell",
+        "options": [
+          "Bell",
+          "Table",
+          "Pencil",
+          "Ruler"
+        ],
+        "correctAnswerFr": "Cloche",
+        "optionsFr": [
+          "Cloche",
+          "Table",
+          "Crayon",
+          "Règle"
+        ],
+        "explain": "\"Kengele\" = Bell.",
+        "explainFr": "« Kengele » = Cloche."
+      },
+      {
+        "id": "sw-k3b4-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ruler\" in Swahili?",
+        "questionFr": "Comment dit-on « Règle » en swahili ?",
+        "correctAnswer": "Rula",
+        "options": [
+          "Meza",
+          "Rula",
+          "Mapumziko",
+          "Kengele"
+        ],
+        "explain": "\"Rula\" = Ruler.",
+        "explainFr": "« Rula » = Règle."
+      },
+      {
+        "id": "sw-k3b4-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fungua kitabu cha hadithi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fungua kitabu cha hadithi. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Kitabu cha hadithi\" = storybook.",
+        "explainFr": "« Kitabu cha hadithi » = livre d'histoires.",
+        "act": {
+          "scene": "school",
+          "line": "Fungua kitabu cha hadithi."
+        }
+      },
+      {
+        "id": "sw-k3b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bell\" in Swahili?",
+        "questionFr": "Comment dit-on « Cloche » en swahili ?",
+        "correctAnswer": "Kengele",
+        "options": [
+          "Kengele",
+          "Mapumziko",
+          "Kifutio",
+          "Penseli"
+        ],
+        "explain": "\"Kengele\" = Bell.",
+        "explainFr": "« Kengele » = Cloche."
+      },
+      {
+        "id": "sw-k3b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eraser\" in Swahili?",
+        "questionFr": "Comment dit-on « Gomme » en swahili ?",
+        "correctAnswer": "Kifutio",
+        "options": [
+          "Mapumziko",
+          "Penseli",
+          "Kengele",
+          "Kifutio"
+        ],
+        "explain": "\"Kifutio\" = Eraser.",
+        "explainFr": "« Kifutio » = Gomme."
+      },
+      {
+        "id": "sw-k3b4-q13",
+        "type": "type-answer",
+        "question": "Type \"Ruler\" in Swahili",
+        "questionFr": "Écris « Règle » en swahili",
+        "correctAnswer": "Rula",
+        "explain": "\"Rula\" = Ruler.",
+        "explainFr": "« Rula » = Règle."
+      },
+      {
+        "id": "sw-k3b4-q14",
+        "type": "multiple-choice",
+        "question": "You wrote a wrong letter. What do you need?",
+        "questionFr": "Tu as écrit une mauvaise lettre. De quoi as-tu besoin ?",
+        "correctAnswer": "Kifutio",
+        "options": [
+          "Kifutio",
+          "Rula",
+          "Meza",
+          "Kengele"
+        ]
+      },
+      {
+        "id": "sw-k3b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Break time\" in Swahili?",
+        "questionFr": "Comment dit-on « Récréation » en swahili ?",
+        "correctAnswer": "Mapumziko",
+        "options": [
+          "Rula",
+          "Mapumziko",
+          "Penseli",
+          "Meza"
+        ],
+        "explain": "\"Mapumziko\" = Break time.",
+        "explainFr": "« Mapumziko » = Récréation."
+      },
+      {
+        "id": "sw-k3b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Eraser\" in Swahili",
+        "questionFr": "Écris « Gomme » en swahili",
+        "correctAnswer": "Kifutio",
+        "explain": "\"Kifutio\" = Eraser.",
+        "explainFr": "« Kifutio » = Gomme."
+      },
+      {
+        "id": "sw-k3b4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Swahili?",
+        "questionFr": "Comment dit-on « Table » en swahili ?",
+        "correctAnswer": "Meza",
+        "options": [
+          "Meza",
+          "Kengele",
+          "Kifutio",
+          "Penseli"
+        ],
+        "explain": "\"Meza\" = Table.",
+        "explainFr": "« Meza » = Table."
+      },
+      {
+        "id": "sw-k3b4-q18",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Simama, utoke darasani.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Simama, utoke darasani. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Utoke darasani\" = and go out of the class. Stand up first!",
+        "explainFr": "« Utoke darasani » = et sors de la classe. Lève-toi d'abord !",
+        "act": {
+          "scene": "school",
+          "line": "Simama, utoke darasani."
+        }
+      },
+      {
+        "id": "sw-k3b4-q19",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Swahili",
+        "questionFr": "Écris « Table » en swahili",
+        "correctAnswer": "Meza",
+        "explain": "\"Meza\" = Table.",
+        "explainFr": "« Meza » = Table."
+      },
+      {
+        "id": "sw-k3b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Swahili?",
+        "questionFr": "Comment dit-on « Crayon » en swahili ?",
+        "correctAnswer": "Penseli",
+        "options": [
+          "Mapumziko",
+          "Kengele",
+          "Penseli",
+          "Meza"
+        ],
+        "explain": "\"Penseli\" = Pencil.",
+        "explainFr": "« Penseli » = Crayon."
+      }
+    ]
+  },
+  {
+    "id": "sw-k3b-5",
+    "stageId": "swahili-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the classroom chest",
+    "titleFr": "Révision : le coffre de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3b5-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fungua kitabu cha hadithi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fungua kitabu cha hadithi. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Kitabu cha hadithi\" = storybook.",
+        "explainFr": "« Kitabu cha hadithi » = livre d'histoires.",
+        "act": {
+          "scene": "school",
+          "line": "Fungua kitabu cha hadithi."
+        }
+      },
+      {
+        "id": "sw-k3b5-q2",
+        "type": "multiple-choice",
+        "question": "Mwalimu speaks too fast. What do you ask?",
+        "questionFr": "Mwalimu parle trop vite. Que demandes-tu ?",
+        "correctAnswer": "Polepole, tafadhali",
+        "options": [
+          "Polepole, tafadhali",
+          "Haraka, tafadhali",
+          "Kwa heri",
+          "Karibu"
+        ]
+      },
+      {
+        "id": "sw-k3b5-q3",
+        "type": "type-answer",
+        "question": "Type \"Question\" in Swahili",
+        "questionFr": "Écris « Question » en swahili",
+        "correctAnswer": "Swali",
+        "explain": "\"Swali\" = Question.",
+        "explainFr": "« Swali » = Question."
+      },
+      {
+        "id": "sw-k3b5-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fungua kitabu, ukisome.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fungua kitabu, ukisome. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Ukisome\" = and read it.",
+        "explainFr": "« Ukisome » = et lis-le.",
+        "act": {
+          "scene": "school",
+          "line": "Fungua kitabu, ukisome."
+        }
+      },
+      {
+        "id": "sw-k3b5-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kaeni, msikilize.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kaeni, msikilize. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "\"Msikilize\" = and listen (all of you).",
+        "explainFr": "« Msikilize » = et écoutez.",
+        "act": {
+          "scene": "school",
+          "line": "Kaeni, msikilize.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "sw-k3b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Andika\" mean?",
+        "questionFr": "Que veut dire « Andika » ?",
+        "correctAnswer": "Write",
+        "options": [
+          "Word",
+          "Exercise book",
+          "Write",
+          "Letter (of the alphabet)"
+        ],
+        "correctAnswerFr": "Écris",
+        "optionsFr": [
+          "Mot",
+          "Cahier",
+          "Écris",
+          "Lettre (de l'alphabet)"
+        ],
+        "explain": "\"Andika\" = Write.",
+        "explainFr": "« Andika » = Écris."
+      },
+      {
+        "id": "sw-k3b5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Swahili?",
+        "questionFr": "Comment dit-on « Écoutez » en swahili ?",
+        "correctAnswer": "Sikilizeni",
+        "options": [
+          "Polepole",
+          "Sielewi",
+          "Sikilizeni",
+          "Nyamazeni"
+        ],
+        "explain": "\"Sikilizeni\" = Listen (all of you).",
+        "explainFr": "« Sikilizeni » = Écoutez."
+      },
+      {
+        "id": "sw-k3b5-q8",
+        "type": "type-answer",
+        "question": "Type \"Right, OK\" in Swahili",
+        "questionFr": "Écris « C'est juste, d'accord » en swahili",
+        "correctAnswer": "Sawa",
+        "explain": "\"Sawa\" = Right, OK.",
+        "explainFr": "« Sawa » = C'est juste, d'accord."
+      },
+      {
+        "id": "sw-k3b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Jaribu tena\" mean?",
+        "questionFr": "Que veut dire « Jaribu tena » ?",
+        "correctAnswer": "Try again",
+        "options": [
+          "Try again",
+          "Right, OK",
+          "Answer",
+          "Mistake"
+        ],
+        "correctAnswerFr": "Réessaie",
+        "optionsFr": [
+          "Réessaie",
+          "C'est juste, d'accord",
+          "Réponse",
+          "Erreur"
+        ],
+        "explain": "\"Jaribu tena\" = Try again.",
+        "explainFr": "« Jaribu tena » = Réessaie."
+      },
+      {
+        "id": "sw-k3b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Mapumziko\" mean?",
+        "questionFr": "Que veut dire « Mapumziko » ?",
+        "correctAnswer": "Break time",
+        "options": [
+          "Pencil",
+          "Break time",
+          "Eraser",
+          "Bell"
+        ],
+        "correctAnswerFr": "Récréation",
+        "optionsFr": [
+          "Crayon",
+          "Récréation",
+          "Gomme",
+          "Cloche"
+        ],
+        "explain": "\"Mapumziko\" = Break time.",
+        "explainFr": "« Mapumziko » = Récréation."
+      },
+      {
+        "id": "sw-k3b5-q11",
+        "type": "type-answer",
+        "question": "Type \"Write\" in Swahili",
+        "questionFr": "Écris « Écris » en swahili",
+        "correctAnswer": "Andika",
+        "explain": "\"Andika\" = Write.",
+        "explainFr": "« Andika » = Écris."
+      },
+      {
+        "id": "sw-k3b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mistake\" in Swahili?",
+        "questionFr": "Comment dit-on « Erreur » en swahili ?",
+        "correctAnswer": "Kosa",
+        "options": [
+          "Sawa",
+          "Swali",
+          "Uliza",
+          "Kosa"
+        ],
+        "explain": "\"Kosa\" = Mistake.",
+        "explainFr": "« Kosa » = Erreur."
+      },
+      {
+        "id": "sw-k3b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter (of the alphabet)\" in Swahili?",
+        "questionFr": "Comment dit-on « Lettre (de l'alphabet) » en swahili ?",
+        "correctAnswer": "Herufi",
+        "options": [
+          "Herufi",
+          "Soma",
+          "Neno",
+          "Andika"
+        ],
+        "explain": "\"Herufi\" = Letter (of the alphabet).",
+        "explainFr": "« Herufi » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "sw-k3b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Sielewi\" mean?",
+        "questionFr": "Que veut dire « Sielewi » ?",
+        "correctAnswer": "I don't understand",
+        "options": [
+          "I don't know",
+          "I don't understand",
+          "Listen (all of you)",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Je ne comprends pas",
+          "Écoutez",
+          "Lentement"
+        ],
+        "explain": "\"Sielewi\" = I don't understand.",
+        "explainFr": "« Sielewi » = Je ne comprends pas."
+      },
+      {
+        "id": "sw-k3b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Break time\" in Swahili?",
+        "questionFr": "Comment dit-on « Récréation » en swahili ?",
+        "correctAnswer": "Mapumziko",
+        "options": [
+          "Rula",
+          "Mapumziko",
+          "Penseli",
+          "Meza"
+        ],
+        "explain": "\"Mapumziko\" = Break time.",
+        "explainFr": "« Mapumziko » = Récréation."
+      },
+      {
+        "id": "sw-k3b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Swahili?",
+        "questionFr": "Comment dit-on « Je sais » en swahili ?",
+        "correctAnswer": "Najua",
+        "options": [
+          "Najua",
+          "Sikilizeni",
+          "Nyamazeni",
+          "Sijui"
+        ],
+        "explain": "\"Najua\" = I know.",
+        "explainFr": "« Najua » = Je sais."
+      },
+      {
+        "id": "sw-k3b5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Herufi\" mean?",
+        "questionFr": "Que veut dire « Herufi » ?",
+        "correctAnswer": "Letter (of the alphabet)",
+        "options": [
+          "Exercise book",
+          "Letter (of the alphabet)",
+          "Read",
+          "Write"
+        ],
+        "correctAnswerFr": "Lettre (de l'alphabet)",
+        "optionsFr": [
+          "Cahier",
+          "Lettre (de l'alphabet)",
+          "Lis",
+          "Écris"
+        ],
+        "explain": "\"Herufi\" = Letter (of the alphabet).",
+        "explainFr": "« Herufi » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "sw-k3b5-q18",
+        "type": "type-answer",
+        "question": "Type \"Ruler\" in Swahili",
+        "questionFr": "Écris « Règle » en swahili",
+        "correctAnswer": "Rula",
+        "explain": "\"Rula\" = Ruler.",
+        "explainFr": "« Rula » = Règle."
+      },
+      {
+        "id": "sw-k3b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eraser\" in Swahili?",
+        "questionFr": "Comment dit-on « Gomme » en swahili ?",
+        "correctAnswer": "Kifutio",
+        "options": [
+          "Mapumziko",
+          "Penseli",
+          "Kengele",
+          "Kifutio"
+        ],
+        "explain": "\"Kifutio\" = Eraser.",
+        "explainFr": "« Kifutio » = Gomme."
+      },
+      {
+        "id": "sw-k3b5-q20",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Andika jibu ubaoni.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Andika jibu ubaoni. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Write the answer on the board.",
+        "explainFr": "Écris la réponse au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Andika jibu ubaoni.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sw-k3b-6",
+    "stageId": "swahili-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Darasani: a day in class",
+    "titleFr": "Darasani : une journée en classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3b6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Habari za asubuhi! Kaeni.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Habari za asubuhi! Kaeni. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Class starts.",
+        "explainFr": "La classe commence.",
+        "act": {
+          "scene": "school",
+          "line": "Habari za asubuhi! Kaeni.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "sw-k3b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bell\" in Swahili?",
+        "questionFr": "Comment dit-on « Cloche » en swahili ?",
+        "correctAnswer": "Kengele",
+        "options": [
+          "Kengele",
+          "Mapumziko",
+          "Kifutio",
+          "Penseli"
+        ],
+        "explain": "\"Kengele\" = Bell.",
+        "explainFr": "« Kengele » = Cloche."
+      },
+      {
+        "id": "sw-k3b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Read\" in Swahili?",
+        "questionFr": "Comment dit-on « Lis » en swahili ?",
+        "correctAnswer": "Soma",
+        "options": [
+          "Herufi",
+          "Neno",
+          "Andika",
+          "Soma"
+        ],
+        "explain": "\"Soma\" = Read.",
+        "explainFr": "« Soma » = Lis."
+      },
+      {
+        "id": "sw-k3b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fungua kitabu, ukisome.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fungua kitabu, ukisome. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Reading time.",
+        "explainFr": "L'heure de la lecture.",
+        "act": {
+          "scene": "school",
+          "line": "Fungua kitabu, ukisome."
+        }
+      },
+      {
+        "id": "sw-k3b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Question\" in Swahili?",
+        "questionFr": "Comment dit-on « Question » en swahili ?",
+        "correctAnswer": "Swali",
+        "options": [
+          "Jibu",
+          "Kosa",
+          "Swali",
+          "Sawa"
+        ],
+        "explain": "\"Swali\" = Question.",
+        "explainFr": "« Swali » = Question."
+      },
+      {
+        "id": "sw-k3b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Jaribu tena\" mean?",
+        "questionFr": "Que veut dire « Jaribu tena » ?",
+        "correctAnswer": "Try again",
+        "options": [
+          "Try again",
+          "Right, OK",
+          "Answer",
+          "Mistake"
+        ],
+        "correctAnswerFr": "Réessaie",
+        "optionsFr": [
+          "Réessaie",
+          "C'est juste, d'accord",
+          "Réponse",
+          "Erreur"
+        ],
+        "explain": "\"Jaribu tena\" = Try again.",
+        "explainFr": "« Jaribu tena » = Réessaie."
+      },
+      {
+        "id": "sw-k3b6-q7",
+        "type": "multiple-choice",
+        "question": "Mwalimu: \"Nini maana ya neno ubao?\" What is she asking?",
+        "questionFr": "Mwalimu : « Nini maana ya neno ubao ? » Que demande-t-elle ?",
+        "correctAnswer": "What the word ubao means",
+        "options": [
+          "What the word ubao means",
+          "Where the board is",
+          "Who wrote it",
+          "How old you are"
+        ],
+        "correctAnswerFr": "Ce que veut dire le mot ubao",
+        "optionsFr": [
+          "Ce que veut dire le mot ubao",
+          "Où est le tableau",
+          "Qui l'a écrit",
+          "Quel âge tu as"
+        ]
+      },
+      {
+        "id": "sw-k3b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Swahili?",
+        "questionFr": "Comment dit-on « Table » en swahili ?",
+        "correctAnswer": "Meza",
+        "options": [
+          "Meza",
+          "Kengele",
+          "Kifutio",
+          "Penseli"
+        ],
+        "explain": "\"Meza\" = Table.",
+        "explainFr": "« Meza » = Table."
+      },
+      {
+        "id": "sw-k3b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Nyamazeni\" mean?",
+        "questionFr": "Que veut dire « Nyamazeni » ?",
+        "correctAnswer": "Be quiet (all of you)",
+        "options": [
+          "I know",
+          "Be quiet (all of you)",
+          "Slowly",
+          "I don't understand"
+        ],
+        "correctAnswerFr": "Taisez-vous",
+        "optionsFr": [
+          "Je sais",
+          "Taisez-vous",
+          "Lentement",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"Nyamazeni\" = Be quiet (all of you).",
+        "explainFr": "« Nyamazeni » = Taisez-vous."
+      },
+      {
+        "id": "sw-k3b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Andika jina lako ubaoni.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Andika jina lako ubaoni. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Your turn at the board.",
+        "explainFr": "Ton tour au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Andika jina lako ubaoni.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "sw-k3b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Neno\" mean?",
+        "questionFr": "Que veut dire « Neno » ?",
+        "correctAnswer": "Word",
+        "options": [
+          "Word",
+          "Letter (of the alphabet)",
+          "Pen",
+          "Exercise book"
+        ],
+        "correctAnswerFr": "Mot",
+        "optionsFr": [
+          "Mot",
+          "Lettre (de l'alphabet)",
+          "Stylo",
+          "Cahier"
+        ],
+        "explain": "\"Neno\" = word; many: \"maneno\".",
+        "explainFr": "« Neno » = mot ; plusieurs : « maneno »."
+      },
+      {
+        "id": "sw-k3b6-q12",
+        "type": "type-answer",
+        "question": "Type \"Read\" in Swahili",
+        "questionFr": "Écris « Lis » en swahili",
+        "correctAnswer": "Soma",
+        "explain": "\"Soma\" = Read.",
+        "explainFr": "« Soma » = Lis."
+      },
+      {
+        "id": "sw-k3b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Futa ubao, tafadhali.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Futa ubao, tafadhali. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Clean the board.",
+        "explainFr": "Efface le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Futa ubao, tafadhali."
+        }
+      },
+      {
+        "id": "sw-k3b6-q14",
+        "type": "type-answer",
+        "question": "Type \"I don't know\" in Swahili",
+        "questionFr": "Écris « Je ne sais pas » en swahili",
+        "correctAnswer": "Sijui",
+        "explain": "\"Sijui\" = I do not know; \"Najua\" = I know.",
+        "explainFr": "« Sijui » = je ne sais pas ; « Najua » = je sais."
+      },
+      {
+        "id": "sw-k3b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't understand\" in Swahili?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en swahili ?",
+        "correctAnswer": "Sielewi",
+        "options": [
+          "Najua",
+          "Sielewi",
+          "Sijui",
+          "Sikilizeni"
+        ],
+        "explain": "\"Sielewi\" = I don't understand.",
+        "explainFr": "« Sielewi » = Je ne comprends pas."
+      },
+      {
+        "id": "sw-k3b6-q16",
+        "type": "multiple-choice",
+        "question": "Kengele! What does Juma shout?",
+        "questionFr": "Kengele ! Que crie Juma ?",
+        "correctAnswer": "Mapumziko!",
+        "options": [
+          "Mapumziko!",
+          "Nyamazeni!",
+          "Sijui!",
+          "Hodi!"
+        ]
+      },
+      {
+        "id": "sw-k3b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Break time\" in Swahili?",
+        "questionFr": "Comment dit-on « Récréation » en swahili ?",
+        "correctAnswer": "Mapumziko",
+        "options": [
+          "Rula",
+          "Mapumziko",
+          "Penseli",
+          "Meza"
+        ],
+        "explain": "\"Mapumziko\" = Break time.",
+        "explainFr": "« Mapumziko » = Récréation."
+      },
+      {
+        "id": "sw-k3b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Jibu\" mean?",
+        "questionFr": "Que veut dire « Jibu » ?",
+        "correctAnswer": "Answer",
+        "options": [
+          "Mistake",
+          "Right, OK",
+          "Question",
+          "Answer"
+        ],
+        "correctAnswerFr": "Réponse",
+        "optionsFr": [
+          "Erreur",
+          "C'est juste, d'accord",
+          "Question",
+          "Réponse"
+        ],
+        "explain": "\"Jibu\" = Answer.",
+        "explainFr": "« Jibu » = Réponse."
+      },
+      {
+        "id": "sw-k3b6-q19",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kwa herini! Chukua mkoba wako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kwa herini! Chukua mkoba wako. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Home time.",
+        "explainFr": "L'heure de rentrer.",
+        "act": {
+          "scene": "school",
+          "line": "Kwa herini! Chukua mkoba wako."
+        }
+      },
+      {
+        "id": "sw-k3b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Daftari\" mean?",
+        "questionFr": "Que veut dire « Daftari » ?",
+        "correctAnswer": "Exercise book",
+        "options": [
+          "Pen",
+          "Exercise book",
+          "Word",
+          "Write"
+        ],
+        "correctAnswerFr": "Cahier",
+        "optionsFr": [
+          "Stylo",
+          "Cahier",
+          "Mot",
+          "Écris"
+        ],
+        "explain": "\"Daftari\" = Exercise book.",
+        "explainFr": "« Daftari » = Cahier."
+      }
+    ]
+  },
+  {
+    "id": "sw-k3b-7",
+    "stageId": "swahili-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Mtihani wa darasa: the classroom test",
+    "titleFr": "Mtihani wa darasa : l'épreuve de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3b7-q1",
+        "type": "multiple-choice",
+        "question": "The classroom test. Mwalimu asks something you do not understand. What do you say?",
+        "questionFr": "L'épreuve de la classe. Mwalimu demande quelque chose que tu ne comprends pas. Que dis-tu ?",
+        "correctAnswer": "Sielewi, tafadhali rudia",
+        "options": [
+          "Sielewi, tafadhali rudia",
+          "Nyamazeni",
+          "Mapumziko",
+          "Kwa heri"
+        ]
+      },
+      {
+        "id": "sw-k3b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pen\" in Swahili?",
+        "questionFr": "Comment dit-on « Stylo » en swahili ?",
+        "correctAnswer": "Kalamu",
+        "options": [
+          "Kalamu",
+          "Soma",
+          "Daftari",
+          "Herufi"
+        ],
+        "explain": "\"Kalamu\" = Pen.",
+        "explainFr": "« Kalamu » = Stylo."
+      },
+      {
+        "id": "sw-k3b7-m2",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Swahili",
+        "questionFr": "Écris « Taisez-vous » en swahili",
+        "correctAnswer": "Nyamazeni",
+        "explain": "\"Nyamazeni\" = Be quiet (all of you).",
+        "explainFr": "« Nyamazeni » = Taisez-vous."
+      },
+      {
+        "id": "sw-k3b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Mapumziko\" mean?",
+        "questionFr": "Que veut dire « Mapumziko » ?",
+        "correctAnswer": "Break time",
+        "options": [
+          "Pencil",
+          "Break time",
+          "Eraser",
+          "Bell"
+        ],
+        "correctAnswerFr": "Récréation",
+        "optionsFr": [
+          "Crayon",
+          "Récréation",
+          "Gomme",
+          "Cloche"
+        ],
+        "explain": "\"Mapumziko\" = Break time.",
+        "explainFr": "« Mapumziko » = Récréation."
+      },
+      {
+        "id": "sw-k3b7-m4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Kwa herini! Chukua mkoba wako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Kwa herini! Chukua mkoba wako. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Home time.",
+        "explainFr": "L'heure de rentrer.",
+        "act": {
+          "scene": "school",
+          "line": "Kwa herini! Chukua mkoba wako."
+        }
+      },
+      {
+        "id": "sw-k3b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Neno\" mean?",
+        "questionFr": "Que veut dire « Neno » ?",
+        "correctAnswer": "Word",
+        "options": [
+          "Word",
+          "Letter (of the alphabet)",
+          "Pen",
+          "Exercise book"
+        ],
+        "correctAnswerFr": "Mot",
+        "optionsFr": [
+          "Mot",
+          "Lettre (de l'alphabet)",
+          "Stylo",
+          "Cahier"
+        ],
+        "explain": "\"Neno\" = word; many: \"maneno\".",
+        "explainFr": "« Neno » = mot ; plusieurs : « maneno »."
+      },
+      {
+        "id": "sw-k3b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Penseli\" mean?",
+        "questionFr": "Que veut dire « Penseli » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "Eraser",
+          "Ruler",
+          "Bell",
+          "Pencil"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Gomme",
+          "Règle",
+          "Cloche",
+          "Crayon"
+        ],
+        "explain": "\"Penseli\" = Pencil.",
+        "explainFr": "« Penseli » = Crayon."
+      },
+      {
+        "id": "sw-k3b7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eraser\" in Swahili?",
+        "questionFr": "Comment dit-on « Gomme » en swahili ?",
+        "correctAnswer": "Kifutio",
+        "options": [
+          "Mapumziko",
+          "Penseli",
+          "Kengele",
+          "Kifutio"
+        ],
+        "explain": "\"Kifutio\" = Eraser.",
+        "explainFr": "« Kifutio » = Gomme."
+      },
+      {
+        "id": "sw-k3b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Question\" in Swahili?",
+        "questionFr": "Comment dit-on « Question » en swahili ?",
+        "correctAnswer": "Swali",
+        "options": [
+          "Jibu",
+          "Kosa",
+          "Swali",
+          "Sawa"
+        ],
+        "explain": "\"Swali\" = Question.",
+        "explainFr": "« Swali » = Question."
+      },
+      {
+        "id": "sw-k3b7-m9",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fungua kitabu, ukisome.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fungua kitabu, ukisome. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Reading time.",
+        "explainFr": "L'heure de la lecture.",
+        "act": {
+          "scene": "school",
+          "line": "Fungua kitabu, ukisome."
+        }
+      },
+      {
+        "id": "sw-k3b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Swali\" mean?",
+        "questionFr": "Que veut dire « Swali » ?",
+        "correctAnswer": "Question",
+        "options": [
+          "Ask",
+          "Mistake",
+          "Question",
+          "Answer"
+        ],
+        "correctAnswerFr": "Question",
+        "optionsFr": [
+          "Demande",
+          "Erreur",
+          "Question",
+          "Réponse"
+        ],
+        "explain": "\"Swali\" = Question.",
+        "explainFr": "« Swali » = Question."
+      },
+      {
+        "id": "sw-k3b7-m11",
+        "type": "multiple-choice",
+        "question": "You wrote a wrong letter. What do you need?",
+        "questionFr": "Tu as écrit une mauvaise lettre. De quoi as-tu besoin ?",
+        "correctAnswer": "Kifutio",
+        "options": [
+          "Kifutio",
+          "Rula",
+          "Meza",
+          "Kengele"
+        ]
+      },
+      {
+        "id": "sw-k3b7-m12",
+        "type": "multiple-choice",
+        "question": "The class is noisy. Mwalimu says \"Nyamazeni!\" What does she want?",
+        "questionFr": "La classe est bruyante. Mwalimu dit « Nyamazeni ! » Que veut-elle ?",
+        "correctAnswer": "Quiet",
+        "options": [
+          "Quiet",
+          "Singing",
+          "Running",
+          "Eating"
+        ],
+        "correctAnswerFr": "Du silence",
+        "optionsFr": [
+          "Du silence",
+          "Des chants",
+          "Des courses",
+          "Manger"
+        ]
+      },
+      {
+        "id": "sw-k3b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Jibu\" mean?",
+        "questionFr": "Que veut dire « Jibu » ?",
+        "correctAnswer": "Answer",
+        "options": [
+          "Mistake",
+          "Right, OK",
+          "Question",
+          "Answer"
+        ],
+        "correctAnswerFr": "Réponse",
+        "optionsFr": [
+          "Erreur",
+          "C'est juste, d'accord",
+          "Question",
+          "Réponse"
+        ],
+        "explain": "\"Jibu\" = Answer.",
+        "explainFr": "« Jibu » = Réponse."
+      },
+      {
+        "id": "sw-k3b7-m14",
+        "type": "type-answer",
+        "question": "Type \"Right, OK\" in Swahili",
+        "questionFr": "Écris « C'est juste, d'accord » en swahili",
+        "correctAnswer": "Sawa",
+        "explain": "\"Sawa\" = Right, OK.",
+        "explainFr": "« Sawa » = C'est juste, d'accord."
+      },
+      {
+        "id": "sw-k3b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Write\" in Swahili?",
+        "questionFr": "Comment dit-on « Écris » en swahili ?",
+        "correctAnswer": "Andika",
+        "options": [
+          "Herufi",
+          "Soma",
+          "Andika",
+          "Daftari"
+        ],
+        "explain": "\"Andika\" = Write.",
+        "explainFr": "« Andika » = Écris."
+      },
+      {
+        "id": "sw-k3b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't understand\" in Swahili?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en swahili ?",
+        "correctAnswer": "Sielewi",
+        "options": [
+          "Najua",
+          "Sielewi",
+          "Sijui",
+          "Sikilizeni"
+        ],
+        "explain": "\"Sielewi\" = I don't understand.",
+        "explainFr": "« Sielewi » = Je ne comprends pas."
+      },
+      {
+        "id": "sw-k3b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Swahili?",
+        "questionFr": "Comment dit-on « Écoutez » en swahili ?",
+        "correctAnswer": "Sikilizeni",
+        "options": [
+          "Polepole",
+          "Sielewi",
+          "Sikilizeni",
+          "Nyamazeni"
+        ],
+        "explain": "\"Sikilizeni\" = Listen (all of you).",
+        "explainFr": "« Sikilizeni » = Écoutez."
+      },
+      {
+        "id": "sw-k3b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter (of the alphabet)\" in Swahili?",
+        "questionFr": "Comment dit-on « Lettre (de l'alphabet) » en swahili ?",
+        "correctAnswer": "Herufi",
+        "options": [
+          "Herufi",
+          "Soma",
+          "Neno",
+          "Andika"
+        ],
+        "explain": "\"Herufi\" = Letter (of the alphabet).",
+        "explainFr": "« Herufi » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "sw-k3b7-q20",
+        "type": "multiple-choice",
+        "question": "Mwalimu: \"Umesoma vizuri!\" What did you do?",
+        "questionFr": "Mwalimu : « Umesoma vizuri ! » Qu'as-tu fait ?",
+        "correctAnswer": "You read well",
+        "options": [
+          "You read well",
+          "You ran fast",
+          "You sang loudly",
+          "You ate everything"
+        ],
+        "correctAnswerFr": "Tu as bien lu",
+        "optionsFr": [
+          "Tu as bien lu",
+          "Tu as couru vite",
+          "Tu as chanté fort",
+          "Tu as tout mangé"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sw-k3c-1",
+    "stageId": "swahili-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kumi na moja: numbers 8-15",
+    "titleFr": "Kumi na moja : les nombres 8-15",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3c1-q1",
+        "type": "multiple-choice",
+        "question": "How do you make 11 in Swahili?",
+        "questionFr": "Comment dit-on 11 en swahili ?",
+        "correctAnswer": "Ten and one",
+        "options": [
+          "Ten and one",
+          "Two ones",
+          "Twelve minus one",
+          "It has its own word"
+        ],
+        "correctAnswerFr": "Dix et un",
+        "optionsFr": [
+          "Dix et un",
+          "Deux uns",
+          "Douze moins un",
+          "Il a son propre mot"
+        ],
+        "explain": "11 = kumi na moja (ten and one), 12 = kumi na mbili ... up to 19.",
+        "explainFr": "11 = kumi na moja (dix et un), 12 = kumi na mbili ... jusqu'à 19."
+      },
+      {
+        "id": "sw-k3c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nane\" mean?",
+        "questionFr": "Que veut dire « Nane » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Eight",
+          "Twelve",
+          "Thirteen",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Huit",
+          "Douze",
+          "Treize",
+          "Quinze"
+        ],
+        "explain": "\"Nane\" = Eight.",
+        "explainFr": "« Nane » = Huit."
+      },
+      {
+        "id": "sw-k3c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tisa\" mean?",
+        "questionFr": "Que veut dire « Tisa » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Eleven",
+          "Fifteen",
+          "Nine",
+          "Eight"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Onze",
+          "Quinze",
+          "Neuf",
+          "Huit"
+        ],
+        "explain": "\"Tisa\" = Nine.",
+        "explainFr": "« Tisa » = Neuf."
+      },
+      {
+        "id": "sw-k3c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kumi na moja\" mean?",
+        "questionFr": "Que veut dire « Kumi na moja » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Nine",
+          "Eleven",
+          "Fifteen",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Neuf",
+          "Onze",
+          "Quinze",
+          "Douze"
+        ],
+        "explain": "\"Kumi na moja\" = ten and one: eleven.",
+        "explainFr": "« Kumi na moja » = dix et un : onze."
+      },
+      {
+        "id": "sw-k3c1-q5",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Nipe ndizi nane.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Nipe ndizi nane. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Nane\" = eight.",
+        "explainFr": "« Nane » = huit.",
+        "act": {
+          "scene": "food",
+          "line": "Nipe ndizi nane.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sw-k3c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kumi na mbili\" mean?",
+        "questionFr": "Que veut dire « Kumi na mbili » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Twelve",
+          "Thirteen",
+          "Eleven",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Douze",
+          "Treize",
+          "Onze",
+          "Quinze"
+        ],
+        "explain": "\"Kumi na mbili\" = Twelve.",
+        "explainFr": "« Kumi na mbili » = Douze."
+      },
+      {
+        "id": "sw-k3c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kumi na tatu\" mean?",
+        "questionFr": "Que veut dire « Kumi na tatu » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Fifteen",
+          "Eleven",
+          "Thirteen",
+          "Eight"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Quinze",
+          "Onze",
+          "Treize",
+          "Huit"
+        ],
+        "explain": "\"Kumi na tatu\" = Thirteen.",
+        "explainFr": "« Kumi na tatu » = Treize."
+      },
+      {
+        "id": "sw-k3c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kumi na tano\" mean?",
+        "questionFr": "Que veut dire « Kumi na tano » ?",
+        "correctAnswer": "Fifteen",
+        "options": [
+          "Fifteen",
+          "Thirteen",
+          "Nine",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Quinze",
+        "optionsFr": [
+          "Quinze",
+          "Treize",
+          "Neuf",
+          "Onze"
+        ],
+        "explain": "\"Kumi na tano\" = Fifteen.",
+        "explainFr": "« Kumi na tano » = Quinze."
+      },
+      {
+        "id": "sw-k3c1-q9",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari asks: \"Pilipili tisa, tafadhali.\" Give the right number.",
+        "questionFr": "Mzee Bakari demande : « Pilipili tisa, tafadhali. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Tisa\" = nine.",
+        "explainFr": "« Tisa » = neuf.",
+        "act": {
+          "scene": "food",
+          "line": "Pilipili tisa, tafadhali.",
+          "npc": "elder",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "sw-k3c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Nine\" in Swahili",
+        "questionFr": "Écris « Neuf » en swahili",
+        "correctAnswer": "Tisa",
+        "explain": "\"Tisa\" = Nine.",
+        "explainFr": "« Tisa » = Neuf."
+      },
+      {
+        "id": "sw-k3c1-q11",
+        "type": "type-answer",
+        "question": "Type \"Eight\" in Swahili",
+        "questionFr": "Écris « Huit » en swahili",
+        "correctAnswer": "Nane",
+        "explain": "\"Nane\" = Eight.",
+        "explainFr": "« Nane » = Huit."
+      },
+      {
+        "id": "sw-k3c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Swahili?",
+        "questionFr": "Comment dit-on « Quinze » en swahili ?",
+        "correctAnswer": "Kumi na tano",
+        "options": [
+          "Kumi na tano",
+          "Kumi na mbili",
+          "Kumi na moja",
+          "Kumi na tatu"
+        ],
+        "explain": "\"Kumi na tano\" = Fifteen.",
+        "explainFr": "« Kumi na tano » = Quinze."
+      },
+      {
+        "id": "sw-k3c1-q13",
+        "type": "multiple-choice",
+        "question": "Mama Rehema: \"Ndizi kumi na mbili.\" How many?",
+        "questionFr": "Mama Rehema : « Ndizi kumi na mbili. » Combien ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "10",
+          "20"
+        ]
+      },
+      {
+        "id": "sw-k3c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven\" in Swahili?",
+        "questionFr": "Comment dit-on « Onze » en swahili ?",
+        "correctAnswer": "Kumi na moja",
+        "options": [
+          "Kumi na tatu",
+          "Kumi na mbili",
+          "Nane",
+          "Kumi na moja"
+        ],
+        "explain": "\"Kumi na moja\" = ten and one: eleven.",
+        "explainFr": "« Kumi na moja » = dix et un : onze."
+      },
+      {
+        "id": "sw-k3c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Swahili?",
+        "questionFr": "Comment dit-on « Huit » en swahili ?",
+        "correctAnswer": "Nane",
+        "options": [
+          "Kumi na tano",
+          "Nane",
+          "Kumi na moja",
+          "Kumi na mbili"
+        ],
+        "explain": "\"Nane\" = Eight.",
+        "explainFr": "« Nane » = Huit."
+      },
+      {
+        "id": "sw-k3c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Eleven\" in Swahili",
+        "questionFr": "Écris « Onze » en swahili",
+        "correctAnswer": "Kumi na moja",
+        "explain": "\"Kumi na moja\" = ten and one: eleven.",
+        "explainFr": "« Kumi na moja » = dix et un : onze."
+      },
+      {
+        "id": "sw-k3c1-q17",
+        "type": "multiple-choice",
+        "question": "Which number is \"kumi na tano\"?",
+        "questionFr": "Quel nombre est « kumi na tano » ?",
+        "correctAnswer": "15",
+        "options": [
+          "15",
+          "5",
+          "50",
+          "14"
+        ]
+      },
+      {
+        "id": "sw-k3c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Swahili?",
+        "questionFr": "Comment dit-on « Neuf » en swahili ?",
+        "correctAnswer": "Tisa",
+        "options": [
+          "Tisa",
+          "Kumi na mbili",
+          "Nane",
+          "Kumi na tatu"
+        ],
+        "explain": "\"Tisa\" = Nine.",
+        "explainFr": "« Tisa » = Neuf."
+      },
+      {
+        "id": "sw-k3c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twelve\" in Swahili?",
+        "questionFr": "Comment dit-on « Douze » en swahili ?",
+        "correctAnswer": "Kumi na mbili",
+        "options": [
+          "Nane",
+          "Kumi na mbili",
+          "Tisa",
+          "Kumi na tano"
+        ],
+        "explain": "\"Kumi na mbili\" = Twelve.",
+        "explainFr": "« Kumi na mbili » = Douze."
+      },
+      {
+        "id": "sw-k3c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Swahili?",
+        "questionFr": "Comment dit-on « Treize » en swahili ?",
+        "correctAnswer": "Kumi na tatu",
+        "options": [
+          "Kumi na tatu",
+          "Nane",
+          "Tisa",
+          "Kumi na tano"
+        ],
+        "explain": "\"Kumi na tatu\" = Thirteen.",
+        "explainFr": "« Kumi na tatu » = Treize."
+      }
+    ]
+  },
+  {
+    "id": "sw-k3c-2",
+    "stageId": "swahili-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Hadi ishirini: up to twenty",
+    "titleFr": "Hadi ishirini : jusqu'à vingt",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3c2-q1",
+        "type": "multiple-choice",
+        "question": "Juma counts: kumi na sita, kumi na saba, ... What comes next?",
+        "questionFr": "Juma compte : kumi na sita, kumi na saba, ... Quel nombre vient ensuite ?",
+        "correctAnswer": "Kumi na nane",
+        "options": [
+          "Kumi na nane",
+          "Kumi na tatu",
+          "Ishirini",
+          "Kumi"
+        ]
+      },
+      {
+        "id": "sw-k3c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kumi na sita\" mean?",
+        "questionFr": "Que veut dire « Kumi na sita » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Twenty",
+          "Sixteen",
+          "Seventeen",
+          "Shilling"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Vingt",
+          "Seize",
+          "Dix-sept",
+          "Shilling"
+        ],
+        "explain": "\"Kumi na sita\" = Sixteen.",
+        "explainFr": "« Kumi na sita » = Seize."
+      },
+      {
+        "id": "sw-k3c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kumi na saba\" mean?",
+        "questionFr": "Que veut dire « Kumi na saba » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Seventeen",
+          "Sixteen",
+          "Twenty",
+          "Shilling"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Dix-sept",
+          "Seize",
+          "Vingt",
+          "Shilling"
+        ],
+        "explain": "\"Kumi na saba\" = Seventeen.",
+        "explainFr": "« Kumi na saba » = Dix-sept."
+      },
+      {
+        "id": "sw-k3c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kumi na nane\" mean?",
+        "questionFr": "Que veut dire « Kumi na nane » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Eighteen",
+          "Nineteen",
+          "Shilling",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Dix-huit",
+          "Dix-neuf",
+          "Shilling",
+          "Vingt"
+        ],
+        "explain": "\"Kumi na nane\" = Eighteen.",
+        "explainFr": "« Kumi na nane » = Dix-huit."
+      },
+      {
+        "id": "sw-k3c2-q5",
+        "type": "multiple-choice",
+        "question": "Which number is \"ishirini\"?",
+        "questionFr": "Quel nombre est « ishirini » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "200"
+        ]
+      },
+      {
+        "id": "sw-k3c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kumi na tisa\" mean?",
+        "questionFr": "Que veut dire « Kumi na tisa » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "Seventeen",
+          "Eighteen",
+          "Nineteen",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Dix-sept",
+          "Dix-huit",
+          "Dix-neuf",
+          "Seize"
+        ],
+        "explain": "\"Kumi na tisa\" = Nineteen.",
+        "explainFr": "« Kumi na tisa » = Dix-neuf."
+      },
+      {
+        "id": "sw-k3c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ishirini\" mean?",
+        "questionFr": "Que veut dire « Ishirini » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Shilling",
+          "Eighteen",
+          "Twenty",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Shilling",
+          "Dix-huit",
+          "Vingt",
+          "Seize"
+        ],
+        "explain": "\"Ishirini\" = twenty (from Arabic, like thelathini 30, arobaini 40).",
+        "explainFr": "« Ishirini » = vingt (de l'arabe, comme thelathini 30, arobaini 40)."
+      },
+      {
+        "id": "sw-k3c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Shilingi\" mean?",
+        "questionFr": "Que veut dire « Shilingi » ?",
+        "correctAnswer": "Shilling",
+        "options": [
+          "Twenty",
+          "Sixteen",
+          "Shilling",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Shilling",
+        "optionsFr": [
+          "Vingt",
+          "Seize",
+          "Shilling",
+          "Dix-sept"
+        ],
+        "explain": "\"Shilingi\" = shilling: the money of Kenya and Tanzania.",
+        "explainFr": "« Shilingi » = shilling : la monnaie du Kenya et de la Tanzanie."
+      },
+      {
+        "id": "sw-k3c2-q9",
+        "type": "multiple-choice",
+        "question": "The corn costs \"shilingi kumi na tano\". How much?",
+        "questionFr": "Le maïs coûte « shilingi kumi na tano ». Combien ?",
+        "correctAnswer": "15 shillings",
+        "options": [
+          "15 shillings",
+          "50 shillings",
+          "5 shillings",
+          "10 shillings"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Shilingi kumi na tano!"
+        }
+      },
+      {
+        "id": "sw-k3c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shilling\" in Swahili?",
+        "questionFr": "Comment dit-on « Shilling » en swahili ?",
+        "correctAnswer": "Shilingi",
+        "options": [
+          "Ishirini",
+          "Kumi na sita",
+          "Shilingi",
+          "Kumi na tisa"
+        ],
+        "explain": "\"Shilingi\" = shilling: the money of Kenya and Tanzania.",
+        "explainFr": "« Shilingi » = shilling : la monnaie du Kenya et de la Tanzanie."
+      },
+      {
+        "id": "sw-k3c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Swahili?",
+        "questionFr": "Comment dit-on « Dix-huit » en swahili ?",
+        "correctAnswer": "Kumi na nane",
+        "options": [
+          "Kumi na nane",
+          "Ishirini",
+          "Shilingi",
+          "Kumi na tisa"
+        ],
+        "explain": "\"Kumi na nane\" = Eighteen.",
+        "explainFr": "« Kumi na nane » = Dix-huit."
+      },
+      {
+        "id": "sw-k3c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Swahili?",
+        "questionFr": "Comment dit-on « Vingt » en swahili ?",
+        "correctAnswer": "Ishirini",
+        "options": [
+          "Shilingi",
+          "Kumi na nane",
+          "Ishirini",
+          "Kumi na tisa"
+        ],
+        "explain": "\"Ishirini\" = twenty (from Arabic, like thelathini 30, arobaini 40).",
+        "explainFr": "« Ishirini » = vingt (de l'arabe, comme thelathini 30, arobaini 40)."
+      },
+      {
+        "id": "sw-k3c2-q13",
+        "type": "multiple-choice",
+        "question": "Ten plus nine. Say it in Swahili.",
+        "questionFr": "Dix plus neuf. Dis-le en swahili.",
+        "correctAnswer": "Kumi na tisa",
+        "options": [
+          "Kumi na tisa",
+          "Kumi na nne",
+          "Tisa",
+          "Ishirini"
+        ]
+      },
+      {
+        "id": "sw-k3c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Swahili?",
+        "questionFr": "Comment dit-on « Seize » en swahili ?",
+        "correctAnswer": "Kumi na sita",
+        "options": [
+          "Shilingi",
+          "Kumi na tisa",
+          "Ishirini",
+          "Kumi na sita"
+        ],
+        "explain": "\"Kumi na sita\" = Sixteen.",
+        "explainFr": "« Kumi na sita » = Seize."
+      },
+      {
+        "id": "sw-k3c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Swahili?",
+        "questionFr": "Comment dit-on « Dix-neuf » en swahili ?",
+        "correctAnswer": "Kumi na tisa",
+        "options": [
+          "Ishirini",
+          "Kumi na saba",
+          "Shilingi",
+          "Kumi na tisa"
+        ],
+        "explain": "\"Kumi na tisa\" = Nineteen.",
+        "explainFr": "« Kumi na tisa » = Dix-neuf."
+      },
+      {
+        "id": "sw-k3c2-q16",
+        "type": "type-answer",
+        "question": "Type \"Seventeen\" in Swahili",
+        "questionFr": "Écris « Dix-sept » en swahili",
+        "correctAnswer": "Kumi na saba",
+        "explain": "\"Kumi na saba\" = Seventeen.",
+        "explainFr": "« Kumi na saba » = Dix-sept."
+      },
+      {
+        "id": "sw-k3c2-q17",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Lete sahani kumi.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Lete sahani kumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates: a big family!",
+        "explainFr": "Dix assiettes : une grande famille !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lete sahani kumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sw-k3c2-q18",
+        "type": "type-answer",
+        "question": "Type \"Eighteen\" in Swahili",
+        "questionFr": "Écris « Dix-huit » en swahili",
+        "correctAnswer": "Kumi na nane",
+        "explain": "\"Kumi na nane\" = Eighteen.",
+        "explainFr": "« Kumi na nane » = Dix-huit."
+      },
+      {
+        "id": "sw-k3c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Swahili?",
+        "questionFr": "Comment dit-on « Dix-sept » en swahili ?",
+        "correctAnswer": "Kumi na saba",
+        "options": [
+          "Kumi na nane",
+          "Shilingi",
+          "Ishirini",
+          "Kumi na saba"
+        ],
+        "explain": "\"Kumi na saba\" = Seventeen.",
+        "explainFr": "« Kumi na saba » = Dix-sept."
+      },
+      {
+        "id": "sw-k3c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Sixteen\" in Swahili",
+        "questionFr": "Écris « Seize » en swahili",
+        "correctAnswer": "Kumi na sita",
+        "explain": "\"Kumi na sita\" = Sixteen.",
+        "explainFr": "« Kumi na sita » = Seize."
+      }
+    ]
+  },
+  {
+    "id": "sw-k3c-3",
+    "stageId": "swahili-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Una miaka mingapi? Your age",
+    "titleFr": "Una miaka mingapi ? Ton âge",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3c3-q1",
+        "type": "multiple-choice",
+        "question": "Zawadi asks you something. What does she want to know?",
+        "questionFr": "Zawadi te demande quelque chose. Que veut-elle savoir ?",
+        "correctAnswer": "Your age",
+        "options": [
+          "Your age",
+          "Your name",
+          "Your town",
+          "Your school"
+        ],
+        "correctAnswerFr": "Ton âge",
+        "optionsFr": [
+          "Ton âge",
+          "Ton prénom",
+          "Ta ville",
+          "Ton école"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Una miaka mingapi?"
+        }
+      },
+      {
+        "id": "sw-k3c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Umri\" mean?",
+        "questionFr": "Que veut dire « Umri » ?",
+        "correctAnswer": "Age",
+        "options": [
+          "I am ten years old",
+          "Years",
+          "Younger, small",
+          "Age"
+        ],
+        "correctAnswerFr": "Âge",
+        "optionsFr": [
+          "J'ai dix ans",
+          "Ans, années",
+          "Plus jeune, petit",
+          "Âge"
+        ],
+        "explain": "\"Umri\" = Age.",
+        "explainFr": "« Umri » = Âge."
+      },
+      {
+        "id": "sw-k3c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Miaka\" mean?",
+        "questionFr": "Que veut dire « Miaka » ?",
+        "correctAnswer": "Years",
+        "options": [
+          "Younger, small",
+          "Years",
+          "Older, big",
+          "I am ten years old"
+        ],
+        "correctAnswerFr": "Ans, années",
+        "optionsFr": [
+          "Plus jeune, petit",
+          "Ans, années",
+          "Plus âgé, grand",
+          "J'ai dix ans"
+        ],
+        "explain": "\"Mwaka\" = year; many: \"miaka\".",
+        "explainFr": "« Mwaka » = année ; plusieurs : « miaka »."
+      },
+      {
+        "id": "sw-k3c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Una miaka mingapi?\" mean?",
+        "questionFr": "Que veut dire « Una miaka mingapi? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "I am ten years old",
+          "Younger, small",
+          "Older, big",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "J'ai dix ans",
+          "Plus jeune, petit",
+          "Plus âgé, grand",
+          "Quel âge as-tu ?"
+        ],
+        "explain": "\"Una\" = you have, \"miaka mingapi\" = how many years.",
+        "explainFr": "« Una » = tu as, « miaka mingapi » = combien d'années."
+      },
+      {
+        "id": "sw-k3c3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Nina miaka kumi\" mean?",
+        "questionFr": "Que veut dire « Nina miaka kumi » ?",
+        "correctAnswer": "I am ten years old",
+        "options": [
+          "I am ten years old",
+          "Age",
+          "Years",
+          "Older, big"
+        ],
+        "correctAnswerFr": "J'ai dix ans",
+        "optionsFr": [
+          "J'ai dix ans",
+          "Âge",
+          "Ans, années",
+          "Plus âgé, grand"
+        ],
+        "explain": "\"Nina\" = I have: you HAVE years in Swahili, like in French.",
+        "explainFr": "« Nina » = j'ai : on A des années, comme en français."
+      },
+      {
+        "id": "sw-k3c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mkubwa\" mean?",
+        "questionFr": "Que veut dire « Mkubwa » ?",
+        "correctAnswer": "Older, big",
+        "options": [
+          "Younger, small",
+          "I am ten years old",
+          "Older, big",
+          "Years"
+        ],
+        "correctAnswerFr": "Plus âgé, grand",
+        "optionsFr": [
+          "Plus jeune, petit",
+          "J'ai dix ans",
+          "Plus âgé, grand",
+          "Ans, années"
+        ],
+        "explain": "\"Mkubwa\" = Older, big.",
+        "explainFr": "« Mkubwa » = Plus âgé, grand."
+      },
+      {
+        "id": "sw-k3c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mdogo\" mean?",
+        "questionFr": "Que veut dire « Mdogo » ?",
+        "correctAnswer": "Younger, small",
+        "options": [
+          "How old are you?",
+          "Years",
+          "I am ten years old",
+          "Younger, small"
+        ],
+        "correctAnswerFr": "Plus jeune, petit",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Ans, années",
+          "J'ai dix ans",
+          "Plus jeune, petit"
+        ],
+        "explain": "\"Mdogo\" = Younger, small.",
+        "explainFr": "« Mdogo » = Plus jeune, petit."
+      },
+      {
+        "id": "sw-k3c3-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Age\" in Swahili?",
+        "questionFr": "Comment dit-on « Âge » en swahili ?",
+        "correctAnswer": "Umri",
+        "options": [
+          "Umri",
+          "Mkubwa",
+          "Miaka",
+          "Una miaka mingapi?"
+        ],
+        "explain": "\"Umri\" = Age.",
+        "explainFr": "« Umri » = Âge."
+      },
+      {
+        "id": "sw-k3c3-q9",
+        "type": "multiple-choice",
+        "question": "Juma: \"Nina miaka kumi na mbili.\" How old is he?",
+        "questionFr": "Juma : « Nina miaka kumi na mbili. » Quel âge a-t-il ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "10",
+          "2",
+          "20"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Nina miaka kumi na mbili."
+        }
+      },
+      {
+        "id": "sw-k3c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older, big\" in Swahili?",
+        "questionFr": "Comment dit-on « Plus âgé, grand » en swahili ?",
+        "correctAnswer": "Mkubwa",
+        "options": [
+          "Mkubwa",
+          "Una miaka mingapi?",
+          "Mdogo",
+          "Nina miaka kumi"
+        ],
+        "explain": "\"Mkubwa\" = Older, big.",
+        "explainFr": "« Mkubwa » = Plus âgé, grand."
+      },
+      {
+        "id": "sw-k3c3-q11",
+        "type": "type-answer",
+        "question": "Type \"I am ten years old\" in Swahili",
+        "questionFr": "Écris « J'ai dix ans » en swahili",
+        "correctAnswer": "Nina miaka kumi",
+        "explain": "\"Nina\" = I have: you HAVE years in Swahili, like in French.",
+        "explainFr": "« Nina » = j'ai : on A des années, comme en français."
+      },
+      {
+        "id": "sw-k3c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Years\" in Swahili",
+        "questionFr": "Écris « Ans, années » en swahili",
+        "correctAnswer": "Miaka",
+        "explain": "\"Mwaka\" = year; many: \"miaka\".",
+        "explainFr": "« Mwaka » = année ; plusieurs : « miaka »."
+      },
+      {
+        "id": "sw-k3c3-q13",
+        "type": "multiple-choice",
+        "question": "\"Juma ni mkubwa kuliko Zawadi.\" Who is older?",
+        "questionFr": "« Juma ni mkubwa kuliko Zawadi. » Qui est le plus âgé ?",
+        "correctAnswer": "Juma",
+        "options": [
+          "Juma",
+          "Zawadi",
+          "Both the same",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Juma",
+        "optionsFr": [
+          "Juma",
+          "Zawadi",
+          "Le même âge",
+          "Personne"
+        ],
+        "explain": "\"Kuliko\" = than: older than.",
+        "explainFr": "« Kuliko » = que : plus âgé que."
+      },
+      {
+        "id": "sw-k3c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Swahili?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en swahili ?",
+        "correctAnswer": "Una miaka mingapi?",
+        "options": [
+          "Umri",
+          "Mkubwa",
+          "Una miaka mingapi?",
+          "Nina miaka kumi"
+        ],
+        "explain": "\"Una\" = you have, \"miaka mingapi\" = how many years.",
+        "explainFr": "« Una » = tu as, « miaka mingapi » = combien d'années."
+      },
+      {
+        "id": "sw-k3c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Age\" in Swahili",
+        "questionFr": "Écris « Âge » en swahili",
+        "correctAnswer": "Umri",
+        "explain": "\"Umri\" = Age.",
+        "explainFr": "« Umri » = Âge."
+      },
+      {
+        "id": "sw-k3c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Years\" in Swahili?",
+        "questionFr": "Comment dit-on « Ans, années » en swahili ?",
+        "correctAnswer": "Miaka",
+        "options": [
+          "Miaka",
+          "Mdogo",
+          "Mkubwa",
+          "Una miaka mingapi?"
+        ],
+        "explain": "\"Mwaka\" = year; many: \"miaka\".",
+        "explainFr": "« Mwaka » = année ; plusieurs : « miaka »."
+      },
+      {
+        "id": "sw-k3c3-q17",
+        "type": "multiple-choice",
+        "question": "Hamisi is 8 and his sister is 6. Which word fits her?",
+        "questionFr": "Hamisi a 8 ans et sa soeur 6. Quel mot lui convient ?",
+        "correctAnswer": "Mdogo",
+        "options": [
+          "Mdogo",
+          "Mkubwa",
+          "Mzee",
+          "Mwalimu"
+        ]
+      },
+      {
+        "id": "sw-k3c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ten years old\" in Swahili?",
+        "questionFr": "Comment dit-on « J'ai dix ans » en swahili ?",
+        "correctAnswer": "Nina miaka kumi",
+        "options": [
+          "Miaka",
+          "Una miaka mingapi?",
+          "Umri",
+          "Nina miaka kumi"
+        ],
+        "explain": "\"Nina\" = I have: you HAVE years in Swahili, like in French.",
+        "explainFr": "« Nina » = j'ai : on A des années, comme en français."
+      },
+      {
+        "id": "sw-k3c3-q19",
+        "type": "type-answer",
+        "question": "Type \"How old are you?\" in Swahili",
+        "questionFr": "Écris « Quel âge as-tu ? » en swahili",
+        "correctAnswer": "Una miaka mingapi",
+        "explain": "\"Una\" = you have, \"miaka mingapi\" = how many years.",
+        "explainFr": "« Una » = tu as, « miaka mingapi » = combien d'années."
+      },
+      {
+        "id": "sw-k3c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger, small\" in Swahili?",
+        "questionFr": "Comment dit-on « Plus jeune, petit » en swahili ?",
+        "correctAnswer": "Mdogo",
+        "options": [
+          "Una miaka mingapi?",
+          "Umri",
+          "Nina miaka kumi",
+          "Mdogo"
+        ],
+        "explain": "\"Mdogo\" = Younger, small.",
+        "explainFr": "« Mdogo » = Plus jeune, petit."
+      }
+    ]
+  },
+  {
+    "id": "sw-k3c-4",
+    "stageId": "swahili-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Siku ya kuzaliwa: birthdays",
+    "titleFr": "Siku ya kuzaliwa : les anniversaires",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3c4-q1",
+        "type": "multiple-choice",
+        "question": "It is Juma's birthday. What do you say?",
+        "questionFr": "C'est l'anniversaire de Juma. Que dis-tu ?",
+        "correctAnswer": "Heri ya siku ya kuzaliwa!",
+        "options": [
+          "Heri ya siku ya kuzaliwa!",
+          "Lala salama!",
+          "Pole sana!",
+          "Kwa heri!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Leo ni siku yangu ya kuzaliwa!",
+          "wave": true,
+          "reply": "Asante!"
+        }
+      },
+      {
+        "id": "sw-k3c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Siku ya kuzaliwa\" mean?",
+        "questionFr": "Que veut dire « Siku ya kuzaliwa » ?",
+        "correctAnswer": "Birthday",
+        "options": [
+          "Birthday",
+          "Gift",
+          "Cake",
+          "Party, celebration"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Anniversaire",
+          "Cadeau",
+          "Gâteau",
+          "Fête"
+        ],
+        "explain": "\"Siku ya kuzaliwa\" = the day of being born.",
+        "explainFr": "« Siku ya kuzaliwa » = le jour de la naissance."
+      },
+      {
+        "id": "sw-k3c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Heri ya siku ya kuzaliwa\" mean?",
+        "questionFr": "Que veut dire « Heri ya siku ya kuzaliwa » ?",
+        "correctAnswer": "Happy birthday",
+        "options": [
+          "Month, moon",
+          "Cake",
+          "Happy birthday",
+          "Party, celebration"
+        ],
+        "correctAnswerFr": "Joyeux anniversaire",
+        "optionsFr": [
+          "Mois, lune",
+          "Gâteau",
+          "Joyeux anniversaire",
+          "Fête"
+        ],
+        "explain": "\"Heri ya siku ya kuzaliwa\" = Happy birthday.",
+        "explainFr": "« Heri ya siku ya kuzaliwa » = Joyeux anniversaire."
+      },
+      {
+        "id": "sw-k3c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Keki\" mean?",
+        "questionFr": "Que veut dire « Keki » ?",
+        "correctAnswer": "Cake",
+        "options": [
+          "Gift",
+          "Cake",
+          "Month, moon",
+          "Party, celebration"
+        ],
+        "correctAnswerFr": "Gâteau",
+        "optionsFr": [
+          "Cadeau",
+          "Gâteau",
+          "Mois, lune",
+          "Fête"
+        ],
+        "explain": "\"Keki\" = Cake.",
+        "explainFr": "« Keki » = Gâteau."
+      },
+      {
+        "id": "sw-k3c4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Zawadi\" mean?",
+        "questionFr": "Que veut dire « Zawadi » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Cake",
+          "Month, moon",
+          "Happy birthday",
+          "Gift"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Gâteau",
+          "Mois, lune",
+          "Joyeux anniversaire",
+          "Cadeau"
+        ],
+        "explain": "\"Zawadi\" = gift: also Zawadi's name!",
+        "explainFr": "« Zawadi » = cadeau : c'est aussi le prénom de Zawadi !"
+      },
+      {
+        "id": "sw-k3c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sherehe\" mean?",
+        "questionFr": "Que veut dire « Sherehe » ?",
+        "correctAnswer": "Party, celebration",
+        "options": [
+          "Happy birthday",
+          "Party, celebration",
+          "Birthday",
+          "Month, moon"
+        ],
+        "correctAnswerFr": "Fête",
+        "optionsFr": [
+          "Joyeux anniversaire",
+          "Fête",
+          "Anniversaire",
+          "Mois, lune"
+        ],
+        "explain": "\"Sherehe\" = Party, celebration.",
+        "explainFr": "« Sherehe » = Fête."
+      },
+      {
+        "id": "sw-k3c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mwezi\" mean?",
+        "questionFr": "Que veut dire « Mwezi » ?",
+        "correctAnswer": "Month, moon",
+        "options": [
+          "Party, celebration",
+          "Month, moon",
+          "Cake",
+          "Gift"
+        ],
+        "correctAnswerFr": "Mois, lune",
+        "optionsFr": [
+          "Fête",
+          "Mois, lune",
+          "Gâteau",
+          "Cadeau"
+        ],
+        "explain": "\"Mwezi\" = Month, moon.",
+        "explainFr": "« Mwezi » = Mois, lune."
+      },
+      {
+        "id": "sw-k3c4-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Swahili?",
+        "questionFr": "Comment dit-on « Cadeau » en swahili ?",
+        "correctAnswer": "Zawadi",
+        "options": [
+          "Zawadi",
+          "Sherehe",
+          "Mwezi",
+          "Siku ya kuzaliwa"
+        ],
+        "explain": "\"Zawadi\" = gift: also Zawadi's name!",
+        "explainFr": "« Zawadi » = cadeau : c'est aussi le prénom de Zawadi !"
+      },
+      {
+        "id": "sw-k3c4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Lete maji kwa wageni.\"",
+        "questionFr": "Fais ce que dit Zawadi : « Lete maji kwa wageni. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Guests are coming to the party: bring water.",
+        "explainFr": "Des invités viennent à la fête : apporte de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Lete maji kwa wageni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k3c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Swahili",
+        "questionFr": "Écris « Cadeau » en swahili",
+        "correctAnswer": "Zawadi",
+        "explain": "\"Zawadi\" = gift: also Zawadi's name!",
+        "explainFr": "« Zawadi » = cadeau : c'est aussi le prénom de Zawadi !"
+      },
+      {
+        "id": "sw-k3c4-q11",
+        "type": "type-answer",
+        "question": "Type \"Birthday\" in Swahili",
+        "questionFr": "Écris « Anniversaire » en swahili",
+        "correctAnswer": "Siku ya kuzaliwa",
+        "explain": "\"Siku ya kuzaliwa\" = the day of being born.",
+        "explainFr": "« Siku ya kuzaliwa » = le jour de la naissance."
+      },
+      {
+        "id": "sw-k3c4-q12",
+        "type": "type-answer",
+        "question": "Type \"Cake\" in Swahili",
+        "questionFr": "Écris « Gâteau » en swahili",
+        "correctAnswer": "Keki",
+        "explain": "\"Keki\" = Cake.",
+        "explainFr": "« Keki » = Gâteau."
+      },
+      {
+        "id": "sw-k3c4-q13",
+        "type": "multiple-choice",
+        "question": "\"Sherehe ni kesho.\" When is the party?",
+        "questionFr": "« Sherehe ni kesho. » Quand est la fête ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Tomorrow",
+          "Today",
+          "Yesterday",
+          "Next year"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Demain",
+          "Aujourd'hui",
+          "Hier",
+          "L'an prochain"
+        ]
+      },
+      {
+        "id": "sw-k3c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birthday\" in Swahili?",
+        "questionFr": "Comment dit-on « Anniversaire » en swahili ?",
+        "correctAnswer": "Siku ya kuzaliwa",
+        "options": [
+          "Heri ya siku ya kuzaliwa",
+          "Siku ya kuzaliwa",
+          "Keki",
+          "Zawadi"
+        ],
+        "explain": "\"Siku ya kuzaliwa\" = the day of being born.",
+        "explainFr": "« Siku ya kuzaliwa » = le jour de la naissance."
+      },
+      {
+        "id": "sw-k3c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy birthday\" in Swahili?",
+        "questionFr": "Comment dit-on « Joyeux anniversaire » en swahili ?",
+        "correctAnswer": "Heri ya siku ya kuzaliwa",
+        "options": [
+          "Siku ya kuzaliwa",
+          "Sherehe",
+          "Keki",
+          "Heri ya siku ya kuzaliwa"
+        ],
+        "explain": "\"Heri ya siku ya kuzaliwa\" = Happy birthday.",
+        "explainFr": "« Heri ya siku ya kuzaliwa » = Joyeux anniversaire."
+      },
+      {
+        "id": "sw-k3c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Month, moon\" in Swahili?",
+        "questionFr": "Comment dit-on « Mois, lune » en swahili ?",
+        "correctAnswer": "Mwezi",
+        "options": [
+          "Sherehe",
+          "Mwezi",
+          "Zawadi",
+          "Siku ya kuzaliwa"
+        ],
+        "explain": "\"Mwezi\" = Month, moon.",
+        "explainFr": "« Mwezi » = Mois, lune."
+      },
+      {
+        "id": "sw-k3c4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Cheza! Ni sherehe!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Cheza! Ni sherehe! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "A party: dance!",
+        "explainFr": "Une fête : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Cheza! Ni sherehe!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k3c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cake\" in Swahili?",
+        "questionFr": "Comment dit-on « Gâteau » en swahili ?",
+        "correctAnswer": "Keki",
+        "options": [
+          "Keki",
+          "Mwezi",
+          "Sherehe",
+          "Siku ya kuzaliwa"
+        ],
+        "explain": "\"Keki\" = Cake.",
+        "explainFr": "« Keki » = Gâteau."
+      },
+      {
+        "id": "sw-k3c4-q19",
+        "type": "type-answer",
+        "question": "Type \"Party, celebration\" in Swahili",
+        "questionFr": "Écris « Fête » en swahili",
+        "correctAnswer": "Sherehe",
+        "explain": "\"Sherehe\" = Party, celebration.",
+        "explainFr": "« Sherehe » = Fête."
+      },
+      {
+        "id": "sw-k3c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Party, celebration\" in Swahili?",
+        "questionFr": "Comment dit-on « Fête » en swahili ?",
+        "correctAnswer": "Sherehe",
+        "options": [
+          "Sherehe",
+          "Zawadi",
+          "Heri ya siku ya kuzaliwa",
+          "Keki"
+        ],
+        "explain": "\"Sherehe\" = Party, celebration.",
+        "explainFr": "« Sherehe » = Fête."
+      }
+    ]
+  },
+  {
+    "id": "sw-k3c-5",
+    "stageId": "swahili-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the numbers chest",
+    "titleFr": "Révision : le coffre des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3c5-q1",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari asks: \"Pilipili tisa, tafadhali.\" Give the right number.",
+        "questionFr": "Mzee Bakari demande : « Pilipili tisa, tafadhali. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Tisa\" = nine.",
+        "explainFr": "« Tisa » = neuf.",
+        "act": {
+          "scene": "food",
+          "line": "Pilipili tisa, tafadhali.",
+          "npc": "elder",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "sw-k3c5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kumi na moja\" mean?",
+        "questionFr": "Que veut dire « Kumi na moja » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Nine",
+          "Eleven",
+          "Fifteen",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Neuf",
+          "Onze",
+          "Quinze",
+          "Douze"
+        ],
+        "explain": "\"Kumi na moja\" = ten and one: eleven.",
+        "explainFr": "« Kumi na moja » = dix et un : onze."
+      },
+      {
+        "id": "sw-k3c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Swahili?",
+        "questionFr": "Comment dit-on « Quinze » en swahili ?",
+        "correctAnswer": "Kumi na tano",
+        "options": [
+          "Kumi na tano",
+          "Kumi na mbili",
+          "Kumi na moja",
+          "Kumi na tatu"
+        ],
+        "explain": "\"Kumi na tano\" = Fifteen.",
+        "explainFr": "« Kumi na tano » = Quinze."
+      },
+      {
+        "id": "sw-k3c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Keki\" mean?",
+        "questionFr": "Que veut dire « Keki » ?",
+        "correctAnswer": "Cake",
+        "options": [
+          "Gift",
+          "Cake",
+          "Month, moon",
+          "Party, celebration"
+        ],
+        "correctAnswerFr": "Gâteau",
+        "optionsFr": [
+          "Cadeau",
+          "Gâteau",
+          "Mois, lune",
+          "Fête"
+        ],
+        "explain": "\"Keki\" = Cake.",
+        "explainFr": "« Keki » = Gâteau."
+      },
+      {
+        "id": "sw-k3c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Swahili?",
+        "questionFr": "Comment dit-on « Huit » en swahili ?",
+        "correctAnswer": "Nane",
+        "options": [
+          "Kumi na tano",
+          "Nane",
+          "Kumi na moja",
+          "Kumi na mbili"
+        ],
+        "explain": "\"Nane\" = Eight.",
+        "explainFr": "« Nane » = Huit."
+      },
+      {
+        "id": "sw-k3c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Swahili?",
+        "questionFr": "Comment dit-on « Seize » en swahili ?",
+        "correctAnswer": "Kumi na sita",
+        "options": [
+          "Shilingi",
+          "Kumi na tisa",
+          "Ishirini",
+          "Kumi na sita"
+        ],
+        "explain": "\"Kumi na sita\" = Sixteen.",
+        "explainFr": "« Kumi na sita » = Seize."
+      },
+      {
+        "id": "sw-k3c5-q7",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Lete sahani kumi.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Lete sahani kumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates: a big family!",
+        "explainFr": "Dix assiettes : une grande famille !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lete sahani kumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sw-k3c5-q8",
+        "type": "multiple-choice",
+        "question": "Ten plus nine. Say it in Swahili.",
+        "questionFr": "Dix plus neuf. Dis-le en swahili.",
+        "correctAnswer": "Kumi na tisa",
+        "options": [
+          "Kumi na tisa",
+          "Kumi na nne",
+          "Tisa",
+          "Ishirini"
+        ]
+      },
+      {
+        "id": "sw-k3c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birthday\" in Swahili?",
+        "questionFr": "Comment dit-on « Anniversaire » en swahili ?",
+        "correctAnswer": "Siku ya kuzaliwa",
+        "options": [
+          "Heri ya siku ya kuzaliwa",
+          "Siku ya kuzaliwa",
+          "Keki",
+          "Zawadi"
+        ],
+        "explain": "\"Siku ya kuzaliwa\" = the day of being born.",
+        "explainFr": "« Siku ya kuzaliwa » = le jour de la naissance."
+      },
+      {
+        "id": "sw-k3c5-q10",
+        "type": "type-answer",
+        "question": "Type \"Eighteen\" in Swahili",
+        "questionFr": "Écris « Dix-huit » en swahili",
+        "correctAnswer": "Kumi na nane",
+        "explain": "\"Kumi na nane\" = Eighteen.",
+        "explainFr": "« Kumi na nane » = Dix-huit."
+      },
+      {
+        "id": "sw-k3c5-q11",
+        "type": "multiple-choice",
+        "question": "Mama Rehema: \"Ndizi kumi na mbili.\" How many?",
+        "questionFr": "Mama Rehema : « Ndizi kumi na mbili. » Combien ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "10",
+          "20"
+        ]
+      },
+      {
+        "id": "sw-k3c5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Zawadi\" mean?",
+        "questionFr": "Que veut dire « Zawadi » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Cake",
+          "Month, moon",
+          "Happy birthday",
+          "Gift"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Gâteau",
+          "Mois, lune",
+          "Joyeux anniversaire",
+          "Cadeau"
+        ],
+        "explain": "\"Zawadi\" = gift: also Zawadi's name!",
+        "explainFr": "« Zawadi » = cadeau : c'est aussi le prénom de Zawadi !"
+      },
+      {
+        "id": "sw-k3c5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy birthday\" in Swahili?",
+        "questionFr": "Comment dit-on « Joyeux anniversaire » en swahili ?",
+        "correctAnswer": "Heri ya siku ya kuzaliwa",
+        "options": [
+          "Siku ya kuzaliwa",
+          "Sherehe",
+          "Keki",
+          "Heri ya siku ya kuzaliwa"
+        ],
+        "explain": "\"Heri ya siku ya kuzaliwa\" = Happy birthday.",
+        "explainFr": "« Heri ya siku ya kuzaliwa » = Joyeux anniversaire."
+      },
+      {
+        "id": "sw-k3c5-q14",
+        "type": "multiple-choice",
+        "question": "Which number is \"ishirini\"?",
+        "questionFr": "Quel nombre est « ishirini » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "200"
+        ]
+      },
+      {
+        "id": "sw-k3c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ten years old\" in Swahili?",
+        "questionFr": "Comment dit-on « J'ai dix ans » en swahili ?",
+        "correctAnswer": "Nina miaka kumi",
+        "options": [
+          "Miaka",
+          "Una miaka mingapi?",
+          "Umri",
+          "Nina miaka kumi"
+        ],
+        "explain": "\"Nina\" = I have: you HAVE years in Swahili, like in French.",
+        "explainFr": "« Nina » = j'ai : on A des années, comme en français."
+      },
+      {
+        "id": "sw-k3c5-q16",
+        "type": "multiple-choice",
+        "question": "Hamisi is 8 and his sister is 6. Which word fits her?",
+        "questionFr": "Hamisi a 8 ans et sa soeur 6. Quel mot lui convient ?",
+        "correctAnswer": "Mdogo",
+        "options": [
+          "Mdogo",
+          "Mkubwa",
+          "Mzee",
+          "Mwalimu"
+        ]
+      },
+      {
+        "id": "sw-k3c5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Cheza! Ni sherehe!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Cheza! Ni sherehe! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "A party: dance!",
+        "explainFr": "Une fête : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Cheza! Ni sherehe!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k3c5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Swahili?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en swahili ?",
+        "correctAnswer": "Una miaka mingapi?",
+        "options": [
+          "Umri",
+          "Mkubwa",
+          "Una miaka mingapi?",
+          "Nina miaka kumi"
+        ],
+        "explain": "\"Una\" = you have, \"miaka mingapi\" = how many years.",
+        "explainFr": "« Una » = tu as, « miaka mingapi » = combien d'années."
+      },
+      {
+        "id": "sw-k3c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Una miaka mingapi?\" mean?",
+        "questionFr": "Que veut dire « Una miaka mingapi? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "I am ten years old",
+          "Younger, small",
+          "Older, big",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "J'ai dix ans",
+          "Plus jeune, petit",
+          "Plus âgé, grand",
+          "Quel âge as-tu ?"
+        ],
+        "explain": "\"Una\" = you have, \"miaka mingapi\" = how many years.",
+        "explainFr": "« Una » = tu as, « miaka mingapi » = combien d'années."
+      },
+      {
+        "id": "sw-k3c5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Mkubwa\" mean?",
+        "questionFr": "Que veut dire « Mkubwa » ?",
+        "correctAnswer": "Older, big",
+        "options": [
+          "Younger, small",
+          "I am ten years old",
+          "Older, big",
+          "Years"
+        ],
+        "correctAnswerFr": "Plus âgé, grand",
+        "optionsFr": [
+          "Plus jeune, petit",
+          "J'ai dix ans",
+          "Plus âgé, grand",
+          "Ans, années"
+        ],
+        "explain": "\"Mkubwa\" = Older, big.",
+        "explainFr": "« Mkubwa » = Plus âgé, grand."
+      }
+    ]
+  },
+  {
+    "id": "sw-k3c-6",
+    "stageId": "swahili-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Sherehe ya Juma: Juma's birthday",
+    "titleFr": "Sherehe ya Juma : l'anniversaire de Juma",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3c6-q1",
+        "type": "multiple-choice",
+        "question": "Juma's birthday at school. Mwalimu asks how old he is. He answers:",
+        "questionFr": "L'anniversaire de Juma à l'école. Mwalimu demande son âge. Il répond :",
+        "correctAnswer": "Nina miaka kumi na tatu",
+        "options": [
+          "Nina miaka kumi na tatu",
+          "Jina langu ni Juma",
+          "Sijui",
+          "Kwa heri"
+        ]
+      },
+      {
+        "id": "sw-k3c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mdogo\" mean?",
+        "questionFr": "Que veut dire « Mdogo » ?",
+        "correctAnswer": "Younger, small",
+        "options": [
+          "How old are you?",
+          "Years",
+          "I am ten years old",
+          "Younger, small"
+        ],
+        "correctAnswerFr": "Plus jeune, petit",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Ans, années",
+          "J'ai dix ans",
+          "Plus jeune, petit"
+        ],
+        "explain": "\"Mdogo\" = Younger, small.",
+        "explainFr": "« Mdogo » = Plus jeune, petit."
+      },
+      {
+        "id": "sw-k3c6-q3",
+        "type": "type-answer",
+        "question": "Type \"Cake\" in Swahili",
+        "questionFr": "Écris « Gâteau » en swahili",
+        "correctAnswer": "Keki",
+        "explain": "\"Keki\" = Cake.",
+        "explainFr": "« Keki » = Gâteau."
+      },
+      {
+        "id": "sw-k3c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Simameni! Tumwimbie Juma.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Simameni! Tumwimbie Juma. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Tumwimbie Juma\" = let us sing for Juma. Stand up!",
+        "explainFr": "« Tumwimbie Juma » = chantons pour Juma. Debout !",
+        "act": {
+          "scene": "school",
+          "line": "Simameni! Tumwimbie Juma."
+        }
+      },
+      {
+        "id": "sw-k3c6-q5",
+        "type": "type-answer",
+        "question": "Type \"Sixteen\" in Swahili",
+        "questionFr": "Écris « Seize » en swahili",
+        "correctAnswer": "Kumi na sita",
+        "explain": "\"Kumi na sita\" = Sixteen.",
+        "explainFr": "« Kumi na sita » = Seize."
+      },
+      {
+        "id": "sw-k3c6-q6",
+        "type": "type-answer",
+        "question": "Type \"Birthday\" in Swahili",
+        "questionFr": "Écris « Anniversaire » en swahili",
+        "correctAnswer": "Siku ya kuzaliwa",
+        "explain": "\"Siku ya kuzaliwa\" = the day of being born.",
+        "explainFr": "« Siku ya kuzaliwa » = le jour de la naissance."
+      },
+      {
+        "id": "sw-k3c6-q7",
+        "type": "multiple-choice",
+        "question": "The class sings. What do they sing?",
+        "questionFr": "La classe chante. Que chante-t-elle ?",
+        "correctAnswer": "Heri ya siku ya kuzaliwa",
+        "options": [
+          "Heri ya siku ya kuzaliwa",
+          "Usiku mwema",
+          "Shikamoo",
+          "Haba na haba"
+        ]
+      },
+      {
+        "id": "sw-k3c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger, small\" in Swahili?",
+        "questionFr": "Comment dit-on « Plus jeune, petit » en swahili ?",
+        "correctAnswer": "Mdogo",
+        "options": [
+          "Una miaka mingapi?",
+          "Umri",
+          "Nina miaka kumi",
+          "Mdogo"
+        ],
+        "explain": "\"Mdogo\" = Younger, small.",
+        "explainFr": "« Mdogo » = Plus jeune, petit."
+      },
+      {
+        "id": "sw-k3c6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kumi na sita\" mean?",
+        "questionFr": "Que veut dire « Kumi na sita » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Twenty",
+          "Sixteen",
+          "Seventeen",
+          "Shilling"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Vingt",
+          "Seize",
+          "Dix-sept",
+          "Shilling"
+        ],
+        "explain": "\"Kumi na sita\" = Sixteen.",
+        "explainFr": "« Kumi na sita » = Seize."
+      },
+      {
+        "id": "sw-k3c6-q10",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Nipe ndizi nane kwa sherehe.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Nipe ndizi nane kwa sherehe. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight plantains for the party.",
+        "explainFr": "Huit plantains pour la fête.",
+        "act": {
+          "scene": "food",
+          "line": "Nipe ndizi nane kwa sherehe.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sw-k3c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Kumi na tatu\" mean?",
+        "questionFr": "Que veut dire « Kumi na tatu » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Fifteen",
+          "Eleven",
+          "Thirteen",
+          "Eight"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Quinze",
+          "Onze",
+          "Treize",
+          "Huit"
+        ],
+        "explain": "\"Kumi na tatu\" = Thirteen.",
+        "explainFr": "« Kumi na tatu » = Treize."
+      },
+      {
+        "id": "sw-k3c6-q12",
+        "type": "type-answer",
+        "question": "Type \"How old are you?\" in Swahili",
+        "questionFr": "Écris « Quel âge as-tu ? » en swahili",
+        "correctAnswer": "Una miaka mingapi",
+        "explain": "\"Una\" = you have, \"miaka mingapi\" = how many years.",
+        "explainFr": "« Una » = tu as, « miaka mingapi » = combien d'années."
+      },
+      {
+        "id": "sw-k3c6-q13",
+        "type": "multiple-choice",
+        "question": "Twelve children come to the party. Say twelve.",
+        "questionFr": "Douze enfants viennent à la fête. Dis douze.",
+        "correctAnswer": "Kumi na mbili",
+        "options": [
+          "Kumi na mbili",
+          "Ishirini",
+          "Mbili",
+          "Kumi"
+        ]
+      },
+      {
+        "id": "sw-k3c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Sherehe\" mean?",
+        "questionFr": "Que veut dire « Sherehe » ?",
+        "correctAnswer": "Party, celebration",
+        "options": [
+          "Happy birthday",
+          "Party, celebration",
+          "Birthday",
+          "Month, moon"
+        ],
+        "correctAnswerFr": "Fête",
+        "optionsFr": [
+          "Joyeux anniversaire",
+          "Fête",
+          "Anniversaire",
+          "Mois, lune"
+        ],
+        "explain": "\"Sherehe\" = Party, celebration.",
+        "explainFr": "« Sherehe » = Fête."
+      },
+      {
+        "id": "sw-k3c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ten years old\" in Swahili?",
+        "questionFr": "Comment dit-on « J'ai dix ans » en swahili ?",
+        "correctAnswer": "Nina miaka kumi",
+        "options": [
+          "Miaka",
+          "Una miaka mingapi?",
+          "Umri",
+          "Nina miaka kumi"
+        ],
+        "explain": "\"Nina\" = I have: you HAVE years in Swahili, like in French.",
+        "explainFr": "« Nina » = j'ai : on A des années, comme en français."
+      },
+      {
+        "id": "sw-k3c6-q16",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Lete sahani kumi.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Lete sahani kumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lete sahani kumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sw-k3c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Kumi na nane\" mean?",
+        "questionFr": "Que veut dire « Kumi na nane » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Eighteen",
+          "Nineteen",
+          "Shilling",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Dix-huit",
+          "Dix-neuf",
+          "Shilling",
+          "Vingt"
+        ],
+        "explain": "\"Kumi na nane\" = Eighteen.",
+        "explainFr": "« Kumi na nane » = Dix-huit."
+      },
+      {
+        "id": "sw-k3c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Swahili?",
+        "questionFr": "Comment dit-on « Treize » en swahili ?",
+        "correctAnswer": "Kumi na tatu",
+        "options": [
+          "Kumi na tatu",
+          "Nane",
+          "Tisa",
+          "Kumi na tano"
+        ],
+        "explain": "\"Kumi na tatu\" = Thirteen.",
+        "explainFr": "« Kumi na tatu » = Treize."
+      },
+      {
+        "id": "sw-k3c6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Cheza ngoma! Ni sherehe!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Cheza ngoma! Ni sherehe! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance at the party!",
+        "explainFr": "Danse à la fête !",
+        "act": {
+          "scene": "obi",
+          "line": "Cheza ngoma! Ni sherehe!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k3c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Tisa\" mean?",
+        "questionFr": "Que veut dire « Tisa » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Eleven",
+          "Fifteen",
+          "Nine",
+          "Eight"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Onze",
+          "Quinze",
+          "Neuf",
+          "Huit"
+        ],
+        "explain": "\"Tisa\" = Nine.",
+        "explainFr": "« Tisa » = Neuf."
+      }
+    ]
+  },
+  {
+    "id": "sw-k3c-7",
+    "stageId": "swahili-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Mtihani wa hesabu: the numbers test",
+    "titleFr": "Mtihani wa hesabu : l'épreuve des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k3c7-q1",
+        "type": "multiple-choice",
+        "question": "The numbers test. Mama Rehema: \"Shilingi ishirini.\" How much?",
+        "questionFr": "L'épreuve des nombres. Mama Rehema : « Shilingi ishirini. » Combien ?",
+        "correctAnswer": "20 shillings",
+        "options": [
+          "20 shillings",
+          "12 shillings",
+          "2 shillings",
+          "200 shillings"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Shilingi ishirini."
+        }
+      },
+      {
+        "id": "sw-k3c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Swahili?",
+        "questionFr": "Comment dit-on « Dix-sept » en swahili ?",
+        "correctAnswer": "Kumi na saba",
+        "options": [
+          "Kumi na nane",
+          "Shilingi",
+          "Ishirini",
+          "Kumi na saba"
+        ],
+        "explain": "\"Kumi na saba\" = Seventeen.",
+        "explainFr": "« Kumi na saba » = Dix-sept."
+      },
+      {
+        "id": "sw-k3c7-m2",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Lete sahani kumi.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Lete sahani kumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lete sahani kumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sw-k3c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Swahili?",
+        "questionFr": "Comment dit-on « Cadeau » en swahili ?",
+        "correctAnswer": "Zawadi",
+        "options": [
+          "Zawadi",
+          "Sherehe",
+          "Mwezi",
+          "Siku ya kuzaliwa"
+        ],
+        "explain": "\"Zawadi\" = gift: also Zawadi's name!",
+        "explainFr": "« Zawadi » = cadeau : c'est aussi le prénom de Zawadi !"
+      },
+      {
+        "id": "sw-k3c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Swahili?",
+        "questionFr": "Comment dit-on « Neuf » en swahili ?",
+        "correctAnswer": "Tisa",
+        "options": [
+          "Tisa",
+          "Kumi na mbili",
+          "Nane",
+          "Kumi na tatu"
+        ],
+        "explain": "\"Tisa\" = Nine.",
+        "explainFr": "« Tisa » = Neuf."
+      },
+      {
+        "id": "sw-k3c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Shilingi\" mean?",
+        "questionFr": "Que veut dire « Shilingi » ?",
+        "correctAnswer": "Shilling",
+        "options": [
+          "Twenty",
+          "Sixteen",
+          "Shilling",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Shilling",
+        "optionsFr": [
+          "Vingt",
+          "Seize",
+          "Shilling",
+          "Dix-sept"
+        ],
+        "explain": "\"Shilingi\" = shilling: the money of Kenya and Tanzania.",
+        "explainFr": "« Shilingi » = shilling : la monnaie du Kenya et de la Tanzanie."
+      },
+      {
+        "id": "sw-k3c7-m6",
+        "type": "type-answer",
+        "question": "Type \"How old are you?\" in Swahili",
+        "questionFr": "Écris « Quel âge as-tu ? » en swahili",
+        "correctAnswer": "Una miaka mingapi",
+        "explain": "\"Una\" = you have, \"miaka mingapi\" = how many years.",
+        "explainFr": "« Una » = tu as, « miaka mingapi » = combien d'années."
+      },
+      {
+        "id": "sw-k3c7-m7",
+        "type": "type-answer",
+        "question": "Type \"Birthday\" in Swahili",
+        "questionFr": "Écris « Anniversaire » en swahili",
+        "correctAnswer": "Siku ya kuzaliwa",
+        "explain": "\"Siku ya kuzaliwa\" = the day of being born.",
+        "explainFr": "« Siku ya kuzaliwa » = le jour de la naissance."
+      },
+      {
+        "id": "sw-k3c7-m8",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Nipe ndizi nane kwa sherehe.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Nipe ndizi nane kwa sherehe. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight plantains for the party.",
+        "explainFr": "Huit plantains pour la fête.",
+        "act": {
+          "scene": "food",
+          "line": "Nipe ndizi nane kwa sherehe.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sw-k3c7-m9",
+        "type": "type-answer",
+        "question": "Type \"Eleven\" in Swahili",
+        "questionFr": "Écris « Onze » en swahili",
+        "correctAnswer": "Kumi na moja",
+        "explain": "\"Kumi na moja\" = ten and one: eleven.",
+        "explainFr": "« Kumi na moja » = dix et un : onze."
+      },
+      {
+        "id": "sw-k3c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Swahili?",
+        "questionFr": "Comment dit-on « Seize » en swahili ?",
+        "correctAnswer": "Kumi na sita",
+        "options": [
+          "Shilingi",
+          "Kumi na tisa",
+          "Ishirini",
+          "Kumi na sita"
+        ],
+        "explain": "\"Kumi na sita\" = Sixteen.",
+        "explainFr": "« Kumi na sita » = Seize."
+      },
+      {
+        "id": "sw-k3c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Tisa\" mean?",
+        "questionFr": "Que veut dire « Tisa » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Eleven",
+          "Fifteen",
+          "Nine",
+          "Eight"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Onze",
+          "Quinze",
+          "Neuf",
+          "Huit"
+        ],
+        "explain": "\"Tisa\" = Nine.",
+        "explainFr": "« Tisa » = Neuf."
+      },
+      {
+        "id": "sw-k3c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older, big\" in Swahili?",
+        "questionFr": "Comment dit-on « Plus âgé, grand » en swahili ?",
+        "correctAnswer": "Mkubwa",
+        "options": [
+          "Mkubwa",
+          "Una miaka mingapi?",
+          "Mdogo",
+          "Nina miaka kumi"
+        ],
+        "explain": "\"Mkubwa\" = Older, big.",
+        "explainFr": "« Mkubwa » = Plus âgé, grand."
+      },
+      {
+        "id": "sw-k3c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Age\" in Swahili?",
+        "questionFr": "Comment dit-on « Âge » en swahili ?",
+        "correctAnswer": "Umri",
+        "options": [
+          "Umri",
+          "Mkubwa",
+          "Miaka",
+          "Una miaka mingapi?"
+        ],
+        "explain": "\"Umri\" = Age.",
+        "explainFr": "« Umri » = Âge."
+      },
+      {
+        "id": "sw-k3c7-m14",
+        "type": "multiple-choice",
+        "question": "Mama Rehema: \"Ndizi kumi na mbili.\" How many?",
+        "questionFr": "Mama Rehema : « Ndizi kumi na mbili. » Combien ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "10",
+          "20"
+        ]
+      },
+      {
+        "id": "sw-k3c7-m15",
+        "type": "type-answer",
+        "question": "Type \"Cake\" in Swahili",
+        "questionFr": "Écris « Gâteau » en swahili",
+        "correctAnswer": "Keki",
+        "explain": "\"Keki\" = Cake.",
+        "explainFr": "« Keki » = Gâteau."
+      },
+      {
+        "id": "sw-k3c7-m16",
+        "type": "type-answer",
+        "question": "Type \"Seventeen\" in Swahili",
+        "questionFr": "Écris « Dix-sept » en swahili",
+        "correctAnswer": "Kumi na saba",
+        "explain": "\"Kumi na saba\" = Seventeen.",
+        "explainFr": "« Kumi na saba » = Dix-sept."
+      },
+      {
+        "id": "sw-k3c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Siku ya kuzaliwa\" mean?",
+        "questionFr": "Que veut dire « Siku ya kuzaliwa » ?",
+        "correctAnswer": "Birthday",
+        "options": [
+          "Birthday",
+          "Gift",
+          "Cake",
+          "Party, celebration"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Anniversaire",
+          "Cadeau",
+          "Gâteau",
+          "Fête"
+        ],
+        "explain": "\"Siku ya kuzaliwa\" = the day of being born.",
+        "explainFr": "« Siku ya kuzaliwa » = le jour de la naissance."
+      },
+      {
+        "id": "sw-k3c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger, small\" in Swahili?",
+        "questionFr": "Comment dit-on « Plus jeune, petit » en swahili ?",
+        "correctAnswer": "Mdogo",
+        "options": [
+          "Una miaka mingapi?",
+          "Umri",
+          "Nina miaka kumi",
+          "Mdogo"
+        ],
+        "explain": "\"Mdogo\" = Younger, small.",
+        "explainFr": "« Mdogo » = Plus jeune, petit."
+      },
+      {
+        "id": "sw-k3c7-q20",
+        "type": "multiple-choice",
+        "question": "Mwalimu: \"Unajua hesabu!\" What do you know?",
+        "questionFr": "Mwalimu : « Unajua hesabu ! » Que sais-tu ?",
+        "correctAnswer": "Numbers, counting",
+        "options": [
+          "Numbers, counting",
+          "Songs",
+          "Cooking",
+          "The way home"
+        ],
+        "correctAnswerFr": "Les nombres, compter",
+        "optionsFr": [
+          "Les nombres, compter",
+          "Des chansons",
+          "Cuisiner",
+          "Le chemin de la maison"
+        ]
+      }
+    ]
+  },
+  // <<< stage-3
   // <<< new course end
 ];
