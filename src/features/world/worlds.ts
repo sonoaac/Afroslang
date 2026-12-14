@@ -14,6 +14,7 @@ import yorubaArt from './art/yoruba.json';
 import hausaArt from './art/hausa.json';
 import swahiliArt from './art/swahili.json';
 import zuluArt from './art/zulu.json';
+import twiArt from './art/twi.json';
 
 export type PlaceKind = 'square' | 'obi' | 'compound' | 'shop' | 'market' | 'kitchen' | 'festival';
 
@@ -215,6 +216,21 @@ const STAGE_PLANS: Record<string, StagePlace[]> = {
       sections: [S('Cooking and Zulu food', 'Cuisine et plats zoulous'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
     { stageIndex: 6, localName: 'Umkhosi', name: 'Heritage Day', nameFr: 'La Journée du patrimoine',
       sections: [S('Drums, dance and wishes', 'Tambours, danse et vœux'), S('Zulu names', 'Les prénoms zoulous'), S('Izinganekwane: folk tales', 'Izinganekwane : les contes')] },
+  ],  twi: [
+    { stageIndex: 0, localName: 'Abɔnten', name: 'The Street', nameFr: 'La rue',
+      sections: [S('Greetings & Introductions', 'Salutations et présentations'), S('Greetings through the day', 'Les salutations de la journée'), S('Respect: the right hand and elders', "Le respect : la main droite et les aînés")] },
+    { stageIndex: 1, localName: 'Ahemfie', name: "The Chief's Palace", nameFr: 'Le palais du chef',
+      sections: [S('At the palace', 'Au palais'), S('Questions and answers', 'Questions et réponses'), S('Mmebusɛm: proverbs', 'Mmebusɛm : les proverbes')] },
+    { stageIndex: 2, localName: 'Sukuu ne aduane dwa', name: 'School and Food Stall', nameFr: 'École et étal de nourriture',
+      sections: [S('School, food and counting', 'École, nourriture et nombres'), S('In the classroom', 'En classe'), S('Numbers 11-20 and age', "Les nombres de 11 à 20 et l'âge")] },
+    { stageIndex: 3, localName: 'Maame Esi kiosk', name: "Maame Esi's Kiosk", nameFr: 'Le kiosque de Maame Esi',
+      sections: [S('Buying, colours and prices', 'Acheter, couleurs et prix'), S('I want, I have', "Je veux, j'ai"), S('Describing things', 'Décrire les choses')] },
+    { stageIndex: 4, localName: 'Kejetia', name: 'Kejetia Market', nameFr: 'Le marché de Kejetia',
+      sections: [S('Cloth, day names and the body', 'Tissus, noms des jours et le corps'), S('Health', 'La santé'), S('Getting around', 'Se déplacer')] },
+    { stageIndex: 5, localName: 'Gyaade', name: "Maame's Kitchen", nameFr: 'La cuisine de Maame',
+      sections: [S('Cooking and Akan food', 'Cuisine et plats akan'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
+    { stageIndex: 6, localName: 'Akwasidae', name: 'Akwasidae Festival', nameFr: 'La fête Akwasidae',
+      sections: [S('Drums, dance and wishes', 'Tambours, danse et vœux'), S('Akan names', 'Les noms akan'), S('Anansesɛm: Ananse stories', "Anansesɛm : les contes d'Ananse")] },
   ],
 };
 
@@ -310,6 +326,29 @@ WORLDS.zulu = withArt({
   road: IGBO_WORLD.road,
   places: STAGE_PLANS.zulu.map((st, i) => ({ ...st, ...ZU_HOSTS[i], roadIndex: 0 })),
 }, zuluArt as WorldArt);
+
+/** The Twi town map (12/14, art/blender/twi_village.py): an Asante town near Kumasi, one place per stage. Lines need native review. */
+const TW_HOSTS: Array<Pick<PlaceDef, 'id' | 'kind' | 'host' | 'hostFr' | 'line' | 'lineEn' | 'lineFr'>> = [
+  { id: 'tw-street', kind: 'square', host: 'Ama, under the odum tree', hostFr: "Ama, sous l'odum",
+    line: 'Maakye! Wo ho te sɛn?', lineEn: 'Good morning! How are you?', lineFr: 'Bonjour ! Comment vas-tu ?' },
+  { id: 'tw-palace', kind: 'obi', host: 'Nana Owusu at the palace', hostFr: 'Nana Owusu au palais',
+    line: 'Akwaaba, me ba.', lineEn: 'Welcome, my child.', lineFr: 'Bienvenue, mon enfant.' },
+  { id: 'tw-school', kind: 'compound', host: 'The school, the food stall, then the kitchen', hostFr: "L'école, l'étal, puis la cuisine",
+    line: 'Mo nsɔre! Fa wo kotokuo.', lineEn: 'Stand up! Take your bag.', lineFr: 'Levez-vous ! Prends ton sac.' },
+  { id: 'tw-kiosk', kind: 'shop', host: 'Maame Esi, at her kiosk', hostFr: 'Maame Esi, à son kiosque',
+    line: 'Wopɛ dɛn?', lineEn: 'What do you want?', lineFr: 'Que veux-tu ?' },
+  { id: 'tw-kejetia', kind: 'market', host: 'The sellers at Kejetia', hostFr: 'Les vendeurs de Kejetia',
+    line: 'Ɛyɛ sɛn?', lineEn: 'How much is it?', lineFr: 'Combien ça coûte ?' },
+  { id: 'tw-kitchen', kind: 'kitchen', host: 'Maame, pounding fufu', hostFr: 'Maame, qui pile le foufou',
+    line: 'Bra bɛdidi!', lineEn: 'Come and eat!', lineFr: 'Viens manger !' },
+  { id: 'tw-festival', kind: 'festival', host: 'The whole town', hostFr: 'Toute la ville',
+    line: 'Afehyia pa!', lineEn: 'Happy festival!', lineFr: 'Bonne fête !' },
+];
+WORLDS.twi = withArt({
+  languageId: 'twi', title: 'Your town', titleFr: 'Ta ville',
+  road: IGBO_WORLD.road,
+  places: STAGE_PLANS.twi.map((st, i) => ({ ...st, ...TW_HOSTS[i], roadIndex: 0 })),
+}, twiArt as WorldArt);
 
 /** The place (name + sections) of a stage: from the village map, or from the stage plan. */
 export function stagePlace(languageId: string | undefined, stageIndex: number): StagePlace | null {
