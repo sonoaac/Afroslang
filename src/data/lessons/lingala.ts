@@ -47554,378 +47554,7601 @@ export const lingalaLessons: Lesson[] = [
     ]
   },
   // <<< stage-6
-  // <<< new course end
-  // Stage 1, Mission 1: Basic Greetings
+  // >>> stage-7 (art/lessons/lingala_stage7.py)
   {
-    id: 'li-vocab-1-1',
-    stageId: 'lingala-stage-1',
-    lessonNumber: 1,
-    type: 'vocabulary',
-    title: 'Basic Greetings',
-    titleFr: 'Salutations de base',
-    xpReward: 10,
-    exercises: [
+    "id": "ln-k7a-1",
+    "stageId": "lingala-stage-7",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Lipanda: the festival",
+    "titleFr": "Lipanda : la fête",
+    "xpReward": 15,
+    "exercises": [
       {
-        id: 'li-v1-1-1',
-        type: 'multiple-choice',
-        question: 'How do you say "Hello" in Lingala?',
-        questionFr: 'Comment dit-on "Bonjour" en Lingala?',
-        correctAnswer: 'Mbote',
-        correctAnswerFr: 'Mbote',
-        options: ['Mbote', 'Tikala malamu', 'Limbisa ngai', 'Butu malamu']
+        "id": "ln-k7a1-q1",
+        "type": "multiple-choice",
+        "question": "Every 30 June the whole country has a big festival. What does it celebrate?",
+        "questionFr": "Chaque 30 juin tout le pays fait une grande fête. Que célèbre-t-on ?",
+        "correctAnswer": "Lipanda",
+        "options": [
+          "Lipanda",
+          "Mbotama",
+          "Zando",
+          "Kelasi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Lelo ezali feti ya Lipanda!",
+          "wave": true,
+          "reply": "Malamu!"
+        }
       },
       {
-        id: 'li-v1-1-2',
-        type: 'multiple-choice',
-        question: 'What does "Mbote" mean?',
-        questionFr: 'Que signifie "Mbote"?',
-        correctAnswer: 'Hello',
-        correctAnswerFr: 'Bonjour',
-        options: ['Hello', 'Goodbye', 'Thank you', 'Please'],
-        optionsFr: ['Bonjour', 'Au revoir', 'Merci', 'S\'il vous plaît']
+        "id": "ln-k7a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Lipanda\" mean?",
+        "questionFr": "Que veut dire « Lipanda » ?",
+        "correctAnswer": "Independence",
+        "options": [
+          "Line, row (of a parade)",
+          "Independence",
+          "Nation, country",
+          "Chief, leader"
+        ],
+        "correctAnswerFr": "Indépendance",
+        "optionsFr": [
+          "Rang, file (du défilé)",
+          "Indépendance",
+          "Nation, pays",
+          "Chef"
+        ],
+        "explain": "\"Lipanda\" = independence: DR Congo became independent on 30 June 1960, and the day is a big festival.",
+        "explainFr": "« Lipanda » = l'indépendance : la RD Congo est indépendante depuis le 30 juin 1960, et ce jour est une grande fête."
       },
       {
-        id: 'li-v1-1-3',
-        type: 'type-answer',
-        question: 'Type the Lingala word for "Goodbye"',
-        questionFr: 'Tapez le mot Lingala pour "Au revoir"',
-        correctAnswer: 'Tikala malamu',
-        correctAnswerFr: 'Tikala malamu',
-        acceptedAnswers: ['Kende malamu']
+        "id": "ln-k7a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Feti\" mean?",
+        "questionFr": "Que veut dire « Feti » ?",
+        "correctAnswer": "Party, festival",
+        "options": [
+          "Flag",
+          "Independence",
+          "Party, festival",
+          "Chief, leader"
+        ],
+        "correctAnswerFr": "Fête",
+        "optionsFr": [
+          "Drapeau",
+          "Indépendance",
+          "Fête",
+          "Chef"
+        ],
+        "explain": "\"Feti\" = Party, festival.",
+        "explainFr": "« Feti » = Fête."
       },
       {
-        id: 'li-v1-1-4',
-        type: 'multiple-choice',
-        question: 'What is "Good morning" in Lingala?',
-        questionFr: 'Comment dit-on "Bonjour" (matin) en Lingala?',
-        correctAnswer: 'Ntongo malamu',
-        correctAnswerFr: 'Ntongo malamu',
-        options: ['Ntongo malamu', 'Limbisa ngai', 'Butu malamu', 'Nayebi te']
+        "id": "ln-k7a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Oyei malamu! Fanda elongo na biso.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Oyei malamu! Fanda elongo na biso. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Koko welcomes you to the festival: sit with us.",
+        "explainFr": "Koko t'accueille à la fête : assieds-toi avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Oyei malamu! Fanda elongo na biso.",
+          "npc": "elder"
+        }
       },
       {
-        id: 'li-v1-1-5',
-        type: 'multiple-choice',
-        question: '"Ozali malamu?" means:',
-        questionFr: '"Ozali malamu?" signifie:',
-        correctAnswer: 'How are you?',
-        correctAnswerFr: 'Comment allez-vous?',
-        options: ['Hello', 'How are you?', 'Thank you', 'Goodbye'],
-        optionsFr: ['Bonjour', 'Comment allez-vous?', 'Merci', 'Au revoir']
+        "id": "ln-k7a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Bendele\" mean?",
+        "questionFr": "Que veut dire « Bendele » ?",
+        "correctAnswer": "Flag",
+        "options": [
+          "Party, festival",
+          "Independence",
+          "Flag",
+          "Nation, country"
+        ],
+        "correctAnswerFr": "Drapeau",
+        "optionsFr": [
+          "Fête",
+          "Indépendance",
+          "Drapeau",
+          "Nation, pays"
+        ],
+        "explain": "\"Bendele\" = Flag.",
+        "explainFr": "« Bendele » = Drapeau."
       },
       {
-        id: 'li-v1-1-6',
-        type: 'type-answer',
-        question: 'Type "Thank you" in Lingala',
-        questionFr: 'Tapez "Merci" en Lingala',
-        correctAnswer: 'Matondo',
-        correctAnswerFr: 'Matondo',
-        acceptedAnswers: ['Melesi']
+        "id": "ln-k7a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ekolo\" mean?",
+        "questionFr": "Que veut dire « Ekolo » ?",
+        "correctAnswer": "Nation, country",
+        "options": [
+          "Line, row (of a parade)",
+          "Nation, country",
+          "Flag",
+          "Party, festival"
+        ],
+        "correctAnswerFr": "Nation, pays",
+        "optionsFr": [
+          "Rang, file (du défilé)",
+          "Nation, pays",
+          "Drapeau",
+          "Fête"
+        ],
+        "explain": "\"Ekolo\" = Nation, country.",
+        "explainFr": "« Ekolo » = Nation, pays."
       },
       {
-        id: 'li-v1-1-7',
-        type: 'multiple-choice',
-        question: 'What is "Please" in Lingala?',
-        questionFr: 'Comment dit-on "S\'il vous plaît" en Lingala?',
-        correctAnswer: 'Palado',
-        correctAnswerFr: 'Palado',
-        options: ['Palado', 'Butu malamu', 'Nayebi te', 'Nazali malamu']
+        "id": "ln-k7a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mokonzi\" mean?",
+        "questionFr": "Que veut dire « Mokonzi » ?",
+        "correctAnswer": "Chief, leader",
+        "options": [
+          "Flag",
+          "Independence",
+          "Party, festival",
+          "Chief, leader"
+        ],
+        "correctAnswerFr": "Chef",
+        "optionsFr": [
+          "Drapeau",
+          "Indépendance",
+          "Fête",
+          "Chef"
+        ],
+        "explain": "\"Mokonzi\" = Chief, leader.",
+        "explainFr": "« Mokonzi » = Chef."
       },
       {
-        id: 'li-v1-1-8',
-        type: 'multiple-choice',
-        question: 'How do you respond to "Ozali malamu?"?',
-        questionFr: 'Comment répondez-vous à "Ozali malamu?"?',
-        correctAnswer: 'Nazali malamu',
-        correctAnswerFr: 'Nazali malamu',
-        options: ['Nazali malamu', 'Tikala malamu', 'Nasepeli koyeba yo', 'Iyo']
+        "id": "ln-k7a1-q8",
+        "type": "multiple-choice",
+        "question": "Sky blue, a red stripe, a yellow star. What is it?",
+        "questionFr": "Bleu ciel, une bande rouge, une étoile jaune. Qu'est-ce que c'est ?",
+        "correctAnswer": "Bendele",
+        "options": [
+          "Bendele",
+          "Liputa",
+          "Mbonda",
+          "Mwinda"
+        ],
+        "explain": "\"Bendele ya ekolo\" = the national flag.",
+        "explainFr": "« Bendele ya ekolo » = le drapeau national."
       },
       {
-        id: 'li-v1-1-9',
-        type: 'type-answer',
-        question: 'Type "Excuse me" in Lingala',
-        questionFr: 'Tapez "Excusez-moi" en Lingala',
-        correctAnswer: 'Limbisa ngai',
-        correctAnswerFr: 'Limbisa ngai'
+        "id": "ln-k7a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Molongo\" mean?",
+        "questionFr": "Que veut dire « Molongo » ?",
+        "correctAnswer": "Line, row (of a parade)",
+        "options": [
+          "Party, festival",
+          "Line, row (of a parade)",
+          "Flag",
+          "Chief, leader"
+        ],
+        "correctAnswerFr": "Rang, file (du défilé)",
+        "optionsFr": [
+          "Fête",
+          "Rang, file (du défilé)",
+          "Drapeau",
+          "Chef"
+        ],
+        "explain": "\"Molongo\" = Line, row (of a parade).",
+        "explainFr": "« Molongo » = Rang, file (du défilé)."
       },
       {
-        id: 'li-v1-1-10',
-        type: 'multiple-choice',
-        question: 'What is "Sorry" in Lingala?',
-        questionFr: 'Comment dit-on "Désolé" en Lingala?',
-        correctAnswer: 'Limbisa ngai',
-        correctAnswerFr: 'Limbisa ngai',
-        options: ['Limbisa ngai', 'Nayebi te', 'Palado', 'Mpokwa malamu']
+        "id": "ln-k7a1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Flag\" in Lingala?",
+        "questionFr": "Comment dit-on « Drapeau » en lingala ?",
+        "correctAnswer": "Bendele",
+        "options": [
+          "Ekolo",
+          "Feti",
+          "Bendele",
+          "Lipanda"
+        ],
+        "explain": "\"Bendele\" = Flag.",
+        "explainFr": "« Bendele » = Drapeau."
       },
       {
-        id: 'li-v1-1-11',
-        type: 'multiple-choice',
-        question: 'How do you say "Nice to meet you" in Lingala?',
-        questionFr: 'Comment dit-on "Ravi de vous rencontrer" en Lingala?',
-        correctAnswer: 'Nasepeli koyeba yo',
-        correctAnswerFr: 'Nasepeli koyeba yo',
-        options: ['Nasepeli koyeba yo', 'Limbisa ngai', 'Iyo', 'Mbote']
+        "id": "ln-k7a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nation, country\" in Lingala?",
+        "questionFr": "Comment dit-on « Nation, pays » en lingala ?",
+        "correctAnswer": "Ekolo",
+        "options": [
+          "Feti",
+          "Bendele",
+          "Ekolo",
+          "Molongo"
+        ],
+        "explain": "\"Ekolo\" = Nation, country.",
+        "explainFr": "« Ekolo » = Nation, pays."
       },
       {
-        id: 'li-v1-1-12',
-        type: 'type-answer',
-        question: 'Type "See you later" in Lingala',
-        questionFr: 'Tapez "À bientôt" en Lingala',
-        correctAnswer: 'Tokomonana',
-        correctAnswerFr: 'Tokomonana'
+        "id": "ln-k7a1-q12",
+        "type": "multiple-choice",
+        "question": "\"Ekolo\" means ...?",
+        "questionFr": "« Ekolo » veut dire ... ?",
+        "correctAnswer": "Nation",
+        "options": [
+          "Nation",
+          "Flag",
+          "Drum",
+          "Market"
+        ],
+        "correctAnswerFr": "Nation",
+        "optionsFr": [
+          "Nation",
+          "Drapeau",
+          "Tambour",
+          "Marché"
+        ]
       },
       {
-        id: 'li-v1-1-13',
-        type: 'multiple-choice',
-        question: 'What is "You\'re welcome" in Lingala?',
-        questionFr: 'Comment dit-on "De rien" en Lingala?',
-        correctAnswer: 'Likambo te',
-        correctAnswerFr: 'Likambo te',
-        options: ['Likambo te', 'Palado', 'Mpokwa malamu', 'Nasosoli te']
+        "id": "ln-k7a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Independence\" in Lingala?",
+        "questionFr": "Comment dit-on « Indépendance » en lingala ?",
+        "correctAnswer": "Lipanda",
+        "options": [
+          "Lipanda",
+          "Ekolo",
+          "Mokonzi",
+          "Molongo"
+        ],
+        "explain": "\"Lipanda\" = independence: DR Congo became independent on 30 June 1960, and the day is a big festival.",
+        "explainFr": "« Lipanda » = l'indépendance : la RD Congo est indépendante depuis le 30 juin 1960, et ce jour est une grande fête."
       },
       {
-        id: 'li-v1-1-14',
-        type: 'multiple-choice',
-        question: 'How do you say "Good evening" in Lingala?',
-        questionFr: 'Comment dit-on "Bonsoir" en Lingala?',
-        correctAnswer: 'Mpokwa malamu',
-        correctAnswerFr: 'Mpokwa malamu',
-        options: ['Mpokwa malamu', 'Iyo', 'Mbote', 'Nazali malamu']
+        "id": "ln-k7a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chief, leader\" in Lingala?",
+        "questionFr": "Comment dit-on « Chef » en lingala ?",
+        "correctAnswer": "Mokonzi",
+        "options": [
+          "Feti",
+          "Mokonzi",
+          "Lipanda",
+          "Bendele"
+        ],
+        "explain": "\"Mokonzi\" = Chief, leader.",
+        "explainFr": "« Mokonzi » = Chef."
       },
       {
-        id: 'li-v1-1-15',
-        type: 'type-answer',
-        question: 'Type "Good night" in Lingala',
-        questionFr: 'Tapez "Bonne nuit" en Lingala',
-        correctAnswer: 'Butu malamu',
-        correctAnswerFr: 'Butu malamu'
+        "id": "ln-k7a1-q15",
+        "type": "type-answer",
+        "question": "Type \"Independence\" in Lingala",
+        "questionFr": "Écris « Indépendance » en lingala",
+        "correctAnswer": "Lipanda",
+        "explain": "\"Lipanda\" = independence: DR Congo became independent on 30 June 1960, and the day is a big festival.",
+        "explainFr": "« Lipanda » = l'indépendance : la RD Congo est indépendante depuis le 30 juin 1960, et ce jour est une grande fête."
       },
       {
-        id: 'li-v1-1-16',
-        type: 'multiple-choice',
-        question: 'What is "Yes" in Lingala?',
-        questionFr: 'Comment dit-on "Oui" en Lingala?',
-        correctAnswer: 'Iyo',
-        correctAnswerFr: 'Iyo',
-        options: ['Iyo', 'Likambo te', 'Nasosoli te', 'Matondo']
+        "id": "ln-k7a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Telema! Bendele ezali komata!\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Telema! Bendele ezali komata! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "\"Bendele ezali komata\" = the flag is going up: stand.",
+        "explainFr": "« Bendele ezali komata » = le drapeau monte : lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Telema! Bendele ezali komata!",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
       },
       {
-        id: 'li-v1-1-17',
-        type: 'multiple-choice',
-        question: 'How do you say "No" in Lingala?',
-        questionFr: 'Comment dit-on "Non" en Lingala?',
-        correctAnswer: 'Te',
-        correctAnswerFr: 'Te',
-        options: ['Te', 'Mbote', 'Nazali malamu', 'Mpokwa malamu']
+        "id": "ln-k7a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Line, row (of a parade)\" in Lingala?",
+        "questionFr": "Comment dit-on « Rang, file (du défilé) » en lingala ?",
+        "correctAnswer": "Molongo",
+        "options": [
+          "Molongo",
+          "Bendele",
+          "Ekolo",
+          "Feti"
+        ],
+        "explain": "\"Molongo\" = Line, row (of a parade).",
+        "explainFr": "« Molongo » = Rang, file (du défilé)."
       },
       {
-        id: 'li-v1-1-18',
-        type: 'type-answer',
-        question: 'Type "Maybe" in Lingala',
-        questionFr: 'Tapez "Peut-être" en Lingala',
-        correctAnswer: 'Tango mosusu',
-        correctAnswerFr: 'Tango mosusu'
+        "id": "ln-k7a1-q18",
+        "type": "type-answer",
+        "question": "Type \"Party, festival\" in Lingala",
+        "questionFr": "Écris « Fête » en lingala",
+        "correctAnswer": "Feti",
+        "explain": "\"Feti\" = Party, festival.",
+        "explainFr": "« Feti » = Fête."
       },
       {
-        id: 'li-v1-1-19',
-        type: 'multiple-choice',
-        question: 'What is "I don\'t understand" in Lingala?',
-        questionFr: 'Comment dit-on "Je ne comprends pas" en Lingala?',
-        correctAnswer: 'Nasosoli te',
-        correctAnswerFr: 'Nasosoli te',
-        options: ['Nasosoli te', 'Tango mosusu', 'Matondo', 'Tokomonana']
+        "id": "ln-k7a1-q19",
+        "type": "multiple-choice",
+        "question": "Everyone wears their best cloth. Which one?",
+        "questionFr": "Tout le monde porte son plus beau tissu. Lequel ?",
+        "correctAnswer": "Liputa",
+        "options": [
+          "Liputa",
+          "Mampa",
+          "Sabuni",
+          "Kopo"
+        ]
       },
       {
-        id: 'li-v1-1-20',
-        type: 'multiple-choice',
-        question: 'How do you say "I don\'t know" in Lingala?',
-        questionFr: 'Comment dit-on "Je ne sais pas" en Lingala?',
-        correctAnswer: 'Nayebi te',
-        correctAnswerFr: 'Nayebi te',
-        options: ['Nayebi te', 'Nazali malamu', 'Mpokwa malamu', 'Nasosoli te']
+        "id": "ln-k7a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Party, festival\" in Lingala?",
+        "questionFr": "Comment dit-on « Fête » en lingala ?",
+        "correctAnswer": "Feti",
+        "options": [
+          "Bendele",
+          "Feti",
+          "Ekolo",
+          "Mokonzi"
+        ],
+        "explain": "\"Feti\" = Party, festival.",
+        "explainFr": "« Feti » = Fête."
       }
     ]
   },
-  // Stage 1, Mission 2: Common Phrases
   {
-    id: 'li-vocab-1-2',
-    stageId: 'lingala-stage-1',
-    lessonNumber: 2,
-    type: 'vocabulary',
-    title: 'Common Phrases',
-    titleFr: 'Phrases courantes',
-    xpReward: 10,
-    exercises: [
+    "id": "ln-k7a-2",
+    "stageId": "lingala-stage-7",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Rumba, likembe, mbonda: music and dance",
+    "titleFr": "Rumba, likembe, mbonda : musique et danse",
+    "xpReward": 15,
+    "exercises": [
       {
-        id: 'li-v1-2-1',
-        type: 'multiple-choice',
-        question: 'How do you say "What is your name?" in Lingala?',
-        questionFr: 'Comment dit-on "Comment vous appelez-vous?" en Lingala?',
-        correctAnswer: 'Nkombo na yo nani?',
-        correctAnswerFr: 'Nkombo na yo nani?',
-        options: ['Nkombo na yo nani?', 'Osalaka nini?', 'Okoki kosalisa ngai?', 'Nasosoli']
+        "id": "ln-k7a2-q1",
+        "type": "multiple-choice",
+        "question": "Which Congolese guitar music is on the UNESCO heritage list?",
+        "questionFr": "Quelle musique congolaise de guitare est au patrimoine de l'UNESCO ?",
+        "correctAnswer": "Rumba",
+        "options": [
+          "Rumba",
+          "Likembe",
+          "Mbonda",
+          "Masapo"
+        ]
       },
       {
-        id: 'li-v1-2-2',
-        type: 'type-answer',
-        question: 'Type "My name is..." in Lingala',
-        questionFr: 'Tapez "Je m\'appelle..." en Lingala',
-        correctAnswer: 'Nkombo na ngai...',
-        correctAnswerFr: 'Nkombo na ngai...'
+        "id": "ln-k7a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Rumba\" mean?",
+        "questionFr": "Que veut dire « Rumba » ?",
+        "correctAnswer": "Congolese rumba",
+        "options": [
+          "Clap your hands",
+          "Congolese rumba",
+          "Play the drum",
+          "Guitar"
+        ],
+        "correctAnswerFr": "Rumba congolaise",
+        "optionsFr": [
+          "Tape des mains",
+          "Rumba congolaise",
+          "Joue du tambour",
+          "Guitare"
+        ],
+        "explain": "\"Rumba\" = Congolese rumba, guitar music on the UNESCO heritage list since 2021.",
+        "explainFr": "« Rumba » = la rumba congolaise, musique de guitare au patrimoine de l'UNESCO depuis 2021."
       },
       {
-        id: 'li-v1-2-3',
-        type: 'multiple-choice',
-        question: 'What is "Where are you from?" in Lingala?',
-        questionFr: 'Comment dit-on "D\'où venez-vous?" en Lingala?',
-        correctAnswer: 'Outi wapi?',
-        correctAnswerFr: 'Outi wapi?',
-        options: ['Outi wapi?', 'Nauti...', 'Osalaka nini?', 'Okoki kosalisa ngai?']
+        "id": "ln-k7a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Likembe\" mean?",
+        "questionFr": "Que veut dire « Likembe » ?",
+        "correctAnswer": "Thumb piano",
+        "options": [
+          "Sing",
+          "Thumb piano",
+          "Congolese rumba",
+          "Play the drum"
+        ],
+        "correctAnswerFr": "Piano à pouces",
+        "optionsFr": [
+          "Chante",
+          "Piano à pouces",
+          "Rumba congolaise",
+          "Joue du tambour"
+        ],
+        "explain": "\"Likembe\" = a small box with metal keys played with the thumbs.",
+        "explainFr": "« Likembe » = une petite boîte à lames de métal jouée avec les pouces."
       },
       {
-        id: 'li-v1-2-4',
-        type: 'type-answer',
-        question: 'Type "I am from..." in Lingala',
-        questionFr: 'Tapez "Je viens de..." en Lingala',
-        correctAnswer: 'Nauti...',
-        correctAnswerFr: 'Nauti...'
+        "id": "ln-k7a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Fiston says: \"Bina! Bina elongo na biso!\"",
+        "questionFr": "Fais ce que dit Fiston : « Bina! Bina elongo na biso! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Bina elongo na biso\" = dance with us.",
+        "explainFr": "« Bina elongo na biso » = danse avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Bina! Bina elongo na biso!",
+          "npc": "obinna"
+        }
       },
       {
-        id: 'li-v1-2-5',
-        type: 'multiple-choice',
-        question: 'How do you say "How old are you?" in Lingala?',
-        questionFr: 'Comment dit-on "Quel âge avez-vous?" en Lingala?',
-        correctAnswer: 'Ozali na mbula boni?',
-        correctAnswerFr: 'Ozali na mbula boni?',
-        options: ['Ozali na mbula boni?', 'Loba malembe', 'Outi wapi?', 'Osalaka nini?']
+        "id": "ln-k7a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Gitare\" mean?",
+        "questionFr": "Que veut dire « Gitare » ?",
+        "correctAnswer": "Guitar",
+        "options": [
+          "Guitar",
+          "Clap your hands",
+          "Thumb piano",
+          "Congolese rumba"
+        ],
+        "correctAnswerFr": "Guitare",
+        "optionsFr": [
+          "Guitare",
+          "Tape des mains",
+          "Piano à pouces",
+          "Rumba congolaise"
+        ],
+        "explain": "\"Gitare\" = Guitar.",
+        "explainFr": "« Gitare » = Guitare."
       },
       {
-        id: 'li-v1-2-6',
-        type: 'type-answer',
-        question: 'Type "I am ... years old" in Lingala',
-        questionFr: 'Tapez "J\'ai ... ans" en Lingala',
-        correctAnswer: 'Nazali na mbula...',
-        correctAnswerFr: 'Nazali na mbula...'
+        "id": "ln-k7a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Beta mbonda\" mean?",
+        "questionFr": "Que veut dire « Beta mbonda » ?",
+        "correctAnswer": "Play the drum",
+        "options": [
+          "Play the drum",
+          "Guitar",
+          "Congolese rumba",
+          "Clap your hands"
+        ],
+        "correctAnswerFr": "Joue du tambour",
+        "optionsFr": [
+          "Joue du tambour",
+          "Guitare",
+          "Rumba congolaise",
+          "Tape des mains"
+        ],
+        "explain": "\"Beta mbonda\" = Play the drum.",
+        "explainFr": "« Beta mbonda » = Joue du tambour."
       },
       {
-        id: 'li-v1-2-7',
-        type: 'multiple-choice',
-        question: 'What is "Where do you live?" in Lingala?',
-        questionFr: 'Comment dit-on "Où habitez-vous?" en Lingala?',
-        correctAnswer: 'Ofandaka wapi?',
-        correctAnswerFr: 'Ofandaka wapi?',
-        options: ['Ofandaka wapi?', 'Nalobaka Lingala malamu te', 'Loba malembe', 'Outi wapi?']
+        "id": "ln-k7a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yemba\" mean?",
+        "questionFr": "Que veut dire « Yemba » ?",
+        "correctAnswer": "Sing",
+        "options": [
+          "Sing",
+          "Clap your hands",
+          "Congolese rumba",
+          "Play the drum"
+        ],
+        "correctAnswerFr": "Chante",
+        "optionsFr": [
+          "Chante",
+          "Tape des mains",
+          "Rumba congolaise",
+          "Joue du tambour"
+        ],
+        "explain": "\"Yemba\" = Sing.",
+        "explainFr": "« Yemba » = Chante."
       },
       {
-        id: 'li-v1-2-8',
-        type: 'type-answer',
-        question: 'Type "I live in..." in Lingala',
-        questionFr: 'Tapez "J\'habite à..." en Lingala',
-        correctAnswer: 'Nafandaka na...',
-        correctAnswerFr: 'Nafandaka na...'
+        "id": "ln-k7a2-q8",
+        "type": "multiple-choice",
+        "question": "A small box with metal keys you play with your thumbs is ...?",
+        "questionFr": "Une petite boîte à lames de métal jouée avec les pouces est ... ?",
+        "correctAnswer": "Likembe",
+        "options": [
+          "Likembe",
+          "Gitare",
+          "Mbonda",
+          "Bendele"
+        ]
       },
       {
-        id: 'li-v1-2-9',
-        type: 'multiple-choice',
-        question: 'How do you say "What do you do?" in Lingala?',
-        questionFr: 'Comment dit-on "Que faites-vous?" en Lingala?',
-        correctAnswer: 'Osalaka nini?',
-        correctAnswerFr: 'Osalaka nini?',
-        options: ['Osalaka nini?', 'Ofandaka wapi?', 'Nalobaka Lingala malamu te', 'Loba malembe']
+        "id": "ln-k7a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Beta maboko\" mean?",
+        "questionFr": "Que veut dire « Beta maboko » ?",
+        "correctAnswer": "Clap your hands",
+        "options": [
+          "Guitar",
+          "Clap your hands",
+          "Congolese rumba",
+          "Thumb piano"
+        ],
+        "correctAnswerFr": "Tape des mains",
+        "optionsFr": [
+          "Guitare",
+          "Tape des mains",
+          "Rumba congolaise",
+          "Piano à pouces"
+        ],
+        "explain": "\"Beta maboko\" = Clap your hands.",
+        "explainFr": "« Beta maboko » = Tape des mains."
       },
       {
-        id: 'li-v1-2-10',
-        type: 'type-answer',
-        question: 'Type "I am a student" in Lingala',
-        questionFr: 'Tapez "Je suis étudiant" en Lingala',
-        correctAnswer: 'Nazali moyekoli',
-        correctAnswerFr: 'Nazali moyekoli'
+        "id": "ln-k7a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thumb piano\" in Lingala?",
+        "questionFr": "Comment dit-on « Piano à pouces » en lingala ?",
+        "correctAnswer": "Likembe",
+        "options": [
+          "Gitare",
+          "Likembe",
+          "Rumba",
+          "Beta mbonda"
+        ],
+        "explain": "\"Likembe\" = a small box with metal keys played with the thumbs.",
+        "explainFr": "« Likembe » = une petite boîte à lames de métal jouée avec les pouces."
       },
       {
-        id: 'li-v1-2-11',
-        type: 'multiple-choice',
-        question: 'What is "I am learning Lingala" in Lingala?',
-        questionFr: 'Comment dit-on "J\'apprends le Lingala" en Lingala?',
-        correctAnswer: 'Nazali koyekola Lingala',
-        correctAnswerFr: 'Nazali koyekola Lingala',
-        options: ['Nazali koyekola Lingala', 'Nkombo na ngai...', 'Ofandaka wapi?', 'Nalobaka Lingala malamu te']
+        "id": "ln-k7a2-q11",
+        "type": "type-answer",
+        "question": "Type \"Thumb piano\" in Lingala",
+        "questionFr": "Écris « Piano à pouces » en lingala",
+        "correctAnswer": "Likembe",
+        "explain": "\"Likembe\" = a small box with metal keys played with the thumbs.",
+        "explainFr": "« Likembe » = une petite boîte à lames de métal jouée avec les pouces."
       },
       {
-        id: 'li-v1-2-12',
-        type: 'type-answer',
-        question: 'Type "I speak a little Lingala" in Lingala',
-        questionFr: 'Tapez "Je parle un peu Lingala" en Lingala',
-        correctAnswer: 'Nalobaka Lingala moke',
-        correctAnswerFr: 'Nalobaka Lingala moke'
+        "id": "ln-k7a2-q12",
+        "type": "multiple-choice",
+        "question": "Do what Fiston says: \"Kende na loboko ya mobali, Fiston azali kobeta mbonda!\"",
+        "questionFr": "Fais ce que dit Fiston : « Kende na loboko ya mobali, Fiston azali kobeta mbonda! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Go right, Fiston is drumming.",
+        "explainFr": "Va à droite, Fiston joue du tambour.",
+        "act": {
+          "scene": "obi",
+          "line": "Kende na loboko ya mobali, Fiston azali kobeta mbonda!",
+          "npc": "obinna"
+        }
       },
       {
-        id: 'li-v1-2-13',
-        type: 'multiple-choice',
-        question: 'How do you say "I don\'t speak Lingala well" in Lingala?',
-        questionFr: 'Comment dit-on "Je ne parle pas bien Lingala" en Lingala?',
-        correctAnswer: 'Nalobaka Lingala malamu te',
-        correctAnswerFr: 'Nalobaka Lingala malamu te',
-        options: ['Nalobaka Lingala malamu te', 'Okoki koloba lisusu?', 'Nkombo na ngai...', 'Ofandaka wapi?']
+        "id": "ln-k7a2-q13",
+        "type": "type-answer",
+        "question": "Type \"Congolese rumba\" in Lingala",
+        "questionFr": "Écris « Rumba congolaise » en lingala",
+        "correctAnswer": "Rumba",
+        "explain": "\"Rumba\" = Congolese rumba, guitar music on the UNESCO heritage list since 2021.",
+        "explainFr": "« Rumba » = la rumba congolaise, musique de guitare au patrimoine de l'UNESCO depuis 2021."
       },
       {
-        id: 'li-v1-2-14',
-        type: 'type-answer',
-        question: 'Type "Can you help me?" in Lingala',
-        questionFr: 'Tapez "Pouvez-vous m\'aider?" en Lingala',
-        correctAnswer: 'Okoki kosalisa ngai?',
-        correctAnswerFr: 'Okoki kosalisa ngai?'
+        "id": "ln-k7a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guitar\" in Lingala?",
+        "questionFr": "Comment dit-on « Guitare » en lingala ?",
+        "correctAnswer": "Gitare",
+        "options": [
+          "Yemba",
+          "Rumba",
+          "Gitare",
+          "Beta maboko"
+        ],
+        "explain": "\"Gitare\" = Guitar.",
+        "explainFr": "« Gitare » = Guitare."
       },
       {
-        id: 'li-v1-2-15',
-        type: 'multiple-choice',
-        question: 'What is "Of course" in Lingala?',
-        questionFr: 'Comment dit-on "Bien sûr" en Lingala?',
-        correctAnswer: 'Ya solo',
-        correctAnswerFr: 'Ya solo',
-        options: ['Ya solo', 'Nazali koyekola Lingala', 'Okoki koloba lisusu?', 'Nkombo na ngai...']
+        "id": "ln-k7a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clap your hands\" in Lingala?",
+        "questionFr": "Comment dit-on « Tape des mains » en lingala ?",
+        "correctAnswer": "Beta maboko",
+        "options": [
+          "Yemba",
+          "Beta maboko",
+          "Rumba",
+          "Likembe"
+        ],
+        "explain": "\"Beta maboko\" = Clap your hands.",
+        "explainFr": "« Beta maboko » = Tape des mains."
       },
       {
-        id: 'li-v1-2-16',
-        type: 'multiple-choice',
-        question: 'How do you say "I need help" in Lingala?',
-        questionFr: 'Comment dit-on "J\'ai besoin d\'aide" en Lingala?',
-        correctAnswer: 'Nazali na mposa ya lisalisi',
-        correctAnswerFr: 'Nazali na mposa ya lisalisi',
-        options: ['Nazali na mposa ya lisalisi', 'Nasosoli', 'Nauti...', 'Osalaka nini?']
+        "id": "ln-k7a2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Toyemba! Fanda.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Toyemba! Fanda. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Toyemba\" = let us sing: sit down for the song.",
+        "explainFr": "« Toyemba » = chantons : assieds-toi pour le chant.",
+        "act": {
+          "scene": "obi",
+          "line": "Toyemba! Fanda.",
+          "npc": "elder"
+        }
       },
       {
-        id: 'li-v1-2-17',
-        type: 'type-answer',
-        question: 'Type "Can you repeat that?" in Lingala',
-        questionFr: 'Tapez "Pouvez-vous répéter?" en Lingala',
-        correctAnswer: 'Okoki koloba lisusu?',
-        correctAnswerFr: 'Okoki koloba lisusu?'
+        "id": "ln-k7a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Congolese rumba\" in Lingala?",
+        "questionFr": "Comment dit-on « Rumba congolaise » en lingala ?",
+        "correctAnswer": "Rumba",
+        "options": [
+          "Beta maboko",
+          "Yemba",
+          "Rumba",
+          "Beta mbonda"
+        ],
+        "explain": "\"Rumba\" = Congolese rumba, guitar music on the UNESCO heritage list since 2021.",
+        "explainFr": "« Rumba » = la rumba congolaise, musique de guitare au patrimoine de l'UNESCO depuis 2021."
       },
       {
-        id: 'li-v1-2-18',
-        type: 'multiple-choice',
-        question: 'What is "Speak slowly" in Lingala?',
-        questionFr: 'Comment dit-on "Parlez lentement" en Lingala?',
-        correctAnswer: 'Loba malembe',
-        correctAnswerFr: 'Loba malembe',
-        options: ['Loba malembe', 'Nalobaka Lingala malamu te', 'Nasosoli', 'Nauti...']
+        "id": "ln-k7a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Play the drum\" in Lingala?",
+        "questionFr": "Comment dit-on « Joue du tambour » en lingala ?",
+        "correctAnswer": "Beta mbonda",
+        "options": [
+          "Beta maboko",
+          "Beta mbonda",
+          "Likembe",
+          "Rumba"
+        ],
+        "explain": "\"Beta mbonda\" = Play the drum.",
+        "explainFr": "« Beta mbonda » = Joue du tambour."
       },
       {
-        id: 'li-v1-2-19',
-        type: 'type-answer',
-        question: 'Type "I understand" in Lingala',
-        questionFr: 'Tapez "Je comprends" en Lingala',
-        correctAnswer: 'Nasosoli',
-        correctAnswerFr: 'Nasosoli'
+        "id": "ln-k7a2-q19",
+        "type": "type-answer",
+        "question": "Say \"play the drum\".",
+        "questionFr": "Dis « joue du tambour ».",
+        "correctAnswer": "Beta mbonda"
       },
       {
-        id: 'li-v1-2-20',
-        type: 'multiple-choice',
-        question: 'How do you say "That\'s correct" in Lingala?',
-        questionFr: 'Comment dit-on "C\'est correct" en Lingala?',
-        correctAnswer: 'Ezali bongo',
-        correctAnswerFr: 'Ezali bongo',
-        options: ['Ezali bongo', 'Nafandaka na...', 'Nalobaka Lingala malamu te', 'Loba malembe']
+        "id": "ln-k7a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sing\" in Lingala?",
+        "questionFr": "Comment dit-on « Chante » en lingala ?",
+        "correctAnswer": "Yemba",
+        "options": [
+          "Beta maboko",
+          "Rumba",
+          "Yemba",
+          "Likembe"
+        ],
+        "explain": "\"Yemba\" = Sing.",
+        "explainFr": "« Yemba » = Chante."
       }
     ]
-  }
+  },
+  {
+    "id": "ln-k7a-3",
+    "stageId": "lingala-stage-7",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Feti malamu! Festival wishes",
+    "titleFr": "Feti malamu ! Les vœux de fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7a3-q1",
+        "type": "multiple-choice",
+        "question": "Koko greets you on the festival day: \"Feti malamu!\" What do you answer?",
+        "questionFr": "Koko te salue le jour de fête : « Feti malamu ! » Que réponds-tu ?",
+        "correctAnswer": "Feti malamu na yo pe",
+        "options": [
+          "Feti malamu na yo pe",
+          "Mbotama malamu",
+          "Lala malamu",
+          "Mobembo malamu"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Feti malamu!",
+          "wave": true,
+          "reply": "Feti malamu na yo pe!"
+        }
+      },
+      {
+        "id": "ln-k7a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Feti malamu\" mean?",
+        "questionFr": "Que veut dire « Feti malamu » ?",
+        "correctAnswer": "Happy festival",
+        "options": [
+          "Joy",
+          "To you too",
+          "Happy festival",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Bonne fête",
+        "optionsFr": [
+          "Joie",
+          "À toi aussi",
+          "Bonne fête",
+          "Bénédiction"
+        ],
+        "explain": "\"Feti malamu\" = Happy festival.",
+        "explainFr": "« Feti malamu » = Bonne fête."
+      },
+      {
+        "id": "ln-k7a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Na yo pe\" mean?",
+        "questionFr": "Que veut dire « Na yo pe » ?",
+        "correctAnswer": "To you too",
+        "options": [
+          "Blessing",
+          "Well done, bravo",
+          "To you too",
+          "Let's clap"
+        ],
+        "correctAnswerFr": "À toi aussi",
+        "optionsFr": [
+          "Bénédiction",
+          "Bravo",
+          "À toi aussi",
+          "Applaudissons"
+        ],
+        "explain": "\"Pe\" = too, also: \"Feti malamu na yo pe\" = happy festival to you too.",
+        "explainFr": "« Pe » = aussi : « Feti malamu na yo pe » = bonne fête à toi aussi."
+      },
+      {
+        "id": "ln-k7a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Bravo\" mean?",
+        "questionFr": "Que veut dire « Bravo » ?",
+        "correctAnswer": "Well done, bravo",
+        "options": [
+          "Joy",
+          "Blessing",
+          "Let's clap",
+          "Well done, bravo"
+        ],
+        "correctAnswerFr": "Bravo",
+        "optionsFr": [
+          "Joie",
+          "Bénédiction",
+          "Applaudissons",
+          "Bravo"
+        ],
+        "explain": "\"Bravo\" = Well done, bravo.",
+        "explainFr": "« Bravo » = Bravo."
+      },
+      {
+        "id": "ln-k7a3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Fiston says: \"Bravo! Yaka awa!\"",
+        "questionFr": "Fais ce que dit Fiston : « Bravo! Yaka awa! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Fiston drummed well: come and congratulate him.",
+        "explainFr": "Fiston a bien joué : viens le féliciter.",
+        "act": {
+          "scene": "obi",
+          "line": "Bravo! Yaka awa!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ln-k7a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Tobeta maboko\" mean?",
+        "questionFr": "Que veut dire « Tobeta maboko » ?",
+        "correctAnswer": "Let's clap",
+        "options": [
+          "Let's clap",
+          "To you too",
+          "Happy festival",
+          "Joy"
+        ],
+        "correctAnswerFr": "Applaudissons",
+        "optionsFr": [
+          "Applaudissons",
+          "À toi aussi",
+          "Bonne fête",
+          "Joie"
+        ],
+        "explain": "\"Tobeta maboko\" = Let's clap.",
+        "explainFr": "« Tobeta maboko » = Applaudissons."
+      },
+      {
+        "id": "ln-k7a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Esengo\" mean?",
+        "questionFr": "Que veut dire « Esengo » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Blessing",
+          "Let's clap",
+          "Joy",
+          "Well done, bravo"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Bénédiction",
+          "Applaudissons",
+          "Joie",
+          "Bravo"
+        ],
+        "explain": "\"Esengo\" = Joy.",
+        "explainFr": "« Esengo » = Joie."
+      },
+      {
+        "id": "ln-k7a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Lipamboli\" mean?",
+        "questionFr": "Que veut dire « Lipamboli » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Let's clap",
+          "Happy festival",
+          "Well done, bravo",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Applaudissons",
+          "Bonne fête",
+          "Bravo",
+          "Bénédiction"
+        ],
+        "explain": "\"Lipamboli\" = Blessing.",
+        "explainFr": "« Lipamboli » = Bénédiction."
+      },
+      {
+        "id": "ln-k7a3-q9",
+        "type": "multiple-choice",
+        "question": "Fiston's drumming was great. What does everyone do?",
+        "questionFr": "Fiston a très bien joué. Que fait tout le monde ?",
+        "correctAnswer": "Tobeta maboko!",
+        "options": [
+          "Tobeta maboko!",
+          "Nakokita awa!",
+          "Zela ngai!",
+          "Natondi!"
+        ]
+      },
+      {
+        "id": "ln-k7a3-q10",
+        "type": "type-answer",
+        "question": "Type \"Well done, bravo\" in Lingala",
+        "questionFr": "Écris « Bravo » en lingala",
+        "correctAnswer": "Bravo",
+        "explain": "\"Bravo\" = Well done, bravo.",
+        "explainFr": "« Bravo » = Bravo."
+      },
+      {
+        "id": "ln-k7a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's clap\" in Lingala?",
+        "questionFr": "Comment dit-on « Applaudissons » en lingala ?",
+        "correctAnswer": "Tobeta maboko",
+        "options": [
+          "Tobeta maboko",
+          "Lipamboli",
+          "Feti malamu",
+          "Bravo"
+        ],
+        "explain": "\"Tobeta maboko\" = Let's clap.",
+        "explainFr": "« Tobeta maboko » = Applaudissons."
+      },
+      {
+        "id": "ln-k7a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Lingala?",
+        "questionFr": "Comment dit-on « Bénédiction » en lingala ?",
+        "correctAnswer": "Lipamboli",
+        "options": [
+          "Na yo pe",
+          "Feti malamu",
+          "Bravo",
+          "Lipamboli"
+        ],
+        "explain": "\"Lipamboli\" = Blessing.",
+        "explainFr": "« Lipamboli » = Bénédiction."
+      },
+      {
+        "id": "ln-k7a3-q13",
+        "type": "multiple-choice",
+        "question": "Koko: \"Nzambe apambola yo!\" What does he give you?",
+        "questionFr": "Koko : « Nzambe apambola yo ! » Que te donne-t-il ?",
+        "correctAnswer": "A blessing",
+        "options": [
+          "A blessing",
+          "Money",
+          "A drum",
+          "Food"
+        ],
+        "correctAnswerFr": "Une bénédiction",
+        "optionsFr": [
+          "Une bénédiction",
+          "De l'argent",
+          "Un tambour",
+          "De la nourriture"
+        ]
+      },
+      {
+        "id": "ln-k7a3-q14",
+        "type": "type-answer",
+        "question": "Type \"To you too\" in Lingala",
+        "questionFr": "Écris « À toi aussi » en lingala",
+        "correctAnswer": "Na yo pe",
+        "explain": "\"Pe\" = too, also: \"Feti malamu na yo pe\" = happy festival to you too.",
+        "explainFr": "« Pe » = aussi : « Feti malamu na yo pe » = bonne fête à toi aussi."
+      },
+      {
+        "id": "ln-k7a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy festival\" in Lingala?",
+        "questionFr": "Comment dit-on « Bonne fête » en lingala ?",
+        "correctAnswer": "Feti malamu",
+        "options": [
+          "Na yo pe",
+          "Esengo",
+          "Feti malamu",
+          "Lipamboli"
+        ],
+        "explain": "\"Feti malamu\" = Happy festival.",
+        "explainFr": "« Feti malamu » = Bonne fête."
+      },
+      {
+        "id": "ln-k7a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done, bravo\" in Lingala?",
+        "questionFr": "Comment dit-on « Bravo » en lingala ?",
+        "correctAnswer": "Bravo",
+        "options": [
+          "Na yo pe",
+          "Feti malamu",
+          "Esengo",
+          "Bravo"
+        ],
+        "explain": "\"Bravo\" = Well done, bravo.",
+        "explainFr": "« Bravo » = Bravo."
+      },
+      {
+        "id": "ln-k7a3-q17",
+        "type": "type-answer",
+        "question": "Wish everyone a happy festival.",
+        "questionFr": "Souhaite une bonne fête à tous.",
+        "correctAnswer": "Feti malamu"
+      },
+      {
+        "id": "ln-k7a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"To you too\" in Lingala?",
+        "questionFr": "Comment dit-on « À toi aussi » en lingala ?",
+        "correctAnswer": "Na yo pe",
+        "options": [
+          "Tobeta maboko",
+          "Feti malamu",
+          "Na yo pe",
+          "Esengo"
+        ],
+        "explain": "\"Pe\" = too, also: \"Feti malamu na yo pe\" = happy festival to you too.",
+        "explainFr": "« Pe » = aussi : « Feti malamu na yo pe » = bonne fête à toi aussi."
+      },
+      {
+        "id": "ln-k7a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Lingala?",
+        "questionFr": "Comment dit-on « Joie » en lingala ?",
+        "correctAnswer": "Esengo",
+        "options": [
+          "Esengo",
+          "Bravo",
+          "Na yo pe",
+          "Lipamboli"
+        ],
+        "explain": "\"Esengo\" = Joy.",
+        "explainFr": "« Esengo » = Joie."
+      },
+      {
+        "id": "ln-k7a3-q20",
+        "type": "type-answer",
+        "question": "Type \"Happy festival\" in Lingala",
+        "questionFr": "Écris « Bonne fête » en lingala",
+        "correctAnswer": "Feti malamu",
+        "explain": "\"Feti malamu\" = Happy festival.",
+        "explainFr": "« Feti malamu » = Bonne fête."
+      }
+    ]
+  },
+  {
+    "id": "ln-k7a-4",
+    "stageId": "lingala-stage-7",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Nsoso na mwambe: the feast",
+    "titleFr": "Nsoso na mwambe : le festin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7a4-q1",
+        "type": "multiple-choice",
+        "question": "The festival dish: chicken cooked in palm-nut sauce. What is it?",
+        "questionFr": "Le plat de fête : du poulet cuit dans la sauce de noix de palme. Qu'est-ce ?",
+        "correctAnswer": "Nsoso na mwambe",
+        "options": [
+          "Nsoso na mwambe",
+          "Mampa na ti",
+          "Madesu",
+          "Kwanga"
+        ]
+      },
+      {
+        "id": "ln-k7a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nsoso na mwambe\" mean?",
+        "questionFr": "Que veut dire « Nsoso na mwambe » ?",
+        "correctAnswer": "Chicken in palm-nut sauce",
+        "options": [
+          "All of us",
+          "Drinks",
+          "Chicken",
+          "Chicken in palm-nut sauce"
+        ],
+        "correctAnswerFr": "Poulet à la moambe",
+        "optionsFr": [
+          "Nous tous",
+          "Boissons",
+          "Poulet",
+          "Poulet à la moambe"
+        ],
+        "explain": "\"Nsoso na mwambe\" = chicken moambe, the national feast dish.",
+        "explainFr": "« Nsoso na mwambe » = le poulet moambe, le plat national de fête."
+      },
+      {
+        "id": "ln-k7a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nsoso\" mean?",
+        "questionFr": "Que veut dire « Nsoso » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Fish",
+          "Meat",
+          "All of us"
+        ],
+        "correctAnswerFr": "Poulet",
+        "optionsFr": [
+          "Poulet",
+          "Poisson",
+          "Viande",
+          "Nous tous"
+        ],
+        "explain": "\"Nsoso\" = Chicken.",
+        "explainFr": "« Nsoso » = Poulet."
+      },
+      {
+        "id": "ln-k7a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mosuni\" mean?",
+        "questionFr": "Que veut dire « Mosuni » ?",
+        "correctAnswer": "Meat",
+        "options": [
+          "Chicken",
+          "Meat",
+          "Fish",
+          "Drinks"
+        ],
+        "correctAnswerFr": "Viande",
+        "optionsFr": [
+          "Poulet",
+          "Viande",
+          "Poisson",
+          "Boissons"
+        ],
+        "explain": "\"Mosuni\" = Meat.",
+        "explainFr": "« Mosuni » = Viande."
+      },
+      {
+        "id": "ln-k7a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia nkoni na moto, tozali kolamba mosuni.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia nkoni na moto, tozali kolamba mosuni. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Wood on the fire for the meat.",
+        "explainFr": "Du bois dans le feu pour la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tia nkoni na moto, tozali kolamba mosuni.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k7a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mbisi\" mean?",
+        "questionFr": "Que veut dire « Mbisi » ?",
+        "correctAnswer": "Fish",
+        "options": [
+          "Meat",
+          "Chicken in palm-nut sauce",
+          "Fish",
+          "Drinks"
+        ],
+        "correctAnswerFr": "Poisson",
+        "optionsFr": [
+          "Viande",
+          "Poulet à la moambe",
+          "Poisson",
+          "Boissons"
+        ],
+        "explain": "\"Mbisi\" = Fish.",
+        "explainFr": "« Mbisi » = Poisson."
+      },
+      {
+        "id": "ln-k7a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Masanga\" mean?",
+        "questionFr": "Que veut dire « Masanga » ?",
+        "correctAnswer": "Drinks",
+        "options": [
+          "Drinks",
+          "Meat",
+          "Chicken",
+          "Chicken in palm-nut sauce"
+        ],
+        "correctAnswerFr": "Boissons",
+        "optionsFr": [
+          "Boissons",
+          "Viande",
+          "Poulet",
+          "Poulet à la moambe"
+        ],
+        "explain": "\"Masanga\" = Drinks.",
+        "explainFr": "« Masanga » = Boissons."
+      },
+      {
+        "id": "ln-k7a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Biso nyonso\" mean?",
+        "questionFr": "Que veut dire « Biso nyonso » ?",
+        "correctAnswer": "All of us",
+        "options": [
+          "Fish",
+          "Chicken",
+          "Drinks",
+          "All of us"
+        ],
+        "correctAnswerFr": "Nous tous",
+        "optionsFr": [
+          "Poisson",
+          "Poulet",
+          "Boissons",
+          "Nous tous"
+        ],
+        "explain": "\"Biso nyonso\" = All of us.",
+        "explainFr": "« Biso nyonso » = Nous tous."
+      },
+      {
+        "id": "ln-k7a4-q9",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Biso nyonso tozali koya! Memela sani mwambe.\" Give the right number.",
+        "questionFr": "Esengo demande : « Biso nyonso tozali koya! Memela sani mwambe. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Everyone is coming: eight plates (\"mwambe\" = eight, and the sauce!).",
+        "explainFr": "Tout le monde vient : huit assiettes (« mwambe » = huit, et la sauce !).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Biso nyonso tozali koya! Memela sani mwambe.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ln-k7a4-q10",
+        "type": "type-answer",
+        "question": "Type \"Chicken in palm-nut sauce\" in Lingala",
+        "questionFr": "Écris « Poulet à la moambe » en lingala",
+        "correctAnswer": "Nsoso na mwambe",
+        "explain": "\"Nsoso na mwambe\" = chicken moambe, the national feast dish.",
+        "explainFr": "« Nsoso na mwambe » = le poulet moambe, le plat national de fête."
+      },
+      {
+        "id": "ln-k7a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drinks\" in Lingala?",
+        "questionFr": "Comment dit-on « Boissons » en lingala ?",
+        "correctAnswer": "Masanga",
+        "options": [
+          "Biso nyonso",
+          "Masanga",
+          "Mbisi",
+          "Mosuni"
+        ],
+        "explain": "\"Masanga\" = Drinks.",
+        "explainFr": "« Masanga » = Boissons."
+      },
+      {
+        "id": "ln-k7a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Lingala?",
+        "questionFr": "Comment dit-on « Viande » en lingala ?",
+        "correctAnswer": "Mosuni",
+        "options": [
+          "Mosuni",
+          "Nsoso na mwambe",
+          "Biso nyonso",
+          "Mbisi"
+        ],
+        "explain": "\"Mosuni\" = Meat.",
+        "explainFr": "« Mosuni » = Viande."
+      },
+      {
+        "id": "ln-k7a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Nsoso na mwambe ebeli. Memela yango.\"",
+        "questionFr": "Fais ce que demande Esengo : « Nsoso na mwambe ebeli. Memela yango. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the chicken moambe.",
+        "explainFr": "Apporte le poulet moambe.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Nsoso na mwambe ebeli. Memela yango.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k7a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken in palm-nut sauce\" in Lingala?",
+        "questionFr": "Comment dit-on « Poulet à la moambe » en lingala ?",
+        "correctAnswer": "Nsoso na mwambe",
+        "options": [
+          "Mosuni",
+          "Nsoso na mwambe",
+          "Masanga",
+          "Mbisi"
+        ],
+        "explain": "\"Nsoso na mwambe\" = chicken moambe, the national feast dish.",
+        "explainFr": "« Nsoso na mwambe » = le poulet moambe, le plat national de fête."
+      },
+      {
+        "id": "ln-k7a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fish\" in Lingala?",
+        "questionFr": "Comment dit-on « Poisson » en lingala ?",
+        "correctAnswer": "Mbisi",
+        "options": [
+          "Biso nyonso",
+          "Mbisi",
+          "Nsoso",
+          "Masanga"
+        ],
+        "explain": "\"Mbisi\" = Fish.",
+        "explainFr": "« Mbisi » = Poisson."
+      },
+      {
+        "id": "ln-k7a4-q16",
+        "type": "type-answer",
+        "question": "Type \"Meat\" in Lingala",
+        "questionFr": "Écris « Viande » en lingala",
+        "correctAnswer": "Mosuni",
+        "explain": "\"Mosuni\" = Meat.",
+        "explainFr": "« Mosuni » = Viande."
+      },
+      {
+        "id": "ln-k7a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Yaka kolia! Biso nyonso!\"",
+        "questionFr": "Fais ce que demande Esengo : « Yaka kolia! Biso nyonso! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "The feast: all of us, come and eat!",
+        "explainFr": "Le festin : nous tous, venez manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Yaka kolia! Biso nyonso!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k7a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"All of us\" in Lingala?",
+        "questionFr": "Comment dit-on « Nous tous » en lingala ?",
+        "correctAnswer": "Biso nyonso",
+        "options": [
+          "Nsoso",
+          "Biso nyonso",
+          "Masanga",
+          "Mbisi"
+        ],
+        "explain": "\"Biso nyonso\" = All of us.",
+        "explainFr": "« Biso nyonso » = Nous tous."
+      },
+      {
+        "id": "ln-k7a4-q19",
+        "type": "type-answer",
+        "question": "Type \"Chicken\" in Lingala",
+        "questionFr": "Écris « Poulet » en lingala",
+        "correctAnswer": "Nsoso",
+        "explain": "\"Nsoso\" = Chicken.",
+        "explainFr": "« Nsoso » = Poulet."
+      },
+      {
+        "id": "ln-k7a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Lingala?",
+        "questionFr": "Comment dit-on « Poulet » en lingala ?",
+        "correctAnswer": "Nsoso",
+        "options": [
+          "Nsoso",
+          "Nsoso na mwambe",
+          "Mosuni",
+          "Masanga"
+        ],
+        "explain": "\"Nsoso\" = Chicken.",
+        "explainFr": "« Nsoso » = Poulet."
+      }
+    ]
+  },
+  {
+    "id": "ln-k7a-5",
+    "stageId": "lingala-stage-7",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the festival chest",
+    "titleFr": "Révision : le coffre de la fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nation, country\" in Lingala?",
+        "questionFr": "Comment dit-on « Nation, pays » en lingala ?",
+        "correctAnswer": "Ekolo",
+        "options": [
+          "Feti",
+          "Bendele",
+          "Ekolo",
+          "Molongo"
+        ],
+        "explain": "\"Ekolo\" = Nation, country.",
+        "explainFr": "« Ekolo » = Nation, pays."
+      },
+      {
+        "id": "ln-k7a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Yemba\" mean?",
+        "questionFr": "Que veut dire « Yemba » ?",
+        "correctAnswer": "Sing",
+        "options": [
+          "Sing",
+          "Clap your hands",
+          "Congolese rumba",
+          "Play the drum"
+        ],
+        "correctAnswerFr": "Chante",
+        "optionsFr": [
+          "Chante",
+          "Tape des mains",
+          "Rumba congolaise",
+          "Joue du tambour"
+        ],
+        "explain": "\"Yemba\" = Sing.",
+        "explainFr": "« Yemba » = Chante."
+      },
+      {
+        "id": "ln-k7a5-q3",
+        "type": "type-answer",
+        "question": "Type \"Happy festival\" in Lingala",
+        "questionFr": "Écris « Bonne fête » en lingala",
+        "correctAnswer": "Feti malamu",
+        "explain": "\"Feti malamu\" = Happy festival.",
+        "explainFr": "« Feti malamu » = Bonne fête."
+      },
+      {
+        "id": "ln-k7a5-q4",
+        "type": "multiple-choice",
+        "question": "\"Ekolo\" means ...?",
+        "questionFr": "« Ekolo » veut dire ... ?",
+        "correctAnswer": "Nation",
+        "options": [
+          "Nation",
+          "Flag",
+          "Drum",
+          "Market"
+        ],
+        "correctAnswerFr": "Nation",
+        "optionsFr": [
+          "Nation",
+          "Drapeau",
+          "Tambour",
+          "Marché"
+        ]
+      },
+      {
+        "id": "ln-k7a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Beta mbonda\" mean?",
+        "questionFr": "Que veut dire « Beta mbonda » ?",
+        "correctAnswer": "Play the drum",
+        "options": [
+          "Play the drum",
+          "Guitar",
+          "Congolese rumba",
+          "Clap your hands"
+        ],
+        "correctAnswerFr": "Joue du tambour",
+        "optionsFr": [
+          "Joue du tambour",
+          "Guitare",
+          "Rumba congolaise",
+          "Tape des mains"
+        ],
+        "explain": "\"Beta mbonda\" = Play the drum.",
+        "explainFr": "« Beta mbonda » = Joue du tambour."
+      },
+      {
+        "id": "ln-k7a5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Fiston says: \"Bina! Bina elongo na biso!\"",
+        "questionFr": "Fais ce que dit Fiston : « Bina! Bina elongo na biso! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Bina elongo na biso\" = dance with us.",
+        "explainFr": "« Bina elongo na biso » = danse avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Bina! Bina elongo na biso!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ln-k7a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Rumba\" mean?",
+        "questionFr": "Que veut dire « Rumba » ?",
+        "correctAnswer": "Congolese rumba",
+        "options": [
+          "Clap your hands",
+          "Congolese rumba",
+          "Play the drum",
+          "Guitar"
+        ],
+        "correctAnswerFr": "Rumba congolaise",
+        "optionsFr": [
+          "Tape des mains",
+          "Rumba congolaise",
+          "Joue du tambour",
+          "Guitare"
+        ],
+        "explain": "\"Rumba\" = Congolese rumba, guitar music on the UNESCO heritage list since 2021.",
+        "explainFr": "« Rumba » = la rumba congolaise, musique de guitare au patrimoine de l'UNESCO depuis 2021."
+      },
+      {
+        "id": "ln-k7a5-q8",
+        "type": "multiple-choice",
+        "question": "The festival dish: chicken cooked in palm-nut sauce. What is it?",
+        "questionFr": "Le plat de fête : du poulet cuit dans la sauce de noix de palme. Qu'est-ce ?",
+        "correctAnswer": "Nsoso na mwambe",
+        "options": [
+          "Nsoso na mwambe",
+          "Mampa na ti",
+          "Madesu",
+          "Kwanga"
+        ]
+      },
+      {
+        "id": "ln-k7a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Lipamboli\" mean?",
+        "questionFr": "Que veut dire « Lipamboli » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Let's clap",
+          "Happy festival",
+          "Well done, bravo",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Applaudissons",
+          "Bonne fête",
+          "Bravo",
+          "Bénédiction"
+        ],
+        "explain": "\"Lipamboli\" = Blessing.",
+        "explainFr": "« Lipamboli » = Bénédiction."
+      },
+      {
+        "id": "ln-k7a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"All of us\" in Lingala?",
+        "questionFr": "Comment dit-on « Nous tous » en lingala ?",
+        "correctAnswer": "Biso nyonso",
+        "options": [
+          "Nsoso",
+          "Biso nyonso",
+          "Masanga",
+          "Mbisi"
+        ],
+        "explain": "\"Biso nyonso\" = All of us.",
+        "explainFr": "« Biso nyonso » = Nous tous."
+      },
+      {
+        "id": "ln-k7a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Mosuni\" mean?",
+        "questionFr": "Que veut dire « Mosuni » ?",
+        "correctAnswer": "Meat",
+        "options": [
+          "Chicken",
+          "Meat",
+          "Fish",
+          "Drinks"
+        ],
+        "correctAnswerFr": "Viande",
+        "optionsFr": [
+          "Poulet",
+          "Viande",
+          "Poisson",
+          "Boissons"
+        ],
+        "explain": "\"Mosuni\" = Meat.",
+        "explainFr": "« Mosuni » = Viande."
+      },
+      {
+        "id": "ln-k7a5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Oyei malamu! Fanda elongo na biso.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Oyei malamu! Fanda elongo na biso. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Koko welcomes you to the festival: sit with us.",
+        "explainFr": "Koko t'accueille à la fête : assieds-toi avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Oyei malamu! Fanda elongo na biso.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k7a5-q13",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Biso nyonso tozali koya! Memela sani mwambe.\" Give the right number.",
+        "questionFr": "Esengo demande : « Biso nyonso tozali koya! Memela sani mwambe. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Everyone is coming: eight plates (\"mwambe\" = eight, and the sauce!).",
+        "explainFr": "Tout le monde vient : huit assiettes (« mwambe » = huit, et la sauce !).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Biso nyonso tozali koya! Memela sani mwambe.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ln-k7a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ekolo\" mean?",
+        "questionFr": "Que veut dire « Ekolo » ?",
+        "correctAnswer": "Nation, country",
+        "options": [
+          "Line, row (of a parade)",
+          "Nation, country",
+          "Flag",
+          "Party, festival"
+        ],
+        "correctAnswerFr": "Nation, pays",
+        "optionsFr": [
+          "Rang, file (du défilé)",
+          "Nation, pays",
+          "Drapeau",
+          "Fête"
+        ],
+        "explain": "\"Ekolo\" = Nation, country.",
+        "explainFr": "« Ekolo » = Nation, pays."
+      },
+      {
+        "id": "ln-k7a5-q15",
+        "type": "type-answer",
+        "question": "Say \"play the drum\".",
+        "questionFr": "Dis « joue du tambour ».",
+        "correctAnswer": "Beta mbonda"
+      },
+      {
+        "id": "ln-k7a5-q16",
+        "type": "type-answer",
+        "question": "Type \"To you too\" in Lingala",
+        "questionFr": "Écris « À toi aussi » en lingala",
+        "correctAnswer": "Na yo pe",
+        "explain": "\"Pe\" = too, also: \"Feti malamu na yo pe\" = happy festival to you too.",
+        "explainFr": "« Pe » = aussi : « Feti malamu na yo pe » = bonne fête à toi aussi."
+      },
+      {
+        "id": "ln-k7a5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Fiston says: \"Bravo! Yaka awa!\"",
+        "questionFr": "Fais ce que dit Fiston : « Bravo! Yaka awa! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Fiston drummed well: come and congratulate him.",
+        "explainFr": "Fiston a bien joué : viens le féliciter.",
+        "act": {
+          "scene": "obi",
+          "line": "Bravo! Yaka awa!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ln-k7a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Lipanda\" mean?",
+        "questionFr": "Que veut dire « Lipanda » ?",
+        "correctAnswer": "Independence",
+        "options": [
+          "Line, row (of a parade)",
+          "Independence",
+          "Nation, country",
+          "Chief, leader"
+        ],
+        "correctAnswerFr": "Indépendance",
+        "optionsFr": [
+          "Rang, file (du défilé)",
+          "Indépendance",
+          "Nation, pays",
+          "Chef"
+        ],
+        "explain": "\"Lipanda\" = independence: DR Congo became independent on 30 June 1960, and the day is a big festival.",
+        "explainFr": "« Lipanda » = l'indépendance : la RD Congo est indépendante depuis le 30 juin 1960, et ce jour est une grande fête."
+      },
+      {
+        "id": "ln-k7a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken in palm-nut sauce\" in Lingala?",
+        "questionFr": "Comment dit-on « Poulet à la moambe » en lingala ?",
+        "correctAnswer": "Nsoso na mwambe",
+        "options": [
+          "Mosuni",
+          "Nsoso na mwambe",
+          "Masanga",
+          "Mbisi"
+        ],
+        "explain": "\"Nsoso na mwambe\" = chicken moambe, the national feast dish.",
+        "explainFr": "« Nsoso na mwambe » = le poulet moambe, le plat national de fête."
+      },
+      {
+        "id": "ln-k7a5-q20",
+        "type": "type-answer",
+        "question": "Wish everyone a happy festival.",
+        "questionFr": "Souhaite une bonne fête à tous.",
+        "correctAnswer": "Feti malamu"
+      }
+    ]
+  },
+  {
+    "id": "ln-k7a-6",
+    "stageId": "lingala-stage-7",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Lipanda day",
+    "titleFr": "Le jour de Lipanda",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7a6-q1",
+        "type": "multiple-choice",
+        "question": "Lipanda morning. Esengo greets you. What does she say?",
+        "questionFr": "Le matin de Lipanda. Esengo te salue. Que dit-elle ?",
+        "correctAnswer": "Feti malamu!",
+        "options": [
+          "Feti malamu!",
+          "Lala malamu!",
+          "Nakokita awa!",
+          "Kitisa!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Feti malamu!",
+          "wave": true,
+          "reply": "Feti malamu na yo pe!"
+        }
+      },
+      {
+        "id": "ln-k7a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Bravo\" mean?",
+        "questionFr": "Que veut dire « Bravo » ?",
+        "correctAnswer": "Well done, bravo",
+        "options": [
+          "Joy",
+          "Blessing",
+          "Let's clap",
+          "Well done, bravo"
+        ],
+        "correctAnswerFr": "Bravo",
+        "optionsFr": [
+          "Joie",
+          "Bénédiction",
+          "Applaudissons",
+          "Bravo"
+        ],
+        "explain": "\"Bravo\" = Well done, bravo.",
+        "explainFr": "« Bravo » = Bravo."
+      },
+      {
+        "id": "ln-k7a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken in palm-nut sauce\" in Lingala?",
+        "questionFr": "Comment dit-on « Poulet à la moambe » en lingala ?",
+        "correctAnswer": "Nsoso na mwambe",
+        "options": [
+          "Mosuni",
+          "Nsoso na mwambe",
+          "Masanga",
+          "Mbisi"
+        ],
+        "explain": "\"Nsoso na mwambe\" = chicken moambe, the national feast dish.",
+        "explainFr": "« Nsoso na mwambe » = le poulet moambe, le plat national de fête."
+      },
+      {
+        "id": "ln-k7a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Pesa ngai liputa, lelo ezali feti!\"",
+        "questionFr": "Fais ce que demande Esengo : « Pesa ngai liputa, lelo ezali feti! »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "Liputa for the festival.",
+        "explainFr": "Le pagne pour la fête.",
+        "act": {
+          "scene": "cloth",
+          "line": "Pesa ngai liputa, lelo ezali feti!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k7a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chief, leader\" in Lingala?",
+        "questionFr": "Comment dit-on « Chef » en lingala ?",
+        "correctAnswer": "Mokonzi",
+        "options": [
+          "Feti",
+          "Mokonzi",
+          "Lipanda",
+          "Bendele"
+        ],
+        "explain": "\"Mokonzi\" = Chief, leader.",
+        "explainFr": "« Mokonzi » = Chef."
+      },
+      {
+        "id": "ln-k7a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mokonzi\" mean?",
+        "questionFr": "Que veut dire « Mokonzi » ?",
+        "correctAnswer": "Chief, leader",
+        "options": [
+          "Flag",
+          "Independence",
+          "Party, festival",
+          "Chief, leader"
+        ],
+        "correctAnswerFr": "Chef",
+        "optionsFr": [
+          "Drapeau",
+          "Indépendance",
+          "Fête",
+          "Chef"
+        ],
+        "explain": "\"Mokonzi\" = Chief, leader.",
+        "explainFr": "« Mokonzi » = Chef."
+      },
+      {
+        "id": "ln-k7a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Telema! Bendele ezali komata!\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Telema! Bendele ezali komata! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "Stand, the flag is going up.",
+        "explainFr": "Lève-toi, le drapeau monte.",
+        "act": {
+          "scene": "obi",
+          "line": "Telema! Bendele ezali komata!",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "ln-k7a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Flag\" in Lingala?",
+        "questionFr": "Comment dit-on « Drapeau » en lingala ?",
+        "correctAnswer": "Bendele",
+        "options": [
+          "Ekolo",
+          "Feti",
+          "Bendele",
+          "Lipanda"
+        ],
+        "explain": "\"Bendele\" = Flag.",
+        "explainFr": "« Bendele » = Drapeau."
+      },
+      {
+        "id": "ln-k7a6-q9",
+        "type": "multiple-choice",
+        "question": "Which Congolese guitar music is on the UNESCO heritage list?",
+        "questionFr": "Quelle musique congolaise de guitare est au patrimoine de l'UNESCO ?",
+        "correctAnswer": "Rumba",
+        "options": [
+          "Rumba",
+          "Likembe",
+          "Mbonda",
+          "Masapo"
+        ]
+      },
+      {
+        "id": "ln-k7a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Fiston says: \"Bina rumba!\"",
+        "questionFr": "Fais ce que dit Fiston : « Bina rumba! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance with Fiston.",
+        "explainFr": "Danse avec Fiston.",
+        "act": {
+          "scene": "obi",
+          "line": "Bina rumba!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ln-k7a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nation, country\" in Lingala?",
+        "questionFr": "Comment dit-on « Nation, pays » en lingala ?",
+        "correctAnswer": "Ekolo",
+        "options": [
+          "Feti",
+          "Bendele",
+          "Ekolo",
+          "Molongo"
+        ],
+        "explain": "\"Ekolo\" = Nation, country.",
+        "explainFr": "« Ekolo » = Nation, pays."
+      },
+      {
+        "id": "ln-k7a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Lingala?",
+        "questionFr": "Comment dit-on « Bénédiction » en lingala ?",
+        "correctAnswer": "Lipamboli",
+        "options": [
+          "Na yo pe",
+          "Feti malamu",
+          "Bravo",
+          "Lipamboli"
+        ],
+        "explain": "\"Lipamboli\" = Blessing.",
+        "explainFr": "« Lipamboli » = Bénédiction."
+      },
+      {
+        "id": "ln-k7a6-q13",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Memela sani motoba.\" Give the right number.",
+        "questionFr": "Esengo demande : « Memela sani motoba. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six plates for the feast.",
+        "explainFr": "Six assiettes pour le festin.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela sani motoba.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ln-k7a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thumb piano\" in Lingala?",
+        "questionFr": "Comment dit-on « Piano à pouces » en lingala ?",
+        "correctAnswer": "Likembe",
+        "options": [
+          "Gitare",
+          "Likembe",
+          "Rumba",
+          "Beta mbonda"
+        ],
+        "explain": "\"Likembe\" = a small box with metal keys played with the thumbs.",
+        "explainFr": "« Likembe » = une petite boîte à lames de métal jouée avec les pouces."
+      },
+      {
+        "id": "ln-k7a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Masanga\" mean?",
+        "questionFr": "Que veut dire « Masanga » ?",
+        "correctAnswer": "Drinks",
+        "options": [
+          "Drinks",
+          "Meat",
+          "Chicken",
+          "Chicken in palm-nut sauce"
+        ],
+        "correctAnswerFr": "Boissons",
+        "optionsFr": [
+          "Boissons",
+          "Viande",
+          "Poulet",
+          "Poulet à la moambe"
+        ],
+        "explain": "\"Masanga\" = Drinks.",
+        "explainFr": "« Masanga » = Boissons."
+      },
+      {
+        "id": "ln-k7a6-q16",
+        "type": "multiple-choice",
+        "question": "Fiston stops drumming. What do you shout?",
+        "questionFr": "Fiston arrête de jouer. Que cries-tu ?",
+        "correctAnswer": "Bravo!",
+        "options": [
+          "Bravo!",
+          "Natondi!",
+          "Zela ngai!",
+          "Nayebi te!"
+        ]
+      },
+      {
+        "id": "ln-k7a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Party, festival\" in Lingala?",
+        "questionFr": "Comment dit-on « Fête » en lingala ?",
+        "correctAnswer": "Feti",
+        "options": [
+          "Bendele",
+          "Feti",
+          "Ekolo",
+          "Mokonzi"
+        ],
+        "explain": "\"Feti\" = Party, festival.",
+        "explainFr": "« Feti » = Fête."
+      },
+      {
+        "id": "ln-k7a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Lingala?",
+        "questionFr": "Comment dit-on « Poulet » en lingala ?",
+        "correctAnswer": "Nsoso",
+        "options": [
+          "Nsoso",
+          "Nsoso na mwambe",
+          "Mosuni",
+          "Masanga"
+        ],
+        "explain": "\"Nsoso\" = Chicken.",
+        "explainFr": "« Nsoso » = Poulet."
+      },
+      {
+        "id": "ln-k7a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Lingala?",
+        "questionFr": "Comment dit-on « Joie » en lingala ?",
+        "correctAnswer": "Esengo",
+        "options": [
+          "Esengo",
+          "Bravo",
+          "Na yo pe",
+          "Lipamboli"
+        ],
+        "explain": "\"Esengo\" = Joy.",
+        "explainFr": "« Esengo » = Joie."
+      },
+      {
+        "id": "ln-k7a6-q20",
+        "type": "type-answer",
+        "question": "Type \"Chicken\" in Lingala",
+        "questionFr": "Écris « Poulet » en lingala",
+        "correctAnswer": "Nsoso",
+        "explain": "\"Nsoso\" = Chicken.",
+        "explainFr": "« Nsoso » = Poulet."
+      }
+    ]
+  },
+  {
+    "id": "ln-k7a-7",
+    "stageId": "lingala-stage-7",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The final test",
+    "titleFr": "L'épreuve finale",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7a7-q1",
+        "type": "multiple-choice",
+        "question": "The final test. Koko greets you: \"Feti malamu!\" The right answer?",
+        "questionFr": "L'épreuve finale. Koko te salue : « Feti malamu ! » La bonne réponse ?",
+        "correctAnswer": "Feti malamu na yo pe",
+        "options": [
+          "Feti malamu na yo pe",
+          "Mbotama malamu",
+          "Likambo te",
+          "Bravo"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Feti malamu, mwana na ngai!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ln-k7a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Tobeta maboko\" mean?",
+        "questionFr": "Que veut dire « Tobeta maboko » ?",
+        "correctAnswer": "Let's clap",
+        "options": [
+          "Let's clap",
+          "To you too",
+          "Happy festival",
+          "Joy"
+        ],
+        "correctAnswerFr": "Applaudissons",
+        "optionsFr": [
+          "Applaudissons",
+          "À toi aussi",
+          "Bonne fête",
+          "Joie"
+        ],
+        "explain": "\"Tobeta maboko\" = Let's clap.",
+        "explainFr": "« Tobeta maboko » = Applaudissons."
+      },
+      {
+        "id": "ln-k7a7-m2",
+        "type": "type-answer",
+        "question": "Type \"Independence\" in Lingala",
+        "questionFr": "Écris « Indépendance » en lingala",
+        "correctAnswer": "Lipanda",
+        "explain": "\"Lipanda\" = independence: DR Congo became independent on 30 June 1960, and the day is a big festival.",
+        "explainFr": "« Lipanda » = l'indépendance : la RD Congo est indépendante depuis le 30 juin 1960, et ce jour est une grande fête."
+      },
+      {
+        "id": "ln-k7a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nation, country\" in Lingala?",
+        "questionFr": "Comment dit-on « Nation, pays » en lingala ?",
+        "correctAnswer": "Ekolo",
+        "options": [
+          "Feti",
+          "Bendele",
+          "Ekolo",
+          "Molongo"
+        ],
+        "explain": "\"Ekolo\" = Nation, country.",
+        "explainFr": "« Ekolo » = Nation, pays."
+      },
+      {
+        "id": "ln-k7a7-m4",
+        "type": "type-answer",
+        "question": "Type \"Congolese rumba\" in Lingala",
+        "questionFr": "Écris « Rumba congolaise » en lingala",
+        "correctAnswer": "Rumba",
+        "explain": "\"Rumba\" = Congolese rumba, guitar music on the UNESCO heritage list since 2021.",
+        "explainFr": "« Rumba » = la rumba congolaise, musique de guitare au patrimoine de l'UNESCO depuis 2021."
+      },
+      {
+        "id": "ln-k7a7-m5",
+        "type": "multiple-choice",
+        "question": "Do what Fiston says: \"Bina rumba!\"",
+        "questionFr": "Fais ce que dit Fiston : « Bina rumba! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance with Fiston.",
+        "explainFr": "Danse avec Fiston.",
+        "act": {
+          "scene": "obi",
+          "line": "Bina rumba!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ln-k7a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Lingala?",
+        "questionFr": "Comment dit-on « Bénédiction » en lingala ?",
+        "correctAnswer": "Lipamboli",
+        "options": [
+          "Na yo pe",
+          "Feti malamu",
+          "Bravo",
+          "Lipamboli"
+        ],
+        "explain": "\"Lipamboli\" = Blessing.",
+        "explainFr": "« Lipamboli » = Bénédiction."
+      },
+      {
+        "id": "ln-k7a7-m7",
+        "type": "type-answer",
+        "question": "Type \"To you too\" in Lingala",
+        "questionFr": "Écris « À toi aussi » en lingala",
+        "correctAnswer": "Na yo pe",
+        "explain": "\"Pe\" = too, also: \"Feti malamu na yo pe\" = happy festival to you too.",
+        "explainFr": "« Pe » = aussi : « Feti malamu na yo pe » = bonne fête à toi aussi."
+      },
+      {
+        "id": "ln-k7a7-m8",
+        "type": "multiple-choice",
+        "question": "Fiston's drumming was great. What does everyone do?",
+        "questionFr": "Fiston a très bien joué. Que fait tout le monde ?",
+        "correctAnswer": "Tobeta maboko!",
+        "options": [
+          "Tobeta maboko!",
+          "Nakokita awa!",
+          "Zela ngai!",
+          "Natondi!"
+        ]
+      },
+      {
+        "id": "ln-k7a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken in palm-nut sauce\" in Lingala?",
+        "questionFr": "Comment dit-on « Poulet à la moambe » en lingala ?",
+        "correctAnswer": "Nsoso na mwambe",
+        "options": [
+          "Mosuni",
+          "Nsoso na mwambe",
+          "Masanga",
+          "Mbisi"
+        ],
+        "explain": "\"Nsoso na mwambe\" = chicken moambe, the national feast dish.",
+        "explainFr": "« Nsoso na mwambe » = le poulet moambe, le plat national de fête."
+      },
+      {
+        "id": "ln-k7a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thumb piano\" in Lingala?",
+        "questionFr": "Comment dit-on « Piano à pouces » en lingala ?",
+        "correctAnswer": "Likembe",
+        "options": [
+          "Gitare",
+          "Likembe",
+          "Rumba",
+          "Beta mbonda"
+        ],
+        "explain": "\"Likembe\" = a small box with metal keys played with the thumbs.",
+        "explainFr": "« Likembe » = une petite boîte à lames de métal jouée avec les pouces."
+      },
+      {
+        "id": "ln-k7a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Masanga\" mean?",
+        "questionFr": "Que veut dire « Masanga » ?",
+        "correctAnswer": "Drinks",
+        "options": [
+          "Drinks",
+          "Meat",
+          "Chicken",
+          "Chicken in palm-nut sauce"
+        ],
+        "correctAnswerFr": "Boissons",
+        "optionsFr": [
+          "Boissons",
+          "Viande",
+          "Poulet",
+          "Poulet à la moambe"
+        ],
+        "explain": "\"Masanga\" = Drinks.",
+        "explainFr": "« Masanga » = Boissons."
+      },
+      {
+        "id": "ln-k7a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Molongo\" mean?",
+        "questionFr": "Que veut dire « Molongo » ?",
+        "correctAnswer": "Line, row (of a parade)",
+        "options": [
+          "Party, festival",
+          "Line, row (of a parade)",
+          "Flag",
+          "Chief, leader"
+        ],
+        "correctAnswerFr": "Rang, file (du défilé)",
+        "optionsFr": [
+          "Fête",
+          "Rang, file (du défilé)",
+          "Drapeau",
+          "Chef"
+        ],
+        "explain": "\"Molongo\" = Line, row (of a parade).",
+        "explainFr": "« Molongo » = Rang, file (du défilé)."
+      },
+      {
+        "id": "ln-k7a7-m13",
+        "type": "multiple-choice",
+        "question": "A small box with metal keys you play with your thumbs is ...?",
+        "questionFr": "Une petite boîte à lames de métal jouée avec les pouces est ... ?",
+        "correctAnswer": "Likembe",
+        "options": [
+          "Likembe",
+          "Gitare",
+          "Mbonda",
+          "Bendele"
+        ]
+      },
+      {
+        "id": "ln-k7a7-m14",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Pesa ngai liputa, lelo ezali feti!\"",
+        "questionFr": "Fais ce que demande Esengo : « Pesa ngai liputa, lelo ezali feti! »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "Liputa for the festival.",
+        "explainFr": "Le pagne pour la fête.",
+        "act": {
+          "scene": "cloth",
+          "line": "Pesa ngai liputa, lelo ezali feti!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k7a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Party, festival\" in Lingala?",
+        "questionFr": "Comment dit-on « Fête » en lingala ?",
+        "correctAnswer": "Feti",
+        "options": [
+          "Bendele",
+          "Feti",
+          "Ekolo",
+          "Mokonzi"
+        ],
+        "explain": "\"Feti\" = Party, festival.",
+        "explainFr": "« Feti » = Fête."
+      },
+      {
+        "id": "ln-k7a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drinks\" in Lingala?",
+        "questionFr": "Comment dit-on « Boissons » en lingala ?",
+        "correctAnswer": "Masanga",
+        "options": [
+          "Biso nyonso",
+          "Masanga",
+          "Mbisi",
+          "Mosuni"
+        ],
+        "explain": "\"Masanga\" = Drinks.",
+        "explainFr": "« Masanga » = Boissons."
+      },
+      {
+        "id": "ln-k7a7-m17",
+        "type": "multiple-choice",
+        "question": "The festival dish: chicken cooked in palm-nut sauce. What is it?",
+        "questionFr": "Le plat de fête : du poulet cuit dans la sauce de noix de palme. Qu'est-ce ?",
+        "correctAnswer": "Nsoso na mwambe",
+        "options": [
+          "Nsoso na mwambe",
+          "Mampa na ti",
+          "Madesu",
+          "Kwanga"
+        ]
+      },
+      {
+        "id": "ln-k7a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sing\" in Lingala?",
+        "questionFr": "Comment dit-on « Chante » en lingala ?",
+        "correctAnswer": "Yemba",
+        "options": [
+          "Beta maboko",
+          "Rumba",
+          "Yemba",
+          "Likembe"
+        ],
+        "explain": "\"Yemba\" = Sing.",
+        "explainFr": "« Yemba » = Chante."
+      },
+      {
+        "id": "ln-k7a7-q20",
+        "type": "multiple-choice",
+        "question": "Koko stands: \"Sikoyo ozali nkolo ya Lingala!\" What are you now?",
+        "questionFr": "Koko se lève : « Sikoyo ozali nkolo ya Lingala ! » Que es-tu maintenant ?",
+        "correctAnswer": "A master of Lingala",
+        "options": [
+          "A master of Lingala",
+          "A visitor",
+          "A trader",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un maître du lingala",
+        "optionsFr": [
+          "Un maître du lingala",
+          "Un visiteur",
+          "Un commerçant",
+          "Un tambourineur"
+        ],
+        "explain": "\"Nkolo ya Lingala\" = master of Lingala: the highest title!",
+        "explainFr": "« Nkolo ya Lingala » = maître du lingala : le plus haut titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Sikoyo ozali nkolo ya Lingala!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k7b-1",
+    "stageId": "lingala-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Elikya, Bolingo: names with meanings",
+    "titleFr": "Elikya, Bolingo : des prénoms qui ont un sens",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7b1-q1",
+        "type": "multiple-choice",
+        "question": "Many Congolese names are words with a meaning. What does the name Elikya mean?",
+        "questionFr": "Beaucoup de prénoms congolais sont des mots. Que veut dire le prénom Elikya ?",
+        "correctAnswer": "Hope",
+        "options": [
+          "Hope",
+          "Joy",
+          "Love",
+          "Glory"
+        ],
+        "correctAnswerFr": "Espoir",
+        "optionsFr": [
+          "Espoir",
+          "Joie",
+          "Amour",
+          "Gloire"
+        ]
+      },
+      {
+        "id": "ln-k7b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Elikya\" mean?",
+        "questionFr": "Que veut dire « Elikya » ?",
+        "correctAnswer": "Hope (a name)",
+        "options": [
+          "Gift (a name)",
+          "Name",
+          "Joy (a name)",
+          "Hope (a name)"
+        ],
+        "correctAnswerFr": "Espoir (un prénom)",
+        "optionsFr": [
+          "Cadeau (un prénom)",
+          "Nom",
+          "Joie (un prénom)",
+          "Espoir (un prénom)"
+        ],
+        "explain": "\"Elikya\" = Hope (a name).",
+        "explainFr": "« Elikya » = Espoir (un prénom)."
+      },
+      {
+        "id": "ln-k7b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bolingo\" mean?",
+        "questionFr": "Que veut dire « Bolingo » ?",
+        "correctAnswer": "Love (a name)",
+        "options": [
+          "Love (a name)",
+          "Glory (a name)",
+          "Joy (a name)",
+          "Name"
+        ],
+        "correctAnswerFr": "Amour (un prénom)",
+        "optionsFr": [
+          "Amour (un prénom)",
+          "Gloire (un prénom)",
+          "Joie (un prénom)",
+          "Nom"
+        ],
+        "explain": "\"Bolingo\" = Love (a name).",
+        "explainFr": "« Bolingo » = Amour (un prénom)."
+      },
+      {
+        "id": "ln-k7b1-q4",
+        "type": "multiple-choice",
+        "question": "Our Esengo has a name that means ...?",
+        "questionFr": "Le prénom de notre Esengo veut dire ... ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Joy",
+          "Hope",
+          "Gift",
+          "Night"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Joie",
+          "Espoir",
+          "Cadeau",
+          "Nuit"
+        ]
+      },
+      {
+        "id": "ln-k7b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Nkembo\" mean?",
+        "questionFr": "Que veut dire « Nkembo » ?",
+        "correctAnswer": "Glory (a name)",
+        "options": [
+          "Glory (a name)",
+          "Name",
+          "Joy (a name)",
+          "Love (a name)"
+        ],
+        "correctAnswerFr": "Gloire (un prénom)",
+        "optionsFr": [
+          "Gloire (un prénom)",
+          "Nom",
+          "Joie (un prénom)",
+          "Amour (un prénom)"
+        ],
+        "explain": "\"Nkembo\" = Glory (a name).",
+        "explainFr": "« Nkembo » = Gloire (un prénom)."
+      },
+      {
+        "id": "ln-k7b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Esengo\" mean?",
+        "questionFr": "Que veut dire « Esengo » ?",
+        "correctAnswer": "Joy (a name)",
+        "options": [
+          "Name",
+          "Love (a name)",
+          "Hope (a name)",
+          "Joy (a name)"
+        ],
+        "correctAnswerFr": "Joie (un prénom)",
+        "optionsFr": [
+          "Nom",
+          "Amour (un prénom)",
+          "Espoir (un prénom)",
+          "Joie (un prénom)"
+        ],
+        "explain": "\"Esengo\" = Joy (a name).",
+        "explainFr": "« Esengo » = Joie (un prénom)."
+      },
+      {
+        "id": "ln-k7b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Likabo\" mean?",
+        "questionFr": "Que veut dire « Likabo » ?",
+        "correctAnswer": "Gift (a name)",
+        "options": [
+          "Name",
+          "Love (a name)",
+          "Hope (a name)",
+          "Gift (a name)"
+        ],
+        "correctAnswerFr": "Cadeau (un prénom)",
+        "optionsFr": [
+          "Nom",
+          "Amour (un prénom)",
+          "Espoir (un prénom)",
+          "Cadeau (un prénom)"
+        ],
+        "explain": "\"Likabo\" = Gift (a name).",
+        "explainFr": "« Likabo » = Cadeau (un prénom)."
+      },
+      {
+        "id": "ln-k7b1-q8",
+        "type": "multiple-choice",
+        "question": "A baby came after a long wait. Which name fits best?",
+        "questionFr": "Un bébé est arrivé après une longue attente. Quel prénom convient le mieux ?",
+        "correctAnswer": "Elikya",
+        "options": [
+          "Elikya",
+          "Bolingo",
+          "Nkembo",
+          "Mbisi"
+        ],
+        "explain": "\"Elikya\" = hope: the parents never stopped hoping.",
+        "explainFr": "« Elikya » = espoir : les parents n'ont jamais cessé d'espérer."
+      },
+      {
+        "id": "ln-k7b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kombo\" mean?",
+        "questionFr": "Que veut dire « Kombo » ?",
+        "correctAnswer": "Name",
+        "options": [
+          "Love (a name)",
+          "Joy (a name)",
+          "Name",
+          "Glory (a name)"
+        ],
+        "correctAnswerFr": "Nom",
+        "optionsFr": [
+          "Amour (un prénom)",
+          "Joie (un prénom)",
+          "Nom",
+          "Gloire (un prénom)"
+        ],
+        "explain": "\"Kombo\" = Name.",
+        "explainFr": "« Kombo » = Nom."
+      },
+      {
+        "id": "ln-k7b1-q10",
+        "type": "type-answer",
+        "question": "Type \"Hope (a name)\" in Lingala",
+        "questionFr": "Écris « Espoir (un prénom) » en lingala",
+        "correctAnswer": "Elikya",
+        "explain": "\"Elikya\" = Hope (a name).",
+        "explainFr": "« Elikya » = Espoir (un prénom)."
+      },
+      {
+        "id": "ln-k7b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift (a name)\" in Lingala?",
+        "questionFr": "Comment dit-on « Cadeau (un prénom) » en lingala ?",
+        "correctAnswer": "Likabo",
+        "options": [
+          "Bolingo",
+          "Likabo",
+          "Esengo",
+          "Nkembo"
+        ],
+        "explain": "\"Likabo\" = Gift (a name).",
+        "explainFr": "« Likabo » = Cadeau (un prénom)."
+      },
+      {
+        "id": "ln-k7b1-q12",
+        "type": "multiple-choice",
+        "question": "The name Bolingo means ...?",
+        "questionFr": "Le prénom Bolingo veut dire ... ?",
+        "correctAnswer": "Love",
+        "options": [
+          "Love",
+          "Glory",
+          "Hope",
+          "Strength"
+        ],
+        "correctAnswerFr": "Amour",
+        "optionsFr": [
+          "Amour",
+          "Gloire",
+          "Espoir",
+          "Force"
+        ]
+      },
+      {
+        "id": "ln-k7b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy (a name)\" in Lingala?",
+        "questionFr": "Comment dit-on « Joie (un prénom) » en lingala ?",
+        "correctAnswer": "Esengo",
+        "options": [
+          "Nkembo",
+          "Esengo",
+          "Elikya",
+          "Bolingo"
+        ],
+        "explain": "\"Esengo\" = Joy (a name).",
+        "explainFr": "« Esengo » = Joie (un prénom)."
+      },
+      {
+        "id": "ln-k7b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name\" in Lingala?",
+        "questionFr": "Comment dit-on « Nom » en lingala ?",
+        "correctAnswer": "Kombo",
+        "options": [
+          "Elikya",
+          "Likabo",
+          "Bolingo",
+          "Kombo"
+        ],
+        "explain": "\"Kombo\" = Name.",
+        "explainFr": "« Kombo » = Nom."
+      },
+      {
+        "id": "ln-k7b1-q15",
+        "type": "type-answer",
+        "question": "Type \"Love (a name)\" in Lingala",
+        "questionFr": "Écris « Amour (un prénom) » en lingala",
+        "correctAnswer": "Bolingo",
+        "explain": "\"Bolingo\" = Love (a name).",
+        "explainFr": "« Bolingo » = Amour (un prénom)."
+      },
+      {
+        "id": "ln-k7b1-q16",
+        "type": "multiple-choice",
+        "question": "A child is a gift from God. Which name fits?",
+        "questionFr": "Un enfant est un cadeau de Dieu. Quel prénom convient ?",
+        "correctAnswer": "Likabo",
+        "options": [
+          "Likabo",
+          "Kombo",
+          "Moto",
+          "Ntaba"
+        ]
+      },
+      {
+        "id": "ln-k7b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hope (a name)\" in Lingala?",
+        "questionFr": "Comment dit-on « Espoir (un prénom) » en lingala ?",
+        "correctAnswer": "Elikya",
+        "options": [
+          "Bolingo",
+          "Esengo",
+          "Elikya",
+          "Kombo"
+        ],
+        "explain": "\"Elikya\" = Hope (a name).",
+        "explainFr": "« Elikya » = Espoir (un prénom)."
+      },
+      {
+        "id": "ln-k7b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Glory (a name)\" in Lingala?",
+        "questionFr": "Comment dit-on « Gloire (un prénom) » en lingala ?",
+        "correctAnswer": "Nkembo",
+        "options": [
+          "Esengo",
+          "Likabo",
+          "Nkembo",
+          "Elikya"
+        ],
+        "explain": "\"Nkembo\" = Glory (a name).",
+        "explainFr": "« Nkembo » = Gloire (un prénom)."
+      },
+      {
+        "id": "ln-k7b1-q19",
+        "type": "type-answer",
+        "question": "Type the name that means \"glory\".",
+        "questionFr": "Écris le prénom qui veut dire « gloire ».",
+        "correctAnswer": "Nkembo"
+      },
+      {
+        "id": "ln-k7b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love (a name)\" in Lingala?",
+        "questionFr": "Comment dit-on « Amour (un prénom) » en lingala ?",
+        "correctAnswer": "Bolingo",
+        "options": [
+          "Bolingo",
+          "Nkembo",
+          "Kombo",
+          "Likabo"
+        ],
+        "explain": "\"Bolingo\" = Love (a name).",
+        "explainFr": "« Bolingo » = Amour (un prénom)."
+      }
+    ]
+  },
+  {
+    "id": "ln-k7b-2",
+    "stageId": "lingala-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Mapasa: twins and siblings",
+    "titleFr": "Mapasa : jumeaux et frères et sœurs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7b2-q1",
+        "type": "multiple-choice",
+        "question": "Twins are born. What are twins called?",
+        "questionFr": "Des jumeaux naissent. Comment dit-on jumeaux ?",
+        "correctAnswer": "Mapasa",
+        "options": [
+          "Mapasa",
+          "Bandeko",
+          "Bankoko",
+          "Bapaya"
+        ]
+      },
+      {
+        "id": "ln-k7b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mapasa\" mean?",
+        "questionFr": "Que veut dire « Mapasa » ?",
+        "correctAnswer": "Twins",
+        "options": [
+          "Younger sibling",
+          "What is your name?",
+          "First-born twin",
+          "Twins"
+        ],
+        "correctAnswerFr": "Jumeaux",
+        "optionsFr": [
+          "Cadet(te)",
+          "Comment tu t'appelles ?",
+          "Premier jumeau",
+          "Jumeaux"
+        ],
+        "explain": "\"Mapasa\" = twins: in Kinshasa they are often named Nsimba and Nzuzi.",
+        "explainFr": "« Mapasa » = jumeaux : à Kinshasa on les appelle souvent Nsimba et Nzuzi."
+      },
+      {
+        "id": "ln-k7b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nsimba\" mean?",
+        "questionFr": "Que veut dire « Nsimba » ?",
+        "correctAnswer": "First-born twin",
+        "options": [
+          "Younger sibling",
+          "Twins",
+          "Second-born twin",
+          "First-born twin"
+        ],
+        "correctAnswerFr": "Premier jumeau",
+        "optionsFr": [
+          "Cadet(te)",
+          "Jumeaux",
+          "Second jumeau",
+          "Premier jumeau"
+        ],
+        "explain": "\"Nsimba\" = First-born twin.",
+        "explainFr": "« Nsimba » = Premier jumeau."
+      },
+      {
+        "id": "ln-k7b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nzuzi\" mean?",
+        "questionFr": "Que veut dire « Nzuzi » ?",
+        "correctAnswer": "Second-born twin",
+        "options": [
+          "Twins",
+          "Second-born twin",
+          "First-born twin",
+          "Younger sibling"
+        ],
+        "correctAnswerFr": "Second jumeau",
+        "optionsFr": [
+          "Jumeaux",
+          "Second jumeau",
+          "Premier jumeau",
+          "Cadet(te)"
+        ],
+        "explain": "\"Nzuzi\" = Second-born twin.",
+        "explainFr": "« Nzuzi » = Second jumeau."
+      },
+      {
+        "id": "ln-k7b2-q5",
+        "type": "multiple-choice",
+        "question": "The first twin out is Nsimba. The second?",
+        "questionFr": "Le premier jumeau né est Nsimba. Le second ?",
+        "correctAnswer": "Nzuzi",
+        "options": [
+          "Nzuzi",
+          "Nsimba",
+          "Yaya",
+          "Leki"
+        ]
+      },
+      {
+        "id": "ln-k7b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yaya\" mean?",
+        "questionFr": "Que veut dire « Yaya » ?",
+        "correctAnswer": "Older sibling",
+        "options": [
+          "Second-born twin",
+          "What is your name?",
+          "Older sibling",
+          "Twins"
+        ],
+        "correctAnswerFr": "Aîné(e)",
+        "optionsFr": [
+          "Second jumeau",
+          "Comment tu t'appelles ?",
+          "Aîné(e)",
+          "Jumeaux"
+        ],
+        "explain": "\"Yaya\" = Older sibling.",
+        "explainFr": "« Yaya » = Aîné(e)."
+      },
+      {
+        "id": "ln-k7b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Leki\" mean?",
+        "questionFr": "Que veut dire « Leki » ?",
+        "correctAnswer": "Younger sibling",
+        "options": [
+          "Twins",
+          "Younger sibling",
+          "First-born twin",
+          "Older sibling"
+        ],
+        "correctAnswerFr": "Cadet(te)",
+        "optionsFr": [
+          "Jumeaux",
+          "Cadet(te)",
+          "Premier jumeau",
+          "Aîné(e)"
+        ],
+        "explain": "\"Leki\" = Younger sibling.",
+        "explainFr": "« Leki » = Cadet(te)."
+      },
+      {
+        "id": "ln-k7b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kombo na yo nani?\" mean?",
+        "questionFr": "Que veut dire « Kombo na yo nani? » ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "Younger sibling",
+          "Twins",
+          "What is your name?",
+          "Second-born twin"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Cadet(te)",
+          "Jumeaux",
+          "Comment tu t'appelles ?",
+          "Second jumeau"
+        ],
+        "explain": "\"Kombo na yo nani?\" = What is your name?",
+        "explainFr": "« Kombo na yo nani? » = Comment tu t'appelles ?"
+      },
+      {
+        "id": "ln-k7b2-q9",
+        "type": "multiple-choice",
+        "question": "Esengo is 14, Kiese 12. Kiese is her ...?",
+        "questionFr": "Esengo a 14 ans, Kiese 12. Kiese est son ... ?",
+        "correctAnswer": "Leki",
+        "options": [
+          "Leki",
+          "Yaya",
+          "Koko",
+          "Tata"
+        ]
+      },
+      {
+        "id": "ln-k7b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twins\" in Lingala?",
+        "questionFr": "Comment dit-on « Jumeaux » en lingala ?",
+        "correctAnswer": "Mapasa",
+        "options": [
+          "Mapasa",
+          "Leki",
+          "Yaya",
+          "Kombo na yo nani?"
+        ],
+        "explain": "\"Mapasa\" = twins: in Kinshasa they are often named Nsimba and Nzuzi.",
+        "explainFr": "« Mapasa » = jumeaux : à Kinshasa on les appelle souvent Nsimba et Nzuzi."
+      },
+      {
+        "id": "ln-k7b2-q11",
+        "type": "type-answer",
+        "question": "Type \"First-born twin\" in Lingala",
+        "questionFr": "Écris « Premier jumeau » en lingala",
+        "correctAnswer": "Nsimba",
+        "explain": "\"Nsimba\" = First-born twin.",
+        "explainFr": "« Nsimba » = Premier jumeau."
+      },
+      {
+        "id": "ln-k7b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Twins\" in Lingala",
+        "questionFr": "Écris « Jumeaux » en lingala",
+        "correctAnswer": "Mapasa",
+        "explain": "\"Mapasa\" = twins: in Kinshasa they are often named Nsimba and Nzuzi.",
+        "explainFr": "« Mapasa » = jumeaux : à Kinshasa on les appelle souvent Nsimba et Nzuzi."
+      },
+      {
+        "id": "ln-k7b2-q13",
+        "type": "multiple-choice",
+        "question": "Esengo: \"Kombo na yo nani?\" What does she ask?",
+        "questionFr": "Esengo : « Kombo na yo nani ? » Que demande-t-elle ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "What is your name?",
+          "How old are you?",
+          "Where do you live?",
+          "When were you born?"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Comment tu t'appelles ?",
+          "Quel âge as-tu ?",
+          "Où habites-tu ?",
+          "Quand es-tu né ?"
+        ]
+      },
+      {
+        "id": "ln-k7b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"First-born twin\" in Lingala?",
+        "questionFr": "Comment dit-on « Premier jumeau » en lingala ?",
+        "correctAnswer": "Nsimba",
+        "options": [
+          "Kombo na yo nani?",
+          "Nsimba",
+          "Nzuzi",
+          "Yaya"
+        ],
+        "explain": "\"Nsimba\" = First-born twin.",
+        "explainFr": "« Nsimba » = Premier jumeau."
+      },
+      {
+        "id": "ln-k7b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older sibling\" in Lingala?",
+        "questionFr": "Comment dit-on « Aîné(e) » en lingala ?",
+        "correctAnswer": "Yaya",
+        "options": [
+          "Leki",
+          "Kombo na yo nani?",
+          "Mapasa",
+          "Yaya"
+        ],
+        "explain": "\"Yaya\" = Older sibling.",
+        "explainFr": "« Yaya » = Aîné(e)."
+      },
+      {
+        "id": "ln-k7b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger sibling\" in Lingala?",
+        "questionFr": "Comment dit-on « Cadet(te) » en lingala ?",
+        "correctAnswer": "Leki",
+        "options": [
+          "Yaya",
+          "Nsimba",
+          "Kombo na yo nani?",
+          "Leki"
+        ],
+        "explain": "\"Leki\" = Younger sibling.",
+        "explainFr": "« Leki » = Cadet(te)."
+      },
+      {
+        "id": "ln-k7b2-q17",
+        "type": "multiple-choice",
+        "question": "Nsimba and Nzuzi are twins. Who came out first?",
+        "questionFr": "Nsimba et Nzuzi sont jumeaux. Qui est né en premier ?",
+        "correctAnswer": "Nsimba",
+        "options": [
+          "Nsimba",
+          "Nzuzi",
+          "Both",
+          "Neither"
+        ],
+        "correctAnswerFr": "Nsimba",
+        "optionsFr": [
+          "Nsimba",
+          "Nzuzi",
+          "Les deux",
+          "Aucun"
+        ]
+      },
+      {
+        "id": "ln-k7b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Second-born twin\" in Lingala?",
+        "questionFr": "Comment dit-on « Second jumeau » en lingala ?",
+        "correctAnswer": "Nzuzi",
+        "options": [
+          "Nzuzi",
+          "Kombo na yo nani?",
+          "Mapasa",
+          "Yaya"
+        ],
+        "explain": "\"Nzuzi\" = Second-born twin.",
+        "explainFr": "« Nzuzi » = Second jumeau."
+      },
+      {
+        "id": "ln-k7b2-q19",
+        "type": "type-answer",
+        "question": "Type \"Second-born twin\" in Lingala",
+        "questionFr": "Écris « Second jumeau » en lingala",
+        "correctAnswer": "Nzuzi",
+        "explain": "\"Nzuzi\" = Second-born twin.",
+        "explainFr": "« Nzuzi » = Second jumeau."
+      },
+      {
+        "id": "ln-k7b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is your name?\" in Lingala?",
+        "questionFr": "Comment dit-on « Comment tu t'appelles ? » en lingala ?",
+        "correctAnswer": "Kombo na yo nani?",
+        "options": [
+          "Nsimba",
+          "Kombo na yo nani?",
+          "Yaya",
+          "Mapasa"
+        ],
+        "explain": "\"Kombo na yo nani?\" = What is your name?",
+        "explainFr": "« Kombo na yo nani? » = Comment tu t'appelles ?"
+      }
+    ]
+  },
+  {
+    "id": "ln-k7b-3",
+    "stageId": "lingala-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Batisimo: the naming day",
+    "titleFr": "Batisimo : le jour du nom",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7b3-q1",
+        "type": "multiple-choice",
+        "question": "The family gathers in church to give the baby its name. What is this day?",
+        "questionFr": "La famille se réunit à l'église pour donner son nom au bébé. Quel est ce jour ?",
+        "correctAnswer": "Batisimo",
+        "options": [
+          "Batisimo",
+          "Lipanda",
+          "Mbotama",
+          "Zando"
+        ]
+      },
+      {
+        "id": "ln-k7b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Batisimo\" mean?",
+        "questionFr": "Que veut dire « Batisimo » ?",
+        "correctAnswer": "Baptism, naming day",
+        "options": [
+          "Baby",
+          "Blessing",
+          "Gifts",
+          "Baptism, naming day"
+        ],
+        "correctAnswerFr": "Baptême",
+        "optionsFr": [
+          "Bébé",
+          "Bénédiction",
+          "Cadeaux",
+          "Baptême"
+        ],
+        "explain": "\"Batisimo\" = baptism: for many families the day the baby's name is given in church.",
+        "explainFr": "« Batisimo » = le baptême : pour beaucoup de familles le jour où le bébé reçoit son nom à l'église."
+      },
+      {
+        "id": "ln-k7b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bebe\" mean?",
+        "questionFr": "Que veut dire « Bebe » ?",
+        "correctAnswer": "Baby",
+        "options": [
+          "Baby",
+          "Baptism, naming day",
+          "Gifts",
+          "Family"
+        ],
+        "correctAnswerFr": "Bébé",
+        "optionsFr": [
+          "Bébé",
+          "Baptême",
+          "Cadeaux",
+          "Famille"
+        ],
+        "explain": "\"Bebe\" = Baby.",
+        "explainFr": "« Bebe » = Bébé."
+      },
+      {
+        "id": "ln-k7b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kopesa kombo\" mean?",
+        "questionFr": "Que veut dire « Kopesa kombo » ?",
+        "correctAnswer": "To give a name",
+        "options": [
+          "Gifts",
+          "To give a name",
+          "Baby",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Donner un nom",
+        "optionsFr": [
+          "Cadeaux",
+          "Donner un nom",
+          "Bébé",
+          "Bénédiction"
+        ],
+        "explain": "\"Kopesa kombo\" = To give a name.",
+        "explainFr": "« Kopesa kombo » = Donner un nom."
+      },
+      {
+        "id": "ln-k7b3-q5",
+        "type": "multiple-choice",
+        "question": "Koko holds the baby: \"Nzambe apambola bebe oyo.\" What does he give?",
+        "questionFr": "Koko tient le bébé : « Nzambe apambola bebe oyo. » Que donne-t-il ?",
+        "correctAnswer": "A blessing",
+        "options": [
+          "A blessing",
+          "A name tag",
+          "Money",
+          "A drum"
+        ],
+        "correctAnswerFr": "Une bénédiction",
+        "optionsFr": [
+          "Une bénédiction",
+          "Une étiquette",
+          "De l'argent",
+          "Un tambour"
+        ]
+      },
+      {
+        "id": "ln-k7b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Makabo\" mean?",
+        "questionFr": "Que veut dire « Makabo » ?",
+        "correctAnswer": "Gifts",
+        "options": [
+          "Baptism, naming day",
+          "To give a name",
+          "Gifts",
+          "Baby"
+        ],
+        "correctAnswerFr": "Cadeaux",
+        "optionsFr": [
+          "Baptême",
+          "Donner un nom",
+          "Cadeaux",
+          "Bébé"
+        ],
+        "explain": "\"Makabo\" = Gifts.",
+        "explainFr": "« Makabo » = Cadeaux."
+      },
+      {
+        "id": "ln-k7b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Libota\" mean?",
+        "questionFr": "Que veut dire « Libota » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Blessing",
+          "Baptism, naming day",
+          "Family",
+          "Gifts"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Bénédiction",
+          "Baptême",
+          "Famille",
+          "Cadeaux"
+        ],
+        "explain": "\"Libota\" = Family.",
+        "explainFr": "« Libota » = Famille."
+      },
+      {
+        "id": "ln-k7b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Lipamboli\" mean?",
+        "questionFr": "Que veut dire « Lipamboli » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "To give a name",
+          "Gifts",
+          "Baptism, naming day",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Donner un nom",
+          "Cadeaux",
+          "Baptême",
+          "Bénédiction"
+        ],
+        "explain": "\"Lipamboli\" = Blessing.",
+        "explainFr": "« Lipamboli » = Bénédiction."
+      },
+      {
+        "id": "ln-k7b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Memela makabo mpo na mama ya bebe.\"",
+        "questionFr": "Fais ce que dit Esengo : « Memela makabo mpo na mama ya bebe. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry the basket of gifts for the baby's mother.",
+        "explainFr": "Porte le panier de cadeaux pour la mère du bébé.",
+        "act": {
+          "scene": "obi",
+          "line": "Memela makabo mpo na mama ya bebe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k7b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baptism, naming day\" in Lingala?",
+        "questionFr": "Comment dit-on « Baptême » en lingala ?",
+        "correctAnswer": "Batisimo",
+        "options": [
+          "Libota",
+          "Lipamboli",
+          "Makabo",
+          "Batisimo"
+        ],
+        "explain": "\"Batisimo\" = baptism: for many families the day the baby's name is given in church.",
+        "explainFr": "« Batisimo » = le baptême : pour beaucoup de familles le jour où le bébé reçoit son nom à l'église."
+      },
+      {
+        "id": "ln-k7b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gifts\" in Lingala?",
+        "questionFr": "Comment dit-on « Cadeaux » en lingala ?",
+        "correctAnswer": "Makabo",
+        "options": [
+          "Bebe",
+          "Kopesa kombo",
+          "Makabo",
+          "Libota"
+        ],
+        "explain": "\"Makabo\" = Gifts.",
+        "explainFr": "« Makabo » = Cadeaux."
+      },
+      {
+        "id": "ln-k7b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family\" in Lingala?",
+        "questionFr": "Comment dit-on « Famille » en lingala ?",
+        "correctAnswer": "Libota",
+        "options": [
+          "Makabo",
+          "Batisimo",
+          "Lipamboli",
+          "Libota"
+        ],
+        "explain": "\"Libota\" = Family.",
+        "explainFr": "« Libota » = Famille."
+      },
+      {
+        "id": "ln-k7b3-q13",
+        "type": "multiple-choice",
+        "question": "What is \"libota\"?",
+        "questionFr": "Qu'est-ce que « libota » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Family",
+          "Water",
+          "Name",
+          "Baby"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Famille",
+          "Eau",
+          "Nom",
+          "Bébé"
+        ]
+      },
+      {
+        "id": "ln-k7b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baby\" in Lingala?",
+        "questionFr": "Comment dit-on « Bébé » en lingala ?",
+        "correctAnswer": "Bebe",
+        "options": [
+          "Kopesa kombo",
+          "Lipamboli",
+          "Bebe",
+          "Makabo"
+        ],
+        "explain": "\"Bebe\" = Baby.",
+        "explainFr": "« Bebe » = Bébé."
+      },
+      {
+        "id": "ln-k7b3-q15",
+        "type": "type-answer",
+        "question": "Type \"Baptism, naming day\" in Lingala",
+        "questionFr": "Écris « Baptême » en lingala",
+        "correctAnswer": "Batisimo",
+        "explain": "\"Batisimo\" = baptism: for many families the day the baby's name is given in church.",
+        "explainFr": "« Batisimo » = le baptême : pour beaucoup de familles le jour où le bébé reçoit son nom à l'église."
+      },
+      {
+        "id": "ln-k7b3-q16",
+        "type": "type-answer",
+        "question": "Type \"To give a name\" in Lingala",
+        "questionFr": "Écris « Donner un nom » en lingala",
+        "correctAnswer": "Kopesa kombo",
+        "explain": "\"Kopesa kombo\" = To give a name.",
+        "explainFr": "« Kopesa kombo » = Donner un nom."
+      },
+      {
+        "id": "ln-k7b3-q17",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Kota, fanda.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Kota, fanda. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Come in and sit.",
+        "explainFr": "Entre et assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Kota, fanda.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k7b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Lingala?",
+        "questionFr": "Comment dit-on « Bénédiction » en lingala ?",
+        "correctAnswer": "Lipamboli",
+        "options": [
+          "Libota",
+          "Bebe",
+          "Batisimo",
+          "Lipamboli"
+        ],
+        "explain": "\"Lipamboli\" = Blessing.",
+        "explainFr": "« Lipamboli » = Bénédiction."
+      },
+      {
+        "id": "ln-k7b3-q19",
+        "type": "type-answer",
+        "question": "Type \"Baby\" in Lingala",
+        "questionFr": "Écris « Bébé » en lingala",
+        "correctAnswer": "Bebe",
+        "explain": "\"Bebe\" = Baby.",
+        "explainFr": "« Bebe » = Bébé."
+      },
+      {
+        "id": "ln-k7b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"To give a name\" in Lingala?",
+        "questionFr": "Comment dit-on « Donner un nom » en lingala ?",
+        "correctAnswer": "Kopesa kombo",
+        "options": [
+          "Batisimo",
+          "Lipamboli",
+          "Libota",
+          "Kopesa kombo"
+        ],
+        "explain": "\"Kopesa kombo\" = To give a name.",
+        "explainFr": "« Kopesa kombo » = Donner un nom."
+      }
+    ]
+  },
+  {
+    "id": "ln-k7b-4",
+    "stageId": "lingala-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kombo na ngai: telling your name",
+    "titleFr": "Kombo na ngai : dire son nom",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7b4-q1",
+        "type": "multiple-choice",
+        "question": "Fiston introduces himself. What does he say first?",
+        "questionFr": "Fiston se présente. Que dit-il d'abord ?",
+        "correctAnswer": "Kombo na ngai Fiston",
+        "options": [
+          "Kombo na ngai Fiston",
+          "Kombo na yo Fiston",
+          "Fiston nani",
+          "Mbote Fiston"
+        ]
+      },
+      {
+        "id": "ln-k7b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kombo na ngai\" mean?",
+        "questionFr": "Que veut dire « Kombo na ngai » ?",
+        "correctAnswer": "My name is",
+        "options": [
+          "My name is",
+          "I was born",
+          "Mother",
+          "Father"
+        ],
+        "correctAnswerFr": "Je m'appelle",
+        "optionsFr": [
+          "Je m'appelle",
+          "Je suis né",
+          "Mère",
+          "Père"
+        ],
+        "explain": "\"Kombo na ngai\" = My name is.",
+        "explainFr": "« Kombo na ngai » = Je m'appelle."
+      },
+      {
+        "id": "ln-k7b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nabotamaki\" mean?",
+        "questionFr": "Que veut dire « Nabotamaki » ?",
+        "correctAnswer": "I was born",
+        "options": [
+          "My name is",
+          "Mother",
+          "I was born",
+          "I was born on Friday"
+        ],
+        "correctAnswerFr": "Je suis né",
+        "optionsFr": [
+          "Je m'appelle",
+          "Mère",
+          "Je suis né",
+          "Je suis né un vendredi"
+        ],
+        "explain": "\"Nabotamaki\" = I was born.",
+        "explainFr": "« Nabotamaki » = Je suis né."
+      },
+      {
+        "id": "ln-k7b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nabotamaki na mokolo ya mitano\" mean?",
+        "questionFr": "Que veut dire « Nabotamaki na mokolo ya mitano » ?",
+        "correctAnswer": "I was born on Friday",
+        "options": [
+          "My name is",
+          "Father",
+          "I was born on Friday",
+          "Mother"
+        ],
+        "correctAnswerFr": "Je suis né un vendredi",
+        "optionsFr": [
+          "Je m'appelle",
+          "Père",
+          "Je suis né un vendredi",
+          "Mère"
+        ],
+        "explain": "\"Nabotamaki na mokolo ya mitano\" = I was born on Friday.",
+        "explainFr": "« Nabotamaki na mokolo ya mitano » = Je suis né un vendredi."
+      },
+      {
+        "id": "ln-k7b4-q5",
+        "type": "multiple-choice",
+        "question": "Fiston: \"Nabotamaki na mokolo ya mitano.\" When was he born?",
+        "questionFr": "Fiston : « Nabotamaki na mokolo ya mitano. » Quand est-il né ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Dimanche",
+          "Samedi"
+        ]
+      },
+      {
+        "id": "ln-k7b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bandeko\" mean?",
+        "questionFr": "Que veut dire « Bandeko » ?",
+        "correctAnswer": "Relatives, siblings",
+        "options": [
+          "I was born on Friday",
+          "Mother",
+          "Relatives, siblings",
+          "Father"
+        ],
+        "correctAnswerFr": "Parents, frères et sœurs",
+        "optionsFr": [
+          "Je suis né un vendredi",
+          "Mère",
+          "Parents, frères et sœurs",
+          "Père"
+        ],
+        "explain": "\"Bandeko\" = Relatives, siblings.",
+        "explainFr": "« Bandeko » = Parents, frères et sœurs."
+      },
+      {
+        "id": "ln-k7b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tata\" mean?",
+        "questionFr": "Que veut dire « Tata » ?",
+        "correctAnswer": "Father",
+        "options": [
+          "Relatives, siblings",
+          "Mother",
+          "I was born",
+          "Father"
+        ],
+        "correctAnswerFr": "Père",
+        "optionsFr": [
+          "Parents, frères et sœurs",
+          "Mère",
+          "Je suis né",
+          "Père"
+        ],
+        "explain": "\"Tata\" = Father.",
+        "explainFr": "« Tata » = Père."
+      },
+      {
+        "id": "ln-k7b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mama\" mean?",
+        "questionFr": "Que veut dire « Mama » ?",
+        "correctAnswer": "Mother",
+        "options": [
+          "I was born on Friday",
+          "I was born",
+          "Mother",
+          "Relatives, siblings"
+        ],
+        "correctAnswerFr": "Mère",
+        "optionsFr": [
+          "Je suis né un vendredi",
+          "Je suis né",
+          "Mère",
+          "Parents, frères et sœurs"
+        ],
+        "explain": "\"Mama\" = Mother.",
+        "explainFr": "« Mama » = Mère."
+      },
+      {
+        "id": "ln-k7b4-q9",
+        "type": "multiple-choice",
+        "question": "Cousins, aunts and uncles are all your ...?",
+        "questionFr": "Les cousins, tantes et oncles sont tous tes ... ?",
+        "correctAnswer": "Bandeko",
+        "options": [
+          "Bandeko",
+          "Bapaya",
+          "Bankoko",
+          "Mapasa"
+        ]
+      },
+      {
+        "id": "ln-k7b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Father\" in Lingala?",
+        "questionFr": "Comment dit-on « Père » en lingala ?",
+        "correctAnswer": "Tata",
+        "options": [
+          "Kombo na ngai",
+          "Bandeko",
+          "Tata",
+          "Nabotamaki na mokolo ya mitano"
+        ],
+        "explain": "\"Tata\" = Father.",
+        "explainFr": "« Tata » = Père."
+      },
+      {
+        "id": "ln-k7b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Relatives, siblings\" in Lingala?",
+        "questionFr": "Comment dit-on « Parents, frères et sœurs » en lingala ?",
+        "correctAnswer": "Bandeko",
+        "options": [
+          "Nabotamaki na mokolo ya mitano",
+          "Mama",
+          "Bandeko",
+          "Tata"
+        ],
+        "explain": "\"Bandeko\" = Relatives, siblings.",
+        "explainFr": "« Bandeko » = Parents, frères et sœurs."
+      },
+      {
+        "id": "ln-k7b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born on Friday\" in Lingala?",
+        "questionFr": "Comment dit-on « Je suis né un vendredi » en lingala ?",
+        "correctAnswer": "Nabotamaki na mokolo ya mitano",
+        "options": [
+          "Mama",
+          "Nabotamaki",
+          "Nabotamaki na mokolo ya mitano",
+          "Bandeko"
+        ],
+        "explain": "\"Nabotamaki na mokolo ya mitano\" = I was born on Friday.",
+        "explainFr": "« Nabotamaki na mokolo ya mitano » = Je suis né un vendredi."
+      },
+      {
+        "id": "ln-k7b4-q13",
+        "type": "multiple-choice",
+        "question": "Which word is \"father\"?",
+        "questionFr": "Quel mot veut dire « père » ?",
+        "correctAnswer": "Tata",
+        "options": [
+          "Tata",
+          "Mama",
+          "Koko",
+          "Leki"
+        ]
+      },
+      {
+        "id": "ln-k7b4-q14",
+        "type": "type-answer",
+        "question": "Type \"I was born\" in Lingala",
+        "questionFr": "Écris « Je suis né » en lingala",
+        "correctAnswer": "Nabotamaki",
+        "explain": "\"Nabotamaki\" = I was born.",
+        "explainFr": "« Nabotamaki » = Je suis né."
+      },
+      {
+        "id": "ln-k7b4-q15",
+        "type": "type-answer",
+        "question": "Type \"My name is\" in Lingala",
+        "questionFr": "Écris « Je m'appelle » en lingala",
+        "correctAnswer": "Kombo na ngai",
+        "explain": "\"Kombo na ngai\" = My name is.",
+        "explainFr": "« Kombo na ngai » = Je m'appelle."
+      },
+      {
+        "id": "ln-k7b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mother\" in Lingala?",
+        "questionFr": "Comment dit-on « Mère » en lingala ?",
+        "correctAnswer": "Mama",
+        "options": [
+          "Tata",
+          "Bandeko",
+          "Kombo na ngai",
+          "Mama"
+        ],
+        "explain": "\"Mama\" = Mother.",
+        "explainFr": "« Mama » = Mère."
+      },
+      {
+        "id": "ln-k7b4-q17",
+        "type": "type-answer",
+        "question": "Say you were born on Saturday.",
+        "questionFr": "Dis que tu es né un samedi.",
+        "correctAnswer": "Nabotamaki na mposo"
+      },
+      {
+        "id": "ln-k7b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born\" in Lingala?",
+        "questionFr": "Comment dit-on « Je suis né » en lingala ?",
+        "correctAnswer": "Nabotamaki",
+        "options": [
+          "Nabotamaki",
+          "Mama",
+          "Kombo na ngai",
+          "Tata"
+        ],
+        "explain": "\"Nabotamaki\" = I was born.",
+        "explainFr": "« Nabotamaki » = Je suis né."
+      },
+      {
+        "id": "ln-k7b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"My name is\" in Lingala?",
+        "questionFr": "Comment dit-on « Je m'appelle » en lingala ?",
+        "correctAnswer": "Kombo na ngai",
+        "options": [
+          "Nabotamaki",
+          "Mama",
+          "Kombo na ngai",
+          "Tata"
+        ],
+        "explain": "\"Kombo na ngai\" = My name is.",
+        "explainFr": "« Kombo na ngai » = Je m'appelle."
+      },
+      {
+        "id": "ln-k7b4-q20",
+        "type": "type-answer",
+        "question": "Type \"Relatives, siblings\" in Lingala",
+        "questionFr": "Écris « Parents, frères et sœurs » en lingala",
+        "correctAnswer": "Bandeko",
+        "explain": "\"Bandeko\" = Relatives, siblings.",
+        "explainFr": "« Bandeko » = Parents, frères et sœurs."
+      }
+    ]
+  },
+  {
+    "id": "ln-k7b-5",
+    "stageId": "lingala-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the names chest",
+    "titleFr": "Révision : le coffre des noms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7b5-q1",
+        "type": "multiple-choice",
+        "question": "Which word is \"father\"?",
+        "questionFr": "Quel mot veut dire « père » ?",
+        "correctAnswer": "Tata",
+        "options": [
+          "Tata",
+          "Mama",
+          "Koko",
+          "Leki"
+        ]
+      },
+      {
+        "id": "ln-k7b5-q2",
+        "type": "type-answer",
+        "question": "Type \"My name is\" in Lingala",
+        "questionFr": "Écris « Je m'appelle » en lingala",
+        "correctAnswer": "Kombo na ngai",
+        "explain": "\"Kombo na ngai\" = My name is.",
+        "explainFr": "« Kombo na ngai » = Je m'appelle."
+      },
+      {
+        "id": "ln-k7b5-q3",
+        "type": "multiple-choice",
+        "question": "Esengo: \"Kombo na yo nani?\" What does she ask?",
+        "questionFr": "Esengo : « Kombo na yo nani ? » Que demande-t-elle ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "What is your name?",
+          "How old are you?",
+          "Where do you live?",
+          "When were you born?"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Comment tu t'appelles ?",
+          "Quel âge as-tu ?",
+          "Où habites-tu ?",
+          "Quand es-tu né ?"
+        ]
+      },
+      {
+        "id": "ln-k7b5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Glory (a name)\" in Lingala?",
+        "questionFr": "Comment dit-on « Gloire (un prénom) » en lingala ?",
+        "correctAnswer": "Nkembo",
+        "options": [
+          "Esengo",
+          "Likabo",
+          "Nkembo",
+          "Elikya"
+        ],
+        "explain": "\"Nkembo\" = Glory (a name).",
+        "explainFr": "« Nkembo » = Gloire (un prénom)."
+      },
+      {
+        "id": "ln-k7b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Lipamboli\" mean?",
+        "questionFr": "Que veut dire « Lipamboli » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "To give a name",
+          "Gifts",
+          "Baptism, naming day",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Donner un nom",
+          "Cadeaux",
+          "Baptême",
+          "Bénédiction"
+        ],
+        "explain": "\"Lipamboli\" = Blessing.",
+        "explainFr": "« Lipamboli » = Bénédiction."
+      },
+      {
+        "id": "ln-k7b5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Memela makabo mpo na mama ya bebe.\"",
+        "questionFr": "Fais ce que dit Esengo : « Memela makabo mpo na mama ya bebe. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry the basket of gifts for the baby's mother.",
+        "explainFr": "Porte le panier de cadeaux pour la mère du bébé.",
+        "act": {
+          "scene": "obi",
+          "line": "Memela makabo mpo na mama ya bebe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k7b5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gifts\" in Lingala?",
+        "questionFr": "Comment dit-on « Cadeaux » en lingala ?",
+        "correctAnswer": "Makabo",
+        "options": [
+          "Bebe",
+          "Kopesa kombo",
+          "Makabo",
+          "Libota"
+        ],
+        "explain": "\"Makabo\" = Gifts.",
+        "explainFr": "« Makabo » = Cadeaux."
+      },
+      {
+        "id": "ln-k7b5-q8",
+        "type": "multiple-choice",
+        "question": "Cousins, aunts and uncles are all your ...?",
+        "questionFr": "Les cousins, tantes et oncles sont tous tes ... ?",
+        "correctAnswer": "Bandeko",
+        "options": [
+          "Bandeko",
+          "Bapaya",
+          "Bankoko",
+          "Mapasa"
+        ]
+      },
+      {
+        "id": "ln-k7b5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baptism, naming day\" in Lingala?",
+        "questionFr": "Comment dit-on « Baptême » en lingala ?",
+        "correctAnswer": "Batisimo",
+        "options": [
+          "Libota",
+          "Lipamboli",
+          "Makabo",
+          "Batisimo"
+        ],
+        "explain": "\"Batisimo\" = baptism: for many families the day the baby's name is given in church.",
+        "explainFr": "« Batisimo » = le baptême : pour beaucoup de familles le jour où le bébé reçoit son nom à l'église."
+      },
+      {
+        "id": "ln-k7b5-q10",
+        "type": "type-answer",
+        "question": "Type \"First-born twin\" in Lingala",
+        "questionFr": "Écris « Premier jumeau » en lingala",
+        "correctAnswer": "Nsimba",
+        "explain": "\"Nsimba\" = First-born twin.",
+        "explainFr": "« Nsimba » = Premier jumeau."
+      },
+      {
+        "id": "ln-k7b5-q11",
+        "type": "multiple-choice",
+        "question": "What is \"libota\"?",
+        "questionFr": "Qu'est-ce que « libota » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Family",
+          "Water",
+          "Name",
+          "Baby"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Famille",
+          "Eau",
+          "Nom",
+          "Bébé"
+        ]
+      },
+      {
+        "id": "ln-k7b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy (a name)\" in Lingala?",
+        "questionFr": "Comment dit-on « Joie (un prénom) » en lingala ?",
+        "correctAnswer": "Esengo",
+        "options": [
+          "Nkembo",
+          "Esengo",
+          "Elikya",
+          "Bolingo"
+        ],
+        "explain": "\"Esengo\" = Joy (a name).",
+        "explainFr": "« Esengo » = Joie (un prénom)."
+      },
+      {
+        "id": "ln-k7b5-q13",
+        "type": "multiple-choice",
+        "question": "Many Congolese names are words with a meaning. What does the name Elikya mean?",
+        "questionFr": "Beaucoup de prénoms congolais sont des mots. Que veut dire le prénom Elikya ?",
+        "correctAnswer": "Hope",
+        "options": [
+          "Hope",
+          "Joy",
+          "Love",
+          "Glory"
+        ],
+        "correctAnswerFr": "Espoir",
+        "optionsFr": [
+          "Espoir",
+          "Joie",
+          "Amour",
+          "Gloire"
+        ]
+      },
+      {
+        "id": "ln-k7b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift (a name)\" in Lingala?",
+        "questionFr": "Comment dit-on « Cadeau (un prénom) » en lingala ?",
+        "correctAnswer": "Likabo",
+        "options": [
+          "Bolingo",
+          "Likabo",
+          "Esengo",
+          "Nkembo"
+        ],
+        "explain": "\"Likabo\" = Gift (a name).",
+        "explainFr": "« Likabo » = Cadeau (un prénom)."
+      },
+      {
+        "id": "ln-k7b5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Bolingo\" mean?",
+        "questionFr": "Que veut dire « Bolingo » ?",
+        "correctAnswer": "Love (a name)",
+        "options": [
+          "Love (a name)",
+          "Glory (a name)",
+          "Joy (a name)",
+          "Name"
+        ],
+        "correctAnswerFr": "Amour (un prénom)",
+        "optionsFr": [
+          "Amour (un prénom)",
+          "Gloire (un prénom)",
+          "Joie (un prénom)",
+          "Nom"
+        ],
+        "explain": "\"Bolingo\" = Love (a name).",
+        "explainFr": "« Bolingo » = Amour (un prénom)."
+      },
+      {
+        "id": "ln-k7b5-q16",
+        "type": "type-answer",
+        "question": "Type \"I was born\" in Lingala",
+        "questionFr": "Écris « Je suis né » en lingala",
+        "correctAnswer": "Nabotamaki",
+        "explain": "\"Nabotamaki\" = I was born.",
+        "explainFr": "« Nabotamaki » = Je suis né."
+      },
+      {
+        "id": "ln-k7b5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born\" in Lingala?",
+        "questionFr": "Comment dit-on « Je suis né » en lingala ?",
+        "correctAnswer": "Nabotamaki",
+        "options": [
+          "Nabotamaki",
+          "Mama",
+          "Kombo na ngai",
+          "Tata"
+        ],
+        "explain": "\"Nabotamaki\" = I was born.",
+        "explainFr": "« Nabotamaki » = Je suis né."
+      },
+      {
+        "id": "ln-k7b5-q18",
+        "type": "multiple-choice",
+        "question": "Nsimba and Nzuzi are twins. Who came out first?",
+        "questionFr": "Nsimba et Nzuzi sont jumeaux. Qui est né en premier ?",
+        "correctAnswer": "Nsimba",
+        "options": [
+          "Nsimba",
+          "Nzuzi",
+          "Both",
+          "Neither"
+        ],
+        "correctAnswerFr": "Nsimba",
+        "optionsFr": [
+          "Nsimba",
+          "Nzuzi",
+          "Les deux",
+          "Aucun"
+        ]
+      },
+      {
+        "id": "ln-k7b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Second-born twin\" in Lingala?",
+        "questionFr": "Comment dit-on « Second jumeau » en lingala ?",
+        "correctAnswer": "Nzuzi",
+        "options": [
+          "Nzuzi",
+          "Kombo na yo nani?",
+          "Mapasa",
+          "Yaya"
+        ],
+        "explain": "\"Nzuzi\" = Second-born twin.",
+        "explainFr": "« Nzuzi » = Second jumeau."
+      },
+      {
+        "id": "ln-k7b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Kombo na yo nani?\" mean?",
+        "questionFr": "Que veut dire « Kombo na yo nani? » ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "Younger sibling",
+          "Twins",
+          "What is your name?",
+          "Second-born twin"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Cadet(te)",
+          "Jumeaux",
+          "Comment tu t'appelles ?",
+          "Second jumeau"
+        ],
+        "explain": "\"Kombo na yo nani?\" = What is your name?",
+        "explainFr": "« Kombo na yo nani? » = Comment tu t'appelles ?"
+      }
+    ]
+  },
+  {
+    "id": "ln-k7b-6",
+    "stageId": "lingala-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A baptism party",
+    "titleFr": "Une fête de baptême",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7b6-q1",
+        "type": "multiple-choice",
+        "question": "Esengo's aunt had twins. The first one out is called ...?",
+        "questionFr": "La tante d'Esengo a eu des jumeaux. Le premier né s'appelle ... ?",
+        "correctAnswer": "Nsimba",
+        "options": [
+          "Nsimba",
+          "Nzuzi",
+          "Elikya",
+          "Kiese"
+        ]
+      },
+      {
+        "id": "ln-k7b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mother\" in Lingala?",
+        "questionFr": "Comment dit-on « Mère » en lingala ?",
+        "correctAnswer": "Mama",
+        "options": [
+          "Tata",
+          "Bandeko",
+          "Kombo na ngai",
+          "Mama"
+        ],
+        "explain": "\"Mama\" = Mother.",
+        "explainFr": "« Mama » = Mère."
+      },
+      {
+        "id": "ln-k7b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"My name is\" in Lingala?",
+        "questionFr": "Comment dit-on « Je m'appelle » en lingala ?",
+        "correctAnswer": "Kombo na ngai",
+        "options": [
+          "Nabotamaki",
+          "Mama",
+          "Kombo na ngai",
+          "Tata"
+        ],
+        "explain": "\"Kombo na ngai\" = My name is.",
+        "explainFr": "« Kombo na ngai » = Je m'appelle."
+      },
+      {
+        "id": "ln-k7b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Memela makabo.\"",
+        "questionFr": "Fais ce que dit Esengo : « Memela makabo. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Bring the basket of gifts.",
+        "explainFr": "Apporte le panier de cadeaux.",
+        "act": {
+          "scene": "obi",
+          "line": "Memela makabo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k7b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Makabo\" mean?",
+        "questionFr": "Que veut dire « Makabo » ?",
+        "correctAnswer": "Gifts",
+        "options": [
+          "Baptism, naming day",
+          "To give a name",
+          "Gifts",
+          "Baby"
+        ],
+        "correctAnswerFr": "Cadeaux",
+        "optionsFr": [
+          "Baptême",
+          "Donner un nom",
+          "Cadeaux",
+          "Bébé"
+        ],
+        "explain": "\"Makabo\" = Gifts.",
+        "explainFr": "« Makabo » = Cadeaux."
+      },
+      {
+        "id": "ln-k7b6-q6",
+        "type": "multiple-choice",
+        "question": "Fiston introduces himself. What does he say first?",
+        "questionFr": "Fiston se présente. Que dit-il d'abord ?",
+        "correctAnswer": "Kombo na ngai Fiston",
+        "options": [
+          "Kombo na ngai Fiston",
+          "Kombo na yo Fiston",
+          "Fiston nani",
+          "Mbote Fiston"
+        ]
+      },
+      {
+        "id": "ln-k7b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Oyei malamu! Fanda.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Oyei malamu! Fanda. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the baptism party.",
+        "explainFr": "Assieds-toi pour la fête du baptême.",
+        "act": {
+          "scene": "obi",
+          "line": "Oyei malamu! Fanda.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k7b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born\" in Lingala?",
+        "questionFr": "Comment dit-on « Je suis né » en lingala ?",
+        "correctAnswer": "Nabotamaki",
+        "options": [
+          "Nabotamaki",
+          "Mama",
+          "Kombo na ngai",
+          "Tata"
+        ],
+        "explain": "\"Nabotamaki\" = I was born.",
+        "explainFr": "« Nabotamaki » = Je suis né."
+      },
+      {
+        "id": "ln-k7b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Father\" in Lingala?",
+        "questionFr": "Comment dit-on « Père » en lingala ?",
+        "correctAnswer": "Tata",
+        "options": [
+          "Kombo na ngai",
+          "Bandeko",
+          "Tata",
+          "Nabotamaki na mokolo ya mitano"
+        ],
+        "explain": "\"Tata\" = Father.",
+        "explainFr": "« Tata » = Père."
+      },
+      {
+        "id": "ln-k7b6-q10",
+        "type": "multiple-choice",
+        "question": "Koko gives the babies ...?",
+        "questionFr": "Koko donne aux bébés ... ?",
+        "correctAnswer": "Lipamboli",
+        "options": [
+          "Lipamboli",
+          "Mbongo",
+          "Mbonda",
+          "Mapasa"
+        ]
+      },
+      {
+        "id": "ln-k7b6-q11",
+        "type": "multiple-choice",
+        "question": "The first twin out is Nsimba. The second?",
+        "questionFr": "Le premier jumeau né est Nsimba. Le second ?",
+        "correctAnswer": "Nzuzi",
+        "options": [
+          "Nzuzi",
+          "Nsimba",
+          "Yaya",
+          "Leki"
+        ]
+      },
+      {
+        "id": "ln-k7b6-q12",
+        "type": "type-answer",
+        "question": "Type \"Love (a name)\" in Lingala",
+        "questionFr": "Écris « Amour (un prénom) » en lingala",
+        "correctAnswer": "Bolingo",
+        "explain": "\"Bolingo\" = Love (a name).",
+        "explainFr": "« Bolingo » = Amour (un prénom)."
+      },
+      {
+        "id": "ln-k7b6-q13",
+        "type": "multiple-choice",
+        "question": "Esengo asks: \"Memela sani mitano.\" Give the right number.",
+        "questionFr": "Esengo demande : « Memela sani mitano. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the guests.",
+        "explainFr": "Cinq assiettes pour les invités.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela sani mitano.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ln-k7b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baptism, naming day\" in Lingala?",
+        "questionFr": "Comment dit-on « Baptême » en lingala ?",
+        "correctAnswer": "Batisimo",
+        "options": [
+          "Libota",
+          "Lipamboli",
+          "Makabo",
+          "Batisimo"
+        ],
+        "explain": "\"Batisimo\" = baptism: for many families the day the baby's name is given in church.",
+        "explainFr": "« Batisimo » = le baptême : pour beaucoup de familles le jour où le bébé reçoit son nom à l'église."
+      },
+      {
+        "id": "ln-k7b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baby\" in Lingala?",
+        "questionFr": "Comment dit-on « Bébé » en lingala ?",
+        "correctAnswer": "Bebe",
+        "options": [
+          "Kopesa kombo",
+          "Lipamboli",
+          "Bebe",
+          "Makabo"
+        ],
+        "explain": "\"Bebe\" = Baby.",
+        "explainFr": "« Bebe » = Bébé."
+      },
+      {
+        "id": "ln-k7b6-q16",
+        "type": "multiple-choice",
+        "question": "A guest asks your name. What do you say?",
+        "questionFr": "Un invité demande ton nom. Que dis-tu ?",
+        "correctAnswer": "Kombo na ngai ...",
+        "options": [
+          "Kombo na ngai ...",
+          "Kombo na yo nani?",
+          "Nabotamaki",
+          "Feti malamu"
+        ]
+      },
+      {
+        "id": "ln-k7b6-q17",
+        "type": "multiple-choice",
+        "question": "Cousins, aunts and uncles are all your ...?",
+        "questionFr": "Les cousins, tantes et oncles sont tous tes ... ?",
+        "correctAnswer": "Bandeko",
+        "options": [
+          "Bandeko",
+          "Bapaya",
+          "Bankoko",
+          "Mapasa"
+        ]
+      },
+      {
+        "id": "ln-k7b6-q18",
+        "type": "multiple-choice",
+        "question": "Nsimba and Nzuzi are twins. Who came out first?",
+        "questionFr": "Nsimba et Nzuzi sont jumeaux. Qui est né en premier ?",
+        "correctAnswer": "Nsimba",
+        "options": [
+          "Nsimba",
+          "Nzuzi",
+          "Both",
+          "Neither"
+        ],
+        "correctAnswerFr": "Nsimba",
+        "optionsFr": [
+          "Nsimba",
+          "Nzuzi",
+          "Les deux",
+          "Aucun"
+        ]
+      },
+      {
+        "id": "ln-k7b6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Nabotamaki na mokolo ya mitano\" mean?",
+        "questionFr": "Que veut dire « Nabotamaki na mokolo ya mitano » ?",
+        "correctAnswer": "I was born on Friday",
+        "options": [
+          "My name is",
+          "Father",
+          "I was born on Friday",
+          "Mother"
+        ],
+        "correctAnswerFr": "Je suis né un vendredi",
+        "optionsFr": [
+          "Je m'appelle",
+          "Père",
+          "Je suis né un vendredi",
+          "Mère"
+        ],
+        "explain": "\"Nabotamaki na mokolo ya mitano\" = I was born on Friday.",
+        "explainFr": "« Nabotamaki na mokolo ya mitano » = Je suis né un vendredi."
+      },
+      {
+        "id": "ln-k7b6-q20",
+        "type": "multiple-choice",
+        "question": "Our Esengo has a name that means ...?",
+        "questionFr": "Le prénom de notre Esengo veut dire ... ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Joy",
+          "Hope",
+          "Gift",
+          "Night"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Joie",
+          "Espoir",
+          "Cadeau",
+          "Nuit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ln-k7b-7",
+    "stageId": "lingala-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The names test",
+    "titleFr": "L'épreuve des noms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7b7-q1",
+        "type": "multiple-choice",
+        "question": "The names test. A girl is named for the joy she brings. Her name?",
+        "questionFr": "L'épreuve des noms. Une fille porte le nom de la joie qu'elle apporte. Son prénom ?",
+        "correctAnswer": "Esengo",
+        "options": [
+          "Esengo",
+          "Elikya",
+          "Nkembo",
+          "Nzuzi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Kombo na ye nani?"
+        }
+      },
+      {
+        "id": "ln-k7b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family\" in Lingala?",
+        "questionFr": "Comment dit-on « Famille » en lingala ?",
+        "correctAnswer": "Libota",
+        "options": [
+          "Makabo",
+          "Batisimo",
+          "Lipamboli",
+          "Libota"
+        ],
+        "explain": "\"Libota\" = Family.",
+        "explainFr": "« Libota » = Famille."
+      },
+      {
+        "id": "ln-k7b7-m2",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Oyei malamu! Fanda.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Oyei malamu! Fanda. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the baptism party.",
+        "explainFr": "Assieds-toi pour la fête du baptême.",
+        "act": {
+          "scene": "obi",
+          "line": "Oyei malamu! Fanda.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k7b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Esengo\" mean?",
+        "questionFr": "Que veut dire « Esengo » ?",
+        "correctAnswer": "Joy (a name)",
+        "options": [
+          "Name",
+          "Love (a name)",
+          "Hope (a name)",
+          "Joy (a name)"
+        ],
+        "correctAnswerFr": "Joie (un prénom)",
+        "optionsFr": [
+          "Nom",
+          "Amour (un prénom)",
+          "Espoir (un prénom)",
+          "Joie (un prénom)"
+        ],
+        "explain": "\"Esengo\" = Joy (a name).",
+        "explainFr": "« Esengo » = Joie (un prénom)."
+      },
+      {
+        "id": "ln-k7b7-m4",
+        "type": "type-answer",
+        "question": "Type \"Love (a name)\" in Lingala",
+        "questionFr": "Écris « Amour (un prénom) » en lingala",
+        "correctAnswer": "Bolingo",
+        "explain": "\"Bolingo\" = Love (a name).",
+        "explainFr": "« Bolingo » = Amour (un prénom)."
+      },
+      {
+        "id": "ln-k7b7-m5",
+        "type": "type-answer",
+        "question": "Type \"Twins\" in Lingala",
+        "questionFr": "Écris « Jumeaux » en lingala",
+        "correctAnswer": "Mapasa",
+        "explain": "\"Mapasa\" = twins: in Kinshasa they are often named Nsimba and Nzuzi.",
+        "explainFr": "« Mapasa » = jumeaux : à Kinshasa on les appelle souvent Nsimba et Nzuzi."
+      },
+      {
+        "id": "ln-k7b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift (a name)\" in Lingala?",
+        "questionFr": "Comment dit-on « Cadeau (un prénom) » en lingala ?",
+        "correctAnswer": "Likabo",
+        "options": [
+          "Bolingo",
+          "Likabo",
+          "Esengo",
+          "Nkembo"
+        ],
+        "explain": "\"Likabo\" = Gift (a name).",
+        "explainFr": "« Likabo » = Cadeau (un prénom)."
+      },
+      {
+        "id": "ln-k7b7-m7",
+        "type": "multiple-choice",
+        "question": "Koko holds the baby: \"Nzambe apambola bebe oyo.\" What does he give?",
+        "questionFr": "Koko tient le bébé : « Nzambe apambola bebe oyo. » Que donne-t-il ?",
+        "correctAnswer": "A blessing",
+        "options": [
+          "A blessing",
+          "A name tag",
+          "Money",
+          "A drum"
+        ],
+        "correctAnswerFr": "Une bénédiction",
+        "optionsFr": [
+          "Une bénédiction",
+          "Une étiquette",
+          "De l'argent",
+          "Un tambour"
+        ]
+      },
+      {
+        "id": "ln-k7b7-m8",
+        "type": "multiple-choice",
+        "question": "Our Esengo has a name that means ...?",
+        "questionFr": "Le prénom de notre Esengo veut dire ... ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Joy",
+          "Hope",
+          "Gift",
+          "Night"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Joie",
+          "Espoir",
+          "Cadeau",
+          "Nuit"
+        ]
+      },
+      {
+        "id": "ln-k7b7-m9",
+        "type": "type-answer",
+        "question": "Type \"To give a name\" in Lingala",
+        "questionFr": "Écris « Donner un nom » en lingala",
+        "correctAnswer": "Kopesa kombo",
+        "explain": "\"Kopesa kombo\" = To give a name.",
+        "explainFr": "« Kopesa kombo » = Donner un nom."
+      },
+      {
+        "id": "ln-k7b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Bandeko\" mean?",
+        "questionFr": "Que veut dire « Bandeko » ?",
+        "correctAnswer": "Relatives, siblings",
+        "options": [
+          "I was born on Friday",
+          "Mother",
+          "Relatives, siblings",
+          "Father"
+        ],
+        "correctAnswerFr": "Parents, frères et sœurs",
+        "optionsFr": [
+          "Je suis né un vendredi",
+          "Mère",
+          "Parents, frères et sœurs",
+          "Père"
+        ],
+        "explain": "\"Bandeko\" = Relatives, siblings.",
+        "explainFr": "« Bandeko » = Parents, frères et sœurs."
+      },
+      {
+        "id": "ln-k7b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baptism, naming day\" in Lingala?",
+        "questionFr": "Comment dit-on « Baptême » en lingala ?",
+        "correctAnswer": "Batisimo",
+        "options": [
+          "Libota",
+          "Lipamboli",
+          "Makabo",
+          "Batisimo"
+        ],
+        "explain": "\"Batisimo\" = baptism: for many families the day the baby's name is given in church.",
+        "explainFr": "« Batisimo » = le baptême : pour beaucoup de familles le jour où le bébé reçoit son nom à l'église."
+      },
+      {
+        "id": "ln-k7b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born\" in Lingala?",
+        "questionFr": "Comment dit-on « Je suis né » en lingala ?",
+        "correctAnswer": "Nabotamaki",
+        "options": [
+          "Nabotamaki",
+          "Mama",
+          "Kombo na ngai",
+          "Tata"
+        ],
+        "explain": "\"Nabotamaki\" = I was born.",
+        "explainFr": "« Nabotamaki » = Je suis né."
+      },
+      {
+        "id": "ln-k7b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger sibling\" in Lingala?",
+        "questionFr": "Comment dit-on « Cadet(te) » en lingala ?",
+        "correctAnswer": "Leki",
+        "options": [
+          "Yaya",
+          "Nsimba",
+          "Kombo na yo nani?",
+          "Leki"
+        ],
+        "explain": "\"Leki\" = Younger sibling.",
+        "explainFr": "« Leki » = Cadet(te)."
+      },
+      {
+        "id": "ln-k7b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Relatives, siblings\" in Lingala?",
+        "questionFr": "Comment dit-on « Parents, frères et sœurs » en lingala ?",
+        "correctAnswer": "Bandeko",
+        "options": [
+          "Nabotamaki na mokolo ya mitano",
+          "Mama",
+          "Bandeko",
+          "Tata"
+        ],
+        "explain": "\"Bandeko\" = Relatives, siblings.",
+        "explainFr": "« Bandeko » = Parents, frères et sœurs."
+      },
+      {
+        "id": "ln-k7b7-m15",
+        "type": "type-answer",
+        "question": "Type \"Second-born twin\" in Lingala",
+        "questionFr": "Écris « Second jumeau » en lingala",
+        "correctAnswer": "Nzuzi",
+        "explain": "\"Nzuzi\" = Second-born twin.",
+        "explainFr": "« Nzuzi » = Second jumeau."
+      },
+      {
+        "id": "ln-k7b7-m16",
+        "type": "multiple-choice",
+        "question": "Cousins, aunts and uncles are all your ...?",
+        "questionFr": "Les cousins, tantes et oncles sont tous tes ... ?",
+        "correctAnswer": "Bandeko",
+        "options": [
+          "Bandeko",
+          "Bapaya",
+          "Bankoko",
+          "Mapasa"
+        ]
+      },
+      {
+        "id": "ln-k7b7-m17",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Memela makabo.\"",
+        "questionFr": "Fais ce que dit Esengo : « Memela makabo. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Bring the basket of gifts.",
+        "explainFr": "Apporte le panier de cadeaux.",
+        "act": {
+          "scene": "obi",
+          "line": "Memela makabo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k7b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Mapasa\" mean?",
+        "questionFr": "Que veut dire « Mapasa » ?",
+        "correctAnswer": "Twins",
+        "options": [
+          "Younger sibling",
+          "What is your name?",
+          "First-born twin",
+          "Twins"
+        ],
+        "correctAnswerFr": "Jumeaux",
+        "optionsFr": [
+          "Cadet(te)",
+          "Comment tu t'appelles ?",
+          "Premier jumeau",
+          "Jumeaux"
+        ],
+        "explain": "\"Mapasa\" = twins: in Kinshasa they are often named Nsimba and Nzuzi.",
+        "explainFr": "« Mapasa » = jumeaux : à Kinshasa on les appelle souvent Nsimba et Nzuzi."
+      },
+      {
+        "id": "ln-k7b7-q20",
+        "type": "multiple-choice",
+        "question": "Koko: \"Oyebi bankombo na biso!\" What does he say?",
+        "questionFr": "Koko : « Oyebi bankombo na biso ! » Que dit-il ?",
+        "correctAnswer": "You know our names!",
+        "options": [
+          "You know our names!",
+          "You forgot your name!",
+          "You are a twin!",
+          "Go home!"
+        ],
+        "correctAnswerFr": "Tu connais nos prénoms !",
+        "optionsFr": [
+          "Tu connais nos prénoms !",
+          "Tu as oublié ton nom !",
+          "Tu es un jumeau !",
+          "Rentre !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Oyebi bankombo na biso!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k7c-1",
+    "stageId": "lingala-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kala kala: opening a tale",
+    "titleFr": "Kala kala : ouvrir un conte",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7c1-q1",
+        "type": "multiple-choice",
+        "question": "At night Koko tells a tale. Who is the clever hero of many Congolese tales?",
+        "questionFr": "Le soir Koko raconte un conte. Qui est le héros rusé de beaucoup de contes congolais ?",
+        "correctAnswer": "Koba the tortoise",
+        "options": [
+          "Koba the tortoise",
+          "Kiese",
+          "The chief",
+          "Mama Nsimba"
+        ],
+        "correctAnswerFr": "Koba la tortue",
+        "optionsFr": [
+          "Koba la tortue",
+          "Kiese",
+          "Le chef",
+          "Mama Nsimba"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Boyoka lisapo!"
+        }
+      },
+      {
+        "id": "ln-k7c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Lisapo\" mean?",
+        "questionFr": "Que veut dire « Lisapo » ?",
+        "correctAnswer": "A tale, story",
+        "options": [
+          "Tales, folk tales",
+          "Listen",
+          "A tale, story",
+          "One day"
+        ],
+        "correctAnswerFr": "Un conte",
+        "optionsFr": [
+          "Contes",
+          "Écoute",
+          "Un conte",
+          "Un jour"
+        ],
+        "explain": "\"Lisapo\" = a tale, \"masapo\" = tales.",
+        "explainFr": "« Lisapo » = un conte, « masapo » = des contes."
+      },
+      {
+        "id": "ln-k7c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Masapo\" mean?",
+        "questionFr": "Que veut dire « Masapo » ?",
+        "correctAnswer": "Tales, folk tales",
+        "options": [
+          "Tortoise",
+          "Long, long ago",
+          "Tales, folk tales",
+          "One day"
+        ],
+        "correctAnswerFr": "Contes",
+        "optionsFr": [
+          "Tortue",
+          "Il y a très longtemps",
+          "Contes",
+          "Un jour"
+        ],
+        "explain": "\"Masapo\" = Tales, folk tales.",
+        "explainFr": "« Masapo » = Contes."
+      },
+      {
+        "id": "ln-k7c1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Boyoka! Fanda.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Boyoka! Fanda. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Listen: sit down.",
+        "explainFr": "Écoutez : asseyez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Boyoka! Fanda.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k7c1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kala kala\" mean?",
+        "questionFr": "Que veut dire « Kala kala » ?",
+        "correctAnswer": "Long, long ago",
+        "options": [
+          "A tale, story",
+          "Tales, folk tales",
+          "Long, long ago",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Il y a très longtemps",
+        "optionsFr": [
+          "Un conte",
+          "Contes",
+          "Il y a très longtemps",
+          "Tortue"
+        ],
+        "explain": "\"Kala kala...\" = long, long ago: how a tale begins.",
+        "explainFr": "« Kala kala... » = il y a très longtemps : le début d'un conte."
+      },
+      {
+        "id": "ln-k7c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mokolo moko\" mean?",
+        "questionFr": "Que veut dire « Mokolo moko » ?",
+        "correctAnswer": "One day",
+        "options": [
+          "Tales, folk tales",
+          "A tale, story",
+          "One day",
+          "Long, long ago"
+        ],
+        "correctAnswerFr": "Un jour",
+        "optionsFr": [
+          "Contes",
+          "Un conte",
+          "Un jour",
+          "Il y a très longtemps"
+        ],
+        "explain": "\"Mokolo moko\" = One day.",
+        "explainFr": "« Mokolo moko » = Un jour."
+      },
+      {
+        "id": "ln-k7c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Koba\" mean?",
+        "questionFr": "Que veut dire « Koba » ?",
+        "correctAnswer": "Tortoise",
+        "options": [
+          "Tales, folk tales",
+          "One day",
+          "Long, long ago",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Tortue",
+        "optionsFr": [
+          "Contes",
+          "Un jour",
+          "Il y a très longtemps",
+          "Tortue"
+        ],
+        "explain": "\"Koba\" = Tortoise.",
+        "explainFr": "« Koba » = Tortue."
+      },
+      {
+        "id": "ln-k7c1-q8",
+        "type": "multiple-choice",
+        "question": "Koko starts: \"Kala kala...\" What does it say?",
+        "questionFr": "Koko commence : « Kala kala... » Que dit-il ?",
+        "correctAnswer": "Long, long ago",
+        "options": [
+          "Long, long ago",
+          "This is true",
+          "Go to sleep",
+          "Happy festival"
+        ],
+        "correctAnswerFr": "Il y a très longtemps",
+        "optionsFr": [
+          "Il y a très longtemps",
+          "C'est vrai",
+          "Allez dormir",
+          "Bonne fête"
+        ]
+      },
+      {
+        "id": "ln-k7c1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Yoka\" mean?",
+        "questionFr": "Que veut dire « Yoka » ?",
+        "correctAnswer": "Listen",
+        "options": [
+          "Tales, folk tales",
+          "A tale, story",
+          "Long, long ago",
+          "Listen"
+        ],
+        "correctAnswerFr": "Écoute",
+        "optionsFr": [
+          "Contes",
+          "Un conte",
+          "Il y a très longtemps",
+          "Écoute"
+        ],
+        "explain": "\"Yoka\" = Listen.",
+        "explainFr": "« Yoka » = Écoute."
+      },
+      {
+        "id": "ln-k7c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen\" in Lingala?",
+        "questionFr": "Comment dit-on « Écoute » en lingala ?",
+        "correctAnswer": "Yoka",
+        "options": [
+          "Masapo",
+          "Yoka",
+          "Kala kala",
+          "Mokolo moko"
+        ],
+        "explain": "\"Yoka\" = Listen.",
+        "explainFr": "« Yoka » = Écoute."
+      },
+      {
+        "id": "ln-k7c1-q11",
+        "type": "type-answer",
+        "question": "Type \"Tales, folk tales\" in Lingala",
+        "questionFr": "Écris « Contes » en lingala",
+        "correctAnswer": "Masapo",
+        "explain": "\"Masapo\" = Tales, folk tales.",
+        "explainFr": "« Masapo » = Contes."
+      },
+      {
+        "id": "ln-k7c1-q12",
+        "type": "multiple-choice",
+        "question": "\"Mokolo moko\" comes next in many tales. What does it mean?",
+        "questionFr": "« Mokolo moko » vient ensuite dans beaucoup de contes. Que veut-il dire ?",
+        "correctAnswer": "One day",
+        "options": [
+          "One day",
+          "The end",
+          "Tomorrow",
+          "Listen"
+        ],
+        "correctAnswerFr": "Un jour",
+        "optionsFr": [
+          "Un jour",
+          "Fin",
+          "Demain",
+          "Écoute"
+        ]
+      },
+      {
+        "id": "ln-k7c1-q13",
+        "type": "type-answer",
+        "question": "Type \"A tale, story\" in Lingala",
+        "questionFr": "Écris « Un conte » en lingala",
+        "correctAnswer": "Lisapo",
+        "explain": "\"Lisapo\" = a tale, \"masapo\" = tales.",
+        "explainFr": "« Lisapo » = un conte, « masapo » = des contes."
+      },
+      {
+        "id": "ln-k7c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"One day\" in Lingala?",
+        "questionFr": "Comment dit-on « Un jour » en lingala ?",
+        "correctAnswer": "Mokolo moko",
+        "options": [
+          "Yoka",
+          "Koba",
+          "Mokolo moko",
+          "Masapo"
+        ],
+        "explain": "\"Mokolo moko\" = One day.",
+        "explainFr": "« Mokolo moko » = Un jour."
+      },
+      {
+        "id": "ln-k7c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Long, long ago\" in Lingala?",
+        "questionFr": "Comment dit-on « Il y a très longtemps » en lingala ?",
+        "correctAnswer": "Kala kala",
+        "options": [
+          "Yoka",
+          "Lisapo",
+          "Masapo",
+          "Kala kala"
+        ],
+        "explain": "\"Kala kala...\" = long, long ago: how a tale begins.",
+        "explainFr": "« Kala kala... » = il y a très longtemps : le début d'un conte."
+      },
+      {
+        "id": "ln-k7c1-q16",
+        "type": "multiple-choice",
+        "question": "What are \"masapo\"?",
+        "questionFr": "Que sont les « masapo » ?",
+        "correctAnswer": "Folk tales",
+        "options": [
+          "Folk tales",
+          "Sayings",
+          "Songs",
+          "Drums"
+        ],
+        "correctAnswerFr": "Les contes",
+        "optionsFr": [
+          "Les contes",
+          "Les proverbes",
+          "Les chants",
+          "Les tambours"
+        ]
+      },
+      {
+        "id": "ln-k7c1-q17",
+        "type": "type-answer",
+        "question": "Type \"Long, long ago\" in Lingala",
+        "questionFr": "Écris « Il y a très longtemps » en lingala",
+        "correctAnswer": "Kala kala",
+        "explain": "\"Kala kala...\" = long, long ago: how a tale begins.",
+        "explainFr": "« Kala kala... » = il y a très longtemps : le début d'un conte."
+      },
+      {
+        "id": "ln-k7c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"A tale, story\" in Lingala?",
+        "questionFr": "Comment dit-on « Un conte » en lingala ?",
+        "correctAnswer": "Lisapo",
+        "options": [
+          "Koba",
+          "Masapo",
+          "Lisapo",
+          "Yoka"
+        ],
+        "explain": "\"Lisapo\" = a tale, \"masapo\" = tales.",
+        "explainFr": "« Lisapo » = un conte, « masapo » = des contes."
+      },
+      {
+        "id": "ln-k7c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tales, folk tales\" in Lingala?",
+        "questionFr": "Comment dit-on « Contes » en lingala ?",
+        "correctAnswer": "Masapo",
+        "options": [
+          "Kala kala",
+          "Lisapo",
+          "Yoka",
+          "Masapo"
+        ],
+        "explain": "\"Masapo\" = Tales, folk tales.",
+        "explainFr": "« Masapo » = Contes."
+      },
+      {
+        "id": "ln-k7c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tortoise\" in Lingala?",
+        "questionFr": "Comment dit-on « Tortue » en lingala ?",
+        "correctAnswer": "Koba",
+        "options": [
+          "Kala kala",
+          "Mokolo moko",
+          "Koba",
+          "Lisapo"
+        ],
+        "explain": "\"Koba\" = Tortoise.",
+        "explainFr": "« Koba » = Tortue."
+      }
+    ]
+  },
+  {
+    "id": "ln-k7c-2",
+    "stageId": "lingala-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Koba and Mboloko: the race",
+    "titleFr": "Koba et Mboloko : la course",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7c2-q1",
+        "type": "multiple-choice",
+        "question": "Mboloko the antelope boasts: nobody is faster. Koba says \"Topota mbangu!\" What does Koba want?",
+        "questionFr": "Mboloko l'antilope se vante : personne n'est plus rapide. Koba dit « Topota mbangu ! » Que veut Koba ?",
+        "correctAnswer": "A race",
+        "options": [
+          "A race",
+          "A meal",
+          "A song",
+          "A nap"
+        ],
+        "correctAnswerFr": "Une course",
+        "optionsFr": [
+          "Une course",
+          "Un repas",
+          "Une chanson",
+          "Une sieste"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mboloko azali na lolendo mingi!"
+        }
+      },
+      {
+        "id": "ln-k7c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mboloko\" mean?",
+        "questionFr": "Que veut dire « Mboloko » ?",
+        "correctAnswer": "Small antelope",
+        "options": [
+          "Fast, speed",
+          "He won",
+          "Pride, boasting",
+          "Small antelope"
+        ],
+        "correctAnswerFr": "Petite antilope",
+        "optionsFr": [
+          "Vite, vitesse",
+          "Il a gagné",
+          "Orgueil, vantardise",
+          "Petite antilope"
+        ],
+        "explain": "\"Mboloko\" = Small antelope.",
+        "explainFr": "« Mboloko » = Petite antilope."
+      },
+      {
+        "id": "ln-k7c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kopota mbangu\" mean?",
+        "questionFr": "Que veut dire « Kopota mbangu » ?",
+        "correctAnswer": "To run a race",
+        "options": [
+          "He won",
+          "Small antelope",
+          "Fast, speed",
+          "To run a race"
+        ],
+        "correctAnswerFr": "Faire la course",
+        "optionsFr": [
+          "Il a gagné",
+          "Petite antilope",
+          "Vite, vitesse",
+          "Faire la course"
+        ],
+        "explain": "\"Kopota mbangu\" = to run fast, to race.",
+        "explainFr": "« Kopota mbangu » = courir vite, faire la course."
+      },
+      {
+        "id": "ln-k7c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mbangu\" mean?",
+        "questionFr": "Que veut dire « Mbangu » ?",
+        "correctAnswer": "Fast, speed",
+        "options": [
+          "The end, finish line",
+          "He won",
+          "To run a race",
+          "Fast, speed"
+        ],
+        "correctAnswerFr": "Vite, vitesse",
+        "optionsFr": [
+          "La fin, l'arrivée",
+          "Il a gagné",
+          "Faire la course",
+          "Vite, vitesse"
+        ],
+        "explain": "\"Mbangu\" = Fast, speed.",
+        "explainFr": "« Mbangu » = Vite, vitesse."
+      },
+      {
+        "id": "ln-k7c2-q5",
+        "type": "multiple-choice",
+        "question": "Koba is slow. The night before, he puts his relatives along the road. Why?",
+        "questionFr": "Koba est lent. La veille, il place ses parents le long de la route. Pourquoi ?",
+        "correctAnswer": "So a tortoise always answers ahead",
+        "options": [
+          "So a tortoise always answers ahead",
+          "To sell food",
+          "To sleep there",
+          "To dance"
+        ],
+        "correctAnswerFr": "Pour qu'une tortue réponde toujours devant",
+        "optionsFr": [
+          "Pour qu'une tortue réponde toujours devant",
+          "Pour vendre à manger",
+          "Pour y dormir",
+          "Pour danser"
+        ],
+        "explain": "Every tortoise looks the same: each time Mboloko calls \"Koba!\", one answers \"Ngai oyo!\" (here I am!) further on.",
+        "explainFr": "Toutes les tortues se ressemblent : chaque fois que Mboloko crie « Koba ! », une répond « Ngai oyo ! » (me voici !) plus loin."
+      },
+      {
+        "id": "ln-k7c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lolendo\" mean?",
+        "questionFr": "Que veut dire « Lolendo » ?",
+        "correctAnswer": "Pride, boasting",
+        "options": [
+          "He won",
+          "Fast, speed",
+          "To run a race",
+          "Pride, boasting"
+        ],
+        "correctAnswerFr": "Orgueil, vantardise",
+        "optionsFr": [
+          "Il a gagné",
+          "Vite, vitesse",
+          "Faire la course",
+          "Orgueil, vantardise"
+        ],
+        "explain": "\"Lolendo\" = Pride, boasting.",
+        "explainFr": "« Lolendo » = Orgueil, vantardise."
+      },
+      {
+        "id": "ln-k7c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Alongi\" mean?",
+        "questionFr": "Que veut dire « Alongi » ?",
+        "correctAnswer": "He won",
+        "options": [
+          "Pride, boasting",
+          "He won",
+          "The end, finish line",
+          "Fast, speed"
+        ],
+        "correctAnswerFr": "Il a gagné",
+        "optionsFr": [
+          "Orgueil, vantardise",
+          "Il a gagné",
+          "La fin, l'arrivée",
+          "Vite, vitesse"
+        ],
+        "explain": "\"Alongi\" = He won.",
+        "explainFr": "« Alongi » = Il a gagné."
+      },
+      {
+        "id": "ln-k7c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nsuka\" mean?",
+        "questionFr": "Que veut dire « Nsuka » ?",
+        "correctAnswer": "The end, finish line",
+        "options": [
+          "To run a race",
+          "Pride, boasting",
+          "The end, finish line",
+          "Small antelope"
+        ],
+        "correctAnswerFr": "La fin, l'arrivée",
+        "optionsFr": [
+          "Faire la course",
+          "Orgueil, vantardise",
+          "La fin, l'arrivée",
+          "Petite antilope"
+        ],
+        "explain": "\"Nsuka\" = The end, finish line.",
+        "explainFr": "« Nsuka » = La fin, l'arrivée."
+      },
+      {
+        "id": "ln-k7c2-q9",
+        "type": "multiple-choice",
+        "question": "Show Kiese the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kiese. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Mboloko runs: straight down the road!",
+        "explainFr": "Mboloko court : tout droit sur la route !",
+        "place": {
+          "kind": "road",
+          "line": "Mboloko apoti mbangu, kende sembo!"
+        }
+      },
+      {
+        "id": "ln-k7c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"The end, finish line\" in Lingala?",
+        "questionFr": "Comment dit-on « La fin, l'arrivée » en lingala ?",
+        "correctAnswer": "Nsuka",
+        "options": [
+          "Nsuka",
+          "Alongi",
+          "Kopota mbangu",
+          "Lolendo"
+        ],
+        "explain": "\"Nsuka\" = The end, finish line.",
+        "explainFr": "« Nsuka » = La fin, l'arrivée."
+      },
+      {
+        "id": "ln-k7c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To run a race\" in Lingala?",
+        "questionFr": "Comment dit-on « Faire la course » en lingala ?",
+        "correctAnswer": "Kopota mbangu",
+        "options": [
+          "Kopota mbangu",
+          "Lolendo",
+          "Alongi",
+          "Nsuka"
+        ],
+        "explain": "\"Kopota mbangu\" = to run fast, to race.",
+        "explainFr": "« Kopota mbangu » = courir vite, faire la course."
+      },
+      {
+        "id": "ln-k7c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Fast, speed\" in Lingala",
+        "questionFr": "Écris « Vite, vitesse » en lingala",
+        "correctAnswer": "Mbangu",
+        "explain": "\"Mbangu\" = Fast, speed.",
+        "explainFr": "« Mbangu » = Vite, vitesse."
+      },
+      {
+        "id": "ln-k7c2-q13",
+        "type": "multiple-choice",
+        "question": "At the finish line Koba is already there. Who won?",
+        "questionFr": "À l'arrivée Koba est déjà là. Qui a gagné ?",
+        "correctAnswer": "Koba alongi",
+        "options": [
+          "Koba alongi",
+          "Mboloko alongi",
+          "Moto moko te",
+          "Bango mibale"
+        ],
+        "explain": "\"Alongi\" = he won.",
+        "explainFr": "« Alongi » = il a gagné."
+      },
+      {
+        "id": "ln-k7c2-q14",
+        "type": "type-answer",
+        "question": "Type \"To run a race\" in Lingala",
+        "questionFr": "Écris « Faire la course » en lingala",
+        "correctAnswer": "Kopota mbangu",
+        "explain": "\"Kopota mbangu\" = to run fast, to race.",
+        "explainFr": "« Kopota mbangu » = courir vite, faire la course."
+      },
+      {
+        "id": "ln-k7c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"He won\" in Lingala?",
+        "questionFr": "Comment dit-on « Il a gagné » en lingala ?",
+        "correctAnswer": "Alongi",
+        "options": [
+          "Nsuka",
+          "Lolendo",
+          "Alongi",
+          "Mbangu"
+        ],
+        "explain": "\"Alongi\" = He won.",
+        "explainFr": "« Alongi » = Il a gagné."
+      },
+      {
+        "id": "ln-k7c2-q16",
+        "type": "type-answer",
+        "question": "Type \"Small antelope\" in Lingala",
+        "questionFr": "Écris « Petite antilope » en lingala",
+        "correctAnswer": "Mboloko",
+        "explain": "\"Mboloko\" = Small antelope.",
+        "explainFr": "« Mboloko » = Petite antilope."
+      },
+      {
+        "id": "ln-k7c2-q17",
+        "type": "multiple-choice",
+        "question": "Mboloko boasted. What is boasting called?",
+        "questionFr": "Mboloko s'est vanté. Comment dit-on vantardise ?",
+        "correctAnswer": "Lolendo",
+        "options": [
+          "Lolendo",
+          "Mbangu",
+          "Nsuka",
+          "Mayele"
+        ]
+      },
+      {
+        "id": "ln-k7c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pride, boasting\" in Lingala?",
+        "questionFr": "Comment dit-on « Orgueil, vantardise » en lingala ?",
+        "correctAnswer": "Lolendo",
+        "options": [
+          "Mbangu",
+          "Nsuka",
+          "Lolendo",
+          "Alongi"
+        ],
+        "explain": "\"Lolendo\" = Pride, boasting.",
+        "explainFr": "« Lolendo » = Orgueil, vantardise."
+      },
+      {
+        "id": "ln-k7c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fast, speed\" in Lingala?",
+        "questionFr": "Comment dit-on « Vite, vitesse » en lingala ?",
+        "correctAnswer": "Mbangu",
+        "options": [
+          "Kopota mbangu",
+          "Mboloko",
+          "Nsuka",
+          "Mbangu"
+        ],
+        "explain": "\"Mbangu\" = Fast, speed.",
+        "explainFr": "« Mbangu » = Vite, vitesse."
+      },
+      {
+        "id": "ln-k7c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small antelope\" in Lingala?",
+        "questionFr": "Comment dit-on « Petite antilope » en lingala ?",
+        "correctAnswer": "Mboloko",
+        "options": [
+          "Mbangu",
+          "Lolendo",
+          "Kopota mbangu",
+          "Mboloko"
+        ],
+        "explain": "\"Mboloko\" = Small antelope.",
+        "explainFr": "« Mboloko » = Petite antilope."
+      }
+    ]
+  },
+  {
+    "id": "ln-k7c-3",
+    "stageId": "lingala-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Liteya: the moral",
+    "titleFr": "Liteya : la morale",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7c3-q1",
+        "type": "multiple-choice",
+        "question": "What is the moral (liteya) of the race?",
+        "questionFr": "Quelle est la morale (liteya) de la course ?",
+        "correctAnswer": "Do not boast: cleverness and teamwork win",
+        "options": [
+          "Do not boast: cleverness and teamwork win",
+          "Tortoises are fast",
+          "Never run",
+          "Antelopes are bad"
+        ],
+        "correctAnswerFr": "Ne te vante pas : la ruse et l'entraide gagnent",
+        "optionsFr": [
+          "Ne te vante pas : la ruse et l'entraide gagnent",
+          "Les tortues sont rapides",
+          "Ne cours jamais",
+          "Les antilopes sont méchantes"
+        ]
+      },
+      {
+        "id": "ln-k7c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Liteya\" mean?",
+        "questionFr": "Que veut dire « Liteya » ?",
+        "correctAnswer": "Lesson, moral",
+        "options": [
+          "Lesson, moral",
+          "A clever person",
+          "To help one another",
+          "Love"
+        ],
+        "correctAnswerFr": "Leçon, morale",
+        "optionsFr": [
+          "Leçon, morale",
+          "Une personne intelligente",
+          "S'entraider",
+          "Amour"
+        ],
+        "explain": "\"Liteya\" = Lesson, moral.",
+        "explainFr": "« Liteya » = Leçon, morale."
+      },
+      {
+        "id": "ln-k7c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mayele\" mean?",
+        "questionFr": "Que veut dire « Mayele » ?",
+        "correctAnswer": "Cleverness",
+        "options": [
+          "Cleverness",
+          "A clever person",
+          "To help one another",
+          "Love"
+        ],
+        "correctAnswerFr": "Intelligence, ruse",
+        "optionsFr": [
+          "Intelligence, ruse",
+          "Une personne intelligente",
+          "S'entraider",
+          "Amour"
+        ],
+        "explain": "\"Mayele\" = Cleverness.",
+        "explainFr": "« Mayele » = Intelligence, ruse."
+      },
+      {
+        "id": "ln-k7c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kosalisana\" mean?",
+        "questionFr": "Que veut dire « Kosalisana » ?",
+        "correctAnswer": "To help one another",
+        "options": [
+          "Together",
+          "A clever person",
+          "Love",
+          "To help one another"
+        ],
+        "correctAnswerFr": "S'entraider",
+        "optionsFr": [
+          "Ensemble",
+          "Une personne intelligente",
+          "Amour",
+          "S'entraider"
+        ],
+        "explain": "\"Kosalisana\" = To help one another.",
+        "explainFr": "« Kosalisana » = S'entraider."
+      },
+      {
+        "id": "ln-k7c3-q5",
+        "type": "multiple-choice",
+        "question": "Koba's whole family helped. What is helping one another?",
+        "questionFr": "Toute la famille de Koba a aidé. Comment dit-on s'entraider ?",
+        "correctAnswer": "Kosalisana",
+        "options": [
+          "Kosalisana",
+          "Lolendo",
+          "Mbangu",
+          "Nsuka"
+        ]
+      },
+      {
+        "id": "ln-k7c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Moto ya mayele\" mean?",
+        "questionFr": "Que veut dire « Moto ya mayele » ?",
+        "correctAnswer": "A clever person",
+        "options": [
+          "Lesson, moral",
+          "To help one another",
+          "Love",
+          "A clever person"
+        ],
+        "correctAnswerFr": "Une personne intelligente",
+        "optionsFr": [
+          "Leçon, morale",
+          "S'entraider",
+          "Amour",
+          "Une personne intelligente"
+        ],
+        "explain": "\"Moto ya mayele\" = A clever person.",
+        "explainFr": "« Moto ya mayele » = Une personne intelligente."
+      },
+      {
+        "id": "ln-k7c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Elongo\" mean?",
+        "questionFr": "Que veut dire « Elongo » ?",
+        "correctAnswer": "Together",
+        "options": [
+          "Together",
+          "A clever person",
+          "Love",
+          "Lesson, moral"
+        ],
+        "correctAnswerFr": "Ensemble",
+        "optionsFr": [
+          "Ensemble",
+          "Une personne intelligente",
+          "Amour",
+          "Leçon, morale"
+        ],
+        "explain": "\"Elongo\" = Together.",
+        "explainFr": "« Elongo » = Ensemble."
+      },
+      {
+        "id": "ln-k7c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bolingo\" mean?",
+        "questionFr": "Que veut dire « Bolingo » ?",
+        "correctAnswer": "Love",
+        "options": [
+          "Love",
+          "A clever person",
+          "Cleverness",
+          "Together"
+        ],
+        "correctAnswerFr": "Amour",
+        "optionsFr": [
+          "Amour",
+          "Une personne intelligente",
+          "Intelligence, ruse",
+          "Ensemble"
+        ],
+        "explain": "\"Bolingo\" = Love.",
+        "explainFr": "« Bolingo » = Amour."
+      },
+      {
+        "id": "ln-k7c3-q9",
+        "type": "multiple-choice",
+        "question": "Even a slow tortoise can be a ...?",
+        "questionFr": "Même une tortue lente peut être une ... ?",
+        "correctAnswer": "Moto ya mayele",
+        "options": [
+          "Moto ya mayele",
+          "Mokonzi",
+          "Monganga",
+          "Moteki"
+        ]
+      },
+      {
+        "id": "ln-k7c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Together\" in Lingala?",
+        "questionFr": "Comment dit-on « Ensemble » en lingala ?",
+        "correctAnswer": "Elongo",
+        "options": [
+          "Mayele",
+          "Moto ya mayele",
+          "Elongo",
+          "Bolingo"
+        ],
+        "explain": "\"Elongo\" = Together.",
+        "explainFr": "« Elongo » = Ensemble."
+      },
+      {
+        "id": "ln-k7c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To help one another\" in Lingala?",
+        "questionFr": "Comment dit-on « S'entraider » en lingala ?",
+        "correctAnswer": "Kosalisana",
+        "options": [
+          "Bolingo",
+          "Elongo",
+          "Liteya",
+          "Kosalisana"
+        ],
+        "explain": "\"Kosalisana\" = To help one another.",
+        "explainFr": "« Kosalisana » = S'entraider."
+      },
+      {
+        "id": "ln-k7c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cleverness\" in Lingala?",
+        "questionFr": "Comment dit-on « Intelligence, ruse » en lingala ?",
+        "correctAnswer": "Mayele",
+        "options": [
+          "Liteya",
+          "Moto ya mayele",
+          "Mayele",
+          "Kosalisana"
+        ],
+        "explain": "\"Mayele\" = Cleverness.",
+        "explainFr": "« Mayele » = Intelligence, ruse."
+      },
+      {
+        "id": "ln-k7c3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tosalisana! Memela kitunga.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tosalisana! Memela kitunga. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Tosalisana\" = let us help each other: carry the basket.",
+        "explainFr": "« Tosalisana » = entraidons-nous : porte le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Tosalisana! Memela kitunga.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k7c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lesson, moral\" in Lingala?",
+        "questionFr": "Comment dit-on « Leçon, morale » en lingala ?",
+        "correctAnswer": "Liteya",
+        "options": [
+          "Elongo",
+          "Kosalisana",
+          "Mayele",
+          "Liteya"
+        ],
+        "explain": "\"Liteya\" = Lesson, moral.",
+        "explainFr": "« Liteya » = Leçon, morale."
+      },
+      {
+        "id": "ln-k7c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Lesson, moral\" in Lingala",
+        "questionFr": "Écris « Leçon, morale » en lingala",
+        "correctAnswer": "Liteya",
+        "explain": "\"Liteya\" = Lesson, moral.",
+        "explainFr": "« Liteya » = Leçon, morale."
+      },
+      {
+        "id": "ln-k7c3-q16",
+        "type": "type-answer",
+        "question": "Type \"Cleverness\" in Lingala",
+        "questionFr": "Écris « Intelligence, ruse » en lingala",
+        "correctAnswer": "Mayele",
+        "explain": "\"Mayele\" = Cleverness.",
+        "explainFr": "« Mayele » = Intelligence, ruse."
+      },
+      {
+        "id": "ln-k7c3-q17",
+        "type": "type-answer",
+        "question": "Type the Lingala word for \"together\".",
+        "questionFr": "Écris le mot lingala pour « ensemble ».",
+        "correctAnswer": "Elongo"
+      },
+      {
+        "id": "ln-k7c3-q18",
+        "type": "type-answer",
+        "question": "Type \"To help one another\" in Lingala",
+        "questionFr": "Écris « S'entraider » en lingala",
+        "correctAnswer": "Kosalisana",
+        "explain": "\"Kosalisana\" = To help one another.",
+        "explainFr": "« Kosalisana » = S'entraider."
+      },
+      {
+        "id": "ln-k7c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"A clever person\" in Lingala?",
+        "questionFr": "Comment dit-on « Une personne intelligente » en lingala ?",
+        "correctAnswer": "Moto ya mayele",
+        "options": [
+          "Mayele",
+          "Kosalisana",
+          "Moto ya mayele",
+          "Bolingo"
+        ],
+        "explain": "\"Moto ya mayele\" = A clever person.",
+        "explainFr": "« Moto ya mayele » = Une personne intelligente."
+      },
+      {
+        "id": "ln-k7c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love\" in Lingala?",
+        "questionFr": "Comment dit-on « Amour » en lingala ?",
+        "correctAnswer": "Bolingo",
+        "options": [
+          "Bolingo",
+          "Kosalisana",
+          "Moto ya mayele",
+          "Mayele"
+        ],
+        "explain": "\"Bolingo\" = Love.",
+        "explainFr": "« Bolingo » = Amour."
+      }
+    ]
+  },
+  {
+    "id": "ln-k7c-4",
+    "stageId": "lingala-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Lisapo esili: closing and telling your own",
+    "titleFr": "Lisapo esili : finir et raconter le tien",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7c4-q1",
+        "type": "multiple-choice",
+        "question": "Koko ends: \"Lisapo esili.\" What does he say?",
+        "questionFr": "Koko finit : « Lisapo esili. » Que dit-il ?",
+        "correctAnswer": "The tale is finished",
+        "options": [
+          "The tale is finished",
+          "Go to sleep now",
+          "Pay for the tale",
+          "Forget the tale"
+        ],
+        "correctAnswerFr": "Le conte est fini",
+        "optionsFr": [
+          "Le conte est fini",
+          "Dormez maintenant",
+          "Payez le conte",
+          "Oubliez le conte"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Lisapo esili!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ln-k7c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Lisapo esili\" mean?",
+        "questionFr": "Que veut dire « Lisapo esili » ?",
+        "correctAnswer": "The tale is finished",
+        "options": [
+          "Yours",
+          "Tell us",
+          "It is beautiful",
+          "The tale is finished"
+        ],
+        "correctAnswerFr": "Le conte est fini",
+        "optionsFr": [
+          "Le tien",
+          "Raconte-nous",
+          "C'est beau",
+          "Le conte est fini"
+        ],
+        "explain": "\"Lisapo esili\" = The tale is finished.",
+        "explainFr": "« Lisapo esili » = Le conte est fini."
+      },
+      {
+        "id": "ln-k7c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali kitoko\" mean?",
+        "questionFr": "Que veut dire « Ezali kitoko » ?",
+        "correctAnswer": "It is beautiful",
+        "options": [
+          "It is beautiful",
+          "Again",
+          "The tale is finished",
+          "Yours"
+        ],
+        "correctAnswerFr": "C'est beau",
+        "optionsFr": [
+          "C'est beau",
+          "Encore",
+          "Le conte est fini",
+          "Le tien"
+        ],
+        "explain": "\"Ezali kitoko\" = It is beautiful.",
+        "explainFr": "« Ezali kitoko » = C'est beau."
+      },
+      {
+        "id": "ln-k7c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Lobela biso\" mean?",
+        "questionFr": "Que veut dire « Lobela biso » ?",
+        "correctAnswer": "Tell us",
+        "options": [
+          "Yours",
+          "The tale is finished",
+          "Again",
+          "Tell us"
+        ],
+        "correctAnswerFr": "Raconte-nous",
+        "optionsFr": [
+          "Le tien",
+          "Le conte est fini",
+          "Encore",
+          "Raconte-nous"
+        ],
+        "explain": "\"Lobela biso\" = Tell us.",
+        "explainFr": "« Lobela biso » = Raconte-nous."
+      },
+      {
+        "id": "ln-k7c4-q5",
+        "type": "multiple-choice",
+        "question": "The children loved it: \"Lisusu! Lisusu!\" What do they want?",
+        "questionFr": "Les enfants ont adoré : « Lisusu ! Lisusu ! » Que veulent-ils ?",
+        "correctAnswer": "Again!",
+        "options": [
+          "Again!",
+          "Food!",
+          "Sleep!",
+          "Quiet!"
+        ],
+        "correctAnswerFr": "Encore !",
+        "optionsFr": [
+          "Encore !",
+          "À manger !",
+          "Dormir !",
+          "Silence !"
+        ]
+      },
+      {
+        "id": "ln-k7c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Oyo ya yo\" mean?",
+        "questionFr": "Que veut dire « Oyo ya yo » ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Tell us",
+          "Yours",
+          "The tale is finished",
+          "Again"
+        ],
+        "correctAnswerFr": "Le tien",
+        "optionsFr": [
+          "Raconte-nous",
+          "Le tien",
+          "Le conte est fini",
+          "Encore"
+        ],
+        "explain": "\"Oyo ya yo\" = Yours.",
+        "explainFr": "« Oyo ya yo » = Le tien."
+      },
+      {
+        "id": "ln-k7c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Na nsima\" mean?",
+        "questionFr": "Que veut dire « Na nsima » ?",
+        "correctAnswer": "After, afterwards",
+        "options": [
+          "It is beautiful",
+          "Again",
+          "After, afterwards",
+          "Yours"
+        ],
+        "correctAnswerFr": "Après",
+        "optionsFr": [
+          "C'est beau",
+          "Encore",
+          "Après",
+          "Le tien"
+        ],
+        "explain": "\"Na nsima\" = After, afterwards.",
+        "explainFr": "« Na nsima » = Après."
+      },
+      {
+        "id": "ln-k7c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Lisusu\" mean?",
+        "questionFr": "Que veut dire « Lisusu » ?",
+        "correctAnswer": "Again",
+        "options": [
+          "After, afterwards",
+          "Again",
+          "Tell us",
+          "The tale is finished"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Après",
+          "Encore",
+          "Raconte-nous",
+          "Le conte est fini"
+        ],
+        "explain": "\"Lisusu\" = Again.",
+        "explainFr": "« Lisusu » = Encore."
+      },
+      {
+        "id": "ln-k7c4-q9",
+        "type": "multiple-choice",
+        "question": "Koko: \"Sikoyo, lobela biso oyo ya yo!\" What should you do?",
+        "questionFr": "Koko : « Sikoyo, lobela biso oyo ya yo ! » Que dois-tu faire ?",
+        "correctAnswer": "Tell your own tale",
+        "options": [
+          "Tell your own tale",
+          "Go home",
+          "Eat",
+          "Dance"
+        ],
+        "correctAnswerFr": "Raconter ton conte",
+        "optionsFr": [
+          "Raconter ton conte",
+          "Rentrer",
+          "Manger",
+          "Danser"
+        ]
+      },
+      {
+        "id": "ln-k7c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"After, afterwards\" in Lingala?",
+        "questionFr": "Comment dit-on « Après » en lingala ?",
+        "correctAnswer": "Na nsima",
+        "options": [
+          "Na nsima",
+          "Lisusu",
+          "Lobela biso",
+          "Lisapo esili"
+        ],
+        "explain": "\"Na nsima\" = After, afterwards.",
+        "explainFr": "« Na nsima » = Après."
+      },
+      {
+        "id": "ln-k7c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell us\" in Lingala?",
+        "questionFr": "Comment dit-on « Raconte-nous » en lingala ?",
+        "correctAnswer": "Lobela biso",
+        "options": [
+          "Lisapo esili",
+          "Na nsima",
+          "Oyo ya yo",
+          "Lobela biso"
+        ],
+        "explain": "\"Lobela biso\" = Tell us.",
+        "explainFr": "« Lobela biso » = Raconte-nous."
+      },
+      {
+        "id": "ln-k7c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is beautiful\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est beau » en lingala ?",
+        "correctAnswer": "Ezali kitoko",
+        "options": [
+          "Na nsima",
+          "Oyo ya yo",
+          "Ezali kitoko",
+          "Lobela biso"
+        ],
+        "explain": "\"Ezali kitoko\" = It is beautiful.",
+        "explainFr": "« Ezali kitoko » = C'est beau."
+      },
+      {
+        "id": "ln-k7c4-q13",
+        "type": "multiple-choice",
+        "question": "How do you start your own tale?",
+        "questionFr": "Comment commences-tu ton conte ?",
+        "correctAnswer": "Kala kala...",
+        "options": [
+          "Kala kala...",
+          "Lisapo esili",
+          "Feti malamu",
+          "Lala malamu"
+        ]
+      },
+      {
+        "id": "ln-k7c4-q14",
+        "type": "type-answer",
+        "question": "Type \"The tale is finished\" in Lingala",
+        "questionFr": "Écris « Le conte est fini » en lingala",
+        "correctAnswer": "Lisapo esili",
+        "explain": "\"Lisapo esili\" = The tale is finished.",
+        "explainFr": "« Lisapo esili » = Le conte est fini."
+      },
+      {
+        "id": "ln-k7c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yours\" in Lingala?",
+        "questionFr": "Comment dit-on « Le tien » en lingala ?",
+        "correctAnswer": "Oyo ya yo",
+        "options": [
+          "Oyo ya yo",
+          "Lisusu",
+          "Ezali kitoko",
+          "Na nsima"
+        ],
+        "explain": "\"Oyo ya yo\" = Yours.",
+        "explainFr": "« Oyo ya yo » = Le tien."
+      },
+      {
+        "id": "ln-k7c4-q16",
+        "type": "type-answer",
+        "question": "Type \"Tell us\" in Lingala",
+        "questionFr": "Écris « Raconte-nous » en lingala",
+        "correctAnswer": "Lobela biso",
+        "explain": "\"Lobela biso\" = Tell us.",
+        "explainFr": "« Lobela biso » = Raconte-nous."
+      },
+      {
+        "id": "ln-k7c4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Fiston says: \"Lisapo na yo ezali kitoko! Bina!\"",
+        "questionFr": "Fais ce que dit Fiston : « Lisapo na yo ezali kitoko! Bina! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Your tale was great: dance!",
+        "explainFr": "Ton conte était super : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Lisapo na yo ezali kitoko! Bina!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ln-k7c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Again\" in Lingala?",
+        "questionFr": "Comment dit-on « Encore » en lingala ?",
+        "correctAnswer": "Lisusu",
+        "options": [
+          "Na nsima",
+          "Lobela biso",
+          "Lisusu",
+          "Lisapo esili"
+        ],
+        "explain": "\"Lisusu\" = Again.",
+        "explainFr": "« Lisusu » = Encore."
+      },
+      {
+        "id": "ln-k7c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"The tale is finished\" in Lingala?",
+        "questionFr": "Comment dit-on « Le conte est fini » en lingala ?",
+        "correctAnswer": "Lisapo esili",
+        "options": [
+          "Lisapo esili",
+          "Ezali kitoko",
+          "Oyo ya yo",
+          "Na nsima"
+        ],
+        "explain": "\"Lisapo esili\" = The tale is finished.",
+        "explainFr": "« Lisapo esili » = Le conte est fini."
+      },
+      {
+        "id": "ln-k7c4-q20",
+        "type": "type-answer",
+        "question": "Type \"It is beautiful\" in Lingala",
+        "questionFr": "Écris « C'est beau » en lingala",
+        "correctAnswer": "Ezali kitoko",
+        "explain": "\"Ezali kitoko\" = It is beautiful.",
+        "explainFr": "« Ezali kitoko » = C'est beau."
+      }
+    ]
+  },
+  {
+    "id": "ln-k7c-5",
+    "stageId": "lingala-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the tales chest",
+    "titleFr": "Révision : le coffre des contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7c5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Boyoka! Fanda.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Boyoka! Fanda. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Listen: sit down.",
+        "explainFr": "Écoutez : asseyez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Boyoka! Fanda.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k7c5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mayele\" mean?",
+        "questionFr": "Que veut dire « Mayele » ?",
+        "correctAnswer": "Cleverness",
+        "options": [
+          "Cleverness",
+          "A clever person",
+          "To help one another",
+          "Love"
+        ],
+        "correctAnswerFr": "Intelligence, ruse",
+        "optionsFr": [
+          "Intelligence, ruse",
+          "Une personne intelligente",
+          "S'entraider",
+          "Amour"
+        ],
+        "explain": "\"Mayele\" = Cleverness.",
+        "explainFr": "« Mayele » = Intelligence, ruse."
+      },
+      {
+        "id": "ln-k7c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bolingo\" mean?",
+        "questionFr": "Que veut dire « Bolingo » ?",
+        "correctAnswer": "Love",
+        "options": [
+          "Love",
+          "A clever person",
+          "Cleverness",
+          "Together"
+        ],
+        "correctAnswerFr": "Amour",
+        "optionsFr": [
+          "Amour",
+          "Une personne intelligente",
+          "Intelligence, ruse",
+          "Ensemble"
+        ],
+        "explain": "\"Bolingo\" = Love.",
+        "explainFr": "« Bolingo » = Amour."
+      },
+      {
+        "id": "ln-k7c5-q4",
+        "type": "type-answer",
+        "question": "Type \"Tell us\" in Lingala",
+        "questionFr": "Écris « Raconte-nous » en lingala",
+        "correctAnswer": "Lobela biso",
+        "explain": "\"Lobela biso\" = Tell us.",
+        "explainFr": "« Lobela biso » = Raconte-nous."
+      },
+      {
+        "id": "ln-k7c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Lisapo esili\" mean?",
+        "questionFr": "Que veut dire « Lisapo esili » ?",
+        "correctAnswer": "The tale is finished",
+        "options": [
+          "Yours",
+          "Tell us",
+          "It is beautiful",
+          "The tale is finished"
+        ],
+        "correctAnswerFr": "Le conte est fini",
+        "optionsFr": [
+          "Le tien",
+          "Raconte-nous",
+          "C'est beau",
+          "Le conte est fini"
+        ],
+        "explain": "\"Lisapo esili\" = The tale is finished.",
+        "explainFr": "« Lisapo esili » = Le conte est fini."
+      },
+      {
+        "id": "ln-k7c5-q6",
+        "type": "multiple-choice",
+        "question": "Mboloko boasted. What is boasting called?",
+        "questionFr": "Mboloko s'est vanté. Comment dit-on vantardise ?",
+        "correctAnswer": "Lolendo",
+        "options": [
+          "Lolendo",
+          "Mbangu",
+          "Nsuka",
+          "Mayele"
+        ]
+      },
+      {
+        "id": "ln-k7c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nsuka\" mean?",
+        "questionFr": "Que veut dire « Nsuka » ?",
+        "correctAnswer": "The end, finish line",
+        "options": [
+          "To run a race",
+          "Pride, boasting",
+          "The end, finish line",
+          "Small antelope"
+        ],
+        "correctAnswerFr": "La fin, l'arrivée",
+        "optionsFr": [
+          "Faire la course",
+          "Orgueil, vantardise",
+          "La fin, l'arrivée",
+          "Petite antilope"
+        ],
+        "explain": "\"Nsuka\" = The end, finish line.",
+        "explainFr": "« Nsuka » = La fin, l'arrivée."
+      },
+      {
+        "id": "ln-k7c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell us\" in Lingala?",
+        "questionFr": "Comment dit-on « Raconte-nous » en lingala ?",
+        "correctAnswer": "Lobela biso",
+        "options": [
+          "Lisapo esili",
+          "Na nsima",
+          "Oyo ya yo",
+          "Lobela biso"
+        ],
+        "explain": "\"Lobela biso\" = Tell us.",
+        "explainFr": "« Lobela biso » = Raconte-nous."
+      },
+      {
+        "id": "ln-k7c5-q9",
+        "type": "multiple-choice",
+        "question": "Show Kiese the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kiese. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Mboloko runs: straight down the road!",
+        "explainFr": "Mboloko court : tout droit sur la route !",
+        "place": {
+          "kind": "road",
+          "line": "Mboloko apoti mbangu, kende sembo!"
+        }
+      },
+      {
+        "id": "ln-k7c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Long, long ago\" in Lingala?",
+        "questionFr": "Comment dit-on « Il y a très longtemps » en lingala ?",
+        "correctAnswer": "Kala kala",
+        "options": [
+          "Yoka",
+          "Lisapo",
+          "Masapo",
+          "Kala kala"
+        ],
+        "explain": "\"Kala kala...\" = long, long ago: how a tale begins.",
+        "explainFr": "« Kala kala... » = il y a très longtemps : le début d'un conte."
+      },
+      {
+        "id": "ln-k7c5-q11",
+        "type": "type-answer",
+        "question": "Type \"A tale, story\" in Lingala",
+        "questionFr": "Écris « Un conte » en lingala",
+        "correctAnswer": "Lisapo",
+        "explain": "\"Lisapo\" = a tale, \"masapo\" = tales.",
+        "explainFr": "« Lisapo » = un conte, « masapo » = des contes."
+      },
+      {
+        "id": "ln-k7c5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Fiston says: \"Lisapo na yo ezali kitoko! Bina!\"",
+        "questionFr": "Fais ce que dit Fiston : « Lisapo na yo ezali kitoko! Bina! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Your tale was great: dance!",
+        "explainFr": "Ton conte était super : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Lisapo na yo ezali kitoko! Bina!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "ln-k7c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Kopota mbangu\" mean?",
+        "questionFr": "Que veut dire « Kopota mbangu » ?",
+        "correctAnswer": "To run a race",
+        "options": [
+          "He won",
+          "Small antelope",
+          "Fast, speed",
+          "To run a race"
+        ],
+        "correctAnswerFr": "Faire la course",
+        "optionsFr": [
+          "Il a gagné",
+          "Petite antilope",
+          "Vite, vitesse",
+          "Faire la course"
+        ],
+        "explain": "\"Kopota mbangu\" = to run fast, to race.",
+        "explainFr": "« Kopota mbangu » = courir vite, faire la course."
+      },
+      {
+        "id": "ln-k7c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Elongo\" mean?",
+        "questionFr": "Que veut dire « Elongo » ?",
+        "correctAnswer": "Together",
+        "options": [
+          "Together",
+          "A clever person",
+          "Love",
+          "Lesson, moral"
+        ],
+        "correctAnswerFr": "Ensemble",
+        "optionsFr": [
+          "Ensemble",
+          "Une personne intelligente",
+          "Amour",
+          "Leçon, morale"
+        ],
+        "explain": "\"Elongo\" = Together.",
+        "explainFr": "« Elongo » = Ensemble."
+      },
+      {
+        "id": "ln-k7c5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tosalisana! Memela kitunga.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tosalisana! Memela kitunga. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Tosalisana\" = let us help each other: carry the basket.",
+        "explainFr": "« Tosalisana » = entraidons-nous : porte le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Tosalisana! Memela kitunga.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k7c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Mbangu\" mean?",
+        "questionFr": "Que veut dire « Mbangu » ?",
+        "correctAnswer": "Fast, speed",
+        "options": [
+          "The end, finish line",
+          "He won",
+          "To run a race",
+          "Fast, speed"
+        ],
+        "correctAnswerFr": "Vite, vitesse",
+        "optionsFr": [
+          "La fin, l'arrivée",
+          "Il a gagné",
+          "Faire la course",
+          "Vite, vitesse"
+        ],
+        "explain": "\"Mbangu\" = Fast, speed.",
+        "explainFr": "« Mbangu » = Vite, vitesse."
+      },
+      {
+        "id": "ln-k7c5-q17",
+        "type": "multiple-choice",
+        "question": "What are \"masapo\"?",
+        "questionFr": "Que sont les « masapo » ?",
+        "correctAnswer": "Folk tales",
+        "options": [
+          "Folk tales",
+          "Sayings",
+          "Songs",
+          "Drums"
+        ],
+        "correctAnswerFr": "Les contes",
+        "optionsFr": [
+          "Les contes",
+          "Les proverbes",
+          "Les chants",
+          "Les tambours"
+        ]
+      },
+      {
+        "id": "ln-k7c5-q18",
+        "type": "multiple-choice",
+        "question": "The children loved it: \"Lisusu! Lisusu!\" What do they want?",
+        "questionFr": "Les enfants ont adoré : « Lisusu ! Lisusu ! » Que veulent-ils ?",
+        "correctAnswer": "Again!",
+        "options": [
+          "Again!",
+          "Food!",
+          "Sleep!",
+          "Quiet!"
+        ],
+        "correctAnswerFr": "Encore !",
+        "optionsFr": [
+          "Encore !",
+          "À manger !",
+          "Dormir !",
+          "Silence !"
+        ]
+      },
+      {
+        "id": "ln-k7c5-q19",
+        "type": "multiple-choice",
+        "question": "What is the moral (liteya) of the race?",
+        "questionFr": "Quelle est la morale (liteya) de la course ?",
+        "correctAnswer": "Do not boast: cleverness and teamwork win",
+        "options": [
+          "Do not boast: cleverness and teamwork win",
+          "Tortoises are fast",
+          "Never run",
+          "Antelopes are bad"
+        ],
+        "correctAnswerFr": "Ne te vante pas : la ruse et l'entraide gagnent",
+        "optionsFr": [
+          "Ne te vante pas : la ruse et l'entraide gagnent",
+          "Les tortues sont rapides",
+          "Ne cours jamais",
+          "Les antilopes sont méchantes"
+        ]
+      },
+      {
+        "id": "ln-k7c5-q20",
+        "type": "type-answer",
+        "question": "Type \"Tales, folk tales\" in Lingala",
+        "questionFr": "Écris « Contes » en lingala",
+        "correctAnswer": "Masapo",
+        "explain": "\"Masapo\" = Tales, folk tales.",
+        "explainFr": "« Masapo » = Contes."
+      }
+    ]
+  },
+  {
+    "id": "ln-k7c-6",
+    "stageId": "lingala-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Tales by the fire",
+    "titleFr": "Contes au coin du feu",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7c6-q1",
+        "type": "multiple-choice",
+        "question": "After the festival, everyone sits by the fire. Koko: \"Boyoka!\" What comes?",
+        "questionFr": "Après la fête, tout le monde est près du feu. Koko : « Boyoka ! » Que vient-il ?",
+        "correctAnswer": "A tale",
+        "options": [
+          "A tale",
+          "A meal",
+          "A drum",
+          "A test"
+        ],
+        "correctAnswerFr": "Un conte",
+        "optionsFr": [
+          "Un conte",
+          "Un repas",
+          "Un tambour",
+          "Une épreuve"
+        ]
+      },
+      {
+        "id": "ln-k7c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you start your own tale?",
+        "questionFr": "Comment commences-tu ton conte ?",
+        "correctAnswer": "Kala kala...",
+        "options": [
+          "Kala kala...",
+          "Lisapo esili",
+          "Feti malamu",
+          "Lala malamu"
+        ]
+      },
+      {
+        "id": "ln-k7c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"One day\" in Lingala?",
+        "questionFr": "Comment dit-on « Un jour » en lingala ?",
+        "correctAnswer": "Mokolo moko",
+        "options": [
+          "Yoka",
+          "Koba",
+          "Mokolo moko",
+          "Masapo"
+        ],
+        "explain": "\"Mokolo moko\" = One day.",
+        "explainFr": "« Mokolo moko » = Un jour."
+      },
+      {
+        "id": "ln-k7c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Boyoka! Fanda.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Boyoka! Fanda. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the tale.",
+        "explainFr": "Assieds-toi pour le conte.",
+        "act": {
+          "scene": "obi",
+          "line": "Boyoka! Fanda.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k7c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Elongo\" mean?",
+        "questionFr": "Que veut dire « Elongo » ?",
+        "correctAnswer": "Together",
+        "options": [
+          "Together",
+          "A clever person",
+          "Love",
+          "Lesson, moral"
+        ],
+        "correctAnswerFr": "Ensemble",
+        "optionsFr": [
+          "Ensemble",
+          "Une personne intelligente",
+          "Amour",
+          "Leçon, morale"
+        ],
+        "explain": "\"Elongo\" = Together.",
+        "explainFr": "« Elongo » = Ensemble."
+      },
+      {
+        "id": "ln-k7c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tortoise\" in Lingala?",
+        "questionFr": "Comment dit-on « Tortue » en lingala ?",
+        "correctAnswer": "Koba",
+        "options": [
+          "Kala kala",
+          "Mokolo moko",
+          "Koba",
+          "Lisapo"
+        ],
+        "explain": "\"Koba\" = Tortoise.",
+        "explainFr": "« Koba » = Tortue."
+      },
+      {
+        "id": "ln-k7c6-q7",
+        "type": "multiple-choice",
+        "question": "Koko opens the tale. What does he say?",
+        "questionFr": "Koko ouvre le conte. Que dit-il ?",
+        "correctAnswer": "Kala kala...",
+        "options": [
+          "Kala kala...",
+          "Lisapo esili",
+          "Bravo",
+          "Nakokita awa"
+        ]
+      },
+      {
+        "id": "ln-k7c6-q8",
+        "type": "type-answer",
+        "question": "Type \"Small antelope\" in Lingala",
+        "questionFr": "Écris « Petite antilope » en lingala",
+        "correctAnswer": "Mboloko",
+        "explain": "\"Mboloko\" = Small antelope.",
+        "explainFr": "« Mboloko » = Petite antilope."
+      },
+      {
+        "id": "ln-k7c6-q9",
+        "type": "type-answer",
+        "question": "Type \"Cleverness\" in Lingala",
+        "questionFr": "Écris « Intelligence, ruse » en lingala",
+        "correctAnswer": "Mayele",
+        "explain": "\"Mayele\" = Cleverness.",
+        "explainFr": "« Mayele » = Intelligence, ruse."
+      },
+      {
+        "id": "ln-k7c6-q10",
+        "type": "multiple-choice",
+        "question": "In the tale, who helps Koba win?",
+        "questionFr": "Dans le conte, qui aide Koba à gagner ?",
+        "correctAnswer": "His relatives",
+        "options": [
+          "His relatives",
+          "Mboloko",
+          "The chief",
+          "The goat"
+        ],
+        "correctAnswerFr": "Sa famille",
+        "optionsFr": [
+          "Sa famille",
+          "Mboloko",
+          "Le chef",
+          "La chèvre"
+        ]
+      },
+      {
+        "id": "ln-k7c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali kitoko\" mean?",
+        "questionFr": "Que veut dire « Ezali kitoko » ?",
+        "correctAnswer": "It is beautiful",
+        "options": [
+          "It is beautiful",
+          "Again",
+          "The tale is finished",
+          "Yours"
+        ],
+        "correctAnswerFr": "C'est beau",
+        "optionsFr": [
+          "C'est beau",
+          "Encore",
+          "Le conte est fini",
+          "Le tien"
+        ],
+        "explain": "\"Ezali kitoko\" = It is beautiful.",
+        "explainFr": "« Ezali kitoko » = C'est beau."
+      },
+      {
+        "id": "ln-k7c6-q12",
+        "type": "multiple-choice",
+        "question": "Koko: \"Sikoyo, lobela biso oyo ya yo!\" What should you do?",
+        "questionFr": "Koko : « Sikoyo, lobela biso oyo ya yo ! » Que dois-tu faire ?",
+        "correctAnswer": "Tell your own tale",
+        "options": [
+          "Tell your own tale",
+          "Go home",
+          "Eat",
+          "Dance"
+        ],
+        "correctAnswerFr": "Raconter ton conte",
+        "optionsFr": [
+          "Raconter ton conte",
+          "Rentrer",
+          "Manger",
+          "Danser"
+        ]
+      },
+      {
+        "id": "ln-k7c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tosalisana! Memela kitunga.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tosalisana! Memela kitunga. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Help one another.",
+        "explainFr": "Entraidez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Tosalisana! Memela kitunga.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k7c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Kopota mbangu\" mean?",
+        "questionFr": "Que veut dire « Kopota mbangu » ?",
+        "correctAnswer": "To run a race",
+        "options": [
+          "He won",
+          "Small antelope",
+          "Fast, speed",
+          "To run a race"
+        ],
+        "correctAnswerFr": "Faire la course",
+        "optionsFr": [
+          "Il a gagné",
+          "Petite antilope",
+          "Vite, vitesse",
+          "Faire la course"
+        ],
+        "explain": "\"Kopota mbangu\" = to run fast, to race.",
+        "explainFr": "« Kopota mbangu » = courir vite, faire la course."
+      },
+      {
+        "id": "ln-k7c6-q15",
+        "type": "multiple-choice",
+        "question": "Koko starts: \"Kala kala...\" What does it say?",
+        "questionFr": "Koko commence : « Kala kala... » Que dit-il ?",
+        "correctAnswer": "Long, long ago",
+        "options": [
+          "Long, long ago",
+          "This is true",
+          "Go to sleep",
+          "Happy festival"
+        ],
+        "correctAnswerFr": "Il y a très longtemps",
+        "optionsFr": [
+          "Il y a très longtemps",
+          "C'est vrai",
+          "Allez dormir",
+          "Bonne fête"
+        ]
+      },
+      {
+        "id": "ln-k7c6-q16",
+        "type": "multiple-choice",
+        "question": "Koko closes the tale. What does he say?",
+        "questionFr": "Koko termine le conte. Que dit-il ?",
+        "correctAnswer": "Lisapo esili",
+        "options": [
+          "Lisapo esili",
+          "Kala kala",
+          "Mokolo moko",
+          "Boyoka"
+        ]
+      },
+      {
+        "id": "ln-k7c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Alongi\" mean?",
+        "questionFr": "Que veut dire « Alongi » ?",
+        "correctAnswer": "He won",
+        "options": [
+          "Pride, boasting",
+          "He won",
+          "The end, finish line",
+          "Fast, speed"
+        ],
+        "correctAnswerFr": "Il a gagné",
+        "optionsFr": [
+          "Orgueil, vantardise",
+          "Il a gagné",
+          "La fin, l'arrivée",
+          "Vite, vitesse"
+        ],
+        "explain": "\"Alongi\" = He won.",
+        "explainFr": "« Alongi » = Il a gagné."
+      },
+      {
+        "id": "ln-k7c6-q18",
+        "type": "multiple-choice",
+        "question": "The children loved it: \"Lisusu! Lisusu!\" What do they want?",
+        "questionFr": "Les enfants ont adoré : « Lisusu ! Lisusu ! » Que veulent-ils ?",
+        "correctAnswer": "Again!",
+        "options": [
+          "Again!",
+          "Food!",
+          "Sleep!",
+          "Quiet!"
+        ],
+        "correctAnswerFr": "Encore !",
+        "optionsFr": [
+          "Encore !",
+          "À manger !",
+          "Dormir !",
+          "Silence !"
+        ]
+      },
+      {
+        "id": "ln-k7c6-q19",
+        "type": "type-answer",
+        "question": "Type the Lingala word for \"together\".",
+        "questionFr": "Écris le mot lingala pour « ensemble ».",
+        "correctAnswer": "Elongo"
+      },
+      {
+        "id": "ln-k7c6-q20",
+        "type": "type-answer",
+        "question": "Type \"To help one another\" in Lingala",
+        "questionFr": "Écris « S'entraider » en lingala",
+        "correctAnswer": "Kosalisana",
+        "explain": "\"Kosalisana\" = To help one another.",
+        "explainFr": "« Kosalisana » = S'entraider."
+      }
+    ]
+  },
+  {
+    "id": "ln-k7c-7",
+    "stageId": "lingala-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The tale test",
+    "titleFr": "L'épreuve des contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k7c7-q1",
+        "type": "multiple-choice",
+        "question": "The tale test. How did slow Koba beat fast Mboloko?",
+        "questionFr": "L'épreuve des contes. Comment la lente Koba a-t-elle battu le rapide Mboloko ?",
+        "correctAnswer": "His family stood along the road",
+        "options": [
+          "His family stood along the road",
+          "He ran faster",
+          "Mboloko fell asleep",
+          "The chief helped"
+        ],
+        "correctAnswerFr": "Sa famille était le long de la route",
+        "optionsFr": [
+          "Sa famille était le long de la route",
+          "Il a couru plus vite",
+          "Mboloko s'est endormi",
+          "Le chef a aidé"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Koba alongi ndenge nini?"
+        }
+      },
+      {
+        "id": "ln-k7c7-m1",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Boyoka! Fanda.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Boyoka! Fanda. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the tale.",
+        "explainFr": "Assieds-toi pour le conte.",
+        "act": {
+          "scene": "obi",
+          "line": "Boyoka! Fanda.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k7c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"A clever person\" in Lingala?",
+        "questionFr": "Comment dit-on « Une personne intelligente » en lingala ?",
+        "correctAnswer": "Moto ya mayele",
+        "options": [
+          "Mayele",
+          "Kosalisana",
+          "Moto ya mayele",
+          "Bolingo"
+        ],
+        "explain": "\"Moto ya mayele\" = A clever person.",
+        "explainFr": "« Moto ya mayele » = Une personne intelligente."
+      },
+      {
+        "id": "ln-k7c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"One day\" in Lingala?",
+        "questionFr": "Comment dit-on « Un jour » en lingala ?",
+        "correctAnswer": "Mokolo moko",
+        "options": [
+          "Yoka",
+          "Koba",
+          "Mokolo moko",
+          "Masapo"
+        ],
+        "explain": "\"Mokolo moko\" = One day.",
+        "explainFr": "« Mokolo moko » = Un jour."
+      },
+      {
+        "id": "ln-k7c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cleverness\" in Lingala?",
+        "questionFr": "Comment dit-on « Intelligence, ruse » en lingala ?",
+        "correctAnswer": "Mayele",
+        "options": [
+          "Liteya",
+          "Moto ya mayele",
+          "Mayele",
+          "Kosalisana"
+        ],
+        "explain": "\"Mayele\" = Cleverness.",
+        "explainFr": "« Mayele » = Intelligence, ruse."
+      },
+      {
+        "id": "ln-k7c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Lisapo esili\" mean?",
+        "questionFr": "Que veut dire « Lisapo esili » ?",
+        "correctAnswer": "The tale is finished",
+        "options": [
+          "Yours",
+          "Tell us",
+          "It is beautiful",
+          "The tale is finished"
+        ],
+        "correctAnswerFr": "Le conte est fini",
+        "optionsFr": [
+          "Le tien",
+          "Raconte-nous",
+          "C'est beau",
+          "Le conte est fini"
+        ],
+        "explain": "\"Lisapo esili\" = The tale is finished.",
+        "explainFr": "« Lisapo esili » = Le conte est fini."
+      },
+      {
+        "id": "ln-k7c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Oyo ya yo\" mean?",
+        "questionFr": "Que veut dire « Oyo ya yo » ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Tell us",
+          "Yours",
+          "The tale is finished",
+          "Again"
+        ],
+        "correctAnswerFr": "Le tien",
+        "optionsFr": [
+          "Raconte-nous",
+          "Le tien",
+          "Le conte est fini",
+          "Encore"
+        ],
+        "explain": "\"Oyo ya yo\" = Yours.",
+        "explainFr": "« Oyo ya yo » = Le tien."
+      },
+      {
+        "id": "ln-k7c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Mayele\" mean?",
+        "questionFr": "Que veut dire « Mayele » ?",
+        "correctAnswer": "Cleverness",
+        "options": [
+          "Cleverness",
+          "A clever person",
+          "To help one another",
+          "Love"
+        ],
+        "correctAnswerFr": "Intelligence, ruse",
+        "optionsFr": [
+          "Intelligence, ruse",
+          "Une personne intelligente",
+          "S'entraider",
+          "Amour"
+        ],
+        "explain": "\"Mayele\" = Cleverness.",
+        "explainFr": "« Mayele » = Intelligence, ruse."
+      },
+      {
+        "id": "ln-k7c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Koba\" mean?",
+        "questionFr": "Que veut dire « Koba » ?",
+        "correctAnswer": "Tortoise",
+        "options": [
+          "Tales, folk tales",
+          "One day",
+          "Long, long ago",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Tortue",
+        "optionsFr": [
+          "Contes",
+          "Un jour",
+          "Il y a très longtemps",
+          "Tortue"
+        ],
+        "explain": "\"Koba\" = Tortoise.",
+        "explainFr": "« Koba » = Tortue."
+      },
+      {
+        "id": "ln-k7c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Alongi\" mean?",
+        "questionFr": "Que veut dire « Alongi » ?",
+        "correctAnswer": "He won",
+        "options": [
+          "Pride, boasting",
+          "He won",
+          "The end, finish line",
+          "Fast, speed"
+        ],
+        "correctAnswerFr": "Il a gagné",
+        "optionsFr": [
+          "Orgueil, vantardise",
+          "Il a gagné",
+          "La fin, l'arrivée",
+          "Vite, vitesse"
+        ],
+        "explain": "\"Alongi\" = He won.",
+        "explainFr": "« Alongi » = Il a gagné."
+      },
+      {
+        "id": "ln-k7c7-m10",
+        "type": "multiple-choice",
+        "question": "What is the moral (liteya) of the race?",
+        "questionFr": "Quelle est la morale (liteya) de la course ?",
+        "correctAnswer": "Do not boast: cleverness and teamwork win",
+        "options": [
+          "Do not boast: cleverness and teamwork win",
+          "Tortoises are fast",
+          "Never run",
+          "Antelopes are bad"
+        ],
+        "correctAnswerFr": "Ne te vante pas : la ruse et l'entraide gagnent",
+        "optionsFr": [
+          "Ne te vante pas : la ruse et l'entraide gagnent",
+          "Les tortues sont rapides",
+          "Ne cours jamais",
+          "Les antilopes sont méchantes"
+        ]
+      },
+      {
+        "id": "ln-k7c7-m11",
+        "type": "type-answer",
+        "question": "Type \"Fast, speed\" in Lingala",
+        "questionFr": "Écris « Vite, vitesse » en lingala",
+        "correctAnswer": "Mbangu",
+        "explain": "\"Mbangu\" = Fast, speed.",
+        "explainFr": "« Mbangu » = Vite, vitesse."
+      },
+      {
+        "id": "ln-k7c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"He won\" in Lingala?",
+        "questionFr": "Comment dit-on « Il a gagné » en lingala ?",
+        "correctAnswer": "Alongi",
+        "options": [
+          "Nsuka",
+          "Lolendo",
+          "Alongi",
+          "Mbangu"
+        ],
+        "explain": "\"Alongi\" = He won.",
+        "explainFr": "« Alongi » = Il a gagné."
+      },
+      {
+        "id": "ln-k7c7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Na nsima\" mean?",
+        "questionFr": "Que veut dire « Na nsima » ?",
+        "correctAnswer": "After, afterwards",
+        "options": [
+          "It is beautiful",
+          "Again",
+          "After, afterwards",
+          "Yours"
+        ],
+        "correctAnswerFr": "Après",
+        "optionsFr": [
+          "C'est beau",
+          "Encore",
+          "Après",
+          "Le tien"
+        ],
+        "explain": "\"Na nsima\" = After, afterwards.",
+        "explainFr": "« Na nsima » = Après."
+      },
+      {
+        "id": "ln-k7c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tortoise\" in Lingala?",
+        "questionFr": "Comment dit-on « Tortue » en lingala ?",
+        "correctAnswer": "Koba",
+        "options": [
+          "Kala kala",
+          "Mokolo moko",
+          "Koba",
+          "Lisapo"
+        ],
+        "explain": "\"Koba\" = Tortoise.",
+        "explainFr": "« Koba » = Tortue."
+      },
+      {
+        "id": "ln-k7c7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"The end, finish line\" in Lingala?",
+        "questionFr": "Comment dit-on « La fin, l'arrivée » en lingala ?",
+        "correctAnswer": "Nsuka",
+        "options": [
+          "Nsuka",
+          "Alongi",
+          "Kopota mbangu",
+          "Lolendo"
+        ],
+        "explain": "\"Nsuka\" = The end, finish line.",
+        "explainFr": "« Nsuka » = La fin, l'arrivée."
+      },
+      {
+        "id": "ln-k7c7-m16",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tosalisana! Memela kitunga.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tosalisana! Memela kitunga. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Help one another.",
+        "explainFr": "Entraidez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Tosalisana! Memela kitunga.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k7c7-m17",
+        "type": "type-answer",
+        "question": "Type \"Long, long ago\" in Lingala",
+        "questionFr": "Écris « Il y a très longtemps » en lingala",
+        "correctAnswer": "Kala kala",
+        "explain": "\"Kala kala...\" = long, long ago: how a tale begins.",
+        "explainFr": "« Kala kala... » = il y a très longtemps : le début d'un conte."
+      },
+      {
+        "id": "ln-k7c7-m18",
+        "type": "multiple-choice",
+        "question": "The children loved it: \"Lisusu! Lisusu!\" What do they want?",
+        "questionFr": "Les enfants ont adoré : « Lisusu ! Lisusu ! » Que veulent-ils ?",
+        "correctAnswer": "Again!",
+        "options": [
+          "Again!",
+          "Food!",
+          "Sleep!",
+          "Quiet!"
+        ],
+        "correctAnswerFr": "Encore !",
+        "optionsFr": [
+          "Encore !",
+          "À manger !",
+          "Dormir !",
+          "Silence !"
+        ]
+      },
+      {
+        "id": "ln-k7c7-q20",
+        "type": "multiple-choice",
+        "question": "Koko: \"Oyebi kolobela masapo malamu!\" What are you?",
+        "questionFr": "Koko : « Oyebi kolobela masapo malamu ! » Que es-tu ?",
+        "correctAnswer": "A good storyteller",
+        "options": [
+          "A good storyteller",
+          "A tortoise",
+          "A drummer",
+          "A cook"
+        ],
+        "correctAnswerFr": "Un bon conteur",
+        "optionsFr": [
+          "Un bon conteur",
+          "Une tortue",
+          "Un tambourineur",
+          "Un cuisinier"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Oyebi kolobela masapo malamu!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-7
+  // <<< new course end
+  // Stage 1, Mission 1: Basic Greetings
+  // Stage 1, Mission 2: Common Phrases
 ];
