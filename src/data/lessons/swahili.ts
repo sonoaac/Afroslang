@@ -3,7 +3,7 @@ import { Lesson } from '../../types';
 type RawLesson = Omit<Lesson, 'stageId' | 'lessonNumber'> & { level?: number };
 
 // The new Swahili course (12/13, notes/swahili-plan.md), written by art/lessons/swahili_*.py between the markers.
-// Until every stage is built, the old structured course (swahili-structured.ts) fills the stages after it (index.ts).
+// All 7 stages are built (147 lessons); the old structured course (swahili-structured.ts) was removed 12/13 (git history).
 export const swahiliLessons: Array<RawLesson | Lesson> = [
   // >>> new course (art/lessons/swahili_*.py): stage blocks in order
   // >>> stage-1 (art/lessons/swahili_stage1.py)
@@ -48656,5 +48656,7701 @@ export const swahiliLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-6
+  // >>> stage-7 (art/lessons/swahili_stage7.py)
+  {
+    "id": "sw-k7a-1",
+    "stageId": "swahili-stage-7",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Tamasha la Lamu: the festival",
+    "titleFr": "Tamasha la Lamu : le festival",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7a1-q1",
+        "type": "multiple-choice",
+        "question": "The town is full of people and flags. Mzee Bakari: \"Leo ni Tamasha la Lamu!\" What is today?",
+        "questionFr": "La ville est pleine de gens et de drapeaux. Mzee Bakari : « Leo ni Tamasha la Lamu ! » Qu'est-ce aujourd'hui ?",
+        "correctAnswer": "The Lamu festival",
+        "options": [
+          "The Lamu festival",
+          "A school test",
+          "Market day",
+          "A rainy day"
+        ],
+        "correctAnswerFr": "Le festival de Lamu",
+        "optionsFr": [
+          "Le festival de Lamu",
+          "Un examen",
+          "Jour de marché",
+          "Un jour de pluie"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Leo ni Tamasha la Lamu!",
+          "wave": true,
+          "reply": "Twende!"
+        }
+      },
+      {
+        "id": "sw-k7a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sikukuu\" mean?",
+        "questionFr": "Que veut dire « Sikukuu » ?",
+        "correctAnswer": "Festival, holiday",
+        "options": [
+          "Winner",
+          "Congratulations",
+          "Race, competition",
+          "Festival, holiday"
+        ],
+        "correctAnswerFr": "Fête, jour férié",
+        "optionsFr": [
+          "Gagnant",
+          "Félicitations",
+          "Course, concours",
+          "Fête, jour férié"
+        ],
+        "explain": "\"Sikukuu\" = Festival, holiday.",
+        "explainFr": "« Sikukuu » = Fête, jour férié."
+      },
+      {
+        "id": "sw-k7a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tamasha\" mean?",
+        "questionFr": "Que veut dire « Tamasha » ?",
+        "correctAnswer": "Show, festival",
+        "options": [
+          "Winner",
+          "Festival, holiday",
+          "Show, festival",
+          "Race, competition"
+        ],
+        "correctAnswerFr": "Spectacle, festival",
+        "optionsFr": [
+          "Gagnant",
+          "Fête, jour férié",
+          "Spectacle, festival",
+          "Course, concours"
+        ],
+        "explain": "\"Tamasha la Lamu\" = the Lamu Cultural Festival, every year in November.",
+        "explainFr": "« Tamasha la Lamu » = le festival culturel de Lamu, chaque année en novembre."
+      },
+      {
+        "id": "sw-k7a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mashindano\" mean?",
+        "questionFr": "Que veut dire « Mashindano » ?",
+        "correctAnswer": "Race, competition",
+        "options": [
+          "Race, competition",
+          "Winner",
+          "Festival, holiday",
+          "Show, festival"
+        ],
+        "correctAnswerFr": "Course, concours",
+        "optionsFr": [
+          "Course, concours",
+          "Gagnant",
+          "Fête, jour férié",
+          "Spectacle, festival"
+        ],
+        "explain": "\"Mashindano\" = Race, competition.",
+        "explainFr": "« Mashindano » = Course, concours."
+      },
+      {
+        "id": "sw-k7a1-q5",
+        "type": "multiple-choice",
+        "question": "Big wooden boats race across the bay. Which race is it?",
+        "questionFr": "De grands bateaux en bois font la course dans la baie. Quelle course est-ce ?",
+        "correctAnswer": "Mashindano ya jahazi",
+        "options": [
+          "Mashindano ya jahazi",
+          "Mashindano ya punda",
+          "Mashindano ya kuku",
+          "Mashindano ya basi"
+        ]
+      },
+      {
+        "id": "sw-k7a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Shinda\" mean?",
+        "questionFr": "Que veut dire « Shinda » ?",
+        "correctAnswer": "Win",
+        "options": [
+          "Race, competition",
+          "Win",
+          "Congratulations",
+          "Winner"
+        ],
+        "correctAnswerFr": "Gagner",
+        "optionsFr": [
+          "Course, concours",
+          "Gagner",
+          "Félicitations",
+          "Gagnant"
+        ],
+        "explain": "\"Shinda\" = Win.",
+        "explainFr": "« Shinda » = Gagner."
+      },
+      {
+        "id": "sw-k7a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mshindi\" mean?",
+        "questionFr": "Que veut dire « Mshindi » ?",
+        "correctAnswer": "Winner",
+        "options": [
+          "Winner",
+          "Congratulations",
+          "Festival, holiday",
+          "Show, festival"
+        ],
+        "correctAnswerFr": "Gagnant",
+        "optionsFr": [
+          "Gagnant",
+          "Félicitations",
+          "Fête, jour férié",
+          "Spectacle, festival"
+        ],
+        "explain": "\"Mshindi\" = Winner.",
+        "explainFr": "« Mshindi » = Gagnant."
+      },
+      {
+        "id": "sw-k7a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Hongera\" mean?",
+        "questionFr": "Que veut dire « Hongera » ?",
+        "correctAnswer": "Congratulations",
+        "options": [
+          "Congratulations",
+          "Show, festival",
+          "Winner",
+          "Win"
+        ],
+        "correctAnswerFr": "Félicitations",
+        "optionsFr": [
+          "Félicitations",
+          "Spectacle, festival",
+          "Gagnant",
+          "Gagner"
+        ],
+        "explain": "\"Hongera\" = Congratulations.",
+        "explainFr": "« Hongera » = Félicitations."
+      },
+      {
+        "id": "sw-k7a1-q9",
+        "type": "multiple-choice",
+        "question": "Then donkeys race along the sea front. Which race?",
+        "questionFr": "Puis des ânes font la course sur le front de mer. Quelle course ?",
+        "correctAnswer": "Mashindano ya punda",
+        "options": [
+          "Mashindano ya punda",
+          "Mashindano ya jahazi",
+          "Mashindano ya samaki",
+          "Mashindano ya gari"
+        ]
+      },
+      {
+        "id": "sw-k7a1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Win\" in Swahili?",
+        "questionFr": "Comment dit-on « Gagner » en swahili ?",
+        "correctAnswer": "Shinda",
+        "options": [
+          "Shinda",
+          "Sikukuu",
+          "Tamasha",
+          "Mshindi"
+        ],
+        "explain": "\"Shinda\" = Win.",
+        "explainFr": "« Shinda » = Gagner."
+      },
+      {
+        "id": "sw-k7a1-q11",
+        "type": "type-answer",
+        "question": "Type \"Festival, holiday\" in Swahili",
+        "questionFr": "Écris « Fête, jour férié » en swahili",
+        "correctAnswer": "Sikukuu",
+        "explain": "\"Sikukuu\" = Festival, holiday.",
+        "explainFr": "« Sikukuu » = Fête, jour férié."
+      },
+      {
+        "id": "sw-k7a1-q12",
+        "type": "type-answer",
+        "question": "Type \"Race, competition\" in Swahili",
+        "questionFr": "Écris « Course, concours » en swahili",
+        "correctAnswer": "Mashindano",
+        "explain": "\"Mashindano\" = Race, competition.",
+        "explainFr": "« Mashindano » = Course, concours."
+      },
+      {
+        "id": "sw-k7a1-q13",
+        "type": "multiple-choice",
+        "question": "Juma's donkey wins! What do you shout?",
+        "questionFr": "L'âne de Juma gagne ! Que cries-tu ?",
+        "correctAnswer": "Hongera!",
+        "options": [
+          "Hongera!",
+          "Pole!",
+          "Samahani!",
+          "Hodi!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Nimeshinda!",
+          "wave": true,
+          "reply": "Hongera, Juma!"
+        }
+      },
+      {
+        "id": "sw-k7a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Congratulations\" in Swahili?",
+        "questionFr": "Comment dit-on « Félicitations » en swahili ?",
+        "correctAnswer": "Hongera",
+        "options": [
+          "Tamasha",
+          "Mashindano",
+          "Mshindi",
+          "Hongera"
+        ],
+        "explain": "\"Hongera\" = Congratulations.",
+        "explainFr": "« Hongera » = Félicitations."
+      },
+      {
+        "id": "sw-k7a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Festival, holiday\" in Swahili?",
+        "questionFr": "Comment dit-on « Fête, jour férié » en swahili ?",
+        "correctAnswer": "Sikukuu",
+        "options": [
+          "Hongera",
+          "Shinda",
+          "Sikukuu",
+          "Mashindano"
+        ],
+        "explain": "\"Sikukuu\" = Festival, holiday.",
+        "explainFr": "« Sikukuu » = Fête, jour férié."
+      },
+      {
+        "id": "sw-k7a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Winner\" in Swahili?",
+        "questionFr": "Comment dit-on « Gagnant » en swahili ?",
+        "correctAnswer": "Mshindi",
+        "options": [
+          "Tamasha",
+          "Sikukuu",
+          "Mshindi",
+          "Shinda"
+        ],
+        "explain": "\"Mshindi\" = Winner.",
+        "explainFr": "« Mshindi » = Gagnant."
+      },
+      {
+        "id": "sw-k7a1-q17",
+        "type": "multiple-choice",
+        "question": "Who is the \"mshindi\"?",
+        "questionFr": "Qui est le « mshindi » ?",
+        "correctAnswer": "The winner",
+        "options": [
+          "The winner",
+          "The loser",
+          "The judge",
+          "The donkey"
+        ],
+        "correctAnswerFr": "Le gagnant",
+        "optionsFr": [
+          "Le gagnant",
+          "Le perdant",
+          "Le juge",
+          "L'âne"
+        ]
+      },
+      {
+        "id": "sw-k7a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Show, festival\" in Swahili?",
+        "questionFr": "Comment dit-on « Spectacle, festival » en swahili ?",
+        "correctAnswer": "Tamasha",
+        "options": [
+          "Mshindi",
+          "Tamasha",
+          "Shinda",
+          "Mashindano"
+        ],
+        "explain": "\"Tamasha la Lamu\" = the Lamu Cultural Festival, every year in November.",
+        "explainFr": "« Tamasha la Lamu » = le festival culturel de Lamu, chaque année en novembre."
+      },
+      {
+        "id": "sw-k7a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Race, competition\" in Swahili?",
+        "questionFr": "Comment dit-on « Course, concours » en swahili ?",
+        "correctAnswer": "Mashindano",
+        "options": [
+          "Mshindi",
+          "Mashindano",
+          "Hongera",
+          "Tamasha"
+        ],
+        "explain": "\"Mashindano\" = Race, competition.",
+        "explainFr": "« Mashindano » = Course, concours."
+      },
+      {
+        "id": "sw-k7a1-q20",
+        "type": "type-answer",
+        "question": "Type \"Show, festival\" in Swahili",
+        "questionFr": "Écris « Spectacle, festival » en swahili",
+        "correctAnswer": "Tamasha",
+        "explain": "\"Tamasha la Lamu\" = the Lamu Cultural Festival, every year in November.",
+        "explainFr": "« Tamasha la Lamu » = le festival culturel de Lamu, chaque année en novembre."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7a-2",
+    "stageId": "swahili-stage-7",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ngoma na taarab: drums and song",
+    "titleFr": "Ngoma na taarab : tambours et chants",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Simama! Ngoma inaanza!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Simama! Ngoma inaanza! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Go left"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Va à gauche"
+        ],
+        "explain": "\"Ngoma inaanza\" = the drumming is starting.",
+        "explainFr": "« Ngoma inaanza » = le tambour commence.",
+        "act": {
+          "scene": "obi",
+          "line": "Simama! Ngoma inaanza!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "sw-k7a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ngoma\" mean?",
+        "questionFr": "Que veut dire « Ngoma » ?",
+        "correctAnswer": "Drum, dance",
+        "options": [
+          "Clap your hands",
+          "Drum, dance",
+          "Singer",
+          "Joy"
+        ],
+        "correctAnswerFr": "Tambour, danse",
+        "optionsFr": [
+          "Tape des mains",
+          "Tambour, danse",
+          "Chanteur",
+          "Joie"
+        ],
+        "explain": "\"Ngoma\" = Drum, dance.",
+        "explainFr": "« Ngoma » = Tambour, danse."
+      },
+      {
+        "id": "sw-k7a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Taarab\" mean?",
+        "questionFr": "Que veut dire « Taarab » ?",
+        "correctAnswer": "Taarab music",
+        "options": [
+          "Joy",
+          "Taarab music",
+          "Drum, dance",
+          "Clap your hands"
+        ],
+        "correctAnswerFr": "Musique taarab",
+        "optionsFr": [
+          "Joie",
+          "Musique taarab",
+          "Tambour, danse",
+          "Tape des mains"
+        ],
+        "explain": "\"Taarab\" = the sung poetry music of Zanzibar and the coast, with oud, violins and drums.",
+        "explainFr": "« Taarab » = la musique de poésie chantée de Zanzibar, avec oud, violons et tambours."
+      },
+      {
+        "id": "sw-k7a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Njoo hapa!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Njoo hapa! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring the kola",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte la kola",
+          "Va à droite"
+        ],
+        "explain": "Hamisi calls you into the circle.",
+        "explainFr": "Hamisi t'appelle dans le cercle.",
+        "act": {
+          "scene": "obi",
+          "line": "Njoo hapa!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k7a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Imba\" mean?",
+        "questionFr": "Que veut dire « Imba » ?",
+        "correctAnswer": "Sing",
+        "options": [
+          "Clap your hands",
+          "Sing",
+          "Drum, dance",
+          "Taarab music"
+        ],
+        "correctAnswerFr": "Chante",
+        "optionsFr": [
+          "Tape des mains",
+          "Chante",
+          "Tambour, danse",
+          "Musique taarab"
+        ],
+        "explain": "\"Imba\" = Sing.",
+        "explainFr": "« Imba » = Chante."
+      },
+      {
+        "id": "sw-k7a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mwimbaji\" mean?",
+        "questionFr": "Que veut dire « Mwimbaji » ?",
+        "correctAnswer": "Singer",
+        "options": [
+          "Taarab music",
+          "Singer",
+          "Drum, dance",
+          "Sing"
+        ],
+        "correctAnswerFr": "Chanteur",
+        "optionsFr": [
+          "Musique taarab",
+          "Chanteur",
+          "Tambour, danse",
+          "Chante"
+        ],
+        "explain": "\"Mwimbaji\" = Singer.",
+        "explainFr": "« Mwimbaji » = Chanteur."
+      },
+      {
+        "id": "sw-k7a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Nenda kulia!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Nenda kulia! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Go right.",
+        "explainFr": "Va à droite.",
+        "act": {
+          "scene": "obi",
+          "line": "Nenda kulia!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k7a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Piga makofi\" mean?",
+        "questionFr": "Que veut dire « Piga makofi » ?",
+        "correctAnswer": "Clap your hands",
+        "options": [
+          "Singer",
+          "Sing",
+          "Drum, dance",
+          "Clap your hands"
+        ],
+        "correctAnswerFr": "Tape des mains",
+        "optionsFr": [
+          "Chanteur",
+          "Chante",
+          "Tambour, danse",
+          "Tape des mains"
+        ],
+        "explain": "\"Piga makofi\" = Clap your hands.",
+        "explainFr": "« Piga makofi » = Tape des mains."
+      },
+      {
+        "id": "sw-k7a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Furaha\" mean?",
+        "questionFr": "Que veut dire « Furaha » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Clap your hands",
+          "Singer",
+          "Joy",
+          "Drum, dance"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Tape des mains",
+          "Chanteur",
+          "Joie",
+          "Tambour, danse"
+        ],
+        "explain": "\"Furaha\" = Joy.",
+        "explainFr": "« Furaha » = Joie."
+      },
+      {
+        "id": "sw-k7a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Nenda kushoto!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Nenda kushoto! »",
+        "correctAnswer": "Go left",
+        "options": [
+          "Sit down",
+          "Bring the kola",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte la kola",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Go left.",
+        "explainFr": "Va à gauche.",
+        "act": {
+          "scene": "obi",
+          "line": "Nenda kushoto!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k7a2-q11",
+        "type": "type-answer",
+        "question": "Type \"Drum, dance\" in Swahili",
+        "questionFr": "Écris « Tambour, danse » en swahili",
+        "correctAnswer": "Ngoma",
+        "explain": "\"Ngoma\" = Drum, dance.",
+        "explainFr": "« Ngoma » = Tambour, danse."
+      },
+      {
+        "id": "sw-k7a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Swahili?",
+        "questionFr": "Comment dit-on « Joie » en swahili ?",
+        "correctAnswer": "Furaha",
+        "options": [
+          "Piga makofi",
+          "Imba",
+          "Taarab",
+          "Furaha"
+        ],
+        "explain": "\"Furaha\" = Joy.",
+        "explainFr": "« Furaha » = Joie."
+      },
+      {
+        "id": "sw-k7a2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Cheza ngoma!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Cheza ngoma! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance!",
+        "explainFr": "Danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Cheza ngoma!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k7a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Singer\" in Swahili?",
+        "questionFr": "Comment dit-on « Chanteur » en swahili ?",
+        "correctAnswer": "Mwimbaji",
+        "options": [
+          "Piga makofi",
+          "Mwimbaji",
+          "Furaha",
+          "Taarab"
+        ],
+        "explain": "\"Mwimbaji\" = Singer.",
+        "explainFr": "« Mwimbaji » = Chanteur."
+      },
+      {
+        "id": "sw-k7a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clap your hands\" in Swahili?",
+        "questionFr": "Comment dit-on « Tape des mains » en swahili ?",
+        "correctAnswer": "Piga makofi",
+        "options": [
+          "Mwimbaji",
+          "Taarab",
+          "Piga makofi",
+          "Furaha"
+        ],
+        "explain": "\"Piga makofi\" = Clap your hands.",
+        "explainFr": "« Piga makofi » = Tape des mains."
+      },
+      {
+        "id": "sw-k7a2-q16",
+        "type": "multiple-choice",
+        "question": "At night a woman sings old poems with violins and an oud. What music is it?",
+        "questionFr": "La nuit, une femme chante de vieux poèmes avec violons et oud. Quelle musique est-ce ?",
+        "correctAnswer": "Taarab",
+        "options": [
+          "Taarab",
+          "Ngoma ya punda",
+          "Bongo",
+          "Kanga"
+        ]
+      },
+      {
+        "id": "sw-k7a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sing\" in Swahili?",
+        "questionFr": "Comment dit-on « Chante » en swahili ?",
+        "correctAnswer": "Imba",
+        "options": [
+          "Furaha",
+          "Mwimbaji",
+          "Imba",
+          "Taarab"
+        ],
+        "explain": "\"Imba\" = Sing.",
+        "explainFr": "« Imba » = Chante."
+      },
+      {
+        "id": "sw-k7a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Taarab music\" in Swahili?",
+        "questionFr": "Comment dit-on « Musique taarab » en swahili ?",
+        "correctAnswer": "Taarab",
+        "options": [
+          "Imba",
+          "Mwimbaji",
+          "Furaha",
+          "Taarab"
+        ],
+        "explain": "\"Taarab\" = the sung poetry music of Zanzibar and the coast, with oud, violins and drums.",
+        "explainFr": "« Taarab » = la musique de poésie chantée de Zanzibar, avec oud, violons et tambours."
+      },
+      {
+        "id": "sw-k7a2-q19",
+        "type": "multiple-choice",
+        "question": "Everyone claps for the singer. What do they do?",
+        "questionFr": "Tout le monde applaudit la chanteuse. Que font-ils ?",
+        "correctAnswer": "Piga makofi",
+        "options": [
+          "Piga makofi",
+          "Piga mswaki",
+          "Fagia",
+          "Lala"
+        ]
+      },
+      {
+        "id": "sw-k7a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drum, dance\" in Swahili?",
+        "questionFr": "Comment dit-on « Tambour, danse » en swahili ?",
+        "correctAnswer": "Ngoma",
+        "options": [
+          "Mwimbaji",
+          "Taarab",
+          "Furaha",
+          "Ngoma"
+        ],
+        "explain": "\"Ngoma\" = Drum, dance.",
+        "explainFr": "« Ngoma » = Tambour, danse."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7a-3",
+    "stageId": "swahili-stage-7",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Sikukuu njema! Festival wishes",
+    "titleFr": "Sikukuu njema ! Les voeux de fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7a3-q1",
+        "type": "multiple-choice",
+        "question": "Festival morning. You meet Zawadi. What do you say?",
+        "questionFr": "Matin de fête. Tu rencontres Zawadi. Que dis-tu ?",
+        "correctAnswer": "Sikukuu njema!",
+        "options": [
+          "Sikukuu njema!",
+          "Pole sana!",
+          "Upone haraka!",
+          "Shusha hapa!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Sikukuu njema!",
+          "wave": true,
+          "reply": "Nawe pia!"
+        }
+      },
+      {
+        "id": "sw-k7a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sikukuu njema\" mean?",
+        "questionFr": "Que veut dire « Sikukuu njema » ?",
+        "correctAnswer": "Happy holiday",
+        "options": [
+          "Happy holiday",
+          "Blessed Eid",
+          "Blessing",
+          "Peace"
+        ],
+        "correctAnswerFr": "Bonne fête",
+        "optionsFr": [
+          "Bonne fête",
+          "Aïd Moubarak",
+          "Bénédiction",
+          "Paix"
+        ],
+        "explain": "\"Sikukuu njema\" = Happy holiday.",
+        "explainFr": "« Sikukuu njema » = Bonne fête."
+      },
+      {
+        "id": "sw-k7a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Idi Mubarak\" mean?",
+        "questionFr": "Que veut dire « Idi Mubarak » ?",
+        "correctAnswer": "Blessed Eid",
+        "options": [
+          "Blessing",
+          "Peace",
+          "Happy holiday",
+          "Blessed Eid"
+        ],
+        "correctAnswerFr": "Aïd Moubarak",
+        "optionsFr": [
+          "Bénédiction",
+          "Paix",
+          "Bonne fête",
+          "Aïd Moubarak"
+        ],
+        "explain": "\"Idi Mubarak\" = blessed Eid: the greeting at the end of Ramadan on the coast.",
+        "explainFr": "« Idi Mubarak » = Aïd béni : la salutation à la fin du Ramadan sur la côte."
+      },
+      {
+        "id": "sw-k7a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Heri ya Mwaka Mpya\" mean?",
+        "questionFr": "Que veut dire « Heri ya Mwaka Mpya » ?",
+        "correctAnswer": "Happy New Year",
+        "options": [
+          "Blessing",
+          "I wish you",
+          "Blessed Eid",
+          "Happy New Year"
+        ],
+        "correctAnswerFr": "Bonne année",
+        "optionsFr": [
+          "Bénédiction",
+          "Je te souhaite",
+          "Aïd Moubarak",
+          "Bonne année"
+        ],
+        "explain": "\"Heri ya Mwaka Mpya\" = Happy New Year.",
+        "explainFr": "« Heri ya Mwaka Mpya » = Bonne année."
+      },
+      {
+        "id": "sw-k7a3-q5",
+        "type": "multiple-choice",
+        "question": "The end of Ramadan. Mzee Bakari says:",
+        "questionFr": "La fin du Ramadan. Mzee Bakari dit :",
+        "correctAnswer": "Idi Mubarak!",
+        "options": [
+          "Idi Mubarak!",
+          "Heri ya siku ya kuzaliwa!",
+          "Safari njema!",
+          "Lala salama!"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Idi Mubarak, wanangu!",
+          "wave": true,
+          "reply": "Idi Mubarak, Mzee!"
+        }
+      },
+      {
+        "id": "sw-k7a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Baraka\" mean?",
+        "questionFr": "Que veut dire « Baraka » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Blessing",
+          "Blessed Eid",
+          "I wish you",
+          "Happy New Year"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Bénédiction",
+          "Aïd Moubarak",
+          "Je te souhaite",
+          "Bonne année"
+        ],
+        "explain": "\"Baraka\" = Blessing.",
+        "explainFr": "« Baraka » = Bénédiction."
+      },
+      {
+        "id": "sw-k7a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Amani\" mean?",
+        "questionFr": "Que veut dire « Amani » ?",
+        "correctAnswer": "Peace",
+        "options": [
+          "Happy holiday",
+          "I wish you",
+          "Peace",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Paix",
+        "optionsFr": [
+          "Bonne fête",
+          "Je te souhaite",
+          "Paix",
+          "Bénédiction"
+        ],
+        "explain": "\"Amani\" = Peace.",
+        "explainFr": "« Amani » = Paix."
+      },
+      {
+        "id": "sw-k7a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nakutakia\" mean?",
+        "questionFr": "Que veut dire « Nakutakia » ?",
+        "correctAnswer": "I wish you",
+        "options": [
+          "Peace",
+          "Happy holiday",
+          "I wish you",
+          "Happy New Year"
+        ],
+        "correctAnswerFr": "Je te souhaite",
+        "optionsFr": [
+          "Paix",
+          "Bonne fête",
+          "Je te souhaite",
+          "Bonne année"
+        ],
+        "explain": "\"Nakutakia\" = I wish you.",
+        "explainFr": "« Nakutakia » = Je te souhaite."
+      },
+      {
+        "id": "sw-k7a3-q9",
+        "type": "multiple-choice",
+        "question": "January 1st. What do you wish everyone?",
+        "questionFr": "Le 1er janvier. Que souhaites-tu à tous ?",
+        "correctAnswer": "Heri ya Mwaka Mpya!",
+        "options": [
+          "Heri ya Mwaka Mpya!",
+          "Idi Mubarak!",
+          "Hongera!",
+          "Karibu chakula!"
+        ]
+      },
+      {
+        "id": "sw-k7a3-q10",
+        "type": "type-answer",
+        "question": "Type \"Happy holiday\" in Swahili",
+        "questionFr": "Écris « Bonne fête » en swahili",
+        "correctAnswer": "Sikukuu njema",
+        "explain": "\"Sikukuu njema\" = Happy holiday.",
+        "explainFr": "« Sikukuu njema » = Bonne fête."
+      },
+      {
+        "id": "sw-k7a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessed Eid\" in Swahili?",
+        "questionFr": "Comment dit-on « Aïd Moubarak » en swahili ?",
+        "correctAnswer": "Idi Mubarak",
+        "options": [
+          "Nakutakia",
+          "Idi Mubarak",
+          "Amani",
+          "Sikukuu njema"
+        ],
+        "explain": "\"Idi Mubarak\" = blessed Eid: the greeting at the end of Ramadan on the coast.",
+        "explainFr": "« Idi Mubarak » = Aïd béni : la salutation à la fin du Ramadan sur la côte."
+      },
+      {
+        "id": "sw-k7a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy holiday\" in Swahili?",
+        "questionFr": "Comment dit-on « Bonne fête » en swahili ?",
+        "correctAnswer": "Sikukuu njema",
+        "options": [
+          "Heri ya Mwaka Mpya",
+          "Sikukuu njema",
+          "Idi Mubarak",
+          "Amani"
+        ],
+        "explain": "\"Sikukuu njema\" = Happy holiday.",
+        "explainFr": "« Sikukuu njema » = Bonne fête."
+      },
+      {
+        "id": "sw-k7a3-q13",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari: \"Nakutakia baraka na amani.\" What does he wish you?",
+        "questionFr": "Mzee Bakari : « Nakutakia baraka na amani. » Que te souhaite-t-il ?",
+        "correctAnswer": "Blessings and peace",
+        "options": [
+          "Blessings and peace",
+          "Money and food",
+          "Rain and sun",
+          "Work and school"
+        ],
+        "correctAnswerFr": "Bénédictions et paix",
+        "optionsFr": [
+          "Bénédictions et paix",
+          "Argent et nourriture",
+          "Pluie et soleil",
+          "Travail et école"
+        ]
+      },
+      {
+        "id": "sw-k7a3-q14",
+        "type": "type-answer",
+        "question": "Type \"Blessed Eid\" in Swahili",
+        "questionFr": "Écris « Aïd Moubarak » en swahili",
+        "correctAnswer": "Idi Mubarak",
+        "explain": "\"Idi Mubarak\" = blessed Eid: the greeting at the end of Ramadan on the coast.",
+        "explainFr": "« Idi Mubarak » = Aïd béni : la salutation à la fin du Ramadan sur la côte."
+      },
+      {
+        "id": "sw-k7a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I wish you\" in Swahili?",
+        "questionFr": "Comment dit-on « Je te souhaite » en swahili ?",
+        "correctAnswer": "Nakutakia",
+        "options": [
+          "Baraka",
+          "Heri ya Mwaka Mpya",
+          "Idi Mubarak",
+          "Nakutakia"
+        ],
+        "explain": "\"Nakutakia\" = I wish you.",
+        "explainFr": "« Nakutakia » = Je te souhaite."
+      },
+      {
+        "id": "sw-k7a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Swahili?",
+        "questionFr": "Comment dit-on « Bénédiction » en swahili ?",
+        "correctAnswer": "Baraka",
+        "options": [
+          "Sikukuu njema",
+          "Idi Mubarak",
+          "Baraka",
+          "Heri ya Mwaka Mpya"
+        ],
+        "explain": "\"Baraka\" = Blessing.",
+        "explainFr": "« Baraka » = Bénédiction."
+      },
+      {
+        "id": "sw-k7a3-q17",
+        "type": "type-answer",
+        "question": "Wish Juma a happy holiday.",
+        "questionFr": "Souhaite une bonne fête à Juma.",
+        "correctAnswer": "Sikukuu njema"
+      },
+      {
+        "id": "sw-k7a3-q18",
+        "type": "type-answer",
+        "question": "Type \"Blessing\" in Swahili",
+        "questionFr": "Écris « Bénédiction » en swahili",
+        "correctAnswer": "Baraka",
+        "explain": "\"Baraka\" = Blessing.",
+        "explainFr": "« Baraka » = Bénédiction."
+      },
+      {
+        "id": "sw-k7a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Peace\" in Swahili?",
+        "questionFr": "Comment dit-on « Paix » en swahili ?",
+        "correctAnswer": "Amani",
+        "options": [
+          "Nakutakia",
+          "Amani",
+          "Sikukuu njema",
+          "Baraka"
+        ],
+        "explain": "\"Amani\" = Peace.",
+        "explainFr": "« Amani » = Paix."
+      },
+      {
+        "id": "sw-k7a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy New Year\" in Swahili?",
+        "questionFr": "Comment dit-on « Bonne année » en swahili ?",
+        "correctAnswer": "Heri ya Mwaka Mpya",
+        "options": [
+          "Sikukuu njema",
+          "Amani",
+          "Baraka",
+          "Heri ya Mwaka Mpya"
+        ],
+        "explain": "\"Heri ya Mwaka Mpya\" = Happy New Year.",
+        "explainFr": "« Heri ya Mwaka Mpya » = Bonne année."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7a-4",
+    "stageId": "swahili-stage-7",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Karamu: the feast",
+    "titleFr": "Karamu : le festin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7a4-q1",
+        "type": "multiple-choice",
+        "question": "After the races everyone eats together. What is it?",
+        "questionFr": "Après les courses, tout le monde mange ensemble. Qu'est-ce que c'est ?",
+        "correctAnswer": "Karamu",
+        "options": [
+          "Karamu",
+          "Mtihani",
+          "Kazi",
+          "Safari"
+        ]
+      },
+      {
+        "id": "sw-k7a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Karamu\" mean?",
+        "questionFr": "Que veut dire « Karamu » ?",
+        "correctAnswer": "Feast",
+        "options": [
+          "Halwa (sweet)",
+          "Feast",
+          "Guests",
+          "Share"
+        ],
+        "correctAnswerFr": "Festin",
+        "optionsFr": [
+          "Halwa (douceur)",
+          "Festin",
+          "Invités",
+          "Partage"
+        ],
+        "explain": "\"Karamu\" = Feast.",
+        "explainFr": "« Karamu » = Festin."
+      },
+      {
+        "id": "sw-k7a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Wageni\" mean?",
+        "questionFr": "Que veut dire « Wageni » ?",
+        "correctAnswer": "Guests",
+        "options": [
+          "Halwa (sweet)",
+          "Guests",
+          "Together",
+          "Share"
+        ],
+        "correctAnswerFr": "Invités",
+        "optionsFr": [
+          "Halwa (douceur)",
+          "Invités",
+          "Ensemble",
+          "Partage"
+        ],
+        "explain": "\"Wageni\" = Guests.",
+        "explainFr": "« Wageni » = Invités."
+      },
+      {
+        "id": "sw-k7a4-q4",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Weka kuni motoni. Tupike pilau!\"",
+        "questionFr": "Fais ce que dit Zawadi : « Weka kuni motoni. Tupike pilau! »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Firewood for the pilau.",
+        "explainFr": "Du bois pour le pilau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Weka kuni motoni. Tupike pilau!",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sw-k7a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Halua\" mean?",
+        "questionFr": "Que veut dire « Halua » ?",
+        "correctAnswer": "Halwa (sweet)",
+        "options": [
+          "Halwa (sweet)",
+          "Guests",
+          "Share",
+          "Bitter coffee"
+        ],
+        "correctAnswerFr": "Halwa (douceur)",
+        "optionsFr": [
+          "Halwa (douceur)",
+          "Invités",
+          "Partage",
+          "Café amer"
+        ],
+        "explain": "\"Halua\" = the sticky sweet of the coast, made with sugar, ghee and cardamom.",
+        "explainFr": "« Halua » = la douceur collante de la côte, au sucre, ghee et cardamome."
+      },
+      {
+        "id": "sw-k7a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kahawa chungu\" mean?",
+        "questionFr": "Que veut dire « Kahawa chungu » ?",
+        "correctAnswer": "Bitter coffee",
+        "options": [
+          "Halwa (sweet)",
+          "Bitter coffee",
+          "Feast",
+          "Guests"
+        ],
+        "correctAnswerFr": "Café amer",
+        "optionsFr": [
+          "Halwa (douceur)",
+          "Café amer",
+          "Festin",
+          "Invités"
+        ],
+        "explain": "\"Kahawa chungu\" = Bitter coffee.",
+        "explainFr": "« Kahawa chungu » = Café amer."
+      },
+      {
+        "id": "sw-k7a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Shiriki\" mean?",
+        "questionFr": "Que veut dire « Shiriki » ?",
+        "correctAnswer": "Share",
+        "options": [
+          "Halwa (sweet)",
+          "Share",
+          "Guests",
+          "Feast"
+        ],
+        "correctAnswerFr": "Partage",
+        "optionsFr": [
+          "Halwa (douceur)",
+          "Partage",
+          "Invités",
+          "Festin"
+        ],
+        "explain": "\"Shiriki\" = Share.",
+        "explainFr": "« Shiriki » = Partage."
+      },
+      {
+        "id": "sw-k7a4-q8",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Wageni ni wengi! Lete sahani kumi.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Wageni ni wengi! Lete sahani kumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Many guests: ten plates.",
+        "explainFr": "Beaucoup d'invités : dix assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wageni ni wengi! Lete sahani kumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sw-k7a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Pamoja\" mean?",
+        "questionFr": "Que veut dire « Pamoja » ?",
+        "correctAnswer": "Together",
+        "options": [
+          "Bitter coffee",
+          "Guests",
+          "Share",
+          "Together"
+        ],
+        "correctAnswerFr": "Ensemble",
+        "optionsFr": [
+          "Café amer",
+          "Invités",
+          "Partage",
+          "Ensemble"
+        ],
+        "explain": "\"Pamoja\" = Together.",
+        "explainFr": "« Pamoja » = Ensemble."
+      },
+      {
+        "id": "sw-k7a4-q10",
+        "type": "type-answer",
+        "question": "Type \"Guests\" in Swahili",
+        "questionFr": "Écris « Invités » en swahili",
+        "correctAnswer": "Wageni",
+        "explain": "\"Wageni\" = Guests.",
+        "explainFr": "« Wageni » = Invités."
+      },
+      {
+        "id": "sw-k7a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Feast\" in Swahili?",
+        "questionFr": "Comment dit-on « Festin » en swahili ?",
+        "correctAnswer": "Karamu",
+        "options": [
+          "Karamu",
+          "Wageni",
+          "Kahawa chungu",
+          "Shiriki"
+        ],
+        "explain": "\"Karamu\" = Feast.",
+        "explainFr": "« Karamu » = Festin."
+      },
+      {
+        "id": "sw-k7a4-q12",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Lete tende kwa wageni.\"",
+        "questionFr": "Fais ce que dit Zawadi : « Lete tende kwa wageni. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Dates for the guests.",
+        "explainFr": "Des dattes pour les invités.",
+        "act": {
+          "scene": "obi",
+          "line": "Lete tende kwa wageni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k7a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Together\" in Swahili?",
+        "questionFr": "Comment dit-on « Ensemble » en swahili ?",
+        "correctAnswer": "Pamoja",
+        "options": [
+          "Kahawa chungu",
+          "Pamoja",
+          "Halua",
+          "Shiriki"
+        ],
+        "explain": "\"Pamoja\" = Together.",
+        "explainFr": "« Pamoja » = Ensemble."
+      },
+      {
+        "id": "sw-k7a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Halwa (sweet)\" in Swahili?",
+        "questionFr": "Comment dit-on « Halwa (douceur) » en swahili ?",
+        "correctAnswer": "Halua",
+        "options": [
+          "Karamu",
+          "Shiriki",
+          "Wageni",
+          "Halua"
+        ],
+        "explain": "\"Halua\" = the sticky sweet of the coast, made with sugar, ghee and cardamom.",
+        "explainFr": "« Halua » = la douceur collante de la côte, au sucre, ghee et cardamome."
+      },
+      {
+        "id": "sw-k7a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bitter coffee\" in Swahili?",
+        "questionFr": "Comment dit-on « Café amer » en swahili ?",
+        "correctAnswer": "Kahawa chungu",
+        "options": [
+          "Wageni",
+          "Shiriki",
+          "Kahawa chungu",
+          "Karamu"
+        ],
+        "explain": "\"Kahawa chungu\" = Bitter coffee.",
+        "explainFr": "« Kahawa chungu » = Café amer."
+      },
+      {
+        "id": "sw-k7a4-q16",
+        "type": "multiple-choice",
+        "question": "Mama cuts a sticky sweet with cardamom for the guests. What is it?",
+        "questionFr": "Maman coupe une douceur collante à la cardamome pour les invités. Qu'est-ce que c'est ?",
+        "correctAnswer": "Halua",
+        "options": [
+          "Halua",
+          "Ugali",
+          "Maharage",
+          "Samaki"
+        ]
+      },
+      {
+        "id": "sw-k7a4-q17",
+        "type": "type-answer",
+        "question": "Type \"Feast\" in Swahili",
+        "questionFr": "Écris « Festin » en swahili",
+        "correctAnswer": "Karamu",
+        "explain": "\"Karamu\" = Feast.",
+        "explainFr": "« Karamu » = Festin."
+      },
+      {
+        "id": "sw-k7a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guests\" in Swahili?",
+        "questionFr": "Comment dit-on « Invités » en swahili ?",
+        "correctAnswer": "Wageni",
+        "options": [
+          "Halua",
+          "Pamoja",
+          "Wageni",
+          "Kahawa chungu"
+        ],
+        "explain": "\"Wageni\" = Guests.",
+        "explainFr": "« Wageni » = Invités."
+      },
+      {
+        "id": "sw-k7a4-q19",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Karibu chakula! Chukua, ukae. Tule pamoja!\"",
+        "questionFr": "Fais ce que demande Zawadi : « Karibu chakula! Chukua, ukae. Tule pamoja! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Tule pamoja\" = let us eat together.",
+        "explainFr": "« Tule pamoja » = mangeons ensemble.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Karibu chakula! Chukua, ukae. Tule pamoja!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k7a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share\" in Swahili?",
+        "questionFr": "Comment dit-on « Partage » en swahili ?",
+        "correctAnswer": "Shiriki",
+        "options": [
+          "Wageni",
+          "Shiriki",
+          "Halua",
+          "Kahawa chungu"
+        ],
+        "explain": "\"Shiriki\" = Share.",
+        "explainFr": "« Shiriki » = Partage."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7a-5",
+    "stageId": "swahili-stage-7",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the festival chest",
+    "titleFr": "Révision : le coffre de la fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clap your hands\" in Swahili?",
+        "questionFr": "Comment dit-on « Tape des mains » en swahili ?",
+        "correctAnswer": "Piga makofi",
+        "options": [
+          "Mwimbaji",
+          "Taarab",
+          "Piga makofi",
+          "Furaha"
+        ],
+        "explain": "\"Piga makofi\" = Clap your hands.",
+        "explainFr": "« Piga makofi » = Tape des mains."
+      },
+      {
+        "id": "sw-k7a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ngoma\" mean?",
+        "questionFr": "Que veut dire « Ngoma » ?",
+        "correctAnswer": "Drum, dance",
+        "options": [
+          "Clap your hands",
+          "Drum, dance",
+          "Singer",
+          "Joy"
+        ],
+        "correctAnswerFr": "Tambour, danse",
+        "optionsFr": [
+          "Tape des mains",
+          "Tambour, danse",
+          "Chanteur",
+          "Joie"
+        ],
+        "explain": "\"Ngoma\" = Drum, dance.",
+        "explainFr": "« Ngoma » = Tambour, danse."
+      },
+      {
+        "id": "sw-k7a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Winner\" in Swahili?",
+        "questionFr": "Comment dit-on « Gagnant » en swahili ?",
+        "correctAnswer": "Mshindi",
+        "options": [
+          "Tamasha",
+          "Sikukuu",
+          "Mshindi",
+          "Shinda"
+        ],
+        "explain": "\"Mshindi\" = Winner.",
+        "explainFr": "« Mshindi » = Gagnant."
+      },
+      {
+        "id": "sw-k7a5-q4",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Njoo hapa!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Njoo hapa! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring the kola",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte la kola",
+          "Va à droite"
+        ],
+        "explain": "Hamisi calls you into the circle.",
+        "explainFr": "Hamisi t'appelle dans le cercle.",
+        "act": {
+          "scene": "obi",
+          "line": "Njoo hapa!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k7a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Halua\" mean?",
+        "questionFr": "Que veut dire « Halua » ?",
+        "correctAnswer": "Halwa (sweet)",
+        "options": [
+          "Halwa (sweet)",
+          "Guests",
+          "Share",
+          "Bitter coffee"
+        ],
+        "correctAnswerFr": "Halwa (douceur)",
+        "optionsFr": [
+          "Halwa (douceur)",
+          "Invités",
+          "Partage",
+          "Café amer"
+        ],
+        "explain": "\"Halua\" = the sticky sweet of the coast, made with sugar, ghee and cardamom.",
+        "explainFr": "« Halua » = la douceur collante de la côte, au sucre, ghee et cardamome."
+      },
+      {
+        "id": "sw-k7a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Taarab music\" in Swahili?",
+        "questionFr": "Comment dit-on « Musique taarab » en swahili ?",
+        "correctAnswer": "Taarab",
+        "options": [
+          "Imba",
+          "Mwimbaji",
+          "Furaha",
+          "Taarab"
+        ],
+        "explain": "\"Taarab\" = the sung poetry music of Zanzibar and the coast, with oud, violins and drums.",
+        "explainFr": "« Taarab » = la musique de poésie chantée de Zanzibar, avec oud, violons et tambours."
+      },
+      {
+        "id": "sw-k7a5-q7",
+        "type": "multiple-choice",
+        "question": "After the races everyone eats together. What is it?",
+        "questionFr": "Après les courses, tout le monde mange ensemble. Qu'est-ce que c'est ?",
+        "correctAnswer": "Karamu",
+        "options": [
+          "Karamu",
+          "Mtihani",
+          "Kazi",
+          "Safari"
+        ]
+      },
+      {
+        "id": "sw-k7a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Piga makofi\" mean?",
+        "questionFr": "Que veut dire « Piga makofi » ?",
+        "correctAnswer": "Clap your hands",
+        "options": [
+          "Singer",
+          "Sing",
+          "Drum, dance",
+          "Clap your hands"
+        ],
+        "correctAnswerFr": "Tape des mains",
+        "optionsFr": [
+          "Chanteur",
+          "Chante",
+          "Tambour, danse",
+          "Tape des mains"
+        ],
+        "explain": "\"Piga makofi\" = Clap your hands.",
+        "explainFr": "« Piga makofi » = Tape des mains."
+      },
+      {
+        "id": "sw-k7a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share\" in Swahili?",
+        "questionFr": "Comment dit-on « Partage » en swahili ?",
+        "correctAnswer": "Shiriki",
+        "options": [
+          "Wageni",
+          "Shiriki",
+          "Halua",
+          "Kahawa chungu"
+        ],
+        "explain": "\"Shiriki\" = Share.",
+        "explainFr": "« Shiriki » = Partage."
+      },
+      {
+        "id": "sw-k7a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Show, festival\" in Swahili?",
+        "questionFr": "Comment dit-on « Spectacle, festival » en swahili ?",
+        "correctAnswer": "Tamasha",
+        "options": [
+          "Mshindi",
+          "Tamasha",
+          "Shinda",
+          "Mashindano"
+        ],
+        "explain": "\"Tamasha la Lamu\" = the Lamu Cultural Festival, every year in November.",
+        "explainFr": "« Tamasha la Lamu » = le festival culturel de Lamu, chaque année en novembre."
+      },
+      {
+        "id": "sw-k7a5-q11",
+        "type": "multiple-choice",
+        "question": "Big wooden boats race across the bay. Which race is it?",
+        "questionFr": "De grands bateaux en bois font la course dans la baie. Quelle course est-ce ?",
+        "correctAnswer": "Mashindano ya jahazi",
+        "options": [
+          "Mashindano ya jahazi",
+          "Mashindano ya punda",
+          "Mashindano ya kuku",
+          "Mashindano ya basi"
+        ]
+      },
+      {
+        "id": "sw-k7a5-q12",
+        "type": "type-answer",
+        "question": "Type \"Happy holiday\" in Swahili",
+        "questionFr": "Écris « Bonne fête » en swahili",
+        "correctAnswer": "Sikukuu njema",
+        "explain": "\"Sikukuu njema\" = Happy holiday.",
+        "explainFr": "« Sikukuu njema » = Bonne fête."
+      },
+      {
+        "id": "sw-k7a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy New Year\" in Swahili?",
+        "questionFr": "Comment dit-on « Bonne année » en swahili ?",
+        "correctAnswer": "Heri ya Mwaka Mpya",
+        "options": [
+          "Sikukuu njema",
+          "Amani",
+          "Baraka",
+          "Heri ya Mwaka Mpya"
+        ],
+        "explain": "\"Heri ya Mwaka Mpya\" = Happy New Year.",
+        "explainFr": "« Heri ya Mwaka Mpya » = Bonne année."
+      },
+      {
+        "id": "sw-k7a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Sikukuu njema\" mean?",
+        "questionFr": "Que veut dire « Sikukuu njema » ?",
+        "correctAnswer": "Happy holiday",
+        "options": [
+          "Happy holiday",
+          "Blessed Eid",
+          "Blessing",
+          "Peace"
+        ],
+        "correctAnswerFr": "Bonne fête",
+        "optionsFr": [
+          "Bonne fête",
+          "Aïd Moubarak",
+          "Bénédiction",
+          "Paix"
+        ],
+        "explain": "\"Sikukuu njema\" = Happy holiday.",
+        "explainFr": "« Sikukuu njema » = Bonne fête."
+      },
+      {
+        "id": "sw-k7a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Congratulations\" in Swahili?",
+        "questionFr": "Comment dit-on « Félicitations » en swahili ?",
+        "correctAnswer": "Hongera",
+        "options": [
+          "Tamasha",
+          "Mashindano",
+          "Mshindi",
+          "Hongera"
+        ],
+        "explain": "\"Hongera\" = Congratulations.",
+        "explainFr": "« Hongera » = Félicitations."
+      },
+      {
+        "id": "sw-k7a5-q16",
+        "type": "type-answer",
+        "question": "Type \"Feast\" in Swahili",
+        "questionFr": "Écris « Festin » en swahili",
+        "correctAnswer": "Karamu",
+        "explain": "\"Karamu\" = Feast.",
+        "explainFr": "« Karamu » = Festin."
+      },
+      {
+        "id": "sw-k7a5-q17",
+        "type": "multiple-choice",
+        "question": "Who is the \"mshindi\"?",
+        "questionFr": "Qui est le « mshindi » ?",
+        "correctAnswer": "The winner",
+        "options": [
+          "The winner",
+          "The loser",
+          "The judge",
+          "The donkey"
+        ],
+        "correctAnswerFr": "Le gagnant",
+        "optionsFr": [
+          "Le gagnant",
+          "Le perdant",
+          "Le juge",
+          "L'âne"
+        ]
+      },
+      {
+        "id": "sw-k7a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Peace\" in Swahili?",
+        "questionFr": "Comment dit-on « Paix » en swahili ?",
+        "correctAnswer": "Amani",
+        "options": [
+          "Nakutakia",
+          "Amani",
+          "Sikukuu njema",
+          "Baraka"
+        ],
+        "explain": "\"Amani\" = Peace.",
+        "explainFr": "« Amani » = Paix."
+      },
+      {
+        "id": "sw-k7a5-q19",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari: \"Nakutakia baraka na amani.\" What does he wish you?",
+        "questionFr": "Mzee Bakari : « Nakutakia baraka na amani. » Que te souhaite-t-il ?",
+        "correctAnswer": "Blessings and peace",
+        "options": [
+          "Blessings and peace",
+          "Money and food",
+          "Rain and sun",
+          "Work and school"
+        ],
+        "correctAnswerFr": "Bénédictions et paix",
+        "optionsFr": [
+          "Bénédictions et paix",
+          "Argent et nourriture",
+          "Pluie et soleil",
+          "Travail et école"
+        ]
+      },
+      {
+        "id": "sw-k7a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Karibu chakula! Chukua, ukae. Tule pamoja!\"",
+        "questionFr": "Fais ce que demande Zawadi : « Karibu chakula! Chukua, ukae. Tule pamoja! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Tule pamoja\" = let us eat together.",
+        "explainFr": "« Tule pamoja » = mangeons ensemble.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Karibu chakula! Chukua, ukae. Tule pamoja!",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sw-k7a-6",
+    "stageId": "swahili-stage-7",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Siku ya sikukuu: festival day",
+    "titleFr": "Siku ya sikukuu : le jour de la fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7a6-q1",
+        "type": "multiple-choice",
+        "question": "Festival day! First you meet Mzee Bakari. You say:",
+        "questionFr": "Jour de fête ! Tu rencontres d'abord Mzee Bakari. Tu dis :",
+        "correctAnswer": "Shikamoo, Mzee! Sikukuu njema!",
+        "options": [
+          "Shikamoo, Mzee! Sikukuu njema!",
+          "Mambo, Mzee!",
+          "Pole, Mzee!",
+          "Shusha hapa, Mzee!"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Marahaba! Sikukuu njema!",
+          "wave": true
+        }
+      },
+      {
+        "id": "sw-k7a6-q2",
+        "type": "multiple-choice",
+        "question": "At night a woman sings old poems with violins and an oud. What music is it?",
+        "questionFr": "La nuit, une femme chante de vieux poèmes avec violons et oud. Quelle musique est-ce ?",
+        "correctAnswer": "Taarab",
+        "options": [
+          "Taarab",
+          "Ngoma ya punda",
+          "Bongo",
+          "Kanga"
+        ]
+      },
+      {
+        "id": "sw-k7a6-q3",
+        "type": "multiple-choice",
+        "question": "Show Juma the way. Tap the road.",
+        "questionFr": "Montre le chemin à Juma. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The races: straight on.",
+        "explainFr": "Les courses : tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Mashindano ni mbele. Nenda!"
+        }
+      },
+      {
+        "id": "sw-k7a6-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Feast\" in Swahili?",
+        "questionFr": "Comment dit-on « Festin » en swahili ?",
+        "correctAnswer": "Karamu",
+        "options": [
+          "Karamu",
+          "Wageni",
+          "Kahawa chungu",
+          "Shiriki"
+        ],
+        "explain": "\"Karamu\" = Feast.",
+        "explainFr": "« Karamu » = Festin."
+      },
+      {
+        "id": "sw-k7a6-q5",
+        "type": "multiple-choice",
+        "question": "Juma wins the donkey race:",
+        "questionFr": "Juma gagne la course d'ânes :",
+        "correctAnswer": "Hongera, Juma!",
+        "options": [
+          "Hongera, Juma!",
+          "Pole, Juma!",
+          "Lala salama, Juma!",
+          "Bado, Juma!"
+        ]
+      },
+      {
+        "id": "sw-k7a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy New Year\" in Swahili?",
+        "questionFr": "Comment dit-on « Bonne année » en swahili ?",
+        "correctAnswer": "Heri ya Mwaka Mpya",
+        "options": [
+          "Sikukuu njema",
+          "Amani",
+          "Baraka",
+          "Heri ya Mwaka Mpya"
+        ],
+        "explain": "\"Heri ya Mwaka Mpya\" = Happy New Year.",
+        "explainFr": "« Heri ya Mwaka Mpya » = Bonne année."
+      },
+      {
+        "id": "sw-k7a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Nataka kanga mpya kwa sikukuu.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Nataka kanga mpya kwa sikukuu. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "A new kanga for the festival.",
+        "explainFr": "Une kanga neuve pour la fête.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nataka kanga mpya kwa sikukuu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k7a6-q8",
+        "type": "multiple-choice",
+        "question": "Then donkeys race along the sea front. Which race?",
+        "questionFr": "Puis des ânes font la course sur le front de mer. Quelle course ?",
+        "correctAnswer": "Mashindano ya punda",
+        "options": [
+          "Mashindano ya punda",
+          "Mashindano ya jahazi",
+          "Mashindano ya samaki",
+          "Mashindano ya gari"
+        ]
+      },
+      {
+        "id": "sw-k7a6-q9",
+        "type": "type-answer",
+        "question": "Type \"Feast\" in Swahili",
+        "questionFr": "Écris « Festin » en swahili",
+        "correctAnswer": "Karamu",
+        "explain": "\"Karamu\" = Feast.",
+        "explainFr": "« Karamu » = Festin."
+      },
+      {
+        "id": "sw-k7a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Simama! Ngoma inaanza!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Simama! Ngoma inaanza! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Go left"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Va à gauche"
+        ],
+        "explain": "The drums start.",
+        "explainFr": "Les tambours commencent.",
+        "act": {
+          "scene": "obi",
+          "line": "Simama! Ngoma inaanza!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "sw-k7a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Kahawa chungu\" mean?",
+        "questionFr": "Que veut dire « Kahawa chungu » ?",
+        "correctAnswer": "Bitter coffee",
+        "options": [
+          "Halwa (sweet)",
+          "Bitter coffee",
+          "Feast",
+          "Guests"
+        ],
+        "correctAnswerFr": "Café amer",
+        "optionsFr": [
+          "Halwa (douceur)",
+          "Café amer",
+          "Festin",
+          "Invités"
+        ],
+        "explain": "\"Kahawa chungu\" = Bitter coffee.",
+        "explainFr": "« Kahawa chungu » = Café amer."
+      },
+      {
+        "id": "sw-k7a6-q12",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Cheza ngoma!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Cheza ngoma! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance!",
+        "explainFr": "Danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Cheza ngoma!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k7a6-q13",
+        "type": "multiple-choice",
+        "question": "Big wooden boats race across the bay. Which race is it?",
+        "questionFr": "De grands bateaux en bois font la course dans la baie. Quelle course est-ce ?",
+        "correctAnswer": "Mashindano ya jahazi",
+        "options": [
+          "Mashindano ya jahazi",
+          "Mashindano ya punda",
+          "Mashindano ya kuku",
+          "Mashindano ya basi"
+        ]
+      },
+      {
+        "id": "sw-k7a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sing\" in Swahili?",
+        "questionFr": "Comment dit-on « Chante » en swahili ?",
+        "correctAnswer": "Imba",
+        "options": [
+          "Furaha",
+          "Mwimbaji",
+          "Imba",
+          "Taarab"
+        ],
+        "explain": "\"Imba\" = Sing.",
+        "explainFr": "« Imba » = Chante."
+      },
+      {
+        "id": "sw-k7a6-q15",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Karamu! Lete sahani nane.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Karamu! Lete sahani nane. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight plates for the feast.",
+        "explainFr": "Huit assiettes pour le festin.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Karamu! Lete sahani nane.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sw-k7a6-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I wish you\" in Swahili?",
+        "questionFr": "Comment dit-on « Je te souhaite » en swahili ?",
+        "correctAnswer": "Nakutakia",
+        "options": [
+          "Baraka",
+          "Heri ya Mwaka Mpya",
+          "Idi Mubarak",
+          "Nakutakia"
+        ],
+        "explain": "\"Nakutakia\" = I wish you.",
+        "explainFr": "« Nakutakia » = Je te souhaite."
+      },
+      {
+        "id": "sw-k7a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Swahili?",
+        "questionFr": "Comment dit-on « Joie » en swahili ?",
+        "correctAnswer": "Furaha",
+        "options": [
+          "Piga makofi",
+          "Imba",
+          "Taarab",
+          "Furaha"
+        ],
+        "explain": "\"Furaha\" = Joy.",
+        "explainFr": "« Furaha » = Joie."
+      },
+      {
+        "id": "sw-k7a6-q18",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Pilau imeiva. Ilete.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Pilau imeiva. Ilete. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "The pilau is ready: bring it.",
+        "explainFr": "Le pilau est prêt : apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Pilau imeiva. Ilete.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k7a6-q19",
+        "type": "multiple-choice",
+        "question": "Mama cuts a sticky sweet with cardamom for the guests. What is it?",
+        "questionFr": "Maman coupe une douceur collante à la cardamome pour les invités. Qu'est-ce que c'est ?",
+        "correctAnswer": "Halua",
+        "options": [
+          "Halua",
+          "Ugali",
+          "Maharage",
+          "Samaki"
+        ]
+      },
+      {
+        "id": "sw-k7a6-q20",
+        "type": "multiple-choice",
+        "question": "Night. Zawadi: \"Usiku mwema! Ilikuwa siku ya furaha.\" How was the day?",
+        "questionFr": "La nuit. Zawadi : « Usiku mwema ! Ilikuwa siku ya furaha. » Comment était la journée ?",
+        "correctAnswer": "A day of joy",
+        "options": [
+          "A day of joy",
+          "A sad day",
+          "A long school day",
+          "A rainy day"
+        ],
+        "correctAnswerFr": "Une journée de joie",
+        "optionsFr": [
+          "Une journée de joie",
+          "Une triste journée",
+          "Une longue journée d'école",
+          "Un jour de pluie"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sw-k7a-7",
+    "stageId": "swahili-stage-7",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Mtihani mkuu: the great test",
+    "titleFr": "Mtihani mkuu : la grande épreuve",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7a7-q1",
+        "type": "multiple-choice",
+        "question": "The great test. Before the whole town Mzee Bakari asks you to greet the elders at the festival. You say:",
+        "questionFr": "La grande épreuve. Devant toute la ville, Mzee Bakari te demande de saluer les anciens à la fête. Tu dis :",
+        "correctAnswer": "Shikamoo, wazee! Sikukuu njema!",
+        "options": [
+          "Shikamoo, wazee! Sikukuu njema!",
+          "Mambo, wazee! Poa!",
+          "Kwa heri, wazee!",
+          "Bei gani, wazee?"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Salimia wazee, mwanangu.",
+          "reply": "Marahaba!"
+        }
+      },
+      {
+        "id": "sw-k7a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Shiriki\" mean?",
+        "questionFr": "Que veut dire « Shiriki » ?",
+        "correctAnswer": "Share",
+        "options": [
+          "Halwa (sweet)",
+          "Share",
+          "Guests",
+          "Feast"
+        ],
+        "correctAnswerFr": "Partage",
+        "optionsFr": [
+          "Halwa (douceur)",
+          "Partage",
+          "Invités",
+          "Festin"
+        ],
+        "explain": "\"Shiriki\" = Share.",
+        "explainFr": "« Shiriki » = Partage."
+      },
+      {
+        "id": "sw-k7a7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Imba\" mean?",
+        "questionFr": "Que veut dire « Imba » ?",
+        "correctAnswer": "Sing",
+        "options": [
+          "Clap your hands",
+          "Sing",
+          "Drum, dance",
+          "Taarab music"
+        ],
+        "correctAnswerFr": "Chante",
+        "optionsFr": [
+          "Tape des mains",
+          "Chante",
+          "Tambour, danse",
+          "Musique taarab"
+        ],
+        "explain": "\"Imba\" = Sing.",
+        "explainFr": "« Imba » = Chante."
+      },
+      {
+        "id": "sw-k7a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Winner\" in Swahili?",
+        "questionFr": "Comment dit-on « Gagnant » en swahili ?",
+        "correctAnswer": "Mshindi",
+        "options": [
+          "Tamasha",
+          "Sikukuu",
+          "Mshindi",
+          "Shinda"
+        ],
+        "explain": "\"Mshindi\" = Winner.",
+        "explainFr": "« Mshindi » = Gagnant."
+      },
+      {
+        "id": "sw-k7a7-m4",
+        "type": "type-answer",
+        "question": "Type \"Guests\" in Swahili",
+        "questionFr": "Écris « Invités » en swahili",
+        "correctAnswer": "Wageni",
+        "explain": "\"Wageni\" = Guests.",
+        "explainFr": "« Wageni » = Invités."
+      },
+      {
+        "id": "sw-k7a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy holiday\" in Swahili?",
+        "questionFr": "Comment dit-on « Bonne fête » en swahili ?",
+        "correctAnswer": "Sikukuu njema",
+        "options": [
+          "Heri ya Mwaka Mpya",
+          "Sikukuu njema",
+          "Idi Mubarak",
+          "Amani"
+        ],
+        "explain": "\"Sikukuu njema\" = Happy holiday.",
+        "explainFr": "« Sikukuu njema » = Bonne fête."
+      },
+      {
+        "id": "sw-k7a7-m6",
+        "type": "multiple-choice",
+        "question": "Mama cuts a sticky sweet with cardamom for the guests. What is it?",
+        "questionFr": "Maman coupe une douceur collante à la cardamome pour les invités. Qu'est-ce que c'est ?",
+        "correctAnswer": "Halua",
+        "options": [
+          "Halua",
+          "Ugali",
+          "Maharage",
+          "Samaki"
+        ]
+      },
+      {
+        "id": "sw-k7a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessed Eid\" in Swahili?",
+        "questionFr": "Comment dit-on « Aïd Moubarak » en swahili ?",
+        "correctAnswer": "Idi Mubarak",
+        "options": [
+          "Nakutakia",
+          "Idi Mubarak",
+          "Amani",
+          "Sikukuu njema"
+        ],
+        "explain": "\"Idi Mubarak\" = blessed Eid: the greeting at the end of Ramadan on the coast.",
+        "explainFr": "« Idi Mubarak » = Aïd béni : la salutation à la fin du Ramadan sur la côte."
+      },
+      {
+        "id": "sw-k7a7-m8",
+        "type": "multiple-choice",
+        "question": "At night a woman sings old poems with violins and an oud. What music is it?",
+        "questionFr": "La nuit, une femme chante de vieux poèmes avec violons et oud. Quelle musique est-ce ?",
+        "correctAnswer": "Taarab",
+        "options": [
+          "Taarab",
+          "Ngoma ya punda",
+          "Bongo",
+          "Kanga"
+        ]
+      },
+      {
+        "id": "sw-k7a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Swahili?",
+        "questionFr": "Comment dit-on « Joie » en swahili ?",
+        "correctAnswer": "Furaha",
+        "options": [
+          "Piga makofi",
+          "Imba",
+          "Taarab",
+          "Furaha"
+        ],
+        "explain": "\"Furaha\" = Joy.",
+        "explainFr": "« Furaha » = Joie."
+      },
+      {
+        "id": "sw-k7a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Congratulations\" in Swahili?",
+        "questionFr": "Comment dit-on « Félicitations » en swahili ?",
+        "correctAnswer": "Hongera",
+        "options": [
+          "Tamasha",
+          "Mashindano",
+          "Mshindi",
+          "Hongera"
+        ],
+        "explain": "\"Hongera\" = Congratulations.",
+        "explainFr": "« Hongera » = Félicitations."
+      },
+      {
+        "id": "sw-k7a7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Nataka kanga mpya kwa sikukuu.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Nataka kanga mpya kwa sikukuu. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "A new kanga for the festival.",
+        "explainFr": "Une kanga neuve pour la fête.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nataka kanga mpya kwa sikukuu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k7a7-m12",
+        "type": "type-answer",
+        "question": "Type \"Feast\" in Swahili",
+        "questionFr": "Écris « Festin » en swahili",
+        "correctAnswer": "Karamu",
+        "explain": "\"Karamu\" = Feast.",
+        "explainFr": "« Karamu » = Festin."
+      },
+      {
+        "id": "sw-k7a7-m13",
+        "type": "multiple-choice",
+        "question": "Who is the \"mshindi\"?",
+        "questionFr": "Qui est le « mshindi » ?",
+        "correctAnswer": "The winner",
+        "options": [
+          "The winner",
+          "The loser",
+          "The judge",
+          "The donkey"
+        ],
+        "correctAnswerFr": "Le gagnant",
+        "optionsFr": [
+          "Le gagnant",
+          "Le perdant",
+          "Le juge",
+          "L'âne"
+        ]
+      },
+      {
+        "id": "sw-k7a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Baraka\" mean?",
+        "questionFr": "Que veut dire « Baraka » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Blessing",
+          "Blessed Eid",
+          "I wish you",
+          "Happy New Year"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Bénédiction",
+          "Aïd Moubarak",
+          "Je te souhaite",
+          "Bonne année"
+        ],
+        "explain": "\"Baraka\" = Blessing.",
+        "explainFr": "« Baraka » = Bénédiction."
+      },
+      {
+        "id": "sw-k7a7-m15",
+        "type": "multiple-choice",
+        "question": "Show Juma the way. Tap the road.",
+        "questionFr": "Montre le chemin à Juma. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The races: straight on.",
+        "explainFr": "Les courses : tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Mashindano ni mbele. Nenda!"
+        }
+      },
+      {
+        "id": "sw-k7a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Race, competition\" in Swahili?",
+        "questionFr": "Comment dit-on « Course, concours » en swahili ?",
+        "correctAnswer": "Mashindano",
+        "options": [
+          "Mshindi",
+          "Mashindano",
+          "Hongera",
+          "Tamasha"
+        ],
+        "explain": "\"Mashindano\" = Race, competition.",
+        "explainFr": "« Mashindano » = Course, concours."
+      },
+      {
+        "id": "sw-k7a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Singer\" in Swahili?",
+        "questionFr": "Comment dit-on « Chanteur » en swahili ?",
+        "correctAnswer": "Mwimbaji",
+        "options": [
+          "Piga makofi",
+          "Mwimbaji",
+          "Furaha",
+          "Taarab"
+        ],
+        "explain": "\"Mwimbaji\" = Singer.",
+        "explainFr": "« Mwimbaji » = Chanteur."
+      },
+      {
+        "id": "sw-k7a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Sikukuu njema\" mean?",
+        "questionFr": "Que veut dire « Sikukuu njema » ?",
+        "correctAnswer": "Happy holiday",
+        "options": [
+          "Happy holiday",
+          "Blessed Eid",
+          "Blessing",
+          "Peace"
+        ],
+        "correctAnswerFr": "Bonne fête",
+        "optionsFr": [
+          "Bonne fête",
+          "Aïd Moubarak",
+          "Bénédiction",
+          "Paix"
+        ],
+        "explain": "\"Sikukuu njema\" = Happy holiday.",
+        "explainFr": "« Sikukuu njema » = Bonne fête."
+      },
+      {
+        "id": "sw-k7a7-q20",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari: \"Sasa wewe ni bingwa wa Kiswahili!\" What are you now?",
+        "questionFr": "Mzee Bakari : « Sasa wewe ni bingwa wa Kiswahili ! » Que es-tu maintenant ?",
+        "correctAnswer": "A Swahili champion",
+        "options": [
+          "A Swahili champion",
+          "A Swahili guest",
+          "A Swahili student",
+          "A Swahili trader"
+        ],
+        "correctAnswerFr": "Un champion du swahili",
+        "optionsFr": [
+          "Un champion du swahili",
+          "Un invité",
+          "Un élève",
+          "Un commerçant"
+        ],
+        "explain": "\"Bingwa\" = champion, master. You speak Swahili like a mwenyeji. Hongera!",
+        "explainFr": "« Bingwa » = champion, maître. Tu parles swahili comme un enfant du pays. Hongera !",
+        "talk": {
+          "who": "elder",
+          "line": "Sasa wewe ni bingwa wa Kiswahili!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sw-k7b-1",
+    "stageId": "swahili-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Majina yenye maana: names with meaning",
+    "titleFr": "Majina yenye maana : des prénoms qui ont un sens",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7b1-q1",
+        "type": "multiple-choice",
+        "question": "Zawadi asks you something about names. What?",
+        "questionFr": "Zawadi te demande quelque chose sur les prénoms. Quoi ?",
+        "correctAnswer": "What your name means",
+        "options": [
+          "What your name means",
+          "How old you are",
+          "Where you live",
+          "What you want"
+        ],
+        "correctAnswerFr": "Ce que veut dire ton prénom",
+        "optionsFr": [
+          "Ce que veut dire ton prénom",
+          "Ton âge",
+          "Où tu habites",
+          "Ce que tu veux"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Jina lako lina maana gani?"
+        }
+      },
+      {
+        "id": "sw-k7b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Maana\" mean?",
+        "questionFr": "Que veut dire « Maana » ?",
+        "correctAnswer": "Meaning",
+        "options": [
+          "Meaning",
+          "What does your name mean?",
+          "Grace",
+          "Hope"
+        ],
+        "correctAnswerFr": "Sens",
+        "optionsFr": [
+          "Sens",
+          "Que veut dire ton prénom ?",
+          "Grâce",
+          "Espoir"
+        ],
+        "explain": "\"Maana\" = Meaning.",
+        "explainFr": "« Maana » = Sens."
+      },
+      {
+        "id": "sw-k7b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Jina lako lina maana gani?\" mean?",
+        "questionFr": "Que veut dire « Jina lako lina maana gani? » ?",
+        "correctAnswer": "What does your name mean?",
+        "options": [
+          "What does your name mean?",
+          "Faith",
+          "Hope",
+          "Grace"
+        ],
+        "correctAnswerFr": "Que veut dire ton prénom ?",
+        "optionsFr": [
+          "Que veut dire ton prénom ?",
+          "Foi",
+          "Espoir",
+          "Grâce"
+        ],
+        "explain": "\"Jina lako lina maana gani?\" = What does your name mean?",
+        "explainFr": "« Jina lako lina maana gani? » = Que veut dire ton prénom ?"
+      },
+      {
+        "id": "sw-k7b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Imani\" mean?",
+        "questionFr": "Que veut dire « Imani » ?",
+        "correctAnswer": "Faith",
+        "options": [
+          "What does your name mean?",
+          "Love",
+          "Faith",
+          "Hope"
+        ],
+        "correctAnswerFr": "Foi",
+        "optionsFr": [
+          "Que veut dire ton prénom ?",
+          "Amour",
+          "Foi",
+          "Espoir"
+        ],
+        "explain": "\"Imani\" = Faith.",
+        "explainFr": "« Imani » = Foi."
+      },
+      {
+        "id": "sw-k7b1-q5",
+        "type": "multiple-choice",
+        "question": "Zawadi's name means ...",
+        "questionFr": "Le prénom Zawadi veut dire ...",
+        "correctAnswer": "Gift",
+        "options": [
+          "Gift",
+          "Peace",
+          "Hope",
+          "Friday"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Cadeau",
+          "Paix",
+          "Espoir",
+          "Vendredi"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Zawadi maana yake ni zawadi, kipawa.",
+          "wave": true
+        }
+      },
+      {
+        "id": "sw-k7b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Neema\" mean?",
+        "questionFr": "Que veut dire « Neema » ?",
+        "correctAnswer": "Grace",
+        "options": [
+          "Faith",
+          "What does your name mean?",
+          "Meaning",
+          "Grace"
+        ],
+        "correctAnswerFr": "Grâce",
+        "optionsFr": [
+          "Foi",
+          "Que veut dire ton prénom ?",
+          "Sens",
+          "Grâce"
+        ],
+        "explain": "\"Neema\" = Grace.",
+        "explainFr": "« Neema » = Grâce."
+      },
+      {
+        "id": "sw-k7b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Upendo\" mean?",
+        "questionFr": "Que veut dire « Upendo » ?",
+        "correctAnswer": "Love",
+        "options": [
+          "Meaning",
+          "Hope",
+          "Faith",
+          "Love"
+        ],
+        "correctAnswerFr": "Amour",
+        "optionsFr": [
+          "Sens",
+          "Espoir",
+          "Foi",
+          "Amour"
+        ],
+        "explain": "\"Upendo\" = Love.",
+        "explainFr": "« Upendo » = Amour."
+      },
+      {
+        "id": "sw-k7b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tumaini\" mean?",
+        "questionFr": "Que veut dire « Tumaini » ?",
+        "correctAnswer": "Hope",
+        "options": [
+          "Hope",
+          "Love",
+          "Faith",
+          "What does your name mean?"
+        ],
+        "correctAnswerFr": "Espoir",
+        "optionsFr": [
+          "Espoir",
+          "Amour",
+          "Foi",
+          "Que veut dire ton prénom ?"
+        ],
+        "explain": "\"Tumaini\" = Hope.",
+        "explainFr": "« Tumaini » = Espoir."
+      },
+      {
+        "id": "sw-k7b1-q9",
+        "type": "multiple-choice",
+        "question": "A baby girl is named \"Tumaini\". What does it mean?",
+        "questionFr": "Une petite fille s'appelle « Tumaini ». Que veut dire ce prénom ?",
+        "correctAnswer": "Hope",
+        "options": [
+          "Hope",
+          "Love",
+          "Faith",
+          "Joy"
+        ],
+        "correctAnswerFr": "Espoir",
+        "optionsFr": [
+          "Espoir",
+          "Amour",
+          "Foi",
+          "Joie"
+        ]
+      },
+      {
+        "id": "sw-k7b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hope\" in Swahili?",
+        "questionFr": "Comment dit-on « Espoir » en swahili ?",
+        "correctAnswer": "Tumaini",
+        "options": [
+          "Tumaini",
+          "Maana",
+          "Jina lako lina maana gani?",
+          "Imani"
+        ],
+        "explain": "\"Tumaini\" = Hope.",
+        "explainFr": "« Tumaini » = Espoir."
+      },
+      {
+        "id": "sw-k7b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grace\" in Swahili?",
+        "questionFr": "Comment dit-on « Grâce » en swahili ?",
+        "correctAnswer": "Neema",
+        "options": [
+          "Upendo",
+          "Neema",
+          "Imani",
+          "Jina lako lina maana gani?"
+        ],
+        "explain": "\"Neema\" = Grace.",
+        "explainFr": "« Neema » = Grâce."
+      },
+      {
+        "id": "sw-k7b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"What does your name mean?\" in Swahili?",
+        "questionFr": "Comment dit-on « Que veut dire ton prénom ? » en swahili ?",
+        "correctAnswer": "Jina lako lina maana gani?",
+        "options": [
+          "Jina lako lina maana gani?",
+          "Tumaini",
+          "Neema",
+          "Upendo"
+        ],
+        "explain": "\"Jina lako lina maana gani?\" = What does your name mean?",
+        "explainFr": "« Jina lako lina maana gani? » = Que veut dire ton prénom ?"
+      },
+      {
+        "id": "sw-k7b1-q13",
+        "type": "multiple-choice",
+        "question": "Many Swahili names are words. \"Upendo\" means:",
+        "questionFr": "Beaucoup de prénoms swahili sont des mots. « Upendo » veut dire :",
+        "correctAnswer": "Love",
+        "options": [
+          "Love",
+          "Grace",
+          "Rain",
+          "Hope"
+        ],
+        "correctAnswerFr": "Amour",
+        "optionsFr": [
+          "Amour",
+          "Grâce",
+          "Pluie",
+          "Espoir"
+        ]
+      },
+      {
+        "id": "sw-k7b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Faith\" in Swahili?",
+        "questionFr": "Comment dit-on « Foi » en swahili ?",
+        "correctAnswer": "Imani",
+        "options": [
+          "Tumaini",
+          "Maana",
+          "Imani",
+          "Upendo"
+        ],
+        "explain": "\"Imani\" = Faith.",
+        "explainFr": "« Imani » = Foi."
+      },
+      {
+        "id": "sw-k7b1-q15",
+        "type": "type-answer",
+        "question": "Type \"Meaning\" in Swahili",
+        "questionFr": "Écris « Sens » en swahili",
+        "correctAnswer": "Maana",
+        "explain": "\"Maana\" = Meaning.",
+        "explainFr": "« Maana » = Sens."
+      },
+      {
+        "id": "sw-k7b1-q16",
+        "type": "type-answer",
+        "question": "Type \"Grace\" in Swahili",
+        "questionFr": "Écris « Grâce » en swahili",
+        "correctAnswer": "Neema",
+        "explain": "\"Neema\" = Grace.",
+        "explainFr": "« Neema » = Grâce."
+      },
+      {
+        "id": "sw-k7b1-q17",
+        "type": "type-answer",
+        "question": "Ask Juma: what does your name mean?",
+        "questionFr": "Demande à Juma : que veut dire ton prénom ?",
+        "correctAnswer": "Jina lako lina maana gani"
+      },
+      {
+        "id": "sw-k7b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meaning\" in Swahili?",
+        "questionFr": "Comment dit-on « Sens » en swahili ?",
+        "correctAnswer": "Maana",
+        "options": [
+          "Neema",
+          "Maana",
+          "Tumaini",
+          "Jina lako lina maana gani?"
+        ],
+        "explain": "\"Maana\" = Meaning.",
+        "explainFr": "« Maana » = Sens."
+      },
+      {
+        "id": "sw-k7b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love\" in Swahili?",
+        "questionFr": "Comment dit-on « Amour » en swahili ?",
+        "correctAnswer": "Upendo",
+        "options": [
+          "Imani",
+          "Neema",
+          "Jina lako lina maana gani?",
+          "Upendo"
+        ],
+        "explain": "\"Upendo\" = Love.",
+        "explainFr": "« Upendo » = Amour."
+      },
+      {
+        "id": "sw-k7b1-q20",
+        "type": "type-answer",
+        "question": "Type \"Faith\" in Swahili",
+        "questionFr": "Écris « Foi » en swahili",
+        "correctAnswer": "Imani",
+        "explain": "\"Imani\" = Faith.",
+        "explainFr": "« Imani » = Foi."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7b-2",
+    "stageId": "swahili-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kurwa na Doto: birth names and twins",
+    "titleFr": "Kurwa na Doto : prénoms de naissance et jumeaux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7b2-q1",
+        "type": "multiple-choice",
+        "question": "Hamisi's aunt has twins. What are they called?",
+        "questionFr": "La tante de Hamisi a des jumeaux. Comment les appelle-t-on ?",
+        "correctAnswer": "Mapacha",
+        "options": [
+          "Mapacha",
+          "Wageni",
+          "Wazee",
+          "Wateja"
+        ]
+      },
+      {
+        "id": "sw-k7b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mosi\" mean?",
+        "questionFr": "Que veut dire « Mosi » ?",
+        "correctAnswer": "First-born",
+        "options": [
+          "Second-born",
+          "Twins",
+          "First-born",
+          "First twin"
+        ],
+        "correctAnswerFr": "Premier-né",
+        "optionsFr": [
+          "Deuxième-né",
+          "Jumeaux",
+          "Premier-né",
+          "Premier jumeau"
+        ],
+        "explain": "\"Mosi\" = one, first: a name for the first-born.",
+        "explainFr": "« Mosi » = un, premier : un prénom pour le premier-né."
+      },
+      {
+        "id": "sw-k7b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Pili\" mean?",
+        "questionFr": "Que veut dire « Pili » ?",
+        "correctAnswer": "Second-born",
+        "options": [
+          "Second-born",
+          "First twin",
+          "First-born",
+          "Twins"
+        ],
+        "correctAnswerFr": "Deuxième-né",
+        "optionsFr": [
+          "Deuxième-né",
+          "Premier jumeau",
+          "Premier-né",
+          "Jumeaux"
+        ],
+        "explain": "\"Pili\" = Second-born.",
+        "explainFr": "« Pili » = Deuxième-né."
+      },
+      {
+        "id": "sw-k7b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kurwa\" mean?",
+        "questionFr": "Que veut dire « Kurwa » ?",
+        "correctAnswer": "First twin",
+        "options": [
+          "Born on Friday",
+          "First-born",
+          "Second twin",
+          "First twin"
+        ],
+        "correctAnswerFr": "Premier jumeau",
+        "optionsFr": [
+          "Né le vendredi",
+          "Premier-né",
+          "Second jumeau",
+          "Premier jumeau"
+        ],
+        "explain": "\"Kurwa\" and \"Doto\" = the names of twins: first and second.",
+        "explainFr": "« Kurwa » et « Doto » = les prénoms des jumeaux : premier et second."
+      },
+      {
+        "id": "sw-k7b2-q5",
+        "type": "multiple-choice",
+        "question": "The twins are named Kurwa and Doto. Who is Doto?",
+        "questionFr": "Les jumeaux s'appellent Kurwa et Doto. Qui est Doto ?",
+        "correctAnswer": "The second twin",
+        "options": [
+          "The second twin",
+          "The first twin",
+          "Their father",
+          "The doctor"
+        ],
+        "correctAnswerFr": "Le second jumeau",
+        "optionsFr": [
+          "Le second jumeau",
+          "Le premier jumeau",
+          "Leur père",
+          "Le médecin"
+        ]
+      },
+      {
+        "id": "sw-k7b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Doto\" mean?",
+        "questionFr": "Que veut dire « Doto » ?",
+        "correctAnswer": "Second twin",
+        "options": [
+          "Second-born",
+          "Born on Friday",
+          "First twin",
+          "Second twin"
+        ],
+        "correctAnswerFr": "Second jumeau",
+        "optionsFr": [
+          "Deuxième-né",
+          "Né le vendredi",
+          "Premier jumeau",
+          "Second jumeau"
+        ],
+        "explain": "\"Doto\" = Second twin.",
+        "explainFr": "« Doto » = Second jumeau."
+      },
+      {
+        "id": "sw-k7b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mapacha\" mean?",
+        "questionFr": "Que veut dire « Mapacha » ?",
+        "correctAnswer": "Twins",
+        "options": [
+          "Born on Friday",
+          "Twins",
+          "First-born",
+          "First twin"
+        ],
+        "correctAnswerFr": "Jumeaux",
+        "optionsFr": [
+          "Né le vendredi",
+          "Jumeaux",
+          "Premier-né",
+          "Premier jumeau"
+        ],
+        "explain": "\"Mapacha\" = Twins.",
+        "explainFr": "« Mapacha » = Jumeaux."
+      },
+      {
+        "id": "sw-k7b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Juma\" mean?",
+        "questionFr": "Que veut dire « Juma » ?",
+        "correctAnswer": "Born on Friday",
+        "options": [
+          "First-born",
+          "Second twin",
+          "Born on Friday",
+          "First twin"
+        ],
+        "correctAnswerFr": "Né le vendredi",
+        "optionsFr": [
+          "Premier-né",
+          "Second jumeau",
+          "Né le vendredi",
+          "Premier jumeau"
+        ],
+        "explain": "\"Juma\" = Friday (the gathering day), and a name for a boy born then.",
+        "explainFr": "« Juma » = vendredi, et un prénom pour un garçon né ce jour-là."
+      },
+      {
+        "id": "sw-k7b2-q9",
+        "type": "multiple-choice",
+        "question": "Juma laughs: \"Nilizaliwa Ijumaa!\" Why is he called Juma?",
+        "questionFr": "Juma rit : « Nilizaliwa Ijumaa ! » Pourquoi s'appelle-t-il Juma ?",
+        "correctAnswer": "He was born on Friday",
+        "options": [
+          "He was born on Friday",
+          "He likes drums",
+          "He is a twin",
+          "He is the oldest"
+        ],
+        "correctAnswerFr": "Il est né un vendredi",
+        "optionsFr": [
+          "Il est né un vendredi",
+          "Il aime les tambours",
+          "C'est un jumeau",
+          "C'est l'aîné"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Nilizaliwa Ijumaa!",
+          "wave": true
+        }
+      },
+      {
+        "id": "sw-k7b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"First-born\" in Swahili?",
+        "questionFr": "Comment dit-on « Premier-né » en swahili ?",
+        "correctAnswer": "Mosi",
+        "options": [
+          "Juma",
+          "Mapacha",
+          "Kurwa",
+          "Mosi"
+        ],
+        "explain": "\"Mosi\" = one, first: a name for the first-born.",
+        "explainFr": "« Mosi » = un, premier : un prénom pour le premier-né."
+      },
+      {
+        "id": "sw-k7b2-q11",
+        "type": "type-answer",
+        "question": "Type \"Second-born\" in Swahili",
+        "questionFr": "Écris « Deuxième-né » en swahili",
+        "correctAnswer": "Pili",
+        "explain": "\"Pili\" = Second-born.",
+        "explainFr": "« Pili » = Deuxième-né."
+      },
+      {
+        "id": "sw-k7b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Born on Friday\" in Swahili?",
+        "questionFr": "Comment dit-on « Né le vendredi » en swahili ?",
+        "correctAnswer": "Juma",
+        "options": [
+          "Mosi",
+          "Doto",
+          "Mapacha",
+          "Juma"
+        ],
+        "explain": "\"Juma\" = Friday (the gathering day), and a name for a boy born then.",
+        "explainFr": "« Juma » = vendredi, et un prénom pour un garçon né ce jour-là."
+      },
+      {
+        "id": "sw-k7b2-q13",
+        "type": "multiple-choice",
+        "question": "Mama's first baby is called ...",
+        "questionFr": "Le premier bébé de Maman s'appelle ...",
+        "correctAnswer": "Mosi",
+        "options": [
+          "Mosi",
+          "Pili",
+          "Doto",
+          "Kurwa"
+        ]
+      },
+      {
+        "id": "sw-k7b2-q14",
+        "type": "type-answer",
+        "question": "Type \"First twin\" in Swahili",
+        "questionFr": "Écris « Premier jumeau » en swahili",
+        "correctAnswer": "Kurwa",
+        "explain": "\"Kurwa\" and \"Doto\" = the names of twins: first and second.",
+        "explainFr": "« Kurwa » et « Doto » = les prénoms des jumeaux : premier et second."
+      },
+      {
+        "id": "sw-k7b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Second-born\" in Swahili?",
+        "questionFr": "Comment dit-on « Deuxième-né » en swahili ?",
+        "correctAnswer": "Pili",
+        "options": [
+          "Mapacha",
+          "Pili",
+          "Doto",
+          "Kurwa"
+        ],
+        "explain": "\"Pili\" = Second-born.",
+        "explainFr": "« Pili » = Deuxième-né."
+      },
+      {
+        "id": "sw-k7b2-q16",
+        "type": "type-answer",
+        "question": "Type \"First-born\" in Swahili",
+        "questionFr": "Écris « Premier-né » en swahili",
+        "correctAnswer": "Mosi",
+        "explain": "\"Mosi\" = one, first: a name for the first-born.",
+        "explainFr": "« Mosi » = un, premier : un prénom pour le premier-né."
+      },
+      {
+        "id": "sw-k7b2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Mapacha wamezaliwa! Cheza!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Mapacha wamezaliwa! Cheza! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Twins are born: dance!",
+        "explainFr": "Des jumeaux sont nés : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Mapacha wamezaliwa! Cheza!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k7b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Second twin\" in Swahili?",
+        "questionFr": "Comment dit-on « Second jumeau » en swahili ?",
+        "correctAnswer": "Doto",
+        "options": [
+          "Pili",
+          "Mosi",
+          "Mapacha",
+          "Doto"
+        ],
+        "explain": "\"Doto\" = Second twin.",
+        "explainFr": "« Doto » = Second jumeau."
+      },
+      {
+        "id": "sw-k7b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"First twin\" in Swahili?",
+        "questionFr": "Comment dit-on « Premier jumeau » en swahili ?",
+        "correctAnswer": "Kurwa",
+        "options": [
+          "Mapacha",
+          "Juma",
+          "Doto",
+          "Kurwa"
+        ],
+        "explain": "\"Kurwa\" and \"Doto\" = the names of twins: first and second.",
+        "explainFr": "« Kurwa » et « Doto » = les prénoms des jumeaux : premier et second."
+      },
+      {
+        "id": "sw-k7b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twins\" in Swahili?",
+        "questionFr": "Comment dit-on « Jumeaux » en swahili ?",
+        "correctAnswer": "Mapacha",
+        "options": [
+          "Doto",
+          "Mapacha",
+          "Juma",
+          "Kurwa"
+        ],
+        "explain": "\"Mapacha\" = Twins.",
+        "explainFr": "« Mapacha » = Jumeaux."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7b-3",
+    "stageId": "swahili-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Bi, Bwana, Mama Juma: what we call people",
+    "titleFr": "Bi, Bwana, Mama Juma : comment on appelle les gens",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7b3-q1",
+        "type": "multiple-choice",
+        "question": "Neighbours call Juma's mother \"Mama Juma\". Why?",
+        "questionFr": "Les voisins appellent la mère de Juma « Mama Juma ». Pourquoi ?",
+        "correctAnswer": "Juma is her first child",
+        "options": [
+          "Juma is her first child",
+          "Her name is Juma",
+          "She sells juma",
+          "It is rude"
+        ],
+        "correctAnswerFr": "Juma est son premier enfant",
+        "optionsFr": [
+          "Juma est son premier enfant",
+          "Elle s'appelle Juma",
+          "Elle vend des juma",
+          "C'est impoli"
+        ]
+      },
+      {
+        "id": "sw-k7b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Bi\" mean?",
+        "questionFr": "Que veut dire « Bi » ?",
+        "correctAnswer": "Mrs, Ms (respectful)",
+        "options": [
+          "Mrs, Ms (respectful)",
+          "Juma's father",
+          "Uncle (mother's brother)",
+          "Aunt (father's sister)"
+        ],
+        "correctAnswerFr": "Madame (respectueux)",
+        "optionsFr": [
+          "Madame (respectueux)",
+          "Le père de Juma",
+          "Oncle (frère de la mère)",
+          "Tante (soeur du père)"
+        ],
+        "explain": "\"Bi\" (from Bibi) = Mrs / Ms before a woman's name: Bi Rehema.",
+        "explainFr": "« Bi » (de Bibi) = Madame devant un prénom : Bi Rehema."
+      },
+      {
+        "id": "sw-k7b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bwana\" mean?",
+        "questionFr": "Que veut dire « Bwana » ?",
+        "correctAnswer": "Mr, sir",
+        "options": [
+          "Mrs, Ms (respectful)",
+          "Uncle (mother's brother)",
+          "Mr, sir",
+          "Juma's father"
+        ],
+        "correctAnswerFr": "Monsieur",
+        "optionsFr": [
+          "Madame (respectueux)",
+          "Oncle (frère de la mère)",
+          "Monsieur",
+          "Le père de Juma"
+        ],
+        "explain": "\"Bwana\" = Mr, sir.",
+        "explainFr": "« Bwana » = Monsieur."
+      },
+      {
+        "id": "sw-k7b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mama Juma\" mean?",
+        "questionFr": "Que veut dire « Mama Juma » ?",
+        "correctAnswer": "Juma's mother",
+        "options": [
+          "Mrs, Ms (respectful)",
+          "Mr, sir",
+          "Juma's father",
+          "Juma's mother"
+        ],
+        "correctAnswerFr": "La mère de Juma",
+        "optionsFr": [
+          "Madame (respectueux)",
+          "Monsieur",
+          "Le père de Juma",
+          "La mère de Juma"
+        ],
+        "explain": "\"Mama Juma\" = Juma's mother: parents are often called by their first child's name.",
+        "explainFr": "« Mama Juma » = la mère de Juma : on appelle souvent les parents par le nom de l'aîné."
+      },
+      {
+        "id": "sw-k7b3-q5",
+        "type": "multiple-choice",
+        "question": "How do you politely say \"Mrs Rehema\"?",
+        "questionFr": "Comment dire poliment « Madame Rehema » ?",
+        "correctAnswer": "Bi Rehema",
+        "options": [
+          "Bi Rehema",
+          "Bwana Rehema",
+          "Mjomba Rehema",
+          "Rehema tu"
+        ]
+      },
+      {
+        "id": "sw-k7b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Baba Juma\" mean?",
+        "questionFr": "Que veut dire « Baba Juma » ?",
+        "correctAnswer": "Juma's father",
+        "options": [
+          "Juma's father",
+          "Mrs, Ms (respectful)",
+          "Aunt (father's sister)",
+          "Mr, sir"
+        ],
+        "correctAnswerFr": "Le père de Juma",
+        "optionsFr": [
+          "Le père de Juma",
+          "Madame (respectueux)",
+          "Tante (soeur du père)",
+          "Monsieur"
+        ],
+        "explain": "\"Baba Juma\" = Juma's father.",
+        "explainFr": "« Baba Juma » = Le père de Juma."
+      },
+      {
+        "id": "sw-k7b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Shangazi\" mean?",
+        "questionFr": "Que veut dire « Shangazi » ?",
+        "correctAnswer": "Aunt (father's sister)",
+        "options": [
+          "Uncle (mother's brother)",
+          "Aunt (father's sister)",
+          "Mrs, Ms (respectful)",
+          "Juma's father"
+        ],
+        "correctAnswerFr": "Tante (soeur du père)",
+        "optionsFr": [
+          "Oncle (frère de la mère)",
+          "Tante (soeur du père)",
+          "Madame (respectueux)",
+          "Le père de Juma"
+        ],
+        "explain": "\"Shangazi\" = Aunt (father's sister).",
+        "explainFr": "« Shangazi » = Tante (soeur du père)."
+      },
+      {
+        "id": "sw-k7b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mjomba\" mean?",
+        "questionFr": "Que veut dire « Mjomba » ?",
+        "correctAnswer": "Uncle (mother's brother)",
+        "options": [
+          "Mrs, Ms (respectful)",
+          "Aunt (father's sister)",
+          "Uncle (mother's brother)",
+          "Mr, sir"
+        ],
+        "correctAnswerFr": "Oncle (frère de la mère)",
+        "optionsFr": [
+          "Madame (respectueux)",
+          "Tante (soeur du père)",
+          "Oncle (frère de la mère)",
+          "Monsieur"
+        ],
+        "explain": "\"Mjomba\" = Uncle (mother's brother).",
+        "explainFr": "« Mjomba » = Oncle (frère de la mère)."
+      },
+      {
+        "id": "sw-k7b3-q9",
+        "type": "multiple-choice",
+        "question": "Your mother's brother is your ...",
+        "questionFr": "Le frère de ta mère est ton ...",
+        "correctAnswer": "Mjomba",
+        "options": [
+          "Mjomba",
+          "Shangazi",
+          "Babu",
+          "Mwalimu"
+        ]
+      },
+      {
+        "id": "sw-k7b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mr, sir\" in Swahili?",
+        "questionFr": "Comment dit-on « Monsieur » en swahili ?",
+        "correctAnswer": "Bwana",
+        "options": [
+          "Bwana",
+          "Baba Juma",
+          "Mama Juma",
+          "Bi"
+        ],
+        "explain": "\"Bwana\" = Mr, sir.",
+        "explainFr": "« Bwana » = Monsieur."
+      },
+      {
+        "id": "sw-k7b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Juma's mother\" in Swahili?",
+        "questionFr": "Comment dit-on « La mère de Juma » en swahili ?",
+        "correctAnswer": "Mama Juma",
+        "options": [
+          "Mama Juma",
+          "Baba Juma",
+          "Bi",
+          "Bwana"
+        ],
+        "explain": "\"Mama Juma\" = Juma's mother: parents are often called by their first child's name.",
+        "explainFr": "« Mama Juma » = la mère de Juma : on appelle souvent les parents par le nom de l'aîné."
+      },
+      {
+        "id": "sw-k7b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Aunt (father's sister)\" in Swahili?",
+        "questionFr": "Comment dit-on « Tante (soeur du père) » en swahili ?",
+        "correctAnswer": "Shangazi",
+        "options": [
+          "Shangazi",
+          "Bi",
+          "Mjomba",
+          "Mama Juma"
+        ],
+        "explain": "\"Shangazi\" = Aunt (father's sister).",
+        "explainFr": "« Shangazi » = Tante (soeur du père)."
+      },
+      {
+        "id": "sw-k7b3-q13",
+        "type": "multiple-choice",
+        "question": "Your father's sister is your ...",
+        "questionFr": "La soeur de ton père est ta ...",
+        "correctAnswer": "Shangazi",
+        "options": [
+          "Shangazi",
+          "Mjomba",
+          "Bibi",
+          "Dada"
+        ]
+      },
+      {
+        "id": "sw-k7b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mrs, Ms (respectful)\" in Swahili?",
+        "questionFr": "Comment dit-on « Madame (respectueux) » en swahili ?",
+        "correctAnswer": "Bi",
+        "options": [
+          "Bi",
+          "Bwana",
+          "Baba Juma",
+          "Shangazi"
+        ],
+        "explain": "\"Bi\" (from Bibi) = Mrs / Ms before a woman's name: Bi Rehema.",
+        "explainFr": "« Bi » (de Bibi) = Madame devant un prénom : Bi Rehema."
+      },
+      {
+        "id": "sw-k7b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Juma's father\" in Swahili?",
+        "questionFr": "Comment dit-on « Le père de Juma » en swahili ?",
+        "correctAnswer": "Baba Juma",
+        "options": [
+          "Mama Juma",
+          "Shangazi",
+          "Baba Juma",
+          "Mjomba"
+        ],
+        "explain": "\"Baba Juma\" = Juma's father.",
+        "explainFr": "« Baba Juma » = Le père de Juma."
+      },
+      {
+        "id": "sw-k7b3-q16",
+        "type": "type-answer",
+        "question": "Type \"Juma's mother\" in Swahili",
+        "questionFr": "Écris « La mère de Juma » en swahili",
+        "correctAnswer": "Mama Juma",
+        "explain": "\"Mama Juma\" = Juma's mother: parents are often called by their first child's name.",
+        "explainFr": "« Mama Juma » = la mère de Juma : on appelle souvent les parents par le nom de l'aîné."
+      },
+      {
+        "id": "sw-k7b3-q17",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Bwana Bakari amekuja. Simama!\"",
+        "questionFr": "Fais ce que dit Zawadi : « Bwana Bakari amekuja. Simama! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Stand up for the elder.",
+        "explainFr": "Lève-toi pour l'ancien.",
+        "act": {
+          "scene": "obi",
+          "line": "Bwana Bakari amekuja. Simama!",
+          "npc": "woman",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "sw-k7b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Uncle (mother's brother)\" in Swahili?",
+        "questionFr": "Comment dit-on « Oncle (frère de la mère) » en swahili ?",
+        "correctAnswer": "Mjomba",
+        "options": [
+          "Shangazi",
+          "Mama Juma",
+          "Bwana",
+          "Mjomba"
+        ],
+        "explain": "\"Mjomba\" = Uncle (mother's brother).",
+        "explainFr": "« Mjomba » = Oncle (frère de la mère)."
+      },
+      {
+        "id": "sw-k7b3-q19",
+        "type": "type-answer",
+        "question": "Type \"Mrs, Ms (respectful)\" in Swahili",
+        "questionFr": "Écris « Madame (respectueux) » en swahili",
+        "correctAnswer": "Bi",
+        "explain": "\"Bi\" (from Bibi) = Mrs / Ms before a woman's name: Bi Rehema.",
+        "explainFr": "« Bi » (de Bibi) = Madame devant un prénom : Bi Rehema."
+      },
+      {
+        "id": "sw-k7b3-q20",
+        "type": "type-answer",
+        "question": "Type \"Mr, sir\" in Swahili",
+        "questionFr": "Écris « Monsieur » en swahili",
+        "correctAnswer": "Bwana",
+        "explain": "\"Bwana\" = Mr, sir.",
+        "explainFr": "« Bwana » = Monsieur."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7b-4",
+    "stageId": "swahili-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Mtoto mchanga: a new baby",
+    "titleFr": "Mtoto mchanga : un nouveau bébé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7b4-q1",
+        "type": "multiple-choice",
+        "question": "Shangazi has a newborn. What do you say?",
+        "questionFr": "La tante a un nouveau-né. Que dis-tu ?",
+        "correctAnswer": "Hongera kwa mtoto!",
+        "options": [
+          "Hongera kwa mtoto!",
+          "Pole sana!",
+          "Upone haraka!",
+          "Safari njema!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Tumepata mtoto!",
+          "wave": true,
+          "reply": "Hongera!"
+        }
+      },
+      {
+        "id": "sw-k7b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mtoto mchanga\" mean?",
+        "questionFr": "Que veut dire « Mtoto mchanga » ?",
+        "correctAnswer": "Newborn baby",
+        "options": [
+          "God bless (the baby)",
+          "To give a name",
+          "Newborn baby",
+          "Blessing (also a name)"
+        ],
+        "correctAnswerFr": "Nouveau-né",
+        "optionsFr": [
+          "Que Dieu le bénisse",
+          "Donner un prénom",
+          "Nouveau-né",
+          "Bénédiction (aussi un prénom)"
+        ],
+        "explain": "\"Mtoto mchanga\" = Newborn baby.",
+        "explainFr": "« Mtoto mchanga » = Nouveau-né."
+      },
+      {
+        "id": "sw-k7b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kumpa jina\" mean?",
+        "questionFr": "Que veut dire « Kumpa jina » ?",
+        "correctAnswer": "To give a name",
+        "options": [
+          "Blessing (also a name)",
+          "God bless (the baby)",
+          "Newborn baby",
+          "To give a name"
+        ],
+        "correctAnswerFr": "Donner un prénom",
+        "optionsFr": [
+          "Bénédiction (aussi un prénom)",
+          "Que Dieu le bénisse",
+          "Nouveau-né",
+          "Donner un prénom"
+        ],
+        "explain": "\"Kumpa jina\" = To give a name.",
+        "explainFr": "« Kumpa jina » = Donner un prénom."
+      },
+      {
+        "id": "sw-k7b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Hongera kwa mtoto\" mean?",
+        "questionFr": "Que veut dire « Hongera kwa mtoto » ?",
+        "correctAnswer": "Congratulations on the baby",
+        "options": [
+          "Naming party",
+          "God bless (the baby)",
+          "Blessing (also a name)",
+          "Congratulations on the baby"
+        ],
+        "correctAnswerFr": "Félicitations pour le bébé",
+        "optionsFr": [
+          "Fête du prénom",
+          "Que Dieu le bénisse",
+          "Bénédiction (aussi un prénom)",
+          "Félicitations pour le bébé"
+        ],
+        "explain": "\"Hongera kwa mtoto\" = Congratulations on the baby.",
+        "explainFr": "« Hongera kwa mtoto » = Félicitations pour le bébé."
+      },
+      {
+        "id": "sw-k7b4-q5",
+        "type": "multiple-choice",
+        "question": "The family names the baby \"Baraka\". What does it mean?",
+        "questionFr": "La famille appelle le bébé « Baraka ». Que veut dire ce prénom ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Blessing",
+          "Twin",
+          "Friday",
+          "Gift"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Bénédiction",
+          "Jumeau",
+          "Vendredi",
+          "Cadeau"
+        ]
+      },
+      {
+        "id": "sw-k7b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mungu ambariki\" mean?",
+        "questionFr": "Que veut dire « Mungu ambariki » ?",
+        "correctAnswer": "God bless (the baby)",
+        "options": [
+          "Congratulations on the baby",
+          "God bless (the baby)",
+          "Newborn baby",
+          "Naming party"
+        ],
+        "correctAnswerFr": "Que Dieu le bénisse",
+        "optionsFr": [
+          "Félicitations pour le bébé",
+          "Que Dieu le bénisse",
+          "Nouveau-né",
+          "Fête du prénom"
+        ],
+        "explain": "\"Mungu ambariki\" = God bless (the baby).",
+        "explainFr": "« Mungu ambariki » = Que Dieu le bénisse."
+      },
+      {
+        "id": "sw-k7b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Baraka\" mean?",
+        "questionFr": "Que veut dire « Baraka » ?",
+        "correctAnswer": "Blessing (also a name)",
+        "options": [
+          "Newborn baby",
+          "Congratulations on the baby",
+          "Blessing (also a name)",
+          "To give a name"
+        ],
+        "correctAnswerFr": "Bénédiction (aussi un prénom)",
+        "optionsFr": [
+          "Nouveau-né",
+          "Félicitations pour le bébé",
+          "Bénédiction (aussi un prénom)",
+          "Donner un prénom"
+        ],
+        "explain": "\"Baraka\" = Blessing (also a name).",
+        "explainFr": "« Baraka » = Bénédiction (aussi un prénom)."
+      },
+      {
+        "id": "sw-k7b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sherehe ya jina\" mean?",
+        "questionFr": "Que veut dire « Sherehe ya jina » ?",
+        "correctAnswer": "Naming party",
+        "options": [
+          "To give a name",
+          "Blessing (also a name)",
+          "God bless (the baby)",
+          "Naming party"
+        ],
+        "correctAnswerFr": "Fête du prénom",
+        "optionsFr": [
+          "Donner un prénom",
+          "Bénédiction (aussi un prénom)",
+          "Que Dieu le bénisse",
+          "Fête du prénom"
+        ],
+        "explain": "\"Sherehe ya jina\" = Naming party.",
+        "explainFr": "« Sherehe ya jina » = Fête du prénom."
+      },
+      {
+        "id": "sw-k7b4-q9",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari holds the baby: \"Mungu ambariki.\" What does he say?",
+        "questionFr": "Mzee Bakari tient le bébé : « Mungu ambariki. » Que dit-il ?",
+        "correctAnswer": "God bless him",
+        "options": [
+          "God bless him",
+          "He is hungry",
+          "He is sleeping",
+          "Give him water"
+        ],
+        "correctAnswerFr": "Que Dieu le bénisse",
+        "optionsFr": [
+          "Que Dieu le bénisse",
+          "Il a faim",
+          "Il dort",
+          "Donne-lui de l'eau"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mungu ambariki mtoto huyu.",
+          "wave": true,
+          "reply": "Amina!"
+        }
+      },
+      {
+        "id": "sw-k7b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing (also a name)\" in Swahili?",
+        "questionFr": "Comment dit-on « Bénédiction (aussi un prénom) » en swahili ?",
+        "correctAnswer": "Baraka",
+        "options": [
+          "Baraka",
+          "Hongera kwa mtoto",
+          "Mtoto mchanga",
+          "Mungu ambariki"
+        ],
+        "explain": "\"Baraka\" = Blessing (also a name).",
+        "explainFr": "« Baraka » = Bénédiction (aussi un prénom)."
+      },
+      {
+        "id": "sw-k7b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To give a name\" in Swahili?",
+        "questionFr": "Comment dit-on « Donner un prénom » en swahili ?",
+        "correctAnswer": "Kumpa jina",
+        "options": [
+          "Mtoto mchanga",
+          "Mungu ambariki",
+          "Baraka",
+          "Kumpa jina"
+        ],
+        "explain": "\"Kumpa jina\" = To give a name.",
+        "explainFr": "« Kumpa jina » = Donner un prénom."
+      },
+      {
+        "id": "sw-k7b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Congratulations on the baby\" in Swahili?",
+        "questionFr": "Comment dit-on « Félicitations pour le bébé » en swahili ?",
+        "correctAnswer": "Hongera kwa mtoto",
+        "options": [
+          "Mungu ambariki",
+          "Hongera kwa mtoto",
+          "Baraka",
+          "Kumpa jina"
+        ],
+        "explain": "\"Hongera kwa mtoto\" = Congratulations on the baby.",
+        "explainFr": "« Hongera kwa mtoto » = Félicitations pour le bébé."
+      },
+      {
+        "id": "sw-k7b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Lete tende kwa wageni.\"",
+        "questionFr": "Fais ce que dit Zawadi : « Lete tende kwa wageni. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Dates for the naming-party guests.",
+        "explainFr": "Des dattes pour les invités.",
+        "act": {
+          "scene": "obi",
+          "line": "Lete tende kwa wageni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k7b4-q14",
+        "type": "type-answer",
+        "question": "Type \"Congratulations on the baby\" in Swahili",
+        "questionFr": "Écris « Félicitations pour le bébé » en swahili",
+        "correctAnswer": "Hongera kwa mtoto",
+        "explain": "\"Hongera kwa mtoto\" = Congratulations on the baby.",
+        "explainFr": "« Hongera kwa mtoto » = Félicitations pour le bébé."
+      },
+      {
+        "id": "sw-k7b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Newborn baby\" in Swahili?",
+        "questionFr": "Comment dit-on « Nouveau-né » en swahili ?",
+        "correctAnswer": "Mtoto mchanga",
+        "options": [
+          "Baraka",
+          "Mtoto mchanga",
+          "Sherehe ya jina",
+          "Hongera kwa mtoto"
+        ],
+        "explain": "\"Mtoto mchanga\" = Newborn baby.",
+        "explainFr": "« Mtoto mchanga » = Nouveau-né."
+      },
+      {
+        "id": "sw-k7b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Naming party\" in Swahili?",
+        "questionFr": "Comment dit-on « Fête du prénom » en swahili ?",
+        "correctAnswer": "Sherehe ya jina",
+        "options": [
+          "Mungu ambariki",
+          "Kumpa jina",
+          "Sherehe ya jina",
+          "Baraka"
+        ],
+        "explain": "\"Sherehe ya jina\" = Naming party.",
+        "explainFr": "« Sherehe ya jina » = Fête du prénom."
+      },
+      {
+        "id": "sw-k7b4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Ni sherehe ya jina! Cheza!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Ni sherehe ya jina! Cheza! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Naming party: dance!",
+        "explainFr": "Fête du prénom : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Ni sherehe ya jina! Cheza!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k7b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"God bless (the baby)\" in Swahili?",
+        "questionFr": "Comment dit-on « Que Dieu le bénisse » en swahili ?",
+        "correctAnswer": "Mungu ambariki",
+        "options": [
+          "Mungu ambariki",
+          "Baraka",
+          "Kumpa jina",
+          "Mtoto mchanga"
+        ],
+        "explain": "\"Mungu ambariki\" = God bless (the baby).",
+        "explainFr": "« Mungu ambariki » = Que Dieu le bénisse."
+      },
+      {
+        "id": "sw-k7b4-q19",
+        "type": "type-answer",
+        "question": "Type \"To give a name\" in Swahili",
+        "questionFr": "Écris « Donner un prénom » en swahili",
+        "correctAnswer": "Kumpa jina",
+        "explain": "\"Kumpa jina\" = To give a name.",
+        "explainFr": "« Kumpa jina » = Donner un prénom."
+      },
+      {
+        "id": "sw-k7b4-q20",
+        "type": "type-answer",
+        "question": "Type \"Newborn baby\" in Swahili",
+        "questionFr": "Écris « Nouveau-né » en swahili",
+        "correctAnswer": "Mtoto mchanga",
+        "explain": "\"Mtoto mchanga\" = Newborn baby.",
+        "explainFr": "« Mtoto mchanga » = Nouveau-né."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7b-5",
+    "stageId": "swahili-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the names chest",
+    "titleFr": "Révision : le coffre des prénoms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Hongera kwa mtoto\" mean?",
+        "questionFr": "Que veut dire « Hongera kwa mtoto » ?",
+        "correctAnswer": "Congratulations on the baby",
+        "options": [
+          "Naming party",
+          "God bless (the baby)",
+          "Blessing (also a name)",
+          "Congratulations on the baby"
+        ],
+        "correctAnswerFr": "Félicitations pour le bébé",
+        "optionsFr": [
+          "Fête du prénom",
+          "Que Dieu le bénisse",
+          "Bénédiction (aussi un prénom)",
+          "Félicitations pour le bébé"
+        ],
+        "explain": "\"Hongera kwa mtoto\" = Congratulations on the baby.",
+        "explainFr": "« Hongera kwa mtoto » = Félicitations pour le bébé."
+      },
+      {
+        "id": "sw-k7b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love\" in Swahili?",
+        "questionFr": "Comment dit-on « Amour » en swahili ?",
+        "correctAnswer": "Upendo",
+        "options": [
+          "Imani",
+          "Neema",
+          "Jina lako lina maana gani?",
+          "Upendo"
+        ],
+        "explain": "\"Upendo\" = Love.",
+        "explainFr": "« Upendo » = Amour."
+      },
+      {
+        "id": "sw-k7b5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Jina lako lina maana gani?\" mean?",
+        "questionFr": "Que veut dire « Jina lako lina maana gani? » ?",
+        "correctAnswer": "What does your name mean?",
+        "options": [
+          "What does your name mean?",
+          "Faith",
+          "Hope",
+          "Grace"
+        ],
+        "correctAnswerFr": "Que veut dire ton prénom ?",
+        "optionsFr": [
+          "Que veut dire ton prénom ?",
+          "Foi",
+          "Espoir",
+          "Grâce"
+        ],
+        "explain": "\"Jina lako lina maana gani?\" = What does your name mean?",
+        "explainFr": "« Jina lako lina maana gani? » = Que veut dire ton prénom ?"
+      },
+      {
+        "id": "sw-k7b5-q4",
+        "type": "multiple-choice",
+        "question": "Neighbours call Juma's mother \"Mama Juma\". Why?",
+        "questionFr": "Les voisins appellent la mère de Juma « Mama Juma ». Pourquoi ?",
+        "correctAnswer": "Juma is her first child",
+        "options": [
+          "Juma is her first child",
+          "Her name is Juma",
+          "She sells juma",
+          "It is rude"
+        ],
+        "correctAnswerFr": "Juma est son premier enfant",
+        "optionsFr": [
+          "Juma est son premier enfant",
+          "Elle s'appelle Juma",
+          "Elle vend des juma",
+          "C'est impoli"
+        ]
+      },
+      {
+        "id": "sw-k7b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Shangazi\" mean?",
+        "questionFr": "Que veut dire « Shangazi » ?",
+        "correctAnswer": "Aunt (father's sister)",
+        "options": [
+          "Uncle (mother's brother)",
+          "Aunt (father's sister)",
+          "Mrs, Ms (respectful)",
+          "Juma's father"
+        ],
+        "correctAnswerFr": "Tante (soeur du père)",
+        "optionsFr": [
+          "Oncle (frère de la mère)",
+          "Tante (soeur du père)",
+          "Madame (respectueux)",
+          "Le père de Juma"
+        ],
+        "explain": "\"Shangazi\" = Aunt (father's sister).",
+        "explainFr": "« Shangazi » = Tante (soeur du père)."
+      },
+      {
+        "id": "sw-k7b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mungu ambariki\" mean?",
+        "questionFr": "Que veut dire « Mungu ambariki » ?",
+        "correctAnswer": "God bless (the baby)",
+        "options": [
+          "Congratulations on the baby",
+          "God bless (the baby)",
+          "Newborn baby",
+          "Naming party"
+        ],
+        "correctAnswerFr": "Que Dieu le bénisse",
+        "optionsFr": [
+          "Félicitations pour le bébé",
+          "Que Dieu le bénisse",
+          "Nouveau-né",
+          "Fête du prénom"
+        ],
+        "explain": "\"Mungu ambariki\" = God bless (the baby).",
+        "explainFr": "« Mungu ambariki » = Que Dieu le bénisse."
+      },
+      {
+        "id": "sw-k7b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kumpa jina\" mean?",
+        "questionFr": "Que veut dire « Kumpa jina » ?",
+        "correctAnswer": "To give a name",
+        "options": [
+          "Blessing (also a name)",
+          "God bless (the baby)",
+          "Newborn baby",
+          "To give a name"
+        ],
+        "correctAnswerFr": "Donner un prénom",
+        "optionsFr": [
+          "Bénédiction (aussi un prénom)",
+          "Que Dieu le bénisse",
+          "Nouveau-né",
+          "Donner un prénom"
+        ],
+        "explain": "\"Kumpa jina\" = To give a name.",
+        "explainFr": "« Kumpa jina » = Donner un prénom."
+      },
+      {
+        "id": "sw-k7b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Imani\" mean?",
+        "questionFr": "Que veut dire « Imani » ?",
+        "correctAnswer": "Faith",
+        "options": [
+          "What does your name mean?",
+          "Love",
+          "Faith",
+          "Hope"
+        ],
+        "correctAnswerFr": "Foi",
+        "optionsFr": [
+          "Que veut dire ton prénom ?",
+          "Amour",
+          "Foi",
+          "Espoir"
+        ],
+        "explain": "\"Imani\" = Faith.",
+        "explainFr": "« Imani » = Foi."
+      },
+      {
+        "id": "sw-k7b5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"What does your name mean?\" in Swahili?",
+        "questionFr": "Comment dit-on « Que veut dire ton prénom ? » en swahili ?",
+        "correctAnswer": "Jina lako lina maana gani?",
+        "options": [
+          "Jina lako lina maana gani?",
+          "Tumaini",
+          "Neema",
+          "Upendo"
+        ],
+        "explain": "\"Jina lako lina maana gani?\" = What does your name mean?",
+        "explainFr": "« Jina lako lina maana gani? » = Que veut dire ton prénom ?"
+      },
+      {
+        "id": "sw-k7b5-q10",
+        "type": "multiple-choice",
+        "question": "Many Swahili names are words. \"Upendo\" means:",
+        "questionFr": "Beaucoup de prénoms swahili sont des mots. « Upendo » veut dire :",
+        "correctAnswer": "Love",
+        "options": [
+          "Love",
+          "Grace",
+          "Rain",
+          "Hope"
+        ],
+        "correctAnswerFr": "Amour",
+        "optionsFr": [
+          "Amour",
+          "Grâce",
+          "Pluie",
+          "Espoir"
+        ]
+      },
+      {
+        "id": "sw-k7b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Second-born\" in Swahili?",
+        "questionFr": "Comment dit-on « Deuxième-né » en swahili ?",
+        "correctAnswer": "Pili",
+        "options": [
+          "Mapacha",
+          "Pili",
+          "Doto",
+          "Kurwa"
+        ],
+        "explain": "\"Pili\" = Second-born.",
+        "explainFr": "« Pili » = Deuxième-né."
+      },
+      {
+        "id": "sw-k7b5-q12",
+        "type": "type-answer",
+        "question": "Type \"First-born\" in Swahili",
+        "questionFr": "Écris « Premier-né » en swahili",
+        "correctAnswer": "Mosi",
+        "explain": "\"Mosi\" = one, first: a name for the first-born.",
+        "explainFr": "« Mosi » = un, premier : un prénom pour le premier-né."
+      },
+      {
+        "id": "sw-k7b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Congratulations on the baby\" in Swahili?",
+        "questionFr": "Comment dit-on « Félicitations pour le bébé » en swahili ?",
+        "correctAnswer": "Hongera kwa mtoto",
+        "options": [
+          "Mungu ambariki",
+          "Hongera kwa mtoto",
+          "Baraka",
+          "Kumpa jina"
+        ],
+        "explain": "\"Hongera kwa mtoto\" = Congratulations on the baby.",
+        "explainFr": "« Hongera kwa mtoto » = Félicitations pour le bébé."
+      },
+      {
+        "id": "sw-k7b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Uncle (mother's brother)\" in Swahili?",
+        "questionFr": "Comment dit-on « Oncle (frère de la mère) » en swahili ?",
+        "correctAnswer": "Mjomba",
+        "options": [
+          "Shangazi",
+          "Mama Juma",
+          "Bwana",
+          "Mjomba"
+        ],
+        "explain": "\"Mjomba\" = Uncle (mother's brother).",
+        "explainFr": "« Mjomba » = Oncle (frère de la mère)."
+      },
+      {
+        "id": "sw-k7b5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Bwana Bakari amekuja. Simama!\"",
+        "questionFr": "Fais ce que dit Zawadi : « Bwana Bakari amekuja. Simama! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Stand up for the elder.",
+        "explainFr": "Lève-toi pour l'ancien.",
+        "act": {
+          "scene": "obi",
+          "line": "Bwana Bakari amekuja. Simama!",
+          "npc": "woman",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "sw-k7b5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Mapacha wamezaliwa! Cheza!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Mapacha wamezaliwa! Cheza! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Twins are born: dance!",
+        "explainFr": "Des jumeaux sont nés : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Mapacha wamezaliwa! Cheza!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k7b5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Bi\" mean?",
+        "questionFr": "Que veut dire « Bi » ?",
+        "correctAnswer": "Mrs, Ms (respectful)",
+        "options": [
+          "Mrs, Ms (respectful)",
+          "Juma's father",
+          "Uncle (mother's brother)",
+          "Aunt (father's sister)"
+        ],
+        "correctAnswerFr": "Madame (respectueux)",
+        "optionsFr": [
+          "Madame (respectueux)",
+          "Le père de Juma",
+          "Oncle (frère de la mère)",
+          "Tante (soeur du père)"
+        ],
+        "explain": "\"Bi\" (from Bibi) = Mrs / Ms before a woman's name: Bi Rehema.",
+        "explainFr": "« Bi » (de Bibi) = Madame devant un prénom : Bi Rehema."
+      },
+      {
+        "id": "sw-k7b5-q18",
+        "type": "type-answer",
+        "question": "Type \"First twin\" in Swahili",
+        "questionFr": "Écris « Premier jumeau » en swahili",
+        "correctAnswer": "Kurwa",
+        "explain": "\"Kurwa\" and \"Doto\" = the names of twins: first and second.",
+        "explainFr": "« Kurwa » et « Doto » = les prénoms des jumeaux : premier et second."
+      },
+      {
+        "id": "sw-k7b5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Doto\" mean?",
+        "questionFr": "Que veut dire « Doto » ?",
+        "correctAnswer": "Second twin",
+        "options": [
+          "Second-born",
+          "Born on Friday",
+          "First twin",
+          "Second twin"
+        ],
+        "correctAnswerFr": "Second jumeau",
+        "optionsFr": [
+          "Deuxième-né",
+          "Né le vendredi",
+          "Premier jumeau",
+          "Second jumeau"
+        ],
+        "explain": "\"Doto\" = Second twin.",
+        "explainFr": "« Doto » = Second jumeau."
+      },
+      {
+        "id": "sw-k7b5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Ni sherehe ya jina! Cheza!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Ni sherehe ya jina! Cheza! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Naming party: dance!",
+        "explainFr": "Fête du prénom : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Ni sherehe ya jina! Cheza!",
+          "npc": "obinna"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sw-k7b-6",
+    "stageId": "swahili-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Sherehe ya mapacha: the twins' naming day",
+    "titleFr": "Sherehe ya mapacha : le jour du prénom des jumeaux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7b6-q1",
+        "type": "multiple-choice",
+        "question": "Naming day for the twins. You arrive at the door:",
+        "questionFr": "Le jour du prénom des jumeaux. Tu arrives à la porte :",
+        "correctAnswer": "Hodi!",
+        "options": [
+          "Hodi!",
+          "Mambo!",
+          "Shusha hapa!",
+          "Bei gani?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Karibu ndani!",
+          "wave": true
+        }
+      },
+      {
+        "id": "sw-k7b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"To give a name\" in Swahili?",
+        "questionFr": "Comment dit-on « Donner un prénom » en swahili ?",
+        "correctAnswer": "Kumpa jina",
+        "options": [
+          "Mtoto mchanga",
+          "Mungu ambariki",
+          "Baraka",
+          "Kumpa jina"
+        ],
+        "explain": "\"Kumpa jina\" = To give a name.",
+        "explainFr": "« Kumpa jina » = Donner un prénom."
+      },
+      {
+        "id": "sw-k7b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you politely say \"Mrs Rehema\"?",
+        "questionFr": "Comment dire poliment « Madame Rehema » ?",
+        "correctAnswer": "Bi Rehema",
+        "options": [
+          "Bi Rehema",
+          "Bwana Rehema",
+          "Mjomba Rehema",
+          "Rehema tu"
+        ]
+      },
+      {
+        "id": "sw-k7b6-q4",
+        "type": "multiple-choice",
+        "question": "You greet the twins' mother:",
+        "questionFr": "Tu salues la mère des jumeaux :",
+        "correctAnswer": "Hongera kwa mapacha!",
+        "options": [
+          "Hongera kwa mapacha!",
+          "Pole kwa mapacha!",
+          "Kwa heri!",
+          "Sijui!"
+        ]
+      },
+      {
+        "id": "sw-k7b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kumpa jina\" mean?",
+        "questionFr": "Que veut dire « Kumpa jina » ?",
+        "correctAnswer": "To give a name",
+        "options": [
+          "Blessing (also a name)",
+          "God bless (the baby)",
+          "Newborn baby",
+          "To give a name"
+        ],
+        "correctAnswerFr": "Donner un prénom",
+        "optionsFr": [
+          "Bénédiction (aussi un prénom)",
+          "Que Dieu le bénisse",
+          "Nouveau-né",
+          "Donner un prénom"
+        ],
+        "explain": "\"Kumpa jina\" = To give a name.",
+        "explainFr": "« Kumpa jina » = Donner un prénom."
+      },
+      {
+        "id": "sw-k7b6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"First-born\" in Swahili?",
+        "questionFr": "Comment dit-on « Premier-né » en swahili ?",
+        "correctAnswer": "Mosi",
+        "options": [
+          "Juma",
+          "Mapacha",
+          "Kurwa",
+          "Mosi"
+        ],
+        "explain": "\"Mosi\" = one, first: a name for the first-born.",
+        "explainFr": "« Mosi » = un, premier : un prénom pour le premier-né."
+      },
+      {
+        "id": "sw-k7b6-q7",
+        "type": "multiple-choice",
+        "question": "The twins are named ...",
+        "questionFr": "Les jumeaux reçoivent les prénoms ...",
+        "correctAnswer": "Kurwa na Doto",
+        "options": [
+          "Kurwa na Doto",
+          "Mosi na Pili",
+          "Juma na Zawadi",
+          "Bi na Bwana"
+        ]
+      },
+      {
+        "id": "sw-k7b6-q8",
+        "type": "type-answer",
+        "question": "Type \"Second-born\" in Swahili",
+        "questionFr": "Écris « Deuxième-né » en swahili",
+        "correctAnswer": "Pili",
+        "explain": "\"Pili\" = Second-born.",
+        "explainFr": "« Pili » = Deuxième-né."
+      },
+      {
+        "id": "sw-k7b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Hongera kwa mtoto\" mean?",
+        "questionFr": "Que veut dire « Hongera kwa mtoto » ?",
+        "correctAnswer": "Congratulations on the baby",
+        "options": [
+          "Naming party",
+          "God bless (the baby)",
+          "Blessing (also a name)",
+          "Congratulations on the baby"
+        ],
+        "correctAnswerFr": "Félicitations pour le bébé",
+        "optionsFr": [
+          "Fête du prénom",
+          "Que Dieu le bénisse",
+          "Bénédiction (aussi un prénom)",
+          "Félicitations pour le bébé"
+        ],
+        "explain": "\"Hongera kwa mtoto\" = Congratulations on the baby.",
+        "explainFr": "« Hongera kwa mtoto » = Félicitations pour le bébé."
+      },
+      {
+        "id": "sw-k7b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Lete maji kwa wageni.\"",
+        "questionFr": "Fais ce que dit Zawadi : « Lete maji kwa wageni. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Water for the guests.",
+        "explainFr": "De l'eau pour les invités.",
+        "act": {
+          "scene": "obi",
+          "line": "Lete maji kwa wageni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k7b6-q11",
+        "type": "type-answer",
+        "question": "Type \"First twin\" in Swahili",
+        "questionFr": "Écris « Premier jumeau » en swahili",
+        "correctAnswer": "Kurwa",
+        "explain": "\"Kurwa\" and \"Doto\" = the names of twins: first and second.",
+        "explainFr": "« Kurwa » et « Doto » = les prénoms des jumeaux : premier et second."
+      },
+      {
+        "id": "sw-k7b6-q12",
+        "type": "multiple-choice",
+        "question": "Mama's first baby is called ...",
+        "questionFr": "Le premier bébé de Maman s'appelle ...",
+        "correctAnswer": "Mosi",
+        "options": [
+          "Mosi",
+          "Pili",
+          "Doto",
+          "Kurwa"
+        ]
+      },
+      {
+        "id": "sw-k7b6-q13",
+        "type": "multiple-choice",
+        "question": "Zawadi asks: \"Wageni ni saba. Lete sahani saba.\" Give the right number.",
+        "questionFr": "Zawadi demande : « Wageni ni saba. Lete sahani saba. » Donne le bon nombre.",
+        "correctAnswer": "7",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "explain": "Seven guests: seven plates.",
+        "explainFr": "Sept invités : sept assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wageni ni saba. Lete sahani saba.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sw-k7b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Aunt (father's sister)\" in Swahili?",
+        "questionFr": "Comment dit-on « Tante (soeur du père) » en swahili ?",
+        "correctAnswer": "Shangazi",
+        "options": [
+          "Shangazi",
+          "Bi",
+          "Mjomba",
+          "Mama Juma"
+        ],
+        "explain": "\"Shangazi\" = Aunt (father's sister).",
+        "explainFr": "« Shangazi » = Tante (soeur du père)."
+      },
+      {
+        "id": "sw-k7b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing (also a name)\" in Swahili?",
+        "questionFr": "Comment dit-on « Bénédiction (aussi un prénom) » en swahili ?",
+        "correctAnswer": "Baraka",
+        "options": [
+          "Baraka",
+          "Hongera kwa mtoto",
+          "Mtoto mchanga",
+          "Mungu ambariki"
+        ],
+        "explain": "\"Baraka\" = Blessing (also a name).",
+        "explainFr": "« Baraka » = Bénédiction (aussi un prénom)."
+      },
+      {
+        "id": "sw-k7b6-q16",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari blesses the twins:",
+        "questionFr": "Mzee Bakari bénit les jumeaux :",
+        "correctAnswer": "Mungu awabariki",
+        "options": [
+          "Mungu awabariki",
+          "Haraka haraka",
+          "Shusha hapa",
+          "Bei ya mwisho"
+        ],
+        "explain": "\"Awabariki\" = bless them (many); \"ambariki\" = bless him / her (one).",
+        "explainFr": "« Awabariki » = les bénisse ; « ambariki » = le bénisse."
+      },
+      {
+        "id": "sw-k7b6-q17",
+        "type": "type-answer",
+        "question": "Type \"Grace\" in Swahili",
+        "questionFr": "Écris « Grâce » en swahili",
+        "correctAnswer": "Neema",
+        "explain": "\"Neema\" = Grace.",
+        "explainFr": "« Neema » = Grâce."
+      },
+      {
+        "id": "sw-k7b6-q18",
+        "type": "multiple-choice",
+        "question": "Your mother's brother is your ...",
+        "questionFr": "Le frère de ta mère est ton ...",
+        "correctAnswer": "Mjomba",
+        "options": [
+          "Mjomba",
+          "Shangazi",
+          "Babu",
+          "Mwalimu"
+        ]
+      },
+      {
+        "id": "sw-k7b6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Cheza ngoma!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Cheza ngoma! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance for the twins!",
+        "explainFr": "Danse pour les jumeaux !",
+        "act": {
+          "scene": "obi",
+          "line": "Cheza ngoma!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k7b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"God bless (the baby)\" in Swahili?",
+        "questionFr": "Comment dit-on « Que Dieu le bénisse » en swahili ?",
+        "correctAnswer": "Mungu ambariki",
+        "options": [
+          "Mungu ambariki",
+          "Baraka",
+          "Kumpa jina",
+          "Mtoto mchanga"
+        ],
+        "explain": "\"Mungu ambariki\" = God bless (the baby).",
+        "explainFr": "« Mungu ambariki » = Que Dieu le bénisse."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7b-7",
+    "stageId": "swahili-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Mtihani wa majina: the names test",
+    "titleFr": "Mtihani wa majina : l'épreuve des prénoms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7b7-q1",
+        "type": "multiple-choice",
+        "question": "The names test. A boy born on Friday may be called ...",
+        "questionFr": "L'épreuve des prénoms. Un garçon né un vendredi peut s'appeler ...",
+        "correctAnswer": "Juma",
+        "options": [
+          "Juma",
+          "Doto",
+          "Mosi",
+          "Bi"
+        ]
+      },
+      {
+        "id": "sw-k7b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Shangazi\" mean?",
+        "questionFr": "Que veut dire « Shangazi » ?",
+        "correctAnswer": "Aunt (father's sister)",
+        "options": [
+          "Uncle (mother's brother)",
+          "Aunt (father's sister)",
+          "Mrs, Ms (respectful)",
+          "Juma's father"
+        ],
+        "correctAnswerFr": "Tante (soeur du père)",
+        "optionsFr": [
+          "Oncle (frère de la mère)",
+          "Tante (soeur du père)",
+          "Madame (respectueux)",
+          "Le père de Juma"
+        ],
+        "explain": "\"Shangazi\" = Aunt (father's sister).",
+        "explainFr": "« Shangazi » = Tante (soeur du père)."
+      },
+      {
+        "id": "sw-k7b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Jina lako lina maana gani?\" mean?",
+        "questionFr": "Que veut dire « Jina lako lina maana gani? » ?",
+        "correctAnswer": "What does your name mean?",
+        "options": [
+          "What does your name mean?",
+          "Faith",
+          "Hope",
+          "Grace"
+        ],
+        "correctAnswerFr": "Que veut dire ton prénom ?",
+        "optionsFr": [
+          "Que veut dire ton prénom ?",
+          "Foi",
+          "Espoir",
+          "Grâce"
+        ],
+        "explain": "\"Jina lako lina maana gani?\" = What does your name mean?",
+        "explainFr": "« Jina lako lina maana gani? » = Que veut dire ton prénom ?"
+      },
+      {
+        "id": "sw-k7b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"What does your name mean?\" in Swahili?",
+        "questionFr": "Comment dit-on « Que veut dire ton prénom ? » en swahili ?",
+        "correctAnswer": "Jina lako lina maana gani?",
+        "options": [
+          "Jina lako lina maana gani?",
+          "Tumaini",
+          "Neema",
+          "Upendo"
+        ],
+        "explain": "\"Jina lako lina maana gani?\" = What does your name mean?",
+        "explainFr": "« Jina lako lina maana gani? » = Que veut dire ton prénom ?"
+      },
+      {
+        "id": "sw-k7b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Mungu ambariki\" mean?",
+        "questionFr": "Que veut dire « Mungu ambariki » ?",
+        "correctAnswer": "God bless (the baby)",
+        "options": [
+          "Congratulations on the baby",
+          "God bless (the baby)",
+          "Newborn baby",
+          "Naming party"
+        ],
+        "correctAnswerFr": "Que Dieu le bénisse",
+        "optionsFr": [
+          "Félicitations pour le bébé",
+          "Que Dieu le bénisse",
+          "Nouveau-né",
+          "Fête du prénom"
+        ],
+        "explain": "\"Mungu ambariki\" = God bless (the baby).",
+        "explainFr": "« Mungu ambariki » = Que Dieu le bénisse."
+      },
+      {
+        "id": "sw-k7b7-m5",
+        "type": "multiple-choice",
+        "question": "Hamisi's aunt has twins. What are they called?",
+        "questionFr": "La tante de Hamisi a des jumeaux. Comment les appelle-t-on ?",
+        "correctAnswer": "Mapacha",
+        "options": [
+          "Mapacha",
+          "Wageni",
+          "Wazee",
+          "Wateja"
+        ]
+      },
+      {
+        "id": "sw-k7b7-m6",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Lete maji kwa wageni.\"",
+        "questionFr": "Fais ce que dit Zawadi : « Lete maji kwa wageni. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Water for the guests.",
+        "explainFr": "De l'eau pour les invités.",
+        "act": {
+          "scene": "obi",
+          "line": "Lete maji kwa wageni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k7b7-m7",
+        "type": "type-answer",
+        "question": "Type \"Faith\" in Swahili",
+        "questionFr": "Écris « Foi » en swahili",
+        "correctAnswer": "Imani",
+        "explain": "\"Imani\" = Faith.",
+        "explainFr": "« Imani » = Foi."
+      },
+      {
+        "id": "sw-k7b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"To give a name\" in Swahili?",
+        "questionFr": "Comment dit-on « Donner un prénom » en swahili ?",
+        "correctAnswer": "Kumpa jina",
+        "options": [
+          "Mtoto mchanga",
+          "Mungu ambariki",
+          "Baraka",
+          "Kumpa jina"
+        ],
+        "explain": "\"Kumpa jina\" = To give a name.",
+        "explainFr": "« Kumpa jina » = Donner un prénom."
+      },
+      {
+        "id": "sw-k7b7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Sherehe ya jina\" mean?",
+        "questionFr": "Que veut dire « Sherehe ya jina » ?",
+        "correctAnswer": "Naming party",
+        "options": [
+          "To give a name",
+          "Blessing (also a name)",
+          "God bless (the baby)",
+          "Naming party"
+        ],
+        "correctAnswerFr": "Fête du prénom",
+        "optionsFr": [
+          "Donner un prénom",
+          "Bénédiction (aussi un prénom)",
+          "Que Dieu le bénisse",
+          "Fête du prénom"
+        ],
+        "explain": "\"Sherehe ya jina\" = Naming party.",
+        "explainFr": "« Sherehe ya jina » = Fête du prénom."
+      },
+      {
+        "id": "sw-k7b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Aunt (father's sister)\" in Swahili?",
+        "questionFr": "Comment dit-on « Tante (soeur du père) » en swahili ?",
+        "correctAnswer": "Shangazi",
+        "options": [
+          "Shangazi",
+          "Bi",
+          "Mjomba",
+          "Mama Juma"
+        ],
+        "explain": "\"Shangazi\" = Aunt (father's sister).",
+        "explainFr": "« Shangazi » = Tante (soeur du père)."
+      },
+      {
+        "id": "sw-k7b7-m11",
+        "type": "type-answer",
+        "question": "Type \"First-born\" in Swahili",
+        "questionFr": "Écris « Premier-né » en swahili",
+        "correctAnswer": "Mosi",
+        "explain": "\"Mosi\" = one, first: a name for the first-born.",
+        "explainFr": "« Mosi » = un, premier : un prénom pour le premier-né."
+      },
+      {
+        "id": "sw-k7b7-m12",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Cheza ngoma!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Cheza ngoma! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance for the twins!",
+        "explainFr": "Danse pour les jumeaux !",
+        "act": {
+          "scene": "obi",
+          "line": "Cheza ngoma!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k7b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Mjomba\" mean?",
+        "questionFr": "Que veut dire « Mjomba » ?",
+        "correctAnswer": "Uncle (mother's brother)",
+        "options": [
+          "Mrs, Ms (respectful)",
+          "Aunt (father's sister)",
+          "Uncle (mother's brother)",
+          "Mr, sir"
+        ],
+        "correctAnswerFr": "Oncle (frère de la mère)",
+        "optionsFr": [
+          "Madame (respectueux)",
+          "Tante (soeur du père)",
+          "Oncle (frère de la mère)",
+          "Monsieur"
+        ],
+        "explain": "\"Mjomba\" = Uncle (mother's brother).",
+        "explainFr": "« Mjomba » = Oncle (frère de la mère)."
+      },
+      {
+        "id": "sw-k7b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Mapacha\" mean?",
+        "questionFr": "Que veut dire « Mapacha » ?",
+        "correctAnswer": "Twins",
+        "options": [
+          "Born on Friday",
+          "Twins",
+          "First-born",
+          "First twin"
+        ],
+        "correctAnswerFr": "Jumeaux",
+        "optionsFr": [
+          "Né le vendredi",
+          "Jumeaux",
+          "Premier-né",
+          "Premier jumeau"
+        ],
+        "explain": "\"Mapacha\" = Twins.",
+        "explainFr": "« Mapacha » = Jumeaux."
+      },
+      {
+        "id": "sw-k7b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Second-born\" in Swahili?",
+        "questionFr": "Comment dit-on « Deuxième-né » en swahili ?",
+        "correctAnswer": "Pili",
+        "options": [
+          "Mapacha",
+          "Pili",
+          "Doto",
+          "Kurwa"
+        ],
+        "explain": "\"Pili\" = Second-born.",
+        "explainFr": "« Pili » = Deuxième-né."
+      },
+      {
+        "id": "sw-k7b7-m16",
+        "type": "type-answer",
+        "question": "Ask Juma: what does your name mean?",
+        "questionFr": "Demande à Juma : que veut dire ton prénom ?",
+        "correctAnswer": "Jina lako lina maana gani"
+      },
+      {
+        "id": "sw-k7b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Kumpa jina\" mean?",
+        "questionFr": "Que veut dire « Kumpa jina » ?",
+        "correctAnswer": "To give a name",
+        "options": [
+          "Blessing (also a name)",
+          "God bless (the baby)",
+          "Newborn baby",
+          "To give a name"
+        ],
+        "correctAnswerFr": "Donner un prénom",
+        "optionsFr": [
+          "Bénédiction (aussi un prénom)",
+          "Que Dieu le bénisse",
+          "Nouveau-né",
+          "Donner un prénom"
+        ],
+        "explain": "\"Kumpa jina\" = To give a name.",
+        "explainFr": "« Kumpa jina » = Donner un prénom."
+      },
+      {
+        "id": "sw-k7b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mrs, Ms (respectful)\" in Swahili?",
+        "questionFr": "Comment dit-on « Madame (respectueux) » en swahili ?",
+        "correctAnswer": "Bi",
+        "options": [
+          "Bi",
+          "Bwana",
+          "Baba Juma",
+          "Shangazi"
+        ],
+        "explain": "\"Bi\" (from Bibi) = Mrs / Ms before a woman's name: Bi Rehema.",
+        "explainFr": "« Bi » (de Bibi) = Madame devant un prénom : Bi Rehema."
+      },
+      {
+        "id": "sw-k7b7-q20",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari: \"Unajua majina yetu!\" What do you know?",
+        "questionFr": "Mzee Bakari : « Unajua majina yetu ! » Que sais-tu ?",
+        "correctAnswer": "Our names",
+        "options": [
+          "Our names",
+          "Our songs",
+          "Our roads",
+          "Our prices"
+        ],
+        "correctAnswerFr": "Nos prénoms",
+        "optionsFr": [
+          "Nos prénoms",
+          "Nos chansons",
+          "Nos routes",
+          "Nos prix"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Unajua majina yetu!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sw-k7c-1",
+    "stageId": "swahili-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Paukwa! Pakawa! Opening a tale",
+    "titleFr": "Paukwa ! Pakawa ! Ouvrir un conte",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7c1-q1",
+        "type": "multiple-choice",
+        "question": "Night on the baraza. Bibi says \"Paukwa!\" What do the children answer?",
+        "questionFr": "La nuit sur le baraza. Bibi dit « Paukwa ! » Que répondent les enfants ?",
+        "correctAnswer": "Pakawa!",
+        "options": [
+          "Pakawa!",
+          "Hodi!",
+          "Kwa heri!",
+          "Poa!"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Paukwa!",
+          "wave": true,
+          "reply": "Pakawa!"
+        }
+      },
+      {
+        "id": "sw-k7c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Hadithi\" mean?",
+        "questionFr": "Que veut dire « Hadithi » ?",
+        "correctAnswer": "Story, tale",
+        "options": [
+          "Story opener: Once upon a time!",
+          "Story, come!",
+          "Listen",
+          "Story, tale"
+        ],
+        "correctAnswerFr": "Histoire, conte",
+        "optionsFr": [
+          "Ouverture : Il était une fois !",
+          "Histoire, viens !",
+          "Écoute",
+          "Histoire, conte"
+        ],
+        "explain": "\"Hadithi\" = Story, tale.",
+        "explainFr": "« Hadithi » = Histoire, conte."
+      },
+      {
+        "id": "sw-k7c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Paukwa\" mean?",
+        "questionFr": "Que veut dire « Paukwa » ?",
+        "correctAnswer": "Story opener: Once upon a time!",
+        "options": [
+          "Listeners' answer: Tell it!",
+          "Story, come!",
+          "Story opener: Once upon a time!",
+          "Story, tale"
+        ],
+        "correctAnswerFr": "Ouverture : Il était une fois !",
+        "optionsFr": [
+          "Réponse : Raconte !",
+          "Histoire, viens !",
+          "Ouverture : Il était une fois !",
+          "Histoire, conte"
+        ],
+        "explain": "\"Paukwa!\" = the storyteller's call to start a tale.",
+        "explainFr": "« Paukwa ! » = l'appel du conteur pour commencer."
+      },
+      {
+        "id": "sw-k7c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Pakawa\" mean?",
+        "questionFr": "Que veut dire « Pakawa » ?",
+        "correctAnswer": "Listeners' answer: Tell it!",
+        "options": [
+          "Listen",
+          "Listeners' answer: Tell it!",
+          "Long, long ago",
+          "Story, come!"
+        ],
+        "correctAnswerFr": "Réponse : Raconte !",
+        "optionsFr": [
+          "Écoute",
+          "Réponse : Raconte !",
+          "Il y a très longtemps",
+          "Histoire, viens !"
+        ],
+        "explain": "\"Pakawa!\" = the listeners' answer: we are ready, tell it!",
+        "explainFr": "« Pakawa ! » = la réponse : nous sommes prêts, raconte !"
+      },
+      {
+        "id": "sw-k7c1-q5",
+        "type": "multiple-choice",
+        "question": "The storyteller calls \"Hadithi, hadithi!\" The answer is:",
+        "questionFr": "Le conteur appelle « Hadithi, hadithi ! » La réponse est :",
+        "correctAnswer": "Hadithi njoo!",
+        "options": [
+          "Hadithi njoo!",
+          "Hongera!",
+          "Sijui!",
+          "Imekwisha!"
+        ]
+      },
+      {
+        "id": "sw-k7c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Hadithi njoo\" mean?",
+        "questionFr": "Que veut dire « Hadithi njoo » ?",
+        "correctAnswer": "Story, come!",
+        "options": [
+          "Long, long ago",
+          "Listen",
+          "Listeners' answer: Tell it!",
+          "Story, come!"
+        ],
+        "correctAnswerFr": "Histoire, viens !",
+        "optionsFr": [
+          "Il y a très longtemps",
+          "Écoute",
+          "Réponse : Raconte !",
+          "Histoire, viens !"
+        ],
+        "explain": "\"Hadithi, hadithi!\" -> \"Hadithi njoo!\" = another way to open a tale.",
+        "explainFr": "« Hadithi, hadithi ! » -> « Hadithi njoo ! » = une autre ouverture."
+      },
+      {
+        "id": "sw-k7c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Hapo zamani za kale\" mean?",
+        "questionFr": "Que veut dire « Hapo zamani za kale » ?",
+        "correctAnswer": "Long, long ago",
+        "options": [
+          "Long, long ago",
+          "Story, come!",
+          "Story opener: Once upon a time!",
+          "Listeners' answer: Tell it!"
+        ],
+        "correctAnswerFr": "Il y a très longtemps",
+        "optionsFr": [
+          "Il y a très longtemps",
+          "Histoire, viens !",
+          "Ouverture : Il était une fois !",
+          "Réponse : Raconte !"
+        ],
+        "explain": "\"Hapo zamani za kale\" = Long, long ago.",
+        "explainFr": "« Hapo zamani za kale » = Il y a très longtemps."
+      },
+      {
+        "id": "sw-k7c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sikiliza\" mean?",
+        "questionFr": "Que veut dire « Sikiliza » ?",
+        "correctAnswer": "Listen",
+        "options": [
+          "Story opener: Once upon a time!",
+          "Story, tale",
+          "Story, come!",
+          "Listen"
+        ],
+        "correctAnswerFr": "Écoute",
+        "optionsFr": [
+          "Ouverture : Il était une fois !",
+          "Histoire, conte",
+          "Histoire, viens !",
+          "Écoute"
+        ],
+        "explain": "\"Sikiliza\" = Listen.",
+        "explainFr": "« Sikiliza » = Écoute."
+      },
+      {
+        "id": "sw-k7c1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari says: \"Kaa chini, usikilize.\"",
+        "questionFr": "Fais ce que dit Mzee Bakari : « Kaa chini, usikilize. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen: the tale begins.",
+        "explainFr": "Assieds-toi et écoute : le conte commence.",
+        "act": {
+          "scene": "obi",
+          "line": "Kaa chini, usikilize.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k7c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Story, tale\" in Swahili",
+        "questionFr": "Écris « Histoire, conte » en swahili",
+        "correctAnswer": "Hadithi",
+        "explain": "\"Hadithi\" = Story, tale.",
+        "explainFr": "« Hadithi » = Histoire, conte."
+      },
+      {
+        "id": "sw-k7c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Story opener: Once upon a time!\" in Swahili?",
+        "questionFr": "Comment dit-on « Ouverture : Il était une fois ! » en swahili ?",
+        "correctAnswer": "Paukwa",
+        "options": [
+          "Pakawa",
+          "Hadithi",
+          "Sikiliza",
+          "Paukwa"
+        ],
+        "explain": "\"Paukwa!\" = the storyteller's call to start a tale.",
+        "explainFr": "« Paukwa ! » = l'appel du conteur pour commencer."
+      },
+      {
+        "id": "sw-k7c1-q12",
+        "type": "type-answer",
+        "question": "Type \"Story opener: Once upon a time!\" in Swahili",
+        "questionFr": "Écris « Ouverture : Il était une fois ! » en swahili",
+        "correctAnswer": "Paukwa",
+        "explain": "\"Paukwa!\" = the storyteller's call to start a tale.",
+        "explainFr": "« Paukwa ! » = l'appel du conteur pour commencer."
+      },
+      {
+        "id": "sw-k7c1-q13",
+        "type": "multiple-choice",
+        "question": "\"Hapo zamani za kale ...\" When does the story happen?",
+        "questionFr": "« Hapo zamani za kale ... » Quand se passe l'histoire ?",
+        "correctAnswer": "Long, long ago",
+        "options": [
+          "Long, long ago",
+          "Tomorrow",
+          "Today",
+          "Next week"
+        ],
+        "correctAnswerFr": "Il y a très longtemps",
+        "optionsFr": [
+          "Il y a très longtemps",
+          "Demain",
+          "Aujourd'hui",
+          "La semaine prochaine"
+        ]
+      },
+      {
+        "id": "sw-k7c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Long, long ago\" in Swahili?",
+        "questionFr": "Comment dit-on « Il y a très longtemps » en swahili ?",
+        "correctAnswer": "Hapo zamani za kale",
+        "options": [
+          "Hadithi",
+          "Hadithi njoo",
+          "Sikiliza",
+          "Hapo zamani za kale"
+        ],
+        "explain": "\"Hapo zamani za kale\" = Long, long ago.",
+        "explainFr": "« Hapo zamani za kale » = Il y a très longtemps."
+      },
+      {
+        "id": "sw-k7c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listeners' answer: Tell it!\" in Swahili?",
+        "questionFr": "Comment dit-on « Réponse : Raconte ! » en swahili ?",
+        "correctAnswer": "Pakawa",
+        "options": [
+          "Sikiliza",
+          "Hadithi",
+          "Pakawa",
+          "Paukwa"
+        ],
+        "explain": "\"Pakawa!\" = the listeners' answer: we are ready, tell it!",
+        "explainFr": "« Pakawa ! » = la réponse : nous sommes prêts, raconte !"
+      },
+      {
+        "id": "sw-k7c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Listeners' answer: Tell it!\" in Swahili",
+        "questionFr": "Écris « Réponse : Raconte ! » en swahili",
+        "correctAnswer": "Pakawa",
+        "explain": "\"Pakawa!\" = the listeners' answer: we are ready, tell it!",
+        "explainFr": "« Pakawa ! » = la réponse : nous sommes prêts, raconte !"
+      },
+      {
+        "id": "sw-k7c1-q17",
+        "type": "multiple-choice",
+        "question": "Zawadi asks you to do something. Tap it in her room.",
+        "questionFr": "Zawadi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Tales are for the night: lamp low.",
+        "explainFr": "Les contes, c'est pour la nuit : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Hadithi ni ya usiku. Zima taa."
+        }
+      },
+      {
+        "id": "sw-k7c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Story, come!\" in Swahili?",
+        "questionFr": "Comment dit-on « Histoire, viens ! » en swahili ?",
+        "correctAnswer": "Hadithi njoo",
+        "options": [
+          "Hadithi njoo",
+          "Hapo zamani za kale",
+          "Sikiliza",
+          "Hadithi"
+        ],
+        "explain": "\"Hadithi, hadithi!\" -> \"Hadithi njoo!\" = another way to open a tale.",
+        "explainFr": "« Hadithi, hadithi ! » -> « Hadithi njoo ! » = une autre ouverture."
+      },
+      {
+        "id": "sw-k7c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen\" in Swahili?",
+        "questionFr": "Comment dit-on « Écoute » en swahili ?",
+        "correctAnswer": "Sikiliza",
+        "options": [
+          "Hadithi njoo",
+          "Pakawa",
+          "Paukwa",
+          "Sikiliza"
+        ],
+        "explain": "\"Sikiliza\" = Listen.",
+        "explainFr": "« Sikiliza » = Écoute."
+      },
+      {
+        "id": "sw-k7c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Story, tale\" in Swahili?",
+        "questionFr": "Comment dit-on « Histoire, conte » en swahili ?",
+        "correctAnswer": "Hadithi",
+        "options": [
+          "Hadithi",
+          "Pakawa",
+          "Paukwa",
+          "Hadithi njoo"
+        ],
+        "explain": "\"Hadithi\" = Story, tale.",
+        "explainFr": "« Hadithi » = Histoire, conte."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7c-2",
+    "stageId": "swahili-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Sungura mjanja: the clever hare",
+    "titleFr": "Sungura mjanja : le lièvre rusé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7c2-q1",
+        "type": "multiple-choice",
+        "question": "Who is the small clever hero of many Swahili tales?",
+        "questionFr": "Qui est le petit héros rusé de beaucoup de contes swahili ?",
+        "correctAnswer": "Sungura",
+        "options": [
+          "Sungura",
+          "Tembo",
+          "Simba",
+          "Kobe"
+        ]
+      },
+      {
+        "id": "sw-k7c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sungura\" mean?",
+        "questionFr": "Que veut dire « Sungura » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Elephant",
+          "Strength",
+          "Hare",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Éléphant",
+          "Force",
+          "Lièvre",
+          "Tortue"
+        ],
+        "explain": "\"Sungura\" = the hare: the small, clever trickster of Swahili tales.",
+        "explainFr": "« Sungura » = le lièvre : le petit rusé des contes swahili."
+      },
+      {
+        "id": "sw-k7c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mjanja\" mean?",
+        "questionFr": "Que veut dire « Mjanja » ?",
+        "correctAnswer": "Clever, sly",
+        "options": [
+          "Hare",
+          "Elephant",
+          "Clever, sly",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Rusé",
+        "optionsFr": [
+          "Lièvre",
+          "Éléphant",
+          "Rusé",
+          "Tortue"
+        ],
+        "explain": "\"Mjanja\" = Clever, sly.",
+        "explainFr": "« Mjanja » = Rusé."
+      },
+      {
+        "id": "sw-k7c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tembo\" mean?",
+        "questionFr": "Que veut dire « Tembo » ?",
+        "correctAnswer": "Elephant",
+        "options": [
+          "Strength",
+          "Hare",
+          "Lion",
+          "Elephant"
+        ],
+        "correctAnswerFr": "Éléphant",
+        "optionsFr": [
+          "Force",
+          "Lièvre",
+          "Lion",
+          "Éléphant"
+        ],
+        "explain": "\"Tembo\" = Elephant.",
+        "explainFr": "« Tembo » = Éléphant."
+      },
+      {
+        "id": "sw-k7c2-q5",
+        "type": "multiple-choice",
+        "question": "\"Sungura ni mdogo, lakini ni mjanja.\" What is the hare like?",
+        "questionFr": "« Sungura ni mdogo, lakini ni mjanja. » Comment est le lièvre ?",
+        "correctAnswer": "Small but clever",
+        "options": [
+          "Small but clever",
+          "Big and slow",
+          "Strong and kind",
+          "Old and tired"
+        ],
+        "correctAnswerFr": "Petit mais rusé",
+        "optionsFr": [
+          "Petit mais rusé",
+          "Grand et lent",
+          "Fort et gentil",
+          "Vieux et fatigué"
+        ]
+      },
+      {
+        "id": "sw-k7c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Simba\" mean?",
+        "questionFr": "Que veut dire « Simba » ?",
+        "correctAnswer": "Lion",
+        "options": [
+          "Tortoise",
+          "Clever, sly",
+          "Lion",
+          "Strength"
+        ],
+        "correctAnswerFr": "Lion",
+        "optionsFr": [
+          "Tortue",
+          "Rusé",
+          "Lion",
+          "Force"
+        ],
+        "explain": "\"Simba\" = Lion.",
+        "explainFr": "« Simba » = Lion."
+      },
+      {
+        "id": "sw-k7c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kobe\" mean?",
+        "questionFr": "Que veut dire « Kobe » ?",
+        "correctAnswer": "Tortoise",
+        "options": [
+          "Lion",
+          "Tortoise",
+          "Hare",
+          "Clever, sly"
+        ],
+        "correctAnswerFr": "Tortue",
+        "optionsFr": [
+          "Lion",
+          "Tortue",
+          "Lièvre",
+          "Rusé"
+        ],
+        "explain": "\"Kobe\" = Tortoise.",
+        "explainFr": "« Kobe » = Tortue."
+      },
+      {
+        "id": "sw-k7c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nguvu\" mean?",
+        "questionFr": "Que veut dire « Nguvu » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Clever, sly",
+          "Elephant",
+          "Strength",
+          "Lion"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Rusé",
+          "Éléphant",
+          "Force",
+          "Lion"
+        ],
+        "explain": "\"Nguvu\" = Strength.",
+        "explainFr": "« Nguvu » = Force."
+      },
+      {
+        "id": "sw-k7c2-q9",
+        "type": "multiple-choice",
+        "question": "In the tale, Tembo has strength and Sungura has cleverness. Which wins?",
+        "questionFr": "Dans le conte, Tembo a la force et Sungura la ruse. Qui gagne ?",
+        "correctAnswer": "Cleverness",
+        "options": [
+          "Cleverness",
+          "Strength",
+          "Nobody",
+          "The lion"
+        ],
+        "correctAnswerFr": "La ruse",
+        "optionsFr": [
+          "La ruse",
+          "La force",
+          "Personne",
+          "Le lion"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Akili ni bora kuliko nguvu."
+        }
+      },
+      {
+        "id": "sw-k7c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clever, sly\" in Swahili?",
+        "questionFr": "Comment dit-on « Rusé » en swahili ?",
+        "correctAnswer": "Mjanja",
+        "options": [
+          "Mjanja",
+          "Sungura",
+          "Nguvu",
+          "Simba"
+        ],
+        "explain": "\"Mjanja\" = Clever, sly.",
+        "explainFr": "« Mjanja » = Rusé."
+      },
+      {
+        "id": "sw-k7c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lion\" in Swahili?",
+        "questionFr": "Comment dit-on « Lion » en swahili ?",
+        "correctAnswer": "Simba",
+        "options": [
+          "Kobe",
+          "Mjanja",
+          "Nguvu",
+          "Simba"
+        ],
+        "explain": "\"Simba\" = Lion.",
+        "explainFr": "« Simba » = Lion."
+      },
+      {
+        "id": "sw-k7c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Elephant\" in Swahili",
+        "questionFr": "Écris « Éléphant » en swahili",
+        "correctAnswer": "Tembo",
+        "explain": "\"Tembo\" = Elephant.",
+        "explainFr": "« Tembo » = Éléphant."
+      },
+      {
+        "id": "sw-k7c2-q13",
+        "type": "multiple-choice",
+        "question": "Which animal is slow but never gives up?",
+        "questionFr": "Quel animal est lent mais n'abandonne jamais ?",
+        "correctAnswer": "Kobe",
+        "options": [
+          "Kobe",
+          "Sungura",
+          "Simba",
+          "Ndege"
+        ]
+      },
+      {
+        "id": "sw-k7c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tortoise\" in Swahili?",
+        "questionFr": "Comment dit-on « Tortue » en swahili ?",
+        "correctAnswer": "Kobe",
+        "options": [
+          "Sungura",
+          "Tembo",
+          "Mjanja",
+          "Kobe"
+        ],
+        "explain": "\"Kobe\" = Tortoise.",
+        "explainFr": "« Kobe » = Tortue."
+      },
+      {
+        "id": "sw-k7c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Swahili?",
+        "questionFr": "Comment dit-on « Force » en swahili ?",
+        "correctAnswer": "Nguvu",
+        "options": [
+          "Kobe",
+          "Tembo",
+          "Simba",
+          "Nguvu"
+        ],
+        "explain": "\"Nguvu\" = Strength.",
+        "explainFr": "« Nguvu » = Force."
+      },
+      {
+        "id": "sw-k7c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Elephant\" in Swahili?",
+        "questionFr": "Comment dit-on « Éléphant » en swahili ?",
+        "correctAnswer": "Tembo",
+        "options": [
+          "Simba",
+          "Tembo",
+          "Nguvu",
+          "Kobe"
+        ],
+        "explain": "\"Tembo\" = Elephant.",
+        "explainFr": "« Tembo » = Éléphant."
+      },
+      {
+        "id": "sw-k7c2-q17",
+        "type": "multiple-choice",
+        "question": "Simba is the ...",
+        "questionFr": "Simba, c'est ...",
+        "correctAnswer": "Lion",
+        "options": [
+          "Lion",
+          "Hare",
+          "Elephant",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Le lion",
+        "optionsFr": [
+          "Le lion",
+          "Le lièvre",
+          "L'éléphant",
+          "La tortue"
+        ]
+      },
+      {
+        "id": "sw-k7c2-q18",
+        "type": "type-answer",
+        "question": "Type \"Clever, sly\" in Swahili",
+        "questionFr": "Écris « Rusé » en swahili",
+        "correctAnswer": "Mjanja",
+        "explain": "\"Mjanja\" = Clever, sly.",
+        "explainFr": "« Mjanja » = Rusé."
+      },
+      {
+        "id": "sw-k7c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Hare\" in Swahili",
+        "questionFr": "Écris « Lièvre » en swahili",
+        "correctAnswer": "Sungura",
+        "explain": "\"Sungura\" = the hare: the small, clever trickster of Swahili tales.",
+        "explainFr": "« Sungura » = le lièvre : le petit rusé des contes swahili."
+      },
+      {
+        "id": "sw-k7c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Swahili?",
+        "questionFr": "Comment dit-on « Lièvre » en swahili ?",
+        "correctAnswer": "Sungura",
+        "options": [
+          "Tembo",
+          "Simba",
+          "Kobe",
+          "Sungura"
+        ],
+        "explain": "\"Sungura\" = the hare: the small, clever trickster of Swahili tales.",
+        "explainFr": "« Sungura » = le lièvre : le petit rusé des contes swahili."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7c-3",
+    "stageId": "swahili-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Tembo na Kiboko: the tug of war",
+    "titleFr": "Tembo na Kiboko : le tir à la corde",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7c3-q1",
+        "type": "multiple-choice",
+        "question": "Sungura tells Tembo: \"I am stronger than you! Let us pull a rope.\" What will they do?",
+        "questionFr": "Sungura dit à Tembo : « Je suis plus fort que toi ! Tirons une corde. » Que vont-ils faire ?",
+        "correctAnswer": "A tug of war",
+        "options": [
+          "A tug of war",
+          "A race",
+          "A dance",
+          "A meal"
+        ],
+        "correctAnswerFr": "Un tir à la corde",
+        "optionsFr": [
+          "Un tir à la corde",
+          "Une course",
+          "Une danse",
+          "Un repas"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Sungura akamwambia Tembo, tuvute kamba!"
+        }
+      },
+      {
+        "id": "sw-k7c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tembo na Sungura\" mean?",
+        "questionFr": "Que veut dire « Tembo na Sungura » ?",
+        "correctAnswer": "The elephant and the hare",
+        "options": [
+          "River",
+          "Hippo",
+          "Cleverness, mind",
+          "The elephant and the hare"
+        ],
+        "correctAnswerFr": "L'éléphant et le lièvre",
+        "optionsFr": [
+          "Rivière",
+          "Hippopotame",
+          "Intelligence",
+          "L'éléphant et le lièvre"
+        ],
+        "explain": "\"Tembo na Sungura\" = The elephant and the hare.",
+        "explainFr": "« Tembo na Sungura » = L'éléphant et le lièvre."
+      },
+      {
+        "id": "sw-k7c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kamba\" mean?",
+        "questionFr": "Que veut dire « Kamba » ?",
+        "correctAnswer": "Rope",
+        "options": [
+          "Rope",
+          "Cleverness, mind",
+          "Hippo",
+          "The elephant and the hare"
+        ],
+        "correctAnswerFr": "Corde",
+        "optionsFr": [
+          "Corde",
+          "Intelligence",
+          "Hippopotame",
+          "L'éléphant et le lièvre"
+        ],
+        "explain": "\"Kamba\" = Rope.",
+        "explainFr": "« Kamba » = Corde."
+      },
+      {
+        "id": "sw-k7c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Vuta\" mean?",
+        "questionFr": "Que veut dire « Vuta » ?",
+        "correctAnswer": "Pull",
+        "options": [
+          "Cleverness, mind",
+          "The elephant and the hare",
+          "Pull",
+          "Rope"
+        ],
+        "correctAnswerFr": "Tire",
+        "optionsFr": [
+          "Intelligence",
+          "L'éléphant et le lièvre",
+          "Tire",
+          "Corde"
+        ],
+        "explain": "\"Vuta\" = Pull.",
+        "explainFr": "« Vuta » = Tire."
+      },
+      {
+        "id": "sw-k7c3-q5",
+        "type": "multiple-choice",
+        "question": "Then Sungura tells Kiboko in the river the same thing. What is a kiboko?",
+        "questionFr": "Puis Sungura dit la même chose à Kiboko dans la rivière. Qu'est-ce qu'un kiboko ?",
+        "correctAnswer": "A hippo",
+        "options": [
+          "A hippo",
+          "A fish",
+          "A boat",
+          "A bird"
+        ],
+        "correctAnswerFr": "Un hippopotame",
+        "optionsFr": [
+          "Un hippopotame",
+          "Un poisson",
+          "Un bateau",
+          "Un oiseau"
+        ]
+      },
+      {
+        "id": "sw-k7c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kiboko\" mean?",
+        "questionFr": "Que veut dire « Kiboko » ?",
+        "correctAnswer": "Hippo",
+        "options": [
+          "Hippo",
+          "The elephant and the hare",
+          "River",
+          "Rope"
+        ],
+        "correctAnswerFr": "Hippopotame",
+        "optionsFr": [
+          "Hippopotame",
+          "L'éléphant et le lièvre",
+          "Rivière",
+          "Corde"
+        ],
+        "explain": "\"Kiboko\" = Hippo.",
+        "explainFr": "« Kiboko » = Hippopotame."
+      },
+      {
+        "id": "sw-k7c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mto\" mean?",
+        "questionFr": "Que veut dire « Mto » ?",
+        "correctAnswer": "River",
+        "options": [
+          "River",
+          "Pull",
+          "Cleverness, mind",
+          "Hippo"
+        ],
+        "correctAnswerFr": "Rivière",
+        "optionsFr": [
+          "Rivière",
+          "Tire",
+          "Intelligence",
+          "Hippopotame"
+        ],
+        "explain": "\"Mto\" = River.",
+        "explainFr": "« Mto » = Rivière."
+      },
+      {
+        "id": "sw-k7c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Akili\" mean?",
+        "questionFr": "Que veut dire « Akili » ?",
+        "correctAnswer": "Cleverness, mind",
+        "options": [
+          "Cleverness, mind",
+          "Hippo",
+          "River",
+          "The elephant and the hare"
+        ],
+        "correctAnswerFr": "Intelligence",
+        "optionsFr": [
+          "Intelligence",
+          "Hippopotame",
+          "Rivière",
+          "L'éléphant et le lièvre"
+        ],
+        "explain": "\"Akili\" = Cleverness, mind.",
+        "explainFr": "« Akili » = Intelligence."
+      },
+      {
+        "id": "sw-k7c3-q9",
+        "type": "multiple-choice",
+        "question": "Sungura gives Tembo one end of the rope and Kiboko the other. Who really pulls?",
+        "questionFr": "Sungura donne un bout de la corde à Tembo et l'autre à Kiboko. Qui tire vraiment ?",
+        "correctAnswer": "Tembo and Kiboko, against each other",
+        "options": [
+          "Tembo and Kiboko, against each other",
+          "Sungura alone",
+          "Nobody",
+          "The fish"
+        ],
+        "correctAnswerFr": "Tembo et Kiboko, l'un contre l'autre",
+        "optionsFr": [
+          "Tembo et Kiboko, l'un contre l'autre",
+          "Sungura seul",
+          "Personne",
+          "Les poissons"
+        ]
+      },
+      {
+        "id": "sw-k7c3-q10",
+        "type": "type-answer",
+        "question": "Type \"Rope\" in Swahili",
+        "questionFr": "Écris « Corde » en swahili",
+        "correctAnswer": "Kamba",
+        "explain": "\"Kamba\" = Rope.",
+        "explainFr": "« Kamba » = Corde."
+      },
+      {
+        "id": "sw-k7c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pull\" in Swahili?",
+        "questionFr": "Comment dit-on « Tire » en swahili ?",
+        "correctAnswer": "Vuta",
+        "options": [
+          "Vuta",
+          "Kamba",
+          "Akili",
+          "Mto"
+        ],
+        "explain": "\"Vuta\" = Pull.",
+        "explainFr": "« Vuta » = Tire."
+      },
+      {
+        "id": "sw-k7c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cleverness, mind\" in Swahili?",
+        "questionFr": "Comment dit-on « Intelligence » en swahili ?",
+        "correctAnswer": "Akili",
+        "options": [
+          "Tembo na Sungura",
+          "Akili",
+          "Mto",
+          "Kiboko"
+        ],
+        "explain": "\"Akili\" = Cleverness, mind.",
+        "explainFr": "« Akili » = Intelligence."
+      },
+      {
+        "id": "sw-k7c3-q13",
+        "type": "multiple-choice",
+        "question": "Both think Sungura is very strong. What really won?",
+        "questionFr": "Tous deux pensent que Sungura est très fort. Qu'est-ce qui a vraiment gagné ?",
+        "correctAnswer": "Akili",
+        "options": [
+          "Akili",
+          "Nguvu",
+          "Kamba",
+          "Mto"
+        ]
+      },
+      {
+        "id": "sw-k7c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Pull\" in Swahili",
+        "questionFr": "Écris « Tire » en swahili",
+        "correctAnswer": "Vuta",
+        "explain": "\"Vuta\" = Pull.",
+        "explainFr": "« Vuta » = Tire."
+      },
+      {
+        "id": "sw-k7c3-q15",
+        "type": "type-answer",
+        "question": "Type \"The elephant and the hare\" in Swahili",
+        "questionFr": "Écris « L'éléphant et le lièvre » en swahili",
+        "correctAnswer": "Tembo na Sungura",
+        "explain": "\"Tembo na Sungura\" = The elephant and the hare.",
+        "explainFr": "« Tembo na Sungura » = L'éléphant et le lièvre."
+      },
+      {
+        "id": "sw-k7c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"The elephant and the hare\" in Swahili?",
+        "questionFr": "Comment dit-on « L'éléphant et le lièvre » en swahili ?",
+        "correctAnswer": "Tembo na Sungura",
+        "options": [
+          "Tembo na Sungura",
+          "Vuta",
+          "Akili",
+          "Kiboko"
+        ],
+        "explain": "\"Tembo na Sungura\" = The elephant and the hare.",
+        "explainFr": "« Tembo na Sungura » = L'éléphant et le lièvre."
+      },
+      {
+        "id": "sw-k7c3-q17",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Sungura ameshinda! Cheza!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Sungura ameshinda! Cheza! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "The hare won: dance like him!",
+        "explainFr": "Le lièvre a gagné : danse comme lui !",
+        "act": {
+          "scene": "obi",
+          "line": "Sungura ameshinda! Cheza!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k7c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hippo\" in Swahili?",
+        "questionFr": "Comment dit-on « Hippopotame » en swahili ?",
+        "correctAnswer": "Kiboko",
+        "options": [
+          "Kiboko",
+          "Kamba",
+          "Tembo na Sungura",
+          "Vuta"
+        ],
+        "explain": "\"Kiboko\" = Hippo.",
+        "explainFr": "« Kiboko » = Hippopotame."
+      },
+      {
+        "id": "sw-k7c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"River\" in Swahili?",
+        "questionFr": "Comment dit-on « Rivière » en swahili ?",
+        "correctAnswer": "Mto",
+        "options": [
+          "Vuta",
+          "Tembo na Sungura",
+          "Kiboko",
+          "Mto"
+        ],
+        "explain": "\"Mto\" = River.",
+        "explainFr": "« Mto » = Rivière."
+      },
+      {
+        "id": "sw-k7c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rope\" in Swahili?",
+        "questionFr": "Comment dit-on « Corde » en swahili ?",
+        "correctAnswer": "Kamba",
+        "options": [
+          "Akili",
+          "Kiboko",
+          "Tembo na Sungura",
+          "Kamba"
+        ],
+        "explain": "\"Kamba\" = Rope.",
+        "explainFr": "« Kamba » = Corde."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7c-4",
+    "stageId": "swahili-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Funzo: the moral, tell your own",
+    "titleFr": "Funzo : la morale, raconte le tien",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7c4-q1",
+        "type": "multiple-choice",
+        "question": "Bibi ends the tale. What does she say?",
+        "questionFr": "Bibi termine le conte. Que dit-elle ?",
+        "correctAnswer": "Hadithi yangu imeishia hapo",
+        "options": [
+          "Hadithi yangu imeishia hapo",
+          "Paukwa",
+          "Hodi",
+          "Karibu ndani"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Hadithi yangu imeishia hapo.",
+          "wave": true,
+          "reply": "Asante, Bibi!"
+        }
+      },
+      {
+        "id": "sw-k7c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Funzo\" mean?",
+        "questionFr": "Que veut dire « Funzo » ?",
+        "correctAnswer": "Lesson, moral",
+        "options": [
+          "Champion, master",
+          "Lesson, moral",
+          "My story ends there",
+          "Tell (a story)"
+        ],
+        "correctAnswerFr": "Leçon, morale",
+        "optionsFr": [
+          "Champion, maître",
+          "Leçon, morale",
+          "Mon histoire s'arrête là",
+          "Raconte"
+        ],
+        "explain": "\"Funzo\" = Lesson, moral.",
+        "explainFr": "« Funzo » = Leçon, morale."
+      },
+      {
+        "id": "sw-k7c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Hadithi yangu imeishia hapo\" mean?",
+        "questionFr": "Que veut dire « Hadithi yangu imeishia hapo » ?",
+        "correctAnswer": "My story ends there",
+        "options": [
+          "Tell (a story)",
+          "Champion, master",
+          "My story ends there",
+          "The end"
+        ],
+        "correctAnswerFr": "Mon histoire s'arrête là",
+        "optionsFr": [
+          "Raconte",
+          "Champion, maître",
+          "Mon histoire s'arrête là",
+          "La fin"
+        ],
+        "explain": "\"Hadithi yangu imeishia hapo\" = the storyteller's closing line.",
+        "explainFr": "« Hadithi yangu imeishia hapo » = la phrase de fin du conteur."
+      },
+      {
+        "id": "sw-k7c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kama\" mean?",
+        "questionFr": "Que veut dire « Kama » ?",
+        "correctAnswer": "If, like",
+        "options": [
+          "The end",
+          "My story ends there",
+          "If, like",
+          "Tell (a story)"
+        ],
+        "correctAnswerFr": "Si, comme",
+        "optionsFr": [
+          "La fin",
+          "Mon histoire s'arrête là",
+          "Si, comme",
+          "Raconte"
+        ],
+        "explain": "\"Kama\" = If, like.",
+        "explainFr": "« Kama » = Si, comme."
+      },
+      {
+        "id": "sw-k7c4-q5",
+        "type": "multiple-choice",
+        "question": "What is the funzo of the tale of Tembo and Sungura?",
+        "questionFr": "Quelle est la morale du conte de Tembo et Sungura ?",
+        "correctAnswer": "Cleverness beats strength",
+        "options": [
+          "Cleverness beats strength",
+          "Big animals are kind",
+          "Never pull ropes",
+          "Rivers are dangerous"
+        ],
+        "correctAnswerFr": "La ruse bat la force",
+        "optionsFr": [
+          "La ruse bat la force",
+          "Les grands animaux sont gentils",
+          "Ne tire jamais de corde",
+          "Les rivières sont dangereuses"
+        ]
+      },
+      {
+        "id": "sw-k7c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mwisho\" mean?",
+        "questionFr": "Que veut dire « Mwisho » ?",
+        "correctAnswer": "The end",
+        "options": [
+          "Champion, master",
+          "The end",
+          "Lesson, moral",
+          "My story ends there"
+        ],
+        "correctAnswerFr": "La fin",
+        "optionsFr": [
+          "Champion, maître",
+          "La fin",
+          "Leçon, morale",
+          "Mon histoire s'arrête là"
+        ],
+        "explain": "\"Mwisho\" = The end.",
+        "explainFr": "« Mwisho » = La fin."
+      },
+      {
+        "id": "sw-k7c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Simulia\" mean?",
+        "questionFr": "Que veut dire « Simulia » ?",
+        "correctAnswer": "Tell (a story)",
+        "options": [
+          "Tell (a story)",
+          "The end",
+          "My story ends there",
+          "Lesson, moral"
+        ],
+        "correctAnswerFr": "Raconte",
+        "optionsFr": [
+          "Raconte",
+          "La fin",
+          "Mon histoire s'arrête là",
+          "Leçon, morale"
+        ],
+        "explain": "\"Simulia\" = Tell (a story).",
+        "explainFr": "« Simulia » = Raconte."
+      },
+      {
+        "id": "sw-k7c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bingwa\" mean?",
+        "questionFr": "Que veut dire « Bingwa » ?",
+        "correctAnswer": "Champion, master",
+        "options": [
+          "Champion, master",
+          "The end",
+          "My story ends there",
+          "Lesson, moral"
+        ],
+        "correctAnswerFr": "Champion, maître",
+        "optionsFr": [
+          "Champion, maître",
+          "La fin",
+          "Mon histoire s'arrête là",
+          "Leçon, morale"
+        ],
+        "explain": "\"Bingwa\" = Champion, master.",
+        "explainFr": "« Bingwa » = Champion, maître."
+      },
+      {
+        "id": "sw-k7c4-q9",
+        "type": "multiple-choice",
+        "question": "Now Bibi says \"Sasa wewe, simulia!\" What does she want?",
+        "questionFr": "Maintenant Bibi dit « Sasa wewe, simulia ! » Que veut-elle ?",
+        "correctAnswer": "You to tell a story",
+        "options": [
+          "You to tell a story",
+          "You to sleep",
+          "You to cook",
+          "You to go home"
+        ],
+        "correctAnswerFr": "Que tu racontes une histoire",
+        "optionsFr": [
+          "Que tu racontes une histoire",
+          "Que tu dormes",
+          "Que tu cuisines",
+          "Que tu rentres"
+        ]
+      },
+      {
+        "id": "sw-k7c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Lesson, moral\" in Swahili",
+        "questionFr": "Écris « Leçon, morale » en swahili",
+        "correctAnswer": "Funzo",
+        "explain": "\"Funzo\" = Lesson, moral.",
+        "explainFr": "« Funzo » = Leçon, morale."
+      },
+      {
+        "id": "sw-k7c4-q11",
+        "type": "type-answer",
+        "question": "Type \"If, like\" in Swahili",
+        "questionFr": "Écris « Si, comme » en swahili",
+        "correctAnswer": "Kama",
+        "explain": "\"Kama\" = If, like.",
+        "explainFr": "« Kama » = Si, comme."
+      },
+      {
+        "id": "sw-k7c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Champion, master\" in Swahili?",
+        "questionFr": "Comment dit-on « Champion, maître » en swahili ?",
+        "correctAnswer": "Bingwa",
+        "options": [
+          "Bingwa",
+          "Simulia",
+          "Kama",
+          "Mwisho"
+        ],
+        "explain": "\"Bingwa\" = Champion, master.",
+        "explainFr": "« Bingwa » = Champion, maître."
+      },
+      {
+        "id": "sw-k7c4-q13",
+        "type": "type-answer",
+        "question": "Open your own tale like a storyteller.",
+        "questionFr": "Commence ton propre conte comme un conteur.",
+        "correctAnswer": "Paukwa",
+        "talk": {
+          "who": "ada",
+          "line": "Simulia!",
+          "reply": "Pakawa!"
+        }
+      },
+      {
+        "id": "sw-k7c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"If, like\" in Swahili?",
+        "questionFr": "Comment dit-on « Si, comme » en swahili ?",
+        "correctAnswer": "Kama",
+        "options": [
+          "Kama",
+          "Funzo",
+          "Bingwa",
+          "Mwisho"
+        ],
+        "explain": "\"Kama\" = If, like.",
+        "explainFr": "« Kama » = Si, comme."
+      },
+      {
+        "id": "sw-k7c4-q15",
+        "type": "type-answer",
+        "question": "Type \"The end\" in Swahili",
+        "questionFr": "Écris « La fin » en swahili",
+        "correctAnswer": "Mwisho",
+        "explain": "\"Mwisho\" = The end.",
+        "explainFr": "« Mwisho » = La fin."
+      },
+      {
+        "id": "sw-k7c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"My story ends there\" in Swahili?",
+        "questionFr": "Comment dit-on « Mon histoire s'arrête là » en swahili ?",
+        "correctAnswer": "Hadithi yangu imeishia hapo",
+        "options": [
+          "Bingwa",
+          "Mwisho",
+          "Hadithi yangu imeishia hapo",
+          "Simulia"
+        ],
+        "explain": "\"Hadithi yangu imeishia hapo\" = the storyteller's closing line.",
+        "explainFr": "« Hadithi yangu imeishia hapo » = la phrase de fin du conteur."
+      },
+      {
+        "id": "sw-k7c4-q17",
+        "type": "multiple-choice",
+        "question": "You finish your tale. You say:",
+        "questionFr": "Tu finis ton conte. Tu dis :",
+        "correctAnswer": "Hadithi yangu imeishia hapo",
+        "options": [
+          "Hadithi yangu imeishia hapo",
+          "Hadithi njoo",
+          "Hapo zamani za kale",
+          "Paukwa"
+        ]
+      },
+      {
+        "id": "sw-k7c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lesson, moral\" in Swahili?",
+        "questionFr": "Comment dit-on « Leçon, morale » en swahili ?",
+        "correctAnswer": "Funzo",
+        "options": [
+          "Kama",
+          "Hadithi yangu imeishia hapo",
+          "Simulia",
+          "Funzo"
+        ],
+        "explain": "\"Funzo\" = Lesson, moral.",
+        "explainFr": "« Funzo » = Leçon, morale."
+      },
+      {
+        "id": "sw-k7c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell (a story)\" in Swahili?",
+        "questionFr": "Comment dit-on « Raconte » en swahili ?",
+        "correctAnswer": "Simulia",
+        "options": [
+          "Hadithi yangu imeishia hapo",
+          "Simulia",
+          "Kama",
+          "Bingwa"
+        ],
+        "explain": "\"Simulia\" = Tell (a story).",
+        "explainFr": "« Simulia » = Raconte."
+      },
+      {
+        "id": "sw-k7c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"The end\" in Swahili?",
+        "questionFr": "Comment dit-on « La fin » en swahili ?",
+        "correctAnswer": "Mwisho",
+        "options": [
+          "Mwisho",
+          "Hadithi yangu imeishia hapo",
+          "Funzo",
+          "Kama"
+        ],
+        "explain": "\"Mwisho\" = The end.",
+        "explainFr": "« Mwisho » = La fin."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7c-5",
+    "stageId": "swahili-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the tales chest",
+    "titleFr": "Révision : le coffre des contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7c5-q1",
+        "type": "multiple-choice",
+        "question": "You finish your tale. You say:",
+        "questionFr": "Tu finis ton conte. Tu dis :",
+        "correctAnswer": "Hadithi yangu imeishia hapo",
+        "options": [
+          "Hadithi yangu imeishia hapo",
+          "Hadithi njoo",
+          "Hapo zamani za kale",
+          "Paukwa"
+        ]
+      },
+      {
+        "id": "sw-k7c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hippo\" in Swahili?",
+        "questionFr": "Comment dit-on « Hippopotame » en swahili ?",
+        "correctAnswer": "Kiboko",
+        "options": [
+          "Kiboko",
+          "Kamba",
+          "Tembo na Sungura",
+          "Vuta"
+        ],
+        "explain": "\"Kiboko\" = Hippo.",
+        "explainFr": "« Kiboko » = Hippopotame."
+      },
+      {
+        "id": "sw-k7c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Hadithi njoo\" mean?",
+        "questionFr": "Que veut dire « Hadithi njoo » ?",
+        "correctAnswer": "Story, come!",
+        "options": [
+          "Long, long ago",
+          "Listen",
+          "Listeners' answer: Tell it!",
+          "Story, come!"
+        ],
+        "correctAnswerFr": "Histoire, viens !",
+        "optionsFr": [
+          "Il y a très longtemps",
+          "Écoute",
+          "Réponse : Raconte !",
+          "Histoire, viens !"
+        ],
+        "explain": "\"Hadithi, hadithi!\" -> \"Hadithi njoo!\" = another way to open a tale.",
+        "explainFr": "« Hadithi, hadithi ! » -> « Hadithi njoo ! » = une autre ouverture."
+      },
+      {
+        "id": "sw-k7c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Story opener: Once upon a time!\" in Swahili?",
+        "questionFr": "Comment dit-on « Ouverture : Il était une fois ! » en swahili ?",
+        "correctAnswer": "Paukwa",
+        "options": [
+          "Pakawa",
+          "Hadithi",
+          "Sikiliza",
+          "Paukwa"
+        ],
+        "explain": "\"Paukwa!\" = the storyteller's call to start a tale.",
+        "explainFr": "« Paukwa ! » = l'appel du conteur pour commencer."
+      },
+      {
+        "id": "sw-k7c5-q5",
+        "type": "multiple-choice",
+        "question": "Which animal is slow but never gives up?",
+        "questionFr": "Quel animal est lent mais n'abandonne jamais ?",
+        "correctAnswer": "Kobe",
+        "options": [
+          "Kobe",
+          "Sungura",
+          "Simba",
+          "Ndege"
+        ]
+      },
+      {
+        "id": "sw-k7c5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Sungura ameshinda! Cheza!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Sungura ameshinda! Cheza! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "The hare won: dance like him!",
+        "explainFr": "Le lièvre a gagné : danse comme lui !",
+        "act": {
+          "scene": "obi",
+          "line": "Sungura ameshinda! Cheza!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k7c5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"River\" in Swahili?",
+        "questionFr": "Comment dit-on « Rivière » en swahili ?",
+        "correctAnswer": "Mto",
+        "options": [
+          "Vuta",
+          "Tembo na Sungura",
+          "Kiboko",
+          "Mto"
+        ],
+        "explain": "\"Mto\" = River.",
+        "explainFr": "« Mto » = Rivière."
+      },
+      {
+        "id": "sw-k7c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tortoise\" in Swahili?",
+        "questionFr": "Comment dit-on « Tortue » en swahili ?",
+        "correctAnswer": "Kobe",
+        "options": [
+          "Sungura",
+          "Tembo",
+          "Mjanja",
+          "Kobe"
+        ],
+        "explain": "\"Kobe\" = Tortoise.",
+        "explainFr": "« Kobe » = Tortue."
+      },
+      {
+        "id": "sw-k7c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Akili\" mean?",
+        "questionFr": "Que veut dire « Akili » ?",
+        "correctAnswer": "Cleverness, mind",
+        "options": [
+          "Cleverness, mind",
+          "Hippo",
+          "River",
+          "The elephant and the hare"
+        ],
+        "correctAnswerFr": "Intelligence",
+        "optionsFr": [
+          "Intelligence",
+          "Hippopotame",
+          "Rivière",
+          "L'éléphant et le lièvre"
+        ],
+        "explain": "\"Akili\" = Cleverness, mind.",
+        "explainFr": "« Akili » = Intelligence."
+      },
+      {
+        "id": "sw-k7c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen\" in Swahili?",
+        "questionFr": "Comment dit-on « Écoute » en swahili ?",
+        "correctAnswer": "Sikiliza",
+        "options": [
+          "Hadithi njoo",
+          "Pakawa",
+          "Paukwa",
+          "Sikiliza"
+        ],
+        "explain": "\"Sikiliza\" = Listen.",
+        "explainFr": "« Sikiliza » = Écoute."
+      },
+      {
+        "id": "sw-k7c5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Vuta\" mean?",
+        "questionFr": "Que veut dire « Vuta » ?",
+        "correctAnswer": "Pull",
+        "options": [
+          "Cleverness, mind",
+          "The elephant and the hare",
+          "Pull",
+          "Rope"
+        ],
+        "correctAnswerFr": "Tire",
+        "optionsFr": [
+          "Intelligence",
+          "L'éléphant et le lièvre",
+          "Tire",
+          "Corde"
+        ],
+        "explain": "\"Vuta\" = Pull.",
+        "explainFr": "« Vuta » = Tire."
+      },
+      {
+        "id": "sw-k7c5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Mwisho\" mean?",
+        "questionFr": "Que veut dire « Mwisho » ?",
+        "correctAnswer": "The end",
+        "options": [
+          "Champion, master",
+          "The end",
+          "Lesson, moral",
+          "My story ends there"
+        ],
+        "correctAnswerFr": "La fin",
+        "optionsFr": [
+          "Champion, maître",
+          "La fin",
+          "Leçon, morale",
+          "Mon histoire s'arrête là"
+        ],
+        "explain": "\"Mwisho\" = The end.",
+        "explainFr": "« Mwisho » = La fin."
+      },
+      {
+        "id": "sw-k7c5-q13",
+        "type": "multiple-choice",
+        "question": "Who is the small clever hero of many Swahili tales?",
+        "questionFr": "Qui est le petit héros rusé de beaucoup de contes swahili ?",
+        "correctAnswer": "Sungura",
+        "options": [
+          "Sungura",
+          "Tembo",
+          "Simba",
+          "Kobe"
+        ]
+      },
+      {
+        "id": "sw-k7c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Sungura\" mean?",
+        "questionFr": "Que veut dire « Sungura » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Elephant",
+          "Strength",
+          "Hare",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Éléphant",
+          "Force",
+          "Lièvre",
+          "Tortue"
+        ],
+        "explain": "\"Sungura\" = the hare: the small, clever trickster of Swahili tales.",
+        "explainFr": "« Sungura » = le lièvre : le petit rusé des contes swahili."
+      },
+      {
+        "id": "sw-k7c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"My story ends there\" in Swahili?",
+        "questionFr": "Comment dit-on « Mon histoire s'arrête là » en swahili ?",
+        "correctAnswer": "Hadithi yangu imeishia hapo",
+        "options": [
+          "Bingwa",
+          "Mwisho",
+          "Hadithi yangu imeishia hapo",
+          "Simulia"
+        ],
+        "explain": "\"Hadithi yangu imeishia hapo\" = the storyteller's closing line.",
+        "explainFr": "« Hadithi yangu imeishia hapo » = la phrase de fin du conteur."
+      },
+      {
+        "id": "sw-k7c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Champion, master\" in Swahili?",
+        "questionFr": "Comment dit-on « Champion, maître » en swahili ?",
+        "correctAnswer": "Bingwa",
+        "options": [
+          "Bingwa",
+          "Simulia",
+          "Kama",
+          "Mwisho"
+        ],
+        "explain": "\"Bingwa\" = Champion, master.",
+        "explainFr": "« Bingwa » = Champion, maître."
+      },
+      {
+        "id": "sw-k7c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Mjanja\" mean?",
+        "questionFr": "Que veut dire « Mjanja » ?",
+        "correctAnswer": "Clever, sly",
+        "options": [
+          "Hare",
+          "Elephant",
+          "Clever, sly",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Rusé",
+        "optionsFr": [
+          "Lièvre",
+          "Éléphant",
+          "Rusé",
+          "Tortue"
+        ],
+        "explain": "\"Mjanja\" = Clever, sly.",
+        "explainFr": "« Mjanja » = Rusé."
+      },
+      {
+        "id": "sw-k7c5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari says: \"Kaa chini, usikilize.\"",
+        "questionFr": "Fais ce que dit Mzee Bakari : « Kaa chini, usikilize. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen: the tale begins.",
+        "explainFr": "Assieds-toi et écoute : le conte commence.",
+        "act": {
+          "scene": "obi",
+          "line": "Kaa chini, usikilize.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k7c5-q19",
+        "type": "type-answer",
+        "question": "Type \"Story opener: Once upon a time!\" in Swahili",
+        "questionFr": "Écris « Ouverture : Il était une fois ! » en swahili",
+        "correctAnswer": "Paukwa",
+        "explain": "\"Paukwa!\" = the storyteller's call to start a tale.",
+        "explainFr": "« Paukwa ! » = l'appel du conteur pour commencer."
+      },
+      {
+        "id": "sw-k7c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"If, like\" in Swahili?",
+        "questionFr": "Comment dit-on « Si, comme » en swahili ?",
+        "correctAnswer": "Kama",
+        "options": [
+          "Kama",
+          "Funzo",
+          "Bingwa",
+          "Mwisho"
+        ],
+        "explain": "\"Kama\" = If, like.",
+        "explainFr": "« Kama » = Si, comme."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7c-6",
+    "stageId": "swahili-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Usiku wa hadithi: a night of tales",
+    "titleFr": "Usiku wa hadithi : une nuit de contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7c6-q1",
+        "type": "multiple-choice",
+        "question": "A night of tales on the baraza. Bibi: \"Paukwa!\" Everyone:",
+        "questionFr": "Une nuit de contes sur le baraza. Bibi : « Paukwa ! » Tout le monde :",
+        "correctAnswer": "Pakawa!",
+        "options": [
+          "Pakawa!",
+          "Hodi!",
+          "Hongera!",
+          "Poa!"
+        ]
+      },
+      {
+        "id": "sw-k7c6-q2",
+        "type": "multiple-choice",
+        "question": "Sungura gives Tembo one end of the rope and Kiboko the other. Who really pulls?",
+        "questionFr": "Sungura donne un bout de la corde à Tembo et l'autre à Kiboko. Qui tire vraiment ?",
+        "correctAnswer": "Tembo and Kiboko, against each other",
+        "options": [
+          "Tembo and Kiboko, against each other",
+          "Sungura alone",
+          "Nobody",
+          "The fish"
+        ],
+        "correctAnswerFr": "Tembo et Kiboko, l'un contre l'autre",
+        "optionsFr": [
+          "Tembo et Kiboko, l'un contre l'autre",
+          "Sungura seul",
+          "Personne",
+          "Les poissons"
+        ]
+      },
+      {
+        "id": "sw-k7c6-q3",
+        "type": "multiple-choice",
+        "question": "Simba is the ...",
+        "questionFr": "Simba, c'est ...",
+        "correctAnswer": "Lion",
+        "options": [
+          "Lion",
+          "Hare",
+          "Elephant",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Le lion",
+        "optionsFr": [
+          "Le lion",
+          "Le lièvre",
+          "L'éléphant",
+          "La tortue"
+        ]
+      },
+      {
+        "id": "sw-k7c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari says: \"Kaa chini, usikilize.\"",
+        "questionFr": "Fais ce que dit Mzee Bakari : « Kaa chini, usikilize. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Kaa chini, usikilize.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k7c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kiboko\" mean?",
+        "questionFr": "Que veut dire « Kiboko » ?",
+        "correctAnswer": "Hippo",
+        "options": [
+          "Hippo",
+          "The elephant and the hare",
+          "River",
+          "Rope"
+        ],
+        "correctAnswerFr": "Hippopotame",
+        "optionsFr": [
+          "Hippopotame",
+          "L'éléphant et le lièvre",
+          "Rivière",
+          "Corde"
+        ],
+        "explain": "\"Kiboko\" = Hippo.",
+        "explainFr": "« Kiboko » = Hippopotame."
+      },
+      {
+        "id": "sw-k7c6-q6",
+        "type": "multiple-choice",
+        "question": "\"Hapo zamani za kale ...\" When does the story happen?",
+        "questionFr": "« Hapo zamani za kale ... » Quand se passe l'histoire ?",
+        "correctAnswer": "Long, long ago",
+        "options": [
+          "Long, long ago",
+          "Tomorrow",
+          "Today",
+          "Next week"
+        ],
+        "correctAnswerFr": "Il y a très longtemps",
+        "optionsFr": [
+          "Il y a très longtemps",
+          "Demain",
+          "Aujourd'hui",
+          "La semaine prochaine"
+        ]
+      },
+      {
+        "id": "sw-k7c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Lete kahawa na tende.\"",
+        "questionFr": "Fais ce que dit Zawadi : « Lete kahawa na tende. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Coffee and dates for the storyteller.",
+        "explainFr": "Café et dattes pour la conteuse.",
+        "act": {
+          "scene": "obi",
+          "line": "Lete kahawa na tende.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k7c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"The end\" in Swahili?",
+        "questionFr": "Comment dit-on « La fin » en swahili ?",
+        "correctAnswer": "Mwisho",
+        "options": [
+          "Mwisho",
+          "Hadithi yangu imeishia hapo",
+          "Funzo",
+          "Kama"
+        ],
+        "explain": "\"Mwisho\" = The end.",
+        "explainFr": "« Mwisho » = La fin."
+      },
+      {
+        "id": "sw-k7c6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Akili\" mean?",
+        "questionFr": "Que veut dire « Akili » ?",
+        "correctAnswer": "Cleverness, mind",
+        "options": [
+          "Cleverness, mind",
+          "Hippo",
+          "River",
+          "The elephant and the hare"
+        ],
+        "correctAnswerFr": "Intelligence",
+        "optionsFr": [
+          "Intelligence",
+          "Hippopotame",
+          "Rivière",
+          "L'éléphant et le lièvre"
+        ],
+        "explain": "\"Akili\" = Cleverness, mind.",
+        "explainFr": "« Akili » = Intelligence."
+      },
+      {
+        "id": "sw-k7c6-q10",
+        "type": "multiple-choice",
+        "question": "Who tricks Tembo and Kiboko?",
+        "questionFr": "Qui trompe Tembo et Kiboko ?",
+        "correctAnswer": "Sungura",
+        "options": [
+          "Sungura",
+          "Simba",
+          "Kobe",
+          "Paka"
+        ]
+      },
+      {
+        "id": "sw-k7c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Nguvu\" mean?",
+        "questionFr": "Que veut dire « Nguvu » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Clever, sly",
+          "Elephant",
+          "Strength",
+          "Lion"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Rusé",
+          "Éléphant",
+          "Force",
+          "Lion"
+        ],
+        "explain": "\"Nguvu\" = Strength.",
+        "explainFr": "« Nguvu » = Force."
+      },
+      {
+        "id": "sw-k7c6-q12",
+        "type": "type-answer",
+        "question": "Type \"Story opener: Once upon a time!\" in Swahili",
+        "questionFr": "Écris « Ouverture : Il était une fois ! » en swahili",
+        "correctAnswer": "Paukwa",
+        "explain": "\"Paukwa!\" = the storyteller's call to start a tale.",
+        "explainFr": "« Paukwa ! » = l'appel du conteur pour commencer."
+      },
+      {
+        "id": "sw-k7c6-q13",
+        "type": "multiple-choice",
+        "question": "Juma tells his tale and ends with:",
+        "questionFr": "Juma raconte son conte et finit par :",
+        "correctAnswer": "Hadithi yangu imeishia hapo",
+        "options": [
+          "Hadithi yangu imeishia hapo",
+          "Paukwa",
+          "Shusha hapa",
+          "Bei ya mwisho"
+        ]
+      },
+      {
+        "id": "sw-k7c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pull\" in Swahili?",
+        "questionFr": "Comment dit-on « Tire » en swahili ?",
+        "correctAnswer": "Vuta",
+        "options": [
+          "Vuta",
+          "Kamba",
+          "Akili",
+          "Mto"
+        ],
+        "explain": "\"Vuta\" = Pull.",
+        "explainFr": "« Vuta » = Tire."
+      },
+      {
+        "id": "sw-k7c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Pakawa\" mean?",
+        "questionFr": "Que veut dire « Pakawa » ?",
+        "correctAnswer": "Listeners' answer: Tell it!",
+        "options": [
+          "Listen",
+          "Listeners' answer: Tell it!",
+          "Long, long ago",
+          "Story, come!"
+        ],
+        "correctAnswerFr": "Réponse : Raconte !",
+        "optionsFr": [
+          "Écoute",
+          "Réponse : Raconte !",
+          "Il y a très longtemps",
+          "Histoire, viens !"
+        ],
+        "explain": "\"Pakawa!\" = the listeners' answer: we are ready, tell it!",
+        "explainFr": "« Pakawa ! » = la réponse : nous sommes prêts, raconte !"
+      },
+      {
+        "id": "sw-k7c6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Hamisi says: \"Hadithi nzuri! Cheza!\"",
+        "questionFr": "Fais ce que dit Hamisi : « Hadithi nzuri! Cheza! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "A great tale: dance!",
+        "explainFr": "Un beau conte : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Hadithi nzuri! Cheza!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sw-k7c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Bingwa\" mean?",
+        "questionFr": "Que veut dire « Bingwa » ?",
+        "correctAnswer": "Champion, master",
+        "options": [
+          "Champion, master",
+          "The end",
+          "My story ends there",
+          "Lesson, moral"
+        ],
+        "correctAnswerFr": "Champion, maître",
+        "optionsFr": [
+          "Champion, maître",
+          "La fin",
+          "Mon histoire s'arrête là",
+          "Leçon, morale"
+        ],
+        "explain": "\"Bingwa\" = Champion, master.",
+        "explainFr": "« Bingwa » = Champion, maître."
+      },
+      {
+        "id": "sw-k7c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hippo\" in Swahili?",
+        "questionFr": "Comment dit-on « Hippopotame » en swahili ?",
+        "correctAnswer": "Kiboko",
+        "options": [
+          "Kiboko",
+          "Kamba",
+          "Tembo na Sungura",
+          "Vuta"
+        ],
+        "explain": "\"Kiboko\" = Hippo.",
+        "explainFr": "« Kiboko » = Hippopotame."
+      },
+      {
+        "id": "sw-k7c6-q19",
+        "type": "multiple-choice",
+        "question": "Zawadi asks you to do something. Tap it in her room.",
+        "questionFr": "Zawadi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Very late: lamp off, sleep well.",
+        "explainFr": "Très tard : éteins la lampe, dors bien.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Ni usiku sana. Zima taa. Lala salama!"
+        }
+      },
+      {
+        "id": "sw-k7c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lion\" in Swahili?",
+        "questionFr": "Comment dit-on « Lion » en swahili ?",
+        "correctAnswer": "Simba",
+        "options": [
+          "Kobe",
+          "Mjanja",
+          "Nguvu",
+          "Simba"
+        ],
+        "explain": "\"Simba\" = Lion.",
+        "explainFr": "« Simba » = Lion."
+      }
+    ]
+  },
+  {
+    "id": "sw-k7c-7",
+    "stageId": "swahili-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Mtihani wa msimulizi: the storyteller's test",
+    "titleFr": "Mtihani wa msimulizi : l'épreuve du conteur",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k7c7-q1",
+        "type": "multiple-choice",
+        "question": "The storyteller's test. You start a tale. You call:",
+        "questionFr": "L'épreuve du conteur. Tu commences un conte. Tu appelles :",
+        "correctAnswer": "Paukwa!",
+        "options": [
+          "Paukwa!",
+          "Pakawa!",
+          "Imekwisha!",
+          "Hodi!"
+        ]
+      },
+      {
+        "id": "sw-k7c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cleverness, mind\" in Swahili?",
+        "questionFr": "Comment dit-on « Intelligence » en swahili ?",
+        "correctAnswer": "Akili",
+        "options": [
+          "Tembo na Sungura",
+          "Akili",
+          "Mto",
+          "Kiboko"
+        ],
+        "explain": "\"Akili\" = Cleverness, mind.",
+        "explainFr": "« Akili » = Intelligence."
+      },
+      {
+        "id": "sw-k7c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rope\" in Swahili?",
+        "questionFr": "Comment dit-on « Corde » en swahili ?",
+        "correctAnswer": "Kamba",
+        "options": [
+          "Akili",
+          "Kiboko",
+          "Tembo na Sungura",
+          "Kamba"
+        ],
+        "explain": "\"Kamba\" = Rope.",
+        "explainFr": "« Kamba » = Corde."
+      },
+      {
+        "id": "sw-k7c7-m3",
+        "type": "type-answer",
+        "question": "Type \"The elephant and the hare\" in Swahili",
+        "questionFr": "Écris « L'éléphant et le lièvre » en swahili",
+        "correctAnswer": "Tembo na Sungura",
+        "explain": "\"Tembo na Sungura\" = The elephant and the hare.",
+        "explainFr": "« Tembo na Sungura » = L'éléphant et le lièvre."
+      },
+      {
+        "id": "sw-k7c7-m4",
+        "type": "multiple-choice",
+        "question": "Zawadi asks you to do something. Tap it in her room.",
+        "questionFr": "Zawadi te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Very late: lamp off, sleep well.",
+        "explainFr": "Très tard : éteins la lampe, dors bien.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Ni usiku sana. Zima taa. Lala salama!"
+        }
+      },
+      {
+        "id": "sw-k7c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Hadithi\" mean?",
+        "questionFr": "Que veut dire « Hadithi » ?",
+        "correctAnswer": "Story, tale",
+        "options": [
+          "Story opener: Once upon a time!",
+          "Story, come!",
+          "Listen",
+          "Story, tale"
+        ],
+        "correctAnswerFr": "Histoire, conte",
+        "optionsFr": [
+          "Ouverture : Il était une fois !",
+          "Histoire, viens !",
+          "Écoute",
+          "Histoire, conte"
+        ],
+        "explain": "\"Hadithi\" = Story, tale.",
+        "explainFr": "« Hadithi » = Histoire, conte."
+      },
+      {
+        "id": "sw-k7c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hippo\" in Swahili?",
+        "questionFr": "Comment dit-on « Hippopotame » en swahili ?",
+        "correctAnswer": "Kiboko",
+        "options": [
+          "Kiboko",
+          "Kamba",
+          "Tembo na Sungura",
+          "Vuta"
+        ],
+        "explain": "\"Kiboko\" = Hippo.",
+        "explainFr": "« Kiboko » = Hippopotame."
+      },
+      {
+        "id": "sw-k7c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Story, tale\" in Swahili?",
+        "questionFr": "Comment dit-on « Histoire, conte » en swahili ?",
+        "correctAnswer": "Hadithi",
+        "options": [
+          "Hadithi",
+          "Pakawa",
+          "Paukwa",
+          "Hadithi njoo"
+        ],
+        "explain": "\"Hadithi\" = Story, tale.",
+        "explainFr": "« Hadithi » = Histoire, conte."
+      },
+      {
+        "id": "sw-k7c7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Elephant\" in Swahili?",
+        "questionFr": "Comment dit-on « Éléphant » en swahili ?",
+        "correctAnswer": "Tembo",
+        "options": [
+          "Simba",
+          "Tembo",
+          "Nguvu",
+          "Kobe"
+        ],
+        "explain": "\"Tembo\" = Elephant.",
+        "explainFr": "« Tembo » = Éléphant."
+      },
+      {
+        "id": "sw-k7c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Story opener: Once upon a time!\" in Swahili?",
+        "questionFr": "Comment dit-on « Ouverture : Il était une fois ! » en swahili ?",
+        "correctAnswer": "Paukwa",
+        "options": [
+          "Pakawa",
+          "Hadithi",
+          "Sikiliza",
+          "Paukwa"
+        ],
+        "explain": "\"Paukwa!\" = the storyteller's call to start a tale.",
+        "explainFr": "« Paukwa ! » = l'appel du conteur pour commencer."
+      },
+      {
+        "id": "sw-k7c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Mjanja\" mean?",
+        "questionFr": "Que veut dire « Mjanja » ?",
+        "correctAnswer": "Clever, sly",
+        "options": [
+          "Hare",
+          "Elephant",
+          "Clever, sly",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Rusé",
+        "optionsFr": [
+          "Lièvre",
+          "Éléphant",
+          "Rusé",
+          "Tortue"
+        ],
+        "explain": "\"Mjanja\" = Clever, sly.",
+        "explainFr": "« Mjanja » = Rusé."
+      },
+      {
+        "id": "sw-k7c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"My story ends there\" in Swahili?",
+        "questionFr": "Comment dit-on « Mon histoire s'arrête là » en swahili ?",
+        "correctAnswer": "Hadithi yangu imeishia hapo",
+        "options": [
+          "Bingwa",
+          "Mwisho",
+          "Hadithi yangu imeishia hapo",
+          "Simulia"
+        ],
+        "explain": "\"Hadithi yangu imeishia hapo\" = the storyteller's closing line.",
+        "explainFr": "« Hadithi yangu imeishia hapo » = la phrase de fin du conteur."
+      },
+      {
+        "id": "sw-k7c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Kama\" mean?",
+        "questionFr": "Que veut dire « Kama » ?",
+        "correctAnswer": "If, like",
+        "options": [
+          "The end",
+          "My story ends there",
+          "If, like",
+          "Tell (a story)"
+        ],
+        "correctAnswerFr": "Si, comme",
+        "optionsFr": [
+          "La fin",
+          "Mon histoire s'arrête là",
+          "Si, comme",
+          "Raconte"
+        ],
+        "explain": "\"Kama\" = If, like.",
+        "explainFr": "« Kama » = Si, comme."
+      },
+      {
+        "id": "sw-k7c7-m13",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari says: \"Kaa chini, usikilize.\"",
+        "questionFr": "Fais ce que dit Mzee Bakari : « Kaa chini, usikilize. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Kaa chini, usikilize.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k7c7-m14",
+        "type": "multiple-choice",
+        "question": "You finish your tale. You say:",
+        "questionFr": "Tu finis ton conte. Tu dis :",
+        "correctAnswer": "Hadithi yangu imeishia hapo",
+        "options": [
+          "Hadithi yangu imeishia hapo",
+          "Hadithi njoo",
+          "Hapo zamani za kale",
+          "Paukwa"
+        ]
+      },
+      {
+        "id": "sw-k7c7-m15",
+        "type": "type-answer",
+        "question": "Type \"If, like\" in Swahili",
+        "questionFr": "Écris « Si, comme » en swahili",
+        "correctAnswer": "Kama",
+        "explain": "\"Kama\" = If, like.",
+        "explainFr": "« Kama » = Si, comme."
+      },
+      {
+        "id": "sw-k7c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Hadithi njoo\" mean?",
+        "questionFr": "Que veut dire « Hadithi njoo » ?",
+        "correctAnswer": "Story, come!",
+        "options": [
+          "Long, long ago",
+          "Listen",
+          "Listeners' answer: Tell it!",
+          "Story, come!"
+        ],
+        "correctAnswerFr": "Histoire, viens !",
+        "optionsFr": [
+          "Il y a très longtemps",
+          "Écoute",
+          "Réponse : Raconte !",
+          "Histoire, viens !"
+        ],
+        "explain": "\"Hadithi, hadithi!\" -> \"Hadithi njoo!\" = another way to open a tale.",
+        "explainFr": "« Hadithi, hadithi ! » -> « Hadithi njoo ! » = une autre ouverture."
+      },
+      {
+        "id": "sw-k7c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clever, sly\" in Swahili?",
+        "questionFr": "Comment dit-on « Rusé » en swahili ?",
+        "correctAnswer": "Mjanja",
+        "options": [
+          "Mjanja",
+          "Sungura",
+          "Nguvu",
+          "Simba"
+        ],
+        "explain": "\"Mjanja\" = Clever, sly.",
+        "explainFr": "« Mjanja » = Rusé."
+      },
+      {
+        "id": "sw-k7c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Tembo\" mean?",
+        "questionFr": "Que veut dire « Tembo » ?",
+        "correctAnswer": "Elephant",
+        "options": [
+          "Strength",
+          "Hare",
+          "Lion",
+          "Elephant"
+        ],
+        "correctAnswerFr": "Éléphant",
+        "optionsFr": [
+          "Force",
+          "Lièvre",
+          "Lion",
+          "Éléphant"
+        ],
+        "explain": "\"Tembo\" = Elephant.",
+        "explainFr": "« Tembo » = Éléphant."
+      },
+      {
+        "id": "sw-k7c7-q20",
+        "type": "multiple-choice",
+        "question": "Bibi: \"Wewe ni msimulizi hodari!\" What are you?",
+        "questionFr": "Bibi : « Wewe ni msimulizi hodari ! » Que es-tu ?",
+        "correctAnswer": "A great storyteller",
+        "options": [
+          "A great storyteller",
+          "A great cook",
+          "A great trader",
+          "A great drummer"
+        ],
+        "correctAnswerFr": "Un grand conteur",
+        "optionsFr": [
+          "Un grand conteur",
+          "Un grand cuisinier",
+          "Un grand commerçant",
+          "Un grand tambourineur"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Wewe ni msimulizi hodari!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-7
   // <<< new course end
 ];

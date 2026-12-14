@@ -16,10 +16,10 @@ import { wolofLessons } from '../src/data/lessons/wolof';
 import { twiLessons } from '../src/data/lessons/twi';
 import { amharicLessons } from '../src/data/lessons/amharic';
 
-import { swahiliStages } from '../src/data/lessons/swahili-structured';
+import { swahiliLessons } from '../src/data/lessons/swahili';
 
 const rawLessons: Record<AfricanLanguage, any[]> = {
-  swahili: swahiliStages.flatMap(s => s.lessons ?? []),
+  swahili: swahiliLessons,
   hausa: hausaLessons as any[],
   yoruba: yorubaLessons as any[],
   zulu: zuluLessons as any[],

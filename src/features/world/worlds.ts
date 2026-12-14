@@ -180,6 +180,23 @@ const STAGE_PLANS: Record<string, StagePlace[]> = {
     { stageIndex: 6, localName: 'Hawan Sallah', name: 'The Durbar Festival', nameFr: 'La fête du Durbar',
       sections: [S('Horsemen, drums and wishes', 'Cavaliers, tambours et vœux'), S('Hausa names', 'Les prénoms haoussa'), S('Tatsuniya: folk tales', 'Tatsuniya : les contes')] },
   ],
+  // Swahili (12/13, notes/swahili-plan.md): a Lamu-style coast town
+  swahili: [
+    { stageIndex: 0, localName: 'Barazani', name: 'The Baraza Benches', nameFr: 'Les bancs du baraza',
+      sections: [S('Greetings & Introductions', 'Salutations et présentations'), S('Greetings through the day', 'Les salutations de la journée'), S('Respect: Shikamoo and Marahaba', 'Le respect : Shikamoo et Marahaba')] },
+    { stageIndex: 1, localName: 'Nyumba ya Mzee', name: "The Elder's House", nameFr: "La maison de l'ancien",
+      sections: [S("At the elder's house", "Chez l'ancien"), S('Questions and answers', 'Questions et réponses'), S('Methali: proverbs', 'Methali : les proverbes')] },
+    { stageIndex: 2, localName: 'Shule na kibanda cha chakula', name: 'School and Food Stall', nameFr: 'École et étal de nourriture',
+      sections: [S('School, food and counting', 'École, nourriture et nombres'), S('In the classroom', 'En classe'), S('Numbers 11-20 and age', "Les nombres de 11 à 20 et l'âge")] },
+    { stageIndex: 3, localName: 'Duka la Mama Rehema', name: "Mama Rehema's Shop", nameFr: 'La boutique de Mama Rehema',
+      sections: [S('Buying, colours and prices', 'Acheter, couleurs et prix'), S('I want, I have', "Je veux, j'ai"), S('Describing things', 'Décrire les choses')] },
+    { stageIndex: 4, localName: 'Sokoni', name: 'The Market', nameFr: 'Le marché',
+      sections: [S('Cloth, days of the week and the body', 'Tissus, jours de la semaine et le corps'), S('Health', 'La santé'), S('Getting around', 'Se déplacer')] },
+    { stageIndex: 5, localName: 'Jikoni kwa Mama', name: "Mama's Kitchen", nameFr: 'La cuisine de Maman',
+      sections: [S('Cooking and coast food', 'Cuisine et plats de la côte'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
+    { stageIndex: 6, localName: 'Sikukuu ya Lamu', name: 'The Lamu Festival', nameFr: 'Le festival de Lamu',
+      sections: [S('Races, drums and wishes', 'Courses, tambours et vœux'), S('Swahili names', 'Les prénoms swahili'), S('Hadithi: folk tales', 'Hadithi : les contes')] },
+  ],
 };
 
 /** The Yoruba town map (12/11, art/blender/yoruba_village.py): one place per stage, names + sections from STAGE_PLANS.
