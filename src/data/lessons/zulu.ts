@@ -48354,6 +48354,7629 @@ export const zuluLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-6
+  // >>> stage-7 (art/lessons/zulu_stage7.py)
+  {
+    "id": "zu-k7a-1",
+    "stageId": "zulu-stage-7",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Usuku Lwamagugu: Heritage Day",
+    "titleFr": "Usuku Lwamagugu : la Journée du patrimoine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7a1-q1",
+        "type": "multiple-choice",
+        "question": "The village is full of people in beads and skins. Mkhulu: \"Namuhla wusuku lwamagugu!\" What is today?",
+        "questionFr": "Le village est plein de gens en perles et en peaux. Mkhulu : « Namuhla wusuku lwamagugu ! » Qu'est-ce aujourd'hui ?",
+        "correctAnswer": "Heritage Day",
+        "options": [
+          "Heritage Day",
+          "A school test",
+          "Market day",
+          "A rainy day"
+        ],
+        "correctAnswerFr": "La Journée du patrimoine",
+        "optionsFr": [
+          "La Journée du patrimoine",
+          "Un examen",
+          "Jour de marché",
+          "Un jour de pluie"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Namuhla wusuku lwamagugu!",
+          "wave": true,
+          "reply": "Halala!"
+        }
+      },
+      {
+        "id": "zu-k7a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Umkhosi\" mean?",
+        "questionFr": "Que veut dire « Umkhosi » ?",
+        "correctAnswer": "Festival, celebration",
+        "options": [
+          "Winner",
+          "Festival, celebration",
+          "Competition",
+          "Heritage, treasures"
+        ],
+        "correctAnswerFr": "Fête, festival",
+        "optionsFr": [
+          "Gagnant",
+          "Fête, festival",
+          "Concours",
+          "Patrimoine, trésors"
+        ],
+        "explain": "\"Umkhosi\" = Festival, celebration.",
+        "explainFr": "« Umkhosi » = Fête, festival."
+      },
+      {
+        "id": "zu-k7a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Amagugu\" mean?",
+        "questionFr": "Que veut dire « Amagugu » ?",
+        "correctAnswer": "Heritage, treasures",
+        "options": [
+          "Congratulations",
+          "Win",
+          "Heritage, treasures",
+          "Competition"
+        ],
+        "correctAnswerFr": "Patrimoine, trésors",
+        "optionsFr": [
+          "Félicitations",
+          "Gagner",
+          "Patrimoine, trésors",
+          "Concours"
+        ],
+        "explain": "\"Usuku Lwamagugu\" = Heritage Day, 24 September: people wear traditional dress and celebrate.",
+        "explainFr": "« Usuku Lwamagugu » = la Journée du patrimoine, le 24 septembre : on porte les habits traditionnels et on fait la fête."
+      },
+      {
+        "id": "zu-k7a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Umncintiswano\" mean?",
+        "questionFr": "Que veut dire « Umncintiswano » ?",
+        "correctAnswer": "Competition",
+        "options": [
+          "Heritage, treasures",
+          "Winner",
+          "Competition",
+          "Festival, celebration"
+        ],
+        "correctAnswerFr": "Concours",
+        "optionsFr": [
+          "Patrimoine, trésors",
+          "Gagnant",
+          "Concours",
+          "Fête, festival"
+        ],
+        "explain": "\"Umncintiswano\" = Competition.",
+        "explainFr": "« Umncintiswano » = Concours."
+      },
+      {
+        "id": "zu-k7a1-q5",
+        "type": "multiple-choice",
+        "question": "Groups of dancers compete to dance best. What is it?",
+        "questionFr": "Des groupes de danseurs rivalisent. Qu'est-ce que c'est ?",
+        "correctAnswer": "Umncintiswano",
+        "options": [
+          "Umncintiswano",
+          "Umngqusho",
+          "Umshanelo",
+          "Umcamelo"
+        ]
+      },
+      {
+        "id": "zu-k7a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Wina\" mean?",
+        "questionFr": "Que veut dire « Wina » ?",
+        "correctAnswer": "Win",
+        "options": [
+          "Winner",
+          "Competition",
+          "Heritage, treasures",
+          "Win"
+        ],
+        "correctAnswerFr": "Gagner",
+        "optionsFr": [
+          "Gagnant",
+          "Concours",
+          "Patrimoine, trésors",
+          "Gagner"
+        ],
+        "explain": "\"Wina\" = Win.",
+        "explainFr": "« Wina » = Gagner."
+      },
+      {
+        "id": "zu-k7a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Umnqobi\" mean?",
+        "questionFr": "Que veut dire « Umnqobi » ?",
+        "correctAnswer": "Winner",
+        "options": [
+          "Festival, celebration",
+          "Win",
+          "Winner",
+          "Competition"
+        ],
+        "correctAnswerFr": "Gagnant",
+        "optionsFr": [
+          "Fête, festival",
+          "Gagner",
+          "Gagnant",
+          "Concours"
+        ],
+        "explain": "\"Umnqobi\" = Winner.",
+        "explainFr": "« Umnqobi » = Gagnant."
+      },
+      {
+        "id": "zu-k7a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Siyakuhalalisela\" mean?",
+        "questionFr": "Que veut dire « Siyakuhalalisela » ?",
+        "correctAnswer": "Congratulations",
+        "options": [
+          "Festival, celebration",
+          "Heritage, treasures",
+          "Congratulations",
+          "Competition"
+        ],
+        "correctAnswerFr": "Félicitations",
+        "optionsFr": [
+          "Fête, festival",
+          "Patrimoine, trésors",
+          "Félicitations",
+          "Concours"
+        ],
+        "explain": "\"Siyakuhalalisela\" = we congratulate you; the short cheer is \"Halala!\"",
+        "explainFr": "« Siyakuhalalisela » = nous te félicitons ; le cri court est « Halala ! »"
+      },
+      {
+        "id": "zu-k7a1-q9",
+        "type": "multiple-choice",
+        "question": "Themba's group wins. What do you shout?",
+        "questionFr": "Le groupe de Themba gagne. Que cries-tu ?",
+        "correctAnswer": "Halala!",
+        "options": [
+          "Halala!",
+          "Uxolo!",
+          "Sala kahle!",
+          "Ngicela ukwehla lapha!"
+        ]
+      },
+      {
+        "id": "zu-k7a1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Festival, celebration\" in Zulu?",
+        "questionFr": "Comment dit-on « Fête, festival » en zoulou ?",
+        "correctAnswer": "Umkhosi",
+        "options": [
+          "Umkhosi",
+          "Siyakuhalalisela",
+          "Amagugu",
+          "Umncintiswano"
+        ],
+        "explain": "\"Umkhosi\" = Festival, celebration.",
+        "explainFr": "« Umkhosi » = Fête, festival."
+      },
+      {
+        "id": "zu-k7a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Competition\" in Zulu?",
+        "questionFr": "Comment dit-on « Concours » en zoulou ?",
+        "correctAnswer": "Umncintiswano",
+        "options": [
+          "Umnqobi",
+          "Umncintiswano",
+          "Amagugu",
+          "Wina"
+        ],
+        "explain": "\"Umncintiswano\" = Competition.",
+        "explainFr": "« Umncintiswano » = Concours."
+      },
+      {
+        "id": "zu-k7a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heritage, treasures\" in Zulu?",
+        "questionFr": "Comment dit-on « Patrimoine, trésors » en zoulou ?",
+        "correctAnswer": "Amagugu",
+        "options": [
+          "Umkhosi",
+          "Siyakuhalalisela",
+          "Amagugu",
+          "Wina"
+        ],
+        "explain": "\"Usuku Lwamagugu\" = Heritage Day, 24 September: people wear traditional dress and celebrate.",
+        "explainFr": "« Usuku Lwamagugu » = la Journée du patrimoine, le 24 septembre : on porte les habits traditionnels et on fait la fête."
+      },
+      {
+        "id": "zu-k7a1-q13",
+        "type": "multiple-choice",
+        "question": "Themba is the umnqobi. What is he?",
+        "questionFr": "Themba est l'umnqobi. Qu'est-il ?",
+        "correctAnswer": "The winner",
+        "options": [
+          "The winner",
+          "The loser",
+          "The teacher",
+          "The driver"
+        ],
+        "correctAnswerFr": "Le gagnant",
+        "optionsFr": [
+          "Le gagnant",
+          "Le perdant",
+          "L'enseignant",
+          "Le chauffeur"
+        ]
+      },
+      {
+        "id": "zu-k7a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Congratulations\" in Zulu?",
+        "questionFr": "Comment dit-on « Félicitations » en zoulou ?",
+        "correctAnswer": "Siyakuhalalisela",
+        "options": [
+          "Amagugu",
+          "Wina",
+          "Siyakuhalalisela",
+          "Umncintiswano"
+        ],
+        "explain": "\"Siyakuhalalisela\" = we congratulate you; the short cheer is \"Halala!\"",
+        "explainFr": "« Siyakuhalalisela » = nous te félicitons ; le cri court est « Halala ! »"
+      },
+      {
+        "id": "zu-k7a1-q15",
+        "type": "type-answer",
+        "question": "Type \"Festival, celebration\" in Zulu",
+        "questionFr": "Écris « Fête, festival » en zoulou",
+        "correctAnswer": "Umkhosi",
+        "explain": "\"Umkhosi\" = Festival, celebration.",
+        "explainFr": "« Umkhosi » = Fête, festival."
+      },
+      {
+        "id": "zu-k7a1-q16",
+        "type": "type-answer",
+        "question": "Type \"Competition\" in Zulu",
+        "questionFr": "Écris « Concours » en zoulou",
+        "correctAnswer": "Umncintiswano",
+        "explain": "\"Umncintiswano\" = Competition.",
+        "explainFr": "« Umncintiswano » = Concours."
+      },
+      {
+        "id": "zu-k7a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"Siyakuhalalisela! Woza lapha!\"",
+        "questionFr": "Fais ce que dit Themba : « Siyakuhalalisela! Woza lapha! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Themba won: come and congratulate him.",
+        "explainFr": "Themba a gagné : viens le féliciter.",
+        "act": {
+          "scene": "obi",
+          "line": "Siyakuhalalisela! Woza lapha!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "zu-k7a1-q18",
+        "type": "type-answer",
+        "question": "Type \"Heritage, treasures\" in Zulu",
+        "questionFr": "Écris « Patrimoine, trésors » en zoulou",
+        "correctAnswer": "Amagugu",
+        "explain": "\"Usuku Lwamagugu\" = Heritage Day, 24 September: people wear traditional dress and celebrate.",
+        "explainFr": "« Usuku Lwamagugu » = la Journée du patrimoine, le 24 septembre : on porte les habits traditionnels et on fait la fête."
+      },
+      {
+        "id": "zu-k7a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Win\" in Zulu?",
+        "questionFr": "Comment dit-on « Gagner » en zoulou ?",
+        "correctAnswer": "Wina",
+        "options": [
+          "Umncintiswano",
+          "Wina",
+          "Siyakuhalalisela",
+          "Amagugu"
+        ],
+        "explain": "\"Wina\" = Win.",
+        "explainFr": "« Wina » = Gagner."
+      },
+      {
+        "id": "zu-k7a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Winner\" in Zulu?",
+        "questionFr": "Comment dit-on « Gagnant » en zoulou ?",
+        "correctAnswer": "Umnqobi",
+        "options": [
+          "Umnqobi",
+          "Umkhosi",
+          "Siyakuhalalisela",
+          "Amagugu"
+        ],
+        "explain": "\"Umnqobi\" = Winner.",
+        "explainFr": "« Umnqobi » = Gagnant."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7a-2",
+    "stageId": "zulu-stage-7",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Isigubhu nengoma: drum and dance",
+    "titleFr": "Isigubhu nengoma : tambour et danse",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7a2-q1",
+        "type": "multiple-choice",
+        "question": "Themba beats his isigubhu. What is he playing?",
+        "questionFr": "Themba frappe son isigubhu. De quoi joue-t-il ?",
+        "correctAnswer": "A drum",
+        "options": [
+          "A drum",
+          "A flute",
+          "A guitar",
+          "A bell"
+        ],
+        "correctAnswerFr": "Un tambour",
+        "optionsFr": [
+          "Un tambour",
+          "Une flûte",
+          "Une guitare",
+          "Une cloche"
+        ]
+      },
+      {
+        "id": "zu-k7a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Isigubhu\" mean?",
+        "questionFr": "Que veut dire « Isigubhu » ?",
+        "correctAnswer": "Drum",
+        "options": [
+          "Beat, hit",
+          "Praise poetry",
+          "Drum",
+          "Dance"
+        ],
+        "correctAnswerFr": "Tambour",
+        "optionsFr": [
+          "Frappe",
+          "Poésie de louange",
+          "Tambour",
+          "Danse"
+        ],
+        "explain": "\"Isigubhu\" = Drum.",
+        "explainFr": "« Isigubhu » = Tambour."
+      },
+      {
+        "id": "zu-k7a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ingoma\" mean?",
+        "questionFr": "Que veut dire « Ingoma » ?",
+        "correctAnswer": "Song; dance",
+        "options": [
+          "Sing",
+          "Beat, hit",
+          "Drum",
+          "Song; dance"
+        ],
+        "correctAnswerFr": "Chant ; danse",
+        "optionsFr": [
+          "Chante",
+          "Frappe",
+          "Tambour",
+          "Chant ; danse"
+        ],
+        "explain": "\"Ingoma\" = song, and also the traditional Zulu dance with high kicks and stamps.",
+        "explainFr": "« Ingoma » = chant, et aussi la danse zouloue traditionnelle aux coups de pied hauts."
+      },
+      {
+        "id": "zu-k7a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"Gida! Gida nathi!\"",
+        "questionFr": "Fais ce que dit Themba : « Gida! Gida nathi! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Gida nathi\" = dance with us.",
+        "explainFr": "« Gida nathi » = danse avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Gida! Gida nathi!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "zu-k7a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Gida\" mean?",
+        "questionFr": "Que veut dire « Gida » ?",
+        "correctAnswer": "Dance",
+        "options": [
+          "Song; dance",
+          "Dance",
+          "Beat, hit",
+          "Drum"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Chant ; danse",
+          "Danse",
+          "Frappe",
+          "Tambour"
+        ],
+        "explain": "\"Gida\" = Dance.",
+        "explainFr": "« Gida » = Danse."
+      },
+      {
+        "id": "zu-k7a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Cula\" mean?",
+        "questionFr": "Que veut dire « Cula » ?",
+        "correctAnswer": "Sing",
+        "options": [
+          "Drum",
+          "Dance",
+          "Praise poetry",
+          "Sing"
+        ],
+        "correctAnswerFr": "Chante",
+        "optionsFr": [
+          "Tambour",
+          "Danse",
+          "Poésie de louange",
+          "Chante"
+        ],
+        "explain": "\"Cula\" = Sing.",
+        "explainFr": "« Cula » = Chante."
+      },
+      {
+        "id": "zu-k7a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Shaya\" mean?",
+        "questionFr": "Que veut dire « Shaya » ?",
+        "correctAnswer": "Beat, hit",
+        "options": [
+          "Sing",
+          "Dance",
+          "Praise poetry",
+          "Beat, hit"
+        ],
+        "correctAnswerFr": "Frappe",
+        "optionsFr": [
+          "Chante",
+          "Danse",
+          "Poésie de louange",
+          "Frappe"
+        ],
+        "explain": "\"Shaya\" = Beat, hit.",
+        "explainFr": "« Shaya » = Frappe."
+      },
+      {
+        "id": "zu-k7a2-q8",
+        "type": "multiple-choice",
+        "question": "In the ingoma dance, the dancer kicks a leg high and stamps it down. What does the stamp make?",
+        "questionFr": "Dans la danse ingoma, le danseur lève la jambe et frappe le sol. Que fait ce coup ?",
+        "correctAnswer": "A loud beat with the drum",
+        "options": [
+          "A loud beat with the drum",
+          "Silence",
+          "Rain",
+          "A song"
+        ],
+        "correctAnswerFr": "Un grand battement avec le tambour",
+        "optionsFr": [
+          "Un grand battement avec le tambour",
+          "Le silence",
+          "La pluie",
+          "Un chant"
+        ]
+      },
+      {
+        "id": "zu-k7a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Izibongo\" mean?",
+        "questionFr": "Que veut dire « Izibongo » ?",
+        "correctAnswer": "Praise poetry",
+        "options": [
+          "Praise poetry",
+          "Sing",
+          "Song; dance",
+          "Beat, hit"
+        ],
+        "correctAnswerFr": "Poésie de louange",
+        "optionsFr": [
+          "Poésie de louange",
+          "Chante",
+          "Chant ; danse",
+          "Frappe"
+        ],
+        "explain": "\"Izibongo\" = praise poems; the imbongi (praise poet) shouts them for a chief or a family.",
+        "explainFr": "« Izibongo » = poèmes de louange ; l'imbongi les clame pour un chef ou une famille."
+      },
+      {
+        "id": "zu-k7a2-q10",
+        "type": "type-answer",
+        "question": "Type \"Song; dance\" in Zulu",
+        "questionFr": "Écris « Chant ; danse » en zoulou",
+        "correctAnswer": "Ingoma",
+        "explain": "\"Ingoma\" = song, and also the traditional Zulu dance with high kicks and stamps.",
+        "explainFr": "« Ingoma » = chant, et aussi la danse zouloue traditionnelle aux coups de pied hauts."
+      },
+      {
+        "id": "zu-k7a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dance\" in Zulu?",
+        "questionFr": "Comment dit-on « Danse » en zoulou ?",
+        "correctAnswer": "Gida",
+        "options": [
+          "Gida",
+          "Ingoma",
+          "Isigubhu",
+          "Izibongo"
+        ],
+        "explain": "\"Gida\" = Dance.",
+        "explainFr": "« Gida » = Danse."
+      },
+      {
+        "id": "zu-k7a2-q12",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"Iya kwesokudla, Themba ushaya isigubhu!\"",
+        "questionFr": "Fais ce que dit Themba : « Iya kwesokudla, Themba ushaya isigubhu! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Go right, Themba is drumming.",
+        "explainFr": "Va à droite, Themba joue du tambour.",
+        "act": {
+          "scene": "obi",
+          "line": "Iya kwesokudla, Themba ushaya isigubhu!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "zu-k7a2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sing\" in Zulu?",
+        "questionFr": "Comment dit-on « Chante » en zoulou ?",
+        "correctAnswer": "Cula",
+        "options": [
+          "Izibongo",
+          "Cula",
+          "Isigubhu",
+          "Shaya"
+        ],
+        "explain": "\"Cula\" = Sing.",
+        "explainFr": "« Cula » = Chante."
+      },
+      {
+        "id": "zu-k7a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drum\" in Zulu?",
+        "questionFr": "Comment dit-on « Tambour » en zoulou ?",
+        "correctAnswer": "Isigubhu",
+        "options": [
+          "Izibongo",
+          "Isigubhu",
+          "Cula",
+          "Gida"
+        ],
+        "explain": "\"Isigubhu\" = Drum.",
+        "explainFr": "« Isigubhu » = Tambour."
+      },
+      {
+        "id": "zu-k7a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beat, hit\" in Zulu?",
+        "questionFr": "Comment dit-on « Frappe » en zoulou ?",
+        "correctAnswer": "Shaya",
+        "options": [
+          "Ingoma",
+          "Cula",
+          "Shaya",
+          "Isigubhu"
+        ],
+        "explain": "\"Shaya\" = Beat, hit.",
+        "explainFr": "« Shaya » = Frappe."
+      },
+      {
+        "id": "zu-k7a2-q16",
+        "type": "multiple-choice",
+        "question": "An old man stands and shouts proud verses about the family. What is he doing?",
+        "questionFr": "Un vieil homme se lève et clame des vers fiers sur la famille. Que fait-il ?",
+        "correctAnswer": "Izibongo",
+        "options": [
+          "Izibongo",
+          "Izicathulo",
+          "Izinyo",
+          "Izitsha"
+        ]
+      },
+      {
+        "id": "zu-k7a2-q17",
+        "type": "type-answer",
+        "question": "Type \"Drum\" in Zulu",
+        "questionFr": "Écris « Tambour » en zoulou",
+        "correctAnswer": "Isigubhu",
+        "explain": "\"Isigubhu\" = Drum.",
+        "explainFr": "« Isigubhu » = Tambour."
+      },
+      {
+        "id": "zu-k7a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Song; dance\" in Zulu?",
+        "questionFr": "Comment dit-on « Chant ; danse » en zoulou ?",
+        "correctAnswer": "Ingoma",
+        "options": [
+          "Isigubhu",
+          "Cula",
+          "Ingoma",
+          "Gida"
+        ],
+        "explain": "\"Ingoma\" = song, and also the traditional Zulu dance with high kicks and stamps.",
+        "explainFr": "« Ingoma » = chant, et aussi la danse zouloue traditionnelle aux coups de pied hauts."
+      },
+      {
+        "id": "zu-k7a2-q19",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Masicule! Hlala phansi.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Masicule! Hlala phansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Masicule\" = let us sing: sit down for the song.",
+        "explainFr": "« Masicule » = chantons : assieds-toi pour le chant.",
+        "act": {
+          "scene": "obi",
+          "line": "Masicule! Hlala phansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k7a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Praise poetry\" in Zulu?",
+        "questionFr": "Comment dit-on « Poésie de louange » en zoulou ?",
+        "correctAnswer": "Izibongo",
+        "options": [
+          "Cula",
+          "Ingoma",
+          "Izibongo",
+          "Shaya"
+        ],
+        "explain": "\"Izibongo\" = praise poems; the imbongi (praise poet) shouts them for a chief or a family.",
+        "explainFr": "« Izibongo » = poèmes de louange ; l'imbongi les clame pour un chef ou une famille."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7a-3",
+    "stageId": "zulu-stage-7",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Halala! Festival wishes",
+    "titleFr": "Halala ! Les vœux de fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7a3-q1",
+        "type": "multiple-choice",
+        "question": "Nomsa greets you at the festival: \"Usuku olumnandi!\" You answer:",
+        "questionFr": "Nomsa te salue à la fête : « Usuku olumnandi ! » Tu réponds :",
+        "correctAnswer": "Nawe!",
+        "options": [
+          "Nawe!",
+          "Uxolo!",
+          "Ngiyagula!",
+          "Kuphelile!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Usuku olumnandi!",
+          "wave": true,
+          "reply": "Nawe!"
+        }
+      },
+      {
+        "id": "zu-k7a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Halala!\" mean?",
+        "questionFr": "Que veut dire « Halala! » ?",
+        "correctAnswer": "Hooray! Well done!",
+        "options": [
+          "Be happy, rejoice",
+          "We thank you",
+          "I wish you",
+          "Hooray! Well done!"
+        ],
+        "correctAnswerFr": "Bravo ! Hourra !",
+        "optionsFr": [
+          "Réjouis-toi",
+          "Nous te remercions",
+          "Je te souhaite",
+          "Bravo ! Hourra !"
+        ],
+        "explain": "\"Halala!\" = Hooray! Well done!",
+        "explainFr": "« Halala! » = Bravo ! Hourra !"
+      },
+      {
+        "id": "zu-k7a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Usuku olumnandi\" mean?",
+        "questionFr": "Que veut dire « Usuku olumnandi » ?",
+        "correctAnswer": "Have a nice day",
+        "options": [
+          "Have a nice day",
+          "I wish you",
+          "Hooray! Well done!",
+          "Be happy, rejoice"
+        ],
+        "correctAnswerFr": "Bonne journée de fête",
+        "optionsFr": [
+          "Bonne journée de fête",
+          "Je te souhaite",
+          "Bravo ! Hourra !",
+          "Réjouis-toi"
+        ],
+        "explain": "\"Usuku olumnandi\" = Have a nice day.",
+        "explainFr": "« Usuku olumnandi » = Bonne journée de fête."
+      },
+      {
+        "id": "zu-k7a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Jabula\" mean?",
+        "questionFr": "Que veut dire « Jabula » ?",
+        "correctAnswer": "Be happy, rejoice",
+        "options": [
+          "Have a nice day",
+          "We thank you",
+          "Be happy, rejoice",
+          "Hooray! Well done!"
+        ],
+        "correctAnswerFr": "Réjouis-toi",
+        "optionsFr": [
+          "Bonne journée de fête",
+          "Nous te remercions",
+          "Réjouis-toi",
+          "Bravo ! Hourra !"
+        ],
+        "explain": "\"Jabula\" = Be happy, rejoice.",
+        "explainFr": "« Jabula » = Réjouis-toi."
+      },
+      {
+        "id": "zu-k7a3-q5",
+        "type": "multiple-choice",
+        "question": "What is \"injabulo\"?",
+        "questionFr": "Que veut dire « injabulo » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Joy",
+          "Rain",
+          "Hunger",
+          "A drum"
+        ],
+        "correctAnswerFr": "La joie",
+        "optionsFr": [
+          "La joie",
+          "La pluie",
+          "La faim",
+          "Un tambour"
+        ]
+      },
+      {
+        "id": "zu-k7a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Injabulo\" mean?",
+        "questionFr": "Que veut dire « Injabulo » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Joy",
+          "I wish you",
+          "Hooray! Well done!",
+          "Have a nice day"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Joie",
+          "Je te souhaite",
+          "Bravo ! Hourra !",
+          "Bonne journée de fête"
+        ],
+        "explain": "\"Injabulo\" = Joy.",
+        "explainFr": "« Injabulo » = Joie."
+      },
+      {
+        "id": "zu-k7a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Siyabonga\" mean?",
+        "questionFr": "Que veut dire « Siyabonga » ?",
+        "correctAnswer": "We thank you",
+        "options": [
+          "We thank you",
+          "Have a nice day",
+          "Be happy, rejoice",
+          "I wish you"
+        ],
+        "correctAnswerFr": "Nous te remercions",
+        "optionsFr": [
+          "Nous te remercions",
+          "Bonne journée de fête",
+          "Réjouis-toi",
+          "Je te souhaite"
+        ],
+        "explain": "\"Siyabonga\" = we thank: the whole family thanks you.",
+        "explainFr": "« Siyabonga » = nous remercions : toute la famille te remercie."
+      },
+      {
+        "id": "zu-k7a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ngikufisela\" mean?",
+        "questionFr": "Que veut dire « Ngikufisela » ?",
+        "correctAnswer": "I wish you",
+        "options": [
+          "Joy",
+          "We thank you",
+          "I wish you",
+          "Be happy, rejoice"
+        ],
+        "correctAnswerFr": "Je te souhaite",
+        "optionsFr": [
+          "Joie",
+          "Nous te remercions",
+          "Je te souhaite",
+          "Réjouis-toi"
+        ],
+        "explain": "\"Ngikufisela\" = I wish you.",
+        "explainFr": "« Ngikufisela » = Je te souhaite."
+      },
+      {
+        "id": "zu-k7a3-q9",
+        "type": "multiple-choice",
+        "question": "Mkhulu: \"Ngikufisela impilo ende.\" What does he wish you?",
+        "questionFr": "Mkhulu : « Ngikufisela impilo ende. » Que te souhaite-t-il ?",
+        "correctAnswer": "A long life",
+        "options": [
+          "A long life",
+          "A big house",
+          "A new hat",
+          "Good food"
+        ],
+        "correctAnswerFr": "Une longue vie",
+        "optionsFr": [
+          "Une longue vie",
+          "Une grande maison",
+          "Un nouveau chapeau",
+          "Un bon repas"
+        ],
+        "explain": "\"Impilo ende\" = a long life (impilo = life, health).",
+        "explainFr": "« Impilo ende » = une longue vie."
+      },
+      {
+        "id": "zu-k7a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Zulu?",
+        "questionFr": "Comment dit-on « Joie » en zoulou ?",
+        "correctAnswer": "Injabulo",
+        "options": [
+          "Jabula",
+          "Injabulo",
+          "Halala!",
+          "Ngikufisela"
+        ],
+        "explain": "\"Injabulo\" = Joy.",
+        "explainFr": "« Injabulo » = Joie."
+      },
+      {
+        "id": "zu-k7a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be happy, rejoice\" in Zulu?",
+        "questionFr": "Comment dit-on « Réjouis-toi » en zoulou ?",
+        "correctAnswer": "Jabula",
+        "options": [
+          "Ngikufisela",
+          "Halala!",
+          "Jabula",
+          "Usuku olumnandi"
+        ],
+        "explain": "\"Jabula\" = Be happy, rejoice.",
+        "explainFr": "« Jabula » = Réjouis-toi."
+      },
+      {
+        "id": "zu-k7a3-q12",
+        "type": "type-answer",
+        "question": "Type \"Hooray! Well done!\" in Zulu",
+        "questionFr": "Écris « Bravo ! Hourra ! » en zoulou",
+        "correctAnswer": "Halala",
+        "explain": "\"Halala!\" = Hooray! Well done!",
+        "explainFr": "« Halala! » = Bravo ! Hourra !"
+      },
+      {
+        "id": "zu-k7a3-q13",
+        "type": "type-answer",
+        "question": "Shout: Hooray!",
+        "questionFr": "Crie : Bravo !",
+        "correctAnswer": "Halala"
+      },
+      {
+        "id": "zu-k7a3-q14",
+        "type": "type-answer",
+        "question": "Type \"Be happy, rejoice\" in Zulu",
+        "questionFr": "Écris « Réjouis-toi » en zoulou",
+        "correctAnswer": "Jabula",
+        "explain": "\"Jabula\" = Be happy, rejoice.",
+        "explainFr": "« Jabula » = Réjouis-toi."
+      },
+      {
+        "id": "zu-k7a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"We thank you\" in Zulu?",
+        "questionFr": "Comment dit-on « Nous te remercions » en zoulou ?",
+        "correctAnswer": "Siyabonga",
+        "options": [
+          "Halala!",
+          "Jabula",
+          "Usuku olumnandi",
+          "Siyabonga"
+        ],
+        "explain": "\"Siyabonga\" = we thank: the whole family thanks you.",
+        "explainFr": "« Siyabonga » = nous remercions : toute la famille te remercie."
+      },
+      {
+        "id": "zu-k7a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hooray! Well done!\" in Zulu?",
+        "questionFr": "Comment dit-on « Bravo ! Hourra ! » en zoulou ?",
+        "correctAnswer": "Halala!",
+        "options": [
+          "Halala!",
+          "Usuku olumnandi",
+          "Siyabonga",
+          "Injabulo"
+        ],
+        "explain": "\"Halala!\" = Hooray! Well done!",
+        "explainFr": "« Halala! » = Bravo ! Hourra !"
+      },
+      {
+        "id": "zu-k7a3-q17",
+        "type": "multiple-choice",
+        "question": "The whole family thanks you for helping. What do they say?",
+        "questionFr": "Toute la famille te remercie de ton aide. Que disent-ils ?",
+        "correctAnswer": "Siyabonga!",
+        "options": [
+          "Siyabonga!",
+          "Ngiyagula!",
+          "Linda!",
+          "Angazi!"
+        ]
+      },
+      {
+        "id": "zu-k7a3-q18",
+        "type": "type-answer",
+        "question": "Type \"Have a nice day\" in Zulu",
+        "questionFr": "Écris « Bonne journée de fête » en zoulou",
+        "correctAnswer": "Usuku olumnandi",
+        "explain": "\"Usuku olumnandi\" = Have a nice day.",
+        "explainFr": "« Usuku olumnandi » = Bonne journée de fête."
+      },
+      {
+        "id": "zu-k7a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I wish you\" in Zulu?",
+        "questionFr": "Comment dit-on « Je te souhaite » en zoulou ?",
+        "correctAnswer": "Ngikufisela",
+        "options": [
+          "Halala!",
+          "Siyabonga",
+          "Ngikufisela",
+          "Injabulo"
+        ],
+        "explain": "\"Ngikufisela\" = I wish you.",
+        "explainFr": "« Ngikufisela » = Je te souhaite."
+      },
+      {
+        "id": "zu-k7a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have a nice day\" in Zulu?",
+        "questionFr": "Comment dit-on « Bonne journée de fête » en zoulou ?",
+        "correctAnswer": "Usuku olumnandi",
+        "options": [
+          "Ngikufisela",
+          "Usuku olumnandi",
+          "Injabulo",
+          "Jabula"
+        ],
+        "explain": "\"Usuku olumnandi\" = Have a nice day.",
+        "explainFr": "« Usuku olumnandi » = Bonne journée de fête."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7a-4",
+    "stageId": "zulu-stage-7",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Idili: the feast",
+    "titleFr": "Idili : le festin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7a4-q1",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Faka izinkuni emlilweni, sizokosa inyama.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Faka izinkuni emlilweni, sizokosa inyama. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Wood on the fire: we will grill meat.",
+        "explainFr": "Du bois dans le feu : on va griller la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Faka izinkuni emlilweni, sizokosa inyama.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k7a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Idili\" mean?",
+        "questionFr": "Que veut dire « Idili » ?",
+        "correctAnswer": "Feast",
+        "options": [
+          "Guests",
+          "Many (people)",
+          "Feast",
+          "Family"
+        ],
+        "correctAnswerFr": "Festin",
+        "optionsFr": [
+          "Invités",
+          "Beaucoup (de gens)",
+          "Festin",
+          "Famille"
+        ],
+        "explain": "\"Idili\" = Feast.",
+        "explainFr": "« Idili » = Festin."
+      },
+      {
+        "id": "zu-k7a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Osa\" mean?",
+        "questionFr": "Que veut dire « Osa » ?",
+        "correctAnswer": "Roast, grill",
+        "options": [
+          "Feast",
+          "Guests",
+          "Roast, grill",
+          "Family"
+        ],
+        "correctAnswerFr": "Griller",
+        "optionsFr": [
+          "Festin",
+          "Invités",
+          "Griller",
+          "Famille"
+        ],
+        "explain": "\"Ukosa inyama\" = to grill meat over the fire: the heart of every celebration.",
+        "explainFr": "« Ukosa inyama » = griller la viande sur le feu : le cœur de chaque fête."
+      },
+      {
+        "id": "zu-k7a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Umndeni\" mean?",
+        "questionFr": "Que veut dire « Umndeni » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Family",
+          "Guests",
+          "Many (people)",
+          "Feast"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Famille",
+          "Invités",
+          "Beaucoup (de gens)",
+          "Festin"
+        ],
+        "explain": "\"Umndeni\" = Family.",
+        "explainFr": "« Umndeni » = Famille."
+      },
+      {
+        "id": "zu-k7a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Faka usawoti esitshulwini.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Faka usawoti esitshulwini. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Salt into the stew.",
+        "explainFr": "Le sel dans le ragoût.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Faka usawoti esitshulwini.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k7a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Izivakashi\" mean?",
+        "questionFr": "Que veut dire « Izivakashi » ?",
+        "correctAnswer": "Guests",
+        "options": [
+          "Feast",
+          "Many (people)",
+          "Guests",
+          "Family"
+        ],
+        "correctAnswerFr": "Invités",
+        "optionsFr": [
+          "Festin",
+          "Beaucoup (de gens)",
+          "Invités",
+          "Famille"
+        ],
+        "explain": "\"Izivakashi\" = Guests.",
+        "explainFr": "« Izivakashi » = Invités."
+      },
+      {
+        "id": "zu-k7a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Abaningi\" mean?",
+        "questionFr": "Que veut dire « Abaningi » ?",
+        "correctAnswer": "Many (people)",
+        "options": [
+          "Many (people)",
+          "Feast",
+          "Roast, grill",
+          "Guests"
+        ],
+        "correctAnswerFr": "Beaucoup (de gens)",
+        "optionsFr": [
+          "Beaucoup (de gens)",
+          "Festin",
+          "Griller",
+          "Invités"
+        ],
+        "explain": "\"Abaningi\" = Many (people).",
+        "explainFr": "« Abaningi » = Beaucoup (de gens)."
+      },
+      {
+        "id": "zu-k7a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yabelana\" mean?",
+        "questionFr": "Que veut dire « Yabelana » ?",
+        "correctAnswer": "Share",
+        "options": [
+          "Roast, grill",
+          "Share",
+          "Feast",
+          "Many (people)"
+        ],
+        "correctAnswerFr": "Partager",
+        "optionsFr": [
+          "Griller",
+          "Partager",
+          "Festin",
+          "Beaucoup (de gens)"
+        ],
+        "explain": "\"Yabelana\" = Share.",
+        "explainFr": "« Yabelana » = Partager."
+      },
+      {
+        "id": "zu-k7a4-q9",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Izivakashi ziningi! Letha amapuleti ayisishiyagalombili.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Izivakashi ziningi! Letha amapuleti ayisishiyagalombili. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Many guests: eight plates.",
+        "explainFr": "Beaucoup d'invités : huit assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Izivakashi ziningi! Letha amapuleti ayisishiyagalombili.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k7a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family\" in Zulu?",
+        "questionFr": "Comment dit-on « Famille » en zoulou ?",
+        "correctAnswer": "Umndeni",
+        "options": [
+          "Abaningi",
+          "Idili",
+          "Izivakashi",
+          "Umndeni"
+        ],
+        "explain": "\"Umndeni\" = Family.",
+        "explainFr": "« Umndeni » = Famille."
+      },
+      {
+        "id": "zu-k7a4-q11",
+        "type": "type-answer",
+        "question": "Type \"Feast\" in Zulu",
+        "questionFr": "Écris « Festin » en zoulou",
+        "correctAnswer": "Idili",
+        "explain": "\"Idili\" = Feast.",
+        "explainFr": "« Idili » = Festin."
+      },
+      {
+        "id": "zu-k7a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Roast, grill\" in Zulu?",
+        "questionFr": "Comment dit-on « Griller » en zoulou ?",
+        "correctAnswer": "Osa",
+        "options": [
+          "Abaningi",
+          "Osa",
+          "Umndeni",
+          "Yabelana"
+        ],
+        "explain": "\"Ukosa inyama\" = to grill meat over the fire: the heart of every celebration.",
+        "explainFr": "« Ukosa inyama » = griller la viande sur le feu : le cœur de chaque fête."
+      },
+      {
+        "id": "zu-k7a4-q13",
+        "type": "multiple-choice",
+        "question": "At a feast, everyone eats from the same food. What is the custom?",
+        "questionFr": "Au festin, tout le monde mange de la même nourriture. Quelle est la coutume ?",
+        "correctAnswer": "Share with everyone",
+        "options": [
+          "Share with everyone",
+          "Eat alone",
+          "Hide the meat",
+          "Only elders eat"
+        ],
+        "correctAnswerFr": "Partager avec tous",
+        "optionsFr": [
+          "Partager avec tous",
+          "Manger seul",
+          "Cacher la viande",
+          "Seuls les anciens mangent"
+        ],
+        "explain": "\"Siyabelana\" = we share: no one leaves a feast hungry.",
+        "explainFr": "« Siyabelana » = nous partageons : personne ne repart affamé."
+      },
+      {
+        "id": "zu-k7a4-q14",
+        "type": "type-answer",
+        "question": "Type \"Family\" in Zulu",
+        "questionFr": "Écris « Famille » en zoulou",
+        "correctAnswer": "Umndeni",
+        "explain": "\"Umndeni\" = Family.",
+        "explainFr": "« Umndeni » = Famille."
+      },
+      {
+        "id": "zu-k7a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guests\" in Zulu?",
+        "questionFr": "Comment dit-on « Invités » en zoulou ?",
+        "correctAnswer": "Izivakashi",
+        "options": [
+          "Abaningi",
+          "Yabelana",
+          "Idili",
+          "Izivakashi"
+        ],
+        "explain": "\"Izivakashi\" = Guests.",
+        "explainFr": "« Izivakashi » = Invités."
+      },
+      {
+        "id": "zu-k7a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share\" in Zulu?",
+        "questionFr": "Comment dit-on « Partager » en zoulou ?",
+        "correctAnswer": "Yabelana",
+        "options": [
+          "Osa",
+          "Idili",
+          "Abaningi",
+          "Yabelana"
+        ],
+        "explain": "\"Yabelana\" = Share.",
+        "explainFr": "« Yabelana » = Partager."
+      },
+      {
+        "id": "zu-k7a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Idili selilungile! Thatha, uhlale. Masidle!\"",
+        "questionFr": "Fais ce que demande Nomsa : « Idili selilungile! Thatha, uhlale. Masidle! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "The feast is ready: let us eat!",
+        "explainFr": "Le festin est prêt : mangeons !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Idili selilungile! Thatha, uhlale. Masidle!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k7a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Many (people)\" in Zulu?",
+        "questionFr": "Comment dit-on « Beaucoup (de gens) » en zoulou ?",
+        "correctAnswer": "Abaningi",
+        "options": [
+          "Abaningi",
+          "Umndeni",
+          "Izivakashi",
+          "Osa"
+        ],
+        "explain": "\"Abaningi\" = Many (people).",
+        "explainFr": "« Abaningi » = Beaucoup (de gens)."
+      },
+      {
+        "id": "zu-k7a4-q19",
+        "type": "type-answer",
+        "question": "Type \"Roast, grill\" in Zulu",
+        "questionFr": "Écris « Griller » en zoulou",
+        "correctAnswer": "Osa",
+        "explain": "\"Ukosa inyama\" = to grill meat over the fire: the heart of every celebration.",
+        "explainFr": "« Ukosa inyama » = griller la viande sur le feu : le cœur de chaque fête."
+      },
+      {
+        "id": "zu-k7a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Feast\" in Zulu?",
+        "questionFr": "Comment dit-on « Festin » en zoulou ?",
+        "correctAnswer": "Idili",
+        "options": [
+          "Umndeni",
+          "Yabelana",
+          "Izivakashi",
+          "Idili"
+        ],
+        "explain": "\"Idili\" = Feast.",
+        "explainFr": "« Idili » = Festin."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7a-5",
+    "stageId": "zulu-stage-7",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the festival chest",
+    "titleFr": "Révision : le coffre de la fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Umnqobi\" mean?",
+        "questionFr": "Que veut dire « Umnqobi » ?",
+        "correctAnswer": "Winner",
+        "options": [
+          "Festival, celebration",
+          "Win",
+          "Winner",
+          "Competition"
+        ],
+        "correctAnswerFr": "Gagnant",
+        "optionsFr": [
+          "Fête, festival",
+          "Gagner",
+          "Gagnant",
+          "Concours"
+        ],
+        "explain": "\"Umnqobi\" = Winner.",
+        "explainFr": "« Umnqobi » = Gagnant."
+      },
+      {
+        "id": "zu-k7a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Congratulations\" in Zulu?",
+        "questionFr": "Comment dit-on « Félicitations » en zoulou ?",
+        "correctAnswer": "Siyakuhalalisela",
+        "options": [
+          "Amagugu",
+          "Wina",
+          "Siyakuhalalisela",
+          "Umncintiswano"
+        ],
+        "explain": "\"Siyakuhalalisela\" = we congratulate you; the short cheer is \"Halala!\"",
+        "explainFr": "« Siyakuhalalisela » = nous te félicitons ; le cri court est « Halala ! »"
+      },
+      {
+        "id": "zu-k7a5-q3",
+        "type": "type-answer",
+        "question": "Type \"Song; dance\" in Zulu",
+        "questionFr": "Écris « Chant ; danse » en zoulou",
+        "correctAnswer": "Ingoma",
+        "explain": "\"Ingoma\" = song, and also the traditional Zulu dance with high kicks and stamps.",
+        "explainFr": "« Ingoma » = chant, et aussi la danse zouloue traditionnelle aux coups de pied hauts."
+      },
+      {
+        "id": "zu-k7a5-q4",
+        "type": "type-answer",
+        "question": "Type \"Have a nice day\" in Zulu",
+        "questionFr": "Écris « Bonne journée de fête » en zoulou",
+        "correctAnswer": "Usuku olumnandi",
+        "explain": "\"Usuku olumnandi\" = Have a nice day.",
+        "explainFr": "« Usuku olumnandi » = Bonne journée de fête."
+      },
+      {
+        "id": "zu-k7a5-q5",
+        "type": "type-answer",
+        "question": "Type \"Feast\" in Zulu",
+        "questionFr": "Écris « Festin » en zoulou",
+        "correctAnswer": "Idili",
+        "explain": "\"Idili\" = Feast.",
+        "explainFr": "« Idili » = Festin."
+      },
+      {
+        "id": "zu-k7a5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Faka usawoti esitshulwini.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Faka usawoti esitshulwini. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Salt into the stew.",
+        "explainFr": "Le sel dans le ragoût.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Faka usawoti esitshulwini.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k7a5-q7",
+        "type": "type-answer",
+        "question": "Type \"Festival, celebration\" in Zulu",
+        "questionFr": "Écris « Fête, festival » en zoulou",
+        "correctAnswer": "Umkhosi",
+        "explain": "\"Umkhosi\" = Festival, celebration.",
+        "explainFr": "« Umkhosi » = Fête, festival."
+      },
+      {
+        "id": "zu-k7a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sing\" in Zulu?",
+        "questionFr": "Comment dit-on « Chante » en zoulou ?",
+        "correctAnswer": "Cula",
+        "options": [
+          "Izibongo",
+          "Cula",
+          "Isigubhu",
+          "Shaya"
+        ],
+        "explain": "\"Cula\" = Sing.",
+        "explainFr": "« Cula » = Chante."
+      },
+      {
+        "id": "zu-k7a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dance\" in Zulu?",
+        "questionFr": "Comment dit-on « Danse » en zoulou ?",
+        "correctAnswer": "Gida",
+        "options": [
+          "Gida",
+          "Ingoma",
+          "Isigubhu",
+          "Izibongo"
+        ],
+        "explain": "\"Gida\" = Dance.",
+        "explainFr": "« Gida » = Danse."
+      },
+      {
+        "id": "zu-k7a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have a nice day\" in Zulu?",
+        "questionFr": "Comment dit-on « Bonne journée de fête » en zoulou ?",
+        "correctAnswer": "Usuku olumnandi",
+        "options": [
+          "Ngikufisela",
+          "Usuku olumnandi",
+          "Injabulo",
+          "Jabula"
+        ],
+        "explain": "\"Usuku olumnandi\" = Have a nice day.",
+        "explainFr": "« Usuku olumnandi » = Bonne journée de fête."
+      },
+      {
+        "id": "zu-k7a5-q11",
+        "type": "multiple-choice",
+        "question": "At a feast, everyone eats from the same food. What is the custom?",
+        "questionFr": "Au festin, tout le monde mange de la même nourriture. Quelle est la coutume ?",
+        "correctAnswer": "Share with everyone",
+        "options": [
+          "Share with everyone",
+          "Eat alone",
+          "Hide the meat",
+          "Only elders eat"
+        ],
+        "correctAnswerFr": "Partager avec tous",
+        "optionsFr": [
+          "Partager avec tous",
+          "Manger seul",
+          "Cacher la viande",
+          "Seuls les anciens mangent"
+        ],
+        "explain": "\"Siyabelana\" = we share: no one leaves a feast hungry.",
+        "explainFr": "« Siyabelana » = nous partageons : personne ne repart affamé."
+      },
+      {
+        "id": "zu-k7a5-q12",
+        "type": "type-answer",
+        "question": "Type \"Hooray! Well done!\" in Zulu",
+        "questionFr": "Écris « Bravo ! Hourra ! » en zoulou",
+        "correctAnswer": "Halala",
+        "explain": "\"Halala!\" = Hooray! Well done!",
+        "explainFr": "« Halala! » = Bravo ! Hourra !"
+      },
+      {
+        "id": "zu-k7a5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Masicule! Hlala phansi.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Masicule! Hlala phansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Masicule\" = let us sing: sit down for the song.",
+        "explainFr": "« Masicule » = chantons : assieds-toi pour le chant.",
+        "act": {
+          "scene": "obi",
+          "line": "Masicule! Hlala phansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k7a5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"Siyakuhalalisela! Woza lapha!\"",
+        "questionFr": "Fais ce que dit Themba : « Siyakuhalalisela! Woza lapha! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Themba won: come and congratulate him.",
+        "explainFr": "Themba a gagné : viens le féliciter.",
+        "act": {
+          "scene": "obi",
+          "line": "Siyakuhalalisela! Woza lapha!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "zu-k7a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Praise poetry\" in Zulu?",
+        "questionFr": "Comment dit-on « Poésie de louange » en zoulou ?",
+        "correctAnswer": "Izibongo",
+        "options": [
+          "Cula",
+          "Ingoma",
+          "Izibongo",
+          "Shaya"
+        ],
+        "explain": "\"Izibongo\" = praise poems; the imbongi (praise poet) shouts them for a chief or a family.",
+        "explainFr": "« Izibongo » = poèmes de louange ; l'imbongi les clame pour un chef ou une famille."
+      },
+      {
+        "id": "zu-k7a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I wish you\" in Zulu?",
+        "questionFr": "Comment dit-on « Je te souhaite » en zoulou ?",
+        "correctAnswer": "Ngikufisela",
+        "options": [
+          "Halala!",
+          "Siyabonga",
+          "Ngikufisela",
+          "Injabulo"
+        ],
+        "explain": "\"Ngikufisela\" = I wish you.",
+        "explainFr": "« Ngikufisela » = Je te souhaite."
+      },
+      {
+        "id": "zu-k7a5-q17",
+        "type": "type-answer",
+        "question": "Type \"Roast, grill\" in Zulu",
+        "questionFr": "Écris « Griller » en zoulou",
+        "correctAnswer": "Osa",
+        "explain": "\"Ukosa inyama\" = to grill meat over the fire: the heart of every celebration.",
+        "explainFr": "« Ukosa inyama » = griller la viande sur le feu : le cœur de chaque fête."
+      },
+      {
+        "id": "zu-k7a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Halala!\" mean?",
+        "questionFr": "Que veut dire « Halala! » ?",
+        "correctAnswer": "Hooray! Well done!",
+        "options": [
+          "Be happy, rejoice",
+          "We thank you",
+          "I wish you",
+          "Hooray! Well done!"
+        ],
+        "correctAnswerFr": "Bravo ! Hourra !",
+        "optionsFr": [
+          "Réjouis-toi",
+          "Nous te remercions",
+          "Je te souhaite",
+          "Bravo ! Hourra !"
+        ],
+        "explain": "\"Halala!\" = Hooray! Well done!",
+        "explainFr": "« Halala! » = Bravo ! Hourra !"
+      },
+      {
+        "id": "zu-k7a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Amagugu\" mean?",
+        "questionFr": "Que veut dire « Amagugu » ?",
+        "correctAnswer": "Heritage, treasures",
+        "options": [
+          "Congratulations",
+          "Win",
+          "Heritage, treasures",
+          "Competition"
+        ],
+        "correctAnswerFr": "Patrimoine, trésors",
+        "optionsFr": [
+          "Félicitations",
+          "Gagner",
+          "Patrimoine, trésors",
+          "Concours"
+        ],
+        "explain": "\"Usuku Lwamagugu\" = Heritage Day, 24 September: people wear traditional dress and celebrate.",
+        "explainFr": "« Usuku Lwamagugu » = la Journée du patrimoine, le 24 septembre : on porte les habits traditionnels et on fait la fête."
+      },
+      {
+        "id": "zu-k7a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Izivakashi\" mean?",
+        "questionFr": "Que veut dire « Izivakashi » ?",
+        "correctAnswer": "Guests",
+        "options": [
+          "Feast",
+          "Many (people)",
+          "Guests",
+          "Family"
+        ],
+        "correctAnswerFr": "Invités",
+        "optionsFr": [
+          "Festin",
+          "Beaucoup (de gens)",
+          "Invités",
+          "Famille"
+        ],
+        "explain": "\"Izivakashi\" = Guests.",
+        "explainFr": "« Izivakashi » = Invités."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7a-6",
+    "stageId": "zulu-stage-7",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Usuku lomkhosi: festival day",
+    "titleFr": "Usuku lomkhosi : le jour de la fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7a6-q1",
+        "type": "multiple-choice",
+        "question": "Heritage Day morning. Nomsa: \"Usuku olumnandi!\" You answer:",
+        "questionFr": "Matin de la Journée du patrimoine. Nomsa : « Usuku olumnandi ! » Tu réponds :",
+        "correctAnswer": "Nawe!",
+        "options": [
+          "Nawe!",
+          "Ngiyagula!",
+          "Linda!",
+          "Kuphelile!"
+        ]
+      },
+      {
+        "id": "zu-k7a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ngikufisela\" mean?",
+        "questionFr": "Que veut dire « Ngikufisela » ?",
+        "correctAnswer": "I wish you",
+        "options": [
+          "Joy",
+          "We thank you",
+          "I wish you",
+          "Be happy, rejoice"
+        ],
+        "correctAnswerFr": "Je te souhaite",
+        "optionsFr": [
+          "Joie",
+          "Nous te remercions",
+          "Je te souhaite",
+          "Réjouis-toi"
+        ],
+        "explain": "\"Ngikufisela\" = I wish you.",
+        "explainFr": "« Ngikufisela » = Je te souhaite."
+      },
+      {
+        "id": "zu-k7a6-q3",
+        "type": "type-answer",
+        "question": "Type \"Song; dance\" in Zulu",
+        "questionFr": "Écris « Chant ; danse » en zoulou",
+        "correctAnswer": "Ingoma",
+        "explain": "\"Ingoma\" = song, and also the traditional Zulu dance with high kicks and stamps.",
+        "explainFr": "« Ingoma » = chant, et aussi la danse zouloue traditionnelle aux coups de pied hauts."
+      },
+      {
+        "id": "zu-k7a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Nginike indwangu yesishweshwe.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Nginike indwangu yesishweshwe. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "Shweshwe cloth for the festival.",
+        "explainFr": "Du tissu shweshwe pour la fête.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nginike indwangu yesishweshwe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k7a6-q5",
+        "type": "multiple-choice",
+        "question": "Themba beats his isigubhu. What is he playing?",
+        "questionFr": "Themba frappe son isigubhu. De quoi joue-t-il ?",
+        "correctAnswer": "A drum",
+        "options": [
+          "A drum",
+          "A flute",
+          "A guitar",
+          "A bell"
+        ],
+        "correctAnswerFr": "Un tambour",
+        "optionsFr": [
+          "Un tambour",
+          "Une flûte",
+          "Une guitare",
+          "Une cloche"
+        ]
+      },
+      {
+        "id": "zu-k7a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family\" in Zulu?",
+        "questionFr": "Comment dit-on « Famille » en zoulou ?",
+        "correctAnswer": "Umndeni",
+        "options": [
+          "Abaningi",
+          "Idili",
+          "Izivakashi",
+          "Umndeni"
+        ],
+        "explain": "\"Umndeni\" = Family.",
+        "explainFr": "« Umndeni » = Famille."
+      },
+      {
+        "id": "zu-k7a6-q7",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The festival: straight on.",
+        "explainFr": "La fête : tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Umkhosi uphambili. Qonda!"
+        }
+      },
+      {
+        "id": "zu-k7a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guests\" in Zulu?",
+        "questionFr": "Comment dit-on « Invités » en zoulou ?",
+        "correctAnswer": "Izivakashi",
+        "options": [
+          "Abaningi",
+          "Yabelana",
+          "Idili",
+          "Izivakashi"
+        ],
+        "explain": "\"Izivakashi\" = Guests.",
+        "explainFr": "« Izivakashi » = Invités."
+      },
+      {
+        "id": "zu-k7a6-q9",
+        "type": "multiple-choice",
+        "question": "What is \"injabulo\"?",
+        "questionFr": "Que veut dire « injabulo » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Joy",
+          "Rain",
+          "Hunger",
+          "A drum"
+        ],
+        "correctAnswerFr": "La joie",
+        "optionsFr": [
+          "La joie",
+          "La pluie",
+          "La faim",
+          "Un tambour"
+        ]
+      },
+      {
+        "id": "zu-k7a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"Gida! Gida nathi!\"",
+        "questionFr": "Fais ce que dit Themba : « Gida! Gida nathi! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance with Themba.",
+        "explainFr": "Danse avec Themba.",
+        "act": {
+          "scene": "obi",
+          "line": "Gida! Gida nathi!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "zu-k7a6-q11",
+        "type": "multiple-choice",
+        "question": "Groups of dancers compete to dance best. What is it?",
+        "questionFr": "Des groupes de danseurs rivalisent. Qu'est-ce que c'est ?",
+        "correctAnswer": "Umncintiswano",
+        "options": [
+          "Umncintiswano",
+          "Umngqusho",
+          "Umshanelo",
+          "Umcamelo"
+        ]
+      },
+      {
+        "id": "zu-k7a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"We thank you\" in Zulu?",
+        "questionFr": "Comment dit-on « Nous te remercions » en zoulou ?",
+        "correctAnswer": "Siyabonga",
+        "options": [
+          "Halala!",
+          "Jabula",
+          "Usuku olumnandi",
+          "Siyabonga"
+        ],
+        "explain": "\"Siyabonga\" = we thank: the whole family thanks you.",
+        "explainFr": "« Siyabonga » = nous remercions : toute la famille te remercie."
+      },
+      {
+        "id": "zu-k7a6-q13",
+        "type": "multiple-choice",
+        "question": "Themba's group wins the dance. You shout:",
+        "questionFr": "Le groupe de Themba gagne la danse. Tu cries :",
+        "correctAnswer": "Halala!",
+        "options": [
+          "Halala!",
+          "Uxolo!",
+          "Shesha!",
+          "Ngisuthi!"
+        ]
+      },
+      {
+        "id": "zu-k7a6-q14",
+        "type": "type-answer",
+        "question": "Type \"Roast, grill\" in Zulu",
+        "questionFr": "Écris « Griller » en zoulou",
+        "correctAnswer": "Osa",
+        "explain": "\"Ukosa inyama\" = to grill meat over the fire: the heart of every celebration.",
+        "explainFr": "« Ukosa inyama » = griller la viande sur le feu : le cœur de chaque fête."
+      },
+      {
+        "id": "zu-k7a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Halala!\" mean?",
+        "questionFr": "Que veut dire « Halala! » ?",
+        "correctAnswer": "Hooray! Well done!",
+        "options": [
+          "Be happy, rejoice",
+          "We thank you",
+          "I wish you",
+          "Hooray! Well done!"
+        ],
+        "correctAnswerFr": "Bravo ! Hourra !",
+        "optionsFr": [
+          "Réjouis-toi",
+          "Nous te remercions",
+          "Je te souhaite",
+          "Bravo ! Hourra !"
+        ],
+        "explain": "\"Halala!\" = Hooray! Well done!",
+        "explainFr": "« Halala! » = Bravo ! Hourra !"
+      },
+      {
+        "id": "zu-k7a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Faka izinkuni emlilweni.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Faka izinkuni emlilweni. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood for the feast fire.",
+        "explainFr": "Du bois pour le feu du festin.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Faka izinkuni emlilweni.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k7a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hooray! Well done!\" in Zulu?",
+        "questionFr": "Comment dit-on « Bravo ! Hourra ! » en zoulou ?",
+        "correctAnswer": "Halala!",
+        "options": [
+          "Halala!",
+          "Usuku olumnandi",
+          "Siyabonga",
+          "Injabulo"
+        ],
+        "explain": "\"Halala!\" = Hooray! Well done!",
+        "explainFr": "« Halala! » = Bravo ! Hourra !"
+      },
+      {
+        "id": "zu-k7a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heritage, treasures\" in Zulu?",
+        "questionFr": "Comment dit-on « Patrimoine, trésors » en zoulou ?",
+        "correctAnswer": "Amagugu",
+        "options": [
+          "Umkhosi",
+          "Siyakuhalalisela",
+          "Amagugu",
+          "Wina"
+        ],
+        "explain": "\"Usuku Lwamagugu\" = Heritage Day, 24 September: people wear traditional dress and celebrate.",
+        "explainFr": "« Usuku Lwamagugu » = la Journée du patrimoine, le 24 septembre : on porte les habits traditionnels et on fait la fête."
+      },
+      {
+        "id": "zu-k7a6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Idili selilungile! Thatha, uhlale. Masidle!\"",
+        "questionFr": "Fais ce que demande Nomsa : « Idili selilungile! Thatha, uhlale. Masidle! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Feast time!",
+        "explainFr": "C'est le festin !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Idili selilungile! Thatha, uhlale. Masidle!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k7a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Abaningi\" mean?",
+        "questionFr": "Que veut dire « Abaningi » ?",
+        "correctAnswer": "Many (people)",
+        "options": [
+          "Many (people)",
+          "Feast",
+          "Roast, grill",
+          "Guests"
+        ],
+        "correctAnswerFr": "Beaucoup (de gens)",
+        "optionsFr": [
+          "Beaucoup (de gens)",
+          "Festin",
+          "Griller",
+          "Invités"
+        ],
+        "explain": "\"Abaningi\" = Many (people).",
+        "explainFr": "« Abaningi » = Beaucoup (de gens)."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7a-7",
+    "stageId": "zulu-stage-7",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo sokugcina: the final test",
+    "titleFr": "Isivivinyo sokugcina : l'épreuve finale",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7a7-q1",
+        "type": "multiple-choice",
+        "question": "The festival test. Someone wins. What do you say?",
+        "questionFr": "L'épreuve de la fête. Quelqu'un gagne. Que dis-tu ?",
+        "correctAnswer": "Siyakuhalalisela!",
+        "options": [
+          "Siyakuhalalisela!",
+          "Ululame masinyane!",
+          "Uhambe kahle!",
+          "Ngicela ukwehla lapha!"
+        ]
+      },
+      {
+        "id": "zu-k7a7-m1",
+        "type": "type-answer",
+        "question": "Type \"Hooray! Well done!\" in Zulu",
+        "questionFr": "Écris « Bravo ! Hourra ! » en zoulou",
+        "correctAnswer": "Halala",
+        "explain": "\"Halala!\" = Hooray! Well done!",
+        "explainFr": "« Halala! » = Bravo ! Hourra !"
+      },
+      {
+        "id": "zu-k7a7-m2",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"Gida! Gida nathi!\"",
+        "questionFr": "Fais ce que dit Themba : « Gida! Gida nathi! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance with Themba.",
+        "explainFr": "Danse avec Themba.",
+        "act": {
+          "scene": "obi",
+          "line": "Gida! Gida nathi!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "zu-k7a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Song; dance\" in Zulu?",
+        "questionFr": "Comment dit-on « Chant ; danse » en zoulou ?",
+        "correctAnswer": "Ingoma",
+        "options": [
+          "Isigubhu",
+          "Cula",
+          "Ingoma",
+          "Gida"
+        ],
+        "explain": "\"Ingoma\" = song, and also the traditional Zulu dance with high kicks and stamps.",
+        "explainFr": "« Ingoma » = chant, et aussi la danse zouloue traditionnelle aux coups de pied hauts."
+      },
+      {
+        "id": "zu-k7a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Izivakashi\" mean?",
+        "questionFr": "Que veut dire « Izivakashi » ?",
+        "correctAnswer": "Guests",
+        "options": [
+          "Feast",
+          "Many (people)",
+          "Guests",
+          "Family"
+        ],
+        "correctAnswerFr": "Invités",
+        "optionsFr": [
+          "Festin",
+          "Beaucoup (de gens)",
+          "Invités",
+          "Famille"
+        ],
+        "explain": "\"Izivakashi\" = Guests.",
+        "explainFr": "« Izivakashi » = Invités."
+      },
+      {
+        "id": "zu-k7a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Yabelana\" mean?",
+        "questionFr": "Que veut dire « Yabelana » ?",
+        "correctAnswer": "Share",
+        "options": [
+          "Roast, grill",
+          "Share",
+          "Feast",
+          "Many (people)"
+        ],
+        "correctAnswerFr": "Partager",
+        "optionsFr": [
+          "Griller",
+          "Partager",
+          "Festin",
+          "Beaucoup (de gens)"
+        ],
+        "explain": "\"Yabelana\" = Share.",
+        "explainFr": "« Yabelana » = Partager."
+      },
+      {
+        "id": "zu-k7a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drum\" in Zulu?",
+        "questionFr": "Comment dit-on « Tambour » en zoulou ?",
+        "correctAnswer": "Isigubhu",
+        "options": [
+          "Izibongo",
+          "Isigubhu",
+          "Cula",
+          "Gida"
+        ],
+        "explain": "\"Isigubhu\" = Drum.",
+        "explainFr": "« Isigubhu » = Tambour."
+      },
+      {
+        "id": "zu-k7a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sing\" in Zulu?",
+        "questionFr": "Comment dit-on « Chante » en zoulou ?",
+        "correctAnswer": "Cula",
+        "options": [
+          "Izibongo",
+          "Cula",
+          "Isigubhu",
+          "Shaya"
+        ],
+        "explain": "\"Cula\" = Sing.",
+        "explainFr": "« Cula » = Chante."
+      },
+      {
+        "id": "zu-k7a7-m8",
+        "type": "multiple-choice",
+        "question": "What is \"injabulo\"?",
+        "questionFr": "Que veut dire « injabulo » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Joy",
+          "Rain",
+          "Hunger",
+          "A drum"
+        ],
+        "correctAnswerFr": "La joie",
+        "optionsFr": [
+          "La joie",
+          "La pluie",
+          "La faim",
+          "Un tambour"
+        ]
+      },
+      {
+        "id": "zu-k7a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Injabulo\" mean?",
+        "questionFr": "Que veut dire « Injabulo » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Joy",
+          "I wish you",
+          "Hooray! Well done!",
+          "Have a nice day"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Joie",
+          "Je te souhaite",
+          "Bravo ! Hourra !",
+          "Bonne journée de fête"
+        ],
+        "explain": "\"Injabulo\" = Joy.",
+        "explainFr": "« Injabulo » = Joie."
+      },
+      {
+        "id": "zu-k7a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Umkhosi\" mean?",
+        "questionFr": "Que veut dire « Umkhosi » ?",
+        "correctAnswer": "Festival, celebration",
+        "options": [
+          "Winner",
+          "Festival, celebration",
+          "Competition",
+          "Heritage, treasures"
+        ],
+        "correctAnswerFr": "Fête, festival",
+        "optionsFr": [
+          "Gagnant",
+          "Fête, festival",
+          "Concours",
+          "Patrimoine, trésors"
+        ],
+        "explain": "\"Umkhosi\" = Festival, celebration.",
+        "explainFr": "« Umkhosi » = Fête, festival."
+      },
+      {
+        "id": "zu-k7a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Siyakuhalalisela\" mean?",
+        "questionFr": "Que veut dire « Siyakuhalalisela » ?",
+        "correctAnswer": "Congratulations",
+        "options": [
+          "Festival, celebration",
+          "Heritage, treasures",
+          "Congratulations",
+          "Competition"
+        ],
+        "correctAnswerFr": "Félicitations",
+        "optionsFr": [
+          "Fête, festival",
+          "Patrimoine, trésors",
+          "Félicitations",
+          "Concours"
+        ],
+        "explain": "\"Siyakuhalalisela\" = we congratulate you; the short cheer is \"Halala!\"",
+        "explainFr": "« Siyakuhalalisela » = nous te félicitons ; le cri court est « Halala ! »"
+      },
+      {
+        "id": "zu-k7a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Idili\" mean?",
+        "questionFr": "Que veut dire « Idili » ?",
+        "correctAnswer": "Feast",
+        "options": [
+          "Guests",
+          "Many (people)",
+          "Feast",
+          "Family"
+        ],
+        "correctAnswerFr": "Festin",
+        "optionsFr": [
+          "Invités",
+          "Beaucoup (de gens)",
+          "Festin",
+          "Famille"
+        ],
+        "explain": "\"Idili\" = Feast.",
+        "explainFr": "« Idili » = Festin."
+      },
+      {
+        "id": "zu-k7a7-m13",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Faka izinkuni emlilweni.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Faka izinkuni emlilweni. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood for the feast fire.",
+        "explainFr": "Du bois pour le feu du festin.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Faka izinkuni emlilweni.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k7a7-m14",
+        "type": "multiple-choice",
+        "question": "Groups of dancers compete to dance best. What is it?",
+        "questionFr": "Des groupes de danseurs rivalisent. Qu'est-ce que c'est ?",
+        "correctAnswer": "Umncintiswano",
+        "options": [
+          "Umncintiswano",
+          "Umngqusho",
+          "Umshanelo",
+          "Umcamelo"
+        ]
+      },
+      {
+        "id": "zu-k7a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share\" in Zulu?",
+        "questionFr": "Comment dit-on « Partager » en zoulou ?",
+        "correctAnswer": "Yabelana",
+        "options": [
+          "Osa",
+          "Idili",
+          "Abaningi",
+          "Yabelana"
+        ],
+        "explain": "\"Yabelana\" = Share.",
+        "explainFr": "« Yabelana » = Partager."
+      },
+      {
+        "id": "zu-k7a7-m16",
+        "type": "multiple-choice",
+        "question": "Themba's group wins. What do you shout?",
+        "questionFr": "Le groupe de Themba gagne. Que cries-tu ?",
+        "correctAnswer": "Halala!",
+        "options": [
+          "Halala!",
+          "Uxolo!",
+          "Sala kahle!",
+          "Ngicela ukwehla lapha!"
+        ]
+      },
+      {
+        "id": "zu-k7a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beat, hit\" in Zulu?",
+        "questionFr": "Comment dit-on « Frappe » en zoulou ?",
+        "correctAnswer": "Shaya",
+        "options": [
+          "Ingoma",
+          "Cula",
+          "Shaya",
+          "Isigubhu"
+        ],
+        "explain": "\"Shaya\" = Beat, hit.",
+        "explainFr": "« Shaya » = Frappe."
+      },
+      {
+        "id": "zu-k7a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Usuku olumnandi\" mean?",
+        "questionFr": "Que veut dire « Usuku olumnandi » ?",
+        "correctAnswer": "Have a nice day",
+        "options": [
+          "Have a nice day",
+          "I wish you",
+          "Hooray! Well done!",
+          "Be happy, rejoice"
+        ],
+        "correctAnswerFr": "Bonne journée de fête",
+        "optionsFr": [
+          "Bonne journée de fête",
+          "Je te souhaite",
+          "Bravo ! Hourra !",
+          "Réjouis-toi"
+        ],
+        "explain": "\"Usuku olumnandi\" = Have a nice day.",
+        "explainFr": "« Usuku olumnandi » = Bonne journée de fête."
+      },
+      {
+        "id": "zu-k7a7-q20",
+        "type": "multiple-choice",
+        "question": "Mkhulu: \"Manje uyingcweti yesiZulu!\" What are you now?",
+        "questionFr": "Mkhulu : « Manje uyingcweti yesiZulu ! » Que es-tu maintenant ?",
+        "correctAnswer": "A master of Zulu",
+        "options": [
+          "A master of Zulu",
+          "A Zulu beginner",
+          "A visitor",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un maître du zoulou",
+        "optionsFr": [
+          "Un maître du zoulou",
+          "Un débutant",
+          "Un visiteur",
+          "Un tambourineur"
+        ],
+        "explain": "\"Ingcweti yesiZulu\" = master of the Zulu language: the highest title!",
+        "explainFr": "« Ingcweti yesiZulu » = maître de la langue zouloue : le plus haut titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Manje uyingcweti yesiZulu!",
+          "wave": true,
+          "reply": "Ngiyabonga, Mkhulu!"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zu-k7b-1",
+    "stageId": "zulu-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Amagama anencazelo: names with meaning",
+    "titleFr": "Amagama anencazelo : des prénoms qui ont un sens",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7b1-q1",
+        "type": "multiple-choice",
+        "question": "Sipho says his name comes from \"isipho\". What does it mean?",
+        "questionFr": "Sipho dit que son prénom vient de « isipho ». Que veut-il dire ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Gift",
+          "Hope",
+          "Love",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Cadeau",
+          "Espoir",
+          "Amour",
+          "Bénédiction"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Igama lami lisho isipho.",
+          "wave": true
+        }
+      },
+      {
+        "id": "zu-k7b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Igama\" mean?",
+        "questionFr": "Que veut dire « Igama » ?",
+        "correctAnswer": "Name",
+        "options": [
+          "Gift",
+          "Awaited (a name)",
+          "Name",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Nom",
+        "optionsFr": [
+          "Cadeau",
+          "Attendue (un prénom)",
+          "Nom",
+          "Bénédiction"
+        ],
+        "explain": "\"Igama\" = Name.",
+        "explainFr": "« Igama » = Nom."
+      },
+      {
+        "id": "zu-k7b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Isipho\" mean?",
+        "questionFr": "Que veut dire « Isipho » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Gift",
+          "Love",
+          "Awaited (a name)",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Cadeau",
+          "Amour",
+          "Attendue (un prénom)",
+          "Bénédiction"
+        ],
+        "explain": "\"Sipho\" (a name) comes from \"isipho\" = gift: the child is a gift.",
+        "explainFr": "« Sipho » vient de « isipho » = cadeau : l'enfant est un cadeau."
+      },
+      {
+        "id": "zu-k7b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ithemba\" mean?",
+        "questionFr": "Que veut dire « Ithemba » ?",
+        "correctAnswer": "Hope",
+        "options": [
+          "Awaited (a name)",
+          "Hope",
+          "Name",
+          "Love"
+        ],
+        "correctAnswerFr": "Espoir",
+        "optionsFr": [
+          "Attendue (un prénom)",
+          "Espoir",
+          "Nom",
+          "Amour"
+        ],
+        "explain": "\"Ithemba\" = Hope.",
+        "explainFr": "« Ithemba » = Espoir."
+      },
+      {
+        "id": "zu-k7b1-q5",
+        "type": "multiple-choice",
+        "question": "Themba was born when the family needed hope. His name comes from ...",
+        "questionFr": "Themba est né quand la famille avait besoin d'espoir. Son prénom vient de ...",
+        "correctAnswer": "Ithemba",
+        "options": [
+          "Ithemba",
+          "Isipho",
+          "Uthando",
+          "Isibusiso"
+        ]
+      },
+      {
+        "id": "zu-k7b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Isibusiso\" mean?",
+        "questionFr": "Que veut dire « Isibusiso » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Blessing",
+          "Awaited (a name)",
+          "Name",
+          "Love"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Bénédiction",
+          "Attendue (un prénom)",
+          "Nom",
+          "Amour"
+        ],
+        "explain": "\"Isibusiso\" = Blessing.",
+        "explainFr": "« Isibusiso » = Bénédiction."
+      },
+      {
+        "id": "zu-k7b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Uthando\" mean?",
+        "questionFr": "Que veut dire « Uthando » ?",
+        "correctAnswer": "Love",
+        "options": [
+          "Gift",
+          "Name",
+          "Love",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Amour",
+        "optionsFr": [
+          "Cadeau",
+          "Nom",
+          "Amour",
+          "Bénédiction"
+        ],
+        "explain": "\"Uthando\" = Love.",
+        "explainFr": "« Uthando » = Amour."
+      },
+      {
+        "id": "zu-k7b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Lindiwe\" mean?",
+        "questionFr": "Que veut dire « Lindiwe » ?",
+        "correctAnswer": "Awaited (a name)",
+        "options": [
+          "Love",
+          "Awaited (a name)",
+          "Blessing",
+          "Hope"
+        ],
+        "correctAnswerFr": "Attendue (un prénom)",
+        "optionsFr": [
+          "Amour",
+          "Attendue (un prénom)",
+          "Bénédiction",
+          "Espoir"
+        ],
+        "explain": "\"Lindiwe\" = the one we waited for.",
+        "explainFr": "« Lindiwe » = celle qu'on attendait."
+      },
+      {
+        "id": "zu-k7b1-q9",
+        "type": "multiple-choice",
+        "question": "A baby girl is named Thandeka. Which word is inside her name?",
+        "questionFr": "Une petite fille s'appelle Thandeka. Quel mot est dans son prénom ?",
+        "correctAnswer": "Uthando",
+        "options": [
+          "Uthando",
+          "Ithemba",
+          "Isipho",
+          "Ikhaya"
+        ],
+        "explain": "Thandeka = lovable: from thanda (love).",
+        "explainFr": "Thandeka = aimable : de thanda (aimer)."
+      },
+      {
+        "id": "zu-k7b1-q10",
+        "type": "type-answer",
+        "question": "Type \"Name\" in Zulu",
+        "questionFr": "Écris « Nom » en zoulou",
+        "correctAnswer": "Igama",
+        "explain": "\"Igama\" = Name.",
+        "explainFr": "« Igama » = Nom."
+      },
+      {
+        "id": "zu-k7b1-q11",
+        "type": "type-answer",
+        "question": "Type \"Hope\" in Zulu",
+        "questionFr": "Écris « Espoir » en zoulou",
+        "correctAnswer": "Ithemba",
+        "explain": "\"Ithemba\" = Hope.",
+        "explainFr": "« Ithemba » = Espoir."
+      },
+      {
+        "id": "zu-k7b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Zulu?",
+        "questionFr": "Comment dit-on « Bénédiction » en zoulou ?",
+        "correctAnswer": "Isibusiso",
+        "options": [
+          "Igama",
+          "Isipho",
+          "Isibusiso",
+          "Uthando"
+        ],
+        "explain": "\"Isibusiso\" = Blessing.",
+        "explainFr": "« Isibusiso » = Bénédiction."
+      },
+      {
+        "id": "zu-k7b1-q13",
+        "type": "multiple-choice",
+        "question": "Sibusiso: which word is in this name?",
+        "questionFr": "Sibusiso : quel mot est dans ce prénom ?",
+        "correctAnswer": "Isibusiso",
+        "options": [
+          "Isibusiso",
+          "Isipho",
+          "Isitulo",
+          "Isisu"
+        ]
+      },
+      {
+        "id": "zu-k7b1-q14",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Zulu",
+        "questionFr": "Écris « Cadeau » en zoulou",
+        "correctAnswer": "Isipho",
+        "explain": "\"Sipho\" (a name) comes from \"isipho\" = gift: the child is a gift.",
+        "explainFr": "« Sipho » vient de « isipho » = cadeau : l'enfant est un cadeau."
+      },
+      {
+        "id": "zu-k7b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Awaited (a name)\" in Zulu?",
+        "questionFr": "Comment dit-on « Attendue (un prénom) » en zoulou ?",
+        "correctAnswer": "Lindiwe",
+        "options": [
+          "Igama",
+          "Lindiwe",
+          "Ithemba",
+          "Isibusiso"
+        ],
+        "explain": "\"Lindiwe\" = the one we waited for.",
+        "explainFr": "« Lindiwe » = celle qu'on attendait."
+      },
+      {
+        "id": "zu-k7b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hope\" in Zulu?",
+        "questionFr": "Comment dit-on « Espoir » en zoulou ?",
+        "correctAnswer": "Ithemba",
+        "options": [
+          "Isipho",
+          "Igama",
+          "Ithemba",
+          "Lindiwe"
+        ],
+        "explain": "\"Ithemba\" = Hope.",
+        "explainFr": "« Ithemba » = Espoir."
+      },
+      {
+        "id": "zu-k7b1-q17",
+        "type": "multiple-choice",
+        "question": "Lindiwe was born after her parents waited many years. Her name means ...",
+        "questionFr": "Lindiwe est née après des années d'attente. Son prénom veut dire ...",
+        "correctAnswer": "The awaited one",
+        "options": [
+          "The awaited one",
+          "The strong one",
+          "The last one",
+          "The quiet one"
+        ],
+        "correctAnswerFr": "Celle qu'on attendait",
+        "optionsFr": [
+          "Celle qu'on attendait",
+          "La forte",
+          "La dernière",
+          "La calme"
+        ]
+      },
+      {
+        "id": "zu-k7b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name\" in Zulu?",
+        "questionFr": "Comment dit-on « Nom » en zoulou ?",
+        "correctAnswer": "Igama",
+        "options": [
+          "Isibusiso",
+          "Igama",
+          "Ithemba",
+          "Isipho"
+        ],
+        "explain": "\"Igama\" = Name.",
+        "explainFr": "« Igama » = Nom."
+      },
+      {
+        "id": "zu-k7b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Zulu?",
+        "questionFr": "Comment dit-on « Cadeau » en zoulou ?",
+        "correctAnswer": "Isipho",
+        "options": [
+          "Isibusiso",
+          "Igama",
+          "Isipho",
+          "Ithemba"
+        ],
+        "explain": "\"Sipho\" (a name) comes from \"isipho\" = gift: the child is a gift.",
+        "explainFr": "« Sipho » vient de « isipho » = cadeau : l'enfant est un cadeau."
+      },
+      {
+        "id": "zu-k7b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love\" in Zulu?",
+        "questionFr": "Comment dit-on « Amour » en zoulou ?",
+        "correctAnswer": "Uthando",
+        "options": [
+          "Isibusiso",
+          "Lindiwe",
+          "Uthando",
+          "Isipho"
+        ],
+        "explain": "\"Uthando\" = Love.",
+        "explainFr": "« Uthando » = Amour."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7b-2",
+    "stageId": "zulu-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Isibongo: clan names",
+    "titleFr": "Isibongo : les noms de clan",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7b2-q1",
+        "type": "multiple-choice",
+        "question": "Mkhulu Ndlovu. Which part is his isibongo (clan name)?",
+        "questionFr": "Mkhulu Ndlovu. Quelle partie est son isibongo (nom de clan) ?",
+        "correctAnswer": "Ndlovu",
+        "options": [
+          "Ndlovu",
+          "Mkhulu",
+          "Both",
+          "Neither"
+        ],
+        "correctAnswerFr": "Ndlovu",
+        "optionsFr": [
+          "Ndlovu",
+          "Mkhulu",
+          "Les deux",
+          "Aucun"
+        ],
+        "explain": "Mkhulu = grandfather; Ndlovu = his clan, the elephant clan.",
+        "explainFr": "Mkhulu = grand-père ; Ndlovu = son clan, le clan de l'éléphant."
+      },
+      {
+        "id": "zu-k7b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Isibongo\" mean?",
+        "questionFr": "Que veut dire « Isibongo » ?",
+        "correctAnswer": "Clan name, surname",
+        "options": [
+          "Family",
+          "Clan name, surname",
+          "Ancestors",
+          "Elephant"
+        ],
+        "correctAnswerFr": "Nom de clan",
+        "optionsFr": [
+          "Famille",
+          "Nom de clan",
+          "Ancêtres",
+          "Éléphant"
+        ],
+        "explain": "\"Isibongo\" = the clan name (Ndlovu, Dlamini, Zulu...): it links you to all your ancestors.",
+        "explainFr": "« Isibongo » = le nom de clan (Ndlovu, Dlamini, Zulu...) : il te relie à tous tes ancêtres."
+      },
+      {
+        "id": "zu-k7b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Izithakazelo\" mean?",
+        "questionFr": "Que veut dire « Izithakazelo » ?",
+        "correctAnswer": "Clan praise names",
+        "options": [
+          "Who are you?",
+          "Clan praise names",
+          "Elephant",
+          "Clan name, surname"
+        ],
+        "correctAnswerFr": "Noms de louange du clan",
+        "optionsFr": [
+          "Qui es-tu ?",
+          "Noms de louange du clan",
+          "Éléphant",
+          "Nom de clan"
+        ],
+        "explain": "\"Izithakazelo\" = praise names of a clan, used to greet or thank someone with great respect.",
+        "explainFr": "« Izithakazelo » = noms de louange d'un clan, pour saluer ou remercier avec grand respect."
+      },
+      {
+        "id": "zu-k7b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Indlovu\" mean?",
+        "questionFr": "Que veut dire « Indlovu » ?",
+        "correctAnswer": "Elephant",
+        "options": [
+          "Ancestors",
+          "Clan name, surname",
+          "Family",
+          "Elephant"
+        ],
+        "correctAnswerFr": "Éléphant",
+        "optionsFr": [
+          "Ancêtres",
+          "Nom de clan",
+          "Famille",
+          "Éléphant"
+        ],
+        "explain": "\"Indlovu\" = Elephant.",
+        "explainFr": "« Indlovu » = Éléphant."
+      },
+      {
+        "id": "zu-k7b2-q5",
+        "type": "multiple-choice",
+        "question": "\"Ndlovu\" means ...",
+        "questionFr": "« Ndlovu » veut dire ...",
+        "correctAnswer": "Elephant",
+        "options": [
+          "Elephant",
+          "Lion",
+          "Bird",
+          "Goat"
+        ],
+        "correctAnswerFr": "Éléphant",
+        "optionsFr": [
+          "Éléphant",
+          "Lion",
+          "Oiseau",
+          "Chèvre"
+        ]
+      },
+      {
+        "id": "zu-k7b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Okhokho\" mean?",
+        "questionFr": "Que veut dire « Okhokho » ?",
+        "correctAnswer": "Ancestors",
+        "options": [
+          "Ancestors",
+          "Elephant",
+          "Clan name, surname",
+          "Who are you?"
+        ],
+        "correctAnswerFr": "Ancêtres",
+        "optionsFr": [
+          "Ancêtres",
+          "Éléphant",
+          "Nom de clan",
+          "Qui es-tu ?"
+        ],
+        "explain": "\"Okhokho\" = Ancestors.",
+        "explainFr": "« Okhokho » = Ancêtres."
+      },
+      {
+        "id": "zu-k7b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Umndeni\" mean?",
+        "questionFr": "Que veut dire « Umndeni » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Clan praise names",
+          "Clan name, surname",
+          "Family",
+          "Ancestors"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Noms de louange du clan",
+          "Nom de clan",
+          "Famille",
+          "Ancêtres"
+        ],
+        "explain": "\"Umndeni\" = Family.",
+        "explainFr": "« Umndeni » = Famille."
+      },
+      {
+        "id": "zu-k7b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ungubani?\" mean?",
+        "questionFr": "Que veut dire « Ungubani? » ?",
+        "correctAnswer": "Who are you?",
+        "options": [
+          "Elephant",
+          "Family",
+          "Ancestors",
+          "Who are you?"
+        ],
+        "correctAnswerFr": "Qui es-tu ?",
+        "optionsFr": [
+          "Éléphant",
+          "Famille",
+          "Ancêtres",
+          "Qui es-tu ?"
+        ],
+        "explain": "\"Ungubani?\" = Who are you?",
+        "explainFr": "« Ungubani? » = Qui es-tu ?"
+      },
+      {
+        "id": "zu-k7b2-q9",
+        "type": "multiple-choice",
+        "question": "You thank Mkhulu with his clan name: \"Ngiyabonga, Ndlovu!\" How does he feel?",
+        "questionFr": "Tu remercies Mkhulu par son nom de clan : « Ngiyabonga, Ndlovu ! » Comment se sent-il ?",
+        "correctAnswer": "Very respected",
+        "options": [
+          "Very respected",
+          "Angry",
+          "Confused",
+          "Sad"
+        ],
+        "correctAnswerFr": "Très respecté",
+        "optionsFr": [
+          "Très respecté",
+          "Fâché",
+          "Perdu",
+          "Triste"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Yebo, mntanami! Unenhlonipho!",
+          "wave": true
+        }
+      },
+      {
+        "id": "zu-k7b2-q10",
+        "type": "type-answer",
+        "question": "Type \"Clan name, surname\" in Zulu",
+        "questionFr": "Écris « Nom de clan » en zoulou",
+        "correctAnswer": "Isibongo",
+        "explain": "\"Isibongo\" = the clan name (Ndlovu, Dlamini, Zulu...): it links you to all your ancestors.",
+        "explainFr": "« Isibongo » = le nom de clan (Ndlovu, Dlamini, Zulu...) : il te relie à tous tes ancêtres."
+      },
+      {
+        "id": "zu-k7b2-q11",
+        "type": "type-answer",
+        "question": "Type \"Elephant\" in Zulu",
+        "questionFr": "Écris « Éléphant » en zoulou",
+        "correctAnswer": "Indlovu",
+        "explain": "\"Indlovu\" = Elephant.",
+        "explainFr": "« Indlovu » = Éléphant."
+      },
+      {
+        "id": "zu-k7b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clan praise names\" in Zulu?",
+        "questionFr": "Comment dit-on « Noms de louange du clan » en zoulou ?",
+        "correctAnswer": "Izithakazelo",
+        "options": [
+          "Izithakazelo",
+          "Ungubani?",
+          "Umndeni",
+          "Indlovu"
+        ],
+        "explain": "\"Izithakazelo\" = praise names of a clan, used to greet or thank someone with great respect.",
+        "explainFr": "« Izithakazelo » = noms de louange d'un clan, pour saluer ou remercier avec grand respect."
+      },
+      {
+        "id": "zu-k7b2-q13",
+        "type": "multiple-choice",
+        "question": "Who are \"okhokho\"?",
+        "questionFr": "Qui sont les « okhokho » ?",
+        "correctAnswer": "The ancestors",
+        "options": [
+          "The ancestors",
+          "The children",
+          "The guests",
+          "The teachers"
+        ],
+        "correctAnswerFr": "Les ancêtres",
+        "optionsFr": [
+          "Les ancêtres",
+          "Les enfants",
+          "Les invités",
+          "Les enseignants"
+        ]
+      },
+      {
+        "id": "zu-k7b2-q14",
+        "type": "type-answer",
+        "question": "Type \"Clan praise names\" in Zulu",
+        "questionFr": "Écris « Noms de louange du clan » en zoulou",
+        "correctAnswer": "Izithakazelo",
+        "explain": "\"Izithakazelo\" = praise names of a clan, used to greet or thank someone with great respect.",
+        "explainFr": "« Izithakazelo » = noms de louange d'un clan, pour saluer ou remercier avec grand respect."
+      },
+      {
+        "id": "zu-k7b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family\" in Zulu?",
+        "questionFr": "Comment dit-on « Famille » en zoulou ?",
+        "correctAnswer": "Umndeni",
+        "options": [
+          "Isibongo",
+          "Indlovu",
+          "Umndeni",
+          "Ungubani?"
+        ],
+        "explain": "\"Umndeni\" = Family.",
+        "explainFr": "« Umndeni » = Famille."
+      },
+      {
+        "id": "zu-k7b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ancestors\" in Zulu?",
+        "questionFr": "Comment dit-on « Ancêtres » en zoulou ?",
+        "correctAnswer": "Okhokho",
+        "options": [
+          "Okhokho",
+          "Umndeni",
+          "Indlovu",
+          "Isibongo"
+        ],
+        "explain": "\"Okhokho\" = Ancestors.",
+        "explainFr": "« Okhokho » = Ancêtres."
+      },
+      {
+        "id": "zu-k7b2-q17",
+        "type": "type-answer",
+        "question": "Ask a new friend: Who are you?",
+        "questionFr": "Demande à un nouvel ami : qui es-tu ?",
+        "correctAnswer": "Ungubani"
+      },
+      {
+        "id": "zu-k7b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clan name, surname\" in Zulu?",
+        "questionFr": "Comment dit-on « Nom de clan » en zoulou ?",
+        "correctAnswer": "Isibongo",
+        "options": [
+          "Isibongo",
+          "Izithakazelo",
+          "Ungubani?",
+          "Indlovu"
+        ],
+        "explain": "\"Isibongo\" = the clan name (Ndlovu, Dlamini, Zulu...): it links you to all your ancestors.",
+        "explainFr": "« Isibongo » = le nom de clan (Ndlovu, Dlamini, Zulu...) : il te relie à tous tes ancêtres."
+      },
+      {
+        "id": "zu-k7b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Elephant\" in Zulu?",
+        "questionFr": "Comment dit-on « Éléphant » en zoulou ?",
+        "correctAnswer": "Indlovu",
+        "options": [
+          "Isibongo",
+          "Indlovu",
+          "Umndeni",
+          "Izithakazelo"
+        ],
+        "explain": "\"Indlovu\" = Elephant.",
+        "explainFr": "« Indlovu » = Éléphant."
+      },
+      {
+        "id": "zu-k7b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who are you?\" in Zulu?",
+        "questionFr": "Comment dit-on « Qui es-tu ? » en zoulou ?",
+        "correctAnswer": "Ungubani?",
+        "options": [
+          "Umndeni",
+          "Indlovu",
+          "Ungubani?",
+          "Okhokho"
+        ],
+        "explain": "\"Ungubani?\" = Who are you?",
+        "explainFr": "« Ungubani? » = Qui es-tu ?"
+      }
+    ]
+  },
+  {
+    "id": "zu-k7b-3",
+    "stageId": "zulu-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Usana olusha: a new baby",
+    "titleFr": "Usana olusha : un nouveau bébé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7b3-q1",
+        "type": "multiple-choice",
+        "question": "Nomsa: \"Usana luzelwe izolo!\" What happened?",
+        "questionFr": "Nomsa : « Usana luzelwe izolo ! » Que s'est-il passé ?",
+        "correctAnswer": "A baby was born yesterday",
+        "options": [
+          "A baby was born yesterday",
+          "A baby is sick",
+          "A baby is lost",
+          "A baby is sleeping"
+        ],
+        "correctAnswerFr": "Un bébé est né hier",
+        "optionsFr": [
+          "Un bébé est né hier",
+          "Un bébé est malade",
+          "Un bébé est perdu",
+          "Un bébé dort"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Usana luzelwe izolo!",
+          "wave": true,
+          "reply": "Halala!"
+        }
+      },
+      {
+        "id": "zu-k7b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ingane\" mean?",
+        "questionFr": "Que veut dire « Ingane » ?",
+        "correctAnswer": "Child, baby",
+        "options": [
+          "His / her name",
+          "Child, baby",
+          "Grandfather",
+          "Be born"
+        ],
+        "correctAnswerFr": "Enfant, bébé",
+        "optionsFr": [
+          "Son nom",
+          "Enfant, bébé",
+          "Grand-père",
+          "Naître"
+        ],
+        "explain": "\"Ingane\" = Child, baby.",
+        "explainFr": "« Ingane » = Enfant, bébé."
+      },
+      {
+        "id": "zu-k7b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Usana\" mean?",
+        "questionFr": "Que veut dire « Usana » ?",
+        "correctAnswer": "Baby",
+        "options": [
+          "Be born",
+          "Child, baby",
+          "Baby",
+          "His / her name"
+        ],
+        "correctAnswerFr": "Bébé",
+        "optionsFr": [
+          "Naître",
+          "Enfant, bébé",
+          "Bébé",
+          "Son nom"
+        ],
+        "explain": "\"Usana\" = Baby.",
+        "explainFr": "« Usana » = Bébé."
+      },
+      {
+        "id": "zu-k7b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zalwa\" mean?",
+        "questionFr": "Que veut dire « Zalwa » ?",
+        "correctAnswer": "Be born",
+        "options": [
+          "Grandfather",
+          "His / her name",
+          "Be born",
+          "Grandmother"
+        ],
+        "correctAnswerFr": "Naître",
+        "optionsFr": [
+          "Grand-père",
+          "Son nom",
+          "Naître",
+          "Grand-mère"
+        ],
+        "explain": "\"Zalwa\" = Be born.",
+        "explainFr": "« Zalwa » = Naître."
+      },
+      {
+        "id": "zu-k7b3-q5",
+        "type": "multiple-choice",
+        "question": "Who often chooses the baby's name in a Zulu family?",
+        "questionFr": "Qui choisit souvent le prénom du bébé dans une famille zouloue ?",
+        "correctAnswer": "The grandparents or the father",
+        "options": [
+          "The grandparents or the father",
+          "The teacher",
+          "The shopkeeper",
+          "The driver"
+        ],
+        "correctAnswerFr": "Les grands-parents ou le père",
+        "optionsFr": [
+          "Les grands-parents ou le père",
+          "L'enseignant",
+          "Le commerçant",
+          "Le chauffeur"
+        ]
+      },
+      {
+        "id": "zu-k7b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Igama lakhe\" mean?",
+        "questionFr": "Que veut dire « Igama lakhe » ?",
+        "correctAnswer": "His / her name",
+        "options": [
+          "Be born",
+          "His / her name",
+          "Grandfather",
+          "Grandmother"
+        ],
+        "correctAnswerFr": "Son nom",
+        "optionsFr": [
+          "Naître",
+          "Son nom",
+          "Grand-père",
+          "Grand-mère"
+        ],
+        "explain": "\"Igama lakhe\" = His / her name.",
+        "explainFr": "« Igama lakhe » = Son nom."
+      },
+      {
+        "id": "zu-k7b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ugogo\" mean?",
+        "questionFr": "Que veut dire « Ugogo » ?",
+        "correctAnswer": "Grandmother",
+        "options": [
+          "Child, baby",
+          "Baby",
+          "Be born",
+          "Grandmother"
+        ],
+        "correctAnswerFr": "Grand-mère",
+        "optionsFr": [
+          "Enfant, bébé",
+          "Bébé",
+          "Naître",
+          "Grand-mère"
+        ],
+        "explain": "\"Ugogo\" = Grandmother.",
+        "explainFr": "« Ugogo » = Grand-mère."
+      },
+      {
+        "id": "zu-k7b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Umkhulu\" mean?",
+        "questionFr": "Que veut dire « Umkhulu » ?",
+        "correctAnswer": "Grandfather",
+        "options": [
+          "His / her name",
+          "Grandmother",
+          "Grandfather",
+          "Be born"
+        ],
+        "correctAnswerFr": "Grand-père",
+        "optionsFr": [
+          "Son nom",
+          "Grand-mère",
+          "Grand-père",
+          "Naître"
+        ],
+        "explain": "\"Umkhulu\" = Grandfather.",
+        "explainFr": "« Umkhulu » = Grand-père."
+      },
+      {
+        "id": "zu-k7b3-q9",
+        "type": "multiple-choice",
+        "question": "Gogo: \"Igama lakhe nguSibusiso.\" What is the baby called?",
+        "questionFr": "Gogo : « Igama lakhe nguSibusiso. » Comment s'appelle le bébé ?",
+        "correctAnswer": "Sibusiso",
+        "options": [
+          "Sibusiso",
+          "Gogo",
+          "Igama",
+          "Lakhe"
+        ]
+      },
+      {
+        "id": "zu-k7b3-q10",
+        "type": "type-answer",
+        "question": "Type \"Baby\" in Zulu",
+        "questionFr": "Écris « Bébé » en zoulou",
+        "correctAnswer": "Usana",
+        "explain": "\"Usana\" = Baby.",
+        "explainFr": "« Usana » = Bébé."
+      },
+      {
+        "id": "zu-k7b3-q11",
+        "type": "type-answer",
+        "question": "Type \"Be born\" in Zulu",
+        "questionFr": "Écris « Naître » en zoulou",
+        "correctAnswer": "Zalwa",
+        "explain": "\"Zalwa\" = Be born.",
+        "explainFr": "« Zalwa » = Naître."
+      },
+      {
+        "id": "zu-k7b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be born\" in Zulu?",
+        "questionFr": "Comment dit-on « Naître » en zoulou ?",
+        "correctAnswer": "Zalwa",
+        "options": [
+          "Zalwa",
+          "Ugogo",
+          "Usana",
+          "Umkhulu"
+        ],
+        "explain": "\"Zalwa\" = Be born.",
+        "explainFr": "« Zalwa » = Naître."
+      },
+      {
+        "id": "zu-k7b3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Thwala ubhasikidi kaGogo.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Thwala ubhasikidi kaGogo. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry Gogo's basket of gifts for the baby.",
+        "explainFr": "Porte le panier de cadeaux de Gogo pour le bébé.",
+        "act": {
+          "scene": "obi",
+          "line": "Thwala ubhasikidi kaGogo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k7b3-q14",
+        "type": "type-answer",
+        "question": "Type \"Child, baby\" in Zulu",
+        "questionFr": "Écris « Enfant, bébé » en zoulou",
+        "correctAnswer": "Ingane",
+        "explain": "\"Ingane\" = Child, baby.",
+        "explainFr": "« Ingane » = Enfant, bébé."
+      },
+      {
+        "id": "zu-k7b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Child, baby\" in Zulu?",
+        "questionFr": "Comment dit-on « Enfant, bébé » en zoulou ?",
+        "correctAnswer": "Ingane",
+        "options": [
+          "Usana",
+          "Igama lakhe",
+          "Ingane",
+          "Umkhulu"
+        ],
+        "explain": "\"Ingane\" = Child, baby.",
+        "explainFr": "« Ingane » = Enfant, bébé."
+      },
+      {
+        "id": "zu-k7b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"His / her name\" in Zulu?",
+        "questionFr": "Comment dit-on « Son nom » en zoulou ?",
+        "correctAnswer": "Igama lakhe",
+        "options": [
+          "Usana",
+          "Ugogo",
+          "Ingane",
+          "Igama lakhe"
+        ],
+        "explain": "\"Igama lakhe\" = His / her name.",
+        "explainFr": "« Igama lakhe » = Son nom."
+      },
+      {
+        "id": "zu-k7b3-q17",
+        "type": "multiple-choice",
+        "question": "What do you say to the new parents?",
+        "questionFr": "Que dis-tu aux nouveaux parents ?",
+        "correctAnswer": "Siyakuhalalisela!",
+        "options": [
+          "Siyakuhalalisela!",
+          "Ululame masinyane!",
+          "Sala kahle!",
+          "Angazi!"
+        ]
+      },
+      {
+        "id": "zu-k7b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baby\" in Zulu?",
+        "questionFr": "Comment dit-on « Bébé » en zoulou ?",
+        "correctAnswer": "Usana",
+        "options": [
+          "Igama lakhe",
+          "Usana",
+          "Umkhulu",
+          "Zalwa"
+        ],
+        "explain": "\"Usana\" = Baby.",
+        "explainFr": "« Usana » = Bébé."
+      },
+      {
+        "id": "zu-k7b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grandmother\" in Zulu?",
+        "questionFr": "Comment dit-on « Grand-mère » en zoulou ?",
+        "correctAnswer": "Ugogo",
+        "options": [
+          "Umkhulu",
+          "Ugogo",
+          "Ingane",
+          "Igama lakhe"
+        ],
+        "explain": "\"Ugogo\" = Grandmother.",
+        "explainFr": "« Ugogo » = Grand-mère."
+      },
+      {
+        "id": "zu-k7b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grandfather\" in Zulu?",
+        "questionFr": "Comment dit-on « Grand-père » en zoulou ?",
+        "correctAnswer": "Umkhulu",
+        "options": [
+          "Igama lakhe",
+          "Umkhulu",
+          "Ugogo",
+          "Ingane"
+        ],
+        "explain": "\"Umkhulu\" = Grandfather.",
+        "explainFr": "« Umkhulu » = Grand-père."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7b-4",
+    "stageId": "zulu-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Lisho ukuthini? What it means",
+    "titleFr": "Lisho ukuthini ? Ce que ça veut dire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7b4-q1",
+        "type": "multiple-choice",
+        "question": "Ask Nomsa what her name means:",
+        "questionFr": "Demande à Nomsa ce que veut dire son prénom :",
+        "correctAnswer": "Igama lakho lisho ukuthini?",
+        "options": [
+          "Igama lakho lisho ukuthini?",
+          "Ungubani?",
+          "Malini?",
+          "Ikuphi?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Igama lami lisho umama womusa.",
+          "wave": true
+        }
+      },
+      {
+        "id": "zu-k7b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mandla\" mean?",
+        "questionFr": "Que veut dire « Mandla » ?",
+        "correctAnswer": "Power, strength (a name)",
+        "options": [
+          "It means",
+          "Blessed (a name)",
+          "Mother of kindness (a name)",
+          "Power, strength (a name)"
+        ],
+        "correctAnswerFr": "Force (un prénom)",
+        "optionsFr": [
+          "Il veut dire",
+          "Bénie (un prénom)",
+          "Mère de bonté (un prénom)",
+          "Force (un prénom)"
+        ],
+        "explain": "\"Mandla\" = Power, strength (a name).",
+        "explainFr": "« Mandla » = Force (un prénom)."
+      },
+      {
+        "id": "zu-k7b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nkosinathi\" mean?",
+        "questionFr": "Que veut dire « Nkosinathi » ?",
+        "correctAnswer": "The Lord is with us (a name)",
+        "options": [
+          "Power, strength (a name)",
+          "Mother of kindness (a name)",
+          "It means",
+          "The Lord is with us (a name)"
+        ],
+        "correctAnswerFr": "Le Seigneur est avec nous (un prénom)",
+        "optionsFr": [
+          "Force (un prénom)",
+          "Mère de bonté (un prénom)",
+          "Il veut dire",
+          "Le Seigneur est avec nous (un prénom)"
+        ],
+        "explain": "\"Nkosinathi\" = The Lord is with us (a name).",
+        "explainFr": "« Nkosinathi » = Le Seigneur est avec nous (un prénom)."
+      },
+      {
+        "id": "zu-k7b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Busisiwe\" mean?",
+        "questionFr": "Que veut dire « Busisiwe » ?",
+        "correctAnswer": "Blessed (a name)",
+        "options": [
+          "What does it say?",
+          "Power, strength (a name)",
+          "It means",
+          "Blessed (a name)"
+        ],
+        "correctAnswerFr": "Bénie (un prénom)",
+        "optionsFr": [
+          "Que dit-il ?",
+          "Force (un prénom)",
+          "Il veut dire",
+          "Bénie (un prénom)"
+        ],
+        "explain": "\"Busisiwe\" = Blessed (a name).",
+        "explainFr": "« Busisiwe » = Bénie (un prénom)."
+      },
+      {
+        "id": "zu-k7b4-q5",
+        "type": "multiple-choice",
+        "question": "A strong baby boy is named Mandla. What does it mean?",
+        "questionFr": "Un bébé fort s'appelle Mandla. Que veut dire ce prénom ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Gift",
+          "Hope",
+          "Joy"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Cadeau",
+          "Espoir",
+          "Joie"
+        ]
+      },
+      {
+        "id": "zu-k7b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nomsa\" mean?",
+        "questionFr": "Que veut dire « Nomsa » ?",
+        "correctAnswer": "Mother of kindness (a name)",
+        "options": [
+          "Blessed (a name)",
+          "What does it say?",
+          "Mother of kindness (a name)",
+          "It means"
+        ],
+        "correctAnswerFr": "Mère de bonté (un prénom)",
+        "optionsFr": [
+          "Bénie (un prénom)",
+          "Que dit-il ?",
+          "Mère de bonté (un prénom)",
+          "Il veut dire"
+        ],
+        "explain": "\"No-\" at the start of a girl's name = mother of: Nomsa = mother of mercy, kindness.",
+        "explainFr": "« No- » au début d'un prénom de fille = mère de : Nomsa = mère de bonté."
+      },
+      {
+        "id": "zu-k7b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Lisho\" mean?",
+        "questionFr": "Que veut dire « Lisho » ?",
+        "correctAnswer": "It means",
+        "options": [
+          "It means",
+          "Power, strength (a name)",
+          "What does it say?",
+          "Mother of kindness (a name)"
+        ],
+        "correctAnswerFr": "Il veut dire",
+        "optionsFr": [
+          "Il veut dire",
+          "Force (un prénom)",
+          "Que dit-il ?",
+          "Mère de bonté (un prénom)"
+        ],
+        "explain": "\"Lisho\" = It means.",
+        "explainFr": "« Lisho » = Il veut dire."
+      },
+      {
+        "id": "zu-k7b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Lithini?\" mean?",
+        "questionFr": "Que veut dire « Lithini? » ?",
+        "correctAnswer": "What does it say?",
+        "options": [
+          "Mother of kindness (a name)",
+          "What does it say?",
+          "The Lord is with us (a name)",
+          "Blessed (a name)"
+        ],
+        "correctAnswerFr": "Que dit-il ?",
+        "optionsFr": [
+          "Mère de bonté (un prénom)",
+          "Que dit-il ?",
+          "Le Seigneur est avec nous (un prénom)",
+          "Bénie (un prénom)"
+        ],
+        "explain": "\"Lithini?\" = What does it say?",
+        "explainFr": "« Lithini? » = Que dit-il ?"
+      },
+      {
+        "id": "zu-k7b4-q9",
+        "type": "multiple-choice",
+        "question": "Many girls' names start with \"No-\" (Nomsa, Nomvula). What does \"No-\" mean?",
+        "questionFr": "Beaucoup de prénoms de filles commencent par « No- ». Que veut dire « No- » ?",
+        "correctAnswer": "Mother of",
+        "options": [
+          "Mother of",
+          "Daughter of",
+          "Never",
+          "New"
+        ],
+        "correctAnswerFr": "Mère de",
+        "optionsFr": [
+          "Mère de",
+          "Fille de",
+          "Jamais",
+          "Nouveau"
+        ],
+        "explain": "Nomvula = mother of rain (born on a rainy day).",
+        "explainFr": "Nomvula = mère de la pluie (née un jour de pluie)."
+      },
+      {
+        "id": "zu-k7b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mother of kindness (a name)\" in Zulu?",
+        "questionFr": "Comment dit-on « Mère de bonté (un prénom) » en zoulou ?",
+        "correctAnswer": "Nomsa",
+        "options": [
+          "Nomsa",
+          "Busisiwe",
+          "Nkosinathi",
+          "Lisho"
+        ],
+        "explain": "\"No-\" at the start of a girl's name = mother of: Nomsa = mother of mercy, kindness.",
+        "explainFr": "« No- » au début d'un prénom de fille = mère de : Nomsa = mère de bonté."
+      },
+      {
+        "id": "zu-k7b4-q11",
+        "type": "type-answer",
+        "question": "Type \"Blessed (a name)\" in Zulu",
+        "questionFr": "Écris « Bénie (un prénom) » en zoulou",
+        "correctAnswer": "Busisiwe",
+        "explain": "\"Busisiwe\" = Blessed (a name).",
+        "explainFr": "« Busisiwe » = Bénie (un prénom)."
+      },
+      {
+        "id": "zu-k7b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessed (a name)\" in Zulu?",
+        "questionFr": "Comment dit-on « Bénie (un prénom) » en zoulou ?",
+        "correctAnswer": "Busisiwe",
+        "options": [
+          "Busisiwe",
+          "Lisho",
+          "Mandla",
+          "Nomsa"
+        ],
+        "explain": "\"Busisiwe\" = Blessed (a name).",
+        "explainFr": "« Busisiwe » = Bénie (un prénom)."
+      },
+      {
+        "id": "zu-k7b4-q13",
+        "type": "multiple-choice",
+        "question": "Nkosinathi: \"Nkosi\" = Lord, \"nathi\" = with us. The name means ...",
+        "questionFr": "Nkosinathi : « Nkosi » = Seigneur, « nathi » = avec nous. Le prénom veut dire ...",
+        "correctAnswer": "The Lord is with us",
+        "options": [
+          "The Lord is with us",
+          "Go with us",
+          "We are kings",
+          "The lion is near"
+        ],
+        "correctAnswerFr": "Le Seigneur est avec nous",
+        "optionsFr": [
+          "Le Seigneur est avec nous",
+          "Viens avec nous",
+          "Nous sommes rois",
+          "Le lion est près"
+        ]
+      },
+      {
+        "id": "zu-k7b4-q14",
+        "type": "type-answer",
+        "question": "Type \"Power, strength (a name)\" in Zulu",
+        "questionFr": "Écris « Force (un prénom) » en zoulou",
+        "correctAnswer": "Mandla",
+        "explain": "\"Mandla\" = Power, strength (a name).",
+        "explainFr": "« Mandla » = Force (un prénom)."
+      },
+      {
+        "id": "zu-k7b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It means\" in Zulu?",
+        "questionFr": "Comment dit-on « Il veut dire » en zoulou ?",
+        "correctAnswer": "Lisho",
+        "options": [
+          "Nkosinathi",
+          "Busisiwe",
+          "Mandla",
+          "Lisho"
+        ],
+        "explain": "\"Lisho\" = It means.",
+        "explainFr": "« Lisho » = Il veut dire."
+      },
+      {
+        "id": "zu-k7b4-q16",
+        "type": "type-answer",
+        "question": "Type \"The Lord is with us (a name)\" in Zulu",
+        "questionFr": "Écris « Le Seigneur est avec nous (un prénom) » en zoulou",
+        "correctAnswer": "Nkosinathi",
+        "explain": "\"Nkosinathi\" = The Lord is with us (a name).",
+        "explainFr": "« Nkosinathi » = Le Seigneur est avec nous (un prénom)."
+      },
+      {
+        "id": "zu-k7b4-q17",
+        "type": "type-answer",
+        "question": "Say: my name means gift.",
+        "questionFr": "Dis : mon prénom veut dire cadeau.",
+        "correctAnswer": "Igama lami lisho isipho"
+      },
+      {
+        "id": "zu-k7b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Power, strength (a name)\" in Zulu?",
+        "questionFr": "Comment dit-on « Force (un prénom) » en zoulou ?",
+        "correctAnswer": "Mandla",
+        "options": [
+          "Nkosinathi",
+          "Busisiwe",
+          "Nomsa",
+          "Mandla"
+        ],
+        "explain": "\"Mandla\" = Power, strength (a name).",
+        "explainFr": "« Mandla » = Force (un prénom)."
+      },
+      {
+        "id": "zu-k7b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"The Lord is with us (a name)\" in Zulu?",
+        "questionFr": "Comment dit-on « Le Seigneur est avec nous (un prénom) » en zoulou ?",
+        "correctAnswer": "Nkosinathi",
+        "options": [
+          "Lisho",
+          "Nkosinathi",
+          "Lithini?",
+          "Mandla"
+        ],
+        "explain": "\"Nkosinathi\" = The Lord is with us (a name).",
+        "explainFr": "« Nkosinathi » = Le Seigneur est avec nous (un prénom)."
+      },
+      {
+        "id": "zu-k7b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"What does it say?\" in Zulu?",
+        "questionFr": "Comment dit-on « Que dit-il ? » en zoulou ?",
+        "correctAnswer": "Lithini?",
+        "options": [
+          "Lisho",
+          "Mandla",
+          "Lithini?",
+          "Nkosinathi"
+        ],
+        "explain": "\"Lithini?\" = What does it say?",
+        "explainFr": "« Lithini? » = Que dit-il ?"
+      }
+    ]
+  },
+  {
+    "id": "zu-k7b-5",
+    "stageId": "zulu-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the names chest",
+    "titleFr": "Révision : le coffre des noms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Izithakazelo\" mean?",
+        "questionFr": "Que veut dire « Izithakazelo » ?",
+        "correctAnswer": "Clan praise names",
+        "options": [
+          "Who are you?",
+          "Clan praise names",
+          "Elephant",
+          "Clan name, surname"
+        ],
+        "correctAnswerFr": "Noms de louange du clan",
+        "optionsFr": [
+          "Qui es-tu ?",
+          "Noms de louange du clan",
+          "Éléphant",
+          "Nom de clan"
+        ],
+        "explain": "\"Izithakazelo\" = praise names of a clan, used to greet or thank someone with great respect.",
+        "explainFr": "« Izithakazelo » = noms de louange d'un clan, pour saluer ou remercier avec grand respect."
+      },
+      {
+        "id": "zu-k7b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Indlovu\" mean?",
+        "questionFr": "Que veut dire « Indlovu » ?",
+        "correctAnswer": "Elephant",
+        "options": [
+          "Ancestors",
+          "Clan name, surname",
+          "Family",
+          "Elephant"
+        ],
+        "correctAnswerFr": "Éléphant",
+        "optionsFr": [
+          "Ancêtres",
+          "Nom de clan",
+          "Famille",
+          "Éléphant"
+        ],
+        "explain": "\"Indlovu\" = Elephant.",
+        "explainFr": "« Indlovu » = Éléphant."
+      },
+      {
+        "id": "zu-k7b5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Thwala ubhasikidi kaGogo.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Thwala ubhasikidi kaGogo. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry Gogo's basket of gifts for the baby.",
+        "explainFr": "Porte le panier de cadeaux de Gogo pour le bébé.",
+        "act": {
+          "scene": "obi",
+          "line": "Thwala ubhasikidi kaGogo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k7b5-q4",
+        "type": "type-answer",
+        "question": "Type \"Hope\" in Zulu",
+        "questionFr": "Écris « Espoir » en zoulou",
+        "correctAnswer": "Ithemba",
+        "explain": "\"Ithemba\" = Hope.",
+        "explainFr": "« Ithemba » = Espoir."
+      },
+      {
+        "id": "zu-k7b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Child, baby\" in Zulu?",
+        "questionFr": "Comment dit-on « Enfant, bébé » en zoulou ?",
+        "correctAnswer": "Ingane",
+        "options": [
+          "Usana",
+          "Igama lakhe",
+          "Ingane",
+          "Umkhulu"
+        ],
+        "explain": "\"Ingane\" = Child, baby.",
+        "explainFr": "« Ingane » = Enfant, bébé."
+      },
+      {
+        "id": "zu-k7b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Isibongo\" mean?",
+        "questionFr": "Que veut dire « Isibongo » ?",
+        "correctAnswer": "Clan name, surname",
+        "options": [
+          "Family",
+          "Clan name, surname",
+          "Ancestors",
+          "Elephant"
+        ],
+        "correctAnswerFr": "Nom de clan",
+        "optionsFr": [
+          "Famille",
+          "Nom de clan",
+          "Ancêtres",
+          "Éléphant"
+        ],
+        "explain": "\"Isibongo\" = the clan name (Ndlovu, Dlamini, Zulu...): it links you to all your ancestors.",
+        "explainFr": "« Isibongo » = le nom de clan (Ndlovu, Dlamini, Zulu...) : il te relie à tous tes ancêtres."
+      },
+      {
+        "id": "zu-k7b5-q7",
+        "type": "type-answer",
+        "question": "Type \"Power, strength (a name)\" in Zulu",
+        "questionFr": "Écris « Force (un prénom) » en zoulou",
+        "correctAnswer": "Mandla",
+        "explain": "\"Mandla\" = Power, strength (a name).",
+        "explainFr": "« Mandla » = Force (un prénom)."
+      },
+      {
+        "id": "zu-k7b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Isipho\" mean?",
+        "questionFr": "Que veut dire « Isipho » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Gift",
+          "Love",
+          "Awaited (a name)",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Cadeau",
+          "Amour",
+          "Attendue (un prénom)",
+          "Bénédiction"
+        ],
+        "explain": "\"Sipho\" (a name) comes from \"isipho\" = gift: the child is a gift.",
+        "explainFr": "« Sipho » vient de « isipho » = cadeau : l'enfant est un cadeau."
+      },
+      {
+        "id": "zu-k7b5-q9",
+        "type": "type-answer",
+        "question": "Type \"Child, baby\" in Zulu",
+        "questionFr": "Écris « Enfant, bébé » en zoulou",
+        "correctAnswer": "Ingane",
+        "explain": "\"Ingane\" = Child, baby.",
+        "explainFr": "« Ingane » = Enfant, bébé."
+      },
+      {
+        "id": "zu-k7b5-q10",
+        "type": "multiple-choice",
+        "question": "Many girls' names start with \"No-\" (Nomsa, Nomvula). What does \"No-\" mean?",
+        "questionFr": "Beaucoup de prénoms de filles commencent par « No- ». Que veut dire « No- » ?",
+        "correctAnswer": "Mother of",
+        "options": [
+          "Mother of",
+          "Daughter of",
+          "Never",
+          "New"
+        ],
+        "correctAnswerFr": "Mère de",
+        "optionsFr": [
+          "Mère de",
+          "Fille de",
+          "Jamais",
+          "Nouveau"
+        ],
+        "explain": "Nomvula = mother of rain (born on a rainy day).",
+        "explainFr": "Nomvula = mère de la pluie (née un jour de pluie)."
+      },
+      {
+        "id": "zu-k7b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who are you?\" in Zulu?",
+        "questionFr": "Comment dit-on « Qui es-tu ? » en zoulou ?",
+        "correctAnswer": "Ungubani?",
+        "options": [
+          "Umndeni",
+          "Indlovu",
+          "Ungubani?",
+          "Okhokho"
+        ],
+        "explain": "\"Ungubani?\" = Who are you?",
+        "explainFr": "« Ungubani? » = Qui es-tu ?"
+      },
+      {
+        "id": "zu-k7b5-q12",
+        "type": "type-answer",
+        "question": "Type \"Name\" in Zulu",
+        "questionFr": "Écris « Nom » en zoulou",
+        "correctAnswer": "Igama",
+        "explain": "\"Igama\" = Name.",
+        "explainFr": "« Igama » = Nom."
+      },
+      {
+        "id": "zu-k7b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessed (a name)\" in Zulu?",
+        "questionFr": "Comment dit-on « Bénie (un prénom) » en zoulou ?",
+        "correctAnswer": "Busisiwe",
+        "options": [
+          "Busisiwe",
+          "Lisho",
+          "Mandla",
+          "Nomsa"
+        ],
+        "explain": "\"Busisiwe\" = Blessed (a name).",
+        "explainFr": "« Busisiwe » = Bénie (un prénom)."
+      },
+      {
+        "id": "zu-k7b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Lithini?\" mean?",
+        "questionFr": "Que veut dire « Lithini? » ?",
+        "correctAnswer": "What does it say?",
+        "options": [
+          "Mother of kindness (a name)",
+          "What does it say?",
+          "The Lord is with us (a name)",
+          "Blessed (a name)"
+        ],
+        "correctAnswerFr": "Que dit-il ?",
+        "optionsFr": [
+          "Mère de bonté (un prénom)",
+          "Que dit-il ?",
+          "Le Seigneur est avec nous (un prénom)",
+          "Bénie (un prénom)"
+        ],
+        "explain": "\"Lithini?\" = What does it say?",
+        "explainFr": "« Lithini? » = Que dit-il ?"
+      },
+      {
+        "id": "zu-k7b5-q15",
+        "type": "multiple-choice",
+        "question": "Mkhulu Ndlovu. Which part is his isibongo (clan name)?",
+        "questionFr": "Mkhulu Ndlovu. Quelle partie est son isibongo (nom de clan) ?",
+        "correctAnswer": "Ndlovu",
+        "options": [
+          "Ndlovu",
+          "Mkhulu",
+          "Both",
+          "Neither"
+        ],
+        "correctAnswerFr": "Ndlovu",
+        "optionsFr": [
+          "Ndlovu",
+          "Mkhulu",
+          "Les deux",
+          "Aucun"
+        ],
+        "explain": "Mkhulu = grandfather; Ndlovu = his clan, the elephant clan.",
+        "explainFr": "Mkhulu = grand-père ; Ndlovu = son clan, le clan de l'éléphant."
+      },
+      {
+        "id": "zu-k7b5-q16",
+        "type": "type-answer",
+        "question": "Type \"Be born\" in Zulu",
+        "questionFr": "Écris « Naître » en zoulou",
+        "correctAnswer": "Zalwa",
+        "explain": "\"Zalwa\" = Be born.",
+        "explainFr": "« Zalwa » = Naître."
+      },
+      {
+        "id": "zu-k7b5-q17",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Zulu",
+        "questionFr": "Écris « Cadeau » en zoulou",
+        "correctAnswer": "Isipho",
+        "explain": "\"Sipho\" (a name) comes from \"isipho\" = gift: the child is a gift.",
+        "explainFr": "« Sipho » vient de « isipho » = cadeau : l'enfant est un cadeau."
+      },
+      {
+        "id": "zu-k7b5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Nomsa\" mean?",
+        "questionFr": "Que veut dire « Nomsa » ?",
+        "correctAnswer": "Mother of kindness (a name)",
+        "options": [
+          "Blessed (a name)",
+          "What does it say?",
+          "Mother of kindness (a name)",
+          "It means"
+        ],
+        "correctAnswerFr": "Mère de bonté (un prénom)",
+        "optionsFr": [
+          "Bénie (un prénom)",
+          "Que dit-il ?",
+          "Mère de bonté (un prénom)",
+          "Il veut dire"
+        ],
+        "explain": "\"No-\" at the start of a girl's name = mother of: Nomsa = mother of mercy, kindness.",
+        "explainFr": "« No- » au début d'un prénom de fille = mère de : Nomsa = mère de bonté."
+      },
+      {
+        "id": "zu-k7b5-q19",
+        "type": "type-answer",
+        "question": "Type \"Baby\" in Zulu",
+        "questionFr": "Écris « Bébé » en zoulou",
+        "correctAnswer": "Usana",
+        "explain": "\"Usana\" = Baby.",
+        "explainFr": "« Usana » = Bébé."
+      },
+      {
+        "id": "zu-k7b5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hope\" in Zulu?",
+        "questionFr": "Comment dit-on « Espoir » en zoulou ?",
+        "correctAnswer": "Ithemba",
+        "options": [
+          "Isipho",
+          "Igama",
+          "Ithemba",
+          "Lindiwe"
+        ],
+        "explain": "\"Ithemba\" = Hope.",
+        "explainFr": "« Ithemba » = Espoir."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7b-6",
+    "stageId": "zulu-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ukuvakashela uGogo: visiting Gogo",
+    "titleFr": "Ukuvakashela uGogo : visite chez Gogo",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7b6-q1",
+        "type": "multiple-choice",
+        "question": "A new baby in the family! Nomsa: \"Usana luzelwe!\" You say:",
+        "questionFr": "Un bébé dans la famille ! Nomsa : « Usana luzelwe ! » Tu dis :",
+        "correctAnswer": "Halala!",
+        "options": [
+          "Halala!",
+          "Uxolo!",
+          "Linda!",
+          "Ngiyagula!"
+        ]
+      },
+      {
+        "id": "zu-k7b6-q2",
+        "type": "multiple-choice",
+        "question": "Gogo: \"Igama lakhe nguSibusiso.\" What is the baby called?",
+        "questionFr": "Gogo : « Igama lakhe nguSibusiso. » Comment s'appelle le bébé ?",
+        "correctAnswer": "Sibusiso",
+        "options": [
+          "Sibusiso",
+          "Gogo",
+          "Igama",
+          "Lakhe"
+        ]
+      },
+      {
+        "id": "zu-k7b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ancestors\" in Zulu?",
+        "questionFr": "Comment dit-on « Ancêtres » en zoulou ?",
+        "correctAnswer": "Okhokho",
+        "options": [
+          "Okhokho",
+          "Umndeni",
+          "Indlovu",
+          "Isibongo"
+        ],
+        "explain": "\"Okhokho\" = Ancestors.",
+        "explainFr": "« Okhokho » = Ancêtres."
+      },
+      {
+        "id": "zu-k7b6-q4",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Gogo's house: to the left.",
+        "explainFr": "La maison de Gogo : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Ekhaya likaGogo likwesobunxele."
+        }
+      },
+      {
+        "id": "zu-k7b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ungubani?\" mean?",
+        "questionFr": "Que veut dire « Ungubani? » ?",
+        "correctAnswer": "Who are you?",
+        "options": [
+          "Elephant",
+          "Family",
+          "Ancestors",
+          "Who are you?"
+        ],
+        "correctAnswerFr": "Qui es-tu ?",
+        "optionsFr": [
+          "Éléphant",
+          "Famille",
+          "Ancêtres",
+          "Qui es-tu ?"
+        ],
+        "explain": "\"Ungubani?\" = Who are you?",
+        "explainFr": "« Ungubani? » = Qui es-tu ?"
+      },
+      {
+        "id": "zu-k7b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Umndeni\" mean?",
+        "questionFr": "Que veut dire « Umndeni » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Clan praise names",
+          "Clan name, surname",
+          "Family",
+          "Ancestors"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Noms de louange du clan",
+          "Nom de clan",
+          "Famille",
+          "Ancêtres"
+        ],
+        "explain": "\"Umndeni\" = Family.",
+        "explainFr": "« Umndeni » = Famille."
+      },
+      {
+        "id": "zu-k7b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Ngena, uhlale phansi.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Ngena, uhlale phansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Come in and sit.",
+        "explainFr": "Entre et assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Ngena, uhlale phansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k7b6-q8",
+        "type": "multiple-choice",
+        "question": "Themba was born when the family needed hope. His name comes from ...",
+        "questionFr": "Themba est né quand la famille avait besoin d'espoir. Son prénom vient de ...",
+        "correctAnswer": "Ithemba",
+        "options": [
+          "Ithemba",
+          "Isipho",
+          "Uthando",
+          "Isibusiso"
+        ]
+      },
+      {
+        "id": "zu-k7b6-q9",
+        "type": "type-answer",
+        "question": "Type \"Name\" in Zulu",
+        "questionFr": "Écris « Nom » en zoulou",
+        "correctAnswer": "Igama",
+        "explain": "\"Igama\" = Name.",
+        "explainFr": "« Igama » = Nom."
+      },
+      {
+        "id": "zu-k7b6-q10",
+        "type": "multiple-choice",
+        "question": "Gogo: \"Igama lakhe nguLindiwe.\" Why that name?",
+        "questionFr": "Gogo : « Igama lakhe nguLindiwe. » Pourquoi ce prénom ?",
+        "correctAnswer": "The family waited a long time for her",
+        "options": [
+          "The family waited a long time for her",
+          "She is very strong",
+          "It rained that day",
+          "She is a twin"
+        ],
+        "correctAnswerFr": "La famille l'a attendue longtemps",
+        "optionsFr": [
+          "La famille l'a attendue longtemps",
+          "Elle est très forte",
+          "Il a plu ce jour-là",
+          "C'est une jumelle"
+        ]
+      },
+      {
+        "id": "zu-k7b6-q11",
+        "type": "type-answer",
+        "question": "Type \"Clan praise names\" in Zulu",
+        "questionFr": "Écris « Noms de louange du clan » en zoulou",
+        "correctAnswer": "Izithakazelo",
+        "explain": "\"Izithakazelo\" = praise names of a clan, used to greet or thank someone with great respect.",
+        "explainFr": "« Izithakazelo » = noms de louange d'un clan, pour saluer ou remercier avec grand respect."
+      },
+      {
+        "id": "zu-k7b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Umkhulu\" mean?",
+        "questionFr": "Que veut dire « Umkhulu » ?",
+        "correctAnswer": "Grandfather",
+        "options": [
+          "His / her name",
+          "Grandmother",
+          "Grandfather",
+          "Be born"
+        ],
+        "correctAnswerFr": "Grand-père",
+        "optionsFr": [
+          "Son nom",
+          "Grand-mère",
+          "Grand-père",
+          "Naître"
+        ],
+        "explain": "\"Umkhulu\" = Grandfather.",
+        "explainFr": "« Umkhulu » = Grand-père."
+      },
+      {
+        "id": "zu-k7b6-q13",
+        "type": "multiple-choice",
+        "question": "You thank Mkhulu Ndlovu with respect:",
+        "questionFr": "Tu remercies Mkhulu Ndlovu avec respect :",
+        "correctAnswer": "Ngiyabonga, Ndlovu!",
+        "options": [
+          "Ngiyabonga, Ndlovu!",
+          "Sawubona, mngane!",
+          "Shesha, Ndlovu!",
+          "Malini, Ndlovu?"
+        ]
+      },
+      {
+        "id": "zu-k7b6-q14",
+        "type": "multiple-choice",
+        "question": "A strong baby boy is named Mandla. What does it mean?",
+        "questionFr": "Un bébé fort s'appelle Mandla. Que veut dire ce prénom ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Gift",
+          "Hope",
+          "Joy"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Cadeau",
+          "Espoir",
+          "Joie"
+        ]
+      },
+      {
+        "id": "zu-k7b6-q15",
+        "type": "multiple-choice",
+        "question": "Mkhulu Ndlovu. Which part is his isibongo (clan name)?",
+        "questionFr": "Mkhulu Ndlovu. Quelle partie est son isibongo (nom de clan) ?",
+        "correctAnswer": "Ndlovu",
+        "options": [
+          "Ndlovu",
+          "Mkhulu",
+          "Both",
+          "Neither"
+        ],
+        "correctAnswerFr": "Ndlovu",
+        "optionsFr": [
+          "Ndlovu",
+          "Mkhulu",
+          "Les deux",
+          "Aucun"
+        ],
+        "explain": "Mkhulu = grandfather; Ndlovu = his clan, the elephant clan.",
+        "explainFr": "Mkhulu = grand-père ; Ndlovu = son clan, le clan de l'éléphant."
+      },
+      {
+        "id": "zu-k7b6-q16",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Izivakashi! Letha amapuleti amane.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Izivakashi! Letha amapuleti amane. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "Four plates for the guests.",
+        "explainFr": "Quatre assiettes pour les invités.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Izivakashi! Letha amapuleti amane.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k7b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be born\" in Zulu?",
+        "questionFr": "Comment dit-on « Naître » en zoulou ?",
+        "correctAnswer": "Zalwa",
+        "options": [
+          "Zalwa",
+          "Ugogo",
+          "Usana",
+          "Umkhulu"
+        ],
+        "explain": "\"Zalwa\" = Be born.",
+        "explainFr": "« Zalwa » = Naître."
+      },
+      {
+        "id": "zu-k7b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name\" in Zulu?",
+        "questionFr": "Comment dit-on « Nom » en zoulou ?",
+        "correctAnswer": "Igama",
+        "options": [
+          "Isibusiso",
+          "Igama",
+          "Ithemba",
+          "Isipho"
+        ],
+        "explain": "\"Igama\" = Name.",
+        "explainFr": "« Igama » = Nom."
+      },
+      {
+        "id": "zu-k7b6-q19",
+        "type": "multiple-choice",
+        "question": "Leaving, you wish the baby a long life:",
+        "questionFr": "En partant, tu souhaites une longue vie au bébé :",
+        "correctAnswer": "Ngikufisela impilo ende",
+        "options": [
+          "Ngikufisela impilo ende",
+          "Uhambe kahle",
+          "Ngicela okunye",
+          "Kwanele"
+        ]
+      },
+      {
+        "id": "zu-k7b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Usana\" mean?",
+        "questionFr": "Que veut dire « Usana » ?",
+        "correctAnswer": "Baby",
+        "options": [
+          "Be born",
+          "Child, baby",
+          "Baby",
+          "His / her name"
+        ],
+        "correctAnswerFr": "Bébé",
+        "optionsFr": [
+          "Naître",
+          "Enfant, bébé",
+          "Bébé",
+          "Son nom"
+        ],
+        "explain": "\"Usana\" = Baby.",
+        "explainFr": "« Usana » = Bébé."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7b-7",
+    "stageId": "zulu-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo samagama: the names test",
+    "titleFr": "Isivivinyo samagama : l'épreuve des noms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7b7-q1",
+        "type": "multiple-choice",
+        "question": "The names test. \"Isibongo\" is ...",
+        "questionFr": "L'épreuve des noms. « Isibongo », c'est ...",
+        "correctAnswer": "The clan name",
+        "options": [
+          "The clan name",
+          "A first name",
+          "A nickname",
+          "A song"
+        ],
+        "correctAnswerFr": "Le nom de clan",
+        "optionsFr": [
+          "Le nom de clan",
+          "Un prénom",
+          "Un surnom",
+          "Un chant"
+        ]
+      },
+      {
+        "id": "zu-k7b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Nkosinathi\" mean?",
+        "questionFr": "Que veut dire « Nkosinathi » ?",
+        "correctAnswer": "The Lord is with us (a name)",
+        "options": [
+          "Power, strength (a name)",
+          "Mother of kindness (a name)",
+          "It means",
+          "The Lord is with us (a name)"
+        ],
+        "correctAnswerFr": "Le Seigneur est avec nous (un prénom)",
+        "optionsFr": [
+          "Force (un prénom)",
+          "Mère de bonté (un prénom)",
+          "Il veut dire",
+          "Le Seigneur est avec nous (un prénom)"
+        ],
+        "explain": "\"Nkosinathi\" = The Lord is with us (a name).",
+        "explainFr": "« Nkosinathi » = Le Seigneur est avec nous (un prénom)."
+      },
+      {
+        "id": "zu-k7b7-m2",
+        "type": "multiple-choice",
+        "question": "Sibusiso: which word is in this name?",
+        "questionFr": "Sibusiso : quel mot est dans ce prénom ?",
+        "correctAnswer": "Isibusiso",
+        "options": [
+          "Isibusiso",
+          "Isipho",
+          "Isitulo",
+          "Isisu"
+        ]
+      },
+      {
+        "id": "zu-k7b7-m3",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Gogo's house: to the left.",
+        "explainFr": "La maison de Gogo : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Ekhaya likaGogo likwesobunxele."
+        }
+      },
+      {
+        "id": "zu-k7b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Ithemba\" mean?",
+        "questionFr": "Que veut dire « Ithemba » ?",
+        "correctAnswer": "Hope",
+        "options": [
+          "Awaited (a name)",
+          "Hope",
+          "Name",
+          "Love"
+        ],
+        "correctAnswerFr": "Espoir",
+        "optionsFr": [
+          "Attendue (un prénom)",
+          "Espoir",
+          "Nom",
+          "Amour"
+        ],
+        "explain": "\"Ithemba\" = Hope.",
+        "explainFr": "« Ithemba » = Espoir."
+      },
+      {
+        "id": "zu-k7b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hope\" in Zulu?",
+        "questionFr": "Comment dit-on « Espoir » en zoulou ?",
+        "correctAnswer": "Ithemba",
+        "options": [
+          "Isipho",
+          "Igama",
+          "Ithemba",
+          "Lindiwe"
+        ],
+        "explain": "\"Ithemba\" = Hope.",
+        "explainFr": "« Ithemba » = Espoir."
+      },
+      {
+        "id": "zu-k7b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clan name, surname\" in Zulu?",
+        "questionFr": "Comment dit-on « Nom de clan » en zoulou ?",
+        "correctAnswer": "Isibongo",
+        "options": [
+          "Isibongo",
+          "Izithakazelo",
+          "Ungubani?",
+          "Indlovu"
+        ],
+        "explain": "\"Isibongo\" = the clan name (Ndlovu, Dlamini, Zulu...): it links you to all your ancestors.",
+        "explainFr": "« Isibongo » = le nom de clan (Ndlovu, Dlamini, Zulu...) : il te relie à tous tes ancêtres."
+      },
+      {
+        "id": "zu-k7b7-m7",
+        "type": "type-answer",
+        "question": "Type \"Clan praise names\" in Zulu",
+        "questionFr": "Écris « Noms de louange du clan » en zoulou",
+        "correctAnswer": "Izithakazelo",
+        "explain": "\"Izithakazelo\" = praise names of a clan, used to greet or thank someone with great respect.",
+        "explainFr": "« Izithakazelo » = noms de louange d'un clan, pour saluer ou remercier avec grand respect."
+      },
+      {
+        "id": "zu-k7b7-m8",
+        "type": "type-answer",
+        "question": "Type \"Child, baby\" in Zulu",
+        "questionFr": "Écris « Enfant, bébé » en zoulou",
+        "correctAnswer": "Ingane",
+        "explain": "\"Ingane\" = Child, baby.",
+        "explainFr": "« Ingane » = Enfant, bébé."
+      },
+      {
+        "id": "zu-k7b7-m9",
+        "type": "multiple-choice",
+        "question": "Many girls' names start with \"No-\" (Nomsa, Nomvula). What does \"No-\" mean?",
+        "questionFr": "Beaucoup de prénoms de filles commencent par « No- ». Que veut dire « No- » ?",
+        "correctAnswer": "Mother of",
+        "options": [
+          "Mother of",
+          "Daughter of",
+          "Never",
+          "New"
+        ],
+        "correctAnswerFr": "Mère de",
+        "optionsFr": [
+          "Mère de",
+          "Fille de",
+          "Jamais",
+          "Nouveau"
+        ],
+        "explain": "Nomvula = mother of rain (born on a rainy day).",
+        "explainFr": "Nomvula = mère de la pluie (née un jour de pluie)."
+      },
+      {
+        "id": "zu-k7b7-m10",
+        "type": "type-answer",
+        "question": "Type \"Baby\" in Zulu",
+        "questionFr": "Écris « Bébé » en zoulou",
+        "correctAnswer": "Usana",
+        "explain": "\"Usana\" = Baby.",
+        "explainFr": "« Usana » = Bébé."
+      },
+      {
+        "id": "zu-k7b7-m11",
+        "type": "multiple-choice",
+        "question": "Gogo: \"Igama lakhe nguSibusiso.\" What is the baby called?",
+        "questionFr": "Gogo : « Igama lakhe nguSibusiso. » Comment s'appelle le bébé ?",
+        "correctAnswer": "Sibusiso",
+        "options": [
+          "Sibusiso",
+          "Gogo",
+          "Igama",
+          "Lakhe"
+        ]
+      },
+      {
+        "id": "zu-k7b7-m12",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Izivakashi! Letha amapuleti amane.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Izivakashi! Letha amapuleti amane. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "Four plates for the guests.",
+        "explainFr": "Quatre assiettes pour les invités.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Izivakashi! Letha amapuleti amane.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k7b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love\" in Zulu?",
+        "questionFr": "Comment dit-on « Amour » en zoulou ?",
+        "correctAnswer": "Uthando",
+        "options": [
+          "Isibusiso",
+          "Lindiwe",
+          "Uthando",
+          "Isipho"
+        ],
+        "explain": "\"Uthando\" = Love.",
+        "explainFr": "« Uthando » = Amour."
+      },
+      {
+        "id": "zu-k7b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Izithakazelo\" mean?",
+        "questionFr": "Que veut dire « Izithakazelo » ?",
+        "correctAnswer": "Clan praise names",
+        "options": [
+          "Who are you?",
+          "Clan praise names",
+          "Elephant",
+          "Clan name, surname"
+        ],
+        "correctAnswerFr": "Noms de louange du clan",
+        "optionsFr": [
+          "Qui es-tu ?",
+          "Noms de louange du clan",
+          "Éléphant",
+          "Nom de clan"
+        ],
+        "explain": "\"Izithakazelo\" = praise names of a clan, used to greet or thank someone with great respect.",
+        "explainFr": "« Izithakazelo » = noms de louange d'un clan, pour saluer ou remercier avec grand respect."
+      },
+      {
+        "id": "zu-k7b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Ugogo\" mean?",
+        "questionFr": "Que veut dire « Ugogo » ?",
+        "correctAnswer": "Grandmother",
+        "options": [
+          "Child, baby",
+          "Baby",
+          "Be born",
+          "Grandmother"
+        ],
+        "correctAnswerFr": "Grand-mère",
+        "optionsFr": [
+          "Enfant, bébé",
+          "Bébé",
+          "Naître",
+          "Grand-mère"
+        ],
+        "explain": "\"Ugogo\" = Grandmother.",
+        "explainFr": "« Ugogo » = Grand-mère."
+      },
+      {
+        "id": "zu-k7b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ancestors\" in Zulu?",
+        "questionFr": "Comment dit-on « Ancêtres » en zoulou ?",
+        "correctAnswer": "Okhokho",
+        "options": [
+          "Okhokho",
+          "Umndeni",
+          "Indlovu",
+          "Isibongo"
+        ],
+        "explain": "\"Okhokho\" = Ancestors.",
+        "explainFr": "« Okhokho » = Ancêtres."
+      },
+      {
+        "id": "zu-k7b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Lithini?\" mean?",
+        "questionFr": "Que veut dire « Lithini? » ?",
+        "correctAnswer": "What does it say?",
+        "options": [
+          "Mother of kindness (a name)",
+          "What does it say?",
+          "The Lord is with us (a name)",
+          "Blessed (a name)"
+        ],
+        "correctAnswerFr": "Que dit-il ?",
+        "optionsFr": [
+          "Mère de bonté (un prénom)",
+          "Que dit-il ?",
+          "Le Seigneur est avec nous (un prénom)",
+          "Bénie (un prénom)"
+        ],
+        "explain": "\"Lithini?\" = What does it say?",
+        "explainFr": "« Lithini? » = Que dit-il ?"
+      },
+      {
+        "id": "zu-k7b7-m18",
+        "type": "multiple-choice",
+        "question": "Nkosinathi: \"Nkosi\" = Lord, \"nathi\" = with us. The name means ...",
+        "questionFr": "Nkosinathi : « Nkosi » = Seigneur, « nathi » = avec nous. Le prénom veut dire ...",
+        "correctAnswer": "The Lord is with us",
+        "options": [
+          "The Lord is with us",
+          "Go with us",
+          "We are kings",
+          "The lion is near"
+        ],
+        "correctAnswerFr": "Le Seigneur est avec nous",
+        "optionsFr": [
+          "Le Seigneur est avec nous",
+          "Viens avec nous",
+          "Nous sommes rois",
+          "Le lion est près"
+        ]
+      },
+      {
+        "id": "zu-k7b7-q20",
+        "type": "multiple-choice",
+        "question": "Gogo: \"Uyawazi amagama ethu!\" What do you know?",
+        "questionFr": "Gogo : « Uyawazi amagama ethu ! » Que connais-tu ?",
+        "correctAnswer": "Our names and their meanings",
+        "options": [
+          "Our names and their meanings",
+          "Our money",
+          "Our roads",
+          "Our food"
+        ],
+        "correctAnswerFr": "Nos noms et leur sens",
+        "optionsFr": [
+          "Nos noms et leur sens",
+          "Notre argent",
+          "Nos routes",
+          "Notre cuisine"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zu-k7c-1",
+    "stageId": "zulu-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kwesukela! Cosu! Opening a tale",
+    "titleFr": "Kwesukela ! Cosu ! Ouvrir un conte",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7c1-q1",
+        "type": "multiple-choice",
+        "question": "At night by the fire Gogo says \"Kwesukela!\" What do the children answer?",
+        "questionFr": "La nuit près du feu, Gogo dit « Kwesukela ! » Que répondent les enfants ?",
+        "correctAnswer": "Cosu!",
+        "options": [
+          "Cosu!",
+          "Halala!",
+          "Uxolo!",
+          "Sawubona!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kwesukela!",
+          "wave": true,
+          "reply": "Cosu!"
+        }
+      },
+      {
+        "id": "zu-k7c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Inganekwane\" mean?",
+        "questionFr": "Que veut dire « Inganekwane » ?",
+        "correctAnswer": "Folk tale",
+        "options": [
+          "Folk tale",
+          "We are listening! (reply)",
+          "Story, news, matter",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Conte",
+        "optionsFr": [
+          "Conte",
+          "Nous écoutons ! (réponse)",
+          "Histoire, nouvelle",
+          "Écoutez"
+        ],
+        "explain": "\"Inganekwane\" = Folk tale.",
+        "explainFr": "« Inganekwane » = Conte."
+      },
+      {
+        "id": "zu-k7c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kwesukela\" mean?",
+        "questionFr": "Que veut dire « Kwesukela » ?",
+        "correctAnswer": "Once upon a time",
+        "options": [
+          "Once upon a time",
+          "At night",
+          "Story, news, matter",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Il était une fois",
+        "optionsFr": [
+          "Il était une fois",
+          "La nuit",
+          "Histoire, nouvelle",
+          "Écoutez"
+        ],
+        "explain": "\"Kwesukela!\" opens a tale; the listeners answer \"Cosu!\" to say: we are listening.",
+        "explainFr": "« Kwesukela ! » ouvre un conte ; les auditeurs répondent « Cosu ! » : nous écoutons."
+      },
+      {
+        "id": "zu-k7c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Cosu!\" mean?",
+        "questionFr": "Que veut dire « Cosu! » ?",
+        "correctAnswer": "We are listening! (reply)",
+        "options": [
+          "Folk tale",
+          "At night",
+          "We are listening! (reply)",
+          "Once upon a time"
+        ],
+        "correctAnswerFr": "Nous écoutons ! (réponse)",
+        "optionsFr": [
+          "Conte",
+          "La nuit",
+          "Nous écoutons ! (réponse)",
+          "Il était une fois"
+        ],
+        "explain": "\"Cosu!\" = We are listening! (reply).",
+        "explainFr": "« Cosu! » = Nous écoutons ! (réponse)."
+      },
+      {
+        "id": "zu-k7c1-q5",
+        "type": "multiple-choice",
+        "question": "When are folk tales usually told?",
+        "questionFr": "Quand raconte-t-on les contes ?",
+        "correctAnswer": "At night, after the work",
+        "options": [
+          "At night, after the work",
+          "At school only",
+          "At the market",
+          "In the taxi"
+        ],
+        "correctAnswerFr": "La nuit, après le travail",
+        "optionsFr": [
+          "La nuit, après le travail",
+          "Seulement à l'école",
+          "Au marché",
+          "Dans le taxi"
+        ]
+      },
+      {
+        "id": "zu-k7c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lalelani\" mean?",
+        "questionFr": "Que veut dire « Lalelani » ?",
+        "correctAnswer": "Listen (all of you)",
+        "options": [
+          "We are listening! (reply)",
+          "Story, news, matter",
+          "Folk tale",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Nous écoutons ! (réponse)",
+          "Histoire, nouvelle",
+          "Conte",
+          "Écoutez"
+        ],
+        "explain": "\"Lalelani\" = Listen (all of you).",
+        "explainFr": "« Lalelani » = Écoutez."
+      },
+      {
+        "id": "zu-k7c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Indaba\" mean?",
+        "questionFr": "Que veut dire « Indaba » ?",
+        "correctAnswer": "Story, news, matter",
+        "options": [
+          "Story, news, matter",
+          "Once upon a time",
+          "Listen (all of you)",
+          "We are listening! (reply)"
+        ],
+        "correctAnswerFr": "Histoire, nouvelle",
+        "optionsFr": [
+          "Histoire, nouvelle",
+          "Il était une fois",
+          "Écoutez",
+          "Nous écoutons ! (réponse)"
+        ],
+        "explain": "\"Indaba\" = Story, news, matter.",
+        "explainFr": "« Indaba » = Histoire, nouvelle."
+      },
+      {
+        "id": "zu-k7c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ebusuku\" mean?",
+        "questionFr": "Que veut dire « Ebusuku » ?",
+        "correctAnswer": "At night",
+        "options": [
+          "Listen (all of you)",
+          "We are listening! (reply)",
+          "Once upon a time",
+          "At night"
+        ],
+        "correctAnswerFr": "La nuit",
+        "optionsFr": [
+          "Écoutez",
+          "Nous écoutons ! (réponse)",
+          "Il était une fois",
+          "La nuit"
+        ],
+        "explain": "\"Ebusuku\" = At night.",
+        "explainFr": "« Ebusuku » = La nuit."
+      },
+      {
+        "id": "zu-k7c1-q9",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Night: lamp on, listen to the tale.",
+        "explainFr": "La nuit : allume la lampe, écoutons le conte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Kusebusuku. Khanyisa isibani, silalele inganekwane."
+        }
+      },
+      {
+        "id": "zu-k7c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Story, news, matter\" in Zulu?",
+        "questionFr": "Comment dit-on « Histoire, nouvelle » en zoulou ?",
+        "correctAnswer": "Indaba",
+        "options": [
+          "Inganekwane",
+          "Cosu!",
+          "Kwesukela",
+          "Indaba"
+        ],
+        "explain": "\"Indaba\" = Story, news, matter.",
+        "explainFr": "« Indaba » = Histoire, nouvelle."
+      },
+      {
+        "id": "zu-k7c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Once upon a time\" in Zulu?",
+        "questionFr": "Comment dit-on « Il était une fois » en zoulou ?",
+        "correctAnswer": "Kwesukela",
+        "options": [
+          "Kwesukela",
+          "Lalelani",
+          "Cosu!",
+          "Ebusuku"
+        ],
+        "explain": "\"Kwesukela!\" opens a tale; the listeners answer \"Cosu!\" to say: we are listening.",
+        "explainFr": "« Kwesukela ! » ouvre un conte ; les auditeurs répondent « Cosu ! » : nous écoutons."
+      },
+      {
+        "id": "zu-k7c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"We are listening! (reply)\" in Zulu?",
+        "questionFr": "Comment dit-on « Nous écoutons ! (réponse) » en zoulou ?",
+        "correctAnswer": "Cosu!",
+        "options": [
+          "Kwesukela",
+          "Cosu!",
+          "Lalelani",
+          "Indaba"
+        ],
+        "explain": "\"Cosu!\" = We are listening! (reply).",
+        "explainFr": "« Cosu! » = Nous écoutons ! (réponse)."
+      },
+      {
+        "id": "zu-k7c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Lalelani! Hlalani phansi.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Lalelani! Hlalani phansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Listen: sit down.",
+        "explainFr": "Écoutez : asseyez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Lalelani! Hlalani phansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k7c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Once upon a time\" in Zulu",
+        "questionFr": "Écris « Il était une fois » en zoulou",
+        "correctAnswer": "Kwesukela",
+        "explain": "\"Kwesukela!\" opens a tale; the listeners answer \"Cosu!\" to say: we are listening.",
+        "explainFr": "« Kwesukela ! » ouvre un conte ; les auditeurs répondent « Cosu ! » : nous écoutons."
+      },
+      {
+        "id": "zu-k7c1-q15",
+        "type": "type-answer",
+        "question": "Type \"We are listening! (reply)\" in Zulu",
+        "questionFr": "Écris « Nous écoutons ! (réponse) » en zoulou",
+        "correctAnswer": "Cosu",
+        "explain": "\"Cosu!\" = We are listening! (reply).",
+        "explainFr": "« Cosu! » = Nous écoutons ! (réponse)."
+      },
+      {
+        "id": "zu-k7c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Zulu?",
+        "questionFr": "Comment dit-on « Écoutez » en zoulou ?",
+        "correctAnswer": "Lalelani",
+        "options": [
+          "Cosu!",
+          "Ebusuku",
+          "Lalelani",
+          "Kwesukela"
+        ],
+        "explain": "\"Lalelani\" = Listen (all of you).",
+        "explainFr": "« Lalelani » = Écoutez."
+      },
+      {
+        "id": "zu-k7c1-q17",
+        "type": "multiple-choice",
+        "question": "What is an \"inganekwane\"?",
+        "questionFr": "Qu'est-ce qu'une « inganekwane » ?",
+        "correctAnswer": "A folk tale",
+        "options": [
+          "A folk tale",
+          "A song",
+          "A drum",
+          "A recipe"
+        ],
+        "correctAnswerFr": "Un conte",
+        "optionsFr": [
+          "Un conte",
+          "Un chant",
+          "Un tambour",
+          "Une recette"
+        ]
+      },
+      {
+        "id": "zu-k7c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"At night\" in Zulu?",
+        "questionFr": "Comment dit-on « La nuit » en zoulou ?",
+        "correctAnswer": "Ebusuku",
+        "options": [
+          "Kwesukela",
+          "Ebusuku",
+          "Lalelani",
+          "Inganekwane"
+        ],
+        "explain": "\"Ebusuku\" = At night.",
+        "explainFr": "« Ebusuku » = La nuit."
+      },
+      {
+        "id": "zu-k7c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Folk tale\" in Zulu?",
+        "questionFr": "Comment dit-on « Conte » en zoulou ?",
+        "correctAnswer": "Inganekwane",
+        "options": [
+          "Cosu!",
+          "Lalelani",
+          "Ebusuku",
+          "Inganekwane"
+        ],
+        "explain": "\"Inganekwane\" = Folk tale.",
+        "explainFr": "« Inganekwane » = Conte."
+      },
+      {
+        "id": "zu-k7c1-q20",
+        "type": "type-answer",
+        "question": "Type \"Folk tale\" in Zulu",
+        "questionFr": "Écris « Conte » en zoulou",
+        "correctAnswer": "Inganekwane",
+        "explain": "\"Inganekwane\" = Folk tale.",
+        "explainFr": "« Inganekwane » = Conte."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7c-2",
+    "stageId": "zulu-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Izilwane zezinganekwane: the animals of the tales",
+    "titleFr": "Izilwane zezinganekwane : les animaux des contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7c2-q1",
+        "type": "multiple-choice",
+        "question": "The king of the animals in the tale is ...",
+        "questionFr": "Le roi des animaux dans le conte, c'est ...",
+        "correctAnswer": "Ibhubesi",
+        "options": [
+          "Ibhubesi",
+          "Ufudu",
+          "Imfene",
+          "Inkukhu"
+        ]
+      },
+      {
+        "id": "zu-k7c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ibhubesi\" mean?",
+        "questionFr": "Que veut dire « Ibhubesi » ?",
+        "correctAnswer": "Lion",
+        "options": [
+          "Tortoise",
+          "Chakijana, the little trickster",
+          "Lion",
+          "Hare"
+        ],
+        "correctAnswerFr": "Lion",
+        "optionsFr": [
+          "Tortue",
+          "Chakijana, le petit malin",
+          "Lion",
+          "Lièvre"
+        ],
+        "explain": "\"Ibhubesi\" = Lion.",
+        "explainFr": "« Ibhubesi » = Lion."
+      },
+      {
+        "id": "zu-k7c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ingwenya\" mean?",
+        "questionFr": "Que veut dire « Ingwenya » ?",
+        "correctAnswer": "Crocodile",
+        "options": [
+          "Crocodile",
+          "Lion",
+          "Hare",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Crocodile",
+        "optionsFr": [
+          "Crocodile",
+          "Lion",
+          "Lièvre",
+          "Tortue"
+        ],
+        "explain": "\"Ingwenya\" = Crocodile.",
+        "explainFr": "« Ingwenya » = Crocodile."
+      },
+      {
+        "id": "zu-k7c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Imfene\" mean?",
+        "questionFr": "Que veut dire « Imfene » ?",
+        "correctAnswer": "Baboon",
+        "options": [
+          "Tortoise",
+          "Crocodile",
+          "Baboon",
+          "Chakijana, the little trickster"
+        ],
+        "correctAnswerFr": "Babouin",
+        "optionsFr": [
+          "Tortue",
+          "Crocodile",
+          "Babouin",
+          "Chakijana, le petit malin"
+        ],
+        "explain": "\"Imfene\" = Baboon.",
+        "explainFr": "« Imfene » = Babouin."
+      },
+      {
+        "id": "zu-k7c2-q5",
+        "type": "multiple-choice",
+        "question": "Who lives in the river and has big teeth?",
+        "questionFr": "Qui vit dans la rivière et a de grandes dents ?",
+        "correctAnswer": "Ingwenya",
+        "options": [
+          "Ingwenya",
+          "Ufudu",
+          "Inyoni",
+          "Ikati"
+        ]
+      },
+      {
+        "id": "zu-k7c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ufudu\" mean?",
+        "questionFr": "Que veut dire « Ufudu » ?",
+        "correctAnswer": "Tortoise",
+        "options": [
+          "Lion",
+          "Chakijana, the little trickster",
+          "Baboon",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Tortue",
+        "optionsFr": [
+          "Lion",
+          "Chakijana, le petit malin",
+          "Babouin",
+          "Tortue"
+        ],
+        "explain": "\"Ufudu\" = Tortoise.",
+        "explainFr": "« Ufudu » = Tortue."
+      },
+      {
+        "id": "zu-k7c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"UChakijana\" mean?",
+        "questionFr": "Que veut dire « UChakijana » ?",
+        "correctAnswer": "Chakijana, the little trickster",
+        "options": [
+          "Lion",
+          "Tortoise",
+          "Chakijana, the little trickster",
+          "Crocodile"
+        ],
+        "correctAnswerFr": "Chakijana, le petit malin",
+        "optionsFr": [
+          "Lion",
+          "Tortue",
+          "Chakijana, le petit malin",
+          "Crocodile"
+        ],
+        "explain": "\"UChakijana\" = the tiny clever trickster of Zulu tales (a little mongoose or weasel) who beats the big animals with his head.",
+        "explainFr": "« UChakijana » = le petit malin des contes zoulous (une petite mangouste) qui bat les gros animaux par la ruse."
+      },
+      {
+        "id": "zu-k7c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Unogwaja\" mean?",
+        "questionFr": "Que veut dire « Unogwaja » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Lion",
+          "Chakijana, the little trickster",
+          "Hare",
+          "Crocodile"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Lion",
+          "Chakijana, le petit malin",
+          "Lièvre",
+          "Crocodile"
+        ],
+        "explain": "\"Unogwaja\" = Hare.",
+        "explainFr": "« Unogwaja » = Lièvre."
+      },
+      {
+        "id": "zu-k7c2-q9",
+        "type": "multiple-choice",
+        "question": "UChakijana is very small. How does he win?",
+        "questionFr": "UChakijana est tout petit. Comment gagne-t-il ?",
+        "correctAnswer": "By being clever",
+        "options": [
+          "By being clever",
+          "By being strong",
+          "By running away",
+          "By crying"
+        ],
+        "correctAnswerFr": "Par la ruse",
+        "optionsFr": [
+          "Par la ruse",
+          "Par la force",
+          "En fuyant",
+          "En pleurant"
+        ]
+      },
+      {
+        "id": "zu-k7c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chakijana, the little trickster\" in Zulu?",
+        "questionFr": "Comment dit-on « Chakijana, le petit malin » en zoulou ?",
+        "correctAnswer": "UChakijana",
+        "options": [
+          "Unogwaja",
+          "UChakijana",
+          "Ingwenya",
+          "Imfene"
+        ],
+        "explain": "\"UChakijana\" = the tiny clever trickster of Zulu tales (a little mongoose or weasel) who beats the big animals with his head.",
+        "explainFr": "« UChakijana » = le petit malin des contes zoulous (une petite mangouste) qui bat les gros animaux par la ruse."
+      },
+      {
+        "id": "zu-k7c2-q11",
+        "type": "type-answer",
+        "question": "Type \"Crocodile\" in Zulu",
+        "questionFr": "Écris « Crocodile » en zoulou",
+        "correctAnswer": "Ingwenya",
+        "explain": "\"Ingwenya\" = Crocodile.",
+        "explainFr": "« Ingwenya » = Crocodile."
+      },
+      {
+        "id": "zu-k7c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baboon\" in Zulu?",
+        "questionFr": "Comment dit-on « Babouin » en zoulou ?",
+        "correctAnswer": "Imfene",
+        "options": [
+          "Ingwenya",
+          "Imfene",
+          "Ibhubesi",
+          "Ufudu"
+        ],
+        "explain": "\"Imfene\" = Baboon.",
+        "explainFr": "« Imfene » = Babouin."
+      },
+      {
+        "id": "zu-k7c2-q13",
+        "type": "multiple-choice",
+        "question": "Which animal carries its house on its back?",
+        "questionFr": "Quel animal porte sa maison sur son dos ?",
+        "correctAnswer": "Ufudu",
+        "options": [
+          "Ufudu",
+          "Imfene",
+          "Ibhubesi",
+          "Unogwaja"
+        ]
+      },
+      {
+        "id": "zu-k7c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Crocodile\" in Zulu?",
+        "questionFr": "Comment dit-on « Crocodile » en zoulou ?",
+        "correctAnswer": "Ingwenya",
+        "options": [
+          "Ingwenya",
+          "Unogwaja",
+          "Imfene",
+          "UChakijana"
+        ],
+        "explain": "\"Ingwenya\" = Crocodile.",
+        "explainFr": "« Ingwenya » = Crocodile."
+      },
+      {
+        "id": "zu-k7c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lion\" in Zulu?",
+        "questionFr": "Comment dit-on « Lion » en zoulou ?",
+        "correctAnswer": "Ibhubesi",
+        "options": [
+          "Unogwaja",
+          "Ibhubesi",
+          "Ingwenya",
+          "UChakijana"
+        ],
+        "explain": "\"Ibhubesi\" = Lion.",
+        "explainFr": "« Ibhubesi » = Lion."
+      },
+      {
+        "id": "zu-k7c2-q16",
+        "type": "type-answer",
+        "question": "Type \"Lion\" in Zulu",
+        "questionFr": "Écris « Lion » en zoulou",
+        "correctAnswer": "Ibhubesi",
+        "explain": "\"Ibhubesi\" = Lion.",
+        "explainFr": "« Ibhubesi » = Lion."
+      },
+      {
+        "id": "zu-k7c2-q17",
+        "type": "multiple-choice",
+        "question": "Gogo: \"Imfene iyahleka!\" What does the baboon do?",
+        "questionFr": "Gogo : « Imfene iyahleka ! » Que fait le babouin ?",
+        "correctAnswer": "It laughs",
+        "options": [
+          "It laughs",
+          "It sleeps",
+          "It cooks",
+          "It swims"
+        ],
+        "correctAnswerFr": "Il rit",
+        "optionsFr": [
+          "Il rit",
+          "Il dort",
+          "Il cuisine",
+          "Il nage"
+        ]
+      },
+      {
+        "id": "zu-k7c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Zulu?",
+        "questionFr": "Comment dit-on « Lièvre » en zoulou ?",
+        "correctAnswer": "Unogwaja",
+        "options": [
+          "Ingwenya",
+          "Imfene",
+          "Unogwaja",
+          "UChakijana"
+        ],
+        "explain": "\"Unogwaja\" = Hare.",
+        "explainFr": "« Unogwaja » = Lièvre."
+      },
+      {
+        "id": "zu-k7c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tortoise\" in Zulu?",
+        "questionFr": "Comment dit-on « Tortue » en zoulou ?",
+        "correctAnswer": "Ufudu",
+        "options": [
+          "Ufudu",
+          "Unogwaja",
+          "Ibhubesi",
+          "Ingwenya"
+        ],
+        "explain": "\"Ufudu\" = Tortoise.",
+        "explainFr": "« Ufudu » = Tortue."
+      },
+      {
+        "id": "zu-k7c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Baboon\" in Zulu",
+        "questionFr": "Écris « Babouin » en zoulou",
+        "correctAnswer": "Imfene",
+        "explain": "\"Imfene\" = Baboon.",
+        "explainFr": "« Imfene » = Babouin."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7c-3",
+    "stageId": "zulu-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "UChakijana nebhubesi: Chakijana and the lion",
+    "titleFr": "UChakijana nebhubesi : Chakijana et le lion",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7c3-q1",
+        "type": "multiple-choice",
+        "question": "Gogo: \"Ibhubesi lifuna ukubamba uChakijana.\" What does the lion want?",
+        "questionFr": "Gogo : « Ibhubesi lifuna ukubamba uChakijana. » Que veut le lion ?",
+        "correctAnswer": "To catch Chakijana",
+        "options": [
+          "To catch Chakijana",
+          "To help Chakijana",
+          "To sing",
+          "To sleep"
+        ],
+        "correctAnswerFr": "Attraper Chakijana",
+        "optionsFr": [
+          "Attraper Chakijana",
+          "Aider Chakijana",
+          "Chanter",
+          "Dormir"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ibhubesi lifuna ukubamba uChakijana."
+        }
+      },
+      {
+        "id": "zu-k7c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ubuhlakani\" mean?",
+        "questionFr": "Que veut dire « Ubuhlakani » ?",
+        "correctAnswer": "Cleverness",
+        "options": [
+          "Cleverness",
+          "Trick, deceive",
+          "Run away",
+          "Catch"
+        ],
+        "correctAnswerFr": "Ruse, intelligence",
+        "optionsFr": [
+          "Ruse, intelligence",
+          "Tromper",
+          "S'enfuir",
+          "Attraper"
+        ],
+        "explain": "\"Ubuhlakani\" = Cleverness.",
+        "explainFr": "« Ubuhlakani » = Ruse, intelligence."
+      },
+      {
+        "id": "zu-k7c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Amandla\" mean?",
+        "questionFr": "Que veut dire « Amandla » ?",
+        "correctAnswer": "Strength, power",
+        "options": [
+          "Strength, power",
+          "Catch",
+          "Run away",
+          "Trick, deceive"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Attraper",
+          "S'enfuir",
+          "Tromper"
+        ],
+        "explain": "\"Amandla\" = Strength, power.",
+        "explainFr": "« Amandla » = Force."
+      },
+      {
+        "id": "zu-k7c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Khohlisa\" mean?",
+        "questionFr": "Que veut dire « Khohlisa » ?",
+        "correctAnswer": "Trick, deceive",
+        "options": [
+          "Cleverness",
+          "Run away",
+          "Trick, deceive",
+          "Lesson, moral"
+        ],
+        "correctAnswerFr": "Tromper",
+        "optionsFr": [
+          "Ruse, intelligence",
+          "S'enfuir",
+          "Tromper",
+          "Leçon, morale"
+        ],
+        "explain": "\"Khohlisa\" = Trick, deceive.",
+        "explainFr": "« Khohlisa » = Tromper."
+      },
+      {
+        "id": "zu-k7c3-q5",
+        "type": "multiple-choice",
+        "question": "Chakijana tells the lion: \"Ngizokunika inyama eningi, ngilandele!\" Then he hides. What did he do?",
+        "questionFr": "Chakijana dit au lion : « Ngizokunika inyama eningi, ngilandele ! » Puis il se cache. Qu'a-t-il fait ?",
+        "correctAnswer": "He tricked the lion",
+        "options": [
+          "He tricked the lion",
+          "He fed the lion",
+          "He fought the lion",
+          "He cried"
+        ],
+        "correctAnswerFr": "Il a trompé le lion",
+        "optionsFr": [
+          "Il a trompé le lion",
+          "Il a nourri le lion",
+          "Il a combattu le lion",
+          "Il a pleuré"
+        ]
+      },
+      {
+        "id": "zu-k7c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bamba\" mean?",
+        "questionFr": "Que veut dire « Bamba » ?",
+        "correctAnswer": "Catch",
+        "options": [
+          "Catch",
+          "Run away",
+          "Strength, power",
+          "Trick, deceive"
+        ],
+        "correctAnswerFr": "Attraper",
+        "optionsFr": [
+          "Attraper",
+          "S'enfuir",
+          "Force",
+          "Tromper"
+        ],
+        "explain": "\"Bamba\" = Catch.",
+        "explainFr": "« Bamba » = Attraper."
+      },
+      {
+        "id": "zu-k7c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Baleka\" mean?",
+        "questionFr": "Que veut dire « Baleka » ?",
+        "correctAnswer": "Run away",
+        "options": [
+          "Strength, power",
+          "Run away",
+          "Cleverness",
+          "Catch"
+        ],
+        "correctAnswerFr": "S'enfuir",
+        "optionsFr": [
+          "Force",
+          "S'enfuir",
+          "Ruse, intelligence",
+          "Attraper"
+        ],
+        "explain": "\"Baleka\" = Run away.",
+        "explainFr": "« Baleka » = S'enfuir."
+      },
+      {
+        "id": "zu-k7c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Isifundo\" mean?",
+        "questionFr": "Que veut dire « Isifundo » ?",
+        "correctAnswer": "Lesson, moral",
+        "options": [
+          "Catch",
+          "Lesson, moral",
+          "Run away",
+          "Cleverness"
+        ],
+        "correctAnswerFr": "Leçon, morale",
+        "optionsFr": [
+          "Attraper",
+          "Leçon, morale",
+          "S'enfuir",
+          "Ruse, intelligence"
+        ],
+        "explain": "\"Isifundo\" = Lesson, moral.",
+        "explainFr": "« Isifundo » = Leçon, morale."
+      },
+      {
+        "id": "zu-k7c3-q9",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Chakijana runs away: to the right!",
+        "explainFr": "Chakijana s'enfuit : à droite !",
+        "place": {
+          "kind": "road",
+          "line": "UChakijana ubaleka! Jikela kwesokudla!"
+        }
+      },
+      {
+        "id": "zu-k7c3-q10",
+        "type": "type-answer",
+        "question": "Type \"Trick, deceive\" in Zulu",
+        "questionFr": "Écris « Tromper » en zoulou",
+        "correctAnswer": "Khohlisa",
+        "explain": "\"Khohlisa\" = Trick, deceive.",
+        "explainFr": "« Khohlisa » = Tromper."
+      },
+      {
+        "id": "zu-k7c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Strength, power\" in Zulu",
+        "questionFr": "Écris « Force » en zoulou",
+        "correctAnswer": "Amandla",
+        "explain": "\"Amandla\" = Strength, power.",
+        "explainFr": "« Amandla » = Force."
+      },
+      {
+        "id": "zu-k7c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Catch\" in Zulu?",
+        "questionFr": "Comment dit-on « Attraper » en zoulou ?",
+        "correctAnswer": "Bamba",
+        "options": [
+          "Isifundo",
+          "Khohlisa",
+          "Amandla",
+          "Bamba"
+        ],
+        "explain": "\"Bamba\" = Catch.",
+        "explainFr": "« Bamba » = Attraper."
+      },
+      {
+        "id": "zu-k7c3-q13",
+        "type": "multiple-choice",
+        "question": "The moral: \"Ubuhlakani budlula amandla.\" What does it say?",
+        "questionFr": "La morale : « Ubuhlakani budlula amandla. » Que dit-elle ?",
+        "correctAnswer": "Cleverness beats strength",
+        "options": [
+          "Cleverness beats strength",
+          "Strength beats everything",
+          "Lions are kind",
+          "Never run"
+        ],
+        "correctAnswerFr": "La ruse bat la force",
+        "optionsFr": [
+          "La ruse bat la force",
+          "La force bat tout",
+          "Les lions sont gentils",
+          "Ne cours jamais"
+        ]
+      },
+      {
+        "id": "zu-k7c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Trick, deceive\" in Zulu?",
+        "questionFr": "Comment dit-on « Tromper » en zoulou ?",
+        "correctAnswer": "Khohlisa",
+        "options": [
+          "Khohlisa",
+          "Amandla",
+          "Ubuhlakani",
+          "Bamba"
+        ],
+        "explain": "\"Khohlisa\" = Trick, deceive.",
+        "explainFr": "« Khohlisa » = Tromper."
+      },
+      {
+        "id": "zu-k7c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Cleverness\" in Zulu",
+        "questionFr": "Écris « Ruse, intelligence » en zoulou",
+        "correctAnswer": "Ubuhlakani",
+        "explain": "\"Ubuhlakani\" = Cleverness.",
+        "explainFr": "« Ubuhlakani » = Ruse, intelligence."
+      },
+      {
+        "id": "zu-k7c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cleverness\" in Zulu?",
+        "questionFr": "Comment dit-on « Ruse, intelligence » en zoulou ?",
+        "correctAnswer": "Ubuhlakani",
+        "options": [
+          "Khohlisa",
+          "Amandla",
+          "Ubuhlakani",
+          "Bamba"
+        ],
+        "explain": "\"Ubuhlakani\" = Cleverness.",
+        "explainFr": "« Ubuhlakani » = Ruse, intelligence."
+      },
+      {
+        "id": "zu-k7c3-q17",
+        "type": "multiple-choice",
+        "question": "What is the \"isifundo\" of a tale?",
+        "questionFr": "Qu'est-ce que l'« isifundo » d'un conte ?",
+        "correctAnswer": "Its lesson",
+        "options": [
+          "Its lesson",
+          "Its price",
+          "Its drum",
+          "Its name"
+        ],
+        "correctAnswerFr": "Sa leçon",
+        "optionsFr": [
+          "Sa leçon",
+          "Son prix",
+          "Son tambour",
+          "Son nom"
+        ]
+      },
+      {
+        "id": "zu-k7c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lesson, moral\" in Zulu?",
+        "questionFr": "Comment dit-on « Leçon, morale » en zoulou ?",
+        "correctAnswer": "Isifundo",
+        "options": [
+          "Bamba",
+          "Isifundo",
+          "Baleka",
+          "Khohlisa"
+        ],
+        "explain": "\"Isifundo\" = Lesson, moral.",
+        "explainFr": "« Isifundo » = Leçon, morale."
+      },
+      {
+        "id": "zu-k7c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength, power\" in Zulu?",
+        "questionFr": "Comment dit-on « Force » en zoulou ?",
+        "correctAnswer": "Amandla",
+        "options": [
+          "Baleka",
+          "Amandla",
+          "Khohlisa",
+          "Bamba"
+        ],
+        "explain": "\"Amandla\" = Strength, power.",
+        "explainFr": "« Amandla » = Force."
+      },
+      {
+        "id": "zu-k7c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Run away\" in Zulu?",
+        "questionFr": "Comment dit-on « S'enfuir » en zoulou ?",
+        "correctAnswer": "Baleka",
+        "options": [
+          "Amandla",
+          "Bamba",
+          "Khohlisa",
+          "Baleka"
+        ],
+        "explain": "\"Baleka\" = Run away.",
+        "explainFr": "« Baleka » = S'enfuir."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7c-4",
+    "stageId": "zulu-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Cosu cosu iyaphela: ending a tale",
+    "titleFr": "Cosu cosu iyaphela : finir un conte",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7c4-q1",
+        "type": "multiple-choice",
+        "question": "Gogo finishes the tale. What does she say?",
+        "questionFr": "Gogo finit le conte. Que dit-elle ?",
+        "correctAnswer": "Cosu cosu iyaphela",
+        "options": [
+          "Cosu cosu iyaphela",
+          "Kwesukela",
+          "Sawubona",
+          "Ngicela ukwehla lapha"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Cosu cosu iyaphela!",
+          "wave": true,
+          "reply": "Ngiyabonga, Gogo!"
+        }
+      },
+      {
+        "id": "zu-k7c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Cosu cosu iyaphela\" mean?",
+        "questionFr": "Que veut dire « Cosu cosu iyaphela » ?",
+        "correctAnswer": "And so the story ends",
+        "options": [
+          "Tell me",
+          "Tell (a story), chat",
+          "And so the story ends",
+          "Again, also"
+        ],
+        "correctAnswerFr": "Et ainsi finit le conte",
+        "optionsFr": [
+          "Raconte-moi",
+          "Raconter",
+          "Et ainsi finit le conte",
+          "Encore, aussi"
+        ],
+        "explain": "\"Cosu cosu iyaphela\" = the tale is finished: how a Zulu folk tale ends.",
+        "explainFr": "« Cosu cosu iyaphela » = le conte est fini : ainsi se termine un conte zoulou."
+      },
+      {
+        "id": "zu-k7c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Xoxa\" mean?",
+        "questionFr": "Que veut dire « Xoxa » ?",
+        "correctAnswer": "Tell (a story), chat",
+        "options": [
+          "Again, also",
+          "Tell (a story), chat",
+          "Tell me",
+          "Something nice"
+        ],
+        "correctAnswerFr": "Raconter",
+        "optionsFr": [
+          "Encore, aussi",
+          "Raconter",
+          "Raconte-moi",
+          "Quelque chose de bien"
+        ],
+        "explain": "\"Xoxa\" = Tell (a story), chat.",
+        "explainFr": "« Xoxa » = Raconter."
+      },
+      {
+        "id": "zu-k7c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ngixoxele\" mean?",
+        "questionFr": "Que veut dire « Ngixoxele » ?",
+        "correctAnswer": "Tell me",
+        "options": [
+          "Again, also",
+          "Tell me",
+          "At the end",
+          "Something nice"
+        ],
+        "correctAnswerFr": "Raconte-moi",
+        "optionsFr": [
+          "Encore, aussi",
+          "Raconte-moi",
+          "À la fin",
+          "Quelque chose de bien"
+        ],
+        "explain": "\"Ngixoxele\" = Tell me.",
+        "explainFr": "« Ngixoxele » = Raconte-moi."
+      },
+      {
+        "id": "zu-k7c4-q5",
+        "type": "multiple-choice",
+        "question": "Sipho loved it: \"Gogo, ngixoxele futhi!\" What does he want?",
+        "questionFr": "Sipho a adoré : « Gogo, ngixoxele futhi ! » Que veut-il ?",
+        "correctAnswer": "Another story",
+        "options": [
+          "Another story",
+          "Food",
+          "Sleep",
+          "Money"
+        ],
+        "correctAnswerFr": "Une autre histoire",
+        "optionsFr": [
+          "Une autre histoire",
+          "À manger",
+          "Dormir",
+          "De l'argent"
+        ]
+      },
+      {
+        "id": "zu-k7c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Futhi\" mean?",
+        "questionFr": "Que veut dire « Futhi » ?",
+        "correctAnswer": "Again, also",
+        "options": [
+          "At the end",
+          "Again, also",
+          "And so the story ends",
+          "Something nice"
+        ],
+        "correctAnswerFr": "Encore, aussi",
+        "optionsFr": [
+          "À la fin",
+          "Encore, aussi",
+          "Et ainsi finit le conte",
+          "Quelque chose de bien"
+        ],
+        "explain": "\"Futhi\" = Again, also.",
+        "explainFr": "« Futhi » = Encore, aussi."
+      },
+      {
+        "id": "zu-k7c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Okumnandi\" mean?",
+        "questionFr": "Que veut dire « Okumnandi » ?",
+        "correctAnswer": "Something nice",
+        "options": [
+          "And so the story ends",
+          "At the end",
+          "Again, also",
+          "Something nice"
+        ],
+        "correctAnswerFr": "Quelque chose de bien",
+        "optionsFr": [
+          "Et ainsi finit le conte",
+          "À la fin",
+          "Encore, aussi",
+          "Quelque chose de bien"
+        ],
+        "explain": "\"Okumnandi\" = Something nice.",
+        "explainFr": "« Okumnandi » = Quelque chose de bien."
+      },
+      {
+        "id": "zu-k7c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ekugcineni\" mean?",
+        "questionFr": "Que veut dire « Ekugcineni » ?",
+        "correctAnswer": "At the end",
+        "options": [
+          "Something nice",
+          "At the end",
+          "Tell (a story), chat",
+          "Tell me"
+        ],
+        "correctAnswerFr": "À la fin",
+        "optionsFr": [
+          "Quelque chose de bien",
+          "À la fin",
+          "Raconter",
+          "Raconte-moi"
+        ],
+        "explain": "\"Ekugcineni\" = At the end.",
+        "explainFr": "« Ekugcineni » = À la fin."
+      },
+      {
+        "id": "zu-k7c4-q9",
+        "type": "multiple-choice",
+        "question": "Now YOU tell a tale. How do you start?",
+        "questionFr": "Maintenant, c'est TOI qui racontes. Comment commences-tu ?",
+        "correctAnswer": "Kwesukela!",
+        "options": [
+          "Kwesukela!",
+          "Cosu cosu iyaphela!",
+          "Halala!",
+          "Uxolo!"
+        ]
+      },
+      {
+        "id": "zu-k7c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Tell (a story), chat\" in Zulu",
+        "questionFr": "Écris « Raconter » en zoulou",
+        "correctAnswer": "Xoxa",
+        "explain": "\"Xoxa\" = Tell (a story), chat.",
+        "explainFr": "« Xoxa » = Raconter."
+      },
+      {
+        "id": "zu-k7c4-q11",
+        "type": "type-answer",
+        "question": "Type \"Tell me\" in Zulu",
+        "questionFr": "Écris « Raconte-moi » en zoulou",
+        "correctAnswer": "Ngixoxele",
+        "explain": "\"Ngixoxele\" = Tell me.",
+        "explainFr": "« Ngixoxele » = Raconte-moi."
+      },
+      {
+        "id": "zu-k7c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Again, also\" in Zulu?",
+        "questionFr": "Comment dit-on « Encore, aussi » en zoulou ?",
+        "correctAnswer": "Futhi",
+        "options": [
+          "Futhi",
+          "Xoxa",
+          "Cosu cosu iyaphela",
+          "Ngixoxele"
+        ],
+        "explain": "\"Futhi\" = Again, also.",
+        "explainFr": "« Futhi » = Encore, aussi."
+      },
+      {
+        "id": "zu-k7c4-q13",
+        "type": "type-answer",
+        "question": "The children answer your opening. Type their reply.",
+        "questionFr": "Les enfants répondent à ton ouverture. Écris leur réponse.",
+        "correctAnswer": "Cosu"
+      },
+      {
+        "id": "zu-k7c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell (a story), chat\" in Zulu?",
+        "questionFr": "Comment dit-on « Raconter » en zoulou ?",
+        "correctAnswer": "Xoxa",
+        "options": [
+          "Okumnandi",
+          "Ngixoxele",
+          "Xoxa",
+          "Ekugcineni"
+        ],
+        "explain": "\"Xoxa\" = Tell (a story), chat.",
+        "explainFr": "« Xoxa » = Raconter."
+      },
+      {
+        "id": "zu-k7c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"At the end\" in Zulu?",
+        "questionFr": "Comment dit-on « À la fin » en zoulou ?",
+        "correctAnswer": "Ekugcineni",
+        "options": [
+          "Ekugcineni",
+          "Ngixoxele",
+          "Cosu cosu iyaphela",
+          "Futhi"
+        ],
+        "explain": "\"Ekugcineni\" = At the end.",
+        "explainFr": "« Ekugcineni » = À la fin."
+      },
+      {
+        "id": "zu-k7c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Something nice\" in Zulu?",
+        "questionFr": "Comment dit-on « Quelque chose de bien » en zoulou ?",
+        "correctAnswer": "Okumnandi",
+        "options": [
+          "Okumnandi",
+          "Ngixoxele",
+          "Xoxa",
+          "Ekugcineni"
+        ],
+        "explain": "\"Okumnandi\" = Something nice.",
+        "explainFr": "« Okumnandi » = Quelque chose de bien."
+      },
+      {
+        "id": "zu-k7c4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"Inganekwane yakho imnandi! Gida!\"",
+        "questionFr": "Fais ce que dit Themba : « Inganekwane yakho imnandi! Gida! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Your tale was great: dance!",
+        "explainFr": "Ton conte était super : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Inganekwane yakho imnandi! Gida!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "zu-k7c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"And so the story ends\" in Zulu?",
+        "questionFr": "Comment dit-on « Et ainsi finit le conte » en zoulou ?",
+        "correctAnswer": "Cosu cosu iyaphela",
+        "options": [
+          "Cosu cosu iyaphela",
+          "Ngixoxele",
+          "Futhi",
+          "Okumnandi"
+        ],
+        "explain": "\"Cosu cosu iyaphela\" = the tale is finished: how a Zulu folk tale ends.",
+        "explainFr": "« Cosu cosu iyaphela » = le conte est fini : ainsi se termine un conte zoulou."
+      },
+      {
+        "id": "zu-k7c4-q19",
+        "type": "type-answer",
+        "question": "Type \"And so the story ends\" in Zulu",
+        "questionFr": "Écris « Et ainsi finit le conte » en zoulou",
+        "correctAnswer": "Cosu cosu iyaphela",
+        "explain": "\"Cosu cosu iyaphela\" = the tale is finished: how a Zulu folk tale ends.",
+        "explainFr": "« Cosu cosu iyaphela » = le conte est fini : ainsi se termine un conte zoulou."
+      },
+      {
+        "id": "zu-k7c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell me\" in Zulu?",
+        "questionFr": "Comment dit-on « Raconte-moi » en zoulou ?",
+        "correctAnswer": "Ngixoxele",
+        "options": [
+          "Ekugcineni",
+          "Cosu cosu iyaphela",
+          "Ngixoxele",
+          "Okumnandi"
+        ],
+        "explain": "\"Ngixoxele\" = Tell me.",
+        "explainFr": "« Ngixoxele » = Raconte-moi."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7c-5",
+    "stageId": "zulu-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the tales chest",
+    "titleFr": "Révision : le coffre des contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7c5-q1",
+        "type": "type-answer",
+        "question": "Type \"Strength, power\" in Zulu",
+        "questionFr": "Écris « Force » en zoulou",
+        "correctAnswer": "Amandla",
+        "explain": "\"Amandla\" = Strength, power.",
+        "explainFr": "« Amandla » = Force."
+      },
+      {
+        "id": "zu-k7c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Something nice\" in Zulu?",
+        "questionFr": "Comment dit-on « Quelque chose de bien » en zoulou ?",
+        "correctAnswer": "Okumnandi",
+        "options": [
+          "Okumnandi",
+          "Ngixoxele",
+          "Xoxa",
+          "Ekugcineni"
+        ],
+        "explain": "\"Okumnandi\" = Something nice.",
+        "explainFr": "« Okumnandi » = Quelque chose de bien."
+      },
+      {
+        "id": "zu-k7c5-q3",
+        "type": "type-answer",
+        "question": "The children answer your opening. Type their reply.",
+        "questionFr": "Les enfants répondent à ton ouverture. Écris leur réponse.",
+        "correctAnswer": "Cosu"
+      },
+      {
+        "id": "zu-k7c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"UChakijana\" mean?",
+        "questionFr": "Que veut dire « UChakijana » ?",
+        "correctAnswer": "Chakijana, the little trickster",
+        "options": [
+          "Lion",
+          "Tortoise",
+          "Chakijana, the little trickster",
+          "Crocodile"
+        ],
+        "correctAnswerFr": "Chakijana, le petit malin",
+        "optionsFr": [
+          "Lion",
+          "Tortue",
+          "Chakijana, le petit malin",
+          "Crocodile"
+        ],
+        "explain": "\"UChakijana\" = the tiny clever trickster of Zulu tales (a little mongoose or weasel) who beats the big animals with his head.",
+        "explainFr": "« UChakijana » = le petit malin des contes zoulous (une petite mangouste) qui bat les gros animaux par la ruse."
+      },
+      {
+        "id": "zu-k7c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kwesukela\" mean?",
+        "questionFr": "Que veut dire « Kwesukela » ?",
+        "correctAnswer": "Once upon a time",
+        "options": [
+          "Once upon a time",
+          "At night",
+          "Story, news, matter",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Il était une fois",
+        "optionsFr": [
+          "Il était une fois",
+          "La nuit",
+          "Histoire, nouvelle",
+          "Écoutez"
+        ],
+        "explain": "\"Kwesukela!\" opens a tale; the listeners answer \"Cosu!\" to say: we are listening.",
+        "explainFr": "« Kwesukela ! » ouvre un conte ; les auditeurs répondent « Cosu ! » : nous écoutons."
+      },
+      {
+        "id": "zu-k7c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ebusuku\" mean?",
+        "questionFr": "Que veut dire « Ebusuku » ?",
+        "correctAnswer": "At night",
+        "options": [
+          "Listen (all of you)",
+          "We are listening! (reply)",
+          "Once upon a time",
+          "At night"
+        ],
+        "correctAnswerFr": "La nuit",
+        "optionsFr": [
+          "Écoutez",
+          "Nous écoutons ! (réponse)",
+          "Il était une fois",
+          "La nuit"
+        ],
+        "explain": "\"Ebusuku\" = At night.",
+        "explainFr": "« Ebusuku » = La nuit."
+      },
+      {
+        "id": "zu-k7c5-q7",
+        "type": "multiple-choice",
+        "question": "The moral: \"Ubuhlakani budlula amandla.\" What does it say?",
+        "questionFr": "La morale : « Ubuhlakani budlula amandla. » Que dit-elle ?",
+        "correctAnswer": "Cleverness beats strength",
+        "options": [
+          "Cleverness beats strength",
+          "Strength beats everything",
+          "Lions are kind",
+          "Never run"
+        ],
+        "correctAnswerFr": "La ruse bat la force",
+        "optionsFr": [
+          "La ruse bat la force",
+          "La force bat tout",
+          "Les lions sont gentils",
+          "Ne cours jamais"
+        ]
+      },
+      {
+        "id": "zu-k7c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"We are listening! (reply)\" in Zulu?",
+        "questionFr": "Comment dit-on « Nous écoutons ! (réponse) » en zoulou ?",
+        "correctAnswer": "Cosu!",
+        "options": [
+          "Kwesukela",
+          "Cosu!",
+          "Lalelani",
+          "Indaba"
+        ],
+        "explain": "\"Cosu!\" = We are listening! (reply).",
+        "explainFr": "« Cosu! » = Nous écoutons ! (réponse)."
+      },
+      {
+        "id": "zu-k7c5-q9",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Chakijana runs away: to the right!",
+        "explainFr": "Chakijana s'enfuit : à droite !",
+        "place": {
+          "kind": "road",
+          "line": "UChakijana ubaleka! Jikela kwesokudla!"
+        }
+      },
+      {
+        "id": "zu-k7c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Catch\" in Zulu?",
+        "questionFr": "Comment dit-on « Attraper » en zoulou ?",
+        "correctAnswer": "Bamba",
+        "options": [
+          "Isifundo",
+          "Khohlisa",
+          "Amandla",
+          "Bamba"
+        ],
+        "explain": "\"Bamba\" = Catch.",
+        "explainFr": "« Bamba » = Attraper."
+      },
+      {
+        "id": "zu-k7c5-q11",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Night: lamp on, listen to the tale.",
+        "explainFr": "La nuit : allume la lampe, écoutons le conte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Kusebusuku. Khanyisa isibani, silalele inganekwane."
+        }
+      },
+      {
+        "id": "zu-k7c5-q12",
+        "type": "type-answer",
+        "question": "Type \"Tell (a story), chat\" in Zulu",
+        "questionFr": "Écris « Raconter » en zoulou",
+        "correctAnswer": "Xoxa",
+        "explain": "\"Xoxa\" = Tell (a story), chat.",
+        "explainFr": "« Xoxa » = Raconter."
+      },
+      {
+        "id": "zu-k7c5-q13",
+        "type": "type-answer",
+        "question": "Type \"Lion\" in Zulu",
+        "questionFr": "Écris « Lion » en zoulou",
+        "correctAnswer": "Ibhubesi",
+        "explain": "\"Ibhubesi\" = Lion.",
+        "explainFr": "« Ibhubesi » = Lion."
+      },
+      {
+        "id": "zu-k7c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Unogwaja\" mean?",
+        "questionFr": "Que veut dire « Unogwaja » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Lion",
+          "Chakijana, the little trickster",
+          "Hare",
+          "Crocodile"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Lion",
+          "Chakijana, le petit malin",
+          "Lièvre",
+          "Crocodile"
+        ],
+        "explain": "\"Unogwaja\" = Hare.",
+        "explainFr": "« Unogwaja » = Lièvre."
+      },
+      {
+        "id": "zu-k7c5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Lalelani\" mean?",
+        "questionFr": "Que veut dire « Lalelani » ?",
+        "correctAnswer": "Listen (all of you)",
+        "options": [
+          "We are listening! (reply)",
+          "Story, news, matter",
+          "Folk tale",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Nous écoutons ! (réponse)",
+          "Histoire, nouvelle",
+          "Conte",
+          "Écoutez"
+        ],
+        "explain": "\"Lalelani\" = Listen (all of you).",
+        "explainFr": "« Lalelani » = Écoutez."
+      },
+      {
+        "id": "zu-k7c5-q16",
+        "type": "type-answer",
+        "question": "Type \"Cleverness\" in Zulu",
+        "questionFr": "Écris « Ruse, intelligence » en zoulou",
+        "correctAnswer": "Ubuhlakani",
+        "explain": "\"Ubuhlakani\" = Cleverness.",
+        "explainFr": "« Ubuhlakani » = Ruse, intelligence."
+      },
+      {
+        "id": "zu-k7c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ngixoxele\" mean?",
+        "questionFr": "Que veut dire « Ngixoxele » ?",
+        "correctAnswer": "Tell me",
+        "options": [
+          "Again, also",
+          "Tell me",
+          "At the end",
+          "Something nice"
+        ],
+        "correctAnswerFr": "Raconte-moi",
+        "optionsFr": [
+          "Encore, aussi",
+          "Raconte-moi",
+          "À la fin",
+          "Quelque chose de bien"
+        ],
+        "explain": "\"Ngixoxele\" = Tell me.",
+        "explainFr": "« Ngixoxele » = Raconte-moi."
+      },
+      {
+        "id": "zu-k7c5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tortoise\" in Zulu?",
+        "questionFr": "Comment dit-on « Tortue » en zoulou ?",
+        "correctAnswer": "Ufudu",
+        "options": [
+          "Ufudu",
+          "Unogwaja",
+          "Ibhubesi",
+          "Ingwenya"
+        ],
+        "explain": "\"Ufudu\" = Tortoise.",
+        "explainFr": "« Ufudu » = Tortue."
+      },
+      {
+        "id": "zu-k7c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Ufudu\" mean?",
+        "questionFr": "Que veut dire « Ufudu » ?",
+        "correctAnswer": "Tortoise",
+        "options": [
+          "Lion",
+          "Chakijana, the little trickster",
+          "Baboon",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Tortue",
+        "optionsFr": [
+          "Lion",
+          "Chakijana, le petit malin",
+          "Babouin",
+          "Tortue"
+        ],
+        "explain": "\"Ufudu\" = Tortoise.",
+        "explainFr": "« Ufudu » = Tortue."
+      },
+      {
+        "id": "zu-k7c5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"Inganekwane yakho imnandi! Gida!\"",
+        "questionFr": "Fais ce que dit Themba : « Inganekwane yakho imnandi! Gida! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Your tale was great: dance!",
+        "explainFr": "Ton conte était super : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Inganekwane yakho imnandi! Gida!",
+          "npc": "obinna"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zu-k7c-6",
+    "stageId": "zulu-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ubusuku bezinganekwane: a night of tales",
+    "titleFr": "Ubusuku bezinganekwane : une nuit de contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7c6-q1",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Night: lamp on for the tale.",
+        "explainFr": "La nuit : allume la lampe pour le conte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Kusebusuku. Khanyisa isibani."
+        }
+      },
+      {
+        "id": "zu-k7c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Something nice\" in Zulu?",
+        "questionFr": "Comment dit-on « Quelque chose de bien » en zoulou ?",
+        "correctAnswer": "Okumnandi",
+        "options": [
+          "Okumnandi",
+          "Ngixoxele",
+          "Xoxa",
+          "Ekugcineni"
+        ],
+        "explain": "\"Okumnandi\" = Something nice.",
+        "explainFr": "« Okumnandi » = Quelque chose de bien."
+      },
+      {
+        "id": "zu-k7c6-q3",
+        "type": "type-answer",
+        "question": "Type \"Tell (a story), chat\" in Zulu",
+        "questionFr": "Écris « Raconter » en zoulou",
+        "correctAnswer": "Xoxa",
+        "explain": "\"Xoxa\" = Tell (a story), chat.",
+        "explainFr": "« Xoxa » = Raconter."
+      },
+      {
+        "id": "zu-k7c6-q4",
+        "type": "multiple-choice",
+        "question": "Gogo: \"Kwesukela!\" You answer:",
+        "questionFr": "Gogo : « Kwesukela ! » Tu réponds :",
+        "correctAnswer": "Cosu!",
+        "options": [
+          "Cosu!",
+          "Nawe!",
+          "Halala!",
+          "Linda!"
+        ]
+      },
+      {
+        "id": "zu-k7c6-q5",
+        "type": "type-answer",
+        "question": "Type \"Baboon\" in Zulu",
+        "questionFr": "Écris « Babouin » en zoulou",
+        "correctAnswer": "Imfene",
+        "explain": "\"Imfene\" = Baboon.",
+        "explainFr": "« Imfene » = Babouin."
+      },
+      {
+        "id": "zu-k7c6-q6",
+        "type": "multiple-choice",
+        "question": "UChakijana is very small. How does he win?",
+        "questionFr": "UChakijana est tout petit. Comment gagne-t-il ?",
+        "correctAnswer": "By being clever",
+        "options": [
+          "By being clever",
+          "By being strong",
+          "By running away",
+          "By crying"
+        ],
+        "correctAnswerFr": "Par la ruse",
+        "optionsFr": [
+          "Par la ruse",
+          "Par la force",
+          "En fuyant",
+          "En pleurant"
+        ]
+      },
+      {
+        "id": "zu-k7c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Lalelani! Hlalani phansi.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Lalelani! Hlalani phansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the tale.",
+        "explainFr": "Assieds-toi pour le conte.",
+        "act": {
+          "scene": "obi",
+          "line": "Lalelani! Hlalani phansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k7c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ebusuku\" mean?",
+        "questionFr": "Que veut dire « Ebusuku » ?",
+        "correctAnswer": "At night",
+        "options": [
+          "Listen (all of you)",
+          "We are listening! (reply)",
+          "Once upon a time",
+          "At night"
+        ],
+        "correctAnswerFr": "La nuit",
+        "optionsFr": [
+          "Écoutez",
+          "Nous écoutons ! (réponse)",
+          "Il était une fois",
+          "La nuit"
+        ],
+        "explain": "\"Ebusuku\" = At night.",
+        "explainFr": "« Ebusuku » = La nuit."
+      },
+      {
+        "id": "zu-k7c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Catch\" in Zulu?",
+        "questionFr": "Comment dit-on « Attraper » en zoulou ?",
+        "correctAnswer": "Bamba",
+        "options": [
+          "Isifundo",
+          "Khohlisa",
+          "Amandla",
+          "Bamba"
+        ],
+        "explain": "\"Bamba\" = Catch.",
+        "explainFr": "« Bamba » = Attraper."
+      },
+      {
+        "id": "zu-k7c6-q10",
+        "type": "multiple-choice",
+        "question": "In the tale, who is tiny but clever?",
+        "questionFr": "Dans le conte, qui est tout petit mais malin ?",
+        "correctAnswer": "UChakijana",
+        "options": [
+          "UChakijana",
+          "Ibhubesi",
+          "Ingwenya",
+          "Indlovu"
+        ]
+      },
+      {
+        "id": "zu-k7c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Crocodile\" in Zulu?",
+        "questionFr": "Comment dit-on « Crocodile » en zoulou ?",
+        "correctAnswer": "Ingwenya",
+        "options": [
+          "Ingwenya",
+          "Unogwaja",
+          "Imfene",
+          "UChakijana"
+        ],
+        "explain": "\"Ingwenya\" = Crocodile.",
+        "explainFr": "« Ingwenya » = Crocodile."
+      },
+      {
+        "id": "zu-k7c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Isifundo\" mean?",
+        "questionFr": "Que veut dire « Isifundo » ?",
+        "correctAnswer": "Lesson, moral",
+        "options": [
+          "Catch",
+          "Lesson, moral",
+          "Run away",
+          "Cleverness"
+        ],
+        "correctAnswerFr": "Leçon, morale",
+        "optionsFr": [
+          "Attraper",
+          "Leçon, morale",
+          "S'enfuir",
+          "Ruse, intelligence"
+        ],
+        "explain": "\"Isifundo\" = Lesson, moral.",
+        "explainFr": "« Isifundo » = Leçon, morale."
+      },
+      {
+        "id": "zu-k7c6-q13",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "He runs back the way he came!",
+        "explainFr": "Il repart par où il est venu !",
+        "place": {
+          "kind": "road",
+          "line": "UChakijana ubaleka! Buyela emuva!"
+        }
+      },
+      {
+        "id": "zu-k7c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"And so the story ends\" in Zulu?",
+        "questionFr": "Comment dit-on « Et ainsi finit le conte » en zoulou ?",
+        "correctAnswer": "Cosu cosu iyaphela",
+        "options": [
+          "Cosu cosu iyaphela",
+          "Ngixoxele",
+          "Futhi",
+          "Okumnandi"
+        ],
+        "explain": "\"Cosu cosu iyaphela\" = the tale is finished: how a Zulu folk tale ends.",
+        "explainFr": "« Cosu cosu iyaphela » = le conte est fini : ainsi se termine un conte zoulou."
+      },
+      {
+        "id": "zu-k7c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Bamba\" mean?",
+        "questionFr": "Que veut dire « Bamba » ?",
+        "correctAnswer": "Catch",
+        "options": [
+          "Catch",
+          "Run away",
+          "Strength, power",
+          "Trick, deceive"
+        ],
+        "correctAnswerFr": "Attraper",
+        "optionsFr": [
+          "Attraper",
+          "S'enfuir",
+          "Force",
+          "Tromper"
+        ],
+        "explain": "\"Bamba\" = Catch.",
+        "explainFr": "« Bamba » = Attraper."
+      },
+      {
+        "id": "zu-k7c6-q16",
+        "type": "multiple-choice",
+        "question": "The moral of the tale:",
+        "questionFr": "La morale du conte :",
+        "correctAnswer": "Ubuhlakani budlula amandla",
+        "options": [
+          "Ubuhlakani budlula amandla",
+          "Amandla adlula konke",
+          "Ibhubesi linomusa",
+          "Ungalokothi ubaleke"
+        ]
+      },
+      {
+        "id": "zu-k7c6-q17",
+        "type": "multiple-choice",
+        "question": "What is the \"isifundo\" of a tale?",
+        "questionFr": "Qu'est-ce que l'« isifundo » d'un conte ?",
+        "correctAnswer": "Its lesson",
+        "options": [
+          "Its lesson",
+          "Its price",
+          "Its drum",
+          "Its name"
+        ],
+        "correctAnswerFr": "Sa leçon",
+        "optionsFr": [
+          "Sa leçon",
+          "Son prix",
+          "Son tambour",
+          "Son nom"
+        ]
+      },
+      {
+        "id": "zu-k7c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Ingwenya\" mean?",
+        "questionFr": "Que veut dire « Ingwenya » ?",
+        "correctAnswer": "Crocodile",
+        "options": [
+          "Crocodile",
+          "Lion",
+          "Hare",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Crocodile",
+        "optionsFr": [
+          "Crocodile",
+          "Lion",
+          "Lièvre",
+          "Tortue"
+        ],
+        "explain": "\"Ingwenya\" = Crocodile.",
+        "explainFr": "« Ingwenya » = Crocodile."
+      },
+      {
+        "id": "zu-k7c6-q19",
+        "type": "multiple-choice",
+        "question": "The tale is over. Gogo says:",
+        "questionFr": "Le conte est fini. Gogo dit :",
+        "correctAnswer": "Cosu cosu iyaphela",
+        "options": [
+          "Cosu cosu iyaphela",
+          "Kwesukela",
+          "Usuku olumnandi",
+          "Ngicela okunye"
+        ]
+      },
+      {
+        "id": "zu-k7c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ubuhlakani\" mean?",
+        "questionFr": "Que veut dire « Ubuhlakani » ?",
+        "correctAnswer": "Cleverness",
+        "options": [
+          "Cleverness",
+          "Trick, deceive",
+          "Run away",
+          "Catch"
+        ],
+        "correctAnswerFr": "Ruse, intelligence",
+        "optionsFr": [
+          "Ruse, intelligence",
+          "Tromper",
+          "S'enfuir",
+          "Attraper"
+        ],
+        "explain": "\"Ubuhlakani\" = Cleverness.",
+        "explainFr": "« Ubuhlakani » = Ruse, intelligence."
+      }
+    ]
+  },
+  {
+    "id": "zu-k7c-7",
+    "stageId": "zulu-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo somxoxi: the storyteller test",
+    "titleFr": "Isivivinyo somxoxi : l'épreuve du conteur",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k7c7-q1",
+        "type": "multiple-choice",
+        "question": "The storyteller's test. Start a tale and say how it ends:",
+        "questionFr": "L'épreuve du conteur. Commence un conte et dis comment il finit :",
+        "correctAnswer": "Kwesukela ... Cosu cosu iyaphela",
+        "options": [
+          "Kwesukela ... Cosu cosu iyaphela",
+          "Sawubona ... Sala kahle",
+          "Halala ... Uxolo",
+          "Ngena ... Phuma"
+        ]
+      },
+      {
+        "id": "zu-k7c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"We are listening! (reply)\" in Zulu?",
+        "questionFr": "Comment dit-on « Nous écoutons ! (réponse) » en zoulou ?",
+        "correctAnswer": "Cosu!",
+        "options": [
+          "Kwesukela",
+          "Cosu!",
+          "Lalelani",
+          "Indaba"
+        ],
+        "explain": "\"Cosu!\" = We are listening! (reply).",
+        "explainFr": "« Cosu! » = Nous écoutons ! (réponse)."
+      },
+      {
+        "id": "zu-k7c7-m2",
+        "type": "multiple-choice",
+        "question": "Who lives in the river and has big teeth?",
+        "questionFr": "Qui vit dans la rivière et a de grandes dents ?",
+        "correctAnswer": "Ingwenya",
+        "options": [
+          "Ingwenya",
+          "Ufudu",
+          "Inyoni",
+          "Ikati"
+        ]
+      },
+      {
+        "id": "zu-k7c7-m3",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you to do something. Tap it in her room.",
+        "questionFr": "Nomsa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Night: lamp on for the tale.",
+        "explainFr": "La nuit : allume la lampe pour le conte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Kusebusuku. Khanyisa isibani."
+        }
+      },
+      {
+        "id": "zu-k7c7-m4",
+        "type": "type-answer",
+        "question": "Type \"Lion\" in Zulu",
+        "questionFr": "Écris « Lion » en zoulou",
+        "correctAnswer": "Ibhubesi",
+        "explain": "\"Ibhubesi\" = Lion.",
+        "explainFr": "« Ibhubesi » = Lion."
+      },
+      {
+        "id": "zu-k7c7-m5",
+        "type": "multiple-choice",
+        "question": "Chakijana tells the lion: \"Ngizokunika inyama eningi, ngilandele!\" Then he hides. What did he do?",
+        "questionFr": "Chakijana dit au lion : « Ngizokunika inyama eningi, ngilandele ! » Puis il se cache. Qu'a-t-il fait ?",
+        "correctAnswer": "He tricked the lion",
+        "options": [
+          "He tricked the lion",
+          "He fed the lion",
+          "He fought the lion",
+          "He cried"
+        ],
+        "correctAnswerFr": "Il a trompé le lion",
+        "optionsFr": [
+          "Il a trompé le lion",
+          "Il a nourri le lion",
+          "Il a combattu le lion",
+          "Il a pleuré"
+        ]
+      },
+      {
+        "id": "zu-k7c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Ingwenya\" mean?",
+        "questionFr": "Que veut dire « Ingwenya » ?",
+        "correctAnswer": "Crocodile",
+        "options": [
+          "Crocodile",
+          "Lion",
+          "Hare",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Crocodile",
+        "optionsFr": [
+          "Crocodile",
+          "Lion",
+          "Lièvre",
+          "Tortue"
+        ],
+        "explain": "\"Ingwenya\" = Crocodile.",
+        "explainFr": "« Ingwenya » = Crocodile."
+      },
+      {
+        "id": "zu-k7c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Story, news, matter\" in Zulu?",
+        "questionFr": "Comment dit-on « Histoire, nouvelle » en zoulou ?",
+        "correctAnswer": "Indaba",
+        "options": [
+          "Inganekwane",
+          "Cosu!",
+          "Kwesukela",
+          "Indaba"
+        ],
+        "explain": "\"Indaba\" = Story, news, matter.",
+        "explainFr": "« Indaba » = Histoire, nouvelle."
+      },
+      {
+        "id": "zu-k7c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Cosu cosu iyaphela\" mean?",
+        "questionFr": "Que veut dire « Cosu cosu iyaphela » ?",
+        "correctAnswer": "And so the story ends",
+        "options": [
+          "Tell me",
+          "Tell (a story), chat",
+          "And so the story ends",
+          "Again, also"
+        ],
+        "correctAnswerFr": "Et ainsi finit le conte",
+        "optionsFr": [
+          "Raconte-moi",
+          "Raconter",
+          "Et ainsi finit le conte",
+          "Encore, aussi"
+        ],
+        "explain": "\"Cosu cosu iyaphela\" = the tale is finished: how a Zulu folk tale ends.",
+        "explainFr": "« Cosu cosu iyaphela » = le conte est fini : ainsi se termine un conte zoulou."
+      },
+      {
+        "id": "zu-k7c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"At the end\" in Zulu?",
+        "questionFr": "Comment dit-on « À la fin » en zoulou ?",
+        "correctAnswer": "Ekugcineni",
+        "options": [
+          "Ekugcineni",
+          "Ngixoxele",
+          "Cosu cosu iyaphela",
+          "Futhi"
+        ],
+        "explain": "\"Ekugcineni\" = At the end.",
+        "explainFr": "« Ekugcineni » = À la fin."
+      },
+      {
+        "id": "zu-k7c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Futhi\" mean?",
+        "questionFr": "Que veut dire « Futhi » ?",
+        "correctAnswer": "Again, also",
+        "options": [
+          "At the end",
+          "Again, also",
+          "And so the story ends",
+          "Something nice"
+        ],
+        "correctAnswerFr": "Encore, aussi",
+        "optionsFr": [
+          "À la fin",
+          "Encore, aussi",
+          "Et ainsi finit le conte",
+          "Quelque chose de bien"
+        ],
+        "explain": "\"Futhi\" = Again, also.",
+        "explainFr": "« Futhi » = Encore, aussi."
+      },
+      {
+        "id": "zu-k7c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Ubuhlakani\" mean?",
+        "questionFr": "Que veut dire « Ubuhlakani » ?",
+        "correctAnswer": "Cleverness",
+        "options": [
+          "Cleverness",
+          "Trick, deceive",
+          "Run away",
+          "Catch"
+        ],
+        "correctAnswerFr": "Ruse, intelligence",
+        "optionsFr": [
+          "Ruse, intelligence",
+          "Tromper",
+          "S'enfuir",
+          "Attraper"
+        ],
+        "explain": "\"Ubuhlakani\" = Cleverness.",
+        "explainFr": "« Ubuhlakani » = Ruse, intelligence."
+      },
+      {
+        "id": "zu-k7c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chakijana, the little trickster\" in Zulu?",
+        "questionFr": "Comment dit-on « Chakijana, le petit malin » en zoulou ?",
+        "correctAnswer": "UChakijana",
+        "options": [
+          "Unogwaja",
+          "UChakijana",
+          "Ingwenya",
+          "Imfene"
+        ],
+        "explain": "\"UChakijana\" = the tiny clever trickster of Zulu tales (a little mongoose or weasel) who beats the big animals with his head.",
+        "explainFr": "« UChakijana » = le petit malin des contes zoulous (une petite mangouste) qui bat les gros animaux par la ruse."
+      },
+      {
+        "id": "zu-k7c7-m13",
+        "type": "multiple-choice",
+        "question": "What is the \"isifundo\" of a tale?",
+        "questionFr": "Qu'est-ce que l'« isifundo » d'un conte ?",
+        "correctAnswer": "Its lesson",
+        "options": [
+          "Its lesson",
+          "Its price",
+          "Its drum",
+          "Its name"
+        ],
+        "correctAnswerFr": "Sa leçon",
+        "optionsFr": [
+          "Sa leçon",
+          "Son prix",
+          "Son tambour",
+          "Son nom"
+        ]
+      },
+      {
+        "id": "zu-k7c7-m14",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "He runs back the way he came!",
+        "explainFr": "Il repart par où il est venu !",
+        "place": {
+          "kind": "road",
+          "line": "UChakijana ubaleka! Buyela emuva!"
+        }
+      },
+      {
+        "id": "zu-k7c7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Again, also\" in Zulu?",
+        "questionFr": "Comment dit-on « Encore, aussi » en zoulou ?",
+        "correctAnswer": "Futhi",
+        "options": [
+          "Futhi",
+          "Xoxa",
+          "Cosu cosu iyaphela",
+          "Ngixoxele"
+        ],
+        "explain": "\"Futhi\" = Again, also.",
+        "explainFr": "« Futhi » = Encore, aussi."
+      },
+      {
+        "id": "zu-k7c7-m16",
+        "type": "type-answer",
+        "question": "Type \"Trick, deceive\" in Zulu",
+        "questionFr": "Écris « Tromper » en zoulou",
+        "correctAnswer": "Khohlisa",
+        "explain": "\"Khohlisa\" = Trick, deceive.",
+        "explainFr": "« Khohlisa » = Tromper."
+      },
+      {
+        "id": "zu-k7c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"At night\" in Zulu?",
+        "questionFr": "Comment dit-on « La nuit » en zoulou ?",
+        "correctAnswer": "Ebusuku",
+        "options": [
+          "Kwesukela",
+          "Ebusuku",
+          "Lalelani",
+          "Inganekwane"
+        ],
+        "explain": "\"Ebusuku\" = At night.",
+        "explainFr": "« Ebusuku » = La nuit."
+      },
+      {
+        "id": "zu-k7c7-m18",
+        "type": "multiple-choice",
+        "question": "When are folk tales usually told?",
+        "questionFr": "Quand raconte-t-on les contes ?",
+        "correctAnswer": "At night, after the work",
+        "options": [
+          "At night, after the work",
+          "At school only",
+          "At the market",
+          "In the taxi"
+        ],
+        "correctAnswerFr": "La nuit, après le travail",
+        "optionsFr": [
+          "La nuit, après le travail",
+          "Seulement à l'école",
+          "Au marché",
+          "Dans le taxi"
+        ]
+      },
+      {
+        "id": "zu-k7c7-q20",
+        "type": "multiple-choice",
+        "question": "Gogo: \"Usungumxoxi wezinganekwane!\" What are you now?",
+        "questionFr": "Gogo : « Usungumxoxi wezinganekwane ! » Que es-tu maintenant ?",
+        "correctAnswer": "A storyteller",
+        "options": [
+          "A storyteller",
+          "A cook",
+          "A driver",
+          "A trader"
+        ],
+        "correctAnswerFr": "Un conteur",
+        "optionsFr": [
+          "Un conteur",
+          "Un cuisinier",
+          "Un chauffeur",
+          "Un commerçant"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Usungumxoxi wezinganekwane!",
+          "wave": true,
+          "reply": "Ngiyabonga, Gogo!"
+        }
+      }
+    ]
+  },
+  // <<< stage-7
   // <<< new course end
   // STAGE 1 - MISSION 1: GREETINGS (20 questions, 10 will be randomly selected)
   {
