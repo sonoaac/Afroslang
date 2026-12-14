@@ -47608,377 +47608,7636 @@ export const shonaLessons: Lesson[] = [
     ]
   },
   // <<< stage-6
-  // <<< new course end
-  // Stage 1, Mission 1: Basic Greetings
+  // >>> stage-7 (art/lessons/shona_stage7.py)
   {
-    id: 'sn-vocab-1-1',
-    stageId: 'shona-stage-1',
-    lessonNumber: 1,
-    type: 'vocabulary',
-    title: 'Basic Greetings',
-    titleFr: 'Salutations de base',
-    xpReward: 10,
-    exercises: [
+    "id": "sn-k7a-1",
+    "stageId": "shona-stage-7",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Rusununguko: the festival",
+    "titleFr": "Rusununguko : la fête",
+    "xpReward": 15,
+    "exercises": [
       {
-        id: 'sn-v1-1-1',
-        type: 'multiple-choice',
-        question: 'How do you say "Hello" in Shona?',
-        questionFr: 'Comment dit-on "Bonjour" en Shona?',
-        correctAnswer: 'Mhoro',
-        correctAnswerFr: 'Mhoro',
-        options: ['Mhoro', 'Chisarai zvakanaka', 'Pamusoroi', 'Manheru']
+        "id": "sn-k7a1-q1",
+        "type": "multiple-choice",
+        "question": "Every 18 April the whole country has a big festival. What does it celebrate?",
+        "questionFr": "Chaque 18 avril tout le pays fait une grande fête. Que célèbre-t-on ?",
+        "correctAnswer": "Rusununguko",
+        "options": [
+          "Rusununguko",
+          "Musika",
+          "Chikoro",
+          "Chipatara"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Nhasi mutambo weRusununguko!",
+          "wave": true,
+          "reply": "Zvakanaka!"
+        }
       },
       {
-        id: 'sn-v1-1-2',
-        type: 'multiple-choice',
-        question: 'What does "Mhoro" mean?',
-        questionFr: 'Que signifie "Mhoro"?',
-        correctAnswer: 'Hello',
-        correctAnswerFr: 'Bonjour',
-        options: ['Hello', 'Goodbye', 'Thank you', 'Please'],
-        optionsFr: ['Bonjour', 'Au revoir', 'Merci', 'S\'il vous plaît']
+        "id": "sn-k7a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Rusununguko\" mean?",
+        "questionFr": "Que veut dire « Rusununguko » ?",
+        "correctAnswer": "Independence, freedom",
+        "options": [
+          "Flag",
+          "Independence, freedom",
+          "Festival, celebration",
+          "Line, row (of a parade)"
+        ],
+        "correctAnswerFr": "Indépendance, liberté",
+        "optionsFr": [
+          "Drapeau",
+          "Indépendance, liberté",
+          "Fête, célébration",
+          "Rang, file (du défilé)"
+        ],
+        "explain": "\"Rusununguko\" = independence: Zimbabwe became independent on 18 April 1980, and the day is a big festival.",
+        "explainFr": "« Rusununguko » = l'indépendance : le Zimbabwe est indépendant depuis le 18 avril 1980, et ce jour est une grande fête."
       },
       {
-        id: 'sn-v1-1-3',
-        type: 'type-answer',
-        question: 'Type the Shona word for "Goodbye"',
-        questionFr: 'Tapez le mot Shona pour "Au revoir"',
-        correctAnswer: 'Chisarai zvakanaka',
-        correctAnswerFr: 'Chisarai zvakanaka'
+        "id": "sn-k7a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mutambo\" mean?",
+        "questionFr": "Que veut dire « Mutambo » ?",
+        "correctAnswer": "Festival, celebration",
+        "options": [
+          "Line, row (of a parade)",
+          "Flag",
+          "Independence, freedom",
+          "Festival, celebration"
+        ],
+        "correctAnswerFr": "Fête, célébration",
+        "optionsFr": [
+          "Rang, file (du défilé)",
+          "Drapeau",
+          "Indépendance, liberté",
+          "Fête, célébration"
+        ],
+        "explain": "\"Mutambo\" = Festival, celebration.",
+        "explainFr": "« Mutambo » = Fête, célébration."
       },
       {
-        id: 'sn-v1-1-4',
-        type: 'multiple-choice',
-        question: 'What is "Good morning" in Shona?',
-        questionFr: 'Comment dit-on "Bonjour" (matin) en Shona?',
-        correctAnswer: 'Mangwanani',
-        correctAnswerFr: 'Mangwanani',
-        options: ['Mangwanani', 'Ndiripo', 'Hazvina basa', 'Pamwe']
+        "id": "sn-k7a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Mauya! Garai pasi nesu.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Mauya! Garai pasi nesu. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sekuru welcomes you to the festival: sit with us.",
+        "explainFr": "Sekuru t'accueille à la fête : assieds-toi avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Mauya! Garai pasi nesu.",
+          "npc": "elder"
+        }
       },
       {
-        id: 'sn-v1-1-5',
-        type: 'multiple-choice',
-        question: '"Makadii?" means:',
-        questionFr: '"Makadii?" signifie:',
-        correctAnswer: 'How are you?',
-        correctAnswerFr: 'Comment allez-vous?',
-        options: ['Hello', 'How are you?', 'Thank you', 'Goodbye'],
-        optionsFr: ['Bonjour', 'Comment allez-vous?', 'Merci', 'Au revoir']
+        "id": "sn-k7a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mureza\" mean?",
+        "questionFr": "Que veut dire « Mureza » ?",
+        "correctAnswer": "Flag",
+        "options": [
+          "Leader",
+          "Country, nation",
+          "Independence, freedom",
+          "Flag"
+        ],
+        "correctAnswerFr": "Drapeau",
+        "optionsFr": [
+          "Dirigeant",
+          "Pays, nation",
+          "Indépendance, liberté",
+          "Drapeau"
+        ],
+        "explain": "\"Mureza\" = Flag.",
+        "explainFr": "« Mureza » = Drapeau."
       },
       {
-        id: 'sn-v1-1-6',
-        type: 'type-answer',
-        question: 'Type "Thank you" in Shona',
-        questionFr: 'Tapez "Merci" en Shona',
-        correctAnswer: 'Ndatenda',
-        correctAnswerFr: 'Ndatenda'
+        "id": "sn-k7a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nyika\" mean?",
+        "questionFr": "Que veut dire « Nyika » ?",
+        "correctAnswer": "Country, nation",
+        "options": [
+          "Independence, freedom",
+          "Festival, celebration",
+          "Country, nation",
+          "Leader"
+        ],
+        "correctAnswerFr": "Pays, nation",
+        "optionsFr": [
+          "Indépendance, liberté",
+          "Fête, célébration",
+          "Pays, nation",
+          "Dirigeant"
+        ],
+        "explain": "\"Nyika\" = Country, nation.",
+        "explainFr": "« Nyika » = Pays, nation."
       },
       {
-        id: 'sn-v1-1-7',
-        type: 'multiple-choice',
-        question: 'What is "Please" in Shona?',
-        questionFr: 'Comment dit-on "S\'il vous plaît" en Shona?',
-        correctAnswer: 'Ndapota',
-        correctAnswerFr: 'Ndapota',
-        options: ['Ndapota', 'Tichaonana', 'Kwete', 'Chisarai zvakanaka']
+        "id": "sn-k7a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mutungamiri\" mean?",
+        "questionFr": "Que veut dire « Mutungamiri » ?",
+        "correctAnswer": "Leader",
+        "options": [
+          "Independence, freedom",
+          "Festival, celebration",
+          "Leader",
+          "Flag"
+        ],
+        "correctAnswerFr": "Dirigeant",
+        "optionsFr": [
+          "Indépendance, liberté",
+          "Fête, célébration",
+          "Dirigeant",
+          "Drapeau"
+        ],
+        "explain": "\"Mutungamiri\" = Leader.",
+        "explainFr": "« Mutungamiri » = Dirigeant."
       },
       {
-        id: 'sn-v1-1-8',
-        type: 'multiple-choice',
-        question: 'How do you respond to "Makadii?"?',
-        questionFr: 'Comment répondez-vous à "Makadii?"?',
-        correctAnswer: 'Ndiripo',
-        correctAnswerFr: 'Ndiripo',
-        options: ['Ndiripo', 'Handinzwisisi', 'Ndatenda', 'Tichaonana']
+        "id": "sn-k7a1-q8",
+        "type": "multiple-choice",
+        "question": "Green, yellow, red and black stripes, a white triangle with a bird. What is it?",
+        "questionFr": "Des bandes vertes, jaunes, rouges et noires, un triangle blanc avec un oiseau. Qu'est-ce que c'est ?",
+        "correctAnswer": "Mureza",
+        "options": [
+          "Mureza",
+          "Zambia",
+          "Ngoma",
+          "Rambi"
+        ],
+        "explain": "\"Mureza wenyika\" = the national flag. The bird is the Zimbabwe Bird from Great Zimbabwe.",
+        "explainFr": "« Mureza wenyika » = le drapeau national. L'oiseau est l'oiseau du Grand Zimbabwe."
       },
       {
-        id: 'sn-v1-1-9',
-        type: 'type-answer',
-        question: 'Type "Excuse me" in Shona',
-        questionFr: 'Tapez "Excusez-moi" en Shona',
-        correctAnswer: 'Pamusoroi',
-        correctAnswerFr: 'Pamusoroi'
+        "id": "sn-k7a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mutsetse\" mean?",
+        "questionFr": "Que veut dire « Mutsetse » ?",
+        "correctAnswer": "Line, row (of a parade)",
+        "options": [
+          "Country, nation",
+          "Flag",
+          "Festival, celebration",
+          "Line, row (of a parade)"
+        ],
+        "correctAnswerFr": "Rang, file (du défilé)",
+        "optionsFr": [
+          "Pays, nation",
+          "Drapeau",
+          "Fête, célébration",
+          "Rang, file (du défilé)"
+        ],
+        "explain": "\"Mutsetse\" = Line, row (of a parade).",
+        "explainFr": "« Mutsetse » = Rang, file (du défilé)."
       },
       {
-        id: 'sn-v1-1-10',
-        type: 'multiple-choice',
-        question: 'What is "Sorry" in Shona?',
-        questionFr: 'Comment dit-on "Désolé" en Shona?',
-        correctAnswer: 'Ndine urombo',
-        correctAnswerFr: 'Ndine urombo',
-        options: ['Ndine urombo', 'Hongu', 'Mhoro', 'Ndiripo']
+        "id": "sn-k7a1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Independence, freedom\" in Shona?",
+        "questionFr": "Comment dit-on « Indépendance, liberté » en shona ?",
+        "correctAnswer": "Rusununguko",
+        "options": [
+          "Rusununguko",
+          "Mutungamiri",
+          "Mutambo",
+          "Nyika"
+        ],
+        "explain": "\"Rusununguko\" = independence: Zimbabwe became independent on 18 April 1980, and the day is a big festival.",
+        "explainFr": "« Rusununguko » = l'indépendance : le Zimbabwe est indépendant depuis le 18 avril 1980, et ce jour est une grande fête."
       },
       {
-        id: 'sn-v1-1-11',
-        type: 'multiple-choice',
-        question: 'How do you say "Nice to meet you" in Shona?',
-        questionFr: 'Comment dit-on "Ravi de vous rencontrer" en Shona?',
-        correctAnswer: 'Ndafara kukuzivai',
-        correctAnswerFr: 'Ndafara kukuzivai',
-        options: ['Ndafara kukuzivai', 'Mangwanani', 'Ndine urombo', 'Hongu']
+        "id": "sn-k7a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Country, nation\" in Shona?",
+        "questionFr": "Comment dit-on « Pays, nation » en shona ?",
+        "correctAnswer": "Nyika",
+        "options": [
+          "Nyika",
+          "Mutungamiri",
+          "Mutambo",
+          "Mureza"
+        ],
+        "explain": "\"Nyika\" = Country, nation.",
+        "explainFr": "« Nyika » = Pays, nation."
       },
       {
-        id: 'sn-v1-1-12',
-        type: 'type-answer',
-        question: 'Type "See you later" in Shona',
-        questionFr: 'Tapez "À bientôt" en Shona',
-        correctAnswer: 'Tichaonana',
-        correctAnswerFr: 'Tichaonana'
+        "id": "sn-k7a1-q12",
+        "type": "multiple-choice",
+        "question": "\"Nyika\" means ...?",
+        "questionFr": "« Nyika » veut dire ... ?",
+        "correctAnswer": "Country",
+        "options": [
+          "Country",
+          "Flag",
+          "Drum",
+          "Market"
+        ],
+        "correctAnswerFr": "Pays",
+        "optionsFr": [
+          "Pays",
+          "Drapeau",
+          "Tambour",
+          "Marché"
+        ]
       },
       {
-        id: 'sn-v1-1-13',
-        type: 'multiple-choice',
-        question: 'What is "You\'re welcome" in Shona?',
-        questionFr: 'Comment dit-on "De rien" en Shona?',
-        correctAnswer: 'Hazvina basa',
-        correctAnswerFr: 'Hazvina basa',
-        options: ['Hazvina basa', 'Handizivi', 'Ndapota', 'Tichaonana']
+        "id": "sn-k7a1-q13",
+        "type": "type-answer",
+        "question": "Type \"Festival, celebration\" in Shona",
+        "questionFr": "Écris « Fête, célébration » en shona",
+        "correctAnswer": "Mutambo",
+        "explain": "\"Mutambo\" = Festival, celebration.",
+        "explainFr": "« Mutambo » = Fête, célébration."
       },
       {
-        id: 'sn-v1-1-14',
-        type: 'multiple-choice',
-        question: 'How do you say "Good evening" in Shona?',
-        questionFr: 'Comment dit-on "Bonsoir" en Shona?',
-        correctAnswer: 'Manheru',
-        correctAnswerFr: 'Manheru',
-        options: ['Manheru', 'Pamusoroi', 'Rara zvakanaka', 'Handizivi']
+        "id": "sn-k7a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Line, row (of a parade)\" in Shona?",
+        "questionFr": "Comment dit-on « Rang, file (du défilé) » en shona ?",
+        "correctAnswer": "Mutsetse",
+        "options": [
+          "Mutambo",
+          "Mutsetse",
+          "Rusununguko",
+          "Mutungamiri"
+        ],
+        "explain": "\"Mutsetse\" = Line, row (of a parade).",
+        "explainFr": "« Mutsetse » = Rang, file (du défilé)."
       },
       {
-        id: 'sn-v1-1-15',
-        type: 'type-answer',
-        question: 'Type "Good night" in Shona',
-        questionFr: 'Tapez "Bonne nuit" en Shona',
-        correctAnswer: 'Rara zvakanaka',
-        correctAnswerFr: 'Rara zvakanaka'
+        "id": "sn-k7a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Festival, celebration\" in Shona?",
+        "questionFr": "Comment dit-on « Fête, célébration » en shona ?",
+        "correctAnswer": "Mutambo",
+        "options": [
+          "Rusununguko",
+          "Mutambo",
+          "Mutungamiri",
+          "Nyika"
+        ],
+        "explain": "\"Mutambo\" = Festival, celebration.",
+        "explainFr": "« Mutambo » = Fête, célébration."
       },
       {
-        id: 'sn-v1-1-16',
-        type: 'multiple-choice',
-        question: 'What is "Yes" in Shona?',
-        questionFr: 'Comment dit-on "Oui" en Shona?',
-        correctAnswer: 'Hongu',
-        correctAnswerFr: 'Hongu',
-        options: ['Hongu', 'Ndatenda', 'Ndafara kukuzivai', 'Kwete']
+        "id": "sn-k7a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Simukai! Mureza uri kukwira!\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Simukai! Mureza uri kukwira! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "\"Mureza uri kukwira\" = the flag is going up: stand.",
+        "explainFr": "« Mureza uri kukwira » = le drapeau monte : lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Simukai! Mureza uri kukwira!",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
       },
       {
-        id: 'sn-v1-1-17',
-        type: 'multiple-choice',
-        question: 'How do you say "No" in Shona?',
-        questionFr: 'Comment dit-on "Non" en Shona?',
-        correctAnswer: 'Kwete',
-        correctAnswerFr: 'Kwete',
-        options: ['Kwete', 'Hazvina basa', 'Handinzwisisi', 'Ndatenda']
+        "id": "sn-k7a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Leader\" in Shona?",
+        "questionFr": "Comment dit-on « Dirigeant » en shona ?",
+        "correctAnswer": "Mutungamiri",
+        "options": [
+          "Nyika",
+          "Mutungamiri",
+          "Rusununguko",
+          "Mureza"
+        ],
+        "explain": "\"Mutungamiri\" = Leader.",
+        "explainFr": "« Mutungamiri » = Dirigeant."
       },
       {
-        id: 'sn-v1-1-18',
-        type: 'type-answer',
-        question: 'Type "Maybe" in Shona',
-        questionFr: 'Tapez "Peut-être" en Shona',
-        correctAnswer: 'Pamwe',
-        correctAnswerFr: 'Pamwe'
+        "id": "sn-k7a1-q18",
+        "type": "type-answer",
+        "question": "Type \"Independence, freedom\" in Shona",
+        "questionFr": "Écris « Indépendance, liberté » en shona",
+        "correctAnswer": "Rusununguko",
+        "explain": "\"Rusununguko\" = independence: Zimbabwe became independent on 18 April 1980, and the day is a big festival.",
+        "explainFr": "« Rusununguko » = l'indépendance : le Zimbabwe est indépendant depuis le 18 avril 1980, et ce jour est une grande fête."
       },
       {
-        id: 'sn-v1-1-19',
-        type: 'multiple-choice',
-        question: 'What is "I don\'t understand" in Shona?',
-        questionFr: 'Comment dit-on "Je ne comprends pas" en Shona?',
-        correctAnswer: 'Handinzwisisi',
-        correctAnswerFr: 'Handinzwisisi',
-        acceptedAnswers: ['Handinzwisise'],
-        options: ['Handinzwisisi', 'Ndine urombo', 'Rara zvakanaka', 'Mhoro']
+        "id": "sn-k7a1-q19",
+        "type": "multiple-choice",
+        "question": "Everyone wears their best cloth. Which one?",
+        "questionFr": "Tout le monde porte son plus beau tissu. Lequel ?",
+        "correctAnswer": "Zambia",
+        "options": [
+          "Zambia",
+          "Sadza",
+          "Sipo",
+          "Kapu"
+        ]
       },
       {
-        id: 'sn-v1-1-20',
-        type: 'multiple-choice',
-        question: 'How do you say "I don\'t know" in Shona?',
-        questionFr: 'Comment dit-on "Je ne sais pas" en Shona?',
-        correctAnswer: 'Handizivi',
-        correctAnswerFr: 'Handizivi',
-        options: ['Handizivi', 'Kwete', 'Mangwanani', 'Ndine urombo']
+        "id": "sn-k7a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Flag\" in Shona?",
+        "questionFr": "Comment dit-on « Drapeau » en shona ?",
+        "correctAnswer": "Mureza",
+        "options": [
+          "Nyika",
+          "Mutambo",
+          "Mutungamiri",
+          "Mureza"
+        ],
+        "explain": "\"Mureza\" = Flag.",
+        "explainFr": "« Mureza » = Drapeau."
       }
     ]
   },
-  // Stage 1, Mission 2: Common Phrases
   {
-    id: 'sn-vocab-1-2',
-    stageId: 'shona-stage-1',
-    lessonNumber: 2,
-    type: 'vocabulary',
-    title: 'Common Phrases',
-    titleFr: 'Phrases courantes',
-    xpReward: 10,
-    exercises: [
+    "id": "sn-k7a-2",
+    "stageId": "shona-stage-7",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Mbira, hosho, ngoma: music and dance",
+    "titleFr": "Mbira, hosho, ngoma : musique et danse",
+    "xpReward": 15,
+    "exercises": [
       {
-        id: 'sn-v1-2-1',
-        type: 'multiple-choice',
-        question: 'How do you say "What is your name?" in Shona?',
-        questionFr: 'Comment dit-on "Comment vous appelez-vous?" en Shona?',
-        correctAnswer: 'Zita rako ndiani?',
-        correctAnswerFr: 'Zita rako ndiani?',
-        options: ['Zita rako ndiani?', 'Unoita basa rei?', 'Unogona kundibatsira here?', 'Ndanzwisisa']
+        "id": "sn-k7a2-q1",
+        "type": "multiple-choice",
+        "question": "Which Shona drum dance is on the UNESCO heritage list?",
+        "questionFr": "Quelle danse shona au tambour est au patrimoine de l'UNESCO ?",
+        "correctAnswer": "Jerusarema",
+        "options": [
+          "Jerusarema",
+          "Mbira",
+          "Hosho",
+          "Ngano"
+        ]
       },
       {
-        id: 'sn-v1-2-2',
-        type: 'type-answer',
-        question: 'Type "My name is..." in Shona',
-        questionFr: 'Tapez "Je m\'appelle..." en Shona',
-        correctAnswer: 'Zita rangu ndi...',
-        correctAnswerFr: 'Zita rangu ndi...'
+        "id": "sn-k7a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mbira\" mean?",
+        "questionFr": "Que veut dire « Mbira » ?",
+        "correctAnswer": "Thumb piano",
+        "options": [
+          "Clap your hands",
+          "Shakers",
+          "Jerusarema dance",
+          "Thumb piano"
+        ],
+        "correctAnswerFr": "Piano à pouces",
+        "optionsFr": [
+          "Tape des mains",
+          "Hochets (maracas)",
+          "Danse jerusarema",
+          "Piano à pouces"
+        ],
+        "explain": "\"Mbira\" = metal keys on a wooden board, played with the thumbs: the sound of Shona music.",
+        "explainFr": "« Mbira » = des lames de métal sur une planche, jouées avec les pouces : le son de la musique shona."
       },
       {
-        id: 'sn-v1-2-3',
-        type: 'multiple-choice',
-        question: 'What is "Where are you from?" in Shona?',
-        questionFr: 'Comment dit-on "D\'où venez-vous?" en Shona?',
-        correctAnswer: 'Unobva kupi?',
-        correctAnswerFr: 'Unobva kupi?',
-        options: ['Unobva kupi?', 'Ndinobva...', 'Unoita basa rei?', 'Unogona kundibatsira here?']
+        "id": "sn-k7a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Hosho\" mean?",
+        "questionFr": "Que veut dire « Hosho » ?",
+        "correctAnswer": "Shakers",
+        "options": [
+          "Shakers",
+          "Play the drum",
+          "Thumb piano",
+          "Jerusarema dance"
+        ],
+        "correctAnswerFr": "Hochets (maracas)",
+        "optionsFr": [
+          "Hochets (maracas)",
+          "Joue du tambour",
+          "Piano à pouces",
+          "Danse jerusarema"
+        ],
+        "explain": "\"Hosho\" = gourd shakers that keep the beat with the mbira.",
+        "explainFr": "« Hosho » = des calebasses qui gardent le rythme avec la mbira."
       },
       {
-        id: 'sn-v1-2-4',
-        type: 'type-answer',
-        question: 'Type "I am from..." in Shona',
-        questionFr: 'Tapez "Je viens de..." en Shona',
-        correctAnswer: 'Ndinobva...',
-        correctAnswerFr: 'Ndinobva...'
+        "id": "sn-k7a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Tamba! Tamba nesu!\"",
+        "questionFr": "Fais ce que dit Farai : « Tamba! Tamba nesu! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Tamba nesu\" = dance with us.",
+        "explainFr": "« Tamba nesu » = danse avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Tamba! Tamba nesu!",
+          "npc": "obinna"
+        }
       },
       {
-        id: 'sn-v1-2-5',
-        type: 'multiple-choice',
-        question: 'How do you say "How old are you?" in Shona?',
-        questionFr: 'Comment dit-on "Quel âge avez-vous?" en Shona?',
-        correctAnswer: 'Une makore mangani?',
-        correctAnswerFr: 'Une makore mangani?',
-        options: ['Une makore mangani?', 'Taura zvishoma nezvishoma', 'Unobva kupi?', 'Unoita basa rei?']
+        "id": "sn-k7a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Jerusarema\" mean?",
+        "questionFr": "Que veut dire « Jerusarema » ?",
+        "correctAnswer": "Jerusarema dance",
+        "options": [
+          "Jerusarema dance",
+          "Shakers",
+          "Thumb piano",
+          "Sing"
+        ],
+        "correctAnswerFr": "Danse jerusarema",
+        "optionsFr": [
+          "Danse jerusarema",
+          "Hochets (maracas)",
+          "Piano à pouces",
+          "Chante"
+        ],
+        "explain": "\"Jerusarema\" = a Shona drum dance on the UNESCO heritage list since 2005.",
+        "explainFr": "« Jerusarema » = une danse shona au tambour, au patrimoine de l'UNESCO depuis 2005."
       },
       {
-        id: 'sn-v1-2-6',
-        type: 'type-answer',
-        question: 'Type "I am ... years old" in Shona',
-        questionFr: 'Tapez "J\'ai ... ans" en Shona',
-        correctAnswer: 'Ndine makore...',
-        correctAnswerFr: 'Ndine makore...'
+        "id": "sn-k7a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ridza ngoma\" mean?",
+        "questionFr": "Que veut dire « Ridza ngoma » ?",
+        "correctAnswer": "Play the drum",
+        "options": [
+          "Shakers",
+          "Sing",
+          "Clap your hands",
+          "Play the drum"
+        ],
+        "correctAnswerFr": "Joue du tambour",
+        "optionsFr": [
+          "Hochets (maracas)",
+          "Chante",
+          "Tape des mains",
+          "Joue du tambour"
+        ],
+        "explain": "\"Ridza ngoma\" = Play the drum.",
+        "explainFr": "« Ridza ngoma » = Joue du tambour."
       },
       {
-        id: 'sn-v1-2-7',
-        type: 'multiple-choice',
-        question: 'What is "Where do you live?" in Shona?',
-        questionFr: 'Comment dit-on "Où habitez-vous?" en Shona?',
-        correctAnswer: 'Unogara kupi?',
-        correctAnswerFr: 'Unogara kupi?',
-        options: ['Unogara kupi?', 'Handitauri ChiShona zvakanaka', 'Taura zvishoma nezvishoma', 'Unobva kupi?']
+        "id": "sn-k7a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Imba\" mean?",
+        "questionFr": "Que veut dire « Imba » ?",
+        "correctAnswer": "Sing",
+        "options": [
+          "Play the drum",
+          "Jerusarema dance",
+          "Shakers",
+          "Sing"
+        ],
+        "correctAnswerFr": "Chante",
+        "optionsFr": [
+          "Joue du tambour",
+          "Danse jerusarema",
+          "Hochets (maracas)",
+          "Chante"
+        ],
+        "explain": "\"Imba\" = Sing.",
+        "explainFr": "« Imba » = Chante."
       },
       {
-        id: 'sn-v1-2-8',
-        type: 'type-answer',
-        question: 'Type "I live in..." in Shona',
-        questionFr: 'Tapez "J\'habite à..." en Shona',
-        correctAnswer: 'Ndinogara...',
-        correctAnswerFr: 'Ndinogara...'
+        "id": "sn-k7a2-q8",
+        "type": "multiple-choice",
+        "question": "Metal keys on a wooden board, played with the thumbs, is ...?",
+        "questionFr": "Des lames de métal sur une planche, jouées avec les pouces, c'est ... ?",
+        "correctAnswer": "Mbira",
+        "options": [
+          "Mbira",
+          "Hosho",
+          "Ngoma",
+          "Mureza"
+        ]
       },
       {
-        id: 'sn-v1-2-9',
-        type: 'multiple-choice',
-        question: 'How do you say "What do you do?" in Shona?',
-        questionFr: 'Comment dit-on "Que faites-vous?" en Shona?',
-        correctAnswer: 'Unoita basa rei?',
-        correctAnswerFr: 'Unoita basa rei?',
-        options: ['Unoita basa rei?', 'Unogara kupi?', 'Handitauri ChiShona zvakanaka', 'Taura zvishoma nezvishoma']
+        "id": "sn-k7a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ombera maoko\" mean?",
+        "questionFr": "Que veut dire « Ombera maoko » ?",
+        "correctAnswer": "Clap your hands",
+        "options": [
+          "Sing",
+          "Thumb piano",
+          "Clap your hands",
+          "Jerusarema dance"
+        ],
+        "correctAnswerFr": "Tape des mains",
+        "optionsFr": [
+          "Chante",
+          "Piano à pouces",
+          "Tape des mains",
+          "Danse jerusarema"
+        ],
+        "explain": "\"Ombera maoko\" = Clap your hands.",
+        "explainFr": "« Ombera maoko » = Tape des mains."
       },
       {
-        id: 'sn-v1-2-10',
-        type: 'type-answer',
-        question: 'Type "I am a student" in Shona',
-        questionFr: 'Tapez "Je suis étudiant" en Shona',
-        correctAnswer: 'Ndiri mudzidzi',
-        correctAnswerFr: 'Ndiri mudzidzi'
+        "id": "sn-k7a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shakers\" in Shona?",
+        "questionFr": "Comment dit-on « Hochets (maracas) » en shona ?",
+        "correctAnswer": "Hosho",
+        "options": [
+          "Hosho",
+          "Ombera maoko",
+          "Jerusarema",
+          "Mbira"
+        ],
+        "explain": "\"Hosho\" = gourd shakers that keep the beat with the mbira.",
+        "explainFr": "« Hosho » = des calebasses qui gardent le rythme avec la mbira."
       },
       {
-        id: 'sn-v1-2-11',
-        type: 'multiple-choice',
-        question: 'What is "I am learning Shona" in Shona?',
-        questionFr: 'Comment dit-on "J\'apprends le Shona" en Shona?',
-        correctAnswer: 'Ndiri kudzidza ChiShona',
-        correctAnswerFr: 'Ndiri kudzidza ChiShona',
-        options: ['Ndiri kudzidza ChiShona', 'Zita rangu ndi...', 'Unogara kupi?', 'Handitauri ChiShona zvakanaka']
+        "id": "sn-k7a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sing\" in Shona?",
+        "questionFr": "Comment dit-on « Chante » en shona ?",
+        "correctAnswer": "Imba",
+        "options": [
+          "Ridza ngoma",
+          "Mbira",
+          "Imba",
+          "Jerusarema"
+        ],
+        "explain": "\"Imba\" = Sing.",
+        "explainFr": "« Imba » = Chante."
       },
       {
-        id: 'sn-v1-2-12',
-        type: 'type-answer',
-        question: 'Type "I speak a little Shona" in Shona',
-        questionFr: 'Tapez "Je parle un peu Shona" en Shona',
-        correctAnswer: 'Ndinotaura ChiShona zvishoma',
-        correctAnswerFr: 'Ndinotaura ChiShona zvishoma'
+        "id": "sn-k7a2-q12",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Enda kurudyi, Farai ari kuridza ngoma!\"",
+        "questionFr": "Fais ce que dit Farai : « Enda kurudyi, Farai ari kuridza ngoma! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Go right, Farai is drumming.",
+        "explainFr": "Va à droite, Farai joue du tambour.",
+        "act": {
+          "scene": "obi",
+          "line": "Enda kurudyi, Farai ari kuridza ngoma!",
+          "npc": "obinna"
+        }
       },
       {
-        id: 'sn-v1-2-13',
-        type: 'multiple-choice',
-        question: 'How do you say "I don\'t speak Shona well" in Shona?',
-        questionFr: 'Comment dit-on "Je ne parle pas bien Shona" en Shona?',
-        correctAnswer: 'Handitauri ChiShona zvakanaka',
-        correctAnswerFr: 'Handitauri ChiShona zvakanaka',
-        options: ['Handitauri ChiShona zvakanaka', 'Unogona kuzvidzokorora here?', 'Zita rangu ndi...', 'Unogara kupi?']
+        "id": "sn-k7a2-q13",
+        "type": "type-answer",
+        "question": "Type \"Thumb piano\" in Shona",
+        "questionFr": "Écris « Piano à pouces » en shona",
+        "correctAnswer": "Mbira",
+        "explain": "\"Mbira\" = metal keys on a wooden board, played with the thumbs: the sound of Shona music.",
+        "explainFr": "« Mbira » = des lames de métal sur une planche, jouées avec les pouces : le son de la musique shona."
       },
       {
-        id: 'sn-v1-2-14',
-        type: 'type-answer',
-        question: 'Type "Can you help me?" in Shona',
-        questionFr: 'Tapez "Pouvez-vous m\'aider?" en Shona',
-        correctAnswer: 'Unogona kundibatsira here?',
-        correctAnswerFr: 'Unogona kundibatsira here?'
+        "id": "sn-k7a2-q14",
+        "type": "type-answer",
+        "question": "Type \"Shakers\" in Shona",
+        "questionFr": "Écris « Hochets (maracas) » en shona",
+        "correctAnswer": "Hosho",
+        "explain": "\"Hosho\" = gourd shakers that keep the beat with the mbira.",
+        "explainFr": "« Hosho » = des calebasses qui gardent le rythme avec la mbira."
       },
       {
-        id: 'sn-v1-2-15',
-        type: 'multiple-choice',
-        question: 'What is "Of course" in Shona?',
-        questionFr: 'Comment dit-on "Bien sûr" en Shona?',
-        correctAnswer: 'Zvirokwazvo',
-        correctAnswerFr: 'Zvirokwazvo',
-        options: ['Zvirokwazvo', 'Ndiri kudzidza ChiShona', 'Unogona kuzvidzokorora here?', 'Zita rangu ndi...']
+        "id": "sn-k7a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thumb piano\" in Shona?",
+        "questionFr": "Comment dit-on « Piano à pouces » en shona ?",
+        "correctAnswer": "Mbira",
+        "options": [
+          "Ombera maoko",
+          "Ridza ngoma",
+          "Mbira",
+          "Jerusarema"
+        ],
+        "explain": "\"Mbira\" = metal keys on a wooden board, played with the thumbs: the sound of Shona music.",
+        "explainFr": "« Mbira » = des lames de métal sur une planche, jouées avec les pouces : le son de la musique shona."
       },
       {
-        id: 'sn-v1-2-16',
-        type: 'multiple-choice',
-        question: 'How do you say "I need help" in Shona?',
-        questionFr: 'Comment dit-on "J\'ai besoin d\'aide" en Shona?',
-        correctAnswer: 'Ndiri kuda rubatsiro',
-        correctAnswerFr: 'Ndiri kuda rubatsiro',
-        options: ['Ndiri kuda rubatsiro', 'Ndanzwisisa', 'Ndinobva...', 'Unoita basa rei?']
+        "id": "sn-k7a2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Ngatiimbe! Garai pasi.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Ngatiimbe! Garai pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Ngatiimbe\" = let us sing: sit down for the song.",
+        "explainFr": "« Ngatiimbe » = chantons : assieds-toi pour le chant.",
+        "act": {
+          "scene": "obi",
+          "line": "Ngatiimbe! Garai pasi.",
+          "npc": "elder"
+        }
       },
       {
-        id: 'sn-v1-2-17',
-        type: 'type-answer',
-        question: 'Type "Can you repeat that?" in Shona',
-        questionFr: 'Tapez "Pouvez-vous répéter?" en Shona',
-        correctAnswer: 'Unogona kuzvidzokorora here?',
-        correctAnswerFr: 'Unogona kuzvidzokorora here?'
+        "id": "sn-k7a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Jerusarema dance\" in Shona?",
+        "questionFr": "Comment dit-on « Danse jerusarema » en shona ?",
+        "correctAnswer": "Jerusarema",
+        "options": [
+          "Mbira",
+          "Hosho",
+          "Ombera maoko",
+          "Jerusarema"
+        ],
+        "explain": "\"Jerusarema\" = a Shona drum dance on the UNESCO heritage list since 2005.",
+        "explainFr": "« Jerusarema » = une danse shona au tambour, au patrimoine de l'UNESCO depuis 2005."
       },
       {
-        id: 'sn-v1-2-18',
-        type: 'multiple-choice',
-        question: 'What is "Speak slowly" in Shona?',
-        questionFr: 'Comment dit-on "Parlez lentement" en Shona?',
-        correctAnswer: 'Taura zvishoma nezvishoma',
-        correctAnswerFr: 'Taura zvishoma nezvishoma',
-        options: ['Taura zvishoma nezvishoma', 'Handitauri ChiShona zvakanaka', 'Ndanzwisisa', 'Ndinobva...']
+        "id": "sn-k7a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clap your hands\" in Shona?",
+        "questionFr": "Comment dit-on « Tape des mains » en shona ?",
+        "correctAnswer": "Ombera maoko",
+        "options": [
+          "Ridza ngoma",
+          "Imba",
+          "Ombera maoko",
+          "Jerusarema"
+        ],
+        "explain": "\"Ombera maoko\" = Clap your hands.",
+        "explainFr": "« Ombera maoko » = Tape des mains."
       },
       {
-        id: 'sn-v1-2-19',
-        type: 'type-answer',
-        question: 'Type "I understand" in Shona',
-        questionFr: 'Tapez "Je comprends" en Shona',
-        correctAnswer: 'Ndanzwisisa',
-        correctAnswerFr: 'Ndanzwisisa'
+        "id": "sn-k7a2-q19",
+        "type": "type-answer",
+        "question": "Say \"play the drum\".",
+        "questionFr": "Dis « joue du tambour ».",
+        "correctAnswer": "Ridza ngoma"
       },
       {
-        id: 'sn-v1-2-20',
-        type: 'multiple-choice',
-        question: 'How do you say "That\'s correct" in Shona?',
-        questionFr: 'Comment dit-on "C\'est correct" en Shona?',
-        correctAnswer: 'Ndizvo',
-        correctAnswerFr: 'Ndizvo',
-        options: ['Ndizvo', 'Ndinogara...', 'Handitauri ChiShona zvakanaka', 'Taura zvishoma nezvishoma']
+        "id": "sn-k7a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Play the drum\" in Shona?",
+        "questionFr": "Comment dit-on « Joue du tambour » en shona ?",
+        "correctAnswer": "Ridza ngoma",
+        "options": [
+          "Jerusarema",
+          "Hosho",
+          "Ridza ngoma",
+          "Imba"
+        ],
+        "explain": "\"Ridza ngoma\" = Play the drum.",
+        "explainFr": "« Ridza ngoma » = Joue du tambour."
       }
     ]
-  }
+  },
+  {
+    "id": "sn-k7a-3",
+    "stageId": "shona-stage-7",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Mutambo wakanaka! Festival wishes",
+    "titleFr": "Mutambo wakanaka ! Les vœux de fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7a3-q1",
+        "type": "multiple-choice",
+        "question": "Sekuru greets you on the festival day: \"Mutambo wakanaka!\" What do you answer?",
+        "questionFr": "Sekuru te salue le jour de fête : « Mutambo wakanaka ! » Que réponds-tu ?",
+        "correctAnswer": "Nemiwo",
+        "options": [
+          "Nemiwo",
+          "Makorokoto",
+          "Murare zvakanaka",
+          "Rwendo rwakanaka"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mutambo wakanaka!",
+          "wave": true,
+          "reply": "Nemiwo!"
+        }
+      },
+      {
+        "id": "sn-k7a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mutambo wakanaka\" mean?",
+        "questionFr": "Que veut dire « Mutambo wakanaka » ?",
+        "correctAnswer": "Happy festival",
+        "options": [
+          "Let's clap",
+          "Blessing",
+          "Happy festival",
+          "Joy"
+        ],
+        "correctAnswerFr": "Bonne fête",
+        "optionsFr": [
+          "Applaudissons",
+          "Bénédiction",
+          "Bonne fête",
+          "Joie"
+        ],
+        "explain": "\"Mutambo wakanaka\" = Happy festival.",
+        "explainFr": "« Mutambo wakanaka » = Bonne fête."
+      },
+      {
+        "id": "sn-k7a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nemiwo\" mean?",
+        "questionFr": "Que veut dire « Nemiwo » ?",
+        "correctAnswer": "To you too",
+        "options": [
+          "Blessing",
+          "Joy",
+          "Well done",
+          "To you too"
+        ],
+        "correctAnswerFr": "À vous aussi",
+        "optionsFr": [
+          "Bénédiction",
+          "Joie",
+          "Bravo",
+          "À vous aussi"
+        ],
+        "explain": "\"Nemiwo\" = and to you too (polite): \"Mutambo wakanaka!\" \"Nemiwo!\"",
+        "explainFr": "« Nemiwo » = à vous aussi (poli) : « Mutambo wakanaka ! » « Nemiwo ! »"
+      },
+      {
+        "id": "sn-k7a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Wagona\" mean?",
+        "questionFr": "Que veut dire « Wagona » ?",
+        "correctAnswer": "Well done",
+        "options": [
+          "Blessing",
+          "Well done",
+          "Let's clap",
+          "Joy"
+        ],
+        "correctAnswerFr": "Bravo",
+        "optionsFr": [
+          "Bénédiction",
+          "Bravo",
+          "Applaudissons",
+          "Joie"
+        ],
+        "explain": "\"Wagona\" = Well done.",
+        "explainFr": "« Wagona » = Bravo."
+      },
+      {
+        "id": "sn-k7a3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Wagona! Huya pano!\"",
+        "questionFr": "Fais ce que dit Farai : « Wagona! Huya pano! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Farai drummed well: come and congratulate him.",
+        "explainFr": "Farai a bien joué : viens le féliciter.",
+        "act": {
+          "scene": "obi",
+          "line": "Wagona! Huya pano!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sn-k7a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ngatiombere\" mean?",
+        "questionFr": "Que veut dire « Ngatiombere » ?",
+        "correctAnswer": "Let's clap",
+        "options": [
+          "Let's clap",
+          "To you too",
+          "Joy",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Applaudissons",
+        "optionsFr": [
+          "Applaudissons",
+          "À vous aussi",
+          "Joie",
+          "Bénédiction"
+        ],
+        "explain": "\"Ngatiombere\" = Let's clap.",
+        "explainFr": "« Ngatiombere » = Applaudissons."
+      },
+      {
+        "id": "sn-k7a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mufaro\" mean?",
+        "questionFr": "Que veut dire « Mufaro » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Happy festival",
+          "Blessing",
+          "Joy",
+          "Let's clap"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Bonne fête",
+          "Bénédiction",
+          "Joie",
+          "Applaudissons"
+        ],
+        "explain": "\"Mufaro\" = Joy.",
+        "explainFr": "« Mufaro » = Joie."
+      },
+      {
+        "id": "sn-k7a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ropafadzo\" mean?",
+        "questionFr": "Que veut dire « Ropafadzo » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Joy",
+          "Happy festival",
+          "Blessing",
+          "Let's clap"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Joie",
+          "Bonne fête",
+          "Bénédiction",
+          "Applaudissons"
+        ],
+        "explain": "\"Ropafadzo\" = Blessing.",
+        "explainFr": "« Ropafadzo » = Bénédiction."
+      },
+      {
+        "id": "sn-k7a3-q9",
+        "type": "multiple-choice",
+        "question": "Farai's drumming was great. What does everyone do?",
+        "questionFr": "Farai a très bien joué. Que fait tout le monde ?",
+        "correctAnswer": "Ngatiombere!",
+        "options": [
+          "Ngatiombere!",
+          "Ndichaburuka pano!",
+          "Ndimirire!",
+          "Ndaguta!"
+        ]
+      },
+      {
+        "id": "sn-k7a3-q10",
+        "type": "type-answer",
+        "question": "Type \"Well done\" in Shona",
+        "questionFr": "Écris « Bravo » en shona",
+        "correctAnswer": "Wagona",
+        "explain": "\"Wagona\" = Well done.",
+        "explainFr": "« Wagona » = Bravo."
+      },
+      {
+        "id": "sn-k7a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To you too\" in Shona?",
+        "questionFr": "Comment dit-on « À vous aussi » en shona ?",
+        "correctAnswer": "Nemiwo",
+        "options": [
+          "Ngatiombere",
+          "Wagona",
+          "Nemiwo",
+          "Ropafadzo"
+        ],
+        "explain": "\"Nemiwo\" = and to you too (polite): \"Mutambo wakanaka!\" \"Nemiwo!\"",
+        "explainFr": "« Nemiwo » = à vous aussi (poli) : « Mutambo wakanaka ! » « Nemiwo ! »"
+      },
+      {
+        "id": "sn-k7a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Shona?",
+        "questionFr": "Comment dit-on « Bénédiction » en shona ?",
+        "correctAnswer": "Ropafadzo",
+        "options": [
+          "Nemiwo",
+          "Mutambo wakanaka",
+          "Ngatiombere",
+          "Ropafadzo"
+        ],
+        "explain": "\"Ropafadzo\" = Blessing.",
+        "explainFr": "« Ropafadzo » = Bénédiction."
+      },
+      {
+        "id": "sn-k7a3-q13",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Mwari vakuropafadze!\" What does he give you?",
+        "questionFr": "Sekuru : « Mwari vakuropafadze ! » Que te donne-t-il ?",
+        "correctAnswer": "A blessing",
+        "options": [
+          "A blessing",
+          "Money",
+          "A drum",
+          "Food"
+        ],
+        "correctAnswerFr": "Une bénédiction",
+        "optionsFr": [
+          "Une bénédiction",
+          "De l'argent",
+          "Un tambour",
+          "De la nourriture"
+        ]
+      },
+      {
+        "id": "sn-k7a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Shona?",
+        "questionFr": "Comment dit-on « Joie » en shona ?",
+        "correctAnswer": "Mufaro",
+        "options": [
+          "Mufaro",
+          "Nemiwo",
+          "Ngatiombere",
+          "Ropafadzo"
+        ],
+        "explain": "\"Mufaro\" = Joy.",
+        "explainFr": "« Mufaro » = Joie."
+      },
+      {
+        "id": "sn-k7a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's clap\" in Shona?",
+        "questionFr": "Comment dit-on « Applaudissons » en shona ?",
+        "correctAnswer": "Ngatiombere",
+        "options": [
+          "Ropafadzo",
+          "Wagona",
+          "Mutambo wakanaka",
+          "Ngatiombere"
+        ],
+        "explain": "\"Ngatiombere\" = Let's clap.",
+        "explainFr": "« Ngatiombere » = Applaudissons."
+      },
+      {
+        "id": "sn-k7a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done\" in Shona?",
+        "questionFr": "Comment dit-on « Bravo » en shona ?",
+        "correctAnswer": "Wagona",
+        "options": [
+          "Mutambo wakanaka",
+          "Wagona",
+          "Ropafadzo",
+          "Mufaro"
+        ],
+        "explain": "\"Wagona\" = Well done.",
+        "explainFr": "« Wagona » = Bravo."
+      },
+      {
+        "id": "sn-k7a3-q17",
+        "type": "type-answer",
+        "question": "Wish everyone a happy festival.",
+        "questionFr": "Souhaite une bonne fête à tous.",
+        "correctAnswer": "Mutambo wakanaka"
+      },
+      {
+        "id": "sn-k7a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy festival\" in Shona?",
+        "questionFr": "Comment dit-on « Bonne fête » en shona ?",
+        "correctAnswer": "Mutambo wakanaka",
+        "options": [
+          "Mutambo wakanaka",
+          "Ropafadzo",
+          "Wagona",
+          "Ngatiombere"
+        ],
+        "explain": "\"Mutambo wakanaka\" = Happy festival.",
+        "explainFr": "« Mutambo wakanaka » = Bonne fête."
+      },
+      {
+        "id": "sn-k7a3-q19",
+        "type": "type-answer",
+        "question": "Type \"Happy festival\" in Shona",
+        "questionFr": "Écris « Bonne fête » en shona",
+        "correctAnswer": "Mutambo wakanaka",
+        "explain": "\"Mutambo wakanaka\" = Happy festival.",
+        "explainFr": "« Mutambo wakanaka » = Bonne fête."
+      },
+      {
+        "id": "sn-k7a3-q20",
+        "type": "type-answer",
+        "question": "Type \"To you too\" in Shona",
+        "questionFr": "Écris « À vous aussi » en shona",
+        "correctAnswer": "Nemiwo",
+        "explain": "\"Nemiwo\" = and to you too (polite): \"Mutambo wakanaka!\" \"Nemiwo!\"",
+        "explainFr": "« Nemiwo » = à vous aussi (poli) : « Mutambo wakanaka ! » « Nemiwo ! »"
+      }
+    ]
+  },
+  {
+    "id": "sn-k7a-4",
+    "stageId": "shona-stage-7",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Sadza nenyama: the feast",
+    "titleFr": "Sadza nenyama : le festin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7a4-q1",
+        "type": "multiple-choice",
+        "question": "The feast plate: sadza with meat stew. What is it?",
+        "questionFr": "L'assiette de fête : du sadza avec un ragoût de viande. Qu'est-ce ?",
+        "correctAnswer": "Sadza nenyama",
+        "options": [
+          "Sadza nenyama",
+          "Mupunga une dovi",
+          "Muriwo",
+          "Chingwa"
+        ]
+      },
+      {
+        "id": "sn-k7a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sadza nenyama\" mean?",
+        "questionFr": "Que veut dire « Sadza nenyama » ?",
+        "correctAnswer": "Sadza with meat",
+        "options": [
+          "Chicken",
+          "Meat",
+          "Sadza with meat",
+          "Drinks"
+        ],
+        "correctAnswerFr": "Sadza avec de la viande",
+        "optionsFr": [
+          "Poulet",
+          "Viande",
+          "Sadza avec de la viande",
+          "Boissons"
+        ],
+        "explain": "\"Sadza nenyama\" = sadza with meat stew: the feast plate on a big day.",
+        "explainFr": "« Sadza nenyama » = du sadza avec un ragoût de viande : l'assiette de fête des grands jours."
+      },
+      {
+        "id": "sn-k7a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nyama\" mean?",
+        "questionFr": "Que veut dire « Nyama » ?",
+        "correctAnswer": "Meat",
+        "options": [
+          "All of us",
+          "Meat",
+          "Drinks",
+          "Fish"
+        ],
+        "correctAnswerFr": "Viande",
+        "optionsFr": [
+          "Nous tous",
+          "Viande",
+          "Boissons",
+          "Poisson"
+        ],
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "sn-k7a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Hove\" mean?",
+        "questionFr": "Que veut dire « Hove » ?",
+        "correctAnswer": "Fish",
+        "options": [
+          "Chicken",
+          "Drinks",
+          "All of us",
+          "Fish"
+        ],
+        "correctAnswerFr": "Poisson",
+        "optionsFr": [
+          "Poulet",
+          "Boissons",
+          "Nous tous",
+          "Poisson"
+        ],
+        "explain": "\"Hove\" = Fish.",
+        "explainFr": "« Hove » = Poisson."
+      },
+      {
+        "id": "sn-k7a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa huni mumoto, tiri kubika nyama.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa huni mumoto, tiri kubika nyama. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Wood on the fire for the meat.",
+        "explainFr": "Du bois dans le feu pour la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Isa huni mumoto, tiri kubika nyama.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k7a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Huku\" mean?",
+        "questionFr": "Que veut dire « Huku » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Drinks",
+          "Chicken",
+          "Fish",
+          "Meat"
+        ],
+        "correctAnswerFr": "Poulet",
+        "optionsFr": [
+          "Boissons",
+          "Poulet",
+          "Poisson",
+          "Viande"
+        ],
+        "explain": "\"Huku\" = Chicken.",
+        "explainFr": "« Huku » = Poulet."
+      },
+      {
+        "id": "sn-k7a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Zvinwiwa\" mean?",
+        "questionFr": "Que veut dire « Zvinwiwa » ?",
+        "correctAnswer": "Drinks",
+        "options": [
+          "Fish",
+          "Drinks",
+          "All of us",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Boissons",
+        "optionsFr": [
+          "Poisson",
+          "Boissons",
+          "Nous tous",
+          "Poulet"
+        ],
+        "explain": "\"Zvinwiwa\" = Drinks.",
+        "explainFr": "« Zvinwiwa » = Boissons."
+      },
+      {
+        "id": "sn-k7a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tose\" mean?",
+        "questionFr": "Que veut dire « Tose » ?",
+        "correctAnswer": "All of us",
+        "options": [
+          "Fish",
+          "Chicken",
+          "All of us",
+          "Meat"
+        ],
+        "correctAnswerFr": "Nous tous",
+        "optionsFr": [
+          "Poisson",
+          "Poulet",
+          "Nous tous",
+          "Viande"
+        ],
+        "explain": "\"Tose\" = All of us.",
+        "explainFr": "« Tose » = Nous tous."
+      },
+      {
+        "id": "sn-k7a4-q9",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Tose tiri kuuya! Huya nendiro sere.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Tose tiri kuuya! Huya nendiro sere. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Everyone is coming: eight plates (\"sere\" = eight).",
+        "explainFr": "Tout le monde vient : huit assiettes (« sere » = huit).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tose tiri kuuya! Huya nendiro sere.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k7a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Shona?",
+        "questionFr": "Comment dit-on « Viande » en shona ?",
+        "correctAnswer": "Nyama",
+        "options": [
+          "Sadza nenyama",
+          "Hove",
+          "Tose",
+          "Nyama"
+        ],
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "sn-k7a4-q11",
+        "type": "type-answer",
+        "question": "Type \"Meat\" in Shona",
+        "questionFr": "Écris « Viande » en shona",
+        "correctAnswer": "Nyama",
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "sn-k7a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fish\" in Shona?",
+        "questionFr": "Comment dit-on « Poisson » en shona ?",
+        "correctAnswer": "Hove",
+        "options": [
+          "Nyama",
+          "Huku",
+          "Sadza nenyama",
+          "Hove"
+        ],
+        "explain": "\"Hove\" = Fish.",
+        "explainFr": "« Hove » = Poisson."
+      },
+      {
+        "id": "sn-k7a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Sadza nenyama zvaibva. Huya nazvo.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Sadza nenyama zvaibva. Huya nazvo. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the sadza and meat.",
+        "explainFr": "Apporte le sadza et la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sadza nenyama zvaibva. Huya nazvo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k7a4-q14",
+        "type": "type-answer",
+        "question": "Type \"Sadza with meat\" in Shona",
+        "questionFr": "Écris « Sadza avec de la viande » en shona",
+        "correctAnswer": "Sadza nenyama",
+        "explain": "\"Sadza nenyama\" = sadza with meat stew: the feast plate on a big day.",
+        "explainFr": "« Sadza nenyama » = du sadza avec un ragoût de viande : l'assiette de fête des grands jours."
+      },
+      {
+        "id": "sn-k7a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sadza with meat\" in Shona?",
+        "questionFr": "Comment dit-on « Sadza avec de la viande » en shona ?",
+        "correctAnswer": "Sadza nenyama",
+        "options": [
+          "Hove",
+          "Sadza nenyama",
+          "Tose",
+          "Nyama"
+        ],
+        "explain": "\"Sadza nenyama\" = sadza with meat stew: the feast plate on a big day.",
+        "explainFr": "« Sadza nenyama » = du sadza avec un ragoût de viande : l'assiette de fête des grands jours."
+      },
+      {
+        "id": "sn-k7a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"All of us\" in Shona?",
+        "questionFr": "Comment dit-on « Nous tous » en shona ?",
+        "correctAnswer": "Tose",
+        "options": [
+          "Zvinwiwa",
+          "Tose",
+          "Hove",
+          "Nyama"
+        ],
+        "explain": "\"Tose\" = All of us.",
+        "explainFr": "« Tose » = Nous tous."
+      },
+      {
+        "id": "sn-k7a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Huyai tidye! Tose!\"",
+        "questionFr": "Fais ce que demande Rufaro : « Huyai tidye! Tose! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "The feast: all of us, come and eat!",
+        "explainFr": "Le festin : nous tous, venez manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Huyai tidye! Tose!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k7a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drinks\" in Shona?",
+        "questionFr": "Comment dit-on « Boissons » en shona ?",
+        "correctAnswer": "Zvinwiwa",
+        "options": [
+          "Zvinwiwa",
+          "Hove",
+          "Sadza nenyama",
+          "Huku"
+        ],
+        "explain": "\"Zvinwiwa\" = Drinks.",
+        "explainFr": "« Zvinwiwa » = Boissons."
+      },
+      {
+        "id": "sn-k7a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Shona?",
+        "questionFr": "Comment dit-on « Poulet » en shona ?",
+        "correctAnswer": "Huku",
+        "options": [
+          "Nyama",
+          "Huku",
+          "Tose",
+          "Zvinwiwa"
+        ],
+        "explain": "\"Huku\" = Chicken.",
+        "explainFr": "« Huku » = Poulet."
+      },
+      {
+        "id": "sn-k7a4-q20",
+        "type": "type-answer",
+        "question": "Type \"Fish\" in Shona",
+        "questionFr": "Écris « Poisson » en shona",
+        "correctAnswer": "Hove",
+        "explain": "\"Hove\" = Fish.",
+        "explainFr": "« Hove » = Poisson."
+      }
+    ]
+  },
+  {
+    "id": "sn-k7a-5",
+    "stageId": "shona-stage-7",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the festival chest",
+    "titleFr": "Révision : le coffre de la fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Wagona\" mean?",
+        "questionFr": "Que veut dire « Wagona » ?",
+        "correctAnswer": "Well done",
+        "options": [
+          "Blessing",
+          "Well done",
+          "Let's clap",
+          "Joy"
+        ],
+        "correctAnswerFr": "Bravo",
+        "optionsFr": [
+          "Bénédiction",
+          "Bravo",
+          "Applaudissons",
+          "Joie"
+        ],
+        "explain": "\"Wagona\" = Well done.",
+        "explainFr": "« Wagona » = Bravo."
+      },
+      {
+        "id": "sn-k7a5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Enda kurudyi, Farai ari kuridza ngoma!\"",
+        "questionFr": "Fais ce que dit Farai : « Enda kurudyi, Farai ari kuridza ngoma! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Go right, Farai is drumming.",
+        "explainFr": "Va à droite, Farai joue du tambour.",
+        "act": {
+          "scene": "obi",
+          "line": "Enda kurudyi, Farai ari kuridza ngoma!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sn-k7a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drinks\" in Shona?",
+        "questionFr": "Comment dit-on « Boissons » en shona ?",
+        "correctAnswer": "Zvinwiwa",
+        "options": [
+          "Zvinwiwa",
+          "Hove",
+          "Sadza nenyama",
+          "Huku"
+        ],
+        "explain": "\"Zvinwiwa\" = Drinks.",
+        "explainFr": "« Zvinwiwa » = Boissons."
+      },
+      {
+        "id": "sn-k7a5-q4",
+        "type": "type-answer",
+        "question": "Type \"Happy festival\" in Shona",
+        "questionFr": "Écris « Bonne fête » en shona",
+        "correctAnswer": "Mutambo wakanaka",
+        "explain": "\"Mutambo wakanaka\" = Happy festival.",
+        "explainFr": "« Mutambo wakanaka » = Bonne fête."
+      },
+      {
+        "id": "sn-k7a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fish\" in Shona?",
+        "questionFr": "Comment dit-on « Poisson » en shona ?",
+        "correctAnswer": "Hove",
+        "options": [
+          "Nyama",
+          "Huku",
+          "Sadza nenyama",
+          "Hove"
+        ],
+        "explain": "\"Hove\" = Fish.",
+        "explainFr": "« Hove » = Poisson."
+      },
+      {
+        "id": "sn-k7a5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Simukai! Mureza uri kukwira!\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Simukai! Mureza uri kukwira! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "\"Mureza uri kukwira\" = the flag is going up: stand.",
+        "explainFr": "« Mureza uri kukwira » = le drapeau monte : lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Simukai! Mureza uri kukwira!",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "sn-k7a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"To you too\" in Shona?",
+        "questionFr": "Comment dit-on « À vous aussi » en shona ?",
+        "correctAnswer": "Nemiwo",
+        "options": [
+          "Ngatiombere",
+          "Wagona",
+          "Nemiwo",
+          "Ropafadzo"
+        ],
+        "explain": "\"Nemiwo\" = and to you too (polite): \"Mutambo wakanaka!\" \"Nemiwo!\"",
+        "explainFr": "« Nemiwo » = à vous aussi (poli) : « Mutambo wakanaka ! » « Nemiwo ! »"
+      },
+      {
+        "id": "sn-k7a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Jerusarema\" mean?",
+        "questionFr": "Que veut dire « Jerusarema » ?",
+        "correctAnswer": "Jerusarema dance",
+        "options": [
+          "Jerusarema dance",
+          "Shakers",
+          "Thumb piano",
+          "Sing"
+        ],
+        "correctAnswerFr": "Danse jerusarema",
+        "optionsFr": [
+          "Danse jerusarema",
+          "Hochets (maracas)",
+          "Piano à pouces",
+          "Chante"
+        ],
+        "explain": "\"Jerusarema\" = a Shona drum dance on the UNESCO heritage list since 2005.",
+        "explainFr": "« Jerusarema » = une danse shona au tambour, au patrimoine de l'UNESCO depuis 2005."
+      },
+      {
+        "id": "sn-k7a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Independence, freedom\" in Shona?",
+        "questionFr": "Comment dit-on « Indépendance, liberté » en shona ?",
+        "correctAnswer": "Rusununguko",
+        "options": [
+          "Rusununguko",
+          "Mutungamiri",
+          "Mutambo",
+          "Nyika"
+        ],
+        "explain": "\"Rusununguko\" = independence: Zimbabwe became independent on 18 April 1980, and the day is a big festival.",
+        "explainFr": "« Rusununguko » = l'indépendance : le Zimbabwe est indépendant depuis le 18 avril 1980, et ce jour est une grande fête."
+      },
+      {
+        "id": "sn-k7a5-q10",
+        "type": "type-answer",
+        "question": "Type \"Sadza with meat\" in Shona",
+        "questionFr": "Écris « Sadza avec de la viande » en shona",
+        "correctAnswer": "Sadza nenyama",
+        "explain": "\"Sadza nenyama\" = sadza with meat stew: the feast plate on a big day.",
+        "explainFr": "« Sadza nenyama » = du sadza avec un ragoût de viande : l'assiette de fête des grands jours."
+      },
+      {
+        "id": "sn-k7a5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Wagona! Huya pano!\"",
+        "questionFr": "Fais ce que dit Farai : « Wagona! Huya pano! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Farai drummed well: come and congratulate him.",
+        "explainFr": "Farai a bien joué : viens le féliciter.",
+        "act": {
+          "scene": "obi",
+          "line": "Wagona! Huya pano!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sn-k7a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Play the drum\" in Shona?",
+        "questionFr": "Comment dit-on « Joue du tambour » en shona ?",
+        "correctAnswer": "Ridza ngoma",
+        "options": [
+          "Jerusarema",
+          "Hosho",
+          "Ridza ngoma",
+          "Imba"
+        ],
+        "explain": "\"Ridza ngoma\" = Play the drum.",
+        "explainFr": "« Ridza ngoma » = Joue du tambour."
+      },
+      {
+        "id": "sn-k7a5-q13",
+        "type": "multiple-choice",
+        "question": "Green, yellow, red and black stripes, a white triangle with a bird. What is it?",
+        "questionFr": "Des bandes vertes, jaunes, rouges et noires, un triangle blanc avec un oiseau. Qu'est-ce que c'est ?",
+        "correctAnswer": "Mureza",
+        "options": [
+          "Mureza",
+          "Zambia",
+          "Ngoma",
+          "Rambi"
+        ],
+        "explain": "\"Mureza wenyika\" = the national flag. The bird is the Zimbabwe Bird from Great Zimbabwe.",
+        "explainFr": "« Mureza wenyika » = le drapeau national. L'oiseau est l'oiseau du Grand Zimbabwe."
+      },
+      {
+        "id": "sn-k7a5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Isa huni mumoto, tiri kubika nyama.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Isa huni mumoto, tiri kubika nyama. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Wood on the fire for the meat.",
+        "explainFr": "Du bois dans le feu pour la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Isa huni mumoto, tiri kubika nyama.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sn-k7a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy festival\" in Shona?",
+        "questionFr": "Comment dit-on « Bonne fête » en shona ?",
+        "correctAnswer": "Mutambo wakanaka",
+        "options": [
+          "Mutambo wakanaka",
+          "Ropafadzo",
+          "Wagona",
+          "Ngatiombere"
+        ],
+        "explain": "\"Mutambo wakanaka\" = Happy festival.",
+        "explainFr": "« Mutambo wakanaka » = Bonne fête."
+      },
+      {
+        "id": "sn-k7a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Nyika\" mean?",
+        "questionFr": "Que veut dire « Nyika » ?",
+        "correctAnswer": "Country, nation",
+        "options": [
+          "Independence, freedom",
+          "Festival, celebration",
+          "Country, nation",
+          "Leader"
+        ],
+        "correctAnswerFr": "Pays, nation",
+        "optionsFr": [
+          "Indépendance, liberté",
+          "Fête, célébration",
+          "Pays, nation",
+          "Dirigeant"
+        ],
+        "explain": "\"Nyika\" = Country, nation.",
+        "explainFr": "« Nyika » = Pays, nation."
+      },
+      {
+        "id": "sn-k7a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Shona?",
+        "questionFr": "Comment dit-on « Viande » en shona ?",
+        "correctAnswer": "Nyama",
+        "options": [
+          "Sadza nenyama",
+          "Hove",
+          "Tose",
+          "Nyama"
+        ],
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "sn-k7a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sing\" in Shona?",
+        "questionFr": "Comment dit-on « Chante » en shona ?",
+        "correctAnswer": "Imba",
+        "options": [
+          "Ridza ngoma",
+          "Mbira",
+          "Imba",
+          "Jerusarema"
+        ],
+        "explain": "\"Imba\" = Sing.",
+        "explainFr": "« Imba » = Chante."
+      },
+      {
+        "id": "sn-k7a5-q19",
+        "type": "type-answer",
+        "question": "Say \"play the drum\".",
+        "questionFr": "Dis « joue du tambour ».",
+        "correctAnswer": "Ridza ngoma"
+      },
+      {
+        "id": "sn-k7a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Leader\" in Shona?",
+        "questionFr": "Comment dit-on « Dirigeant » en shona ?",
+        "correctAnswer": "Mutungamiri",
+        "options": [
+          "Nyika",
+          "Mutungamiri",
+          "Rusununguko",
+          "Mureza"
+        ],
+        "explain": "\"Mutungamiri\" = Leader.",
+        "explainFr": "« Mutungamiri » = Dirigeant."
+      }
+    ]
+  },
+  {
+    "id": "sn-k7a-6",
+    "stageId": "shona-stage-7",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Rusununguko day",
+    "titleFr": "Le jour de Rusununguko",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7a6-q1",
+        "type": "multiple-choice",
+        "question": "Rusununguko morning. Rufaro greets you. What does she say?",
+        "questionFr": "Le matin de Rusununguko. Rufaro te salue. Que dit-elle ?",
+        "correctAnswer": "Mutambo wakanaka!",
+        "options": [
+          "Mutambo wakanaka!",
+          "Murare zvakanaka!",
+          "Ndichaburuka pano!",
+          "Deredza mutengo!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mutambo wakanaka!",
+          "wave": true,
+          "reply": "Nemiwo!"
+        }
+      },
+      {
+        "id": "sn-k7a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mureza\" mean?",
+        "questionFr": "Que veut dire « Mureza » ?",
+        "correctAnswer": "Flag",
+        "options": [
+          "Leader",
+          "Country, nation",
+          "Independence, freedom",
+          "Flag"
+        ],
+        "correctAnswerFr": "Drapeau",
+        "optionsFr": [
+          "Dirigeant",
+          "Pays, nation",
+          "Indépendance, liberté",
+          "Drapeau"
+        ],
+        "explain": "\"Mureza\" = Flag.",
+        "explainFr": "« Mureza » = Drapeau."
+      },
+      {
+        "id": "sn-k7a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Wagona\" mean?",
+        "questionFr": "Que veut dire « Wagona » ?",
+        "correctAnswer": "Well done",
+        "options": [
+          "Blessing",
+          "Well done",
+          "Let's clap",
+          "Joy"
+        ],
+        "correctAnswerFr": "Bravo",
+        "optionsFr": [
+          "Bénédiction",
+          "Bravo",
+          "Applaudissons",
+          "Joie"
+        ],
+        "explain": "\"Wagona\" = Well done.",
+        "explainFr": "« Wagona » = Bravo."
+      },
+      {
+        "id": "sn-k7a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndipe zambia, nhasi mutambo!\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndipe zambia, nhasi mutambo! »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The zambia for the festival.",
+        "explainFr": "Le zambia pour la fête.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipe zambia, nhasi mutambo!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k7a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"All of us\" in Shona?",
+        "questionFr": "Comment dit-on « Nous tous » en shona ?",
+        "correctAnswer": "Tose",
+        "options": [
+          "Zvinwiwa",
+          "Tose",
+          "Hove",
+          "Nyama"
+        ],
+        "explain": "\"Tose\" = All of us.",
+        "explainFr": "« Tose » = Nous tous."
+      },
+      {
+        "id": "sn-k7a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Rusununguko\" mean?",
+        "questionFr": "Que veut dire « Rusununguko » ?",
+        "correctAnswer": "Independence, freedom",
+        "options": [
+          "Flag",
+          "Independence, freedom",
+          "Festival, celebration",
+          "Line, row (of a parade)"
+        ],
+        "correctAnswerFr": "Indépendance, liberté",
+        "optionsFr": [
+          "Drapeau",
+          "Indépendance, liberté",
+          "Fête, célébration",
+          "Rang, file (du défilé)"
+        ],
+        "explain": "\"Rusununguko\" = independence: Zimbabwe became independent on 18 April 1980, and the day is a big festival.",
+        "explainFr": "« Rusununguko » = l'indépendance : le Zimbabwe est indépendant depuis le 18 avril 1980, et ce jour est une grande fête."
+      },
+      {
+        "id": "sn-k7a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Simukai! Mureza uri kukwira!\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Simukai! Mureza uri kukwira! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "Stand, the flag is going up.",
+        "explainFr": "Lève-toi, le drapeau monte.",
+        "act": {
+          "scene": "obi",
+          "line": "Simukai! Mureza uri kukwira!",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "sn-k7a6-q8",
+        "type": "type-answer",
+        "question": "Type \"Meat\" in Shona",
+        "questionFr": "Écris « Viande » en shona",
+        "correctAnswer": "Nyama",
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "sn-k7a6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Nyika\" mean?",
+        "questionFr": "Que veut dire « Nyika » ?",
+        "correctAnswer": "Country, nation",
+        "options": [
+          "Independence, freedom",
+          "Festival, celebration",
+          "Country, nation",
+          "Leader"
+        ],
+        "correctAnswerFr": "Pays, nation",
+        "optionsFr": [
+          "Indépendance, liberté",
+          "Fête, célébration",
+          "Pays, nation",
+          "Dirigeant"
+        ],
+        "explain": "\"Nyika\" = Country, nation.",
+        "explainFr": "« Nyika » = Pays, nation."
+      },
+      {
+        "id": "sn-k7a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Tamba Jerusarema!\"",
+        "questionFr": "Fais ce que dit Farai : « Tamba Jerusarema! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance with Farai.",
+        "explainFr": "Danse avec Farai.",
+        "act": {
+          "scene": "obi",
+          "line": "Tamba Jerusarema!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sn-k7a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sing\" in Shona?",
+        "questionFr": "Comment dit-on « Chante » en shona ?",
+        "correctAnswer": "Imba",
+        "options": [
+          "Ridza ngoma",
+          "Mbira",
+          "Imba",
+          "Jerusarema"
+        ],
+        "explain": "\"Imba\" = Sing.",
+        "explainFr": "« Imba » = Chante."
+      },
+      {
+        "id": "sn-k7a6-q12",
+        "type": "multiple-choice",
+        "question": "The feast plate: sadza with meat stew. What is it?",
+        "questionFr": "L'assiette de fête : du sadza avec un ragoût de viande. Qu'est-ce ?",
+        "correctAnswer": "Sadza nenyama",
+        "options": [
+          "Sadza nenyama",
+          "Mupunga une dovi",
+          "Muriwo",
+          "Chingwa"
+        ]
+      },
+      {
+        "id": "sn-k7a6-q13",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Huya nendiro nhanhatu.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Huya nendiro nhanhatu. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six plates for the feast.",
+        "explainFr": "Six assiettes pour le festin.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Huya nendiro nhanhatu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k7a6-q14",
+        "type": "multiple-choice",
+        "question": "Which Shona drum dance is on the UNESCO heritage list?",
+        "questionFr": "Quelle danse shona au tambour est au patrimoine de l'UNESCO ?",
+        "correctAnswer": "Jerusarema",
+        "options": [
+          "Jerusarema",
+          "Mbira",
+          "Hosho",
+          "Ngano"
+        ]
+      },
+      {
+        "id": "sn-k7a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Zvinwiwa\" mean?",
+        "questionFr": "Que veut dire « Zvinwiwa » ?",
+        "correctAnswer": "Drinks",
+        "options": [
+          "Fish",
+          "Drinks",
+          "All of us",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Boissons",
+        "optionsFr": [
+          "Poisson",
+          "Boissons",
+          "Nous tous",
+          "Poulet"
+        ],
+        "explain": "\"Zvinwiwa\" = Drinks.",
+        "explainFr": "« Zvinwiwa » = Boissons."
+      },
+      {
+        "id": "sn-k7a6-q16",
+        "type": "multiple-choice",
+        "question": "Farai stops drumming. What do you shout?",
+        "questionFr": "Farai arrête de jouer. Que cries-tu ?",
+        "correctAnswer": "Wagona!",
+        "options": [
+          "Wagona!",
+          "Ndaguta!",
+          "Ndimirire!",
+          "Handizivi!"
+        ]
+      },
+      {
+        "id": "sn-k7a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Festival, celebration\" in Shona?",
+        "questionFr": "Comment dit-on « Fête, célébration » en shona ?",
+        "correctAnswer": "Mutambo",
+        "options": [
+          "Rusununguko",
+          "Mutambo",
+          "Mutungamiri",
+          "Nyika"
+        ],
+        "explain": "\"Mutambo\" = Festival, celebration.",
+        "explainFr": "« Mutambo » = Fête, célébration."
+      },
+      {
+        "id": "sn-k7a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Jerusarema dance\" in Shona?",
+        "questionFr": "Comment dit-on « Danse jerusarema » en shona ?",
+        "correctAnswer": "Jerusarema",
+        "options": [
+          "Mbira",
+          "Hosho",
+          "Ombera maoko",
+          "Jerusarema"
+        ],
+        "explain": "\"Jerusarema\" = a Shona drum dance on the UNESCO heritage list since 2005.",
+        "explainFr": "« Jerusarema » = une danse shona au tambour, au patrimoine de l'UNESCO depuis 2005."
+      },
+      {
+        "id": "sn-k7a6-q19",
+        "type": "multiple-choice",
+        "question": "Metal keys on a wooden board, played with the thumbs, is ...?",
+        "questionFr": "Des lames de métal sur une planche, jouées avec les pouces, c'est ... ?",
+        "correctAnswer": "Mbira",
+        "options": [
+          "Mbira",
+          "Hosho",
+          "Ngoma",
+          "Mureza"
+        ]
+      },
+      {
+        "id": "sn-k7a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Line, row (of a parade)\" in Shona?",
+        "questionFr": "Comment dit-on « Rang, file (du défilé) » en shona ?",
+        "correctAnswer": "Mutsetse",
+        "options": [
+          "Mutambo",
+          "Mutsetse",
+          "Rusununguko",
+          "Mutungamiri"
+        ],
+        "explain": "\"Mutsetse\" = Line, row (of a parade).",
+        "explainFr": "« Mutsetse » = Rang, file (du défilé)."
+      }
+    ]
+  },
+  {
+    "id": "sn-k7a-7",
+    "stageId": "shona-stage-7",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The final test",
+    "titleFr": "L'épreuve finale",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7a7-q1",
+        "type": "multiple-choice",
+        "question": "The final test. Sekuru greets you: \"Mutambo wakanaka!\" The right answer?",
+        "questionFr": "L'épreuve finale. Sekuru te salue : « Mutambo wakanaka ! » La bonne réponse ?",
+        "correctAnswer": "Nemiwo",
+        "options": [
+          "Nemiwo",
+          "Makorokoto",
+          "Hapana basa",
+          "Wagona"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mutambo wakanaka, mwana wangu!",
+          "wave": true
+        }
+      },
+      {
+        "id": "sn-k7a7-m1",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Tamba Jerusarema!\"",
+        "questionFr": "Fais ce que dit Farai : « Tamba Jerusarema! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance with Farai.",
+        "explainFr": "Danse avec Farai.",
+        "act": {
+          "scene": "obi",
+          "line": "Tamba Jerusarema!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sn-k7a7-m2",
+        "type": "type-answer",
+        "question": "Type \"Meat\" in Shona",
+        "questionFr": "Écris « Viande » en shona",
+        "correctAnswer": "Nyama",
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "sn-k7a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Ngatiombere\" mean?",
+        "questionFr": "Que veut dire « Ngatiombere » ?",
+        "correctAnswer": "Let's clap",
+        "options": [
+          "Let's clap",
+          "To you too",
+          "Joy",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Applaudissons",
+        "optionsFr": [
+          "Applaudissons",
+          "À vous aussi",
+          "Joie",
+          "Bénédiction"
+        ],
+        "explain": "\"Ngatiombere\" = Let's clap.",
+        "explainFr": "« Ngatiombere » = Applaudissons."
+      },
+      {
+        "id": "sn-k7a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Line, row (of a parade)\" in Shona?",
+        "questionFr": "Comment dit-on « Rang, file (du défilé) » en shona ?",
+        "correctAnswer": "Mutsetse",
+        "options": [
+          "Mutambo",
+          "Mutsetse",
+          "Rusununguko",
+          "Mutungamiri"
+        ],
+        "explain": "\"Mutsetse\" = Line, row (of a parade).",
+        "explainFr": "« Mutsetse » = Rang, file (du défilé)."
+      },
+      {
+        "id": "sn-k7a7-m5",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndipe zambia, nhasi mutambo!\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndipe zambia, nhasi mutambo! »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The zambia for the festival.",
+        "explainFr": "Le zambia pour la fête.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ndipe zambia, nhasi mutambo!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k7a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clap your hands\" in Shona?",
+        "questionFr": "Comment dit-on « Tape des mains » en shona ?",
+        "correctAnswer": "Ombera maoko",
+        "options": [
+          "Ridza ngoma",
+          "Imba",
+          "Ombera maoko",
+          "Jerusarema"
+        ],
+        "explain": "\"Ombera maoko\" = Clap your hands.",
+        "explainFr": "« Ombera maoko » = Tape des mains."
+      },
+      {
+        "id": "sn-k7a7-m7",
+        "type": "type-answer",
+        "question": "Type \"Shakers\" in Shona",
+        "questionFr": "Écris « Hochets (maracas) » en shona",
+        "correctAnswer": "Hosho",
+        "explain": "\"Hosho\" = gourd shakers that keep the beat with the mbira.",
+        "explainFr": "« Hosho » = des calebasses qui gardent le rythme avec la mbira."
+      },
+      {
+        "id": "sn-k7a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Mutungamiri\" mean?",
+        "questionFr": "Que veut dire « Mutungamiri » ?",
+        "correctAnswer": "Leader",
+        "options": [
+          "Independence, freedom",
+          "Festival, celebration",
+          "Leader",
+          "Flag"
+        ],
+        "correctAnswerFr": "Dirigeant",
+        "optionsFr": [
+          "Indépendance, liberté",
+          "Fête, célébration",
+          "Dirigeant",
+          "Drapeau"
+        ],
+        "explain": "\"Mutungamiri\" = Leader.",
+        "explainFr": "« Mutungamiri » = Dirigeant."
+      },
+      {
+        "id": "sn-k7a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Mufaro\" mean?",
+        "questionFr": "Que veut dire « Mufaro » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Happy festival",
+          "Blessing",
+          "Joy",
+          "Let's clap"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Bonne fête",
+          "Bénédiction",
+          "Joie",
+          "Applaudissons"
+        ],
+        "explain": "\"Mufaro\" = Joy.",
+        "explainFr": "« Mufaro » = Joie."
+      },
+      {
+        "id": "sn-k7a7-m10",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Mwari vakuropafadze!\" What does he give you?",
+        "questionFr": "Sekuru : « Mwari vakuropafadze ! » Que te donne-t-il ?",
+        "correctAnswer": "A blessing",
+        "options": [
+          "A blessing",
+          "Money",
+          "A drum",
+          "Food"
+        ],
+        "correctAnswerFr": "Une bénédiction",
+        "optionsFr": [
+          "Une bénédiction",
+          "De l'argent",
+          "Un tambour",
+          "De la nourriture"
+        ]
+      },
+      {
+        "id": "sn-k7a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Flag\" in Shona?",
+        "questionFr": "Comment dit-on « Drapeau » en shona ?",
+        "correctAnswer": "Mureza",
+        "options": [
+          "Nyika",
+          "Mutambo",
+          "Mutungamiri",
+          "Mureza"
+        ],
+        "explain": "\"Mureza\" = Flag.",
+        "explainFr": "« Mureza » = Drapeau."
+      },
+      {
+        "id": "sn-k7a7-m12",
+        "type": "multiple-choice",
+        "question": "Which Shona drum dance is on the UNESCO heritage list?",
+        "questionFr": "Quelle danse shona au tambour est au patrimoine de l'UNESCO ?",
+        "correctAnswer": "Jerusarema",
+        "options": [
+          "Jerusarema",
+          "Mbira",
+          "Hosho",
+          "Ngano"
+        ]
+      },
+      {
+        "id": "sn-k7a7-m13",
+        "type": "multiple-choice",
+        "question": "The feast plate: sadza with meat stew. What is it?",
+        "questionFr": "L'assiette de fête : du sadza avec un ragoût de viande. Qu'est-ce ?",
+        "correctAnswer": "Sadza nenyama",
+        "options": [
+          "Sadza nenyama",
+          "Mupunga une dovi",
+          "Muriwo",
+          "Chingwa"
+        ]
+      },
+      {
+        "id": "sn-k7a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Shona?",
+        "questionFr": "Comment dit-on « Bénédiction » en shona ?",
+        "correctAnswer": "Ropafadzo",
+        "options": [
+          "Nemiwo",
+          "Mutambo wakanaka",
+          "Ngatiombere",
+          "Ropafadzo"
+        ],
+        "explain": "\"Ropafadzo\" = Blessing.",
+        "explainFr": "« Ropafadzo » = Bénédiction."
+      },
+      {
+        "id": "sn-k7a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Mutambo\" mean?",
+        "questionFr": "Que veut dire « Mutambo » ?",
+        "correctAnswer": "Festival, celebration",
+        "options": [
+          "Line, row (of a parade)",
+          "Flag",
+          "Independence, freedom",
+          "Festival, celebration"
+        ],
+        "correctAnswerFr": "Fête, célébration",
+        "optionsFr": [
+          "Rang, file (du défilé)",
+          "Drapeau",
+          "Indépendance, liberté",
+          "Fête, célébration"
+        ],
+        "explain": "\"Mutambo\" = Festival, celebration.",
+        "explainFr": "« Mutambo » = Fête, célébration."
+      },
+      {
+        "id": "sn-k7a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Huku\" mean?",
+        "questionFr": "Que veut dire « Huku » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Drinks",
+          "Chicken",
+          "Fish",
+          "Meat"
+        ],
+        "correctAnswerFr": "Poulet",
+        "optionsFr": [
+          "Boissons",
+          "Poulet",
+          "Poisson",
+          "Viande"
+        ],
+        "explain": "\"Huku\" = Chicken.",
+        "explainFr": "« Huku » = Poulet."
+      },
+      {
+        "id": "sn-k7a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Jerusarema\" mean?",
+        "questionFr": "Que veut dire « Jerusarema » ?",
+        "correctAnswer": "Jerusarema dance",
+        "options": [
+          "Jerusarema dance",
+          "Shakers",
+          "Thumb piano",
+          "Sing"
+        ],
+        "correctAnswerFr": "Danse jerusarema",
+        "optionsFr": [
+          "Danse jerusarema",
+          "Hochets (maracas)",
+          "Piano à pouces",
+          "Chante"
+        ],
+        "explain": "\"Jerusarema\" = a Shona drum dance on the UNESCO heritage list since 2005.",
+        "explainFr": "« Jerusarema » = une danse shona au tambour, au patrimoine de l'UNESCO depuis 2005."
+      },
+      {
+        "id": "sn-k7a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Shona?",
+        "questionFr": "Comment dit-on « Viande » en shona ?",
+        "correctAnswer": "Nyama",
+        "options": [
+          "Sadza nenyama",
+          "Hove",
+          "Tose",
+          "Nyama"
+        ],
+        "explain": "\"Nyama\" = Meat.",
+        "explainFr": "« Nyama » = Viande."
+      },
+      {
+        "id": "sn-k7a7-q20",
+        "type": "multiple-choice",
+        "question": "Sekuru stands: \"Wava nyanzvi yeChiShona!\" What are you now?",
+        "questionFr": "Sekuru se lève : « Wava nyanzvi yeChiShona ! » Que es-tu maintenant ?",
+        "correctAnswer": "A master of Shona",
+        "options": [
+          "A master of Shona",
+          "A visitor",
+          "A trader",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un maître du shona",
+        "optionsFr": [
+          "Un maître du shona",
+          "Un visiteur",
+          "Un commerçant",
+          "Un tambourineur"
+        ],
+        "explain": "\"Nyanzvi yeChiShona\" = master of Shona: the highest title!",
+        "explainFr": "« Nyanzvi yeChiShona » = maître du shona : le plus haut titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Wava nyanzvi yeChiShona!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k7b-1",
+    "stageId": "shona-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Tatenda, Rudo: names with meanings",
+    "titleFr": "Tatenda, Rudo : des prénoms qui ont un sens",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7b1-q1",
+        "type": "multiple-choice",
+        "question": "Many Shona names are words with a meaning. What does the name Tatenda mean?",
+        "questionFr": "Beaucoup de prénoms shona sont des mots. Que veut dire le prénom Tatenda ?",
+        "correctAnswer": "We thank",
+        "options": [
+          "We thank",
+          "Love",
+          "Grace",
+          "Gift"
+        ],
+        "correctAnswerFr": "Nous remercions",
+        "optionsFr": [
+          "Nous remercions",
+          "Amour",
+          "Grâce",
+          "Cadeau"
+        ]
+      },
+      {
+        "id": "sn-k7b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tatenda\" mean?",
+        "questionFr": "Que veut dire « Tatenda » ?",
+        "correctAnswer": "We thank (a name)",
+        "options": [
+          "Grace (a name)",
+          "We thank (a name)",
+          "Name",
+          "Love (a name)"
+        ],
+        "correctAnswerFr": "Nous remercions (un prénom)",
+        "optionsFr": [
+          "Grâce (un prénom)",
+          "Nous remercions (un prénom)",
+          "Nom",
+          "Amour (un prénom)"
+        ],
+        "explain": "\"Tatenda\" = We thank (a name).",
+        "explainFr": "« Tatenda » = Nous remercions (un prénom)."
+      },
+      {
+        "id": "sn-k7b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Chipo\" mean?",
+        "questionFr": "Que veut dire « Chipo » ?",
+        "correctAnswer": "Gift (a name)",
+        "options": [
+          "Love (a name)",
+          "Gift (a name)",
+          "We thank (a name)",
+          "Name"
+        ],
+        "correctAnswerFr": "Cadeau (un prénom)",
+        "optionsFr": [
+          "Amour (un prénom)",
+          "Cadeau (un prénom)",
+          "Nous remercions (un prénom)",
+          "Nom"
+        ],
+        "explain": "\"Chipo\" = Gift (a name).",
+        "explainFr": "« Chipo » = Cadeau (un prénom)."
+      },
+      {
+        "id": "sn-k7b1-q4",
+        "type": "multiple-choice",
+        "question": "Our Rufaro has a name that means ...?",
+        "questionFr": "Le prénom de notre Rufaro veut dire ... ?",
+        "correctAnswer": "Happiness",
+        "options": [
+          "Happiness",
+          "Gift",
+          "Grace",
+          "Night"
+        ],
+        "correctAnswerFr": "Bonheur",
+        "optionsFr": [
+          "Bonheur",
+          "Cadeau",
+          "Grâce",
+          "Nuit"
+        ]
+      },
+      {
+        "id": "sn-k7b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Nyasha\" mean?",
+        "questionFr": "Que veut dire « Nyasha » ?",
+        "correctAnswer": "Grace (a name)",
+        "options": [
+          "Gift (a name)",
+          "We thank (a name)",
+          "Grace (a name)",
+          "Name"
+        ],
+        "correctAnswerFr": "Grâce (un prénom)",
+        "optionsFr": [
+          "Cadeau (un prénom)",
+          "Nous remercions (un prénom)",
+          "Grâce (un prénom)",
+          "Nom"
+        ],
+        "explain": "\"Nyasha\" = Grace (a name).",
+        "explainFr": "« Nyasha » = Grâce (un prénom)."
+      },
+      {
+        "id": "sn-k7b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Rudo\" mean?",
+        "questionFr": "Que veut dire « Rudo » ?",
+        "correctAnswer": "Love (a name)",
+        "options": [
+          "We thank (a name)",
+          "Grace (a name)",
+          "Name",
+          "Love (a name)"
+        ],
+        "correctAnswerFr": "Amour (un prénom)",
+        "optionsFr": [
+          "Nous remercions (un prénom)",
+          "Grâce (un prénom)",
+          "Nom",
+          "Amour (un prénom)"
+        ],
+        "explain": "\"Rudo\" = Love (a name).",
+        "explainFr": "« Rudo » = Amour (un prénom)."
+      },
+      {
+        "id": "sn-k7b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Rufaro\" mean?",
+        "questionFr": "Que veut dire « Rufaro » ?",
+        "correctAnswer": "Happiness (a name)",
+        "options": [
+          "Grace (a name)",
+          "Love (a name)",
+          "Happiness (a name)",
+          "Gift (a name)"
+        ],
+        "correctAnswerFr": "Bonheur (un prénom)",
+        "optionsFr": [
+          "Grâce (un prénom)",
+          "Amour (un prénom)",
+          "Bonheur (un prénom)",
+          "Cadeau (un prénom)"
+        ],
+        "explain": "\"Rufaro\" = Happiness (a name).",
+        "explainFr": "« Rufaro » = Bonheur (un prénom)."
+      },
+      {
+        "id": "sn-k7b1-q8",
+        "type": "multiple-choice",
+        "question": "A baby came after a long wait and the parents are thankful. Which name fits best?",
+        "questionFr": "Un bébé est arrivé après une longue attente et les parents remercient. Quel prénom convient le mieux ?",
+        "correctAnswer": "Tatenda",
+        "options": [
+          "Tatenda",
+          "Rudo",
+          "Nyasha",
+          "Hove"
+        ],
+        "explain": "\"Tatenda\" = we thank: the parents thank God for the child.",
+        "explainFr": "« Tatenda » = nous remercions : les parents remercient Dieu pour l'enfant."
+      },
+      {
+        "id": "sn-k7b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Zita\" mean?",
+        "questionFr": "Que veut dire « Zita » ?",
+        "correctAnswer": "Name",
+        "options": [
+          "Name",
+          "Love (a name)",
+          "We thank (a name)",
+          "Happiness (a name)"
+        ],
+        "correctAnswerFr": "Nom",
+        "optionsFr": [
+          "Nom",
+          "Amour (un prénom)",
+          "Nous remercions (un prénom)",
+          "Bonheur (un prénom)"
+        ],
+        "explain": "\"Zita\" = Name.",
+        "explainFr": "« Zita » = Nom."
+      },
+      {
+        "id": "sn-k7b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grace (a name)\" in Shona?",
+        "questionFr": "Comment dit-on « Grâce (un prénom) » en shona ?",
+        "correctAnswer": "Nyasha",
+        "options": [
+          "Nyasha",
+          "Chipo",
+          "Tatenda",
+          "Rufaro"
+        ],
+        "explain": "\"Nyasha\" = Grace (a name).",
+        "explainFr": "« Nyasha » = Grâce (un prénom)."
+      },
+      {
+        "id": "sn-k7b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love (a name)\" in Shona?",
+        "questionFr": "Comment dit-on « Amour (un prénom) » en shona ?",
+        "correctAnswer": "Rudo",
+        "options": [
+          "Nyasha",
+          "Rudo",
+          "Zita",
+          "Rufaro"
+        ],
+        "explain": "\"Rudo\" = Love (a name).",
+        "explainFr": "« Rudo » = Amour (un prénom)."
+      },
+      {
+        "id": "sn-k7b1-q12",
+        "type": "multiple-choice",
+        "question": "The name Rudo means ...?",
+        "questionFr": "Le prénom Rudo veut dire ... ?",
+        "correctAnswer": "Love",
+        "options": [
+          "Love",
+          "Grace",
+          "Gift",
+          "Strength"
+        ],
+        "correctAnswerFr": "Amour",
+        "optionsFr": [
+          "Amour",
+          "Grâce",
+          "Cadeau",
+          "Force"
+        ]
+      },
+      {
+        "id": "sn-k7b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name\" in Shona?",
+        "questionFr": "Comment dit-on « Nom » en shona ?",
+        "correctAnswer": "Zita",
+        "options": [
+          "Chipo",
+          "Tatenda",
+          "Zita",
+          "Rufaro"
+        ],
+        "explain": "\"Zita\" = Name.",
+        "explainFr": "« Zita » = Nom."
+      },
+      {
+        "id": "sn-k7b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happiness (a name)\" in Shona?",
+        "questionFr": "Comment dit-on « Bonheur (un prénom) » en shona ?",
+        "correctAnswer": "Rufaro",
+        "options": [
+          "Nyasha",
+          "Rufaro",
+          "Chipo",
+          "Rudo"
+        ],
+        "explain": "\"Rufaro\" = Happiness (a name).",
+        "explainFr": "« Rufaro » = Bonheur (un prénom)."
+      },
+      {
+        "id": "sn-k7b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"We thank (a name)\" in Shona?",
+        "questionFr": "Comment dit-on « Nous remercions (un prénom) » en shona ?",
+        "correctAnswer": "Tatenda",
+        "options": [
+          "Rufaro",
+          "Rudo",
+          "Tatenda",
+          "Chipo"
+        ],
+        "explain": "\"Tatenda\" = We thank (a name).",
+        "explainFr": "« Tatenda » = Nous remercions (un prénom)."
+      },
+      {
+        "id": "sn-k7b1-q16",
+        "type": "multiple-choice",
+        "question": "A child is a gift from God. Which name fits?",
+        "questionFr": "Un enfant est un cadeau de Dieu. Quel prénom convient ?",
+        "correctAnswer": "Chipo",
+        "options": [
+          "Chipo",
+          "Zita",
+          "Moto",
+          "Gudo"
+        ]
+      },
+      {
+        "id": "sn-k7b1-q17",
+        "type": "type-answer",
+        "question": "Type \"Gift (a name)\" in Shona",
+        "questionFr": "Écris « Cadeau (un prénom) » en shona",
+        "correctAnswer": "Chipo",
+        "explain": "\"Chipo\" = Gift (a name).",
+        "explainFr": "« Chipo » = Cadeau (un prénom)."
+      },
+      {
+        "id": "sn-k7b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift (a name)\" in Shona?",
+        "questionFr": "Comment dit-on « Cadeau (un prénom) » en shona ?",
+        "correctAnswer": "Chipo",
+        "options": [
+          "Nyasha",
+          "Rudo",
+          "Tatenda",
+          "Chipo"
+        ],
+        "explain": "\"Chipo\" = Gift (a name).",
+        "explainFr": "« Chipo » = Cadeau (un prénom)."
+      },
+      {
+        "id": "sn-k7b1-q19",
+        "type": "type-answer",
+        "question": "Type the name that means \"grace\".",
+        "questionFr": "Écris le prénom qui veut dire « grâce ».",
+        "correctAnswer": "Nyasha"
+      },
+      {
+        "id": "sn-k7b1-q20",
+        "type": "type-answer",
+        "question": "Type \"We thank (a name)\" in Shona",
+        "questionFr": "Écris « Nous remercions (un prénom) » en shona",
+        "correctAnswer": "Tatenda",
+        "explain": "\"Tatenda\" = We thank (a name).",
+        "explainFr": "« Tatenda » = Nous remercions (un prénom)."
+      }
+    ]
+  },
+  {
+    "id": "sn-k7b-2",
+    "stageId": "shona-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Mapatya and mutupo: twins and totems",
+    "titleFr": "Mapatya et mutupo : jumeaux et totems",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7b2-q1",
+        "type": "multiple-choice",
+        "question": "Two babies are born together. What are twins called?",
+        "questionFr": "Deux bébés naissent ensemble. Comment dit-on jumeaux ?",
+        "correctAnswer": "Mapatya",
+        "options": [
+          "Mapatya",
+          "Hama",
+          "Vasekuru",
+          "Vaenzi"
+        ]
+      },
+      {
+        "id": "sn-k7b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mapatya\" mean?",
+        "questionFr": "Que veut dire « Mapatya » ?",
+        "correctAnswer": "Twins",
+        "options": [
+          "Older sibling",
+          "What is your name?",
+          "Twins",
+          "Lion (a totem)"
+        ],
+        "correctAnswerFr": "Jumeaux",
+        "optionsFr": [
+          "Aîné(e)",
+          "Comment tu t'appelles ?",
+          "Jumeaux",
+          "Lion (un totem)"
+        ],
+        "explain": "\"Mapatya\" = Twins.",
+        "explainFr": "« Mapatya » = Jumeaux."
+      },
+      {
+        "id": "sn-k7b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mukoma\" mean?",
+        "questionFr": "Que veut dire « Mukoma » ?",
+        "correctAnswer": "Older sibling",
+        "options": [
+          "Twins",
+          "Older sibling",
+          "Younger sibling",
+          "Lion (a totem)"
+        ],
+        "correctAnswerFr": "Aîné(e)",
+        "optionsFr": [
+          "Jumeaux",
+          "Aîné(e)",
+          "Cadet(te)",
+          "Lion (un totem)"
+        ],
+        "explain": "\"Mukoma\" = Older sibling.",
+        "explainFr": "« Mukoma » = Aîné(e)."
+      },
+      {
+        "id": "sn-k7b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Munin'ina\" mean?",
+        "questionFr": "Que veut dire « Munin'ina » ?",
+        "correctAnswer": "Younger sibling",
+        "options": [
+          "What is your name?",
+          "Lion (a totem)",
+          "Clan totem",
+          "Younger sibling"
+        ],
+        "correctAnswerFr": "Cadet(te)",
+        "optionsFr": [
+          "Comment tu t'appelles ?",
+          "Lion (un totem)",
+          "Totem du clan",
+          "Cadet(te)"
+        ],
+        "explain": "\"Munin'ina\" = Younger sibling.",
+        "explainFr": "« Munin'ina » = Cadet(te)."
+      },
+      {
+        "id": "sn-k7b2-q5",
+        "type": "multiple-choice",
+        "question": "Sekuru's family totem is the lion. What is his mutupo?",
+        "questionFr": "Le totem de la famille de Sekuru est le lion. Quel est son mutupo ?",
+        "correctAnswer": "Shumba",
+        "options": [
+          "Shumba",
+          "Gudo",
+          "Tsuro",
+          "Huku"
+        ]
+      },
+      {
+        "id": "sn-k7b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mutupo\" mean?",
+        "questionFr": "Que veut dire « Mutupo » ?",
+        "correctAnswer": "Clan totem",
+        "options": [
+          "Clan totem",
+          "Older sibling",
+          "Lion (a totem)",
+          "What is your name?"
+        ],
+        "correctAnswerFr": "Totem du clan",
+        "optionsFr": [
+          "Totem du clan",
+          "Aîné(e)",
+          "Lion (un totem)",
+          "Comment tu t'appelles ?"
+        ],
+        "explain": "\"Mutupo\" = the clan totem, an animal or a body part (Shumba = lion, Moyo = heart, Soko = monkey). People greet each other by it.",
+        "explainFr": "« Mutupo » = le totem du clan, un animal ou une partie du corps (Shumba = lion, Moyo = cœur, Soko = singe). On se salue par lui."
+      },
+      {
+        "id": "sn-k7b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Shumba\" mean?",
+        "questionFr": "Que veut dire « Shumba » ?",
+        "correctAnswer": "Lion (a totem)",
+        "options": [
+          "Clan totem",
+          "What is your name?",
+          "Older sibling",
+          "Lion (a totem)"
+        ],
+        "correctAnswerFr": "Lion (un totem)",
+        "optionsFr": [
+          "Totem du clan",
+          "Comment tu t'appelles ?",
+          "Aîné(e)",
+          "Lion (un totem)"
+        ],
+        "explain": "\"Shumba\" = Lion (a totem).",
+        "explainFr": "« Shumba » = Lion (un totem)."
+      },
+      {
+        "id": "sn-k7b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Zita rako ndiani?\" mean?",
+        "questionFr": "Que veut dire « Zita rako ndiani? » ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "What is your name?",
+          "Older sibling",
+          "Younger sibling",
+          "Clan totem"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Comment tu t'appelles ?",
+          "Aîné(e)",
+          "Cadet(te)",
+          "Totem du clan"
+        ],
+        "explain": "\"Zita rako ndiani?\" = What is your name?",
+        "explainFr": "« Zita rako ndiani? » = Comment tu t'appelles ?"
+      },
+      {
+        "id": "sn-k7b2-q9",
+        "type": "multiple-choice",
+        "question": "Rufaro is 14, Tinashe 12. Tinashe is her ...?",
+        "questionFr": "Rufaro a 14 ans, Tinashe 12. Tinashe est son ... ?",
+        "correctAnswer": "Munin'ina",
+        "options": [
+          "Munin'ina",
+          "Mukoma",
+          "Sekuru",
+          "Baba"
+        ]
+      },
+      {
+        "id": "sn-k7b2-q10",
+        "type": "type-answer",
+        "question": "Type \"Younger sibling\" in Shona",
+        "questionFr": "Écris « Cadet(te) » en shona",
+        "correctAnswer": "Munin'ina",
+        "explain": "\"Munin'ina\" = Younger sibling.",
+        "explainFr": "« Munin'ina » = Cadet(te)."
+      },
+      {
+        "id": "sn-k7b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger sibling\" in Shona?",
+        "questionFr": "Comment dit-on « Cadet(te) » en shona ?",
+        "correctAnswer": "Munin'ina",
+        "options": [
+          "Mapatya",
+          "Zita rako ndiani?",
+          "Munin'ina",
+          "Mukoma"
+        ],
+        "explain": "\"Munin'ina\" = Younger sibling.",
+        "explainFr": "« Munin'ina » = Cadet(te)."
+      },
+      {
+        "id": "sn-k7b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Older sibling\" in Shona",
+        "questionFr": "Écris « Aîné(e) » en shona",
+        "correctAnswer": "Mukoma",
+        "explain": "\"Mukoma\" = Older sibling.",
+        "explainFr": "« Mukoma » = Aîné(e)."
+      },
+      {
+        "id": "sn-k7b2-q13",
+        "type": "multiple-choice",
+        "question": "Rufaro: \"Zita rako ndiani?\" What does she ask?",
+        "questionFr": "Rufaro : « Zita rako ndiani ? » Que demande-t-elle ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "What is your name?",
+          "How old are you?",
+          "Where do you live?",
+          "When were you born?"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Comment tu t'appelles ?",
+          "Quel âge as-tu ?",
+          "Où habites-tu ?",
+          "Quand es-tu né ?"
+        ]
+      },
+      {
+        "id": "sn-k7b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older sibling\" in Shona?",
+        "questionFr": "Comment dit-on « Aîné(e) » en shona ?",
+        "correctAnswer": "Mukoma",
+        "options": [
+          "Shumba",
+          "Munin'ina",
+          "Mutupo",
+          "Mukoma"
+        ],
+        "explain": "\"Mukoma\" = Older sibling.",
+        "explainFr": "« Mukoma » = Aîné(e)."
+      },
+      {
+        "id": "sn-k7b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twins\" in Shona?",
+        "questionFr": "Comment dit-on « Jumeaux » en shona ?",
+        "correctAnswer": "Mapatya",
+        "options": [
+          "Munin'ina",
+          "Mukoma",
+          "Mapatya",
+          "Zita rako ndiani?"
+        ],
+        "explain": "\"Mapatya\" = Twins.",
+        "explainFr": "« Mapatya » = Jumeaux."
+      },
+      {
+        "id": "sn-k7b2-q16",
+        "type": "type-answer",
+        "question": "Type \"Twins\" in Shona",
+        "questionFr": "Écris « Jumeaux » en shona",
+        "correctAnswer": "Mapatya",
+        "explain": "\"Mapatya\" = Twins.",
+        "explainFr": "« Mapatya » = Jumeaux."
+      },
+      {
+        "id": "sn-k7b2-q17",
+        "type": "multiple-choice",
+        "question": "What is a mutupo?",
+        "questionFr": "Qu'est-ce qu'un mutupo ?",
+        "correctAnswer": "A clan totem",
+        "options": [
+          "A clan totem",
+          "A drum",
+          "A dish",
+          "A cloth"
+        ],
+        "correctAnswerFr": "Un totem du clan",
+        "optionsFr": [
+          "Un totem du clan",
+          "Un tambour",
+          "Un plat",
+          "Un tissu"
+        ]
+      },
+      {
+        "id": "sn-k7b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lion (a totem)\" in Shona?",
+        "questionFr": "Comment dit-on « Lion (un totem) » en shona ?",
+        "correctAnswer": "Shumba",
+        "options": [
+          "Munin'ina",
+          "Mapatya",
+          "Mutupo",
+          "Shumba"
+        ],
+        "explain": "\"Shumba\" = Lion (a totem).",
+        "explainFr": "« Shumba » = Lion (un totem)."
+      },
+      {
+        "id": "sn-k7b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clan totem\" in Shona?",
+        "questionFr": "Comment dit-on « Totem du clan » en shona ?",
+        "correctAnswer": "Mutupo",
+        "options": [
+          "Shumba",
+          "Mutupo",
+          "Mapatya",
+          "Mukoma"
+        ],
+        "explain": "\"Mutupo\" = the clan totem, an animal or a body part (Shumba = lion, Moyo = heart, Soko = monkey). People greet each other by it.",
+        "explainFr": "« Mutupo » = le totem du clan, un animal ou une partie du corps (Shumba = lion, Moyo = cœur, Soko = singe). On se salue par lui."
+      },
+      {
+        "id": "sn-k7b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is your name?\" in Shona?",
+        "questionFr": "Comment dit-on « Comment tu t'appelles ? » en shona ?",
+        "correctAnswer": "Zita rako ndiani?",
+        "options": [
+          "Mukoma",
+          "Mutupo",
+          "Zita rako ndiani?",
+          "Munin'ina"
+        ],
+        "explain": "\"Zita rako ndiani?\" = What is your name?",
+        "explainFr": "« Zita rako ndiani? » = Comment tu t'appelles ?"
+      }
+    ]
+  },
+  {
+    "id": "sn-k7b-3",
+    "stageId": "shona-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Kupa zita: the naming day",
+    "titleFr": "Kupa zita : le jour du nom",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7b3-q1",
+        "type": "multiple-choice",
+        "question": "The family gathers to give the baby its name. What is this called?",
+        "questionFr": "La famille se réunit pour donner son nom au bébé. Comment ça s'appelle ?",
+        "correctAnswer": "Kupa zita",
+        "options": [
+          "Kupa zita",
+          "Rusununguko",
+          "Musika",
+          "Rwendo"
+        ]
+      },
+      {
+        "id": "sn-k7b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kupa zita\" mean?",
+        "questionFr": "Que veut dire « Kupa zita » ?",
+        "correctAnswer": "To give a name",
+        "options": [
+          "To give a name",
+          "Gifts",
+          "Blessing",
+          "Family"
+        ],
+        "correctAnswerFr": "Donner un nom",
+        "optionsFr": [
+          "Donner un nom",
+          "Cadeaux",
+          "Bénédiction",
+          "Famille"
+        ],
+        "explain": "\"Kupa zita\" = to give a name: the family meets and the baby gets its name.",
+        "explainFr": "« Kupa zita » = donner un nom : la famille se réunit et le bébé reçoit son nom."
+      },
+      {
+        "id": "sn-k7b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mucheche\" mean?",
+        "questionFr": "Que veut dire « Mucheche » ?",
+        "correctAnswer": "Baby",
+        "options": [
+          "Baby",
+          "To give a name",
+          "Blessing",
+          "Family"
+        ],
+        "correctAnswerFr": "Bébé",
+        "optionsFr": [
+          "Bébé",
+          "Donner un nom",
+          "Bénédiction",
+          "Famille"
+        ],
+        "explain": "\"Mucheche\" = Baby.",
+        "explainFr": "« Mucheche » = Bébé."
+      },
+      {
+        "id": "sn-k7b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zvipo\" mean?",
+        "questionFr": "Que veut dire « Zvipo » ?",
+        "correctAnswer": "Gifts",
+        "options": [
+          "Relatives",
+          "Family",
+          "Gifts",
+          "Baby"
+        ],
+        "correctAnswerFr": "Cadeaux",
+        "optionsFr": [
+          "Les proches",
+          "Famille",
+          "Cadeaux",
+          "Bébé"
+        ],
+        "explain": "\"Zvipo\" = Gifts.",
+        "explainFr": "« Zvipo » = Cadeaux."
+      },
+      {
+        "id": "sn-k7b3-q5",
+        "type": "multiple-choice",
+        "question": "Sekuru holds the baby: \"Mwari vakuropafadze, mucheche.\" What does he give?",
+        "questionFr": "Sekuru tient le bébé : « Mwari vakuropafadze, mucheche. » Que donne-t-il ?",
+        "correctAnswer": "A blessing",
+        "options": [
+          "A blessing",
+          "A name tag",
+          "Money",
+          "A drum"
+        ],
+        "correctAnswerFr": "Une bénédiction",
+        "optionsFr": [
+          "Une bénédiction",
+          "Une étiquette",
+          "De l'argent",
+          "Un tambour"
+        ]
+      },
+      {
+        "id": "sn-k7b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mhuri\" mean?",
+        "questionFr": "Que veut dire « Mhuri » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Gifts",
+          "To give a name",
+          "Relatives",
+          "Family"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Cadeaux",
+          "Donner un nom",
+          "Les proches",
+          "Famille"
+        ],
+        "explain": "\"Mhuri\" = Family.",
+        "explainFr": "« Mhuri » = Famille."
+      },
+      {
+        "id": "sn-k7b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ropafadzo\" mean?",
+        "questionFr": "Que veut dire « Ropafadzo » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Baby",
+          "Relatives",
+          "Blessing",
+          "Gifts"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Bébé",
+          "Les proches",
+          "Bénédiction",
+          "Cadeaux"
+        ],
+        "explain": "\"Ropafadzo\" = Blessing.",
+        "explainFr": "« Ropafadzo » = Bénédiction."
+      },
+      {
+        "id": "sn-k7b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Hama\" mean?",
+        "questionFr": "Que veut dire « Hama » ?",
+        "correctAnswer": "Relatives",
+        "options": [
+          "Relatives",
+          "Gifts",
+          "Family",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Les proches",
+        "optionsFr": [
+          "Les proches",
+          "Cadeaux",
+          "Famille",
+          "Bénédiction"
+        ],
+        "explain": "\"Hama\" = Relatives.",
+        "explainFr": "« Hama » = Les proches."
+      },
+      {
+        "id": "sn-k7b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Takura tswanda yezvipo zvamai vemucheche.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Takura tswanda yezvipo zvamai vemucheche. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry the basket of gifts for the baby's mother.",
+        "explainFr": "Porte le panier de cadeaux pour la mère du bébé.",
+        "act": {
+          "scene": "obi",
+          "line": "Takura tswanda yezvipo zvamai vemucheche.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k7b3-q10",
+        "type": "type-answer",
+        "question": "Type \"Gifts\" in Shona",
+        "questionFr": "Écris « Cadeaux » en shona",
+        "correctAnswer": "Zvipo",
+        "explain": "\"Zvipo\" = Gifts.",
+        "explainFr": "« Zvipo » = Cadeaux."
+      },
+      {
+        "id": "sn-k7b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baby\" in Shona?",
+        "questionFr": "Comment dit-on « Bébé » en shona ?",
+        "correctAnswer": "Mucheche",
+        "options": [
+          "Mhuri",
+          "Zvipo",
+          "Mucheche",
+          "Kupa zita"
+        ],
+        "explain": "\"Mucheche\" = Baby.",
+        "explainFr": "« Mucheche » = Bébé."
+      },
+      {
+        "id": "sn-k7b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Shona?",
+        "questionFr": "Comment dit-on « Bénédiction » en shona ?",
+        "correctAnswer": "Ropafadzo",
+        "options": [
+          "Mhuri",
+          "Ropafadzo",
+          "Hama",
+          "Zvipo"
+        ],
+        "explain": "\"Ropafadzo\" = Blessing.",
+        "explainFr": "« Ropafadzo » = Bénédiction."
+      },
+      {
+        "id": "sn-k7b3-q13",
+        "type": "multiple-choice",
+        "question": "What is \"mhuri\"?",
+        "questionFr": "Qu'est-ce que « mhuri » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Family",
+          "Water",
+          "Name",
+          "Baby"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Famille",
+          "Eau",
+          "Nom",
+          "Bébé"
+        ]
+      },
+      {
+        "id": "sn-k7b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"To give a name\" in Shona?",
+        "questionFr": "Comment dit-on « Donner un nom » en shona ?",
+        "correctAnswer": "Kupa zita",
+        "options": [
+          "Mhuri",
+          "Kupa zita",
+          "Ropafadzo",
+          "Hama"
+        ],
+        "explain": "\"Kupa zita\" = to give a name: the family meets and the baby gets its name.",
+        "explainFr": "« Kupa zita » = donner un nom : la famille se réunit et le bébé reçoit son nom."
+      },
+      {
+        "id": "sn-k7b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family\" in Shona?",
+        "questionFr": "Comment dit-on « Famille » en shona ?",
+        "correctAnswer": "Mhuri",
+        "options": [
+          "Kupa zita",
+          "Mhuri",
+          "Hama",
+          "Ropafadzo"
+        ],
+        "explain": "\"Mhuri\" = Family.",
+        "explainFr": "« Mhuri » = Famille."
+      },
+      {
+        "id": "sn-k7b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Relatives\" in Shona?",
+        "questionFr": "Comment dit-on « Les proches » en shona ?",
+        "correctAnswer": "Hama",
+        "options": [
+          "Mucheche",
+          "Hama",
+          "Zvipo",
+          "Kupa zita"
+        ],
+        "explain": "\"Hama\" = Relatives.",
+        "explainFr": "« Hama » = Les proches."
+      },
+      {
+        "id": "sn-k7b3-q17",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Pinda, garai pasi.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Pinda, garai pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Come in and sit.",
+        "explainFr": "Entre et assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Pinda, garai pasi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k7b3-q18",
+        "type": "type-answer",
+        "question": "Type \"Baby\" in Shona",
+        "questionFr": "Écris « Bébé » en shona",
+        "correctAnswer": "Mucheche",
+        "explain": "\"Mucheche\" = Baby.",
+        "explainFr": "« Mucheche » = Bébé."
+      },
+      {
+        "id": "sn-k7b3-q19",
+        "type": "type-answer",
+        "question": "Type \"To give a name\" in Shona",
+        "questionFr": "Écris « Donner un nom » en shona",
+        "correctAnswer": "Kupa zita",
+        "explain": "\"Kupa zita\" = to give a name: the family meets and the baby gets its name.",
+        "explainFr": "« Kupa zita » = donner un nom : la famille se réunit et le bébé reçoit son nom."
+      },
+      {
+        "id": "sn-k7b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gifts\" in Shona?",
+        "questionFr": "Comment dit-on « Cadeaux » en shona ?",
+        "correctAnswer": "Zvipo",
+        "options": [
+          "Mhuri",
+          "Hama",
+          "Mucheche",
+          "Zvipo"
+        ],
+        "explain": "\"Zvipo\" = Gifts.",
+        "explainFr": "« Zvipo » = Cadeaux."
+      }
+    ]
+  },
+  {
+    "id": "sn-k7b-4",
+    "stageId": "shona-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Zita rangu: telling your name",
+    "titleFr": "Zita rangu : dire son nom",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7b4-q1",
+        "type": "multiple-choice",
+        "question": "Farai introduces himself. What does he say first?",
+        "questionFr": "Farai se présente. Que dit-il d'abord ?",
+        "correctAnswer": "Zita rangu ndiFarai",
+        "options": [
+          "Zita rangu ndiFarai",
+          "Zita rako ndiFarai",
+          "Farai ndiani",
+          "Mhoro Farai"
+        ]
+      },
+      {
+        "id": "sn-k7b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zita rangu ndi\" mean?",
+        "questionFr": "Que veut dire « Zita rangu ndi » ?",
+        "correctAnswer": "My name is",
+        "options": [
+          "My relatives",
+          "My name is",
+          "I was born",
+          "I was born on Friday"
+        ],
+        "correctAnswerFr": "Je m'appelle",
+        "optionsFr": [
+          "Mes proches",
+          "Je m'appelle",
+          "Je suis né",
+          "Je suis né un vendredi"
+        ],
+        "explain": "\"Zita rangu ndi\" = My name is.",
+        "explainFr": "« Zita rangu ndi » = Je m'appelle."
+      },
+      {
+        "id": "sn-k7b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndakazvarwa\" mean?",
+        "questionFr": "Que veut dire « Ndakazvarwa » ?",
+        "correctAnswer": "I was born",
+        "options": [
+          "My name is",
+          "Mother",
+          "I was born",
+          "Father"
+        ],
+        "correctAnswerFr": "Je suis né",
+        "optionsFr": [
+          "Je m'appelle",
+          "Mère",
+          "Je suis né",
+          "Père"
+        ],
+        "explain": "\"Ndakazvarwa\" = I was born.",
+        "explainFr": "« Ndakazvarwa » = Je suis né."
+      },
+      {
+        "id": "sn-k7b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndakazvarwa neChishanu\" mean?",
+        "questionFr": "Que veut dire « Ndakazvarwa neChishanu » ?",
+        "correctAnswer": "I was born on Friday",
+        "options": [
+          "My name is",
+          "Father",
+          "I was born on Friday",
+          "Mother"
+        ],
+        "correctAnswerFr": "Je suis né un vendredi",
+        "optionsFr": [
+          "Je m'appelle",
+          "Père",
+          "Je suis né un vendredi",
+          "Mère"
+        ],
+        "explain": "\"Ndakazvarwa neChishanu\" = I was born on Friday.",
+        "explainFr": "« Ndakazvarwa neChishanu » = Je suis né un vendredi."
+      },
+      {
+        "id": "sn-k7b4-q5",
+        "type": "multiple-choice",
+        "question": "Farai: \"Ndakazvarwa neChishanu.\" When was he born?",
+        "questionFr": "Farai : « Ndakazvarwa neChishanu. » Quand est-il né ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Dimanche",
+          "Samedi"
+        ]
+      },
+      {
+        "id": "sn-k7b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Hama dzangu\" mean?",
+        "questionFr": "Que veut dire « Hama dzangu » ?",
+        "correctAnswer": "My relatives",
+        "options": [
+          "Mother",
+          "I was born on Friday",
+          "My relatives",
+          "Father"
+        ],
+        "correctAnswerFr": "Mes proches",
+        "optionsFr": [
+          "Mère",
+          "Je suis né un vendredi",
+          "Mes proches",
+          "Père"
+        ],
+        "explain": "\"Hama dzangu\" = My relatives.",
+        "explainFr": "« Hama dzangu » = Mes proches."
+      },
+      {
+        "id": "sn-k7b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Baba\" mean?",
+        "questionFr": "Que veut dire « Baba » ?",
+        "correctAnswer": "Father",
+        "options": [
+          "I was born",
+          "Father",
+          "Mother",
+          "My name is"
+        ],
+        "correctAnswerFr": "Père",
+        "optionsFr": [
+          "Je suis né",
+          "Père",
+          "Mère",
+          "Je m'appelle"
+        ],
+        "explain": "\"Baba\" = Father.",
+        "explainFr": "« Baba » = Père."
+      },
+      {
+        "id": "sn-k7b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Amai\" mean?",
+        "questionFr": "Que veut dire « Amai » ?",
+        "correctAnswer": "Mother",
+        "options": [
+          "Father",
+          "Mother",
+          "My relatives",
+          "I was born on Friday"
+        ],
+        "correctAnswerFr": "Mère",
+        "optionsFr": [
+          "Père",
+          "Mère",
+          "Mes proches",
+          "Je suis né un vendredi"
+        ],
+        "explain": "\"Amai\" = Mother.",
+        "explainFr": "« Amai » = Mère."
+      },
+      {
+        "id": "sn-k7b4-q9",
+        "type": "multiple-choice",
+        "question": "Cousins, aunts and uncles are all your ...?",
+        "questionFr": "Les cousins, tantes et oncles sont tous tes ... ?",
+        "correctAnswer": "Hama",
+        "options": [
+          "Hama",
+          "Vaenzi",
+          "Mapatya",
+          "Zvipo"
+        ]
+      },
+      {
+        "id": "sn-k7b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"My relatives\" in Shona?",
+        "questionFr": "Comment dit-on « Mes proches » en shona ?",
+        "correctAnswer": "Hama dzangu",
+        "options": [
+          "Ndakazvarwa neChishanu",
+          "Baba",
+          "Hama dzangu",
+          "Zita rangu ndi"
+        ],
+        "explain": "\"Hama dzangu\" = My relatives.",
+        "explainFr": "« Hama dzangu » = Mes proches."
+      },
+      {
+        "id": "sn-k7b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Father\" in Shona?",
+        "questionFr": "Comment dit-on « Père » en shona ?",
+        "correctAnswer": "Baba",
+        "options": [
+          "Hama dzangu",
+          "Amai",
+          "Baba",
+          "Ndakazvarwa"
+        ],
+        "explain": "\"Baba\" = Father.",
+        "explainFr": "« Baba » = Père."
+      },
+      {
+        "id": "sn-k7b4-q12",
+        "type": "type-answer",
+        "question": "Type \"My name is\" in Shona",
+        "questionFr": "Écris « Je m'appelle » en shona",
+        "correctAnswer": "Zita rangu ndi",
+        "explain": "\"Zita rangu ndi\" = My name is.",
+        "explainFr": "« Zita rangu ndi » = Je m'appelle."
+      },
+      {
+        "id": "sn-k7b4-q13",
+        "type": "multiple-choice",
+        "question": "Which word is \"father\"?",
+        "questionFr": "Quel mot veut dire « père » ?",
+        "correctAnswer": "Baba",
+        "options": [
+          "Baba",
+          "Amai",
+          "Sekuru",
+          "Mukoma"
+        ]
+      },
+      {
+        "id": "sn-k7b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born on Friday\" in Shona?",
+        "questionFr": "Comment dit-on « Je suis né un vendredi » en shona ?",
+        "correctAnswer": "Ndakazvarwa neChishanu",
+        "options": [
+          "Ndakazvarwa neChishanu",
+          "Zita rangu ndi",
+          "Amai",
+          "Baba"
+        ],
+        "explain": "\"Ndakazvarwa neChishanu\" = I was born on Friday.",
+        "explainFr": "« Ndakazvarwa neChishanu » = Je suis né un vendredi."
+      },
+      {
+        "id": "sn-k7b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born\" in Shona?",
+        "questionFr": "Comment dit-on « Je suis né » en shona ?",
+        "correctAnswer": "Ndakazvarwa",
+        "options": [
+          "Zita rangu ndi",
+          "Ndakazvarwa",
+          "Amai",
+          "Baba"
+        ],
+        "explain": "\"Ndakazvarwa\" = I was born.",
+        "explainFr": "« Ndakazvarwa » = Je suis né."
+      },
+      {
+        "id": "sn-k7b4-q16",
+        "type": "type-answer",
+        "question": "Type \"I was born on Friday\" in Shona",
+        "questionFr": "Écris « Je suis né un vendredi » en shona",
+        "correctAnswer": "Ndakazvarwa neChishanu",
+        "explain": "\"Ndakazvarwa neChishanu\" = I was born on Friday.",
+        "explainFr": "« Ndakazvarwa neChishanu » = Je suis né un vendredi."
+      },
+      {
+        "id": "sn-k7b4-q17",
+        "type": "type-answer",
+        "question": "Say you were born on Saturday.",
+        "questionFr": "Dis que tu es né un samedi.",
+        "correctAnswer": "Ndakazvarwa neMugovera"
+      },
+      {
+        "id": "sn-k7b4-q18",
+        "type": "type-answer",
+        "question": "Type \"I was born\" in Shona",
+        "questionFr": "Écris « Je suis né » en shona",
+        "correctAnswer": "Ndakazvarwa",
+        "explain": "\"Ndakazvarwa\" = I was born.",
+        "explainFr": "« Ndakazvarwa » = Je suis né."
+      },
+      {
+        "id": "sn-k7b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"My name is\" in Shona?",
+        "questionFr": "Comment dit-on « Je m'appelle » en shona ?",
+        "correctAnswer": "Zita rangu ndi",
+        "options": [
+          "Ndakazvarwa",
+          "Ndakazvarwa neChishanu",
+          "Zita rangu ndi",
+          "Baba"
+        ],
+        "explain": "\"Zita rangu ndi\" = My name is.",
+        "explainFr": "« Zita rangu ndi » = Je m'appelle."
+      },
+      {
+        "id": "sn-k7b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mother\" in Shona?",
+        "questionFr": "Comment dit-on « Mère » en shona ?",
+        "correctAnswer": "Amai",
+        "options": [
+          "Ndakazvarwa neChishanu",
+          "Amai",
+          "Zita rangu ndi",
+          "Hama dzangu"
+        ],
+        "explain": "\"Amai\" = Mother.",
+        "explainFr": "« Amai » = Mère."
+      }
+    ]
+  },
+  {
+    "id": "sn-k7b-5",
+    "stageId": "shona-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the names chest",
+    "titleFr": "Révision : le coffre des noms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Shumba\" mean?",
+        "questionFr": "Que veut dire « Shumba » ?",
+        "correctAnswer": "Lion (a totem)",
+        "options": [
+          "Clan totem",
+          "What is your name?",
+          "Older sibling",
+          "Lion (a totem)"
+        ],
+        "correctAnswerFr": "Lion (un totem)",
+        "optionsFr": [
+          "Totem du clan",
+          "Comment tu t'appelles ?",
+          "Aîné(e)",
+          "Lion (un totem)"
+        ],
+        "explain": "\"Shumba\" = Lion (a totem).",
+        "explainFr": "« Shumba » = Lion (un totem)."
+      },
+      {
+        "id": "sn-k7b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gifts\" in Shona?",
+        "questionFr": "Comment dit-on « Cadeaux » en shona ?",
+        "correctAnswer": "Zvipo",
+        "options": [
+          "Mhuri",
+          "Hama",
+          "Mucheche",
+          "Zvipo"
+        ],
+        "explain": "\"Zvipo\" = Gifts.",
+        "explainFr": "« Zvipo » = Cadeaux."
+      },
+      {
+        "id": "sn-k7b5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mother\" in Shona?",
+        "questionFr": "Comment dit-on « Mère » en shona ?",
+        "correctAnswer": "Amai",
+        "options": [
+          "Ndakazvarwa neChishanu",
+          "Amai",
+          "Zita rangu ndi",
+          "Hama dzangu"
+        ],
+        "explain": "\"Amai\" = Mother.",
+        "explainFr": "« Amai » = Mère."
+      },
+      {
+        "id": "sn-k7b5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love (a name)\" in Shona?",
+        "questionFr": "Comment dit-on « Amour (un prénom) » en shona ?",
+        "correctAnswer": "Rudo",
+        "options": [
+          "Nyasha",
+          "Rudo",
+          "Zita",
+          "Rufaro"
+        ],
+        "explain": "\"Rudo\" = Love (a name).",
+        "explainFr": "« Rudo » = Amour (un prénom)."
+      },
+      {
+        "id": "sn-k7b5-q5",
+        "type": "multiple-choice",
+        "question": "Farai: \"Ndakazvarwa neChishanu.\" When was he born?",
+        "questionFr": "Farai : « Ndakazvarwa neChishanu. » Quand est-il né ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Dimanche",
+          "Samedi"
+        ]
+      },
+      {
+        "id": "sn-k7b5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Takura tswanda yezvipo zvamai vemucheche.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Takura tswanda yezvipo zvamai vemucheche. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry the basket of gifts for the baby's mother.",
+        "explainFr": "Porte le panier de cadeaux pour la mère du bébé.",
+        "act": {
+          "scene": "obi",
+          "line": "Takura tswanda yezvipo zvamai vemucheche.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k7b5-q7",
+        "type": "multiple-choice",
+        "question": "Sekuru holds the baby: \"Mwari vakuropafadze, mucheche.\" What does he give?",
+        "questionFr": "Sekuru tient le bébé : « Mwari vakuropafadze, mucheche. » Que donne-t-il ?",
+        "correctAnswer": "A blessing",
+        "options": [
+          "A blessing",
+          "A name tag",
+          "Money",
+          "A drum"
+        ],
+        "correctAnswerFr": "Une bénédiction",
+        "optionsFr": [
+          "Une bénédiction",
+          "Une étiquette",
+          "De l'argent",
+          "Un tambour"
+        ]
+      },
+      {
+        "id": "sn-k7b5-q8",
+        "type": "multiple-choice",
+        "question": "Which word is \"father\"?",
+        "questionFr": "Quel mot veut dire « père » ?",
+        "correctAnswer": "Baba",
+        "options": [
+          "Baba",
+          "Amai",
+          "Sekuru",
+          "Mukoma"
+        ]
+      },
+      {
+        "id": "sn-k7b5-q9",
+        "type": "multiple-choice",
+        "question": "Many Shona names are words with a meaning. What does the name Tatenda mean?",
+        "questionFr": "Beaucoup de prénoms shona sont des mots. Que veut dire le prénom Tatenda ?",
+        "correctAnswer": "We thank",
+        "options": [
+          "We thank",
+          "Love",
+          "Grace",
+          "Gift"
+        ],
+        "correctAnswerFr": "Nous remercions",
+        "optionsFr": [
+          "Nous remercions",
+          "Amour",
+          "Grâce",
+          "Cadeau"
+        ]
+      },
+      {
+        "id": "sn-k7b5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lion (a totem)\" in Shona?",
+        "questionFr": "Comment dit-on « Lion (un totem) » en shona ?",
+        "correctAnswer": "Shumba",
+        "options": [
+          "Munin'ina",
+          "Mapatya",
+          "Mutupo",
+          "Shumba"
+        ],
+        "explain": "\"Shumba\" = Lion (a totem).",
+        "explainFr": "« Shumba » = Lion (un totem)."
+      },
+      {
+        "id": "sn-k7b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clan totem\" in Shona?",
+        "questionFr": "Comment dit-on « Totem du clan » en shona ?",
+        "correctAnswer": "Mutupo",
+        "options": [
+          "Shumba",
+          "Mutupo",
+          "Mapatya",
+          "Mukoma"
+        ],
+        "explain": "\"Mutupo\" = the clan totem, an animal or a body part (Shumba = lion, Moyo = heart, Soko = monkey). People greet each other by it.",
+        "explainFr": "« Mutupo » = le totem du clan, un animal ou une partie du corps (Shumba = lion, Moyo = cœur, Soko = singe). On se salue par lui."
+      },
+      {
+        "id": "sn-k7b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ndakazvarwa\" mean?",
+        "questionFr": "Que veut dire « Ndakazvarwa » ?",
+        "correctAnswer": "I was born",
+        "options": [
+          "My name is",
+          "Mother",
+          "I was born",
+          "Father"
+        ],
+        "correctAnswerFr": "Je suis né",
+        "optionsFr": [
+          "Je m'appelle",
+          "Mère",
+          "Je suis né",
+          "Père"
+        ],
+        "explain": "\"Ndakazvarwa\" = I was born.",
+        "explainFr": "« Ndakazvarwa » = Je suis né."
+      },
+      {
+        "id": "sn-k7b5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Hama\" mean?",
+        "questionFr": "Que veut dire « Hama » ?",
+        "correctAnswer": "Relatives",
+        "options": [
+          "Relatives",
+          "Gifts",
+          "Family",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Les proches",
+        "optionsFr": [
+          "Les proches",
+          "Cadeaux",
+          "Famille",
+          "Bénédiction"
+        ],
+        "explain": "\"Hama\" = Relatives.",
+        "explainFr": "« Hama » = Les proches."
+      },
+      {
+        "id": "sn-k7b5-q14",
+        "type": "multiple-choice",
+        "question": "Cousins, aunts and uncles are all your ...?",
+        "questionFr": "Les cousins, tantes et oncles sont tous tes ... ?",
+        "correctAnswer": "Hama",
+        "options": [
+          "Hama",
+          "Vaenzi",
+          "Mapatya",
+          "Zvipo"
+        ]
+      },
+      {
+        "id": "sn-k7b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is your name?\" in Shona?",
+        "questionFr": "Comment dit-on « Comment tu t'appelles ? » en shona ?",
+        "correctAnswer": "Zita rako ndiani?",
+        "options": [
+          "Mukoma",
+          "Mutupo",
+          "Zita rako ndiani?",
+          "Munin'ina"
+        ],
+        "explain": "\"Zita rako ndiani?\" = What is your name?",
+        "explainFr": "« Zita rako ndiani? » = Comment tu t'appelles ?"
+      },
+      {
+        "id": "sn-k7b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happiness (a name)\" in Shona?",
+        "questionFr": "Comment dit-on « Bonheur (un prénom) » en shona ?",
+        "correctAnswer": "Rufaro",
+        "options": [
+          "Nyasha",
+          "Rufaro",
+          "Chipo",
+          "Rudo"
+        ],
+        "explain": "\"Rufaro\" = Happiness (a name).",
+        "explainFr": "« Rufaro » = Bonheur (un prénom)."
+      },
+      {
+        "id": "sn-k7b5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Rudo\" mean?",
+        "questionFr": "Que veut dire « Rudo » ?",
+        "correctAnswer": "Love (a name)",
+        "options": [
+          "We thank (a name)",
+          "Grace (a name)",
+          "Name",
+          "Love (a name)"
+        ],
+        "correctAnswerFr": "Amour (un prénom)",
+        "optionsFr": [
+          "Nous remercions (un prénom)",
+          "Grâce (un prénom)",
+          "Nom",
+          "Amour (un prénom)"
+        ],
+        "explain": "\"Rudo\" = Love (a name).",
+        "explainFr": "« Rudo » = Amour (un prénom)."
+      },
+      {
+        "id": "sn-k7b5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Mhuri\" mean?",
+        "questionFr": "Que veut dire « Mhuri » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Gifts",
+          "To give a name",
+          "Relatives",
+          "Family"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Cadeaux",
+          "Donner un nom",
+          "Les proches",
+          "Famille"
+        ],
+        "explain": "\"Mhuri\" = Family.",
+        "explainFr": "« Mhuri » = Famille."
+      },
+      {
+        "id": "sn-k7b5-q19",
+        "type": "multiple-choice",
+        "question": "Sekuru's family totem is the lion. What is his mutupo?",
+        "questionFr": "Le totem de la famille de Sekuru est le lion. Quel est son mutupo ?",
+        "correctAnswer": "Shumba",
+        "options": [
+          "Shumba",
+          "Gudo",
+          "Tsuro",
+          "Huku"
+        ]
+      },
+      {
+        "id": "sn-k7b5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"We thank (a name)\" in Shona?",
+        "questionFr": "Comment dit-on « Nous remercions (un prénom) » en shona ?",
+        "correctAnswer": "Tatenda",
+        "options": [
+          "Rufaro",
+          "Rudo",
+          "Tatenda",
+          "Chipo"
+        ],
+        "explain": "\"Tatenda\" = We thank (a name).",
+        "explainFr": "« Tatenda » = Nous remercions (un prénom)."
+      }
+    ]
+  },
+  {
+    "id": "sn-k7b-6",
+    "stageId": "shona-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A naming party",
+    "titleFr": "Une fête du nom",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7b6-q1",
+        "type": "multiple-choice",
+        "question": "Rufaro's aunt had two babies at once. What are they?",
+        "questionFr": "La tante de Rufaro a eu deux bébés d'un coup. Que sont-ils ?",
+        "correctAnswer": "Mapatya",
+        "options": [
+          "Mapatya",
+          "Hama",
+          "Zvipo",
+          "Vaenzi"
+        ]
+      },
+      {
+        "id": "sn-k7b6-q2",
+        "type": "type-answer",
+        "question": "Type \"My name is\" in Shona",
+        "questionFr": "Écris « Je m'appelle » en shona",
+        "correctAnswer": "Zita rangu ndi",
+        "explain": "\"Zita rangu ndi\" = My name is.",
+        "explainFr": "« Zita rangu ndi » = Je m'appelle."
+      },
+      {
+        "id": "sn-k7b6-q3",
+        "type": "type-answer",
+        "question": "Type \"Younger sibling\" in Shona",
+        "questionFr": "Écris « Cadet(te) » en shona",
+        "correctAnswer": "Munin'ina",
+        "explain": "\"Munin'ina\" = Younger sibling.",
+        "explainFr": "« Munin'ina » = Cadet(te)."
+      },
+      {
+        "id": "sn-k7b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Takura tswanda yezvipo.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Takura tswanda yezvipo. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Bring the basket of gifts.",
+        "explainFr": "Apporte le panier de cadeaux.",
+        "act": {
+          "scene": "obi",
+          "line": "Takura tswanda yezvipo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k7b6-q5",
+        "type": "multiple-choice",
+        "question": "The name Rudo means ...?",
+        "questionFr": "Le prénom Rudo veut dire ... ?",
+        "correctAnswer": "Love",
+        "options": [
+          "Love",
+          "Grace",
+          "Gift",
+          "Strength"
+        ],
+        "correctAnswerFr": "Amour",
+        "optionsFr": [
+          "Amour",
+          "Grâce",
+          "Cadeau",
+          "Force"
+        ]
+      },
+      {
+        "id": "sn-k7b6-q6",
+        "type": "type-answer",
+        "question": "Type \"Gifts\" in Shona",
+        "questionFr": "Écris « Cadeaux » en shona",
+        "correctAnswer": "Zvipo",
+        "explain": "\"Zvipo\" = Gifts.",
+        "explainFr": "« Zvipo » = Cadeaux."
+      },
+      {
+        "id": "sn-k7b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Mauya! Garai pasi.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Mauya! Garai pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the naming party.",
+        "explainFr": "Assieds-toi pour la fête du nom.",
+        "act": {
+          "scene": "obi",
+          "line": "Mauya! Garai pasi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k7b6-q8",
+        "type": "multiple-choice",
+        "question": "Two babies are born together. What are twins called?",
+        "questionFr": "Deux bébés naissent ensemble. Comment dit-on jumeaux ?",
+        "correctAnswer": "Mapatya",
+        "options": [
+          "Mapatya",
+          "Hama",
+          "Vasekuru",
+          "Vaenzi"
+        ]
+      },
+      {
+        "id": "sn-k7b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Shona?",
+        "questionFr": "Comment dit-on « Bénédiction » en shona ?",
+        "correctAnswer": "Ropafadzo",
+        "options": [
+          "Mhuri",
+          "Ropafadzo",
+          "Hama",
+          "Zvipo"
+        ],
+        "explain": "\"Ropafadzo\" = Blessing.",
+        "explainFr": "« Ropafadzo » = Bénédiction."
+      },
+      {
+        "id": "sn-k7b6-q10",
+        "type": "multiple-choice",
+        "question": "Sekuru gives the babies ...?",
+        "questionFr": "Sekuru donne aux bébés ... ?",
+        "correctAnswer": "Ropafadzo",
+        "options": [
+          "Ropafadzo",
+          "Mari",
+          "Ngoma",
+          "Mapatya"
+        ]
+      },
+      {
+        "id": "sn-k7b6-q11",
+        "type": "multiple-choice",
+        "question": "What is a mutupo?",
+        "questionFr": "Qu'est-ce qu'un mutupo ?",
+        "correctAnswer": "A clan totem",
+        "options": [
+          "A clan totem",
+          "A drum",
+          "A dish",
+          "A cloth"
+        ],
+        "correctAnswerFr": "Un totem du clan",
+        "optionsFr": [
+          "Un totem du clan",
+          "Un tambour",
+          "Un plat",
+          "Un tissu"
+        ]
+      },
+      {
+        "id": "sn-k7b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Baba\" mean?",
+        "questionFr": "Que veut dire « Baba » ?",
+        "correctAnswer": "Father",
+        "options": [
+          "I was born",
+          "Father",
+          "Mother",
+          "My name is"
+        ],
+        "correctAnswerFr": "Père",
+        "optionsFr": [
+          "Je suis né",
+          "Père",
+          "Mère",
+          "Je m'appelle"
+        ],
+        "explain": "\"Baba\" = Father.",
+        "explainFr": "« Baba » = Père."
+      },
+      {
+        "id": "sn-k7b6-q13",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Huya nendiro shanu.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Huya nendiro shanu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the guests.",
+        "explainFr": "Cinq assiettes pour les invités.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Huya nendiro shanu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k7b6-q14",
+        "type": "multiple-choice",
+        "question": "What is \"mhuri\"?",
+        "questionFr": "Qu'est-ce que « mhuri » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Family",
+          "Water",
+          "Name",
+          "Baby"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Famille",
+          "Eau",
+          "Nom",
+          "Bébé"
+        ]
+      },
+      {
+        "id": "sn-k7b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love (a name)\" in Shona?",
+        "questionFr": "Comment dit-on « Amour (un prénom) » en shona ?",
+        "correctAnswer": "Rudo",
+        "options": [
+          "Nyasha",
+          "Rudo",
+          "Zita",
+          "Rufaro"
+        ],
+        "explain": "\"Rudo\" = Love (a name).",
+        "explainFr": "« Rudo » = Amour (un prénom)."
+      },
+      {
+        "id": "sn-k7b6-q16",
+        "type": "multiple-choice",
+        "question": "A guest asks your name. What do you say?",
+        "questionFr": "Un invité demande ton nom. Que dis-tu ?",
+        "correctAnswer": "Zita rangu ndi ...",
+        "options": [
+          "Zita rangu ndi ...",
+          "Zita rako ndiani?",
+          "Ndakazvarwa",
+          "Mutambo wakanaka"
+        ]
+      },
+      {
+        "id": "sn-k7b6-q17",
+        "type": "multiple-choice",
+        "question": "Farai: \"Ndakazvarwa neChishanu.\" When was he born?",
+        "questionFr": "Farai : « Ndakazvarwa neChishanu. » Quand est-il né ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Dimanche",
+          "Samedi"
+        ]
+      },
+      {
+        "id": "sn-k7b6-q18",
+        "type": "type-answer",
+        "question": "Type \"Baby\" in Shona",
+        "questionFr": "Écris « Bébé » en shona",
+        "correctAnswer": "Mucheche",
+        "explain": "\"Mucheche\" = Baby.",
+        "explainFr": "« Mucheche » = Bébé."
+      },
+      {
+        "id": "sn-k7b6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Mhuri\" mean?",
+        "questionFr": "Que veut dire « Mhuri » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Gifts",
+          "To give a name",
+          "Relatives",
+          "Family"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Cadeaux",
+          "Donner un nom",
+          "Les proches",
+          "Famille"
+        ],
+        "explain": "\"Mhuri\" = Family.",
+        "explainFr": "« Mhuri » = Famille."
+      },
+      {
+        "id": "sn-k7b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ropafadzo\" mean?",
+        "questionFr": "Que veut dire « Ropafadzo » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Baby",
+          "Relatives",
+          "Blessing",
+          "Gifts"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Bébé",
+          "Les proches",
+          "Bénédiction",
+          "Cadeaux"
+        ],
+        "explain": "\"Ropafadzo\" = Blessing.",
+        "explainFr": "« Ropafadzo » = Bénédiction."
+      }
+    ]
+  },
+  {
+    "id": "sn-k7b-7",
+    "stageId": "shona-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The names test",
+    "titleFr": "L'épreuve des noms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7b7-q1",
+        "type": "multiple-choice",
+        "question": "The names test. A girl is named for the grace her parents felt. Her name?",
+        "questionFr": "L'épreuve des noms. Une fille porte le nom de la grâce que ses parents ont reçue. Son prénom ?",
+        "correctAnswer": "Nyasha",
+        "options": [
+          "Nyasha",
+          "Chipo",
+          "Rudo",
+          "Tatenda"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Zita rake ndiani?"
+        }
+      },
+      {
+        "id": "sn-k7b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clan totem\" in Shona?",
+        "questionFr": "Comment dit-on « Totem du clan » en shona ?",
+        "correctAnswer": "Mutupo",
+        "options": [
+          "Shumba",
+          "Mutupo",
+          "Mapatya",
+          "Mukoma"
+        ],
+        "explain": "\"Mutupo\" = the clan totem, an animal or a body part (Shumba = lion, Moyo = heart, Soko = monkey). People greet each other by it.",
+        "explainFr": "« Mutupo » = le totem du clan, un animal ou une partie du corps (Shumba = lion, Moyo = cœur, Soko = singe). On se salue par lui."
+      },
+      {
+        "id": "sn-k7b7-m2",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Takura tswanda yezvipo.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Takura tswanda yezvipo. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Bring the basket of gifts.",
+        "explainFr": "Apporte le panier de cadeaux.",
+        "act": {
+          "scene": "obi",
+          "line": "Takura tswanda yezvipo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k7b7-m3",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Mauya! Garai pasi.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Mauya! Garai pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the naming party.",
+        "explainFr": "Assieds-toi pour la fête du nom.",
+        "act": {
+          "scene": "obi",
+          "line": "Mauya! Garai pasi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k7b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Shumba\" mean?",
+        "questionFr": "Que veut dire « Shumba » ?",
+        "correctAnswer": "Lion (a totem)",
+        "options": [
+          "Clan totem",
+          "What is your name?",
+          "Older sibling",
+          "Lion (a totem)"
+        ],
+        "correctAnswerFr": "Lion (un totem)",
+        "optionsFr": [
+          "Totem du clan",
+          "Comment tu t'appelles ?",
+          "Aîné(e)",
+          "Lion (un totem)"
+        ],
+        "explain": "\"Shumba\" = Lion (a totem).",
+        "explainFr": "« Shumba » = Lion (un totem)."
+      },
+      {
+        "id": "sn-k7b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Mukoma\" mean?",
+        "questionFr": "Que veut dire « Mukoma » ?",
+        "correctAnswer": "Older sibling",
+        "options": [
+          "Twins",
+          "Older sibling",
+          "Younger sibling",
+          "Lion (a totem)"
+        ],
+        "correctAnswerFr": "Aîné(e)",
+        "optionsFr": [
+          "Jumeaux",
+          "Aîné(e)",
+          "Cadet(te)",
+          "Lion (un totem)"
+        ],
+        "explain": "\"Mukoma\" = Older sibling.",
+        "explainFr": "« Mukoma » = Aîné(e)."
+      },
+      {
+        "id": "sn-k7b7-m6",
+        "type": "multiple-choice",
+        "question": "Rufaro: \"Zita rako ndiani?\" What does she ask?",
+        "questionFr": "Rufaro : « Zita rako ndiani ? » Que demande-t-elle ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "What is your name?",
+          "How old are you?",
+          "Where do you live?",
+          "When were you born?"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Comment tu t'appelles ?",
+          "Quel âge as-tu ?",
+          "Où habites-tu ?",
+          "Quand es-tu né ?"
+        ]
+      },
+      {
+        "id": "sn-k7b7-m7",
+        "type": "type-answer",
+        "question": "Type \"We thank (a name)\" in Shona",
+        "questionFr": "Écris « Nous remercions (un prénom) » en shona",
+        "correctAnswer": "Tatenda",
+        "explain": "\"Tatenda\" = We thank (a name).",
+        "explainFr": "« Tatenda » = Nous remercions (un prénom)."
+      },
+      {
+        "id": "sn-k7b7-m8",
+        "type": "type-answer",
+        "question": "Type \"My name is\" in Shona",
+        "questionFr": "Écris « Je m'appelle » en shona",
+        "correctAnswer": "Zita rangu ndi",
+        "explain": "\"Zita rangu ndi\" = My name is.",
+        "explainFr": "« Zita rangu ndi » = Je m'appelle."
+      },
+      {
+        "id": "sn-k7b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family\" in Shona?",
+        "questionFr": "Comment dit-on « Famille » en shona ?",
+        "correctAnswer": "Mhuri",
+        "options": [
+          "Kupa zita",
+          "Mhuri",
+          "Hama",
+          "Ropafadzo"
+        ],
+        "explain": "\"Mhuri\" = Family.",
+        "explainFr": "« Mhuri » = Famille."
+      },
+      {
+        "id": "sn-k7b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Shona?",
+        "questionFr": "Comment dit-on « Bénédiction » en shona ?",
+        "correctAnswer": "Ropafadzo",
+        "options": [
+          "Mhuri",
+          "Ropafadzo",
+          "Hama",
+          "Zvipo"
+        ],
+        "explain": "\"Ropafadzo\" = Blessing.",
+        "explainFr": "« Ropafadzo » = Bénédiction."
+      },
+      {
+        "id": "sn-k7b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born\" in Shona?",
+        "questionFr": "Comment dit-on « Je suis né » en shona ?",
+        "correctAnswer": "Ndakazvarwa",
+        "options": [
+          "Zita rangu ndi",
+          "Ndakazvarwa",
+          "Amai",
+          "Baba"
+        ],
+        "explain": "\"Ndakazvarwa\" = I was born.",
+        "explainFr": "« Ndakazvarwa » = Je suis né."
+      },
+      {
+        "id": "sn-k7b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Zvipo\" mean?",
+        "questionFr": "Que veut dire « Zvipo » ?",
+        "correctAnswer": "Gifts",
+        "options": [
+          "Relatives",
+          "Family",
+          "Gifts",
+          "Baby"
+        ],
+        "correctAnswerFr": "Cadeaux",
+        "optionsFr": [
+          "Les proches",
+          "Famille",
+          "Cadeaux",
+          "Bébé"
+        ],
+        "explain": "\"Zvipo\" = Gifts.",
+        "explainFr": "« Zvipo » = Cadeaux."
+      },
+      {
+        "id": "sn-k7b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"We thank (a name)\" in Shona?",
+        "questionFr": "Comment dit-on « Nous remercions (un prénom) » en shona ?",
+        "correctAnswer": "Tatenda",
+        "options": [
+          "Rufaro",
+          "Rudo",
+          "Tatenda",
+          "Chipo"
+        ],
+        "explain": "\"Tatenda\" = We thank (a name).",
+        "explainFr": "« Tatenda » = Nous remercions (un prénom)."
+      },
+      {
+        "id": "sn-k7b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love (a name)\" in Shona?",
+        "questionFr": "Comment dit-on « Amour (un prénom) » en shona ?",
+        "correctAnswer": "Rudo",
+        "options": [
+          "Nyasha",
+          "Rudo",
+          "Zita",
+          "Rufaro"
+        ],
+        "explain": "\"Rudo\" = Love (a name).",
+        "explainFr": "« Rudo » = Amour (un prénom)."
+      },
+      {
+        "id": "sn-k7b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Hama\" mean?",
+        "questionFr": "Que veut dire « Hama » ?",
+        "correctAnswer": "Relatives",
+        "options": [
+          "Relatives",
+          "Gifts",
+          "Family",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Les proches",
+        "optionsFr": [
+          "Les proches",
+          "Cadeaux",
+          "Famille",
+          "Bénédiction"
+        ],
+        "explain": "\"Hama\" = Relatives.",
+        "explainFr": "« Hama » = Les proches."
+      },
+      {
+        "id": "sn-k7b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Zita\" mean?",
+        "questionFr": "Que veut dire « Zita » ?",
+        "correctAnswer": "Name",
+        "options": [
+          "Name",
+          "Love (a name)",
+          "We thank (a name)",
+          "Happiness (a name)"
+        ],
+        "correctAnswerFr": "Nom",
+        "optionsFr": [
+          "Nom",
+          "Amour (un prénom)",
+          "Nous remercions (un prénom)",
+          "Bonheur (un prénom)"
+        ],
+        "explain": "\"Zita\" = Name.",
+        "explainFr": "« Zita » = Nom."
+      },
+      {
+        "id": "sn-k7b7-m17",
+        "type": "multiple-choice",
+        "question": "Which word is \"father\"?",
+        "questionFr": "Quel mot veut dire « père » ?",
+        "correctAnswer": "Baba",
+        "options": [
+          "Baba",
+          "Amai",
+          "Sekuru",
+          "Mukoma"
+        ]
+      },
+      {
+        "id": "sn-k7b7-m18",
+        "type": "multiple-choice",
+        "question": "Farai: \"Ndakazvarwa neChishanu.\" When was he born?",
+        "questionFr": "Farai : « Ndakazvarwa neChishanu. » Quand est-il né ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Dimanche",
+          "Samedi"
+        ]
+      },
+      {
+        "id": "sn-k7b7-q20",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Unoziva mazita edu!\" What does he say?",
+        "questionFr": "Sekuru : « Unoziva mazita edu ! » Que dit-il ?",
+        "correctAnswer": "You know our names!",
+        "options": [
+          "You know our names!",
+          "You forgot your name!",
+          "You are a twin!",
+          "Go home!"
+        ],
+        "correctAnswerFr": "Tu connais nos prénoms !",
+        "optionsFr": [
+          "Tu connais nos prénoms !",
+          "Tu as oublié ton nom !",
+          "Tu es un jumeau !",
+          "Rentre !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Unoziva mazita edu!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k7c-1",
+    "stageId": "shona-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Paivapo! Opening a tale",
+    "titleFr": "Paivapo ! Ouvrir un conte",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7c1-q1",
+        "type": "multiple-choice",
+        "question": "At night Sekuru tells a tale. Who is the clever hero of many Shona tales?",
+        "questionFr": "Le soir Sekuru raconte un conte. Qui est le héros rusé de beaucoup de contes shona ?",
+        "correctAnswer": "Tsuro the hare",
+        "options": [
+          "Tsuro the hare",
+          "Tinashe",
+          "The chief",
+          "Mai Moyo"
+        ],
+        "correctAnswerFr": "Tsuro le lièvre",
+        "optionsFr": [
+          "Tsuro le lièvre",
+          "Tinashe",
+          "Le chef",
+          "Mai Moyo"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Teererai ngano!"
+        }
+      },
+      {
+        "id": "sn-k7c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ngano\" mean?",
+        "questionFr": "Que veut dire « Ngano » ?",
+        "correctAnswer": "A folk tale",
+        "options": [
+          "A folk tale",
+          "The listeners' reply (we hear you)",
+          "Listen",
+          "Once upon a time"
+        ],
+        "correctAnswerFr": "Un conte",
+        "optionsFr": [
+          "Un conte",
+          "La réponse du public (on écoute)",
+          "Écoute",
+          "Il était une fois"
+        ],
+        "explain": "\"Ngano\" = a folk tale, told at night by the fire, often with a song.",
+        "explainFr": "« Ngano » = un conte, raconté le soir près du feu, souvent avec un chant."
+      },
+      {
+        "id": "sn-k7c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Paivapo\" mean?",
+        "questionFr": "Que veut dire « Paivapo » ?",
+        "correctAnswer": "Once upon a time",
+        "options": [
+          "The listeners' reply (we hear you)",
+          "A folk tale",
+          "Hare",
+          "Once upon a time"
+        ],
+        "correctAnswerFr": "Il était une fois",
+        "optionsFr": [
+          "La réponse du public (on écoute)",
+          "Un conte",
+          "Lièvre",
+          "Il était une fois"
+        ],
+        "explain": "\"Paivapo!\" = once there was: the teller opens the tale, and the listeners answer \"Dzepfunde!\"",
+        "explainFr": "« Paivapo ! » = il était une fois : le conteur ouvre le conte, et on lui répond « Dzepfunde ! »"
+      },
+      {
+        "id": "sn-k7c1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Teererai! Garai pasi.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Teererai! Garai pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Listen: sit down.",
+        "explainFr": "Écoutez : asseyez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Teererai! Garai pasi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k7c1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Dzepfunde\" mean?",
+        "questionFr": "Que veut dire « Dzepfunde » ?",
+        "correctAnswer": "The listeners' reply (we hear you)",
+        "options": [
+          "The listeners' reply (we hear you)",
+          "Hare",
+          "One day",
+          "Once upon a time"
+        ],
+        "correctAnswerFr": "La réponse du public (on écoute)",
+        "optionsFr": [
+          "La réponse du public (on écoute)",
+          "Lièvre",
+          "Un jour",
+          "Il était une fois"
+        ],
+        "explain": "\"Dzepfunde\" = The listeners' reply (we hear you).",
+        "explainFr": "« Dzepfunde » = La réponse du public (on écoute)."
+      },
+      {
+        "id": "sn-k7c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Rimwe zuva\" mean?",
+        "questionFr": "Que veut dire « Rimwe zuva » ?",
+        "correctAnswer": "One day",
+        "options": [
+          "The listeners' reply (we hear you)",
+          "Listen",
+          "Hare",
+          "One day"
+        ],
+        "correctAnswerFr": "Un jour",
+        "optionsFr": [
+          "La réponse du public (on écoute)",
+          "Écoute",
+          "Lièvre",
+          "Un jour"
+        ],
+        "explain": "\"Rimwe zuva\" = One day.",
+        "explainFr": "« Rimwe zuva » = Un jour."
+      },
+      {
+        "id": "sn-k7c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tsuro\" mean?",
+        "questionFr": "Que veut dire « Tsuro » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Hare",
+          "The listeners' reply (we hear you)",
+          "Listen",
+          "A folk tale"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Lièvre",
+          "La réponse du public (on écoute)",
+          "Écoute",
+          "Un conte"
+        ],
+        "explain": "\"Tsuro\" = Hare.",
+        "explainFr": "« Tsuro » = Lièvre."
+      },
+      {
+        "id": "sn-k7c1-q8",
+        "type": "multiple-choice",
+        "question": "Sekuru starts: \"Paivapo!\" What do the listeners answer?",
+        "questionFr": "Sekuru commence : « Paivapo ! » Que répond le public ?",
+        "correctAnswer": "Dzepfunde!",
+        "options": [
+          "Dzepfunde!",
+          "Nemiwo!",
+          "Ndaguta!",
+          "Wagona!"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Paivapo!",
+          "wave": true,
+          "reply": "Dzepfunde!"
+        }
+      },
+      {
+        "id": "sn-k7c1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Teerera\" mean?",
+        "questionFr": "Que veut dire « Teerera » ?",
+        "correctAnswer": "Listen",
+        "options": [
+          "A folk tale",
+          "Listen",
+          "Hare",
+          "The listeners' reply (we hear you)"
+        ],
+        "correctAnswerFr": "Écoute",
+        "optionsFr": [
+          "Un conte",
+          "Écoute",
+          "Lièvre",
+          "La réponse du public (on écoute)"
+        ],
+        "explain": "\"Teerera\" = Listen.",
+        "explainFr": "« Teerera » = Écoute."
+      },
+      {
+        "id": "sn-k7c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"The listeners' reply (we hear you)\" in Shona?",
+        "questionFr": "Comment dit-on « La réponse du public (on écoute) » en shona ?",
+        "correctAnswer": "Dzepfunde",
+        "options": [
+          "Ngano",
+          "Paivapo",
+          "Dzepfunde",
+          "Rimwe zuva"
+        ],
+        "explain": "\"Dzepfunde\" = The listeners' reply (we hear you).",
+        "explainFr": "« Dzepfunde » = La réponse du public (on écoute)."
+      },
+      {
+        "id": "sn-k7c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"One day\" in Shona?",
+        "questionFr": "Comment dit-on « Un jour » en shona ?",
+        "correctAnswer": "Rimwe zuva",
+        "options": [
+          "Rimwe zuva",
+          "Paivapo",
+          "Teerera",
+          "Dzepfunde"
+        ],
+        "explain": "\"Rimwe zuva\" = One day.",
+        "explainFr": "« Rimwe zuva » = Un jour."
+      },
+      {
+        "id": "sn-k7c1-q12",
+        "type": "multiple-choice",
+        "question": "\"Rimwe zuva\" comes next in many tales. What does it mean?",
+        "questionFr": "« Rimwe zuva » vient ensuite dans beaucoup de contes. Que veut-il dire ?",
+        "correctAnswer": "One day",
+        "options": [
+          "One day",
+          "The end",
+          "Tomorrow",
+          "Listen"
+        ],
+        "correctAnswerFr": "Un jour",
+        "optionsFr": [
+          "Un jour",
+          "Fin",
+          "Demain",
+          "Écoute"
+        ]
+      },
+      {
+        "id": "sn-k7c1-q13",
+        "type": "type-answer",
+        "question": "Type \"A folk tale\" in Shona",
+        "questionFr": "Écris « Un conte » en shona",
+        "correctAnswer": "Ngano",
+        "explain": "\"Ngano\" = a folk tale, told at night by the fire, often with a song.",
+        "explainFr": "« Ngano » = un conte, raconté le soir près du feu, souvent avec un chant."
+      },
+      {
+        "id": "sn-k7c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Once upon a time\" in Shona",
+        "questionFr": "Écris « Il était une fois » en shona",
+        "correctAnswer": "Paivapo",
+        "explain": "\"Paivapo!\" = once there was: the teller opens the tale, and the listeners answer \"Dzepfunde!\"",
+        "explainFr": "« Paivapo ! » = il était une fois : le conteur ouvre le conte, et on lui répond « Dzepfunde ! »"
+      },
+      {
+        "id": "sn-k7c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Shona?",
+        "questionFr": "Comment dit-on « Lièvre » en shona ?",
+        "correctAnswer": "Tsuro",
+        "options": [
+          "Rimwe zuva",
+          "Tsuro",
+          "Teerera",
+          "Paivapo"
+        ],
+        "explain": "\"Tsuro\" = Hare.",
+        "explainFr": "« Tsuro » = Lièvre."
+      },
+      {
+        "id": "sn-k7c1-q16",
+        "type": "multiple-choice",
+        "question": "What is a \"ngano\"?",
+        "questionFr": "Qu'est-ce qu'une « ngano » ?",
+        "correctAnswer": "A folk tale",
+        "options": [
+          "A folk tale",
+          "A proverb",
+          "A drum",
+          "A dish"
+        ],
+        "correctAnswerFr": "Un conte",
+        "optionsFr": [
+          "Un conte",
+          "Un proverbe",
+          "Un tambour",
+          "Un plat"
+        ]
+      },
+      {
+        "id": "sn-k7c1-q17",
+        "type": "type-answer",
+        "question": "Type \"The listeners' reply (we hear you)\" in Shona",
+        "questionFr": "Écris « La réponse du public (on écoute) » en shona",
+        "correctAnswer": "Dzepfunde",
+        "explain": "\"Dzepfunde\" = The listeners' reply (we hear you).",
+        "explainFr": "« Dzepfunde » = La réponse du public (on écoute)."
+      },
+      {
+        "id": "sn-k7c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen\" in Shona?",
+        "questionFr": "Comment dit-on « Écoute » en shona ?",
+        "correctAnswer": "Teerera",
+        "options": [
+          "Teerera",
+          "Ngano",
+          "Tsuro",
+          "Paivapo"
+        ],
+        "explain": "\"Teerera\" = Listen.",
+        "explainFr": "« Teerera » = Écoute."
+      },
+      {
+        "id": "sn-k7c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"A folk tale\" in Shona?",
+        "questionFr": "Comment dit-on « Un conte » en shona ?",
+        "correctAnswer": "Ngano",
+        "options": [
+          "Ngano",
+          "Rimwe zuva",
+          "Teerera",
+          "Tsuro"
+        ],
+        "explain": "\"Ngano\" = a folk tale, told at night by the fire, often with a song.",
+        "explainFr": "« Ngano » = un conte, raconté le soir près du feu, souvent avec un chant."
+      },
+      {
+        "id": "sn-k7c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Once upon a time\" in Shona?",
+        "questionFr": "Comment dit-on « Il était une fois » en shona ?",
+        "correctAnswer": "Paivapo",
+        "options": [
+          "Rimwe zuva",
+          "Ngano",
+          "Paivapo",
+          "Tsuro"
+        ],
+        "explain": "\"Paivapo!\" = once there was: the teller opens the tale, and the listeners answer \"Dzepfunde!\"",
+        "explainFr": "« Paivapo ! » = il était une fois : le conteur ouvre le conte, et on lui répond « Dzepfunde ! »"
+      }
+    ]
+  },
+  {
+    "id": "sn-k7c-2",
+    "stageId": "shona-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Tsuro and Gudo: the two meals",
+    "titleFr": "Tsuro et Gudo : les deux repas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7c2-q1",
+        "type": "multiple-choice",
+        "question": "Gudo the baboon invites Tsuro to eat, but puts the food high up a tree. What can Tsuro not do?",
+        "questionFr": "Gudo le babouin invite Tsuro à manger, mais met la nourriture en haut d'un arbre. Que ne peut pas faire Tsuro ?",
+        "correctAnswer": "Climb",
+        "options": [
+          "Climb",
+          "Run",
+          "Talk",
+          "Listen"
+        ],
+        "correctAnswerFr": "Grimper",
+        "optionsFr": [
+          "Grimper",
+          "Courir",
+          "Parler",
+          "Écouter"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Gudo akakwira muti!"
+        }
+      },
+      {
+        "id": "sn-k7c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Gudo\" mean?",
+        "questionFr": "Que veut dire « Gudo » ?",
+        "correctAnswer": "Baboon",
+        "options": [
+          "Tree",
+          "River",
+          "Wash your hands",
+          "Baboon"
+        ],
+        "correctAnswerFr": "Babouin",
+        "optionsFr": [
+          "Arbre",
+          "Rivière",
+          "Lave-toi les mains",
+          "Babouin"
+        ],
+        "explain": "\"Gudo\" = Baboon.",
+        "explainFr": "« Gudo » = Babouin."
+      },
+      {
+        "id": "sn-k7c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Muti\" mean?",
+        "questionFr": "Que veut dire « Muti » ?",
+        "correctAnswer": "Tree",
+        "options": [
+          "Dust",
+          "Baboon",
+          "Tree",
+          "Wash your hands"
+        ],
+        "correctAnswerFr": "Arbre",
+        "optionsFr": [
+          "Poussière",
+          "Babouin",
+          "Arbre",
+          "Lave-toi les mains"
+        ],
+        "explain": "\"Muti\" = Tree.",
+        "explainFr": "« Muti » = Arbre."
+      },
+      {
+        "id": "sn-k7c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kukwira\" mean?",
+        "questionFr": "Que veut dire « Kukwira » ?",
+        "correctAnswer": "To climb",
+        "options": [
+          "Dust",
+          "Tree",
+          "To climb",
+          "River"
+        ],
+        "correctAnswerFr": "Grimper",
+        "optionsFr": [
+          "Poussière",
+          "Arbre",
+          "Grimper",
+          "Rivière"
+        ],
+        "explain": "\"Kukwira\" = To climb.",
+        "explainFr": "« Kukwira » = Grimper."
+      },
+      {
+        "id": "sn-k7c2-q5",
+        "type": "multiple-choice",
+        "question": "Next week Tsuro invites Gudo. He says \"Geza maoko!\" before every bite. What does Gudo have to do?",
+        "questionFr": "La semaine suivante Tsuro invite Gudo. Il dit « Geza maoko ! » avant chaque bouchée. Que doit faire Gudo ?",
+        "correctAnswer": "Wash his hands",
+        "options": [
+          "Wash his hands",
+          "Climb a tree",
+          "Sing a song",
+          "Go to sleep"
+        ],
+        "correctAnswerFr": "Se laver les mains",
+        "optionsFr": [
+          "Se laver les mains",
+          "Grimper à un arbre",
+          "Chanter",
+          "Dormir"
+        ],
+        "explain": "Gudo walks on all four: each time he comes back from the river (rwizi) over the dusty path (guruva), his hands are black again.",
+        "explainFr": "Gudo marche à quatre pattes : chaque fois qu'il revient de la rivière (rwizi) par le chemin poussiéreux (guruva), ses mains sont de nouveau noires."
+      },
+      {
+        "id": "sn-k7c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Geza maoko\" mean?",
+        "questionFr": "Que veut dire « Geza maoko » ?",
+        "correctAnswer": "Wash your hands",
+        "options": [
+          "Wash your hands",
+          "To climb",
+          "Dust",
+          "Baboon"
+        ],
+        "correctAnswerFr": "Lave-toi les mains",
+        "optionsFr": [
+          "Lave-toi les mains",
+          "Grimper",
+          "Poussière",
+          "Babouin"
+        ],
+        "explain": "\"Geza maoko\" = Wash your hands.",
+        "explainFr": "« Geza maoko » = Lave-toi les mains."
+      },
+      {
+        "id": "sn-k7c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Rwizi\" mean?",
+        "questionFr": "Que veut dire « Rwizi » ?",
+        "correctAnswer": "River",
+        "options": [
+          "River",
+          "Baboon",
+          "Wash your hands",
+          "Tree"
+        ],
+        "correctAnswerFr": "Rivière",
+        "optionsFr": [
+          "Rivière",
+          "Babouin",
+          "Lave-toi les mains",
+          "Arbre"
+        ],
+        "explain": "\"Rwizi\" = River.",
+        "explainFr": "« Rwizi » = Rivière."
+      },
+      {
+        "id": "sn-k7c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Guruva\" mean?",
+        "questionFr": "Que veut dire « Guruva » ?",
+        "correctAnswer": "Dust",
+        "options": [
+          "Dust",
+          "Wash your hands",
+          "To climb",
+          "River"
+        ],
+        "correctAnswerFr": "Poussière",
+        "optionsFr": [
+          "Poussière",
+          "Lave-toi les mains",
+          "Grimper",
+          "Rivière"
+        ],
+        "explain": "\"Guruva\" = Dust.",
+        "explainFr": "« Guruva » = Poussière."
+      },
+      {
+        "id": "sn-k7c2-q9",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Gudo goes to the river: straight down the road!",
+        "explainFr": "Gudo va à la rivière : tout droit sur la route !",
+        "place": {
+          "kind": "road",
+          "line": "Gudo ari kuenda kurwizi, enda wakananga!"
+        }
+      },
+      {
+        "id": "sn-k7c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baboon\" in Shona?",
+        "questionFr": "Comment dit-on « Babouin » en shona ?",
+        "correctAnswer": "Gudo",
+        "options": [
+          "Geza maoko",
+          "Kukwira",
+          "Gudo",
+          "Guruva"
+        ],
+        "explain": "\"Gudo\" = Baboon.",
+        "explainFr": "« Gudo » = Babouin."
+      },
+      {
+        "id": "sn-k7c2-q11",
+        "type": "type-answer",
+        "question": "Type \"To climb\" in Shona",
+        "questionFr": "Écris « Grimper » en shona",
+        "correctAnswer": "Kukwira",
+        "explain": "\"Kukwira\" = To climb.",
+        "explainFr": "« Kukwira » = Grimper."
+      },
+      {
+        "id": "sn-k7c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"To climb\" in Shona?",
+        "questionFr": "Comment dit-on « Grimper » en shona ?",
+        "correctAnswer": "Kukwira",
+        "options": [
+          "Muti",
+          "Rwizi",
+          "Gudo",
+          "Kukwira"
+        ],
+        "explain": "\"Kukwira\" = To climb.",
+        "explainFr": "« Kukwira » = Grimper."
+      },
+      {
+        "id": "sn-k7c2-q13",
+        "type": "multiple-choice",
+        "question": "When Gudo comes back, the food is all eaten. Who ate it?",
+        "questionFr": "Quand Gudo revient, tout est mangé. Qui l'a mangé ?",
+        "correctAnswer": "Tsuro",
+        "options": [
+          "Tsuro",
+          "Gudo",
+          "Sekuru",
+          "Farai"
+        ]
+      },
+      {
+        "id": "sn-k7c2-q14",
+        "type": "type-answer",
+        "question": "Type \"Tree\" in Shona",
+        "questionFr": "Écris « Arbre » en shona",
+        "correctAnswer": "Muti",
+        "explain": "\"Muti\" = Tree.",
+        "explainFr": "« Muti » = Arbre."
+      },
+      {
+        "id": "sn-k7c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"River\" in Shona?",
+        "questionFr": "Comment dit-on « Rivière » en shona ?",
+        "correctAnswer": "Rwizi",
+        "options": [
+          "Gudo",
+          "Geza maoko",
+          "Rwizi",
+          "Kukwira"
+        ],
+        "explain": "\"Rwizi\" = River.",
+        "explainFr": "« Rwizi » = Rivière."
+      },
+      {
+        "id": "sn-k7c2-q16",
+        "type": "type-answer",
+        "question": "Type \"Baboon\" in Shona",
+        "questionFr": "Écris « Babouin » en shona",
+        "correctAnswer": "Gudo",
+        "explain": "\"Gudo\" = Baboon.",
+        "explainFr": "« Gudo » = Babouin."
+      },
+      {
+        "id": "sn-k7c2-q17",
+        "type": "multiple-choice",
+        "question": "Gudo walks back from the river. What is on the path?",
+        "questionFr": "Gudo revient de la rivière. Qu'y a-t-il sur le chemin ?",
+        "correctAnswer": "Guruva",
+        "options": [
+          "Guruva",
+          "Rwizi",
+          "Muti",
+          "Mvura"
+        ]
+      },
+      {
+        "id": "sn-k7c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dust\" in Shona?",
+        "questionFr": "Comment dit-on « Poussière » en shona ?",
+        "correctAnswer": "Guruva",
+        "options": [
+          "Gudo",
+          "Kukwira",
+          "Guruva",
+          "Muti"
+        ],
+        "explain": "\"Guruva\" = Dust.",
+        "explainFr": "« Guruva » = Poussière."
+      },
+      {
+        "id": "sn-k7c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash your hands\" in Shona?",
+        "questionFr": "Comment dit-on « Lave-toi les mains » en shona ?",
+        "correctAnswer": "Geza maoko",
+        "options": [
+          "Gudo",
+          "Geza maoko",
+          "Guruva",
+          "Kukwira"
+        ],
+        "explain": "\"Geza maoko\" = Wash your hands.",
+        "explainFr": "« Geza maoko » = Lave-toi les mains."
+      },
+      {
+        "id": "sn-k7c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tree\" in Shona?",
+        "questionFr": "Comment dit-on « Arbre » en shona ?",
+        "correctAnswer": "Muti",
+        "options": [
+          "Guruva",
+          "Muti",
+          "Geza maoko",
+          "Rwizi"
+        ],
+        "explain": "\"Muti\" = Tree.",
+        "explainFr": "« Muti » = Arbre."
+      }
+    ]
+  },
+  {
+    "id": "sn-k7c-3",
+    "stageId": "shona-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Chidzidzo: the moral",
+    "titleFr": "Chidzidzo : la morale",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7c3-q1",
+        "type": "multiple-choice",
+        "question": "What is the moral (chidzidzo) of the tale?",
+        "questionFr": "Quelle est la morale (chidzidzo) du conte ?",
+        "correctAnswer": "Treat your guest well: what you do comes back to you",
+        "options": [
+          "Treat your guest well: what you do comes back to you",
+          "Baboons are fast",
+          "Never wash",
+          "Hares are bad"
+        ],
+        "correctAnswerFr": "Traite bien ton invité : ce que tu fais te revient",
+        "optionsFr": [
+          "Traite bien ton invité : ce que tu fais te revient",
+          "Les babouins sont rapides",
+          "Ne te lave jamais",
+          "Les lièvres sont méchants"
+        ]
+      },
+      {
+        "id": "sn-k7c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Chidzidzo\" mean?",
+        "questionFr": "Que veut dire « Chidzidzo » ?",
+        "correctAnswer": "Lesson, moral",
+        "options": [
+          "Together",
+          "Cleverness",
+          "Love",
+          "Lesson, moral"
+        ],
+        "correctAnswerFr": "Leçon, morale",
+        "optionsFr": [
+          "Ensemble",
+          "Intelligence, ruse",
+          "Amour",
+          "Leçon, morale"
+        ],
+        "explain": "\"Chidzidzo\" = Lesson, moral.",
+        "explainFr": "« Chidzidzo » = Leçon, morale."
+      },
+      {
+        "id": "sn-k7c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Uchenjeri\" mean?",
+        "questionFr": "Que veut dire « Uchenjeri » ?",
+        "correctAnswer": "Cleverness",
+        "options": [
+          "Lesson, moral",
+          "To help one another",
+          "Guest",
+          "Cleverness"
+        ],
+        "correctAnswerFr": "Intelligence, ruse",
+        "optionsFr": [
+          "Leçon, morale",
+          "S'entraider",
+          "Invité",
+          "Intelligence, ruse"
+        ],
+        "explain": "\"Uchenjeri\" = Cleverness.",
+        "explainFr": "« Uchenjeri » = Intelligence, ruse."
+      },
+      {
+        "id": "sn-k7c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kubatsirana\" mean?",
+        "questionFr": "Que veut dire « Kubatsirana » ?",
+        "correctAnswer": "To help one another",
+        "options": [
+          "Love",
+          "To help one another",
+          "Cleverness",
+          "Together"
+        ],
+        "correctAnswerFr": "S'entraider",
+        "optionsFr": [
+          "Amour",
+          "S'entraider",
+          "Intelligence, ruse",
+          "Ensemble"
+        ],
+        "explain": "\"Kubatsirana\" = To help one another.",
+        "explainFr": "« Kubatsirana » = S'entraider."
+      },
+      {
+        "id": "sn-k7c3-q5",
+        "type": "multiple-choice",
+        "question": "Gudo did not feed his guest. Who is a guest?",
+        "questionFr": "Gudo n'a pas nourri son invité. Comment dit-on invité ?",
+        "correctAnswer": "Muenzi",
+        "options": [
+          "Muenzi",
+          "Gudo",
+          "Guruva",
+          "Muti"
+        ]
+      },
+      {
+        "id": "sn-k7c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Muenzi\" mean?",
+        "questionFr": "Que veut dire « Muenzi » ?",
+        "correctAnswer": "Guest",
+        "options": [
+          "Guest",
+          "Lesson, moral",
+          "Cleverness",
+          "To help one another"
+        ],
+        "correctAnswerFr": "Invité",
+        "optionsFr": [
+          "Invité",
+          "Leçon, morale",
+          "Intelligence, ruse",
+          "S'entraider"
+        ],
+        "explain": "\"Muenzi\" = Guest.",
+        "explainFr": "« Muenzi » = Invité."
+      },
+      {
+        "id": "sn-k7c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pamwe chete\" mean?",
+        "questionFr": "Que veut dire « Pamwe chete » ?",
+        "correctAnswer": "Together",
+        "options": [
+          "Lesson, moral",
+          "Together",
+          "To help one another",
+          "Cleverness"
+        ],
+        "correctAnswerFr": "Ensemble",
+        "optionsFr": [
+          "Leçon, morale",
+          "Ensemble",
+          "S'entraider",
+          "Intelligence, ruse"
+        ],
+        "explain": "\"Pamwe chete\" = Together.",
+        "explainFr": "« Pamwe chete » = Ensemble."
+      },
+      {
+        "id": "sn-k7c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Rudo\" mean?",
+        "questionFr": "Que veut dire « Rudo » ?",
+        "correctAnswer": "Love",
+        "options": [
+          "Love",
+          "Guest",
+          "To help one another",
+          "Cleverness"
+        ],
+        "correctAnswerFr": "Amour",
+        "optionsFr": [
+          "Amour",
+          "Invité",
+          "S'entraider",
+          "Intelligence, ruse"
+        ],
+        "explain": "\"Rudo\" = Love.",
+        "explainFr": "« Rudo » = Amour."
+      },
+      {
+        "id": "sn-k7c3-q9",
+        "type": "multiple-choice",
+        "question": "Even a small hare can win with ...?",
+        "questionFr": "Même un petit lièvre peut gagner avec ... ?",
+        "correctAnswer": "Uchenjeri",
+        "options": [
+          "Uchenjeri",
+          "Guruva",
+          "Rwizi",
+          "Mutambo"
+        ]
+      },
+      {
+        "id": "sn-k7c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"To help one another\" in Shona?",
+        "questionFr": "Comment dit-on « S'entraider » en shona ?",
+        "correctAnswer": "Kubatsirana",
+        "options": [
+          "Chidzidzo",
+          "Kubatsirana",
+          "Muenzi",
+          "Rudo"
+        ],
+        "explain": "\"Kubatsirana\" = To help one another.",
+        "explainFr": "« Kubatsirana » = S'entraider."
+      },
+      {
+        "id": "sn-k7c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love\" in Shona?",
+        "questionFr": "Comment dit-on « Amour » en shona ?",
+        "correctAnswer": "Rudo",
+        "options": [
+          "Uchenjeri",
+          "Muenzi",
+          "Chidzidzo",
+          "Rudo"
+        ],
+        "explain": "\"Rudo\" = Love.",
+        "explainFr": "« Rudo » = Amour."
+      },
+      {
+        "id": "sn-k7c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Lesson, moral\" in Shona",
+        "questionFr": "Écris « Leçon, morale » en shona",
+        "correctAnswer": "Chidzidzo",
+        "explain": "\"Chidzidzo\" = Lesson, moral.",
+        "explainFr": "« Chidzidzo » = Leçon, morale."
+      },
+      {
+        "id": "sn-k7c3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Ngatibatsirane! Takura tswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Ngatibatsirane! Takura tswanda. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Ngatibatsirane\" = let us help each other: carry the basket.",
+        "explainFr": "« Ngatibatsirane » = entraidons-nous : porte le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Ngatibatsirane! Takura tswanda.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k7c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Cleverness\" in Shona",
+        "questionFr": "Écris « Intelligence, ruse » en shona",
+        "correctAnswer": "Uchenjeri",
+        "explain": "\"Uchenjeri\" = Cleverness.",
+        "explainFr": "« Uchenjeri » = Intelligence, ruse."
+      },
+      {
+        "id": "sn-k7c3-q15",
+        "type": "type-answer",
+        "question": "Type \"To help one another\" in Shona",
+        "questionFr": "Écris « S'entraider » en shona",
+        "correctAnswer": "Kubatsirana",
+        "explain": "\"Kubatsirana\" = To help one another.",
+        "explainFr": "« Kubatsirana » = S'entraider."
+      },
+      {
+        "id": "sn-k7c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guest\" in Shona?",
+        "questionFr": "Comment dit-on « Invité » en shona ?",
+        "correctAnswer": "Muenzi",
+        "options": [
+          "Muenzi",
+          "Uchenjeri",
+          "Pamwe chete",
+          "Rudo"
+        ],
+        "explain": "\"Muenzi\" = Guest.",
+        "explainFr": "« Muenzi » = Invité."
+      },
+      {
+        "id": "sn-k7c3-q17",
+        "type": "type-answer",
+        "question": "Type the Shona for \"together\".",
+        "questionFr": "Écris le mot shona pour « ensemble ».",
+        "correctAnswer": "Pamwe chete"
+      },
+      {
+        "id": "sn-k7c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lesson, moral\" in Shona?",
+        "questionFr": "Comment dit-on « Leçon, morale » en shona ?",
+        "correctAnswer": "Chidzidzo",
+        "options": [
+          "Muenzi",
+          "Chidzidzo",
+          "Rudo",
+          "Pamwe chete"
+        ],
+        "explain": "\"Chidzidzo\" = Lesson, moral.",
+        "explainFr": "« Chidzidzo » = Leçon, morale."
+      },
+      {
+        "id": "sn-k7c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cleverness\" in Shona?",
+        "questionFr": "Comment dit-on « Intelligence, ruse » en shona ?",
+        "correctAnswer": "Uchenjeri",
+        "options": [
+          "Rudo",
+          "Kubatsirana",
+          "Uchenjeri",
+          "Chidzidzo"
+        ],
+        "explain": "\"Uchenjeri\" = Cleverness.",
+        "explainFr": "« Uchenjeri » = Intelligence, ruse."
+      },
+      {
+        "id": "sn-k7c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Together\" in Shona?",
+        "questionFr": "Comment dit-on « Ensemble » en shona ?",
+        "correctAnswer": "Pamwe chete",
+        "options": [
+          "Kubatsirana",
+          "Chidzidzo",
+          "Uchenjeri",
+          "Pamwe chete"
+        ],
+        "explain": "\"Pamwe chete\" = Together.",
+        "explainFr": "« Pamwe chete » = Ensemble."
+      }
+    ]
+  },
+  {
+    "id": "sn-k7c-4",
+    "stageId": "shona-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ngano yapera: closing and telling your own",
+    "titleFr": "Ngano yapera : finir et raconter le tien",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7c4-q1",
+        "type": "multiple-choice",
+        "question": "Sekuru ends: \"Ngano yapera.\" What does he say?",
+        "questionFr": "Sekuru finit : « Ngano yapera. » Que dit-il ?",
+        "correctAnswer": "The tale is finished",
+        "options": [
+          "The tale is finished",
+          "Go to sleep now",
+          "Pay for the tale",
+          "Forget the tale"
+        ],
+        "correctAnswerFr": "Le conte est fini",
+        "optionsFr": [
+          "Le conte est fini",
+          "Dormez maintenant",
+          "Payez le conte",
+          "Oubliez le conte"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ngano yapera!",
+          "wave": true
+        }
+      },
+      {
+        "id": "sn-k7c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ngano yapera\" mean?",
+        "questionFr": "Que veut dire « Ngano yapera » ?",
+        "correctAnswer": "The tale is finished",
+        "options": [
+          "Again",
+          "It is good",
+          "The tale is finished",
+          "After, afterwards"
+        ],
+        "correctAnswerFr": "Le conte est fini",
+        "optionsFr": [
+          "Encore",
+          "C'est bien",
+          "Le conte est fini",
+          "Après"
+        ],
+        "explain": "\"Ngano yapera\" = The tale is finished.",
+        "explainFr": "« Ngano yapera » = Le conte est fini."
+      },
+      {
+        "id": "sn-k7c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yakanaka\" mean?",
+        "questionFr": "Que veut dire « Yakanaka » ?",
+        "correctAnswer": "It is good",
+        "options": [
+          "Again",
+          "It is good",
+          "The tale is finished",
+          "Yours"
+        ],
+        "correctAnswerFr": "C'est bien",
+        "optionsFr": [
+          "Encore",
+          "C'est bien",
+          "Le conte est fini",
+          "La tienne"
+        ],
+        "explain": "\"Yakanaka\" = It is good.",
+        "explainFr": "« Yakanaka » = C'est bien."
+      },
+      {
+        "id": "sn-k7c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tiudze\" mean?",
+        "questionFr": "Que veut dire « Tiudze » ?",
+        "correctAnswer": "Tell us",
+        "options": [
+          "It is good",
+          "After, afterwards",
+          "Again",
+          "Tell us"
+        ],
+        "correctAnswerFr": "Raconte-nous",
+        "optionsFr": [
+          "C'est bien",
+          "Après",
+          "Encore",
+          "Raconte-nous"
+        ],
+        "explain": "\"Tiudze\" = Tell us.",
+        "explainFr": "« Tiudze » = Raconte-nous."
+      },
+      {
+        "id": "sn-k7c4-q5",
+        "type": "multiple-choice",
+        "question": "The children loved it: \"Zvakare! Zvakare!\" What do they want?",
+        "questionFr": "Les enfants ont adoré : « Zvakare ! Zvakare ! » Que veulent-ils ?",
+        "correctAnswer": "Again!",
+        "options": [
+          "Again!",
+          "Food!",
+          "Sleep!",
+          "Quiet!"
+        ],
+        "correctAnswerFr": "Encore !",
+        "optionsFr": [
+          "Encore !",
+          "À manger !",
+          "Dormir !",
+          "Silence !"
+        ]
+      },
+      {
+        "id": "sn-k7c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yako\" mean?",
+        "questionFr": "Que veut dire « Yako » ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "After, afterwards",
+          "Yours",
+          "Again",
+          "The tale is finished"
+        ],
+        "correctAnswerFr": "La tienne",
+        "optionsFr": [
+          "Après",
+          "La tienne",
+          "Encore",
+          "Le conte est fini"
+        ],
+        "explain": "\"Yako\" = Yours.",
+        "explainFr": "« Yako » = La tienne."
+      },
+      {
+        "id": "sn-k7c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mushure\" mean?",
+        "questionFr": "Que veut dire « Mushure » ?",
+        "correctAnswer": "After, afterwards",
+        "options": [
+          "After, afterwards",
+          "Tell us",
+          "Yours",
+          "Again"
+        ],
+        "correctAnswerFr": "Après",
+        "optionsFr": [
+          "Après",
+          "Raconte-nous",
+          "La tienne",
+          "Encore"
+        ],
+        "explain": "\"Mushure\" = After, afterwards.",
+        "explainFr": "« Mushure » = Après."
+      },
+      {
+        "id": "sn-k7c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Zvakare\" mean?",
+        "questionFr": "Que veut dire « Zvakare » ?",
+        "correctAnswer": "Again",
+        "options": [
+          "Again",
+          "Tell us",
+          "The tale is finished",
+          "It is good"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Encore",
+          "Raconte-nous",
+          "Le conte est fini",
+          "C'est bien"
+        ],
+        "explain": "\"Zvakare\" = Again.",
+        "explainFr": "« Zvakare » = Encore."
+      },
+      {
+        "id": "sn-k7c4-q9",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Zvino, tiudze yako!\" What should you do?",
+        "questionFr": "Sekuru : « Zvino, tiudze yako ! » Que dois-tu faire ?",
+        "correctAnswer": "Tell your own tale",
+        "options": [
+          "Tell your own tale",
+          "Go home",
+          "Eat",
+          "Dance"
+        ],
+        "correctAnswerFr": "Raconter ton conte",
+        "optionsFr": [
+          "Raconter ton conte",
+          "Rentrer",
+          "Manger",
+          "Danser"
+        ]
+      },
+      {
+        "id": "sn-k7c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yours\" in Shona?",
+        "questionFr": "Comment dit-on « La tienne » en shona ?",
+        "correctAnswer": "Yako",
+        "options": [
+          "Yako",
+          "Yakanaka",
+          "Mushure",
+          "Zvakare"
+        ],
+        "explain": "\"Yako\" = Yours.",
+        "explainFr": "« Yako » = La tienne."
+      },
+      {
+        "id": "sn-k7c4-q11",
+        "type": "type-answer",
+        "question": "Type \"It is good\" in Shona",
+        "questionFr": "Écris « C'est bien » en shona",
+        "correctAnswer": "Yakanaka",
+        "explain": "\"Yakanaka\" = It is good.",
+        "explainFr": "« Yakanaka » = C'est bien."
+      },
+      {
+        "id": "sn-k7c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell us\" in Shona?",
+        "questionFr": "Comment dit-on « Raconte-nous » en shona ?",
+        "correctAnswer": "Tiudze",
+        "options": [
+          "Tiudze",
+          "Mushure",
+          "Zvakare",
+          "Yakanaka"
+        ],
+        "explain": "\"Tiudze\" = Tell us.",
+        "explainFr": "« Tiudze » = Raconte-nous."
+      },
+      {
+        "id": "sn-k7c4-q13",
+        "type": "multiple-choice",
+        "question": "How do you start your own tale?",
+        "questionFr": "Comment commences-tu ton conte ?",
+        "correctAnswer": "Paivapo!",
+        "options": [
+          "Paivapo!",
+          "Ngano yapera",
+          "Mutambo wakanaka",
+          "Murare zvakanaka"
+        ]
+      },
+      {
+        "id": "sn-k7c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is good\" in Shona?",
+        "questionFr": "Comment dit-on « C'est bien » en shona ?",
+        "correctAnswer": "Yakanaka",
+        "options": [
+          "Yakanaka",
+          "Ngano yapera",
+          "Mushure",
+          "Tiudze"
+        ],
+        "explain": "\"Yakanaka\" = It is good.",
+        "explainFr": "« Yakanaka » = C'est bien."
+      },
+      {
+        "id": "sn-k7c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Again\" in Shona?",
+        "questionFr": "Comment dit-on « Encore » en shona ?",
+        "correctAnswer": "Zvakare",
+        "options": [
+          "Yakanaka",
+          "Ngano yapera",
+          "Zvakare",
+          "Mushure"
+        ],
+        "explain": "\"Zvakare\" = Again.",
+        "explainFr": "« Zvakare » = Encore."
+      },
+      {
+        "id": "sn-k7c4-q16",
+        "type": "type-answer",
+        "question": "Type \"The tale is finished\" in Shona",
+        "questionFr": "Écris « Le conte est fini » en shona",
+        "correctAnswer": "Ngano yapera",
+        "explain": "\"Ngano yapera\" = The tale is finished.",
+        "explainFr": "« Ngano yapera » = Le conte est fini."
+      },
+      {
+        "id": "sn-k7c4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Ngano yako yakanaka! Tamba!\"",
+        "questionFr": "Fais ce que dit Farai : « Ngano yako yakanaka! Tamba! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Your tale was great: dance!",
+        "explainFr": "Ton conte était super : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Ngano yako yakanaka! Tamba!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sn-k7c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"After, afterwards\" in Shona?",
+        "questionFr": "Comment dit-on « Après » en shona ?",
+        "correctAnswer": "Mushure",
+        "options": [
+          "Mushure",
+          "Tiudze",
+          "Zvakare",
+          "Yako"
+        ],
+        "explain": "\"Mushure\" = After, afterwards.",
+        "explainFr": "« Mushure » = Après."
+      },
+      {
+        "id": "sn-k7c4-q19",
+        "type": "type-answer",
+        "question": "Type \"Tell us\" in Shona",
+        "questionFr": "Écris « Raconte-nous » en shona",
+        "correctAnswer": "Tiudze",
+        "explain": "\"Tiudze\" = Tell us.",
+        "explainFr": "« Tiudze » = Raconte-nous."
+      },
+      {
+        "id": "sn-k7c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"The tale is finished\" in Shona?",
+        "questionFr": "Comment dit-on « Le conte est fini » en shona ?",
+        "correctAnswer": "Ngano yapera",
+        "options": [
+          "Yako",
+          "Ngano yapera",
+          "Zvakare",
+          "Mushure"
+        ],
+        "explain": "\"Ngano yapera\" = The tale is finished.",
+        "explainFr": "« Ngano yapera » = Le conte est fini."
+      }
+    ]
+  },
+  {
+    "id": "sn-k7c-5",
+    "stageId": "shona-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the tales chest",
+    "titleFr": "Révision : le coffre des contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Zvakare\" mean?",
+        "questionFr": "Que veut dire « Zvakare » ?",
+        "correctAnswer": "Again",
+        "options": [
+          "Again",
+          "Tell us",
+          "The tale is finished",
+          "It is good"
+        ],
+        "correctAnswerFr": "Encore",
+        "optionsFr": [
+          "Encore",
+          "Raconte-nous",
+          "Le conte est fini",
+          "C'est bien"
+        ],
+        "explain": "\"Zvakare\" = Again.",
+        "explainFr": "« Zvakare » = Encore."
+      },
+      {
+        "id": "sn-k7c5-q2",
+        "type": "multiple-choice",
+        "question": "Show Tinashe the way. Tap the road.",
+        "questionFr": "Montre le chemin à Tinashe. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Gudo goes to the river: straight down the road!",
+        "explainFr": "Gudo va à la rivière : tout droit sur la route !",
+        "place": {
+          "kind": "road",
+          "line": "Gudo ari kuenda kurwizi, enda wakananga!"
+        }
+      },
+      {
+        "id": "sn-k7c5-q3",
+        "type": "type-answer",
+        "question": "Type \"Tell us\" in Shona",
+        "questionFr": "Écris « Raconte-nous » en shona",
+        "correctAnswer": "Tiudze",
+        "explain": "\"Tiudze\" = Tell us.",
+        "explainFr": "« Tiudze » = Raconte-nous."
+      },
+      {
+        "id": "sn-k7c5-q4",
+        "type": "type-answer",
+        "question": "Type \"A folk tale\" in Shona",
+        "questionFr": "Écris « Un conte » en shona",
+        "correctAnswer": "Ngano",
+        "explain": "\"Ngano\" = a folk tale, told at night by the fire, often with a song.",
+        "explainFr": "« Ngano » = un conte, raconté le soir près du feu, souvent avec un chant."
+      },
+      {
+        "id": "sn-k7c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash your hands\" in Shona?",
+        "questionFr": "Comment dit-on « Lave-toi les mains » en shona ?",
+        "correctAnswer": "Geza maoko",
+        "options": [
+          "Gudo",
+          "Geza maoko",
+          "Guruva",
+          "Kukwira"
+        ],
+        "explain": "\"Geza maoko\" = Wash your hands.",
+        "explainFr": "« Geza maoko » = Lave-toi les mains."
+      },
+      {
+        "id": "sn-k7c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ngano yapera\" mean?",
+        "questionFr": "Que veut dire « Ngano yapera » ?",
+        "correctAnswer": "The tale is finished",
+        "options": [
+          "Again",
+          "It is good",
+          "The tale is finished",
+          "After, afterwards"
+        ],
+        "correctAnswerFr": "Le conte est fini",
+        "optionsFr": [
+          "Encore",
+          "C'est bien",
+          "Le conte est fini",
+          "Après"
+        ],
+        "explain": "\"Ngano yapera\" = The tale is finished.",
+        "explainFr": "« Ngano yapera » = Le conte est fini."
+      },
+      {
+        "id": "sn-k7c5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Ngatibatsirane! Takura tswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Ngatibatsirane! Takura tswanda. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Ngatibatsirane\" = let us help each other: carry the basket.",
+        "explainFr": "« Ngatibatsirane » = entraidons-nous : porte le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Ngatibatsirane! Takura tswanda.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k7c5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Teerera\" mean?",
+        "questionFr": "Que veut dire « Teerera » ?",
+        "correctAnswer": "Listen",
+        "options": [
+          "A folk tale",
+          "Listen",
+          "Hare",
+          "The listeners' reply (we hear you)"
+        ],
+        "correctAnswerFr": "Écoute",
+        "optionsFr": [
+          "Un conte",
+          "Écoute",
+          "Lièvre",
+          "La réponse du public (on écoute)"
+        ],
+        "explain": "\"Teerera\" = Listen.",
+        "explainFr": "« Teerera » = Écoute."
+      },
+      {
+        "id": "sn-k7c5-q9",
+        "type": "multiple-choice",
+        "question": "The children loved it: \"Zvakare! Zvakare!\" What do they want?",
+        "questionFr": "Les enfants ont adoré : « Zvakare ! Zvakare ! » Que veulent-ils ?",
+        "correctAnswer": "Again!",
+        "options": [
+          "Again!",
+          "Food!",
+          "Sleep!",
+          "Quiet!"
+        ],
+        "correctAnswerFr": "Encore !",
+        "optionsFr": [
+          "Encore !",
+          "À manger !",
+          "Dormir !",
+          "Silence !"
+        ]
+      },
+      {
+        "id": "sn-k7c5-q10",
+        "type": "type-answer",
+        "question": "Type \"To climb\" in Shona",
+        "questionFr": "Écris « Grimper » en shona",
+        "correctAnswer": "Kukwira",
+        "explain": "\"Kukwira\" = To climb.",
+        "explainFr": "« Kukwira » = Grimper."
+      },
+      {
+        "id": "sn-k7c5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Farai says: \"Ngano yako yakanaka! Tamba!\"",
+        "questionFr": "Fais ce que dit Farai : « Ngano yako yakanaka! Tamba! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Your tale was great: dance!",
+        "explainFr": "Ton conte était super : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Ngano yako yakanaka! Tamba!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "sn-k7c5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Rudo\" mean?",
+        "questionFr": "Que veut dire « Rudo » ?",
+        "correctAnswer": "Love",
+        "options": [
+          "Love",
+          "Guest",
+          "To help one another",
+          "Cleverness"
+        ],
+        "correctAnswerFr": "Amour",
+        "optionsFr": [
+          "Amour",
+          "Invité",
+          "S'entraider",
+          "Intelligence, ruse"
+        ],
+        "explain": "\"Rudo\" = Love.",
+        "explainFr": "« Rudo » = Amour."
+      },
+      {
+        "id": "sn-k7c5-q13",
+        "type": "multiple-choice",
+        "question": "\"Rimwe zuva\" comes next in many tales. What does it mean?",
+        "questionFr": "« Rimwe zuva » vient ensuite dans beaucoup de contes. Que veut-il dire ?",
+        "correctAnswer": "One day",
+        "options": [
+          "One day",
+          "The end",
+          "Tomorrow",
+          "Listen"
+        ],
+        "correctAnswerFr": "Un jour",
+        "optionsFr": [
+          "Un jour",
+          "Fin",
+          "Demain",
+          "Écoute"
+        ]
+      },
+      {
+        "id": "sn-k7c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"A folk tale\" in Shona?",
+        "questionFr": "Comment dit-on « Un conte » en shona ?",
+        "correctAnswer": "Ngano",
+        "options": [
+          "Ngano",
+          "Rimwe zuva",
+          "Teerera",
+          "Tsuro"
+        ],
+        "explain": "\"Ngano\" = a folk tale, told at night by the fire, often with a song.",
+        "explainFr": "« Ngano » = un conte, raconté le soir près du feu, souvent avec un chant."
+      },
+      {
+        "id": "sn-k7c5-q15",
+        "type": "multiple-choice",
+        "question": "When Gudo comes back, the food is all eaten. Who ate it?",
+        "questionFr": "Quand Gudo revient, tout est mangé. Qui l'a mangé ?",
+        "correctAnswer": "Tsuro",
+        "options": [
+          "Tsuro",
+          "Gudo",
+          "Sekuru",
+          "Farai"
+        ]
+      },
+      {
+        "id": "sn-k7c5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Teererai! Garai pasi.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Teererai! Garai pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Listen: sit down.",
+        "explainFr": "Écoutez : asseyez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Teererai! Garai pasi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k7c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Muenzi\" mean?",
+        "questionFr": "Que veut dire « Muenzi » ?",
+        "correctAnswer": "Guest",
+        "options": [
+          "Guest",
+          "Lesson, moral",
+          "Cleverness",
+          "To help one another"
+        ],
+        "correctAnswerFr": "Invité",
+        "optionsFr": [
+          "Invité",
+          "Leçon, morale",
+          "Intelligence, ruse",
+          "S'entraider"
+        ],
+        "explain": "\"Muenzi\" = Guest.",
+        "explainFr": "« Muenzi » = Invité."
+      },
+      {
+        "id": "sn-k7c5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baboon\" in Shona?",
+        "questionFr": "Comment dit-on « Babouin » en shona ?",
+        "correctAnswer": "Gudo",
+        "options": [
+          "Geza maoko",
+          "Kukwira",
+          "Gudo",
+          "Guruva"
+        ],
+        "explain": "\"Gudo\" = Baboon.",
+        "explainFr": "« Gudo » = Babouin."
+      },
+      {
+        "id": "sn-k7c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Chidzidzo\" mean?",
+        "questionFr": "Que veut dire « Chidzidzo » ?",
+        "correctAnswer": "Lesson, moral",
+        "options": [
+          "Together",
+          "Cleverness",
+          "Love",
+          "Lesson, moral"
+        ],
+        "correctAnswerFr": "Leçon, morale",
+        "optionsFr": [
+          "Ensemble",
+          "Intelligence, ruse",
+          "Amour",
+          "Leçon, morale"
+        ],
+        "explain": "\"Chidzidzo\" = Lesson, moral.",
+        "explainFr": "« Chidzidzo » = Leçon, morale."
+      },
+      {
+        "id": "sn-k7c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Guest\" in Shona?",
+        "questionFr": "Comment dit-on « Invité » en shona ?",
+        "correctAnswer": "Muenzi",
+        "options": [
+          "Muenzi",
+          "Uchenjeri",
+          "Pamwe chete",
+          "Rudo"
+        ],
+        "explain": "\"Muenzi\" = Guest.",
+        "explainFr": "« Muenzi » = Invité."
+      }
+    ]
+  },
+  {
+    "id": "sn-k7c-6",
+    "stageId": "shona-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Tales by the fire",
+    "titleFr": "Contes au coin du feu",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7c6-q1",
+        "type": "multiple-choice",
+        "question": "After the festival, everyone sits by the fire. Sekuru: \"Teererai!\" What comes?",
+        "questionFr": "Après la fête, tout le monde est près du feu. Sekuru : « Teererai ! » Que vient-il ?",
+        "correctAnswer": "A tale",
+        "options": [
+          "A tale",
+          "A meal",
+          "A drum",
+          "A test"
+        ],
+        "correctAnswerFr": "Un conte",
+        "optionsFr": [
+          "Un conte",
+          "Un repas",
+          "Un tambour",
+          "Une épreuve"
+        ]
+      },
+      {
+        "id": "sn-k7c6-q2",
+        "type": "multiple-choice",
+        "question": "Next week Tsuro invites Gudo. He says \"Geza maoko!\" before every bite. What does Gudo have to do?",
+        "questionFr": "La semaine suivante Tsuro invite Gudo. Il dit « Geza maoko ! » avant chaque bouchée. Que doit faire Gudo ?",
+        "correctAnswer": "Wash his hands",
+        "options": [
+          "Wash his hands",
+          "Climb a tree",
+          "Sing a song",
+          "Go to sleep"
+        ],
+        "correctAnswerFr": "Se laver les mains",
+        "optionsFr": [
+          "Se laver les mains",
+          "Grimper à un arbre",
+          "Chanter",
+          "Dormir"
+        ],
+        "explain": "Gudo walks on all four: each time he comes back from the river (rwizi) over the dusty path (guruva), his hands are black again.",
+        "explainFr": "Gudo marche à quatre pattes : chaque fois qu'il revient de la rivière (rwizi) par le chemin poussiéreux (guruva), ses mains sont de nouveau noires."
+      },
+      {
+        "id": "sn-k7c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cleverness\" in Shona?",
+        "questionFr": "Comment dit-on « Intelligence, ruse » en shona ?",
+        "correctAnswer": "Uchenjeri",
+        "options": [
+          "Rudo",
+          "Kubatsirana",
+          "Uchenjeri",
+          "Chidzidzo"
+        ],
+        "explain": "\"Uchenjeri\" = Cleverness.",
+        "explainFr": "« Uchenjeri » = Intelligence, ruse."
+      },
+      {
+        "id": "sn-k7c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Teererai! Garai pasi.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Teererai! Garai pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the tale.",
+        "explainFr": "Assieds-toi pour le conte.",
+        "act": {
+          "scene": "obi",
+          "line": "Teererai! Garai pasi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k7c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yours\" in Shona?",
+        "questionFr": "Comment dit-on « La tienne » en shona ?",
+        "correctAnswer": "Yako",
+        "options": [
+          "Yako",
+          "Yakanaka",
+          "Mushure",
+          "Zvakare"
+        ],
+        "explain": "\"Yako\" = Yours.",
+        "explainFr": "« Yako » = La tienne."
+      },
+      {
+        "id": "sn-k7c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Rimwe zuva\" mean?",
+        "questionFr": "Que veut dire « Rimwe zuva » ?",
+        "correctAnswer": "One day",
+        "options": [
+          "The listeners' reply (we hear you)",
+          "Listen",
+          "Hare",
+          "One day"
+        ],
+        "correctAnswerFr": "Un jour",
+        "optionsFr": [
+          "La réponse du public (on écoute)",
+          "Écoute",
+          "Lièvre",
+          "Un jour"
+        ],
+        "explain": "\"Rimwe zuva\" = One day.",
+        "explainFr": "« Rimwe zuva » = Un jour."
+      },
+      {
+        "id": "sn-k7c6-q7",
+        "type": "multiple-choice",
+        "question": "Sekuru opens the tale. What does he say?",
+        "questionFr": "Sekuru ouvre le conte. Que dit-il ?",
+        "correctAnswer": "Paivapo!",
+        "options": [
+          "Paivapo!",
+          "Ngano yapera",
+          "Wagona",
+          "Ndichaburuka pano"
+        ]
+      },
+      {
+        "id": "sn-k7c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love\" in Shona?",
+        "questionFr": "Comment dit-on « Amour » en shona ?",
+        "correctAnswer": "Rudo",
+        "options": [
+          "Uchenjeri",
+          "Muenzi",
+          "Chidzidzo",
+          "Rudo"
+        ],
+        "explain": "\"Rudo\" = Love.",
+        "explainFr": "« Rudo » = Amour."
+      },
+      {
+        "id": "sn-k7c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wash your hands\" in Shona?",
+        "questionFr": "Comment dit-on « Lave-toi les mains » en shona ?",
+        "correctAnswer": "Geza maoko",
+        "options": [
+          "Gudo",
+          "Geza maoko",
+          "Guruva",
+          "Kukwira"
+        ],
+        "explain": "\"Geza maoko\" = Wash your hands.",
+        "explainFr": "« Geza maoko » = Lave-toi les mains."
+      },
+      {
+        "id": "sn-k7c6-q10",
+        "type": "multiple-choice",
+        "question": "In the tale, why does Gudo never eat?",
+        "questionFr": "Dans le conte, pourquoi Gudo ne mange-t-il jamais ?",
+        "correctAnswer": "His hands get dusty again",
+        "options": [
+          "His hands get dusty again",
+          "He is not hungry",
+          "The chief stops him",
+          "The goat eats it"
+        ],
+        "correctAnswerFr": "Ses mains se resalissent",
+        "optionsFr": [
+          "Ses mains se resalissent",
+          "Il n'a pas faim",
+          "Le chef l'arrête",
+          "La chèvre le mange"
+        ]
+      },
+      {
+        "id": "sn-k7c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"The listeners' reply (we hear you)\" in Shona?",
+        "questionFr": "Comment dit-on « La réponse du public (on écoute) » en shona ?",
+        "correctAnswer": "Dzepfunde",
+        "options": [
+          "Ngano",
+          "Paivapo",
+          "Dzepfunde",
+          "Rimwe zuva"
+        ],
+        "explain": "\"Dzepfunde\" = The listeners' reply (we hear you).",
+        "explainFr": "« Dzepfunde » = La réponse du public (on écoute)."
+      },
+      {
+        "id": "sn-k7c6-q12",
+        "type": "multiple-choice",
+        "question": "\"Rimwe zuva\" comes next in many tales. What does it mean?",
+        "questionFr": "« Rimwe zuva » vient ensuite dans beaucoup de contes. Que veut-il dire ?",
+        "correctAnswer": "One day",
+        "options": [
+          "One day",
+          "The end",
+          "Tomorrow",
+          "Listen"
+        ],
+        "correctAnswerFr": "Un jour",
+        "optionsFr": [
+          "Un jour",
+          "Fin",
+          "Demain",
+          "Écoute"
+        ]
+      },
+      {
+        "id": "sn-k7c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Ngatibatsirane! Takura tswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Ngatibatsirane! Takura tswanda. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Help one another.",
+        "explainFr": "Entraidez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Ngatibatsirane! Takura tswanda.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k7c6-q14",
+        "type": "type-answer",
+        "question": "Type \"A folk tale\" in Shona",
+        "questionFr": "Écris « Un conte » en shona",
+        "correctAnswer": "Ngano",
+        "explain": "\"Ngano\" = a folk tale, told at night by the fire, often with a song.",
+        "explainFr": "« Ngano » = un conte, raconté le soir près du feu, souvent avec un chant."
+      },
+      {
+        "id": "sn-k7c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lesson, moral\" in Shona?",
+        "questionFr": "Comment dit-on « Leçon, morale » en shona ?",
+        "correctAnswer": "Chidzidzo",
+        "options": [
+          "Muenzi",
+          "Chidzidzo",
+          "Rudo",
+          "Pamwe chete"
+        ],
+        "explain": "\"Chidzidzo\" = Lesson, moral.",
+        "explainFr": "« Chidzidzo » = Leçon, morale."
+      },
+      {
+        "id": "sn-k7c6-q16",
+        "type": "multiple-choice",
+        "question": "Sekuru closes the tale. What does he say?",
+        "questionFr": "Sekuru termine le conte. Que dit-il ?",
+        "correctAnswer": "Ngano yapera",
+        "options": [
+          "Ngano yapera",
+          "Paivapo",
+          "Rimwe zuva",
+          "Teererai"
+        ]
+      },
+      {
+        "id": "sn-k7c6-q17",
+        "type": "type-answer",
+        "question": "Type the Shona for \"together\".",
+        "questionFr": "Écris le mot shona pour « ensemble ».",
+        "correctAnswer": "Pamwe chete"
+      },
+      {
+        "id": "sn-k7c6-q18",
+        "type": "multiple-choice",
+        "question": "Gudo walks back from the river. What is on the path?",
+        "questionFr": "Gudo revient de la rivière. Qu'y a-t-il sur le chemin ?",
+        "correctAnswer": "Guruva",
+        "options": [
+          "Guruva",
+          "Rwizi",
+          "Muti",
+          "Mvura"
+        ]
+      },
+      {
+        "id": "sn-k7c6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Mushure\" mean?",
+        "questionFr": "Que veut dire « Mushure » ?",
+        "correctAnswer": "After, afterwards",
+        "options": [
+          "After, afterwards",
+          "Tell us",
+          "Yours",
+          "Again"
+        ],
+        "correctAnswerFr": "Après",
+        "optionsFr": [
+          "Après",
+          "Raconte-nous",
+          "La tienne",
+          "Encore"
+        ],
+        "explain": "\"Mushure\" = After, afterwards.",
+        "explainFr": "« Mushure » = Après."
+      },
+      {
+        "id": "sn-k7c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Muti\" mean?",
+        "questionFr": "Que veut dire « Muti » ?",
+        "correctAnswer": "Tree",
+        "options": [
+          "Dust",
+          "Baboon",
+          "Tree",
+          "Wash your hands"
+        ],
+        "correctAnswerFr": "Arbre",
+        "optionsFr": [
+          "Poussière",
+          "Babouin",
+          "Arbre",
+          "Lave-toi les mains"
+        ],
+        "explain": "\"Muti\" = Tree.",
+        "explainFr": "« Muti » = Arbre."
+      }
+    ]
+  },
+  {
+    "id": "sn-k7c-7",
+    "stageId": "shona-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The tale test",
+    "titleFr": "L'épreuve des contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k7c7-q1",
+        "type": "multiple-choice",
+        "question": "The tale test. How did little Tsuro pay Gudo back?",
+        "questionFr": "L'épreuve des contes. Comment le petit Tsuro a-t-il rendu la pareille à Gudo ?",
+        "correctAnswer": "He sent him to wash his hands again and again",
+        "options": [
+          "He sent him to wash his hands again and again",
+          "He climbed a tree",
+          "He ran away",
+          "The chief helped"
+        ],
+        "correctAnswerFr": "Il l'a renvoyé se laver les mains encore et encore",
+        "optionsFr": [
+          "Il l'a renvoyé se laver les mains encore et encore",
+          "Il a grimpé à un arbre",
+          "Il s'est enfui",
+          "Le chef a aidé"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Tsuro akaita sei?"
+        }
+      },
+      {
+        "id": "sn-k7c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Guruva\" mean?",
+        "questionFr": "Que veut dire « Guruva » ?",
+        "correctAnswer": "Dust",
+        "options": [
+          "Dust",
+          "Wash your hands",
+          "To climb",
+          "River"
+        ],
+        "correctAnswerFr": "Poussière",
+        "optionsFr": [
+          "Poussière",
+          "Lave-toi les mains",
+          "Grimper",
+          "Rivière"
+        ],
+        "explain": "\"Guruva\" = Dust.",
+        "explainFr": "« Guruva » = Poussière."
+      },
+      {
+        "id": "sn-k7c7-m2",
+        "type": "type-answer",
+        "question": "Type \"Once upon a time\" in Shona",
+        "questionFr": "Écris « Il était une fois » en shona",
+        "correctAnswer": "Paivapo",
+        "explain": "\"Paivapo!\" = once there was: the teller opens the tale, and the listeners answer \"Dzepfunde!\"",
+        "explainFr": "« Paivapo ! » = il était une fois : le conteur ouvre le conte, et on lui répond « Dzepfunde ! »"
+      },
+      {
+        "id": "sn-k7c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"River\" in Shona?",
+        "questionFr": "Comment dit-on « Rivière » en shona ?",
+        "correctAnswer": "Rwizi",
+        "options": [
+          "Gudo",
+          "Geza maoko",
+          "Rwizi",
+          "Kukwira"
+        ],
+        "explain": "\"Rwizi\" = River.",
+        "explainFr": "« Rwizi » = Rivière."
+      },
+      {
+        "id": "sn-k7c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dust\" in Shona?",
+        "questionFr": "Comment dit-on « Poussière » en shona ?",
+        "correctAnswer": "Guruva",
+        "options": [
+          "Gudo",
+          "Kukwira",
+          "Guruva",
+          "Muti"
+        ],
+        "explain": "\"Guruva\" = Dust.",
+        "explainFr": "« Guruva » = Poussière."
+      },
+      {
+        "id": "sn-k7c7-m5",
+        "type": "multiple-choice",
+        "question": "When Gudo comes back, the food is all eaten. Who ate it?",
+        "questionFr": "Quand Gudo revient, tout est mangé. Qui l'a mangé ?",
+        "correctAnswer": "Tsuro",
+        "options": [
+          "Tsuro",
+          "Gudo",
+          "Sekuru",
+          "Farai"
+        ]
+      },
+      {
+        "id": "sn-k7c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Love\" in Shona?",
+        "questionFr": "Comment dit-on « Amour » en shona ?",
+        "correctAnswer": "Rudo",
+        "options": [
+          "Uchenjeri",
+          "Muenzi",
+          "Chidzidzo",
+          "Rudo"
+        ],
+        "explain": "\"Rudo\" = Love.",
+        "explainFr": "« Rudo » = Amour."
+      },
+      {
+        "id": "sn-k7c7-m7",
+        "type": "multiple-choice",
+        "question": "Even a small hare can win with ...?",
+        "questionFr": "Même un petit lièvre peut gagner avec ... ?",
+        "correctAnswer": "Uchenjeri",
+        "options": [
+          "Uchenjeri",
+          "Guruva",
+          "Rwizi",
+          "Mutambo"
+        ]
+      },
+      {
+        "id": "sn-k7c7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"One day\" in Shona?",
+        "questionFr": "Comment dit-on « Un jour » en shona ?",
+        "correctAnswer": "Rimwe zuva",
+        "options": [
+          "Rimwe zuva",
+          "Paivapo",
+          "Teerera",
+          "Dzepfunde"
+        ],
+        "explain": "\"Rimwe zuva\" = One day.",
+        "explainFr": "« Rimwe zuva » = Un jour."
+      },
+      {
+        "id": "sn-k7c7-m9",
+        "type": "type-answer",
+        "question": "Type the Shona for \"together\".",
+        "questionFr": "Écris le mot shona pour « ensemble ».",
+        "correctAnswer": "Pamwe chete"
+      },
+      {
+        "id": "sn-k7c7-m10",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba says: \"Teererai! Garai pasi.\"",
+        "questionFr": "Fais ce que dit Sekuru Shumba : « Teererai! Garai pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the tale.",
+        "explainFr": "Assieds-toi pour le conte.",
+        "act": {
+          "scene": "obi",
+          "line": "Teererai! Garai pasi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k7c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"The tale is finished\" in Shona?",
+        "questionFr": "Comment dit-on « Le conte est fini » en shona ?",
+        "correctAnswer": "Ngano yapera",
+        "options": [
+          "Yako",
+          "Ngano yapera",
+          "Zvakare",
+          "Mushure"
+        ],
+        "explain": "\"Ngano yapera\" = The tale is finished.",
+        "explainFr": "« Ngano yapera » = Le conte est fini."
+      },
+      {
+        "id": "sn-k7c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Chidzidzo\" mean?",
+        "questionFr": "Que veut dire « Chidzidzo » ?",
+        "correctAnswer": "Lesson, moral",
+        "options": [
+          "Together",
+          "Cleverness",
+          "Love",
+          "Lesson, moral"
+        ],
+        "correctAnswerFr": "Leçon, morale",
+        "optionsFr": [
+          "Ensemble",
+          "Intelligence, ruse",
+          "Amour",
+          "Leçon, morale"
+        ],
+        "explain": "\"Chidzidzo\" = Lesson, moral.",
+        "explainFr": "« Chidzidzo » = Leçon, morale."
+      },
+      {
+        "id": "sn-k7c7-m13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro says: \"Ngatibatsirane! Takura tswanda.\"",
+        "questionFr": "Fais ce que dit Rufaro : « Ngatibatsirane! Takura tswanda. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Help one another.",
+        "explainFr": "Entraidez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Ngatibatsirane! Takura tswanda.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k7c7-m14",
+        "type": "multiple-choice",
+        "question": "\"Rimwe zuva\" comes next in many tales. What does it mean?",
+        "questionFr": "« Rimwe zuva » vient ensuite dans beaucoup de contes. Que veut-il dire ?",
+        "correctAnswer": "One day",
+        "options": [
+          "One day",
+          "The end",
+          "Tomorrow",
+          "Listen"
+        ],
+        "correctAnswerFr": "Un jour",
+        "optionsFr": [
+          "Un jour",
+          "Fin",
+          "Demain",
+          "Écoute"
+        ]
+      },
+      {
+        "id": "sn-k7c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Ngano yapera\" mean?",
+        "questionFr": "Que veut dire « Ngano yapera » ?",
+        "correctAnswer": "The tale is finished",
+        "options": [
+          "Again",
+          "It is good",
+          "The tale is finished",
+          "After, afterwards"
+        ],
+        "correctAnswerFr": "Le conte est fini",
+        "optionsFr": [
+          "Encore",
+          "C'est bien",
+          "Le conte est fini",
+          "Après"
+        ],
+        "explain": "\"Ngano yapera\" = The tale is finished.",
+        "explainFr": "« Ngano yapera » = Le conte est fini."
+      },
+      {
+        "id": "sn-k7c7-m16",
+        "type": "type-answer",
+        "question": "Type \"The tale is finished\" in Shona",
+        "questionFr": "Écris « Le conte est fini » en shona",
+        "correctAnswer": "Ngano yapera",
+        "explain": "\"Ngano yapera\" = The tale is finished.",
+        "explainFr": "« Ngano yapera » = Le conte est fini."
+      },
+      {
+        "id": "sn-k7c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Ngano\" mean?",
+        "questionFr": "Que veut dire « Ngano » ?",
+        "correctAnswer": "A folk tale",
+        "options": [
+          "A folk tale",
+          "The listeners' reply (we hear you)",
+          "Listen",
+          "Once upon a time"
+        ],
+        "correctAnswerFr": "Un conte",
+        "optionsFr": [
+          "Un conte",
+          "La réponse du public (on écoute)",
+          "Écoute",
+          "Il était une fois"
+        ],
+        "explain": "\"Ngano\" = a folk tale, told at night by the fire, often with a song.",
+        "explainFr": "« Ngano » = un conte, raconté le soir près du feu, souvent avec un chant."
+      },
+      {
+        "id": "sn-k7c7-m18",
+        "type": "type-answer",
+        "question": "Type \"It is good\" in Shona",
+        "questionFr": "Écris « C'est bien » en shona",
+        "correctAnswer": "Yakanaka",
+        "explain": "\"Yakanaka\" = It is good.",
+        "explainFr": "« Yakanaka » = C'est bien."
+      },
+      {
+        "id": "sn-k7c7-q20",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Unoziva kutaura ngano!\" What are you?",
+        "questionFr": "Sekuru : « Unoziva kutaura ngano ! » Que es-tu ?",
+        "correctAnswer": "A good storyteller",
+        "options": [
+          "A good storyteller",
+          "A hare",
+          "A drummer",
+          "A cook"
+        ],
+        "correctAnswerFr": "Un bon conteur",
+        "optionsFr": [
+          "Un bon conteur",
+          "Un lièvre",
+          "Un tambourineur",
+          "Un cuisinier"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Unoziva kutaura ngano!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-7
+  // <<< new course end
+  // Stage 1, Mission 1: Basic Greetings
+  // Stage 1, Mission 2: Common Phrases
 ];
