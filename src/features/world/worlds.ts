@@ -12,6 +12,7 @@
 import igboArt from './art/igbo.json';
 import yorubaArt from './art/yoruba.json';
 import hausaArt from './art/hausa.json';
+import swahiliArt from './art/swahili.json';
 
 export type PlaceKind = 'square' | 'obi' | 'compound' | 'shop' | 'market' | 'kitchen' | 'festival';
 
@@ -245,6 +246,29 @@ WORLDS.hausa = withArt({
   road: IGBO_WORLD.road,
   places: STAGE_PLANS.hausa.map((st, i) => ({ ...st, ...HA_HOSTS[i], roadIndex: 0 })),
 }, hausaArt as WorldArt);
+
+/** The Swahili town map (12/13, art/blender/swahili_village.py): a Lamu-style coast town, one place per stage. Lines need native review. */
+const SW_HOSTS: Array<Pick<PlaceDef, 'id' | 'kind' | 'host' | 'hostFr' | 'line' | 'lineEn' | 'lineFr'>> = [
+  { id: 'sw-baraza', kind: 'square', host: 'Zawadi, on the baraza', hostFr: 'Zawadi, sur le baraza',
+    line: 'Habari za asubuhi? Karibu!', lineEn: 'Good morning! Welcome!', lineFr: 'Bonjour ! Bienvenue !' },
+  { id: 'sw-elder', kind: 'obi', host: 'Mzee Bakari at his door', hostFr: 'Mzee Bakari à sa porte',
+    line: 'Karibu ndani, mwanangu.', lineEn: 'Come inside, my child.', lineFr: 'Entre, mon enfant.' },
+  { id: 'sw-school', kind: 'compound', host: 'The school, the food stall, then the kitchen', hostFr: "L'école, l'étal, puis la cuisine",
+    line: 'Simameni! Chukua mfuko.', lineEn: 'Stand up! Take your bag.', lineFr: 'Levez-vous ! Prends ton sac.' },
+  { id: 'sw-shop', kind: 'shop', host: 'Mama Rehema, at her duka', hostFr: 'Mama Rehema, à sa boutique',
+    line: 'Unataka nini?', lineEn: 'What do you want?', lineFr: 'Que veux-tu ?' },
+  { id: 'sw-market', kind: 'market', host: 'The sellers at the soko', hostFr: 'Les vendeurs du marché',
+    line: 'Bei gani?', lineEn: 'How much is it?', lineFr: 'Combien ça coûte ?' },
+  { id: 'sw-kitchen', kind: 'kitchen', host: 'Mama, cooking pilau', hostFr: 'Maman, qui prépare le pilau',
+    line: 'Karibu chakula!', lineEn: 'Come and eat!', lineFr: 'Viens manger !' },
+  { id: 'sw-festival', kind: 'festival', host: 'The whole town', hostFr: 'Toute la ville',
+    line: 'Sikukuu njema!', lineEn: 'Happy holiday!', lineFr: 'Bonne fête !' },
+];
+WORLDS.swahili = withArt({
+  languageId: 'swahili', title: 'Your town', titleFr: 'Ta ville',
+  road: IGBO_WORLD.road,
+  places: STAGE_PLANS.swahili.map((st, i) => ({ ...st, ...SW_HOSTS[i], roadIndex: 0 })),
+}, swahiliArt as WorldArt);
 
 /** The place (name + sections) of a stage: from the village map, or from the stage plan. */
 export function stagePlace(languageId: string | undefined, stageIndex: number): StagePlace | null {

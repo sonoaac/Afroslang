@@ -197,7 +197,7 @@ export const TITLES: Record<string, [string, string, string]> = {   // id: Igbo,
   sw_mfanyabiashara: ['Mfanyabiashara', 'Trader', 'Commerçant'],
   sw_mwenyejisoko: ['Mwenyeji wa Soko', 'Market local', 'Habitué du marché'],
   sw_mpishi: ['Mpishi', 'Cook', 'Cuisinier'],
-  sw_bingwa: ['Bingwa wa Maneno', 'Champion of words', 'Champion des mots'],
+  sw_bingwa: ['Bingwa wa Kiswahili', 'Swahili champion', 'Champion du swahili'],
 };
 /** What the elder says when giving the title (shown on the lesson-complete screen). */
 export const TITLE_LINE: Record<string, [string, string, string]> = {
@@ -228,7 +228,7 @@ export const TITLE_LINE: Record<string, [string, string, string]> = {
   sw_mfanyabiashara: ['Wewe ni mfanyabiashara!', 'You are a trader!', 'Tu es commerçant !'],
   sw_mwenyejisoko: ['Wewe ni mwenyeji wa soko!', 'You are a market local!', 'Tu es un habitué du marché !'],
   sw_mpishi: ['Wewe ni mpishi!', 'You are a cook!', 'Tu es cuisinier !'],
-  sw_bingwa: ['Wewe ni bingwa wa maneno!', 'You are a champion of words!', 'Tu es un champion des mots !'],
+  sw_bingwa: ['Sasa wewe ni bingwa wa Kiswahili!', 'Now you are a Swahili champion!', 'Te voilà champion du swahili !'],
 };
 /** Each language's titles, lowest first (index 0 = the title everyone starts with). */
 const LADDERS: Record<string, string[]> = {
