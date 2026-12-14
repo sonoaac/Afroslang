@@ -16026,6 +16026,7971 @@ export const shonaLessons: Lesson[] = [
     ]
   },
   // <<< stage-2
+  // >>> stage-3 (art/lessons/shona_stage3.py)
+  {
+    "id": "sn-k3a-1",
+    "stageId": "shona-stage-3",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Chikoro: at school",
+    "titleFr": "Chikoro : à l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Simukai!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Simukai! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Class starts: \"Simukai!\" = stand up (all of you). Tap yourself.",
+        "explainFr": "La classe commence : « Simukai ! » = levez-vous. Touche-toi.",
+        "act": {
+          "scene": "school",
+          "line": "Simukai!"
+        }
+      },
+      {
+        "id": "sn-k3a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mudzidzisi\" mean?",
+        "questionFr": "Que veut dire « Mudzidzisi » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Class, classroom",
+          "Bag",
+          "Book",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Enseignant(e)",
+        "optionsFr": [
+          "Classe",
+          "Sac",
+          "Livre",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Mudzidzisi\" = teacher: from kudzidzisa = to teach.",
+        "explainFr": "« Mudzidzisi » = enseignant : de kudzidzisa = enseigner."
+      },
+      {
+        "id": "sn-k3a1-q3",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Mangwanani, mudzidzisi",
+        "options": [
+          "Mangwanani, mudzidzisi",
+          "Fambai zvakanaka",
+          "Chisarai zvakanaka",
+          "Kwete"
+        ],
+        "explain": "\"Mangwanani, mudzidzisi\" = good morning, teacher. The class says it together, standing.",
+        "explainFr": "« Mangwanani, mudzidzisi » = bonjour, maître. Toute la classe le dit, debout."
+      },
+      {
+        "id": "sn-k3a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mudzidzi\" mean?",
+        "questionFr": "Que veut dire « Mudzidzi » ?",
+        "correctAnswer": "Student",
+        "options": [
+          "Bag",
+          "Board",
+          "Class, classroom",
+          "Student"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Sac",
+          "Tableau",
+          "Classe",
+          "Élève"
+        ],
+        "explain": "\"Mudzidzi\" = student: from kudzidza = to learn.",
+        "explainFr": "« Mudzidzi » = élève : de kudzidza = apprendre."
+      },
+      {
+        "id": "sn-k3a1-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Garai pasi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Garai pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "\"Garai pasi\" = sit down (all of you). Tap your bench.",
+        "explainFr": "« Garai pasi » = asseyez-vous. Touche ton banc.",
+        "act": {
+          "scene": "school",
+          "line": "Garai pasi.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "sn-k3a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bhegi\" mean?",
+        "questionFr": "Que veut dire « Bhegi » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Class, classroom",
+          "Bag",
+          "Student",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Classe",
+          "Sac",
+          "Élève",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Bhegi\" = Bag.",
+        "explainFr": "« Bhegi » = Sac."
+      },
+      {
+        "id": "sn-k3a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bhodhi\" mean?",
+        "questionFr": "Que veut dire « Bhodhi » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Board",
+          "Class, classroom",
+          "Teacher",
+          "Student"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Tableau",
+          "Classe",
+          "Enseignant(e)",
+          "Élève"
+        ],
+        "explain": "\"Bhodhi\" = Board.",
+        "explainFr": "« Bhodhi » = Tableau."
+      },
+      {
+        "id": "sn-k3a1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Tora bhegi rako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Tora bhegi rako. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Tora\" = take, \"bhegi rako\" = your bag.",
+        "explainFr": "« Tora » = prends, « bhegi rako » = ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Tora bhegi rako."
+        }
+      },
+      {
+        "id": "sn-k3a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Bhuku\" mean?",
+        "questionFr": "Que veut dire « Bhuku » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Class, classroom",
+          "Student",
+          "Board",
+          "Book"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Classe",
+          "Élève",
+          "Tableau",
+          "Livre"
+        ],
+        "explain": "\"Bhuku\" = Book.",
+        "explainFr": "« Bhuku » = Livre."
+      },
+      {
+        "id": "sn-k3a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Choko\" mean?",
+        "questionFr": "Que veut dire « Choko » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Bag",
+          "Chalk",
+          "Student",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Sac",
+          "Craie",
+          "Élève",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Choko\" = Chalk.",
+        "explainFr": "« Choko » = Craie."
+      },
+      {
+        "id": "sn-k3a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ratidza bhodhi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Ratidza bhodhi. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"Ratidza\" = point at, show.",
+        "explainFr": "« Ratidza » = montre.",
+        "act": {
+          "scene": "school",
+          "line": "Ratidza bhodhi."
+        }
+      },
+      {
+        "id": "sn-k3a1-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Kirasi\" mean?",
+        "questionFr": "Que veut dire « Kirasi » ?",
+        "correctAnswer": "Class, classroom",
+        "options": [
+          "Chalk",
+          "Student",
+          "Class, classroom",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Classe",
+        "optionsFr": [
+          "Craie",
+          "Élève",
+          "Classe",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Kirasi\" = Class, classroom.",
+        "explainFr": "« Kirasi » = Classe."
+      },
+      {
+        "id": "sn-k3a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board\" in Shona?",
+        "questionFr": "Comment dit-on « Tableau » en shona ?",
+        "correctAnswer": "Bhodhi",
+        "options": [
+          "Bhodhi",
+          "Mudzidzisi",
+          "Bhuku",
+          "Choko"
+        ],
+        "explain": "\"Bhodhi\" = Board.",
+        "explainFr": "« Bhodhi » = Tableau."
+      },
+      {
+        "id": "sn-k3a1-q14",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Pukuta bhodhi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Pukuta bhodhi. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Pukuta\" = wipe. Fetch the duster from the table.",
+        "explainFr": "« Pukuta » = efface. Va chercher la brosse.",
+        "act": {
+          "scene": "school",
+          "line": "Pukuta bhodhi."
+        }
+      },
+      {
+        "id": "sn-k3a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Shona?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en shona ?",
+        "correctAnswer": "Mudzidzisi",
+        "options": [
+          "Kirasi",
+          "Mudzidzi",
+          "Mudzidzisi",
+          "Choko"
+        ],
+        "explain": "\"Mudzidzisi\" = teacher: from kudzidzisa = to teach.",
+        "explainFr": "« Mudzidzisi » = enseignant : de kudzidzisa = enseigner."
+      },
+      {
+        "id": "sn-k3a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Shona?",
+        "questionFr": "Comment dit-on « Élève » en shona ?",
+        "correctAnswer": "Mudzidzi",
+        "options": [
+          "Kirasi",
+          "Bhuku",
+          "Bhegi",
+          "Mudzidzi"
+        ],
+        "explain": "\"Mudzidzi\" = student: from kudzidza = to learn.",
+        "explainFr": "« Mudzidzi » = élève : de kudzidza = apprendre."
+      },
+      {
+        "id": "sn-k3a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Nyora zita rako pabhodhi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Nyora zita rako pabhodhi. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Nyora\" = write, \"zita rako\" = your name, \"pabhodhi\" = on the board.",
+        "explainFr": "« Nyora » = écris, « zita rako » = ton nom, « pabhodhi » = au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Nyora zita rako pabhodhi.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "sn-k3a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book\" in Shona?",
+        "questionFr": "Comment dit-on « Livre » en shona ?",
+        "correctAnswer": "Bhuku",
+        "options": [
+          "Kirasi",
+          "Bhuku",
+          "Bhegi",
+          "Choko"
+        ],
+        "explain": "\"Bhuku\" = Book.",
+        "explainFr": "« Bhuku » = Livre."
+      },
+      {
+        "id": "sn-k3a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Shona?",
+        "questionFr": "Comment dit-on « Sac » en shona ?",
+        "correctAnswer": "Bhegi",
+        "options": [
+          "Bhegi",
+          "Mudzidzisi",
+          "Bhuku",
+          "Choko"
+        ],
+        "explain": "\"Bhegi\" = Bag.",
+        "explainFr": "« Bhegi » = Sac."
+      },
+      {
+        "id": "sn-k3a1-q20",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Vhura bhuku rako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Vhura bhuku rako. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Vhura\" = open (like the door at home).",
+        "explainFr": "« Vhura » = ouvre (comme la porte à la maison).",
+        "act": {
+          "scene": "school",
+          "line": "Vhura bhuku rako."
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k3a-2",
+    "stageId": "shona-stage-3",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Rufaro's food stall",
+    "titleFr": "L'étal de Rufaro",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndapota, ndipe chibage.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndapota, ndipe chibage. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Ndipe chibage\" = give me corn.",
+        "explainFr": "« Ndipe chibage » = donne-moi du maïs.",
+        "act": {
+          "scene": "food",
+          "line": "Ndapota, ndipe chibage.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k3a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Chibage\" mean?",
+        "questionFr": "Que veut dire « Chibage » ?",
+        "correctAnswer": "Corn, maize",
+        "options": [
+          "Banana, plantain",
+          "Food",
+          "Corn, maize",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Banane",
+          "Nourriture",
+          "Maïs",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Chibage\" = maize: roasted cobs are a roadside snack.",
+        "explainFr": "« Chibage » = maïs : grillé, c'est un en-cas du bord de route."
+      },
+      {
+        "id": "sn-k3a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mhiripiri\" mean?",
+        "questionFr": "Que veut dire « Mhiripiri » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Money",
+          "Pepper",
+          "How much is it?",
+          "Small market, stall"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Argent",
+          "Piment",
+          "Combien ça coûte ?",
+          "Petit marché, étal"
+        ],
+        "explain": "\"Mhiripiri\" = Pepper.",
+        "explainFr": "« Mhiripiri » = Piment."
+      },
+      {
+        "id": "sn-k3a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndipe mhiripiri.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndipe mhiripiri. »",
+        "correctAnswer": "Give the pepper",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne le piment",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Mhiripiri\" = pepper.",
+        "explainFr": "« Mhiripiri » = piment.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipe mhiripiri.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k3a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Bhanana\" mean?",
+        "questionFr": "Que veut dire « Bhanana » ?",
+        "correctAnswer": "Banana, plantain",
+        "options": [
+          "Pepper",
+          "Corn, maize",
+          "Small market, stall",
+          "Banana, plantain"
+        ],
+        "correctAnswerFr": "Banane",
+        "optionsFr": [
+          "Piment",
+          "Maïs",
+          "Petit marché, étal",
+          "Banane"
+        ],
+        "explain": "\"Bhanana\" = one banana, \"mabhanana\" = bananas.",
+        "explainFr": "« Bhanana » = une banane, « mabhanana » = des bananes."
+      },
+      {
+        "id": "sn-k3a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mari\" mean?",
+        "questionFr": "Que veut dire « Mari » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Small market, stall",
+          "Money",
+          "How much is it?",
+          "Banana, plantain"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Petit marché, étal",
+          "Argent",
+          "Combien ça coûte ?",
+          "Banane"
+        ],
+        "explain": "\"Mari\" = Money.",
+        "explainFr": "« Mari » = Argent."
+      },
+      {
+        "id": "sn-k3a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Ndinoda bhanana, ndapota.\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Ndinoda bhanana, ndapota. »",
+        "correctAnswer": "Give the plantain",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne la banane plantain",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Ndinoda\" = I want, \"bhanana\" = banana, plantain.",
+        "explainFr": "« Ndinoda » = je veux, « bhanana » = banane.",
+        "act": {
+          "scene": "food",
+          "line": "Ndinoda bhanana, ndapota.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k3a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Chikafu\" mean?",
+        "questionFr": "Que veut dire « Chikafu » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Money",
+          "Food",
+          "How much is it?",
+          "Small market, stall"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Argent",
+          "Nourriture",
+          "Combien ça coûte ?",
+          "Petit marché, étal"
+        ],
+        "explain": "\"Chikafu\" = Food.",
+        "explainFr": "« Chikafu » = Nourriture."
+      },
+      {
+        "id": "sn-k3a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Imarii?\" mean?",
+        "questionFr": "Que veut dire « Imarii? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "Corn, maize",
+          "How much is it?",
+          "Pepper",
+          "Banana, plantain"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Maïs",
+          "Combien ça coûte ?",
+          "Piment",
+          "Banane"
+        ],
+        "explain": "\"Imarii?\" = it is what money? How much?",
+        "explainFr": "« Imarii ? » = c'est quel argent ? Combien ?"
+      },
+      {
+        "id": "sn-k3a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Tora mari.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Tora mari. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Tora mari\" = take the money.",
+        "explainFr": "« Tora mari » = prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Tora mari.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sn-k3a2-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Kamusika\" mean?",
+        "questionFr": "Que veut dire « Kamusika » ?",
+        "correctAnswer": "Small market, stall",
+        "options": [
+          "Banana, plantain",
+          "How much is it?",
+          "Small market, stall",
+          "Corn, maize"
+        ],
+        "correctAnswerFr": "Petit marché, étal",
+        "optionsFr": [
+          "Banane",
+          "Combien ça coûte ?",
+          "Petit marché, étal",
+          "Maïs"
+        ],
+        "explain": "\"Ka-\" makes it small: kamusika = a little market.",
+        "explainFr": "« Ka- » rend petit : kamusika = un petit marché."
+      },
+      {
+        "id": "sn-k3a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Shona?",
+        "questionFr": "Comment dit-on « Argent » en shona ?",
+        "correctAnswer": "Mari",
+        "options": [
+          "Mari",
+          "Mhiripiri",
+          "Kamusika",
+          "Bhanana"
+        ],
+        "explain": "\"Mari\" = Money.",
+        "explainFr": "« Mari » = Argent."
+      },
+      {
+        "id": "sn-k3a2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Sekuru Shumba asks: \"Ndipe dhumbe, mwana wangu.\"",
+        "questionFr": "Fais ce que demande Sekuru Shumba : « Ndipe dhumbe, mwana wangu. »",
+        "correctAnswer": "Give the yam",
+        "options": [
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne l'igname",
+        "optionsFr": [
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Dhumbe\" = taro (the big root on the stall).",
+        "explainFr": "« Dhumbe » = taro.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipe dhumbe, mwana wangu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sn-k3a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Shona?",
+        "questionFr": "Comment dit-on « Piment » en shona ?",
+        "correctAnswer": "Mhiripiri",
+        "options": [
+          "Chibage",
+          "Mhiripiri",
+          "Mari",
+          "Chikafu"
+        ],
+        "explain": "\"Mhiripiri\" = Pepper.",
+        "explainFr": "« Mhiripiri » = Piment."
+      },
+      {
+        "id": "sn-k3a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Shona?",
+        "questionFr": "Comment dit-on « Nourriture » en shona ?",
+        "correctAnswer": "Chikafu",
+        "options": [
+          "Chikafu",
+          "Imarii?",
+          "Mari",
+          "Mhiripiri"
+        ],
+        "explain": "\"Chikafu\" = Food.",
+        "explainFr": "« Chikafu » = Nourriture."
+      },
+      {
+        "id": "sn-k3a2-q16",
+        "type": "multiple-choice",
+        "question": "A customer asks \"Imarii?\" What does she want to know?",
+        "questionFr": "Une cliente demande « Imarii ? » Que veut-elle savoir ?",
+        "correctAnswer": "The price",
+        "options": [
+          "The price",
+          "Your name",
+          "The time",
+          "The way home"
+        ],
+        "correctAnswerFr": "Le prix",
+        "optionsFr": [
+          "Le prix",
+          "Ton nom",
+          "L'heure",
+          "Le chemin de la maison"
+        ],
+        "explain": "\"Imarii?\" = how much is it? US dollars are used every day in Zimbabwe: \"Dhora rimwe\" = one dollar.",
+        "explainFr": "« Imarii ? » = combien ? Au Zimbabwe on paie tous les jours en dollars américains : « Dhora rimwe » = un dollar.",
+        "talk": {
+          "who": "ada",
+          "line": "Imarii?",
+          "reply": "Dhora rimwe!"
+        }
+      },
+      {
+        "id": "sn-k3a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Shona?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en shona ?",
+        "correctAnswer": "Imarii?",
+        "options": [
+          "Mhiripiri",
+          "Mari",
+          "Kamusika",
+          "Imarii?"
+        ],
+        "explain": "\"Imarii?\" = it is what money? How much?",
+        "explainFr": "« Imarii ? » = c'est quel argent ? Combien ?"
+      },
+      {
+        "id": "sn-k3a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, maize\" in Shona?",
+        "questionFr": "Comment dit-on « Maïs » en shona ?",
+        "correctAnswer": "Chibage",
+        "options": [
+          "Bhanana",
+          "Mari",
+          "Kamusika",
+          "Chibage"
+        ],
+        "explain": "\"Chibage\" = maize: roasted cobs are a roadside snack.",
+        "explainFr": "« Chibage » = maïs : grillé, c'est un en-cas du bord de route."
+      },
+      {
+        "id": "sn-k3a2-q19",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Tatenda! Tora mari.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Tatenda! Tora mari. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Last customer: take the money. Well done at the stall!",
+        "explainFr": "Dernier client : prends l'argent. Bravo à l'étal !",
+        "act": {
+          "scene": "food",
+          "line": "Tatenda! Tora mari.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sn-k3a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Banana, plantain\" in Shona?",
+        "questionFr": "Comment dit-on « Banane » en shona ?",
+        "correctAnswer": "Bhanana",
+        "options": [
+          "Bhanana",
+          "Kamusika",
+          "Chikafu",
+          "Mari"
+        ],
+        "explain": "\"Bhanana\" = one banana, \"mabhanana\" = bananas.",
+        "explainFr": "« Bhanana » = une banane, « mabhanana » = des bananes."
+      }
+    ]
+  },
+  {
+    "id": "sn-k3a-3",
+    "stageId": "shona-stage-3",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Imba yekubikira: in Amai's kitchen",
+    "titleFr": "Imba yekubikira : dans la cuisine d'Amai",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3a3-q1",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire huni.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire huni. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "\"Huni\" = firewood, for the fire.",
+        "explainFr": "« Huni » = bois de chauffe, pour le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire huni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k3a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Huni\" mean?",
+        "questionFr": "Que veut dire « Huni » ?",
+        "correctAnswer": "Firewood",
+        "options": [
+          "Salt",
+          "The food is cooked",
+          "Come and eat",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Bois de chauffe",
+        "optionsFr": [
+          "Sel",
+          "Le repas est cuit",
+          "Venez manger",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Huni\" = Firewood.",
+        "explainFr": "« Huni » = Bois de chauffe."
+      },
+      {
+        "id": "sn-k3a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Munyu\" mean?",
+        "questionFr": "Que veut dire « Munyu » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Firewood",
+          "Salt",
+          "The food is cooked",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Sel",
+          "Le repas est cuit",
+          "Cuisine"
+        ],
+        "explain": "\"Munyu\" = Salt.",
+        "explainFr": "« Munyu » = Sel."
+      },
+      {
+        "id": "sn-k3a3-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire munyu.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire munyu. »",
+        "correctAnswer": "Bring the salt",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte le sel",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Munyu\" = salt.",
+        "explainFr": "« Munyu » = sel.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire munyu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k3a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ndiro\" mean?",
+        "questionFr": "Que veut dire « Ndiro » ?",
+        "correctAnswer": "Plate",
+        "options": [
+          "Kitchen",
+          "Fire",
+          "Plate",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Cuisine",
+          "Feu",
+          "Assiette",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Ndiro\" = Plate.",
+        "explainFr": "« Ndiro » = Assiette."
+      },
+      {
+        "id": "sn-k3a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Imba yekubikira\" mean?",
+        "questionFr": "Que veut dire « Imba yekubikira » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Kitchen",
+          "Come and eat",
+          "Fire",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Cuisine",
+          "Venez manger",
+          "Feu",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Imba yekubikira\" = the house for cooking: the round kitchen hut.",
+        "explainFr": "« Imba yekubikira » = la maison pour cuisiner : la case-cuisine ronde."
+      },
+      {
+        "id": "sn-k3a3-q7",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire mhiripiri.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire mhiripiri. »",
+        "correctAnswer": "Bring the pepper",
+        "options": [
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring water",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Apporte le piment",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte de l'eau",
+          "Lève-toi"
+        ],
+        "explain": "\"Mhiripiri\" = pepper: for the relish.",
+        "explainFr": "« Mhiripiri » = piment : pour la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire mhiripiri.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k3a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Moto\" mean?",
+        "questionFr": "Que veut dire « Moto » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Fire",
+          "The food is cooked",
+          "Plate",
+          "Salt"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Feu",
+          "Le repas est cuit",
+          "Assiette",
+          "Sel"
+        ],
+        "explain": "\"Moto\" = Fire.",
+        "explainFr": "« Moto » = Feu."
+      },
+      {
+        "id": "sn-k3a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Chikafu chaibva\" mean?",
+        "questionFr": "Que veut dire « Chikafu chaibva » ?",
+        "correctAnswer": "The food is cooked",
+        "options": [
+          "Salt",
+          "The food is cooked",
+          "Fire",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Le repas est cuit",
+        "optionsFr": [
+          "Sel",
+          "Le repas est cuit",
+          "Feu",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Chaibva\" = it is ripe, cooked.",
+        "explainFr": "« Chaibva » = c'est mûr, cuit."
+      },
+      {
+        "id": "sn-k3a3-q10",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndiunzire mvura.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndiunzire mvura. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Mvura\" = water.",
+        "explainFr": "« Mvura » = eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire mvura.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k3a3-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Huyai mudye\" mean?",
+        "questionFr": "Que veut dire « Huyai mudye » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "Come and eat",
+          "Salt",
+          "Firewood",
+          "Plate"
+        ],
+        "correctAnswerFr": "Venez manger",
+        "optionsFr": [
+          "Venez manger",
+          "Sel",
+          "Bois de chauffe",
+          "Assiette"
+        ],
+        "explain": "\"Huyai mudye\" = come (all) and eat: the call to every meal.",
+        "explainFr": "« Huyai mudye » = venez manger : l'appel à chaque repas."
+      },
+      {
+        "id": "sn-k3a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Shona?",
+        "questionFr": "Comment dit-on « Cuisine » en shona ?",
+        "correctAnswer": "Imba yekubikira",
+        "options": [
+          "Ndiro",
+          "Imba yekubikira",
+          "Munyu",
+          "Huyai mudye"
+        ],
+        "explain": "\"Imba yekubikira\" = the house for cooking: the round kitchen hut.",
+        "explainFr": "« Imba yekubikira » = la maison pour cuisiner : la case-cuisine ronde."
+      },
+      {
+        "id": "sn-k3a3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire ndiro.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire ndiro. »",
+        "correctAnswer": "Bring the plates",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte les assiettes",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Ndiro\" = plate.",
+        "explainFr": "« Ndiro » = assiette.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire ndiro.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k3a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"The food is cooked\" in Shona?",
+        "questionFr": "Comment dit-on « Le repas est cuit » en shona ?",
+        "correctAnswer": "Chikafu chaibva",
+        "options": [
+          "Chikafu chaibva",
+          "Moto",
+          "Ndiro",
+          "Munyu"
+        ],
+        "explain": "\"Chaibva\" = it is ripe, cooked.",
+        "explainFr": "« Chaibva » = c'est mûr, cuit."
+      },
+      {
+        "id": "sn-k3a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate\" in Shona?",
+        "questionFr": "Comment dit-on « Assiette » en shona ?",
+        "correctAnswer": "Ndiro",
+        "options": [
+          "Ndiro",
+          "Moto",
+          "Imba yekubikira",
+          "Chikafu chaibva"
+        ],
+        "explain": "\"Ndiro\" = Plate.",
+        "explainFr": "« Ndiro » = Assiette."
+      },
+      {
+        "id": "sn-k3a3-q16",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Chikafu chaibva. Chiunze.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Chikafu chaibva. Chiunze. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Chikafu chaibva\" = the food is cooked; \"chiunze\" = bring it.",
+        "explainFr": "« Chikafu chaibva » = le repas est cuit ; « chiunze » = apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Chikafu chaibva. Chiunze.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k3a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Shona?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en shona ?",
+        "correctAnswer": "Huni",
+        "options": [
+          "Imba yekubikira",
+          "Huni",
+          "Munyu",
+          "Chikafu chaibva"
+        ],
+        "explain": "\"Huni\" = Firewood.",
+        "explainFr": "« Huni » = Bois de chauffe."
+      },
+      {
+        "id": "sn-k3a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Shona?",
+        "questionFr": "Comment dit-on « Feu » en shona ?",
+        "correctAnswer": "Moto",
+        "options": [
+          "Moto",
+          "Huni",
+          "Chikafu chaibva",
+          "Imba yekubikira"
+        ],
+        "explain": "\"Moto\" = Fire.",
+        "explainFr": "« Moto » = Feu."
+      },
+      {
+        "id": "sn-k3a3-q19",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Huyai mudye! Tora, gara pasi.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Huyai mudye! Tora, gara pasi. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Huyai mudye\" = come and eat; \"tora, gara pasi\" = take it and sit.",
+        "explainFr": "« Huyai mudye » = venez manger ; « tora, gara pasi » = prends-le et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Huyai mudye! Tora, gara pasi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k3a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Shona?",
+        "questionFr": "Comment dit-on « Sel » en shona ?",
+        "correctAnswer": "Munyu",
+        "options": [
+          "Ndiro",
+          "Munyu",
+          "Imba yekubikira",
+          "Chikafu chaibva"
+        ],
+        "explain": "\"Munyu\" = Salt.",
+        "explainFr": "« Munyu » = Sel."
+      }
+    ]
+  },
+  {
+    "id": "sn-k3a-4",
+    "stageId": "shona-stage-3",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kuverenga: counting to ten",
+    "titleFr": "Kuverenga : compter jusqu'à dix",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Tanhatu\" mean?",
+        "questionFr": "Que veut dire « Tanhatu » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Ten",
+          "Count, read",
+          "Six",
+          "Seven"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Dix",
+          "Compte, lis",
+          "Six",
+          "Sept"
+        ],
+        "explain": "\"Tanhatu\" = Six.",
+        "explainFr": "« Tanhatu » = Six."
+      },
+      {
+        "id": "sn-k3a4-q2",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Ndipe mabhanana maviri.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Ndipe mabhanana maviri. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Mabhanana maviri = two bananas. With mabhanana the number takes ma-: maviri, matatu, mana...",
+        "explainFr": "Mabhanana maviri = deux bananes. Avec mabhanana le nombre prend ma- : maviri, matatu, mana...",
+        "act": {
+          "scene": "food",
+          "line": "Ndipe mabhanana maviri.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sn-k3a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nomwe\" mean?",
+        "questionFr": "Que veut dire « Nomwe » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Ten",
+          "Seven",
+          "Count, read",
+          "Eight"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Dix",
+          "Sept",
+          "Compte, lis",
+          "Huit"
+        ],
+        "explain": "\"Nomwe\" = Seven.",
+        "explainFr": "« Nomwe » = Sept."
+      },
+      {
+        "id": "sn-k3a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Sere\" mean?",
+        "questionFr": "Que veut dire « Sere » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Eight",
+          "Seven",
+          "Ten",
+          "Six"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Huit",
+          "Sept",
+          "Dix",
+          "Six"
+        ],
+        "explain": "\"Sere\" = Eight.",
+        "explainFr": "« Sere » = Huit."
+      },
+      {
+        "id": "sn-k3a4-q5",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba asks: \"Mabhanana matatu, ndapota.\" Give the right number.",
+        "questionFr": "Sekuru Shumba demande : « Mabhanana matatu, ndapota. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three bananas.",
+        "explainFr": "Trois bananes.",
+        "act": {
+          "scene": "food",
+          "line": "Mabhanana matatu, ndapota.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sn-k3a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Pfumbamwe\" mean?",
+        "questionFr": "Que veut dire « Pfumbamwe » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Seven",
+          "Ten",
+          "Eight",
+          "Nine"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Sept",
+          "Dix",
+          "Huit",
+          "Neuf"
+        ],
+        "explain": "\"Pfumbamwe\" = Nine.",
+        "explainFr": "« Pfumbamwe » = Neuf."
+      },
+      {
+        "id": "sn-k3a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi\" mean?",
+        "questionFr": "Que veut dire « Gumi » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Eight",
+          "Ten",
+          "Six",
+          "Seven"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Huit",
+          "Dix",
+          "Six",
+          "Sept"
+        ],
+        "explain": "\"Gumi\" = Ten.",
+        "explainFr": "« Gumi » = Dix."
+      },
+      {
+        "id": "sn-k3a4-q8",
+        "type": "multiple-choice",
+        "question": "Tinashe asks: \"Ndinoda mabhanana mana.\" Give the right number.",
+        "questionFr": "Tinashe demande : « Ndinoda mabhanana mana. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Mana\" = four.",
+        "explainFr": "« Mana » = quatre.",
+        "act": {
+          "scene": "food",
+          "line": "Ndinoda mabhanana mana.",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sn-k3a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Verenga\" mean?",
+        "questionFr": "Que veut dire « Verenga » ?",
+        "correctAnswer": "Count, read",
+        "options": [
+          "Nine",
+          "Eight",
+          "Ten",
+          "Count, read"
+        ],
+        "correctAnswerFr": "Compte, lis",
+        "optionsFr": [
+          "Neuf",
+          "Huit",
+          "Dix",
+          "Compte, lis"
+        ],
+        "explain": "\"Kuverenga\" = to count, and to read.",
+        "explainFr": "« Kuverenga » = compter, et lire."
+      },
+      {
+        "id": "sn-k3a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven\" in Shona?",
+        "questionFr": "Comment dit-on « Sept » en shona ?",
+        "correctAnswer": "Nomwe",
+        "options": [
+          "Nomwe",
+          "Verenga",
+          "Pfumbamwe",
+          "Tanhatu"
+        ],
+        "explain": "\"Nomwe\" = Seven.",
+        "explainFr": "« Nomwe » = Sept."
+      },
+      {
+        "id": "sn-k3a4-q11",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Ndiunzire ndiro shanu.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Ndiunzire ndiro shanu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the family dinner. With ndiro the plain number stays: ndiro shanu.",
+        "explainFr": "Cinq assiettes pour le dîner. Avec ndiro le nombre reste simple : ndiro shanu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire ndiro shanu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k3a4-q12",
+        "type": "type-answer",
+        "question": "Type \"Six\" in Shona",
+        "questionFr": "Écris « Six » en shona",
+        "correctAnswer": "Tanhatu",
+        "explain": "\"Tanhatu\" = Six.",
+        "explainFr": "« Tanhatu » = Six."
+      },
+      {
+        "id": "sn-k3a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count, read\" in Shona?",
+        "questionFr": "Comment dit-on « Compte, lis » en shona ?",
+        "correctAnswer": "Verenga",
+        "options": [
+          "Gumi",
+          "Tanhatu",
+          "Pfumbamwe",
+          "Verenga"
+        ],
+        "explain": "\"Kuverenga\" = to count, and to read.",
+        "explainFr": "« Kuverenga » = compter, et lire."
+      },
+      {
+        "id": "sn-k3a4-q14",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba asks: \"Ndipe mabhanana matanhatu.\" Give the right number.",
+        "questionFr": "Sekuru Shumba demande : « Ndipe mabhanana matanhatu. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "\"Matanhatu\" = six (tanhatu).",
+        "explainFr": "« Matanhatu » = six (tanhatu).",
+        "act": {
+          "scene": "food",
+          "line": "Ndipe mabhanana matanhatu.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sn-k3a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six\" in Shona?",
+        "questionFr": "Comment dit-on « Six » en shona ?",
+        "correctAnswer": "Tanhatu",
+        "options": [
+          "Tanhatu",
+          "Nomwe",
+          "Verenga",
+          "Pfumbamwe"
+        ],
+        "explain": "\"Tanhatu\" = Six.",
+        "explainFr": "« Tanhatu » = Six."
+      },
+      {
+        "id": "sn-k3a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten\" in Shona?",
+        "questionFr": "Comment dit-on « Dix » en shona ?",
+        "correctAnswer": "Gumi",
+        "options": [
+          "Gumi",
+          "Tanhatu",
+          "Sere",
+          "Verenga"
+        ],
+        "explain": "\"Gumi\" = Ten.",
+        "explainFr": "« Gumi » = Dix."
+      },
+      {
+        "id": "sn-k3a4-q17",
+        "type": "multiple-choice",
+        "question": "Tinashe asks: \"Mabhanana manomwe, mwana wangu!\" Give the right number.",
+        "questionFr": "Tinashe demande : « Mabhanana manomwe, mwana wangu! » Donne le bon nombre.",
+        "correctAnswer": "7",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "explain": "\"Manomwe\" = seven (nomwe).",
+        "explainFr": "« Manomwe » = sept (nomwe).",
+        "act": {
+          "scene": "food",
+          "line": "Mabhanana manomwe, mwana wangu!",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sn-k3a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Shona?",
+        "questionFr": "Comment dit-on « Huit » en shona ?",
+        "correctAnswer": "Sere",
+        "options": [
+          "Sere",
+          "Nomwe",
+          "Tanhatu",
+          "Verenga"
+        ],
+        "explain": "\"Sere\" = Eight.",
+        "explainFr": "« Sere » = Huit."
+      },
+      {
+        "id": "sn-k3a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Shona?",
+        "questionFr": "Comment dit-on « Neuf » en shona ?",
+        "correctAnswer": "Pfumbamwe",
+        "options": [
+          "Pfumbamwe",
+          "Sere",
+          "Tanhatu",
+          "Verenga"
+        ],
+        "explain": "\"Pfumbamwe\" = Nine.",
+        "explainFr": "« Pfumbamwe » = Neuf."
+      },
+      {
+        "id": "sn-k3a4-q20",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Mabhanana gumi, ndapota.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Mabhanana gumi, ndapota. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Gumi\" = ten. You can count to ten!",
+        "explainFr": "« Gumi » = dix. Tu sais compter jusqu'à dix !",
+        "act": {
+          "scene": "food",
+          "line": "Mabhanana gumi, ndapota.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k3a-5",
+    "stageId": "shona-stage-3",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the school chest",
+    "titleFr": "Révision : le coffre de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3a5-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Vhura bhuku rako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Vhura bhuku rako. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Vhura\" = open (like the door at home).",
+        "explainFr": "« Vhura » = ouvre (comme la porte à la maison).",
+        "act": {
+          "scene": "school",
+          "line": "Vhura bhuku rako."
+        }
+      },
+      {
+        "id": "sn-k3a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Chikafu chaibva\" mean?",
+        "questionFr": "Que veut dire « Chikafu chaibva » ?",
+        "correctAnswer": "The food is cooked",
+        "options": [
+          "Salt",
+          "The food is cooked",
+          "Fire",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Le repas est cuit",
+        "optionsFr": [
+          "Sel",
+          "Le repas est cuit",
+          "Feu",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Chaibva\" = it is ripe, cooked.",
+        "explainFr": "« Chaibva » = c'est mûr, cuit."
+      },
+      {
+        "id": "sn-k3a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Imarii?\" mean?",
+        "questionFr": "Que veut dire « Imarii? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "Corn, maize",
+          "How much is it?",
+          "Pepper",
+          "Banana, plantain"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Maïs",
+          "Combien ça coûte ?",
+          "Piment",
+          "Banane"
+        ],
+        "explain": "\"Imarii?\" = it is what money? How much?",
+        "explainFr": "« Imarii ? » = c'est quel argent ? Combien ?"
+      },
+      {
+        "id": "sn-k3a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Chibage\" mean?",
+        "questionFr": "Que veut dire « Chibage » ?",
+        "correctAnswer": "Corn, maize",
+        "options": [
+          "Banana, plantain",
+          "Food",
+          "Corn, maize",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Banane",
+          "Nourriture",
+          "Maïs",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Chibage\" = maize: roasted cobs are a roadside snack.",
+        "explainFr": "« Chibage » = maïs : grillé, c'est un en-cas du bord de route."
+      },
+      {
+        "id": "sn-k3a5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Tatenda! Tora mari.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Tatenda! Tora mari. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Last customer: take the money. Well done at the stall!",
+        "explainFr": "Dernier client : prends l'argent. Bravo à l'étal !",
+        "act": {
+          "scene": "food",
+          "line": "Tatenda! Tora mari.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sn-k3a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate\" in Shona?",
+        "questionFr": "Comment dit-on « Assiette » en shona ?",
+        "correctAnswer": "Ndiro",
+        "options": [
+          "Ndiro",
+          "Moto",
+          "Imba yekubikira",
+          "Chikafu chaibva"
+        ],
+        "explain": "\"Ndiro\" = Plate.",
+        "explainFr": "« Ndiro » = Assiette."
+      },
+      {
+        "id": "sn-k3a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Shona?",
+        "questionFr": "Comment dit-on « Cuisine » en shona ?",
+        "correctAnswer": "Imba yekubikira",
+        "options": [
+          "Ndiro",
+          "Imba yekubikira",
+          "Munyu",
+          "Huyai mudye"
+        ],
+        "explain": "\"Imba yekubikira\" = the house for cooking: the round kitchen hut.",
+        "explainFr": "« Imba yekubikira » = la maison pour cuisiner : la case-cuisine ronde."
+      },
+      {
+        "id": "sn-k3a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count, read\" in Shona?",
+        "questionFr": "Comment dit-on « Compte, lis » en shona ?",
+        "correctAnswer": "Verenga",
+        "options": [
+          "Gumi",
+          "Tanhatu",
+          "Pfumbamwe",
+          "Verenga"
+        ],
+        "explain": "\"Kuverenga\" = to count, and to read.",
+        "explainFr": "« Kuverenga » = compter, et lire."
+      },
+      {
+        "id": "sn-k3a5-q9",
+        "type": "multiple-choice",
+        "question": "Tinashe asks: \"Ndinoda mabhanana mana.\" Give the right number.",
+        "questionFr": "Tinashe demande : « Ndinoda mabhanana mana. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Mana\" = four.",
+        "explainFr": "« Mana » = quatre.",
+        "act": {
+          "scene": "food",
+          "line": "Ndinoda mabhanana mana.",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sn-k3a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book\" in Shona?",
+        "questionFr": "Comment dit-on « Livre » en shona ?",
+        "correctAnswer": "Bhuku",
+        "options": [
+          "Kirasi",
+          "Bhuku",
+          "Bhegi",
+          "Choko"
+        ],
+        "explain": "\"Bhuku\" = Book.",
+        "explainFr": "« Bhuku » = Livre."
+      },
+      {
+        "id": "sn-k3a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Shona?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en shona ?",
+        "correctAnswer": "Imarii?",
+        "options": [
+          "Mhiripiri",
+          "Mari",
+          "Kamusika",
+          "Imarii?"
+        ],
+        "explain": "\"Imarii?\" = it is what money? How much?",
+        "explainFr": "« Imarii ? » = c'est quel argent ? Combien ?"
+      },
+      {
+        "id": "sn-k3a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Shona?",
+        "questionFr": "Comment dit-on « Huit » en shona ?",
+        "correctAnswer": "Sere",
+        "options": [
+          "Sere",
+          "Nomwe",
+          "Tanhatu",
+          "Verenga"
+        ],
+        "explain": "\"Sere\" = Eight.",
+        "explainFr": "« Sere » = Huit."
+      },
+      {
+        "id": "sn-k3a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Bhegi\" mean?",
+        "questionFr": "Que veut dire « Bhegi » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Class, classroom",
+          "Bag",
+          "Student",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Classe",
+          "Sac",
+          "Élève",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Bhegi\" = Bag.",
+        "explainFr": "« Bhegi » = Sac."
+      },
+      {
+        "id": "sn-k3a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six\" in Shona?",
+        "questionFr": "Comment dit-on « Six » en shona ?",
+        "correctAnswer": "Tanhatu",
+        "options": [
+          "Tanhatu",
+          "Nomwe",
+          "Verenga",
+          "Pfumbamwe"
+        ],
+        "explain": "\"Tanhatu\" = Six.",
+        "explainFr": "« Tanhatu » = Six."
+      },
+      {
+        "id": "sn-k3a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Shona?",
+        "questionFr": "Comment dit-on « Argent » en shona ?",
+        "correctAnswer": "Mari",
+        "options": [
+          "Mari",
+          "Mhiripiri",
+          "Kamusika",
+          "Bhanana"
+        ],
+        "explain": "\"Mari\" = Money.",
+        "explainFr": "« Mari » = Argent."
+      },
+      {
+        "id": "sn-k3a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Pfumbamwe\" mean?",
+        "questionFr": "Que veut dire « Pfumbamwe » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Seven",
+          "Ten",
+          "Eight",
+          "Nine"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Sept",
+          "Dix",
+          "Huit",
+          "Neuf"
+        ],
+        "explain": "\"Pfumbamwe\" = Nine.",
+        "explainFr": "« Pfumbamwe » = Neuf."
+      },
+      {
+        "id": "sn-k3a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Bhuku\" mean?",
+        "questionFr": "Que veut dire « Bhuku » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Class, classroom",
+          "Student",
+          "Board",
+          "Book"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Classe",
+          "Élève",
+          "Tableau",
+          "Livre"
+        ],
+        "explain": "\"Bhuku\" = Book.",
+        "explainFr": "« Bhuku » = Livre."
+      },
+      {
+        "id": "sn-k3a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Huyai mudye\" mean?",
+        "questionFr": "Que veut dire « Huyai mudye » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "Come and eat",
+          "Salt",
+          "Firewood",
+          "Plate"
+        ],
+        "correctAnswerFr": "Venez manger",
+        "optionsFr": [
+          "Venez manger",
+          "Sel",
+          "Bois de chauffe",
+          "Assiette"
+        ],
+        "explain": "\"Huyai mudye\" = come (all) and eat: the call to every meal.",
+        "explainFr": "« Huyai mudye » = venez manger : l'appel à chaque repas."
+      },
+      {
+        "id": "sn-k3a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Kirasi\" mean?",
+        "questionFr": "Que veut dire « Kirasi » ?",
+        "correctAnswer": "Class, classroom",
+        "options": [
+          "Chalk",
+          "Student",
+          "Class, classroom",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Classe",
+        "optionsFr": [
+          "Craie",
+          "Élève",
+          "Classe",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Kirasi\" = Class, classroom.",
+        "explainFr": "« Kirasi » = Classe."
+      },
+      {
+        "id": "sn-k3a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Chikafu chaibva. Chiunze.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Chikafu chaibva. Chiunze. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Chikafu chaibva\" = the food is cooked; \"chiunze\" = bring it.",
+        "explainFr": "« Chikafu chaibva » = le repas est cuit ; « chiunze » = apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Chikafu chaibva. Chiunze.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k3a-6",
+    "stageId": "shona-stage-3",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "School, stall and home: a full day",
+    "titleFr": "L'école, l'étal et la maison : une journée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3a6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Simukai! Mangwanani!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Simukai! Mangwanani! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Morning at school: stand up for the teacher.",
+        "explainFr": "Le matin à l'école : lève-toi pour l'enseignant.",
+        "act": {
+          "scene": "school",
+          "line": "Simukai! Mangwanani!"
+        }
+      },
+      {
+        "id": "sn-k3a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Shona?",
+        "questionFr": "Comment dit-on « Sac » en shona ?",
+        "correctAnswer": "Bhegi",
+        "options": [
+          "Bhegi",
+          "Mudzidzisi",
+          "Bhuku",
+          "Choko"
+        ],
+        "explain": "\"Bhegi\" = Bag.",
+        "explainFr": "« Bhegi » = Sac."
+      },
+      {
+        "id": "sn-k3a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven\" in Shona?",
+        "questionFr": "Comment dit-on « Sept » en shona ?",
+        "correctAnswer": "Nomwe",
+        "options": [
+          "Nomwe",
+          "Verenga",
+          "Pfumbamwe",
+          "Tanhatu"
+        ],
+        "explain": "\"Nomwe\" = Seven.",
+        "explainFr": "« Nomwe » = Sept."
+      },
+      {
+        "id": "sn-k3a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Vhura bhuku rako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Vhura bhuku rako. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book.",
+        "explainFr": "Ouvre ton livre.",
+        "act": {
+          "scene": "school",
+          "line": "Vhura bhuku rako."
+        }
+      },
+      {
+        "id": "sn-k3a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Shona?",
+        "questionFr": "Comment dit-on « Argent » en shona ?",
+        "correctAnswer": "Mari",
+        "options": [
+          "Mari",
+          "Mhiripiri",
+          "Kamusika",
+          "Bhanana"
+        ],
+        "explain": "\"Mari\" = Money.",
+        "explainFr": "« Mari » = Argent."
+      },
+      {
+        "id": "sn-k3a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Munyu\" mean?",
+        "questionFr": "Que veut dire « Munyu » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Firewood",
+          "Salt",
+          "The food is cooked",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Sel",
+          "Le repas est cuit",
+          "Cuisine"
+        ],
+        "explain": "\"Munyu\" = Salt.",
+        "explainFr": "« Munyu » = Sel."
+      },
+      {
+        "id": "sn-k3a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndipe chibage.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndipe chibage. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "After school, at Rufaro's stall.",
+        "explainFr": "Après l'école, à l'étal de Rufaro.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipe chibage.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k3a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Banana, plantain\" in Shona?",
+        "questionFr": "Comment dit-on « Banane » en shona ?",
+        "correctAnswer": "Bhanana",
+        "options": [
+          "Bhanana",
+          "Kamusika",
+          "Chikafu",
+          "Mari"
+        ],
+        "explain": "\"Bhanana\" = one banana, \"mabhanana\" = bananas.",
+        "explainFr": "« Bhanana » = une banane, « mabhanana » = des bananes."
+      },
+      {
+        "id": "sn-k3a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board\" in Shona?",
+        "questionFr": "Comment dit-on « Tableau » en shona ?",
+        "correctAnswer": "Bhodhi",
+        "options": [
+          "Bhodhi",
+          "Mudzidzisi",
+          "Bhuku",
+          "Choko"
+        ],
+        "explain": "\"Bhodhi\" = Board.",
+        "explainFr": "« Bhodhi » = Tableau."
+      },
+      {
+        "id": "sn-k3a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Tora mari.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Tora mari. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Tora mari.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sn-k3a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Shona?",
+        "questionFr": "Comment dit-on « Feu » en shona ?",
+        "correctAnswer": "Moto",
+        "options": [
+          "Moto",
+          "Huni",
+          "Chikafu chaibva",
+          "Imba yekubikira"
+        ],
+        "explain": "\"Moto\" = Fire.",
+        "explainFr": "« Moto » = Feu."
+      },
+      {
+        "id": "sn-k3a6-q12",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba asks: \"Ndipe mabhanana matatu.\" Give the right number.",
+        "questionFr": "Sekuru Shumba demande : « Ndipe mabhanana matatu. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three bananas.",
+        "explainFr": "Trois bananes.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipe mabhanana matatu.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sn-k3a6-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Pfumbamwe\" mean?",
+        "questionFr": "Que veut dire « Pfumbamwe » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Seven",
+          "Ten",
+          "Eight",
+          "Nine"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Sept",
+          "Dix",
+          "Huit",
+          "Neuf"
+        ],
+        "explain": "\"Pfumbamwe\" = Nine.",
+        "explainFr": "« Pfumbamwe » = Neuf."
+      },
+      {
+        "id": "sn-k3a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Sere\" mean?",
+        "questionFr": "Que veut dire « Sere » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Eight",
+          "Seven",
+          "Ten",
+          "Six"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Huit",
+          "Sept",
+          "Dix",
+          "Six"
+        ],
+        "explain": "\"Sere\" = Eight.",
+        "explainFr": "« Sere » = Huit."
+      },
+      {
+        "id": "sn-k3a6-q15",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire huni.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire huni. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Home: Amai needs firewood.",
+        "explainFr": "À la maison : Amai a besoin de bois.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire huni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k3a6-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Tanhatu\" mean?",
+        "questionFr": "Que veut dire « Tanhatu » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Ten",
+          "Count, read",
+          "Six",
+          "Seven"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Dix",
+          "Compte, lis",
+          "Six",
+          "Sept"
+        ],
+        "explain": "\"Tanhatu\" = Six.",
+        "explainFr": "« Tanhatu » = Six."
+      },
+      {
+        "id": "sn-k3a6-q17",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Tiri vanhu vana. Ndiunzire ndiro ina.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Tiri vanhu vana. Ndiunzire ndiro ina. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Tiri vanhu vana\" = we are four people.",
+        "explainFr": "« Tiri vanhu vana » = nous sommes quatre.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tiri vanhu vana. Ndiunzire ndiro ina.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k3a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Mhiripiri\" mean?",
+        "questionFr": "Que veut dire « Mhiripiri » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Money",
+          "Pepper",
+          "How much is it?",
+          "Small market, stall"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Argent",
+          "Piment",
+          "Combien ça coûte ?",
+          "Petit marché, étal"
+        ],
+        "explain": "\"Mhiripiri\" = Pepper.",
+        "explainFr": "« Mhiripiri » = Piment."
+      },
+      {
+        "id": "sn-k3a6-q19",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Mangwanani, mudzidzisi",
+        "options": [
+          "Mangwanani, mudzidzisi",
+          "Fambai zvakanaka",
+          "Chisarai zvakanaka",
+          "Kwete"
+        ],
+        "explain": "\"Mangwanani, mudzidzisi\" = good morning, teacher. The class says it together, standing.",
+        "explainFr": "« Mangwanani, mudzidzisi » = bonjour, maître. Toute la classe le dit, debout."
+      },
+      {
+        "id": "sn-k3a6-q20",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Huyai mudye! Tora, gara pasi.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Huyai mudye! Tora, gara pasi. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner: come and eat!",
+        "explainFr": "Le dîner : venez manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Huyai mudye! Tora, gara pasi.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k3a-7",
+    "stageId": "shona-stage-3",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The school test",
+    "titleFr": "L'épreuve de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3a7-q1",
+        "type": "multiple-choice",
+        "question": "The school test. The teacher: \"Verenga kubva pa potsi kusvika pa gumi.\" What must you do?",
+        "questionFr": "L'épreuve de l'école. L'enseignant : « Verenga kubva pa potsi kusvika pa gumi. » Que dois-tu faire ?",
+        "correctAnswer": "Count from one to ten",
+        "options": [
+          "Count from one to ten",
+          "Write your name",
+          "Go home",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Compter de un à dix",
+        "optionsFr": [
+          "Compter de un à dix",
+          "Écrire ton nom",
+          "Rentrer",
+          "T'asseoir"
+        ],
+        "explain": "\"Verenga\" = count, \"kubva pa ... kusvika pa\" = from ... to.",
+        "explainFr": "« Verenga » = compte, « kubva pa ... kusvika pa » = de ... à.",
+        "talk": {
+          "who": "elder",
+          "line": "Verenga kubva pa potsi kusvika pa gumi.",
+          "reply": "Zvakanaka!"
+        }
+      },
+      {
+        "id": "sn-k3a7-m1",
+        "type": "type-answer",
+        "question": "Type \"Six\" in Shona",
+        "questionFr": "Écris « Six » en shona",
+        "correctAnswer": "Tanhatu",
+        "explain": "\"Tanhatu\" = Six.",
+        "explainFr": "« Tanhatu » = Six."
+      },
+      {
+        "id": "sn-k3a7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Choko\" mean?",
+        "questionFr": "Que veut dire « Choko » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Bag",
+          "Chalk",
+          "Student",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Sac",
+          "Craie",
+          "Élève",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Choko\" = Chalk.",
+        "explainFr": "« Choko » = Craie."
+      },
+      {
+        "id": "sn-k3a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Munyu\" mean?",
+        "questionFr": "Que veut dire « Munyu » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Firewood",
+          "Salt",
+          "The food is cooked",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Sel",
+          "Le repas est cuit",
+          "Cuisine"
+        ],
+        "explain": "\"Munyu\" = Salt.",
+        "explainFr": "« Munyu » = Sel."
+      },
+      {
+        "id": "sn-k3a7-m4",
+        "type": "multiple-choice",
+        "question": "Do what Tinashe asks: \"Ndipe chibage.\"",
+        "questionFr": "Fais ce que demande Tinashe : « Ndipe chibage. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "After school, at Rufaro's stall.",
+        "explainFr": "Après l'école, à l'étal de Rufaro.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipe chibage.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sn-k3a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Bhodhi\" mean?",
+        "questionFr": "Que veut dire « Bhodhi » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Board",
+          "Class, classroom",
+          "Teacher",
+          "Student"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Tableau",
+          "Classe",
+          "Enseignant(e)",
+          "Élève"
+        ],
+        "explain": "\"Bhodhi\" = Board.",
+        "explainFr": "« Bhodhi » = Tableau."
+      },
+      {
+        "id": "sn-k3a7-m6",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire huni.\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire huni. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Home: Amai needs firewood.",
+        "explainFr": "À la maison : Amai a besoin de bois.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire huni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k3a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi\" mean?",
+        "questionFr": "Que veut dire « Gumi » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Eight",
+          "Ten",
+          "Six",
+          "Seven"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Huit",
+          "Dix",
+          "Six",
+          "Sept"
+        ],
+        "explain": "\"Gumi\" = Ten.",
+        "explainFr": "« Gumi » = Dix."
+      },
+      {
+        "id": "sn-k3a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Shona?",
+        "questionFr": "Comment dit-on « Cuisine » en shona ?",
+        "correctAnswer": "Imba yekubikira",
+        "options": [
+          "Ndiro",
+          "Imba yekubikira",
+          "Munyu",
+          "Huyai mudye"
+        ],
+        "explain": "\"Imba yekubikira\" = the house for cooking: the round kitchen hut.",
+        "explainFr": "« Imba yekubikira » = la maison pour cuisiner : la case-cuisine ronde."
+      },
+      {
+        "id": "sn-k3a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Mudzidzi\" mean?",
+        "questionFr": "Que veut dire « Mudzidzi » ?",
+        "correctAnswer": "Student",
+        "options": [
+          "Bag",
+          "Board",
+          "Class, classroom",
+          "Student"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Sac",
+          "Tableau",
+          "Classe",
+          "Élève"
+        ],
+        "explain": "\"Mudzidzi\" = student: from kudzidza = to learn.",
+        "explainFr": "« Mudzidzi » = élève : de kudzidza = apprendre."
+      },
+      {
+        "id": "sn-k3a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Shona?",
+        "questionFr": "Comment dit-on « Feu » en shona ?",
+        "correctAnswer": "Moto",
+        "options": [
+          "Moto",
+          "Huni",
+          "Chikafu chaibva",
+          "Imba yekubikira"
+        ],
+        "explain": "\"Moto\" = Fire.",
+        "explainFr": "« Moto » = Feu."
+      },
+      {
+        "id": "sn-k3a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Shona?",
+        "questionFr": "Comment dit-on « Élève » en shona ?",
+        "correctAnswer": "Mudzidzi",
+        "options": [
+          "Kirasi",
+          "Bhuku",
+          "Bhegi",
+          "Mudzidzi"
+        ],
+        "explain": "\"Mudzidzi\" = student: from kudzidza = to learn.",
+        "explainFr": "« Mudzidzi » = élève : de kudzidza = apprendre."
+      },
+      {
+        "id": "sn-k3a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven\" in Shona?",
+        "questionFr": "Comment dit-on « Sept » en shona ?",
+        "correctAnswer": "Nomwe",
+        "options": [
+          "Nomwe",
+          "Verenga",
+          "Pfumbamwe",
+          "Tanhatu"
+        ],
+        "explain": "\"Nomwe\" = Seven.",
+        "explainFr": "« Nomwe » = Sept."
+      },
+      {
+        "id": "sn-k3a7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Mari\" mean?",
+        "questionFr": "Que veut dire « Mari » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Small market, stall",
+          "Money",
+          "How much is it?",
+          "Banana, plantain"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Petit marché, étal",
+          "Argent",
+          "Combien ça coûte ?",
+          "Banane"
+        ],
+        "explain": "\"Mari\" = Money.",
+        "explainFr": "« Mari » = Argent."
+      },
+      {
+        "id": "sn-k3a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, maize\" in Shona?",
+        "questionFr": "Comment dit-on « Maïs » en shona ?",
+        "correctAnswer": "Chibage",
+        "options": [
+          "Bhanana",
+          "Mari",
+          "Kamusika",
+          "Chibage"
+        ],
+        "explain": "\"Chibage\" = maize: roasted cobs are a roadside snack.",
+        "explainFr": "« Chibage » = maïs : grillé, c'est un en-cas du bord de route."
+      },
+      {
+        "id": "sn-k3a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Chikafu chaibva\" mean?",
+        "questionFr": "Que veut dire « Chikafu chaibva » ?",
+        "correctAnswer": "The food is cooked",
+        "options": [
+          "Salt",
+          "The food is cooked",
+          "Fire",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Le repas est cuit",
+        "optionsFr": [
+          "Sel",
+          "Le repas est cuit",
+          "Feu",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Chaibva\" = it is ripe, cooked.",
+        "explainFr": "« Chaibva » = c'est mûr, cuit."
+      },
+      {
+        "id": "sn-k3a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Mhiripiri\" mean?",
+        "questionFr": "Que veut dire « Mhiripiri » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Money",
+          "Pepper",
+          "How much is it?",
+          "Small market, stall"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Argent",
+          "Piment",
+          "Combien ça coûte ?",
+          "Petit marché, étal"
+        ],
+        "explain": "\"Mhiripiri\" = Pepper.",
+        "explainFr": "« Mhiripiri » = Piment."
+      },
+      {
+        "id": "sn-k3a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Bhanana\" mean?",
+        "questionFr": "Que veut dire « Bhanana » ?",
+        "correctAnswer": "Banana, plantain",
+        "options": [
+          "Pepper",
+          "Corn, maize",
+          "Small market, stall",
+          "Banana, plantain"
+        ],
+        "correctAnswerFr": "Banane",
+        "optionsFr": [
+          "Piment",
+          "Maïs",
+          "Petit marché, étal",
+          "Banane"
+        ],
+        "explain": "\"Bhanana\" = one banana, \"mabhanana\" = bananas.",
+        "explainFr": "« Bhanana » = une banane, « mabhanana » = des bananes."
+      },
+      {
+        "id": "sn-k3a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Nomwe\" mean?",
+        "questionFr": "Que veut dire « Nomwe » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Ten",
+          "Seven",
+          "Count, read",
+          "Eight"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Dix",
+          "Sept",
+          "Compte, lis",
+          "Huit"
+        ],
+        "explain": "\"Nomwe\" = Seven.",
+        "explainFr": "« Nomwe » = Sept."
+      },
+      {
+        "id": "sn-k3a7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Uri mudzidzi akanaka!\" What are you?",
+        "questionFr": "L'enseignant : « Uri mudzidzi akanaka ! » Que es-tu ?",
+        "correctAnswer": "A good student",
+        "options": [
+          "A good student",
+          "A late student",
+          "A teacher",
+          "A trader"
+        ],
+        "correctAnswerFr": "Un bon élève",
+        "optionsFr": [
+          "Un bon élève",
+          "Un élève en retard",
+          "Un enseignant",
+          "Un commerçant"
+        ],
+        "explain": "\"Mudzidzi akanaka\" = a good student: your title for this stage!",
+        "explainFr": "« Mudzidzi akanaka » = un bon élève : ton titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Uri mudzidzi akanaka!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k3b-1",
+    "stageId": "shona-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kuverenga, kunyora: read and write",
+    "titleFr": "Kuverenga, kunyora : lire et écrire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3b1-q1",
+        "type": "multiple-choice",
+        "question": "The teacher says \"Verenga bhuku.\" What must you do?",
+        "questionFr": "L'enseignant dit « Verenga bhuku. » Que dois-tu faire ?",
+        "correctAnswer": "Read the book",
+        "options": [
+          "Read the book",
+          "Close the book",
+          "Write a letter",
+          "Go home"
+        ],
+        "correctAnswerFr": "Lire le livre",
+        "optionsFr": [
+          "Lire le livre",
+          "Fermer le livre",
+          "Écrire une lettre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "sn-k3b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kuverenga\" mean?",
+        "questionFr": "Que veut dire « Kuverenga » ?",
+        "correctAnswer": "To read, to count",
+        "options": [
+          "Pencil",
+          "Lesson",
+          "To read, to count",
+          "Letter"
+        ],
+        "correctAnswerFr": "Lire, compter",
+        "optionsFr": [
+          "Crayon",
+          "Leçon",
+          "Lire, compter",
+          "Lettre"
+        ],
+        "explain": "\"Kuverenga\" = To read, to count.",
+        "explainFr": "« Kuverenga » = Lire, compter."
+      },
+      {
+        "id": "sn-k3b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kunyora\" mean?",
+        "questionFr": "Que veut dire « Kunyora » ?",
+        "correctAnswer": "To write",
+        "options": [
+          "To write",
+          "Pencil",
+          "To learn",
+          "Letter"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Écrire",
+          "Crayon",
+          "Apprendre",
+          "Lettre"
+        ],
+        "explain": "\"Kunyora\" = To write.",
+        "explainFr": "« Kunyora » = Écrire."
+      },
+      {
+        "id": "sn-k3b1-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Vhura bhuku rako, verenga.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Vhura bhuku rako, verenga. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book and read.",
+        "explainFr": "Ouvre ton livre et lis.",
+        "act": {
+          "scene": "school",
+          "line": "Vhura bhuku rako, verenga."
+        }
+      },
+      {
+        "id": "sn-k3b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kudzidza\" mean?",
+        "questionFr": "Que veut dire « Kudzidza » ?",
+        "correctAnswer": "To learn",
+        "options": [
+          "To write",
+          "Lesson",
+          "To read, to count",
+          "To learn"
+        ],
+        "correctAnswerFr": "Apprendre",
+        "optionsFr": [
+          "Écrire",
+          "Leçon",
+          "Lire, compter",
+          "Apprendre"
+        ],
+        "explain": "\"Kudzidza\" = To learn.",
+        "explainFr": "« Kudzidza » = Apprendre."
+      },
+      {
+        "id": "sn-k3b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Tsamba\" mean?",
+        "questionFr": "Que veut dire « Tsamba » ?",
+        "correctAnswer": "Letter",
+        "options": [
+          "To write",
+          "Lesson",
+          "Letter",
+          "To read, to count"
+        ],
+        "correctAnswerFr": "Lettre",
+        "optionsFr": [
+          "Écrire",
+          "Leçon",
+          "Lettre",
+          "Lire, compter"
+        ],
+        "explain": "\"Tsamba\" = Letter.",
+        "explainFr": "« Tsamba » = Lettre."
+      },
+      {
+        "id": "sn-k3b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Penzura\" mean?",
+        "questionFr": "Que veut dire « Penzura » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "To learn",
+          "Lesson",
+          "Letter",
+          "Pencil"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Apprendre",
+          "Leçon",
+          "Lettre",
+          "Crayon"
+        ],
+        "explain": "\"Penzura\" = Pencil.",
+        "explainFr": "« Penzura » = Crayon."
+      },
+      {
+        "id": "sn-k3b1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Nyora zita rako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Nyora zita rako. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Nyora zita rako\" = write your name.",
+        "explainFr": "« Nyora zita rako » = écris ton nom.",
+        "act": {
+          "scene": "school",
+          "line": "Nyora zita rako.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "sn-k3b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Chidzidzo\" mean?",
+        "questionFr": "Que veut dire « Chidzidzo » ?",
+        "correctAnswer": "Lesson",
+        "options": [
+          "Lesson",
+          "To read, to count",
+          "Pencil",
+          "To write"
+        ],
+        "correctAnswerFr": "Leçon",
+        "optionsFr": [
+          "Leçon",
+          "Lire, compter",
+          "Crayon",
+          "Écrire"
+        ],
+        "explain": "\"Chidzidzo\" = Lesson.",
+        "explainFr": "« Chidzidzo » = Leçon."
+      },
+      {
+        "id": "sn-k3b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"To learn\" in Shona?",
+        "questionFr": "Comment dit-on « Apprendre » en shona ?",
+        "correctAnswer": "Kudzidza",
+        "options": [
+          "Kuverenga",
+          "Kudzidza",
+          "Kunyora",
+          "Penzura"
+        ],
+        "explain": "\"Kudzidza\" = To learn.",
+        "explainFr": "« Kudzidza » = Apprendre."
+      },
+      {
+        "id": "sn-k3b1-q11",
+        "type": "type-answer",
+        "question": "Type \"To write\" in Shona",
+        "questionFr": "Écris « Écrire » en shona",
+        "correctAnswer": "Kunyora",
+        "explain": "\"Kunyora\" = To write.",
+        "explainFr": "« Kunyora » = Écrire."
+      },
+      {
+        "id": "sn-k3b1-q12",
+        "type": "multiple-choice",
+        "question": "Rufaro: \"Ndiri kudzidza chiShona.\" What is she doing?",
+        "questionFr": "Rufaro : « Ndiri kudzidza chiShona. » Que fait-elle ?",
+        "correctAnswer": "Learning Shona",
+        "options": [
+          "Learning Shona",
+          "Cooking",
+          "Selling corn",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Elle apprend le shona",
+        "optionsFr": [
+          "Elle apprend le shona",
+          "Elle cuisine",
+          "Elle vend du maïs",
+          "Elle dort"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ndiri kudzidza chiShona!",
+          "wave": true
+        }
+      },
+      {
+        "id": "sn-k3b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter\" in Shona?",
+        "questionFr": "Comment dit-on « Lettre » en shona ?",
+        "correctAnswer": "Tsamba",
+        "options": [
+          "Tsamba",
+          "Kuverenga",
+          "Kudzidza",
+          "Chidzidzo"
+        ],
+        "explain": "\"Tsamba\" = Letter.",
+        "explainFr": "« Tsamba » = Lettre."
+      },
+      {
+        "id": "sn-k3b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lesson\" in Shona?",
+        "questionFr": "Comment dit-on « Leçon » en shona ?",
+        "correctAnswer": "Chidzidzo",
+        "options": [
+          "Kunyora",
+          "Penzura",
+          "Chidzidzo",
+          "Kuverenga"
+        ],
+        "explain": "\"Chidzidzo\" = Lesson.",
+        "explainFr": "« Chidzidzo » = Leçon."
+      },
+      {
+        "id": "sn-k3b1-q15",
+        "type": "type-answer",
+        "question": "Type \"To read, to count\" in Shona",
+        "questionFr": "Écris « Lire, compter » en shona",
+        "correctAnswer": "Kuverenga",
+        "explain": "\"Kuverenga\" = To read, to count.",
+        "explainFr": "« Kuverenga » = Lire, compter."
+      },
+      {
+        "id": "sn-k3b1-q16",
+        "type": "multiple-choice",
+        "question": "You need something to write with. What do you ask for?",
+        "questionFr": "Il te faut de quoi écrire. Que demandes-tu ?",
+        "correctAnswer": "Penzura",
+        "options": [
+          "Penzura",
+          "Bhora",
+          "Bhanana",
+          "Huni"
+        ]
+      },
+      {
+        "id": "sn-k3b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"To write\" in Shona?",
+        "questionFr": "Comment dit-on « Écrire » en shona ?",
+        "correctAnswer": "Kunyora",
+        "options": [
+          "Tsamba",
+          "Chidzidzo",
+          "Kunyora",
+          "Kuverenga"
+        ],
+        "explain": "\"Kunyora\" = To write.",
+        "explainFr": "« Kunyora » = Écrire."
+      },
+      {
+        "id": "sn-k3b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Shona?",
+        "questionFr": "Comment dit-on « Crayon » en shona ?",
+        "correctAnswer": "Penzura",
+        "options": [
+          "Penzura",
+          "Kudzidza",
+          "Tsamba",
+          "Kunyora"
+        ],
+        "explain": "\"Penzura\" = Pencil.",
+        "explainFr": "« Penzura » = Crayon."
+      },
+      {
+        "id": "sn-k3b1-q19",
+        "type": "type-answer",
+        "question": "Type \"To learn\" in Shona",
+        "questionFr": "Écris « Apprendre » en shona",
+        "correctAnswer": "Kudzidza",
+        "explain": "\"Kudzidza\" = To learn.",
+        "explainFr": "« Kudzidza » = Apprendre."
+      },
+      {
+        "id": "sn-k3b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"To read, to count\" in Shona?",
+        "questionFr": "Comment dit-on « Lire, compter » en shona ?",
+        "correctAnswer": "Kuverenga",
+        "options": [
+          "Kuverenga",
+          "Kunyora",
+          "Chidzidzo",
+          "Kudzidza"
+        ],
+        "explain": "\"Kuverenga\" = To read, to count.",
+        "explainFr": "« Kuverenga » = Lire, compter."
+      }
+    ]
+  },
+  {
+    "id": "sn-k3b-2",
+    "stageId": "shona-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Teererai! Nyararai! Class commands",
+    "titleFr": "Teererai ! Nyararai ! Les ordres de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3b2-q1",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"Nyararai!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « Nyararai ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "sn-k3b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Teererai\" mean?",
+        "questionFr": "Que veut dire « Teererai » ?",
+        "correctAnswer": "Listen (all of you)",
+        "options": [
+          "Listen (all of you)",
+          "Well done, all",
+          "Be quiet (all of you)",
+          "Sit down (all of you)"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Écoutez",
+          "Bravo à tous",
+          "Taisez-vous",
+          "Asseyez-vous"
+        ],
+        "explain": "\"-ai\" at the end = all of you: Teererai = listen, everyone.",
+        "explainFr": "« -ai » à la fin = vous tous : Teererai = écoutez."
+      },
+      {
+        "id": "sn-k3b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nyararai\" mean?",
+        "questionFr": "Que veut dire « Nyararai » ?",
+        "correctAnswer": "Be quiet (all of you)",
+        "options": [
+          "Well done, all",
+          "Stand up (all of you)",
+          "Listen (all of you)",
+          "Be quiet (all of you)"
+        ],
+        "correctAnswerFr": "Taisez-vous",
+        "optionsFr": [
+          "Bravo à tous",
+          "Levez-vous",
+          "Écoutez",
+          "Taisez-vous"
+        ],
+        "explain": "\"Nyararai\" = Be quiet (all of you).",
+        "explainFr": "« Nyararai » = Taisez-vous."
+      },
+      {
+        "id": "sn-k3b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Simukai\" mean?",
+        "questionFr": "Que veut dire « Simukai » ?",
+        "correctAnswer": "Stand up (all of you)",
+        "options": [
+          "Sit down (all of you)",
+          "Well done (you)",
+          "Listen (all of you)",
+          "Stand up (all of you)"
+        ],
+        "correctAnswerFr": "Levez-vous",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Bravo (toi)",
+          "Écoutez",
+          "Levez-vous"
+        ],
+        "explain": "\"Simukai\" = Stand up (all of you).",
+        "explainFr": "« Simukai » = Levez-vous."
+      },
+      {
+        "id": "sn-k3b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Simukai!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Simukai! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Stand up, everyone.",
+        "explainFr": "Levez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Simukai!"
+        }
+      },
+      {
+        "id": "sn-k3b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Garai pasi\" mean?",
+        "questionFr": "Que veut dire « Garai pasi » ?",
+        "correctAnswer": "Sit down (all of you)",
+        "options": [
+          "Listen (all of you)",
+          "Stand up (all of you)",
+          "Well done (you)",
+          "Sit down (all of you)"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "Écoutez",
+          "Levez-vous",
+          "Bravo (toi)",
+          "Asseyez-vous"
+        ],
+        "explain": "\"Garai pasi\" = Sit down (all of you).",
+        "explainFr": "« Garai pasi » = Asseyez-vous."
+      },
+      {
+        "id": "sn-k3b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Maita zvakanaka\" mean?",
+        "questionFr": "Que veut dire « Maita zvakanaka » ?",
+        "correctAnswer": "Well done, all",
+        "options": [
+          "Well done, all",
+          "Stand up (all of you)",
+          "Be quiet (all of you)",
+          "Sit down (all of you)"
+        ],
+        "correctAnswerFr": "Bravo à tous",
+        "optionsFr": [
+          "Bravo à tous",
+          "Levez-vous",
+          "Taisez-vous",
+          "Asseyez-vous"
+        ],
+        "explain": "\"Maita zvakanaka\" = you (all) did well.",
+        "explainFr": "« Maita zvakanaka » = vous avez bien fait."
+      },
+      {
+        "id": "sn-k3b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Waita zvakanaka\" mean?",
+        "questionFr": "Que veut dire « Waita zvakanaka » ?",
+        "correctAnswer": "Well done (you)",
+        "options": [
+          "Sit down (all of you)",
+          "Well done, all",
+          "Well done (you)",
+          "Be quiet (all of you)"
+        ],
+        "correctAnswerFr": "Bravo (toi)",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Bravo à tous",
+          "Bravo (toi)",
+          "Taisez-vous"
+        ],
+        "explain": "\"Waita zvakanaka\" = Well done (you).",
+        "explainFr": "« Waita zvakanaka » = Bravo (toi)."
+      },
+      {
+        "id": "sn-k3b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Garai pasi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Garai pasi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Sit down, everyone.",
+        "explainFr": "Asseyez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Garai pasi.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "sn-k3b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Shona?",
+        "questionFr": "Comment dit-on « Écoutez » en shona ?",
+        "correctAnswer": "Teererai",
+        "options": [
+          "Maita zvakanaka",
+          "Teererai",
+          "Waita zvakanaka",
+          "Garai pasi"
+        ],
+        "explain": "\"-ai\" at the end = all of you: Teererai = listen, everyone.",
+        "explainFr": "« -ai » à la fin = vous tous : Teererai = écoutez."
+      },
+      {
+        "id": "sn-k3b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done (you)\" in Shona?",
+        "questionFr": "Comment dit-on « Bravo (toi) » en shona ?",
+        "correctAnswer": "Waita zvakanaka",
+        "options": [
+          "Nyararai",
+          "Waita zvakanaka",
+          "Teererai",
+          "Garai pasi"
+        ],
+        "explain": "\"Waita zvakanaka\" = Well done (you).",
+        "explainFr": "« Waita zvakanaka » = Bravo (toi)."
+      },
+      {
+        "id": "sn-k3b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Shona",
+        "questionFr": "Écris « Taisez-vous » en shona",
+        "correctAnswer": "Nyararai",
+        "explain": "\"Nyararai\" = Be quiet (all of you).",
+        "explainFr": "« Nyararai » = Taisez-vous."
+      },
+      {
+        "id": "sn-k3b2-q13",
+        "type": "multiple-choice",
+        "question": "You answer well. The teacher says \"Waita zvakanaka!\" What do you answer?",
+        "questionFr": "Tu réponds bien. L'enseignant dit « Waita zvakanaka ! » Que réponds-tu ?",
+        "correctAnswer": "Tatenda, mudzidzisi",
+        "options": [
+          "Tatenda, mudzidzisi",
+          "Waita zvakanaka",
+          "Kwete",
+          "Ndine urombo"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Waita zvakanaka!",
+          "wave": true,
+          "reply": "Tatenda, mudzidzisi!"
+        }
+      },
+      {
+        "id": "sn-k3b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Shona?",
+        "questionFr": "Comment dit-on « Taisez-vous » en shona ?",
+        "correctAnswer": "Nyararai",
+        "options": [
+          "Nyararai",
+          "Garai pasi",
+          "Waita zvakanaka",
+          "Teererai"
+        ],
+        "explain": "\"Nyararai\" = Be quiet (all of you).",
+        "explainFr": "« Nyararai » = Taisez-vous."
+      },
+      {
+        "id": "sn-k3b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up (all of you)\" in Shona?",
+        "questionFr": "Comment dit-on « Levez-vous » en shona ?",
+        "correctAnswer": "Simukai",
+        "options": [
+          "Teererai",
+          "Maita zvakanaka",
+          "Simukai",
+          "Garai pasi"
+        ],
+        "explain": "\"Simukai\" = Stand up (all of you).",
+        "explainFr": "« Simukai » = Levez-vous."
+      },
+      {
+        "id": "sn-k3b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done, all\" in Shona?",
+        "questionFr": "Comment dit-on « Bravo à tous » en shona ?",
+        "correctAnswer": "Maita zvakanaka",
+        "options": [
+          "Maita zvakanaka",
+          "Waita zvakanaka",
+          "Teererai",
+          "Simukai"
+        ],
+        "explain": "\"Maita zvakanaka\" = you (all) did well.",
+        "explainFr": "« Maita zvakanaka » = vous avez bien fait."
+      },
+      {
+        "id": "sn-k3b2-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Teererai! Ratidza bhodhi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Teererai! Ratidza bhodhi. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "Listen, and point at the board.",
+        "explainFr": "Écoutez, et montre le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Teererai! Ratidza bhodhi."
+        }
+      },
+      {
+        "id": "sn-k3b2-q18",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Shona",
+        "questionFr": "Écris « Écoutez » en shona",
+        "correctAnswer": "Teererai",
+        "explain": "\"-ai\" at the end = all of you: Teererai = listen, everyone.",
+        "explainFr": "« -ai » à la fin = vous tous : Teererai = écoutez."
+      },
+      {
+        "id": "sn-k3b2-q19",
+        "type": "type-answer",
+        "question": "Type \"Stand up (all of you)\" in Shona",
+        "questionFr": "Écris « Levez-vous » en shona",
+        "correctAnswer": "Simukai",
+        "explain": "\"Simukai\" = Stand up (all of you).",
+        "explainFr": "« Simukai » = Levez-vous."
+      },
+      {
+        "id": "sn-k3b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (all of you)\" in Shona?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en shona ?",
+        "correctAnswer": "Garai pasi",
+        "options": [
+          "Garai pasi",
+          "Nyararai",
+          "Simukai",
+          "Teererai"
+        ],
+        "explain": "\"Garai pasi\" = Sit down (all of you).",
+        "explainFr": "« Garai pasi » = Asseyez-vous."
+      }
+    ]
+  },
+  {
+    "id": "sn-k3b-3",
+    "stageId": "shona-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Handizivi: when you do not know",
+    "titleFr": "Handizivi : quand tu ne sais pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Handizivi\" mean?",
+        "questionFr": "Que veut dire « Handizivi » ?",
+        "correctAnswer": "I don't know",
+        "options": [
+          "I don't know",
+          "Slowly",
+          "I know",
+          "I do not understand"
+        ],
+        "correctAnswerFr": "Je ne sais pas",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Doucement",
+          "Je sais",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"Ndinoziva\" = I know; \"handizivi\" = I do not know (ha- at the start).",
+        "explainFr": "« Ndinoziva » = je sais ; « handizivi » = je ne sais pas (ha- au début)."
+      },
+      {
+        "id": "sn-k3b3-q2",
+        "type": "multiple-choice",
+        "question": "The teacher asks a hard question. You have no idea. What do you say?",
+        "questionFr": "L'enseignant pose une question difficile. Tu n'en sais rien. Que dis-tu ?",
+        "correctAnswer": "Handizivi",
+        "options": [
+          "Handizivi",
+          "Ndinoziva",
+          "Waita zvakanaka",
+          "Tatenda"
+        ]
+      },
+      {
+        "id": "sn-k3b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndinoziva\" mean?",
+        "questionFr": "Que veut dire « Ndinoziva » ?",
+        "correctAnswer": "I know",
+        "options": [
+          "I have a question",
+          "Say it again",
+          "I know",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Je sais",
+        "optionsFr": [
+          "J'ai une question",
+          "Répète",
+          "Je sais",
+          "Doucement"
+        ],
+        "explain": "\"Ndinoziva\" = I know.",
+        "explainFr": "« Ndinoziva » = Je sais."
+      },
+      {
+        "id": "sn-k3b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Handinzwisisi\" mean?",
+        "questionFr": "Que veut dire « Handinzwisisi » ?",
+        "correctAnswer": "I do not understand",
+        "options": [
+          "I don't know",
+          "Slowly",
+          "I do not understand",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Doucement",
+          "Je ne comprends pas",
+          "Répète"
+        ],
+        "explain": "\"Handinzwisisi\" = I do not understand.",
+        "explainFr": "« Handinzwisisi » = Je ne comprends pas."
+      },
+      {
+        "id": "sn-k3b3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine mubvunzo\" mean?",
+        "questionFr": "Que veut dire « Ndine mubvunzo » ?",
+        "correctAnswer": "I have a question",
+        "options": [
+          "I don't know",
+          "I know",
+          "I have a question",
+          "I do not understand"
+        ],
+        "correctAnswerFr": "J'ai une question",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Je sais",
+          "J'ai une question",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"Mubvunzo\" = a question.",
+        "explainFr": "« Mubvunzo » = une question."
+      },
+      {
+        "id": "sn-k3b3-q6",
+        "type": "multiple-choice",
+        "question": "You put up your hand to ask something. What do you say?",
+        "questionFr": "Tu lèves la main pour demander quelque chose. Que dis-tu ?",
+        "correctAnswer": "Mudzidzisi, ndine mubvunzo",
+        "options": [
+          "Mudzidzisi, ndine mubvunzo",
+          "Mudzidzisi, fambai zvakanaka",
+          "Mudzidzisi, chisarai zvakanaka",
+          "Mudzidzisi, tora"
+        ]
+      },
+      {
+        "id": "sn-k3b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Dzokorora\" mean?",
+        "questionFr": "Que veut dire « Dzokorora » ?",
+        "correctAnswer": "Say it again",
+        "options": [
+          "I don't know",
+          "I have a question",
+          "I do not understand",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Répète",
+        "optionsFr": [
+          "Je ne sais pas",
+          "J'ai une question",
+          "Je ne comprends pas",
+          "Répète"
+        ],
+        "explain": "\"Dzokorora\" = Say it again.",
+        "explainFr": "« Dzokorora » = Répète."
+      },
+      {
+        "id": "sn-k3b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Zvishoma nezvishoma\" mean?",
+        "questionFr": "Que veut dire « Zvishoma nezvishoma » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "I have a question",
+          "Slowly",
+          "I know",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "J'ai une question",
+          "Doucement",
+          "Je sais",
+          "Répète"
+        ],
+        "explain": "\"Zvishoma nezvishoma\" = little by little: slowly.",
+        "explainFr": "« Zvishoma nezvishoma » = petit à petit : doucement."
+      },
+      {
+        "id": "sn-k3b3-q9",
+        "type": "type-answer",
+        "question": "Type \"I don't know\" in Shona",
+        "questionFr": "Écris « Je ne sais pas » en shona",
+        "correctAnswer": "Handizivi",
+        "explain": "\"Ndinoziva\" = I know; \"handizivi\" = I do not know (ha- at the start).",
+        "explainFr": "« Ndinoziva » = je sais ; « handizivi » = je ne sais pas (ha- au début)."
+      },
+      {
+        "id": "sn-k3b3-q10",
+        "type": "multiple-choice",
+        "question": "The teacher speaks too fast. What do you say?",
+        "questionFr": "L'enseignant parle trop vite. Que dis-tu ?",
+        "correctAnswer": "Ndapota, dzokorora zvishoma nezvishoma",
+        "options": [
+          "Ndapota, dzokorora zvishoma nezvishoma",
+          "Handizivi",
+          "Waita zvakanaka",
+          "Nyararai"
+        ]
+      },
+      {
+        "id": "sn-k3b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have a question\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai une question » en shona ?",
+        "correctAnswer": "Ndine mubvunzo",
+        "options": [
+          "Handinzwisisi",
+          "Handizivi",
+          "Ndinoziva",
+          "Ndine mubvunzo"
+        ],
+        "explain": "\"Mubvunzo\" = a question.",
+        "explainFr": "« Mubvunzo » = une question."
+      },
+      {
+        "id": "sn-k3b3-q12",
+        "type": "type-answer",
+        "question": "Type \"I do not understand\" in Shona",
+        "questionFr": "Écris « Je ne comprends pas » en shona",
+        "correctAnswer": "Handinzwisisi",
+        "explain": "\"Handinzwisisi\" = I do not understand.",
+        "explainFr": "« Handinzwisisi » = Je ne comprends pas."
+      },
+      {
+        "id": "sn-k3b3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Shona?",
+        "questionFr": "Comment dit-on « Je sais » en shona ?",
+        "correctAnswer": "Ndinoziva",
+        "options": [
+          "Ndinoziva",
+          "Handinzwisisi",
+          "Zvishoma nezvishoma",
+          "Handizivi"
+        ],
+        "explain": "\"Ndinoziva\" = I know.",
+        "explainFr": "« Ndinoziva » = Je sais."
+      },
+      {
+        "id": "sn-k3b3-q14",
+        "type": "type-answer",
+        "question": "Tell the teacher you do not understand.",
+        "questionFr": "Dis à l'enseignant que tu ne comprends pas.",
+        "correctAnswer": "Handinzwisisi"
+      },
+      {
+        "id": "sn-k3b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Shona?",
+        "questionFr": "Comment dit-on « Doucement » en shona ?",
+        "correctAnswer": "Zvishoma nezvishoma",
+        "options": [
+          "Ndine mubvunzo",
+          "Handinzwisisi",
+          "Dzokorora",
+          "Zvishoma nezvishoma"
+        ],
+        "explain": "\"Zvishoma nezvishoma\" = little by little: slowly.",
+        "explainFr": "« Zvishoma nezvishoma » = petit à petit : doucement."
+      },
+      {
+        "id": "sn-k3b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Say it again\" in Shona?",
+        "questionFr": "Comment dit-on « Répète » en shona ?",
+        "correctAnswer": "Dzokorora",
+        "options": [
+          "Handinzwisisi",
+          "Dzokorora",
+          "Handizivi",
+          "Ndinoziva"
+        ],
+        "explain": "\"Dzokorora\" = Say it again.",
+        "explainFr": "« Dzokorora » = Répète."
+      },
+      {
+        "id": "sn-k3b3-q17",
+        "type": "type-answer",
+        "question": "Type \"I know\" in Shona",
+        "questionFr": "Écris « Je sais » en shona",
+        "correctAnswer": "Ndinoziva",
+        "explain": "\"Ndinoziva\" = I know.",
+        "explainFr": "« Ndinoziva » = Je sais."
+      },
+      {
+        "id": "sn-k3b3-q18",
+        "type": "multiple-choice",
+        "question": "Now you know the answer. What do you say?",
+        "questionFr": "Maintenant tu connais la réponse. Que dis-tu ?",
+        "correctAnswer": "Ndinoziva",
+        "options": [
+          "Ndinoziva",
+          "Handizivi",
+          "Handinzwisisi",
+          "Dzokorora"
+        ]
+      },
+      {
+        "id": "sn-k3b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't know\" in Shona?",
+        "questionFr": "Comment dit-on « Je ne sais pas » en shona ?",
+        "correctAnswer": "Handizivi",
+        "options": [
+          "Dzokorora",
+          "Ndine mubvunzo",
+          "Handinzwisisi",
+          "Handizivi"
+        ],
+        "explain": "\"Ndinoziva\" = I know; \"handizivi\" = I do not know (ha- at the start).",
+        "explainFr": "« Ndinoziva » = je sais ; « handizivi » = je ne sais pas (ha- au début)."
+      },
+      {
+        "id": "sn-k3b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I do not understand\" in Shona?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en shona ?",
+        "correctAnswer": "Handinzwisisi",
+        "options": [
+          "Handizivi",
+          "Dzokorora",
+          "Ndinoziva",
+          "Handinzwisisi"
+        ],
+        "explain": "\"Handinzwisisi\" = I do not understand.",
+        "explainFr": "« Handinzwisisi » = Je ne comprends pas."
+      }
+    ]
+  },
+  {
+    "id": "sn-k3b-4",
+    "stageId": "shona-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Une penzura here? School things",
+    "titleFr": "Une penzura here ? Les affaires d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3b4-q1",
+        "type": "multiple-choice",
+        "question": "Tinashe: \"Une penzura here?\" What does he ask?",
+        "questionFr": "Tinashe : « Une penzura here ? » Que demande-t-il ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Do you have a pencil?",
+          "Is this your book?",
+          "Where is the school?",
+          "Are you hungry?"
+        ],
+        "correctAnswerFr": "As-tu un crayon ?",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "C'est ton livre ?",
+          "Où est l'école ?",
+          "As-tu faim ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Une penzura here?",
+          "reply": "Hongu, ndinayo!"
+        }
+      },
+      {
+        "id": "sn-k3b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Une penzura here?\" mean?",
+        "questionFr": "Que veut dire « Une penzura here? » ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Do you have a pencil?",
+          "I have it",
+          "Lend me",
+          "I don't have it"
+        ],
+        "correctAnswerFr": "As-tu un crayon ?",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "Je l'ai",
+          "Prête-moi",
+          "Je ne l'ai pas"
+        ],
+        "explain": "\"Une\" = you have; \"here?\" at the end makes a yes / no question.",
+        "explainFr": "« Une » = tu as ; « here ? » à la fin fait une question oui / non."
+      },
+      {
+        "id": "sn-k3b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndinayo\" mean?",
+        "questionFr": "Que veut dire « Ndinayo » ?",
+        "correctAnswer": "I have it",
+        "options": [
+          "I don't have it",
+          "I have it",
+          "Table, desk",
+          "Lend me"
+        ],
+        "correctAnswerFr": "Je l'ai",
+        "optionsFr": [
+          "Je ne l'ai pas",
+          "Je l'ai",
+          "Table, bureau",
+          "Prête-moi"
+        ],
+        "explain": "\"Ndinayo\" = I have it.",
+        "explainFr": "« Ndinayo » = Je l'ai."
+      },
+      {
+        "id": "sn-k3b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Handinayo\" mean?",
+        "questionFr": "Que veut dire « Handinayo » ?",
+        "correctAnswer": "I don't have it",
+        "options": [
+          "I have it",
+          "Table, desk",
+          "I don't have it",
+          "Lend me"
+        ],
+        "correctAnswerFr": "Je ne l'ai pas",
+        "optionsFr": [
+          "Je l'ai",
+          "Table, bureau",
+          "Je ne l'ai pas",
+          "Prête-moi"
+        ],
+        "explain": "\"Handinayo\" = I don't have it.",
+        "explainFr": "« Handinayo » = Je ne l'ai pas."
+      },
+      {
+        "id": "sn-k3b4-q5",
+        "type": "multiple-choice",
+        "question": "You have no pencil. What do you answer?",
+        "questionFr": "Tu n'as pas de crayon. Que réponds-tu ?",
+        "correctAnswer": "Kwete, handinayo",
+        "options": [
+          "Kwete, handinayo",
+          "Hongu, ndinayo",
+          "Ndinoziva",
+          "Waita zvakanaka"
+        ]
+      },
+      {
+        "id": "sn-k3b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndikweretewo\" mean?",
+        "questionFr": "Que veut dire « Ndikweretewo » ?",
+        "correctAnswer": "Lend me",
+        "options": [
+          "Do you have a pencil?",
+          "I have it",
+          "Lend me",
+          "I don't have it"
+        ],
+        "correctAnswerFr": "Prête-moi",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "Je l'ai",
+          "Prête-moi",
+          "Je ne l'ai pas"
+        ],
+        "explain": "\"Ndikweretewo\" = Lend me.",
+        "explainFr": "« Ndikweretewo » = Prête-moi."
+      },
+      {
+        "id": "sn-k3b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tafura\" mean?",
+        "questionFr": "Que veut dire « Tafura » ?",
+        "correctAnswer": "Table, desk",
+        "options": [
+          "I don't have it",
+          "I have it",
+          "Break time",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Table, bureau",
+        "optionsFr": [
+          "Je ne l'ai pas",
+          "Je l'ai",
+          "La récréation",
+          "Table, bureau"
+        ],
+        "explain": "\"Tafura\" = Table, desk.",
+        "explainFr": "« Tafura » = Table, bureau."
+      },
+      {
+        "id": "sn-k3b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nguva yekuzorora\" mean?",
+        "questionFr": "Que veut dire « Nguva yekuzorora » ?",
+        "correctAnswer": "Break time",
+        "options": [
+          "Break time",
+          "Table, desk",
+          "Lend me",
+          "Do you have a pencil?"
+        ],
+        "correctAnswerFr": "La récréation",
+        "optionsFr": [
+          "La récréation",
+          "Table, bureau",
+          "Prête-moi",
+          "As-tu un crayon ?"
+        ],
+        "explain": "\"Nguva\" = time, \"kuzorora\" = to rest.",
+        "explainFr": "« Nguva » = temps, « kuzorora » = se reposer."
+      },
+      {
+        "id": "sn-k3b4-q9",
+        "type": "multiple-choice",
+        "question": "Rufaro: \"Ndikweretewo penzura yako.\" What does she want?",
+        "questionFr": "Rufaro : « Ndikweretewo penzura yako. » Que veut-elle ?",
+        "correctAnswer": "To borrow your pencil",
+        "options": [
+          "To borrow your pencil",
+          "To buy your book",
+          "To sit at your desk",
+          "To go home"
+        ],
+        "correctAnswerFr": "Emprunter ton crayon",
+        "optionsFr": [
+          "Emprunter ton crayon",
+          "Acheter ton livre",
+          "S'asseoir à ton bureau",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "sn-k3b4-q10",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pencil?\" in Shona",
+        "questionFr": "Écris « As-tu un crayon ? » en shona",
+        "correctAnswer": "Une penzura here",
+        "explain": "\"Une\" = you have; \"here?\" at the end makes a yes / no question.",
+        "explainFr": "« Une » = tu as ; « here ? » à la fin fait une question oui / non."
+      },
+      {
+        "id": "sn-k3b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you have a pencil?\" in Shona?",
+        "questionFr": "Comment dit-on « As-tu un crayon ? » en shona ?",
+        "correctAnswer": "Une penzura here?",
+        "options": [
+          "Une penzura here?",
+          "Tafura",
+          "Ndinayo",
+          "Handinayo"
+        ],
+        "explain": "\"Une\" = you have; \"here?\" at the end makes a yes / no question.",
+        "explainFr": "« Une » = tu as ; « here ? » à la fin fait une question oui / non."
+      },
+      {
+        "id": "sn-k3b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have it\" in Shona?",
+        "questionFr": "Comment dit-on « Je ne l'ai pas » en shona ?",
+        "correctAnswer": "Handinayo",
+        "options": [
+          "Handinayo",
+          "Ndikweretewo",
+          "Tafura",
+          "Nguva yekuzorora"
+        ],
+        "explain": "\"Handinayo\" = I don't have it.",
+        "explainFr": "« Handinayo » = Je ne l'ai pas."
+      },
+      {
+        "id": "sn-k3b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Nguva yekuzorora! Tora bhegi rako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Nguva yekuzorora! Tora bhegi rako. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time has come: take your bag.",
+        "explainFr": "C'est la récréation : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Nguva yekuzorora! Tora bhegi rako."
+        }
+      },
+      {
+        "id": "sn-k3b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Break time\" in Shona?",
+        "questionFr": "Comment dit-on « La récréation » en shona ?",
+        "correctAnswer": "Nguva yekuzorora",
+        "options": [
+          "Une penzura here?",
+          "Nguva yekuzorora",
+          "Ndinayo",
+          "Tafura"
+        ],
+        "explain": "\"Nguva\" = time, \"kuzorora\" = to rest.",
+        "explainFr": "« Nguva » = temps, « kuzorora » = se reposer."
+      },
+      {
+        "id": "sn-k3b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have it\" in Shona?",
+        "questionFr": "Comment dit-on « Je l'ai » en shona ?",
+        "correctAnswer": "Ndinayo",
+        "options": [
+          "Nguva yekuzorora",
+          "Ndikweretewo",
+          "Ndinayo",
+          "Tafura"
+        ],
+        "explain": "\"Ndinayo\" = I have it.",
+        "explainFr": "« Ndinayo » = Je l'ai."
+      },
+      {
+        "id": "sn-k3b4-q16",
+        "type": "type-answer",
+        "question": "Type \"I have it\" in Shona",
+        "questionFr": "Écris « Je l'ai » en shona",
+        "correctAnswer": "Ndinayo",
+        "explain": "\"Ndinayo\" = I have it.",
+        "explainFr": "« Ndinayo » = Je l'ai."
+      },
+      {
+        "id": "sn-k3b4-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ndapota, pukuta bhodhi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Ndapota, pukuta bhodhi. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Wipe the board, please.",
+        "explainFr": "Efface le tableau, s'il te plaît.",
+        "act": {
+          "scene": "school",
+          "line": "Ndapota, pukuta bhodhi."
+        }
+      },
+      {
+        "id": "sn-k3b4-q18",
+        "type": "type-answer",
+        "question": "Type \"I don't have it\" in Shona",
+        "questionFr": "Écris « Je ne l'ai pas » en shona",
+        "correctAnswer": "Handinayo",
+        "explain": "\"Handinayo\" = I don't have it.",
+        "explainFr": "« Handinayo » = Je ne l'ai pas."
+      },
+      {
+        "id": "sn-k3b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table, desk\" in Shona?",
+        "questionFr": "Comment dit-on « Table, bureau » en shona ?",
+        "correctAnswer": "Tafura",
+        "options": [
+          "Tafura",
+          "Nguva yekuzorora",
+          "Ndinayo",
+          "Handinayo"
+        ],
+        "explain": "\"Tafura\" = Table, desk.",
+        "explainFr": "« Tafura » = Table, bureau."
+      },
+      {
+        "id": "sn-k3b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lend me\" in Shona?",
+        "questionFr": "Comment dit-on « Prête-moi » en shona ?",
+        "correctAnswer": "Ndikweretewo",
+        "options": [
+          "Tafura",
+          "Handinayo",
+          "Ndinayo",
+          "Ndikweretewo"
+        ],
+        "explain": "\"Ndikweretewo\" = Lend me.",
+        "explainFr": "« Ndikweretewo » = Prête-moi."
+      }
+    ]
+  },
+  {
+    "id": "sn-k3b-5",
+    "stageId": "shona-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the classroom chest",
+    "titleFr": "Révision : le coffre de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3b5-q1",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Shona",
+        "questionFr": "Écris « Écoutez » en shona",
+        "correctAnswer": "Teererai",
+        "explain": "\"-ai\" at the end = all of you: Teererai = listen, everyone.",
+        "explainFr": "« -ai » à la fin = vous tous : Teererai = écoutez."
+      },
+      {
+        "id": "sn-k3b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kunyora\" mean?",
+        "questionFr": "Que veut dire « Kunyora » ?",
+        "correctAnswer": "To write",
+        "options": [
+          "To write",
+          "Pencil",
+          "To learn",
+          "Letter"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Écrire",
+          "Crayon",
+          "Apprendre",
+          "Lettre"
+        ],
+        "explain": "\"Kunyora\" = To write.",
+        "explainFr": "« Kunyora » = Écrire."
+      },
+      {
+        "id": "sn-k3b5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Break time\" in Shona?",
+        "questionFr": "Comment dit-on « La récréation » en shona ?",
+        "correctAnswer": "Nguva yekuzorora",
+        "options": [
+          "Une penzura here?",
+          "Nguva yekuzorora",
+          "Ndinayo",
+          "Tafura"
+        ],
+        "explain": "\"Nguva\" = time, \"kuzorora\" = to rest.",
+        "explainFr": "« Nguva » = temps, « kuzorora » = se reposer."
+      },
+      {
+        "id": "sn-k3b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Garai pasi\" mean?",
+        "questionFr": "Que veut dire « Garai pasi » ?",
+        "correctAnswer": "Sit down (all of you)",
+        "options": [
+          "Listen (all of you)",
+          "Stand up (all of you)",
+          "Well done (you)",
+          "Sit down (all of you)"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "Écoutez",
+          "Levez-vous",
+          "Bravo (toi)",
+          "Asseyez-vous"
+        ],
+        "explain": "\"Garai pasi\" = Sit down (all of you).",
+        "explainFr": "« Garai pasi » = Asseyez-vous."
+      },
+      {
+        "id": "sn-k3b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Shona?",
+        "questionFr": "Comment dit-on « Écoutez » en shona ?",
+        "correctAnswer": "Teererai",
+        "options": [
+          "Maita zvakanaka",
+          "Teererai",
+          "Waita zvakanaka",
+          "Garai pasi"
+        ],
+        "explain": "\"-ai\" at the end = all of you: Teererai = listen, everyone.",
+        "explainFr": "« -ai » à la fin = vous tous : Teererai = écoutez."
+      },
+      {
+        "id": "sn-k3b5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Shona?",
+        "questionFr": "Comment dit-on « Je sais » en shona ?",
+        "correctAnswer": "Ndinoziva",
+        "options": [
+          "Ndinoziva",
+          "Handinzwisisi",
+          "Zvishoma nezvishoma",
+          "Handizivi"
+        ],
+        "explain": "\"Ndinoziva\" = I know.",
+        "explainFr": "« Ndinoziva » = Je sais."
+      },
+      {
+        "id": "sn-k3b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Une penzura here?\" mean?",
+        "questionFr": "Que veut dire « Une penzura here? » ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Do you have a pencil?",
+          "I have it",
+          "Lend me",
+          "I don't have it"
+        ],
+        "correctAnswerFr": "As-tu un crayon ?",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "Je l'ai",
+          "Prête-moi",
+          "Je ne l'ai pas"
+        ],
+        "explain": "\"Une\" = you have; \"here?\" at the end makes a yes / no question.",
+        "explainFr": "« Une » = tu as ; « here ? » à la fin fait une question oui / non."
+      },
+      {
+        "id": "sn-k3b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Shona?",
+        "questionFr": "Comment dit-on « Crayon » en shona ?",
+        "correctAnswer": "Penzura",
+        "options": [
+          "Penzura",
+          "Kudzidza",
+          "Tsamba",
+          "Kunyora"
+        ],
+        "explain": "\"Penzura\" = Pencil.",
+        "explainFr": "« Penzura » = Crayon."
+      },
+      {
+        "id": "sn-k3b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Penzura\" mean?",
+        "questionFr": "Que veut dire « Penzura » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "To learn",
+          "Lesson",
+          "Letter",
+          "Pencil"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Apprendre",
+          "Leçon",
+          "Lettre",
+          "Crayon"
+        ],
+        "explain": "\"Penzura\" = Pencil.",
+        "explainFr": "« Penzura » = Crayon."
+      },
+      {
+        "id": "sn-k3b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine mubvunzo\" mean?",
+        "questionFr": "Que veut dire « Ndine mubvunzo » ?",
+        "correctAnswer": "I have a question",
+        "options": [
+          "I don't know",
+          "I know",
+          "I have a question",
+          "I do not understand"
+        ],
+        "correctAnswerFr": "J'ai une question",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Je sais",
+          "J'ai une question",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"Mubvunzo\" = a question.",
+        "explainFr": "« Mubvunzo » = une question."
+      },
+      {
+        "id": "sn-k3b5-q11",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"Nyararai!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « Nyararai ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "sn-k3b5-q12",
+        "type": "type-answer",
+        "question": "Type \"I know\" in Shona",
+        "questionFr": "Écris « Je sais » en shona",
+        "correctAnswer": "Ndinoziva",
+        "explain": "\"Ndinoziva\" = I know.",
+        "explainFr": "« Ndinoziva » = Je sais."
+      },
+      {
+        "id": "sn-k3b5-q13",
+        "type": "type-answer",
+        "question": "Type \"I do not understand\" in Shona",
+        "questionFr": "Écris « Je ne comprends pas » en shona",
+        "correctAnswer": "Handinzwisisi",
+        "explain": "\"Handinzwisisi\" = I do not understand.",
+        "explainFr": "« Handinzwisisi » = Je ne comprends pas."
+      },
+      {
+        "id": "sn-k3b5-q14",
+        "type": "type-answer",
+        "question": "Type \"To learn\" in Shona",
+        "questionFr": "Écris « Apprendre » en shona",
+        "correctAnswer": "Kudzidza",
+        "explain": "\"Kudzidza\" = To learn.",
+        "explainFr": "« Kudzidza » = Apprendre."
+      },
+      {
+        "id": "sn-k3b5-q15",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Nguva yekuzorora! Tora bhegi rako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Nguva yekuzorora! Tora bhegi rako. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time has come: take your bag.",
+        "explainFr": "C'est la récréation : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Nguva yekuzorora! Tora bhegi rako."
+        }
+      },
+      {
+        "id": "sn-k3b5-q16",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Nyora zita rako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Nyora zita rako. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Nyora zita rako\" = write your name.",
+        "explainFr": "« Nyora zita rako » = écris ton nom.",
+        "act": {
+          "scene": "school",
+          "line": "Nyora zita rako.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "sn-k3b5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I do not understand\" in Shona?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en shona ?",
+        "correctAnswer": "Handinzwisisi",
+        "options": [
+          "Handizivi",
+          "Dzokorora",
+          "Ndinoziva",
+          "Handinzwisisi"
+        ],
+        "explain": "\"Handinzwisisi\" = I do not understand.",
+        "explainFr": "« Handinzwisisi » = Je ne comprends pas."
+      },
+      {
+        "id": "sn-k3b5-q18",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Simukai!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Simukai! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Stand up, everyone.",
+        "explainFr": "Levez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Simukai!"
+        }
+      },
+      {
+        "id": "sn-k3b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you have a pencil?\" in Shona?",
+        "questionFr": "Comment dit-on « As-tu un crayon ? » en shona ?",
+        "correctAnswer": "Une penzura here?",
+        "options": [
+          "Une penzura here?",
+          "Tafura",
+          "Ndinayo",
+          "Handinayo"
+        ],
+        "explain": "\"Une\" = you have; \"here?\" at the end makes a yes / no question.",
+        "explainFr": "« Une » = tu as ; « here ? » à la fin fait une question oui / non."
+      },
+      {
+        "id": "sn-k3b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Tafura\" mean?",
+        "questionFr": "Que veut dire « Tafura » ?",
+        "correctAnswer": "Table, desk",
+        "options": [
+          "I don't have it",
+          "I have it",
+          "Break time",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Table, bureau",
+        "optionsFr": [
+          "Je ne l'ai pas",
+          "Je l'ai",
+          "La récréation",
+          "Table, bureau"
+        ],
+        "explain": "\"Tafura\" = Table, desk.",
+        "explainFr": "« Tafura » = Table, bureau."
+      }
+    ]
+  },
+  {
+    "id": "sn-k3b-6",
+    "stageId": "shona-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A school day",
+    "titleFr": "Une journée d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3b6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Teererai! Simukai!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Teererai! Simukai! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Listen: stand up!",
+        "explainFr": "Écoutez : levez-vous !",
+        "act": {
+          "scene": "school",
+          "line": "Teererai! Simukai!"
+        }
+      },
+      {
+        "id": "sn-k3b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zvishoma nezvishoma\" mean?",
+        "questionFr": "Que veut dire « Zvishoma nezvishoma » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "I have a question",
+          "Slowly",
+          "I know",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "J'ai une question",
+          "Doucement",
+          "Je sais",
+          "Répète"
+        ],
+        "explain": "\"Zvishoma nezvishoma\" = little by little: slowly.",
+        "explainFr": "« Zvishoma nezvishoma » = petit à petit : doucement."
+      },
+      {
+        "id": "sn-k3b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up (all of you)\" in Shona?",
+        "questionFr": "Comment dit-on « Levez-vous » en shona ?",
+        "correctAnswer": "Simukai",
+        "options": [
+          "Teererai",
+          "Maita zvakanaka",
+          "Simukai",
+          "Garai pasi"
+        ],
+        "explain": "\"Simukai\" = Stand up (all of you).",
+        "explainFr": "« Simukai » = Levez-vous."
+      },
+      {
+        "id": "sn-k3b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Garai pasi, vhurai mabhuku.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Garai pasi, vhurai mabhuku. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Sit and open your books.",
+        "explainFr": "Asseyez-vous et ouvrez vos livres.",
+        "act": {
+          "scene": "school",
+          "line": "Garai pasi, vhurai mabhuku."
+        }
+      },
+      {
+        "id": "sn-k3b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (all of you)\" in Shona?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en shona ?",
+        "correctAnswer": "Garai pasi",
+        "options": [
+          "Garai pasi",
+          "Nyararai",
+          "Simukai",
+          "Teererai"
+        ],
+        "explain": "\"Garai pasi\" = Sit down (all of you).",
+        "explainFr": "« Garai pasi » = Asseyez-vous."
+      },
+      {
+        "id": "sn-k3b6-q6",
+        "type": "type-answer",
+        "question": "Tell the teacher you do not understand.",
+        "questionFr": "Dis à l'enseignant que tu ne comprends pas.",
+        "correctAnswer": "Handinzwisisi"
+      },
+      {
+        "id": "sn-k3b6-q7",
+        "type": "multiple-choice",
+        "question": "Rufaro has no pencil. What does she ask you?",
+        "questionFr": "Rufaro n'a pas de crayon. Que te demande-t-elle ?",
+        "correctAnswer": "Ndikweretewo penzura",
+        "options": [
+          "Ndikweretewo penzura",
+          "Nyararai",
+          "Waita zvakanaka",
+          "Handizivi"
+        ]
+      },
+      {
+        "id": "sn-k3b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nguva yekuzorora\" mean?",
+        "questionFr": "Que veut dire « Nguva yekuzorora » ?",
+        "correctAnswer": "Break time",
+        "options": [
+          "Break time",
+          "Table, desk",
+          "Lend me",
+          "Do you have a pencil?"
+        ],
+        "correctAnswerFr": "La récréation",
+        "optionsFr": [
+          "La récréation",
+          "Table, bureau",
+          "Prête-moi",
+          "As-tu un crayon ?"
+        ],
+        "explain": "\"Nguva\" = time, \"kuzorora\" = to rest.",
+        "explainFr": "« Nguva » = temps, « kuzorora » = se reposer."
+      },
+      {
+        "id": "sn-k3b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Handizivi\" mean?",
+        "questionFr": "Que veut dire « Handizivi » ?",
+        "correctAnswer": "I don't know",
+        "options": [
+          "I don't know",
+          "Slowly",
+          "I know",
+          "I do not understand"
+        ],
+        "correctAnswerFr": "Je ne sais pas",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Doucement",
+          "Je sais",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"Ndinoziva\" = I know; \"handizivi\" = I do not know (ha- at the start).",
+        "explainFr": "« Ndinoziva » = je sais ; « handizivi » = je ne sais pas (ha- au début)."
+      },
+      {
+        "id": "sn-k3b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Nyora zita rako pabhodhi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Nyora zita rako pabhodhi. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Write your name on the board.",
+        "explainFr": "Écris ton nom au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Nyora zita rako pabhodhi.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "sn-k3b6-q11",
+        "type": "type-answer",
+        "question": "Type \"To write\" in Shona",
+        "questionFr": "Écris « Écrire » en shona",
+        "correctAnswer": "Kunyora",
+        "explain": "\"Kunyora\" = To write.",
+        "explainFr": "« Kunyora » = Écrire."
+      },
+      {
+        "id": "sn-k3b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Shona?",
+        "questionFr": "Comment dit-on « Je sais » en shona ?",
+        "correctAnswer": "Ndinoziva",
+        "options": [
+          "Ndinoziva",
+          "Handinzwisisi",
+          "Zvishoma nezvishoma",
+          "Handizivi"
+        ],
+        "explain": "\"Ndinoziva\" = I know.",
+        "explainFr": "« Ndinoziva » = Je sais."
+      },
+      {
+        "id": "sn-k3b6-q13",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Waita zvakanaka!\" You answer:",
+        "questionFr": "L'enseignant : « Waita zvakanaka ! » Tu réponds :",
+        "correctAnswer": "Tatenda",
+        "options": [
+          "Tatenda",
+          "Waita zvakanaka",
+          "Ndine urombo",
+          "Kwete"
+        ]
+      },
+      {
+        "id": "sn-k3b6-q14",
+        "type": "multiple-choice",
+        "question": "The teacher asks a hard question. You have no idea. What do you say?",
+        "questionFr": "L'enseignant pose une question difficile. Tu n'en sais rien. Que dis-tu ?",
+        "correctAnswer": "Handizivi",
+        "options": [
+          "Handizivi",
+          "Ndinoziva",
+          "Waita zvakanaka",
+          "Tatenda"
+        ]
+      },
+      {
+        "id": "sn-k3b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Handinayo\" mean?",
+        "questionFr": "Que veut dire « Handinayo » ?",
+        "correctAnswer": "I don't have it",
+        "options": [
+          "I have it",
+          "Table, desk",
+          "I don't have it",
+          "Lend me"
+        ],
+        "correctAnswerFr": "Je ne l'ai pas",
+        "optionsFr": [
+          "Je l'ai",
+          "Table, bureau",
+          "Je ne l'ai pas",
+          "Prête-moi"
+        ],
+        "explain": "\"Handinayo\" = I don't have it.",
+        "explainFr": "« Handinayo » = Je ne l'ai pas."
+      },
+      {
+        "id": "sn-k3b6-q16",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Nguva yekuzorora! Tora bhegi rako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Nguva yekuzorora! Tora bhegi rako. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time: take your bag.",
+        "explainFr": "La récré : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Nguva yekuzorora! Tora bhegi rako."
+        }
+      },
+      {
+        "id": "sn-k3b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I do not understand\" in Shona?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en shona ?",
+        "correctAnswer": "Handinzwisisi",
+        "options": [
+          "Handizivi",
+          "Dzokorora",
+          "Ndinoziva",
+          "Handinzwisisi"
+        ],
+        "explain": "\"Handinzwisisi\" = I do not understand.",
+        "explainFr": "« Handinzwisisi » = Je ne comprends pas."
+      },
+      {
+        "id": "sn-k3b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have it\" in Shona?",
+        "questionFr": "Comment dit-on « Je ne l'ai pas » en shona ?",
+        "correctAnswer": "Handinayo",
+        "options": [
+          "Handinayo",
+          "Ndikweretewo",
+          "Tafura",
+          "Nguva yekuzorora"
+        ],
+        "explain": "\"Handinayo\" = I don't have it.",
+        "explainFr": "« Handinayo » = Je ne l'ai pas."
+      },
+      {
+        "id": "sn-k3b6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table, desk\" in Shona?",
+        "questionFr": "Comment dit-on « Table, bureau » en shona ?",
+        "correctAnswer": "Tafura",
+        "options": [
+          "Tafura",
+          "Nguva yekuzorora",
+          "Ndinayo",
+          "Handinayo"
+        ],
+        "explain": "\"Tafura\" = Table, desk.",
+        "explainFr": "« Tafura » = Table, bureau."
+      },
+      {
+        "id": "sn-k3b6-q20",
+        "type": "type-answer",
+        "question": "Type \"I know\" in Shona",
+        "questionFr": "Écris « Je sais » en shona",
+        "correctAnswer": "Ndinoziva",
+        "explain": "\"Ndinoziva\" = I know.",
+        "explainFr": "« Ndinoziva » = Je sais."
+      }
+    ]
+  },
+  {
+    "id": "sn-k3b-7",
+    "stageId": "shona-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The classroom test",
+    "titleFr": "L'épreuve de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3b7-q1",
+        "type": "multiple-choice",
+        "question": "The classroom test. The teacher asks a word you do not know. Best answer?",
+        "questionFr": "L'épreuve de la classe. L'enseignant demande un mot que tu ne connais pas. Meilleure réponse ?",
+        "correctAnswer": "Handizivi, ndapota dzokorora",
+        "options": [
+          "Handizivi, ndapota dzokorora",
+          "Waita zvakanaka",
+          "Nyararai",
+          "Fambai zvakanaka"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Muti chii?"
+        }
+      },
+      {
+        "id": "sn-k3b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Dzokorora\" mean?",
+        "questionFr": "Que veut dire « Dzokorora » ?",
+        "correctAnswer": "Say it again",
+        "options": [
+          "I don't know",
+          "I have a question",
+          "I do not understand",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Répète",
+        "optionsFr": [
+          "Je ne sais pas",
+          "J'ai une question",
+          "Je ne comprends pas",
+          "Répète"
+        ],
+        "explain": "\"Dzokorora\" = Say it again.",
+        "explainFr": "« Dzokorora » = Répète."
+      },
+      {
+        "id": "sn-k3b7-m2",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Nguva yekuzorora! Tora bhegi rako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Nguva yekuzorora! Tora bhegi rako. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time: take your bag.",
+        "explainFr": "La récré : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Nguva yekuzorora! Tora bhegi rako."
+        }
+      },
+      {
+        "id": "sn-k3b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Garai pasi\" mean?",
+        "questionFr": "Que veut dire « Garai pasi » ?",
+        "correctAnswer": "Sit down (all of you)",
+        "options": [
+          "Listen (all of you)",
+          "Stand up (all of you)",
+          "Well done (you)",
+          "Sit down (all of you)"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "Écoutez",
+          "Levez-vous",
+          "Bravo (toi)",
+          "Asseyez-vous"
+        ],
+        "explain": "\"Garai pasi\" = Sit down (all of you).",
+        "explainFr": "« Garai pasi » = Asseyez-vous."
+      },
+      {
+        "id": "sn-k3b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Tafura\" mean?",
+        "questionFr": "Que veut dire « Tafura » ?",
+        "correctAnswer": "Table, desk",
+        "options": [
+          "I don't have it",
+          "I have it",
+          "Break time",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Table, bureau",
+        "optionsFr": [
+          "Je ne l'ai pas",
+          "Je l'ai",
+          "La récréation",
+          "Table, bureau"
+        ],
+        "explain": "\"Tafura\" = Table, desk.",
+        "explainFr": "« Tafura » = Table, bureau."
+      },
+      {
+        "id": "sn-k3b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Chidzidzo\" mean?",
+        "questionFr": "Que veut dire « Chidzidzo » ?",
+        "correctAnswer": "Lesson",
+        "options": [
+          "Lesson",
+          "To read, to count",
+          "Pencil",
+          "To write"
+        ],
+        "correctAnswerFr": "Leçon",
+        "optionsFr": [
+          "Leçon",
+          "Lire, compter",
+          "Crayon",
+          "Écrire"
+        ],
+        "explain": "\"Chidzidzo\" = Lesson.",
+        "explainFr": "« Chidzidzo » = Leçon."
+      },
+      {
+        "id": "sn-k3b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Zvishoma nezvishoma\" mean?",
+        "questionFr": "Que veut dire « Zvishoma nezvishoma » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "I have a question",
+          "Slowly",
+          "I know",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "J'ai une question",
+          "Doucement",
+          "Je sais",
+          "Répète"
+        ],
+        "explain": "\"Zvishoma nezvishoma\" = little by little: slowly.",
+        "explainFr": "« Zvishoma nezvishoma » = petit à petit : doucement."
+      },
+      {
+        "id": "sn-k3b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Handinzwisisi\" mean?",
+        "questionFr": "Que veut dire « Handinzwisisi » ?",
+        "correctAnswer": "I do not understand",
+        "options": [
+          "I don't know",
+          "Slowly",
+          "I do not understand",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Doucement",
+          "Je ne comprends pas",
+          "Répète"
+        ],
+        "explain": "\"Handinzwisisi\" = I do not understand.",
+        "explainFr": "« Handinzwisisi » = Je ne comprends pas."
+      },
+      {
+        "id": "sn-k3b7-m8",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"Nyararai!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « Nyararai ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "sn-k3b7-m9",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Shona",
+        "questionFr": "Écris « Écoutez » en shona",
+        "correctAnswer": "Teererai",
+        "explain": "\"-ai\" at the end = all of you: Teererai = listen, everyone.",
+        "explainFr": "« -ai » à la fin = vous tous : Teererai = écoutez."
+      },
+      {
+        "id": "sn-k3b7-m10",
+        "type": "type-answer",
+        "question": "Type \"I don't know\" in Shona",
+        "questionFr": "Écris « Je ne sais pas » en shona",
+        "correctAnswer": "Handizivi",
+        "explain": "\"Ndinoziva\" = I know; \"handizivi\" = I do not know (ha- at the start).",
+        "explainFr": "« Ndinoziva » = je sais ; « handizivi » = je ne sais pas (ha- au début)."
+      },
+      {
+        "id": "sn-k3b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter\" in Shona?",
+        "questionFr": "Comment dit-on « Lettre » en shona ?",
+        "correctAnswer": "Tsamba",
+        "options": [
+          "Tsamba",
+          "Kuverenga",
+          "Kudzidza",
+          "Chidzidzo"
+        ],
+        "explain": "\"Tsamba\" = Letter.",
+        "explainFr": "« Tsamba » = Lettre."
+      },
+      {
+        "id": "sn-k3b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Break time\" in Shona?",
+        "questionFr": "Comment dit-on « La récréation » en shona ?",
+        "correctAnswer": "Nguva yekuzorora",
+        "options": [
+          "Une penzura here?",
+          "Nguva yekuzorora",
+          "Ndinayo",
+          "Tafura"
+        ],
+        "explain": "\"Nguva\" = time, \"kuzorora\" = to rest.",
+        "explainFr": "« Nguva » = temps, « kuzorora » = se reposer."
+      },
+      {
+        "id": "sn-k3b7-m13",
+        "type": "type-answer",
+        "question": "Type \"To write\" in Shona",
+        "questionFr": "Écris « Écrire » en shona",
+        "correctAnswer": "Kunyora",
+        "explain": "\"Kunyora\" = To write.",
+        "explainFr": "« Kunyora » = Écrire."
+      },
+      {
+        "id": "sn-k3b7-m14",
+        "type": "type-answer",
+        "question": "Type \"To read, to count\" in Shona",
+        "questionFr": "Écris « Lire, compter » en shona",
+        "correctAnswer": "Kuverenga",
+        "explain": "\"Kuverenga\" = To read, to count.",
+        "explainFr": "« Kuverenga » = Lire, compter."
+      },
+      {
+        "id": "sn-k3b7-m15",
+        "type": "type-answer",
+        "question": "Type \"I don't have it\" in Shona",
+        "questionFr": "Écris « Je ne l'ai pas » en shona",
+        "correctAnswer": "Handinayo",
+        "explain": "\"Handinayo\" = I don't have it.",
+        "explainFr": "« Handinayo » = Je ne l'ai pas."
+      },
+      {
+        "id": "sn-k3b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up (all of you)\" in Shona?",
+        "questionFr": "Comment dit-on « Levez-vous » en shona ?",
+        "correctAnswer": "Simukai",
+        "options": [
+          "Teererai",
+          "Maita zvakanaka",
+          "Simukai",
+          "Garai pasi"
+        ],
+        "explain": "\"Simukai\" = Stand up (all of you).",
+        "explainFr": "« Simukai » = Levez-vous."
+      },
+      {
+        "id": "sn-k3b7-m17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Garai pasi, vhurai mabhuku.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Garai pasi, vhurai mabhuku. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Sit and open your books.",
+        "explainFr": "Asseyez-vous et ouvrez vos livres.",
+        "act": {
+          "scene": "school",
+          "line": "Garai pasi, vhurai mabhuku."
+        }
+      },
+      {
+        "id": "sn-k3b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have it\" in Shona?",
+        "questionFr": "Comment dit-on « Je ne l'ai pas » en shona ?",
+        "correctAnswer": "Handinayo",
+        "options": [
+          "Handinayo",
+          "Ndikweretewo",
+          "Tafura",
+          "Nguva yekuzorora"
+        ],
+        "explain": "\"Handinayo\" = I don't have it.",
+        "explainFr": "« Handinayo » = Je ne l'ai pas."
+      },
+      {
+        "id": "sn-k3b7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher smiles: \"Wadzidza zvakanaka!\" What does he say?",
+        "questionFr": "L'enseignant sourit : « Wadzidza zvakanaka ! » Que dit-il ?",
+        "correctAnswer": "You learned well!",
+        "options": [
+          "You learned well!",
+          "You are late!",
+          "Go home!",
+          "Be quiet!"
+        ],
+        "correctAnswerFr": "Tu as bien appris !",
+        "optionsFr": [
+          "Tu as bien appris !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Tais-toi !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Wadzidza zvakanaka!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sn-k3c-1",
+    "stageId": "shona-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Gumi nerimwe: numbers 8-15",
+    "titleFr": "Gumi nerimwe : les nombres 8-15",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3c1-q1",
+        "type": "multiple-choice",
+        "question": "How is \"eleven\" made in Shona?",
+        "questionFr": "Comment se forme « onze » en shona ?",
+        "correctAnswer": "Ten and one: gumi nerimwe",
+        "options": [
+          "Ten and one: gumi nerimwe",
+          "Two fives",
+          "A new word",
+          "Twenty minus nine"
+        ],
+        "correctAnswerFr": "Dix et un : gumi nerimwe",
+        "optionsFr": [
+          "Dix et un : gumi nerimwe",
+          "Deux cinq",
+          "Un mot nouveau",
+          "Vingt moins neuf"
+        ]
+      },
+      {
+        "id": "sn-k3c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi nerimwe\" mean?",
+        "questionFr": "Que veut dire « Gumi nerimwe » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Twelve",
+          "Eight",
+          "Eleven",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Douze",
+          "Huit",
+          "Onze",
+          "Quinze"
+        ],
+        "explain": "\"Gumi nerimwe\" = ten and one: eleven.",
+        "explainFr": "« Gumi nerimwe » = dix et un : onze."
+      },
+      {
+        "id": "sn-k3c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi nembiri\" mean?",
+        "questionFr": "Que veut dire « Gumi nembiri » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Eight",
+          "Twelve",
+          "Fourteen",
+          "Thirteen"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Huit",
+          "Douze",
+          "Quatorze",
+          "Treize"
+        ],
+        "explain": "\"Gumi nembiri\" = Twelve.",
+        "explainFr": "« Gumi nembiri » = Douze."
+      },
+      {
+        "id": "sn-k3c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi nenhatu\" mean?",
+        "questionFr": "Que veut dire « Gumi nenhatu » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Thirteen",
+          "Eleven",
+          "Fourteen",
+          "Eight"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Treize",
+          "Onze",
+          "Quatorze",
+          "Huit"
+        ],
+        "explain": "\"Gumi nenhatu\" = Thirteen.",
+        "explainFr": "« Gumi nenhatu » = Treize."
+      },
+      {
+        "id": "sn-k3c1-q5",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Ndipe mabhanana masere.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Ndipe mabhanana masere. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Masere\" = eight (sere).",
+        "explainFr": "« Masere » = huit (sere).",
+        "act": {
+          "scene": "food",
+          "line": "Ndipe mabhanana masere.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sn-k3c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi nemana\" mean?",
+        "questionFr": "Que veut dire « Gumi nemana » ?",
+        "correctAnswer": "Fourteen",
+        "options": [
+          "Twelve",
+          "Thirteen",
+          "Eleven",
+          "Fourteen"
+        ],
+        "correctAnswerFr": "Quatorze",
+        "optionsFr": [
+          "Douze",
+          "Treize",
+          "Onze",
+          "Quatorze"
+        ],
+        "explain": "\"Gumi nemana\" = Fourteen.",
+        "explainFr": "« Gumi nemana » = Quatorze."
+      },
+      {
+        "id": "sn-k3c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi neshanu\" mean?",
+        "questionFr": "Que veut dire « Gumi neshanu » ?",
+        "correctAnswer": "Fifteen",
+        "options": [
+          "Eleven",
+          "Thirteen",
+          "Eight",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Quinze",
+        "optionsFr": [
+          "Onze",
+          "Treize",
+          "Huit",
+          "Quinze"
+        ],
+        "explain": "\"Gumi neshanu\" = Fifteen.",
+        "explainFr": "« Gumi neshanu » = Quinze."
+      },
+      {
+        "id": "sn-k3c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sere\" mean?",
+        "questionFr": "Que veut dire « Sere » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Fourteen",
+          "Fifteen",
+          "Eight",
+          "Thirteen"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Quatorze",
+          "Quinze",
+          "Huit",
+          "Treize"
+        ],
+        "explain": "\"Sere\" = Eight.",
+        "explainFr": "« Sere » = Huit."
+      },
+      {
+        "id": "sn-k3c1-q9",
+        "type": "multiple-choice",
+        "question": "Sekuru Shumba asks: \"Mabhanana mapfumbamwe, ndapota.\" Give the right number.",
+        "questionFr": "Sekuru Shumba demande : « Mabhanana mapfumbamwe, ndapota. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Mapfumbamwe\" = nine (pfumbamwe).",
+        "explainFr": "« Mapfumbamwe » = neuf (pfumbamwe).",
+        "act": {
+          "scene": "food",
+          "line": "Mabhanana mapfumbamwe, ndapota.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sn-k3c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Thirteen\" in Shona",
+        "questionFr": "Écris « Treize » en shona",
+        "correctAnswer": "Gumi nenhatu",
+        "explain": "\"Gumi nenhatu\" = Thirteen.",
+        "explainFr": "« Gumi nenhatu » = Treize."
+      },
+      {
+        "id": "sn-k3c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twelve\" in Shona?",
+        "questionFr": "Comment dit-on « Douze » en shona ?",
+        "correctAnswer": "Gumi nembiri",
+        "options": [
+          "Gumi nembiri",
+          "Sere",
+          "Gumi nenhatu",
+          "Gumi nemana"
+        ],
+        "explain": "\"Gumi nembiri\" = Twelve.",
+        "explainFr": "« Gumi nembiri » = Douze."
+      },
+      {
+        "id": "sn-k3c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Shona?",
+        "questionFr": "Comment dit-on « Quinze » en shona ?",
+        "correctAnswer": "Gumi neshanu",
+        "options": [
+          "Gumi nenhatu",
+          "Gumi nerimwe",
+          "Gumi nemana",
+          "Gumi neshanu"
+        ],
+        "explain": "\"Gumi neshanu\" = Fifteen.",
+        "explainFr": "« Gumi neshanu » = Quinze."
+      },
+      {
+        "id": "sn-k3c1-q13",
+        "type": "multiple-choice",
+        "question": "What is \"gumi nembiri\"?",
+        "questionFr": "Que vaut « gumi nembiri » ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "sn-k3c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Shona?",
+        "questionFr": "Comment dit-on « Treize » en shona ?",
+        "correctAnswer": "Gumi nenhatu",
+        "options": [
+          "Sere",
+          "Gumi nembiri",
+          "Gumi nenhatu",
+          "Gumi neshanu"
+        ],
+        "explain": "\"Gumi nenhatu\" = Thirteen.",
+        "explainFr": "« Gumi nenhatu » = Treize."
+      },
+      {
+        "id": "sn-k3c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven\" in Shona?",
+        "questionFr": "Comment dit-on « Onze » en shona ?",
+        "correctAnswer": "Gumi nerimwe",
+        "options": [
+          "Gumi nemana",
+          "Sere",
+          "Gumi neshanu",
+          "Gumi nerimwe"
+        ],
+        "explain": "\"Gumi nerimwe\" = ten and one: eleven.",
+        "explainFr": "« Gumi nerimwe » = dix et un : onze."
+      },
+      {
+        "id": "sn-k3c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Twelve\" in Shona",
+        "questionFr": "Écris « Douze » en shona",
+        "correctAnswer": "Gumi nembiri",
+        "explain": "\"Gumi nembiri\" = Twelve.",
+        "explainFr": "« Gumi nembiri » = Douze."
+      },
+      {
+        "id": "sn-k3c1-q17",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Ndiunzire ndiro gumi.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Ndiunzire ndiro gumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates: a big family!",
+        "explainFr": "Dix assiettes : une grande famille !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire ndiro gumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k3c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Shona?",
+        "questionFr": "Comment dit-on « Huit » en shona ?",
+        "correctAnswer": "Sere",
+        "options": [
+          "Sere",
+          "Gumi neshanu",
+          "Gumi nenhatu",
+          "Gumi nemana"
+        ],
+        "explain": "\"Sere\" = Eight.",
+        "explainFr": "« Sere » = Huit."
+      },
+      {
+        "id": "sn-k3c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fourteen\" in Shona?",
+        "questionFr": "Comment dit-on « Quatorze » en shona ?",
+        "correctAnswer": "Gumi nemana",
+        "options": [
+          "Sere",
+          "Gumi nembiri",
+          "Gumi nemana",
+          "Gumi neshanu"
+        ],
+        "explain": "\"Gumi nemana\" = Fourteen.",
+        "explainFr": "« Gumi nemana » = Quatorze."
+      },
+      {
+        "id": "sn-k3c1-q20",
+        "type": "type-answer",
+        "question": "Type \"Eleven\" in Shona",
+        "questionFr": "Écris « Onze » en shona",
+        "correctAnswer": "Gumi nerimwe",
+        "explain": "\"Gumi nerimwe\" = ten and one: eleven.",
+        "explainFr": "« Gumi nerimwe » = dix et un : onze."
+      }
+    ]
+  },
+  {
+    "id": "sn-k3c-2",
+    "stageId": "shona-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Makumi maviri: numbers to twenty",
+    "titleFr": "Makumi maviri : les nombres jusqu'à vingt",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi nenhanhatu\" mean?",
+        "questionFr": "Que veut dire « Gumi nenhanhatu » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Sixteen",
+          "Eighteen",
+          "Nineteen",
+          "All of us"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Seize",
+          "Dix-huit",
+          "Dix-neuf",
+          "Nous tous"
+        ],
+        "explain": "\"Gumi nenhanhatu\" = Sixteen.",
+        "explainFr": "« Gumi nenhanhatu » = Seize."
+      },
+      {
+        "id": "sn-k3c2-q2",
+        "type": "multiple-choice",
+        "question": "Which number is \"makumi maviri\"?",
+        "questionFr": "Quel nombre est « makumi maviri » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "10"
+        ]
+      },
+      {
+        "id": "sn-k3c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi nenomwe\" mean?",
+        "questionFr": "Que veut dire « Gumi nenomwe » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "All of us",
+          "Seventeen",
+          "Nineteen",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Nous tous",
+          "Dix-sept",
+          "Dix-neuf",
+          "Seize"
+        ],
+        "explain": "\"Gumi nenomwe\" = Seventeen.",
+        "explainFr": "« Gumi nenomwe » = Dix-sept."
+      },
+      {
+        "id": "sn-k3c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi nesere\" mean?",
+        "questionFr": "Que veut dire « Gumi nesere » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Twenty",
+          "All of us",
+          "Eighteen",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Vingt",
+          "Nous tous",
+          "Dix-huit",
+          "Dix-sept"
+        ],
+        "explain": "\"Gumi nesere\" = Eighteen.",
+        "explainFr": "« Gumi nesere » = Dix-huit."
+      },
+      {
+        "id": "sn-k3c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi nepfumbamwe\" mean?",
+        "questionFr": "Que veut dire « Gumi nepfumbamwe » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "All of us",
+          "Nineteen",
+          "Sixteen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Nous tous",
+          "Dix-neuf",
+          "Seize",
+          "Vingt"
+        ],
+        "explain": "\"Gumi nepfumbamwe\" = Nineteen.",
+        "explainFr": "« Gumi nepfumbamwe » = Dix-neuf."
+      },
+      {
+        "id": "sn-k3c2-q6",
+        "type": "multiple-choice",
+        "question": "Count on: gumi neshanu, gumi nenhanhatu, ...?",
+        "questionFr": "Continue : gumi neshanu, gumi nenhanhatu, ... ?",
+        "correctAnswer": "Gumi nenomwe",
+        "options": [
+          "Gumi nenomwe",
+          "Gumi nemana",
+          "Makumi maviri",
+          "Gumi nerimwe"
+        ]
+      },
+      {
+        "id": "sn-k3c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi maviri\" mean?",
+        "questionFr": "Que veut dire « Makumi maviri » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Twenty",
+          "Eighteen",
+          "Seventeen",
+          "All of us"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Vingt",
+          "Dix-huit",
+          "Dix-sept",
+          "Nous tous"
+        ],
+        "explain": "\"Makumi maviri\" = two tens: twenty.",
+        "explainFr": "« Makumi maviri » = deux dizaines : vingt."
+      },
+      {
+        "id": "sn-k3c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tese\" mean?",
+        "questionFr": "Que veut dire « Tese » ?",
+        "correctAnswer": "All of us",
+        "options": [
+          "All of us",
+          "Eighteen",
+          "Nineteen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Nous tous",
+        "optionsFr": [
+          "Nous tous",
+          "Dix-huit",
+          "Dix-neuf",
+          "Vingt"
+        ],
+        "explain": "\"Tese\" = All of us.",
+        "explainFr": "« Tese » = Nous tous."
+      },
+      {
+        "id": "sn-k3c2-q9",
+        "type": "type-answer",
+        "question": "Type \"Sixteen\" in Shona",
+        "questionFr": "Écris « Seize » en shona",
+        "correctAnswer": "Gumi nenhanhatu",
+        "explain": "\"Gumi nenhanhatu\" = Sixteen.",
+        "explainFr": "« Gumi nenhanhatu » = Seize."
+      },
+      {
+        "id": "sn-k3c2-q10",
+        "type": "multiple-choice",
+        "question": "Rufaro has 19 oranges. How does she say 19?",
+        "questionFr": "Rufaro a 19 oranges. Comment dit-elle 19 ?",
+        "correctAnswer": "Gumi nepfumbamwe",
+        "options": [
+          "Gumi nepfumbamwe",
+          "Gumi nesere",
+          "Pfumbamwe",
+          "Makumi maviri"
+        ]
+      },
+      {
+        "id": "sn-k3c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Shona?",
+        "questionFr": "Comment dit-on « Dix-neuf » en shona ?",
+        "correctAnswer": "Gumi nepfumbamwe",
+        "options": [
+          "Gumi nenomwe",
+          "Gumi nepfumbamwe",
+          "Tese",
+          "Gumi nenhanhatu"
+        ],
+        "explain": "\"Gumi nepfumbamwe\" = Nineteen.",
+        "explainFr": "« Gumi nepfumbamwe » = Dix-neuf."
+      },
+      {
+        "id": "sn-k3c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Shona?",
+        "questionFr": "Comment dit-on « Vingt » en shona ?",
+        "correctAnswer": "Makumi maviri",
+        "options": [
+          "Gumi nenhanhatu",
+          "Tese",
+          "Makumi maviri",
+          "Gumi nesere"
+        ],
+        "explain": "\"Makumi maviri\" = two tens: twenty.",
+        "explainFr": "« Makumi maviri » = deux dizaines : vingt."
+      },
+      {
+        "id": "sn-k3c2-q13",
+        "type": "type-answer",
+        "question": "Type \"Eighteen\" in Shona",
+        "questionFr": "Écris « Dix-huit » en shona",
+        "correctAnswer": "Gumi nesere",
+        "explain": "\"Gumi nesere\" = Eighteen.",
+        "explainFr": "« Gumi nesere » = Dix-huit."
+      },
+      {
+        "id": "sn-k3c2-q14",
+        "type": "type-answer",
+        "question": "Type \"twenty\" in Shona.",
+        "questionFr": "Écris « vingt » en shona.",
+        "correctAnswer": "Makumi maviri"
+      },
+      {
+        "id": "sn-k3c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Shona?",
+        "questionFr": "Comment dit-on « Dix-sept » en shona ?",
+        "correctAnswer": "Gumi nenomwe",
+        "options": [
+          "Gumi nesere",
+          "Tese",
+          "Gumi nenhanhatu",
+          "Gumi nenomwe"
+        ],
+        "explain": "\"Gumi nenomwe\" = Seventeen.",
+        "explainFr": "« Gumi nenomwe » = Dix-sept."
+      },
+      {
+        "id": "sn-k3c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"All of us\" in Shona?",
+        "questionFr": "Comment dit-on « Nous tous » en shona ?",
+        "correctAnswer": "Tese",
+        "options": [
+          "Gumi nenomwe",
+          "Gumi nenhanhatu",
+          "Makumi maviri",
+          "Tese"
+        ],
+        "explain": "\"Tese\" = All of us.",
+        "explainFr": "« Tese » = Nous tous."
+      },
+      {
+        "id": "sn-k3c2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Shona?",
+        "questionFr": "Comment dit-on « Dix-huit » en shona ?",
+        "correctAnswer": "Gumi nesere",
+        "options": [
+          "Gumi nenomwe",
+          "Gumi nesere",
+          "Gumi nepfumbamwe",
+          "Tese"
+        ],
+        "explain": "\"Gumi nesere\" = Eighteen.",
+        "explainFr": "« Gumi nesere » = Dix-huit."
+      },
+      {
+        "id": "sn-k3c2-q18",
+        "type": "multiple-choice",
+        "question": "\"Tese tiri makumi maviri.\" How many are you?",
+        "questionFr": "« Tese tiri makumi maviri. » Combien êtes-vous ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "10",
+          "2"
+        ],
+        "explain": "\"Tese\" = all of us, \"tiri\" = we are.",
+        "explainFr": "« Tese » = nous tous, « tiri » = nous sommes."
+      },
+      {
+        "id": "sn-k3c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Shona?",
+        "questionFr": "Comment dit-on « Seize » en shona ?",
+        "correctAnswer": "Gumi nenhanhatu",
+        "options": [
+          "Makumi maviri",
+          "Gumi nepfumbamwe",
+          "Gumi nenhanhatu",
+          "Gumi nenomwe"
+        ],
+        "explain": "\"Gumi nenhanhatu\" = Sixteen.",
+        "explainFr": "« Gumi nenhanhatu » = Seize."
+      },
+      {
+        "id": "sn-k3c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Seventeen\" in Shona",
+        "questionFr": "Écris « Dix-sept » en shona",
+        "correctAnswer": "Gumi nenomwe",
+        "explain": "\"Gumi nenomwe\" = Seventeen.",
+        "explainFr": "« Gumi nenomwe » = Dix-sept."
+      }
+    ]
+  },
+  {
+    "id": "sn-k3c-3",
+    "stageId": "shona-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Une makore mangani? How old are you?",
+    "titleFr": "Une makore mangani ? Quel âge as-tu ?",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3c3-q1",
+        "type": "multiple-choice",
+        "question": "Tinashe: \"Une makore mangani?\" What does he ask?",
+        "questionFr": "Tinashe : « Une makore mangani ? » Que demande-t-il ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "How old are you?",
+          "What is your name?",
+          "Where do you live?",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Comment tu t'appelles ?",
+          "Où habites-tu ?",
+          "Combien ça coûte ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Une makore mangani?",
+          "reply": "Ndine makore gumi nemaviri!"
+        }
+      },
+      {
+        "id": "sn-k3c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Une makore mangani?\" mean?",
+        "questionFr": "Que veut dire « Une makore mangani? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "The younger one, small",
+          "Older brother or sister",
+          "Years",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Le plus jeune, petit",
+          "Grand frère, grande sœur",
+          "Ans",
+          "Quel âge as-tu ?"
+        ],
+        "explain": "\"Une makore mangani?\" = you have how many years?",
+        "explainFr": "« Une makore mangani ? » = tu as combien d'années ?"
+      },
+      {
+        "id": "sn-k3c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine makore\" mean?",
+        "questionFr": "Que veut dire « Ndine makore » ?",
+        "correctAnswer": "I am ... years old",
+        "options": [
+          "The younger one, small",
+          "How old are you?",
+          "Year",
+          "I am ... years old"
+        ],
+        "correctAnswerFr": "J'ai ... ans",
+        "optionsFr": [
+          "Le plus jeune, petit",
+          "Quel âge as-tu ?",
+          "Année",
+          "J'ai ... ans"
+        ],
+        "explain": "\"Ndine makore gumi\" = I am ten. With makore the number agrees: gumi nemaviri = 12.",
+        "explainFr": "« Ndine makore gumi » = j'ai dix ans. Avec makore le nombre s'accorde : gumi nemaviri = 12."
+      },
+      {
+        "id": "sn-k3c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Makore\" mean?",
+        "questionFr": "Que veut dire « Makore » ?",
+        "correctAnswer": "Years",
+        "options": [
+          "Older brother or sister",
+          "Years",
+          "I am ... years old",
+          "Year"
+        ],
+        "correctAnswerFr": "Ans",
+        "optionsFr": [
+          "Grand frère, grande sœur",
+          "Ans",
+          "J'ai ... ans",
+          "Année"
+        ],
+        "explain": "\"Makore\" = Years.",
+        "explainFr": "« Makore » = Ans."
+      },
+      {
+        "id": "sn-k3c3-q5",
+        "type": "multiple-choice",
+        "question": "Tinashe: \"Ndine makore gumi nemaviri.\" How old is he?",
+        "questionFr": "Tinashe : « Ndine makore gumi nemaviri. » Quel âge a-t-il ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "sn-k3c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gore\" mean?",
+        "questionFr": "Que veut dire « Gore » ?",
+        "correctAnswer": "Year",
+        "options": [
+          "Years",
+          "How old are you?",
+          "Year",
+          "The younger one, small"
+        ],
+        "correctAnswerFr": "Année",
+        "optionsFr": [
+          "Ans",
+          "Quel âge as-tu ?",
+          "Année",
+          "Le plus jeune, petit"
+        ],
+        "explain": "\"Gore\" = Year.",
+        "explainFr": "« Gore » = Année."
+      },
+      {
+        "id": "sn-k3c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mukoma\" mean?",
+        "questionFr": "Que veut dire « Mukoma » ?",
+        "correctAnswer": "Older brother or sister",
+        "options": [
+          "How old are you?",
+          "Years",
+          "The younger one, small",
+          "Older brother or sister"
+        ],
+        "correctAnswerFr": "Grand frère, grande sœur",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Ans",
+          "Le plus jeune, petit",
+          "Grand frère, grande sœur"
+        ],
+        "explain": "\"Mukoma\" = Older brother or sister.",
+        "explainFr": "« Mukoma » = Grand frère, grande sœur."
+      },
+      {
+        "id": "sn-k3c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mudiki\" mean?",
+        "questionFr": "Que veut dire « Mudiki » ?",
+        "correctAnswer": "The younger one, small",
+        "options": [
+          "I am ... years old",
+          "The younger one, small",
+          "Older brother or sister",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Le plus jeune, petit",
+        "optionsFr": [
+          "J'ai ... ans",
+          "Le plus jeune, petit",
+          "Grand frère, grande sœur",
+          "Quel âge as-tu ?"
+        ],
+        "explain": "\"Mudiki\" = The younger one, small.",
+        "explainFr": "« Mudiki » = Le plus jeune, petit."
+      },
+      {
+        "id": "sn-k3c3-q9",
+        "type": "type-answer",
+        "question": "Say you are ten years old.",
+        "questionFr": "Dis que tu as dix ans.",
+        "correctAnswer": "Ndine makore gumi"
+      },
+      {
+        "id": "sn-k3c3-q10",
+        "type": "type-answer",
+        "question": "Type \"How old are you?\" in Shona",
+        "questionFr": "Écris « Quel âge as-tu ? » en shona",
+        "correctAnswer": "Une makore mangani",
+        "explain": "\"Une makore mangani?\" = you have how many years?",
+        "explainFr": "« Une makore mangani ? » = tu as combien d'années ?"
+      },
+      {
+        "id": "sn-k3c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ... years old\" in Shona?",
+        "questionFr": "Comment dit-on « J'ai ... ans » en shona ?",
+        "correctAnswer": "Ndine makore",
+        "options": [
+          "Ndine makore",
+          "Gore",
+          "Makore",
+          "Mukoma"
+        ],
+        "explain": "\"Ndine makore gumi\" = I am ten. With makore the number agrees: gumi nemaviri = 12.",
+        "explainFr": "« Ndine makore gumi » = j'ai dix ans. Avec makore le nombre s'accorde : gumi nemaviri = 12."
+      },
+      {
+        "id": "sn-k3c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Years\" in Shona",
+        "questionFr": "Écris « Ans » en shona",
+        "correctAnswer": "Makore",
+        "explain": "\"Makore\" = Years.",
+        "explainFr": "« Makore » = Ans."
+      },
+      {
+        "id": "sn-k3c3-q13",
+        "type": "multiple-choice",
+        "question": "Rufaro is 14, Tinashe 12. Who is the \"mukoma\"?",
+        "questionFr": "Rufaro a 14 ans, Tinashe 12. Qui est le « mukoma » ?",
+        "correctAnswer": "Rufaro",
+        "options": [
+          "Rufaro",
+          "Tinashe",
+          "Both",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Rufaro",
+        "optionsFr": [
+          "Rufaro",
+          "Tinashe",
+          "Les deux",
+          "Personne"
+        ],
+        "explain": "\"Mukoma\" = the older one: Rufaro. Tinashe is the \"mudiki\", the younger one.",
+        "explainFr": "« Mukoma » = l'aînée : Rufaro. Tinashe est le « mudiki », le plus jeune."
+      },
+      {
+        "id": "sn-k3c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Years\" in Shona?",
+        "questionFr": "Comment dit-on « Ans » en shona ?",
+        "correctAnswer": "Makore",
+        "options": [
+          "Makore",
+          "Une makore mangani?",
+          "Mudiki",
+          "Gore"
+        ],
+        "explain": "\"Makore\" = Years.",
+        "explainFr": "« Makore » = Ans."
+      },
+      {
+        "id": "sn-k3c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Year\" in Shona?",
+        "questionFr": "Comment dit-on « Année » en shona ?",
+        "correctAnswer": "Gore",
+        "options": [
+          "Une makore mangani?",
+          "Mudiki",
+          "Gore",
+          "Makore"
+        ],
+        "explain": "\"Gore\" = Year.",
+        "explainFr": "« Gore » = Année."
+      },
+      {
+        "id": "sn-k3c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Shona?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en shona ?",
+        "correctAnswer": "Une makore mangani?",
+        "options": [
+          "Makore",
+          "Une makore mangani?",
+          "Gore",
+          "Mukoma"
+        ],
+        "explain": "\"Une makore mangani?\" = you have how many years?",
+        "explainFr": "« Une makore mangani ? » = tu as combien d'années ?"
+      },
+      {
+        "id": "sn-k3c3-q17",
+        "type": "multiple-choice",
+        "question": "Sekuru: \"Ndine makore makumi manomwe.\" Is he young?",
+        "questionFr": "Sekuru : « Ndine makore makumi manomwe. » Est-il jeune ?",
+        "correctAnswer": "No, he is 70",
+        "options": [
+          "No, he is 70",
+          "Yes, he is 7",
+          "Yes, he is 17",
+          "No, he is 20"
+        ],
+        "correctAnswerFr": "Non, il a 70 ans",
+        "optionsFr": [
+          "Non, il a 70 ans",
+          "Oui, il a 7 ans",
+          "Oui, il a 17 ans",
+          "Non, il a 20 ans"
+        ],
+        "explain": "\"Makumi manomwe\" = seven tens: seventy.",
+        "explainFr": "« Makumi manomwe » = sept dizaines : soixante-dix."
+      },
+      {
+        "id": "sn-k3c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older brother or sister\" in Shona?",
+        "questionFr": "Comment dit-on « Grand frère, grande sœur » en shona ?",
+        "correctAnswer": "Mukoma",
+        "options": [
+          "Gore",
+          "Ndine makore",
+          "Makore",
+          "Mukoma"
+        ],
+        "explain": "\"Mukoma\" = Older brother or sister.",
+        "explainFr": "« Mukoma » = Grand frère, grande sœur."
+      },
+      {
+        "id": "sn-k3c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"The younger one, small\" in Shona?",
+        "questionFr": "Comment dit-on « Le plus jeune, petit » en shona ?",
+        "correctAnswer": "Mudiki",
+        "options": [
+          "Ndine makore",
+          "Mudiki",
+          "Une makore mangani?",
+          "Mukoma"
+        ],
+        "explain": "\"Mudiki\" = The younger one, small.",
+        "explainFr": "« Mudiki » = Le plus jeune, petit."
+      },
+      {
+        "id": "sn-k3c3-q20",
+        "type": "type-answer",
+        "question": "Type \"I am ... years old\" in Shona",
+        "questionFr": "Écris « J'ai ... ans » en shona",
+        "correctAnswer": "Ndine makore",
+        "explain": "\"Ndine makore gumi\" = I am ten. With makore the number agrees: gumi nemaviri = 12.",
+        "explainFr": "« Ndine makore gumi » = j'ai dix ans. Avec makore le nombre s'accorde : gumi nemaviri = 12."
+      }
+    ]
+  },
+  {
+    "id": "sn-k3c-4",
+    "stageId": "shona-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Makorokoto! Birthdays",
+    "titleFr": "Makorokoto ! Les anniversaires",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3c4-q1",
+        "type": "multiple-choice",
+        "question": "Rufaro: \"Nhasi izuva rangu rekuzvarwa!\" What do you say?",
+        "questionFr": "Rufaro : « Nhasi izuva rangu rekuzvarwa ! » Que dis-tu ?",
+        "correctAnswer": "Makorokoto!",
+        "options": [
+          "Makorokoto!",
+          "Fambai zvakanaka!",
+          "Ndine urombo!",
+          "Nyararai!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Nhasi izuva rangu rekuzvarwa!",
+          "wave": true,
+          "reply": "Tatenda!"
+        }
+      },
+      {
+        "id": "sn-k3c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zuva rekuzvarwa\" mean?",
+        "questionFr": "Que veut dire « Zuva rekuzvarwa » ?",
+        "correctAnswer": "Birthday",
+        "options": [
+          "God bless you",
+          "Today is my birthday",
+          "Birthday",
+          "Congratulations"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Que Dieu te bénisse",
+          "Aujourd'hui c'est mon anniversaire",
+          "Anniversaire",
+          "Félicitations"
+        ],
+        "explain": "\"Zuva\" = day, \"rekuzvarwa\" = of being born.",
+        "explainFr": "« Zuva » = jour, « rekuzvarwa » = de la naissance."
+      },
+      {
+        "id": "sn-k3c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Makorokoto\" mean?",
+        "questionFr": "Que veut dire « Makorokoto » ?",
+        "correctAnswer": "Congratulations",
+        "options": [
+          "Birthday",
+          "Congratulations",
+          "God bless you",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Félicitations",
+        "optionsFr": [
+          "Anniversaire",
+          "Félicitations",
+          "Que Dieu te bénisse",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Makorokoto\" = congratulations: said at birthdays and for good news.",
+        "explainFr": "« Makorokoto » = félicitations : aux anniversaires et pour les bonnes nouvelles."
+      },
+      {
+        "id": "sn-k3c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mwari vakuropafadze\" mean?",
+        "questionFr": "Que veut dire « Mwari vakuropafadze » ?",
+        "correctAnswer": "God bless you",
+        "options": [
+          "Birthday",
+          "Gift",
+          "Congratulations",
+          "God bless you"
+        ],
+        "correctAnswerFr": "Que Dieu te bénisse",
+        "optionsFr": [
+          "Anniversaire",
+          "Cadeau",
+          "Félicitations",
+          "Que Dieu te bénisse"
+        ],
+        "explain": "\"Mwari vakuropafadze\" = may God bless you.",
+        "explainFr": "« Mwari vakuropafadze » = que Dieu te bénisse."
+      },
+      {
+        "id": "sn-k3c4-q5",
+        "type": "multiple-choice",
+        "question": "You give Rufaro a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Rufaro. Comment ça se dit ?",
+        "correctAnswer": "Chipo",
+        "options": [
+          "Chipo",
+          "Rufaro",
+          "Gore",
+          "Makore"
+        ]
+      },
+      {
+        "id": "sn-k3c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Chipo\" mean?",
+        "questionFr": "Que veut dire « Chipo » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Birthday",
+          "Congratulations",
+          "Gift",
+          "Joy"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Anniversaire",
+          "Félicitations",
+          "Cadeau",
+          "Joie"
+        ],
+        "explain": "\"Chipo\" = gift: it is also a name.",
+        "explainFr": "« Chipo » = cadeau : c'est aussi un prénom."
+      },
+      {
+        "id": "sn-k3c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Rufaro\" mean?",
+        "questionFr": "Que veut dire « Rufaro » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Birthday",
+          "Joy",
+          "God bless you",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Anniversaire",
+          "Joie",
+          "Que Dieu te bénisse",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Rufaro\" = joy: it is also a name, like our Rufaro.",
+        "explainFr": "« Rufaro » = la joie : c'est aussi un prénom, comme notre Rufaro."
+      },
+      {
+        "id": "sn-k3c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nhasi izuva rangu rekuzvarwa\" mean?",
+        "questionFr": "Que veut dire « Nhasi izuva rangu rekuzvarwa » ?",
+        "correctAnswer": "Today is my birthday",
+        "options": [
+          "Today is my birthday",
+          "Gift",
+          "God bless you",
+          "Joy"
+        ],
+        "correctAnswerFr": "Aujourd'hui c'est mon anniversaire",
+        "optionsFr": [
+          "Aujourd'hui c'est mon anniversaire",
+          "Cadeau",
+          "Que Dieu te bénisse",
+          "Joie"
+        ],
+        "explain": "\"Nhasi izuva rangu rekuzvarwa\" = Today is my birthday.",
+        "explainFr": "« Nhasi izuva rangu rekuzvarwa » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "sn-k3c4-q9",
+        "type": "multiple-choice",
+        "question": "Rufaro is 13 today. How does she say it?",
+        "questionFr": "Rufaro a 13 ans aujourd'hui. Comment le dit-elle ?",
+        "correctAnswer": "Ndine makore gumi nematatu",
+        "options": [
+          "Ndine makore gumi nematatu",
+          "Ndine makore matatu",
+          "Ndine makore makumi matatu",
+          "Ndine makore gumi"
+        ]
+      },
+      {
+        "id": "sn-k3c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"God bless you\" in Shona?",
+        "questionFr": "Comment dit-on « Que Dieu te bénisse » en shona ?",
+        "correctAnswer": "Mwari vakuropafadze",
+        "options": [
+          "Mwari vakuropafadze",
+          "Nhasi izuva rangu rekuzvarwa",
+          "Zuva rekuzvarwa",
+          "Makorokoto"
+        ],
+        "explain": "\"Mwari vakuropafadze\" = may God bless you.",
+        "explainFr": "« Mwari vakuropafadze » = que Dieu te bénisse."
+      },
+      {
+        "id": "sn-k3c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Shona?",
+        "questionFr": "Comment dit-on « Joie » en shona ?",
+        "correctAnswer": "Rufaro",
+        "options": [
+          "Makorokoto",
+          "Rufaro",
+          "Mwari vakuropafadze",
+          "Chipo"
+        ],
+        "explain": "\"Rufaro\" = joy: it is also a name, like our Rufaro.",
+        "explainFr": "« Rufaro » = la joie : c'est aussi un prénom, comme notre Rufaro."
+      },
+      {
+        "id": "sn-k3c4-q12",
+        "type": "type-answer",
+        "question": "Type \"God bless you\" in Shona",
+        "questionFr": "Écris « Que Dieu te bénisse » en shona",
+        "correctAnswer": "Mwari vakuropafadze",
+        "explain": "\"Mwari vakuropafadze\" = may God bless you.",
+        "explainFr": "« Mwari vakuropafadze » = que Dieu te bénisse."
+      },
+      {
+        "id": "sn-k3c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire chikafu, tiri kupemberera!\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire chikafu, tiri kupemberera! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "A birthday meal: bring the food (\"tiri kupemberera\" = we are celebrating).",
+        "explainFr": "Un repas d'anniversaire : apporte le repas (« tiri kupemberera » = on fait la fête).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire chikafu, tiri kupemberera!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k3c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today is my birthday\" in Shona?",
+        "questionFr": "Comment dit-on « Aujourd'hui c'est mon anniversaire » en shona ?",
+        "correctAnswer": "Nhasi izuva rangu rekuzvarwa",
+        "options": [
+          "Chipo",
+          "Nhasi izuva rangu rekuzvarwa",
+          "Mwari vakuropafadze",
+          "Zuva rekuzvarwa"
+        ],
+        "explain": "\"Nhasi izuva rangu rekuzvarwa\" = Today is my birthday.",
+        "explainFr": "« Nhasi izuva rangu rekuzvarwa » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "sn-k3c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Congratulations\" in Shona",
+        "questionFr": "Écris « Félicitations » en shona",
+        "correctAnswer": "Makorokoto",
+        "explain": "\"Makorokoto\" = congratulations: said at birthdays and for good news.",
+        "explainFr": "« Makorokoto » = félicitations : aux anniversaires et pour les bonnes nouvelles."
+      },
+      {
+        "id": "sn-k3c4-q16",
+        "type": "type-answer",
+        "question": "Type \"Birthday\" in Shona",
+        "questionFr": "Écris « Anniversaire » en shona",
+        "correctAnswer": "Zuva rekuzvarwa",
+        "explain": "\"Zuva\" = day, \"rekuzvarwa\" = of being born.",
+        "explainFr": "« Zuva » = jour, « rekuzvarwa » = de la naissance."
+      },
+      {
+        "id": "sn-k3c4-q17",
+        "type": "type-answer",
+        "question": "Congratulate Rufaro on her birthday.",
+        "questionFr": "Félicite Rufaro pour son anniversaire.",
+        "correctAnswer": "Makorokoto"
+      },
+      {
+        "id": "sn-k3c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birthday\" in Shona?",
+        "questionFr": "Comment dit-on « Anniversaire » en shona ?",
+        "correctAnswer": "Zuva rekuzvarwa",
+        "options": [
+          "Nhasi izuva rangu rekuzvarwa",
+          "Zuva rekuzvarwa",
+          "Mwari vakuropafadze",
+          "Chipo"
+        ],
+        "explain": "\"Zuva\" = day, \"rekuzvarwa\" = of being born.",
+        "explainFr": "« Zuva » = jour, « rekuzvarwa » = de la naissance."
+      },
+      {
+        "id": "sn-k3c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Shona?",
+        "questionFr": "Comment dit-on « Cadeau » en shona ?",
+        "correctAnswer": "Chipo",
+        "options": [
+          "Makorokoto",
+          "Mwari vakuropafadze",
+          "Nhasi izuva rangu rekuzvarwa",
+          "Chipo"
+        ],
+        "explain": "\"Chipo\" = gift: it is also a name.",
+        "explainFr": "« Chipo » = cadeau : c'est aussi un prénom."
+      },
+      {
+        "id": "sn-k3c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Congratulations\" in Shona?",
+        "questionFr": "Comment dit-on « Félicitations » en shona ?",
+        "correctAnswer": "Makorokoto",
+        "options": [
+          "Makorokoto",
+          "Chipo",
+          "Nhasi izuva rangu rekuzvarwa",
+          "Mwari vakuropafadze"
+        ],
+        "explain": "\"Makorokoto\" = congratulations: said at birthdays and for good news.",
+        "explainFr": "« Makorokoto » = félicitations : aux anniversaires et pour les bonnes nouvelles."
+      }
+    ]
+  },
+  {
+    "id": "sn-k3c-5",
+    "stageId": "shona-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the numbers chest",
+    "titleFr": "Révision : le coffre des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi nemana\" mean?",
+        "questionFr": "Que veut dire « Gumi nemana » ?",
+        "correctAnswer": "Fourteen",
+        "options": [
+          "Twelve",
+          "Thirteen",
+          "Eleven",
+          "Fourteen"
+        ],
+        "correctAnswerFr": "Quatorze",
+        "optionsFr": [
+          "Douze",
+          "Treize",
+          "Onze",
+          "Quatorze"
+        ],
+        "explain": "\"Gumi nemana\" = Fourteen.",
+        "explainFr": "« Gumi nemana » = Quatorze."
+      },
+      {
+        "id": "sn-k3c5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine makore\" mean?",
+        "questionFr": "Que veut dire « Ndine makore » ?",
+        "correctAnswer": "I am ... years old",
+        "options": [
+          "The younger one, small",
+          "How old are you?",
+          "Year",
+          "I am ... years old"
+        ],
+        "correctAnswerFr": "J'ai ... ans",
+        "optionsFr": [
+          "Le plus jeune, petit",
+          "Quel âge as-tu ?",
+          "Année",
+          "J'ai ... ans"
+        ],
+        "explain": "\"Ndine makore gumi\" = I am ten. With makore the number agrees: gumi nemaviri = 12.",
+        "explainFr": "« Ndine makore gumi » = j'ai dix ans. Avec makore le nombre s'accorde : gumi nemaviri = 12."
+      },
+      {
+        "id": "sn-k3c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi nepfumbamwe\" mean?",
+        "questionFr": "Que veut dire « Gumi nepfumbamwe » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "All of us",
+          "Nineteen",
+          "Sixteen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Nous tous",
+          "Dix-neuf",
+          "Seize",
+          "Vingt"
+        ],
+        "explain": "\"Gumi nepfumbamwe\" = Nineteen.",
+        "explainFr": "« Gumi nepfumbamwe » = Dix-neuf."
+      },
+      {
+        "id": "sn-k3c5-q4",
+        "type": "multiple-choice",
+        "question": "Do what Rufaro asks: \"Ndiunzire chikafu, tiri kupemberera!\"",
+        "questionFr": "Fais ce que demande Rufaro : « Ndiunzire chikafu, tiri kupemberera! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "A birthday meal: bring the food (\"tiri kupemberera\" = we are celebrating).",
+        "explainFr": "Un repas d'anniversaire : apporte le repas (« tiri kupemberera » = on fait la fête).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire chikafu, tiri kupemberera!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sn-k3c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi maviri\" mean?",
+        "questionFr": "Que veut dire « Makumi maviri » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Twenty",
+          "Eighteen",
+          "Seventeen",
+          "All of us"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Vingt",
+          "Dix-huit",
+          "Dix-sept",
+          "Nous tous"
+        ],
+        "explain": "\"Makumi maviri\" = two tens: twenty.",
+        "explainFr": "« Makumi maviri » = deux dizaines : vingt."
+      },
+      {
+        "id": "sn-k3c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi nenhanhatu\" mean?",
+        "questionFr": "Que veut dire « Gumi nenhanhatu » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Sixteen",
+          "Eighteen",
+          "Nineteen",
+          "All of us"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Seize",
+          "Dix-huit",
+          "Dix-neuf",
+          "Nous tous"
+        ],
+        "explain": "\"Gumi nenhanhatu\" = Sixteen.",
+        "explainFr": "« Gumi nenhanhatu » = Seize."
+      },
+      {
+        "id": "sn-k3c5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today is my birthday\" in Shona?",
+        "questionFr": "Comment dit-on « Aujourd'hui c'est mon anniversaire » en shona ?",
+        "correctAnswer": "Nhasi izuva rangu rekuzvarwa",
+        "options": [
+          "Chipo",
+          "Nhasi izuva rangu rekuzvarwa",
+          "Mwari vakuropafadze",
+          "Zuva rekuzvarwa"
+        ],
+        "explain": "\"Nhasi izuva rangu rekuzvarwa\" = Today is my birthday.",
+        "explainFr": "« Nhasi izuva rangu rekuzvarwa » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "sn-k3c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"The younger one, small\" in Shona?",
+        "questionFr": "Comment dit-on « Le plus jeune, petit » en shona ?",
+        "correctAnswer": "Mudiki",
+        "options": [
+          "Ndine makore",
+          "Mudiki",
+          "Une makore mangani?",
+          "Mukoma"
+        ],
+        "explain": "\"Mudiki\" = The younger one, small.",
+        "explainFr": "« Mudiki » = Le plus jeune, petit."
+      },
+      {
+        "id": "sn-k3c5-q9",
+        "type": "type-answer",
+        "question": "Type \"God bless you\" in Shona",
+        "questionFr": "Écris « Que Dieu te bénisse » en shona",
+        "correctAnswer": "Mwari vakuropafadze",
+        "explain": "\"Mwari vakuropafadze\" = may God bless you.",
+        "explainFr": "« Mwari vakuropafadze » = que Dieu te bénisse."
+      },
+      {
+        "id": "sn-k3c5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Mukoma\" mean?",
+        "questionFr": "Que veut dire « Mukoma » ?",
+        "correctAnswer": "Older brother or sister",
+        "options": [
+          "How old are you?",
+          "Years",
+          "The younger one, small",
+          "Older brother or sister"
+        ],
+        "correctAnswerFr": "Grand frère, grande sœur",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Ans",
+          "Le plus jeune, petit",
+          "Grand frère, grande sœur"
+        ],
+        "explain": "\"Mukoma\" = Older brother or sister.",
+        "explainFr": "« Mukoma » = Grand frère, grande sœur."
+      },
+      {
+        "id": "sn-k3c5-q11",
+        "type": "type-answer",
+        "question": "Type \"twenty\" in Shona.",
+        "questionFr": "Écris « vingt » en shona.",
+        "correctAnswer": "Makumi maviri"
+      },
+      {
+        "id": "sn-k3c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Shona?",
+        "questionFr": "Comment dit-on « Huit » en shona ?",
+        "correctAnswer": "Sere",
+        "options": [
+          "Sere",
+          "Gumi neshanu",
+          "Gumi nenhatu",
+          "Gumi nemana"
+        ],
+        "explain": "\"Sere\" = Eight.",
+        "explainFr": "« Sere » = Huit."
+      },
+      {
+        "id": "sn-k3c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Une makore mangani?\" mean?",
+        "questionFr": "Que veut dire « Une makore mangani? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "The younger one, small",
+          "Older brother or sister",
+          "Years",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Le plus jeune, petit",
+          "Grand frère, grande sœur",
+          "Ans",
+          "Quel âge as-tu ?"
+        ],
+        "explain": "\"Une makore mangani?\" = you have how many years?",
+        "explainFr": "« Une makore mangani ? » = tu as combien d'années ?"
+      },
+      {
+        "id": "sn-k3c5-q14",
+        "type": "multiple-choice",
+        "question": "How is \"eleven\" made in Shona?",
+        "questionFr": "Comment se forme « onze » en shona ?",
+        "correctAnswer": "Ten and one: gumi nerimwe",
+        "options": [
+          "Ten and one: gumi nerimwe",
+          "Two fives",
+          "A new word",
+          "Twenty minus nine"
+        ],
+        "correctAnswerFr": "Dix et un : gumi nerimwe",
+        "optionsFr": [
+          "Dix et un : gumi nerimwe",
+          "Deux cinq",
+          "Un mot nouveau",
+          "Vingt moins neuf"
+        ]
+      },
+      {
+        "id": "sn-k3c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Shona?",
+        "questionFr": "Comment dit-on « Dix-neuf » en shona ?",
+        "correctAnswer": "Gumi nepfumbamwe",
+        "options": [
+          "Gumi nenomwe",
+          "Gumi nepfumbamwe",
+          "Tese",
+          "Gumi nenhanhatu"
+        ],
+        "explain": "\"Gumi nepfumbamwe\" = Nineteen.",
+        "explainFr": "« Gumi nepfumbamwe » = Dix-neuf."
+      },
+      {
+        "id": "sn-k3c5-q16",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Ndiunzire ndiro gumi.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Ndiunzire ndiro gumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates: a big family!",
+        "explainFr": "Dix assiettes : une grande famille !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire ndiro gumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k3c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Sere\" mean?",
+        "questionFr": "Que veut dire « Sere » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Fourteen",
+          "Fifteen",
+          "Eight",
+          "Thirteen"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Quatorze",
+          "Quinze",
+          "Huit",
+          "Treize"
+        ],
+        "explain": "\"Sere\" = Eight.",
+        "explainFr": "« Sere » = Huit."
+      },
+      {
+        "id": "sn-k3c5-q18",
+        "type": "type-answer",
+        "question": "Type \"Birthday\" in Shona",
+        "questionFr": "Écris « Anniversaire » en shona",
+        "correctAnswer": "Zuva rekuzvarwa",
+        "explain": "\"Zuva\" = day, \"rekuzvarwa\" = of being born.",
+        "explainFr": "« Zuva » = jour, « rekuzvarwa » = de la naissance."
+      },
+      {
+        "id": "sn-k3c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"God bless you\" in Shona?",
+        "questionFr": "Comment dit-on « Que Dieu te bénisse » en shona ?",
+        "correctAnswer": "Mwari vakuropafadze",
+        "options": [
+          "Mwari vakuropafadze",
+          "Nhasi izuva rangu rekuzvarwa",
+          "Zuva rekuzvarwa",
+          "Makorokoto"
+        ],
+        "explain": "\"Mwari vakuropafadze\" = may God bless you.",
+        "explainFr": "« Mwari vakuropafadze » = que Dieu te bénisse."
+      },
+      {
+        "id": "sn-k3c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Years\" in Shona?",
+        "questionFr": "Comment dit-on « Ans » en shona ?",
+        "correctAnswer": "Makore",
+        "options": [
+          "Makore",
+          "Une makore mangani?",
+          "Mudiki",
+          "Gore"
+        ],
+        "explain": "\"Makore\" = Years.",
+        "explainFr": "« Makore » = Ans."
+      }
+    ]
+  },
+  {
+    "id": "sn-k3c-6",
+    "stageId": "shona-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Rufaro's birthday",
+    "titleFr": "L'anniversaire de Rufaro",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3c6-q1",
+        "type": "multiple-choice",
+        "question": "Rufaro's birthday party. Tinashe asks her \"Une makore mangani?\" She is 13. What does she say?",
+        "questionFr": "La fête de Rufaro. Tinashe lui demande « Une makore mangani ? » Elle a 13 ans. Que dit-elle ?",
+        "correctAnswer": "Ndine makore gumi nematatu",
+        "options": [
+          "Ndine makore gumi nematatu",
+          "Ndine makore gumi nematanhatu",
+          "Ndine makore makumi maviri",
+          "Handizivi"
+        ]
+      },
+      {
+        "id": "sn-k3c6-q2",
+        "type": "multiple-choice",
+        "question": "What is \"gumi nembiri\"?",
+        "questionFr": "Que vaut « gumi nembiri » ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "sn-k3c6-q3",
+        "type": "type-answer",
+        "question": "Type \"Congratulations\" in Shona",
+        "questionFr": "Écris « Félicitations » en shona",
+        "correctAnswer": "Makorokoto",
+        "explain": "\"Makorokoto\" = congratulations: said at birthdays and for good news.",
+        "explainFr": "« Makorokoto » = félicitations : aux anniversaires et pour les bonnes nouvelles."
+      },
+      {
+        "id": "sn-k3c6-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nhasi izuva rangu rekuzvarwa\" mean?",
+        "questionFr": "Que veut dire « Nhasi izuva rangu rekuzvarwa » ?",
+        "correctAnswer": "Today is my birthday",
+        "options": [
+          "Today is my birthday",
+          "Gift",
+          "God bless you",
+          "Joy"
+        ],
+        "correctAnswerFr": "Aujourd'hui c'est mon anniversaire",
+        "optionsFr": [
+          "Aujourd'hui c'est mon anniversaire",
+          "Cadeau",
+          "Que Dieu te bénisse",
+          "Joie"
+        ],
+        "explain": "\"Nhasi izuva rangu rekuzvarwa\" = Today is my birthday.",
+        "explainFr": "« Nhasi izuva rangu rekuzvarwa » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "sn-k3c6-q5",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Ndiunzire ndiro gumi.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Ndiunzire ndiro gumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire ndiro gumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k3c6-q6",
+        "type": "type-answer",
+        "question": "Type \"Twelve\" in Shona",
+        "questionFr": "Écris « Douze » en shona",
+        "correctAnswer": "Gumi nembiri",
+        "explain": "\"Gumi nembiri\" = Twelve.",
+        "explainFr": "« Gumi nembiri » = Douze."
+      },
+      {
+        "id": "sn-k3c6-q7",
+        "type": "type-answer",
+        "question": "Type \"How old are you?\" in Shona",
+        "questionFr": "Écris « Quel âge as-tu ? » en shona",
+        "correctAnswer": "Une makore mangani",
+        "explain": "\"Une makore mangani?\" = you have how many years?",
+        "explainFr": "« Une makore mangani ? » = tu as combien d'années ?"
+      },
+      {
+        "id": "sn-k3c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndine makore\" mean?",
+        "questionFr": "Que veut dire « Ndine makore » ?",
+        "correctAnswer": "I am ... years old",
+        "options": [
+          "The younger one, small",
+          "How old are you?",
+          "Year",
+          "I am ... years old"
+        ],
+        "correctAnswerFr": "J'ai ... ans",
+        "optionsFr": [
+          "Le plus jeune, petit",
+          "Quel âge as-tu ?",
+          "Année",
+          "J'ai ... ans"
+        ],
+        "explain": "\"Ndine makore gumi\" = I am ten. With makore the number agrees: gumi nemaviri = 12.",
+        "explainFr": "« Ndine makore gumi » = j'ai dix ans. Avec makore le nombre s'accorde : gumi nemaviri = 12."
+      },
+      {
+        "id": "sn-k3c6-q9",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Ndipe mabhanana masere.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Ndipe mabhanana masere. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight bananas for the party.",
+        "explainFr": "Huit bananes pour la fête.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipe mabhanana masere.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sn-k3c6-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Shona?",
+        "questionFr": "Comment dit-on « Dix-sept » en shona ?",
+        "correctAnswer": "Gumi nenomwe",
+        "options": [
+          "Gumi nesere",
+          "Tese",
+          "Gumi nenhanhatu",
+          "Gumi nenomwe"
+        ],
+        "explain": "\"Gumi nenomwe\" = Seventeen.",
+        "explainFr": "« Gumi nenomwe » = Dix-sept."
+      },
+      {
+        "id": "sn-k3c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fourteen\" in Shona?",
+        "questionFr": "Comment dit-on « Quatorze » en shona ?",
+        "correctAnswer": "Gumi nemana",
+        "options": [
+          "Sere",
+          "Gumi nembiri",
+          "Gumi nemana",
+          "Gumi neshanu"
+        ],
+        "explain": "\"Gumi nemana\" = Fourteen.",
+        "explainFr": "« Gumi nemana » = Quatorze."
+      },
+      {
+        "id": "sn-k3c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today is my birthday\" in Shona?",
+        "questionFr": "Comment dit-on « Aujourd'hui c'est mon anniversaire » en shona ?",
+        "correctAnswer": "Nhasi izuva rangu rekuzvarwa",
+        "options": [
+          "Chipo",
+          "Nhasi izuva rangu rekuzvarwa",
+          "Mwari vakuropafadze",
+          "Zuva rekuzvarwa"
+        ],
+        "explain": "\"Nhasi izuva rangu rekuzvarwa\" = Today is my birthday.",
+        "explainFr": "« Nhasi izuva rangu rekuzvarwa » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "sn-k3c6-q13",
+        "type": "multiple-choice",
+        "question": "Everyone sings for Rufaro. What do they say?",
+        "questionFr": "Tout le monde chante pour Rufaro. Que disent-ils ?",
+        "correctAnswer": "Makorokoto",
+        "options": [
+          "Makorokoto",
+          "Fambai zvakanaka",
+          "Chisarai zvakanaka",
+          "Ndine urombo"
+        ]
+      },
+      {
+        "id": "sn-k3c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Mukoma\" mean?",
+        "questionFr": "Que veut dire « Mukoma » ?",
+        "correctAnswer": "Older brother or sister",
+        "options": [
+          "How old are you?",
+          "Years",
+          "The younger one, small",
+          "Older brother or sister"
+        ],
+        "correctAnswerFr": "Grand frère, grande sœur",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Ans",
+          "Le plus jeune, petit",
+          "Grand frère, grande sœur"
+        ],
+        "explain": "\"Mukoma\" = Older brother or sister.",
+        "explainFr": "« Mukoma » = Grand frère, grande sœur."
+      },
+      {
+        "id": "sn-k3c6-q15",
+        "type": "multiple-choice",
+        "question": "Rufaro is 13 today. How does she say it?",
+        "questionFr": "Rufaro a 13 ans aujourd'hui. Comment le dit-elle ?",
+        "correctAnswer": "Ndine makore gumi nematatu",
+        "options": [
+          "Ndine makore gumi nematatu",
+          "Ndine makore matatu",
+          "Ndine makore makumi matatu",
+          "Ndine makore gumi"
+        ]
+      },
+      {
+        "id": "sn-k3c6-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Une makore mangani?\" mean?",
+        "questionFr": "Que veut dire « Une makore mangani? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "The younger one, small",
+          "Older brother or sister",
+          "Years",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Le plus jeune, petit",
+          "Grand frère, grande sœur",
+          "Ans",
+          "Quel âge as-tu ?"
+        ],
+        "explain": "\"Une makore mangani?\" = you have how many years?",
+        "explainFr": "« Une makore mangani ? » = tu as combien d'années ?"
+      },
+      {
+        "id": "sn-k3c6-q17",
+        "type": "multiple-choice",
+        "question": "20 friends come. How many?",
+        "questionFr": "20 amis viennent. Combien ?",
+        "correctAnswer": "Makumi maviri",
+        "options": [
+          "Makumi maviri",
+          "Gumi nembiri",
+          "Gumi",
+          "Gumi neshanu"
+        ]
+      },
+      {
+        "id": "sn-k3c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Makore\" mean?",
+        "questionFr": "Que veut dire « Makore » ?",
+        "correctAnswer": "Years",
+        "options": [
+          "Older brother or sister",
+          "Years",
+          "I am ... years old",
+          "Year"
+        ],
+        "correctAnswerFr": "Ans",
+        "optionsFr": [
+          "Grand frère, grande sœur",
+          "Ans",
+          "J'ai ... ans",
+          "Année"
+        ],
+        "explain": "\"Makore\" = Years.",
+        "explainFr": "« Makore » = Ans."
+      },
+      {
+        "id": "sn-k3c6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi nemana\" mean?",
+        "questionFr": "Que veut dire « Gumi nemana » ?",
+        "correctAnswer": "Fourteen",
+        "options": [
+          "Twelve",
+          "Thirteen",
+          "Eleven",
+          "Fourteen"
+        ],
+        "correctAnswerFr": "Quatorze",
+        "optionsFr": [
+          "Douze",
+          "Treize",
+          "Onze",
+          "Quatorze"
+        ],
+        "explain": "\"Gumi nemana\" = Fourteen.",
+        "explainFr": "« Gumi nemana » = Quatorze."
+      },
+      {
+        "id": "sn-k3c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Shona?",
+        "questionFr": "Comment dit-on « Huit » en shona ?",
+        "correctAnswer": "Sere",
+        "options": [
+          "Sere",
+          "Gumi neshanu",
+          "Gumi nenhatu",
+          "Gumi nemana"
+        ],
+        "explain": "\"Sere\" = Eight.",
+        "explainFr": "« Sere » = Huit."
+      }
+    ]
+  },
+  {
+    "id": "sn-k3c-7",
+    "stageId": "shona-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The numbers test",
+    "titleFr": "L'épreuve des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sn-k3c7-q1",
+        "type": "multiple-choice",
+        "question": "The numbers test. The teacher writes 15. What is it?",
+        "questionFr": "L'épreuve des nombres. L'enseignant écrit 15. Qu'est-ce que c'est ?",
+        "correctAnswer": "Gumi neshanu",
+        "options": [
+          "Gumi neshanu",
+          "Gumi nemana",
+          "Shanu",
+          "Makumi maviri"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Iyi inhamba ipi?"
+        }
+      },
+      {
+        "id": "sn-k3c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Shona?",
+        "questionFr": "Comment dit-on « Cadeau » en shona ?",
+        "correctAnswer": "Chipo",
+        "options": [
+          "Makorokoto",
+          "Mwari vakuropafadze",
+          "Nhasi izuva rangu rekuzvarwa",
+          "Chipo"
+        ],
+        "explain": "\"Chipo\" = gift: it is also a name.",
+        "explainFr": "« Chipo » = cadeau : c'est aussi un prénom."
+      },
+      {
+        "id": "sn-k3c7-m2",
+        "type": "multiple-choice",
+        "question": "What is \"gumi nembiri\"?",
+        "questionFr": "Que vaut « gumi nembiri » ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "sn-k3c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"The younger one, small\" in Shona?",
+        "questionFr": "Comment dit-on « Le plus jeune, petit » en shona ?",
+        "correctAnswer": "Mudiki",
+        "options": [
+          "Ndine makore",
+          "Mudiki",
+          "Une makore mangani?",
+          "Mukoma"
+        ],
+        "explain": "\"Mudiki\" = The younger one, small.",
+        "explainFr": "« Mudiki » = Le plus jeune, petit."
+      },
+      {
+        "id": "sn-k3c7-m4",
+        "type": "type-answer",
+        "question": "Type \"Thirteen\" in Shona",
+        "questionFr": "Écris « Treize » en shona",
+        "correctAnswer": "Gumi nenhatu",
+        "explain": "\"Gumi nenhatu\" = Thirteen.",
+        "explainFr": "« Gumi nenhatu » = Treize."
+      },
+      {
+        "id": "sn-k3c7-m5",
+        "type": "type-answer",
+        "question": "Type \"How old are you?\" in Shona",
+        "questionFr": "Écris « Quel âge as-tu ? » en shona",
+        "correctAnswer": "Une makore mangani",
+        "explain": "\"Une makore mangani?\" = you have how many years?",
+        "explainFr": "« Une makore mangani ? » = tu as combien d'années ?"
+      },
+      {
+        "id": "sn-k3c7-m6",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Ndiunzire ndiro gumi.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Ndiunzire ndiro gumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndiunzire ndiro gumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "sn-k3c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Congratulations\" in Shona?",
+        "questionFr": "Comment dit-on « Félicitations » en shona ?",
+        "correctAnswer": "Makorokoto",
+        "options": [
+          "Makorokoto",
+          "Chipo",
+          "Nhasi izuva rangu rekuzvarwa",
+          "Mwari vakuropafadze"
+        ],
+        "explain": "\"Makorokoto\" = congratulations: said at birthdays and for good news.",
+        "explainFr": "« Makorokoto » = félicitations : aux anniversaires et pour les bonnes nouvelles."
+      },
+      {
+        "id": "sn-k3c7-m8",
+        "type": "type-answer",
+        "question": "Type \"Birthday\" in Shona",
+        "questionFr": "Écris « Anniversaire » en shona",
+        "correctAnswer": "Zuva rekuzvarwa",
+        "explain": "\"Zuva\" = day, \"rekuzvarwa\" = of being born.",
+        "explainFr": "« Zuva » = jour, « rekuzvarwa » = de la naissance."
+      },
+      {
+        "id": "sn-k3c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Shona?",
+        "questionFr": "Comment dit-on « Quinze » en shona ?",
+        "correctAnswer": "Gumi neshanu",
+        "options": [
+          "Gumi nenhatu",
+          "Gumi nerimwe",
+          "Gumi nemana",
+          "Gumi neshanu"
+        ],
+        "explain": "\"Gumi neshanu\" = Fifteen.",
+        "explainFr": "« Gumi neshanu » = Quinze."
+      },
+      {
+        "id": "sn-k3c7-m10",
+        "type": "multiple-choice",
+        "question": "Rufaro asks: \"Ndipe mabhanana masere.\" Give the right number.",
+        "questionFr": "Rufaro demande : « Ndipe mabhanana masere. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight bananas for the party.",
+        "explainFr": "Huit bananes pour la fête.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipe mabhanana masere.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "sn-k3c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi nembiri\" mean?",
+        "questionFr": "Que veut dire « Gumi nembiri » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Eight",
+          "Twelve",
+          "Fourteen",
+          "Thirteen"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Huit",
+          "Douze",
+          "Quatorze",
+          "Treize"
+        ],
+        "explain": "\"Gumi nembiri\" = Twelve.",
+        "explainFr": "« Gumi nembiri » = Douze."
+      },
+      {
+        "id": "sn-k3c7-m12",
+        "type": "type-answer",
+        "question": "Type \"Congratulations\" in Shona",
+        "questionFr": "Écris « Félicitations » en shona",
+        "correctAnswer": "Makorokoto",
+        "explain": "\"Makorokoto\" = congratulations: said at birthdays and for good news.",
+        "explainFr": "« Makorokoto » = félicitations : aux anniversaires et pour les bonnes nouvelles."
+      },
+      {
+        "id": "sn-k3c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older brother or sister\" in Shona?",
+        "questionFr": "Comment dit-on « Grand frère, grande sœur » en shona ?",
+        "correctAnswer": "Mukoma",
+        "options": [
+          "Gore",
+          "Ndine makore",
+          "Makore",
+          "Mukoma"
+        ],
+        "explain": "\"Mukoma\" = Older brother or sister.",
+        "explainFr": "« Mukoma » = Grand frère, grande sœur."
+      },
+      {
+        "id": "sn-k3c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Shona?",
+        "questionFr": "Comment dit-on « Dix-neuf » en shona ?",
+        "correctAnswer": "Gumi nepfumbamwe",
+        "options": [
+          "Gumi nenomwe",
+          "Gumi nepfumbamwe",
+          "Tese",
+          "Gumi nenhanhatu"
+        ],
+        "explain": "\"Gumi nepfumbamwe\" = Nineteen.",
+        "explainFr": "« Gumi nepfumbamwe » = Dix-neuf."
+      },
+      {
+        "id": "sn-k3c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Gumi nesere\" mean?",
+        "questionFr": "Que veut dire « Gumi nesere » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Twenty",
+          "All of us",
+          "Eighteen",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Vingt",
+          "Nous tous",
+          "Dix-huit",
+          "Dix-sept"
+        ],
+        "explain": "\"Gumi nesere\" = Eighteen.",
+        "explainFr": "« Gumi nesere » = Dix-huit."
+      },
+      {
+        "id": "sn-k3c7-m16",
+        "type": "multiple-choice",
+        "question": "Which number is \"makumi maviri\"?",
+        "questionFr": "Quel nombre est « makumi maviri » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "10"
+        ]
+      },
+      {
+        "id": "sn-k3c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Mudiki\" mean?",
+        "questionFr": "Que veut dire « Mudiki » ?",
+        "correctAnswer": "The younger one, small",
+        "options": [
+          "I am ... years old",
+          "The younger one, small",
+          "Older brother or sister",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Le plus jeune, petit",
+        "optionsFr": [
+          "J'ai ... ans",
+          "Le plus jeune, petit",
+          "Grand frère, grande sœur",
+          "Quel âge as-tu ?"
+        ],
+        "explain": "\"Mudiki\" = The younger one, small.",
+        "explainFr": "« Mudiki » = Le plus jeune, petit."
+      },
+      {
+        "id": "sn-k3c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Shona?",
+        "questionFr": "Comment dit-on « Dix-huit » en shona ?",
+        "correctAnswer": "Gumi nesere",
+        "options": [
+          "Gumi nenomwe",
+          "Gumi nesere",
+          "Gumi nepfumbamwe",
+          "Tese"
+        ],
+        "explain": "\"Gumi nesere\" = Eighteen.",
+        "explainFr": "« Gumi nesere » = Dix-huit."
+      },
+      {
+        "id": "sn-k3c7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Unoziva kuverenga!\" What does he say?",
+        "questionFr": "L'enseignant : « Unoziva kuverenga ! » Que dit-il ?",
+        "correctAnswer": "You know how to count!",
+        "options": [
+          "You know how to count!",
+          "You are hungry!",
+          "Go home!",
+          "Close the book!"
+        ],
+        "correctAnswerFr": "Tu sais compter !",
+        "optionsFr": [
+          "Tu sais compter !",
+          "Tu as faim !",
+          "Rentre !",
+          "Ferme le livre !"
+        ],
+        "explain": "\"Kuverenga\" = to count (and to read).",
+        "explainFr": "« Kuverenga » = compter (et lire).",
+        "talk": {
+          "who": "elder",
+          "line": "Unoziva kuverenga!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-3
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
