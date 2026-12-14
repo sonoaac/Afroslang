@@ -38,3 +38,7 @@ Every non-Nigerian language must swap it in its `<lang>_village_src.py` (Swahili
 Zulu = South Africa, Twi = Ghana, Lingala = DR Congo, Shona = Zimbabwe, Chichewa = Malawi, Wolof = Senegal,
 Somali = Somalia, Mooré = Burkina Faso, Amharic = Ethiopia, Arabic (Egyptian) = Egypt, Berber = Morocco.
 Hausa / Yoruba = Nigeria (correct as is). Check every reused render for other country marks (money, signs) too.
+
+## Progress
+- 12/14: Hausa, Swahili, Zulu, Twi and Lingala are at full Igbo depth (147 lessons, town map with the right flag,
+  backdrops, 4 dishes in stage 6, titles). Next: Shona (Zimbabwe flag).
