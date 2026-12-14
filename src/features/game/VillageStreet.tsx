@@ -14,6 +14,7 @@ import { openChest, recordEncounter, useGame, currentTitle, TITLES, stars } from
 import { sfxChest, sfxPop, sfxRight, sfxWrong } from './sfx';
 import { MarketStall } from '../avatar/MarketStall';
 import './VillageStreet.css';
+import { Ico } from '@/components/ui/Ico';
 
 interface Props {
   languageId: string;
@@ -110,8 +111,8 @@ export function VillageStreet({ languageId, cast, lessons, isEnglish, isLessonCo
         </button>
         <div className="vs-chips">
           <span className="vs-chip vs-chip--title" title={en ? 'Your title' : 'Ton titre'}>🏷️ {title[0]}<small>{en ? title[1] : title[2]}</small></span>
-          <button className="vs-chip" onClick={onOpenAlbum}>📖 {wordCount}<small>{en ? 'words' : 'mots'}</small></button>
-          <button className={`vs-chip${claimable ? ' vs-chip--hot' : ''}`} onClick={onOpenQuests}>⭐ {claimable || game.quests.filter(q => q.claimed).length + '/' + game.quests.length}<small>{en ? 'quests' : 'quêtes'}</small></button>
+          <button className="vs-chip" onClick={onOpenAlbum}><Ico name="book" /> {wordCount}<small>{en ? 'words' : 'mots'}</small></button>
+          <button className={`vs-chip${claimable ? ' vs-chip--hot' : ''}`} onClick={onOpenQuests}><Ico name="star" /> {claimable || game.quests.filter(q => q.claimed).length + '/' + game.quests.length}<small>{en ? 'quests' : 'quêtes'}</small></button>
         </div>
       </div>
 
@@ -150,7 +151,7 @@ export function VillageStreet({ languageId, cast, lessons, isEnglish, isLessonCo
               <span className="vs-patch" />
               <img className="vs-sprite" src={src} alt="" draggable={false} />
               <span className="vs-name">
-                {state === 'locked' && '🔒 '}{stop.name}
+                {state === 'locked' && <><Ico name="lock" size="1.05em" /> </>}{stop.name}
                 {stop.friend && <span className="vs-hearts">{'♥'.repeat(hearts)}{'♡'.repeat(3 - hearts)}</span>}
               </span>
               <span className="vs-num">{i + 1}</span>
@@ -193,7 +194,7 @@ export function VillageStreet({ languageId, cast, lessons, isEnglish, isLessonCo
                   {done ? (en ? 'Play again' : 'Rejouer') : stop.kind === 'chest' ? (en ? 'Start the revision' : 'Commencer la révision') : (en ? `Help ${stop.name}` : `Aider ${stop.name}`)} →
                 </button>
               ) : (
-                <p className="vs-locked">🔒 {en ? `First help ${beforeStop?.name ?? 'the one before'}.` : `Aide d'abord ${beforeStop?.name ?? "la personne d'avant"}.`}</p>
+                <p className="vs-locked"><Ico name="lock" /> {en ? `First help ${beforeStop?.name ?? 'the one before'}.` : `Aide d'abord ${beforeStop?.name ?? "la personne d'avant"}.`}</p>
               )}
             </div>
           </div>

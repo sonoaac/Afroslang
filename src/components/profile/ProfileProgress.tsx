@@ -16,6 +16,7 @@ import { Avatar } from '../../features/avatar/Avatar';
 import { useAvatar } from '../../features/avatar/avatarState';
 import { PractiseWords } from './PractiseWords';
 import './ProfileProgress.css';
+import { Ico } from '@/components/ui/Ico';
 
 interface Props {
   languageId: AfricanLanguage;
@@ -108,18 +109,18 @@ export function ProfileProgress({ languageId, languageName, progress, en, onCont
 
       {/* ── stat tiles ──────────────────────────────────────────── */}
       <div className="pp-tiles">
-        <div className="pp-tile pp-tile--fire"><b>🔥 {progress?.streak ?? 0}</b><small>{en ? 'day streak' : 'jours de suite'}</small></div>
-        <div className="pp-tile pp-tile--xp"><b>⭐ {xp.toLocaleString()}</b><small>XP</small></div>
-        <div className="pp-tile pp-tile--ls"><b>📚 {lessons}</b><small>{en ? 'lessons' : 'leçons'}</small></div>
+        <div className="pp-tile pp-tile--fire"><b><Ico name="flame" /> {progress?.streak ?? 0}</b><small>{en ? 'day streak' : 'jours de suite'}</small></div>
+        <div className="pp-tile pp-tile--xp"><b><Ico name="star" /> {xp.toLocaleString()}</b><small>XP</small></div>
+        <div className="pp-tile pp-tile--ls"><b><Ico name="book" /> {lessons}</b><small>{en ? 'lessons' : 'leçons'}</small></div>
         {hasGame
-          ? <div className="pp-tile pp-tile--wd"><b>🎯 {accuracy === null ? '–' : `${accuracy}%`}</b><small>{en ? 'accuracy' : 'précision'}</small></div>
+          ? <div className="pp-tile pp-tile--wd"><b><Ico name="target" /> {accuracy === null ? '–' : `${accuracy}%`}</b><small>{en ? 'accuracy' : 'précision'}</small></div>
           : <div className="pp-tile pp-tile--wd"><b>❤️ {progress?.hearts ?? 5}</b><small>{en ? 'hearts' : 'cœurs'}</small></div>}
       </div>
       {hasVillage && (
         <div className="pp-chips">
           <span>🔗 {game.bestCombo} {en ? 'best in a row' : 'meilleure série'}</span>
-          <span>♥ {hearts} {en ? 'friendship' : 'amitié'}</span>
-          <span>🧰 {game.chests.length}/{chestTotal} {en ? 'chests' : 'coffres'}</span>
+          <span><Ico name="heart" size="1.1em" /> {hearts} {en ? 'friendship' : 'amitié'}</span>
+          <span><Ico name="chest" size="1.1em" /> {game.chests.length}/{chestTotal} {en ? 'chests' : 'coffres'}</span>
         </div>
       )}
 
@@ -135,7 +136,7 @@ export function ProfileProgress({ languageId, languageName, progress, en, onCont
               <button key={s.id} role="tab" aria-selected={i === shown}
                 className={`pp-dot pp-dot--${state}${i === shown ? ' is-on' : ''}`}
                 onClick={() => setPicked(i)} aria-label={`${i + 1}. ${en ? s.title : (s.titleFr || s.title)}`}>
-                {state === 'done' ? '✓' : state === 'locked' ? '🔒' : i + 1}
+                {state === 'done' ? '✓' : state === 'locked' ? <Ico name="lock" size="1.3em" /> : i + 1}
               </button>
             );
           })}

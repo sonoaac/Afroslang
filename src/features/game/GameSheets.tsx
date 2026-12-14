@@ -12,6 +12,7 @@ import { claimQuest, QUEST_TEXT, stars, useGame } from './gameState';
 import { sfxChest } from './sfx';
 import './VillageStreet.css';
 import './GameSheets.css';
+import { Ico } from '@/components/ui/Ico';
 
 function Sheet({ title, onClose, en, children }: { title: string; onClose: () => void; en: boolean; children: React.ReactNode }) {
   return createPortal(
@@ -34,7 +35,7 @@ export function QuestsSheet({ languageId, en, streak, onClose, onBonusXp }: {
   const hoursLeft = 24 - new Date().getHours();
   return (
     <Sheet title={en ? "Today's quests" : 'Quêtes du jour'} onClose={onClose} en={en}>
-      <p className="gs-sub">🔥 {streak} {en ? 'day streak' : 'jours de suite'} · {en ? `new quests in ${hoursLeft} h` : `nouvelles quêtes dans ${hoursLeft} h`}</p>
+      <p className="gs-sub"><Ico name="flame" /> {streak} {en ? 'day streak' : 'jours de suite'} · {en ? `new quests in ${hoursLeft} h` : `nouvelles quêtes dans ${hoursLeft} h`}</p>
       <div className="gs-quests">
         {g.quests.map(q => {
           const done = q.progress >= q.target;

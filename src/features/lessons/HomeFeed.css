@@ -269,8 +269,8 @@
 }
 
 @keyframes flame-flicker {
-  from { transform: scale(1) rotate(-3deg); filter: brightness(1); }
-  to   { transform: scale(1.2) rotate(3deg); filter: brightness(1.35); }
+  from { transform: scale(1) rotate(-3deg); }
+  to   { transform: scale(1.08) rotate(3deg); }
 }
 
 /* Currency/gem icon */

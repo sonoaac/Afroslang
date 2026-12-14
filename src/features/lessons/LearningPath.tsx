@@ -10,6 +10,7 @@ import './HomeFeed.css';
 import { VillageStreet } from '../game/VillageStreet';
 import { QuestsSheet, AlbumSheet } from '../game/GameSheets';
 import { castFor } from '../game/stageCast';
+import { Ico } from '@/components/ui/Ico';
 
 interface LearningPathProps {
   interfaceLanguage: InterfaceLanguage;
@@ -235,7 +236,7 @@ export function LearningPath({
                   onClick={() => setSecPick(p => ({ ...p, [stageIndex]: k }))}>
                   <small>{isEnglish ? `Section ${k + 1}` : `Section ${k + 1}`}</small>
                   <b>{isEnglish ? t.title : (t.titleFr || t.title)}</b>
-                  <span>{state === 'soon' ? (isEnglish ? 'Coming soon' : 'Bientôt') : state === 'locked' ? '🔒' : state === 'done' ? `✓ ${done}/${t.lessons.length}` : `${done}/${t.lessons.length}`}</span>
+                  <span>{state === 'soon' ? (isEnglish ? 'Coming soon' : 'Bientôt') : state === 'locked' ? <Ico name="lock" /> : state === 'done' ? `✓ ${done}/${t.lessons.length}` : `${done}/${t.lessons.length}`}</span>
                 </button>
               );
             })}
@@ -358,11 +359,11 @@ export function LearningPath({
           {/* Stats */}
           <div className="lp-topbar-stats">
             <div className="lp-stat lp-stat--fire">
-              <span className="lp-flame">🔥</span>
+              <span className="lp-flame"><Ico name="flame" size="1.5em" /></span>
               <span>{progress.streak ?? 0}</span>
             </div>
             <div className="lp-stat lp-stat--xp">
-              <span>⭐</span>
+              <Ico name="star" />
               <span>{progress.xp ?? 0}</span>
             </div>
           </div>
@@ -407,7 +408,7 @@ export function LearningPath({
                       onClick={() => setGuidebookStage(guidebookStage === stageIndex ? null : stageIndex)}
                       title={isEnglish ? 'Guidebook' : 'Guide'}
                     >
-                      📖 {isEnglish ? 'GUIDEBOOK' : 'GUIDE'}
+                      <Ico name="book" /> {isEnglish ? 'GUIDEBOOK' : 'GUIDE'}
                     </button>
                   </div>
 

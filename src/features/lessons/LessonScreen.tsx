@@ -30,6 +30,7 @@ import { recordAnswer, setLearnerName } from '../game/gameState';
 import { sfxCombo, sfxRight, sfxWrong } from '../game/sfx';
 import { languageSide } from './praise';
 import { wordsOf } from '../../data/langWords';
+import { Ico } from '@/components/ui/Ico';
 
 // ── Phase type ────────────────────────────────────────────────────────────────
 
@@ -226,7 +227,8 @@ export function LessonScreen({
       : currentExercise?.correctAnswer ?? '';
 
   const getLessonIcon = () =>
-    ({ vocabulary: '📚', grammar: '📝', writing: '✍️', culture: '🎭' }[lesson.type]);
+    lesson.type === 'vocabulary' || !lesson.type ? <Ico name="book" size="1.2em" />
+      : ({ grammar: '📝', writing: '✍️', culture: '🎭' } as Record<string, string>)[lesson.type] ?? <Ico name="book" size="1.2em" />;
 
   const progress = totalQuestions > 0 ? (correctAnswers / totalQuestions) * 100 : 0;
 
@@ -428,7 +430,7 @@ export function LessonScreen({
           <div className="ls-progress-track">
             <div className="ls-progress-fill" style={{ width: `${progress}%` }} />
           </div>
-          {combo >= 2 && <div className="ls-combo" key={combo} title={isEnglish ? 'Right in a row' : 'À la suite'}>🔥 {combo}</div>}
+          {combo >= 2 && <div className="ls-combo" key={combo} title={isEnglish ? 'Right in a row' : 'À la suite'}><Ico name="flame" /> {combo}</div>}
           <div className="ls-counter">{correctAnswers}/{totalQuestions}</div>
           <button onClick={onBackToLanguageSelect} className="ls-home-btn" aria-label="Home">
             <Home style={{ width: 18, height: 18 }} strokeWidth={2} />
@@ -437,7 +439,7 @@ export function LessonScreen({
       </div>
       {comboPop > 0 && (
         <div className="ls-combo-pop" role="status">
-          🔥 {comboPop} {isEnglish ? 'in a row!' : 'à la suite !'} <b>+3 XP</b>
+          <Ico name="flame" /> {comboPop} {isEnglish ? 'in a row!' : 'à la suite !'} <b>+3 XP</b>
         </div>
       )}
     </>

@@ -16,6 +16,7 @@ import { useNavigate } from 'react-router-dom';
 import { Avatar, Cowrie } from '../avatar/Avatar';
 import { useAvatar } from '../avatar/avatarState';
 import './LessonComplete.css';
+import { Ico } from '@/components/ui/Ico';
 
 export interface LessonRecap {
   mistakes: number;
@@ -113,9 +114,9 @@ export function LessonComplete({ interfaceLanguage, xpEarned, onContinue, onBack
 
           {recap && (
             <div className="lc-stats">
-              <div><b>🔥 {recap.bestCombo}</b><small>{en ? 'best in a row' : 'meilleure série'}</small></div>
-              <div><b>🎯 {accuracy}%</b><small>{perfect ? (en ? 'no mistakes' : 'sans faute') : `${recap.mistakes} ${en ? 'to practise' : 'à revoir'}`}</small></div>
-              <div><b>📖 +{recap.newWords.length}</b><small>{en ? 'new words' : 'nouveaux mots'}</small></div>
+              <div><b><Ico name="flame" /> {recap.bestCombo}</b><small>{en ? 'best in a row' : 'meilleure série'}</small></div>
+              <div><b><Ico name="target" /> {accuracy}%</b><small>{perfect ? (en ? 'no mistakes' : 'sans faute') : `${recap.mistakes} ${en ? 'to practise' : 'à revoir'}`}</small></div>
+              <div><b><Ico name="book" /> +{recap.newWords.length}</b><small>{en ? 'new words' : 'nouveaux mots'}</small></div>
             </div>
           )}
 
