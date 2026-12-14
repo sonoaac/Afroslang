@@ -16306,6 +16306,8202 @@ export const zuluLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-2
+  // >>> stage-3 (art/lessons/zulu_stage3.py)
+  {
+    "id": "zu-k3a-1",
+    "stageId": "zulu-stage-3",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Esikoleni: at school",
+    "titleFr": "Esikoleni : à l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Sukumani!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Sukumani! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Class starts: \"Sukumani!\" = stand up (to the whole class: -ni). Tap yourself.",
+        "explainFr": "La classe commence : « Sukumani ! » = levez-vous (à toute la classe : -ni). Touche-toi.",
+        "act": {
+          "scene": "school",
+          "line": "Sukumani!"
+        }
+      },
+      {
+        "id": "zu-k3a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Uthisha\" mean?",
+        "questionFr": "Que veut dire « Uthisha » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Chalk",
+          "Teacher",
+          "Board",
+          "Bag"
+        ],
+        "correctAnswerFr": "Enseignant(e)",
+        "optionsFr": [
+          "Craie",
+          "Enseignant(e)",
+          "Tableau",
+          "Sac"
+        ],
+        "explain": "\"Uthisha\" = teacher. Pupils call them \"Thisha\".",
+        "explainFr": "« Uthisha » = enseignant. Les élèves disent « Thisha »."
+      },
+      {
+        "id": "zu-k3a1-q3",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Sawubona, Thisha",
+        "options": [
+          "Sawubona, Thisha",
+          "Lala kahle",
+          "Hamba kahle",
+          "Cha"
+        ],
+        "explain": "The whole class greets together: \"Sawubona, Thisha!\" The teacher answers \"Sanibonani, bafundi!\"",
+        "explainFr": "Toute la classe salue : « Sawubona, Thisha ! » L'enseignant répond « Sanibonani, bafundi ! »"
+      },
+      {
+        "id": "zu-k3a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Umfundi\" mean?",
+        "questionFr": "Que veut dire « Umfundi » ?",
+        "correctAnswer": "Student",
+        "options": [
+          "Teacher",
+          "Bag",
+          "Classroom",
+          "Student"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Enseignant(e)",
+          "Sac",
+          "Salle de classe",
+          "Élève"
+        ],
+        "explain": "\"Umfundi\" = student: from funda = learn, read.",
+        "explainFr": "« Umfundi » = élève : de funda = apprendre, lire."
+      },
+      {
+        "id": "zu-k3a1-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Hlalani phansi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Hlalani phansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "\"Hlalani phansi\" = sit down (all of you). Tap your bench.",
+        "explainFr": "« Hlalani phansi » = asseyez-vous. Touche ton banc.",
+        "act": {
+          "scene": "school",
+          "line": "Hlalani phansi.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "zu-k3a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Isikhwama\" mean?",
+        "questionFr": "Que veut dire « Isikhwama » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Chalk",
+          "Student",
+          "Board",
+          "Bag"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Craie",
+          "Élève",
+          "Tableau",
+          "Sac"
+        ],
+        "explain": "\"Isikhwama\" = Bag.",
+        "explainFr": "« Isikhwama » = Sac."
+      },
+      {
+        "id": "zu-k3a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ibhodi\" mean?",
+        "questionFr": "Que veut dire « Ibhodi » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Board",
+          "Teacher",
+          "Student",
+          "Classroom"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Tableau",
+          "Enseignant(e)",
+          "Élève",
+          "Salle de classe"
+        ],
+        "explain": "\"Ibhodi\" = Board.",
+        "explainFr": "« Ibhodi » = Tableau."
+      },
+      {
+        "id": "zu-k3a1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Thatha isikhwama sakho.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Thatha isikhwama sakho. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Thatha\" = take, \"isikhwama sakho\" = your bag.",
+        "explainFr": "« Thatha » = prends, « isikhwama sakho » = ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Thatha isikhwama sakho."
+        }
+      },
+      {
+        "id": "zu-k3a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Incwadi\" mean?",
+        "questionFr": "Que veut dire « Incwadi » ?",
+        "correctAnswer": "Book, letter",
+        "options": [
+          "Student",
+          "Bag",
+          "Teacher",
+          "Book, letter"
+        ],
+        "correctAnswerFr": "Livre, lettre",
+        "optionsFr": [
+          "Élève",
+          "Sac",
+          "Enseignant(e)",
+          "Livre, lettre"
+        ],
+        "explain": "\"Incwadi\" = a book, and also a letter you send.",
+        "explainFr": "« Incwadi » = un livre, et aussi une lettre."
+      },
+      {
+        "id": "zu-k3a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ishoki\" mean?",
+        "questionFr": "Que veut dire « Ishoki » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Bag",
+          "Chalk",
+          "Student",
+          "Board"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Sac",
+          "Craie",
+          "Élève",
+          "Tableau"
+        ],
+        "explain": "\"Ishoki\" = Chalk.",
+        "explainFr": "« Ishoki » = Craie."
+      },
+      {
+        "id": "zu-k3a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Khomba ibhodi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Khomba ibhodi. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"Khomba\" = point at.",
+        "explainFr": "« Khomba » = montre du doigt.",
+        "act": {
+          "scene": "school",
+          "line": "Khomba ibhodi."
+        }
+      },
+      {
+        "id": "zu-k3a1-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ikilasi\" mean?",
+        "questionFr": "Que veut dire « Ikilasi » ?",
+        "correctAnswer": "Classroom",
+        "options": [
+          "Board",
+          "Bag",
+          "Classroom",
+          "Student"
+        ],
+        "correctAnswerFr": "Salle de classe",
+        "optionsFr": [
+          "Tableau",
+          "Sac",
+          "Salle de classe",
+          "Élève"
+        ],
+        "explain": "\"Ikilasi\" = Classroom.",
+        "explainFr": "« Ikilasi » = Salle de classe."
+      },
+      {
+        "id": "zu-k3a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Zulu?",
+        "questionFr": "Comment dit-on « Élève » en zoulou ?",
+        "correctAnswer": "Umfundi",
+        "options": [
+          "Umfundi",
+          "Uthisha",
+          "Ibhodi",
+          "Incwadi"
+        ],
+        "explain": "\"Umfundi\" = student: from funda = learn, read.",
+        "explainFr": "« Umfundi » = élève : de funda = apprendre, lire."
+      },
+      {
+        "id": "zu-k3a1-q14",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Sula ibhodi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Sula ibhodi. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Sula\" = wipe. Fetch the duster from the table.",
+        "explainFr": "« Sula » = efface. Va chercher la brosse.",
+        "act": {
+          "scene": "school",
+          "line": "Sula ibhodi."
+        }
+      },
+      {
+        "id": "zu-k3a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Zulu?",
+        "questionFr": "Comment dit-on « Sac » en zoulou ?",
+        "correctAnswer": "Isikhwama",
+        "options": [
+          "Isikhwama",
+          "Ibhodi",
+          "Uthisha",
+          "Incwadi"
+        ],
+        "explain": "\"Isikhwama\" = Bag.",
+        "explainFr": "« Isikhwama » = Sac."
+      },
+      {
+        "id": "zu-k3a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Zulu?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en zoulou ?",
+        "correctAnswer": "Uthisha",
+        "options": [
+          "Ikilasi",
+          "Uthisha",
+          "Ibhodi",
+          "Incwadi"
+        ],
+        "explain": "\"Uthisha\" = teacher. Pupils call them \"Thisha\".",
+        "explainFr": "« Uthisha » = enseignant. Les élèves disent « Thisha »."
+      },
+      {
+        "id": "zu-k3a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bhala igama lakho ebhodini.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bhala igama lakho ebhodini. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Bhala\" = write, \"igama lakho\" = your name, \"ebhodini\" = on the board.",
+        "explainFr": "« Bhala » = écris, « igama lakho » = ton nom, « ebhodini » = au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Bhala igama lakho ebhodini.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "zu-k3a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board\" in Zulu?",
+        "questionFr": "Comment dit-on « Tableau » en zoulou ?",
+        "correctAnswer": "Ibhodi",
+        "options": [
+          "Umfundi",
+          "Ishoki",
+          "Ibhodi",
+          "Uthisha"
+        ],
+        "explain": "\"Ibhodi\" = Board.",
+        "explainFr": "« Ibhodi » = Tableau."
+      },
+      {
+        "id": "zu-k3a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book, letter\" in Zulu?",
+        "questionFr": "Comment dit-on « Livre, lettre » en zoulou ?",
+        "correctAnswer": "Incwadi",
+        "options": [
+          "Ibhodi",
+          "Incwadi",
+          "Uthisha",
+          "Isikhwama"
+        ],
+        "explain": "\"Incwadi\" = a book, and also a letter you send.",
+        "explainFr": "« Incwadi » = un livre, et aussi une lettre."
+      },
+      {
+        "id": "zu-k3a1-q20",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Vula incwadi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Vula incwadi. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Vula\" = open (like the door at home).",
+        "explainFr": "« Vula » = ouvre (comme la porte à la maison).",
+        "act": {
+          "scene": "school",
+          "line": "Vula incwadi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "zu-k3a-2",
+    "stageId": "zulu-stage-3",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Isitolo sokudla: at the food stall",
+    "titleFr": "Isitolo sokudla : à l'étal",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Ngicela umbila.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Ngicela umbila. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Ngicela umbila\" = may I have corn.",
+        "explainFr": "« Ngicela umbila » = puis-je avoir du maïs.",
+        "act": {
+          "scene": "food",
+          "line": "Ngicela umbila.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k3a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Umbila\" mean?",
+        "questionFr": "Que veut dire « Umbila » ?",
+        "correctAnswer": "Corn, mealies",
+        "options": [
+          "Pepper",
+          "Shop, stall",
+          "How much?",
+          "Corn, mealies"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Piment",
+          "Boutique, étal",
+          "Combien ?",
+          "Maïs"
+        ],
+        "explain": "\"Umbila\" = maize: roasted mealies are a street snack.",
+        "explainFr": "« Umbila » = maïs : le maïs grillé est un en-cas de rue."
+      },
+      {
+        "id": "zu-k3a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Upelepele\" mean?",
+        "questionFr": "Que veut dire « Upelepele » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Banana, plantain",
+          "Pepper",
+          "Shop, stall",
+          "Food; to eat"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Banane, plantain",
+          "Piment",
+          "Boutique, étal",
+          "Nourriture ; manger"
+        ],
+        "explain": "\"Upelepele\" = Pepper.",
+        "explainFr": "« Upelepele » = Piment."
+      },
+      {
+        "id": "zu-k3a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Nginike upelepele.\"",
+        "questionFr": "Fais ce que demande Sipho : « Nginike upelepele. »",
+        "correctAnswer": "Give the pepper",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne le piment",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Upelepele\" = pepper.",
+        "explainFr": "« Upelepele » = piment.",
+        "act": {
+          "scene": "food",
+          "line": "Nginike upelepele.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k3a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ubhanana\" mean?",
+        "questionFr": "Que veut dire « Ubhanana » ?",
+        "correctAnswer": "Banana, plantain",
+        "options": [
+          "Pepper",
+          "Banana, plantain",
+          "Money",
+          "Food; to eat"
+        ],
+        "correctAnswerFr": "Banane, plantain",
+        "optionsFr": [
+          "Piment",
+          "Banane, plantain",
+          "Argent",
+          "Nourriture ; manger"
+        ],
+        "explain": "\"Ubhanana\" = Banana, plantain.",
+        "explainFr": "« Ubhanana » = Banane, plantain."
+      },
+      {
+        "id": "zu-k3a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Imali\" mean?",
+        "questionFr": "Que veut dire « Imali » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Pepper",
+          "How much?",
+          "Food; to eat",
+          "Money"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Piment",
+          "Combien ?",
+          "Nourriture ; manger",
+          "Argent"
+        ],
+        "explain": "\"Imali\" = Money.",
+        "explainFr": "« Imali » = Argent."
+      },
+      {
+        "id": "zu-k3a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Ngifuna ubhanana, ngicela.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Ngifuna ubhanana, ngicela. »",
+        "correctAnswer": "Give the plantain",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne la banane plantain",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Ngifuna\" = I want, \"ubhanana\" = banana, plantain.",
+        "explainFr": "« Ngifuna » = je veux, « ubhanana » = banane.",
+        "act": {
+          "scene": "food",
+          "line": "Ngifuna ubhanana, ngicela.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k3a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ukudla\" mean?",
+        "questionFr": "Que veut dire « Ukudla » ?",
+        "correctAnswer": "Food; to eat",
+        "options": [
+          "Food; to eat",
+          "Banana, plantain",
+          "Pepper",
+          "Corn, mealies"
+        ],
+        "correctAnswerFr": "Nourriture ; manger",
+        "optionsFr": [
+          "Nourriture ; manger",
+          "Banane, plantain",
+          "Piment",
+          "Maïs"
+        ],
+        "explain": "\"Ukudla\" = food, and also \"to eat\".",
+        "explainFr": "« Ukudla » = nourriture, et aussi « manger »."
+      },
+      {
+        "id": "zu-k3a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Malini?\" mean?",
+        "questionFr": "Que veut dire « Malini? » ?",
+        "correctAnswer": "How much?",
+        "options": [
+          "How much?",
+          "Corn, mealies",
+          "Shop, stall",
+          "Food; to eat"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Combien ?",
+          "Maïs",
+          "Boutique, étal",
+          "Nourriture ; manger"
+        ],
+        "explain": "\"Malini?\" = how much money?",
+        "explainFr": "« Malini ? » = combien d'argent ?"
+      },
+      {
+        "id": "zu-k3a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Thatha imali.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Thatha imali. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Thatha imali\" = take the money.",
+        "explainFr": "« Thatha imali » = prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Thatha imali.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "zu-k3a2-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Isitolo\" mean?",
+        "questionFr": "Que veut dire « Isitolo » ?",
+        "correctAnswer": "Shop, stall",
+        "options": [
+          "Shop, stall",
+          "Banana, plantain",
+          "Food; to eat",
+          "Corn, mealies"
+        ],
+        "correctAnswerFr": "Boutique, étal",
+        "optionsFr": [
+          "Boutique, étal",
+          "Banane, plantain",
+          "Nourriture ; manger",
+          "Maïs"
+        ],
+        "explain": "\"Isitolo\" = Shop, stall.",
+        "explainFr": "« Isitolo » = Boutique, étal."
+      },
+      {
+        "id": "zu-k3a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Zulu?",
+        "questionFr": "Comment dit-on « Piment » en zoulou ?",
+        "correctAnswer": "Upelepele",
+        "options": [
+          "Malini?",
+          "Umbila",
+          "Upelepele",
+          "Imali"
+        ],
+        "explain": "\"Upelepele\" = Pepper.",
+        "explainFr": "« Upelepele » = Piment."
+      },
+      {
+        "id": "zu-k3a2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Nginike idumbe, mntanami.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Nginike idumbe, mntanami. »",
+        "correctAnswer": "Give the yam",
+        "options": [
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne l'igname",
+        "optionsFr": [
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Idumbe\" = taro root (the big root on the stall).",
+        "explainFr": "« Idumbe » = taro.",
+        "act": {
+          "scene": "food",
+          "line": "Nginike idumbe, mntanami.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k3a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food; to eat\" in Zulu?",
+        "questionFr": "Comment dit-on « Nourriture ; manger » en zoulou ?",
+        "correctAnswer": "Ukudla",
+        "options": [
+          "Imali",
+          "Malini?",
+          "Ubhanana",
+          "Ukudla"
+        ],
+        "explain": "\"Ukudla\" = food, and also \"to eat\".",
+        "explainFr": "« Ukudla » = nourriture, et aussi « manger »."
+      },
+      {
+        "id": "zu-k3a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Banana, plantain\" in Zulu?",
+        "questionFr": "Comment dit-on « Banane, plantain » en zoulou ?",
+        "correctAnswer": "Ubhanana",
+        "options": [
+          "Imali",
+          "Umbila",
+          "Ubhanana",
+          "Malini?"
+        ],
+        "explain": "\"Ubhanana\" = Banana, plantain.",
+        "explainFr": "« Ubhanana » = Banane, plantain."
+      },
+      {
+        "id": "zu-k3a2-q16",
+        "type": "multiple-choice",
+        "question": "A customer asks \"Malini?\" What does she want to know?",
+        "questionFr": "Une cliente demande « Malini ? » Que veut-elle savoir ?",
+        "correctAnswer": "The price",
+        "options": [
+          "The price",
+          "Your name",
+          "The time",
+          "The way home"
+        ],
+        "correctAnswerFr": "Le prix",
+        "optionsFr": [
+          "Le prix",
+          "Ton nom",
+          "L'heure",
+          "Le chemin de la maison"
+        ],
+        "explain": "\"Malini?\" = how much? The answer is in rand: \"Amarandi amahlanu\" = five rand.",
+        "explainFr": "« Malini ? » = combien ? On répond en rands : « Amarandi amahlanu » = cinq rands.",
+        "talk": {
+          "who": "ada",
+          "line": "Malini?",
+          "reply": "Amarandi amahlanu!"
+        }
+      },
+      {
+        "id": "zu-k3a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Zulu?",
+        "questionFr": "Comment dit-on « Argent » en zoulou ?",
+        "correctAnswer": "Imali",
+        "options": [
+          "Malini?",
+          "Imali",
+          "Ubhanana",
+          "Isitolo"
+        ],
+        "explain": "\"Imali\" = Money.",
+        "explainFr": "« Imali » = Argent."
+      },
+      {
+        "id": "zu-k3a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, mealies\" in Zulu?",
+        "questionFr": "Comment dit-on « Maïs » en zoulou ?",
+        "correctAnswer": "Umbila",
+        "options": [
+          "Isitolo",
+          "Imali",
+          "Ukudla",
+          "Umbila"
+        ],
+        "explain": "\"Umbila\" = maize: roasted mealies are a street snack.",
+        "explainFr": "« Umbila » = maïs : le maïs grillé est un en-cas de rue."
+      },
+      {
+        "id": "zu-k3a2-q19",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Ngiyabonga! Thatha imali.\"",
+        "questionFr": "Fais ce que demande Sipho : « Ngiyabonga! Thatha imali. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Last customer: take the money. Well done at the stall!",
+        "explainFr": "Dernier client : prends l'argent. Bravo à l'étal !",
+        "act": {
+          "scene": "food",
+          "line": "Ngiyabonga! Thatha imali.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "zu-k3a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much?\" in Zulu?",
+        "questionFr": "Comment dit-on « Combien ? » en zoulou ?",
+        "correctAnswer": "Malini?",
+        "options": [
+          "Ukudla",
+          "Malini?",
+          "Isitolo",
+          "Imali"
+        ],
+        "explain": "\"Malini?\" = how much money?",
+        "explainFr": "« Malini ? » = combien d'argent ?"
+      }
+    ]
+  },
+  {
+    "id": "zu-k3a-3",
+    "stageId": "zulu-stage-3",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ekhishini: in the kitchen",
+    "titleFr": "Ekhishini : à la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3a3-q1",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Letha izinkuni zomlilo.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Letha izinkuni zomlilo. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "\"Letha izinkuni\" = bring firewood, \"zomlilo\" = for the fire.",
+        "explainFr": "« Letha izinkuni » = apporte du bois, « zomlilo » = pour le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Letha izinkuni zomlilo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k3a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhishi\" mean?",
+        "questionFr": "Que veut dire « Ikhishi » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Kitchen",
+          "It is cooked",
+          "Cooking pot",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Cuisine",
+          "C'est cuit",
+          "Marmite",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Ikhishi\" = Kitchen.",
+        "explainFr": "« Ikhishi » = Cuisine."
+      },
+      {
+        "id": "zu-k3a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Izinkuni\" mean?",
+        "questionFr": "Que veut dire « Izinkuni » ?",
+        "correctAnswer": "Firewood",
+        "options": [
+          "Firewood",
+          "Kitchen",
+          "It is cooked",
+          "Salt"
+        ],
+        "correctAnswerFr": "Bois de chauffe",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Cuisine",
+          "C'est cuit",
+          "Sel"
+        ],
+        "explain": "\"Izinkuni\" = Firewood.",
+        "explainFr": "« Izinkuni » = Bois de chauffe."
+      },
+      {
+        "id": "zu-k3a3-q4",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Letha usawoti.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Letha usawoti. »",
+        "correctAnswer": "Bring the salt",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte le sel",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Usawoti\" = salt.",
+        "explainFr": "« Usawoti » = sel.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Letha usawoti.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k3a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Usawoti\" mean?",
+        "questionFr": "Que veut dire « Usawoti » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Stew",
+          "It is cooked",
+          "Salt",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Ragoût",
+          "C'est cuit",
+          "Sel",
+          "Cuisine"
+        ],
+        "explain": "\"Usawoti\" = Salt.",
+        "explainFr": "« Usawoti » = Sel."
+      },
+      {
+        "id": "zu-k3a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ipuleti\" mean?",
+        "questionFr": "Que veut dire « Ipuleti » ?",
+        "correctAnswer": "Plate",
+        "options": [
+          "Kitchen",
+          "Salt",
+          "Plate",
+          "Stew"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Cuisine",
+          "Sel",
+          "Assiette",
+          "Ragoût"
+        ],
+        "explain": "\"Ipuleti\" = plate; many: \"amapuleti\".",
+        "explainFr": "« Ipuleti » = assiette ; plusieurs : « amapuleti »."
+      },
+      {
+        "id": "zu-k3a3-q7",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Letha upelepele.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Letha upelepele. »",
+        "correctAnswer": "Bring the pepper",
+        "options": [
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring water",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Apporte le piment",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte de l'eau",
+          "Lève-toi"
+        ],
+        "explain": "\"Upelepele\" = pepper: for the stew.",
+        "explainFr": "« Upelepele » = piment : pour le ragoût.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Letha upelepele.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k3a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ibhodwe\" mean?",
+        "questionFr": "Que veut dire « Ibhodwe » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Cooking pot",
+          "Firewood",
+          "Plate",
+          "Stew"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Marmite",
+          "Bois de chauffe",
+          "Assiette",
+          "Ragoût"
+        ],
+        "explain": "\"Ibhodwe\" = Cooking pot.",
+        "explainFr": "« Ibhodwe » = Marmite."
+      },
+      {
+        "id": "zu-k3a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kuvuthiwe\" mean?",
+        "questionFr": "Que veut dire « Kuvuthiwe » ?",
+        "correctAnswer": "It is cooked",
+        "options": [
+          "Kitchen",
+          "Firewood",
+          "Salt",
+          "It is cooked"
+        ],
+        "correctAnswerFr": "C'est cuit",
+        "optionsFr": [
+          "Cuisine",
+          "Bois de chauffe",
+          "Sel",
+          "C'est cuit"
+        ],
+        "explain": "\"Kuvuthiwe\" = It is cooked.",
+        "explainFr": "« Kuvuthiwe » = C'est cuit."
+      },
+      {
+        "id": "zu-k3a3-q10",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Letha amanzi.\"",
+        "questionFr": "Fais ce que demande Sipho : « Letha amanzi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Amanzi\" = water.",
+        "explainFr": "« Amanzi » = eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Letha amanzi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k3a3-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Isitshulu\" mean?",
+        "questionFr": "Que veut dire « Isitshulu » ?",
+        "correctAnswer": "Stew",
+        "options": [
+          "It is cooked",
+          "Kitchen",
+          "Firewood",
+          "Stew"
+        ],
+        "correctAnswerFr": "Ragoût",
+        "optionsFr": [
+          "C'est cuit",
+          "Cuisine",
+          "Bois de chauffe",
+          "Ragoût"
+        ],
+        "explain": "\"Isitshulu\" = stew, served with uphuthu (crumbly maize porridge).",
+        "explainFr": "« Isitshulu » = ragoût, servi avec l'uphuthu (bouillie de maïs émiettée)."
+      },
+      {
+        "id": "zu-k3a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Zulu?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en zoulou ?",
+        "correctAnswer": "Izinkuni",
+        "options": [
+          "Usawoti",
+          "Isitshulu",
+          "Ikhishi",
+          "Izinkuni"
+        ],
+        "explain": "\"Izinkuni\" = Firewood.",
+        "explainFr": "« Izinkuni » = Bois de chauffe."
+      },
+      {
+        "id": "zu-k3a3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Letha amapuleti.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Letha amapuleti. »",
+        "correctAnswer": "Bring the plates",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte les assiettes",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Amapuleti\" = plates.",
+        "explainFr": "« Amapuleti » = assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Letha amapuleti.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k3a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Zulu?",
+        "questionFr": "Comment dit-on « Cuisine » en zoulou ?",
+        "correctAnswer": "Ikhishi",
+        "options": [
+          "Ikhishi",
+          "Izinkuni",
+          "Usawoti",
+          "Ipuleti"
+        ],
+        "explain": "\"Ikhishi\" = Kitchen.",
+        "explainFr": "« Ikhishi » = Cuisine."
+      },
+      {
+        "id": "zu-k3a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cooked\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est cuit » en zoulou ?",
+        "correctAnswer": "Kuvuthiwe",
+        "options": [
+          "Ikhishi",
+          "Isitshulu",
+          "Kuvuthiwe",
+          "Ibhodwe"
+        ],
+        "explain": "\"Kuvuthiwe\" = It is cooked.",
+        "explainFr": "« Kuvuthiwe » = C'est cuit."
+      },
+      {
+        "id": "zu-k3a3-q16",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Ukudla kuvuthiwe. Kulethe.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Ukudla kuvuthiwe. Kulethe. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Kuvuthiwe\" = it is cooked; \"kulethe\" = bring it.",
+        "explainFr": "« Kuvuthiwe » = c'est cuit ; « kulethe » = apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ukudla kuvuthiwe. Kulethe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k3a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cooking pot\" in Zulu?",
+        "questionFr": "Comment dit-on « Marmite » en zoulou ?",
+        "correctAnswer": "Ibhodwe",
+        "options": [
+          "Isitshulu",
+          "Kuvuthiwe",
+          "Ipuleti",
+          "Ibhodwe"
+        ],
+        "explain": "\"Ibhodwe\" = Cooking pot.",
+        "explainFr": "« Ibhodwe » = Marmite."
+      },
+      {
+        "id": "zu-k3a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Zulu?",
+        "questionFr": "Comment dit-on « Sel » en zoulou ?",
+        "correctAnswer": "Usawoti",
+        "options": [
+          "Ipuleti",
+          "Usawoti",
+          "Kuvuthiwe",
+          "Ibhodwe"
+        ],
+        "explain": "\"Usawoti\" = Salt.",
+        "explainFr": "« Usawoti » = Sel."
+      },
+      {
+        "id": "zu-k3a3-q19",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Woza udle! Thatha, uhlale.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Woza udle! Thatha, uhlale. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Woza udle\" = come and eat; \"thatha, uhlale\" = take it and sit.",
+        "explainFr": "« Woza udle » = viens manger ; « thatha, uhlale » = prends et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Woza udle! Thatha, uhlale.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k3a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate\" in Zulu?",
+        "questionFr": "Comment dit-on « Assiette » en zoulou ?",
+        "correctAnswer": "Ipuleti",
+        "options": [
+          "Ibhodwe",
+          "Kuvuthiwe",
+          "Ipuleti",
+          "Isitshulu"
+        ],
+        "explain": "\"Ipuleti\" = plate; many: \"amapuleti\".",
+        "explainFr": "« Ipuleti » = assiette ; plusieurs : « amapuleti »."
+      }
+    ]
+  },
+  {
+    "id": "zu-k3a-4",
+    "stageId": "zulu-stage-3",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ukubala: counting 1-10",
+    "titleFr": "Ukubala : compter jusqu'à 10",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Kunye\" mean?",
+        "questionFr": "Que veut dire « Kunye » ?",
+        "correctAnswer": "One",
+        "options": [
+          "Two",
+          "Six",
+          "One",
+          "Seven"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Deux",
+          "Six",
+          "Un",
+          "Sept"
+        ],
+        "explain": "\"Kunye, kubili, kuthathu\" = one, two, three: counting out loud.",
+        "explainFr": "« Kunye, kubili, kuthathu » = un, deux, trois : compter à voix haute."
+      },
+      {
+        "id": "zu-k3a4-q2",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Nginike obhanana ababili.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Nginike obhanana ababili. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Obhanana ababili = two plantains. The number comes AFTER the thing and takes its aba-.",
+        "explainFr": "Obhanana ababili = deux plantains. Le nombre vient APRÈS la chose et prend son aba-.",
+        "act": {
+          "scene": "food",
+          "line": "Nginike obhanana ababili.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "zu-k3a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kubili\" mean?",
+        "questionFr": "Que veut dire « Kubili » ?",
+        "correctAnswer": "Two",
+        "options": [
+          "Five",
+          "Two",
+          "Ten",
+          "Six"
+        ],
+        "correctAnswerFr": "Deux",
+        "optionsFr": [
+          "Cinq",
+          "Deux",
+          "Dix",
+          "Six"
+        ],
+        "explain": "\"Kubili\" = Two.",
+        "explainFr": "« Kubili » = Deux."
+      },
+      {
+        "id": "zu-k3a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kuthathu\" mean?",
+        "questionFr": "Que veut dire « Kuthathu » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "Three",
+          "Two",
+          "Six",
+          "One"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Trois",
+          "Deux",
+          "Six",
+          "Un"
+        ],
+        "explain": "\"Kuthathu\" = Three.",
+        "explainFr": "« Kuthathu » = Trois."
+      },
+      {
+        "id": "zu-k3a4-q5",
+        "type": "multiple-choice",
+        "question": "Mkhulu Ndlovu asks: \"Obhanana abathathu, ngicela.\" Give the right number.",
+        "questionFr": "Mkhulu Ndlovu demande : « Obhanana abathathu, ngicela. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three plantains.",
+        "explainFr": "Trois plantains.",
+        "act": {
+          "scene": "food",
+          "line": "Obhanana abathathu, ngicela.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "zu-k3a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kune\" mean?",
+        "questionFr": "Que veut dire « Kune » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Five",
+          "Three",
+          "Four",
+          "Seven"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Cinq",
+          "Trois",
+          "Quatre",
+          "Sept"
+        ],
+        "explain": "\"Kune\" = Four.",
+        "explainFr": "« Kune » = Quatre."
+      },
+      {
+        "id": "zu-k3a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kuhlanu\" mean?",
+        "questionFr": "Que veut dire « Kuhlanu » ?",
+        "correctAnswer": "Five",
+        "options": [
+          "Three",
+          "Four",
+          "Five",
+          "Seven"
+        ],
+        "correctAnswerFr": "Cinq",
+        "optionsFr": [
+          "Trois",
+          "Quatre",
+          "Cinq",
+          "Sept"
+        ],
+        "explain": "\"Kuhlanu\" = Five.",
+        "explainFr": "« Kuhlanu » = Cinq."
+      },
+      {
+        "id": "zu-k3a4-q8",
+        "type": "multiple-choice",
+        "question": "Sipho asks: \"Ngifuna opelepele abane.\" Give the right number.",
+        "questionFr": "Sipho demande : « Ngifuna opelepele abane. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Abane\" = four (people-like words).",
+        "explainFr": "« Abane » = quatre.",
+        "act": {
+          "scene": "food",
+          "line": "Ngifuna opelepele abane.",
+          "npc": "ugo",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "zu-k3a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Isithupha\" mean?",
+        "questionFr": "Que veut dire « Isithupha » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Three",
+          "Six",
+          "Four",
+          "Two"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Trois",
+          "Six",
+          "Quatre",
+          "Deux"
+        ],
+        "explain": "\"Isithupha\" = six: it also means thumb (five fingers, then the thumb of the other hand).",
+        "explainFr": "« Isithupha » = six : ça veut aussi dire pouce (cinq doigts, puis le pouce de l'autre main)."
+      },
+      {
+        "id": "zu-k3a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Isikhombisa\" mean?",
+        "questionFr": "Que veut dire « Isikhombisa » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Seven",
+          "Three",
+          "Six",
+          "One"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Sept",
+          "Trois",
+          "Six",
+          "Un"
+        ],
+        "explain": "\"Isikhombisa\" = seven: the pointing finger (khomba = point).",
+        "explainFr": "« Isikhombisa » = sept : le doigt qui montre (khomba = montrer)."
+      },
+      {
+        "id": "zu-k3a4-q11",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Letha amapuleti amahlanu.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Letha amapuleti amahlanu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the family dinner (ama- words take ama-hlanu).",
+        "explainFr": "Cinq assiettes pour le dîner.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Letha amapuleti amahlanu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k3a4-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi\" mean?",
+        "questionFr": "Que veut dire « Ishumi » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Ten",
+          "Two",
+          "Six",
+          "Five"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Dix",
+          "Deux",
+          "Six",
+          "Cinq"
+        ],
+        "explain": "\"Ishumi\" = Ten.",
+        "explainFr": "« Ishumi » = Dix."
+      },
+      {
+        "id": "zu-k3a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"One\" in Zulu?",
+        "questionFr": "Comment dit-on « Un » en zoulou ?",
+        "correctAnswer": "Kunye",
+        "options": [
+          "Kunye",
+          "Ishumi",
+          "Kuthathu",
+          "Isikhombisa"
+        ],
+        "explain": "\"Kunye, kubili, kuthathu\" = one, two, three: counting out loud.",
+        "explainFr": "« Kunye, kubili, kuthathu » = un, deux, trois : compter à voix haute."
+      },
+      {
+        "id": "zu-k3a4-q14",
+        "type": "multiple-choice",
+        "question": "Mkhulu Ndlovu asks: \"Nginike opelepele abayisithupha.\" Give the right number.",
+        "questionFr": "Mkhulu Ndlovu demande : « Nginike opelepele abayisithupha. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "\"Abayisithupha\" = six (aba + yi + isithupha).",
+        "explainFr": "« Abayisithupha » = six.",
+        "act": {
+          "scene": "food",
+          "line": "Nginike opelepele abayisithupha.",
+          "npc": "elder",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "zu-k3a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Zulu?",
+        "questionFr": "Comment dit-on « Quatre » en zoulou ?",
+        "correctAnswer": "Kune",
+        "options": [
+          "Kune",
+          "Ishumi",
+          "Kuthathu",
+          "Isikhombisa"
+        ],
+        "explain": "\"Kune\" = Four.",
+        "explainFr": "« Kune » = Quatre."
+      },
+      {
+        "id": "zu-k3a4-q16",
+        "type": "multiple-choice",
+        "question": "Count on: kuhlanu, isithupha, isikhombisa, isishiyagalombili ... What comes next?",
+        "questionFr": "Continue : kuhlanu, isithupha, isikhombisa, isishiyagalombili ... Quel nombre vient ensuite ?",
+        "correctAnswer": "Isishiyagalolunye",
+        "options": [
+          "Isishiyagalolunye",
+          "Ishumi",
+          "Kune",
+          "Kunye"
+        ],
+        "explain": "isishiyagalombili = 8 (leave out two), isishiyagalolunye = 9 (leave out one), ishumi = 10.",
+        "explainFr": "isishiyagalombili = 8 (en laisser deux), isishiyagalolunye = 9 (en laisser un), ishumi = 10."
+      },
+      {
+        "id": "zu-k3a4-q17",
+        "type": "multiple-choice",
+        "question": "Sipho asks: \"Obhanana abayisikhombisa, mntanami!\" Give the right number.",
+        "questionFr": "Sipho demande : « Obhanana abayisikhombisa, mntanami! » Donne le bon nombre.",
+        "correctAnswer": "7",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "explain": "\"Isikhombisa\" = seven.",
+        "explainFr": "« Isikhombisa » = sept.",
+        "act": {
+          "scene": "food",
+          "line": "Obhanana abayisikhombisa, mntanami!",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "zu-k3a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Zulu?",
+        "questionFr": "Comment dit-on « Trois » en zoulou ?",
+        "correctAnswer": "Kuthathu",
+        "options": [
+          "Kuhlanu",
+          "Kubili",
+          "Ishumi",
+          "Kuthathu"
+        ],
+        "explain": "\"Kuthathu\" = Three.",
+        "explainFr": "« Kuthathu » = Trois."
+      },
+      {
+        "id": "zu-k3a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Zulu?",
+        "questionFr": "Comment dit-on « Deux » en zoulou ?",
+        "correctAnswer": "Kubili",
+        "options": [
+          "Isithupha",
+          "Kuthathu",
+          "Kubili",
+          "Ishumi"
+        ],
+        "explain": "\"Kubili\" = Two.",
+        "explainFr": "« Kubili » = Deux."
+      },
+      {
+        "id": "zu-k3a4-q20",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Opelepele abayishumi, ngicela.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Opelepele abayishumi, ngicela. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Ishumi\" = ten. You can count to ten!",
+        "explainFr": "« Ishumi » = dix. Tu sais compter jusqu'à dix !",
+        "act": {
+          "scene": "food",
+          "line": "Opelepele abayishumi, ngicela.",
+          "npc": "woman",
+          "count": "pepper"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zu-k3a-5",
+    "stageId": "zulu-stage-3",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the school chest",
+    "titleFr": "Révision : le coffre de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Kunye\" mean?",
+        "questionFr": "Que veut dire « Kunye » ?",
+        "correctAnswer": "One",
+        "options": [
+          "Two",
+          "Six",
+          "One",
+          "Seven"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Deux",
+          "Six",
+          "Un",
+          "Sept"
+        ],
+        "explain": "\"Kunye, kubili, kuthathu\" = one, two, three: counting out loud.",
+        "explainFr": "« Kunye, kubili, kuthathu » = un, deux, trois : compter à voix haute."
+      },
+      {
+        "id": "zu-k3a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate\" in Zulu?",
+        "questionFr": "Comment dit-on « Assiette » en zoulou ?",
+        "correctAnswer": "Ipuleti",
+        "options": [
+          "Ibhodwe",
+          "Kuvuthiwe",
+          "Ipuleti",
+          "Isitshulu"
+        ],
+        "explain": "\"Ipuleti\" = plate; many: \"amapuleti\".",
+        "explainFr": "« Ipuleti » = assiette ; plusieurs : « amapuleti »."
+      },
+      {
+        "id": "zu-k3a5-q3",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Sula ibhodi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Sula ibhodi. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Sula\" = wipe. Fetch the duster from the table.",
+        "explainFr": "« Sula » = efface. Va chercher la brosse.",
+        "act": {
+          "scene": "school",
+          "line": "Sula ibhodi."
+        }
+      },
+      {
+        "id": "zu-k3a5-q4",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Letha upelepele.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Letha upelepele. »",
+        "correctAnswer": "Bring the pepper",
+        "options": [
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring water",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Apporte le piment",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte de l'eau",
+          "Lève-toi"
+        ],
+        "explain": "\"Upelepele\" = pepper: for the stew.",
+        "explainFr": "« Upelepele » = piment : pour le ragoût.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Letha upelepele.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k3a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Zulu?",
+        "questionFr": "Comment dit-on « Trois » en zoulou ?",
+        "correctAnswer": "Kuthathu",
+        "options": [
+          "Kuhlanu",
+          "Kubili",
+          "Ishumi",
+          "Kuthathu"
+        ],
+        "explain": "\"Kuthathu\" = Three.",
+        "explainFr": "« Kuthathu » = Trois."
+      },
+      {
+        "id": "zu-k3a5-q6",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Letha amapuleti amahlanu.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Letha amapuleti amahlanu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the family dinner (ama- words take ama-hlanu).",
+        "explainFr": "Cinq assiettes pour le dîner.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Letha amapuleti amahlanu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k3a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Umbila\" mean?",
+        "questionFr": "Que veut dire « Umbila » ?",
+        "correctAnswer": "Corn, mealies",
+        "options": [
+          "Pepper",
+          "Shop, stall",
+          "How much?",
+          "Corn, mealies"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Piment",
+          "Boutique, étal",
+          "Combien ?",
+          "Maïs"
+        ],
+        "explain": "\"Umbila\" = maize: roasted mealies are a street snack.",
+        "explainFr": "« Umbila » = maïs : le maïs grillé est un en-cas de rue."
+      },
+      {
+        "id": "zu-k3a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Isikhwama\" mean?",
+        "questionFr": "Que veut dire « Isikhwama » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Chalk",
+          "Student",
+          "Board",
+          "Bag"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Craie",
+          "Élève",
+          "Tableau",
+          "Sac"
+        ],
+        "explain": "\"Isikhwama\" = Bag.",
+        "explainFr": "« Isikhwama » = Sac."
+      },
+      {
+        "id": "zu-k3a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ikilasi\" mean?",
+        "questionFr": "Que veut dire « Ikilasi » ?",
+        "correctAnswer": "Classroom",
+        "options": [
+          "Board",
+          "Bag",
+          "Classroom",
+          "Student"
+        ],
+        "correctAnswerFr": "Salle de classe",
+        "optionsFr": [
+          "Tableau",
+          "Sac",
+          "Salle de classe",
+          "Élève"
+        ],
+        "explain": "\"Ikilasi\" = Classroom.",
+        "explainFr": "« Ikilasi » = Salle de classe."
+      },
+      {
+        "id": "zu-k3a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Zulu?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en zoulou ?",
+        "correctAnswer": "Izinkuni",
+        "options": [
+          "Usawoti",
+          "Isitshulu",
+          "Ikhishi",
+          "Izinkuni"
+        ],
+        "explain": "\"Izinkuni\" = Firewood.",
+        "explainFr": "« Izinkuni » = Bois de chauffe."
+      },
+      {
+        "id": "zu-k3a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ibhodwe\" mean?",
+        "questionFr": "Que veut dire « Ibhodwe » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Cooking pot",
+          "Firewood",
+          "Plate",
+          "Stew"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Marmite",
+          "Bois de chauffe",
+          "Assiette",
+          "Ragoût"
+        ],
+        "explain": "\"Ibhodwe\" = Cooking pot.",
+        "explainFr": "« Ibhodwe » = Marmite."
+      },
+      {
+        "id": "zu-k3a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Zulu?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en zoulou ?",
+        "correctAnswer": "Uthisha",
+        "options": [
+          "Ikilasi",
+          "Uthisha",
+          "Ibhodi",
+          "Incwadi"
+        ],
+        "explain": "\"Uthisha\" = teacher. Pupils call them \"Thisha\".",
+        "explainFr": "« Uthisha » = enseignant. Les élèves disent « Thisha »."
+      },
+      {
+        "id": "zu-k3a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Isikhombisa\" mean?",
+        "questionFr": "Que veut dire « Isikhombisa » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Seven",
+          "Three",
+          "Six",
+          "One"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Sept",
+          "Trois",
+          "Six",
+          "Un"
+        ],
+        "explain": "\"Isikhombisa\" = seven: the pointing finger (khomba = point).",
+        "explainFr": "« Isikhombisa » = sept : le doigt qui montre (khomba = montrer)."
+      },
+      {
+        "id": "zu-k3a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Zulu?",
+        "questionFr": "Comment dit-on « Élève » en zoulou ?",
+        "correctAnswer": "Umfundi",
+        "options": [
+          "Umfundi",
+          "Uthisha",
+          "Ibhodi",
+          "Incwadi"
+        ],
+        "explain": "\"Umfundi\" = student: from funda = learn, read.",
+        "explainFr": "« Umfundi » = élève : de funda = apprendre, lire."
+      },
+      {
+        "id": "zu-k3a5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Nginike upelepele.\"",
+        "questionFr": "Fais ce que demande Sipho : « Nginike upelepele. »",
+        "correctAnswer": "Give the pepper",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne le piment",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Upelepele\" = pepper.",
+        "explainFr": "« Upelepele » = piment.",
+        "act": {
+          "scene": "food",
+          "line": "Nginike upelepele.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k3a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Ubhanana\" mean?",
+        "questionFr": "Que veut dire « Ubhanana » ?",
+        "correctAnswer": "Banana, plantain",
+        "options": [
+          "Pepper",
+          "Banana, plantain",
+          "Money",
+          "Food; to eat"
+        ],
+        "correctAnswerFr": "Banane, plantain",
+        "optionsFr": [
+          "Piment",
+          "Banane, plantain",
+          "Argent",
+          "Nourriture ; manger"
+        ],
+        "explain": "\"Ubhanana\" = Banana, plantain.",
+        "explainFr": "« Ubhanana » = Banane, plantain."
+      },
+      {
+        "id": "zu-k3a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Kuhlanu\" mean?",
+        "questionFr": "Que veut dire « Kuhlanu » ?",
+        "correctAnswer": "Five",
+        "options": [
+          "Three",
+          "Four",
+          "Five",
+          "Seven"
+        ],
+        "correctAnswerFr": "Cinq",
+        "optionsFr": [
+          "Trois",
+          "Quatre",
+          "Cinq",
+          "Sept"
+        ],
+        "explain": "\"Kuhlanu\" = Five.",
+        "explainFr": "« Kuhlanu » = Cinq."
+      },
+      {
+        "id": "zu-k3a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Usawoti\" mean?",
+        "questionFr": "Que veut dire « Usawoti » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Stew",
+          "It is cooked",
+          "Salt",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Ragoût",
+          "C'est cuit",
+          "Sel",
+          "Cuisine"
+        ],
+        "explain": "\"Usawoti\" = Salt.",
+        "explainFr": "« Usawoti » = Sel."
+      },
+      {
+        "id": "zu-k3a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Imali\" mean?",
+        "questionFr": "Que veut dire « Imali » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Pepper",
+          "How much?",
+          "Food; to eat",
+          "Money"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Piment",
+          "Combien ?",
+          "Nourriture ; manger",
+          "Argent"
+        ],
+        "explain": "\"Imali\" = Money.",
+        "explainFr": "« Imali » = Argent."
+      },
+      {
+        "id": "zu-k3a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, mealies\" in Zulu?",
+        "questionFr": "Comment dit-on « Maïs » en zoulou ?",
+        "correctAnswer": "Umbila",
+        "options": [
+          "Isitolo",
+          "Imali",
+          "Ukudla",
+          "Umbila"
+        ],
+        "explain": "\"Umbila\" = maize: roasted mealies are a street snack.",
+        "explainFr": "« Umbila » = maïs : le maïs grillé est un en-cas de rue."
+      }
+    ]
+  },
+  {
+    "id": "zu-k3a-6",
+    "stageId": "zulu-stage-3",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Usuku lwesikole: a school day",
+    "titleFr": "Usuku lwesikole : une journée d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3a6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Sanibonani! Hlalani phansi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Sanibonani! Hlalani phansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Morning: class starts.",
+        "explainFr": "Le matin : la classe commence.",
+        "act": {
+          "scene": "school",
+          "line": "Sanibonani! Hlalani phansi.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "zu-k3a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Zulu?",
+        "questionFr": "Comment dit-on « Sac » en zoulou ?",
+        "correctAnswer": "Isikhwama",
+        "options": [
+          "Isikhwama",
+          "Ibhodi",
+          "Uthisha",
+          "Incwadi"
+        ],
+        "explain": "\"Isikhwama\" = Bag.",
+        "explainFr": "« Isikhwama » = Sac."
+      },
+      {
+        "id": "zu-k3a6-q3",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Vula incwadi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Vula incwadi. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Reading time.",
+        "explainFr": "L'heure de la lecture.",
+        "act": {
+          "scene": "school",
+          "line": "Vula incwadi."
+        }
+      },
+      {
+        "id": "zu-k3a6-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Isithupha\" mean?",
+        "questionFr": "Que veut dire « Isithupha » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Three",
+          "Six",
+          "Four",
+          "Two"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Trois",
+          "Six",
+          "Quatre",
+          "Deux"
+        ],
+        "explain": "\"Isithupha\" = six: it also means thumb (five fingers, then the thumb of the other hand).",
+        "explainFr": "« Isithupha » = six : ça veut aussi dire pouce (cinq doigts, puis le pouce de l'autre main)."
+      },
+      {
+        "id": "zu-k3a6-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bhala igama lakho ebhodini.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bhala igama lakho ebhodini. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Your turn at the board.",
+        "explainFr": "Ton tour au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Bhala igama lakho ebhodini.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "zu-k3a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cooked\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est cuit » en zoulou ?",
+        "correctAnswer": "Kuvuthiwe",
+        "options": [
+          "Ikhishi",
+          "Isitshulu",
+          "Kuvuthiwe",
+          "Ibhodwe"
+        ],
+        "explain": "\"Kuvuthiwe\" = It is cooked.",
+        "explainFr": "« Kuvuthiwe » = C'est cuit."
+      },
+      {
+        "id": "zu-k3a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Hambani kahle! Thatha isikhwama sakho.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Hambani kahle! Thatha isikhwama sakho. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Home time: take your bag.",
+        "explainFr": "L'heure de rentrer : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Hambani kahle! Thatha isikhwama sakho."
+        }
+      },
+      {
+        "id": "zu-k3a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ukudla\" mean?",
+        "questionFr": "Que veut dire « Ukudla » ?",
+        "correctAnswer": "Food; to eat",
+        "options": [
+          "Food; to eat",
+          "Banana, plantain",
+          "Pepper",
+          "Corn, mealies"
+        ],
+        "correctAnswerFr": "Nourriture ; manger",
+        "optionsFr": [
+          "Nourriture ; manger",
+          "Banane, plantain",
+          "Piment",
+          "Maïs"
+        ],
+        "explain": "\"Ukudla\" = food, and also \"to eat\".",
+        "explainFr": "« Ukudla » = nourriture, et aussi « manger »."
+      },
+      {
+        "id": "zu-k3a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food; to eat\" in Zulu?",
+        "questionFr": "Comment dit-on « Nourriture ; manger » en zoulou ?",
+        "correctAnswer": "Ukudla",
+        "options": [
+          "Imali",
+          "Malini?",
+          "Ubhanana",
+          "Ukudla"
+        ],
+        "explain": "\"Ukudla\" = food, and also \"to eat\".",
+        "explainFr": "« Ukudla » = nourriture, et aussi « manger »."
+      },
+      {
+        "id": "zu-k3a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Ngicela umbila.\"",
+        "questionFr": "Fais ce que demande Sipho : « Ngicela umbila. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "Afternoon at the stall.",
+        "explainFr": "L'après-midi à l'étal.",
+        "act": {
+          "scene": "food",
+          "line": "Ngicela umbila.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k3a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Umfundi\" mean?",
+        "questionFr": "Que veut dire « Umfundi » ?",
+        "correctAnswer": "Student",
+        "options": [
+          "Teacher",
+          "Bag",
+          "Classroom",
+          "Student"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Enseignant(e)",
+          "Sac",
+          "Salle de classe",
+          "Élève"
+        ],
+        "explain": "\"Umfundi\" = student: from funda = learn, read.",
+        "explainFr": "« Umfundi » = élève : de funda = apprendre, lire."
+      },
+      {
+        "id": "zu-k3a6-q12",
+        "type": "multiple-choice",
+        "question": "Mkhulu Ndlovu asks: \"Nginike obhanana abathathu.\" Give the right number.",
+        "questionFr": "Mkhulu Ndlovu demande : « Nginike obhanana abathathu. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three plantains.",
+        "explainFr": "Trois plantains.",
+        "act": {
+          "scene": "food",
+          "line": "Nginike obhanana abathathu.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "zu-k3a6-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Banana, plantain\" in Zulu?",
+        "questionFr": "Comment dit-on « Banane, plantain » en zoulou ?",
+        "correctAnswer": "Ubhanana",
+        "options": [
+          "Imali",
+          "Umbila",
+          "Ubhanana",
+          "Malini?"
+        ],
+        "explain": "\"Ubhanana\" = Banana, plantain.",
+        "explainFr": "« Ubhanana » = Banane, plantain."
+      },
+      {
+        "id": "zu-k3a6-q14",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Thatha imali.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Thatha imali. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Thatha imali.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "zu-k3a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Zulu?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en zoulou ?",
+        "correctAnswer": "Uthisha",
+        "options": [
+          "Ikilasi",
+          "Uthisha",
+          "Ibhodi",
+          "Incwadi"
+        ],
+        "explain": "\"Uthisha\" = teacher. Pupils call them \"Thisha\".",
+        "explainFr": "« Uthisha » = enseignant. Les élèves disent « Thisha »."
+      },
+      {
+        "id": "zu-k3a6-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Kuthathu\" mean?",
+        "questionFr": "Que veut dire « Kuthathu » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "Three",
+          "Two",
+          "Six",
+          "One"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Trois",
+          "Deux",
+          "Six",
+          "Un"
+        ],
+        "explain": "\"Kuthathu\" = Three.",
+        "explainFr": "« Kuthathu » = Trois."
+      },
+      {
+        "id": "zu-k3a6-q17",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Sibane. Letha amapuleti amane.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Sibane. Letha amapuleti amane. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Sibane\" = we are four.",
+        "explainFr": "« Sibane » = nous sommes quatre.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sibane. Letha amapuleti amane.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k3a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"One\" in Zulu?",
+        "questionFr": "Comment dit-on « Un » en zoulou ?",
+        "correctAnswer": "Kunye",
+        "options": [
+          "Kunye",
+          "Ishumi",
+          "Kuthathu",
+          "Isikhombisa"
+        ],
+        "explain": "\"Kunye, kubili, kuthathu\" = one, two, three: counting out loud.",
+        "explainFr": "« Kunye, kubili, kuthathu » = un, deux, trois : compter à voix haute."
+      },
+      {
+        "id": "zu-k3a6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Isikhombisa\" mean?",
+        "questionFr": "Que veut dire « Isikhombisa » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Seven",
+          "Three",
+          "Six",
+          "One"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Sept",
+          "Trois",
+          "Six",
+          "Un"
+        ],
+        "explain": "\"Isikhombisa\" = seven: the pointing finger (khomba = point).",
+        "explainFr": "« Isikhombisa » = sept : le doigt qui montre (khomba = montrer)."
+      },
+      {
+        "id": "zu-k3a6-q20",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Woza udle! Thatha, uhlale. Masidle!\"",
+        "questionFr": "Fais ce que demande Nomsa : « Woza udle! Thatha, uhlale. Masidle! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner: \"Masidle!\" = let us eat!",
+        "explainFr": "Le dîner : « Masidle ! » = mangeons !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Woza udle! Thatha, uhlale. Masidle!",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zu-k3a-7",
+    "stageId": "zulu-stage-3",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo: the school test",
+    "titleFr": "Isivivinyo : l'examen de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Sanibonani! Sukumani. Namhlanje kunesivivinyo.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Sanibonani! Sukumani. Namhlanje kunesivivinyo. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Namhlanje kunesivivinyo\" = today there is a test. Stand up!",
+        "explainFr": "« Namhlanje kunesivivinyo » = aujourd'hui, il y a une épreuve. Lève-toi !",
+        "act": {
+          "scene": "school",
+          "line": "Sanibonani! Sukumani. Namhlanje kunesivivinyo."
+        }
+      },
+      {
+        "id": "zu-k3a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Zulu?",
+        "questionFr": "Comment dit-on « Quatre » en zoulou ?",
+        "correctAnswer": "Kune",
+        "options": [
+          "Kune",
+          "Ishumi",
+          "Kuthathu",
+          "Isikhombisa"
+        ],
+        "explain": "\"Kune\" = Four.",
+        "explainFr": "« Kune » = Quatre."
+      },
+      {
+        "id": "zu-k3a7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhishi\" mean?",
+        "questionFr": "Que veut dire « Ikhishi » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Kitchen",
+          "It is cooked",
+          "Cooking pot",
+          "Firewood"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Cuisine",
+          "C'est cuit",
+          "Marmite",
+          "Bois de chauffe"
+        ],
+        "explain": "\"Ikhishi\" = Kitchen.",
+        "explainFr": "« Ikhishi » = Cuisine."
+      },
+      {
+        "id": "zu-k3a7-m3",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Sibane. Letha amapuleti amane.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Sibane. Letha amapuleti amane. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Sibane\" = we are four.",
+        "explainFr": "« Sibane » = nous sommes quatre.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sibane. Letha amapuleti amane.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k3a7-m4",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Sawubona, Thisha",
+        "options": [
+          "Sawubona, Thisha",
+          "Lala kahle",
+          "Hamba kahle",
+          "Cha"
+        ],
+        "explain": "The whole class greets together: \"Sawubona, Thisha!\" The teacher answers \"Sanibonani, bafundi!\"",
+        "explainFr": "Toute la classe salue : « Sawubona, Thisha ! » L'enseignant répond « Sanibonani, bafundi ! »"
+      },
+      {
+        "id": "zu-k3a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Ishoki\" mean?",
+        "questionFr": "Que veut dire « Ishoki » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Bag",
+          "Chalk",
+          "Student",
+          "Board"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Sac",
+          "Craie",
+          "Élève",
+          "Tableau"
+        ],
+        "explain": "\"Ishoki\" = Chalk.",
+        "explainFr": "« Ishoki » = Craie."
+      },
+      {
+        "id": "zu-k3a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Ibhodwe\" mean?",
+        "questionFr": "Que veut dire « Ibhodwe » ?",
+        "correctAnswer": "Cooking pot",
+        "options": [
+          "Cooking pot",
+          "Firewood",
+          "Plate",
+          "Stew"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Marmite",
+          "Bois de chauffe",
+          "Assiette",
+          "Ragoût"
+        ],
+        "explain": "\"Ibhodwe\" = Cooking pot.",
+        "explainFr": "« Ibhodwe » = Marmite."
+      },
+      {
+        "id": "zu-k3a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food; to eat\" in Zulu?",
+        "questionFr": "Comment dit-on « Nourriture ; manger » en zoulou ?",
+        "correctAnswer": "Ukudla",
+        "options": [
+          "Imali",
+          "Malini?",
+          "Ubhanana",
+          "Ukudla"
+        ],
+        "explain": "\"Ukudla\" = food, and also \"to eat\".",
+        "explainFr": "« Ukudla » = nourriture, et aussi « manger »."
+      },
+      {
+        "id": "zu-k3a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ukudla\" mean?",
+        "questionFr": "Que veut dire « Ukudla » ?",
+        "correctAnswer": "Food; to eat",
+        "options": [
+          "Food; to eat",
+          "Banana, plantain",
+          "Pepper",
+          "Corn, mealies"
+        ],
+        "correctAnswerFr": "Nourriture ; manger",
+        "optionsFr": [
+          "Nourriture ; manger",
+          "Banane, plantain",
+          "Piment",
+          "Maïs"
+        ],
+        "explain": "\"Ukudla\" = food, and also \"to eat\".",
+        "explainFr": "« Ukudla » = nourriture, et aussi « manger »."
+      },
+      {
+        "id": "zu-k3a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Zulu?",
+        "questionFr": "Comment dit-on « Trois » en zoulou ?",
+        "correctAnswer": "Kuthathu",
+        "options": [
+          "Kuhlanu",
+          "Kubili",
+          "Ishumi",
+          "Kuthathu"
+        ],
+        "explain": "\"Kuthathu\" = Three.",
+        "explainFr": "« Kuthathu » = Trois."
+      },
+      {
+        "id": "zu-k3a7-m10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Sanibonani! Hlalani phansi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Sanibonani! Hlalani phansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Morning: class starts.",
+        "explainFr": "Le matin : la classe commence.",
+        "act": {
+          "scene": "school",
+          "line": "Sanibonani! Hlalani phansi.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "zu-k3a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Usawoti\" mean?",
+        "questionFr": "Que veut dire « Usawoti » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Stew",
+          "It is cooked",
+          "Salt",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Ragoût",
+          "C'est cuit",
+          "Sel",
+          "Cuisine"
+        ],
+        "explain": "\"Usawoti\" = Salt.",
+        "explainFr": "« Usawoti » = Sel."
+      },
+      {
+        "id": "zu-k3a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Kuvuthiwe\" mean?",
+        "questionFr": "Que veut dire « Kuvuthiwe » ?",
+        "correctAnswer": "It is cooked",
+        "options": [
+          "Kitchen",
+          "Firewood",
+          "Salt",
+          "It is cooked"
+        ],
+        "correctAnswerFr": "C'est cuit",
+        "optionsFr": [
+          "Cuisine",
+          "Bois de chauffe",
+          "Sel",
+          "C'est cuit"
+        ],
+        "explain": "\"Kuvuthiwe\" = It is cooked.",
+        "explainFr": "« Kuvuthiwe » = C'est cuit."
+      },
+      {
+        "id": "zu-k3a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book, letter\" in Zulu?",
+        "questionFr": "Comment dit-on « Livre, lettre » en zoulou ?",
+        "correctAnswer": "Incwadi",
+        "options": [
+          "Ibhodi",
+          "Incwadi",
+          "Uthisha",
+          "Isikhwama"
+        ],
+        "explain": "\"Incwadi\" = a book, and also a letter you send.",
+        "explainFr": "« Incwadi » = un livre, et aussi une lettre."
+      },
+      {
+        "id": "zu-k3a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, mealies\" in Zulu?",
+        "questionFr": "Comment dit-on « Maïs » en zoulou ?",
+        "correctAnswer": "Umbila",
+        "options": [
+          "Isitolo",
+          "Imali",
+          "Ukudla",
+          "Umbila"
+        ],
+        "explain": "\"Umbila\" = maize: roasted mealies are a street snack.",
+        "explainFr": "« Umbila » = maïs : le maïs grillé est un en-cas de rue."
+      },
+      {
+        "id": "zu-k3a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"One\" in Zulu?",
+        "questionFr": "Comment dit-on « Un » en zoulou ?",
+        "correctAnswer": "Kunye",
+        "options": [
+          "Kunye",
+          "Ishumi",
+          "Kuthathu",
+          "Isikhombisa"
+        ],
+        "explain": "\"Kunye, kubili, kuthathu\" = one, two, three: counting out loud.",
+        "explainFr": "« Kunye, kubili, kuthathu » = un, deux, trois : compter à voix haute."
+      },
+      {
+        "id": "zu-k3a7-m16",
+        "type": "multiple-choice",
+        "question": "Count on: kuhlanu, isithupha, isikhombisa, isishiyagalombili ... What comes next?",
+        "questionFr": "Continue : kuhlanu, isithupha, isikhombisa, isishiyagalombili ... Quel nombre vient ensuite ?",
+        "correctAnswer": "Isishiyagalolunye",
+        "options": [
+          "Isishiyagalolunye",
+          "Ishumi",
+          "Kune",
+          "Kunye"
+        ],
+        "explain": "isishiyagalombili = 8 (leave out two), isishiyagalolunye = 9 (leave out one), ishumi = 10.",
+        "explainFr": "isishiyagalombili = 8 (en laisser deux), isishiyagalolunye = 9 (en laisser un), ishumi = 10."
+      },
+      {
+        "id": "zu-k3a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Upelepele\" mean?",
+        "questionFr": "Que veut dire « Upelepele » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Banana, plantain",
+          "Pepper",
+          "Shop, stall",
+          "Food; to eat"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Banane, plantain",
+          "Piment",
+          "Boutique, étal",
+          "Nourriture ; manger"
+        ],
+        "explain": "\"Upelepele\" = Pepper.",
+        "explainFr": "« Upelepele » = Piment."
+      },
+      {
+        "id": "zu-k3a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Incwadi\" mean?",
+        "questionFr": "Que veut dire « Incwadi » ?",
+        "correctAnswer": "Book, letter",
+        "options": [
+          "Student",
+          "Bag",
+          "Teacher",
+          "Book, letter"
+        ],
+        "correctAnswerFr": "Livre, lettre",
+        "optionsFr": [
+          "Élève",
+          "Sac",
+          "Enseignant(e)",
+          "Livre, lettre"
+        ],
+        "explain": "\"Incwadi\" = a book, and also a letter you send.",
+        "explainFr": "« Incwadi » = un livre, et aussi une lettre."
+      },
+      {
+        "id": "zu-k3a7-q20",
+        "type": "multiple-choice",
+        "question": "Thisha smiles: \"Ungumfundi ohlakaniphile!\" What are you?",
+        "questionFr": "Thisha sourit : « Ungumfundi ohlakaniphile ! » Que es-tu ?",
+        "correctAnswer": "A clever student",
+        "options": [
+          "A clever student",
+          "A late student",
+          "A new teacher",
+          "A trader"
+        ],
+        "correctAnswerFr": "Un élève doué",
+        "optionsFr": [
+          "Un élève doué",
+          "Un élève en retard",
+          "Un nouvel enseignant",
+          "Un commerçant"
+        ],
+        "explain": "\"Ohlakaniphile\" = clever, wise. You are now Umfundi!",
+        "explainFr": "« Ohlakaniphile » = doué, sage. Te voilà Umfundi !"
+      }
+    ]
+  },
+  {
+    "id": "zu-k3b-1",
+    "stageId": "zulu-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Funda ubhale: read and write",
+    "titleFr": "Funda ubhale : lire et écrire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3b1-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Vula incwadi, uyifunde.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Vula incwadi, uyifunde. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Uyifunde\" = and read it.",
+        "explainFr": "« Uyifunde » = et lis-le.",
+        "act": {
+          "scene": "school",
+          "line": "Vula incwadi, uyifunde."
+        }
+      },
+      {
+        "id": "zu-k3b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Funda\" mean?",
+        "questionFr": "Que veut dire « Funda » ?",
+        "correctAnswer": "Read, learn",
+        "options": [
+          "Read, learn",
+          "Words, names",
+          "Write",
+          "Pen"
+        ],
+        "correctAnswerFr": "Lire, apprendre",
+        "optionsFr": [
+          "Lire, apprendre",
+          "Mots, noms",
+          "Écrire",
+          "Stylo"
+        ],
+        "explain": "\"Funda\" = read AND learn: a student is umfundi.",
+        "explainFr": "« Funda » = lire ET apprendre : un élève est umfundi."
+      },
+      {
+        "id": "zu-k3b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bhala\" mean?",
+        "questionFr": "Que veut dire « Bhala » ?",
+        "correctAnswer": "Write",
+        "options": [
+          "Exercise book",
+          "Read, learn",
+          "Letter (of the alphabet)",
+          "Write"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Cahier",
+          "Lire, apprendre",
+          "Lettre (de l'alphabet)",
+          "Écrire"
+        ],
+        "explain": "\"Bhala\" = Write.",
+        "explainFr": "« Bhala » = Écrire."
+      },
+      {
+        "id": "zu-k3b1-q4",
+        "type": "multiple-choice",
+        "question": "Zulu is written in which letters?",
+        "questionFr": "Le zoulou s'écrit avec quelles lettres ?",
+        "correctAnswer": "Latin letters (a b c)",
+        "options": [
+          "Latin letters (a b c)",
+          "Only Arabic letters",
+          "Chinese characters",
+          "It is never written"
+        ],
+        "correctAnswerFr": "Lettres latines (a b c)",
+        "optionsFr": [
+          "Lettres latines (a b c)",
+          "Seulement en lettres arabes",
+          "Caractères chinois",
+          "Il ne s'écrit jamais"
+        ],
+        "explain": "Zulu is written in Latin letters; the clicks get their own letters: c, q and x.",
+        "explainFr": "Le zoulou s'écrit en lettres latines ; les clics ont leurs propres lettres : c, q et x."
+      },
+      {
+        "id": "zu-k3b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ipeni\" mean?",
+        "questionFr": "Que veut dire « Ipeni » ?",
+        "correctAnswer": "Pen",
+        "options": [
+          "Exercise book",
+          "Read, learn",
+          "Pen",
+          "Words, names"
+        ],
+        "correctAnswerFr": "Stylo",
+        "optionsFr": [
+          "Cahier",
+          "Lire, apprendre",
+          "Stylo",
+          "Mots, noms"
+        ],
+        "explain": "\"Ipeni\" = Pen.",
+        "explainFr": "« Ipeni » = Stylo."
+      },
+      {
+        "id": "zu-k3b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ibhuku\" mean?",
+        "questionFr": "Que veut dire « Ibhuku » ?",
+        "correctAnswer": "Exercise book",
+        "options": [
+          "Pen",
+          "Exercise book",
+          "Read, learn",
+          "Write"
+        ],
+        "correctAnswerFr": "Cahier",
+        "optionsFr": [
+          "Stylo",
+          "Cahier",
+          "Lire, apprendre",
+          "Écrire"
+        ],
+        "explain": "\"Ibhuku\" = Exercise book.",
+        "explainFr": "« Ibhuku » = Cahier."
+      },
+      {
+        "id": "zu-k3b1-q7",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bhala igama lakho ebhodini.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bhala igama lakho ebhodini. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Bhala\" = write.",
+        "explainFr": "« Bhala » = écris.",
+        "act": {
+          "scene": "school",
+          "line": "Bhala igama lakho ebhodini.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "zu-k3b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Uhlamvu\" mean?",
+        "questionFr": "Que veut dire « Uhlamvu » ?",
+        "correctAnswer": "Letter (of the alphabet)",
+        "options": [
+          "Letter (of the alphabet)",
+          "Pen",
+          "Exercise book",
+          "Read, learn"
+        ],
+        "correctAnswerFr": "Lettre (de l'alphabet)",
+        "optionsFr": [
+          "Lettre (de l'alphabet)",
+          "Stylo",
+          "Cahier",
+          "Lire, apprendre"
+        ],
+        "explain": "\"Uhlamvu\" = Letter (of the alphabet).",
+        "explainFr": "« Uhlamvu » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "zu-k3b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Amagama\" mean?",
+        "questionFr": "Que veut dire « Amagama » ?",
+        "correctAnswer": "Words, names",
+        "options": [
+          "Write",
+          "Read, learn",
+          "Words, names",
+          "Pen"
+        ],
+        "correctAnswerFr": "Mots, noms",
+        "optionsFr": [
+          "Écrire",
+          "Lire, apprendre",
+          "Mots, noms",
+          "Stylo"
+        ],
+        "explain": "\"Igama\" = name AND word; many: \"amagama\".",
+        "explainFr": "« Igama » = nom ET mot ; plusieurs : « amagama »."
+      },
+      {
+        "id": "zu-k3b1-q10",
+        "type": "type-answer",
+        "question": "Type \"Read, learn\" in Zulu",
+        "questionFr": "Écris « Lire, apprendre » en zoulou",
+        "correctAnswer": "Funda",
+        "explain": "\"Funda\" = read AND learn: a student is umfundi.",
+        "explainFr": "« Funda » = lire ET apprendre : un élève est umfundi."
+      },
+      {
+        "id": "zu-k3b1-q11",
+        "type": "multiple-choice",
+        "question": "Thisha: \"Fundani ngokuzwakalayo.\" What must the class do?",
+        "questionFr": "Thisha : « Fundani ngokuzwakalayo. » Que doit faire la classe ?",
+        "correctAnswer": "Read out loud",
+        "options": [
+          "Read out loud",
+          "Write quietly",
+          "Go outside",
+          "Close the books"
+        ],
+        "correctAnswerFr": "Lire à voix haute",
+        "optionsFr": [
+          "Lire à voix haute",
+          "Écrire en silence",
+          "Sortir",
+          "Fermer les livres"
+        ],
+        "explain": "\"Fundani\" = read (all of you), \"ngokuzwakalayo\" = so it is heard: out loud.",
+        "explainFr": "« Fundani » = lisez, « ngokuzwakalayo » = à voix haute."
+      },
+      {
+        "id": "zu-k3b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter (of the alphabet)\" in Zulu?",
+        "questionFr": "Comment dit-on « Lettre (de l'alphabet) » en zoulou ?",
+        "correctAnswer": "Uhlamvu",
+        "options": [
+          "Ibhuku",
+          "Ipeni",
+          "Uhlamvu",
+          "Funda"
+        ],
+        "explain": "\"Uhlamvu\" = Letter (of the alphabet).",
+        "explainFr": "« Uhlamvu » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "zu-k3b1-q13",
+        "type": "type-answer",
+        "question": "Type \"Write\" in Zulu",
+        "questionFr": "Écris « Écrire » en zoulou",
+        "correctAnswer": "Bhala",
+        "explain": "\"Bhala\" = Write.",
+        "explainFr": "« Bhala » = Écrire."
+      },
+      {
+        "id": "zu-k3b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Write\" in Zulu?",
+        "questionFr": "Comment dit-on « Écrire » en zoulou ?",
+        "correctAnswer": "Bhala",
+        "options": [
+          "Amagama",
+          "Ipeni",
+          "Bhala",
+          "Funda"
+        ],
+        "explain": "\"Bhala\" = Write.",
+        "explainFr": "« Bhala » = Écrire."
+      },
+      {
+        "id": "zu-k3b1-q15",
+        "type": "multiple-choice",
+        "question": "Which one do you write WITH: ipeni or ibhuku?",
+        "questionFr": "Avec lequel écris-tu : ipeni ou ibhuku ?",
+        "correctAnswer": "Ipeni",
+        "options": [
+          "Ipeni",
+          "Ibhuku",
+          "Uhlamvu",
+          "Ikilasi"
+        ],
+        "explain": "Ipeni = pen; ibhuku = exercise book (you write IN it).",
+        "explainFr": "Ipeni = stylo ; ibhuku = cahier (on écrit DEDANS)."
+      },
+      {
+        "id": "zu-k3b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Read, learn\" in Zulu?",
+        "questionFr": "Comment dit-on « Lire, apprendre » en zoulou ?",
+        "correctAnswer": "Funda",
+        "options": [
+          "Bhala",
+          "Amagama",
+          "Ibhuku",
+          "Funda"
+        ],
+        "explain": "\"Funda\" = read AND learn: a student is umfundi.",
+        "explainFr": "« Funda » = lire ET apprendre : un élève est umfundi."
+      },
+      {
+        "id": "zu-k3b1-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Sula ibhodi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Sula ibhodi. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Wipe the board.",
+        "explainFr": "Efface le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Sula ibhodi."
+        }
+      },
+      {
+        "id": "zu-k3b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pen\" in Zulu?",
+        "questionFr": "Comment dit-on « Stylo » en zoulou ?",
+        "correctAnswer": "Ipeni",
+        "options": [
+          "Ipeni",
+          "Bhala",
+          "Uhlamvu",
+          "Amagama"
+        ],
+        "explain": "\"Ipeni\" = Pen.",
+        "explainFr": "« Ipeni » = Stylo."
+      },
+      {
+        "id": "zu-k3b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Exercise book\" in Zulu?",
+        "questionFr": "Comment dit-on « Cahier » en zoulou ?",
+        "correctAnswer": "Ibhuku",
+        "options": [
+          "Uhlamvu",
+          "Amagama",
+          "Ipeni",
+          "Ibhuku"
+        ],
+        "explain": "\"Ibhuku\" = Exercise book.",
+        "explainFr": "« Ibhuku » = Cahier."
+      },
+      {
+        "id": "zu-k3b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Words, names\" in Zulu?",
+        "questionFr": "Comment dit-on « Mots, noms » en zoulou ?",
+        "correctAnswer": "Amagama",
+        "options": [
+          "Bhala",
+          "Ibhuku",
+          "Uhlamvu",
+          "Amagama"
+        ],
+        "explain": "\"Igama\" = name AND word; many: \"amagama\".",
+        "explainFr": "« Igama » = nom ET mot ; plusieurs : « amagama »."
+      }
+    ]
+  },
+  {
+    "id": "zu-k3b-2",
+    "stageId": "zulu-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Lalelani! Listen, I do not understand",
+    "titleFr": "Lalelani ! Écoutez, je ne comprends pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3b2-q1",
+        "type": "multiple-choice",
+        "question": "The class is noisy. Thisha says \"Thulani!\" What does she want?",
+        "questionFr": "La classe est bruyante. Thisha dit « Thulani ! » Que veut-elle ?",
+        "correctAnswer": "Quiet",
+        "options": [
+          "Quiet",
+          "Singing",
+          "Running",
+          "Eating"
+        ],
+        "correctAnswerFr": "Du silence",
+        "optionsFr": [
+          "Du silence",
+          "Des chants",
+          "Des courses",
+          "Manger"
+        ]
+      },
+      {
+        "id": "zu-k3b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Lalelani\" mean?",
+        "questionFr": "Que veut dire « Lalelani » ?",
+        "correctAnswer": "Listen (all of you)",
+        "options": [
+          "Listen (all of you)",
+          "I know",
+          "Slowly",
+          "Be quiet (all of you)"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Écoutez",
+          "Je sais",
+          "Lentement",
+          "Taisez-vous"
+        ],
+        "explain": "\"Lalelani\" = Listen (all of you).",
+        "explainFr": "« Lalelani » = Écoutez."
+      },
+      {
+        "id": "zu-k3b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Thulani\" mean?",
+        "questionFr": "Que veut dire « Thulani » ?",
+        "correctAnswer": "Be quiet (all of you)",
+        "options": [
+          "Listen (all of you)",
+          "Slowly",
+          "I don't understand",
+          "Be quiet (all of you)"
+        ],
+        "correctAnswerFr": "Taisez-vous",
+        "optionsFr": [
+          "Écoutez",
+          "Lentement",
+          "Je ne comprends pas",
+          "Taisez-vous"
+        ],
+        "explain": "\"Thulani\" = Be quiet (all of you).",
+        "explainFr": "« Thulani » = Taisez-vous."
+      },
+      {
+        "id": "zu-k3b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Angazi\" mean?",
+        "questionFr": "Que veut dire « Angazi » ?",
+        "correctAnswer": "I don't know",
+        "options": [
+          "I don't know",
+          "I don't understand",
+          "Be quiet (all of you)",
+          "I know"
+        ],
+        "correctAnswerFr": "Je ne sais pas",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Je ne comprends pas",
+          "Taisez-vous",
+          "Je sais"
+        ],
+        "explain": "\"Angazi\" = I do not know; \"Ngiyazi\" = I know.",
+        "explainFr": "« Angazi » = je ne sais pas ; « Ngiyazi » = je sais."
+      },
+      {
+        "id": "zu-k3b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Hlalani phansi, nilalele.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Hlalani phansi, nilalele. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "\"Nilalele\" = and listen (all of you).",
+        "explainFr": "« Nilalele » = et écoutez.",
+        "act": {
+          "scene": "school",
+          "line": "Hlalani phansi, nilalele.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "zu-k3b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ngiyazi\" mean?",
+        "questionFr": "Que veut dire « Ngiyazi » ?",
+        "correctAnswer": "I know",
+        "options": [
+          "Listen (all of you)",
+          "Be quiet (all of you)",
+          "I know",
+          "I don't know"
+        ],
+        "correctAnswerFr": "Je sais",
+        "optionsFr": [
+          "Écoutez",
+          "Taisez-vous",
+          "Je sais",
+          "Je ne sais pas"
+        ],
+        "explain": "\"Ngiyazi\" = I know.",
+        "explainFr": "« Ngiyazi » = Je sais."
+      },
+      {
+        "id": "zu-k3b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Angiqondi\" mean?",
+        "questionFr": "Que veut dire « Angiqondi » ?",
+        "correctAnswer": "I don't understand",
+        "options": [
+          "I know",
+          "Slowly",
+          "Be quiet (all of you)",
+          "I don't understand"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je sais",
+          "Lentement",
+          "Taisez-vous",
+          "Je ne comprends pas"
+        ],
+        "explain": "\"Angiqondi\" = I do not understand (qonda = understand, also go straight).",
+        "explainFr": "« Angiqondi » = je ne comprends pas (qonda = comprendre, aussi aller droit)."
+      },
+      {
+        "id": "zu-k3b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kancane\" mean?",
+        "questionFr": "Que veut dire « Kancane » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "Slowly",
+          "I know",
+          "I don't understand",
+          "I don't know"
+        ],
+        "correctAnswerFr": "Lentement",
+        "optionsFr": [
+          "Lentement",
+          "Je sais",
+          "Je ne comprends pas",
+          "Je ne sais pas"
+        ],
+        "explain": "\"Kancane\" = Slowly.",
+        "explainFr": "« Kancane » = Lentement."
+      },
+      {
+        "id": "zu-k3b2-q9",
+        "type": "multiple-choice",
+        "question": "Thisha asks a question and you have no idea. What do you say?",
+        "questionFr": "Thisha pose une question et tu n'en as aucune idée. Que dis-tu ?",
+        "correctAnswer": "Angazi",
+        "options": [
+          "Angazi",
+          "Ngiyazi",
+          "Yebo",
+          "Ekhaya"
+        ]
+      },
+      {
+        "id": "zu-k3b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't know\" in Zulu?",
+        "questionFr": "Comment dit-on « Je ne sais pas » en zoulou ?",
+        "correctAnswer": "Angazi",
+        "options": [
+          "Kancane",
+          "Angazi",
+          "Lalelani",
+          "Ngiyazi"
+        ],
+        "explain": "\"Angazi\" = I do not know; \"Ngiyazi\" = I know.",
+        "explainFr": "« Angazi » = je ne sais pas ; « Ngiyazi » = je sais."
+      },
+      {
+        "id": "zu-k3b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Zulu?",
+        "questionFr": "Comment dit-on « Taisez-vous » en zoulou ?",
+        "correctAnswer": "Thulani",
+        "options": [
+          "Thulani",
+          "Angiqondi",
+          "Angazi",
+          "Ngiyazi"
+        ],
+        "explain": "\"Thulani\" = Be quiet (all of you).",
+        "explainFr": "« Thulani » = Taisez-vous."
+      },
+      {
+        "id": "zu-k3b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Zulu",
+        "questionFr": "Écris « Écoutez » en zoulou",
+        "correctAnswer": "Lalelani",
+        "explain": "\"Lalelani\" = Listen (all of you).",
+        "explainFr": "« Lalelani » = Écoutez."
+      },
+      {
+        "id": "zu-k3b2-q13",
+        "type": "multiple-choice",
+        "question": "Thisha speaks too fast. What do you ask?",
+        "questionFr": "Thisha parle trop vite. Que demandes-tu ?",
+        "correctAnswer": "Kancane, ngicela",
+        "options": [
+          "Kancane, ngicela",
+          "Ngokushesha, ngicela",
+          "Hamba kahle",
+          "Siyakwamukela"
+        ]
+      },
+      {
+        "id": "zu-k3b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Zulu?",
+        "questionFr": "Comment dit-on « Je sais » en zoulou ?",
+        "correctAnswer": "Ngiyazi",
+        "options": [
+          "Ngiyazi",
+          "Lalelani",
+          "Thulani",
+          "Angazi"
+        ],
+        "explain": "\"Ngiyazi\" = I know.",
+        "explainFr": "« Ngiyazi » = Je sais."
+      },
+      {
+        "id": "zu-k3b2-q15",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Zulu",
+        "questionFr": "Écris « Taisez-vous » en zoulou",
+        "correctAnswer": "Thulani",
+        "explain": "\"Thulani\" = Be quiet (all of you).",
+        "explainFr": "« Thulani » = Taisez-vous."
+      },
+      {
+        "id": "zu-k3b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Zulu?",
+        "questionFr": "Comment dit-on « Lentement » en zoulou ?",
+        "correctAnswer": "Kancane",
+        "options": [
+          "Lalelani",
+          "Ngiyazi",
+          "Angiqondi",
+          "Kancane"
+        ],
+        "explain": "\"Kancane\" = Slowly.",
+        "explainFr": "« Kancane » = Lentement."
+      },
+      {
+        "id": "zu-k3b2-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Khomba impendulo ebhodini.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Khomba impendulo ebhodini. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "Point at the answer on the board.",
+        "explainFr": "Montre la réponse au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Khomba impendulo ebhodini."
+        }
+      },
+      {
+        "id": "zu-k3b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Zulu?",
+        "questionFr": "Comment dit-on « Écoutez » en zoulou ?",
+        "correctAnswer": "Lalelani",
+        "options": [
+          "Kancane",
+          "Ngiyazi",
+          "Lalelani",
+          "Thulani"
+        ],
+        "explain": "\"Lalelani\" = Listen (all of you).",
+        "explainFr": "« Lalelani » = Écoutez."
+      },
+      {
+        "id": "zu-k3b2-q19",
+        "type": "type-answer",
+        "question": "Type \"I don't know\" in Zulu",
+        "questionFr": "Écris « Je ne sais pas » en zoulou",
+        "correctAnswer": "Angazi",
+        "explain": "\"Angazi\" = I do not know; \"Ngiyazi\" = I know.",
+        "explainFr": "« Angazi » = je ne sais pas ; « Ngiyazi » = je sais."
+      },
+      {
+        "id": "zu-k3b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't understand\" in Zulu?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en zoulou ?",
+        "correctAnswer": "Angiqondi",
+        "options": [
+          "Kancane",
+          "Angiqondi",
+          "Thulani",
+          "Angazi"
+        ],
+        "explain": "\"Angiqondi\" = I do not understand (qonda = understand, also go straight).",
+        "explainFr": "« Angiqondi » = je ne comprends pas (qonda = comprendre, aussi aller droit)."
+      }
+    ]
+  },
+  {
+    "id": "zu-k3b-3",
+    "stageId": "zulu-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Umbuzo nempendulo: questions and answers",
+    "titleFr": "Umbuzo nempendulo : questions et réponses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3b3-q1",
+        "type": "multiple-choice",
+        "question": "You want to ask Thisha something. What do you say first?",
+        "questionFr": "Tu veux demander quelque chose à Thisha. Que dis-tu d'abord ?",
+        "correctAnswer": "Ngicela ukubuza umbuzo",
+        "options": [
+          "Ngicela ukubuza umbuzo",
+          "Thulani",
+          "Hamba kahle",
+          "Lala kahle"
+        ],
+        "explain": "\"Ngicela ukubuza umbuzo\" = may I ask a question.",
+        "explainFr": "« Ngicela ukubuza umbuzo » = puis-je poser une question."
+      },
+      {
+        "id": "zu-k3b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Umbuzo\" mean?",
+        "questionFr": "Que veut dire « Umbuzo » ?",
+        "correctAnswer": "Question",
+        "options": [
+          "Answer",
+          "Mistake",
+          "Try again",
+          "Question"
+        ],
+        "correctAnswerFr": "Question",
+        "optionsFr": [
+          "Réponse",
+          "Erreur",
+          "Réessaie",
+          "Question"
+        ],
+        "explain": "\"Umbuzo\" = Question.",
+        "explainFr": "« Umbuzo » = Question."
+      },
+      {
+        "id": "zu-k3b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Impendulo\" mean?",
+        "questionFr": "Que veut dire « Impendulo » ?",
+        "correctAnswer": "Answer",
+        "options": [
+          "Answer",
+          "Mistake",
+          "Question",
+          "Try again"
+        ],
+        "correctAnswerFr": "Réponse",
+        "optionsFr": [
+          "Réponse",
+          "Erreur",
+          "Question",
+          "Réessaie"
+        ],
+        "explain": "\"Impendulo\" = Answer.",
+        "explainFr": "« Impendulo » = Réponse."
+      },
+      {
+        "id": "zu-k3b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kulungile\" mean?",
+        "questionFr": "Que veut dire « Kulungile » ?",
+        "correctAnswer": "Right, OK",
+        "options": [
+          "Right, OK",
+          "Try again",
+          "Mistake",
+          "Ask"
+        ],
+        "correctAnswerFr": "C'est juste, d'accord",
+        "optionsFr": [
+          "C'est juste, d'accord",
+          "Réessaie",
+          "Erreur",
+          "Demande"
+        ],
+        "explain": "\"Kulungile\" = Right, OK.",
+        "explainFr": "« Kulungile » = C'est juste, d'accord."
+      },
+      {
+        "id": "zu-k3b3-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Unombuzo? Sukuma.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Unombuzo? Sukuma. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Unombuzo?\" = do you have a question? Stand to ask it.",
+        "explainFr": "« Unombuzo ? » = tu as une question ? Lève-toi pour la poser.",
+        "act": {
+          "scene": "school",
+          "line": "Unombuzo? Sukuma."
+        }
+      },
+      {
+        "id": "zu-k3b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Iphutha\" mean?",
+        "questionFr": "Que veut dire « Iphutha » ?",
+        "correctAnswer": "Mistake",
+        "options": [
+          "Mistake",
+          "Try again",
+          "Question",
+          "Ask"
+        ],
+        "correctAnswerFr": "Erreur",
+        "optionsFr": [
+          "Erreur",
+          "Réessaie",
+          "Question",
+          "Demande"
+        ],
+        "explain": "\"Iphutha\" = Mistake.",
+        "explainFr": "« Iphutha » = Erreur."
+      },
+      {
+        "id": "zu-k3b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Buza\" mean?",
+        "questionFr": "Que veut dire « Buza » ?",
+        "correctAnswer": "Ask",
+        "options": [
+          "Answer",
+          "Right, OK",
+          "Ask",
+          "Question"
+        ],
+        "correctAnswerFr": "Demande",
+        "optionsFr": [
+          "Réponse",
+          "C'est juste, d'accord",
+          "Demande",
+          "Question"
+        ],
+        "explain": "\"Buza\" = Ask.",
+        "explainFr": "« Buza » = Demande."
+      },
+      {
+        "id": "zu-k3b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Zama futhi\" mean?",
+        "questionFr": "Que veut dire « Zama futhi » ?",
+        "correctAnswer": "Try again",
+        "options": [
+          "Answer",
+          "Right, OK",
+          "Question",
+          "Try again"
+        ],
+        "correctAnswerFr": "Réessaie",
+        "optionsFr": [
+          "Réponse",
+          "C'est juste, d'accord",
+          "Question",
+          "Réessaie"
+        ],
+        "explain": "\"Zama futhi\" = Try again.",
+        "explainFr": "« Zama futhi » = Réessaie."
+      },
+      {
+        "id": "zu-k3b3-q9",
+        "type": "multiple-choice",
+        "question": "You answer and Thisha says \"Kulungile impela!\" Was it right?",
+        "questionFr": "Tu réponds et Thisha dit « Kulungile impela ! » Était-ce juste ?",
+        "correctAnswer": "Yes, exactly right",
+        "options": [
+          "Yes, exactly right",
+          "No, it was wrong",
+          "She did not hear",
+          "It is home time"
+        ],
+        "correctAnswerFr": "Oui, tout à fait juste",
+        "optionsFr": [
+          "Oui, tout à fait juste",
+          "Non, c'était faux",
+          "Elle n'a pas entendu",
+          "C'est l'heure de rentrer"
+        ]
+      },
+      {
+        "id": "zu-k3b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Answer\" in Zulu?",
+        "questionFr": "Comment dit-on « Réponse » en zoulou ?",
+        "correctAnswer": "Impendulo",
+        "options": [
+          "Zama futhi",
+          "Buza",
+          "Impendulo",
+          "Kulungile"
+        ],
+        "explain": "\"Impendulo\" = Answer.",
+        "explainFr": "« Impendulo » = Réponse."
+      },
+      {
+        "id": "zu-k3b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ask\" in Zulu?",
+        "questionFr": "Comment dit-on « Demande » en zoulou ?",
+        "correctAnswer": "Buza",
+        "options": [
+          "Umbuzo",
+          "Zama futhi",
+          "Buza",
+          "Impendulo"
+        ],
+        "explain": "\"Buza\" = Ask.",
+        "explainFr": "« Buza » = Demande."
+      },
+      {
+        "id": "zu-k3b3-q12",
+        "type": "type-answer",
+        "question": "Type \"Right, OK\" in Zulu",
+        "questionFr": "Écris « C'est juste, d'accord » en zoulou",
+        "correctAnswer": "Kulungile",
+        "explain": "\"Kulungile\" = Right, OK.",
+        "explainFr": "« Kulungile » = C'est juste, d'accord."
+      },
+      {
+        "id": "zu-k3b3-q13",
+        "type": "multiple-choice",
+        "question": "Sipho makes a mistake. Thisha says \"Akunandaba, zama futhi.\" What does she mean?",
+        "questionFr": "Sipho fait une erreur. Thisha dit « Akunandaba, zama futhi. » Que veut-elle dire ?",
+        "correctAnswer": "Never mind, try again",
+        "options": [
+          "Never mind, try again",
+          "Go home",
+          "Be quiet",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Pas grave, réessaie",
+        "optionsFr": [
+          "Pas grave, réessaie",
+          "Rentre",
+          "Tais-toi",
+          "Assieds-toi"
+        ]
+      },
+      {
+        "id": "zu-k3b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Question\" in Zulu?",
+        "questionFr": "Comment dit-on « Question » en zoulou ?",
+        "correctAnswer": "Umbuzo",
+        "options": [
+          "Iphutha",
+          "Impendulo",
+          "Buza",
+          "Umbuzo"
+        ],
+        "explain": "\"Umbuzo\" = Question.",
+        "explainFr": "« Umbuzo » = Question."
+      },
+      {
+        "id": "zu-k3b3-q15",
+        "type": "type-answer",
+        "question": "Type \"Question\" in Zulu",
+        "questionFr": "Écris « Question » en zoulou",
+        "correctAnswer": "Umbuzo",
+        "explain": "\"Umbuzo\" = Question.",
+        "explainFr": "« Umbuzo » = Question."
+      },
+      {
+        "id": "zu-k3b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mistake\" in Zulu?",
+        "questionFr": "Comment dit-on « Erreur » en zoulou ?",
+        "correctAnswer": "Iphutha",
+        "options": [
+          "Buza",
+          "Kulungile",
+          "Iphutha",
+          "Impendulo"
+        ],
+        "explain": "\"Iphutha\" = Mistake.",
+        "explainFr": "« Iphutha » = Erreur."
+      },
+      {
+        "id": "zu-k3b3-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bhala impendulo ebhodini.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bhala impendulo ebhodini. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Write the answer on the board.",
+        "explainFr": "Écris la réponse au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Bhala impendulo ebhodini.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "zu-k3b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Right, OK\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est juste, d'accord » en zoulou ?",
+        "correctAnswer": "Kulungile",
+        "options": [
+          "Kulungile",
+          "Iphutha",
+          "Umbuzo",
+          "Buza"
+        ],
+        "explain": "\"Kulungile\" = Right, OK.",
+        "explainFr": "« Kulungile » = C'est juste, d'accord."
+      },
+      {
+        "id": "zu-k3b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Try again\" in Zulu?",
+        "questionFr": "Comment dit-on « Réessaie » en zoulou ?",
+        "correctAnswer": "Zama futhi",
+        "options": [
+          "Zama futhi",
+          "Umbuzo",
+          "Impendulo",
+          "Iphutha"
+        ],
+        "explain": "\"Zama futhi\" = Try again.",
+        "explainFr": "« Zama futhi » = Réessaie."
+      },
+      {
+        "id": "zu-k3b3-q20",
+        "type": "type-answer",
+        "question": "Type \"Answer\" in Zulu",
+        "questionFr": "Écris « Réponse » en zoulou",
+        "correctAnswer": "Impendulo",
+        "explain": "\"Impendulo\" = Answer.",
+        "explainFr": "« Impendulo » = Réponse."
+      }
+    ]
+  },
+  {
+    "id": "zu-k3b-4",
+    "stageId": "zulu-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Izinto zesikole: school things",
+    "titleFr": "Izinto zesikole : les affaires d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3b4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Itafula\" mean?",
+        "questionFr": "Que veut dire « Itafula » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Break time",
+          "Table",
+          "Pencil",
+          "Ruler"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Récréation",
+          "Table",
+          "Crayon",
+          "Règle"
+        ],
+        "explain": "\"Itafula\" = Table.",
+        "explainFr": "« Itafula » = Table."
+      },
+      {
+        "id": "zu-k3b4-q2",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Thatha isikhwama, ukhiphe ipensela.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Thatha isikhwama, ukhiphe ipensela. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Ukhiphe\" = and take out. First, take your bag.",
+        "explainFr": "« Ukhiphe » = et sors. D'abord, prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Thatha isikhwama, ukhiphe ipensela."
+        }
+      },
+      {
+        "id": "zu-k3b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Irabha\" mean?",
+        "questionFr": "Que veut dire « Irabha » ?",
+        "correctAnswer": "Eraser",
+        "options": [
+          "Ruler",
+          "Break time",
+          "Bell",
+          "Eraser"
+        ],
+        "correctAnswerFr": "Gomme",
+        "optionsFr": [
+          "Règle",
+          "Récréation",
+          "Cloche",
+          "Gomme"
+        ],
+        "explain": "\"Irabha\" = Eraser.",
+        "explainFr": "« Irabha » = Gomme."
+      },
+      {
+        "id": "zu-k3b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Irula\" mean?",
+        "questionFr": "Que veut dire « Irula » ?",
+        "correctAnswer": "Ruler",
+        "options": [
+          "Pencil",
+          "Table",
+          "Eraser",
+          "Ruler"
+        ],
+        "correctAnswerFr": "Règle",
+        "optionsFr": [
+          "Crayon",
+          "Table",
+          "Gomme",
+          "Règle"
+        ],
+        "explain": "\"Irula\" = Ruler.",
+        "explainFr": "« Irula » = Règle."
+      },
+      {
+        "id": "zu-k3b4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ipensela\" mean?",
+        "questionFr": "Que veut dire « Ipensela » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "Table",
+          "Ruler",
+          "Pencil",
+          "Bell"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Table",
+          "Règle",
+          "Crayon",
+          "Cloche"
+        ],
+        "explain": "\"Ipensela\" = Pencil.",
+        "explainFr": "« Ipensela » = Crayon."
+      },
+      {
+        "id": "zu-k3b4-q6",
+        "type": "multiple-choice",
+        "question": "The insimbi rings at 10. What time is it?",
+        "questionFr": "L'insimbi sonne à 10 h. Quelle heure est-ce ?",
+        "correctAnswer": "Break time",
+        "options": [
+          "Break time",
+          "Bedtime",
+          "Market day",
+          "Prayer time"
+        ],
+        "correctAnswerFr": "La récréation",
+        "optionsFr": [
+          "La récréation",
+          "L'heure du coucher",
+          "Jour de marché",
+          "L'heure de la prière"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Insimbi! Yikhefu!",
+          "wave": true,
+          "reply": "Asihambe!"
+        }
+      },
+      {
+        "id": "zu-k3b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhefu\" mean?",
+        "questionFr": "Que veut dire « Ikhefu » ?",
+        "correctAnswer": "Break time",
+        "options": [
+          "Pencil",
+          "Break time",
+          "Table",
+          "Bell"
+        ],
+        "correctAnswerFr": "Récréation",
+        "optionsFr": [
+          "Crayon",
+          "Récréation",
+          "Table",
+          "Cloche"
+        ],
+        "explain": "\"Ikhefu\" = Break time.",
+        "explainFr": "« Ikhefu » = Récréation."
+      },
+      {
+        "id": "zu-k3b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Insimbi\" mean?",
+        "questionFr": "Que veut dire « Insimbi » ?",
+        "correctAnswer": "Bell",
+        "options": [
+          "Pencil",
+          "Table",
+          "Bell",
+          "Eraser"
+        ],
+        "correctAnswerFr": "Cloche",
+        "optionsFr": [
+          "Crayon",
+          "Table",
+          "Cloche",
+          "Gomme"
+        ],
+        "explain": "\"Insimbi\" = iron, metal: the school bell.",
+        "explainFr": "« Insimbi » = fer, métal : la cloche de l'école."
+      },
+      {
+        "id": "zu-k3b4-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bell\" in Zulu?",
+        "questionFr": "Comment dit-on « Cloche » en zoulou ?",
+        "correctAnswer": "Insimbi",
+        "options": [
+          "Insimbi",
+          "Ipensela",
+          "Ikhefu",
+          "Irula"
+        ],
+        "explain": "\"Insimbi\" = iron, metal: the school bell.",
+        "explainFr": "« Insimbi » = fer, métal : la cloche de l'école."
+      },
+      {
+        "id": "zu-k3b4-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Vula incwadi yezindaba.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Vula incwadi yezindaba. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Incwadi yezindaba\" = storybook.",
+        "explainFr": "« Incwadi yezindaba » = livre d'histoires.",
+        "act": {
+          "scene": "school",
+          "line": "Vula incwadi yezindaba."
+        }
+      },
+      {
+        "id": "zu-k3b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Zulu?",
+        "questionFr": "Comment dit-on « Table » en zoulou ?",
+        "correctAnswer": "Itafula",
+        "options": [
+          "Ipensela",
+          "Itafula",
+          "Irabha",
+          "Insimbi"
+        ],
+        "explain": "\"Itafula\" = Table.",
+        "explainFr": "« Itafula » = Table."
+      },
+      {
+        "id": "zu-k3b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Zulu?",
+        "questionFr": "Comment dit-on « Crayon » en zoulou ?",
+        "correctAnswer": "Ipensela",
+        "options": [
+          "Insimbi",
+          "Irula",
+          "Ipensela",
+          "Itafula"
+        ],
+        "explain": "\"Ipensela\" = Pencil.",
+        "explainFr": "« Ipensela » = Crayon."
+      },
+      {
+        "id": "zu-k3b4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eraser\" in Zulu?",
+        "questionFr": "Comment dit-on « Gomme » en zoulou ?",
+        "correctAnswer": "Irabha",
+        "options": [
+          "Irula",
+          "Itafula",
+          "Irabha",
+          "Ipensela"
+        ],
+        "explain": "\"Irabha\" = Eraser.",
+        "explainFr": "« Irabha » = Gomme."
+      },
+      {
+        "id": "zu-k3b4-q14",
+        "type": "multiple-choice",
+        "question": "You wrote a wrong letter. What do you need?",
+        "questionFr": "Tu as écrit une mauvaise lettre. De quoi as-tu besoin ?",
+        "correctAnswer": "Irabha",
+        "options": [
+          "Irabha",
+          "Irula",
+          "Itafula",
+          "Insimbi"
+        ]
+      },
+      {
+        "id": "zu-k3b4-q15",
+        "type": "type-answer",
+        "question": "Type \"Ruler\" in Zulu",
+        "questionFr": "Écris « Règle » en zoulou",
+        "correctAnswer": "Irula",
+        "explain": "\"Irula\" = Ruler.",
+        "explainFr": "« Irula » = Règle."
+      },
+      {
+        "id": "zu-k3b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ruler\" in Zulu?",
+        "questionFr": "Comment dit-on « Règle » en zoulou ?",
+        "correctAnswer": "Irula",
+        "options": [
+          "Itafula",
+          "Insimbi",
+          "Irabha",
+          "Irula"
+        ],
+        "explain": "\"Irula\" = Ruler.",
+        "explainFr": "« Irula » = Règle."
+      },
+      {
+        "id": "zu-k3b4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Break time\" in Zulu?",
+        "questionFr": "Comment dit-on « Récréation » en zoulou ?",
+        "correctAnswer": "Ikhefu",
+        "options": [
+          "Ikhefu",
+          "Insimbi",
+          "Irabha",
+          "Itafula"
+        ],
+        "explain": "\"Ikhefu\" = Break time.",
+        "explainFr": "« Ikhefu » = Récréation."
+      },
+      {
+        "id": "zu-k3b4-q18",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Sukuma, uphume ekilasini.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Sukuma, uphume ekilasini. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Uphume ekilasini\" = and go out of the class. Stand up first!",
+        "explainFr": "« Uphume ekilasini » = et sors de la classe. Lève-toi d'abord !",
+        "act": {
+          "scene": "school",
+          "line": "Sukuma, uphume ekilasini."
+        }
+      },
+      {
+        "id": "zu-k3b4-q19",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Zulu",
+        "questionFr": "Écris « Table » en zoulou",
+        "correctAnswer": "Itafula",
+        "explain": "\"Itafula\" = Table.",
+        "explainFr": "« Itafula » = Table."
+      },
+      {
+        "id": "zu-k3b4-q20",
+        "type": "type-answer",
+        "question": "Type \"Eraser\" in Zulu",
+        "questionFr": "Écris « Gomme » en zoulou",
+        "correctAnswer": "Irabha",
+        "explain": "\"Irabha\" = Eraser.",
+        "explainFr": "« Irabha » = Gomme."
+      }
+    ]
+  },
+  {
+    "id": "zu-k3b-5",
+    "stageId": "zulu-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the classroom chest",
+    "titleFr": "Révision : le coffre de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Umbuzo\" mean?",
+        "questionFr": "Que veut dire « Umbuzo » ?",
+        "correctAnswer": "Question",
+        "options": [
+          "Answer",
+          "Mistake",
+          "Try again",
+          "Question"
+        ],
+        "correctAnswerFr": "Question",
+        "optionsFr": [
+          "Réponse",
+          "Erreur",
+          "Réessaie",
+          "Question"
+        ],
+        "explain": "\"Umbuzo\" = Question.",
+        "explainFr": "« Umbuzo » = Question."
+      },
+      {
+        "id": "zu-k3b5-q2",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Zulu",
+        "questionFr": "Écris « Taisez-vous » en zoulou",
+        "correctAnswer": "Thulani",
+        "explain": "\"Thulani\" = Be quiet (all of you).",
+        "explainFr": "« Thulani » = Taisez-vous."
+      },
+      {
+        "id": "zu-k3b5-q3",
+        "type": "multiple-choice",
+        "question": "Zulu is written in which letters?",
+        "questionFr": "Le zoulou s'écrit avec quelles lettres ?",
+        "correctAnswer": "Latin letters (a b c)",
+        "options": [
+          "Latin letters (a b c)",
+          "Only Arabic letters",
+          "Chinese characters",
+          "It is never written"
+        ],
+        "correctAnswerFr": "Lettres latines (a b c)",
+        "optionsFr": [
+          "Lettres latines (a b c)",
+          "Seulement en lettres arabes",
+          "Caractères chinois",
+          "Il ne s'écrit jamais"
+        ],
+        "explain": "Zulu is written in Latin letters; the clicks get their own letters: c, q and x.",
+        "explainFr": "Le zoulou s'écrit en lettres latines ; les clics ont leurs propres lettres : c, q et x."
+      },
+      {
+        "id": "zu-k3b5-q4",
+        "type": "type-answer",
+        "question": "Type \"Write\" in Zulu",
+        "questionFr": "Écris « Écrire » en zoulou",
+        "correctAnswer": "Bhala",
+        "explain": "\"Bhala\" = Write.",
+        "explainFr": "« Bhala » = Écrire."
+      },
+      {
+        "id": "zu-k3b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ask\" in Zulu?",
+        "questionFr": "Comment dit-on « Demande » en zoulou ?",
+        "correctAnswer": "Buza",
+        "options": [
+          "Umbuzo",
+          "Zama futhi",
+          "Buza",
+          "Impendulo"
+        ],
+        "explain": "\"Buza\" = Ask.",
+        "explainFr": "« Buza » = Demande."
+      },
+      {
+        "id": "zu-k3b5-q6",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Hlalani phansi, nilalele.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Hlalani phansi, nilalele. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "\"Nilalele\" = and listen (all of you).",
+        "explainFr": "« Nilalele » = et écoutez.",
+        "act": {
+          "scene": "school",
+          "line": "Hlalani phansi, nilalele.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "zu-k3b5-q7",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Zulu",
+        "questionFr": "Écris « Table » en zoulou",
+        "correctAnswer": "Itafula",
+        "explain": "\"Itafula\" = Table.",
+        "explainFr": "« Itafula » = Table."
+      },
+      {
+        "id": "zu-k3b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Irabha\" mean?",
+        "questionFr": "Que veut dire « Irabha » ?",
+        "correctAnswer": "Eraser",
+        "options": [
+          "Ruler",
+          "Break time",
+          "Bell",
+          "Eraser"
+        ],
+        "correctAnswerFr": "Gomme",
+        "optionsFr": [
+          "Règle",
+          "Récréation",
+          "Cloche",
+          "Gomme"
+        ],
+        "explain": "\"Irabha\" = Eraser.",
+        "explainFr": "« Irabha » = Gomme."
+      },
+      {
+        "id": "zu-k3b5-q9",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Unombuzo? Sukuma.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Unombuzo? Sukuma. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Unombuzo?\" = do you have a question? Stand to ask it.",
+        "explainFr": "« Unombuzo ? » = tu as une question ? Lève-toi pour la poser.",
+        "act": {
+          "scene": "school",
+          "line": "Unombuzo? Sukuma."
+        }
+      },
+      {
+        "id": "zu-k3b5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Right, OK\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est juste, d'accord » en zoulou ?",
+        "correctAnswer": "Kulungile",
+        "options": [
+          "Kulungile",
+          "Iphutha",
+          "Umbuzo",
+          "Buza"
+        ],
+        "explain": "\"Kulungile\" = Right, OK.",
+        "explainFr": "« Kulungile » = C'est juste, d'accord."
+      },
+      {
+        "id": "zu-k3b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Zulu?",
+        "questionFr": "Comment dit-on « Table » en zoulou ?",
+        "correctAnswer": "Itafula",
+        "options": [
+          "Ipensela",
+          "Itafula",
+          "Irabha",
+          "Insimbi"
+        ],
+        "explain": "\"Itafula\" = Table.",
+        "explainFr": "« Itafula » = Table."
+      },
+      {
+        "id": "zu-k3b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Write\" in Zulu?",
+        "questionFr": "Comment dit-on « Écrire » en zoulou ?",
+        "correctAnswer": "Bhala",
+        "options": [
+          "Amagama",
+          "Ipeni",
+          "Bhala",
+          "Funda"
+        ],
+        "explain": "\"Bhala\" = Write.",
+        "explainFr": "« Bhala » = Écrire."
+      },
+      {
+        "id": "zu-k3b5-q13",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Zulu",
+        "questionFr": "Écris « Écoutez » en zoulou",
+        "correctAnswer": "Lalelani",
+        "explain": "\"Lalelani\" = Listen (all of you).",
+        "explainFr": "« Lalelani » = Écoutez."
+      },
+      {
+        "id": "zu-k3b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Zulu?",
+        "questionFr": "Comment dit-on « Je sais » en zoulou ?",
+        "correctAnswer": "Ngiyazi",
+        "options": [
+          "Ngiyazi",
+          "Lalelani",
+          "Thulani",
+          "Angazi"
+        ],
+        "explain": "\"Ngiyazi\" = I know.",
+        "explainFr": "« Ngiyazi » = Je sais."
+      },
+      {
+        "id": "zu-k3b5-q15",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bhala igama lakho ebhodini.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bhala igama lakho ebhodini. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Bhala\" = write.",
+        "explainFr": "« Bhala » = écris.",
+        "act": {
+          "scene": "school",
+          "line": "Bhala igama lakho ebhodini.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "zu-k3b5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Zama futhi\" mean?",
+        "questionFr": "Que veut dire « Zama futhi » ?",
+        "correctAnswer": "Try again",
+        "options": [
+          "Answer",
+          "Right, OK",
+          "Question",
+          "Try again"
+        ],
+        "correctAnswerFr": "Réessaie",
+        "optionsFr": [
+          "Réponse",
+          "C'est juste, d'accord",
+          "Question",
+          "Réessaie"
+        ],
+        "explain": "\"Zama futhi\" = Try again.",
+        "explainFr": "« Zama futhi » = Réessaie."
+      },
+      {
+        "id": "zu-k3b5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Exercise book\" in Zulu?",
+        "questionFr": "Comment dit-on « Cahier » en zoulou ?",
+        "correctAnswer": "Ibhuku",
+        "options": [
+          "Uhlamvu",
+          "Amagama",
+          "Ipeni",
+          "Ibhuku"
+        ],
+        "explain": "\"Ibhuku\" = Exercise book.",
+        "explainFr": "« Ibhuku » = Cahier."
+      },
+      {
+        "id": "zu-k3b5-q18",
+        "type": "multiple-choice",
+        "question": "Thisha speaks too fast. What do you ask?",
+        "questionFr": "Thisha parle trop vite. Que demandes-tu ?",
+        "correctAnswer": "Kancane, ngicela",
+        "options": [
+          "Kancane, ngicela",
+          "Ngokushesha, ngicela",
+          "Hamba kahle",
+          "Siyakwamukela"
+        ]
+      },
+      {
+        "id": "zu-k3b5-q19",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Sukuma, uphume ekilasini.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Sukuma, uphume ekilasini. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Uphume ekilasini\" = and go out of the class. Stand up first!",
+        "explainFr": "« Uphume ekilasini » = et sors de la classe. Lève-toi d'abord !",
+        "act": {
+          "scene": "school",
+          "line": "Sukuma, uphume ekilasini."
+        }
+      },
+      {
+        "id": "zu-k3b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Insimbi\" mean?",
+        "questionFr": "Que veut dire « Insimbi » ?",
+        "correctAnswer": "Bell",
+        "options": [
+          "Pencil",
+          "Table",
+          "Bell",
+          "Eraser"
+        ],
+        "correctAnswerFr": "Cloche",
+        "optionsFr": [
+          "Crayon",
+          "Table",
+          "Cloche",
+          "Gomme"
+        ],
+        "explain": "\"Insimbi\" = iron, metal: the school bell.",
+        "explainFr": "« Insimbi » = fer, métal : la cloche de l'école."
+      }
+    ]
+  },
+  {
+    "id": "zu-k3b-6",
+    "stageId": "zulu-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Ekilasini: a day in class",
+    "titleFr": "Ekilasini : une journée en classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3b6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Sanibonani! Hlalani phansi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Sanibonani! Hlalani phansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Class starts.",
+        "explainFr": "La classe commence.",
+        "act": {
+          "scene": "school",
+          "line": "Sanibonani! Hlalani phansi.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "zu-k3b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter (of the alphabet)\" in Zulu?",
+        "questionFr": "Comment dit-on « Lettre (de l'alphabet) » en zoulou ?",
+        "correctAnswer": "Uhlamvu",
+        "options": [
+          "Ibhuku",
+          "Ipeni",
+          "Uhlamvu",
+          "Funda"
+        ],
+        "explain": "\"Uhlamvu\" = Letter (of the alphabet).",
+        "explainFr": "« Uhlamvu » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "zu-k3b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kancane\" mean?",
+        "questionFr": "Que veut dire « Kancane » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "Slowly",
+          "I know",
+          "I don't understand",
+          "I don't know"
+        ],
+        "correctAnswerFr": "Lentement",
+        "optionsFr": [
+          "Lentement",
+          "Je sais",
+          "Je ne comprends pas",
+          "Je ne sais pas"
+        ],
+        "explain": "\"Kancane\" = Slowly.",
+        "explainFr": "« Kancane » = Lentement."
+      },
+      {
+        "id": "zu-k3b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Vula incwadi, uyifunde.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Vula incwadi, uyifunde. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Reading time.",
+        "explainFr": "L'heure de la lecture.",
+        "act": {
+          "scene": "school",
+          "line": "Vula incwadi, uyifunde."
+        }
+      },
+      {
+        "id": "zu-k3b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't understand\" in Zulu?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en zoulou ?",
+        "correctAnswer": "Angiqondi",
+        "options": [
+          "Kancane",
+          "Angiqondi",
+          "Thulani",
+          "Angazi"
+        ],
+        "explain": "\"Angiqondi\" = I do not understand (qonda = understand, also go straight).",
+        "explainFr": "« Angiqondi » = je ne comprends pas (qonda = comprendre, aussi aller droit)."
+      },
+      {
+        "id": "zu-k3b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Amagama\" mean?",
+        "questionFr": "Que veut dire « Amagama » ?",
+        "correctAnswer": "Words, names",
+        "options": [
+          "Write",
+          "Read, learn",
+          "Words, names",
+          "Pen"
+        ],
+        "correctAnswerFr": "Mots, noms",
+        "optionsFr": [
+          "Écrire",
+          "Lire, apprendre",
+          "Mots, noms",
+          "Stylo"
+        ],
+        "explain": "\"Igama\" = name AND word; many: \"amagama\".",
+        "explainFr": "« Igama » = nom ET mot ; plusieurs : « amagama »."
+      },
+      {
+        "id": "zu-k3b6-q7",
+        "type": "multiple-choice",
+        "question": "Thisha: \"Lithini igama elithi ibhodi?\" What is she asking?",
+        "questionFr": "Thisha : « Lithini igama elithi ibhodi ? » Que demande-t-elle ?",
+        "correctAnswer": "What the word ibhodi means",
+        "options": [
+          "What the word ibhodi means",
+          "Where the board is",
+          "Who wrote it",
+          "How old you are"
+        ],
+        "correctAnswerFr": "Ce que veut dire le mot ibhodi",
+        "optionsFr": [
+          "Ce que veut dire le mot ibhodi",
+          "Où est le tableau",
+          "Qui l'a écrit",
+          "Quel âge tu as"
+        ]
+      },
+      {
+        "id": "zu-k3b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Itafula\" mean?",
+        "questionFr": "Que veut dire « Itafula » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Break time",
+          "Table",
+          "Pencil",
+          "Ruler"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Récréation",
+          "Table",
+          "Crayon",
+          "Règle"
+        ],
+        "explain": "\"Itafula\" = Table.",
+        "explainFr": "« Itafula » = Table."
+      },
+      {
+        "id": "zu-k3b6-q9",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Zulu",
+        "questionFr": "Écris « Taisez-vous » en zoulou",
+        "correctAnswer": "Thulani",
+        "explain": "\"Thulani\" = Be quiet (all of you).",
+        "explainFr": "« Thulani » = Taisez-vous."
+      },
+      {
+        "id": "zu-k3b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bhala igama lakho ebhodini.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bhala igama lakho ebhodini. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Your turn at the board.",
+        "explainFr": "Ton tour au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Bhala igama lakho ebhodini.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "zu-k3b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mistake\" in Zulu?",
+        "questionFr": "Comment dit-on « Erreur » en zoulou ?",
+        "correctAnswer": "Iphutha",
+        "options": [
+          "Buza",
+          "Kulungile",
+          "Iphutha",
+          "Impendulo"
+        ],
+        "explain": "\"Iphutha\" = Mistake.",
+        "explainFr": "« Iphutha » = Erreur."
+      },
+      {
+        "id": "zu-k3b6-q12",
+        "type": "multiple-choice",
+        "question": "Sipho makes a mistake. Thisha says \"Akunandaba, zama futhi.\" What does she mean?",
+        "questionFr": "Sipho fait une erreur. Thisha dit « Akunandaba, zama futhi. » Que veut-elle dire ?",
+        "correctAnswer": "Never mind, try again",
+        "options": [
+          "Never mind, try again",
+          "Go home",
+          "Be quiet",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Pas grave, réessaie",
+        "optionsFr": [
+          "Pas grave, réessaie",
+          "Rentre",
+          "Tais-toi",
+          "Assieds-toi"
+        ]
+      },
+      {
+        "id": "zu-k3b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Sula ibhodi, ngicela.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Sula ibhodi, ngicela. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Clean the board.",
+        "explainFr": "Efface le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Sula ibhodi, ngicela."
+        }
+      },
+      {
+        "id": "zu-k3b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pen\" in Zulu?",
+        "questionFr": "Comment dit-on « Stylo » en zoulou ?",
+        "correctAnswer": "Ipeni",
+        "options": [
+          "Ipeni",
+          "Bhala",
+          "Uhlamvu",
+          "Amagama"
+        ],
+        "explain": "\"Ipeni\" = Pen.",
+        "explainFr": "« Ipeni » = Stylo."
+      },
+      {
+        "id": "zu-k3b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ipeni\" mean?",
+        "questionFr": "Que veut dire « Ipeni » ?",
+        "correctAnswer": "Pen",
+        "options": [
+          "Exercise book",
+          "Read, learn",
+          "Pen",
+          "Words, names"
+        ],
+        "correctAnswerFr": "Stylo",
+        "optionsFr": [
+          "Cahier",
+          "Lire, apprendre",
+          "Stylo",
+          "Mots, noms"
+        ],
+        "explain": "\"Ipeni\" = Pen.",
+        "explainFr": "« Ipeni » = Stylo."
+      },
+      {
+        "id": "zu-k3b6-q16",
+        "type": "multiple-choice",
+        "question": "The bell rings! What does Sipho shout?",
+        "questionFr": "La cloche sonne ! Que crie Sipho ?",
+        "correctAnswer": "Yikhefu!",
+        "options": [
+          "Yikhefu!",
+          "Thulani!",
+          "Angazi!",
+          "Ekhaya!"
+        ]
+      },
+      {
+        "id": "zu-k3b6-q17",
+        "type": "type-answer",
+        "question": "Type \"Question\" in Zulu",
+        "questionFr": "Écris « Question » en zoulou",
+        "correctAnswer": "Umbuzo",
+        "explain": "\"Umbuzo\" = Question.",
+        "explainFr": "« Umbuzo » = Question."
+      },
+      {
+        "id": "zu-k3b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Write\" in Zulu?",
+        "questionFr": "Comment dit-on « Écrire » en zoulou ?",
+        "correctAnswer": "Bhala",
+        "options": [
+          "Amagama",
+          "Ipeni",
+          "Bhala",
+          "Funda"
+        ],
+        "explain": "\"Bhala\" = Write.",
+        "explainFr": "« Bhala » = Écrire."
+      },
+      {
+        "id": "zu-k3b6-q19",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Hambani kahle! Thatha isikhwama sakho.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Hambani kahle! Thatha isikhwama sakho. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Home time.",
+        "explainFr": "L'heure de rentrer.",
+        "act": {
+          "scene": "school",
+          "line": "Hambani kahle! Thatha isikhwama sakho."
+        }
+      },
+      {
+        "id": "zu-k3b6-q20",
+        "type": "multiple-choice",
+        "question": "Thisha speaks too fast. What do you ask?",
+        "questionFr": "Thisha parle trop vite. Que demandes-tu ?",
+        "correctAnswer": "Kancane, ngicela",
+        "options": [
+          "Kancane, ngicela",
+          "Ngokushesha, ngicela",
+          "Hamba kahle",
+          "Siyakwamukela"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zu-k3b-7",
+    "stageId": "zulu-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo sekilasi: the classroom test",
+    "titleFr": "Isivivinyo sekilasi : l'épreuve de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3b7-q1",
+        "type": "multiple-choice",
+        "question": "The classroom test. Thisha asks something you do not understand. What do you say?",
+        "questionFr": "L'épreuve de la classe. Thisha demande quelque chose que tu ne comprends pas. Que dis-tu ?",
+        "correctAnswer": "Angiqondi, ngicela uphinde",
+        "options": [
+          "Angiqondi, ngicela uphinde",
+          "Thulani",
+          "Yikhefu",
+          "Hamba kahle"
+        ]
+      },
+      {
+        "id": "zu-k3b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Insimbi\" mean?",
+        "questionFr": "Que veut dire « Insimbi » ?",
+        "correctAnswer": "Bell",
+        "options": [
+          "Pencil",
+          "Table",
+          "Bell",
+          "Eraser"
+        ],
+        "correctAnswerFr": "Cloche",
+        "optionsFr": [
+          "Crayon",
+          "Table",
+          "Cloche",
+          "Gomme"
+        ],
+        "explain": "\"Insimbi\" = iron, metal: the school bell.",
+        "explainFr": "« Insimbi » = fer, métal : la cloche de l'école."
+      },
+      {
+        "id": "zu-k3b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Funda\" mean?",
+        "questionFr": "Que veut dire « Funda » ?",
+        "correctAnswer": "Read, learn",
+        "options": [
+          "Read, learn",
+          "Words, names",
+          "Write",
+          "Pen"
+        ],
+        "correctAnswerFr": "Lire, apprendre",
+        "optionsFr": [
+          "Lire, apprendre",
+          "Mots, noms",
+          "Écrire",
+          "Stylo"
+        ],
+        "explain": "\"Funda\" = read AND learn: a student is umfundi.",
+        "explainFr": "« Funda » = lire ET apprendre : un élève est umfundi."
+      },
+      {
+        "id": "zu-k3b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Zulu?",
+        "questionFr": "Comment dit-on « Crayon » en zoulou ?",
+        "correctAnswer": "Ipensela",
+        "options": [
+          "Insimbi",
+          "Irula",
+          "Ipensela",
+          "Itafula"
+        ],
+        "explain": "\"Ipensela\" = Pencil.",
+        "explainFr": "« Ipensela » = Crayon."
+      },
+      {
+        "id": "zu-k3b7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Zulu?",
+        "questionFr": "Comment dit-on « Lentement » en zoulou ?",
+        "correctAnswer": "Kancane",
+        "options": [
+          "Lalelani",
+          "Ngiyazi",
+          "Angiqondi",
+          "Kancane"
+        ],
+        "explain": "\"Kancane\" = Slowly.",
+        "explainFr": "« Kancane » = Lentement."
+      },
+      {
+        "id": "zu-k3b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Question\" in Zulu?",
+        "questionFr": "Comment dit-on « Question » en zoulou ?",
+        "correctAnswer": "Umbuzo",
+        "options": [
+          "Iphutha",
+          "Impendulo",
+          "Buza",
+          "Umbuzo"
+        ],
+        "explain": "\"Umbuzo\" = Question.",
+        "explainFr": "« Umbuzo » = Question."
+      },
+      {
+        "id": "zu-k3b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Exercise book\" in Zulu?",
+        "questionFr": "Comment dit-on « Cahier » en zoulou ?",
+        "correctAnswer": "Ibhuku",
+        "options": [
+          "Uhlamvu",
+          "Amagama",
+          "Ipeni",
+          "Ibhuku"
+        ],
+        "explain": "\"Ibhuku\" = Exercise book.",
+        "explainFr": "« Ibhuku » = Cahier."
+      },
+      {
+        "id": "zu-k3b7-m7",
+        "type": "type-answer",
+        "question": "Type \"Read, learn\" in Zulu",
+        "questionFr": "Écris « Lire, apprendre » en zoulou",
+        "correctAnswer": "Funda",
+        "explain": "\"Funda\" = read AND learn: a student is umfundi.",
+        "explainFr": "« Funda » = lire ET apprendre : un élève est umfundi."
+      },
+      {
+        "id": "zu-k3b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Umbuzo\" mean?",
+        "questionFr": "Que veut dire « Umbuzo » ?",
+        "correctAnswer": "Question",
+        "options": [
+          "Answer",
+          "Mistake",
+          "Try again",
+          "Question"
+        ],
+        "correctAnswerFr": "Question",
+        "optionsFr": [
+          "Réponse",
+          "Erreur",
+          "Réessaie",
+          "Question"
+        ],
+        "explain": "\"Umbuzo\" = Question.",
+        "explainFr": "« Umbuzo » = Question."
+      },
+      {
+        "id": "zu-k3b7-m9",
+        "type": "multiple-choice",
+        "question": "You wrote a wrong letter. What do you need?",
+        "questionFr": "Tu as écrit une mauvaise lettre. De quoi as-tu besoin ?",
+        "correctAnswer": "Irabha",
+        "options": [
+          "Irabha",
+          "Irula",
+          "Itafula",
+          "Insimbi"
+        ]
+      },
+      {
+        "id": "zu-k3b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Answer\" in Zulu?",
+        "questionFr": "Comment dit-on « Réponse » en zoulou ?",
+        "correctAnswer": "Impendulo",
+        "options": [
+          "Zama futhi",
+          "Buza",
+          "Impendulo",
+          "Kulungile"
+        ],
+        "explain": "\"Impendulo\" = Answer.",
+        "explainFr": "« Impendulo » = Réponse."
+      },
+      {
+        "id": "zu-k3b7-m11",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Hambani kahle! Thatha isikhwama sakho.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Hambani kahle! Thatha isikhwama sakho. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Home time.",
+        "explainFr": "L'heure de rentrer.",
+        "act": {
+          "scene": "school",
+          "line": "Hambani kahle! Thatha isikhwama sakho."
+        }
+      },
+      {
+        "id": "zu-k3b7-m12",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Sanibonani! Hlalani phansi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Sanibonani! Hlalani phansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Class starts.",
+        "explainFr": "La classe commence.",
+        "act": {
+          "scene": "school",
+          "line": "Sanibonani! Hlalani phansi.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "zu-k3b7-m13",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Zulu",
+        "questionFr": "Écris « Table » en zoulou",
+        "correctAnswer": "Itafula",
+        "explain": "\"Itafula\" = Table.",
+        "explainFr": "« Itafula » = Table."
+      },
+      {
+        "id": "zu-k3b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Iphutha\" mean?",
+        "questionFr": "Que veut dire « Iphutha » ?",
+        "correctAnswer": "Mistake",
+        "options": [
+          "Mistake",
+          "Try again",
+          "Question",
+          "Ask"
+        ],
+        "correctAnswerFr": "Erreur",
+        "optionsFr": [
+          "Erreur",
+          "Réessaie",
+          "Question",
+          "Demande"
+        ],
+        "explain": "\"Iphutha\" = Mistake.",
+        "explainFr": "« Iphutha » = Erreur."
+      },
+      {
+        "id": "zu-k3b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Read, learn\" in Zulu?",
+        "questionFr": "Comment dit-on « Lire, apprendre » en zoulou ?",
+        "correctAnswer": "Funda",
+        "options": [
+          "Bhala",
+          "Amagama",
+          "Ibhuku",
+          "Funda"
+        ],
+        "explain": "\"Funda\" = read AND learn: a student is umfundi.",
+        "explainFr": "« Funda » = lire ET apprendre : un élève est umfundi."
+      },
+      {
+        "id": "zu-k3b7-m16",
+        "type": "multiple-choice",
+        "question": "Thisha asks a question and you have no idea. What do you say?",
+        "questionFr": "Thisha pose une question et tu n'en as aucune idée. Que dis-tu ?",
+        "correctAnswer": "Angazi",
+        "options": [
+          "Angazi",
+          "Ngiyazi",
+          "Yebo",
+          "Ekhaya"
+        ]
+      },
+      {
+        "id": "zu-k3b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't understand\" in Zulu?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en zoulou ?",
+        "correctAnswer": "Angiqondi",
+        "options": [
+          "Kancane",
+          "Angiqondi",
+          "Thulani",
+          "Angazi"
+        ],
+        "explain": "\"Angiqondi\" = I do not understand (qonda = understand, also go straight).",
+        "explainFr": "« Angiqondi » = je ne comprends pas (qonda = comprendre, aussi aller droit)."
+      },
+      {
+        "id": "zu-k3b7-m18",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Zulu",
+        "questionFr": "Écris « Écoutez » en zoulou",
+        "correctAnswer": "Lalelani",
+        "explain": "\"Lalelani\" = Listen (all of you).",
+        "explainFr": "« Lalelani » = Écoutez."
+      },
+      {
+        "id": "zu-k3b7-q20",
+        "type": "multiple-choice",
+        "question": "Thisha: \"Ufunde kahle!\" What did you do?",
+        "questionFr": "Thisha : « Ufunde kahle ! » Qu'as-tu fait ?",
+        "correctAnswer": "You read well",
+        "options": [
+          "You read well",
+          "You ran fast",
+          "You sang loudly",
+          "You ate everything"
+        ],
+        "correctAnswerFr": "Tu as bien lu",
+        "optionsFr": [
+          "Tu as bien lu",
+          "Tu as couru vite",
+          "Tu as chanté fort",
+          "Tu as tout mangé"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zu-k3c-1",
+    "stageId": "zulu-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ishumi nanye: numbers 8-15",
+    "titleFr": "Ishumi nanye : les nombres 8-15",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3c1-q1",
+        "type": "multiple-choice",
+        "question": "How do you make 11 in Zulu?",
+        "questionFr": "Comment dit-on 11 en zoulou ?",
+        "correctAnswer": "Ten and one",
+        "options": [
+          "Ten and one",
+          "Two ones",
+          "Twelve minus one",
+          "It has its own word"
+        ],
+        "correctAnswerFr": "Dix et un",
+        "optionsFr": [
+          "Dix et un",
+          "Deux uns",
+          "Douze moins un",
+          "Il a son propre mot"
+        ],
+        "explain": "11 = ishumi nanye (ten and one), 12 = ishumi nambili ... up to 19.",
+        "explainFr": "11 = ishumi nanye (dix et un), 12 = ishumi nambili ... jusqu'à 19."
+      },
+      {
+        "id": "zu-k3c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Isishiyagalombili\" mean?",
+        "questionFr": "Que veut dire « Isishiyagalombili » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Nine",
+          "Fifteen",
+          "Twelve",
+          "Eight"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Neuf",
+          "Quinze",
+          "Douze",
+          "Huit"
+        ],
+        "explain": "\"Isishiyagalombili\" = eight: \"leave out two\" (of ten).",
+        "explainFr": "« Isishiyagalombili » = huit : « en laisser deux »."
+      },
+      {
+        "id": "zu-k3c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Isishiyagalolunye\" mean?",
+        "questionFr": "Que veut dire « Isishiyagalolunye » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Nine",
+          "Fifteen",
+          "Eleven",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Neuf",
+          "Quinze",
+          "Onze",
+          "Douze"
+        ],
+        "explain": "\"Isishiyagalolunye\" = nine: \"leave out one\".",
+        "explainFr": "« Isishiyagalolunye » = neuf : « en laisser un »."
+      },
+      {
+        "id": "zu-k3c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nanye\" mean?",
+        "questionFr": "Que veut dire « Ishumi nanye » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Eight",
+          "Eleven",
+          "Nine",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Huit",
+          "Onze",
+          "Neuf",
+          "Douze"
+        ],
+        "explain": "\"Ishumi nanye\" = ten and one: eleven.",
+        "explainFr": "« Ishumi nanye » = dix et un : onze."
+      },
+      {
+        "id": "zu-k3c1-q5",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Nginike obhanana abayisishiyagalombili.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Nginike obhanana abayisishiyagalombili. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Isishiyagalombili\" = eight.",
+        "explainFr": "« Isishiyagalombili » = huit.",
+        "act": {
+          "scene": "food",
+          "line": "Nginike obhanana abayisishiyagalombili.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "zu-k3c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nambili\" mean?",
+        "questionFr": "Que veut dire « Ishumi nambili » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Eleven",
+          "Nine",
+          "Twelve",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Onze",
+          "Neuf",
+          "Douze",
+          "Quinze"
+        ],
+        "explain": "\"Ishumi nambili\" = Twelve.",
+        "explainFr": "« Ishumi nambili » = Douze."
+      },
+      {
+        "id": "zu-k3c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nantathu\" mean?",
+        "questionFr": "Que veut dire « Ishumi nantathu » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Thirteen",
+          "Nine",
+          "Eleven",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Treize",
+          "Neuf",
+          "Onze",
+          "Douze"
+        ],
+        "explain": "\"Ishumi nantathu\" = Thirteen.",
+        "explainFr": "« Ishumi nantathu » = Treize."
+      },
+      {
+        "id": "zu-k3c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nanhlanu\" mean?",
+        "questionFr": "Que veut dire « Ishumi nanhlanu » ?",
+        "correctAnswer": "Fifteen",
+        "options": [
+          "Nine",
+          "Thirteen",
+          "Eight",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Quinze",
+        "optionsFr": [
+          "Neuf",
+          "Treize",
+          "Huit",
+          "Quinze"
+        ],
+        "explain": "\"Ishumi nanhlanu\" = Fifteen.",
+        "explainFr": "« Ishumi nanhlanu » = Quinze."
+      },
+      {
+        "id": "zu-k3c1-q9",
+        "type": "multiple-choice",
+        "question": "Mkhulu Ndlovu asks: \"Opelepele abayisishiyagalolunye, ngicela.\" Give the right number.",
+        "questionFr": "Mkhulu Ndlovu demande : « Opelepele abayisishiyagalolunye, ngicela. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Isishiyagalolunye\" = nine.",
+        "explainFr": "« Isishiyagalolunye » = neuf.",
+        "act": {
+          "scene": "food",
+          "line": "Opelepele abayisishiyagalolunye, ngicela.",
+          "npc": "elder",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "zu-k3c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Nine\" in Zulu",
+        "questionFr": "Écris « Neuf » en zoulou",
+        "correctAnswer": "Isishiyagalolunye",
+        "explain": "\"Isishiyagalolunye\" = nine: \"leave out one\".",
+        "explainFr": "« Isishiyagalolunye » = neuf : « en laisser un »."
+      },
+      {
+        "id": "zu-k3c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Zulu?",
+        "questionFr": "Comment dit-on « Quinze » en zoulou ?",
+        "correctAnswer": "Ishumi nanhlanu",
+        "options": [
+          "Ishumi nanhlanu",
+          "Ishumi nantathu",
+          "Ishumi nambili",
+          "Isishiyagalombili"
+        ],
+        "explain": "\"Ishumi nanhlanu\" = Fifteen.",
+        "explainFr": "« Ishumi nanhlanu » = Quinze."
+      },
+      {
+        "id": "zu-k3c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven\" in Zulu?",
+        "questionFr": "Comment dit-on « Onze » en zoulou ?",
+        "correctAnswer": "Ishumi nanye",
+        "options": [
+          "Ishumi nanye",
+          "Isishiyagalombili",
+          "Isishiyagalolunye",
+          "Ishumi nantathu"
+        ],
+        "explain": "\"Ishumi nanye\" = ten and one: eleven.",
+        "explainFr": "« Ishumi nanye » = dix et un : onze."
+      },
+      {
+        "id": "zu-k3c1-q13",
+        "type": "multiple-choice",
+        "question": "Nomsa: \"Obhanana abayishumi nambili.\" How many?",
+        "questionFr": "Nomsa : « Obhanana abayishumi nambili. » Combien ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "10",
+          "20"
+        ]
+      },
+      {
+        "id": "zu-k3c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Eight\" in Zulu",
+        "questionFr": "Écris « Huit » en zoulou",
+        "correctAnswer": "Isishiyagalombili",
+        "explain": "\"Isishiyagalombili\" = eight: \"leave out two\" (of ten).",
+        "explainFr": "« Isishiyagalombili » = huit : « en laisser deux »."
+      },
+      {
+        "id": "zu-k3c1-q15",
+        "type": "type-answer",
+        "question": "Type \"Eleven\" in Zulu",
+        "questionFr": "Écris « Onze » en zoulou",
+        "correctAnswer": "Ishumi nanye",
+        "explain": "\"Ishumi nanye\" = ten and one: eleven.",
+        "explainFr": "« Ishumi nanye » = dix et un : onze."
+      },
+      {
+        "id": "zu-k3c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Zulu?",
+        "questionFr": "Comment dit-on « Neuf » en zoulou ?",
+        "correctAnswer": "Isishiyagalolunye",
+        "options": [
+          "Isishiyagalolunye",
+          "Isishiyagalombili",
+          "Ishumi nambili",
+          "Ishumi nanhlanu"
+        ],
+        "explain": "\"Isishiyagalolunye\" = nine: \"leave out one\".",
+        "explainFr": "« Isishiyagalolunye » = neuf : « en laisser un »."
+      },
+      {
+        "id": "zu-k3c1-q17",
+        "type": "multiple-choice",
+        "question": "Which number is \"ishumi nanhlanu\"?",
+        "questionFr": "Quel nombre est « ishumi nanhlanu » ?",
+        "correctAnswer": "15",
+        "options": [
+          "15",
+          "5",
+          "50",
+          "14"
+        ]
+      },
+      {
+        "id": "zu-k3c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twelve\" in Zulu?",
+        "questionFr": "Comment dit-on « Douze » en zoulou ?",
+        "correctAnswer": "Ishumi nambili",
+        "options": [
+          "Ishumi nanhlanu",
+          "Isishiyagalolunye",
+          "Ishumi nambili",
+          "Ishumi nantathu"
+        ],
+        "explain": "\"Ishumi nambili\" = Twelve.",
+        "explainFr": "« Ishumi nambili » = Douze."
+      },
+      {
+        "id": "zu-k3c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Zulu?",
+        "questionFr": "Comment dit-on « Huit » en zoulou ?",
+        "correctAnswer": "Isishiyagalombili",
+        "options": [
+          "Isishiyagalolunye",
+          "Isishiyagalombili",
+          "Ishumi nanhlanu",
+          "Ishumi nambili"
+        ],
+        "explain": "\"Isishiyagalombili\" = eight: \"leave out two\" (of ten).",
+        "explainFr": "« Isishiyagalombili » = huit : « en laisser deux »."
+      },
+      {
+        "id": "zu-k3c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Zulu?",
+        "questionFr": "Comment dit-on « Treize » en zoulou ?",
+        "correctAnswer": "Ishumi nantathu",
+        "options": [
+          "Isishiyagalolunye",
+          "Isishiyagalombili",
+          "Ishumi nantathu",
+          "Ishumi nanhlanu"
+        ],
+        "explain": "\"Ishumi nantathu\" = Thirteen.",
+        "explainFr": "« Ishumi nantathu » = Treize."
+      }
+    ]
+  },
+  {
+    "id": "zu-k3c-2",
+    "stageId": "zulu-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kuya kumashumi amabili: up to twenty",
+    "titleFr": "Kuya kumashumi amabili : jusqu'à vingt",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3c2-q1",
+        "type": "multiple-choice",
+        "question": "Sipho counts: ishumi nesithupha, ishumi nesikhombisa, ... What comes next?",
+        "questionFr": "Sipho compte : ishumi nesithupha, ishumi nesikhombisa, ... Quel nombre vient ensuite ?",
+        "correctAnswer": "Ishumi nesishiyagalombili",
+        "options": [
+          "Ishumi nesishiyagalombili",
+          "Ishumi nantathu",
+          "Amashumi amabili",
+          "Ishumi"
+        ]
+      },
+      {
+        "id": "zu-k3c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nesithupha\" mean?",
+        "questionFr": "Que veut dire « Ishumi nesithupha » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Nineteen",
+          "Sixteen",
+          "Twenty",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Dix-neuf",
+          "Seize",
+          "Vingt",
+          "Dix-sept"
+        ],
+        "explain": "\"Ishumi nesithupha\" = Sixteen.",
+        "explainFr": "« Ishumi nesithupha » = Seize."
+      },
+      {
+        "id": "zu-k3c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nesikhombisa\" mean?",
+        "questionFr": "Que veut dire « Ishumi nesikhombisa » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Twenty",
+          "Sixteen",
+          "Seventeen",
+          "Rand"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Vingt",
+          "Seize",
+          "Dix-sept",
+          "Rand"
+        ],
+        "explain": "\"Ishumi nesikhombisa\" = Seventeen.",
+        "explainFr": "« Ishumi nesikhombisa » = Dix-sept."
+      },
+      {
+        "id": "zu-k3c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nesishiyagalombili\" mean?",
+        "questionFr": "Que veut dire « Ishumi nesishiyagalombili » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Eighteen",
+          "Twenty",
+          "Nineteen",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Dix-huit",
+          "Vingt",
+          "Dix-neuf",
+          "Dix-sept"
+        ],
+        "explain": "\"Ishumi nesishiyagalombili\" = Eighteen.",
+        "explainFr": "« Ishumi nesishiyagalombili » = Dix-huit."
+      },
+      {
+        "id": "zu-k3c2-q5",
+        "type": "multiple-choice",
+        "question": "Which number is \"amashumi amabili\"?",
+        "questionFr": "Quel nombre est « amashumi amabili » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "200"
+        ]
+      },
+      {
+        "id": "zu-k3c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nesishiyagalolunye\" mean?",
+        "questionFr": "Que veut dire « Ishumi nesishiyagalolunye » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "Sixteen",
+          "Rand",
+          "Nineteen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Seize",
+          "Rand",
+          "Dix-neuf",
+          "Vingt"
+        ],
+        "explain": "\"Ishumi nesishiyagalolunye\" = Nineteen.",
+        "explainFr": "« Ishumi nesishiyagalolunye » = Dix-neuf."
+      },
+      {
+        "id": "zu-k3c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Amashumi amabili\" mean?",
+        "questionFr": "Que veut dire « Amashumi amabili » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Twenty",
+          "Nineteen",
+          "Sixteen",
+          "Eighteen"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Vingt",
+          "Dix-neuf",
+          "Seize",
+          "Dix-huit"
+        ],
+        "explain": "\"Amashumi amabili\" = two tens: twenty.",
+        "explainFr": "« Amashumi amabili » = deux dizaines : vingt."
+      },
+      {
+        "id": "zu-k3c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Irandi\" mean?",
+        "questionFr": "Que veut dire « Irandi » ?",
+        "correctAnswer": "Rand",
+        "options": [
+          "Seventeen",
+          "Twenty",
+          "Rand",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Rand",
+        "optionsFr": [
+          "Dix-sept",
+          "Vingt",
+          "Rand",
+          "Seize"
+        ],
+        "explain": "\"Irandi\" = the rand, South Africa's money; many: \"amarandi\".",
+        "explainFr": "« Irandi » = le rand, la monnaie sud-africaine ; plusieurs : « amarandi »."
+      },
+      {
+        "id": "zu-k3c2-q9",
+        "type": "multiple-choice",
+        "question": "The corn costs \"amarandi ayishumi nanhlanu\". How much?",
+        "questionFr": "Le maïs coûte « amarandi ayishumi nanhlanu ». Combien ?",
+        "correctAnswer": "R15",
+        "options": [
+          "R15",
+          "R50",
+          "R5",
+          "R10"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Amarandi ayishumi nanhlanu!"
+        }
+      },
+      {
+        "id": "zu-k3c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Zulu?",
+        "questionFr": "Comment dit-on « Seize » en zoulou ?",
+        "correctAnswer": "Ishumi nesithupha",
+        "options": [
+          "Irandi",
+          "Amashumi amabili",
+          "Ishumi nesishiyagalombili",
+          "Ishumi nesithupha"
+        ],
+        "explain": "\"Ishumi nesithupha\" = Sixteen.",
+        "explainFr": "« Ishumi nesithupha » = Seize."
+      },
+      {
+        "id": "zu-k3c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Zulu?",
+        "questionFr": "Comment dit-on « Vingt » en zoulou ?",
+        "correctAnswer": "Amashumi amabili",
+        "options": [
+          "Ishumi nesithupha",
+          "Irandi",
+          "Amashumi amabili",
+          "Ishumi nesishiyagalombili"
+        ],
+        "explain": "\"Amashumi amabili\" = two tens: twenty.",
+        "explainFr": "« Amashumi amabili » = deux dizaines : vingt."
+      },
+      {
+        "id": "zu-k3c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Seventeen\" in Zulu",
+        "questionFr": "Écris « Dix-sept » en zoulou",
+        "correctAnswer": "Ishumi nesikhombisa",
+        "explain": "\"Ishumi nesikhombisa\" = Seventeen.",
+        "explainFr": "« Ishumi nesikhombisa » = Dix-sept."
+      },
+      {
+        "id": "zu-k3c2-q13",
+        "type": "multiple-choice",
+        "question": "Ten plus nine. Say it in Zulu.",
+        "questionFr": "Dix plus neuf. Dis-le en zoulou.",
+        "correctAnswer": "Ishumi nesishiyagalolunye",
+        "options": [
+          "Ishumi nesishiyagalolunye",
+          "Ishumi nane",
+          "Isishiyagalolunye",
+          "Amashumi amabili"
+        ]
+      },
+      {
+        "id": "zu-k3c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Zulu?",
+        "questionFr": "Comment dit-on « Dix-huit » en zoulou ?",
+        "correctAnswer": "Ishumi nesishiyagalombili",
+        "options": [
+          "Ishumi nesithupha",
+          "Amashumi amabili",
+          "Irandi",
+          "Ishumi nesishiyagalombili"
+        ],
+        "explain": "\"Ishumi nesishiyagalombili\" = Eighteen.",
+        "explainFr": "« Ishumi nesishiyagalombili » = Dix-huit."
+      },
+      {
+        "id": "zu-k3c2-q15",
+        "type": "type-answer",
+        "question": "Type \"Twenty\" in Zulu",
+        "questionFr": "Écris « Vingt » en zoulou",
+        "correctAnswer": "Amashumi amabili",
+        "explain": "\"Amashumi amabili\" = two tens: twenty.",
+        "explainFr": "« Amashumi amabili » = deux dizaines : vingt."
+      },
+      {
+        "id": "zu-k3c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Zulu?",
+        "questionFr": "Comment dit-on « Dix-neuf » en zoulou ?",
+        "correctAnswer": "Ishumi nesishiyagalolunye",
+        "options": [
+          "Ishumi nesishiyagalolunye",
+          "Ishumi nesishiyagalombili",
+          "Irandi",
+          "Amashumi amabili"
+        ],
+        "explain": "\"Ishumi nesishiyagalolunye\" = Nineteen.",
+        "explainFr": "« Ishumi nesishiyagalolunye » = Dix-neuf."
+      },
+      {
+        "id": "zu-k3c2-q17",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Letha amapuleti ayishumi.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Letha amapuleti ayishumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates: a big family!",
+        "explainFr": "Dix assiettes : une grande famille !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Letha amapuleti ayishumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k3c2-q18",
+        "type": "type-answer",
+        "question": "Type \"Sixteen\" in Zulu",
+        "questionFr": "Écris « Seize » en zoulou",
+        "correctAnswer": "Ishumi nesithupha",
+        "explain": "\"Ishumi nesithupha\" = Sixteen.",
+        "explainFr": "« Ishumi nesithupha » = Seize."
+      },
+      {
+        "id": "zu-k3c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rand\" in Zulu?",
+        "questionFr": "Comment dit-on « Rand » en zoulou ?",
+        "correctAnswer": "Irandi",
+        "options": [
+          "Irandi",
+          "Amashumi amabili",
+          "Ishumi nesishiyagalolunye",
+          "Ishumi nesithupha"
+        ],
+        "explain": "\"Irandi\" = the rand, South Africa's money; many: \"amarandi\".",
+        "explainFr": "« Irandi » = le rand, la monnaie sud-africaine ; plusieurs : « amarandi »."
+      },
+      {
+        "id": "zu-k3c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Zulu?",
+        "questionFr": "Comment dit-on « Dix-sept » en zoulou ?",
+        "correctAnswer": "Ishumi nesikhombisa",
+        "options": [
+          "Irandi",
+          "Ishumi nesishiyagalolunye",
+          "Amashumi amabili",
+          "Ishumi nesikhombisa"
+        ],
+        "explain": "\"Ishumi nesikhombisa\" = Seventeen.",
+        "explainFr": "« Ishumi nesikhombisa » = Dix-sept."
+      }
+    ]
+  },
+  {
+    "id": "zu-k3c-3",
+    "stageId": "zulu-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Uneminyaka emingaki? Your age",
+    "titleFr": "Uneminyaka emingaki ? Ton âge",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3c3-q1",
+        "type": "multiple-choice",
+        "question": "Nomsa asks you something. What does she want to know?",
+        "questionFr": "Nomsa te demande quelque chose. Que veut-elle savoir ?",
+        "correctAnswer": "Your age",
+        "options": [
+          "Your age",
+          "Your name",
+          "Your town",
+          "Your school"
+        ],
+        "correctAnswerFr": "Ton âge",
+        "optionsFr": [
+          "Ton âge",
+          "Ton prénom",
+          "Ta ville",
+          "Ton école"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Uneminyaka emingaki?"
+        }
+      },
+      {
+        "id": "zu-k3c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Iminyaka\" mean?",
+        "questionFr": "Que veut dire « Iminyaka » ?",
+        "correctAnswer": "Years",
+        "options": [
+          "Than",
+          "How old are you?",
+          "Older",
+          "Years"
+        ],
+        "correctAnswerFr": "Années, ans",
+        "optionsFr": [
+          "Que",
+          "Quel âge as-tu ?",
+          "Plus âgé",
+          "Années, ans"
+        ],
+        "explain": "\"Unyaka\" = year; many: \"iminyaka\".",
+        "explainFr": "« Unyaka » = année ; plusieurs : « iminyaka »."
+      },
+      {
+        "id": "zu-k3c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Uneminyaka emingaki?\" mean?",
+        "questionFr": "Que veut dire « Uneminyaka emingaki? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "I am ten years old",
+          "Than",
+          "How old are you?",
+          "Years"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "J'ai dix ans",
+          "Que",
+          "Quel âge as-tu ?",
+          "Années, ans"
+        ],
+        "explain": "\"Une-\" = you have, \"iminyaka emingaki\" = how many years.",
+        "explainFr": "« Une- » = tu as, « iminyaka emingaki » = combien d'années."
+      },
+      {
+        "id": "zu-k3c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ngineminyaka eyishumi\" mean?",
+        "questionFr": "Que veut dire « Ngineminyaka eyishumi » ?",
+        "correctAnswer": "I am ten years old",
+        "options": [
+          "Younger, small",
+          "Than",
+          "I am ten years old",
+          "Years"
+        ],
+        "correctAnswerFr": "J'ai dix ans",
+        "optionsFr": [
+          "Plus jeune, petit",
+          "Que",
+          "J'ai dix ans",
+          "Années, ans"
+        ],
+        "explain": "\"Ngine-\" = I have: you HAVE years in Zulu, like in French.",
+        "explainFr": "« Ngine- » = j'ai : on A des années, comme en français."
+      },
+      {
+        "id": "zu-k3c3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Omdala\" mean?",
+        "questionFr": "Que veut dire « Omdala » ?",
+        "correctAnswer": "Older",
+        "options": [
+          "How old are you?",
+          "I am ten years old",
+          "Years",
+          "Older"
+        ],
+        "correctAnswerFr": "Plus âgé",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "J'ai dix ans",
+          "Années, ans",
+          "Plus âgé"
+        ],
+        "explain": "\"Omdala\" = Older.",
+        "explainFr": "« Omdala » = Plus âgé."
+      },
+      {
+        "id": "zu-k3c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Omncane\" mean?",
+        "questionFr": "Que veut dire « Omncane » ?",
+        "correctAnswer": "Younger, small",
+        "options": [
+          "I am ten years old",
+          "Younger, small",
+          "Years",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Plus jeune, petit",
+        "optionsFr": [
+          "J'ai dix ans",
+          "Plus jeune, petit",
+          "Années, ans",
+          "Quel âge as-tu ?"
+        ],
+        "explain": "\"Omncane\" = Younger, small.",
+        "explainFr": "« Omncane » = Plus jeune, petit."
+      },
+      {
+        "id": "zu-k3c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kuno\" mean?",
+        "questionFr": "Que veut dire « Kuno » ?",
+        "correctAnswer": "Than",
+        "options": [
+          "Younger, small",
+          "How old are you?",
+          "Than",
+          "I am ten years old"
+        ],
+        "correctAnswerFr": "Que",
+        "optionsFr": [
+          "Plus jeune, petit",
+          "Quel âge as-tu ?",
+          "Que",
+          "J'ai dix ans"
+        ],
+        "explain": "\"Kuno\" = Than.",
+        "explainFr": "« Kuno » = Que."
+      },
+      {
+        "id": "zu-k3c3-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older\" in Zulu?",
+        "questionFr": "Comment dit-on « Plus âgé » en zoulou ?",
+        "correctAnswer": "Omdala",
+        "options": [
+          "Omdala",
+          "Uneminyaka emingaki?",
+          "Ngineminyaka eyishumi",
+          "Iminyaka"
+        ],
+        "explain": "\"Omdala\" = Older.",
+        "explainFr": "« Omdala » = Plus âgé."
+      },
+      {
+        "id": "zu-k3c3-q9",
+        "type": "multiple-choice",
+        "question": "Sipho: \"Ngineminyaka eyishumi nambili.\" How old is he?",
+        "questionFr": "Sipho : « Ngineminyaka eyishumi nambili. » Quel âge a-t-il ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "10",
+          "2",
+          "20"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ngineminyaka eyishumi nambili."
+        }
+      },
+      {
+        "id": "zu-k3c3-q10",
+        "type": "type-answer",
+        "question": "Type \"How old are you?\" in Zulu",
+        "questionFr": "Écris « Quel âge as-tu ? » en zoulou",
+        "correctAnswer": "Uneminyaka emingaki",
+        "explain": "\"Une-\" = you have, \"iminyaka emingaki\" = how many years.",
+        "explainFr": "« Une- » = tu as, « iminyaka emingaki » = combien d'années."
+      },
+      {
+        "id": "zu-k3c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Than\" in Zulu?",
+        "questionFr": "Comment dit-on « Que » en zoulou ?",
+        "correctAnswer": "Kuno",
+        "options": [
+          "Kuno",
+          "Uneminyaka emingaki?",
+          "Omncane",
+          "Iminyaka"
+        ],
+        "explain": "\"Kuno\" = Than.",
+        "explainFr": "« Kuno » = Que."
+      },
+      {
+        "id": "zu-k3c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Years\" in Zulu?",
+        "questionFr": "Comment dit-on « Années, ans » en zoulou ?",
+        "correctAnswer": "Iminyaka",
+        "options": [
+          "Kuno",
+          "Iminyaka",
+          "Ngineminyaka eyishumi",
+          "Omdala"
+        ],
+        "explain": "\"Unyaka\" = year; many: \"iminyaka\".",
+        "explainFr": "« Unyaka » = année ; plusieurs : « iminyaka »."
+      },
+      {
+        "id": "zu-k3c3-q13",
+        "type": "multiple-choice",
+        "question": "\"USipho mdala kunoNomsa.\" Who is older?",
+        "questionFr": "« USipho mdala kunoNomsa. » Qui est le plus âgé ?",
+        "correctAnswer": "Sipho",
+        "options": [
+          "Sipho",
+          "Nomsa",
+          "Both the same",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Sipho",
+        "optionsFr": [
+          "Sipho",
+          "Nomsa",
+          "Le même âge",
+          "Personne"
+        ],
+        "explain": "\"Kuno-\" = than: older than Nomsa.",
+        "explainFr": "« Kuno- » = que : plus âgé que Nomsa."
+      },
+      {
+        "id": "zu-k3c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Zulu?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en zoulou ?",
+        "correctAnswer": "Uneminyaka emingaki?",
+        "options": [
+          "Uneminyaka emingaki?",
+          "Omncane",
+          "Ngineminyaka eyishumi",
+          "Omdala"
+        ],
+        "explain": "\"Une-\" = you have, \"iminyaka emingaki\" = how many years.",
+        "explainFr": "« Une- » = tu as, « iminyaka emingaki » = combien d'années."
+      },
+      {
+        "id": "zu-k3c3-q15",
+        "type": "type-answer",
+        "question": "Type \"I am ten years old\" in Zulu",
+        "questionFr": "Écris « J'ai dix ans » en zoulou",
+        "correctAnswer": "Ngineminyaka eyishumi",
+        "explain": "\"Ngine-\" = I have: you HAVE years in Zulu, like in French.",
+        "explainFr": "« Ngine- » = j'ai : on A des années, comme en français."
+      },
+      {
+        "id": "zu-k3c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger, small\" in Zulu?",
+        "questionFr": "Comment dit-on « Plus jeune, petit » en zoulou ?",
+        "correctAnswer": "Omncane",
+        "options": [
+          "Omdala",
+          "Omncane",
+          "Ngineminyaka eyishumi",
+          "Kuno"
+        ],
+        "explain": "\"Omncane\" = Younger, small.",
+        "explainFr": "« Omncane » = Plus jeune, petit."
+      },
+      {
+        "id": "zu-k3c3-q17",
+        "type": "multiple-choice",
+        "question": "Themba is 8 and his sister is 6. Which word fits her?",
+        "questionFr": "Themba a 8 ans et sa soeur 6. Quel mot lui convient ?",
+        "correctAnswer": "Omncane",
+        "options": [
+          "Omncane",
+          "Omdala",
+          "Mkhulu",
+          "Thisha"
+        ]
+      },
+      {
+        "id": "zu-k3c3-q18",
+        "type": "type-answer",
+        "question": "Type \"Years\" in Zulu",
+        "questionFr": "Écris « Années, ans » en zoulou",
+        "correctAnswer": "Iminyaka",
+        "explain": "\"Unyaka\" = year; many: \"iminyaka\".",
+        "explainFr": "« Unyaka » = année ; plusieurs : « iminyaka »."
+      },
+      {
+        "id": "zu-k3c3-q19",
+        "type": "type-answer",
+        "question": "Type \"Older\" in Zulu",
+        "questionFr": "Écris « Plus âgé » en zoulou",
+        "correctAnswer": "Omdala",
+        "explain": "\"Omdala\" = Older.",
+        "explainFr": "« Omdala » = Plus âgé."
+      },
+      {
+        "id": "zu-k3c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ten years old\" in Zulu?",
+        "questionFr": "Comment dit-on « J'ai dix ans » en zoulou ?",
+        "correctAnswer": "Ngineminyaka eyishumi",
+        "options": [
+          "Ngineminyaka eyishumi",
+          "Uneminyaka emingaki?",
+          "Iminyaka",
+          "Omncane"
+        ],
+        "explain": "\"Ngine-\" = I have: you HAVE years in Zulu, like in French.",
+        "explainFr": "« Ngine- » = j'ai : on A des années, comme en français."
+      }
+    ]
+  },
+  {
+    "id": "zu-k3c-4",
+    "stageId": "zulu-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Usuku lokuzalwa: birthdays",
+    "titleFr": "Usuku lokuzalwa : les anniversaires",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3c4-q1",
+        "type": "multiple-choice",
+        "question": "It is Sipho's birthday. What do you say?",
+        "questionFr": "C'est l'anniversaire de Sipho. Que dis-tu ?",
+        "correctAnswer": "Halala! Usuku lokuzalwa oluhle!",
+        "options": [
+          "Halala! Usuku lokuzalwa oluhle!",
+          "Lala kahle!",
+          "Uxolo kakhulu!",
+          "Sala kahle!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Namhlanje wusuku lwami lokuzalwa!",
+          "wave": true,
+          "reply": "Ngiyabonga!"
+        }
+      },
+      {
+        "id": "zu-k3c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Usuku lokuzalwa\" mean?",
+        "questionFr": "Que veut dire « Usuku lokuzalwa » ?",
+        "correctAnswer": "Birthday",
+        "options": [
+          "Party, celebration",
+          "Hooray, congratulations",
+          "Month, moon",
+          "Birthday"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Fête",
+          "Bravo, félicitations",
+          "Mois, lune",
+          "Anniversaire"
+        ],
+        "explain": "\"Usuku lokuzalwa\" = the day of being born.",
+        "explainFr": "« Usuku lokuzalwa » = le jour de la naissance."
+      },
+      {
+        "id": "zu-k3c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Halala\" mean?",
+        "questionFr": "Que veut dire « Halala » ?",
+        "correctAnswer": "Hooray, congratulations",
+        "options": [
+          "Hooray, congratulations",
+          "Cake",
+          "Month, moon",
+          "Gift"
+        ],
+        "correctAnswerFr": "Bravo, félicitations",
+        "optionsFr": [
+          "Bravo, félicitations",
+          "Gâteau",
+          "Mois, lune",
+          "Cadeau"
+        ],
+        "explain": "\"Halala!\" = hooray: for birthdays, weddings, good news.",
+        "explainFr": "« Halala ! » = bravo : pour les anniversaires, les mariages, les bonnes nouvelles."
+      },
+      {
+        "id": "zu-k3c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhekhe\" mean?",
+        "questionFr": "Que veut dire « Ikhekhe » ?",
+        "correctAnswer": "Cake",
+        "options": [
+          "Party, celebration",
+          "Hooray, congratulations",
+          "Month, moon",
+          "Cake"
+        ],
+        "correctAnswerFr": "Gâteau",
+        "optionsFr": [
+          "Fête",
+          "Bravo, félicitations",
+          "Mois, lune",
+          "Gâteau"
+        ],
+        "explain": "\"Ikhekhe\" = Cake.",
+        "explainFr": "« Ikhekhe » = Gâteau."
+      },
+      {
+        "id": "zu-k3c4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Isipho\" mean?",
+        "questionFr": "Que veut dire « Isipho » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Hooray, congratulations",
+          "Gift",
+          "Party, celebration",
+          "Month, moon"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Bravo, félicitations",
+          "Cadeau",
+          "Fête",
+          "Mois, lune"
+        ],
+        "explain": "\"Isipho\" = gift: also the name Sipho!",
+        "explainFr": "« Isipho » = cadeau : c'est aussi le prénom Sipho !"
+      },
+      {
+        "id": "zu-k3c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Umcimbi\" mean?",
+        "questionFr": "Que veut dire « Umcimbi » ?",
+        "correctAnswer": "Party, celebration",
+        "options": [
+          "Hooray, congratulations",
+          "Gift",
+          "Cake",
+          "Party, celebration"
+        ],
+        "correctAnswerFr": "Fête",
+        "optionsFr": [
+          "Bravo, félicitations",
+          "Cadeau",
+          "Gâteau",
+          "Fête"
+        ],
+        "explain": "\"Umcimbi\" = Party, celebration.",
+        "explainFr": "« Umcimbi » = Fête."
+      },
+      {
+        "id": "zu-k3c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Inyanga\" mean?",
+        "questionFr": "Que veut dire « Inyanga » ?",
+        "correctAnswer": "Month, moon",
+        "options": [
+          "Month, moon",
+          "Party, celebration",
+          "Birthday",
+          "Cake"
+        ],
+        "correctAnswerFr": "Mois, lune",
+        "optionsFr": [
+          "Mois, lune",
+          "Fête",
+          "Anniversaire",
+          "Gâteau"
+        ],
+        "explain": "\"Inyanga\" = Month, moon.",
+        "explainFr": "« Inyanga » = Mois, lune."
+      },
+      {
+        "id": "zu-k3c4-q8",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Zulu",
+        "questionFr": "Écris « Cadeau » en zoulou",
+        "correctAnswer": "Isipho",
+        "explain": "\"Isipho\" = gift: also the name Sipho!",
+        "explainFr": "« Isipho » = cadeau : c'est aussi le prénom Sipho !"
+      },
+      {
+        "id": "zu-k3c4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Letha amanzi kubavakashi.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Letha amanzi kubavakashi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Guests are coming to the party: bring water.",
+        "explainFr": "Des invités viennent à la fête : apporte de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Letha amanzi kubavakashi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k3c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Party, celebration\" in Zulu?",
+        "questionFr": "Comment dit-on « Fête » en zoulou ?",
+        "correctAnswer": "Umcimbi",
+        "options": [
+          "Ikhekhe",
+          "Isipho",
+          "Usuku lokuzalwa",
+          "Umcimbi"
+        ],
+        "explain": "\"Umcimbi\" = Party, celebration.",
+        "explainFr": "« Umcimbi » = Fête."
+      },
+      {
+        "id": "zu-k3c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Month, moon\" in Zulu?",
+        "questionFr": "Comment dit-on « Mois, lune » en zoulou ?",
+        "correctAnswer": "Inyanga",
+        "options": [
+          "Umcimbi",
+          "Halala",
+          "Inyanga",
+          "Usuku lokuzalwa"
+        ],
+        "explain": "\"Inyanga\" = Month, moon.",
+        "explainFr": "« Inyanga » = Mois, lune."
+      },
+      {
+        "id": "zu-k3c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cake\" in Zulu?",
+        "questionFr": "Comment dit-on « Gâteau » en zoulou ?",
+        "correctAnswer": "Ikhekhe",
+        "options": [
+          "Usuku lokuzalwa",
+          "Halala",
+          "Isipho",
+          "Ikhekhe"
+        ],
+        "explain": "\"Ikhekhe\" = Cake.",
+        "explainFr": "« Ikhekhe » = Gâteau."
+      },
+      {
+        "id": "zu-k3c4-q13",
+        "type": "multiple-choice",
+        "question": "\"Umcimbi ukusasa.\" When is the party?",
+        "questionFr": "« Umcimbi ukusasa. » Quand est la fête ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Tomorrow",
+          "Today",
+          "Yesterday",
+          "Next year"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Demain",
+          "Aujourd'hui",
+          "Hier",
+          "L'an prochain"
+        ]
+      },
+      {
+        "id": "zu-k3c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Zulu?",
+        "questionFr": "Comment dit-on « Cadeau » en zoulou ?",
+        "correctAnswer": "Isipho",
+        "options": [
+          "Inyanga",
+          "Isipho",
+          "Ikhekhe",
+          "Halala"
+        ],
+        "explain": "\"Isipho\" = gift: also the name Sipho!",
+        "explainFr": "« Isipho » = cadeau : c'est aussi le prénom Sipho !"
+      },
+      {
+        "id": "zu-k3c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Birthday\" in Zulu",
+        "questionFr": "Écris « Anniversaire » en zoulou",
+        "correctAnswer": "Usuku lokuzalwa",
+        "explain": "\"Usuku lokuzalwa\" = the day of being born.",
+        "explainFr": "« Usuku lokuzalwa » = le jour de la naissance."
+      },
+      {
+        "id": "zu-k3c4-q16",
+        "type": "type-answer",
+        "question": "Type \"Cake\" in Zulu",
+        "questionFr": "Écris « Gâteau » en zoulou",
+        "correctAnswer": "Ikhekhe",
+        "explain": "\"Ikhekhe\" = Cake.",
+        "explainFr": "« Ikhekhe » = Gâteau."
+      },
+      {
+        "id": "zu-k3c4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"Gida! Ngumcimbi!\"",
+        "questionFr": "Fais ce que dit Themba : « Gida! Ngumcimbi! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "A party: dance!",
+        "explainFr": "Une fête : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Gida! Ngumcimbi!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "zu-k3c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birthday\" in Zulu?",
+        "questionFr": "Comment dit-on « Anniversaire » en zoulou ?",
+        "correctAnswer": "Usuku lokuzalwa",
+        "options": [
+          "Inyanga",
+          "Usuku lokuzalwa",
+          "Halala",
+          "Umcimbi"
+        ],
+        "explain": "\"Usuku lokuzalwa\" = the day of being born.",
+        "explainFr": "« Usuku lokuzalwa » = le jour de la naissance."
+      },
+      {
+        "id": "zu-k3c4-q19",
+        "type": "type-answer",
+        "question": "Type \"Hooray, congratulations\" in Zulu",
+        "questionFr": "Écris « Bravo, félicitations » en zoulou",
+        "correctAnswer": "Halala",
+        "explain": "\"Halala!\" = hooray: for birthdays, weddings, good news.",
+        "explainFr": "« Halala ! » = bravo : pour les anniversaires, les mariages, les bonnes nouvelles."
+      },
+      {
+        "id": "zu-k3c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hooray, congratulations\" in Zulu?",
+        "questionFr": "Comment dit-on « Bravo, félicitations » en zoulou ?",
+        "correctAnswer": "Halala",
+        "options": [
+          "Usuku lokuzalwa",
+          "Halala",
+          "Umcimbi",
+          "Isipho"
+        ],
+        "explain": "\"Halala!\" = hooray: for birthdays, weddings, good news.",
+        "explainFr": "« Halala ! » = bravo : pour les anniversaires, les mariages, les bonnes nouvelles."
+      }
+    ]
+  },
+  {
+    "id": "zu-k3c-5",
+    "stageId": "zulu-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the numbers chest",
+    "titleFr": "Révision : le coffre des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nesishiyagalolunye\" mean?",
+        "questionFr": "Que veut dire « Ishumi nesishiyagalolunye » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "Sixteen",
+          "Rand",
+          "Nineteen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Seize",
+          "Rand",
+          "Dix-neuf",
+          "Vingt"
+        ],
+        "explain": "\"Ishumi nesishiyagalolunye\" = Nineteen.",
+        "explainFr": "« Ishumi nesishiyagalolunye » = Dix-neuf."
+      },
+      {
+        "id": "zu-k3c5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kuno\" mean?",
+        "questionFr": "Que veut dire « Kuno » ?",
+        "correctAnswer": "Than",
+        "options": [
+          "Younger, small",
+          "How old are you?",
+          "Than",
+          "I am ten years old"
+        ],
+        "correctAnswerFr": "Que",
+        "optionsFr": [
+          "Plus jeune, petit",
+          "Quel âge as-tu ?",
+          "Que",
+          "J'ai dix ans"
+        ],
+        "explain": "\"Kuno\" = Than.",
+        "explainFr": "« Kuno » = Que."
+      },
+      {
+        "id": "zu-k3c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Zulu?",
+        "questionFr": "Comment dit-on « Treize » en zoulou ?",
+        "correctAnswer": "Ishumi nantathu",
+        "options": [
+          "Isishiyagalolunye",
+          "Isishiyagalombili",
+          "Ishumi nantathu",
+          "Ishumi nanhlanu"
+        ],
+        "explain": "\"Ishumi nantathu\" = Thirteen.",
+        "explainFr": "« Ishumi nantathu » = Treize."
+      },
+      {
+        "id": "zu-k3c5-q4",
+        "type": "multiple-choice",
+        "question": "\"Umcimbi ukusasa.\" When is the party?",
+        "questionFr": "« Umcimbi ukusasa. » Quand est la fête ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Tomorrow",
+          "Today",
+          "Yesterday",
+          "Next year"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Demain",
+          "Aujourd'hui",
+          "Hier",
+          "L'an prochain"
+        ]
+      },
+      {
+        "id": "zu-k3c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Zulu?",
+        "questionFr": "Comment dit-on « Dix-neuf » en zoulou ?",
+        "correctAnswer": "Ishumi nesishiyagalolunye",
+        "options": [
+          "Ishumi nesishiyagalolunye",
+          "Ishumi nesishiyagalombili",
+          "Irandi",
+          "Amashumi amabili"
+        ],
+        "explain": "\"Ishumi nesishiyagalolunye\" = Nineteen.",
+        "explainFr": "« Ishumi nesishiyagalolunye » = Dix-neuf."
+      },
+      {
+        "id": "zu-k3c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Halala\" mean?",
+        "questionFr": "Que veut dire « Halala » ?",
+        "correctAnswer": "Hooray, congratulations",
+        "options": [
+          "Hooray, congratulations",
+          "Cake",
+          "Month, moon",
+          "Gift"
+        ],
+        "correctAnswerFr": "Bravo, félicitations",
+        "optionsFr": [
+          "Bravo, félicitations",
+          "Gâteau",
+          "Mois, lune",
+          "Cadeau"
+        ],
+        "explain": "\"Halala!\" = hooray: for birthdays, weddings, good news.",
+        "explainFr": "« Halala ! » = bravo : pour les anniversaires, les mariages, les bonnes nouvelles."
+      },
+      {
+        "id": "zu-k3c5-q7",
+        "type": "multiple-choice",
+        "question": "\"USipho mdala kunoNomsa.\" Who is older?",
+        "questionFr": "« USipho mdala kunoNomsa. » Qui est le plus âgé ?",
+        "correctAnswer": "Sipho",
+        "options": [
+          "Sipho",
+          "Nomsa",
+          "Both the same",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Sipho",
+        "optionsFr": [
+          "Sipho",
+          "Nomsa",
+          "Le même âge",
+          "Personne"
+        ],
+        "explain": "\"Kuno-\" = than: older than Nomsa.",
+        "explainFr": "« Kuno- » = que : plus âgé que Nomsa."
+      },
+      {
+        "id": "zu-k3c5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Usuku lokuzalwa\" mean?",
+        "questionFr": "Que veut dire « Usuku lokuzalwa » ?",
+        "correctAnswer": "Birthday",
+        "options": [
+          "Party, celebration",
+          "Hooray, congratulations",
+          "Month, moon",
+          "Birthday"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Fête",
+          "Bravo, félicitations",
+          "Mois, lune",
+          "Anniversaire"
+        ],
+        "explain": "\"Usuku lokuzalwa\" = the day of being born.",
+        "explainFr": "« Usuku lokuzalwa » = le jour de la naissance."
+      },
+      {
+        "id": "zu-k3c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Zulu?",
+        "questionFr": "Comment dit-on « Neuf » en zoulou ?",
+        "correctAnswer": "Isishiyagalolunye",
+        "options": [
+          "Isishiyagalolunye",
+          "Isishiyagalombili",
+          "Ishumi nambili",
+          "Ishumi nanhlanu"
+        ],
+        "explain": "\"Isishiyagalolunye\" = nine: \"leave out one\".",
+        "explainFr": "« Isishiyagalolunye » = neuf : « en laisser un »."
+      },
+      {
+        "id": "zu-k3c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Month, moon\" in Zulu?",
+        "questionFr": "Comment dit-on « Mois, lune » en zoulou ?",
+        "correctAnswer": "Inyanga",
+        "options": [
+          "Umcimbi",
+          "Halala",
+          "Inyanga",
+          "Usuku lokuzalwa"
+        ],
+        "explain": "\"Inyanga\" = Month, moon.",
+        "explainFr": "« Inyanga » = Mois, lune."
+      },
+      {
+        "id": "zu-k3c5-q11",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Letha amapuleti ayishumi.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Letha amapuleti ayishumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates: a big family!",
+        "explainFr": "Dix assiettes : une grande famille !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Letha amapuleti ayishumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k3c5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Letha amanzi kubavakashi.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Letha amanzi kubavakashi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Guests are coming to the party: bring water.",
+        "explainFr": "Des invités viennent à la fête : apporte de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Letha amanzi kubavakashi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k3c5-q13",
+        "type": "type-answer",
+        "question": "Type \"Nine\" in Zulu",
+        "questionFr": "Écris « Neuf » en zoulou",
+        "correctAnswer": "Isishiyagalolunye",
+        "explain": "\"Isishiyagalolunye\" = nine: \"leave out one\".",
+        "explainFr": "« Isishiyagalolunye » = neuf : « en laisser un »."
+      },
+      {
+        "id": "zu-k3c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Omdala\" mean?",
+        "questionFr": "Que veut dire « Omdala » ?",
+        "correctAnswer": "Older",
+        "options": [
+          "How old are you?",
+          "I am ten years old",
+          "Years",
+          "Older"
+        ],
+        "correctAnswerFr": "Plus âgé",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "J'ai dix ans",
+          "Années, ans",
+          "Plus âgé"
+        ],
+        "explain": "\"Omdala\" = Older.",
+        "explainFr": "« Omdala » = Plus âgé."
+      },
+      {
+        "id": "zu-k3c5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nesishiyagalombili\" mean?",
+        "questionFr": "Que veut dire « Ishumi nesishiyagalombili » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Eighteen",
+          "Twenty",
+          "Nineteen",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Dix-huit",
+          "Vingt",
+          "Dix-neuf",
+          "Dix-sept"
+        ],
+        "explain": "\"Ishumi nesishiyagalombili\" = Eighteen.",
+        "explainFr": "« Ishumi nesishiyagalombili » = Dix-huit."
+      },
+      {
+        "id": "zu-k3c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nesithupha\" mean?",
+        "questionFr": "Que veut dire « Ishumi nesithupha » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Nineteen",
+          "Sixteen",
+          "Twenty",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Dix-neuf",
+          "Seize",
+          "Vingt",
+          "Dix-sept"
+        ],
+        "explain": "\"Ishumi nesithupha\" = Sixteen.",
+        "explainFr": "« Ishumi nesithupha » = Seize."
+      },
+      {
+        "id": "zu-k3c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ngineminyaka eyishumi\" mean?",
+        "questionFr": "Que veut dire « Ngineminyaka eyishumi » ?",
+        "correctAnswer": "I am ten years old",
+        "options": [
+          "Younger, small",
+          "Than",
+          "I am ten years old",
+          "Years"
+        ],
+        "correctAnswerFr": "J'ai dix ans",
+        "optionsFr": [
+          "Plus jeune, petit",
+          "Que",
+          "J'ai dix ans",
+          "Années, ans"
+        ],
+        "explain": "\"Ngine-\" = I have: you HAVE years in Zulu, like in French.",
+        "explainFr": "« Ngine- » = j'ai : on A des années, comme en français."
+      },
+      {
+        "id": "zu-k3c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nambili\" mean?",
+        "questionFr": "Que veut dire « Ishumi nambili » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Eleven",
+          "Nine",
+          "Twelve",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Onze",
+          "Neuf",
+          "Douze",
+          "Quinze"
+        ],
+        "explain": "\"Ishumi nambili\" = Twelve.",
+        "explainFr": "« Ishumi nambili » = Douze."
+      },
+      {
+        "id": "zu-k3c5-q19",
+        "type": "multiple-choice",
+        "question": "Mkhulu Ndlovu asks: \"Opelepele abayisishiyagalolunye, ngicela.\" Give the right number.",
+        "questionFr": "Mkhulu Ndlovu demande : « Opelepele abayisishiyagalolunye, ngicela. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Isishiyagalolunye\" = nine.",
+        "explainFr": "« Isishiyagalolunye » = neuf.",
+        "act": {
+          "scene": "food",
+          "line": "Opelepele abayisishiyagalolunye, ngicela.",
+          "npc": "elder",
+          "count": "pepper"
+        }
+      },
+      {
+        "id": "zu-k3c5-q20",
+        "type": "type-answer",
+        "question": "Type \"I am ten years old\" in Zulu",
+        "questionFr": "Écris « J'ai dix ans » en zoulou",
+        "correctAnswer": "Ngineminyaka eyishumi",
+        "explain": "\"Ngine-\" = I have: you HAVE years in Zulu, like in French.",
+        "explainFr": "« Ngine- » = j'ai : on A des années, comme en français."
+      }
+    ]
+  },
+  {
+    "id": "zu-k3c-6",
+    "stageId": "zulu-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Umcimbi kaSipho: Sipho's birthday",
+    "titleFr": "Umcimbi kaSipho : l'anniversaire de Sipho",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3c6-q1",
+        "type": "multiple-choice",
+        "question": "Sipho's birthday at school. Thisha asks how old he is. He answers:",
+        "questionFr": "L'anniversaire de Sipho à l'école. Thisha demande son âge. Il répond :",
+        "correctAnswer": "Ngineminyaka eyishumi nantathu",
+        "options": [
+          "Ngineminyaka eyishumi nantathu",
+          "Igama lami nguSipho",
+          "Angazi",
+          "Sala kahle"
+        ]
+      },
+      {
+        "id": "zu-k3c6-q2",
+        "type": "multiple-choice",
+        "question": "Which number is \"ishumi nanhlanu\"?",
+        "questionFr": "Quel nombre est « ishumi nanhlanu » ?",
+        "correctAnswer": "15",
+        "options": [
+          "15",
+          "5",
+          "50",
+          "14"
+        ]
+      },
+      {
+        "id": "zu-k3c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Isipho\" mean?",
+        "questionFr": "Que veut dire « Isipho » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Hooray, congratulations",
+          "Gift",
+          "Party, celebration",
+          "Month, moon"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Bravo, félicitations",
+          "Cadeau",
+          "Fête",
+          "Mois, lune"
+        ],
+        "explain": "\"Isipho\" = gift: also the name Sipho!",
+        "explainFr": "« Isipho » = cadeau : c'est aussi le prénom Sipho !"
+      },
+      {
+        "id": "zu-k3c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Sukumani! Asimculele uSipho.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Sukumani! Asimculele uSipho. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Asimculele uSipho\" = let us sing for Sipho. Stand up!",
+        "explainFr": "« Asimculele uSipho » = chantons pour Sipho. Debout !",
+        "act": {
+          "scene": "school",
+          "line": "Sukumani! Asimculele uSipho."
+        }
+      },
+      {
+        "id": "zu-k3c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nesikhombisa\" mean?",
+        "questionFr": "Que veut dire « Ishumi nesikhombisa » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Twenty",
+          "Sixteen",
+          "Seventeen",
+          "Rand"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Vingt",
+          "Seize",
+          "Dix-sept",
+          "Rand"
+        ],
+        "explain": "\"Ishumi nesikhombisa\" = Seventeen.",
+        "explainFr": "« Ishumi nesikhombisa » = Dix-sept."
+      },
+      {
+        "id": "zu-k3c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ngineminyaka eyishumi\" mean?",
+        "questionFr": "Que veut dire « Ngineminyaka eyishumi » ?",
+        "correctAnswer": "I am ten years old",
+        "options": [
+          "Younger, small",
+          "Than",
+          "I am ten years old",
+          "Years"
+        ],
+        "correctAnswerFr": "J'ai dix ans",
+        "optionsFr": [
+          "Plus jeune, petit",
+          "Que",
+          "J'ai dix ans",
+          "Années, ans"
+        ],
+        "explain": "\"Ngine-\" = I have: you HAVE years in Zulu, like in French.",
+        "explainFr": "« Ngine- » = j'ai : on A des années, comme en français."
+      },
+      {
+        "id": "zu-k3c6-q7",
+        "type": "multiple-choice",
+        "question": "The class sings. What do they shout at the end?",
+        "questionFr": "La classe chante. Que crie-t-elle à la fin ?",
+        "correctAnswer": "Halala!",
+        "options": [
+          "Halala!",
+          "Lala kahle!",
+          "Sanibonani!",
+          "Thulani!"
+        ]
+      },
+      {
+        "id": "zu-k3c6-q8",
+        "type": "type-answer",
+        "question": "Type \"How old are you?\" in Zulu",
+        "questionFr": "Écris « Quel âge as-tu ? » en zoulou",
+        "correctAnswer": "Uneminyaka emingaki",
+        "explain": "\"Une-\" = you have, \"iminyaka emingaki\" = how many years.",
+        "explainFr": "« Une- » = tu as, « iminyaka emingaki » = combien d'années."
+      },
+      {
+        "id": "zu-k3c6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nesithupha\" mean?",
+        "questionFr": "Que veut dire « Ishumi nesithupha » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Nineteen",
+          "Sixteen",
+          "Twenty",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Dix-neuf",
+          "Seize",
+          "Vingt",
+          "Dix-sept"
+        ],
+        "explain": "\"Ishumi nesithupha\" = Sixteen.",
+        "explainFr": "« Ishumi nesithupha » = Seize."
+      },
+      {
+        "id": "zu-k3c6-q10",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Nginike obhanana abayisishiyagalombili bomcimbi.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Nginike obhanana abayisishiyagalombili bomcimbi. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight plantains for the party.",
+        "explainFr": "Huit plantains pour la fête.",
+        "act": {
+          "scene": "food",
+          "line": "Nginike obhanana abayisishiyagalombili bomcimbi.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "zu-k3c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nanhlanu\" mean?",
+        "questionFr": "Que veut dire « Ishumi nanhlanu » ?",
+        "correctAnswer": "Fifteen",
+        "options": [
+          "Nine",
+          "Thirteen",
+          "Eight",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Quinze",
+        "optionsFr": [
+          "Neuf",
+          "Treize",
+          "Huit",
+          "Quinze"
+        ],
+        "explain": "\"Ishumi nanhlanu\" = Fifteen.",
+        "explainFr": "« Ishumi nanhlanu » = Quinze."
+      },
+      {
+        "id": "zu-k3c6-q12",
+        "type": "type-answer",
+        "question": "Type \"Eight\" in Zulu",
+        "questionFr": "Écris « Huit » en zoulou",
+        "correctAnswer": "Isishiyagalombili",
+        "explain": "\"Isishiyagalombili\" = eight: \"leave out two\" (of ten).",
+        "explainFr": "« Isishiyagalombili » = huit : « en laisser deux »."
+      },
+      {
+        "id": "zu-k3c6-q13",
+        "type": "multiple-choice",
+        "question": "Twelve children come to the party. Say twelve.",
+        "questionFr": "Douze enfants viennent à la fête. Dis douze.",
+        "correctAnswer": "Ishumi nambili",
+        "options": [
+          "Ishumi nambili",
+          "Amashumi amabili",
+          "Kubili",
+          "Ishumi"
+        ]
+      },
+      {
+        "id": "zu-k3c6-q14",
+        "type": "type-answer",
+        "question": "Type \"Twenty\" in Zulu",
+        "questionFr": "Écris « Vingt » en zoulou",
+        "correctAnswer": "Amashumi amabili",
+        "explain": "\"Amashumi amabili\" = two tens: twenty.",
+        "explainFr": "« Amashumi amabili » = deux dizaines : vingt."
+      },
+      {
+        "id": "zu-k3c6-q15",
+        "type": "type-answer",
+        "question": "Type \"Eleven\" in Zulu",
+        "questionFr": "Écris « Onze » en zoulou",
+        "correctAnswer": "Ishumi nanye",
+        "explain": "\"Ishumi nanye\" = ten and one: eleven.",
+        "explainFr": "« Ishumi nanye » = dix et un : onze."
+      },
+      {
+        "id": "zu-k3c6-q16",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Letha amapuleti ayishumi.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Letha amapuleti ayishumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Letha amapuleti ayishumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k3c6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hooray, congratulations\" in Zulu?",
+        "questionFr": "Comment dit-on « Bravo, félicitations » en zoulou ?",
+        "correctAnswer": "Halala",
+        "options": [
+          "Usuku lokuzalwa",
+          "Halala",
+          "Umcimbi",
+          "Isipho"
+        ],
+        "explain": "\"Halala!\" = hooray: for birthdays, weddings, good news.",
+        "explainFr": "« Halala ! » = bravo : pour les anniversaires, les mariages, les bonnes nouvelles."
+      },
+      {
+        "id": "zu-k3c6-q18",
+        "type": "multiple-choice",
+        "question": "\"Umcimbi ukusasa.\" When is the party?",
+        "questionFr": "« Umcimbi ukusasa. » Quand est la fête ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Tomorrow",
+          "Today",
+          "Yesterday",
+          "Next year"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Demain",
+          "Aujourd'hui",
+          "Hier",
+          "L'an prochain"
+        ]
+      },
+      {
+        "id": "zu-k3c6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"Gida! Ngumcimbi!\"",
+        "questionFr": "Fais ce que dit Themba : « Gida! Ngumcimbi! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance at the party!",
+        "explainFr": "Danse à la fête !",
+        "act": {
+          "scene": "obi",
+          "line": "Gida! Ngumcimbi!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "zu-k3c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Zulu?",
+        "questionFr": "Comment dit-on « Seize » en zoulou ?",
+        "correctAnswer": "Ishumi nesithupha",
+        "options": [
+          "Irandi",
+          "Amashumi amabili",
+          "Ishumi nesishiyagalombili",
+          "Ishumi nesithupha"
+        ],
+        "explain": "\"Ishumi nesithupha\" = Sixteen.",
+        "explainFr": "« Ishumi nesithupha » = Seize."
+      }
+    ]
+  },
+  {
+    "id": "zu-k3c-7",
+    "stageId": "zulu-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo sezinombolo: the numbers test",
+    "titleFr": "Isivivinyo sezinombolo : l'épreuve des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k3c7-q1",
+        "type": "multiple-choice",
+        "question": "The numbers test. Nomsa: \"Amarandi angamashumi amabili.\" How much?",
+        "questionFr": "L'épreuve des nombres. Nomsa : « Amarandi angamashumi amabili. » Combien ?",
+        "correctAnswer": "R20",
+        "options": [
+          "R20",
+          "R12",
+          "R2",
+          "R200"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Amarandi angamashumi amabili."
+        }
+      },
+      {
+        "id": "zu-k3c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nesishiyagalolunye\" mean?",
+        "questionFr": "Que veut dire « Ishumi nesishiyagalolunye » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "Sixteen",
+          "Rand",
+          "Nineteen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Seize",
+          "Rand",
+          "Dix-neuf",
+          "Vingt"
+        ],
+        "explain": "\"Ishumi nesishiyagalolunye\" = Nineteen.",
+        "explainFr": "« Ishumi nesishiyagalolunye » = Dix-neuf."
+      },
+      {
+        "id": "zu-k3c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Halala\" mean?",
+        "questionFr": "Que veut dire « Halala » ?",
+        "correctAnswer": "Hooray, congratulations",
+        "options": [
+          "Hooray, congratulations",
+          "Cake",
+          "Month, moon",
+          "Gift"
+        ],
+        "correctAnswerFr": "Bravo, félicitations",
+        "optionsFr": [
+          "Bravo, félicitations",
+          "Gâteau",
+          "Mois, lune",
+          "Cadeau"
+        ],
+        "explain": "\"Halala!\" = hooray: for birthdays, weddings, good news.",
+        "explainFr": "« Halala ! » = bravo : pour les anniversaires, les mariages, les bonnes nouvelles."
+      },
+      {
+        "id": "zu-k3c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Zulu?",
+        "questionFr": "Comment dit-on « Cadeau » en zoulou ?",
+        "correctAnswer": "Isipho",
+        "options": [
+          "Inyanga",
+          "Isipho",
+          "Ikhekhe",
+          "Halala"
+        ],
+        "explain": "\"Isipho\" = gift: also the name Sipho!",
+        "explainFr": "« Isipho » = cadeau : c'est aussi le prénom Sipho !"
+      },
+      {
+        "id": "zu-k3c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Zulu?",
+        "questionFr": "Comment dit-on « Neuf » en zoulou ?",
+        "correctAnswer": "Isishiyagalolunye",
+        "options": [
+          "Isishiyagalolunye",
+          "Isishiyagalombili",
+          "Ishumi nambili",
+          "Ishumi nanhlanu"
+        ],
+        "explain": "\"Isishiyagalolunye\" = nine: \"leave out one\".",
+        "explainFr": "« Isishiyagalolunye » = neuf : « en laisser un »."
+      },
+      {
+        "id": "zu-k3c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Zulu?",
+        "questionFr": "Comment dit-on « Treize » en zoulou ?",
+        "correctAnswer": "Ishumi nantathu",
+        "options": [
+          "Isishiyagalolunye",
+          "Isishiyagalombili",
+          "Ishumi nantathu",
+          "Ishumi nanhlanu"
+        ],
+        "explain": "\"Ishumi nantathu\" = Thirteen.",
+        "explainFr": "« Ishumi nantathu » = Treize."
+      },
+      {
+        "id": "zu-k3c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Uneminyaka emingaki?\" mean?",
+        "questionFr": "Que veut dire « Uneminyaka emingaki? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "I am ten years old",
+          "Than",
+          "How old are you?",
+          "Years"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "J'ai dix ans",
+          "Que",
+          "Quel âge as-tu ?",
+          "Années, ans"
+        ],
+        "explain": "\"Une-\" = you have, \"iminyaka emingaki\" = how many years.",
+        "explainFr": "« Une- » = tu as, « iminyaka emingaki » = combien d'années."
+      },
+      {
+        "id": "zu-k3c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nesishiyagalombili\" mean?",
+        "questionFr": "Que veut dire « Ishumi nesishiyagalombili » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Eighteen",
+          "Twenty",
+          "Nineteen",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Dix-huit",
+          "Vingt",
+          "Dix-neuf",
+          "Dix-sept"
+        ],
+        "explain": "\"Ishumi nesishiyagalombili\" = Eighteen.",
+        "explainFr": "« Ishumi nesishiyagalombili » = Dix-huit."
+      },
+      {
+        "id": "zu-k3c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhekhe\" mean?",
+        "questionFr": "Que veut dire « Ikhekhe » ?",
+        "correctAnswer": "Cake",
+        "options": [
+          "Party, celebration",
+          "Hooray, congratulations",
+          "Month, moon",
+          "Cake"
+        ],
+        "correctAnswerFr": "Gâteau",
+        "optionsFr": [
+          "Fête",
+          "Bravo, félicitations",
+          "Mois, lune",
+          "Gâteau"
+        ],
+        "explain": "\"Ikhekhe\" = Cake.",
+        "explainFr": "« Ikhekhe » = Gâteau."
+      },
+      {
+        "id": "zu-k3c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nantathu\" mean?",
+        "questionFr": "Que veut dire « Ishumi nantathu » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Thirteen",
+          "Nine",
+          "Eleven",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Treize",
+          "Neuf",
+          "Onze",
+          "Douze"
+        ],
+        "explain": "\"Ishumi nantathu\" = Thirteen.",
+        "explainFr": "« Ishumi nantathu » = Treize."
+      },
+      {
+        "id": "zu-k3c7-m10",
+        "type": "type-answer",
+        "question": "Type \"Sixteen\" in Zulu",
+        "questionFr": "Écris « Seize » en zoulou",
+        "correctAnswer": "Ishumi nesithupha",
+        "explain": "\"Ishumi nesithupha\" = Sixteen.",
+        "explainFr": "« Ishumi nesithupha » = Seize."
+      },
+      {
+        "id": "zu-k3c7-m11",
+        "type": "multiple-choice",
+        "question": "Nomsa asks: \"Letha amapuleti ayishumi.\" Give the right number.",
+        "questionFr": "Nomsa demande : « Letha amapuleti ayishumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Letha amapuleti ayishumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "zu-k3c7-m12",
+        "type": "multiple-choice",
+        "question": "\"USipho mdala kunoNomsa.\" Who is older?",
+        "questionFr": "« USipho mdala kunoNomsa. » Qui est le plus âgé ?",
+        "correctAnswer": "Sipho",
+        "options": [
+          "Sipho",
+          "Nomsa",
+          "Both the same",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Sipho",
+        "optionsFr": [
+          "Sipho",
+          "Nomsa",
+          "Le même âge",
+          "Personne"
+        ],
+        "explain": "\"Kuno-\" = than: older than Nomsa.",
+        "explainFr": "« Kuno- » = que : plus âgé que Nomsa."
+      },
+      {
+        "id": "zu-k3c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Month, moon\" in Zulu?",
+        "questionFr": "Comment dit-on « Mois, lune » en zoulou ?",
+        "correctAnswer": "Inyanga",
+        "options": [
+          "Umcimbi",
+          "Halala",
+          "Inyanga",
+          "Usuku lokuzalwa"
+        ],
+        "explain": "\"Inyanga\" = Month, moon.",
+        "explainFr": "« Inyanga » = Mois, lune."
+      },
+      {
+        "id": "zu-k3c7-m14",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"Gida! Ngumcimbi!\"",
+        "questionFr": "Fais ce que dit Themba : « Gida! Ngumcimbi! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance at the party!",
+        "explainFr": "Danse à la fête !",
+        "act": {
+          "scene": "obi",
+          "line": "Gida! Ngumcimbi!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "zu-k3c7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ten years old\" in Zulu?",
+        "questionFr": "Comment dit-on « J'ai dix ans » en zoulou ?",
+        "correctAnswer": "Ngineminyaka eyishumi",
+        "options": [
+          "Ngineminyaka eyishumi",
+          "Uneminyaka emingaki?",
+          "Iminyaka",
+          "Omncane"
+        ],
+        "explain": "\"Ngine-\" = I have: you HAVE years in Zulu, like in French.",
+        "explainFr": "« Ngine- » = j'ai : on A des années, comme en français."
+      },
+      {
+        "id": "zu-k3c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rand\" in Zulu?",
+        "questionFr": "Comment dit-on « Rand » en zoulou ?",
+        "correctAnswer": "Irandi",
+        "options": [
+          "Irandi",
+          "Amashumi amabili",
+          "Ishumi nesishiyagalolunye",
+          "Ishumi nesithupha"
+        ],
+        "explain": "\"Irandi\" = the rand, South Africa's money; many: \"amarandi\".",
+        "explainFr": "« Irandi » = le rand, la monnaie sud-africaine ; plusieurs : « amarandi »."
+      },
+      {
+        "id": "zu-k3c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Than\" in Zulu?",
+        "questionFr": "Comment dit-on « Que » en zoulou ?",
+        "correctAnswer": "Kuno",
+        "options": [
+          "Kuno",
+          "Uneminyaka emingaki?",
+          "Omncane",
+          "Iminyaka"
+        ],
+        "explain": "\"Kuno\" = Than.",
+        "explainFr": "« Kuno » = Que."
+      },
+      {
+        "id": "zu-k3c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Ishumi nanye\" mean?",
+        "questionFr": "Que veut dire « Ishumi nanye » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Eight",
+          "Eleven",
+          "Nine",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Huit",
+          "Onze",
+          "Neuf",
+          "Douze"
+        ],
+        "explain": "\"Ishumi nanye\" = ten and one: eleven.",
+        "explainFr": "« Ishumi nanye » = dix et un : onze."
+      },
+      {
+        "id": "zu-k3c7-q20",
+        "type": "multiple-choice",
+        "question": "Thisha: \"Uyakwazi ukubala!\" What can you do?",
+        "questionFr": "Thisha : « Uyakwazi ukubala ! » Que sais-tu faire ?",
+        "correctAnswer": "Count",
+        "options": [
+          "Count",
+          "Sing",
+          "Cook",
+          "Find the way home"
+        ],
+        "correctAnswerFr": "Compter",
+        "optionsFr": [
+          "Compter",
+          "Chanter",
+          "Cuisiner",
+          "Trouver le chemin de la maison"
+        ]
+      }
+    ]
+  },
+  // <<< stage-3
   // <<< new course end
   // STAGE 1 - MISSION 1: GREETINGS (20 questions, 10 will be randomly selected)
   {
