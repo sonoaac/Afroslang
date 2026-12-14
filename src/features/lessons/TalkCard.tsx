@@ -22,9 +22,10 @@ export function nameFrom(answer: string, prefix?: string): string {
   if (!prefix) return '';
   const words = answer.trim().split(/\s+/);
   const n = prefix.trim().split(/\s+/).length;
-  // Zulu "Igama lami nguSipho": the name is joined to the last prefix word (ngu / ngu-)
+  // Zulu "Igama lami nguSipho" / Shona "Zita rangu ndiRufaro": the name is joined to the last prefix word (ngu / ndi)
   const last = prefix.trim().split(/\s+/).pop() ?? '';
-  if (/^ngu$/i.test(last) && words.length === n && /^ngu-?./i.test(words[n - 1])) return words[n - 1].replace(/^ngu-?/i, '').replace(/[.!?]+$/, '');
+  const join = /^(ngu|ndi)$/i.exec(last);
+  if (join && words.length === n && new RegExp(`^${join[1]}-?.`, 'i').test(words[n - 1])) return words[n - 1].replace(new RegExp(`^${join[1]}-?`, 'i'), '').replace(/[.!?]+$/, '');
   return words.slice(n).join(' ').replace(/[.!?]+$/, '');
 }
 

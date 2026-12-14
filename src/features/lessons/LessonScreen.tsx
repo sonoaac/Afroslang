@@ -248,8 +248,8 @@ export function LessonScreen({
     const prefix = currentExercise?.acceptPrefix ? normalizeAnswer(currentExercise.acceptPrefix) : '';
     const correct = prefix                                   // "Aha m bụ" + the learner's own name
       ? (normalizeAnswer(answer).startsWith(prefix + ' ') && normalizeAnswer(answer).length > prefix.length + 1)
-        // Zulu writes the name joined to "ngu": Igama lami nguSipho (also accepted with a space or a hyphen)
-        || (/ngu$/.test(prefix) && normalizeAnswer(answer).replace(/-/g, '').startsWith(prefix) && normalizeAnswer(answer).replace(/-/g, '').length > prefix.length + 1)
+        // Zulu / Shona write the name joined on: Igama lami nguSipho, Zita rangu ndiRufaro (also with a space or a hyphen)
+        || (/(ngu|ndi)$/.test(prefix) && normalizeAnswer(answer).replace(/-/g, '').startsWith(prefix) && normalizeAnswer(answer).replace(/-/g, '').length > prefix.length + 1)
       : picked
       ? answer === correctAnswer
       : checkAnswer(answer, correctAnswer, isEnglish || !currentExercise?.correctAnswerFr ? currentExercise?.acceptedAnswers : []);

@@ -50,6 +50,12 @@ import LN_FOOD from './art/ln_act_food.json';
 import LN_KITCHEN from './art/ln_act_kitchen.json';
 import LN_SHOP from './art/ln_act_shop.json';
 import LN_CLOTH from './art/ln_act_cloth.json';
+import SN_OBI from './art/sn_act_obi.json';
+import SN_SCHOOL from './art/sn_act_school.json';
+import SN_FOOD from './art/sn_act_food.json';
+import SN_KITCHEN from './art/sn_act_kitchen.json';
+import SN_SHOP from './art/sn_act_shop.json';
+import SN_CLOTH from './art/sn_act_cloth.json';
 
 export type Role = 'woman' | 'ugo' | 'elder' | 'obinna';
 export type SceneKey = 'obi' | 'food' | 'kitchen' | 'cloth' | 'shop' | 'school' | 'road' | 'ball';
@@ -306,7 +312,38 @@ export const LINGALA_PACK: LangPack = {
   no: 'Te!', good: 'Malamu!', thanks: 'Matondi!', yesGood: 'Iyo! Malamu!', myName: 'Kombo na ngai', cur: 'FC ',
 };
 
-const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK, zulu: ZULU_PACK, twi: TWI_PACK, lingala: LINGALA_PACK };
+const SN_NUM = ['potsi', 'piri', 'tatu', 'ina', 'shanu', 'tanhatu', 'nomwe', 'sere', 'pfumbamwe', 'gumi'];
+const SN_TEENS = ['nerimwe', 'nembiri', 'nenhatu', 'nemana', 'neshanu', 'nenhanhatu', 'nenomwe', 'nesere', 'nepfumbamwe'];
+const SN_TENS: Record<number, string> = { 20: 'makumi maviri', 30: 'makumi matatu', 40: 'makumi mana', 50: 'makumi mashanu',
+  60: 'makumi matanhatu', 70: 'makumi manomwe', 80: 'makumi masere', 90: 'makumi mapfumbamwe', 100: 'zana' };
+/** Shona counting words: potsi, piri ...; 11-19 = gumi ne + the unit (gumi nerimwe); 20 makumi maviri (native review) */
+export function shonaNumber(n: number): string {
+  if (n >= 1 && n <= 10) return SN_NUM[n - 1];
+  if (n > 10 && n < 20) return `gumi ${SN_TEENS[n - 11]}`;
+  return SN_TENS[n] ?? String(n);
+}
+
+export const SHONA_PACK: LangPack = {
+  id: 'shona', name: 'Shona', art: '/world/shona',
+  cast: { woman: 'Rufaro', ugo: 'Tinashe', elder: 'Sekuru Shumba', obinna: 'Farai' },
+  noPoses: ['obinna'],
+  number: shonaNumber,
+  // every scene is a Zimbabwe render of the Igbo layout (art/blender/shona_scene.py); Sekuru Shumba's hut at the dare plays the Obi
+  scenes: { ...IGBO_PACK.scenes, obi: SN_OBI, school: SN_SCHOOL, food: SN_FOOD, kitchen: SN_KITCHEN, shop: SN_SHOP, cloth: SN_CLOTH },
+  alt: {
+    obi: ["Sekuru Shumba's hut at the dare", 'La case de Sekuru Shumba au dare'],
+    food: ['A food stall after school', "Un étal de nourriture après l'école"],
+    kitchen: ["Amai's round kitchen hut with the fire", "La case-cuisine d'Amai avec le feu"],
+    cloth: ['A zambia cloth stall at the big market', 'Un étal de pagnes zambia au grand marché'],
+    shop: ["Mai Moyo's shop", 'La boutique de Mai Moyo'],
+  },
+  body: { head: 'musoro', eye: 'ziso', nose: 'mhino', mouth: 'muromo', ear: 'nzeve', hand: 'ruoko', belly: 'dumbu', leg: 'gumbo' },
+  roadTags: { ahead: ['Musika', 'market', 'marché'], left: ['Kumba', 'home', 'maison'], right: ['Chikoro', 'school', 'école'] },
+  chalk: ['a e i o u', 'Mhoro!'],
+  no: 'Kwete!', good: 'Zvakanaka!', thanks: 'Tatenda!', yesGood: 'Hongu! Zvakanaka!', myName: 'Zita rangu ndi', cur: '$ ',
+};
+
+const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK, zulu: ZULU_PACK, twi: TWI_PACK, lingala: LINGALA_PACK, shona: SHONA_PACK };
 
 /** the pack of a language, or null when it has no world yet (plain lessons only) */
 export const packOf = (lang?: string | null): LangPack | null => (lang ? PACKS[lang] ?? null : null);
