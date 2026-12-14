@@ -113,6 +113,8 @@ for (const [lang, LESSONS] of COURSES) {
   }
 
   // 3 interactive check + 4 singularity check
+  // act-scene lines (12/14): checked for these languages so far; the others still miss ~100 words (notes/act-line-words.md)
+  const ACT_LINE_LANGS = new Set<string>(['lingala']);
   const missing = new Map<string, string>();
   for (const lesson of LESSONS) for (const e of lesson.exercises.filter(quizzed)) {
     const where = `${lesson.id} / ${e.id}`;
@@ -122,7 +124,7 @@ for (const [lang, LESSONS] of COURSES) {
       if (!ok) add('WARN', 'interactive', where, `the guide can't explain a pick of "${o}"`);
     }
     // what the characters say in a story step / picture scene must break down too (the 🔊 and word cards use it)
-    const lines = [e.scene?.line, e.talk?.line, e.place?.line].filter((l): l is string => !!l);
+    const lines = [e.scene?.line, e.talk?.line, e.place?.line, ACT_LINE_LANGS.has(lang) ? (e as { act?: { line?: string } }).act?.line : undefined].filter((l): l is string => !!l);
     for (const t of [e.correctAnswer, ...(e.options ?? []), ...lines]) {
       if (!(isIgbo(t) || lines.includes(t)) || breakdown(t, true)) continue;
       for (const w of t.toLowerCase().replace(/[?!.…,"]/g, '').split(/\s+/).filter(Boolean)) {

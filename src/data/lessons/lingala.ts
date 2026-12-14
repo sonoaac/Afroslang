@@ -31983,6 +31983,7780 @@ export const lingalaLessons: Lesson[] = [
     ]
   },
   // <<< stage-4
+  // >>> stage-5 (art/lessons/lingala_stage5.py)
+  {
+    "id": "ln-k5a-1",
+    "stageId": "lingala-stage-5",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Zando: at the cloth stall",
+    "titleFr": "Zando : au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Kiliya, pesa ngai liputa.\"",
+        "questionFr": "Fais ce que demande Esengo : « Kiliya, pesa ngai liputa. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "Wax print is the queen of cloths at the Zando.",
+        "explainFr": "Le wax est la reine des tissus au Zando.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kiliya, pesa ngai liputa.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k5a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zando\" mean?",
+        "questionFr": "Que veut dire « Zando » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Buy",
+          "Market",
+          "Customer",
+          "Clothes"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Achète",
+          "Marché",
+          "Client",
+          "Vêtements"
+        ],
+        "explain": "\"Zando\" = market. The Zando in Kinshasa (the Grand Marché) is one of the biggest markets in Central Africa.",
+        "explainFr": "« Zando » = marché. Le Zando de Kinshasa (le Grand Marché) est l'un des plus grands marchés d'Afrique centrale."
+      },
+      {
+        "id": "ln-k5a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bilamba\" mean?",
+        "questionFr": "Que veut dire « Bilamba » ?",
+        "correctAnswer": "Clothes",
+        "options": [
+          "Clothes",
+          "Customer",
+          "To wear, to dress",
+          "Bag"
+        ],
+        "correctAnswerFr": "Vêtements",
+        "optionsFr": [
+          "Vêtements",
+          "Client",
+          "S'habiller, porter",
+          "Sac"
+        ],
+        "explain": "\"Elamba\" = a garment, \"bilamba\" = clothes.",
+        "explainFr": "« Elamba » = un vêtement, « bilamba » = des vêtements."
+      },
+      {
+        "id": "ln-k5a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Nalingi simisi oyo.\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Nalingi simisi oyo. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Simisi oyo\" = this shirt.",
+        "explainFr": "« Simisi oyo » = cette chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nalingi simisi oyo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k5a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kolata\" mean?",
+        "questionFr": "Que veut dire « Kolata » ?",
+        "correctAnswer": "To wear, to dress",
+        "options": [
+          "Market",
+          "Customer",
+          "To wear, to dress",
+          "Bag"
+        ],
+        "correctAnswerFr": "S'habiller, porter",
+        "optionsFr": [
+          "Marché",
+          "Client",
+          "S'habiller, porter",
+          "Sac"
+        ],
+        "explain": "\"Kolata kitoko\" = to dress well: Kinshasa's sapeurs are famous for it.",
+        "explainFr": "« Kolata kitoko » = bien s'habiller : les sapeurs de Kinshasa en sont célèbres."
+      },
+      {
+        "id": "ln-k5a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Saki\" mean?",
+        "questionFr": "Que veut dire « Saki » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Bag",
+          "Buy",
+          "Customer",
+          "Clothes"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Sac",
+          "Achète",
+          "Client",
+          "Vêtements"
+        ],
+        "explain": "\"Saki\" = Bag.",
+        "explainFr": "« Saki » = Sac."
+      },
+      {
+        "id": "ln-k5a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Pesa ngai saki.\"",
+        "questionFr": "Fais ce que demande Kiese : « Pesa ngai saki. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Saki\" = bag.",
+        "explainFr": "« Saki » = sac.",
+        "act": {
+          "scene": "cloth",
+          "line": "Pesa ngai saki.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k5a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Somba\" mean?",
+        "questionFr": "Que veut dire « Somba » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "Bag",
+          "Buy",
+          "To wear, to dress",
+          "Market"
+        ],
+        "correctAnswerFr": "Achète",
+        "optionsFr": [
+          "Sac",
+          "Achète",
+          "S'habiller, porter",
+          "Marché"
+        ],
+        "explain": "\"Somba\" = Buy.",
+        "explainFr": "« Somba » = Achète."
+      },
+      {
+        "id": "ln-k5a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kiliya\" mean?",
+        "questionFr": "Que veut dire « Kiliya » ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Customer",
+          "To wear, to dress",
+          "Clothes",
+          "Market"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Client",
+          "S'habiller, porter",
+          "Vêtements",
+          "Marché"
+        ],
+        "explain": "\"Kiliya\" = customer: sellers call out \"Kiliya, yaka!\"",
+        "explainFr": "« Kiliya » = client : les vendeurs crient « Kiliya, yaka ! »"
+      },
+      {
+        "id": "ln-k5a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Kitambala ya kitoko, palado.\"",
+        "questionFr": "Fais ce que demande Esengo : « Kitambala ya kitoko, palado. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Ya kitoko\" = pretty: the pretty head-tie.",
+        "explainFr": "« Ya kitoko » = joli : le joli foulard.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kitambala ya kitoko, palado.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k5a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To wear, to dress\" in Lingala?",
+        "questionFr": "Comment dit-on « S'habiller, porter » en lingala ?",
+        "correctAnswer": "Kolata",
+        "options": [
+          "Somba",
+          "Kolata",
+          "Bilamba",
+          "Saki"
+        ],
+        "explain": "\"Kolata kitoko\" = to dress well: Kinshasa's sapeurs are famous for it.",
+        "explainFr": "« Kolata kitoko » = bien s'habiller : les sapeurs de Kinshasa en sont célèbres."
+      },
+      {
+        "id": "ln-k5a1-q12",
+        "type": "type-answer",
+        "question": "Type \"Market\" in Lingala",
+        "questionFr": "Écris « Marché » en lingala",
+        "correctAnswer": "Zando",
+        "explain": "\"Zando\" = market. The Zando in Kinshasa (the Grand Marché) is one of the biggest markets in Central Africa.",
+        "explainFr": "« Zando » = marché. Le Zando de Kinshasa (le Grand Marché) est l'un des plus grands marchés d'Afrique centrale."
+      },
+      {
+        "id": "ln-k5a1-q13",
+        "type": "multiple-choice",
+        "question": "A seller calls you \"Kiliya!\" What does it mean?",
+        "questionFr": "Une vendeuse t'appelle « Kiliya ! » Que veut-il dire ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Customer",
+          "Thief",
+          "Teacher",
+          "Stranger"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Client",
+          "Voleur",
+          "Enseignant",
+          "Étranger"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kiliya, yaka!",
+          "wave": true,
+          "reply": "Mbote!"
+        }
+      },
+      {
+        "id": "ln-k5a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Lingala?",
+        "questionFr": "Comment dit-on « Marché » en lingala ?",
+        "correctAnswer": "Zando",
+        "options": [
+          "Bilamba",
+          "Saki",
+          "Kiliya",
+          "Zando"
+        ],
+        "explain": "\"Zando\" = market. The Zando in Kinshasa (the Grand Marché) is one of the biggest markets in Central Africa.",
+        "explainFr": "« Zando » = marché. Le Zando de Kinshasa (le Grand Marché) est l'un des plus grands marchés d'Afrique centrale."
+      },
+      {
+        "id": "ln-k5a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer\" in Lingala?",
+        "questionFr": "Comment dit-on « Client » en lingala ?",
+        "correctAnswer": "Kiliya",
+        "options": [
+          "Kiliya",
+          "Saki",
+          "Somba",
+          "Kolata"
+        ],
+        "explain": "\"Kiliya\" = customer: sellers call out \"Kiliya, yaka!\"",
+        "explainFr": "« Kiliya » = client : les vendeurs crient « Kiliya, yaka ! »"
+      },
+      {
+        "id": "ln-k5a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Zwa mbongo, kiliya.\"",
+        "questionFr": "Fais ce que demande Esengo : « Zwa mbongo, kiliya. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Zwa mbongo, kiliya.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ln-k5a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clothes\" in Lingala?",
+        "questionFr": "Comment dit-on « Vêtements » en lingala ?",
+        "correctAnswer": "Bilamba",
+        "options": [
+          "Kiliya",
+          "Bilamba",
+          "Saki",
+          "Zando"
+        ],
+        "explain": "\"Elamba\" = a garment, \"bilamba\" = clothes.",
+        "explainFr": "« Elamba » = un vêtement, « bilamba » = des vêtements."
+      },
+      {
+        "id": "ln-k5a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Lingala?",
+        "questionFr": "Comment dit-on « Achète » en lingala ?",
+        "correctAnswer": "Somba",
+        "options": [
+          "Kolata",
+          "Kiliya",
+          "Somba",
+          "Bilamba"
+        ],
+        "explain": "\"Somba\" = Buy.",
+        "explainFr": "« Somba » = Achète."
+      },
+      {
+        "id": "ln-k5a1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Nalingi sapato oyo.\"",
+        "questionFr": "Fais ce que demande Kiese : « Nalingi sapato oyo. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "The shoes.",
+        "explainFr": "Les chaussures.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nalingi sapato oyo.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k5a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Lingala?",
+        "questionFr": "Comment dit-on « Sac » en lingala ?",
+        "correctAnswer": "Saki",
+        "options": [
+          "Zando",
+          "Saki",
+          "Kolata",
+          "Somba"
+        ],
+        "explain": "\"Saki\" = Bag.",
+        "explainFr": "« Saki » = Sac."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5a-2",
+    "stageId": "lingala-stage-5",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Mokolo ya yambo to eyenga: the days",
+    "titleFr": "Mokolo ya yambo à eyenga : les jours",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5a2-q1",
+        "type": "multiple-choice",
+        "question": "Most Lingala days are counted. \"Mokolo ya yambo\" is the first day. Which day is it?",
+        "questionFr": "La plupart des jours en lingala se comptent. « Mokolo ya yambo » est le premier jour. Lequel ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Monday",
+          "Sunday",
+          "Friday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Lundi",
+          "Dimanche",
+          "Vendredi",
+          "Mercredi"
+        ],
+        "explain": "Monday = day one, Tuesday = day two ... Friday = day five; then mposo and eyenga.",
+        "explainFr": "Lundi = jour un, mardi = jour deux ... vendredi = jour cinq ; puis mposo et eyenga."
+      },
+      {
+        "id": "ln-k5a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mokolo ya yambo\" mean?",
+        "questionFr": "Que veut dire « Mokolo ya yambo » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Sunday",
+          "Monday",
+          "Friday",
+          "Saturday, week"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Dimanche",
+          "Lundi",
+          "Vendredi",
+          "Samedi, semaine"
+        ],
+        "explain": "\"Mokolo ya yambo\" = the first day: Monday.",
+        "explainFr": "« Mokolo ya yambo » = le premier jour : lundi."
+      },
+      {
+        "id": "ln-k5a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mokolo ya mibale\" mean?",
+        "questionFr": "Que veut dire « Mokolo ya mibale » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Sunday",
+          "Friday",
+          "Tuesday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Dimanche",
+          "Vendredi",
+          "Mardi",
+          "Lundi"
+        ],
+        "explain": "\"Mokolo ya mibale\" = Tuesday.",
+        "explainFr": "« Mokolo ya mibale » = Mardi."
+      },
+      {
+        "id": "ln-k5a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mokolo ya misato\" mean?",
+        "questionFr": "Que veut dire « Mokolo ya misato » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Tuesday",
+          "Wednesday",
+          "Friday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Mardi",
+          "Mercredi",
+          "Vendredi",
+          "Lundi"
+        ],
+        "explain": "\"Mokolo ya misato\" = Wednesday.",
+        "explainFr": "« Mokolo ya misato » = Mercredi."
+      },
+      {
+        "id": "ln-k5a2-q5",
+        "type": "multiple-choice",
+        "question": "Lelo ezali mokolo ya yambo. Mokolo oyo ekolanda ezali ...?",
+        "questionFr": "Lelo ezali mokolo ya yambo. Mokolo oyo ekolanda ezali ... ?",
+        "correctAnswer": "Mokolo ya mibale",
+        "options": [
+          "Mokolo ya mibale",
+          "Eyenga",
+          "Mokolo ya mitano",
+          "Mposo"
+        ],
+        "explain": "Today Monday, the next day Tuesday (\"ekolanda\" = that follows).",
+        "explainFr": "Aujourd'hui lundi, le jour suivant mardi (« ekolanda » = qui suit)."
+      },
+      {
+        "id": "ln-k5a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mokolo ya minei\" mean?",
+        "questionFr": "Que veut dire « Mokolo ya minei » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Wednesday",
+          "Tuesday",
+          "Thursday",
+          "Sunday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Mercredi",
+          "Mardi",
+          "Jeudi",
+          "Dimanche"
+        ],
+        "explain": "\"Mokolo ya minei\" = Thursday.",
+        "explainFr": "« Mokolo ya minei » = Jeudi."
+      },
+      {
+        "id": "ln-k5a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mokolo ya mitano\" mean?",
+        "questionFr": "Que veut dire « Mokolo ya mitano » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Wednesday",
+          "Friday",
+          "Tuesday",
+          "Saturday, week"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Mercredi",
+          "Vendredi",
+          "Mardi",
+          "Samedi, semaine"
+        ],
+        "explain": "\"Mokolo ya mitano\" = Friday.",
+        "explainFr": "« Mokolo ya mitano » = Vendredi."
+      },
+      {
+        "id": "ln-k5a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mposo\" mean?",
+        "questionFr": "Que veut dire « Mposo » ?",
+        "correctAnswer": "Saturday, week",
+        "options": [
+          "Friday",
+          "Sunday",
+          "Saturday, week",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Samedi, semaine",
+        "optionsFr": [
+          "Vendredi",
+          "Dimanche",
+          "Samedi, semaine",
+          "Mercredi"
+        ],
+        "explain": "\"Mposo\" = Saturday, and also a week.",
+        "explainFr": "« Mposo » = samedi, et aussi une semaine."
+      },
+      {
+        "id": "ln-k5a2-q9",
+        "type": "multiple-choice",
+        "question": "The family goes to church on Sunday. Which day?",
+        "questionFr": "La famille va à l'église le dimanche. Quel jour ?",
+        "correctAnswer": "Eyenga",
+        "options": [
+          "Eyenga",
+          "Mposo",
+          "Mokolo ya yambo",
+          "Mokolo ya minei"
+        ]
+      },
+      {
+        "id": "ln-k5a2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Eyenga\" mean?",
+        "questionFr": "Que veut dire « Eyenga » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Tuesday",
+          "Sunday",
+          "Friday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Mardi",
+          "Dimanche",
+          "Vendredi",
+          "Lundi"
+        ],
+        "explain": "\"Eyenga\" = feast: Sunday, the day of church and family.",
+        "explainFr": "« Eyenga » = fête : dimanche, le jour de l'église et de la famille."
+      },
+      {
+        "id": "ln-k5a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Lingala?",
+        "questionFr": "Comment dit-on « Jeudi » en lingala ?",
+        "correctAnswer": "Mokolo ya minei",
+        "options": [
+          "Mokolo ya minei",
+          "Mposo",
+          "Mokolo ya mitano",
+          "Eyenga"
+        ],
+        "explain": "\"Mokolo ya minei\" = Thursday.",
+        "explainFr": "« Mokolo ya minei » = Jeudi."
+      },
+      {
+        "id": "ln-k5a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday, week\" in Lingala?",
+        "questionFr": "Comment dit-on « Samedi, semaine » en lingala ?",
+        "correctAnswer": "Mposo",
+        "options": [
+          "Mokolo ya yambo",
+          "Mposo",
+          "Mokolo ya mitano",
+          "Mokolo ya mibale"
+        ],
+        "explain": "\"Mposo\" = Saturday, and also a week.",
+        "explainFr": "« Mposo » = samedi, et aussi une semaine."
+      },
+      {
+        "id": "ln-k5a2-q13",
+        "type": "multiple-choice",
+        "question": "Friday is day five. Which day?",
+        "questionFr": "Vendredi est le jour cinq. Lequel ?",
+        "correctAnswer": "Mokolo ya mitano",
+        "options": [
+          "Mokolo ya mitano",
+          "Mokolo ya misato",
+          "Mposo",
+          "Eyenga"
+        ]
+      },
+      {
+        "id": "ln-k5a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Lingala?",
+        "questionFr": "Comment dit-on « Dimanche » en lingala ?",
+        "correctAnswer": "Eyenga",
+        "options": [
+          "Mokolo ya mitano",
+          "Mokolo ya minei",
+          "Eyenga",
+          "Mokolo ya mibale"
+        ],
+        "explain": "\"Eyenga\" = feast: Sunday, the day of church and family.",
+        "explainFr": "« Eyenga » = fête : dimanche, le jour de l'église et de la famille."
+      },
+      {
+        "id": "ln-k5a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Lingala?",
+        "questionFr": "Comment dit-on « Mardi » en lingala ?",
+        "correctAnswer": "Mokolo ya mibale",
+        "options": [
+          "Mokolo ya mitano",
+          "Eyenga",
+          "Mposo",
+          "Mokolo ya mibale"
+        ],
+        "explain": "\"Mokolo ya mibale\" = Tuesday.",
+        "explainFr": "« Mokolo ya mibale » = Mardi."
+      },
+      {
+        "id": "ln-k5a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Lingala?",
+        "questionFr": "Comment dit-on « Vendredi » en lingala ?",
+        "correctAnswer": "Mokolo ya mitano",
+        "options": [
+          "Mposo",
+          "Mokolo ya misato",
+          "Mokolo ya minei",
+          "Mokolo ya mitano"
+        ],
+        "explain": "\"Mokolo ya mitano\" = Friday.",
+        "explainFr": "« Mokolo ya mitano » = Vendredi."
+      },
+      {
+        "id": "ln-k5a2-q17",
+        "type": "type-answer",
+        "question": "Type \"Saturday\" in Lingala.",
+        "questionFr": "Écris « samedi » en lingala.",
+        "correctAnswer": "Mposo"
+      },
+      {
+        "id": "ln-k5a2-q18",
+        "type": "type-answer",
+        "question": "Type \"Monday\" in Lingala",
+        "questionFr": "Écris « Lundi » en lingala",
+        "correctAnswer": "Mokolo ya yambo",
+        "explain": "\"Mokolo ya yambo\" = the first day: Monday.",
+        "explainFr": "« Mokolo ya yambo » = le premier jour : lundi."
+      },
+      {
+        "id": "ln-k5a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Lingala?",
+        "questionFr": "Comment dit-on « Mercredi » en lingala ?",
+        "correctAnswer": "Mokolo ya misato",
+        "options": [
+          "Mokolo ya minei",
+          "Eyenga",
+          "Mokolo ya misato",
+          "Mokolo ya mibale"
+        ],
+        "explain": "\"Mokolo ya misato\" = Wednesday.",
+        "explainFr": "« Mokolo ya misato » = Mercredi."
+      },
+      {
+        "id": "ln-k5a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monday\" in Lingala?",
+        "questionFr": "Comment dit-on « Lundi » en lingala ?",
+        "correctAnswer": "Mokolo ya yambo",
+        "options": [
+          "Mokolo ya misato",
+          "Eyenga",
+          "Mokolo ya minei",
+          "Mokolo ya yambo"
+        ],
+        "explain": "\"Mokolo ya yambo\" = the first day: Monday.",
+        "explainFr": "« Mokolo ya yambo » = le premier jour : lundi."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5a-3",
+    "stageId": "lingala-stage-5",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Kitisa! Bargaining",
+    "titleFr": "Kitisa ! Marchander",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5a3-q1",
+        "type": "multiple-choice",
+        "question": "The liputa is 300 francs. You think it is too much. What do you say?",
+        "questionFr": "Le pagne coûte 300 francs. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "Kitisa ntalo moke",
+        "options": [
+          "Kitisa ntalo moke",
+          "Zongisa mbongo",
+          "Ezali kitoko",
+          "Matondi"
+        ]
+      },
+      {
+        "id": "ln-k5a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Talo boni?\" mean?",
+        "questionFr": "Que veut dire « Talo boni? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "To sell",
+          "Lower it",
+          "A little extra",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Vendre",
+          "Baisse",
+          "Un petit plus",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Talo\" = \"ntalo\" = price.",
+        "explainFr": "« Talo » = « ntalo » = prix."
+      },
+      {
+        "id": "ln-k5a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kitisa\" mean?",
+        "questionFr": "Que veut dire « Kitisa » ?",
+        "correctAnswer": "Lower it",
+        "options": [
+          "Lower it",
+          "How much is it?",
+          "I cannot",
+          "A little extra"
+        ],
+        "correctAnswerFr": "Baisse",
+        "optionsFr": [
+          "Baisse",
+          "Combien ça coûte ?",
+          "Je ne peux pas",
+          "Un petit plus"
+        ],
+        "explain": "\"Kitisa\" = Lower it.",
+        "explainFr": "« Kitisa » = Baisse."
+      },
+      {
+        "id": "ln-k5a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Matabisi\" mean?",
+        "questionFr": "Que veut dire « Matabisi » ?",
+        "correctAnswer": "A little extra",
+        "options": [
+          "A little extra",
+          "How much is it?",
+          "Lower it",
+          "To sell"
+        ],
+        "correctAnswerFr": "Un petit plus",
+        "optionsFr": [
+          "Un petit plus",
+          "Combien ça coûte ?",
+          "Baisse",
+          "Vendre"
+        ],
+        "explain": "\"Matabisi\" = the little extra (or tip) a seller adds for a good customer.",
+        "explainFr": "« Matabisi » = le petit plus (ou pourboire) pour un bon client."
+      },
+      {
+        "id": "ln-k5a3-q5",
+        "type": "multiple-choice",
+        "question": "The seller: \"Nakoki kokitisa te.\" What does she mean?",
+        "questionFr": "La vendeuse : « Nakoki kokitisa te. » Que veut-elle dire ?",
+        "correctAnswer": "I cannot lower it",
+        "options": [
+          "I cannot lower it",
+          "I will lower it",
+          "It is free",
+          "Come tomorrow"
+        ],
+        "correctAnswerFr": "Je ne peux pas baisser",
+        "optionsFr": [
+          "Je ne peux pas baisser",
+          "Je vais baisser",
+          "C'est gratuit",
+          "Reviens demain"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Nakoki kokitisa te."
+        }
+      },
+      {
+        "id": "ln-k5a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ebongi\" mean?",
+        "questionFr": "Que veut dire « Ebongi » ?",
+        "correctAnswer": "It is fine, deal",
+        "options": [
+          "A little extra",
+          "It is fine, deal",
+          "To sell",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "C'est bon, d'accord",
+        "optionsFr": [
+          "Un petit plus",
+          "C'est bon, d'accord",
+          "Vendre",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Ebongi\" = It is fine, deal.",
+        "explainFr": "« Ebongi » = C'est bon, d'accord."
+      },
+      {
+        "id": "ln-k5a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nakoki te\" mean?",
+        "questionFr": "Que veut dire « Nakoki te » ?",
+        "correctAnswer": "I cannot",
+        "options": [
+          "It is fine, deal",
+          "To sell",
+          "I cannot",
+          "A little extra"
+        ],
+        "correctAnswerFr": "Je ne peux pas",
+        "optionsFr": [
+          "C'est bon, d'accord",
+          "Vendre",
+          "Je ne peux pas",
+          "Un petit plus"
+        ],
+        "explain": "\"Nakoki te\" = I cannot.",
+        "explainFr": "« Nakoki te » = Je ne peux pas."
+      },
+      {
+        "id": "ln-k5a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Koteka\" mean?",
+        "questionFr": "Que veut dire « Koteka » ?",
+        "correctAnswer": "To sell",
+        "options": [
+          "To sell",
+          "How much is it?",
+          "A little extra",
+          "It is fine, deal"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Vendre",
+          "Combien ça coûte ?",
+          "Un petit plus",
+          "C'est bon, d'accord"
+        ],
+        "explain": "\"Koteka\" = To sell.",
+        "explainFr": "« Koteka » = Vendre."
+      },
+      {
+        "id": "ln-k5a3-q9",
+        "type": "multiple-choice",
+        "question": "Esengo brought things for the shop and says: \"Ebongi, pesa falanga ntuku misato.\" Pay with FC 10 notes.",
+        "questionFr": "Esengo a livré la boutique et dit : « Ebongi, pesa falanga ntuku misato. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Deal: thirty francs.",
+        "explainFr": "Marché conclu : trente francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Ebongi, pesa falanga ntuku misato.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k5a3-q10",
+        "type": "type-answer",
+        "question": "Type \"Lower it\" in Lingala",
+        "questionFr": "Écris « Baisse » en lingala",
+        "correctAnswer": "Kitisa",
+        "explain": "\"Kitisa\" = Lower it.",
+        "explainFr": "« Kitisa » = Baisse."
+      },
+      {
+        "id": "ln-k5a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower it\" in Lingala?",
+        "questionFr": "Comment dit-on « Baisse » en lingala ?",
+        "correctAnswer": "Kitisa",
+        "options": [
+          "Talo boni?",
+          "Matabisi",
+          "Koteka",
+          "Kitisa"
+        ],
+        "explain": "\"Kitisa\" = Lower it.",
+        "explainFr": "« Kitisa » = Baisse."
+      },
+      {
+        "id": "ln-k5a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is fine, deal\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est bon, d'accord » en lingala ?",
+        "correctAnswer": "Ebongi",
+        "options": [
+          "Koteka",
+          "Matabisi",
+          "Ebongi",
+          "Nakoki te"
+        ],
+        "explain": "\"Ebongi\" = It is fine, deal.",
+        "explainFr": "« Ebongi » = C'est bon, d'accord."
+      },
+      {
+        "id": "ln-k5a3-q13",
+        "type": "multiple-choice",
+        "question": "You buy a lot. You smile and ask for a little extra. What do you say?",
+        "questionFr": "Tu achètes beaucoup. Tu souris et demandes un petit plus. Que dis-tu ?",
+        "correctAnswer": "Pesa ngai matabisi",
+        "options": [
+          "Pesa ngai matabisi",
+          "Kitisa",
+          "Nakoki te",
+          "Esili"
+        ]
+      },
+      {
+        "id": "ln-k5a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little extra\" in Lingala?",
+        "questionFr": "Comment dit-on « Un petit plus » en lingala ?",
+        "correctAnswer": "Matabisi",
+        "options": [
+          "Kitisa",
+          "Matabisi",
+          "Koteka",
+          "Ebongi"
+        ],
+        "explain": "\"Matabisi\" = the little extra (or tip) a seller adds for a good customer.",
+        "explainFr": "« Matabisi » = le petit plus (ou pourboire) pour un bon client."
+      },
+      {
+        "id": "ln-k5a3-q15",
+        "type": "type-answer",
+        "question": "Type \"A little extra\" in Lingala",
+        "questionFr": "Écris « Un petit plus » en lingala",
+        "correctAnswer": "Matabisi",
+        "explain": "\"Matabisi\" = the little extra (or tip) a seller adds for a good customer.",
+        "explainFr": "« Matabisi » = le petit plus (ou pourboire) pour un bon client."
+      },
+      {
+        "id": "ln-k5a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sell\" in Lingala?",
+        "questionFr": "Comment dit-on « Vendre » en lingala ?",
+        "correctAnswer": "Koteka",
+        "options": [
+          "Nakoki te",
+          "Koteka",
+          "Talo boni?",
+          "Ebongi"
+        ],
+        "explain": "\"Koteka\" = To sell.",
+        "explainFr": "« Koteka » = Vendre."
+      },
+      {
+        "id": "ln-k5a3-q17",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe brought things for the shop and says: \"Nyonso ezali falanga ntuku mitano.\" Pay with FC 10 notes.",
+        "questionFr": "Koko Ndombe a livré la boutique et dit : « Nyonso ezali falanga ntuku mitano. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Fifty francs in all.",
+        "explainFr": "Cinquante francs en tout.",
+        "act": {
+          "scene": "shop",
+          "line": "Nyonso ezali falanga ntuku mitano.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k5a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Lingala?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en lingala ?",
+        "correctAnswer": "Talo boni?",
+        "options": [
+          "Matabisi",
+          "Ebongi",
+          "Kitisa",
+          "Talo boni?"
+        ],
+        "explain": "\"Talo\" = \"ntalo\" = price.",
+        "explainFr": "« Talo » = « ntalo » = prix."
+      },
+      {
+        "id": "ln-k5a3-q19",
+        "type": "type-answer",
+        "question": "Type \"How much is it?\" in Lingala",
+        "questionFr": "Écris « Combien ça coûte ? » en lingala",
+        "correctAnswer": "Talo boni",
+        "explain": "\"Talo\" = \"ntalo\" = price.",
+        "explainFr": "« Talo » = « ntalo » = prix."
+      },
+      {
+        "id": "ln-k5a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I cannot\" in Lingala?",
+        "questionFr": "Comment dit-on « Je ne peux pas » en lingala ?",
+        "correctAnswer": "Nakoki te",
+        "options": [
+          "Kitisa",
+          "Matabisi",
+          "Talo boni?",
+          "Nakoki te"
+        ],
+        "explain": "\"Nakoki te\" = I cannot.",
+        "explainFr": "« Nakoki te » = Je ne peux pas."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5a-4",
+    "stageId": "lingala-stage-5",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Moto, miso, loboko: the body",
+    "titleFr": "Moto, miso, loboko : le corps",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Moto\" mean?",
+        "questionFr": "Que veut dire « Moto » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Eyes",
+          "Hand, arm",
+          "Head",
+          "Nose"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Yeux",
+          "Main, bras",
+          "Tête",
+          "Nez"
+        ],
+        "explain": "\"Moto\" = head; the same letters also mean person and fire.",
+        "explainFr": "« Moto » = tête ; les mêmes lettres veulent aussi dire personne et feu."
+      },
+      {
+        "id": "ln-k5a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Simba moto na yo.\"",
+        "questionFr": "Fais ce que dit Esengo : « Simba moto na yo. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Simba\" = hold, touch; \"moto na yo\" = your head.",
+        "explainFr": "« Simba » = tiens, touche ; « moto na yo » = ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Simba moto na yo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k5a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Miso\" mean?",
+        "questionFr": "Que veut dire « Miso » ?",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Eyes",
+          "Ear",
+          "Hand, arm",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Yeux",
+          "Oreille",
+          "Main, bras",
+          "Jambe, pied"
+        ],
+        "explain": "\"Liso\" = an eye, \"miso\" = eyes.",
+        "explainFr": "« Liso » = un œil, « miso » = des yeux."
+      },
+      {
+        "id": "ln-k5a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zolo\" mean?",
+        "questionFr": "Que veut dire « Zolo » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Eyes",
+          "Head",
+          "Nose",
+          "Hand, arm"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Yeux",
+          "Tête",
+          "Nez",
+          "Main, bras"
+        ],
+        "explain": "\"Zolo\" = Nose.",
+        "explainFr": "« Zolo » = Nez."
+      },
+      {
+        "id": "ln-k5a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kiese says: \"Simba miso na yo.\"",
+        "questionFr": "Fais ce que dit Kiese : « Simba miso na yo. »",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Miso\" = eyes.",
+        "explainFr": "« Miso » = yeux.",
+        "act": {
+          "scene": "body",
+          "line": "Simba miso na yo.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k5a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Monoko\" mean?",
+        "questionFr": "Que veut dire « Monoko » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Hand, arm",
+          "Ear",
+          "Eyes",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Main, bras",
+          "Oreille",
+          "Yeux",
+          "Bouche"
+        ],
+        "explain": "\"Monoko\" = Mouth.",
+        "explainFr": "« Monoko » = Bouche."
+      },
+      {
+        "id": "ln-k5a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Litoi\" mean?",
+        "questionFr": "Que veut dire « Litoi » ?",
+        "correctAnswer": "Ear",
+        "options": [
+          "Leg, foot",
+          "Hand, arm",
+          "Ear",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Jambe, pied",
+          "Main, bras",
+          "Oreille",
+          "Yeux"
+        ],
+        "explain": "\"Litoi\" = Ear.",
+        "explainFr": "« Litoi » = Oreille."
+      },
+      {
+        "id": "ln-k5a4-q8",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Simba zolo na yo.\"",
+        "questionFr": "Fais ce que dit Esengo : « Simba zolo na yo. »",
+        "correctAnswer": "Nose",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Zolo\" = nose.",
+        "explainFr": "« Zolo » = nez.",
+        "act": {
+          "scene": "body",
+          "line": "Simba zolo na yo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k5a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Loboko\" mean?",
+        "questionFr": "Que veut dire « Loboko » ?",
+        "correctAnswer": "Hand, arm",
+        "options": [
+          "Eyes",
+          "Hand, arm",
+          "Head",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Main, bras",
+        "optionsFr": [
+          "Yeux",
+          "Main, bras",
+          "Tête",
+          "Jambe, pied"
+        ],
+        "explain": "\"Loboko\" = Hand, arm.",
+        "explainFr": "« Loboko » = Main, bras."
+      },
+      {
+        "id": "ln-k5a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Lokolo\" mean?",
+        "questionFr": "Que veut dire « Lokolo » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Nose",
+          "Leg, foot",
+          "Ear",
+          "Hand, arm"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Nez",
+          "Jambe, pied",
+          "Oreille",
+          "Main, bras"
+        ],
+        "explain": "\"Lokolo\" = Leg, foot.",
+        "explainFr": "« Lokolo » = Jambe, pied."
+      },
+      {
+        "id": "ln-k5a4-q11",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Simba monoko na yo.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Simba monoko na yo. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Monoko\" = mouth.",
+        "explainFr": "« Monoko » = bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Simba monoko na yo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k5a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Lingala?",
+        "questionFr": "Comment dit-on « Tête » en lingala ?",
+        "correctAnswer": "Moto",
+        "options": [
+          "Loboko",
+          "Moto",
+          "Litoi",
+          "Monoko"
+        ],
+        "explain": "\"Moto\" = head; the same letters also mean person and fire.",
+        "explainFr": "« Moto » = tête ; les mêmes lettres veulent aussi dire personne et feu."
+      },
+      {
+        "id": "ln-k5a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Lingala?",
+        "questionFr": "Comment dit-on « Oreille » en lingala ?",
+        "correctAnswer": "Litoi",
+        "options": [
+          "Monoko",
+          "Moto",
+          "Miso",
+          "Litoi"
+        ],
+        "explain": "\"Litoi\" = Ear.",
+        "explainFr": "« Litoi » = Oreille."
+      },
+      {
+        "id": "ln-k5a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Kiese says: \"Simba litoi na yo.\"",
+        "questionFr": "Fais ce que dit Kiese : « Simba litoi na yo. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "\"Litoi\" = ear.",
+        "explainFr": "« Litoi » = oreille.",
+        "act": {
+          "scene": "body",
+          "line": "Simba litoi na yo.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k5a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Lingala?",
+        "questionFr": "Comment dit-on « Nez » en lingala ?",
+        "correctAnswer": "Zolo",
+        "options": [
+          "Litoi",
+          "Lokolo",
+          "Zolo",
+          "Moto"
+        ],
+        "explain": "\"Zolo\" = Nose.",
+        "explainFr": "« Zolo » = Nez."
+      },
+      {
+        "id": "ln-k5a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Lingala?",
+        "questionFr": "Comment dit-on « Bouche » en lingala ?",
+        "correctAnswer": "Monoko",
+        "options": [
+          "Monoko",
+          "Moto",
+          "Litoi",
+          "Miso"
+        ],
+        "explain": "\"Monoko\" = Mouth.",
+        "explainFr": "« Monoko » = Bouche."
+      },
+      {
+        "id": "ln-k5a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Lakisa ngai loboko na yo.\"",
+        "questionFr": "Fais ce que dit Esengo : « Lakisa ngai loboko na yo. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Lakisa ngai\" = show me. Loboko = hand.",
+        "explainFr": "« Lakisa ngai » = montre-moi. Loboko = main.",
+        "act": {
+          "scene": "body",
+          "line": "Lakisa ngai loboko na yo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k5a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand, arm\" in Lingala?",
+        "questionFr": "Comment dit-on « Main, bras » en lingala ?",
+        "correctAnswer": "Loboko",
+        "options": [
+          "Zolo",
+          "Miso",
+          "Loboko",
+          "Moto"
+        ],
+        "explain": "\"Loboko\" = Hand, arm.",
+        "explainFr": "« Loboko » = Main, bras."
+      },
+      {
+        "id": "ln-k5a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eyes\" in Lingala?",
+        "questionFr": "Comment dit-on « Yeux » en lingala ?",
+        "correctAnswer": "Miso",
+        "options": [
+          "Miso",
+          "Moto",
+          "Monoko",
+          "Lokolo"
+        ],
+        "explain": "\"Liso\" = an eye, \"miso\" = eyes.",
+        "explainFr": "« Liso » = un œil, « miso » = des yeux."
+      },
+      {
+        "id": "ln-k5a4-q20",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Simba lokolo na yo.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Simba lokolo na yo. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "\"Lokolo\" = leg and foot.",
+        "explainFr": "« Lokolo » = jambe et pied.",
+        "act": {
+          "scene": "body",
+          "line": "Simba lokolo na yo.",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k5a-5",
+    "stageId": "lingala-stage-5",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the market chest",
+    "titleFr": "Révision : le coffre du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Saki\" mean?",
+        "questionFr": "Que veut dire « Saki » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Bag",
+          "Buy",
+          "Customer",
+          "Clothes"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Sac",
+          "Achète",
+          "Client",
+          "Vêtements"
+        ],
+        "explain": "\"Saki\" = Bag.",
+        "explainFr": "« Saki » = Sac."
+      },
+      {
+        "id": "ln-k5a5-q2",
+        "type": "type-answer",
+        "question": "Type \"Lower it\" in Lingala",
+        "questionFr": "Écris « Baisse » en lingala",
+        "correctAnswer": "Kitisa",
+        "explain": "\"Kitisa\" = Lower it.",
+        "explainFr": "« Kitisa » = Baisse."
+      },
+      {
+        "id": "ln-k5a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Lingala?",
+        "questionFr": "Comment dit-on « Dimanche » en lingala ?",
+        "correctAnswer": "Eyenga",
+        "options": [
+          "Mokolo ya mitano",
+          "Mokolo ya minei",
+          "Eyenga",
+          "Mokolo ya mibale"
+        ],
+        "explain": "\"Eyenga\" = feast: Sunday, the day of church and family.",
+        "explainFr": "« Eyenga » = fête : dimanche, le jour de l'église et de la famille."
+      },
+      {
+        "id": "ln-k5a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Lingala?",
+        "questionFr": "Comment dit-on « Mercredi » en lingala ?",
+        "correctAnswer": "Mokolo ya misato",
+        "options": [
+          "Mokolo ya minei",
+          "Eyenga",
+          "Mokolo ya misato",
+          "Mokolo ya mibale"
+        ],
+        "explain": "\"Mokolo ya misato\" = Wednesday.",
+        "explainFr": "« Mokolo ya misato » = Mercredi."
+      },
+      {
+        "id": "ln-k5a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Somba\" mean?",
+        "questionFr": "Que veut dire « Somba » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "Bag",
+          "Buy",
+          "To wear, to dress",
+          "Market"
+        ],
+        "correctAnswerFr": "Achète",
+        "optionsFr": [
+          "Sac",
+          "Achète",
+          "S'habiller, porter",
+          "Marché"
+        ],
+        "explain": "\"Somba\" = Buy.",
+        "explainFr": "« Somba » = Achète."
+      },
+      {
+        "id": "ln-k5a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Lingala?",
+        "questionFr": "Comment dit-on « Marché » en lingala ?",
+        "correctAnswer": "Zando",
+        "options": [
+          "Bilamba",
+          "Saki",
+          "Kiliya",
+          "Zando"
+        ],
+        "explain": "\"Zando\" = market. The Zando in Kinshasa (the Grand Marché) is one of the biggest markets in Central Africa.",
+        "explainFr": "« Zando » = marché. Le Zando de Kinshasa (le Grand Marché) est l'un des plus grands marchés d'Afrique centrale."
+      },
+      {
+        "id": "ln-k5a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Lokolo\" mean?",
+        "questionFr": "Que veut dire « Lokolo » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Nose",
+          "Leg, foot",
+          "Ear",
+          "Hand, arm"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Nez",
+          "Jambe, pied",
+          "Oreille",
+          "Main, bras"
+        ],
+        "explain": "\"Lokolo\" = Leg, foot.",
+        "explainFr": "« Lokolo » = Jambe, pied."
+      },
+      {
+        "id": "ln-k5a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Miso\" mean?",
+        "questionFr": "Que veut dire « Miso » ?",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Eyes",
+          "Ear",
+          "Hand, arm",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Yeux",
+          "Oreille",
+          "Main, bras",
+          "Jambe, pied"
+        ],
+        "explain": "\"Liso\" = an eye, \"miso\" = eyes.",
+        "explainFr": "« Liso » = un œil, « miso » = des yeux."
+      },
+      {
+        "id": "ln-k5a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Talo boni?\" mean?",
+        "questionFr": "Que veut dire « Talo boni? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "To sell",
+          "Lower it",
+          "A little extra",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Vendre",
+          "Baisse",
+          "Un petit plus",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Talo\" = \"ntalo\" = price.",
+        "explainFr": "« Talo » = « ntalo » = prix."
+      },
+      {
+        "id": "ln-k5a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I cannot\" in Lingala?",
+        "questionFr": "Comment dit-on « Je ne peux pas » en lingala ?",
+        "correctAnswer": "Nakoki te",
+        "options": [
+          "Kitisa",
+          "Matabisi",
+          "Talo boni?",
+          "Nakoki te"
+        ],
+        "explain": "\"Nakoki te\" = I cannot.",
+        "explainFr": "« Nakoki te » = Je ne peux pas."
+      },
+      {
+        "id": "ln-k5a5-q11",
+        "type": "type-answer",
+        "question": "Type \"How much is it?\" in Lingala",
+        "questionFr": "Écris « Combien ça coûte ? » en lingala",
+        "correctAnswer": "Talo boni",
+        "explain": "\"Talo\" = \"ntalo\" = price.",
+        "explainFr": "« Talo » = « ntalo » = prix."
+      },
+      {
+        "id": "ln-k5a5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Pesa ngai saki.\"",
+        "questionFr": "Fais ce que demande Kiese : « Pesa ngai saki. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Saki\" = bag.",
+        "explainFr": "« Saki » = sac.",
+        "act": {
+          "scene": "cloth",
+          "line": "Pesa ngai saki.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k5a5-q13",
+        "type": "type-answer",
+        "question": "Type \"Monday\" in Lingala",
+        "questionFr": "Écris « Lundi » en lingala",
+        "correctAnswer": "Mokolo ya yambo",
+        "explain": "\"Mokolo ya yambo\" = the first day: Monday.",
+        "explainFr": "« Mokolo ya yambo » = le premier jour : lundi."
+      },
+      {
+        "id": "ln-k5a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Lingala?",
+        "questionFr": "Comment dit-on « Vendredi » en lingala ?",
+        "correctAnswer": "Mokolo ya mitano",
+        "options": [
+          "Mposo",
+          "Mokolo ya misato",
+          "Mokolo ya minei",
+          "Mokolo ya mitano"
+        ],
+        "explain": "\"Mokolo ya mitano\" = Friday.",
+        "explainFr": "« Mokolo ya mitano » = Vendredi."
+      },
+      {
+        "id": "ln-k5a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Zando\" mean?",
+        "questionFr": "Que veut dire « Zando » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Buy",
+          "Market",
+          "Customer",
+          "Clothes"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Achète",
+          "Marché",
+          "Client",
+          "Vêtements"
+        ],
+        "explain": "\"Zando\" = market. The Zando in Kinshasa (the Grand Marché) is one of the biggest markets in Central Africa.",
+        "explainFr": "« Zando » = marché. Le Zando de Kinshasa (le Grand Marché) est l'un des plus grands marchés d'Afrique centrale."
+      },
+      {
+        "id": "ln-k5a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eyes\" in Lingala?",
+        "questionFr": "Comment dit-on « Yeux » en lingala ?",
+        "correctAnswer": "Miso",
+        "options": [
+          "Miso",
+          "Moto",
+          "Monoko",
+          "Lokolo"
+        ],
+        "explain": "\"Liso\" = an eye, \"miso\" = eyes.",
+        "explainFr": "« Liso » = un œil, « miso » = des yeux."
+      },
+      {
+        "id": "ln-k5a5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Simba moto na yo.\"",
+        "questionFr": "Fais ce que dit Esengo : « Simba moto na yo. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Simba\" = hold, touch; \"moto na yo\" = your head.",
+        "explainFr": "« Simba » = tiens, touche ; « moto na yo » = ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Simba moto na yo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k5a5-q18",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe brought things for the shop and says: \"Nyonso ezali falanga ntuku mitano.\" Pay with FC 10 notes.",
+        "questionFr": "Koko Ndombe a livré la boutique et dit : « Nyonso ezali falanga ntuku mitano. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Fifty francs in all.",
+        "explainFr": "Cinquante francs en tout.",
+        "act": {
+          "scene": "shop",
+          "line": "Nyonso ezali falanga ntuku mitano.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k5a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Lingala?",
+        "questionFr": "Comment dit-on « Mardi » en lingala ?",
+        "correctAnswer": "Mokolo ya mibale",
+        "options": [
+          "Mokolo ya mitano",
+          "Eyenga",
+          "Mposo",
+          "Mokolo ya mibale"
+        ],
+        "explain": "\"Mokolo ya mibale\" = Tuesday.",
+        "explainFr": "« Mokolo ya mibale » = Mardi."
+      },
+      {
+        "id": "ln-k5a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Lingala?",
+        "questionFr": "Comment dit-on « Oreille » en lingala ?",
+        "correctAnswer": "Litoi",
+        "options": [
+          "Monoko",
+          "Moto",
+          "Miso",
+          "Litoi"
+        ],
+        "explain": "\"Litoi\" = Ear.",
+        "explainFr": "« Litoi » = Oreille."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5a-6",
+    "stageId": "lingala-stage-5",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A Saturday at the Zando",
+    "titleFr": "Un samedi au Zando",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5a6-q1",
+        "type": "multiple-choice",
+        "question": "Saturday morning: Esengo says \"Tokende na Zando!\" What does she want?",
+        "questionFr": "Samedi matin : Esengo dit « Tokende na Zando ! » Que veut-elle ?",
+        "correctAnswer": "To go to the market",
+        "options": [
+          "To go to the market",
+          "To sleep",
+          "To cook",
+          "To go to school"
+        ],
+        "correctAnswerFr": "Aller au marché",
+        "optionsFr": [
+          "Aller au marché",
+          "Dormir",
+          "Cuisiner",
+          "Aller à l'école"
+        ],
+        "explain": "\"Tokende\" = let us go.",
+        "explainFr": "« Tokende » = allons-y.",
+        "talk": {
+          "who": "ada",
+          "line": "Tokende na Zando!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ln-k5a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower it\" in Lingala?",
+        "questionFr": "Comment dit-on « Baisse » en lingala ?",
+        "correctAnswer": "Kitisa",
+        "options": [
+          "Talo boni?",
+          "Matabisi",
+          "Koteka",
+          "Kitisa"
+        ],
+        "explain": "\"Kitisa\" = Lower it.",
+        "explainFr": "« Kitisa » = Baisse."
+      },
+      {
+        "id": "ln-k5a6-q3",
+        "type": "type-answer",
+        "question": "Type \"Market\" in Lingala",
+        "questionFr": "Écris « Marché » en lingala",
+        "correctAnswer": "Zando",
+        "explain": "\"Zando\" = market. The Zando in Kinshasa (the Grand Marché) is one of the biggest markets in Central Africa.",
+        "explainFr": "« Zando » = marché. Le Zando de Kinshasa (le Grand Marché) est l'un des plus grands marchés d'Afrique centrale."
+      },
+      {
+        "id": "ln-k5a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Kiliya, pesa ngai liputa.\"",
+        "questionFr": "Fais ce que demande Esengo : « Kiliya, pesa ngai liputa. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The liputa.",
+        "explainFr": "Le pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kiliya, pesa ngai liputa.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k5a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Monoko\" mean?",
+        "questionFr": "Que veut dire « Monoko » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Hand, arm",
+          "Ear",
+          "Eyes",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Main, bras",
+          "Oreille",
+          "Yeux",
+          "Bouche"
+        ],
+        "explain": "\"Monoko\" = Mouth.",
+        "explainFr": "« Monoko » = Bouche."
+      },
+      {
+        "id": "ln-k5a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Talo boni?\" mean?",
+        "questionFr": "Que veut dire « Talo boni? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "To sell",
+          "Lower it",
+          "A little extra",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Vendre",
+          "Baisse",
+          "Un petit plus",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Talo\" = \"ntalo\" = price.",
+        "explainFr": "« Talo » = « ntalo » = prix."
+      },
+      {
+        "id": "ln-k5a6-q7",
+        "type": "multiple-choice",
+        "question": "Too dear! What do you say?",
+        "questionFr": "Trop cher ! Que dis-tu ?",
+        "correctAnswer": "Kitisa ntalo moke",
+        "options": [
+          "Kitisa ntalo moke",
+          "Zongisa mbongo",
+          "Nakoki te",
+          "Tokende"
+        ]
+      },
+      {
+        "id": "ln-k5a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Saki\" mean?",
+        "questionFr": "Que veut dire « Saki » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Bag",
+          "Buy",
+          "Customer",
+          "Clothes"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Sac",
+          "Achète",
+          "Client",
+          "Vêtements"
+        ],
+        "explain": "\"Saki\" = Bag.",
+        "explainFr": "« Saki » = Sac."
+      },
+      {
+        "id": "ln-k5a6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Eyenga\" mean?",
+        "questionFr": "Que veut dire « Eyenga » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Tuesday",
+          "Sunday",
+          "Friday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Mardi",
+          "Dimanche",
+          "Vendredi",
+          "Lundi"
+        ],
+        "explain": "\"Eyenga\" = feast: Sunday, the day of church and family.",
+        "explainFr": "« Eyenga » = fête : dimanche, le jour de l'église et de la famille."
+      },
+      {
+        "id": "ln-k5a6-q10",
+        "type": "multiple-choice",
+        "question": "Esengo brought things for the shop and says: \"Ebongi, falanga ntuku minei.\" Pay with FC 10 notes.",
+        "questionFr": "Esengo a livré la boutique et dit : « Ebongi, falanga ntuku minei. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty francs.",
+        "explainFr": "Quarante francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Ebongi, falanga ntuku minei.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k5a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Koteka\" mean?",
+        "questionFr": "Que veut dire « Koteka » ?",
+        "correctAnswer": "To sell",
+        "options": [
+          "To sell",
+          "How much is it?",
+          "A little extra",
+          "It is fine, deal"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Vendre",
+          "Combien ça coûte ?",
+          "Un petit plus",
+          "C'est bon, d'accord"
+        ],
+        "explain": "\"Koteka\" = To sell.",
+        "explainFr": "« Koteka » = Vendre."
+      },
+      {
+        "id": "ln-k5a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Zando\" mean?",
+        "questionFr": "Que veut dire « Zando » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Buy",
+          "Market",
+          "Customer",
+          "Clothes"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Achète",
+          "Marché",
+          "Client",
+          "Vêtements"
+        ],
+        "explain": "\"Zando\" = market. The Zando in Kinshasa (the Grand Marché) is one of the biggest markets in Central Africa.",
+        "explainFr": "« Zando » = marché. Le Zando de Kinshasa (le Grand Marché) est l'un des plus grands marchés d'Afrique centrale."
+      },
+      {
+        "id": "ln-k5a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Bato mingi! Lakisa ngai loboko na yo.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Bato mingi! Lakisa ngai loboko na yo. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: give the elder your hand so you don't get lost.",
+        "explainFr": "Grande foule : donne la main à l'ancien pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "Bato mingi! Lakisa ngai loboko na yo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k5a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Lingala?",
+        "questionFr": "Comment dit-on « Nez » en lingala ?",
+        "correctAnswer": "Zolo",
+        "options": [
+          "Litoi",
+          "Lokolo",
+          "Zolo",
+          "Moto"
+        ],
+        "explain": "\"Zolo\" = Nose.",
+        "explainFr": "« Zolo » = Nez."
+      },
+      {
+        "id": "ln-k5a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Lingala?",
+        "questionFr": "Comment dit-on « Sac » en lingala ?",
+        "correctAnswer": "Saki",
+        "options": [
+          "Zando",
+          "Saki",
+          "Kolata",
+          "Somba"
+        ],
+        "explain": "\"Saki\" = Bag.",
+        "explainFr": "« Saki » = Sac."
+      },
+      {
+        "id": "ln-k5a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Nalingi sapato oyo.\"",
+        "questionFr": "Fais ce que demande Kiese : « Nalingi sapato oyo. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "New shoes for Kiese.",
+        "explainFr": "Des chaussures pour Kiese.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nalingi sapato oyo.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k5a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Bilamba\" mean?",
+        "questionFr": "Que veut dire « Bilamba » ?",
+        "correctAnswer": "Clothes",
+        "options": [
+          "Clothes",
+          "Customer",
+          "To wear, to dress",
+          "Bag"
+        ],
+        "correctAnswerFr": "Vêtements",
+        "optionsFr": [
+          "Vêtements",
+          "Client",
+          "S'habiller, porter",
+          "Sac"
+        ],
+        "explain": "\"Elamba\" = a garment, \"bilamba\" = clothes.",
+        "explainFr": "« Elamba » = un vêtement, « bilamba » = des vêtements."
+      },
+      {
+        "id": "ln-k5a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Kolata\" mean?",
+        "questionFr": "Que veut dire « Kolata » ?",
+        "correctAnswer": "To wear, to dress",
+        "options": [
+          "Market",
+          "Customer",
+          "To wear, to dress",
+          "Bag"
+        ],
+        "correctAnswerFr": "S'habiller, porter",
+        "optionsFr": [
+          "Marché",
+          "Client",
+          "S'habiller, porter",
+          "Sac"
+        ],
+        "explain": "\"Kolata kitoko\" = to dress well: Kinshasa's sapeurs are famous for it.",
+        "explainFr": "« Kolata kitoko » = bien s'habiller : les sapeurs de Kinshasa en sont célèbres."
+      },
+      {
+        "id": "ln-k5a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Lingala?",
+        "questionFr": "Comment dit-on « Bouche » en lingala ?",
+        "correctAnswer": "Monoko",
+        "options": [
+          "Monoko",
+          "Moto",
+          "Litoi",
+          "Miso"
+        ],
+        "explain": "\"Monoko\" = Mouth.",
+        "explainFr": "« Monoko » = Bouche."
+      },
+      {
+        "id": "ln-k5a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer\" in Lingala?",
+        "questionFr": "Comment dit-on « Client » en lingala ?",
+        "correctAnswer": "Kiliya",
+        "options": [
+          "Kiliya",
+          "Saki",
+          "Somba",
+          "Kolata"
+        ],
+        "explain": "\"Kiliya\" = customer: sellers call out \"Kiliya, yaka!\"",
+        "explainFr": "« Kiliya » = client : les vendeurs crient « Kiliya, yaka ! »"
+      }
+    ]
+  },
+  {
+    "id": "ln-k5a-7",
+    "stageId": "lingala-stage-5",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The market test",
+    "titleFr": "L'épreuve du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5a7-q1",
+        "type": "multiple-choice",
+        "question": "The market test. A seller asks 100 francs for a shirt worth 60. Best answer?",
+        "questionFr": "L'épreuve du marché. Une vendeuse demande 100 francs pour une chemise qui en vaut 60. Meilleure réponse ?",
+        "correctAnswer": "Ntalo makasi, kitisa moke",
+        "options": [
+          "Ntalo makasi, kitisa moke",
+          "Ebongi, pesa ngai",
+          "Nalingi simisi te",
+          "Zongisa mbongo"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Falanga nkama!"
+        }
+      },
+      {
+        "id": "ln-k5a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Lokolo\" mean?",
+        "questionFr": "Que veut dire « Lokolo » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Nose",
+          "Leg, foot",
+          "Ear",
+          "Hand, arm"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Nez",
+          "Jambe, pied",
+          "Oreille",
+          "Main, bras"
+        ],
+        "explain": "\"Lokolo\" = Leg, foot.",
+        "explainFr": "« Lokolo » = Jambe, pied."
+      },
+      {
+        "id": "ln-k5a7-m2",
+        "type": "multiple-choice",
+        "question": "You buy a lot. You smile and ask for a little extra. What do you say?",
+        "questionFr": "Tu achètes beaucoup. Tu souris et demandes un petit plus. Que dis-tu ?",
+        "correctAnswer": "Pesa ngai matabisi",
+        "options": [
+          "Pesa ngai matabisi",
+          "Kitisa",
+          "Nakoki te",
+          "Esili"
+        ]
+      },
+      {
+        "id": "ln-k5a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Somba\" mean?",
+        "questionFr": "Que veut dire « Somba » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "Bag",
+          "Buy",
+          "To wear, to dress",
+          "Market"
+        ],
+        "correctAnswerFr": "Achète",
+        "optionsFr": [
+          "Sac",
+          "Achète",
+          "S'habiller, porter",
+          "Marché"
+        ],
+        "explain": "\"Somba\" = Buy.",
+        "explainFr": "« Somba » = Achète."
+      },
+      {
+        "id": "ln-k5a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Zolo\" mean?",
+        "questionFr": "Que veut dire « Zolo » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Eyes",
+          "Head",
+          "Nose",
+          "Hand, arm"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Yeux",
+          "Tête",
+          "Nez",
+          "Main, bras"
+        ],
+        "explain": "\"Zolo\" = Nose.",
+        "explainFr": "« Zolo » = Nez."
+      },
+      {
+        "id": "ln-k5a7-m5",
+        "type": "multiple-choice",
+        "question": "Friday is day five. Which day?",
+        "questionFr": "Vendredi est le jour cinq. Lequel ?",
+        "correctAnswer": "Mokolo ya mitano",
+        "options": [
+          "Mokolo ya mitano",
+          "Mokolo ya misato",
+          "Mposo",
+          "Eyenga"
+        ]
+      },
+      {
+        "id": "ln-k5a7-m6",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Bato mingi! Lakisa ngai loboko na yo.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Bato mingi! Lakisa ngai loboko na yo. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: give the elder your hand so you don't get lost.",
+        "explainFr": "Grande foule : donne la main à l'ancien pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "Bato mingi! Lakisa ngai loboko na yo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k5a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Lingala?",
+        "questionFr": "Comment dit-on « Nez » en lingala ?",
+        "correctAnswer": "Zolo",
+        "options": [
+          "Litoi",
+          "Lokolo",
+          "Zolo",
+          "Moto"
+        ],
+        "explain": "\"Zolo\" = Nose.",
+        "explainFr": "« Zolo » = Nez."
+      },
+      {
+        "id": "ln-k5a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Zando\" mean?",
+        "questionFr": "Que veut dire « Zando » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Buy",
+          "Market",
+          "Customer",
+          "Clothes"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Achète",
+          "Marché",
+          "Client",
+          "Vêtements"
+        ],
+        "explain": "\"Zando\" = market. The Zando in Kinshasa (the Grand Marché) is one of the biggest markets in Central Africa.",
+        "explainFr": "« Zando » = marché. Le Zando de Kinshasa (le Grand Marché) est l'un des plus grands marchés d'Afrique centrale."
+      },
+      {
+        "id": "ln-k5a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Kitisa\" mean?",
+        "questionFr": "Que veut dire « Kitisa » ?",
+        "correctAnswer": "Lower it",
+        "options": [
+          "Lower it",
+          "How much is it?",
+          "I cannot",
+          "A little extra"
+        ],
+        "correctAnswerFr": "Baisse",
+        "optionsFr": [
+          "Baisse",
+          "Combien ça coûte ?",
+          "Je ne peux pas",
+          "Un petit plus"
+        ],
+        "explain": "\"Kitisa\" = Lower it.",
+        "explainFr": "« Kitisa » = Baisse."
+      },
+      {
+        "id": "ln-k5a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"To wear, to dress\" in Lingala?",
+        "questionFr": "Comment dit-on « S'habiller, porter » en lingala ?",
+        "correctAnswer": "Kolata",
+        "options": [
+          "Somba",
+          "Kolata",
+          "Bilamba",
+          "Saki"
+        ],
+        "explain": "\"Kolata kitoko\" = to dress well: Kinshasa's sapeurs are famous for it.",
+        "explainFr": "« Kolata kitoko » = bien s'habiller : les sapeurs de Kinshasa en sont célèbres."
+      },
+      {
+        "id": "ln-k5a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower it\" in Lingala?",
+        "questionFr": "Comment dit-on « Baisse » en lingala ?",
+        "correctAnswer": "Kitisa",
+        "options": [
+          "Talo boni?",
+          "Matabisi",
+          "Koteka",
+          "Kitisa"
+        ],
+        "explain": "\"Kitisa\" = Lower it.",
+        "explainFr": "« Kitisa » = Baisse."
+      },
+      {
+        "id": "ln-k5a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Lingala?",
+        "questionFr": "Comment dit-on « Dimanche » en lingala ?",
+        "correctAnswer": "Eyenga",
+        "options": [
+          "Mokolo ya mitano",
+          "Mokolo ya minei",
+          "Eyenga",
+          "Mokolo ya mibale"
+        ],
+        "explain": "\"Eyenga\" = feast: Sunday, the day of church and family.",
+        "explainFr": "« Eyenga » = fête : dimanche, le jour de l'église et de la famille."
+      },
+      {
+        "id": "ln-k5a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday, week\" in Lingala?",
+        "questionFr": "Comment dit-on « Samedi, semaine » en lingala ?",
+        "correctAnswer": "Mposo",
+        "options": [
+          "Mokolo ya yambo",
+          "Mposo",
+          "Mokolo ya mitano",
+          "Mokolo ya mibale"
+        ],
+        "explain": "\"Mposo\" = Saturday, and also a week.",
+        "explainFr": "« Mposo » = samedi, et aussi une semaine."
+      },
+      {
+        "id": "ln-k5a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Mposo\" mean?",
+        "questionFr": "Que veut dire « Mposo » ?",
+        "correctAnswer": "Saturday, week",
+        "options": [
+          "Friday",
+          "Sunday",
+          "Saturday, week",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Samedi, semaine",
+        "optionsFr": [
+          "Vendredi",
+          "Dimanche",
+          "Samedi, semaine",
+          "Mercredi"
+        ],
+        "explain": "\"Mposo\" = Saturday, and also a week.",
+        "explainFr": "« Mposo » = samedi, et aussi une semaine."
+      },
+      {
+        "id": "ln-k5a7-m15",
+        "type": "multiple-choice",
+        "question": "Esengo brought things for the shop and says: \"Ebongi, falanga ntuku minei.\" Pay with FC 10 notes.",
+        "questionFr": "Esengo a livré la boutique et dit : « Ebongi, falanga ntuku minei. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty francs.",
+        "explainFr": "Quarante francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Ebongi, falanga ntuku minei.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k5a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Miso\" mean?",
+        "questionFr": "Que veut dire « Miso » ?",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Eyes",
+          "Ear",
+          "Hand, arm",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Yeux",
+          "Oreille",
+          "Main, bras",
+          "Jambe, pied"
+        ],
+        "explain": "\"Liso\" = an eye, \"miso\" = eyes.",
+        "explainFr": "« Liso » = un œil, « miso » = des yeux."
+      },
+      {
+        "id": "ln-k5a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer\" in Lingala?",
+        "questionFr": "Comment dit-on « Client » en lingala ?",
+        "correctAnswer": "Kiliya",
+        "options": [
+          "Kiliya",
+          "Saki",
+          "Somba",
+          "Kolata"
+        ],
+        "explain": "\"Kiliya\" = customer: sellers call out \"Kiliya, yaka!\"",
+        "explainFr": "« Kiliya » = client : les vendeurs crient « Kiliya, yaka ! »"
+      },
+      {
+        "id": "ln-k5a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sell\" in Lingala?",
+        "questionFr": "Comment dit-on « Vendre » en lingala ?",
+        "correctAnswer": "Koteka",
+        "options": [
+          "Nakoki te",
+          "Koteka",
+          "Talo boni?",
+          "Ebongi"
+        ],
+        "explain": "\"Koteka\" = To sell.",
+        "explainFr": "« Koteka » = Vendre."
+      },
+      {
+        "id": "ln-k5a7-q20",
+        "type": "multiple-choice",
+        "question": "The seller laughs: \"Ozali mwana zando!\" What are you?",
+        "questionFr": "La vendeuse rit : « Ozali mwana zando ! » Que es-tu ?",
+        "correctAnswer": "A child of the market",
+        "options": [
+          "A child of the market",
+          "A stranger",
+          "A drummer",
+          "A teacher"
+        ],
+        "correctAnswerFr": "Un enfant du marché",
+        "optionsFr": [
+          "Un enfant du marché",
+          "Un étranger",
+          "Un tambourineur",
+          "Un enseignant"
+        ],
+        "explain": "\"Mwana zando\" = child of the market: your title for this stage!",
+        "explainFr": "« Mwana zando » = enfant du marché : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Ozali mwana zando!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k5b-1",
+    "stageId": "lingala-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Nazali malamu te: I am not well",
+    "titleFr": "Nazali malamu te : je ne vais pas bien",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5b1-q1",
+        "type": "multiple-choice",
+        "question": "Kiese looks pale: \"Nazali malamu te.\" What is wrong?",
+        "questionFr": "Kiese est pâle : « Nazali malamu te. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "He is not well",
+        "options": [
+          "He is not well",
+          "He is hungry",
+          "He is happy",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il ne va pas bien",
+        "optionsFr": [
+          "Il ne va pas bien",
+          "Il a faim",
+          "Il est content",
+          "Il est en retard"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Nazali malamu te..."
+        }
+      },
+      {
+        "id": "ln-k5b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali malamu te\" mean?",
+        "questionFr": "Que veut dire « Nazali malamu te » ?",
+        "correctAnswer": "I am not well",
+        "options": [
+          "Sickness",
+          "I am tired",
+          "Fever",
+          "I am not well"
+        ],
+        "correctAnswerFr": "Je ne vais pas bien",
+        "optionsFr": [
+          "Maladie",
+          "Je suis fatigué",
+          "Fièvre",
+          "Je ne vais pas bien"
+        ],
+        "explain": "\"Nazali malamu\" = I am well; \"te\" at the end = not.",
+        "explainFr": "« Nazali malamu » = je vais bien ; « te » à la fin = pas."
+      },
+      {
+        "id": "ln-k5b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bokono\" mean?",
+        "questionFr": "Que veut dire « Bokono » ?",
+        "correctAnswer": "Sickness",
+        "options": [
+          "Sickness",
+          "Fever",
+          "I am well",
+          "I am not well"
+        ],
+        "correctAnswerFr": "Maladie",
+        "optionsFr": [
+          "Maladie",
+          "Fièvre",
+          "Je vais bien",
+          "Je ne vais pas bien"
+        ],
+        "explain": "\"Bokono\" = Sickness.",
+        "explainFr": "« Bokono » = Maladie."
+      },
+      {
+        "id": "ln-k5b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Molunge ya nzoto\" mean?",
+        "questionFr": "Que veut dire « Molunge ya nzoto » ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "Fever",
+          "I am tired",
+          "Sickness",
+          "I am well"
+        ],
+        "correctAnswerFr": "Fièvre",
+        "optionsFr": [
+          "Fièvre",
+          "Je suis fatigué",
+          "Maladie",
+          "Je vais bien"
+        ],
+        "explain": "\"Molunge ya nzoto\" = heat of the body: fever (often malaria).",
+        "explainFr": "« Molunge ya nzoto » = chaleur du corps : la fièvre (souvent le paludisme)."
+      },
+      {
+        "id": "ln-k5b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Simba moto na yo. Ezali moto?\"",
+        "questionFr": "Fais ce que dit Esengo : « Simba moto na yo. Ezali moto? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot body can mean molunge ya nzoto (fever).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Un corps chaud peut vouloir dire la fièvre.",
+        "act": {
+          "scene": "body",
+          "line": "Simba moto na yo. Ezali moto?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k5b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nalembi\" mean?",
+        "questionFr": "Que veut dire « Nalembi » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "I am not well",
+          "I am tired",
+          "I am well",
+          "Fever"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Je ne vais pas bien",
+          "Je suis fatigué",
+          "Je vais bien",
+          "Fièvre"
+        ],
+        "explain": "\"Nalembi\" = I am tired.",
+        "explainFr": "« Nalembi » = Je suis fatigué."
+      },
+      {
+        "id": "ln-k5b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nzoto\" mean?",
+        "questionFr": "Que veut dire « Nzoto » ?",
+        "correctAnswer": "Body",
+        "options": [
+          "Sickness",
+          "Body",
+          "Fever",
+          "I am not well"
+        ],
+        "correctAnswerFr": "Corps",
+        "optionsFr": [
+          "Maladie",
+          "Corps",
+          "Fièvre",
+          "Je ne vais pas bien"
+        ],
+        "explain": "\"Nzoto\" = Body.",
+        "explainFr": "« Nzoto » = Corps."
+      },
+      {
+        "id": "ln-k5b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali malamu\" mean?",
+        "questionFr": "Que veut dire « Nazali malamu » ?",
+        "correctAnswer": "I am well",
+        "options": [
+          "I am well",
+          "Fever",
+          "Sickness",
+          "I am not well"
+        ],
+        "correctAnswerFr": "Je vais bien",
+        "optionsFr": [
+          "Je vais bien",
+          "Fièvre",
+          "Maladie",
+          "Je ne vais pas bien"
+        ],
+        "explain": "\"Nazali malamu\" = I am well.",
+        "explainFr": "« Nazali malamu » = Je vais bien."
+      },
+      {
+        "id": "ln-k5b1-q9",
+        "type": "multiple-choice",
+        "question": "Esengo asks \"Nzoto ezali malamu?\" You feel fine. What do you say?",
+        "questionFr": "Esengo demande « Nzoto ezali malamu ? » Tu vas bien. Que dis-tu ?",
+        "correctAnswer": "Nazali malamu",
+        "options": [
+          "Nazali malamu",
+          "Nazali malamu te",
+          "Nalembi",
+          "Bokono"
+        ]
+      },
+      {
+        "id": "ln-k5b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Lingala?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en lingala ?",
+        "correctAnswer": "Nalembi",
+        "options": [
+          "Nalembi",
+          "Nazali malamu",
+          "Molunge ya nzoto",
+          "Nzoto"
+        ],
+        "explain": "\"Nalembi\" = I am tired.",
+        "explainFr": "« Nalembi » = Je suis fatigué."
+      },
+      {
+        "id": "ln-k5b1-q11",
+        "type": "type-answer",
+        "question": "Type \"I am not well\" in Lingala",
+        "questionFr": "Écris « Je ne vais pas bien » en lingala",
+        "correctAnswer": "Nazali malamu te",
+        "explain": "\"Nazali malamu\" = I am well; \"te\" at the end = not.",
+        "explainFr": "« Nazali malamu » = je vais bien ; « te » à la fin = pas."
+      },
+      {
+        "id": "ln-k5b1-q12",
+        "type": "type-answer",
+        "question": "Type \"Fever\" in Lingala",
+        "questionFr": "Écris « Fièvre » en lingala",
+        "correctAnswer": "Molunge ya nzoto",
+        "explain": "\"Molunge ya nzoto\" = heat of the body: fever (often malaria).",
+        "explainFr": "« Molunge ya nzoto » = chaleur du corps : la fièvre (souvent le paludisme)."
+      },
+      {
+        "id": "ln-k5b1-q13",
+        "type": "multiple-choice",
+        "question": "\"Molunge ya nzoto\" is common in the rainy season. What is it?",
+        "questionFr": "« Molunge ya nzoto » est courant à la saison des pluies. Qu'est-ce que c'est ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "Fever",
+          "A food",
+          "A dance",
+          "A cloth"
+        ],
+        "correctAnswerFr": "La fièvre",
+        "optionsFr": [
+          "La fièvre",
+          "Un plat",
+          "Une danse",
+          "Un tissu"
+        ]
+      },
+      {
+        "id": "ln-k5b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fever\" in Lingala?",
+        "questionFr": "Comment dit-on « Fièvre » en lingala ?",
+        "correctAnswer": "Molunge ya nzoto",
+        "options": [
+          "Nazali malamu te",
+          "Molunge ya nzoto",
+          "Nzoto",
+          "Nazali malamu"
+        ],
+        "explain": "\"Molunge ya nzoto\" = heat of the body: fever (often malaria).",
+        "explainFr": "« Molunge ya nzoto » = chaleur du corps : la fièvre (souvent le paludisme)."
+      },
+      {
+        "id": "ln-k5b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sickness\" in Lingala?",
+        "questionFr": "Comment dit-on « Maladie » en lingala ?",
+        "correctAnswer": "Bokono",
+        "options": [
+          "Nazali malamu",
+          "Nalembi",
+          "Molunge ya nzoto",
+          "Bokono"
+        ],
+        "explain": "\"Bokono\" = Sickness.",
+        "explainFr": "« Bokono » = Maladie."
+      },
+      {
+        "id": "ln-k5b1-q16",
+        "type": "type-answer",
+        "question": "Type \"Sickness\" in Lingala",
+        "questionFr": "Écris « Maladie » en lingala",
+        "correctAnswer": "Bokono",
+        "explain": "\"Bokono\" = Sickness.",
+        "explainFr": "« Bokono » = Maladie."
+      },
+      {
+        "id": "ln-k5b1-q17",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "Nalembi"
+      },
+      {
+        "id": "ln-k5b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am well\" in Lingala?",
+        "questionFr": "Comment dit-on « Je vais bien » en lingala ?",
+        "correctAnswer": "Nazali malamu",
+        "options": [
+          "Nazali malamu",
+          "Nazali malamu te",
+          "Nzoto",
+          "Bokono"
+        ],
+        "explain": "\"Nazali malamu\" = I am well.",
+        "explainFr": "« Nazali malamu » = Je vais bien."
+      },
+      {
+        "id": "ln-k5b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Body\" in Lingala?",
+        "questionFr": "Comment dit-on « Corps » en lingala ?",
+        "correctAnswer": "Nzoto",
+        "options": [
+          "Nazali malamu te",
+          "Nzoto",
+          "Nazali malamu",
+          "Nalembi"
+        ],
+        "explain": "\"Nzoto\" = Body.",
+        "explainFr": "« Nzoto » = Corps."
+      },
+      {
+        "id": "ln-k5b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am not well\" in Lingala?",
+        "questionFr": "Comment dit-on « Je ne vais pas bien » en lingala ?",
+        "correctAnswer": "Nazali malamu te",
+        "options": [
+          "Bokono",
+          "Nzoto",
+          "Nazali malamu te",
+          "Nalembi"
+        ],
+        "explain": "\"Nazali malamu\" = I am well; \"te\" at the end = not.",
+        "explainFr": "« Nazali malamu » = je vais bien ; « te » à la fin = pas."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5b-2",
+    "stageId": "lingala-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Wapi ezali kobeta yo? Where it hurts",
+    "titleFr": "Wapi ezali kobeta yo ? Où tu as mal",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5b2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Moto ezali kobeta ngai\" mean?",
+        "questionFr": "Que veut dire « Moto ezali kobeta ngai » ?",
+        "correctAnswer": "My head hurts",
+        "options": [
+          "My head hurts",
+          "Pain",
+          "Where does it hurt?",
+          "My belly hurts"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Douleur",
+          "Où as-tu mal ?",
+          "J'ai mal au ventre"
+        ],
+        "explain": "\"... ezali kobeta ngai\" = ... is beating me: ... hurts.",
+        "explainFr": "« ... ezali kobeta ngai » = ... me bat : ... me fait mal."
+      },
+      {
+        "id": "ln-k5b2-q2",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Moto ezali kobeta yo? Simba yango.\"",
+        "questionFr": "Fais ce que dit Esengo : « Moto ezali kobeta yo? Simba yango. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Does your head hurt? Touch it.",
+        "explainFr": "Tu as mal à la tête ? Touche-la.",
+        "act": {
+          "scene": "body",
+          "line": "Moto ezali kobeta yo? Simba yango.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k5b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Libumu ezali kobeta ngai\" mean?",
+        "questionFr": "Que veut dire « Libumu ezali kobeta ngai » ?",
+        "correctAnswer": "My belly hurts",
+        "options": [
+          "My belly hurts",
+          "I fell down",
+          "Belly",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "J'ai mal au ventre",
+        "optionsFr": [
+          "J'ai mal au ventre",
+          "Je suis tombé",
+          "Ventre",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Libumu ezali kobeta ngai\" = My belly hurts.",
+        "explainFr": "« Libumu ezali kobeta ngai » = J'ai mal au ventre."
+      },
+      {
+        "id": "ln-k5b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Libumu\" mean?",
+        "questionFr": "Que veut dire « Libumu » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "My head hurts",
+          "Pain",
+          "Belly",
+          "I fell down"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Douleur",
+          "Ventre",
+          "Je suis tombé"
+        ],
+        "explain": "\"Libumu\" = Belly.",
+        "explainFr": "« Libumu » = Ventre."
+      },
+      {
+        "id": "ln-k5b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Libumu ezali kobeta yo? Lakisa ngai.\"",
+        "questionFr": "Fais ce que dit Esengo : « Libumu ezali kobeta yo? Lakisa ngai. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Libumu\" = belly.",
+        "explainFr": "« Libumu » = ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Libumu ezali kobeta yo? Lakisa ngai.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k5b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Wapi ezali kobeta yo?\" mean?",
+        "questionFr": "Que veut dire « Wapi ezali kobeta yo? » ?",
+        "correctAnswer": "Where does it hurt?",
+        "options": [
+          "I fell down",
+          "Belly",
+          "Pain",
+          "Where does it hurt?"
+        ],
+        "correctAnswerFr": "Où as-tu mal ?",
+        "optionsFr": [
+          "Je suis tombé",
+          "Ventre",
+          "Douleur",
+          "Où as-tu mal ?"
+        ],
+        "explain": "\"Wapi ezali kobeta yo?\" = Where does it hurt?",
+        "explainFr": "« Wapi ezali kobeta yo? » = Où as-tu mal ?"
+      },
+      {
+        "id": "ln-k5b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pasi\" mean?",
+        "questionFr": "Que veut dire « Pasi » ?",
+        "correctAnswer": "Pain",
+        "options": [
+          "I fell down",
+          "Pain",
+          "Where does it hurt?",
+          "My belly hurts"
+        ],
+        "correctAnswerFr": "Douleur",
+        "optionsFr": [
+          "Je suis tombé",
+          "Douleur",
+          "Où as-tu mal ?",
+          "J'ai mal au ventre"
+        ],
+        "explain": "\"Pasi\" = Pain.",
+        "explainFr": "« Pasi » = Douleur."
+      },
+      {
+        "id": "ln-k5b2-q8",
+        "type": "multiple-choice",
+        "question": "Do what Kiese says: \"Okweyi! Lokolo ezali kobeta yo? Lakisa ngai.\"",
+        "questionFr": "Fais ce que dit Kiese : « Okweyi! Lokolo ezali kobeta yo? Lakisa ngai. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "Kiese fell: does your leg hurt?",
+        "explainFr": "Kiese est tombé : ta jambe fait mal ?",
+        "act": {
+          "scene": "body",
+          "line": "Okweyi! Lokolo ezali kobeta yo? Lakisa ngai.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k5b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Nakweyi\" mean?",
+        "questionFr": "Que veut dire « Nakweyi » ?",
+        "correctAnswer": "I fell down",
+        "options": [
+          "I fell down",
+          "Belly",
+          "Pain",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "Je suis tombé",
+        "optionsFr": [
+          "Je suis tombé",
+          "Ventre",
+          "Douleur",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Nakweyi\" = I fell down.",
+        "explainFr": "« Nakweyi » = Je suis tombé."
+      },
+      {
+        "id": "ln-k5b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain\" in Lingala?",
+        "questionFr": "Comment dit-on « Douleur » en lingala ?",
+        "correctAnswer": "Pasi",
+        "options": [
+          "Moto ezali kobeta ngai",
+          "Wapi ezali kobeta yo?",
+          "Nakweyi",
+          "Pasi"
+        ],
+        "explain": "\"Pasi\" = Pain.",
+        "explainFr": "« Pasi » = Douleur."
+      },
+      {
+        "id": "ln-k5b2-q11",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Litoi ezali kobeta yo? Simba yango.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Litoi ezali kobeta yo? Simba yango. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "Earache?",
+        "explainFr": "Mal à l'oreille ?",
+        "act": {
+          "scene": "body",
+          "line": "Litoi ezali kobeta yo? Simba yango.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k5b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where does it hurt?\" in Lingala?",
+        "questionFr": "Comment dit-on « Où as-tu mal ? » en lingala ?",
+        "correctAnswer": "Wapi ezali kobeta yo?",
+        "options": [
+          "Wapi ezali kobeta yo?",
+          "Pasi",
+          "Libumu ezali kobeta ngai",
+          "Moto ezali kobeta ngai"
+        ],
+        "explain": "\"Wapi ezali kobeta yo?\" = Where does it hurt?",
+        "explainFr": "« Wapi ezali kobeta yo? » = Où as-tu mal ?"
+      },
+      {
+        "id": "ln-k5b2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Lingala?",
+        "questionFr": "Comment dit-on « Ventre » en lingala ?",
+        "correctAnswer": "Libumu",
+        "options": [
+          "Libumu ezali kobeta ngai",
+          "Moto ezali kobeta ngai",
+          "Nakweyi",
+          "Libumu"
+        ],
+        "explain": "\"Libumu\" = Belly.",
+        "explainFr": "« Libumu » = Ventre."
+      },
+      {
+        "id": "ln-k5b2-q14",
+        "type": "multiple-choice",
+        "question": "The doctor asks \"Wapi ezali kobeta yo?\" What does she want?",
+        "questionFr": "Le médecin demande « Wapi ezali kobeta yo ? » Que veut-elle ?",
+        "correctAnswer": "Where it hurts",
+        "options": [
+          "Where it hurts",
+          "Your name",
+          "Your money",
+          "Your age"
+        ],
+        "correctAnswerFr": "Où tu as mal",
+        "optionsFr": [
+          "Où tu as mal",
+          "Ton nom",
+          "Ton argent",
+          "Ton âge"
+        ]
+      },
+      {
+        "id": "ln-k5b2-q15",
+        "type": "type-answer",
+        "question": "Type \"Pain\" in Lingala",
+        "questionFr": "Écris « Douleur » en lingala",
+        "correctAnswer": "Pasi",
+        "explain": "\"Pasi\" = Pain.",
+        "explainFr": "« Pasi » = Douleur."
+      },
+      {
+        "id": "ln-k5b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"My head hurts\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai mal à la tête » en lingala ?",
+        "correctAnswer": "Moto ezali kobeta ngai",
+        "options": [
+          "Nakweyi",
+          "Wapi ezali kobeta yo?",
+          "Libumu ezali kobeta ngai",
+          "Moto ezali kobeta ngai"
+        ],
+        "explain": "\"... ezali kobeta ngai\" = ... is beating me: ... hurts.",
+        "explainFr": "« ... ezali kobeta ngai » = ... me bat : ... me fait mal."
+      },
+      {
+        "id": "ln-k5b2-q17",
+        "type": "type-answer",
+        "question": "Say your head hurts.",
+        "questionFr": "Dis que tu as mal à la tête.",
+        "correctAnswer": "Moto ezali kobeta ngai"
+      },
+      {
+        "id": "ln-k5b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"My belly hurts\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai mal au ventre » en lingala ?",
+        "correctAnswer": "Libumu ezali kobeta ngai",
+        "options": [
+          "Moto ezali kobeta ngai",
+          "Libumu ezali kobeta ngai",
+          "Pasi",
+          "Wapi ezali kobeta yo?"
+        ],
+        "explain": "\"Libumu ezali kobeta ngai\" = My belly hurts.",
+        "explainFr": "« Libumu ezali kobeta ngai » = J'ai mal au ventre."
+      },
+      {
+        "id": "ln-k5b2-q19",
+        "type": "type-answer",
+        "question": "Type \"Belly\" in Lingala",
+        "questionFr": "Écris « Ventre » en lingala",
+        "correctAnswer": "Libumu",
+        "explain": "\"Libumu\" = Belly.",
+        "explainFr": "« Libumu » = Ventre."
+      },
+      {
+        "id": "ln-k5b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I fell down\" in Lingala?",
+        "questionFr": "Comment dit-on « Je suis tombé » en lingala ?",
+        "correctAnswer": "Nakweyi",
+        "options": [
+          "Libumu",
+          "Nakweyi",
+          "Wapi ezali kobeta yo?",
+          "Moto ezali kobeta ngai"
+        ],
+        "explain": "\"Nakweyi\" = I fell down.",
+        "explainFr": "« Nakweyi » = Je suis tombé."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5b-3",
+    "stageId": "lingala-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Lopitalo: doctor and medicine",
+    "titleFr": "Lopitalo : médecin et médicament",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5b3-q1",
+        "type": "multiple-choice",
+        "question": "You have a high fever. Where do you go?",
+        "questionFr": "Tu as une forte fièvre. Où vas-tu ?",
+        "correctAnswer": "Lopitalo",
+        "options": [
+          "Lopitalo",
+          "Zando",
+          "Eteyelo",
+          "Kuku"
+        ]
+      },
+      {
+        "id": "ln-k5b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Lopitalo\" mean?",
+        "questionFr": "Que veut dire « Lopitalo » ?",
+        "correctAnswer": "Hospital",
+        "options": [
+          "Doctor, healer",
+          "Hospital",
+          "Rest",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Hôpital",
+        "optionsFr": [
+          "Médecin, guérisseur",
+          "Hôpital",
+          "Repose-toi",
+          "Médicament"
+        ],
+        "explain": "\"Lopitalo\" = Hospital.",
+        "explainFr": "« Lopitalo » = Hôpital."
+      },
+      {
+        "id": "ln-k5b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Monganga\" mean?",
+        "questionFr": "Que veut dire « Monganga » ?",
+        "correctAnswer": "Doctor, healer",
+        "options": [
+          "Sick person, patient",
+          "Rest",
+          "Doctor, healer",
+          "Hospital"
+        ],
+        "correctAnswerFr": "Médecin, guérisseur",
+        "optionsFr": [
+          "Malade, patient",
+          "Repose-toi",
+          "Médecin, guérisseur",
+          "Hôpital"
+        ],
+        "explain": "\"Monganga\" = Doctor, healer.",
+        "explainFr": "« Monganga » = Médecin, guérisseur."
+      },
+      {
+        "id": "ln-k5b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nkisi\" mean?",
+        "questionFr": "Que veut dire « Nkisi » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Take the medicine",
+          "Sick person, patient",
+          "Rest",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Prends le médicament",
+          "Malade, patient",
+          "Repose-toi",
+          "Médicament"
+        ],
+        "explain": "\"Nkisi\" = Medicine.",
+        "explainFr": "« Nkisi » = Médicament."
+      },
+      {
+        "id": "ln-k5b3-q5",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Mela nkisi oyo mbala misato na mokolo.\" What must you do?",
+        "questionFr": "Le médecin : « Mela nkisi oyo mbala misato na mokolo. » Que dois-tu faire ?",
+        "correctAnswer": "Take this medicine three times a day",
+        "options": [
+          "Take this medicine three times a day",
+          "Eat three times a day",
+          "Come back in three days",
+          "Sleep for three days"
+        ],
+        "correctAnswerFr": "Prendre ce médicament trois fois par jour",
+        "optionsFr": [
+          "Prendre ce médicament trois fois par jour",
+          "Manger trois fois par jour",
+          "Revenir dans trois jours",
+          "Dormir trois jours"
+        ],
+        "explain": "\"Mbala misato\" = three times (mbala = a time, and also a tuber); \"na mokolo\" = a day.",
+        "explainFr": "« Mbala misato » = trois fois (mbala = une fois, et aussi un tubercule) ; « na mokolo » = par jour."
+      },
+      {
+        "id": "ln-k5b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mela nkisi\" mean?",
+        "questionFr": "Que veut dire « Mela nkisi » ?",
+        "correctAnswer": "Take the medicine",
+        "options": [
+          "Take the medicine",
+          "Doctor, healer",
+          "Sick person, patient",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Prends le médicament",
+        "optionsFr": [
+          "Prends le médicament",
+          "Médecin, guérisseur",
+          "Malade, patient",
+          "Médicament"
+        ],
+        "explain": "\"Mela\" = drink: medicine is \"drunk\" in Lingala.",
+        "explainFr": "« Mela » = bois : on « boit » un médicament en lingala."
+      },
+      {
+        "id": "ln-k5b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pema\" mean?",
+        "questionFr": "Que veut dire « Pema » ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Medicine",
+          "Sick person, patient",
+          "Doctor, healer"
+        ],
+        "correctAnswerFr": "Repose-toi",
+        "optionsFr": [
+          "Repose-toi",
+          "Médicament",
+          "Malade, patient",
+          "Médecin, guérisseur"
+        ],
+        "explain": "\"Pema\" = Rest.",
+        "explainFr": "« Pema » = Repose-toi."
+      },
+      {
+        "id": "ln-k5b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mokoni\" mean?",
+        "questionFr": "Que veut dire « Mokoni » ?",
+        "correctAnswer": "Sick person, patient",
+        "options": [
+          "Take the medicine",
+          "Sick person, patient",
+          "Rest",
+          "Doctor, healer"
+        ],
+        "correctAnswerFr": "Malade, patient",
+        "optionsFr": [
+          "Prends le médicament",
+          "Malade, patient",
+          "Repose-toi",
+          "Médecin, guérisseur"
+        ],
+        "explain": "\"Mokoni\" = Sick person, patient.",
+        "explainFr": "« Mokoni » = Malade, patient."
+      },
+      {
+        "id": "ln-k5b3-q9",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe brought things for the shop and says: \"Nkisi ezali falanga ntuku mibale.\" Pay with FC 10 notes.",
+        "questionFr": "Koko Ndombe a livré la boutique et dit : « Nkisi ezali falanga ntuku mibale. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The medicine costs twenty francs.",
+        "explainFr": "Le médicament coûte vingt francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Nkisi ezali falanga ntuku mibale.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k5b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest\" in Lingala?",
+        "questionFr": "Comment dit-on « Repose-toi » en lingala ?",
+        "correctAnswer": "Pema",
+        "options": [
+          "Lopitalo",
+          "Mela nkisi",
+          "Pema",
+          "Monganga"
+        ],
+        "explain": "\"Pema\" = Rest.",
+        "explainFr": "« Pema » = Repose-toi."
+      },
+      {
+        "id": "ln-k5b3-q11",
+        "type": "type-answer",
+        "question": "Type \"Doctor, healer\" in Lingala",
+        "questionFr": "Écris « Médecin, guérisseur » en lingala",
+        "correctAnswer": "Monganga",
+        "explain": "\"Monganga\" = Doctor, healer.",
+        "explainFr": "« Monganga » = Médecin, guérisseur."
+      },
+      {
+        "id": "ln-k5b3-q12",
+        "type": "type-answer",
+        "question": "Type \"Hospital\" in Lingala",
+        "questionFr": "Écris « Hôpital » en lingala",
+        "correctAnswer": "Lopitalo",
+        "explain": "\"Lopitalo\" = Hospital.",
+        "explainFr": "« Lopitalo » = Hôpital."
+      },
+      {
+        "id": "ln-k5b3-q13",
+        "type": "multiple-choice",
+        "question": "The doctor says \"Pema!\" What should you do?",
+        "questionFr": "Le médecin dit « Pema ! » Que dois-tu faire ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Run",
+          "Dance",
+          "Shop"
+        ],
+        "correctAnswerFr": "Te reposer",
+        "optionsFr": [
+          "Te reposer",
+          "Courir",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "ln-k5b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sick person, patient\" in Lingala?",
+        "questionFr": "Comment dit-on « Malade, patient » en lingala ?",
+        "correctAnswer": "Mokoni",
+        "options": [
+          "Mela nkisi",
+          "Mokoni",
+          "Lopitalo",
+          "Nkisi"
+        ],
+        "explain": "\"Mokoni\" = Sick person, patient.",
+        "explainFr": "« Mokoni » = Malade, patient."
+      },
+      {
+        "id": "ln-k5b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital\" in Lingala?",
+        "questionFr": "Comment dit-on « Hôpital » en lingala ?",
+        "correctAnswer": "Lopitalo",
+        "options": [
+          "Monganga",
+          "Mela nkisi",
+          "Nkisi",
+          "Lopitalo"
+        ],
+        "explain": "\"Lopitalo\" = Hospital.",
+        "explainFr": "« Lopitalo » = Hôpital."
+      },
+      {
+        "id": "ln-k5b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take the medicine\" in Lingala?",
+        "questionFr": "Comment dit-on « Prends le médicament » en lingala ?",
+        "correctAnswer": "Mela nkisi",
+        "options": [
+          "Lopitalo",
+          "Pema",
+          "Mokoni",
+          "Mela nkisi"
+        ],
+        "explain": "\"Mela\" = drink: medicine is \"drunk\" in Lingala.",
+        "explainFr": "« Mela » = bois : on « boit » un médicament en lingala."
+      },
+      {
+        "id": "ln-k5b3-q17",
+        "type": "multiple-choice",
+        "question": "Who works at the lopitalo?",
+        "questionFr": "Qui travaille au lopitalo ?",
+        "correctAnswer": "Monganga",
+        "options": [
+          "Monganga",
+          "Moteki",
+          "Molakisi",
+          "Kiliya"
+        ]
+      },
+      {
+        "id": "ln-k5b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Lingala?",
+        "questionFr": "Comment dit-on « Médicament » en lingala ?",
+        "correctAnswer": "Nkisi",
+        "options": [
+          "Mokoni",
+          "Nkisi",
+          "Mela nkisi",
+          "Lopitalo"
+        ],
+        "explain": "\"Nkisi\" = Medicine.",
+        "explainFr": "« Nkisi » = Médicament."
+      },
+      {
+        "id": "ln-k5b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor, healer\" in Lingala?",
+        "questionFr": "Comment dit-on « Médecin, guérisseur » en lingala ?",
+        "correctAnswer": "Monganga",
+        "options": [
+          "Pema",
+          "Monganga",
+          "Lopitalo",
+          "Nkisi"
+        ],
+        "explain": "\"Monganga\" = Doctor, healer.",
+        "explainFr": "« Monganga » = Médecin, guérisseur."
+      },
+      {
+        "id": "ln-k5b3-q20",
+        "type": "type-answer",
+        "question": "Type \"Medicine\" in Lingala",
+        "questionFr": "Écris « Médicament » en lingala",
+        "correctAnswer": "Nkisi",
+        "explain": "\"Nkisi\" = Medicine.",
+        "explainFr": "« Nkisi » = Médicament."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5b-4",
+    "stageId": "lingala-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Nzambe apesa yo makasi: get well",
+    "titleFr": "Nzambe apesa yo makasi : bon rétablissement",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5b4-q1",
+        "type": "multiple-choice",
+        "question": "Kiese is sick. What do you wish him?",
+        "questionFr": "Kiese est malade. Que lui souhaites-tu ?",
+        "correctAnswer": "Nzambe apesa yo makasi",
+        "options": [
+          "Nzambe apesa yo makasi",
+          "Mbotama malamu",
+          "Osali malamu",
+          "Kende malamu"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Nazali malamu te...",
+          "reply": "Matondi!"
+        }
+      },
+      {
+        "id": "ln-k5b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nzambe apesa yo makasi\" mean?",
+        "questionFr": "Que veut dire « Nzambe apesa yo makasi » ?",
+        "correctAnswer": "Get well soon",
+        "options": [
+          "Get well soon",
+          "Come and see me",
+          "I feel better now",
+          "Strength"
+        ],
+        "correctAnswerFr": "Bon rétablissement",
+        "optionsFr": [
+          "Bon rétablissement",
+          "Viens me voir",
+          "Je vais mieux maintenant",
+          "Force"
+        ],
+        "explain": "\"May God give you strength\": said to someone who is sick.",
+        "explainFr": "« Que Dieu te donne la force » : à quelqu'un de malade."
+      },
+      {
+        "id": "ln-k5b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Makasi\" mean?",
+        "questionFr": "Que veut dire « Makasi » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "It hurts me",
+          "Strength",
+          "I feel better now",
+          "Good health"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Ça me fait mal",
+          "Force",
+          "Je vais mieux maintenant",
+          "Bonne santé"
+        ],
+        "explain": "\"Makasi\" = Strength.",
+        "explainFr": "« Makasi » = Force."
+      },
+      {
+        "id": "ln-k5b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali kobeta ngai\" mean?",
+        "questionFr": "Que veut dire « Ezali kobeta ngai » ?",
+        "correctAnswer": "It hurts me",
+        "options": [
+          "It hurts me",
+          "I feel better now",
+          "Get well soon",
+          "Come and see me"
+        ],
+        "correctAnswerFr": "Ça me fait mal",
+        "optionsFr": [
+          "Ça me fait mal",
+          "Je vais mieux maintenant",
+          "Bon rétablissement",
+          "Viens me voir"
+        ],
+        "explain": "\"Ezali kobeta ngai\" = It hurts me.",
+        "explainFr": "« Ezali kobeta ngai » = Ça me fait mal."
+      },
+      {
+        "id": "ln-k5b4-q5",
+        "type": "multiple-choice",
+        "question": "Three days later Kiese smiles: \"Nazali malamu sikoyo!\" How is he?",
+        "questionFr": "Trois jours plus tard Kiese sourit : « Nazali malamu sikoyo ! » Comment va-t-il ?",
+        "correctAnswer": "Better",
+        "options": [
+          "Better",
+          "Worse",
+          "Hungry",
+          "Lost"
+        ],
+        "correctAnswerFr": "Mieux",
+        "optionsFr": [
+          "Mieux",
+          "Plus mal",
+          "Il a faim",
+          "Perdu"
+        ]
+      },
+      {
+        "id": "ln-k5b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nzoto kolongonu\" mean?",
+        "questionFr": "Que veut dire « Nzoto kolongonu » ?",
+        "correctAnswer": "Good health",
+        "options": [
+          "Come and see me",
+          "Good health",
+          "Get well soon",
+          "I feel better now"
+        ],
+        "correctAnswerFr": "Bonne santé",
+        "optionsFr": [
+          "Viens me voir",
+          "Bonne santé",
+          "Bon rétablissement",
+          "Je vais mieux maintenant"
+        ],
+        "explain": "\"Nzoto kolongonu\" = Good health.",
+        "explainFr": "« Nzoto kolongonu » = Bonne santé."
+      },
+      {
+        "id": "ln-k5b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali malamu sikoyo\" mean?",
+        "questionFr": "Que veut dire « Nazali malamu sikoyo » ?",
+        "correctAnswer": "I feel better now",
+        "options": [
+          "I feel better now",
+          "Good health",
+          "Get well soon",
+          "Come and see me"
+        ],
+        "correctAnswerFr": "Je vais mieux maintenant",
+        "optionsFr": [
+          "Je vais mieux maintenant",
+          "Bonne santé",
+          "Bon rétablissement",
+          "Viens me voir"
+        ],
+        "explain": "\"Nazali malamu sikoyo\" = I feel better now.",
+        "explainFr": "« Nazali malamu sikoyo » = Je vais mieux maintenant."
+      },
+      {
+        "id": "ln-k5b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yaka kotala ngai\" mean?",
+        "questionFr": "Que veut dire « Yaka kotala ngai » ?",
+        "correctAnswer": "Come and see me",
+        "options": [
+          "Come and see me",
+          "I feel better now",
+          "Strength",
+          "Good health"
+        ],
+        "correctAnswerFr": "Viens me voir",
+        "optionsFr": [
+          "Viens me voir",
+          "Je vais mieux maintenant",
+          "Force",
+          "Bonne santé"
+        ],
+        "explain": "\"Yaka kotala ngai\" = Come and see me.",
+        "explainFr": "« Yaka kotala ngai » = Viens me voir."
+      },
+      {
+        "id": "ln-k5b4-q9",
+        "type": "multiple-choice",
+        "question": "What is \"makasi\"?",
+        "questionFr": "Qu'est-ce que « makasi » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Medicine",
+          "Pain",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Médicament",
+          "Douleur",
+          "Médecin"
+        ]
+      },
+      {
+        "id": "ln-k5b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come and see me\" in Lingala?",
+        "questionFr": "Comment dit-on « Viens me voir » en lingala ?",
+        "correctAnswer": "Yaka kotala ngai",
+        "options": [
+          "Ezali kobeta ngai",
+          "Yaka kotala ngai",
+          "Nzambe apesa yo makasi",
+          "Nzoto kolongonu"
+        ],
+        "explain": "\"Yaka kotala ngai\" = Come and see me.",
+        "explainFr": "« Yaka kotala ngai » = Viens me voir."
+      },
+      {
+        "id": "ln-k5b4-q11",
+        "type": "type-answer",
+        "question": "Type \"Strength\" in Lingala",
+        "questionFr": "Écris « Force » en lingala",
+        "correctAnswer": "Makasi",
+        "explain": "\"Makasi\" = Strength.",
+        "explainFr": "« Makasi » = Force."
+      },
+      {
+        "id": "ln-k5b4-q12",
+        "type": "type-answer",
+        "question": "Type \"Good health\" in Lingala",
+        "questionFr": "Écris « Bonne santé » en lingala",
+        "correctAnswer": "Nzoto kolongonu",
+        "explain": "\"Nzoto kolongonu\" = Good health.",
+        "explainFr": "« Nzoto kolongonu » = Bonne santé."
+      },
+      {
+        "id": "ln-k5b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Lakisa ngai loboko na yo, nakosalisa yo.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Lakisa ngai loboko na yo, nakosalisa yo. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Nakosalisa yo\" = I will help you.",
+        "explainFr": "« Nakosalisa yo » = je vais t'aider.",
+        "act": {
+          "scene": "body",
+          "line": "Lakisa ngai loboko na yo, nakosalisa yo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k5b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It hurts me\" in Lingala?",
+        "questionFr": "Comment dit-on « Ça me fait mal » en lingala ?",
+        "correctAnswer": "Ezali kobeta ngai",
+        "options": [
+          "Nzambe apesa yo makasi",
+          "Nzoto kolongonu",
+          "Ezali kobeta ngai",
+          "Nazali malamu sikoyo"
+        ],
+        "explain": "\"Ezali kobeta ngai\" = It hurts me.",
+        "explainFr": "« Ezali kobeta ngai » = Ça me fait mal."
+      },
+      {
+        "id": "ln-k5b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Lingala?",
+        "questionFr": "Comment dit-on « Force » en lingala ?",
+        "correctAnswer": "Makasi",
+        "options": [
+          "Ezali kobeta ngai",
+          "Nzambe apesa yo makasi",
+          "Makasi",
+          "Yaka kotala ngai"
+        ],
+        "explain": "\"Makasi\" = Strength.",
+        "explainFr": "« Makasi » = Force."
+      },
+      {
+        "id": "ln-k5b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get well soon\" in Lingala?",
+        "questionFr": "Comment dit-on « Bon rétablissement » en lingala ?",
+        "correctAnswer": "Nzambe apesa yo makasi",
+        "options": [
+          "Nzambe apesa yo makasi",
+          "Ezali kobeta ngai",
+          "Nzoto kolongonu",
+          "Makasi"
+        ],
+        "explain": "\"May God give you strength\": said to someone who is sick.",
+        "explainFr": "« Que Dieu te donne la force » : à quelqu'un de malade."
+      },
+      {
+        "id": "ln-k5b4-q17",
+        "type": "type-answer",
+        "question": "Wish someone strength (get well).",
+        "questionFr": "Souhaite un bon rétablissement.",
+        "correctAnswer": "Nzambe apesa yo makasi"
+      },
+      {
+        "id": "ln-k5b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I feel better now\" in Lingala?",
+        "questionFr": "Comment dit-on « Je vais mieux maintenant » en lingala ?",
+        "correctAnswer": "Nazali malamu sikoyo",
+        "options": [
+          "Yaka kotala ngai",
+          "Nzoto kolongonu",
+          "Nazali malamu sikoyo",
+          "Nzambe apesa yo makasi"
+        ],
+        "explain": "\"Nazali malamu sikoyo\" = I feel better now.",
+        "explainFr": "« Nazali malamu sikoyo » = Je vais mieux maintenant."
+      },
+      {
+        "id": "ln-k5b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good health\" in Lingala?",
+        "questionFr": "Comment dit-on « Bonne santé » en lingala ?",
+        "correctAnswer": "Nzoto kolongonu",
+        "options": [
+          "Nzoto kolongonu",
+          "Nzambe apesa yo makasi",
+          "Ezali kobeta ngai",
+          "Makasi"
+        ],
+        "explain": "\"Nzoto kolongonu\" = Good health.",
+        "explainFr": "« Nzoto kolongonu » = Bonne santé."
+      },
+      {
+        "id": "ln-k5b4-q20",
+        "type": "type-answer",
+        "question": "Type \"It hurts me\" in Lingala",
+        "questionFr": "Écris « Ça me fait mal » en lingala",
+        "correctAnswer": "Ezali kobeta ngai",
+        "explain": "\"Ezali kobeta ngai\" = It hurts me.",
+        "explainFr": "« Ezali kobeta ngai » = Ça me fait mal."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5b-5",
+    "stageId": "lingala-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the health chest",
+    "titleFr": "Révision : le coffre de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5b5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Litoi ezali kobeta yo? Simba yango.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Litoi ezali kobeta yo? Simba yango. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "Earache?",
+        "explainFr": "Mal à l'oreille ?",
+        "act": {
+          "scene": "body",
+          "line": "Litoi ezali kobeta yo? Simba yango.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k5b5-q2",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe brought things for the shop and says: \"Nkisi ezali falanga ntuku mibale.\" Pay with FC 10 notes.",
+        "questionFr": "Koko Ndombe a livré la boutique et dit : « Nkisi ezali falanga ntuku mibale. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The medicine costs twenty francs.",
+        "explainFr": "Le médicament coûte vingt francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Nkisi ezali falanga ntuku mibale.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k5b5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Lakisa ngai loboko na yo, nakosalisa yo.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Lakisa ngai loboko na yo, nakosalisa yo. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Nakosalisa yo\" = I will help you.",
+        "explainFr": "« Nakosalisa yo » = je vais t'aider.",
+        "act": {
+          "scene": "body",
+          "line": "Lakisa ngai loboko na yo, nakosalisa yo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k5b5-q4",
+        "type": "type-answer",
+        "question": "Type \"Medicine\" in Lingala",
+        "questionFr": "Écris « Médicament » en lingala",
+        "correctAnswer": "Nkisi",
+        "explain": "\"Nkisi\" = Medicine.",
+        "explainFr": "« Nkisi » = Médicament."
+      },
+      {
+        "id": "ln-k5b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali kobeta ngai\" mean?",
+        "questionFr": "Que veut dire « Ezali kobeta ngai » ?",
+        "correctAnswer": "It hurts me",
+        "options": [
+          "It hurts me",
+          "I feel better now",
+          "Get well soon",
+          "Come and see me"
+        ],
+        "correctAnswerFr": "Ça me fait mal",
+        "optionsFr": [
+          "Ça me fait mal",
+          "Je vais mieux maintenant",
+          "Bon rétablissement",
+          "Viens me voir"
+        ],
+        "explain": "\"Ezali kobeta ngai\" = It hurts me.",
+        "explainFr": "« Ezali kobeta ngai » = Ça me fait mal."
+      },
+      {
+        "id": "ln-k5b5-q6",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "Nalembi"
+      },
+      {
+        "id": "ln-k5b5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Lingala?",
+        "questionFr": "Comment dit-on « Médicament » en lingala ?",
+        "correctAnswer": "Nkisi",
+        "options": [
+          "Mokoni",
+          "Nkisi",
+          "Mela nkisi",
+          "Lopitalo"
+        ],
+        "explain": "\"Nkisi\" = Medicine.",
+        "explainFr": "« Nkisi » = Médicament."
+      },
+      {
+        "id": "ln-k5b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Libumu\" mean?",
+        "questionFr": "Que veut dire « Libumu » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "My head hurts",
+          "Pain",
+          "Belly",
+          "I fell down"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Douleur",
+          "Ventre",
+          "Je suis tombé"
+        ],
+        "explain": "\"Libumu\" = Belly.",
+        "explainFr": "« Libumu » = Ventre."
+      },
+      {
+        "id": "ln-k5b5-q9",
+        "type": "multiple-choice",
+        "question": "You have a high fever. Where do you go?",
+        "questionFr": "Tu as une forte fièvre. Où vas-tu ?",
+        "correctAnswer": "Lopitalo",
+        "options": [
+          "Lopitalo",
+          "Zando",
+          "Eteyelo",
+          "Kuku"
+        ]
+      },
+      {
+        "id": "ln-k5b5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"My belly hurts\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai mal au ventre » en lingala ?",
+        "correctAnswer": "Libumu ezali kobeta ngai",
+        "options": [
+          "Moto ezali kobeta ngai",
+          "Libumu ezali kobeta ngai",
+          "Pasi",
+          "Wapi ezali kobeta yo?"
+        ],
+        "explain": "\"Libumu ezali kobeta ngai\" = My belly hurts.",
+        "explainFr": "« Libumu ezali kobeta ngai » = J'ai mal au ventre."
+      },
+      {
+        "id": "ln-k5b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where does it hurt?\" in Lingala?",
+        "questionFr": "Comment dit-on « Où as-tu mal ? » en lingala ?",
+        "correctAnswer": "Wapi ezali kobeta yo?",
+        "options": [
+          "Wapi ezali kobeta yo?",
+          "Pasi",
+          "Libumu ezali kobeta ngai",
+          "Moto ezali kobeta ngai"
+        ],
+        "explain": "\"Wapi ezali kobeta yo?\" = Where does it hurt?",
+        "explainFr": "« Wapi ezali kobeta yo? » = Où as-tu mal ?"
+      },
+      {
+        "id": "ln-k5b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I feel better now\" in Lingala?",
+        "questionFr": "Comment dit-on « Je vais mieux maintenant » en lingala ?",
+        "correctAnswer": "Nazali malamu sikoyo",
+        "options": [
+          "Yaka kotala ngai",
+          "Nzoto kolongonu",
+          "Nazali malamu sikoyo",
+          "Nzambe apesa yo makasi"
+        ],
+        "explain": "\"Nazali malamu sikoyo\" = I feel better now.",
+        "explainFr": "« Nazali malamu sikoyo » = Je vais mieux maintenant."
+      },
+      {
+        "id": "ln-k5b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take the medicine\" in Lingala?",
+        "questionFr": "Comment dit-on « Prends le médicament » en lingala ?",
+        "correctAnswer": "Mela nkisi",
+        "options": [
+          "Lopitalo",
+          "Pema",
+          "Mokoni",
+          "Mela nkisi"
+        ],
+        "explain": "\"Mela\" = drink: medicine is \"drunk\" in Lingala.",
+        "explainFr": "« Mela » = bois : on « boit » un médicament en lingala."
+      },
+      {
+        "id": "ln-k5b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Molunge ya nzoto\" mean?",
+        "questionFr": "Que veut dire « Molunge ya nzoto » ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "Fever",
+          "I am tired",
+          "Sickness",
+          "I am well"
+        ],
+        "correctAnswerFr": "Fièvre",
+        "optionsFr": [
+          "Fièvre",
+          "Je suis fatigué",
+          "Maladie",
+          "Je vais bien"
+        ],
+        "explain": "\"Molunge ya nzoto\" = heat of the body: fever (often malaria).",
+        "explainFr": "« Molunge ya nzoto » = chaleur du corps : la fièvre (souvent le paludisme)."
+      },
+      {
+        "id": "ln-k5b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come and see me\" in Lingala?",
+        "questionFr": "Comment dit-on « Viens me voir » en lingala ?",
+        "correctAnswer": "Yaka kotala ngai",
+        "options": [
+          "Ezali kobeta ngai",
+          "Yaka kotala ngai",
+          "Nzambe apesa yo makasi",
+          "Nzoto kolongonu"
+        ],
+        "explain": "\"Yaka kotala ngai\" = Come and see me.",
+        "explainFr": "« Yaka kotala ngai » = Viens me voir."
+      },
+      {
+        "id": "ln-k5b5-q16",
+        "type": "type-answer",
+        "question": "Type \"Fever\" in Lingala",
+        "questionFr": "Écris « Fièvre » en lingala",
+        "correctAnswer": "Molunge ya nzoto",
+        "explain": "\"Molunge ya nzoto\" = heat of the body: fever (often malaria).",
+        "explainFr": "« Molunge ya nzoto » = chaleur du corps : la fièvre (souvent le paludisme)."
+      },
+      {
+        "id": "ln-k5b5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Simba moto na yo. Ezali moto?\"",
+        "questionFr": "Fais ce que dit Esengo : « Simba moto na yo. Ezali moto? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot body can mean molunge ya nzoto (fever).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Un corps chaud peut vouloir dire la fièvre.",
+        "act": {
+          "scene": "body",
+          "line": "Simba moto na yo. Ezali moto?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k5b5-q18",
+        "type": "type-answer",
+        "question": "Type \"Belly\" in Lingala",
+        "questionFr": "Écris « Ventre » en lingala",
+        "correctAnswer": "Libumu",
+        "explain": "\"Libumu\" = Belly.",
+        "explainFr": "« Libumu » = Ventre."
+      },
+      {
+        "id": "ln-k5b5-q19",
+        "type": "multiple-choice",
+        "question": "Esengo asks \"Nzoto ezali malamu?\" You feel fine. What do you say?",
+        "questionFr": "Esengo demande « Nzoto ezali malamu ? » Tu vas bien. Que dis-tu ?",
+        "correctAnswer": "Nazali malamu",
+        "options": [
+          "Nazali malamu",
+          "Nazali malamu te",
+          "Nalembi",
+          "Bokono"
+        ]
+      },
+      {
+        "id": "ln-k5b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Nzoto kolongonu\" mean?",
+        "questionFr": "Que veut dire « Nzoto kolongonu » ?",
+        "correctAnswer": "Good health",
+        "options": [
+          "Come and see me",
+          "Good health",
+          "Get well soon",
+          "I feel better now"
+        ],
+        "correctAnswerFr": "Bonne santé",
+        "optionsFr": [
+          "Viens me voir",
+          "Bonne santé",
+          "Bon rétablissement",
+          "Je vais mieux maintenant"
+        ],
+        "explain": "\"Nzoto kolongonu\" = Good health.",
+        "explainFr": "« Nzoto kolongonu » = Bonne santé."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5b-6",
+    "stageId": "lingala-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day at the hospital",
+    "titleFr": "Une journée à l'hôpital",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5b6-q1",
+        "type": "multiple-choice",
+        "question": "Esengo wakes up: \"Nazali malamu te, moto ezali kobeta ngai.\" What is wrong?",
+        "questionFr": "Esengo se réveille : « Nazali malamu te, moto ezali kobeta ngai. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "She is unwell, her head hurts",
+        "options": [
+          "She is unwell, her head hurts",
+          "She is hungry",
+          "She is happy",
+          "She is late"
+        ],
+        "correctAnswerFr": "Elle est malade, elle a mal à la tête",
+        "optionsFr": [
+          "Elle est malade, elle a mal à la tête",
+          "Elle a faim",
+          "Elle est contente",
+          "Elle est en retard"
+        ]
+      },
+      {
+        "id": "ln-k5b6-q2",
+        "type": "type-answer",
+        "question": "Wish someone strength (get well).",
+        "questionFr": "Souhaite un bon rétablissement.",
+        "correctAnswer": "Nzambe apesa yo makasi"
+      },
+      {
+        "id": "ln-k5b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nzambe apesa yo makasi\" mean?",
+        "questionFr": "Que veut dire « Nzambe apesa yo makasi » ?",
+        "correctAnswer": "Get well soon",
+        "options": [
+          "Get well soon",
+          "Come and see me",
+          "I feel better now",
+          "Strength"
+        ],
+        "correctAnswerFr": "Bon rétablissement",
+        "optionsFr": [
+          "Bon rétablissement",
+          "Viens me voir",
+          "Je vais mieux maintenant",
+          "Force"
+        ],
+        "explain": "\"May God give you strength\": said to someone who is sick.",
+        "explainFr": "« Que Dieu te donne la force » : à quelqu'un de malade."
+      },
+      {
+        "id": "ln-k5b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Simba moto na yo.\"",
+        "questionFr": "Fais ce que dit Esengo : « Simba moto na yo. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Mama checks: feel your head.",
+        "explainFr": "Maman vérifie : touche ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Simba moto na yo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k5b6-q5",
+        "type": "multiple-choice",
+        "question": "Who works at the lopitalo?",
+        "questionFr": "Qui travaille au lopitalo ?",
+        "correctAnswer": "Monganga",
+        "options": [
+          "Monganga",
+          "Moteki",
+          "Molakisi",
+          "Kiliya"
+        ]
+      },
+      {
+        "id": "ln-k5b6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"I feel better now\" in Lingala?",
+        "questionFr": "Comment dit-on « Je vais mieux maintenant » en lingala ?",
+        "correctAnswer": "Nazali malamu sikoyo",
+        "options": [
+          "Yaka kotala ngai",
+          "Nzoto kolongonu",
+          "Nazali malamu sikoyo",
+          "Nzambe apesa yo makasi"
+        ],
+        "explain": "\"Nazali malamu sikoyo\" = I feel better now.",
+        "explainFr": "« Nazali malamu sikoyo » = Je vais mieux maintenant."
+      },
+      {
+        "id": "ln-k5b6-q7",
+        "type": "multiple-choice",
+        "question": "Hot head! Where do you take Esengo?",
+        "questionFr": "Tête chaude ! Où emmènes-tu Esengo ?",
+        "correctAnswer": "Lopitalo",
+        "options": [
+          "Lopitalo",
+          "Zando",
+          "Eteyelo",
+          "Kuku"
+        ]
+      },
+      {
+        "id": "ln-k5b6-q8",
+        "type": "multiple-choice",
+        "question": "You have a high fever. Where do you go?",
+        "questionFr": "Tu as une forte fièvre. Où vas-tu ?",
+        "correctAnswer": "Lopitalo",
+        "options": [
+          "Lopitalo",
+          "Zando",
+          "Eteyelo",
+          "Kuku"
+        ]
+      },
+      {
+        "id": "ln-k5b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Good health\" in Lingala?",
+        "questionFr": "Comment dit-on « Bonne santé » en lingala ?",
+        "correctAnswer": "Nzoto kolongonu",
+        "options": [
+          "Nzoto kolongonu",
+          "Nzambe apesa yo makasi",
+          "Ezali kobeta ngai",
+          "Makasi"
+        ],
+        "explain": "\"Nzoto kolongonu\" = Good health.",
+        "explainFr": "« Nzoto kolongonu » = Bonne santé."
+      },
+      {
+        "id": "ln-k5b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Wapi ezali kobeta yo? Lakisa ngai.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Wapi ezali kobeta yo? Lakisa ngai. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "The doctor asks where it hurts: the belly.",
+        "explainFr": "Le médecin demande où ça fait mal : le ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Wapi ezali kobeta yo? Lakisa ngai.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k5b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Moto ezali kobeta ngai\" mean?",
+        "questionFr": "Que veut dire « Moto ezali kobeta ngai » ?",
+        "correctAnswer": "My head hurts",
+        "options": [
+          "My head hurts",
+          "Pain",
+          "Where does it hurt?",
+          "My belly hurts"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Douleur",
+          "Où as-tu mal ?",
+          "J'ai mal au ventre"
+        ],
+        "explain": "\"... ezali kobeta ngai\" = ... is beating me: ... hurts.",
+        "explainFr": "« ... ezali kobeta ngai » = ... me bat : ... me fait mal."
+      },
+      {
+        "id": "ln-k5b6-q12",
+        "type": "multiple-choice",
+        "question": "Esengo asks \"Nzoto ezali malamu?\" You feel fine. What do you say?",
+        "questionFr": "Esengo demande « Nzoto ezali malamu ? » Tu vas bien. Que dis-tu ?",
+        "correctAnswer": "Nazali malamu",
+        "options": [
+          "Nazali malamu",
+          "Nazali malamu te",
+          "Nalembi",
+          "Bokono"
+        ]
+      },
+      {
+        "id": "ln-k5b6-q13",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe brought things for the shop and says: \"Nkisi ezali falanga ntuku misato.\" Pay with FC 10 notes.",
+        "questionFr": "Koko Ndombe a livré la boutique et dit : « Nkisi ezali falanga ntuku misato. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Nkisi ezali falanga ntuku misato.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k5b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Lingala?",
+        "questionFr": "Comment dit-on « Ventre » en lingala ?",
+        "correctAnswer": "Libumu",
+        "options": [
+          "Libumu ezali kobeta ngai",
+          "Moto ezali kobeta ngai",
+          "Nakweyi",
+          "Libumu"
+        ],
+        "explain": "\"Libumu\" = Belly.",
+        "explainFr": "« Libumu » = Ventre."
+      },
+      {
+        "id": "ln-k5b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Libumu ezali kobeta ngai\" mean?",
+        "questionFr": "Que veut dire « Libumu ezali kobeta ngai » ?",
+        "correctAnswer": "My belly hurts",
+        "options": [
+          "My belly hurts",
+          "I fell down",
+          "Belly",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "J'ai mal au ventre",
+        "optionsFr": [
+          "J'ai mal au ventre",
+          "Je suis tombé",
+          "Ventre",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Libumu ezali kobeta ngai\" = My belly hurts.",
+        "explainFr": "« Libumu ezali kobeta ngai » = J'ai mal au ventre."
+      },
+      {
+        "id": "ln-k5b6-q16",
+        "type": "multiple-choice",
+        "question": "You leave. What do you say to Esengo?",
+        "questionFr": "Tu pars. Que dis-tu à Esengo ?",
+        "correctAnswer": "Nzambe apesa yo makasi",
+        "options": [
+          "Nzambe apesa yo makasi",
+          "Mbotama malamu",
+          "Kitisa",
+          "Pesa ngai matabisi"
+        ]
+      },
+      {
+        "id": "ln-k5b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali malamu\" mean?",
+        "questionFr": "Que veut dire « Nazali malamu » ?",
+        "correctAnswer": "I am well",
+        "options": [
+          "I am well",
+          "Fever",
+          "Sickness",
+          "I am not well"
+        ],
+        "correctAnswerFr": "Je vais bien",
+        "optionsFr": [
+          "Je vais bien",
+          "Fièvre",
+          "Maladie",
+          "Je ne vais pas bien"
+        ],
+        "explain": "\"Nazali malamu\" = I am well.",
+        "explainFr": "« Nazali malamu » = Je vais bien."
+      },
+      {
+        "id": "ln-k5b6-q18",
+        "type": "type-answer",
+        "question": "Type \"Sickness\" in Lingala",
+        "questionFr": "Écris « Maladie » en lingala",
+        "correctAnswer": "Bokono",
+        "explain": "\"Bokono\" = Sickness.",
+        "explainFr": "« Bokono » = Maladie."
+      },
+      {
+        "id": "ln-k5b6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali kobeta ngai\" mean?",
+        "questionFr": "Que veut dire « Ezali kobeta ngai » ?",
+        "correctAnswer": "It hurts me",
+        "options": [
+          "It hurts me",
+          "I feel better now",
+          "Get well soon",
+          "Come and see me"
+        ],
+        "correctAnswerFr": "Ça me fait mal",
+        "optionsFr": [
+          "Ça me fait mal",
+          "Je vais mieux maintenant",
+          "Bon rétablissement",
+          "Viens me voir"
+        ],
+        "explain": "\"Ezali kobeta ngai\" = It hurts me.",
+        "explainFr": "« Ezali kobeta ngai » = Ça me fait mal."
+      },
+      {
+        "id": "ln-k5b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I fell down\" in Lingala?",
+        "questionFr": "Comment dit-on « Je suis tombé » en lingala ?",
+        "correctAnswer": "Nakweyi",
+        "options": [
+          "Libumu",
+          "Nakweyi",
+          "Wapi ezali kobeta yo?",
+          "Moto ezali kobeta ngai"
+        ],
+        "explain": "\"Nakweyi\" = I fell down.",
+        "explainFr": "« Nakweyi » = Je suis tombé."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5b-7",
+    "stageId": "lingala-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The health test",
+    "titleFr": "L'épreuve de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5b7-q1",
+        "type": "multiple-choice",
+        "question": "The health test. Your belly hurts. Tell the doctor.",
+        "questionFr": "L'épreuve de la santé. Tu as mal au ventre. Dis-le au médecin.",
+        "correctAnswer": "Libumu ezali kobeta ngai",
+        "options": [
+          "Libumu ezali kobeta ngai",
+          "Moto ezali kobeta ngai",
+          "Nazali malamu",
+          "Nalembi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Wapi ezali kobeta yo?"
+        }
+      },
+      {
+        "id": "ln-k5b7-m1",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Simba moto na yo.\"",
+        "questionFr": "Fais ce que dit Esengo : « Simba moto na yo. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Mama checks: feel your head.",
+        "explainFr": "Maman vérifie : touche ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Simba moto na yo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k5b7-m2",
+        "type": "multiple-choice",
+        "question": "Esengo asks \"Nzoto ezali malamu?\" You feel fine. What do you say?",
+        "questionFr": "Esengo demande « Nzoto ezali malamu ? » Tu vas bien. Que dis-tu ?",
+        "correctAnswer": "Nazali malamu",
+        "options": [
+          "Nazali malamu",
+          "Nazali malamu te",
+          "Nalembi",
+          "Bokono"
+        ]
+      },
+      {
+        "id": "ln-k5b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am well\" in Lingala?",
+        "questionFr": "Comment dit-on « Je vais bien » en lingala ?",
+        "correctAnswer": "Nazali malamu",
+        "options": [
+          "Nazali malamu",
+          "Nazali malamu te",
+          "Nzoto",
+          "Bokono"
+        ],
+        "explain": "\"Nazali malamu\" = I am well.",
+        "explainFr": "« Nazali malamu » = Je vais bien."
+      },
+      {
+        "id": "ln-k5b7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Lingala?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en lingala ?",
+        "correctAnswer": "Nalembi",
+        "options": [
+          "Nalembi",
+          "Nazali malamu",
+          "Molunge ya nzoto",
+          "Nzoto"
+        ],
+        "explain": "\"Nalembi\" = I am tired.",
+        "explainFr": "« Nalembi » = Je suis fatigué."
+      },
+      {
+        "id": "ln-k5b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Libumu\" mean?",
+        "questionFr": "Que veut dire « Libumu » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "My head hurts",
+          "Pain",
+          "Belly",
+          "I fell down"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Douleur",
+          "Ventre",
+          "Je suis tombé"
+        ],
+        "explain": "\"Libumu\" = Belly.",
+        "explainFr": "« Libumu » = Ventre."
+      },
+      {
+        "id": "ln-k5b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Molunge ya nzoto\" mean?",
+        "questionFr": "Que veut dire « Molunge ya nzoto » ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "Fever",
+          "I am tired",
+          "Sickness",
+          "I am well"
+        ],
+        "correctAnswerFr": "Fièvre",
+        "optionsFr": [
+          "Fièvre",
+          "Je suis fatigué",
+          "Maladie",
+          "Je vais bien"
+        ],
+        "explain": "\"Molunge ya nzoto\" = heat of the body: fever (often malaria).",
+        "explainFr": "« Molunge ya nzoto » = chaleur du corps : la fièvre (souvent le paludisme)."
+      },
+      {
+        "id": "ln-k5b7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Wapi ezali kobeta yo? Lakisa ngai.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Wapi ezali kobeta yo? Lakisa ngai. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "The doctor asks where it hurts: the belly.",
+        "explainFr": "Le médecin demande où ça fait mal : le ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Wapi ezali kobeta yo? Lakisa ngai.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k5b7-m8",
+        "type": "type-answer",
+        "question": "Type \"Pain\" in Lingala",
+        "questionFr": "Écris « Douleur » en lingala",
+        "correctAnswer": "Pasi",
+        "explain": "\"Pasi\" = Pain.",
+        "explainFr": "« Pasi » = Douleur."
+      },
+      {
+        "id": "ln-k5b7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Nakweyi\" mean?",
+        "questionFr": "Que veut dire « Nakweyi » ?",
+        "correctAnswer": "I fell down",
+        "options": [
+          "I fell down",
+          "Belly",
+          "Pain",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "Je suis tombé",
+        "optionsFr": [
+          "Je suis tombé",
+          "Ventre",
+          "Douleur",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Nakweyi\" = I fell down.",
+        "explainFr": "« Nakweyi » = Je suis tombé."
+      },
+      {
+        "id": "ln-k5b7-m10",
+        "type": "multiple-choice",
+        "question": "You have a high fever. Where do you go?",
+        "questionFr": "Tu as une forte fièvre. Où vas-tu ?",
+        "correctAnswer": "Lopitalo",
+        "options": [
+          "Lopitalo",
+          "Zando",
+          "Eteyelo",
+          "Kuku"
+        ]
+      },
+      {
+        "id": "ln-k5b7-m11",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Mela nkisi oyo mbala misato na mokolo.\" What must you do?",
+        "questionFr": "Le médecin : « Mela nkisi oyo mbala misato na mokolo. » Que dois-tu faire ?",
+        "correctAnswer": "Take this medicine three times a day",
+        "options": [
+          "Take this medicine three times a day",
+          "Eat three times a day",
+          "Come back in three days",
+          "Sleep for three days"
+        ],
+        "correctAnswerFr": "Prendre ce médicament trois fois par jour",
+        "optionsFr": [
+          "Prendre ce médicament trois fois par jour",
+          "Manger trois fois par jour",
+          "Revenir dans trois jours",
+          "Dormir trois jours"
+        ],
+        "explain": "\"Mbala misato\" = three times (mbala = a time, and also a tuber); \"na mokolo\" = a day.",
+        "explainFr": "« Mbala misato » = trois fois (mbala = une fois, et aussi un tubercule) ; « na mokolo » = par jour."
+      },
+      {
+        "id": "ln-k5b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Lingala?",
+        "questionFr": "Comment dit-on « Ventre » en lingala ?",
+        "correctAnswer": "Libumu",
+        "options": [
+          "Libumu ezali kobeta ngai",
+          "Moto ezali kobeta ngai",
+          "Nakweyi",
+          "Libumu"
+        ],
+        "explain": "\"Libumu\" = Belly.",
+        "explainFr": "« Libumu » = Ventre."
+      },
+      {
+        "id": "ln-k5b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"I feel better now\" in Lingala?",
+        "questionFr": "Comment dit-on « Je vais mieux maintenant » en lingala ?",
+        "correctAnswer": "Nazali malamu sikoyo",
+        "options": [
+          "Yaka kotala ngai",
+          "Nzoto kolongonu",
+          "Nazali malamu sikoyo",
+          "Nzambe apesa yo makasi"
+        ],
+        "explain": "\"Nazali malamu sikoyo\" = I feel better now.",
+        "explainFr": "« Nazali malamu sikoyo » = Je vais mieux maintenant."
+      },
+      {
+        "id": "ln-k5b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It hurts me\" in Lingala?",
+        "questionFr": "Comment dit-on « Ça me fait mal » en lingala ?",
+        "correctAnswer": "Ezali kobeta ngai",
+        "options": [
+          "Nzambe apesa yo makasi",
+          "Nzoto kolongonu",
+          "Ezali kobeta ngai",
+          "Nazali malamu sikoyo"
+        ],
+        "explain": "\"Ezali kobeta ngai\" = It hurts me.",
+        "explainFr": "« Ezali kobeta ngai » = Ça me fait mal."
+      },
+      {
+        "id": "ln-k5b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali kobeta ngai\" mean?",
+        "questionFr": "Que veut dire « Ezali kobeta ngai » ?",
+        "correctAnswer": "It hurts me",
+        "options": [
+          "It hurts me",
+          "I feel better now",
+          "Get well soon",
+          "Come and see me"
+        ],
+        "correctAnswerFr": "Ça me fait mal",
+        "optionsFr": [
+          "Ça me fait mal",
+          "Je vais mieux maintenant",
+          "Bon rétablissement",
+          "Viens me voir"
+        ],
+        "explain": "\"Ezali kobeta ngai\" = It hurts me.",
+        "explainFr": "« Ezali kobeta ngai » = Ça me fait mal."
+      },
+      {
+        "id": "ln-k5b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Lingala?",
+        "questionFr": "Comment dit-on « Médicament » en lingala ?",
+        "correctAnswer": "Nkisi",
+        "options": [
+          "Mokoni",
+          "Nkisi",
+          "Mela nkisi",
+          "Lopitalo"
+        ],
+        "explain": "\"Nkisi\" = Medicine.",
+        "explainFr": "« Nkisi » = Médicament."
+      },
+      {
+        "id": "ln-k5b7-m17",
+        "type": "multiple-choice",
+        "question": "Three days later Kiese smiles: \"Nazali malamu sikoyo!\" How is he?",
+        "questionFr": "Trois jours plus tard Kiese sourit : « Nazali malamu sikoyo ! » Comment va-t-il ?",
+        "correctAnswer": "Better",
+        "options": [
+          "Better",
+          "Worse",
+          "Hungry",
+          "Lost"
+        ],
+        "correctAnswerFr": "Mieux",
+        "optionsFr": [
+          "Mieux",
+          "Plus mal",
+          "Il a faim",
+          "Perdu"
+        ]
+      },
+      {
+        "id": "ln-k5b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Mokoni\" mean?",
+        "questionFr": "Que veut dire « Mokoni » ?",
+        "correctAnswer": "Sick person, patient",
+        "options": [
+          "Take the medicine",
+          "Sick person, patient",
+          "Rest",
+          "Doctor, healer"
+        ],
+        "correctAnswerFr": "Malade, patient",
+        "optionsFr": [
+          "Prends le médicament",
+          "Malade, patient",
+          "Repose-toi",
+          "Médecin, guérisseur"
+        ],
+        "explain": "\"Mokoni\" = Sick person, patient.",
+        "explainFr": "« Mokoni » = Malade, patient."
+      },
+      {
+        "id": "ln-k5b7-q20",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Obatelaka nzoto na yo malamu!\" What does he say?",
+        "questionFr": "Le médecin : « Obatelaka nzoto na yo malamu ! » Que dit-il ?",
+        "correctAnswer": "You take good care of yourself!",
+        "options": [
+          "You take good care of yourself!",
+          "You are very sick!",
+          "Go to the market!",
+          "Buy a shirt!"
+        ],
+        "correctAnswerFr": "Tu prends bien soin de toi !",
+        "optionsFr": [
+          "Tu prends bien soin de toi !",
+          "Tu es très malade !",
+          "Va au marché !",
+          "Achète une chemise !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Obatelaka nzoto na yo malamu!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k5c-1",
+    "stageId": "lingala-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Bisi, wewa: getting around",
+    "titleFr": "Bisi, wewa : se déplacer",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5c1-q1",
+        "type": "multiple-choice",
+        "question": "A conductor shouts \"Zando! Zando!\" from a minibus. What is the minibus called?",
+        "questionFr": "Un receveur crie « Zando ! Zando ! » depuis un minibus. Comment ça se dit ?",
+        "correctAnswer": "Bisi",
+        "options": [
+          "Bisi",
+          "Wewa",
+          "Motuka",
+          "Nzela"
+        ]
+      },
+      {
+        "id": "ln-k5c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Bisi\" mean?",
+        "questionFr": "Que veut dire « Bisi » ?",
+        "correctAnswer": "Bus, minibus",
+        "options": [
+          "Road, way",
+          "Bus, minibus",
+          "Motorbike taxi",
+          "Truck"
+        ],
+        "correctAnswerFr": "Bus, minibus",
+        "optionsFr": [
+          "Route, chemin",
+          "Bus, minibus",
+          "Moto-taxi",
+          "Camion"
+        ],
+        "explain": "\"Bisi\" = bus: Kinshasa's minibuses are packed, and a conductor shouts where they go.",
+        "explainFr": "« Bisi » = bus : les minibus de Kinshasa sont pleins, et un receveur crie la destination."
+      },
+      {
+        "id": "ln-k5c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Motuka\" mean?",
+        "questionFr": "Que veut dire « Motuka » ?",
+        "correctAnswer": "Car",
+        "options": [
+          "Bus, minibus",
+          "Journey, trip",
+          "Car",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Voiture",
+        "optionsFr": [
+          "Bus, minibus",
+          "Voyage",
+          "Voiture",
+          "Route, chemin"
+        ],
+        "explain": "\"Motuka\" = Car.",
+        "explainFr": "« Motuka » = Voiture."
+      },
+      {
+        "id": "ln-k5c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Wewa\" mean?",
+        "questionFr": "Que veut dire « Wewa » ?",
+        "correctAnswer": "Motorbike taxi",
+        "options": [
+          "Motorbike taxi",
+          "Journey, trip",
+          "Truck",
+          "Bus, minibus"
+        ],
+        "correctAnswerFr": "Moto-taxi",
+        "optionsFr": [
+          "Moto-taxi",
+          "Voyage",
+          "Camion",
+          "Bus, minibus"
+        ],
+        "explain": "\"Wewa\" = Motorbike taxi.",
+        "explainFr": "« Wewa » = Moto-taxi."
+      },
+      {
+        "id": "ln-k5c1-q5",
+        "type": "multiple-choice",
+        "question": "Show Kiese the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kiese. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Esika ya bisi\" = the bus stop, on the right.",
+        "explainFr": "« Esika ya bisi » = l'arrêt de bus, à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Esika ya bisi ezali na loboko ya mobali."
+        }
+      },
+      {
+        "id": "ln-k5c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kamio\" mean?",
+        "questionFr": "Que veut dire « Kamio » ?",
+        "correctAnswer": "Truck",
+        "options": [
+          "Motorbike taxi",
+          "Journey, trip",
+          "Car",
+          "Truck"
+        ],
+        "correctAnswerFr": "Camion",
+        "optionsFr": [
+          "Moto-taxi",
+          "Voyage",
+          "Voiture",
+          "Camion"
+        ],
+        "explain": "\"Kamio\" = Truck.",
+        "explainFr": "« Kamio » = Camion."
+      },
+      {
+        "id": "ln-k5c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nzela\" mean?",
+        "questionFr": "Que veut dire « Nzela » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Journey, trip",
+          "Bus, minibus",
+          "Motorbike taxi",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Voyage",
+          "Bus, minibus",
+          "Moto-taxi",
+          "Route, chemin"
+        ],
+        "explain": "\"Nzela\" = Road, way.",
+        "explainFr": "« Nzela » = Route, chemin."
+      },
+      {
+        "id": "ln-k5c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mobembo\" mean?",
+        "questionFr": "Que veut dire « Mobembo » ?",
+        "correctAnswer": "Journey, trip",
+        "options": [
+          "Car",
+          "Journey, trip",
+          "Bus, minibus",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voiture",
+          "Voyage",
+          "Bus, minibus",
+          "Route, chemin"
+        ],
+        "explain": "\"Mobembo\" = Journey, trip.",
+        "explainFr": "« Mobembo » = Voyage."
+      },
+      {
+        "id": "ln-k5c1-q9",
+        "type": "multiple-choice",
+        "question": "You are late and the road is jammed. What is quickest?",
+        "questionFr": "Tu es en retard et la route est bouchée. Le plus rapide ?",
+        "correctAnswer": "Wewa",
+        "options": [
+          "Wewa",
+          "Kamio",
+          "Bisi",
+          "Lokolo"
+        ]
+      },
+      {
+        "id": "ln-k5c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Lingala",
+        "questionFr": "Écris « Voiture » en lingala",
+        "correctAnswer": "Motuka",
+        "explain": "\"Motuka\" = Car.",
+        "explainFr": "« Motuka » = Voiture."
+      },
+      {
+        "id": "ln-k5c1-q11",
+        "type": "type-answer",
+        "question": "Type \"Motorbike taxi\" in Lingala",
+        "questionFr": "Écris « Moto-taxi » en lingala",
+        "correctAnswer": "Wewa",
+        "explain": "\"Wewa\" = Motorbike taxi.",
+        "explainFr": "« Wewa » = Moto-taxi."
+      },
+      {
+        "id": "ln-k5c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bus, minibus\" in Lingala?",
+        "questionFr": "Comment dit-on « Bus, minibus » en lingala ?",
+        "correctAnswer": "Bisi",
+        "options": [
+          "Mobembo",
+          "Wewa",
+          "Bisi",
+          "Kamio"
+        ],
+        "explain": "\"Bisi\" = bus: Kinshasa's minibuses are packed, and a conductor shouts where they go.",
+        "explainFr": "« Bisi » = bus : les minibus de Kinshasa sont pleins, et un receveur crie la destination."
+      },
+      {
+        "id": "ln-k5c1-q13",
+        "type": "multiple-choice",
+        "question": "Show Kiese the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kiese. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Tii na zando\" = up to the market: go straight on.",
+        "explainFr": "« Tii na zando » = jusqu'au marché : tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Landa nzela, kende sembo tii na zando."
+        }
+      },
+      {
+        "id": "ln-k5c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Bus, minibus\" in Lingala",
+        "questionFr": "Écris « Bus, minibus » en lingala",
+        "correctAnswer": "Bisi",
+        "explain": "\"Bisi\" = bus: Kinshasa's minibuses are packed, and a conductor shouts where they go.",
+        "explainFr": "« Bisi » = bus : les minibus de Kinshasa sont pleins, et un receveur crie la destination."
+      },
+      {
+        "id": "ln-k5c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Lingala?",
+        "questionFr": "Comment dit-on « Route, chemin » en lingala ?",
+        "correctAnswer": "Nzela",
+        "options": [
+          "Nzela",
+          "Kamio",
+          "Bisi",
+          "Wewa"
+        ],
+        "explain": "\"Nzela\" = Road, way.",
+        "explainFr": "« Nzela » = Route, chemin."
+      },
+      {
+        "id": "ln-k5c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey, trip\" in Lingala?",
+        "questionFr": "Comment dit-on « Voyage » en lingala ?",
+        "correctAnswer": "Mobembo",
+        "options": [
+          "Motuka",
+          "Mobembo",
+          "Wewa",
+          "Kamio"
+        ],
+        "explain": "\"Mobembo\" = Journey, trip.",
+        "explainFr": "« Mobembo » = Voyage."
+      },
+      {
+        "id": "ln-k5c1-q17",
+        "type": "multiple-choice",
+        "question": "\"Mobembo\" means ...?",
+        "questionFr": "« Mobembo » veut dire ... ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "Journey",
+          "Car",
+          "Road",
+          "Market"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Route",
+          "Marché"
+        ]
+      },
+      {
+        "id": "ln-k5c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Truck\" in Lingala?",
+        "questionFr": "Comment dit-on « Camion » en lingala ?",
+        "correctAnswer": "Kamio",
+        "options": [
+          "Wewa",
+          "Motuka",
+          "Bisi",
+          "Kamio"
+        ],
+        "explain": "\"Kamio\" = Truck.",
+        "explainFr": "« Kamio » = Camion."
+      },
+      {
+        "id": "ln-k5c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Motorbike taxi\" in Lingala?",
+        "questionFr": "Comment dit-on « Moto-taxi » en lingala ?",
+        "correctAnswer": "Wewa",
+        "options": [
+          "Mobembo",
+          "Wewa",
+          "Bisi",
+          "Kamio"
+        ],
+        "explain": "\"Wewa\" = Motorbike taxi.",
+        "explainFr": "« Wewa » = Moto-taxi."
+      },
+      {
+        "id": "ln-k5c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car\" in Lingala?",
+        "questionFr": "Comment dit-on « Voiture » en lingala ?",
+        "correctAnswer": "Motuka",
+        "options": [
+          "Wewa",
+          "Motuka",
+          "Nzela",
+          "Bisi"
+        ],
+        "explain": "\"Motuka\" = Car.",
+        "explainFr": "« Motuka » = Voiture."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5c-2",
+    "stageId": "lingala-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Penepene, mosika: near and far",
+    "titleFr": "Penepene, mosika : près et loin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5c2-q1",
+        "type": "multiple-choice",
+        "question": "Koko's house is two minutes away. Esengo: \"Ezali penepene, kende na makolo.\" What should you do?",
+        "questionFr": "La maison de Koko est à deux minutes. Esengo : « Ezali penepene, kende na makolo. » Que dois-tu faire ?",
+        "correctAnswer": "Walk, it is near",
+        "options": [
+          "Walk, it is near",
+          "Take a bus",
+          "Wait",
+          "Go home"
+        ],
+        "correctAnswerFr": "Marcher, c'est près",
+        "optionsFr": [
+          "Marcher, c'est près",
+          "Prendre un bus",
+          "Attendre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "ln-k5c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali penepene\" mean?",
+        "questionFr": "Que veut dire « Ezali penepene » ?",
+        "correctAnswer": "It is near",
+        "options": [
+          "It is near",
+          "It will take long",
+          "Slowly",
+          "It is very far"
+        ],
+        "correctAnswerFr": "C'est près",
+        "optionsFr": [
+          "C'est près",
+          "Ça va prendre du temps",
+          "Doucement",
+          "C'est très loin"
+        ],
+        "explain": "\"Ezali penepene\" = It is near.",
+        "explainFr": "« Ezali penepene » = C'est près."
+      },
+      {
+        "id": "ln-k5c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali mosika mingi\" mean?",
+        "questionFr": "Que veut dire « Ezali mosika mingi » ?",
+        "correctAnswer": "It is very far",
+        "options": [
+          "It is near",
+          "It is very far",
+          "On foot",
+          "Quickly"
+        ],
+        "correctAnswerFr": "C'est très loin",
+        "optionsFr": [
+          "C'est près",
+          "C'est très loin",
+          "À pied",
+          "Vite"
+        ],
+        "explain": "\"Ezali mosika mingi\" = It is very far.",
+        "explainFr": "« Ezali mosika mingi » = C'est très loin."
+      },
+      {
+        "id": "ln-k5c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Na makolo\" mean?",
+        "questionFr": "Que veut dire « Na makolo » ?",
+        "correctAnswer": "On foot",
+        "options": [
+          "On foot",
+          "It will take long",
+          "Quickly",
+          "It is near"
+        ],
+        "correctAnswerFr": "À pied",
+        "optionsFr": [
+          "À pied",
+          "Ça va prendre du temps",
+          "Vite",
+          "C'est près"
+        ],
+        "explain": "\"Na makolo\" = with the feet: on foot.",
+        "explainFr": "« Na makolo » = avec les pieds : à pied."
+      },
+      {
+        "id": "ln-k5c2-q5",
+        "type": "multiple-choice",
+        "question": "Lubumbashi is far from Kinshasa. Which fits?",
+        "questionFr": "Lubumbashi est loin de Kinshasa. Lequel convient ?",
+        "correctAnswer": "Ezali mosika mingi",
+        "options": [
+          "Ezali mosika mingi",
+          "Ezali penepene",
+          "Na makolo",
+          "Noki"
+        ]
+      },
+      {
+        "id": "ln-k5c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ekozwa ntango\" mean?",
+        "questionFr": "Que veut dire « Ekozwa ntango » ?",
+        "correctAnswer": "It will take long",
+        "options": [
+          "Slowly",
+          "It will take long",
+          "Quickly",
+          "On foot"
+        ],
+        "correctAnswerFr": "Ça va prendre du temps",
+        "optionsFr": [
+          "Doucement",
+          "Ça va prendre du temps",
+          "Vite",
+          "À pied"
+        ],
+        "explain": "\"Ekozwa ntango\" = It will take long.",
+        "explainFr": "« Ekozwa ntango » = Ça va prendre du temps."
+      },
+      {
+        "id": "ln-k5c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Noki\" mean?",
+        "questionFr": "Que veut dire « Noki » ?",
+        "correctAnswer": "Quickly",
+        "options": [
+          "It is near",
+          "Quickly",
+          "It will take long",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Vite",
+        "optionsFr": [
+          "C'est près",
+          "Vite",
+          "Ça va prendre du temps",
+          "Doucement"
+        ],
+        "explain": "\"Noki\" = Quickly.",
+        "explainFr": "« Noki » = Vite."
+      },
+      {
+        "id": "ln-k5c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Malembe\" mean?",
+        "questionFr": "Que veut dire « Malembe » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "Slowly",
+          "It is near",
+          "Quickly",
+          "It will take long"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Doucement",
+          "C'est près",
+          "Vite",
+          "Ça va prendre du temps"
+        ],
+        "explain": "\"Malembe\" = Slowly.",
+        "explainFr": "« Malembe » = Doucement."
+      },
+      {
+        "id": "ln-k5c2-q9",
+        "type": "multiple-choice",
+        "question": "Show Kiese the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kiese. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Near: go left on foot.",
+        "explainFr": "Près : à gauche, à pied.",
+        "place": {
+          "kind": "road",
+          "line": "Ezali penepene. Kende na loboko ya mwasi na makolo."
+        }
+      },
+      {
+        "id": "ln-k5c2-q10",
+        "type": "type-answer",
+        "question": "Type \"It is very far\" in Lingala",
+        "questionFr": "Écris « C'est très loin » en lingala",
+        "correctAnswer": "Ezali mosika mingi",
+        "explain": "\"Ezali mosika mingi\" = It is very far.",
+        "explainFr": "« Ezali mosika mingi » = C'est très loin."
+      },
+      {
+        "id": "ln-k5c2-q11",
+        "type": "type-answer",
+        "question": "Type \"It is near\" in Lingala",
+        "questionFr": "Écris « C'est près » en lingala",
+        "correctAnswer": "Ezali penepene",
+        "explain": "\"Ezali penepene\" = It is near.",
+        "explainFr": "« Ezali penepene » = C'est près."
+      },
+      {
+        "id": "ln-k5c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is near\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est près » en lingala ?",
+        "correctAnswer": "Ezali penepene",
+        "options": [
+          "Malembe",
+          "Noki",
+          "Ezali mosika mingi",
+          "Ezali penepene"
+        ],
+        "explain": "\"Ezali penepene\" = It is near.",
+        "explainFr": "« Ezali penepene » = C'est près."
+      },
+      {
+        "id": "ln-k5c2-q13",
+        "type": "multiple-choice",
+        "question": "The wewa goes too fast. What do you say?",
+        "questionFr": "Le wewa va trop vite. Que dis-tu ?",
+        "correctAnswer": "Malembe! Malembe!",
+        "options": [
+          "Malembe! Malembe!",
+          "Noki! Noki!",
+          "Ekozwa ntango",
+          "Na makolo"
+        ]
+      },
+      {
+        "id": "ln-k5c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Lingala?",
+        "questionFr": "Comment dit-on « Doucement » en lingala ?",
+        "correctAnswer": "Malembe",
+        "options": [
+          "Malembe",
+          "Noki",
+          "Ezali penepene",
+          "Ezali mosika mingi"
+        ],
+        "explain": "\"Malembe\" = Slowly.",
+        "explainFr": "« Malembe » = Doucement."
+      },
+      {
+        "id": "ln-k5c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It will take long\" in Lingala?",
+        "questionFr": "Comment dit-on « Ça va prendre du temps » en lingala ?",
+        "correctAnswer": "Ekozwa ntango",
+        "options": [
+          "Ekozwa ntango",
+          "Ezali penepene",
+          "Noki",
+          "Malembe"
+        ],
+        "explain": "\"Ekozwa ntango\" = It will take long.",
+        "explainFr": "« Ekozwa ntango » = Ça va prendre du temps."
+      },
+      {
+        "id": "ln-k5c2-q16",
+        "type": "type-answer",
+        "question": "Type \"On foot\" in Lingala",
+        "questionFr": "Écris « À pied » en lingala",
+        "correctAnswer": "Na makolo",
+        "explain": "\"Na makolo\" = with the feet: on foot.",
+        "explainFr": "« Na makolo » = avec les pieds : à pied."
+      },
+      {
+        "id": "ln-k5c2-q17",
+        "type": "multiple-choice",
+        "question": "Show Kiese the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kiese. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Lost: turn back.",
+        "explainFr": "Perdu : fais demi-tour.",
+        "place": {
+          "kind": "road",
+          "line": "Obungi? Zonga sima."
+        }
+      },
+      {
+        "id": "ln-k5c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Quickly\" in Lingala?",
+        "questionFr": "Comment dit-on « Vite » en lingala ?",
+        "correctAnswer": "Noki",
+        "options": [
+          "Ezali mosika mingi",
+          "Ezali penepene",
+          "Malembe",
+          "Noki"
+        ],
+        "explain": "\"Noki\" = Quickly.",
+        "explainFr": "« Noki » = Vite."
+      },
+      {
+        "id": "ln-k5c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"On foot\" in Lingala?",
+        "questionFr": "Comment dit-on « À pied » en lingala ?",
+        "correctAnswer": "Na makolo",
+        "options": [
+          "Na makolo",
+          "Malembe",
+          "Ezali mosika mingi",
+          "Ezali penepene"
+        ],
+        "explain": "\"Na makolo\" = with the feet: on foot.",
+        "explainFr": "« Na makolo » = avec les pieds : à pied."
+      },
+      {
+        "id": "ln-k5c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is very far\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est très loin » en lingala ?",
+        "correctAnswer": "Ezali mosika mingi",
+        "options": [
+          "Ezali mosika mingi",
+          "Ezali penepene",
+          "Na makolo",
+          "Noki"
+        ],
+        "explain": "\"Ezali mosika mingi\" = It is very far.",
+        "explainFr": "« Ezali mosika mingi » = C'est très loin."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5c-3",
+    "stageId": "lingala-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Nakokita awa! On the bus",
+    "titleFr": "Nakokita awa ! Dans le bus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5c3-q1",
+        "type": "multiple-choice",
+        "question": "The bus reaches your stop. What do you say?",
+        "questionFr": "Le bus arrive à ton arrêt. Que dis-tu ?",
+        "correctAnswer": "Nakokita awa!",
+        "options": [
+          "Nakokita awa!",
+          "Zela ngai!",
+          "Noki!",
+          "Oyei malamu!"
+        ]
+      },
+      {
+        "id": "ln-k5c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nakokita awa\" mean?",
+        "questionFr": "Que veut dire « Nakokita awa » ?",
+        "correctAnswer": "I will get off here",
+        "options": [
+          "Fare",
+          "Place, stop",
+          "Here",
+          "I will get off here"
+        ],
+        "correctAnswerFr": "Je descends ici",
+        "optionsFr": [
+          "Le prix du trajet",
+          "Endroit, arrêt",
+          "Ici",
+          "Je descends ici"
+        ],
+        "explain": "\"Kokita\" = to get down: \"nakokita awa\" = I will get off here.",
+        "explainFr": "« Kokita » = descendre : « nakokita awa » = je descends ici."
+      },
+      {
+        "id": "ln-k5c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Telema awa\" mean?",
+        "questionFr": "Que veut dire « Telema awa » ?",
+        "correctAnswer": "Stop here",
+        "options": [
+          "Stop here",
+          "Place, stop",
+          "Wait for me",
+          "I will get off here"
+        ],
+        "correctAnswerFr": "Arrête-toi ici",
+        "optionsFr": [
+          "Arrête-toi ici",
+          "Endroit, arrêt",
+          "Attends-moi",
+          "Je descends ici"
+        ],
+        "explain": "\"Telema awa\" = Stop here.",
+        "explainFr": "« Telema awa » = Arrête-toi ici."
+      },
+      {
+        "id": "ln-k5c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zela ngai\" mean?",
+        "questionFr": "Que veut dire « Zela ngai » ?",
+        "correctAnswer": "Wait for me",
+        "options": [
+          "Here",
+          "Wait for me",
+          "Fare",
+          "Place, stop"
+        ],
+        "correctAnswerFr": "Attends-moi",
+        "optionsFr": [
+          "Ici",
+          "Attends-moi",
+          "Le prix du trajet",
+          "Endroit, arrêt"
+        ],
+        "explain": "\"Zela ngai\" = Wait for me.",
+        "explainFr": "« Zela ngai » = Attends-moi."
+      },
+      {
+        "id": "ln-k5c3-q5",
+        "type": "multiple-choice",
+        "question": "Kiese brought things for the shop and says: \"Mbongo ya motuka ezali falanga zomi.\" Pay with FC 10 notes.",
+        "questionFr": "Kiese a livré la boutique et dit : « Mbongo ya motuka ezali falanga zomi. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Mbongo ya motuka\" = the fare: ten francs.",
+        "explainFr": "« Mbongo ya motuka » = le prix du trajet : dix francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Mbongo ya motuka ezali falanga zomi.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k5c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mbongo ya motuka\" mean?",
+        "questionFr": "Que veut dire « Mbongo ya motuka » ?",
+        "correctAnswer": "Fare",
+        "options": [
+          "Fare",
+          "I will get off here",
+          "Wait for me",
+          "Place, stop"
+        ],
+        "correctAnswerFr": "Le prix du trajet",
+        "optionsFr": [
+          "Le prix du trajet",
+          "Je descends ici",
+          "Attends-moi",
+          "Endroit, arrêt"
+        ],
+        "explain": "\"Mbongo ya motuka\" = car money: the fare.",
+        "explainFr": "« Mbongo ya motuka » = l'argent de la voiture : le prix du trajet."
+      },
+      {
+        "id": "ln-k5c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Esika\" mean?",
+        "questionFr": "Que veut dire « Esika » ?",
+        "correctAnswer": "Place, stop",
+        "options": [
+          "Place, stop",
+          "Here",
+          "Wait for me",
+          "I will get off here"
+        ],
+        "correctAnswerFr": "Endroit, arrêt",
+        "optionsFr": [
+          "Endroit, arrêt",
+          "Ici",
+          "Attends-moi",
+          "Je descends ici"
+        ],
+        "explain": "\"Esika\" = Place, stop.",
+        "explainFr": "« Esika » = Endroit, arrêt."
+      },
+      {
+        "id": "ln-k5c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Awa\" mean?",
+        "questionFr": "Que veut dire « Awa » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Fare",
+          "Wait for me",
+          "Place, stop",
+          "Here"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Le prix du trajet",
+          "Attends-moi",
+          "Endroit, arrêt",
+          "Ici"
+        ],
+        "explain": "\"Awa\" = Here.",
+        "explainFr": "« Awa » = Ici."
+      },
+      {
+        "id": "ln-k5c3-q9",
+        "type": "multiple-choice",
+        "question": "You are running to the bus. What do you shout?",
+        "questionFr": "Tu cours vers le bus. Que cries-tu ?",
+        "correctAnswer": "Zela ngai!",
+        "options": [
+          "Zela ngai!",
+          "Nakokita awa!",
+          "Telema awa!",
+          "Ekozwa ntango!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Noki! Bisi ezali kokende!"
+        }
+      },
+      {
+        "id": "ln-k5c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare\" in Lingala?",
+        "questionFr": "Comment dit-on « Le prix du trajet » en lingala ?",
+        "correctAnswer": "Mbongo ya motuka",
+        "options": [
+          "Esika",
+          "Awa",
+          "Zela ngai",
+          "Mbongo ya motuka"
+        ],
+        "explain": "\"Mbongo ya motuka\" = car money: the fare.",
+        "explainFr": "« Mbongo ya motuka » = l'argent de la voiture : le prix du trajet."
+      },
+      {
+        "id": "ln-k5c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop here\" in Lingala?",
+        "questionFr": "Comment dit-on « Arrête-toi ici » en lingala ?",
+        "correctAnswer": "Telema awa",
+        "options": [
+          "Zela ngai",
+          "Telema awa",
+          "Nakokita awa",
+          "Mbongo ya motuka"
+        ],
+        "explain": "\"Telema awa\" = Stop here.",
+        "explainFr": "« Telema awa » = Arrête-toi ici."
+      },
+      {
+        "id": "ln-k5c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Stop here\" in Lingala",
+        "questionFr": "Écris « Arrête-toi ici » en lingala",
+        "correctAnswer": "Telema awa",
+        "explain": "\"Telema awa\" = Stop here.",
+        "explainFr": "« Telema awa » = Arrête-toi ici."
+      },
+      {
+        "id": "ln-k5c3-q13",
+        "type": "multiple-choice",
+        "question": "The wewa must stop at the gate. What do you say?",
+        "questionFr": "Le wewa doit s'arrêter au portail. Que dis-tu ?",
+        "correctAnswer": "Telema awa",
+        "options": [
+          "Telema awa",
+          "Kende sembo",
+          "Zela ngai",
+          "Noki"
+        ]
+      },
+      {
+        "id": "ln-k5c3-q14",
+        "type": "type-answer",
+        "question": "Type \"I will get off here\" in Lingala",
+        "questionFr": "Écris « Je descends ici » en lingala",
+        "correctAnswer": "Nakokita awa",
+        "explain": "\"Kokita\" = to get down: \"nakokita awa\" = I will get off here.",
+        "explainFr": "« Kokita » = descendre : « nakokita awa » = je descends ici."
+      },
+      {
+        "id": "ln-k5c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I will get off here\" in Lingala?",
+        "questionFr": "Comment dit-on « Je descends ici » en lingala ?",
+        "correctAnswer": "Nakokita awa",
+        "options": [
+          "Telema awa",
+          "Awa",
+          "Nakokita awa",
+          "Esika"
+        ],
+        "explain": "\"Kokita\" = to get down: \"nakokita awa\" = I will get off here.",
+        "explainFr": "« Kokita » = descendre : « nakokita awa » = je descends ici."
+      },
+      {
+        "id": "ln-k5c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Place, stop\" in Lingala?",
+        "questionFr": "Comment dit-on « Endroit, arrêt » en lingala ?",
+        "correctAnswer": "Esika",
+        "options": [
+          "Awa",
+          "Nakokita awa",
+          "Esika",
+          "Zela ngai"
+        ],
+        "explain": "\"Esika\" = Place, stop.",
+        "explainFr": "« Esika » = Endroit, arrêt."
+      },
+      {
+        "id": "ln-k5c3-q17",
+        "type": "multiple-choice",
+        "question": "Kiese brought things for the shop and says: \"Biso mibale, mbongo ya motuka ezali falanga ntuku mibale.\" Pay with FC 10 notes.",
+        "questionFr": "Kiese a livré la boutique et dit : « Biso mibale, mbongo ya motuka ezali falanga ntuku mibale. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Biso mibale\" = the two of us: twenty francs.",
+        "explainFr": "« Biso mibale » = nous deux : vingt francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Biso mibale, mbongo ya motuka ezali falanga ntuku mibale.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k5c3-q18",
+        "type": "type-answer",
+        "question": "Type \"Wait for me\" in Lingala",
+        "questionFr": "Écris « Attends-moi » en lingala",
+        "correctAnswer": "Zela ngai",
+        "explain": "\"Zela ngai\" = Wait for me.",
+        "explainFr": "« Zela ngai » = Attends-moi."
+      },
+      {
+        "id": "ln-k5c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait for me\" in Lingala?",
+        "questionFr": "Comment dit-on « Attends-moi » en lingala ?",
+        "correctAnswer": "Zela ngai",
+        "options": [
+          "Zela ngai",
+          "Telema awa",
+          "Awa",
+          "Nakokita awa"
+        ],
+        "explain": "\"Zela ngai\" = Wait for me.",
+        "explainFr": "« Zela ngai » = Attends-moi."
+      },
+      {
+        "id": "ln-k5c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Lingala?",
+        "questionFr": "Comment dit-on « Ici » en lingala ?",
+        "correctAnswer": "Awa",
+        "options": [
+          "Esika",
+          "Awa",
+          "Zela ngai",
+          "Nakokita awa"
+        ],
+        "explain": "\"Awa\" = Here.",
+        "explainFr": "« Awa » = Ici."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5c-4",
+    "stageId": "lingala-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Mobembo malamu, ozongi? Leaving and arriving",
+    "titleFr": "Mobembo malamu, ozongi ? Partir et arriver",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5c4-q1",
+        "type": "multiple-choice",
+        "question": "Kiese leaves for Lubumbashi. What do you say?",
+        "questionFr": "Kiese part pour Lubumbashi. Que dis-tu ?",
+        "correctAnswer": "Mobembo malamu",
+        "options": [
+          "Mobembo malamu",
+          "Bozongi malamu",
+          "Nazongi",
+          "Telema"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Nazali kokende na Lubumbashi!",
+          "wave": true,
+          "reply": "Matondi!"
+        }
+      },
+      {
+        "id": "ln-k5c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mobembo malamu\" mean?",
+        "questionFr": "Que veut dire « Mobembo malamu » ?",
+        "correctAnswer": "Safe journey",
+        "options": [
+          "Welcome back (to many)",
+          "Village, home country",
+          "I am back",
+          "Safe journey"
+        ],
+        "correctAnswerFr": "Bon voyage",
+        "optionsFr": [
+          "Bon retour",
+          "Village, pays",
+          "Je suis rentré",
+          "Bon voyage"
+        ],
+        "explain": "\"Mobembo malamu\" = Safe journey.",
+        "explainFr": "« Mobembo malamu » = Bon voyage."
+      },
+      {
+        "id": "ln-k5c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bozongi malamu\" mean?",
+        "questionFr": "Que veut dire « Bozongi malamu » ?",
+        "correctAnswer": "Welcome back (to many)",
+        "options": [
+          "Safe journey",
+          "You are back?",
+          "Welcome back (to many)",
+          "Village, home country"
+        ],
+        "correctAnswerFr": "Bon retour",
+        "optionsFr": [
+          "Bon voyage",
+          "Tu es rentré ?",
+          "Bon retour",
+          "Village, pays"
+        ],
+        "explain": "\"Bozongi malamu\" = Welcome back (to many).",
+        "explainFr": "« Bozongi malamu » = Bon retour."
+      },
+      {
+        "id": "ln-k5c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ozongi?\" mean?",
+        "questionFr": "Que veut dire « Ozongi? » ?",
+        "correctAnswer": "You are back?",
+        "options": [
+          "I am back",
+          "Town, city",
+          "You are back?",
+          "Village, home country"
+        ],
+        "correctAnswerFr": "Tu es rentré ?",
+        "optionsFr": [
+          "Je suis rentré",
+          "Ville",
+          "Tu es rentré ?",
+          "Village, pays"
+        ],
+        "explain": "\"Ozongi?\" = you are back? A warm welcome home. Answer \"Iyo, nazongi\".",
+        "explainFr": "« Ozongi ? » = tu es rentré ? Un bon accueil. Réponds « Iyo, nazongi »."
+      },
+      {
+        "id": "ln-k5c4-q5",
+        "type": "multiple-choice",
+        "question": "Kiese comes back. Mama says \"Ozongi?\" What does he answer?",
+        "questionFr": "Kiese revient. Maman dit « Ozongi ? » Que répond-il ?",
+        "correctAnswer": "Iyo, nazongi",
+        "options": [
+          "Iyo, nazongi",
+          "Te, nakokita awa",
+          "Mobembo malamu",
+          "Zela ngai"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ozongi?",
+          "wave": true,
+          "reply": "Iyo, nazongi!"
+        }
+      },
+      {
+        "id": "ln-k5c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nazongi\" mean?",
+        "questionFr": "Que veut dire « Nazongi » ?",
+        "correctAnswer": "I am back",
+        "options": [
+          "Safe journey",
+          "Village, home country",
+          "I am back",
+          "Town, city"
+        ],
+        "correctAnswerFr": "Je suis rentré",
+        "optionsFr": [
+          "Bon voyage",
+          "Village, pays",
+          "Je suis rentré",
+          "Ville"
+        ],
+        "explain": "\"Nazongi\" = I am back.",
+        "explainFr": "« Nazongi » = Je suis rentré."
+      },
+      {
+        "id": "ln-k5c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Engumba\" mean?",
+        "questionFr": "Que veut dire « Engumba » ?",
+        "correctAnswer": "Town, city",
+        "options": [
+          "Safe journey",
+          "Village, home country",
+          "I am back",
+          "Town, city"
+        ],
+        "correctAnswerFr": "Ville",
+        "optionsFr": [
+          "Bon voyage",
+          "Village, pays",
+          "Je suis rentré",
+          "Ville"
+        ],
+        "explain": "\"Engumba\" = Town, city.",
+        "explainFr": "« Engumba » = Ville."
+      },
+      {
+        "id": "ln-k5c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mboka\" mean?",
+        "questionFr": "Que veut dire « Mboka » ?",
+        "correctAnswer": "Village, home country",
+        "options": [
+          "You are back?",
+          "Town, city",
+          "Village, home country",
+          "I am back"
+        ],
+        "correctAnswerFr": "Village, pays",
+        "optionsFr": [
+          "Tu es rentré ?",
+          "Ville",
+          "Village, pays",
+          "Je suis rentré"
+        ],
+        "explain": "\"Mboka\" = village, home place, and country.",
+        "explainFr": "« Mboka » = village, chez soi, et pays."
+      },
+      {
+        "id": "ln-k5c4-q9",
+        "type": "multiple-choice",
+        "question": "Kinshasa is a big ...?",
+        "questionFr": "Kinshasa est une grande ... ?",
+        "correctAnswer": "Engumba",
+        "options": [
+          "Engumba",
+          "Mboka",
+          "Nzela",
+          "Esika"
+        ]
+      },
+      {
+        "id": "ln-k5c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Welcome back (to many)\" in Lingala",
+        "questionFr": "Écris « Bon retour » en lingala",
+        "correctAnswer": "Bozongi malamu",
+        "explain": "\"Bozongi malamu\" = Welcome back (to many).",
+        "explainFr": "« Bozongi malamu » = Bon retour."
+      },
+      {
+        "id": "ln-k5c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town, city\" in Lingala?",
+        "questionFr": "Comment dit-on « Ville » en lingala ?",
+        "correctAnswer": "Engumba",
+        "options": [
+          "Engumba",
+          "Mobembo malamu",
+          "Bozongi malamu",
+          "Ozongi?"
+        ],
+        "explain": "\"Engumba\" = Town, city.",
+        "explainFr": "« Engumba » = Ville."
+      },
+      {
+        "id": "ln-k5c4-q12",
+        "type": "type-answer",
+        "question": "Type \"You are back?\" in Lingala",
+        "questionFr": "Écris « Tu es rentré ? » en lingala",
+        "correctAnswer": "Ozongi",
+        "explain": "\"Ozongi?\" = you are back? A warm welcome home. Answer \"Iyo, nazongi\".",
+        "explainFr": "« Ozongi ? » = tu es rentré ? Un bon accueil. Réponds « Iyo, nazongi »."
+      },
+      {
+        "id": "ln-k5c4-q13",
+        "type": "multiple-choice",
+        "question": "Show Kiese the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kiese. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The village road: right.",
+        "explainFr": "La route du village : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Nzela ya mboka, kende na loboko ya mobali."
+        }
+      },
+      {
+        "id": "ln-k5c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Village, home country\" in Lingala?",
+        "questionFr": "Comment dit-on « Village, pays » en lingala ?",
+        "correctAnswer": "Mboka",
+        "options": [
+          "Bozongi malamu",
+          "Mobembo malamu",
+          "Engumba",
+          "Mboka"
+        ],
+        "explain": "\"Mboka\" = village, home place, and country.",
+        "explainFr": "« Mboka » = village, chez soi, et pays."
+      },
+      {
+        "id": "ln-k5c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"You are back?\" in Lingala?",
+        "questionFr": "Comment dit-on « Tu es rentré ? » en lingala ?",
+        "correctAnswer": "Ozongi?",
+        "options": [
+          "Mobembo malamu",
+          "Ozongi?",
+          "Nazongi",
+          "Bozongi malamu"
+        ],
+        "explain": "\"Ozongi?\" = you are back? A warm welcome home. Answer \"Iyo, nazongi\".",
+        "explainFr": "« Ozongi ? » = tu es rentré ? Un bon accueil. Réponds « Iyo, nazongi »."
+      },
+      {
+        "id": "ln-k5c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am back\" in Lingala?",
+        "questionFr": "Comment dit-on « Je suis rentré » en lingala ?",
+        "correctAnswer": "Nazongi",
+        "options": [
+          "Mboka",
+          "Bozongi malamu",
+          "Nazongi",
+          "Mobembo malamu"
+        ],
+        "explain": "\"Nazongi\" = I am back.",
+        "explainFr": "« Nazongi » = Je suis rentré."
+      },
+      {
+        "id": "ln-k5c4-q17",
+        "type": "type-answer",
+        "question": "Wish someone a safe journey.",
+        "questionFr": "Souhaite bon voyage.",
+        "correctAnswer": "Mobembo malamu"
+      },
+      {
+        "id": "ln-k5c4-q18",
+        "type": "type-answer",
+        "question": "Type \"Safe journey\" in Lingala",
+        "questionFr": "Écris « Bon voyage » en lingala",
+        "correctAnswer": "Mobembo malamu",
+        "explain": "\"Mobembo malamu\" = Safe journey.",
+        "explainFr": "« Mobembo malamu » = Bon voyage."
+      },
+      {
+        "id": "ln-k5c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back (to many)\" in Lingala?",
+        "questionFr": "Comment dit-on « Bon retour » en lingala ?",
+        "correctAnswer": "Bozongi malamu",
+        "options": [
+          "Bozongi malamu",
+          "Ozongi?",
+          "Nazongi",
+          "Mboka"
+        ],
+        "explain": "\"Bozongi malamu\" = Welcome back (to many).",
+        "explainFr": "« Bozongi malamu » = Bon retour."
+      },
+      {
+        "id": "ln-k5c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Safe journey\" in Lingala?",
+        "questionFr": "Comment dit-on « Bon voyage » en lingala ?",
+        "correctAnswer": "Mobembo malamu",
+        "options": [
+          "Engumba",
+          "Mobembo malamu",
+          "Bozongi malamu",
+          "Ozongi?"
+        ],
+        "explain": "\"Mobembo malamu\" = Safe journey.",
+        "explainFr": "« Mobembo malamu » = Bon voyage."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5c-5",
+    "stageId": "lingala-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the travel chest",
+    "titleFr": "Révision : le coffre du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Zela ngai\" mean?",
+        "questionFr": "Que veut dire « Zela ngai » ?",
+        "correctAnswer": "Wait for me",
+        "options": [
+          "Here",
+          "Wait for me",
+          "Fare",
+          "Place, stop"
+        ],
+        "correctAnswerFr": "Attends-moi",
+        "optionsFr": [
+          "Ici",
+          "Attends-moi",
+          "Le prix du trajet",
+          "Endroit, arrêt"
+        ],
+        "explain": "\"Zela ngai\" = Wait for me.",
+        "explainFr": "« Zela ngai » = Attends-moi."
+      },
+      {
+        "id": "ln-k5c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare\" in Lingala?",
+        "questionFr": "Comment dit-on « Le prix du trajet » en lingala ?",
+        "correctAnswer": "Mbongo ya motuka",
+        "options": [
+          "Esika",
+          "Awa",
+          "Zela ngai",
+          "Mbongo ya motuka"
+        ],
+        "explain": "\"Mbongo ya motuka\" = car money: the fare.",
+        "explainFr": "« Mbongo ya motuka » = l'argent de la voiture : le prix du trajet."
+      },
+      {
+        "id": "ln-k5c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Esika\" mean?",
+        "questionFr": "Que veut dire « Esika » ?",
+        "correctAnswer": "Place, stop",
+        "options": [
+          "Place, stop",
+          "Here",
+          "Wait for me",
+          "I will get off here"
+        ],
+        "correctAnswerFr": "Endroit, arrêt",
+        "optionsFr": [
+          "Endroit, arrêt",
+          "Ici",
+          "Attends-moi",
+          "Je descends ici"
+        ],
+        "explain": "\"Esika\" = Place, stop.",
+        "explainFr": "« Esika » = Endroit, arrêt."
+      },
+      {
+        "id": "ln-k5c5-q4",
+        "type": "type-answer",
+        "question": "Type \"You are back?\" in Lingala",
+        "questionFr": "Écris « Tu es rentré ? » en lingala",
+        "correctAnswer": "Ozongi",
+        "explain": "\"Ozongi?\" = you are back? A warm welcome home. Answer \"Iyo, nazongi\".",
+        "explainFr": "« Ozongi ? » = tu es rentré ? Un bon accueil. Réponds « Iyo, nazongi »."
+      },
+      {
+        "id": "ln-k5c5-q5",
+        "type": "type-answer",
+        "question": "Wish someone a safe journey.",
+        "questionFr": "Souhaite bon voyage.",
+        "correctAnswer": "Mobembo malamu"
+      },
+      {
+        "id": "ln-k5c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey, trip\" in Lingala?",
+        "questionFr": "Comment dit-on « Voyage » en lingala ?",
+        "correctAnswer": "Mobembo",
+        "options": [
+          "Motuka",
+          "Mobembo",
+          "Wewa",
+          "Kamio"
+        ],
+        "explain": "\"Mobembo\" = Journey, trip.",
+        "explainFr": "« Mobembo » = Voyage."
+      },
+      {
+        "id": "ln-k5c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mbongo ya motuka\" mean?",
+        "questionFr": "Que veut dire « Mbongo ya motuka » ?",
+        "correctAnswer": "Fare",
+        "options": [
+          "Fare",
+          "I will get off here",
+          "Wait for me",
+          "Place, stop"
+        ],
+        "correctAnswerFr": "Le prix du trajet",
+        "optionsFr": [
+          "Le prix du trajet",
+          "Je descends ici",
+          "Attends-moi",
+          "Endroit, arrêt"
+        ],
+        "explain": "\"Mbongo ya motuka\" = car money: the fare.",
+        "explainFr": "« Mbongo ya motuka » = l'argent de la voiture : le prix du trajet."
+      },
+      {
+        "id": "ln-k5c5-q8",
+        "type": "multiple-choice",
+        "question": "Show Kiese the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kiese. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Near: go left on foot.",
+        "explainFr": "Près : à gauche, à pied.",
+        "place": {
+          "kind": "road",
+          "line": "Ezali penepene. Kende na loboko ya mwasi na makolo."
+        }
+      },
+      {
+        "id": "ln-k5c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"It will take long\" in Lingala?",
+        "questionFr": "Comment dit-on « Ça va prendre du temps » en lingala ?",
+        "correctAnswer": "Ekozwa ntango",
+        "options": [
+          "Ekozwa ntango",
+          "Ezali penepene",
+          "Noki",
+          "Malembe"
+        ],
+        "explain": "\"Ekozwa ntango\" = It will take long.",
+        "explainFr": "« Ekozwa ntango » = Ça va prendre du temps."
+      },
+      {
+        "id": "ln-k5c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Safe journey\" in Lingala?",
+        "questionFr": "Comment dit-on « Bon voyage » en lingala ?",
+        "correctAnswer": "Mobembo malamu",
+        "options": [
+          "Engumba",
+          "Mobembo malamu",
+          "Bozongi malamu",
+          "Ozongi?"
+        ],
+        "explain": "\"Mobembo malamu\" = Safe journey.",
+        "explainFr": "« Mobembo malamu » = Bon voyage."
+      },
+      {
+        "id": "ln-k5c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bus, minibus\" in Lingala?",
+        "questionFr": "Comment dit-on « Bus, minibus » en lingala ?",
+        "correctAnswer": "Bisi",
+        "options": [
+          "Mobembo",
+          "Wewa",
+          "Bisi",
+          "Kamio"
+        ],
+        "explain": "\"Bisi\" = bus: Kinshasa's minibuses are packed, and a conductor shouts where they go.",
+        "explainFr": "« Bisi » = bus : les minibus de Kinshasa sont pleins, et un receveur crie la destination."
+      },
+      {
+        "id": "ln-k5c5-q12",
+        "type": "multiple-choice",
+        "question": "Show Kiese the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kiese. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The village road: right.",
+        "explainFr": "La route du village : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Nzela ya mboka, kende na loboko ya mobali."
+        }
+      },
+      {
+        "id": "ln-k5c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Noki\" mean?",
+        "questionFr": "Que veut dire « Noki » ?",
+        "correctAnswer": "Quickly",
+        "options": [
+          "It is near",
+          "Quickly",
+          "It will take long",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Vite",
+        "optionsFr": [
+          "C'est près",
+          "Vite",
+          "Ça va prendre du temps",
+          "Doucement"
+        ],
+        "explain": "\"Noki\" = Quickly.",
+        "explainFr": "« Noki » = Vite."
+      },
+      {
+        "id": "ln-k5c5-q14",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Lingala",
+        "questionFr": "Écris « Voiture » en lingala",
+        "correctAnswer": "Motuka",
+        "explain": "\"Motuka\" = Car.",
+        "explainFr": "« Motuka » = Voiture."
+      },
+      {
+        "id": "ln-k5c5-q15",
+        "type": "multiple-choice",
+        "question": "Show Kiese the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kiese. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Esika ya bisi\" = the bus stop, on the right.",
+        "explainFr": "« Esika ya bisi » = l'arrêt de bus, à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Esika ya bisi ezali na loboko ya mobali."
+        }
+      },
+      {
+        "id": "ln-k5c5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Lingala?",
+        "questionFr": "Comment dit-on « Doucement » en lingala ?",
+        "correctAnswer": "Malembe",
+        "options": [
+          "Malembe",
+          "Noki",
+          "Ezali penepene",
+          "Ezali mosika mingi"
+        ],
+        "explain": "\"Malembe\" = Slowly.",
+        "explainFr": "« Malembe » = Doucement."
+      },
+      {
+        "id": "ln-k5c5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Lingala?",
+        "questionFr": "Comment dit-on « Route, chemin » en lingala ?",
+        "correctAnswer": "Nzela",
+        "options": [
+          "Nzela",
+          "Kamio",
+          "Bisi",
+          "Wewa"
+        ],
+        "explain": "\"Nzela\" = Road, way.",
+        "explainFr": "« Nzela » = Route, chemin."
+      },
+      {
+        "id": "ln-k5c5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is very far\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est très loin » en lingala ?",
+        "correctAnswer": "Ezali mosika mingi",
+        "options": [
+          "Ezali mosika mingi",
+          "Ezali penepene",
+          "Na makolo",
+          "Noki"
+        ],
+        "explain": "\"Ezali mosika mingi\" = It is very far.",
+        "explainFr": "« Ezali mosika mingi » = C'est très loin."
+      },
+      {
+        "id": "ln-k5c5-q19",
+        "type": "multiple-choice",
+        "question": "Kiese brought things for the shop and says: \"Biso mibale, mbongo ya motuka ezali falanga ntuku mibale.\" Pay with FC 10 notes.",
+        "questionFr": "Kiese a livré la boutique et dit : « Biso mibale, mbongo ya motuka ezali falanga ntuku mibale. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Biso mibale\" = the two of us: twenty francs.",
+        "explainFr": "« Biso mibale » = nous deux : vingt francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Biso mibale, mbongo ya motuka ezali falanga ntuku mibale.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k5c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back (to many)\" in Lingala?",
+        "questionFr": "Comment dit-on « Bon retour » en lingala ?",
+        "correctAnswer": "Bozongi malamu",
+        "options": [
+          "Bozongi malamu",
+          "Ozongi?",
+          "Nazongi",
+          "Mboka"
+        ],
+        "explain": "\"Bozongi malamu\" = Welcome back (to many).",
+        "explainFr": "« Bozongi malamu » = Bon retour."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5c-6",
+    "stageId": "lingala-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A trip to the Zando",
+    "titleFr": "Un voyage au Zando",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5c6-q1",
+        "type": "multiple-choice",
+        "question": "You go to the Zando by bus. The conductor shouts. Which bus?",
+        "questionFr": "Tu vas au Zando en bus. Le receveur crie. Quel bus ?",
+        "correctAnswer": "The one shouting \"Zando!\"",
+        "options": [
+          "The one shouting \"Zando!\"",
+          "The one shouting \"Matadi!\"",
+          "Any bus",
+          "No bus"
+        ],
+        "correctAnswerFr": "Celui qui crie « Zando ! »",
+        "optionsFr": [
+          "Celui qui crie « Zando ! »",
+          "Celui qui crie « Matadi ! »",
+          "N'importe lequel",
+          "Aucun"
+        ]
+      },
+      {
+        "id": "ln-k5c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Zela ngai\" mean?",
+        "questionFr": "Que veut dire « Zela ngai » ?",
+        "correctAnswer": "Wait for me",
+        "options": [
+          "Here",
+          "Wait for me",
+          "Fare",
+          "Place, stop"
+        ],
+        "correctAnswerFr": "Attends-moi",
+        "optionsFr": [
+          "Ici",
+          "Attends-moi",
+          "Le prix du trajet",
+          "Endroit, arrêt"
+        ],
+        "explain": "\"Zela ngai\" = Wait for me.",
+        "explainFr": "« Zela ngai » = Attends-moi."
+      },
+      {
+        "id": "ln-k5c6-q3",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Lingala",
+        "questionFr": "Écris « Voiture » en lingala",
+        "correctAnswer": "Motuka",
+        "explain": "\"Motuka\" = Car.",
+        "explainFr": "« Motuka » = Voiture."
+      },
+      {
+        "id": "ln-k5c6-q4",
+        "type": "multiple-choice",
+        "question": "Kiese brought things for the shop and says: \"Mbongo ya motuka ezali falanga zomi.\" Pay with FC 10 notes.",
+        "questionFr": "Kiese a livré la boutique et dit : « Mbongo ya motuka ezali falanga zomi. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The fare.",
+        "explainFr": "Le prix du trajet.",
+        "act": {
+          "scene": "shop",
+          "line": "Mbongo ya motuka ezali falanga zomi.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k5c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Nazongi\" mean?",
+        "questionFr": "Que veut dire « Nazongi » ?",
+        "correctAnswer": "I am back",
+        "options": [
+          "Safe journey",
+          "Village, home country",
+          "I am back",
+          "Town, city"
+        ],
+        "correctAnswerFr": "Je suis rentré",
+        "optionsFr": [
+          "Bon voyage",
+          "Village, pays",
+          "Je suis rentré",
+          "Ville"
+        ],
+        "explain": "\"Nazongi\" = I am back.",
+        "explainFr": "« Nazongi » = Je suis rentré."
+      },
+      {
+        "id": "ln-k5c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nakokita awa\" mean?",
+        "questionFr": "Que veut dire « Nakokita awa » ?",
+        "correctAnswer": "I will get off here",
+        "options": [
+          "Fare",
+          "Place, stop",
+          "Here",
+          "I will get off here"
+        ],
+        "correctAnswerFr": "Je descends ici",
+        "optionsFr": [
+          "Le prix du trajet",
+          "Endroit, arrêt",
+          "Ici",
+          "Je descends ici"
+        ],
+        "explain": "\"Kokita\" = to get down: \"nakokita awa\" = I will get off here.",
+        "explainFr": "« Kokita » = descendre : « nakokita awa » = je descends ici."
+      },
+      {
+        "id": "ln-k5c6-q7",
+        "type": "multiple-choice",
+        "question": "Your stop! You say:",
+        "questionFr": "Ton arrêt ! Tu dis :",
+        "correctAnswer": "Nakokita awa!",
+        "options": [
+          "Nakokita awa!",
+          "Zela ngai!",
+          "Mobembo malamu!",
+          "Oyei malamu!"
+        ]
+      },
+      {
+        "id": "ln-k5c6-q8",
+        "type": "type-answer",
+        "question": "Type \"Safe journey\" in Lingala",
+        "questionFr": "Écris « Bon voyage » en lingala",
+        "correctAnswer": "Mobembo malamu",
+        "explain": "\"Mobembo malamu\" = Safe journey.",
+        "explainFr": "« Mobembo malamu » = Bon voyage."
+      },
+      {
+        "id": "ln-k5c6-q9",
+        "type": "multiple-choice",
+        "question": "Lubumbashi is far from Kinshasa. Which fits?",
+        "questionFr": "Lubumbashi est loin de Kinshasa. Lequel convient ?",
+        "correctAnswer": "Ezali mosika mingi",
+        "options": [
+          "Ezali mosika mingi",
+          "Ezali penepene",
+          "Na makolo",
+          "Noki"
+        ]
+      },
+      {
+        "id": "ln-k5c6-q10",
+        "type": "multiple-choice",
+        "question": "Show Kiese the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kiese. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Zando, kende sembo!"
+        }
+      },
+      {
+        "id": "ln-k5c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ekozwa ntango\" mean?",
+        "questionFr": "Que veut dire « Ekozwa ntango » ?",
+        "correctAnswer": "It will take long",
+        "options": [
+          "Slowly",
+          "It will take long",
+          "Quickly",
+          "On foot"
+        ],
+        "correctAnswerFr": "Ça va prendre du temps",
+        "optionsFr": [
+          "Doucement",
+          "Ça va prendre du temps",
+          "Vite",
+          "À pied"
+        ],
+        "explain": "\"Ekozwa ntango\" = It will take long.",
+        "explainFr": "« Ekozwa ntango » = Ça va prendre du temps."
+      },
+      {
+        "id": "ln-k5c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Awa\" mean?",
+        "questionFr": "Que veut dire « Awa » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Fare",
+          "Wait for me",
+          "Place, stop",
+          "Here"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Le prix du trajet",
+          "Attends-moi",
+          "Endroit, arrêt",
+          "Ici"
+        ],
+        "explain": "\"Awa\" = Here.",
+        "explainFr": "« Awa » = Ici."
+      },
+      {
+        "id": "ln-k5c6-q13",
+        "type": "multiple-choice",
+        "question": "Show Kiese the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kiese. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home: left.",
+        "explainFr": "La maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Zonga na ndako, kende na loboko ya mwasi."
+        }
+      },
+      {
+        "id": "ln-k5c6-q14",
+        "type": "multiple-choice",
+        "question": "\"Mobembo\" means ...?",
+        "questionFr": "« Mobembo » veut dire ... ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "Journey",
+          "Car",
+          "Road",
+          "Market"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Route",
+          "Marché"
+        ]
+      },
+      {
+        "id": "ln-k5c6-q15",
+        "type": "type-answer",
+        "question": "Type \"It is near\" in Lingala",
+        "questionFr": "Écris « C'est près » en lingala",
+        "correctAnswer": "Ezali penepene",
+        "explain": "\"Ezali penepene\" = It is near.",
+        "explainFr": "« Ezali penepene » = C'est près."
+      },
+      {
+        "id": "ln-k5c6-q16",
+        "type": "multiple-choice",
+        "question": "Mama at the door: \"Ozongi?\"",
+        "questionFr": "Maman à la porte : « Ozongi ? »",
+        "correctAnswer": "Iyo, nazongi",
+        "options": [
+          "Iyo, nazongi",
+          "Mobembo malamu",
+          "Nakokita awa",
+          "Noki"
+        ]
+      },
+      {
+        "id": "ln-k5c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Malembe\" mean?",
+        "questionFr": "Que veut dire « Malembe » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "Slowly",
+          "It is near",
+          "Quickly",
+          "It will take long"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Doucement",
+          "C'est près",
+          "Vite",
+          "Ça va prendre du temps"
+        ],
+        "explain": "\"Malembe\" = Slowly.",
+        "explainFr": "« Malembe » = Doucement."
+      },
+      {
+        "id": "ln-k5c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Engumba\" mean?",
+        "questionFr": "Que veut dire « Engumba » ?",
+        "correctAnswer": "Town, city",
+        "options": [
+          "Safe journey",
+          "Village, home country",
+          "I am back",
+          "Town, city"
+        ],
+        "correctAnswerFr": "Ville",
+        "optionsFr": [
+          "Bon voyage",
+          "Village, pays",
+          "Je suis rentré",
+          "Ville"
+        ],
+        "explain": "\"Engumba\" = Town, city.",
+        "explainFr": "« Engumba » = Ville."
+      },
+      {
+        "id": "ln-k5c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare\" in Lingala?",
+        "questionFr": "Comment dit-on « Le prix du trajet » en lingala ?",
+        "correctAnswer": "Mbongo ya motuka",
+        "options": [
+          "Esika",
+          "Awa",
+          "Zela ngai",
+          "Mbongo ya motuka"
+        ],
+        "explain": "\"Mbongo ya motuka\" = car money: the fare.",
+        "explainFr": "« Mbongo ya motuka » = l'argent de la voiture : le prix du trajet."
+      },
+      {
+        "id": "ln-k5c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It will take long\" in Lingala?",
+        "questionFr": "Comment dit-on « Ça va prendre du temps » en lingala ?",
+        "correctAnswer": "Ekozwa ntango",
+        "options": [
+          "Ekozwa ntango",
+          "Ezali penepene",
+          "Noki",
+          "Malembe"
+        ],
+        "explain": "\"Ekozwa ntango\" = It will take long.",
+        "explainFr": "« Ekozwa ntango » = Ça va prendre du temps."
+      }
+    ]
+  },
+  {
+    "id": "ln-k5c-7",
+    "stageId": "lingala-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The travel test",
+    "titleFr": "L'épreuve du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k5c7-q1",
+        "type": "multiple-choice",
+        "question": "The travel test. You want the bus to wait. What do you shout?",
+        "questionFr": "L'épreuve du voyage. Tu veux que le bus attende. Que cries-tu ?",
+        "correctAnswer": "Zela ngai!",
+        "options": [
+          "Zela ngai!",
+          "Nakokita awa!",
+          "Mobembo malamu!",
+          "Malembe!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Bisi ezali kokende!"
+        }
+      },
+      {
+        "id": "ln-k5c7-m1",
+        "type": "type-answer",
+        "question": "Wish someone a safe journey.",
+        "questionFr": "Souhaite bon voyage.",
+        "correctAnswer": "Mobembo malamu"
+      },
+      {
+        "id": "ln-k5c7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare\" in Lingala?",
+        "questionFr": "Comment dit-on « Le prix du trajet » en lingala ?",
+        "correctAnswer": "Mbongo ya motuka",
+        "options": [
+          "Esika",
+          "Awa",
+          "Zela ngai",
+          "Mbongo ya motuka"
+        ],
+        "explain": "\"Mbongo ya motuka\" = car money: the fare.",
+        "explainFr": "« Mbongo ya motuka » = l'argent de la voiture : le prix du trajet."
+      },
+      {
+        "id": "ln-k5c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Lingala?",
+        "questionFr": "Comment dit-on « Ici » en lingala ?",
+        "correctAnswer": "Awa",
+        "options": [
+          "Esika",
+          "Awa",
+          "Zela ngai",
+          "Nakokita awa"
+        ],
+        "explain": "\"Awa\" = Here.",
+        "explainFr": "« Awa » = Ici."
+      },
+      {
+        "id": "ln-k5c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Place, stop\" in Lingala?",
+        "questionFr": "Comment dit-on « Endroit, arrêt » en lingala ?",
+        "correctAnswer": "Esika",
+        "options": [
+          "Awa",
+          "Nakokita awa",
+          "Esika",
+          "Zela ngai"
+        ],
+        "explain": "\"Esika\" = Place, stop.",
+        "explainFr": "« Esika » = Endroit, arrêt."
+      },
+      {
+        "id": "ln-k5c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back (to many)\" in Lingala?",
+        "questionFr": "Comment dit-on « Bon retour » en lingala ?",
+        "correctAnswer": "Bozongi malamu",
+        "options": [
+          "Bozongi malamu",
+          "Ozongi?",
+          "Nazongi",
+          "Mboka"
+        ],
+        "explain": "\"Bozongi malamu\" = Welcome back (to many).",
+        "explainFr": "« Bozongi malamu » = Bon retour."
+      },
+      {
+        "id": "ln-k5c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"On foot\" in Lingala?",
+        "questionFr": "Comment dit-on « À pied » en lingala ?",
+        "correctAnswer": "Na makolo",
+        "options": [
+          "Na makolo",
+          "Malembe",
+          "Ezali mosika mingi",
+          "Ezali penepene"
+        ],
+        "explain": "\"Na makolo\" = with the feet: on foot.",
+        "explainFr": "« Na makolo » = avec les pieds : à pied."
+      },
+      {
+        "id": "ln-k5c7-m7",
+        "type": "multiple-choice",
+        "question": "Show Kiese the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kiese. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Zando, kende sembo!"
+        }
+      },
+      {
+        "id": "ln-k5c7-m8",
+        "type": "multiple-choice",
+        "question": "\"Mobembo\" means ...?",
+        "questionFr": "« Mobembo » veut dire ... ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "Journey",
+          "Car",
+          "Road",
+          "Market"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Route",
+          "Marché"
+        ]
+      },
+      {
+        "id": "ln-k5c7-m9",
+        "type": "multiple-choice",
+        "question": "A conductor shouts \"Zando! Zando!\" from a minibus. What is the minibus called?",
+        "questionFr": "Un receveur crie « Zando ! Zando ! » depuis un minibus. Comment ça se dit ?",
+        "correctAnswer": "Bisi",
+        "options": [
+          "Bisi",
+          "Wewa",
+          "Motuka",
+          "Nzela"
+        ]
+      },
+      {
+        "id": "ln-k5c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am back\" in Lingala?",
+        "questionFr": "Comment dit-on « Je suis rentré » en lingala ?",
+        "correctAnswer": "Nazongi",
+        "options": [
+          "Mboka",
+          "Bozongi malamu",
+          "Nazongi",
+          "Mobembo malamu"
+        ],
+        "explain": "\"Nazongi\" = I am back.",
+        "explainFr": "« Nazongi » = Je suis rentré."
+      },
+      {
+        "id": "ln-k5c7-m11",
+        "type": "type-answer",
+        "question": "Type \"It is very far\" in Lingala",
+        "questionFr": "Écris « C'est très loin » en lingala",
+        "correctAnswer": "Ezali mosika mingi",
+        "explain": "\"Ezali mosika mingi\" = It is very far.",
+        "explainFr": "« Ezali mosika mingi » = C'est très loin."
+      },
+      {
+        "id": "ln-k5c7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali mosika mingi\" mean?",
+        "questionFr": "Que veut dire « Ezali mosika mingi » ?",
+        "correctAnswer": "It is very far",
+        "options": [
+          "It is near",
+          "It is very far",
+          "On foot",
+          "Quickly"
+        ],
+        "correctAnswerFr": "C'est très loin",
+        "optionsFr": [
+          "C'est près",
+          "C'est très loin",
+          "À pied",
+          "Vite"
+        ],
+        "explain": "\"Ezali mosika mingi\" = It is very far.",
+        "explainFr": "« Ezali mosika mingi » = C'est très loin."
+      },
+      {
+        "id": "ln-k5c7-m13",
+        "type": "type-answer",
+        "question": "Type \"You are back?\" in Lingala",
+        "questionFr": "Écris « Tu es rentré ? » en lingala",
+        "correctAnswer": "Ozongi",
+        "explain": "\"Ozongi?\" = you are back? A warm welcome home. Answer \"Iyo, nazongi\".",
+        "explainFr": "« Ozongi ? » = tu es rentré ? Un bon accueil. Réponds « Iyo, nazongi »."
+      },
+      {
+        "id": "ln-k5c7-m14",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Lingala",
+        "questionFr": "Écris « Voiture » en lingala",
+        "correctAnswer": "Motuka",
+        "explain": "\"Motuka\" = Car.",
+        "explainFr": "« Motuka » = Voiture."
+      },
+      {
+        "id": "ln-k5c7-m15",
+        "type": "type-answer",
+        "question": "Type \"On foot\" in Lingala",
+        "questionFr": "Écris « À pied » en lingala",
+        "correctAnswer": "Na makolo",
+        "explain": "\"Na makolo\" = with the feet: on foot.",
+        "explainFr": "« Na makolo » = avec les pieds : à pied."
+      },
+      {
+        "id": "ln-k5c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car\" in Lingala?",
+        "questionFr": "Comment dit-on « Voiture » en lingala ?",
+        "correctAnswer": "Motuka",
+        "options": [
+          "Wewa",
+          "Motuka",
+          "Nzela",
+          "Bisi"
+        ],
+        "explain": "\"Motuka\" = Car.",
+        "explainFr": "« Motuka » = Voiture."
+      },
+      {
+        "id": "ln-k5c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait for me\" in Lingala?",
+        "questionFr": "Comment dit-on « Attends-moi » en lingala ?",
+        "correctAnswer": "Zela ngai",
+        "options": [
+          "Zela ngai",
+          "Telema awa",
+          "Awa",
+          "Nakokita awa"
+        ],
+        "explain": "\"Zela ngai\" = Wait for me.",
+        "explainFr": "« Zela ngai » = Attends-moi."
+      },
+      {
+        "id": "ln-k5c7-m18",
+        "type": "multiple-choice",
+        "question": "Kiese brought things for the shop and says: \"Mbongo ya motuka ezali falanga zomi.\" Pay with FC 10 notes.",
+        "questionFr": "Kiese a livré la boutique et dit : « Mbongo ya motuka ezali falanga zomi. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The fare.",
+        "explainFr": "Le prix du trajet.",
+        "act": {
+          "scene": "shop",
+          "line": "Mbongo ya motuka ezali falanga zomi.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k5c7-q20",
+        "type": "multiple-choice",
+        "question": "Kiese: \"Oyebi nzela!\" What does he say?",
+        "questionFr": "Kiese : « Oyebi nzela ! » Que dit-il ?",
+        "correctAnswer": "You know the way!",
+        "options": [
+          "You know the way!",
+          "You are lost!",
+          "Pay the fare!",
+          "Go home!"
+        ],
+        "correctAnswerFr": "Tu connais le chemin !",
+        "optionsFr": [
+          "Tu connais le chemin !",
+          "Tu es perdu !",
+          "Paie le trajet !",
+          "Rentre !"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Oyebi nzela!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-5
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
