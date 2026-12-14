@@ -16,6 +16,7 @@ import swahiliArt from './art/swahili.json';
 import zuluArt from './art/zulu.json';
 import twiArt from './art/twi.json';
 import lingalaArt from './art/lingala.json';
+import shonaArt from './art/shona.json';
 
 export type PlaceKind = 'square' | 'obi' | 'compound' | 'shop' | 'market' | 'kitchen' | 'festival';
 
@@ -247,6 +248,21 @@ const STAGE_PLANS: Record<string, StagePlace[]> = {
       sections: [S('Cooking and Congolese food', 'Cuisine et plats congolais'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
     { stageIndex: 6, localName: 'Lipanda', name: 'Independence Day', nameFr: "La fête de l'Indépendance",
       sections: [S('Music, dance and wishes', 'Musique, danse et vœux'), S('Congolese names', 'Les prénoms congolais'), S('Masapo: folk tales', 'Masapo : les contes')] },
+  ],  shona: [
+    { stageIndex: 0, localName: 'Mumusha', name: 'The Village', nameFr: 'Le village',
+      sections: [S('Greetings & Introductions', 'Salutations et présentations'), S('Greetings through the day', 'Les salutations de la journée'), S('Formal and everyday', 'Formel et familier')] },
+    { stageIndex: 1, localName: 'Padare paSekuru', name: "Sekuru's Dare", nameFr: 'Le dare de Sekuru',
+      sections: [S("At Sekuru's dare", 'Chez Sekuru'), S('Questions and answers', 'Questions et réponses'), S('Tsumo: proverbs', 'Tsumo : les proverbes')] },
+    { stageIndex: 2, localName: 'Chikoro nechitoro', name: 'School and Food Stall', nameFr: 'École et étal de nourriture',
+      sections: [S('School, food and counting', 'École, nourriture et nombres'), S('In the classroom', 'En classe'), S('Numbers 11-20 and age', "Les nombres de 11 à 20 et l'âge")] },
+    { stageIndex: 3, localName: 'Chitoro chaMai Moyo', name: "Mai Moyo's Shop", nameFr: 'La boutique de Mai Moyo',
+      sections: [S('Buying, colours and prices', 'Acheter, couleurs et prix'), S('I want, I have', "Je veux, j'ai"), S('Describing things', 'Décrire les choses')] },
+    { stageIndex: 4, localName: 'Musika mukuru', name: 'The Big Market', nameFr: 'Le grand marché',
+      sections: [S('Cloth, days of the week and the body', 'Tissus, jours de la semaine et le corps'), S('Health', 'La santé'), S('Getting around', 'Se déplacer')] },
+    { stageIndex: 5, localName: 'Imba yekubikira yaAmai', name: "Amai's Kitchen Hut", nameFr: 'La cuisine de Amai',
+      sections: [S('Cooking and Zimbabwean food', 'Cuisine et plats zimbabwéens'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
+    { stageIndex: 6, localName: 'Rusununguko', name: 'Independence Day', nameFr: "La fête de l'Indépendance",
+      sections: [S('Music, dance and wishes', 'Musique, danse et vœux'), S('Shona names', 'Les prénoms shona'), S('Ngano: folk tales', 'Ngano : les contes')] },
   ],
 };
 
@@ -398,3 +414,26 @@ WORLDS.lingala = withArt({
   road: IGBO_WORLD.road,
   places: STAGE_PLANS.lingala.map((st, i) => ({ ...st, ...LN_HOSTS[i], roadIndex: 0 })),
 }, lingalaArt as WorldArt);
+
+/** The Shona town map (12/14, art/blender/shona_village.py): a village near Masvingo, one place per stage. Lines need native review. */
+const SN_HOSTS: Array<Pick<PlaceDef, 'id' | 'kind' | 'host' | 'hostFr' | 'line' | 'lineEn' | 'lineFr'>> = [
+  { id: 'sn-musha', kind: 'square', host: 'Rufaro, under the big tree', hostFr: 'Rufaro, sous le grand arbre',
+    line: 'Mhoro! Makadii?', lineEn: 'Hello! How are you?', lineFr: 'Bonjour ! Comment allez-vous ?' },
+  { id: 'sn-dare', kind: 'obi', host: 'Sekuru Shumba at his dare', hostFr: 'Sekuru Shumba à son dare',
+    line: 'Mauya, mwana wangu.', lineEn: 'Welcome, my child.', lineFr: 'Bienvenue, mon enfant.' },
+  { id: 'sn-school', kind: 'compound', host: 'The school, the food stall, then the kitchen', hostFr: "L'école, l'étal, puis la cuisine",
+    line: 'Simukai!', lineEn: 'Stand up!', lineFr: 'Levez-vous !' },
+  { id: 'sn-chitoro', kind: 'shop', host: 'Mai Moyo, at her shop', hostFr: 'Mai Moyo, à sa boutique',
+    line: 'Unoda chii?', lineEn: 'What do you want?', lineFr: 'Que veux-tu ?' },
+  { id: 'sn-musika', kind: 'market', host: 'The sellers at the big market', hostFr: 'Les vendeuses du grand marché',
+    line: 'Imarii?', lineEn: 'How much is it?', lineFr: 'Combien ça coûte ?' },
+  { id: 'sn-kitchen', kind: 'kitchen', host: 'Amai, cooking sadza', hostFr: 'Amai, qui prépare le sadza',
+    line: 'Huyai mudye!', lineEn: 'Come and eat!', lineFr: 'Venez manger !' },
+  { id: 'sn-festival', kind: 'festival', host: 'The whole village', hostFr: 'Tout le village',
+    line: 'Mutambo wakanaka!', lineEn: 'Happy festival!', lineFr: 'Bonne fête !' },
+];
+WORLDS.shona = withArt({
+  languageId: 'shona', title: 'Your village', titleFr: 'Ton village',
+  road: IGBO_WORLD.road,
+  places: STAGE_PLANS.shona.map((st, i) => ({ ...st, ...SN_HOSTS[i], roadIndex: 0 })),
+}, shonaArt as WorldArt);
