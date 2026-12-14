@@ -5,6 +5,7 @@ import { HAUSA_WORDS, HAUSA_PHRASES, HAUSA_ALSO, hausaBreakdown, hausaPhrase, ha
 import { SWAHILI_WORDS, SWAHILI_PHRASES, SWAHILI_ALSO, swahiliBreakdown, swahiliPhrase, swahiliFor, swahiliKey } from './swahiliWords';
 import { ZULU_WORDS, ZULU_PHRASES, ZULU_ALSO, zuluBreakdown, zuluPhrase, zuluFor, zuluKey } from './zuluWords';
 import { TWI_WORDS, TWI_PHRASES, TWI_ALSO, twiBreakdown, twiPhrase, twiFor, twiKey } from './twiWords';
+import { LINGALA_WORDS, LINGALA_PHRASES, LINGALA_ALSO, lingalaBreakdown, lingalaPhrase, lingalaFor, lingalaKey } from './lingalaWords';
 import { YORUBA_WORDS, YORUBA_PHRASES, YORUBA_ALSO, yorubaBreakdown, yorubaPhrase, yorubaFor, yorubaKey } from './yorubaWords';
 
 export interface Word { mean: string; meanFr: string; say: string }
@@ -42,6 +43,9 @@ const LISTS: Record<string, LangWords> = {
   // Twi: the open vowels ɛ ɔ mark Twi text
   twi: { id: 'twi', name: 'Twi', words: TWI_WORDS, phrases: TWI_PHRASES, also: TWI_ALSO, breakdown: twiBreakdown,
          phrase: twiPhrase, forEnglish: twiFor, key: twiKey, letters: /[ɛɔ]/i },
+  // Lingala: everyday spelling has no letters of its own (plain a e i o u)
+  lingala: { id: 'lingala', name: 'Lingala', words: LINGALA_WORDS, phrases: LINGALA_PHRASES, also: LINGALA_ALSO, breakdown: lingalaBreakdown,
+             phrase: lingalaPhrase, forEnglish: lingalaFor, key: lingalaKey, letters: /(?!)/ },
 };
 
 export const wordsOf = (lang?: string | null): LangWords | null => (lang ? LISTS[lang] ?? null : null);

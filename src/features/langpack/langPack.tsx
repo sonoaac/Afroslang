@@ -44,6 +44,12 @@ import TW_FOOD from './art/tw_act_food.json';
 import TW_KITCHEN from './art/tw_act_kitchen.json';
 import TW_SHOP from './art/tw_act_shop.json';
 import TW_CLOTH from './art/tw_act_cloth.json';
+import LN_OBI from './art/ln_act_obi.json';
+import LN_SCHOOL from './art/ln_act_school.json';
+import LN_FOOD from './art/ln_act_food.json';
+import LN_KITCHEN from './art/ln_act_kitchen.json';
+import LN_SHOP from './art/ln_act_shop.json';
+import LN_CLOTH from './art/ln_act_cloth.json';
 
 export type Role = 'woman' | 'ugo' | 'elder' | 'obinna';
 export type SceneKey = 'obi' | 'food' | 'kitchen' | 'cloth' | 'shop' | 'school' | 'road' | 'ball';
@@ -270,7 +276,37 @@ export const TWI_PACK: LangPack = {
   no: 'Daabi!', good: 'Ɛyɛ!', thanks: 'Medaase!', yesGood: 'Aane! Ɛyɛ!', myName: 'Me din de', cur: 'GH₵ ',
 };
 
-const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK, zulu: ZULU_PACK, twi: TWI_PACK };
+const LN_NUM = ['moko', 'mibale', 'misato', 'minei', 'mitano', 'motoba', 'nsambo', 'mwambe', 'libwa', 'zomi'];
+const LN_TENS: Record<number, string> = { 20: 'ntuku mibale', 30: 'ntuku misato', 40: 'ntuku minei', 50: 'ntuku mitano', 60: 'ntuku motoba',
+  70: 'ntuku nsambo', 80: 'ntuku mwambe', 90: 'ntuku libwa', 100: 'nkama' };
+/** Lingala counting words: moko, mibale ...; 11-19 = zomi na + the unit (zomi na moko); 20 ntuku mibale (native review) */
+export function lingalaNumber(n: number): string {
+  if (n >= 1 && n <= 10) return LN_NUM[n - 1];
+  if (n > 10 && n < 20) return `zomi na ${LN_NUM[n - 11]}`;
+  return LN_TENS[n] ?? String(n);
+}
+
+export const LINGALA_PACK: LangPack = {
+  id: 'lingala', name: 'Lingala', art: '/world/lingala',
+  cast: { woman: 'Esengo', ugo: 'Kiese', elder: 'Koko Ndombe', obinna: 'Fiston' },
+  noPoses: ['obinna'],
+  number: lingalaNumber,
+  // every scene is a Kinshasa render of the Igbo layout (art/blender/lingala_scene.py); Koko Ndombe's veranda plays the Obi
+  scenes: { ...IGBO_PACK.scenes, obi: LN_OBI, school: LN_SCHOOL, food: LN_FOOD, kitchen: LN_KITCHEN, shop: LN_SHOP, cloth: LN_CLOTH },
+  alt: {
+    obi: ["Koko Ndombe's veranda in the compound", 'La véranda de Koko Ndombe dans la parcelle'],
+    food: ['A food stall after school', "Un étal de nourriture après l'école"],
+    kitchen: ["Mama's kitchen with the fire", 'La cuisine de Mama avec le feu'],
+    cloth: ['A liputa cloth stall at the big market', 'Un étal de pagnes au grand marché'],
+    shop: ["Mama Nsimba's shop", 'La boutique de Mama Nsimba'],
+  },
+  body: { head: 'moto', eye: 'liso', nose: 'zolo', mouth: 'monoko', ear: 'litoi', hand: 'loboko', belly: 'libumu', leg: 'lokolo' },
+  roadTags: { ahead: ['Zando', 'market', 'marché'], left: ['Ndako', 'home', 'maison'], right: ['Eteyelo', 'school', 'école'] },
+  chalk: ['a e i o u', 'Mbote!'],
+  no: 'Te!', good: 'Malamu!', thanks: 'Matondi!', yesGood: 'Iyo! Malamu!', myName: 'Kombo na ngai', cur: 'FC ',
+};
+
+const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK, zulu: ZULU_PACK, twi: TWI_PACK, lingala: LINGALA_PACK };
 
 /** the pack of a language, or null when it has no world yet (plain lessons only) */
 export const packOf = (lang?: string | null): LangPack | null => (lang ? PACKS[lang] ?? null : null);
