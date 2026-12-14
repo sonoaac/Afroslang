@@ -115,6 +115,31 @@ export const LINGALA_WORDS: Record<string, LingalaWord> = {
   'kiese':      { mean: "Kiese (a boy's name)", meanFr: 'Kiese (prénom)', say: 'kee-EH-seh' },
   'ndombe':     { mean: 'Ndombe (a family name)', meanFr: 'Ndombe (nom)', say: 'n-DOM-beh' },
   'matadi':     { mean: 'Matadi (a city)', meanFr: 'Matadi (ville)', say: 'ma-TA-dee' },
+  // ── ln2. NEEDS native review. ──
+  'abungaka':   { mean: 'does not get lost (with te), gets lost', meanFr: 'se perd (avec te: ne se perd pas)', say: 'a-BOO-ngah-kah' },
+  'atunaka':    { mean: 'he or she asks (always)', meanFr: 'il ou elle demande (toujours)', say: 'ah-TOO-nah-kah' },
+  'bwanya':     { mean: 'wisdom', meanFr: 'sagesse', say: 'BWAH-nyah' },
+  'enokelaka':  { mean: 'it rains on, falls on (always)', meanFr: 'elle tombe sur (toujours)', say: 'eh-noh-KEH-lah-kah' },
+  'esalaka':    { mean: 'it makes, it does (always)', meanFr: 'il fait (toujours)', say: 'eh-SAH-lah-kah' },
+  'kokende':    { mean: 'to go, going', meanFr: 'aller', say: 'koh-KEN-deh' },
+  'kota':       { mean: 'come in, enter', meanFr: 'entre', say: 'KOH-tah' },
+  'kotuna':     { mean: 'to ask', meanFr: 'demander', say: 'koh-TOO-nah' },
+  'kuna':       { mean: 'there, over there', meanFr: 'là-bas', say: 'KOO-nah' },
+  'lisese':     { mean: 'a saying, proverb', meanFr: 'un proverbe', say: 'lee-SEH-seh' },
+  'masese':     { mean: 'sayings, proverbs', meanFr: 'proverbes', say: 'mah-SEH-seh' },
+  'mbula':      { mean: 'rain', meanFr: 'pluie', say: 'MBOO-lah' },
+  'moko':       { mean: 'one', meanFr: 'un', say: 'MOH-koh' },
+  'moto':       { mean: 'person', meanFr: 'personne', say: 'MOH-toh' },
+  'nzela':      { mean: 'road, way', meanFr: 'route, chemin', say: 'NZEH-lah' },
+  'nzete':      { mean: 'tree', meanFr: 'arbre', say: 'NZEH-teh' },
+  'obungi':     { mean: 'you are lost, you got it wrong', meanFr: "tu es perdu, tu t'es trompé", say: 'oh-BOO-ngee' },
+  'okoya':      { mean: 'you will come', meanFr: 'tu viendras', say: 'oh-KOH-yah' },
+  'otuni':      { mean: 'you asked', meanFr: 'tu as demandé', say: 'oh-TOO-nee' },
+  'oyo':        { mean: 'this, that', meanFr: 'ceci, cela', say: 'OH-yoh' },
+  'pasi':       { mean: 'pain, hardship', meanFr: 'douleur, peine', say: 'PAH-see' },
+  'tika':       { mean: 'leave it, never mind', meanFr: "laisse, ce n'est rien", say: 'TEE-kah' },
+  'yoka':       { mean: 'listen, hear', meanFr: 'écoute', say: 'YOH-kah' },
+  'zamba':      { mean: 'forest', meanFr: 'forêt', say: 'ZAHM-bah' },
 }
 
 export interface LingalaPhrase { mean: string; meanFr: string; lit?: string; litFr?: string }
@@ -167,6 +192,11 @@ export const LINGALA_PHRASES: Record<string, LingalaPhrase> = {
   'ozali mwana malamu': { mean: 'You are a good child', meanFr: 'Tu es un bon enfant' },
   'oyebi kopesa mbote': { mean: 'You know how to greet', meanFr: 'Tu sais saluer' },
   'mwana mboka':       { mean: 'Child of the town', meanFr: 'Enfant de la ville' },
+  // ln2, NEEDS native review
+  'Nzete moko esalaka zamba te': { mean: 'One tree does not make a forest', meanFr: 'Un arbre ne fait pas une forêt', lit: 'one tree makes forest not', litFr: 'un arbre fait forêt pas' },
+  'Moto oyo atunaka nzela abungaka te': { mean: 'Whoever asks the way does not get lost', meanFr: 'Qui demande le chemin ne se perd pas', lit: 'person who asks way gets lost not', litFr: 'personne qui demande chemin se perd pas' },
+  'Mbula enokelaka moto moko te': { mean: 'Rain does not fall on one person only', meanFr: 'La pluie ne tombe pas sur une seule personne', lit: 'rain falls on person one not', litFr: 'pluie tombe sur personne une pas' },
+  'Ndeko ya solo ayebanaka na mpasi': { mean: 'A true friend is known in hard times', meanFr: 'On reconnaît un vrai ami dans les difficultés', lit: 'friend of truth is known in hardship', litFr: 'ami de vérité se connaît dans la peine' },
 }
 
 /** Words with more than one meaning: the other meaning must never be offered as a WRONG option. */
