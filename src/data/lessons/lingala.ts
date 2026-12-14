@@ -24030,6 +24030,7959 @@ export const lingalaLessons: Lesson[] = [
     ]
   },
   // <<< stage-3
+  // >>> stage-4 (art/lessons/lingala_stage4.py)
+  {
+    "id": "ln-k4a-1",
+    "stageId": "lingala-stage-4",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Mama Nsimba's shop: what is for sale",
+    "titleFr": "La boutique de Mama Nsimba : ce qui est à vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Palado, pesa ngai sabuni.\"",
+        "questionFr": "Fais ce que demande Esengo : « Palado, pesa ngai sabuni. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Sabuni\" = soap.",
+        "explainFr": "« Sabuni » = savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Palado, pesa ngai sabuni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sabuni\" mean?",
+        "questionFr": "Que veut dire « Sabuni » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Seller",
+          "Soap",
+          "Rice",
+          "Eggs"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Vendeur",
+          "Savon",
+          "Riz",
+          "Œufs"
+        ],
+        "explain": "\"Sabuni\" = Soap.",
+        "explainFr": "« Sabuni » = Savon."
+      },
+      {
+        "id": "ln-k4a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mampa\" mean?",
+        "questionFr": "Que veut dire « Mampa » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Eggs",
+          "Rice",
+          "Sugar",
+          "Bread"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Œufs",
+          "Riz",
+          "Sucre",
+          "Pain"
+        ],
+        "explain": "\"Mampa\" = Bread.",
+        "explainFr": "« Mampa » = Pain."
+      },
+      {
+        "id": "ln-k4a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Pesa ngai mampa.\"",
+        "questionFr": "Fais ce que demande Kiese : « Pesa ngai mampa. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Mampa\" = bread.",
+        "explainFr": "« Mampa » = pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Pesa ngai mampa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k4a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Maki\" mean?",
+        "questionFr": "Que veut dire « Maki » ?",
+        "correctAnswer": "Eggs",
+        "options": [
+          "Eggs",
+          "Rice",
+          "Bread",
+          "Sugar"
+        ],
+        "correctAnswerFr": "Œufs",
+        "optionsFr": [
+          "Œufs",
+          "Riz",
+          "Pain",
+          "Sucre"
+        ],
+        "explain": "\"Maki\" = Eggs.",
+        "explainFr": "« Maki » = Œufs."
+      },
+      {
+        "id": "ln-k4a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mafuta\" mean?",
+        "questionFr": "Que veut dire « Mafuta » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Oil",
+          "Eggs",
+          "Seller",
+          "Rice"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Huile",
+          "Œufs",
+          "Vendeur",
+          "Riz"
+        ],
+        "explain": "\"Mafuta\" = oil; \"mafuta ya mbila\" = red palm oil.",
+        "explainFr": "« Mafuta » = huile ; « mafuta ya mbila » = huile de palme rouge."
+      },
+      {
+        "id": "ln-k4a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Nalingi maki.\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Nalingi maki. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Maki\" = eggs.",
+        "explainFr": "« Maki » = œufs.",
+        "act": {
+          "scene": "shop",
+          "line": "Nalingi maki.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k4a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Loso\" mean?",
+        "questionFr": "Que veut dire « Loso » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Seller",
+          "Oil",
+          "Rice",
+          "Bread"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Vendeur",
+          "Huile",
+          "Riz",
+          "Pain"
+        ],
+        "explain": "\"Loso\" = Rice.",
+        "explainFr": "« Loso » = Riz."
+      },
+      {
+        "id": "ln-k4a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Sukali\" mean?",
+        "questionFr": "Que veut dire « Sukali » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Eggs",
+          "Seller",
+          "Sugar",
+          "Bread"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Œufs",
+          "Vendeur",
+          "Sucre",
+          "Pain"
+        ],
+        "explain": "\"Sukali\" = Sugar.",
+        "explainFr": "« Sukali » = Sucre."
+      },
+      {
+        "id": "ln-k4a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Pesa ngai mafuta, mwana na ngai.\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Pesa ngai mafuta, mwana na ngai. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "\"Mafuta\" = oil.",
+        "explainFr": "« Mafuta » = huile.",
+        "act": {
+          "scene": "shop",
+          "line": "Pesa ngai mafuta, mwana na ngai.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k4a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Moteki\" mean?",
+        "questionFr": "Que veut dire « Moteki » ?",
+        "correctAnswer": "Seller",
+        "options": [
+          "Sugar",
+          "Eggs",
+          "Oil",
+          "Seller"
+        ],
+        "correctAnswerFr": "Vendeur",
+        "optionsFr": [
+          "Sucre",
+          "Œufs",
+          "Huile",
+          "Vendeur"
+        ],
+        "explain": "\"Moteki\" = seller: from koteka = to sell.",
+        "explainFr": "« Moteki » = vendeur : de koteka = vendre."
+      },
+      {
+        "id": "ln-k4a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eggs\" in Lingala?",
+        "questionFr": "Comment dit-on « Œufs » en lingala ?",
+        "correctAnswer": "Maki",
+        "options": [
+          "Maki",
+          "Mafuta",
+          "Sabuni",
+          "Loso"
+        ],
+        "explain": "\"Maki\" = Eggs.",
+        "explainFr": "« Maki » = Œufs."
+      },
+      {
+        "id": "ln-k4a1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Loso ezali? Pesa ngai ndambo.\"",
+        "questionFr": "Fais ce que demande Esengo : « Loso ezali? Pesa ngai ndambo. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the bread",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Loso ezali?\" = is there rice? \"Pesa ngai ndambo\" = give me some.",
+        "explainFr": "« Loso ezali ? » = il y a du riz ? « Pesa ngai ndambo » = donne-m'en.",
+        "act": {
+          "scene": "shop",
+          "line": "Loso ezali? Pesa ngai ndambo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Lingala?",
+        "questionFr": "Comment dit-on « Huile » en lingala ?",
+        "correctAnswer": "Mafuta",
+        "options": [
+          "Loso",
+          "Sukali",
+          "Moteki",
+          "Mafuta"
+        ],
+        "explain": "\"Mafuta\" = oil; \"mafuta ya mbila\" = red palm oil.",
+        "explainFr": "« Mafuta » = huile ; « mafuta ya mbila » = huile de palme rouge."
+      },
+      {
+        "id": "ln-k4a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sugar\" in Lingala?",
+        "questionFr": "Comment dit-on « Sucre » en lingala ?",
+        "correctAnswer": "Sukali",
+        "options": [
+          "Mampa",
+          "Sabuni",
+          "Sukali",
+          "Mafuta"
+        ],
+        "explain": "\"Sukali\" = Sugar.",
+        "explainFr": "« Sukali » = Sucre."
+      },
+      {
+        "id": "ln-k4a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Pesa ngai sukali moke.\"",
+        "questionFr": "Fais ce que demande Kiese : « Pesa ngai sukali moke. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Sukali\" = sugar, \"moke\" = a little.",
+        "explainFr": "« Sukali » = sucre, « moke » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Pesa ngai sukali moke.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k4a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Lingala?",
+        "questionFr": "Comment dit-on « Pain » en lingala ?",
+        "correctAnswer": "Mampa",
+        "options": [
+          "Sukali",
+          "Mampa",
+          "Loso",
+          "Mafuta"
+        ],
+        "explain": "\"Mampa\" = Bread.",
+        "explainFr": "« Mampa » = Pain."
+      },
+      {
+        "id": "ln-k4a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Lingala?",
+        "questionFr": "Comment dit-on « Riz » en lingala ?",
+        "correctAnswer": "Loso",
+        "options": [
+          "Sabuni",
+          "Mampa",
+          "Sukali",
+          "Loso"
+        ],
+        "explain": "\"Loso\" = Rice.",
+        "explainFr": "« Loso » = Riz."
+      },
+      {
+        "id": "ln-k4a1-q19",
+        "type": "multiple-choice",
+        "question": "Mama Nsimba says \"Ozali moteki malamu!\" What are you?",
+        "questionFr": "Mama Nsimba dit « Ozali moteki malamu ! » Que es-tu ?",
+        "correctAnswer": "A good seller",
+        "options": [
+          "A good seller",
+          "A good cook",
+          "A teacher",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un bon vendeur",
+        "optionsFr": [
+          "Un bon vendeur",
+          "Un bon cuisinier",
+          "Un enseignant",
+          "Un tambourineur"
+        ]
+      },
+      {
+        "id": "ln-k4a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Lingala?",
+        "questionFr": "Comment dit-on « Savon » en lingala ?",
+        "correctAnswer": "Sabuni",
+        "options": [
+          "Mafuta",
+          "Mampa",
+          "Maki",
+          "Sabuni"
+        ],
+        "explain": "\"Sabuni\" = Soap.",
+        "explainFr": "« Sabuni » = Savon."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4a-2",
+    "stageId": "lingala-stage-4",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Motane, pembe, moindo: colours",
+    "titleFr": "Motane, pembe, moindo : les couleurs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Pesa ngai kopo ya motane.\"",
+        "questionFr": "Fais ce que demande Esengo : « Pesa ngai kopo ya motane. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kopo ya motane\" = the red cup: the colour comes after, with \"ya\".",
+        "explainFr": "« Kopo ya motane » = la tasse rouge : la couleur vient après, avec « ya ».",
+        "act": {
+          "scene": "shop",
+          "line": "Pesa ngai kopo ya motane.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Motane\" mean?",
+        "questionFr": "Que veut dire « Motane » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Green",
+          "Cup",
+          "Black",
+          "Red"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Vert",
+          "Tasse",
+          "Noir",
+          "Rouge"
+        ],
+        "explain": "\"Ya motane\" = red: \"kopo ya motane\" = a red cup.",
+        "explainFr": "« Ya motane » = rouge : « kopo ya motane » = une tasse rouge."
+      },
+      {
+        "id": "ln-k4a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Pembe\" mean?",
+        "questionFr": "Que veut dire « Pembe » ?",
+        "correctAnswer": "White",
+        "options": [
+          "Red",
+          "Cup",
+          "Black",
+          "White"
+        ],
+        "correctAnswerFr": "Blanc",
+        "optionsFr": [
+          "Rouge",
+          "Tasse",
+          "Noir",
+          "Blanc"
+        ],
+        "explain": "\"Pembe\" = White.",
+        "explainFr": "« Pembe » = Blanc."
+      },
+      {
+        "id": "ln-k4a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Nalingi kopo ya pembe.\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Nalingi kopo ya pembe. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Pembe\" = white.",
+        "explainFr": "« Pembe » = blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "Nalingi kopo ya pembe.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k4a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Moindo\" mean?",
+        "questionFr": "Que veut dire « Moindo » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Yellow (palm-nut colour)",
+          "Black",
+          "Cup",
+          "Green"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Jaune (couleur de noix de palme)",
+          "Noir",
+          "Tasse",
+          "Vert"
+        ],
+        "explain": "\"Moindo\" = Black.",
+        "explainFr": "« Moindo » = Noir."
+      },
+      {
+        "id": "ln-k4a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mosaka\" mean?",
+        "questionFr": "Que veut dire « Mosaka » ?",
+        "correctAnswer": "Yellow (palm-nut colour)",
+        "options": [
+          "Yellow (palm-nut colour)",
+          "Cup",
+          "White",
+          "Green"
+        ],
+        "correctAnswerFr": "Jaune (couleur de noix de palme)",
+        "optionsFr": [
+          "Jaune (couleur de noix de palme)",
+          "Tasse",
+          "Blanc",
+          "Vert"
+        ],
+        "explain": "\"Ya mosaka\" = the colour of palm-nut sauce: yellow-orange. Many people in Kinshasa also say \"jaune\".",
+        "explainFr": "« Ya mosaka » = la couleur de la sauce de noix de palme : jaune-orange. À Kinshasa on dit aussi « jaune »."
+      },
+      {
+        "id": "ln-k4a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Kopo ya moindo, palado.\"",
+        "questionFr": "Fais ce que demande Kiese : « Kopo ya moindo, palado. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Moindo\" = black.",
+        "explainFr": "« Moindo » = noir.",
+        "act": {
+          "scene": "shop",
+          "line": "Kopo ya moindo, palado.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k4a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ya pondu\" mean?",
+        "questionFr": "Que veut dire « Ya pondu » ?",
+        "correctAnswer": "Green",
+        "options": [
+          "Cup",
+          "Yellow (palm-nut colour)",
+          "Red",
+          "Green"
+        ],
+        "correctAnswerFr": "Vert",
+        "optionsFr": [
+          "Tasse",
+          "Jaune (couleur de noix de palme)",
+          "Rouge",
+          "Vert"
+        ],
+        "explain": "\"Ya pondu\" = the colour of cassava leaves: green.",
+        "explainFr": "« Ya pondu » = la couleur des feuilles de manioc : vert."
+      },
+      {
+        "id": "ln-k4a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kopo\" mean?",
+        "questionFr": "Que veut dire « Kopo » ?",
+        "correctAnswer": "Cup",
+        "options": [
+          "Cup",
+          "White",
+          "Black",
+          "Green"
+        ],
+        "correctAnswerFr": "Tasse",
+        "optionsFr": [
+          "Tasse",
+          "Blanc",
+          "Noir",
+          "Vert"
+        ],
+        "explain": "\"Kopo\" = Cup.",
+        "explainFr": "« Kopo » = Tasse."
+      },
+      {
+        "id": "ln-k4a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Pesa ngai kopo ya mosaka.\"",
+        "questionFr": "Fais ce que demande Esengo : « Pesa ngai kopo ya mosaka. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Mosaka\" = yellow.",
+        "explainFr": "« Mosaka » = jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Pesa ngai kopo ya mosaka.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Lingala?",
+        "questionFr": "Comment dit-on « Tasse » en lingala ?",
+        "correctAnswer": "Kopo",
+        "options": [
+          "Motane",
+          "Mosaka",
+          "Ya pondu",
+          "Kopo"
+        ],
+        "explain": "\"Kopo\" = Cup.",
+        "explainFr": "« Kopo » = Tasse."
+      },
+      {
+        "id": "ln-k4a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green\" in Lingala?",
+        "questionFr": "Comment dit-on « Vert » en lingala ?",
+        "correctAnswer": "Ya pondu",
+        "options": [
+          "Kopo",
+          "Ya pondu",
+          "Mosaka",
+          "Pembe"
+        ],
+        "explain": "\"Ya pondu\" = the colour of cassava leaves: green.",
+        "explainFr": "« Ya pondu » = la couleur des feuilles de manioc : vert."
+      },
+      {
+        "id": "ln-k4a2-q13",
+        "type": "multiple-choice",
+        "question": "DR Congo's flag is sky blue with a red stripe and a yellow star. Which word is red?",
+        "questionFr": "Le drapeau de la RD Congo est bleu ciel, avec une bande rouge et une étoile jaune. Quel mot veut dire rouge ?",
+        "correctAnswer": "Motane",
+        "options": [
+          "Motane",
+          "Pembe",
+          "Mosaka",
+          "Moindo"
+        ],
+        "explain": "The yellow star: monzoto ya mosaka.",
+        "explainFr": "L'étoile jaune : monzoto ya mosaka."
+      },
+      {
+        "id": "ln-k4a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black\" in Lingala?",
+        "questionFr": "Comment dit-on « Noir » en lingala ?",
+        "correctAnswer": "Moindo",
+        "options": [
+          "Mosaka",
+          "Motane",
+          "Kopo",
+          "Moindo"
+        ],
+        "explain": "\"Moindo\" = Black.",
+        "explainFr": "« Moindo » = Noir."
+      },
+      {
+        "id": "ln-k4a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow (palm-nut colour)\" in Lingala?",
+        "questionFr": "Comment dit-on « Jaune (couleur de noix de palme) » en lingala ?",
+        "correctAnswer": "Mosaka",
+        "options": [
+          "Motane",
+          "Ya pondu",
+          "Kopo",
+          "Mosaka"
+        ],
+        "explain": "\"Ya mosaka\" = the colour of palm-nut sauce: yellow-orange. Many people in Kinshasa also say \"jaune\".",
+        "explainFr": "« Ya mosaka » = la couleur de la sauce de noix de palme : jaune-orange. À Kinshasa on dit aussi « jaune »."
+      },
+      {
+        "id": "ln-k4a2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Kopo ya motane, ya pembe te.\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Kopo ya motane, ya pembe te. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Te\" = not: the red one, not the white one.",
+        "explainFr": "« Te » = pas : la rouge, pas la blanche.",
+        "act": {
+          "scene": "shop",
+          "line": "Kopo ya motane, ya pembe te.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k4a2-q17",
+        "type": "type-answer",
+        "question": "Type \"Red\" in Lingala",
+        "questionFr": "Écris « Rouge » en lingala",
+        "correctAnswer": "Motane",
+        "explain": "\"Ya motane\" = red: \"kopo ya motane\" = a red cup.",
+        "explainFr": "« Ya motane » = rouge : « kopo ya motane » = une tasse rouge."
+      },
+      {
+        "id": "ln-k4a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Lingala?",
+        "questionFr": "Comment dit-on « Blanc » en lingala ?",
+        "correctAnswer": "Pembe",
+        "options": [
+          "Motane",
+          "Pembe",
+          "Mosaka",
+          "Moindo"
+        ],
+        "explain": "\"Pembe\" = White.",
+        "explainFr": "« Pembe » = Blanc."
+      },
+      {
+        "id": "ln-k4a2-q19",
+        "type": "type-answer",
+        "question": "Type \"White\" in Lingala",
+        "questionFr": "Écris « Blanc » en lingala",
+        "correctAnswer": "Pembe",
+        "explain": "\"Pembe\" = White.",
+        "explainFr": "« Pembe » = Blanc."
+      },
+      {
+        "id": "ln-k4a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red\" in Lingala?",
+        "questionFr": "Comment dit-on « Rouge » en lingala ?",
+        "correctAnswer": "Motane",
+        "options": [
+          "Moindo",
+          "Motane",
+          "Kopo",
+          "Ya pondu"
+        ],
+        "explain": "\"Ya motane\" = red: \"kopo ya motane\" = a red cup.",
+        "explainFr": "« Ya motane » = rouge : « kopo ya motane » = une tasse rouge."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4a-3",
+    "stageId": "lingala-stage-4",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Falanga: paying in francs",
+    "titleFr": "Falanga : payer en francs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4a3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Falanga\" mean?",
+        "questionFr": "Que veut dire « Falanga » ?",
+        "correctAnswer": "Franc (money)",
+        "options": [
+          "Franc (money)",
+          "Give the change back",
+          "Forty",
+          "Pay"
+        ],
+        "correctAnswerFr": "Franc",
+        "optionsFr": [
+          "Franc",
+          "Rends la monnaie",
+          "Quarante",
+          "Paie"
+        ],
+        "explain": "\"Falanga\" = the franc, DR Congo's money (FC).",
+        "explainFr": "« Falanga » = le franc, la monnaie de la RD Congo (FC)."
+      },
+      {
+        "id": "ln-k4a3-q2",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe brought things for the shop and says: \"Ezali falanga ntuku mibale.\" Pay with FC 10 notes.",
+        "questionFr": "Koko Ndombe a livré la boutique et dit : « Ezali falanga ntuku mibale. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Falanga ntuku mibale\" = twenty francs: two FC 10 notes.",
+        "explainFr": "« Falanga ntuku mibale » = vingt francs : deux billets de 10.",
+        "act": {
+          "scene": "shop",
+          "line": "Ezali falanga ntuku mibale.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k4a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ntuku misato\" mean?",
+        "questionFr": "Que veut dire « Ntuku misato » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Franc (money)",
+          "Fifty",
+          "Thirty",
+          "Give the change back"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Franc",
+          "Cinquante",
+          "Trente",
+          "Rends la monnaie"
+        ],
+        "explain": "\"Ntuku misato\" = Thirty.",
+        "explainFr": "« Ntuku misato » = Trente."
+      },
+      {
+        "id": "ln-k4a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ntuku minei\" mean?",
+        "questionFr": "Que veut dire « Ntuku minei » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Thirty",
+          "Forty",
+          "Franc (money)",
+          "Fifty"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "Trente",
+          "Quarante",
+          "Franc",
+          "Cinquante"
+        ],
+        "explain": "\"Ntuku minei\" = Forty.",
+        "explainFr": "« Ntuku minei » = Quarante."
+      },
+      {
+        "id": "ln-k4a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ntuku mitano\" mean?",
+        "questionFr": "Que veut dire « Ntuku mitano » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Give the change back",
+          "Thirty",
+          "Forty",
+          "Fifty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Rends la monnaie",
+          "Trente",
+          "Quarante",
+          "Cinquante"
+        ],
+        "explain": "\"Ntuku mitano\" = Fifty.",
+        "explainFr": "« Ntuku mitano » = Cinquante."
+      },
+      {
+        "id": "ln-k4a3-q6",
+        "type": "multiple-choice",
+        "question": "Esengo brought things for the shop and says: \"Futa falanga ntuku misato.\" Pay with FC 10 notes.",
+        "questionFr": "Esengo a livré la boutique et dit : « Futa falanga ntuku misato. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"Ntuku misato\" = thirty.",
+        "explainFr": "« Ntuku misato » = trente.",
+        "act": {
+          "scene": "shop",
+          "line": "Futa falanga ntuku misato.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k4a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Futa\" mean?",
+        "questionFr": "Que veut dire « Futa » ?",
+        "correctAnswer": "Pay",
+        "options": [
+          "Thirty",
+          "Forty",
+          "Pay",
+          "Franc (money)"
+        ],
+        "correctAnswerFr": "Paie",
+        "optionsFr": [
+          "Trente",
+          "Quarante",
+          "Paie",
+          "Franc"
+        ],
+        "explain": "\"Futa\" = Pay.",
+        "explainFr": "« Futa » = Paie."
+      },
+      {
+        "id": "ln-k4a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Zongisa mbongo\" mean?",
+        "questionFr": "Que veut dire « Zongisa mbongo » ?",
+        "correctAnswer": "Give the change back",
+        "options": [
+          "Thirty",
+          "Fifty",
+          "Give the change back",
+          "Franc (money)"
+        ],
+        "correctAnswerFr": "Rends la monnaie",
+        "optionsFr": [
+          "Trente",
+          "Cinquante",
+          "Rends la monnaie",
+          "Franc"
+        ],
+        "explain": "\"Zongisa mbongo\" = Give the change back.",
+        "explainFr": "« Zongisa mbongo » = Rends la monnaie."
+      },
+      {
+        "id": "ln-k4a3-q9",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Lingala",
+        "questionFr": "Écris « Trente » en lingala",
+        "correctAnswer": "Ntuku misato",
+        "explain": "\"Ntuku misato\" = Thirty.",
+        "explainFr": "« Ntuku misato » = Trente."
+      },
+      {
+        "id": "ln-k4a3-q10",
+        "type": "multiple-choice",
+        "question": "Kiese brought things for the shop and says: \"Nyonso ezali falanga ntuku minei.\" Pay with FC 10 notes.",
+        "questionFr": "Kiese a livré la boutique et dit : « Nyonso ezali falanga ntuku minei. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "\"Nyonso\" = all of it: forty francs.",
+        "explainFr": "« Nyonso » = le tout : quarante francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Nyonso ezali falanga ntuku minei.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k4a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay\" in Lingala?",
+        "questionFr": "Comment dit-on « Paie » en lingala ?",
+        "correctAnswer": "Futa",
+        "options": [
+          "Ntuku mitano",
+          "Ntuku minei",
+          "Falanga",
+          "Futa"
+        ],
+        "explain": "\"Futa\" = Pay.",
+        "explainFr": "« Futa » = Paie."
+      },
+      {
+        "id": "ln-k4a3-q12",
+        "type": "type-answer",
+        "question": "Type \"Franc (money)\" in Lingala",
+        "questionFr": "Écris « Franc » en lingala",
+        "correctAnswer": "Falanga",
+        "explain": "\"Falanga\" = the franc, DR Congo's money (FC).",
+        "explainFr": "« Falanga » = le franc, la monnaie de la RD Congo (FC)."
+      },
+      {
+        "id": "ln-k4a3-q13",
+        "type": "type-answer",
+        "question": "Type \"Forty\" in Lingala",
+        "questionFr": "Écris « Quarante » en lingala",
+        "correctAnswer": "Ntuku minei",
+        "explain": "\"Ntuku minei\" = Forty.",
+        "explainFr": "« Ntuku minei » = Quarante."
+      },
+      {
+        "id": "ln-k4a3-q14",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe brought things for the shop and says: \"Ezali falanga ntuku mitano.\" Pay with FC 10 notes.",
+        "questionFr": "Koko Ndombe a livré la boutique et dit : « Ezali falanga ntuku mitano. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "\"Ntuku mitano\" = fifty.",
+        "explainFr": "« Ntuku mitano » = cinquante.",
+        "act": {
+          "scene": "shop",
+          "line": "Ezali falanga ntuku mitano.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k4a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give the change back\" in Lingala?",
+        "questionFr": "Comment dit-on « Rends la monnaie » en lingala ?",
+        "correctAnswer": "Zongisa mbongo",
+        "options": [
+          "Ntuku minei",
+          "Zongisa mbongo",
+          "Ntuku mitano",
+          "Futa"
+        ],
+        "explain": "\"Zongisa mbongo\" = Give the change back.",
+        "explainFr": "« Zongisa mbongo » = Rends la monnaie."
+      },
+      {
+        "id": "ln-k4a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Lingala?",
+        "questionFr": "Comment dit-on « Trente » en lingala ?",
+        "correctAnswer": "Ntuku misato",
+        "options": [
+          "Ntuku misato",
+          "Falanga",
+          "Zongisa mbongo",
+          "Ntuku minei"
+        ],
+        "explain": "\"Ntuku misato\" = Thirty.",
+        "explainFr": "« Ntuku misato » = Trente."
+      },
+      {
+        "id": "ln-k4a3-q17",
+        "type": "multiple-choice",
+        "question": "You paid too much. What do you ask for?",
+        "questionFr": "Tu as trop payé. Que demandes-tu ?",
+        "correctAnswer": "Zongisa mbongo",
+        "options": [
+          "Zongisa mbongo",
+          "Pesa ngai sabuni",
+          "Futa",
+          "Kende malamu"
+        ],
+        "explain": "\"Zongisa mbongo\" = give the money back: the change.",
+        "explainFr": "« Zongisa mbongo » = rends l'argent : la monnaie."
+      },
+      {
+        "id": "ln-k4a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifty\" in Lingala?",
+        "questionFr": "Comment dit-on « Cinquante » en lingala ?",
+        "correctAnswer": "Ntuku mitano",
+        "options": [
+          "Ntuku minei",
+          "Ntuku mitano",
+          "Futa",
+          "Falanga"
+        ],
+        "explain": "\"Ntuku mitano\" = Fifty.",
+        "explainFr": "« Ntuku mitano » = Cinquante."
+      },
+      {
+        "id": "ln-k4a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Lingala?",
+        "questionFr": "Comment dit-on « Quarante » en lingala ?",
+        "correctAnswer": "Ntuku minei",
+        "options": [
+          "Ntuku misato",
+          "Ntuku minei",
+          "Zongisa mbongo",
+          "Futa"
+        ],
+        "explain": "\"Ntuku minei\" = Forty.",
+        "explainFr": "« Ntuku minei » = Quarante."
+      },
+      {
+        "id": "ln-k4a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Franc (money)\" in Lingala?",
+        "questionFr": "Comment dit-on « Franc » en lingala ?",
+        "correctAnswer": "Falanga",
+        "options": [
+          "Ntuku misato",
+          "Zongisa mbongo",
+          "Ntuku mitano",
+          "Falanga"
+        ],
+        "explain": "\"Falanga\" = the franc, DR Congo's money (FC).",
+        "explainFr": "« Falanga » = le franc, la monnaie de la RD Congo (FC)."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4a-4",
+    "stageId": "lingala-stage-4",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Likolo, kati, nse: on, in, under",
+    "titleFr": "Likolo, kati, nse : sur, dans, sous",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Likolo ya\" mean?",
+        "questionFr": "Que veut dire « Likolo ya » ?",
+        "correctAnswer": "On, on top of",
+        "options": [
+          "Basket",
+          "On, on top of",
+          "In, inside",
+          "Under"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Panier",
+          "Sur",
+          "Dans",
+          "Sous"
+        ],
+        "explain": "\"Likolo ya\" = On, on top of.",
+        "explainFr": "« Likolo ya » = Sur."
+      },
+      {
+        "id": "ln-k4a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia sabuni likolo ya mesa.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia sabuni likolo ya mesa. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "\"Likolo ya mesa\" = on the table.",
+        "explainFr": "« Likolo ya mesa » = sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia sabuni likolo ya mesa.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k4a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kati ya\" mean?",
+        "questionFr": "Que veut dire « Kati ya » ?",
+        "correctAnswer": "In, inside",
+        "options": [
+          "Put",
+          "Table",
+          "In, inside",
+          "Under"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Mets",
+          "Table",
+          "Dans",
+          "Sous"
+        ],
+        "explain": "\"Kati ya\" = In, inside.",
+        "explainFr": "« Kati ya » = Dans."
+      },
+      {
+        "id": "ln-k4a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Na nse ya\" mean?",
+        "questionFr": "Que veut dire « Na nse ya » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "On, on top of",
+          "Under",
+          "Put",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Sur",
+          "Sous",
+          "Mets",
+          "Dans"
+        ],
+        "explain": "\"Na nse ya\" = Under.",
+        "explainFr": "« Na nse ya » = Sous."
+      },
+      {
+        "id": "ln-k4a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Tia\" mean?",
+        "questionFr": "Que veut dire « Tia » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Table",
+          "In, inside",
+          "Put",
+          "Basket"
+        ],
+        "correctAnswerFr": "Mets",
+        "optionsFr": [
+          "Table",
+          "Dans",
+          "Mets",
+          "Panier"
+        ],
+        "explain": "\"Tia ... likolo ya\" = put on, \"tia ... na kati ya\" = put in, \"tia ... na nse ya\" = put under.",
+        "explainFr": "« Tia ... likolo ya » = mettre sur, « tia ... na kati ya » = mettre dans, « tia ... na nse ya » = mettre sous."
+      },
+      {
+        "id": "ln-k4a4-q6",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia mampa na kati ya kitunga.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia mampa na kati ya kitunga. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "\"Na kati ya kitunga\" = in the basket.",
+        "explainFr": "« Na kati ya kitunga » = dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia mampa na kati ya kitunga.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k4a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mesa\" mean?",
+        "questionFr": "Que veut dire « Mesa » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "On, on top of",
+          "Table",
+          "Put",
+          "Under"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Sur",
+          "Table",
+          "Mets",
+          "Sous"
+        ],
+        "explain": "\"Mesa\" = Table.",
+        "explainFr": "« Mesa » = Table."
+      },
+      {
+        "id": "ln-k4a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kitunga\" mean?",
+        "questionFr": "Que veut dire « Kitunga » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "In, inside",
+          "Put",
+          "Basket",
+          "On, on top of"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Dans",
+          "Mets",
+          "Panier",
+          "Sur"
+        ],
+        "explain": "\"Kitunga\" = Basket.",
+        "explainFr": "« Kitunga » = Panier."
+      },
+      {
+        "id": "ln-k4a4-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"In, inside\" in Lingala?",
+        "questionFr": "Comment dit-on « Dans » en lingala ?",
+        "correctAnswer": "Kati ya",
+        "options": [
+          "Kati ya",
+          "Tia",
+          "Likolo ya",
+          "Mesa"
+        ],
+        "explain": "\"Kati ya\" = In, inside.",
+        "explainFr": "« Kati ya » = Dans."
+      },
+      {
+        "id": "ln-k4a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe says: \"Tia mafuta na nse ya kiti.\"",
+        "questionFr": "Fais ce que dit Koko Ndombe : « Tia mafuta na nse ya kiti. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "\"Na nse ya kiti\" = under the bench.",
+        "explainFr": "« Na nse ya kiti » = sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia mafuta na nse ya kiti.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k4a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Lingala?",
+        "questionFr": "Comment dit-on « Mets » en lingala ?",
+        "correctAnswer": "Tia",
+        "options": [
+          "Tia",
+          "Kati ya",
+          "Mesa",
+          "Na nse ya"
+        ],
+        "explain": "\"Tia ... likolo ya\" = put on, \"tia ... na kati ya\" = put in, \"tia ... na nse ya\" = put under.",
+        "explainFr": "« Tia ... likolo ya » = mettre sur, « tia ... na kati ya » = mettre dans, « tia ... na nse ya » = mettre sous."
+      },
+      {
+        "id": "ln-k4a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"On, on top of\" in Lingala?",
+        "questionFr": "Comment dit-on « Sur » en lingala ?",
+        "correctAnswer": "Likolo ya",
+        "options": [
+          "Tia",
+          "Likolo ya",
+          "Mesa",
+          "Na nse ya"
+        ],
+        "explain": "\"Likolo ya\" = On, on top of.",
+        "explainFr": "« Likolo ya » = Sur."
+      },
+      {
+        "id": "ln-k4a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Lingala?",
+        "questionFr": "Comment dit-on « Panier » en lingala ?",
+        "correctAnswer": "Kitunga",
+        "options": [
+          "Kitunga",
+          "Kati ya",
+          "Tia",
+          "Na nse ya"
+        ],
+        "explain": "\"Kitunga\" = Basket.",
+        "explainFr": "« Kitunga » = Panier."
+      },
+      {
+        "id": "ln-k4a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Kiese says: \"Tia maki likolo ya mesa, malembe!\"",
+        "questionFr": "Fais ce que dit Kiese : « Tia maki likolo ya mesa, malembe! »",
+        "correctAnswer": "Put the eggs on the table",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar on the table"
+        ],
+        "correctAnswerFr": "Mets les œufs sur la table",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre sur la table"
+        ],
+        "explain": "Eggs on the table: slowly!",
+        "explainFr": "Les œufs sur la table : doucement !",
+        "act": {
+          "scene": "shop",
+          "line": "Tia maki likolo ya mesa, malembe!",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k4a4-q15",
+        "type": "type-answer",
+        "question": "Type \"On, on top of\" in Lingala",
+        "questionFr": "Écris « Sur » en lingala",
+        "correctAnswer": "Likolo ya",
+        "explain": "\"Likolo ya\" = On, on top of.",
+        "explainFr": "« Likolo ya » = Sur."
+      },
+      {
+        "id": "ln-k4a4-q16",
+        "type": "type-answer",
+        "question": "Type \"In, inside\" in Lingala",
+        "questionFr": "Écris « Dans » en lingala",
+        "correctAnswer": "Kati ya",
+        "explain": "\"Kati ya\" = In, inside.",
+        "explainFr": "« Kati ya » = Dans."
+      },
+      {
+        "id": "ln-k4a4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Lingala?",
+        "questionFr": "Comment dit-on « Sous » en lingala ?",
+        "correctAnswer": "Na nse ya",
+        "options": [
+          "Mesa",
+          "Tia",
+          "Kati ya",
+          "Na nse ya"
+        ],
+        "explain": "\"Na nse ya\" = Under.",
+        "explainFr": "« Na nse ya » = Sous."
+      },
+      {
+        "id": "ln-k4a4-q18",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia sukali na kati ya kitunga.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia sukali na kati ya kitunga. »",
+        "correctAnswer": "Put the sugar in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar in the basket.",
+        "explainFr": "Le sucre dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia sukali na kati ya kitunga.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k4a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Lingala?",
+        "questionFr": "Comment dit-on « Table » en lingala ?",
+        "correctAnswer": "Mesa",
+        "options": [
+          "Mesa",
+          "Na nse ya",
+          "Likolo ya",
+          "Kitunga"
+        ],
+        "explain": "\"Mesa\" = Table.",
+        "explainFr": "« Mesa » = Table."
+      },
+      {
+        "id": "ln-k4a4-q20",
+        "type": "type-answer",
+        "question": "Type \"Under\" in Lingala",
+        "questionFr": "Écris « Sous » en lingala",
+        "correctAnswer": "Na nse ya",
+        "explain": "\"Na nse ya\" = Under.",
+        "explainFr": "« Na nse ya » = Sous."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4a-5",
+    "stageId": "lingala-stage-4",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the shop chest",
+    "titleFr": "Révision : le coffre de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ntuku mitano\" mean?",
+        "questionFr": "Que veut dire « Ntuku mitano » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Give the change back",
+          "Thirty",
+          "Forty",
+          "Fifty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Rends la monnaie",
+          "Trente",
+          "Quarante",
+          "Cinquante"
+        ],
+        "explain": "\"Ntuku mitano\" = Fifty.",
+        "explainFr": "« Ntuku mitano » = Cinquante."
+      },
+      {
+        "id": "ln-k4a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kati ya\" mean?",
+        "questionFr": "Que veut dire « Kati ya » ?",
+        "correctAnswer": "In, inside",
+        "options": [
+          "Put",
+          "Table",
+          "In, inside",
+          "Under"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Mets",
+          "Table",
+          "Dans",
+          "Sous"
+        ],
+        "explain": "\"Kati ya\" = In, inside.",
+        "explainFr": "« Kati ya » = Dans."
+      },
+      {
+        "id": "ln-k4a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"On, on top of\" in Lingala?",
+        "questionFr": "Comment dit-on « Sur » en lingala ?",
+        "correctAnswer": "Likolo ya",
+        "options": [
+          "Tia",
+          "Likolo ya",
+          "Mesa",
+          "Na nse ya"
+        ],
+        "explain": "\"Likolo ya\" = On, on top of.",
+        "explainFr": "« Likolo ya » = Sur."
+      },
+      {
+        "id": "ln-k4a5-q4",
+        "type": "type-answer",
+        "question": "Type \"Forty\" in Lingala",
+        "questionFr": "Écris « Quarante » en lingala",
+        "correctAnswer": "Ntuku minei",
+        "explain": "\"Ntuku minei\" = Forty.",
+        "explainFr": "« Ntuku minei » = Quarante."
+      },
+      {
+        "id": "ln-k4a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Lingala?",
+        "questionFr": "Comment dit-on « Quarante » en lingala ?",
+        "correctAnswer": "Ntuku minei",
+        "options": [
+          "Ntuku misato",
+          "Ntuku minei",
+          "Zongisa mbongo",
+          "Futa"
+        ],
+        "explain": "\"Ntuku minei\" = Forty.",
+        "explainFr": "« Ntuku minei » = Quarante."
+      },
+      {
+        "id": "ln-k4a5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Palado, pesa ngai sabuni.\"",
+        "questionFr": "Fais ce que demande Esengo : « Palado, pesa ngai sabuni. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Sabuni\" = soap.",
+        "explainFr": "« Sabuni » = savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Palado, pesa ngai sabuni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Lingala?",
+        "questionFr": "Comment dit-on « Sous » en lingala ?",
+        "correctAnswer": "Na nse ya",
+        "options": [
+          "Mesa",
+          "Tia",
+          "Kati ya",
+          "Na nse ya"
+        ],
+        "explain": "\"Na nse ya\" = Under.",
+        "explainFr": "« Na nse ya » = Sous."
+      },
+      {
+        "id": "ln-k4a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Lingala?",
+        "questionFr": "Comment dit-on « Savon » en lingala ?",
+        "correctAnswer": "Sabuni",
+        "options": [
+          "Mafuta",
+          "Mampa",
+          "Maki",
+          "Sabuni"
+        ],
+        "explain": "\"Sabuni\" = Soap.",
+        "explainFr": "« Sabuni » = Savon."
+      },
+      {
+        "id": "ln-k4a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mosaka\" mean?",
+        "questionFr": "Que veut dire « Mosaka » ?",
+        "correctAnswer": "Yellow (palm-nut colour)",
+        "options": [
+          "Yellow (palm-nut colour)",
+          "Cup",
+          "White",
+          "Green"
+        ],
+        "correctAnswerFr": "Jaune (couleur de noix de palme)",
+        "optionsFr": [
+          "Jaune (couleur de noix de palme)",
+          "Tasse",
+          "Blanc",
+          "Vert"
+        ],
+        "explain": "\"Ya mosaka\" = the colour of palm-nut sauce: yellow-orange. Many people in Kinshasa also say \"jaune\".",
+        "explainFr": "« Ya mosaka » = la couleur de la sauce de noix de palme : jaune-orange. À Kinshasa on dit aussi « jaune »."
+      },
+      {
+        "id": "ln-k4a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green\" in Lingala?",
+        "questionFr": "Comment dit-on « Vert » en lingala ?",
+        "correctAnswer": "Ya pondu",
+        "options": [
+          "Kopo",
+          "Ya pondu",
+          "Mosaka",
+          "Pembe"
+        ],
+        "explain": "\"Ya pondu\" = the colour of cassava leaves: green.",
+        "explainFr": "« Ya pondu » = la couleur des feuilles de manioc : vert."
+      },
+      {
+        "id": "ln-k4a5-q11",
+        "type": "type-answer",
+        "question": "Type \"On, on top of\" in Lingala",
+        "questionFr": "Écris « Sur » en lingala",
+        "correctAnswer": "Likolo ya",
+        "explain": "\"Likolo ya\" = On, on top of.",
+        "explainFr": "« Likolo ya » = Sur."
+      },
+      {
+        "id": "ln-k4a5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia sabuni likolo ya mesa.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia sabuni likolo ya mesa. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "\"Likolo ya mesa\" = on the table.",
+        "explainFr": "« Likolo ya mesa » = sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia sabuni likolo ya mesa.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k4a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Futa\" mean?",
+        "questionFr": "Que veut dire « Futa » ?",
+        "correctAnswer": "Pay",
+        "options": [
+          "Thirty",
+          "Forty",
+          "Pay",
+          "Franc (money)"
+        ],
+        "correctAnswerFr": "Paie",
+        "optionsFr": [
+          "Trente",
+          "Quarante",
+          "Paie",
+          "Franc"
+        ],
+        "explain": "\"Futa\" = Pay.",
+        "explainFr": "« Futa » = Paie."
+      },
+      {
+        "id": "ln-k4a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Lingala?",
+        "questionFr": "Comment dit-on « Riz » en lingala ?",
+        "correctAnswer": "Loso",
+        "options": [
+          "Sabuni",
+          "Mampa",
+          "Sukali",
+          "Loso"
+        ],
+        "explain": "\"Loso\" = Rice.",
+        "explainFr": "« Loso » = Riz."
+      },
+      {
+        "id": "ln-k4a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eggs\" in Lingala?",
+        "questionFr": "Comment dit-on « Œufs » en lingala ?",
+        "correctAnswer": "Maki",
+        "options": [
+          "Maki",
+          "Mafuta",
+          "Sabuni",
+          "Loso"
+        ],
+        "explain": "\"Maki\" = Eggs.",
+        "explainFr": "« Maki » = Œufs."
+      },
+      {
+        "id": "ln-k4a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Moindo\" mean?",
+        "questionFr": "Que veut dire « Moindo » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Yellow (palm-nut colour)",
+          "Black",
+          "Cup",
+          "Green"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Jaune (couleur de noix de palme)",
+          "Noir",
+          "Tasse",
+          "Vert"
+        ],
+        "explain": "\"Moindo\" = Black.",
+        "explainFr": "« Moindo » = Noir."
+      },
+      {
+        "id": "ln-k4a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Mafuta\" mean?",
+        "questionFr": "Que veut dire « Mafuta » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Oil",
+          "Eggs",
+          "Seller",
+          "Rice"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Huile",
+          "Œufs",
+          "Vendeur",
+          "Riz"
+        ],
+        "explain": "\"Mafuta\" = oil; \"mafuta ya mbila\" = red palm oil.",
+        "explainFr": "« Mafuta » = huile ; « mafuta ya mbila » = huile de palme rouge."
+      },
+      {
+        "id": "ln-k4a5-q18",
+        "type": "multiple-choice",
+        "question": "Kiese brought things for the shop and says: \"Nyonso ezali falanga ntuku minei.\" Pay with FC 10 notes.",
+        "questionFr": "Kiese a livré la boutique et dit : « Nyonso ezali falanga ntuku minei. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "\"Nyonso\" = all of it: forty francs.",
+        "explainFr": "« Nyonso » = le tout : quarante francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Nyonso ezali falanga ntuku minei.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k4a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Lingala?",
+        "questionFr": "Comment dit-on « Blanc » en lingala ?",
+        "correctAnswer": "Pembe",
+        "options": [
+          "Motane",
+          "Pembe",
+          "Mosaka",
+          "Moindo"
+        ],
+        "explain": "\"Pembe\" = White.",
+        "explainFr": "« Pembe » = Blanc."
+      },
+      {
+        "id": "ln-k4a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Nalingi kopo ya pembe.\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Nalingi kopo ya pembe. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Pembe\" = white.",
+        "explainFr": "« Pembe » = blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "Nalingi kopo ya pembe.",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k4a-6",
+    "stageId": "lingala-stage-4",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day at the shop",
+    "titleFr": "Une journée à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4a6-q1",
+        "type": "multiple-choice",
+        "question": "Mama Nsimba opens her shop: \"Mbote! Yaka, salisa ngai.\" What does she want?",
+        "questionFr": "Mama Nsimba ouvre sa boutique : « Mbote ! Yaka, salisa ngai. » Que veut-elle ?",
+        "correctAnswer": "Help",
+        "options": [
+          "Help",
+          "Money",
+          "Water",
+          "A song"
+        ],
+        "correctAnswerFr": "De l'aide",
+        "optionsFr": [
+          "De l'aide",
+          "De l'argent",
+          "De l'eau",
+          "Une chanson"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mbote! Yaka, salisa ngai.",
+          "wave": true
+        }
+      },
+      {
+        "id": "ln-k4a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sukali\" mean?",
+        "questionFr": "Que veut dire « Sukali » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Eggs",
+          "Seller",
+          "Sugar",
+          "Bread"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Œufs",
+          "Vendeur",
+          "Sucre",
+          "Pain"
+        ],
+        "explain": "\"Sukali\" = Sugar.",
+        "explainFr": "« Sukali » = Sucre."
+      },
+      {
+        "id": "ln-k4a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Lingala?",
+        "questionFr": "Comment dit-on « Mets » en lingala ?",
+        "correctAnswer": "Tia",
+        "options": [
+          "Tia",
+          "Kati ya",
+          "Mesa",
+          "Na nse ya"
+        ],
+        "explain": "\"Tia ... likolo ya\" = put on, \"tia ... na kati ya\" = put in, \"tia ... na nse ya\" = put under.",
+        "explainFr": "« Tia ... likolo ya » = mettre sur, « tia ... na kati ya » = mettre dans, « tia ... na nse ya » = mettre sous."
+      },
+      {
+        "id": "ln-k4a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Pesa ngai mampa na maki... mampa liboso.\"",
+        "questionFr": "Fais ce que demande Kiese : « Pesa ngai mampa na maki... mampa liboso. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Bread first (\"liboso\" = first).",
+        "explainFr": "Le pain d'abord (« liboso » = d'abord).",
+        "act": {
+          "scene": "shop",
+          "line": "Pesa ngai mampa na maki... mampa liboso.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k4a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mosaka\" mean?",
+        "questionFr": "Que veut dire « Mosaka » ?",
+        "correctAnswer": "Yellow (palm-nut colour)",
+        "options": [
+          "Yellow (palm-nut colour)",
+          "Cup",
+          "White",
+          "Green"
+        ],
+        "correctAnswerFr": "Jaune (couleur de noix de palme)",
+        "optionsFr": [
+          "Jaune (couleur de noix de palme)",
+          "Tasse",
+          "Blanc",
+          "Vert"
+        ],
+        "explain": "\"Ya mosaka\" = the colour of palm-nut sauce: yellow-orange. Many people in Kinshasa also say \"jaune\".",
+        "explainFr": "« Ya mosaka » = la couleur de la sauce de noix de palme : jaune-orange. À Kinshasa on dit aussi « jaune »."
+      },
+      {
+        "id": "ln-k4a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mampa\" mean?",
+        "questionFr": "Que veut dire « Mampa » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Eggs",
+          "Rice",
+          "Sugar",
+          "Bread"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Œufs",
+          "Riz",
+          "Sucre",
+          "Pain"
+        ],
+        "explain": "\"Mampa\" = Bread.",
+        "explainFr": "« Mampa » = Pain."
+      },
+      {
+        "id": "ln-k4a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Kopo ya mosaka.\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Kopo ya mosaka. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The yellow cup.",
+        "explainFr": "La tasse jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Kopo ya mosaka.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k4a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow (palm-nut colour)\" in Lingala?",
+        "questionFr": "Comment dit-on « Jaune (couleur de noix de palme) » en lingala ?",
+        "correctAnswer": "Mosaka",
+        "options": [
+          "Motane",
+          "Ya pondu",
+          "Kopo",
+          "Mosaka"
+        ],
+        "explain": "\"Ya mosaka\" = the colour of palm-nut sauce: yellow-orange. Many people in Kinshasa also say \"jaune\".",
+        "explainFr": "« Ya mosaka » = la couleur de la sauce de noix de palme : jaune-orange. À Kinshasa on dit aussi « jaune »."
+      },
+      {
+        "id": "ln-k4a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Lingala?",
+        "questionFr": "Comment dit-on « Panier » en lingala ?",
+        "correctAnswer": "Kitunga",
+        "options": [
+          "Kitunga",
+          "Kati ya",
+          "Tia",
+          "Na nse ya"
+        ],
+        "explain": "\"Kitunga\" = Basket.",
+        "explainFr": "« Kitunga » = Panier."
+      },
+      {
+        "id": "ln-k4a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia loso na kati ya kitunga.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia loso na kati ya kitunga. »",
+        "correctAnswer": "Put the rice in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the rice on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Rice in the basket.",
+        "explainFr": "Le riz dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia loso na kati ya kitunga.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k4a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Lingala?",
+        "questionFr": "Comment dit-on « Table » en lingala ?",
+        "correctAnswer": "Mesa",
+        "options": [
+          "Mesa",
+          "Na nse ya",
+          "Likolo ya",
+          "Kitunga"
+        ],
+        "explain": "\"Mesa\" = Table.",
+        "explainFr": "« Mesa » = Table."
+      },
+      {
+        "id": "ln-k4a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green\" in Lingala?",
+        "questionFr": "Comment dit-on « Vert » en lingala ?",
+        "correctAnswer": "Ya pondu",
+        "options": [
+          "Kopo",
+          "Ya pondu",
+          "Mosaka",
+          "Pembe"
+        ],
+        "explain": "\"Ya pondu\" = the colour of cassava leaves: green.",
+        "explainFr": "« Ya pondu » = la couleur des feuilles de manioc : vert."
+      },
+      {
+        "id": "ln-k4a6-q13",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe brought things for the shop and says: \"Ezali falanga ntuku misato.\" Pay with FC 10 notes.",
+        "questionFr": "Koko Ndombe a livré la boutique et dit : « Ezali falanga ntuku misato. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Thirty francs for the delivery.",
+        "explainFr": "Trente francs pour la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Ezali falanga ntuku misato.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k4a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Moindo\" mean?",
+        "questionFr": "Que veut dire « Moindo » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Yellow (palm-nut colour)",
+          "Black",
+          "Cup",
+          "Green"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Jaune (couleur de noix de palme)",
+          "Noir",
+          "Tasse",
+          "Vert"
+        ],
+        "explain": "\"Moindo\" = Black.",
+        "explainFr": "« Moindo » = Noir."
+      },
+      {
+        "id": "ln-k4a6-q15",
+        "type": "multiple-choice",
+        "question": "DR Congo's flag is sky blue with a red stripe and a yellow star. Which word is red?",
+        "questionFr": "Le drapeau de la RD Congo est bleu ciel, avec une bande rouge et une étoile jaune. Quel mot veut dire rouge ?",
+        "correctAnswer": "Motane",
+        "options": [
+          "Motane",
+          "Pembe",
+          "Mosaka",
+          "Moindo"
+        ],
+        "explain": "The yellow star: monzoto ya mosaka.",
+        "explainFr": "L'étoile jaune : monzoto ya mosaka."
+      },
+      {
+        "id": "ln-k4a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Pesa ngai mafuta.\"",
+        "questionFr": "Fais ce que demande Esengo : « Pesa ngai mafuta. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Oil for the sauce.",
+        "explainFr": "De l'huile pour la sauce.",
+        "act": {
+          "scene": "shop",
+          "line": "Pesa ngai mafuta.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Lingala?",
+        "questionFr": "Comment dit-on « Huile » en lingala ?",
+        "correctAnswer": "Mafuta",
+        "options": [
+          "Loso",
+          "Sukali",
+          "Moteki",
+          "Mafuta"
+        ],
+        "explain": "\"Mafuta\" = oil; \"mafuta ya mbila\" = red palm oil.",
+        "explainFr": "« Mafuta » = huile ; « mafuta ya mbila » = huile de palme rouge."
+      },
+      {
+        "id": "ln-k4a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Lingala?",
+        "questionFr": "Comment dit-on « Blanc » en lingala ?",
+        "correctAnswer": "Pembe",
+        "options": [
+          "Motane",
+          "Pembe",
+          "Mosaka",
+          "Moindo"
+        ],
+        "explain": "\"Pembe\" = White.",
+        "explainFr": "« Pembe » = Blanc."
+      },
+      {
+        "id": "ln-k4a6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Memela bilei, tolia!\"",
+        "questionFr": "Fais ce que demande Esengo : « Memela bilei, tolia! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Tolia\" = let us eat: lunch at the shop.",
+        "explainFr": "« Tolia » = mangeons : le déjeuner à la boutique.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela bilei, tolia!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Tia\" mean?",
+        "questionFr": "Que veut dire « Tia » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Table",
+          "In, inside",
+          "Put",
+          "Basket"
+        ],
+        "correctAnswerFr": "Mets",
+        "optionsFr": [
+          "Table",
+          "Dans",
+          "Mets",
+          "Panier"
+        ],
+        "explain": "\"Tia ... likolo ya\" = put on, \"tia ... na kati ya\" = put in, \"tia ... na nse ya\" = put under.",
+        "explainFr": "« Tia ... likolo ya » = mettre sur, « tia ... na kati ya » = mettre dans, « tia ... na nse ya » = mettre sous."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4a-7",
+    "stageId": "lingala-stage-4",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The shop test",
+    "titleFr": "L'épreuve de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4a7-q1",
+        "type": "multiple-choice",
+        "question": "The shop test. A woman wants the white cup and some soap. What does she say?",
+        "questionFr": "L'épreuve de la boutique. Une femme veut la tasse blanche et du savon. Que dit-elle ?",
+        "correctAnswer": "Pesa ngai kopo ya pembe na sabuni",
+        "options": [
+          "Pesa ngai kopo ya pembe na sabuni",
+          "Pesa ngai kopo ya moindo na mampa",
+          "Pesa ngai loso na mafuta",
+          "Pesa ngai maki"
+        ],
+        "explain": "\"Na\" = and: the white cup AND soap.",
+        "explainFr": "« Na » = et : la tasse blanche ET du savon.",
+        "talk": {
+          "who": "ada",
+          "line": "Palado..."
+        }
+      },
+      {
+        "id": "ln-k4a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow (palm-nut colour)\" in Lingala?",
+        "questionFr": "Comment dit-on « Jaune (couleur de noix de palme) » en lingala ?",
+        "correctAnswer": "Mosaka",
+        "options": [
+          "Motane",
+          "Ya pondu",
+          "Kopo",
+          "Mosaka"
+        ],
+        "explain": "\"Ya mosaka\" = the colour of palm-nut sauce: yellow-orange. Many people in Kinshasa also say \"jaune\".",
+        "explainFr": "« Ya mosaka » = la couleur de la sauce de noix de palme : jaune-orange. À Kinshasa on dit aussi « jaune »."
+      },
+      {
+        "id": "ln-k4a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"On, on top of\" in Lingala?",
+        "questionFr": "Comment dit-on « Sur » en lingala ?",
+        "correctAnswer": "Likolo ya",
+        "options": [
+          "Tia",
+          "Likolo ya",
+          "Mesa",
+          "Na nse ya"
+        ],
+        "explain": "\"Likolo ya\" = On, on top of.",
+        "explainFr": "« Likolo ya » = Sur."
+      },
+      {
+        "id": "ln-k4a7-m3",
+        "type": "type-answer",
+        "question": "Type \"In, inside\" in Lingala",
+        "questionFr": "Écris « Dans » en lingala",
+        "correctAnswer": "Kati ya",
+        "explain": "\"Kati ya\" = In, inside.",
+        "explainFr": "« Kati ya » = Dans."
+      },
+      {
+        "id": "ln-k4a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Tia\" mean?",
+        "questionFr": "Que veut dire « Tia » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Table",
+          "In, inside",
+          "Put",
+          "Basket"
+        ],
+        "correctAnswerFr": "Mets",
+        "optionsFr": [
+          "Table",
+          "Dans",
+          "Mets",
+          "Panier"
+        ],
+        "explain": "\"Tia ... likolo ya\" = put on, \"tia ... na kati ya\" = put in, \"tia ... na nse ya\" = put under.",
+        "explainFr": "« Tia ... likolo ya » = mettre sur, « tia ... na kati ya » = mettre dans, « tia ... na nse ya » = mettre sous."
+      },
+      {
+        "id": "ln-k4a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Falanga\" mean?",
+        "questionFr": "Que veut dire « Falanga » ?",
+        "correctAnswer": "Franc (money)",
+        "options": [
+          "Franc (money)",
+          "Give the change back",
+          "Forty",
+          "Pay"
+        ],
+        "correctAnswerFr": "Franc",
+        "optionsFr": [
+          "Franc",
+          "Rends la monnaie",
+          "Quarante",
+          "Paie"
+        ],
+        "explain": "\"Falanga\" = the franc, DR Congo's money (FC).",
+        "explainFr": "« Falanga » = le franc, la monnaie de la RD Congo (FC)."
+      },
+      {
+        "id": "ln-k4a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Sukali\" mean?",
+        "questionFr": "Que veut dire « Sukali » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Eggs",
+          "Seller",
+          "Sugar",
+          "Bread"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Œufs",
+          "Vendeur",
+          "Sucre",
+          "Pain"
+        ],
+        "explain": "\"Sukali\" = Sugar.",
+        "explainFr": "« Sukali » = Sucre."
+      },
+      {
+        "id": "ln-k4a7-m7",
+        "type": "type-answer",
+        "question": "Type \"Red\" in Lingala",
+        "questionFr": "Écris « Rouge » en lingala",
+        "correctAnswer": "Motane",
+        "explain": "\"Ya motane\" = red: \"kopo ya motane\" = a red cup.",
+        "explainFr": "« Ya motane » = rouge : « kopo ya motane » = une tasse rouge."
+      },
+      {
+        "id": "ln-k4a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Lingala?",
+        "questionFr": "Comment dit-on « Quarante » en lingala ?",
+        "correctAnswer": "Ntuku minei",
+        "options": [
+          "Ntuku misato",
+          "Ntuku minei",
+          "Zongisa mbongo",
+          "Futa"
+        ],
+        "explain": "\"Ntuku minei\" = Forty.",
+        "explainFr": "« Ntuku minei » = Quarante."
+      },
+      {
+        "id": "ln-k4a7-m9",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia loso na kati ya kitunga.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia loso na kati ya kitunga. »",
+        "correctAnswer": "Put the rice in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the rice on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Rice in the basket.",
+        "explainFr": "Le riz dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia loso na kati ya kitunga.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k4a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sugar\" in Lingala?",
+        "questionFr": "Comment dit-on « Sucre » en lingala ?",
+        "correctAnswer": "Sukali",
+        "options": [
+          "Mampa",
+          "Sabuni",
+          "Sukali",
+          "Mafuta"
+        ],
+        "explain": "\"Sukali\" = Sugar.",
+        "explainFr": "« Sukali » = Sucre."
+      },
+      {
+        "id": "ln-k4a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Motane\" mean?",
+        "questionFr": "Que veut dire « Motane » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Green",
+          "Cup",
+          "Black",
+          "Red"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Vert",
+          "Tasse",
+          "Noir",
+          "Rouge"
+        ],
+        "explain": "\"Ya motane\" = red: \"kopo ya motane\" = a red cup.",
+        "explainFr": "« Ya motane » = rouge : « kopo ya motane » = une tasse rouge."
+      },
+      {
+        "id": "ln-k4a7-m12",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Pesa ngai mafuta.\"",
+        "questionFr": "Fais ce que demande Esengo : « Pesa ngai mafuta. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Oil for the sauce.",
+        "explainFr": "De l'huile pour la sauce.",
+        "act": {
+          "scene": "shop",
+          "line": "Pesa ngai mafuta.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Lingala?",
+        "questionFr": "Comment dit-on « Savon » en lingala ?",
+        "correctAnswer": "Sabuni",
+        "options": [
+          "Mafuta",
+          "Mampa",
+          "Maki",
+          "Sabuni"
+        ],
+        "explain": "\"Sabuni\" = Soap.",
+        "explainFr": "« Sabuni » = Savon."
+      },
+      {
+        "id": "ln-k4a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Ya pondu\" mean?",
+        "questionFr": "Que veut dire « Ya pondu » ?",
+        "correctAnswer": "Green",
+        "options": [
+          "Cup",
+          "Yellow (palm-nut colour)",
+          "Red",
+          "Green"
+        ],
+        "correctAnswerFr": "Vert",
+        "optionsFr": [
+          "Tasse",
+          "Jaune (couleur de noix de palme)",
+          "Rouge",
+          "Vert"
+        ],
+        "explain": "\"Ya pondu\" = the colour of cassava leaves: green.",
+        "explainFr": "« Ya pondu » = la couleur des feuilles de manioc : vert."
+      },
+      {
+        "id": "ln-k4a7-m15",
+        "type": "type-answer",
+        "question": "Type \"Franc (money)\" in Lingala",
+        "questionFr": "Écris « Franc » en lingala",
+        "correctAnswer": "Falanga",
+        "explain": "\"Falanga\" = the franc, DR Congo's money (FC).",
+        "explainFr": "« Falanga » = le franc, la monnaie de la RD Congo (FC)."
+      },
+      {
+        "id": "ln-k4a7-m16",
+        "type": "type-answer",
+        "question": "Type \"Under\" in Lingala",
+        "questionFr": "Écris « Sous » en lingala",
+        "correctAnswer": "Na nse ya",
+        "explain": "\"Na nse ya\" = Under.",
+        "explainFr": "« Na nse ya » = Sous."
+      },
+      {
+        "id": "ln-k4a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Ntuku misato\" mean?",
+        "questionFr": "Que veut dire « Ntuku misato » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Franc (money)",
+          "Fifty",
+          "Thirty",
+          "Give the change back"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Franc",
+          "Cinquante",
+          "Trente",
+          "Rends la monnaie"
+        ],
+        "explain": "\"Ntuku misato\" = Thirty.",
+        "explainFr": "« Ntuku misato » = Trente."
+      },
+      {
+        "id": "ln-k4a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Mampa\" mean?",
+        "questionFr": "Que veut dire « Mampa » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Eggs",
+          "Rice",
+          "Sugar",
+          "Bread"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Œufs",
+          "Riz",
+          "Sucre",
+          "Pain"
+        ],
+        "explain": "\"Mampa\" = Bread.",
+        "explainFr": "« Mampa » = Pain."
+      },
+      {
+        "id": "ln-k4a7-q20",
+        "type": "multiple-choice",
+        "question": "Mama Nsimba: \"Ozali moteki!\" What are you now?",
+        "questionFr": "Mama Nsimba : « Ozali moteki ! » Que es-tu maintenant ?",
+        "correctAnswer": "A seller",
+        "options": [
+          "A seller",
+          "A teacher",
+          "A cook",
+          "A guest"
+        ],
+        "correctAnswerFr": "Un vendeur",
+        "optionsFr": [
+          "Un vendeur",
+          "Un enseignant",
+          "Un cuisinier",
+          "Un invité"
+        ],
+        "explain": "\"Moteki\" = a seller: your title for this stage!",
+        "explainFr": "« Moteki » = un vendeur : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Osali malamu! Ozali moteki!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k4b-1",
+    "stageId": "lingala-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Nalingi, nalingi te: I want, I don't want",
+    "titleFr": "Nalingi, nalingi te : je veux, je ne veux pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4b1-q1",
+        "type": "multiple-choice",
+        "question": "Mama Nsimba asks a child \"Olingi nini?\" What does she ask?",
+        "questionFr": "Mama Nsimba demande à un enfant « Olingi nini ? » Que demande-t-elle ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "Where do you live?",
+          "How old are you?",
+          "Who are you?"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Où habites-tu ?",
+          "Quel âge as-tu ?",
+          "Qui es-tu ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Olingi nini?",
+          "reply": "Nalingi mampa!"
+        }
+      },
+      {
+        "id": "ln-k4b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nalingi\" mean?",
+        "questionFr": "Que veut dire « Nalingi » ?",
+        "correctAnswer": "I want, I like",
+        "options": [
+          "What do you want?",
+          "A lot, many",
+          "I want, I like",
+          "A little, small"
+        ],
+        "correctAnswerFr": "Je veux, j'aime",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Beaucoup",
+          "Je veux, j'aime",
+          "Un peu, petit"
+        ],
+        "explain": "\"Nalingi\" = I want, I like.",
+        "explainFr": "« Nalingi » = Je veux, j'aime."
+      },
+      {
+        "id": "ln-k4b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nalingi te\" mean?",
+        "questionFr": "Que veut dire « Nalingi te » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "A lot, many",
+          "I want, I like",
+          "I don't want",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Beaucoup",
+          "Je veux, j'aime",
+          "Je ne veux pas",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Te\" at the end makes it NOT.",
+        "explainFr": "« Te » à la fin rend la phrase négative."
+      },
+      {
+        "id": "ln-k4b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Olingi nini?\" mean?",
+        "questionFr": "Que veut dire « Olingi nini? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "Some, a part",
+          "A lot, many",
+          "What do you want?",
+          "I want, I like"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Un peu, une partie",
+          "Beaucoup",
+          "Que veux-tu ?",
+          "Je veux, j'aime"
+        ],
+        "explain": "\"Olingi nini?\" = What do you want?",
+        "explainFr": "« Olingi nini? » = Que veux-tu ?"
+      },
+      {
+        "id": "ln-k4b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Nalingi sukali moke.\"",
+        "questionFr": "Fais ce que demande Kiese : « Nalingi sukali moke. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Moke\" = a little.",
+        "explainFr": "« Moke » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Nalingi sukali moke.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k4b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndambo\" mean?",
+        "questionFr": "Que veut dire « Ndambo » ?",
+        "correctAnswer": "Some, a part",
+        "options": [
+          "What do you want?",
+          "A little, small",
+          "Some, a part",
+          "I want, I like"
+        ],
+        "correctAnswerFr": "Un peu, une partie",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Un peu, petit",
+          "Un peu, une partie",
+          "Je veux, j'aime"
+        ],
+        "explain": "\"Ndambo\" = Some, a part.",
+        "explainFr": "« Ndambo » = Un peu, une partie."
+      },
+      {
+        "id": "ln-k4b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Moke\" mean?",
+        "questionFr": "Que veut dire « Moke » ?",
+        "correctAnswer": "A little, small",
+        "options": [
+          "Some, a part",
+          "A lot, many",
+          "I want, I like",
+          "A little, small"
+        ],
+        "correctAnswerFr": "Un peu, petit",
+        "optionsFr": [
+          "Un peu, une partie",
+          "Beaucoup",
+          "Je veux, j'aime",
+          "Un peu, petit"
+        ],
+        "explain": "\"Moke\" = A little, small.",
+        "explainFr": "« Moke » = Un peu, petit."
+      },
+      {
+        "id": "ln-k4b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mingi\" mean?",
+        "questionFr": "Que veut dire « Mingi » ?",
+        "correctAnswer": "A lot, many",
+        "options": [
+          "A little, small",
+          "I don't want",
+          "Some, a part",
+          "A lot, many"
+        ],
+        "correctAnswerFr": "Beaucoup",
+        "optionsFr": [
+          "Un peu, petit",
+          "Je ne veux pas",
+          "Un peu, une partie",
+          "Beaucoup"
+        ],
+        "explain": "\"Mingi\" = A lot, many.",
+        "explainFr": "« Mingi » = Beaucoup."
+      },
+      {
+        "id": "ln-k4b1-q9",
+        "type": "multiple-choice",
+        "question": "You are offered very hot pepper sauce, but you do not want it. What do you say?",
+        "questionFr": "On te propose une sauce très pimentée, mais tu n'en veux pas. Que dis-tu ?",
+        "correctAnswer": "Te, nalingi te",
+        "options": [
+          "Te, nalingi te",
+          "Iyo, nalingi",
+          "Pesa ngai ndambo",
+          "Matondi mingi"
+        ],
+        "explain": "\"Nalingi te\" = I don't want; add \"matondi\" to be kind.",
+        "explainFr": "« Nalingi te » = je ne veux pas ; ajoute « matondi » pour être gentil."
+      },
+      {
+        "id": "ln-k4b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want, I like\" in Lingala?",
+        "questionFr": "Comment dit-on « Je veux, j'aime » en lingala ?",
+        "correctAnswer": "Nalingi",
+        "options": [
+          "Nalingi",
+          "Nalingi te",
+          "Ndambo",
+          "Mingi"
+        ],
+        "explain": "\"Nalingi\" = I want, I like.",
+        "explainFr": "« Nalingi » = Je veux, j'aime."
+      },
+      {
+        "id": "ln-k4b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Lingala?",
+        "questionFr": "Comment dit-on « Que veux-tu ? » en lingala ?",
+        "correctAnswer": "Olingi nini?",
+        "options": [
+          "Nalingi te",
+          "Ndambo",
+          "Olingi nini?",
+          "Nalingi"
+        ],
+        "explain": "\"Olingi nini?\" = What do you want?",
+        "explainFr": "« Olingi nini? » = Que veux-tu ?"
+      },
+      {
+        "id": "ln-k4b1-q12",
+        "type": "type-answer",
+        "question": "Type \"I want, I like\" in Lingala",
+        "questionFr": "Écris « Je veux, j'aime » en lingala",
+        "correctAnswer": "Nalingi",
+        "explain": "\"Nalingi\" = I want, I like.",
+        "explainFr": "« Nalingi » = Je veux, j'aime."
+      },
+      {
+        "id": "ln-k4b1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Nalingi maki mingi!\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Nalingi maki mingi! »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Mingi\" = a lot.",
+        "explainFr": "« Mingi » = beaucoup.",
+        "act": {
+          "scene": "shop",
+          "line": "Nalingi maki mingi!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k4b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Some, a part\" in Lingala?",
+        "questionFr": "Comment dit-on « Un peu, une partie » en lingala ?",
+        "correctAnswer": "Ndambo",
+        "options": [
+          "Ndambo",
+          "Olingi nini?",
+          "Nalingi te",
+          "Moke"
+        ],
+        "explain": "\"Ndambo\" = Some, a part.",
+        "explainFr": "« Ndambo » = Un peu, une partie."
+      },
+      {
+        "id": "ln-k4b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little, small\" in Lingala?",
+        "questionFr": "Comment dit-on « Un peu, petit » en lingala ?",
+        "correctAnswer": "Moke",
+        "options": [
+          "Moke",
+          "Nalingi te",
+          "Nalingi",
+          "Mingi"
+        ],
+        "explain": "\"Moke\" = A little, small.",
+        "explainFr": "« Moke » = Un peu, petit."
+      },
+      {
+        "id": "ln-k4b1-q16",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Lingala",
+        "questionFr": "Écris « Je ne veux pas » en lingala",
+        "correctAnswer": "Nalingi te",
+        "explain": "\"Te\" at the end makes it NOT.",
+        "explainFr": "« Te » à la fin rend la phrase négative."
+      },
+      {
+        "id": "ln-k4b1-q17",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "Nalingi loso"
+      },
+      {
+        "id": "ln-k4b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"A lot, many\" in Lingala?",
+        "questionFr": "Comment dit-on « Beaucoup » en lingala ?",
+        "correctAnswer": "Mingi",
+        "options": [
+          "Olingi nini?",
+          "Mingi",
+          "Ndambo",
+          "Moke"
+        ],
+        "explain": "\"Mingi\" = A lot, many.",
+        "explainFr": "« Mingi » = Beaucoup."
+      },
+      {
+        "id": "ln-k4b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Lingala?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en lingala ?",
+        "correctAnswer": "Nalingi te",
+        "options": [
+          "Nalingi",
+          "Moke",
+          "Nalingi te",
+          "Olingi nini?"
+        ],
+        "explain": "\"Te\" at the end makes it NOT.",
+        "explainFr": "« Te » à la fin rend la phrase négative."
+      },
+      {
+        "id": "ln-k4b1-q20",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Lingala",
+        "questionFr": "Écris « Que veux-tu ? » en lingala",
+        "correctAnswer": "Olingi nini",
+        "explain": "\"Olingi nini?\" = What do you want?",
+        "explainFr": "« Olingi nini? » = Que veux-tu ?"
+      }
+    ]
+  },
+  {
+    "id": "ln-k4b-2",
+    "stageId": "lingala-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Nazali na mbongo: having, buying, selling",
+    "titleFr": "Nazali na mbongo : avoir, acheter, vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4b2-q1",
+        "type": "multiple-choice",
+        "question": "Kiese wants bread but says \"Nazali na mbongo te.\" What is his problem?",
+        "questionFr": "Kiese veut du pain mais dit « Nazali na mbongo te. » Quel est son problème ?",
+        "correctAnswer": "He has no money",
+        "options": [
+          "He has no money",
+          "He is not hungry",
+          "He is lost",
+          "He is tired"
+        ],
+        "correctAnswerFr": "Il n'a pas d'argent",
+        "optionsFr": [
+          "Il n'a pas d'argent",
+          "Il n'a pas faim",
+          "Il est perdu",
+          "Il est fatigué"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Nazali na mbongo te..."
+        }
+      },
+      {
+        "id": "ln-k4b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na mbongo\" mean?",
+        "questionFr": "Que veut dire « Nazali na mbongo » ?",
+        "correctAnswer": "I have money",
+        "options": [
+          "To sell",
+          "To buy",
+          "I have money",
+          "He, she sells (always)"
+        ],
+        "correctAnswerFr": "J'ai de l'argent",
+        "optionsFr": [
+          "Vendre",
+          "Acheter",
+          "J'ai de l'argent",
+          "Il, elle vend (toujours)"
+        ],
+        "explain": "\"Nazali na mbongo\" = I have money.",
+        "explainFr": "« Nazali na mbongo » = J'ai de l'argent."
+      },
+      {
+        "id": "ln-k4b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na mbongo te\" mean?",
+        "questionFr": "Que veut dire « Nazali na mbongo te » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "I don't have money",
+          "He, she sells (always)",
+          "To buy",
+          "I am buying"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Il, elle vend (toujours)",
+          "Acheter",
+          "J'achète"
+        ],
+        "explain": "\"Nazali na mbongo te\" = I don't have money.",
+        "explainFr": "« Nazali na mbongo te » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "ln-k4b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kosomba\" mean?",
+        "questionFr": "Que veut dire « Kosomba » ?",
+        "correctAnswer": "To buy",
+        "options": [
+          "I am buying",
+          "I don't have money",
+          "I have money",
+          "To buy"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "J'achète",
+          "Je n'ai pas d'argent",
+          "J'ai de l'argent",
+          "Acheter"
+        ],
+        "explain": "\"Kosomba\" = To buy.",
+        "explainFr": "« Kosomba » = Acheter."
+      },
+      {
+        "id": "ln-k4b2-q5",
+        "type": "multiple-choice",
+        "question": "Which word means \"to sell\"?",
+        "questionFr": "Quel mot veut dire « vendre » ?",
+        "correctAnswer": "Koteka",
+        "options": [
+          "Koteka",
+          "Kosomba",
+          "Kofuta",
+          "Kotia"
+        ]
+      },
+      {
+        "id": "ln-k4b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Koteka\" mean?",
+        "questionFr": "Que veut dire « Koteka » ?",
+        "correctAnswer": "To sell",
+        "options": [
+          "To sell",
+          "I don't have money",
+          "He, she sells (always)",
+          "To buy"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Vendre",
+          "Je n'ai pas d'argent",
+          "Il, elle vend (toujours)",
+          "Acheter"
+        ],
+        "explain": "\"Kosomba\" = buy, \"koteka\" = sell.",
+        "explainFr": "« Kosomba » = acheter, « koteka » = vendre."
+      },
+      {
+        "id": "ln-k4b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali kosomba\" mean?",
+        "questionFr": "Que veut dire « Nazali kosomba » ?",
+        "correctAnswer": "I am buying",
+        "options": [
+          "To buy",
+          "I am buying",
+          "To sell",
+          "I have money"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "Acheter",
+          "J'achète",
+          "Vendre",
+          "J'ai de l'argent"
+        ],
+        "explain": "\"Nazali kosomba\" = I am buying.",
+        "explainFr": "« Nazali kosomba » = J'achète."
+      },
+      {
+        "id": "ln-k4b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Atekaka\" mean?",
+        "questionFr": "Que veut dire « Atekaka » ?",
+        "correctAnswer": "He, she sells (always)",
+        "options": [
+          "I don't have money",
+          "I have money",
+          "He, she sells (always)",
+          "To sell"
+        ],
+        "correctAnswerFr": "Il, elle vend (toujours)",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "J'ai de l'argent",
+          "Il, elle vend (toujours)",
+          "Vendre"
+        ],
+        "explain": "\"Atekaka\" = He, she sells (always).",
+        "explainFr": "« Atekaka » = Il, elle vend (toujours)."
+      },
+      {
+        "id": "ln-k4b2-q9",
+        "type": "multiple-choice",
+        "question": "\"Mama Nsimba atekaka mampa.\" What does she do?",
+        "questionFr": "« Mama Nsimba atekaka mampa. » Que fait-elle ?",
+        "correctAnswer": "She sells bread",
+        "options": [
+          "She sells bread",
+          "She buys bread",
+          "She eats bread",
+          "She bakes bread"
+        ],
+        "correctAnswerFr": "Elle vend du pain",
+        "optionsFr": [
+          "Elle vend du pain",
+          "Elle achète du pain",
+          "Elle mange du pain",
+          "Elle fait du pain"
+        ]
+      },
+      {
+        "id": "ln-k4b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am buying\" in Lingala?",
+        "questionFr": "Comment dit-on « J'achète » en lingala ?",
+        "correctAnswer": "Nazali kosomba",
+        "options": [
+          "Nazali na mbongo",
+          "Nazali na mbongo te",
+          "Kosomba",
+          "Nazali kosomba"
+        ],
+        "explain": "\"Nazali kosomba\" = I am buying.",
+        "explainFr": "« Nazali kosomba » = J'achète."
+      },
+      {
+        "id": "ln-k4b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en lingala ?",
+        "correctAnswer": "Nazali na mbongo",
+        "options": [
+          "Kosomba",
+          "Nazali na mbongo",
+          "Nazali kosomba",
+          "Nazali na mbongo te"
+        ],
+        "explain": "\"Nazali na mbongo\" = I have money.",
+        "explainFr": "« Nazali na mbongo » = J'ai de l'argent."
+      },
+      {
+        "id": "ln-k4b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sell\" in Lingala?",
+        "questionFr": "Comment dit-on « Vendre » en lingala ?",
+        "correctAnswer": "Koteka",
+        "options": [
+          "Nazali na mbongo te",
+          "Atekaka",
+          "Nazali na mbongo",
+          "Koteka"
+        ],
+        "explain": "\"Kosomba\" = buy, \"koteka\" = sell.",
+        "explainFr": "« Kosomba » = acheter, « koteka » = vendre."
+      },
+      {
+        "id": "ln-k4b2-q13",
+        "type": "multiple-choice",
+        "question": "Esengo brought things for the shop and says: \"Ozali na mbongo? Futa falanga ntuku mibale.\" Pay with FC 10 notes.",
+        "questionFr": "Esengo a livré la boutique et dit : « Ozali na mbongo? Futa falanga ntuku mibale. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Ozali na mbongo?\" = do you have money?",
+        "explainFr": "« Ozali na mbongo ? » = as-tu de l'argent ?",
+        "act": {
+          "scene": "shop",
+          "line": "Ozali na mbongo? Futa falanga ntuku mibale.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k4b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have money\" in Lingala?",
+        "questionFr": "Comment dit-on « Je n'ai pas d'argent » en lingala ?",
+        "correctAnswer": "Nazali na mbongo te",
+        "options": [
+          "Koteka",
+          "Nazali na mbongo",
+          "Nazali na mbongo te",
+          "Kosomba"
+        ],
+        "explain": "\"Nazali na mbongo te\" = I don't have money.",
+        "explainFr": "« Nazali na mbongo te » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "ln-k4b2-q15",
+        "type": "type-answer",
+        "question": "Type \"To sell\" in Lingala",
+        "questionFr": "Écris « Vendre » en lingala",
+        "correctAnswer": "Koteka",
+        "explain": "\"Kosomba\" = buy, \"koteka\" = sell.",
+        "explainFr": "« Kosomba » = acheter, « koteka » = vendre."
+      },
+      {
+        "id": "ln-k4b2-q16",
+        "type": "type-answer",
+        "question": "Type \"I have money\" in Lingala",
+        "questionFr": "Écris « J'ai de l'argent » en lingala",
+        "correctAnswer": "Nazali na mbongo",
+        "explain": "\"Nazali na mbongo\" = I have money.",
+        "explainFr": "« Nazali na mbongo » = J'ai de l'argent."
+      },
+      {
+        "id": "ln-k4b2-q17",
+        "type": "type-answer",
+        "question": "Say you have money.",
+        "questionFr": "Dis que tu as de l'argent.",
+        "correctAnswer": "Nazali na mbongo"
+      },
+      {
+        "id": "ln-k4b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"He, she sells (always)\" in Lingala?",
+        "questionFr": "Comment dit-on « Il, elle vend (toujours) » en lingala ?",
+        "correctAnswer": "Atekaka",
+        "options": [
+          "Atekaka",
+          "Kosomba",
+          "Nazali kosomba",
+          "Koteka"
+        ],
+        "explain": "\"Atekaka\" = He, she sells (always).",
+        "explainFr": "« Atekaka » = Il, elle vend (toujours)."
+      },
+      {
+        "id": "ln-k4b2-q19",
+        "type": "type-answer",
+        "question": "Type \"To buy\" in Lingala",
+        "questionFr": "Écris « Acheter » en lingala",
+        "correctAnswer": "Kosomba",
+        "explain": "\"Kosomba\" = To buy.",
+        "explainFr": "« Kosomba » = Acheter."
+      },
+      {
+        "id": "ln-k4b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"To buy\" in Lingala?",
+        "questionFr": "Comment dit-on « Acheter » en lingala ?",
+        "correctAnswer": "Kosomba",
+        "options": [
+          "Nazali kosomba",
+          "Nazali na mbongo te",
+          "Nazali na mbongo",
+          "Kosomba"
+        ],
+        "explain": "\"Kosomba\" = To buy.",
+        "explainFr": "« Kosomba » = Acheter."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4b-3",
+    "stageId": "lingala-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ezali, esili: there is, sold out",
+    "titleFr": "Ezali, esili : il y en a, épuisé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4b3-q1",
+        "type": "multiple-choice",
+        "question": "Koko asks \"Maki ezali?\" There are eggs. What do you answer?",
+        "questionFr": "Koko demande « Maki ezali ? » Il y a des œufs. Que réponds-tu ?",
+        "correctAnswer": "Iyo, ezali",
+        "options": [
+          "Iyo, ezali",
+          "Te, ezali te",
+          "Esili",
+          "Nalingi te"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Maki ezali?"
+        }
+      },
+      {
+        "id": "ln-k4b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali\" mean?",
+        "questionFr": "Que veut dire « Ezali » ?",
+        "correctAnswer": "There is, it is",
+        "options": [
+          "Come back",
+          "There is none",
+          "Tomorrow",
+          "There is, it is"
+        ],
+        "correctAnswerFr": "Il y a, c'est",
+        "optionsFr": [
+          "Reviens",
+          "Il n'y en a pas",
+          "Demain",
+          "Il y a, c'est"
+        ],
+        "explain": "\"Ezali\" = There is, it is.",
+        "explainFr": "« Ezali » = Il y a, c'est."
+      },
+      {
+        "id": "ln-k4b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali te\" mean?",
+        "questionFr": "Que veut dire « Ezali te » ?",
+        "correctAnswer": "There is none",
+        "options": [
+          "There is none",
+          "Come back",
+          "There is, it is",
+          "Come back tomorrow"
+        ],
+        "correctAnswerFr": "Il n'y en a pas",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "Reviens",
+          "Il y a, c'est",
+          "Reviens demain"
+        ],
+        "explain": "\"Ezali te\" = There is none.",
+        "explainFr": "« Ezali te » = Il n'y en a pas."
+      },
+      {
+        "id": "ln-k4b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Esili\" mean?",
+        "questionFr": "Que veut dire « Esili » ?",
+        "correctAnswer": "It is finished",
+        "options": [
+          "Tomorrow",
+          "There is, it is",
+          "It is finished",
+          "Come back tomorrow"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "Demain",
+          "Il y a, c'est",
+          "C'est fini",
+          "Reviens demain"
+        ],
+        "explain": "\"Esili\" = It is finished.",
+        "explainFr": "« Esili » = C'est fini."
+      },
+      {
+        "id": "ln-k4b3-q5",
+        "type": "multiple-choice",
+        "question": "All the bread is sold. What does Mama Nsimba say?",
+        "questionFr": "Tout le pain est vendu. Que dit Mama Nsimba ?",
+        "correctAnswer": "Mampa esili",
+        "options": [
+          "Mampa esili",
+          "Mampa ezali",
+          "Nalingi mampa",
+          "Nazali kosomba mampa"
+        ],
+        "explain": "\"Esili\" = it is finished, sold out.",
+        "explainFr": "« Esili » = c'est fini, épuisé."
+      },
+      {
+        "id": "ln-k4b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lobi\" mean?",
+        "questionFr": "Que veut dire « Lobi » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "There is, it is",
+          "Come back tomorrow",
+          "Tomorrow",
+          "There is none"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Il y a, c'est",
+          "Reviens demain",
+          "Demain",
+          "Il n'y en a pas"
+        ],
+        "explain": "\"Lobi\" = tomorrow, and also yesterday: the verb tells which.",
+        "explainFr": "« Lobi » = demain, et aussi hier : le verbe dit lequel."
+      },
+      {
+        "id": "ln-k4b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Zonga\" mean?",
+        "questionFr": "Que veut dire « Zonga » ?",
+        "correctAnswer": "Come back",
+        "options": [
+          "There is, it is",
+          "There is none",
+          "Tomorrow",
+          "Come back"
+        ],
+        "correctAnswerFr": "Reviens",
+        "optionsFr": [
+          "Il y a, c'est",
+          "Il n'y en a pas",
+          "Demain",
+          "Reviens"
+        ],
+        "explain": "\"Zonga\" = Come back.",
+        "explainFr": "« Zonga » = Reviens."
+      },
+      {
+        "id": "ln-k4b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Zonga lobi\" mean?",
+        "questionFr": "Que veut dire « Zonga lobi » ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back",
+          "There is, it is",
+          "It is finished",
+          "Come back tomorrow"
+        ],
+        "correctAnswerFr": "Reviens demain",
+        "optionsFr": [
+          "Reviens",
+          "Il y a, c'est",
+          "C'est fini",
+          "Reviens demain"
+        ],
+        "explain": "\"Zonga lobi\" = Come back tomorrow.",
+        "explainFr": "« Zonga lobi » = Reviens demain."
+      },
+      {
+        "id": "ln-k4b3-q9",
+        "type": "multiple-choice",
+        "question": "\"Loso ezali te. Zonga lobi.\" What should the customer do?",
+        "questionFr": "« Loso ezali te. Zonga lobi. » Que doit faire le client ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Pay now",
+          "Take the rice",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Revenir demain",
+        "optionsFr": [
+          "Revenir demain",
+          "Payer maintenant",
+          "Prendre le riz",
+          "S'asseoir"
+        ]
+      },
+      {
+        "id": "ln-k4b3-q10",
+        "type": "type-answer",
+        "question": "Type \"It is finished\" in Lingala",
+        "questionFr": "Écris « C'est fini » en lingala",
+        "correctAnswer": "Esili",
+        "explain": "\"Esili\" = It is finished.",
+        "explainFr": "« Esili » = C'est fini."
+      },
+      {
+        "id": "ln-k4b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is, it is\" in Lingala?",
+        "questionFr": "Comment dit-on « Il y a, c'est » en lingala ?",
+        "correctAnswer": "Ezali",
+        "options": [
+          "Esili",
+          "Ezali",
+          "Lobi",
+          "Zonga lobi"
+        ],
+        "explain": "\"Ezali\" = There is, it is.",
+        "explainFr": "« Ezali » = Il y a, c'est."
+      },
+      {
+        "id": "ln-k4b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back\" in Lingala?",
+        "questionFr": "Comment dit-on « Reviens » en lingala ?",
+        "correctAnswer": "Zonga",
+        "options": [
+          "Zonga",
+          "Lobi",
+          "Zonga lobi",
+          "Esili"
+        ],
+        "explain": "\"Zonga\" = Come back.",
+        "explainFr": "« Zonga » = Reviens."
+      },
+      {
+        "id": "ln-k4b3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Sabuni ezali? Pesa ngai moko.\"",
+        "questionFr": "Fais ce que demande Esengo : « Sabuni ezali? Pesa ngai moko. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "There is soap: give her one.",
+        "explainFr": "Il y a du savon : donne-lui en un.",
+        "act": {
+          "scene": "shop",
+          "line": "Sabuni ezali? Pesa ngai moko.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is none\" in Lingala?",
+        "questionFr": "Comment dit-on « Il n'y en a pas » en lingala ?",
+        "correctAnswer": "Ezali te",
+        "options": [
+          "Ezali",
+          "Zonga",
+          "Esili",
+          "Ezali te"
+        ],
+        "explain": "\"Ezali te\" = There is none.",
+        "explainFr": "« Ezali te » = Il n'y en a pas."
+      },
+      {
+        "id": "ln-k4b3-q15",
+        "type": "type-answer",
+        "question": "Type \"There is none\" in Lingala",
+        "questionFr": "Écris « Il n'y en a pas » en lingala",
+        "correctAnswer": "Ezali te",
+        "explain": "\"Ezali te\" = There is none.",
+        "explainFr": "« Ezali te » = Il n'y en a pas."
+      },
+      {
+        "id": "ln-k4b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Lingala?",
+        "questionFr": "Comment dit-on « Demain » en lingala ?",
+        "correctAnswer": "Lobi",
+        "options": [
+          "Ezali te",
+          "Lobi",
+          "Zonga lobi",
+          "Esili"
+        ],
+        "explain": "\"Lobi\" = tomorrow, and also yesterday: the verb tells which.",
+        "explainFr": "« Lobi » = demain, et aussi hier : le verbe dit lequel."
+      },
+      {
+        "id": "ln-k4b3-q17",
+        "type": "type-answer",
+        "question": "Say \"it is finished\".",
+        "questionFr": "Dis « c'est fini ».",
+        "correctAnswer": "Esili"
+      },
+      {
+        "id": "ln-k4b3-q18",
+        "type": "type-answer",
+        "question": "Type \"There is, it is\" in Lingala",
+        "questionFr": "Écris « Il y a, c'est » en lingala",
+        "correctAnswer": "Ezali",
+        "explain": "\"Ezali\" = There is, it is.",
+        "explainFr": "« Ezali » = Il y a, c'est."
+      },
+      {
+        "id": "ln-k4b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back tomorrow\" in Lingala?",
+        "questionFr": "Comment dit-on « Reviens demain » en lingala ?",
+        "correctAnswer": "Zonga lobi",
+        "options": [
+          "Esili",
+          "Zonga lobi",
+          "Ezali",
+          "Zonga"
+        ],
+        "explain": "\"Zonga lobi\" = Come back tomorrow.",
+        "explainFr": "« Zonga lobi » = Reviens demain."
+      },
+      {
+        "id": "ln-k4b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is finished\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est fini » en lingala ?",
+        "correctAnswer": "Esili",
+        "options": [
+          "Ezali te",
+          "Ezali",
+          "Zonga lobi",
+          "Esili"
+        ],
+        "explain": "\"Esili\" = It is finished.",
+        "explainFr": "« Esili » = C'est fini."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4b-4",
+    "stageId": "lingala-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ya ngai, ya yo: mine and yours",
+    "titleFr": "Ya ngai, ya yo : à moi et à toi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4b4-q1",
+        "type": "multiple-choice",
+        "question": "A bag is left in the shop. Mama Nsimba asks \"Oyo ya nani?\" What does she ask?",
+        "questionFr": "Un sac est oublié à la boutique. Mama Nsimba demande « Oyo ya nani ? » Que demande-t-elle ?",
+        "correctAnswer": "Whose is this?",
+        "options": [
+          "Whose is this?",
+          "What is this?",
+          "How much is this?",
+          "Where is this?"
+        ],
+        "correctAnswerFr": "À qui est-ce ?",
+        "optionsFr": [
+          "À qui est-ce ?",
+          "Qu'est-ce que c'est ?",
+          "Combien ça coûte ?",
+          "Où est-ce ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Oyo ya nani?",
+          "reply": "Ezali ya ngai!"
+        }
+      },
+      {
+        "id": "ln-k4b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ya ngai\" mean?",
+        "questionFr": "Que veut dire « Ya ngai » ?",
+        "correctAnswer": "Mine",
+        "options": [
+          "Yours",
+          "That, there",
+          "Whose?",
+          "Mine"
+        ],
+        "correctAnswerFr": "À moi",
+        "optionsFr": [
+          "À toi",
+          "Cela, là",
+          "À qui ?",
+          "À moi"
+        ],
+        "explain": "\"Ya ngai\" = Mine.",
+        "explainFr": "« Ya ngai » = À moi."
+      },
+      {
+        "id": "ln-k4b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ya yo\" mean?",
+        "questionFr": "Que veut dire « Ya yo » ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "That, there",
+          "Mine",
+          "This"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "Cela, là",
+          "À moi",
+          "Ceci"
+        ],
+        "explain": "\"Ya yo\" = Yours.",
+        "explainFr": "« Ya yo » = À toi."
+      },
+      {
+        "id": "ln-k4b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ya nani?\" mean?",
+        "questionFr": "Que veut dire « Ya nani? » ?",
+        "correctAnswer": "Whose?",
+        "options": [
+          "Whose?",
+          "Mine",
+          "That, there",
+          "It is mine"
+        ],
+        "correctAnswerFr": "À qui ?",
+        "optionsFr": [
+          "À qui ?",
+          "À moi",
+          "Cela, là",
+          "C'est à moi"
+        ],
+        "explain": "\"Ya nani?\" = Whose?",
+        "explainFr": "« Ya nani? » = À qui ?"
+      },
+      {
+        "id": "ln-k4b4-q5",
+        "type": "multiple-choice",
+        "question": "The bag is yours. What do you say?",
+        "questionFr": "Le sac est à toi. Que dis-tu ?",
+        "correctAnswer": "Ezali ya ngai",
+        "options": [
+          "Ezali ya ngai",
+          "Ezali ya yo",
+          "Esili",
+          "Nalingi te"
+        ]
+      },
+      {
+        "id": "ln-k4b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali ya ngai\" mean?",
+        "questionFr": "Que veut dire « Ezali ya ngai » ?",
+        "correctAnswer": "It is mine",
+        "options": [
+          "Mine",
+          "It is mine",
+          "This",
+          "Whose?"
+        ],
+        "correctAnswerFr": "C'est à moi",
+        "optionsFr": [
+          "À moi",
+          "C'est à moi",
+          "Ceci",
+          "À qui ?"
+        ],
+        "explain": "\"Ezali ya ngai\" = It is mine.",
+        "explainFr": "« Ezali ya ngai » = C'est à moi."
+      },
+      {
+        "id": "ln-k4b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Wana\" mean?",
+        "questionFr": "Que veut dire « Wana » ?",
+        "correctAnswer": "That, there",
+        "options": [
+          "That, there",
+          "Yours",
+          "This",
+          "Whose?"
+        ],
+        "correctAnswerFr": "Cela, là",
+        "optionsFr": [
+          "Cela, là",
+          "À toi",
+          "Ceci",
+          "À qui ?"
+        ],
+        "explain": "\"Wana\" = That, there.",
+        "explainFr": "« Wana » = Cela, là."
+      },
+      {
+        "id": "ln-k4b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Oyo\" mean?",
+        "questionFr": "Que veut dire « Oyo » ?",
+        "correctAnswer": "This",
+        "options": [
+          "This",
+          "It is mine",
+          "Yours",
+          "Whose?"
+        ],
+        "correctAnswerFr": "Ceci",
+        "optionsFr": [
+          "Ceci",
+          "C'est à moi",
+          "À toi",
+          "À qui ?"
+        ],
+        "explain": "\"Oyo\" = This.",
+        "explainFr": "« Oyo » = Ceci."
+      },
+      {
+        "id": "ln-k4b4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Kopo oyo ezali ya ngai. Pesa ngai yango.\"",
+        "questionFr": "Fais ce que demande Kiese : « Kopo oyo ezali ya ngai. Pesa ngai yango. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kopo oyo\" = this cup (the red one he points at).",
+        "explainFr": "« Kopo oyo » = cette tasse (la rouge).",
+        "act": {
+          "scene": "shop",
+          "line": "Kopo oyo ezali ya ngai. Pesa ngai yango.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k4b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"That, there\" in Lingala?",
+        "questionFr": "Comment dit-on « Cela, là » en lingala ?",
+        "correctAnswer": "Wana",
+        "options": [
+          "Wana",
+          "Ezali ya ngai",
+          "Ya nani?",
+          "Ya yo"
+        ],
+        "explain": "\"Wana\" = That, there.",
+        "explainFr": "« Wana » = Cela, là."
+      },
+      {
+        "id": "ln-k4b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose?\" in Lingala?",
+        "questionFr": "Comment dit-on « À qui ? » en lingala ?",
+        "correctAnswer": "Ya nani?",
+        "options": [
+          "Ya yo",
+          "Ya ngai",
+          "Ya nani?",
+          "Ezali ya ngai"
+        ],
+        "explain": "\"Ya nani?\" = Whose?",
+        "explainFr": "« Ya nani? » = À qui ?"
+      },
+      {
+        "id": "ln-k4b4-q12",
+        "type": "type-answer",
+        "question": "Type \"Whose?\" in Lingala",
+        "questionFr": "Écris « À qui ? » en lingala",
+        "correctAnswer": "Ya nani",
+        "explain": "\"Ya nani?\" = Whose?",
+        "explainFr": "« Ya nani? » = À qui ?"
+      },
+      {
+        "id": "ln-k4b4-q13",
+        "type": "multiple-choice",
+        "question": "\"Mampa oyo ezali ya yo.\" Whose bread?",
+        "questionFr": "« Mampa oyo ezali ya yo. » À qui est le pain ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "Mine",
+          "Nobody's",
+          "Koko's"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "À moi",
+          "À personne",
+          "À Koko"
+        ]
+      },
+      {
+        "id": "ln-k4b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yours\" in Lingala?",
+        "questionFr": "Comment dit-on « À toi » en lingala ?",
+        "correctAnswer": "Ya yo",
+        "options": [
+          "Ya ngai",
+          "Ya yo",
+          "Wana",
+          "Ya nani?"
+        ],
+        "explain": "\"Ya yo\" = Yours.",
+        "explainFr": "« Ya yo » = À toi."
+      },
+      {
+        "id": "ln-k4b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mine\" in Lingala?",
+        "questionFr": "Comment dit-on « À moi » en lingala ?",
+        "correctAnswer": "Ya ngai",
+        "options": [
+          "Ezali ya ngai",
+          "Ya nani?",
+          "Ya ngai",
+          "Ya yo"
+        ],
+        "explain": "\"Ya ngai\" = Mine.",
+        "explainFr": "« Ya ngai » = À moi."
+      },
+      {
+        "id": "ln-k4b4-q16",
+        "type": "type-answer",
+        "question": "Type \"Mine\" in Lingala",
+        "questionFr": "Écris « À moi » en lingala",
+        "correctAnswer": "Ya ngai",
+        "explain": "\"Ya ngai\" = Mine.",
+        "explainFr": "« Ya ngai » = À moi."
+      },
+      {
+        "id": "ln-k4b4-q17",
+        "type": "type-answer",
+        "question": "Say \"it is mine\".",
+        "questionFr": "Dis « c'est à moi ».",
+        "correctAnswer": "Ezali ya ngai"
+      },
+      {
+        "id": "ln-k4b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"This\" in Lingala?",
+        "questionFr": "Comment dit-on « Ceci » en lingala ?",
+        "correctAnswer": "Oyo",
+        "options": [
+          "Ya ngai",
+          "Ya nani?",
+          "Ezali ya ngai",
+          "Oyo"
+        ],
+        "explain": "\"Oyo\" = This.",
+        "explainFr": "« Oyo » = Ceci."
+      },
+      {
+        "id": "ln-k4b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is mine\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est à moi » en lingala ?",
+        "correctAnswer": "Ezali ya ngai",
+        "options": [
+          "Ya ngai",
+          "Ezali ya ngai",
+          "Oyo",
+          "Ya yo"
+        ],
+        "explain": "\"Ezali ya ngai\" = It is mine.",
+        "explainFr": "« Ezali ya ngai » = C'est à moi."
+      },
+      {
+        "id": "ln-k4b4-q20",
+        "type": "type-answer",
+        "question": "Type \"Yours\" in Lingala",
+        "questionFr": "Écris « À toi » en lingala",
+        "correctAnswer": "Ya yo",
+        "explain": "\"Ya yo\" = Yours.",
+        "explainFr": "« Ya yo » = À toi."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4b-5",
+    "stageId": "lingala-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the wants chest",
+    "titleFr": "Révision : le coffre des envies",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4b5-q1",
+        "type": "type-answer",
+        "question": "Type \"Yours\" in Lingala",
+        "questionFr": "Écris « À toi » en lingala",
+        "correctAnswer": "Ya yo",
+        "explain": "\"Ya yo\" = Yours.",
+        "explainFr": "« Ya yo » = À toi."
+      },
+      {
+        "id": "ln-k4b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little, small\" in Lingala?",
+        "questionFr": "Comment dit-on « Un peu, petit » en lingala ?",
+        "correctAnswer": "Moke",
+        "options": [
+          "Moke",
+          "Nalingi te",
+          "Nalingi",
+          "Mingi"
+        ],
+        "explain": "\"Moke\" = A little, small.",
+        "explainFr": "« Moke » = Un peu, petit."
+      },
+      {
+        "id": "ln-k4b5-q3",
+        "type": "multiple-choice",
+        "question": "Which word means \"to sell\"?",
+        "questionFr": "Quel mot veut dire « vendre » ?",
+        "correctAnswer": "Koteka",
+        "options": [
+          "Koteka",
+          "Kosomba",
+          "Kofuta",
+          "Kotia"
+        ]
+      },
+      {
+        "id": "ln-k4b5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"This\" in Lingala?",
+        "questionFr": "Comment dit-on « Ceci » en lingala ?",
+        "correctAnswer": "Oyo",
+        "options": [
+          "Ya ngai",
+          "Ya nani?",
+          "Ezali ya ngai",
+          "Oyo"
+        ],
+        "explain": "\"Oyo\" = This.",
+        "explainFr": "« Oyo » = Ceci."
+      },
+      {
+        "id": "ln-k4b5-q5",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Lingala",
+        "questionFr": "Écris « Je ne veux pas » en lingala",
+        "correctAnswer": "Nalingi te",
+        "explain": "\"Te\" at the end makes it NOT.",
+        "explainFr": "« Te » à la fin rend la phrase négative."
+      },
+      {
+        "id": "ln-k4b5-q6",
+        "type": "type-answer",
+        "question": "Type \"To buy\" in Lingala",
+        "questionFr": "Écris « Acheter » en lingala",
+        "correctAnswer": "Kosomba",
+        "explain": "\"Kosomba\" = To buy.",
+        "explainFr": "« Kosomba » = Acheter."
+      },
+      {
+        "id": "ln-k4b5-q7",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Lingala",
+        "questionFr": "Écris « Que veux-tu ? » en lingala",
+        "correctAnswer": "Olingi nini",
+        "explain": "\"Olingi nini?\" = What do you want?",
+        "explainFr": "« Olingi nini? » = Que veux-tu ?"
+      },
+      {
+        "id": "ln-k4b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"He, she sells (always)\" in Lingala?",
+        "questionFr": "Comment dit-on « Il, elle vend (toujours) » en lingala ?",
+        "correctAnswer": "Atekaka",
+        "options": [
+          "Atekaka",
+          "Kosomba",
+          "Nazali kosomba",
+          "Koteka"
+        ],
+        "explain": "\"Atekaka\" = He, she sells (always).",
+        "explainFr": "« Atekaka » = Il, elle vend (toujours)."
+      },
+      {
+        "id": "ln-k4b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ya yo\" mean?",
+        "questionFr": "Que veut dire « Ya yo » ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "That, there",
+          "Mine",
+          "This"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "Cela, là",
+          "À moi",
+          "Ceci"
+        ],
+        "explain": "\"Ya yo\" = Yours.",
+        "explainFr": "« Ya yo » = À toi."
+      },
+      {
+        "id": "ln-k4b5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Kopo oyo ezali ya ngai. Pesa ngai yango.\"",
+        "questionFr": "Fais ce que demande Kiese : « Kopo oyo ezali ya ngai. Pesa ngai yango. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kopo oyo\" = this cup (the red one he points at).",
+        "explainFr": "« Kopo oyo » = cette tasse (la rouge).",
+        "act": {
+          "scene": "shop",
+          "line": "Kopo oyo ezali ya ngai. Pesa ngai yango.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k4b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Lobi\" mean?",
+        "questionFr": "Que veut dire « Lobi » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "There is, it is",
+          "Come back tomorrow",
+          "Tomorrow",
+          "There is none"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Il y a, c'est",
+          "Reviens demain",
+          "Demain",
+          "Il n'y en a pas"
+        ],
+        "explain": "\"Lobi\" = tomorrow, and also yesterday: the verb tells which.",
+        "explainFr": "« Lobi » = demain, et aussi hier : le verbe dit lequel."
+      },
+      {
+        "id": "ln-k4b5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Sabuni ezali? Pesa ngai moko.\"",
+        "questionFr": "Fais ce que demande Esengo : « Sabuni ezali? Pesa ngai moko. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "There is soap: give her one.",
+        "explainFr": "Il y a du savon : donne-lui en un.",
+        "act": {
+          "scene": "shop",
+          "line": "Sabuni ezali? Pesa ngai moko.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is, it is\" in Lingala?",
+        "questionFr": "Comment dit-on « Il y a, c'est » en lingala ?",
+        "correctAnswer": "Ezali",
+        "options": [
+          "Esili",
+          "Ezali",
+          "Lobi",
+          "Zonga lobi"
+        ],
+        "explain": "\"Ezali\" = There is, it is.",
+        "explainFr": "« Ezali » = Il y a, c'est."
+      },
+      {
+        "id": "ln-k4b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Olingi nini?\" mean?",
+        "questionFr": "Que veut dire « Olingi nini? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "Some, a part",
+          "A lot, many",
+          "What do you want?",
+          "I want, I like"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Un peu, une partie",
+          "Beaucoup",
+          "Que veux-tu ?",
+          "Je veux, j'aime"
+        ],
+        "explain": "\"Olingi nini?\" = What do you want?",
+        "explainFr": "« Olingi nini? » = Que veux-tu ?"
+      },
+      {
+        "id": "ln-k4b5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali\" mean?",
+        "questionFr": "Que veut dire « Ezali » ?",
+        "correctAnswer": "There is, it is",
+        "options": [
+          "Come back",
+          "There is none",
+          "Tomorrow",
+          "There is, it is"
+        ],
+        "correctAnswerFr": "Il y a, c'est",
+        "optionsFr": [
+          "Reviens",
+          "Il n'y en a pas",
+          "Demain",
+          "Il y a, c'est"
+        ],
+        "explain": "\"Ezali\" = There is, it is.",
+        "explainFr": "« Ezali » = Il y a, c'est."
+      },
+      {
+        "id": "ln-k4b5-q16",
+        "type": "type-answer",
+        "question": "Type \"I have money\" in Lingala",
+        "questionFr": "Écris « J'ai de l'argent » en lingala",
+        "correctAnswer": "Nazali na mbongo",
+        "explain": "\"Nazali na mbongo\" = I have money.",
+        "explainFr": "« Nazali na mbongo » = J'ai de l'argent."
+      },
+      {
+        "id": "ln-k4b5-q17",
+        "type": "multiple-choice",
+        "question": "Esengo brought things for the shop and says: \"Ozali na mbongo? Futa falanga ntuku mibale.\" Pay with FC 10 notes.",
+        "questionFr": "Esengo a livré la boutique et dit : « Ozali na mbongo? Futa falanga ntuku mibale. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Ozali na mbongo?\" = do you have money?",
+        "explainFr": "« Ozali na mbongo ? » = as-tu de l'argent ?",
+        "act": {
+          "scene": "shop",
+          "line": "Ozali na mbongo? Futa falanga ntuku mibale.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k4b5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Nalingi maki mingi!\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Nalingi maki mingi! »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Mingi\" = a lot.",
+        "explainFr": "« Mingi » = beaucoup.",
+        "act": {
+          "scene": "shop",
+          "line": "Nalingi maki mingi!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k4b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Lingala?",
+        "questionFr": "Comment dit-on « Demain » en lingala ?",
+        "correctAnswer": "Lobi",
+        "options": [
+          "Ezali te",
+          "Lobi",
+          "Zonga lobi",
+          "Esili"
+        ],
+        "explain": "\"Lobi\" = tomorrow, and also yesterday: the verb tells which.",
+        "explainFr": "« Lobi » = demain, et aussi hier : le verbe dit lequel."
+      },
+      {
+        "id": "ln-k4b5-q20",
+        "type": "multiple-choice",
+        "question": "\"Mampa oyo ezali ya yo.\" Whose bread?",
+        "questionFr": "« Mampa oyo ezali ya yo. » À qui est le pain ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "Mine",
+          "Nobody's",
+          "Koko's"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "À moi",
+          "À personne",
+          "À Koko"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ln-k4b-6",
+    "stageId": "lingala-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A busy afternoon at the shop",
+    "titleFr": "Un après-midi chargé à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4b6-q1",
+        "type": "multiple-choice",
+        "question": "A child comes in: \"Nalingi mampa, kasi nazali na mbongo te.\" What does it mean?",
+        "questionFr": "Un enfant entre : « Nalingi mampa, kasi nazali na mbongo te. » Que veut-il dire ?",
+        "correctAnswer": "I want bread, but I have no money",
+        "options": [
+          "I want bread, but I have no money",
+          "I have bread and money",
+          "I sell bread",
+          "I do not want bread"
+        ],
+        "correctAnswerFr": "Je veux du pain, mais je n'ai pas d'argent",
+        "optionsFr": [
+          "Je veux du pain, mais je n'ai pas d'argent",
+          "J'ai du pain et de l'argent",
+          "Je vends du pain",
+          "Je ne veux pas de pain"
+        ],
+        "explain": "\"Kasi\" = but.",
+        "explainFr": "« Kasi » = mais."
+      },
+      {
+        "id": "ln-k4b6-q2",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Lingala",
+        "questionFr": "Écris « Je ne veux pas » en lingala",
+        "correctAnswer": "Nalingi te",
+        "explain": "\"Te\" at the end makes it NOT.",
+        "explainFr": "« Te » à la fin rend la phrase négative."
+      },
+      {
+        "id": "ln-k4b6-q3",
+        "type": "multiple-choice",
+        "question": "You are offered very hot pepper sauce, but you do not want it. What do you say?",
+        "questionFr": "On te propose une sauce très pimentée, mais tu n'en veux pas. Que dis-tu ?",
+        "correctAnswer": "Te, nalingi te",
+        "options": [
+          "Te, nalingi te",
+          "Iyo, nalingi",
+          "Pesa ngai ndambo",
+          "Matondi mingi"
+        ],
+        "explain": "\"Nalingi te\" = I don't want; add \"matondi\" to be kind.",
+        "explainFr": "« Nalingi te » = je ne veux pas ; ajoute « matondi » pour être gentil."
+      },
+      {
+        "id": "ln-k4b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Zwa mampa oyo, ezali likabo.\"",
+        "questionFr": "Fais ce que demande Esengo : « Zwa mampa oyo, ezali likabo. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Mama Nsimba gives it as a gift: hand him the bread.",
+        "explainFr": "Mama Nsimba l'offre : donne-lui le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Zwa mampa oyo, ezali likabo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Nalingi\" mean?",
+        "questionFr": "Que veut dire « Nalingi » ?",
+        "correctAnswer": "I want, I like",
+        "options": [
+          "What do you want?",
+          "A lot, many",
+          "I want, I like",
+          "A little, small"
+        ],
+        "correctAnswerFr": "Je veux, j'aime",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Beaucoup",
+          "Je veux, j'aime",
+          "Un peu, petit"
+        ],
+        "explain": "\"Nalingi\" = I want, I like.",
+        "explainFr": "« Nalingi » = Je veux, j'aime."
+      },
+      {
+        "id": "ln-k4b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Atekaka\" mean?",
+        "questionFr": "Que veut dire « Atekaka » ?",
+        "correctAnswer": "He, she sells (always)",
+        "options": [
+          "I don't have money",
+          "I have money",
+          "He, she sells (always)",
+          "To sell"
+        ],
+        "correctAnswerFr": "Il, elle vend (toujours)",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "J'ai de l'argent",
+          "Il, elle vend (toujours)",
+          "Vendre"
+        ],
+        "explain": "\"Atekaka\" = He, she sells (always).",
+        "explainFr": "« Atekaka » = Il, elle vend (toujours)."
+      },
+      {
+        "id": "ln-k4b6-q7",
+        "type": "multiple-choice",
+        "question": "Koko asks for sugar. It is sold out. What do you say?",
+        "questionFr": "Koko demande du sucre. Il n'y en a plus. Que dis-tu ?",
+        "correctAnswer": "Sukali esili, Koko",
+        "options": [
+          "Sukali esili, Koko",
+          "Sukali ezali, Koko",
+          "Nalingi sukali, Koko",
+          "Ezali ya ngai, Koko"
+        ]
+      },
+      {
+        "id": "ln-k4b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na mbongo te\" mean?",
+        "questionFr": "Que veut dire « Nazali na mbongo te » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "I don't have money",
+          "He, she sells (always)",
+          "To buy",
+          "I am buying"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Il, elle vend (toujours)",
+          "Acheter",
+          "J'achète"
+        ],
+        "explain": "\"Nazali na mbongo te\" = I don't have money.",
+        "explainFr": "« Nazali na mbongo te » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "ln-k4b6-q9",
+        "type": "type-answer",
+        "question": "Say \"it is finished\".",
+        "questionFr": "Dis « c'est fini ».",
+        "correctAnswer": "Esili"
+      },
+      {
+        "id": "ln-k4b6-q10",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe brought things for the shop and says: \"Ozali na mbongo? Ezali falanga ntuku minei.\" Pay with FC 10 notes.",
+        "questionFr": "Koko Ndombe a livré la boutique et dit : « Ozali na mbongo? Ezali falanga ntuku minei. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty francs.",
+        "explainFr": "Quarante francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Ozali na mbongo? Ezali falanga ntuku minei.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k4b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Lingala?",
+        "questionFr": "Comment dit-on « Que veux-tu ? » en lingala ?",
+        "correctAnswer": "Olingi nini?",
+        "options": [
+          "Nalingi te",
+          "Ndambo",
+          "Olingi nini?",
+          "Nalingi"
+        ],
+        "explain": "\"Olingi nini?\" = What do you want?",
+        "explainFr": "« Olingi nini? » = Que veux-tu ?"
+      },
+      {
+        "id": "ln-k4b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali kosomba\" mean?",
+        "questionFr": "Que veut dire « Nazali kosomba » ?",
+        "correctAnswer": "I am buying",
+        "options": [
+          "To buy",
+          "I am buying",
+          "To sell",
+          "I have money"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "Acheter",
+          "J'achète",
+          "Vendre",
+          "J'ai de l'argent"
+        ],
+        "explain": "\"Nazali kosomba\" = I am buying.",
+        "explainFr": "« Nazali kosomba » = J'achète."
+      },
+      {
+        "id": "ln-k4b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia sabuni na nse ya kiti.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia sabuni na nse ya kiti. »",
+        "correctAnswer": "Put the soap under the bench",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sous le banc",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sous le banc"
+        ],
+        "explain": "Soap under the bench.",
+        "explainFr": "Le savon sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia sabuni na nse ya kiti.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k4b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am buying\" in Lingala?",
+        "questionFr": "Comment dit-on « J'achète » en lingala ?",
+        "correctAnswer": "Nazali kosomba",
+        "options": [
+          "Nazali na mbongo",
+          "Nazali na mbongo te",
+          "Kosomba",
+          "Nazali kosomba"
+        ],
+        "explain": "\"Nazali kosomba\" = I am buying.",
+        "explainFr": "« Nazali kosomba » = J'achète."
+      },
+      {
+        "id": "ln-k4b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"This\" in Lingala?",
+        "questionFr": "Comment dit-on « Ceci » en lingala ?",
+        "correctAnswer": "Oyo",
+        "options": [
+          "Ya ngai",
+          "Ya nani?",
+          "Ezali ya ngai",
+          "Oyo"
+        ],
+        "explain": "\"Oyo\" = This.",
+        "explainFr": "« Oyo » = Ceci."
+      },
+      {
+        "id": "ln-k4b6-q16",
+        "type": "multiple-choice",
+        "question": "Closing time. Mama Nsimba: \"Lelo natekaki mingi!\" How was the day?",
+        "questionFr": "La fermeture. Mama Nsimba : « Lelo natekaki mingi ! » Comment était la journée ?",
+        "correctAnswer": "She sold a lot",
+        "options": [
+          "She sold a lot",
+          "She bought a lot",
+          "She slept a lot",
+          "She sold nothing"
+        ],
+        "correctAnswerFr": "Elle a beaucoup vendu",
+        "optionsFr": [
+          "Elle a beaucoup vendu",
+          "Elle a beaucoup acheté",
+          "Elle a beaucoup dormi",
+          "Elle n'a rien vendu"
+        ]
+      },
+      {
+        "id": "ln-k4b6-q17",
+        "type": "multiple-choice",
+        "question": "\"Loso ezali te. Zonga lobi.\" What should the customer do?",
+        "questionFr": "« Loso ezali te. Zonga lobi. » Que doit faire le client ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Pay now",
+          "Take the rice",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Revenir demain",
+        "optionsFr": [
+          "Revenir demain",
+          "Payer maintenant",
+          "Prendre le riz",
+          "S'asseoir"
+        ]
+      },
+      {
+        "id": "ln-k4b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Lingala?",
+        "questionFr": "Comment dit-on « Demain » en lingala ?",
+        "correctAnswer": "Lobi",
+        "options": [
+          "Ezali te",
+          "Lobi",
+          "Zonga lobi",
+          "Esili"
+        ],
+        "explain": "\"Lobi\" = tomorrow, and also yesterday: the verb tells which.",
+        "explainFr": "« Lobi » = demain, et aussi hier : le verbe dit lequel."
+      },
+      {
+        "id": "ln-k4b6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Moke\" mean?",
+        "questionFr": "Que veut dire « Moke » ?",
+        "correctAnswer": "A little, small",
+        "options": [
+          "Some, a part",
+          "A lot, many",
+          "I want, I like",
+          "A little, small"
+        ],
+        "correctAnswerFr": "Un peu, petit",
+        "optionsFr": [
+          "Un peu, une partie",
+          "Beaucoup",
+          "Je veux, j'aime",
+          "Un peu, petit"
+        ],
+        "explain": "\"Moke\" = A little, small.",
+        "explainFr": "« Moke » = Un peu, petit."
+      },
+      {
+        "id": "ln-k4b6-q20",
+        "type": "type-answer",
+        "question": "Type \"I want, I like\" in Lingala",
+        "questionFr": "Écris « Je veux, j'aime » en lingala",
+        "correctAnswer": "Nalingi",
+        "explain": "\"Nalingi\" = I want, I like.",
+        "explainFr": "« Nalingi » = Je veux, j'aime."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4b-7",
+    "stageId": "lingala-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The trader test",
+    "titleFr": "L'épreuve du commerçant",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4b7-q1",
+        "type": "multiple-choice",
+        "question": "The trader test. A customer: \"Loso ezali?\" There is none. Best answer?",
+        "questionFr": "L'épreuve du commerçant. Un client : « Loso ezali ? » Il n'y en a pas. Meilleure réponse ?",
+        "correctAnswer": "Te, ezali te. Zonga lobi",
+        "options": [
+          "Te, ezali te. Zonga lobi",
+          "Iyo, ezali",
+          "Nalingi loso",
+          "Ezali ya ngai"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Loso ezali?"
+        }
+      },
+      {
+        "id": "ln-k4b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Olingi nini?\" mean?",
+        "questionFr": "Que veut dire « Olingi nini? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "Some, a part",
+          "A lot, many",
+          "What do you want?",
+          "I want, I like"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Un peu, une partie",
+          "Beaucoup",
+          "Que veux-tu ?",
+          "Je veux, j'aime"
+        ],
+        "explain": "\"Olingi nini?\" = What do you want?",
+        "explainFr": "« Olingi nini? » = Que veux-tu ?"
+      },
+      {
+        "id": "ln-k4b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Nalingi te\" mean?",
+        "questionFr": "Que veut dire « Nalingi te » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "A lot, many",
+          "I want, I like",
+          "I don't want",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Beaucoup",
+          "Je veux, j'aime",
+          "Je ne veux pas",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Te\" at the end makes it NOT.",
+        "explainFr": "« Te » à la fin rend la phrase négative."
+      },
+      {
+        "id": "ln-k4b7-m3",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "Nalingi loso"
+      },
+      {
+        "id": "ln-k4b7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sell\" in Lingala?",
+        "questionFr": "Comment dit-on « Vendre » en lingala ?",
+        "correctAnswer": "Koteka",
+        "options": [
+          "Nazali na mbongo te",
+          "Atekaka",
+          "Nazali na mbongo",
+          "Koteka"
+        ],
+        "explain": "\"Kosomba\" = buy, \"koteka\" = sell.",
+        "explainFr": "« Kosomba » = acheter, « koteka » = vendre."
+      },
+      {
+        "id": "ln-k4b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Nazali na mbongo te\" mean?",
+        "questionFr": "Que veut dire « Nazali na mbongo te » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "I don't have money",
+          "He, she sells (always)",
+          "To buy",
+          "I am buying"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Il, elle vend (toujours)",
+          "Acheter",
+          "J'achète"
+        ],
+        "explain": "\"Nazali na mbongo te\" = I don't have money.",
+        "explainFr": "« Nazali na mbongo te » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "ln-k4b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is mine\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est à moi » en lingala ?",
+        "correctAnswer": "Ezali ya ngai",
+        "options": [
+          "Ya ngai",
+          "Ezali ya ngai",
+          "Oyo",
+          "Ya yo"
+        ],
+        "explain": "\"Ezali ya ngai\" = It is mine.",
+        "explainFr": "« Ezali ya ngai » = C'est à moi."
+      },
+      {
+        "id": "ln-k4b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Zonga lobi\" mean?",
+        "questionFr": "Que veut dire « Zonga lobi » ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back",
+          "There is, it is",
+          "It is finished",
+          "Come back tomorrow"
+        ],
+        "correctAnswerFr": "Reviens demain",
+        "optionsFr": [
+          "Reviens",
+          "Il y a, c'est",
+          "C'est fini",
+          "Reviens demain"
+        ],
+        "explain": "\"Zonga lobi\" = Come back tomorrow.",
+        "explainFr": "« Zonga lobi » = Reviens demain."
+      },
+      {
+        "id": "ln-k4b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali ya ngai\" mean?",
+        "questionFr": "Que veut dire « Ezali ya ngai » ?",
+        "correctAnswer": "It is mine",
+        "options": [
+          "Mine",
+          "It is mine",
+          "This",
+          "Whose?"
+        ],
+        "correctAnswerFr": "C'est à moi",
+        "optionsFr": [
+          "À moi",
+          "C'est à moi",
+          "Ceci",
+          "À qui ?"
+        ],
+        "explain": "\"Ezali ya ngai\" = It is mine.",
+        "explainFr": "« Ezali ya ngai » = C'est à moi."
+      },
+      {
+        "id": "ln-k4b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"That, there\" in Lingala?",
+        "questionFr": "Comment dit-on « Cela, là » en lingala ?",
+        "correctAnswer": "Wana",
+        "options": [
+          "Wana",
+          "Ezali ya ngai",
+          "Ya nani?",
+          "Ya yo"
+        ],
+        "explain": "\"Wana\" = That, there.",
+        "explainFr": "« Wana » = Cela, là."
+      },
+      {
+        "id": "ln-k4b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Esili\" mean?",
+        "questionFr": "Que veut dire « Esili » ?",
+        "correctAnswer": "It is finished",
+        "options": [
+          "Tomorrow",
+          "There is, it is",
+          "It is finished",
+          "Come back tomorrow"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "Demain",
+          "Il y a, c'est",
+          "C'est fini",
+          "Reviens demain"
+        ],
+        "explain": "\"Esili\" = It is finished.",
+        "explainFr": "« Esili » = C'est fini."
+      },
+      {
+        "id": "ln-k4b7-m11",
+        "type": "multiple-choice",
+        "question": "Koko Ndombe brought things for the shop and says: \"Ozali na mbongo? Ezali falanga ntuku minei.\" Pay with FC 10 notes.",
+        "questionFr": "Koko Ndombe a livré la boutique et dit : « Ozali na mbongo? Ezali falanga ntuku minei. » Paie avec des billets de 10 FC.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty francs.",
+        "explainFr": "Quarante francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Ozali na mbongo? Ezali falanga ntuku minei.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "ln-k4b7-m12",
+        "type": "multiple-choice",
+        "question": "\"Mama Nsimba atekaka mampa.\" What does she do?",
+        "questionFr": "« Mama Nsimba atekaka mampa. » Que fait-elle ?",
+        "correctAnswer": "She sells bread",
+        "options": [
+          "She sells bread",
+          "She buys bread",
+          "She eats bread",
+          "She bakes bread"
+        ],
+        "correctAnswerFr": "Elle vend du pain",
+        "optionsFr": [
+          "Elle vend du pain",
+          "Elle achète du pain",
+          "Elle mange du pain",
+          "Elle fait du pain"
+        ]
+      },
+      {
+        "id": "ln-k4b7-m13",
+        "type": "multiple-choice",
+        "question": "\"Loso ezali te. Zonga lobi.\" What should the customer do?",
+        "questionFr": "« Loso ezali te. Zonga lobi. » Que doit faire le client ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Pay now",
+          "Take the rice",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Revenir demain",
+        "optionsFr": [
+          "Revenir demain",
+          "Payer maintenant",
+          "Prendre le riz",
+          "S'asseoir"
+        ]
+      },
+      {
+        "id": "ln-k4b7-m14",
+        "type": "multiple-choice",
+        "question": "\"Mampa oyo ezali ya yo.\" Whose bread?",
+        "questionFr": "« Mampa oyo ezali ya yo. » À qui est le pain ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "Mine",
+          "Nobody's",
+          "Koko's"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "À moi",
+          "À personne",
+          "À Koko"
+        ]
+      },
+      {
+        "id": "ln-k4b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Lingala?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en lingala ?",
+        "correctAnswer": "Nazali na mbongo",
+        "options": [
+          "Kosomba",
+          "Nazali na mbongo",
+          "Nazali kosomba",
+          "Nazali na mbongo te"
+        ],
+        "explain": "\"Nazali na mbongo\" = I have money.",
+        "explainFr": "« Nazali na mbongo » = J'ai de l'argent."
+      },
+      {
+        "id": "ln-k4b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Ndambo\" mean?",
+        "questionFr": "Que veut dire « Ndambo » ?",
+        "correctAnswer": "Some, a part",
+        "options": [
+          "What do you want?",
+          "A little, small",
+          "Some, a part",
+          "I want, I like"
+        ],
+        "correctAnswerFr": "Un peu, une partie",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Un peu, petit",
+          "Un peu, une partie",
+          "Je veux, j'aime"
+        ],
+        "explain": "\"Ndambo\" = Some, a part.",
+        "explainFr": "« Ndambo » = Un peu, une partie."
+      },
+      {
+        "id": "ln-k4b7-m17",
+        "type": "multiple-choice",
+        "question": "Do what Esengo says: \"Tia sabuni na nse ya kiti.\"",
+        "questionFr": "Fais ce que dit Esengo : « Tia sabuni na nse ya kiti. »",
+        "correctAnswer": "Put the soap under the bench",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sous le banc",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sous le banc"
+        ],
+        "explain": "Soap under the bench.",
+        "explainFr": "Le savon sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Tia sabuni na nse ya kiti.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "ln-k4b7-m18",
+        "type": "type-answer",
+        "question": "Type \"There is none\" in Lingala",
+        "questionFr": "Écris « Il n'y en a pas » en lingala",
+        "correctAnswer": "Ezali te",
+        "explain": "\"Ezali te\" = There is none.",
+        "explainFr": "« Ezali te » = Il n'y en a pas."
+      },
+      {
+        "id": "ln-k4b7-q20",
+        "type": "multiple-choice",
+        "question": "Mama Nsimba: \"Oyebi mombongo!\" What does she say?",
+        "questionFr": "Mama Nsimba : « Oyebi mombongo ! » Que dit-elle ?",
+        "correctAnswer": "You know trading!",
+        "options": [
+          "You know trading!",
+          "You are late!",
+          "Go home!",
+          "Buy bread!"
+        ],
+        "correctAnswerFr": "Tu connais le commerce !",
+        "optionsFr": [
+          "Tu connais le commerce !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète du pain !"
+        ],
+        "explain": "\"Mombongo\" = trade, business.",
+        "explainFr": "« Mombongo » = le commerce.",
+        "talk": {
+          "who": "ada",
+          "line": "Oyebi mombongo!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ln-k4c-1",
+    "stageId": "lingala-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Monene, moke: big and small",
+    "titleFr": "Monene, moke : grand et petit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4c1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Pesa ngai liputa monene.\"",
+        "questionFr": "Fais ce que demande Esengo : « Pesa ngai liputa monene. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Liputa monene\" = the big cloth.",
+        "explainFr": "« Liputa monene » = le grand pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Pesa ngai liputa monene.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Monene\" mean?",
+        "questionFr": "Que veut dire « Monene » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Wax-print cloth",
+          "Shirt",
+          "Cloth, garment",
+          "Big"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Pagne wax",
+          "Chemise",
+          "Tissu, vêtement",
+          "Grand"
+        ],
+        "explain": "\"Monene\" = Big.",
+        "explainFr": "« Monene » = Grand."
+      },
+      {
+        "id": "ln-k4c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Moke\" mean?",
+        "questionFr": "Que veut dire « Moke » ?",
+        "correctAnswer": "Small",
+        "options": [
+          "Big",
+          "Small",
+          "Cloth, garment",
+          "Hat, cap"
+        ],
+        "correctAnswerFr": "Petit",
+        "optionsFr": [
+          "Grand",
+          "Petit",
+          "Tissu, vêtement",
+          "Chapeau, bonnet"
+        ],
+        "explain": "\"Moke\" = Small.",
+        "explainFr": "« Moke » = Petit."
+      },
+      {
+        "id": "ln-k4c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Elamba\" mean?",
+        "questionFr": "Que veut dire « Elamba » ?",
+        "correctAnswer": "Cloth, garment",
+        "options": [
+          "Cloth, garment",
+          "Wax-print cloth",
+          "Small",
+          "Shirt"
+        ],
+        "correctAnswerFr": "Tissu, vêtement",
+        "optionsFr": [
+          "Tissu, vêtement",
+          "Pagne wax",
+          "Petit",
+          "Chemise"
+        ],
+        "explain": "\"Elamba\" = Cloth, garment.",
+        "explainFr": "« Elamba » = Tissu, vêtement."
+      },
+      {
+        "id": "ln-k4c1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Nalingi ekoti moke.\"",
+        "questionFr": "Fais ce que demande Kiese : « Nalingi ekoti moke. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Ekoti moke\" = the small cap.",
+        "explainFr": "« Ekoti moke » = le petit bonnet.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nalingi ekoti moke.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k4c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Liputa\" mean?",
+        "questionFr": "Que veut dire « Liputa » ?",
+        "correctAnswer": "Wax-print cloth",
+        "options": [
+          "Hat, cap",
+          "Small",
+          "Wax-print cloth",
+          "Big"
+        ],
+        "correctAnswerFr": "Pagne wax",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Petit",
+          "Pagne wax",
+          "Grand"
+        ],
+        "explain": "\"Liputa\" = the bright wax-print pagne women wrap and sew into dresses.",
+        "explainFr": "« Liputa » = le pagne wax coloré que les femmes nouent ou font coudre."
+      },
+      {
+        "id": "ln-k4c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Simisi\" mean?",
+        "questionFr": "Que veut dire « Simisi » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "Shirt",
+          "Hat, cap",
+          "Wax-print cloth",
+          "Cloth, garment"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Chemise",
+          "Chapeau, bonnet",
+          "Pagne wax",
+          "Tissu, vêtement"
+        ],
+        "explain": "\"Simisi\" = Shirt.",
+        "explainFr": "« Simisi » = Chemise."
+      },
+      {
+        "id": "ln-k4c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ekoti\" mean?",
+        "questionFr": "Que veut dire « Ekoti » ?",
+        "correctAnswer": "Hat, cap",
+        "options": [
+          "Cloth, garment",
+          "Shirt",
+          "Big",
+          "Hat, cap"
+        ],
+        "correctAnswerFr": "Chapeau, bonnet",
+        "optionsFr": [
+          "Tissu, vêtement",
+          "Chemise",
+          "Grand",
+          "Chapeau, bonnet"
+        ],
+        "explain": "\"Ekoti\" = Hat, cap.",
+        "explainFr": "« Ekoti » = Chapeau, bonnet."
+      },
+      {
+        "id": "ln-k4c1-q9",
+        "type": "multiple-choice",
+        "question": "Which cloth is the bright wax print women wrap and sew?",
+        "questionFr": "Quel tissu est le wax coloré que les femmes nouent et font coudre ?",
+        "correctAnswer": "Liputa",
+        "options": [
+          "Liputa",
+          "Sabuni",
+          "Mampa",
+          "Kopo"
+        ]
+      },
+      {
+        "id": "ln-k4c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Big\" in Lingala",
+        "questionFr": "Écris « Grand » en lingala",
+        "correctAnswer": "Monene",
+        "explain": "\"Monene\" = Big.",
+        "explainFr": "« Monene » = Grand."
+      },
+      {
+        "id": "ln-k4c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big\" in Lingala?",
+        "questionFr": "Comment dit-on « Grand » en lingala ?",
+        "correctAnswer": "Monene",
+        "options": [
+          "Moke",
+          "Liputa",
+          "Simisi",
+          "Monene"
+        ],
+        "explain": "\"Monene\" = Big.",
+        "explainFr": "« Monene » = Grand."
+      },
+      {
+        "id": "ln-k4c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wax-print cloth\" in Lingala?",
+        "questionFr": "Comment dit-on « Pagne wax » en lingala ?",
+        "correctAnswer": "Liputa",
+        "options": [
+          "Elamba",
+          "Liputa",
+          "Simisi",
+          "Monene"
+        ],
+        "explain": "\"Liputa\" = the bright wax-print pagne women wrap and sew into dresses.",
+        "explainFr": "« Liputa » = le pagne wax coloré que les femmes nouent ou font coudre."
+      },
+      {
+        "id": "ln-k4c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Pesa ngai simisi.\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Pesa ngai simisi. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Simisi\" = shirt.",
+        "explainFr": "« Simisi » = chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Pesa ngai simisi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k4c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Cloth, garment\" in Lingala",
+        "questionFr": "Écris « Tissu, vêtement » en lingala",
+        "correctAnswer": "Elamba",
+        "explain": "\"Elamba\" = Cloth, garment.",
+        "explainFr": "« Elamba » = Tissu, vêtement."
+      },
+      {
+        "id": "ln-k4c1-q15",
+        "type": "type-answer",
+        "question": "Type \"Small\" in Lingala",
+        "questionFr": "Écris « Petit » en lingala",
+        "correctAnswer": "Moke",
+        "explain": "\"Moke\" = Small.",
+        "explainFr": "« Moke » = Petit."
+      },
+      {
+        "id": "ln-k4c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small\" in Lingala?",
+        "questionFr": "Comment dit-on « Petit » en lingala ?",
+        "correctAnswer": "Moke",
+        "options": [
+          "Moke",
+          "Elamba",
+          "Ekoti",
+          "Monene"
+        ],
+        "explain": "\"Moke\" = Small.",
+        "explainFr": "« Moke » = Petit."
+      },
+      {
+        "id": "ln-k4c1-q17",
+        "type": "multiple-choice",
+        "question": "An elephant is ... ?",
+        "questionFr": "Un éléphant est ... ?",
+        "correctAnswer": "Monene",
+        "options": [
+          "Monene",
+          "Moke",
+          "Pembe",
+          "Esili"
+        ]
+      },
+      {
+        "id": "ln-k4c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hat, cap\" in Lingala?",
+        "questionFr": "Comment dit-on « Chapeau, bonnet » en lingala ?",
+        "correctAnswer": "Ekoti",
+        "options": [
+          "Elamba",
+          "Moke",
+          "Liputa",
+          "Ekoti"
+        ],
+        "explain": "\"Ekoti\" = Hat, cap.",
+        "explainFr": "« Ekoti » = Chapeau, bonnet."
+      },
+      {
+        "id": "ln-k4c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Lingala?",
+        "questionFr": "Comment dit-on « Chemise » en lingala ?",
+        "correctAnswer": "Simisi",
+        "options": [
+          "Ekoti",
+          "Liputa",
+          "Moke",
+          "Simisi"
+        ],
+        "explain": "\"Simisi\" = Shirt.",
+        "explainFr": "« Simisi » = Chemise."
+      },
+      {
+        "id": "ln-k4c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth, garment\" in Lingala?",
+        "questionFr": "Comment dit-on « Tissu, vêtement » en lingala ?",
+        "correctAnswer": "Elamba",
+        "options": [
+          "Monene",
+          "Liputa",
+          "Elamba",
+          "Ekoti"
+        ],
+        "explain": "\"Elamba\" = Cloth, garment.",
+        "explainFr": "« Elamba » = Tissu, vêtement."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4c-2",
+    "stageId": "lingala-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ya sika, ya kala: new and old at the liputa stall",
+    "titleFr": "Ya sika, ya kala : neuf et vieux au stand de pagnes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4c2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Nalingi sapato ya sika.\"",
+        "questionFr": "Fais ce que demande Esengo : « Nalingi sapato ya sika. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Sapato ya sika\" = new shoes.",
+        "explainFr": "« Sapato ya sika » = des chaussures neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nalingi sapato ya sika.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ya sika\" mean?",
+        "questionFr": "Que veut dire « Ya sika » ?",
+        "correctAnswer": "New",
+        "options": [
+          "It is beautiful",
+          "Shoes, sandals",
+          "New",
+          "Old (things)"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "C'est beau",
+          "Chaussures, sandales",
+          "Neuf",
+          "Vieux (objets)"
+        ],
+        "explain": "\"Ya sika\" = New.",
+        "explainFr": "« Ya sika » = Neuf."
+      },
+      {
+        "id": "ln-k4c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ya kala\" mean?",
+        "questionFr": "Que veut dire « Ya kala » ?",
+        "correctAnswer": "Old (things)",
+        "options": [
+          "New",
+          "Old (things)",
+          "Look",
+          "Shoes, sandals"
+        ],
+        "correctAnswerFr": "Vieux (objets)",
+        "optionsFr": [
+          "Neuf",
+          "Vieux (objets)",
+          "Regarde",
+          "Chaussures, sandales"
+        ],
+        "explain": "\"Ya kala\" = Old (things).",
+        "explainFr": "« Ya kala » = Vieux (objets)."
+      },
+      {
+        "id": "ln-k4c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Sapato\" mean?",
+        "questionFr": "Que veut dire « Sapato » ?",
+        "correctAnswer": "Shoes, sandals",
+        "options": [
+          "Shoes, sandals",
+          "Old (things)",
+          "It is beautiful",
+          "Look"
+        ],
+        "correctAnswerFr": "Chaussures, sandales",
+        "optionsFr": [
+          "Chaussures, sandales",
+          "Vieux (objets)",
+          "C'est beau",
+          "Regarde"
+        ],
+        "explain": "\"Sapato\" = Shoes, sandals.",
+        "explainFr": "« Sapato » = Chaussures, sandales."
+      },
+      {
+        "id": "ln-k4c2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Pesa ngai kitambala, ezali kitoko!\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Pesa ngai kitambala, ezali kitoko! »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Kitambala\" = head-tie; \"ezali kitoko\" = it is beautiful.",
+        "explainFr": "« Kitambala » = foulard ; « ezali kitoko » = c'est beau.",
+        "act": {
+          "scene": "cloth",
+          "line": "Pesa ngai kitambala, ezali kitoko!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k4c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kitambala\" mean?",
+        "questionFr": "Que veut dire « Kitambala » ?",
+        "correctAnswer": "Head-tie",
+        "options": [
+          "Head-tie",
+          "Shoes, sandals",
+          "Old (things)",
+          "New"
+        ],
+        "correctAnswerFr": "Foulard",
+        "optionsFr": [
+          "Foulard",
+          "Chaussures, sandales",
+          "Vieux (objets)",
+          "Neuf"
+        ],
+        "explain": "\"Kitambala\" = Head-tie.",
+        "explainFr": "« Kitambala » = Foulard."
+      },
+      {
+        "id": "ln-k4c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali kitoko\" mean?",
+        "questionFr": "Que veut dire « Ezali kitoko » ?",
+        "correctAnswer": "It is beautiful",
+        "options": [
+          "Shoes, sandals",
+          "Head-tie",
+          "Look",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "C'est beau",
+        "optionsFr": [
+          "Chaussures, sandales",
+          "Foulard",
+          "Regarde",
+          "C'est beau"
+        ],
+        "explain": "\"Ezali kitoko\" = It is beautiful.",
+        "explainFr": "« Ezali kitoko » = C'est beau."
+      },
+      {
+        "id": "ln-k4c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tala\" mean?",
+        "questionFr": "Que veut dire « Tala » ?",
+        "correctAnswer": "Look",
+        "options": [
+          "New",
+          "Look",
+          "It is beautiful",
+          "Old (things)"
+        ],
+        "correctAnswerFr": "Regarde",
+        "optionsFr": [
+          "Neuf",
+          "Regarde",
+          "C'est beau",
+          "Vieux (objets)"
+        ],
+        "explain": "\"Tala\" = Look.",
+        "explainFr": "« Tala » = Regarde."
+      },
+      {
+        "id": "ln-k4c2-q9",
+        "type": "multiple-choice",
+        "question": "\"Sapato na ngai ezali ya kala.\" What are her shoes like?",
+        "questionFr": "« Sapato na ngai ezali ya kala. » Comment sont ses chaussures ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Red"
+        ],
+        "correctAnswerFr": "Vieilles",
+        "optionsFr": [
+          "Vieilles",
+          "Neuves",
+          "Grandes",
+          "Rouges"
+        ]
+      },
+      {
+        "id": "ln-k4c2-q10",
+        "type": "type-answer",
+        "question": "Type \"Shoes, sandals\" in Lingala",
+        "questionFr": "Écris « Chaussures, sandales » en lingala",
+        "correctAnswer": "Sapato",
+        "explain": "\"Sapato\" = Shoes, sandals.",
+        "explainFr": "« Sapato » = Chaussures, sandales."
+      },
+      {
+        "id": "ln-k4c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is beautiful\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est beau » en lingala ?",
+        "correctAnswer": "Ezali kitoko",
+        "options": [
+          "Kitambala",
+          "Sapato",
+          "Tala",
+          "Ezali kitoko"
+        ],
+        "explain": "\"Ezali kitoko\" = It is beautiful.",
+        "explainFr": "« Ezali kitoko » = C'est beau."
+      },
+      {
+        "id": "ln-k4c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Old (things)\" in Lingala",
+        "questionFr": "Écris « Vieux (objets) » en lingala",
+        "correctAnswer": "Ya kala",
+        "explain": "\"Ya kala\" = Old (things).",
+        "explainFr": "« Ya kala » = Vieux (objets)."
+      },
+      {
+        "id": "ln-k4c2-q13",
+        "type": "multiple-choice",
+        "question": "Esengo holds up a liputa: \"Tala! Ezali kitoko!\" What does she say?",
+        "questionFr": "Esengo montre un pagne : « Tala ! Ezali kitoko ! » Que dit-elle ?",
+        "correctAnswer": "Look! It is beautiful!",
+        "options": [
+          "Look! It is beautiful!",
+          "Look! It is old!",
+          "Buy it now!",
+          "It is finished!"
+        ],
+        "correctAnswerFr": "Regarde ! C'est beau !",
+        "optionsFr": [
+          "Regarde ! C'est beau !",
+          "Regarde ! C'est vieux !",
+          "Achète-le !",
+          "C'est fini !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Tala! Ezali kitoko!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ln-k4c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-tie\" in Lingala?",
+        "questionFr": "Comment dit-on « Foulard » en lingala ?",
+        "correctAnswer": "Kitambala",
+        "options": [
+          "Sapato",
+          "Ya sika",
+          "Tala",
+          "Kitambala"
+        ],
+        "explain": "\"Kitambala\" = Head-tie.",
+        "explainFr": "« Kitambala » = Foulard."
+      },
+      {
+        "id": "ln-k4c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shoes, sandals\" in Lingala?",
+        "questionFr": "Comment dit-on « Chaussures, sandales » en lingala ?",
+        "correctAnswer": "Sapato",
+        "options": [
+          "Tala",
+          "Ezali kitoko",
+          "Sapato",
+          "Kitambala"
+        ],
+        "explain": "\"Sapato\" = Shoes, sandals.",
+        "explainFr": "« Sapato » = Chaussures, sandales."
+      },
+      {
+        "id": "ln-k4c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old (things)\" in Lingala?",
+        "questionFr": "Comment dit-on « Vieux (objets) » en lingala ?",
+        "correctAnswer": "Ya kala",
+        "options": [
+          "Tala",
+          "Ya kala",
+          "Sapato",
+          "Ezali kitoko"
+        ],
+        "explain": "\"Ya kala\" = Old (things).",
+        "explainFr": "« Ya kala » = Vieux (objets)."
+      },
+      {
+        "id": "ln-k4c2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Zwa mbongo.\"",
+        "questionFr": "Fais ce que demande Esengo : « Zwa mbongo. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Sold: take the money.",
+        "explainFr": "Vendu : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Zwa mbongo.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ln-k4c2-q18",
+        "type": "type-answer",
+        "question": "Type \"New\" in Lingala",
+        "questionFr": "Écris « Neuf » en lingala",
+        "correctAnswer": "Ya sika",
+        "explain": "\"Ya sika\" = New.",
+        "explainFr": "« Ya sika » = Neuf."
+      },
+      {
+        "id": "ln-k4c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look\" in Lingala?",
+        "questionFr": "Comment dit-on « Regarde » en lingala ?",
+        "correctAnswer": "Tala",
+        "options": [
+          "Tala",
+          "Kitambala",
+          "Sapato",
+          "Ya sika"
+        ],
+        "explain": "\"Tala\" = Look.",
+        "explainFr": "« Tala » = Regarde."
+      },
+      {
+        "id": "ln-k4c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Lingala?",
+        "questionFr": "Comment dit-on « Neuf » en lingala ?",
+        "correctAnswer": "Ya sika",
+        "options": [
+          "Ya kala",
+          "Ya sika",
+          "Tala",
+          "Sapato"
+        ],
+        "explain": "\"Ya sika\" = New.",
+        "explainFr": "« Ya sika » = Neuf."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4c-3",
+    "stageId": "lingala-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Moto, malili: hot and cold",
+    "titleFr": "Moto, malili : chaud et froid",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4c3-q1",
+        "type": "multiple-choice",
+        "question": "Kiese tastes the sauce too fast: \"Ezali moto!\" What happened?",
+        "questionFr": "Kiese goûte la sauce trop vite : « Ezali moto ! » Que se passe-t-il ?",
+        "correctAnswer": "It is hot",
+        "options": [
+          "It is hot",
+          "It is cold",
+          "It is old",
+          "It is finished"
+        ],
+        "correctAnswerFr": "C'est chaud",
+        "optionsFr": [
+          "C'est chaud",
+          "C'est froid",
+          "C'est vieux",
+          "C'est fini"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ezali moto!"
+        }
+      },
+      {
+        "id": "ln-k4c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali moto\" mean?",
+        "questionFr": "Que veut dire « Ezali moto » ?",
+        "correctAnswer": "It is hot",
+        "options": [
+          "Cold, cool",
+          "It is hot",
+          "Cold water",
+          "It is cold"
+        ],
+        "correctAnswerFr": "C'est chaud",
+        "optionsFr": [
+          "Froid, frais",
+          "C'est chaud",
+          "Eau froide",
+          "C'est froid"
+        ],
+        "explain": "\"Moto\" = fire: \"ezali moto\" = it is hot (food, water).",
+        "explainFr": "« Moto » = feu : « ezali moto » = c'est chaud."
+      },
+      {
+        "id": "ln-k4c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali malili\" mean?",
+        "questionFr": "Que veut dire « Ezali malili » ?",
+        "correctAnswer": "It is cold",
+        "options": [
+          "Cold, cool",
+          "Sauce, stew",
+          "It is hot",
+          "It is cold"
+        ],
+        "correctAnswerFr": "C'est froid",
+        "optionsFr": [
+          "Froid, frais",
+          "Sauce",
+          "C'est chaud",
+          "C'est froid"
+        ],
+        "explain": "\"Ezali malili\" = It is cold.",
+        "explainFr": "« Ezali malili » = C'est froid."
+      },
+      {
+        "id": "ln-k4c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Sosi\" mean?",
+        "questionFr": "Que veut dire « Sosi » ?",
+        "correctAnswer": "Sauce, stew",
+        "options": [
+          "It is hot",
+          "Cold water",
+          "Sauce, stew",
+          "Cold, cool"
+        ],
+        "correctAnswerFr": "Sauce",
+        "optionsFr": [
+          "C'est chaud",
+          "Eau froide",
+          "Sauce",
+          "Froid, frais"
+        ],
+        "explain": "\"Sosi\" = the sauce: the heart of a Congolese meal, eaten with fufu.",
+        "explainFr": "« Sosi » = la sauce : le cœur d'un repas congolais, avec le foufou."
+      },
+      {
+        "id": "ln-k4c3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Sosi ekomi malili. Memela nkoni.\"",
+        "questionFr": "Fais ce que demande Esengo : « Sosi ekomi malili. Memela nkoni. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "The sauce has gone cold: bring firewood to warm it.",
+        "explainFr": "La sauce est froide : apporte du bois pour la chauffer.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sosi ekomi malili. Memela nkoni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Fufu\" mean?",
+        "questionFr": "Que veut dire « Fufu » ?",
+        "correctAnswer": "Fufu",
+        "options": [
+          "It is cold",
+          "Fufu",
+          "Cold, cool",
+          "Cold water"
+        ],
+        "correctAnswerFr": "Foufou",
+        "optionsFr": [
+          "C'est froid",
+          "Foufou",
+          "Froid, frais",
+          "Eau froide"
+        ],
+        "explain": "\"Fufu\" = cassava (or maize) flour stirred into a thick dough.",
+        "explainFr": "« Fufu » = farine de manioc (ou de maïs) en pâte épaisse."
+      },
+      {
+        "id": "ln-k4c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mai ya malili\" mean?",
+        "questionFr": "Que veut dire « Mai ya malili » ?",
+        "correctAnswer": "Cold water",
+        "options": [
+          "It is cold",
+          "Cold, cool",
+          "Cold water",
+          "Sauce, stew"
+        ],
+        "correctAnswerFr": "Eau froide",
+        "optionsFr": [
+          "C'est froid",
+          "Froid, frais",
+          "Eau froide",
+          "Sauce"
+        ],
+        "explain": "\"Mai ya malili\" = Cold water.",
+        "explainFr": "« Mai ya malili » = Eau froide."
+      },
+      {
+        "id": "ln-k4c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Malili\" mean?",
+        "questionFr": "Que veut dire « Malili » ?",
+        "correctAnswer": "Cold, cool",
+        "options": [
+          "Cold, cool",
+          "It is cold",
+          "Fufu",
+          "Cold water"
+        ],
+        "correctAnswerFr": "Froid, frais",
+        "optionsFr": [
+          "Froid, frais",
+          "C'est froid",
+          "Foufou",
+          "Eau froide"
+        ],
+        "explain": "\"Malili\" = Cold, cool.",
+        "explainFr": "« Malili » = Froid, frais."
+      },
+      {
+        "id": "ln-k4c3-q9",
+        "type": "multiple-choice",
+        "question": "A hot day. What do you ask for?",
+        "questionFr": "Une journée chaude. Que demandes-tu ?",
+        "correctAnswer": "Mai ya malili",
+        "options": [
+          "Mai ya malili",
+          "Sosi ya moto",
+          "Nkoni",
+          "Liputa monene"
+        ]
+      },
+      {
+        "id": "ln-k4c3-q10",
+        "type": "type-answer",
+        "question": "Type \"Sauce, stew\" in Lingala",
+        "questionFr": "Écris « Sauce » en lingala",
+        "correctAnswer": "Sosi",
+        "explain": "\"Sosi\" = the sauce: the heart of a Congolese meal, eaten with fufu.",
+        "explainFr": "« Sosi » = la sauce : le cœur d'un repas congolais, avec le foufou."
+      },
+      {
+        "id": "ln-k4c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is hot\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est chaud » en lingala ?",
+        "correctAnswer": "Ezali moto",
+        "options": [
+          "Malili",
+          "Ezali malili",
+          "Ezali moto",
+          "Mai ya malili"
+        ],
+        "explain": "\"Moto\" = fire: \"ezali moto\" = it is hot (food, water).",
+        "explainFr": "« Moto » = feu : « ezali moto » = c'est chaud."
+      },
+      {
+        "id": "ln-k4c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fufu\" in Lingala?",
+        "questionFr": "Comment dit-on « Foufou » en lingala ?",
+        "correctAnswer": "Fufu",
+        "options": [
+          "Ezali moto",
+          "Malili",
+          "Ezali malili",
+          "Fufu"
+        ],
+        "explain": "\"Fufu\" = cassava (or maize) flour stirred into a thick dough.",
+        "explainFr": "« Fufu » = farine de manioc (ou de maïs) en pâte épaisse."
+      },
+      {
+        "id": "ln-k4c3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Memela fufu na sosi.\"",
+        "questionFr": "Fais ce que demande Esengo : « Memela fufu na sosi. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the fufu and sauce.",
+        "explainFr": "Apporte le foufou et la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela fufu na sosi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cold\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est froid » en lingala ?",
+        "correctAnswer": "Ezali malili",
+        "options": [
+          "Mai ya malili",
+          "Sosi",
+          "Ezali malili",
+          "Malili"
+        ],
+        "explain": "\"Ezali malili\" = It is cold.",
+        "explainFr": "« Ezali malili » = C'est froid."
+      },
+      {
+        "id": "ln-k4c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold water\" in Lingala?",
+        "questionFr": "Comment dit-on « Eau froide » en lingala ?",
+        "correctAnswer": "Mai ya malili",
+        "options": [
+          "Sosi",
+          "Mai ya malili",
+          "Fufu",
+          "Ezali moto"
+        ],
+        "explain": "\"Mai ya malili\" = Cold water.",
+        "explainFr": "« Mai ya malili » = Eau froide."
+      },
+      {
+        "id": "ln-k4c3-q16",
+        "type": "type-answer",
+        "question": "Type \"It is cold\" in Lingala",
+        "questionFr": "Écris « C'est froid » en lingala",
+        "correctAnswer": "Ezali malili",
+        "explain": "\"Ezali malili\" = It is cold.",
+        "explainFr": "« Ezali malili » = C'est froid."
+      },
+      {
+        "id": "ln-k4c3-q17",
+        "type": "type-answer",
+        "question": "Say \"it is cold\".",
+        "questionFr": "Dis « c'est froid ».",
+        "correctAnswer": "Ezali malili"
+      },
+      {
+        "id": "ln-k4c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold, cool\" in Lingala?",
+        "questionFr": "Comment dit-on « Froid, frais » en lingala ?",
+        "correctAnswer": "Malili",
+        "options": [
+          "Sosi",
+          "Fufu",
+          "Ezali malili",
+          "Malili"
+        ],
+        "explain": "\"Malili\" = Cold, cool.",
+        "explainFr": "« Malili » = Froid, frais."
+      },
+      {
+        "id": "ln-k4c3-q19",
+        "type": "type-answer",
+        "question": "Type \"It is hot\" in Lingala",
+        "questionFr": "Écris « C'est chaud » en lingala",
+        "correctAnswer": "Ezali moto",
+        "explain": "\"Moto\" = fire: \"ezali moto\" = it is hot (food, water).",
+        "explainFr": "« Moto » = feu : « ezali moto » = c'est chaud."
+      },
+      {
+        "id": "ln-k4c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sauce, stew\" in Lingala?",
+        "questionFr": "Comment dit-on « Sauce » en lingala ?",
+        "correctAnswer": "Sosi",
+        "options": [
+          "Mai ya malili",
+          "Ezali moto",
+          "Sosi",
+          "Fufu"
+        ],
+        "explain": "\"Sosi\" = the sauce: the heart of a Congolese meal, eaten with fufu.",
+        "explainFr": "« Sosi » = la sauce : le cœur d'un repas congolais, avec le foufou."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4c-4",
+    "stageId": "lingala-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ntalo makasi: dear, cheap, heavy, light",
+    "titleFr": "Ntalo makasi : cher, pas cher, lourd, léger",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4c4-q1",
+        "type": "multiple-choice",
+        "question": "The liputa is 500 francs. Esengo gasps: \"Ntalo makasi!\" What does she mean?",
+        "questionFr": "Le pagne coûte 500 francs. Esengo s'exclame : « Ntalo makasi ! » Que veut-elle dire ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "It is cheap",
+          "It is heavy",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "Ce n'est pas cher",
+          "C'est lourd",
+          "C'est beau"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ntalo makasi!"
+        }
+      },
+      {
+        "id": "ln-k4c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ntalo makasi\" mean?",
+        "questionFr": "Que veut dire « Ntalo makasi » ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "It is cheap",
+          "Lower the price",
+          "Price"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "Ce n'est pas cher",
+          "Baisse le prix",
+          "Prix"
+        ],
+        "explain": "\"Ntalo makasi\" = a strong price: expensive.",
+        "explainFr": "« Ntalo makasi » = un prix fort : cher."
+      },
+      {
+        "id": "ln-k4c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ntalo moke\" mean?",
+        "questionFr": "Que veut dire « Ntalo moke » ?",
+        "correctAnswer": "It is cheap",
+        "options": [
+          "Lower the price",
+          "Price",
+          "It is expensive",
+          "It is cheap"
+        ],
+        "correctAnswerFr": "Ce n'est pas cher",
+        "optionsFr": [
+          "Baisse le prix",
+          "Prix",
+          "C'est cher",
+          "Ce n'est pas cher"
+        ],
+        "explain": "\"Ntalo moke\" = a small price: cheap.",
+        "explainFr": "« Ntalo moke » = un petit prix : pas cher."
+      },
+      {
+        "id": "ln-k4c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kitisa ntalo\" mean?",
+        "questionFr": "Que veut dire « Kitisa ntalo » ?",
+        "correctAnswer": "Lower the price",
+        "options": [
+          "Lower the price",
+          "It is light",
+          "It is heavy",
+          "It is cheap"
+        ],
+        "correctAnswerFr": "Baisse le prix",
+        "optionsFr": [
+          "Baisse le prix",
+          "C'est léger",
+          "C'est lourd",
+          "Ce n'est pas cher"
+        ],
+        "explain": "\"Kitisa ntalo\" = Lower the price.",
+        "explainFr": "« Kitisa ntalo » = Baisse le prix."
+      },
+      {
+        "id": "ln-k4c4-q5",
+        "type": "multiple-choice",
+        "question": "Esengo wants a lower price. What does she say?",
+        "questionFr": "Esengo veut un prix plus bas. Que dit-elle ?",
+        "correctAnswer": "Kitisa ntalo",
+        "options": [
+          "Kitisa ntalo",
+          "Ntalo moke",
+          "Zongisa mbongo",
+          "Ezali kitoko"
+        ],
+        "explain": "\"Kitisa ntalo\" = bring the price down.",
+        "explainFr": "« Kitisa ntalo » = baisse le prix."
+      },
+      {
+        "id": "ln-k4c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali kilo\" mean?",
+        "questionFr": "Que veut dire « Ezali kilo » ?",
+        "correctAnswer": "It is heavy",
+        "options": [
+          "It is expensive",
+          "It is heavy",
+          "It is light",
+          "Price"
+        ],
+        "correctAnswerFr": "C'est lourd",
+        "optionsFr": [
+          "C'est cher",
+          "C'est lourd",
+          "C'est léger",
+          "Prix"
+        ],
+        "explain": "\"Ezali kilo\" = It is heavy.",
+        "explainFr": "« Ezali kilo » = C'est lourd."
+      },
+      {
+        "id": "ln-k4c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali pepele\" mean?",
+        "questionFr": "Que veut dire « Ezali pepele » ?",
+        "correctAnswer": "It is light",
+        "options": [
+          "It is light",
+          "Lower the price",
+          "It is heavy",
+          "It is expensive"
+        ],
+        "correctAnswerFr": "C'est léger",
+        "optionsFr": [
+          "C'est léger",
+          "Baisse le prix",
+          "C'est lourd",
+          "C'est cher"
+        ],
+        "explain": "\"Ezali pepele\" = It is light.",
+        "explainFr": "« Ezali pepele » = C'est léger."
+      },
+      {
+        "id": "ln-k4c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ntalo\" mean?",
+        "questionFr": "Que veut dire « Ntalo » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "It is cheap",
+          "Price",
+          "It is heavy",
+          "It is expensive"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "Ce n'est pas cher",
+          "Prix",
+          "C'est lourd",
+          "C'est cher"
+        ],
+        "explain": "\"Ntalo\" = Price.",
+        "explainFr": "« Ntalo » = Prix."
+      },
+      {
+        "id": "ln-k4c4-q9",
+        "type": "multiple-choice",
+        "question": "Kiese lifts the rice sack: \"Ezali kilo!\" How is it?",
+        "questionFr": "Kiese soulève le sac de riz : « Ezali kilo ! » Comment est-il ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Heavy",
+          "Light",
+          "Cheap",
+          "Cold"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Lourd",
+          "Léger",
+          "Pas cher",
+          "Froid"
+        ]
+      },
+      {
+        "id": "ln-k4c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price\" in Lingala?",
+        "questionFr": "Comment dit-on « Baisse le prix » en lingala ?",
+        "correctAnswer": "Kitisa ntalo",
+        "options": [
+          "Ntalo moke",
+          "Ezali pepele",
+          "Kitisa ntalo",
+          "Ntalo makasi"
+        ],
+        "explain": "\"Kitisa ntalo\" = Lower the price.",
+        "explainFr": "« Kitisa ntalo » = Baisse le prix."
+      },
+      {
+        "id": "ln-k4c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is light\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est léger » en lingala ?",
+        "correctAnswer": "Ezali pepele",
+        "options": [
+          "Ntalo",
+          "Ntalo moke",
+          "Ezali pepele",
+          "Ntalo makasi"
+        ],
+        "explain": "\"Ezali pepele\" = It is light.",
+        "explainFr": "« Ezali pepele » = C'est léger."
+      },
+      {
+        "id": "ln-k4c4-q12",
+        "type": "type-answer",
+        "question": "Type \"It is cheap\" in Lingala",
+        "questionFr": "Écris « Ce n'est pas cher » en lingala",
+        "correctAnswer": "Ntalo moke",
+        "explain": "\"Ntalo moke\" = a small price: cheap.",
+        "explainFr": "« Ntalo moke » = un petit prix : pas cher."
+      },
+      {
+        "id": "ln-k4c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Ntalo moke! Pesa ngai liputa.\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Ntalo moke! Pesa ngai liputa. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "A cheap price: he buys the cloth.",
+        "explainFr": "Un bon prix : il achète le pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ntalo moke! Pesa ngai liputa.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k4c4-q14",
+        "type": "type-answer",
+        "question": "Type \"It is expensive\" in Lingala",
+        "questionFr": "Écris « C'est cher » en lingala",
+        "correctAnswer": "Ntalo makasi",
+        "explain": "\"Ntalo makasi\" = a strong price: expensive.",
+        "explainFr": "« Ntalo makasi » = un prix fort : cher."
+      },
+      {
+        "id": "ln-k4c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Lingala?",
+        "questionFr": "Comment dit-on « Prix » en lingala ?",
+        "correctAnswer": "Ntalo",
+        "options": [
+          "Ezali pepele",
+          "Ntalo makasi",
+          "Ezali kilo",
+          "Ntalo"
+        ],
+        "explain": "\"Ntalo\" = Price.",
+        "explainFr": "« Ntalo » = Prix."
+      },
+      {
+        "id": "ln-k4c4-q16",
+        "type": "type-answer",
+        "question": "Type \"Lower the price\" in Lingala",
+        "questionFr": "Écris « Baisse le prix » en lingala",
+        "correctAnswer": "Kitisa ntalo",
+        "explain": "\"Kitisa ntalo\" = Lower the price.",
+        "explainFr": "« Kitisa ntalo » = Baisse le prix."
+      },
+      {
+        "id": "ln-k4c4-q17",
+        "type": "multiple-choice",
+        "question": "A feather is ... ?",
+        "questionFr": "Une plume est ... ?",
+        "correctAnswer": "Ezali pepele",
+        "options": [
+          "Ezali pepele",
+          "Ezali kilo",
+          "Ntalo makasi",
+          "Ezali moto"
+        ]
+      },
+      {
+        "id": "ln-k4c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is expensive\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est cher » en lingala ?",
+        "correctAnswer": "Ntalo makasi",
+        "options": [
+          "Ntalo makasi",
+          "Ezali kilo",
+          "Kitisa ntalo",
+          "Ezali pepele"
+        ],
+        "explain": "\"Ntalo makasi\" = a strong price: expensive.",
+        "explainFr": "« Ntalo makasi » = un prix fort : cher."
+      },
+      {
+        "id": "ln-k4c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cheap\" in Lingala?",
+        "questionFr": "Comment dit-on « Ce n'est pas cher » en lingala ?",
+        "correctAnswer": "Ntalo moke",
+        "options": [
+          "Ntalo",
+          "Ntalo moke",
+          "Kitisa ntalo",
+          "Ezali kilo"
+        ],
+        "explain": "\"Ntalo moke\" = a small price: cheap.",
+        "explainFr": "« Ntalo moke » = un petit prix : pas cher."
+      },
+      {
+        "id": "ln-k4c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is heavy\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est lourd » en lingala ?",
+        "correctAnswer": "Ezali kilo",
+        "options": [
+          "Ntalo",
+          "Ezali pepele",
+          "Ezali kilo",
+          "Ntalo makasi"
+        ],
+        "explain": "\"Ezali kilo\" = It is heavy.",
+        "explainFr": "« Ezali kilo » = C'est lourd."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4c-5",
+    "stageId": "lingala-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the describing chest",
+    "titleFr": "Révision : le coffre des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Sosi\" mean?",
+        "questionFr": "Que veut dire « Sosi » ?",
+        "correctAnswer": "Sauce, stew",
+        "options": [
+          "It is hot",
+          "Cold water",
+          "Sauce, stew",
+          "Cold, cool"
+        ],
+        "correctAnswerFr": "Sauce",
+        "optionsFr": [
+          "C'est chaud",
+          "Eau froide",
+          "Sauce",
+          "Froid, frais"
+        ],
+        "explain": "\"Sosi\" = the sauce: the heart of a Congolese meal, eaten with fufu.",
+        "explainFr": "« Sosi » = la sauce : le cœur d'un repas congolais, avec le foufou."
+      },
+      {
+        "id": "ln-k4c5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Sosi ekomi malili. Memela nkoni.\"",
+        "questionFr": "Fais ce que demande Esengo : « Sosi ekomi malili. Memela nkoni. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "The sauce has gone cold: bring firewood to warm it.",
+        "explainFr": "La sauce est froide : apporte du bois pour la chauffer.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sosi ekomi malili. Memela nkoni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4c5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Ntalo moke! Pesa ngai liputa.\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Ntalo moke! Pesa ngai liputa. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "A cheap price: he buys the cloth.",
+        "explainFr": "Un bon prix : il achète le pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ntalo moke! Pesa ngai liputa.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k4c5-q4",
+        "type": "type-answer",
+        "question": "Type \"Old (things)\" in Lingala",
+        "questionFr": "Écris « Vieux (objets) » en lingala",
+        "correctAnswer": "Ya kala",
+        "explain": "\"Ya kala\" = Old (things).",
+        "explainFr": "« Ya kala » = Vieux (objets)."
+      },
+      {
+        "id": "ln-k4c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Lingala?",
+        "questionFr": "Comment dit-on « Neuf » en lingala ?",
+        "correctAnswer": "Ya sika",
+        "options": [
+          "Ya kala",
+          "Ya sika",
+          "Tala",
+          "Sapato"
+        ],
+        "explain": "\"Ya sika\" = New.",
+        "explainFr": "« Ya sika » = Neuf."
+      },
+      {
+        "id": "ln-k4c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ntalo\" mean?",
+        "questionFr": "Que veut dire « Ntalo » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "It is cheap",
+          "Price",
+          "It is heavy",
+          "It is expensive"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "Ce n'est pas cher",
+          "Prix",
+          "C'est lourd",
+          "C'est cher"
+        ],
+        "explain": "\"Ntalo\" = Price.",
+        "explainFr": "« Ntalo » = Prix."
+      },
+      {
+        "id": "ln-k4c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Sapato\" mean?",
+        "questionFr": "Que veut dire « Sapato » ?",
+        "correctAnswer": "Shoes, sandals",
+        "options": [
+          "Shoes, sandals",
+          "Old (things)",
+          "It is beautiful",
+          "Look"
+        ],
+        "correctAnswerFr": "Chaussures, sandales",
+        "optionsFr": [
+          "Chaussures, sandales",
+          "Vieux (objets)",
+          "C'est beau",
+          "Regarde"
+        ],
+        "explain": "\"Sapato\" = Shoes, sandals.",
+        "explainFr": "« Sapato » = Chaussures, sandales."
+      },
+      {
+        "id": "ln-k4c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fufu\" in Lingala?",
+        "questionFr": "Comment dit-on « Foufou » en lingala ?",
+        "correctAnswer": "Fufu",
+        "options": [
+          "Ezali moto",
+          "Malili",
+          "Ezali malili",
+          "Fufu"
+        ],
+        "explain": "\"Fufu\" = cassava (or maize) flour stirred into a thick dough.",
+        "explainFr": "« Fufu » = farine de manioc (ou de maïs) en pâte épaisse."
+      },
+      {
+        "id": "ln-k4c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Liputa\" mean?",
+        "questionFr": "Que veut dire « Liputa » ?",
+        "correctAnswer": "Wax-print cloth",
+        "options": [
+          "Hat, cap",
+          "Small",
+          "Wax-print cloth",
+          "Big"
+        ],
+        "correctAnswerFr": "Pagne wax",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Petit",
+          "Pagne wax",
+          "Grand"
+        ],
+        "explain": "\"Liputa\" = the bright wax-print pagne women wrap and sew into dresses.",
+        "explainFr": "« Liputa » = le pagne wax coloré que les femmes nouent ou font coudre."
+      },
+      {
+        "id": "ln-k4c5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Pesa ngai simisi.\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Pesa ngai simisi. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Simisi\" = shirt.",
+        "explainFr": "« Simisi » = chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Pesa ngai simisi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k4c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small\" in Lingala?",
+        "questionFr": "Comment dit-on « Petit » en lingala ?",
+        "correctAnswer": "Moke",
+        "options": [
+          "Moke",
+          "Elamba",
+          "Ekoti",
+          "Monene"
+        ],
+        "explain": "\"Moke\" = Small.",
+        "explainFr": "« Moke » = Petit."
+      },
+      {
+        "id": "ln-k4c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is beautiful\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est beau » en lingala ?",
+        "correctAnswer": "Ezali kitoko",
+        "options": [
+          "Kitambala",
+          "Sapato",
+          "Tala",
+          "Ezali kitoko"
+        ],
+        "explain": "\"Ezali kitoko\" = It is beautiful.",
+        "explainFr": "« Ezali kitoko » = C'est beau."
+      },
+      {
+        "id": "ln-k4c5-q13",
+        "type": "multiple-choice",
+        "question": "An elephant is ... ?",
+        "questionFr": "Un éléphant est ... ?",
+        "correctAnswer": "Monene",
+        "options": [
+          "Monene",
+          "Moke",
+          "Pembe",
+          "Esili"
+        ]
+      },
+      {
+        "id": "ln-k4c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ntalo makasi\" mean?",
+        "questionFr": "Que veut dire « Ntalo makasi » ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "It is cheap",
+          "Lower the price",
+          "Price"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "Ce n'est pas cher",
+          "Baisse le prix",
+          "Prix"
+        ],
+        "explain": "\"Ntalo makasi\" = a strong price: expensive.",
+        "explainFr": "« Ntalo makasi » = un prix fort : cher."
+      },
+      {
+        "id": "ln-k4c5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Kitisa ntalo\" mean?",
+        "questionFr": "Que veut dire « Kitisa ntalo » ?",
+        "correctAnswer": "Lower the price",
+        "options": [
+          "Lower the price",
+          "It is light",
+          "It is heavy",
+          "It is cheap"
+        ],
+        "correctAnswerFr": "Baisse le prix",
+        "optionsFr": [
+          "Baisse le prix",
+          "C'est léger",
+          "C'est lourd",
+          "Ce n'est pas cher"
+        ],
+        "explain": "\"Kitisa ntalo\" = Lower the price.",
+        "explainFr": "« Kitisa ntalo » = Baisse le prix."
+      },
+      {
+        "id": "ln-k4c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Fufu\" mean?",
+        "questionFr": "Que veut dire « Fufu » ?",
+        "correctAnswer": "Fufu",
+        "options": [
+          "It is cold",
+          "Fufu",
+          "Cold, cool",
+          "Cold water"
+        ],
+        "correctAnswerFr": "Foufou",
+        "optionsFr": [
+          "C'est froid",
+          "Foufou",
+          "Froid, frais",
+          "Eau froide"
+        ],
+        "explain": "\"Fufu\" = cassava (or maize) flour stirred into a thick dough.",
+        "explainFr": "« Fufu » = farine de manioc (ou de maïs) en pâte épaisse."
+      },
+      {
+        "id": "ln-k4c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali pepele\" mean?",
+        "questionFr": "Que veut dire « Ezali pepele » ?",
+        "correctAnswer": "It is light",
+        "options": [
+          "It is light",
+          "Lower the price",
+          "It is heavy",
+          "It is expensive"
+        ],
+        "correctAnswerFr": "C'est léger",
+        "optionsFr": [
+          "C'est léger",
+          "Baisse le prix",
+          "C'est lourd",
+          "C'est cher"
+        ],
+        "explain": "\"Ezali pepele\" = It is light.",
+        "explainFr": "« Ezali pepele » = C'est léger."
+      },
+      {
+        "id": "ln-k4c5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Koko Ndombe asks: \"Pesa ngai kitambala, ezali kitoko!\"",
+        "questionFr": "Fais ce que demande Koko Ndombe : « Pesa ngai kitambala, ezali kitoko! »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Kitambala\" = head-tie; \"ezali kitoko\" = it is beautiful.",
+        "explainFr": "« Kitambala » = foulard ; « ezali kitoko » = c'est beau.",
+        "act": {
+          "scene": "cloth",
+          "line": "Pesa ngai kitambala, ezali kitoko!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ln-k4c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Simisi\" mean?",
+        "questionFr": "Que veut dire « Simisi » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "Shirt",
+          "Hat, cap",
+          "Wax-print cloth",
+          "Cloth, garment"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Chemise",
+          "Chapeau, bonnet",
+          "Pagne wax",
+          "Tissu, vêtement"
+        ],
+        "explain": "\"Simisi\" = Shirt.",
+        "explainFr": "« Simisi » = Chemise."
+      },
+      {
+        "id": "ln-k4c5-q20",
+        "type": "type-answer",
+        "question": "Type \"It is cold\" in Lingala",
+        "questionFr": "Écris « C'est froid » en lingala",
+        "correctAnswer": "Ezali malili",
+        "explain": "\"Ezali malili\" = It is cold.",
+        "explainFr": "« Ezali malili » = C'est froid."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4c-6",
+    "stageId": "lingala-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Shopping at the liputa stall",
+    "titleFr": "Les courses au stand de pagnes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4c6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Pesa ngai liputa monene.\"",
+        "questionFr": "Fais ce que demande Esengo : « Pesa ngai liputa monene. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The big cloth.",
+        "explainFr": "Le grand pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Pesa ngai liputa monene.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cold\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est froid » en lingala ?",
+        "correctAnswer": "Ezali malili",
+        "options": [
+          "Mai ya malili",
+          "Sosi",
+          "Ezali malili",
+          "Malili"
+        ],
+        "explain": "\"Ezali malili\" = It is cold.",
+        "explainFr": "« Ezali malili » = C'est froid."
+      },
+      {
+        "id": "ln-k4c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Lingala?",
+        "questionFr": "Comment dit-on « Chemise » en lingala ?",
+        "correctAnswer": "Simisi",
+        "options": [
+          "Ekoti",
+          "Liputa",
+          "Moke",
+          "Simisi"
+        ],
+        "explain": "\"Simisi\" = Shirt.",
+        "explainFr": "« Simisi » = Chemise."
+      },
+      {
+        "id": "ln-k4c6-q4",
+        "type": "multiple-choice",
+        "question": "Esengo: \"Ntalo makasi. Kitisa ntalo!\" What is she doing?",
+        "questionFr": "Esengo : « Ntalo makasi. Kitisa ntalo ! » Que fait-elle ?",
+        "correctAnswer": "Bargaining",
+        "options": [
+          "Bargaining",
+          "Singing",
+          "Cooking",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Elle marchande",
+        "optionsFr": [
+          "Elle marchande",
+          "Elle chante",
+          "Elle cuisine",
+          "Elle dort"
+        ]
+      },
+      {
+        "id": "ln-k4c6-q5",
+        "type": "type-answer",
+        "question": "Type \"Old (things)\" in Lingala",
+        "questionFr": "Écris « Vieux (objets) » en lingala",
+        "correctAnswer": "Ya kala",
+        "explain": "\"Ya kala\" = Old (things).",
+        "explainFr": "« Ya kala » = Vieux (objets)."
+      },
+      {
+        "id": "ln-k4c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali moto\" mean?",
+        "questionFr": "Que veut dire « Ezali moto » ?",
+        "correctAnswer": "It is hot",
+        "options": [
+          "Cold, cool",
+          "It is hot",
+          "Cold water",
+          "It is cold"
+        ],
+        "correctAnswerFr": "C'est chaud",
+        "optionsFr": [
+          "Froid, frais",
+          "C'est chaud",
+          "Eau froide",
+          "C'est froid"
+        ],
+        "explain": "\"Moto\" = fire: \"ezali moto\" = it is hot (food, water).",
+        "explainFr": "« Moto » = feu : « ezali moto » = c'est chaud."
+      },
+      {
+        "id": "ln-k4c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Nalingi sapato ya sika.\"",
+        "questionFr": "Fais ce que demande Kiese : « Nalingi sapato ya sika. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "New shoes.",
+        "explainFr": "Des chaussures neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nalingi sapato ya sika.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k4c6-q8",
+        "type": "multiple-choice",
+        "question": "An elephant is ... ?",
+        "questionFr": "Un éléphant est ... ?",
+        "correctAnswer": "Monene",
+        "options": [
+          "Monene",
+          "Moke",
+          "Pembe",
+          "Esili"
+        ]
+      },
+      {
+        "id": "ln-k4c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth, garment\" in Lingala?",
+        "questionFr": "Comment dit-on « Tissu, vêtement » en lingala ?",
+        "correctAnswer": "Elamba",
+        "options": [
+          "Monene",
+          "Liputa",
+          "Elamba",
+          "Ekoti"
+        ],
+        "explain": "\"Elamba\" = Cloth, garment.",
+        "explainFr": "« Elamba » = Tissu, vêtement."
+      },
+      {
+        "id": "ln-k4c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Zwa mbongo.\"",
+        "questionFr": "Fais ce que demande Esengo : « Zwa mbongo. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Zwa mbongo.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ln-k4c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is beautiful\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est beau » en lingala ?",
+        "correctAnswer": "Ezali kitoko",
+        "options": [
+          "Kitambala",
+          "Sapato",
+          "Tala",
+          "Ezali kitoko"
+        ],
+        "explain": "\"Ezali kitoko\" = It is beautiful.",
+        "explainFr": "« Ezali kitoko » = C'est beau."
+      },
+      {
+        "id": "ln-k4c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Fufu\" mean?",
+        "questionFr": "Que veut dire « Fufu » ?",
+        "correctAnswer": "Fufu",
+        "options": [
+          "It is cold",
+          "Fufu",
+          "Cold, cool",
+          "Cold water"
+        ],
+        "correctAnswerFr": "Foufou",
+        "optionsFr": [
+          "C'est froid",
+          "Foufou",
+          "Froid, frais",
+          "Eau froide"
+        ],
+        "explain": "\"Fufu\" = cassava (or maize) flour stirred into a thick dough.",
+        "explainFr": "« Fufu » = farine de manioc (ou de maïs) en pâte épaisse."
+      },
+      {
+        "id": "ln-k4c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Memela mai ya malili, molunge makasi lelo.\"",
+        "questionFr": "Fais ce que demande Esengo : « Memela mai ya malili, molunge makasi lelo. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "A hot day: bring cold water.",
+        "explainFr": "Une journée chaude : apporte de l'eau froide.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela mai ya malili, molunge makasi lelo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is expensive\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est cher » en lingala ?",
+        "correctAnswer": "Ntalo makasi",
+        "options": [
+          "Ntalo makasi",
+          "Ezali kilo",
+          "Kitisa ntalo",
+          "Ezali pepele"
+        ],
+        "explain": "\"Ntalo makasi\" = a strong price: expensive.",
+        "explainFr": "« Ntalo makasi » = un prix fort : cher."
+      },
+      {
+        "id": "ln-k4c6-q15",
+        "type": "type-answer",
+        "question": "Type \"It is hot\" in Lingala",
+        "questionFr": "Écris « C'est chaud » en lingala",
+        "correctAnswer": "Ezali moto",
+        "explain": "\"Moto\" = fire: \"ezali moto\" = it is hot (food, water).",
+        "explainFr": "« Moto » = feu : « ezali moto » = c'est chaud."
+      },
+      {
+        "id": "ln-k4c6-q16",
+        "type": "multiple-choice",
+        "question": "The bag of rice \"ezali kilo\". Who helps Kiese carry it?",
+        "questionFr": "Le sac de riz « ezali kilo ». Qui aide Kiese à le porter ?",
+        "correctAnswer": "You",
+        "options": [
+          "You",
+          "Nobody",
+          "The goat",
+          "The wind"
+        ],
+        "correctAnswerFr": "Toi",
+        "optionsFr": [
+          "Toi",
+          "Personne",
+          "La chèvre",
+          "Le vent"
+        ]
+      },
+      {
+        "id": "ln-k4c6-q17",
+        "type": "multiple-choice",
+        "question": "A feather is ... ?",
+        "questionFr": "Une plume est ... ?",
+        "correctAnswer": "Ezali pepele",
+        "options": [
+          "Ezali pepele",
+          "Ezali kilo",
+          "Ntalo makasi",
+          "Ezali moto"
+        ]
+      },
+      {
+        "id": "ln-k4c6-q18",
+        "type": "type-answer",
+        "question": "Type \"Cloth, garment\" in Lingala",
+        "questionFr": "Écris « Tissu, vêtement » en lingala",
+        "correctAnswer": "Elamba",
+        "explain": "\"Elamba\" = Cloth, garment.",
+        "explainFr": "« Elamba » = Tissu, vêtement."
+      },
+      {
+        "id": "ln-k4c6-q19",
+        "type": "type-answer",
+        "question": "Type \"Lower the price\" in Lingala",
+        "questionFr": "Écris « Baisse le prix » en lingala",
+        "correctAnswer": "Kitisa ntalo",
+        "explain": "\"Kitisa ntalo\" = Lower the price.",
+        "explainFr": "« Kitisa ntalo » = Baisse le prix."
+      },
+      {
+        "id": "ln-k4c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Kitambala\" mean?",
+        "questionFr": "Que veut dire « Kitambala » ?",
+        "correctAnswer": "Head-tie",
+        "options": [
+          "Head-tie",
+          "Shoes, sandals",
+          "Old (things)",
+          "New"
+        ],
+        "correctAnswerFr": "Foulard",
+        "optionsFr": [
+          "Foulard",
+          "Chaussures, sandales",
+          "Vieux (objets)",
+          "Neuf"
+        ],
+        "explain": "\"Kitambala\" = Head-tie.",
+        "explainFr": "« Kitambala » = Foulard."
+      }
+    ]
+  },
+  {
+    "id": "ln-k4c-7",
+    "stageId": "lingala-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The describing test",
+    "titleFr": "L'épreuve des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ln-k4c7-q1",
+        "type": "multiple-choice",
+        "question": "The describing test. A big, new, beautiful liputa. Which is right?",
+        "questionFr": "L'épreuve des descriptions. Un grand pagne neuf et beau. Lequel est juste ?",
+        "correctAnswer": "Liputa monene ya sika, ezali kitoko",
+        "options": [
+          "Liputa monene ya sika, ezali kitoko",
+          "Liputa moke ya kala",
+          "Liputa ya moto",
+          "Liputa esili"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Tala liputa oyo!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ln-k4c7-m1",
+        "type": "multiple-choice",
+        "question": "Do what Kiese asks: \"Nalingi sapato ya sika.\"",
+        "questionFr": "Fais ce que demande Kiese : « Nalingi sapato ya sika. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "New shoes.",
+        "explainFr": "Des chaussures neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nalingi sapato ya sika.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ln-k4c7-m2",
+        "type": "multiple-choice",
+        "question": "An elephant is ... ?",
+        "questionFr": "Un éléphant est ... ?",
+        "correctAnswer": "Monene",
+        "options": [
+          "Monene",
+          "Moke",
+          "Pembe",
+          "Esili"
+        ]
+      },
+      {
+        "id": "ln-k4c7-m3",
+        "type": "type-answer",
+        "question": "Type \"Old (things)\" in Lingala",
+        "questionFr": "Écris « Vieux (objets) » en lingala",
+        "correctAnswer": "Ya kala",
+        "explain": "\"Ya kala\" = Old (things).",
+        "explainFr": "« Ya kala » = Vieux (objets)."
+      },
+      {
+        "id": "ln-k4c7-m4",
+        "type": "multiple-choice",
+        "question": "A hot day. What do you ask for?",
+        "questionFr": "Une journée chaude. Que demandes-tu ?",
+        "correctAnswer": "Mai ya malili",
+        "options": [
+          "Mai ya malili",
+          "Sosi ya moto",
+          "Nkoni",
+          "Liputa monene"
+        ]
+      },
+      {
+        "id": "ln-k4c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Simisi\" mean?",
+        "questionFr": "Que veut dire « Simisi » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "Shirt",
+          "Hat, cap",
+          "Wax-print cloth",
+          "Cloth, garment"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Chemise",
+          "Chapeau, bonnet",
+          "Pagne wax",
+          "Tissu, vêtement"
+        ],
+        "explain": "\"Simisi\" = Shirt.",
+        "explainFr": "« Simisi » = Chemise."
+      },
+      {
+        "id": "ln-k4c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold, cool\" in Lingala?",
+        "questionFr": "Comment dit-on « Froid, frais » en lingala ?",
+        "correctAnswer": "Malili",
+        "options": [
+          "Sosi",
+          "Fufu",
+          "Ezali malili",
+          "Malili"
+        ],
+        "explain": "\"Malili\" = Cold, cool.",
+        "explainFr": "« Malili » = Froid, frais."
+      },
+      {
+        "id": "ln-k4c7-m7",
+        "type": "multiple-choice",
+        "question": "\"Sapato na ngai ezali ya kala.\" What are her shoes like?",
+        "questionFr": "« Sapato na ngai ezali ya kala. » Comment sont ses chaussures ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Red"
+        ],
+        "correctAnswerFr": "Vieilles",
+        "optionsFr": [
+          "Vieilles",
+          "Neuves",
+          "Grandes",
+          "Rouges"
+        ]
+      },
+      {
+        "id": "ln-k4c7-m8",
+        "type": "multiple-choice",
+        "question": "Which cloth is the bright wax print women wrap and sew?",
+        "questionFr": "Quel tissu est le wax coloré que les femmes nouent et font coudre ?",
+        "correctAnswer": "Liputa",
+        "options": [
+          "Liputa",
+          "Sabuni",
+          "Mampa",
+          "Kopo"
+        ]
+      },
+      {
+        "id": "ln-k4c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is expensive\" in Lingala?",
+        "questionFr": "Comment dit-on « C'est cher » en lingala ?",
+        "correctAnswer": "Ntalo makasi",
+        "options": [
+          "Ntalo makasi",
+          "Ezali kilo",
+          "Kitisa ntalo",
+          "Ezali pepele"
+        ],
+        "explain": "\"Ntalo makasi\" = a strong price: expensive.",
+        "explainFr": "« Ntalo makasi » = un prix fort : cher."
+      },
+      {
+        "id": "ln-k4c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Lingala?",
+        "questionFr": "Comment dit-on « Neuf » en lingala ?",
+        "correctAnswer": "Ya sika",
+        "options": [
+          "Ya kala",
+          "Ya sika",
+          "Tala",
+          "Sapato"
+        ],
+        "explain": "\"Ya sika\" = New.",
+        "explainFr": "« Ya sika » = Neuf."
+      },
+      {
+        "id": "ln-k4c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Lingala?",
+        "questionFr": "Comment dit-on « Chemise » en lingala ?",
+        "correctAnswer": "Simisi",
+        "options": [
+          "Ekoti",
+          "Liputa",
+          "Moke",
+          "Simisi"
+        ],
+        "explain": "\"Simisi\" = Shirt.",
+        "explainFr": "« Simisi » = Chemise."
+      },
+      {
+        "id": "ln-k4c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Lingala?",
+        "questionFr": "Comment dit-on « Prix » en lingala ?",
+        "correctAnswer": "Ntalo",
+        "options": [
+          "Ezali pepele",
+          "Ntalo makasi",
+          "Ezali kilo",
+          "Ntalo"
+        ],
+        "explain": "\"Ntalo\" = Price.",
+        "explainFr": "« Ntalo » = Prix."
+      },
+      {
+        "id": "ln-k4c7-m13",
+        "type": "multiple-choice",
+        "question": "Do what Esengo asks: \"Memela mai ya malili, molunge makasi lelo.\"",
+        "questionFr": "Fais ce que demande Esengo : « Memela mai ya malili, molunge makasi lelo. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "A hot day: bring cold water.",
+        "explainFr": "Une journée chaude : apporte de l'eau froide.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Memela mai ya malili, molunge makasi lelo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ln-k4c7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Ezali pepele\" mean?",
+        "questionFr": "Que veut dire « Ezali pepele » ?",
+        "correctAnswer": "It is light",
+        "options": [
+          "It is light",
+          "Lower the price",
+          "It is heavy",
+          "It is expensive"
+        ],
+        "correctAnswerFr": "C'est léger",
+        "optionsFr": [
+          "C'est léger",
+          "Baisse le prix",
+          "C'est lourd",
+          "C'est cher"
+        ],
+        "explain": "\"Ezali pepele\" = It is light.",
+        "explainFr": "« Ezali pepele » = C'est léger."
+      },
+      {
+        "id": "ln-k4c7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price\" in Lingala?",
+        "questionFr": "Comment dit-on « Baisse le prix » en lingala ?",
+        "correctAnswer": "Kitisa ntalo",
+        "options": [
+          "Ntalo moke",
+          "Ezali pepele",
+          "Kitisa ntalo",
+          "Ntalo makasi"
+        ],
+        "explain": "\"Kitisa ntalo\" = Lower the price.",
+        "explainFr": "« Kitisa ntalo » = Baisse le prix."
+      },
+      {
+        "id": "ln-k4c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-tie\" in Lingala?",
+        "questionFr": "Comment dit-on « Foulard » en lingala ?",
+        "correctAnswer": "Kitambala",
+        "options": [
+          "Sapato",
+          "Ya sika",
+          "Tala",
+          "Kitambala"
+        ],
+        "explain": "\"Kitambala\" = Head-tie.",
+        "explainFr": "« Kitambala » = Foulard."
+      },
+      {
+        "id": "ln-k4c7-m17",
+        "type": "type-answer",
+        "question": "Type \"It is cold\" in Lingala",
+        "questionFr": "Écris « C'est froid » en lingala",
+        "correctAnswer": "Ezali malili",
+        "explain": "\"Ezali malili\" = It is cold.",
+        "explainFr": "« Ezali malili » = C'est froid."
+      },
+      {
+        "id": "ln-k4c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Sosi\" mean?",
+        "questionFr": "Que veut dire « Sosi » ?",
+        "correctAnswer": "Sauce, stew",
+        "options": [
+          "It is hot",
+          "Cold water",
+          "Sauce, stew",
+          "Cold, cool"
+        ],
+        "correctAnswerFr": "Sauce",
+        "optionsFr": [
+          "C'est chaud",
+          "Eau froide",
+          "Sauce",
+          "Froid, frais"
+        ],
+        "explain": "\"Sosi\" = the sauce: the heart of a Congolese meal, eaten with fufu.",
+        "explainFr": "« Sosi » = la sauce : le cœur d'un repas congolais, avec le foufou."
+      },
+      {
+        "id": "ln-k4c7-q20",
+        "type": "multiple-choice",
+        "question": "Mama Nsimba: \"Oyebi kolimbola biloko!\" What does she say?",
+        "questionFr": "Mama Nsimba : « Oyebi kolimbola biloko ! » Que dit-elle ?",
+        "correctAnswer": "You can describe things!",
+        "options": [
+          "You can describe things!",
+          "You are late!",
+          "Go home!",
+          "Buy the cloth!"
+        ],
+        "correctAnswerFr": "Tu sais décrire les choses !",
+        "optionsFr": [
+          "Tu sais décrire les choses !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète le pagne !"
+        ],
+        "explain": "\"Biloko\" = things, \"kolimbola\" = to explain.",
+        "explainFr": "« Biloko » = les choses, « kolimbola » = expliquer.",
+        "talk": {
+          "who": "ada",
+          "line": "Oyebi kolimbola biloko!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-4
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {

@@ -154,6 +154,20 @@ export const LINGALA_WORDS: Record<string, LingalaWord> = {
   'tanga':      { mean: 'count, read', meanFr: 'compte, lis', say: 'TAHN-gah' },
   'tii':        { mean: 'until, up to', meanFr: "jusqu'à", say: 'TEE' },
   'zomi':       { mean: 'ten', meanFr: 'dix', say: 'ZOH-mee' },
+  // ── ln4. NEEDS native review. ──
+  'biloko':     { mean: 'things', meanFr: 'les choses', say: 'bee-LOH-koh' },
+  'kitoko':     { mean: 'beautiful, nice', meanFr: 'beau, joli', say: 'kee-TOH-koh' },
+  'kolimbola':  { mean: 'to explain, describe', meanFr: 'expliquer, décrire', say: 'koh-leem-BOH-lah' },
+  'liputa':     { mean: 'wax-print cloth, pagne', meanFr: 'pagne wax', say: 'lee-POO-tah' },
+  'loso':       { mean: 'rice', meanFr: 'riz', say: 'LOH-soh' },
+  'makasi':     { mean: 'strong, hard', meanFr: 'fort, dur', say: 'mah-KAH-see' },
+  'maki':       { mean: 'eggs', meanFr: 'œufs', say: 'MAH-kee' },
+  'mbongo':     { mean: 'money', meanFr: 'argent', say: 'MBOH-ngoh' },
+  'mombongo':   { mean: 'trade, business', meanFr: 'commerce', say: 'mohm-BOH-ngoh' },
+  'moteki':     { mean: 'seller', meanFr: 'vendeur', say: 'moh-TEH-kee' },
+  'olingi':     { mean: 'you want, you like', meanFr: 'tu veux, tu aimes', say: 'oh-LEE-ngee' },
+  'salisa':     { mean: 'help', meanFr: 'aide', say: 'sah-LEE-sah' },
+  'tala':       { mean: 'look', meanFr: 'regarde', say: 'TAH-lah' },
 }
 
 export interface LingalaPhrase { mean: string; meanFr: string; lit?: string; litFr?: string }
@@ -212,6 +226,8 @@ export const LINGALA_PHRASES: Record<string, LingalaPhrase> = {
   'Mbula enokelaka moto moko te': { mean: 'Rain does not fall on one person only', meanFr: 'La pluie ne tombe pas sur une seule personne', lit: 'rain falls on person one not', litFr: 'pluie tombe sur personne une pas' },
   'Ndeko ya solo ayebanaka na mpasi': { mean: 'A true friend is known in hard times', meanFr: 'On reconnaît un vrai ami dans les difficultés', lit: 'friend of truth is known in hardship', litFr: 'ami de vérité se connaît dans la peine' },
   // ln3, NEEDS native review
+
+  // ln4, NEEDS native review
 
 }
 
