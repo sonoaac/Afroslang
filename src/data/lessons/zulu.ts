@@ -24502,6 +24502,8190 @@ export const zuluLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-3
+  // >>> stage-4 (art/lessons/zulu_stage4.py)
+  {
+    "id": "zu-k4a-1",
+    "stageId": "zulu-stage-4",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Esitolo: at the spaza shop",
+    "titleFr": "Esitolo : au spaza",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Ngicela insipho.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Ngicela insipho. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Insipho\" = soap.",
+        "explainFr": "« Insipho » = savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngicela insipho.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Isitolo\" mean?",
+        "questionFr": "Que veut dire « Isitolo » ?",
+        "correctAnswer": "Shop",
+        "options": [
+          "Oil",
+          "Rice",
+          "Sugar",
+          "Shop"
+        ],
+        "correctAnswerFr": "Boutique",
+        "optionsFr": [
+          "Huile",
+          "Riz",
+          "Sucre",
+          "Boutique"
+        ],
+        "explain": "\"Isitolo\" = a shop; the little home shop in a township is called a spaza.",
+        "explainFr": "« Isitolo » = une boutique ; la petite boutique de quartier s'appelle un spaza."
+      },
+      {
+        "id": "zu-k4a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Insipho\" mean?",
+        "questionFr": "Que veut dire « Insipho » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Shop",
+          "Sugar",
+          "Rice",
+          "Soap"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Boutique",
+          "Sucre",
+          "Riz",
+          "Savon"
+        ],
+        "explain": "\"Insipho\" = Soap.",
+        "explainFr": "« Insipho » = Savon."
+      },
+      {
+        "id": "zu-k4a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Ngifuna isinkwa.\"",
+        "questionFr": "Fais ce que demande Sipho : « Ngifuna isinkwa. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Isinkwa\" = bread: for tea in the morning.",
+        "explainFr": "« Isinkwa » = pain : pour le thé du matin.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngifuna isinkwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Isinkwa\" mean?",
+        "questionFr": "Que veut dire « Isinkwa » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Eggs",
+          "Soap",
+          "Oil",
+          "Bread"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Œufs",
+          "Savon",
+          "Huile",
+          "Pain"
+        ],
+        "explain": "\"Isinkwa\" = Bread.",
+        "explainFr": "« Isinkwa » = Pain."
+      },
+      {
+        "id": "zu-k4a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Amaqanda\" mean?",
+        "questionFr": "Que veut dire « Amaqanda » ?",
+        "correctAnswer": "Eggs",
+        "options": [
+          "Rice",
+          "Soap",
+          "Sugar",
+          "Eggs"
+        ],
+        "correctAnswerFr": "Œufs",
+        "optionsFr": [
+          "Riz",
+          "Savon",
+          "Sucre",
+          "Œufs"
+        ],
+        "explain": "\"Iqanda\" = one egg (with the q click), \"amaqanda\" = eggs.",
+        "explainFr": "« Iqanda » = un œuf (avec le clic q), « amaqanda » = des œufs."
+      },
+      {
+        "id": "zu-k4a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Nginike amaqanda, mntanami.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Nginike amaqanda, mntanami. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Amaqanda\" = eggs.",
+        "explainFr": "« Amaqanda » = œufs.",
+        "act": {
+          "scene": "shop",
+          "line": "Nginike amaqanda, mntanami.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k4a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Amafutha\" mean?",
+        "questionFr": "Que veut dire « Amafutha » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Bread",
+          "Soap",
+          "Oil",
+          "Shop"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Pain",
+          "Savon",
+          "Huile",
+          "Boutique"
+        ],
+        "explain": "\"Amafutha\" = Oil.",
+        "explainFr": "« Amafutha » = Huile."
+      },
+      {
+        "id": "zu-k4a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Irayisi\" mean?",
+        "questionFr": "Que veut dire « Irayisi » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Bread",
+          "Oil",
+          "Rice",
+          "Shop"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Pain",
+          "Huile",
+          "Riz",
+          "Boutique"
+        ],
+        "explain": "\"Irayisi\" = Rice.",
+        "explainFr": "« Irayisi » = Riz."
+      },
+      {
+        "id": "zu-k4a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Amafutha, ngicela.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Amafutha, ngicela. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "\"Amafutha\" = oil.",
+        "explainFr": "« Amafutha » = huile.",
+        "act": {
+          "scene": "shop",
+          "line": "Amafutha, ngicela.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ushukela\" mean?",
+        "questionFr": "Que veut dire « Ushukela » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Shop",
+          "Bread",
+          "Sugar",
+          "Rice"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Boutique",
+          "Pain",
+          "Sucre",
+          "Riz"
+        ],
+        "explain": "\"Ushukela\" = Sugar.",
+        "explainFr": "« Ushukela » = Sucre."
+      },
+      {
+        "id": "zu-k4a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eggs\" in Zulu?",
+        "questionFr": "Comment dit-on « Œufs » en zoulou ?",
+        "correctAnswer": "Amaqanda",
+        "options": [
+          "Ushukela",
+          "Isinkwa",
+          "Isitolo",
+          "Amaqanda"
+        ],
+        "explain": "\"Iqanda\" = one egg (with the q click), \"amaqanda\" = eggs.",
+        "explainFr": "« Iqanda » = un œuf (avec le clic q), « amaqanda » = des œufs."
+      },
+      {
+        "id": "zu-k4a1-q13",
+        "type": "multiple-choice",
+        "question": "One egg: which word?",
+        "questionFr": "Un œuf : quel mot ?",
+        "correctAnswer": "Iqanda",
+        "options": [
+          "Iqanda",
+          "Amaqanda",
+          "Isinkwa",
+          "Ushukela"
+        ],
+        "explain": "i- for one (iqanda), ama- for many (amaqanda): like ipuleti / amapuleti.",
+        "explainFr": "i- pour un (iqanda), ama- pour plusieurs (amaqanda)."
+      },
+      {
+        "id": "zu-k4a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Zulu?",
+        "questionFr": "Comment dit-on « Huile » en zoulou ?",
+        "correctAnswer": "Amafutha",
+        "options": [
+          "Ushukela",
+          "Amafutha",
+          "Insipho",
+          "Isitolo"
+        ],
+        "explain": "\"Amafutha\" = Oil.",
+        "explainFr": "« Amafutha » = Huile."
+      },
+      {
+        "id": "zu-k4a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Zulu?",
+        "questionFr": "Comment dit-on « Pain » en zoulou ?",
+        "correctAnswer": "Isinkwa",
+        "options": [
+          "Amaqanda",
+          "Isinkwa",
+          "Ushukela",
+          "Insipho"
+        ],
+        "explain": "\"Isinkwa\" = Bread.",
+        "explainFr": "« Isinkwa » = Pain."
+      },
+      {
+        "id": "zu-k4a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Nginike irayisi, ngicela.\"",
+        "questionFr": "Fais ce que demande Sipho : « Nginike irayisi, ngicela. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Irayisi\" = rice.",
+        "explainFr": "« Irayisi » = riz.",
+        "act": {
+          "scene": "shop",
+          "line": "Nginike irayisi, ngicela.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Zulu?",
+        "questionFr": "Comment dit-on « Riz » en zoulou ?",
+        "correctAnswer": "Irayisi",
+        "options": [
+          "Ushukela",
+          "Irayisi",
+          "Insipho",
+          "Isitolo"
+        ],
+        "explain": "\"Irayisi\" = Rice.",
+        "explainFr": "« Irayisi » = Riz."
+      },
+      {
+        "id": "zu-k4a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Zulu?",
+        "questionFr": "Comment dit-on « Savon » en zoulou ?",
+        "correctAnswer": "Insipho",
+        "options": [
+          "Amaqanda",
+          "Amafutha",
+          "Isinkwa",
+          "Insipho"
+        ],
+        "explain": "\"Insipho\" = Soap.",
+        "explainFr": "« Insipho » = Savon."
+      },
+      {
+        "id": "zu-k4a1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Noshukela wetiye.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Noshukela wetiye. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the bread",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Noshukela\" = and sugar, \"wetiye\" = for the tea.",
+        "explainFr": "« Noshukela » = et du sucre, « wetiye » = pour le thé.",
+        "act": {
+          "scene": "shop",
+          "line": "Noshukela wetiye.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k4a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shop\" in Zulu?",
+        "questionFr": "Comment dit-on « Boutique » en zoulou ?",
+        "correctAnswer": "Isitolo",
+        "options": [
+          "Insipho",
+          "Amaqanda",
+          "Amafutha",
+          "Isitolo"
+        ],
+        "explain": "\"Isitolo\" = a shop; the little home shop in a township is called a spaza.",
+        "explainFr": "« Isitolo » = une boutique ; la petite boutique de quartier s'appelle un spaza."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4a-2",
+    "stageId": "zulu-stage-4",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Imibala: colours",
+    "titleFr": "Imibala : les couleurs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4a2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Umbala\" mean?",
+        "questionFr": "Que veut dire « Umbala » ?",
+        "correctAnswer": "Colour",
+        "options": [
+          "Colour",
+          "Black (for an in- thing)",
+          "Cup",
+          "Yellow (for an in- thing)"
+        ],
+        "correctAnswerFr": "Couleur",
+        "optionsFr": [
+          "Couleur",
+          "Noir (chose en in-)",
+          "Tasse",
+          "Jaune (chose en in-)"
+        ],
+        "explain": "\"Umbala\" = Colour.",
+        "explainFr": "« Umbala » = Couleur."
+      },
+      {
+        "id": "zu-k4a2-q2",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Nginike inkomishi ebomvu.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Nginike inkomishi ebomvu. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Inkomishi ebomvu\" = the red cup: the colour comes AFTER the thing.",
+        "explainFr": "« Inkomishi ebomvu » = la tasse rouge : la couleur vient APRÈS la chose.",
+        "act": {
+          "scene": "shop",
+          "line": "Nginike inkomishi ebomvu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ebomvu\" mean?",
+        "questionFr": "Que veut dire « Ebomvu » ?",
+        "correctAnswer": "Red (for an in- thing)",
+        "options": [
+          "White (for an in- thing)",
+          "Yellow (for an in- thing)",
+          "Red (for an in- thing)",
+          "Cup"
+        ],
+        "correctAnswerFr": "Rouge (chose en in-)",
+        "optionsFr": [
+          "Blanc (chose en in-)",
+          "Jaune (chose en in-)",
+          "Rouge (chose en in-)",
+          "Tasse"
+        ],
+        "explain": "\"-bomvu\" = red; with inkomishi it is ebomvu.",
+        "explainFr": "« -bomvu » = rouge ; avec inkomishi, ça donne ebomvu."
+      },
+      {
+        "id": "zu-k4a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Emhlophe\" mean?",
+        "questionFr": "Que veut dire « Emhlophe » ?",
+        "correctAnswer": "White (for an in- thing)",
+        "options": [
+          "White (for an in- thing)",
+          "Cup",
+          "Colour",
+          "Yellow (for an in- thing)"
+        ],
+        "correctAnswerFr": "Blanc (chose en in-)",
+        "optionsFr": [
+          "Blanc (chose en in-)",
+          "Tasse",
+          "Couleur",
+          "Jaune (chose en in-)"
+        ],
+        "explain": "\"Emhlophe\" = White (for an in- thing).",
+        "explainFr": "« Emhlophe » = Blanc (chose en in-)."
+      },
+      {
+        "id": "zu-k4a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Emnyama\" mean?",
+        "questionFr": "Que veut dire « Emnyama » ?",
+        "correctAnswer": "Black (for an in- thing)",
+        "options": [
+          "Black (for an in- thing)",
+          "Red (for an in- thing)",
+          "Colour",
+          "Cup"
+        ],
+        "correctAnswerFr": "Noir (chose en in-)",
+        "optionsFr": [
+          "Noir (chose en in-)",
+          "Rouge (chose en in-)",
+          "Couleur",
+          "Tasse"
+        ],
+        "explain": "\"Emnyama\" = Black (for an in- thing).",
+        "explainFr": "« Emnyama » = Noir (chose en in-)."
+      },
+      {
+        "id": "zu-k4a2-q6",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Ngifuna inkomishi emhlophe.\"",
+        "questionFr": "Fais ce que demande Sipho : « Ngifuna inkomishi emhlophe. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Emhlophe\" = white.",
+        "explainFr": "« Emhlophe » = blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngifuna inkomishi emhlophe.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ephuzi\" mean?",
+        "questionFr": "Que veut dire « Ephuzi » ?",
+        "correctAnswer": "Yellow (for an in- thing)",
+        "options": [
+          "Red (for an in- thing)",
+          "Cup",
+          "Yellow (for an in- thing)",
+          "White (for an in- thing)"
+        ],
+        "correctAnswerFr": "Jaune (chose en in-)",
+        "optionsFr": [
+          "Rouge (chose en in-)",
+          "Tasse",
+          "Jaune (chose en in-)",
+          "Blanc (chose en in-)"
+        ],
+        "explain": "\"Ephuzi\" = Yellow (for an in- thing).",
+        "explainFr": "« Ephuzi » = Jaune (chose en in-)."
+      },
+      {
+        "id": "zu-k4a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Inkomishi\" mean?",
+        "questionFr": "Que veut dire « Inkomishi » ?",
+        "correctAnswer": "Cup",
+        "options": [
+          "Red (for an in- thing)",
+          "Colour",
+          "Cup",
+          "White (for an in- thing)"
+        ],
+        "correctAnswerFr": "Tasse",
+        "optionsFr": [
+          "Rouge (chose en in-)",
+          "Couleur",
+          "Tasse",
+          "Blanc (chose en in-)"
+        ],
+        "explain": "\"Inkomishi\" = Cup.",
+        "explainFr": "« Inkomishi » = Tasse."
+      },
+      {
+        "id": "zu-k4a2-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Colour\" in Zulu?",
+        "questionFr": "Comment dit-on « Couleur » en zoulou ?",
+        "correctAnswer": "Umbala",
+        "options": [
+          "Inkomishi",
+          "Ephuzi",
+          "Umbala",
+          "Emhlophe"
+        ],
+        "explain": "\"Umbala\" = Colour.",
+        "explainFr": "« Umbala » = Couleur."
+      },
+      {
+        "id": "zu-k4a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Inkomishi emnyama, ngicela.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Inkomishi emnyama, ngicela. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Emnyama\" = black.",
+        "explainFr": "« Emnyama » = noir.",
+        "act": {
+          "scene": "shop",
+          "line": "Inkomishi emnyama, ngicela.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k4a2-q11",
+        "type": "type-answer",
+        "question": "Type \"Red (for an in- thing)\" in Zulu",
+        "questionFr": "Écris « Rouge (chose en in-) » en zoulou",
+        "correctAnswer": "Ebomvu",
+        "explain": "\"-bomvu\" = red; with inkomishi it is ebomvu.",
+        "explainFr": "« -bomvu » = rouge ; avec inkomishi, ça donne ebomvu."
+      },
+      {
+        "id": "zu-k4a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Zulu?",
+        "questionFr": "Comment dit-on « Tasse » en zoulou ?",
+        "correctAnswer": "Inkomishi",
+        "options": [
+          "Ephuzi",
+          "Ebomvu",
+          "Emnyama",
+          "Inkomishi"
+        ],
+        "explain": "\"Inkomishi\" = Cup.",
+        "explainFr": "« Inkomishi » = Tasse."
+      },
+      {
+        "id": "zu-k4a2-q13",
+        "type": "multiple-choice",
+        "question": "Why \"inkomishi ebomvu\" but \"isigqoko esibomvu\"?",
+        "questionFr": "Pourquoi « inkomishi ebomvu » mais « isigqoko esibomvu » ?",
+        "correctAnswer": "The colour agrees with the thing",
+        "options": [
+          "The colour agrees with the thing",
+          "One is a mistake",
+          "They are different colours",
+          "It depends on the day"
+        ],
+        "correctAnswerFr": "La couleur s'accorde avec la chose",
+        "optionsFr": [
+          "La couleur s'accorde avec la chose",
+          "L'un est une erreur",
+          "Ce sont des couleurs différentes",
+          "Ça dépend du jour"
+        ],
+        "explain": "Zulu adjectives take the class of the noun: in- things (inkomishi) -> ebomvu; isi- things (isigqoko, a hat) -> esibomvu.",
+        "explainFr": "Les adjectifs zoulous prennent la classe du nom : in- (inkomishi) -> ebomvu ; isi- (isigqoko) -> esibomvu."
+      },
+      {
+        "id": "zu-k4a2-q14",
+        "type": "type-answer",
+        "question": "Type \"Colour\" in Zulu",
+        "questionFr": "Écris « Couleur » en zoulou",
+        "correctAnswer": "Umbala",
+        "explain": "\"Umbala\" = Colour.",
+        "explainFr": "« Umbala » = Couleur."
+      },
+      {
+        "id": "zu-k4a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow (for an in- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Jaune (chose en in-) » en zoulou ?",
+        "correctAnswer": "Ephuzi",
+        "options": [
+          "Ephuzi",
+          "Ebomvu",
+          "Emhlophe",
+          "Emnyama"
+        ],
+        "explain": "\"Ephuzi\" = Yellow (for an in- thing).",
+        "explainFr": "« Ephuzi » = Jaune (chose en in-)."
+      },
+      {
+        "id": "zu-k4a2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Nginike inkomishi ephuzi.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Nginike inkomishi ephuzi. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Ephuzi\" = yellow.",
+        "explainFr": "« Ephuzi » = jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Nginike inkomishi ephuzi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red (for an in- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Rouge (chose en in-) » en zoulou ?",
+        "correctAnswer": "Ebomvu",
+        "options": [
+          "Emhlophe",
+          "Inkomishi",
+          "Umbala",
+          "Ebomvu"
+        ],
+        "explain": "\"-bomvu\" = red; with inkomishi it is ebomvu.",
+        "explainFr": "« -bomvu » = rouge ; avec inkomishi, ça donne ebomvu."
+      },
+      {
+        "id": "zu-k4a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"White (for an in- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Blanc (chose en in-) » en zoulou ?",
+        "correctAnswer": "Emhlophe",
+        "options": [
+          "Emnyama",
+          "Inkomishi",
+          "Emhlophe",
+          "Ephuzi"
+        ],
+        "explain": "\"Emhlophe\" = White (for an in- thing).",
+        "explainFr": "« Emhlophe » = Blanc (chose en in-)."
+      },
+      {
+        "id": "zu-k4a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black (for an in- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Noir (chose en in-) » en zoulou ?",
+        "correctAnswer": "Emnyama",
+        "options": [
+          "Ebomvu",
+          "Umbala",
+          "Emhlophe",
+          "Emnyama"
+        ],
+        "explain": "\"Emnyama\" = Black (for an in- thing).",
+        "explainFr": "« Emnyama » = Noir (chose en in-)."
+      },
+      {
+        "id": "zu-k4a2-q20",
+        "type": "type-answer",
+        "question": "Type \"White (for an in- thing)\" in Zulu",
+        "questionFr": "Écris « Blanc (chose en in-) » en zoulou",
+        "correctAnswer": "Emhlophe",
+        "explain": "\"Emhlophe\" = White (for an in- thing).",
+        "explainFr": "« Emhlophe » = Blanc (chose en in-)."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4a-3",
+    "stageId": "zulu-stage-4",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Intengo: prices in tens",
+    "titleFr": "Intengo : les prix par dizaines",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4a3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Amashumi amathathu\" mean?",
+        "questionFr": "Que veut dire « Amashumi amathathu » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Eighty",
+          "Forty",
+          "Sixty",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Quatre-vingts",
+          "Quarante",
+          "Soixante",
+          "Trente"
+        ],
+        "explain": "\"Amashumi amathathu\" = three tens: thirty.",
+        "explainFr": "« Amashumi amathathu » = trois dizaines : trente."
+      },
+      {
+        "id": "zu-k4a3-q2",
+        "type": "multiple-choice",
+        "question": "Sipho brought things for the shop and says: \"Amarandi angamashumi amabili, ngicela.\" Pay with R10 notes.",
+        "questionFr": "Sipho a livré la boutique et dit : « Amarandi angamashumi amabili, ngicela. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Amashumi amabili\" = twenty: two R10 notes.",
+        "explainFr": "« Amashumi amabili » = vingt : deux billets de 10.",
+        "act": {
+          "scene": "shop",
+          "line": "Amarandi angamashumi amabili, ngicela.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "zu-k4a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Amashumi amane\" mean?",
+        "questionFr": "Que veut dire « Amashumi amane » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Seventy",
+          "Fifty",
+          "Forty",
+          "Eighty"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "Soixante-dix",
+          "Cinquante",
+          "Quarante",
+          "Quatre-vingts"
+        ],
+        "explain": "\"Amashumi amane\" = Forty.",
+        "explainFr": "« Amashumi amane » = Quarante."
+      },
+      {
+        "id": "zu-k4a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Amashumi amahlanu\" mean?",
+        "questionFr": "Que veut dire « Amashumi amahlanu » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Seventy",
+          "Thirty",
+          "Fifty",
+          "Eighty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Soixante-dix",
+          "Trente",
+          "Cinquante",
+          "Quatre-vingts"
+        ],
+        "explain": "\"Amashumi amahlanu\" = Fifty.",
+        "explainFr": "« Amashumi amahlanu » = Cinquante."
+      },
+      {
+        "id": "zu-k4a3-q5",
+        "type": "multiple-choice",
+        "question": "Nomsa brought things for the shop and says: \"Ngamarandi angamashumi amathathu.\" Pay with R10 notes.",
+        "questionFr": "Nomsa a livré la boutique et dit : « Ngamarandi angamashumi amathathu. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"Amashumi amathathu\" = thirty.",
+        "explainFr": "« Amashumi amathathu » = trente.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngamarandi angamashumi amathathu.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "zu-k4a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Amashumi ayisithupha\" mean?",
+        "questionFr": "Que veut dire « Amashumi ayisithupha » ?",
+        "correctAnswer": "Sixty",
+        "options": [
+          "Thirty",
+          "Seventy",
+          "Forty",
+          "Sixty"
+        ],
+        "correctAnswerFr": "Soixante",
+        "optionsFr": [
+          "Trente",
+          "Soixante-dix",
+          "Quarante",
+          "Soixante"
+        ],
+        "explain": "\"Amashumi ayisithupha\" = Sixty.",
+        "explainFr": "« Amashumi ayisithupha » = Soixante."
+      },
+      {
+        "id": "zu-k4a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Amashumi ayisikhombisa\" mean?",
+        "questionFr": "Que veut dire « Amashumi ayisikhombisa » ?",
+        "correctAnswer": "Seventy",
+        "options": [
+          "Thirty",
+          "Sixty",
+          "Forty",
+          "Seventy"
+        ],
+        "correctAnswerFr": "Soixante-dix",
+        "optionsFr": [
+          "Trente",
+          "Soixante",
+          "Quarante",
+          "Soixante-dix"
+        ],
+        "explain": "\"Amashumi ayisikhombisa\" = Seventy.",
+        "explainFr": "« Amashumi ayisikhombisa » = Soixante-dix."
+      },
+      {
+        "id": "zu-k4a3-q8",
+        "type": "multiple-choice",
+        "question": "Mkhulu Ndlovu brought things for the shop and says: \"Amarandi angamashumi amane.\" Pay with R10 notes.",
+        "questionFr": "Mkhulu Ndlovu a livré la boutique et dit : « Amarandi angamashumi amane. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "\"Amashumi amane\" = forty.",
+        "explainFr": "« Amashumi amane » = quarante.",
+        "act": {
+          "scene": "shop",
+          "line": "Amarandi angamashumi amane.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "zu-k4a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Amashumi ayisishiyagalombili\" mean?",
+        "questionFr": "Que veut dire « Amashumi ayisishiyagalombili » ?",
+        "correctAnswer": "Eighty",
+        "options": [
+          "Eighty",
+          "Sixty",
+          "Fifty",
+          "Seventy"
+        ],
+        "correctAnswerFr": "Quatre-vingts",
+        "optionsFr": [
+          "Quatre-vingts",
+          "Soixante",
+          "Cinquante",
+          "Soixante-dix"
+        ],
+        "explain": "\"Amashumi ayisishiyagalombili\" = Eighty.",
+        "explainFr": "« Amashumi ayisishiyagalombili » = Quatre-vingts."
+      },
+      {
+        "id": "zu-k4a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixty\" in Zulu?",
+        "questionFr": "Comment dit-on « Soixante » en zoulou ?",
+        "correctAnswer": "Amashumi ayisithupha",
+        "options": [
+          "Amashumi ayisikhombisa",
+          "Amashumi amahlanu",
+          "Amashumi amathathu",
+          "Amashumi ayisithupha"
+        ],
+        "explain": "\"Amashumi ayisithupha\" = Sixty.",
+        "explainFr": "« Amashumi ayisithupha » = Soixante."
+      },
+      {
+        "id": "zu-k4a3-q11",
+        "type": "multiple-choice",
+        "question": "How are the Zulu tens built?",
+        "questionFr": "Comment sont construites les dizaines en zoulou ?",
+        "correctAnswer": "Tens + the number: amashumi amane = four tens",
+        "options": [
+          "Tens + the number: amashumi amane = four tens",
+          "Each has its own short word",
+          "From Arabic words",
+          "They are not used"
+        ],
+        "correctAnswerFr": "Dizaines + le nombre : amashumi amane = quatre dizaines",
+        "optionsFr": [
+          "Dizaines + le nombre : amashumi amane = quatre dizaines",
+          "Chacune a son petit mot",
+          "De mots arabes",
+          "Elles ne sont pas utilisées"
+        ],
+        "explain": "\"Ishumi\" = ten, \"amashumi\" = tens: amashumi amabili (20), amathathu (30), amane (40), amahlanu (50).",
+        "explainFr": "« Ishumi » = dix, « amashumi » = des dizaines : amashumi amabili (20), amathathu (30), amane (40), amahlanu (50)."
+      },
+      {
+        "id": "zu-k4a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighty\" in Zulu?",
+        "questionFr": "Comment dit-on « Quatre-vingts » en zoulou ?",
+        "correctAnswer": "Amashumi ayisishiyagalombili",
+        "options": [
+          "Amashumi ayisithupha",
+          "Amashumi amahlanu",
+          "Amashumi ayisishiyagalombili",
+          "Amashumi amathathu"
+        ],
+        "explain": "\"Amashumi ayisishiyagalombili\" = Eighty.",
+        "explainFr": "« Amashumi ayisishiyagalombili » = Quatre-vingts."
+      },
+      {
+        "id": "zu-k4a3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifty\" in Zulu?",
+        "questionFr": "Comment dit-on « Cinquante » en zoulou ?",
+        "correctAnswer": "Amashumi amahlanu",
+        "options": [
+          "Amashumi amahlanu",
+          "Amashumi amane",
+          "Amashumi ayisishiyagalombili",
+          "Amashumi amathathu"
+        ],
+        "explain": "\"Amashumi amahlanu\" = Fifty.",
+        "explainFr": "« Amashumi amahlanu » = Cinquante."
+      },
+      {
+        "id": "zu-k4a3-q14",
+        "type": "multiple-choice",
+        "question": "Sipho brought things for the shop and says: \"Amarandi angamashumi amahlanu, ngicela.\" Pay with R10 notes.",
+        "questionFr": "Sipho a livré la boutique et dit : « Amarandi angamashumi amahlanu, ngicela. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "\"Amashumi amahlanu\" = fifty.",
+        "explainFr": "« Amashumi amahlanu » = cinquante.",
+        "act": {
+          "scene": "shop",
+          "line": "Amarandi angamashumi amahlanu, ngicela.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "zu-k4a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Zulu?",
+        "questionFr": "Comment dit-on « Quarante » en zoulou ?",
+        "correctAnswer": "Amashumi amane",
+        "options": [
+          "Amashumi amathathu",
+          "Amashumi ayisishiyagalombili",
+          "Amashumi ayisithupha",
+          "Amashumi amane"
+        ],
+        "explain": "\"Amashumi amane\" = Forty.",
+        "explainFr": "« Amashumi amane » = Quarante."
+      },
+      {
+        "id": "zu-k4a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventy\" in Zulu?",
+        "questionFr": "Comment dit-on « Soixante-dix » en zoulou ?",
+        "correctAnswer": "Amashumi ayisikhombisa",
+        "options": [
+          "Amashumi amane",
+          "Amashumi ayisishiyagalombili",
+          "Amashumi ayisithupha",
+          "Amashumi ayisikhombisa"
+        ],
+        "explain": "\"Amashumi ayisikhombisa\" = Seventy.",
+        "explainFr": "« Amashumi ayisikhombisa » = Soixante-dix."
+      },
+      {
+        "id": "zu-k4a3-q17",
+        "type": "multiple-choice",
+        "question": "Nomsa brought things for the shop and says: \"Ngamashumi ayisithupha.\" Pay with R10 notes.",
+        "questionFr": "Nomsa a livré la boutique et dit : « Ngamashumi ayisithupha. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "60",
+        "options": [
+          "50",
+          "60",
+          "70",
+          "80"
+        ],
+        "explain": "\"Amashumi ayisithupha\" = sixty.",
+        "explainFr": "« Amashumi ayisithupha » = soixante.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngamashumi ayisithupha.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "zu-k4a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Zulu?",
+        "questionFr": "Comment dit-on « Trente » en zoulou ?",
+        "correctAnswer": "Amashumi amathathu",
+        "options": [
+          "Amashumi ayisithupha",
+          "Amashumi amahlanu",
+          "Amashumi ayisikhombisa",
+          "Amashumi amathathu"
+        ],
+        "explain": "\"Amashumi amathathu\" = three tens: thirty.",
+        "explainFr": "« Amashumi amathathu » = trois dizaines : trente."
+      },
+      {
+        "id": "zu-k4a3-q19",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Zulu",
+        "questionFr": "Écris « Trente » en zoulou",
+        "correctAnswer": "Amashumi amathathu",
+        "explain": "\"Amashumi amathathu\" = three tens: thirty.",
+        "explainFr": "« Amashumi amathathu » = trois dizaines : trente."
+      },
+      {
+        "id": "zu-k4a3-q20",
+        "type": "multiple-choice",
+        "question": "Mkhulu Ndlovu brought things for the shop and says: \"Amarandi angamashumi ayisishiyagalombili.\" Pay with R10 notes.",
+        "questionFr": "Mkhulu Ndlovu a livré la boutique et dit : « Amarandi angamashumi ayisishiyagalombili. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "80",
+        "options": [
+          "70",
+          "80",
+          "90",
+          "100"
+        ],
+        "explain": "\"Amashumi ayisishiyagalombili\" = eighty. Big delivery!",
+        "explainFr": "« Amashumi ayisishiyagalombili » = quatre-vingts. Grosse livraison !",
+        "act": {
+          "scene": "shop",
+          "line": "Amarandi angamashumi ayisishiyagalombili.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "zu-k4a-4",
+    "stageId": "zulu-stage-4",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Phezu, phakathi, phansi: on, in, under",
+    "titleFr": "Phezu, phakathi, phansi : sur, dans, sous",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Phezu kwe-\" mean?",
+        "questionFr": "Que veut dire « Phezu kwe- » ?",
+        "correctAnswer": "On top of",
+        "options": [
+          "On top of",
+          "Under",
+          "Inside",
+          "Basket"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Sur",
+          "Sous",
+          "Dedans",
+          "Panier"
+        ],
+        "explain": "\"Phezu kwe-\" = On top of.",
+        "explainFr": "« Phezu kwe- » = Sur."
+      },
+      {
+        "id": "zu-k4a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Beka insipho phezu kwetafula.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Beka insipho phezu kwetafula. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the bread on the table",
+          "Put the eggs under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le pain sur la table",
+          "Mets les œufs sous le banc"
+        ],
+        "explain": "\"Phezu kwetafula\" = on (top of) the table.",
+        "explainFr": "« Phezu kwetafula » = sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Beka insipho phezu kwetafula.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k4a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ngaphakathi\" mean?",
+        "questionFr": "Que veut dire « Ngaphakathi » ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Basket",
+          "Bench",
+          "Put",
+          "Inside"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Panier",
+          "Banc",
+          "Mets",
+          "Dedans"
+        ],
+        "explain": "\"Ngaphakathi\" = Inside.",
+        "explainFr": "« Ngaphakathi » = Dedans."
+      },
+      {
+        "id": "zu-k4a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ngaphansi kwe-\" mean?",
+        "questionFr": "Que veut dire « Ngaphansi kwe- » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "Basket",
+          "Under",
+          "Put",
+          "Bench"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Panier",
+          "Sous",
+          "Mets",
+          "Banc"
+        ],
+        "explain": "\"Ngaphansi kwe-\" = Under.",
+        "explainFr": "« Ngaphansi kwe- » = Sous."
+      },
+      {
+        "id": "zu-k4a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ubhasikidi\" mean?",
+        "questionFr": "Que veut dire « Ubhasikidi » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Inside",
+          "On top of",
+          "Under",
+          "Basket"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Dedans",
+          "Sur",
+          "Sous",
+          "Panier"
+        ],
+        "explain": "\"Ubhasikidi\" = Basket.",
+        "explainFr": "« Ubhasikidi » = Panier."
+      },
+      {
+        "id": "zu-k4a4-q6",
+        "type": "multiple-choice",
+        "question": "Do what Sipho says: \"Beka amaqanda ebhasikidini.\"",
+        "questionFr": "Fais ce que dit Sipho : « Beka amaqanda ebhasikidini. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the soap under the bench",
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the oil in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets l'huile dans le panier"
+        ],
+        "explain": "\"Ebhasikidini\" = in the basket (e- ... -ini = in).",
+        "explainFr": "« Ebhasikidini » = dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Beka amaqanda ebhasikidini.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k4a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ibhentshi\" mean?",
+        "questionFr": "Que veut dire « Ibhentshi » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Inside",
+          "Bench",
+          "On top of",
+          "Basket"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Dedans",
+          "Banc",
+          "Sur",
+          "Panier"
+        ],
+        "explain": "\"Ibhentshi\" = Bench.",
+        "explainFr": "« Ibhentshi » = Banc."
+      },
+      {
+        "id": "zu-k4a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Beka\" mean?",
+        "questionFr": "Que veut dire « Beka » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Bench",
+          "Basket",
+          "Put",
+          "On top of"
+        ],
+        "correctAnswerFr": "Mets",
+        "optionsFr": [
+          "Banc",
+          "Panier",
+          "Mets",
+          "Sur"
+        ],
+        "explain": "\"Beka\" = Put.",
+        "explainFr": "« Beka » = Mets."
+      },
+      {
+        "id": "zu-k4a4-q9",
+        "type": "type-answer",
+        "question": "Type \"Inside\" in Zulu",
+        "questionFr": "Écris « Dedans » en zoulou",
+        "correctAnswer": "Ngaphakathi",
+        "explain": "\"Ngaphakathi\" = Inside.",
+        "explainFr": "« Ngaphakathi » = Dedans."
+      },
+      {
+        "id": "zu-k4a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Beka irayisi ngaphansi kwebhentshi.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Beka irayisi ngaphansi kwebhentshi. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the bread on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "\"Ngaphansi kwebhentshi\" = under the bench.",
+        "explainFr": "« Ngaphansi kwebhentshi » = sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Beka irayisi ngaphansi kwebhentshi.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k4a4-q11",
+        "type": "type-answer",
+        "question": "Type \"On top of\" in Zulu",
+        "questionFr": "Écris « Sur » en zoulou",
+        "correctAnswer": "Phezu kwe-",
+        "explain": "\"Phezu kwe-\" = On top of.",
+        "explainFr": "« Phezu kwe- » = Sur."
+      },
+      {
+        "id": "zu-k4a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Zulu?",
+        "questionFr": "Comment dit-on « Mets » en zoulou ?",
+        "correctAnswer": "Beka",
+        "options": [
+          "Phezu kwe-",
+          "Ibhentshi",
+          "Beka",
+          "Ngaphakathi"
+        ],
+        "explain": "\"Beka\" = Put.",
+        "explainFr": "« Beka » = Mets."
+      },
+      {
+        "id": "zu-k4a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Zulu?",
+        "questionFr": "Comment dit-on « Sous » en zoulou ?",
+        "correctAnswer": "Ngaphansi kwe-",
+        "options": [
+          "Ngaphansi kwe-",
+          "Ibhentshi",
+          "Beka",
+          "Phezu kwe-"
+        ],
+        "explain": "\"Ngaphansi kwe-\" = Under.",
+        "explainFr": "« Ngaphansi kwe- » = Sous."
+      },
+      {
+        "id": "zu-k4a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Beka isinkwa phezu kwetafula.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Beka isinkwa phezu kwetafula. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread under the bench",
+          "Put the eggs on the table",
+          "Put the oil in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table",
+          "Mets l'huile dans le panier"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Beka isinkwa phezu kwetafula.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k4a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bench\" in Zulu?",
+        "questionFr": "Comment dit-on « Banc » en zoulou ?",
+        "correctAnswer": "Ibhentshi",
+        "options": [
+          "Beka",
+          "Ibhentshi",
+          "Ubhasikidi",
+          "Ngaphakathi"
+        ],
+        "explain": "\"Ibhentshi\" = Bench.",
+        "explainFr": "« Ibhentshi » = Banc."
+      },
+      {
+        "id": "zu-k4a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside\" in Zulu?",
+        "questionFr": "Comment dit-on « Dedans » en zoulou ?",
+        "correctAnswer": "Ngaphakathi",
+        "options": [
+          "Ngaphakathi",
+          "Ngaphansi kwe-",
+          "Ubhasikidi",
+          "Phezu kwe-"
+        ],
+        "explain": "\"Ngaphakathi\" = Inside.",
+        "explainFr": "« Ngaphakathi » = Dedans."
+      },
+      {
+        "id": "zu-k4a4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"On top of\" in Zulu?",
+        "questionFr": "Comment dit-on « Sur » en zoulou ?",
+        "correctAnswer": "Phezu kwe-",
+        "options": [
+          "Beka",
+          "Phezu kwe-",
+          "Ngaphansi kwe-",
+          "Ubhasikidi"
+        ],
+        "explain": "\"Phezu kwe-\" = On top of.",
+        "explainFr": "« Phezu kwe- » = Sur."
+      },
+      {
+        "id": "zu-k4a4-q18",
+        "type": "multiple-choice",
+        "question": "Do what Sipho says: \"Beka amafutha ngaphansi kwebhentshi.\"",
+        "questionFr": "Fais ce que dit Sipho : « Beka amafutha ngaphansi kwebhentshi. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the oil on the table",
+          "Put the oil under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets l'huile sur la table",
+          "Mets l'huile sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Beka amafutha ngaphansi kwebhentshi.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k4a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Zulu?",
+        "questionFr": "Comment dit-on « Panier » en zoulou ?",
+        "correctAnswer": "Ubhasikidi",
+        "options": [
+          "Ibhentshi",
+          "Ngaphansi kwe-",
+          "Ubhasikidi",
+          "Beka"
+        ],
+        "explain": "\"Ubhasikidi\" = Basket.",
+        "explainFr": "« Ubhasikidi » = Panier."
+      },
+      {
+        "id": "zu-k4a4-q20",
+        "type": "type-answer",
+        "question": "Type \"Under\" in Zulu",
+        "questionFr": "Écris « Sous » en zoulou",
+        "correctAnswer": "Ngaphansi kwe-",
+        "explain": "\"Ngaphansi kwe-\" = Under.",
+        "explainFr": "« Ngaphansi kwe- » = Sous."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4a-5",
+    "stageId": "zulu-stage-4",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the shop chest",
+    "titleFr": "Révision : le coffre de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Umbala\" mean?",
+        "questionFr": "Que veut dire « Umbala » ?",
+        "correctAnswer": "Colour",
+        "options": [
+          "Colour",
+          "Black (for an in- thing)",
+          "Cup",
+          "Yellow (for an in- thing)"
+        ],
+        "correctAnswerFr": "Couleur",
+        "optionsFr": [
+          "Couleur",
+          "Noir (chose en in-)",
+          "Tasse",
+          "Jaune (chose en in-)"
+        ],
+        "explain": "\"Umbala\" = Colour.",
+        "explainFr": "« Umbala » = Couleur."
+      },
+      {
+        "id": "zu-k4a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Irayisi\" mean?",
+        "questionFr": "Que veut dire « Irayisi » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Bread",
+          "Oil",
+          "Rice",
+          "Shop"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Pain",
+          "Huile",
+          "Riz",
+          "Boutique"
+        ],
+        "explain": "\"Irayisi\" = Rice.",
+        "explainFr": "« Irayisi » = Riz."
+      },
+      {
+        "id": "zu-k4a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Phezu kwe-\" mean?",
+        "questionFr": "Que veut dire « Phezu kwe- » ?",
+        "correctAnswer": "On top of",
+        "options": [
+          "On top of",
+          "Under",
+          "Inside",
+          "Basket"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Sur",
+          "Sous",
+          "Dedans",
+          "Panier"
+        ],
+        "explain": "\"Phezu kwe-\" = On top of.",
+        "explainFr": "« Phezu kwe- » = Sur."
+      },
+      {
+        "id": "zu-k4a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"On top of\" in Zulu?",
+        "questionFr": "Comment dit-on « Sur » en zoulou ?",
+        "correctAnswer": "Phezu kwe-",
+        "options": [
+          "Beka",
+          "Phezu kwe-",
+          "Ngaphansi kwe-",
+          "Ubhasikidi"
+        ],
+        "explain": "\"Phezu kwe-\" = On top of.",
+        "explainFr": "« Phezu kwe- » = Sur."
+      },
+      {
+        "id": "zu-k4a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Zulu?",
+        "questionFr": "Comment dit-on « Trente » en zoulou ?",
+        "correctAnswer": "Amashumi amathathu",
+        "options": [
+          "Amashumi ayisithupha",
+          "Amashumi amahlanu",
+          "Amashumi ayisikhombisa",
+          "Amashumi amathathu"
+        ],
+        "explain": "\"Amashumi amathathu\" = three tens: thirty.",
+        "explainFr": "« Amashumi amathathu » = trois dizaines : trente."
+      },
+      {
+        "id": "zu-k4a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Zulu?",
+        "questionFr": "Comment dit-on « Panier » en zoulou ?",
+        "correctAnswer": "Ubhasikidi",
+        "options": [
+          "Ibhentshi",
+          "Ngaphansi kwe-",
+          "Ubhasikidi",
+          "Beka"
+        ],
+        "explain": "\"Ubhasikidi\" = Basket.",
+        "explainFr": "« Ubhasikidi » = Panier."
+      },
+      {
+        "id": "zu-k4a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Amashumi amane\" mean?",
+        "questionFr": "Que veut dire « Amashumi amane » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Seventy",
+          "Fifty",
+          "Forty",
+          "Eighty"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "Soixante-dix",
+          "Cinquante",
+          "Quarante",
+          "Quatre-vingts"
+        ],
+        "explain": "\"Amashumi amane\" = Forty.",
+        "explainFr": "« Amashumi amane » = Quarante."
+      },
+      {
+        "id": "zu-k4a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixty\" in Zulu?",
+        "questionFr": "Comment dit-on « Soixante » en zoulou ?",
+        "correctAnswer": "Amashumi ayisithupha",
+        "options": [
+          "Amashumi ayisikhombisa",
+          "Amashumi amahlanu",
+          "Amashumi amathathu",
+          "Amashumi ayisithupha"
+        ],
+        "explain": "\"Amashumi ayisithupha\" = Sixty.",
+        "explainFr": "« Amashumi ayisithupha » = Soixante."
+      },
+      {
+        "id": "zu-k4a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Emnyama\" mean?",
+        "questionFr": "Que veut dire « Emnyama » ?",
+        "correctAnswer": "Black (for an in- thing)",
+        "options": [
+          "Black (for an in- thing)",
+          "Red (for an in- thing)",
+          "Colour",
+          "Cup"
+        ],
+        "correctAnswerFr": "Noir (chose en in-)",
+        "optionsFr": [
+          "Noir (chose en in-)",
+          "Rouge (chose en in-)",
+          "Couleur",
+          "Tasse"
+        ],
+        "explain": "\"Emnyama\" = Black (for an in- thing).",
+        "explainFr": "« Emnyama » = Noir (chose en in-)."
+      },
+      {
+        "id": "zu-k4a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Isitolo\" mean?",
+        "questionFr": "Que veut dire « Isitolo » ?",
+        "correctAnswer": "Shop",
+        "options": [
+          "Oil",
+          "Rice",
+          "Sugar",
+          "Shop"
+        ],
+        "correctAnswerFr": "Boutique",
+        "optionsFr": [
+          "Huile",
+          "Riz",
+          "Sucre",
+          "Boutique"
+        ],
+        "explain": "\"Isitolo\" = a shop; the little home shop in a township is called a spaza.",
+        "explainFr": "« Isitolo » = une boutique ; la petite boutique de quartier s'appelle un spaza."
+      },
+      {
+        "id": "zu-k4a5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Nginike irayisi, ngicela.\"",
+        "questionFr": "Fais ce que demande Sipho : « Nginike irayisi, ngicela. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Irayisi\" = rice.",
+        "explainFr": "« Irayisi » = riz.",
+        "act": {
+          "scene": "shop",
+          "line": "Nginike irayisi, ngicela.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4a5-q12",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Zulu",
+        "questionFr": "Écris « Trente » en zoulou",
+        "correctAnswer": "Amashumi amathathu",
+        "explain": "\"Amashumi amathathu\" = three tens: thirty.",
+        "explainFr": "« Amashumi amathathu » = trois dizaines : trente."
+      },
+      {
+        "id": "zu-k4a5-q13",
+        "type": "type-answer",
+        "question": "Type \"On top of\" in Zulu",
+        "questionFr": "Écris « Sur » en zoulou",
+        "correctAnswer": "Phezu kwe-",
+        "explain": "\"Phezu kwe-\" = On top of.",
+        "explainFr": "« Phezu kwe- » = Sur."
+      },
+      {
+        "id": "zu-k4a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eggs\" in Zulu?",
+        "questionFr": "Comment dit-on « Œufs » en zoulou ?",
+        "correctAnswer": "Amaqanda",
+        "options": [
+          "Ushukela",
+          "Isinkwa",
+          "Isitolo",
+          "Amaqanda"
+        ],
+        "explain": "\"Iqanda\" = one egg (with the q click), \"amaqanda\" = eggs.",
+        "explainFr": "« Iqanda » = un œuf (avec le clic q), « amaqanda » = des œufs."
+      },
+      {
+        "id": "zu-k4a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Zulu?",
+        "questionFr": "Comment dit-on « Tasse » en zoulou ?",
+        "correctAnswer": "Inkomishi",
+        "options": [
+          "Ephuzi",
+          "Ebomvu",
+          "Emnyama",
+          "Inkomishi"
+        ],
+        "explain": "\"Inkomishi\" = Cup.",
+        "explainFr": "« Inkomishi » = Tasse."
+      },
+      {
+        "id": "zu-k4a5-q16",
+        "type": "multiple-choice",
+        "question": "Why \"inkomishi ebomvu\" but \"isigqoko esibomvu\"?",
+        "questionFr": "Pourquoi « inkomishi ebomvu » mais « isigqoko esibomvu » ?",
+        "correctAnswer": "The colour agrees with the thing",
+        "options": [
+          "The colour agrees with the thing",
+          "One is a mistake",
+          "They are different colours",
+          "It depends on the day"
+        ],
+        "correctAnswerFr": "La couleur s'accorde avec la chose",
+        "optionsFr": [
+          "La couleur s'accorde avec la chose",
+          "L'un est une erreur",
+          "Ce sont des couleurs différentes",
+          "Ça dépend du jour"
+        ],
+        "explain": "Zulu adjectives take the class of the noun: in- things (inkomishi) -> ebomvu; isi- things (isigqoko, a hat) -> esibomvu.",
+        "explainFr": "Les adjectifs zoulous prennent la classe du nom : in- (inkomishi) -> ebomvu ; isi- (isigqoko) -> esibomvu."
+      },
+      {
+        "id": "zu-k4a5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Beka irayisi ngaphansi kwebhentshi.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Beka irayisi ngaphansi kwebhentshi. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the bread on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "\"Ngaphansi kwebhentshi\" = under the bench.",
+        "explainFr": "« Ngaphansi kwebhentshi » = sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Beka irayisi ngaphansi kwebhentshi.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k4a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Zulu?",
+        "questionFr": "Comment dit-on « Riz » en zoulou ?",
+        "correctAnswer": "Irayisi",
+        "options": [
+          "Ushukela",
+          "Irayisi",
+          "Insipho",
+          "Isitolo"
+        ],
+        "explain": "\"Irayisi\" = Rice.",
+        "explainFr": "« Irayisi » = Riz."
+      },
+      {
+        "id": "zu-k4a5-q19",
+        "type": "multiple-choice",
+        "question": "Mkhulu Ndlovu brought things for the shop and says: \"Amarandi angamashumi ayisishiyagalombili.\" Pay with R10 notes.",
+        "questionFr": "Mkhulu Ndlovu a livré la boutique et dit : « Amarandi angamashumi ayisishiyagalombili. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "80",
+        "options": [
+          "70",
+          "80",
+          "90",
+          "100"
+        ],
+        "explain": "\"Amashumi ayisishiyagalombili\" = eighty. Big delivery!",
+        "explainFr": "« Amashumi ayisishiyagalombili » = quatre-vingts. Grosse livraison !",
+        "act": {
+          "scene": "shop",
+          "line": "Amarandi angamashumi ayisishiyagalombili.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "zu-k4a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Inkomishi emnyama, ngicela.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Inkomishi emnyama, ngicela. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Emnyama\" = black.",
+        "explainFr": "« Emnyama » = noir.",
+        "act": {
+          "scene": "shop",
+          "line": "Inkomishi emnyama, ngicela.",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zu-k4a-6",
+    "stageId": "zulu-stage-4",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Usuku esitolo: a day in the shop",
+    "titleFr": "Usuku esitolo : une journée à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4a6-q1",
+        "type": "multiple-choice",
+        "question": "Morning: Baba Dube leaves you his spaza. He says \"Siyakwamukela esitolo!\" Where are you?",
+        "questionFr": "Le matin : Baba Dube te confie son spaza. Il dit « Siyakwamukela esitolo ! » Où es-tu ?",
+        "correctAnswer": "At the shop",
+        "options": [
+          "At the shop",
+          "At school",
+          "At the market",
+          "At home"
+        ],
+        "correctAnswerFr": "À la boutique",
+        "optionsFr": [
+          "À la boutique",
+          "À l'école",
+          "Au marché",
+          "À la maison"
+        ]
+      },
+      {
+        "id": "zu-k4a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"White (for an in- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Blanc (chose en in-) » en zoulou ?",
+        "correctAnswer": "Emhlophe",
+        "options": [
+          "Emnyama",
+          "Inkomishi",
+          "Emhlophe",
+          "Ephuzi"
+        ],
+        "explain": "\"Emhlophe\" = White (for an in- thing).",
+        "explainFr": "« Emhlophe » = Blanc (chose en in-)."
+      },
+      {
+        "id": "zu-k4a6-q3",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Ngicela isinkwa.\"",
+        "questionFr": "Fais ce que demande Sipho : « Ngicela isinkwa. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "First customer: bread.",
+        "explainFr": "Premier client : du pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngicela isinkwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4a6-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixty\" in Zulu?",
+        "questionFr": "Comment dit-on « Soixante » en zoulou ?",
+        "correctAnswer": "Amashumi ayisithupha",
+        "options": [
+          "Amashumi ayisikhombisa",
+          "Amashumi amahlanu",
+          "Amashumi amathathu",
+          "Amashumi ayisithupha"
+        ],
+        "explain": "\"Amashumi ayisithupha\" = Sixty.",
+        "explainFr": "« Amashumi ayisithupha » = Soixante."
+      },
+      {
+        "id": "zu-k4a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Amafutha\" mean?",
+        "questionFr": "Que veut dire « Amafutha » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Bread",
+          "Soap",
+          "Oil",
+          "Shop"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Pain",
+          "Savon",
+          "Huile",
+          "Boutique"
+        ],
+        "explain": "\"Amafutha\" = Oil.",
+        "explainFr": "« Amafutha » = Huile."
+      },
+      {
+        "id": "zu-k4a6-q6",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Inkomishi ebomvu.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Inkomishi ebomvu. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The red cup.",
+        "explainFr": "La tasse rouge.",
+        "act": {
+          "scene": "shop",
+          "line": "Inkomishi ebomvu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4a6-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Amashumi ayisikhombisa\" mean?",
+        "questionFr": "Que veut dire « Amashumi ayisikhombisa » ?",
+        "correctAnswer": "Seventy",
+        "options": [
+          "Thirty",
+          "Sixty",
+          "Forty",
+          "Seventy"
+        ],
+        "correctAnswerFr": "Soixante-dix",
+        "optionsFr": [
+          "Trente",
+          "Soixante",
+          "Quarante",
+          "Soixante-dix"
+        ],
+        "explain": "\"Amashumi ayisikhombisa\" = Seventy.",
+        "explainFr": "« Amashumi ayisikhombisa » = Soixante-dix."
+      },
+      {
+        "id": "zu-k4a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ushukela\" mean?",
+        "questionFr": "Que veut dire « Ushukela » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Shop",
+          "Bread",
+          "Sugar",
+          "Rice"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Boutique",
+          "Pain",
+          "Sucre",
+          "Riz"
+        ],
+        "explain": "\"Ushukela\" = Sugar.",
+        "explainFr": "« Ushukela » = Sucre."
+      },
+      {
+        "id": "zu-k4a6-q9",
+        "type": "multiple-choice",
+        "question": "Mkhulu Ndlovu brought things for the shop and says: \"Amarandi angamashumi amane.\" Pay with R10 notes.",
+        "questionFr": "Mkhulu Ndlovu a livré la boutique et dit : « Amarandi angamashumi amane. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Pay the delivery.",
+        "explainFr": "Paie la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Amarandi angamashumi amane.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "zu-k4a6-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Zulu?",
+        "questionFr": "Comment dit-on « Quarante » en zoulou ?",
+        "correctAnswer": "Amashumi amane",
+        "options": [
+          "Amashumi amathathu",
+          "Amashumi ayisishiyagalombili",
+          "Amashumi ayisithupha",
+          "Amashumi amane"
+        ],
+        "explain": "\"Amashumi amane\" = Forty.",
+        "explainFr": "« Amashumi amane » = Quarante."
+      },
+      {
+        "id": "zu-k4a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ephuzi\" mean?",
+        "questionFr": "Que veut dire « Ephuzi » ?",
+        "correctAnswer": "Yellow (for an in- thing)",
+        "options": [
+          "Red (for an in- thing)",
+          "Cup",
+          "Yellow (for an in- thing)",
+          "White (for an in- thing)"
+        ],
+        "correctAnswerFr": "Jaune (chose en in-)",
+        "optionsFr": [
+          "Rouge (chose en in-)",
+          "Tasse",
+          "Jaune (chose en in-)",
+          "Blanc (chose en in-)"
+        ],
+        "explain": "\"Ephuzi\" = Yellow (for an in- thing).",
+        "explainFr": "« Ephuzi » = Jaune (chose en in-)."
+      },
+      {
+        "id": "zu-k4a6-q12",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Beka amaqanda ebhasikidini.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Beka amaqanda ebhasikidini. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the soap under the bench",
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the oil in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets l'huile dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Beka amaqanda ebhasikidini.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k4a6-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"On top of\" in Zulu?",
+        "questionFr": "Comment dit-on « Sur » en zoulou ?",
+        "correctAnswer": "Phezu kwe-",
+        "options": [
+          "Beka",
+          "Phezu kwe-",
+          "Ngaphansi kwe-",
+          "Ubhasikidi"
+        ],
+        "explain": "\"Phezu kwe-\" = On top of.",
+        "explainFr": "« Phezu kwe- » = Sur."
+      },
+      {
+        "id": "zu-k4a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Emhlophe\" mean?",
+        "questionFr": "Que veut dire « Emhlophe » ?",
+        "correctAnswer": "White (for an in- thing)",
+        "options": [
+          "White (for an in- thing)",
+          "Cup",
+          "Colour",
+          "Yellow (for an in- thing)"
+        ],
+        "correctAnswerFr": "Blanc (chose en in-)",
+        "optionsFr": [
+          "Blanc (chose en in-)",
+          "Tasse",
+          "Couleur",
+          "Jaune (chose en in-)"
+        ],
+        "explain": "\"Emhlophe\" = White (for an in- thing).",
+        "explainFr": "« Emhlophe » = Blanc (chose en in-)."
+      },
+      {
+        "id": "zu-k4a6-q15",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Noshukela wetiye.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Noshukela wetiye. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the bread",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "Sugar for the elder.",
+        "explainFr": "Du sucre pour l'ancien.",
+        "act": {
+          "scene": "shop",
+          "line": "Noshukela wetiye.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k4a6-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Isinkwa\" mean?",
+        "questionFr": "Que veut dire « Isinkwa » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Eggs",
+          "Soap",
+          "Oil",
+          "Bread"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Œufs",
+          "Savon",
+          "Huile",
+          "Pain"
+        ],
+        "explain": "\"Isinkwa\" = Bread.",
+        "explainFr": "« Isinkwa » = Pain."
+      },
+      {
+        "id": "zu-k4a6-q17",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Zulu",
+        "questionFr": "Écris « Trente » en zoulou",
+        "correctAnswer": "Amashumi amathathu",
+        "explain": "\"Amashumi amathathu\" = three tens: thirty.",
+        "explainFr": "« Amashumi amathathu » = trois dizaines : trente."
+      },
+      {
+        "id": "zu-k4a6-q18",
+        "type": "multiple-choice",
+        "question": "Sipho brought things for the shop and says: \"Ngamashumi ayisikhombisa.\" Pay with R10 notes.",
+        "questionFr": "Sipho a livré la boutique et dit : « Ngamashumi ayisikhombisa. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "70",
+        "options": [
+          "60",
+          "70",
+          "80",
+          "90"
+        ],
+        "explain": "Seventy rand.",
+        "explainFr": "Soixante-dix rands.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngamashumi ayisikhombisa.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "zu-k4a6-q19",
+        "type": "type-answer",
+        "question": "Type \"Colour\" in Zulu",
+        "questionFr": "Écris « Couleur » en zoulou",
+        "correctAnswer": "Umbala",
+        "explain": "\"Umbala\" = Colour.",
+        "explainFr": "« Umbala » = Couleur."
+      },
+      {
+        "id": "zu-k4a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Insipho\" mean?",
+        "questionFr": "Que veut dire « Insipho » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Shop",
+          "Sugar",
+          "Rice",
+          "Soap"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Boutique",
+          "Sucre",
+          "Riz",
+          "Savon"
+        ],
+        "explain": "\"Insipho\" = Soap.",
+        "explainFr": "« Insipho » = Savon."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4a-7",
+    "stageId": "zulu-stage-4",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo sesitolo: the shop test",
+    "titleFr": "Isivivinyo sesitolo : l'épreuve de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Isivivinyo sesitolo! Nginike inkomishi emnyama.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Isivivinyo sesitolo! Nginike inkomishi emnyama. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The shop test: the black cup.",
+        "explainFr": "L'épreuve de la boutique : la tasse noire.",
+        "act": {
+          "scene": "shop",
+          "line": "Isivivinyo sesitolo! Nginike inkomishi emnyama.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k4a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Amashumi amahlanu\" mean?",
+        "questionFr": "Que veut dire « Amashumi amahlanu » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Seventy",
+          "Thirty",
+          "Fifty",
+          "Eighty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Soixante-dix",
+          "Trente",
+          "Cinquante",
+          "Quatre-vingts"
+        ],
+        "explain": "\"Amashumi amahlanu\" = Fifty.",
+        "explainFr": "« Amashumi amahlanu » = Cinquante."
+      },
+      {
+        "id": "zu-k4a7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Insipho\" mean?",
+        "questionFr": "Que veut dire « Insipho » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Shop",
+          "Sugar",
+          "Rice",
+          "Soap"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Boutique",
+          "Sucre",
+          "Riz",
+          "Savon"
+        ],
+        "explain": "\"Insipho\" = Soap.",
+        "explainFr": "« Insipho » = Savon."
+      },
+      {
+        "id": "zu-k4a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifty\" in Zulu?",
+        "questionFr": "Comment dit-on « Cinquante » en zoulou ?",
+        "correctAnswer": "Amashumi amahlanu",
+        "options": [
+          "Amashumi amahlanu",
+          "Amashumi amane",
+          "Amashumi ayisishiyagalombili",
+          "Amashumi amathathu"
+        ],
+        "explain": "\"Amashumi amahlanu\" = Fifty.",
+        "explainFr": "« Amashumi amahlanu » = Cinquante."
+      },
+      {
+        "id": "zu-k4a7-m4",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Beka amaqanda ebhasikidini.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Beka amaqanda ebhasikidini. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the soap under the bench",
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the oil in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets l'huile dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Beka amaqanda ebhasikidini.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "zu-k4a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red (for an in- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Rouge (chose en in-) » en zoulou ?",
+        "correctAnswer": "Ebomvu",
+        "options": [
+          "Emhlophe",
+          "Inkomishi",
+          "Umbala",
+          "Ebomvu"
+        ],
+        "explain": "\"-bomvu\" = red; with inkomishi it is ebomvu.",
+        "explainFr": "« -bomvu » = rouge ; avec inkomishi, ça donne ebomvu."
+      },
+      {
+        "id": "zu-k4a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Colour\" in Zulu?",
+        "questionFr": "Comment dit-on « Couleur » en zoulou ?",
+        "correctAnswer": "Umbala",
+        "options": [
+          "Inkomishi",
+          "Ephuzi",
+          "Umbala",
+          "Emhlophe"
+        ],
+        "explain": "\"Umbala\" = Colour.",
+        "explainFr": "« Umbala » = Couleur."
+      },
+      {
+        "id": "zu-k4a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Amashumi ayisishiyagalombili\" mean?",
+        "questionFr": "Que veut dire « Amashumi ayisishiyagalombili » ?",
+        "correctAnswer": "Eighty",
+        "options": [
+          "Eighty",
+          "Sixty",
+          "Fifty",
+          "Seventy"
+        ],
+        "correctAnswerFr": "Quatre-vingts",
+        "optionsFr": [
+          "Quatre-vingts",
+          "Soixante",
+          "Cinquante",
+          "Soixante-dix"
+        ],
+        "explain": "\"Amashumi ayisishiyagalombili\" = Eighty.",
+        "explainFr": "« Amashumi ayisishiyagalombili » = Quatre-vingts."
+      },
+      {
+        "id": "zu-k4a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Emhlophe\" mean?",
+        "questionFr": "Que veut dire « Emhlophe » ?",
+        "correctAnswer": "White (for an in- thing)",
+        "options": [
+          "White (for an in- thing)",
+          "Cup",
+          "Colour",
+          "Yellow (for an in- thing)"
+        ],
+        "correctAnswerFr": "Blanc (chose en in-)",
+        "optionsFr": [
+          "Blanc (chose en in-)",
+          "Tasse",
+          "Couleur",
+          "Jaune (chose en in-)"
+        ],
+        "explain": "\"Emhlophe\" = White (for an in- thing).",
+        "explainFr": "« Emhlophe » = Blanc (chose en in-)."
+      },
+      {
+        "id": "zu-k4a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Zulu?",
+        "questionFr": "Comment dit-on « Panier » en zoulou ?",
+        "correctAnswer": "Ubhasikidi",
+        "options": [
+          "Ibhentshi",
+          "Ngaphansi kwe-",
+          "Ubhasikidi",
+          "Beka"
+        ],
+        "explain": "\"Ubhasikidi\" = Basket.",
+        "explainFr": "« Ubhasikidi » = Panier."
+      },
+      {
+        "id": "zu-k4a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Zulu?",
+        "questionFr": "Comment dit-on « Quarante » en zoulou ?",
+        "correctAnswer": "Amashumi amane",
+        "options": [
+          "Amashumi amathathu",
+          "Amashumi ayisishiyagalombili",
+          "Amashumi ayisithupha",
+          "Amashumi amane"
+        ],
+        "explain": "\"Amashumi amane\" = Forty.",
+        "explainFr": "« Amashumi amane » = Quarante."
+      },
+      {
+        "id": "zu-k4a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Amafutha\" mean?",
+        "questionFr": "Que veut dire « Amafutha » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Bread",
+          "Soap",
+          "Oil",
+          "Shop"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Pain",
+          "Savon",
+          "Huile",
+          "Boutique"
+        ],
+        "explain": "\"Amafutha\" = Oil.",
+        "explainFr": "« Amafutha » = Huile."
+      },
+      {
+        "id": "zu-k4a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Zulu?",
+        "questionFr": "Comment dit-on « Riz » en zoulou ?",
+        "correctAnswer": "Irayisi",
+        "options": [
+          "Ushukela",
+          "Irayisi",
+          "Insipho",
+          "Isitolo"
+        ],
+        "explain": "\"Irayisi\" = Rice.",
+        "explainFr": "« Irayisi » = Riz."
+      },
+      {
+        "id": "zu-k4a7-m13",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Ngicela isinkwa.\"",
+        "questionFr": "Fais ce que demande Sipho : « Ngicela isinkwa. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "First customer: bread.",
+        "explainFr": "Premier client : du pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngicela isinkwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4a7-m14",
+        "type": "multiple-choice",
+        "question": "Why \"inkomishi ebomvu\" but \"isigqoko esibomvu\"?",
+        "questionFr": "Pourquoi « inkomishi ebomvu » mais « isigqoko esibomvu » ?",
+        "correctAnswer": "The colour agrees with the thing",
+        "options": [
+          "The colour agrees with the thing",
+          "One is a mistake",
+          "They are different colours",
+          "It depends on the day"
+        ],
+        "correctAnswerFr": "La couleur s'accorde avec la chose",
+        "optionsFr": [
+          "La couleur s'accorde avec la chose",
+          "L'un est une erreur",
+          "Ce sont des couleurs différentes",
+          "Ça dépend du jour"
+        ],
+        "explain": "Zulu adjectives take the class of the noun: in- things (inkomishi) -> ebomvu; isi- things (isigqoko, a hat) -> esibomvu.",
+        "explainFr": "Les adjectifs zoulous prennent la classe du nom : in- (inkomishi) -> ebomvu ; isi- (isigqoko) -> esibomvu."
+      },
+      {
+        "id": "zu-k4a7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Zulu?",
+        "questionFr": "Comment dit-on « Savon » en zoulou ?",
+        "correctAnswer": "Insipho",
+        "options": [
+          "Amaqanda",
+          "Amafutha",
+          "Isinkwa",
+          "Insipho"
+        ],
+        "explain": "\"Insipho\" = Soap.",
+        "explainFr": "« Insipho » = Savon."
+      },
+      {
+        "id": "zu-k4a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Ngaphakathi\" mean?",
+        "questionFr": "Que veut dire « Ngaphakathi » ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Basket",
+          "Bench",
+          "Put",
+          "Inside"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Panier",
+          "Banc",
+          "Mets",
+          "Dedans"
+        ],
+        "explain": "\"Ngaphakathi\" = Inside.",
+        "explainFr": "« Ngaphakathi » = Dedans."
+      },
+      {
+        "id": "zu-k4a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"On top of\" in Zulu?",
+        "questionFr": "Comment dit-on « Sur » en zoulou ?",
+        "correctAnswer": "Phezu kwe-",
+        "options": [
+          "Beka",
+          "Phezu kwe-",
+          "Ngaphansi kwe-",
+          "Ubhasikidi"
+        ],
+        "explain": "\"Phezu kwe-\" = On top of.",
+        "explainFr": "« Phezu kwe- » = Sur."
+      },
+      {
+        "id": "zu-k4a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Ibhentshi\" mean?",
+        "questionFr": "Que veut dire « Ibhentshi » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Inside",
+          "Bench",
+          "On top of",
+          "Basket"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Dedans",
+          "Banc",
+          "Sur",
+          "Panier"
+        ],
+        "explain": "\"Ibhentshi\" = Bench.",
+        "explainFr": "« Ibhentshi » = Banc."
+      },
+      {
+        "id": "zu-k4a7-q20",
+        "type": "multiple-choice",
+        "question": "Baba Dube: \"Ungumthengisi!\" What are you?",
+        "questionFr": "Baba Dube : « Ungumthengisi ! » Que es-tu ?",
+        "correctAnswer": "A trader",
+        "options": [
+          "A trader",
+          "A teacher",
+          "A farmer",
+          "A guest"
+        ],
+        "correctAnswerFr": "Un commerçant",
+        "optionsFr": [
+          "Un commerçant",
+          "Un enseignant",
+          "Un fermier",
+          "Un invité"
+        ],
+        "explain": "\"Umthengisi\" = one who sells: a trader. Your new title!",
+        "explainFr": "« Umthengisi » = celui qui vend : un commerçant. Ton nouveau titre !"
+      }
+    ]
+  },
+  {
+    "id": "zu-k4b-1",
+    "stageId": "zulu-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ngifuna, angifuni: I want, I don't want",
+    "titleFr": "Ngifuna, angifuni : je veux, je ne veux pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4b1-q1",
+        "type": "multiple-choice",
+        "question": "Baba Dube asks you something. What?",
+        "questionFr": "Baba Dube te demande quelque chose. Quoi ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "Where do you live?",
+          "Who are you?",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Où habites-tu ?",
+          "Qui es-tu ?",
+          "Quel âge as-tu ?"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Siyakwamukela! Ufunani?",
+          "wave": true,
+          "reply": "Ngifuna isinkwa!"
+        }
+      },
+      {
+        "id": "zu-k4b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ngifuna\" mean?",
+        "questionFr": "Que veut dire « Ngifuna » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "I want",
+          "That one",
+          "I don't want",
+          "This one"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Je veux",
+          "Celle-là",
+          "Je ne veux pas",
+          "Celle-ci"
+        ],
+        "explain": "\"Ngifuna\" = I want.",
+        "explainFr": "« Ngifuna » = Je veux."
+      },
+      {
+        "id": "zu-k4b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Angifuni\" mean?",
+        "questionFr": "Que veut dire « Angifuni » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "Thing",
+          "I want",
+          "That one",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Chose",
+          "Je veux",
+          "Celle-là",
+          "Je ne veux pas"
+        ],
+        "explain": "\"A-ngi-fun-i\" = I do not want: a- in front, and -a becomes -i.",
+        "explainFr": "« A-ngi-fun-i » = je ne veux pas : a- devant, et -a devient -i."
+      },
+      {
+        "id": "zu-k4b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ufunani?\" mean?",
+        "questionFr": "Que veut dire « Ufunani? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "This one",
+          "I don't want",
+          "I want",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Celle-ci",
+          "Je ne veux pas",
+          "Je veux",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Ufunani?\" = What do you want?",
+        "explainFr": "« Ufunani? » = Que veux-tu ?"
+      },
+      {
+        "id": "zu-k4b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Ngifuna le, inkomishi emhlophe.\"",
+        "questionFr": "Fais ce que demande Sipho : « Ngifuna le, inkomishi emhlophe. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Le\" = this one.",
+        "explainFr": "« Le » = celle-ci.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngifuna le, inkomishi emhlophe.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Into\" mean?",
+        "questionFr": "Que veut dire « Into » ?",
+        "correctAnswer": "Thing",
+        "options": [
+          "What do you want?",
+          "I don't want",
+          "This one",
+          "Thing"
+        ],
+        "correctAnswerFr": "Chose",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Je ne veux pas",
+          "Celle-ci",
+          "Chose"
+        ],
+        "explain": "\"Into\" = Thing.",
+        "explainFr": "« Into » = Chose."
+      },
+      {
+        "id": "zu-k4b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Le\" mean?",
+        "questionFr": "Que veut dire « Le » ?",
+        "correctAnswer": "This one",
+        "options": [
+          "Thing",
+          "This one",
+          "I want",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Celle-ci",
+        "optionsFr": [
+          "Chose",
+          "Celle-ci",
+          "Je veux",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Le\" = This one.",
+        "explainFr": "« Le » = Celle-ci."
+      },
+      {
+        "id": "zu-k4b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Leya\" mean?",
+        "questionFr": "Que veut dire « Leya » ?",
+        "correctAnswer": "That one",
+        "options": [
+          "That one",
+          "This one",
+          "Thing",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Celle-là",
+        "optionsFr": [
+          "Celle-là",
+          "Celle-ci",
+          "Chose",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Leya\" = That one.",
+        "explainFr": "« Leya » = Celle-là."
+      },
+      {
+        "id": "zu-k4b1-q9",
+        "type": "multiple-choice",
+        "question": "Sipho: \"Angifuni itiye, ngifuna amanzi.\" What does he want?",
+        "questionFr": "Sipho : « Angifuni itiye, ngifuna amanzi. » Que veut-il ?",
+        "correctAnswer": "Water, not tea",
+        "options": [
+          "Water, not tea",
+          "Tea, not water",
+          "Both",
+          "Nothing"
+        ],
+        "correctAnswerFr": "De l'eau, pas de thé",
+        "optionsFr": [
+          "De l'eau, pas de thé",
+          "Du thé, pas d'eau",
+          "Les deux",
+          "Rien"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Angifuni itiye, ngifuna amanzi."
+        }
+      },
+      {
+        "id": "zu-k4b1-q10",
+        "type": "type-answer",
+        "question": "Type \"I want\" in Zulu",
+        "questionFr": "Écris « Je veux » en zoulou",
+        "correctAnswer": "Ngifuna",
+        "explain": "\"Ngifuna\" = I want.",
+        "explainFr": "« Ngifuna » = Je veux."
+      },
+      {
+        "id": "zu-k4b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"This one\" in Zulu?",
+        "questionFr": "Comment dit-on « Celle-ci » en zoulou ?",
+        "correctAnswer": "Le",
+        "options": [
+          "Le",
+          "Ngifuna",
+          "Ufunani?",
+          "Into"
+        ],
+        "explain": "\"Le\" = This one.",
+        "explainFr": "« Le » = Celle-ci."
+      },
+      {
+        "id": "zu-k4b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thing\" in Zulu?",
+        "questionFr": "Comment dit-on « Chose » en zoulou ?",
+        "correctAnswer": "Into",
+        "options": [
+          "Angifuni",
+          "Ngifuna",
+          "Leya",
+          "Into"
+        ],
+        "explain": "\"Into\" = Thing.",
+        "explainFr": "« Into » = Chose."
+      },
+      {
+        "id": "zu-k4b1-q13",
+        "type": "type-answer",
+        "question": "Tell Baba Dube: I want bread.",
+        "questionFr": "Dis à Baba Dube : je veux du pain.",
+        "correctAnswer": "Ngifuna isinkwa"
+      },
+      {
+        "id": "zu-k4b1-q14",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Zulu",
+        "questionFr": "Écris « Que veux-tu ? » en zoulou",
+        "correctAnswer": "Ufunani",
+        "explain": "\"Ufunani?\" = What do you want?",
+        "explainFr": "« Ufunani? » = Que veux-tu ?"
+      },
+      {
+        "id": "zu-k4b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Zulu?",
+        "questionFr": "Comment dit-on « Je veux » en zoulou ?",
+        "correctAnswer": "Ngifuna",
+        "options": [
+          "Ngifuna",
+          "Into",
+          "Le",
+          "Angifuni"
+        ],
+        "explain": "\"Ngifuna\" = I want.",
+        "explainFr": "« Ngifuna » = Je veux."
+      },
+      {
+        "id": "zu-k4b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Zulu?",
+        "questionFr": "Comment dit-on « Que veux-tu ? » en zoulou ?",
+        "correctAnswer": "Ufunani?",
+        "options": [
+          "Angifuni",
+          "Into",
+          "Ufunani?",
+          "Leya"
+        ],
+        "explain": "\"Ufunani?\" = What do you want?",
+        "explainFr": "« Ufunani? » = Que veux-tu ?"
+      },
+      {
+        "id": "zu-k4b1-q17",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Angifuni isinkwa. Ngifuna amaqanda.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Angifuni isinkwa. Ngifuna amaqanda. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Not bread: eggs!",
+        "explainFr": "Pas de pain : des œufs !",
+        "act": {
+          "scene": "shop",
+          "line": "Angifuni isinkwa. Ngifuna amaqanda.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k4b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Zulu?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en zoulou ?",
+        "correctAnswer": "Angifuni",
+        "options": [
+          "Ngifuna",
+          "Angifuni",
+          "Into",
+          "Ufunani?"
+        ],
+        "explain": "\"A-ngi-fun-i\" = I do not want: a- in front, and -a becomes -i.",
+        "explainFr": "« A-ngi-fun-i » = je ne veux pas : a- devant, et -a devient -i."
+      },
+      {
+        "id": "zu-k4b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"That one\" in Zulu?",
+        "questionFr": "Comment dit-on « Celle-là » en zoulou ?",
+        "correctAnswer": "Leya",
+        "options": [
+          "Le",
+          "Ufunani?",
+          "Leya",
+          "Into"
+        ],
+        "explain": "\"Leya\" = That one.",
+        "explainFr": "« Leya » = Celle-là."
+      },
+      {
+        "id": "zu-k4b1-q20",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Zulu",
+        "questionFr": "Écris « Je ne veux pas » en zoulou",
+        "correctAnswer": "Angifuni",
+        "explain": "\"A-ngi-fun-i\" = I do not want: a- in front, and -a becomes -i.",
+        "explainFr": "« A-ngi-fun-i » = je ne veux pas : a- devant, et -a devient -i."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4b-2",
+    "stageId": "zulu-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Nginemali, anginamali: I have, I don't have",
+    "titleFr": "Nginemali, anginamali : j'ai, je n'ai pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4b2-q1",
+        "type": "multiple-choice",
+        "question": "Sipho: \"Nginamarandi ayishumi kuphela.\" How much does he have?",
+        "questionFr": "Sipho : « Nginamarandi ayishumi kuphela. » Combien a-t-il ?",
+        "correctAnswer": "Only R10",
+        "options": [
+          "Only R10",
+          "R100",
+          "Nothing",
+          "R20"
+        ],
+        "correctAnswerFr": "Seulement 10 rands",
+        "optionsFr": [
+          "Seulement 10 rands",
+          "100 rands",
+          "Rien",
+          "20 rands"
+        ],
+        "explain": "\"Ngina-\" = I have, \"kuphela\" = only.",
+        "explainFr": "« Ngina- » = j'ai, « kuphela » = seulement.",
+        "talk": {
+          "who": "ugo",
+          "line": "Nginamarandi ayishumi kuphela."
+        }
+      },
+      {
+        "id": "zu-k4b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nginemali\" mean?",
+        "questionFr": "Que veut dire « Nginemali » ?",
+        "correctAnswer": "I have money",
+        "options": [
+          "Do you have a pen?",
+          "My, mine (in- thing)",
+          "I have money",
+          "Your, yours (in- thing)"
+        ],
+        "correctAnswerFr": "J'ai de l'argent",
+        "optionsFr": [
+          "As-tu un stylo ?",
+          "Mon, le mien (chose en in-)",
+          "J'ai de l'argent",
+          "Ton, le tien (chose en in-)"
+        ],
+        "explain": "\"Ngi-na-imali\" = I have money: na = with, have.",
+        "explainFr": "« Ngi-na-imali » = j'ai de l'argent : na = avec, avoir."
+      },
+      {
+        "id": "zu-k4b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Anginamali\" mean?",
+        "questionFr": "Que veut dire « Anginamali » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "I don't have money",
+          "Your, yours (in- thing)",
+          "My, mine (in- thing)",
+          "I have money"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Ton, le tien (chose en in-)",
+          "Mon, le mien (chose en in-)",
+          "J'ai de l'argent"
+        ],
+        "explain": "\"Anginamali\" = I don't have money.",
+        "explainFr": "« Anginamali » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "zu-k4b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Unepeni?\" mean?",
+        "questionFr": "Que veut dire « Unepeni? » ?",
+        "correctAnswer": "Do you have a pen?",
+        "options": [
+          "My, mine (in- thing)",
+          "I don't have money",
+          "Do you have a pen?",
+          "Your, yours (in- thing)"
+        ],
+        "correctAnswerFr": "As-tu un stylo ?",
+        "optionsFr": [
+          "Mon, le mien (chose en in-)",
+          "Je n'ai pas d'argent",
+          "As-tu un stylo ?",
+          "Ton, le tien (chose en in-)"
+        ],
+        "explain": "\"Unepeni?\" = Do you have a pen?",
+        "explainFr": "« Unepeni? » = As-tu un stylo ?"
+      },
+      {
+        "id": "zu-k4b2-q5",
+        "type": "multiple-choice",
+        "question": "Nomsa asks \"Unepeni?\" You have none. What do you answer?",
+        "questionFr": "Nomsa demande « Unepeni ? » Tu n'en as pas. Que réponds-tu ?",
+        "correctAnswer": "Cha, anginalo",
+        "options": [
+          "Cha, anginalo",
+          "Yebo, nginalo",
+          "Ngiyabonga",
+          "Siyakwamukela"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Unepeni?"
+        }
+      },
+      {
+        "id": "zu-k4b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Anginalo\" mean?",
+        "questionFr": "Que veut dire « Anginalo » ?",
+        "correctAnswer": "I don't have it",
+        "options": [
+          "I have money",
+          "My, mine (in- thing)",
+          "Your, yours (in- thing)",
+          "I don't have it"
+        ],
+        "correctAnswerFr": "Je ne l'ai pas",
+        "optionsFr": [
+          "J'ai de l'argent",
+          "Mon, le mien (chose en in-)",
+          "Ton, le tien (chose en in-)",
+          "Je ne l'ai pas"
+        ],
+        "explain": "\"Anginalo\" = I do not have it (for an i- thing like ipeni).",
+        "explainFr": "« Anginalo » = je ne l'ai pas."
+      },
+      {
+        "id": "zu-k4b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yami\" mean?",
+        "questionFr": "Que veut dire « Yami » ?",
+        "correctAnswer": "My, mine (in- thing)",
+        "options": [
+          "I don't have it",
+          "I have money",
+          "My, mine (in- thing)",
+          "Your, yours (in- thing)"
+        ],
+        "correctAnswerFr": "Mon, le mien (chose en in-)",
+        "optionsFr": [
+          "Je ne l'ai pas",
+          "J'ai de l'argent",
+          "Mon, le mien (chose en in-)",
+          "Ton, le tien (chose en in-)"
+        ],
+        "explain": "\"Inkomishi yami\" = my cup; \"yakho\" = your.",
+        "explainFr": "« Inkomishi yami » = ma tasse ; « yakho » = ta."
+      },
+      {
+        "id": "zu-k4b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yakho\" mean?",
+        "questionFr": "Que veut dire « Yakho » ?",
+        "correctAnswer": "Your, yours (in- thing)",
+        "options": [
+          "I don't have money",
+          "Your, yours (in- thing)",
+          "My, mine (in- thing)",
+          "I don't have it"
+        ],
+        "correctAnswerFr": "Ton, le tien (chose en in-)",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Ton, le tien (chose en in-)",
+          "Mon, le mien (chose en in-)",
+          "Je ne l'ai pas"
+        ],
+        "explain": "\"Yakho\" = Your, yours (in- thing).",
+        "explainFr": "« Yakho » = Ton, le tien (chose en in-)."
+      },
+      {
+        "id": "zu-k4b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Inkomishi yami iphuzi.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Inkomishi yami iphuzi. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Inkomishi yami\" = my cup: give her the yellow one.",
+        "explainFr": "« Inkomishi yami » = ma tasse : donne-lui la jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Inkomishi yami iphuzi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4b2-q10",
+        "type": "type-answer",
+        "question": "Type \"I don't have money\" in Zulu",
+        "questionFr": "Écris « Je n'ai pas d'argent » en zoulou",
+        "correctAnswer": "Anginamali",
+        "explain": "\"Anginamali\" = I don't have money.",
+        "explainFr": "« Anginamali » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "zu-k4b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Your, yours (in- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Ton, le tien (chose en in-) » en zoulou ?",
+        "correctAnswer": "Yakho",
+        "options": [
+          "Unepeni?",
+          "Yami",
+          "Nginemali",
+          "Yakho"
+        ],
+        "explain": "\"Yakho\" = Your, yours (in- thing).",
+        "explainFr": "« Yakho » = Ton, le tien (chose en in-)."
+      },
+      {
+        "id": "zu-k4b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pen?\" in Zulu",
+        "questionFr": "Écris « As-tu un stylo ? » en zoulou",
+        "correctAnswer": "Unepeni",
+        "explain": "\"Unepeni?\" = Do you have a pen?",
+        "explainFr": "« Unepeni? » = As-tu un stylo ?"
+      },
+      {
+        "id": "zu-k4b2-q13",
+        "type": "multiple-choice",
+        "question": "Is this cup mine or yours? Sipho says \"Le yeyakho.\" Whose is it?",
+        "questionFr": "Cette tasse est à qui ? Sipho dit « Le yeyakho. » À qui est-elle ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "His",
+          "Baba Dube's",
+          "Nobody's"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "À lui",
+          "À Baba Dube",
+          "À personne"
+        ]
+      },
+      {
+        "id": "zu-k4b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Zulu?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en zoulou ?",
+        "correctAnswer": "Nginemali",
+        "options": [
+          "Unepeni?",
+          "Anginalo",
+          "Nginemali",
+          "Anginamali"
+        ],
+        "explain": "\"Ngi-na-imali\" = I have money: na = with, have.",
+        "explainFr": "« Ngi-na-imali » = j'ai de l'argent : na = avec, avoir."
+      },
+      {
+        "id": "zu-k4b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have it\" in Zulu?",
+        "questionFr": "Comment dit-on « Je ne l'ai pas » en zoulou ?",
+        "correctAnswer": "Anginalo",
+        "options": [
+          "Anginamali",
+          "Anginalo",
+          "Yakho",
+          "Yami"
+        ],
+        "explain": "\"Anginalo\" = I do not have it (for an i- thing like ipeni).",
+        "explainFr": "« Anginalo » = je ne l'ai pas."
+      },
+      {
+        "id": "zu-k4b2-q16",
+        "type": "type-answer",
+        "question": "Type \"I have money\" in Zulu",
+        "questionFr": "Écris « J'ai de l'argent » en zoulou",
+        "correctAnswer": "Nginemali",
+        "explain": "\"Ngi-na-imali\" = I have money: na = with, have.",
+        "explainFr": "« Ngi-na-imali » = j'ai de l'argent : na = avec, avoir."
+      },
+      {
+        "id": "zu-k4b2-q17",
+        "type": "type-answer",
+        "question": "Say: I have money.",
+        "questionFr": "Dis : j'ai de l'argent.",
+        "correctAnswer": "Nginemali"
+      },
+      {
+        "id": "zu-k4b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"My, mine (in- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Mon, le mien (chose en in-) » en zoulou ?",
+        "correctAnswer": "Yami",
+        "options": [
+          "Yami",
+          "Unepeni?",
+          "Nginemali",
+          "Anginalo"
+        ],
+        "explain": "\"Inkomishi yami\" = my cup; \"yakho\" = your.",
+        "explainFr": "« Inkomishi yami » = ma tasse ; « yakho » = ta."
+      },
+      {
+        "id": "zu-k4b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you have a pen?\" in Zulu?",
+        "questionFr": "Comment dit-on « As-tu un stylo ? » en zoulou ?",
+        "correctAnswer": "Unepeni?",
+        "options": [
+          "Nginemali",
+          "Yami",
+          "Unepeni?",
+          "Anginamali"
+        ],
+        "explain": "\"Unepeni?\" = Do you have a pen?",
+        "explainFr": "« Unepeni? » = As-tu un stylo ?"
+      },
+      {
+        "id": "zu-k4b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have money\" in Zulu?",
+        "questionFr": "Comment dit-on « Je n'ai pas d'argent » en zoulou ?",
+        "correctAnswer": "Anginamali",
+        "options": [
+          "Anginalo",
+          "Nginemali",
+          "Anginamali",
+          "Yami"
+        ],
+        "explain": "\"Anginamali\" = I don't have money.",
+        "explainFr": "« Anginamali » = Je n'ai pas d'argent."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4b-3",
+    "stageId": "zulu-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Thenga, thengisa: buying and selling",
+    "titleFr": "Thenga, thengisa : acheter et vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4b3-q1",
+        "type": "multiple-choice",
+        "question": "Baba Dube: \"Ngithengisa isinkwa namaqanda.\" What does he do?",
+        "questionFr": "Baba Dube : « Ngithengisa isinkwa namaqanda. » Que fait-il ?",
+        "correctAnswer": "He sells bread and eggs",
+        "options": [
+          "He sells bread and eggs",
+          "He buys bread and eggs",
+          "He eats bread and eggs",
+          "He cooks bread"
+        ],
+        "correctAnswerFr": "Il vend du pain et des œufs",
+        "optionsFr": [
+          "Il vend du pain et des œufs",
+          "Il achète du pain et des œufs",
+          "Il mange du pain et des œufs",
+          "Il cuit du pain"
+        ]
+      },
+      {
+        "id": "zu-k4b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Thenga\" mean?",
+        "questionFr": "Que veut dire « Thenga » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "I sell",
+          "Buy",
+          "I am buying",
+          "Customer"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "Je vends",
+          "Acheter",
+          "J'achète",
+          "Client"
+        ],
+        "explain": "\"Thenga\" = Buy.",
+        "explainFr": "« Thenga » = Acheter."
+      },
+      {
+        "id": "zu-k4b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Thengisa\" mean?",
+        "questionFr": "Que veut dire « Thengisa » ?",
+        "correctAnswer": "Sell",
+        "options": [
+          "I am buying",
+          "Sell",
+          "Customer",
+          "Change (money)"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "J'achète",
+          "Vendre",
+          "Client",
+          "Monnaie"
+        ],
+        "explain": "\"Thengisa\" = make buy: sell. Umthengisi = seller.",
+        "explainFr": "« Thengisa » = faire acheter : vendre. Umthengisi = vendeur."
+      },
+      {
+        "id": "zu-k4b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ngithengisa\" mean?",
+        "questionFr": "Que veut dire « Ngithengisa » ?",
+        "correctAnswer": "I sell",
+        "options": [
+          "I sell",
+          "Sell",
+          "Buy",
+          "I am buying"
+        ],
+        "correctAnswerFr": "Je vends",
+        "optionsFr": [
+          "Je vends",
+          "Vendre",
+          "Acheter",
+          "J'achète"
+        ],
+        "explain": "\"Ngithengisa\" = I sell.",
+        "explainFr": "« Ngithengisa » = Je vends."
+      },
+      {
+        "id": "zu-k4b3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Ngiyathenga insipho.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Ngiyathenga insipho. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "She is buying soap.",
+        "explainFr": "Elle achète du savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngiyathenga insipho.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ngiyathenga\" mean?",
+        "questionFr": "Que veut dire « Ngiyathenga » ?",
+        "correctAnswer": "I am buying",
+        "options": [
+          "I am buying",
+          "Change (money)",
+          "Sell",
+          "Buy"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "J'achète",
+          "Monnaie",
+          "Vendre",
+          "Acheter"
+        ],
+        "explain": "\"Ngiyathenga\" = I am buying.",
+        "explainFr": "« Ngiyathenga » = J'achète."
+      },
+      {
+        "id": "zu-k4b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhasimende\" mean?",
+        "questionFr": "Que veut dire « Ikhasimende » ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Sell",
+          "I sell",
+          "I am buying",
+          "Customer"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Vendre",
+          "Je vends",
+          "J'achète",
+          "Client"
+        ],
+        "explain": "\"Ikhasimende\" = Customer.",
+        "explainFr": "« Ikhasimende » = Client."
+      },
+      {
+        "id": "zu-k4b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ushintshi\" mean?",
+        "questionFr": "Que veut dire « Ushintshi » ?",
+        "correctAnswer": "Change (money)",
+        "options": [
+          "Change (money)",
+          "Customer",
+          "Sell",
+          "Buy"
+        ],
+        "correctAnswerFr": "Monnaie",
+        "optionsFr": [
+          "Monnaie",
+          "Client",
+          "Vendre",
+          "Acheter"
+        ],
+        "explain": "\"Ushintshi\" from English \"change\".",
+        "explainFr": "« Ushintshi » vient de l'anglais « change »."
+      },
+      {
+        "id": "zu-k4b3-q9",
+        "type": "multiple-choice",
+        "question": "A ikhasimende comes in. Who is it?",
+        "questionFr": "Un ikhasimende entre. Qui est-ce ?",
+        "correctAnswer": "A customer",
+        "options": [
+          "A customer",
+          "A teacher",
+          "A thief",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un client",
+        "optionsFr": [
+          "Un client",
+          "Un enseignant",
+          "Un voleur",
+          "Un tambourineur"
+        ]
+      },
+      {
+        "id": "zu-k4b3-q10",
+        "type": "type-answer",
+        "question": "Type \"Buy\" in Zulu",
+        "questionFr": "Écris « Acheter » en zoulou",
+        "correctAnswer": "Thenga",
+        "explain": "\"Thenga\" = Buy.",
+        "explainFr": "« Thenga » = Acheter."
+      },
+      {
+        "id": "zu-k4b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I sell\" in Zulu?",
+        "questionFr": "Comment dit-on « Je vends » en zoulou ?",
+        "correctAnswer": "Ngithengisa",
+        "options": [
+          "Thengisa",
+          "Ikhasimende",
+          "Ushintshi",
+          "Ngithengisa"
+        ],
+        "explain": "\"Ngithengisa\" = I sell.",
+        "explainFr": "« Ngithengisa » = Je vends."
+      },
+      {
+        "id": "zu-k4b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am buying\" in Zulu?",
+        "questionFr": "Comment dit-on « J'achète » en zoulou ?",
+        "correctAnswer": "Ngiyathenga",
+        "options": [
+          "Ngithengisa",
+          "Ngiyathenga",
+          "Thengisa",
+          "Ushintshi"
+        ],
+        "explain": "\"Ngiyathenga\" = I am buying.",
+        "explainFr": "« Ngiyathenga » = J'achète."
+      },
+      {
+        "id": "zu-k4b3-q13",
+        "type": "multiple-choice",
+        "question": "Sipho pays R50 for R40 of bread. What does he ask?",
+        "questionFr": "Sipho paie 50 rands pour 40 rands de pain. Que demande-t-il ?",
+        "correctAnswer": "Ushintshi wami?",
+        "options": [
+          "Ushintshi wami?",
+          "Ekhaya?",
+          "Unjani?",
+          "Sala kahle?"
+        ],
+        "explain": "\"Ushintshi wami?\" = my change? He should get R10 back.",
+        "explainFr": "« Ushintshi wami ? » = ma monnaie ? Il doit recevoir 10 rands."
+      },
+      {
+        "id": "zu-k4b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sell\" in Zulu?",
+        "questionFr": "Comment dit-on « Vendre » en zoulou ?",
+        "correctAnswer": "Thengisa",
+        "options": [
+          "Thenga",
+          "Thengisa",
+          "Ngiyathenga",
+          "Ushintshi"
+        ],
+        "explain": "\"Thengisa\" = make buy: sell. Umthengisi = seller.",
+        "explainFr": "« Thengisa » = faire acheter : vendre. Umthengisi = vendeur."
+      },
+      {
+        "id": "zu-k4b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change (money)\" in Zulu?",
+        "questionFr": "Comment dit-on « Monnaie » en zoulou ?",
+        "correctAnswer": "Ushintshi",
+        "options": [
+          "Ngithengisa",
+          "Thenga",
+          "Thengisa",
+          "Ushintshi"
+        ],
+        "explain": "\"Ushintshi\" from English \"change\".",
+        "explainFr": "« Ushintshi » vient de l'anglais « change »."
+      },
+      {
+        "id": "zu-k4b3-q16",
+        "type": "type-answer",
+        "question": "Type \"Sell\" in Zulu",
+        "questionFr": "Écris « Vendre » en zoulou",
+        "correctAnswer": "Thengisa",
+        "explain": "\"Thengisa\" = make buy: sell. Umthengisi = seller.",
+        "explainFr": "« Thengisa » = faire acheter : vendre. Umthengisi = vendeur."
+      },
+      {
+        "id": "zu-k4b3-q17",
+        "type": "multiple-choice",
+        "question": "Mkhulu Ndlovu brought things for the shop and says: \"Ngamarandi angamashumi amathathu.\" Pay with R10 notes.",
+        "questionFr": "Mkhulu Ndlovu a livré la boutique et dit : « Ngamarandi angamashumi amathathu. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for what you bought.",
+        "explainFr": "Paie ce que tu as acheté.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngamarandi angamashumi amathathu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "zu-k4b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer\" in Zulu?",
+        "questionFr": "Comment dit-on « Client » en zoulou ?",
+        "correctAnswer": "Ikhasimende",
+        "options": [
+          "Ikhasimende",
+          "Thenga",
+          "Thengisa",
+          "Ngithengisa"
+        ],
+        "explain": "\"Ikhasimende\" = Customer.",
+        "explainFr": "« Ikhasimende » = Client."
+      },
+      {
+        "id": "zu-k4b3-q19",
+        "type": "type-answer",
+        "question": "Type \"I sell\" in Zulu",
+        "questionFr": "Écris « Je vends » en zoulou",
+        "correctAnswer": "Ngithengisa",
+        "explain": "\"Ngithengisa\" = I sell.",
+        "explainFr": "« Ngithengisa » = Je vends."
+      },
+      {
+        "id": "zu-k4b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Zulu?",
+        "questionFr": "Comment dit-on « Acheter » en zoulou ?",
+        "correctAnswer": "Thenga",
+        "options": [
+          "Ikhasimende",
+          "Ngithengisa",
+          "Thenga",
+          "Thengisa"
+        ],
+        "explain": "\"Thenga\" = Buy.",
+        "explainFr": "« Thenga » = Acheter."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4b-4",
+    "stageId": "zulu-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ikhona? Akukho! Is there any?",
+    "titleFr": "Ikhona ? Akukho ! Il y en a ?",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4b4-q1",
+        "type": "multiple-choice",
+        "question": "\"Isinkwa sikhona?\" \"Yebo, sikhona.\" Is there bread?",
+        "questionFr": "« Isinkwa sikhona ? » « Yebo, sikhona. » Y a-t-il du pain ?",
+        "correctAnswer": "Yes, there is",
+        "options": [
+          "Yes, there is",
+          "No, there is not",
+          "It is finished",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Oui, il y en a",
+        "optionsFr": [
+          "Oui, il y en a",
+          "Non, il n'y en a pas",
+          "C'est fini",
+          "Demain"
+        ],
+        "explain": "\"-khona\" = it is there; it takes the thing's class: isinkwa sikhona, inkomishi ikhona.",
+        "explainFr": "« -khona » = il y en a ; il prend la classe : isinkwa sikhona, inkomishi ikhona."
+      },
+      {
+        "id": "zu-k4b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhona\" mean?",
+        "questionFr": "Que veut dire « Ikhona » ?",
+        "correctAnswer": "It is there, there is",
+        "options": [
+          "Problem",
+          "It's finished",
+          "It is there, there is",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Il y en a",
+        "optionsFr": [
+          "Problème",
+          "C'est fini",
+          "Il y en a",
+          "Demain"
+        ],
+        "explain": "\"Ikhona\" = It is there, there is.",
+        "explainFr": "« Ikhona » = Il y en a."
+      },
+      {
+        "id": "zu-k4b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Akukho\" mean?",
+        "questionFr": "Que veut dire « Akukho » ?",
+        "correctAnswer": "There is none",
+        "options": [
+          "There is none",
+          "Problem",
+          "It is there, there is",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Il n'y en a pas",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "Problème",
+          "Il y en a",
+          "Demain"
+        ],
+        "explain": "\"Akukho\" = There is none.",
+        "explainFr": "« Akukho » = Il n'y en a pas."
+      },
+      {
+        "id": "zu-k4b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kuphelile\" mean?",
+        "questionFr": "Que veut dire « Kuphelile » ?",
+        "correctAnswer": "It's finished",
+        "options": [
+          "Tomorrow",
+          "There is none",
+          "It is there, there is",
+          "It's finished"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "Demain",
+          "Il n'y en a pas",
+          "Il y en a",
+          "C'est fini"
+        ],
+        "explain": "\"Kuphelile\" = it is finished, sold out.",
+        "explainFr": "« Kuphelile » = c'est fini, épuisé."
+      },
+      {
+        "id": "zu-k4b4-q5",
+        "type": "multiple-choice",
+        "question": "Baba Dube: \"Ushukela uphelile.\" What happened to the sugar?",
+        "questionFr": "Baba Dube : « Ushukela uphelile. » Qu'est-il arrivé au sucre ?",
+        "correctAnswer": "It's sold out",
+        "options": [
+          "It's sold out",
+          "It's new",
+          "It's cheap",
+          "It's in the basket"
+        ],
+        "correctAnswerFr": "Il est épuisé",
+        "optionsFr": [
+          "Il est épuisé",
+          "Il est neuf",
+          "Il est bon marché",
+          "Il est dans le panier"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Uxolo, ushukela uphelile. Uzofika kusasa."
+        }
+      },
+      {
+        "id": "zu-k4b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Okwamanje\" mean?",
+        "questionFr": "Que veut dire « Okwamanje » ?",
+        "correctAnswer": "For now",
+        "options": [
+          "For now",
+          "It's finished",
+          "Tomorrow",
+          "It is there, there is"
+        ],
+        "correctAnswerFr": "Pour le moment",
+        "optionsFr": [
+          "Pour le moment",
+          "C'est fini",
+          "Demain",
+          "Il y en a"
+        ],
+        "explain": "\"Okwamanje\" = For now.",
+        "explainFr": "« Okwamanje » = Pour le moment."
+      },
+      {
+        "id": "zu-k4b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kusasa\" mean?",
+        "questionFr": "Que veut dire « Kusasa » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "For now",
+          "It is there, there is",
+          "Problem",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Pour le moment",
+          "Il y en a",
+          "Problème",
+          "Demain"
+        ],
+        "explain": "\"Kusasa\" = Tomorrow.",
+        "explainFr": "« Kusasa » = Demain."
+      },
+      {
+        "id": "zu-k4b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Inkinga\" mean?",
+        "questionFr": "Que veut dire « Inkinga » ?",
+        "correctAnswer": "Problem",
+        "options": [
+          "Tomorrow",
+          "Problem",
+          "It's finished",
+          "It is there, there is"
+        ],
+        "correctAnswerFr": "Problème",
+        "optionsFr": [
+          "Demain",
+          "Problème",
+          "C'est fini",
+          "Il y en a"
+        ],
+        "explain": "\"Akukho nkinga\" = no problem.",
+        "explainFr": "« Akukho nkinga » = pas de problème."
+      },
+      {
+        "id": "zu-k4b4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Amafutha akhona? Ngiwanike.\"",
+        "questionFr": "Fais ce que demande Sipho : « Amafutha akhona? Ngiwanike. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Is there oil? Give it.",
+        "explainFr": "Il y a de l'huile ? Donne-la.",
+        "act": {
+          "scene": "shop",
+          "line": "Amafutha akhona? Ngiwanike.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4b4-q10",
+        "type": "type-answer",
+        "question": "Type \"There is none\" in Zulu",
+        "questionFr": "Écris « Il n'y en a pas » en zoulou",
+        "correctAnswer": "Akukho",
+        "explain": "\"Akukho\" = There is none.",
+        "explainFr": "« Akukho » = Il n'y en a pas."
+      },
+      {
+        "id": "zu-k4b4-q11",
+        "type": "type-answer",
+        "question": "Type \"It is there, there is\" in Zulu",
+        "questionFr": "Écris « Il y en a » en zoulou",
+        "correctAnswer": "Ikhona",
+        "explain": "\"Ikhona\" = It is there, there is.",
+        "explainFr": "« Ikhona » = Il y en a."
+      },
+      {
+        "id": "zu-k4b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is there, there is\" in Zulu?",
+        "questionFr": "Comment dit-on « Il y en a » en zoulou ?",
+        "correctAnswer": "Ikhona",
+        "options": [
+          "Kusasa",
+          "Ikhona",
+          "Inkinga",
+          "Akukho"
+        ],
+        "explain": "\"Ikhona\" = It is there, there is.",
+        "explainFr": "« Ikhona » = Il y en a."
+      },
+      {
+        "id": "zu-k4b4-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Akukho nkinga\" mean?",
+        "questionFr": "Que veut dire « Akukho nkinga » ?",
+        "correctAnswer": "No problem",
+        "options": [
+          "No problem",
+          "Good morning",
+          "Very expensive",
+          "Come back"
+        ],
+        "correctAnswerFr": "Pas de problème",
+        "optionsFr": [
+          "Pas de problème",
+          "Bonjour",
+          "Très cher",
+          "Reviens"
+        ]
+      },
+      {
+        "id": "zu-k4b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Problem\" in Zulu?",
+        "questionFr": "Comment dit-on « Problème » en zoulou ?",
+        "correctAnswer": "Inkinga",
+        "options": [
+          "Kusasa",
+          "Kuphelile",
+          "Inkinga",
+          "Akukho"
+        ],
+        "explain": "\"Akukho nkinga\" = no problem.",
+        "explainFr": "« Akukho nkinga » = pas de problème."
+      },
+      {
+        "id": "zu-k4b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"For now\" in Zulu?",
+        "questionFr": "Comment dit-on « Pour le moment » en zoulou ?",
+        "correctAnswer": "Okwamanje",
+        "options": [
+          "Kuphelile",
+          "Inkinga",
+          "Okwamanje",
+          "Ikhona"
+        ],
+        "explain": "\"Okwamanje\" = For now.",
+        "explainFr": "« Okwamanje » = Pour le moment."
+      },
+      {
+        "id": "zu-k4b4-q16",
+        "type": "type-answer",
+        "question": "Type \"It's finished\" in Zulu",
+        "questionFr": "Écris « C'est fini » en zoulou",
+        "correctAnswer": "Kuphelile",
+        "explain": "\"Kuphelile\" = it is finished, sold out.",
+        "explainFr": "« Kuphelile » = c'est fini, épuisé."
+      },
+      {
+        "id": "zu-k4b4-q17",
+        "type": "multiple-choice",
+        "question": "\"Amaqanda awakafiki.\" Are the eggs here?",
+        "questionFr": "« Amaqanda awakafiki. » Les œufs sont-ils là ?",
+        "correctAnswer": "Not yet",
+        "options": [
+          "Not yet",
+          "Yes, all of them",
+          "They broke",
+          "They are sold"
+        ],
+        "correctAnswerFr": "Pas encore",
+        "optionsFr": [
+          "Pas encore",
+          "Oui, tous",
+          "Ils sont cassés",
+          "Ils sont vendus"
+        ],
+        "explain": "\"Awakafiki\" = they have not arrived yet.",
+        "explainFr": "« Awakafiki » = ils ne sont pas encore arrivés."
+      },
+      {
+        "id": "zu-k4b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is none\" in Zulu?",
+        "questionFr": "Comment dit-on « Il n'y en a pas » en zoulou ?",
+        "correctAnswer": "Akukho",
+        "options": [
+          "Okwamanje",
+          "Kuphelile",
+          "Kusasa",
+          "Akukho"
+        ],
+        "explain": "\"Akukho\" = There is none.",
+        "explainFr": "« Akukho » = Il n'y en a pas."
+      },
+      {
+        "id": "zu-k4b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It's finished\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est fini » en zoulou ?",
+        "correctAnswer": "Kuphelile",
+        "options": [
+          "Kusasa",
+          "Akukho",
+          "Okwamanje",
+          "Kuphelile"
+        ],
+        "explain": "\"Kuphelile\" = it is finished, sold out.",
+        "explainFr": "« Kuphelile » = c'est fini, épuisé."
+      },
+      {
+        "id": "zu-k4b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Zulu?",
+        "questionFr": "Comment dit-on « Demain » en zoulou ?",
+        "correctAnswer": "Kusasa",
+        "options": [
+          "Kuphelile",
+          "Inkinga",
+          "Kusasa",
+          "Ikhona"
+        ],
+        "explain": "\"Kusasa\" = Tomorrow.",
+        "explainFr": "« Kusasa » = Demain."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4b-5",
+    "stageId": "zulu-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the buying chest",
+    "titleFr": "Révision : le coffre des achats",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Anginamali\" mean?",
+        "questionFr": "Que veut dire « Anginamali » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "I don't have money",
+          "Your, yours (in- thing)",
+          "My, mine (in- thing)",
+          "I have money"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Ton, le tien (chose en in-)",
+          "Mon, le mien (chose en in-)",
+          "J'ai de l'argent"
+        ],
+        "explain": "\"Anginamali\" = I don't have money.",
+        "explainFr": "« Anginamali » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "zu-k4b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"That one\" in Zulu?",
+        "questionFr": "Comment dit-on « Celle-là » en zoulou ?",
+        "correctAnswer": "Leya",
+        "options": [
+          "Le",
+          "Ufunani?",
+          "Leya",
+          "Into"
+        ],
+        "explain": "\"Leya\" = That one.",
+        "explainFr": "« Leya » = Celle-là."
+      },
+      {
+        "id": "zu-k4b5-q3",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pen?\" in Zulu",
+        "questionFr": "Écris « As-tu un stylo ? » en zoulou",
+        "correctAnswer": "Unepeni",
+        "explain": "\"Unepeni?\" = Do you have a pen?",
+        "explainFr": "« Unepeni? » = As-tu un stylo ?"
+      },
+      {
+        "id": "zu-k4b5-q4",
+        "type": "multiple-choice",
+        "question": "Sipho pays R50 for R40 of bread. What does he ask?",
+        "questionFr": "Sipho paie 50 rands pour 40 rands de pain. Que demande-t-il ?",
+        "correctAnswer": "Ushintshi wami?",
+        "options": [
+          "Ushintshi wami?",
+          "Ekhaya?",
+          "Unjani?",
+          "Sala kahle?"
+        ],
+        "explain": "\"Ushintshi wami?\" = my change? He should get R10 back.",
+        "explainFr": "« Ushintshi wami ? » = ma monnaie ? Il doit recevoir 10 rands."
+      },
+      {
+        "id": "zu-k4b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"For now\" in Zulu?",
+        "questionFr": "Comment dit-on « Pour le moment » en zoulou ?",
+        "correctAnswer": "Okwamanje",
+        "options": [
+          "Kuphelile",
+          "Inkinga",
+          "Okwamanje",
+          "Ikhona"
+        ],
+        "explain": "\"Okwamanje\" = For now.",
+        "explainFr": "« Okwamanje » = Pour le moment."
+      },
+      {
+        "id": "zu-k4b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Le\" mean?",
+        "questionFr": "Que veut dire « Le » ?",
+        "correctAnswer": "This one",
+        "options": [
+          "Thing",
+          "This one",
+          "I want",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Celle-ci",
+        "optionsFr": [
+          "Chose",
+          "Celle-ci",
+          "Je veux",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Le\" = This one.",
+        "explainFr": "« Le » = Celle-ci."
+      },
+      {
+        "id": "zu-k4b5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Ngifuna le, inkomishi emhlophe.\"",
+        "questionFr": "Fais ce que demande Sipho : « Ngifuna le, inkomishi emhlophe. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Le\" = this one.",
+        "explainFr": "« Le » = celle-ci.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngifuna le, inkomishi emhlophe.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4b5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Amafutha akhona? Ngiwanike.\"",
+        "questionFr": "Fais ce que demande Sipho : « Amafutha akhona? Ngiwanike. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Is there oil? Give it.",
+        "explainFr": "Il y a de l'huile ? Donne-la.",
+        "act": {
+          "scene": "shop",
+          "line": "Amafutha akhona? Ngiwanike.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4b5-q9",
+        "type": "multiple-choice",
+        "question": "\"Amaqanda awakafiki.\" Are the eggs here?",
+        "questionFr": "« Amaqanda awakafiki. » Les œufs sont-ils là ?",
+        "correctAnswer": "Not yet",
+        "options": [
+          "Not yet",
+          "Yes, all of them",
+          "They broke",
+          "They are sold"
+        ],
+        "correctAnswerFr": "Pas encore",
+        "optionsFr": [
+          "Pas encore",
+          "Oui, tous",
+          "Ils sont cassés",
+          "Ils sont vendus"
+        ],
+        "explain": "\"Awakafiki\" = they have not arrived yet.",
+        "explainFr": "« Awakafiki » = ils ne sont pas encore arrivés."
+      },
+      {
+        "id": "zu-k4b5-q10",
+        "type": "type-answer",
+        "question": "Say: I have money.",
+        "questionFr": "Dis : j'ai de l'argent.",
+        "correctAnswer": "Nginemali"
+      },
+      {
+        "id": "zu-k4b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Thenga\" mean?",
+        "questionFr": "Que veut dire « Thenga » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "I sell",
+          "Buy",
+          "I am buying",
+          "Customer"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "Je vends",
+          "Acheter",
+          "J'achète",
+          "Client"
+        ],
+        "explain": "\"Thenga\" = Buy.",
+        "explainFr": "« Thenga » = Acheter."
+      },
+      {
+        "id": "zu-k4b5-q12",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Zulu",
+        "questionFr": "Écris « Que veux-tu ? » en zoulou",
+        "correctAnswer": "Ufunani",
+        "explain": "\"Ufunani?\" = What do you want?",
+        "explainFr": "« Ufunani? » = Que veux-tu ?"
+      },
+      {
+        "id": "zu-k4b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Zulu?",
+        "questionFr": "Comment dit-on « Je veux » en zoulou ?",
+        "correctAnswer": "Ngifuna",
+        "options": [
+          "Ngifuna",
+          "Into",
+          "Le",
+          "Angifuni"
+        ],
+        "explain": "\"Ngifuna\" = I want.",
+        "explainFr": "« Ngifuna » = Je veux."
+      },
+      {
+        "id": "zu-k4b5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Inkomishi yami iphuzi.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Inkomishi yami iphuzi. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Inkomishi yami\" = my cup: give her the yellow one.",
+        "explainFr": "« Inkomishi yami » = ma tasse : donne-lui la jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Inkomishi yami iphuzi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4b5-q15",
+        "type": "multiple-choice",
+        "question": "A ikhasimende comes in. Who is it?",
+        "questionFr": "Un ikhasimende entre. Qui est-ce ?",
+        "correctAnswer": "A customer",
+        "options": [
+          "A customer",
+          "A teacher",
+          "A thief",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un client",
+        "optionsFr": [
+          "Un client",
+          "Un enseignant",
+          "Un voleur",
+          "Un tambourineur"
+        ]
+      },
+      {
+        "id": "zu-k4b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have money\" in Zulu?",
+        "questionFr": "Comment dit-on « Je n'ai pas d'argent » en zoulou ?",
+        "correctAnswer": "Anginamali",
+        "options": [
+          "Anginalo",
+          "Nginemali",
+          "Anginamali",
+          "Yami"
+        ],
+        "explain": "\"Anginamali\" = I don't have money.",
+        "explainFr": "« Anginamali » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "zu-k4b5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Ngiyathenga insipho.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Ngiyathenga insipho. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "She is buying soap.",
+        "explainFr": "Elle achète du savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngiyathenga insipho.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Zulu?",
+        "questionFr": "Comment dit-on « Acheter » en zoulou ?",
+        "correctAnswer": "Thenga",
+        "options": [
+          "Ikhasimende",
+          "Ngithengisa",
+          "Thenga",
+          "Thengisa"
+        ],
+        "explain": "\"Thenga\" = Buy.",
+        "explainFr": "« Thenga » = Acheter."
+      },
+      {
+        "id": "zu-k4b5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Akukho\" mean?",
+        "questionFr": "Que veut dire « Akukho » ?",
+        "correctAnswer": "There is none",
+        "options": [
+          "There is none",
+          "Problem",
+          "It is there, there is",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Il n'y en a pas",
+        "optionsFr": [
+          "Il n'y en a pas",
+          "Problème",
+          "Il y en a",
+          "Demain"
+        ],
+        "explain": "\"Akukho\" = There is none.",
+        "explainFr": "« Akukho » = Il n'y en a pas."
+      },
+      {
+        "id": "zu-k4b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhona\" mean?",
+        "questionFr": "Que veut dire « Ikhona » ?",
+        "correctAnswer": "It is there, there is",
+        "options": [
+          "Problem",
+          "It's finished",
+          "It is there, there is",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Il y en a",
+        "optionsFr": [
+          "Problème",
+          "C'est fini",
+          "Il y en a",
+          "Demain"
+        ],
+        "explain": "\"Ikhona\" = It is there, there is.",
+        "explainFr": "« Ikhona » = Il y en a."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4b-6",
+    "stageId": "zulu-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Usuku lwamakhasimende: a busy shop day",
+    "titleFr": "Usuku lwamakhasimende : une journée chargée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4b6-q1",
+        "type": "multiple-choice",
+        "question": "A busy shop day. A customer asks \"Isinkwa sikhona?\" Yes, there is:",
+        "questionFr": "Une journée chargée. Un client demande « Isinkwa sikhona ? » Oui, il y en a :",
+        "correctAnswer": "Yebo, sikhona",
+        "options": [
+          "Yebo, sikhona",
+          "Akukho",
+          "Anginamali",
+          "Angifuni"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Isinkwa sikhona?"
+        }
+      },
+      {
+        "id": "zu-k4b6-q2",
+        "type": "type-answer",
+        "question": "Say: I have money.",
+        "questionFr": "Dis : j'ai de l'argent.",
+        "correctAnswer": "Nginemali"
+      },
+      {
+        "id": "zu-k4b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have it\" in Zulu?",
+        "questionFr": "Comment dit-on « Je ne l'ai pas » en zoulou ?",
+        "correctAnswer": "Anginalo",
+        "options": [
+          "Anginamali",
+          "Anginalo",
+          "Yakho",
+          "Yami"
+        ],
+        "explain": "\"Anginalo\" = I do not have it (for an i- thing like ipeni).",
+        "explainFr": "« Anginalo » = je ne l'ai pas."
+      },
+      {
+        "id": "zu-k4b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Ngifuna isinkwa.\"",
+        "questionFr": "Fais ce que demande Sipho : « Ngifuna isinkwa. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "Give the bread.",
+        "explainFr": "Donne le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngifuna isinkwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Yami\" mean?",
+        "questionFr": "Que veut dire « Yami » ?",
+        "correctAnswer": "My, mine (in- thing)",
+        "options": [
+          "I don't have it",
+          "I have money",
+          "My, mine (in- thing)",
+          "Your, yours (in- thing)"
+        ],
+        "correctAnswerFr": "Mon, le mien (chose en in-)",
+        "optionsFr": [
+          "Je ne l'ai pas",
+          "J'ai de l'argent",
+          "Mon, le mien (chose en in-)",
+          "Ton, le tien (chose en in-)"
+        ],
+        "explain": "\"Inkomishi yami\" = my cup; \"yakho\" = your.",
+        "explainFr": "« Inkomishi yami » = ma tasse ; « yakho » = ta."
+      },
+      {
+        "id": "zu-k4b6-q6",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pen?\" in Zulu",
+        "questionFr": "Écris « As-tu un stylo ? » en zoulou",
+        "correctAnswer": "Unepeni",
+        "explain": "\"Unepeni?\" = Do you have a pen?",
+        "explainFr": "« Unepeni? » = As-tu un stylo ?"
+      },
+      {
+        "id": "zu-k4b6-q7",
+        "type": "multiple-choice",
+        "question": "Nomsa wants sugar, but it is sold out. You say:",
+        "questionFr": "Nomsa veut du sucre, mais il est épuisé. Tu dis :",
+        "correctAnswer": "Uxolo, ushukela uphelile",
+        "options": [
+          "Uxolo, ushukela uphelile",
+          "Nginoshukela omningi",
+          "Siyakwamukela",
+          "Ekhaya"
+        ]
+      },
+      {
+        "id": "zu-k4b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ngithengisa\" mean?",
+        "questionFr": "Que veut dire « Ngithengisa » ?",
+        "correctAnswer": "I sell",
+        "options": [
+          "I sell",
+          "Sell",
+          "Buy",
+          "I am buying"
+        ],
+        "correctAnswerFr": "Je vends",
+        "optionsFr": [
+          "Je vends",
+          "Vendre",
+          "Acheter",
+          "J'achète"
+        ],
+        "explain": "\"Ngithengisa\" = I sell.",
+        "explainFr": "« Ngithengisa » = Je vends."
+      },
+      {
+        "id": "zu-k4b6-q9",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Zulu",
+        "questionFr": "Écris « Je ne veux pas » en zoulou",
+        "correctAnswer": "Angifuni",
+        "explain": "\"A-ngi-fun-i\" = I do not want: a- in front, and -a becomes -i.",
+        "explainFr": "« A-ngi-fun-i » = je ne veux pas : a- devant, et -a devient -i."
+      },
+      {
+        "id": "zu-k4b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Kulungile, nginike amafutha.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Kulungile, nginike amafutha. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "OK then: she takes oil.",
+        "explainFr": "D'accord : elle prend de l'huile.",
+        "act": {
+          "scene": "shop",
+          "line": "Kulungile, nginike amafutha.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Thenga\" mean?",
+        "questionFr": "Que veut dire « Thenga » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "I sell",
+          "Buy",
+          "I am buying",
+          "Customer"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "Je vends",
+          "Acheter",
+          "J'achète",
+          "Client"
+        ],
+        "explain": "\"Thenga\" = Buy.",
+        "explainFr": "« Thenga » = Acheter."
+      },
+      {
+        "id": "zu-k4b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Zulu?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en zoulou ?",
+        "correctAnswer": "Angifuni",
+        "options": [
+          "Ngifuna",
+          "Angifuni",
+          "Into",
+          "Ufunani?"
+        ],
+        "explain": "\"A-ngi-fun-i\" = I do not want: a- in front, and -a becomes -i.",
+        "explainFr": "« A-ngi-fun-i » = je ne veux pas : a- devant, et -a devient -i."
+      },
+      {
+        "id": "zu-k4b6-q13",
+        "type": "multiple-choice",
+        "question": "Mkhulu Ndlovu brought things for the shop and says: \"Amarandi angamashumi amahlanu.\" Pay with R10 notes.",
+        "questionFr": "Mkhulu Ndlovu a livré la boutique et dit : « Amarandi angamashumi amahlanu. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Pay the delivery.",
+        "explainFr": "Paie la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Amarandi angamashumi amahlanu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "zu-k4b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Angifuni\" mean?",
+        "questionFr": "Que veut dire « Angifuni » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "Thing",
+          "I want",
+          "That one",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Chose",
+          "Je veux",
+          "Celle-là",
+          "Je ne veux pas"
+        ],
+        "explain": "\"A-ngi-fun-i\" = I do not want: a- in front, and -a becomes -i.",
+        "explainFr": "« A-ngi-fun-i » = je ne veux pas : a- devant, et -a devient -i."
+      },
+      {
+        "id": "zu-k4b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Anginamali\" mean?",
+        "questionFr": "Que veut dire « Anginamali » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "I don't have money",
+          "Your, yours (in- thing)",
+          "My, mine (in- thing)",
+          "I have money"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "Je n'ai pas d'argent",
+          "Ton, le tien (chose en in-)",
+          "Mon, le mien (chose en in-)",
+          "J'ai de l'argent"
+        ],
+        "explain": "\"Anginamali\" = I don't have money.",
+        "explainFr": "« Anginamali » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "zu-k4b6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Inkomishi yami ibomvu.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Inkomishi yami ibomvu. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "His cup is the red one.",
+        "explainFr": "Sa tasse est la rouge.",
+        "act": {
+          "scene": "shop",
+          "line": "Inkomishi yami ibomvu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k4b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ngiyathenga\" mean?",
+        "questionFr": "Que veut dire « Ngiyathenga » ?",
+        "correctAnswer": "I am buying",
+        "options": [
+          "I am buying",
+          "Change (money)",
+          "Sell",
+          "Buy"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "J'achète",
+          "Monnaie",
+          "Vendre",
+          "Acheter"
+        ],
+        "explain": "\"Ngiyathenga\" = I am buying.",
+        "explainFr": "« Ngiyathenga » = J'achète."
+      },
+      {
+        "id": "zu-k4b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"This one\" in Zulu?",
+        "questionFr": "Comment dit-on « Celle-ci » en zoulou ?",
+        "correctAnswer": "Le",
+        "options": [
+          "Le",
+          "Ngifuna",
+          "Ufunani?",
+          "Into"
+        ],
+        "explain": "\"Le\" = This one.",
+        "explainFr": "« Le » = Celle-ci."
+      },
+      {
+        "id": "zu-k4b6-q19",
+        "type": "multiple-choice",
+        "question": "Closing time. Baba Dube: \"Ngiyabonga! Akukho nkinga namhlanje.\" How was the day?",
+        "questionFr": "L'heure de fermer. Baba Dube : « Ngiyabonga ! Akukho nkinga namhlanje. » Comment était la journée ?",
+        "correctAnswer": "No problems",
+        "options": [
+          "No problems",
+          "Very bad",
+          "Too short",
+          "Rainy"
+        ],
+        "correctAnswerFr": "Sans problème",
+        "optionsFr": [
+          "Sans problème",
+          "Très mauvaise",
+          "Trop courte",
+          "Pluvieuse"
+        ]
+      },
+      {
+        "id": "zu-k4b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It's finished\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est fini » en zoulou ?",
+        "correctAnswer": "Kuphelile",
+        "options": [
+          "Kusasa",
+          "Akukho",
+          "Okwamanje",
+          "Kuphelile"
+        ],
+        "explain": "\"Kuphelile\" = it is finished, sold out.",
+        "explainFr": "« Kuphelile » = c'est fini, épuisé."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4b-7",
+    "stageId": "zulu-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo sokuthenga: the buying test",
+    "titleFr": "Isivivinyo sokuthenga : l'épreuve des achats",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4b7-q1",
+        "type": "multiple-choice",
+        "question": "The buying test. You want rice but have no money. What do you say?",
+        "questionFr": "L'épreuve des achats. Tu veux du riz mais tu n'as pas d'argent. Que dis-tu ?",
+        "correctAnswer": "Ngifuna irayisi, kodwa anginamali",
+        "options": [
+          "Ngifuna irayisi, kodwa anginamali",
+          "Nginerayisi eningi",
+          "Angifuni imali",
+          "Akukho nkinga"
+        ],
+        "explain": "\"Kodwa\" = but.",
+        "explainFr": "« Kodwa » = mais."
+      },
+      {
+        "id": "zu-k4b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ngifuna\" mean?",
+        "questionFr": "Que veut dire « Ngifuna » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "I want",
+          "That one",
+          "I don't want",
+          "This one"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Je veux",
+          "Celle-là",
+          "Je ne veux pas",
+          "Celle-ci"
+        ],
+        "explain": "\"Ngifuna\" = I want.",
+        "explainFr": "« Ngifuna » = Je veux."
+      },
+      {
+        "id": "zu-k4b7-m2",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Kulungile, nginike amafutha.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Kulungile, nginike amafutha. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "OK then: she takes oil.",
+        "explainFr": "D'accord : elle prend de l'huile.",
+        "act": {
+          "scene": "shop",
+          "line": "Kulungile, nginike amafutha.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4b7-m3",
+        "type": "multiple-choice",
+        "question": "\"Amaqanda awakafiki.\" Are the eggs here?",
+        "questionFr": "« Amaqanda awakafiki. » Les œufs sont-ils là ?",
+        "correctAnswer": "Not yet",
+        "options": [
+          "Not yet",
+          "Yes, all of them",
+          "They broke",
+          "They are sold"
+        ],
+        "correctAnswerFr": "Pas encore",
+        "optionsFr": [
+          "Pas encore",
+          "Oui, tous",
+          "Ils sont cassés",
+          "Ils sont vendus"
+        ],
+        "explain": "\"Awakafiki\" = they have not arrived yet.",
+        "explainFr": "« Awakafiki » = ils ne sont pas encore arrivés."
+      },
+      {
+        "id": "zu-k4b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Le\" mean?",
+        "questionFr": "Que veut dire « Le » ?",
+        "correctAnswer": "This one",
+        "options": [
+          "Thing",
+          "This one",
+          "I want",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Celle-ci",
+        "optionsFr": [
+          "Chose",
+          "Celle-ci",
+          "Je veux",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Le\" = This one.",
+        "explainFr": "« Le » = Celle-ci."
+      },
+      {
+        "id": "zu-k4b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Zulu?",
+        "questionFr": "Comment dit-on « Acheter » en zoulou ?",
+        "correctAnswer": "Thenga",
+        "options": [
+          "Ikhasimende",
+          "Ngithengisa",
+          "Thenga",
+          "Thengisa"
+        ],
+        "explain": "\"Thenga\" = Buy.",
+        "explainFr": "« Thenga » = Acheter."
+      },
+      {
+        "id": "zu-k4b7-m6",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Ngifuna isinkwa.\"",
+        "questionFr": "Fais ce que demande Sipho : « Ngifuna isinkwa. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "Give the bread.",
+        "explainFr": "Donne le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Ngifuna isinkwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4b7-m7",
+        "type": "type-answer",
+        "question": "Type \"It is there, there is\" in Zulu",
+        "questionFr": "Écris « Il y en a » en zoulou",
+        "correctAnswer": "Ikhona",
+        "explain": "\"Ikhona\" = It is there, there is.",
+        "explainFr": "« Ikhona » = Il y en a."
+      },
+      {
+        "id": "zu-k4b7-m8",
+        "type": "multiple-choice",
+        "question": "\"Isinkwa sikhona?\" \"Yebo, sikhona.\" Is there bread?",
+        "questionFr": "« Isinkwa sikhona ? » « Yebo, sikhona. » Y a-t-il du pain ?",
+        "correctAnswer": "Yes, there is",
+        "options": [
+          "Yes, there is",
+          "No, there is not",
+          "It is finished",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Oui, il y en a",
+        "optionsFr": [
+          "Oui, il y en a",
+          "Non, il n'y en a pas",
+          "C'est fini",
+          "Demain"
+        ],
+        "explain": "\"-khona\" = it is there; it takes the thing's class: isinkwa sikhona, inkomishi ikhona.",
+        "explainFr": "« -khona » = il y en a ; il prend la classe : isinkwa sikhona, inkomishi ikhona."
+      },
+      {
+        "id": "zu-k4b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thing\" in Zulu?",
+        "questionFr": "Comment dit-on « Chose » en zoulou ?",
+        "correctAnswer": "Into",
+        "options": [
+          "Angifuni",
+          "Ngifuna",
+          "Leya",
+          "Into"
+        ],
+        "explain": "\"Into\" = Thing.",
+        "explainFr": "« Into » = Chose."
+      },
+      {
+        "id": "zu-k4b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change (money)\" in Zulu?",
+        "questionFr": "Comment dit-on « Monnaie » en zoulou ?",
+        "correctAnswer": "Ushintshi",
+        "options": [
+          "Ngithengisa",
+          "Thenga",
+          "Thengisa",
+          "Ushintshi"
+        ],
+        "explain": "\"Ushintshi\" from English \"change\".",
+        "explainFr": "« Ushintshi » vient de l'anglais « change »."
+      },
+      {
+        "id": "zu-k4b7-m11",
+        "type": "type-answer",
+        "question": "Say: I have money.",
+        "questionFr": "Dis : j'ai de l'argent.",
+        "correctAnswer": "Nginemali"
+      },
+      {
+        "id": "zu-k4b7-m12",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pen?\" in Zulu",
+        "questionFr": "Écris « As-tu un stylo ? » en zoulou",
+        "correctAnswer": "Unepeni",
+        "explain": "\"Unepeni?\" = Do you have a pen?",
+        "explainFr": "« Unepeni? » = As-tu un stylo ?"
+      },
+      {
+        "id": "zu-k4b7-m13",
+        "type": "type-answer",
+        "question": "Type \"I don't have money\" in Zulu",
+        "questionFr": "Écris « Je n'ai pas d'argent » en zoulou",
+        "correctAnswer": "Anginamali",
+        "explain": "\"Anginamali\" = I don't have money.",
+        "explainFr": "« Anginamali » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "zu-k4b7-m14",
+        "type": "type-answer",
+        "question": "Type \"It's finished\" in Zulu",
+        "questionFr": "Écris « C'est fini » en zoulou",
+        "correctAnswer": "Kuphelile",
+        "explain": "\"Kuphelile\" = it is finished, sold out.",
+        "explainFr": "« Kuphelile » = c'est fini, épuisé."
+      },
+      {
+        "id": "zu-k4b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhasimende\" mean?",
+        "questionFr": "Que veut dire « Ikhasimende » ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Sell",
+          "I sell",
+          "I am buying",
+          "Customer"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Vendre",
+          "Je vends",
+          "J'achète",
+          "Client"
+        ],
+        "explain": "\"Ikhasimende\" = Customer.",
+        "explainFr": "« Ikhasimende » = Client."
+      },
+      {
+        "id": "zu-k4b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Zulu?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en zoulou ?",
+        "correctAnswer": "Nginemali",
+        "options": [
+          "Unepeni?",
+          "Anginalo",
+          "Nginemali",
+          "Anginamali"
+        ],
+        "explain": "\"Ngi-na-imali\" = I have money: na = with, have.",
+        "explainFr": "« Ngi-na-imali » = j'ai de l'argent : na = avec, avoir."
+      },
+      {
+        "id": "zu-k4b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Leya\" mean?",
+        "questionFr": "Que veut dire « Leya » ?",
+        "correctAnswer": "That one",
+        "options": [
+          "That one",
+          "This one",
+          "Thing",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Celle-là",
+        "optionsFr": [
+          "Celle-là",
+          "Celle-ci",
+          "Chose",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Leya\" = That one.",
+        "explainFr": "« Leya » = Celle-là."
+      },
+      {
+        "id": "zu-k4b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Thengisa\" mean?",
+        "questionFr": "Que veut dire « Thengisa » ?",
+        "correctAnswer": "Sell",
+        "options": [
+          "I am buying",
+          "Sell",
+          "Customer",
+          "Change (money)"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "J'achète",
+          "Vendre",
+          "Client",
+          "Monnaie"
+        ],
+        "explain": "\"Thengisa\" = make buy: sell. Umthengisi = seller.",
+        "explainFr": "« Thengisa » = faire acheter : vendre. Umthengisi = vendeur."
+      },
+      {
+        "id": "zu-k4b7-q20",
+        "type": "multiple-choice",
+        "question": "Baba Dube laughs: \"Uyakwazi ukuthenga!\" What can you do?",
+        "questionFr": "Baba Dube rit : « Uyakwazi ukuthenga ! » Que sais-tu faire ?",
+        "correctAnswer": "Buy things",
+        "options": [
+          "Buy things",
+          "Cook",
+          "Sing",
+          "Swim"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "Acheter",
+          "Cuisiner",
+          "Chanter",
+          "Nager"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zu-k4c-1",
+    "stageId": "zulu-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Esikhulu, esincane: at the cloth stall",
+    "titleFr": "Esikhulu, esincane : au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4c1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Nginike indwangu, ngicela.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Nginike indwangu, ngicela. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Indwangu\" = cloth.",
+        "explainFr": "« Indwangu » = tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nginike indwangu, ngicela.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Indwangu\" mean?",
+        "questionFr": "Que veut dire « Indwangu » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Hat, cap",
+          "Shoes",
+          "Head-scarf",
+          "Cloth"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Chaussures",
+          "Foulard",
+          "Tissu"
+        ],
+        "explain": "\"Indwangu\" = cloth; isishweshwe is the famous printed cotton (blue, brown, red) of South Africa.",
+        "explainFr": "« Indwangu » = tissu ; l'isishweshwe est le célèbre coton imprimé (bleu, marron, rouge) d'Afrique du Sud."
+      },
+      {
+        "id": "zu-k4c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Esikhulu\" mean?",
+        "questionFr": "Que veut dire « Esikhulu » ?",
+        "correctAnswer": "Big (isi- thing)",
+        "options": [
+          "Big (isi- thing)",
+          "Small (isi- thing)",
+          "Hat, cap",
+          "Cloth"
+        ],
+        "correctAnswerFr": "Grand (chose en isi-)",
+        "optionsFr": [
+          "Grand (chose en isi-)",
+          "Petit (chose en isi-)",
+          "Chapeau, bonnet",
+          "Tissu"
+        ],
+        "explain": "\"Esikhulu\" = Big (isi- thing).",
+        "explainFr": "« Esikhulu » = Grand (chose en isi-)."
+      },
+      {
+        "id": "zu-k4c1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Ngifuna isigqoko esincane.\"",
+        "questionFr": "Fais ce que demande Sipho : « Ngifuna isigqoko esincane. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Isigqoko esincane\" = a small cap.",
+        "explainFr": "« Isigqoko esincane » = un petit bonnet.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ngifuna isigqoko esincane.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4c1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Esincane\" mean?",
+        "questionFr": "Que veut dire « Esincane » ?",
+        "correctAnswer": "Small (isi- thing)",
+        "options": [
+          "Hat, cap",
+          "Head-scarf",
+          "Big (isi- thing)",
+          "Small (isi- thing)"
+        ],
+        "correctAnswerFr": "Petit (chose en isi-)",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Foulard",
+          "Grand (chose en isi-)",
+          "Petit (chose en isi-)"
+        ],
+        "explain": "\"Esincane\" = Small (isi- thing).",
+        "explainFr": "« Esincane » = Petit (chose en isi-)."
+      },
+      {
+        "id": "zu-k4c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Isigqoko\" mean?",
+        "questionFr": "Que veut dire « Isigqoko » ?",
+        "correctAnswer": "Hat, cap",
+        "options": [
+          "Hat, cap",
+          "Head-scarf",
+          "Shoes",
+          "Cloth"
+        ],
+        "correctAnswerFr": "Chapeau, bonnet",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Foulard",
+          "Chaussures",
+          "Tissu"
+        ],
+        "explain": "\"Isigqoko\" = Hat, cap.",
+        "explainFr": "« Isigqoko » = Chapeau, bonnet."
+      },
+      {
+        "id": "zu-k4c1-q7",
+        "type": "multiple-choice",
+        "question": "Nomsa holds up blue cloth with tiny white patterns. What is it called?",
+        "questionFr": "Nomsa montre un tissu bleu à petits motifs blancs. Comment s'appelle-t-il ?",
+        "correctAnswer": "Isishweshwe",
+        "options": [
+          "Isishweshwe",
+          "Isinkwa",
+          "Insipho",
+          "Irayisi"
+        ],
+        "explain": "Isishweshwe: printed cotton worn for weddings and special days, in indigo blue, brown and red.",
+        "explainFr": "Isishweshwe : coton imprimé porté aux mariages et jours de fête, en bleu indigo, marron et rouge."
+      },
+      {
+        "id": "zu-k4c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Iduku\" mean?",
+        "questionFr": "Que veut dire « Iduku » ?",
+        "correctAnswer": "Head-scarf",
+        "options": [
+          "Big (isi- thing)",
+          "Head-scarf",
+          "Small (isi- thing)",
+          "Shoes"
+        ],
+        "correctAnswerFr": "Foulard",
+        "optionsFr": [
+          "Grand (chose en isi-)",
+          "Foulard",
+          "Petit (chose en isi-)",
+          "Chaussures"
+        ],
+        "explain": "\"Iduku\" = Head-scarf.",
+        "explainFr": "« Iduku » = Foulard."
+      },
+      {
+        "id": "zu-k4c1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Izicathulo\" mean?",
+        "questionFr": "Que veut dire « Izicathulo » ?",
+        "correctAnswer": "Shoes",
+        "options": [
+          "Cloth",
+          "Head-scarf",
+          "Shoes",
+          "Big (isi- thing)"
+        ],
+        "correctAnswerFr": "Chaussures",
+        "optionsFr": [
+          "Tissu",
+          "Foulard",
+          "Chaussures",
+          "Grand (chose en isi-)"
+        ],
+        "explain": "\"Izicathulo\" = Shoes.",
+        "explainFr": "« Izicathulo » = Chaussures."
+      },
+      {
+        "id": "zu-k4c1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Nginike izicathulo.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Nginike izicathulo. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Izicathulo\" = shoes.",
+        "explainFr": "« Izicathulo » = chaussures.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nginike izicathulo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k4c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth\" in Zulu?",
+        "questionFr": "Comment dit-on « Tissu » en zoulou ?",
+        "correctAnswer": "Indwangu",
+        "options": [
+          "Esikhulu",
+          "Indwangu",
+          "Iduku",
+          "Isigqoko"
+        ],
+        "explain": "\"Indwangu\" = cloth; isishweshwe is the famous printed cotton (blue, brown, red) of South Africa.",
+        "explainFr": "« Indwangu » = tissu ; l'isishweshwe est le célèbre coton imprimé (bleu, marron, rouge) d'Afrique du Sud."
+      },
+      {
+        "id": "zu-k4c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small (isi- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Petit (chose en isi-) » en zoulou ?",
+        "correctAnswer": "Esincane",
+        "options": [
+          "Esikhulu",
+          "Indwangu",
+          "Iduku",
+          "Esincane"
+        ],
+        "explain": "\"Esincane\" = Small (isi- thing).",
+        "explainFr": "« Esincane » = Petit (chose en isi-)."
+      },
+      {
+        "id": "zu-k4c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Iduku, ngicela.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Iduku, ngicela. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Iduku\" = head-scarf.",
+        "explainFr": "« Iduku » = foulard.",
+        "act": {
+          "scene": "cloth",
+          "line": "Iduku, ngicela.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shoes\" in Zulu?",
+        "questionFr": "Comment dit-on « Chaussures » en zoulou ?",
+        "correctAnswer": "Izicathulo",
+        "options": [
+          "Izicathulo",
+          "Isigqoko",
+          "Indwangu",
+          "Esincane"
+        ],
+        "explain": "\"Izicathulo\" = Shoes.",
+        "explainFr": "« Izicathulo » = Chaussures."
+      },
+      {
+        "id": "zu-k4c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hat, cap\" in Zulu?",
+        "questionFr": "Comment dit-on « Chapeau, bonnet » en zoulou ?",
+        "correctAnswer": "Isigqoko",
+        "options": [
+          "Izicathulo",
+          "Isigqoko",
+          "Esikhulu",
+          "Iduku"
+        ],
+        "explain": "\"Isigqoko\" = Hat, cap.",
+        "explainFr": "« Isigqoko » = Chapeau, bonnet."
+      },
+      {
+        "id": "zu-k4c1-q16",
+        "type": "multiple-choice",
+        "question": "Nomsa: \"Isigqoko lesi sikhulu kakhulu!\" What is wrong?",
+        "questionFr": "Nomsa : « Isigqoko lesi sikhulu kakhulu ! » Quel est le problème ?",
+        "correctAnswer": "It is too big",
+        "options": [
+          "It is too big",
+          "It is too small",
+          "It is too old",
+          "It is too dear"
+        ],
+        "correctAnswerFr": "Il est trop grand",
+        "optionsFr": [
+          "Il est trop grand",
+          "Il est trop petit",
+          "Il est trop vieux",
+          "Il est trop cher"
+        ]
+      },
+      {
+        "id": "zu-k4c1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-scarf\" in Zulu?",
+        "questionFr": "Comment dit-on « Foulard » en zoulou ?",
+        "correctAnswer": "Iduku",
+        "options": [
+          "Esincane",
+          "Izicathulo",
+          "Isigqoko",
+          "Iduku"
+        ],
+        "explain": "\"Iduku\" = Head-scarf.",
+        "explainFr": "« Iduku » = Foulard."
+      },
+      {
+        "id": "zu-k4c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Cloth\" in Zulu",
+        "questionFr": "Écris « Tissu » en zoulou",
+        "correctAnswer": "Indwangu",
+        "explain": "\"Indwangu\" = cloth; isishweshwe is the famous printed cotton (blue, brown, red) of South Africa.",
+        "explainFr": "« Indwangu » = tissu ; l'isishweshwe est le célèbre coton imprimé (bleu, marron, rouge) d'Afrique du Sud."
+      },
+      {
+        "id": "zu-k4c1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Thatha imali.\"",
+        "questionFr": "Fais ce que demande Sipho : « Thatha imali. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Thatha imali.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "zu-k4c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big (isi- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Grand (chose en isi-) » en zoulou ?",
+        "correctAnswer": "Esikhulu",
+        "options": [
+          "Iduku",
+          "Esikhulu",
+          "Izicathulo",
+          "Esincane"
+        ],
+        "explain": "\"Esikhulu\" = Big (isi- thing).",
+        "explainFr": "« Esikhulu » = Grand (chose en isi-)."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4c-2",
+    "stageId": "zulu-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Entsha, endala: new and old",
+    "titleFr": "Entsha, endala : neuf et vieux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4c2-q1",
+        "type": "multiple-choice",
+        "question": "Nomsa has indwangu entsha. What kind of cloth?",
+        "questionFr": "Nomsa a une indwangu entsha. Quelle sorte de tissu ?",
+        "correctAnswer": "A new one",
+        "options": [
+          "A new one",
+          "An old one",
+          "A small one",
+          "A red one"
+        ],
+        "correctAnswerFr": "Un neuf",
+        "optionsFr": [
+          "Un neuf",
+          "Un vieux",
+          "Un petit",
+          "Un rouge"
+        ]
+      },
+      {
+        "id": "zu-k4c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Entsha\" mean?",
+        "questionFr": "Que veut dire « Entsha » ?",
+        "correctAnswer": "New (in- thing)",
+        "options": [
+          "Shirt",
+          "New (in- thing)",
+          "Old (in- thing)",
+          "Bad, ugly (in- thing)"
+        ],
+        "correctAnswerFr": "Neuf (chose en in-)",
+        "optionsFr": [
+          "Chemise",
+          "Neuf (chose en in-)",
+          "Vieux (chose en in-)",
+          "Mauvais, laid"
+        ],
+        "explain": "\"Entsha\" = New (in- thing).",
+        "explainFr": "« Entsha » = Neuf (chose en in-)."
+      },
+      {
+        "id": "zu-k4c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Endala\" mean?",
+        "questionFr": "Que veut dire « Endala » ?",
+        "correctAnswer": "Old (in- thing)",
+        "options": [
+          "New (in- thing)",
+          "Old (in- thing)",
+          "Shirt",
+          "You look nice"
+        ],
+        "correctAnswerFr": "Vieux (chose en in-)",
+        "optionsFr": [
+          "Neuf (chose en in-)",
+          "Vieux (chose en in-)",
+          "Chemise",
+          "Tu es beau / belle"
+        ],
+        "explain": "\"-dala\" = old: indwangu endala; for people too, umuntu omdala.",
+        "explainFr": "« -dala » = vieux : indwangu endala ; pour les gens aussi, umuntu omdala."
+      },
+      {
+        "id": "zu-k4c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Enhle\" mean?",
+        "questionFr": "Que veut dire « Enhle » ?",
+        "correctAnswer": "Nice, beautiful (in- thing)",
+        "options": [
+          "You look nice",
+          "New (in- thing)",
+          "Old (in- thing)",
+          "Nice, beautiful (in- thing)"
+        ],
+        "correctAnswerFr": "Beau (chose en in-)",
+        "optionsFr": [
+          "Tu es beau / belle",
+          "Neuf (chose en in-)",
+          "Vieux (chose en in-)",
+          "Beau (chose en in-)"
+        ],
+        "explain": "\"Enhle\" = Nice, beautiful (in- thing).",
+        "explainFr": "« Enhle » = Beau (chose en in-)."
+      },
+      {
+        "id": "zu-k4c2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Ngifuna ihembe elisha.\"",
+        "questionFr": "Fais ce que demande Sipho : « Ngifuna ihembe elisha. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Ihembe elisha\" = a new shirt (-sha takes eli- with ihembe).",
+        "explainFr": "« Ihembe elisha » = une chemise neuve.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ngifuna ihembe elisha.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Imbi\" mean?",
+        "questionFr": "Que veut dire « Imbi » ?",
+        "correctAnswer": "Bad, ugly (in- thing)",
+        "options": [
+          "You look nice",
+          "Old (in- thing)",
+          "Bad, ugly (in- thing)",
+          "Shirt"
+        ],
+        "correctAnswerFr": "Mauvais, laid",
+        "optionsFr": [
+          "Tu es beau / belle",
+          "Vieux (chose en in-)",
+          "Mauvais, laid",
+          "Chemise"
+        ],
+        "explain": "\"Imbi\" = Bad, ugly (in- thing).",
+        "explainFr": "« Imbi » = Mauvais, laid."
+      },
+      {
+        "id": "zu-k4c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ihembe\" mean?",
+        "questionFr": "Que veut dire « Ihembe » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "Shirt",
+          "Old (in- thing)",
+          "Nice, beautiful (in- thing)",
+          "Bad, ugly (in- thing)"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Chemise",
+          "Vieux (chose en in-)",
+          "Beau (chose en in-)",
+          "Mauvais, laid"
+        ],
+        "explain": "\"Ihembe\" = Shirt.",
+        "explainFr": "« Ihembe » = Chemise."
+      },
+      {
+        "id": "zu-k4c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ubukeka kahle\" mean?",
+        "questionFr": "Que veut dire « Ubukeka kahle » ?",
+        "correctAnswer": "You look nice",
+        "options": [
+          "Shirt",
+          "You look nice",
+          "Bad, ugly (in- thing)",
+          "Nice, beautiful (in- thing)"
+        ],
+        "correctAnswerFr": "Tu es beau / belle",
+        "optionsFr": [
+          "Chemise",
+          "Tu es beau / belle",
+          "Mauvais, laid",
+          "Beau (chose en in-)"
+        ],
+        "explain": "\"Ubukeka kahle\" = You look nice.",
+        "explainFr": "« Ubukeka kahle » = Tu es beau / belle."
+      },
+      {
+        "id": "zu-k4c2-q9",
+        "type": "multiple-choice",
+        "question": "You see your friend in a new dress. What do you say?",
+        "questionFr": "Tu vois ton amie dans une nouvelle robe. Que dis-tu ?",
+        "correctAnswer": "Ubukeka kahle!",
+        "options": [
+          "Ubukeka kahle!",
+          "Uxolo!",
+          "Ekhaya!",
+          "Kuphelile!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ingubo yami entsha!",
+          "wave": true,
+          "reply": "Ngiyabonga!"
+        }
+      },
+      {
+        "id": "zu-k4c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bad, ugly (in- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Mauvais, laid » en zoulou ?",
+        "correctAnswer": "Imbi",
+        "options": [
+          "Entsha",
+          "Endala",
+          "Imbi",
+          "Ihembe"
+        ],
+        "explain": "\"Imbi\" = Bad, ugly (in- thing).",
+        "explainFr": "« Imbi » = Mauvais, laid."
+      },
+      {
+        "id": "zu-k4c2-q11",
+        "type": "type-answer",
+        "question": "Type \"Nice, beautiful (in- thing)\" in Zulu",
+        "questionFr": "Écris « Beau (chose en in-) » en zoulou",
+        "correctAnswer": "Enhle",
+        "explain": "\"Enhle\" = Nice, beautiful (in- thing).",
+        "explainFr": "« Enhle » = Beau (chose en in-)."
+      },
+      {
+        "id": "zu-k4c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Old (in- thing)\" in Zulu",
+        "questionFr": "Écris « Vieux (chose en in-) » en zoulou",
+        "correctAnswer": "Endala",
+        "explain": "\"-dala\" = old: indwangu endala; for people too, umuntu omdala.",
+        "explainFr": "« -dala » = vieux : indwangu endala ; pour les gens aussi, umuntu omdala."
+      },
+      {
+        "id": "zu-k4c2-q13",
+        "type": "multiple-choice",
+        "question": "Old shoes, worn out: izicathulo ...",
+        "questionFr": "De vieilles chaussures usées : izicathulo ...",
+        "correctAnswer": "ezindala",
+        "options": [
+          "ezindala",
+          "ezintsha",
+          "ezinhle",
+          "ezincane"
+        ],
+        "explain": "With izi- things (izicathulo) the adjective takes ezi-: ezindala = old, ezintsha = new.",
+        "explainFr": "Avec les choses en izi-, l'adjectif prend ezi- : ezindala, ezintsha."
+      },
+      {
+        "id": "zu-k4c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nice, beautiful (in- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Beau (chose en in-) » en zoulou ?",
+        "correctAnswer": "Enhle",
+        "options": [
+          "Ihembe",
+          "Endala",
+          "Enhle",
+          "Imbi"
+        ],
+        "explain": "\"Enhle\" = Nice, beautiful (in- thing).",
+        "explainFr": "« Enhle » = Beau (chose en in-)."
+      },
+      {
+        "id": "zu-k4c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Zulu?",
+        "questionFr": "Comment dit-on « Chemise » en zoulou ?",
+        "correctAnswer": "Ihembe",
+        "options": [
+          "Ihembe",
+          "Entsha",
+          "Enhle",
+          "Endala"
+        ],
+        "explain": "\"Ihembe\" = Shirt.",
+        "explainFr": "« Ihembe » = Chemise."
+      },
+      {
+        "id": "zu-k4c2-q16",
+        "type": "type-answer",
+        "question": "Type \"New (in- thing)\" in Zulu",
+        "questionFr": "Écris « Neuf (chose en in-) » en zoulou",
+        "correctAnswer": "Entsha",
+        "explain": "\"Entsha\" = New (in- thing).",
+        "explainFr": "« Entsha » = Neuf (chose en in-)."
+      },
+      {
+        "id": "zu-k4c2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Lesi sikhwama sihle. Nginike sona.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Lesi sikhwama sihle. Nginike sona. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Lesi sikhwama sihle\" = this bag is nice.",
+        "explainFr": "« Lesi sikhwama sihle » = ce sac est beau.",
+        "act": {
+          "scene": "cloth",
+          "line": "Lesi sikhwama sihle. Nginike sona.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k4c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"You look nice\" in Zulu?",
+        "questionFr": "Comment dit-on « Tu es beau / belle » en zoulou ?",
+        "correctAnswer": "Ubukeka kahle",
+        "options": [
+          "Ihembe",
+          "Entsha",
+          "Ubukeka kahle",
+          "Endala"
+        ],
+        "explain": "\"Ubukeka kahle\" = You look nice.",
+        "explainFr": "« Ubukeka kahle » = Tu es beau / belle."
+      },
+      {
+        "id": "zu-k4c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"New (in- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Neuf (chose en in-) » en zoulou ?",
+        "correctAnswer": "Entsha",
+        "options": [
+          "Enhle",
+          "Endala",
+          "Entsha",
+          "Imbi"
+        ],
+        "explain": "\"Entsha\" = New (in- thing).",
+        "explainFr": "« Entsha » = Neuf (chose en in-)."
+      },
+      {
+        "id": "zu-k4c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old (in- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Vieux (chose en in-) » en zoulou ?",
+        "correctAnswer": "Endala",
+        "options": [
+          "Endala",
+          "Imbi",
+          "Entsha",
+          "Ihembe"
+        ],
+        "explain": "\"-dala\" = old: indwangu endala; for people too, umuntu omdala.",
+        "explainFr": "« -dala » = vieux : indwangu endala ; pour les gens aussi, umuntu omdala."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4c-3",
+    "stageId": "zulu-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Kuyashisa, kuyabanda: hot and cold",
+    "titleFr": "Kuyashisa, kuyabanda : chaud et froid",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4c3-q1",
+        "type": "multiple-choice",
+        "question": "Mama: \"Itiye liyashisa kakhulu!\" How is the tea?",
+        "questionFr": "Maman : « Itiye liyashisa kakhulu ! » Comment est le thé ?",
+        "correctAnswer": "Very hot",
+        "options": [
+          "Very hot",
+          "Very cold",
+          "Very sweet",
+          "Very old"
+        ],
+        "correctAnswerFr": "Très chaud",
+        "optionsFr": [
+          "Très chaud",
+          "Très froid",
+          "Très sucré",
+          "Très vieux"
+        ]
+      },
+      {
+        "id": "zu-k4c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kuyabanda\" mean?",
+        "questionFr": "Que veut dire « Kuyabanda » ?",
+        "correctAnswer": "It is cold",
+        "options": [
+          "Sour milk",
+          "Crumbly maize porridge",
+          "Ice, frost",
+          "It is cold"
+        ],
+        "correctAnswerFr": "Il fait froid",
+        "optionsFr": [
+          "Lait caillé",
+          "Bouillie de maïs émiettée",
+          "Glace, gel",
+          "Il fait froid"
+        ],
+        "explain": "\"Kuyabanda\" = It is cold.",
+        "explainFr": "« Kuyabanda » = Il fait froid."
+      },
+      {
+        "id": "zu-k4c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kuyashisa\" mean?",
+        "questionFr": "Que veut dire « Kuyashisa » ?",
+        "correctAnswer": "It is hot",
+        "options": [
+          "Sour milk",
+          "Porridge",
+          "Ice, frost",
+          "It is hot"
+        ],
+        "correctAnswerFr": "Il fait chaud",
+        "optionsFr": [
+          "Lait caillé",
+          "Bouillie",
+          "Glace, gel",
+          "Il fait chaud"
+        ],
+        "explain": "\"Kuyashisa\" = It is hot.",
+        "explainFr": "« Kuyashisa » = Il fait chaud."
+      },
+      {
+        "id": "zu-k4c3-q4",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Uphuthu luvuthiwe. Lulethe.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Uphuthu luvuthiwe. Lulethe. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Uphuthu luvuthiwe\" = the porridge is cooked; \"lulethe\" = bring it.",
+        "explainFr": "« Uphuthu luvuthiwe » = la bouillie est cuite ; « lulethe » = apporte-la.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Uphuthu luvuthiwe. Lulethe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4c3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Uphuthu\" mean?",
+        "questionFr": "Que veut dire « Uphuthu » ?",
+        "correctAnswer": "Crumbly maize porridge",
+        "options": [
+          "Crumbly maize porridge",
+          "It is hot",
+          "Ice, frost",
+          "Porridge"
+        ],
+        "correctAnswerFr": "Bouillie de maïs émiettée",
+        "optionsFr": [
+          "Bouillie de maïs émiettée",
+          "Il fait chaud",
+          "Glace, gel",
+          "Bouillie"
+        ],
+        "explain": "\"Uphuthu\" = dry, crumbly maize porridge, eaten with amasi (sour milk) or stew.",
+        "explainFr": "« Uphuthu » = bouillie de maïs sèche et émiettée, avec de l'amasi ou du ragoût."
+      },
+      {
+        "id": "zu-k4c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Iphalishi\" mean?",
+        "questionFr": "Que veut dire « Iphalishi » ?",
+        "correctAnswer": "Porridge",
+        "options": [
+          "Ice, frost",
+          "It is cold",
+          "Porridge",
+          "It is hot"
+        ],
+        "correctAnswerFr": "Bouillie",
+        "optionsFr": [
+          "Glace, gel",
+          "Il fait froid",
+          "Bouillie",
+          "Il fait chaud"
+        ],
+        "explain": "\"Iphalishi\" = Porridge.",
+        "explainFr": "« Iphalishi » = Bouillie."
+      },
+      {
+        "id": "zu-k4c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Amasi\" mean?",
+        "questionFr": "Que veut dire « Amasi » ?",
+        "correctAnswer": "Sour milk",
+        "options": [
+          "Porridge",
+          "Sour milk",
+          "It is hot",
+          "Ice, frost"
+        ],
+        "correctAnswerFr": "Lait caillé",
+        "optionsFr": [
+          "Bouillie",
+          "Lait caillé",
+          "Il fait chaud",
+          "Glace, gel"
+        ],
+        "explain": "\"Amasi\" = Sour milk.",
+        "explainFr": "« Amasi » = Lait caillé."
+      },
+      {
+        "id": "zu-k4c3-q8",
+        "type": "multiple-choice",
+        "question": "Sipho drinks amanzi abandayo. What does he drink?",
+        "questionFr": "Sipho boit des amanzi abandayo. Que boit-il ?",
+        "correctAnswer": "Cold water",
+        "options": [
+          "Cold water",
+          "Hot tea",
+          "Sour milk",
+          "Coffee"
+        ],
+        "correctAnswerFr": "De l'eau froide",
+        "optionsFr": [
+          "De l'eau froide",
+          "Du thé chaud",
+          "Du lait caillé",
+          "Du café"
+        ]
+      },
+      {
+        "id": "zu-k4c3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Iqhwa\" mean?",
+        "questionFr": "Que veut dire « Iqhwa » ?",
+        "correctAnswer": "Ice, frost",
+        "options": [
+          "Porridge",
+          "It is hot",
+          "Ice, frost",
+          "It is cold"
+        ],
+        "correctAnswerFr": "Glace, gel",
+        "optionsFr": [
+          "Bouillie",
+          "Il fait chaud",
+          "Glace, gel",
+          "Il fait froid"
+        ],
+        "explain": "\"Iqhwa\" = Ice, frost.",
+        "explainFr": "« Iqhwa » = Glace, gel."
+      },
+      {
+        "id": "zu-k4c3-q10",
+        "type": "type-answer",
+        "question": "Type \"It is cold\" in Zulu",
+        "questionFr": "Écris « Il fait froid » en zoulou",
+        "correctAnswer": "Kuyabanda",
+        "explain": "\"Kuyabanda\" = It is cold.",
+        "explainFr": "« Kuyabanda » = Il fait froid."
+      },
+      {
+        "id": "zu-k4c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cold\" in Zulu?",
+        "questionFr": "Comment dit-on « Il fait froid » en zoulou ?",
+        "correctAnswer": "Kuyabanda",
+        "options": [
+          "Uphuthu",
+          "Iphalishi",
+          "Kuyashisa",
+          "Kuyabanda"
+        ],
+        "explain": "\"Kuyabanda\" = It is cold.",
+        "explainFr": "« Kuyabanda » = Il fait froid."
+      },
+      {
+        "id": "zu-k4c3-q12",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Kuyabanda. Letha izinkuni zomlilo.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Kuyabanda. Letha izinkuni zomlilo. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "It is cold: bring firewood for the fire.",
+        "explainFr": "Il fait froid : apporte du bois pour le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kuyabanda. Letha izinkuni zomlilo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4c3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Crumbly maize porridge\" in Zulu?",
+        "questionFr": "Comment dit-on « Bouillie de maïs émiettée » en zoulou ?",
+        "correctAnswer": "Uphuthu",
+        "options": [
+          "Iphalishi",
+          "Uphuthu",
+          "Kuyashisa",
+          "Kuyabanda"
+        ],
+        "explain": "\"Uphuthu\" = dry, crumbly maize porridge, eaten with amasi (sour milk) or stew.",
+        "explainFr": "« Uphuthu » = bouillie de maïs sèche et émiettée, avec de l'amasi ou du ragoût."
+      },
+      {
+        "id": "zu-k4c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sour milk\" in Zulu?",
+        "questionFr": "Comment dit-on « Lait caillé » en zoulou ?",
+        "correctAnswer": "Amasi",
+        "options": [
+          "Amasi",
+          "Iqhwa",
+          "Kuyashisa",
+          "Kuyabanda"
+        ],
+        "explain": "\"Amasi\" = Sour milk.",
+        "explainFr": "« Amasi » = Lait caillé."
+      },
+      {
+        "id": "zu-k4c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ice, frost\" in Zulu?",
+        "questionFr": "Comment dit-on « Glace, gel » en zoulou ?",
+        "correctAnswer": "Iqhwa",
+        "options": [
+          "Iqhwa",
+          "Uphuthu",
+          "Iphalishi",
+          "Kuyabanda"
+        ],
+        "explain": "\"Iqhwa\" = Ice, frost.",
+        "explainFr": "« Iqhwa » = Glace, gel."
+      },
+      {
+        "id": "zu-k4c3-q16",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Uphuthu luyashisa! Letha amanzi.\"",
+        "questionFr": "Fais ce que demande Sipho : « Uphuthu luyashisa! Letha amanzi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "The porridge is hot: bring water.",
+        "explainFr": "La bouillie est chaude : apporte de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Uphuthu luyashisa! Letha amanzi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4c3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Porridge\" in Zulu?",
+        "questionFr": "Comment dit-on « Bouillie » en zoulou ?",
+        "correctAnswer": "Iphalishi",
+        "options": [
+          "Iphalishi",
+          "Iqhwa",
+          "Kuyashisa",
+          "Kuyabanda"
+        ],
+        "explain": "\"Iphalishi\" = Porridge.",
+        "explainFr": "« Iphalishi » = Bouillie."
+      },
+      {
+        "id": "zu-k4c3-q18",
+        "type": "type-answer",
+        "question": "Type \"It is hot\" in Zulu",
+        "questionFr": "Écris « Il fait chaud » en zoulou",
+        "correctAnswer": "Kuyashisa",
+        "explain": "\"Kuyashisa\" = It is hot.",
+        "explainFr": "« Kuyashisa » = Il fait chaud."
+      },
+      {
+        "id": "zu-k4c3-q19",
+        "type": "type-answer",
+        "question": "Type \"Crumbly maize porridge\" in Zulu",
+        "questionFr": "Écris « Bouillie de maïs émiettée » en zoulou",
+        "correctAnswer": "Uphuthu",
+        "explain": "\"Uphuthu\" = dry, crumbly maize porridge, eaten with amasi (sour milk) or stew.",
+        "explainFr": "« Uphuthu » = bouillie de maïs sèche et émiettée, avec de l'amasi ou du ragoût."
+      },
+      {
+        "id": "zu-k4c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is hot\" in Zulu?",
+        "questionFr": "Comment dit-on « Il fait chaud » en zoulou ?",
+        "correctAnswer": "Kuyashisa",
+        "options": [
+          "Iphalishi",
+          "Amasi",
+          "Kuyabanda",
+          "Kuyashisa"
+        ],
+        "explain": "\"Kuyashisa\" = It is hot.",
+        "explainFr": "« Kuyashisa » = Il fait chaud."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4c-4",
+    "stageId": "zulu-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kuyabiza, kushibhile: dear and cheap",
+    "titleFr": "Kuyabiza, kushibhile : cher et bon marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4c4-q1",
+        "type": "multiple-choice",
+        "question": "The cloth is R200. Nomsa says \"Kuyabiza kakhulu!\" What does she think?",
+        "questionFr": "Le tissu coûte 200 rands. Nomsa dit « Kuyabiza kakhulu ! » Qu'en pense-t-elle ?",
+        "correctAnswer": "Too expensive",
+        "options": [
+          "Too expensive",
+          "Very cheap",
+          "Very nice",
+          "Too small"
+        ],
+        "correctAnswerFr": "Trop cher",
+        "optionsFr": [
+          "Trop cher",
+          "Très bon marché",
+          "Très beau",
+          "Trop petit"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kuyabiza kakhulu! Yehlisa intengo."
+        }
+      },
+      {
+        "id": "zu-k4c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kuyabiza\" mean?",
+        "questionFr": "Que veut dire « Kuyabiza » ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "Price",
+          "It is heavy",
+          "Lower, bring down",
+          "It is expensive"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "Prix",
+          "C'est lourd",
+          "Baisse",
+          "C'est cher"
+        ],
+        "explain": "\"Kuyabiza\" = It is expensive.",
+        "explainFr": "« Kuyabiza » = C'est cher."
+      },
+      {
+        "id": "zu-k4c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kushibhile\" mean?",
+        "questionFr": "Que veut dire « Kushibhile » ?",
+        "correctAnswer": "It is cheap",
+        "options": [
+          "It is cheap",
+          "It is expensive",
+          "It is heavy",
+          "Lower, bring down"
+        ],
+        "correctAnswerFr": "C'est bon marché",
+        "optionsFr": [
+          "C'est bon marché",
+          "C'est cher",
+          "C'est lourd",
+          "Baisse"
+        ],
+        "explain": "\"Kushibhile\" = It is cheap.",
+        "explainFr": "« Kushibhile » = C'est bon marché."
+      },
+      {
+        "id": "zu-k4c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kuyasinda\" mean?",
+        "questionFr": "Que veut dire « Kuyasinda » ?",
+        "correctAnswer": "It is heavy",
+        "options": [
+          "Lower, bring down",
+          "It is heavy",
+          "It is cheap",
+          "Price"
+        ],
+        "correctAnswerFr": "C'est lourd",
+        "optionsFr": [
+          "Baisse",
+          "C'est lourd",
+          "C'est bon marché",
+          "Prix"
+        ],
+        "explain": "\"Kuyasinda\" = It is heavy.",
+        "explainFr": "« Kuyasinda » = C'est lourd."
+      },
+      {
+        "id": "zu-k4c4-q5",
+        "type": "multiple-choice",
+        "question": "Nomsa says \"Yehlisa intengo!\" What does she want?",
+        "questionFr": "Nomsa dit « Yehlisa intengo ! » Que veut-elle ?",
+        "correctAnswer": "A lower price",
+        "options": [
+          "A lower price",
+          "A bigger cloth",
+          "Her change",
+          "A bag"
+        ],
+        "correctAnswerFr": "Un prix plus bas",
+        "optionsFr": [
+          "Un prix plus bas",
+          "Un plus grand tissu",
+          "Sa monnaie",
+          "Un sac"
+        ]
+      },
+      {
+        "id": "zu-k4c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kulula\" mean?",
+        "questionFr": "Que veut dire « Kulula » ?",
+        "correctAnswer": "It is light, easy",
+        "options": [
+          "Lower, bring down",
+          "It is expensive",
+          "It is light, easy",
+          "It is cheap"
+        ],
+        "correctAnswerFr": "C'est léger, facile",
+        "optionsFr": [
+          "Baisse",
+          "C'est cher",
+          "C'est léger, facile",
+          "C'est bon marché"
+        ],
+        "explain": "\"Kulula\" = it is light AND it is easy.",
+        "explainFr": "« Kulula » = c'est léger ET c'est facile."
+      },
+      {
+        "id": "zu-k4c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yehlisa\" mean?",
+        "questionFr": "Que veut dire « Yehlisa » ?",
+        "correctAnswer": "Lower, bring down",
+        "options": [
+          "It is expensive",
+          "It is heavy",
+          "Lower, bring down",
+          "Price"
+        ],
+        "correctAnswerFr": "Baisse",
+        "optionsFr": [
+          "C'est cher",
+          "C'est lourd",
+          "Baisse",
+          "Prix"
+        ],
+        "explain": "\"Yehlisa intengo\" = lower the price.",
+        "explainFr": "« Yehlisa intengo » = baisse le prix."
+      },
+      {
+        "id": "zu-k4c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Intengo\" mean?",
+        "questionFr": "Que veut dire « Intengo » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "It is cheap",
+          "It is light, easy",
+          "Price",
+          "Lower, bring down"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "C'est bon marché",
+          "C'est léger, facile",
+          "Prix",
+          "Baisse"
+        ],
+        "explain": "\"Intengo\" = Price.",
+        "explainFr": "« Intengo » = Prix."
+      },
+      {
+        "id": "zu-k4c4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Ubhasikidi uyasinda! Wuthwale.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Ubhasikidi uyasinda! Wuthwale. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Uyasinda\" = it is heavy; \"wuthwale\" = carry it.",
+        "explainFr": "« Uyasinda » = il est lourd ; « wuthwale » = porte-le.",
+        "act": {
+          "scene": "obi",
+          "line": "Ubhasikidi uyasinda! Wuthwale.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4c4-q10",
+        "type": "type-answer",
+        "question": "Type \"It is cheap\" in Zulu",
+        "questionFr": "Écris « C'est bon marché » en zoulou",
+        "correctAnswer": "Kushibhile",
+        "explain": "\"Kushibhile\" = It is cheap.",
+        "explainFr": "« Kushibhile » = C'est bon marché."
+      },
+      {
+        "id": "zu-k4c4-q11",
+        "type": "type-answer",
+        "question": "Type \"It is heavy\" in Zulu",
+        "questionFr": "Écris « C'est lourd » en zoulou",
+        "correctAnswer": "Kuyasinda",
+        "explain": "\"Kuyasinda\" = It is heavy.",
+        "explainFr": "« Kuyasinda » = C'est lourd."
+      },
+      {
+        "id": "zu-k4c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is heavy\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est lourd » en zoulou ?",
+        "correctAnswer": "Kuyasinda",
+        "options": [
+          "Intengo",
+          "Kuyabiza",
+          "Kushibhile",
+          "Kuyasinda"
+        ],
+        "explain": "\"Kuyasinda\" = It is heavy.",
+        "explainFr": "« Kuyasinda » = C'est lourd."
+      },
+      {
+        "id": "zu-k4c4-q13",
+        "type": "multiple-choice",
+        "question": "Isinkwa yi-R10 kuphela. Is it cheap?",
+        "questionFr": "Isinkwa yi-R10 kuphela. Est-ce bon marché ?",
+        "correctAnswer": "Yes, kushibhile",
+        "options": [
+          "Yes, kushibhile",
+          "No, kuyabiza",
+          "No, kuyasinda",
+          "Yes, kuyabanda"
+        ],
+        "correctAnswerFr": "Oui, kushibhile",
+        "optionsFr": [
+          "Oui, kushibhile",
+          "Non, kuyabiza",
+          "Non, kuyasinda",
+          "Oui, kuyabanda"
+        ]
+      },
+      {
+        "id": "zu-k4c4-q14",
+        "type": "type-answer",
+        "question": "Type \"It is expensive\" in Zulu",
+        "questionFr": "Écris « C'est cher » en zoulou",
+        "correctAnswer": "Kuyabiza",
+        "explain": "\"Kuyabiza\" = It is expensive.",
+        "explainFr": "« Kuyabiza » = C'est cher."
+      },
+      {
+        "id": "zu-k4c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is expensive\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est cher » en zoulou ?",
+        "correctAnswer": "Kuyabiza",
+        "options": [
+          "Kuyasinda",
+          "Kulula",
+          "Intengo",
+          "Kuyabiza"
+        ],
+        "explain": "\"Kuyabiza\" = It is expensive.",
+        "explainFr": "« Kuyabiza » = C'est cher."
+      },
+      {
+        "id": "zu-k4c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower, bring down\" in Zulu?",
+        "questionFr": "Comment dit-on « Baisse » en zoulou ?",
+        "correctAnswer": "Yehlisa",
+        "options": [
+          "Intengo",
+          "Kuyabiza",
+          "Kuyasinda",
+          "Yehlisa"
+        ],
+        "explain": "\"Yehlisa intengo\" = lower the price.",
+        "explainFr": "« Yehlisa intengo » = baisse le prix."
+      },
+      {
+        "id": "zu-k4c4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Kulungile, ngizothenga. Thatha imali.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Kulungile, ngizothenga. Thatha imali. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "\"Ngizothenga\" = I will buy: take the money.",
+        "explainFr": "« Ngizothenga » = je vais acheter : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kulungile, ngizothenga. Thatha imali.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "zu-k4c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cheap\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est bon marché » en zoulou ?",
+        "correctAnswer": "Kushibhile",
+        "options": [
+          "Yehlisa",
+          "Kuyabiza",
+          "Kushibhile",
+          "Kuyasinda"
+        ],
+        "explain": "\"Kushibhile\" = It is cheap.",
+        "explainFr": "« Kushibhile » = C'est bon marché."
+      },
+      {
+        "id": "zu-k4c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Zulu?",
+        "questionFr": "Comment dit-on « Prix » en zoulou ?",
+        "correctAnswer": "Intengo",
+        "options": [
+          "Kushibhile",
+          "Yehlisa",
+          "Kuyabiza",
+          "Intengo"
+        ],
+        "explain": "\"Intengo\" = Price.",
+        "explainFr": "« Intengo » = Prix."
+      },
+      {
+        "id": "zu-k4c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is light, easy\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est léger, facile » en zoulou ?",
+        "correctAnswer": "Kulula",
+        "options": [
+          "Kuyasinda",
+          "Intengo",
+          "Kulula",
+          "Kuyabiza"
+        ],
+        "explain": "\"Kulula\" = it is light AND it is easy.",
+        "explainFr": "« Kulula » = c'est léger ET c'est facile."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4c-5",
+    "stageId": "zulu-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the describing chest",
+    "titleFr": "Révision : le coffre des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4c5-q1",
+        "type": "multiple-choice",
+        "question": "Nomsa holds up blue cloth with tiny white patterns. What is it called?",
+        "questionFr": "Nomsa montre un tissu bleu à petits motifs blancs. Comment s'appelle-t-il ?",
+        "correctAnswer": "Isishweshwe",
+        "options": [
+          "Isishweshwe",
+          "Isinkwa",
+          "Insipho",
+          "Irayisi"
+        ],
+        "explain": "Isishweshwe: printed cotton worn for weddings and special days, in indigo blue, brown and red.",
+        "explainFr": "Isishweshwe : coton imprimé porté aux mariages et jours de fête, en bleu indigo, marron et rouge."
+      },
+      {
+        "id": "zu-k4c5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Nginike izicathulo.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Nginike izicathulo. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Izicathulo\" = shoes.",
+        "explainFr": "« Izicathulo » = chaussures.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nginike izicathulo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k4c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cheap\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est bon marché » en zoulou ?",
+        "correctAnswer": "Kushibhile",
+        "options": [
+          "Yehlisa",
+          "Kuyabiza",
+          "Kushibhile",
+          "Kuyasinda"
+        ],
+        "explain": "\"Kushibhile\" = It is cheap.",
+        "explainFr": "« Kushibhile » = C'est bon marché."
+      },
+      {
+        "id": "zu-k4c5-q4",
+        "type": "type-answer",
+        "question": "Type \"It is cheap\" in Zulu",
+        "questionFr": "Écris « C'est bon marché » en zoulou",
+        "correctAnswer": "Kushibhile",
+        "explain": "\"Kushibhile\" = It is cheap.",
+        "explainFr": "« Kushibhile » = C'est bon marché."
+      },
+      {
+        "id": "zu-k4c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Intengo\" mean?",
+        "questionFr": "Que veut dire « Intengo » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "It is cheap",
+          "It is light, easy",
+          "Price",
+          "Lower, bring down"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "C'est bon marché",
+          "C'est léger, facile",
+          "Prix",
+          "Baisse"
+        ],
+        "explain": "\"Intengo\" = Price.",
+        "explainFr": "« Intengo » = Prix."
+      },
+      {
+        "id": "zu-k4c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big (isi- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Grand (chose en isi-) » en zoulou ?",
+        "correctAnswer": "Esikhulu",
+        "options": [
+          "Iduku",
+          "Esikhulu",
+          "Izicathulo",
+          "Esincane"
+        ],
+        "explain": "\"Esikhulu\" = Big (isi- thing).",
+        "explainFr": "« Esikhulu » = Grand (chose en isi-)."
+      },
+      {
+        "id": "zu-k4c5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Zulu?",
+        "questionFr": "Comment dit-on « Chemise » en zoulou ?",
+        "correctAnswer": "Ihembe",
+        "options": [
+          "Ihembe",
+          "Entsha",
+          "Enhle",
+          "Endala"
+        ],
+        "explain": "\"Ihembe\" = Shirt.",
+        "explainFr": "« Ihembe » = Chemise."
+      },
+      {
+        "id": "zu-k4c5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Iduku\" mean?",
+        "questionFr": "Que veut dire « Iduku » ?",
+        "correctAnswer": "Head-scarf",
+        "options": [
+          "Big (isi- thing)",
+          "Head-scarf",
+          "Small (isi- thing)",
+          "Shoes"
+        ],
+        "correctAnswerFr": "Foulard",
+        "optionsFr": [
+          "Grand (chose en isi-)",
+          "Foulard",
+          "Petit (chose en isi-)",
+          "Chaussures"
+        ],
+        "explain": "\"Iduku\" = Head-scarf.",
+        "explainFr": "« Iduku » = Foulard."
+      },
+      {
+        "id": "zu-k4c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Amasi\" mean?",
+        "questionFr": "Que veut dire « Amasi » ?",
+        "correctAnswer": "Sour milk",
+        "options": [
+          "Porridge",
+          "Sour milk",
+          "It is hot",
+          "Ice, frost"
+        ],
+        "correctAnswerFr": "Lait caillé",
+        "optionsFr": [
+          "Bouillie",
+          "Lait caillé",
+          "Il fait chaud",
+          "Glace, gel"
+        ],
+        "explain": "\"Amasi\" = Sour milk.",
+        "explainFr": "« Amasi » = Lait caillé."
+      },
+      {
+        "id": "zu-k4c5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ubukeka kahle\" mean?",
+        "questionFr": "Que veut dire « Ubukeka kahle » ?",
+        "correctAnswer": "You look nice",
+        "options": [
+          "Shirt",
+          "You look nice",
+          "Bad, ugly (in- thing)",
+          "Nice, beautiful (in- thing)"
+        ],
+        "correctAnswerFr": "Tu es beau / belle",
+        "optionsFr": [
+          "Chemise",
+          "Tu es beau / belle",
+          "Mauvais, laid",
+          "Beau (chose en in-)"
+        ],
+        "explain": "\"Ubukeka kahle\" = You look nice.",
+        "explainFr": "« Ubukeka kahle » = Tu es beau / belle."
+      },
+      {
+        "id": "zu-k4c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Porridge\" in Zulu?",
+        "questionFr": "Comment dit-on « Bouillie » en zoulou ?",
+        "correctAnswer": "Iphalishi",
+        "options": [
+          "Iphalishi",
+          "Iqhwa",
+          "Kuyashisa",
+          "Kuyabanda"
+        ],
+        "explain": "\"Iphalishi\" = Porridge.",
+        "explainFr": "« Iphalishi » = Bouillie."
+      },
+      {
+        "id": "zu-k4c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"New (in- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Neuf (chose en in-) » en zoulou ?",
+        "correctAnswer": "Entsha",
+        "options": [
+          "Enhle",
+          "Endala",
+          "Entsha",
+          "Imbi"
+        ],
+        "explain": "\"Entsha\" = New (in- thing).",
+        "explainFr": "« Entsha » = Neuf (chose en in-)."
+      },
+      {
+        "id": "zu-k4c5-q13",
+        "type": "type-answer",
+        "question": "Type \"It is hot\" in Zulu",
+        "questionFr": "Écris « Il fait chaud » en zoulou",
+        "correctAnswer": "Kuyashisa",
+        "explain": "\"Kuyashisa\" = It is hot.",
+        "explainFr": "« Kuyashisa » = Il fait chaud."
+      },
+      {
+        "id": "zu-k4c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"You look nice\" in Zulu?",
+        "questionFr": "Comment dit-on « Tu es beau / belle » en zoulou ?",
+        "correctAnswer": "Ubukeka kahle",
+        "options": [
+          "Ihembe",
+          "Entsha",
+          "Ubukeka kahle",
+          "Endala"
+        ],
+        "explain": "\"Ubukeka kahle\" = You look nice.",
+        "explainFr": "« Ubukeka kahle » = Tu es beau / belle."
+      },
+      {
+        "id": "zu-k4c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Crumbly maize porridge\" in Zulu?",
+        "questionFr": "Comment dit-on « Bouillie de maïs émiettée » en zoulou ?",
+        "correctAnswer": "Uphuthu",
+        "options": [
+          "Iphalishi",
+          "Uphuthu",
+          "Kuyashisa",
+          "Kuyabanda"
+        ],
+        "explain": "\"Uphuthu\" = dry, crumbly maize porridge, eaten with amasi (sour milk) or stew.",
+        "explainFr": "« Uphuthu » = bouillie de maïs sèche et émiettée, avec de l'amasi ou du ragoût."
+      },
+      {
+        "id": "zu-k4c5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Uphuthu luyashisa! Letha amanzi.\"",
+        "questionFr": "Fais ce que demande Sipho : « Uphuthu luyashisa! Letha amanzi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "The porridge is hot: bring water.",
+        "explainFr": "La bouillie est chaude : apporte de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Uphuthu luyashisa! Letha amanzi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k4c5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Kulungile, ngizothenga. Thatha imali.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Kulungile, ngizothenga. Thatha imali. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "\"Ngizothenga\" = I will buy: take the money.",
+        "explainFr": "« Ngizothenga » = je vais acheter : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kulungile, ngizothenga. Thatha imali.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "zu-k4c5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Lesi sikhwama sihle. Nginike sona.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Lesi sikhwama sihle. Nginike sona. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Lesi sikhwama sihle\" = this bag is nice.",
+        "explainFr": "« Lesi sikhwama sihle » = ce sac est beau.",
+        "act": {
+          "scene": "cloth",
+          "line": "Lesi sikhwama sihle. Nginike sona.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k4c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower, bring down\" in Zulu?",
+        "questionFr": "Comment dit-on « Baisse » en zoulou ?",
+        "correctAnswer": "Yehlisa",
+        "options": [
+          "Intengo",
+          "Kuyabiza",
+          "Kuyasinda",
+          "Yehlisa"
+        ],
+        "explain": "\"Yehlisa intengo\" = lower the price.",
+        "explainFr": "« Yehlisa intengo » = baisse le prix."
+      },
+      {
+        "id": "zu-k4c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cloth\" in Zulu?",
+        "questionFr": "Comment dit-on « Tissu » en zoulou ?",
+        "correctAnswer": "Indwangu",
+        "options": [
+          "Esikhulu",
+          "Indwangu",
+          "Iduku",
+          "Isigqoko"
+        ],
+        "explain": "\"Indwangu\" = cloth; isishweshwe is the famous printed cotton (blue, brown, red) of South Africa.",
+        "explainFr": "« Indwangu » = tissu ; l'isishweshwe est le célèbre coton imprimé (bleu, marron, rouge) d'Afrique du Sud."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4c-6",
+    "stageId": "zulu-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Usuku lokuthenga: a day of shopping",
+    "titleFr": "Usuku lokuthenga : une journée de courses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4c6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Nginike indwangu entsha.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Nginike indwangu entsha. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "New cloth.",
+        "explainFr": "Un tissu neuf.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nginike indwangu entsha.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Intengo\" mean?",
+        "questionFr": "Que veut dire « Intengo » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "It is cheap",
+          "It is light, easy",
+          "Price",
+          "Lower, bring down"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "C'est bon marché",
+          "C'est léger, facile",
+          "Prix",
+          "Baisse"
+        ],
+        "explain": "\"Intengo\" = Price.",
+        "explainFr": "« Intengo » = Prix."
+      },
+      {
+        "id": "zu-k4c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Isigqoko\" mean?",
+        "questionFr": "Que veut dire « Isigqoko » ?",
+        "correctAnswer": "Hat, cap",
+        "options": [
+          "Hat, cap",
+          "Head-scarf",
+          "Shoes",
+          "Cloth"
+        ],
+        "correctAnswerFr": "Chapeau, bonnet",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Foulard",
+          "Chaussures",
+          "Tissu"
+        ],
+        "explain": "\"Isigqoko\" = Hat, cap.",
+        "explainFr": "« Isigqoko » = Chapeau, bonnet."
+      },
+      {
+        "id": "zu-k4c6-q4",
+        "type": "multiple-choice",
+        "question": "The cloth is R200. Nomsa:",
+        "questionFr": "Le tissu coûte 200 rands. Nomsa :",
+        "correctAnswer": "Kuyabiza kakhulu! Yehlisa intengo.",
+        "options": [
+          "Kuyabiza kakhulu! Yehlisa intengo.",
+          "Kushibhile kakhulu!",
+          "Ekhaya!",
+          "Lala kahle!"
+        ]
+      },
+      {
+        "id": "zu-k4c6-q5",
+        "type": "type-answer",
+        "question": "Type \"Crumbly maize porridge\" in Zulu",
+        "questionFr": "Écris « Bouillie de maïs émiettée » en zoulou",
+        "correctAnswer": "Uphuthu",
+        "explain": "\"Uphuthu\" = dry, crumbly maize porridge, eaten with amasi (sour milk) or stew.",
+        "explainFr": "« Uphuthu » = bouillie de maïs sèche et émiettée, avec de l'amasi ou du ragoût."
+      },
+      {
+        "id": "zu-k4c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big (isi- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Grand (chose en isi-) » en zoulou ?",
+        "correctAnswer": "Esikhulu",
+        "options": [
+          "Iduku",
+          "Esikhulu",
+          "Izicathulo",
+          "Esincane"
+        ],
+        "explain": "\"Esikhulu\" = Big (isi- thing).",
+        "explainFr": "« Esikhulu » = Grand (chose en isi-)."
+      },
+      {
+        "id": "zu-k4c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Kulungile. Thatha imali.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Kulungile. Thatha imali. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Deal: take the money.",
+        "explainFr": "Marché conclu : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kulungile. Thatha imali.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "zu-k4c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Indwangu\" mean?",
+        "questionFr": "Que veut dire « Indwangu » ?",
+        "correctAnswer": "Cloth",
+        "options": [
+          "Hat, cap",
+          "Shoes",
+          "Head-scarf",
+          "Cloth"
+        ],
+        "correctAnswerFr": "Tissu",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Chaussures",
+          "Foulard",
+          "Tissu"
+        ],
+        "explain": "\"Indwangu\" = cloth; isishweshwe is the famous printed cotton (blue, brown, red) of South Africa.",
+        "explainFr": "« Indwangu » = tissu ; l'isishweshwe est le célèbre coton imprimé (bleu, marron, rouge) d'Afrique du Sud."
+      },
+      {
+        "id": "zu-k4c6-q9",
+        "type": "type-answer",
+        "question": "Type \"It is expensive\" in Zulu",
+        "questionFr": "Écris « C'est cher » en zoulou",
+        "correctAnswer": "Kuyabiza",
+        "explain": "\"Kuyabiza\" = It is expensive.",
+        "explainFr": "« Kuyabiza » = C'est cher."
+      },
+      {
+        "id": "zu-k4c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Ngifuna isigqoko esikhulu.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Ngifuna isigqoko esikhulu. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "A big cap for the elder.",
+        "explainFr": "Un grand bonnet pour l'ancien.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ngifuna isigqoko esikhulu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k4c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hat, cap\" in Zulu?",
+        "questionFr": "Comment dit-on « Chapeau, bonnet » en zoulou ?",
+        "correctAnswer": "Isigqoko",
+        "options": [
+          "Izicathulo",
+          "Isigqoko",
+          "Esikhulu",
+          "Iduku"
+        ],
+        "explain": "\"Isigqoko\" = Hat, cap.",
+        "explainFr": "« Isigqoko » = Chapeau, bonnet."
+      },
+      {
+        "id": "zu-k4c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sour milk\" in Zulu?",
+        "questionFr": "Comment dit-on « Lait caillé » en zoulou ?",
+        "correctAnswer": "Amasi",
+        "options": [
+          "Amasi",
+          "Iqhwa",
+          "Kuyashisa",
+          "Kuyabanda"
+        ],
+        "explain": "\"Amasi\" = Sour milk.",
+        "explainFr": "« Amasi » = Lait caillé."
+      },
+      {
+        "id": "zu-k4c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Kuyabanda. Letha izinkuni zomlilo.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Kuyabanda. Letha izinkuni zomlilo. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Evening is cold: firewood.",
+        "explainFr": "Le soir est frais : du bois.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kuyabanda. Letha izinkuni zomlilo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Entsha\" mean?",
+        "questionFr": "Que veut dire « Entsha » ?",
+        "correctAnswer": "New (in- thing)",
+        "options": [
+          "Shirt",
+          "New (in- thing)",
+          "Old (in- thing)",
+          "Bad, ugly (in- thing)"
+        ],
+        "correctAnswerFr": "Neuf (chose en in-)",
+        "optionsFr": [
+          "Chemise",
+          "Neuf (chose en in-)",
+          "Vieux (chose en in-)",
+          "Mauvais, laid"
+        ],
+        "explain": "\"Entsha\" = New (in- thing).",
+        "explainFr": "« Entsha » = Neuf (chose en in-)."
+      },
+      {
+        "id": "zu-k4c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is expensive\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est cher » en zoulou ?",
+        "correctAnswer": "Kuyabiza",
+        "options": [
+          "Kuyasinda",
+          "Kulula",
+          "Intengo",
+          "Kuyabiza"
+        ],
+        "explain": "\"Kuyabiza\" = It is expensive.",
+        "explainFr": "« Kuyabiza » = C'est cher."
+      },
+      {
+        "id": "zu-k4c6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Uphuthu luvuthiwe. Lulethe.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Uphuthu luvuthiwe. Lulethe. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the porridge.",
+        "explainFr": "Apporte la bouillie.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Uphuthu luvuthiwe. Lulethe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Iduku\" mean?",
+        "questionFr": "Que veut dire « Iduku » ?",
+        "correctAnswer": "Head-scarf",
+        "options": [
+          "Big (isi- thing)",
+          "Head-scarf",
+          "Small (isi- thing)",
+          "Shoes"
+        ],
+        "correctAnswerFr": "Foulard",
+        "optionsFr": [
+          "Grand (chose en isi-)",
+          "Foulard",
+          "Petit (chose en isi-)",
+          "Chaussures"
+        ],
+        "explain": "\"Iduku\" = Head-scarf.",
+        "explainFr": "« Iduku » = Foulard."
+      },
+      {
+        "id": "zu-k4c6-q18",
+        "type": "type-answer",
+        "question": "Type \"Nice, beautiful (in- thing)\" in Zulu",
+        "questionFr": "Écris « Beau (chose en in-) » en zoulou",
+        "correctAnswer": "Enhle",
+        "explain": "\"Enhle\" = Nice, beautiful (in- thing).",
+        "explainFr": "« Enhle » = Beau (chose en in-)."
+      },
+      {
+        "id": "zu-k4c6-q19",
+        "type": "multiple-choice",
+        "question": "Nomsa wears her new dress to dinner. You say:",
+        "questionFr": "Nomsa porte sa nouvelle robe au dîner. Tu dis :",
+        "correctAnswer": "Ubukeka kahle!",
+        "options": [
+          "Ubukeka kahle!",
+          "Kuyabiza!",
+          "Kuphelile!",
+          "Anginamali!"
+        ]
+      },
+      {
+        "id": "zu-k4c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Enhle\" mean?",
+        "questionFr": "Que veut dire « Enhle » ?",
+        "correctAnswer": "Nice, beautiful (in- thing)",
+        "options": [
+          "You look nice",
+          "New (in- thing)",
+          "Old (in- thing)",
+          "Nice, beautiful (in- thing)"
+        ],
+        "correctAnswerFr": "Beau (chose en in-)",
+        "optionsFr": [
+          "Tu es beau / belle",
+          "Neuf (chose en in-)",
+          "Vieux (chose en in-)",
+          "Beau (chose en in-)"
+        ],
+        "explain": "\"Enhle\" = Nice, beautiful (in- thing).",
+        "explainFr": "« Enhle » = Beau (chose en in-)."
+      }
+    ]
+  },
+  {
+    "id": "zu-k4c-7",
+    "stageId": "zulu-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo sokuchaza: the describing test",
+    "titleFr": "Isivivinyo sokuchaza : l'épreuve des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k4c7-q1",
+        "type": "multiple-choice",
+        "question": "The describing test. The basket is light, not heavy:",
+        "questionFr": "L'épreuve des descriptions. Le panier est léger, pas lourd :",
+        "correctAnswer": "Ubhasikidi ulula",
+        "options": [
+          "Ubhasikidi ulula",
+          "Ubhasikidi uyasinda",
+          "Ubhasikidi uyabiza",
+          "Ubhasikidi umdala"
+        ],
+        "explain": "\"Ulula\" = it is light (u- for ubhasikidi).",
+        "explainFr": "« Ulula » = il est léger."
+      },
+      {
+        "id": "zu-k4c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Entsha\" mean?",
+        "questionFr": "Que veut dire « Entsha » ?",
+        "correctAnswer": "New (in- thing)",
+        "options": [
+          "Shirt",
+          "New (in- thing)",
+          "Old (in- thing)",
+          "Bad, ugly (in- thing)"
+        ],
+        "correctAnswerFr": "Neuf (chose en in-)",
+        "optionsFr": [
+          "Chemise",
+          "Neuf (chose en in-)",
+          "Vieux (chose en in-)",
+          "Mauvais, laid"
+        ],
+        "explain": "\"Entsha\" = New (in- thing).",
+        "explainFr": "« Entsha » = Neuf (chose en in-)."
+      },
+      {
+        "id": "zu-k4c7-m2",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Uphuthu luvuthiwe. Lulethe.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Uphuthu luvuthiwe. Lulethe. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the porridge.",
+        "explainFr": "Apporte la bouillie.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Uphuthu luvuthiwe. Lulethe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k4c7-m3",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Ngifuna isigqoko esikhulu.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Ngifuna isigqoko esikhulu. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "A big cap for the elder.",
+        "explainFr": "Un grand bonnet pour l'ancien.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ngifuna isigqoko esikhulu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k4c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Amasi\" mean?",
+        "questionFr": "Que veut dire « Amasi » ?",
+        "correctAnswer": "Sour milk",
+        "options": [
+          "Porridge",
+          "Sour milk",
+          "It is hot",
+          "Ice, frost"
+        ],
+        "correctAnswerFr": "Lait caillé",
+        "optionsFr": [
+          "Bouillie",
+          "Lait caillé",
+          "Il fait chaud",
+          "Glace, gel"
+        ],
+        "explain": "\"Amasi\" = Sour milk.",
+        "explainFr": "« Amasi » = Lait caillé."
+      },
+      {
+        "id": "zu-k4c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Izicathulo\" mean?",
+        "questionFr": "Que veut dire « Izicathulo » ?",
+        "correctAnswer": "Shoes",
+        "options": [
+          "Cloth",
+          "Head-scarf",
+          "Shoes",
+          "Big (isi- thing)"
+        ],
+        "correctAnswerFr": "Chaussures",
+        "optionsFr": [
+          "Tissu",
+          "Foulard",
+          "Chaussures",
+          "Grand (chose en isi-)"
+        ],
+        "explain": "\"Izicathulo\" = Shoes.",
+        "explainFr": "« Izicathulo » = Chaussures."
+      },
+      {
+        "id": "zu-k4c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Crumbly maize porridge\" in Zulu?",
+        "questionFr": "Comment dit-on « Bouillie de maïs émiettée » en zoulou ?",
+        "correctAnswer": "Uphuthu",
+        "options": [
+          "Iphalishi",
+          "Uphuthu",
+          "Kuyashisa",
+          "Kuyabanda"
+        ],
+        "explain": "\"Uphuthu\" = dry, crumbly maize porridge, eaten with amasi (sour milk) or stew.",
+        "explainFr": "« Uphuthu » = bouillie de maïs sèche et émiettée, avec de l'amasi ou du ragoût."
+      },
+      {
+        "id": "zu-k4c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big (isi- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Grand (chose en isi-) » en zoulou ?",
+        "correctAnswer": "Esikhulu",
+        "options": [
+          "Iduku",
+          "Esikhulu",
+          "Izicathulo",
+          "Esincane"
+        ],
+        "explain": "\"Esikhulu\" = Big (isi- thing).",
+        "explainFr": "« Esikhulu » = Grand (chose en isi-)."
+      },
+      {
+        "id": "zu-k4c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ubukeka kahle\" mean?",
+        "questionFr": "Que veut dire « Ubukeka kahle » ?",
+        "correctAnswer": "You look nice",
+        "options": [
+          "Shirt",
+          "You look nice",
+          "Bad, ugly (in- thing)",
+          "Nice, beautiful (in- thing)"
+        ],
+        "correctAnswerFr": "Tu es beau / belle",
+        "optionsFr": [
+          "Chemise",
+          "Tu es beau / belle",
+          "Mauvais, laid",
+          "Beau (chose en in-)"
+        ],
+        "explain": "\"Ubukeka kahle\" = You look nice.",
+        "explainFr": "« Ubukeka kahle » = Tu es beau / belle."
+      },
+      {
+        "id": "zu-k4c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ice, frost\" in Zulu?",
+        "questionFr": "Comment dit-on « Glace, gel » en zoulou ?",
+        "correctAnswer": "Iqhwa",
+        "options": [
+          "Iqhwa",
+          "Uphuthu",
+          "Iphalishi",
+          "Kuyabanda"
+        ],
+        "explain": "\"Iqhwa\" = Ice, frost.",
+        "explainFr": "« Iqhwa » = Glace, gel."
+      },
+      {
+        "id": "zu-k4c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is expensive\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est cher » en zoulou ?",
+        "correctAnswer": "Kuyabiza",
+        "options": [
+          "Kuyasinda",
+          "Kulula",
+          "Intengo",
+          "Kuyabiza"
+        ],
+        "explain": "\"Kuyabiza\" = It is expensive.",
+        "explainFr": "« Kuyabiza » = C'est cher."
+      },
+      {
+        "id": "zu-k4c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hat, cap\" in Zulu?",
+        "questionFr": "Comment dit-on « Chapeau, bonnet » en zoulou ?",
+        "correctAnswer": "Isigqoko",
+        "options": [
+          "Izicathulo",
+          "Isigqoko",
+          "Esikhulu",
+          "Iduku"
+        ],
+        "explain": "\"Isigqoko\" = Hat, cap.",
+        "explainFr": "« Isigqoko » = Chapeau, bonnet."
+      },
+      {
+        "id": "zu-k4c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old (in- thing)\" in Zulu?",
+        "questionFr": "Comment dit-on « Vieux (chose en in-) » en zoulou ?",
+        "correctAnswer": "Endala",
+        "options": [
+          "Endala",
+          "Imbi",
+          "Entsha",
+          "Ihembe"
+        ],
+        "explain": "\"-dala\" = old: indwangu endala; for people too, umuntu omdala.",
+        "explainFr": "« -dala » = vieux : indwangu endala ; pour les gens aussi, umuntu omdala."
+      },
+      {
+        "id": "zu-k4c7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Intengo\" mean?",
+        "questionFr": "Que veut dire « Intengo » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "It is cheap",
+          "It is light, easy",
+          "Price",
+          "Lower, bring down"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "C'est bon marché",
+          "C'est léger, facile",
+          "Prix",
+          "Baisse"
+        ],
+        "explain": "\"Intengo\" = Price.",
+        "explainFr": "« Intengo » = Prix."
+      },
+      {
+        "id": "zu-k4c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is cheap\" in Zulu?",
+        "questionFr": "Comment dit-on « C'est bon marché » en zoulou ?",
+        "correctAnswer": "Kushibhile",
+        "options": [
+          "Yehlisa",
+          "Kuyabiza",
+          "Kushibhile",
+          "Kuyasinda"
+        ],
+        "explain": "\"Kushibhile\" = It is cheap.",
+        "explainFr": "« Kushibhile » = C'est bon marché."
+      },
+      {
+        "id": "zu-k4c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Iphalishi\" mean?",
+        "questionFr": "Que veut dire « Iphalishi » ?",
+        "correctAnswer": "Porridge",
+        "options": [
+          "Ice, frost",
+          "It is cold",
+          "Porridge",
+          "It is hot"
+        ],
+        "correctAnswerFr": "Bouillie",
+        "optionsFr": [
+          "Glace, gel",
+          "Il fait froid",
+          "Bouillie",
+          "Il fait chaud"
+        ],
+        "explain": "\"Iphalishi\" = Porridge.",
+        "explainFr": "« Iphalishi » = Bouillie."
+      },
+      {
+        "id": "zu-k4c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Endala\" mean?",
+        "questionFr": "Que veut dire « Endala » ?",
+        "correctAnswer": "Old (in- thing)",
+        "options": [
+          "New (in- thing)",
+          "Old (in- thing)",
+          "Shirt",
+          "You look nice"
+        ],
+        "correctAnswerFr": "Vieux (chose en in-)",
+        "optionsFr": [
+          "Neuf (chose en in-)",
+          "Vieux (chose en in-)",
+          "Chemise",
+          "Tu es beau / belle"
+        ],
+        "explain": "\"-dala\" = old: indwangu endala; for people too, umuntu omdala.",
+        "explainFr": "« -dala » = vieux : indwangu endala ; pour les gens aussi, umuntu omdala."
+      },
+      {
+        "id": "zu-k4c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Kushibhile\" mean?",
+        "questionFr": "Que veut dire « Kushibhile » ?",
+        "correctAnswer": "It is cheap",
+        "options": [
+          "It is cheap",
+          "It is expensive",
+          "It is heavy",
+          "Lower, bring down"
+        ],
+        "correctAnswerFr": "C'est bon marché",
+        "optionsFr": [
+          "C'est bon marché",
+          "C'est cher",
+          "C'est lourd",
+          "Baisse"
+        ],
+        "explain": "\"Kushibhile\" = It is cheap.",
+        "explainFr": "« Kushibhile » = C'est bon marché."
+      },
+      {
+        "id": "zu-k4c7-m18",
+        "type": "multiple-choice",
+        "question": "Nomsa: \"Isigqoko lesi sikhulu kakhulu!\" What is wrong?",
+        "questionFr": "Nomsa : « Isigqoko lesi sikhulu kakhulu ! » Quel est le problème ?",
+        "correctAnswer": "It is too big",
+        "options": [
+          "It is too big",
+          "It is too small",
+          "It is too old",
+          "It is too dear"
+        ],
+        "correctAnswerFr": "Il est trop grand",
+        "optionsFr": [
+          "Il est trop grand",
+          "Il est trop petit",
+          "Il est trop vieux",
+          "Il est trop cher"
+        ]
+      },
+      {
+        "id": "zu-k4c7-q20",
+        "type": "multiple-choice",
+        "question": "Baba Dube: \"Uyachaza kahle!\" What do you do well?",
+        "questionFr": "Baba Dube : « Uyachaza kahle ! » Que fais-tu bien ?",
+        "correctAnswer": "Describe things",
+        "options": [
+          "Describe things",
+          "Run",
+          "Sleep",
+          "Fish"
+        ],
+        "correctAnswerFr": "Décrire les choses",
+        "optionsFr": [
+          "Décrire les choses",
+          "Courir",
+          "Dormir",
+          "Pêcher"
+        ]
+      }
+    ]
+  },
+  // <<< stage-4
   // <<< new course end
   // STAGE 1 - MISSION 1: GREETINGS (20 questions, 10 will be randomly selected)
   {
