@@ -8210,6 +8210,8188 @@ export const twiLessons: Lesson[] = [
     ]
   },
   // <<< stage-1
+  // >>> stage-2 (art/lessons/twi_stage2.py)
+  {
+    "id": "tw-k2a-1",
+    "stageId": "twi-stage-2",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Akwaaba! Arriving at the palace",
+    "titleFr": "Akwaaba ! Arriver au palais",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2a1-q1",
+        "type": "multiple-choice",
+        "question": "You reach the palace. Nana Owusu greets you at the veranda. What does he say?",
+        "questionFr": "Tu arrives au palais. Nana Owusu te reçoit sous la véranda. Que dit-il ?",
+        "correctAnswer": "Welcome",
+        "options": [
+          "Welcome",
+          "Goodbye",
+          "Sorry",
+          "Go away"
+        ],
+        "correctAnswerFr": "Bienvenue",
+        "optionsFr": [
+          "Bienvenue",
+          "Au revoir",
+          "Pardon",
+          "Va-t-en"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Akwaaba, me ba!",
+          "wave": true,
+          "reply": "Medaase, Nana!"
+        }
+      },
+      {
+        "id": "tw-k2a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ahemfie\" mean?",
+        "questionFr": "Que veut dire « Ahemfie » ?",
+        "correctAnswer": "Palace",
+        "options": [
+          "Spokesman",
+          "Palace",
+          "Visitor, guest",
+          "Chief, king"
+        ],
+        "correctAnswerFr": "Palais",
+        "optionsFr": [
+          "Porte-parole",
+          "Palais",
+          "Visiteur, invité",
+          "Chef, roi"
+        ],
+        "explain": "\"Ahemfie\" = the chief's house, the palace (ɔhene = chief, fie = house).",
+        "explainFr": "« Ahemfie » = la maison du chef, le palais."
+      },
+      {
+        "id": "tw-k2a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔhene\" mean?",
+        "questionFr": "Que veut dire « Ɔhene » ?",
+        "correctAnswer": "Chief, king",
+        "options": [
+          "Spokesman",
+          "Chief, king",
+          "Visitor, guest",
+          "Welcome"
+        ],
+        "correctAnswerFr": "Chef, roi",
+        "optionsFr": [
+          "Porte-parole",
+          "Chef, roi",
+          "Visiteur, invité",
+          "Bienvenue"
+        ],
+        "explain": "\"Ɔhene\" = Chief, king.",
+        "explainFr": "« Ɔhene » = Chef, roi."
+      },
+      {
+        "id": "tw-k2a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Akwaaba. Tena ase.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Akwaaba. Tena ase. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "The elder welcomes you and asks you to sit.",
+        "explainFr": "L'ancien t'accueille et te demande de t'asseoir.",
+        "act": {
+          "scene": "obi",
+          "line": "Akwaaba. Tena ase.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Akwaaba\" mean?",
+        "questionFr": "Que veut dire « Akwaaba » ?",
+        "correctAnswer": "Welcome",
+        "options": [
+          "Sit down",
+          "Welcome",
+          "Spokesman",
+          "Palace"
+        ],
+        "correctAnswerFr": "Bienvenue",
+        "optionsFr": [
+          "Assieds-toi",
+          "Bienvenue",
+          "Porte-parole",
+          "Palais"
+        ],
+        "explain": "\"Akwaaba\" = Welcome.",
+        "explainFr": "« Akwaaba » = Bienvenue."
+      },
+      {
+        "id": "tw-k2a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Tena ase\" mean?",
+        "questionFr": "Que veut dire « Tena ase » ?",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Welcome",
+          "Chief, king",
+          "Sit down",
+          "Spokesman"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Bienvenue",
+          "Chef, roi",
+          "Assieds-toi",
+          "Porte-parole"
+        ],
+        "explain": "\"Tena\" = sit, stay; \"ase\" = down.",
+        "explainFr": "« Tena » = s'asseoir, « ase » = en bas."
+      },
+      {
+        "id": "tw-k2a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔkyeame\" mean?",
+        "questionFr": "Que veut dire « Ɔkyeame » ?",
+        "correctAnswer": "Spokesman",
+        "options": [
+          "Chief, king",
+          "Palace",
+          "Visitor, guest",
+          "Spokesman"
+        ],
+        "correctAnswerFr": "Porte-parole",
+        "optionsFr": [
+          "Chef, roi",
+          "Palais",
+          "Visiteur, invité",
+          "Porte-parole"
+        ],
+        "explain": "\"Ɔkyeame\" = the chief's spokesman: you speak to the chief through him.",
+        "explainFr": "« Ɔkyeame » = le porte-parole du chef : on parle au chef par lui."
+      },
+      {
+        "id": "tw-k2a1-q8",
+        "type": "multiple-choice",
+        "question": "A guest sits down at an Akan house. What comes first?",
+        "questionFr": "Un invité s'assoit dans une maison akan. Que vient-il en premier ?",
+        "correctAnswer": "Water to drink",
+        "options": [
+          "Water to drink",
+          "A bill to pay",
+          "A song",
+          "A test"
+        ],
+        "correctAnswerFr": "De l'eau à boire",
+        "optionsFr": [
+          "De l'eau à boire",
+          "Une note à payer",
+          "Une chanson",
+          "Un examen"
+        ],
+        "explain": "The host gives the guest water first, then asks \"Amanneɛ bɛn?\" = what news (why have you come)?",
+        "explainFr": "L'hôte offre d'abord de l'eau, puis demande « Amanneɛ bɛn ? » = quelles nouvelles (pourquoi viens-tu) ?"
+      },
+      {
+        "id": "tw-k2a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔhɔhoɔ\" mean?",
+        "questionFr": "Que veut dire « Ɔhɔhoɔ » ?",
+        "correctAnswer": "Visitor, guest",
+        "options": [
+          "Palace",
+          "Sit down",
+          "Visitor, guest",
+          "Spokesman"
+        ],
+        "correctAnswerFr": "Visiteur, invité",
+        "optionsFr": [
+          "Palais",
+          "Assieds-toi",
+          "Visiteur, invité",
+          "Porte-parole"
+        ],
+        "explain": "\"Ɔhɔhoɔ\" = Visitor, guest.",
+        "explainFr": "« Ɔhɔhoɔ » = Visiteur, invité."
+      },
+      {
+        "id": "tw-k2a1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down\" in Twi?",
+        "questionFr": "Comment dit-on « Assieds-toi » en twi ?",
+        "correctAnswer": "Tena ase",
+        "options": [
+          "Ɔkyeame",
+          "Ahemfie",
+          "Ɔhene",
+          "Tena ase"
+        ],
+        "explain": "\"Tena\" = sit, stay; \"ase\" = down.",
+        "explainFr": "« Tena » = s'asseoir, « ase » = en bas."
+      },
+      {
+        "id": "tw-k2a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Fa nsuo ma ɔhɔhoɔ no.\"",
+        "questionFr": "Fais ce que dit Ama : « Fa nsuo ma ɔhɔhoɔ no. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Fa nsuo ma ɔhɔhoɔ no\" = give the guest water.",
+        "explainFr": "« Fa nsuo ma ɔhɔhoɔ no » = donne de l'eau à l'invité.",
+        "act": {
+          "scene": "obi",
+          "line": "Fa nsuo ma ɔhɔhoɔ no.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k2a1-q12",
+        "type": "type-answer",
+        "question": "Type \"Palace\" in Twi",
+        "questionFr": "Écris « Palais » en twi",
+        "correctAnswer": "Ahemfie",
+        "explain": "\"Ahemfie\" = the chief's house, the palace (ɔhene = chief, fie = house).",
+        "explainFr": "« Ahemfie » = la maison du chef, le palais."
+      },
+      {
+        "id": "tw-k2a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Visitor, guest\" in Twi?",
+        "questionFr": "Comment dit-on « Visiteur, invité » en twi ?",
+        "correctAnswer": "Ɔhɔhoɔ",
+        "options": [
+          "Ɔhɔhoɔ",
+          "Ɔhene",
+          "Ahemfie",
+          "Tena ase"
+        ],
+        "explain": "\"Ɔhɔhoɔ\" = Visitor, guest.",
+        "explainFr": "« Ɔhɔhoɔ » = Visiteur, invité."
+      },
+      {
+        "id": "tw-k2a1-q14",
+        "type": "multiple-choice",
+        "question": "You want to speak to the chief. Who carries your words to him?",
+        "questionFr": "Tu veux parler au chef. Qui lui porte tes mots ?",
+        "correctAnswer": "The spokesman",
+        "options": [
+          "The spokesman",
+          "The drummer",
+          "The cook",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Le porte-parole",
+        "optionsFr": [
+          "Le porte-parole",
+          "Le tambourineur",
+          "Le cuisinier",
+          "Personne"
+        ],
+        "explain": "The ɔkyeame holds a carved staff and speaks for the chief, both ways.",
+        "explainFr": "L'ɔkyeame tient un bâton sculpté et parle pour le chef, dans les deux sens."
+      },
+      {
+        "id": "tw-k2a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome\" in Twi?",
+        "questionFr": "Comment dit-on « Bienvenue » en twi ?",
+        "correctAnswer": "Akwaaba",
+        "options": [
+          "Ɔhene",
+          "Ɔhɔhoɔ",
+          "Akwaaba",
+          "Ɔkyeame"
+        ],
+        "explain": "\"Akwaaba\" = Welcome.",
+        "explainFr": "« Akwaaba » = Bienvenue."
+      },
+      {
+        "id": "tw-k2a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Spokesman\" in Twi?",
+        "questionFr": "Comment dit-on « Porte-parole » en twi ?",
+        "correctAnswer": "Ɔkyeame",
+        "options": [
+          "Ɔkyeame",
+          "Ɔhɔhoɔ",
+          "Tena ase",
+          "Ɔhene"
+        ],
+        "explain": "\"Ɔkyeame\" = the chief's spokesman: you speak to the chief through him.",
+        "explainFr": "« Ɔkyeame » = le porte-parole du chef : on parle au chef par lui."
+      },
+      {
+        "id": "tw-k2a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Bra ha, ɔhɔhoɔ.\"",
+        "questionFr": "Fais ce que dit Ama : « Bra ha, ɔhɔhoɔ. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "Ama calls the guest over: you!",
+        "explainFr": "Ama appelle l'invité : toi !",
+        "act": {
+          "scene": "obi",
+          "line": "Bra ha, ɔhɔhoɔ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k2a1-q18",
+        "type": "type-answer",
+        "question": "Type \"Chief, king\" in Twi",
+        "questionFr": "Écris « Chef, roi » en twi",
+        "correctAnswer": "Ɔhene",
+        "explain": "\"Ɔhene\" = Chief, king.",
+        "explainFr": "« Ɔhene » = Chef, roi."
+      },
+      {
+        "id": "tw-k2a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Palace\" in Twi?",
+        "questionFr": "Comment dit-on « Palais » en twi ?",
+        "correctAnswer": "Ahemfie",
+        "options": [
+          "Tena ase",
+          "Ɔhene",
+          "Ɔhɔhoɔ",
+          "Ahemfie"
+        ],
+        "explain": "\"Ahemfie\" = the chief's house, the palace (ɔhene = chief, fie = house).",
+        "explainFr": "« Ahemfie » = la maison du chef, le palais."
+      },
+      {
+        "id": "tw-k2a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chief, king\" in Twi?",
+        "questionFr": "Comment dit-on « Chef, roi » en twi ?",
+        "correctAnswer": "Ɔhene",
+        "options": [
+          "Ɔkyeame",
+          "Ahemfie",
+          "Akwaaba",
+          "Ɔhene"
+        ],
+        "explain": "\"Ɔhene\" = Chief, king.",
+        "explainFr": "« Ɔhene » = Chef, roi."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2a-2",
+    "stageId": "twi-stage-2",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ma me, gye: asking, giving, thanking",
+    "titleFr": "Ma me, gye : demander, donner, remercier",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Mepa wo kyɛw, ma me nsuo, me ba.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Mepa wo kyɛw, ma me nsuo, me ba. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Ma me nsuo\" = give me water: the elder asks politely.",
+        "explainFr": "« Ma me nsuo » = donne-moi de l'eau : l'ancien demande poliment.",
+        "act": {
+          "scene": "obi",
+          "line": "Mepa wo kyɛw, ma me nsuo, me ba.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ma me\" mean?",
+        "questionFr": "Que veut dire « Ma me » ?",
+        "correctAnswer": "Give me",
+        "options": [
+          "Yam",
+          "Take, receive",
+          "Bring it",
+          "Give me"
+        ],
+        "correctAnswerFr": "Donne-moi",
+        "optionsFr": [
+          "Igname",
+          "Prends, reçois",
+          "Apporte-le",
+          "Donne-moi"
+        ],
+        "explain": "\"Ma me\" = Give me.",
+        "explainFr": "« Ma me » = Donne-moi."
+      },
+      {
+        "id": "tw-k2a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Medaase pii\" mean?",
+        "questionFr": "Que veut dire « Medaase pii » ?",
+        "correctAnswer": "Thank you very much",
+        "options": [
+          "Thank you very much",
+          "It is nothing",
+          "Bring it",
+          "Take, receive"
+        ],
+        "correctAnswerFr": "Merci beaucoup",
+        "optionsFr": [
+          "Merci beaucoup",
+          "Ce n'est rien",
+          "Apporte-le",
+          "Prends, reçois"
+        ],
+        "explain": "\"Medaase pii\" = Thank you very much.",
+        "explainFr": "« Medaase pii » = Merci beaucoup."
+      },
+      {
+        "id": "tw-k2a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛnnyɛ hwee\" mean?",
+        "questionFr": "Que veut dire « Ɛnnyɛ hwee » ?",
+        "correctAnswer": "It is nothing",
+        "options": [
+          "Give me",
+          "It is nothing",
+          "Bring it",
+          "Take, receive"
+        ],
+        "correctAnswerFr": "Ce n'est rien",
+        "optionsFr": [
+          "Donne-moi",
+          "Ce n'est rien",
+          "Apporte-le",
+          "Prends, reçois"
+        ],
+        "explain": "\"Ɛnnyɛ hwee\" = it is nothing: the answer to thank you.",
+        "explainFr": "« Ɛnnyɛ hwee » = ce n'est rien : la réponse à merci."
+      },
+      {
+        "id": "tw-k2a2-q5",
+        "type": "multiple-choice",
+        "question": "Nana says \"Medaase pii!\" What do you answer?",
+        "questionFr": "Nana dit « Medaase pii ! » Que réponds-tu ?",
+        "correctAnswer": "Ɛnnyɛ hwee",
+        "options": [
+          "Ɛnnyɛ hwee",
+          "Akwaaba",
+          "Tena ase",
+          "Kafra"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Medaase pii!",
+          "wave": true,
+          "reply": "Ɛnnyɛ hwee, Nana!"
+        }
+      },
+      {
+        "id": "tw-k2a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bayerɛ\" mean?",
+        "questionFr": "Que veut dire « Bayerɛ » ?",
+        "correctAnswer": "Yam",
+        "options": [
+          "Yam",
+          "Bring it",
+          "It is nothing",
+          "Give me"
+        ],
+        "correctAnswerFr": "Igname",
+        "optionsFr": [
+          "Igname",
+          "Apporte-le",
+          "Ce n'est rien",
+          "Donne-moi"
+        ],
+        "explain": "\"Bayerɛ\" = Yam.",
+        "explainFr": "« Bayerɛ » = Igname."
+      },
+      {
+        "id": "tw-k2a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Fa bra\" mean?",
+        "questionFr": "Que veut dire « Fa bra » ?",
+        "correctAnswer": "Bring it",
+        "options": [
+          "Thank you very much",
+          "Bring it",
+          "Take, receive",
+          "Give me"
+        ],
+        "correctAnswerFr": "Apporte-le",
+        "optionsFr": [
+          "Merci beaucoup",
+          "Apporte-le",
+          "Prends, reçois",
+          "Donne-moi"
+        ],
+        "explain": "\"Fa ... bra\" = take and come: bring.",
+        "explainFr": "« Fa ... bra » = prends et viens : apporte."
+      },
+      {
+        "id": "tw-k2a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gye\" mean?",
+        "questionFr": "Que veut dire « Gye » ?",
+        "correctAnswer": "Take, receive",
+        "options": [
+          "Bring it",
+          "It is nothing",
+          "Take, receive",
+          "Give me"
+        ],
+        "correctAnswerFr": "Prends, reçois",
+        "optionsFr": [
+          "Apporte-le",
+          "Ce n'est rien",
+          "Prends, reçois",
+          "Donne-moi"
+        ],
+        "explain": "\"Gye\" = Take, receive.",
+        "explainFr": "« Gye » = Prends, reçois."
+      },
+      {
+        "id": "tw-k2a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Mepa wo kyɛw, fa bayerɛ no bra.\"",
+        "questionFr": "Fais ce que dit Ama : « Mepa wo kyɛw, fa bayerɛ no bra. »",
+        "correctAnswer": "Bring the yam",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the yam"
+        ],
+        "correctAnswerFr": "Apporte l'igname",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte l'igname"
+        ],
+        "explain": "\"Fa bayerɛ no bra\" = bring the yam.",
+        "explainFr": "« Fa bayerɛ no bra » = apporte l'igname.",
+        "act": {
+          "scene": "obi",
+          "line": "Mepa wo kyɛw, fa bayerɛ no bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k2a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is nothing\" in Twi?",
+        "questionFr": "Comment dit-on « Ce n'est rien » en twi ?",
+        "correctAnswer": "Ɛnnyɛ hwee",
+        "options": [
+          "Gye",
+          "Ɛnnyɛ hwee",
+          "Fa bra",
+          "Ma me"
+        ],
+        "explain": "\"Ɛnnyɛ hwee\" = it is nothing: the answer to thank you.",
+        "explainFr": "« Ɛnnyɛ hwee » = ce n'est rien : la réponse à merci."
+      },
+      {
+        "id": "tw-k2a2-q11",
+        "type": "type-answer",
+        "question": "Type \"Thank you very much\" in Twi",
+        "questionFr": "Écris « Merci beaucoup » en twi",
+        "correctAnswer": "Medaase pii",
+        "explain": "\"Medaase pii\" = Thank you very much.",
+        "explainFr": "« Medaase pii » = Merci beaucoup."
+      },
+      {
+        "id": "tw-k2a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bring it\" in Twi?",
+        "questionFr": "Comment dit-on « Apporte-le » en twi ?",
+        "correctAnswer": "Fa bra",
+        "options": [
+          "Ma me",
+          "Gye",
+          "Bayerɛ",
+          "Fa bra"
+        ],
+        "explain": "\"Fa ... bra\" = take and come: bring.",
+        "explainFr": "« Fa ... bra » = prends et viens : apporte."
+      },
+      {
+        "id": "tw-k2a2-q13",
+        "type": "multiple-choice",
+        "question": "Kwabena hands you a yam: \"Gye!\" What does he mean?",
+        "questionFr": "Kwabena te tend une igname : « Gye ! » Que veut-il dire ?",
+        "correctAnswer": "Take it",
+        "options": [
+          "Take it",
+          "Throw it",
+          "Cook it",
+          "Sell it"
+        ],
+        "correctAnswerFr": "Prends-la",
+        "optionsFr": [
+          "Prends-la",
+          "Lance-la",
+          "Cuis-la",
+          "Vends-la"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Gye!",
+          "reply": "Medaase!"
+        }
+      },
+      {
+        "id": "tw-k2a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me\" in Twi?",
+        "questionFr": "Comment dit-on « Donne-moi » en twi ?",
+        "correctAnswer": "Ma me",
+        "options": [
+          "Gye",
+          "Bayerɛ",
+          "Medaase pii",
+          "Ma me"
+        ],
+        "explain": "\"Ma me\" = Give me.",
+        "explainFr": "« Ma me » = Donne-moi."
+      },
+      {
+        "id": "tw-k2a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you very much\" in Twi?",
+        "questionFr": "Comment dit-on « Merci beaucoup » en twi ?",
+        "correctAnswer": "Medaase pii",
+        "options": [
+          "Bayerɛ",
+          "Ɛnnyɛ hwee",
+          "Gye",
+          "Medaase pii"
+        ],
+        "explain": "\"Medaase pii\" = Thank you very much.",
+        "explainFr": "« Medaase pii » = Merci beaucoup."
+      },
+      {
+        "id": "tw-k2a2-q16",
+        "type": "type-answer",
+        "question": "Type \"Give me\" in Twi",
+        "questionFr": "Écris « Donne-moi » en twi",
+        "correctAnswer": "Ma me",
+        "explain": "\"Ma me\" = Give me.",
+        "explainFr": "« Ma me » = Donne-moi."
+      },
+      {
+        "id": "tw-k2a2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Mepa wo kyɛw, fa me kɛntɛn no.\"",
+        "questionFr": "Fais ce que dit Ama : « Mepa wo kyɛw, fa me kɛntɛn no. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "Help her: take her basket.",
+        "explainFr": "Aide-la : prends son panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Mepa wo kyɛw, fa me kɛntɛn no.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k2a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take, receive\" in Twi?",
+        "questionFr": "Comment dit-on « Prends, reçois » en twi ?",
+        "correctAnswer": "Gye",
+        "options": [
+          "Medaase pii",
+          "Gye",
+          "Ma me",
+          "Ɛnnyɛ hwee"
+        ],
+        "explain": "\"Gye\" = Take, receive.",
+        "explainFr": "« Gye » = Prends, reçois."
+      },
+      {
+        "id": "tw-k2a2-q19",
+        "type": "type-answer",
+        "question": "Type \"It is nothing\" in Twi",
+        "questionFr": "Écris « Ce n'est rien » en twi",
+        "correctAnswer": "Ɛnnyɛ hwee",
+        "explain": "\"Ɛnnyɛ hwee\" = it is nothing: the answer to thank you.",
+        "explainFr": "« Ɛnnyɛ hwee » = ce n'est rien : la réponse à merci."
+      },
+      {
+        "id": "tw-k2a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam\" in Twi?",
+        "questionFr": "Comment dit-on « Igname » en twi ?",
+        "correctAnswer": "Bayerɛ",
+        "options": [
+          "Fa bra",
+          "Bayerɛ",
+          "Gye",
+          "Medaase pii"
+        ],
+        "explain": "\"Bayerɛ\" = Yam.",
+        "explainFr": "« Bayerɛ » = Igname."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2a-3",
+    "stageId": "twi-stage-2",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Nsuo ne bese: water and kola for the guest",
+    "titleFr": "Nsuo ne bese : l'eau et la kola de l'invité",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2a3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Bese\" mean?",
+        "questionFr": "Que veut dire « Bese » ?",
+        "correctAnswer": "Kola nut",
+        "options": [
+          "Peace",
+          "Kola nut",
+          "Water",
+          "Cup"
+        ],
+        "correctAnswerFr": "Noix de kola",
+        "optionsFr": [
+          "Paix",
+          "Noix de kola",
+          "Eau",
+          "Tasse"
+        ],
+        "explain": "\"Bese\" = kola nut, shared with guests and elders.",
+        "explainFr": "« Bese » = noix de kola, partagée avec les invités et les anciens."
+      },
+      {
+        "id": "tw-k2a3-q2",
+        "type": "multiple-choice",
+        "question": "Nana asks \"Amanneɛ bɛn?\" after your water. What is the polite answer?",
+        "questionFr": "Nana demande « Amanneɛ bɛn ? » après ton eau. Quelle est la réponse polie ?",
+        "correctAnswer": "Asomdwoeɛ",
+        "options": [
+          "Asomdwoeɛ",
+          "Ɛnnyɛ hwee",
+          "Da yie",
+          "Gye"
+        ],
+        "explain": "\"Asomdwoeɛ\" = peace: I come in peace. Then you say why you came.",
+        "explainFr": "« Asomdwoeɛ » = paix : je viens en paix. Puis tu dis pourquoi tu viens.",
+        "talk": {
+          "who": "elder",
+          "line": "Amanneɛ bɛn?",
+          "reply": "Ɛyɛ!"
+        }
+      },
+      {
+        "id": "tw-k2a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Amanneɛ\" mean?",
+        "questionFr": "Que veut dire « Amanneɛ » ?",
+        "correctAnswer": "News, the purpose of a visit",
+        "options": [
+          "What news?",
+          "News, the purpose of a visit",
+          "Peace",
+          "Cup"
+        ],
+        "correctAnswerFr": "Nouvelles, but de la visite",
+        "optionsFr": [
+          "Quelles nouvelles ?",
+          "Nouvelles, but de la visite",
+          "Paix",
+          "Tasse"
+        ],
+        "explain": "\"Amanneɛ\" = News, the purpose of a visit.",
+        "explainFr": "« Amanneɛ » = Nouvelles, but de la visite."
+      },
+      {
+        "id": "tw-k2a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Amanneɛ bɛn?\" mean?",
+        "questionFr": "Que veut dire « Amanneɛ bɛn? » ?",
+        "correctAnswer": "What news?",
+        "options": [
+          "What news?",
+          "News, the purpose of a visit",
+          "Cup",
+          "Peace"
+        ],
+        "correctAnswerFr": "Quelles nouvelles ?",
+        "optionsFr": [
+          "Quelles nouvelles ?",
+          "Nouvelles, but de la visite",
+          "Tasse",
+          "Paix"
+        ],
+        "explain": "\"Amanneɛ bɛn?\" = what news? The host asks after the water: why have you come?",
+        "explainFr": "« Amanneɛ bɛn ? » = quelles nouvelles ? L'hôte demande après l'eau : pourquoi viens-tu ?"
+      },
+      {
+        "id": "tw-k2a3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Fa bese no bra.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Fa bese no bra. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Fa bese no bra\" = bring the kola nut.",
+        "explainFr": "« Fa bese no bra » = apporte la noix de kola.",
+        "act": {
+          "scene": "obi",
+          "line": "Fa bese no bra.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Asomdwoeɛ\" mean?",
+        "questionFr": "Que veut dire « Asomdwoeɛ » ?",
+        "correctAnswer": "Peace",
+        "options": [
+          "News, the purpose of a visit",
+          "Kola nut",
+          "Peace",
+          "Cup"
+        ],
+        "correctAnswerFr": "Paix",
+        "optionsFr": [
+          "Nouvelles, but de la visite",
+          "Noix de kola",
+          "Paix",
+          "Tasse"
+        ],
+        "explain": "\"Asomdwoeɛ\" = peace: \"I come in peace\" is the usual answer.",
+        "explainFr": "« Asomdwoeɛ » = paix : « je viens en paix » est la réponse habituelle."
+      },
+      {
+        "id": "tw-k2a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nsuo\" mean?",
+        "questionFr": "Que veut dire « Nsuo » ?",
+        "correctAnswer": "Water",
+        "options": [
+          "What news?",
+          "Water",
+          "Cup",
+          "Peace"
+        ],
+        "correctAnswerFr": "Eau",
+        "optionsFr": [
+          "Quelles nouvelles ?",
+          "Eau",
+          "Tasse",
+          "Paix"
+        ],
+        "explain": "\"Nsuo\" = Water.",
+        "explainFr": "« Nsuo » = Eau."
+      },
+      {
+        "id": "tw-k2a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kuruwa\" mean?",
+        "questionFr": "Que veut dire « Kuruwa » ?",
+        "correctAnswer": "Cup",
+        "options": [
+          "What news?",
+          "Peace",
+          "Cup",
+          "News, the purpose of a visit"
+        ],
+        "correctAnswerFr": "Tasse",
+        "optionsFr": [
+          "Quelles nouvelles ?",
+          "Paix",
+          "Tasse",
+          "Nouvelles, but de la visite"
+        ],
+        "explain": "\"Kuruwa\" = Cup.",
+        "explainFr": "« Kuruwa » = Tasse."
+      },
+      {
+        "id": "tw-k2a3-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"What news?\" in Twi?",
+        "questionFr": "Comment dit-on « Quelles nouvelles ? » en twi ?",
+        "correctAnswer": "Amanneɛ bɛn?",
+        "options": [
+          "Amanneɛ bɛn?",
+          "Kuruwa",
+          "Asomdwoeɛ",
+          "Nsuo"
+        ],
+        "explain": "\"Amanneɛ bɛn?\" = what news? The host asks after the water: why have you come?",
+        "explainFr": "« Amanneɛ bɛn ? » = quelles nouvelles ? L'hôte demande après l'eau : pourquoi viens-tu ?"
+      },
+      {
+        "id": "tw-k2a3-q10",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Fa kuruwa nsuo bra.\"",
+        "questionFr": "Fais ce que dit Ama : « Fa kuruwa nsuo bra. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Kuruwa nsuo\" = a cup of water.",
+        "explainFr": "« Kuruwa nsuo » = une tasse d'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Fa kuruwa nsuo bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k2a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Twi?",
+        "questionFr": "Comment dit-on « Tasse » en twi ?",
+        "correctAnswer": "Kuruwa",
+        "options": [
+          "Asomdwoeɛ",
+          "Amanneɛ bɛn?",
+          "Kuruwa",
+          "Amanneɛ"
+        ],
+        "explain": "\"Kuruwa\" = Cup.",
+        "explainFr": "« Kuruwa » = Tasse."
+      },
+      {
+        "id": "tw-k2a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Water\" in Twi?",
+        "questionFr": "Comment dit-on « Eau » en twi ?",
+        "correctAnswer": "Nsuo",
+        "options": [
+          "Asomdwoeɛ",
+          "Nsuo",
+          "Amanneɛ",
+          "Bese"
+        ],
+        "explain": "\"Nsuo\" = Water.",
+        "explainFr": "« Nsuo » = Eau."
+      },
+      {
+        "id": "tw-k2a3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"News, the purpose of a visit\" in Twi?",
+        "questionFr": "Comment dit-on « Nouvelles, but de la visite » en twi ?",
+        "correctAnswer": "Amanneɛ",
+        "options": [
+          "Kuruwa",
+          "Amanneɛ bɛn?",
+          "Nsuo",
+          "Amanneɛ"
+        ],
+        "explain": "\"Amanneɛ\" = News, the purpose of a visit.",
+        "explainFr": "« Amanneɛ » = Nouvelles, but de la visite."
+      },
+      {
+        "id": "tw-k2a3-q14",
+        "type": "multiple-choice",
+        "question": "Nana breaks the kola nut. What does sharing it mean?",
+        "questionFr": "Nana casse la noix de kola. Que veut dire la partager ?",
+        "correctAnswer": "Friendship and welcome",
+        "options": [
+          "Friendship and welcome",
+          "You must leave",
+          "The food is late",
+          "Nothing"
+        ],
+        "correctAnswerFr": "L'amitié et l'accueil",
+        "optionsFr": [
+          "L'amitié et l'accueil",
+          "Tu dois partir",
+          "Le repas est en retard",
+          "Rien"
+        ]
+      },
+      {
+        "id": "tw-k2a3-q15",
+        "type": "type-answer",
+        "question": "Type \"News, the purpose of a visit\" in Twi",
+        "questionFr": "Écris « Nouvelles, but de la visite » en twi",
+        "correctAnswer": "Amanneɛ",
+        "explain": "\"Amanneɛ\" = News, the purpose of a visit.",
+        "explainFr": "« Amanneɛ » = Nouvelles, but de la visite."
+      },
+      {
+        "id": "tw-k2a3-q16",
+        "type": "type-answer",
+        "question": "Type \"Kola nut\" in Twi",
+        "questionFr": "Écris « Noix de kola » en twi",
+        "correctAnswer": "Bese",
+        "explain": "\"Bese\" = kola nut, shared with guests and elders.",
+        "explainFr": "« Bese » = noix de kola, partagée avec les invités et les anciens."
+      },
+      {
+        "id": "tw-k2a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kola nut\" in Twi?",
+        "questionFr": "Comment dit-on « Noix de kola » en twi ?",
+        "correctAnswer": "Bese",
+        "options": [
+          "Kuruwa",
+          "Bese",
+          "Amanneɛ bɛn?",
+          "Nsuo"
+        ],
+        "explain": "\"Bese\" = kola nut, shared with guests and elders.",
+        "explainFr": "« Bese » = noix de kola, partagée avec les invités et les anciens."
+      },
+      {
+        "id": "tw-k2a3-q18",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Tena ase ka yɛn ho.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Tena ase ka yɛn ho. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Ka yɛn ho\" = with us: sit down with us.",
+        "explainFr": "« Ka yɛn ho » = avec nous : assieds-toi avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Tena ase ka yɛn ho.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2a3-q19",
+        "type": "type-answer",
+        "question": "Type \"What news?\" in Twi",
+        "questionFr": "Écris « Quelles nouvelles ? » en twi",
+        "correctAnswer": "Amanneɛ bɛn",
+        "explain": "\"Amanneɛ bɛn?\" = what news? The host asks after the water: why have you come?",
+        "explainFr": "« Amanneɛ bɛn ? » = quelles nouvelles ? L'hôte demande après l'eau : pourquoi viens-tu ?"
+      },
+      {
+        "id": "tw-k2a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Peace\" in Twi?",
+        "questionFr": "Comment dit-on « Paix » en twi ?",
+        "correctAnswer": "Asomdwoeɛ",
+        "options": [
+          "Bese",
+          "Amanneɛ bɛn?",
+          "Asomdwoeɛ",
+          "Amanneɛ"
+        ],
+        "explain": "\"Asomdwoeɛ\" = peace: \"I come in peace\" is the usual answer.",
+        "explainFr": "« Asomdwoeɛ » = paix : « je viens en paix » est la réponse habituelle."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2a-4",
+    "stageId": "twi-stage-2",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kofi's atumpan and the adowa",
+    "titleFr": "L'atumpan de Kofi et l'adowa",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2a4-q1",
+        "type": "multiple-choice",
+        "question": "Kofi plays the atumpan. Why are they called talking drums?",
+        "questionFr": "Kofi joue de l'atumpan. Pourquoi les appelle-t-on tambours parlants ?",
+        "correctAnswer": "They copy the tones of Twi",
+        "options": [
+          "They copy the tones of Twi",
+          "They are very loud",
+          "They have mouths",
+          "Nobody knows"
+        ],
+        "correctAnswerFr": "Ils imitent les tons du twi",
+        "optionsFr": [
+          "Ils imitent les tons du twi",
+          "Ils sont très forts",
+          "Ils ont une bouche",
+          "Personne ne sait"
+        ],
+        "explain": "A high drum and a low drum copy the high and low tones of words: drummers can send messages.",
+        "explainFr": "Un tambour aigu et un grave imitent les tons hauts et bas : les tambourineurs envoient des messages."
+      },
+      {
+        "id": "tw-k2a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Atumpan\" mean?",
+        "questionFr": "Que veut dire « Atumpan » ?",
+        "correctAnswer": "Talking drums",
+        "options": [
+          "Adowa dance",
+          "Go left",
+          "Go right",
+          "Talking drums"
+        ],
+        "correctAnswerFr": "Tambours parlants",
+        "optionsFr": [
+          "Danse adowa",
+          "Va à gauche",
+          "Va à droite",
+          "Tambours parlants"
+        ],
+        "explain": "\"Atumpan\" = the pair of talking drums: they copy the tones of Twi and \"speak\".",
+        "explainFr": "« Atumpan » = la paire de tambours parlants : ils imitent les tons du twi et « parlent »."
+      },
+      {
+        "id": "tw-k2a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Twene\" mean?",
+        "questionFr": "Que veut dire « Twene » ?",
+        "correctAnswer": "Drum",
+        "options": [
+          "Go right",
+          "Drum",
+          "Talking drums",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Tambour",
+        "optionsFr": [
+          "Va à droite",
+          "Tambour",
+          "Tambours parlants",
+          "Lève-toi"
+        ],
+        "explain": "\"Twene\" = Drum.",
+        "explainFr": "« Twene » = Tambour."
+      },
+      {
+        "id": "tw-k2a4-q4",
+        "type": "multiple-choice",
+        "question": "Do what Kofi says: \"Sɔre!\"",
+        "questionFr": "Fais ce que dit Kofi : « Sɔre! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Go left"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Va à gauche"
+        ],
+        "explain": "\"Sɔre\" = stand up.",
+        "explainFr": "« Sɔre » = lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Sɔre!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "tw-k2a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Sa\" mean?",
+        "questionFr": "Que veut dire « Sa » ?",
+        "correctAnswer": "Dance",
+        "options": [
+          "Go left",
+          "Go right",
+          "Adowa dance",
+          "Dance"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Va à gauche",
+          "Va à droite",
+          "Danse adowa",
+          "Danse"
+        ],
+        "explain": "\"Sa\" = Dance.",
+        "explainFr": "« Sa » = Danse."
+      },
+      {
+        "id": "tw-k2a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Adowa\" mean?",
+        "questionFr": "Que veut dire « Adowa » ?",
+        "correctAnswer": "Adowa dance",
+        "options": [
+          "Talking drums",
+          "Go right",
+          "Drum",
+          "Adowa dance"
+        ],
+        "correctAnswerFr": "Danse adowa",
+        "optionsFr": [
+          "Tambours parlants",
+          "Va à droite",
+          "Tambour",
+          "Danse adowa"
+        ],
+        "explain": "\"Adowa\" = the graceful Asante dance, the hands tell the story.",
+        "explainFr": "« Adowa » = la danse gracieuse des Ashanti, les mains racontent."
+      },
+      {
+        "id": "tw-k2a4-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kofi says: \"Bra ha!\"",
+        "questionFr": "Fais ce que dit Kofi : « Bra ha! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring the kola",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte la kola",
+          "Va à droite"
+        ],
+        "explain": "\"Bra ha\" = come here.",
+        "explainFr": "« Bra ha » = viens ici.",
+        "act": {
+          "scene": "obi",
+          "line": "Bra ha!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "tw-k2a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sɔre\" mean?",
+        "questionFr": "Que veut dire « Sɔre » ?",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Stand up",
+          "Go right",
+          "Drum",
+          "Go left"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Lève-toi",
+          "Va à droite",
+          "Tambour",
+          "Va à gauche"
+        ],
+        "explain": "\"Sɔre\" = Stand up.",
+        "explainFr": "« Sɔre » = Lève-toi."
+      },
+      {
+        "id": "tw-k2a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kɔ nifa\" mean?",
+        "questionFr": "Que veut dire « Kɔ nifa » ?",
+        "correctAnswer": "Go right",
+        "options": [
+          "Drum",
+          "Talking drums",
+          "Dance",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Tambour",
+          "Tambours parlants",
+          "Danse",
+          "Va à droite"
+        ],
+        "explain": "\"Kɔ nifa\" = Go right.",
+        "explainFr": "« Kɔ nifa » = Va à droite."
+      },
+      {
+        "id": "tw-k2a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Kofi says: \"Kɔ nifa!\"",
+        "questionFr": "Fais ce que dit Kofi : « Kɔ nifa! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Kɔ nifa\" = go to the right.",
+        "explainFr": "« Kɔ nifa » = va à droite.",
+        "act": {
+          "scene": "obi",
+          "line": "Kɔ nifa!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "tw-k2a4-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Kɔ benkum\" mean?",
+        "questionFr": "Que veut dire « Kɔ benkum » ?",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go left",
+          "Dance",
+          "Stand up",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à gauche",
+          "Danse",
+          "Lève-toi",
+          "Va à droite"
+        ],
+        "explain": "\"Kɔ benkum\" = Go left.",
+        "explainFr": "« Kɔ benkum » = Va à gauche."
+      },
+      {
+        "id": "tw-k2a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Talking drums\" in Twi?",
+        "questionFr": "Comment dit-on « Tambours parlants » en twi ?",
+        "correctAnswer": "Atumpan",
+        "options": [
+          "Sa",
+          "Adowa",
+          "Atumpan",
+          "Kɔ nifa"
+        ],
+        "explain": "\"Atumpan\" = the pair of talking drums: they copy the tones of Twi and \"speak\".",
+        "explainFr": "« Atumpan » = la paire de tambours parlants : ils imitent les tons du twi et « parlent »."
+      },
+      {
+        "id": "tw-k2a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Kofi says: \"Kɔ benkum!\"",
+        "questionFr": "Fais ce que dit Kofi : « Kɔ benkum! »",
+        "correctAnswer": "Go left",
+        "options": [
+          "Sit down",
+          "Bring the kola",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte la kola",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Kɔ benkum\" = go to the left.",
+        "explainFr": "« Kɔ benkum » = va à gauche.",
+        "act": {
+          "scene": "obi",
+          "line": "Kɔ benkum!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "tw-k2a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drum\" in Twi?",
+        "questionFr": "Comment dit-on « Tambour » en twi ?",
+        "correctAnswer": "Twene",
+        "options": [
+          "Kɔ benkum",
+          "Twene",
+          "Sa",
+          "Sɔre"
+        ],
+        "explain": "\"Twene\" = Drum.",
+        "explainFr": "« Twene » = Tambour."
+      },
+      {
+        "id": "tw-k2a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up\" in Twi?",
+        "questionFr": "Comment dit-on « Lève-toi » en twi ?",
+        "correctAnswer": "Sɔre",
+        "options": [
+          "Kɔ benkum",
+          "Twene",
+          "Sɔre",
+          "Kɔ nifa"
+        ],
+        "explain": "\"Sɔre\" = Stand up.",
+        "explainFr": "« Sɔre » = Lève-toi."
+      },
+      {
+        "id": "tw-k2a4-q16",
+        "type": "multiple-choice",
+        "question": "Do what Kofi says: \"Sa adowa!\"",
+        "questionFr": "Fais ce que dit Kofi : « Sa adowa! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Sa adowa!\" = dance the adowa! Soft steps, the hands speak.",
+        "explainFr": "« Sa adowa ! » = danse l'adowa ! Pas doux, les mains parlent.",
+        "act": {
+          "scene": "obi",
+          "line": "Sa adowa!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "tw-k2a4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dance\" in Twi?",
+        "questionFr": "Comment dit-on « Danse » en twi ?",
+        "correctAnswer": "Sa",
+        "options": [
+          "Sa",
+          "Twene",
+          "Kɔ nifa",
+          "Kɔ benkum"
+        ],
+        "explain": "\"Sa\" = Dance.",
+        "explainFr": "« Sa » = Danse."
+      },
+      {
+        "id": "tw-k2a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Go right\" in Twi?",
+        "questionFr": "Comment dit-on « Va à droite » en twi ?",
+        "correctAnswer": "Kɔ nifa",
+        "options": [
+          "Adowa",
+          "Sa",
+          "Sɔre",
+          "Kɔ nifa"
+        ],
+        "explain": "\"Kɔ nifa\" = Go right.",
+        "explainFr": "« Kɔ nifa » = Va à droite."
+      },
+      {
+        "id": "tw-k2a4-q19",
+        "type": "multiple-choice",
+        "question": "Do what Kofi says: \"Ɛyɛ! Seesei tena ase.\"",
+        "questionFr": "Fais ce que dit Kofi : « Ɛyɛ! Seesei tena ase. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Dance"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Danse"
+        ],
+        "explain": "\"Seesei\" = now.",
+        "explainFr": "« Seesei » = maintenant.",
+        "act": {
+          "scene": "obi",
+          "line": "Ɛyɛ! Seesei tena ase.",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "tw-k2a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Adowa dance\" in Twi?",
+        "questionFr": "Comment dit-on « Danse adowa » en twi ?",
+        "correctAnswer": "Adowa",
+        "options": [
+          "Adowa",
+          "Sa",
+          "Kɔ nifa",
+          "Atumpan"
+        ],
+        "explain": "\"Adowa\" = the graceful Asante dance, the hands tell the story.",
+        "explainFr": "« Adowa » = la danse gracieuse des Ashanti, les mains racontent."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2a-5",
+    "stageId": "twi-stage-2",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the palace chest",
+    "titleFr": "Révision : le coffre du palais",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2a5-q1",
+        "type": "type-answer",
+        "question": "Type \"Thank you very much\" in Twi",
+        "questionFr": "Écris « Merci beaucoup » en twi",
+        "correctAnswer": "Medaase pii",
+        "explain": "\"Medaase pii\" = Thank you very much.",
+        "explainFr": "« Medaase pii » = Merci beaucoup."
+      },
+      {
+        "id": "tw-k2a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sa\" mean?",
+        "questionFr": "Que veut dire « Sa » ?",
+        "correctAnswer": "Dance",
+        "options": [
+          "Go left",
+          "Go right",
+          "Adowa dance",
+          "Dance"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Va à gauche",
+          "Va à droite",
+          "Danse adowa",
+          "Danse"
+        ],
+        "explain": "\"Sa\" = Dance.",
+        "explainFr": "« Sa » = Danse."
+      },
+      {
+        "id": "tw-k2a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Amanneɛ bɛn?\" mean?",
+        "questionFr": "Que veut dire « Amanneɛ bɛn? » ?",
+        "correctAnswer": "What news?",
+        "options": [
+          "What news?",
+          "News, the purpose of a visit",
+          "Cup",
+          "Peace"
+        ],
+        "correctAnswerFr": "Quelles nouvelles ?",
+        "optionsFr": [
+          "Quelles nouvelles ?",
+          "Nouvelles, but de la visite",
+          "Tasse",
+          "Paix"
+        ],
+        "explain": "\"Amanneɛ bɛn?\" = what news? The host asks after the water: why have you come?",
+        "explainFr": "« Amanneɛ bɛn ? » = quelles nouvelles ? L'hôte demande après l'eau : pourquoi viens-tu ?"
+      },
+      {
+        "id": "tw-k2a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kɔ nifa\" mean?",
+        "questionFr": "Que veut dire « Kɔ nifa » ?",
+        "correctAnswer": "Go right",
+        "options": [
+          "Drum",
+          "Talking drums",
+          "Dance",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Tambour",
+          "Tambours parlants",
+          "Danse",
+          "Va à droite"
+        ],
+        "explain": "\"Kɔ nifa\" = Go right.",
+        "explainFr": "« Kɔ nifa » = Va à droite."
+      },
+      {
+        "id": "tw-k2a5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kofi says: \"Sɔre!\"",
+        "questionFr": "Fais ce que dit Kofi : « Sɔre! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Bring water",
+          "Go left"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Apporte de l'eau",
+          "Va à gauche"
+        ],
+        "explain": "\"Sɔre\" = stand up.",
+        "explainFr": "« Sɔre » = lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Sɔre!",
+          "npc": "obinna",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "tw-k2a5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Bra ha, ɔhɔhoɔ.\"",
+        "questionFr": "Fais ce que dit Ama : « Bra ha, ɔhɔhoɔ. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte la kola"
+        ],
+        "explain": "Ama calls the guest over: you!",
+        "explainFr": "Ama appelle l'invité : toi !",
+        "act": {
+          "scene": "obi",
+          "line": "Bra ha, ɔhɔhoɔ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k2a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me\" in Twi?",
+        "questionFr": "Comment dit-on « Donne-moi » en twi ?",
+        "correctAnswer": "Ma me",
+        "options": [
+          "Gye",
+          "Bayerɛ",
+          "Medaase pii",
+          "Ma me"
+        ],
+        "explain": "\"Ma me\" = Give me.",
+        "explainFr": "« Ma me » = Donne-moi."
+      },
+      {
+        "id": "tw-k2a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Palace\" in Twi?",
+        "questionFr": "Comment dit-on « Palais » en twi ?",
+        "correctAnswer": "Ahemfie",
+        "options": [
+          "Tena ase",
+          "Ɔhene",
+          "Ɔhɔhoɔ",
+          "Ahemfie"
+        ],
+        "explain": "\"Ahemfie\" = the chief's house, the palace (ɔhene = chief, fie = house).",
+        "explainFr": "« Ahemfie » = la maison du chef, le palais."
+      },
+      {
+        "id": "tw-k2a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔhene\" mean?",
+        "questionFr": "Que veut dire « Ɔhene » ?",
+        "correctAnswer": "Chief, king",
+        "options": [
+          "Spokesman",
+          "Chief, king",
+          "Visitor, guest",
+          "Welcome"
+        ],
+        "correctAnswerFr": "Chef, roi",
+        "optionsFr": [
+          "Porte-parole",
+          "Chef, roi",
+          "Visiteur, invité",
+          "Bienvenue"
+        ],
+        "explain": "\"Ɔhene\" = Chief, king.",
+        "explainFr": "« Ɔhene » = Chef, roi."
+      },
+      {
+        "id": "tw-k2a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Peace\" in Twi?",
+        "questionFr": "Comment dit-on « Paix » en twi ?",
+        "correctAnswer": "Asomdwoeɛ",
+        "options": [
+          "Bese",
+          "Amanneɛ bɛn?",
+          "Asomdwoeɛ",
+          "Amanneɛ"
+        ],
+        "explain": "\"Asomdwoeɛ\" = peace: \"I come in peace\" is the usual answer.",
+        "explainFr": "« Asomdwoeɛ » = paix : « je viens en paix » est la réponse habituelle."
+      },
+      {
+        "id": "tw-k2a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Adowa dance\" in Twi?",
+        "questionFr": "Comment dit-on « Danse adowa » en twi ?",
+        "correctAnswer": "Adowa",
+        "options": [
+          "Adowa",
+          "Sa",
+          "Kɔ nifa",
+          "Atumpan"
+        ],
+        "explain": "\"Adowa\" = the graceful Asante dance, the hands tell the story.",
+        "explainFr": "« Adowa » = la danse gracieuse des Ashanti, les mains racontent."
+      },
+      {
+        "id": "tw-k2a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome\" in Twi?",
+        "questionFr": "Comment dit-on « Bienvenue » en twi ?",
+        "correctAnswer": "Akwaaba",
+        "options": [
+          "Ɔhene",
+          "Ɔhɔhoɔ",
+          "Akwaaba",
+          "Ɔkyeame"
+        ],
+        "explain": "\"Akwaaba\" = Welcome.",
+        "explainFr": "« Akwaaba » = Bienvenue."
+      },
+      {
+        "id": "tw-k2a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔhɔhoɔ\" mean?",
+        "questionFr": "Que veut dire « Ɔhɔhoɔ » ?",
+        "correctAnswer": "Visitor, guest",
+        "options": [
+          "Palace",
+          "Sit down",
+          "Visitor, guest",
+          "Spokesman"
+        ],
+        "correctAnswerFr": "Visiteur, invité",
+        "optionsFr": [
+          "Palais",
+          "Assieds-toi",
+          "Visiteur, invité",
+          "Porte-parole"
+        ],
+        "explain": "\"Ɔhɔhoɔ\" = Visitor, guest.",
+        "explainFr": "« Ɔhɔhoɔ » = Visiteur, invité."
+      },
+      {
+        "id": "tw-k2a5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Tena ase ka yɛn ho.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Tena ase ka yɛn ho. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Ka yɛn ho\" = with us: sit down with us.",
+        "explainFr": "« Ka yɛn ho » = avec nous : assieds-toi avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Tena ase ka yɛn ho.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2a5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Mepa wo kyɛw, ma me nsuo, me ba.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Mepa wo kyɛw, ma me nsuo, me ba. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Ma me nsuo\" = give me water: the elder asks politely.",
+        "explainFr": "« Ma me nsuo » = donne-moi de l'eau : l'ancien demande poliment.",
+        "act": {
+          "scene": "obi",
+          "line": "Mepa wo kyɛw, ma me nsuo, me ba.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Twene\" mean?",
+        "questionFr": "Que veut dire « Twene » ?",
+        "correctAnswer": "Drum",
+        "options": [
+          "Go right",
+          "Drum",
+          "Talking drums",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Tambour",
+        "optionsFr": [
+          "Va à droite",
+          "Tambour",
+          "Tambours parlants",
+          "Lève-toi"
+        ],
+        "explain": "\"Twene\" = Drum.",
+        "explainFr": "« Twene » = Tambour."
+      },
+      {
+        "id": "tw-k2a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Bese\" mean?",
+        "questionFr": "Que veut dire « Bese » ?",
+        "correctAnswer": "Kola nut",
+        "options": [
+          "Peace",
+          "Kola nut",
+          "Water",
+          "Cup"
+        ],
+        "correctAnswerFr": "Noix de kola",
+        "optionsFr": [
+          "Paix",
+          "Noix de kola",
+          "Eau",
+          "Tasse"
+        ],
+        "explain": "\"Bese\" = kola nut, shared with guests and elders.",
+        "explainFr": "« Bese » = noix de kola, partagée avec les invités et les anciens."
+      },
+      {
+        "id": "tw-k2a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Bayerɛ\" mean?",
+        "questionFr": "Que veut dire « Bayerɛ » ?",
+        "correctAnswer": "Yam",
+        "options": [
+          "Yam",
+          "Bring it",
+          "It is nothing",
+          "Give me"
+        ],
+        "correctAnswerFr": "Igname",
+        "optionsFr": [
+          "Igname",
+          "Apporte-le",
+          "Ce n'est rien",
+          "Donne-moi"
+        ],
+        "explain": "\"Bayerɛ\" = Yam.",
+        "explainFr": "« Bayerɛ » = Igname."
+      },
+      {
+        "id": "tw-k2a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is nothing\" in Twi?",
+        "questionFr": "Comment dit-on « Ce n'est rien » en twi ?",
+        "correctAnswer": "Ɛnnyɛ hwee",
+        "options": [
+          "Gye",
+          "Ɛnnyɛ hwee",
+          "Fa bra",
+          "Ma me"
+        ],
+        "explain": "\"Ɛnnyɛ hwee\" = it is nothing: the answer to thank you.",
+        "explainFr": "« Ɛnnyɛ hwee » = ce n'est rien : la réponse à merci."
+      },
+      {
+        "id": "tw-k2a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Nsuo\" mean?",
+        "questionFr": "Que veut dire « Nsuo » ?",
+        "correctAnswer": "Water",
+        "options": [
+          "What news?",
+          "Water",
+          "Cup",
+          "Peace"
+        ],
+        "correctAnswerFr": "Eau",
+        "optionsFr": [
+          "Quelles nouvelles ?",
+          "Eau",
+          "Tasse",
+          "Paix"
+        ],
+        "explain": "\"Nsuo\" = Water.",
+        "explainFr": "« Nsuo » = Eau."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2a-6",
+    "stageId": "twi-stage-2",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "An afternoon at the palace",
+    "titleFr": "Un après-midi au palais",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2a6-q1",
+        "type": "multiple-choice",
+        "question": "Afternoon at the palace. Nana Owusu greets you. What do you answer?",
+        "questionFr": "L'après-midi au palais. Nana Owusu te salue. Que réponds-tu ?",
+        "correctAnswer": "Yaa nana",
+        "options": [
+          "Yaa nana",
+          "Yaa nua",
+          "Da yie",
+          "Gye"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Maaha, me ba!",
+          "wave": true,
+          "reply": "Akwaaba!"
+        }
+      },
+      {
+        "id": "tw-k2a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Fa bra\" mean?",
+        "questionFr": "Que veut dire « Fa bra » ?",
+        "correctAnswer": "Bring it",
+        "options": [
+          "Thank you very much",
+          "Bring it",
+          "Take, receive",
+          "Give me"
+        ],
+        "correctAnswerFr": "Apporte-le",
+        "optionsFr": [
+          "Merci beaucoup",
+          "Apporte-le",
+          "Prends, reçois",
+          "Donne-moi"
+        ],
+        "explain": "\"Fa ... bra\" = take and come: bring.",
+        "explainFr": "« Fa ... bra » = prends et viens : apporte."
+      },
+      {
+        "id": "tw-k2a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thank you very much\" in Twi?",
+        "questionFr": "Comment dit-on « Merci beaucoup » en twi ?",
+        "correctAnswer": "Medaase pii",
+        "options": [
+          "Bayerɛ",
+          "Ɛnnyɛ hwee",
+          "Gye",
+          "Medaase pii"
+        ],
+        "explain": "\"Medaase pii\" = Thank you very much.",
+        "explainFr": "« Medaase pii » = Merci beaucoup."
+      },
+      {
+        "id": "tw-k2a6-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kɔ benkum\" mean?",
+        "questionFr": "Que veut dire « Kɔ benkum » ?",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go left",
+          "Dance",
+          "Stand up",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à gauche",
+          "Danse",
+          "Lève-toi",
+          "Va à droite"
+        ],
+        "explain": "\"Kɔ benkum\" = Go left.",
+        "explainFr": "« Kɔ benkum » = Va à gauche."
+      },
+      {
+        "id": "tw-k2a6-q5",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Tena ase.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Tena ase. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit when you are told.",
+        "explainFr": "Assieds-toi quand on te le dit.",
+        "act": {
+          "scene": "obi",
+          "line": "Tena ase.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chief, king\" in Twi?",
+        "questionFr": "Comment dit-on « Chef, roi » en twi ?",
+        "correctAnswer": "Ɔhene",
+        "options": [
+          "Ɔkyeame",
+          "Ahemfie",
+          "Akwaaba",
+          "Ɔhene"
+        ],
+        "explain": "\"Ɔhene\" = Chief, king.",
+        "explainFr": "« Ɔhene » = Chef, roi."
+      },
+      {
+        "id": "tw-k2a6-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Atumpan\" mean?",
+        "questionFr": "Que veut dire « Atumpan » ?",
+        "correctAnswer": "Talking drums",
+        "options": [
+          "Adowa dance",
+          "Go left",
+          "Go right",
+          "Talking drums"
+        ],
+        "correctAnswerFr": "Tambours parlants",
+        "optionsFr": [
+          "Danse adowa",
+          "Va à gauche",
+          "Va à droite",
+          "Tambours parlants"
+        ],
+        "explain": "\"Atumpan\" = the pair of talking drums: they copy the tones of Twi and \"speak\".",
+        "explainFr": "« Atumpan » = la paire de tambours parlants : ils imitent les tons du twi et « parlent »."
+      },
+      {
+        "id": "tw-k2a6-q8",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Fa bese ma ahɔhoɔ no.\"",
+        "questionFr": "Fais ce que dit Ama : « Fa bese ma ahɔhoɔ no. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Ahɔhoɔ\" = guests (many).",
+        "explainFr": "« Ahɔhoɔ » = les invités.",
+        "act": {
+          "scene": "obi",
+          "line": "Fa bese ma ahɔhoɔ no.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k2a6-q9",
+        "type": "multiple-choice",
+        "question": "Nana breaks the kola nut. What does sharing it mean?",
+        "questionFr": "Nana casse la noix de kola. Que veut dire la partager ?",
+        "correctAnswer": "Friendship and welcome",
+        "options": [
+          "Friendship and welcome",
+          "You must leave",
+          "The food is late",
+          "Nothing"
+        ],
+        "correctAnswerFr": "L'amitié et l'accueil",
+        "optionsFr": [
+          "L'amitié et l'accueil",
+          "Tu dois partir",
+          "Le repas est en retard",
+          "Rien"
+        ]
+      },
+      {
+        "id": "tw-k2a6-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Kɔ nifa\" mean?",
+        "questionFr": "Que veut dire « Kɔ nifa » ?",
+        "correctAnswer": "Go right",
+        "options": [
+          "Drum",
+          "Talking drums",
+          "Dance",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Tambour",
+          "Tambours parlants",
+          "Danse",
+          "Va à droite"
+        ],
+        "explain": "\"Kɔ nifa\" = Go right.",
+        "explainFr": "« Kɔ nifa » = Va à droite."
+      },
+      {
+        "id": "tw-k2a6-q11",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Ma me nsuo.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Ma me nsuo. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "The elder asks for water.",
+        "explainFr": "L'ancien demande de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Ma me nsuo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yam\" in Twi?",
+        "questionFr": "Comment dit-on « Igname » en twi ?",
+        "correctAnswer": "Bayerɛ",
+        "options": [
+          "Fa bra",
+          "Bayerɛ",
+          "Gye",
+          "Medaase pii"
+        ],
+        "explain": "\"Bayerɛ\" = Yam.",
+        "explainFr": "« Bayerɛ » = Igname."
+      },
+      {
+        "id": "tw-k2a6-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Bayerɛ\" mean?",
+        "questionFr": "Que veut dire « Bayerɛ » ?",
+        "correctAnswer": "Yam",
+        "options": [
+          "Yam",
+          "Bring it",
+          "It is nothing",
+          "Give me"
+        ],
+        "correctAnswerFr": "Igname",
+        "optionsFr": [
+          "Igname",
+          "Apporte-le",
+          "Ce n'est rien",
+          "Donne-moi"
+        ],
+        "explain": "\"Bayerɛ\" = Yam.",
+        "explainFr": "« Bayerɛ » = Igname."
+      },
+      {
+        "id": "tw-k2a6-q14",
+        "type": "multiple-choice",
+        "question": "Do what Kofi says: \"Sɔre! Sa!\"",
+        "questionFr": "Fais ce que dit Kofi : « Sɔre! Sa! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Kofi plays: dance!",
+        "explainFr": "Kofi joue : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Sɔre! Sa!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "tw-k2a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Sɔre\" mean?",
+        "questionFr": "Que veut dire « Sɔre » ?",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Stand up",
+          "Go right",
+          "Drum",
+          "Go left"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Lève-toi",
+          "Va à droite",
+          "Tambour",
+          "Va à gauche"
+        ],
+        "explain": "\"Sɔre\" = Stand up.",
+        "explainFr": "« Sɔre » = Lève-toi."
+      },
+      {
+        "id": "tw-k2a6-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Bese\" mean?",
+        "questionFr": "Que veut dire « Bese » ?",
+        "correctAnswer": "Kola nut",
+        "options": [
+          "Peace",
+          "Kola nut",
+          "Water",
+          "Cup"
+        ],
+        "correctAnswerFr": "Noix de kola",
+        "optionsFr": [
+          "Paix",
+          "Noix de kola",
+          "Eau",
+          "Tasse"
+        ],
+        "explain": "\"Bese\" = kola nut, shared with guests and elders.",
+        "explainFr": "« Bese » = noix de kola, partagée avec les invités et les anciens."
+      },
+      {
+        "id": "tw-k2a6-q17",
+        "type": "multiple-choice",
+        "question": "Nana asks \"Amanneɛ bɛn?\" What do you say?",
+        "questionFr": "Nana demande « Amanneɛ bɛn ? » Que dis-tu ?",
+        "correctAnswer": "Asomdwoeɛ",
+        "options": [
+          "Asomdwoeɛ",
+          "Akwaaba",
+          "Kafra",
+          "Sa"
+        ]
+      },
+      {
+        "id": "tw-k2a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take, receive\" in Twi?",
+        "questionFr": "Comment dit-on « Prends, reçois » en twi ?",
+        "correctAnswer": "Gye",
+        "options": [
+          "Medaase pii",
+          "Gye",
+          "Ma me",
+          "Ɛnnyɛ hwee"
+        ],
+        "explain": "\"Gye\" = Take, receive.",
+        "explainFr": "« Gye » = Prends, reçois."
+      },
+      {
+        "id": "tw-k2a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Go right\" in Twi?",
+        "questionFr": "Comment dit-on « Va à droite » en twi ?",
+        "correctAnswer": "Kɔ nifa",
+        "options": [
+          "Adowa",
+          "Sa",
+          "Sɔre",
+          "Kɔ nifa"
+        ],
+        "explain": "\"Kɔ nifa\" = Go right.",
+        "explainFr": "« Kɔ nifa » = Va à droite."
+      },
+      {
+        "id": "tw-k2a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛnnyɛ hwee\" mean?",
+        "questionFr": "Que veut dire « Ɛnnyɛ hwee » ?",
+        "correctAnswer": "It is nothing",
+        "options": [
+          "Give me",
+          "It is nothing",
+          "Bring it",
+          "Take, receive"
+        ],
+        "correctAnswerFr": "Ce n'est rien",
+        "optionsFr": [
+          "Donne-moi",
+          "Ce n'est rien",
+          "Apporte-le",
+          "Prends, reçois"
+        ],
+        "explain": "\"Ɛnnyɛ hwee\" = it is nothing: the answer to thank you.",
+        "explainFr": "« Ɛnnyɛ hwee » = ce n'est rien : la réponse à merci."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2a-7",
+    "stageId": "twi-stage-2",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Nana Owusu's test",
+    "titleFr": "L'épreuve de Nana Owusu",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2a7-q1",
+        "type": "multiple-choice",
+        "question": "Nana's test. You arrive while Nana and two old men sit on the veranda. Whom do you greet first?",
+        "questionFr": "L'épreuve de Nana. Tu arrives quand Nana et deux vieillards sont assis sous la véranda. Qui salues-tu d'abord ?",
+        "correctAnswer": "The man on the right, then along to the left",
+        "options": [
+          "The man on the right, then along to the left",
+          "The youngest",
+          "Nobody",
+          "Only Nana, with the left hand"
+        ],
+        "correctAnswerFr": "L'homme de droite, puis vers la gauche",
+        "optionsFr": [
+          "L'homme de droite, puis vers la gauche",
+          "Le plus jeune",
+          "Personne",
+          "Seulement Nana, main gauche"
+        ],
+        "explain": "Right to left, with the right hand: Mema mo akye!",
+        "explainFr": "De droite à gauche, main droite : Mema mo akye !",
+        "talk": {
+          "who": "elder",
+          "line": "Akwaaba, me ba!",
+          "wave": true,
+          "reply": "Medaase!"
+        }
+      },
+      {
+        "id": "tw-k2a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Kuruwa\" mean?",
+        "questionFr": "Que veut dire « Kuruwa » ?",
+        "correctAnswer": "Cup",
+        "options": [
+          "What news?",
+          "Peace",
+          "Cup",
+          "News, the purpose of a visit"
+        ],
+        "correctAnswerFr": "Tasse",
+        "optionsFr": [
+          "Quelles nouvelles ?",
+          "Paix",
+          "Tasse",
+          "Nouvelles, but de la visite"
+        ],
+        "explain": "\"Kuruwa\" = Cup.",
+        "explainFr": "« Kuruwa » = Tasse."
+      },
+      {
+        "id": "tw-k2a7-m2",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Ma me nsuo.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Ma me nsuo. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "The elder asks for water.",
+        "explainFr": "L'ancien demande de l'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Ma me nsuo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2a7-m3",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Fa bese ma ahɔhoɔ no.\"",
+        "questionFr": "Fais ce que dit Ama : « Fa bese ma ahɔhoɔ no. »",
+        "correctAnswer": "Bring the kola",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte la kola",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Ahɔhoɔ\" = guests (many).",
+        "explainFr": "« Ahɔhoɔ » = les invités.",
+        "act": {
+          "scene": "obi",
+          "line": "Fa bese ma ahɔhoɔ no.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k2a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Twi?",
+        "questionFr": "Comment dit-on « Tasse » en twi ?",
+        "correctAnswer": "Kuruwa",
+        "options": [
+          "Asomdwoeɛ",
+          "Amanneɛ bɛn?",
+          "Kuruwa",
+          "Amanneɛ"
+        ],
+        "explain": "\"Kuruwa\" = Cup.",
+        "explainFr": "« Kuruwa » = Tasse."
+      },
+      {
+        "id": "tw-k2a7-m5",
+        "type": "type-answer",
+        "question": "Type \"Thank you very much\" in Twi",
+        "questionFr": "Écris « Merci beaucoup » en twi",
+        "correctAnswer": "Medaase pii",
+        "explain": "\"Medaase pii\" = Thank you very much.",
+        "explainFr": "« Medaase pii » = Merci beaucoup."
+      },
+      {
+        "id": "tw-k2a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Sɔre\" mean?",
+        "questionFr": "Que veut dire « Sɔre » ?",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Stand up",
+          "Go right",
+          "Drum",
+          "Go left"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Lève-toi",
+          "Va à droite",
+          "Tambour",
+          "Va à gauche"
+        ],
+        "explain": "\"Sɔre\" = Stand up.",
+        "explainFr": "« Sɔre » = Lève-toi."
+      },
+      {
+        "id": "tw-k2a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔhene\" mean?",
+        "questionFr": "Que veut dire « Ɔhene » ?",
+        "correctAnswer": "Chief, king",
+        "options": [
+          "Spokesman",
+          "Chief, king",
+          "Visitor, guest",
+          "Welcome"
+        ],
+        "correctAnswerFr": "Chef, roi",
+        "optionsFr": [
+          "Porte-parole",
+          "Chef, roi",
+          "Visiteur, invité",
+          "Bienvenue"
+        ],
+        "explain": "\"Ɔhene\" = Chief, king.",
+        "explainFr": "« Ɔhene » = Chef, roi."
+      },
+      {
+        "id": "tw-k2a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Peace\" in Twi?",
+        "questionFr": "Comment dit-on « Paix » en twi ?",
+        "correctAnswer": "Asomdwoeɛ",
+        "options": [
+          "Bese",
+          "Amanneɛ bɛn?",
+          "Asomdwoeɛ",
+          "Amanneɛ"
+        ],
+        "explain": "\"Asomdwoeɛ\" = peace: \"I come in peace\" is the usual answer.",
+        "explainFr": "« Asomdwoeɛ » = paix : « je viens en paix » est la réponse habituelle."
+      },
+      {
+        "id": "tw-k2a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Medaase pii\" mean?",
+        "questionFr": "Que veut dire « Medaase pii » ?",
+        "correctAnswer": "Thank you very much",
+        "options": [
+          "Thank you very much",
+          "It is nothing",
+          "Bring it",
+          "Take, receive"
+        ],
+        "correctAnswerFr": "Merci beaucoup",
+        "optionsFr": [
+          "Merci beaucoup",
+          "Ce n'est rien",
+          "Apporte-le",
+          "Prends, reçois"
+        ],
+        "explain": "\"Medaase pii\" = Thank you very much.",
+        "explainFr": "« Medaase pii » = Merci beaucoup."
+      },
+      {
+        "id": "tw-k2a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Ahemfie\" mean?",
+        "questionFr": "Que veut dire « Ahemfie » ?",
+        "correctAnswer": "Palace",
+        "options": [
+          "Spokesman",
+          "Palace",
+          "Visitor, guest",
+          "Chief, king"
+        ],
+        "correctAnswerFr": "Palais",
+        "optionsFr": [
+          "Porte-parole",
+          "Palais",
+          "Visiteur, invité",
+          "Chef, roi"
+        ],
+        "explain": "\"Ahemfie\" = the chief's house, the palace (ɔhene = chief, fie = house).",
+        "explainFr": "« Ahemfie » = la maison du chef, le palais."
+      },
+      {
+        "id": "tw-k2a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down\" in Twi?",
+        "questionFr": "Comment dit-on « Assieds-toi » en twi ?",
+        "correctAnswer": "Tena ase",
+        "options": [
+          "Ɔkyeame",
+          "Ahemfie",
+          "Ɔhene",
+          "Tena ase"
+        ],
+        "explain": "\"Tena\" = sit, stay; \"ase\" = down.",
+        "explainFr": "« Tena » = s'asseoir, « ase » = en bas."
+      },
+      {
+        "id": "tw-k2a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Gye\" mean?",
+        "questionFr": "Que veut dire « Gye » ?",
+        "correctAnswer": "Take, receive",
+        "options": [
+          "Bring it",
+          "It is nothing",
+          "Take, receive",
+          "Give me"
+        ],
+        "correctAnswerFr": "Prends, reçois",
+        "optionsFr": [
+          "Apporte-le",
+          "Ce n'est rien",
+          "Prends, reçois",
+          "Donne-moi"
+        ],
+        "explain": "\"Gye\" = Take, receive.",
+        "explainFr": "« Gye » = Prends, reçois."
+      },
+      {
+        "id": "tw-k2a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up\" in Twi?",
+        "questionFr": "Comment dit-on « Lève-toi » en twi ?",
+        "correctAnswer": "Sɔre",
+        "options": [
+          "Kɔ benkum",
+          "Twene",
+          "Sɔre",
+          "Kɔ nifa"
+        ],
+        "explain": "\"Sɔre\" = Stand up.",
+        "explainFr": "« Sɔre » = Lève-toi."
+      },
+      {
+        "id": "tw-k2a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome\" in Twi?",
+        "questionFr": "Comment dit-on « Bienvenue » en twi ?",
+        "correctAnswer": "Akwaaba",
+        "options": [
+          "Ɔhene",
+          "Ɔhɔhoɔ",
+          "Akwaaba",
+          "Ɔkyeame"
+        ],
+        "explain": "\"Akwaaba\" = Welcome.",
+        "explainFr": "« Akwaaba » = Bienvenue."
+      },
+      {
+        "id": "tw-k2a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Adowa\" mean?",
+        "questionFr": "Que veut dire « Adowa » ?",
+        "correctAnswer": "Adowa dance",
+        "options": [
+          "Talking drums",
+          "Go right",
+          "Drum",
+          "Adowa dance"
+        ],
+        "correctAnswerFr": "Danse adowa",
+        "optionsFr": [
+          "Tambours parlants",
+          "Va à droite",
+          "Tambour",
+          "Danse adowa"
+        ],
+        "explain": "\"Adowa\" = the graceful Asante dance, the hands tell the story.",
+        "explainFr": "« Adowa » = la danse gracieuse des Ashanti, les mains racontent."
+      },
+      {
+        "id": "tw-k2a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bring it\" in Twi?",
+        "questionFr": "Comment dit-on « Apporte-le » en twi ?",
+        "correctAnswer": "Fa bra",
+        "options": [
+          "Ma me",
+          "Gye",
+          "Bayerɛ",
+          "Fa bra"
+        ],
+        "explain": "\"Fa ... bra\" = take and come: bring.",
+        "explainFr": "« Fa ... bra » = prends et viens : apporte."
+      },
+      {
+        "id": "tw-k2a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Adowa dance\" in Twi?",
+        "questionFr": "Comment dit-on « Danse adowa » en twi ?",
+        "correctAnswer": "Adowa",
+        "options": [
+          "Adowa",
+          "Sa",
+          "Kɔ nifa",
+          "Atumpan"
+        ],
+        "explain": "\"Adowa\" = the graceful Asante dance, the hands tell the story.",
+        "explainFr": "« Adowa » = la danse gracieuse des Ashanti, les mains racontent."
+      },
+      {
+        "id": "tw-k2a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Bese\" mean?",
+        "questionFr": "Que veut dire « Bese » ?",
+        "correctAnswer": "Kola nut",
+        "options": [
+          "Peace",
+          "Kola nut",
+          "Water",
+          "Cup"
+        ],
+        "correctAnswerFr": "Noix de kola",
+        "optionsFr": [
+          "Paix",
+          "Noix de kola",
+          "Eau",
+          "Tasse"
+        ],
+        "explain": "\"Bese\" = kola nut, shared with guests and elders.",
+        "explainFr": "« Bese » = noix de kola, partagée avec les invités et les anciens."
+      },
+      {
+        "id": "tw-k2a7-q20",
+        "type": "multiple-choice",
+        "question": "Nana Owusu: \"Woyɛ onipa pa!\" What are you?",
+        "questionFr": "Nana Owusu : « Woyɛ onipa pa ! » Que es-tu ?",
+        "correctAnswer": "A good person",
+        "options": [
+          "A good person",
+          "A hungry person",
+          "A late person",
+          "A lost person"
+        ],
+        "correctAnswerFr": "Une personne de bien",
+        "optionsFr": [
+          "Une personne de bien",
+          "Une personne affamée",
+          "Une personne en retard",
+          "Une personne perdue"
+        ],
+        "explain": "\"Onipa pa\" = a good person: your title for this stage!",
+        "explainFr": "« Onipa pa » = une personne de bien : ton titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Ɛyɛ! Woyɛ onipa pa!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k2b-1",
+    "stageId": "twi-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Hwan? Ɛdeɛn? Who and what",
+    "titleFr": "Hwan ? Ɛdeɛn ? Qui et quoi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2b1-q1",
+        "type": "multiple-choice",
+        "question": "Someone knocks. Ama asks \"Ɛyɛ hwan?\" What does she want to know?",
+        "questionFr": "On frappe. Ama demande « Ɛyɛ hwan ? » Que veut-elle savoir ?",
+        "correctAnswer": "Who it is",
+        "options": [
+          "Who it is",
+          "What time it is",
+          "Where it is",
+          "How much it is"
+        ],
+        "correctAnswerFr": "Qui c'est",
+        "optionsFr": [
+          "Qui c'est",
+          "Quelle heure il est",
+          "Où c'est",
+          "Combien ça coûte"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ɛyɛ hwan?",
+          "reply": "Ɛyɛ me!"
+        }
+      },
+      {
+        "id": "tw-k2b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Hwan?\" mean?",
+        "questionFr": "Que veut dire « Hwan? » ?",
+        "correctAnswer": "Who?",
+        "options": [
+          "That, like that",
+          "Who?",
+          "What is this?",
+          "It is so, that is right"
+        ],
+        "correctAnswerFr": "Qui ?",
+        "optionsFr": [
+          "Cela, comme ça",
+          "Qui ?",
+          "Qu'est-ce que c'est ?",
+          "C'est ça"
+        ],
+        "explain": "\"Hwan?\" = Who?",
+        "explainFr": "« Hwan? » = Qui ?"
+      },
+      {
+        "id": "tw-k2b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛdeɛn?\" mean?",
+        "questionFr": "Que veut dire « Ɛdeɛn? » ?",
+        "correctAnswer": "What?",
+        "options": [
+          "What?",
+          "That, like that",
+          "Who?",
+          "Who is it?"
+        ],
+        "correctAnswerFr": "Quoi ?",
+        "optionsFr": [
+          "Quoi ?",
+          "Cela, comme ça",
+          "Qui ?",
+          "Qui est-ce ?"
+        ],
+        "explain": "\"Ɛdeɛn?\" = What?",
+        "explainFr": "« Ɛdeɛn? » = Quoi ?"
+      },
+      {
+        "id": "tw-k2b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛdeɛn ni?\" mean?",
+        "questionFr": "Que veut dire « Ɛdeɛn ni? » ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is this?",
+          "Who is it?",
+          "What?",
+          "It is so, that is right"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Qui est-ce ?",
+          "Quoi ?",
+          "C'est ça"
+        ],
+        "explain": "\"Ni\" = this is, here it is.",
+        "explainFr": "« Ni » = voici, c'est ceci."
+      },
+      {
+        "id": "tw-k2b1-q5",
+        "type": "multiple-choice",
+        "question": "Kwabena holds up a strange fruit: \"Ɛdeɛn ni?\" What does he ask?",
+        "questionFr": "Kwabena montre un fruit étrange : « Ɛdeɛn ni ? » Que demande-t-il ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is this?",
+          "Who is this?",
+          "Where is it?",
+          "Why?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Qui est-ce ?",
+          "Où est-ce ?",
+          "Pourquoi ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ɛdeɛn ni?"
+        }
+      },
+      {
+        "id": "tw-k2b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ hwan?\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ hwan? » ?",
+        "correctAnswer": "Who is it?",
+        "options": [
+          "Who?",
+          "What is this?",
+          "It is so, that is right",
+          "Who is it?"
+        ],
+        "correctAnswerFr": "Qui est-ce ?",
+        "optionsFr": [
+          "Qui ?",
+          "Qu'est-ce que c'est ?",
+          "C'est ça",
+          "Qui est-ce ?"
+        ],
+        "explain": "\"Ɛyɛ hwan?\" = Who is it?",
+        "explainFr": "« Ɛyɛ hwan? » = Qui est-ce ?"
+      },
+      {
+        "id": "tw-k2b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Saa\" mean?",
+        "questionFr": "Que veut dire « Saa » ?",
+        "correctAnswer": "That, like that",
+        "options": [
+          "That, like that",
+          "It is so, that is right",
+          "Who?",
+          "What is this?"
+        ],
+        "correctAnswerFr": "Cela, comme ça",
+        "optionsFr": [
+          "Cela, comme ça",
+          "C'est ça",
+          "Qui ?",
+          "Qu'est-ce que c'est ?"
+        ],
+        "explain": "\"Saa\" = That, like that.",
+        "explainFr": "« Saa » = Cela, comme ça."
+      },
+      {
+        "id": "tw-k2b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛte saa\" mean?",
+        "questionFr": "Que veut dire « Ɛte saa » ?",
+        "correctAnswer": "It is so, that is right",
+        "options": [
+          "It is so, that is right",
+          "What is this?",
+          "That, like that",
+          "Who is it?"
+        ],
+        "correctAnswerFr": "C'est ça",
+        "optionsFr": [
+          "C'est ça",
+          "Qu'est-ce que c'est ?",
+          "Cela, comme ça",
+          "Qui est-ce ?"
+        ],
+        "explain": "\"Ɛte saa\" = It is so, that is right.",
+        "explainFr": "« Ɛte saa » = C'est ça."
+      },
+      {
+        "id": "tw-k2b1-q9",
+        "type": "multiple-choice",
+        "question": "Ama: \"Ɔno ne Nana Owusu?\" You agree. What do you say?",
+        "questionFr": "Ama : « Ɔno ne Nana Owusu ? » Tu es d'accord. Que dis-tu ?",
+        "correctAnswer": "Aane, ɛte saa",
+        "options": [
+          "Aane, ɛte saa",
+          "Daabi",
+          "Kafra",
+          "Gye"
+        ],
+        "explain": "\"Ɛte saa\" = it is so, that is right.",
+        "explainFr": "« Ɛte saa » = c'est ça."
+      },
+      {
+        "id": "tw-k2b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who?\" in Twi?",
+        "questionFr": "Comment dit-on « Qui ? » en twi ?",
+        "correctAnswer": "Hwan?",
+        "options": [
+          "Hwan?",
+          "Ɛyɛ hwan?",
+          "Ɛte saa",
+          "Saa"
+        ],
+        "explain": "\"Hwan?\" = Who?",
+        "explainFr": "« Hwan? » = Qui ?"
+      },
+      {
+        "id": "tw-k2b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is this?\" in Twi?",
+        "questionFr": "Comment dit-on « Qu'est-ce que c'est ? » en twi ?",
+        "correctAnswer": "Ɛdeɛn ni?",
+        "options": [
+          "Hwan?",
+          "Ɛyɛ hwan?",
+          "Ɛdeɛn ni?",
+          "Ɛdeɛn?"
+        ],
+        "explain": "\"Ni\" = this is, here it is.",
+        "explainFr": "« Ni » = voici, c'est ceci."
+      },
+      {
+        "id": "tw-k2b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who is it?\" in Twi?",
+        "questionFr": "Comment dit-on « Qui est-ce ? » en twi ?",
+        "correctAnswer": "Ɛyɛ hwan?",
+        "options": [
+          "Ɛdeɛn?",
+          "Ɛdeɛn ni?",
+          "Ɛyɛ hwan?",
+          "Hwan?"
+        ],
+        "explain": "\"Ɛyɛ hwan?\" = Who is it?",
+        "explainFr": "« Ɛyɛ hwan? » = Qui est-ce ?"
+      },
+      {
+        "id": "tw-k2b1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Fa saa kuruwa no bra.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Fa saa kuruwa no bra. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Saa kuruwa no\" = that cup.",
+        "explainFr": "« Saa kuruwa no » = cette tasse-là.",
+        "act": {
+          "scene": "obi",
+          "line": "Fa saa kuruwa no bra.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2b1-q14",
+        "type": "type-answer",
+        "question": "Type \"Who?\" in Twi",
+        "questionFr": "Écris « Qui ? » en twi",
+        "correctAnswer": "Hwan",
+        "explain": "\"Hwan?\" = Who?",
+        "explainFr": "« Hwan? » = Qui ?"
+      },
+      {
+        "id": "tw-k2b1-q15",
+        "type": "type-answer",
+        "question": "Type \"What?\" in Twi",
+        "questionFr": "Écris « Quoi ? » en twi",
+        "correctAnswer": "Ɛdeɛn",
+        "explain": "\"Ɛdeɛn?\" = What?",
+        "explainFr": "« Ɛdeɛn? » = Quoi ?"
+      },
+      {
+        "id": "tw-k2b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is so, that is right\" in Twi?",
+        "questionFr": "Comment dit-on « C'est ça » en twi ?",
+        "correctAnswer": "Ɛte saa",
+        "options": [
+          "Ɛdeɛn ni?",
+          "Ɛte saa",
+          "Ɛyɛ hwan?",
+          "Ɛdeɛn?"
+        ],
+        "explain": "\"Ɛte saa\" = It is so, that is right.",
+        "explainFr": "« Ɛte saa » = C'est ça."
+      },
+      {
+        "id": "tw-k2b1-q17",
+        "type": "multiple-choice",
+        "question": "Which word asks \"who?\"",
+        "questionFr": "Quel mot demande « qui ? »",
+        "correctAnswer": "Hwan",
+        "options": [
+          "Hwan",
+          "Ɛdeɛn",
+          "Ɛhe",
+          "Ahe"
+        ]
+      },
+      {
+        "id": "tw-k2b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"That, like that\" in Twi?",
+        "questionFr": "Comment dit-on « Cela, comme ça » en twi ?",
+        "correctAnswer": "Saa",
+        "options": [
+          "Ɛte saa",
+          "Ɛdeɛn?",
+          "Ɛyɛ hwan?",
+          "Saa"
+        ],
+        "explain": "\"Saa\" = That, like that.",
+        "explainFr": "« Saa » = Cela, comme ça."
+      },
+      {
+        "id": "tw-k2b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"What?\" in Twi?",
+        "questionFr": "Comment dit-on « Quoi ? » en twi ?",
+        "correctAnswer": "Ɛdeɛn?",
+        "options": [
+          "Ɛdeɛn?",
+          "Hwan?",
+          "Ɛte saa",
+          "Ɛyɛ hwan?"
+        ],
+        "explain": "\"Ɛdeɛn?\" = What?",
+        "explainFr": "« Ɛdeɛn? » = Quoi ?"
+      },
+      {
+        "id": "tw-k2b1-q20",
+        "type": "type-answer",
+        "question": "Type \"What is this?\" in Twi",
+        "questionFr": "Écris « Qu'est-ce que c'est ? » en twi",
+        "correctAnswer": "Ɛdeɛn ni",
+        "explain": "\"Ni\" = this is, here it is.",
+        "explainFr": "« Ni » = voici, c'est ceci."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2b-2",
+    "stageId": "twi-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ɛhe? Where, near and far",
+    "titleFr": "Ɛhe ? Où, près et loin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2b2-q1",
+        "type": "multiple-choice",
+        "question": "Kwabena meets you on the road: \"Wokɔ he?\" What does he ask?",
+        "questionFr": "Kwabena te croise sur la route : « Wokɔ he ? » Que demande-t-il ?",
+        "correctAnswer": "Where are you going?",
+        "options": [
+          "Where are you going?",
+          "Where is the market?",
+          "Who are you?",
+          "How are you?"
+        ],
+        "correctAnswerFr": "Où vas-tu ?",
+        "optionsFr": [
+          "Où vas-tu ?",
+          "Où est le marché ?",
+          "Qui es-tu ?",
+          "Comment vas-tu ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Wokɔ he?",
+          "reply": "Mekɔ fie!"
+        }
+      },
+      {
+        "id": "tw-k2b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛhe?\" mean?",
+        "questionFr": "Que veut dire « Ɛhe? » ?",
+        "correctAnswer": "Where?",
+        "options": [
+          "It is near",
+          "I am going home",
+          "It is far",
+          "Where?"
+        ],
+        "correctAnswerFr": "Où ?",
+        "optionsFr": [
+          "C'est près",
+          "Je rentre à la maison",
+          "C'est loin",
+          "Où ?"
+        ],
+        "explain": "\"Ɛhe?\" = Where?",
+        "explainFr": "« Ɛhe? » = Où ?"
+      },
+      {
+        "id": "tw-k2b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛwɔ he?\" mean?",
+        "questionFr": "Que veut dire « Ɛwɔ he? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "Where are you going?",
+          "It is near",
+          "Where is it?",
+          "It is far"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "Où vas-tu ?",
+          "C'est près",
+          "Où est-ce ?",
+          "C'est loin"
+        ],
+        "explain": "\"Ɛwɔ he?\" = Where is it?",
+        "explainFr": "« Ɛwɔ he? » = Où est-ce ?"
+      },
+      {
+        "id": "tw-k2b2-q4",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Sukuu no wɔ nifa so\" = the school is on the right.",
+        "explainFr": "« Sukuu no wɔ nifa so » = l'école est à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Sukuu no wɔ nifa so. Fa nifa!"
+        }
+      },
+      {
+        "id": "tw-k2b2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Wokɔ he?\" mean?",
+        "questionFr": "Que veut dire « Wokɔ he? » ?",
+        "correctAnswer": "Where are you going?",
+        "options": [
+          "Where are you going?",
+          "It is far",
+          "Where is it?",
+          "Where?"
+        ],
+        "correctAnswerFr": "Où vas-tu ?",
+        "optionsFr": [
+          "Où vas-tu ?",
+          "C'est loin",
+          "Où est-ce ?",
+          "Où ?"
+        ],
+        "explain": "\"Wokɔ he?\" = Where are you going?",
+        "explainFr": "« Wokɔ he? » = Où vas-tu ?"
+      },
+      {
+        "id": "tw-k2b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mekɔ fie\" mean?",
+        "questionFr": "Que veut dire « Mekɔ fie » ?",
+        "correctAnswer": "I am going home",
+        "options": [
+          "Where are you going?",
+          "It is far",
+          "Where is it?",
+          "I am going home"
+        ],
+        "correctAnswerFr": "Je rentre à la maison",
+        "optionsFr": [
+          "Où vas-tu ?",
+          "C'est loin",
+          "Où est-ce ?",
+          "Je rentre à la maison"
+        ],
+        "explain": "\"Mekɔ fie\" = I am going home.",
+        "explainFr": "« Mekɔ fie » = Je rentre à la maison."
+      },
+      {
+        "id": "tw-k2b2-q7",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The market: go straight on.",
+        "explainFr": "Le marché : va tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Dwam no, kɔ tee!"
+        }
+      },
+      {
+        "id": "tw-k2b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛbɛn\" mean?",
+        "questionFr": "Que veut dire « Ɛbɛn » ?",
+        "correctAnswer": "It is near",
+        "options": [
+          "It is near",
+          "Where is it?",
+          "Where?",
+          "Where are you going?"
+        ],
+        "correctAnswerFr": "C'est près",
+        "optionsFr": [
+          "C'est près",
+          "Où est-ce ?",
+          "Où ?",
+          "Où vas-tu ?"
+        ],
+        "explain": "\"Ɛbɛn\" = It is near.",
+        "explainFr": "« Ɛbɛn » = C'est près."
+      },
+      {
+        "id": "tw-k2b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛwɔ akyiri\" mean?",
+        "questionFr": "Que veut dire « Ɛwɔ akyiri » ?",
+        "correctAnswer": "It is far",
+        "options": [
+          "It is near",
+          "It is far",
+          "Where are you going?",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "C'est loin",
+        "optionsFr": [
+          "C'est près",
+          "C'est loin",
+          "Où vas-tu ?",
+          "Où est-ce ?"
+        ],
+        "explain": "\"Ɛwɔ akyiri\" = It is far.",
+        "explainFr": "« Ɛwɔ akyiri » = C'est loin."
+      },
+      {
+        "id": "tw-k2b2-q10",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Wo fie\" = your home.",
+        "explainFr": "« Wo fie » = ta maison.",
+        "place": {
+          "kind": "road",
+          "line": "Wo fie wɔ benkum so. Fa benkum!"
+        }
+      },
+      {
+        "id": "tw-k2b2-q11",
+        "type": "type-answer",
+        "question": "Type \"Where?\" in Twi",
+        "questionFr": "Écris « Où ? » en twi",
+        "correctAnswer": "Ɛhe",
+        "explain": "\"Ɛhe?\" = Where?",
+        "explainFr": "« Ɛhe? » = Où ?"
+      },
+      {
+        "id": "tw-k2b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Twi?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en twi ?",
+        "correctAnswer": "Ɛwɔ he?",
+        "options": [
+          "Ɛwɔ akyiri",
+          "Mekɔ fie",
+          "Ɛwɔ he?",
+          "Ɛhe?"
+        ],
+        "explain": "\"Ɛwɔ he?\" = Where is it?",
+        "explainFr": "« Ɛwɔ he? » = Où est-ce ?"
+      },
+      {
+        "id": "tw-k2b2-q13",
+        "type": "multiple-choice",
+        "question": "Is the market near? Ama: \"Daabi, ɛwɔ akyiri.\" What does she mean?",
+        "questionFr": "Le marché est-il près ? Ama : « Daabi, ɛwɔ akyiri. » Que veut-elle dire ?",
+        "correctAnswer": "No, it is far",
+        "options": [
+          "No, it is far",
+          "Yes, it is near",
+          "It is closed",
+          "It is new"
+        ],
+        "correctAnswerFr": "Non, c'est loin",
+        "optionsFr": [
+          "Non, c'est loin",
+          "Oui, c'est près",
+          "C'est fermé",
+          "C'est nouveau"
+        ]
+      },
+      {
+        "id": "tw-k2b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is far\" in Twi?",
+        "questionFr": "Comment dit-on « C'est loin » en twi ?",
+        "correctAnswer": "Ɛwɔ akyiri",
+        "options": [
+          "Ɛwɔ he?",
+          "Ɛbɛn",
+          "Ɛwɔ akyiri",
+          "Wokɔ he?"
+        ],
+        "explain": "\"Ɛwɔ akyiri\" = It is far.",
+        "explainFr": "« Ɛwɔ akyiri » = C'est loin."
+      },
+      {
+        "id": "tw-k2b2-q15",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Twi",
+        "questionFr": "Écris « Où est-ce ? » en twi",
+        "correctAnswer": "Ɛwɔ he",
+        "explain": "\"Ɛwɔ he?\" = Where is it?",
+        "explainFr": "« Ɛwɔ he? » = Où est-ce ?"
+      },
+      {
+        "id": "tw-k2b2-q16",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Wo yera\" = you are lost: turn back.",
+        "explainFr": "« Wo yera » = tu es perdu : fais demi-tour.",
+        "place": {
+          "kind": "road",
+          "line": "Wo yera! San w akyi!"
+        }
+      },
+      {
+        "id": "tw-k2b2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where are you going?\" in Twi?",
+        "questionFr": "Comment dit-on « Où vas-tu ? » en twi ?",
+        "correctAnswer": "Wokɔ he?",
+        "options": [
+          "Wokɔ he?",
+          "Ɛwɔ he?",
+          "Ɛbɛn",
+          "Ɛwɔ akyiri"
+        ],
+        "explain": "\"Wokɔ he?\" = Where are you going?",
+        "explainFr": "« Wokɔ he? » = Où vas-tu ?"
+      },
+      {
+        "id": "tw-k2b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where?\" in Twi?",
+        "questionFr": "Comment dit-on « Où ? » en twi ?",
+        "correctAnswer": "Ɛhe?",
+        "options": [
+          "Ɛhe?",
+          "Ɛbɛn",
+          "Mekɔ fie",
+          "Ɛwɔ akyiri"
+        ],
+        "explain": "\"Ɛhe?\" = Where?",
+        "explainFr": "« Ɛhe? » = Où ?"
+      },
+      {
+        "id": "tw-k2b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am going home\" in Twi?",
+        "questionFr": "Comment dit-on « Je rentre à la maison » en twi ?",
+        "correctAnswer": "Mekɔ fie",
+        "options": [
+          "Ɛhe?",
+          "Wokɔ he?",
+          "Mekɔ fie",
+          "Ɛwɔ akyiri"
+        ],
+        "explain": "\"Mekɔ fie\" = I am going home.",
+        "explainFr": "« Mekɔ fie » = Je rentre à la maison."
+      },
+      {
+        "id": "tw-k2b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is near\" in Twi?",
+        "questionFr": "Comment dit-on « C'est près » en twi ?",
+        "correctAnswer": "Ɛbɛn",
+        "options": [
+          "Ɛwɔ he?",
+          "Ɛwɔ akyiri",
+          "Mekɔ fie",
+          "Ɛbɛn"
+        ],
+        "explain": "\"Ɛbɛn\" = It is near.",
+        "explainFr": "« Ɛbɛn » = C'est près."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2b-3",
+    "stageId": "twi-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ahe? Counting yams at the palace",
+    "titleFr": "Ahe ? Compter les ignames au palais",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ahe?\" mean?",
+        "questionFr": "Que veut dire « Ahe? » ?",
+        "correctAnswer": "How many?",
+        "options": [
+          "How many?",
+          "Four",
+          "Five",
+          "Two"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Combien ?",
+          "Quatre",
+          "Cinq",
+          "Deux"
+        ],
+        "explain": "\"Ahe?\" = How many?",
+        "explainFr": "« Ahe? » = Combien ?"
+      },
+      {
+        "id": "tw-k2b3-q2",
+        "type": "multiple-choice",
+        "question": "Nana Owusu asks: \"Ma me bayerɛ baako.\" Give the right number.",
+        "questionFr": "Nana Owusu demande : « Ma me bayerɛ baako. » Donne le bon nombre.",
+        "correctAnswer": "1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "\"Baako\" = one: bayerɛ baako = one yam. The number comes AFTER the thing.",
+        "explainFr": "« Baako » = un : bayerɛ baako = une igname. Le nombre vient APRÈS la chose.",
+        "act": {
+          "scene": "obi",
+          "line": "Ma me bayerɛ baako.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "tw-k2b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Baako\" mean?",
+        "questionFr": "Que veut dire « Baako » ?",
+        "correctAnswer": "One",
+        "options": [
+          "Five",
+          "Four",
+          "How many?",
+          "One"
+        ],
+        "correctAnswerFr": "Un",
+        "optionsFr": [
+          "Cinq",
+          "Quatre",
+          "Combien ?",
+          "Un"
+        ],
+        "explain": "\"Baako\" = One.",
+        "explainFr": "« Baako » = Un."
+      },
+      {
+        "id": "tw-k2b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mmienu\" mean?",
+        "questionFr": "Que veut dire « Mmienu » ?",
+        "correctAnswer": "Two",
+        "options": [
+          "Three",
+          "Two",
+          "One",
+          "Five"
+        ],
+        "correctAnswerFr": "Deux",
+        "optionsFr": [
+          "Trois",
+          "Deux",
+          "Un",
+          "Cinq"
+        ],
+        "explain": "\"Mmienu\" = Two.",
+        "explainFr": "« Mmienu » = Deux."
+      },
+      {
+        "id": "tw-k2b3-q5",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Fa bayerɛ mmienu bra.\" Give the right number.",
+        "questionFr": "Ama demande : « Fa bayerɛ mmienu bra. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Bayerɛ mmienu = two yams.",
+        "explainFr": "Bayerɛ mmienu = deux ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Fa bayerɛ mmienu bra.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "tw-k2b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mmiɛnsa\" mean?",
+        "questionFr": "Que veut dire « Mmiɛnsa » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "Four",
+          "One",
+          "Three",
+          "Two"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Quatre",
+          "Un",
+          "Trois",
+          "Deux"
+        ],
+        "explain": "\"Mmiɛnsa\" = Three.",
+        "explainFr": "« Mmiɛnsa » = Trois."
+      },
+      {
+        "id": "tw-k2b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛnan\" mean?",
+        "questionFr": "Que veut dire « Ɛnan » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Four",
+          "One",
+          "Two",
+          "Five"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Quatre",
+          "Un",
+          "Deux",
+          "Cinq"
+        ],
+        "explain": "\"Ɛnan\" = Four.",
+        "explainFr": "« Ɛnan » = Quatre."
+      },
+      {
+        "id": "tw-k2b3-q8",
+        "type": "multiple-choice",
+        "question": "Kwabena asks: \"Bayerɛ mmiɛnsa, mepa wo kyɛw.\" Give the right number.",
+        "questionFr": "Kwabena demande : « Bayerɛ mmiɛnsa, mepa wo kyɛw. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Bayerɛ mmiɛnsa = three yams.",
+        "explainFr": "Bayerɛ mmiɛnsa = trois ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Bayerɛ mmiɛnsa, mepa wo kyɛw.",
+          "npc": "ugo",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "tw-k2b3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Enum\" mean?",
+        "questionFr": "Que veut dire « Enum » ?",
+        "correctAnswer": "Five",
+        "options": [
+          "Five",
+          "How many?",
+          "Three",
+          "Two"
+        ],
+        "correctAnswerFr": "Cinq",
+        "optionsFr": [
+          "Cinq",
+          "Combien ?",
+          "Trois",
+          "Deux"
+        ],
+        "explain": "\"Enum\" = Five.",
+        "explainFr": "« Enum » = Cinq."
+      },
+      {
+        "id": "tw-k2b3-q10",
+        "type": "type-answer",
+        "question": "Type \"How many?\" in Twi",
+        "questionFr": "Écris « Combien ? » en twi",
+        "correctAnswer": "Ahe",
+        "explain": "\"Ahe?\" = How many?",
+        "explainFr": "« Ahe? » = Combien ?"
+      },
+      {
+        "id": "tw-k2b3-q11",
+        "type": "multiple-choice",
+        "question": "Nana asks \"Bayerɛ ahe na wowɔ?\" What does he want to know?",
+        "questionFr": "Nana demande « Bayerɛ ahe na wowɔ ? » Que veut-il savoir ?",
+        "correctAnswer": "How many yams you have",
+        "options": [
+          "How many yams you have",
+          "Where the yams are",
+          "Who cooked the yams",
+          "If the yams are good"
+        ],
+        "correctAnswerFr": "Combien d'ignames tu as",
+        "optionsFr": [
+          "Combien d'ignames tu as",
+          "Où sont les ignames",
+          "Qui a cuit les ignames",
+          "Si les ignames sont bonnes"
+        ]
+      },
+      {
+        "id": "tw-k2b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Two\" in Twi?",
+        "questionFr": "Comment dit-on « Deux » en twi ?",
+        "correctAnswer": "Mmienu",
+        "options": [
+          "Ahe?",
+          "Ɛnan",
+          "Enum",
+          "Mmienu"
+        ],
+        "explain": "\"Mmienu\" = Two.",
+        "explainFr": "« Mmienu » = Deux."
+      },
+      {
+        "id": "tw-k2b3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"One\" in Twi?",
+        "questionFr": "Comment dit-on « Un » en twi ?",
+        "correctAnswer": "Baako",
+        "options": [
+          "Ahe?",
+          "Enum",
+          "Baako",
+          "Mmienu"
+        ],
+        "explain": "\"Baako\" = One.",
+        "explainFr": "« Baako » = Un."
+      },
+      {
+        "id": "tw-k2b3-q14",
+        "type": "multiple-choice",
+        "question": "Nana Owusu asks: \"Mepɛ bayerɛ ɛnan.\" Give the right number.",
+        "questionFr": "Nana Owusu demande : « Mepɛ bayerɛ ɛnan. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Mepɛ\" = I want. Bayerɛ ɛnan = four yams.",
+        "explainFr": "« Mepɛ » = je veux. Bayerɛ ɛnan = quatre ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Mepɛ bayerɛ ɛnan.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "tw-k2b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five\" in Twi?",
+        "questionFr": "Comment dit-on « Cinq » en twi ?",
+        "correctAnswer": "Enum",
+        "options": [
+          "Ɛnan",
+          "Mmienu",
+          "Baako",
+          "Enum"
+        ],
+        "explain": "\"Enum\" = Five.",
+        "explainFr": "« Enum » = Cinq."
+      },
+      {
+        "id": "tw-k2b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"How many?\" in Twi?",
+        "questionFr": "Comment dit-on « Combien ? » en twi ?",
+        "correctAnswer": "Ahe?",
+        "options": [
+          "Ɛnan",
+          "Mmiɛnsa",
+          "Mmienu",
+          "Ahe?"
+        ],
+        "explain": "\"Ahe?\" = How many?",
+        "explainFr": "« Ahe? » = Combien ?"
+      },
+      {
+        "id": "tw-k2b3-q17",
+        "type": "type-answer",
+        "question": "Type \"One\" in Twi",
+        "questionFr": "Écris « Un » en twi",
+        "correctAnswer": "Baako",
+        "explain": "\"Baako\" = One.",
+        "explainFr": "« Baako » = Un."
+      },
+      {
+        "id": "tw-k2b3-q18",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Fa bayerɛ enum bra.\" Give the right number.",
+        "questionFr": "Ama demande : « Fa bayerɛ enum bra. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Bayerɛ enum = five yams.",
+        "explainFr": "Bayerɛ enum = cinq ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Fa bayerɛ enum bra.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "tw-k2b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Three\" in Twi?",
+        "questionFr": "Comment dit-on « Trois » en twi ?",
+        "correctAnswer": "Mmiɛnsa",
+        "options": [
+          "Mmienu",
+          "Mmiɛnsa",
+          "Enum",
+          "Ahe?"
+        ],
+        "explain": "\"Mmiɛnsa\" = Three.",
+        "explainFr": "« Mmiɛnsa » = Trois."
+      },
+      {
+        "id": "tw-k2b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Twi?",
+        "questionFr": "Comment dit-on « Quatre » en twi ?",
+        "correctAnswer": "Ɛnan",
+        "options": [
+          "Mmiɛnsa",
+          "Ahe?",
+          "Baako",
+          "Ɛnan"
+        ],
+        "explain": "\"Ɛnan\" = Four.",
+        "explainFr": "« Ɛnan » = Quatre."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2b-4",
+    "stageId": "twi-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ɛberɛ bɛn? Adɛn? When and why",
+    "titleFr": "Ɛberɛ bɛn ? Adɛn ? Quand et pourquoi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2b4-q1",
+        "type": "multiple-choice",
+        "question": "Ama: \"Wobɛba ɛberɛ bɛn?\" What does she ask?",
+        "questionFr": "Ama : « Wobɛba ɛberɛ bɛn ? » Que demande-t-elle ?",
+        "correctAnswer": "When will you come?",
+        "options": [
+          "When will you come?",
+          "Why did you come?",
+          "Who came?",
+          "Where are you?"
+        ],
+        "correctAnswerFr": "Quand viendras-tu ?",
+        "optionsFr": [
+          "Quand viendras-tu ?",
+          "Pourquoi es-tu venu ?",
+          "Qui est venu ?",
+          "Où es-tu ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Wobɛba ɛberɛ bɛn?",
+          "reply": "Ɔkyena!"
+        }
+      },
+      {
+        "id": "tw-k2b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛberɛ bɛn?\" mean?",
+        "questionFr": "Que veut dire « Ɛberɛ bɛn? » ?",
+        "correctAnswer": "When?",
+        "options": [
+          "Rain is coming",
+          "Now",
+          "When?",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "Quand ?",
+        "optionsFr": [
+          "La pluie arrive",
+          "Maintenant",
+          "Quand ?",
+          "J'ai faim"
+        ],
+        "explain": "\"Ɛberɛ bɛn\" = what time, when.",
+        "explainFr": "« Ɛberɛ bɛn » = quel moment, quand."
+      },
+      {
+        "id": "tw-k2b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Adɛn?\" mean?",
+        "questionFr": "Que veut dire « Adɛn? » ?",
+        "correctAnswer": "Why?",
+        "options": [
+          "Now",
+          "I am hungry",
+          "Why?",
+          "Rain is coming"
+        ],
+        "correctAnswerFr": "Pourquoi ?",
+        "optionsFr": [
+          "Maintenant",
+          "J'ai faim",
+          "Pourquoi ?",
+          "La pluie arrive"
+        ],
+        "explain": "\"Adɛn?\" = Why?",
+        "explainFr": "« Adɛn? » = Pourquoi ?"
+      },
+      {
+        "id": "tw-k2b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛfiri sɛ\" mean?",
+        "questionFr": "Que veut dire « Ɛfiri sɛ » ?",
+        "correctAnswer": "Because",
+        "options": [
+          "Rain is coming",
+          "When?",
+          "Now",
+          "Because"
+        ],
+        "correctAnswerFr": "Parce que",
+        "optionsFr": [
+          "La pluie arrive",
+          "Quand ?",
+          "Maintenant",
+          "Parce que"
+        ],
+        "explain": "\"Ɛfiri sɛ\" = Because.",
+        "explainFr": "« Ɛfiri sɛ » = Parce que."
+      },
+      {
+        "id": "tw-k2b4-q5",
+        "type": "multiple-choice",
+        "question": "Kwabena: \"Adɛn na woresu?\" What does he ask?",
+        "questionFr": "Kwabena : « Adɛn na woresu ? » Que demande-t-il ?",
+        "correctAnswer": "Why are you crying?",
+        "options": [
+          "Why are you crying?",
+          "When are you crying?",
+          "Who is crying?",
+          "Are you eating?"
+        ],
+        "correctAnswerFr": "Pourquoi pleures-tu ?",
+        "optionsFr": [
+          "Pourquoi pleures-tu ?",
+          "Quand pleures-tu ?",
+          "Qui pleure ?",
+          "Tu manges ?"
+        ]
+      },
+      {
+        "id": "tw-k2b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nsuo rebɛtɔ\" mean?",
+        "questionFr": "Que veut dire « Nsuo rebɛtɔ » ?",
+        "correctAnswer": "Rain is coming",
+        "options": [
+          "Now",
+          "When?",
+          "Rain is coming",
+          "Why?"
+        ],
+        "correctAnswerFr": "La pluie arrive",
+        "optionsFr": [
+          "Maintenant",
+          "Quand ?",
+          "La pluie arrive",
+          "Pourquoi ?"
+        ],
+        "explain": "\"Nsuo rebɛtɔ\" = Rain is coming.",
+        "explainFr": "« Nsuo rebɛtɔ » = La pluie arrive."
+      },
+      {
+        "id": "tw-k2b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛkɔm de me\" mean?",
+        "questionFr": "Que veut dire « Ɛkɔm de me » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "Now",
+          "Rain is coming",
+          "Because",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Maintenant",
+          "La pluie arrive",
+          "Parce que",
+          "J'ai faim"
+        ],
+        "explain": "\"Ɛkɔm de me\" = hunger holds me: I am hungry.",
+        "explainFr": "« Ɛkɔm de me » = la faim me tient : j'ai faim."
+      },
+      {
+        "id": "tw-k2b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Seesei\" mean?",
+        "questionFr": "Que veut dire « Seesei » ?",
+        "correctAnswer": "Now",
+        "options": [
+          "When?",
+          "Why?",
+          "Now",
+          "Because"
+        ],
+        "correctAnswerFr": "Maintenant",
+        "optionsFr": [
+          "Quand ?",
+          "Pourquoi ?",
+          "Maintenant",
+          "Parce que"
+        ],
+        "explain": "\"Seesei\" = Now.",
+        "explainFr": "« Seesei » = Maintenant."
+      },
+      {
+        "id": "tw-k2b4-q9",
+        "type": "multiple-choice",
+        "question": "\"Merekɔ fie, ɛfiri sɛ ɛkɔm de me.\" Why is he going home?",
+        "questionFr": "« Merekɔ fie, ɛfiri sɛ ɛkɔm de me. » Pourquoi rentre-t-il ?",
+        "correctAnswer": "He is hungry",
+        "options": [
+          "He is hungry",
+          "He is tired",
+          "It is raining",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il a faim",
+        "optionsFr": [
+          "Il a faim",
+          "Il est fatigué",
+          "Il pleut",
+          "Il est en retard"
+        ],
+        "explain": "\"Ɛfiri sɛ\" = because; \"ɛkɔm de me\" = I am hungry.",
+        "explainFr": "« Ɛfiri sɛ » = parce que ; « ɛkɔm de me » = j'ai faim."
+      },
+      {
+        "id": "tw-k2b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Why?\" in Twi?",
+        "questionFr": "Comment dit-on « Pourquoi ? » en twi ?",
+        "correctAnswer": "Adɛn?",
+        "options": [
+          "Adɛn?",
+          "Ɛkɔm de me",
+          "Ɛberɛ bɛn?",
+          "Ɛfiri sɛ"
+        ],
+        "explain": "\"Adɛn?\" = Why?",
+        "explainFr": "« Adɛn? » = Pourquoi ?"
+      },
+      {
+        "id": "tw-k2b4-q11",
+        "type": "type-answer",
+        "question": "Type \"Why?\" in Twi",
+        "questionFr": "Écris « Pourquoi ? » en twi",
+        "correctAnswer": "Adɛn",
+        "explain": "\"Adɛn?\" = Why?",
+        "explainFr": "« Adɛn? » = Pourquoi ?"
+      },
+      {
+        "id": "tw-k2b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Because\" in Twi?",
+        "questionFr": "Comment dit-on « Parce que » en twi ?",
+        "correctAnswer": "Ɛfiri sɛ",
+        "options": [
+          "Ɛkɔm de me",
+          "Ɛfiri sɛ",
+          "Nsuo rebɛtɔ",
+          "Seesei"
+        ],
+        "explain": "\"Ɛfiri sɛ\" = Because.",
+        "explainFr": "« Ɛfiri sɛ » = Parce que."
+      },
+      {
+        "id": "tw-k2b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Nsuo rebɛtɔ! Fa kɛntɛn no.\"",
+        "questionFr": "Fais ce que dit Ama : « Nsuo rebɛtɔ! Fa kɛntɛn no. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Nsuo rebɛtɔ\" = the rain is coming: take the basket in.",
+        "explainFr": "« Nsuo rebɛtɔ » = la pluie arrive : rentre le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Nsuo rebɛtɔ! Fa kɛntɛn no.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k2b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Now\" in Twi?",
+        "questionFr": "Comment dit-on « Maintenant » en twi ?",
+        "correctAnswer": "Seesei",
+        "options": [
+          "Ɛkɔm de me",
+          "Seesei",
+          "Ɛberɛ bɛn?",
+          "Ɛfiri sɛ"
+        ],
+        "explain": "\"Seesei\" = Now.",
+        "explainFr": "« Seesei » = Maintenant."
+      },
+      {
+        "id": "tw-k2b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai faim » en twi ?",
+        "correctAnswer": "Ɛkɔm de me",
+        "options": [
+          "Nsuo rebɛtɔ",
+          "Ɛkɔm de me",
+          "Ɛberɛ bɛn?",
+          "Ɛfiri sɛ"
+        ],
+        "explain": "\"Ɛkɔm de me\" = hunger holds me: I am hungry.",
+        "explainFr": "« Ɛkɔm de me » = la faim me tient : j'ai faim."
+      },
+      {
+        "id": "tw-k2b4-q16",
+        "type": "type-answer",
+        "question": "Type \"When?\" in Twi",
+        "questionFr": "Écris « Quand ? » en twi",
+        "correctAnswer": "Ɛberɛ bɛn",
+        "explain": "\"Ɛberɛ bɛn\" = what time, when.",
+        "explainFr": "« Ɛberɛ bɛn » = quel moment, quand."
+      },
+      {
+        "id": "tw-k2b4-q17",
+        "type": "multiple-choice",
+        "question": "Which word means \"because\"?",
+        "questionFr": "Quel mot veut dire « parce que » ?",
+        "correctAnswer": "Ɛfiri sɛ",
+        "options": [
+          "Ɛfiri sɛ",
+          "Adɛn",
+          "Seesei",
+          "Hwan"
+        ]
+      },
+      {
+        "id": "tw-k2b4-q18",
+        "type": "type-answer",
+        "question": "Type \"Because\" in Twi",
+        "questionFr": "Écris « Parce que » en twi",
+        "correctAnswer": "Ɛfiri sɛ",
+        "explain": "\"Ɛfiri sɛ\" = Because.",
+        "explainFr": "« Ɛfiri sɛ » = Parce que."
+      },
+      {
+        "id": "tw-k2b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"When?\" in Twi?",
+        "questionFr": "Comment dit-on « Quand ? » en twi ?",
+        "correctAnswer": "Ɛberɛ bɛn?",
+        "options": [
+          "Ɛfiri sɛ",
+          "Seesei",
+          "Nsuo rebɛtɔ",
+          "Ɛberɛ bɛn?"
+        ],
+        "explain": "\"Ɛberɛ bɛn\" = what time, when.",
+        "explainFr": "« Ɛberɛ bɛn » = quel moment, quand."
+      },
+      {
+        "id": "tw-k2b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rain is coming\" in Twi?",
+        "questionFr": "Comment dit-on « La pluie arrive » en twi ?",
+        "correctAnswer": "Nsuo rebɛtɔ",
+        "options": [
+          "Ɛfiri sɛ",
+          "Nsuo rebɛtɔ",
+          "Ɛberɛ bɛn?",
+          "Adɛn?"
+        ],
+        "explain": "\"Nsuo rebɛtɔ\" = Rain is coming.",
+        "explainFr": "« Nsuo rebɛtɔ » = La pluie arrive."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2b-5",
+    "stageId": "twi-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the questions chest",
+    "titleFr": "Révision : le coffre des questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛhe?\" mean?",
+        "questionFr": "Que veut dire « Ɛhe? » ?",
+        "correctAnswer": "Where?",
+        "options": [
+          "It is near",
+          "I am going home",
+          "It is far",
+          "Where?"
+        ],
+        "correctAnswerFr": "Où ?",
+        "optionsFr": [
+          "C'est près",
+          "Je rentre à la maison",
+          "C'est loin",
+          "Où ?"
+        ],
+        "explain": "\"Ɛhe?\" = Where?",
+        "explainFr": "« Ɛhe? » = Où ?"
+      },
+      {
+        "id": "tw-k2b5-q2",
+        "type": "multiple-choice",
+        "question": "\"Merekɔ fie, ɛfiri sɛ ɛkɔm de me.\" Why is he going home?",
+        "questionFr": "« Merekɔ fie, ɛfiri sɛ ɛkɔm de me. » Pourquoi rentre-t-il ?",
+        "correctAnswer": "He is hungry",
+        "options": [
+          "He is hungry",
+          "He is tired",
+          "It is raining",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il a faim",
+        "optionsFr": [
+          "Il a faim",
+          "Il est fatigué",
+          "Il pleut",
+          "Il est en retard"
+        ],
+        "explain": "\"Ɛfiri sɛ\" = because; \"ɛkɔm de me\" = I am hungry.",
+        "explainFr": "« Ɛfiri sɛ » = parce que ; « ɛkɔm de me » = j'ai faim."
+      },
+      {
+        "id": "tw-k2b5-q3",
+        "type": "multiple-choice",
+        "question": "Ama: \"Ɔno ne Nana Owusu?\" You agree. What do you say?",
+        "questionFr": "Ama : « Ɔno ne Nana Owusu ? » Tu es d'accord. Que dis-tu ?",
+        "correctAnswer": "Aane, ɛte saa",
+        "options": [
+          "Aane, ɛte saa",
+          "Daabi",
+          "Kafra",
+          "Gye"
+        ],
+        "explain": "\"Ɛte saa\" = it is so, that is right.",
+        "explainFr": "« Ɛte saa » = c'est ça."
+      },
+      {
+        "id": "tw-k2b5-q4",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The market: go straight on.",
+        "explainFr": "Le marché : va tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Dwam no, kɔ tee!"
+        }
+      },
+      {
+        "id": "tw-k2b5-q5",
+        "type": "type-answer",
+        "question": "Type \"When?\" in Twi",
+        "questionFr": "Écris « Quand ? » en twi",
+        "correctAnswer": "Ɛberɛ bɛn",
+        "explain": "\"Ɛberɛ bɛn\" = what time, when.",
+        "explainFr": "« Ɛberɛ bɛn » = quel moment, quand."
+      },
+      {
+        "id": "tw-k2b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mmiɛnsa\" mean?",
+        "questionFr": "Que veut dire « Mmiɛnsa » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "Four",
+          "One",
+          "Three",
+          "Two"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Quatre",
+          "Un",
+          "Trois",
+          "Deux"
+        ],
+        "explain": "\"Mmiɛnsa\" = Three.",
+        "explainFr": "« Mmiɛnsa » = Trois."
+      },
+      {
+        "id": "tw-k2b5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"What?\" in Twi?",
+        "questionFr": "Comment dit-on « Quoi ? » en twi ?",
+        "correctAnswer": "Ɛdeɛn?",
+        "options": [
+          "Ɛdeɛn?",
+          "Hwan?",
+          "Ɛte saa",
+          "Ɛyɛ hwan?"
+        ],
+        "explain": "\"Ɛdeɛn?\" = What?",
+        "explainFr": "« Ɛdeɛn? » = Quoi ?"
+      },
+      {
+        "id": "tw-k2b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛbɛn\" mean?",
+        "questionFr": "Que veut dire « Ɛbɛn » ?",
+        "correctAnswer": "It is near",
+        "options": [
+          "It is near",
+          "Where is it?",
+          "Where?",
+          "Where are you going?"
+        ],
+        "correctAnswerFr": "C'est près",
+        "optionsFr": [
+          "C'est près",
+          "Où est-ce ?",
+          "Où ?",
+          "Où vas-tu ?"
+        ],
+        "explain": "\"Ɛbɛn\" = It is near.",
+        "explainFr": "« Ɛbɛn » = C'est près."
+      },
+      {
+        "id": "tw-k2b5-q9",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Twi",
+        "questionFr": "Écris « Où est-ce ? » en twi",
+        "correctAnswer": "Ɛwɔ he",
+        "explain": "\"Ɛwɔ he?\" = Where is it?",
+        "explainFr": "« Ɛwɔ he? » = Où est-ce ?"
+      },
+      {
+        "id": "tw-k2b5-q10",
+        "type": "multiple-choice",
+        "question": "Nana asks \"Bayerɛ ahe na wowɔ?\" What does he want to know?",
+        "questionFr": "Nana demande « Bayerɛ ahe na wowɔ ? » Que veut-il savoir ?",
+        "correctAnswer": "How many yams you have",
+        "options": [
+          "How many yams you have",
+          "Where the yams are",
+          "Who cooked the yams",
+          "If the yams are good"
+        ],
+        "correctAnswerFr": "Combien d'ignames tu as",
+        "optionsFr": [
+          "Combien d'ignames tu as",
+          "Où sont les ignames",
+          "Qui a cuit les ignames",
+          "Si les ignames sont bonnes"
+        ]
+      },
+      {
+        "id": "tw-k2b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Hwan?\" mean?",
+        "questionFr": "Que veut dire « Hwan? » ?",
+        "correctAnswer": "Who?",
+        "options": [
+          "That, like that",
+          "Who?",
+          "What is this?",
+          "It is so, that is right"
+        ],
+        "correctAnswerFr": "Qui ?",
+        "optionsFr": [
+          "Cela, comme ça",
+          "Qui ?",
+          "Qu'est-ce que c'est ?",
+          "C'est ça"
+        ],
+        "explain": "\"Hwan?\" = Who?",
+        "explainFr": "« Hwan? » = Qui ?"
+      },
+      {
+        "id": "tw-k2b5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Nsuo rebɛtɔ! Fa kɛntɛn no.\"",
+        "questionFr": "Fais ce que dit Ama : « Nsuo rebɛtɔ! Fa kɛntɛn no. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Nsuo rebɛtɔ\" = the rain is coming: take the basket in.",
+        "explainFr": "« Nsuo rebɛtɔ » = la pluie arrive : rentre le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Nsuo rebɛtɔ! Fa kɛntɛn no.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k2b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Four\" in Twi?",
+        "questionFr": "Comment dit-on « Quatre » en twi ?",
+        "correctAnswer": "Ɛnan",
+        "options": [
+          "Mmiɛnsa",
+          "Ahe?",
+          "Baako",
+          "Ɛnan"
+        ],
+        "explain": "\"Ɛnan\" = Four.",
+        "explainFr": "« Ɛnan » = Quatre."
+      },
+      {
+        "id": "tw-k2b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ahe?\" mean?",
+        "questionFr": "Que veut dire « Ahe? » ?",
+        "correctAnswer": "How many?",
+        "options": [
+          "How many?",
+          "Four",
+          "Five",
+          "Two"
+        ],
+        "correctAnswerFr": "Combien ?",
+        "optionsFr": [
+          "Combien ?",
+          "Quatre",
+          "Cinq",
+          "Deux"
+        ],
+        "explain": "\"Ahe?\" = How many?",
+        "explainFr": "« Ahe? » = Combien ?"
+      },
+      {
+        "id": "tw-k2b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Who is it?\" in Twi?",
+        "questionFr": "Comment dit-on « Qui est-ce ? » en twi ?",
+        "correctAnswer": "Ɛyɛ hwan?",
+        "options": [
+          "Ɛdeɛn?",
+          "Ɛdeɛn ni?",
+          "Ɛyɛ hwan?",
+          "Hwan?"
+        ],
+        "explain": "\"Ɛyɛ hwan?\" = Who is it?",
+        "explainFr": "« Ɛyɛ hwan? » = Qui est-ce ?"
+      },
+      {
+        "id": "tw-k2b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is far\" in Twi?",
+        "questionFr": "Comment dit-on « C'est loin » en twi ?",
+        "correctAnswer": "Ɛwɔ akyiri",
+        "options": [
+          "Ɛwɔ he?",
+          "Ɛbɛn",
+          "Ɛwɔ akyiri",
+          "Wokɔ he?"
+        ],
+        "explain": "\"Ɛwɔ akyiri\" = It is far.",
+        "explainFr": "« Ɛwɔ akyiri » = C'est loin."
+      },
+      {
+        "id": "tw-k2b5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Fa saa kuruwa no bra.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Fa saa kuruwa no bra. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Saa kuruwa no\" = that cup.",
+        "explainFr": "« Saa kuruwa no » = cette tasse-là.",
+        "act": {
+          "scene": "obi",
+          "line": "Fa saa kuruwa no bra.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2b5-q18",
+        "type": "multiple-choice",
+        "question": "Kwabena asks: \"Bayerɛ mmiɛnsa, mepa wo kyɛw.\" Give the right number.",
+        "questionFr": "Kwabena demande : « Bayerɛ mmiɛnsa, mepa wo kyɛw. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Bayerɛ mmiɛnsa = three yams.",
+        "explainFr": "Bayerɛ mmiɛnsa = trois ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Bayerɛ mmiɛnsa, mepa wo kyɛw.",
+          "npc": "ugo",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "tw-k2b5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Nsuo rebɛtɔ\" mean?",
+        "questionFr": "Que veut dire « Nsuo rebɛtɔ » ?",
+        "correctAnswer": "Rain is coming",
+        "options": [
+          "Now",
+          "When?",
+          "Rain is coming",
+          "Why?"
+        ],
+        "correctAnswerFr": "La pluie arrive",
+        "optionsFr": [
+          "Maintenant",
+          "Quand ?",
+          "La pluie arrive",
+          "Pourquoi ?"
+        ],
+        "explain": "\"Nsuo rebɛtɔ\" = Rain is coming.",
+        "explainFr": "« Nsuo rebɛtɔ » = La pluie arrive."
+      },
+      {
+        "id": "tw-k2b5-q20",
+        "type": "multiple-choice",
+        "question": "Kwabena: \"Adɛn na woresu?\" What does he ask?",
+        "questionFr": "Kwabena : « Adɛn na woresu ? » Que demande-t-il ?",
+        "correctAnswer": "Why are you crying?",
+        "options": [
+          "Why are you crying?",
+          "When are you crying?",
+          "Who is crying?",
+          "Are you eating?"
+        ],
+        "correctAnswerFr": "Pourquoi pleures-tu ?",
+        "optionsFr": [
+          "Pourquoi pleures-tu ?",
+          "Quand pleures-tu ?",
+          "Qui pleure ?",
+          "Tu manges ?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tw-k2b-6",
+    "stageId": "twi-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day of questions",
+    "titleFr": "Une journée de questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2b6-q1",
+        "type": "multiple-choice",
+        "question": "Kwabena: \"Wokɔ he?\" You are going to the market. What do you say?",
+        "questionFr": "Kwabena : « Wokɔ he ? » Tu vas au marché. Que dis-tu ?",
+        "correctAnswer": "Mekɔ dwam",
+        "options": [
+          "Mekɔ dwam",
+          "Mekɔ fie",
+          "Mekɔ sukuu",
+          "Ɛyɛ hwan"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Wokɔ he?"
+        }
+      },
+      {
+        "id": "tw-k2b6-q2",
+        "type": "multiple-choice",
+        "question": "Which word asks \"who?\"",
+        "questionFr": "Quel mot demande « qui ? »",
+        "correctAnswer": "Hwan",
+        "options": [
+          "Hwan",
+          "Ɛdeɛn",
+          "Ɛhe",
+          "Ahe"
+        ]
+      },
+      {
+        "id": "tw-k2b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛnan\" mean?",
+        "questionFr": "Que veut dire « Ɛnan » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Four",
+          "One",
+          "Two",
+          "Five"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Quatre",
+          "Un",
+          "Deux",
+          "Cinq"
+        ],
+        "explain": "\"Ɛnan\" = Four.",
+        "explainFr": "« Ɛnan » = Quatre."
+      },
+      {
+        "id": "tw-k2b6-q4",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight on to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Kɔ tee!"
+        }
+      },
+      {
+        "id": "tw-k2b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛdeɛn ni?\" mean?",
+        "questionFr": "Que veut dire « Ɛdeɛn ni? » ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is this?",
+          "Who is it?",
+          "What?",
+          "It is so, that is right"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Qui est-ce ?",
+          "Quoi ?",
+          "C'est ça"
+        ],
+        "explain": "\"Ni\" = this is, here it is.",
+        "explainFr": "« Ni » = voici, c'est ceci."
+      },
+      {
+        "id": "tw-k2b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mmiɛnsa\" mean?",
+        "questionFr": "Que veut dire « Mmiɛnsa » ?",
+        "correctAnswer": "Three",
+        "options": [
+          "Four",
+          "One",
+          "Three",
+          "Two"
+        ],
+        "correctAnswerFr": "Trois",
+        "optionsFr": [
+          "Quatre",
+          "Un",
+          "Trois",
+          "Deux"
+        ],
+        "explain": "\"Mmiɛnsa\" = Three.",
+        "explainFr": "« Mmiɛnsa » = Trois."
+      },
+      {
+        "id": "tw-k2b6-q7",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Ma me bayerɛ mmienu.\" Give the right number.",
+        "questionFr": "Ama demande : « Ma me bayerɛ mmienu. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Two yams.",
+        "explainFr": "Deux ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Ma me bayerɛ mmienu.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "tw-k2b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Adɛn?\" mean?",
+        "questionFr": "Que veut dire « Adɛn? » ?",
+        "correctAnswer": "Why?",
+        "options": [
+          "Now",
+          "I am hungry",
+          "Why?",
+          "Rain is coming"
+        ],
+        "correctAnswerFr": "Pourquoi ?",
+        "optionsFr": [
+          "Maintenant",
+          "J'ai faim",
+          "Pourquoi ?",
+          "La pluie arrive"
+        ],
+        "explain": "\"Adɛn?\" = Why?",
+        "explainFr": "« Adɛn? » = Pourquoi ?"
+      },
+      {
+        "id": "tw-k2b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"When?\" in Twi?",
+        "questionFr": "Comment dit-on « Quand ? » en twi ?",
+        "correctAnswer": "Ɛberɛ bɛn?",
+        "options": [
+          "Ɛfiri sɛ",
+          "Seesei",
+          "Nsuo rebɛtɔ",
+          "Ɛberɛ bɛn?"
+        ],
+        "explain": "\"Ɛberɛ bɛn\" = what time, when.",
+        "explainFr": "« Ɛberɛ bɛn » = quel moment, quand."
+      },
+      {
+        "id": "tw-k2b6-q10",
+        "type": "multiple-choice",
+        "question": "Nana holds up a staff: \"Ɛdeɛn ni?\" It is the ɔkyeame's staff. What is he asking?",
+        "questionFr": "Nana lève un bâton : « Ɛdeɛn ni ? » C'est le bâton de l'ɔkyeame. Que demande-t-il ?",
+        "correctAnswer": "What is this?",
+        "options": [
+          "What is this?",
+          "Who is this?",
+          "How many?",
+          "When?"
+        ],
+        "correctAnswerFr": "Qu'est-ce que c'est ?",
+        "optionsFr": [
+          "Qu'est-ce que c'est ?",
+          "Qui est-ce ?",
+          "Combien ?",
+          "Quand ?"
+        ]
+      },
+      {
+        "id": "tw-k2b6-q11",
+        "type": "type-answer",
+        "question": "Type \"Because\" in Twi",
+        "questionFr": "Écris « Parce que » en twi",
+        "correctAnswer": "Ɛfiri sɛ",
+        "explain": "\"Ɛfiri sɛ\" = Because.",
+        "explainFr": "« Ɛfiri sɛ » = Parce que."
+      },
+      {
+        "id": "tw-k2b6-q12",
+        "type": "multiple-choice",
+        "question": "\"Merekɔ fie, ɛfiri sɛ ɛkɔm de me.\" Why is he going home?",
+        "questionFr": "« Merekɔ fie, ɛfiri sɛ ɛkɔm de me. » Pourquoi rentre-t-il ?",
+        "correctAnswer": "He is hungry",
+        "options": [
+          "He is hungry",
+          "He is tired",
+          "It is raining",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il a faim",
+        "optionsFr": [
+          "Il a faim",
+          "Il est fatigué",
+          "Il pleut",
+          "Il est en retard"
+        ],
+        "explain": "\"Ɛfiri sɛ\" = because; \"ɛkɔm de me\" = I am hungry.",
+        "explainFr": "« Ɛfiri sɛ » = parce que ; « ɛkɔm de me » = j'ai faim."
+      },
+      {
+        "id": "tw-k2b6-q13",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Left to go home.",
+        "explainFr": "À gauche pour rentrer.",
+        "place": {
+          "kind": "road",
+          "line": "Fa benkum, kɔ fie."
+        }
+      },
+      {
+        "id": "tw-k2b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Mmienu\" mean?",
+        "questionFr": "Que veut dire « Mmienu » ?",
+        "correctAnswer": "Two",
+        "options": [
+          "Three",
+          "Two",
+          "One",
+          "Five"
+        ],
+        "correctAnswerFr": "Deux",
+        "optionsFr": [
+          "Trois",
+          "Deux",
+          "Un",
+          "Cinq"
+        ],
+        "explain": "\"Mmienu\" = Two.",
+        "explainFr": "« Mmienu » = Deux."
+      },
+      {
+        "id": "tw-k2b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛhe?\" mean?",
+        "questionFr": "Que veut dire « Ɛhe? » ?",
+        "correctAnswer": "Where?",
+        "options": [
+          "It is near",
+          "I am going home",
+          "It is far",
+          "Where?"
+        ],
+        "correctAnswerFr": "Où ?",
+        "optionsFr": [
+          "C'est près",
+          "Je rentre à la maison",
+          "C'est loin",
+          "Où ?"
+        ],
+        "explain": "\"Ɛhe?\" = Where?",
+        "explainFr": "« Ɛhe? » = Où ?"
+      },
+      {
+        "id": "tw-k2b6-q16",
+        "type": "multiple-choice",
+        "question": "Nana Owusu asks: \"Mepɛ bayerɛ mmiɛnsa.\" Give the right number.",
+        "questionFr": "Nana Owusu demande : « Mepɛ bayerɛ mmiɛnsa. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three yams for Nana.",
+        "explainFr": "Trois ignames pour Nana.",
+        "act": {
+          "scene": "obi",
+          "line": "Mepɛ bayerɛ mmiɛnsa.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "tw-k2b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Mekɔ fie\" mean?",
+        "questionFr": "Que veut dire « Mekɔ fie » ?",
+        "correctAnswer": "I am going home",
+        "options": [
+          "Where are you going?",
+          "It is far",
+          "Where is it?",
+          "I am going home"
+        ],
+        "correctAnswerFr": "Je rentre à la maison",
+        "optionsFr": [
+          "Où vas-tu ?",
+          "C'est loin",
+          "Où est-ce ?",
+          "Je rentre à la maison"
+        ],
+        "explain": "\"Mekɔ fie\" = I am going home.",
+        "explainFr": "« Mekɔ fie » = Je rentre à la maison."
+      },
+      {
+        "id": "tw-k2b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Nsuo rebɛtɔ\" mean?",
+        "questionFr": "Que veut dire « Nsuo rebɛtɔ » ?",
+        "correctAnswer": "Rain is coming",
+        "options": [
+          "Now",
+          "When?",
+          "Rain is coming",
+          "Why?"
+        ],
+        "correctAnswerFr": "La pluie arrive",
+        "optionsFr": [
+          "Maintenant",
+          "Quand ?",
+          "La pluie arrive",
+          "Pourquoi ?"
+        ],
+        "explain": "\"Nsuo rebɛtɔ\" = Rain is coming.",
+        "explainFr": "« Nsuo rebɛtɔ » = La pluie arrive."
+      },
+      {
+        "id": "tw-k2b6-q19",
+        "type": "multiple-choice",
+        "question": "\"Adɛn na woba?\" The best answer:",
+        "questionFr": "« Adɛn na woba ? » La meilleure réponse :",
+        "correctAnswer": "Ɛfiri sɛ mepɛ sɛ mehunu wo",
+        "options": [
+          "Ɛfiri sɛ mepɛ sɛ mehunu wo",
+          "Ahe",
+          "Hwan",
+          "Ɛdeɛn ni"
+        ],
+        "explain": "\"Adɛn na woba?\" = why did you come? \"Because I wanted to see you.\"",
+        "explainFr": "« Adɛn na woba ? » = pourquoi es-tu venu ? « Parce que je voulais te voir. »"
+      },
+      {
+        "id": "tw-k2b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Hwan?\" mean?",
+        "questionFr": "Que veut dire « Hwan? » ?",
+        "correctAnswer": "Who?",
+        "options": [
+          "That, like that",
+          "Who?",
+          "What is this?",
+          "It is so, that is right"
+        ],
+        "correctAnswerFr": "Qui ?",
+        "optionsFr": [
+          "Cela, comme ça",
+          "Qui ?",
+          "Qu'est-ce que c'est ?",
+          "C'est ça"
+        ],
+        "explain": "\"Hwan?\" = Who?",
+        "explainFr": "« Hwan? » = Qui ?"
+      }
+    ]
+  },
+  {
+    "id": "tw-k2b-7",
+    "stageId": "twi-stage-2",
+    "stage": 2,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The questions test",
+    "titleFr": "L'épreuve des questions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2b7-q1",
+        "type": "multiple-choice",
+        "question": "The questions test. Nana points at the market road: \"Dwam no wɔ he?\" Where is it?",
+        "questionFr": "L'épreuve des questions. Nana montre la route du marché : « Dwam no wɔ he ? » Où est-il ?",
+        "correctAnswer": "Straight ahead",
+        "options": [
+          "Straight ahead",
+          "On the left",
+          "On the right",
+          "Behind you"
+        ],
+        "correctAnswerFr": "Tout droit",
+        "optionsFr": [
+          "Tout droit",
+          "À gauche",
+          "À droite",
+          "Derrière toi"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Dwam no wɔ he?"
+        }
+      },
+      {
+        "id": "tw-k2b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛwɔ he?\" mean?",
+        "questionFr": "Que veut dire « Ɛwɔ he? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "Where are you going?",
+          "It is near",
+          "Where is it?",
+          "It is far"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "Où vas-tu ?",
+          "C'est près",
+          "Où est-ce ?",
+          "C'est loin"
+        ],
+        "explain": "\"Ɛwɔ he?\" = Where is it?",
+        "explainFr": "« Ɛwɔ he? » = Où est-ce ?"
+      },
+      {
+        "id": "tw-k2b7-m2",
+        "type": "type-answer",
+        "question": "Type \"Why?\" in Twi",
+        "questionFr": "Écris « Pourquoi ? » en twi",
+        "correctAnswer": "Adɛn",
+        "explain": "\"Adɛn?\" = Why?",
+        "explainFr": "« Adɛn? » = Pourquoi ?"
+      },
+      {
+        "id": "tw-k2b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is so, that is right\" in Twi?",
+        "questionFr": "Comment dit-on « C'est ça » en twi ?",
+        "correctAnswer": "Ɛte saa",
+        "options": [
+          "Ɛdeɛn ni?",
+          "Ɛte saa",
+          "Ɛyɛ hwan?",
+          "Ɛdeɛn?"
+        ],
+        "explain": "\"Ɛte saa\" = It is so, that is right.",
+        "explainFr": "« Ɛte saa » = C'est ça."
+      },
+      {
+        "id": "tw-k2b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Adɛn?\" mean?",
+        "questionFr": "Que veut dire « Adɛn? » ?",
+        "correctAnswer": "Why?",
+        "options": [
+          "Now",
+          "I am hungry",
+          "Why?",
+          "Rain is coming"
+        ],
+        "correctAnswerFr": "Pourquoi ?",
+        "optionsFr": [
+          "Maintenant",
+          "J'ai faim",
+          "Pourquoi ?",
+          "La pluie arrive"
+        ],
+        "explain": "\"Adɛn?\" = Why?",
+        "explainFr": "« Adɛn? » = Pourquoi ?"
+      },
+      {
+        "id": "tw-k2b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"What?\" in Twi?",
+        "questionFr": "Comment dit-on « Quoi ? » en twi ?",
+        "correctAnswer": "Ɛdeɛn?",
+        "options": [
+          "Ɛdeɛn?",
+          "Hwan?",
+          "Ɛte saa",
+          "Ɛyɛ hwan?"
+        ],
+        "explain": "\"Ɛdeɛn?\" = What?",
+        "explainFr": "« Ɛdeɛn? » = Quoi ?"
+      },
+      {
+        "id": "tw-k2b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛkɔm de me\" mean?",
+        "questionFr": "Que veut dire « Ɛkɔm de me » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "Now",
+          "Rain is coming",
+          "Because",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "Maintenant",
+          "La pluie arrive",
+          "Parce que",
+          "J'ai faim"
+        ],
+        "explain": "\"Ɛkɔm de me\" = hunger holds me: I am hungry.",
+        "explainFr": "« Ɛkɔm de me » = la faim me tient : j'ai faim."
+      },
+      {
+        "id": "tw-k2b7-m7",
+        "type": "multiple-choice",
+        "question": "Is the market near? Ama: \"Daabi, ɛwɔ akyiri.\" What does she mean?",
+        "questionFr": "Le marché est-il près ? Ama : « Daabi, ɛwɔ akyiri. » Que veut-elle dire ?",
+        "correctAnswer": "No, it is far",
+        "options": [
+          "No, it is far",
+          "Yes, it is near",
+          "It is closed",
+          "It is new"
+        ],
+        "correctAnswerFr": "Non, c'est loin",
+        "optionsFr": [
+          "Non, c'est loin",
+          "Oui, c'est près",
+          "C'est fermé",
+          "C'est nouveau"
+        ]
+      },
+      {
+        "id": "tw-k2b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛnan\" mean?",
+        "questionFr": "Que veut dire « Ɛnan » ?",
+        "correctAnswer": "Four",
+        "options": [
+          "Four",
+          "One",
+          "Two",
+          "Five"
+        ],
+        "correctAnswerFr": "Quatre",
+        "optionsFr": [
+          "Quatre",
+          "Un",
+          "Deux",
+          "Cinq"
+        ],
+        "explain": "\"Ɛnan\" = Four.",
+        "explainFr": "« Ɛnan » = Quatre."
+      },
+      {
+        "id": "tw-k2b7-m9",
+        "type": "type-answer",
+        "question": "Type \"How many?\" in Twi",
+        "questionFr": "Écris « Combien ? » en twi",
+        "correctAnswer": "Ahe",
+        "explain": "\"Ahe?\" = How many?",
+        "explainFr": "« Ahe? » = Combien ?"
+      },
+      {
+        "id": "tw-k2b7-m10",
+        "type": "multiple-choice",
+        "question": "Ama: \"Ɔno ne Nana Owusu?\" You agree. What do you say?",
+        "questionFr": "Ama : « Ɔno ne Nana Owusu ? » Tu es d'accord. Que dis-tu ?",
+        "correctAnswer": "Aane, ɛte saa",
+        "options": [
+          "Aane, ɛte saa",
+          "Daabi",
+          "Kafra",
+          "Gye"
+        ],
+        "explain": "\"Ɛte saa\" = it is so, that is right.",
+        "explainFr": "« Ɛte saa » = c'est ça."
+      },
+      {
+        "id": "tw-k2b7-m11",
+        "type": "multiple-choice",
+        "question": "Which word asks \"who?\"",
+        "questionFr": "Quel mot demande « qui ? »",
+        "correctAnswer": "Hwan",
+        "options": [
+          "Hwan",
+          "Ɛdeɛn",
+          "Ɛhe",
+          "Ahe"
+        ]
+      },
+      {
+        "id": "tw-k2b7-m12",
+        "type": "multiple-choice",
+        "question": "Nana Owusu asks: \"Mepɛ bayerɛ mmiɛnsa.\" Give the right number.",
+        "questionFr": "Nana Owusu demande : « Mepɛ bayerɛ mmiɛnsa. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three yams for Nana.",
+        "explainFr": "Trois ignames pour Nana.",
+        "act": {
+          "scene": "obi",
+          "line": "Mepɛ bayerɛ mmiɛnsa.",
+          "npc": "elder",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "tw-k2b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai faim » en twi ?",
+        "correctAnswer": "Ɛkɔm de me",
+        "options": [
+          "Nsuo rebɛtɔ",
+          "Ɛkɔm de me",
+          "Ɛberɛ bɛn?",
+          "Ɛfiri sɛ"
+        ],
+        "explain": "\"Ɛkɔm de me\" = hunger holds me: I am hungry.",
+        "explainFr": "« Ɛkɔm de me » = la faim me tient : j'ai faim."
+      },
+      {
+        "id": "tw-k2b7-m14",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Twi",
+        "questionFr": "Écris « Où est-ce ? » en twi",
+        "correctAnswer": "Ɛwɔ he",
+        "explain": "\"Ɛwɔ he?\" = Where is it?",
+        "explainFr": "« Ɛwɔ he? » = Où est-ce ?"
+      },
+      {
+        "id": "tw-k2b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"How many?\" in Twi?",
+        "questionFr": "Comment dit-on « Combien ? » en twi ?",
+        "correctAnswer": "Ahe?",
+        "options": [
+          "Ɛnan",
+          "Mmiɛnsa",
+          "Mmienu",
+          "Ahe?"
+        ],
+        "explain": "\"Ahe?\" = How many?",
+        "explainFr": "« Ahe? » = Combien ?"
+      },
+      {
+        "id": "tw-k2b7-m16",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Ma me bayerɛ mmienu.\" Give the right number.",
+        "questionFr": "Ama demande : « Ma me bayerɛ mmienu. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Two yams.",
+        "explainFr": "Deux ignames.",
+        "act": {
+          "scene": "obi",
+          "line": "Ma me bayerɛ mmienu.",
+          "npc": "woman",
+          "count": "yam"
+        }
+      },
+      {
+        "id": "tw-k2b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛhe?\" mean?",
+        "questionFr": "Que veut dire « Ɛhe? » ?",
+        "correctAnswer": "Where?",
+        "options": [
+          "It is near",
+          "I am going home",
+          "It is far",
+          "Where?"
+        ],
+        "correctAnswerFr": "Où ?",
+        "optionsFr": [
+          "C'est près",
+          "Je rentre à la maison",
+          "C'est loin",
+          "Où ?"
+        ],
+        "explain": "\"Ɛhe?\" = Where?",
+        "explainFr": "« Ɛhe? » = Où ?"
+      },
+      {
+        "id": "tw-k2b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Enum\" mean?",
+        "questionFr": "Que veut dire « Enum » ?",
+        "correctAnswer": "Five",
+        "options": [
+          "Five",
+          "How many?",
+          "Three",
+          "Two"
+        ],
+        "correctAnswerFr": "Cinq",
+        "optionsFr": [
+          "Cinq",
+          "Combien ?",
+          "Trois",
+          "Deux"
+        ],
+        "explain": "\"Enum\" = Five.",
+        "explainFr": "« Enum » = Cinq."
+      },
+      {
+        "id": "tw-k2b7-q20",
+        "type": "multiple-choice",
+        "question": "Nana nods: \"Wobisa nsɛm yie!\" What does he say?",
+        "questionFr": "Nana hoche la tête : « Wobisa nsɛm yie ! » Que dit-il ?",
+        "correctAnswer": "You ask questions well!",
+        "options": [
+          "You ask questions well!",
+          "You are lost!",
+          "Go home!",
+          "Bring the yam!"
+        ],
+        "correctAnswerFr": "Tu poses bien les questions !",
+        "optionsFr": [
+          "Tu poses bien les questions !",
+          "Tu es perdu !",
+          "Rentre !",
+          "Apporte l'igname !"
+        ],
+        "explain": "\"Bisa\" = ask, \"nsɛm\" = things, questions.",
+        "explainFr": "« Bisa » = demander, « nsɛm » = choses, questions.",
+        "talk": {
+          "who": "elder",
+          "line": "Wobisa nsɛm yie!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k2c-1",
+    "stageId": "twi-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Mmebusɛm: what proverbs are",
+    "titleFr": "Mmebusɛm : ce que sont les proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2c1-q1",
+        "type": "multiple-choice",
+        "question": "Nana: \"Tie saa ɛbɛ yi.\" What will he tell you?",
+        "questionFr": "Nana : « Tie saa ɛbɛ yi. » Que va-t-il te dire ?",
+        "correctAnswer": "A proverb",
+        "options": [
+          "A proverb",
+          "A joke",
+          "A price",
+          "A name"
+        ],
+        "correctAnswerFr": "Un proverbe",
+        "optionsFr": [
+          "Un proverbe",
+          "Une blague",
+          "Un prix",
+          "Un nom"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Tie saa ɛbɛ yi, me ba."
+        }
+      },
+      {
+        "id": "tw-k2c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛbɛ\" mean?",
+        "questionFr": "Que veut dire « Ɛbɛ » ?",
+        "correctAnswer": "Proverb",
+        "options": [
+          "Council, meeting",
+          "Proverb",
+          "One head",
+          "Meaning"
+        ],
+        "correctAnswerFr": "Proverbe",
+        "optionsFr": [
+          "Conseil, réunion",
+          "Proverbe",
+          "Une seule tête",
+          "Sens"
+        ],
+        "explain": "\"Ɛbɛ\" = a proverb (many: mmɛ); \"mmebusɛm\" = proverb talk.",
+        "explainFr": "« Ɛbɛ » = un proverbe (plusieurs : mmɛ)."
+      },
+      {
+        "id": "tw-k2c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Nyansa\" mean?",
+        "questionFr": "Que veut dire « Nyansa » ?",
+        "correctAnswer": "Wisdom",
+        "options": [
+          "Council, meeting",
+          "Listen",
+          "Wisdom",
+          "Proverb"
+        ],
+        "correctAnswerFr": "Sagesse",
+        "optionsFr": [
+          "Conseil, réunion",
+          "Écoute",
+          "Sagesse",
+          "Proverbe"
+        ],
+        "explain": "\"Nyansa\" = Wisdom.",
+        "explainFr": "« Nyansa » = Sagesse."
+      },
+      {
+        "id": "tw-k2c1-q4",
+        "type": "multiple-choice",
+        "question": "\"Tikoro nkɔ agyina.\" What does it teach?",
+        "questionFr": "« Tikoro nkɔ agyina. » Qu'est-ce que ça enseigne ?",
+        "correctAnswer": "Decide together, not alone",
+        "options": [
+          "Decide together, not alone",
+          "Eat quickly",
+          "Never share",
+          "Live alone"
+        ],
+        "correctAnswerFr": "Décider ensemble, pas seul",
+        "optionsFr": [
+          "Décider ensemble, pas seul",
+          "Mange vite",
+          "Ne partage jamais",
+          "Vis seul"
+        ],
+        "explain": "\"One head does not go to council\": wise choices are made with others.",
+        "explainFr": "« Une seule tête ne va pas au conseil » : on décide avec les autres.",
+        "talk": {
+          "who": "elder",
+          "line": "Tikoro nkɔ agyina."
+        }
+      },
+      {
+        "id": "tw-k2c1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Aseɛ\" mean?",
+        "questionFr": "Que veut dire « Aseɛ » ?",
+        "correctAnswer": "Meaning",
+        "options": [
+          "Wisdom",
+          "Council, meeting",
+          "Meaning",
+          "Listen"
+        ],
+        "correctAnswerFr": "Sens",
+        "optionsFr": [
+          "Sagesse",
+          "Conseil, réunion",
+          "Sens",
+          "Écoute"
+        ],
+        "explain": "\"Aseɛ\" = Meaning.",
+        "explainFr": "« Aseɛ » = Sens."
+      },
+      {
+        "id": "tw-k2c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Tie\" mean?",
+        "questionFr": "Que veut dire « Tie » ?",
+        "correctAnswer": "Listen",
+        "options": [
+          "Proverb",
+          "Meaning",
+          "Listen",
+          "One head"
+        ],
+        "correctAnswerFr": "Écoute",
+        "optionsFr": [
+          "Proverbe",
+          "Sens",
+          "Écoute",
+          "Une seule tête"
+        ],
+        "explain": "\"Tie\" = Listen.",
+        "explainFr": "« Tie » = Écoute."
+      },
+      {
+        "id": "tw-k2c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tikoro\" mean?",
+        "questionFr": "Que veut dire « Tikoro » ?",
+        "correctAnswer": "One head",
+        "options": [
+          "Proverb",
+          "One head",
+          "Wisdom",
+          "Council, meeting"
+        ],
+        "correctAnswerFr": "Une seule tête",
+        "optionsFr": [
+          "Proverbe",
+          "Une seule tête",
+          "Sagesse",
+          "Conseil, réunion"
+        ],
+        "explain": "\"Tikoro\" = One head.",
+        "explainFr": "« Tikoro » = Une seule tête."
+      },
+      {
+        "id": "tw-k2c1-q8",
+        "type": "multiple-choice",
+        "question": "Kwabena asks his friends before buying a goat. Which proverb fits?",
+        "questionFr": "Kwabena demande à ses amis avant d'acheter une chèvre. Quel proverbe convient ?",
+        "correctAnswer": "Tikoro nkɔ agyina",
+        "options": [
+          "Tikoro nkɔ agyina",
+          "Nsuo rebɛtɔ",
+          "Ɛkɔm de me",
+          "Da yie"
+        ]
+      },
+      {
+        "id": "tw-k2c1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Agyina\" mean?",
+        "questionFr": "Que veut dire « Agyina » ?",
+        "correctAnswer": "Council, meeting",
+        "options": [
+          "Meaning",
+          "Listen",
+          "Council, meeting",
+          "One head"
+        ],
+        "correctAnswerFr": "Conseil, réunion",
+        "optionsFr": [
+          "Sens",
+          "Écoute",
+          "Conseil, réunion",
+          "Une seule tête"
+        ],
+        "explain": "\"Agyina\" = Council, meeting.",
+        "explainFr": "« Agyina » = Conseil, réunion."
+      },
+      {
+        "id": "tw-k2c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Proverb\" in Twi?",
+        "questionFr": "Comment dit-on « Proverbe » en twi ?",
+        "correctAnswer": "Ɛbɛ",
+        "options": [
+          "Nyansa",
+          "Ɛbɛ",
+          "Agyina",
+          "Tie"
+        ],
+        "explain": "\"Ɛbɛ\" = a proverb (many: mmɛ); \"mmebusɛm\" = proverb talk.",
+        "explainFr": "« Ɛbɛ » = un proverbe (plusieurs : mmɛ)."
+      },
+      {
+        "id": "tw-k2c1-q11",
+        "type": "type-answer",
+        "question": "Type \"Meaning\" in Twi",
+        "questionFr": "Écris « Sens » en twi",
+        "correctAnswer": "Aseɛ",
+        "explain": "\"Aseɛ\" = Meaning.",
+        "explainFr": "« Aseɛ » = Sens."
+      },
+      {
+        "id": "tw-k2c1-q12",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Tie, na tena ase.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Tie, na tena ase. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Tie, na tena ase\" = listen, and sit down.",
+        "explainFr": "« Tie, na tena ase » = écoute, et assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Tie, na tena ase.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2c1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meaning\" in Twi?",
+        "questionFr": "Comment dit-on « Sens » en twi ?",
+        "correctAnswer": "Aseɛ",
+        "options": [
+          "Ɛbɛ",
+          "Agyina",
+          "Aseɛ",
+          "Nyansa"
+        ],
+        "explain": "\"Aseɛ\" = Meaning.",
+        "explainFr": "« Aseɛ » = Sens."
+      },
+      {
+        "id": "tw-k2c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom\" in Twi?",
+        "questionFr": "Comment dit-on « Sagesse » en twi ?",
+        "correctAnswer": "Nyansa",
+        "options": [
+          "Nyansa",
+          "Agyina",
+          "Aseɛ",
+          "Tikoro"
+        ],
+        "explain": "\"Nyansa\" = Wisdom.",
+        "explainFr": "« Nyansa » = Sagesse."
+      },
+      {
+        "id": "tw-k2c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Council, meeting\" in Twi?",
+        "questionFr": "Comment dit-on « Conseil, réunion » en twi ?",
+        "correctAnswer": "Agyina",
+        "options": [
+          "Ɛbɛ",
+          "Agyina",
+          "Nyansa",
+          "Tie"
+        ],
+        "explain": "\"Agyina\" = Council, meeting.",
+        "explainFr": "« Agyina » = Conseil, réunion."
+      },
+      {
+        "id": "tw-k2c1-q16",
+        "type": "multiple-choice",
+        "question": "What is the \"aseɛ\" of a proverb?",
+        "questionFr": "Qu'est-ce que l'« aseɛ » d'un proverbe ?",
+        "correctAnswer": "Its meaning",
+        "options": [
+          "Its meaning",
+          "Its price",
+          "Its sound",
+          "Its writer"
+        ],
+        "correctAnswerFr": "Son sens",
+        "optionsFr": [
+          "Son sens",
+          "Son prix",
+          "Son son",
+          "Son auteur"
+        ]
+      },
+      {
+        "id": "tw-k2c1-q17",
+        "type": "type-answer",
+        "question": "Type \"Wisdom\" in Twi",
+        "questionFr": "Écris « Sagesse » en twi",
+        "correctAnswer": "Nyansa",
+        "explain": "\"Nyansa\" = Wisdom.",
+        "explainFr": "« Nyansa » = Sagesse."
+      },
+      {
+        "id": "tw-k2c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"One head\" in Twi?",
+        "questionFr": "Comment dit-on « Une seule tête » en twi ?",
+        "correctAnswer": "Tikoro",
+        "options": [
+          "Ɛbɛ",
+          "Nyansa",
+          "Tikoro",
+          "Agyina"
+        ],
+        "explain": "\"Tikoro\" = One head.",
+        "explainFr": "« Tikoro » = Une seule tête."
+      },
+      {
+        "id": "tw-k2c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen\" in Twi?",
+        "questionFr": "Comment dit-on « Écoute » en twi ?",
+        "correctAnswer": "Tie",
+        "options": [
+          "Tie",
+          "Nyansa",
+          "Tikoro",
+          "Ɛbɛ"
+        ],
+        "explain": "\"Tie\" = Listen.",
+        "explainFr": "« Tie » = Écoute."
+      },
+      {
+        "id": "tw-k2c1-q20",
+        "type": "type-answer",
+        "question": "Type \"Proverb\" in Twi",
+        "questionFr": "Écris « Proverbe » en twi",
+        "correctAnswer": "Ɛbɛ",
+        "explain": "\"Ɛbɛ\" = a proverb (many: mmɛ); \"mmebusɛm\" = proverb talk.",
+        "explainFr": "« Ɛbɛ » = un proverbe (plusieurs : mmɛ)."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2c-2",
+    "stageId": "twi-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Obi nkyerɛ abɔfra Nyame, Gye Nyame",
+    "titleFr": "Obi nkyerɛ abɔfra Nyame, Gye Nyame",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Obi\" mean?",
+        "questionFr": "Que veut dire « Obi » ?",
+        "correctAnswer": "Someone",
+        "options": [
+          "God",
+          "Except God",
+          "Show, teach",
+          "Someone"
+        ],
+        "correctAnswerFr": "Quelqu'un",
+        "optionsFr": [
+          "Dieu",
+          "Sauf Dieu",
+          "Montrer, enseigner",
+          "Quelqu'un"
+        ],
+        "explain": "\"Obi\" = Someone.",
+        "explainFr": "« Obi » = Quelqu'un."
+      },
+      {
+        "id": "tw-k2c2-q2",
+        "type": "multiple-choice",
+        "question": "\"Obi nkyerɛ abɔfra Nyame.\" What does it mean?",
+        "questionFr": "« Obi nkyerɛ abɔfra Nyame. » Que veut-il dire ?",
+        "correctAnswer": "Some things everyone knows",
+        "options": [
+          "Some things everyone knows",
+          "Children must go to school",
+          "God is far",
+          "Children are bad"
+        ],
+        "correctAnswerFr": "Certaines choses, tout le monde les sait",
+        "optionsFr": [
+          "Certaines choses, tout le monde les sait",
+          "Les enfants doivent aller à l'école",
+          "Dieu est loin",
+          "Les enfants sont méchants"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Obi nkyerɛ abɔfra Nyame."
+        }
+      },
+      {
+        "id": "tw-k2c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Abɔfra\" mean?",
+        "questionFr": "Que veut dire « Abɔfra » ?",
+        "correctAnswer": "Child",
+        "options": [
+          "Show, teach",
+          "Nobody shows a child God",
+          "Someone",
+          "Child"
+        ],
+        "correctAnswerFr": "Enfant",
+        "optionsFr": [
+          "Montrer, enseigner",
+          "Personne ne montre Dieu à un enfant",
+          "Quelqu'un",
+          "Enfant"
+        ],
+        "explain": "\"Abɔfra\" = Child.",
+        "explainFr": "« Abɔfra » = Enfant."
+      },
+      {
+        "id": "tw-k2c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nyame\" mean?",
+        "questionFr": "Que veut dire « Nyame » ?",
+        "correctAnswer": "God",
+        "options": [
+          "God",
+          "Show, teach",
+          "Child",
+          "Someone"
+        ],
+        "correctAnswerFr": "Dieu",
+        "optionsFr": [
+          "Dieu",
+          "Montrer, enseigner",
+          "Enfant",
+          "Quelqu'un"
+        ],
+        "explain": "\"Nyame\" = God.",
+        "explainFr": "« Nyame » = Dieu."
+      },
+      {
+        "id": "tw-k2c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kyerɛ\" mean?",
+        "questionFr": "Que veut dire « Kyerɛ » ?",
+        "correctAnswer": "Show, teach",
+        "options": [
+          "Nobody shows a child God",
+          "Someone",
+          "Child",
+          "Show, teach"
+        ],
+        "correctAnswerFr": "Montrer, enseigner",
+        "optionsFr": [
+          "Personne ne montre Dieu à un enfant",
+          "Quelqu'un",
+          "Enfant",
+          "Montrer, enseigner"
+        ],
+        "explain": "\"Kyerɛ\" = Show, teach.",
+        "explainFr": "« Kyerɛ » = Montrer, enseigner."
+      },
+      {
+        "id": "tw-k2c2-q6",
+        "type": "multiple-choice",
+        "question": "You see a symbol on cloth and on the palace wall: \"Gye Nyame\". What is it?",
+        "questionFr": "Tu vois un symbole sur un tissu et sur le mur du palais : « Gye Nyame ». Qu'est-ce ?",
+        "correctAnswer": "An adinkra symbol: except God",
+        "options": [
+          "An adinkra symbol: except God",
+          "A price tag",
+          "A road sign",
+          "A shop name"
+        ],
+        "correctAnswerFr": "Un symbole adinkra : sauf Dieu",
+        "optionsFr": [
+          "Un symbole adinkra : sauf Dieu",
+          "Une étiquette de prix",
+          "Un panneau routier",
+          "Un nom de boutique"
+        ]
+      },
+      {
+        "id": "tw-k2c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Obi nkyerɛ abɔfra Nyame\" mean?",
+        "questionFr": "Que veut dire « Obi nkyerɛ abɔfra Nyame » ?",
+        "correctAnswer": "Nobody shows a child God",
+        "options": [
+          "Someone",
+          "God",
+          "Except God",
+          "Nobody shows a child God"
+        ],
+        "correctAnswerFr": "Personne ne montre Dieu à un enfant",
+        "optionsFr": [
+          "Quelqu'un",
+          "Dieu",
+          "Sauf Dieu",
+          "Personne ne montre Dieu à un enfant"
+        ],
+        "explain": "\"Obi nkyerɛ abɔfra Nyame\" = nobody shows a child God: some things everyone knows without being taught.",
+        "explainFr": "« Obi nkyerɛ abɔfra Nyame » = personne ne montre Dieu à un enfant : certaines choses se savent sans les apprendre."
+      },
+      {
+        "id": "tw-k2c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gye Nyame\" mean?",
+        "questionFr": "Que veut dire « Gye Nyame » ?",
+        "correctAnswer": "Except God",
+        "options": [
+          "God",
+          "Nobody shows a child God",
+          "Child",
+          "Except God"
+        ],
+        "correctAnswerFr": "Sauf Dieu",
+        "optionsFr": [
+          "Dieu",
+          "Personne ne montre Dieu à un enfant",
+          "Enfant",
+          "Sauf Dieu"
+        ],
+        "explain": "\"Gye Nyame\" = except God: the best-known adinkra symbol.",
+        "explainFr": "« Gye Nyame » = sauf Dieu : le symbole adinkra le plus connu."
+      },
+      {
+        "id": "tw-k2c2-q9",
+        "type": "type-answer",
+        "question": "Type \"Someone\" in Twi",
+        "questionFr": "Écris « Quelqu'un » en twi",
+        "correctAnswer": "Obi",
+        "explain": "\"Obi\" = Someone.",
+        "explainFr": "« Obi » = Quelqu'un."
+      },
+      {
+        "id": "tw-k2c2-q10",
+        "type": "multiple-choice",
+        "question": "In \"abɔfra\", what does the word mean?",
+        "questionFr": "Dans « abɔfra », que veut dire le mot ?",
+        "correctAnswer": "Child",
+        "options": [
+          "Child",
+          "God",
+          "Someone",
+          "Show"
+        ],
+        "correctAnswerFr": "Enfant",
+        "optionsFr": [
+          "Enfant",
+          "Dieu",
+          "Quelqu'un",
+          "Montrer"
+        ]
+      },
+      {
+        "id": "tw-k2c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Show, teach\" in Twi?",
+        "questionFr": "Comment dit-on « Montrer, enseigner » en twi ?",
+        "correctAnswer": "Kyerɛ",
+        "options": [
+          "Abɔfra",
+          "Gye Nyame",
+          "Nyame",
+          "Kyerɛ"
+        ],
+        "explain": "\"Kyerɛ\" = Show, teach.",
+        "explainFr": "« Kyerɛ » = Montrer, enseigner."
+      },
+      {
+        "id": "tw-k2c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Except God\" in Twi?",
+        "questionFr": "Comment dit-on « Sauf Dieu » en twi ?",
+        "correctAnswer": "Gye Nyame",
+        "options": [
+          "Gye Nyame",
+          "Kyerɛ",
+          "Obi",
+          "Obi nkyerɛ abɔfra Nyame"
+        ],
+        "explain": "\"Gye Nyame\" = except God: the best-known adinkra symbol.",
+        "explainFr": "« Gye Nyame » = sauf Dieu : le symbole adinkra le plus connu."
+      },
+      {
+        "id": "tw-k2c2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Someone\" in Twi?",
+        "questionFr": "Comment dit-on « Quelqu'un » en twi ?",
+        "correctAnswer": "Obi",
+        "options": [
+          "Nyame",
+          "Obi",
+          "Obi nkyerɛ abɔfra Nyame",
+          "Gye Nyame"
+        ],
+        "explain": "\"Obi\" = Someone.",
+        "explainFr": "« Obi » = Quelqu'un."
+      },
+      {
+        "id": "tw-k2c2-q14",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Abɔfra, bra ha.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Abɔfra, bra ha. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Abɔfra\" = child: the elder calls you over.",
+        "explainFr": "« Abɔfra » = enfant : l'ancien t'appelle.",
+        "act": {
+          "scene": "obi",
+          "line": "Abɔfra, bra ha.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"God\" in Twi?",
+        "questionFr": "Comment dit-on « Dieu » en twi ?",
+        "correctAnswer": "Nyame",
+        "options": [
+          "Nyame",
+          "Obi nkyerɛ abɔfra Nyame",
+          "Gye Nyame",
+          "Kyerɛ"
+        ],
+        "explain": "\"Nyame\" = God.",
+        "explainFr": "« Nyame » = Dieu."
+      },
+      {
+        "id": "tw-k2c2-q16",
+        "type": "type-answer",
+        "question": "Type \"Child\" in Twi",
+        "questionFr": "Écris « Enfant » en twi",
+        "correctAnswer": "Abɔfra",
+        "explain": "\"Abɔfra\" = Child.",
+        "explainFr": "« Abɔfra » = Enfant."
+      },
+      {
+        "id": "tw-k2c2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Child\" in Twi?",
+        "questionFr": "Comment dit-on « Enfant » en twi ?",
+        "correctAnswer": "Abɔfra",
+        "options": [
+          "Kyerɛ",
+          "Obi",
+          "Obi nkyerɛ abɔfra Nyame",
+          "Abɔfra"
+        ],
+        "explain": "\"Abɔfra\" = Child.",
+        "explainFr": "« Abɔfra » = Enfant."
+      },
+      {
+        "id": "tw-k2c2-q18",
+        "type": "type-answer",
+        "question": "Type the adinkra words for \"except God\".",
+        "questionFr": "Écris les mots adinkra pour « sauf Dieu ».",
+        "correctAnswer": "Gye Nyame"
+      },
+      {
+        "id": "tw-k2c2-q19",
+        "type": "type-answer",
+        "question": "Type \"God\" in Twi",
+        "questionFr": "Écris « Dieu » en twi",
+        "correctAnswer": "Nyame",
+        "explain": "\"Nyame\" = God.",
+        "explainFr": "« Nyame » = Dieu."
+      },
+      {
+        "id": "tw-k2c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nobody shows a child God\" in Twi?",
+        "questionFr": "Comment dit-on « Personne ne montre Dieu à un enfant » en twi ?",
+        "correctAnswer": "Obi nkyerɛ abɔfra Nyame",
+        "options": [
+          "Nyame",
+          "Gye Nyame",
+          "Obi",
+          "Obi nkyerɛ abɔfra Nyame"
+        ],
+        "explain": "\"Obi nkyerɛ abɔfra Nyame\" = nobody shows a child God: some things everyone knows without being taught.",
+        "explainFr": "« Obi nkyerɛ abɔfra Nyame » = personne ne montre Dieu à un enfant : certaines choses se savent sans les apprendre."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2c-3",
+    "stageId": "twi-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Sankofa: go back and fetch it",
+    "titleFr": "Sankofa : retourne le chercher",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2c3-q1",
+        "type": "multiple-choice",
+        "question": "The Sankofa symbol is a bird looking back. What does it teach?",
+        "questionFr": "Le symbole Sankofa est un oiseau qui regarde en arrière. Qu'enseigne-t-il ?",
+        "correctAnswer": "Learn from the past",
+        "options": [
+          "Learn from the past",
+          "Fly away",
+          "Never look back",
+          "Birds are good food"
+        ],
+        "correctAnswerFr": "Apprendre du passé",
+        "optionsFr": [
+          "Apprendre du passé",
+          "S'envoler",
+          "Ne jamais regarder en arrière",
+          "Les oiseaux sont bons à manger"
+        ],
+        "explain": "\"Sɛ wo werɛ fi na wosan kɔfa a, yennkyiri\" = it is not wrong to go back for what you forgot.",
+        "explainFr": "« Ce n'est pas mal de retourner chercher ce qu'on a oublié. »"
+      },
+      {
+        "id": "tw-k2c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sankofa\" mean?",
+        "questionFr": "Que veut dire « Sankofa » ?",
+        "correctAnswer": "Go back and fetch it",
+        "options": [
+          "Forget",
+          "Back, behind",
+          "Go back and fetch it",
+          "The old days"
+        ],
+        "correctAnswerFr": "Retourne le chercher",
+        "optionsFr": [
+          "Oublier",
+          "Derrière",
+          "Retourne le chercher",
+          "L'ancien temps"
+        ],
+        "explain": "\"Sankofa\" = san (return) + kɔ (go) + fa (take): learn from the past.",
+        "explainFr": "« Sankofa » = san (revenir) + kɔ (aller) + fa (prendre) : apprendre du passé."
+      },
+      {
+        "id": "tw-k2c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Werɛ fi\" mean?",
+        "questionFr": "Que veut dire « Werɛ fi » ?",
+        "correctAnswer": "Forget",
+        "options": [
+          "Bird",
+          "Go back and fetch it",
+          "Forget",
+          "The old days"
+        ],
+        "correctAnswerFr": "Oublier",
+        "optionsFr": [
+          "Oiseau",
+          "Retourne le chercher",
+          "Oublier",
+          "L'ancien temps"
+        ],
+        "explain": "\"Werɛ fi\" = Forget.",
+        "explainFr": "« Werɛ fi » = Oublier."
+      },
+      {
+        "id": "tw-k2c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Akyi\" mean?",
+        "questionFr": "Que veut dire « Akyi » ?",
+        "correctAnswer": "Back, behind",
+        "options": [
+          "The future",
+          "Bird",
+          "Back, behind",
+          "Forget"
+        ],
+        "correctAnswerFr": "Derrière",
+        "optionsFr": [
+          "L'avenir",
+          "Oiseau",
+          "Derrière",
+          "Oublier"
+        ],
+        "explain": "\"Akyi\" = Back, behind.",
+        "explainFr": "« Akyi » = Derrière."
+      },
+      {
+        "id": "tw-k2c3-q5",
+        "type": "multiple-choice",
+        "question": "Ama forgot her basket at the market and goes back. Which word fits?",
+        "questionFr": "Ama a oublié son panier au marché et y retourne. Quel mot convient ?",
+        "correctAnswer": "Sankofa",
+        "options": [
+          "Sankofa",
+          "Gye Nyame",
+          "Tikoro",
+          "Adowa"
+        ]
+      },
+      {
+        "id": "tw-k2c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Anomaa\" mean?",
+        "questionFr": "Que veut dire « Anomaa » ?",
+        "correctAnswer": "Bird",
+        "options": [
+          "Forget",
+          "Go back and fetch it",
+          "The future",
+          "Bird"
+        ],
+        "correctAnswerFr": "Oiseau",
+        "optionsFr": [
+          "Oublier",
+          "Retourne le chercher",
+          "L'avenir",
+          "Oiseau"
+        ],
+        "explain": "\"Anomaa\" = Bird.",
+        "explainFr": "« Anomaa » = Oiseau."
+      },
+      {
+        "id": "tw-k2c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Daakye\" mean?",
+        "questionFr": "Que veut dire « Daakye » ?",
+        "correctAnswer": "The future",
+        "options": [
+          "Back, behind",
+          "The old days",
+          "Bird",
+          "The future"
+        ],
+        "correctAnswerFr": "L'avenir",
+        "optionsFr": [
+          "Derrière",
+          "L'ancien temps",
+          "Oiseau",
+          "L'avenir"
+        ],
+        "explain": "\"Daakye\" = The future.",
+        "explainFr": "« Daakye » = L'avenir."
+      },
+      {
+        "id": "tw-k2c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tete\" mean?",
+        "questionFr": "Que veut dire « Tete » ?",
+        "correctAnswer": "The old days",
+        "options": [
+          "Bird",
+          "Forget",
+          "The future",
+          "The old days"
+        ],
+        "correctAnswerFr": "L'ancien temps",
+        "optionsFr": [
+          "Oiseau",
+          "Oublier",
+          "L'avenir",
+          "L'ancien temps"
+        ],
+        "explain": "\"Tete\" = The old days.",
+        "explainFr": "« Tete » = L'ancien temps."
+      },
+      {
+        "id": "tw-k2c3-q9",
+        "type": "multiple-choice",
+        "question": "\"Me werɛ afi.\" What happened?",
+        "questionFr": "« Me werɛ afi. » Que s'est-il passé ?",
+        "correctAnswer": "I forgot",
+        "options": [
+          "I forgot",
+          "I am hungry",
+          "I am tired",
+          "I understand"
+        ],
+        "correctAnswerFr": "J'ai oublié",
+        "optionsFr": [
+          "J'ai oublié",
+          "J'ai faim",
+          "Je suis fatigué",
+          "Je comprends"
+        ],
+        "explain": "\"Werɛ fi\" = forget: \"me werɛ afi\" = I have forgotten.",
+        "explainFr": "« Werɛ fi » = oublier : « me werɛ afi » = j'ai oublié."
+      },
+      {
+        "id": "tw-k2c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bird\" in Twi?",
+        "questionFr": "Comment dit-on « Oiseau » en twi ?",
+        "correctAnswer": "Anomaa",
+        "options": [
+          "Werɛ fi",
+          "Tete",
+          "Anomaa",
+          "Sankofa"
+        ],
+        "explain": "\"Anomaa\" = Bird.",
+        "explainFr": "« Anomaa » = Oiseau."
+      },
+      {
+        "id": "tw-k2c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"The future\" in Twi?",
+        "questionFr": "Comment dit-on « L'avenir » en twi ?",
+        "correctAnswer": "Daakye",
+        "options": [
+          "Tete",
+          "Anomaa",
+          "Werɛ fi",
+          "Daakye"
+        ],
+        "explain": "\"Daakye\" = The future.",
+        "explainFr": "« Daakye » = L'avenir."
+      },
+      {
+        "id": "tw-k2c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Go back and fetch it\" in Twi",
+        "questionFr": "Écris « Retourne le chercher » en twi",
+        "correctAnswer": "Sankofa",
+        "explain": "\"Sankofa\" = san (return) + kɔ (go) + fa (take): learn from the past.",
+        "explainFr": "« Sankofa » = san (revenir) + kɔ (aller) + fa (prendre) : apprendre du passé."
+      },
+      {
+        "id": "tw-k2c3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Wo werɛ fii wo kɛntɛn! Fa!\"",
+        "questionFr": "Fais ce que dit Ama : « Wo werɛ fii wo kɛntɛn! Fa! »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "You forgot your basket: sankofa, go back and take it!",
+        "explainFr": "Tu as oublié ton panier : sankofa, va le chercher !",
+        "act": {
+          "scene": "obi",
+          "line": "Wo werɛ fii wo kɛntɛn! Fa!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k2c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Forget\" in Twi",
+        "questionFr": "Écris « Oublier » en twi",
+        "correctAnswer": "Werɛ fi",
+        "explain": "\"Werɛ fi\" = Forget.",
+        "explainFr": "« Werɛ fi » = Oublier."
+      },
+      {
+        "id": "tw-k2c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"The old days\" in Twi?",
+        "questionFr": "Comment dit-on « L'ancien temps » en twi ?",
+        "correctAnswer": "Tete",
+        "options": [
+          "Akyi",
+          "Werɛ fi",
+          "Daakye",
+          "Tete"
+        ],
+        "explain": "\"Tete\" = The old days.",
+        "explainFr": "« Tete » = L'ancien temps."
+      },
+      {
+        "id": "tw-k2c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Go back and fetch it\" in Twi?",
+        "questionFr": "Comment dit-on « Retourne le chercher » en twi ?",
+        "correctAnswer": "Sankofa",
+        "options": [
+          "Sankofa",
+          "Tete",
+          "Akyi",
+          "Werɛ fi"
+        ],
+        "explain": "\"Sankofa\" = san (return) + kɔ (go) + fa (take): learn from the past.",
+        "explainFr": "« Sankofa » = san (revenir) + kɔ (aller) + fa (prendre) : apprendre du passé."
+      },
+      {
+        "id": "tw-k2c3-q17",
+        "type": "multiple-choice",
+        "question": "What is \"tete\"?",
+        "questionFr": "Qu'est-ce que « tete » ?",
+        "correctAnswer": "The old days",
+        "options": [
+          "The old days",
+          "The future",
+          "Today",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "L'ancien temps",
+        "optionsFr": [
+          "L'ancien temps",
+          "L'avenir",
+          "Aujourd'hui",
+          "Demain"
+        ]
+      },
+      {
+        "id": "tw-k2c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Back, behind\" in Twi?",
+        "questionFr": "Comment dit-on « Derrière » en twi ?",
+        "correctAnswer": "Akyi",
+        "options": [
+          "Daakye",
+          "Akyi",
+          "Tete",
+          "Werɛ fi"
+        ],
+        "explain": "\"Akyi\" = Back, behind.",
+        "explainFr": "« Akyi » = Derrière."
+      },
+      {
+        "id": "tw-k2c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forget\" in Twi?",
+        "questionFr": "Comment dit-on « Oublier » en twi ?",
+        "correctAnswer": "Werɛ fi",
+        "options": [
+          "Daakye",
+          "Werɛ fi",
+          "Akyi",
+          "Sankofa"
+        ],
+        "explain": "\"Werɛ fi\" = Forget.",
+        "explainFr": "« Werɛ fi » = Oublier."
+      },
+      {
+        "id": "tw-k2c3-q20",
+        "type": "type-answer",
+        "question": "Type \"Back, behind\" in Twi",
+        "questionFr": "Écris « Derrière » en twi",
+        "correctAnswer": "Akyi",
+        "explain": "\"Akyi\" = Back, behind.",
+        "explainFr": "« Akyi » = Derrière."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2c-4",
+    "stageId": "twi-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "The lone tree and the snail",
+    "titleFr": "L'arbre seul et l'escargot",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2c4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Dua\" mean?",
+        "questionFr": "Que veut dire « Dua » ?",
+        "correctAnswer": "Tree",
+        "options": [
+          "Tree",
+          "Wind",
+          "Tortoise",
+          "A child may crack a snail"
+        ],
+        "correctAnswerFr": "Arbre",
+        "optionsFr": [
+          "Arbre",
+          "Vent",
+          "Tortue",
+          "Un enfant peut casser un escargot"
+        ],
+        "explain": "\"Dua\" = Tree.",
+        "explainFr": "« Dua » = Arbre."
+      },
+      {
+        "id": "tw-k2c4-q2",
+        "type": "multiple-choice",
+        "question": "\"Dua koro gye mframa a, ebu.\" What does it teach?",
+        "questionFr": "« Dua koro gye mframa a, ebu. » Qu'enseigne-t-il ?",
+        "correctAnswer": "We are strong together",
+        "options": [
+          "We are strong together",
+          "Cut down trees",
+          "The wind is good",
+          "Stay inside"
+        ],
+        "correctAnswerFr": "Nous sommes forts ensemble",
+        "optionsFr": [
+          "Nous sommes forts ensemble",
+          "Coupe les arbres",
+          "Le vent est bon",
+          "Reste dedans"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Dua koro gye mframa a, ebu."
+        }
+      },
+      {
+        "id": "tw-k2c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Koro\" mean?",
+        "questionFr": "Que veut dire « Koro » ?",
+        "correctAnswer": "One, alone",
+        "options": [
+          "Tree",
+          "Wind",
+          "One, alone",
+          "A lone tree in the wind breaks"
+        ],
+        "correctAnswerFr": "Un seul",
+        "optionsFr": [
+          "Arbre",
+          "Vent",
+          "Un seul",
+          "Un arbre seul dans le vent se brise"
+        ],
+        "explain": "\"Koro\" = One, alone.",
+        "explainFr": "« Koro » = Un seul."
+      },
+      {
+        "id": "tw-k2c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mframa\" mean?",
+        "questionFr": "Que veut dire « Mframa » ?",
+        "correctAnswer": "Wind",
+        "options": [
+          "A child may crack a snail",
+          "Wind",
+          "Tortoise",
+          "A lone tree in the wind breaks"
+        ],
+        "correctAnswerFr": "Vent",
+        "optionsFr": [
+          "Un enfant peut casser un escargot",
+          "Vent",
+          "Tortue",
+          "Un arbre seul dans le vent se brise"
+        ],
+        "explain": "\"Mframa\" = Wind.",
+        "explainFr": "« Mframa » = Vent."
+      },
+      {
+        "id": "tw-k2c4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Dua koro gye mframa a, ebu\" mean?",
+        "questionFr": "Que veut dire « Dua koro gye mframa a, ebu » ?",
+        "correctAnswer": "A lone tree in the wind breaks",
+        "options": [
+          "A lone tree in the wind breaks",
+          "A child may crack a snail",
+          "Snail",
+          "One, alone"
+        ],
+        "correctAnswerFr": "Un arbre seul dans le vent se brise",
+        "optionsFr": [
+          "Un arbre seul dans le vent se brise",
+          "Un enfant peut casser un escargot",
+          "Escargot",
+          "Un seul"
+        ],
+        "explain": "Together we are strong; alone we break.",
+        "explainFr": "Ensemble on est fort ; seul on se brise."
+      },
+      {
+        "id": "tw-k2c4-q6",
+        "type": "multiple-choice",
+        "question": "Kwabena tries to lift the elder's heavy drum alone. Nana says \"Abɔfra bɔ nwa...\" What does he mean?",
+        "questionFr": "Kwabena essaie de soulever seul le lourd tambour. Nana dit « Abɔfra bɔ nwa... » Que veut-il dire ?",
+        "correctAnswer": "Do what fits your age",
+        "options": [
+          "Do what fits your age",
+          "Eat snails",
+          "Drums are bad",
+          "Go home"
+        ],
+        "correctAnswerFr": "Fais ce qui convient à ton âge",
+        "optionsFr": [
+          "Fais ce qui convient à ton âge",
+          "Mange des escargots",
+          "Les tambours sont mauvais",
+          "Rentre"
+        ]
+      },
+      {
+        "id": "tw-k2c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Abɔfra bɔ nwa\" mean?",
+        "questionFr": "Que veut dire « Abɔfra bɔ nwa » ?",
+        "correctAnswer": "A child may crack a snail",
+        "options": [
+          "Tree",
+          "One, alone",
+          "Wind",
+          "A child may crack a snail"
+        ],
+        "correctAnswerFr": "Un enfant peut casser un escargot",
+        "optionsFr": [
+          "Arbre",
+          "Un seul",
+          "Vent",
+          "Un enfant peut casser un escargot"
+        ],
+        "explain": "The full proverb: \"Abɔfra bɔ nwa na ɔmmɔ akyekyedeɛ\" = a child may crack a snail, but not a tortoise: know what fits your age.",
+        "explainFr": "Le proverbe : « un enfant peut casser un escargot, mais pas une tortue » : fais ce qui convient à ton âge."
+      },
+      {
+        "id": "tw-k2c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nwa\" mean?",
+        "questionFr": "Que veut dire « Nwa » ?",
+        "correctAnswer": "Snail",
+        "options": [
+          "Tree",
+          "A lone tree in the wind breaks",
+          "Snail",
+          "One, alone"
+        ],
+        "correctAnswerFr": "Escargot",
+        "optionsFr": [
+          "Arbre",
+          "Un arbre seul dans le vent se brise",
+          "Escargot",
+          "Un seul"
+        ],
+        "explain": "\"Nwa\" = Snail.",
+        "explainFr": "« Nwa » = Escargot."
+      },
+      {
+        "id": "tw-k2c4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Akyekyedeɛ\" mean?",
+        "questionFr": "Que veut dire « Akyekyedeɛ » ?",
+        "correctAnswer": "Tortoise",
+        "options": [
+          "Snail",
+          "Tree",
+          "A child may crack a snail",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Tortue",
+        "optionsFr": [
+          "Escargot",
+          "Arbre",
+          "Un enfant peut casser un escargot",
+          "Tortue"
+        ],
+        "explain": "\"Akyekyedeɛ\" = Tortoise.",
+        "explainFr": "« Akyekyedeɛ » = Tortue."
+      },
+      {
+        "id": "tw-k2c4-q10",
+        "type": "multiple-choice",
+        "question": "Which word means \"tortoise\"?",
+        "questionFr": "Quel mot veut dire « tortue » ?",
+        "correctAnswer": "Akyekyedeɛ",
+        "options": [
+          "Akyekyedeɛ",
+          "Nwa",
+          "Anomaa",
+          "Dua"
+        ]
+      },
+      {
+        "id": "tw-k2c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"A child may crack a snail\" in Twi?",
+        "questionFr": "Comment dit-on « Un enfant peut casser un escargot » en twi ?",
+        "correctAnswer": "Abɔfra bɔ nwa",
+        "options": [
+          "Dua koro gye mframa a, ebu",
+          "Dua",
+          "Akyekyedeɛ",
+          "Abɔfra bɔ nwa"
+        ],
+        "explain": "The full proverb: \"Abɔfra bɔ nwa na ɔmmɔ akyekyedeɛ\" = a child may crack a snail, but not a tortoise: know what fits your age.",
+        "explainFr": "Le proverbe : « un enfant peut casser un escargot, mais pas une tortue » : fais ce qui convient à ton âge."
+      },
+      {
+        "id": "tw-k2c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Snail\" in Twi?",
+        "questionFr": "Comment dit-on « Escargot » en twi ?",
+        "correctAnswer": "Nwa",
+        "options": [
+          "Nwa",
+          "Koro",
+          "Dua koro gye mframa a, ebu",
+          "Dua"
+        ],
+        "explain": "\"Nwa\" = Snail.",
+        "explainFr": "« Nwa » = Escargot."
+      },
+      {
+        "id": "tw-k2c4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"One, alone\" in Twi?",
+        "questionFr": "Comment dit-on « Un seul » en twi ?",
+        "correctAnswer": "Koro",
+        "options": [
+          "Dua",
+          "Nwa",
+          "Koro",
+          "Dua koro gye mframa a, ebu"
+        ],
+        "explain": "\"Koro\" = One, alone.",
+        "explainFr": "« Koro » = Un seul."
+      },
+      {
+        "id": "tw-k2c4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena says: \"Bra, boa me!\"",
+        "questionFr": "Fais ce que dit Kwabena : « Bra, boa me! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Boa me\" = help me: together, like the trees.",
+        "explainFr": "« Boa me » = aide-moi : ensemble, comme les arbres.",
+        "act": {
+          "scene": "obi",
+          "line": "Bra, boa me!",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k2c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wind\" in Twi?",
+        "questionFr": "Comment dit-on « Vent » en twi ?",
+        "correctAnswer": "Mframa",
+        "options": [
+          "Dua",
+          "Koro",
+          "Mframa",
+          "Dua koro gye mframa a, ebu"
+        ],
+        "explain": "\"Mframa\" = Wind.",
+        "explainFr": "« Mframa » = Vent."
+      },
+      {
+        "id": "tw-k2c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tortoise\" in Twi?",
+        "questionFr": "Comment dit-on « Tortue » en twi ?",
+        "correctAnswer": "Akyekyedeɛ",
+        "options": [
+          "Koro",
+          "Akyekyedeɛ",
+          "Abɔfra bɔ nwa",
+          "Dua koro gye mframa a, ebu"
+        ],
+        "explain": "\"Akyekyedeɛ\" = Tortoise.",
+        "explainFr": "« Akyekyedeɛ » = Tortue."
+      },
+      {
+        "id": "tw-k2c4-q17",
+        "type": "type-answer",
+        "question": "Type \"Tree\" in Twi",
+        "questionFr": "Écris « Arbre » en twi",
+        "correctAnswer": "Dua",
+        "explain": "\"Dua\" = Tree.",
+        "explainFr": "« Dua » = Arbre."
+      },
+      {
+        "id": "tw-k2c4-q18",
+        "type": "multiple-choice",
+        "question": "What is \"mframa\"?",
+        "questionFr": "Qu'est-ce que « mframa » ?",
+        "correctAnswer": "Wind",
+        "options": [
+          "Wind",
+          "Tree",
+          "Water",
+          "Fire"
+        ],
+        "correctAnswerFr": "Vent",
+        "optionsFr": [
+          "Vent",
+          "Arbre",
+          "Eau",
+          "Feu"
+        ]
+      },
+      {
+        "id": "tw-k2c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"A lone tree in the wind breaks\" in Twi?",
+        "questionFr": "Comment dit-on « Un arbre seul dans le vent se brise » en twi ?",
+        "correctAnswer": "Dua koro gye mframa a, ebu",
+        "options": [
+          "Nwa",
+          "Koro",
+          "Dua koro gye mframa a, ebu",
+          "Abɔfra bɔ nwa"
+        ],
+        "explain": "Together we are strong; alone we break.",
+        "explainFr": "Ensemble on est fort ; seul on se brise."
+      },
+      {
+        "id": "tw-k2c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tree\" in Twi?",
+        "questionFr": "Comment dit-on « Arbre » en twi ?",
+        "correctAnswer": "Dua",
+        "options": [
+          "Dua",
+          "Mframa",
+          "Dua koro gye mframa a, ebu",
+          "Abɔfra bɔ nwa"
+        ],
+        "explain": "\"Dua\" = Tree.",
+        "explainFr": "« Dua » = Arbre."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2c-5",
+    "stageId": "twi-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the proverb chest",
+    "titleFr": "Révision : le coffre des proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meaning\" in Twi?",
+        "questionFr": "Comment dit-on « Sens » en twi ?",
+        "correctAnswer": "Aseɛ",
+        "options": [
+          "Ɛbɛ",
+          "Agyina",
+          "Aseɛ",
+          "Nyansa"
+        ],
+        "explain": "\"Aseɛ\" = Meaning.",
+        "explainFr": "« Aseɛ » = Sens."
+      },
+      {
+        "id": "tw-k2c5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena says: \"Bra, boa me!\"",
+        "questionFr": "Fais ce que dit Kwabena : « Bra, boa me! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Boa me\" = help me: together, like the trees.",
+        "explainFr": "« Boa me » = aide-moi : ensemble, comme les arbres.",
+        "act": {
+          "scene": "obi",
+          "line": "Bra, boa me!",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k2c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Someone\" in Twi?",
+        "questionFr": "Comment dit-on « Quelqu'un » en twi ?",
+        "correctAnswer": "Obi",
+        "options": [
+          "Nyame",
+          "Obi",
+          "Obi nkyerɛ abɔfra Nyame",
+          "Gye Nyame"
+        ],
+        "explain": "\"Obi\" = Someone.",
+        "explainFr": "« Obi » = Quelqu'un."
+      },
+      {
+        "id": "tw-k2c5-q4",
+        "type": "multiple-choice",
+        "question": "Kwabena asks his friends before buying a goat. Which proverb fits?",
+        "questionFr": "Kwabena demande à ses amis avant d'acheter une chèvre. Quel proverbe convient ?",
+        "correctAnswer": "Tikoro nkɔ agyina",
+        "options": [
+          "Tikoro nkɔ agyina",
+          "Nsuo rebɛtɔ",
+          "Ɛkɔm de me",
+          "Da yie"
+        ]
+      },
+      {
+        "id": "tw-k2c5-q5",
+        "type": "type-answer",
+        "question": "Type \"Tree\" in Twi",
+        "questionFr": "Écris « Arbre » en twi",
+        "correctAnswer": "Dua",
+        "explain": "\"Dua\" = Tree.",
+        "explainFr": "« Dua » = Arbre."
+      },
+      {
+        "id": "tw-k2c5-q6",
+        "type": "type-answer",
+        "question": "Type \"Child\" in Twi",
+        "questionFr": "Écris « Enfant » en twi",
+        "correctAnswer": "Abɔfra",
+        "explain": "\"Abɔfra\" = Child.",
+        "explainFr": "« Abɔfra » = Enfant."
+      },
+      {
+        "id": "tw-k2c5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Abɔfra, bra ha.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Abɔfra, bra ha. »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Abɔfra\" = child: the elder calls you over.",
+        "explainFr": "« Abɔfra » = enfant : l'ancien t'appelle.",
+        "act": {
+          "scene": "obi",
+          "line": "Abɔfra, bra ha.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2c5-q8",
+        "type": "multiple-choice",
+        "question": "Which word means \"tortoise\"?",
+        "questionFr": "Quel mot veut dire « tortue » ?",
+        "correctAnswer": "Akyekyedeɛ",
+        "options": [
+          "Akyekyedeɛ",
+          "Nwa",
+          "Anomaa",
+          "Dua"
+        ]
+      },
+      {
+        "id": "tw-k2c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Werɛ fi\" mean?",
+        "questionFr": "Que veut dire « Werɛ fi » ?",
+        "correctAnswer": "Forget",
+        "options": [
+          "Bird",
+          "Go back and fetch it",
+          "Forget",
+          "The old days"
+        ],
+        "correctAnswerFr": "Oublier",
+        "optionsFr": [
+          "Oiseau",
+          "Retourne le chercher",
+          "Oublier",
+          "L'ancien temps"
+        ],
+        "explain": "\"Werɛ fi\" = Forget.",
+        "explainFr": "« Werɛ fi » = Oublier."
+      },
+      {
+        "id": "tw-k2c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom\" in Twi?",
+        "questionFr": "Comment dit-on « Sagesse » en twi ?",
+        "correctAnswer": "Nyansa",
+        "options": [
+          "Nyansa",
+          "Agyina",
+          "Aseɛ",
+          "Tikoro"
+        ],
+        "explain": "\"Nyansa\" = Wisdom.",
+        "explainFr": "« Nyansa » = Sagesse."
+      },
+      {
+        "id": "tw-k2c5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Tie, na tena ase.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Tie, na tena ase. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Tie, na tena ase\" = listen, and sit down.",
+        "explainFr": "« Tie, na tena ase » = écoute, et assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Tie, na tena ase.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"God\" in Twi?",
+        "questionFr": "Comment dit-on « Dieu » en twi ?",
+        "correctAnswer": "Nyame",
+        "options": [
+          "Nyame",
+          "Obi nkyerɛ abɔfra Nyame",
+          "Gye Nyame",
+          "Kyerɛ"
+        ],
+        "explain": "\"Nyame\" = God.",
+        "explainFr": "« Nyame » = Dieu."
+      },
+      {
+        "id": "tw-k2c5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Wo werɛ fii wo kɛntɛn! Fa!\"",
+        "questionFr": "Fais ce que dit Ama : « Wo werɛ fii wo kɛntɛn! Fa! »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "You forgot your basket: sankofa, go back and take it!",
+        "explainFr": "Tu as oublié ton panier : sankofa, va le chercher !",
+        "act": {
+          "scene": "obi",
+          "line": "Wo werɛ fii wo kɛntɛn! Fa!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k2c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Tikoro\" mean?",
+        "questionFr": "Que veut dire « Tikoro » ?",
+        "correctAnswer": "One head",
+        "options": [
+          "Proverb",
+          "One head",
+          "Wisdom",
+          "Council, meeting"
+        ],
+        "correctAnswerFr": "Une seule tête",
+        "optionsFr": [
+          "Proverbe",
+          "Une seule tête",
+          "Sagesse",
+          "Conseil, réunion"
+        ],
+        "explain": "\"Tikoro\" = One head.",
+        "explainFr": "« Tikoro » = Une seule tête."
+      },
+      {
+        "id": "tw-k2c5-q15",
+        "type": "multiple-choice",
+        "question": "\"Me werɛ afi.\" What happened?",
+        "questionFr": "« Me werɛ afi. » Que s'est-il passé ?",
+        "correctAnswer": "I forgot",
+        "options": [
+          "I forgot",
+          "I am hungry",
+          "I am tired",
+          "I understand"
+        ],
+        "correctAnswerFr": "J'ai oublié",
+        "optionsFr": [
+          "J'ai oublié",
+          "J'ai faim",
+          "Je suis fatigué",
+          "Je comprends"
+        ],
+        "explain": "\"Werɛ fi\" = forget: \"me werɛ afi\" = I have forgotten.",
+        "explainFr": "« Werɛ fi » = oublier : « me werɛ afi » = j'ai oublié."
+      },
+      {
+        "id": "tw-k2c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Dua koro gye mframa a, ebu\" mean?",
+        "questionFr": "Que veut dire « Dua koro gye mframa a, ebu » ?",
+        "correctAnswer": "A lone tree in the wind breaks",
+        "options": [
+          "A lone tree in the wind breaks",
+          "A child may crack a snail",
+          "Snail",
+          "One, alone"
+        ],
+        "correctAnswerFr": "Un arbre seul dans le vent se brise",
+        "optionsFr": [
+          "Un arbre seul dans le vent se brise",
+          "Un enfant peut casser un escargot",
+          "Escargot",
+          "Un seul"
+        ],
+        "explain": "Together we are strong; alone we break.",
+        "explainFr": "Ensemble on est fort ; seul on se brise."
+      },
+      {
+        "id": "tw-k2c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Obi nkyerɛ abɔfra Nyame\" mean?",
+        "questionFr": "Que veut dire « Obi nkyerɛ abɔfra Nyame » ?",
+        "correctAnswer": "Nobody shows a child God",
+        "options": [
+          "Someone",
+          "God",
+          "Except God",
+          "Nobody shows a child God"
+        ],
+        "correctAnswerFr": "Personne ne montre Dieu à un enfant",
+        "optionsFr": [
+          "Quelqu'un",
+          "Dieu",
+          "Sauf Dieu",
+          "Personne ne montre Dieu à un enfant"
+        ],
+        "explain": "\"Obi nkyerɛ abɔfra Nyame\" = nobody shows a child God: some things everyone knows without being taught.",
+        "explainFr": "« Obi nkyerɛ abɔfra Nyame » = personne ne montre Dieu à un enfant : certaines choses se savent sans les apprendre."
+      },
+      {
+        "id": "tw-k2c5-q18",
+        "type": "multiple-choice",
+        "question": "What is \"tete\"?",
+        "questionFr": "Qu'est-ce que « tete » ?",
+        "correctAnswer": "The old days",
+        "options": [
+          "The old days",
+          "The future",
+          "Today",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "L'ancien temps",
+        "optionsFr": [
+          "L'ancien temps",
+          "L'avenir",
+          "Aujourd'hui",
+          "Demain"
+        ]
+      },
+      {
+        "id": "tw-k2c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wind\" in Twi?",
+        "questionFr": "Comment dit-on « Vent » en twi ?",
+        "correctAnswer": "Mframa",
+        "options": [
+          "Dua",
+          "Koro",
+          "Mframa",
+          "Dua koro gye mframa a, ebu"
+        ],
+        "explain": "\"Mframa\" = Wind.",
+        "explainFr": "« Mframa » = Vent."
+      },
+      {
+        "id": "tw-k2c5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Sankofa\" mean?",
+        "questionFr": "Que veut dire « Sankofa » ?",
+        "correctAnswer": "Go back and fetch it",
+        "options": [
+          "Forget",
+          "Back, behind",
+          "Go back and fetch it",
+          "The old days"
+        ],
+        "correctAnswerFr": "Retourne le chercher",
+        "optionsFr": [
+          "Oublier",
+          "Derrière",
+          "Retourne le chercher",
+          "L'ancien temps"
+        ],
+        "explain": "\"Sankofa\" = san (return) + kɔ (go) + fa (take): learn from the past.",
+        "explainFr": "« Sankofa » = san (revenir) + kɔ (aller) + fa (prendre) : apprendre du passé."
+      }
+    ]
+  },
+  {
+    "id": "tw-k2c-6",
+    "stageId": "twi-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "An evening of proverbs",
+    "titleFr": "Une soirée de proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2c6-q1",
+        "type": "multiple-choice",
+        "question": "Evening at the palace. Nana says \"Tie mmɛ yi.\" What will happen?",
+        "questionFr": "Le soir au palais. Nana dit « Tie mmɛ yi. » Que va-t-il se passer ?",
+        "correctAnswer": "He will tell proverbs",
+        "options": [
+          "He will tell proverbs",
+          "He will sleep",
+          "He will cook",
+          "He will leave"
+        ],
+        "correctAnswerFr": "Il va dire des proverbes",
+        "optionsFr": [
+          "Il va dire des proverbes",
+          "Il va dormir",
+          "Il va cuisiner",
+          "Il va partir"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Tie mmɛ yi, me ba."
+        }
+      },
+      {
+        "id": "tw-k2c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"God\" in Twi?",
+        "questionFr": "Comment dit-on « Dieu » en twi ?",
+        "correctAnswer": "Nyame",
+        "options": [
+          "Nyame",
+          "Obi nkyerɛ abɔfra Nyame",
+          "Gye Nyame",
+          "Kyerɛ"
+        ],
+        "explain": "\"Nyame\" = God.",
+        "explainFr": "« Nyame » = Dieu."
+      },
+      {
+        "id": "tw-k2c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Abɔfra bɔ nwa\" mean?",
+        "questionFr": "Que veut dire « Abɔfra bɔ nwa » ?",
+        "correctAnswer": "A child may crack a snail",
+        "options": [
+          "Tree",
+          "One, alone",
+          "Wind",
+          "A child may crack a snail"
+        ],
+        "correctAnswerFr": "Un enfant peut casser un escargot",
+        "optionsFr": [
+          "Arbre",
+          "Un seul",
+          "Vent",
+          "Un enfant peut casser un escargot"
+        ],
+        "explain": "The full proverb: \"Abɔfra bɔ nwa na ɔmmɔ akyekyedeɛ\" = a child may crack a snail, but not a tortoise: know what fits your age.",
+        "explainFr": "Le proverbe : « un enfant peut casser un escargot, mais pas une tortue » : fais ce qui convient à ton âge."
+      },
+      {
+        "id": "tw-k2c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Tena ase, na tie.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Tena ase, na tie. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Tena ase, na tie.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2c6-q5",
+        "type": "multiple-choice",
+        "question": "You see a symbol on cloth and on the palace wall: \"Gye Nyame\". What is it?",
+        "questionFr": "Tu vois un symbole sur un tissu et sur le mur du palais : « Gye Nyame ». Qu'est-ce ?",
+        "correctAnswer": "An adinkra symbol: except God",
+        "options": [
+          "An adinkra symbol: except God",
+          "A price tag",
+          "A road sign",
+          "A shop name"
+        ],
+        "correctAnswerFr": "Un symbole adinkra : sauf Dieu",
+        "optionsFr": [
+          "Un symbole adinkra : sauf Dieu",
+          "Une étiquette de prix",
+          "Un panneau routier",
+          "Un nom de boutique"
+        ]
+      },
+      {
+        "id": "tw-k2c6-q6",
+        "type": "type-answer",
+        "question": "Type \"Back, behind\" in Twi",
+        "questionFr": "Écris « Derrière » en twi",
+        "correctAnswer": "Akyi",
+        "explain": "\"Akyi\" = Back, behind.",
+        "explainFr": "« Akyi » = Derrière."
+      },
+      {
+        "id": "tw-k2c6-q7",
+        "type": "multiple-choice",
+        "question": "Three friends decide where to go together. Which proverb fits?",
+        "questionFr": "Trois amis décident ensemble où aller. Quel proverbe convient ?",
+        "correctAnswer": "Tikoro nkɔ agyina",
+        "options": [
+          "Tikoro nkɔ agyina",
+          "Sankofa",
+          "Gye Nyame",
+          "Abɔfra bɔ nwa"
+        ]
+      },
+      {
+        "id": "tw-k2c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"The old days\" in Twi?",
+        "questionFr": "Comment dit-on « L'ancien temps » en twi ?",
+        "correctAnswer": "Tete",
+        "options": [
+          "Akyi",
+          "Werɛ fi",
+          "Daakye",
+          "Tete"
+        ],
+        "explain": "\"Tete\" = The old days.",
+        "explainFr": "« Tete » = L'ancien temps."
+      },
+      {
+        "id": "tw-k2c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nobody shows a child God\" in Twi?",
+        "questionFr": "Comment dit-on « Personne ne montre Dieu à un enfant » en twi ?",
+        "correctAnswer": "Obi nkyerɛ abɔfra Nyame",
+        "options": [
+          "Nyame",
+          "Gye Nyame",
+          "Obi",
+          "Obi nkyerɛ abɔfra Nyame"
+        ],
+        "explain": "\"Obi nkyerɛ abɔfra Nyame\" = nobody shows a child God: some things everyone knows without being taught.",
+        "explainFr": "« Obi nkyerɛ abɔfra Nyame » = personne ne montre Dieu à un enfant : certaines choses se savent sans les apprendre."
+      },
+      {
+        "id": "tw-k2c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Fa nsuo bra.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Fa nsuo bra. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Talking makes the elder thirsty.",
+        "explainFr": "Parler donne soif à l'ancien.",
+        "act": {
+          "scene": "obi",
+          "line": "Fa nsuo bra.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2c6-q11",
+        "type": "multiple-choice",
+        "question": "What is \"tete\"?",
+        "questionFr": "Qu'est-ce que « tete » ?",
+        "correctAnswer": "The old days",
+        "options": [
+          "The old days",
+          "The future",
+          "Today",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "L'ancien temps",
+        "optionsFr": [
+          "L'ancien temps",
+          "L'avenir",
+          "Aujourd'hui",
+          "Demain"
+        ]
+      },
+      {
+        "id": "tw-k2c6-q12",
+        "type": "type-answer",
+        "question": "Type \"Someone\" in Twi",
+        "questionFr": "Écris « Quelqu'un » en twi",
+        "correctAnswer": "Obi",
+        "explain": "\"Obi\" = Someone.",
+        "explainFr": "« Obi » = Quelqu'un."
+      },
+      {
+        "id": "tw-k2c6-q13",
+        "type": "multiple-choice",
+        "question": "You forgot a word and ask Ama again. Which word fits?",
+        "questionFr": "Tu as oublié un mot et tu redemandes à Ama. Quel mot convient ?",
+        "correctAnswer": "Sankofa",
+        "options": [
+          "Sankofa",
+          "Tikoro",
+          "Mframa",
+          "Nwa"
+        ]
+      },
+      {
+        "id": "tw-k2c6-q14",
+        "type": "multiple-choice",
+        "question": "Kwabena asks his friends before buying a goat. Which proverb fits?",
+        "questionFr": "Kwabena demande à ses amis avant d'acheter une chèvre. Quel proverbe convient ?",
+        "correctAnswer": "Tikoro nkɔ agyina",
+        "options": [
+          "Tikoro nkɔ agyina",
+          "Nsuo rebɛtɔ",
+          "Ɛkɔm de me",
+          "Da yie"
+        ]
+      },
+      {
+        "id": "tw-k2c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Someone\" in Twi?",
+        "questionFr": "Comment dit-on « Quelqu'un » en twi ?",
+        "correctAnswer": "Obi",
+        "options": [
+          "Nyame",
+          "Obi",
+          "Obi nkyerɛ abɔfra Nyame",
+          "Gye Nyame"
+        ],
+        "explain": "\"Obi\" = Someone.",
+        "explainFr": "« Obi » = Quelqu'un."
+      },
+      {
+        "id": "tw-k2c6-q16",
+        "type": "multiple-choice",
+        "question": "The whole village helps to build a house. Which proverb fits?",
+        "questionFr": "Tout le village aide à construire une maison. Quel proverbe convient ?",
+        "correctAnswer": "Dua koro gye mframa a, ebu",
+        "options": [
+          "Dua koro gye mframa a, ebu",
+          "Obi nkyerɛ abɔfra Nyame",
+          "Ɛkɔm de me",
+          "Nsuo rebɛtɔ"
+        ]
+      },
+      {
+        "id": "tw-k2c6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bird\" in Twi?",
+        "questionFr": "Comment dit-on « Oiseau » en twi ?",
+        "correctAnswer": "Anomaa",
+        "options": [
+          "Werɛ fi",
+          "Tete",
+          "Anomaa",
+          "Sankofa"
+        ],
+        "explain": "\"Anomaa\" = Bird.",
+        "explainFr": "« Anomaa » = Oiseau."
+      },
+      {
+        "id": "tw-k2c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Except God\" in Twi?",
+        "questionFr": "Comment dit-on « Sauf Dieu » en twi ?",
+        "correctAnswer": "Gye Nyame",
+        "options": [
+          "Gye Nyame",
+          "Kyerɛ",
+          "Obi",
+          "Obi nkyerɛ abɔfra Nyame"
+        ],
+        "explain": "\"Gye Nyame\" = except God: the best-known adinkra symbol.",
+        "explainFr": "« Gye Nyame » = sauf Dieu : le symbole adinkra le plus connu."
+      },
+      {
+        "id": "tw-k2c6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Akyekyedeɛ\" mean?",
+        "questionFr": "Que veut dire « Akyekyedeɛ » ?",
+        "correctAnswer": "Tortoise",
+        "options": [
+          "Snail",
+          "Tree",
+          "A child may crack a snail",
+          "Tortoise"
+        ],
+        "correctAnswerFr": "Tortue",
+        "optionsFr": [
+          "Escargot",
+          "Arbre",
+          "Un enfant peut casser un escargot",
+          "Tortue"
+        ],
+        "explain": "\"Akyekyedeɛ\" = Tortoise.",
+        "explainFr": "« Akyekyedeɛ » = Tortue."
+      },
+      {
+        "id": "tw-k2c6-q20",
+        "type": "multiple-choice",
+        "question": "Which word means \"tortoise\"?",
+        "questionFr": "Quel mot veut dire « tortue » ?",
+        "correctAnswer": "Akyekyedeɛ",
+        "options": [
+          "Akyekyedeɛ",
+          "Nwa",
+          "Anomaa",
+          "Dua"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tw-k2c-7",
+    "stageId": "twi-stage-2",
+    "stage": 2,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The proverb test",
+    "titleFr": "L'épreuve des proverbes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k2c7-q1",
+        "type": "multiple-choice",
+        "question": "The proverb test. Nana: \"Tikoro...\" Finish it.",
+        "questionFr": "L'épreuve des proverbes. Nana : « Tikoro... » Termine-le.",
+        "correctAnswer": "Tikoro nkɔ agyina",
+        "options": [
+          "Tikoro nkɔ agyina",
+          "Tikoro gye Nyame",
+          "Tikoro nkyerɛ abɔfra",
+          "Tikoro bɔ nwa"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Tikoro..."
+        }
+      },
+      {
+        "id": "tw-k2c7-m1",
+        "type": "multiple-choice",
+        "question": "Kwabena asks his friends before buying a goat. Which proverb fits?",
+        "questionFr": "Kwabena demande à ses amis avant d'acheter une chèvre. Quel proverbe convient ?",
+        "correctAnswer": "Tikoro nkɔ agyina",
+        "options": [
+          "Tikoro nkɔ agyina",
+          "Nsuo rebɛtɔ",
+          "Ɛkɔm de me",
+          "Da yie"
+        ]
+      },
+      {
+        "id": "tw-k2c7-m2",
+        "type": "multiple-choice",
+        "question": "In \"abɔfra\", what does the word mean?",
+        "questionFr": "Dans « abɔfra », que veut dire le mot ?",
+        "correctAnswer": "Child",
+        "options": [
+          "Child",
+          "God",
+          "Someone",
+          "Show"
+        ],
+        "correctAnswerFr": "Enfant",
+        "optionsFr": [
+          "Enfant",
+          "Dieu",
+          "Quelqu'un",
+          "Montrer"
+        ]
+      },
+      {
+        "id": "tw-k2c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛbɛ\" mean?",
+        "questionFr": "Que veut dire « Ɛbɛ » ?",
+        "correctAnswer": "Proverb",
+        "options": [
+          "Council, meeting",
+          "Proverb",
+          "One head",
+          "Meaning"
+        ],
+        "correctAnswerFr": "Proverbe",
+        "optionsFr": [
+          "Conseil, réunion",
+          "Proverbe",
+          "Une seule tête",
+          "Sens"
+        ],
+        "explain": "\"Ɛbɛ\" = a proverb (many: mmɛ); \"mmebusɛm\" = proverb talk.",
+        "explainFr": "« Ɛbɛ » = un proverbe (plusieurs : mmɛ)."
+      },
+      {
+        "id": "tw-k2c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Aseɛ\" mean?",
+        "questionFr": "Que veut dire « Aseɛ » ?",
+        "correctAnswer": "Meaning",
+        "options": [
+          "Wisdom",
+          "Council, meeting",
+          "Meaning",
+          "Listen"
+        ],
+        "correctAnswerFr": "Sens",
+        "optionsFr": [
+          "Sagesse",
+          "Conseil, réunion",
+          "Sens",
+          "Écoute"
+        ],
+        "explain": "\"Aseɛ\" = Meaning.",
+        "explainFr": "« Aseɛ » = Sens."
+      },
+      {
+        "id": "tw-k2c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Daakye\" mean?",
+        "questionFr": "Que veut dire « Daakye » ?",
+        "correctAnswer": "The future",
+        "options": [
+          "Back, behind",
+          "The old days",
+          "Bird",
+          "The future"
+        ],
+        "correctAnswerFr": "L'avenir",
+        "optionsFr": [
+          "Derrière",
+          "L'ancien temps",
+          "Oiseau",
+          "L'avenir"
+        ],
+        "explain": "\"Daakye\" = The future.",
+        "explainFr": "« Daakye » = L'avenir."
+      },
+      {
+        "id": "tw-k2c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Dua\" mean?",
+        "questionFr": "Que veut dire « Dua » ?",
+        "correctAnswer": "Tree",
+        "options": [
+          "Tree",
+          "Wind",
+          "Tortoise",
+          "A child may crack a snail"
+        ],
+        "correctAnswerFr": "Arbre",
+        "optionsFr": [
+          "Arbre",
+          "Vent",
+          "Tortue",
+          "Un enfant peut casser un escargot"
+        ],
+        "explain": "\"Dua\" = Tree.",
+        "explainFr": "« Dua » = Arbre."
+      },
+      {
+        "id": "tw-k2c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tortoise\" in Twi?",
+        "questionFr": "Comment dit-on « Tortue » en twi ?",
+        "correctAnswer": "Akyekyedeɛ",
+        "options": [
+          "Koro",
+          "Akyekyedeɛ",
+          "Abɔfra bɔ nwa",
+          "Dua koro gye mframa a, ebu"
+        ],
+        "explain": "\"Akyekyedeɛ\" = Tortoise.",
+        "explainFr": "« Akyekyedeɛ » = Tortue."
+      },
+      {
+        "id": "tw-k2c7-m8",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Fa nsuo bra.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Fa nsuo bra. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "Talking makes the elder thirsty.",
+        "explainFr": "Parler donne soif à l'ancien.",
+        "act": {
+          "scene": "obi",
+          "line": "Fa nsuo bra.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bird\" in Twi?",
+        "questionFr": "Comment dit-on « Oiseau » en twi ?",
+        "correctAnswer": "Anomaa",
+        "options": [
+          "Werɛ fi",
+          "Tete",
+          "Anomaa",
+          "Sankofa"
+        ],
+        "explain": "\"Anomaa\" = Bird.",
+        "explainFr": "« Anomaa » = Oiseau."
+      },
+      {
+        "id": "tw-k2c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Except God\" in Twi?",
+        "questionFr": "Comment dit-on « Sauf Dieu » en twi ?",
+        "correctAnswer": "Gye Nyame",
+        "options": [
+          "Gye Nyame",
+          "Kyerɛ",
+          "Obi",
+          "Obi nkyerɛ abɔfra Nyame"
+        ],
+        "explain": "\"Gye Nyame\" = except God: the best-known adinkra symbol.",
+        "explainFr": "« Gye Nyame » = sauf Dieu : le symbole adinkra le plus connu."
+      },
+      {
+        "id": "tw-k2c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Gye Nyame\" mean?",
+        "questionFr": "Que veut dire « Gye Nyame » ?",
+        "correctAnswer": "Except God",
+        "options": [
+          "God",
+          "Nobody shows a child God",
+          "Child",
+          "Except God"
+        ],
+        "correctAnswerFr": "Sauf Dieu",
+        "optionsFr": [
+          "Dieu",
+          "Personne ne montre Dieu à un enfant",
+          "Enfant",
+          "Sauf Dieu"
+        ],
+        "explain": "\"Gye Nyame\" = except God: the best-known adinkra symbol.",
+        "explainFr": "« Gye Nyame » = sauf Dieu : le symbole adinkra le plus connu."
+      },
+      {
+        "id": "tw-k2c7-m12",
+        "type": "multiple-choice",
+        "question": "Which word means \"tortoise\"?",
+        "questionFr": "Quel mot veut dire « tortue » ?",
+        "correctAnswer": "Akyekyedeɛ",
+        "options": [
+          "Akyekyedeɛ",
+          "Nwa",
+          "Anomaa",
+          "Dua"
+        ]
+      },
+      {
+        "id": "tw-k2c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"The old days\" in Twi?",
+        "questionFr": "Comment dit-on « L'ancien temps » en twi ?",
+        "correctAnswer": "Tete",
+        "options": [
+          "Akyi",
+          "Werɛ fi",
+          "Daakye",
+          "Tete"
+        ],
+        "explain": "\"Tete\" = The old days.",
+        "explainFr": "« Tete » = L'ancien temps."
+      },
+      {
+        "id": "tw-k2c7-m14",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Tena ase, na tie.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Tena ase, na tie. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit and listen.",
+        "explainFr": "Assieds-toi et écoute.",
+        "act": {
+          "scene": "obi",
+          "line": "Tena ase, na tie.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k2c7-m15",
+        "type": "multiple-choice",
+        "question": "What is \"tete\"?",
+        "questionFr": "Qu'est-ce que « tete » ?",
+        "correctAnswer": "The old days",
+        "options": [
+          "The old days",
+          "The future",
+          "Today",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "L'ancien temps",
+        "optionsFr": [
+          "L'ancien temps",
+          "L'avenir",
+          "Aujourd'hui",
+          "Demain"
+        ]
+      },
+      {
+        "id": "tw-k2c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wisdom\" in Twi?",
+        "questionFr": "Comment dit-on « Sagesse » en twi ?",
+        "correctAnswer": "Nyansa",
+        "options": [
+          "Nyansa",
+          "Agyina",
+          "Aseɛ",
+          "Tikoro"
+        ],
+        "explain": "\"Nyansa\" = Wisdom.",
+        "explainFr": "« Nyansa » = Sagesse."
+      },
+      {
+        "id": "tw-k2c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Nwa\" mean?",
+        "questionFr": "Que veut dire « Nwa » ?",
+        "correctAnswer": "Snail",
+        "options": [
+          "Tree",
+          "A lone tree in the wind breaks",
+          "Snail",
+          "One, alone"
+        ],
+        "correctAnswerFr": "Escargot",
+        "optionsFr": [
+          "Arbre",
+          "Un arbre seul dans le vent se brise",
+          "Escargot",
+          "Un seul"
+        ],
+        "explain": "\"Nwa\" = Snail.",
+        "explainFr": "« Nwa » = Escargot."
+      },
+      {
+        "id": "tw-k2c7-m18",
+        "type": "type-answer",
+        "question": "Type the adinkra words for \"except God\".",
+        "questionFr": "Écris les mots adinkra pour « sauf Dieu ».",
+        "correctAnswer": "Gye Nyame"
+      },
+      {
+        "id": "tw-k2c7-q20",
+        "type": "multiple-choice",
+        "question": "Nana: \"Wowɔ nyansa!\" What does he say?",
+        "questionFr": "Nana : « Wowɔ nyansa ! » Que dit-il ?",
+        "correctAnswer": "You have wisdom!",
+        "options": [
+          "You have wisdom!",
+          "You are late!",
+          "You are a snail!",
+          "You forgot!"
+        ],
+        "correctAnswerFr": "Tu as de la sagesse !",
+        "optionsFr": [
+          "Tu as de la sagesse !",
+          "Tu es en retard !",
+          "Tu es un escargot !",
+          "Tu as oublié !"
+        ],
+        "explain": "\"Wowɔ\" = you have, \"nyansa\" = wisdom.",
+        "explainFr": "« Wowɔ » = tu as, « nyansa » = sagesse.",
+        "talk": {
+          "who": "elder",
+          "line": "Wowɔ nyansa, me ba!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-2
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
