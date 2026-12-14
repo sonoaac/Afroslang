@@ -905,6 +905,22 @@ export const ZULU_WORDS: Record<string, ZuluWord> = {
   'somxoxi':    { mean: 'of the storyteller', meanFr: 'du conteur', say: 'som-(click x)O-(click x)ee' },
   'phuma':      { mean: 'go out', meanFr: 'sortir', say: 'POO-ma' },
   'unomusa':    { mean: 'kind', meanFr: 'gentil', say: 'oo-no-MOO-sa' },
+  // ── Zulu dishes with Mama (12/14). NEEDS native review. ──
+  'abilisiwe':  { mean: 'boiled', meanFr: 'bouillis', say: 'a-bee-lee-SEE-weh' },
+  'ufake':      { mean: '(that you) put in', meanFr: '(que tu) mettes', say: 'oo-FA-keh' },
+  'kuyavuthwa': { mean: 'it is cooking', meanFr: 'ça cuit', say: 'koo-ya-VOO-twa' },
+  'uphake':     { mean: '(and) dish up', meanFr: '(et) sers', say: 'oo-PA-keh' },
+  'phaka':      { mean: 'dish up', meanFr: 'servir', say: 'PA-ka' },
+  'unginike':   { mean: '(that you) give me', meanFr: '(que tu) me donnes', say: 'oo-ngee-NEE-keh' },
+  'emanzini':   { mean: 'in the water', meanFr: "dans l'eau", say: 'eh-ma-NZEE-nee' },
+  'thela':      { mean: 'pour', meanFr: 'verser', say: 'TEH-la' },
+  'impuphu':    { mean: 'maize meal', meanFr: 'farine de maïs', say: 'ee-MPOO-poo' },
+  'ungagovuzi': { mean: "don't stir", meanFr: 'ne remue pas', say: 'oo-nga-go-VOO-zee' },
+  'ugovuze':    { mean: '(and) stir', meanFr: '(et) remue', say: 'oo-go-VOO-zeh' },
+  'ithanga':    { mean: 'pumpkin', meanFr: 'courge', say: 'ee-TA-nga' },
+  'isitambu':   { mean: 'samp (crushed maize)', meanFr: 'maïs concassé', say: 'ee-see-TA-mboo' },
+  'anyanisi':   { mean: 'onion', meanFr: 'oignon', say: 'a-nya-NEE-see' },
+  'namasi':     { mean: 'with amasi', meanFr: "avec de l'amasi", say: 'na-MA-see' },
 }
 
 export interface ZuluPhrase { mean: string; meanFr: string; lit?: string; litFr?: string }
@@ -992,6 +1008,9 @@ export const ZULU_PHRASES: Record<string, ZuluPhrase> = {
   'impilo ende':       { mean: 'A long life', meanFr: 'Une longue vie' },
   'ingcweti yesizulu': { mean: 'Master of Zulu', meanFr: 'Maître du zoulou' },
   'igama lami lisho':  { mean: 'My name means', meanFr: 'Mon prénom veut dire' },
+  // Zulu dishes with Mama (12/14), NEEDS native review
+  'vala ibhodwe':      { mean: 'Cover the pot', meanFr: 'Couvre la marmite', lit: 'close the pot', litFr: 'ferme la marmite' },
+  'uphuthu namasi':    { mean: 'Crumbly porridge with amasi', meanFr: 'Bouillie émiettée et amasi' },
 }
 
 /** Words with more than one meaning: the other meaning must never be offered as a WRONG option. */
