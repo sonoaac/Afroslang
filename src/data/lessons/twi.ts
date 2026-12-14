@@ -40159,6 +40159,7659 @@ export const twiLessons: Lesson[] = [
     ]
   },
   // <<< stage-5
+  // >>> stage-6 (art/lessons/twi_stage6.py)
+  {
+    "id": "tw-k6a-1",
+    "stageId": "twi-stage-6",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Yɛnnoa! Cooking with Maame",
+    "titleFr": "Yɛnnoa ! Cuisiner avec Maame",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6a1-q1",
+        "type": "multiple-choice",
+        "question": "Ama is in Maame's kitchen: \"Bra, yɛnnoa aduane!\" What does she say?",
+        "questionFr": "Ama est dans la cuisine de Maame : « Bra, yɛnnoa aduane ! » Que dit-elle ?",
+        "correctAnswer": "Come, let's cook!",
+        "options": [
+          "Come, let's cook!",
+          "Come, let's go to school!",
+          "Come, let's dance!",
+          "Come, let's sleep!"
+        ],
+        "correctAnswerFr": "Viens, cuisinons !",
+        "optionsFr": [
+          "Viens, cuisinons !",
+          "Viens, allons à l'école !",
+          "Viens, dansons !",
+          "Viens, dormons !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Bra, yɛnnoa aduane!",
+          "wave": true,
+          "reply": "Ɛyɛ!"
+        }
+      },
+      {
+        "id": "tw-k6a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Noa\" mean?",
+        "questionFr": "Que veut dire « Noa » ?",
+        "correctAnswer": "Cook",
+        "options": [
+          "In the fire",
+          "Stir",
+          "Pot",
+          "Cook"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Dans le feu",
+          "Remuer",
+          "Marmite",
+          "Cuisiner"
+        ],
+        "explain": "\"Noa\" = Cook.",
+        "explainFr": "« Noa » = Cuisiner."
+      },
+      {
+        "id": "tw-k6a1-q3",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Fa nnyina no to gya mu.\"",
+        "questionFr": "Fais ce que dit Ama : « Fa nnyina no to gya mu. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "\"To gya mu\" = put in the fire.",
+        "explainFr": "« To gya mu » = mets dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa nnyina no to gya mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Gya mu\" mean?",
+        "questionFr": "Que veut dire « Gya mu » ?",
+        "correctAnswer": "In the fire",
+        "options": [
+          "Cook",
+          "In the fire",
+          "Pour in, put in",
+          "Stir"
+        ],
+        "correctAnswerFr": "Dans le feu",
+        "optionsFr": [
+          "Cuisiner",
+          "Dans le feu",
+          "Verse dedans",
+          "Remuer"
+        ],
+        "explain": "\"Gya\" = fire, \"mu\" = in.",
+        "explainFr": "« Gya » = feu, « mu » = dans."
+      },
+      {
+        "id": "tw-k6a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kyinkyim\" mean?",
+        "questionFr": "Que veut dire « Kyinkyim » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "On the table",
+          "Stir",
+          "Pour in, put in",
+          "Cook"
+        ],
+        "correctAnswerFr": "Remuer",
+        "optionsFr": [
+          "Sur la table",
+          "Remuer",
+          "Verse dedans",
+          "Cuisiner"
+        ],
+        "explain": "\"Kyinkyim\" = Stir.",
+        "explainFr": "« Kyinkyim » = Remuer."
+      },
+      {
+        "id": "tw-k6a1-q6",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Gu nkyene no nkwan no mu.\"",
+        "questionFr": "Fais ce que dit Ama : « Gu nkyene no nkwan no mu. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the salt on the table",
+          "Put the pepper in the soup"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le sel sur la table",
+          "Mets le piment dans la soupe"
+        ],
+        "explain": "\"Gu ... nkwan no mu\" = pour into the soup.",
+        "explainFr": "« Gu ... nkwan no mu » = verse dans la soupe.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gu nkyene no nkwan no mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kuku\" mean?",
+        "questionFr": "Que veut dire « Kuku » ?",
+        "correctAnswer": "Pot",
+        "options": [
+          "Stir",
+          "Pot",
+          "Cook",
+          "In the fire"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Remuer",
+          "Marmite",
+          "Cuisiner",
+          "Dans le feu"
+        ],
+        "explain": "\"Kuku\" = Pot.",
+        "explainFr": "« Kuku » = Marmite."
+      },
+      {
+        "id": "tw-k6a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gu mu\" mean?",
+        "questionFr": "Que veut dire « Gu mu » ?",
+        "correctAnswer": "Pour in, put in",
+        "options": [
+          "Pour in, put in",
+          "Stir",
+          "On the table",
+          "Cook"
+        ],
+        "correctAnswerFr": "Verse dedans",
+        "optionsFr": [
+          "Verse dedans",
+          "Remuer",
+          "Sur la table",
+          "Cuisiner"
+        ],
+        "explain": "\"Gu mu\" = Pour in, put in.",
+        "explainFr": "« Gu mu » = Verse dedans."
+      },
+      {
+        "id": "tw-k6a1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Gu mako no nkwan no mu.\"",
+        "questionFr": "Fais ce que dit Ama : « Gu mako no nkwan no mu. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt in the soup",
+          "Put the pepper in the soup",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel dans la soupe",
+          "Mets le piment dans la soupe",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Pepper into the soup.",
+        "explainFr": "Le piment dans la soupe.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gu mako no nkwan no mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛpono no so\" mean?",
+        "questionFr": "Que veut dire « Ɛpono no so » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "In the fire",
+          "Pot",
+          "On the table",
+          "Pour in, put in"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Dans le feu",
+          "Marmite",
+          "Sur la table",
+          "Verse dedans"
+        ],
+        "explain": "\"Ɛpono no so\" = On the table.",
+        "explainFr": "« Ɛpono no so » = Sur la table."
+      },
+      {
+        "id": "tw-k6a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Twi?",
+        "questionFr": "Comment dit-on « Remuer » en twi ?",
+        "correctAnswer": "Kyinkyim",
+        "options": [
+          "Noa",
+          "Kuku",
+          "Kyinkyim",
+          "Ɛpono no so"
+        ],
+        "explain": "\"Kyinkyim\" = Stir.",
+        "explainFr": "« Kyinkyim » = Remuer."
+      },
+      {
+        "id": "tw-k6a1-q12",
+        "type": "multiple-choice",
+        "question": "Maame says \"Kyinkyim nkwan no.\" What do you do?",
+        "questionFr": "Maame dit « Kyinkyim nkwan no. » Que fais-tu ?",
+        "correctAnswer": "Stir the soup",
+        "options": [
+          "Stir the soup",
+          "Drink the soup",
+          "Throw the soup",
+          "Sell the soup"
+        ],
+        "correctAnswerFr": "Remuer la soupe",
+        "optionsFr": [
+          "Remuer la soupe",
+          "Boire la soupe",
+          "Jeter la soupe",
+          "Vendre la soupe"
+        ]
+      },
+      {
+        "id": "tw-k6a1-q13",
+        "type": "type-answer",
+        "question": "Type \"Cook\" in Twi",
+        "questionFr": "Écris « Cuisiner » en twi",
+        "correctAnswer": "Noa",
+        "explain": "\"Noa\" = Cook.",
+        "explainFr": "« Noa » = Cuisiner."
+      },
+      {
+        "id": "tw-k6a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cook\" in Twi?",
+        "questionFr": "Comment dit-on « Cuisiner » en twi ?",
+        "correctAnswer": "Noa",
+        "options": [
+          "Kuku",
+          "Noa",
+          "Kyinkyim",
+          "Ɛpono no so"
+        ],
+        "explain": "\"Noa\" = Cook.",
+        "explainFr": "« Noa » = Cuisiner."
+      },
+      {
+        "id": "tw-k6a1-q15",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To prɛte no ɛpono no so.\"",
+        "questionFr": "Fais ce que dit Ama : « To prɛte no ɛpono no so. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the salt on the table",
+          "Put the pepper on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le sel sur la table",
+          "Mets le piment sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Plates on the table.",
+        "explainFr": "Les assiettes sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "To prɛte no ɛpono no so.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"In the fire\" in Twi?",
+        "questionFr": "Comment dit-on « Dans le feu » en twi ?",
+        "correctAnswer": "Gya mu",
+        "options": [
+          "Gu mu",
+          "Ɛpono no so",
+          "Gya mu",
+          "Kyinkyim"
+        ],
+        "explain": "\"Gya\" = fire, \"mu\" = in.",
+        "explainFr": "« Gya » = feu, « mu » = dans."
+      },
+      {
+        "id": "tw-k6a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pour in, put in\" in Twi?",
+        "questionFr": "Comment dit-on « Verse dedans » en twi ?",
+        "correctAnswer": "Gu mu",
+        "options": [
+          "Kuku",
+          "Noa",
+          "Ɛpono no so",
+          "Gu mu"
+        ],
+        "explain": "\"Gu mu\" = Pour in, put in.",
+        "explainFr": "« Gu mu » = Verse dedans."
+      },
+      {
+        "id": "tw-k6a1-q18",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Yɛyɛ baasa. Fa prɛte mmiɛnsa bra.\" Give the right number.",
+        "questionFr": "Ama demande : « Yɛyɛ baasa. Fa prɛte mmiɛnsa bra. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three people, three plates.",
+        "explainFr": "Trois personnes, trois assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Yɛyɛ baasa. Fa prɛte mmiɛnsa bra.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "tw-k6a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pot\" in Twi?",
+        "questionFr": "Comment dit-on « Marmite » en twi ?",
+        "correctAnswer": "Kuku",
+        "options": [
+          "Ɛpono no so",
+          "Noa",
+          "Kuku",
+          "Gu mu"
+        ],
+        "explain": "\"Kuku\" = Pot.",
+        "explainFr": "« Kuku » = Marmite."
+      },
+      {
+        "id": "tw-k6a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the table\" in Twi?",
+        "questionFr": "Comment dit-on « Sur la table » en twi ?",
+        "correctAnswer": "Ɛpono no so",
+        "options": [
+          "Kuku",
+          "Ɛpono no so",
+          "Gu mu",
+          "Noa"
+        ],
+        "explain": "\"Ɛpono no so\" = On the table.",
+        "explainFr": "« Ɛpono no so » = Sur la table."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6a-2",
+    "stageId": "twi-stage-6",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ɛkɔm de me: hungry, thirsty, full",
+    "titleFr": "Ɛkɔm de me : faim, soif, rassasié",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6a2-q1",
+        "type": "multiple-choice",
+        "question": "Kwabena holds his belly: \"Ɛkɔm de me!\" What does he need?",
+        "questionFr": "Kwabena se tient le ventre : « Ɛkɔm de me ! » De quoi a-t-il besoin ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Food",
+          "Water",
+          "Sleep",
+          "Money"
+        ],
+        "correctAnswerFr": "De la nourriture",
+        "optionsFr": [
+          "De la nourriture",
+          "De l'eau",
+          "Dormir",
+          "De l'argent"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ɛkɔm de me!"
+        }
+      },
+      {
+        "id": "tw-k6a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛkɔm de me\" mean?",
+        "questionFr": "Que veut dire « Ɛkɔm de me » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "I am hungry",
+          "I am full",
+          "Drink",
+          "Eat"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "J'ai faim",
+          "J'ai assez mangé",
+          "Boire",
+          "Manger"
+        ],
+        "explain": "\"Ɛkɔm de me\" = I am hungry.",
+        "explainFr": "« Ɛkɔm de me » = J'ai faim."
+      },
+      {
+        "id": "tw-k6a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sukɔm de me\" mean?",
+        "questionFr": "Que veut dire « Sukɔm de me » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "Eat",
+          "I am thirsty",
+          "I am full",
+          "I am tired"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "Manger",
+          "J'ai soif",
+          "J'ai assez mangé",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Sukɔm\" = water-hunger: thirst.",
+        "explainFr": "« Sukɔm » = faim d'eau : la soif."
+      },
+      {
+        "id": "tw-k6a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mamee\" mean?",
+        "questionFr": "Que veut dire « Mamee » ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am hungry",
+          "Eat",
+          "I am full",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai faim",
+          "Manger",
+          "J'ai assez mangé",
+          "J'ai soif"
+        ],
+        "explain": "\"Mamee\" = I am full.",
+        "explainFr": "« Mamee » = J'ai assez mangé."
+      },
+      {
+        "id": "tw-k6a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Sukɔm de me. Fa nsuo bra.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Sukɔm de me. Fa nsuo bra. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Sukɔm de me\" = I am thirsty.",
+        "explainFr": "« Sukɔm de me » = j'ai soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sukɔm de me. Fa nsuo bra.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k6a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mabrɛ\" mean?",
+        "questionFr": "Que veut dire « Mabrɛ » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "Drink",
+          "I am hungry",
+          "Eat",
+          "I am tired"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Boire",
+          "J'ai faim",
+          "Manger",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Mabrɛ\" = I am tired.",
+        "explainFr": "« Mabrɛ » = Je suis fatigué."
+      },
+      {
+        "id": "tw-k6a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Di\" mean?",
+        "questionFr": "Que veut dire « Di » ?",
+        "correctAnswer": "Eat",
+        "options": [
+          "Eat",
+          "I am hungry",
+          "I am full",
+          "Drink"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "Manger",
+          "J'ai faim",
+          "J'ai assez mangé",
+          "Boire"
+        ],
+        "explain": "\"Di\" = Eat.",
+        "explainFr": "« Di » = Manger."
+      },
+      {
+        "id": "tw-k6a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nom\" mean?",
+        "questionFr": "Que veut dire « Nom » ?",
+        "correctAnswer": "Drink",
+        "options": [
+          "Eat",
+          "Drink",
+          "I am tired",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "Boire",
+        "optionsFr": [
+          "Manger",
+          "Boire",
+          "Je suis fatigué",
+          "J'ai faim"
+        ],
+        "explain": "\"Nom\" = Drink.",
+        "explainFr": "« Nom » = Boire."
+      },
+      {
+        "id": "tw-k6a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Wo yafunu ayɛ ma? Kyerɛ me.\"",
+        "questionFr": "Fais ce que dit Ama : « Wo yafunu ayɛ ma? Kyerɛ me. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Ayɛ ma\" = is full: show your belly.",
+        "explainFr": "« Ayɛ ma » = est plein : montre ton ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Wo yafunu ayɛ ma? Kyerɛ me.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k6a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai faim » en twi ?",
+        "correctAnswer": "Ɛkɔm de me",
+        "options": [
+          "Nom",
+          "Di",
+          "Sukɔm de me",
+          "Ɛkɔm de me"
+        ],
+        "explain": "\"Ɛkɔm de me\" = I am hungry.",
+        "explainFr": "« Ɛkɔm de me » = J'ai faim."
+      },
+      {
+        "id": "tw-k6a2-q11",
+        "type": "type-answer",
+        "question": "Type \"I am full\" in Twi",
+        "questionFr": "Écris « J'ai assez mangé » en twi",
+        "correctAnswer": "Mamee",
+        "explain": "\"Mamee\" = I am full.",
+        "explainFr": "« Mamee » = J'ai assez mangé."
+      },
+      {
+        "id": "tw-k6a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai soif » en twi ?",
+        "correctAnswer": "Sukɔm de me",
+        "options": [
+          "Mabrɛ",
+          "Mamee",
+          "Ɛkɔm de me",
+          "Sukɔm de me"
+        ],
+        "explain": "\"Sukɔm\" = water-hunger: thirst.",
+        "explainFr": "« Sukɔm » = faim d'eau : la soif."
+      },
+      {
+        "id": "tw-k6a2-q13",
+        "type": "multiple-choice",
+        "question": "Maame offers more fufu. You are full. What do you say?",
+        "questionFr": "Maame propose encore du foufou. Tu as assez mangé. Que dis-tu ?",
+        "correctAnswer": "Daabi, mamee, medaase",
+        "options": [
+          "Daabi, mamee, medaase",
+          "Aane, ɛkɔm de me",
+          "Sukɔm de me",
+          "Mabrɛ"
+        ]
+      },
+      {
+        "id": "tw-k6a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat\" in Twi?",
+        "questionFr": "Comment dit-on « Manger » en twi ?",
+        "correctAnswer": "Di",
+        "options": [
+          "Sukɔm de me",
+          "Mabrɛ",
+          "Di",
+          "Nom"
+        ],
+        "explain": "\"Di\" = Eat.",
+        "explainFr": "« Di » = Manger."
+      },
+      {
+        "id": "tw-k6a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am full\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en twi ?",
+        "correctAnswer": "Mamee",
+        "options": [
+          "Mamee",
+          "Ɛkɔm de me",
+          "Mabrɛ",
+          "Sukɔm de me"
+        ],
+        "explain": "\"Mamee\" = I am full.",
+        "explainFr": "« Mamee » = J'ai assez mangé."
+      },
+      {
+        "id": "tw-k6a2-q16",
+        "type": "type-answer",
+        "question": "Type \"I am thirsty\" in Twi",
+        "questionFr": "Écris « J'ai soif » en twi",
+        "correctAnswer": "Sukɔm de me",
+        "explain": "\"Sukɔm\" = water-hunger: thirst.",
+        "explainFr": "« Sukɔm » = faim d'eau : la soif."
+      },
+      {
+        "id": "tw-k6a2-q17",
+        "type": "type-answer",
+        "question": "Say you are hungry.",
+        "questionFr": "Dis que tu as faim.",
+        "correctAnswer": "Ɛkɔm de me"
+      },
+      {
+        "id": "tw-k6a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Twi?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en twi ?",
+        "correctAnswer": "Mabrɛ",
+        "options": [
+          "Ɛkɔm de me",
+          "Mabrɛ",
+          "Mamee",
+          "Di"
+        ],
+        "explain": "\"Mabrɛ\" = I am tired.",
+        "explainFr": "« Mabrɛ » = Je suis fatigué."
+      },
+      {
+        "id": "tw-k6a2-q19",
+        "type": "type-answer",
+        "question": "Type \"I am hungry\" in Twi",
+        "questionFr": "Écris « J'ai faim » en twi",
+        "correctAnswer": "Ɛkɔm de me",
+        "explain": "\"Ɛkɔm de me\" = I am hungry.",
+        "explainFr": "« Ɛkɔm de me » = J'ai faim."
+      },
+      {
+        "id": "tw-k6a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drink\" in Twi?",
+        "questionFr": "Comment dit-on « Boire » en twi ?",
+        "correctAnswer": "Nom",
+        "options": [
+          "Ɛkɔm de me",
+          "Mamee",
+          "Mabrɛ",
+          "Nom"
+        ],
+        "explain": "\"Nom\" = Drink.",
+        "explainFr": "« Nom » = Boire."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6a-3",
+    "stageId": "twi-stage-6",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Fufuo ne nkwan: Akan food",
+    "titleFr": "Fufuo ne nkwan : la cuisine akan",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6a3-q1",
+        "type": "multiple-choice",
+        "question": "Two people pound fufu together. What do they pound it in?",
+        "questionFr": "Deux personnes pilent le foufou ensemble. Dans quoi ?",
+        "correctAnswer": "A mortar (waduro)",
+        "options": [
+          "A mortar (waduro)",
+          "A pot",
+          "A basket",
+          "A cup"
+        ],
+        "correctAnswerFr": "Un mortier (waduro)",
+        "optionsFr": [
+          "Un mortier (waduro)",
+          "Une marmite",
+          "Un panier",
+          "Une tasse"
+        ]
+      },
+      {
+        "id": "tw-k6a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Fufuo\" mean?",
+        "questionFr": "Que veut dire « Fufuo » ?",
+        "correctAnswer": "Fufu",
+        "options": [
+          "Groundnut soup",
+          "Kenkey (fermented corn dough)",
+          "Spicy fried plantain",
+          "Fufu"
+        ],
+        "correctAnswerFr": "Foufou",
+        "optionsFr": [
+          "Soupe d'arachide",
+          "Kenkey (pâte de maïs fermentée)",
+          "Plantain frit épicé",
+          "Foufou"
+        ],
+        "explain": "\"Fufuo\" = cassava and plantain pounded in the waduro (mortar) with the woma (pestle).",
+        "explainFr": "« Fufuo » = manioc et plantain pilés dans le waduro (mortier) avec le woma (pilon)."
+      },
+      {
+        "id": "tw-k6a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Abɛnkwan\" mean?",
+        "questionFr": "Que veut dire « Abɛnkwan » ?",
+        "correctAnswer": "Palm-nut soup",
+        "options": [
+          "Kenkey (fermented corn dough)",
+          "Fufu",
+          "Palm-nut soup",
+          "Boiled yam and plantain"
+        ],
+        "correctAnswerFr": "Soupe de noix de palme",
+        "optionsFr": [
+          "Kenkey (pâte de maïs fermentée)",
+          "Foufou",
+          "Soupe de noix de palme",
+          "Igname et plantain bouillis"
+        ],
+        "explain": "\"Abɛnkwan\" = Palm-nut soup.",
+        "explainFr": "« Abɛnkwan » = Soupe de noix de palme."
+      },
+      {
+        "id": "tw-k6a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nkatenkwan\" mean?",
+        "questionFr": "Que veut dire « Nkatenkwan » ?",
+        "correctAnswer": "Groundnut soup",
+        "options": [
+          "Fufu",
+          "Spicy fried plantain",
+          "Groundnut soup",
+          "Boiled yam and plantain"
+        ],
+        "correctAnswerFr": "Soupe d'arachide",
+        "optionsFr": [
+          "Foufou",
+          "Plantain frit épicé",
+          "Soupe d'arachide",
+          "Igname et plantain bouillis"
+        ],
+        "explain": "\"Nkatenkwan\" = Groundnut soup.",
+        "explainFr": "« Nkatenkwan » = Soupe d'arachide."
+      },
+      {
+        "id": "tw-k6a3-q5",
+        "type": "multiple-choice",
+        "question": "Which soup is made from palm nuts?",
+        "questionFr": "Quelle soupe est faite de noix de palme ?",
+        "correctAnswer": "Abɛnkwan",
+        "options": [
+          "Abɛnkwan",
+          "Nkatenkwan",
+          "Kelewele",
+          "Kenkey"
+        ]
+      },
+      {
+        "id": "tw-k6a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ampesi\" mean?",
+        "questionFr": "Que veut dire « Ampesi » ?",
+        "correctAnswer": "Boiled yam and plantain",
+        "options": [
+          "Boiled yam and plantain",
+          "Spicy fried plantain",
+          "Palm-nut soup",
+          "Groundnut soup"
+        ],
+        "correctAnswerFr": "Igname et plantain bouillis",
+        "optionsFr": [
+          "Igname et plantain bouillis",
+          "Plantain frit épicé",
+          "Soupe de noix de palme",
+          "Soupe d'arachide"
+        ],
+        "explain": "\"Ampesi\" = Boiled yam and plantain.",
+        "explainFr": "« Ampesi » = Igname et plantain bouillis."
+      },
+      {
+        "id": "tw-k6a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kenkey\" mean?",
+        "questionFr": "Que veut dire « Kenkey » ?",
+        "correctAnswer": "Kenkey (fermented corn dough)",
+        "options": [
+          "Boiled yam and plantain",
+          "Kenkey (fermented corn dough)",
+          "Palm-nut soup",
+          "Fufu"
+        ],
+        "correctAnswerFr": "Kenkey (pâte de maïs fermentée)",
+        "optionsFr": [
+          "Igname et plantain bouillis",
+          "Kenkey (pâte de maïs fermentée)",
+          "Soupe de noix de palme",
+          "Foufou"
+        ],
+        "explain": "\"Kenkey\" = Kenkey (fermented corn dough).",
+        "explainFr": "« Kenkey » = Kenkey (pâte de maïs fermentée)."
+      },
+      {
+        "id": "tw-k6a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kelewele\" mean?",
+        "questionFr": "Que veut dire « Kelewele » ?",
+        "correctAnswer": "Spicy fried plantain",
+        "options": [
+          "Palm-nut soup",
+          "Groundnut soup",
+          "Spicy fried plantain",
+          "Kenkey (fermented corn dough)"
+        ],
+        "correctAnswerFr": "Plantain frit épicé",
+        "optionsFr": [
+          "Soupe de noix de palme",
+          "Soupe d'arachide",
+          "Plantain frit épicé",
+          "Kenkey (pâte de maïs fermentée)"
+        ],
+        "explain": "\"Kelewele\" = Spicy fried plantain.",
+        "explainFr": "« Kelewele » = Plantain frit épicé."
+      },
+      {
+        "id": "tw-k6a3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Fa ampesi no bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Fa ampesi no bra. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Ampesi\" = boiled yam and plantain: bring the food.",
+        "explainFr": "« Ampesi » = igname et plantain bouillis : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa ampesi no bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k6a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fufu\" in Twi?",
+        "questionFr": "Comment dit-on « Foufou » en twi ?",
+        "correctAnswer": "Fufuo",
+        "options": [
+          "Kelewele",
+          "Ampesi",
+          "Fufuo",
+          "Nkatenkwan"
+        ],
+        "explain": "\"Fufuo\" = cassava and plantain pounded in the waduro (mortar) with the woma (pestle).",
+        "explainFr": "« Fufuo » = manioc et plantain pilés dans le waduro (mortier) avec le woma (pilon)."
+      },
+      {
+        "id": "tw-k6a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Boiled yam and plantain\" in Twi?",
+        "questionFr": "Comment dit-on « Igname et plantain bouillis » en twi ?",
+        "correctAnswer": "Ampesi",
+        "options": [
+          "Kelewele",
+          "Abɛnkwan",
+          "Ampesi",
+          "Fufuo"
+        ],
+        "explain": "\"Ampesi\" = Boiled yam and plantain.",
+        "explainFr": "« Ampesi » = Igname et plantain bouillis."
+      },
+      {
+        "id": "tw-k6a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kenkey (fermented corn dough)\" in Twi?",
+        "questionFr": "Comment dit-on « Kenkey (pâte de maïs fermentée) » en twi ?",
+        "correctAnswer": "Kenkey",
+        "options": [
+          "Kenkey",
+          "Nkatenkwan",
+          "Ampesi",
+          "Abɛnkwan"
+        ],
+        "explain": "\"Kenkey\" = Kenkey (fermented corn dough).",
+        "explainFr": "« Kenkey » = Kenkey (pâte de maïs fermentée)."
+      },
+      {
+        "id": "tw-k6a3-q13",
+        "type": "multiple-choice",
+        "question": "Ama fries plantain with ginger and pepper. What is it?",
+        "questionFr": "Ama fait frire du plantain avec gingembre et piment. Qu'est-ce ?",
+        "correctAnswer": "Kelewele",
+        "options": [
+          "Kelewele",
+          "Fufuo",
+          "Kenkey",
+          "Nkatenkwan"
+        ]
+      },
+      {
+        "id": "tw-k6a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Palm-nut soup\" in Twi?",
+        "questionFr": "Comment dit-on « Soupe de noix de palme » en twi ?",
+        "correctAnswer": "Abɛnkwan",
+        "options": [
+          "Nkatenkwan",
+          "Fufuo",
+          "Kelewele",
+          "Abɛnkwan"
+        ],
+        "explain": "\"Abɛnkwan\" = Palm-nut soup.",
+        "explainFr": "« Abɛnkwan » = Soupe de noix de palme."
+      },
+      {
+        "id": "tw-k6a3-q15",
+        "type": "type-answer",
+        "question": "Type \"Palm-nut soup\" in Twi",
+        "questionFr": "Écris « Soupe de noix de palme » en twi",
+        "correctAnswer": "Abɛnkwan",
+        "explain": "\"Abɛnkwan\" = Palm-nut soup.",
+        "explainFr": "« Abɛnkwan » = Soupe de noix de palme."
+      },
+      {
+        "id": "tw-k6a3-q16",
+        "type": "type-answer",
+        "question": "Type \"Fufu\" in Twi",
+        "questionFr": "Écris « Foufou » en twi",
+        "correctAnswer": "Fufuo",
+        "explain": "\"Fufuo\" = cassava and plantain pounded in the waduro (mortar) with the woma (pestle).",
+        "explainFr": "« Fufuo » = manioc et plantain pilés dans le waduro (mortier) avec le woma (pilon)."
+      },
+      {
+        "id": "tw-k6a3-q17",
+        "type": "multiple-choice",
+        "question": "\"Nkatenkwan\" = soup of ...?",
+        "questionFr": "« Nkatenkwan » = soupe de ... ?",
+        "correctAnswer": "Groundnuts",
+        "options": [
+          "Groundnuts",
+          "Palm nuts",
+          "Fish",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Arachides",
+        "optionsFr": [
+          "Arachides",
+          "Noix de palme",
+          "Poisson",
+          "Piment"
+        ]
+      },
+      {
+        "id": "tw-k6a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Spicy fried plantain\" in Twi?",
+        "questionFr": "Comment dit-on « Plantain frit épicé » en twi ?",
+        "correctAnswer": "Kelewele",
+        "options": [
+          "Kelewele",
+          "Ampesi",
+          "Fufuo",
+          "Abɛnkwan"
+        ],
+        "explain": "\"Kelewele\" = Spicy fried plantain.",
+        "explainFr": "« Kelewele » = Plantain frit épicé."
+      },
+      {
+        "id": "tw-k6a3-q19",
+        "type": "type-answer",
+        "question": "Type \"Groundnut soup\" in Twi",
+        "questionFr": "Écris « Soupe d'arachide » en twi",
+        "correctAnswer": "Nkatenkwan",
+        "explain": "\"Nkatenkwan\" = Groundnut soup.",
+        "explainFr": "« Nkatenkwan » = Soupe d'arachide."
+      },
+      {
+        "id": "tw-k6a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Groundnut soup\" in Twi?",
+        "questionFr": "Comment dit-on « Soupe d'arachide » en twi ?",
+        "correctAnswer": "Nkatenkwan",
+        "options": [
+          "Nkatenkwan",
+          "Abɛnkwan",
+          "Kelewele",
+          "Ampesi"
+        ],
+        "explain": "\"Nkatenkwan\" = Groundnut soup.",
+        "explainFr": "« Nkatenkwan » = Soupe d'arachide."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6a-4",
+    "stageId": "twi-stage-6",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Anɔpa, awia, anwummere: meals",
+    "titleFr": "Anɔpa, awia, anwummere : les repas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6a4-q1",
+        "type": "multiple-choice",
+        "question": "Early morning, Ama drinks hausa koko. Which meal is it?",
+        "questionFr": "Tôt le matin, Ama boit du hausa koko. Quel repas ?",
+        "correctAnswer": "Anɔpa aduane",
+        "options": [
+          "Anɔpa aduane",
+          "Awia aduane",
+          "Anwummere aduane",
+          "Awoda"
+        ]
+      },
+      {
+        "id": "tw-k6a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Anɔpa aduane\" mean?",
+        "questionFr": "Que veut dire « Anɔpa aduane » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Dinner",
+          "Breakfast",
+          "Let's eat",
+          "Millet porridge"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Dîner",
+          "Petit-déjeuner",
+          "Mangeons",
+          "Bouillie de mil"
+        ],
+        "explain": "\"Anɔpa aduane\" = Breakfast.",
+        "explainFr": "« Anɔpa aduane » = Petit-déjeuner."
+      },
+      {
+        "id": "tw-k6a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Awia aduane\" mean?",
+        "questionFr": "Que veut dire « Awia aduane » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Let's eat",
+          "Dinner",
+          "Lunch",
+          "Please come and eat"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Mangeons",
+          "Dîner",
+          "Déjeuner",
+          "Viens manger, je te prie"
+        ],
+        "explain": "\"Awia aduane\" = Lunch.",
+        "explainFr": "« Awia aduane » = Déjeuner."
+      },
+      {
+        "id": "tw-k6a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Anwummere aduane\" mean?",
+        "questionFr": "Que veut dire « Anwummere aduane » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Lunch",
+          "Let's eat",
+          "Millet porridge",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Déjeuner",
+          "Mangeons",
+          "Bouillie de mil",
+          "Dîner"
+        ],
+        "explain": "\"Anwummere aduane\" = Dinner.",
+        "explainFr": "« Anwummere aduane » = Dîner."
+      },
+      {
+        "id": "tw-k6a4-q5",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Awia aduane! Yɛyɛ baanum.\" Give the right number.",
+        "questionFr": "Ama demande : « Awia aduane! Yɛyɛ baanum. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Awia aduane! Yɛyɛ baanum.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "tw-k6a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Hausa koko\" mean?",
+        "questionFr": "Que veut dire « Hausa koko » ?",
+        "correctAnswer": "Millet porridge",
+        "options": [
+          "Please come and eat",
+          "Breakfast",
+          "Let's eat",
+          "Millet porridge"
+        ],
+        "correctAnswerFr": "Bouillie de mil",
+        "optionsFr": [
+          "Viens manger, je te prie",
+          "Petit-déjeuner",
+          "Mangeons",
+          "Bouillie de mil"
+        ],
+        "explain": "\"Hausa koko\" = spicy millet porridge, a morning favourite with koose.",
+        "explainFr": "« Hausa koko » = bouillie de mil épicée, le matin avec du koose."
+      },
+      {
+        "id": "tw-k6a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yɛnni\" mean?",
+        "questionFr": "Que veut dire « Yɛnni » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Dinner",
+          "Millet porridge",
+          "Let's eat",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Dîner",
+          "Bouillie de mil",
+          "Mangeons",
+          "Déjeuner"
+        ],
+        "explain": "\"Yɛnni\" = Let's eat.",
+        "explainFr": "« Yɛnni » = Mangeons."
+      },
+      {
+        "id": "tw-k6a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mesrɛ wo, bra bɛdidi\" mean?",
+        "questionFr": "Que veut dire « Mesrɛ wo, bra bɛdidi » ?",
+        "correctAnswer": "Please come and eat",
+        "options": [
+          "Millet porridge",
+          "Breakfast",
+          "Dinner",
+          "Please come and eat"
+        ],
+        "correctAnswerFr": "Viens manger, je te prie",
+        "optionsFr": [
+          "Bouillie de mil",
+          "Petit-déjeuner",
+          "Dîner",
+          "Viens manger, je te prie"
+        ],
+        "explain": "\"Mesrɛ wo, bra bɛdidi\" = Please come and eat.",
+        "explainFr": "« Mesrɛ wo, bra bɛdidi » = Viens manger, je te prie."
+      },
+      {
+        "id": "tw-k6a4-q9",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Akan custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume akan : que dis-tu ?",
+        "correctAnswer": "Bra bɛdidi",
+        "options": [
+          "Bra bɛdidi",
+          "Kɔ wo fie",
+          "Mamee",
+          "Nante yie"
+        ],
+        "explain": "You always invite a passer-by to eat (\"bra bɛdidi\"); they usually answer \"Medaase, mamee\".",
+        "explainFr": "On invite toujours un passant (« bra bɛdidi ») ; il répond « Medaase, mamee »."
+      },
+      {
+        "id": "tw-k6a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Twi?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en twi ?",
+        "correctAnswer": "Anɔpa aduane",
+        "options": [
+          "Mesrɛ wo, bra bɛdidi",
+          "Anɔpa aduane",
+          "Hausa koko",
+          "Anwummere aduane"
+        ],
+        "explain": "\"Anɔpa aduane\" = Breakfast.",
+        "explainFr": "« Anɔpa aduane » = Petit-déjeuner."
+      },
+      {
+        "id": "tw-k6a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Twi?",
+        "questionFr": "Comment dit-on « Dîner » en twi ?",
+        "correctAnswer": "Anwummere aduane",
+        "options": [
+          "Awia aduane",
+          "Yɛnni",
+          "Anwummere aduane",
+          "Mesrɛ wo, bra bɛdidi"
+        ],
+        "explain": "\"Anwummere aduane\" = Dinner.",
+        "explainFr": "« Anwummere aduane » = Dîner."
+      },
+      {
+        "id": "tw-k6a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Please come and eat\" in Twi?",
+        "questionFr": "Comment dit-on « Viens manger, je te prie » en twi ?",
+        "correctAnswer": "Mesrɛ wo, bra bɛdidi",
+        "options": [
+          "Hausa koko",
+          "Anwummere aduane",
+          "Mesrɛ wo, bra bɛdidi",
+          "Awia aduane"
+        ],
+        "explain": "\"Mesrɛ wo, bra bɛdidi\" = Please come and eat.",
+        "explainFr": "« Mesrɛ wo, bra bɛdidi » = Viens manger, je te prie."
+      },
+      {
+        "id": "tw-k6a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Anwummere aduane ahyɛ. Bra bɛdidi!\"",
+        "questionFr": "Fais ce que demande Ama : « Anwummere aduane ahyɛ. Bra bɛdidi! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner is ready: take it and sit.",
+        "explainFr": "Le dîner est prêt : prends et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Anwummere aduane ahyɛ. Bra bɛdidi!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k6a4-q14",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Twi",
+        "questionFr": "Écris « Déjeuner » en twi",
+        "correctAnswer": "Awia aduane",
+        "explain": "\"Awia aduane\" = Lunch.",
+        "explainFr": "« Awia aduane » = Déjeuner."
+      },
+      {
+        "id": "tw-k6a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's eat\" in Twi?",
+        "questionFr": "Comment dit-on « Mangeons » en twi ?",
+        "correctAnswer": "Yɛnni",
+        "options": [
+          "Anɔpa aduane",
+          "Mesrɛ wo, bra bɛdidi",
+          "Yɛnni",
+          "Awia aduane"
+        ],
+        "explain": "\"Yɛnni\" = Let's eat.",
+        "explainFr": "« Yɛnni » = Mangeons."
+      },
+      {
+        "id": "tw-k6a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Twi?",
+        "questionFr": "Comment dit-on « Déjeuner » en twi ?",
+        "correctAnswer": "Awia aduane",
+        "options": [
+          "Anwummere aduane",
+          "Mesrɛ wo, bra bɛdidi",
+          "Hausa koko",
+          "Awia aduane"
+        ],
+        "explain": "\"Awia aduane\" = Lunch.",
+        "explainFr": "« Awia aduane » = Déjeuner."
+      },
+      {
+        "id": "tw-k6a4-q17",
+        "type": "type-answer",
+        "question": "Say \"let's eat\".",
+        "questionFr": "Dis « mangeons ».",
+        "correctAnswer": "Yɛnni"
+      },
+      {
+        "id": "tw-k6a4-q18",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Twi",
+        "questionFr": "Écris « Dîner » en twi",
+        "correctAnswer": "Anwummere aduane",
+        "explain": "\"Anwummere aduane\" = Dinner.",
+        "explainFr": "« Anwummere aduane » = Dîner."
+      },
+      {
+        "id": "tw-k6a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Millet porridge\" in Twi?",
+        "questionFr": "Comment dit-on « Bouillie de mil » en twi ?",
+        "correctAnswer": "Hausa koko",
+        "options": [
+          "Anɔpa aduane",
+          "Mesrɛ wo, bra bɛdidi",
+          "Yɛnni",
+          "Hausa koko"
+        ],
+        "explain": "\"Hausa koko\" = spicy millet porridge, a morning favourite with koose.",
+        "explainFr": "« Hausa koko » = bouillie de mil épicée, le matin avec du koose."
+      },
+      {
+        "id": "tw-k6a4-q20",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Twi",
+        "questionFr": "Écris « Petit-déjeuner » en twi",
+        "correctAnswer": "Anɔpa aduane",
+        "explain": "\"Anɔpa aduane\" = Breakfast.",
+        "explainFr": "« Anɔpa aduane » = Petit-déjeuner."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6a-5",
+    "stageId": "twi-stage-6",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the kitchen chest",
+    "titleFr": "Révision : le coffre de la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Boiled yam and plantain\" in Twi?",
+        "questionFr": "Comment dit-on « Igname et plantain bouillis » en twi ?",
+        "correctAnswer": "Ampesi",
+        "options": [
+          "Kelewele",
+          "Abɛnkwan",
+          "Ampesi",
+          "Fufuo"
+        ],
+        "explain": "\"Ampesi\" = Boiled yam and plantain.",
+        "explainFr": "« Ampesi » = Igname et plantain bouillis."
+      },
+      {
+        "id": "tw-k6a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Please come and eat\" in Twi?",
+        "questionFr": "Comment dit-on « Viens manger, je te prie » en twi ?",
+        "correctAnswer": "Mesrɛ wo, bra bɛdidi",
+        "options": [
+          "Hausa koko",
+          "Anwummere aduane",
+          "Mesrɛ wo, bra bɛdidi",
+          "Awia aduane"
+        ],
+        "explain": "\"Mesrɛ wo, bra bɛdidi\" = Please come and eat.",
+        "explainFr": "« Mesrɛ wo, bra bɛdidi » = Viens manger, je te prie."
+      },
+      {
+        "id": "tw-k6a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Twi?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en twi ?",
+        "correctAnswer": "Mabrɛ",
+        "options": [
+          "Ɛkɔm de me",
+          "Mabrɛ",
+          "Mamee",
+          "Di"
+        ],
+        "explain": "\"Mabrɛ\" = I am tired.",
+        "explainFr": "« Mabrɛ » = Je suis fatigué."
+      },
+      {
+        "id": "tw-k6a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Awia aduane\" mean?",
+        "questionFr": "Que veut dire « Awia aduane » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Let's eat",
+          "Dinner",
+          "Lunch",
+          "Please come and eat"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Mangeons",
+          "Dîner",
+          "Déjeuner",
+          "Viens manger, je te prie"
+        ],
+        "explain": "\"Awia aduane\" = Lunch.",
+        "explainFr": "« Awia aduane » = Déjeuner."
+      },
+      {
+        "id": "tw-k6a5-q5",
+        "type": "type-answer",
+        "question": "Type \"I am thirsty\" in Twi",
+        "questionFr": "Écris « J'ai soif » en twi",
+        "correctAnswer": "Sukɔm de me",
+        "explain": "\"Sukɔm\" = water-hunger: thirst.",
+        "explainFr": "« Sukɔm » = faim d'eau : la soif."
+      },
+      {
+        "id": "tw-k6a5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Fa nnyina no to gya mu.\"",
+        "questionFr": "Fais ce que dit Ama : « Fa nnyina no to gya mu. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "\"To gya mu\" = put in the fire.",
+        "explainFr": "« To gya mu » = mets dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa nnyina no to gya mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Anɔpa aduane\" mean?",
+        "questionFr": "Que veut dire « Anɔpa aduane » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Dinner",
+          "Breakfast",
+          "Let's eat",
+          "Millet porridge"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Dîner",
+          "Petit-déjeuner",
+          "Mangeons",
+          "Bouillie de mil"
+        ],
+        "explain": "\"Anɔpa aduane\" = Breakfast.",
+        "explainFr": "« Anɔpa aduane » = Petit-déjeuner."
+      },
+      {
+        "id": "tw-k6a5-q8",
+        "type": "type-answer",
+        "question": "Say \"let's eat\".",
+        "questionFr": "Dis « mangeons ».",
+        "correctAnswer": "Yɛnni"
+      },
+      {
+        "id": "tw-k6a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛkɔm de me\" mean?",
+        "questionFr": "Que veut dire « Ɛkɔm de me » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "I am hungry",
+          "I am full",
+          "Drink",
+          "Eat"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "J'ai faim",
+          "J'ai assez mangé",
+          "Boire",
+          "Manger"
+        ],
+        "explain": "\"Ɛkɔm de me\" = I am hungry.",
+        "explainFr": "« Ɛkɔm de me » = J'ai faim."
+      },
+      {
+        "id": "tw-k6a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pot\" in Twi?",
+        "questionFr": "Comment dit-on « Marmite » en twi ?",
+        "correctAnswer": "Kuku",
+        "options": [
+          "Ɛpono no so",
+          "Noa",
+          "Kuku",
+          "Gu mu"
+        ],
+        "explain": "\"Kuku\" = Pot.",
+        "explainFr": "« Kuku » = Marmite."
+      },
+      {
+        "id": "tw-k6a5-q11",
+        "type": "multiple-choice",
+        "question": "Ama fries plantain with ginger and pepper. What is it?",
+        "questionFr": "Ama fait frire du plantain avec gingembre et piment. Qu'est-ce ?",
+        "correctAnswer": "Kelewele",
+        "options": [
+          "Kelewele",
+          "Fufuo",
+          "Kenkey",
+          "Nkatenkwan"
+        ]
+      },
+      {
+        "id": "tw-k6a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Kelewele\" mean?",
+        "questionFr": "Que veut dire « Kelewele » ?",
+        "correctAnswer": "Spicy fried plantain",
+        "options": [
+          "Palm-nut soup",
+          "Groundnut soup",
+          "Spicy fried plantain",
+          "Kenkey (fermented corn dough)"
+        ],
+        "correctAnswerFr": "Plantain frit épicé",
+        "optionsFr": [
+          "Soupe de noix de palme",
+          "Soupe d'arachide",
+          "Plantain frit épicé",
+          "Kenkey (pâte de maïs fermentée)"
+        ],
+        "explain": "\"Kelewele\" = Spicy fried plantain.",
+        "explainFr": "« Kelewele » = Plantain frit épicé."
+      },
+      {
+        "id": "tw-k6a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛpono no so\" mean?",
+        "questionFr": "Que veut dire « Ɛpono no so » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "In the fire",
+          "Pot",
+          "On the table",
+          "Pour in, put in"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Dans le feu",
+          "Marmite",
+          "Sur la table",
+          "Verse dedans"
+        ],
+        "explain": "\"Ɛpono no so\" = On the table.",
+        "explainFr": "« Ɛpono no so » = Sur la table."
+      },
+      {
+        "id": "tw-k6a5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Sukɔm de me. Fa nsuo bra.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Sukɔm de me. Fa nsuo bra. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Sukɔm de me\" = I am thirsty.",
+        "explainFr": "« Sukɔm de me » = j'ai soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sukɔm de me. Fa nsuo bra.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k6a5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Fa ampesi no bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Fa ampesi no bra. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Ampesi\" = boiled yam and plantain: bring the food.",
+        "explainFr": "« Ampesi » = igname et plantain bouillis : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa ampesi no bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k6a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Twi?",
+        "questionFr": "Comment dit-on « Remuer » en twi ?",
+        "correctAnswer": "Kyinkyim",
+        "options": [
+          "Noa",
+          "Kuku",
+          "Kyinkyim",
+          "Ɛpono no so"
+        ],
+        "explain": "\"Kyinkyim\" = Stir.",
+        "explainFr": "« Kyinkyim » = Remuer."
+      },
+      {
+        "id": "tw-k6a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Mabrɛ\" mean?",
+        "questionFr": "Que veut dire « Mabrɛ » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "Drink",
+          "I am hungry",
+          "Eat",
+          "I am tired"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Boire",
+          "J'ai faim",
+          "Manger",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Mabrɛ\" = I am tired.",
+        "explainFr": "« Mabrɛ » = Je suis fatigué."
+      },
+      {
+        "id": "tw-k6a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Nkatenkwan\" mean?",
+        "questionFr": "Que veut dire « Nkatenkwan » ?",
+        "correctAnswer": "Groundnut soup",
+        "options": [
+          "Fufu",
+          "Spicy fried plantain",
+          "Groundnut soup",
+          "Boiled yam and plantain"
+        ],
+        "correctAnswerFr": "Soupe d'arachide",
+        "optionsFr": [
+          "Foufou",
+          "Plantain frit épicé",
+          "Soupe d'arachide",
+          "Igname et plantain bouillis"
+        ],
+        "explain": "\"Nkatenkwan\" = Groundnut soup.",
+        "explainFr": "« Nkatenkwan » = Soupe d'arachide."
+      },
+      {
+        "id": "tw-k6a5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Anwummere aduane ahyɛ. Bra bɛdidi!\"",
+        "questionFr": "Fais ce que demande Ama : « Anwummere aduane ahyɛ. Bra bɛdidi! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner is ready: take it and sit.",
+        "explainFr": "Le dîner est prêt : prends et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Anwummere aduane ahyɛ. Bra bɛdidi!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k6a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the table\" in Twi?",
+        "questionFr": "Comment dit-on « Sur la table » en twi ?",
+        "correctAnswer": "Ɛpono no so",
+        "options": [
+          "Kuku",
+          "Ɛpono no so",
+          "Gu mu",
+          "Noa"
+        ],
+        "explain": "\"Ɛpono no so\" = On the table.",
+        "explainFr": "« Ɛpono no so » = Sur la table."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6a-6",
+    "stageId": "twi-stage-6",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Sunday family dinner",
+    "titleFr": "Le dîner du dimanche",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6a6-q1",
+        "type": "multiple-choice",
+        "question": "Sunday: the whole family comes. Maame: \"Ɛnnɛ yɛnnoa fufuo ne abɛnkwan!\" What will you cook?",
+        "questionFr": "Dimanche : toute la famille vient. Maame : « Ɛnnɛ yɛnnoa fufuo ne abɛnkwan ! » Que cuisinez-vous ?",
+        "correctAnswer": "Fufu and palm-nut soup",
+        "options": [
+          "Fufu and palm-nut soup",
+          "Kenkey and fish",
+          "Kelewele",
+          "Rice"
+        ],
+        "correctAnswerFr": "Foufou et soupe de noix de palme",
+        "optionsFr": [
+          "Foufou et soupe de noix de palme",
+          "Kenkey et poisson",
+          "Kelewele",
+          "Du riz"
+        ]
+      },
+      {
+        "id": "tw-k6a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drink\" in Twi?",
+        "questionFr": "Comment dit-on « Boire » en twi ?",
+        "correctAnswer": "Nom",
+        "options": [
+          "Ɛkɔm de me",
+          "Mamee",
+          "Mabrɛ",
+          "Nom"
+        ],
+        "explain": "\"Nom\" = Drink.",
+        "explainFr": "« Nom » = Boire."
+      },
+      {
+        "id": "tw-k6a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eat\" in Twi?",
+        "questionFr": "Comment dit-on « Manger » en twi ?",
+        "correctAnswer": "Di",
+        "options": [
+          "Sukɔm de me",
+          "Mabrɛ",
+          "Di",
+          "Nom"
+        ],
+        "explain": "\"Di\" = Eat.",
+        "explainFr": "« Di » = Manger."
+      },
+      {
+        "id": "tw-k6a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Fa nnyina to gya mu.\"",
+        "questionFr": "Fais ce que dit Ama : « Fa nnyina to gya mu. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood on the fire.",
+        "explainFr": "Du bois dans le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Fa nnyina to gya mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am full\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en twi ?",
+        "correctAnswer": "Mamee",
+        "options": [
+          "Mamee",
+          "Ɛkɔm de me",
+          "Mabrɛ",
+          "Sukɔm de me"
+        ],
+        "explain": "\"Mamee\" = I am full.",
+        "explainFr": "« Mamee » = J'ai assez mangé."
+      },
+      {
+        "id": "tw-k6a6-q6",
+        "type": "multiple-choice",
+        "question": "Two people pound fufu together. What do they pound it in?",
+        "questionFr": "Deux personnes pilent le foufou ensemble. Dans quoi ?",
+        "correctAnswer": "A mortar (waduro)",
+        "options": [
+          "A mortar (waduro)",
+          "A pot",
+          "A basket",
+          "A cup"
+        ],
+        "correctAnswerFr": "Un mortier (waduro)",
+        "optionsFr": [
+          "Un mortier (waduro)",
+          "Une marmite",
+          "Un panier",
+          "Une tasse"
+        ]
+      },
+      {
+        "id": "tw-k6a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Gu mako no nkwan no mu.\"",
+        "questionFr": "Fais ce que dit Ama : « Gu mako no nkwan no mu. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "Pepper into the soup.",
+        "explainFr": "Le piment dans la soupe.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gu mako no nkwan no mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Boiled yam and plantain\" in Twi?",
+        "questionFr": "Comment dit-on « Igname et plantain bouillis » en twi ?",
+        "correctAnswer": "Ampesi",
+        "options": [
+          "Kelewele",
+          "Abɛnkwan",
+          "Ampesi",
+          "Fufuo"
+        ],
+        "explain": "\"Ampesi\" = Boiled yam and plantain.",
+        "explainFr": "« Ampesi » = Igname et plantain bouillis."
+      },
+      {
+        "id": "tw-k6a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Millet porridge\" in Twi?",
+        "questionFr": "Comment dit-on « Bouillie de mil » en twi ?",
+        "correctAnswer": "Hausa koko",
+        "options": [
+          "Anɔpa aduane",
+          "Mesrɛ wo, bra bɛdidi",
+          "Yɛnni",
+          "Hausa koko"
+        ],
+        "explain": "\"Hausa koko\" = spicy millet porridge, a morning favourite with koose.",
+        "explainFr": "« Hausa koko » = bouillie de mil épicée, le matin avec du koose."
+      },
+      {
+        "id": "tw-k6a6-q10",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Yɛyɛ baasia. Fa prɛte nsia bra.\" Give the right number.",
+        "questionFr": "Ama demande : « Yɛyɛ baasia. Fa prɛte nsia bra. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Yɛyɛ baasia. Fa prɛte nsia bra.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "tw-k6a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Hausa koko\" mean?",
+        "questionFr": "Que veut dire « Hausa koko » ?",
+        "correctAnswer": "Millet porridge",
+        "options": [
+          "Please come and eat",
+          "Breakfast",
+          "Let's eat",
+          "Millet porridge"
+        ],
+        "correctAnswerFr": "Bouillie de mil",
+        "optionsFr": [
+          "Viens manger, je te prie",
+          "Petit-déjeuner",
+          "Mangeons",
+          "Bouillie de mil"
+        ],
+        "explain": "\"Hausa koko\" = spicy millet porridge, a morning favourite with koose.",
+        "explainFr": "« Hausa koko » = bouillie de mil épicée, le matin avec du koose."
+      },
+      {
+        "id": "tw-k6a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Kyinkyim\" mean?",
+        "questionFr": "Que veut dire « Kyinkyim » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "On the table",
+          "Stir",
+          "Pour in, put in",
+          "Cook"
+        ],
+        "correctAnswerFr": "Remuer",
+        "optionsFr": [
+          "Sur la table",
+          "Remuer",
+          "Verse dedans",
+          "Cuisiner"
+        ],
+        "explain": "\"Kyinkyim\" = Stir.",
+        "explainFr": "« Kyinkyim » = Remuer."
+      },
+      {
+        "id": "tw-k6a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Aduane no ahyɛ. Fa bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Aduane no ahyɛ. Fa bra. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the food.",
+        "explainFr": "Apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Aduane no ahyɛ. Fa bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k6a6-q14",
+        "type": "multiple-choice",
+        "question": "Maame offers more fufu. You are full. What do you say?",
+        "questionFr": "Maame propose encore du foufou. Tu as assez mangé. Que dis-tu ?",
+        "correctAnswer": "Daabi, mamee, medaase",
+        "options": [
+          "Daabi, mamee, medaase",
+          "Aane, ɛkɔm de me",
+          "Sukɔm de me",
+          "Mabrɛ"
+        ]
+      },
+      {
+        "id": "tw-k6a6-q15",
+        "type": "multiple-choice",
+        "question": "Which soup is made from palm nuts?",
+        "questionFr": "Quelle soupe est faite de noix de palme ?",
+        "correctAnswer": "Abɛnkwan",
+        "options": [
+          "Abɛnkwan",
+          "Nkatenkwan",
+          "Kelewele",
+          "Kenkey"
+        ]
+      },
+      {
+        "id": "tw-k6a6-q16",
+        "type": "multiple-choice",
+        "question": "After the meal Nana says \"Mamee!\" What does it mean?",
+        "questionFr": "Après le repas Nana dit « Mamee ! » Que veut-il dire ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am full",
+          "I am hungry",
+          "I am tired",
+          "I am sick"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "J'ai faim",
+          "Je suis fatigué",
+          "Je suis malade"
+        ]
+      },
+      {
+        "id": "tw-k6a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Groundnut soup\" in Twi?",
+        "questionFr": "Comment dit-on « Soupe d'arachide » en twi ?",
+        "correctAnswer": "Nkatenkwan",
+        "options": [
+          "Nkatenkwan",
+          "Abɛnkwan",
+          "Kelewele",
+          "Ampesi"
+        ],
+        "explain": "\"Nkatenkwan\" = Groundnut soup.",
+        "explainFr": "« Nkatenkwan » = Soupe d'arachide."
+      },
+      {
+        "id": "tw-k6a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kenkey (fermented corn dough)\" in Twi?",
+        "questionFr": "Comment dit-on « Kenkey (pâte de maïs fermentée) » en twi ?",
+        "correctAnswer": "Kenkey",
+        "options": [
+          "Kenkey",
+          "Nkatenkwan",
+          "Ampesi",
+          "Abɛnkwan"
+        ],
+        "explain": "\"Kenkey\" = Kenkey (fermented corn dough).",
+        "explainFr": "« Kenkey » = Kenkey (pâte de maïs fermentée)."
+      },
+      {
+        "id": "tw-k6a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Palm-nut soup\" in Twi?",
+        "questionFr": "Comment dit-on « Soupe de noix de palme » en twi ?",
+        "correctAnswer": "Abɛnkwan",
+        "options": [
+          "Nkatenkwan",
+          "Fufuo",
+          "Kelewele",
+          "Abɛnkwan"
+        ],
+        "explain": "\"Abɛnkwan\" = Palm-nut soup.",
+        "explainFr": "« Abɛnkwan » = Soupe de noix de palme."
+      },
+      {
+        "id": "tw-k6a6-q20",
+        "type": "multiple-choice",
+        "question": "Maame says \"Kyinkyim nkwan no.\" What do you do?",
+        "questionFr": "Maame dit « Kyinkyim nkwan no. » Que fais-tu ?",
+        "correctAnswer": "Stir the soup",
+        "options": [
+          "Stir the soup",
+          "Drink the soup",
+          "Throw the soup",
+          "Sell the soup"
+        ],
+        "correctAnswerFr": "Remuer la soupe",
+        "optionsFr": [
+          "Remuer la soupe",
+          "Boire la soupe",
+          "Jeter la soupe",
+          "Vendre la soupe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tw-k6a-7",
+    "stageId": "twi-stage-6",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Maame's cooking test",
+    "titleFr": "L'épreuve de cuisine de Maame",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Sɔhwɛ! Gu nkyene no nkwan no mu.\"",
+        "questionFr": "Fais ce que dit Ama : « Sɔhwɛ! Gu nkyene no nkwan no mu. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the soup",
+          "Put the salt on the table",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans la soupe",
+          "Mets le sel sur la table",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Maame's test: salt into the soup.",
+        "explainFr": "L'épreuve de Maame : le sel dans la soupe.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sɔhwɛ! Gu nkyene no nkwan no mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Mamee\" mean?",
+        "questionFr": "Que veut dire « Mamee » ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am hungry",
+          "Eat",
+          "I am full",
+          "I am thirsty"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai faim",
+          "Manger",
+          "J'ai assez mangé",
+          "J'ai soif"
+        ],
+        "explain": "\"Mamee\" = I am full.",
+        "explainFr": "« Mamee » = J'ai assez mangé."
+      },
+      {
+        "id": "tw-k6a7-m2",
+        "type": "type-answer",
+        "question": "Say \"let's eat\".",
+        "questionFr": "Dis « mangeons ».",
+        "correctAnswer": "Yɛnni"
+      },
+      {
+        "id": "tw-k6a7-m3",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Gu mako no nkwan no mu.\"",
+        "questionFr": "Fais ce que dit Ama : « Gu mako no nkwan no mu. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "Pepper into the soup.",
+        "explainFr": "Le piment dans la soupe.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Gu mako no nkwan no mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Noa\" mean?",
+        "questionFr": "Que veut dire « Noa » ?",
+        "correctAnswer": "Cook",
+        "options": [
+          "In the fire",
+          "Stir",
+          "Pot",
+          "Cook"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Dans le feu",
+          "Remuer",
+          "Marmite",
+          "Cuisiner"
+        ],
+        "explain": "\"Noa\" = Cook.",
+        "explainFr": "« Noa » = Cuisiner."
+      },
+      {
+        "id": "tw-k6a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Yɛnni\" mean?",
+        "questionFr": "Que veut dire « Yɛnni » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Dinner",
+          "Millet porridge",
+          "Let's eat",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Dîner",
+          "Bouillie de mil",
+          "Mangeons",
+          "Déjeuner"
+        ],
+        "explain": "\"Yɛnni\" = Let's eat.",
+        "explainFr": "« Yɛnni » = Mangeons."
+      },
+      {
+        "id": "tw-k6a7-m6",
+        "type": "multiple-choice",
+        "question": "Maame says \"Kyinkyim nkwan no.\" What do you do?",
+        "questionFr": "Maame dit « Kyinkyim nkwan no. » Que fais-tu ?",
+        "correctAnswer": "Stir the soup",
+        "options": [
+          "Stir the soup",
+          "Drink the soup",
+          "Throw the soup",
+          "Sell the soup"
+        ],
+        "correctAnswerFr": "Remuer la soupe",
+        "optionsFr": [
+          "Remuer la soupe",
+          "Boire la soupe",
+          "Jeter la soupe",
+          "Vendre la soupe"
+        ]
+      },
+      {
+        "id": "tw-k6a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Ampesi\" mean?",
+        "questionFr": "Que veut dire « Ampesi » ?",
+        "correctAnswer": "Boiled yam and plantain",
+        "options": [
+          "Boiled yam and plantain",
+          "Spicy fried plantain",
+          "Palm-nut soup",
+          "Groundnut soup"
+        ],
+        "correctAnswerFr": "Igname et plantain bouillis",
+        "optionsFr": [
+          "Igname et plantain bouillis",
+          "Plantain frit épicé",
+          "Soupe de noix de palme",
+          "Soupe d'arachide"
+        ],
+        "explain": "\"Ampesi\" = Boiled yam and plantain.",
+        "explainFr": "« Ampesi » = Igname et plantain bouillis."
+      },
+      {
+        "id": "tw-k6a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Gu mu\" mean?",
+        "questionFr": "Que veut dire « Gu mu » ?",
+        "correctAnswer": "Pour in, put in",
+        "options": [
+          "Pour in, put in",
+          "Stir",
+          "On the table",
+          "Cook"
+        ],
+        "correctAnswerFr": "Verse dedans",
+        "optionsFr": [
+          "Verse dedans",
+          "Remuer",
+          "Sur la table",
+          "Cuisiner"
+        ],
+        "explain": "\"Gu mu\" = Pour in, put in.",
+        "explainFr": "« Gu mu » = Verse dedans."
+      },
+      {
+        "id": "tw-k6a7-m9",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Twi",
+        "questionFr": "Écris « Dîner » en twi",
+        "correctAnswer": "Anwummere aduane",
+        "explain": "\"Anwummere aduane\" = Dinner.",
+        "explainFr": "« Anwummere aduane » = Dîner."
+      },
+      {
+        "id": "tw-k6a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Nom\" mean?",
+        "questionFr": "Que veut dire « Nom » ?",
+        "correctAnswer": "Drink",
+        "options": [
+          "Eat",
+          "Drink",
+          "I am tired",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "Boire",
+        "optionsFr": [
+          "Manger",
+          "Boire",
+          "Je suis fatigué",
+          "J'ai faim"
+        ],
+        "explain": "\"Nom\" = Drink.",
+        "explainFr": "« Nom » = Boire."
+      },
+      {
+        "id": "tw-k6a7-m11",
+        "type": "type-answer",
+        "question": "Type \"I am full\" in Twi",
+        "questionFr": "Écris « J'ai assez mangé » en twi",
+        "correctAnswer": "Mamee",
+        "explain": "\"Mamee\" = I am full.",
+        "explainFr": "« Mamee » = J'ai assez mangé."
+      },
+      {
+        "id": "tw-k6a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"In the fire\" in Twi?",
+        "questionFr": "Comment dit-on « Dans le feu » en twi ?",
+        "correctAnswer": "Gya mu",
+        "options": [
+          "Gu mu",
+          "Ɛpono no so",
+          "Gya mu",
+          "Kyinkyim"
+        ],
+        "explain": "\"Gya\" = fire, \"mu\" = in.",
+        "explainFr": "« Gya » = feu, « mu » = dans."
+      },
+      {
+        "id": "tw-k6a7-m13",
+        "type": "multiple-choice",
+        "question": "Which soup is made from palm nuts?",
+        "questionFr": "Quelle soupe est faite de noix de palme ?",
+        "correctAnswer": "Abɛnkwan",
+        "options": [
+          "Abɛnkwan",
+          "Nkatenkwan",
+          "Kelewele",
+          "Kenkey"
+        ]
+      },
+      {
+        "id": "tw-k6a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai soif » en twi ?",
+        "correctAnswer": "Sukɔm de me",
+        "options": [
+          "Mabrɛ",
+          "Mamee",
+          "Ɛkɔm de me",
+          "Sukɔm de me"
+        ],
+        "explain": "\"Sukɔm\" = water-hunger: thirst.",
+        "explainFr": "« Sukɔm » = faim d'eau : la soif."
+      },
+      {
+        "id": "tw-k6a7-m15",
+        "type": "type-answer",
+        "question": "Type \"Palm-nut soup\" in Twi",
+        "questionFr": "Écris « Soupe de noix de palme » en twi",
+        "correctAnswer": "Abɛnkwan",
+        "explain": "\"Abɛnkwan\" = Palm-nut soup.",
+        "explainFr": "« Abɛnkwan » = Soupe de noix de palme."
+      },
+      {
+        "id": "tw-k6a7-m16",
+        "type": "type-answer",
+        "question": "Type \"Fufu\" in Twi",
+        "questionFr": "Écris « Foufou » en twi",
+        "correctAnswer": "Fufuo",
+        "explain": "\"Fufuo\" = cassava and plantain pounded in the waduro (mortar) with the woma (pestle).",
+        "explainFr": "« Fufuo » = manioc et plantain pilés dans le waduro (mortier) avec le woma (pilon)."
+      },
+      {
+        "id": "tw-k6a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Twi?",
+        "questionFr": "Comment dit-on « Déjeuner » en twi ?",
+        "correctAnswer": "Awia aduane",
+        "options": [
+          "Anwummere aduane",
+          "Mesrɛ wo, bra bɛdidi",
+          "Hausa koko",
+          "Awia aduane"
+        ],
+        "explain": "\"Awia aduane\" = Lunch.",
+        "explainFr": "« Awia aduane » = Déjeuner."
+      },
+      {
+        "id": "tw-k6a7-m18",
+        "type": "multiple-choice",
+        "question": "Ama asks: \"Yɛyɛ baasia. Fa prɛte nsia bra.\" Give the right number.",
+        "questionFr": "Ama demande : « Yɛyɛ baasia. Fa prɛte nsia bra. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Yɛyɛ baasia. Fa prɛte nsia bra.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "tw-k6a7-q20",
+        "type": "multiple-choice",
+        "question": "Maame tastes: \"Woyɛ aduannoafo!\" What are you?",
+        "questionFr": "Maame goûte : « Woyɛ aduannoafo ! » Que es-tu ?",
+        "correctAnswer": "A cook",
+        "options": [
+          "A cook",
+          "A trader",
+          "A drummer",
+          "A guest"
+        ],
+        "correctAnswerFr": "Un cuisinier",
+        "optionsFr": [
+          "Un cuisinier",
+          "Un commerçant",
+          "Un tambourineur",
+          "Un invité"
+        ],
+        "explain": "\"Aduannoafo\" = a cook: your title for this stage!",
+        "explainFr": "« Aduannoafo » = un cuisinier : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Ayekoo! Woyɛ aduannoafo!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k6b-1",
+    "stageId": "twi-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Sɔre! Ade akye: waking up",
+    "titleFr": "Sɔre ! Ade akye : le réveil",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6b1-q1",
+        "type": "multiple-choice",
+        "question": "Maame knocks: \"Ama, sɔre! Ade akye!\" What does she want?",
+        "questionFr": "Maame frappe : « Ama, sɔre ! Ade akye ! » Que veut-elle ?",
+        "correctAnswer": "Ama to wake up",
+        "options": [
+          "Ama to wake up",
+          "Ama to sleep",
+          "Ama to cook",
+          "Ama to leave"
+        ],
+        "correctAnswerFr": "Qu'Ama se réveille",
+        "optionsFr": [
+          "Qu'Ama se réveille",
+          "Qu'Ama dorme",
+          "Qu'Ama cuisine",
+          "Qu'Ama parte"
+        ]
+      },
+      {
+        "id": "tw-k6b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sɔre\" mean?",
+        "questionFr": "Que veut dire « Sɔre » ?",
+        "correctAnswer": "Wake up, get up",
+        "options": [
+          "Turn off the light",
+          "Open the door",
+          "Wake up, get up",
+          "Lamp, light"
+        ],
+        "correctAnswerFr": "Réveille-toi, lève-toi",
+        "optionsFr": [
+          "Éteins la lumière",
+          "Ouvre la porte",
+          "Réveille-toi, lève-toi",
+          "Lampe, lumière"
+        ],
+        "explain": "\"Sɔre\" = Wake up, get up.",
+        "explainFr": "« Sɔre » = Réveille-toi, lève-toi."
+      },
+      {
+        "id": "tw-k6b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ade akye\" mean?",
+        "questionFr": "Que veut dire « Ade akye » ?",
+        "correctAnswer": "It is morning (day has broken)",
+        "options": [
+          "Lamp, light",
+          "Door",
+          "Turn off the light",
+          "It is morning (day has broken)"
+        ],
+        "correctAnswerFr": "Le jour est levé",
+        "optionsFr": [
+          "Lampe, lumière",
+          "Porte",
+          "Éteins la lumière",
+          "Le jour est levé"
+        ],
+        "explain": "\"Ade akye\" = It is morning (day has broken).",
+        "explainFr": "« Ade akye » = Le jour est levé."
+      },
+      {
+        "id": "tw-k6b1-q4",
+        "type": "multiple-choice",
+        "question": "Ama asks you to do something. Tap it in her room.",
+        "questionFr": "Ama te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "It is morning: put out the lamp.",
+        "explainFr": "Le jour s'est levé : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ade akye. Dum kanea no."
+        }
+      },
+      {
+        "id": "tw-k6b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kanea\" mean?",
+        "questionFr": "Que veut dire « Kanea » ?",
+        "correctAnswer": "Lamp, light",
+        "options": [
+          "Door",
+          "Lamp, light",
+          "It is morning (day has broken)",
+          "Open the door"
+        ],
+        "correctAnswerFr": "Lampe, lumière",
+        "optionsFr": [
+          "Porte",
+          "Lampe, lumière",
+          "Le jour est levé",
+          "Ouvre la porte"
+        ],
+        "explain": "\"Kanea\" = Lamp, light.",
+        "explainFr": "« Kanea » = Lampe, lumière."
+      },
+      {
+        "id": "tw-k6b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dum kanea no\" mean?",
+        "questionFr": "Que veut dire « Dum kanea no » ?",
+        "correctAnswer": "Turn off the light",
+        "options": [
+          "Open the door",
+          "Turn off the light",
+          "Wake up, get up",
+          "Lamp, light"
+        ],
+        "correctAnswerFr": "Éteins la lumière",
+        "optionsFr": [
+          "Ouvre la porte",
+          "Éteins la lumière",
+          "Réveille-toi, lève-toi",
+          "Lampe, lumière"
+        ],
+        "explain": "\"Dum kanea no\" = Turn off the light.",
+        "explainFr": "« Dum kanea no » = Éteins la lumière."
+      },
+      {
+        "id": "tw-k6b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bue ɔpon no\" mean?",
+        "questionFr": "Que veut dire « Bue ɔpon no » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "It is morning (day has broken)",
+          "Lamp, light",
+          "Open the door",
+          "Wake up, get up"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Le jour est levé",
+          "Lampe, lumière",
+          "Ouvre la porte",
+          "Réveille-toi, lève-toi"
+        ],
+        "explain": "\"Bue ɔpon no\" = Open the door.",
+        "explainFr": "« Bue ɔpon no » = Ouvre la porte."
+      },
+      {
+        "id": "tw-k6b1-q8",
+        "type": "multiple-choice",
+        "question": "Ama asks you to do something. Tap it in her room.",
+        "questionFr": "Ama te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door for the morning air.",
+        "explainFr": "Ouvre la porte pour l'air du matin.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Bue ɔpon no, mepa wo kyɛw."
+        }
+      },
+      {
+        "id": "tw-k6b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔpon\" mean?",
+        "questionFr": "Que veut dire « Ɔpon » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Wake up, get up",
+          "Lamp, light",
+          "Open the door",
+          "Door"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Réveille-toi, lève-toi",
+          "Lampe, lumière",
+          "Ouvre la porte",
+          "Porte"
+        ],
+        "explain": "\"Ɔpon\" = Door.",
+        "explainFr": "« Ɔpon » = Porte."
+      },
+      {
+        "id": "tw-k6b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is morning (day has broken)\" in Twi?",
+        "questionFr": "Comment dit-on « Le jour est levé » en twi ?",
+        "correctAnswer": "Ade akye",
+        "options": [
+          "Kanea",
+          "Ɔpon",
+          "Ade akye",
+          "Dum kanea no"
+        ],
+        "explain": "\"Ade akye\" = It is morning (day has broken).",
+        "explainFr": "« Ade akye » = Le jour est levé."
+      },
+      {
+        "id": "tw-k6b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Open the door\" in Twi?",
+        "questionFr": "Comment dit-on « Ouvre la porte » en twi ?",
+        "correctAnswer": "Bue ɔpon no",
+        "options": [
+          "Dum kanea no",
+          "Sɔre",
+          "Ɔpon",
+          "Bue ɔpon no"
+        ],
+        "explain": "\"Bue ɔpon no\" = Open the door.",
+        "explainFr": "« Bue ɔpon no » = Ouvre la porte."
+      },
+      {
+        "id": "tw-k6b1-q12",
+        "type": "multiple-choice",
+        "question": "Ama answers Maame in the morning. Which greeting?",
+        "questionFr": "Ama répond à Maame le matin. Quelle salutation ?",
+        "correctAnswer": "Maakye, Maame",
+        "options": [
+          "Maakye, Maame",
+          "Da yie, Maame",
+          "Maadwo, Maame",
+          "Nante yie, Maame"
+        ]
+      },
+      {
+        "id": "tw-k6b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up, get up\" in Twi?",
+        "questionFr": "Comment dit-on « Réveille-toi, lève-toi » en twi ?",
+        "correctAnswer": "Sɔre",
+        "options": [
+          "Dum kanea no",
+          "Sɔre",
+          "Kanea",
+          "Ɔpon"
+        ],
+        "explain": "\"Sɔre\" = Wake up, get up.",
+        "explainFr": "« Sɔre » = Réveille-toi, lève-toi."
+      },
+      {
+        "id": "tw-k6b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Twi?",
+        "questionFr": "Comment dit-on « Porte » en twi ?",
+        "correctAnswer": "Ɔpon",
+        "options": [
+          "Sɔre",
+          "Bue ɔpon no",
+          "Ɔpon",
+          "Ade akye"
+        ],
+        "explain": "\"Ɔpon\" = Door.",
+        "explainFr": "« Ɔpon » = Porte."
+      },
+      {
+        "id": "tw-k6b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn off the light\" in Twi?",
+        "questionFr": "Comment dit-on « Éteins la lumière » en twi ?",
+        "correctAnswer": "Dum kanea no",
+        "options": [
+          "Bue ɔpon no",
+          "Ɔpon",
+          "Dum kanea no",
+          "Ade akye"
+        ],
+        "explain": "\"Dum kanea no\" = Turn off the light.",
+        "explainFr": "« Dum kanea no » = Éteins la lumière."
+      },
+      {
+        "id": "tw-k6b1-q16",
+        "type": "type-answer",
+        "question": "Say \"wake up\".",
+        "questionFr": "Dis « réveille-toi ».",
+        "correctAnswer": "Sɔre"
+      },
+      {
+        "id": "tw-k6b1-q17",
+        "type": "type-answer",
+        "question": "Type \"Lamp, light\" in Twi",
+        "questionFr": "Écris « Lampe, lumière » en twi",
+        "correctAnswer": "Kanea",
+        "explain": "\"Kanea\" = Lamp, light.",
+        "explainFr": "« Kanea » = Lampe, lumière."
+      },
+      {
+        "id": "tw-k6b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lamp, light\" in Twi?",
+        "questionFr": "Comment dit-on « Lampe, lumière » en twi ?",
+        "correctAnswer": "Kanea",
+        "options": [
+          "Dum kanea no",
+          "Ade akye",
+          "Kanea",
+          "Sɔre"
+        ],
+        "explain": "\"Kanea\" = Lamp, light.",
+        "explainFr": "« Kanea » = Lampe, lumière."
+      },
+      {
+        "id": "tw-k6b1-q19",
+        "type": "type-answer",
+        "question": "Type \"Wake up, get up\" in Twi",
+        "questionFr": "Écris « Réveille-toi, lève-toi » en twi",
+        "correctAnswer": "Sɔre",
+        "explain": "\"Sɔre\" = Wake up, get up.",
+        "explainFr": "« Sɔre » = Réveille-toi, lève-toi."
+      },
+      {
+        "id": "tw-k6b1-q20",
+        "type": "type-answer",
+        "question": "Type \"It is morning (day has broken)\" in Twi",
+        "questionFr": "Écris « Le jour est levé » en twi",
+        "correctAnswer": "Ade akye",
+        "explain": "\"Ade akye\" = It is morning (day has broken).",
+        "explainFr": "« Ade akye » = Le jour est levé."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6b-2",
+    "stageId": "twi-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Guare, pra: morning chores",
+    "titleFr": "Guare, pra : les corvées du matin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6b2-q1",
+        "type": "multiple-choice",
+        "question": "First thing in the morning, Kwabena sweeps the yard. What is he doing?",
+        "questionFr": "Tôt le matin, Kwabena balaie la cour. Que fait-il ?",
+        "correctAnswer": "Ɔpra",
+        "options": [
+          "Ɔpra",
+          "Ɔguare",
+          "Ɔdi",
+          "Ɔda"
+        ],
+        "explain": "\"Ɔpra\" = he sweeps. Children sweep the compound before school.",
+        "explainFr": "« Ɔpra » = il balaie. Les enfants balaient la cour avant l'école."
+      },
+      {
+        "id": "tw-k6b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Guare\" mean?",
+        "questionFr": "Que veut dire « Guare » ?",
+        "correctAnswer": "Bathe",
+        "options": [
+          "Sweep",
+          "Put on, wear",
+          "Bathe",
+          "Fetch water"
+        ],
+        "correctAnswerFr": "Se laver",
+        "optionsFr": [
+          "Balayer",
+          "Mettre (un vêtement)",
+          "Se laver",
+          "Puiser de l'eau"
+        ],
+        "explain": "\"Guare\" = Bathe.",
+        "explainFr": "« Guare » = Se laver."
+      },
+      {
+        "id": "tw-k6b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Twitwi wo se\" mean?",
+        "questionFr": "Que veut dire « Twitwi wo se » ?",
+        "correctAnswer": "Brush your teeth",
+        "options": [
+          "Put on, wear",
+          "Brush your teeth",
+          "Work, chore",
+          "Bathe"
+        ],
+        "correctAnswerFr": "Brosse-toi les dents",
+        "optionsFr": [
+          "Mettre (un vêtement)",
+          "Brosse-toi les dents",
+          "Travail, corvée",
+          "Se laver"
+        ],
+        "explain": "\"Twitwi wo se\" = Brush your teeth.",
+        "explainFr": "« Twitwi wo se » = Brosse-toi les dents."
+      },
+      {
+        "id": "tw-k6b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Pra\" mean?",
+        "questionFr": "Que veut dire « Pra » ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "Bathe",
+          "Sweep",
+          "Fetch water",
+          "Put on, wear"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Se laver",
+          "Balayer",
+          "Puiser de l'eau",
+          "Mettre (un vêtement)"
+        ],
+        "explain": "\"Pra\" = Sweep.",
+        "explainFr": "« Pra » = Balayer."
+      },
+      {
+        "id": "tw-k6b2-q5",
+        "type": "multiple-choice",
+        "question": "Maame: \"Kɔ guare!\" What should you do?",
+        "questionFr": "Maame : « Kɔ guare ! » Que dois-tu faire ?",
+        "correctAnswer": "Go and bathe",
+        "options": [
+          "Go and bathe",
+          "Go to sleep",
+          "Go to school",
+          "Go and eat"
+        ],
+        "correctAnswerFr": "Aller te laver",
+        "optionsFr": [
+          "Aller te laver",
+          "Aller dormir",
+          "Aller à l'école",
+          "Aller manger"
+        ]
+      },
+      {
+        "id": "tw-k6b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Hyɛ\" mean?",
+        "questionFr": "Que veut dire « Hyɛ » ?",
+        "correctAnswer": "Put on, wear",
+        "options": [
+          "Fetch water",
+          "Sweep",
+          "Put on, wear",
+          "Bathe"
+        ],
+        "correctAnswerFr": "Mettre (un vêtement)",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Balayer",
+          "Mettre (un vêtement)",
+          "Se laver"
+        ],
+        "explain": "\"Hyɛ\" = Put on, wear.",
+        "explainFr": "« Hyɛ » = Mettre (un vêtement)."
+      },
+      {
+        "id": "tw-k6b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Saa nsuo\" mean?",
+        "questionFr": "Que veut dire « Saa nsuo » ?",
+        "correctAnswer": "Fetch water",
+        "options": [
+          "Fetch water",
+          "Work, chore",
+          "Brush your teeth",
+          "Bathe"
+        ],
+        "correctAnswerFr": "Puiser de l'eau",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Travail, corvée",
+          "Brosse-toi les dents",
+          "Se laver"
+        ],
+        "explain": "\"Saa nsuo\" = Fetch water.",
+        "explainFr": "« Saa nsuo » = Puiser de l'eau."
+      },
+      {
+        "id": "tw-k6b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Adwuma\" mean?",
+        "questionFr": "Que veut dire « Adwuma » ?",
+        "correctAnswer": "Work, chore",
+        "options": [
+          "Work, chore",
+          "Put on, wear",
+          "Brush your teeth",
+          "Fetch water"
+        ],
+        "correctAnswerFr": "Travail, corvée",
+        "optionsFr": [
+          "Travail, corvée",
+          "Mettre (un vêtement)",
+          "Brosse-toi les dents",
+          "Puiser de l'eau"
+        ],
+        "explain": "\"Adwuma\" = Work, chore.",
+        "explainFr": "« Adwuma » = Travail, corvée."
+      },
+      {
+        "id": "tw-k6b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Kɔsaa nsuo bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Kɔsaa nsuo bra. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Saa nsuo\" = fetch water: bring the water.",
+        "explainFr": "« Saa nsuo » = puiser de l'eau : apporte l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kɔsaa nsuo bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k6b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Brush your teeth\" in Twi?",
+        "questionFr": "Comment dit-on « Brosse-toi les dents » en twi ?",
+        "correctAnswer": "Twitwi wo se",
+        "options": [
+          "Saa nsuo",
+          "Guare",
+          "Twitwi wo se",
+          "Adwuma"
+        ],
+        "explain": "\"Twitwi wo se\" = Brush your teeth.",
+        "explainFr": "« Twitwi wo se » = Brosse-toi les dents."
+      },
+      {
+        "id": "tw-k6b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Twi?",
+        "questionFr": "Comment dit-on « Travail, corvée » en twi ?",
+        "correctAnswer": "Adwuma",
+        "options": [
+          "Hyɛ",
+          "Guare",
+          "Adwuma",
+          "Twitwi wo se"
+        ],
+        "explain": "\"Adwuma\" = Work, chore.",
+        "explainFr": "« Adwuma » = Travail, corvée."
+      },
+      {
+        "id": "tw-k6b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Bathe\" in Twi",
+        "questionFr": "Écris « Se laver » en twi",
+        "correctAnswer": "Guare",
+        "explain": "\"Guare\" = Bathe.",
+        "explainFr": "« Guare » = Se laver."
+      },
+      {
+        "id": "tw-k6b2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Twitwi wo se. Kyerɛ me w'ano.\"",
+        "questionFr": "Fais ce que dit Ama : « Twitwi wo se. Kyerɛ me w'ano. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Brushed? Show your mouth.",
+        "explainFr": "Brossé ? Montre ta bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Twitwi wo se. Kyerɛ me w'ano.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k6b2-q14",
+        "type": "type-answer",
+        "question": "Type \"Brush your teeth\" in Twi",
+        "questionFr": "Écris « Brosse-toi les dents » en twi",
+        "correctAnswer": "Twitwi wo se",
+        "explain": "\"Twitwi wo se\" = Brush your teeth.",
+        "explainFr": "« Twitwi wo se » = Brosse-toi les dents."
+      },
+      {
+        "id": "tw-k6b2-q15",
+        "type": "type-answer",
+        "question": "Type \"Sweep\" in Twi",
+        "questionFr": "Écris « Balayer » en twi",
+        "correctAnswer": "Pra",
+        "explain": "\"Pra\" = Sweep.",
+        "explainFr": "« Pra » = Balayer."
+      },
+      {
+        "id": "tw-k6b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sweep\" in Twi?",
+        "questionFr": "Comment dit-on « Balayer » en twi ?",
+        "correctAnswer": "Pra",
+        "options": [
+          "Saa nsuo",
+          "Guare",
+          "Hyɛ",
+          "Pra"
+        ],
+        "explain": "\"Pra\" = Sweep.",
+        "explainFr": "« Pra » = Balayer."
+      },
+      {
+        "id": "tw-k6b2-q17",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which word?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quel mot ?",
+        "correctAnswer": "Hyɛ",
+        "options": [
+          "Hyɛ",
+          "Pra",
+          "Guare",
+          "Di"
+        ]
+      },
+      {
+        "id": "tw-k6b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fetch water\" in Twi?",
+        "questionFr": "Comment dit-on « Puiser de l'eau » en twi ?",
+        "correctAnswer": "Saa nsuo",
+        "options": [
+          "Saa nsuo",
+          "Adwuma",
+          "Twitwi wo se",
+          "Hyɛ"
+        ],
+        "explain": "\"Saa nsuo\" = Fetch water.",
+        "explainFr": "« Saa nsuo » = Puiser de l'eau."
+      },
+      {
+        "id": "tw-k6b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bathe\" in Twi?",
+        "questionFr": "Comment dit-on « Se laver » en twi ?",
+        "correctAnswer": "Guare",
+        "options": [
+          "Adwuma",
+          "Hyɛ",
+          "Twitwi wo se",
+          "Guare"
+        ],
+        "explain": "\"Guare\" = Bathe.",
+        "explainFr": "« Guare » = Se laver."
+      },
+      {
+        "id": "tw-k6b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on, wear\" in Twi?",
+        "questionFr": "Comment dit-on « Mettre (un vêtement) » en twi ?",
+        "correctAnswer": "Hyɛ",
+        "options": [
+          "Adwuma",
+          "Saa nsuo",
+          "Guare",
+          "Hyɛ"
+        ],
+        "explain": "\"Hyɛ\" = Put on, wear.",
+        "explainFr": "« Hyɛ » = Mettre (un vêtement)."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6b-3",
+    "stageId": "twi-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Wodidi? After school",
+    "titleFr": "Wodidi ? Après l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6b3-q1",
+        "type": "multiple-choice",
+        "question": "Kwabena comes home from school. Maame asks \"Wodidi?\" What does she want to know?",
+        "questionFr": "Kwabena rentre de l'école. Maame demande « Wodidi ? » Que veut-elle savoir ?",
+        "correctAnswer": "If he has eaten",
+        "options": [
+          "If he has eaten",
+          "If he has slept",
+          "If he has money",
+          "If he is sick"
+        ],
+        "correctAnswerFr": "S'il a mangé",
+        "optionsFr": [
+          "S'il a mangé",
+          "S'il a dormi",
+          "S'il a de l'argent",
+          "S'il est malade"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Wodidi?",
+          "reply": "Daabi, mennidii!"
+        }
+      },
+      {
+        "id": "tw-k6b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Wodidi?\" mean?",
+        "questionFr": "Que veut dire « Wodidi? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "Sleep, lie down",
+          "I have eaten",
+          "I have not eaten",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "Dormir, se coucher",
+          "J'ai mangé",
+          "Je n'ai pas mangé",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Wodidi?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Wodidi ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "tw-k6b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Madidi\" mean?",
+        "questionFr": "Que veut dire « Madidi » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "I have eaten",
+          "I want to sleep",
+          "I am back home",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "J'ai mangé",
+          "Je veux dormir",
+          "Je suis rentré",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Madidi\" = I have eaten.",
+        "explainFr": "« Madidi » = J'ai mangé."
+      },
+      {
+        "id": "tw-k6b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mennidii\" mean?",
+        "questionFr": "Que veut dire « Mennidii » ?",
+        "correctAnswer": "I have not eaten",
+        "options": [
+          "I have not eaten",
+          "Sleep, lie down",
+          "I want to sleep",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "Je n'ai pas mangé",
+        "optionsFr": [
+          "Je n'ai pas mangé",
+          "Dormir, se coucher",
+          "Je veux dormir",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Mennidii\" = I have not eaten.",
+        "explainFr": "« Mennidii » = Je n'ai pas mangé."
+      },
+      {
+        "id": "tw-k6b3-q5",
+        "type": "multiple-choice",
+        "question": "You ate at school. What do you answer?",
+        "questionFr": "Tu as mangé à l'école. Que réponds-tu ?",
+        "correctAnswer": "Aane, madidi",
+        "options": [
+          "Aane, madidi",
+          "Daabi, mennidii",
+          "Mabrɛ",
+          "Mesi fie"
+        ]
+      },
+      {
+        "id": "tw-k6b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mesi fie\" mean?",
+        "questionFr": "Que veut dire « Mesi fie » ?",
+        "correctAnswer": "I am back home",
+        "options": [
+          "I am back home",
+          "Sleep, lie down",
+          "I have not eaten",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "Je suis rentré",
+        "optionsFr": [
+          "Je suis rentré",
+          "Dormir, se coucher",
+          "Je n'ai pas mangé",
+          "J'ai mangé"
+        ],
+        "explain": "\"Mesi fie\" = I am back home.",
+        "explainFr": "« Mesi fie » = Je suis rentré."
+      },
+      {
+        "id": "tw-k6b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mepɛ sɛ meda\" mean?",
+        "questionFr": "Que veut dire « Mepɛ sɛ meda » ?",
+        "correctAnswer": "I want to sleep",
+        "options": [
+          "Have you eaten?",
+          "I have eaten",
+          "I have not eaten",
+          "I want to sleep"
+        ],
+        "correctAnswerFr": "Je veux dormir",
+        "optionsFr": [
+          "As-tu mangé ?",
+          "J'ai mangé",
+          "Je n'ai pas mangé",
+          "Je veux dormir"
+        ],
+        "explain": "\"Mepɛ sɛ meda\" = I want to sleep.",
+        "explainFr": "« Mepɛ sɛ meda » = Je veux dormir."
+      },
+      {
+        "id": "tw-k6b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Da\" mean?",
+        "questionFr": "Que veut dire « Da » ?",
+        "correctAnswer": "Sleep, lie down",
+        "options": [
+          "I want to sleep",
+          "Sleep, lie down",
+          "I have not eaten",
+          "I am back home"
+        ],
+        "correctAnswerFr": "Dormir, se coucher",
+        "optionsFr": [
+          "Je veux dormir",
+          "Dormir, se coucher",
+          "Je n'ai pas mangé",
+          "Je suis rentré"
+        ],
+        "explain": "\"Da\" = Sleep, lie down.",
+        "explainFr": "« Da » = Dormir, se coucher."
+      },
+      {
+        "id": "tw-k6b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Wonnidii? Bra bɛdidi!\"",
+        "questionFr": "Fais ce que demande Ama : « Wonnidii? Bra bɛdidi! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten yet? Come and eat!",
+        "explainFr": "Pas encore mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wonnidii? Bra bɛdidi!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k6b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai mangé » en twi ?",
+        "correctAnswer": "Madidi",
+        "options": [
+          "Madidi",
+          "Mennidii",
+          "Da",
+          "Mesi fie"
+        ],
+        "explain": "\"Madidi\" = I have eaten.",
+        "explainFr": "« Madidi » = J'ai mangé."
+      },
+      {
+        "id": "tw-k6b3-q11",
+        "type": "type-answer",
+        "question": "Type \"I have not eaten\" in Twi",
+        "questionFr": "Écris « Je n'ai pas mangé » en twi",
+        "correctAnswer": "Mennidii",
+        "explain": "\"Mennidii\" = I have not eaten.",
+        "explainFr": "« Mennidii » = Je n'ai pas mangé."
+      },
+      {
+        "id": "tw-k6b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep, lie down\" in Twi?",
+        "questionFr": "Comment dit-on « Dormir, se coucher » en twi ?",
+        "correctAnswer": "Da",
+        "options": [
+          "Mennidii",
+          "Wodidi?",
+          "Da",
+          "Madidi"
+        ],
+        "explain": "\"Da\" = Sleep, lie down.",
+        "explainFr": "« Da » = Dormir, se coucher."
+      },
+      {
+        "id": "tw-k6b3-q13",
+        "type": "multiple-choice",
+        "question": "Ama yawns: \"Mabrɛ, mepɛ sɛ meda.\" What does she want?",
+        "questionFr": "Ama bâille : « Mabrɛ, mepɛ sɛ meda. » Que veut-elle ?",
+        "correctAnswer": "To sleep",
+        "options": [
+          "To sleep",
+          "To eat",
+          "To dance",
+          "To shop"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Dormir",
+          "Manger",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "tw-k6b3-q14",
+        "type": "type-answer",
+        "question": "Type \"I have eaten\" in Twi",
+        "questionFr": "Écris « J'ai mangé » en twi",
+        "correctAnswer": "Madidi",
+        "explain": "\"Madidi\" = I have eaten.",
+        "explainFr": "« Madidi » = J'ai mangé."
+      },
+      {
+        "id": "tw-k6b3-q15",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Twi",
+        "questionFr": "Écris « As-tu mangé ? » en twi",
+        "correctAnswer": "Wodidi",
+        "explain": "\"Wodidi?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Wodidi ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "tw-k6b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have not eaten\" in Twi?",
+        "questionFr": "Comment dit-on « Je n'ai pas mangé » en twi ?",
+        "correctAnswer": "Mennidii",
+        "options": [
+          "Mesi fie",
+          "Wodidi?",
+          "Da",
+          "Mennidii"
+        ],
+        "explain": "\"Mennidii\" = I have not eaten.",
+        "explainFr": "« Mennidii » = Je n'ai pas mangé."
+      },
+      {
+        "id": "tw-k6b3-q17",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "Madidi"
+      },
+      {
+        "id": "tw-k6b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Twi?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en twi ?",
+        "correctAnswer": "Wodidi?",
+        "options": [
+          "Mepɛ sɛ meda",
+          "Mesi fie",
+          "Madidi",
+          "Wodidi?"
+        ],
+        "explain": "\"Wodidi?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Wodidi ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "tw-k6b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want to sleep\" in Twi?",
+        "questionFr": "Comment dit-on « Je veux dormir » en twi ?",
+        "correctAnswer": "Mepɛ sɛ meda",
+        "options": [
+          "Mepɛ sɛ meda",
+          "Madidi",
+          "Mesi fie",
+          "Wodidi?"
+        ],
+        "explain": "\"Mepɛ sɛ meda\" = I want to sleep.",
+        "explainFr": "« Mepɛ sɛ meda » = Je veux dormir."
+      },
+      {
+        "id": "tw-k6b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am back home\" in Twi?",
+        "questionFr": "Comment dit-on « Je suis rentré » en twi ?",
+        "correctAnswer": "Mesi fie",
+        "options": [
+          "Mesi fie",
+          "Mepɛ sɛ meda",
+          "Da",
+          "Mennidii"
+        ],
+        "explain": "\"Mesi fie\" = I am back home.",
+        "explainFr": "« Mesi fie » = Je suis rentré."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6b-4",
+    "stageId": "twi-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Da yie: bedtime",
+    "titleFr": "Da yie : le coucher",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6b4-q1",
+        "type": "multiple-choice",
+        "question": "Ama asks you to do something. Tap it in her room.",
+        "questionFr": "Ama te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Night has come: light the lamp.",
+        "explainFr": "La nuit est venue : allume la lampe.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Anadwo aduru. Sɔ kanea no."
+        }
+      },
+      {
+        "id": "tw-k6b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Da yie\" mean?",
+        "questionFr": "Que veut dire « Da yie » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Dream",
+          "Night",
+          "Sleep well",
+          "Until tomorrow"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Rêve",
+          "Nuit",
+          "Dors bien",
+          "À demain"
+        ],
+        "explain": "\"Da yie\" = Sleep well.",
+        "explainFr": "« Da yie » = Dors bien."
+      },
+      {
+        "id": "tw-k6b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sɔ kanea no\" mean?",
+        "questionFr": "Que veut dire « Sɔ kanea no » ?",
+        "correctAnswer": "Turn on the light",
+        "options": [
+          "Night",
+          "Turn on the light",
+          "Until tomorrow",
+          "Sleep well"
+        ],
+        "correctAnswerFr": "Allume la lumière",
+        "optionsFr": [
+          "Nuit",
+          "Allume la lumière",
+          "À demain",
+          "Dors bien"
+        ],
+        "explain": "\"Sɔ kanea no\" = Turn on the light.",
+        "explainFr": "« Sɔ kanea no » = Allume la lumière."
+      },
+      {
+        "id": "tw-k6b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"To ɔpon no mu\" mean?",
+        "questionFr": "Que veut dire « To ɔpon no mu » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Until tomorrow",
+          "Night",
+          "Close the door",
+          "Sleep well"
+        ],
+        "correctAnswerFr": "Ferme la porte",
+        "optionsFr": [
+          "À demain",
+          "Nuit",
+          "Ferme la porte",
+          "Dors bien"
+        ],
+        "explain": "\"To ɔpon no mu\" = Close the door.",
+        "explainFr": "« To ɔpon no mu » = Ferme la porte."
+      },
+      {
+        "id": "tw-k6b4-q5",
+        "type": "multiple-choice",
+        "question": "Ama asks you to do something. Tap it in her room.",
+        "questionFr": "Ama te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Close the door for the night.",
+        "explainFr": "Ferme la porte pour la nuit.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "To ɔpon no mu."
+        }
+      },
+      {
+        "id": "tw-k6b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Anadwo\" mean?",
+        "questionFr": "Que veut dire « Anadwo » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "Dream",
+          "Night",
+          "Turn on the light",
+          "Until tomorrow"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Rêve",
+          "Nuit",
+          "Allume la lumière",
+          "À demain"
+        ],
+        "explain": "\"Anadwo\" = Night.",
+        "explainFr": "« Anadwo » = Nuit."
+      },
+      {
+        "id": "tw-k6b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔkyena bio\" mean?",
+        "questionFr": "Que veut dire « Ɔkyena bio » ?",
+        "correctAnswer": "Until tomorrow",
+        "options": [
+          "Night",
+          "Until tomorrow",
+          "Sleep well",
+          "Dream"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "Nuit",
+          "À demain",
+          "Dors bien",
+          "Rêve"
+        ],
+        "explain": "\"Ɔkyena bio\" = Until tomorrow.",
+        "explainFr": "« Ɔkyena bio » = À demain."
+      },
+      {
+        "id": "tw-k6b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Daeɛ\" mean?",
+        "questionFr": "Que veut dire « Daeɛ » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Dream",
+          "Sleep well",
+          "Night",
+          "Until tomorrow"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Rêve",
+          "Dors bien",
+          "Nuit",
+          "À demain"
+        ],
+        "explain": "\"Daeɛ\" = Dream.",
+        "explainFr": "« Daeɛ » = Rêve."
+      },
+      {
+        "id": "tw-k6b4-q9",
+        "type": "multiple-choice",
+        "question": "Maame goes to bed. What do you say?",
+        "questionFr": "Maame va se coucher. Que dis-tu ?",
+        "correctAnswer": "Da yie, Maame",
+        "options": [
+          "Da yie, Maame",
+          "Maakye, Maame",
+          "Nante yie, Maame",
+          "Ayekoo, Maame"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Me rekɔ da.",
+          "reply": "Da yie!"
+        }
+      },
+      {
+        "id": "tw-k6b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Close the door\" in Twi?",
+        "questionFr": "Comment dit-on « Ferme la porte » en twi ?",
+        "correctAnswer": "To ɔpon no mu",
+        "options": [
+          "To ɔpon no mu",
+          "Da yie",
+          "Ɔkyena bio",
+          "Daeɛ"
+        ],
+        "explain": "\"To ɔpon no mu\" = Close the door.",
+        "explainFr": "« To ɔpon no mu » = Ferme la porte."
+      },
+      {
+        "id": "tw-k6b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Until tomorrow\" in Twi?",
+        "questionFr": "Comment dit-on « À demain » en twi ?",
+        "correctAnswer": "Ɔkyena bio",
+        "options": [
+          "Sɔ kanea no",
+          "To ɔpon no mu",
+          "Da yie",
+          "Ɔkyena bio"
+        ],
+        "explain": "\"Ɔkyena bio\" = Until tomorrow.",
+        "explainFr": "« Ɔkyena bio » = À demain."
+      },
+      {
+        "id": "tw-k6b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep well\" in Twi?",
+        "questionFr": "Comment dit-on « Dors bien » en twi ?",
+        "correctAnswer": "Da yie",
+        "options": [
+          "Daeɛ",
+          "To ɔpon no mu",
+          "Da yie",
+          "Ɔkyena bio"
+        ],
+        "explain": "\"Da yie\" = Sleep well.",
+        "explainFr": "« Da yie » = Dors bien."
+      },
+      {
+        "id": "tw-k6b4-q13",
+        "type": "multiple-choice",
+        "question": "Ama asks you to do something. Tap it in her room.",
+        "questionFr": "Ama te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Lamp off and sleep.",
+        "explainFr": "Éteins la lampe et dors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Dum kanea no, na da."
+        }
+      },
+      {
+        "id": "tw-k6b4-q14",
+        "type": "type-answer",
+        "question": "Type \"Turn on the light\" in Twi",
+        "questionFr": "Écris « Allume la lumière » en twi",
+        "correctAnswer": "Sɔ kanea no",
+        "explain": "\"Sɔ kanea no\" = Turn on the light.",
+        "explainFr": "« Sɔ kanea no » = Allume la lumière."
+      },
+      {
+        "id": "tw-k6b4-q15",
+        "type": "type-answer",
+        "question": "Type \"Night\" in Twi",
+        "questionFr": "Écris « Nuit » en twi",
+        "correctAnswer": "Anadwo",
+        "explain": "\"Anadwo\" = Night.",
+        "explainFr": "« Anadwo » = Nuit."
+      },
+      {
+        "id": "tw-k6b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn on the light\" in Twi?",
+        "questionFr": "Comment dit-on « Allume la lumière » en twi ?",
+        "correctAnswer": "Sɔ kanea no",
+        "options": [
+          "Ɔkyena bio",
+          "Daeɛ",
+          "Sɔ kanea no",
+          "To ɔpon no mu"
+        ],
+        "explain": "\"Sɔ kanea no\" = Turn on the light.",
+        "explainFr": "« Sɔ kanea no » = Allume la lumière."
+      },
+      {
+        "id": "tw-k6b4-q17",
+        "type": "multiple-choice",
+        "question": "\"Ɔkyena bio!\" means ...?",
+        "questionFr": "« Ɔkyena bio ! » veut dire ... ?",
+        "correctAnswer": "Until tomorrow",
+        "options": [
+          "Until tomorrow",
+          "Good morning",
+          "Welcome",
+          "Well done"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "À demain",
+          "Bonjour",
+          "Bienvenue",
+          "Bravo"
+        ]
+      },
+      {
+        "id": "tw-k6b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Twi?",
+        "questionFr": "Comment dit-on « Nuit » en twi ?",
+        "correctAnswer": "Anadwo",
+        "options": [
+          "Sɔ kanea no",
+          "Da yie",
+          "Ɔkyena bio",
+          "Anadwo"
+        ],
+        "explain": "\"Anadwo\" = Night.",
+        "explainFr": "« Anadwo » = Nuit."
+      },
+      {
+        "id": "tw-k6b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dream\" in Twi?",
+        "questionFr": "Comment dit-on « Rêve » en twi ?",
+        "correctAnswer": "Daeɛ",
+        "options": [
+          "To ɔpon no mu",
+          "Anadwo",
+          "Daeɛ",
+          "Sɔ kanea no"
+        ],
+        "explain": "\"Daeɛ\" = Dream.",
+        "explainFr": "« Daeɛ » = Rêve."
+      },
+      {
+        "id": "tw-k6b4-q20",
+        "type": "type-answer",
+        "question": "Type \"Sleep well\" in Twi",
+        "questionFr": "Écris « Dors bien » en twi",
+        "correctAnswer": "Da yie",
+        "explain": "\"Da yie\" = Sleep well.",
+        "explainFr": "« Da yie » = Dors bien."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6b-5",
+    "stageId": "twi-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the routine chest",
+    "titleFr": "Révision : le coffre de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Anadwo\" mean?",
+        "questionFr": "Que veut dire « Anadwo » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "Dream",
+          "Night",
+          "Turn on the light",
+          "Until tomorrow"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "Rêve",
+          "Nuit",
+          "Allume la lumière",
+          "À demain"
+        ],
+        "explain": "\"Anadwo\" = Night.",
+        "explainFr": "« Anadwo » = Nuit."
+      },
+      {
+        "id": "tw-k6b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on, wear\" in Twi?",
+        "questionFr": "Comment dit-on « Mettre (un vêtement) » en twi ?",
+        "correctAnswer": "Hyɛ",
+        "options": [
+          "Adwuma",
+          "Saa nsuo",
+          "Guare",
+          "Hyɛ"
+        ],
+        "explain": "\"Hyɛ\" = Put on, wear.",
+        "explainFr": "« Hyɛ » = Mettre (un vêtement)."
+      },
+      {
+        "id": "tw-k6b5-q3",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "Madidi"
+      },
+      {
+        "id": "tw-k6b5-q4",
+        "type": "type-answer",
+        "question": "Type \"It is morning (day has broken)\" in Twi",
+        "questionFr": "Écris « Le jour est levé » en twi",
+        "correctAnswer": "Ade akye",
+        "explain": "\"Ade akye\" = It is morning (day has broken).",
+        "explainFr": "« Ade akye » = Le jour est levé."
+      },
+      {
+        "id": "tw-k6b5-q5",
+        "type": "type-answer",
+        "question": "Type \"Night\" in Twi",
+        "questionFr": "Écris « Nuit » en twi",
+        "correctAnswer": "Anadwo",
+        "explain": "\"Anadwo\" = Night.",
+        "explainFr": "« Anadwo » = Nuit."
+      },
+      {
+        "id": "tw-k6b5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Wonnidii? Bra bɛdidi!\"",
+        "questionFr": "Fais ce que demande Ama : « Wonnidii? Bra bɛdidi! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten yet? Come and eat!",
+        "explainFr": "Pas encore mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wonnidii? Bra bɛdidi!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k6b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Hyɛ\" mean?",
+        "questionFr": "Que veut dire « Hyɛ » ?",
+        "correctAnswer": "Put on, wear",
+        "options": [
+          "Fetch water",
+          "Sweep",
+          "Put on, wear",
+          "Bathe"
+        ],
+        "correctAnswerFr": "Mettre (un vêtement)",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Balayer",
+          "Mettre (un vêtement)",
+          "Se laver"
+        ],
+        "explain": "\"Hyɛ\" = Put on, wear.",
+        "explainFr": "« Hyɛ » = Mettre (un vêtement)."
+      },
+      {
+        "id": "tw-k6b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is morning (day has broken)\" in Twi?",
+        "questionFr": "Comment dit-on « Le jour est levé » en twi ?",
+        "correctAnswer": "Ade akye",
+        "options": [
+          "Kanea",
+          "Ɔpon",
+          "Ade akye",
+          "Dum kanea no"
+        ],
+        "explain": "\"Ade akye\" = It is morning (day has broken).",
+        "explainFr": "« Ade akye » = Le jour est levé."
+      },
+      {
+        "id": "tw-k6b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Sɔre\" mean?",
+        "questionFr": "Que veut dire « Sɔre » ?",
+        "correctAnswer": "Wake up, get up",
+        "options": [
+          "Turn off the light",
+          "Open the door",
+          "Wake up, get up",
+          "Lamp, light"
+        ],
+        "correctAnswerFr": "Réveille-toi, lève-toi",
+        "optionsFr": [
+          "Éteins la lumière",
+          "Ouvre la porte",
+          "Réveille-toi, lève-toi",
+          "Lampe, lumière"
+        ],
+        "explain": "\"Sɔre\" = Wake up, get up.",
+        "explainFr": "« Sɔre » = Réveille-toi, lève-toi."
+      },
+      {
+        "id": "tw-k6b5-q10",
+        "type": "type-answer",
+        "question": "Type \"Bathe\" in Twi",
+        "questionFr": "Écris « Se laver » en twi",
+        "correctAnswer": "Guare",
+        "explain": "\"Guare\" = Bathe.",
+        "explainFr": "« Guare » = Se laver."
+      },
+      {
+        "id": "tw-k6b5-q11",
+        "type": "type-answer",
+        "question": "Type \"Sleep well\" in Twi",
+        "questionFr": "Écris « Dors bien » en twi",
+        "correctAnswer": "Da yie",
+        "explain": "\"Da yie\" = Sleep well.",
+        "explainFr": "« Da yie » = Dors bien."
+      },
+      {
+        "id": "tw-k6b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Bue ɔpon no\" mean?",
+        "questionFr": "Que veut dire « Bue ɔpon no » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "It is morning (day has broken)",
+          "Lamp, light",
+          "Open the door",
+          "Wake up, get up"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Le jour est levé",
+          "Lampe, lumière",
+          "Ouvre la porte",
+          "Réveille-toi, lève-toi"
+        ],
+        "explain": "\"Bue ɔpon no\" = Open the door.",
+        "explainFr": "« Bue ɔpon no » = Ouvre la porte."
+      },
+      {
+        "id": "tw-k6b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Close the door\" in Twi?",
+        "questionFr": "Comment dit-on « Ferme la porte » en twi ?",
+        "correctAnswer": "To ɔpon no mu",
+        "options": [
+          "To ɔpon no mu",
+          "Da yie",
+          "Ɔkyena bio",
+          "Daeɛ"
+        ],
+        "explain": "\"To ɔpon no mu\" = Close the door.",
+        "explainFr": "« To ɔpon no mu » = Ferme la porte."
+      },
+      {
+        "id": "tw-k6b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai mangé » en twi ?",
+        "correctAnswer": "Madidi",
+        "options": [
+          "Madidi",
+          "Mennidii",
+          "Da",
+          "Mesi fie"
+        ],
+        "explain": "\"Madidi\" = I have eaten.",
+        "explainFr": "« Madidi » = J'ai mangé."
+      },
+      {
+        "id": "tw-k6b5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Pra\" mean?",
+        "questionFr": "Que veut dire « Pra » ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "Bathe",
+          "Sweep",
+          "Fetch water",
+          "Put on, wear"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Se laver",
+          "Balayer",
+          "Puiser de l'eau",
+          "Mettre (un vêtement)"
+        ],
+        "explain": "\"Pra\" = Sweep.",
+        "explainFr": "« Pra » = Balayer."
+      },
+      {
+        "id": "tw-k6b5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Kɔsaa nsuo bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Kɔsaa nsuo bra. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Saa nsuo\" = fetch water: bring the water.",
+        "explainFr": "« Saa nsuo » = puiser de l'eau : apporte l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kɔsaa nsuo bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k6b5-q17",
+        "type": "multiple-choice",
+        "question": "Ama asks you to do something. Tap it in her room.",
+        "questionFr": "Ama te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "It is morning: put out the lamp.",
+        "explainFr": "Le jour s'est levé : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ade akye. Dum kanea no."
+        }
+      },
+      {
+        "id": "tw-k6b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want to sleep\" in Twi?",
+        "questionFr": "Comment dit-on « Je veux dormir » en twi ?",
+        "correctAnswer": "Mepɛ sɛ meda",
+        "options": [
+          "Mepɛ sɛ meda",
+          "Madidi",
+          "Mesi fie",
+          "Wodidi?"
+        ],
+        "explain": "\"Mepɛ sɛ meda\" = I want to sleep.",
+        "explainFr": "« Mepɛ sɛ meda » = Je veux dormir."
+      },
+      {
+        "id": "tw-k6b5-q19",
+        "type": "multiple-choice",
+        "question": "Ama asks you to do something. Tap it in her room.",
+        "questionFr": "Ama te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Close the door for the night.",
+        "explainFr": "Ferme la porte pour la nuit.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "To ɔpon no mu."
+        }
+      },
+      {
+        "id": "tw-k6b5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep, lie down\" in Twi?",
+        "questionFr": "Comment dit-on « Dormir, se coucher » en twi ?",
+        "correctAnswer": "Da",
+        "options": [
+          "Mennidii",
+          "Wodidi?",
+          "Da",
+          "Madidi"
+        ],
+        "explain": "\"Da\" = Sleep, lie down.",
+        "explainFr": "« Da » = Dormir, se coucher."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6b-6",
+    "stageId": "twi-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day in Ama's house",
+    "titleFr": "Une journée chez Ama",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6b6-q1",
+        "type": "multiple-choice",
+        "question": "Ama asks you to do something. Tap it in her room.",
+        "questionFr": "Ama te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Morning: lamp off.",
+        "explainFr": "Le matin : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ama, sɔre! Dum kanea no."
+        }
+      },
+      {
+        "id": "tw-k6b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am back home\" in Twi?",
+        "questionFr": "Comment dit-on « Je suis rentré » en twi ?",
+        "correctAnswer": "Mesi fie",
+        "options": [
+          "Mesi fie",
+          "Mepɛ sɛ meda",
+          "Da",
+          "Mennidii"
+        ],
+        "explain": "\"Mesi fie\" = I am back home.",
+        "explainFr": "« Mesi fie » = Je suis rentré."
+      },
+      {
+        "id": "tw-k6b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mennidii\" mean?",
+        "questionFr": "Que veut dire « Mennidii » ?",
+        "correctAnswer": "I have not eaten",
+        "options": [
+          "I have not eaten",
+          "Sleep, lie down",
+          "I want to sleep",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "Je n'ai pas mangé",
+        "optionsFr": [
+          "Je n'ai pas mangé",
+          "Dormir, se coucher",
+          "Je veux dormir",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"Mennidii\" = I have not eaten.",
+        "explainFr": "« Mennidii » = Je n'ai pas mangé."
+      },
+      {
+        "id": "tw-k6b6-q4",
+        "type": "multiple-choice",
+        "question": "Ama asks you to do something. Tap it in her room.",
+        "questionFr": "Ama te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door.",
+        "explainFr": "Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Bue ɔpon no."
+        }
+      },
+      {
+        "id": "tw-k6b6-q5",
+        "type": "type-answer",
+        "question": "Type \"Brush your teeth\" in Twi",
+        "questionFr": "Écris « Brosse-toi les dents » en twi",
+        "correctAnswer": "Twitwi wo se",
+        "explain": "\"Twitwi wo se\" = Brush your teeth.",
+        "explainFr": "« Twitwi wo se » = Brosse-toi les dents."
+      },
+      {
+        "id": "tw-k6b6-q6",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Twi",
+        "questionFr": "Écris « As-tu mangé ? » en twi",
+        "correctAnswer": "Wodidi",
+        "explain": "\"Wodidi?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Wodidi ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "tw-k6b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Kɔsaa nsuo bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Kɔsaa nsuo bra. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kɔsaa nsuo bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k6b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Brush your teeth\" in Twi?",
+        "questionFr": "Comment dit-on « Brosse-toi les dents » en twi ?",
+        "correctAnswer": "Twitwi wo se",
+        "options": [
+          "Saa nsuo",
+          "Guare",
+          "Twitwi wo se",
+          "Adwuma"
+        ],
+        "explain": "\"Twitwi wo se\" = Brush your teeth.",
+        "explainFr": "« Twitwi wo se » = Brosse-toi les dents."
+      },
+      {
+        "id": "tw-k6b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Pra\" mean?",
+        "questionFr": "Que veut dire « Pra » ?",
+        "correctAnswer": "Sweep",
+        "options": [
+          "Bathe",
+          "Sweep",
+          "Fetch water",
+          "Put on, wear"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Se laver",
+          "Balayer",
+          "Puiser de l'eau",
+          "Mettre (un vêtement)"
+        ],
+        "explain": "\"Pra\" = Sweep.",
+        "explainFr": "« Pra » = Balayer."
+      },
+      {
+        "id": "tw-k6b6-q10",
+        "type": "multiple-choice",
+        "question": "After school: \"Wodidi?\" You have not eaten. You say:",
+        "questionFr": "Après l'école : « Wodidi ? » Tu n'as pas mangé. Tu dis :",
+        "correctAnswer": "Daabi, mennidii",
+        "options": [
+          "Daabi, mennidii",
+          "Aane, madidi",
+          "Mamee",
+          "Da yie"
+        ]
+      },
+      {
+        "id": "tw-k6b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is morning (day has broken)\" in Twi?",
+        "questionFr": "Comment dit-on « Le jour est levé » en twi ?",
+        "correctAnswer": "Ade akye",
+        "options": [
+          "Kanea",
+          "Ɔpon",
+          "Ade akye",
+          "Dum kanea no"
+        ],
+        "explain": "\"Ade akye\" = It is morning (day has broken).",
+        "explainFr": "« Ade akye » = Le jour est levé."
+      },
+      {
+        "id": "tw-k6b6-q12",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "Madidi"
+      },
+      {
+        "id": "tw-k6b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Bra bɛdidi!\"",
+        "questionFr": "Fais ce que demande Ama : « Bra bɛdidi! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Come and eat.",
+        "explainFr": "Viens manger.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bra bɛdidi!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k6b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep, lie down\" in Twi?",
+        "questionFr": "Comment dit-on « Dormir, se coucher » en twi ?",
+        "correctAnswer": "Da",
+        "options": [
+          "Mennidii",
+          "Wodidi?",
+          "Da",
+          "Madidi"
+        ],
+        "explain": "\"Da\" = Sleep, lie down.",
+        "explainFr": "« Da » = Dormir, se coucher."
+      },
+      {
+        "id": "tw-k6b6-q15",
+        "type": "type-answer",
+        "question": "Type \"Night\" in Twi",
+        "questionFr": "Écris « Nuit » en twi",
+        "correctAnswer": "Anadwo",
+        "explain": "\"Anadwo\" = Night.",
+        "explainFr": "« Anadwo » = Nuit."
+      },
+      {
+        "id": "tw-k6b6-q16",
+        "type": "multiple-choice",
+        "question": "Ama asks you to do something. Tap it in her room.",
+        "questionFr": "Ama te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Anadwo. To ɔpon no mu."
+        }
+      },
+      {
+        "id": "tw-k6b6-q17",
+        "type": "type-answer",
+        "question": "Type \"It is morning (day has broken)\" in Twi",
+        "questionFr": "Écris « Le jour est levé » en twi",
+        "correctAnswer": "Ade akye",
+        "explain": "\"Ade akye\" = It is morning (day has broken).",
+        "explainFr": "« Ade akye » = Le jour est levé."
+      },
+      {
+        "id": "tw-k6b6-q18",
+        "type": "type-answer",
+        "question": "Type \"Sleep well\" in Twi",
+        "questionFr": "Écris « Dors bien » en twi",
+        "correctAnswer": "Da yie",
+        "explain": "\"Da yie\" = Sleep well.",
+        "explainFr": "« Da yie » = Dors bien."
+      },
+      {
+        "id": "tw-k6b6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have not eaten\" in Twi?",
+        "questionFr": "Comment dit-on « Je n'ai pas mangé » en twi ?",
+        "correctAnswer": "Mennidii",
+        "options": [
+          "Mesi fie",
+          "Wodidi?",
+          "Da",
+          "Mennidii"
+        ],
+        "explain": "\"Mennidii\" = I have not eaten.",
+        "explainFr": "« Mennidii » = Je n'ai pas mangé."
+      },
+      {
+        "id": "tw-k6b6-q20",
+        "type": "type-answer",
+        "question": "Type \"Lamp, light\" in Twi",
+        "questionFr": "Écris « Lampe, lumière » en twi",
+        "correctAnswer": "Kanea",
+        "explain": "\"Kanea\" = Lamp, light.",
+        "explainFr": "« Kanea » = Lampe, lumière."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6b-7",
+    "stageId": "twi-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The routine test",
+    "titleFr": "L'épreuve de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6b7-q1",
+        "type": "multiple-choice",
+        "question": "The routine test. Put the day in order: wake up, bathe, eat, sleep.",
+        "questionFr": "L'épreuve de la routine. Mets la journée dans l'ordre : réveil, toilette, repas, sommeil.",
+        "correctAnswer": "Sɔre, guare, di, da",
+        "options": [
+          "Sɔre, guare, di, da",
+          "Da, di, guare, sɔre",
+          "Di, da, sɔre, guare",
+          "Guare, da, sɔre, di"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kyerɛ me wo da mu nneɛma."
+        }
+      },
+      {
+        "id": "tw-k6b7-m1",
+        "type": "type-answer",
+        "question": "Type \"It is morning (day has broken)\" in Twi",
+        "questionFr": "Écris « Le jour est levé » en twi",
+        "correctAnswer": "Ade akye",
+        "explain": "\"Ade akye\" = It is morning (day has broken).",
+        "explainFr": "« Ade akye » = Le jour est levé."
+      },
+      {
+        "id": "tw-k6b7-m2",
+        "type": "type-answer",
+        "question": "Type \"Sleep well\" in Twi",
+        "questionFr": "Écris « Dors bien » en twi",
+        "correctAnswer": "Da yie",
+        "explain": "\"Da yie\" = Sleep well.",
+        "explainFr": "« Da yie » = Dors bien."
+      },
+      {
+        "id": "tw-k6b7-m3",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which word?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quel mot ?",
+        "correctAnswer": "Hyɛ",
+        "options": [
+          "Hyɛ",
+          "Pra",
+          "Guare",
+          "Di"
+        ]
+      },
+      {
+        "id": "tw-k6b7-m4",
+        "type": "multiple-choice",
+        "question": "Ama asks you to do something. Tap it in her room.",
+        "questionFr": "Ama te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Anadwo. To ɔpon no mu."
+        }
+      },
+      {
+        "id": "tw-k6b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn on the light\" in Twi?",
+        "questionFr": "Comment dit-on « Allume la lumière » en twi ?",
+        "correctAnswer": "Sɔ kanea no",
+        "options": [
+          "Ɔkyena bio",
+          "Daeɛ",
+          "Sɔ kanea no",
+          "To ɔpon no mu"
+        ],
+        "explain": "\"Sɔ kanea no\" = Turn on the light.",
+        "explainFr": "« Sɔ kanea no » = Allume la lumière."
+      },
+      {
+        "id": "tw-k6b7-m6",
+        "type": "multiple-choice",
+        "question": "\"Ɔkyena bio!\" means ...?",
+        "questionFr": "« Ɔkyena bio ! » veut dire ... ?",
+        "correctAnswer": "Until tomorrow",
+        "options": [
+          "Until tomorrow",
+          "Good morning",
+          "Welcome",
+          "Well done"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "À demain",
+          "Bonjour",
+          "Bienvenue",
+          "Bravo"
+        ]
+      },
+      {
+        "id": "tw-k6b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Hyɛ\" mean?",
+        "questionFr": "Que veut dire « Hyɛ » ?",
+        "correctAnswer": "Put on, wear",
+        "options": [
+          "Fetch water",
+          "Sweep",
+          "Put on, wear",
+          "Bathe"
+        ],
+        "correctAnswerFr": "Mettre (un vêtement)",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Balayer",
+          "Mettre (un vêtement)",
+          "Se laver"
+        ],
+        "explain": "\"Hyɛ\" = Put on, wear.",
+        "explainFr": "« Hyɛ » = Mettre (un vêtement)."
+      },
+      {
+        "id": "tw-k6b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Twi?",
+        "questionFr": "Comment dit-on « Travail, corvée » en twi ?",
+        "correctAnswer": "Adwuma",
+        "options": [
+          "Hyɛ",
+          "Guare",
+          "Adwuma",
+          "Twitwi wo se"
+        ],
+        "explain": "\"Adwuma\" = Work, chore.",
+        "explainFr": "« Adwuma » = Travail, corvée."
+      },
+      {
+        "id": "tw-k6b7-m9",
+        "type": "type-answer",
+        "question": "Say \"wake up\".",
+        "questionFr": "Dis « réveille-toi ».",
+        "correctAnswer": "Sɔre"
+      },
+      {
+        "id": "tw-k6b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want to sleep\" in Twi?",
+        "questionFr": "Comment dit-on « Je veux dormir » en twi ?",
+        "correctAnswer": "Mepɛ sɛ meda",
+        "options": [
+          "Mepɛ sɛ meda",
+          "Madidi",
+          "Mesi fie",
+          "Wodidi?"
+        ],
+        "explain": "\"Mepɛ sɛ meda\" = I want to sleep.",
+        "explainFr": "« Mepɛ sɛ meda » = Je veux dormir."
+      },
+      {
+        "id": "tw-k6b7-m11",
+        "type": "type-answer",
+        "question": "Type \"I have not eaten\" in Twi",
+        "questionFr": "Écris « Je n'ai pas mangé » en twi",
+        "correctAnswer": "Mennidii",
+        "explain": "\"Mennidii\" = I have not eaten.",
+        "explainFr": "« Mennidii » = Je n'ai pas mangé."
+      },
+      {
+        "id": "tw-k6b7-m12",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Kɔsaa nsuo bra.\"",
+        "questionFr": "Fais ce que demande Ama : « Kɔsaa nsuo bra. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kɔsaa nsuo bra.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k6b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Da\" mean?",
+        "questionFr": "Que veut dire « Da » ?",
+        "correctAnswer": "Sleep, lie down",
+        "options": [
+          "I want to sleep",
+          "Sleep, lie down",
+          "I have not eaten",
+          "I am back home"
+        ],
+        "correctAnswerFr": "Dormir, se coucher",
+        "optionsFr": [
+          "Je veux dormir",
+          "Dormir, se coucher",
+          "Je n'ai pas mangé",
+          "Je suis rentré"
+        ],
+        "explain": "\"Da\" = Sleep, lie down.",
+        "explainFr": "« Da » = Dormir, se coucher."
+      },
+      {
+        "id": "tw-k6b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Da yie\" mean?",
+        "questionFr": "Que veut dire « Da yie » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Dream",
+          "Night",
+          "Sleep well",
+          "Until tomorrow"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Rêve",
+          "Nuit",
+          "Dors bien",
+          "À demain"
+        ],
+        "explain": "\"Da yie\" = Sleep well.",
+        "explainFr": "« Da yie » = Dors bien."
+      },
+      {
+        "id": "tw-k6b7-m15",
+        "type": "type-answer",
+        "question": "Type \"Wake up, get up\" in Twi",
+        "questionFr": "Écris « Réveille-toi, lève-toi » en twi",
+        "correctAnswer": "Sɔre",
+        "explain": "\"Sɔre\" = Wake up, get up.",
+        "explainFr": "« Sɔre » = Réveille-toi, lève-toi."
+      },
+      {
+        "id": "tw-k6b7-m16",
+        "type": "multiple-choice",
+        "question": "Ama yawns: \"Mabrɛ, mepɛ sɛ meda.\" What does she want?",
+        "questionFr": "Ama bâille : « Mabrɛ, mepɛ sɛ meda. » Que veut-elle ?",
+        "correctAnswer": "To sleep",
+        "options": [
+          "To sleep",
+          "To eat",
+          "To dance",
+          "To shop"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Dormir",
+          "Manger",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "tw-k6b7-m17",
+        "type": "type-answer",
+        "question": "Type \"Sweep\" in Twi",
+        "questionFr": "Écris « Balayer » en twi",
+        "correctAnswer": "Pra",
+        "explain": "\"Pra\" = Sweep.",
+        "explainFr": "« Pra » = Balayer."
+      },
+      {
+        "id": "tw-k6b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Bue ɔpon no\" mean?",
+        "questionFr": "Que veut dire « Bue ɔpon no » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "It is morning (day has broken)",
+          "Lamp, light",
+          "Open the door",
+          "Wake up, get up"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Le jour est levé",
+          "Lampe, lumière",
+          "Ouvre la porte",
+          "Réveille-toi, lève-toi"
+        ],
+        "explain": "\"Bue ɔpon no\" = Open the door.",
+        "explainFr": "« Bue ɔpon no » = Ouvre la porte."
+      },
+      {
+        "id": "tw-k6b7-q20",
+        "type": "multiple-choice",
+        "question": "Maame: \"Wotete wo ho yie!\" What does she say?",
+        "questionFr": "Maame : « Wotete wo ho yie ! » Que dit-elle ?",
+        "correctAnswer": "You look after yourself well!",
+        "options": [
+          "You look after yourself well!",
+          "You are dirty!",
+          "You are late!",
+          "Go to sleep!"
+        ],
+        "correctAnswerFr": "Tu prends bien soin de toi !",
+        "optionsFr": [
+          "Tu prends bien soin de toi !",
+          "Tu es sale !",
+          "Tu es en retard !",
+          "Va dormir !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Wotete wo ho yie!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k6c-1",
+    "stageId": "twi-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Dan mu, abɔnten: inside and outside",
+    "titleFr": "Dan mu, abɔnten : dedans et dehors",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6c1-q1",
+        "type": "multiple-choice",
+        "question": "An Akan compound house has rooms around an open middle. What is the middle called?",
+        "questionFr": "Une maison akan a des pièces autour d'un espace ouvert. Comment s'appelle-t-il ?",
+        "correctAnswer": "Adiwo",
+        "options": [
+          "Adiwo",
+          "Mpa",
+          "Ɔpon",
+          "Kanea"
+        ]
+      },
+      {
+        "id": "tw-k6c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Fie\" mean?",
+        "questionFr": "Que veut dire « Fie » ?",
+        "correctAnswer": "House, home",
+        "options": [
+          "Room, building",
+          "Bed",
+          "Yard, compound",
+          "House, home"
+        ],
+        "correctAnswerFr": "Maison",
+        "optionsFr": [
+          "Pièce, bâtiment",
+          "Lit",
+          "Cour",
+          "Maison"
+        ],
+        "explain": "\"Fie\" = House, home.",
+        "explainFr": "« Fie » = Maison."
+      },
+      {
+        "id": "tw-k6c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dan mu\" mean?",
+        "questionFr": "Que veut dire « Dan mu » ?",
+        "correctAnswer": "Inside the room",
+        "options": [
+          "House, home",
+          "Outside",
+          "Inside the room",
+          "Bed"
+        ],
+        "correctAnswerFr": "Dans la pièce",
+        "optionsFr": [
+          "Maison",
+          "Dehors",
+          "Dans la pièce",
+          "Lit"
+        ],
+        "explain": "\"Dan mu\" = Inside the room.",
+        "explainFr": "« Dan mu » = Dans la pièce."
+      },
+      {
+        "id": "tw-k6c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Abɔnten\" mean?",
+        "questionFr": "Que veut dire « Abɔnten » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Bed",
+          "Outside",
+          "Yard, compound",
+          "Inside the room"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Lit",
+          "Dehors",
+          "Cour",
+          "Dans la pièce"
+        ],
+        "explain": "\"Abɔnten\" = Outside.",
+        "explainFr": "« Abɔnten » = Dehors."
+      },
+      {
+        "id": "tw-k6c1-q5",
+        "type": "multiple-choice",
+        "question": "It is raining. Maame: \"Bra dan mu!\" Where should you go?",
+        "questionFr": "Il pleut. Maame : « Bra dan mu ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "tw-k6c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Adiwo\" mean?",
+        "questionFr": "Que veut dire « Adiwo » ?",
+        "correctAnswer": "Yard, compound",
+        "options": [
+          "Bed",
+          "Yard, compound",
+          "Inside the room",
+          "Outside"
+        ],
+        "correctAnswerFr": "Cour",
+        "optionsFr": [
+          "Lit",
+          "Cour",
+          "Dans la pièce",
+          "Dehors"
+        ],
+        "explain": "\"Adiwo\" = the open yard in the middle of an Akan compound house.",
+        "explainFr": "« Adiwo » = la cour au milieu d'une maison akan."
+      },
+      {
+        "id": "tw-k6c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛdan\" mean?",
+        "questionFr": "Que veut dire « Ɛdan » ?",
+        "correctAnswer": "Room, building",
+        "options": [
+          "Outside",
+          "Bed",
+          "House, home",
+          "Room, building"
+        ],
+        "correctAnswerFr": "Pièce, bâtiment",
+        "optionsFr": [
+          "Dehors",
+          "Lit",
+          "Maison",
+          "Pièce, bâtiment"
+        ],
+        "explain": "\"Ɛdan\" = Room, building.",
+        "explainFr": "« Ɛdan » = Pièce, bâtiment."
+      },
+      {
+        "id": "tw-k6c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mpa\" mean?",
+        "questionFr": "Que veut dire « Mpa » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Yard, compound",
+          "Bed",
+          "House, home",
+          "Room, building"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Cour",
+          "Lit",
+          "Maison",
+          "Pièce, bâtiment"
+        ],
+        "explain": "\"Mpa\" = Bed.",
+        "explainFr": "« Mpa » = Lit."
+      },
+      {
+        "id": "tw-k6c1-q9",
+        "type": "multiple-choice",
+        "question": "The children play ... (outside)",
+        "questionFr": "Les enfants jouent ... (dehors)",
+        "correctAnswer": "Abɔnten",
+        "options": [
+          "Abɔnten",
+          "Dan mu",
+          "Mpa so",
+          "Kuku mu"
+        ]
+      },
+      {
+        "id": "tw-k6c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Twi?",
+        "questionFr": "Comment dit-on « Lit » en twi ?",
+        "correctAnswer": "Mpa",
+        "options": [
+          "Mpa",
+          "Abɔnten",
+          "Fie",
+          "Dan mu"
+        ],
+        "explain": "\"Mpa\" = Bed.",
+        "explainFr": "« Mpa » = Lit."
+      },
+      {
+        "id": "tw-k6c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Twi?",
+        "questionFr": "Comment dit-on « Dehors » en twi ?",
+        "correctAnswer": "Abɔnten",
+        "options": [
+          "Dan mu",
+          "Abɔnten",
+          "Fie",
+          "Adiwo"
+        ],
+        "explain": "\"Abɔnten\" = Outside.",
+        "explainFr": "« Abɔnten » = Dehors."
+      },
+      {
+        "id": "tw-k6c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"House, home\" in Twi?",
+        "questionFr": "Comment dit-on « Maison » en twi ?",
+        "correctAnswer": "Fie",
+        "options": [
+          "Abɔnten",
+          "Dan mu",
+          "Ɛdan",
+          "Fie"
+        ],
+        "explain": "\"Fie\" = House, home.",
+        "explainFr": "« Fie » = Maison."
+      },
+      {
+        "id": "tw-k6c1-q13",
+        "type": "multiple-choice",
+        "question": "Ama asks you to do something. Tap it in her room.",
+        "questionFr": "Ama te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Di agorɔ\" = play: open the door and go out.",
+        "explainFr": "« Di agorɔ » = jouer : ouvre la porte et sors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Kɔ abɔnten kɔ di agorɔ. Bue ɔpon no."
+        }
+      },
+      {
+        "id": "tw-k6c1-q14",
+        "type": "type-answer",
+        "question": "Type \"House, home\" in Twi",
+        "questionFr": "Écris « Maison » en twi",
+        "correctAnswer": "Fie",
+        "explain": "\"Fie\" = House, home.",
+        "explainFr": "« Fie » = Maison."
+      },
+      {
+        "id": "tw-k6c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Room, building\" in Twi?",
+        "questionFr": "Comment dit-on « Pièce, bâtiment » en twi ?",
+        "correctAnswer": "Ɛdan",
+        "options": [
+          "Abɔnten",
+          "Dan mu",
+          "Adiwo",
+          "Ɛdan"
+        ],
+        "explain": "\"Ɛdan\" = Room, building.",
+        "explainFr": "« Ɛdan » = Pièce, bâtiment."
+      },
+      {
+        "id": "tw-k6c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside the room\" in Twi?",
+        "questionFr": "Comment dit-on « Dans la pièce » en twi ?",
+        "correctAnswer": "Dan mu",
+        "options": [
+          "Mpa",
+          "Abɔnten",
+          "Dan mu",
+          "Adiwo"
+        ],
+        "explain": "\"Dan mu\" = Inside the room.",
+        "explainFr": "« Dan mu » = Dans la pièce."
+      },
+      {
+        "id": "tw-k6c1-q17",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Mpa so",
+        "options": [
+          "Mpa so",
+          "Kuku mu",
+          "Gua so",
+          "Gya mu"
+        ],
+        "explain": "\"Mpa so\" = on the bed.",
+        "explainFr": "« Mpa so » = sur le lit."
+      },
+      {
+        "id": "tw-k6c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yard, compound\" in Twi?",
+        "questionFr": "Comment dit-on « Cour » en twi ?",
+        "correctAnswer": "Adiwo",
+        "options": [
+          "Adiwo",
+          "Abɔnten",
+          "Dan mu",
+          "Mpa"
+        ],
+        "explain": "\"Adiwo\" = the open yard in the middle of an Akan compound house.",
+        "explainFr": "« Adiwo » = la cour au milieu d'une maison akan."
+      },
+      {
+        "id": "tw-k6c1-q19",
+        "type": "type-answer",
+        "question": "Type \"Inside the room\" in Twi",
+        "questionFr": "Écris « Dans la pièce » en twi",
+        "correctAnswer": "Dan mu",
+        "explain": "\"Dan mu\" = Inside the room.",
+        "explainFr": "« Dan mu » = Dans la pièce."
+      },
+      {
+        "id": "tw-k6c1-q20",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Twi",
+        "questionFr": "Écris « Dehors » en twi",
+        "correctAnswer": "Abɔnten",
+        "explain": "\"Abɔnten\" = Outside.",
+        "explainFr": "« Abɔnten » = Dehors."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6c-2",
+    "stageId": "twi-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Akonnwa, ɛpono: furniture",
+    "titleFr": "Akonnwa, ɛpono : les meubles",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Akonnwa\" mean?",
+        "questionFr": "Que veut dire « Akonnwa » ?",
+        "correctAnswer": "Chair, stool",
+        "options": [
+          "Table",
+          "Basket",
+          "The Golden Stool",
+          "Chair, stool"
+        ],
+        "correctAnswerFr": "Chaise, tabouret",
+        "optionsFr": [
+          "Table",
+          "Panier",
+          "Le Tabouret d'or",
+          "Chaise, tabouret"
+        ],
+        "explain": "\"Akonnwa\" = stool; the Golden Stool (Sika Dwa) holds the soul of the Asante nation.",
+        "explainFr": "« Akonnwa » = tabouret ; le Tabouret d'or (Sika Dwa) porte l'âme de la nation ashanti."
+      },
+      {
+        "id": "tw-k6c2-q2",
+        "type": "multiple-choice",
+        "question": "Which stool is sacred to the Asante and must never touch the ground?",
+        "questionFr": "Quel tabouret est sacré pour les Ashanti et ne doit jamais toucher le sol ?",
+        "correctAnswer": "Sika Dwa",
+        "options": [
+          "Sika Dwa",
+          "Akonnwa",
+          "Ɛpono",
+          "Kɛntɛn"
+        ]
+      },
+      {
+        "id": "tw-k6c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛpono\" mean?",
+        "questionFr": "Que veut dire « Ɛpono » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Table",
+          "Bowl, dish",
+          "Window",
+          "Chair, stool"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Table",
+          "Bol, plat",
+          "Fenêtre",
+          "Chaise, tabouret"
+        ],
+        "explain": "\"Ɛpono\" = Table.",
+        "explainFr": "« Ɛpono » = Table."
+      },
+      {
+        "id": "tw-k6c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kɛntɛn\" mean?",
+        "questionFr": "Que veut dire « Kɛntɛn » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Basket",
+          "The Golden Stool",
+          "Bowl, dish",
+          "Table"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Panier",
+          "Le Tabouret d'or",
+          "Bol, plat",
+          "Table"
+        ],
+        "explain": "\"Kɛntɛn\" = Basket.",
+        "explainFr": "« Kɛntɛn » = Panier."
+      },
+      {
+        "id": "tw-k6c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mfɛnsere\" mean?",
+        "questionFr": "Que veut dire « Mfɛnsere » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Bowl, dish",
+          "Chair, stool",
+          "Table",
+          "Window"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Bol, plat",
+          "Chaise, tabouret",
+          "Table",
+          "Fenêtre"
+        ],
+        "explain": "\"Mfɛnsere\" = Window.",
+        "explainFr": "« Mfɛnsere » = Fenêtre."
+      },
+      {
+        "id": "tw-k6c2-q6",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To samina no ɛpono no so.\"",
+        "questionFr": "Fais ce que dit Ama : « To samina no ɛpono no so. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "Soap on the table.",
+        "explainFr": "Le savon sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "To samina no ɛpono no so.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kyɛnsee\" mean?",
+        "questionFr": "Que veut dire « Kyɛnsee » ?",
+        "correctAnswer": "Bowl, dish",
+        "options": [
+          "The Golden Stool",
+          "Table",
+          "Bowl, dish",
+          "Basket"
+        ],
+        "correctAnswerFr": "Bol, plat",
+        "optionsFr": [
+          "Le Tabouret d'or",
+          "Table",
+          "Bol, plat",
+          "Panier"
+        ],
+        "explain": "\"Kyɛnsee\" = Bowl, dish.",
+        "explainFr": "« Kyɛnsee » = Bol, plat."
+      },
+      {
+        "id": "tw-k6c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sika Dwa\" mean?",
+        "questionFr": "Que veut dire « Sika Dwa » ?",
+        "correctAnswer": "The Golden Stool",
+        "options": [
+          "Chair, stool",
+          "Table",
+          "The Golden Stool",
+          "Bowl, dish"
+        ],
+        "correctAnswerFr": "Le Tabouret d'or",
+        "optionsFr": [
+          "Chaise, tabouret",
+          "Table",
+          "Le Tabouret d'or",
+          "Bol, plat"
+        ],
+        "explain": "\"Sika Dwa\" = The Golden Stool.",
+        "explainFr": "« Sika Dwa » = Le Tabouret d'or."
+      },
+      {
+        "id": "tw-k6c2-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Twi?",
+        "questionFr": "Comment dit-on « Table » en twi ?",
+        "correctAnswer": "Ɛpono",
+        "options": [
+          "Ɛpono",
+          "Mfɛnsere",
+          "Kyɛnsee",
+          "Kɛntɛn"
+        ],
+        "explain": "\"Ɛpono\" = Table.",
+        "explainFr": "« Ɛpono » = Table."
+      },
+      {
+        "id": "tw-k6c2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To paanoo no kɛntɛn no mu.\"",
+        "questionFr": "Fais ce que dit Ama : « To paanoo no kɛntɛn no mu. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "Bread in the basket.",
+        "explainFr": "Le pain dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "To paanoo no kɛntɛn no mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6c2-q11",
+        "type": "type-answer",
+        "question": "Type \"Chair, stool\" in Twi",
+        "questionFr": "Écris « Chaise, tabouret » en twi",
+        "correctAnswer": "Akonnwa",
+        "explain": "\"Akonnwa\" = stool; the Golden Stool (Sika Dwa) holds the soul of the Asante nation.",
+        "explainFr": "« Akonnwa » = tabouret ; le Tabouret d'or (Sika Dwa) porte l'âme de la nation ashanti."
+      },
+      {
+        "id": "tw-k6c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Twi?",
+        "questionFr": "Comment dit-on « Fenêtre » en twi ?",
+        "correctAnswer": "Mfɛnsere",
+        "options": [
+          "Akonnwa",
+          "Mfɛnsere",
+          "Kyɛnsee",
+          "Sika Dwa"
+        ],
+        "explain": "\"Mfɛnsere\" = Window.",
+        "explainFr": "« Mfɛnsere » = Fenêtre."
+      },
+      {
+        "id": "tw-k6c2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Twi?",
+        "questionFr": "Comment dit-on « Panier » en twi ?",
+        "correctAnswer": "Kɛntɛn",
+        "options": [
+          "Sika Dwa",
+          "Ɛpono",
+          "Mfɛnsere",
+          "Kɛntɛn"
+        ],
+        "explain": "\"Kɛntɛn\" = Basket.",
+        "explainFr": "« Kɛntɛn » = Panier."
+      },
+      {
+        "id": "tw-k6c2-q14",
+        "type": "multiple-choice",
+        "question": "Ama looks out to see the rain. What does she open?",
+        "questionFr": "Ama regarde dehors la pluie. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Mfɛnsere",
+        "options": [
+          "Mfɛnsere",
+          "Kuku",
+          "Mpa",
+          "Akonnwa"
+        ]
+      },
+      {
+        "id": "tw-k6c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bowl, dish\" in Twi?",
+        "questionFr": "Comment dit-on « Bol, plat » en twi ?",
+        "correctAnswer": "Kyɛnsee",
+        "options": [
+          "Mfɛnsere",
+          "Kyɛnsee",
+          "Akonnwa",
+          "Ɛpono"
+        ],
+        "explain": "\"Kyɛnsee\" = Bowl, dish.",
+        "explainFr": "« Kyɛnsee » = Bol, plat."
+      },
+      {
+        "id": "tw-k6c2-q16",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Twi",
+        "questionFr": "Écris « Panier » en twi",
+        "correctAnswer": "Kɛntɛn",
+        "explain": "\"Kɛntɛn\" = Basket.",
+        "explainFr": "« Kɛntɛn » = Panier."
+      },
+      {
+        "id": "tw-k6c2-q17",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Twi",
+        "questionFr": "Écris « Table » en twi",
+        "correctAnswer": "Ɛpono",
+        "explain": "\"Ɛpono\" = Table.",
+        "explainFr": "« Ɛpono » = Table."
+      },
+      {
+        "id": "tw-k6c2-q18",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"To ngo no akonnwa no ase.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « To ngo no akonnwa no ase. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "To ngo no akonnwa no ase.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair, stool\" in Twi?",
+        "questionFr": "Comment dit-on « Chaise, tabouret » en twi ?",
+        "correctAnswer": "Akonnwa",
+        "options": [
+          "Kɛntɛn",
+          "Akonnwa",
+          "Sika Dwa",
+          "Kyɛnsee"
+        ],
+        "explain": "\"Akonnwa\" = stool; the Golden Stool (Sika Dwa) holds the soul of the Asante nation.",
+        "explainFr": "« Akonnwa » = tabouret ; le Tabouret d'or (Sika Dwa) porte l'âme de la nation ashanti."
+      },
+      {
+        "id": "tw-k6c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"The Golden Stool\" in Twi?",
+        "questionFr": "Comment dit-on « Le Tabouret d'or » en twi ?",
+        "correctAnswer": "Sika Dwa",
+        "options": [
+          "Akonnwa",
+          "Mfɛnsere",
+          "Ɛpono",
+          "Sika Dwa"
+        ],
+        "explain": "\"Sika Dwa\" = The Golden Stool.",
+        "explainFr": "« Sika Dwa » = Le Tabouret d'or."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6c-3",
+    "stageId": "twi-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Abirekyie, akokɔ, ananse: animals",
+    "titleFr": "Abirekyie, akokɔ, ananse : les animaux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6c3-q1",
+        "type": "multiple-choice",
+        "question": "Which animal says \"baa\" in the yard?",
+        "questionFr": "Quel animal fait « bêê » dans la cour ?",
+        "correctAnswer": "Abirekyie",
+        "options": [
+          "Abirekyie",
+          "Akokɔ",
+          "Kraman",
+          "Agyinamoa"
+        ]
+      },
+      {
+        "id": "tw-k6c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Abirekyie\" mean?",
+        "questionFr": "Que veut dire « Abirekyie » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Cow",
+          "Dog",
+          "Spider",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Vache",
+          "Chien",
+          "Araignée",
+          "Chèvre"
+        ],
+        "explain": "\"Abirekyie\" = Goat.",
+        "explainFr": "« Abirekyie » = Chèvre."
+      },
+      {
+        "id": "tw-k6c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Akokɔ\" mean?",
+        "questionFr": "Que veut dire « Akokɔ » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Cat",
+          "Chicken",
+          "Goat",
+          "Dog"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Chat",
+          "Poule",
+          "Chèvre",
+          "Chien"
+        ],
+        "explain": "\"Akokɔ\" = Chicken.",
+        "explainFr": "« Akokɔ » = Poule."
+      },
+      {
+        "id": "tw-k6c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kraman\" mean?",
+        "questionFr": "Que veut dire « Kraman » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Cow",
+          "Dog"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Vache",
+          "Chien"
+        ],
+        "explain": "\"Kraman\" = Dog.",
+        "explainFr": "« Kraman » = Chien."
+      },
+      {
+        "id": "tw-k6c3-q5",
+        "type": "multiple-choice",
+        "question": "The akokɔ wakes everyone at dawn. What is it?",
+        "questionFr": "L'akokɔ réveille tout le monde à l'aube. Qu'est-ce que c'est ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Cat",
+          "Cow"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Chat",
+          "Vache"
+        ]
+      },
+      {
+        "id": "tw-k6c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Agyinamoa\" mean?",
+        "questionFr": "Que veut dire « Agyinamoa » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Spider",
+          "Dog",
+          "Cat",
+          "Cow"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Araignée",
+          "Chien",
+          "Chat",
+          "Vache"
+        ],
+        "explain": "\"Agyinamoa\" = Cat.",
+        "explainFr": "« Agyinamoa » = Chat."
+      },
+      {
+        "id": "tw-k6c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ananse\" mean?",
+        "questionFr": "Que veut dire « Ananse » ?",
+        "correctAnswer": "Spider",
+        "options": [
+          "Cat",
+          "Dog",
+          "Cow",
+          "Spider"
+        ],
+        "correctAnswerFr": "Araignée",
+        "optionsFr": [
+          "Chat",
+          "Chien",
+          "Vache",
+          "Araignée"
+        ],
+        "explain": "\"Ananse\" = spider, and Kwaku Ananse, the clever hero of Akan stories.",
+        "explainFr": "« Ananse » = araignée, et Kwaku Ananse, le héros rusé des contes akan."
+      },
+      {
+        "id": "tw-k6c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nantwie\" mean?",
+        "questionFr": "Que veut dire « Nantwie » ?",
+        "correctAnswer": "Cow",
+        "options": [
+          "Chicken",
+          "Cat",
+          "Cow",
+          "Goat"
+        ],
+        "correctAnswerFr": "Vache",
+        "optionsFr": [
+          "Poule",
+          "Chat",
+          "Vache",
+          "Chèvre"
+        ],
+        "explain": "\"Nantwie\" = Cow.",
+        "explainFr": "« Nantwie » = Vache."
+      },
+      {
+        "id": "tw-k6c3-q9",
+        "type": "multiple-choice",
+        "question": "Which animal is the hero of Akan folk tales?",
+        "questionFr": "Quel animal est le héros des contes akan ?",
+        "correctAnswer": "Ananse",
+        "options": [
+          "Ananse",
+          "Kraman",
+          "Nantwie",
+          "Abirekyie"
+        ]
+      },
+      {
+        "id": "tw-k6c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Spider\" in Twi?",
+        "questionFr": "Comment dit-on « Araignée » en twi ?",
+        "correctAnswer": "Ananse",
+        "options": [
+          "Abirekyie",
+          "Nantwie",
+          "Kraman",
+          "Ananse"
+        ],
+        "explain": "\"Ananse\" = spider, and Kwaku Ananse, the clever hero of Akan stories.",
+        "explainFr": "« Ananse » = araignée, et Kwaku Ananse, le héros rusé des contes akan."
+      },
+      {
+        "id": "tw-k6c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Twi",
+        "questionFr": "Écris « Chien » en twi",
+        "correctAnswer": "Kraman",
+        "explain": "\"Kraman\" = Dog.",
+        "explainFr": "« Kraman » = Chien."
+      },
+      {
+        "id": "tw-k6c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat\" in Twi?",
+        "questionFr": "Comment dit-on « Chèvre » en twi ?",
+        "correctAnswer": "Abirekyie",
+        "options": [
+          "Abirekyie",
+          "Ananse",
+          "Agyinamoa",
+          "Akokɔ"
+        ],
+        "explain": "\"Abirekyie\" = Goat.",
+        "explainFr": "« Abirekyie » = Chèvre."
+      },
+      {
+        "id": "tw-k6c3-q13",
+        "type": "multiple-choice",
+        "question": "The kraman guards the house. What is it?",
+        "questionFr": "Le kraman garde la maison. Qu'est-ce que c'est ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Cat",
+          "Spider",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chat",
+          "Araignée",
+          "Chèvre"
+        ]
+      },
+      {
+        "id": "tw-k6c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Twi?",
+        "questionFr": "Comment dit-on « Poule » en twi ?",
+        "correctAnswer": "Akokɔ",
+        "options": [
+          "Agyinamoa",
+          "Akokɔ",
+          "Abirekyie",
+          "Kraman"
+        ],
+        "explain": "\"Akokɔ\" = Chicken.",
+        "explainFr": "« Akokɔ » = Poule."
+      },
+      {
+        "id": "tw-k6c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Twi?",
+        "questionFr": "Comment dit-on « Chat » en twi ?",
+        "correctAnswer": "Agyinamoa",
+        "options": [
+          "Ananse",
+          "Kraman",
+          "Nantwie",
+          "Agyinamoa"
+        ],
+        "explain": "\"Agyinamoa\" = Cat.",
+        "explainFr": "« Agyinamoa » = Chat."
+      },
+      {
+        "id": "tw-k6c3-q16",
+        "type": "type-answer",
+        "question": "Type \"Chicken\" in Twi",
+        "questionFr": "Écris « Poule » en twi",
+        "correctAnswer": "Akokɔ",
+        "explain": "\"Akokɔ\" = Chicken.",
+        "explainFr": "« Akokɔ » = Poule."
+      },
+      {
+        "id": "tw-k6c3-q17",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Twi.",
+        "questionFr": "Écris « chat » en twi.",
+        "correctAnswer": "Agyinamoa"
+      },
+      {
+        "id": "tw-k6c3-q18",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Twi",
+        "questionFr": "Écris « Chèvre » en twi",
+        "correctAnswer": "Abirekyie",
+        "explain": "\"Abirekyie\" = Goat.",
+        "explainFr": "« Abirekyie » = Chèvre."
+      },
+      {
+        "id": "tw-k6c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cow\" in Twi?",
+        "questionFr": "Comment dit-on « Vache » en twi ?",
+        "correctAnswer": "Nantwie",
+        "options": [
+          "Nantwie",
+          "Agyinamoa",
+          "Abirekyie",
+          "Ananse"
+        ],
+        "explain": "\"Nantwie\" = Cow.",
+        "explainFr": "« Nantwie » = Vache."
+      },
+      {
+        "id": "tw-k6c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Twi?",
+        "questionFr": "Comment dit-on « Chien » en twi ?",
+        "correctAnswer": "Kraman",
+        "options": [
+          "Akokɔ",
+          "Abirekyie",
+          "Nantwie",
+          "Kraman"
+        ],
+        "explain": "\"Kraman\" = Dog.",
+        "explainFr": "« Kraman » = Chien."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6c-4",
+    "stageId": "twi-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ɛwɔ he? Where things are",
+    "titleFr": "Ɛwɔ he ? Où sont les choses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6c4-q1",
+        "type": "multiple-choice",
+        "question": "Maame: \"Me kɛntɛn wɔ he?\" It is on the table. What do you say?",
+        "questionFr": "Maame : « Me kɛntɛn wɔ he ? » Il est sur la table. Que dis-tu ?",
+        "correctAnswer": "Ɛwɔ ɛpono no so",
+        "options": [
+          "Ɛwɔ ɛpono no so",
+          "Ɛwɔ kɛntɛn no mu",
+          "Ɛwɔ akonnwa no ase",
+          "Ɛwɔ akyiri"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Me kɛntɛn wɔ he?"
+        }
+      },
+      {
+        "id": "tw-k6c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛwɔ he?\" mean?",
+        "questionFr": "Que veut dire « Ɛwɔ he? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "It is in the basket",
+          "Where is it?",
+          "It is on the table",
+          "In front"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "C'est dans le panier",
+          "Où est-ce ?",
+          "C'est sur la table",
+          "Devant"
+        ],
+        "explain": "\"Ɛwɔ he?\" = Where is it?",
+        "explainFr": "« Ɛwɔ he? » = Où est-ce ?"
+      },
+      {
+        "id": "tw-k6c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛwɔ ɛpono no so\" mean?",
+        "questionFr": "Que veut dire « Ɛwɔ ɛpono no so » ?",
+        "correctAnswer": "It is on the table",
+        "options": [
+          "It is in the basket",
+          "In front",
+          "It is on the table",
+          "Beside"
+        ],
+        "correctAnswerFr": "C'est sur la table",
+        "optionsFr": [
+          "C'est dans le panier",
+          "Devant",
+          "C'est sur la table",
+          "À côté"
+        ],
+        "explain": "\"Ɛwɔ ɛpono no so\" = It is on the table.",
+        "explainFr": "« Ɛwɔ ɛpono no so » = C'est sur la table."
+      },
+      {
+        "id": "tw-k6c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛwɔ kɛntɛn no mu\" mean?",
+        "questionFr": "Que veut dire « Ɛwɔ kɛntɛn no mu » ?",
+        "correctAnswer": "It is in the basket",
+        "options": [
+          "In front",
+          "It is in the basket",
+          "Beside",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "C'est dans le panier",
+        "optionsFr": [
+          "Devant",
+          "C'est dans le panier",
+          "À côté",
+          "Où est-ce ?"
+        ],
+        "explain": "\"Ɛwɔ kɛntɛn no mu\" = It is in the basket.",
+        "explainFr": "« Ɛwɔ kɛntɛn no mu » = C'est dans le panier."
+      },
+      {
+        "id": "tw-k6c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To nkesua no kɛntɛn no mu.\"",
+        "questionFr": "Fais ce que dit Ama : « To nkesua no kɛntɛn no mu. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "To nkesua no kɛntɛn no mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛwɔ akonnwa no ase\" mean?",
+        "questionFr": "Que veut dire « Ɛwɔ akonnwa no ase » ?",
+        "correctAnswer": "It is under the stool",
+        "options": [
+          "Beside",
+          "It is under the stool",
+          "Where is it?",
+          "In front"
+        ],
+        "correctAnswerFr": "C'est sous le tabouret",
+        "optionsFr": [
+          "À côté",
+          "C'est sous le tabouret",
+          "Où est-ce ?",
+          "Devant"
+        ],
+        "explain": "\"Ɛwɔ akonnwa no ase\" = It is under the stool.",
+        "explainFr": "« Ɛwɔ akonnwa no ase » = C'est sous le tabouret."
+      },
+      {
+        "id": "tw-k6c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nkyɛn\" mean?",
+        "questionFr": "Que veut dire « Nkyɛn » ?",
+        "correctAnswer": "Beside",
+        "options": [
+          "Beside",
+          "In front",
+          "Where is it?",
+          "It is in the basket"
+        ],
+        "correctAnswerFr": "À côté",
+        "optionsFr": [
+          "À côté",
+          "Devant",
+          "Où est-ce ?",
+          "C'est dans le panier"
+        ],
+        "explain": "\"Nkyɛn\" = Beside.",
+        "explainFr": "« Nkyɛn » = À côté."
+      },
+      {
+        "id": "tw-k6c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Anim\" mean?",
+        "questionFr": "Que veut dire « Anim » ?",
+        "correctAnswer": "In front",
+        "options": [
+          "It is under the stool",
+          "In front",
+          "It is on the table",
+          "It is in the basket"
+        ],
+        "correctAnswerFr": "Devant",
+        "optionsFr": [
+          "C'est sous le tabouret",
+          "Devant",
+          "C'est sur la table",
+          "C'est dans le panier"
+        ],
+        "explain": "\"Anim\" = In front.",
+        "explainFr": "« Anim » = Devant."
+      },
+      {
+        "id": "tw-k6c4-q9",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the stool. Which is right?",
+        "questionFr": "Le chat dort sous le tabouret. Lequel est juste ?",
+        "correctAnswer": "Agyinamoa no da akonnwa no ase",
+        "options": [
+          "Agyinamoa no da akonnwa no ase",
+          "Agyinamoa no da ɛpono no so",
+          "Agyinamoa no da kɛntɛn no mu",
+          "Agyinamoa no wɔ gua"
+        ]
+      },
+      {
+        "id": "tw-k6c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Twi?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en twi ?",
+        "correctAnswer": "Ɛwɔ he?",
+        "options": [
+          "Ɛwɔ akonnwa no ase",
+          "Ɛwɔ he?",
+          "Ɛwɔ ɛpono no so",
+          "Ɛwɔ kɛntɛn no mu"
+        ],
+        "explain": "\"Ɛwɔ he?\" = Where is it?",
+        "explainFr": "« Ɛwɔ he? » = Où est-ce ?"
+      },
+      {
+        "id": "tw-k6c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is in the basket\" in Twi?",
+        "questionFr": "Comment dit-on « C'est dans le panier » en twi ?",
+        "correctAnswer": "Ɛwɔ kɛntɛn no mu",
+        "options": [
+          "Nkyɛn",
+          "Ɛwɔ kɛntɛn no mu",
+          "Ɛwɔ he?",
+          "Ɛwɔ ɛpono no so"
+        ],
+        "explain": "\"Ɛwɔ kɛntɛn no mu\" = It is in the basket.",
+        "explainFr": "« Ɛwɔ kɛntɛn no mu » = C'est dans le panier."
+      },
+      {
+        "id": "tw-k6c4-q12",
+        "type": "type-answer",
+        "question": "Type \"In front\" in Twi",
+        "questionFr": "Écris « Devant » en twi",
+        "correctAnswer": "Anim",
+        "explain": "\"Anim\" = In front.",
+        "explainFr": "« Anim » = Devant."
+      },
+      {
+        "id": "tw-k6c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To asikyire no akonnwa no ase.\"",
+        "questionFr": "Fais ce que dit Ama : « To asikyire no akonnwa no ase. »",
+        "correctAnswer": "Put the sugar under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar under the bench.",
+        "explainFr": "Le sucre sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "To asikyire no akonnwa no ase.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"In front\" in Twi?",
+        "questionFr": "Comment dit-on « Devant » en twi ?",
+        "correctAnswer": "Anim",
+        "options": [
+          "Ɛwɔ ɛpono no so",
+          "Anim",
+          "Ɛwɔ akonnwa no ase",
+          "Ɛwɔ kɛntɛn no mu"
+        ],
+        "explain": "\"Anim\" = In front.",
+        "explainFr": "« Anim » = Devant."
+      },
+      {
+        "id": "tw-k6c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Twi",
+        "questionFr": "Écris « Où est-ce ? » en twi",
+        "correctAnswer": "Ɛwɔ he",
+        "explain": "\"Ɛwɔ he?\" = Where is it?",
+        "explainFr": "« Ɛwɔ he? » = Où est-ce ?"
+      },
+      {
+        "id": "tw-k6c4-q16",
+        "type": "type-answer",
+        "question": "Type \"Beside\" in Twi",
+        "questionFr": "Écris « À côté » en twi",
+        "correctAnswer": "Nkyɛn",
+        "explain": "\"Nkyɛn\" = Beside.",
+        "explainFr": "« Nkyɛn » = À côté."
+      },
+      {
+        "id": "tw-k6c4-q17",
+        "type": "multiple-choice",
+        "question": "Kwabena stands beside Ama. Which word?",
+        "questionFr": "Kwabena est debout à côté d'Ama. Quel mot ?",
+        "correctAnswer": "Nkyɛn",
+        "options": [
+          "Nkyɛn",
+          "Anim",
+          "Ase",
+          "Mu"
+        ]
+      },
+      {
+        "id": "tw-k6c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beside\" in Twi?",
+        "questionFr": "Comment dit-on « À côté » en twi ?",
+        "correctAnswer": "Nkyɛn",
+        "options": [
+          "Nkyɛn",
+          "Ɛwɔ he?",
+          "Ɛwɔ ɛpono no so",
+          "Ɛwɔ kɛntɛn no mu"
+        ],
+        "explain": "\"Nkyɛn\" = Beside.",
+        "explainFr": "« Nkyɛn » = À côté."
+      },
+      {
+        "id": "tw-k6c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is under the stool\" in Twi?",
+        "questionFr": "Comment dit-on « C'est sous le tabouret » en twi ?",
+        "correctAnswer": "Ɛwɔ akonnwa no ase",
+        "options": [
+          "Ɛwɔ he?",
+          "Ɛwɔ kɛntɛn no mu",
+          "Ɛwɔ ɛpono no so",
+          "Ɛwɔ akonnwa no ase"
+        ],
+        "explain": "\"Ɛwɔ akonnwa no ase\" = It is under the stool.",
+        "explainFr": "« Ɛwɔ akonnwa no ase » = C'est sous le tabouret."
+      },
+      {
+        "id": "tw-k6c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Twi?",
+        "questionFr": "Comment dit-on « C'est sur la table » en twi ?",
+        "correctAnswer": "Ɛwɔ ɛpono no so",
+        "options": [
+          "Ɛwɔ kɛntɛn no mu",
+          "Nkyɛn",
+          "Ɛwɔ ɛpono no so",
+          "Ɛwɔ he?"
+        ],
+        "explain": "\"Ɛwɔ ɛpono no so\" = It is on the table.",
+        "explainFr": "« Ɛwɔ ɛpono no so » = C'est sur la table."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6c-5",
+    "stageId": "twi-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the house chest",
+    "titleFr": "Révision : le coffre de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Mpa\" mean?",
+        "questionFr": "Que veut dire « Mpa » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Yard, compound",
+          "Bed",
+          "House, home",
+          "Room, building"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Cour",
+          "Lit",
+          "Maison",
+          "Pièce, bâtiment"
+        ],
+        "explain": "\"Mpa\" = Bed.",
+        "explainFr": "« Mpa » = Lit."
+      },
+      {
+        "id": "tw-k6c5-q2",
+        "type": "multiple-choice",
+        "question": "Which animal says \"baa\" in the yard?",
+        "questionFr": "Quel animal fait « bêê » dans la cour ?",
+        "correctAnswer": "Abirekyie",
+        "options": [
+          "Abirekyie",
+          "Akokɔ",
+          "Kraman",
+          "Agyinamoa"
+        ]
+      },
+      {
+        "id": "tw-k6c5-q3",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Twi",
+        "questionFr": "Écris « Chèvre » en twi",
+        "correctAnswer": "Abirekyie",
+        "explain": "\"Abirekyie\" = Goat.",
+        "explainFr": "« Abirekyie » = Chèvre."
+      },
+      {
+        "id": "tw-k6c5-q4",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Mpa so",
+        "options": [
+          "Mpa so",
+          "Kuku mu",
+          "Gua so",
+          "Gya mu"
+        ],
+        "explain": "\"Mpa so\" = on the bed.",
+        "explainFr": "« Mpa so » = sur le lit."
+      },
+      {
+        "id": "tw-k6c5-q5",
+        "type": "multiple-choice",
+        "question": "Ama asks you to do something. Tap it in her room.",
+        "questionFr": "Ama te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Di agorɔ\" = play: open the door and go out.",
+        "explainFr": "« Di agorɔ » = jouer : ouvre la porte et sors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Kɔ abɔnten kɔ di agorɔ. Bue ɔpon no."
+        }
+      },
+      {
+        "id": "tw-k6c5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To paanoo no kɛntɛn no mu.\"",
+        "questionFr": "Fais ce que dit Ama : « To paanoo no kɛntɛn no mu. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "Bread in the basket.",
+        "explainFr": "Le pain dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "To paanoo no kɛntɛn no mu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6c5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beside\" in Twi?",
+        "questionFr": "Comment dit-on « À côté » en twi ?",
+        "correctAnswer": "Nkyɛn",
+        "options": [
+          "Nkyɛn",
+          "Ɛwɔ he?",
+          "Ɛwɔ ɛpono no so",
+          "Ɛwɔ kɛntɛn no mu"
+        ],
+        "explain": "\"Nkyɛn\" = Beside.",
+        "explainFr": "« Nkyɛn » = À côté."
+      },
+      {
+        "id": "tw-k6c5-q8",
+        "type": "type-answer",
+        "question": "Type \"Inside the room\" in Twi",
+        "questionFr": "Écris « Dans la pièce » en twi",
+        "correctAnswer": "Dan mu",
+        "explain": "\"Dan mu\" = Inside the room.",
+        "explainFr": "« Dan mu » = Dans la pièce."
+      },
+      {
+        "id": "tw-k6c5-q9",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To asikyire no akonnwa no ase.\"",
+        "questionFr": "Fais ce que dit Ama : « To asikyire no akonnwa no ase. »",
+        "correctAnswer": "Put the sugar under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar under the bench.",
+        "explainFr": "Le sucre sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "To asikyire no akonnwa no ase.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Twi?",
+        "questionFr": "Comment dit-on « Panier » en twi ?",
+        "correctAnswer": "Kɛntɛn",
+        "options": [
+          "Sika Dwa",
+          "Ɛpono",
+          "Mfɛnsere",
+          "Kɛntɛn"
+        ],
+        "explain": "\"Kɛntɛn\" = Basket.",
+        "explainFr": "« Kɛntɛn » = Panier."
+      },
+      {
+        "id": "tw-k6c5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛpono\" mean?",
+        "questionFr": "Que veut dire « Ɛpono » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Table",
+          "Bowl, dish",
+          "Window",
+          "Chair, stool"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Table",
+          "Bol, plat",
+          "Fenêtre",
+          "Chaise, tabouret"
+        ],
+        "explain": "\"Ɛpono\" = Table.",
+        "explainFr": "« Ɛpono » = Table."
+      },
+      {
+        "id": "tw-k6c5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Kyɛnsee\" mean?",
+        "questionFr": "Que veut dire « Kyɛnsee » ?",
+        "correctAnswer": "Bowl, dish",
+        "options": [
+          "The Golden Stool",
+          "Table",
+          "Bowl, dish",
+          "Basket"
+        ],
+        "correctAnswerFr": "Bol, plat",
+        "optionsFr": [
+          "Le Tabouret d'or",
+          "Table",
+          "Bol, plat",
+          "Panier"
+        ],
+        "explain": "\"Kyɛnsee\" = Bowl, dish.",
+        "explainFr": "« Kyɛnsee » = Bol, plat."
+      },
+      {
+        "id": "tw-k6c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Akonnwa\" mean?",
+        "questionFr": "Que veut dire « Akonnwa » ?",
+        "correctAnswer": "Chair, stool",
+        "options": [
+          "Table",
+          "Basket",
+          "The Golden Stool",
+          "Chair, stool"
+        ],
+        "correctAnswerFr": "Chaise, tabouret",
+        "optionsFr": [
+          "Table",
+          "Panier",
+          "Le Tabouret d'or",
+          "Chaise, tabouret"
+        ],
+        "explain": "\"Akonnwa\" = stool; the Golden Stool (Sika Dwa) holds the soul of the Asante nation.",
+        "explainFr": "« Akonnwa » = tabouret ; le Tabouret d'or (Sika Dwa) porte l'âme de la nation ashanti."
+      },
+      {
+        "id": "tw-k6c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Spider\" in Twi?",
+        "questionFr": "Comment dit-on « Araignée » en twi ?",
+        "correctAnswer": "Ananse",
+        "options": [
+          "Abirekyie",
+          "Nantwie",
+          "Kraman",
+          "Ananse"
+        ],
+        "explain": "\"Ananse\" = spider, and Kwaku Ananse, the clever hero of Akan stories.",
+        "explainFr": "« Ananse » = araignée, et Kwaku Ananse, le héros rusé des contes akan."
+      },
+      {
+        "id": "tw-k6c5-q15",
+        "type": "multiple-choice",
+        "question": "The children play ... (outside)",
+        "questionFr": "Les enfants jouent ... (dehors)",
+        "correctAnswer": "Abɔnten",
+        "options": [
+          "Abɔnten",
+          "Dan mu",
+          "Mpa so",
+          "Kuku mu"
+        ]
+      },
+      {
+        "id": "tw-k6c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Nkyɛn\" mean?",
+        "questionFr": "Que veut dire « Nkyɛn » ?",
+        "correctAnswer": "Beside",
+        "options": [
+          "Beside",
+          "In front",
+          "Where is it?",
+          "It is in the basket"
+        ],
+        "correctAnswerFr": "À côté",
+        "optionsFr": [
+          "À côté",
+          "Devant",
+          "Où est-ce ?",
+          "C'est dans le panier"
+        ],
+        "explain": "\"Nkyɛn\" = Beside.",
+        "explainFr": "« Nkyɛn » = À côté."
+      },
+      {
+        "id": "tw-k6c5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cow\" in Twi?",
+        "questionFr": "Comment dit-on « Vache » en twi ?",
+        "correctAnswer": "Nantwie",
+        "options": [
+          "Nantwie",
+          "Agyinamoa",
+          "Abirekyie",
+          "Ananse"
+        ],
+        "explain": "\"Nantwie\" = Cow.",
+        "explainFr": "« Nantwie » = Vache."
+      },
+      {
+        "id": "tw-k6c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛwɔ he?\" mean?",
+        "questionFr": "Que veut dire « Ɛwɔ he? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "It is in the basket",
+          "Where is it?",
+          "It is on the table",
+          "In front"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "C'est dans le panier",
+          "Où est-ce ?",
+          "C'est sur la table",
+          "Devant"
+        ],
+        "explain": "\"Ɛwɔ he?\" = Where is it?",
+        "explainFr": "« Ɛwɔ he? » = Où est-ce ?"
+      },
+      {
+        "id": "tw-k6c5-q19",
+        "type": "multiple-choice",
+        "question": "Which animal is the hero of Akan folk tales?",
+        "questionFr": "Quel animal est le héros des contes akan ?",
+        "correctAnswer": "Ananse",
+        "options": [
+          "Ananse",
+          "Kraman",
+          "Nantwie",
+          "Abirekyie"
+        ]
+      },
+      {
+        "id": "tw-k6c5-q20",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the stool. Which is right?",
+        "questionFr": "Le chat dort sous le tabouret. Lequel est juste ?",
+        "correctAnswer": "Agyinamoa no da akonnwa no ase",
+        "options": [
+          "Agyinamoa no da akonnwa no ase",
+          "Agyinamoa no da ɛpono no so",
+          "Agyinamoa no da kɛntɛn no mu",
+          "Agyinamoa no wɔ gua"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tw-k6c-6",
+    "stageId": "twi-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Saturday cleaning",
+    "titleFr": "Le ménage du samedi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6c6-q1",
+        "type": "multiple-choice",
+        "question": "Saturday cleaning! Maame: \"Pra adiwo no.\" Where do you sweep?",
+        "questionFr": "Ménage du samedi ! Maame : « Pra adiwo no. » Où balaies-tu ?",
+        "correctAnswer": "The yard",
+        "options": [
+          "The yard",
+          "The road",
+          "The market",
+          "The school"
+        ],
+        "correctAnswerFr": "La cour",
+        "optionsFr": [
+          "La cour",
+          "La route",
+          "Le marché",
+          "L'école"
+        ]
+      },
+      {
+        "id": "tw-k6c6-q2",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Twi",
+        "questionFr": "Écris « Panier » en twi",
+        "correctAnswer": "Kɛntɛn",
+        "explain": "\"Kɛntɛn\" = Basket.",
+        "explainFr": "« Kɛntɛn » = Panier."
+      },
+      {
+        "id": "tw-k6c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛwɔ he?\" mean?",
+        "questionFr": "Que veut dire « Ɛwɔ he? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "It is in the basket",
+          "Where is it?",
+          "It is on the table",
+          "In front"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "C'est dans le panier",
+          "Où est-ce ?",
+          "C'est sur la table",
+          "Devant"
+        ],
+        "explain": "\"Ɛwɔ he?\" = Where is it?",
+        "explainFr": "« Ɛwɔ he? » = Où est-ce ?"
+      },
+      {
+        "id": "tw-k6c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To paanoo no ɛpono no so.\"",
+        "questionFr": "Fais ce que dit Ama : « To paanoo no ɛpono no so. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "To paanoo no ɛpono no so.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Twi?",
+        "questionFr": "Comment dit-on « Fenêtre » en twi ?",
+        "correctAnswer": "Mfɛnsere",
+        "options": [
+          "Akonnwa",
+          "Mfɛnsere",
+          "Kyɛnsee",
+          "Sika Dwa"
+        ],
+        "explain": "\"Mfɛnsere\" = Window.",
+        "explainFr": "« Mfɛnsere » = Fenêtre."
+      },
+      {
+        "id": "tw-k6c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Abɔnten\" mean?",
+        "questionFr": "Que veut dire « Abɔnten » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Bed",
+          "Outside",
+          "Yard, compound",
+          "Inside the room"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Lit",
+          "Dehors",
+          "Cour",
+          "Dans la pièce"
+        ],
+        "explain": "\"Abɔnten\" = Outside.",
+        "explainFr": "« Abɔnten » = Dehors."
+      },
+      {
+        "id": "tw-k6c6-q7",
+        "type": "multiple-choice",
+        "question": "The goat came into the room! Where must it go?",
+        "questionFr": "La chèvre est entrée dans la pièce ! Où doit-elle aller ?",
+        "correctAnswer": "Abɔnten",
+        "options": [
+          "Abɔnten",
+          "Dan mu",
+          "Mpa so",
+          "Kuku mu"
+        ]
+      },
+      {
+        "id": "tw-k6c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Twi?",
+        "questionFr": "Comment dit-on « C'est sur la table » en twi ?",
+        "correctAnswer": "Ɛwɔ ɛpono no so",
+        "options": [
+          "Ɛwɔ kɛntɛn no mu",
+          "Nkyɛn",
+          "Ɛwɔ ɛpono no so",
+          "Ɛwɔ he?"
+        ],
+        "explain": "\"Ɛwɔ ɛpono no so\" = It is on the table.",
+        "explainFr": "« Ɛwɔ ɛpono no so » = C'est sur la table."
+      },
+      {
+        "id": "tw-k6c6-q9",
+        "type": "multiple-choice",
+        "question": "The kraman guards the house. What is it?",
+        "questionFr": "Le kraman garde la maison. Qu'est-ce que c'est ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Cat",
+          "Spider",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chat",
+          "Araignée",
+          "Chèvre"
+        ]
+      },
+      {
+        "id": "tw-k6c6-q10",
+        "type": "multiple-choice",
+        "question": "Ama asks you to do something. Tap it in her room.",
+        "questionFr": "Ama te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open the door to let the goat out.",
+        "explainFr": "Ouvre la porte pour faire sortir la chèvre.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Bue ɔpon no ma abirekyie no mfi."
+        }
+      },
+      {
+        "id": "tw-k6c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Nkyɛn\" mean?",
+        "questionFr": "Que veut dire « Nkyɛn » ?",
+        "correctAnswer": "Beside",
+        "options": [
+          "Beside",
+          "In front",
+          "Where is it?",
+          "It is in the basket"
+        ],
+        "correctAnswerFr": "À côté",
+        "optionsFr": [
+          "À côté",
+          "Devant",
+          "Où est-ce ?",
+          "C'est dans le panier"
+        ],
+        "explain": "\"Nkyɛn\" = Beside.",
+        "explainFr": "« Nkyɛn » = À côté."
+      },
+      {
+        "id": "tw-k6c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Abirekyie\" mean?",
+        "questionFr": "Que veut dire « Abirekyie » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Cow",
+          "Dog",
+          "Spider",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Vache",
+          "Chien",
+          "Araignée",
+          "Chèvre"
+        ],
+        "explain": "\"Abirekyie\" = Goat.",
+        "explainFr": "« Abirekyie » = Chèvre."
+      },
+      {
+        "id": "tw-k6c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To ngo no akonnwa no ase.\"",
+        "questionFr": "Fais ce que dit Ama : « To ngo no akonnwa no ase. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "To ngo no akonnwa no ase.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Nantwie\" mean?",
+        "questionFr": "Que veut dire « Nantwie » ?",
+        "correctAnswer": "Cow",
+        "options": [
+          "Chicken",
+          "Cat",
+          "Cow",
+          "Goat"
+        ],
+        "correctAnswerFr": "Vache",
+        "optionsFr": [
+          "Poule",
+          "Chat",
+          "Vache",
+          "Chèvre"
+        ],
+        "explain": "\"Nantwie\" = Cow.",
+        "explainFr": "« Nantwie » = Vache."
+      },
+      {
+        "id": "tw-k6c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Akonnwa\" mean?",
+        "questionFr": "Que veut dire « Akonnwa » ?",
+        "correctAnswer": "Chair, stool",
+        "options": [
+          "Table",
+          "Basket",
+          "The Golden Stool",
+          "Chair, stool"
+        ],
+        "correctAnswerFr": "Chaise, tabouret",
+        "optionsFr": [
+          "Table",
+          "Panier",
+          "Le Tabouret d'or",
+          "Chaise, tabouret"
+        ],
+        "explain": "\"Akonnwa\" = stool; the Golden Stool (Sika Dwa) holds the soul of the Asante nation.",
+        "explainFr": "« Akonnwa » = tabouret ; le Tabouret d'or (Sika Dwa) porte l'âme de la nation ashanti."
+      },
+      {
+        "id": "tw-k6c6-q16",
+        "type": "multiple-choice",
+        "question": "Clean house! Maame: \"Ayekoo!\" You answer:",
+        "questionFr": "Maison propre ! Maame : « Ayekoo ! » Tu réponds :",
+        "correctAnswer": "Yaa yɛ",
+        "options": [
+          "Yaa yɛ",
+          "Ayekoo",
+          "Da yie",
+          "Mamee"
+        ]
+      },
+      {
+        "id": "tw-k6c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Kraman\" mean?",
+        "questionFr": "Que veut dire « Kraman » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Cow",
+          "Dog"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Vache",
+          "Chien"
+        ],
+        "explain": "\"Kraman\" = Dog.",
+        "explainFr": "« Kraman » = Chien."
+      },
+      {
+        "id": "tw-k6c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Twi?",
+        "questionFr": "Comment dit-on « Panier » en twi ?",
+        "correctAnswer": "Kɛntɛn",
+        "options": [
+          "Sika Dwa",
+          "Ɛpono",
+          "Mfɛnsere",
+          "Kɛntɛn"
+        ],
+        "explain": "\"Kɛntɛn\" = Basket.",
+        "explainFr": "« Kɛntɛn » = Panier."
+      },
+      {
+        "id": "tw-k6c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside the room\" in Twi?",
+        "questionFr": "Comment dit-on « Dans la pièce » en twi ?",
+        "correctAnswer": "Dan mu",
+        "options": [
+          "Mpa",
+          "Abɔnten",
+          "Dan mu",
+          "Adiwo"
+        ],
+        "explain": "\"Dan mu\" = Inside the room.",
+        "explainFr": "« Dan mu » = Dans la pièce."
+      },
+      {
+        "id": "tw-k6c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"The Golden Stool\" in Twi?",
+        "questionFr": "Comment dit-on « Le Tabouret d'or » en twi ?",
+        "correctAnswer": "Sika Dwa",
+        "options": [
+          "Akonnwa",
+          "Mfɛnsere",
+          "Ɛpono",
+          "Sika Dwa"
+        ],
+        "explain": "\"Sika Dwa\" = The Golden Stool.",
+        "explainFr": "« Sika Dwa » = Le Tabouret d'or."
+      }
+    ]
+  },
+  {
+    "id": "tw-k6c-7",
+    "stageId": "twi-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The house test",
+    "titleFr": "L'épreuve de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k6c7-q1",
+        "type": "multiple-choice",
+        "question": "The house test. Maame cannot find the salt. It is in the basket. Tell her.",
+        "questionFr": "L'épreuve de la maison. Maame ne trouve pas le sel. Il est dans le panier. Dis-le-lui.",
+        "correctAnswer": "Ɛwɔ kɛntɛn no mu",
+        "options": [
+          "Ɛwɔ kɛntɛn no mu",
+          "Ɛwɔ ɛpono no so",
+          "Ɛwɔ akonnwa no ase",
+          "Ɛwɔ abɔnten"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Nkyene no wɔ he?"
+        }
+      },
+      {
+        "id": "tw-k6c7-m1",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Mpa so",
+        "options": [
+          "Mpa so",
+          "Kuku mu",
+          "Gua so",
+          "Gya mu"
+        ],
+        "explain": "\"Mpa so\" = on the bed.",
+        "explainFr": "« Mpa so » = sur le lit."
+      },
+      {
+        "id": "tw-k6c7-m2",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Twi",
+        "questionFr": "Écris « Table » en twi",
+        "correctAnswer": "Ɛpono",
+        "explain": "\"Ɛpono\" = Table.",
+        "explainFr": "« Ɛpono » = Table."
+      },
+      {
+        "id": "tw-k6c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛwɔ akonnwa no ase\" mean?",
+        "questionFr": "Que veut dire « Ɛwɔ akonnwa no ase » ?",
+        "correctAnswer": "It is under the stool",
+        "options": [
+          "Beside",
+          "It is under the stool",
+          "Where is it?",
+          "In front"
+        ],
+        "correctAnswerFr": "C'est sous le tabouret",
+        "optionsFr": [
+          "À côté",
+          "C'est sous le tabouret",
+          "Où est-ce ?",
+          "Devant"
+        ],
+        "explain": "\"Ɛwɔ akonnwa no ase\" = It is under the stool.",
+        "explainFr": "« Ɛwɔ akonnwa no ase » = C'est sous le tabouret."
+      },
+      {
+        "id": "tw-k6c7-m4",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Twi",
+        "questionFr": "Écris « Chien » en twi",
+        "correctAnswer": "Kraman",
+        "explain": "\"Kraman\" = Dog.",
+        "explainFr": "« Kraman » = Chien."
+      },
+      {
+        "id": "tw-k6c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛwɔ he?\" mean?",
+        "questionFr": "Que veut dire « Ɛwɔ he? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "It is in the basket",
+          "Where is it?",
+          "It is on the table",
+          "In front"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "C'est dans le panier",
+          "Où est-ce ?",
+          "C'est sur la table",
+          "Devant"
+        ],
+        "explain": "\"Ɛwɔ he?\" = Where is it?",
+        "explainFr": "« Ɛwɔ he? » = Où est-ce ?"
+      },
+      {
+        "id": "tw-k6c7-m6",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Twi",
+        "questionFr": "Écris « Dehors » en twi",
+        "correctAnswer": "Abɔnten",
+        "explain": "\"Abɔnten\" = Outside.",
+        "explainFr": "« Abɔnten » = Dehors."
+      },
+      {
+        "id": "tw-k6c7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To ngo no akonnwa no ase.\"",
+        "questionFr": "Fais ce que dit Ama : « To ngo no akonnwa no ase. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "To ngo no akonnwa no ase.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6c7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair, stool\" in Twi?",
+        "questionFr": "Comment dit-on « Chaise, tabouret » en twi ?",
+        "correctAnswer": "Akonnwa",
+        "options": [
+          "Kɛntɛn",
+          "Akonnwa",
+          "Sika Dwa",
+          "Kyɛnsee"
+        ],
+        "explain": "\"Akonnwa\" = stool; the Golden Stool (Sika Dwa) holds the soul of the Asante nation.",
+        "explainFr": "« Akonnwa » = tabouret ; le Tabouret d'or (Sika Dwa) porte l'âme de la nation ashanti."
+      },
+      {
+        "id": "tw-k6c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Twi?",
+        "questionFr": "Comment dit-on « Poule » en twi ?",
+        "correctAnswer": "Akokɔ",
+        "options": [
+          "Agyinamoa",
+          "Akokɔ",
+          "Abirekyie",
+          "Kraman"
+        ],
+        "explain": "\"Akokɔ\" = Chicken.",
+        "explainFr": "« Akokɔ » = Poule."
+      },
+      {
+        "id": "tw-k6c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Twi?",
+        "questionFr": "Comment dit-on « Panier » en twi ?",
+        "correctAnswer": "Kɛntɛn",
+        "options": [
+          "Sika Dwa",
+          "Ɛpono",
+          "Mfɛnsere",
+          "Kɛntɛn"
+        ],
+        "explain": "\"Kɛntɛn\" = Basket.",
+        "explainFr": "« Kɛntɛn » = Panier."
+      },
+      {
+        "id": "tw-k6c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"The Golden Stool\" in Twi?",
+        "questionFr": "Comment dit-on « Le Tabouret d'or » en twi ?",
+        "correctAnswer": "Sika Dwa",
+        "options": [
+          "Akonnwa",
+          "Mfɛnsere",
+          "Ɛpono",
+          "Sika Dwa"
+        ],
+        "explain": "\"Sika Dwa\" = The Golden Stool.",
+        "explainFr": "« Sika Dwa » = Le Tabouret d'or."
+      },
+      {
+        "id": "tw-k6c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside the room\" in Twi?",
+        "questionFr": "Comment dit-on « Dans la pièce » en twi ?",
+        "correctAnswer": "Dan mu",
+        "options": [
+          "Mpa",
+          "Abɔnten",
+          "Dan mu",
+          "Adiwo"
+        ],
+        "explain": "\"Dan mu\" = Inside the room.",
+        "explainFr": "« Dan mu » = Dans la pièce."
+      },
+      {
+        "id": "tw-k6c7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Fie\" mean?",
+        "questionFr": "Que veut dire « Fie » ?",
+        "correctAnswer": "House, home",
+        "options": [
+          "Room, building",
+          "Bed",
+          "Yard, compound",
+          "House, home"
+        ],
+        "correctAnswerFr": "Maison",
+        "optionsFr": [
+          "Pièce, bâtiment",
+          "Lit",
+          "Cour",
+          "Maison"
+        ],
+        "explain": "\"Fie\" = House, home.",
+        "explainFr": "« Fie » = Maison."
+      },
+      {
+        "id": "tw-k6c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Twi?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en twi ?",
+        "correctAnswer": "Ɛwɔ he?",
+        "options": [
+          "Ɛwɔ akonnwa no ase",
+          "Ɛwɔ he?",
+          "Ɛwɔ ɛpono no so",
+          "Ɛwɔ kɛntɛn no mu"
+        ],
+        "explain": "\"Ɛwɔ he?\" = Where is it?",
+        "explainFr": "« Ɛwɔ he? » = Où est-ce ?"
+      },
+      {
+        "id": "tw-k6c7-m15",
+        "type": "type-answer",
+        "question": "Type \"Beside\" in Twi",
+        "questionFr": "Écris « À côté » en twi",
+        "correctAnswer": "Nkyɛn",
+        "explain": "\"Nkyɛn\" = Beside.",
+        "explainFr": "« Nkyɛn » = À côté."
+      },
+      {
+        "id": "tw-k6c7-m16",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"To paanoo no ɛpono no so.\"",
+        "questionFr": "Fais ce que dit Ama : « To paanoo no ɛpono no so. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "To paanoo no ɛpono no so.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "tw-k6c7-m17",
+        "type": "multiple-choice",
+        "question": "The kraman guards the house. What is it?",
+        "questionFr": "Le kraman garde la maison. Qu'est-ce que c'est ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Cat",
+          "Spider",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chat",
+          "Araignée",
+          "Chèvre"
+        ]
+      },
+      {
+        "id": "tw-k6c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Agyinamoa\" mean?",
+        "questionFr": "Que veut dire « Agyinamoa » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Spider",
+          "Dog",
+          "Cat",
+          "Cow"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Araignée",
+          "Chien",
+          "Chat",
+          "Vache"
+        ],
+        "explain": "\"Agyinamoa\" = Cat.",
+        "explainFr": "« Agyinamoa » = Chat."
+      },
+      {
+        "id": "tw-k6c7-q20",
+        "type": "multiple-choice",
+        "question": "Maame: \"Wonim fie yi mu yie!\" What does she say?",
+        "questionFr": "Maame : « Wonim fie yi mu yie ! » Que dit-elle ?",
+        "correctAnswer": "You know this house well!",
+        "options": [
+          "You know this house well!",
+          "You are lost!",
+          "Go outside!",
+          "Feed the goat!"
+        ],
+        "correctAnswerFr": "Tu connais bien cette maison !",
+        "optionsFr": [
+          "Tu connais bien cette maison !",
+          "Tu es perdu !",
+          "Va dehors !",
+          "Nourris la chèvre !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Wonim fie yi mu yie!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-6
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
