@@ -562,6 +562,20 @@ export const TWI_WORDS: Record<string, TwiWord> = {
   'obiara':     { mean: 'everyone', meanFr: 'tout le monde', say: 'o-bee-A-ra' },
   'bere':       { mean: 'time, once', meanFr: 'fois, moment', say: 'BEH-reh' },
   'kwaku ananse': { mean: 'Kwaku Ananse', meanFr: 'Kwaku Ananse', say: 'KWA-koo a-NAN-seh' },
+  // ── Cooking with Maame (12/14). NEEDS native review. ──
+  'kata':       { mean: 'cover', meanFr: 'couvrir', say: 'KA-ta' },
+  'rebene':     { mean: 'is cooking', meanFr: 'est en train de cuire', say: 'reh-BEH-neh' },
+  'bene':       { mean: 'be cooked, ripe', meanFr: 'cuire, être mûr', say: 'BEH-neh' },
+  'abene':      { mean: 'is cooked', meanFr: 'est cuit', say: 'a-BEH-neh' },
+  'tia':        { mean: 'mash, step on', meanFr: 'écraser', say: 'TEE-a' },
+  'fra':        { mean: 'mix', meanFr: 'mélanger', say: 'fra' },
+  'kakadoro':   { mean: 'ginger', meanFr: 'gingembre', say: 'ka-ka-DO-ro' },
+  'nkatee':     { mean: 'groundnuts, groundnut paste', meanFr: "arachides, pâte d'arachide", say: 'n-ka-TEH' },
+  'gyeene':     { mean: 'onion', meanFr: 'oignon', say: 'JEH-neh' },
+  'ntoosi':     { mean: 'tomatoes', meanFr: 'tomates', say: 'n-TO-see' },
+  'abɛ':        { mean: 'palm nut', meanFr: 'noix de palme', say: 'a-BEH' },
+  'asanka':     { mean: 'grinding bowl', meanFr: 'bol à écraser', say: 'a-SAN-ka' },
+  'kontomire':  { mean: 'cocoyam leaves', meanFr: 'feuilles de taro', say: 'kon-to-MEE-reh' },
 }
 
 export interface TwiPhrase { mean: string; meanFr: string; lit?: string; litFr?: string }
@@ -679,6 +693,11 @@ export const TWI_PHRASES: Record<string, TwiPhrase> = {
   'seesei woyɛ twi kasa nimdefoɔ': { mean: 'Now you are a Twi expert', meanFr: 'Te voilà expert du twi' },
   'nyame nhyira wo':   { mean: 'God bless you', meanFr: 'Que Dieu te bénisse' },
   'wonim akan din':    { mean: 'You know Akan names', meanFr: 'Tu connais les noms akan' },
+  // Cooking with Maame (12/14), NEEDS native review
+  'kata kuku no so':   { mean: 'Cover the pot', meanFr: 'Couvre la marmite' },
+  'aduane no rebene':  { mean: 'The food is cooking', meanFr: 'Le repas cuit' },
+  'abɛ ngo':           { mean: 'Red palm oil', meanFr: 'Huile de palme rouge', lit: 'palm-nut oil', litFr: 'huile de noix de palme' },
+  'yɛnnoa':            { mean: "Let's cook", meanFr: 'Cuisinons' },
 }
 
 /** Words with more than one meaning: the other meaning must never be offered as a WRONG option. */
