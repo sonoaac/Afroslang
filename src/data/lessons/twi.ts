@@ -32355,6 +32355,7810 @@ export const twiLessons: Lesson[] = [
     ]
   },
   // <<< stage-4
+  // >>> stage-5 (art/lessons/twi_stage5.py)
+  {
+    "id": "tw-k5a-1",
+    "stageId": "twi-stage-5",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kejetia: at the cloth stall",
+    "titleFr": "Kejetia : au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Ɔdɔfo, ma me kente no.\"",
+        "questionFr": "Fais ce que demande Ama : « Ɔdɔfo, ma me kente no. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "Kente is the king of cloths at Kejetia.",
+        "explainFr": "Le kente est le roi des tissus à Kejetia.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ɔdɔfo, ma me kente no.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k5a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Gua\" mean?",
+        "questionFr": "Que veut dire « Gua » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Smock",
+          "Bag",
+          "Customer, dear",
+          "Market"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Blouse tissée",
+          "Sac",
+          "Client, cher",
+          "Marché"
+        ],
+        "explain": "\"Gua\" = market (also \"dwa\"). Kejetia in Kumasi is one of the biggest markets in West Africa.",
+        "explainFr": "« Gua » = marché (aussi « dwa »). Kejetia à Kumasi est l'un des plus grands marchés d'Afrique de l'Ouest."
+      },
+      {
+        "id": "tw-k5a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Batakari\" mean?",
+        "questionFr": "Que veut dire « Batakari » ?",
+        "correctAnswer": "Smock",
+        "options": [
+          "Buy for me",
+          "Smock",
+          "Customer, dear",
+          "Market"
+        ],
+        "correctAnswerFr": "Blouse tissée",
+        "optionsFr": [
+          "Achète-moi",
+          "Blouse tissée",
+          "Client, cher",
+          "Marché"
+        ],
+        "explain": "\"Batakari\" = the striped hand-woven smock from the north of Ghana.",
+        "explainFr": "« Batakari » = la blouse tissée à rayures du nord du Ghana."
+      },
+      {
+        "id": "tw-k5a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu asks: \"Mepɛ batakari no.\"",
+        "questionFr": "Fais ce que demande Nana Owusu : « Mepɛ batakari no. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Batakari\" = smock: give him the shirt.",
+        "explainFr": "« Batakari » = blouse : donne-lui la chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mepɛ batakari no.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k5a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Adinkra\" mean?",
+        "questionFr": "Que veut dire « Adinkra » ?",
+        "correctAnswer": "Adinkra cloth",
+        "options": [
+          "Smock",
+          "Adinkra cloth",
+          "Bag",
+          "Market"
+        ],
+        "correctAnswerFr": "Tissu adinkra",
+        "optionsFr": [
+          "Blouse tissée",
+          "Tissu adinkra",
+          "Sac",
+          "Marché"
+        ],
+        "explain": "\"Adinkra\" = cloth stamped with symbols like Gye Nyame and Sankofa.",
+        "explainFr": "« Adinkra » = tissu imprimé de symboles comme Gye Nyame et Sankofa."
+      },
+      {
+        "id": "tw-k5a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kotoku\" mean?",
+        "questionFr": "Que veut dire « Kotoku » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Buy for me",
+          "Adinkra cloth",
+          "Bag",
+          "Customer, dear"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Achète-moi",
+          "Tissu adinkra",
+          "Sac",
+          "Client, cher"
+        ],
+        "explain": "\"Kotoku\" = Bag.",
+        "explainFr": "« Kotoku » = Sac."
+      },
+      {
+        "id": "tw-k5a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Ma me kotoku no.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Ma me kotoku no. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Kotoku\" = bag.",
+        "explainFr": "« Kotoku » = sac.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ma me kotoku no.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k5a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tɔ ma me\" mean?",
+        "questionFr": "Que veut dire « Tɔ ma me » ?",
+        "correctAnswer": "Buy for me",
+        "options": [
+          "Customer, dear",
+          "Buy for me",
+          "Bag",
+          "Market"
+        ],
+        "correctAnswerFr": "Achète-moi",
+        "optionsFr": [
+          "Client, cher",
+          "Achète-moi",
+          "Sac",
+          "Marché"
+        ],
+        "explain": "\"Tɔ ma me\" = Buy for me.",
+        "explainFr": "« Tɔ ma me » = Achète-moi."
+      },
+      {
+        "id": "tw-k5a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔdɔfo\" mean?",
+        "questionFr": "Que veut dire « Ɔdɔfo » ?",
+        "correctAnswer": "Customer, dear",
+        "options": [
+          "Customer, dear",
+          "Bag",
+          "Buy for me",
+          "Adinkra cloth"
+        ],
+        "correctAnswerFr": "Client, cher",
+        "optionsFr": [
+          "Client, cher",
+          "Sac",
+          "Achète-moi",
+          "Tissu adinkra"
+        ],
+        "explain": "\"Ɔdɔfo\" = loved one: sellers call a customer this.",
+        "explainFr": "« Ɔdɔfo » = bien-aimé : les vendeurs appellent ainsi le client."
+      },
+      {
+        "id": "tw-k5a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Duku fɛfɛ no, mepa wo kyɛw.\"",
+        "questionFr": "Fais ce que demande Ama : « Duku fɛfɛ no, mepa wo kyɛw. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Fɛfɛ\" = pretty: the pretty head-tie.",
+        "explainFr": "« Fɛfɛ » = joli : le joli foulard.",
+        "act": {
+          "scene": "cloth",
+          "line": "Duku fɛfɛ no, mepa wo kyɛw.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k5a1-q11",
+        "type": "type-answer",
+        "question": "Type \"Market\" in Twi",
+        "questionFr": "Écris « Marché » en twi",
+        "correctAnswer": "Gua",
+        "explain": "\"Gua\" = market (also \"dwa\"). Kejetia in Kumasi is one of the biggest markets in West Africa.",
+        "explainFr": "« Gua » = marché (aussi « dwa »). Kejetia à Kumasi est l'un des plus grands marchés d'Afrique de l'Ouest."
+      },
+      {
+        "id": "tw-k5a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Twi?",
+        "questionFr": "Comment dit-on « Marché » en twi ?",
+        "correctAnswer": "Gua",
+        "options": [
+          "Gua",
+          "Kotoku",
+          "Ɔdɔfo",
+          "Tɔ ma me"
+        ],
+        "explain": "\"Gua\" = market (also \"dwa\"). Kejetia in Kumasi is one of the biggest markets in West Africa.",
+        "explainFr": "« Gua » = marché (aussi « dwa »). Kejetia à Kumasi est l'un des plus grands marchés d'Afrique de l'Ouest."
+      },
+      {
+        "id": "tw-k5a1-q13",
+        "type": "multiple-choice",
+        "question": "A seller calls you \"Ɔdɔfo!\" What does it mean?",
+        "questionFr": "Une vendeuse t'appelle « Ɔdɔfo ! » Que veut-il dire ?",
+        "correctAnswer": "Dear one (customer)",
+        "options": [
+          "Dear one (customer)",
+          "Thief",
+          "Teacher",
+          "Stranger"
+        ],
+        "correctAnswerFr": "Cher client",
+        "optionsFr": [
+          "Cher client",
+          "Voleur",
+          "Enseignant",
+          "Étranger"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ɔdɔfo, bra!",
+          "wave": true,
+          "reply": "Maakye!"
+        }
+      },
+      {
+        "id": "tw-k5a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer, dear\" in Twi?",
+        "questionFr": "Comment dit-on « Client, cher » en twi ?",
+        "correctAnswer": "Ɔdɔfo",
+        "options": [
+          "Gua",
+          "Batakari",
+          "Ɔdɔfo",
+          "Tɔ ma me"
+        ],
+        "explain": "\"Ɔdɔfo\" = loved one: sellers call a customer this.",
+        "explainFr": "« Ɔdɔfo » = bien-aimé : les vendeurs appellent ainsi le client."
+      },
+      {
+        "id": "tw-k5a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Adinkra cloth\" in Twi?",
+        "questionFr": "Comment dit-on « Tissu adinkra » en twi ?",
+        "correctAnswer": "Adinkra",
+        "options": [
+          "Ɔdɔfo",
+          "Adinkra",
+          "Tɔ ma me",
+          "Gua"
+        ],
+        "explain": "\"Adinkra\" = cloth stamped with symbols like Gye Nyame and Sankofa.",
+        "explainFr": "« Adinkra » = tissu imprimé de symboles comme Gye Nyame et Sankofa."
+      },
+      {
+        "id": "tw-k5a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Gye sika no, ɔdɔfo.\"",
+        "questionFr": "Fais ce que demande Ama : « Gye sika no, ɔdɔfo. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Gye sika no, ɔdɔfo.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "tw-k5a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy for me\" in Twi?",
+        "questionFr": "Comment dit-on « Achète-moi » en twi ?",
+        "correctAnswer": "Tɔ ma me",
+        "options": [
+          "Tɔ ma me",
+          "Gua",
+          "Ɔdɔfo",
+          "Batakari"
+        ],
+        "explain": "\"Tɔ ma me\" = Buy for me.",
+        "explainFr": "« Tɔ ma me » = Achète-moi."
+      },
+      {
+        "id": "tw-k5a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Twi?",
+        "questionFr": "Comment dit-on « Sac » en twi ?",
+        "correctAnswer": "Kotoku",
+        "options": [
+          "Adinkra",
+          "Ɔdɔfo",
+          "Gua",
+          "Kotoku"
+        ],
+        "explain": "\"Kotoku\" = Bag.",
+        "explainFr": "« Kotoku » = Sac."
+      },
+      {
+        "id": "tw-k5a1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Mepɛ mpaboa no.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Mepɛ mpaboa no. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "The sandals.",
+        "explainFr": "Les sandales.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mepɛ mpaboa no.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k5a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Smock\" in Twi?",
+        "questionFr": "Comment dit-on « Blouse tissée » en twi ?",
+        "correctAnswer": "Batakari",
+        "options": [
+          "Adinkra",
+          "Gua",
+          "Ɔdɔfo",
+          "Batakari"
+        ],
+        "explain": "\"Batakari\" = the striped hand-woven smock from the north of Ghana.",
+        "explainFr": "« Batakari » = la blouse tissée à rayures du nord du Ghana."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5a-2",
+    "stageId": "twi-stage-5",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kwasiada to Memeneda: the days",
+    "titleFr": "Kwasiada à Memeneda : les jours",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5a2-q1",
+        "type": "multiple-choice",
+        "question": "Akan names come from the day you were born. Kwasi and Akosua are born on ...?",
+        "questionFr": "Les noms akan viennent du jour de naissance. Kwasi et Akosua sont nés le ... ?",
+        "correctAnswer": "Kwasiada",
+        "options": [
+          "Kwasiada",
+          "Dwoada",
+          "Fiada",
+          "Memeneda"
+        ],
+        "explain": "Kwasiada = Sunday: boys Kwasi, girls Akosua.",
+        "explainFr": "Kwasiada = dimanche : garçons Kwasi, filles Akosua."
+      },
+      {
+        "id": "tw-k5a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kwasiada\" mean?",
+        "questionFr": "Que veut dire « Kwasiada » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Thursday",
+          "Saturday",
+          "Sunday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Jeudi",
+          "Samedi",
+          "Dimanche",
+          "Mercredi"
+        ],
+        "explain": "\"Kwasiada\" = Sunday.",
+        "explainFr": "« Kwasiada » = Dimanche."
+      },
+      {
+        "id": "tw-k5a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dwoada\" mean?",
+        "questionFr": "Que veut dire « Dwoada » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Monday",
+          "Tuesday",
+          "Sunday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Lundi",
+          "Mardi",
+          "Dimanche",
+          "Mercredi"
+        ],
+        "explain": "\"Dwoada\" = Monday.",
+        "explainFr": "« Dwoada » = Lundi."
+      },
+      {
+        "id": "tw-k5a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Benada\" mean?",
+        "questionFr": "Que veut dire « Benada » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Friday",
+          "Tuesday",
+          "Monday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Vendredi",
+          "Mardi",
+          "Lundi",
+          "Mercredi"
+        ],
+        "explain": "\"Benada\" = Tuesday.",
+        "explainFr": "« Benada » = Mardi."
+      },
+      {
+        "id": "tw-k5a2-q5",
+        "type": "multiple-choice",
+        "question": "Ɛnnɛ yɛ Dwoada. Ɔkyena yɛ ...?",
+        "questionFr": "Ɛnnɛ yɛ Dwoada. Ɔkyena yɛ ... ?",
+        "correctAnswer": "Benada",
+        "options": [
+          "Benada",
+          "Kwasiada",
+          "Fiada",
+          "Yawoada"
+        ],
+        "explain": "Today Monday, tomorrow Tuesday.",
+        "explainFr": "Aujourd'hui lundi, demain mardi."
+      },
+      {
+        "id": "tw-k5a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Wukuada\" mean?",
+        "questionFr": "Que veut dire « Wukuada » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Friday",
+          "Wednesday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Vendredi",
+          "Mercredi",
+          "Dimanche",
+          "Samedi"
+        ],
+        "explain": "\"Wukuada\" = Wednesday.",
+        "explainFr": "« Wukuada » = Mercredi."
+      },
+      {
+        "id": "tw-k5a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yawoada\" mean?",
+        "questionFr": "Que veut dire « Yawoada » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Saturday",
+          "Wednesday",
+          "Monday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Samedi",
+          "Mercredi",
+          "Lundi",
+          "Jeudi"
+        ],
+        "explain": "\"Yawoada\" = Thursday.",
+        "explainFr": "« Yawoada » = Jeudi."
+      },
+      {
+        "id": "tw-k5a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Fiada\" mean?",
+        "questionFr": "Que veut dire « Fiada » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Tuesday",
+          "Friday",
+          "Wednesday",
+          "Sunday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Mardi",
+          "Vendredi",
+          "Mercredi",
+          "Dimanche"
+        ],
+        "explain": "\"Fiada\" = Friday.",
+        "explainFr": "« Fiada » = Vendredi."
+      },
+      {
+        "id": "tw-k5a2-q9",
+        "type": "multiple-choice",
+        "question": "Kofi is born on Friday. Which day?",
+        "questionFr": "Kofi est né un vendredi. Quel jour ?",
+        "correctAnswer": "Fiada",
+        "options": [
+          "Fiada",
+          "Wukuada",
+          "Yawoada",
+          "Memeneda"
+        ]
+      },
+      {
+        "id": "tw-k5a2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Memeneda\" mean?",
+        "questionFr": "Que veut dire « Memeneda » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Tuesday",
+          "Wednesday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Mardi",
+          "Mercredi",
+          "Dimanche",
+          "Samedi"
+        ],
+        "explain": "\"Memeneda\" = Saturday.",
+        "explainFr": "« Memeneda » = Samedi."
+      },
+      {
+        "id": "tw-k5a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Twi?",
+        "questionFr": "Comment dit-on « Dimanche » en twi ?",
+        "correctAnswer": "Kwasiada",
+        "options": [
+          "Yawoada",
+          "Memeneda",
+          "Fiada",
+          "Kwasiada"
+        ],
+        "explain": "\"Kwasiada\" = Sunday.",
+        "explainFr": "« Kwasiada » = Dimanche."
+      },
+      {
+        "id": "tw-k5a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Twi?",
+        "questionFr": "Comment dit-on « Mardi » en twi ?",
+        "correctAnswer": "Benada",
+        "options": [
+          "Benada",
+          "Memeneda",
+          "Wukuada",
+          "Dwoada"
+        ],
+        "explain": "\"Benada\" = Tuesday.",
+        "explainFr": "« Benada » = Mardi."
+      },
+      {
+        "id": "tw-k5a2-q13",
+        "type": "multiple-choice",
+        "question": "Kwabena is born on Tuesday. Which day?",
+        "questionFr": "Kwabena est né un mardi. Quel jour ?",
+        "correctAnswer": "Benada",
+        "options": [
+          "Benada",
+          "Dwoada",
+          "Kwasiada",
+          "Fiada"
+        ]
+      },
+      {
+        "id": "tw-k5a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Twi?",
+        "questionFr": "Comment dit-on « Mercredi » en twi ?",
+        "correctAnswer": "Wukuada",
+        "options": [
+          "Yawoada",
+          "Dwoada",
+          "Kwasiada",
+          "Wukuada"
+        ],
+        "explain": "\"Wukuada\" = Wednesday.",
+        "explainFr": "« Wukuada » = Mercredi."
+      },
+      {
+        "id": "tw-k5a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Twi?",
+        "questionFr": "Comment dit-on « Jeudi » en twi ?",
+        "correctAnswer": "Yawoada",
+        "options": [
+          "Dwoada",
+          "Yawoada",
+          "Wukuada",
+          "Kwasiada"
+        ],
+        "explain": "\"Yawoada\" = Thursday.",
+        "explainFr": "« Yawoada » = Jeudi."
+      },
+      {
+        "id": "tw-k5a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Twi?",
+        "questionFr": "Comment dit-on « Vendredi » en twi ?",
+        "correctAnswer": "Fiada",
+        "options": [
+          "Yawoada",
+          "Wukuada",
+          "Benada",
+          "Fiada"
+        ],
+        "explain": "\"Fiada\" = Friday.",
+        "explainFr": "« Fiada » = Vendredi."
+      },
+      {
+        "id": "tw-k5a2-q17",
+        "type": "type-answer",
+        "question": "Type \"Saturday\" in Twi.",
+        "questionFr": "Écris « samedi » en twi.",
+        "correctAnswer": "Memeneda"
+      },
+      {
+        "id": "tw-k5a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monday\" in Twi?",
+        "questionFr": "Comment dit-on « Lundi » en twi ?",
+        "correctAnswer": "Dwoada",
+        "options": [
+          "Fiada",
+          "Dwoada",
+          "Kwasiada",
+          "Wukuada"
+        ],
+        "explain": "\"Dwoada\" = Monday.",
+        "explainFr": "« Dwoada » = Lundi."
+      },
+      {
+        "id": "tw-k5a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Twi?",
+        "questionFr": "Comment dit-on « Samedi » en twi ?",
+        "correctAnswer": "Memeneda",
+        "options": [
+          "Benada",
+          "Kwasiada",
+          "Wukuada",
+          "Memeneda"
+        ],
+        "explain": "\"Memeneda\" = Saturday.",
+        "explainFr": "« Memeneda » = Samedi."
+      },
+      {
+        "id": "tw-k5a2-q20",
+        "type": "type-answer",
+        "question": "Type \"Sunday\" in Twi",
+        "questionFr": "Écris « Dimanche » en twi",
+        "correctAnswer": "Kwasiada",
+        "explain": "\"Kwasiada\" = Sunday.",
+        "explainFr": "« Kwasiada » = Dimanche."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5a-3",
+    "stageId": "twi-stage-5",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Te so kakra: bargaining",
+    "titleFr": "Te so kakra : marchander",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5a3-q1",
+        "type": "multiple-choice",
+        "question": "The kente is 300 cedis. You think it is too much. What do you say?",
+        "questionFr": "Le kente coûte 300 cédis. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "Te so kakra",
+        "options": [
+          "Te so kakra",
+          "Ma me nsesa",
+          "Ɛyɛ fɛ",
+          "Medaase"
+        ]
+      },
+      {
+        "id": "tw-k5a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ sɛn?\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ sɛn? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "It is fine, deal",
+          "Lower the price",
+          "How much is it?",
+          "I cannot"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "C'est bon",
+          "Baisse le prix",
+          "Combien ça coûte ?",
+          "Je ne peux pas"
+        ],
+        "explain": "\"Ɛyɛ sɛn?\" = How much is it?",
+        "explainFr": "« Ɛyɛ sɛn? » = Combien ça coûte ?"
+      },
+      {
+        "id": "tw-k5a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Te so\" mean?",
+        "questionFr": "Que veut dire « Te so » ?",
+        "correctAnswer": "Lower the price",
+        "options": [
+          "Give me something extra",
+          "It is fine, deal",
+          "Lower the price",
+          "I cannot"
+        ],
+        "correctAnswerFr": "Baisse le prix",
+        "optionsFr": [
+          "Donne-moi un petit plus",
+          "C'est bon",
+          "Baisse le prix",
+          "Je ne peux pas"
+        ],
+        "explain": "\"Te so\" = Lower the price.",
+        "explainFr": "« Te so » = Baisse le prix."
+      },
+      {
+        "id": "tw-k5a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ma me nkyɛ\" mean?",
+        "questionFr": "Que veut dire « Ma me nkyɛ » ?",
+        "correctAnswer": "Give me something extra",
+        "options": [
+          "Lower the price",
+          "I cannot",
+          "Price",
+          "Give me something extra"
+        ],
+        "correctAnswerFr": "Donne-moi un petit plus",
+        "optionsFr": [
+          "Baisse le prix",
+          "Je ne peux pas",
+          "Prix",
+          "Donne-moi un petit plus"
+        ],
+        "explain": "\"Nkyɛ\" = the little extra a seller adds for a good customer.",
+        "explainFr": "« Nkyɛ » = le petit supplément pour un bon client."
+      },
+      {
+        "id": "tw-k5a3-q5",
+        "type": "multiple-choice",
+        "question": "The seller: \"Mentumi nte so.\" What does she mean?",
+        "questionFr": "La vendeuse : « Mentumi nte so. » Que veut-elle dire ?",
+        "correctAnswer": "I cannot lower it",
+        "options": [
+          "I cannot lower it",
+          "I will lower it",
+          "It is free",
+          "Come tomorrow"
+        ],
+        "correctAnswerFr": "Je ne peux pas baisser",
+        "optionsFr": [
+          "Je ne peux pas baisser",
+          "Je vais baisser",
+          "C'est gratuit",
+          "Reviens demain"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mentumi nte so."
+        }
+      },
+      {
+        "id": "tw-k5a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ » ?",
+        "correctAnswer": "It is fine, deal",
+        "options": [
+          "Lower the price",
+          "I cannot",
+          "Price",
+          "It is fine, deal"
+        ],
+        "correctAnswerFr": "C'est bon",
+        "optionsFr": [
+          "Baisse le prix",
+          "Je ne peux pas",
+          "Prix",
+          "C'est bon"
+        ],
+        "explain": "\"Ɛyɛ\" = It is fine, deal.",
+        "explainFr": "« Ɛyɛ » = C'est bon."
+      },
+      {
+        "id": "tw-k5a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mentumi\" mean?",
+        "questionFr": "Que veut dire « Mentumi » ?",
+        "correctAnswer": "I cannot",
+        "options": [
+          "I cannot",
+          "Give me something extra",
+          "Lower the price",
+          "It is fine, deal"
+        ],
+        "correctAnswerFr": "Je ne peux pas",
+        "optionsFr": [
+          "Je ne peux pas",
+          "Donne-moi un petit plus",
+          "Baisse le prix",
+          "C'est bon"
+        ],
+        "explain": "\"Mentumi\" = I cannot.",
+        "explainFr": "« Mentumi » = Je ne peux pas."
+      },
+      {
+        "id": "tw-k5a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛboɔ\" mean?",
+        "questionFr": "Que veut dire « Ɛboɔ » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "It is fine, deal",
+          "Give me something extra",
+          "Price",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "C'est bon",
+          "Donne-moi un petit plus",
+          "Prix",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Ɛboɔ\" = Price.",
+        "explainFr": "« Ɛboɔ » = Prix."
+      },
+      {
+        "id": "tw-k5a3-q9",
+        "type": "multiple-choice",
+        "question": "Ama brought things for the shop and says: \"Ɛyɛ, ma me sidi aduasa.\" Pay with GH₵10 notes.",
+        "questionFr": "Ama a livré la boutique et dit : « Ɛyɛ, ma me sidi aduasa. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Deal: thirty cedis.",
+        "explainFr": "Marché conclu : trente cédis.",
+        "act": {
+          "scene": "shop",
+          "line": "Ɛyɛ, ma me sidi aduasa.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k5a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I cannot\" in Twi?",
+        "questionFr": "Comment dit-on « Je ne peux pas » en twi ?",
+        "correctAnswer": "Mentumi",
+        "options": [
+          "Mentumi",
+          "Ɛyɛ",
+          "Ɛyɛ sɛn?",
+          "Ɛboɔ"
+        ],
+        "explain": "\"Mentumi\" = I cannot.",
+        "explainFr": "« Mentumi » = Je ne peux pas."
+      },
+      {
+        "id": "tw-k5a3-q11",
+        "type": "type-answer",
+        "question": "Type \"Give me something extra\" in Twi",
+        "questionFr": "Écris « Donne-moi un petit plus » en twi",
+        "correctAnswer": "Ma me nkyɛ",
+        "explain": "\"Nkyɛ\" = the little extra a seller adds for a good customer.",
+        "explainFr": "« Nkyɛ » = le petit supplément pour un bon client."
+      },
+      {
+        "id": "tw-k5a3-q12",
+        "type": "type-answer",
+        "question": "Type \"How much is it?\" in Twi",
+        "questionFr": "Écris « Combien ça coûte ? » en twi",
+        "correctAnswer": "Ɛyɛ sɛn",
+        "explain": "\"Ɛyɛ sɛn?\" = How much is it?",
+        "explainFr": "« Ɛyɛ sɛn? » = Combien ça coûte ?"
+      },
+      {
+        "id": "tw-k5a3-q13",
+        "type": "multiple-choice",
+        "question": "You buy a lot. You smile and ask for a little extra. What do you say?",
+        "questionFr": "Tu achètes beaucoup. Tu souris et demandes un petit plus. Que dis-tu ?",
+        "correctAnswer": "Ma me nkyɛ",
+        "options": [
+          "Ma me nkyɛ",
+          "Te so",
+          "Mentumi",
+          "Asa"
+        ]
+      },
+      {
+        "id": "tw-k5a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price\" in Twi?",
+        "questionFr": "Comment dit-on « Baisse le prix » en twi ?",
+        "correctAnswer": "Te so",
+        "options": [
+          "Mentumi",
+          "Ɛyɛ",
+          "Te so",
+          "Ɛyɛ sɛn?"
+        ],
+        "explain": "\"Te so\" = Lower the price.",
+        "explainFr": "« Te so » = Baisse le prix."
+      },
+      {
+        "id": "tw-k5a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is fine, deal\" in Twi?",
+        "questionFr": "Comment dit-on « C'est bon » en twi ?",
+        "correctAnswer": "Ɛyɛ",
+        "options": [
+          "Mentumi",
+          "Te so",
+          "Ɛboɔ",
+          "Ɛyɛ"
+        ],
+        "explain": "\"Ɛyɛ\" = It is fine, deal.",
+        "explainFr": "« Ɛyɛ » = C'est bon."
+      },
+      {
+        "id": "tw-k5a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Twi?",
+        "questionFr": "Comment dit-on « Prix » en twi ?",
+        "correctAnswer": "Ɛboɔ",
+        "options": [
+          "Mentumi",
+          "Ɛyɛ sɛn?",
+          "Ɛboɔ",
+          "Ma me nkyɛ"
+        ],
+        "explain": "\"Ɛboɔ\" = Price.",
+        "explainFr": "« Ɛboɔ » = Prix."
+      },
+      {
+        "id": "tw-k5a3-q17",
+        "type": "multiple-choice",
+        "question": "Nana Owusu brought things for the shop and says: \"Ne nyinaa yɛ sidi aduonum.\" Pay with GH₵10 notes.",
+        "questionFr": "Nana Owusu a livré la boutique et dit : « Ne nyinaa yɛ sidi aduonum. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Fifty cedis in all.",
+        "explainFr": "Cinquante cédis en tout.",
+        "act": {
+          "scene": "shop",
+          "line": "Ne nyinaa yɛ sidi aduonum.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k5a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Twi?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en twi ?",
+        "correctAnswer": "Ɛyɛ sɛn?",
+        "options": [
+          "Ma me nkyɛ",
+          "Ɛyɛ",
+          "Ɛyɛ sɛn?",
+          "Mentumi"
+        ],
+        "explain": "\"Ɛyɛ sɛn?\" = How much is it?",
+        "explainFr": "« Ɛyɛ sɛn? » = Combien ça coûte ?"
+      },
+      {
+        "id": "tw-k5a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me something extra\" in Twi?",
+        "questionFr": "Comment dit-on « Donne-moi un petit plus » en twi ?",
+        "correctAnswer": "Ma me nkyɛ",
+        "options": [
+          "Mentumi",
+          "Ma me nkyɛ",
+          "Ɛyɛ",
+          "Te so"
+        ],
+        "explain": "\"Nkyɛ\" = the little extra a seller adds for a good customer.",
+        "explainFr": "« Nkyɛ » = le petit supplément pour un bon client."
+      },
+      {
+        "id": "tw-k5a3-q20",
+        "type": "type-answer",
+        "question": "Type \"Lower the price\" in Twi",
+        "questionFr": "Écris « Baisse le prix » en twi",
+        "correctAnswer": "Te so",
+        "explain": "\"Te so\" = Lower the price.",
+        "explainFr": "« Te so » = Baisse le prix."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5a-4",
+    "stageId": "twi-stage-5",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ti, aniwa, nsa: the body",
+    "titleFr": "Ti, aniwa, nsa : le corps",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ti\" mean?",
+        "questionFr": "Que veut dire « Ti » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Ear",
+          "Mouth",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Oreille",
+          "Bouche",
+          "Yeux"
+        ],
+        "explain": "\"Ti\" = Head.",
+        "explainFr": "« Ti » = Tête."
+      },
+      {
+        "id": "tw-k5a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Fa wo nsa ka wo ti.\"",
+        "questionFr": "Fais ce que dit Ama : « Fa wo nsa ka wo ti. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Fa wo nsa ka\" = touch with your hand; \"wo ti\" = your head.",
+        "explainFr": "« Fa wo nsa ka » = touche de ta main ; « wo ti » = ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Fa wo nsa ka wo ti.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k5a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Aniwa\" mean?",
+        "questionFr": "Que veut dire « Aniwa » ?",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Eyes",
+          "Mouth",
+          "Head",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Yeux",
+          "Bouche",
+          "Tête",
+          "Jambe, pied"
+        ],
+        "explain": "\"Aniwa\" = Eyes.",
+        "explainFr": "« Aniwa » = Yeux."
+      },
+      {
+        "id": "tw-k5a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Hwene\" mean?",
+        "questionFr": "Que veut dire « Hwene » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Ear",
+          "Hand",
+          "Nose",
+          "Head"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Oreille",
+          "Main",
+          "Nez",
+          "Tête"
+        ],
+        "explain": "\"Hwene\" = Nose.",
+        "explainFr": "« Hwene » = Nez."
+      },
+      {
+        "id": "tw-k5a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena says: \"Fa wo nsa ka w'aniwa.\"",
+        "questionFr": "Fais ce que dit Kwabena : « Fa wo nsa ka w'aniwa. »",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Aniwa\" = eyes.",
+        "explainFr": "« Aniwa » = yeux.",
+        "act": {
+          "scene": "body",
+          "line": "Fa wo nsa ka w'aniwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k5a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ano\" mean?",
+        "questionFr": "Que veut dire « Ano » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Ear",
+          "Leg, foot",
+          "Head",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Oreille",
+          "Jambe, pied",
+          "Tête",
+          "Bouche"
+        ],
+        "explain": "\"Ano\" = Mouth.",
+        "explainFr": "« Ano » = Bouche."
+      },
+      {
+        "id": "tw-k5a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Aso\" mean?",
+        "questionFr": "Que veut dire « Aso » ?",
+        "correctAnswer": "Ear",
+        "options": [
+          "Ear",
+          "Leg, foot",
+          "Head",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Oreille",
+          "Jambe, pied",
+          "Tête",
+          "Bouche"
+        ],
+        "explain": "\"Aso\" = Ear.",
+        "explainFr": "« Aso » = Oreille."
+      },
+      {
+        "id": "tw-k5a4-q8",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Fa wo nsa ka wo hwene.\"",
+        "questionFr": "Fais ce que dit Ama : « Fa wo nsa ka wo hwene. »",
+        "correctAnswer": "Nose",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Hwene\" = nose.",
+        "explainFr": "« Hwene » = nez.",
+        "act": {
+          "scene": "body",
+          "line": "Fa wo nsa ka wo hwene.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k5a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Nsa\" mean?",
+        "questionFr": "Que veut dire « Nsa » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Hand",
+          "Mouth",
+          "Ear"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Main",
+          "Bouche",
+          "Oreille"
+        ],
+        "explain": "\"Nsa\" = Hand.",
+        "explainFr": "« Nsa » = Main."
+      },
+      {
+        "id": "tw-k5a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Nan\" mean?",
+        "questionFr": "Que veut dire « Nan » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Nose",
+          "Leg, foot",
+          "Eyes",
+          "Ear"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Nez",
+          "Jambe, pied",
+          "Yeux",
+          "Oreille"
+        ],
+        "explain": "\"Nan\" = Leg, foot.",
+        "explainFr": "« Nan » = Jambe, pied."
+      },
+      {
+        "id": "tw-k5a4-q11",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Fa wo nsa ka w'ano.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Fa wo nsa ka w'ano. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Ano\" = mouth.",
+        "explainFr": "« Ano » = bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Fa wo nsa ka w'ano.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k5a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eyes\" in Twi?",
+        "questionFr": "Comment dit-on « Yeux » en twi ?",
+        "correctAnswer": "Aniwa",
+        "options": [
+          "Aniwa",
+          "Ti",
+          "Ano",
+          "Nan"
+        ],
+        "explain": "\"Aniwa\" = Eyes.",
+        "explainFr": "« Aniwa » = Yeux."
+      },
+      {
+        "id": "tw-k5a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand\" in Twi?",
+        "questionFr": "Comment dit-on « Main » en twi ?",
+        "correctAnswer": "Nsa",
+        "options": [
+          "Nsa",
+          "Aso",
+          "Ti",
+          "Ano"
+        ],
+        "explain": "\"Nsa\" = Hand.",
+        "explainFr": "« Nsa » = Main."
+      },
+      {
+        "id": "tw-k5a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena says: \"Fa wo nsa ka w'aso.\"",
+        "questionFr": "Fais ce que dit Kwabena : « Fa wo nsa ka w'aso. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "\"Aso\" = ear.",
+        "explainFr": "« Aso » = oreille.",
+        "act": {
+          "scene": "body",
+          "line": "Fa wo nsa ka w'aso.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k5a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Twi?",
+        "questionFr": "Comment dit-on « Nez » en twi ?",
+        "correctAnswer": "Hwene",
+        "options": [
+          "Nsa",
+          "Ti",
+          "Hwene",
+          "Aso"
+        ],
+        "explain": "\"Hwene\" = Nose.",
+        "explainFr": "« Hwene » = Nez."
+      },
+      {
+        "id": "tw-k5a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Twi?",
+        "questionFr": "Comment dit-on « Bouche » en twi ?",
+        "correctAnswer": "Ano",
+        "options": [
+          "Ti",
+          "Ano",
+          "Aso",
+          "Aniwa"
+        ],
+        "explain": "\"Ano\" = Mouth.",
+        "explainFr": "« Ano » = Bouche."
+      },
+      {
+        "id": "tw-k5a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Kyerɛ me wo nsa.\"",
+        "questionFr": "Fais ce que dit Ama : « Kyerɛ me wo nsa. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Kyerɛ me\" = show me. Nsa = hand.",
+        "explainFr": "« Kyerɛ me » = montre-moi. Nsa = main.",
+        "act": {
+          "scene": "body",
+          "line": "Kyerɛ me wo nsa.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k5a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Twi?",
+        "questionFr": "Comment dit-on « Oreille » en twi ?",
+        "correctAnswer": "Aso",
+        "options": [
+          "Nsa",
+          "Hwene",
+          "Aso",
+          "Ano"
+        ],
+        "explain": "\"Aso\" = Ear.",
+        "explainFr": "« Aso » = Oreille."
+      },
+      {
+        "id": "tw-k5a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Twi?",
+        "questionFr": "Comment dit-on « Tête » en twi ?",
+        "correctAnswer": "Ti",
+        "options": [
+          "Aso",
+          "Nsa",
+          "Ti",
+          "Hwene"
+        ],
+        "explain": "\"Ti\" = Head.",
+        "explainFr": "« Ti » = Tête."
+      },
+      {
+        "id": "tw-k5a4-q20",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Fa wo nsa ka wo nan.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Fa wo nsa ka wo nan. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "\"Nan\" = leg and foot.",
+        "explainFr": "« Nan » = jambe et pied.",
+        "act": {
+          "scene": "body",
+          "line": "Fa wo nsa ka wo nan.",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k5a-5",
+    "stageId": "twi-stage-5",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the market chest",
+    "titleFr": "Révision : le coffre du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Twi?",
+        "questionFr": "Comment dit-on « Sac » en twi ?",
+        "correctAnswer": "Kotoku",
+        "options": [
+          "Adinkra",
+          "Ɔdɔfo",
+          "Gua",
+          "Kotoku"
+        ],
+        "explain": "\"Kotoku\" = Bag.",
+        "explainFr": "« Kotoku » = Sac."
+      },
+      {
+        "id": "tw-k5a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price\" in Twi?",
+        "questionFr": "Comment dit-on « Baisse le prix » en twi ?",
+        "correctAnswer": "Te so",
+        "options": [
+          "Mentumi",
+          "Ɛyɛ",
+          "Te so",
+          "Ɛyɛ sɛn?"
+        ],
+        "explain": "\"Te so\" = Lower the price.",
+        "explainFr": "« Te so » = Baisse le prix."
+      },
+      {
+        "id": "tw-k5a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Wukuada\" mean?",
+        "questionFr": "Que veut dire « Wukuada » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Friday",
+          "Wednesday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Vendredi",
+          "Mercredi",
+          "Dimanche",
+          "Samedi"
+        ],
+        "explain": "\"Wukuada\" = Wednesday.",
+        "explainFr": "« Wukuada » = Mercredi."
+      },
+      {
+        "id": "tw-k5a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Twi?",
+        "questionFr": "Comment dit-on « Mardi » en twi ?",
+        "correctAnswer": "Benada",
+        "options": [
+          "Benada",
+          "Memeneda",
+          "Wukuada",
+          "Dwoada"
+        ],
+        "explain": "\"Benada\" = Tuesday.",
+        "explainFr": "« Benada » = Mardi."
+      },
+      {
+        "id": "tw-k5a5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena says: \"Fa wo nsa ka w'aniwa.\"",
+        "questionFr": "Fais ce que dit Kwabena : « Fa wo nsa ka w'aniwa. »",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Aniwa\" = eyes.",
+        "explainFr": "« Aniwa » = yeux.",
+        "act": {
+          "scene": "body",
+          "line": "Fa wo nsa ka w'aniwa.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k5a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yawoada\" mean?",
+        "questionFr": "Que veut dire « Yawoada » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Saturday",
+          "Wednesday",
+          "Monday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Samedi",
+          "Mercredi",
+          "Lundi",
+          "Jeudi"
+        ],
+        "explain": "\"Yawoada\" = Thursday.",
+        "explainFr": "« Yawoada » = Jeudi."
+      },
+      {
+        "id": "tw-k5a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Te so\" mean?",
+        "questionFr": "Que veut dire « Te so » ?",
+        "correctAnswer": "Lower the price",
+        "options": [
+          "Give me something extra",
+          "It is fine, deal",
+          "Lower the price",
+          "I cannot"
+        ],
+        "correctAnswerFr": "Baisse le prix",
+        "optionsFr": [
+          "Donne-moi un petit plus",
+          "C'est bon",
+          "Baisse le prix",
+          "Je ne peux pas"
+        ],
+        "explain": "\"Te so\" = Lower the price.",
+        "explainFr": "« Te so » = Baisse le prix."
+      },
+      {
+        "id": "tw-k5a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Hwene\" mean?",
+        "questionFr": "Que veut dire « Hwene » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Ear",
+          "Hand",
+          "Nose",
+          "Head"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Oreille",
+          "Main",
+          "Nez",
+          "Tête"
+        ],
+        "explain": "\"Hwene\" = Nose.",
+        "explainFr": "« Hwene » = Nez."
+      },
+      {
+        "id": "tw-k5a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand\" in Twi?",
+        "questionFr": "Comment dit-on « Main » en twi ?",
+        "correctAnswer": "Nsa",
+        "options": [
+          "Nsa",
+          "Aso",
+          "Ti",
+          "Ano"
+        ],
+        "explain": "\"Nsa\" = Hand.",
+        "explainFr": "« Nsa » = Main."
+      },
+      {
+        "id": "tw-k5a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Benada\" mean?",
+        "questionFr": "Que veut dire « Benada » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Friday",
+          "Tuesday",
+          "Monday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Vendredi",
+          "Mardi",
+          "Lundi",
+          "Mercredi"
+        ],
+        "explain": "\"Benada\" = Tuesday.",
+        "explainFr": "« Benada » = Mardi."
+      },
+      {
+        "id": "tw-k5a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ sɛn?\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ sɛn? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "It is fine, deal",
+          "Lower the price",
+          "How much is it?",
+          "I cannot"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "C'est bon",
+          "Baisse le prix",
+          "Combien ça coûte ?",
+          "Je ne peux pas"
+        ],
+        "explain": "\"Ɛyɛ sɛn?\" = How much is it?",
+        "explainFr": "« Ɛyɛ sɛn? » = Combien ça coûte ?"
+      },
+      {
+        "id": "tw-k5a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Twi?",
+        "questionFr": "Comment dit-on « Nez » en twi ?",
+        "correctAnswer": "Hwene",
+        "options": [
+          "Nsa",
+          "Ti",
+          "Hwene",
+          "Aso"
+        ],
+        "explain": "\"Hwene\" = Nose.",
+        "explainFr": "« Hwene » = Nez."
+      },
+      {
+        "id": "tw-k5a5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Ma me kotoku no.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Ma me kotoku no. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Kotoku\" = bag.",
+        "explainFr": "« Kotoku » = sac.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ma me kotoku no.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k5a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I cannot\" in Twi?",
+        "questionFr": "Comment dit-on « Je ne peux pas » en twi ?",
+        "correctAnswer": "Mentumi",
+        "options": [
+          "Mentumi",
+          "Ɛyɛ",
+          "Ɛyɛ sɛn?",
+          "Ɛboɔ"
+        ],
+        "explain": "\"Mentumi\" = I cannot.",
+        "explainFr": "« Mentumi » = Je ne peux pas."
+      },
+      {
+        "id": "tw-k5a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Adinkra cloth\" in Twi?",
+        "questionFr": "Comment dit-on « Tissu adinkra » en twi ?",
+        "correctAnswer": "Adinkra",
+        "options": [
+          "Ɔdɔfo",
+          "Adinkra",
+          "Tɔ ma me",
+          "Gua"
+        ],
+        "explain": "\"Adinkra\" = cloth stamped with symbols like Gye Nyame and Sankofa.",
+        "explainFr": "« Adinkra » = tissu imprimé de symboles comme Gye Nyame et Sankofa."
+      },
+      {
+        "id": "tw-k5a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Twi?",
+        "questionFr": "Comment dit-on « Samedi » en twi ?",
+        "correctAnswer": "Memeneda",
+        "options": [
+          "Benada",
+          "Kwasiada",
+          "Wukuada",
+          "Memeneda"
+        ],
+        "explain": "\"Memeneda\" = Saturday.",
+        "explainFr": "« Memeneda » = Samedi."
+      },
+      {
+        "id": "tw-k5a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Kotoku\" mean?",
+        "questionFr": "Que veut dire « Kotoku » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Buy for me",
+          "Adinkra cloth",
+          "Bag",
+          "Customer, dear"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Achète-moi",
+          "Tissu adinkra",
+          "Sac",
+          "Client, cher"
+        ],
+        "explain": "\"Kotoku\" = Bag.",
+        "explainFr": "« Kotoku » = Sac."
+      },
+      {
+        "id": "tw-k5a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Twi?",
+        "questionFr": "Comment dit-on « Oreille » en twi ?",
+        "correctAnswer": "Aso",
+        "options": [
+          "Nsa",
+          "Hwene",
+          "Aso",
+          "Ano"
+        ],
+        "explain": "\"Aso\" = Ear.",
+        "explainFr": "« Aso » = Oreille."
+      },
+      {
+        "id": "tw-k5a5-q19",
+        "type": "multiple-choice",
+        "question": "Nana Owusu brought things for the shop and says: \"Ne nyinaa yɛ sidi aduonum.\" Pay with GH₵10 notes.",
+        "questionFr": "Nana Owusu a livré la boutique et dit : « Ne nyinaa yɛ sidi aduonum. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Fifty cedis in all.",
+        "explainFr": "Cinquante cédis en tout.",
+        "act": {
+          "scene": "shop",
+          "line": "Ne nyinaa yɛ sidi aduonum.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k5a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ɔdɔfo\" mean?",
+        "questionFr": "Que veut dire « Ɔdɔfo » ?",
+        "correctAnswer": "Customer, dear",
+        "options": [
+          "Customer, dear",
+          "Bag",
+          "Buy for me",
+          "Adinkra cloth"
+        ],
+        "correctAnswerFr": "Client, cher",
+        "optionsFr": [
+          "Client, cher",
+          "Sac",
+          "Achète-moi",
+          "Tissu adinkra"
+        ],
+        "explain": "\"Ɔdɔfo\" = loved one: sellers call a customer this.",
+        "explainFr": "« Ɔdɔfo » = bien-aimé : les vendeurs appellent ainsi le client."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5a-6",
+    "stageId": "twi-stage-5",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A Saturday at Kejetia",
+    "titleFr": "Un samedi à Kejetia",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5a6-q1",
+        "type": "multiple-choice",
+        "question": "Memeneda morning: Ama says \"Yɛnkɔ Kejetia!\" What does she want?",
+        "questionFr": "Samedi matin : Ama dit « Yɛnkɔ Kejetia ! » Que veut-elle ?",
+        "correctAnswer": "To go to Kejetia",
+        "options": [
+          "To go to Kejetia",
+          "To sleep",
+          "To cook",
+          "To go to school"
+        ],
+        "correctAnswerFr": "Aller à Kejetia",
+        "optionsFr": [
+          "Aller à Kejetia",
+          "Dormir",
+          "Cuisiner",
+          "Aller à l'école"
+        ],
+        "explain": "\"Yɛnkɔ\" = let us go.",
+        "explainFr": "« Yɛnkɔ » = allons-y.",
+        "talk": {
+          "who": "ada",
+          "line": "Yɛnkɔ Kejetia!",
+          "wave": true
+        }
+      },
+      {
+        "id": "tw-k5a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Twi?",
+        "questionFr": "Comment dit-on « Prix » en twi ?",
+        "correctAnswer": "Ɛboɔ",
+        "options": [
+          "Mentumi",
+          "Ɛyɛ sɛn?",
+          "Ɛboɔ",
+          "Ma me nkyɛ"
+        ],
+        "explain": "\"Ɛboɔ\" = Price.",
+        "explainFr": "« Ɛboɔ » = Prix."
+      },
+      {
+        "id": "tw-k5a6-q3",
+        "type": "type-answer",
+        "question": "Type \"Sunday\" in Twi",
+        "questionFr": "Écris « Dimanche » en twi",
+        "correctAnswer": "Kwasiada",
+        "explain": "\"Kwasiada\" = Sunday.",
+        "explainFr": "« Kwasiada » = Dimanche."
+      },
+      {
+        "id": "tw-k5a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Ɔdɔfo, ma me kente no.\"",
+        "questionFr": "Fais ce que demande Ama : « Ɔdɔfo, ma me kente no. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The kente.",
+        "explainFr": "Le kente.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ɔdɔfo, ma me kente no.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k5a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Twi?",
+        "questionFr": "Comment dit-on « Oreille » en twi ?",
+        "correctAnswer": "Aso",
+        "options": [
+          "Nsa",
+          "Hwene",
+          "Aso",
+          "Ano"
+        ],
+        "explain": "\"Aso\" = Ear.",
+        "explainFr": "« Aso » = Oreille."
+      },
+      {
+        "id": "tw-k5a6-q6",
+        "type": "multiple-choice",
+        "question": "The kente is 300 cedis. You think it is too much. What do you say?",
+        "questionFr": "Le kente coûte 300 cédis. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "Te so kakra",
+        "options": [
+          "Te so kakra",
+          "Ma me nsesa",
+          "Ɛyɛ fɛ",
+          "Medaase"
+        ]
+      },
+      {
+        "id": "tw-k5a6-q7",
+        "type": "multiple-choice",
+        "question": "Too dear! What do you say?",
+        "questionFr": "Trop cher ! Que dis-tu ?",
+        "correctAnswer": "Te so kakra",
+        "options": [
+          "Te so kakra",
+          "Ma me nsesa",
+          "Mentumi",
+          "Yɛnkɔ"
+        ]
+      },
+      {
+        "id": "tw-k5a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Batakari\" mean?",
+        "questionFr": "Que veut dire « Batakari » ?",
+        "correctAnswer": "Smock",
+        "options": [
+          "Buy for me",
+          "Smock",
+          "Customer, dear",
+          "Market"
+        ],
+        "correctAnswerFr": "Blouse tissée",
+        "optionsFr": [
+          "Achète-moi",
+          "Blouse tissée",
+          "Client, cher",
+          "Marché"
+        ],
+        "explain": "\"Batakari\" = the striped hand-woven smock from the north of Ghana.",
+        "explainFr": "« Batakari » = la blouse tissée à rayures du nord du Ghana."
+      },
+      {
+        "id": "tw-k5a6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Tɔ ma me\" mean?",
+        "questionFr": "Que veut dire « Tɔ ma me » ?",
+        "correctAnswer": "Buy for me",
+        "options": [
+          "Customer, dear",
+          "Buy for me",
+          "Bag",
+          "Market"
+        ],
+        "correctAnswerFr": "Achète-moi",
+        "optionsFr": [
+          "Client, cher",
+          "Achète-moi",
+          "Sac",
+          "Marché"
+        ],
+        "explain": "\"Tɔ ma me\" = Buy for me.",
+        "explainFr": "« Tɔ ma me » = Achète-moi."
+      },
+      {
+        "id": "tw-k5a6-q10",
+        "type": "multiple-choice",
+        "question": "Ama brought things for the shop and says: \"Ɛyɛ, sidi aduanan.\" Pay with GH₵10 notes.",
+        "questionFr": "Ama a livré la boutique et dit : « Ɛyɛ, sidi aduanan. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty cedis.",
+        "explainFr": "Quarante cédis.",
+        "act": {
+          "scene": "shop",
+          "line": "Ɛyɛ, sidi aduanan.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k5a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Twi?",
+        "questionFr": "Comment dit-on « Mardi » en twi ?",
+        "correctAnswer": "Benada",
+        "options": [
+          "Benada",
+          "Memeneda",
+          "Wukuada",
+          "Dwoada"
+        ],
+        "explain": "\"Benada\" = Tuesday.",
+        "explainFr": "« Benada » = Mardi."
+      },
+      {
+        "id": "tw-k5a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Mentumi\" mean?",
+        "questionFr": "Que veut dire « Mentumi » ?",
+        "correctAnswer": "I cannot",
+        "options": [
+          "I cannot",
+          "Give me something extra",
+          "Lower the price",
+          "It is fine, deal"
+        ],
+        "correctAnswerFr": "Je ne peux pas",
+        "optionsFr": [
+          "Je ne peux pas",
+          "Donne-moi un petit plus",
+          "Baisse le prix",
+          "C'est bon"
+        ],
+        "explain": "\"Mentumi\" = I cannot.",
+        "explainFr": "« Mentumi » = Je ne peux pas."
+      },
+      {
+        "id": "tw-k5a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Nnipa dɔɔso! Kyerɛ me wo nsa.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Nnipa dɔɔso! Kyerɛ me wo nsa. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: give the elder your hand so you don't get lost.",
+        "explainFr": "Grande foule : donne la main à l'ancien pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "Nnipa dɔɔso! Kyerɛ me wo nsa.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k5a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Kotoku\" mean?",
+        "questionFr": "Que veut dire « Kotoku » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Buy for me",
+          "Adinkra cloth",
+          "Bag",
+          "Customer, dear"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Achète-moi",
+          "Tissu adinkra",
+          "Sac",
+          "Client, cher"
+        ],
+        "explain": "\"Kotoku\" = Bag.",
+        "explainFr": "« Kotoku » = Sac."
+      },
+      {
+        "id": "tw-k5a6-q15",
+        "type": "type-answer",
+        "question": "Type \"Lower the price\" in Twi",
+        "questionFr": "Écris « Baisse le prix » en twi",
+        "correctAnswer": "Te so",
+        "explain": "\"Te so\" = Lower the price.",
+        "explainFr": "« Te so » = Baisse le prix."
+      },
+      {
+        "id": "tw-k5a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena asks: \"Mepɛ mpaboa no.\"",
+        "questionFr": "Fais ce que demande Kwabena : « Mepɛ mpaboa no. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "New sandals for Kwabena.",
+        "explainFr": "Des sandales pour Kwabena.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mepɛ mpaboa no.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k5a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Kwasiada\" mean?",
+        "questionFr": "Que veut dire « Kwasiada » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Thursday",
+          "Saturday",
+          "Sunday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Jeudi",
+          "Samedi",
+          "Dimanche",
+          "Mercredi"
+        ],
+        "explain": "\"Kwasiada\" = Sunday.",
+        "explainFr": "« Kwasiada » = Dimanche."
+      },
+      {
+        "id": "tw-k5a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand\" in Twi?",
+        "questionFr": "Comment dit-on « Main » en twi ?",
+        "correctAnswer": "Nsa",
+        "options": [
+          "Nsa",
+          "Aso",
+          "Ti",
+          "Ano"
+        ],
+        "explain": "\"Nsa\" = Hand.",
+        "explainFr": "« Nsa » = Main."
+      },
+      {
+        "id": "tw-k5a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Twi?",
+        "questionFr": "Comment dit-on « Vendredi » en twi ?",
+        "correctAnswer": "Fiada",
+        "options": [
+          "Yawoada",
+          "Wukuada",
+          "Benada",
+          "Fiada"
+        ],
+        "explain": "\"Fiada\" = Friday.",
+        "explainFr": "« Fiada » = Vendredi."
+      },
+      {
+        "id": "tw-k5a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ » ?",
+        "correctAnswer": "It is fine, deal",
+        "options": [
+          "Lower the price",
+          "I cannot",
+          "Price",
+          "It is fine, deal"
+        ],
+        "correctAnswerFr": "C'est bon",
+        "optionsFr": [
+          "Baisse le prix",
+          "Je ne peux pas",
+          "Prix",
+          "C'est bon"
+        ],
+        "explain": "\"Ɛyɛ\" = It is fine, deal.",
+        "explainFr": "« Ɛyɛ » = C'est bon."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5a-7",
+    "stageId": "twi-stage-5",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The market test",
+    "titleFr": "L'épreuve du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5a7-q1",
+        "type": "multiple-choice",
+        "question": "The market test. A seller asks 100 cedis for a smock worth 60. Best answer?",
+        "questionFr": "L'épreuve du marché. Une vendeuse demande 100 cédis pour une blouse qui en vaut 60. Meilleure réponse ?",
+        "correctAnswer": "Ne bo yɛ den, te so kakra",
+        "options": [
+          "Ne bo yɛ den, te so kakra",
+          "Ɛyɛ, ma me",
+          "Mempɛ batakari",
+          "Ma me nsesa"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Sidi ɔha!"
+        }
+      },
+      {
+        "id": "tw-k5a7-m1",
+        "type": "multiple-choice",
+        "question": "Ama brought things for the shop and says: \"Ɛyɛ, sidi aduanan.\" Pay with GH₵10 notes.",
+        "questionFr": "Ama a livré la boutique et dit : « Ɛyɛ, sidi aduanan. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty cedis.",
+        "explainFr": "Quarante cédis.",
+        "act": {
+          "scene": "shop",
+          "line": "Ɛyɛ, sidi aduanan.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k5a7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Nan\" mean?",
+        "questionFr": "Que veut dire « Nan » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Nose",
+          "Leg, foot",
+          "Eyes",
+          "Ear"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Nez",
+          "Jambe, pied",
+          "Yeux",
+          "Oreille"
+        ],
+        "explain": "\"Nan\" = Leg, foot.",
+        "explainFr": "« Nan » = Jambe, pied."
+      },
+      {
+        "id": "tw-k5a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Fiada\" mean?",
+        "questionFr": "Que veut dire « Fiada » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Tuesday",
+          "Friday",
+          "Wednesday",
+          "Sunday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Mardi",
+          "Vendredi",
+          "Mercredi",
+          "Dimanche"
+        ],
+        "explain": "\"Fiada\" = Friday.",
+        "explainFr": "« Fiada » = Vendredi."
+      },
+      {
+        "id": "tw-k5a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Batakari\" mean?",
+        "questionFr": "Que veut dire « Batakari » ?",
+        "correctAnswer": "Smock",
+        "options": [
+          "Buy for me",
+          "Smock",
+          "Customer, dear",
+          "Market"
+        ],
+        "correctAnswerFr": "Blouse tissée",
+        "optionsFr": [
+          "Achète-moi",
+          "Blouse tissée",
+          "Client, cher",
+          "Marché"
+        ],
+        "explain": "\"Batakari\" = the striped hand-woven smock from the north of Ghana.",
+        "explainFr": "« Batakari » = la blouse tissée à rayures du nord du Ghana."
+      },
+      {
+        "id": "tw-k5a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer, dear\" in Twi?",
+        "questionFr": "Comment dit-on « Client, cher » en twi ?",
+        "correctAnswer": "Ɔdɔfo",
+        "options": [
+          "Gua",
+          "Batakari",
+          "Ɔdɔfo",
+          "Tɔ ma me"
+        ],
+        "explain": "\"Ɔdɔfo\" = loved one: sellers call a customer this.",
+        "explainFr": "« Ɔdɔfo » = bien-aimé : les vendeurs appellent ainsi le client."
+      },
+      {
+        "id": "tw-k5a7-m6",
+        "type": "type-answer",
+        "question": "Type \"Saturday\" in Twi.",
+        "questionFr": "Écris « samedi » en twi.",
+        "correctAnswer": "Memeneda"
+      },
+      {
+        "id": "tw-k5a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Aniwa\" mean?",
+        "questionFr": "Que veut dire « Aniwa » ?",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Eyes",
+          "Mouth",
+          "Head",
+          "Leg, foot"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Yeux",
+          "Bouche",
+          "Tête",
+          "Jambe, pied"
+        ],
+        "explain": "\"Aniwa\" = Eyes.",
+        "explainFr": "« Aniwa » = Yeux."
+      },
+      {
+        "id": "tw-k5a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Adinkra cloth\" in Twi?",
+        "questionFr": "Comment dit-on « Tissu adinkra » en twi ?",
+        "correctAnswer": "Adinkra",
+        "options": [
+          "Ɔdɔfo",
+          "Adinkra",
+          "Tɔ ma me",
+          "Gua"
+        ],
+        "explain": "\"Adinkra\" = cloth stamped with symbols like Gye Nyame and Sankofa.",
+        "explainFr": "« Adinkra » = tissu imprimé de symboles comme Gye Nyame et Sankofa."
+      },
+      {
+        "id": "tw-k5a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price\" in Twi?",
+        "questionFr": "Comment dit-on « Baisse le prix » en twi ?",
+        "correctAnswer": "Te so",
+        "options": [
+          "Mentumi",
+          "Ɛyɛ",
+          "Te so",
+          "Ɛyɛ sɛn?"
+        ],
+        "explain": "\"Te so\" = Lower the price.",
+        "explainFr": "« Te so » = Baisse le prix."
+      },
+      {
+        "id": "tw-k5a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Twi?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en twi ?",
+        "correctAnswer": "Ɛyɛ sɛn?",
+        "options": [
+          "Ma me nkyɛ",
+          "Ɛyɛ",
+          "Ɛyɛ sɛn?",
+          "Mentumi"
+        ],
+        "explain": "\"Ɛyɛ sɛn?\" = How much is it?",
+        "explainFr": "« Ɛyɛ sɛn? » = Combien ça coûte ?"
+      },
+      {
+        "id": "tw-k5a7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Ama asks: \"Ɔdɔfo, ma me kente no.\"",
+        "questionFr": "Fais ce que demande Ama : « Ɔdɔfo, ma me kente no. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The kente.",
+        "explainFr": "Le kente.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ɔdɔfo, ma me kente no.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k5a7-m12",
+        "type": "multiple-choice",
+        "question": "Kwabena is born on Tuesday. Which day?",
+        "questionFr": "Kwabena est né un mardi. Quel jour ?",
+        "correctAnswer": "Benada",
+        "options": [
+          "Benada",
+          "Dwoada",
+          "Kwasiada",
+          "Fiada"
+        ]
+      },
+      {
+        "id": "tw-k5a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Twi?",
+        "questionFr": "Comment dit-on « Bouche » en twi ?",
+        "correctAnswer": "Ano",
+        "options": [
+          "Ti",
+          "Ano",
+          "Aso",
+          "Aniwa"
+        ],
+        "explain": "\"Ano\" = Mouth.",
+        "explainFr": "« Ano » = Bouche."
+      },
+      {
+        "id": "tw-k5a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Give me something extra\" in Twi?",
+        "questionFr": "Comment dit-on « Donne-moi un petit plus » en twi ?",
+        "correctAnswer": "Ma me nkyɛ",
+        "options": [
+          "Mentumi",
+          "Ma me nkyɛ",
+          "Ɛyɛ",
+          "Te so"
+        ],
+        "explain": "\"Nkyɛ\" = the little extra a seller adds for a good customer.",
+        "explainFr": "« Nkyɛ » = le petit supplément pour un bon client."
+      },
+      {
+        "id": "tw-k5a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Adinkra\" mean?",
+        "questionFr": "Que veut dire « Adinkra » ?",
+        "correctAnswer": "Adinkra cloth",
+        "options": [
+          "Smock",
+          "Adinkra cloth",
+          "Bag",
+          "Market"
+        ],
+        "correctAnswerFr": "Tissu adinkra",
+        "optionsFr": [
+          "Blouse tissée",
+          "Tissu adinkra",
+          "Sac",
+          "Marché"
+        ],
+        "explain": "\"Adinkra\" = cloth stamped with symbols like Gye Nyame and Sankofa.",
+        "explainFr": "« Adinkra » = tissu imprimé de symboles comme Gye Nyame et Sankofa."
+      },
+      {
+        "id": "tw-k5a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Mentumi\" mean?",
+        "questionFr": "Que veut dire « Mentumi » ?",
+        "correctAnswer": "I cannot",
+        "options": [
+          "I cannot",
+          "Give me something extra",
+          "Lower the price",
+          "It is fine, deal"
+        ],
+        "correctAnswerFr": "Je ne peux pas",
+        "optionsFr": [
+          "Je ne peux pas",
+          "Donne-moi un petit plus",
+          "Baisse le prix",
+          "C'est bon"
+        ],
+        "explain": "\"Mentumi\" = I cannot.",
+        "explainFr": "« Mentumi » = Je ne peux pas."
+      },
+      {
+        "id": "tw-k5a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Twi?",
+        "questionFr": "Comment dit-on « Oreille » en twi ?",
+        "correctAnswer": "Aso",
+        "options": [
+          "Nsa",
+          "Hwene",
+          "Aso",
+          "Ano"
+        ],
+        "explain": "\"Aso\" = Ear.",
+        "explainFr": "« Aso » = Oreille."
+      },
+      {
+        "id": "tw-k5a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Benada\" mean?",
+        "questionFr": "Que veut dire « Benada » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Friday",
+          "Tuesday",
+          "Monday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Vendredi",
+          "Mardi",
+          "Lundi",
+          "Mercredi"
+        ],
+        "explain": "\"Benada\" = Tuesday.",
+        "explainFr": "« Benada » = Mardi."
+      },
+      {
+        "id": "tw-k5a7-q20",
+        "type": "multiple-choice",
+        "question": "The seller laughs: \"Woyɛ Kejetiani!\" What are you?",
+        "questionFr": "La vendeuse rit : « Woyɛ Kejetiani ! » Que es-tu ?",
+        "correctAnswer": "A Kejetia market person",
+        "options": [
+          "A Kejetia market person",
+          "A stranger",
+          "A drummer",
+          "A teacher"
+        ],
+        "correctAnswerFr": "Un habitué de Kejetia",
+        "optionsFr": [
+          "Un habitué de Kejetia",
+          "Un étranger",
+          "Un tambourineur",
+          "Un enseignant"
+        ],
+        "explain": "\"Kejetiani\" = one of Kejetia: your title for this stage!",
+        "explainFr": "« Kejetiani » = quelqu'un de Kejetia : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Woyɛ Kejetiani!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k5b-1",
+    "stageId": "twi-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Me ho nyɛ me den: I am not well",
+    "titleFr": "Me ho nyɛ me den : je ne vais pas bien",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5b1-q1",
+        "type": "multiple-choice",
+        "question": "Kwabena looks pale: \"Me ho nyɛ me den.\" What is wrong?",
+        "questionFr": "Kwabena est pâle : « Me ho nyɛ me den. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "He is not well",
+        "options": [
+          "He is not well",
+          "He is hungry",
+          "He is happy",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il ne va pas bien",
+        "optionsFr": [
+          "Il ne va pas bien",
+          "Il a faim",
+          "Il est content",
+          "Il est en retard"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Me ho nyɛ me den..."
+        }
+      },
+      {
+        "id": "tw-k5b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Me ho nyɛ me den\" mean?",
+        "questionFr": "Que veut dire « Me ho nyɛ me den » ?",
+        "correctAnswer": "I am not well",
+        "options": [
+          "I am well",
+          "I am not well",
+          "Fever, malaria",
+          "Sickness"
+        ],
+        "correctAnswerFr": "Je ne vais pas bien",
+        "optionsFr": [
+          "Je vais bien",
+          "Je ne vais pas bien",
+          "Fièvre, paludisme",
+          "Maladie"
+        ],
+        "explain": "\"Me ho nyɛ me den\" = my body is not strong for me: I am unwell.",
+        "explainFr": "« Me ho nyɛ me den » = mon corps n'est pas fort : je suis malade."
+      },
+      {
+        "id": "tw-k5b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yareɛ\" mean?",
+        "questionFr": "Que veut dire « Yareɛ » ?",
+        "correctAnswer": "Sickness",
+        "options": [
+          "How are you (your body)?",
+          "I am well",
+          "Sickness",
+          "Fever, malaria"
+        ],
+        "correctAnswerFr": "Maladie",
+        "optionsFr": [
+          "Comment vas-tu ?",
+          "Je vais bien",
+          "Maladie",
+          "Fièvre, paludisme"
+        ],
+        "explain": "\"Yareɛ\" = Sickness.",
+        "explainFr": "« Yareɛ » = Maladie."
+      },
+      {
+        "id": "tw-k5b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Atiridii\" mean?",
+        "questionFr": "Que veut dire « Atiridii » ?",
+        "correctAnswer": "Fever, malaria",
+        "options": [
+          "Fever, malaria",
+          "Sickness",
+          "I am well",
+          "I am not well"
+        ],
+        "correctAnswerFr": "Fièvre, paludisme",
+        "optionsFr": [
+          "Fièvre, paludisme",
+          "Maladie",
+          "Je vais bien",
+          "Je ne vais pas bien"
+        ],
+        "explain": "\"Atiridii\" = Fever, malaria.",
+        "explainFr": "« Atiridii » = Fièvre, paludisme."
+      },
+      {
+        "id": "tw-k5b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Fa wo nsa ka wo ti: ɛyɛ hyew?\"",
+        "questionFr": "Fais ce que dit Ama : « Fa wo nsa ka wo ti: ɛyɛ hyew? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot head can mean atiridii (fever).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Une tête chaude peut vouloir dire atiridii (fièvre).",
+        "act": {
+          "scene": "body",
+          "line": "Fa wo nsa ka wo ti: ɛyɛ hyew?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k5b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mabrɛ\" mean?",
+        "questionFr": "Que veut dire « Mabrɛ » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "I am well",
+          "I am tired",
+          "I am not well",
+          "Sickness"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Je vais bien",
+          "Je suis fatigué",
+          "Je ne vais pas bien",
+          "Maladie"
+        ],
+        "explain": "\"Mabrɛ\" = I am tired.",
+        "explainFr": "« Mabrɛ » = Je suis fatigué."
+      },
+      {
+        "id": "tw-k5b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Wo ho te sɛn?\" mean?",
+        "questionFr": "Que veut dire « Wo ho te sɛn? » ?",
+        "correctAnswer": "How are you (your body)?",
+        "options": [
+          "How are you (your body)?",
+          "Fever, malaria",
+          "I am tired",
+          "I am not well"
+        ],
+        "correctAnswerFr": "Comment vas-tu ?",
+        "optionsFr": [
+          "Comment vas-tu ?",
+          "Fièvre, paludisme",
+          "Je suis fatigué",
+          "Je ne vais pas bien"
+        ],
+        "explain": "\"Wo ho te sɛn?\" = How are you (your body)?",
+        "explainFr": "« Wo ho te sɛn? » = Comment vas-tu ?"
+      },
+      {
+        "id": "tw-k5b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Me ho yɛ\" mean?",
+        "questionFr": "Que veut dire « Me ho yɛ » ?",
+        "correctAnswer": "I am well",
+        "options": [
+          "I am tired",
+          "I am well",
+          "How are you (your body)?",
+          "I am not well"
+        ],
+        "correctAnswerFr": "Je vais bien",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Je vais bien",
+          "Comment vas-tu ?",
+          "Je ne vais pas bien"
+        ],
+        "explain": "\"Me ho yɛ\" = I am well.",
+        "explainFr": "« Me ho yɛ » = Je vais bien."
+      },
+      {
+        "id": "tw-k5b1-q9",
+        "type": "multiple-choice",
+        "question": "Ama asks \"Wo ho te sɛn?\" You feel fine. What do you say?",
+        "questionFr": "Ama demande « Wo ho te sɛn ? » Tu vas bien. Que dis-tu ?",
+        "correctAnswer": "Me ho yɛ",
+        "options": [
+          "Me ho yɛ",
+          "Me ho nyɛ me den",
+          "Mabrɛ",
+          "Atiridii"
+        ]
+      },
+      {
+        "id": "tw-k5b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Twi?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en twi ?",
+        "correctAnswer": "Mabrɛ",
+        "options": [
+          "Me ho yɛ",
+          "Atiridii",
+          "Yareɛ",
+          "Mabrɛ"
+        ],
+        "explain": "\"Mabrɛ\" = I am tired.",
+        "explainFr": "« Mabrɛ » = Je suis fatigué."
+      },
+      {
+        "id": "tw-k5b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am not well\" in Twi?",
+        "questionFr": "Comment dit-on « Je ne vais pas bien » en twi ?",
+        "correctAnswer": "Me ho nyɛ me den",
+        "options": [
+          "Me ho nyɛ me den",
+          "Wo ho te sɛn?",
+          "Me ho yɛ",
+          "Mabrɛ"
+        ],
+        "explain": "\"Me ho nyɛ me den\" = my body is not strong for me: I am unwell.",
+        "explainFr": "« Me ho nyɛ me den » = mon corps n'est pas fort : je suis malade."
+      },
+      {
+        "id": "tw-k5b1-q12",
+        "type": "type-answer",
+        "question": "Type \"Fever, malaria\" in Twi",
+        "questionFr": "Écris « Fièvre, paludisme » en twi",
+        "correctAnswer": "Atiridii",
+        "explain": "\"Atiridii\" = Fever, malaria.",
+        "explainFr": "« Atiridii » = Fièvre, paludisme."
+      },
+      {
+        "id": "tw-k5b1-q13",
+        "type": "multiple-choice",
+        "question": "\"Atiridii\" is common in the rainy season. What is it?",
+        "questionFr": "« Atiridii » est courant à la saison des pluies. Qu'est-ce que c'est ?",
+        "correctAnswer": "Fever, malaria",
+        "options": [
+          "Fever, malaria",
+          "A food",
+          "A dance",
+          "A cloth"
+        ],
+        "correctAnswerFr": "Fièvre, paludisme",
+        "optionsFr": [
+          "Fièvre, paludisme",
+          "Un plat",
+          "Une danse",
+          "Un tissu"
+        ]
+      },
+      {
+        "id": "tw-k5b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fever, malaria\" in Twi?",
+        "questionFr": "Comment dit-on « Fièvre, paludisme » en twi ?",
+        "correctAnswer": "Atiridii",
+        "options": [
+          "Me ho nyɛ me den",
+          "Mabrɛ",
+          "Yareɛ",
+          "Atiridii"
+        ],
+        "explain": "\"Atiridii\" = Fever, malaria.",
+        "explainFr": "« Atiridii » = Fièvre, paludisme."
+      },
+      {
+        "id": "tw-k5b1-q15",
+        "type": "type-answer",
+        "question": "Type \"Sickness\" in Twi",
+        "questionFr": "Écris « Maladie » en twi",
+        "correctAnswer": "Yareɛ",
+        "explain": "\"Yareɛ\" = Sickness.",
+        "explainFr": "« Yareɛ » = Maladie."
+      },
+      {
+        "id": "tw-k5b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am well\" in Twi?",
+        "questionFr": "Comment dit-on « Je vais bien » en twi ?",
+        "correctAnswer": "Me ho yɛ",
+        "options": [
+          "Mabrɛ",
+          "Yareɛ",
+          "Me ho yɛ",
+          "Atiridii"
+        ],
+        "explain": "\"Me ho yɛ\" = I am well.",
+        "explainFr": "« Me ho yɛ » = Je vais bien."
+      },
+      {
+        "id": "tw-k5b1-q17",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "Mabrɛ"
+      },
+      {
+        "id": "tw-k5b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"How are you (your body)?\" in Twi?",
+        "questionFr": "Comment dit-on « Comment vas-tu ? » en twi ?",
+        "correctAnswer": "Wo ho te sɛn?",
+        "options": [
+          "Mabrɛ",
+          "Wo ho te sɛn?",
+          "Yareɛ",
+          "Atiridii"
+        ],
+        "explain": "\"Wo ho te sɛn?\" = How are you (your body)?",
+        "explainFr": "« Wo ho te sɛn? » = Comment vas-tu ?"
+      },
+      {
+        "id": "tw-k5b1-q19",
+        "type": "type-answer",
+        "question": "Type \"I am tired\" in Twi",
+        "questionFr": "Écris « Je suis fatigué » en twi",
+        "correctAnswer": "Mabrɛ",
+        "explain": "\"Mabrɛ\" = I am tired.",
+        "explainFr": "« Mabrɛ » = Je suis fatigué."
+      },
+      {
+        "id": "tw-k5b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sickness\" in Twi?",
+        "questionFr": "Comment dit-on « Maladie » en twi ?",
+        "correctAnswer": "Yareɛ",
+        "options": [
+          "Wo ho te sɛn?",
+          "Mabrɛ",
+          "Yareɛ",
+          "Atiridii"
+        ],
+        "explain": "\"Yareɛ\" = Sickness.",
+        "explainFr": "« Yareɛ » = Maladie."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5b-2",
+    "stageId": "twi-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ɛhe na ɛyɛ wo ya? Where it hurts",
+    "titleFr": "Ɛhe na ɛyɛ wo ya ? Où tu as mal",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5b2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Me ti yɛ me ya\" mean?",
+        "questionFr": "Que veut dire « Me ti yɛ me ya » ?",
+        "correctAnswer": "My head hurts",
+        "options": [
+          "Belly",
+          "My belly hurts",
+          "Pain, hurt",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "Ventre",
+          "J'ai mal au ventre",
+          "Douleur",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"... yɛ me ya\" = ... hurts me.",
+        "explainFr": "« ... yɛ me ya » = ... me fait mal."
+      },
+      {
+        "id": "tw-k5b2-q2",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Wo ti yɛ wo ya? Fa wo nsa ka.\"",
+        "questionFr": "Fais ce que dit Ama : « Wo ti yɛ wo ya? Fa wo nsa ka. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Does your head hurt? Touch it.",
+        "explainFr": "Tu as mal à la tête ? Touche-la.",
+        "act": {
+          "scene": "body",
+          "line": "Wo ti yɛ wo ya? Fa wo nsa ka.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k5b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Me yafunu yɛ me ya\" mean?",
+        "questionFr": "Que veut dire « Me yafunu yɛ me ya » ?",
+        "correctAnswer": "My belly hurts",
+        "options": [
+          "My head hurts",
+          "I fell down",
+          "Belly",
+          "My belly hurts"
+        ],
+        "correctAnswerFr": "J'ai mal au ventre",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Je suis tombé",
+          "Ventre",
+          "J'ai mal au ventre"
+        ],
+        "explain": "\"Me yafunu yɛ me ya\" = My belly hurts.",
+        "explainFr": "« Me yafunu yɛ me ya » = J'ai mal au ventre."
+      },
+      {
+        "id": "tw-k5b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Yafunu\" mean?",
+        "questionFr": "Que veut dire « Yafunu » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "My belly hurts",
+          "I fell down",
+          "Pain, hurt",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "J'ai mal au ventre",
+          "Je suis tombé",
+          "Douleur",
+          "Ventre"
+        ],
+        "explain": "\"Yafunu\" = Belly.",
+        "explainFr": "« Yafunu » = Ventre."
+      },
+      {
+        "id": "tw-k5b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Wo yafunu yɛ wo ya? Kyerɛ me.\"",
+        "questionFr": "Fais ce que dit Ama : « Wo yafunu yɛ wo ya? Kyerɛ me. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Yafunu\" = belly.",
+        "explainFr": "« Yafunu » = ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Wo yafunu yɛ wo ya? Kyerɛ me.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k5b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛhe na ɛyɛ wo ya?\" mean?",
+        "questionFr": "Que veut dire « Ɛhe na ɛyɛ wo ya? » ?",
+        "correctAnswer": "Where does it hurt?",
+        "options": [
+          "Pain, hurt",
+          "Where does it hurt?",
+          "My head hurts",
+          "My belly hurts"
+        ],
+        "correctAnswerFr": "Où as-tu mal ?",
+        "optionsFr": [
+          "Douleur",
+          "Où as-tu mal ?",
+          "J'ai mal à la tête",
+          "J'ai mal au ventre"
+        ],
+        "explain": "\"Ɛhe na ɛyɛ wo ya?\" = Where does it hurt?",
+        "explainFr": "« Ɛhe na ɛyɛ wo ya? » = Où as-tu mal ?"
+      },
+      {
+        "id": "tw-k5b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ya\" mean?",
+        "questionFr": "Que veut dire « Ya » ?",
+        "correctAnswer": "Pain, hurt",
+        "options": [
+          "My head hurts",
+          "Belly",
+          "I fell down",
+          "Pain, hurt"
+        ],
+        "correctAnswerFr": "Douleur",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Ventre",
+          "Je suis tombé",
+          "Douleur"
+        ],
+        "explain": "\"Ya\" = Pain, hurt.",
+        "explainFr": "« Ya » = Douleur."
+      },
+      {
+        "id": "tw-k5b2-q8",
+        "type": "multiple-choice",
+        "question": "Do what Kwabena says: \"Wohwe ase! Wo nan yɛ wo ya? Kyerɛ me.\"",
+        "questionFr": "Fais ce que dit Kwabena : « Wohwe ase! Wo nan yɛ wo ya? Kyerɛ me. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "Kwabena fell: does your leg hurt?",
+        "explainFr": "Kwabena est tombé : ta jambe fait mal ?",
+        "act": {
+          "scene": "body",
+          "line": "Wohwe ase! Wo nan yɛ wo ya? Kyerɛ me.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "tw-k5b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mehwe ase\" mean?",
+        "questionFr": "Que veut dire « Mehwe ase » ?",
+        "correctAnswer": "I fell down",
+        "options": [
+          "My belly hurts",
+          "I fell down",
+          "Where does it hurt?",
+          "Belly"
+        ],
+        "correctAnswerFr": "Je suis tombé",
+        "optionsFr": [
+          "J'ai mal au ventre",
+          "Je suis tombé",
+          "Où as-tu mal ?",
+          "Ventre"
+        ],
+        "explain": "\"Mehwe ase\" = I fell down.",
+        "explainFr": "« Mehwe ase » = Je suis tombé."
+      },
+      {
+        "id": "tw-k5b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where does it hurt?\" in Twi?",
+        "questionFr": "Comment dit-on « Où as-tu mal ? » en twi ?",
+        "correctAnswer": "Ɛhe na ɛyɛ wo ya?",
+        "options": [
+          "Mehwe ase",
+          "Ya",
+          "Ɛhe na ɛyɛ wo ya?",
+          "Me ti yɛ me ya"
+        ],
+        "explain": "\"Ɛhe na ɛyɛ wo ya?\" = Where does it hurt?",
+        "explainFr": "« Ɛhe na ɛyɛ wo ya? » = Où as-tu mal ?"
+      },
+      {
+        "id": "tw-k5b2-q11",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"W'aso yɛ wo ya? Fa wo nsa ka.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « W'aso yɛ wo ya? Fa wo nsa ka. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "Earache?",
+        "explainFr": "Mal à l'oreille ?",
+        "act": {
+          "scene": "body",
+          "line": "W'aso yɛ wo ya? Fa wo nsa ka.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k5b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"My head hurts\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai mal à la tête » en twi ?",
+        "correctAnswer": "Me ti yɛ me ya",
+        "options": [
+          "Ɛhe na ɛyɛ wo ya?",
+          "Me ti yɛ me ya",
+          "Me yafunu yɛ me ya",
+          "Mehwe ase"
+        ],
+        "explain": "\"... yɛ me ya\" = ... hurts me.",
+        "explainFr": "« ... yɛ me ya » = ... me fait mal."
+      },
+      {
+        "id": "tw-k5b2-q13",
+        "type": "type-answer",
+        "question": "Type \"Pain, hurt\" in Twi",
+        "questionFr": "Écris « Douleur » en twi",
+        "correctAnswer": "Ya",
+        "explain": "\"Ya\" = Pain, hurt.",
+        "explainFr": "« Ya » = Douleur."
+      },
+      {
+        "id": "tw-k5b2-q14",
+        "type": "multiple-choice",
+        "question": "The nurse asks \"Ɛhe na ɛyɛ wo ya?\" What does she want?",
+        "questionFr": "L'infirmière demande « Ɛhe na ɛyɛ wo ya ? » Que veut-elle ?",
+        "correctAnswer": "Where it hurts",
+        "options": [
+          "Where it hurts",
+          "Your name",
+          "Your money",
+          "Your age"
+        ],
+        "correctAnswerFr": "Où tu as mal",
+        "optionsFr": [
+          "Où tu as mal",
+          "Ton nom",
+          "Ton argent",
+          "Ton âge"
+        ]
+      },
+      {
+        "id": "tw-k5b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain, hurt\" in Twi?",
+        "questionFr": "Comment dit-on « Douleur » en twi ?",
+        "correctAnswer": "Ya",
+        "options": [
+          "Ya",
+          "Me ti yɛ me ya",
+          "Yafunu",
+          "Ɛhe na ɛyɛ wo ya?"
+        ],
+        "explain": "\"Ya\" = Pain, hurt.",
+        "explainFr": "« Ya » = Douleur."
+      },
+      {
+        "id": "tw-k5b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I fell down\" in Twi?",
+        "questionFr": "Comment dit-on « Je suis tombé » en twi ?",
+        "correctAnswer": "Mehwe ase",
+        "options": [
+          "Mehwe ase",
+          "Me ti yɛ me ya",
+          "Ɛhe na ɛyɛ wo ya?",
+          "Me yafunu yɛ me ya"
+        ],
+        "explain": "\"Mehwe ase\" = I fell down.",
+        "explainFr": "« Mehwe ase » = Je suis tombé."
+      },
+      {
+        "id": "tw-k5b2-q17",
+        "type": "type-answer",
+        "question": "Say your head hurts.",
+        "questionFr": "Dis que tu as mal à la tête.",
+        "correctAnswer": "Me ti yɛ me ya"
+      },
+      {
+        "id": "tw-k5b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Twi?",
+        "questionFr": "Comment dit-on « Ventre » en twi ?",
+        "correctAnswer": "Yafunu",
+        "options": [
+          "Me ti yɛ me ya",
+          "Yafunu",
+          "Me yafunu yɛ me ya",
+          "Ya"
+        ],
+        "explain": "\"Yafunu\" = Belly.",
+        "explainFr": "« Yafunu » = Ventre."
+      },
+      {
+        "id": "tw-k5b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"My belly hurts\" in Twi?",
+        "questionFr": "Comment dit-on « J'ai mal au ventre » en twi ?",
+        "correctAnswer": "Me yafunu yɛ me ya",
+        "options": [
+          "Ɛhe na ɛyɛ wo ya?",
+          "Yafunu",
+          "Me yafunu yɛ me ya",
+          "Ya"
+        ],
+        "explain": "\"Me yafunu yɛ me ya\" = My belly hurts.",
+        "explainFr": "« Me yafunu yɛ me ya » = J'ai mal au ventre."
+      },
+      {
+        "id": "tw-k5b2-q20",
+        "type": "type-answer",
+        "question": "Type \"Belly\" in Twi",
+        "questionFr": "Écris « Ventre » en twi",
+        "correctAnswer": "Yafunu",
+        "explain": "\"Yafunu\" = Belly.",
+        "explainFr": "« Yafunu » = Ventre."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5b-3",
+    "stageId": "twi-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ayaresabea: doctor and medicine",
+    "titleFr": "Ayaresabea : médecin et médicament",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5b3-q1",
+        "type": "multiple-choice",
+        "question": "You have a high fever. Where do you go?",
+        "questionFr": "Tu as une forte fièvre. Où vas-tu ?",
+        "correctAnswer": "Ayaresabea",
+        "options": [
+          "Ayaresabea",
+          "Kejetia",
+          "Sukuu",
+          "Ahemfie"
+        ]
+      },
+      {
+        "id": "tw-k5b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ayaresabea\" mean?",
+        "questionFr": "Que veut dire « Ayaresabea » ?",
+        "correctAnswer": "Hospital, clinic",
+        "options": [
+          "Rest",
+          "Take the medicine",
+          "Hospital, clinic",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Hôpital, clinique",
+        "optionsFr": [
+          "Repose-toi",
+          "Prends le médicament",
+          "Hôpital, clinique",
+          "Médecin"
+        ],
+        "explain": "\"Ayaresabea\" = the place where sickness is healed.",
+        "explainFr": "« Ayaresabea » = l'endroit où on soigne."
+      },
+      {
+        "id": "tw-k5b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dɔkota\" mean?",
+        "questionFr": "Que veut dire « Dɔkota » ?",
+        "correctAnswer": "Doctor",
+        "options": [
+          "Take the medicine",
+          "Rest",
+          "Medicine",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Médecin",
+        "optionsFr": [
+          "Prends le médicament",
+          "Repose-toi",
+          "Médicament",
+          "Médecin"
+        ],
+        "explain": "\"Dɔkota\" = Doctor.",
+        "explainFr": "« Dɔkota » = Médecin."
+      },
+      {
+        "id": "tw-k5b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Aduro\" mean?",
+        "questionFr": "Que veut dire « Aduro » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Doctor",
+          "Medicine",
+          "Take the medicine",
+          "Nurse"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Médecin",
+          "Médicament",
+          "Prends le médicament",
+          "Infirmière"
+        ],
+        "explain": "\"Aduro\" = Medicine.",
+        "explainFr": "« Aduro » = Médicament."
+      },
+      {
+        "id": "tw-k5b3-q5",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Nom aduro yi mprɛ mmiɛnsa daa.\" What must you do?",
+        "questionFr": "Le médecin : « Nom aduro yi mprɛ mmiɛnsa daa. » Que dois-tu faire ?",
+        "correctAnswer": "Take this medicine three times a day",
+        "options": [
+          "Take this medicine three times a day",
+          "Eat three times a day",
+          "Come back in three days",
+          "Sleep for three days"
+        ],
+        "correctAnswerFr": "Prendre ce médicament trois fois par jour",
+        "optionsFr": [
+          "Prendre ce médicament trois fois par jour",
+          "Manger trois fois par jour",
+          "Revenir dans trois jours",
+          "Dormir trois jours"
+        ],
+        "explain": "\"Mprɛ mmiɛnsa\" = three times; \"daa\" = every day.",
+        "explainFr": "« Mprɛ mmiɛnsa » = trois fois ; « daa » = chaque jour."
+      },
+      {
+        "id": "tw-k5b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nom aduro no\" mean?",
+        "questionFr": "Que veut dire « Nom aduro no » ?",
+        "correctAnswer": "Take the medicine",
+        "options": [
+          "Take the medicine",
+          "Hospital, clinic",
+          "Medicine",
+          "Nurse"
+        ],
+        "correctAnswerFr": "Prends le médicament",
+        "optionsFr": [
+          "Prends le médicament",
+          "Hôpital, clinique",
+          "Médicament",
+          "Infirmière"
+        ],
+        "explain": "\"Nom\" = drink: medicine is \"drunk\" in Twi.",
+        "explainFr": "« Nom » = boire : on « boit » un médicament en twi."
+      },
+      {
+        "id": "tw-k5b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Home\" mean?",
+        "questionFr": "Que veut dire « Home » ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Hospital, clinic",
+          "Medicine",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Repose-toi",
+        "optionsFr": [
+          "Repose-toi",
+          "Hôpital, clinique",
+          "Médicament",
+          "Médecin"
+        ],
+        "explain": "\"Home\" = Rest.",
+        "explainFr": "« Home » = Repose-toi."
+      },
+      {
+        "id": "tw-k5b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nɛɛse\" mean?",
+        "questionFr": "Que veut dire « Nɛɛse » ?",
+        "correctAnswer": "Nurse",
+        "options": [
+          "Hospital, clinic",
+          "Medicine",
+          "Nurse",
+          "Take the medicine"
+        ],
+        "correctAnswerFr": "Infirmière",
+        "optionsFr": [
+          "Hôpital, clinique",
+          "Médicament",
+          "Infirmière",
+          "Prends le médicament"
+        ],
+        "explain": "\"Nɛɛse\" = Nurse.",
+        "explainFr": "« Nɛɛse » = Infirmière."
+      },
+      {
+        "id": "tw-k5b3-q9",
+        "type": "multiple-choice",
+        "question": "Nana Owusu brought things for the shop and says: \"Aduro no yɛ sidi aduonu.\" Pay with GH₵10 notes.",
+        "questionFr": "Nana Owusu a livré la boutique et dit : « Aduro no yɛ sidi aduonu. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The medicine costs twenty cedis.",
+        "explainFr": "Le médicament coûte vingt cédis.",
+        "act": {
+          "scene": "shop",
+          "line": "Aduro no yɛ sidi aduonu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k5b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital, clinic\" in Twi?",
+        "questionFr": "Comment dit-on « Hôpital, clinique » en twi ?",
+        "correctAnswer": "Ayaresabea",
+        "options": [
+          "Nɛɛse",
+          "Ayaresabea",
+          "Nom aduro no",
+          "Dɔkota"
+        ],
+        "explain": "\"Ayaresabea\" = the place where sickness is healed.",
+        "explainFr": "« Ayaresabea » = l'endroit où on soigne."
+      },
+      {
+        "id": "tw-k5b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest\" in Twi?",
+        "questionFr": "Comment dit-on « Repose-toi » en twi ?",
+        "correctAnswer": "Home",
+        "options": [
+          "Home",
+          "Dɔkota",
+          "Ayaresabea",
+          "Nom aduro no"
+        ],
+        "explain": "\"Home\" = Rest.",
+        "explainFr": "« Home » = Repose-toi."
+      },
+      {
+        "id": "tw-k5b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Twi?",
+        "questionFr": "Comment dit-on « Médecin » en twi ?",
+        "correctAnswer": "Dɔkota",
+        "options": [
+          "Ayaresabea",
+          "Dɔkota",
+          "Aduro",
+          "Nɛɛse"
+        ],
+        "explain": "\"Dɔkota\" = Doctor.",
+        "explainFr": "« Dɔkota » = Médecin."
+      },
+      {
+        "id": "tw-k5b3-q13",
+        "type": "multiple-choice",
+        "question": "The doctor says \"Home!\" What should you do?",
+        "questionFr": "Le médecin dit « Home ! » Que dois-tu faire ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Run",
+          "Dance",
+          "Shop"
+        ],
+        "correctAnswerFr": "Te reposer",
+        "optionsFr": [
+          "Te reposer",
+          "Courir",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "tw-k5b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nurse\" in Twi?",
+        "questionFr": "Comment dit-on « Infirmière » en twi ?",
+        "correctAnswer": "Nɛɛse",
+        "options": [
+          "Aduro",
+          "Home",
+          "Nɛɛse",
+          "Dɔkota"
+        ],
+        "explain": "\"Nɛɛse\" = Nurse.",
+        "explainFr": "« Nɛɛse » = Infirmière."
+      },
+      {
+        "id": "tw-k5b3-q15",
+        "type": "type-answer",
+        "question": "Type \"Doctor\" in Twi",
+        "questionFr": "Écris « Médecin » en twi",
+        "correctAnswer": "Dɔkota",
+        "explain": "\"Dɔkota\" = Doctor.",
+        "explainFr": "« Dɔkota » = Médecin."
+      },
+      {
+        "id": "tw-k5b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take the medicine\" in Twi?",
+        "questionFr": "Comment dit-on « Prends le médicament » en twi ?",
+        "correctAnswer": "Nom aduro no",
+        "options": [
+          "Dɔkota",
+          "Nɛɛse",
+          "Aduro",
+          "Nom aduro no"
+        ],
+        "explain": "\"Nom\" = drink: medicine is \"drunk\" in Twi.",
+        "explainFr": "« Nom » = boire : on « boit » un médicament en twi."
+      },
+      {
+        "id": "tw-k5b3-q17",
+        "type": "multiple-choice",
+        "question": "Who works at the ayaresabea?",
+        "questionFr": "Qui travaille à l'ayaresabea ?",
+        "correctAnswer": "Dɔkota ne nɛɛse",
+        "options": [
+          "Dɔkota ne nɛɛse",
+          "Ɔhene ne ɔkyeame",
+          "Okyerɛkyerɛfoɔ",
+          "Ɔdwadini"
+        ]
+      },
+      {
+        "id": "tw-k5b3-q18",
+        "type": "type-answer",
+        "question": "Type \"Medicine\" in Twi",
+        "questionFr": "Écris « Médicament » en twi",
+        "correctAnswer": "Aduro",
+        "explain": "\"Aduro\" = Medicine.",
+        "explainFr": "« Aduro » = Médicament."
+      },
+      {
+        "id": "tw-k5b3-q19",
+        "type": "type-answer",
+        "question": "Type \"Hospital, clinic\" in Twi",
+        "questionFr": "Écris « Hôpital, clinique » en twi",
+        "correctAnswer": "Ayaresabea",
+        "explain": "\"Ayaresabea\" = the place where sickness is healed.",
+        "explainFr": "« Ayaresabea » = l'endroit où on soigne."
+      },
+      {
+        "id": "tw-k5b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Twi?",
+        "questionFr": "Comment dit-on « Médicament » en twi ?",
+        "correctAnswer": "Aduro",
+        "options": [
+          "Dɔkota",
+          "Nɛɛse",
+          "Aduro",
+          "Home"
+        ],
+        "explain": "\"Aduro\" = Medicine.",
+        "explainFr": "« Aduro » = Médicament."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5b-4",
+    "stageId": "twi-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Nyame mma wo ahoɔden: get well",
+    "titleFr": "Nyame mma wo ahoɔden : bon rétablissement",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5b4-q1",
+        "type": "multiple-choice",
+        "question": "Kwabena is sick. What do you wish him?",
+        "questionFr": "Kwabena est malade. Que lui souhaites-tu ?",
+        "correctAnswer": "Nyame mma wo ahoɔden",
+        "options": [
+          "Nyame mma wo ahoɔden",
+          "Awoda pa",
+          "Ayekoo",
+          "Da yie"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Me ho nyɛ me den...",
+          "reply": "Medaase!"
+        }
+      },
+      {
+        "id": "tw-k5b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nyame mma wo ahoɔden\" mean?",
+        "questionFr": "Que veut dire « Nyame mma wo ahoɔden » ?",
+        "correctAnswer": "Get well soon",
+        "options": [
+          "Strength",
+          "I feel better",
+          "Health",
+          "Get well soon"
+        ],
+        "correctAnswerFr": "Bon rétablissement",
+        "optionsFr": [
+          "Force",
+          "Je me sens mieux",
+          "Santé",
+          "Bon rétablissement"
+        ],
+        "explain": "\"May God give you strength\": said to someone who is sick.",
+        "explainFr": "« Que Dieu te donne la force » : à quelqu'un de malade."
+      },
+      {
+        "id": "tw-k5b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ahoɔden\" mean?",
+        "questionFr": "Que veut dire « Ahoɔden » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "It hurts me",
+          "Come and see me",
+          "Health"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Ça me fait mal",
+          "Viens me voir",
+          "Santé"
+        ],
+        "explain": "\"Ahoɔden\" = Strength.",
+        "explainFr": "« Ahoɔden » = Force."
+      },
+      {
+        "id": "tw-k5b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛyɛ me ya\" mean?",
+        "questionFr": "Que veut dire « Ɛyɛ me ya » ?",
+        "correctAnswer": "It hurts me",
+        "options": [
+          "Come and see me",
+          "Strength",
+          "I feel better",
+          "It hurts me"
+        ],
+        "correctAnswerFr": "Ça me fait mal",
+        "optionsFr": [
+          "Viens me voir",
+          "Force",
+          "Je me sens mieux",
+          "Ça me fait mal"
+        ],
+        "explain": "\"Ɛyɛ me ya\" = It hurts me.",
+        "explainFr": "« Ɛyɛ me ya » = Ça me fait mal."
+      },
+      {
+        "id": "tw-k5b4-q5",
+        "type": "multiple-choice",
+        "question": "Three days later Kwabena smiles: \"Me ho atɔ me!\" How is he?",
+        "questionFr": "Trois jours plus tard Kwabena sourit : « Me ho atɔ me ! » Comment va-t-il ?",
+        "correctAnswer": "Better",
+        "options": [
+          "Better",
+          "Worse",
+          "Hungry",
+          "Lost"
+        ],
+        "correctAnswerFr": "Mieux",
+        "optionsFr": [
+          "Mieux",
+          "Plus mal",
+          "Il a faim",
+          "Perdu"
+        ]
+      },
+      {
+        "id": "tw-k5b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Apɔmuden\" mean?",
+        "questionFr": "Que veut dire « Apɔmuden » ?",
+        "correctAnswer": "Health",
+        "options": [
+          "Strength",
+          "Come and see me",
+          "I feel better",
+          "Health"
+        ],
+        "correctAnswerFr": "Santé",
+        "optionsFr": [
+          "Force",
+          "Viens me voir",
+          "Je me sens mieux",
+          "Santé"
+        ],
+        "explain": "\"Apɔmuden\" = Health.",
+        "explainFr": "« Apɔmuden » = Santé."
+      },
+      {
+        "id": "tw-k5b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Me ho atɔ me\" mean?",
+        "questionFr": "Que veut dire « Me ho atɔ me » ?",
+        "correctAnswer": "I feel better",
+        "options": [
+          "Health",
+          "Get well soon",
+          "I feel better",
+          "Come and see me"
+        ],
+        "correctAnswerFr": "Je me sens mieux",
+        "optionsFr": [
+          "Santé",
+          "Bon rétablissement",
+          "Je me sens mieux",
+          "Viens me voir"
+        ],
+        "explain": "\"Me ho atɔ me\" = I feel better.",
+        "explainFr": "« Me ho atɔ me » = Je me sens mieux."
+      },
+      {
+        "id": "tw-k5b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bra nhwɛ me\" mean?",
+        "questionFr": "Que veut dire « Bra nhwɛ me » ?",
+        "correctAnswer": "Come and see me",
+        "options": [
+          "I feel better",
+          "Come and see me",
+          "Get well soon",
+          "Health"
+        ],
+        "correctAnswerFr": "Viens me voir",
+        "optionsFr": [
+          "Je me sens mieux",
+          "Viens me voir",
+          "Bon rétablissement",
+          "Santé"
+        ],
+        "explain": "\"Bra nhwɛ me\" = Come and see me.",
+        "explainFr": "« Bra nhwɛ me » = Viens me voir."
+      },
+      {
+        "id": "tw-k5b4-q9",
+        "type": "multiple-choice",
+        "question": "What is \"ahoɔden\"?",
+        "questionFr": "Qu'est-ce que « ahoɔden » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Medicine",
+          "Pain",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Médicament",
+          "Douleur",
+          "Médecin"
+        ]
+      },
+      {
+        "id": "tw-k5b4-q10",
+        "type": "type-answer",
+        "question": "Type \"Strength\" in Twi",
+        "questionFr": "Écris « Force » en twi",
+        "correctAnswer": "Ahoɔden",
+        "explain": "\"Ahoɔden\" = Strength.",
+        "explainFr": "« Ahoɔden » = Force."
+      },
+      {
+        "id": "tw-k5b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come and see me\" in Twi?",
+        "questionFr": "Comment dit-on « Viens me voir » en twi ?",
+        "correctAnswer": "Bra nhwɛ me",
+        "options": [
+          "Bra nhwɛ me",
+          "Ɛyɛ me ya",
+          "Nyame mma wo ahoɔden",
+          "Apɔmuden"
+        ],
+        "explain": "\"Bra nhwɛ me\" = Come and see me.",
+        "explainFr": "« Bra nhwɛ me » = Viens me voir."
+      },
+      {
+        "id": "tw-k5b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It hurts me\" in Twi?",
+        "questionFr": "Comment dit-on « Ça me fait mal » en twi ?",
+        "correctAnswer": "Ɛyɛ me ya",
+        "options": [
+          "Ahoɔden",
+          "Me ho atɔ me",
+          "Ɛyɛ me ya",
+          "Nyame mma wo ahoɔden"
+        ],
+        "explain": "\"Ɛyɛ me ya\" = It hurts me.",
+        "explainFr": "« Ɛyɛ me ya » = Ça me fait mal."
+      },
+      {
+        "id": "tw-k5b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Kyerɛ me wo nsa, mɛboa wo.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Kyerɛ me wo nsa, mɛboa wo. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Mɛboa wo\" = I will help you.",
+        "explainFr": "« Mɛboa wo » = je vais t'aider.",
+        "act": {
+          "scene": "body",
+          "line": "Kyerɛ me wo nsa, mɛboa wo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k5b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I feel better\" in Twi?",
+        "questionFr": "Comment dit-on « Je me sens mieux » en twi ?",
+        "correctAnswer": "Me ho atɔ me",
+        "options": [
+          "Ɛyɛ me ya",
+          "Me ho atɔ me",
+          "Bra nhwɛ me",
+          "Apɔmuden"
+        ],
+        "explain": "\"Me ho atɔ me\" = I feel better.",
+        "explainFr": "« Me ho atɔ me » = Je me sens mieux."
+      },
+      {
+        "id": "tw-k5b4-q15",
+        "type": "type-answer",
+        "question": "Type \"Health\" in Twi",
+        "questionFr": "Écris « Santé » en twi",
+        "correctAnswer": "Apɔmuden",
+        "explain": "\"Apɔmuden\" = Health.",
+        "explainFr": "« Apɔmuden » = Santé."
+      },
+      {
+        "id": "tw-k5b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health\" in Twi?",
+        "questionFr": "Comment dit-on « Santé » en twi ?",
+        "correctAnswer": "Apɔmuden",
+        "options": [
+          "Nyame mma wo ahoɔden",
+          "Ahoɔden",
+          "Ɛyɛ me ya",
+          "Apɔmuden"
+        ],
+        "explain": "\"Apɔmuden\" = Health.",
+        "explainFr": "« Apɔmuden » = Santé."
+      },
+      {
+        "id": "tw-k5b4-q17",
+        "type": "type-answer",
+        "question": "Wish someone strength (get well).",
+        "questionFr": "Souhaite un bon rétablissement.",
+        "correctAnswer": "Nyame mma wo ahoɔden"
+      },
+      {
+        "id": "tw-k5b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Twi?",
+        "questionFr": "Comment dit-on « Force » en twi ?",
+        "correctAnswer": "Ahoɔden",
+        "options": [
+          "Apɔmuden",
+          "Me ho atɔ me",
+          "Ahoɔden",
+          "Bra nhwɛ me"
+        ],
+        "explain": "\"Ahoɔden\" = Strength.",
+        "explainFr": "« Ahoɔden » = Force."
+      },
+      {
+        "id": "tw-k5b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get well soon\" in Twi?",
+        "questionFr": "Comment dit-on « Bon rétablissement » en twi ?",
+        "correctAnswer": "Nyame mma wo ahoɔden",
+        "options": [
+          "Apɔmuden",
+          "Nyame mma wo ahoɔden",
+          "Me ho atɔ me",
+          "Bra nhwɛ me"
+        ],
+        "explain": "\"May God give you strength\": said to someone who is sick.",
+        "explainFr": "« Que Dieu te donne la force » : à quelqu'un de malade."
+      },
+      {
+        "id": "tw-k5b4-q20",
+        "type": "type-answer",
+        "question": "Type \"It hurts me\" in Twi",
+        "questionFr": "Écris « Ça me fait mal » en twi",
+        "correctAnswer": "Ɛyɛ me ya",
+        "explain": "\"Ɛyɛ me ya\" = It hurts me.",
+        "explainFr": "« Ɛyɛ me ya » = Ça me fait mal."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5b-5",
+    "stageId": "twi-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the health chest",
+    "titleFr": "Révision : le coffre de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Bra nhwɛ me\" mean?",
+        "questionFr": "Que veut dire « Bra nhwɛ me » ?",
+        "correctAnswer": "Come and see me",
+        "options": [
+          "I feel better",
+          "Come and see me",
+          "Get well soon",
+          "Health"
+        ],
+        "correctAnswerFr": "Viens me voir",
+        "optionsFr": [
+          "Je me sens mieux",
+          "Viens me voir",
+          "Bon rétablissement",
+          "Santé"
+        ],
+        "explain": "\"Bra nhwɛ me\" = Come and see me.",
+        "explainFr": "« Bra nhwɛ me » = Viens me voir."
+      },
+      {
+        "id": "tw-k5b5-q2",
+        "type": "type-answer",
+        "question": "Wish someone strength (get well).",
+        "questionFr": "Souhaite un bon rétablissement.",
+        "correctAnswer": "Nyame mma wo ahoɔden"
+      },
+      {
+        "id": "tw-k5b5-q3",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Nom aduro yi mprɛ mmiɛnsa daa.\" What must you do?",
+        "questionFr": "Le médecin : « Nom aduro yi mprɛ mmiɛnsa daa. » Que dois-tu faire ?",
+        "correctAnswer": "Take this medicine three times a day",
+        "options": [
+          "Take this medicine three times a day",
+          "Eat three times a day",
+          "Come back in three days",
+          "Sleep for three days"
+        ],
+        "correctAnswerFr": "Prendre ce médicament trois fois par jour",
+        "optionsFr": [
+          "Prendre ce médicament trois fois par jour",
+          "Manger trois fois par jour",
+          "Revenir dans trois jours",
+          "Dormir trois jours"
+        ],
+        "explain": "\"Mprɛ mmiɛnsa\" = three times; \"daa\" = every day.",
+        "explainFr": "« Mprɛ mmiɛnsa » = trois fois ; « daa » = chaque jour."
+      },
+      {
+        "id": "tw-k5b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nom aduro no\" mean?",
+        "questionFr": "Que veut dire « Nom aduro no » ?",
+        "correctAnswer": "Take the medicine",
+        "options": [
+          "Take the medicine",
+          "Hospital, clinic",
+          "Medicine",
+          "Nurse"
+        ],
+        "correctAnswerFr": "Prends le médicament",
+        "optionsFr": [
+          "Prends le médicament",
+          "Hôpital, clinique",
+          "Médicament",
+          "Infirmière"
+        ],
+        "explain": "\"Nom\" = drink: medicine is \"drunk\" in Twi.",
+        "explainFr": "« Nom » = boire : on « boit » un médicament en twi."
+      },
+      {
+        "id": "tw-k5b5-q5",
+        "type": "type-answer",
+        "question": "Type \"Sickness\" in Twi",
+        "questionFr": "Écris « Maladie » en twi",
+        "correctAnswer": "Yareɛ",
+        "explain": "\"Yareɛ\" = Sickness.",
+        "explainFr": "« Yareɛ » = Maladie."
+      },
+      {
+        "id": "tw-k5b5-q6",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "Mabrɛ"
+      },
+      {
+        "id": "tw-k5b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Home\" mean?",
+        "questionFr": "Que veut dire « Home » ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Hospital, clinic",
+          "Medicine",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Repose-toi",
+        "optionsFr": [
+          "Repose-toi",
+          "Hôpital, clinique",
+          "Médicament",
+          "Médecin"
+        ],
+        "explain": "\"Home\" = Rest.",
+        "explainFr": "« Home » = Repose-toi."
+      },
+      {
+        "id": "tw-k5b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nyame mma wo ahoɔden\" mean?",
+        "questionFr": "Que veut dire « Nyame mma wo ahoɔden » ?",
+        "correctAnswer": "Get well soon",
+        "options": [
+          "Strength",
+          "I feel better",
+          "Health",
+          "Get well soon"
+        ],
+        "correctAnswerFr": "Bon rétablissement",
+        "optionsFr": [
+          "Force",
+          "Je me sens mieux",
+          "Santé",
+          "Bon rétablissement"
+        ],
+        "explain": "\"May God give you strength\": said to someone who is sick.",
+        "explainFr": "« Que Dieu te donne la force » : à quelqu'un de malade."
+      },
+      {
+        "id": "tw-k5b5-q9",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Kyerɛ me wo nsa, mɛboa wo.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Kyerɛ me wo nsa, mɛboa wo. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Mɛboa wo\" = I will help you.",
+        "explainFr": "« Mɛboa wo » = je vais t'aider.",
+        "act": {
+          "scene": "body",
+          "line": "Kyerɛ me wo nsa, mɛboa wo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k5b5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Fa wo nsa ka wo ti: ɛyɛ hyew?\"",
+        "questionFr": "Fais ce que dit Ama : « Fa wo nsa ka wo ti: ɛyɛ hyew? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot head can mean atiridii (fever).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Une tête chaude peut vouloir dire atiridii (fièvre).",
+        "act": {
+          "scene": "body",
+          "line": "Fa wo nsa ka wo ti: ɛyɛ hyew?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k5b5-q11",
+        "type": "multiple-choice",
+        "question": "Nana Owusu brought things for the shop and says: \"Aduro no yɛ sidi aduonu.\" Pay with GH₵10 notes.",
+        "questionFr": "Nana Owusu a livré la boutique et dit : « Aduro no yɛ sidi aduonu. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The medicine costs twenty cedis.",
+        "explainFr": "Le médicament coûte vingt cédis.",
+        "act": {
+          "scene": "shop",
+          "line": "Aduro no yɛ sidi aduonu.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k5b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Aduro\" mean?",
+        "questionFr": "Que veut dire « Aduro » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Doctor",
+          "Medicine",
+          "Take the medicine",
+          "Nurse"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Médecin",
+          "Médicament",
+          "Prends le médicament",
+          "Infirmière"
+        ],
+        "explain": "\"Aduro\" = Medicine.",
+        "explainFr": "« Aduro » = Médicament."
+      },
+      {
+        "id": "tw-k5b5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Wo yafunu yɛ wo ya? Kyerɛ me.\"",
+        "questionFr": "Fais ce que dit Ama : « Wo yafunu yɛ wo ya? Kyerɛ me. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Yafunu\" = belly.",
+        "explainFr": "« Yafunu » = ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Wo yafunu yɛ wo ya? Kyerɛ me.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k5b5-q14",
+        "type": "type-answer",
+        "question": "Type \"Strength\" in Twi",
+        "questionFr": "Écris « Force » en twi",
+        "correctAnswer": "Ahoɔden",
+        "explain": "\"Ahoɔden\" = Strength.",
+        "explainFr": "« Ahoɔden » = Force."
+      },
+      {
+        "id": "tw-k5b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I fell down\" in Twi?",
+        "questionFr": "Comment dit-on « Je suis tombé » en twi ?",
+        "correctAnswer": "Mehwe ase",
+        "options": [
+          "Mehwe ase",
+          "Me ti yɛ me ya",
+          "Ɛhe na ɛyɛ wo ya?",
+          "Me yafunu yɛ me ya"
+        ],
+        "explain": "\"Mehwe ase\" = I fell down.",
+        "explainFr": "« Mehwe ase » = Je suis tombé."
+      },
+      {
+        "id": "tw-k5b5-q16",
+        "type": "multiple-choice",
+        "question": "The nurse asks \"Ɛhe na ɛyɛ wo ya?\" What does she want?",
+        "questionFr": "L'infirmière demande « Ɛhe na ɛyɛ wo ya ? » Que veut-elle ?",
+        "correctAnswer": "Where it hurts",
+        "options": [
+          "Where it hurts",
+          "Your name",
+          "Your money",
+          "Your age"
+        ],
+        "correctAnswerFr": "Où tu as mal",
+        "optionsFr": [
+          "Où tu as mal",
+          "Ton nom",
+          "Ton argent",
+          "Ton âge"
+        ]
+      },
+      {
+        "id": "tw-k5b5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ya\" mean?",
+        "questionFr": "Que veut dire « Ya » ?",
+        "correctAnswer": "Pain, hurt",
+        "options": [
+          "My head hurts",
+          "Belly",
+          "I fell down",
+          "Pain, hurt"
+        ],
+        "correctAnswerFr": "Douleur",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Ventre",
+          "Je suis tombé",
+          "Douleur"
+        ],
+        "explain": "\"Ya\" = Pain, hurt.",
+        "explainFr": "« Ya » = Douleur."
+      },
+      {
+        "id": "tw-k5b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am well\" in Twi?",
+        "questionFr": "Comment dit-on « Je vais bien » en twi ?",
+        "correctAnswer": "Me ho yɛ",
+        "options": [
+          "Mabrɛ",
+          "Yareɛ",
+          "Me ho yɛ",
+          "Atiridii"
+        ],
+        "explain": "\"Me ho yɛ\" = I am well.",
+        "explainFr": "« Me ho yɛ » = Je vais bien."
+      },
+      {
+        "id": "tw-k5b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am not well\" in Twi?",
+        "questionFr": "Comment dit-on « Je ne vais pas bien » en twi ?",
+        "correctAnswer": "Me ho nyɛ me den",
+        "options": [
+          "Me ho nyɛ me den",
+          "Wo ho te sɛn?",
+          "Me ho yɛ",
+          "Mabrɛ"
+        ],
+        "explain": "\"Me ho nyɛ me den\" = my body is not strong for me: I am unwell.",
+        "explainFr": "« Me ho nyɛ me den » = mon corps n'est pas fort : je suis malade."
+      },
+      {
+        "id": "tw-k5b5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where does it hurt?\" in Twi?",
+        "questionFr": "Comment dit-on « Où as-tu mal ? » en twi ?",
+        "correctAnswer": "Ɛhe na ɛyɛ wo ya?",
+        "options": [
+          "Mehwe ase",
+          "Ya",
+          "Ɛhe na ɛyɛ wo ya?",
+          "Me ti yɛ me ya"
+        ],
+        "explain": "\"Ɛhe na ɛyɛ wo ya?\" = Where does it hurt?",
+        "explainFr": "« Ɛhe na ɛyɛ wo ya? » = Où as-tu mal ?"
+      }
+    ]
+  },
+  {
+    "id": "tw-k5b-6",
+    "stageId": "twi-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day at the clinic",
+    "titleFr": "Une journée à la clinique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5b6-q1",
+        "type": "multiple-choice",
+        "question": "Ama wakes up: \"Me ho nyɛ me den, me ti yɛ me ya.\" What is wrong?",
+        "questionFr": "Ama se réveille : « Me ho nyɛ me den, me ti yɛ me ya. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "She is unwell, her head hurts",
+        "options": [
+          "She is unwell, her head hurts",
+          "She is hungry",
+          "She is happy",
+          "She is late"
+        ],
+        "correctAnswerFr": "Elle est malade, elle a mal à la tête",
+        "optionsFr": [
+          "Elle est malade, elle a mal à la tête",
+          "Elle a faim",
+          "Elle est contente",
+          "Elle est en retard"
+        ]
+      },
+      {
+        "id": "tw-k5b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"I fell down\" in Twi?",
+        "questionFr": "Comment dit-on « Je suis tombé » en twi ?",
+        "correctAnswer": "Mehwe ase",
+        "options": [
+          "Mehwe ase",
+          "Me ti yɛ me ya",
+          "Ɛhe na ɛyɛ wo ya?",
+          "Me yafunu yɛ me ya"
+        ],
+        "explain": "\"Mehwe ase\" = I fell down.",
+        "explainFr": "« Mehwe ase » = Je suis tombé."
+      },
+      {
+        "id": "tw-k5b6-q3",
+        "type": "type-answer",
+        "question": "Wish someone strength (get well).",
+        "questionFr": "Souhaite un bon rétablissement.",
+        "correctAnswer": "Nyame mma wo ahoɔden"
+      },
+      {
+        "id": "tw-k5b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Fa wo nsa ka wo ti.\"",
+        "questionFr": "Fais ce que dit Ama : « Fa wo nsa ka wo ti. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Maame checks: feel your head.",
+        "explainFr": "Maame vérifie : touche ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Fa wo nsa ka wo ti.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k5b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Yafunu\" mean?",
+        "questionFr": "Que veut dire « Yafunu » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "My belly hurts",
+          "I fell down",
+          "Pain, hurt",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "J'ai mal au ventre",
+          "Je suis tombé",
+          "Douleur",
+          "Ventre"
+        ],
+        "explain": "\"Yafunu\" = Belly.",
+        "explainFr": "« Yafunu » = Ventre."
+      },
+      {
+        "id": "tw-k5b6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Twi?",
+        "questionFr": "Comment dit-on « Force » en twi ?",
+        "correctAnswer": "Ahoɔden",
+        "options": [
+          "Apɔmuden",
+          "Me ho atɔ me",
+          "Ahoɔden",
+          "Bra nhwɛ me"
+        ],
+        "explain": "\"Ahoɔden\" = Strength.",
+        "explainFr": "« Ahoɔden » = Force."
+      },
+      {
+        "id": "tw-k5b6-q7",
+        "type": "multiple-choice",
+        "question": "Hot head! Where do you take Ama?",
+        "questionFr": "Tête chaude ! Où emmènes-tu Ama ?",
+        "correctAnswer": "Ayaresabea",
+        "options": [
+          "Ayaresabea",
+          "Gua",
+          "Sukuu",
+          "Gyaade"
+        ]
+      },
+      {
+        "id": "tw-k5b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Aduro\" mean?",
+        "questionFr": "Que veut dire « Aduro » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Doctor",
+          "Medicine",
+          "Take the medicine",
+          "Nurse"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Médecin",
+          "Médicament",
+          "Prends le médicament",
+          "Infirmière"
+        ],
+        "explain": "\"Aduro\" = Medicine.",
+        "explainFr": "« Aduro » = Médicament."
+      },
+      {
+        "id": "tw-k5b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"How are you (your body)?\" in Twi?",
+        "questionFr": "Comment dit-on « Comment vas-tu ? » en twi ?",
+        "correctAnswer": "Wo ho te sɛn?",
+        "options": [
+          "Mabrɛ",
+          "Wo ho te sɛn?",
+          "Yareɛ",
+          "Atiridii"
+        ],
+        "explain": "\"Wo ho te sɛn?\" = How are you (your body)?",
+        "explainFr": "« Wo ho te sɛn? » = Comment vas-tu ?"
+      },
+      {
+        "id": "tw-k5b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Nana Owusu says: \"Ɛhe na ɛyɛ wo ya? Kyerɛ me.\"",
+        "questionFr": "Fais ce que dit Nana Owusu : « Ɛhe na ɛyɛ wo ya? Kyerɛ me. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "The doctor asks where it hurts: the belly.",
+        "explainFr": "Le médecin demande où ça fait mal : le ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Ɛhe na ɛyɛ wo ya? Kyerɛ me.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "tw-k5b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛhe na ɛyɛ wo ya?\" mean?",
+        "questionFr": "Que veut dire « Ɛhe na ɛyɛ wo ya? » ?",
+        "correctAnswer": "Where does it hurt?",
+        "options": [
+          "Pain, hurt",
+          "Where does it hurt?",
+          "My head hurts",
+          "My belly hurts"
+        ],
+        "correctAnswerFr": "Où as-tu mal ?",
+        "optionsFr": [
+          "Douleur",
+          "Où as-tu mal ?",
+          "J'ai mal à la tête",
+          "J'ai mal au ventre"
+        ],
+        "explain": "\"Ɛhe na ɛyɛ wo ya?\" = Where does it hurt?",
+        "explainFr": "« Ɛhe na ɛyɛ wo ya? » = Où as-tu mal ?"
+      },
+      {
+        "id": "tw-k5b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Me ho nyɛ me den\" mean?",
+        "questionFr": "Que veut dire « Me ho nyɛ me den » ?",
+        "correctAnswer": "I am not well",
+        "options": [
+          "I am well",
+          "I am not well",
+          "Fever, malaria",
+          "Sickness"
+        ],
+        "correctAnswerFr": "Je ne vais pas bien",
+        "optionsFr": [
+          "Je vais bien",
+          "Je ne vais pas bien",
+          "Fièvre, paludisme",
+          "Maladie"
+        ],
+        "explain": "\"Me ho nyɛ me den\" = my body is not strong for me: I am unwell.",
+        "explainFr": "« Me ho nyɛ me den » = mon corps n'est pas fort : je suis malade."
+      },
+      {
+        "id": "tw-k5b6-q13",
+        "type": "multiple-choice",
+        "question": "Nana Owusu brought things for the shop and says: \"Aduro no yɛ sidi aduasa.\" Pay with GH₵10 notes.",
+        "questionFr": "Nana Owusu a livré la boutique et dit : « Aduro no yɛ sidi aduasa. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Aduro no yɛ sidi aduasa.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k5b6-q14",
+        "type": "multiple-choice",
+        "question": "Ama asks \"Wo ho te sɛn?\" You feel fine. What do you say?",
+        "questionFr": "Ama demande « Wo ho te sɛn ? » Tu vas bien. Que dis-tu ?",
+        "correctAnswer": "Me ho yɛ",
+        "options": [
+          "Me ho yɛ",
+          "Me ho nyɛ me den",
+          "Mabrɛ",
+          "Atiridii"
+        ]
+      },
+      {
+        "id": "tw-k5b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Nɛɛse\" mean?",
+        "questionFr": "Que veut dire « Nɛɛse » ?",
+        "correctAnswer": "Nurse",
+        "options": [
+          "Hospital, clinic",
+          "Medicine",
+          "Nurse",
+          "Take the medicine"
+        ],
+        "correctAnswerFr": "Infirmière",
+        "optionsFr": [
+          "Hôpital, clinique",
+          "Médicament",
+          "Infirmière",
+          "Prends le médicament"
+        ],
+        "explain": "\"Nɛɛse\" = Nurse.",
+        "explainFr": "« Nɛɛse » = Infirmière."
+      },
+      {
+        "id": "tw-k5b6-q16",
+        "type": "multiple-choice",
+        "question": "You leave. What do you say to Ama?",
+        "questionFr": "Tu pars. Que dis-tu à Ama ?",
+        "correctAnswer": "Nyame mma wo ahoɔden",
+        "options": [
+          "Nyame mma wo ahoɔden",
+          "Awoda pa",
+          "Te so",
+          "Ma me nkyɛ"
+        ]
+      },
+      {
+        "id": "tw-k5b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ahoɔden\" mean?",
+        "questionFr": "Que veut dire « Ahoɔden » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "It hurts me",
+          "Come and see me",
+          "Health"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Ça me fait mal",
+          "Viens me voir",
+          "Santé"
+        ],
+        "explain": "\"Ahoɔden\" = Strength.",
+        "explainFr": "« Ahoɔden » = Force."
+      },
+      {
+        "id": "tw-k5b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Twi?",
+        "questionFr": "Comment dit-on « Médecin » en twi ?",
+        "correctAnswer": "Dɔkota",
+        "options": [
+          "Ayaresabea",
+          "Dɔkota",
+          "Aduro",
+          "Nɛɛse"
+        ],
+        "explain": "\"Dɔkota\" = Doctor.",
+        "explainFr": "« Dɔkota » = Médecin."
+      },
+      {
+        "id": "tw-k5b6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Twi?",
+        "questionFr": "Comment dit-on « Ventre » en twi ?",
+        "correctAnswer": "Yafunu",
+        "options": [
+          "Me ti yɛ me ya",
+          "Yafunu",
+          "Me yafunu yɛ me ya",
+          "Ya"
+        ],
+        "explain": "\"Yafunu\" = Belly.",
+        "explainFr": "« Yafunu » = Ventre."
+      },
+      {
+        "id": "tw-k5b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Me ho atɔ me\" mean?",
+        "questionFr": "Que veut dire « Me ho atɔ me » ?",
+        "correctAnswer": "I feel better",
+        "options": [
+          "Health",
+          "Get well soon",
+          "I feel better",
+          "Come and see me"
+        ],
+        "correctAnswerFr": "Je me sens mieux",
+        "optionsFr": [
+          "Santé",
+          "Bon rétablissement",
+          "Je me sens mieux",
+          "Viens me voir"
+        ],
+        "explain": "\"Me ho atɔ me\" = I feel better.",
+        "explainFr": "« Me ho atɔ me » = Je me sens mieux."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5b-7",
+    "stageId": "twi-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The health test",
+    "titleFr": "L'épreuve de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5b7-q1",
+        "type": "multiple-choice",
+        "question": "The health test. Your belly hurts. Tell the doctor.",
+        "questionFr": "L'épreuve de la santé. Tu as mal au ventre. Dis-le au médecin.",
+        "correctAnswer": "Me yafunu yɛ me ya",
+        "options": [
+          "Me yafunu yɛ me ya",
+          "Me ti yɛ me ya",
+          "Me ho yɛ",
+          "Mabrɛ"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ɛhe na ɛyɛ wo ya?"
+        }
+      },
+      {
+        "id": "tw-k5b7-m1",
+        "type": "type-answer",
+        "question": "Type \"Belly\" in Twi",
+        "questionFr": "Écris « Ventre » en twi",
+        "correctAnswer": "Yafunu",
+        "explain": "\"Yafunu\" = Belly.",
+        "explainFr": "« Yafunu » = Ventre."
+      },
+      {
+        "id": "tw-k5b7-m2",
+        "type": "multiple-choice",
+        "question": "Nana Owusu brought things for the shop and says: \"Aduro no yɛ sidi aduasa.\" Pay with GH₵10 notes.",
+        "questionFr": "Nana Owusu a livré la boutique et dit : « Aduro no yɛ sidi aduasa. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Aduro no yɛ sidi aduasa.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k5b7-m3",
+        "type": "multiple-choice",
+        "question": "Do what Ama says: \"Fa wo nsa ka wo ti.\"",
+        "questionFr": "Fais ce que dit Ama : « Fa wo nsa ka wo ti. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Maame checks: feel your head.",
+        "explainFr": "Maame vérifie : touche ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Fa wo nsa ka wo ti.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "tw-k5b7-m4",
+        "type": "type-answer",
+        "question": "Type \"Pain, hurt\" in Twi",
+        "questionFr": "Écris « Douleur » en twi",
+        "correctAnswer": "Ya",
+        "explain": "\"Ya\" = Pain, hurt.",
+        "explainFr": "« Ya » = Douleur."
+      },
+      {
+        "id": "tw-k5b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Ahoɔden\" mean?",
+        "questionFr": "Que veut dire « Ahoɔden » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "It hurts me",
+          "Come and see me",
+          "Health"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Ça me fait mal",
+          "Viens me voir",
+          "Santé"
+        ],
+        "explain": "\"Ahoɔden\" = Strength.",
+        "explainFr": "« Ahoɔden » = Force."
+      },
+      {
+        "id": "tw-k5b7-m6",
+        "type": "type-answer",
+        "question": "Say your head hurts.",
+        "questionFr": "Dis que tu as mal à la tête.",
+        "correctAnswer": "Me ti yɛ me ya"
+      },
+      {
+        "id": "tw-k5b7-m7",
+        "type": "type-answer",
+        "question": "Type \"Strength\" in Twi",
+        "questionFr": "Écris « Force » en twi",
+        "correctAnswer": "Ahoɔden",
+        "explain": "\"Ahoɔden\" = Strength.",
+        "explainFr": "« Ahoɔden » = Force."
+      },
+      {
+        "id": "tw-k5b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Twi?",
+        "questionFr": "Comment dit-on « Médecin » en twi ?",
+        "correctAnswer": "Dɔkota",
+        "options": [
+          "Ayaresabea",
+          "Dɔkota",
+          "Aduro",
+          "Nɛɛse"
+        ],
+        "explain": "\"Dɔkota\" = Doctor.",
+        "explainFr": "« Dɔkota » = Médecin."
+      },
+      {
+        "id": "tw-k5b7-m9",
+        "type": "type-answer",
+        "question": "Type \"It hurts me\" in Twi",
+        "questionFr": "Écris « Ça me fait mal » en twi",
+        "correctAnswer": "Ɛyɛ me ya",
+        "explain": "\"Ɛyɛ me ya\" = It hurts me.",
+        "explainFr": "« Ɛyɛ me ya » = Ça me fait mal."
+      },
+      {
+        "id": "tw-k5b7-m10",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "Mabrɛ"
+      },
+      {
+        "id": "tw-k5b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am well\" in Twi?",
+        "questionFr": "Comment dit-on « Je vais bien » en twi ?",
+        "correctAnswer": "Me ho yɛ",
+        "options": [
+          "Mabrɛ",
+          "Yareɛ",
+          "Me ho yɛ",
+          "Atiridii"
+        ],
+        "explain": "\"Me ho yɛ\" = I am well.",
+        "explainFr": "« Me ho yɛ » = Je vais bien."
+      },
+      {
+        "id": "tw-k5b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Me ti yɛ me ya\" mean?",
+        "questionFr": "Que veut dire « Me ti yɛ me ya » ?",
+        "correctAnswer": "My head hurts",
+        "options": [
+          "Belly",
+          "My belly hurts",
+          "Pain, hurt",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "Ventre",
+          "J'ai mal au ventre",
+          "Douleur",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"... yɛ me ya\" = ... hurts me.",
+        "explainFr": "« ... yɛ me ya » = ... me fait mal."
+      },
+      {
+        "id": "tw-k5b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Nɛɛse\" mean?",
+        "questionFr": "Que veut dire « Nɛɛse » ?",
+        "correctAnswer": "Nurse",
+        "options": [
+          "Hospital, clinic",
+          "Medicine",
+          "Nurse",
+          "Take the medicine"
+        ],
+        "correctAnswerFr": "Infirmière",
+        "optionsFr": [
+          "Hôpital, clinique",
+          "Médicament",
+          "Infirmière",
+          "Prends le médicament"
+        ],
+        "explain": "\"Nɛɛse\" = Nurse.",
+        "explainFr": "« Nɛɛse » = Infirmière."
+      },
+      {
+        "id": "tw-k5b7-m14",
+        "type": "type-answer",
+        "question": "Type \"Sickness\" in Twi",
+        "questionFr": "Écris « Maladie » en twi",
+        "correctAnswer": "Yareɛ",
+        "explain": "\"Yareɛ\" = Sickness.",
+        "explainFr": "« Yareɛ » = Maladie."
+      },
+      {
+        "id": "tw-k5b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Dɔkota\" mean?",
+        "questionFr": "Que veut dire « Dɔkota » ?",
+        "correctAnswer": "Doctor",
+        "options": [
+          "Take the medicine",
+          "Rest",
+          "Medicine",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Médecin",
+        "optionsFr": [
+          "Prends le médicament",
+          "Repose-toi",
+          "Médicament",
+          "Médecin"
+        ],
+        "explain": "\"Dɔkota\" = Doctor.",
+        "explainFr": "« Dɔkota » = Médecin."
+      },
+      {
+        "id": "tw-k5b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Me ho nyɛ me den\" mean?",
+        "questionFr": "Que veut dire « Me ho nyɛ me den » ?",
+        "correctAnswer": "I am not well",
+        "options": [
+          "I am well",
+          "I am not well",
+          "Fever, malaria",
+          "Sickness"
+        ],
+        "correctAnswerFr": "Je ne vais pas bien",
+        "optionsFr": [
+          "Je vais bien",
+          "Je ne vais pas bien",
+          "Fièvre, paludisme",
+          "Maladie"
+        ],
+        "explain": "\"Me ho nyɛ me den\" = my body is not strong for me: I am unwell.",
+        "explainFr": "« Me ho nyɛ me den » = mon corps n'est pas fort : je suis malade."
+      },
+      {
+        "id": "tw-k5b7-m17",
+        "type": "type-answer",
+        "question": "Type \"Doctor\" in Twi",
+        "questionFr": "Écris « Médecin » en twi",
+        "correctAnswer": "Dɔkota",
+        "explain": "\"Dɔkota\" = Doctor.",
+        "explainFr": "« Dɔkota » = Médecin."
+      },
+      {
+        "id": "tw-k5b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It hurts me\" in Twi?",
+        "questionFr": "Comment dit-on « Ça me fait mal » en twi ?",
+        "correctAnswer": "Ɛyɛ me ya",
+        "options": [
+          "Ahoɔden",
+          "Me ho atɔ me",
+          "Ɛyɛ me ya",
+          "Nyame mma wo ahoɔden"
+        ],
+        "explain": "\"Ɛyɛ me ya\" = It hurts me.",
+        "explainFr": "« Ɛyɛ me ya » = Ça me fait mal."
+      },
+      {
+        "id": "tw-k5b7-q20",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Wohwɛ wo ho yie!\" What does he say?",
+        "questionFr": "Le médecin : « Wohwɛ wo ho yie ! » Que dit-il ?",
+        "correctAnswer": "You take good care of yourself!",
+        "options": [
+          "You take good care of yourself!",
+          "You are very sick!",
+          "Go to the market!",
+          "Buy a smock!"
+        ],
+        "correctAnswerFr": "Tu prends bien soin de toi !",
+        "optionsFr": [
+          "Tu prends bien soin de toi !",
+          "Tu es très malade !",
+          "Va au marché !",
+          "Achète une blouse !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Wohwɛ wo ho yie!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "tw-k5c-1",
+    "stageId": "twi-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Trotro, okada: getting around",
+    "titleFr": "Trotro, okada : se déplacer",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5c1-q1",
+        "type": "multiple-choice",
+        "question": "The mate shouts \"Kejetia! Kejetia!\" from a minibus. What is the minibus called?",
+        "questionFr": "Le « mate » crie « Kejetia ! Kejetia ! » depuis un minibus. Comment s'appelle-t-il ?",
+        "correctAnswer": "Trotro",
+        "options": [
+          "Trotro",
+          "Okada",
+          "Kaa",
+          "Kwan"
+        ]
+      },
+      {
+        "id": "tw-k5c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Trotro\" mean?",
+        "questionFr": "Que veut dire « Trotro » ?",
+        "correctAnswer": "Minibus",
+        "options": [
+          "Minibus",
+          "Motorbike taxi",
+          "Car",
+          "Journey"
+        ],
+        "correctAnswerFr": "Minibus",
+        "optionsFr": [
+          "Minibus",
+          "Moto-taxi",
+          "Voiture",
+          "Voyage"
+        ],
+        "explain": "\"Trotro\" = Ghana's shared minibus; the \"mate\" shouts where it goes and collects the fare.",
+        "explainFr": "« Trotro » = le minibus partagé du Ghana ; le « mate » crie la destination et prend l'argent."
+      },
+      {
+        "id": "tw-k5c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kaa\" mean?",
+        "questionFr": "Que veut dire « Kaa » ?",
+        "correctAnswer": "Car",
+        "options": [
+          "Truck, vehicle",
+          "Car",
+          "Motorbike taxi",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Voiture",
+        "optionsFr": [
+          "Camion, véhicule",
+          "Voiture",
+          "Moto-taxi",
+          "Route, chemin"
+        ],
+        "explain": "\"Kaa\" = Car.",
+        "explainFr": "« Kaa » = Voiture."
+      },
+      {
+        "id": "tw-k5c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Okada\" mean?",
+        "questionFr": "Que veut dire « Okada » ?",
+        "correctAnswer": "Motorbike taxi",
+        "options": [
+          "Journey",
+          "Car",
+          "Truck, vehicle",
+          "Motorbike taxi"
+        ],
+        "correctAnswerFr": "Moto-taxi",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Camion, véhicule",
+          "Moto-taxi"
+        ],
+        "explain": "\"Okada\" = Motorbike taxi.",
+        "explainFr": "« Okada » = Moto-taxi."
+      },
+      {
+        "id": "tw-k5c1-q5",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Trotro gyinabea\" = the minibus station, on the right.",
+        "explainFr": "« Trotro gyinabea » = la gare des minibus, à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Trotro gyinabea no wɔ nifa so."
+        }
+      },
+      {
+        "id": "tw-k5c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Lɔre\" mean?",
+        "questionFr": "Que veut dire « Lɔre » ?",
+        "correctAnswer": "Truck, vehicle",
+        "options": [
+          "Car",
+          "Minibus",
+          "Truck, vehicle",
+          "Motorbike taxi"
+        ],
+        "correctAnswerFr": "Camion, véhicule",
+        "optionsFr": [
+          "Voiture",
+          "Minibus",
+          "Camion, véhicule",
+          "Moto-taxi"
+        ],
+        "explain": "\"Lɔre\" = Truck, vehicle.",
+        "explainFr": "« Lɔre » = Camion, véhicule."
+      },
+      {
+        "id": "tw-k5c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kwan\" mean?",
+        "questionFr": "Que veut dire « Kwan » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Road, way",
+          "Car",
+          "Motorbike taxi",
+          "Minibus"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Route, chemin",
+          "Voiture",
+          "Moto-taxi",
+          "Minibus"
+        ],
+        "explain": "\"Kwan\" = Road, way.",
+        "explainFr": "« Kwan » = Route, chemin."
+      },
+      {
+        "id": "tw-k5c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Akwantuo\" mean?",
+        "questionFr": "Que veut dire « Akwantuo » ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "Minibus",
+          "Car",
+          "Journey",
+          "Motorbike taxi"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Minibus",
+          "Voiture",
+          "Voyage",
+          "Moto-taxi"
+        ],
+        "explain": "\"Akwantuo\" = Journey.",
+        "explainFr": "« Akwantuo » = Voyage."
+      },
+      {
+        "id": "tw-k5c1-q9",
+        "type": "multiple-choice",
+        "question": "You are late and the road is full. What is quickest?",
+        "questionFr": "Tu es en retard et la route est bouchée. Le plus rapide ?",
+        "correctAnswer": "Okada",
+        "options": [
+          "Okada",
+          "Lɔre",
+          "Trotro",
+          "Nan"
+        ]
+      },
+      {
+        "id": "tw-k5c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, way\" in Twi?",
+        "questionFr": "Comment dit-on « Route, chemin » en twi ?",
+        "correctAnswer": "Kwan",
+        "options": [
+          "Trotro",
+          "Lɔre",
+          "Kwan",
+          "Kaa"
+        ],
+        "explain": "\"Kwan\" = Road, way.",
+        "explainFr": "« Kwan » = Route, chemin."
+      },
+      {
+        "id": "tw-k5c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey\" in Twi?",
+        "questionFr": "Comment dit-on « Voyage » en twi ?",
+        "correctAnswer": "Akwantuo",
+        "options": [
+          "Okada",
+          "Akwantuo",
+          "Lɔre",
+          "Kwan"
+        ],
+        "explain": "\"Akwantuo\" = Journey.",
+        "explainFr": "« Akwantuo » = Voyage."
+      },
+      {
+        "id": "tw-k5c1-q12",
+        "type": "type-answer",
+        "question": "Type \"Minibus\" in Twi",
+        "questionFr": "Écris « Minibus » en twi",
+        "correctAnswer": "Trotro",
+        "explain": "\"Trotro\" = Ghana's shared minibus; the \"mate\" shouts where it goes and collects the fare.",
+        "explainFr": "« Trotro » = le minibus partagé du Ghana ; le « mate » crie la destination et prend l'argent."
+      },
+      {
+        "id": "tw-k5c1-q13",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Kɔsi\" = until: go straight on to the market.",
+        "explainFr": "« Kɔsi » = jusqu'à : tout droit jusqu'au marché.",
+        "place": {
+          "kind": "road",
+          "line": "Kwan no, kɔ tee kɔsi gua no."
+        }
+      },
+      {
+        "id": "tw-k5c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Minibus\" in Twi?",
+        "questionFr": "Comment dit-on « Minibus » en twi ?",
+        "correctAnswer": "Trotro",
+        "options": [
+          "Trotro",
+          "Akwantuo",
+          "Okada",
+          "Kwan"
+        ],
+        "explain": "\"Trotro\" = Ghana's shared minibus; the \"mate\" shouts where it goes and collects the fare.",
+        "explainFr": "« Trotro » = le minibus partagé du Ghana ; le « mate » crie la destination et prend l'argent."
+      },
+      {
+        "id": "tw-k5c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Truck, vehicle\" in Twi?",
+        "questionFr": "Comment dit-on « Camion, véhicule » en twi ?",
+        "correctAnswer": "Lɔre",
+        "options": [
+          "Lɔre",
+          "Trotro",
+          "Kaa",
+          "Kwan"
+        ],
+        "explain": "\"Lɔre\" = Truck, vehicle.",
+        "explainFr": "« Lɔre » = Camion, véhicule."
+      },
+      {
+        "id": "tw-k5c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Motorbike taxi\" in Twi",
+        "questionFr": "Écris « Moto-taxi » en twi",
+        "correctAnswer": "Okada",
+        "explain": "\"Okada\" = Motorbike taxi.",
+        "explainFr": "« Okada » = Moto-taxi."
+      },
+      {
+        "id": "tw-k5c1-q17",
+        "type": "multiple-choice",
+        "question": "\"Akwantuo\" means ...?",
+        "questionFr": "« Akwantuo » veut dire ... ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "Journey",
+          "Car",
+          "Road",
+          "Market"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Route",
+          "Marché"
+        ]
+      },
+      {
+        "id": "tw-k5c1-q18",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Twi",
+        "questionFr": "Écris « Voiture » en twi",
+        "correctAnswer": "Kaa",
+        "explain": "\"Kaa\" = Car.",
+        "explainFr": "« Kaa » = Voiture."
+      },
+      {
+        "id": "tw-k5c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Motorbike taxi\" in Twi?",
+        "questionFr": "Comment dit-on « Moto-taxi » en twi ?",
+        "correctAnswer": "Okada",
+        "options": [
+          "Akwantuo",
+          "Kaa",
+          "Okada",
+          "Lɔre"
+        ],
+        "explain": "\"Okada\" = Motorbike taxi.",
+        "explainFr": "« Okada » = Moto-taxi."
+      },
+      {
+        "id": "tw-k5c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car\" in Twi?",
+        "questionFr": "Comment dit-on « Voiture » en twi ?",
+        "correctAnswer": "Kaa",
+        "options": [
+          "Akwantuo",
+          "Lɔre",
+          "Okada",
+          "Kaa"
+        ],
+        "explain": "\"Kaa\" = Car.",
+        "explainFr": "« Kaa » = Voiture."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5c-2",
+    "stageId": "twi-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ɛbɛn, akyirikyiri: near and far",
+    "titleFr": "Ɛbɛn, akyirikyiri : près et loin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5c2-q1",
+        "type": "multiple-choice",
+        "question": "The palace is two minutes away. Ama: \"Ɛbɛn ha, fa nan.\" What should you do?",
+        "questionFr": "Le palais est à deux minutes. Ama : « Ɛbɛn ha, fa nan. » Que dois-tu faire ?",
+        "correctAnswer": "Walk, it is near",
+        "options": [
+          "Walk, it is near",
+          "Take a trotro",
+          "Wait",
+          "Go home"
+        ],
+        "correctAnswerFr": "Marcher, c'est près",
+        "optionsFr": [
+          "Marcher, c'est près",
+          "Prendre un trotro",
+          "Attendre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "tw-k5c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛbɛn ha\" mean?",
+        "questionFr": "Que veut dire « Ɛbɛn ha » ?",
+        "correctAnswer": "It is near here",
+        "options": [
+          "It is near here",
+          "Go on foot",
+          "It is very far",
+          "Slowly"
+        ],
+        "correctAnswerFr": "C'est près d'ici",
+        "optionsFr": [
+          "C'est près d'ici",
+          "Va à pied",
+          "C'est très loin",
+          "Doucement"
+        ],
+        "explain": "\"Ɛbɛn ha\" = It is near here.",
+        "explainFr": "« Ɛbɛn ha » = C'est près d'ici."
+      },
+      {
+        "id": "tw-k5c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛwɔ akyirikyiri\" mean?",
+        "questionFr": "Que veut dire « Ɛwɔ akyirikyiri » ?",
+        "correctAnswer": "It is very far",
+        "options": [
+          "It will take long",
+          "Quickly",
+          "It is near here",
+          "It is very far"
+        ],
+        "correctAnswerFr": "C'est très loin",
+        "optionsFr": [
+          "Ça va prendre du temps",
+          "Vite",
+          "C'est près d'ici",
+          "C'est très loin"
+        ],
+        "explain": "\"Akyirikyiri\" = far far: very far.",
+        "explainFr": "« Akyirikyiri » = loin loin : très loin."
+      },
+      {
+        "id": "tw-k5c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Fa nan\" mean?",
+        "questionFr": "Que veut dire « Fa nan » ?",
+        "correctAnswer": "Go on foot",
+        "options": [
+          "It will take long",
+          "Quickly",
+          "Go on foot",
+          "It is very far"
+        ],
+        "correctAnswerFr": "Va à pied",
+        "optionsFr": [
+          "Ça va prendre du temps",
+          "Vite",
+          "Va à pied",
+          "C'est très loin"
+        ],
+        "explain": "\"Fa nan\" = Go on foot.",
+        "explainFr": "« Fa nan » = Va à pied."
+      },
+      {
+        "id": "tw-k5c2-q5",
+        "type": "multiple-choice",
+        "question": "Accra is far from Kumasi. Which fits?",
+        "questionFr": "Accra est loin de Kumasi. Lequel convient ?",
+        "correctAnswer": "Ɛwɔ akyirikyiri",
+        "options": [
+          "Ɛwɔ akyirikyiri",
+          "Ɛbɛn ha",
+          "Fa nan",
+          "Ntɛm"
+        ]
+      },
+      {
+        "id": "tw-k5c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ɛbɛkyɛ\" mean?",
+        "questionFr": "Que veut dire « Ɛbɛkyɛ » ?",
+        "correctAnswer": "It will take long",
+        "options": [
+          "It is near here",
+          "Slowly",
+          "It is very far",
+          "It will take long"
+        ],
+        "correctAnswerFr": "Ça va prendre du temps",
+        "optionsFr": [
+          "C'est près d'ici",
+          "Doucement",
+          "C'est très loin",
+          "Ça va prendre du temps"
+        ],
+        "explain": "\"Ɛbɛkyɛ\" = It will take long.",
+        "explainFr": "« Ɛbɛkyɛ » = Ça va prendre du temps."
+      },
+      {
+        "id": "tw-k5c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ntɛm\" mean?",
+        "questionFr": "Que veut dire « Ntɛm » ?",
+        "correctAnswer": "Quickly",
+        "options": [
+          "It is very far",
+          "It is near here",
+          "Quickly",
+          "Go on foot"
+        ],
+        "correctAnswerFr": "Vite",
+        "optionsFr": [
+          "C'est très loin",
+          "C'est près d'ici",
+          "Vite",
+          "Va à pied"
+        ],
+        "explain": "\"Ntɛm\" = Quickly.",
+        "explainFr": "« Ntɛm » = Vite."
+      },
+      {
+        "id": "tw-k5c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Brɛoo\" mean?",
+        "questionFr": "Que veut dire « Brɛoo » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "It is near here",
+          "Quickly",
+          "Slowly",
+          "It will take long"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "C'est près d'ici",
+          "Vite",
+          "Doucement",
+          "Ça va prendre du temps"
+        ],
+        "explain": "\"Brɛoo\" = Slowly.",
+        "explainFr": "« Brɛoo » = Doucement."
+      },
+      {
+        "id": "tw-k5c2-q9",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Near: go left on foot.",
+        "explainFr": "Près : à gauche, à pied.",
+        "place": {
+          "kind": "road",
+          "line": "Ɛbɛn ha. Fa benkum na fa nan."
+        }
+      },
+      {
+        "id": "tw-k5c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Go on foot\" in Twi?",
+        "questionFr": "Comment dit-on « Va à pied » en twi ?",
+        "correctAnswer": "Fa nan",
+        "options": [
+          "Fa nan",
+          "Brɛoo",
+          "Ntɛm",
+          "Ɛbɛn ha"
+        ],
+        "explain": "\"Fa nan\" = Go on foot.",
+        "explainFr": "« Fa nan » = Va à pied."
+      },
+      {
+        "id": "tw-k5c2-q11",
+        "type": "type-answer",
+        "question": "Type \"It is very far\" in Twi",
+        "questionFr": "Écris « C'est très loin » en twi",
+        "correctAnswer": "Ɛwɔ akyirikyiri",
+        "explain": "\"Akyirikyiri\" = far far: very far.",
+        "explainFr": "« Akyirikyiri » = loin loin : très loin."
+      },
+      {
+        "id": "tw-k5c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is near here\" in Twi?",
+        "questionFr": "Comment dit-on « C'est près d'ici » en twi ?",
+        "correctAnswer": "Ɛbɛn ha",
+        "options": [
+          "Brɛoo",
+          "Ɛbɛn ha",
+          "Fa nan",
+          "Ɛbɛkyɛ"
+        ],
+        "explain": "\"Ɛbɛn ha\" = It is near here.",
+        "explainFr": "« Ɛbɛn ha » = C'est près d'ici."
+      },
+      {
+        "id": "tw-k5c2-q13",
+        "type": "multiple-choice",
+        "question": "The okada goes too fast. What do you say?",
+        "questionFr": "L'okada va trop vite. Que dis-tu ?",
+        "correctAnswer": "Brɛoo! Brɛoo!",
+        "options": [
+          "Brɛoo! Brɛoo!",
+          "Ntɛm! Ntɛm!",
+          "Ɛbɛkyɛ",
+          "Fa nan"
+        ]
+      },
+      {
+        "id": "tw-k5c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is very far\" in Twi?",
+        "questionFr": "Comment dit-on « C'est très loin » en twi ?",
+        "correctAnswer": "Ɛwɔ akyirikyiri",
+        "options": [
+          "Fa nan",
+          "Ntɛm",
+          "Ɛbɛn ha",
+          "Ɛwɔ akyirikyiri"
+        ],
+        "explain": "\"Akyirikyiri\" = far far: very far.",
+        "explainFr": "« Akyirikyiri » = loin loin : très loin."
+      },
+      {
+        "id": "tw-k5c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Quickly\" in Twi?",
+        "questionFr": "Comment dit-on « Vite » en twi ?",
+        "correctAnswer": "Ntɛm",
+        "options": [
+          "Fa nan",
+          "Brɛoo",
+          "Ɛwɔ akyirikyiri",
+          "Ntɛm"
+        ],
+        "explain": "\"Ntɛm\" = Quickly.",
+        "explainFr": "« Ntɛm » = Vite."
+      },
+      {
+        "id": "tw-k5c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Twi?",
+        "questionFr": "Comment dit-on « Doucement » en twi ?",
+        "correctAnswer": "Brɛoo",
+        "options": [
+          "Ɛbɛkyɛ",
+          "Brɛoo",
+          "Ɛwɔ akyirikyiri",
+          "Ɛbɛn ha"
+        ],
+        "explain": "\"Brɛoo\" = Slowly.",
+        "explainFr": "« Brɛoo » = Doucement."
+      },
+      {
+        "id": "tw-k5c2-q17",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Lost: turn back.",
+        "explainFr": "Perdu : fais demi-tour.",
+        "place": {
+          "kind": "road",
+          "line": "Wo yera? San w'akyi."
+        }
+      },
+      {
+        "id": "tw-k5c2-q18",
+        "type": "type-answer",
+        "question": "Type \"Go on foot\" in Twi",
+        "questionFr": "Écris « Va à pied » en twi",
+        "correctAnswer": "Fa nan",
+        "explain": "\"Fa nan\" = Go on foot.",
+        "explainFr": "« Fa nan » = Va à pied."
+      },
+      {
+        "id": "tw-k5c2-q19",
+        "type": "type-answer",
+        "question": "Type \"It is near here\" in Twi",
+        "questionFr": "Écris « C'est près d'ici » en twi",
+        "correctAnswer": "Ɛbɛn ha",
+        "explain": "\"Ɛbɛn ha\" = It is near here.",
+        "explainFr": "« Ɛbɛn ha » = C'est près d'ici."
+      },
+      {
+        "id": "tw-k5c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It will take long\" in Twi?",
+        "questionFr": "Comment dit-on « Ça va prendre du temps » en twi ?",
+        "correctAnswer": "Ɛbɛkyɛ",
+        "options": [
+          "Ɛbɛkyɛ",
+          "Ntɛm",
+          "Ɛwɔ akyirikyiri",
+          "Fa nan"
+        ],
+        "explain": "\"Ɛbɛkyɛ\" = It will take long.",
+        "explainFr": "« Ɛbɛkyɛ » = Ça va prendre du temps."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5c-3",
+    "stageId": "twi-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Mate, mesi ha! On the trotro",
+    "titleFr": "Mate, mesi ha ! Dans le trotro",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5c3-q1",
+        "type": "multiple-choice",
+        "question": "The trotro reaches your stop. What do you shout?",
+        "questionFr": "Le trotro arrive à ton arrêt. Que cries-tu ?",
+        "correctAnswer": "Mate, mesi ha!",
+        "options": [
+          "Mate, mesi ha!",
+          "Mate, twɛn me!",
+          "Mate, ntɛm!",
+          "Mate, akwaaba!"
+        ]
+      },
+      {
+        "id": "tw-k5c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mesi ha\" mean?",
+        "questionFr": "Que veut dire « Mesi ha » ?",
+        "correctAnswer": "I will get off here",
+        "options": [
+          "I will get off here",
+          "Wait for me",
+          "Stop",
+          "Station, stop"
+        ],
+        "correctAnswerFr": "Je descends ici",
+        "optionsFr": [
+          "Je descends ici",
+          "Attends-moi",
+          "Arrête-toi",
+          "Gare, arrêt"
+        ],
+        "explain": "\"Mesi ha\" = I get down here; on a trotro many people just shout \"Bus stop!\"",
+        "explainFr": "« Mesi ha » = je descends ici ; dans un trotro on crie souvent « Bus stop ! »"
+      },
+      {
+        "id": "tw-k5c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Gyina\" mean?",
+        "questionFr": "Que veut dire « Gyina » ?",
+        "correctAnswer": "Stop",
+        "options": [
+          "Station, stop",
+          "Wait for me",
+          "Stop",
+          "I will get off here"
+        ],
+        "correctAnswerFr": "Arrête-toi",
+        "optionsFr": [
+          "Gare, arrêt",
+          "Attends-moi",
+          "Arrête-toi",
+          "Je descends ici"
+        ],
+        "explain": "\"Gyina\" = Stop.",
+        "explainFr": "« Gyina » = Arrête-toi."
+      },
+      {
+        "id": "tw-k5c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Twɛn me\" mean?",
+        "questionFr": "Que veut dire « Twɛn me » ?",
+        "correctAnswer": "Wait for me",
+        "options": [
+          "I will get off here",
+          "Wait for me",
+          "Station, stop",
+          "Stop"
+        ],
+        "correctAnswerFr": "Attends-moi",
+        "optionsFr": [
+          "Je descends ici",
+          "Attends-moi",
+          "Gare, arrêt",
+          "Arrête-toi"
+        ],
+        "explain": "\"Twɛn me\" = Wait for me.",
+        "explainFr": "« Twɛn me » = Attends-moi."
+      },
+      {
+        "id": "tw-k5c3-q5",
+        "type": "multiple-choice",
+        "question": "Kwabena brought things for the shop and says: \"Wo kɔmfa yɛ sidi du.\" Pay with GH₵10 notes.",
+        "questionFr": "Kwabena a livré la boutique et dit : « Wo kɔmfa yɛ sidi du. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Kɔmfa\" = the fare: ten cedis.",
+        "explainFr": "« Kɔmfa » = le prix du trajet : dix cédis.",
+        "act": {
+          "scene": "shop",
+          "line": "Wo kɔmfa yɛ sidi du.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k5c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kɔmfa\" mean?",
+        "questionFr": "Que veut dire « Kɔmfa » ?",
+        "correctAnswer": "Fare",
+        "options": [
+          "Fare collector",
+          "I will get off here",
+          "Fare",
+          "Wait for me"
+        ],
+        "correctAnswerFr": "Le prix du trajet",
+        "optionsFr": [
+          "Le receveur",
+          "Je descends ici",
+          "Le prix du trajet",
+          "Attends-moi"
+        ],
+        "explain": "\"Kɔmfa\" = Fare.",
+        "explainFr": "« Kɔmfa » = Le prix du trajet."
+      },
+      {
+        "id": "tw-k5c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mate\" mean?",
+        "questionFr": "Que veut dire « Mate » ?",
+        "correctAnswer": "Fare collector",
+        "options": [
+          "Fare collector",
+          "Stop",
+          "I will get off here",
+          "Station, stop"
+        ],
+        "correctAnswerFr": "Le receveur",
+        "optionsFr": [
+          "Le receveur",
+          "Arrête-toi",
+          "Je descends ici",
+          "Gare, arrêt"
+        ],
+        "explain": "\"Mate\" = Fare collector.",
+        "explainFr": "« Mate » = Le receveur."
+      },
+      {
+        "id": "tw-k5c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gyinabea\" mean?",
+        "questionFr": "Que veut dire « Gyinabea » ?",
+        "correctAnswer": "Station, stop",
+        "options": [
+          "Wait for me",
+          "I will get off here",
+          "Station, stop",
+          "Fare collector"
+        ],
+        "correctAnswerFr": "Gare, arrêt",
+        "optionsFr": [
+          "Attends-moi",
+          "Je descends ici",
+          "Gare, arrêt",
+          "Le receveur"
+        ],
+        "explain": "\"Gyinabea\" = Station, stop.",
+        "explainFr": "« Gyinabea » = Gare, arrêt."
+      },
+      {
+        "id": "tw-k5c3-q9",
+        "type": "multiple-choice",
+        "question": "You are running to the trotro. What do you shout?",
+        "questionFr": "Tu cours vers le trotro. Que cries-tu ?",
+        "correctAnswer": "Twɛn me!",
+        "options": [
+          "Twɛn me!",
+          "Mesi ha!",
+          "Gyina ha!",
+          "Ɛbɛkyɛ!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ntɛm! Ɛrekɔ!"
+        }
+      },
+      {
+        "id": "tw-k5c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait for me\" in Twi?",
+        "questionFr": "Comment dit-on « Attends-moi » en twi ?",
+        "correctAnswer": "Twɛn me",
+        "options": [
+          "Gyinabea",
+          "Mate",
+          "Twɛn me",
+          "Mesi ha"
+        ],
+        "explain": "\"Twɛn me\" = Wait for me.",
+        "explainFr": "« Twɛn me » = Attends-moi."
+      },
+      {
+        "id": "tw-k5c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I will get off here\" in Twi?",
+        "questionFr": "Comment dit-on « Je descends ici » en twi ?",
+        "correctAnswer": "Mesi ha",
+        "options": [
+          "Gyina",
+          "Kɔmfa",
+          "Mesi ha",
+          "Mate"
+        ],
+        "explain": "\"Mesi ha\" = I get down here; on a trotro many people just shout \"Bus stop!\"",
+        "explainFr": "« Mesi ha » = je descends ici ; dans un trotro on crie souvent « Bus stop ! »"
+      },
+      {
+        "id": "tw-k5c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare collector\" in Twi?",
+        "questionFr": "Comment dit-on « Le receveur » en twi ?",
+        "correctAnswer": "Mate",
+        "options": [
+          "Gyinabea",
+          "Mate",
+          "Twɛn me",
+          "Mesi ha"
+        ],
+        "explain": "\"Mate\" = Fare collector.",
+        "explainFr": "« Mate » = Le receveur."
+      },
+      {
+        "id": "tw-k5c3-q13",
+        "type": "multiple-choice",
+        "question": "The okada must stop at the gate. What do you say?",
+        "questionFr": "L'okada doit s'arrêter au portail. Que dis-tu ?",
+        "correctAnswer": "Gyina ha",
+        "options": [
+          "Gyina ha",
+          "Kɔ tee",
+          "Twɛn me",
+          "Ntɛm"
+        ]
+      },
+      {
+        "id": "tw-k5c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare\" in Twi?",
+        "questionFr": "Comment dit-on « Le prix du trajet » en twi ?",
+        "correctAnswer": "Kɔmfa",
+        "options": [
+          "Gyina",
+          "Kɔmfa",
+          "Twɛn me",
+          "Mesi ha"
+        ],
+        "explain": "\"Kɔmfa\" = Fare.",
+        "explainFr": "« Kɔmfa » = Le prix du trajet."
+      },
+      {
+        "id": "tw-k5c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Stop\" in Twi",
+        "questionFr": "Écris « Arrête-toi » en twi",
+        "correctAnswer": "Gyina",
+        "explain": "\"Gyina\" = Stop.",
+        "explainFr": "« Gyina » = Arrête-toi."
+      },
+      {
+        "id": "tw-k5c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Station, stop\" in Twi?",
+        "questionFr": "Comment dit-on « Gare, arrêt » en twi ?",
+        "correctAnswer": "Gyinabea",
+        "options": [
+          "Kɔmfa",
+          "Mate",
+          "Twɛn me",
+          "Gyinabea"
+        ],
+        "explain": "\"Gyinabea\" = Station, stop.",
+        "explainFr": "« Gyinabea » = Gare, arrêt."
+      },
+      {
+        "id": "tw-k5c3-q17",
+        "type": "multiple-choice",
+        "question": "Kwabena brought things for the shop and says: \"Yɛn baanu kɔmfa yɛ sidi aduonu.\" Pay with GH₵10 notes.",
+        "questionFr": "Kwabena a livré la boutique et dit : « Yɛn baanu kɔmfa yɛ sidi aduonu. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Yɛn baanu\" = the two of us: twenty cedis.",
+        "explainFr": "« Yɛn baanu » = nous deux : vingt cédis.",
+        "act": {
+          "scene": "shop",
+          "line": "Yɛn baanu kɔmfa yɛ sidi aduonu.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k5c3-q18",
+        "type": "type-answer",
+        "question": "Type \"Wait for me\" in Twi",
+        "questionFr": "Écris « Attends-moi » en twi",
+        "correctAnswer": "Twɛn me",
+        "explain": "\"Twɛn me\" = Wait for me.",
+        "explainFr": "« Twɛn me » = Attends-moi."
+      },
+      {
+        "id": "tw-k5c3-q19",
+        "type": "type-answer",
+        "question": "Type \"I will get off here\" in Twi",
+        "questionFr": "Écris « Je descends ici » en twi",
+        "correctAnswer": "Mesi ha",
+        "explain": "\"Mesi ha\" = I get down here; on a trotro many people just shout \"Bus stop!\"",
+        "explainFr": "« Mesi ha » = je descends ici ; dans un trotro on crie souvent « Bus stop ! »"
+      },
+      {
+        "id": "tw-k5c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop\" in Twi?",
+        "questionFr": "Comment dit-on « Arrête-toi » en twi ?",
+        "correctAnswer": "Gyina",
+        "options": [
+          "Twɛn me",
+          "Gyina",
+          "Mesi ha",
+          "Gyinabea"
+        ],
+        "explain": "\"Gyina\" = Stop.",
+        "explainFr": "« Gyina » = Arrête-toi."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5c-4",
+    "stageId": "twi-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Nante yie, woaba? Leaving and arriving",
+    "titleFr": "Nante yie, woaba ? Partir et arriver",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5c4-q1",
+        "type": "multiple-choice",
+        "question": "Kwabena leaves for Accra. What do you say?",
+        "questionFr": "Kwabena part pour Accra. Que dis-tu ?",
+        "correctAnswer": "Nante yie",
+        "options": [
+          "Nante yie",
+          "Akwaaba",
+          "Maba",
+          "Gyina"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Merekɔ Nkran!",
+          "wave": true,
+          "reply": "Medaase!"
+        }
+      },
+      {
+        "id": "tw-k5c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nante yie\" mean?",
+        "questionFr": "Que veut dire « Nante yie » ?",
+        "correctAnswer": "Safe journey",
+        "options": [
+          "Welcome back",
+          "Safe journey",
+          "I have come",
+          "Town"
+        ],
+        "correctAnswerFr": "Bon voyage",
+        "optionsFr": [
+          "Bon retour",
+          "Bon voyage",
+          "Je suis arrivé",
+          "Ville"
+        ],
+        "explain": "\"Nante yie\" = walk well: said to anyone leaving.",
+        "explainFr": "« Nante yie » = marche bien : à quiconque part."
+      },
+      {
+        "id": "tw-k5c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Akwaaba\" mean?",
+        "questionFr": "Que veut dire « Akwaaba » ?",
+        "correctAnswer": "Welcome back",
+        "options": [
+          "Village",
+          "Welcome back",
+          "Town",
+          "I have come"
+        ],
+        "correctAnswerFr": "Bon retour",
+        "optionsFr": [
+          "Village",
+          "Bon retour",
+          "Ville",
+          "Je suis arrivé"
+        ],
+        "explain": "\"Akwaaba\" = Welcome back.",
+        "explainFr": "« Akwaaba » = Bon retour."
+      },
+      {
+        "id": "tw-k5c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Woaba?\" mean?",
+        "questionFr": "Que veut dire « Woaba? » ?",
+        "correctAnswer": "You have come?",
+        "options": [
+          "I have come",
+          "Town",
+          "Village",
+          "You have come?"
+        ],
+        "correctAnswerFr": "Tu es arrivé ?",
+        "optionsFr": [
+          "Je suis arrivé",
+          "Ville",
+          "Village",
+          "Tu es arrivé ?"
+        ],
+        "explain": "\"Woaba?\" = you have come? A warm welcome home. Answer \"Aane, maba\".",
+        "explainFr": "« Woaba ? » = tu es là ? Un bon accueil. Réponds « Aane, maba »."
+      },
+      {
+        "id": "tw-k5c4-q5",
+        "type": "multiple-choice",
+        "question": "Kwabena comes back. Maame says \"Woaba?\" What does he answer?",
+        "questionFr": "Kwabena revient. Maame dit « Woaba ? » Que répond-il ?",
+        "correctAnswer": "Aane, maba",
+        "options": [
+          "Aane, maba",
+          "Daabi, mesi ha",
+          "Nante yie",
+          "Twɛn me"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Woaba?",
+          "wave": true,
+          "reply": "Aane, maba!"
+        }
+      },
+      {
+        "id": "tw-k5c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Maba\" mean?",
+        "questionFr": "Que veut dire « Maba » ?",
+        "correctAnswer": "I have come",
+        "options": [
+          "Welcome back",
+          "I have come",
+          "Safe journey",
+          "You have come?"
+        ],
+        "correctAnswerFr": "Je suis arrivé",
+        "optionsFr": [
+          "Bon retour",
+          "Je suis arrivé",
+          "Bon voyage",
+          "Tu es arrivé ?"
+        ],
+        "explain": "\"Maba\" = I have come.",
+        "explainFr": "« Maba » = Je suis arrivé."
+      },
+      {
+        "id": "tw-k5c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kurom\" mean?",
+        "questionFr": "Que veut dire « Kurom » ?",
+        "correctAnswer": "Town",
+        "options": [
+          "Town",
+          "Welcome back",
+          "Safe journey",
+          "You have come?"
+        ],
+        "correctAnswerFr": "Ville",
+        "optionsFr": [
+          "Ville",
+          "Bon retour",
+          "Bon voyage",
+          "Tu es arrivé ?"
+        ],
+        "explain": "\"Kurom\" = Town.",
+        "explainFr": "« Kurom » = Ville."
+      },
+      {
+        "id": "tw-k5c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Akurase\" mean?",
+        "questionFr": "Que veut dire « Akurase » ?",
+        "correctAnswer": "Village",
+        "options": [
+          "Town",
+          "Village",
+          "I have come",
+          "You have come?"
+        ],
+        "correctAnswerFr": "Village",
+        "optionsFr": [
+          "Ville",
+          "Village",
+          "Je suis arrivé",
+          "Tu es arrivé ?"
+        ],
+        "explain": "\"Akurase\" = Village.",
+        "explainFr": "« Akurase » = Village."
+      },
+      {
+        "id": "tw-k5c4-q9",
+        "type": "multiple-choice",
+        "question": "Kumasi is a big ...?",
+        "questionFr": "Kumasi est une grande ... ?",
+        "correctAnswer": "Kurom",
+        "options": [
+          "Kurom",
+          "Akurase",
+          "Kwan",
+          "Gyinabea"
+        ]
+      },
+      {
+        "id": "tw-k5c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have come\" in Twi?",
+        "questionFr": "Comment dit-on « Je suis arrivé » en twi ?",
+        "correctAnswer": "Maba",
+        "options": [
+          "Kurom",
+          "Akurase",
+          "Akwaaba",
+          "Maba"
+        ],
+        "explain": "\"Maba\" = I have come.",
+        "explainFr": "« Maba » = Je suis arrivé."
+      },
+      {
+        "id": "tw-k5c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Village\" in Twi?",
+        "questionFr": "Comment dit-on « Village » en twi ?",
+        "correctAnswer": "Akurase",
+        "options": [
+          "Akurase",
+          "Maba",
+          "Nante yie",
+          "Akwaaba"
+        ],
+        "explain": "\"Akurase\" = Village.",
+        "explainFr": "« Akurase » = Village."
+      },
+      {
+        "id": "tw-k5c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Safe journey\" in Twi?",
+        "questionFr": "Comment dit-on « Bon voyage » en twi ?",
+        "correctAnswer": "Nante yie",
+        "options": [
+          "Woaba?",
+          "Nante yie",
+          "Akurase",
+          "Akwaaba"
+        ],
+        "explain": "\"Nante yie\" = walk well: said to anyone leaving.",
+        "explainFr": "« Nante yie » = marche bien : à quiconque part."
+      },
+      {
+        "id": "tw-k5c4-q13",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The village road: right.",
+        "explainFr": "La route du village : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Akurase kwan no, fa nifa."
+        }
+      },
+      {
+        "id": "tw-k5c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town\" in Twi?",
+        "questionFr": "Comment dit-on « Ville » en twi ?",
+        "correctAnswer": "Kurom",
+        "options": [
+          "Nante yie",
+          "Akwaaba",
+          "Kurom",
+          "Akurase"
+        ],
+        "explain": "\"Kurom\" = Town.",
+        "explainFr": "« Kurom » = Ville."
+      },
+      {
+        "id": "tw-k5c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"You have come?\" in Twi?",
+        "questionFr": "Comment dit-on « Tu es arrivé ? » en twi ?",
+        "correctAnswer": "Woaba?",
+        "options": [
+          "Maba",
+          "Kurom",
+          "Nante yie",
+          "Woaba?"
+        ],
+        "explain": "\"Woaba?\" = you have come? A warm welcome home. Answer \"Aane, maba\".",
+        "explainFr": "« Woaba ? » = tu es là ? Un bon accueil. Réponds « Aane, maba »."
+      },
+      {
+        "id": "tw-k5c4-q16",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Twi",
+        "questionFr": "Écris « Bon retour » en twi",
+        "correctAnswer": "Akwaaba",
+        "explain": "\"Akwaaba\" = Welcome back.",
+        "explainFr": "« Akwaaba » = Bon retour."
+      },
+      {
+        "id": "tw-k5c4-q17",
+        "type": "type-answer",
+        "question": "Wish someone a safe journey.",
+        "questionFr": "Souhaite bon voyage.",
+        "correctAnswer": "Nante yie"
+      },
+      {
+        "id": "tw-k5c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back\" in Twi?",
+        "questionFr": "Comment dit-on « Bon retour » en twi ?",
+        "correctAnswer": "Akwaaba",
+        "options": [
+          "Maba",
+          "Akwaaba",
+          "Kurom",
+          "Akurase"
+        ],
+        "explain": "\"Akwaaba\" = Welcome back.",
+        "explainFr": "« Akwaaba » = Bon retour."
+      },
+      {
+        "id": "tw-k5c4-q19",
+        "type": "type-answer",
+        "question": "Type \"Safe journey\" in Twi",
+        "questionFr": "Écris « Bon voyage » en twi",
+        "correctAnswer": "Nante yie",
+        "explain": "\"Nante yie\" = walk well: said to anyone leaving.",
+        "explainFr": "« Nante yie » = marche bien : à quiconque part."
+      },
+      {
+        "id": "tw-k5c4-q20",
+        "type": "type-answer",
+        "question": "Type \"You have come?\" in Twi",
+        "questionFr": "Écris « Tu es arrivé ? » en twi",
+        "correctAnswer": "Woaba",
+        "explain": "\"Woaba?\" = you have come? A warm welcome home. Answer \"Aane, maba\".",
+        "explainFr": "« Woaba ? » = tu es là ? Un bon accueil. Réponds « Aane, maba »."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5c-5",
+    "stageId": "twi-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the travel chest",
+    "titleFr": "Révision : le coffre du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5c5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Kɔmfa\" mean?",
+        "questionFr": "Que veut dire « Kɔmfa » ?",
+        "correctAnswer": "Fare",
+        "options": [
+          "Fare collector",
+          "I will get off here",
+          "Fare",
+          "Wait for me"
+        ],
+        "correctAnswerFr": "Le prix du trajet",
+        "optionsFr": [
+          "Le receveur",
+          "Je descends ici",
+          "Le prix du trajet",
+          "Attends-moi"
+        ],
+        "explain": "\"Kɔmfa\" = Fare.",
+        "explainFr": "« Kɔmfa » = Le prix du trajet."
+      },
+      {
+        "id": "tw-k5c5-q2",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Trotro gyinabea\" = the minibus station, on the right.",
+        "explainFr": "« Trotro gyinabea » = la gare des minibus, à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Trotro gyinabea no wɔ nifa so."
+        }
+      },
+      {
+        "id": "tw-k5c5-q3",
+        "type": "multiple-choice",
+        "question": "The okada goes too fast. What do you say?",
+        "questionFr": "L'okada va trop vite. Que dis-tu ?",
+        "correctAnswer": "Brɛoo! Brɛoo!",
+        "options": [
+          "Brɛoo! Brɛoo!",
+          "Ntɛm! Ntɛm!",
+          "Ɛbɛkyɛ",
+          "Fa nan"
+        ]
+      },
+      {
+        "id": "tw-k5c5-q4",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Twi",
+        "questionFr": "Écris « Voiture » en twi",
+        "correctAnswer": "Kaa",
+        "explain": "\"Kaa\" = Car.",
+        "explainFr": "« Kaa » = Voiture."
+      },
+      {
+        "id": "tw-k5c5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kaa\" mean?",
+        "questionFr": "Que veut dire « Kaa » ?",
+        "correctAnswer": "Car",
+        "options": [
+          "Truck, vehicle",
+          "Car",
+          "Motorbike taxi",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Voiture",
+        "optionsFr": [
+          "Camion, véhicule",
+          "Voiture",
+          "Moto-taxi",
+          "Route, chemin"
+        ],
+        "explain": "\"Kaa\" = Car.",
+        "explainFr": "« Kaa » = Voiture."
+      },
+      {
+        "id": "tw-k5c5-q6",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Lost: turn back.",
+        "explainFr": "Perdu : fais demi-tour.",
+        "place": {
+          "kind": "road",
+          "line": "Wo yera? San w'akyi."
+        }
+      },
+      {
+        "id": "tw-k5c5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town\" in Twi?",
+        "questionFr": "Comment dit-on « Ville » en twi ?",
+        "correctAnswer": "Kurom",
+        "options": [
+          "Nante yie",
+          "Akwaaba",
+          "Kurom",
+          "Akurase"
+        ],
+        "explain": "\"Kurom\" = Town.",
+        "explainFr": "« Kurom » = Ville."
+      },
+      {
+        "id": "tw-k5c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare\" in Twi?",
+        "questionFr": "Comment dit-on « Le prix du trajet » en twi ?",
+        "correctAnswer": "Kɔmfa",
+        "options": [
+          "Gyina",
+          "Kɔmfa",
+          "Twɛn me",
+          "Mesi ha"
+        ],
+        "explain": "\"Kɔmfa\" = Fare.",
+        "explainFr": "« Kɔmfa » = Le prix du trajet."
+      },
+      {
+        "id": "tw-k5c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ntɛm\" mean?",
+        "questionFr": "Que veut dire « Ntɛm » ?",
+        "correctAnswer": "Quickly",
+        "options": [
+          "It is very far",
+          "It is near here",
+          "Quickly",
+          "Go on foot"
+        ],
+        "correctAnswerFr": "Vite",
+        "optionsFr": [
+          "C'est très loin",
+          "C'est près d'ici",
+          "Vite",
+          "Va à pied"
+        ],
+        "explain": "\"Ntɛm\" = Quickly.",
+        "explainFr": "« Ntɛm » = Vite."
+      },
+      {
+        "id": "tw-k5c5-q10",
+        "type": "multiple-choice",
+        "question": "The mate shouts \"Kejetia! Kejetia!\" from a minibus. What is the minibus called?",
+        "questionFr": "Le « mate » crie « Kejetia ! Kejetia ! » depuis un minibus. Comment s'appelle-t-il ?",
+        "correctAnswer": "Trotro",
+        "options": [
+          "Trotro",
+          "Okada",
+          "Kaa",
+          "Kwan"
+        ]
+      },
+      {
+        "id": "tw-k5c5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Mesi ha\" mean?",
+        "questionFr": "Que veut dire « Mesi ha » ?",
+        "correctAnswer": "I will get off here",
+        "options": [
+          "I will get off here",
+          "Wait for me",
+          "Stop",
+          "Station, stop"
+        ],
+        "correctAnswerFr": "Je descends ici",
+        "optionsFr": [
+          "Je descends ici",
+          "Attends-moi",
+          "Arrête-toi",
+          "Gare, arrêt"
+        ],
+        "explain": "\"Mesi ha\" = I get down here; on a trotro many people just shout \"Bus stop!\"",
+        "explainFr": "« Mesi ha » = je descends ici ; dans un trotro on crie souvent « Bus stop ! »"
+      },
+      {
+        "id": "tw-k5c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Motorbike taxi\" in Twi?",
+        "questionFr": "Comment dit-on « Moto-taxi » en twi ?",
+        "correctAnswer": "Okada",
+        "options": [
+          "Akwantuo",
+          "Kaa",
+          "Okada",
+          "Lɔre"
+        ],
+        "explain": "\"Okada\" = Motorbike taxi.",
+        "explainFr": "« Okada » = Moto-taxi."
+      },
+      {
+        "id": "tw-k5c5-q13",
+        "type": "multiple-choice",
+        "question": "Accra is far from Kumasi. Which fits?",
+        "questionFr": "Accra est loin de Kumasi. Lequel convient ?",
+        "correctAnswer": "Ɛwɔ akyirikyiri",
+        "options": [
+          "Ɛwɔ akyirikyiri",
+          "Ɛbɛn ha",
+          "Fa nan",
+          "Ntɛm"
+        ]
+      },
+      {
+        "id": "tw-k5c5-q14",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The village road: right.",
+        "explainFr": "La route du village : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Akurase kwan no, fa nifa."
+        }
+      },
+      {
+        "id": "tw-k5c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Safe journey\" in Twi?",
+        "questionFr": "Comment dit-on « Bon voyage » en twi ?",
+        "correctAnswer": "Nante yie",
+        "options": [
+          "Woaba?",
+          "Nante yie",
+          "Akurase",
+          "Akwaaba"
+        ],
+        "explain": "\"Nante yie\" = walk well: said to anyone leaving.",
+        "explainFr": "« Nante yie » = marche bien : à quiconque part."
+      },
+      {
+        "id": "tw-k5c5-q16",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Twi",
+        "questionFr": "Écris « Bon retour » en twi",
+        "correctAnswer": "Akwaaba",
+        "explain": "\"Akwaaba\" = Welcome back.",
+        "explainFr": "« Akwaaba » = Bon retour."
+      },
+      {
+        "id": "tw-k5c5-q17",
+        "type": "type-answer",
+        "question": "Type \"I will get off here\" in Twi",
+        "questionFr": "Écris « Je descends ici » en twi",
+        "correctAnswer": "Mesi ha",
+        "explain": "\"Mesi ha\" = I get down here; on a trotro many people just shout \"Bus stop!\"",
+        "explainFr": "« Mesi ha » = je descends ici ; dans un trotro on crie souvent « Bus stop ! »"
+      },
+      {
+        "id": "tw-k5c5-q18",
+        "type": "multiple-choice",
+        "question": "Kwabena brought things for the shop and says: \"Yɛn baanu kɔmfa yɛ sidi aduonu.\" Pay with GH₵10 notes.",
+        "questionFr": "Kwabena a livré la boutique et dit : « Yɛn baanu kɔmfa yɛ sidi aduonu. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Yɛn baanu\" = the two of us: twenty cedis.",
+        "explainFr": "« Yɛn baanu » = nous deux : vingt cédis.",
+        "act": {
+          "scene": "shop",
+          "line": "Yɛn baanu kɔmfa yɛ sidi aduonu.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k5c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"You have come?\" in Twi?",
+        "questionFr": "Comment dit-on « Tu es arrivé ? » en twi ?",
+        "correctAnswer": "Woaba?",
+        "options": [
+          "Maba",
+          "Kurom",
+          "Nante yie",
+          "Woaba?"
+        ],
+        "explain": "\"Woaba?\" = you have come? A warm welcome home. Answer \"Aane, maba\".",
+        "explainFr": "« Woaba ? » = tu es là ? Un bon accueil. Réponds « Aane, maba »."
+      },
+      {
+        "id": "tw-k5c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Go on foot\" in Twi?",
+        "questionFr": "Comment dit-on « Va à pied » en twi ?",
+        "correctAnswer": "Fa nan",
+        "options": [
+          "Fa nan",
+          "Brɛoo",
+          "Ntɛm",
+          "Ɛbɛn ha"
+        ],
+        "explain": "\"Fa nan\" = Go on foot.",
+        "explainFr": "« Fa nan » = Va à pied."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5c-6",
+    "stageId": "twi-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A trip to Kejetia",
+    "titleFr": "Un voyage à Kejetia",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5c6-q1",
+        "type": "multiple-choice",
+        "question": "You go to Kejetia by trotro. The mate shouts. Which bus?",
+        "questionFr": "Tu vas à Kejetia en trotro. Le mate crie. Quel bus ?",
+        "correctAnswer": "The one shouting \"Kejetia!\"",
+        "options": [
+          "The one shouting \"Kejetia!\"",
+          "The one shouting \"Nkran!\"",
+          "Any bus",
+          "No bus"
+        ],
+        "correctAnswerFr": "Celui qui crie « Kejetia ! »",
+        "optionsFr": [
+          "Celui qui crie « Kejetia ! »",
+          "Celui qui crie « Nkran ! »",
+          "N'importe lequel",
+          "Aucun"
+        ]
+      },
+      {
+        "id": "tw-k5c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Station, stop\" in Twi?",
+        "questionFr": "Comment dit-on « Gare, arrêt » en twi ?",
+        "correctAnswer": "Gyinabea",
+        "options": [
+          "Kɔmfa",
+          "Mate",
+          "Twɛn me",
+          "Gyinabea"
+        ],
+        "explain": "\"Gyinabea\" = Station, stop.",
+        "explainFr": "« Gyinabea » = Gare, arrêt."
+      },
+      {
+        "id": "tw-k5c6-q3",
+        "type": "multiple-choice",
+        "question": "The palace is two minutes away. Ama: \"Ɛbɛn ha, fa nan.\" What should you do?",
+        "questionFr": "Le palais est à deux minutes. Ama : « Ɛbɛn ha, fa nan. » Que dois-tu faire ?",
+        "correctAnswer": "Walk, it is near",
+        "options": [
+          "Walk, it is near",
+          "Take a trotro",
+          "Wait",
+          "Go home"
+        ],
+        "correctAnswerFr": "Marcher, c'est près",
+        "optionsFr": [
+          "Marcher, c'est près",
+          "Prendre un trotro",
+          "Attendre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "tw-k5c6-q4",
+        "type": "multiple-choice",
+        "question": "Kwabena brought things for the shop and says: \"Kɔmfa yɛ sidi du.\" Pay with GH₵10 notes.",
+        "questionFr": "Kwabena a livré la boutique et dit : « Kɔmfa yɛ sidi du. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The fare.",
+        "explainFr": "Le prix du trajet.",
+        "act": {
+          "scene": "shop",
+          "line": "Kɔmfa yɛ sidi du.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k5c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Truck, vehicle\" in Twi?",
+        "questionFr": "Comment dit-on « Camion, véhicule » en twi ?",
+        "correctAnswer": "Lɔre",
+        "options": [
+          "Lɔre",
+          "Trotro",
+          "Kaa",
+          "Kwan"
+        ],
+        "explain": "\"Lɔre\" = Truck, vehicle.",
+        "explainFr": "« Lɔre » = Camion, véhicule."
+      },
+      {
+        "id": "tw-k5c6-q6",
+        "type": "multiple-choice",
+        "question": "Accra is far from Kumasi. Which fits?",
+        "questionFr": "Accra est loin de Kumasi. Lequel convient ?",
+        "correctAnswer": "Ɛwɔ akyirikyiri",
+        "options": [
+          "Ɛwɔ akyirikyiri",
+          "Ɛbɛn ha",
+          "Fa nan",
+          "Ntɛm"
+        ]
+      },
+      {
+        "id": "tw-k5c6-q7",
+        "type": "multiple-choice",
+        "question": "Your stop! You shout:",
+        "questionFr": "Ton arrêt ! Tu cries :",
+        "correctAnswer": "Mate, mesi ha!",
+        "options": [
+          "Mate, mesi ha!",
+          "Mate, twɛn me!",
+          "Nante yie!",
+          "Akwaaba!"
+        ]
+      },
+      {
+        "id": "tw-k5c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kaa\" mean?",
+        "questionFr": "Que veut dire « Kaa » ?",
+        "correctAnswer": "Car",
+        "options": [
+          "Truck, vehicle",
+          "Car",
+          "Motorbike taxi",
+          "Road, way"
+        ],
+        "correctAnswerFr": "Voiture",
+        "optionsFr": [
+          "Camion, véhicule",
+          "Voiture",
+          "Moto-taxi",
+          "Route, chemin"
+        ],
+        "explain": "\"Kaa\" = Car.",
+        "explainFr": "« Kaa » = Voiture."
+      },
+      {
+        "id": "tw-k5c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Safe journey\" in Twi?",
+        "questionFr": "Comment dit-on « Bon voyage » en twi ?",
+        "correctAnswer": "Nante yie",
+        "options": [
+          "Woaba?",
+          "Nante yie",
+          "Akurase",
+          "Akwaaba"
+        ],
+        "explain": "\"Nante yie\" = walk well: said to anyone leaving.",
+        "explainFr": "« Nante yie » = marche bien : à quiconque part."
+      },
+      {
+        "id": "tw-k5c6-q10",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Gua no, kɔ tee!"
+        }
+      },
+      {
+        "id": "tw-k5c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Kɔmfa\" mean?",
+        "questionFr": "Que veut dire « Kɔmfa » ?",
+        "correctAnswer": "Fare",
+        "options": [
+          "Fare collector",
+          "I will get off here",
+          "Fare",
+          "Wait for me"
+        ],
+        "correctAnswerFr": "Le prix du trajet",
+        "optionsFr": [
+          "Le receveur",
+          "Je descends ici",
+          "Le prix du trajet",
+          "Attends-moi"
+        ],
+        "explain": "\"Kɔmfa\" = Fare.",
+        "explainFr": "« Kɔmfa » = Le prix du trajet."
+      },
+      {
+        "id": "tw-k5c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Lɔre\" mean?",
+        "questionFr": "Que veut dire « Lɔre » ?",
+        "correctAnswer": "Truck, vehicle",
+        "options": [
+          "Car",
+          "Minibus",
+          "Truck, vehicle",
+          "Motorbike taxi"
+        ],
+        "correctAnswerFr": "Camion, véhicule",
+        "optionsFr": [
+          "Voiture",
+          "Minibus",
+          "Camion, véhicule",
+          "Moto-taxi"
+        ],
+        "explain": "\"Lɔre\" = Truck, vehicle.",
+        "explainFr": "« Lɔre » = Camion, véhicule."
+      },
+      {
+        "id": "tw-k5c6-q13",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home: left.",
+        "explainFr": "La maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Kɔ fie, fa benkum."
+        }
+      },
+      {
+        "id": "tw-k5c6-q14",
+        "type": "type-answer",
+        "question": "Type \"Safe journey\" in Twi",
+        "questionFr": "Écris « Bon voyage » en twi",
+        "correctAnswer": "Nante yie",
+        "explain": "\"Nante yie\" = walk well: said to anyone leaving.",
+        "explainFr": "« Nante yie » = marche bien : à quiconque part."
+      },
+      {
+        "id": "tw-k5c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back\" in Twi?",
+        "questionFr": "Comment dit-on « Bon retour » en twi ?",
+        "correctAnswer": "Akwaaba",
+        "options": [
+          "Maba",
+          "Akwaaba",
+          "Kurom",
+          "Akurase"
+        ],
+        "explain": "\"Akwaaba\" = Welcome back.",
+        "explainFr": "« Akwaaba » = Bon retour."
+      },
+      {
+        "id": "tw-k5c6-q16",
+        "type": "multiple-choice",
+        "question": "Maame at the door: \"Woaba?\"",
+        "questionFr": "Maame à la porte : « Woaba ? »",
+        "correctAnswer": "Aane, maba",
+        "options": [
+          "Aane, maba",
+          "Nante yie",
+          "Mesi ha",
+          "Ntɛm"
+        ]
+      },
+      {
+        "id": "tw-k5c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Woaba?\" mean?",
+        "questionFr": "Que veut dire « Woaba? » ?",
+        "correctAnswer": "You have come?",
+        "options": [
+          "I have come",
+          "Town",
+          "Village",
+          "You have come?"
+        ],
+        "correctAnswerFr": "Tu es arrivé ?",
+        "optionsFr": [
+          "Je suis arrivé",
+          "Ville",
+          "Village",
+          "Tu es arrivé ?"
+        ],
+        "explain": "\"Woaba?\" = you have come? A warm welcome home. Answer \"Aane, maba\".",
+        "explainFr": "« Woaba ? » = tu es là ? Un bon accueil. Réponds « Aane, maba »."
+      },
+      {
+        "id": "tw-k5c6-q18",
+        "type": "multiple-choice",
+        "question": "The okada must stop at the gate. What do you say?",
+        "questionFr": "L'okada doit s'arrêter au portail. Que dis-tu ?",
+        "correctAnswer": "Gyina ha",
+        "options": [
+          "Gyina ha",
+          "Kɔ tee",
+          "Twɛn me",
+          "Ntɛm"
+        ]
+      },
+      {
+        "id": "tw-k5c6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Mate\" mean?",
+        "questionFr": "Que veut dire « Mate » ?",
+        "correctAnswer": "Fare collector",
+        "options": [
+          "Fare collector",
+          "Stop",
+          "I will get off here",
+          "Station, stop"
+        ],
+        "correctAnswerFr": "Le receveur",
+        "optionsFr": [
+          "Le receveur",
+          "Arrête-toi",
+          "Je descends ici",
+          "Gare, arrêt"
+        ],
+        "explain": "\"Mate\" = Fare collector.",
+        "explainFr": "« Mate » = Le receveur."
+      },
+      {
+        "id": "tw-k5c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Okada\" mean?",
+        "questionFr": "Que veut dire « Okada » ?",
+        "correctAnswer": "Motorbike taxi",
+        "options": [
+          "Journey",
+          "Car",
+          "Truck, vehicle",
+          "Motorbike taxi"
+        ],
+        "correctAnswerFr": "Moto-taxi",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Camion, véhicule",
+          "Moto-taxi"
+        ],
+        "explain": "\"Okada\" = Motorbike taxi.",
+        "explainFr": "« Okada » = Moto-taxi."
+      }
+    ]
+  },
+  {
+    "id": "tw-k5c-7",
+    "stageId": "twi-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The travel test",
+    "titleFr": "L'épreuve du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "tw-k5c7-q1",
+        "type": "multiple-choice",
+        "question": "The travel test. You want the trotro to wait. What do you shout?",
+        "questionFr": "L'épreuve du voyage. Tu veux que le trotro attende. Que cries-tu ?",
+        "correctAnswer": "Twɛn me!",
+        "options": [
+          "Twɛn me!",
+          "Mesi ha!",
+          "Nante yie!",
+          "Brɛoo!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Trotro no rekɔ!"
+        }
+      },
+      {
+        "id": "tw-k5c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Mesi ha\" mean?",
+        "questionFr": "Que veut dire « Mesi ha » ?",
+        "correctAnswer": "I will get off here",
+        "options": [
+          "I will get off here",
+          "Wait for me",
+          "Stop",
+          "Station, stop"
+        ],
+        "correctAnswerFr": "Je descends ici",
+        "optionsFr": [
+          "Je descends ici",
+          "Attends-moi",
+          "Arrête-toi",
+          "Gare, arrêt"
+        ],
+        "explain": "\"Mesi ha\" = I get down here; on a trotro many people just shout \"Bus stop!\"",
+        "explainFr": "« Mesi ha » = je descends ici ; dans un trotro on crie souvent « Bus stop ! »"
+      },
+      {
+        "id": "tw-k5c7-m2",
+        "type": "multiple-choice",
+        "question": "The palace is two minutes away. Ama: \"Ɛbɛn ha, fa nan.\" What should you do?",
+        "questionFr": "Le palais est à deux minutes. Ama : « Ɛbɛn ha, fa nan. » Que dois-tu faire ?",
+        "correctAnswer": "Walk, it is near",
+        "options": [
+          "Walk, it is near",
+          "Take a trotro",
+          "Wait",
+          "Go home"
+        ],
+        "correctAnswerFr": "Marcher, c'est près",
+        "optionsFr": [
+          "Marcher, c'est près",
+          "Prendre un trotro",
+          "Attendre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "tw-k5c7-m3",
+        "type": "type-answer",
+        "question": "Type \"Go on foot\" in Twi",
+        "questionFr": "Écris « Va à pied » en twi",
+        "correctAnswer": "Fa nan",
+        "explain": "\"Fa nan\" = Go on foot.",
+        "explainFr": "« Fa nan » = Va à pied."
+      },
+      {
+        "id": "tw-k5c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Akwantuo\" mean?",
+        "questionFr": "Que veut dire « Akwantuo » ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "Minibus",
+          "Car",
+          "Journey",
+          "Motorbike taxi"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Minibus",
+          "Voiture",
+          "Voyage",
+          "Moto-taxi"
+        ],
+        "explain": "\"Akwantuo\" = Journey.",
+        "explainFr": "« Akwantuo » = Voyage."
+      },
+      {
+        "id": "tw-k5c7-m5",
+        "type": "multiple-choice",
+        "question": "Show Kwabena the way. Tap the road.",
+        "questionFr": "Montre le chemin à Kwabena. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Gua no, kɔ tee!"
+        }
+      },
+      {
+        "id": "tw-k5c7-m6",
+        "type": "type-answer",
+        "question": "Type \"Wait for me\" in Twi",
+        "questionFr": "Écris « Attends-moi » en twi",
+        "correctAnswer": "Twɛn me",
+        "explain": "\"Twɛn me\" = Wait for me.",
+        "explainFr": "« Twɛn me » = Attends-moi."
+      },
+      {
+        "id": "tw-k5c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Maba\" mean?",
+        "questionFr": "Que veut dire « Maba » ?",
+        "correctAnswer": "I have come",
+        "options": [
+          "Welcome back",
+          "I have come",
+          "Safe journey",
+          "You have come?"
+        ],
+        "correctAnswerFr": "Je suis arrivé",
+        "optionsFr": [
+          "Bon retour",
+          "Je suis arrivé",
+          "Bon voyage",
+          "Tu es arrivé ?"
+        ],
+        "explain": "\"Maba\" = I have come.",
+        "explainFr": "« Maba » = Je suis arrivé."
+      },
+      {
+        "id": "tw-k5c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Fa nan\" mean?",
+        "questionFr": "Que veut dire « Fa nan » ?",
+        "correctAnswer": "Go on foot",
+        "options": [
+          "It will take long",
+          "Quickly",
+          "Go on foot",
+          "It is very far"
+        ],
+        "correctAnswerFr": "Va à pied",
+        "optionsFr": [
+          "Ça va prendre du temps",
+          "Vite",
+          "Va à pied",
+          "C'est très loin"
+        ],
+        "explain": "\"Fa nan\" = Go on foot.",
+        "explainFr": "« Fa nan » = Va à pied."
+      },
+      {
+        "id": "tw-k5c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"It will take long\" in Twi?",
+        "questionFr": "Comment dit-on « Ça va prendre du temps » en twi ?",
+        "correctAnswer": "Ɛbɛkyɛ",
+        "options": [
+          "Ɛbɛkyɛ",
+          "Ntɛm",
+          "Ɛwɔ akyirikyiri",
+          "Fa nan"
+        ],
+        "explain": "\"Ɛbɛkyɛ\" = It will take long.",
+        "explainFr": "« Ɛbɛkyɛ » = Ça va prendre du temps."
+      },
+      {
+        "id": "tw-k5c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Kwan\" mean?",
+        "questionFr": "Que veut dire « Kwan » ?",
+        "correctAnswer": "Road, way",
+        "options": [
+          "Road, way",
+          "Car",
+          "Motorbike taxi",
+          "Minibus"
+        ],
+        "correctAnswerFr": "Route, chemin",
+        "optionsFr": [
+          "Route, chemin",
+          "Voiture",
+          "Moto-taxi",
+          "Minibus"
+        ],
+        "explain": "\"Kwan\" = Road, way.",
+        "explainFr": "« Kwan » = Route, chemin."
+      },
+      {
+        "id": "tw-k5c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back\" in Twi?",
+        "questionFr": "Comment dit-on « Bon retour » en twi ?",
+        "correctAnswer": "Akwaaba",
+        "options": [
+          "Maba",
+          "Akwaaba",
+          "Kurom",
+          "Akurase"
+        ],
+        "explain": "\"Akwaaba\" = Welcome back.",
+        "explainFr": "« Akwaaba » = Bon retour."
+      },
+      {
+        "id": "tw-k5c7-m12",
+        "type": "multiple-choice",
+        "question": "\"Akwantuo\" means ...?",
+        "questionFr": "« Akwantuo » veut dire ... ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "Journey",
+          "Car",
+          "Road",
+          "Market"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Route",
+          "Marché"
+        ]
+      },
+      {
+        "id": "tw-k5c7-m13",
+        "type": "multiple-choice",
+        "question": "Kumasi is a big ...?",
+        "questionFr": "Kumasi est une grande ... ?",
+        "correctAnswer": "Kurom",
+        "options": [
+          "Kurom",
+          "Akurase",
+          "Kwan",
+          "Gyinabea"
+        ]
+      },
+      {
+        "id": "tw-k5c7-m14",
+        "type": "multiple-choice",
+        "question": "Kwabena brought things for the shop and says: \"Kɔmfa yɛ sidi du.\" Pay with GH₵10 notes.",
+        "questionFr": "Kwabena a livré la boutique et dit : « Kɔmfa yɛ sidi du. » Paie avec des billets de 10 cédis.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The fare.",
+        "explainFr": "Le prix du trajet.",
+        "act": {
+          "scene": "shop",
+          "line": "Kɔmfa yɛ sidi du.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "tw-k5c7-m15",
+        "type": "type-answer",
+        "question": "Type \"Stop\" in Twi",
+        "questionFr": "Écris « Arrête-toi » en twi",
+        "correctAnswer": "Gyina",
+        "explain": "\"Gyina\" = Stop.",
+        "explainFr": "« Gyina » = Arrête-toi."
+      },
+      {
+        "id": "tw-k5c7-m16",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Twi",
+        "questionFr": "Écris « Bon retour » en twi",
+        "correctAnswer": "Akwaaba",
+        "explain": "\"Akwaaba\" = Welcome back.",
+        "explainFr": "« Akwaaba » = Bon retour."
+      },
+      {
+        "id": "tw-k5c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey\" in Twi?",
+        "questionFr": "Comment dit-on « Voyage » en twi ?",
+        "correctAnswer": "Akwantuo",
+        "options": [
+          "Okada",
+          "Akwantuo",
+          "Lɔre",
+          "Kwan"
+        ],
+        "explain": "\"Akwantuo\" = Journey.",
+        "explainFr": "« Akwantuo » = Voyage."
+      },
+      {
+        "id": "tw-k5c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare\" in Twi?",
+        "questionFr": "Comment dit-on « Le prix du trajet » en twi ?",
+        "correctAnswer": "Kɔmfa",
+        "options": [
+          "Gyina",
+          "Kɔmfa",
+          "Twɛn me",
+          "Mesi ha"
+        ],
+        "explain": "\"Kɔmfa\" = Fare.",
+        "explainFr": "« Kɔmfa » = Le prix du trajet."
+      },
+      {
+        "id": "tw-k5c7-q20",
+        "type": "multiple-choice",
+        "question": "Kwabena: \"Wonim kwan!\" What does he say?",
+        "questionFr": "Kwabena : « Wonim kwan ! » Que dit-il ?",
+        "correctAnswer": "You know the way!",
+        "options": [
+          "You know the way!",
+          "You are lost!",
+          "Pay the fare!",
+          "Go home!"
+        ],
+        "correctAnswerFr": "Tu connais le chemin !",
+        "optionsFr": [
+          "Tu connais le chemin !",
+          "Tu es perdu !",
+          "Paie le trajet !",
+          "Rentre !"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Wonim kwan!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-5
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
