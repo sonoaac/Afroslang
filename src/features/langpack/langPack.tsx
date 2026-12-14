@@ -56,6 +56,12 @@ import SN_FOOD from './art/sn_act_food.json';
 import SN_KITCHEN from './art/sn_act_kitchen.json';
 import SN_SHOP from './art/sn_act_shop.json';
 import SN_CLOTH from './art/sn_act_cloth.json';
+import NY_OBI from './art/ny_act_obi.json';
+import NY_SCHOOL from './art/ny_act_school.json';
+import NY_FOOD from './art/ny_act_food.json';
+import NY_KITCHEN from './art/ny_act_kitchen.json';
+import NY_SHOP from './art/ny_act_shop.json';
+import NY_CLOTH from './art/ny_act_cloth.json';
 
 export type Role = 'woman' | 'ugo' | 'elder' | 'obinna';
 export type SceneKey = 'obi' | 'food' | 'kitchen' | 'cloth' | 'shop' | 'school' | 'road' | 'ball';
@@ -343,7 +349,36 @@ export const SHONA_PACK: LangPack = {
   no: 'Kwete!', good: 'Zvakanaka!', thanks: 'Tatenda!', yesGood: 'Hongu! Zvakanaka!', myName: 'Zita rangu ndi', cur: '$ ',
 };
 
-const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK, zulu: ZULU_PACK, twi: TWI_PACK, lingala: LINGALA_PACK, shona: SHONA_PACK };
+const NY_NUM = ['chimodzi', 'ziwiri', 'zitatu', 'zinayi', 'zisanu', 'zisanu ndi chimodzi', 'zisanu ndi ziwiri', 'zisanu ndi zitatu', 'zisanu ndi zinayi', 'khumi'];
+const NY_TENS: Record<number, string> = { 20: 'makumi awiri', 30: 'makumi atatu', 40: 'makumi anayi', 50: 'makumi asanu', 100: 'zana' };
+/** Chichewa counting words (the zi- forms for things): chimodzi, ziwiri ...; 11-19 = khumi ndi + the unit; 20 makumi awiri (native review) */
+export function chichewaNumber(n: number): string {
+  if (n >= 1 && n <= 10) return NY_NUM[n - 1];
+  if (n > 10 && n < 20) return `khumi ndi ${NY_NUM[n - 11]}`;
+  return NY_TENS[n] ?? String(n);
+}
+
+export const CHICHEWA_PACK: LangPack = {
+  id: 'chichewa', name: 'Chichewa', art: '/world/chichewa',
+  cast: { woman: 'Chikondi', ugo: 'Kondwani', elder: 'Agogo Banda', obinna: 'Mphatso' },
+  noPoses: ['obinna'],
+  number: chichewaNumber,
+  // every scene is a Malawi render of the Igbo layout (art/blender/chichewa_scene.py); Agogo Banda's house at the bwalo plays the Obi
+  scenes: { ...IGBO_PACK.scenes, obi: NY_OBI, school: NY_SCHOOL, food: NY_FOOD, kitchen: NY_KITCHEN, shop: NY_SHOP, cloth: NY_CLOTH },
+  alt: {
+    obi: ["Agogo Banda's house at the bwalo", 'La maison d\'Agogo Banda au bwalo'],
+    food: ['A food stall after school', "Un étal de nourriture après l'école"],
+    kitchen: ["Mayi's kitchen with the fire", 'La cuisine de Mayi avec le feu'],
+    cloth: ['A chitenje cloth stall at the big market', 'Un étal de pagnes chitenje au grand marché'],
+    shop: ["Mayi Phiri's shop", 'La boutique de Mayi Phiri'],
+  },
+  body: { head: 'mutu', eye: 'diso', nose: 'mphuno', mouth: 'pakamwa', ear: 'khutu', hand: 'dzanja', belly: 'mimba', leg: 'mwendo' },
+  roadTags: { ahead: ['Msika', 'market', 'marché'], left: ['Kunyumba', 'home', 'maison'], right: ['Sukulu', 'school', 'école'] },
+  chalk: ['a e i o u', 'Moni!'],
+  no: 'Ayi!', good: 'Zabwino!', thanks: 'Zikomo!', yesGood: 'Inde! Zabwino!', myName: 'Dzina langa ndi', cur: 'K ',
+};
+
+const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK, zulu: ZULU_PACK, twi: TWI_PACK, lingala: LINGALA_PACK, shona: SHONA_PACK, chichewa: CHICHEWA_PACK };
 
 /** the pack of a language, or null when it has no world yet (plain lessons only) */
 export const packOf = (lang?: string | null): LangPack | null => (lang ? PACKS[lang] ?? null : null);
