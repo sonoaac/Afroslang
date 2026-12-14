@@ -429,6 +429,13 @@ export const LINGALA_WORDS: Record<string, LingalaWord> = {
   'tosalisana': { mean: 'let us help one another', meanFr: 'entraidons-nous', say: 'to-sa-li-SA-na' },
   'toyemba':    { mean: "let's sing", meanFr: 'chantons', say: 'to-YEM-ba' },
   'ye':         { mean: 'him, her', meanFr: 'lui, elle', say: 'YE' },
+  // ── lndish. NEEDS native review. ──
+  'litungulu':  { mean: 'onion', meanFr: 'oignon', say: 'li-tu-NGU-lu' },
+  'tomati':     { mean: 'tomatoes', meanFr: 'tomates', say: 'to-MA-ti' },
+  'mbila':      { mean: 'palm nut', meanFr: 'noix de palme', say: 'm-BI-la' },
+  'zipa':       { mean: 'cover', meanFr: 'couvre', say: 'ZI-pa' },
+  'kobela':     { mean: 'to get cooked, to ripen', meanFr: 'cuire, mûrir', say: 'ko-BE-la' },
+  'mpe':        { mean: 'and, also', meanFr: 'et, aussi', say: 'm-PEH' },
 }
 
 export interface LingalaPhrase { mean: string; meanFr: string; lit?: string; litFr?: string }
@@ -605,6 +612,8 @@ export const LINGALA_PHRASES: Record<string, LingalaPhrase> = {
   'Lobela biso':       { mean: 'Tell us', meanFr: 'Raconte-nous' },
   'Oyo ya yo':         { mean: 'Yours', meanFr: 'Le tien' },
   'Na nsima':          { mean: 'After, afterwards', meanFr: 'Après' },
+  // lndish, NEEDS native review
+
 }
 
 /** Words with more than one meaning: the other meaning must never be offered as a WRONG option. */

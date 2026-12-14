@@ -12,6 +12,7 @@ import { HA_DISHES, HA_INGREDIENTS } from './dishes_ha';
 import { SW_DISHES, SW_INGREDIENTS } from './dishes_sw';
 import { ZU_DISHES, ZU_INGREDIENTS } from './dishes_zu';
 import { TW_DISHES, TW_INGREDIENTS } from './dishes_tw';
+import { LN_DISHES, LN_INGREDIENTS } from './dishes_ln';
 
 export type Stall = 'veg' | 'grain' | 'oil';
 export type PotLook = 'broth' | 'oil' | 'egusi' | 'green' | 'red' | 'jollof' | 'cocoyam' | 'onugbu'
@@ -19,7 +20,8 @@ export type PotLook = 'broth' | 'oil' | 'egusi' | 'green' | 'red' | 'jollof' | '
   | 'rice' | 'fryoil' | 'kosai' | 'kuka'                      // Hausa (hausa_kitchen_live.py)
   | 'mandazi' | 'maharage'                                     // Swahili (swahili_kitchen_live.py)
   | 'phuthu' | 'jingi' | 'samp'                               // Zulu (zulu_kitchen_live.py)
-  | 'kele' | 'nkate' | 'eto';                                 // Twi (twi_kitchen_live.py)
+  | 'kele' | 'nkate' | 'eto'                                  // Twi (twi_kitchen_live.py)
+  | 'pondu' | 'madesu' | 'makemba' | 'mwambe';                // Lingala (lingala_kitchen_live.py)
 type T = { en: string; fr: string };
 
 export interface Ingredient { id: string; ig: string; en: string; fr: string; stall: Stall; price: number; words: string[] }
@@ -184,8 +186,8 @@ export const DISHES: Dish[] = [
   },
 ];
 
-const DISHES_OF: Record<string, Dish[]> = { igbo: DISHES, yoruba: YO_DISHES, hausa: HA_DISHES, swahili: SW_DISHES, zulu: ZU_DISHES, twi: TW_DISHES };
-const INGREDIENTS_OF: Record<string, Record<string, Ingredient>> = { igbo: INGREDIENTS, yoruba: YO_INGREDIENTS, hausa: HA_INGREDIENTS, swahili: SW_INGREDIENTS, zulu: ZU_INGREDIENTS, twi: TW_INGREDIENTS };
+const DISHES_OF: Record<string, Dish[]> = { igbo: DISHES, yoruba: YO_DISHES, hausa: HA_DISHES, swahili: SW_DISHES, zulu: ZU_DISHES, twi: TW_DISHES, lingala: LN_DISHES };
+const INGREDIENTS_OF: Record<string, Record<string, Ingredient>> = { igbo: INGREDIENTS, yoruba: YO_INGREDIENTS, hausa: HA_INGREDIENTS, swahili: SW_INGREDIENTS, zulu: ZU_INGREDIENTS, twi: TW_INGREDIENTS, lingala: LN_INGREDIENTS };
 export const dishById = (id: string, lang = 'igbo') => { const l = DISHES_OF[lang] ?? DISHES; return l.find(d => d.id === id) ?? l[0]; };
 export const ingredientsOf = (lang = 'igbo') => INGREDIENTS_OF[lang] ?? INGREDIENTS;
 export const iconOf = (id: string, lang = 'igbo') => `/world/${DISHES_OF[lang] ? lang : 'igbo'}/food/${id}.webp`;
@@ -205,4 +207,6 @@ export const COOK_KIT: Record<string, CookKit> = {
 };
 COOK_KIT.twi = { base: '/world/twi/live', cook: '/world/twi/talk/mama', who: 'Maame', no: 'Daabi!', go: 'Yɛnnoa!', thanks: 'Medaase!',
   names: { yam: 'bayerɛ', wood: 'nnyina', salt: 'nkyene', pepper: 'mako', plate: 'prɛte', pot: 'kuku', fire: 'gya', table: 'ɛpono', nne: 'Maame' } };
+COOK_KIT.lingala = { base: '/world/lingala/live', cook: '/world/lingala/talk/mama', who: 'Mama', no: 'Te!', go: 'Tolamba!', thanks: 'Matondi!',
+  names: { yam: 'mbala', wood: 'nkoni', salt: 'mungwa', pepper: 'pilipili', plate: 'sani', pot: 'nzungu', fire: 'moto', table: 'mesa', nne: 'Mama' } };
 export const cookKit = (lang = 'igbo') => COOK_KIT[lang] ?? COOK_KIT.igbo;

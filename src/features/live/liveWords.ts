@@ -63,7 +63,8 @@ export const COOK_LESSONS: Record<string, string> = { 'ig-s6-1': 'ji', 'ig-s6-3'
   'sw-k6a-1': 'muhogo', 'sw-k6a-3': 'wali', 'sw-k6a-4': 'mandazi', 'sw-k6a-6': 'maharage',
   // Zulu, Mama's kitchen (12/14, dishes_zu.ts)
   'zu-k6a-1': 'amadumbe', 'zu-k6a-3': 'uphuthu', 'zu-k6a-4': 'isijingi', 'zu-k6a-6': 'umngqusho',
-  'tw-k6a-1': 'ampesi', 'tw-k6a-3': 'nkatenkwan', 'tw-k6a-4': 'kelewele', 'tw-k6a-6': 'eto' };
+  'tw-k6a-1': 'ampesi', 'tw-k6a-3': 'nkatenkwan', 'tw-k6a-4': 'kelewele', 'tw-k6a-6': 'eto',
+  'ln-k6a-1': 'pondu', 'ln-k6a-3': 'madesu', 'ln-k6a-4': 'makemba', 'ln-k6a-6': 'mwambe' };
 export const cookFor = (lessonId: string): CookTask | null => {
   const id = Object.keys(COOK_LESSONS).find(k => lessonId === k || lessonId.startsWith(k + '-'));
   return id ? { kind: 'cook', dish: COOK_LESSONS[id] } : null;
