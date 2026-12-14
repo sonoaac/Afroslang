@@ -13,6 +13,7 @@ import igboArt from './art/igbo.json';
 import yorubaArt from './art/yoruba.json';
 import hausaArt from './art/hausa.json';
 import swahiliArt from './art/swahili.json';
+import zuluArt from './art/zulu.json';
 
 export type PlaceKind = 'square' | 'obi' | 'compound' | 'shop' | 'market' | 'kitchen' | 'festival';
 
@@ -286,6 +287,29 @@ WORLDS.swahili = withArt({
   road: IGBO_WORLD.road,
   places: STAGE_PLANS.swahili.map((st, i) => ({ ...st, ...SW_HOSTS[i], roadIndex: 0 })),
 }, swahiliArt as WorldArt);
+
+/** The Zulu town map (12/14, art/blender/zulu_village.py): a KwaZulu-Natal homestead town, one place per stage. Lines need native review. */
+const ZU_HOSTS: Array<Pick<PlaceDef, 'id' | 'kind' | 'host' | 'hostFr' | 'line' | 'lineEn' | 'lineFr'>> = [
+  { id: 'zu-square', kind: 'square', host: 'Nomsa, under the big tree', hostFr: 'Nomsa, sous le grand arbre',
+    line: 'Sawubona! Unjani?', lineEn: 'Hello! How are you?', lineFr: 'Bonjour ! Comment vas-tu ?' },
+  { id: 'zu-great', kind: 'obi', host: 'Mkhulu Ndlovu at the great house', hostFr: 'Mkhulu Ndlovu à la grande maison',
+    line: 'Ngena, mntanami.', lineEn: 'Come in, my child.', lineFr: 'Entre, mon enfant.' },
+  { id: 'zu-school', kind: 'compound', host: 'The school, the food stall, then the kitchen', hostFr: "L'école, l'étal, puis la cuisine",
+    line: 'Sukumani! Thatha isikhwama sakho.', lineEn: 'Stand up! Take your bag.', lineFr: 'Levez-vous ! Prends ton sac.' },
+  { id: 'zu-spaza', kind: 'shop', host: 'Baba Dube, at his spaza', hostFr: 'Baba Dube, à son spaza',
+    line: 'Ufunani?', lineEn: 'What do you want?', lineFr: 'Que veux-tu ?' },
+  { id: 'zu-market', kind: 'market', host: 'The sellers at the market', hostFr: 'Les vendeurs du marché',
+    line: 'Malini?', lineEn: 'How much is it?', lineFr: 'Combien ça coûte ?' },
+  { id: 'zu-kitchen', kind: 'kitchen', host: 'Mama, cooking uphuthu', hostFr: "Maman, qui prépare l'uphuthu",
+    line: 'Woza udle!', lineEn: 'Come and eat!', lineFr: 'Viens manger !' },
+  { id: 'zu-festival', kind: 'festival', host: 'The whole village', hostFr: 'Tout le village',
+    line: 'Usuku olumnandi!', lineEn: 'Have a happy day!', lineFr: 'Bonne fête !' },
+];
+WORLDS.zulu = withArt({
+  languageId: 'zulu', title: 'Your town', titleFr: 'Ta ville',
+  road: IGBO_WORLD.road,
+  places: STAGE_PLANS.zulu.map((st, i) => ({ ...st, ...ZU_HOSTS[i], roadIndex: 0 })),
+}, zuluArt as WorldArt);
 
 /** The place (name + sections) of a stage: from the village map, or from the stage plan. */
 export function stagePlace(languageId: string | undefined, stageIndex: number): StagePlace | null {
