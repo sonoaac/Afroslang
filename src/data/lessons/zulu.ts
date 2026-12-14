@@ -32686,6 +32686,7833 @@ export const zuluLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-4
+  // >>> stage-5 (art/lessons/zulu_stage5.py)
+  {
+    "id": "zu-k5a-1",
+    "stageId": "zulu-stage-5",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Emakethe: at the cloth stall",
+    "titleFr": "Emakethe : au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Siyakwamukela emakethe! Nginike indwangu.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Siyakwamukela emakethe! Nginike indwangu. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Emakethe\" = at the market.",
+        "explainFr": "« Emakethe » = au marché.",
+        "act": {
+          "scene": "cloth",
+          "line": "Siyakwamukela emakethe! Nginike indwangu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Imakethe\" mean?",
+        "questionFr": "Que veut dire « Imakethe » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Market",
+          "Seller",
+          "Beads, beadwork",
+          "Married woman's wide hat"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Marché",
+          "Vendeur",
+          "Perles, perlage",
+          "Large chapeau de femme mariée"
+        ],
+        "explain": "\"Imakethe\" = Market.",
+        "explainFr": "« Imakethe » = Marché."
+      },
+      {
+        "id": "zu-k5a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Isishweshwe\" mean?",
+        "questionFr": "Que veut dire « Isishweshwe » ?",
+        "correctAnswer": "Shweshwe print cloth",
+        "options": [
+          "Market",
+          "Beads, beadwork",
+          "Shweshwe print cloth",
+          "Pleated leather skirt"
+        ],
+        "correctAnswerFr": "Tissu imprimé shweshwe",
+        "optionsFr": [
+          "Marché",
+          "Perles, perlage",
+          "Tissu imprimé shweshwe",
+          "Jupe plissée en cuir"
+        ],
+        "explain": "\"Isishweshwe\" = Shweshwe print cloth.",
+        "explainFr": "« Isishweshwe » = Tissu imprimé shweshwe."
+      },
+      {
+        "id": "zu-k5a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu asks: \"Ngifuna isigqoko sikaMkhulu.\"",
+        "questionFr": "Fais ce que demande Mkhulu Ndlovu : « Ngifuna isigqoko sikaMkhulu. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "The elder wants a hat.",
+        "explainFr": "L'ancien veut un chapeau.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ngifuna isigqoko sikaMkhulu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k5a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Isidwaba\" mean?",
+        "questionFr": "Que veut dire « Isidwaba » ?",
+        "correctAnswer": "Pleated leather skirt",
+        "options": [
+          "Market",
+          "Pleated leather skirt",
+          "Beads, beadwork",
+          "Seller"
+        ],
+        "correctAnswerFr": "Jupe plissée en cuir",
+        "optionsFr": [
+          "Marché",
+          "Jupe plissée en cuir",
+          "Perles, perlage",
+          "Vendeur"
+        ],
+        "explain": "\"Isidwaba\" = the pleated cowhide skirt a married Zulu woman wears on special days.",
+        "explainFr": "« Isidwaba » = la jupe plissée en cuir de vache que porte une femme mariée les jours de fête."
+      },
+      {
+        "id": "zu-k5a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Isicholo\" mean?",
+        "questionFr": "Que veut dire « Isicholo » ?",
+        "correctAnswer": "Married woman's wide hat",
+        "options": [
+          "Married woman's wide hat",
+          "Pleated leather skirt",
+          "Seller",
+          "Shweshwe print cloth"
+        ],
+        "correctAnswerFr": "Large chapeau de femme mariée",
+        "optionsFr": [
+          "Large chapeau de femme mariée",
+          "Jupe plissée en cuir",
+          "Vendeur",
+          "Tissu imprimé shweshwe"
+        ],
+        "explain": "\"Isicholo\" = the wide red hat of a married woman.",
+        "explainFr": "« Isicholo » = le large chapeau rouge d'une femme mariée."
+      },
+      {
+        "id": "zu-k5a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Umdayisi\" mean?",
+        "questionFr": "Que veut dire « Umdayisi » ?",
+        "correctAnswer": "Seller",
+        "options": [
+          "Shweshwe print cloth",
+          "Pleated leather skirt",
+          "Married woman's wide hat",
+          "Seller"
+        ],
+        "correctAnswerFr": "Vendeur",
+        "optionsFr": [
+          "Tissu imprimé shweshwe",
+          "Jupe plissée en cuir",
+          "Large chapeau de femme mariée",
+          "Vendeur"
+        ],
+        "explain": "\"Umdayisi\" = Seller.",
+        "explainFr": "« Umdayisi » = Vendeur."
+      },
+      {
+        "id": "zu-k5a1-q8",
+        "type": "multiple-choice",
+        "question": "Mama wears a wide red hat to the wedding. What is it?",
+        "questionFr": "Maman porte un large chapeau rouge au mariage. Qu'est-ce que c'est ?",
+        "correctAnswer": "Isicholo",
+        "options": [
+          "Isicholo",
+          "Isishweshwe",
+          "Isidwaba",
+          "Iduku"
+        ]
+      },
+      {
+        "id": "zu-k5a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ubuhlalu\" mean?",
+        "questionFr": "Que veut dire « Ubuhlalu » ?",
+        "correctAnswer": "Beads, beadwork",
+        "options": [
+          "Shweshwe print cloth",
+          "Beads, beadwork",
+          "Seller",
+          "Pleated leather skirt"
+        ],
+        "correctAnswerFr": "Perles, perlage",
+        "optionsFr": [
+          "Tissu imprimé shweshwe",
+          "Perles, perlage",
+          "Vendeur",
+          "Jupe plissée en cuir"
+        ],
+        "explain": "\"Ubuhlalu\" = beads: Zulu beadwork colours carry messages.",
+        "explainFr": "« Ubuhlalu » = perles : les couleurs du perlage zoulou portent des messages."
+      },
+      {
+        "id": "zu-k5a1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pleated leather skirt\" in Zulu?",
+        "questionFr": "Comment dit-on « Jupe plissée en cuir » en zoulou ?",
+        "correctAnswer": "Isidwaba",
+        "options": [
+          "Isicholo",
+          "Ubuhlalu",
+          "Imakethe",
+          "Isidwaba"
+        ],
+        "explain": "\"Isidwaba\" = the pleated cowhide skirt a married Zulu woman wears on special days.",
+        "explainFr": "« Isidwaba » = la jupe plissée en cuir de vache que porte une femme mariée les jours de fête."
+      },
+      {
+        "id": "zu-k5a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Zulu?",
+        "questionFr": "Comment dit-on « Marché » en zoulou ?",
+        "correctAnswer": "Imakethe",
+        "options": [
+          "Imakethe",
+          "Umdayisi",
+          "Isicholo",
+          "Isishweshwe"
+        ],
+        "explain": "\"Imakethe\" = Market.",
+        "explainFr": "« Imakethe » = Marché."
+      },
+      {
+        "id": "zu-k5a1-q12",
+        "type": "multiple-choice",
+        "question": "Do what Sipho asks: \"Ihembe lesishweshwe, ngicela.\"",
+        "questionFr": "Fais ce que demande Sipho : « Ihembe lesishweshwe, ngicela. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "A shweshwe shirt.",
+        "explainFr": "Une chemise en shweshwe.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ihembe lesishweshwe, ngicela.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k5a1-q13",
+        "type": "type-answer",
+        "question": "Type \"Shweshwe print cloth\" in Zulu",
+        "questionFr": "Écris « Tissu imprimé shweshwe » en zoulou",
+        "correctAnswer": "Isishweshwe",
+        "explain": "\"Isishweshwe\" = Shweshwe print cloth.",
+        "explainFr": "« Isishweshwe » = Tissu imprimé shweshwe."
+      },
+      {
+        "id": "zu-k5a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shweshwe print cloth\" in Zulu?",
+        "questionFr": "Comment dit-on « Tissu imprimé shweshwe » en zoulou ?",
+        "correctAnswer": "Isishweshwe",
+        "options": [
+          "Imakethe",
+          "Isidwaba",
+          "Isishweshwe",
+          "Umdayisi"
+        ],
+        "explain": "\"Isishweshwe\" = Shweshwe print cloth.",
+        "explainFr": "« Isishweshwe » = Tissu imprimé shweshwe."
+      },
+      {
+        "id": "zu-k5a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beads, beadwork\" in Zulu?",
+        "questionFr": "Comment dit-on « Perles, perlage » en zoulou ?",
+        "correctAnswer": "Ubuhlalu",
+        "options": [
+          "Imakethe",
+          "Ubuhlalu",
+          "Isicholo",
+          "Umdayisi"
+        ],
+        "explain": "\"Ubuhlalu\" = beads: Zulu beadwork colours carry messages.",
+        "explainFr": "« Ubuhlalu » = perles : les couleurs du perlage zoulou portent des messages."
+      },
+      {
+        "id": "zu-k5a1-q16",
+        "type": "multiple-choice",
+        "question": "Nomsa buys a necklace of tiny coloured beads. What are they?",
+        "questionFr": "Nomsa achète un collier de petites perles colorées. Que sont-elles ?",
+        "correctAnswer": "Ubuhlalu",
+        "options": [
+          "Ubuhlalu",
+          "Isicholo",
+          "Ingubo",
+          "Imali"
+        ],
+        "explain": "In Zulu beadwork the colours speak: white for love and purity, for example.",
+        "explainFr": "Dans le perlage zoulou, les couleurs parlent : le blanc pour l'amour et la pureté, par exemple."
+      },
+      {
+        "id": "zu-k5a1-q17",
+        "type": "type-answer",
+        "question": "Type \"Market\" in Zulu",
+        "questionFr": "Écris « Marché » en zoulou",
+        "correctAnswer": "Imakethe",
+        "explain": "\"Imakethe\" = Market.",
+        "explainFr": "« Imakethe » = Marché."
+      },
+      {
+        "id": "zu-k5a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Married woman's wide hat\" in Zulu?",
+        "questionFr": "Comment dit-on « Large chapeau de femme mariée » en zoulou ?",
+        "correctAnswer": "Isicholo",
+        "options": [
+          "Imakethe",
+          "Ubuhlalu",
+          "Isicholo",
+          "Isishweshwe"
+        ],
+        "explain": "\"Isicholo\" = the wide red hat of a married woman.",
+        "explainFr": "« Isicholo » = le large chapeau rouge d'une femme mariée."
+      },
+      {
+        "id": "zu-k5a1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Ngiyabonga! Thatha imali.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Ngiyabonga! Thatha imali. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ngiyabonga! Thatha imali.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "zu-k5a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seller\" in Zulu?",
+        "questionFr": "Comment dit-on « Vendeur » en zoulou ?",
+        "correctAnswer": "Umdayisi",
+        "options": [
+          "Isishweshwe",
+          "Isidwaba",
+          "Umdayisi",
+          "Ubuhlalu"
+        ],
+        "explain": "\"Umdayisi\" = Seller.",
+        "explainFr": "« Umdayisi » = Vendeur."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5a-2",
+    "stageId": "zulu-stage-5",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Izinsuku zesonto: days of the week",
+    "titleFr": "Izinsuku zesonto : les jours de la semaine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5a2-q1",
+        "type": "multiple-choice",
+        "question": "Why is Wednesday \"uLwesithathu\"?",
+        "questionFr": "Pourquoi mercredi est-il « uLwesithathu » ?",
+        "correctAnswer": "It is the third working day",
+        "options": [
+          "It is the third working day",
+          "It is the third market",
+          "It is a mistake",
+          "Wednesday has three prayers"
+        ],
+        "correctAnswerFr": "C'est le troisième jour de travail",
+        "optionsFr": [
+          "C'est le troisième jour de travail",
+          "C'est le troisième marché",
+          "C'est une erreur",
+          "Le mercredi a trois prières"
+        ],
+        "explain": "After uMsombuluko (Monday) the days count: uLwesibili (2nd) Tuesday, uLwesithathu (3rd) Wednesday, uLwesine (4th), uLwesihlanu (5th).",
+        "explainFr": "Après uMsombuluko (lundi), les jours se comptent : uLwesibili (2e) mardi, uLwesithathu (3e) mercredi, uLwesine (4e), uLwesihlanu (5e)."
+      },
+      {
+        "id": "zu-k5a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"UMsombuluko\" mean?",
+        "questionFr": "Que veut dire « UMsombuluko » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Saturday",
+          "Monday",
+          "Tuesday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Samedi",
+          "Lundi",
+          "Mardi",
+          "Mercredi"
+        ],
+        "explain": "\"UMsombuluko\" = Monday: the day the week unrolls.",
+        "explainFr": "« UMsombuluko » = lundi : le jour où la semaine se déroule."
+      },
+      {
+        "id": "zu-k5a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"ULwesibili\" mean?",
+        "questionFr": "Que veut dire « ULwesibili » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Tuesday",
+          "Wednesday",
+          "Saturday",
+          "Monday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Mardi",
+          "Mercredi",
+          "Samedi",
+          "Lundi"
+        ],
+        "explain": "\"ULwesibili\" = the second (day): Tuesday.",
+        "explainFr": "« ULwesibili » = le deuxième (jour) : mardi."
+      },
+      {
+        "id": "zu-k5a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ULwesithathu\" mean?",
+        "questionFr": "Que veut dire « ULwesithathu » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Wednesday",
+          "Tuesday",
+          "Friday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Mercredi",
+          "Mardi",
+          "Vendredi",
+          "Jeudi"
+        ],
+        "explain": "\"ULwesithathu\" = Wednesday.",
+        "explainFr": "« ULwesithathu » = Mercredi."
+      },
+      {
+        "id": "zu-k5a2-q5",
+        "type": "multiple-choice",
+        "question": "Sipho: \"Namuhla nguLwesithathu.\" What day is it?",
+        "questionFr": "Sipho : « Namuhla nguLwesithathu. » Quel jour sommes-nous ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Wednesday",
+          "Friday",
+          "Monday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Mercredi",
+          "Vendredi",
+          "Lundi",
+          "Samedi"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Namuhla nguLwesithathu."
+        }
+      },
+      {
+        "id": "zu-k5a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"ULwesine\" mean?",
+        "questionFr": "Que veut dire « ULwesine » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Monday",
+          "Wednesday",
+          "Thursday",
+          "Sunday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Lundi",
+          "Mercredi",
+          "Jeudi",
+          "Dimanche"
+        ],
+        "explain": "\"ULwesine\" = Thursday.",
+        "explainFr": "« ULwesine » = Jeudi."
+      },
+      {
+        "id": "zu-k5a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"ULwesihlanu\" mean?",
+        "questionFr": "Que veut dire « ULwesihlanu » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Thursday",
+          "Saturday",
+          "Friday",
+          "Sunday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Jeudi",
+          "Samedi",
+          "Vendredi",
+          "Dimanche"
+        ],
+        "explain": "\"ULwesihlanu\" = Friday.",
+        "explainFr": "« ULwesihlanu » = Vendredi."
+      },
+      {
+        "id": "zu-k5a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"UMgqibelo\" mean?",
+        "questionFr": "Que veut dire « UMgqibelo » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Wednesday",
+          "Tuesday",
+          "Friday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Mercredi",
+          "Mardi",
+          "Vendredi",
+          "Samedi"
+        ],
+        "explain": "\"UMgqibelo\" = the finishing day (gqiba = finish).",
+        "explainFr": "« UMgqibelo » = le jour qui termine (gqiba = finir)."
+      },
+      {
+        "id": "zu-k5a2-q9",
+        "type": "multiple-choice",
+        "question": "The big market is \"njalo ngoMgqibelo\". When?",
+        "questionFr": "Le grand marché est « njalo ngoMgqibelo ». Quand ?",
+        "correctAnswer": "Every Saturday",
+        "options": [
+          "Every Saturday",
+          "Every Sunday",
+          "Every day",
+          "Once a year"
+        ],
+        "correctAnswerFr": "Chaque samedi",
+        "optionsFr": [
+          "Chaque samedi",
+          "Chaque dimanche",
+          "Chaque jour",
+          "Une fois par an"
+        ],
+        "explain": "\"Njalo\" = always, every.",
+        "explainFr": "« Njalo » = toujours, chaque."
+      },
+      {
+        "id": "zu-k5a2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"ISonto\" mean?",
+        "questionFr": "Que veut dire « ISonto » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Thursday",
+          "Friday",
+          "Sunday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Jeudi",
+          "Vendredi",
+          "Dimanche",
+          "Mardi"
+        ],
+        "explain": "\"ISonto\" = Sunday, and also church and week.",
+        "explainFr": "« ISonto » = dimanche, et aussi église et semaine."
+      },
+      {
+        "id": "zu-k5a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Zulu?",
+        "questionFr": "Comment dit-on « Mercredi » en zoulou ?",
+        "correctAnswer": "ULwesithathu",
+        "options": [
+          "ULwesithathu",
+          "ISonto",
+          "ULwesihlanu",
+          "UMsombuluko"
+        ],
+        "explain": "\"ULwesithathu\" = Wednesday.",
+        "explainFr": "« ULwesithathu » = Mercredi."
+      },
+      {
+        "id": "zu-k5a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Zulu?",
+        "questionFr": "Comment dit-on « Dimanche » en zoulou ?",
+        "correctAnswer": "ISonto",
+        "options": [
+          "ISonto",
+          "UMsombuluko",
+          "ULwesibili",
+          "ULwesine"
+        ],
+        "explain": "\"ISonto\" = Sunday, and also church and week.",
+        "explainFr": "« ISonto » = dimanche, et aussi église et semaine."
+      },
+      {
+        "id": "zu-k5a2-q13",
+        "type": "multiple-choice",
+        "question": "Today is uMsombuluko. What is tomorrow?",
+        "questionFr": "Aujourd'hui, c'est uMsombuluko. Et demain ?",
+        "correctAnswer": "ULwesibili",
+        "options": [
+          "ULwesibili",
+          "ISonto",
+          "ULwesihlanu",
+          "UMgqibelo"
+        ]
+      },
+      {
+        "id": "zu-k5a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Zulu?",
+        "questionFr": "Comment dit-on « Vendredi » en zoulou ?",
+        "correctAnswer": "ULwesihlanu",
+        "options": [
+          "ISonto",
+          "ULwesibili",
+          "ULwesithathu",
+          "ULwesihlanu"
+        ],
+        "explain": "\"ULwesihlanu\" = Friday.",
+        "explainFr": "« ULwesihlanu » = Vendredi."
+      },
+      {
+        "id": "zu-k5a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Zulu?",
+        "questionFr": "Comment dit-on « Mardi » en zoulou ?",
+        "correctAnswer": "ULwesibili",
+        "options": [
+          "ULwesine",
+          "ULwesibili",
+          "ISonto",
+          "ULwesihlanu"
+        ],
+        "explain": "\"ULwesibili\" = the second (day): Tuesday.",
+        "explainFr": "« ULwesibili » = le deuxième (jour) : mardi."
+      },
+      {
+        "id": "zu-k5a2-q16",
+        "type": "type-answer",
+        "question": "Type \"Monday\" in Zulu",
+        "questionFr": "Écris « Lundi » en zoulou",
+        "correctAnswer": "UMsombuluko",
+        "explain": "\"UMsombuluko\" = Monday: the day the week unrolls.",
+        "explainFr": "« UMsombuluko » = lundi : le jour où la semaine se déroule."
+      },
+      {
+        "id": "zu-k5a2-q17",
+        "type": "multiple-choice",
+        "question": "Gogo goes to church in her best clothes. Which day?",
+        "questionFr": "Gogo va à l'église dans ses plus beaux habits. Quel jour ?",
+        "correctAnswer": "ISonto",
+        "options": [
+          "ISonto",
+          "UMsombuluko",
+          "ULwesibili",
+          "ULwesine"
+        ]
+      },
+      {
+        "id": "zu-k5a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monday\" in Zulu?",
+        "questionFr": "Comment dit-on « Lundi » en zoulou ?",
+        "correctAnswer": "UMsombuluko",
+        "options": [
+          "UMsombuluko",
+          "ULwesihlanu",
+          "ULwesibili",
+          "UMgqibelo"
+        ],
+        "explain": "\"UMsombuluko\" = Monday: the day the week unrolls.",
+        "explainFr": "« UMsombuluko » = lundi : le jour où la semaine se déroule."
+      },
+      {
+        "id": "zu-k5a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Zulu?",
+        "questionFr": "Comment dit-on « Jeudi » en zoulou ?",
+        "correctAnswer": "ULwesine",
+        "options": [
+          "ULwesibili",
+          "ULwesine",
+          "ULwesihlanu",
+          "ULwesithathu"
+        ],
+        "explain": "\"ULwesine\" = Thursday.",
+        "explainFr": "« ULwesine » = Jeudi."
+      },
+      {
+        "id": "zu-k5a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Zulu?",
+        "questionFr": "Comment dit-on « Samedi » en zoulou ?",
+        "correctAnswer": "UMgqibelo",
+        "options": [
+          "UMgqibelo",
+          "ISonto",
+          "UMsombuluko",
+          "ULwesihlanu"
+        ],
+        "explain": "\"UMgqibelo\" = the finishing day (gqiba = finish).",
+        "explainFr": "« UMgqibelo » = le jour qui termine (gqiba = finir)."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5a-3",
+    "stageId": "zulu-stage-5",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Yehlisa kancane: bargaining",
+    "titleFr": "Yehlisa kancane : marchander",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5a3-q1",
+        "type": "multiple-choice",
+        "question": "The seller asks R100 (ikhulu) for a cloth. Nomsa says \"Yehlisa kancane.\" What does she want?",
+        "questionFr": "Le vendeur demande 100 rands (ikhulu) pour un tissu. Nomsa dit « Yehlisa kancane. » Que veut-elle ?",
+        "correctAnswer": "A little lower",
+        "options": [
+          "A little lower",
+          "A bigger one",
+          "Two cloths",
+          "Her money back"
+        ],
+        "correctAnswerFr": "Un peu moins cher",
+        "optionsFr": [
+          "Un peu moins cher",
+          "Un plus grand",
+          "Deux tissus",
+          "Être remboursée"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Yehlisa kancane, ngicela."
+        }
+      },
+      {
+        "id": "zu-k5a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Intengo yokugcina\" mean?",
+        "questionFr": "Que veut dire « Intengo yokugcina » ?",
+        "correctAnswer": "Last price",
+        "options": [
+          "Last price",
+          "A little",
+          "It's not possible",
+          "Hundred"
+        ],
+        "correctAnswerFr": "Dernier prix",
+        "optionsFr": [
+          "Dernier prix",
+          "Un peu",
+          "Ce n'est pas possible",
+          "Cent"
+        ],
+        "explain": "\"Intengo yokugcina\" = Last price.",
+        "explainFr": "« Intengo yokugcina » = Dernier prix."
+      },
+      {
+        "id": "zu-k5a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kancane\" mean?",
+        "questionFr": "Que veut dire « Kancane » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "Thousand",
+          "I'll give you",
+          "Last price",
+          "A little"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Mille",
+          "Je te donnerai",
+          "Dernier prix",
+          "Un peu"
+        ],
+        "explain": "\"Kancane\" = A little.",
+        "explainFr": "« Kancane » = Un peu."
+      },
+      {
+        "id": "zu-k5a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ngizokunika\" mean?",
+        "questionFr": "Que veut dire « Ngizokunika » ?",
+        "correctAnswer": "I'll give you",
+        "options": [
+          "Last price",
+          "It's not possible",
+          "I'll give you",
+          "A little"
+        ],
+        "correctAnswerFr": "Je te donnerai",
+        "optionsFr": [
+          "Dernier prix",
+          "Ce n'est pas possible",
+          "Je te donnerai",
+          "Un peu"
+        ],
+        "explain": "\"Ngizokunika\" = I'll give you.",
+        "explainFr": "« Ngizokunika » = Je te donnerai."
+      },
+      {
+        "id": "zu-k5a3-q5",
+        "type": "multiple-choice",
+        "question": "Nomsa: \"Ngizokunika amashumi ayisikhombisa.\" How much does she offer?",
+        "questionFr": "Nomsa : « Ngizokunika amashumi ayisikhombisa. » Combien propose-t-elle ?",
+        "correctAnswer": "R70",
+        "options": [
+          "R70",
+          "R7",
+          "R17",
+          "R700"
+        ],
+        "correctAnswerFr": "70 rands",
+        "optionsFr": [
+          "70 rands",
+          "7 rands",
+          "17 rands",
+          "700 rands"
+        ],
+        "explain": "Amashumi ayisikhombisa = seven tens = 70.",
+        "explainFr": "Amashumi ayisikhombisa = sept dizaines = 70."
+      },
+      {
+        "id": "zu-k5a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhulu\" mean?",
+        "questionFr": "Que veut dire « Ikhulu » ?",
+        "correctAnswer": "Hundred",
+        "options": [
+          "Hundred",
+          "Thousand",
+          "A little",
+          "Last price"
+        ],
+        "correctAnswerFr": "Cent",
+        "optionsFr": [
+          "Cent",
+          "Mille",
+          "Un peu",
+          "Dernier prix"
+        ],
+        "explain": "\"Ikhulu\" = Hundred.",
+        "explainFr": "« Ikhulu » = Cent."
+      },
+      {
+        "id": "zu-k5a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Inkulungwane\" mean?",
+        "questionFr": "Que veut dire « Inkulungwane » ?",
+        "correctAnswer": "Thousand",
+        "options": [
+          "A little",
+          "It's not possible",
+          "I'll give you",
+          "Thousand"
+        ],
+        "correctAnswerFr": "Mille",
+        "optionsFr": [
+          "Un peu",
+          "Ce n'est pas possible",
+          "Je te donnerai",
+          "Mille"
+        ],
+        "explain": "\"Inkulungwane\" = Thousand.",
+        "explainFr": "« Inkulungwane » = Mille."
+      },
+      {
+        "id": "zu-k5a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Akwenzeki\" mean?",
+        "questionFr": "Que veut dire « Akwenzeki » ?",
+        "correctAnswer": "It's not possible",
+        "options": [
+          "It's not possible",
+          "Last price",
+          "Hundred",
+          "I'll give you"
+        ],
+        "correctAnswerFr": "Ce n'est pas possible",
+        "optionsFr": [
+          "Ce n'est pas possible",
+          "Dernier prix",
+          "Cent",
+          "Je te donnerai"
+        ],
+        "explain": "\"Akwenzeki\" = It's not possible.",
+        "explainFr": "« Akwenzeki » = Ce n'est pas possible."
+      },
+      {
+        "id": "zu-k5a3-q9",
+        "type": "multiple-choice",
+        "question": "The seller says \"Akwenzeki! Intengo yokugcina amashumi ayisishiyagalolunye.\" What is his last price?",
+        "questionFr": "Le vendeur dit « Akwenzeki ! Intengo yokugcina amashumi ayisishiyagalolunye. » Quel est son dernier prix ?",
+        "correctAnswer": "R90",
+        "options": [
+          "R90",
+          "R70",
+          "R100",
+          "R9"
+        ],
+        "correctAnswerFr": "90 rands",
+        "optionsFr": [
+          "90 rands",
+          "70 rands",
+          "100 rands",
+          "9 rands"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Akwenzeki! Intengo yokugcina amashumi ayisishiyagalolunye."
+        }
+      },
+      {
+        "id": "zu-k5a3-q10",
+        "type": "type-answer",
+        "question": "Type \"A little\" in Zulu",
+        "questionFr": "Écris « Un peu » en zoulou",
+        "correctAnswer": "Kancane",
+        "explain": "\"Kancane\" = A little.",
+        "explainFr": "« Kancane » = Un peu."
+      },
+      {
+        "id": "zu-k5a3-q11",
+        "type": "type-answer",
+        "question": "Type \"I'll give you\" in Zulu",
+        "questionFr": "Écris « Je te donnerai » en zoulou",
+        "correctAnswer": "Ngizokunika",
+        "explain": "\"Ngizokunika\" = I'll give you.",
+        "explainFr": "« Ngizokunika » = Je te donnerai."
+      },
+      {
+        "id": "zu-k5a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It's not possible\" in Zulu?",
+        "questionFr": "Comment dit-on « Ce n'est pas possible » en zoulou ?",
+        "correctAnswer": "Akwenzeki",
+        "options": [
+          "Inkulungwane",
+          "Akwenzeki",
+          "Intengo yokugcina",
+          "Ikhulu"
+        ],
+        "explain": "\"Akwenzeki\" = It's not possible.",
+        "explainFr": "« Akwenzeki » = Ce n'est pas possible."
+      },
+      {
+        "id": "zu-k5a3-q13",
+        "type": "multiple-choice",
+        "question": "Bargaining at an open market is ...",
+        "questionFr": "Marchander au marché, c'est ...",
+        "correctAnswer": "Normal and friendly",
+        "options": [
+          "Normal and friendly",
+          "Very rude",
+          "Against the law",
+          "Only for elders"
+        ],
+        "correctAnswerFr": "Normal et amical",
+        "optionsFr": [
+          "Normal et amical",
+          "Très impoli",
+          "Interdit",
+          "Seulement pour les anciens"
+        ],
+        "explain": "At open stalls, bargaining with a smile is part of buying; shops with price tags do not bargain.",
+        "explainFr": "Aux étals, marchander en souriant fait partie de l'achat ; les boutiques avec étiquettes ne marchandent pas."
+      },
+      {
+        "id": "zu-k5a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thousand\" in Zulu?",
+        "questionFr": "Comment dit-on « Mille » en zoulou ?",
+        "correctAnswer": "Inkulungwane",
+        "options": [
+          "Ngizokunika",
+          "Ikhulu",
+          "Inkulungwane",
+          "Intengo yokugcina"
+        ],
+        "explain": "\"Inkulungwane\" = Thousand.",
+        "explainFr": "« Inkulungwane » = Mille."
+      },
+      {
+        "id": "zu-k5a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little\" in Zulu?",
+        "questionFr": "Comment dit-on « Un peu » en zoulou ?",
+        "correctAnswer": "Kancane",
+        "options": [
+          "Kancane",
+          "Akwenzeki",
+          "Ikhulu",
+          "Inkulungwane"
+        ],
+        "explain": "\"Kancane\" = A little.",
+        "explainFr": "« Kancane » = Un peu."
+      },
+      {
+        "id": "zu-k5a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hundred\" in Zulu?",
+        "questionFr": "Comment dit-on « Cent » en zoulou ?",
+        "correctAnswer": "Ikhulu",
+        "options": [
+          "Ngizokunika",
+          "Ikhulu",
+          "Inkulungwane",
+          "Akwenzeki"
+        ],
+        "explain": "\"Ikhulu\" = Hundred.",
+        "explainFr": "« Ikhulu » = Cent."
+      },
+      {
+        "id": "zu-k5a3-q17",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Kulungile, amashumi ayisishiyagalombili. Thatha imali.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Kulungile, amashumi ayisishiyagalombili. Thatha imali. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Deal at R80: take the money.",
+        "explainFr": "Marché conclu à 80 rands : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kulungile, amashumi ayisishiyagalombili. Thatha imali.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "zu-k5a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Last price\" in Zulu?",
+        "questionFr": "Comment dit-on « Dernier prix » en zoulou ?",
+        "correctAnswer": "Intengo yokugcina",
+        "options": [
+          "Ngizokunika",
+          "Intengo yokugcina",
+          "Akwenzeki",
+          "Kancane"
+        ],
+        "explain": "\"Intengo yokugcina\" = Last price.",
+        "explainFr": "« Intengo yokugcina » = Dernier prix."
+      },
+      {
+        "id": "zu-k5a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'll give you\" in Zulu?",
+        "questionFr": "Comment dit-on « Je te donnerai » en zoulou ?",
+        "correctAnswer": "Ngizokunika",
+        "options": [
+          "Ikhulu",
+          "Ngizokunika",
+          "Intengo yokugcina",
+          "Kancane"
+        ],
+        "explain": "\"Ngizokunika\" = I'll give you.",
+        "explainFr": "« Ngizokunika » = Je te donnerai."
+      },
+      {
+        "id": "zu-k5a3-q20",
+        "type": "type-answer",
+        "question": "Type \"Last price\" in Zulu",
+        "questionFr": "Écris « Dernier prix » en zoulou",
+        "correctAnswer": "Intengo yokugcina",
+        "explain": "\"Intengo yokugcina\" = Last price.",
+        "explainFr": "« Intengo yokugcina » = Dernier prix."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5a-4",
+    "stageId": "zulu-stage-5",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Umzimba: the body",
+    "titleFr": "Umzimba : le corps",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhanda\" mean?",
+        "questionFr": "Que veut dire « Ikhanda » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Eyes",
+          "Hand",
+          "Mouth",
+          "Head"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Yeux",
+          "Main",
+          "Bouche",
+          "Tête"
+        ],
+        "explain": "\"Ikhanda\" = Head.",
+        "explainFr": "« Ikhanda » = Tête."
+      },
+      {
+        "id": "zu-k5a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Thinta ikhanda lakho.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Thinta ikhanda lakho. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Thinta\" = touch, \"ikhanda lakho\" = your head.",
+        "explainFr": "« Thinta » = touche, « ikhanda lakho » = ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Thinta ikhanda lakho.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Amehlo\" mean?",
+        "questionFr": "Que veut dire « Amehlo » ?",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Hand",
+          "Mouth",
+          "Eyes",
+          "Leg"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Main",
+          "Bouche",
+          "Yeux",
+          "Jambe"
+        ],
+        "explain": "\"Iso\" = eye, \"amehlo\" = eyes.",
+        "explainFr": "« Iso » = œil, « amehlo » = yeux."
+      },
+      {
+        "id": "zu-k5a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhala\" mean?",
+        "questionFr": "Que veut dire « Ikhala » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Mouth",
+          "Head",
+          "Nose",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Bouche",
+          "Tête",
+          "Nez",
+          "Yeux"
+        ],
+        "explain": "\"Ikhala\" = Nose.",
+        "explainFr": "« Ikhala » = Nez."
+      },
+      {
+        "id": "zu-k5a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Sipho says: \"Thinta amehlo akho.\"",
+        "questionFr": "Fais ce que dit Sipho : « Thinta amehlo akho. »",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Amehlo\" = eyes.",
+        "explainFr": "« Amehlo » = yeux.",
+        "act": {
+          "scene": "body",
+          "line": "Thinta amehlo akho.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k5a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Umlomo\" mean?",
+        "questionFr": "Que veut dire « Umlomo » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Leg",
+          "Mouth",
+          "Nose"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Jambe",
+          "Bouche",
+          "Nez"
+        ],
+        "explain": "\"Umlomo\" = Mouth.",
+        "explainFr": "« Umlomo » = Bouche."
+      },
+      {
+        "id": "zu-k5a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Indlebe\" mean?",
+        "questionFr": "Que veut dire « Indlebe » ?",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Mouth",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Bouche",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "\"Indlebe\" = Ear.",
+        "explainFr": "« Indlebe » = Oreille."
+      },
+      {
+        "id": "zu-k5a4-q8",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Thinta ikhala lakho.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Thinta ikhala lakho. »",
+        "correctAnswer": "Nose",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Ikhala\" = nose.",
+        "explainFr": "« Ikhala » = nez.",
+        "act": {
+          "scene": "body",
+          "line": "Thinta ikhala lakho.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Isandla\" mean?",
+        "questionFr": "Que veut dire « Isandla » ?",
+        "correctAnswer": "Hand",
+        "options": [
+          "Ear",
+          "Head",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Oreille",
+          "Tête",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Isandla\" = Hand.",
+        "explainFr": "« Isandla » = Main."
+      },
+      {
+        "id": "zu-k5a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Umlenze\" mean?",
+        "questionFr": "Que veut dire « Umlenze » ?",
+        "correctAnswer": "Leg",
+        "options": [
+          "Eyes",
+          "Hand",
+          "Leg",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Jambe",
+        "optionsFr": [
+          "Yeux",
+          "Main",
+          "Jambe",
+          "Bouche"
+        ],
+        "explain": "\"Umlenze\" = Leg.",
+        "explainFr": "« Umlenze » = Jambe."
+      },
+      {
+        "id": "zu-k5a4-q11",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Thinta umlomo wakho.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Thinta umlomo wakho. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Umlomo\" = mouth.",
+        "explainFr": "« Umlomo » = bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Thinta umlomo wakho.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k5a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand\" in Zulu?",
+        "questionFr": "Comment dit-on « Main » en zoulou ?",
+        "correctAnswer": "Isandla",
+        "options": [
+          "Indlebe",
+          "Isandla",
+          "Umlenze",
+          "Ikhanda"
+        ],
+        "explain": "\"Isandla\" = Hand.",
+        "explainFr": "« Isandla » = Main."
+      },
+      {
+        "id": "zu-k5a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eyes\" in Zulu?",
+        "questionFr": "Comment dit-on « Yeux » en zoulou ?",
+        "correctAnswer": "Amehlo",
+        "options": [
+          "Isandla",
+          "Indlebe",
+          "Amehlo",
+          "Ikhanda"
+        ],
+        "explain": "\"Iso\" = eye, \"amehlo\" = eyes.",
+        "explainFr": "« Iso » = œil, « amehlo » = yeux."
+      },
+      {
+        "id": "zu-k5a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Sipho says: \"Thinta indlebe yakho.\"",
+        "questionFr": "Fais ce que dit Sipho : « Thinta indlebe yakho. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "\"Indlebe\" = ear.",
+        "explainFr": "« Indlebe » = oreille.",
+        "act": {
+          "scene": "body",
+          "line": "Thinta indlebe yakho.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k5a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Zulu?",
+        "questionFr": "Comment dit-on « Oreille » en zoulou ?",
+        "correctAnswer": "Indlebe",
+        "options": [
+          "Ikhala",
+          "Isandla",
+          "Indlebe",
+          "Umlomo"
+        ],
+        "explain": "\"Indlebe\" = Ear.",
+        "explainFr": "« Indlebe » = Oreille."
+      },
+      {
+        "id": "zu-k5a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Zulu?",
+        "questionFr": "Comment dit-on « Bouche » en zoulou ?",
+        "correctAnswer": "Umlomo",
+        "options": [
+          "Isandla",
+          "Umlenze",
+          "Indlebe",
+          "Umlomo"
+        ],
+        "explain": "\"Umlomo\" = Mouth.",
+        "explainFr": "« Umlomo » = Bouche."
+      },
+      {
+        "id": "zu-k5a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Ngikhombise isandla sakho.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Ngikhombise isandla sakho. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Ngikhombise\" = show me. Isandla = hand.",
+        "explainFr": "« Ngikhombise » = montre-moi. Isandla = main.",
+        "act": {
+          "scene": "body",
+          "line": "Ngikhombise isandla sakho.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Zulu?",
+        "questionFr": "Comment dit-on « Nez » en zoulou ?",
+        "correctAnswer": "Ikhala",
+        "options": [
+          "Ikhala",
+          "Indlebe",
+          "Amehlo",
+          "Umlomo"
+        ],
+        "explain": "\"Ikhala\" = Nose.",
+        "explainFr": "« Ikhala » = Nez."
+      },
+      {
+        "id": "zu-k5a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Zulu?",
+        "questionFr": "Comment dit-on « Tête » en zoulou ?",
+        "correctAnswer": "Ikhanda",
+        "options": [
+          "Ikhanda",
+          "Amehlo",
+          "Umlomo",
+          "Umlenze"
+        ],
+        "explain": "\"Ikhanda\" = Head.",
+        "explainFr": "« Ikhanda » = Tête."
+      },
+      {
+        "id": "zu-k5a4-q20",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Thinta umlenze wakho.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Thinta umlenze wakho. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "\"Umlenze\" = leg.",
+        "explainFr": "« Umlenze » = jambe.",
+        "act": {
+          "scene": "body",
+          "line": "Thinta umlenze wakho.",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zu-k5a-5",
+    "stageId": "zulu-stage-5",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the market chest",
+    "titleFr": "Révision : le coffre du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5a5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thousand\" in Zulu?",
+        "questionFr": "Comment dit-on « Mille » en zoulou ?",
+        "correctAnswer": "Inkulungwane",
+        "options": [
+          "Ngizokunika",
+          "Ikhulu",
+          "Inkulungwane",
+          "Intengo yokugcina"
+        ],
+        "explain": "\"Inkulungwane\" = Thousand.",
+        "explainFr": "« Inkulungwane » = Mille."
+      },
+      {
+        "id": "zu-k5a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Zulu?",
+        "questionFr": "Comment dit-on « Tête » en zoulou ?",
+        "correctAnswer": "Ikhanda",
+        "options": [
+          "Ikhanda",
+          "Amehlo",
+          "Umlomo",
+          "Umlenze"
+        ],
+        "explain": "\"Ikhanda\" = Head.",
+        "explainFr": "« Ikhanda » = Tête."
+      },
+      {
+        "id": "zu-k5a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ubuhlalu\" mean?",
+        "questionFr": "Que veut dire « Ubuhlalu » ?",
+        "correctAnswer": "Beads, beadwork",
+        "options": [
+          "Shweshwe print cloth",
+          "Beads, beadwork",
+          "Seller",
+          "Pleated leather skirt"
+        ],
+        "correctAnswerFr": "Perles, perlage",
+        "optionsFr": [
+          "Tissu imprimé shweshwe",
+          "Perles, perlage",
+          "Vendeur",
+          "Jupe plissée en cuir"
+        ],
+        "explain": "\"Ubuhlalu\" = beads: Zulu beadwork colours carry messages.",
+        "explainFr": "« Ubuhlalu » = perles : les couleurs du perlage zoulou portent des messages."
+      },
+      {
+        "id": "zu-k5a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"ULwesithathu\" mean?",
+        "questionFr": "Que veut dire « ULwesithathu » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Wednesday",
+          "Tuesday",
+          "Friday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Mercredi",
+          "Mardi",
+          "Vendredi",
+          "Jeudi"
+        ],
+        "explain": "\"ULwesithathu\" = Wednesday.",
+        "explainFr": "« ULwesithathu » = Mercredi."
+      },
+      {
+        "id": "zu-k5a5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Ngiyabonga! Thatha imali.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Ngiyabonga! Thatha imali. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Ngiyabonga! Thatha imali.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "zu-k5a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Isicholo\" mean?",
+        "questionFr": "Que veut dire « Isicholo » ?",
+        "correctAnswer": "Married woman's wide hat",
+        "options": [
+          "Married woman's wide hat",
+          "Pleated leather skirt",
+          "Seller",
+          "Shweshwe print cloth"
+        ],
+        "correctAnswerFr": "Large chapeau de femme mariée",
+        "optionsFr": [
+          "Large chapeau de femme mariée",
+          "Jupe plissée en cuir",
+          "Vendeur",
+          "Tissu imprimé shweshwe"
+        ],
+        "explain": "\"Isicholo\" = the wide red hat of a married woman.",
+        "explainFr": "« Isicholo » = le large chapeau rouge d'une femme mariée."
+      },
+      {
+        "id": "zu-k5a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kancane\" mean?",
+        "questionFr": "Que veut dire « Kancane » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "Thousand",
+          "I'll give you",
+          "Last price",
+          "A little"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Mille",
+          "Je te donnerai",
+          "Dernier prix",
+          "Un peu"
+        ],
+        "explain": "\"Kancane\" = A little.",
+        "explainFr": "« Kancane » = Un peu."
+      },
+      {
+        "id": "zu-k5a5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Sipho says: \"Thinta amehlo akho.\"",
+        "questionFr": "Fais ce que dit Sipho : « Thinta amehlo akho. »",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Amehlo\" = eyes.",
+        "explainFr": "« Amehlo » = yeux.",
+        "act": {
+          "scene": "body",
+          "line": "Thinta amehlo akho.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k5a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little\" in Zulu?",
+        "questionFr": "Comment dit-on « Un peu » en zoulou ?",
+        "correctAnswer": "Kancane",
+        "options": [
+          "Kancane",
+          "Akwenzeki",
+          "Ikhulu",
+          "Inkulungwane"
+        ],
+        "explain": "\"Kancane\" = A little.",
+        "explainFr": "« Kancane » = Un peu."
+      },
+      {
+        "id": "zu-k5a5-q10",
+        "type": "multiple-choice",
+        "question": "Today is uMsombuluko. What is tomorrow?",
+        "questionFr": "Aujourd'hui, c'est uMsombuluko. Et demain ?",
+        "correctAnswer": "ULwesibili",
+        "options": [
+          "ULwesibili",
+          "ISonto",
+          "ULwesihlanu",
+          "UMgqibelo"
+        ]
+      },
+      {
+        "id": "zu-k5a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Umdayisi\" mean?",
+        "questionFr": "Que veut dire « Umdayisi » ?",
+        "correctAnswer": "Seller",
+        "options": [
+          "Shweshwe print cloth",
+          "Pleated leather skirt",
+          "Married woman's wide hat",
+          "Seller"
+        ],
+        "correctAnswerFr": "Vendeur",
+        "optionsFr": [
+          "Tissu imprimé shweshwe",
+          "Jupe plissée en cuir",
+          "Large chapeau de femme mariée",
+          "Vendeur"
+        ],
+        "explain": "\"Umdayisi\" = Seller.",
+        "explainFr": "« Umdayisi » = Vendeur."
+      },
+      {
+        "id": "zu-k5a5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Kulungile, amashumi ayisishiyagalombili. Thatha imali.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Kulungile, amashumi ayisishiyagalombili. Thatha imali. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Deal at R80: take the money.",
+        "explainFr": "Marché conclu à 80 rands : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kulungile, amashumi ayisishiyagalombili. Thatha imali.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "zu-k5a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Zulu?",
+        "questionFr": "Comment dit-on « Nez » en zoulou ?",
+        "correctAnswer": "Ikhala",
+        "options": [
+          "Ikhala",
+          "Indlebe",
+          "Amehlo",
+          "Umlomo"
+        ],
+        "explain": "\"Ikhala\" = Nose.",
+        "explainFr": "« Ikhala » = Nez."
+      },
+      {
+        "id": "zu-k5a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Umlenze\" mean?",
+        "questionFr": "Que veut dire « Umlenze » ?",
+        "correctAnswer": "Leg",
+        "options": [
+          "Eyes",
+          "Hand",
+          "Leg",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Jambe",
+        "optionsFr": [
+          "Yeux",
+          "Main",
+          "Jambe",
+          "Bouche"
+        ],
+        "explain": "\"Umlenze\" = Leg.",
+        "explainFr": "« Umlenze » = Jambe."
+      },
+      {
+        "id": "zu-k5a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Zulu?",
+        "questionFr": "Comment dit-on « Mardi » en zoulou ?",
+        "correctAnswer": "ULwesibili",
+        "options": [
+          "ULwesine",
+          "ULwesibili",
+          "ISonto",
+          "ULwesihlanu"
+        ],
+        "explain": "\"ULwesibili\" = the second (day): Tuesday.",
+        "explainFr": "« ULwesibili » = le deuxième (jour) : mardi."
+      },
+      {
+        "id": "zu-k5a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"ULwesihlanu\" mean?",
+        "questionFr": "Que veut dire « ULwesihlanu » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Thursday",
+          "Saturday",
+          "Friday",
+          "Sunday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Jeudi",
+          "Samedi",
+          "Vendredi",
+          "Dimanche"
+        ],
+        "explain": "\"ULwesihlanu\" = Friday.",
+        "explainFr": "« ULwesihlanu » = Vendredi."
+      },
+      {
+        "id": "zu-k5a5-q17",
+        "type": "type-answer",
+        "question": "Type \"Monday\" in Zulu",
+        "questionFr": "Écris « Lundi » en zoulou",
+        "correctAnswer": "UMsombuluko",
+        "explain": "\"UMsombuluko\" = Monday: the day the week unrolls.",
+        "explainFr": "« UMsombuluko » = lundi : le jour où la semaine se déroule."
+      },
+      {
+        "id": "zu-k5a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Market\" in Zulu?",
+        "questionFr": "Comment dit-on « Marché » en zoulou ?",
+        "correctAnswer": "Imakethe",
+        "options": [
+          "Imakethe",
+          "Umdayisi",
+          "Isicholo",
+          "Isishweshwe"
+        ],
+        "explain": "\"Imakethe\" = Market.",
+        "explainFr": "« Imakethe » = Marché."
+      },
+      {
+        "id": "zu-k5a5-q19",
+        "type": "type-answer",
+        "question": "Type \"A little\" in Zulu",
+        "questionFr": "Écris « Un peu » en zoulou",
+        "correctAnswer": "Kancane",
+        "explain": "\"Kancane\" = A little.",
+        "explainFr": "« Kancane » = Un peu."
+      },
+      {
+        "id": "zu-k5a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Zulu?",
+        "questionFr": "Comment dit-on « Oreille » en zoulou ?",
+        "correctAnswer": "Indlebe",
+        "options": [
+          "Ikhala",
+          "Isandla",
+          "Indlebe",
+          "Umlomo"
+        ],
+        "explain": "\"Indlebe\" = Ear.",
+        "explainFr": "« Indlebe » = Oreille."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5a-6",
+    "stageId": "zulu-stage-5",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "UMgqibelo emakethe: Saturday market",
+    "titleFr": "UMgqibelo emakethe : le marché du samedi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5a6-q1",
+        "type": "multiple-choice",
+        "question": "UMgqibelo: the big market. Mkhulu says \"Asiye emakethe!\" Where?",
+        "questionFr": "UMgqibelo : le grand marché. Mkhulu dit « Asiye emakethe ! » Où ?",
+        "correctAnswer": "To the market",
+        "options": [
+          "To the market",
+          "To school",
+          "Home",
+          "To church"
+        ],
+        "correctAnswerFr": "Au marché",
+        "optionsFr": [
+          "Au marché",
+          "À l'école",
+          "À la maison",
+          "À l'église"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Asiye emakethe!",
+          "wave": true
+        }
+      },
+      {
+        "id": "zu-k5a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Umlomo\" mean?",
+        "questionFr": "Que veut dire « Umlomo » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Leg",
+          "Mouth",
+          "Nose"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Jambe",
+          "Bouche",
+          "Nez"
+        ],
+        "explain": "\"Umlomo\" = Mouth.",
+        "explainFr": "« Umlomo » = Bouche."
+      },
+      {
+        "id": "zu-k5a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ubuhlalu\" mean?",
+        "questionFr": "Que veut dire « Ubuhlalu » ?",
+        "correctAnswer": "Beads, beadwork",
+        "options": [
+          "Shweshwe print cloth",
+          "Beads, beadwork",
+          "Seller",
+          "Pleated leather skirt"
+        ],
+        "correctAnswerFr": "Perles, perlage",
+        "optionsFr": [
+          "Tissu imprimé shweshwe",
+          "Perles, perlage",
+          "Vendeur",
+          "Jupe plissée en cuir"
+        ],
+        "explain": "\"Ubuhlalu\" = beads: Zulu beadwork colours carry messages.",
+        "explainFr": "« Ubuhlalu » = perles : les couleurs du perlage zoulou portent des messages."
+      },
+      {
+        "id": "zu-k5a6-q4",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The market: straight on.",
+        "explainFr": "Le marché : tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Imakethe iphambili. Qonda!"
+        }
+      },
+      {
+        "id": "zu-k5a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little\" in Zulu?",
+        "questionFr": "Comment dit-on « Un peu » en zoulou ?",
+        "correctAnswer": "Kancane",
+        "options": [
+          "Kancane",
+          "Akwenzeki",
+          "Ikhulu",
+          "Inkulungwane"
+        ],
+        "explain": "\"Kancane\" = A little.",
+        "explainFr": "« Kancane » = Un peu."
+      },
+      {
+        "id": "zu-k5a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Umdayisi\" mean?",
+        "questionFr": "Que veut dire « Umdayisi » ?",
+        "correctAnswer": "Seller",
+        "options": [
+          "Shweshwe print cloth",
+          "Pleated leather skirt",
+          "Married woman's wide hat",
+          "Seller"
+        ],
+        "correctAnswerFr": "Vendeur",
+        "optionsFr": [
+          "Tissu imprimé shweshwe",
+          "Jupe plissée en cuir",
+          "Large chapeau de femme mariée",
+          "Vendeur"
+        ],
+        "explain": "\"Umdayisi\" = Seller.",
+        "explainFr": "« Umdayisi » = Vendeur."
+      },
+      {
+        "id": "zu-k5a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Nginike indwangu.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Nginike indwangu. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "A cloth.",
+        "explainFr": "Un tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nginike indwangu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5a6-q8",
+        "type": "type-answer",
+        "question": "Type \"A little\" in Zulu",
+        "questionFr": "Écris « Un peu » en zoulou",
+        "correctAnswer": "Kancane",
+        "explain": "\"Kancane\" = A little.",
+        "explainFr": "« Kancane » = Un peu."
+      },
+      {
+        "id": "zu-k5a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I'll give you\" in Zulu?",
+        "questionFr": "Comment dit-on « Je te donnerai » en zoulou ?",
+        "correctAnswer": "Ngizokunika",
+        "options": [
+          "Ikhulu",
+          "Ngizokunika",
+          "Intengo yokugcina",
+          "Kancane"
+        ],
+        "explain": "\"Ngizokunika\" = I'll give you.",
+        "explainFr": "« Ngizokunika » = Je te donnerai."
+      },
+      {
+        "id": "zu-k5a6-q10",
+        "type": "multiple-choice",
+        "question": "The cloth is too dear. Nomsa:",
+        "questionFr": "Le tissu est trop cher. Nomsa :",
+        "correctAnswer": "Yehlisa kancane",
+        "options": [
+          "Yehlisa kancane",
+          "Kuphelile",
+          "Ekhaya",
+          "Lala kahle"
+        ]
+      },
+      {
+        "id": "zu-k5a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Inkulungwane\" mean?",
+        "questionFr": "Que veut dire « Inkulungwane » ?",
+        "correctAnswer": "Thousand",
+        "options": [
+          "A little",
+          "It's not possible",
+          "I'll give you",
+          "Thousand"
+        ],
+        "correctAnswerFr": "Mille",
+        "optionsFr": [
+          "Un peu",
+          "Ce n'est pas possible",
+          "Je te donnerai",
+          "Mille"
+        ],
+        "explain": "\"Inkulungwane\" = Thousand.",
+        "explainFr": "« Inkulungwane » = Mille."
+      },
+      {
+        "id": "zu-k5a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Imakethe\" mean?",
+        "questionFr": "Que veut dire « Imakethe » ?",
+        "correctAnswer": "Market",
+        "options": [
+          "Market",
+          "Seller",
+          "Beads, beadwork",
+          "Married woman's wide hat"
+        ],
+        "correctAnswerFr": "Marché",
+        "optionsFr": [
+          "Marché",
+          "Vendeur",
+          "Perles, perlage",
+          "Large chapeau de femme mariée"
+        ],
+        "explain": "\"Imakethe\" = Market.",
+        "explainFr": "« Imakethe » = Marché."
+      },
+      {
+        "id": "zu-k5a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Kulungile. Thatha imali.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Kulungile. Thatha imali. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Deal: take the money.",
+        "explainFr": "Marché conclu : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kulungile. Thatha imali.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "zu-k5a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhulu\" mean?",
+        "questionFr": "Que veut dire « Ikhulu » ?",
+        "correctAnswer": "Hundred",
+        "options": [
+          "Hundred",
+          "Thousand",
+          "A little",
+          "Last price"
+        ],
+        "correctAnswerFr": "Cent",
+        "optionsFr": [
+          "Cent",
+          "Mille",
+          "Un peu",
+          "Dernier prix"
+        ],
+        "explain": "\"Ikhulu\" = Hundred.",
+        "explainFr": "« Ikhulu » = Cent."
+      },
+      {
+        "id": "zu-k5a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pleated leather skirt\" in Zulu?",
+        "questionFr": "Comment dit-on « Jupe plissée en cuir » en zoulou ?",
+        "correctAnswer": "Isidwaba",
+        "options": [
+          "Isicholo",
+          "Ubuhlalu",
+          "Imakethe",
+          "Isidwaba"
+        ],
+        "explain": "\"Isidwaba\" = the pleated cowhide skirt a married Zulu woman wears on special days.",
+        "explainFr": "« Isidwaba » = la jupe plissée en cuir de vache que porte une femme mariée les jours de fête."
+      },
+      {
+        "id": "zu-k5a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Kunabantu abaningi! Ngikhombise isandla sakho, ungalahleki.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Kunabantu abaningi! Ngikhombise isandla sakho, ungalahleki. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: give the elder your hand so you don't get lost.",
+        "explainFr": "Grande foule : donne la main à l'ancien pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "Kunabantu abaningi! Ngikhombise isandla sakho, ungalahleki.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k5a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Zulu?",
+        "questionFr": "Comment dit-on « Samedi » en zoulou ?",
+        "correctAnswer": "UMgqibelo",
+        "options": [
+          "UMgqibelo",
+          "ISonto",
+          "UMsombuluko",
+          "ULwesihlanu"
+        ],
+        "explain": "\"UMgqibelo\" = the finishing day (gqiba = finish).",
+        "explainFr": "« UMgqibelo » = le jour qui termine (gqiba = finir)."
+      },
+      {
+        "id": "zu-k5a6-q18",
+        "type": "type-answer",
+        "question": "Type \"Shweshwe print cloth\" in Zulu",
+        "questionFr": "Écris « Tissu imprimé shweshwe » en zoulou",
+        "correctAnswer": "Isishweshwe",
+        "explain": "\"Isishweshwe\" = Shweshwe print cloth.",
+        "explainFr": "« Isishweshwe » = Tissu imprimé shweshwe."
+      },
+      {
+        "id": "zu-k5a6-q19",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home: to the left.",
+        "explainFr": "La maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Ekhaya kukwesobunxele."
+        }
+      },
+      {
+        "id": "zu-k5a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhala\" mean?",
+        "questionFr": "Que veut dire « Ikhala » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Mouth",
+          "Head",
+          "Nose",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Bouche",
+          "Tête",
+          "Nez",
+          "Yeux"
+        ],
+        "explain": "\"Ikhala\" = Nose.",
+        "explainFr": "« Ikhala » = Nez."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5a-7",
+    "stageId": "zulu-stage-5",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo semakethe: the market test",
+    "titleFr": "Isivivinyo semakethe : l'épreuve du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5a7-q1",
+        "type": "multiple-choice",
+        "question": "The market test. The seller says \"Intengo yokugcina.\" What does he mean?",
+        "questionFr": "L'épreuve du marché. Le vendeur dit « Intengo yokugcina. » Que veut-il dire ?",
+        "correctAnswer": "That is my last price",
+        "options": [
+          "That is my last price",
+          "It is sold out",
+          "Come back tomorrow",
+          "It is free"
+        ],
+        "correctAnswerFr": "C'est mon dernier prix",
+        "optionsFr": [
+          "C'est mon dernier prix",
+          "C'est épuisé",
+          "Reviens demain",
+          "C'est gratuit"
+        ]
+      },
+      {
+        "id": "zu-k5a7-m1",
+        "type": "multiple-choice",
+        "question": "Gogo goes to church in her best clothes. Which day?",
+        "questionFr": "Gogo va à l'église dans ses plus beaux habits. Quel jour ?",
+        "correctAnswer": "ISonto",
+        "options": [
+          "ISonto",
+          "UMsombuluko",
+          "ULwesibili",
+          "ULwesine"
+        ]
+      },
+      {
+        "id": "zu-k5a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Zulu?",
+        "questionFr": "Comment dit-on « Mercredi » en zoulou ?",
+        "correctAnswer": "ULwesithathu",
+        "options": [
+          "ULwesithathu",
+          "ISonto",
+          "ULwesihlanu",
+          "UMsombuluko"
+        ],
+        "explain": "\"ULwesithathu\" = Wednesday.",
+        "explainFr": "« ULwesithathu » = Mercredi."
+      },
+      {
+        "id": "zu-k5a7-m3",
+        "type": "type-answer",
+        "question": "Type \"Market\" in Zulu",
+        "questionFr": "Écris « Marché » en zoulou",
+        "correctAnswer": "Imakethe",
+        "explain": "\"Imakethe\" = Market.",
+        "explainFr": "« Imakethe » = Marché."
+      },
+      {
+        "id": "zu-k5a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Married woman's wide hat\" in Zulu?",
+        "questionFr": "Comment dit-on « Large chapeau de femme mariée » en zoulou ?",
+        "correctAnswer": "Isicholo",
+        "options": [
+          "Imakethe",
+          "Ubuhlalu",
+          "Isicholo",
+          "Isishweshwe"
+        ],
+        "explain": "\"Isicholo\" = the wide red hat of a married woman.",
+        "explainFr": "« Isicholo » = le large chapeau rouge d'une femme mariée."
+      },
+      {
+        "id": "zu-k5a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Zulu?",
+        "questionFr": "Comment dit-on « Nez » en zoulou ?",
+        "correctAnswer": "Ikhala",
+        "options": [
+          "Ikhala",
+          "Indlebe",
+          "Amehlo",
+          "Umlomo"
+        ],
+        "explain": "\"Ikhala\" = Nose.",
+        "explainFr": "« Ikhala » = Nez."
+      },
+      {
+        "id": "zu-k5a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Umlomo\" mean?",
+        "questionFr": "Que veut dire « Umlomo » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Leg",
+          "Mouth",
+          "Nose"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Jambe",
+          "Bouche",
+          "Nez"
+        ],
+        "explain": "\"Umlomo\" = Mouth.",
+        "explainFr": "« Umlomo » = Bouche."
+      },
+      {
+        "id": "zu-k5a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Inkulungwane\" mean?",
+        "questionFr": "Que veut dire « Inkulungwane » ?",
+        "correctAnswer": "Thousand",
+        "options": [
+          "A little",
+          "It's not possible",
+          "I'll give you",
+          "Thousand"
+        ],
+        "correctAnswerFr": "Mille",
+        "optionsFr": [
+          "Un peu",
+          "Ce n'est pas possible",
+          "Je te donnerai",
+          "Mille"
+        ],
+        "explain": "\"Inkulungwane\" = Thousand.",
+        "explainFr": "« Inkulungwane » = Mille."
+      },
+      {
+        "id": "zu-k5a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seller\" in Zulu?",
+        "questionFr": "Comment dit-on « Vendeur » en zoulou ?",
+        "correctAnswer": "Umdayisi",
+        "options": [
+          "Isishweshwe",
+          "Isidwaba",
+          "Umdayisi",
+          "Ubuhlalu"
+        ],
+        "explain": "\"Umdayisi\" = Seller.",
+        "explainFr": "« Umdayisi » = Vendeur."
+      },
+      {
+        "id": "zu-k5a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhanda\" mean?",
+        "questionFr": "Que veut dire « Ikhanda » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Eyes",
+          "Hand",
+          "Mouth",
+          "Head"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Yeux",
+          "Main",
+          "Bouche",
+          "Tête"
+        ],
+        "explain": "\"Ikhanda\" = Head.",
+        "explainFr": "« Ikhanda » = Tête."
+      },
+      {
+        "id": "zu-k5a7-m10",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Kunabantu abaningi! Ngikhombise isandla sakho, ungalahleki.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Kunabantu abaningi! Ngikhombise isandla sakho, ungalahleki. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: give the elder your hand so you don't get lost.",
+        "explainFr": "Grande foule : donne la main à l'ancien pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "Kunabantu abaningi! Ngikhombise isandla sakho, ungalahleki.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k5a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monday\" in Zulu?",
+        "questionFr": "Comment dit-on « Lundi » en zoulou ?",
+        "correctAnswer": "UMsombuluko",
+        "options": [
+          "UMsombuluko",
+          "ULwesihlanu",
+          "ULwesibili",
+          "UMgqibelo"
+        ],
+        "explain": "\"UMsombuluko\" = Monday: the day the week unrolls.",
+        "explainFr": "« UMsombuluko » = lundi : le jour où la semaine se déroule."
+      },
+      {
+        "id": "zu-k5a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hundred\" in Zulu?",
+        "questionFr": "Comment dit-on « Cent » en zoulou ?",
+        "correctAnswer": "Ikhulu",
+        "options": [
+          "Ngizokunika",
+          "Ikhulu",
+          "Inkulungwane",
+          "Akwenzeki"
+        ],
+        "explain": "\"Ikhulu\" = Hundred.",
+        "explainFr": "« Ikhulu » = Cent."
+      },
+      {
+        "id": "zu-k5a7-m13",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa asks: \"Nginike indwangu.\"",
+        "questionFr": "Fais ce que demande Nomsa : « Nginike indwangu. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "A cloth.",
+        "explainFr": "Un tissu.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nginike indwangu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5a7-m14",
+        "type": "multiple-choice",
+        "question": "Bargaining at an open market is ...",
+        "questionFr": "Marchander au marché, c'est ...",
+        "correctAnswer": "Normal and friendly",
+        "options": [
+          "Normal and friendly",
+          "Very rude",
+          "Against the law",
+          "Only for elders"
+        ],
+        "correctAnswerFr": "Normal et amical",
+        "optionsFr": [
+          "Normal et amical",
+          "Très impoli",
+          "Interdit",
+          "Seulement pour les anciens"
+        ],
+        "explain": "At open stalls, bargaining with a smile is part of buying; shops with price tags do not bargain.",
+        "explainFr": "Aux étals, marchander en souriant fait partie de l'achat ; les boutiques avec étiquettes ne marchandent pas."
+      },
+      {
+        "id": "zu-k5a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"ULwesine\" mean?",
+        "questionFr": "Que veut dire « ULwesine » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Monday",
+          "Wednesday",
+          "Thursday",
+          "Sunday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Lundi",
+          "Mercredi",
+          "Jeudi",
+          "Dimanche"
+        ],
+        "explain": "\"ULwesine\" = Thursday.",
+        "explainFr": "« ULwesine » = Jeudi."
+      },
+      {
+        "id": "zu-k5a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Ubuhlalu\" mean?",
+        "questionFr": "Que veut dire « Ubuhlalu » ?",
+        "correctAnswer": "Beads, beadwork",
+        "options": [
+          "Shweshwe print cloth",
+          "Beads, beadwork",
+          "Seller",
+          "Pleated leather skirt"
+        ],
+        "correctAnswerFr": "Perles, perlage",
+        "optionsFr": [
+          "Tissu imprimé shweshwe",
+          "Perles, perlage",
+          "Vendeur",
+          "Jupe plissée en cuir"
+        ],
+        "explain": "\"Ubuhlalu\" = beads: Zulu beadwork colours carry messages.",
+        "explainFr": "« Ubuhlalu » = perles : les couleurs du perlage zoulou portent des messages."
+      },
+      {
+        "id": "zu-k5a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Ikhala\" mean?",
+        "questionFr": "Que veut dire « Ikhala » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Mouth",
+          "Head",
+          "Nose",
+          "Eyes"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Bouche",
+          "Tête",
+          "Nez",
+          "Yeux"
+        ],
+        "explain": "\"Ikhala\" = Nose.",
+        "explainFr": "« Ikhala » = Nez."
+      },
+      {
+        "id": "zu-k5a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thousand\" in Zulu?",
+        "questionFr": "Comment dit-on « Mille » en zoulou ?",
+        "correctAnswer": "Inkulungwane",
+        "options": [
+          "Ngizokunika",
+          "Ikhulu",
+          "Inkulungwane",
+          "Intengo yokugcina"
+        ],
+        "explain": "\"Inkulungwane\" = Thousand.",
+        "explainFr": "« Inkulungwane » = Mille."
+      },
+      {
+        "id": "zu-k5a7-q20",
+        "type": "multiple-choice",
+        "question": "Mkhulu: \"Ungumthengi ohlakaniphile!\" What are you now?",
+        "questionFr": "Mkhulu : « Ungumthengi ohlakaniphile ! » Que es-tu maintenant ?",
+        "correctAnswer": "A clever shopper",
+        "options": [
+          "A clever shopper",
+          "A guest in the market",
+          "Lost in the market",
+          "A thief in the market"
+        ],
+        "correctAnswerFr": "Un acheteur malin",
+        "optionsFr": [
+          "Un acheteur malin",
+          "Un invité au marché",
+          "Perdu au marché",
+          "Un voleur au marché"
+        ],
+        "explain": "\"Umthengi ohlakaniphile\" = a clever buyer: your new title!",
+        "explainFr": "« Umthengi ohlakaniphile » = un acheteur malin : ton nouveau titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Manje ungumthengi ohlakaniphile!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "zu-k5b-1",
+    "stageId": "zulu-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ngiyagula: I am sick",
+    "titleFr": "Ngiyagula : je suis malade",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5b1-q1",
+        "type": "multiple-choice",
+        "question": "Sipho looks pale: \"Ngiyagula.\" How is he?",
+        "questionFr": "Sipho a l'air pâle : « Ngiyagula. » Comment va-t-il ?",
+        "correctAnswer": "He is sick",
+        "options": [
+          "He is sick",
+          "He is hungry",
+          "He is happy",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il est malade",
+        "optionsFr": [
+          "Il est malade",
+          "Il a faim",
+          "Il est content",
+          "Il est en retard"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ngiyagula.",
+          "reply": "Uxolo!"
+        }
+      },
+      {
+        "id": "zu-k5b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ngiyagula\" mean?",
+        "questionFr": "Que veut dire « Ngiyagula » ?",
+        "correctAnswer": "I am sick",
+        "options": [
+          "Coughing",
+          "Fever",
+          "I am sick",
+          "Health, life"
+        ],
+        "correctAnswerFr": "Je suis malade",
+        "optionsFr": [
+          "La toux",
+          "Fièvre",
+          "Je suis malade",
+          "Santé, vie"
+        ],
+        "explain": "\"Ngiyagula\" = I am sick.",
+        "explainFr": "« Ngiyagula » = Je suis malade."
+      },
+      {
+        "id": "zu-k5b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Imfiva\" mean?",
+        "questionFr": "Que veut dire « Imfiva » ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "Fever",
+          "I am sick",
+          "Coughing",
+          "A cold, flu"
+        ],
+        "correctAnswerFr": "Fièvre",
+        "optionsFr": [
+          "Fièvre",
+          "Je suis malade",
+          "La toux",
+          "Un rhume, la grippe"
+        ],
+        "explain": "\"Imfiva\" = Fever.",
+        "explainFr": "« Imfiva » = Fièvre."
+      },
+      {
+        "id": "zu-k5b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Umkhuhlane\" mean?",
+        "questionFr": "Que veut dire « Umkhuhlane » ?",
+        "correctAnswer": "A cold, flu",
+        "options": [
+          "A cold, flu",
+          "Sick person, patient",
+          "Coughing",
+          "I am sick"
+        ],
+        "correctAnswerFr": "Un rhume, la grippe",
+        "optionsFr": [
+          "Un rhume, la grippe",
+          "Malade, patient",
+          "La toux",
+          "Je suis malade"
+        ],
+        "explain": "\"Umkhuhlane\" = A cold, flu.",
+        "explainFr": "« Umkhuhlane » = Un rhume, la grippe."
+      },
+      {
+        "id": "zu-k5b1-q5",
+        "type": "multiple-choice",
+        "question": "What do you say to Sipho?",
+        "questionFr": "Que dis-tu à Sipho ?",
+        "correctAnswer": "Uxolo kakhulu!",
+        "options": [
+          "Uxolo kakhulu!",
+          "Halala!",
+          "Ngena!",
+          "Sala kahle!"
+        ],
+        "explain": "\"Uxolo\" = sorry: for someone who is sick too.",
+        "explainFr": "« Uxolo » = désolé : aussi pour un malade."
+      },
+      {
+        "id": "zu-k5b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ukukhwehlela\" mean?",
+        "questionFr": "Que veut dire « Ukukhwehlela » ?",
+        "correctAnswer": "Coughing",
+        "options": [
+          "Sick person, patient",
+          "Coughing",
+          "Fever",
+          "I am sick"
+        ],
+        "correctAnswerFr": "La toux",
+        "optionsFr": [
+          "Malade, patient",
+          "La toux",
+          "Fièvre",
+          "Je suis malade"
+        ],
+        "explain": "\"Ukukhwehlela\" = Coughing.",
+        "explainFr": "« Ukukhwehlela » = La toux."
+      },
+      {
+        "id": "zu-k5b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Isiguli\" mean?",
+        "questionFr": "Que veut dire « Isiguli » ?",
+        "correctAnswer": "Sick person, patient",
+        "options": [
+          "A cold, flu",
+          "I am sick",
+          "Sick person, patient",
+          "Coughing"
+        ],
+        "correctAnswerFr": "Malade, patient",
+        "optionsFr": [
+          "Un rhume, la grippe",
+          "Je suis malade",
+          "Malade, patient",
+          "La toux"
+        ],
+        "explain": "\"Isiguli\" = Sick person, patient.",
+        "explainFr": "« Isiguli » = Malade, patient."
+      },
+      {
+        "id": "zu-k5b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Impilo\" mean?",
+        "questionFr": "Que veut dire « Impilo » ?",
+        "correctAnswer": "Health, life",
+        "options": [
+          "Health, life",
+          "I am sick",
+          "Sick person, patient",
+          "A cold, flu"
+        ],
+        "correctAnswerFr": "Santé, vie",
+        "optionsFr": [
+          "Santé, vie",
+          "Je suis malade",
+          "Malade, patient",
+          "Un rhume, la grippe"
+        ],
+        "explain": "\"Impilo\" = health AND life: from phila = live, be well (ngiyaphila).",
+        "explainFr": "« Impilo » = santé ET vie : de phila = vivre, aller bien (ngiyaphila)."
+      },
+      {
+        "id": "zu-k5b1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Thinta ikhanda lakho: liyashisa?\"",
+        "questionFr": "Fais ce que dit Nomsa : « Thinta ikhanda lakho: liyashisa? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot head can mean imfiva (fever).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Une tête chaude peut vouloir dire imfiva (fièvre).",
+        "act": {
+          "scene": "body",
+          "line": "Thinta ikhanda lakho: liyashisa?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health, life\" in Zulu?",
+        "questionFr": "Comment dit-on « Santé, vie » en zoulou ?",
+        "correctAnswer": "Impilo",
+        "options": [
+          "Ngiyagula",
+          "Isiguli",
+          "Impilo",
+          "Imfiva"
+        ],
+        "explain": "\"Impilo\" = health AND life: from phila = live, be well (ngiyaphila).",
+        "explainFr": "« Impilo » = santé ET vie : de phila = vivre, aller bien (ngiyaphila)."
+      },
+      {
+        "id": "zu-k5b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sick person, patient\" in Zulu?",
+        "questionFr": "Comment dit-on « Malade, patient » en zoulou ?",
+        "correctAnswer": "Isiguli",
+        "options": [
+          "Isiguli",
+          "Umkhuhlane",
+          "Ngiyagula",
+          "Ukukhwehlela"
+        ],
+        "explain": "\"Isiguli\" = Sick person, patient.",
+        "explainFr": "« Isiguli » = Malade, patient."
+      },
+      {
+        "id": "zu-k5b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fever\" in Zulu?",
+        "questionFr": "Comment dit-on « Fièvre » en zoulou ?",
+        "correctAnswer": "Imfiva",
+        "options": [
+          "Umkhuhlane",
+          "Ngiyagula",
+          "Imfiva",
+          "Isiguli"
+        ],
+        "explain": "\"Imfiva\" = Fever.",
+        "explainFr": "« Imfiva » = Fièvre."
+      },
+      {
+        "id": "zu-k5b1-q13",
+        "type": "multiple-choice",
+        "question": "Nomsa coughs and sneezes. She has ...",
+        "questionFr": "Nomsa tousse et éternue. Elle a ...",
+        "correctAnswer": "Umkhuhlane",
+        "options": [
+          "Umkhuhlane",
+          "Impilo",
+          "Injabulo",
+          "Imali"
+        ]
+      },
+      {
+        "id": "zu-k5b1-q14",
+        "type": "type-answer",
+        "question": "Type \"A cold, flu\" in Zulu",
+        "questionFr": "Écris « Un rhume, la grippe » en zoulou",
+        "correctAnswer": "Umkhuhlane",
+        "explain": "\"Umkhuhlane\" = A cold, flu.",
+        "explainFr": "« Umkhuhlane » = Un rhume, la grippe."
+      },
+      {
+        "id": "zu-k5b1-q15",
+        "type": "type-answer",
+        "question": "Type \"Fever\" in Zulu",
+        "questionFr": "Écris « Fièvre » en zoulou",
+        "correctAnswer": "Imfiva",
+        "explain": "\"Imfiva\" = Fever.",
+        "explainFr": "« Imfiva » = Fièvre."
+      },
+      {
+        "id": "zu-k5b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"A cold, flu\" in Zulu?",
+        "questionFr": "Comment dit-on « Un rhume, la grippe » en zoulou ?",
+        "correctAnswer": "Umkhuhlane",
+        "options": [
+          "Isiguli",
+          "Ngiyagula",
+          "Ukukhwehlela",
+          "Umkhuhlane"
+        ],
+        "explain": "\"Umkhuhlane\" = A cold, flu.",
+        "explainFr": "« Umkhuhlane » = Un rhume, la grippe."
+      },
+      {
+        "id": "zu-k5b1-q17",
+        "type": "type-answer",
+        "question": "Tell Nomsa: I am sick.",
+        "questionFr": "Dis à Nomsa : je suis malade.",
+        "correctAnswer": "Ngiyagula"
+      },
+      {
+        "id": "zu-k5b1-q18",
+        "type": "type-answer",
+        "question": "Type \"I am sick\" in Zulu",
+        "questionFr": "Écris « Je suis malade » en zoulou",
+        "correctAnswer": "Ngiyagula",
+        "explain": "\"Ngiyagula\" = I am sick.",
+        "explainFr": "« Ngiyagula » = Je suis malade."
+      },
+      {
+        "id": "zu-k5b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am sick\" in Zulu?",
+        "questionFr": "Comment dit-on « Je suis malade » en zoulou ?",
+        "correctAnswer": "Ngiyagula",
+        "options": [
+          "Imfiva",
+          "Impilo",
+          "Ngiyagula",
+          "Umkhuhlane"
+        ],
+        "explain": "\"Ngiyagula\" = I am sick.",
+        "explainFr": "« Ngiyagula » = Je suis malade."
+      },
+      {
+        "id": "zu-k5b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Coughing\" in Zulu?",
+        "questionFr": "Comment dit-on « La toux » en zoulou ?",
+        "correctAnswer": "Ukukhwehlela",
+        "options": [
+          "Impilo",
+          "Ukukhwehlela",
+          "Umkhuhlane",
+          "Isiguli"
+        ],
+        "explain": "\"Ukukhwehlela\" = Coughing.",
+        "explainFr": "« Ukukhwehlela » = La toux."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5b-2",
+    "stageId": "zulu-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Kubuhlungu kuphi? Where does it hurt?",
+    "titleFr": "Kubuhlungu kuphi ? Où as-tu mal ?",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5b2-q1",
+        "type": "multiple-choice",
+        "question": "Nomsa asks \"Kubuhlungu kuphi?\" What does she want to know?",
+        "questionFr": "Nomsa demande « Kubuhlungu kuphi ? » Que veut-elle savoir ?",
+        "correctAnswer": "Where it hurts",
+        "options": [
+          "Where it hurts",
+          "What you ate",
+          "When you slept",
+          "Who you are"
+        ],
+        "correctAnswerFr": "Où ça fait mal",
+        "optionsFr": [
+          "Où ça fait mal",
+          "Ce que tu as mangé",
+          "Quand tu as dormi",
+          "Qui tu es"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Uxolo! Kubuhlungu kuphi?"
+        }
+      },
+      {
+        "id": "zu-k5b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ngiphethwe yikhanda\" mean?",
+        "questionFr": "Que veut dire « Ngiphethwe yikhanda » ?",
+        "correctAnswer": "I have a headache",
+        "options": [
+          "Where?",
+          "I have a headache",
+          "Here",
+          "Tooth"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "Où ?",
+          "J'ai mal à la tête",
+          "Ici",
+          "Dent"
+        ],
+        "explain": "\"Ngiphethwe yikhanda\" = I am held by the head: a headache.",
+        "explainFr": "« Ngiphethwe yikhanda » = la tête me tient : mal de tête."
+      },
+      {
+        "id": "zu-k5b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Isisu\" mean?",
+        "questionFr": "Que veut dire « Isisu » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "I have a headache",
+          "It hurts",
+          "Where?",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Ça fait mal",
+          "Où ?",
+          "Ventre"
+        ],
+        "explain": "\"Isisu\" = Belly.",
+        "explainFr": "« Isisu » = Ventre."
+      },
+      {
+        "id": "zu-k5b2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Ikhanda libuhlungu? Lithinte.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Ikhanda libuhlungu? Lithinte. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Ikhanda libuhlungu\" = the head hurts. Lithinte = touch it.",
+        "explainFr": "« Ikhanda libuhlungu » = la tête fait mal. Lithinte = touche-la.",
+        "act": {
+          "scene": "body",
+          "line": "Ikhanda libuhlungu? Lithinte.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5b2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Izinyo\" mean?",
+        "questionFr": "Que veut dire « Izinyo » ?",
+        "correctAnswer": "Tooth",
+        "options": [
+          "Belly",
+          "Tooth",
+          "Where?",
+          "I have a headache"
+        ],
+        "correctAnswerFr": "Dent",
+        "optionsFr": [
+          "Ventre",
+          "Dent",
+          "Où ?",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Izinyo\" = Tooth.",
+        "explainFr": "« Izinyo » = Dent."
+      },
+      {
+        "id": "zu-k5b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kubuhlungu\" mean?",
+        "questionFr": "Que veut dire « Kubuhlungu » ?",
+        "correctAnswer": "It hurts",
+        "options": [
+          "Tooth",
+          "It hurts",
+          "Belly",
+          "I have a headache"
+        ],
+        "correctAnswerFr": "Ça fait mal",
+        "optionsFr": [
+          "Dent",
+          "Ça fait mal",
+          "Ventre",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Kubuhlungu\" = It hurts.",
+        "explainFr": "« Kubuhlungu » = Ça fait mal."
+      },
+      {
+        "id": "zu-k5b2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Isisu sibuhlungu? Ngikhombise.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Isisu sibuhlungu? Ngikhombise. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Isisu\" = belly.",
+        "explainFr": "« Isisu » = ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Isisu sibuhlungu? Ngikhombise.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kuphi?\" mean?",
+        "questionFr": "Que veut dire « Kuphi? » ?",
+        "correctAnswer": "Where?",
+        "options": [
+          "Belly",
+          "It hurts",
+          "Where?",
+          "Here"
+        ],
+        "correctAnswerFr": "Où ?",
+        "optionsFr": [
+          "Ventre",
+          "Ça fait mal",
+          "Où ?",
+          "Ici"
+        ],
+        "explain": "\"Kuphi?\" = Where?",
+        "explainFr": "« Kuphi? » = Où ?"
+      },
+      {
+        "id": "zu-k5b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Lapha\" mean?",
+        "questionFr": "Que veut dire « Lapha » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Here",
+          "Where?",
+          "Belly",
+          "I have a headache"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Ici",
+          "Où ?",
+          "Ventre",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Lapha\" = Here.",
+        "explainFr": "« Lapha » = Ici."
+      },
+      {
+        "id": "zu-k5b2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Sipho says: \"Umlenze ubuhlungu? Wuthinte.\"",
+        "questionFr": "Fais ce que dit Sipho : « Umlenze ubuhlungu? Wuthinte. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "Sipho fell: does your leg hurt?",
+        "explainFr": "Sipho est tombé : ta jambe fait mal ?",
+        "act": {
+          "scene": "body",
+          "line": "Umlenze ubuhlungu? Wuthinte.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "zu-k5b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Zulu?",
+        "questionFr": "Comment dit-on « Ici » en zoulou ?",
+        "correctAnswer": "Lapha",
+        "options": [
+          "Izinyo",
+          "Isisu",
+          "Lapha",
+          "Kuphi?"
+        ],
+        "explain": "\"Lapha\" = Here.",
+        "explainFr": "« Lapha » = Ici."
+      },
+      {
+        "id": "zu-k5b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Belly\" in Zulu",
+        "questionFr": "Écris « Ventre » en zoulou",
+        "correctAnswer": "Isisu",
+        "explain": "\"Isisu\" = Belly.",
+        "explainFr": "« Isisu » = Ventre."
+      },
+      {
+        "id": "zu-k5b2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Indlebe ibuhlungu? Yithinte.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Indlebe ibuhlungu? Yithinte. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "Earache?",
+        "explainFr": "Mal à l'oreille ?",
+        "act": {
+          "scene": "body",
+          "line": "Indlebe ibuhlungu? Yithinte.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k5b2-q14",
+        "type": "type-answer",
+        "question": "Type \"I have a headache\" in Zulu",
+        "questionFr": "Écris « J'ai mal à la tête » en zoulou",
+        "correctAnswer": "Ngiphethwe yikhanda",
+        "explain": "\"Ngiphethwe yikhanda\" = I am held by the head: a headache.",
+        "explainFr": "« Ngiphethwe yikhanda » = la tête me tient : mal de tête."
+      },
+      {
+        "id": "zu-k5b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It hurts\" in Zulu?",
+        "questionFr": "Comment dit-on « Ça fait mal » en zoulou ?",
+        "correctAnswer": "Kubuhlungu",
+        "options": [
+          "Kuphi?",
+          "Lapha",
+          "Isisu",
+          "Kubuhlungu"
+        ],
+        "explain": "\"Kubuhlungu\" = It hurts.",
+        "explainFr": "« Kubuhlungu » = Ça fait mal."
+      },
+      {
+        "id": "zu-k5b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where?\" in Zulu?",
+        "questionFr": "Comment dit-on « Où ? » en zoulou ?",
+        "correctAnswer": "Kuphi?",
+        "options": [
+          "Lapha",
+          "Kuphi?",
+          "Izinyo",
+          "Ngiphethwe yikhanda"
+        ],
+        "explain": "\"Kuphi?\" = Where?",
+        "explainFr": "« Kuphi? » = Où ?"
+      },
+      {
+        "id": "zu-k5b2-q17",
+        "type": "multiple-choice",
+        "question": "Themba holds his cheek: \"Izinyo libuhlungu!\" What hurts?",
+        "questionFr": "Themba se tient la joue : « Izinyo libuhlungu ! » Qu'est-ce qui fait mal ?",
+        "correctAnswer": "A tooth",
+        "options": [
+          "A tooth",
+          "His leg",
+          "His ear",
+          "His belly"
+        ],
+        "correctAnswerFr": "Une dent",
+        "optionsFr": [
+          "Une dent",
+          "Sa jambe",
+          "Son oreille",
+          "Son ventre"
+        ]
+      },
+      {
+        "id": "zu-k5b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Zulu?",
+        "questionFr": "Comment dit-on « Ventre » en zoulou ?",
+        "correctAnswer": "Isisu",
+        "options": [
+          "Ngiphethwe yikhanda",
+          "Kuphi?",
+          "Isisu",
+          "Kubuhlungu"
+        ],
+        "explain": "\"Isisu\" = Belly.",
+        "explainFr": "« Isisu » = Ventre."
+      },
+      {
+        "id": "zu-k5b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tooth\" in Zulu?",
+        "questionFr": "Comment dit-on « Dent » en zoulou ?",
+        "correctAnswer": "Izinyo",
+        "options": [
+          "Izinyo",
+          "Isisu",
+          "Lapha",
+          "Ngiphethwe yikhanda"
+        ],
+        "explain": "\"Izinyo\" = Tooth.",
+        "explainFr": "« Izinyo » = Dent."
+      },
+      {
+        "id": "zu-k5b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have a headache\" in Zulu?",
+        "questionFr": "Comment dit-on « J'ai mal à la tête » en zoulou ?",
+        "correctAnswer": "Ngiphethwe yikhanda",
+        "options": [
+          "Kubuhlungu",
+          "Kuphi?",
+          "Ngiphethwe yikhanda",
+          "Isisu"
+        ],
+        "explain": "\"Ngiphethwe yikhanda\" = I am held by the head: a headache.",
+        "explainFr": "« Ngiphethwe yikhanda » = la tête me tient : mal de tête."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5b-3",
+    "stageId": "zulu-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Esibhedlela: at the hospital",
+    "titleFr": "Esibhedlela : à l'hôpital",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5b3-q1",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The hospital is on the right.",
+        "explainFr": "L'hôpital est à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Isibhedlela sikwesokudla."
+        }
+      },
+      {
+        "id": "zu-k5b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Isibhedlela\" mean?",
+        "questionFr": "Que veut dire « Isibhedlela » ?",
+        "correctAnswer": "Hospital",
+        "options": [
+          "Nurse",
+          "Hospital",
+          "Medicine; tree",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Hôpital",
+        "optionsFr": [
+          "Infirmier",
+          "Hôpital",
+          "Médicament ; arbre",
+          "Médecin"
+        ],
+        "explain": "\"Isibhedlela\" = Hospital.",
+        "explainFr": "« Isibhedlela » = Hôpital."
+      },
+      {
+        "id": "zu-k5b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Udokotela\" mean?",
+        "questionFr": "Que veut dire « Udokotela » ?",
+        "correctAnswer": "Doctor",
+        "options": [
+          "Rest",
+          "Drink",
+          "Medicine; tree",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Médecin",
+        "optionsFr": [
+          "Repose-toi",
+          "Boire",
+          "Médicament ; arbre",
+          "Médecin"
+        ],
+        "explain": "\"Udokotela\" = Doctor.",
+        "explainFr": "« Udokotela » = Médecin."
+      },
+      {
+        "id": "zu-k5b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Umuthi\" mean?",
+        "questionFr": "Que veut dire « Umuthi » ?",
+        "correctAnswer": "Medicine; tree",
+        "options": [
+          "Hospital",
+          "Rest",
+          "Medicine; tree",
+          "Drink"
+        ],
+        "correctAnswerFr": "Médicament ; arbre",
+        "optionsFr": [
+          "Hôpital",
+          "Repose-toi",
+          "Médicament ; arbre",
+          "Boire"
+        ],
+        "explain": "\"Umuthi\" = medicine, and also tree (medicine first came from plants).",
+        "explainFr": "« Umuthi » = médicament, et aussi arbre (les remèdes venaient des plantes)."
+      },
+      {
+        "id": "zu-k5b3-q5",
+        "type": "multiple-choice",
+        "question": "The doctor says \"Phuza lo muthi kathathu ngosuku.\" How often?",
+        "questionFr": "Le médecin dit « Phuza lo muthi kathathu ngosuku. » Combien de fois ?",
+        "correctAnswer": "Three times a day",
+        "options": [
+          "Three times a day",
+          "Once a week",
+          "Every hour",
+          "Never"
+        ],
+        "correctAnswerFr": "Trois fois par jour",
+        "optionsFr": [
+          "Trois fois par jour",
+          "Une fois par semaine",
+          "Chaque heure",
+          "Jamais"
+        ],
+        "explain": "\"Kathathu\" = three times, \"ngosuku\" = per day.",
+        "explainFr": "« Kathathu » = trois fois, « ngosuku » = par jour."
+      },
+      {
+        "id": "zu-k5b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Unesi\" mean?",
+        "questionFr": "Que veut dire « Unesi » ?",
+        "correctAnswer": "Nurse",
+        "options": [
+          "Medicine; tree",
+          "Nurse",
+          "Drink",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Infirmier",
+        "optionsFr": [
+          "Médicament ; arbre",
+          "Infirmier",
+          "Boire",
+          "Médecin"
+        ],
+        "explain": "\"Unesi\" = Nurse.",
+        "explainFr": "« Unesi » = Infirmier."
+      },
+      {
+        "id": "zu-k5b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Phumula\" mean?",
+        "questionFr": "Que veut dire « Phumula » ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Doctor",
+          "Rest",
+          "Drink",
+          "Medicine; tree"
+        ],
+        "correctAnswerFr": "Repose-toi",
+        "optionsFr": [
+          "Médecin",
+          "Repose-toi",
+          "Boire",
+          "Médicament ; arbre"
+        ],
+        "explain": "\"Phumula\" = Rest.",
+        "explainFr": "« Phumula » = Repose-toi."
+      },
+      {
+        "id": "zu-k5b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Phuza\" mean?",
+        "questionFr": "Que veut dire « Phuza » ?",
+        "correctAnswer": "Drink",
+        "options": [
+          "Drink",
+          "Rest",
+          "Hospital",
+          "Nurse"
+        ],
+        "correctAnswerFr": "Boire",
+        "optionsFr": [
+          "Boire",
+          "Repose-toi",
+          "Hôpital",
+          "Infirmier"
+        ],
+        "explain": "\"Phuza\" = Drink.",
+        "explainFr": "« Phuza » = Boire."
+      },
+      {
+        "id": "zu-k5b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Phuza amanzi amaningi. Letha amanzi.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Phuza amanzi amaningi. Letha amanzi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Bring the kola"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Apporte la kola"
+        ],
+        "explain": "\"Amanzi amaningi\" = a lot of water.",
+        "explainFr": "« Amanzi amaningi » = beaucoup d'eau.",
+        "act": {
+          "scene": "obi",
+          "line": "Phuza amanzi amaningi. Letha amanzi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5b3-q10",
+        "type": "type-answer",
+        "question": "Type \"Hospital\" in Zulu",
+        "questionFr": "Écris « Hôpital » en zoulou",
+        "correctAnswer": "Isibhedlela",
+        "explain": "\"Isibhedlela\" = Hospital.",
+        "explainFr": "« Isibhedlela » = Hôpital."
+      },
+      {
+        "id": "zu-k5b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital\" in Zulu?",
+        "questionFr": "Comment dit-on « Hôpital » en zoulou ?",
+        "correctAnswer": "Isibhedlela",
+        "options": [
+          "Umuthi",
+          "Unesi",
+          "Isibhedlela",
+          "Udokotela"
+        ],
+        "explain": "\"Isibhedlela\" = Hospital.",
+        "explainFr": "« Isibhedlela » = Hôpital."
+      },
+      {
+        "id": "zu-k5b3-q12",
+        "type": "type-answer",
+        "question": "Type \"Doctor\" in Zulu",
+        "questionFr": "Écris « Médecin » en zoulou",
+        "correctAnswer": "Udokotela",
+        "explain": "\"Udokotela\" = Doctor.",
+        "explainFr": "« Udokotela » = Médecin."
+      },
+      {
+        "id": "zu-k5b3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Phumula. Hlala phansi.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Phumula. Hlala phansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Rest: sit down.",
+        "explainFr": "Repose-toi : assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Phumula. Hlala phansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k5b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nurse\" in Zulu?",
+        "questionFr": "Comment dit-on « Infirmier » en zoulou ?",
+        "correctAnswer": "Unesi",
+        "options": [
+          "Udokotela",
+          "Phumula",
+          "Phuza",
+          "Unesi"
+        ],
+        "explain": "\"Unesi\" = Nurse.",
+        "explainFr": "« Unesi » = Infirmier."
+      },
+      {
+        "id": "zu-k5b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Zulu?",
+        "questionFr": "Comment dit-on « Médecin » en zoulou ?",
+        "correctAnswer": "Udokotela",
+        "options": [
+          "Phuza",
+          "Phumula",
+          "Umuthi",
+          "Udokotela"
+        ],
+        "explain": "\"Udokotela\" = Doctor.",
+        "explainFr": "« Udokotela » = Médecin."
+      },
+      {
+        "id": "zu-k5b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest\" in Zulu?",
+        "questionFr": "Comment dit-on « Repose-toi » en zoulou ?",
+        "correctAnswer": "Phumula",
+        "options": [
+          "Umuthi",
+          "Isibhedlela",
+          "Unesi",
+          "Phumula"
+        ],
+        "explain": "\"Phumula\" = Rest.",
+        "explainFr": "« Phumula » = Repose-toi."
+      },
+      {
+        "id": "zu-k5b3-q17",
+        "type": "multiple-choice",
+        "question": "Who helps the doctor at the hospital?",
+        "questionFr": "Qui aide le médecin à l'hôpital ?",
+        "correctAnswer": "Unesi",
+        "options": [
+          "Unesi",
+          "Uthisha",
+          "Umdayisi",
+          "Ikhasimende"
+        ]
+      },
+      {
+        "id": "zu-k5b3-q18",
+        "type": "type-answer",
+        "question": "Type \"Medicine; tree\" in Zulu",
+        "questionFr": "Écris « Médicament ; arbre » en zoulou",
+        "correctAnswer": "Umuthi",
+        "explain": "\"Umuthi\" = medicine, and also tree (medicine first came from plants).",
+        "explainFr": "« Umuthi » = médicament, et aussi arbre (les remèdes venaient des plantes)."
+      },
+      {
+        "id": "zu-k5b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drink\" in Zulu?",
+        "questionFr": "Comment dit-on « Boire » en zoulou ?",
+        "correctAnswer": "Phuza",
+        "options": [
+          "Phumula",
+          "Udokotela",
+          "Isibhedlela",
+          "Phuza"
+        ],
+        "explain": "\"Phuza\" = Drink.",
+        "explainFr": "« Phuza » = Boire."
+      },
+      {
+        "id": "zu-k5b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine; tree\" in Zulu?",
+        "questionFr": "Comment dit-on « Médicament ; arbre » en zoulou ?",
+        "correctAnswer": "Umuthi",
+        "options": [
+          "Umuthi",
+          "Unesi",
+          "Phuza",
+          "Phumula"
+        ],
+        "explain": "\"Umuthi\" = medicine, and also tree (medicine first came from plants).",
+        "explainFr": "« Umuthi » = médicament, et aussi arbre (les remèdes venaient des plantes)."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5b-4",
+    "stageId": "zulu-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ululame masinyane: get well soon",
+    "titleFr": "Ululame masinyane : guéris vite",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5b4-q1",
+        "type": "multiple-choice",
+        "question": "Sipho is sick at home. What do you say when you leave?",
+        "questionFr": "Sipho est malade à la maison. Que dis-tu en partant ?",
+        "correctAnswer": "Ululame masinyane!",
+        "options": [
+          "Ululame masinyane!",
+          "Halala!",
+          "Lala kahle!",
+          "Ngena!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ngiyabonga ngokuza.",
+          "reply": "Ululame masinyane!"
+        }
+      },
+      {
+        "id": "zu-k5b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ululame masinyane\" mean?",
+        "questionFr": "Que veut dire « Ululame masinyane » ?",
+        "correctAnswer": "Get well soon",
+        "options": [
+          "Soon, quickly",
+          "You are well",
+          "Better",
+          "Get well soon"
+        ],
+        "correctAnswerFr": "Guéris vite",
+        "optionsFr": [
+          "Bientôt, vite",
+          "Tu vas bien",
+          "Mieux",
+          "Guéris vite"
+        ],
+        "explain": "\"Ululame\" = may you get better, \"masinyane\" = soon.",
+        "explainFr": "« Ululame » = que tu guérisses, « masinyane » = vite."
+      },
+      {
+        "id": "zu-k5b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sengiphilile\" mean?",
+        "questionFr": "Que veut dire « Sengiphilile » ?",
+        "correctAnswer": "I am better now",
+        "options": [
+          "May God help you",
+          "Soon, quickly",
+          "I am better now",
+          "Get well soon"
+        ],
+        "correctAnswerFr": "Je vais mieux",
+        "optionsFr": [
+          "Que Dieu t'aide",
+          "Bientôt, vite",
+          "Je vais mieux",
+          "Guéris vite"
+        ],
+        "explain": "\"Sengiphilile\" = I am better now.",
+        "explainFr": "« Sengiphilile » = Je vais mieux."
+      },
+      {
+        "id": "zu-k5b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"UNkulunkulu akusize\" mean?",
+        "questionFr": "Que veut dire « UNkulunkulu akusize » ?",
+        "correctAnswer": "May God help you",
+        "options": [
+          "Better",
+          "I am better now",
+          "May God help you",
+          "Soon, quickly"
+        ],
+        "correctAnswerFr": "Que Dieu t'aide",
+        "optionsFr": [
+          "Mieux",
+          "Je vais mieux",
+          "Que Dieu t'aide",
+          "Bientôt, vite"
+        ],
+        "explain": "\"UNkulunkulu akusize\" = May God help you.",
+        "explainFr": "« UNkulunkulu akusize » = Que Dieu t'aide."
+      },
+      {
+        "id": "zu-k5b4-q5",
+        "type": "multiple-choice",
+        "question": "Mkhulu says \"UNkulunkulu akusize.\" What does he wish?",
+        "questionFr": "Mkhulu dit « UNkulunkulu akusize. » Que souhaite-t-il ?",
+        "correctAnswer": "That God helps you",
+        "options": [
+          "That God helps you",
+          "That you go home",
+          "That you eat",
+          "That you sleep"
+        ],
+        "correctAnswerFr": "Que Dieu t'aide",
+        "optionsFr": [
+          "Que Dieu t'aide",
+          "Que tu rentres",
+          "Que tu manges",
+          "Que tu dormes"
+        ]
+      },
+      {
+        "id": "zu-k5b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Uphilile\" mean?",
+        "questionFr": "Que veut dire « Uphilile » ?",
+        "correctAnswer": "You are well",
+        "options": [
+          "Get well soon",
+          "May God help you",
+          "I am better now",
+          "You are well"
+        ],
+        "correctAnswerFr": "Tu vas bien",
+        "optionsFr": [
+          "Guéris vite",
+          "Que Dieu t'aide",
+          "Je vais mieux",
+          "Tu vas bien"
+        ],
+        "explain": "\"Uphilile\" = You are well.",
+        "explainFr": "« Uphilile » = Tu vas bien."
+      },
+      {
+        "id": "zu-k5b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kangcono\" mean?",
+        "questionFr": "Que veut dire « Kangcono » ?",
+        "correctAnswer": "Better",
+        "options": [
+          "May God help you",
+          "Soon, quickly",
+          "Get well soon",
+          "Better"
+        ],
+        "correctAnswerFr": "Mieux",
+        "optionsFr": [
+          "Que Dieu t'aide",
+          "Bientôt, vite",
+          "Guéris vite",
+          "Mieux"
+        ],
+        "explain": "\"Kangcono\" = Better.",
+        "explainFr": "« Kangcono » = Mieux."
+      },
+      {
+        "id": "zu-k5b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Masinyane\" mean?",
+        "questionFr": "Que veut dire « Masinyane » ?",
+        "correctAnswer": "Soon, quickly",
+        "options": [
+          "Soon, quickly",
+          "Better",
+          "I am better now",
+          "May God help you"
+        ],
+        "correctAnswerFr": "Bientôt, vite",
+        "optionsFr": [
+          "Bientôt, vite",
+          "Mieux",
+          "Je vais mieux",
+          "Que Dieu t'aide"
+        ],
+        "explain": "\"Masinyane\" = Soon, quickly.",
+        "explainFr": "« Masinyane » = Bientôt, vite."
+      },
+      {
+        "id": "zu-k5b4-q9",
+        "type": "multiple-choice",
+        "question": "Sipho comes back: \"Sengiphilile!\" How is he?",
+        "questionFr": "Sipho revient : « Sengiphilile ! » Comment va-t-il ?",
+        "correctAnswer": "Better now",
+        "options": [
+          "Better now",
+          "Still sick",
+          "Very tired",
+          "Hungry"
+        ],
+        "correctAnswerFr": "Guéri",
+        "optionsFr": [
+          "Guéri",
+          "Toujours malade",
+          "Très fatigué",
+          "Affamé"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Sengiphilile! Ngizizwa kangcono.",
+          "wave": true,
+          "reply": "Halala!"
+        }
+      },
+      {
+        "id": "zu-k5b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am better now\" in Zulu?",
+        "questionFr": "Comment dit-on « Je vais mieux » en zoulou ?",
+        "correctAnswer": "Sengiphilile",
+        "options": [
+          "Ululame masinyane",
+          "Sengiphilile",
+          "Kangcono",
+          "Uphilile"
+        ],
+        "explain": "\"Sengiphilile\" = I am better now.",
+        "explainFr": "« Sengiphilile » = Je vais mieux."
+      },
+      {
+        "id": "zu-k5b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Better\" in Zulu?",
+        "questionFr": "Comment dit-on « Mieux » en zoulou ?",
+        "correctAnswer": "Kangcono",
+        "options": [
+          "Masinyane",
+          "UNkulunkulu akusize",
+          "Kangcono",
+          "Uphilile"
+        ],
+        "explain": "\"Kangcono\" = Better.",
+        "explainFr": "« Kangcono » = Mieux."
+      },
+      {
+        "id": "zu-k5b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get well soon\" in Zulu?",
+        "questionFr": "Comment dit-on « Guéris vite » en zoulou ?",
+        "correctAnswer": "Ululame masinyane",
+        "options": [
+          "Ululame masinyane",
+          "Masinyane",
+          "UNkulunkulu akusize",
+          "Uphilile"
+        ],
+        "explain": "\"Ululame\" = may you get better, \"masinyane\" = soon.",
+        "explainFr": "« Ululame » = que tu guérisses, « masinyane » = vite."
+      },
+      {
+        "id": "zu-k5b4-q13",
+        "type": "multiple-choice",
+        "question": "Why do Zulu people greet with \"Ngiyaphila\" (I am alive, well)?",
+        "questionFr": "Pourquoi les Zoulous répondent-ils « Ngiyaphila » (je vis, je vais bien) ?",
+        "correctAnswer": "Health and life are the same word",
+        "options": [
+          "Health and life are the same word",
+          "It means I am rich",
+          "It is a joke",
+          "It means goodbye"
+        ],
+        "correctAnswerFr": "Santé et vie sont le même mot",
+        "optionsFr": [
+          "Santé et vie sont le même mot",
+          "Ça veut dire je suis riche",
+          "C'est une blague",
+          "Ça veut dire au revoir"
+        ],
+        "explain": "Phila = live, be well; impilo = life and health. To be well IS to be alive.",
+        "explainFr": "Phila = vivre, aller bien ; impilo = vie et santé."
+      },
+      {
+        "id": "zu-k5b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"May God help you\" in Zulu?",
+        "questionFr": "Comment dit-on « Que Dieu t'aide » en zoulou ?",
+        "correctAnswer": "UNkulunkulu akusize",
+        "options": [
+          "UNkulunkulu akusize",
+          "Kangcono",
+          "Sengiphilile",
+          "Masinyane"
+        ],
+        "explain": "\"UNkulunkulu akusize\" = May God help you.",
+        "explainFr": "« UNkulunkulu akusize » = Que Dieu t'aide."
+      },
+      {
+        "id": "zu-k5b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"You are well\" in Zulu?",
+        "questionFr": "Comment dit-on « Tu vas bien » en zoulou ?",
+        "correctAnswer": "Uphilile",
+        "options": [
+          "Uphilile",
+          "Kangcono",
+          "UNkulunkulu akusize",
+          "Ululame masinyane"
+        ],
+        "explain": "\"Uphilile\" = You are well.",
+        "explainFr": "« Uphilile » = Tu vas bien."
+      },
+      {
+        "id": "zu-k5b4-q16",
+        "type": "type-answer",
+        "question": "Type \"May God help you\" in Zulu",
+        "questionFr": "Écris « Que Dieu t'aide » en zoulou",
+        "correctAnswer": "UNkulunkulu akusize",
+        "explain": "\"UNkulunkulu akusize\" = May God help you.",
+        "explainFr": "« UNkulunkulu akusize » = Que Dieu t'aide."
+      },
+      {
+        "id": "zu-k5b4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"Uphilile! Gida!\"",
+        "questionFr": "Fais ce que dit Themba : « Uphilile! Gida! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Themba is happy you are better: dance!",
+        "explainFr": "Themba est content que tu ailles mieux : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Uphilile! Gida!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "zu-k5b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soon, quickly\" in Zulu?",
+        "questionFr": "Comment dit-on « Bientôt, vite » en zoulou ?",
+        "correctAnswer": "Masinyane",
+        "options": [
+          "Sengiphilile",
+          "Masinyane",
+          "UNkulunkulu akusize",
+          "Kangcono"
+        ],
+        "explain": "\"Masinyane\" = Soon, quickly.",
+        "explainFr": "« Masinyane » = Bientôt, vite."
+      },
+      {
+        "id": "zu-k5b4-q19",
+        "type": "type-answer",
+        "question": "Type \"I am better now\" in Zulu",
+        "questionFr": "Écris « Je vais mieux » en zoulou",
+        "correctAnswer": "Sengiphilile",
+        "explain": "\"Sengiphilile\" = I am better now.",
+        "explainFr": "« Sengiphilile » = Je vais mieux."
+      },
+      {
+        "id": "zu-k5b4-q20",
+        "type": "type-answer",
+        "question": "Type \"Get well soon\" in Zulu",
+        "questionFr": "Écris « Guéris vite » en zoulou",
+        "correctAnswer": "Ululame masinyane",
+        "explain": "\"Ululame\" = may you get better, \"masinyane\" = soon.",
+        "explainFr": "« Ululame » = que tu guérisses, « masinyane » = vite."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5b-5",
+    "stageId": "zulu-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the health chest",
+    "titleFr": "Révision : le coffre de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5b5-q1",
+        "type": "type-answer",
+        "question": "Type \"I have a headache\" in Zulu",
+        "questionFr": "Écris « J'ai mal à la tête » en zoulou",
+        "correctAnswer": "Ngiphethwe yikhanda",
+        "explain": "\"Ngiphethwe yikhanda\" = I am held by the head: a headache.",
+        "explainFr": "« Ngiphethwe yikhanda » = la tête me tient : mal de tête."
+      },
+      {
+        "id": "zu-k5b5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"You are well\" in Zulu?",
+        "questionFr": "Comment dit-on « Tu vas bien » en zoulou ?",
+        "correctAnswer": "Uphilile",
+        "options": [
+          "Uphilile",
+          "Kangcono",
+          "UNkulunkulu akusize",
+          "Ululame masinyane"
+        ],
+        "explain": "\"Uphilile\" = You are well.",
+        "explainFr": "« Uphilile » = Tu vas bien."
+      },
+      {
+        "id": "zu-k5b5-q3",
+        "type": "type-answer",
+        "question": "Type \"Medicine; tree\" in Zulu",
+        "questionFr": "Écris « Médicament ; arbre » en zoulou",
+        "correctAnswer": "Umuthi",
+        "explain": "\"Umuthi\" = medicine, and also tree (medicine first came from plants).",
+        "explainFr": "« Umuthi » = médicament, et aussi arbre (les remèdes venaient des plantes)."
+      },
+      {
+        "id": "zu-k5b5-q4",
+        "type": "multiple-choice",
+        "question": "Nomsa coughs and sneezes. She has ...",
+        "questionFr": "Nomsa tousse et éternue. Elle a ...",
+        "correctAnswer": "Umkhuhlane",
+        "options": [
+          "Umkhuhlane",
+          "Impilo",
+          "Injabulo",
+          "Imali"
+        ]
+      },
+      {
+        "id": "zu-k5b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Sengiphilile\" mean?",
+        "questionFr": "Que veut dire « Sengiphilile » ?",
+        "correctAnswer": "I am better now",
+        "options": [
+          "May God help you",
+          "Soon, quickly",
+          "I am better now",
+          "Get well soon"
+        ],
+        "correctAnswerFr": "Je vais mieux",
+        "optionsFr": [
+          "Que Dieu t'aide",
+          "Bientôt, vite",
+          "Je vais mieux",
+          "Guéris vite"
+        ],
+        "explain": "\"Sengiphilile\" = I am better now.",
+        "explainFr": "« Sengiphilile » = Je vais mieux."
+      },
+      {
+        "id": "zu-k5b5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Phumula. Hlala phansi.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Phumula. Hlala phansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Rest: sit down.",
+        "explainFr": "Repose-toi : assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Phumula. Hlala phansi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k5b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Impilo\" mean?",
+        "questionFr": "Que veut dire « Impilo » ?",
+        "correctAnswer": "Health, life",
+        "options": [
+          "Health, life",
+          "I am sick",
+          "Sick person, patient",
+          "A cold, flu"
+        ],
+        "correctAnswerFr": "Santé, vie",
+        "optionsFr": [
+          "Santé, vie",
+          "Je suis malade",
+          "Malade, patient",
+          "Un rhume, la grippe"
+        ],
+        "explain": "\"Impilo\" = health AND life: from phila = live, be well (ngiyaphila).",
+        "explainFr": "« Impilo » = santé ET vie : de phila = vivre, aller bien (ngiyaphila)."
+      },
+      {
+        "id": "zu-k5b5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Thinta ikhanda lakho: liyashisa?\"",
+        "questionFr": "Fais ce que dit Nomsa : « Thinta ikhanda lakho: liyashisa? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot head can mean imfiva (fever).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Une tête chaude peut vouloir dire imfiva (fièvre).",
+        "act": {
+          "scene": "body",
+          "line": "Thinta ikhanda lakho: liyashisa?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5b5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital\" in Zulu?",
+        "questionFr": "Comment dit-on « Hôpital » en zoulou ?",
+        "correctAnswer": "Isibhedlela",
+        "options": [
+          "Umuthi",
+          "Unesi",
+          "Isibhedlela",
+          "Udokotela"
+        ],
+        "explain": "\"Isibhedlela\" = Hospital.",
+        "explainFr": "« Isibhedlela » = Hôpital."
+      },
+      {
+        "id": "zu-k5b5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tooth\" in Zulu?",
+        "questionFr": "Comment dit-on « Dent » en zoulou ?",
+        "correctAnswer": "Izinyo",
+        "options": [
+          "Izinyo",
+          "Isisu",
+          "Lapha",
+          "Ngiphethwe yikhanda"
+        ],
+        "explain": "\"Izinyo\" = Tooth.",
+        "explainFr": "« Izinyo » = Dent."
+      },
+      {
+        "id": "zu-k5b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health, life\" in Zulu?",
+        "questionFr": "Comment dit-on « Santé, vie » en zoulou ?",
+        "correctAnswer": "Impilo",
+        "options": [
+          "Ngiyagula",
+          "Isiguli",
+          "Impilo",
+          "Imfiva"
+        ],
+        "explain": "\"Impilo\" = health AND life: from phila = live, be well (ngiyaphila).",
+        "explainFr": "« Impilo » = santé ET vie : de phila = vivre, aller bien (ngiyaphila)."
+      },
+      {
+        "id": "zu-k5b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Zulu?",
+        "questionFr": "Comment dit-on « Médecin » en zoulou ?",
+        "correctAnswer": "Udokotela",
+        "options": [
+          "Phuza",
+          "Phumula",
+          "Umuthi",
+          "Udokotela"
+        ],
+        "explain": "\"Udokotela\" = Doctor.",
+        "explainFr": "« Udokotela » = Médecin."
+      },
+      {
+        "id": "zu-k5b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Zulu?",
+        "questionFr": "Comment dit-on « Ventre » en zoulou ?",
+        "correctAnswer": "Isisu",
+        "options": [
+          "Ngiphethwe yikhanda",
+          "Kuphi?",
+          "Isisu",
+          "Kubuhlungu"
+        ],
+        "explain": "\"Isisu\" = Belly.",
+        "explainFr": "« Isisu » = Ventre."
+      },
+      {
+        "id": "zu-k5b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Better\" in Zulu?",
+        "questionFr": "Comment dit-on « Mieux » en zoulou ?",
+        "correctAnswer": "Kangcono",
+        "options": [
+          "Masinyane",
+          "UNkulunkulu akusize",
+          "Kangcono",
+          "Uphilile"
+        ],
+        "explain": "\"Kangcono\" = Better.",
+        "explainFr": "« Kangcono » = Mieux."
+      },
+      {
+        "id": "zu-k5b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Drink\" in Zulu?",
+        "questionFr": "Comment dit-on « Boire » en zoulou ?",
+        "correctAnswer": "Phuza",
+        "options": [
+          "Phumula",
+          "Udokotela",
+          "Isibhedlela",
+          "Phuza"
+        ],
+        "explain": "\"Phuza\" = Drink.",
+        "explainFr": "« Phuza » = Boire."
+      },
+      {
+        "id": "zu-k5b5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"Uphilile! Gida!\"",
+        "questionFr": "Fais ce que dit Themba : « Uphilile! Gida! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Themba is happy you are better: dance!",
+        "explainFr": "Themba est content que tu ailles mieux : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Uphilile! Gida!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "zu-k5b5-q17",
+        "type": "type-answer",
+        "question": "Type \"A cold, flu\" in Zulu",
+        "questionFr": "Écris « Un rhume, la grippe » en zoulou",
+        "correctAnswer": "Umkhuhlane",
+        "explain": "\"Umkhuhlane\" = A cold, flu.",
+        "explainFr": "« Umkhuhlane » = Un rhume, la grippe."
+      },
+      {
+        "id": "zu-k5b5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Ikhanda libuhlungu? Lithinte.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Ikhanda libuhlungu? Lithinte. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Ikhanda libuhlungu\" = the head hurts. Lithinte = touch it.",
+        "explainFr": "« Ikhanda libuhlungu » = la tête fait mal. Lithinte = touche-la.",
+        "act": {
+          "scene": "body",
+          "line": "Ikhanda libuhlungu? Lithinte.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5b5-q19",
+        "type": "type-answer",
+        "question": "Type \"Get well soon\" in Zulu",
+        "questionFr": "Écris « Guéris vite » en zoulou",
+        "correctAnswer": "Ululame masinyane",
+        "explain": "\"Ululame\" = may you get better, \"masinyane\" = soon.",
+        "explainFr": "« Ululame » = que tu guérisses, « masinyane » = vite."
+      },
+      {
+        "id": "zu-k5b5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have a headache\" in Zulu?",
+        "questionFr": "Comment dit-on « J'ai mal à la tête » en zoulou ?",
+        "correctAnswer": "Ngiphethwe yikhanda",
+        "options": [
+          "Kubuhlungu",
+          "Kuphi?",
+          "Ngiphethwe yikhanda",
+          "Isisu"
+        ],
+        "explain": "\"Ngiphethwe yikhanda\" = I am held by the head: a headache.",
+        "explainFr": "« Ngiphethwe yikhanda » = la tête me tient : mal de tête."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5b-6",
+    "stageId": "zulu-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Usuku lukadokotela: a day at the doctor",
+    "titleFr": "Usuku lukadokotela : une journée chez le médecin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5b6-q1",
+        "type": "multiple-choice",
+        "question": "Morning. You wake up hot and tired. You tell Mama:",
+        "questionFr": "Le matin. Tu te réveilles chaud et fatigué. Tu dis à Maman :",
+        "correctAnswer": "Ngiyagula",
+        "options": [
+          "Ngiyagula",
+          "Sengiphilile",
+          "Ngilambile",
+          "Halala"
+        ]
+      },
+      {
+        "id": "zu-k5b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Phuza\" mean?",
+        "questionFr": "Que veut dire « Phuza » ?",
+        "correctAnswer": "Drink",
+        "options": [
+          "Drink",
+          "Rest",
+          "Hospital",
+          "Nurse"
+        ],
+        "correctAnswerFr": "Boire",
+        "optionsFr": [
+          "Boire",
+          "Repose-toi",
+          "Hôpital",
+          "Infirmier"
+        ],
+        "explain": "\"Phuza\" = Drink.",
+        "explainFr": "« Phuza » = Boire."
+      },
+      {
+        "id": "zu-k5b6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tooth\" in Zulu?",
+        "questionFr": "Comment dit-on « Dent » en zoulou ?",
+        "correctAnswer": "Izinyo",
+        "options": [
+          "Izinyo",
+          "Isisu",
+          "Lapha",
+          "Ngiphethwe yikhanda"
+        ],
+        "explain": "\"Izinyo\" = Tooth.",
+        "explainFr": "« Izinyo » = Dent."
+      },
+      {
+        "id": "zu-k5b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Thinta ikhanda lakho.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Thinta ikhanda lakho. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Mama checks: feel your head.",
+        "explainFr": "Maman vérifie : touche ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Thinta ikhanda lakho.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5b6-q5",
+        "type": "type-answer",
+        "question": "Type \"I am sick\" in Zulu",
+        "questionFr": "Écris « Je suis malade » en zoulou",
+        "correctAnswer": "Ngiyagula",
+        "explain": "\"Ngiyagula\" = I am sick.",
+        "explainFr": "« Ngiyagula » = Je suis malade."
+      },
+      {
+        "id": "zu-k5b6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"May God help you\" in Zulu?",
+        "questionFr": "Comment dit-on « Que Dieu t'aide » en zoulou ?",
+        "correctAnswer": "UNkulunkulu akusize",
+        "options": [
+          "UNkulunkulu akusize",
+          "Kangcono",
+          "Sengiphilile",
+          "Masinyane"
+        ],
+        "explain": "\"UNkulunkulu akusize\" = May God help you.",
+        "explainFr": "« UNkulunkulu akusize » = Que Dieu t'aide."
+      },
+      {
+        "id": "zu-k5b6-q7",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Go to the hospital: on the right.",
+        "explainFr": "Va à l'hôpital : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Isibhedlela sikwesokudla."
+        }
+      },
+      {
+        "id": "zu-k5b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Phumula\" mean?",
+        "questionFr": "Que veut dire « Phumula » ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Doctor",
+          "Rest",
+          "Drink",
+          "Medicine; tree"
+        ],
+        "correctAnswerFr": "Repose-toi",
+        "optionsFr": [
+          "Médecin",
+          "Repose-toi",
+          "Boire",
+          "Médicament ; arbre"
+        ],
+        "explain": "\"Phumula\" = Rest.",
+        "explainFr": "« Phumula » = Repose-toi."
+      },
+      {
+        "id": "zu-k5b6-q9",
+        "type": "multiple-choice",
+        "question": "Nomsa coughs and sneezes. She has ...",
+        "questionFr": "Nomsa tousse et éternue. Elle a ...",
+        "correctAnswer": "Umkhuhlane",
+        "options": [
+          "Umkhuhlane",
+          "Impilo",
+          "Injabulo",
+          "Imali"
+        ]
+      },
+      {
+        "id": "zu-k5b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Mkhulu Ndlovu says: \"Isisu sibuhlungu? Ngikhombise.\"",
+        "questionFr": "Fais ce que dit Mkhulu Ndlovu : « Isisu sibuhlungu? Ngikhombise. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "The doctor asks where it hurts.",
+        "explainFr": "Le médecin demande où ça fait mal.",
+        "act": {
+          "scene": "body",
+          "line": "Isisu sibuhlungu? Ngikhombise.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "zu-k5b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soon, quickly\" in Zulu?",
+        "questionFr": "Comment dit-on « Bientôt, vite » en zoulou ?",
+        "correctAnswer": "Masinyane",
+        "options": [
+          "Sengiphilile",
+          "Masinyane",
+          "UNkulunkulu akusize",
+          "Kangcono"
+        ],
+        "explain": "\"Masinyane\" = Soon, quickly.",
+        "explainFr": "« Masinyane » = Bientôt, vite."
+      },
+      {
+        "id": "zu-k5b6-q12",
+        "type": "multiple-choice",
+        "question": "Mkhulu says \"UNkulunkulu akusize.\" What does he wish?",
+        "questionFr": "Mkhulu dit « UNkulunkulu akusize. » Que souhaite-t-il ?",
+        "correctAnswer": "That God helps you",
+        "options": [
+          "That God helps you",
+          "That you go home",
+          "That you eat",
+          "That you sleep"
+        ],
+        "correctAnswerFr": "Que Dieu t'aide",
+        "optionsFr": [
+          "Que Dieu t'aide",
+          "Que tu rentres",
+          "Que tu manges",
+          "Que tu dormes"
+        ]
+      },
+      {
+        "id": "zu-k5b6-q13",
+        "type": "multiple-choice",
+        "question": "The doctor gives you something to take. What is it?",
+        "questionFr": "Le médecin te donne quelque chose à prendre. Qu'est-ce que c'est ?",
+        "correctAnswer": "Umuthi",
+        "options": [
+          "Umuthi",
+          "Indwangu",
+          "Uphuthu",
+          "Ipeni"
+        ]
+      },
+      {
+        "id": "zu-k5b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Sengiphilile\" mean?",
+        "questionFr": "Que veut dire « Sengiphilile » ?",
+        "correctAnswer": "I am better now",
+        "options": [
+          "May God help you",
+          "Soon, quickly",
+          "I am better now",
+          "Get well soon"
+        ],
+        "correctAnswerFr": "Je vais mieux",
+        "optionsFr": [
+          "Que Dieu t'aide",
+          "Bientôt, vite",
+          "Je vais mieux",
+          "Guéris vite"
+        ],
+        "explain": "\"Sengiphilile\" = I am better now.",
+        "explainFr": "« Sengiphilile » = Je vais mieux."
+      },
+      {
+        "id": "zu-k5b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Imfiva\" mean?",
+        "questionFr": "Que veut dire « Imfiva » ?",
+        "correctAnswer": "Fever",
+        "options": [
+          "Fever",
+          "I am sick",
+          "Coughing",
+          "A cold, flu"
+        ],
+        "correctAnswerFr": "Fièvre",
+        "optionsFr": [
+          "Fièvre",
+          "Je suis malade",
+          "La toux",
+          "Un rhume, la grippe"
+        ],
+        "explain": "\"Imfiva\" = Fever.",
+        "explainFr": "« Imfiva » = Fièvre."
+      },
+      {
+        "id": "zu-k5b6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Phumula. Hlala phansi.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Phumula. Hlala phansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Rest.",
+        "explainFr": "Repose-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Phumula. Hlala phansi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5b6-q17",
+        "type": "type-answer",
+        "question": "Type \"May God help you\" in Zulu",
+        "questionFr": "Écris « Que Dieu t'aide » en zoulou",
+        "correctAnswer": "UNkulunkulu akusize",
+        "explain": "\"UNkulunkulu akusize\" = May God help you.",
+        "explainFr": "« UNkulunkulu akusize » = Que Dieu t'aide."
+      },
+      {
+        "id": "zu-k5b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital\" in Zulu?",
+        "questionFr": "Comment dit-on « Hôpital » en zoulou ?",
+        "correctAnswer": "Isibhedlela",
+        "options": [
+          "Umuthi",
+          "Unesi",
+          "Isibhedlela",
+          "Udokotela"
+        ],
+        "explain": "\"Isibhedlela\" = Hospital.",
+        "explainFr": "« Isibhedlela » = Hôpital."
+      },
+      {
+        "id": "zu-k5b6-q19",
+        "type": "multiple-choice",
+        "question": "Next day you feel fine. You tell Nomsa:",
+        "questionFr": "Le lendemain, tu vas bien. Tu dis à Nomsa :",
+        "correctAnswer": "Sengiphilile!",
+        "options": [
+          "Sengiphilile!",
+          "Ngiyagula!",
+          "Uxolo!",
+          "Angazi!"
+        ]
+      },
+      {
+        "id": "zu-k5b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where?\" in Zulu?",
+        "questionFr": "Comment dit-on « Où ? » en zoulou ?",
+        "correctAnswer": "Kuphi?",
+        "options": [
+          "Lapha",
+          "Kuphi?",
+          "Izinyo",
+          "Ngiphethwe yikhanda"
+        ],
+        "explain": "\"Kuphi?\" = Where?",
+        "explainFr": "« Kuphi? » = Où ?"
+      }
+    ]
+  },
+  {
+    "id": "zu-k5b-7",
+    "stageId": "zulu-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo sempilo: the health test",
+    "titleFr": "Isivivinyo sempilo : l'épreuve de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5b7-q1",
+        "type": "multiple-choice",
+        "question": "The health test. A friend has a headache. What does he say?",
+        "questionFr": "L'épreuve de la santé. Un ami a mal à la tête. Que dit-il ?",
+        "correctAnswer": "Ngiphethwe yikhanda",
+        "options": [
+          "Ngiphethwe yikhanda",
+          "Sengiphilile",
+          "Ululame masinyane",
+          "Intengo yokugcina"
+        ]
+      },
+      {
+        "id": "zu-k5b7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Lapha\" mean?",
+        "questionFr": "Que veut dire « Lapha » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Here",
+          "Where?",
+          "Belly",
+          "I have a headache"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Ici",
+          "Où ?",
+          "Ventre",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Lapha\" = Here.",
+        "explainFr": "« Lapha » = Ici."
+      },
+      {
+        "id": "zu-k5b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soon, quickly\" in Zulu?",
+        "questionFr": "Comment dit-on « Bientôt, vite » en zoulou ?",
+        "correctAnswer": "Masinyane",
+        "options": [
+          "Sengiphilile",
+          "Masinyane",
+          "UNkulunkulu akusize",
+          "Kangcono"
+        ],
+        "explain": "\"Masinyane\" = Soon, quickly.",
+        "explainFr": "« Masinyane » = Bientôt, vite."
+      },
+      {
+        "id": "zu-k5b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Kuphi?\" mean?",
+        "questionFr": "Que veut dire « Kuphi? » ?",
+        "correctAnswer": "Where?",
+        "options": [
+          "Belly",
+          "It hurts",
+          "Where?",
+          "Here"
+        ],
+        "correctAnswerFr": "Où ?",
+        "optionsFr": [
+          "Ventre",
+          "Ça fait mal",
+          "Où ?",
+          "Ici"
+        ],
+        "explain": "\"Kuphi?\" = Where?",
+        "explainFr": "« Kuphi? » = Où ?"
+      },
+      {
+        "id": "zu-k5b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Ngiyagula\" mean?",
+        "questionFr": "Que veut dire « Ngiyagula » ?",
+        "correctAnswer": "I am sick",
+        "options": [
+          "Coughing",
+          "Fever",
+          "I am sick",
+          "Health, life"
+        ],
+        "correctAnswerFr": "Je suis malade",
+        "optionsFr": [
+          "La toux",
+          "Fièvre",
+          "Je suis malade",
+          "Santé, vie"
+        ],
+        "explain": "\"Ngiyagula\" = I am sick.",
+        "explainFr": "« Ngiyagula » = Je suis malade."
+      },
+      {
+        "id": "zu-k5b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Phuza\" mean?",
+        "questionFr": "Que veut dire « Phuza » ?",
+        "correctAnswer": "Drink",
+        "options": [
+          "Drink",
+          "Rest",
+          "Hospital",
+          "Nurse"
+        ],
+        "correctAnswerFr": "Boire",
+        "optionsFr": [
+          "Boire",
+          "Repose-toi",
+          "Hôpital",
+          "Infirmier"
+        ],
+        "explain": "\"Phuza\" = Drink.",
+        "explainFr": "« Phuza » = Boire."
+      },
+      {
+        "id": "zu-k5b7-m6",
+        "type": "type-answer",
+        "question": "Type \"I am sick\" in Zulu",
+        "questionFr": "Écris « Je suis malade » en zoulou",
+        "correctAnswer": "Ngiyagula",
+        "explain": "\"Ngiyagula\" = I am sick.",
+        "explainFr": "« Ngiyagula » = Je suis malade."
+      },
+      {
+        "id": "zu-k5b7-m7",
+        "type": "type-answer",
+        "question": "Type \"Hospital\" in Zulu",
+        "questionFr": "Écris « Hôpital » en zoulou",
+        "correctAnswer": "Isibhedlela",
+        "explain": "\"Isibhedlela\" = Hospital.",
+        "explainFr": "« Isibhedlela » = Hôpital."
+      },
+      {
+        "id": "zu-k5b7-m8",
+        "type": "type-answer",
+        "question": "Tell Nomsa: I am sick.",
+        "questionFr": "Dis à Nomsa : je suis malade.",
+        "correctAnswer": "Ngiyagula"
+      },
+      {
+        "id": "zu-k5b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am sick\" in Zulu?",
+        "questionFr": "Comment dit-on « Je suis malade » en zoulou ?",
+        "correctAnswer": "Ngiyagula",
+        "options": [
+          "Imfiva",
+          "Impilo",
+          "Ngiyagula",
+          "Umkhuhlane"
+        ],
+        "explain": "\"Ngiyagula\" = I am sick.",
+        "explainFr": "« Ngiyagula » = Je suis malade."
+      },
+      {
+        "id": "zu-k5b7-m10",
+        "type": "type-answer",
+        "question": "Type \"Get well soon\" in Zulu",
+        "questionFr": "Écris « Guéris vite » en zoulou",
+        "correctAnswer": "Ululame masinyane",
+        "explain": "\"Ululame\" = may you get better, \"masinyane\" = soon.",
+        "explainFr": "« Ululame » = que tu guérisses, « masinyane » = vite."
+      },
+      {
+        "id": "zu-k5b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital\" in Zulu?",
+        "questionFr": "Comment dit-on « Hôpital » en zoulou ?",
+        "correctAnswer": "Isibhedlela",
+        "options": [
+          "Umuthi",
+          "Unesi",
+          "Isibhedlela",
+          "Udokotela"
+        ],
+        "explain": "\"Isibhedlela\" = Hospital.",
+        "explainFr": "« Isibhedlela » = Hôpital."
+      },
+      {
+        "id": "zu-k5b7-m12",
+        "type": "type-answer",
+        "question": "Type \"I have a headache\" in Zulu",
+        "questionFr": "Écris « J'ai mal à la tête » en zoulou",
+        "correctAnswer": "Ngiphethwe yikhanda",
+        "explain": "\"Ngiphethwe yikhanda\" = I am held by the head: a headache.",
+        "explainFr": "« Ngiphethwe yikhanda » = la tête me tient : mal de tête."
+      },
+      {
+        "id": "zu-k5b7-m13",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Thinta ikhanda lakho.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Thinta ikhanda lakho. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Mama checks: feel your head.",
+        "explainFr": "Maman vérifie : touche ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Thinta ikhanda lakho.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Umuthi\" mean?",
+        "questionFr": "Que veut dire « Umuthi » ?",
+        "correctAnswer": "Medicine; tree",
+        "options": [
+          "Hospital",
+          "Rest",
+          "Medicine; tree",
+          "Drink"
+        ],
+        "correctAnswerFr": "Médicament ; arbre",
+        "optionsFr": [
+          "Hôpital",
+          "Repose-toi",
+          "Médicament ; arbre",
+          "Boire"
+        ],
+        "explain": "\"Umuthi\" = medicine, and also tree (medicine first came from plants).",
+        "explainFr": "« Umuthi » = médicament, et aussi arbre (les remèdes venaient des plantes)."
+      },
+      {
+        "id": "zu-k5b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am better now\" in Zulu?",
+        "questionFr": "Comment dit-on « Je vais mieux » en zoulou ?",
+        "correctAnswer": "Sengiphilile",
+        "options": [
+          "Ululame masinyane",
+          "Sengiphilile",
+          "Kangcono",
+          "Uphilile"
+        ],
+        "explain": "\"Sengiphilile\" = I am better now.",
+        "explainFr": "« Sengiphilile » = Je vais mieux."
+      },
+      {
+        "id": "zu-k5b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Better\" in Zulu?",
+        "questionFr": "Comment dit-on « Mieux » en zoulou ?",
+        "correctAnswer": "Kangcono",
+        "options": [
+          "Masinyane",
+          "UNkulunkulu akusize",
+          "Kangcono",
+          "Uphilile"
+        ],
+        "explain": "\"Kangcono\" = Better.",
+        "explainFr": "« Kangcono » = Mieux."
+      },
+      {
+        "id": "zu-k5b7-m17",
+        "type": "multiple-choice",
+        "question": "Do what Nomsa says: \"Phumula. Hlala phansi.\"",
+        "questionFr": "Fais ce que dit Nomsa : « Phumula. Hlala phansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Rest.",
+        "explainFr": "Repose-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Phumula. Hlala phansi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "zu-k5b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Zulu?",
+        "questionFr": "Comment dit-on « Ici » en zoulou ?",
+        "correctAnswer": "Lapha",
+        "options": [
+          "Izinyo",
+          "Isisu",
+          "Lapha",
+          "Kuphi?"
+        ],
+        "explain": "\"Lapha\" = Here.",
+        "explainFr": "« Lapha » = Ici."
+      },
+      {
+        "id": "zu-k5b7-q20",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Uyakwazi ukusho ukuthi uzizwa kanjani!\" What can you do?",
+        "questionFr": "Le médecin : « Uyakwazi ukusho ukuthi uzizwa kanjani ! » Que sais-tu faire ?",
+        "correctAnswer": "Say how you feel",
+        "options": [
+          "Say how you feel",
+          "Cook uphuthu",
+          "Count to ten",
+          "Find the market"
+        ],
+        "correctAnswerFr": "Dire comment tu te sens",
+        "optionsFr": [
+          "Dire comment tu te sens",
+          "Cuire l'uphuthu",
+          "Compter jusqu'à dix",
+          "Trouver le marché"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zu-k5c-1",
+    "stageId": "zulu-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Itekisi nebhasi: getting around",
+    "titleFr": "Itekisi nebhasi : se déplacer",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5c1-q1",
+        "type": "multiple-choice",
+        "question": "At the roadside people point a finger up or down to stop a taxi. Why?",
+        "questionFr": "Au bord de la route, on lève ou baisse un doigt pour arrêter un taxi. Pourquoi ?",
+        "correctAnswer": "The hand sign says where you are going",
+        "options": [
+          "The hand sign says where you are going",
+          "To say hello",
+          "To ask the time",
+          "It is a game"
+        ],
+        "correctAnswerFr": "Le signe dit où tu vas",
+        "optionsFr": [
+          "Le signe dit où tu vas",
+          "Pour dire bonjour",
+          "Pour demander l'heure",
+          "C'est un jeu"
+        ],
+        "explain": "Minibus taxis have a hand-sign language: one finger up = going to town, finger down = a nearby stop, and so on in each city.",
+        "explainFr": "Les minibus ont un langage de signes : un doigt levé = en ville, un doigt baissé = un arrêt proche, etc."
+      },
+      {
+        "id": "zu-k5c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Imoto\" mean?",
+        "questionFr": "Que veut dire « Imoto » ?",
+        "correctAnswer": "Car",
+        "options": [
+          "Train",
+          "Car",
+          "Donkey",
+          "Motorbike"
+        ],
+        "correctAnswerFr": "Voiture",
+        "optionsFr": [
+          "Train",
+          "Voiture",
+          "Âne",
+          "Moto"
+        ],
+        "explain": "\"Imoto\" = Car.",
+        "explainFr": "« Imoto » = Voiture."
+      },
+      {
+        "id": "zu-k5c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ibhasi\" mean?",
+        "questionFr": "Que veut dire « Ibhasi » ?",
+        "correctAnswer": "Bus",
+        "options": [
+          "Donkey",
+          "Minibus taxi",
+          "Train",
+          "Bus"
+        ],
+        "correctAnswerFr": "Bus",
+        "optionsFr": [
+          "Âne",
+          "Minibus",
+          "Train",
+          "Bus"
+        ],
+        "explain": "\"Ibhasi\" = Bus.",
+        "explainFr": "« Ibhasi » = Bus."
+      },
+      {
+        "id": "zu-k5c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Itekisi\" mean?",
+        "questionFr": "Que veut dire « Itekisi » ?",
+        "correctAnswer": "Minibus taxi",
+        "options": [
+          "Minibus taxi",
+          "Bus",
+          "Train",
+          "Donkey"
+        ],
+        "correctAnswerFr": "Minibus",
+        "optionsFr": [
+          "Minibus",
+          "Bus",
+          "Train",
+          "Âne"
+        ],
+        "explain": "\"Itekisi\" = the shared minibus taxi: most people in South Africa travel this way.",
+        "explainFr": "« Itekisi » = le minibus partagé : la plupart des Sud-Africains voyagent ainsi."
+      },
+      {
+        "id": "zu-k5c1-q5",
+        "type": "multiple-choice",
+        "question": "Sipho rides behind a driver on a motorbike. What is it?",
+        "questionFr": "Sipho monte derrière un conducteur à moto. Qu'est-ce que c'est ?",
+        "correctAnswer": "Isithuthuthu",
+        "options": [
+          "Isithuthuthu",
+          "Imbongolo",
+          "Ibhasi",
+          "Isitimela"
+        ]
+      },
+      {
+        "id": "zu-k5c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Isithuthuthu\" mean?",
+        "questionFr": "Que veut dire « Isithuthuthu » ?",
+        "correctAnswer": "Motorbike",
+        "options": [
+          "Car",
+          "Donkey",
+          "Bus",
+          "Motorbike"
+        ],
+        "correctAnswerFr": "Moto",
+        "optionsFr": [
+          "Voiture",
+          "Âne",
+          "Bus",
+          "Moto"
+        ],
+        "explain": "\"Isithuthuthu\" = Motorbike.",
+        "explainFr": "« Isithuthuthu » = Moto."
+      },
+      {
+        "id": "zu-k5c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Isitimela\" mean?",
+        "questionFr": "Que veut dire « Isitimela » ?",
+        "correctAnswer": "Train",
+        "options": [
+          "Train",
+          "Donkey",
+          "Minibus taxi",
+          "Motorbike"
+        ],
+        "correctAnswerFr": "Train",
+        "optionsFr": [
+          "Train",
+          "Âne",
+          "Minibus",
+          "Moto"
+        ],
+        "explain": "\"Isitimela\" = Train.",
+        "explainFr": "« Isitimela » = Train."
+      },
+      {
+        "id": "zu-k5c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Imbongolo\" mean?",
+        "questionFr": "Que veut dire « Imbongolo » ?",
+        "correctAnswer": "Donkey",
+        "options": [
+          "Motorbike",
+          "Donkey",
+          "Minibus taxi",
+          "Car"
+        ],
+        "correctAnswerFr": "Âne",
+        "optionsFr": [
+          "Moto",
+          "Âne",
+          "Minibus",
+          "Voiture"
+        ],
+        "explain": "\"Imbongolo\" = Donkey.",
+        "explainFr": "« Imbongolo » = Âne."
+      },
+      {
+        "id": "zu-k5c1-q9",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Irenki yamatekisi\" = the taxi rank: it is ahead.",
+        "explainFr": "« Irenki yamatekisi » = la station de taxis : elle est devant.",
+        "place": {
+          "kind": "road",
+          "line": "Irenki yamatekisi iphambili."
+        }
+      },
+      {
+        "id": "zu-k5c1-q10",
+        "type": "type-answer",
+        "question": "Type \"Bus\" in Zulu",
+        "questionFr": "Écris « Bus » en zoulou",
+        "correctAnswer": "Ibhasi",
+        "explain": "\"Ibhasi\" = Bus.",
+        "explainFr": "« Ibhasi » = Bus."
+      },
+      {
+        "id": "zu-k5c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Minibus taxi\" in Zulu?",
+        "questionFr": "Comment dit-on « Minibus » en zoulou ?",
+        "correctAnswer": "Itekisi",
+        "options": [
+          "Imbongolo",
+          "Isithuthuthu",
+          "Imoto",
+          "Itekisi"
+        ],
+        "explain": "\"Itekisi\" = the shared minibus taxi: most people in South Africa travel this way.",
+        "explainFr": "« Itekisi » = le minibus partagé : la plupart des Sud-Africains voyagent ainsi."
+      },
+      {
+        "id": "zu-k5c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Donkey\" in Zulu?",
+        "questionFr": "Comment dit-on « Âne » en zoulou ?",
+        "correctAnswer": "Imbongolo",
+        "options": [
+          "Isitimela",
+          "Ibhasi",
+          "Imoto",
+          "Imbongolo"
+        ],
+        "explain": "\"Imbongolo\" = Donkey.",
+        "explainFr": "« Imbongolo » = Âne."
+      },
+      {
+        "id": "zu-k5c1-q13",
+        "type": "multiple-choice",
+        "question": "Gogo goes to Durban on rails. What does she take?",
+        "questionFr": "Gogo va à Durban sur des rails. Que prend-elle ?",
+        "correctAnswer": "Isitimela",
+        "options": [
+          "Isitimela",
+          "Itekisi",
+          "Imbongolo",
+          "Imoto"
+        ]
+      },
+      {
+        "id": "zu-k5c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bus\" in Zulu?",
+        "questionFr": "Comment dit-on « Bus » en zoulou ?",
+        "correctAnswer": "Ibhasi",
+        "options": [
+          "Ibhasi",
+          "Imoto",
+          "Isitimela",
+          "Imbongolo"
+        ],
+        "explain": "\"Ibhasi\" = Bus.",
+        "explainFr": "« Ibhasi » = Bus."
+      },
+      {
+        "id": "zu-k5c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Train\" in Zulu?",
+        "questionFr": "Comment dit-on « Train » en zoulou ?",
+        "correctAnswer": "Isitimela",
+        "options": [
+          "Ibhasi",
+          "Isitimela",
+          "Itekisi",
+          "Isithuthuthu"
+        ],
+        "explain": "\"Isitimela\" = Train.",
+        "explainFr": "« Isitimela » = Train."
+      },
+      {
+        "id": "zu-k5c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Zulu",
+        "questionFr": "Écris « Voiture » en zoulou",
+        "correctAnswer": "Imoto",
+        "explain": "\"Imoto\" = Car.",
+        "explainFr": "« Imoto » = Voiture."
+      },
+      {
+        "id": "zu-k5c1-q17",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The bus stop is on the left.",
+        "explainFr": "L'arrêt de bus est à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Isiteshi sebhasi sikwesobunxele."
+        }
+      },
+      {
+        "id": "zu-k5c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Motorbike\" in Zulu?",
+        "questionFr": "Comment dit-on « Moto » en zoulou ?",
+        "correctAnswer": "Isithuthuthu",
+        "options": [
+          "Imoto",
+          "Isitimela",
+          "Ibhasi",
+          "Isithuthuthu"
+        ],
+        "explain": "\"Isithuthuthu\" = Motorbike.",
+        "explainFr": "« Isithuthuthu » = Moto."
+      },
+      {
+        "id": "zu-k5c1-q19",
+        "type": "type-answer",
+        "question": "Type \"Minibus taxi\" in Zulu",
+        "questionFr": "Écris « Minibus » en zoulou",
+        "correctAnswer": "Itekisi",
+        "explain": "\"Itekisi\" = the shared minibus taxi: most people in South Africa travel this way.",
+        "explainFr": "« Itekisi » = le minibus partagé : la plupart des Sud-Africains voyagent ainsi."
+      },
+      {
+        "id": "zu-k5c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car\" in Zulu?",
+        "questionFr": "Comment dit-on « Voiture » en zoulou ?",
+        "correctAnswer": "Imoto",
+        "options": [
+          "Isithuthuthu",
+          "Imoto",
+          "Isitimela",
+          "Imbongolo"
+        ],
+        "explain": "\"Imoto\" = Car.",
+        "explainFr": "« Imoto » = Voiture."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5c-2",
+    "stageId": "zulu-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Eduze, kude: near and far",
+    "titleFr": "Eduze, kude : près et loin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5c2-q1",
+        "type": "multiple-choice",
+        "question": "\"Imakethe ikude?\" \"Cha, iseduze.\" Should you take a taxi?",
+        "questionFr": "« Imakethe ikude ? » « Cha, iseduze. » Faut-il prendre un taxi ?",
+        "correctAnswer": "No, you can walk",
+        "options": [
+          "No, you can walk",
+          "Yes, it is far",
+          "Take a train",
+          "Take a donkey"
+        ],
+        "correctAnswerFr": "Non, tu peux marcher",
+        "optionsFr": [
+          "Non, tu peux marcher",
+          "Oui, c'est loin",
+          "Prends un train",
+          "Prends un âne"
+        ]
+      },
+      {
+        "id": "zu-k5c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Eduze\" mean?",
+        "questionFr": "Que veut dire « Eduze » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Near",
+          "On foot",
+          "Far",
+          "River"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Près",
+          "À pied",
+          "Loin",
+          "Rivière"
+        ],
+        "explain": "\"Eduze\" = Near.",
+        "explainFr": "« Eduze » = Près."
+      },
+      {
+        "id": "zu-k5c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kude\" mean?",
+        "questionFr": "Que veut dire « Kude » ?",
+        "correctAnswer": "Far",
+        "options": [
+          "Near",
+          "Far",
+          "On foot",
+          "Bridge"
+        ],
+        "correctAnswerFr": "Loin",
+        "optionsFr": [
+          "Près",
+          "Loin",
+          "À pied",
+          "Pont"
+        ],
+        "explain": "\"Kude\" = Far.",
+        "explainFr": "« Kude » = Loin."
+      },
+      {
+        "id": "zu-k5c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Hamba ngezinyawo\" mean?",
+        "questionFr": "Que veut dire « Hamba ngezinyawo » ?",
+        "correctAnswer": "Walk, go on foot",
+        "options": [
+          "Far",
+          "Near",
+          "Walk, go on foot",
+          "Bridge"
+        ],
+        "correctAnswerFr": "Aller à pied",
+        "optionsFr": [
+          "Loin",
+          "Près",
+          "Aller à pied",
+          "Pont"
+        ],
+        "explain": "\"Ngezinyawo\" = with the feet: on foot.",
+        "explainFr": "« Ngezinyawo » = avec les pieds : à pied."
+      },
+      {
+        "id": "zu-k5c2-q5",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Walk: turn right for school.",
+        "explainFr": "Marche : tourne à droite pour l'école.",
+        "place": {
+          "kind": "road",
+          "line": "Isikole siseduze. Hamba ngezinyawo, ujikele kwesokudla."
+        }
+      },
+      {
+        "id": "zu-k5c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ngezinyawo\" mean?",
+        "questionFr": "Que veut dire « Ngezinyawo » ?",
+        "correctAnswer": "On foot",
+        "options": [
+          "Walk, go on foot",
+          "Bridge",
+          "Near",
+          "On foot"
+        ],
+        "correctAnswerFr": "À pied",
+        "optionsFr": [
+          "Aller à pied",
+          "Pont",
+          "Près",
+          "À pied"
+        ],
+        "explain": "\"Ngezinyawo\" = On foot.",
+        "explainFr": "« Ngezinyawo » = À pied."
+      },
+      {
+        "id": "zu-k5c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Umfula\" mean?",
+        "questionFr": "Que veut dire « Umfula » ?",
+        "correctAnswer": "River",
+        "options": [
+          "River",
+          "Near",
+          "Far",
+          "Bridge"
+        ],
+        "correctAnswerFr": "Rivière",
+        "optionsFr": [
+          "Rivière",
+          "Près",
+          "Loin",
+          "Pont"
+        ],
+        "explain": "\"Umfula\" = River.",
+        "explainFr": "« Umfula » = Rivière."
+      },
+      {
+        "id": "zu-k5c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ibhuloho\" mean?",
+        "questionFr": "Que veut dire « Ibhuloho » ?",
+        "correctAnswer": "Bridge",
+        "options": [
+          "Walk, go on foot",
+          "Near",
+          "Far",
+          "Bridge"
+        ],
+        "correctAnswerFr": "Pont",
+        "optionsFr": [
+          "Aller à pied",
+          "Près",
+          "Loin",
+          "Pont"
+        ],
+        "explain": "\"Ibhuloho\" = Bridge.",
+        "explainFr": "« Ibhuloho » = Pont."
+      },
+      {
+        "id": "zu-k5c2-q9",
+        "type": "multiple-choice",
+        "question": "To cross the river without getting wet, what do you use?",
+        "questionFr": "Pour traverser la rivière sans te mouiller, qu'utilises-tu ?",
+        "correctAnswer": "Ibhuloho",
+        "options": [
+          "Ibhuloho",
+          "Ibhasi",
+          "Isithuthuthu",
+          "Imbongolo"
+        ]
+      },
+      {
+        "id": "zu-k5c2-q10",
+        "type": "type-answer",
+        "question": "Type \"Far\" in Zulu",
+        "questionFr": "Écris « Loin » en zoulou",
+        "correctAnswer": "Kude",
+        "explain": "\"Kude\" = Far.",
+        "explainFr": "« Kude » = Loin."
+      },
+      {
+        "id": "zu-k5c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Walk, go on foot\" in Zulu?",
+        "questionFr": "Comment dit-on « Aller à pied » en zoulou ?",
+        "correctAnswer": "Hamba ngezinyawo",
+        "options": [
+          "Ibhuloho",
+          "Ngezinyawo",
+          "Eduze",
+          "Hamba ngezinyawo"
+        ],
+        "explain": "\"Ngezinyawo\" = with the feet: on foot.",
+        "explainFr": "« Ngezinyawo » = avec les pieds : à pied."
+      },
+      {
+        "id": "zu-k5c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Zulu?",
+        "questionFr": "Comment dit-on « Près » en zoulou ?",
+        "correctAnswer": "Eduze",
+        "options": [
+          "Hamba ngezinyawo",
+          "Eduze",
+          "Ibhuloho",
+          "Umfula"
+        ],
+        "explain": "\"Eduze\" = Near.",
+        "explainFr": "« Eduze » = Près."
+      },
+      {
+        "id": "zu-k5c2-q13",
+        "type": "multiple-choice",
+        "question": "Themba: \"Ngize ngezinyawo.\" How did he come?",
+        "questionFr": "Themba : « Ngize ngezinyawo. » Comment est-il venu ?",
+        "correctAnswer": "On foot",
+        "options": [
+          "On foot",
+          "By bus",
+          "By train",
+          "By car"
+        ],
+        "correctAnswerFr": "À pied",
+        "optionsFr": [
+          "À pied",
+          "En bus",
+          "En train",
+          "En voiture"
+        ]
+      },
+      {
+        "id": "zu-k5c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"River\" in Zulu?",
+        "questionFr": "Comment dit-on « Rivière » en zoulou ?",
+        "correctAnswer": "Umfula",
+        "options": [
+          "Umfula",
+          "Ngezinyawo",
+          "Ibhuloho",
+          "Hamba ngezinyawo"
+        ],
+        "explain": "\"Umfula\" = River.",
+        "explainFr": "« Umfula » = Rivière."
+      },
+      {
+        "id": "zu-k5c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"On foot\" in Zulu?",
+        "questionFr": "Comment dit-on « À pied » en zoulou ?",
+        "correctAnswer": "Ngezinyawo",
+        "options": [
+          "Umfula",
+          "Eduze",
+          "Hamba ngezinyawo",
+          "Ngezinyawo"
+        ],
+        "explain": "\"Ngezinyawo\" = On foot.",
+        "explainFr": "« Ngezinyawo » = À pied."
+      },
+      {
+        "id": "zu-k5c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Zulu?",
+        "questionFr": "Comment dit-on « Loin » en zoulou ?",
+        "correctAnswer": "Kude",
+        "options": [
+          "Eduze",
+          "Ngezinyawo",
+          "Kude",
+          "Ibhuloho"
+        ],
+        "explain": "\"Kude\" = Far.",
+        "explainFr": "« Kude » = Loin."
+      },
+      {
+        "id": "zu-k5c2-q17",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Wrong way: go back.",
+        "explainFr": "Mauvais chemin : reviens.",
+        "place": {
+          "kind": "road",
+          "line": "Cha! Buyela emuva."
+        }
+      },
+      {
+        "id": "zu-k5c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bridge\" in Zulu?",
+        "questionFr": "Comment dit-on « Pont » en zoulou ?",
+        "correctAnswer": "Ibhuloho",
+        "options": [
+          "Ngezinyawo",
+          "Umfula",
+          "Ibhuloho",
+          "Eduze"
+        ],
+        "explain": "\"Ibhuloho\" = Bridge.",
+        "explainFr": "« Ibhuloho » = Pont."
+      },
+      {
+        "id": "zu-k5c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Walk, go on foot\" in Zulu",
+        "questionFr": "Écris « Aller à pied » en zoulou",
+        "correctAnswer": "Hamba ngezinyawo",
+        "explain": "\"Ngezinyawo\" = with the feet: on foot.",
+        "explainFr": "« Ngezinyawo » = avec les pieds : à pied."
+      },
+      {
+        "id": "zu-k5c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Near\" in Zulu",
+        "questionFr": "Écris « Près » en zoulou",
+        "correctAnswer": "Eduze",
+        "explain": "\"Eduze\" = Near.",
+        "explainFr": "« Eduze » = Près."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5c-3",
+    "stageId": "zulu-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ngicela ukwehla lapha! In the taxi",
+    "titleFr": "Ngicela ukwehla lapha ! Dans le taxi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5c3-q1",
+        "type": "multiple-choice",
+        "question": "Your stop is here. What do you call to the driver?",
+        "questionFr": "C'est ton arrêt. Que cries-tu au chauffeur ?",
+        "correctAnswer": "Ngicela ukwehla lapha!",
+        "options": [
+          "Ngicela ukwehla lapha!",
+          "Linda!",
+          "Shesha!",
+          "Ekhaya!"
+        ]
+      },
+      {
+        "id": "zu-k5c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ngicela ukwehla lapha\" mean?",
+        "questionFr": "Que veut dire « Ngicela ukwehla lapha » ?",
+        "correctAnswer": "May I get off here",
+        "options": [
+          "May I get off here",
+          "Taxi fare",
+          "Stop, station",
+          "Wait"
+        ],
+        "correctAnswerFr": "Je descends ici, s'il vous plaît",
+        "optionsFr": [
+          "Je descends ici, s'il vous plaît",
+          "Prix du taxi",
+          "Arrêt, gare",
+          "Attends"
+        ],
+        "explain": "\"Ukwehla\" = to get down, get off: what you call to the taxi driver.",
+        "explainFr": "« Ukwehla » = descendre : ce qu'on dit au chauffeur."
+      },
+      {
+        "id": "zu-k5c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Linda\" mean?",
+        "questionFr": "Que veut dire « Linda » ?",
+        "correctAnswer": "Wait",
+        "options": [
+          "Wait",
+          "May I get off here",
+          "Stop, station",
+          "Driver"
+        ],
+        "correctAnswerFr": "Attends",
+        "optionsFr": [
+          "Attends",
+          "Je descends ici, s'il vous plaît",
+          "Arrêt, gare",
+          "Chauffeur"
+        ],
+        "explain": "\"Linda\" = Wait.",
+        "explainFr": "« Linda » = Attends."
+      },
+      {
+        "id": "zu-k5c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Imali yetekisi\" mean?",
+        "questionFr": "Que veut dire « Imali yetekisi » ?",
+        "correctAnswer": "Taxi fare",
+        "options": [
+          "Wait",
+          "Stop, station",
+          "Taxi fare",
+          "Hurry, be quick"
+        ],
+        "correctAnswerFr": "Prix du taxi",
+        "optionsFr": [
+          "Attends",
+          "Arrêt, gare",
+          "Prix du taxi",
+          "Dépêche-toi"
+        ],
+        "explain": "\"Imali yetekisi\" = Taxi fare.",
+        "explainFr": "« Imali yetekisi » = Prix du taxi."
+      },
+      {
+        "id": "zu-k5c3-q5",
+        "type": "multiple-choice",
+        "question": "In a taxi, people pass the fare forward hand to hand to the driver. What are they passing?",
+        "questionFr": "Dans le taxi, on passe l'argent de main en main jusqu'au chauffeur. Que passe-t-on ?",
+        "correctAnswer": "Imali yetekisi",
+        "options": [
+          "Imali yetekisi",
+          "Ushintshi",
+          "Ibhuku",
+          "Umuthi"
+        ],
+        "explain": "In a minibus taxi the money goes forward from row to row, and the change comes back the same way.",
+        "explainFr": "Dans le minibus, l'argent avance de rang en rang, et la monnaie revient de la même façon."
+      },
+      {
+        "id": "zu-k5c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Umshayeli\" mean?",
+        "questionFr": "Que veut dire « Umshayeli » ?",
+        "correctAnswer": "Driver",
+        "options": [
+          "Taxi fare",
+          "Driver",
+          "Wait",
+          "Stop, station"
+        ],
+        "correctAnswerFr": "Chauffeur",
+        "optionsFr": [
+          "Prix du taxi",
+          "Chauffeur",
+          "Attends",
+          "Arrêt, gare"
+        ],
+        "explain": "\"Umshayeli\" = Driver.",
+        "explainFr": "« Umshayeli » = Chauffeur."
+      },
+      {
+        "id": "zu-k5c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Shesha\" mean?",
+        "questionFr": "Que veut dire « Shesha » ?",
+        "correctAnswer": "Hurry, be quick",
+        "options": [
+          "Hurry, be quick",
+          "Taxi fare",
+          "Stop, station",
+          "Wait"
+        ],
+        "correctAnswerFr": "Dépêche-toi",
+        "optionsFr": [
+          "Dépêche-toi",
+          "Prix du taxi",
+          "Arrêt, gare",
+          "Attends"
+        ],
+        "explain": "\"Shesha\" = Hurry, be quick.",
+        "explainFr": "« Shesha » = Dépêche-toi."
+      },
+      {
+        "id": "zu-k5c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Isiteshi\" mean?",
+        "questionFr": "Que veut dire « Isiteshi » ?",
+        "correctAnswer": "Stop, station",
+        "options": [
+          "Stop, station",
+          "Wait",
+          "Driver",
+          "May I get off here"
+        ],
+        "correctAnswerFr": "Arrêt, gare",
+        "optionsFr": [
+          "Arrêt, gare",
+          "Attends",
+          "Chauffeur",
+          "Je descends ici, s'il vous plaît"
+        ],
+        "explain": "\"Isiteshi\" = Stop, station.",
+        "explainFr": "« Isiteshi » = Arrêt, gare."
+      },
+      {
+        "id": "zu-k5c3-q9",
+        "type": "multiple-choice",
+        "question": "Sipho brought things for the shop and says: \"Imali yetekisi ngamarandi angamashumi amabili.\" Pay with R10 notes.",
+        "questionFr": "Sipho a livré la boutique et dit : « Imali yetekisi ngamarandi angamashumi amabili. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The fare is R20.",
+        "explainFr": "Le trajet coûte 20 rands.",
+        "act": {
+          "scene": "shop",
+          "line": "Imali yetekisi ngamarandi angamashumi amabili.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "zu-k5c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Driver\" in Zulu?",
+        "questionFr": "Comment dit-on « Chauffeur » en zoulou ?",
+        "correctAnswer": "Umshayeli",
+        "options": [
+          "Umshayeli",
+          "Linda",
+          "Isiteshi",
+          "Shesha"
+        ],
+        "explain": "\"Umshayeli\" = Driver.",
+        "explainFr": "« Umshayeli » = Chauffeur."
+      },
+      {
+        "id": "zu-k5c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Wait\" in Zulu",
+        "questionFr": "Écris « Attends » en zoulou",
+        "correctAnswer": "Linda",
+        "explain": "\"Linda\" = Wait.",
+        "explainFr": "« Linda » = Attends."
+      },
+      {
+        "id": "zu-k5c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Taxi fare\" in Zulu",
+        "questionFr": "Écris « Prix du taxi » en zoulou",
+        "correctAnswer": "Imali yetekisi",
+        "explain": "\"Imali yetekisi\" = Taxi fare.",
+        "explainFr": "« Imali yetekisi » = Prix du taxi."
+      },
+      {
+        "id": "zu-k5c3-q13",
+        "type": "multiple-choice",
+        "question": "Nomsa is still getting her basket. She shouts:",
+        "questionFr": "Nomsa prend encore son panier. Elle crie :",
+        "correctAnswer": "Linda!",
+        "options": [
+          "Linda!",
+          "Shesha!",
+          "Hamba kahle!",
+          "Ngicela ukwehla lapha!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mshayeli, linda kancane!"
+        }
+      },
+      {
+        "id": "zu-k5c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"May I get off here\" in Zulu?",
+        "questionFr": "Comment dit-on « Je descends ici, s'il vous plaît » en zoulou ?",
+        "correctAnswer": "Ngicela ukwehla lapha",
+        "options": [
+          "Linda",
+          "Imali yetekisi",
+          "Umshayeli",
+          "Ngicela ukwehla lapha"
+        ],
+        "explain": "\"Ukwehla\" = to get down, get off: what you call to the taxi driver.",
+        "explainFr": "« Ukwehla » = descendre : ce qu'on dit au chauffeur."
+      },
+      {
+        "id": "zu-k5c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait\" in Zulu?",
+        "questionFr": "Comment dit-on « Attends » en zoulou ?",
+        "correctAnswer": "Linda",
+        "options": [
+          "Umshayeli",
+          "Linda",
+          "Ngicela ukwehla lapha",
+          "Shesha"
+        ],
+        "explain": "\"Linda\" = Wait.",
+        "explainFr": "« Linda » = Attends."
+      },
+      {
+        "id": "zu-k5c3-q16",
+        "type": "type-answer",
+        "question": "Type \"May I get off here\" in Zulu",
+        "questionFr": "Écris « Je descends ici, s'il vous plaît » en zoulou",
+        "correctAnswer": "Ngicela ukwehla lapha",
+        "explain": "\"Ukwehla\" = to get down, get off: what you call to the taxi driver.",
+        "explainFr": "« Ukwehla » = descendre : ce qu'on dit au chauffeur."
+      },
+      {
+        "id": "zu-k5c3-q17",
+        "type": "multiple-choice",
+        "question": "The driver goes too fast. Mkhulu says:",
+        "questionFr": "Le chauffeur roule trop vite. Mkhulu dit :",
+        "correctAnswer": "Kancane!",
+        "options": [
+          "Kancane!",
+          "Shesha!",
+          "Halala!",
+          "Ngena!"
+        ]
+      },
+      {
+        "id": "zu-k5c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop, station\" in Zulu?",
+        "questionFr": "Comment dit-on « Arrêt, gare » en zoulou ?",
+        "correctAnswer": "Isiteshi",
+        "options": [
+          "Umshayeli",
+          "Shesha",
+          "Isiteshi",
+          "Ngicela ukwehla lapha"
+        ],
+        "explain": "\"Isiteshi\" = Stop, station.",
+        "explainFr": "« Isiteshi » = Arrêt, gare."
+      },
+      {
+        "id": "zu-k5c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Taxi fare\" in Zulu?",
+        "questionFr": "Comment dit-on « Prix du taxi » en zoulou ?",
+        "correctAnswer": "Imali yetekisi",
+        "options": [
+          "Linda",
+          "Imali yetekisi",
+          "Umshayeli",
+          "Ngicela ukwehla lapha"
+        ],
+        "explain": "\"Imali yetekisi\" = Taxi fare.",
+        "explainFr": "« Imali yetekisi » = Prix du taxi."
+      },
+      {
+        "id": "zu-k5c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hurry, be quick\" in Zulu?",
+        "questionFr": "Comment dit-on « Dépêche-toi » en zoulou ?",
+        "correctAnswer": "Shesha",
+        "options": [
+          "Umshayeli",
+          "Linda",
+          "Shesha",
+          "Imali yetekisi"
+        ],
+        "explain": "\"Shesha\" = Hurry, be quick.",
+        "explainFr": "« Shesha » = Dépêche-toi."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5c-4",
+    "stageId": "zulu-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Uhambe kahle: have a good trip",
+    "titleFr": "Uhambe kahle : bon voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5c4-q1",
+        "type": "multiple-choice",
+        "question": "Sipho is going to Durban. What do you wish him?",
+        "questionFr": "Sipho part à Durban. Que lui souhaites-tu ?",
+        "correctAnswer": "Uhambe kahle!",
+        "options": [
+          "Uhambe kahle!",
+          "Ululame masinyane!",
+          "Lala kahle!",
+          "Halala!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ngiya eThekwini kusasa.",
+          "wave": true,
+          "reply": "Ngiyabonga!"
+        }
+      },
+      {
+        "id": "zu-k5c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Uhambe kahle\" mean?",
+        "questionFr": "Que veut dire « Uhambe kahle » ?",
+        "correctAnswer": "Have a good trip",
+        "options": [
+          "Did you arrive safely?",
+          "Have a good trip",
+          "Welcome back",
+          "I have arrived"
+        ],
+        "correctAnswerFr": "Bon voyage",
+        "optionsFr": [
+          "Tu es bien arrivé ?",
+          "Bon voyage",
+          "Bon retour",
+          "Je suis arrivé"
+        ],
+        "explain": "\"Uhambe kahle\" = may you travel well.",
+        "explainFr": "« Uhambe kahle » = que tu voyages bien."
+      },
+      {
+        "id": "zu-k5c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Siyakwamukela futhi\" mean?",
+        "questionFr": "Que veut dire « Siyakwamukela futhi » ?",
+        "correctAnswer": "Welcome back",
+        "options": [
+          "Welcome back",
+          "I have arrived",
+          "Journey",
+          "Town, city"
+        ],
+        "correctAnswerFr": "Bon retour",
+        "optionsFr": [
+          "Bon retour",
+          "Je suis arrivé",
+          "Voyage",
+          "Ville"
+        ],
+        "explain": "\"Siyakwamukela futhi\" = Welcome back.",
+        "explainFr": "« Siyakwamukela futhi » = Bon retour."
+      },
+      {
+        "id": "zu-k5c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ngifikile\" mean?",
+        "questionFr": "Que veut dire « Ngifikile » ?",
+        "correctAnswer": "I have arrived",
+        "options": [
+          "Journey",
+          "I have arrived",
+          "Welcome back",
+          "Did you arrive safely?"
+        ],
+        "correctAnswerFr": "Je suis arrivé",
+        "optionsFr": [
+          "Voyage",
+          "Je suis arrivé",
+          "Bon retour",
+          "Tu es bien arrivé ?"
+        ],
+        "explain": "\"Ngifikile\" = I have arrived.",
+        "explainFr": "« Ngifikile » = Je suis arrivé."
+      },
+      {
+        "id": "zu-k5c4-q5",
+        "type": "multiple-choice",
+        "question": "Sipho says \"eThekwini\". Which city is it?",
+        "questionFr": "Sipho dit « eThekwini ». Quelle ville est-ce ?",
+        "correctAnswer": "Durban",
+        "options": [
+          "Durban",
+          "Cape Town",
+          "Nairobi",
+          "Lagos"
+        ],
+        "correctAnswerFr": "Durban",
+        "optionsFr": [
+          "Durban",
+          "Le Cap",
+          "Nairobi",
+          "Lagos"
+        ],
+        "explain": "eThekwini = Durban, the big city by the sea in KwaZulu-Natal.",
+        "explainFr": "eThekwini = Durban, la grande ville au bord de la mer au KwaZulu-Natal."
+      },
+      {
+        "id": "zu-k5c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ufike kahle?\" mean?",
+        "questionFr": "Que veut dire « Ufike kahle? » ?",
+        "correctAnswer": "Did you arrive safely?",
+        "options": [
+          "I have arrived",
+          "Have a good trip",
+          "Town, city",
+          "Did you arrive safely?"
+        ],
+        "correctAnswerFr": "Tu es bien arrivé ?",
+        "optionsFr": [
+          "Je suis arrivé",
+          "Bon voyage",
+          "Ville",
+          "Tu es bien arrivé ?"
+        ],
+        "explain": "\"Ufike kahle?\" = Did you arrive safely?",
+        "explainFr": "« Ufike kahle? » = Tu es bien arrivé ?"
+      },
+      {
+        "id": "zu-k5c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Uhambo\" mean?",
+        "questionFr": "Que veut dire « Uhambo » ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "I have arrived",
+          "Have a good trip",
+          "Did you arrive safely?",
+          "Journey"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Je suis arrivé",
+          "Bon voyage",
+          "Tu es bien arrivé ?",
+          "Voyage"
+        ],
+        "explain": "\"Uhambo\" = Journey.",
+        "explainFr": "« Uhambo » = Voyage."
+      },
+      {
+        "id": "zu-k5c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Idolobha\" mean?",
+        "questionFr": "Que veut dire « Idolobha » ?",
+        "correctAnswer": "Town, city",
+        "options": [
+          "Have a good trip",
+          "Town, city",
+          "I have arrived",
+          "Did you arrive safely?"
+        ],
+        "correctAnswerFr": "Ville",
+        "optionsFr": [
+          "Bon voyage",
+          "Ville",
+          "Je suis arrivé",
+          "Tu es bien arrivé ?"
+        ],
+        "explain": "\"Idolobha\" = Town, city.",
+        "explainFr": "« Idolobha » = Ville."
+      },
+      {
+        "id": "zu-k5c4-q9",
+        "type": "multiple-choice",
+        "question": "Sipho calls: \"Ngifikile!\" What happened?",
+        "questionFr": "Sipho appelle : « Ngifikile ! » Que s'est-il passé ?",
+        "correctAnswer": "He arrived",
+        "options": [
+          "He arrived",
+          "He got lost",
+          "He is sick",
+          "He missed the bus"
+        ],
+        "correctAnswerFr": "Il est arrivé",
+        "optionsFr": [
+          "Il est arrivé",
+          "Il s'est perdu",
+          "Il est malade",
+          "Il a raté le bus"
+        ]
+      },
+      {
+        "id": "zu-k5c4-q10",
+        "type": "type-answer",
+        "question": "Type \"I have arrived\" in Zulu",
+        "questionFr": "Écris « Je suis arrivé » en zoulou",
+        "correctAnswer": "Ngifikile",
+        "explain": "\"Ngifikile\" = I have arrived.",
+        "explainFr": "« Ngifikile » = Je suis arrivé."
+      },
+      {
+        "id": "zu-k5c4-q11",
+        "type": "type-answer",
+        "question": "Type \"Have a good trip\" in Zulu",
+        "questionFr": "Écris « Bon voyage » en zoulou",
+        "correctAnswer": "Uhambe kahle",
+        "explain": "\"Uhambe kahle\" = may you travel well.",
+        "explainFr": "« Uhambe kahle » = que tu voyages bien."
+      },
+      {
+        "id": "zu-k5c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey\" in Zulu?",
+        "questionFr": "Comment dit-on « Voyage » en zoulou ?",
+        "correctAnswer": "Uhambo",
+        "options": [
+          "Uhambo",
+          "Idolobha",
+          "Ngifikile",
+          "Ufike kahle?"
+        ],
+        "explain": "\"Uhambo\" = Journey.",
+        "explainFr": "« Uhambo » = Voyage."
+      },
+      {
+        "id": "zu-k5c4-q13",
+        "type": "multiple-choice",
+        "question": "Sipho comes back from Durban. What does Mkhulu say?",
+        "questionFr": "Sipho revient de Durban. Que dit Mkhulu ?",
+        "correctAnswer": "Siyakwamukela futhi! Ufike kahle?",
+        "options": [
+          "Siyakwamukela futhi! Ufike kahle?",
+          "Uhambe kahle!",
+          "Sala kahle!",
+          "Ngicela ukwehla lapha!"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Siyakwamukela futhi, mntanami!",
+          "wave": true,
+          "reply": "Ngiyabonga, Mkhulu!"
+        }
+      },
+      {
+        "id": "zu-k5c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town, city\" in Zulu?",
+        "questionFr": "Comment dit-on « Ville » en zoulou ?",
+        "correctAnswer": "Idolobha",
+        "options": [
+          "Ngifikile",
+          "Uhambe kahle",
+          "Ufike kahle?",
+          "Idolobha"
+        ],
+        "explain": "\"Idolobha\" = Town, city.",
+        "explainFr": "« Idolobha » = Ville."
+      },
+      {
+        "id": "zu-k5c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Did you arrive safely?\" in Zulu?",
+        "questionFr": "Comment dit-on « Tu es bien arrivé ? » en zoulou ?",
+        "correctAnswer": "Ufike kahle?",
+        "options": [
+          "Uhambo",
+          "Ufike kahle?",
+          "Siyakwamukela futhi",
+          "Idolobha"
+        ],
+        "explain": "\"Ufike kahle?\" = Did you arrive safely?",
+        "explainFr": "« Ufike kahle? » = Tu es bien arrivé ?"
+      },
+      {
+        "id": "zu-k5c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have arrived\" in Zulu?",
+        "questionFr": "Comment dit-on « Je suis arrivé » en zoulou ?",
+        "correctAnswer": "Ngifikile",
+        "options": [
+          "Ngifikile",
+          "Ufike kahle?",
+          "Idolobha",
+          "Uhambe kahle"
+        ],
+        "explain": "\"Ngifikile\" = I have arrived.",
+        "explainFr": "« Ngifikile » = Je suis arrivé."
+      },
+      {
+        "id": "zu-k5c4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"USipho ubuyile! Gida!\"",
+        "questionFr": "Fais ce que dit Themba : « USipho ubuyile! Gida! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Sipho is back: dance!",
+        "explainFr": "Sipho est revenu : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "USipho ubuyile! Gida!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "zu-k5c4-q18",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Zulu",
+        "questionFr": "Écris « Bon retour » en zoulou",
+        "correctAnswer": "Siyakwamukela futhi",
+        "explain": "\"Siyakwamukela futhi\" = Welcome back.",
+        "explainFr": "« Siyakwamukela futhi » = Bon retour."
+      },
+      {
+        "id": "zu-k5c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back\" in Zulu?",
+        "questionFr": "Comment dit-on « Bon retour » en zoulou ?",
+        "correctAnswer": "Siyakwamukela futhi",
+        "options": [
+          "Uhambo",
+          "Siyakwamukela futhi",
+          "Idolobha",
+          "Ngifikile"
+        ],
+        "explain": "\"Siyakwamukela futhi\" = Welcome back.",
+        "explainFr": "« Siyakwamukela futhi » = Bon retour."
+      },
+      {
+        "id": "zu-k5c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have a good trip\" in Zulu?",
+        "questionFr": "Comment dit-on « Bon voyage » en zoulou ?",
+        "correctAnswer": "Uhambe kahle",
+        "options": [
+          "Ufike kahle?",
+          "Uhambe kahle",
+          "Siyakwamukela futhi",
+          "Idolobha"
+        ],
+        "explain": "\"Uhambe kahle\" = may you travel well.",
+        "explainFr": "« Uhambe kahle » = que tu voyages bien."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5c-5",
+    "stageId": "zulu-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the travel chest",
+    "titleFr": "Révision : le coffre des voyages",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back\" in Zulu?",
+        "questionFr": "Comment dit-on « Bon retour » en zoulou ?",
+        "correctAnswer": "Siyakwamukela futhi",
+        "options": [
+          "Uhambo",
+          "Siyakwamukela futhi",
+          "Idolobha",
+          "Ngifikile"
+        ],
+        "explain": "\"Siyakwamukela futhi\" = Welcome back.",
+        "explainFr": "« Siyakwamukela futhi » = Bon retour."
+      },
+      {
+        "id": "zu-k5c5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ngicela ukwehla lapha\" mean?",
+        "questionFr": "Que veut dire « Ngicela ukwehla lapha » ?",
+        "correctAnswer": "May I get off here",
+        "options": [
+          "May I get off here",
+          "Taxi fare",
+          "Stop, station",
+          "Wait"
+        ],
+        "correctAnswerFr": "Je descends ici, s'il vous plaît",
+        "optionsFr": [
+          "Je descends ici, s'il vous plaît",
+          "Prix du taxi",
+          "Arrêt, gare",
+          "Attends"
+        ],
+        "explain": "\"Ukwehla\" = to get down, get off: what you call to the taxi driver.",
+        "explainFr": "« Ukwehla » = descendre : ce qu'on dit au chauffeur."
+      },
+      {
+        "id": "zu-k5c5-q3",
+        "type": "multiple-choice",
+        "question": "\"Imakethe ikude?\" \"Cha, iseduze.\" Should you take a taxi?",
+        "questionFr": "« Imakethe ikude ? » « Cha, iseduze. » Faut-il prendre un taxi ?",
+        "correctAnswer": "No, you can walk",
+        "options": [
+          "No, you can walk",
+          "Yes, it is far",
+          "Take a train",
+          "Take a donkey"
+        ],
+        "correctAnswerFr": "Non, tu peux marcher",
+        "optionsFr": [
+          "Non, tu peux marcher",
+          "Oui, c'est loin",
+          "Prends un train",
+          "Prends un âne"
+        ]
+      },
+      {
+        "id": "zu-k5c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Taxi fare\" in Zulu?",
+        "questionFr": "Comment dit-on « Prix du taxi » en zoulou ?",
+        "correctAnswer": "Imali yetekisi",
+        "options": [
+          "Linda",
+          "Imali yetekisi",
+          "Umshayeli",
+          "Ngicela ukwehla lapha"
+        ],
+        "explain": "\"Imali yetekisi\" = Taxi fare.",
+        "explainFr": "« Imali yetekisi » = Prix du taxi."
+      },
+      {
+        "id": "zu-k5c5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Themba says: \"USipho ubuyile! Gida!\"",
+        "questionFr": "Fais ce que dit Themba : « USipho ubuyile! Gida! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Sipho is back: dance!",
+        "explainFr": "Sipho est revenu : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "USipho ubuyile! Gida!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "zu-k5c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town, city\" in Zulu?",
+        "questionFr": "Comment dit-on « Ville » en zoulou ?",
+        "correctAnswer": "Idolobha",
+        "options": [
+          "Ngifikile",
+          "Uhambe kahle",
+          "Ufike kahle?",
+          "Idolobha"
+        ],
+        "explain": "\"Idolobha\" = Town, city.",
+        "explainFr": "« Idolobha » = Ville."
+      },
+      {
+        "id": "zu-k5c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Itekisi\" mean?",
+        "questionFr": "Que veut dire « Itekisi » ?",
+        "correctAnswer": "Minibus taxi",
+        "options": [
+          "Minibus taxi",
+          "Bus",
+          "Train",
+          "Donkey"
+        ],
+        "correctAnswerFr": "Minibus",
+        "optionsFr": [
+          "Minibus",
+          "Bus",
+          "Train",
+          "Âne"
+        ],
+        "explain": "\"Itekisi\" = the shared minibus taxi: most people in South Africa travel this way.",
+        "explainFr": "« Itekisi » = le minibus partagé : la plupart des Sud-Africains voyagent ainsi."
+      },
+      {
+        "id": "zu-k5c5-q8",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Zulu",
+        "questionFr": "Écris « Bon retour » en zoulou",
+        "correctAnswer": "Siyakwamukela futhi",
+        "explain": "\"Siyakwamukela futhi\" = Welcome back.",
+        "explainFr": "« Siyakwamukela futhi » = Bon retour."
+      },
+      {
+        "id": "zu-k5c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Zulu?",
+        "questionFr": "Comment dit-on « Loin » en zoulou ?",
+        "correctAnswer": "Kude",
+        "options": [
+          "Eduze",
+          "Ngezinyawo",
+          "Kude",
+          "Ibhuloho"
+        ],
+        "explain": "\"Kude\" = Far.",
+        "explainFr": "« Kude » = Loin."
+      },
+      {
+        "id": "zu-k5c5-q10",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Irenki yamatekisi\" = the taxi rank: it is ahead.",
+        "explainFr": "« Irenki yamatekisi » = la station de taxis : elle est devant.",
+        "place": {
+          "kind": "road",
+          "line": "Irenki yamatekisi iphambili."
+        }
+      },
+      {
+        "id": "zu-k5c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Walk, go on foot\" in Zulu?",
+        "questionFr": "Comment dit-on « Aller à pied » en zoulou ?",
+        "correctAnswer": "Hamba ngezinyawo",
+        "options": [
+          "Ibhuloho",
+          "Ngezinyawo",
+          "Eduze",
+          "Hamba ngezinyawo"
+        ],
+        "explain": "\"Ngezinyawo\" = with the feet: on foot.",
+        "explainFr": "« Ngezinyawo » = avec les pieds : à pied."
+      },
+      {
+        "id": "zu-k5c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey\" in Zulu?",
+        "questionFr": "Comment dit-on « Voyage » en zoulou ?",
+        "correctAnswer": "Uhambo",
+        "options": [
+          "Uhambo",
+          "Idolobha",
+          "Ngifikile",
+          "Ufike kahle?"
+        ],
+        "explain": "\"Uhambo\" = Journey.",
+        "explainFr": "« Uhambo » = Voyage."
+      },
+      {
+        "id": "zu-k5c5-q13",
+        "type": "type-answer",
+        "question": "Type \"Bus\" in Zulu",
+        "questionFr": "Écris « Bus » en zoulou",
+        "correctAnswer": "Ibhasi",
+        "explain": "\"Ibhasi\" = Bus.",
+        "explainFr": "« Ibhasi » = Bus."
+      },
+      {
+        "id": "zu-k5c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Umfula\" mean?",
+        "questionFr": "Que veut dire « Umfula » ?",
+        "correctAnswer": "River",
+        "options": [
+          "River",
+          "Near",
+          "Far",
+          "Bridge"
+        ],
+        "correctAnswerFr": "Rivière",
+        "optionsFr": [
+          "Rivière",
+          "Près",
+          "Loin",
+          "Pont"
+        ],
+        "explain": "\"Umfula\" = River.",
+        "explainFr": "« Umfula » = Rivière."
+      },
+      {
+        "id": "zu-k5c5-q15",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Walk: turn right for school.",
+        "explainFr": "Marche : tourne à droite pour l'école.",
+        "place": {
+          "kind": "road",
+          "line": "Isikole siseduze. Hamba ngezinyawo, ujikele kwesokudla."
+        }
+      },
+      {
+        "id": "zu-k5c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Isiteshi\" mean?",
+        "questionFr": "Que veut dire « Isiteshi » ?",
+        "correctAnswer": "Stop, station",
+        "options": [
+          "Stop, station",
+          "Wait",
+          "Driver",
+          "May I get off here"
+        ],
+        "correctAnswerFr": "Arrêt, gare",
+        "optionsFr": [
+          "Arrêt, gare",
+          "Attends",
+          "Chauffeur",
+          "Je descends ici, s'il vous plaît"
+        ],
+        "explain": "\"Isiteshi\" = Stop, station.",
+        "explainFr": "« Isiteshi » = Arrêt, gare."
+      },
+      {
+        "id": "zu-k5c5-q17",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Zulu",
+        "questionFr": "Écris « Voiture » en zoulou",
+        "correctAnswer": "Imoto",
+        "explain": "\"Imoto\" = Car.",
+        "explainFr": "« Imoto » = Voiture."
+      },
+      {
+        "id": "zu-k5c5-q18",
+        "type": "multiple-choice",
+        "question": "Sipho brought things for the shop and says: \"Imali yetekisi ngamarandi angamashumi amabili.\" Pay with R10 notes.",
+        "questionFr": "Sipho a livré la boutique et dit : « Imali yetekisi ngamarandi angamashumi amabili. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The fare is R20.",
+        "explainFr": "Le trajet coûte 20 rands.",
+        "act": {
+          "scene": "shop",
+          "line": "Imali yetekisi ngamarandi angamashumi amabili.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "zu-k5c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Donkey\" in Zulu?",
+        "questionFr": "Comment dit-on « Âne » en zoulou ?",
+        "correctAnswer": "Imbongolo",
+        "options": [
+          "Isitimela",
+          "Ibhasi",
+          "Imoto",
+          "Imbongolo"
+        ],
+        "explain": "\"Imbongolo\" = Donkey.",
+        "explainFr": "« Imbongolo » = Âne."
+      },
+      {
+        "id": "zu-k5c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop, station\" in Zulu?",
+        "questionFr": "Comment dit-on « Arrêt, gare » en zoulou ?",
+        "correctAnswer": "Isiteshi",
+        "options": [
+          "Umshayeli",
+          "Shesha",
+          "Isiteshi",
+          "Ngicela ukwehla lapha"
+        ],
+        "explain": "\"Isiteshi\" = Stop, station.",
+        "explainFr": "« Isiteshi » = Arrêt, gare."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5c-6",
+    "stageId": "zulu-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Uhambo oluya edolobheni: a trip to town",
+    "titleFr": "Uhambo oluya edolobheni : un voyage en ville",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5c6-q1",
+        "type": "multiple-choice",
+        "question": "A trip to town. Mama says \"Uhambe kahle!\" You answer:",
+        "questionFr": "Un voyage en ville. Maman dit « Uhambe kahle ! » Tu réponds :",
+        "correctAnswer": "Ngiyabonga!",
+        "options": [
+          "Ngiyabonga!",
+          "Uxolo!",
+          "Ngena!",
+          "Ekhaya!"
+        ]
+      },
+      {
+        "id": "zu-k5c6-q2",
+        "type": "multiple-choice",
+        "question": "Sipho rides behind a driver on a motorbike. What is it?",
+        "questionFr": "Sipho monte derrière un conducteur à moto. Qu'est-ce que c'est ?",
+        "correctAnswer": "Isithuthuthu",
+        "options": [
+          "Isithuthuthu",
+          "Imbongolo",
+          "Ibhasi",
+          "Isitimela"
+        ]
+      },
+      {
+        "id": "zu-k5c6-q3",
+        "type": "type-answer",
+        "question": "Type \"Have a good trip\" in Zulu",
+        "questionFr": "Écris « Bon voyage » en zoulou",
+        "correctAnswer": "Uhambe kahle",
+        "explain": "\"Uhambe kahle\" = may you travel well.",
+        "explainFr": "« Uhambe kahle » = que tu voyages bien."
+      },
+      {
+        "id": "zu-k5c6-q4",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The taxi rank: straight on.",
+        "explainFr": "La station de taxis : tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Irenki yamatekisi iphambili."
+        }
+      },
+      {
+        "id": "zu-k5c6-q5",
+        "type": "type-answer",
+        "question": "Type \"Far\" in Zulu",
+        "questionFr": "Écris « Loin » en zoulou",
+        "correctAnswer": "Kude",
+        "explain": "\"Kude\" = Far.",
+        "explainFr": "« Kude » = Loin."
+      },
+      {
+        "id": "zu-k5c6-q6",
+        "type": "type-answer",
+        "question": "Type \"May I get off here\" in Zulu",
+        "questionFr": "Écris « Je descends ici, s'il vous plaît » en zoulou",
+        "correctAnswer": "Ngicela ukwehla lapha",
+        "explain": "\"Ukwehla\" = to get down, get off: what you call to the taxi driver.",
+        "explainFr": "« Ukwehla » = descendre : ce qu'on dit au chauffeur."
+      },
+      {
+        "id": "zu-k5c6-q7",
+        "type": "multiple-choice",
+        "question": "Sipho brought things for the shop and says: \"Imali yetekisi ngamarandi angamashumi amathathu.\" Pay with R10 notes.",
+        "questionFr": "Sipho a livré la boutique et dit : « Imali yetekisi ngamarandi angamashumi amathathu. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay the fare.",
+        "explainFr": "Paie le trajet.",
+        "act": {
+          "scene": "shop",
+          "line": "Imali yetekisi ngamarandi angamashumi amathathu.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "zu-k5c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ngifikile\" mean?",
+        "questionFr": "Que veut dire « Ngifikile » ?",
+        "correctAnswer": "I have arrived",
+        "options": [
+          "Journey",
+          "I have arrived",
+          "Welcome back",
+          "Did you arrive safely?"
+        ],
+        "correctAnswerFr": "Je suis arrivé",
+        "optionsFr": [
+          "Voyage",
+          "Je suis arrivé",
+          "Bon retour",
+          "Tu es bien arrivé ?"
+        ],
+        "explain": "\"Ngifikile\" = I have arrived.",
+        "explainFr": "« Ngifikile » = Je suis arrivé."
+      },
+      {
+        "id": "zu-k5c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bridge\" in Zulu?",
+        "questionFr": "Comment dit-on « Pont » en zoulou ?",
+        "correctAnswer": "Ibhuloho",
+        "options": [
+          "Ngezinyawo",
+          "Umfula",
+          "Ibhuloho",
+          "Eduze"
+        ],
+        "explain": "\"Ibhuloho\" = Bridge.",
+        "explainFr": "« Ibhuloho » = Pont."
+      },
+      {
+        "id": "zu-k5c6-q10",
+        "type": "multiple-choice",
+        "question": "The taxi is leaving and Nomsa is not on yet. You shout:",
+        "questionFr": "Le taxi part et Nomsa n'est pas encore montée. Tu cries :",
+        "correctAnswer": "Linda!",
+        "options": [
+          "Linda!",
+          "Shesha!",
+          "Ngicela ukwehla lapha!",
+          "Siyakwamukela futhi!"
+        ]
+      },
+      {
+        "id": "zu-k5c6-q11",
+        "type": "type-answer",
+        "question": "Type \"Taxi fare\" in Zulu",
+        "questionFr": "Écris « Prix du taxi » en zoulou",
+        "correctAnswer": "Imali yetekisi",
+        "explain": "\"Imali yetekisi\" = Taxi fare.",
+        "explainFr": "« Imali yetekisi » = Prix du taxi."
+      },
+      {
+        "id": "zu-k5c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have a good trip\" in Zulu?",
+        "questionFr": "Comment dit-on « Bon voyage » en zoulou ?",
+        "correctAnswer": "Uhambe kahle",
+        "options": [
+          "Ufike kahle?",
+          "Uhambe kahle",
+          "Siyakwamukela futhi",
+          "Idolobha"
+        ],
+        "explain": "\"Uhambe kahle\" = may you travel well.",
+        "explainFr": "« Uhambe kahle » = que tu voyages bien."
+      },
+      {
+        "id": "zu-k5c6-q13",
+        "type": "multiple-choice",
+        "question": "Your stop! You tell the driver:",
+        "questionFr": "Ton arrêt ! Tu dis au chauffeur :",
+        "correctAnswer": "Ngicela ukwehla lapha",
+        "options": [
+          "Ngicela ukwehla lapha",
+          "Linda",
+          "Imali yetekisi",
+          "Isithuthuthu"
+        ]
+      },
+      {
+        "id": "zu-k5c6-q14",
+        "type": "type-answer",
+        "question": "Type \"Near\" in Zulu",
+        "questionFr": "Écris « Près » en zoulou",
+        "correctAnswer": "Eduze",
+        "explain": "\"Eduze\" = Near.",
+        "explainFr": "« Eduze » = Près."
+      },
+      {
+        "id": "zu-k5c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Hamba ngezinyawo\" mean?",
+        "questionFr": "Que veut dire « Hamba ngezinyawo » ?",
+        "correctAnswer": "Walk, go on foot",
+        "options": [
+          "Far",
+          "Near",
+          "Walk, go on foot",
+          "Bridge"
+        ],
+        "correctAnswerFr": "Aller à pied",
+        "optionsFr": [
+          "Loin",
+          "Près",
+          "Aller à pied",
+          "Pont"
+        ],
+        "explain": "\"Ngezinyawo\" = with the feet: on foot.",
+        "explainFr": "« Ngezinyawo » = avec les pieds : à pied."
+      },
+      {
+        "id": "zu-k5c6-q16",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Visit Sipho's aunt at the hospital: right.",
+        "explainFr": "Rends visite à la tante de Sipho à l'hôpital : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Isibhedlela sikwesokudla."
+        }
+      },
+      {
+        "id": "zu-k5c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Isithuthuthu\" mean?",
+        "questionFr": "Que veut dire « Isithuthuthu » ?",
+        "correctAnswer": "Motorbike",
+        "options": [
+          "Car",
+          "Donkey",
+          "Bus",
+          "Motorbike"
+        ],
+        "correctAnswerFr": "Moto",
+        "optionsFr": [
+          "Voiture",
+          "Âne",
+          "Bus",
+          "Moto"
+        ],
+        "explain": "\"Isithuthuthu\" = Motorbike.",
+        "explainFr": "« Isithuthuthu » = Moto."
+      },
+      {
+        "id": "zu-k5c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Zulu?",
+        "questionFr": "Comment dit-on « Loin » en zoulou ?",
+        "correctAnswer": "Kude",
+        "options": [
+          "Eduze",
+          "Ngezinyawo",
+          "Kude",
+          "Ibhuloho"
+        ],
+        "explain": "\"Kude\" = Far.",
+        "explainFr": "« Kude » = Loin."
+      },
+      {
+        "id": "zu-k5c6-q19",
+        "type": "multiple-choice",
+        "question": "Home again. Mama asks:",
+        "questionFr": "De retour. Maman demande :",
+        "correctAnswer": "Ufike kahle?",
+        "options": [
+          "Ufike kahle?",
+          "Uhambe kahle?",
+          "Kubuhlungu kuphi?",
+          "Malini?"
+        ]
+      },
+      {
+        "id": "zu-k5c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Shesha\" mean?",
+        "questionFr": "Que veut dire « Shesha » ?",
+        "correctAnswer": "Hurry, be quick",
+        "options": [
+          "Hurry, be quick",
+          "Taxi fare",
+          "Stop, station",
+          "Wait"
+        ],
+        "correctAnswerFr": "Dépêche-toi",
+        "optionsFr": [
+          "Dépêche-toi",
+          "Prix du taxi",
+          "Arrêt, gare",
+          "Attends"
+        ],
+        "explain": "\"Shesha\" = Hurry, be quick.",
+        "explainFr": "« Shesha » = Dépêche-toi."
+      }
+    ]
+  },
+  {
+    "id": "zu-k5c-7",
+    "stageId": "zulu-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Isivivinyo sohambo: the travel test",
+    "titleFr": "Isivivinyo sohambo : l'épreuve des voyages",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "zu-k5c7-q1",
+        "type": "multiple-choice",
+        "question": "The travel test. Most people travel to town in a shared ...",
+        "questionFr": "L'épreuve des voyages. La plupart vont en ville dans un ... partagé",
+        "correctAnswer": "Itekisi",
+        "options": [
+          "Itekisi",
+          "Imbongolo",
+          "Isithuthuthu",
+          "Ibhuloho"
+        ]
+      },
+      {
+        "id": "zu-k5c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"On foot\" in Zulu?",
+        "questionFr": "Comment dit-on « À pied » en zoulou ?",
+        "correctAnswer": "Ngezinyawo",
+        "options": [
+          "Umfula",
+          "Eduze",
+          "Hamba ngezinyawo",
+          "Ngezinyawo"
+        ],
+        "explain": "\"Ngezinyawo\" = On foot.",
+        "explainFr": "« Ngezinyawo » = À pied."
+      },
+      {
+        "id": "zu-k5c7-m2",
+        "type": "type-answer",
+        "question": "Type \"I have arrived\" in Zulu",
+        "questionFr": "Écris « Je suis arrivé » en zoulou",
+        "correctAnswer": "Ngifikile",
+        "explain": "\"Ngifikile\" = I have arrived.",
+        "explainFr": "« Ngifikile » = Je suis arrivé."
+      },
+      {
+        "id": "zu-k5c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Motorbike\" in Zulu?",
+        "questionFr": "Comment dit-on « Moto » en zoulou ?",
+        "correctAnswer": "Isithuthuthu",
+        "options": [
+          "Imoto",
+          "Isitimela",
+          "Ibhasi",
+          "Isithuthuthu"
+        ],
+        "explain": "\"Isithuthuthu\" = Motorbike.",
+        "explainFr": "« Isithuthuthu » = Moto."
+      },
+      {
+        "id": "zu-k5c7-m4",
+        "type": "type-answer",
+        "question": "Type \"Walk, go on foot\" in Zulu",
+        "questionFr": "Écris « Aller à pied » en zoulou",
+        "correctAnswer": "Hamba ngezinyawo",
+        "explain": "\"Ngezinyawo\" = with the feet: on foot.",
+        "explainFr": "« Ngezinyawo » = avec les pieds : à pied."
+      },
+      {
+        "id": "zu-k5c7-m5",
+        "type": "type-answer",
+        "question": "Type \"Minibus taxi\" in Zulu",
+        "questionFr": "Écris « Minibus » en zoulou",
+        "correctAnswer": "Itekisi",
+        "explain": "\"Itekisi\" = the shared minibus taxi: most people in South Africa travel this way.",
+        "explainFr": "« Itekisi » = le minibus partagé : la plupart des Sud-Africains voyagent ainsi."
+      },
+      {
+        "id": "zu-k5c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Ufike kahle?\" mean?",
+        "questionFr": "Que veut dire « Ufike kahle? » ?",
+        "correctAnswer": "Did you arrive safely?",
+        "options": [
+          "I have arrived",
+          "Have a good trip",
+          "Town, city",
+          "Did you arrive safely?"
+        ],
+        "correctAnswerFr": "Tu es bien arrivé ?",
+        "optionsFr": [
+          "Je suis arrivé",
+          "Bon voyage",
+          "Ville",
+          "Tu es bien arrivé ?"
+        ],
+        "explain": "\"Ufike kahle?\" = Did you arrive safely?",
+        "explainFr": "« Ufike kahle? » = Tu es bien arrivé ?"
+      },
+      {
+        "id": "zu-k5c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Imoto\" mean?",
+        "questionFr": "Que veut dire « Imoto » ?",
+        "correctAnswer": "Car",
+        "options": [
+          "Train",
+          "Car",
+          "Donkey",
+          "Motorbike"
+        ],
+        "correctAnswerFr": "Voiture",
+        "optionsFr": [
+          "Train",
+          "Voiture",
+          "Âne",
+          "Moto"
+        ],
+        "explain": "\"Imoto\" = Car.",
+        "explainFr": "« Imoto » = Voiture."
+      },
+      {
+        "id": "zu-k5c7-m8",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Zulu",
+        "questionFr": "Écris « Voiture » en zoulou",
+        "correctAnswer": "Imoto",
+        "explain": "\"Imoto\" = Car.",
+        "explainFr": "« Imoto » = Voiture."
+      },
+      {
+        "id": "zu-k5c7-m9",
+        "type": "type-answer",
+        "question": "Type \"May I get off here\" in Zulu",
+        "questionFr": "Écris « Je descends ici, s'il vous plaît » en zoulou",
+        "correctAnswer": "Ngicela ukwehla lapha",
+        "explain": "\"Ukwehla\" = to get down, get off: what you call to the taxi driver.",
+        "explainFr": "« Ukwehla » = descendre : ce qu'on dit au chauffeur."
+      },
+      {
+        "id": "zu-k5c7-m10",
+        "type": "multiple-choice",
+        "question": "Sipho brought things for the shop and says: \"Imali yetekisi ngamarandi angamashumi amathathu.\" Pay with R10 notes.",
+        "questionFr": "Sipho a livré la boutique et dit : « Imali yetekisi ngamarandi angamashumi amathathu. » Paie avec des billets de 10 rands.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay the fare.",
+        "explainFr": "Paie le trajet.",
+        "act": {
+          "scene": "shop",
+          "line": "Imali yetekisi ngamarandi angamashumi amathathu.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "zu-k5c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"May I get off here\" in Zulu?",
+        "questionFr": "Comment dit-on « Je descends ici, s'il vous plaît » en zoulou ?",
+        "correctAnswer": "Ngicela ukwehla lapha",
+        "options": [
+          "Linda",
+          "Imali yetekisi",
+          "Umshayeli",
+          "Ngicela ukwehla lapha"
+        ],
+        "explain": "\"Ukwehla\" = to get down, get off: what you call to the taxi driver.",
+        "explainFr": "« Ukwehla » = descendre : ce qu'on dit au chauffeur."
+      },
+      {
+        "id": "zu-k5c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Walk, go on foot\" in Zulu?",
+        "questionFr": "Comment dit-on « Aller à pied » en zoulou ?",
+        "correctAnswer": "Hamba ngezinyawo",
+        "options": [
+          "Ibhuloho",
+          "Ngezinyawo",
+          "Eduze",
+          "Hamba ngezinyawo"
+        ],
+        "explain": "\"Ngezinyawo\" = with the feet: on foot.",
+        "explainFr": "« Ngezinyawo » = avec les pieds : à pied."
+      },
+      {
+        "id": "zu-k5c7-m13",
+        "type": "type-answer",
+        "question": "Type \"Wait\" in Zulu",
+        "questionFr": "Écris « Attends » en zoulou",
+        "correctAnswer": "Linda",
+        "explain": "\"Linda\" = Wait.",
+        "explainFr": "« Linda » = Attends."
+      },
+      {
+        "id": "zu-k5c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Driver\" in Zulu?",
+        "questionFr": "Comment dit-on « Chauffeur » en zoulou ?",
+        "correctAnswer": "Umshayeli",
+        "options": [
+          "Umshayeli",
+          "Linda",
+          "Isiteshi",
+          "Shesha"
+        ],
+        "explain": "\"Umshayeli\" = Driver.",
+        "explainFr": "« Umshayeli » = Chauffeur."
+      },
+      {
+        "id": "zu-k5c7-m15",
+        "type": "multiple-choice",
+        "question": "Show Sipho the way. Tap the road.",
+        "questionFr": "Montre le chemin à Sipho. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The taxi rank: straight on.",
+        "explainFr": "La station de taxis : tout droit.",
+        "place": {
+          "kind": "road",
+          "line": "Irenki yamatekisi iphambili."
+        }
+      },
+      {
+        "id": "zu-k5c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Far\" in Zulu?",
+        "questionFr": "Comment dit-on « Loin » en zoulou ?",
+        "correctAnswer": "Kude",
+        "options": [
+          "Eduze",
+          "Ngezinyawo",
+          "Kude",
+          "Ibhuloho"
+        ],
+        "explain": "\"Kude\" = Far.",
+        "explainFr": "« Kude » = Loin."
+      },
+      {
+        "id": "zu-k5c7-m17",
+        "type": "multiple-choice",
+        "question": "Sipho says \"eThekwini\". Which city is it?",
+        "questionFr": "Sipho dit « eThekwini ». Quelle ville est-ce ?",
+        "correctAnswer": "Durban",
+        "options": [
+          "Durban",
+          "Cape Town",
+          "Nairobi",
+          "Lagos"
+        ],
+        "correctAnswerFr": "Durban",
+        "optionsFr": [
+          "Durban",
+          "Le Cap",
+          "Nairobi",
+          "Lagos"
+        ],
+        "explain": "eThekwini = Durban, the big city by the sea in KwaZulu-Natal.",
+        "explainFr": "eThekwini = Durban, la grande ville au bord de la mer au KwaZulu-Natal."
+      },
+      {
+        "id": "zu-k5c7-m18",
+        "type": "type-answer",
+        "question": "Type \"Have a good trip\" in Zulu",
+        "questionFr": "Écris « Bon voyage » en zoulou",
+        "correctAnswer": "Uhambe kahle",
+        "explain": "\"Uhambe kahle\" = may you travel well.",
+        "explainFr": "« Uhambe kahle » = que tu voyages bien."
+      },
+      {
+        "id": "zu-k5c7-q20",
+        "type": "multiple-choice",
+        "question": "Mkhulu: \"Uyakwazi ukuhamba!\" What can you do?",
+        "questionFr": "Mkhulu : « Uyakwazi ukuhamba ! » Que sais-tu faire ?",
+        "correctAnswer": "Travel",
+        "options": [
+          "Travel",
+          "Cook",
+          "Sing",
+          "Sew"
+        ],
+        "correctAnswerFr": "Voyager",
+        "optionsFr": [
+          "Voyager",
+          "Cuisiner",
+          "Chanter",
+          "Coudre"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Uyakwazi ukuhamba!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-5
   // <<< new course end
   // STAGE 1 - MISSION 1: GREETINGS (20 questions, 10 will be randomly selected)
   {
