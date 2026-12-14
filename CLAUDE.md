@@ -288,6 +288,10 @@ Direction scenes (`PlaceScene.tsx`, exercise `place: { kind: 'road' | 'ball', li
 
 `npm run record:igbo` starts a local recorder (127.0.0.1:4320, `scripts/record-igbo.ts` + `record-igbo.html`) listing every Igbo line the app says (character lines and answers in lesson order, praise, phrases, words: ~193). Takes are trimmed, levelled (ffmpeg) and saved as `public/audio/igbo/<slug>.mp3` + `manifest.json` (key = `igboKey(text)`); raw takes in `art/voice/raw`. `src/utils/igboVoice.ts` `speakIgbo()` plays the phrase recording, else its word recordings in a row, else the old en-US say-guide fallback; every 🔊 (TalkCard, RoomScene, PlaceScene, word cards, audio-match, tone trainer) goes through it. No free licensed Igbo word audio was found (Nkọwa okwu audio terms unclear, Igbo TTS models are non-commercial).
 
+### Blender UI icons (12/14, user: "see if we can use blender for better ui too")
+
+The UI chrome used emoji (🔥 ⭐ 📚 🔒 🎯 🧰) next to the Blender art. `art/blender/ui_icons.py` renders matte 3D icons in the village look (soft top-left light, plum #4a1233 inverted-hull outline, transparent, no glow): `blender -b -P art/blender/ui_icons.py -- <repo>/public/ui/icons 256 [all | star,flame,...]` -> `public/ui/icons/<name>.webp` (10 icons, 92 KB). Use them through `src/components/ui/Ico.tsx` (`<Ico name="flame" size="1.25em" />`). Swapped so far: top bar streak / XP, path chips (words, quests), section locks, guidebook, profile tiles + chips + journey locks, lesson complete stats, combo, lesson intro icon. Still emoji / line icons: the bottom nav, onboarding text, the world map labels. New icon = a builder `i_<name>` in `ICONS` (+ optional `VIEW` turn / tilt) and its name in `IcoName`.
+
 ### No pixel art (12/11)
 
 User 12/11: "remove pixel entirely from the site, we are sticking with clearest resolution". Every picture is the full Blender render: no Pixel / 3D switch, no `-px` folders, no `image-rendering: pixelated`. Avatar layers: `python art/avatar_hd.py` (art/avatar_raw -> public/world/avatar webp). Village path items: `blender -b -P art/blender/igbo_market_live.py -- <repo>/public/world/igbo/items 100 - items`. Don't bring pixel art back.
