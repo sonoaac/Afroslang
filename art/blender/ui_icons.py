@@ -214,8 +214,18 @@ def i_heart():
     finish(prism(heart_pts(), 0.5), mat('#ff4f8b', 0.45), smooth=False, bevel=0.12)
 
 
+def i_africa():
+    """Mainland + Madagascar, traced from public/world.geojson (africa_outline.json, 12/14)."""
+    import json
+    for k, raw in enumerate(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'africa_outline.json')))):
+        n = len(raw)
+        pts = [tuple(sum(raw[(i + d) % n][j] for d in (-2, -1, 0, 1, 2)) / 5 for j in (0, 1)) for i in range(n)]  # smoothed
+        pts = pts[::-1] if sum(pts[i][0] * pts[(i + 1) % n][1] - pts[(i + 1) % n][0] * pts[i][1] for i in range(n)) < 0 else pts
+        finish(prism(pts, 0.16), mat('#3aa35a', 0.55), smooth=False, bevel=0.04, outline=0.035)
+
+
 ICONS = {'star': i_star, 'flame': i_flame, 'book': i_book, 'lock': i_lock, 'target': i_target, 'chest': i_chest,
-         'hut': i_hut, 'person': i_person, 'coin': i_coin, 'heart': i_heart}
+         'hut': i_hut, 'person': i_person, 'coin': i_coin, 'heart': i_heart, 'africa': i_africa}
 
 
 # ── scene ────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -245,7 +255,7 @@ def setup():
     return sc
 
 
-VIEW = {'book': (25, -1.1), 'chest': (-18, -0.55), 'flame': (0, -0.2), 'hut': (0, -0.5)}  # (turn degrees, camera tilt)
+VIEW = {'africa': (0, -0.25), 'book': (25, -1.1), 'chest': (-18, -0.55), 'flame': (0, -0.2), 'hut': (0, -0.5)}  # (turn degrees, camera tilt)
 
 
 def frame(sc, name):

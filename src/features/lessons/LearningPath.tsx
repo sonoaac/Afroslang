@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { ensureExerciseCount } from './lessonPrep';
 import { InterfaceLanguage, Stage, Lesson, UserProgress } from '../../types';
-import { Home, User, Settings, Star } from 'lucide-react';
+import { Settings } from 'lucide-react';
 import { getLanguageById } from '../../data/languages';
 import { FlagIcon } from '../language-select/FlagIcon';
 import { WorldScene } from '../world/WorldScene';
@@ -252,10 +252,10 @@ export function LearningPath({
   };
 
   const NAV_ITEMS = [
-    { key: 'learn',       icon: <Home className="w-5 h-5" />,        label: isEnglish ? 'Learn'        : 'Apprendre'   },
-    { key: 'quests',      icon: <Star className="w-5 h-5" />,        label: isEnglish ? 'Quests'       : 'Quêtes'       },
-    { key: 'world',       icon: <i className="icon-africa" aria-hidden="true" />, label: 'AAO', title: isEnglish ? 'Africa as One' : "L'Afrique unie" },
-    { key: 'profile',     icon: <User className="w-5 h-5" />,        label: isEnglish ? 'Profile'  : 'Profil'       },
+    { key: 'learn',       icon: <Ico name="hut" size="26px" />,        label: isEnglish ? 'Learn'        : 'Apprendre'   },
+    { key: 'quests',      icon: <Ico name="star" size="26px" />,        label: isEnglish ? 'Quests'       : 'Quêtes'       },
+    { key: 'world',       icon: <Ico name="africa" size="26px" />, label: 'AAO', title: isEnglish ? 'Africa as One' : "L'Afrique unie" },
+    { key: 'profile',     icon: <Ico name="person" size="26px" />,        label: isEnglish ? 'Profile'  : 'Profil'       },
   ];
 
   if (!stages || stages.length === 0) {
