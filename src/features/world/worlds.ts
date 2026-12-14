@@ -198,6 +198,23 @@ const STAGE_PLANS: Record<string, StagePlace[]> = {
     { stageIndex: 6, localName: 'Sikukuu ya Lamu', name: 'The Lamu Festival', nameFr: 'Le festival de Lamu',
       sections: [S('Races, drums and wishes', 'Courses, tambours et vœux'), S('Swahili names', 'Les prénoms swahili'), S('Hadithi: folk tales', 'Hadithi : les contes')] },
   ],
+  // Zulu (12/13, notes/zulu-plan.md): a KwaZulu-Natal homestead town
+  zulu: [
+    { stageIndex: 0, localName: 'Esigcawini', name: 'The Village Square', nameFr: 'La place du village',
+      sections: [S('Greetings & Introductions', 'Salutations et présentations'), S('Greetings through the day', 'Les salutations de la journée'), S('Respect: Sanibonani and both hands', 'Le respect : Sanibonani et les deux mains')] },
+    { stageIndex: 1, localName: 'Endlunkulu', name: 'The Great House', nameFr: 'La grande maison',
+      sections: [S('At the great house', 'À la grande maison'), S('Questions and answers', 'Questions et réponses'), S('Izaga: proverbs', 'Izaga : les proverbes')] },
+    { stageIndex: 2, localName: 'Isikole nesitolo sokudla', name: 'School and Food Stall', nameFr: 'École et étal de nourriture',
+      sections: [S('School, food and counting', 'École, nourriture et nombres'), S('In the classroom', 'En classe'), S('Numbers 11-20 and age', "Les nombres de 11 à 20 et l'âge")] },
+    { stageIndex: 3, localName: 'Isitolo sikaBaba Dube', name: "Baba Dube's Spaza", nameFr: 'Le spaza de Baba Dube',
+      sections: [S('Buying, colours and prices', 'Acheter, couleurs et prix'), S('I want, I have', "Je veux, j'ai"), S('Describing things', 'Décrire les choses')] },
+    { stageIndex: 4, localName: 'Emakethe', name: 'The Market', nameFr: 'Le marché',
+      sections: [S('Cloth, days of the week and the body', 'Tissus, jours de la semaine et le corps'), S('Health', 'La santé'), S('Getting around', 'Se déplacer')] },
+    { stageIndex: 5, localName: 'Ekhishini likaMama', name: "Mama's Kitchen", nameFr: 'La cuisine de Maman',
+      sections: [S('Cooking and Zulu food', 'Cuisine et plats zoulous'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
+    { stageIndex: 6, localName: 'Umkhosi', name: 'Heritage Day', nameFr: 'La Journée du patrimoine',
+      sections: [S('Drums, dance and wishes', 'Tambours, danse et vœux'), S('Zulu names', 'Les prénoms zoulous'), S('Izinganekwane: folk tales', 'Izinganekwane : les contes')] },
+  ],
 };
 
 /** The Yoruba town map (12/11, art/blender/yoruba_village.py): one place per stage, names + sections from STAGE_PLANS.
