@@ -391,7 +391,7 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
         })()}
         {act.count && count > 0 && (
           <span className="as-count" key={count} style={{ left: `${npc.x - nW * 0.45}%`, top: `${npc.y - npc.h * 0.55}%`, zIndex: 2150 }}>
-            {act.unit ? `₦${count * act.unit}` : count} · <b>{pack.number(count * (act.unit ?? 1))}</b>
+            {act.unit ? `${pack.cur ?? '₦'}${count * act.unit}` : count} · <b>{pack.number(count * (act.unit ?? 1))}</b>
           </span>
         )}
         {act.put && !carry && [...new Set(Object.keys(def.actions).filter(k => k.startsWith('put:')).map(k => k.split(':')[1]))]
@@ -423,13 +423,13 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
         <div className="as-countbar">
           <button type="button" className="as-countbtn as-countbtn--undo" disabled={!count} onClick={() => setCount(c => Math.max(0, c - 1))}>↩</button>
           <button type="button" className="as-countbtn" disabled={!count} onClick={giveCount}>
-            {count ? (english ? `Give ${act.unit ? '₦' : ''}${count * (act.unit ?? 1)}` : `Donner ${act.unit ? '₦' : ''}${count * (act.unit ?? 1)}`) : (english ? 'Tap to count' : 'Touche pour compter')}
+            {count ? (english ? `Give ${act.unit ? (pack.cur ?? '₦') : ''}${count * (act.unit ?? 1)}` : `Donner ${act.unit ? (pack.cur ?? '₦') : ''}${count * (act.unit ?? 1)}`) : (english ? 'Tap to count' : 'Touche pour compter')}
           </button>
         </div>
       )}
       {answered && (
         <p className="as-overview"><b>{act.line}</b> = {act.count
-          ? `${act.unit ? '₦' : ''}${exercise.correctAnswer} (${pack.number(Number(exercise.correctAnswer))})`
+          ? `${act.unit ? (pack.cur ?? '₦') : ''}${exercise.correctAnswer} (${pack.number(Number(exercise.correctAnswer))})`
           : def.actions[goal].label[english ? 0 : 1]}</p>
       )}
     </div>

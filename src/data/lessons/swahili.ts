@@ -24600,5 +24600,8193 @@ export const swahiliLessons: Array<RawLesson | Lesson> = [
     ]
   },
   // <<< stage-3
+  // >>> stage-4 (art/lessons/swahili_stage4.py)
+  {
+    "id": "sw-k4a-1",
+    "stageId": "swahili-stage-4",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Dukani: at the shop",
+    "titleFr": "Dukani : à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Tafadhali, nipe sabuni.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Tafadhali, nipe sabuni. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Sabuni\" = soap.",
+        "explainFr": "« Sabuni » = savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Tafadhali, nipe sabuni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Duka\" mean?",
+        "questionFr": "Que veut dire « Duka » ?",
+        "correctAnswer": "Shop",
+        "options": [
+          "Shop",
+          "Soap",
+          "Eggs",
+          "Rice (uncooked)"
+        ],
+        "correctAnswerFr": "Boutique",
+        "optionsFr": [
+          "Boutique",
+          "Savon",
+          "Œufs",
+          "Riz (cru)"
+        ],
+        "explain": "\"Duka\" = a shop; the shopkeeper is \"mwenye duka\" (the one with the shop).",
+        "explainFr": "« Duka » = une boutique ; le boutiquier est « mwenye duka » (celui qui a la boutique)."
+      },
+      {
+        "id": "sw-k4a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sabuni\" mean?",
+        "questionFr": "Que veut dire « Sabuni » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Soap",
+          "Bread",
+          "Rice (uncooked)",
+          "Oil"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Savon",
+          "Pain",
+          "Riz (cru)",
+          "Huile"
+        ],
+        "explain": "\"Sabuni\" = Soap.",
+        "explainFr": "« Sabuni » = Savon."
+      },
+      {
+        "id": "sw-k4a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Nataka mkate.\"",
+        "questionFr": "Fais ce que demande Juma : « Nataka mkate. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Mkate\" = bread: for chai in the morning.",
+        "explainFr": "« Mkate » = pain : pour le chai du matin.",
+        "act": {
+          "scene": "shop",
+          "line": "Nataka mkate.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sw-k4a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mkate\" mean?",
+        "questionFr": "Que veut dire « Mkate » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Shop",
+          "Rice (uncooked)",
+          "Sugar",
+          "Bread"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Boutique",
+          "Riz (cru)",
+          "Sucre",
+          "Pain"
+        ],
+        "explain": "\"Mkate\" = Bread.",
+        "explainFr": "« Mkate » = Pain."
+      },
+      {
+        "id": "sw-k4a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mayai\" mean?",
+        "questionFr": "Que veut dire « Mayai » ?",
+        "correctAnswer": "Eggs",
+        "options": [
+          "Rice (uncooked)",
+          "Eggs",
+          "Sugar",
+          "Shop"
+        ],
+        "correctAnswerFr": "Œufs",
+        "optionsFr": [
+          "Riz (cru)",
+          "Œufs",
+          "Sucre",
+          "Boutique"
+        ],
+        "explain": "\"Yai\" = one egg, \"mayai\" = eggs.",
+        "explainFr": "« Yai » = un œuf, « mayai » = des œufs."
+      },
+      {
+        "id": "sw-k4a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Nipe mayai, mwanangu.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Nipe mayai, mwanangu. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Mayai\" = eggs.",
+        "explainFr": "« Mayai » = œufs.",
+        "act": {
+          "scene": "shop",
+          "line": "Nipe mayai, mwanangu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k4a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mafuta\" mean?",
+        "questionFr": "Que veut dire « Mafuta » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Sugar",
+          "Oil",
+          "Shop",
+          "Rice (uncooked)"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Sucre",
+          "Huile",
+          "Boutique",
+          "Riz (cru)"
+        ],
+        "explain": "\"Mafuta\" = Oil.",
+        "explainFr": "« Mafuta » = Huile."
+      },
+      {
+        "id": "sw-k4a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mchele\" mean?",
+        "questionFr": "Que veut dire « Mchele » ?",
+        "correctAnswer": "Rice (uncooked)",
+        "options": [
+          "Bread",
+          "Eggs",
+          "Rice (uncooked)",
+          "Oil"
+        ],
+        "correctAnswerFr": "Riz (cru)",
+        "optionsFr": [
+          "Pain",
+          "Œufs",
+          "Riz (cru)",
+          "Huile"
+        ],
+        "explain": "\"Mchele\" = rice you buy; cooked rice is \"wali\". Swahili has two words!",
+        "explainFr": "« Mchele » = le riz qu'on achète ; le riz cuit, c'est « wali ». Le swahili a deux mots !"
+      },
+      {
+        "id": "sw-k4a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Mafuta, tafadhali.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Mafuta, tafadhali. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "\"Mafuta\" = oil.",
+        "explainFr": "« Mafuta » = huile.",
+        "act": {
+          "scene": "shop",
+          "line": "Mafuta, tafadhali.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Sukari\" mean?",
+        "questionFr": "Que veut dire « Sukari » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Eggs",
+          "Sugar",
+          "Oil",
+          "Shop"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Œufs",
+          "Sucre",
+          "Huile",
+          "Boutique"
+        ],
+        "explain": "\"Sukari\" = Sugar.",
+        "explainFr": "« Sukari » = Sucre."
+      },
+      {
+        "id": "sw-k4a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shop\" in Swahili?",
+        "questionFr": "Comment dit-on « Boutique » en swahili ?",
+        "correctAnswer": "Duka",
+        "options": [
+          "Sabuni",
+          "Mkate",
+          "Duka",
+          "Mafuta"
+        ],
+        "explain": "\"Duka\" = a shop; the shopkeeper is \"mwenye duka\" (the one with the shop).",
+        "explainFr": "« Duka » = une boutique ; le boutiquier est « mwenye duka » (celui qui a la boutique)."
+      },
+      {
+        "id": "sw-k4a1-q13",
+        "type": "multiple-choice",
+        "question": "Mama cooks rice for dinner. Which word for the cooked rice?",
+        "questionFr": "Maman cuit du riz pour le dîner. Quel mot pour le riz cuit ?",
+        "correctAnswer": "Wali",
+        "options": [
+          "Wali",
+          "Mchele",
+          "Mkate",
+          "Sukari"
+        ],
+        "explain": "Mchele = rice in the bag; wali = cooked rice on the plate.",
+        "explainFr": "Mchele = le riz dans le sac ; wali = le riz cuit dans l'assiette."
+      },
+      {
+        "id": "sw-k4a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Swahili?",
+        "questionFr": "Comment dit-on « Pain » en swahili ?",
+        "correctAnswer": "Mkate",
+        "options": [
+          "Mkate",
+          "Mayai",
+          "Duka",
+          "Mafuta"
+        ],
+        "explain": "\"Mkate\" = Bread.",
+        "explainFr": "« Mkate » = Pain."
+      },
+      {
+        "id": "sw-k4a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Swahili?",
+        "questionFr": "Comment dit-on « Savon » en swahili ?",
+        "correctAnswer": "Sabuni",
+        "options": [
+          "Sabuni",
+          "Duka",
+          "Mchele",
+          "Mafuta"
+        ],
+        "explain": "\"Sabuni\" = Soap.",
+        "explainFr": "« Sabuni » = Savon."
+      },
+      {
+        "id": "sw-k4a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Nipe mchele, tafadhali.\"",
+        "questionFr": "Fais ce que demande Juma : « Nipe mchele, tafadhali. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Mchele\" = rice (to cook).",
+        "explainFr": "« Mchele » = riz (à cuire).",
+        "act": {
+          "scene": "shop",
+          "line": "Nipe mchele, tafadhali.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sw-k4a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eggs\" in Swahili?",
+        "questionFr": "Comment dit-on « Œufs » en swahili ?",
+        "correctAnswer": "Mayai",
+        "options": [
+          "Sabuni",
+          "Mayai",
+          "Mafuta",
+          "Sukari"
+        ],
+        "explain": "\"Yai\" = one egg, \"mayai\" = eggs.",
+        "explainFr": "« Yai » = un œuf, « mayai » = des œufs."
+      },
+      {
+        "id": "sw-k4a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice (uncooked)\" in Swahili?",
+        "questionFr": "Comment dit-on « Riz (cru) » en swahili ?",
+        "correctAnswer": "Mchele",
+        "options": [
+          "Mafuta",
+          "Sabuni",
+          "Mayai",
+          "Mchele"
+        ],
+        "explain": "\"Mchele\" = rice you buy; cooked rice is \"wali\". Swahili has two words!",
+        "explainFr": "« Mchele » = le riz qu'on achète ; le riz cuit, c'est « wali ». Le swahili a deux mots !"
+      },
+      {
+        "id": "sw-k4a1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Na sukari kwa chai.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Na sukari kwa chai. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the bread",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Na sukari\" = and sugar, \"kwa chai\" = for the tea.",
+        "explainFr": "« Na sukari » = et du sucre, « kwa chai » = pour le thé.",
+        "act": {
+          "scene": "shop",
+          "line": "Na sukari kwa chai.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k4a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Swahili?",
+        "questionFr": "Comment dit-on « Huile » en swahili ?",
+        "correctAnswer": "Mafuta",
+        "options": [
+          "Mchele",
+          "Duka",
+          "Sabuni",
+          "Mafuta"
+        ],
+        "explain": "\"Mafuta\" = Oil.",
+        "explainFr": "« Mafuta » = Huile."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4a-2",
+    "stageId": "swahili-stage-4",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Rangi: colours",
+    "titleFr": "Rangi : les couleurs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4a2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Rangi\" mean?",
+        "questionFr": "Que veut dire « Rangi » ?",
+        "correctAnswer": "Colour",
+        "options": [
+          "Black (for a ki- thing)",
+          "White (for a ki- thing)",
+          "Yellow",
+          "Colour"
+        ],
+        "correctAnswerFr": "Couleur",
+        "optionsFr": [
+          "Noir (chose en ki-)",
+          "Blanc (chose en ki-)",
+          "Jaune",
+          "Couleur"
+        ],
+        "explain": "\"Rangi\" = Colour.",
+        "explainFr": "« Rangi » = Couleur."
+      },
+      {
+        "id": "sw-k4a2-q2",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Nipe kikombe chekundu.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Nipe kikombe chekundu. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kikombe chekundu\" = the red cup: the colour comes AFTER the thing.",
+        "explainFr": "« Kikombe chekundu » = la tasse rouge : la couleur vient APRÈS la chose.",
+        "act": {
+          "scene": "shop",
+          "line": "Nipe kikombe chekundu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Chekundu\" mean?",
+        "questionFr": "Que veut dire « Chekundu » ?",
+        "correctAnswer": "Red (for a ki- thing)",
+        "options": [
+          "Cup",
+          "Black (for a ki- thing)",
+          "Colour",
+          "Red (for a ki- thing)"
+        ],
+        "correctAnswerFr": "Rouge (chose en ki-)",
+        "optionsFr": [
+          "Tasse",
+          "Noir (chose en ki-)",
+          "Couleur",
+          "Rouge (chose en ki-)"
+        ],
+        "explain": "\"-ekundu\" = red; with kikombe it becomes chekundu.",
+        "explainFr": "« -ekundu » = rouge ; avec kikombe, ça donne chekundu."
+      },
+      {
+        "id": "sw-k4a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Cheupe\" mean?",
+        "questionFr": "Que veut dire « Cheupe » ?",
+        "correctAnswer": "White (for a ki- thing)",
+        "options": [
+          "Red (for a ki- thing)",
+          "White (for a ki- thing)",
+          "Cup",
+          "Colour"
+        ],
+        "correctAnswerFr": "Blanc (chose en ki-)",
+        "optionsFr": [
+          "Rouge (chose en ki-)",
+          "Blanc (chose en ki-)",
+          "Tasse",
+          "Couleur"
+        ],
+        "explain": "\"Cheupe\" = White (for a ki- thing).",
+        "explainFr": "« Cheupe » = Blanc (chose en ki-)."
+      },
+      {
+        "id": "sw-k4a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Cheusi\" mean?",
+        "questionFr": "Que veut dire « Cheusi » ?",
+        "correctAnswer": "Black (for a ki- thing)",
+        "options": [
+          "Yellow",
+          "White (for a ki- thing)",
+          "Colour",
+          "Black (for a ki- thing)"
+        ],
+        "correctAnswerFr": "Noir (chose en ki-)",
+        "optionsFr": [
+          "Jaune",
+          "Blanc (chose en ki-)",
+          "Couleur",
+          "Noir (chose en ki-)"
+        ],
+        "explain": "\"Cheusi\" = Black (for a ki- thing).",
+        "explainFr": "« Cheusi » = Noir (chose en ki-)."
+      },
+      {
+        "id": "sw-k4a2-q6",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Nataka kikombe cheupe.\"",
+        "questionFr": "Fais ce que demande Juma : « Nataka kikombe cheupe. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Cheupe\" = white.",
+        "explainFr": "« Cheupe » = blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "Nataka kikombe cheupe.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sw-k4a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Njano\" mean?",
+        "questionFr": "Que veut dire « Njano » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "White (for a ki- thing)",
+          "Black (for a ki- thing)",
+          "Yellow",
+          "Red (for a ki- thing)"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Blanc (chose en ki-)",
+          "Noir (chose en ki-)",
+          "Jaune",
+          "Rouge (chose en ki-)"
+        ],
+        "explain": "\"Njano\" = yellow; it never changes: kikombe cha njano = a cup of yellow.",
+        "explainFr": "« Njano » = jaune ; il ne change pas : kikombe cha njano."
+      },
+      {
+        "id": "sw-k4a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kikombe\" mean?",
+        "questionFr": "Que veut dire « Kikombe » ?",
+        "correctAnswer": "Cup",
+        "options": [
+          "Yellow",
+          "Black (for a ki- thing)",
+          "Red (for a ki- thing)",
+          "Cup"
+        ],
+        "correctAnswerFr": "Tasse",
+        "optionsFr": [
+          "Jaune",
+          "Noir (chose en ki-)",
+          "Rouge (chose en ki-)",
+          "Tasse"
+        ],
+        "explain": "\"Kikombe\" = Cup.",
+        "explainFr": "« Kikombe » = Tasse."
+      },
+      {
+        "id": "sw-k4a2-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Swahili?",
+        "questionFr": "Comment dit-on « Tasse » en swahili ?",
+        "correctAnswer": "Kikombe",
+        "options": [
+          "Cheusi",
+          "Rangi",
+          "Chekundu",
+          "Kikombe"
+        ],
+        "explain": "\"Kikombe\" = Cup.",
+        "explainFr": "« Kikombe » = Tasse."
+      },
+      {
+        "id": "sw-k4a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Kikombe cheusi, tafadhali.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Kikombe cheusi, tafadhali. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Cheusi\" = black.",
+        "explainFr": "« Cheusi » = noir.",
+        "act": {
+          "scene": "shop",
+          "line": "Kikombe cheusi, tafadhali.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k4a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Colour\" in Swahili?",
+        "questionFr": "Comment dit-on « Couleur » en swahili ?",
+        "correctAnswer": "Rangi",
+        "options": [
+          "Njano",
+          "Rangi",
+          "Chekundu",
+          "Cheusi"
+        ],
+        "explain": "\"Rangi\" = Colour.",
+        "explainFr": "« Rangi » = Couleur."
+      },
+      {
+        "id": "sw-k4a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"White (for a ki- thing)\" in Swahili?",
+        "questionFr": "Comment dit-on « Blanc (chose en ki-) » en swahili ?",
+        "correctAnswer": "Cheupe",
+        "options": [
+          "Cheupe",
+          "Chekundu",
+          "Cheusi",
+          "Kikombe"
+        ],
+        "explain": "\"Cheupe\" = White (for a ki- thing).",
+        "explainFr": "« Cheupe » = Blanc (chose en ki-)."
+      },
+      {
+        "id": "sw-k4a2-q13",
+        "type": "multiple-choice",
+        "question": "Why \"kikombe chekundu\" but \"kanga nyekundu\"?",
+        "questionFr": "Pourquoi « kikombe chekundu » mais « kanga nyekundu » ?",
+        "correctAnswer": "The colour agrees with the thing",
+        "options": [
+          "The colour agrees with the thing",
+          "One is a mistake",
+          "They are different colours",
+          "It depends on the day"
+        ],
+        "correctAnswerFr": "La couleur s'accorde avec la chose",
+        "optionsFr": [
+          "La couleur s'accorde avec la chose",
+          "L'un est une erreur",
+          "Ce sont des couleurs différentes",
+          "Ça dépend du jour"
+        ],
+        "explain": "Swahili adjectives take the class of the noun: ki- things (kikombe) -> chekundu; n- things (kanga) -> nyekundu.",
+        "explainFr": "Les adjectifs swahili prennent la classe du nom : ki- (kikombe) -> chekundu ; n- (kanga) -> nyekundu."
+      },
+      {
+        "id": "sw-k4a2-q14",
+        "type": "type-answer",
+        "question": "Type \"Red (for a ki- thing)\" in Swahili",
+        "questionFr": "Écris « Rouge (chose en ki-) » en swahili",
+        "correctAnswer": "Chekundu",
+        "explain": "\"-ekundu\" = red; with kikombe it becomes chekundu.",
+        "explainFr": "« -ekundu » = rouge ; avec kikombe, ça donne chekundu."
+      },
+      {
+        "id": "sw-k4a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red (for a ki- thing)\" in Swahili?",
+        "questionFr": "Comment dit-on « Rouge (chose en ki-) » en swahili ?",
+        "correctAnswer": "Chekundu",
+        "options": [
+          "Cheusi",
+          "Cheupe",
+          "Kikombe",
+          "Chekundu"
+        ],
+        "explain": "\"-ekundu\" = red; with kikombe it becomes chekundu.",
+        "explainFr": "« -ekundu » = rouge ; avec kikombe, ça donne chekundu."
+      },
+      {
+        "id": "sw-k4a2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Nipe kikombe cha njano.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Nipe kikombe cha njano. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Cha njano\" = (of) yellow.",
+        "explainFr": "« Cha njano » = jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Nipe kikombe cha njano.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Swahili?",
+        "questionFr": "Comment dit-on « Jaune » en swahili ?",
+        "correctAnswer": "Njano",
+        "options": [
+          "Njano",
+          "Cheupe",
+          "Kikombe",
+          "Cheusi"
+        ],
+        "explain": "\"Njano\" = yellow; it never changes: kikombe cha njano = a cup of yellow.",
+        "explainFr": "« Njano » = jaune ; il ne change pas : kikombe cha njano."
+      },
+      {
+        "id": "sw-k4a2-q18",
+        "type": "type-answer",
+        "question": "Type \"White (for a ki- thing)\" in Swahili",
+        "questionFr": "Écris « Blanc (chose en ki-) » en swahili",
+        "correctAnswer": "Cheupe",
+        "explain": "\"Cheupe\" = White (for a ki- thing).",
+        "explainFr": "« Cheupe » = Blanc (chose en ki-)."
+      },
+      {
+        "id": "sw-k4a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black (for a ki- thing)\" in Swahili?",
+        "questionFr": "Comment dit-on « Noir (chose en ki-) » en swahili ?",
+        "correctAnswer": "Cheusi",
+        "options": [
+          "Cheupe",
+          "Kikombe",
+          "Cheusi",
+          "Rangi"
+        ],
+        "explain": "\"Cheusi\" = Black (for a ki- thing).",
+        "explainFr": "« Cheusi » = Noir (chose en ki-)."
+      },
+      {
+        "id": "sw-k4a2-q20",
+        "type": "type-answer",
+        "question": "Type \"Colour\" in Swahili",
+        "questionFr": "Écris « Couleur » en swahili",
+        "correctAnswer": "Rangi",
+        "explain": "\"Rangi\" = Colour.",
+        "explainFr": "« Rangi » = Couleur."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4a-3",
+    "stageId": "swahili-stage-4",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Bei: prices in tens",
+    "titleFr": "Bei : les prix par dizaines",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4a3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Thelathini\" mean?",
+        "questionFr": "Que veut dire « Thelathini » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Thirty",
+          "Sixty",
+          "Fifty",
+          "Forty"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Trente",
+          "Soixante",
+          "Cinquante",
+          "Quarante"
+        ],
+        "explain": "\"Thelathini\" = Thirty.",
+        "explainFr": "« Thelathini » = Trente."
+      },
+      {
+        "id": "sw-k4a3-q2",
+        "type": "multiple-choice",
+        "question": "Juma brought things for the shop and says: \"Shilingi ishirini, tafadhali.\" Pay with 10-shilling coins.",
+        "questionFr": "Juma a livré la boutique et dit : « Shilingi ishirini, tafadhali. » Paie avec des pièces de 10 shillings.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Ishirini\" = twenty: two coins of ten.",
+        "explainFr": "« Ishirini » = vingt : deux pièces de dix.",
+        "act": {
+          "scene": "shop",
+          "line": "Shilingi ishirini, tafadhali.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sw-k4a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Arobaini\" mean?",
+        "questionFr": "Que veut dire « Arobaini » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Seventy",
+          "Thirty",
+          "Forty",
+          "Sixty"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "Soixante-dix",
+          "Trente",
+          "Quarante",
+          "Soixante"
+        ],
+        "explain": "\"Arobaini\" = Forty.",
+        "explainFr": "« Arobaini » = Quarante."
+      },
+      {
+        "id": "sw-k4a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Hamsini\" mean?",
+        "questionFr": "Que veut dire « Hamsini » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Sixty",
+          "Forty",
+          "Fifty",
+          "Eighty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Soixante",
+          "Quarante",
+          "Cinquante",
+          "Quatre-vingts"
+        ],
+        "explain": "\"Hamsini\" = Fifty.",
+        "explainFr": "« Hamsini » = Cinquante."
+      },
+      {
+        "id": "sw-k4a3-q5",
+        "type": "multiple-choice",
+        "question": "Zawadi brought things for the shop and says: \"Ni shilingi thelathini.\" Pay with 10-shilling coins.",
+        "questionFr": "Zawadi a livré la boutique et dit : « Ni shilingi thelathini. » Paie avec des pièces de 10 shillings.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"Thelathini\" = thirty.",
+        "explainFr": "« Thelathini » = trente.",
+        "act": {
+          "scene": "shop",
+          "line": "Ni shilingi thelathini.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sw-k4a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sitini\" mean?",
+        "questionFr": "Que veut dire « Sitini » ?",
+        "correctAnswer": "Sixty",
+        "options": [
+          "Sixty",
+          "Thirty",
+          "Fifty",
+          "Forty"
+        ],
+        "correctAnswerFr": "Soixante",
+        "optionsFr": [
+          "Soixante",
+          "Trente",
+          "Cinquante",
+          "Quarante"
+        ],
+        "explain": "\"Sitini\" = Sixty.",
+        "explainFr": "« Sitini » = Soixante."
+      },
+      {
+        "id": "sw-k4a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Sabini\" mean?",
+        "questionFr": "Que veut dire « Sabini » ?",
+        "correctAnswer": "Seventy",
+        "options": [
+          "Fifty",
+          "Thirty",
+          "Seventy",
+          "Eighty"
+        ],
+        "correctAnswerFr": "Soixante-dix",
+        "optionsFr": [
+          "Cinquante",
+          "Trente",
+          "Soixante-dix",
+          "Quatre-vingts"
+        ],
+        "explain": "\"Sabini\" = Seventy.",
+        "explainFr": "« Sabini » = Soixante-dix."
+      },
+      {
+        "id": "sw-k4a3-q8",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari brought things for the shop and says: \"Shilingi arobaini.\" Pay with 10-shilling coins.",
+        "questionFr": "Mzee Bakari a livré la boutique et dit : « Shilingi arobaini. » Paie avec des pièces de 10 shillings.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "\"Arobaini\" = forty.",
+        "explainFr": "« Arobaini » = quarante.",
+        "act": {
+          "scene": "shop",
+          "line": "Shilingi arobaini.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sw-k4a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Themanini\" mean?",
+        "questionFr": "Que veut dire « Themanini » ?",
+        "correctAnswer": "Eighty",
+        "options": [
+          "Seventy",
+          "Sixty",
+          "Forty",
+          "Eighty"
+        ],
+        "correctAnswerFr": "Quatre-vingts",
+        "optionsFr": [
+          "Soixante-dix",
+          "Soixante",
+          "Quarante",
+          "Quatre-vingts"
+        ],
+        "explain": "\"Themanini\" = Eighty.",
+        "explainFr": "« Themanini » = Quatre-vingts."
+      },
+      {
+        "id": "sw-k4a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Swahili?",
+        "questionFr": "Comment dit-on « Quarante » en swahili ?",
+        "correctAnswer": "Arobaini",
+        "options": [
+          "Arobaini",
+          "Hamsini",
+          "Sabini",
+          "Themanini"
+        ],
+        "explain": "\"Arobaini\" = Forty.",
+        "explainFr": "« Arobaini » = Quarante."
+      },
+      {
+        "id": "sw-k4a3-q11",
+        "type": "multiple-choice",
+        "question": "Most Swahili tens (thelathini, arobaini, hamsini) come from which language?",
+        "questionFr": "La plupart des dizaines (thelathini, arobaini, hamsini) viennent de quelle langue ?",
+        "correctAnswer": "Arabic",
+        "options": [
+          "Arabic",
+          "English",
+          "Portuguese",
+          "Chinese"
+        ],
+        "correctAnswerFr": "Arabe",
+        "optionsFr": [
+          "Arabe",
+          "Anglais",
+          "Portugais",
+          "Chinois"
+        ],
+        "explain": "Centuries of trade across the Indian Ocean gave Swahili many Arabic words: the tens, kitabu (book), dunia (world).",
+        "explainFr": "Des siècles de commerce dans l'océan Indien ont donné au swahili beaucoup de mots arabes : les dizaines, kitabu, dunia."
+      },
+      {
+        "id": "sw-k4a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighty\" in Swahili?",
+        "questionFr": "Comment dit-on « Quatre-vingts » en swahili ?",
+        "correctAnswer": "Themanini",
+        "options": [
+          "Themanini",
+          "Arobaini",
+          "Hamsini",
+          "Thelathini"
+        ],
+        "explain": "\"Themanini\" = Eighty.",
+        "explainFr": "« Themanini » = Quatre-vingts."
+      },
+      {
+        "id": "sw-k4a3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventy\" in Swahili?",
+        "questionFr": "Comment dit-on « Soixante-dix » en swahili ?",
+        "correctAnswer": "Sabini",
+        "options": [
+          "Sitini",
+          "Thelathini",
+          "Sabini",
+          "Themanini"
+        ],
+        "explain": "\"Sabini\" = Seventy.",
+        "explainFr": "« Sabini » = Soixante-dix."
+      },
+      {
+        "id": "sw-k4a3-q14",
+        "type": "multiple-choice",
+        "question": "Juma brought things for the shop and says: \"Shilingi hamsini, tafadhali.\" Pay with 10-shilling coins.",
+        "questionFr": "Juma a livré la boutique et dit : « Shilingi hamsini, tafadhali. » Paie avec des pièces de 10 shillings.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "\"Hamsini\" = fifty.",
+        "explainFr": "« Hamsini » = cinquante.",
+        "act": {
+          "scene": "shop",
+          "line": "Shilingi hamsini, tafadhali.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sw-k4a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Swahili?",
+        "questionFr": "Comment dit-on « Trente » en swahili ?",
+        "correctAnswer": "Thelathini",
+        "options": [
+          "Sitini",
+          "Hamsini",
+          "Thelathini",
+          "Themanini"
+        ],
+        "explain": "\"Thelathini\" = Thirty.",
+        "explainFr": "« Thelathini » = Trente."
+      },
+      {
+        "id": "sw-k4a3-q16",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Swahili",
+        "questionFr": "Écris « Trente » en swahili",
+        "correctAnswer": "Thelathini",
+        "explain": "\"Thelathini\" = Thirty.",
+        "explainFr": "« Thelathini » = Trente."
+      },
+      {
+        "id": "sw-k4a3-q17",
+        "type": "multiple-choice",
+        "question": "Zawadi brought things for the shop and says: \"Ni sitini.\" Pay with 10-shilling coins.",
+        "questionFr": "Zawadi a livré la boutique et dit : « Ni sitini. » Paie avec des pièces de 10 shillings.",
+        "correctAnswer": "60",
+        "options": [
+          "50",
+          "60",
+          "70",
+          "80"
+        ],
+        "explain": "\"Sitini\" = sixty.",
+        "explainFr": "« Sitini » = soixante.",
+        "act": {
+          "scene": "shop",
+          "line": "Ni sitini.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sw-k4a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixty\" in Swahili?",
+        "questionFr": "Comment dit-on « Soixante » en swahili ?",
+        "correctAnswer": "Sitini",
+        "options": [
+          "Sitini",
+          "Hamsini",
+          "Themanini",
+          "Sabini"
+        ],
+        "explain": "\"Sitini\" = Sixty.",
+        "explainFr": "« Sitini » = Soixante."
+      },
+      {
+        "id": "sw-k4a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifty\" in Swahili?",
+        "questionFr": "Comment dit-on « Cinquante » en swahili ?",
+        "correctAnswer": "Hamsini",
+        "options": [
+          "Sabini",
+          "Arobaini",
+          "Themanini",
+          "Hamsini"
+        ],
+        "explain": "\"Hamsini\" = Fifty.",
+        "explainFr": "« Hamsini » = Cinquante."
+      },
+      {
+        "id": "sw-k4a3-q20",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari brought things for the shop and says: \"Shilingi themanini.\" Pay with 10-shilling coins.",
+        "questionFr": "Mzee Bakari a livré la boutique et dit : « Shilingi themanini. » Paie avec des pièces de 10 shillings.",
+        "correctAnswer": "80",
+        "options": [
+          "70",
+          "80",
+          "90",
+          "100"
+        ],
+        "explain": "\"Themanini\" = eighty. Big delivery!",
+        "explainFr": "« Themanini » = quatre-vingts. Grosse livraison !",
+        "act": {
+          "scene": "shop",
+          "line": "Shilingi themanini.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "sw-k4a-4",
+    "stageId": "swahili-stage-4",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Juu, ndani, chini: on, in, under",
+    "titleFr": "Juu, ndani, chini : sur, dans, sous",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Juu ya\" mean?",
+        "questionFr": "Que veut dire « Juu ya » ?",
+        "correctAnswer": "On top of",
+        "options": [
+          "Inside",
+          "On top of",
+          "Bench",
+          "Put"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Dans",
+          "Sur",
+          "Banc",
+          "Mets"
+        ],
+        "explain": "\"Juu ya\" = On top of.",
+        "explainFr": "« Juu ya » = Sur."
+      },
+      {
+        "id": "sw-k4a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Weka sabuni juu ya meza.\"",
+        "questionFr": "Fais ce que dit Zawadi : « Weka sabuni juu ya meza. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the bread on the table",
+          "Put the eggs under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le pain sur la table",
+          "Mets les œufs sous le banc"
+        ],
+        "explain": "\"Juu ya meza\" = on (top of) the table.",
+        "explainFr": "« Juu ya meza » = sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Weka sabuni juu ya meza.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sw-k4a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndani ya\" mean?",
+        "questionFr": "Que veut dire « Ndani ya » ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Basket",
+          "Inside",
+          "Put",
+          "Bench"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Panier",
+          "Dans",
+          "Mets",
+          "Banc"
+        ],
+        "explain": "\"Ndani ya\" = Inside.",
+        "explainFr": "« Ndani ya » = Dans."
+      },
+      {
+        "id": "sw-k4a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Chini ya\" mean?",
+        "questionFr": "Que veut dire « Chini ya » ?",
+        "correctAnswer": "Under",
+        "options": [
+          "Under",
+          "On top of",
+          "Inside",
+          "Bench"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Sous",
+          "Sur",
+          "Dans",
+          "Banc"
+        ],
+        "explain": "\"Chini ya\" = Under.",
+        "explainFr": "« Chini ya » = Sous."
+      },
+      {
+        "id": "sw-k4a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kikapu\" mean?",
+        "questionFr": "Que veut dire « Kikapu » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "On top of",
+          "Put",
+          "Basket",
+          "Under"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Sur",
+          "Mets",
+          "Panier",
+          "Sous"
+        ],
+        "explain": "\"Kikapu\" = Basket.",
+        "explainFr": "« Kikapu » = Panier."
+      },
+      {
+        "id": "sw-k4a4-q6",
+        "type": "multiple-choice",
+        "question": "Do what Juma says: \"Weka mayai ndani ya kikapu.\"",
+        "questionFr": "Fais ce que dit Juma : « Weka mayai ndani ya kikapu. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the soap under the bench",
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the oil in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets l'huile dans le panier"
+        ],
+        "explain": "\"Ndani ya kikapu\" = inside the basket.",
+        "explainFr": "« Ndani ya kikapu » = dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Weka mayai ndani ya kikapu.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "sw-k4a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Benchi\" mean?",
+        "questionFr": "Que veut dire « Benchi » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Bench",
+          "Put",
+          "Basket",
+          "On top of"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Banc",
+          "Mets",
+          "Panier",
+          "Sur"
+        ],
+        "explain": "\"Benchi\" = Bench.",
+        "explainFr": "« Benchi » = Banc."
+      },
+      {
+        "id": "sw-k4a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Weka\" mean?",
+        "questionFr": "Que veut dire « Weka » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Bench",
+          "Put",
+          "Under",
+          "Basket"
+        ],
+        "correctAnswerFr": "Mets",
+        "optionsFr": [
+          "Banc",
+          "Mets",
+          "Sous",
+          "Panier"
+        ],
+        "explain": "\"Weka\" = Put.",
+        "explainFr": "« Weka » = Mets."
+      },
+      {
+        "id": "sw-k4a4-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bench\" in Swahili?",
+        "questionFr": "Comment dit-on « Banc » en swahili ?",
+        "correctAnswer": "Benchi",
+        "options": [
+          "Chini ya",
+          "Benchi",
+          "Weka",
+          "Juu ya"
+        ],
+        "explain": "\"Benchi\" = Bench.",
+        "explainFr": "« Benchi » = Banc."
+      },
+      {
+        "id": "sw-k4a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari says: \"Weka mchele chini ya benchi.\"",
+        "questionFr": "Fais ce que dit Mzee Bakari : « Weka mchele chini ya benchi. »",
+        "correctAnswer": "Put the rice under the bench",
+        "options": [
+          "Put the bread on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz sous le banc",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "\"Chini ya benchi\" = under the bench.",
+        "explainFr": "« Chini ya benchi » = sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Weka mchele chini ya benchi.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "sw-k4a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Swahili?",
+        "questionFr": "Comment dit-on « Mets » en swahili ?",
+        "correctAnswer": "Weka",
+        "options": [
+          "Kikapu",
+          "Juu ya",
+          "Ndani ya",
+          "Weka"
+        ],
+        "explain": "\"Weka\" = Put.",
+        "explainFr": "« Weka » = Mets."
+      },
+      {
+        "id": "sw-k4a4-q12",
+        "type": "type-answer",
+        "question": "Type \"Inside\" in Swahili",
+        "questionFr": "Écris « Dans » en swahili",
+        "correctAnswer": "Ndani ya",
+        "explain": "\"Ndani ya\" = Inside.",
+        "explainFr": "« Ndani ya » = Dans."
+      },
+      {
+        "id": "sw-k4a4-q13",
+        "type": "type-answer",
+        "question": "Type \"Under\" in Swahili",
+        "questionFr": "Écris « Sous » en swahili",
+        "correctAnswer": "Chini ya",
+        "explain": "\"Chini ya\" = Under.",
+        "explainFr": "« Chini ya » = Sous."
+      },
+      {
+        "id": "sw-k4a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Weka mkate juu ya meza.\"",
+        "questionFr": "Fais ce que dit Zawadi : « Weka mkate juu ya meza. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread under the bench",
+          "Put the eggs on the table",
+          "Put the oil in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table",
+          "Mets l'huile dans le panier"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Weka mkate juu ya meza.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sw-k4a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Swahili?",
+        "questionFr": "Comment dit-on « Panier » en swahili ?",
+        "correctAnswer": "Kikapu",
+        "options": [
+          "Chini ya",
+          "Weka",
+          "Kikapu",
+          "Benchi"
+        ],
+        "explain": "\"Kikapu\" = Basket.",
+        "explainFr": "« Kikapu » = Panier."
+      },
+      {
+        "id": "sw-k4a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"On top of\" in Swahili?",
+        "questionFr": "Comment dit-on « Sur » en swahili ?",
+        "correctAnswer": "Juu ya",
+        "options": [
+          "Juu ya",
+          "Ndani ya",
+          "Benchi",
+          "Kikapu"
+        ],
+        "explain": "\"Juu ya\" = On top of.",
+        "explainFr": "« Juu ya » = Sur."
+      },
+      {
+        "id": "sw-k4a4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside\" in Swahili?",
+        "questionFr": "Comment dit-on « Dans » en swahili ?",
+        "correctAnswer": "Ndani ya",
+        "options": [
+          "Chini ya",
+          "Benchi",
+          "Ndani ya",
+          "Weka"
+        ],
+        "explain": "\"Ndani ya\" = Inside.",
+        "explainFr": "« Ndani ya » = Dans."
+      },
+      {
+        "id": "sw-k4a4-q18",
+        "type": "multiple-choice",
+        "question": "Do what Juma says: \"Weka mafuta chini ya benchi.\"",
+        "questionFr": "Fais ce que dit Juma : « Weka mafuta chini ya benchi. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the oil on the table",
+          "Put the oil under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets l'huile sur la table",
+          "Mets l'huile sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Weka mafuta chini ya benchi.",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "sw-k4a4-q19",
+        "type": "type-answer",
+        "question": "Type \"On top of\" in Swahili",
+        "questionFr": "Écris « Sur » en swahili",
+        "correctAnswer": "Juu ya",
+        "explain": "\"Juu ya\" = On top of.",
+        "explainFr": "« Juu ya » = Sur."
+      },
+      {
+        "id": "sw-k4a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Swahili?",
+        "questionFr": "Comment dit-on « Sous » en swahili ?",
+        "correctAnswer": "Chini ya",
+        "options": [
+          "Benchi",
+          "Chini ya",
+          "Ndani ya",
+          "Kikapu"
+        ],
+        "explain": "\"Chini ya\" = Under.",
+        "explainFr": "« Chini ya » = Sous."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4a-5",
+    "stageId": "swahili-stage-4",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the shop chest",
+    "titleFr": "Révision : le coffre de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Sabini\" mean?",
+        "questionFr": "Que veut dire « Sabini » ?",
+        "correctAnswer": "Seventy",
+        "options": [
+          "Fifty",
+          "Thirty",
+          "Seventy",
+          "Eighty"
+        ],
+        "correctAnswerFr": "Soixante-dix",
+        "optionsFr": [
+          "Cinquante",
+          "Trente",
+          "Soixante-dix",
+          "Quatre-vingts"
+        ],
+        "explain": "\"Sabini\" = Seventy.",
+        "explainFr": "« Sabini » = Soixante-dix."
+      },
+      {
+        "id": "sw-k4a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Swahili?",
+        "questionFr": "Comment dit-on « Panier » en swahili ?",
+        "correctAnswer": "Kikapu",
+        "options": [
+          "Chini ya",
+          "Weka",
+          "Kikapu",
+          "Benchi"
+        ],
+        "explain": "\"Kikapu\" = Basket.",
+        "explainFr": "« Kikapu » = Panier."
+      },
+      {
+        "id": "sw-k4a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kikombe\" mean?",
+        "questionFr": "Que veut dire « Kikombe » ?",
+        "correctAnswer": "Cup",
+        "options": [
+          "Yellow",
+          "Black (for a ki- thing)",
+          "Red (for a ki- thing)",
+          "Cup"
+        ],
+        "correctAnswerFr": "Tasse",
+        "optionsFr": [
+          "Jaune",
+          "Noir (chose en ki-)",
+          "Rouge (chose en ki-)",
+          "Tasse"
+        ],
+        "explain": "\"Kikombe\" = Cup.",
+        "explainFr": "« Kikombe » = Tasse."
+      },
+      {
+        "id": "sw-k4a5-q4",
+        "type": "multiple-choice",
+        "question": "Zawadi brought things for the shop and says: \"Ni sitini.\" Pay with 10-shilling coins.",
+        "questionFr": "Zawadi a livré la boutique et dit : « Ni sitini. » Paie avec des pièces de 10 shillings.",
+        "correctAnswer": "60",
+        "options": [
+          "50",
+          "60",
+          "70",
+          "80"
+        ],
+        "explain": "\"Sitini\" = sixty.",
+        "explainFr": "« Sitini » = soixante.",
+        "act": {
+          "scene": "shop",
+          "line": "Ni sitini.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sw-k4a5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Nipe kikombe chekundu.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Nipe kikombe chekundu. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kikombe chekundu\" = the red cup: the colour comes AFTER the thing.",
+        "explainFr": "« Kikombe chekundu » = la tasse rouge : la couleur vient APRÈS la chose.",
+        "act": {
+          "scene": "shop",
+          "line": "Nipe kikombe chekundu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4a5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Weka mkate juu ya meza.\"",
+        "questionFr": "Fais ce que dit Zawadi : « Weka mkate juu ya meza. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread under the bench",
+          "Put the eggs on the table",
+          "Put the oil in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table",
+          "Mets l'huile dans le panier"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Weka mkate juu ya meza.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sw-k4a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Duka\" mean?",
+        "questionFr": "Que veut dire « Duka » ?",
+        "correctAnswer": "Shop",
+        "options": [
+          "Shop",
+          "Soap",
+          "Eggs",
+          "Rice (uncooked)"
+        ],
+        "correctAnswerFr": "Boutique",
+        "optionsFr": [
+          "Boutique",
+          "Savon",
+          "Œufs",
+          "Riz (cru)"
+        ],
+        "explain": "\"Duka\" = a shop; the shopkeeper is \"mwenye duka\" (the one with the shop).",
+        "explainFr": "« Duka » = une boutique ; le boutiquier est « mwenye duka » (celui qui a la boutique)."
+      },
+      {
+        "id": "sw-k4a5-q8",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Swahili",
+        "questionFr": "Écris « Trente » en swahili",
+        "correctAnswer": "Thelathini",
+        "explain": "\"Thelathini\" = Thirty.",
+        "explainFr": "« Thelathini » = Trente."
+      },
+      {
+        "id": "sw-k4a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Swahili?",
+        "questionFr": "Comment dit-on « Tasse » en swahili ?",
+        "correctAnswer": "Kikombe",
+        "options": [
+          "Cheusi",
+          "Rangi",
+          "Chekundu",
+          "Kikombe"
+        ],
+        "explain": "\"Kikombe\" = Cup.",
+        "explainFr": "« Kikombe » = Tasse."
+      },
+      {
+        "id": "sw-k4a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice (uncooked)\" in Swahili?",
+        "questionFr": "Comment dit-on « Riz (cru) » en swahili ?",
+        "correctAnswer": "Mchele",
+        "options": [
+          "Mafuta",
+          "Sabuni",
+          "Mayai",
+          "Mchele"
+        ],
+        "explain": "\"Mchele\" = rice you buy; cooked rice is \"wali\". Swahili has two words!",
+        "explainFr": "« Mchele » = le riz qu'on achète ; le riz cuit, c'est « wali ». Le swahili a deux mots !"
+      },
+      {
+        "id": "sw-k4a5-q11",
+        "type": "type-answer",
+        "question": "Type \"White (for a ki- thing)\" in Swahili",
+        "questionFr": "Écris « Blanc (chose en ki-) » en swahili",
+        "correctAnswer": "Cheupe",
+        "explain": "\"Cheupe\" = White (for a ki- thing).",
+        "explainFr": "« Cheupe » = Blanc (chose en ki-)."
+      },
+      {
+        "id": "sw-k4a5-q12",
+        "type": "multiple-choice",
+        "question": "Most Swahili tens (thelathini, arobaini, hamsini) come from which language?",
+        "questionFr": "La plupart des dizaines (thelathini, arobaini, hamsini) viennent de quelle langue ?",
+        "correctAnswer": "Arabic",
+        "options": [
+          "Arabic",
+          "English",
+          "Portuguese",
+          "Chinese"
+        ],
+        "correctAnswerFr": "Arabe",
+        "optionsFr": [
+          "Arabe",
+          "Anglais",
+          "Portugais",
+          "Chinois"
+        ],
+        "explain": "Centuries of trade across the Indian Ocean gave Swahili many Arabic words: the tens, kitabu (book), dunia (world).",
+        "explainFr": "Des siècles de commerce dans l'océan Indien ont donné au swahili beaucoup de mots arabes : les dizaines, kitabu, dunia."
+      },
+      {
+        "id": "sw-k4a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Thelathini\" mean?",
+        "questionFr": "Que veut dire « Thelathini » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Thirty",
+          "Sixty",
+          "Fifty",
+          "Forty"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Trente",
+          "Soixante",
+          "Cinquante",
+          "Quarante"
+        ],
+        "explain": "\"Thelathini\" = Thirty.",
+        "explainFr": "« Thelathini » = Trente."
+      },
+      {
+        "id": "sw-k4a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Swahili?",
+        "questionFr": "Comment dit-on « Huile » en swahili ?",
+        "correctAnswer": "Mafuta",
+        "options": [
+          "Mchele",
+          "Duka",
+          "Sabuni",
+          "Mafuta"
+        ],
+        "explain": "\"Mafuta\" = Oil.",
+        "explainFr": "« Mafuta » = Huile."
+      },
+      {
+        "id": "sw-k4a5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Tafadhali, nipe sabuni.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Tafadhali, nipe sabuni. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Sabuni\" = soap.",
+        "explainFr": "« Sabuni » = savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Tafadhali, nipe sabuni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Swahili?",
+        "questionFr": "Comment dit-on « Mets » en swahili ?",
+        "correctAnswer": "Weka",
+        "options": [
+          "Kikapu",
+          "Juu ya",
+          "Ndani ya",
+          "Weka"
+        ],
+        "explain": "\"Weka\" = Put.",
+        "explainFr": "« Weka » = Mets."
+      },
+      {
+        "id": "sw-k4a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Ndani ya\" mean?",
+        "questionFr": "Que veut dire « Ndani ya » ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Basket",
+          "Inside",
+          "Put",
+          "Bench"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Panier",
+          "Dans",
+          "Mets",
+          "Banc"
+        ],
+        "explain": "\"Ndani ya\" = Inside.",
+        "explainFr": "« Ndani ya » = Dans."
+      },
+      {
+        "id": "sw-k4a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Benchi\" mean?",
+        "questionFr": "Que veut dire « Benchi » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Bench",
+          "Put",
+          "Basket",
+          "On top of"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Banc",
+          "Mets",
+          "Panier",
+          "Sur"
+        ],
+        "explain": "\"Benchi\" = Bench.",
+        "explainFr": "« Benchi » = Banc."
+      },
+      {
+        "id": "sw-k4a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Mkate\" mean?",
+        "questionFr": "Que veut dire « Mkate » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Shop",
+          "Rice (uncooked)",
+          "Sugar",
+          "Bread"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Boutique",
+          "Riz (cru)",
+          "Sucre",
+          "Pain"
+        ],
+        "explain": "\"Mkate\" = Bread.",
+        "explainFr": "« Mkate » = Pain."
+      },
+      {
+        "id": "sw-k4a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red (for a ki- thing)\" in Swahili?",
+        "questionFr": "Comment dit-on « Rouge (chose en ki-) » en swahili ?",
+        "correctAnswer": "Chekundu",
+        "options": [
+          "Cheusi",
+          "Cheupe",
+          "Kikombe",
+          "Chekundu"
+        ],
+        "explain": "\"-ekundu\" = red; with kikombe it becomes chekundu.",
+        "explainFr": "« -ekundu » = rouge ; avec kikombe, ça donne chekundu."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4a-6",
+    "stageId": "swahili-stage-4",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Siku dukani: a day in the shop",
+    "titleFr": "Siku dukani : une journée à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4a6-q1",
+        "type": "multiple-choice",
+        "question": "Morning: Mama Rehema leaves you her duka. She says \"Karibu dukani!\" Where are you?",
+        "questionFr": "Le matin : Mama Rehema te confie sa boutique. Elle dit « Karibu dukani ! » Où es-tu ?",
+        "correctAnswer": "At the shop",
+        "options": [
+          "At the shop",
+          "At school",
+          "At the market",
+          "At home"
+        ],
+        "correctAnswerFr": "À la boutique",
+        "optionsFr": [
+          "À la boutique",
+          "À l'école",
+          "Au marché",
+          "À la maison"
+        ]
+      },
+      {
+        "id": "sw-k4a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bench\" in Swahili?",
+        "questionFr": "Comment dit-on « Banc » en swahili ?",
+        "correctAnswer": "Benchi",
+        "options": [
+          "Chini ya",
+          "Benchi",
+          "Weka",
+          "Juu ya"
+        ],
+        "explain": "\"Benchi\" = Bench.",
+        "explainFr": "« Benchi » = Banc."
+      },
+      {
+        "id": "sw-k4a6-q3",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Nipe mkate, tafadhali.\"",
+        "questionFr": "Fais ce que demande Juma : « Nipe mkate, tafadhali. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "First customer: bread.",
+        "explainFr": "Premier client : du pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Nipe mkate, tafadhali.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sw-k4a6-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice (uncooked)\" in Swahili?",
+        "questionFr": "Comment dit-on « Riz (cru) » en swahili ?",
+        "correctAnswer": "Mchele",
+        "options": [
+          "Mafuta",
+          "Sabuni",
+          "Mayai",
+          "Mchele"
+        ],
+        "explain": "\"Mchele\" = rice you buy; cooked rice is \"wali\". Swahili has two words!",
+        "explainFr": "« Mchele » = le riz qu'on achète ; le riz cuit, c'est « wali ». Le swahili a deux mots !"
+      },
+      {
+        "id": "sw-k4a6-q5",
+        "type": "type-answer",
+        "question": "Type \"Inside\" in Swahili",
+        "questionFr": "Écris « Dans » en swahili",
+        "correctAnswer": "Ndani ya",
+        "explain": "\"Ndani ya\" = Inside.",
+        "explainFr": "« Ndani ya » = Dans."
+      },
+      {
+        "id": "sw-k4a6-q6",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Kikombe chekundu.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Kikombe chekundu. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The red cup.",
+        "explainFr": "La tasse rouge.",
+        "act": {
+          "scene": "shop",
+          "line": "Kikombe chekundu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4a6-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Colour\" in Swahili?",
+        "questionFr": "Comment dit-on « Couleur » en swahili ?",
+        "correctAnswer": "Rangi",
+        "options": [
+          "Njano",
+          "Rangi",
+          "Chekundu",
+          "Cheusi"
+        ],
+        "explain": "\"Rangi\" = Colour.",
+        "explainFr": "« Rangi » = Couleur."
+      },
+      {
+        "id": "sw-k4a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sabuni\" mean?",
+        "questionFr": "Que veut dire « Sabuni » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Soap",
+          "Bread",
+          "Rice (uncooked)",
+          "Oil"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Savon",
+          "Pain",
+          "Riz (cru)",
+          "Huile"
+        ],
+        "explain": "\"Sabuni\" = Soap.",
+        "explainFr": "« Sabuni » = Savon."
+      },
+      {
+        "id": "sw-k4a6-q9",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari brought things for the shop and says: \"Shilingi arobaini.\" Pay with 10-shilling coins.",
+        "questionFr": "Mzee Bakari a livré la boutique et dit : « Shilingi arobaini. » Paie avec des pièces de 10 shillings.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Pay the delivery.",
+        "explainFr": "Paie la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Shilingi arobaini.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sw-k4a6-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Benchi\" mean?",
+        "questionFr": "Que veut dire « Benchi » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Bench",
+          "Put",
+          "Basket",
+          "On top of"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Banc",
+          "Mets",
+          "Panier",
+          "Sur"
+        ],
+        "explain": "\"Benchi\" = Bench.",
+        "explainFr": "« Benchi » = Banc."
+      },
+      {
+        "id": "sw-k4a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Hamsini\" mean?",
+        "questionFr": "Que veut dire « Hamsini » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Sixty",
+          "Forty",
+          "Fifty",
+          "Eighty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Soixante",
+          "Quarante",
+          "Cinquante",
+          "Quatre-vingts"
+        ],
+        "explain": "\"Hamsini\" = Fifty.",
+        "explainFr": "« Hamsini » = Cinquante."
+      },
+      {
+        "id": "sw-k4a6-q12",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Weka mayai ndani ya kikapu.\"",
+        "questionFr": "Fais ce que dit Zawadi : « Weka mayai ndani ya kikapu. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the soap under the bench",
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the oil in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets l'huile dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Weka mayai ndani ya kikapu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sw-k4a6-q13",
+        "type": "multiple-choice",
+        "question": "Most Swahili tens (thelathini, arobaini, hamsini) come from which language?",
+        "questionFr": "La plupart des dizaines (thelathini, arobaini, hamsini) viennent de quelle langue ?",
+        "correctAnswer": "Arabic",
+        "options": [
+          "Arabic",
+          "English",
+          "Portuguese",
+          "Chinese"
+        ],
+        "correctAnswerFr": "Arabe",
+        "optionsFr": [
+          "Arabe",
+          "Anglais",
+          "Portugais",
+          "Chinois"
+        ],
+        "explain": "Centuries of trade across the Indian Ocean gave Swahili many Arabic words: the tens, kitabu (book), dunia (world).",
+        "explainFr": "Des siècles de commerce dans l'océan Indien ont donné au swahili beaucoup de mots arabes : les dizaines, kitabu, dunia."
+      },
+      {
+        "id": "sw-k4a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Swahili?",
+        "questionFr": "Comment dit-on « Savon » en swahili ?",
+        "correctAnswer": "Sabuni",
+        "options": [
+          "Sabuni",
+          "Duka",
+          "Mchele",
+          "Mafuta"
+        ],
+        "explain": "\"Sabuni\" = Soap.",
+        "explainFr": "« Sabuni » = Savon."
+      },
+      {
+        "id": "sw-k4a6-q15",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Na sukari kwa chai.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Na sukari kwa chai. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the bread",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "Sugar for the elder.",
+        "explainFr": "Du sucre pour l'ancien.",
+        "act": {
+          "scene": "shop",
+          "line": "Na sukari kwa chai.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k4a6-q16",
+        "type": "type-answer",
+        "question": "Type \"Under\" in Swahili",
+        "questionFr": "Écris « Sous » en swahili",
+        "correctAnswer": "Chini ya",
+        "explain": "\"Chini ya\" = Under.",
+        "explainFr": "« Chini ya » = Sous."
+      },
+      {
+        "id": "sw-k4a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eggs\" in Swahili?",
+        "questionFr": "Comment dit-on « Œufs » en swahili ?",
+        "correctAnswer": "Mayai",
+        "options": [
+          "Sabuni",
+          "Mayai",
+          "Mafuta",
+          "Sukari"
+        ],
+        "explain": "\"Yai\" = one egg, \"mayai\" = eggs.",
+        "explainFr": "« Yai » = un œuf, « mayai » = des œufs."
+      },
+      {
+        "id": "sw-k4a6-q18",
+        "type": "multiple-choice",
+        "question": "Juma brought things for the shop and says: \"Ni sabini.\" Pay with 10-shilling coins.",
+        "questionFr": "Juma a livré la boutique et dit : « Ni sabini. » Paie avec des pièces de 10 shillings.",
+        "correctAnswer": "70",
+        "options": [
+          "60",
+          "70",
+          "80",
+          "90"
+        ],
+        "explain": "Seventy shillings.",
+        "explainFr": "Soixante-dix shillings.",
+        "act": {
+          "scene": "shop",
+          "line": "Ni sabini.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sw-k4a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Swahili?",
+        "questionFr": "Comment dit-on « Sous » en swahili ?",
+        "correctAnswer": "Chini ya",
+        "options": [
+          "Benchi",
+          "Chini ya",
+          "Ndani ya",
+          "Kikapu"
+        ],
+        "explain": "\"Chini ya\" = Under.",
+        "explainFr": "« Chini ya » = Sous."
+      },
+      {
+        "id": "sw-k4a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Kikombe\" mean?",
+        "questionFr": "Que veut dire « Kikombe » ?",
+        "correctAnswer": "Cup",
+        "options": [
+          "Yellow",
+          "Black (for a ki- thing)",
+          "Red (for a ki- thing)",
+          "Cup"
+        ],
+        "correctAnswerFr": "Tasse",
+        "optionsFr": [
+          "Jaune",
+          "Noir (chose en ki-)",
+          "Rouge (chose en ki-)",
+          "Tasse"
+        ],
+        "explain": "\"Kikombe\" = Cup.",
+        "explainFr": "« Kikombe » = Tasse."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4a-7",
+    "stageId": "swahili-stage-4",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Mtihani wa duka: the shop test",
+    "titleFr": "Mtihani wa duka : l'épreuve de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Mtihani wa duka! Nipe kikombe cheusi.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Mtihani wa duka! Nipe kikombe cheusi. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The shop test: the black cup.",
+        "explainFr": "L'épreuve de la boutique : la tasse noire.",
+        "act": {
+          "scene": "shop",
+          "line": "Mtihani wa duka! Nipe kikombe cheusi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k4a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shop\" in Swahili?",
+        "questionFr": "Comment dit-on « Boutique » en swahili ?",
+        "correctAnswer": "Duka",
+        "options": [
+          "Sabuni",
+          "Mkate",
+          "Duka",
+          "Mafuta"
+        ],
+        "explain": "\"Duka\" = a shop; the shopkeeper is \"mwenye duka\" (the one with the shop).",
+        "explainFr": "« Duka » = une boutique ; le boutiquier est « mwenye duka » (celui qui a la boutique)."
+      },
+      {
+        "id": "sw-k4a7-m2",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Weka mayai ndani ya kikapu.\"",
+        "questionFr": "Fais ce que dit Zawadi : « Weka mayai ndani ya kikapu. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the soap under the bench",
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the oil in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets l'huile dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Weka mayai ndani ya kikapu.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "sw-k4a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Rangi\" mean?",
+        "questionFr": "Que veut dire « Rangi » ?",
+        "correctAnswer": "Colour",
+        "options": [
+          "Black (for a ki- thing)",
+          "White (for a ki- thing)",
+          "Yellow",
+          "Colour"
+        ],
+        "correctAnswerFr": "Couleur",
+        "optionsFr": [
+          "Noir (chose en ki-)",
+          "Blanc (chose en ki-)",
+          "Jaune",
+          "Couleur"
+        ],
+        "explain": "\"Rangi\" = Colour.",
+        "explainFr": "« Rangi » = Couleur."
+      },
+      {
+        "id": "sw-k4a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside\" in Swahili?",
+        "questionFr": "Comment dit-on « Dans » en swahili ?",
+        "correctAnswer": "Ndani ya",
+        "options": [
+          "Chini ya",
+          "Benchi",
+          "Ndani ya",
+          "Weka"
+        ],
+        "explain": "\"Ndani ya\" = Inside.",
+        "explainFr": "« Ndani ya » = Dans."
+      },
+      {
+        "id": "sw-k4a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under\" in Swahili?",
+        "questionFr": "Comment dit-on « Sous » en swahili ?",
+        "correctAnswer": "Chini ya",
+        "options": [
+          "Benchi",
+          "Chini ya",
+          "Ndani ya",
+          "Kikapu"
+        ],
+        "explain": "\"Chini ya\" = Under.",
+        "explainFr": "« Chini ya » = Sous."
+      },
+      {
+        "id": "sw-k4a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cup\" in Swahili?",
+        "questionFr": "Comment dit-on « Tasse » en swahili ?",
+        "correctAnswer": "Kikombe",
+        "options": [
+          "Cheusi",
+          "Rangi",
+          "Chekundu",
+          "Kikombe"
+        ],
+        "explain": "\"Kikombe\" = Cup.",
+        "explainFr": "« Kikombe » = Tasse."
+      },
+      {
+        "id": "sw-k4a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Kikombe\" mean?",
+        "questionFr": "Que veut dire « Kikombe » ?",
+        "correctAnswer": "Cup",
+        "options": [
+          "Yellow",
+          "Black (for a ki- thing)",
+          "Red (for a ki- thing)",
+          "Cup"
+        ],
+        "correctAnswerFr": "Tasse",
+        "optionsFr": [
+          "Jaune",
+          "Noir (chose en ki-)",
+          "Rouge (chose en ki-)",
+          "Tasse"
+        ],
+        "explain": "\"Kikombe\" = Cup.",
+        "explainFr": "« Kikombe » = Tasse."
+      },
+      {
+        "id": "sw-k4a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Chekundu\" mean?",
+        "questionFr": "Que veut dire « Chekundu » ?",
+        "correctAnswer": "Red (for a ki- thing)",
+        "options": [
+          "Cup",
+          "Black (for a ki- thing)",
+          "Colour",
+          "Red (for a ki- thing)"
+        ],
+        "correctAnswerFr": "Rouge (chose en ki-)",
+        "optionsFr": [
+          "Tasse",
+          "Noir (chose en ki-)",
+          "Couleur",
+          "Rouge (chose en ki-)"
+        ],
+        "explain": "\"-ekundu\" = red; with kikombe it becomes chekundu.",
+        "explainFr": "« -ekundu » = rouge ; avec kikombe, ça donne chekundu."
+      },
+      {
+        "id": "sw-k4a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Kikapu\" mean?",
+        "questionFr": "Que veut dire « Kikapu » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "On top of",
+          "Put",
+          "Basket",
+          "Under"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Sur",
+          "Mets",
+          "Panier",
+          "Sous"
+        ],
+        "explain": "\"Kikapu\" = Basket.",
+        "explainFr": "« Kikapu » = Panier."
+      },
+      {
+        "id": "sw-k4a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Mayai\" mean?",
+        "questionFr": "Que veut dire « Mayai » ?",
+        "correctAnswer": "Eggs",
+        "options": [
+          "Rice (uncooked)",
+          "Eggs",
+          "Sugar",
+          "Shop"
+        ],
+        "correctAnswerFr": "Œufs",
+        "optionsFr": [
+          "Riz (cru)",
+          "Œufs",
+          "Sucre",
+          "Boutique"
+        ],
+        "explain": "\"Yai\" = one egg, \"mayai\" = eggs.",
+        "explainFr": "« Yai » = un œuf, « mayai » = des œufs."
+      },
+      {
+        "id": "sw-k4a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Sabini\" mean?",
+        "questionFr": "Que veut dire « Sabini » ?",
+        "correctAnswer": "Seventy",
+        "options": [
+          "Fifty",
+          "Thirty",
+          "Seventy",
+          "Eighty"
+        ],
+        "correctAnswerFr": "Soixante-dix",
+        "optionsFr": [
+          "Cinquante",
+          "Trente",
+          "Soixante-dix",
+          "Quatre-vingts"
+        ],
+        "explain": "\"Sabini\" = Seventy.",
+        "explainFr": "« Sabini » = Soixante-dix."
+      },
+      {
+        "id": "sw-k4a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Swahili?",
+        "questionFr": "Comment dit-on « Quarante » en swahili ?",
+        "correctAnswer": "Arobaini",
+        "options": [
+          "Arobaini",
+          "Hamsini",
+          "Sabini",
+          "Themanini"
+        ],
+        "explain": "\"Arobaini\" = Forty.",
+        "explainFr": "« Arobaini » = Quarante."
+      },
+      {
+        "id": "sw-k4a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixty\" in Swahili?",
+        "questionFr": "Comment dit-on « Soixante » en swahili ?",
+        "correctAnswer": "Sitini",
+        "options": [
+          "Sitini",
+          "Hamsini",
+          "Themanini",
+          "Sabini"
+        ],
+        "explain": "\"Sitini\" = Sixty.",
+        "explainFr": "« Sitini » = Soixante."
+      },
+      {
+        "id": "sw-k4a7-m14",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Kikombe chekundu.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Kikombe chekundu. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The red cup.",
+        "explainFr": "La tasse rouge.",
+        "act": {
+          "scene": "shop",
+          "line": "Kikombe chekundu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Ndani ya\" mean?",
+        "questionFr": "Que veut dire « Ndani ya » ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Basket",
+          "Inside",
+          "Put",
+          "Bench"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Panier",
+          "Dans",
+          "Mets",
+          "Banc"
+        ],
+        "explain": "\"Ndani ya\" = Inside.",
+        "explainFr": "« Ndani ya » = Dans."
+      },
+      {
+        "id": "sw-k4a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Swahili?",
+        "questionFr": "Comment dit-on « Pain » en swahili ?",
+        "correctAnswer": "Mkate",
+        "options": [
+          "Mkate",
+          "Mayai",
+          "Duka",
+          "Mafuta"
+        ],
+        "explain": "\"Mkate\" = Bread.",
+        "explainFr": "« Mkate » = Pain."
+      },
+      {
+        "id": "sw-k4a7-m17",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Swahili",
+        "questionFr": "Écris « Trente » en swahili",
+        "correctAnswer": "Thelathini",
+        "explain": "\"Thelathini\" = Thirty.",
+        "explainFr": "« Thelathini » = Trente."
+      },
+      {
+        "id": "sw-k4a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice (uncooked)\" in Swahili?",
+        "questionFr": "Comment dit-on « Riz (cru) » en swahili ?",
+        "correctAnswer": "Mchele",
+        "options": [
+          "Mafuta",
+          "Sabuni",
+          "Mayai",
+          "Mchele"
+        ],
+        "explain": "\"Mchele\" = rice you buy; cooked rice is \"wali\". Swahili has two words!",
+        "explainFr": "« Mchele » = le riz qu'on achète ; le riz cuit, c'est « wali ». Le swahili a deux mots !"
+      },
+      {
+        "id": "sw-k4a7-q20",
+        "type": "multiple-choice",
+        "question": "Mama Rehema: \"Wewe ni mfanyabiashara!\" What are you?",
+        "questionFr": "Mama Rehema : « Wewe ni mfanyabiashara ! » Que es-tu ?",
+        "correctAnswer": "A trader",
+        "options": [
+          "A trader",
+          "A teacher",
+          "A fisherman",
+          "A guest"
+        ],
+        "correctAnswerFr": "Un commerçant",
+        "optionsFr": [
+          "Un commerçant",
+          "Un enseignant",
+          "Un pêcheur",
+          "Un invité"
+        ],
+        "explain": "\"Mfanyabiashara\" = one who does business: a trader. Your new title!",
+        "explainFr": "« Mfanyabiashara » = celui qui fait du commerce. Ton nouveau titre !"
+      }
+    ]
+  },
+  {
+    "id": "sw-k4b-1",
+    "stageId": "swahili-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Nataka, sitaki: I want, I don't want",
+    "titleFr": "Nataka, sitaki : je veux, je ne veux pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4b1-q1",
+        "type": "multiple-choice",
+        "question": "Mama Rehema asks you something. What?",
+        "questionFr": "Mama Rehema te demande quelque chose. Quoi ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "Where do you live?",
+          "Who are you?",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Où habites-tu ?",
+          "Qui es-tu ?",
+          "Quel âge as-tu ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Karibu! Unataka nini?",
+          "wave": true,
+          "reply": "Nataka mkate!"
+        }
+      },
+      {
+        "id": "sw-k4b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nataka\" mean?",
+        "questionFr": "Que veut dire « Nataka » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "That one",
+          "I want",
+          "Thing",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Celui-là",
+          "Je veux",
+          "Chose",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Na-taka\" = I want (ni + taka shortened).",
+        "explainFr": "« Na-taka » = je veux."
+      },
+      {
+        "id": "sw-k4b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sitaki\" mean?",
+        "questionFr": "Que veut dire « Sitaki » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "This one",
+          "I don't want",
+          "What do you want?",
+          "I want"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Celui-ci",
+          "Je ne veux pas",
+          "Que veux-tu ?",
+          "Je veux"
+        ],
+        "explain": "\"Si-taki\" = I do not want: si- for not, and -a becomes -i.",
+        "explainFr": "« Si-taki » = je ne veux pas : si- pour ne pas, -a devient -i."
+      },
+      {
+        "id": "sw-k4b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Unataka nini?\" mean?",
+        "questionFr": "Que veut dire « Unataka nini? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "That one",
+          "This one",
+          "I want"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Celui-là",
+          "Celui-ci",
+          "Je veux"
+        ],
+        "explain": "\"Unataka nini?\" = What do you want?",
+        "explainFr": "« Unataka nini? » = Que veux-tu ?"
+      },
+      {
+        "id": "sw-k4b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Nataka hiki, kikombe cheupe.\"",
+        "questionFr": "Fais ce que demande Juma : « Nataka hiki, kikombe cheupe. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Hiki\" = this one.",
+        "explainFr": "« Hiki » = celui-ci.",
+        "act": {
+          "scene": "shop",
+          "line": "Nataka hiki, kikombe cheupe.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sw-k4b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kitu\" mean?",
+        "questionFr": "Que veut dire « Kitu » ?",
+        "correctAnswer": "Thing",
+        "options": [
+          "Thing",
+          "This one",
+          "I want",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Chose",
+        "optionsFr": [
+          "Chose",
+          "Celui-ci",
+          "Je veux",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Kitu\" = Thing.",
+        "explainFr": "« Kitu » = Chose."
+      },
+      {
+        "id": "sw-k4b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Hiki\" mean?",
+        "questionFr": "Que veut dire « Hiki » ?",
+        "correctAnswer": "This one",
+        "options": [
+          "That one",
+          "What do you want?",
+          "This one",
+          "Thing"
+        ],
+        "correctAnswerFr": "Celui-ci",
+        "optionsFr": [
+          "Celui-là",
+          "Que veux-tu ?",
+          "Celui-ci",
+          "Chose"
+        ],
+        "explain": "\"Hiki\" = This one.",
+        "explainFr": "« Hiki » = Celui-ci."
+      },
+      {
+        "id": "sw-k4b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kile\" mean?",
+        "questionFr": "Que veut dire « Kile » ?",
+        "correctAnswer": "That one",
+        "options": [
+          "I don't want",
+          "I want",
+          "Thing",
+          "That one"
+        ],
+        "correctAnswerFr": "Celui-là",
+        "optionsFr": [
+          "Je ne veux pas",
+          "Je veux",
+          "Chose",
+          "Celui-là"
+        ],
+        "explain": "\"Kile\" = That one.",
+        "explainFr": "« Kile » = Celui-là."
+      },
+      {
+        "id": "sw-k4b1-q9",
+        "type": "multiple-choice",
+        "question": "Juma: \"Sitaki chai, nataka maji.\" What does he want?",
+        "questionFr": "Juma : « Sitaki chai, nataka maji. » Que veut-il ?",
+        "correctAnswer": "Water, not tea",
+        "options": [
+          "Water, not tea",
+          "Tea, not water",
+          "Both",
+          "Nothing"
+        ],
+        "correctAnswerFr": "De l'eau, pas de thé",
+        "optionsFr": [
+          "De l'eau, pas de thé",
+          "Du thé, pas d'eau",
+          "Les deux",
+          "Rien"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Sitaki chai, nataka maji."
+        }
+      },
+      {
+        "id": "sw-k4b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thing\" in Swahili?",
+        "questionFr": "Comment dit-on « Chose » en swahili ?",
+        "correctAnswer": "Kitu",
+        "options": [
+          "Nataka",
+          "Kile",
+          "Kitu",
+          "Hiki"
+        ],
+        "explain": "\"Kitu\" = Thing.",
+        "explainFr": "« Kitu » = Chose."
+      },
+      {
+        "id": "sw-k4b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"That one\" in Swahili?",
+        "questionFr": "Comment dit-on « Celui-là » en swahili ?",
+        "correctAnswer": "Kile",
+        "options": [
+          "Kitu",
+          "Unataka nini?",
+          "Kile",
+          "Hiki"
+        ],
+        "explain": "\"Kile\" = That one.",
+        "explainFr": "« Kile » = Celui-là."
+      },
+      {
+        "id": "sw-k4b1-q12",
+        "type": "type-answer",
+        "question": "Type \"I want\" in Swahili",
+        "questionFr": "Écris « Je veux » en swahili",
+        "correctAnswer": "Nataka",
+        "explain": "\"Na-taka\" = I want (ni + taka shortened).",
+        "explainFr": "« Na-taka » = je veux."
+      },
+      {
+        "id": "sw-k4b1-q13",
+        "type": "type-answer",
+        "question": "Tell Mama Rehema: I want bread.",
+        "questionFr": "Dis à Mama Rehema : je veux du pain.",
+        "correctAnswer": "Nataka mkate"
+      },
+      {
+        "id": "sw-k4b1-q14",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Swahili",
+        "questionFr": "Écris « Que veux-tu ? » en swahili",
+        "correctAnswer": "Unataka nini",
+        "explain": "\"Unataka nini?\" = What do you want?",
+        "explainFr": "« Unataka nini? » = Que veux-tu ?"
+      },
+      {
+        "id": "sw-k4b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"This one\" in Swahili?",
+        "questionFr": "Comment dit-on « Celui-ci » en swahili ?",
+        "correctAnswer": "Hiki",
+        "options": [
+          "Kitu",
+          "Sitaki",
+          "Hiki",
+          "Kile"
+        ],
+        "explain": "\"Hiki\" = This one.",
+        "explainFr": "« Hiki » = Celui-ci."
+      },
+      {
+        "id": "sw-k4b1-q16",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Swahili",
+        "questionFr": "Écris « Je ne veux pas » en swahili",
+        "correctAnswer": "Sitaki",
+        "explain": "\"Si-taki\" = I do not want: si- for not, and -a becomes -i.",
+        "explainFr": "« Si-taki » = je ne veux pas : si- pour ne pas, -a devient -i."
+      },
+      {
+        "id": "sw-k4b1-q17",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Sitaki mkate. Nataka mayai.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Sitaki mkate. Nataka mayai. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Not bread: eggs!",
+        "explainFr": "Pas de pain : des œufs !",
+        "act": {
+          "scene": "shop",
+          "line": "Sitaki mkate. Nataka mayai.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k4b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Swahili?",
+        "questionFr": "Comment dit-on « Je veux » en swahili ?",
+        "correctAnswer": "Nataka",
+        "options": [
+          "Sitaki",
+          "Kitu",
+          "Kile",
+          "Nataka"
+        ],
+        "explain": "\"Na-taka\" = I want (ni + taka shortened).",
+        "explainFr": "« Na-taka » = je veux."
+      },
+      {
+        "id": "sw-k4b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Swahili?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en swahili ?",
+        "correctAnswer": "Sitaki",
+        "options": [
+          "Sitaki",
+          "Unataka nini?",
+          "Kitu",
+          "Nataka"
+        ],
+        "explain": "\"Si-taki\" = I do not want: si- for not, and -a becomes -i.",
+        "explainFr": "« Si-taki » = je ne veux pas : si- pour ne pas, -a devient -i."
+      },
+      {
+        "id": "sw-k4b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Swahili?",
+        "questionFr": "Comment dit-on « Que veux-tu ? » en swahili ?",
+        "correctAnswer": "Unataka nini?",
+        "options": [
+          "Hiki",
+          "Sitaki",
+          "Kile",
+          "Unataka nini?"
+        ],
+        "explain": "\"Unataka nini?\" = What do you want?",
+        "explainFr": "« Unataka nini? » = Que veux-tu ?"
+      }
+    ]
+  },
+  {
+    "id": "sw-k4b-2",
+    "stageId": "swahili-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Nina, sina: I have, I don't have",
+    "titleFr": "Nina, sina : j'ai, je n'ai pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4b2-q1",
+        "type": "multiple-choice",
+        "question": "Juma: \"Nina shilingi kumi tu.\" How much does he have?",
+        "questionFr": "Juma : « Nina shilingi kumi tu. » Combien a-t-il ?",
+        "correctAnswer": "Only 10 shillings",
+        "options": [
+          "Only 10 shillings",
+          "100 shillings",
+          "Nothing",
+          "20 shillings"
+        ],
+        "correctAnswerFr": "Seulement 10 shillings",
+        "optionsFr": [
+          "Seulement 10 shillings",
+          "100 shillings",
+          "Rien",
+          "20 shillings"
+        ],
+        "explain": "\"Nina\" = I have, \"tu\" = only.",
+        "explainFr": "« Nina » = j'ai, « tu » = seulement.",
+        "talk": {
+          "who": "ugo",
+          "line": "Nina shilingi kumi tu."
+        }
+      },
+      {
+        "id": "sw-k4b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nina\" mean?",
+        "questionFr": "Que veut dire « Nina » ?",
+        "correctAnswer": "I have",
+        "options": [
+          "Your, yours (ki- thing)",
+          "I have",
+          "You have",
+          "I don't have"
+        ],
+        "correctAnswerFr": "J'ai",
+        "optionsFr": [
+          "Ton, le tien (chose en ki-)",
+          "J'ai",
+          "Tu as",
+          "Je n'ai pas"
+        ],
+        "explain": "\"Nina\" = I have.",
+        "explainFr": "« Nina » = J'ai."
+      },
+      {
+        "id": "sw-k4b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sina\" mean?",
+        "questionFr": "Que veut dire « Sina » ?",
+        "correctAnswer": "I don't have",
+        "options": [
+          "Your, yours (ki- thing)",
+          "My, mine (ki- thing)",
+          "You don't have",
+          "I don't have"
+        ],
+        "correctAnswerFr": "Je n'ai pas",
+        "optionsFr": [
+          "Ton, le tien (chose en ki-)",
+          "Mon, le mien (chose en ki-)",
+          "Tu n'as pas",
+          "Je n'ai pas"
+        ],
+        "explain": "\"Sina\" = I don't have.",
+        "explainFr": "« Sina » = Je n'ai pas."
+      },
+      {
+        "id": "sw-k4b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Una\" mean?",
+        "questionFr": "Que veut dire « Una » ?",
+        "correctAnswer": "You have",
+        "options": [
+          "My, mine (ki- thing)",
+          "You don't have",
+          "You have",
+          "I don't have"
+        ],
+        "correctAnswerFr": "Tu as",
+        "optionsFr": [
+          "Mon, le mien (chose en ki-)",
+          "Tu n'as pas",
+          "Tu as",
+          "Je n'ai pas"
+        ],
+        "explain": "\"Una\" = You have.",
+        "explainFr": "« Una » = Tu as."
+      },
+      {
+        "id": "sw-k4b2-q5",
+        "type": "multiple-choice",
+        "question": "Zawadi asks \"Una kalamu?\" You have none. What do you answer?",
+        "questionFr": "Zawadi demande « Una kalamu ? » Tu n'en as pas. Que réponds-tu ?",
+        "correctAnswer": "Hapana, sina",
+        "options": [
+          "Hapana, sina",
+          "Ndiyo, nina",
+          "Asante",
+          "Karibu"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Una kalamu?"
+        }
+      },
+      {
+        "id": "sw-k4b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Huna\" mean?",
+        "questionFr": "Que veut dire « Huna » ?",
+        "correctAnswer": "You don't have",
+        "options": [
+          "My, mine (ki- thing)",
+          "I don't have",
+          "You don't have",
+          "I have"
+        ],
+        "correctAnswerFr": "Tu n'as pas",
+        "optionsFr": [
+          "Mon, le mien (chose en ki-)",
+          "Je n'ai pas",
+          "Tu n'as pas",
+          "J'ai"
+        ],
+        "explain": "\"Huna\" = You don't have.",
+        "explainFr": "« Huna » = Tu n'as pas."
+      },
+      {
+        "id": "sw-k4b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Changu\" mean?",
+        "questionFr": "Que veut dire « Changu » ?",
+        "correctAnswer": "My, mine (ki- thing)",
+        "options": [
+          "You don't have",
+          "My, mine (ki- thing)",
+          "I have",
+          "I don't have"
+        ],
+        "correctAnswerFr": "Mon, le mien (chose en ki-)",
+        "optionsFr": [
+          "Tu n'as pas",
+          "Mon, le mien (chose en ki-)",
+          "J'ai",
+          "Je n'ai pas"
+        ],
+        "explain": "\"Kikombe changu\" = my cup; \"chako\" = your.",
+        "explainFr": "« Kikombe changu » = ma tasse ; « chako » = ta."
+      },
+      {
+        "id": "sw-k4b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Chako\" mean?",
+        "questionFr": "Que veut dire « Chako » ?",
+        "correctAnswer": "Your, yours (ki- thing)",
+        "options": [
+          "I have",
+          "I don't have",
+          "Your, yours (ki- thing)",
+          "You don't have"
+        ],
+        "correctAnswerFr": "Ton, le tien (chose en ki-)",
+        "optionsFr": [
+          "J'ai",
+          "Je n'ai pas",
+          "Ton, le tien (chose en ki-)",
+          "Tu n'as pas"
+        ],
+        "explain": "\"Chako\" = Your, yours (ki- thing).",
+        "explainFr": "« Chako » = Ton, le tien (chose en ki-)."
+      },
+      {
+        "id": "sw-k4b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Kikombe changu ni cha njano.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Kikombe changu ni cha njano. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kikombe changu\" = my cup: give her the yellow one.",
+        "explainFr": "« Kikombe changu » = ma tasse : donne-lui la jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Kikombe changu ni cha njano.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4b2-q10",
+        "type": "type-answer",
+        "question": "Type \"You have\" in Swahili",
+        "questionFr": "Écris « Tu as » en swahili",
+        "correctAnswer": "Una",
+        "explain": "\"Una\" = You have.",
+        "explainFr": "« Una » = Tu as."
+      },
+      {
+        "id": "sw-k4b2-q11",
+        "type": "type-answer",
+        "question": "Type \"I have\" in Swahili",
+        "questionFr": "Écris « J'ai » en swahili",
+        "correctAnswer": "Nina",
+        "explain": "\"Nina\" = I have.",
+        "explainFr": "« Nina » = J'ai."
+      },
+      {
+        "id": "sw-k4b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have\" in Swahili?",
+        "questionFr": "Comment dit-on « Je n'ai pas » en swahili ?",
+        "correctAnswer": "Sina",
+        "options": [
+          "Una",
+          "Chako",
+          "Sina",
+          "Changu"
+        ],
+        "explain": "\"Sina\" = I don't have.",
+        "explainFr": "« Sina » = Je n'ai pas."
+      },
+      {
+        "id": "sw-k4b2-q13",
+        "type": "multiple-choice",
+        "question": "Is this cup mine or yours? Juma says \"Hiki ni chako.\" Whose is it?",
+        "questionFr": "Cette tasse est à qui ? Juma dit « Hiki ni chako. » À qui est-elle ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "His",
+          "Mama Rehema's",
+          "Nobody's"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "À lui",
+          "À Mama Rehema",
+          "À personne"
+        ]
+      },
+      {
+        "id": "sw-k4b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Your, yours (ki- thing)\" in Swahili?",
+        "questionFr": "Comment dit-on « Ton, le tien (chose en ki-) » en swahili ?",
+        "correctAnswer": "Chako",
+        "options": [
+          "Huna",
+          "Changu",
+          "Chako",
+          "Nina"
+        ],
+        "explain": "\"Chako\" = Your, yours (ki- thing).",
+        "explainFr": "« Chako » = Ton, le tien (chose en ki-)."
+      },
+      {
+        "id": "sw-k4b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"You have\" in Swahili?",
+        "questionFr": "Comment dit-on « Tu as » en swahili ?",
+        "correctAnswer": "Una",
+        "options": [
+          "Una",
+          "Huna",
+          "Sina",
+          "Nina"
+        ],
+        "explain": "\"Una\" = You have.",
+        "explainFr": "« Una » = Tu as."
+      },
+      {
+        "id": "sw-k4b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"My, mine (ki- thing)\" in Swahili?",
+        "questionFr": "Comment dit-on « Mon, le mien (chose en ki-) » en swahili ?",
+        "correctAnswer": "Changu",
+        "options": [
+          "Una",
+          "Nina",
+          "Sina",
+          "Changu"
+        ],
+        "explain": "\"Kikombe changu\" = my cup; \"chako\" = your.",
+        "explainFr": "« Kikombe changu » = ma tasse ; « chako » = ta."
+      },
+      {
+        "id": "sw-k4b2-q17",
+        "type": "type-answer",
+        "question": "Say: I have money.",
+        "questionFr": "Dis : j'ai de l'argent.",
+        "correctAnswer": "Nina pesa"
+      },
+      {
+        "id": "sw-k4b2-q18",
+        "type": "type-answer",
+        "question": "Type \"I don't have\" in Swahili",
+        "questionFr": "Écris « Je n'ai pas » en swahili",
+        "correctAnswer": "Sina",
+        "explain": "\"Sina\" = I don't have.",
+        "explainFr": "« Sina » = Je n'ai pas."
+      },
+      {
+        "id": "sw-k4b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have\" in Swahili?",
+        "questionFr": "Comment dit-on « J'ai » en swahili ?",
+        "correctAnswer": "Nina",
+        "options": [
+          "Una",
+          "Huna",
+          "Nina",
+          "Sina"
+        ],
+        "explain": "\"Nina\" = I have.",
+        "explainFr": "« Nina » = J'ai."
+      },
+      {
+        "id": "sw-k4b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"You don't have\" in Swahili?",
+        "questionFr": "Comment dit-on « Tu n'as pas » en swahili ?",
+        "correctAnswer": "Huna",
+        "options": [
+          "Huna",
+          "Chako",
+          "Una",
+          "Nina"
+        ],
+        "explain": "\"Huna\" = You don't have.",
+        "explainFr": "« Huna » = Tu n'as pas."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4b-3",
+    "stageId": "swahili-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Nunua na uza: buying and selling",
+    "titleFr": "Nunua na uza : acheter et vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4b3-q1",
+        "type": "multiple-choice",
+        "question": "Mama Rehema: \"Nauza mkate na mayai.\" What does she do?",
+        "questionFr": "Mama Rehema : « Nauza mkate na mayai. » Que fait-elle ?",
+        "correctAnswer": "She sells bread and eggs",
+        "options": [
+          "She sells bread and eggs",
+          "She buys bread and eggs",
+          "She eats bread and eggs",
+          "She cooks bread"
+        ],
+        "correctAnswerFr": "Elle vend du pain et des œufs",
+        "optionsFr": [
+          "Elle vend du pain et des œufs",
+          "Elle achète du pain et des œufs",
+          "Elle mange du pain et des œufs",
+          "Elle cuit du pain"
+        ]
+      },
+      {
+        "id": "sw-k4b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nunua\" mean?",
+        "questionFr": "Que veut dire « Nunua » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "I sell",
+          "I am buying",
+          "Buy",
+          "Change (money)"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "Je vends",
+          "J'achète",
+          "Acheter",
+          "Monnaie"
+        ],
+        "explain": "\"Nunua\" = Buy.",
+        "explainFr": "« Nunua » = Acheter."
+      },
+      {
+        "id": "sw-k4b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Uza\" mean?",
+        "questionFr": "Que veut dire « Uza » ?",
+        "correctAnswer": "Sell",
+        "options": [
+          "Change (money)",
+          "Customer",
+          "I sell",
+          "Sell"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Monnaie",
+          "Client",
+          "Je vends",
+          "Vendre"
+        ],
+        "explain": "\"Uza\" = Sell.",
+        "explainFr": "« Uza » = Vendre."
+      },
+      {
+        "id": "sw-k4b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nauza\" mean?",
+        "questionFr": "Que veut dire « Nauza » ?",
+        "correctAnswer": "I sell",
+        "options": [
+          "Change (money)",
+          "Sell",
+          "I sell",
+          "I am buying"
+        ],
+        "correctAnswerFr": "Je vends",
+        "optionsFr": [
+          "Monnaie",
+          "Vendre",
+          "Je vends",
+          "J'achète"
+        ],
+        "explain": "\"Nauza\" = I sell.",
+        "explainFr": "« Nauza » = Je vends."
+      },
+      {
+        "id": "sw-k4b3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Ninanunua sabuni.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Ninanunua sabuni. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "She is buying soap.",
+        "explainFr": "Elle achète du savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Ninanunua sabuni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ninanunua\" mean?",
+        "questionFr": "Que veut dire « Ninanunua » ?",
+        "correctAnswer": "I am buying",
+        "options": [
+          "Buy",
+          "I am buying",
+          "Customer",
+          "I sell"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "Acheter",
+          "J'achète",
+          "Client",
+          "Je vends"
+        ],
+        "explain": "\"Ninanunua\" = I am buying.",
+        "explainFr": "« Ninanunua » = J'achète."
+      },
+      {
+        "id": "sw-k4b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mteja\" mean?",
+        "questionFr": "Que veut dire « Mteja » ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Change (money)",
+          "Customer",
+          "I am buying",
+          "Sell"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Monnaie",
+          "Client",
+          "J'achète",
+          "Vendre"
+        ],
+        "explain": "\"Mteja\" = Customer.",
+        "explainFr": "« Mteja » = Client."
+      },
+      {
+        "id": "sw-k4b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Chenji\" mean?",
+        "questionFr": "Que veut dire « Chenji » ?",
+        "correctAnswer": "Change (money)",
+        "options": [
+          "I am buying",
+          "I sell",
+          "Change (money)",
+          "Buy"
+        ],
+        "correctAnswerFr": "Monnaie",
+        "optionsFr": [
+          "J'achète",
+          "Je vends",
+          "Monnaie",
+          "Acheter"
+        ],
+        "explain": "\"Chenji\" from English \"change\"; also \"baki\" (the rest).",
+        "explainFr": "« Chenji » vient de l'anglais « change »."
+      },
+      {
+        "id": "sw-k4b3-q9",
+        "type": "multiple-choice",
+        "question": "A mteja comes in. Who is it?",
+        "questionFr": "Un mteja entre. Qui est-ce ?",
+        "correctAnswer": "A customer",
+        "options": [
+          "A customer",
+          "A teacher",
+          "A thief",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un client",
+        "optionsFr": [
+          "Un client",
+          "Un enseignant",
+          "Un voleur",
+          "Un tambourineur"
+        ]
+      },
+      {
+        "id": "sw-k4b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am buying\" in Swahili?",
+        "questionFr": "Comment dit-on « J'achète » en swahili ?",
+        "correctAnswer": "Ninanunua",
+        "options": [
+          "Chenji",
+          "Ninanunua",
+          "Mteja",
+          "Nauza"
+        ],
+        "explain": "\"Ninanunua\" = I am buying.",
+        "explainFr": "« Ninanunua » = J'achète."
+      },
+      {
+        "id": "sw-k4b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Swahili?",
+        "questionFr": "Comment dit-on « Acheter » en swahili ?",
+        "correctAnswer": "Nunua",
+        "options": [
+          "Chenji",
+          "Ninanunua",
+          "Mteja",
+          "Nunua"
+        ],
+        "explain": "\"Nunua\" = Buy.",
+        "explainFr": "« Nunua » = Acheter."
+      },
+      {
+        "id": "sw-k4b3-q12",
+        "type": "type-answer",
+        "question": "Type \"I sell\" in Swahili",
+        "questionFr": "Écris « Je vends » en swahili",
+        "correctAnswer": "Nauza",
+        "explain": "\"Nauza\" = I sell.",
+        "explainFr": "« Nauza » = Je vends."
+      },
+      {
+        "id": "sw-k4b3-q13",
+        "type": "multiple-choice",
+        "question": "Juma pays 50 for 40 shillings of bread. What does he ask?",
+        "questionFr": "Juma paie 50 pour 40 shillings de pain. Que demande-t-il ?",
+        "correctAnswer": "Chenji yangu?",
+        "options": [
+          "Chenji yangu?",
+          "Hodi?",
+          "Mambo?",
+          "Kwa heri?"
+        ],
+        "explain": "\"Chenji yangu?\" = my change? He should get 10 back.",
+        "explainFr": "« Chenji yangu ? » = ma monnaie ? Il doit recevoir 10."
+      },
+      {
+        "id": "sw-k4b3-q14",
+        "type": "type-answer",
+        "question": "Type \"Buy\" in Swahili",
+        "questionFr": "Écris « Acheter » en swahili",
+        "correctAnswer": "Nunua",
+        "explain": "\"Nunua\" = Buy.",
+        "explainFr": "« Nunua » = Acheter."
+      },
+      {
+        "id": "sw-k4b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change (money)\" in Swahili?",
+        "questionFr": "Comment dit-on « Monnaie » en swahili ?",
+        "correctAnswer": "Chenji",
+        "options": [
+          "Mteja",
+          "Chenji",
+          "Ninanunua",
+          "Uza"
+        ],
+        "explain": "\"Chenji\" from English \"change\"; also \"baki\" (the rest).",
+        "explainFr": "« Chenji » vient de l'anglais « change »."
+      },
+      {
+        "id": "sw-k4b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I sell\" in Swahili?",
+        "questionFr": "Comment dit-on « Je vends » en swahili ?",
+        "correctAnswer": "Nauza",
+        "options": [
+          "Ninanunua",
+          "Nauza",
+          "Mteja",
+          "Uza"
+        ],
+        "explain": "\"Nauza\" = I sell.",
+        "explainFr": "« Nauza » = Je vends."
+      },
+      {
+        "id": "sw-k4b3-q17",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari brought things for the shop and says: \"Ni shilingi thelathini.\" Pay with 10-shilling coins.",
+        "questionFr": "Mzee Bakari a livré la boutique et dit : « Ni shilingi thelathini. » Paie avec des pièces de 10 shillings.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for what you bought.",
+        "explainFr": "Paie ce que tu as acheté.",
+        "act": {
+          "scene": "shop",
+          "line": "Ni shilingi thelathini.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sw-k4b3-q18",
+        "type": "type-answer",
+        "question": "Type \"Sell\" in Swahili",
+        "questionFr": "Écris « Vendre » en swahili",
+        "correctAnswer": "Uza",
+        "explain": "\"Uza\" = Sell.",
+        "explainFr": "« Uza » = Vendre."
+      },
+      {
+        "id": "sw-k4b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sell\" in Swahili?",
+        "questionFr": "Comment dit-on « Vendre » en swahili ?",
+        "correctAnswer": "Uza",
+        "options": [
+          "Uza",
+          "Nauza",
+          "Mteja",
+          "Nunua"
+        ],
+        "explain": "\"Uza\" = Sell.",
+        "explainFr": "« Uza » = Vendre."
+      },
+      {
+        "id": "sw-k4b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer\" in Swahili?",
+        "questionFr": "Comment dit-on « Client » en swahili ?",
+        "correctAnswer": "Mteja",
+        "options": [
+          "Chenji",
+          "Nunua",
+          "Nauza",
+          "Mteja"
+        ],
+        "explain": "\"Mteja\" = Customer.",
+        "explainFr": "« Mteja » = Client."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4b-4",
+    "stageId": "swahili-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kuna? Hakuna! Is there any?",
+    "titleFr": "Kuna ? Hakuna ! Il y en a ?",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4b4-q1",
+        "type": "multiple-choice",
+        "question": "\"Kuna mkate?\" \"Ndiyo, kuna.\" Is there bread?",
+        "questionFr": "« Kuna mkate ? » « Ndiyo, kuna. » Y a-t-il du pain ?",
+        "correctAnswer": "Yes, there is",
+        "options": [
+          "Yes, there is",
+          "No, there is not",
+          "It is finished",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Oui, il y en a",
+        "optionsFr": [
+          "Oui, il y en a",
+          "Non, il n'y en a pas",
+          "C'est fini",
+          "Demain"
+        ]
+      },
+      {
+        "id": "sw-k4b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kuna\" mean?",
+        "questionFr": "Que veut dire « Kuna » ?",
+        "correctAnswer": "There is",
+        "options": [
+          "There is not",
+          "Tomorrow",
+          "Not yet, still",
+          "There is"
+        ],
+        "correctAnswerFr": "Il y a",
+        "optionsFr": [
+          "Il n'y a pas",
+          "Demain",
+          "Pas encore, encore",
+          "Il y a"
+        ],
+        "explain": "\"Kuna\" = There is.",
+        "explainFr": "« Kuna » = Il y a."
+      },
+      {
+        "id": "sw-k4b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Hakuna\" mean?",
+        "questionFr": "Que veut dire « Hakuna » ?",
+        "correctAnswer": "There is not",
+        "options": [
+          "There is not",
+          "It's finished",
+          "There is",
+          "Problems, trouble"
+        ],
+        "correctAnswerFr": "Il n'y a pas",
+        "optionsFr": [
+          "Il n'y a pas",
+          "C'est fini",
+          "Il y a",
+          "Problèmes"
+        ],
+        "explain": "\"Hakuna matata\" = there are no problems: the famous phrase!",
+        "explainFr": "« Hakuna matata » = il n'y a pas de problèmes : la phrase célèbre !"
+      },
+      {
+        "id": "sw-k4b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Imekwisha\" mean?",
+        "questionFr": "Que veut dire « Imekwisha » ?",
+        "correctAnswer": "It's finished",
+        "options": [
+          "There is not",
+          "Tomorrow",
+          "Not yet, still",
+          "It's finished"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "Il n'y a pas",
+          "Demain",
+          "Pas encore, encore",
+          "C'est fini"
+        ],
+        "explain": "\"Imekwisha\" = it is finished, sold out.",
+        "explainFr": "« Imekwisha » = c'est fini, épuisé."
+      },
+      {
+        "id": "sw-k4b4-q5",
+        "type": "multiple-choice",
+        "question": "Mama Rehema: \"Sukari imekwisha.\" What happened to the sugar?",
+        "questionFr": "Mama Rehema : « Sukari imekwisha. » Qu'est-il arrivé au sucre ?",
+        "correctAnswer": "It's sold out",
+        "options": [
+          "It's sold out",
+          "It's new",
+          "It's cheap",
+          "It's in the basket"
+        ],
+        "correctAnswerFr": "Il est épuisé",
+        "optionsFr": [
+          "Il est épuisé",
+          "Il est neuf",
+          "Il est bon marché",
+          "Il est dans le panier"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Pole, sukari imekwisha. Itakuja kesho."
+        }
+      },
+      {
+        "id": "sw-k4b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bado\" mean?",
+        "questionFr": "Que veut dire « Bado » ?",
+        "correctAnswer": "Not yet, still",
+        "options": [
+          "Not yet, still",
+          "There is",
+          "It's finished",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Pas encore, encore",
+        "optionsFr": [
+          "Pas encore, encore",
+          "Il y a",
+          "C'est fini",
+          "Demain"
+        ],
+        "explain": "\"Bado\" = Not yet, still.",
+        "explainFr": "« Bado » = Pas encore, encore."
+      },
+      {
+        "id": "sw-k4b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kesho\" mean?",
+        "questionFr": "Que veut dire « Kesho » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "Problems, trouble",
+          "It's finished",
+          "There is",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Problèmes",
+          "C'est fini",
+          "Il y a",
+          "Demain"
+        ],
+        "explain": "\"Kesho\" = Tomorrow.",
+        "explainFr": "« Kesho » = Demain."
+      },
+      {
+        "id": "sw-k4b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Matata\" mean?",
+        "questionFr": "Que veut dire « Matata » ?",
+        "correctAnswer": "Problems, trouble",
+        "options": [
+          "Not yet, still",
+          "There is",
+          "It's finished",
+          "Problems, trouble"
+        ],
+        "correctAnswerFr": "Problèmes",
+        "optionsFr": [
+          "Pas encore, encore",
+          "Il y a",
+          "C'est fini",
+          "Problèmes"
+        ],
+        "explain": "\"Matata\" = Problems, trouble.",
+        "explainFr": "« Matata » = Problèmes."
+      },
+      {
+        "id": "sw-k4b4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Kuna mafuta? Nipe.\"",
+        "questionFr": "Fais ce que demande Juma : « Kuna mafuta? Nipe. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Is there oil? Give it.",
+        "explainFr": "Il y a de l'huile ? Donne-la.",
+        "act": {
+          "scene": "shop",
+          "line": "Kuna mafuta? Nipe.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sw-k4b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Not yet, still\" in Swahili?",
+        "questionFr": "Comment dit-on « Pas encore, encore » en swahili ?",
+        "correctAnswer": "Bado",
+        "options": [
+          "Bado",
+          "Kuna",
+          "Hakuna",
+          "Kesho"
+        ],
+        "explain": "\"Bado\" = Not yet, still.",
+        "explainFr": "« Bado » = Pas encore, encore."
+      },
+      {
+        "id": "sw-k4b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Problems, trouble\" in Swahili?",
+        "questionFr": "Comment dit-on « Problèmes » en swahili ?",
+        "correctAnswer": "Matata",
+        "options": [
+          "Bado",
+          "Hakuna",
+          "Kuna",
+          "Matata"
+        ],
+        "explain": "\"Matata\" = Problems, trouble.",
+        "explainFr": "« Matata » = Problèmes."
+      },
+      {
+        "id": "sw-k4b4-q12",
+        "type": "type-answer",
+        "question": "Type \"There is not\" in Swahili",
+        "questionFr": "Écris « Il n'y a pas » en swahili",
+        "correctAnswer": "Hakuna",
+        "explain": "\"Hakuna matata\" = there are no problems: the famous phrase!",
+        "explainFr": "« Hakuna matata » = il n'y a pas de problèmes : la phrase célèbre !"
+      },
+      {
+        "id": "sw-k4b4-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Hakuna matata\" mean?",
+        "questionFr": "Que veut dire « Hakuna matata » ?",
+        "correctAnswer": "No problems",
+        "options": [
+          "No problems",
+          "Good morning",
+          "Very expensive",
+          "Come back"
+        ],
+        "correctAnswerFr": "Pas de problèmes",
+        "optionsFr": [
+          "Pas de problèmes",
+          "Bonjour",
+          "Très cher",
+          "Reviens"
+        ]
+      },
+      {
+        "id": "sw-k4b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is not\" in Swahili?",
+        "questionFr": "Comment dit-on « Il n'y a pas » en swahili ?",
+        "correctAnswer": "Hakuna",
+        "options": [
+          "Kesho",
+          "Bado",
+          "Matata",
+          "Hakuna"
+        ],
+        "explain": "\"Hakuna matata\" = there are no problems: the famous phrase!",
+        "explainFr": "« Hakuna matata » = il n'y a pas de problèmes : la phrase célèbre !"
+      },
+      {
+        "id": "sw-k4b4-q15",
+        "type": "type-answer",
+        "question": "Type \"It's finished\" in Swahili",
+        "questionFr": "Écris « C'est fini » en swahili",
+        "correctAnswer": "Imekwisha",
+        "explain": "\"Imekwisha\" = it is finished, sold out.",
+        "explainFr": "« Imekwisha » = c'est fini, épuisé."
+      },
+      {
+        "id": "sw-k4b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Swahili?",
+        "questionFr": "Comment dit-on « Demain » en swahili ?",
+        "correctAnswer": "Kesho",
+        "options": [
+          "Hakuna",
+          "Kesho",
+          "Kuna",
+          "Matata"
+        ],
+        "explain": "\"Kesho\" = Tomorrow.",
+        "explainFr": "« Kesho » = Demain."
+      },
+      {
+        "id": "sw-k4b4-q17",
+        "type": "multiple-choice",
+        "question": "\"Mayai bado hayajafika.\" Are the eggs here?",
+        "questionFr": "« Mayai bado hayajafika. » Les œufs sont-ils là ?",
+        "correctAnswer": "Not yet",
+        "options": [
+          "Not yet",
+          "Yes, all of them",
+          "They broke",
+          "They are sold"
+        ],
+        "correctAnswerFr": "Pas encore",
+        "optionsFr": [
+          "Pas encore",
+          "Oui, tous",
+          "Ils sont cassés",
+          "Ils sont vendus"
+        ]
+      },
+      {
+        "id": "sw-k4b4-q18",
+        "type": "type-answer",
+        "question": "Type \"There is\" in Swahili",
+        "questionFr": "Écris « Il y a » en swahili",
+        "correctAnswer": "Kuna",
+        "explain": "\"Kuna\" = There is.",
+        "explainFr": "« Kuna » = Il y a."
+      },
+      {
+        "id": "sw-k4b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is\" in Swahili?",
+        "questionFr": "Comment dit-on « Il y a » en swahili ?",
+        "correctAnswer": "Kuna",
+        "options": [
+          "Kuna",
+          "Imekwisha",
+          "Matata",
+          "Bado"
+        ],
+        "explain": "\"Kuna\" = There is.",
+        "explainFr": "« Kuna » = Il y a."
+      },
+      {
+        "id": "sw-k4b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It's finished\" in Swahili?",
+        "questionFr": "Comment dit-on « C'est fini » en swahili ?",
+        "correctAnswer": "Imekwisha",
+        "options": [
+          "Hakuna",
+          "Kuna",
+          "Kesho",
+          "Imekwisha"
+        ],
+        "explain": "\"Imekwisha\" = it is finished, sold out.",
+        "explainFr": "« Imekwisha » = c'est fini, épuisé."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4b-5",
+    "stageId": "swahili-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the buying chest",
+    "titleFr": "Révision : le coffre des achats",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4b5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"My, mine (ki- thing)\" in Swahili?",
+        "questionFr": "Comment dit-on « Mon, le mien (chose en ki-) » en swahili ?",
+        "correctAnswer": "Changu",
+        "options": [
+          "Una",
+          "Nina",
+          "Sina",
+          "Changu"
+        ],
+        "explain": "\"Kikombe changu\" = my cup; \"chako\" = your.",
+        "explainFr": "« Kikombe changu » = ma tasse ; « chako » = ta."
+      },
+      {
+        "id": "sw-k4b5-q2",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Swahili",
+        "questionFr": "Écris « Je ne veux pas » en swahili",
+        "correctAnswer": "Sitaki",
+        "explain": "\"Si-taki\" = I do not want: si- for not, and -a becomes -i.",
+        "explainFr": "« Si-taki » = je ne veux pas : si- pour ne pas, -a devient -i."
+      },
+      {
+        "id": "sw-k4b5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Kikombe changu ni cha njano.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Kikombe changu ni cha njano. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kikombe changu\" = my cup: give her the yellow one.",
+        "explainFr": "« Kikombe changu » = ma tasse : donne-lui la jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Kikombe changu ni cha njano.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Unataka nini?\" mean?",
+        "questionFr": "Que veut dire « Unataka nini? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "That one",
+          "This one",
+          "I want"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Celui-là",
+          "Celui-ci",
+          "Je veux"
+        ],
+        "explain": "\"Unataka nini?\" = What do you want?",
+        "explainFr": "« Unataka nini? » = Que veux-tu ?"
+      },
+      {
+        "id": "sw-k4b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thing\" in Swahili?",
+        "questionFr": "Comment dit-on « Chose » en swahili ?",
+        "correctAnswer": "Kitu",
+        "options": [
+          "Nataka",
+          "Kile",
+          "Kitu",
+          "Hiki"
+        ],
+        "explain": "\"Kitu\" = Thing.",
+        "explainFr": "« Kitu » = Chose."
+      },
+      {
+        "id": "sw-k4b5-q6",
+        "type": "multiple-choice",
+        "question": "Is this cup mine or yours? Juma says \"Hiki ni chako.\" Whose is it?",
+        "questionFr": "Cette tasse est à qui ? Juma dit « Hiki ni chako. » À qui est-elle ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "His",
+          "Mama Rehema's",
+          "Nobody's"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "À lui",
+          "À Mama Rehema",
+          "À personne"
+        ]
+      },
+      {
+        "id": "sw-k4b5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Sitaki mkate. Nataka mayai.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Sitaki mkate. Nataka mayai. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Not bread: eggs!",
+        "explainFr": "Pas de pain : des œufs !",
+        "act": {
+          "scene": "shop",
+          "line": "Sitaki mkate. Nataka mayai.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k4b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer\" in Swahili?",
+        "questionFr": "Comment dit-on « Client » en swahili ?",
+        "correctAnswer": "Mteja",
+        "options": [
+          "Chenji",
+          "Nunua",
+          "Nauza",
+          "Mteja"
+        ],
+        "explain": "\"Mteja\" = Customer.",
+        "explainFr": "« Mteja » = Client."
+      },
+      {
+        "id": "sw-k4b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ninanunua\" mean?",
+        "questionFr": "Que veut dire « Ninanunua » ?",
+        "correctAnswer": "I am buying",
+        "options": [
+          "Buy",
+          "I am buying",
+          "Customer",
+          "I sell"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "Acheter",
+          "J'achète",
+          "Client",
+          "Je vends"
+        ],
+        "explain": "\"Ninanunua\" = I am buying.",
+        "explainFr": "« Ninanunua » = J'achète."
+      },
+      {
+        "id": "sw-k4b5-q10",
+        "type": "multiple-choice",
+        "question": "\"Mayai bado hayajafika.\" Are the eggs here?",
+        "questionFr": "« Mayai bado hayajafika. » Les œufs sont-ils là ?",
+        "correctAnswer": "Not yet",
+        "options": [
+          "Not yet",
+          "Yes, all of them",
+          "They broke",
+          "They are sold"
+        ],
+        "correctAnswerFr": "Pas encore",
+        "optionsFr": [
+          "Pas encore",
+          "Oui, tous",
+          "Ils sont cassés",
+          "Ils sont vendus"
+        ]
+      },
+      {
+        "id": "sw-k4b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Hakuna\" mean?",
+        "questionFr": "Que veut dire « Hakuna » ?",
+        "correctAnswer": "There is not",
+        "options": [
+          "There is not",
+          "It's finished",
+          "There is",
+          "Problems, trouble"
+        ],
+        "correctAnswerFr": "Il n'y a pas",
+        "optionsFr": [
+          "Il n'y a pas",
+          "C'est fini",
+          "Il y a",
+          "Problèmes"
+        ],
+        "explain": "\"Hakuna matata\" = there are no problems: the famous phrase!",
+        "explainFr": "« Hakuna matata » = il n'y a pas de problèmes : la phrase célèbre !"
+      },
+      {
+        "id": "sw-k4b5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Una\" mean?",
+        "questionFr": "Que veut dire « Una » ?",
+        "correctAnswer": "You have",
+        "options": [
+          "My, mine (ki- thing)",
+          "You don't have",
+          "You have",
+          "I don't have"
+        ],
+        "correctAnswerFr": "Tu as",
+        "optionsFr": [
+          "Mon, le mien (chose en ki-)",
+          "Tu n'as pas",
+          "Tu as",
+          "Je n'ai pas"
+        ],
+        "explain": "\"Una\" = You have.",
+        "explainFr": "« Una » = Tu as."
+      },
+      {
+        "id": "sw-k4b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"I sell\" in Swahili?",
+        "questionFr": "Comment dit-on « Je vends » en swahili ?",
+        "correctAnswer": "Nauza",
+        "options": [
+          "Ninanunua",
+          "Nauza",
+          "Mteja",
+          "Uza"
+        ],
+        "explain": "\"Nauza\" = I sell.",
+        "explainFr": "« Nauza » = Je vends."
+      },
+      {
+        "id": "sw-k4b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Kitu\" mean?",
+        "questionFr": "Que veut dire « Kitu » ?",
+        "correctAnswer": "Thing",
+        "options": [
+          "Thing",
+          "This one",
+          "I want",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Chose",
+        "optionsFr": [
+          "Chose",
+          "Celui-ci",
+          "Je veux",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Kitu\" = Thing.",
+        "explainFr": "« Kitu » = Chose."
+      },
+      {
+        "id": "sw-k4b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Swahili?",
+        "questionFr": "Comment dit-on « Demain » en swahili ?",
+        "correctAnswer": "Kesho",
+        "options": [
+          "Hakuna",
+          "Kesho",
+          "Kuna",
+          "Matata"
+        ],
+        "explain": "\"Kesho\" = Tomorrow.",
+        "explainFr": "« Kesho » = Demain."
+      },
+      {
+        "id": "sw-k4b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Problems, trouble\" in Swahili?",
+        "questionFr": "Comment dit-on « Problèmes » en swahili ?",
+        "correctAnswer": "Matata",
+        "options": [
+          "Bado",
+          "Hakuna",
+          "Kuna",
+          "Matata"
+        ],
+        "explain": "\"Matata\" = Problems, trouble.",
+        "explainFr": "« Matata » = Problèmes."
+      },
+      {
+        "id": "sw-k4b5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Ninanunua sabuni.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Ninanunua sabuni. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "She is buying soap.",
+        "explainFr": "Elle achète du savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Ninanunua sabuni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4b5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Kuna mafuta? Nipe.\"",
+        "questionFr": "Fais ce que demande Juma : « Kuna mafuta? Nipe. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Is there oil? Give it.",
+        "explainFr": "Il y a de l'huile ? Donne-la.",
+        "act": {
+          "scene": "shop",
+          "line": "Kuna mafuta? Nipe.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sw-k4b5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Sina\" mean?",
+        "questionFr": "Que veut dire « Sina » ?",
+        "correctAnswer": "I don't have",
+        "options": [
+          "Your, yours (ki- thing)",
+          "My, mine (ki- thing)",
+          "You don't have",
+          "I don't have"
+        ],
+        "correctAnswerFr": "Je n'ai pas",
+        "optionsFr": [
+          "Ton, le tien (chose en ki-)",
+          "Mon, le mien (chose en ki-)",
+          "Tu n'as pas",
+          "Je n'ai pas"
+        ],
+        "explain": "\"Sina\" = I don't have.",
+        "explainFr": "« Sina » = Je n'ai pas."
+      },
+      {
+        "id": "sw-k4b5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am buying\" in Swahili?",
+        "questionFr": "Comment dit-on « J'achète » en swahili ?",
+        "correctAnswer": "Ninanunua",
+        "options": [
+          "Chenji",
+          "Ninanunua",
+          "Mteja",
+          "Nauza"
+        ],
+        "explain": "\"Ninanunua\" = I am buying.",
+        "explainFr": "« Ninanunua » = J'achète."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4b-6",
+    "stageId": "swahili-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Siku ya wateja: a busy shop day",
+    "titleFr": "Siku ya wateja : une journée chargée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4b6-q1",
+        "type": "multiple-choice",
+        "question": "A busy shop day. A mteja asks \"Kuna mkate?\" Yes, there is:",
+        "questionFr": "Une journée chargée. Un client demande « Kuna mkate ? » Oui, il y en a :",
+        "correctAnswer": "Ndiyo, kuna",
+        "options": [
+          "Ndiyo, kuna",
+          "Hakuna",
+          "Sina",
+          "Sitaki"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Kuna mkate?"
+        }
+      },
+      {
+        "id": "sw-k4b6-q2",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Swahili",
+        "questionFr": "Écris « Je ne veux pas » en swahili",
+        "correctAnswer": "Sitaki",
+        "explain": "\"Si-taki\" = I do not want: si- for not, and -a becomes -i.",
+        "explainFr": "« Si-taki » = je ne veux pas : si- pour ne pas, -a devient -i."
+      },
+      {
+        "id": "sw-k4b6-q3",
+        "type": "type-answer",
+        "question": "Type \"I have\" in Swahili",
+        "questionFr": "Écris « J'ai » en swahili",
+        "correctAnswer": "Nina",
+        "explain": "\"Nina\" = I have.",
+        "explainFr": "« Nina » = J'ai."
+      },
+      {
+        "id": "sw-k4b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Nataka mkate.\"",
+        "questionFr": "Fais ce que demande Juma : « Nataka mkate. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "Give the bread.",
+        "explainFr": "Donne le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Nataka mkate.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sw-k4b6-q5",
+        "type": "type-answer",
+        "question": "Type \"You have\" in Swahili",
+        "questionFr": "Écris « Tu as » en swahili",
+        "correctAnswer": "Una",
+        "explain": "\"Una\" = You have.",
+        "explainFr": "« Una » = Tu as."
+      },
+      {
+        "id": "sw-k4b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nataka\" mean?",
+        "questionFr": "Que veut dire « Nataka » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "That one",
+          "I want",
+          "Thing",
+          "What do you want?"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Celui-là",
+          "Je veux",
+          "Chose",
+          "Que veux-tu ?"
+        ],
+        "explain": "\"Na-taka\" = I want (ni + taka shortened).",
+        "explainFr": "« Na-taka » = je veux."
+      },
+      {
+        "id": "sw-k4b6-q7",
+        "type": "multiple-choice",
+        "question": "Zawadi wants sugar, but it is sold out. You say:",
+        "questionFr": "Zawadi veut du sucre, mais il est épuisé. Tu dis :",
+        "correctAnswer": "Pole, sukari imekwisha",
+        "options": [
+          "Pole, sukari imekwisha",
+          "Nina sukari nyingi",
+          "Karibu sana",
+          "Hodi"
+        ]
+      },
+      {
+        "id": "sw-k4b6-q8",
+        "type": "multiple-choice",
+        "question": "A mteja comes in. Who is it?",
+        "questionFr": "Un mteja entre. Qui est-ce ?",
+        "correctAnswer": "A customer",
+        "options": [
+          "A customer",
+          "A teacher",
+          "A thief",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un client",
+        "optionsFr": [
+          "Un client",
+          "Un enseignant",
+          "Un voleur",
+          "Un tambourineur"
+        ]
+      },
+      {
+        "id": "sw-k4b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Not yet, still\" in Swahili?",
+        "questionFr": "Comment dit-on « Pas encore, encore » en swahili ?",
+        "correctAnswer": "Bado",
+        "options": [
+          "Bado",
+          "Kuna",
+          "Hakuna",
+          "Kesho"
+        ],
+        "explain": "\"Bado\" = Not yet, still.",
+        "explainFr": "« Bado » = Pas encore, encore."
+      },
+      {
+        "id": "sw-k4b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Basi, nipe mafuta.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Basi, nipe mafuta. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "\"Basi\" = then, OK: she takes oil.",
+        "explainFr": "« Basi » = alors : elle prend de l'huile.",
+        "act": {
+          "scene": "shop",
+          "line": "Basi, nipe mafuta.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4b6-q11",
+        "type": "multiple-choice",
+        "question": "Juma pays 50 for 40 shillings of bread. What does he ask?",
+        "questionFr": "Juma paie 50 pour 40 shillings de pain. Que demande-t-il ?",
+        "correctAnswer": "Chenji yangu?",
+        "options": [
+          "Chenji yangu?",
+          "Hodi?",
+          "Mambo?",
+          "Kwa heri?"
+        ],
+        "explain": "\"Chenji yangu?\" = my change? He should get 10 back.",
+        "explainFr": "« Chenji yangu ? » = ma monnaie ? Il doit recevoir 10."
+      },
+      {
+        "id": "sw-k4b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is not\" in Swahili?",
+        "questionFr": "Comment dit-on « Il n'y a pas » en swahili ?",
+        "correctAnswer": "Hakuna",
+        "options": [
+          "Kesho",
+          "Bado",
+          "Matata",
+          "Hakuna"
+        ],
+        "explain": "\"Hakuna matata\" = there are no problems: the famous phrase!",
+        "explainFr": "« Hakuna matata » = il n'y a pas de problèmes : la phrase célèbre !"
+      },
+      {
+        "id": "sw-k4b6-q13",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari brought things for the shop and says: \"Ni shilingi hamsini.\" Pay with 10-shilling coins.",
+        "questionFr": "Mzee Bakari a livré la boutique et dit : « Ni shilingi hamsini. » Paie avec des pièces de 10 shillings.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Pay the delivery.",
+        "explainFr": "Paie la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Ni shilingi hamsini.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sw-k4b6-q14",
+        "type": "type-answer",
+        "question": "Type \"Buy\" in Swahili",
+        "questionFr": "Écris « Acheter » en swahili",
+        "correctAnswer": "Nunua",
+        "explain": "\"Nunua\" = Buy.",
+        "explainFr": "« Nunua » = Acheter."
+      },
+      {
+        "id": "sw-k4b6-q15",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Swahili",
+        "questionFr": "Écris « Que veux-tu ? » en swahili",
+        "correctAnswer": "Unataka nini",
+        "explain": "\"Unataka nini?\" = What do you want?",
+        "explainFr": "« Unataka nini? » = Que veux-tu ?"
+      },
+      {
+        "id": "sw-k4b6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Kikombe changu ni chekundu.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Kikombe changu ni chekundu. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "His cup is the red one.",
+        "explainFr": "Sa tasse est la rouge.",
+        "act": {
+          "scene": "shop",
+          "line": "Kikombe changu ni chekundu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k4b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Swahili?",
+        "questionFr": "Comment dit-on « Que veux-tu ? » en swahili ?",
+        "correctAnswer": "Unataka nini?",
+        "options": [
+          "Hiki",
+          "Sitaki",
+          "Kile",
+          "Unataka nini?"
+        ],
+        "explain": "\"Unataka nini?\" = What do you want?",
+        "explainFr": "« Unataka nini? » = Que veux-tu ?"
+      },
+      {
+        "id": "sw-k4b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Kuna\" mean?",
+        "questionFr": "Que veut dire « Kuna » ?",
+        "correctAnswer": "There is",
+        "options": [
+          "There is not",
+          "Tomorrow",
+          "Not yet, still",
+          "There is"
+        ],
+        "correctAnswerFr": "Il y a",
+        "optionsFr": [
+          "Il n'y a pas",
+          "Demain",
+          "Pas encore, encore",
+          "Il y a"
+        ],
+        "explain": "\"Kuna\" = There is.",
+        "explainFr": "« Kuna » = Il y a."
+      },
+      {
+        "id": "sw-k4b6-q19",
+        "type": "multiple-choice",
+        "question": "Closing time. Mama Rehema: \"Asante! Hakuna matata leo.\" How was the day?",
+        "questionFr": "L'heure de fermer. Mama Rehema : « Asante ! Hakuna matata leo. » Comment était la journée ?",
+        "correctAnswer": "No problems",
+        "options": [
+          "No problems",
+          "Very bad",
+          "Too short",
+          "Rainy"
+        ],
+        "correctAnswerFr": "Sans problème",
+        "optionsFr": [
+          "Sans problème",
+          "Très mauvaise",
+          "Trop courte",
+          "Pluvieuse"
+        ]
+      },
+      {
+        "id": "sw-k4b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Imekwisha\" mean?",
+        "questionFr": "Que veut dire « Imekwisha » ?",
+        "correctAnswer": "It's finished",
+        "options": [
+          "There is not",
+          "Tomorrow",
+          "Not yet, still",
+          "It's finished"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "Il n'y a pas",
+          "Demain",
+          "Pas encore, encore",
+          "C'est fini"
+        ],
+        "explain": "\"Imekwisha\" = it is finished, sold out.",
+        "explainFr": "« Imekwisha » = c'est fini, épuisé."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4b-7",
+    "stageId": "swahili-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Mtihani wa kununua: the buying test",
+    "titleFr": "Mtihani wa kununua : l'épreuve des achats",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4b7-q1",
+        "type": "multiple-choice",
+        "question": "The buying test. You want rice but have no money. What do you say?",
+        "questionFr": "L'épreuve des achats. Tu veux du riz mais tu n'as pas d'argent. Que dis-tu ?",
+        "correctAnswer": "Nataka mchele, lakini sina pesa",
+        "options": [
+          "Nataka mchele, lakini sina pesa",
+          "Nina mchele mwingi",
+          "Sitaki pesa",
+          "Hakuna matata"
+        ],
+        "explain": "\"Lakini\" = but.",
+        "explainFr": "« Lakini » = mais."
+      },
+      {
+        "id": "sw-k4b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"You have\" in Swahili?",
+        "questionFr": "Comment dit-on « Tu as » en swahili ?",
+        "correctAnswer": "Una",
+        "options": [
+          "Una",
+          "Huna",
+          "Sina",
+          "Nina"
+        ],
+        "explain": "\"Una\" = You have.",
+        "explainFr": "« Una » = Tu as."
+      },
+      {
+        "id": "sw-k4b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Matata\" mean?",
+        "questionFr": "Que veut dire « Matata » ?",
+        "correctAnswer": "Problems, trouble",
+        "options": [
+          "Not yet, still",
+          "There is",
+          "It's finished",
+          "Problems, trouble"
+        ],
+        "correctAnswerFr": "Problèmes",
+        "optionsFr": [
+          "Pas encore, encore",
+          "Il y a",
+          "C'est fini",
+          "Problèmes"
+        ],
+        "explain": "\"Matata\" = Problems, trouble.",
+        "explainFr": "« Matata » = Problèmes."
+      },
+      {
+        "id": "sw-k4b7-m3",
+        "type": "multiple-choice",
+        "question": "Mzee Bakari brought things for the shop and says: \"Ni shilingi hamsini.\" Pay with 10-shilling coins.",
+        "questionFr": "Mzee Bakari a livré la boutique et dit : « Ni shilingi hamsini. » Paie avec des pièces de 10 shillings.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Pay the delivery.",
+        "explainFr": "Paie la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Ni shilingi hamsini.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "sw-k4b7-m4",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Swahili",
+        "questionFr": "Écris « Je ne veux pas » en swahili",
+        "correctAnswer": "Sitaki",
+        "explain": "\"Si-taki\" = I do not want: si- for not, and -a becomes -i.",
+        "explainFr": "« Si-taki » = je ne veux pas : si- pour ne pas, -a devient -i."
+      },
+      {
+        "id": "sw-k4b7-m5",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Swahili",
+        "questionFr": "Écris « Que veux-tu ? » en swahili",
+        "correctAnswer": "Unataka nini",
+        "explain": "\"Unataka nini?\" = What do you want?",
+        "explainFr": "« Unataka nini? » = Que veux-tu ?"
+      },
+      {
+        "id": "sw-k4b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"It's finished\" in Swahili?",
+        "questionFr": "Comment dit-on « C'est fini » en swahili ?",
+        "correctAnswer": "Imekwisha",
+        "options": [
+          "Hakuna",
+          "Kuna",
+          "Kesho",
+          "Imekwisha"
+        ],
+        "explain": "\"Imekwisha\" = it is finished, sold out.",
+        "explainFr": "« Imekwisha » = c'est fini, épuisé."
+      },
+      {
+        "id": "sw-k4b7-m7",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Kikombe changu ni chekundu.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Kikombe changu ni chekundu. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "His cup is the red one.",
+        "explainFr": "Sa tasse est la rouge.",
+        "act": {
+          "scene": "shop",
+          "line": "Kikombe changu ni chekundu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k4b7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have\" in Swahili?",
+        "questionFr": "Comment dit-on « Je n'ai pas » en swahili ?",
+        "correctAnswer": "Sina",
+        "options": [
+          "Una",
+          "Chako",
+          "Sina",
+          "Changu"
+        ],
+        "explain": "\"Sina\" = I don't have.",
+        "explainFr": "« Sina » = Je n'ai pas."
+      },
+      {
+        "id": "sw-k4b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is not\" in Swahili?",
+        "questionFr": "Comment dit-on « Il n'y a pas » en swahili ?",
+        "correctAnswer": "Hakuna",
+        "options": [
+          "Kesho",
+          "Bado",
+          "Matata",
+          "Hakuna"
+        ],
+        "explain": "\"Hakuna matata\" = there are no problems: the famous phrase!",
+        "explainFr": "« Hakuna matata » = il n'y a pas de problèmes : la phrase célèbre !"
+      },
+      {
+        "id": "sw-k4b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am buying\" in Swahili?",
+        "questionFr": "Comment dit-on « J'achète » en swahili ?",
+        "correctAnswer": "Ninanunua",
+        "options": [
+          "Chenji",
+          "Ninanunua",
+          "Mteja",
+          "Nauza"
+        ],
+        "explain": "\"Ninanunua\" = I am buying.",
+        "explainFr": "« Ninanunua » = J'achète."
+      },
+      {
+        "id": "sw-k4b7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Kile\" mean?",
+        "questionFr": "Que veut dire « Kile » ?",
+        "correctAnswer": "That one",
+        "options": [
+          "I don't want",
+          "I want",
+          "Thing",
+          "That one"
+        ],
+        "correctAnswerFr": "Celui-là",
+        "optionsFr": [
+          "Je ne veux pas",
+          "Je veux",
+          "Chose",
+          "Celui-là"
+        ],
+        "explain": "\"Kile\" = That one.",
+        "explainFr": "« Kile » = Celui-là."
+      },
+      {
+        "id": "sw-k4b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sell\" in Swahili?",
+        "questionFr": "Comment dit-on « Vendre » en swahili ?",
+        "correctAnswer": "Uza",
+        "options": [
+          "Uza",
+          "Nauza",
+          "Mteja",
+          "Nunua"
+        ],
+        "explain": "\"Uza\" = Sell.",
+        "explainFr": "« Uza » = Vendre."
+      },
+      {
+        "id": "sw-k4b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Unataka nini?\" mean?",
+        "questionFr": "Que veut dire « Unataka nini? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "That one",
+          "This one",
+          "I want"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Celui-là",
+          "Celui-ci",
+          "Je veux"
+        ],
+        "explain": "\"Unataka nini?\" = What do you want?",
+        "explainFr": "« Unataka nini? » = Que veux-tu ?"
+      },
+      {
+        "id": "sw-k4b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer\" in Swahili?",
+        "questionFr": "Comment dit-on « Client » en swahili ?",
+        "correctAnswer": "Mteja",
+        "options": [
+          "Chenji",
+          "Nunua",
+          "Nauza",
+          "Mteja"
+        ],
+        "explain": "\"Mteja\" = Customer.",
+        "explainFr": "« Mteja » = Client."
+      },
+      {
+        "id": "sw-k4b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Mteja\" mean?",
+        "questionFr": "Que veut dire « Mteja » ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Change (money)",
+          "Customer",
+          "I am buying",
+          "Sell"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Monnaie",
+          "Client",
+          "J'achète",
+          "Vendre"
+        ],
+        "explain": "\"Mteja\" = Customer.",
+        "explainFr": "« Mteja » = Client."
+      },
+      {
+        "id": "sw-k4b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Hakuna\" mean?",
+        "questionFr": "Que veut dire « Hakuna » ?",
+        "correctAnswer": "There is not",
+        "options": [
+          "There is not",
+          "It's finished",
+          "There is",
+          "Problems, trouble"
+        ],
+        "correctAnswerFr": "Il n'y a pas",
+        "optionsFr": [
+          "Il n'y a pas",
+          "C'est fini",
+          "Il y a",
+          "Problèmes"
+        ],
+        "explain": "\"Hakuna matata\" = there are no problems: the famous phrase!",
+        "explainFr": "« Hakuna matata » = il n'y a pas de problèmes : la phrase célèbre !"
+      },
+      {
+        "id": "sw-k4b7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Sina\" mean?",
+        "questionFr": "Que veut dire « Sina » ?",
+        "correctAnswer": "I don't have",
+        "options": [
+          "Your, yours (ki- thing)",
+          "My, mine (ki- thing)",
+          "You don't have",
+          "I don't have"
+        ],
+        "correctAnswerFr": "Je n'ai pas",
+        "optionsFr": [
+          "Ton, le tien (chose en ki-)",
+          "Mon, le mien (chose en ki-)",
+          "Tu n'as pas",
+          "Je n'ai pas"
+        ],
+        "explain": "\"Sina\" = I don't have.",
+        "explainFr": "« Sina » = Je n'ai pas."
+      },
+      {
+        "id": "sw-k4b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Huna\" mean?",
+        "questionFr": "Que veut dire « Huna » ?",
+        "correctAnswer": "You don't have",
+        "options": [
+          "My, mine (ki- thing)",
+          "I don't have",
+          "You don't have",
+          "I have"
+        ],
+        "correctAnswerFr": "Tu n'as pas",
+        "optionsFr": [
+          "Mon, le mien (chose en ki-)",
+          "Je n'ai pas",
+          "Tu n'as pas",
+          "J'ai"
+        ],
+        "explain": "\"Huna\" = You don't have.",
+        "explainFr": "« Huna » = Tu n'as pas."
+      },
+      {
+        "id": "sw-k4b7-q20",
+        "type": "multiple-choice",
+        "question": "Mama Rehema laughs: \"Unajua kununua!\" What do you know?",
+        "questionFr": "Mama Rehema rit : « Unajua kununua ! » Que sais-tu ?",
+        "correctAnswer": "How to buy",
+        "options": [
+          "How to buy",
+          "How to cook",
+          "How to sing",
+          "How to swim"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "Acheter",
+          "Cuisiner",
+          "Chanter",
+          "Nager"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sw-k4c-1",
+    "stageId": "swahili-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kubwa, ndogo: at the kanga stall",
+    "titleFr": "Kubwa, ndogo : au stand des kangas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4c1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Nipe kanga, tafadhali.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Nipe kanga, tafadhali. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Kanga\" = the printed cloth.",
+        "explainFr": "« Kanga » = le pagne imprimé.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nipe kanga, tafadhali.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kanga\" mean?",
+        "questionFr": "Que veut dire « Kanga » ?",
+        "correctAnswer": "Kanga cloth",
+        "options": [
+          "Big",
+          "Shoes, sandals",
+          "Head-tie, turban",
+          "Kanga cloth"
+        ],
+        "correctAnswerFr": "Pagne kanga",
+        "optionsFr": [
+          "Grand",
+          "Chaussures, sandales",
+          "Foulard de tête, turban",
+          "Pagne kanga"
+        ],
+        "explain": "\"Kanga\" = the bright printed cloth of the coast; every kanga has a saying (jina) printed on it.",
+        "explainFr": "« Kanga » = le tissu imprimé coloré de la côte ; chaque kanga porte un dicton (jina) imprimé."
+      },
+      {
+        "id": "sw-k4c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kubwa\" mean?",
+        "questionFr": "Que veut dire « Kubwa » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Big",
+          "Cap, hat",
+          "Kanga cloth",
+          "Small"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Grand",
+          "Bonnet, chapeau",
+          "Pagne kanga",
+          "Petit"
+        ],
+        "explain": "\"Kubwa\" = Big.",
+        "explainFr": "« Kubwa » = Grand."
+      },
+      {
+        "id": "sw-k4c1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Nataka kofia ndogo.\"",
+        "questionFr": "Fais ce que demande Juma : « Nataka kofia ndogo. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Kofia ndogo\" = a small cap.",
+        "explainFr": "« Kofia ndogo » = un petit bonnet.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nataka kofia ndogo.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sw-k4c1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ndogo\" mean?",
+        "questionFr": "Que veut dire « Ndogo » ?",
+        "correctAnswer": "Small",
+        "options": [
+          "Cap, hat",
+          "Big",
+          "Small",
+          "Kanga cloth"
+        ],
+        "correctAnswerFr": "Petit",
+        "optionsFr": [
+          "Bonnet, chapeau",
+          "Grand",
+          "Petit",
+          "Pagne kanga"
+        ],
+        "explain": "\"-dogo\" = small: kanga ndogo, mtoto mdogo.",
+        "explainFr": "« -dogo » = petit : kanga ndogo, mtoto mdogo."
+      },
+      {
+        "id": "sw-k4c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kofia\" mean?",
+        "questionFr": "Que veut dire « Kofia » ?",
+        "correctAnswer": "Cap, hat",
+        "options": [
+          "Cap, hat",
+          "Big",
+          "Small",
+          "Head-tie, turban"
+        ],
+        "correctAnswerFr": "Bonnet, chapeau",
+        "optionsFr": [
+          "Bonnet, chapeau",
+          "Grand",
+          "Petit",
+          "Foulard de tête, turban"
+        ],
+        "explain": "\"Kofia\" = Cap, hat.",
+        "explainFr": "« Kofia » = Bonnet, chapeau."
+      },
+      {
+        "id": "sw-k4c1-q7",
+        "type": "multiple-choice",
+        "question": "What is printed on every kanga?",
+        "questionFr": "Qu'est-ce qui est imprimé sur chaque kanga ?",
+        "correctAnswer": "A saying",
+        "options": [
+          "A saying",
+          "A price",
+          "A map",
+          "A name of a shop"
+        ],
+        "correctAnswerFr": "Un dicton",
+        "optionsFr": [
+          "Un dicton",
+          "Un prix",
+          "Une carte",
+          "Un nom de boutique"
+        ],
+        "explain": "Each kanga has a short saying, its \"jina\" (name), so the cloth can speak for the person who wears it.",
+        "explainFr": "Chaque kanga porte un court dicton, son « jina » (nom) : le tissu parle pour celle qui le porte."
+      },
+      {
+        "id": "sw-k4c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kilemba\" mean?",
+        "questionFr": "Que veut dire « Kilemba » ?",
+        "correctAnswer": "Head-tie, turban",
+        "options": [
+          "Head-tie, turban",
+          "Small",
+          "Big",
+          "Kanga cloth"
+        ],
+        "correctAnswerFr": "Foulard de tête, turban",
+        "optionsFr": [
+          "Foulard de tête, turban",
+          "Petit",
+          "Grand",
+          "Pagne kanga"
+        ],
+        "explain": "\"Kilemba\" = Head-tie, turban.",
+        "explainFr": "« Kilemba » = Foulard de tête, turban."
+      },
+      {
+        "id": "sw-k4c1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Viatu\" mean?",
+        "questionFr": "Que veut dire « Viatu » ?",
+        "correctAnswer": "Shoes, sandals",
+        "options": [
+          "Big",
+          "Shoes, sandals",
+          "Kanga cloth",
+          "Head-tie, turban"
+        ],
+        "correctAnswerFr": "Chaussures, sandales",
+        "optionsFr": [
+          "Grand",
+          "Chaussures, sandales",
+          "Pagne kanga",
+          "Foulard de tête, turban"
+        ],
+        "explain": "\"Viatu\" = Shoes, sandals.",
+        "explainFr": "« Viatu » = Chaussures, sandales."
+      },
+      {
+        "id": "sw-k4c1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Nipe viatu.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Nipe viatu. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Viatu\" = shoes, sandals.",
+        "explainFr": "« Viatu » = chaussures.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nipe viatu.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k4c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shoes, sandals\" in Swahili?",
+        "questionFr": "Comment dit-on « Chaussures, sandales » en swahili ?",
+        "correctAnswer": "Viatu",
+        "options": [
+          "Kanga",
+          "Viatu",
+          "Kofia",
+          "Kilemba"
+        ],
+        "explain": "\"Viatu\" = Shoes, sandals.",
+        "explainFr": "« Viatu » = Chaussures, sandales."
+      },
+      {
+        "id": "sw-k4c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big\" in Swahili?",
+        "questionFr": "Comment dit-on « Grand » en swahili ?",
+        "correctAnswer": "Kubwa",
+        "options": [
+          "Viatu",
+          "Kanga",
+          "Kilemba",
+          "Kubwa"
+        ],
+        "explain": "\"Kubwa\" = Big.",
+        "explainFr": "« Kubwa » = Grand."
+      },
+      {
+        "id": "sw-k4c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Kilemba, tafadhali.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Kilemba, tafadhali. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Kilemba\" = head-tie.",
+        "explainFr": "« Kilemba » = foulard.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kilemba, tafadhali.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small\" in Swahili?",
+        "questionFr": "Comment dit-on « Petit » en swahili ?",
+        "correctAnswer": "Ndogo",
+        "options": [
+          "Kofia",
+          "Kanga",
+          "Ndogo",
+          "Viatu"
+        ],
+        "explain": "\"-dogo\" = small: kanga ndogo, mtoto mdogo.",
+        "explainFr": "« -dogo » = petit : kanga ndogo, mtoto mdogo."
+      },
+      {
+        "id": "sw-k4c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-tie, turban\" in Swahili?",
+        "questionFr": "Comment dit-on « Foulard de tête, turban » en swahili ?",
+        "correctAnswer": "Kilemba",
+        "options": [
+          "Kofia",
+          "Ndogo",
+          "Kilemba",
+          "Kubwa"
+        ],
+        "explain": "\"Kilemba\" = Head-tie, turban.",
+        "explainFr": "« Kilemba » = Foulard de tête, turban."
+      },
+      {
+        "id": "sw-k4c1-q16",
+        "type": "multiple-choice",
+        "question": "Zawadi: \"Kanga hii ni kubwa sana!\" What is wrong?",
+        "questionFr": "Zawadi : « Kanga hii ni kubwa sana ! » Quel est le problème ?",
+        "correctAnswer": "It is too big",
+        "options": [
+          "It is too big",
+          "It is too small",
+          "It is too old",
+          "It is too dear"
+        ],
+        "correctAnswerFr": "Il est trop grand",
+        "optionsFr": [
+          "Il est trop grand",
+          "Il est trop petit",
+          "Il est trop vieux",
+          "Il est trop cher"
+        ]
+      },
+      {
+        "id": "sw-k4c1-q17",
+        "type": "type-answer",
+        "question": "Type \"Kanga cloth\" in Swahili",
+        "questionFr": "Écris « Pagne kanga » en swahili",
+        "correctAnswer": "Kanga",
+        "explain": "\"Kanga\" = the bright printed cloth of the coast; every kanga has a saying (jina) printed on it.",
+        "explainFr": "« Kanga » = le tissu imprimé coloré de la côte ; chaque kanga porte un dicton (jina) imprimé."
+      },
+      {
+        "id": "sw-k4c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cap, hat\" in Swahili?",
+        "questionFr": "Comment dit-on « Bonnet, chapeau » en swahili ?",
+        "correctAnswer": "Kofia",
+        "options": [
+          "Kubwa",
+          "Viatu",
+          "Kilemba",
+          "Kofia"
+        ],
+        "explain": "\"Kofia\" = Cap, hat.",
+        "explainFr": "« Kofia » = Bonnet, chapeau."
+      },
+      {
+        "id": "sw-k4c1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Chukua pesa.\"",
+        "questionFr": "Fais ce que demande Juma : « Chukua pesa. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Chukua pesa.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sw-k4c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kanga cloth\" in Swahili?",
+        "questionFr": "Comment dit-on « Pagne kanga » en swahili ?",
+        "correctAnswer": "Kanga",
+        "options": [
+          "Kanga",
+          "Kubwa",
+          "Kilemba",
+          "Viatu"
+        ],
+        "explain": "\"Kanga\" = the bright printed cloth of the coast; every kanga has a saying (jina) printed on it.",
+        "explainFr": "« Kanga » = le tissu imprimé coloré de la côte ; chaque kanga porte un dicton (jina) imprimé."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4c-2",
+    "stageId": "swahili-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Mpya, kuukuu: new and old",
+    "titleFr": "Mpya, kuukuu : neuf et vieux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4c2-q1",
+        "type": "multiple-choice",
+        "question": "Zawadi has a kanga mpya. What kind of kanga?",
+        "questionFr": "Zawadi a une kanga mpya. Quelle sorte de kanga ?",
+        "correctAnswer": "A new one",
+        "options": [
+          "A new one",
+          "An old one",
+          "A small one",
+          "A red one"
+        ],
+        "correctAnswerFr": "Un neuf",
+        "optionsFr": [
+          "Un neuf",
+          "Un vieux",
+          "Un petit",
+          "Un rouge"
+        ]
+      },
+      {
+        "id": "sw-k4c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mpya\" mean?",
+        "questionFr": "Que veut dire « Mpya » ?",
+        "correctAnswer": "New",
+        "options": [
+          "Old, worn (thing)",
+          "New",
+          "Shirt",
+          "Look nice"
+        ],
+        "correctAnswerFr": "Neuf, nouveau",
+        "optionsFr": [
+          "Vieux, usé (objet)",
+          "Neuf, nouveau",
+          "Chemise",
+          "Être joli"
+        ],
+        "explain": "\"Mpya\" = New.",
+        "explainFr": "« Mpya » = Neuf, nouveau."
+      },
+      {
+        "id": "sw-k4c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kuukuu\" mean?",
+        "questionFr": "Que veut dire « Kuukuu » ?",
+        "correctAnswer": "Old, worn (thing)",
+        "options": [
+          "Old, worn (thing)",
+          "Nice, good",
+          "New",
+          "Look nice"
+        ],
+        "correctAnswerFr": "Vieux, usé (objet)",
+        "optionsFr": [
+          "Vieux, usé (objet)",
+          "Beau, bon",
+          "Neuf, nouveau",
+          "Être joli"
+        ],
+        "explain": "\"Kuukuu\" = old and worn (for things); \"mzee\" is old for people.",
+        "explainFr": "« Kuukuu » = vieux et usé (objets) ; « mzee » pour les personnes."
+      },
+      {
+        "id": "sw-k4c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nzuri\" mean?",
+        "questionFr": "Que veut dire « Nzuri » ?",
+        "correctAnswer": "Nice, good",
+        "options": [
+          "Look nice",
+          "Nice, good",
+          "Old, worn (thing)",
+          "New"
+        ],
+        "correctAnswerFr": "Beau, bon",
+        "optionsFr": [
+          "Être joli",
+          "Beau, bon",
+          "Vieux, usé (objet)",
+          "Neuf, nouveau"
+        ],
+        "explain": "\"Nzuri\" = Nice, good.",
+        "explainFr": "« Nzuri » = Beau, bon."
+      },
+      {
+        "id": "sw-k4c2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Nataka shati jipya.\"",
+        "questionFr": "Fais ce que demande Juma : « Nataka shati jipya. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Shati jipya\" = a new shirt (mpya changes to jipya with shati).",
+        "explainFr": "« Shati jipya » = une chemise neuve.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nataka shati jipya.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sw-k4c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mbaya\" mean?",
+        "questionFr": "Que veut dire « Mbaya » ?",
+        "correctAnswer": "Bad, ugly",
+        "options": [
+          "New",
+          "Old, worn (thing)",
+          "Bad, ugly",
+          "Shirt"
+        ],
+        "correctAnswerFr": "Mauvais, laid",
+        "optionsFr": [
+          "Neuf, nouveau",
+          "Vieux, usé (objet)",
+          "Mauvais, laid",
+          "Chemise"
+        ],
+        "explain": "\"Mbaya\" = Bad, ugly.",
+        "explainFr": "« Mbaya » = Mauvais, laid."
+      },
+      {
+        "id": "sw-k4c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Shati\" mean?",
+        "questionFr": "Que veut dire « Shati » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "New",
+          "Shirt",
+          "Look nice",
+          "Old, worn (thing)"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Neuf, nouveau",
+          "Chemise",
+          "Être joli",
+          "Vieux, usé (objet)"
+        ],
+        "explain": "\"Shati\" = Shirt.",
+        "explainFr": "« Shati » = Chemise."
+      },
+      {
+        "id": "sw-k4c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Pendeza\" mean?",
+        "questionFr": "Que veut dire « Pendeza » ?",
+        "correctAnswer": "Look nice",
+        "options": [
+          "New",
+          "Look nice",
+          "Bad, ugly",
+          "Old, worn (thing)"
+        ],
+        "correctAnswerFr": "Être joli",
+        "optionsFr": [
+          "Neuf, nouveau",
+          "Être joli",
+          "Mauvais, laid",
+          "Vieux, usé (objet)"
+        ],
+        "explain": "\"Umependeza!\" = you look nice!",
+        "explainFr": "« Umependeza ! » = tu es très beau / belle !"
+      },
+      {
+        "id": "sw-k4c2-q9",
+        "type": "multiple-choice",
+        "question": "You see your friend in a new kanga. What do you say?",
+        "questionFr": "Tu vois ton amie dans une nouvelle kanga. Que dis-tu ?",
+        "correctAnswer": "Umependeza!",
+        "options": [
+          "Umependeza!",
+          "Pole!",
+          "Hodi!",
+          "Imekwisha!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kanga yangu mpya!",
+          "wave": true,
+          "reply": "Asante!"
+        }
+      },
+      {
+        "id": "sw-k4c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Swahili?",
+        "questionFr": "Comment dit-on « Neuf, nouveau » en swahili ?",
+        "correctAnswer": "Mpya",
+        "options": [
+          "Kuukuu",
+          "Mbaya",
+          "Shati",
+          "Mpya"
+        ],
+        "explain": "\"Mpya\" = New.",
+        "explainFr": "« Mpya » = Neuf, nouveau."
+      },
+      {
+        "id": "sw-k4c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Swahili?",
+        "questionFr": "Comment dit-on « Chemise » en swahili ?",
+        "correctAnswer": "Shati",
+        "options": [
+          "Pendeza",
+          "Nzuri",
+          "Shati",
+          "Kuukuu"
+        ],
+        "explain": "\"Shati\" = Shirt.",
+        "explainFr": "« Shati » = Chemise."
+      },
+      {
+        "id": "sw-k4c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look nice\" in Swahili?",
+        "questionFr": "Comment dit-on « Être joli » en swahili ?",
+        "correctAnswer": "Pendeza",
+        "options": [
+          "Pendeza",
+          "Mpya",
+          "Nzuri",
+          "Kuukuu"
+        ],
+        "explain": "\"Umependeza!\" = you look nice!",
+        "explainFr": "« Umependeza ! » = tu es très beau / belle !"
+      },
+      {
+        "id": "sw-k4c2-q13",
+        "type": "multiple-choice",
+        "question": "Old sandals, worn out: viatu ...",
+        "questionFr": "De vieilles sandales usées : viatu ...",
+        "correctAnswer": "vikuukuu",
+        "options": [
+          "vikuukuu",
+          "vipya",
+          "vizuri",
+          "vidogo"
+        ],
+        "explain": "With vi- things (viatu) the adjective takes vi-: vikuukuu = old, vipya = new.",
+        "explainFr": "Avec les choses en vi- (viatu), l'adjectif prend vi- : vikuukuu, vipya."
+      },
+      {
+        "id": "sw-k4c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old, worn (thing)\" in Swahili?",
+        "questionFr": "Comment dit-on « Vieux, usé (objet) » en swahili ?",
+        "correctAnswer": "Kuukuu",
+        "options": [
+          "Kuukuu",
+          "Nzuri",
+          "Shati",
+          "Pendeza"
+        ],
+        "explain": "\"Kuukuu\" = old and worn (for things); \"mzee\" is old for people.",
+        "explainFr": "« Kuukuu » = vieux et usé (objets) ; « mzee » pour les personnes."
+      },
+      {
+        "id": "sw-k4c2-q15",
+        "type": "type-answer",
+        "question": "Type \"Nice, good\" in Swahili",
+        "questionFr": "Écris « Beau, bon » en swahili",
+        "correctAnswer": "Nzuri",
+        "explain": "\"Nzuri\" = Nice, good.",
+        "explainFr": "« Nzuri » = Beau, bon."
+      },
+      {
+        "id": "sw-k4c2-q16",
+        "type": "type-answer",
+        "question": "Type \"Old, worn (thing)\" in Swahili",
+        "questionFr": "Écris « Vieux, usé (objet) » en swahili",
+        "correctAnswer": "Kuukuu",
+        "explain": "\"Kuukuu\" = old and worn (for things); \"mzee\" is old for people.",
+        "explainFr": "« Kuukuu » = vieux et usé (objets) ; « mzee » pour les personnes."
+      },
+      {
+        "id": "sw-k4c2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Mfuko huu ni mzuri. Nipe.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Mfuko huu ni mzuri. Nipe. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Mfuko huu ni mzuri\" = this bag is nice.",
+        "explainFr": "« Mfuko huu ni mzuri » = ce sac est beau.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mfuko huu ni mzuri. Nipe.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k4c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bad, ugly\" in Swahili?",
+        "questionFr": "Comment dit-on « Mauvais, laid » en swahili ?",
+        "correctAnswer": "Mbaya",
+        "options": [
+          "Kuukuu",
+          "Shati",
+          "Mpya",
+          "Mbaya"
+        ],
+        "explain": "\"Mbaya\" = Bad, ugly.",
+        "explainFr": "« Mbaya » = Mauvais, laid."
+      },
+      {
+        "id": "sw-k4c2-q19",
+        "type": "type-answer",
+        "question": "Type \"New\" in Swahili",
+        "questionFr": "Écris « Neuf, nouveau » en swahili",
+        "correctAnswer": "Mpya",
+        "explain": "\"Mpya\" = New.",
+        "explainFr": "« Mpya » = Neuf, nouveau."
+      },
+      {
+        "id": "sw-k4c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nice, good\" in Swahili?",
+        "questionFr": "Comment dit-on « Beau, bon » en swahili ?",
+        "correctAnswer": "Nzuri",
+        "options": [
+          "Pendeza",
+          "Kuukuu",
+          "Nzuri",
+          "Shati"
+        ],
+        "explain": "\"Nzuri\" = Nice, good.",
+        "explainFr": "« Nzuri » = Beau, bon."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4c-3",
+    "stageId": "swahili-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Moto, baridi: hot and cold",
+    "titleFr": "Moto, baridi : chaud et froid",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4c3-q1",
+        "type": "multiple-choice",
+        "question": "Mama: \"Chai ni moto sana!\" How is the tea?",
+        "questionFr": "Maman : « Chai ni moto sana ! » Comment est le thé ?",
+        "correctAnswer": "Very hot",
+        "options": [
+          "Very hot",
+          "Very cold",
+          "Very sweet",
+          "Very old"
+        ],
+        "correctAnswerFr": "Très chaud",
+        "optionsFr": [
+          "Très chaud",
+          "Très froid",
+          "Très sucré",
+          "Très vieux"
+        ]
+      },
+      {
+        "id": "sw-k4c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Baridi\" mean?",
+        "questionFr": "Que veut dire « Baridi » ?",
+        "correctAnswer": "Cold",
+        "options": [
+          "Cold",
+          "Cooked rice",
+          "Tea",
+          "Maize porridge"
+        ],
+        "correctAnswerFr": "Froid",
+        "optionsFr": [
+          "Froid",
+          "Riz cuit",
+          "Thé",
+          "Bouillie de maïs"
+        ],
+        "explain": "\"Baridi\" = Cold.",
+        "explainFr": "« Baridi » = Froid."
+      },
+      {
+        "id": "sw-k4c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Joto\" mean?",
+        "questionFr": "Que veut dire « Joto » ?",
+        "correctAnswer": "Warmth, hot",
+        "options": [
+          "Maize porridge",
+          "Tea",
+          "Warmth, hot",
+          "Cold"
+        ],
+        "correctAnswerFr": "Chaleur, chaud",
+        "optionsFr": [
+          "Bouillie de maïs",
+          "Thé",
+          "Chaleur, chaud",
+          "Froid"
+        ],
+        "explain": "\"Joto\" = Warmth, hot.",
+        "explainFr": "« Joto » = Chaleur, chaud."
+      },
+      {
+        "id": "sw-k4c3-q4",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Wali umeiva. Ulete.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Wali umeiva. Ulete. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Wali umeiva\" = the rice is cooked; \"ulete\" = bring it.",
+        "explainFr": "« Wali umeiva » = le riz est cuit ; « ulete » = apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wali umeiva. Ulete.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4c3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Wali\" mean?",
+        "questionFr": "Que veut dire « Wali » ?",
+        "correctAnswer": "Cooked rice",
+        "options": [
+          "Tea",
+          "Maize porridge",
+          "Cold",
+          "Cooked rice"
+        ],
+        "correctAnswerFr": "Riz cuit",
+        "optionsFr": [
+          "Thé",
+          "Bouillie de maïs",
+          "Froid",
+          "Riz cuit"
+        ],
+        "explain": "\"Wali\" = Cooked rice.",
+        "explainFr": "« Wali » = Riz cuit."
+      },
+      {
+        "id": "sw-k4c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ugali\" mean?",
+        "questionFr": "Que veut dire « Ugali » ?",
+        "correctAnswer": "Maize porridge",
+        "options": [
+          "Tea",
+          "Warmth, hot",
+          "Cold",
+          "Maize porridge"
+        ],
+        "correctAnswerFr": "Bouillie de maïs",
+        "optionsFr": [
+          "Thé",
+          "Chaleur, chaud",
+          "Froid",
+          "Bouillie de maïs"
+        ],
+        "explain": "\"Ugali\" = the stiff maize porridge eaten all over East Africa.",
+        "explainFr": "« Ugali » = la bouillie épaisse de maïs mangée dans toute l'Afrique de l'Est."
+      },
+      {
+        "id": "sw-k4c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Chai\" mean?",
+        "questionFr": "Que veut dire « Chai » ?",
+        "correctAnswer": "Tea",
+        "options": [
+          "Warmth, hot",
+          "Tea",
+          "Ice",
+          "Maize porridge"
+        ],
+        "correctAnswerFr": "Thé",
+        "optionsFr": [
+          "Chaleur, chaud",
+          "Thé",
+          "Glace",
+          "Bouillie de maïs"
+        ],
+        "explain": "\"Chai\" = Tea.",
+        "explainFr": "« Chai » = Thé."
+      },
+      {
+        "id": "sw-k4c3-q8",
+        "type": "multiple-choice",
+        "question": "Juma drinks maji baridi. What does he drink?",
+        "questionFr": "Juma boit du maji baridi. Que boit-il ?",
+        "correctAnswer": "Cold water",
+        "options": [
+          "Cold water",
+          "Hot tea",
+          "Coconut milk",
+          "Coffee"
+        ],
+        "correctAnswerFr": "De l'eau froide",
+        "optionsFr": [
+          "De l'eau froide",
+          "Du thé chaud",
+          "Du lait de coco",
+          "Du café"
+        ]
+      },
+      {
+        "id": "sw-k4c3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Barafu\" mean?",
+        "questionFr": "Que veut dire « Barafu » ?",
+        "correctAnswer": "Ice",
+        "options": [
+          "Maize porridge",
+          "Tea",
+          "Ice",
+          "Cooked rice"
+        ],
+        "correctAnswerFr": "Glace",
+        "optionsFr": [
+          "Bouillie de maïs",
+          "Thé",
+          "Glace",
+          "Riz cuit"
+        ],
+        "explain": "\"Barafu\" = Ice.",
+        "explainFr": "« Barafu » = Glace."
+      },
+      {
+        "id": "sw-k4c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Maize porridge\" in Swahili?",
+        "questionFr": "Comment dit-on « Bouillie de maïs » en swahili ?",
+        "correctAnswer": "Ugali",
+        "options": [
+          "Joto",
+          "Chai",
+          "Ugali",
+          "Barafu"
+        ],
+        "explain": "\"Ugali\" = the stiff maize porridge eaten all over East Africa.",
+        "explainFr": "« Ugali » = la bouillie épaisse de maïs mangée dans toute l'Afrique de l'Est."
+      },
+      {
+        "id": "sw-k4c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Cooked rice\" in Swahili",
+        "questionFr": "Écris « Riz cuit » en swahili",
+        "correctAnswer": "Wali",
+        "explain": "\"Wali\" = Cooked rice.",
+        "explainFr": "« Wali » = Riz cuit."
+      },
+      {
+        "id": "sw-k4c3-q12",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Ni baridi. Lete kuni kwa moto.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Ni baridi. Lete kuni kwa moto. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "It is cold: bring firewood for the fire.",
+        "explainFr": "Il fait froid : apporte du bois pour le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ni baridi. Lete kuni kwa moto.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4c3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ice\" in Swahili?",
+        "questionFr": "Comment dit-on « Glace » en swahili ?",
+        "correctAnswer": "Barafu",
+        "options": [
+          "Wali",
+          "Chai",
+          "Barafu",
+          "Baridi"
+        ],
+        "explain": "\"Barafu\" = Ice.",
+        "explainFr": "« Barafu » = Glace."
+      },
+      {
+        "id": "sw-k4c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cooked rice\" in Swahili?",
+        "questionFr": "Comment dit-on « Riz cuit » en swahili ?",
+        "correctAnswer": "Wali",
+        "options": [
+          "Baridi",
+          "Barafu",
+          "Joto",
+          "Wali"
+        ],
+        "explain": "\"Wali\" = Cooked rice.",
+        "explainFr": "« Wali » = Riz cuit."
+      },
+      {
+        "id": "sw-k4c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Cold\" in Swahili",
+        "questionFr": "Écris « Froid » en swahili",
+        "correctAnswer": "Baridi",
+        "explain": "\"Baridi\" = Cold.",
+        "explainFr": "« Baridi » = Froid."
+      },
+      {
+        "id": "sw-k4c3-q16",
+        "type": "multiple-choice",
+        "question": "Do what Juma asks: \"Ugali ni moto! Lete maji.\"",
+        "questionFr": "Fais ce que demande Juma : « Ugali ni moto! Lete maji. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "The ugali is hot: bring water.",
+        "explainFr": "L'ugali est chaud : apporte de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ugali ni moto! Lete maji.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "sw-k4c3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tea\" in Swahili?",
+        "questionFr": "Comment dit-on « Thé » en swahili ?",
+        "correctAnswer": "Chai",
+        "options": [
+          "Chai",
+          "Ugali",
+          "Baridi",
+          "Joto"
+        ],
+        "explain": "\"Chai\" = Tea.",
+        "explainFr": "« Chai » = Thé."
+      },
+      {
+        "id": "sw-k4c3-q18",
+        "type": "type-answer",
+        "question": "Type \"Warmth, hot\" in Swahili",
+        "questionFr": "Écris « Chaleur, chaud » en swahili",
+        "correctAnswer": "Joto",
+        "explain": "\"Joto\" = Warmth, hot.",
+        "explainFr": "« Joto » = Chaleur, chaud."
+      },
+      {
+        "id": "sw-k4c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold\" in Swahili?",
+        "questionFr": "Comment dit-on « Froid » en swahili ?",
+        "correctAnswer": "Baridi",
+        "options": [
+          "Chai",
+          "Barafu",
+          "Baridi",
+          "Joto"
+        ],
+        "explain": "\"Baridi\" = Cold.",
+        "explainFr": "« Baridi » = Froid."
+      },
+      {
+        "id": "sw-k4c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Warmth, hot\" in Swahili?",
+        "questionFr": "Comment dit-on « Chaleur, chaud » en swahili ?",
+        "correctAnswer": "Joto",
+        "options": [
+          "Barafu",
+          "Baridi",
+          "Joto",
+          "Wali"
+        ],
+        "explain": "\"Joto\" = Warmth, hot.",
+        "explainFr": "« Joto » = Chaleur, chaud."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4c-4",
+    "stageId": "swahili-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ghali, rahisi: dear and cheap",
+    "titleFr": "Ghali, rahisi : cher et bon marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4c4-q1",
+        "type": "multiple-choice",
+        "question": "The kanga is 2000 shillings. Zawadi says \"Ghali sana!\" What does she think?",
+        "questionFr": "La kanga coûte 2000 shillings. Zawadi dit « Ghali sana ! » Qu'en pense-t-elle ?",
+        "correctAnswer": "Too expensive",
+        "options": [
+          "Too expensive",
+          "Very cheap",
+          "Very nice",
+          "Too small"
+        ],
+        "correctAnswerFr": "Trop cher",
+        "optionsFr": [
+          "Trop cher",
+          "Très bon marché",
+          "Très beau",
+          "Trop petit"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ghali sana! Punguza bei."
+        }
+      },
+      {
+        "id": "sw-k4c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ghali\" mean?",
+        "questionFr": "Que veut dire « Ghali » ?",
+        "correctAnswer": "Expensive",
+        "options": [
+          "Expensive",
+          "Cheap, easy",
+          "Reduce, lower",
+          "Light (not heavy)"
+        ],
+        "correctAnswerFr": "Cher",
+        "optionsFr": [
+          "Cher",
+          "Bon marché, facile",
+          "Baisse",
+          "Léger"
+        ],
+        "explain": "\"Ghali\" = Expensive.",
+        "explainFr": "« Ghali » = Cher."
+      },
+      {
+        "id": "sw-k4c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Rahisi\" mean?",
+        "questionFr": "Que veut dire « Rahisi » ?",
+        "correctAnswer": "Cheap, easy",
+        "options": [
+          "Expensive",
+          "Very",
+          "Reduce, lower",
+          "Cheap, easy"
+        ],
+        "correctAnswerFr": "Bon marché, facile",
+        "optionsFr": [
+          "Cher",
+          "Très",
+          "Baisse",
+          "Bon marché, facile"
+        ],
+        "explain": "\"Rahisi\" = cheap AND easy.",
+        "explainFr": "« Rahisi » = bon marché ET facile."
+      },
+      {
+        "id": "sw-k4c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Nzito\" mean?",
+        "questionFr": "Que veut dire « Nzito » ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Expensive",
+          "Heavy",
+          "Reduce, lower",
+          "Cheap, easy"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Cher",
+          "Lourd",
+          "Baisse",
+          "Bon marché, facile"
+        ],
+        "explain": "\"Nzito\" = Heavy.",
+        "explainFr": "« Nzito » = Lourd."
+      },
+      {
+        "id": "sw-k4c4-q5",
+        "type": "multiple-choice",
+        "question": "Zawadi says \"Punguza bei!\" What does she want?",
+        "questionFr": "Zawadi dit « Punguza bei ! » Que veut-elle ?",
+        "correctAnswer": "A lower price",
+        "options": [
+          "A lower price",
+          "A bigger kanga",
+          "Her change",
+          "A bag"
+        ],
+        "correctAnswerFr": "Un prix plus bas",
+        "optionsFr": [
+          "Un prix plus bas",
+          "Une plus grande kanga",
+          "Sa monnaie",
+          "Un sac"
+        ]
+      },
+      {
+        "id": "sw-k4c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nyepesi\" mean?",
+        "questionFr": "Que veut dire « Nyepesi » ?",
+        "correctAnswer": "Light (not heavy)",
+        "options": [
+          "Light (not heavy)",
+          "Reduce, lower",
+          "Expensive",
+          "Very"
+        ],
+        "correctAnswerFr": "Léger",
+        "optionsFr": [
+          "Léger",
+          "Baisse",
+          "Cher",
+          "Très"
+        ],
+        "explain": "\"Nyepesi\" = Light (not heavy).",
+        "explainFr": "« Nyepesi » = Léger."
+      },
+      {
+        "id": "sw-k4c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Punguza\" mean?",
+        "questionFr": "Que veut dire « Punguza » ?",
+        "correctAnswer": "Reduce, lower",
+        "options": [
+          "Cheap, easy",
+          "Very",
+          "Reduce, lower",
+          "Heavy"
+        ],
+        "correctAnswerFr": "Baisse",
+        "optionsFr": [
+          "Bon marché, facile",
+          "Très",
+          "Baisse",
+          "Lourd"
+        ],
+        "explain": "\"Punguza bei\" = lower the price.",
+        "explainFr": "« Punguza bei » = baisse le prix."
+      },
+      {
+        "id": "sw-k4c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sana\" mean?",
+        "questionFr": "Que veut dire « Sana » ?",
+        "correctAnswer": "Very",
+        "options": [
+          "Reduce, lower",
+          "Very",
+          "Light (not heavy)",
+          "Expensive"
+        ],
+        "correctAnswerFr": "Très",
+        "optionsFr": [
+          "Baisse",
+          "Très",
+          "Léger",
+          "Cher"
+        ],
+        "explain": "\"Sana\" = Very.",
+        "explainFr": "« Sana » = Très."
+      },
+      {
+        "id": "sw-k4c4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Kikapu ni kizito! Kibebe.\"",
+        "questionFr": "Fais ce que dit Zawadi : « Kikapu ni kizito! Kibebe. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Kizito\" = heavy (ki- thing); \"kibebe\" = carry it.",
+        "explainFr": "« Kizito » = lourd ; « kibebe » = porte-le.",
+        "act": {
+          "scene": "obi",
+          "line": "Kikapu ni kizito! Kibebe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Very\" in Swahili?",
+        "questionFr": "Comment dit-on « Très » en swahili ?",
+        "correctAnswer": "Sana",
+        "options": [
+          "Punguza",
+          "Nzito",
+          "Nyepesi",
+          "Sana"
+        ],
+        "explain": "\"Sana\" = Very.",
+        "explainFr": "« Sana » = Très."
+      },
+      {
+        "id": "sw-k4c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Expensive\" in Swahili?",
+        "questionFr": "Comment dit-on « Cher » en swahili ?",
+        "correctAnswer": "Ghali",
+        "options": [
+          "Punguza",
+          "Nyepesi",
+          "Ghali",
+          "Nzito"
+        ],
+        "explain": "\"Ghali\" = Expensive.",
+        "explainFr": "« Ghali » = Cher."
+      },
+      {
+        "id": "sw-k4c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heavy\" in Swahili?",
+        "questionFr": "Comment dit-on « Lourd » en swahili ?",
+        "correctAnswer": "Nzito",
+        "options": [
+          "Nzito",
+          "Punguza",
+          "Nyepesi",
+          "Rahisi"
+        ],
+        "explain": "\"Nzito\" = Heavy.",
+        "explainFr": "« Nzito » = Lourd."
+      },
+      {
+        "id": "sw-k4c4-q13",
+        "type": "multiple-choice",
+        "question": "Mkate ni shilingi kumi tu. Is it cheap?",
+        "questionFr": "Mkate ni shilingi kumi tu. Est-ce bon marché ?",
+        "correctAnswer": "Yes, rahisi",
+        "options": [
+          "Yes, rahisi",
+          "No, ghali",
+          "No, nzito",
+          "Yes, mpya"
+        ],
+        "correctAnswerFr": "Oui, rahisi",
+        "optionsFr": [
+          "Oui, rahisi",
+          "Non, ghali",
+          "Non, nzito",
+          "Oui, mpya"
+        ]
+      },
+      {
+        "id": "sw-k4c4-q14",
+        "type": "type-answer",
+        "question": "Type \"Expensive\" in Swahili",
+        "questionFr": "Écris « Cher » en swahili",
+        "correctAnswer": "Ghali",
+        "explain": "\"Ghali\" = Expensive.",
+        "explainFr": "« Ghali » = Cher."
+      },
+      {
+        "id": "sw-k4c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Cheap, easy\" in Swahili",
+        "questionFr": "Écris « Bon marché, facile » en swahili",
+        "correctAnswer": "Rahisi",
+        "explain": "\"Rahisi\" = cheap AND easy.",
+        "explainFr": "« Rahisi » = bon marché ET facile."
+      },
+      {
+        "id": "sw-k4c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Reduce, lower\" in Swahili?",
+        "questionFr": "Comment dit-on « Baisse » en swahili ?",
+        "correctAnswer": "Punguza",
+        "options": [
+          "Rahisi",
+          "Punguza",
+          "Sana",
+          "Nzito"
+        ],
+        "explain": "\"Punguza bei\" = lower the price.",
+        "explainFr": "« Punguza bei » = baisse le prix."
+      },
+      {
+        "id": "sw-k4c4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Sawa, nitanunua. Chukua pesa.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Sawa, nitanunua. Chukua pesa. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "\"Nitanunua\" = I will buy: take the money.",
+        "explainFr": "« Nitanunua » = je vais acheter : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Sawa, nitanunua. Chukua pesa.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sw-k4c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cheap, easy\" in Swahili?",
+        "questionFr": "Comment dit-on « Bon marché, facile » en swahili ?",
+        "correctAnswer": "Rahisi",
+        "options": [
+          "Rahisi",
+          "Ghali",
+          "Sana",
+          "Nyepesi"
+        ],
+        "explain": "\"Rahisi\" = cheap AND easy.",
+        "explainFr": "« Rahisi » = bon marché ET facile."
+      },
+      {
+        "id": "sw-k4c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light (not heavy)\" in Swahili?",
+        "questionFr": "Comment dit-on « Léger » en swahili ?",
+        "correctAnswer": "Nyepesi",
+        "options": [
+          "Sana",
+          "Nzito",
+          "Nyepesi",
+          "Ghali"
+        ],
+        "explain": "\"Nyepesi\" = Light (not heavy).",
+        "explainFr": "« Nyepesi » = Léger."
+      },
+      {
+        "id": "sw-k4c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Heavy\" in Swahili",
+        "questionFr": "Écris « Lourd » en swahili",
+        "correctAnswer": "Nzito",
+        "explain": "\"Nzito\" = Heavy.",
+        "explainFr": "« Nzito » = Lourd."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4c-5",
+    "stageId": "swahili-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the describing chest",
+    "titleFr": "Révision : le coffre des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4c5-q1",
+        "type": "type-answer",
+        "question": "Type \"Expensive\" in Swahili",
+        "questionFr": "Écris « Cher » en swahili",
+        "correctAnswer": "Ghali",
+        "explain": "\"Ghali\" = Expensive.",
+        "explainFr": "« Ghali » = Cher."
+      },
+      {
+        "id": "sw-k4c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Maize porridge\" in Swahili?",
+        "questionFr": "Comment dit-on « Bouillie de maïs » en swahili ?",
+        "correctAnswer": "Ugali",
+        "options": [
+          "Joto",
+          "Chai",
+          "Ugali",
+          "Barafu"
+        ],
+        "explain": "\"Ugali\" = the stiff maize porridge eaten all over East Africa.",
+        "explainFr": "« Ugali » = la bouillie épaisse de maïs mangée dans toute l'Afrique de l'Est."
+      },
+      {
+        "id": "sw-k4c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mbaya\" mean?",
+        "questionFr": "Que veut dire « Mbaya » ?",
+        "correctAnswer": "Bad, ugly",
+        "options": [
+          "New",
+          "Old, worn (thing)",
+          "Bad, ugly",
+          "Shirt"
+        ],
+        "correctAnswerFr": "Mauvais, laid",
+        "optionsFr": [
+          "Neuf, nouveau",
+          "Vieux, usé (objet)",
+          "Mauvais, laid",
+          "Chemise"
+        ],
+        "explain": "\"Mbaya\" = Bad, ugly.",
+        "explainFr": "« Mbaya » = Mauvais, laid."
+      },
+      {
+        "id": "sw-k4c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Baridi\" mean?",
+        "questionFr": "Que veut dire « Baridi » ?",
+        "correctAnswer": "Cold",
+        "options": [
+          "Cold",
+          "Cooked rice",
+          "Tea",
+          "Maize porridge"
+        ],
+        "correctAnswerFr": "Froid",
+        "optionsFr": [
+          "Froid",
+          "Riz cuit",
+          "Thé",
+          "Bouillie de maïs"
+        ],
+        "explain": "\"Baridi\" = Cold.",
+        "explainFr": "« Baridi » = Froid."
+      },
+      {
+        "id": "sw-k4c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold\" in Swahili?",
+        "questionFr": "Comment dit-on « Froid » en swahili ?",
+        "correctAnswer": "Baridi",
+        "options": [
+          "Chai",
+          "Barafu",
+          "Baridi",
+          "Joto"
+        ],
+        "explain": "\"Baridi\" = Cold.",
+        "explainFr": "« Baridi » = Froid."
+      },
+      {
+        "id": "sw-k4c5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Ni baridi. Lete kuni kwa moto.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Ni baridi. Lete kuni kwa moto. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "It is cold: bring firewood for the fire.",
+        "explainFr": "Il fait froid : apporte du bois pour le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ni baridi. Lete kuni kwa moto.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4c5-q7",
+        "type": "type-answer",
+        "question": "Type \"Warmth, hot\" in Swahili",
+        "questionFr": "Écris « Chaleur, chaud » en swahili",
+        "correctAnswer": "Joto",
+        "explain": "\"Joto\" = Warmth, hot.",
+        "explainFr": "« Joto » = Chaleur, chaud."
+      },
+      {
+        "id": "sw-k4c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Very\" in Swahili?",
+        "questionFr": "Comment dit-on « Très » en swahili ?",
+        "correctAnswer": "Sana",
+        "options": [
+          "Punguza",
+          "Nzito",
+          "Nyepesi",
+          "Sana"
+        ],
+        "explain": "\"Sana\" = Very.",
+        "explainFr": "« Sana » = Très."
+      },
+      {
+        "id": "sw-k4c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cheap, easy\" in Swahili?",
+        "questionFr": "Comment dit-on « Bon marché, facile » en swahili ?",
+        "correctAnswer": "Rahisi",
+        "options": [
+          "Rahisi",
+          "Ghali",
+          "Sana",
+          "Nyepesi"
+        ],
+        "explain": "\"Rahisi\" = cheap AND easy.",
+        "explainFr": "« Rahisi » = bon marché ET facile."
+      },
+      {
+        "id": "sw-k4c5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ndogo\" mean?",
+        "questionFr": "Que veut dire « Ndogo » ?",
+        "correctAnswer": "Small",
+        "options": [
+          "Cap, hat",
+          "Big",
+          "Small",
+          "Kanga cloth"
+        ],
+        "correctAnswerFr": "Petit",
+        "optionsFr": [
+          "Bonnet, chapeau",
+          "Grand",
+          "Petit",
+          "Pagne kanga"
+        ],
+        "explain": "\"-dogo\" = small: kanga ndogo, mtoto mdogo.",
+        "explainFr": "« -dogo » = petit : kanga ndogo, mtoto mdogo."
+      },
+      {
+        "id": "sw-k4c5-q11",
+        "type": "type-answer",
+        "question": "Type \"Heavy\" in Swahili",
+        "questionFr": "Écris « Lourd » en swahili",
+        "correctAnswer": "Nzito",
+        "explain": "\"Nzito\" = Heavy.",
+        "explainFr": "« Nzito » = Lourd."
+      },
+      {
+        "id": "sw-k4c5-q12",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Mfuko huu ni mzuri. Nipe.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Mfuko huu ni mzuri. Nipe. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "\"Mfuko huu ni mzuri\" = this bag is nice.",
+        "explainFr": "« Mfuko huu ni mzuri » = ce sac est beau.",
+        "act": {
+          "scene": "cloth",
+          "line": "Mfuko huu ni mzuri. Nipe.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k4c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Mpya\" mean?",
+        "questionFr": "Que veut dire « Mpya » ?",
+        "correctAnswer": "New",
+        "options": [
+          "Old, worn (thing)",
+          "New",
+          "Shirt",
+          "Look nice"
+        ],
+        "correctAnswerFr": "Neuf, nouveau",
+        "optionsFr": [
+          "Vieux, usé (objet)",
+          "Neuf, nouveau",
+          "Chemise",
+          "Être joli"
+        ],
+        "explain": "\"Mpya\" = New.",
+        "explainFr": "« Mpya » = Neuf, nouveau."
+      },
+      {
+        "id": "sw-k4c5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Kilemba, tafadhali.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Kilemba, tafadhali. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Kilemba\" = head-tie.",
+        "explainFr": "« Kilemba » = foulard.",
+        "act": {
+          "scene": "cloth",
+          "line": "Kilemba, tafadhali.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4c5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Kilemba\" mean?",
+        "questionFr": "Que veut dire « Kilemba » ?",
+        "correctAnswer": "Head-tie, turban",
+        "options": [
+          "Head-tie, turban",
+          "Small",
+          "Big",
+          "Kanga cloth"
+        ],
+        "correctAnswerFr": "Foulard de tête, turban",
+        "optionsFr": [
+          "Foulard de tête, turban",
+          "Petit",
+          "Grand",
+          "Pagne kanga"
+        ],
+        "explain": "\"Kilemba\" = Head-tie, turban.",
+        "explainFr": "« Kilemba » = Foulard de tête, turban."
+      },
+      {
+        "id": "sw-k4c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Nzuri\" mean?",
+        "questionFr": "Que veut dire « Nzuri » ?",
+        "correctAnswer": "Nice, good",
+        "options": [
+          "Look nice",
+          "Nice, good",
+          "Old, worn (thing)",
+          "New"
+        ],
+        "correctAnswerFr": "Beau, bon",
+        "optionsFr": [
+          "Être joli",
+          "Beau, bon",
+          "Vieux, usé (objet)",
+          "Neuf, nouveau"
+        ],
+        "explain": "\"Nzuri\" = Nice, good.",
+        "explainFr": "« Nzuri » = Beau, bon."
+      },
+      {
+        "id": "sw-k4c5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shoes, sandals\" in Swahili?",
+        "questionFr": "Comment dit-on « Chaussures, sandales » en swahili ?",
+        "correctAnswer": "Viatu",
+        "options": [
+          "Kanga",
+          "Viatu",
+          "Kofia",
+          "Kilemba"
+        ],
+        "explain": "\"Viatu\" = Shoes, sandals.",
+        "explainFr": "« Viatu » = Chaussures, sandales."
+      },
+      {
+        "id": "sw-k4c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Kofia\" mean?",
+        "questionFr": "Que veut dire « Kofia » ?",
+        "correctAnswer": "Cap, hat",
+        "options": [
+          "Cap, hat",
+          "Big",
+          "Small",
+          "Head-tie, turban"
+        ],
+        "correctAnswerFr": "Bonnet, chapeau",
+        "optionsFr": [
+          "Bonnet, chapeau",
+          "Grand",
+          "Petit",
+          "Foulard de tête, turban"
+        ],
+        "explain": "\"Kofia\" = Cap, hat.",
+        "explainFr": "« Kofia » = Bonnet, chapeau."
+      },
+      {
+        "id": "sw-k4c5-q19",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi says: \"Kikapu ni kizito! Kibebe.\"",
+        "questionFr": "Fais ce que dit Zawadi : « Kikapu ni kizito! Kibebe. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Bring water",
+          "Bring the kola",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Apporte de l'eau",
+          "Apporte la kola",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Kizito\" = heavy (ki- thing); \"kibebe\" = carry it.",
+        "explainFr": "« Kizito » = lourd ; « kibebe » = porte-le.",
+        "act": {
+          "scene": "obi",
+          "line": "Kikapu ni kizito! Kibebe.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look nice\" in Swahili?",
+        "questionFr": "Comment dit-on « Être joli » en swahili ?",
+        "correctAnswer": "Pendeza",
+        "options": [
+          "Pendeza",
+          "Mpya",
+          "Nzuri",
+          "Kuukuu"
+        ],
+        "explain": "\"Umependeza!\" = you look nice!",
+        "explainFr": "« Umependeza ! » = tu es très beau / belle !"
+      }
+    ]
+  },
+  {
+    "id": "sw-k4c-6",
+    "stageId": "swahili-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Siku sokoni: a day of shopping",
+    "titleFr": "Siku sokoni : une journée de courses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4c6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Nipe kanga mpya.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Nipe kanga mpya. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "A new kanga.",
+        "explainFr": "Une kanga neuve.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nipe kanga mpya.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kofia\" mean?",
+        "questionFr": "Que veut dire « Kofia » ?",
+        "correctAnswer": "Cap, hat",
+        "options": [
+          "Cap, hat",
+          "Big",
+          "Small",
+          "Head-tie, turban"
+        ],
+        "correctAnswerFr": "Bonnet, chapeau",
+        "optionsFr": [
+          "Bonnet, chapeau",
+          "Grand",
+          "Petit",
+          "Foulard de tête, turban"
+        ],
+        "explain": "\"Kofia\" = Cap, hat.",
+        "explainFr": "« Kofia » = Bonnet, chapeau."
+      },
+      {
+        "id": "sw-k4c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Wali\" mean?",
+        "questionFr": "Que veut dire « Wali » ?",
+        "correctAnswer": "Cooked rice",
+        "options": [
+          "Tea",
+          "Maize porridge",
+          "Cold",
+          "Cooked rice"
+        ],
+        "correctAnswerFr": "Riz cuit",
+        "optionsFr": [
+          "Thé",
+          "Bouillie de maïs",
+          "Froid",
+          "Riz cuit"
+        ],
+        "explain": "\"Wali\" = Cooked rice.",
+        "explainFr": "« Wali » = Riz cuit."
+      },
+      {
+        "id": "sw-k4c6-q4",
+        "type": "multiple-choice",
+        "question": "The kanga is 2000 shillings. Zawadi:",
+        "questionFr": "La kanga coûte 2000 shillings. Zawadi :",
+        "correctAnswer": "Ghali sana! Punguza bei.",
+        "options": [
+          "Ghali sana! Punguza bei.",
+          "Rahisi sana!",
+          "Hodi!",
+          "Lala salama!"
+        ]
+      },
+      {
+        "id": "sw-k4c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old, worn (thing)\" in Swahili?",
+        "questionFr": "Comment dit-on « Vieux, usé (objet) » en swahili ?",
+        "correctAnswer": "Kuukuu",
+        "options": [
+          "Kuukuu",
+          "Nzuri",
+          "Shati",
+          "Pendeza"
+        ],
+        "explain": "\"Kuukuu\" = old and worn (for things); \"mzee\" is old for people.",
+        "explainFr": "« Kuukuu » = vieux et usé (objets) ; « mzee » pour les personnes."
+      },
+      {
+        "id": "sw-k4c6-q6",
+        "type": "multiple-choice",
+        "question": "Zawadi has a kanga mpya. What kind of kanga?",
+        "questionFr": "Zawadi a une kanga mpya. Quelle sorte de kanga ?",
+        "correctAnswer": "A new one",
+        "options": [
+          "A new one",
+          "An old one",
+          "A small one",
+          "A red one"
+        ],
+        "correctAnswerFr": "Un neuf",
+        "optionsFr": [
+          "Un neuf",
+          "Un vieux",
+          "Un petit",
+          "Un rouge"
+        ]
+      },
+      {
+        "id": "sw-k4c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Sawa. Chukua pesa.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Sawa. Chukua pesa. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Deal: take the money.",
+        "explainFr": "Marché conclu : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Sawa. Chukua pesa.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "sw-k4c6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndogo\" mean?",
+        "questionFr": "Que veut dire « Ndogo » ?",
+        "correctAnswer": "Small",
+        "options": [
+          "Cap, hat",
+          "Big",
+          "Small",
+          "Kanga cloth"
+        ],
+        "correctAnswerFr": "Petit",
+        "optionsFr": [
+          "Bonnet, chapeau",
+          "Grand",
+          "Petit",
+          "Pagne kanga"
+        ],
+        "explain": "\"-dogo\" = small: kanga ndogo, mtoto mdogo.",
+        "explainFr": "« -dogo » = petit : kanga ndogo, mtoto mdogo."
+      },
+      {
+        "id": "sw-k4c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nice, good\" in Swahili?",
+        "questionFr": "Comment dit-on « Beau, bon » en swahili ?",
+        "correctAnswer": "Nzuri",
+        "options": [
+          "Pendeza",
+          "Kuukuu",
+          "Nzuri",
+          "Shati"
+        ],
+        "explain": "\"Nzuri\" = Nice, good.",
+        "explainFr": "« Nzuri » = Beau, bon."
+      },
+      {
+        "id": "sw-k4c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Nataka kofia kubwa.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Nataka kofia kubwa. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "A big cap for the elder.",
+        "explainFr": "Un grand bonnet pour l'ancien.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nataka kofia kubwa.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k4c6-q11",
+        "type": "type-answer",
+        "question": "Type \"Old, worn (thing)\" in Swahili",
+        "questionFr": "Écris « Vieux, usé (objet) » en swahili",
+        "correctAnswer": "Kuukuu",
+        "explain": "\"Kuukuu\" = old and worn (for things); \"mzee\" is old for people.",
+        "explainFr": "« Kuukuu » = vieux et usé (objets) ; « mzee » pour les personnes."
+      },
+      {
+        "id": "sw-k4c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small\" in Swahili?",
+        "questionFr": "Comment dit-on « Petit » en swahili ?",
+        "correctAnswer": "Ndogo",
+        "options": [
+          "Kofia",
+          "Kanga",
+          "Ndogo",
+          "Viatu"
+        ],
+        "explain": "\"-dogo\" = small: kanga ndogo, mtoto mdogo.",
+        "explainFr": "« -dogo » = petit : kanga ndogo, mtoto mdogo."
+      },
+      {
+        "id": "sw-k4c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Ni baridi. Lete kuni kwa moto.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Ni baridi. Lete kuni kwa moto. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Evening is cold: firewood.",
+        "explainFr": "Le soir est frais : du bois.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ni baridi. Lete kuni kwa moto.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4c6-q14",
+        "type": "type-answer",
+        "question": "Type \"Cold\" in Swahili",
+        "questionFr": "Écris « Froid » en swahili",
+        "correctAnswer": "Baridi",
+        "explain": "\"Baridi\" = Cold.",
+        "explainFr": "« Baridi » = Froid."
+      },
+      {
+        "id": "sw-k4c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Swahili?",
+        "questionFr": "Comment dit-on « Neuf, nouveau » en swahili ?",
+        "correctAnswer": "Mpya",
+        "options": [
+          "Kuukuu",
+          "Mbaya",
+          "Shati",
+          "Mpya"
+        ],
+        "explain": "\"Mpya\" = New.",
+        "explainFr": "« Mpya » = Neuf, nouveau."
+      },
+      {
+        "id": "sw-k4c6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Wali umeiva. Ulete.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Wali umeiva. Ulete. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the rice.",
+        "explainFr": "Apporte le riz.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wali umeiva. Ulete.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4c6-q17",
+        "type": "multiple-choice",
+        "question": "Mkate ni shilingi kumi tu. Is it cheap?",
+        "questionFr": "Mkate ni shilingi kumi tu. Est-ce bon marché ?",
+        "correctAnswer": "Yes, rahisi",
+        "options": [
+          "Yes, rahisi",
+          "No, ghali",
+          "No, nzito",
+          "Yes, mpya"
+        ],
+        "correctAnswerFr": "Oui, rahisi",
+        "optionsFr": [
+          "Oui, rahisi",
+          "Non, ghali",
+          "Non, nzito",
+          "Oui, mpya"
+        ]
+      },
+      {
+        "id": "sw-k4c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kanga cloth\" in Swahili?",
+        "questionFr": "Comment dit-on « Pagne kanga » en swahili ?",
+        "correctAnswer": "Kanga",
+        "options": [
+          "Kanga",
+          "Kubwa",
+          "Kilemba",
+          "Viatu"
+        ],
+        "explain": "\"Kanga\" = the bright printed cloth of the coast; every kanga has a saying (jina) printed on it.",
+        "explainFr": "« Kanga » = le tissu imprimé coloré de la côte ; chaque kanga porte un dicton (jina) imprimé."
+      },
+      {
+        "id": "sw-k4c6-q19",
+        "type": "multiple-choice",
+        "question": "Zawadi wears her new kanga to dinner. You say:",
+        "questionFr": "Zawadi porte sa nouvelle kanga au dîner. Tu dis :",
+        "correctAnswer": "Umependeza!",
+        "options": [
+          "Umependeza!",
+          "Ghali sana!",
+          "Imekwisha!",
+          "Sina!"
+        ]
+      },
+      {
+        "id": "sw-k4c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Baridi\" mean?",
+        "questionFr": "Que veut dire « Baridi » ?",
+        "correctAnswer": "Cold",
+        "options": [
+          "Cold",
+          "Cooked rice",
+          "Tea",
+          "Maize porridge"
+        ],
+        "correctAnswerFr": "Froid",
+        "optionsFr": [
+          "Froid",
+          "Riz cuit",
+          "Thé",
+          "Bouillie de maïs"
+        ],
+        "explain": "\"Baridi\" = Cold.",
+        "explainFr": "« Baridi » = Froid."
+      }
+    ]
+  },
+  {
+    "id": "sw-k4c-7",
+    "stageId": "swahili-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Mtihani wa maelezo: the describing test",
+    "titleFr": "Mtihani wa maelezo : l'épreuve des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "sw-k4c7-q1",
+        "type": "multiple-choice",
+        "question": "The describing test. The basket is light, not heavy:",
+        "questionFr": "L'épreuve des descriptions. Le panier est léger, pas lourd :",
+        "correctAnswer": "Kikapu ni chepesi",
+        "options": [
+          "Kikapu ni chepesi",
+          "Kikapu ni kizito",
+          "Kikapu ni ghali",
+          "Kikapu ni kuukuu"
+        ],
+        "explain": "\"Chepesi\" = light (ki- form of -epesi).",
+        "explainFr": "« Chepesi » = léger (forme ki- de -epesi)."
+      },
+      {
+        "id": "sw-k4c7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Kuukuu\" mean?",
+        "questionFr": "Que veut dire « Kuukuu » ?",
+        "correctAnswer": "Old, worn (thing)",
+        "options": [
+          "Old, worn (thing)",
+          "Nice, good",
+          "New",
+          "Look nice"
+        ],
+        "correctAnswerFr": "Vieux, usé (objet)",
+        "optionsFr": [
+          "Vieux, usé (objet)",
+          "Beau, bon",
+          "Neuf, nouveau",
+          "Être joli"
+        ],
+        "explain": "\"Kuukuu\" = old and worn (for things); \"mzee\" is old for people.",
+        "explainFr": "« Kuukuu » = vieux et usé (objets) ; « mzee » pour les personnes."
+      },
+      {
+        "id": "sw-k4c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Kubwa\" mean?",
+        "questionFr": "Que veut dire « Kubwa » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Big",
+          "Cap, hat",
+          "Kanga cloth",
+          "Small"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Grand",
+          "Bonnet, chapeau",
+          "Pagne kanga",
+          "Petit"
+        ],
+        "explain": "\"Kubwa\" = Big.",
+        "explainFr": "« Kubwa » = Grand."
+      },
+      {
+        "id": "sw-k4c7-m3",
+        "type": "type-answer",
+        "question": "Type \"Cheap, easy\" in Swahili",
+        "questionFr": "Écris « Bon marché, facile » en swahili",
+        "correctAnswer": "Rahisi",
+        "explain": "\"Rahisi\" = cheap AND easy.",
+        "explainFr": "« Rahisi » = bon marché ET facile."
+      },
+      {
+        "id": "sw-k4c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Swahili?",
+        "questionFr": "Comment dit-on « Neuf, nouveau » en swahili ?",
+        "correctAnswer": "Mpya",
+        "options": [
+          "Kuukuu",
+          "Mbaya",
+          "Shati",
+          "Mpya"
+        ],
+        "explain": "\"Mpya\" = New.",
+        "explainFr": "« Mpya » = Neuf, nouveau."
+      },
+      {
+        "id": "sw-k4c7-m5",
+        "type": "multiple-choice",
+        "question": "Old sandals, worn out: viatu ...",
+        "questionFr": "De vieilles sandales usées : viatu ...",
+        "correctAnswer": "vikuukuu",
+        "options": [
+          "vikuukuu",
+          "vipya",
+          "vizuri",
+          "vidogo"
+        ],
+        "explain": "With vi- things (viatu) the adjective takes vi-: vikuukuu = old, vipya = new.",
+        "explainFr": "Avec les choses en vi- (viatu), l'adjectif prend vi- : vikuukuu, vipya."
+      },
+      {
+        "id": "sw-k4c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cheap, easy\" in Swahili?",
+        "questionFr": "Comment dit-on « Bon marché, facile » en swahili ?",
+        "correctAnswer": "Rahisi",
+        "options": [
+          "Rahisi",
+          "Ghali",
+          "Sana",
+          "Nyepesi"
+        ],
+        "explain": "\"Rahisi\" = cheap AND easy.",
+        "explainFr": "« Rahisi » = bon marché ET facile."
+      },
+      {
+        "id": "sw-k4c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Warmth, hot\" in Swahili?",
+        "questionFr": "Comment dit-on « Chaleur, chaud » en swahili ?",
+        "correctAnswer": "Joto",
+        "options": [
+          "Barafu",
+          "Baridi",
+          "Joto",
+          "Wali"
+        ],
+        "explain": "\"Joto\" = Warmth, hot.",
+        "explainFr": "« Joto » = Chaleur, chaud."
+      },
+      {
+        "id": "sw-k4c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndogo\" mean?",
+        "questionFr": "Que veut dire « Ndogo » ?",
+        "correctAnswer": "Small",
+        "options": [
+          "Cap, hat",
+          "Big",
+          "Small",
+          "Kanga cloth"
+        ],
+        "correctAnswerFr": "Petit",
+        "optionsFr": [
+          "Bonnet, chapeau",
+          "Grand",
+          "Petit",
+          "Pagne kanga"
+        ],
+        "explain": "\"-dogo\" = small: kanga ndogo, mtoto mdogo.",
+        "explainFr": "« -dogo » = petit : kanga ndogo, mtoto mdogo."
+      },
+      {
+        "id": "sw-k4c7-m9",
+        "type": "multiple-choice",
+        "question": "What is printed on every kanga?",
+        "questionFr": "Qu'est-ce qui est imprimé sur chaque kanga ?",
+        "correctAnswer": "A saying",
+        "options": [
+          "A saying",
+          "A price",
+          "A map",
+          "A name of a shop"
+        ],
+        "correctAnswerFr": "Un dicton",
+        "optionsFr": [
+          "Un dicton",
+          "Un prix",
+          "Une carte",
+          "Un nom de boutique"
+        ],
+        "explain": "Each kanga has a short saying, its \"jina\" (name), so the cloth can speak for the person who wears it.",
+        "explainFr": "Chaque kanga porte un court dicton, son « jina » (nom) : le tissu parle pour celle qui le porte."
+      },
+      {
+        "id": "sw-k4c7-m10",
+        "type": "multiple-choice",
+        "question": "Do what Mzee Bakari asks: \"Nataka kofia kubwa.\"",
+        "questionFr": "Fais ce que demande Mzee Bakari : « Nataka kofia kubwa. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "A big cap for the elder.",
+        "explainFr": "Un grand bonnet pour l'ancien.",
+        "act": {
+          "scene": "cloth",
+          "line": "Nataka kofia kubwa.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "sw-k4c7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Ugali\" mean?",
+        "questionFr": "Que veut dire « Ugali » ?",
+        "correctAnswer": "Maize porridge",
+        "options": [
+          "Tea",
+          "Warmth, hot",
+          "Cold",
+          "Maize porridge"
+        ],
+        "correctAnswerFr": "Bouillie de maïs",
+        "optionsFr": [
+          "Thé",
+          "Chaleur, chaud",
+          "Froid",
+          "Bouillie de maïs"
+        ],
+        "explain": "\"Ugali\" = the stiff maize porridge eaten all over East Africa.",
+        "explainFr": "« Ugali » = la bouillie épaisse de maïs mangée dans toute l'Afrique de l'Est."
+      },
+      {
+        "id": "sw-k4c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Maize porridge\" in Swahili?",
+        "questionFr": "Comment dit-on « Bouillie de maïs » en swahili ?",
+        "correctAnswer": "Ugali",
+        "options": [
+          "Joto",
+          "Chai",
+          "Ugali",
+          "Barafu"
+        ],
+        "explain": "\"Ugali\" = the stiff maize porridge eaten all over East Africa.",
+        "explainFr": "« Ugali » = la bouillie épaisse de maïs mangée dans toute l'Afrique de l'Est."
+      },
+      {
+        "id": "sw-k4c7-m13",
+        "type": "multiple-choice",
+        "question": "Mama: \"Chai ni moto sana!\" How is the tea?",
+        "questionFr": "Maman : « Chai ni moto sana ! » Comment est le thé ?",
+        "correctAnswer": "Very hot",
+        "options": [
+          "Very hot",
+          "Very cold",
+          "Very sweet",
+          "Very old"
+        ],
+        "correctAnswerFr": "Très chaud",
+        "optionsFr": [
+          "Très chaud",
+          "Très froid",
+          "Très sucré",
+          "Très vieux"
+        ]
+      },
+      {
+        "id": "sw-k4c7-m14",
+        "type": "multiple-choice",
+        "question": "Do what Zawadi asks: \"Wali umeiva. Ulete.\"",
+        "questionFr": "Fais ce que demande Zawadi : « Wali umeiva. Ulete. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the rice.",
+        "explainFr": "Apporte le riz.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Wali umeiva. Ulete.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "sw-k4c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Shati\" mean?",
+        "questionFr": "Que veut dire « Shati » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "New",
+          "Shirt",
+          "Look nice",
+          "Old, worn (thing)"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Neuf, nouveau",
+          "Chemise",
+          "Être joli",
+          "Vieux, usé (objet)"
+        ],
+        "explain": "\"Shati\" = Shirt.",
+        "explainFr": "« Shati » = Chemise."
+      },
+      {
+        "id": "sw-k4c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Nyepesi\" mean?",
+        "questionFr": "Que veut dire « Nyepesi » ?",
+        "correctAnswer": "Light (not heavy)",
+        "options": [
+          "Light (not heavy)",
+          "Reduce, lower",
+          "Expensive",
+          "Very"
+        ],
+        "correctAnswerFr": "Léger",
+        "optionsFr": [
+          "Léger",
+          "Baisse",
+          "Cher",
+          "Très"
+        ],
+        "explain": "\"Nyepesi\" = Light (not heavy).",
+        "explainFr": "« Nyepesi » = Léger."
+      },
+      {
+        "id": "sw-k4c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Viatu\" mean?",
+        "questionFr": "Que veut dire « Viatu » ?",
+        "correctAnswer": "Shoes, sandals",
+        "options": [
+          "Big",
+          "Shoes, sandals",
+          "Kanga cloth",
+          "Head-tie, turban"
+        ],
+        "correctAnswerFr": "Chaussures, sandales",
+        "optionsFr": [
+          "Grand",
+          "Chaussures, sandales",
+          "Pagne kanga",
+          "Foulard de tête, turban"
+        ],
+        "explain": "\"Viatu\" = Shoes, sandals.",
+        "explainFr": "« Viatu » = Chaussures, sandales."
+      },
+      {
+        "id": "sw-k4c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Sana\" mean?",
+        "questionFr": "Que veut dire « Sana » ?",
+        "correctAnswer": "Very",
+        "options": [
+          "Reduce, lower",
+          "Very",
+          "Light (not heavy)",
+          "Expensive"
+        ],
+        "correctAnswerFr": "Très",
+        "optionsFr": [
+          "Baisse",
+          "Très",
+          "Léger",
+          "Cher"
+        ],
+        "explain": "\"Sana\" = Very.",
+        "explainFr": "« Sana » = Très."
+      },
+      {
+        "id": "sw-k4c7-q20",
+        "type": "multiple-choice",
+        "question": "Mama Rehema: \"Unaeleza vizuri!\" What do you do well?",
+        "questionFr": "Mama Rehema : « Unaeleza vizuri ! » Que fais-tu bien ?",
+        "correctAnswer": "Describe things",
+        "options": [
+          "Describe things",
+          "Run",
+          "Sleep",
+          "Fish"
+        ],
+        "correctAnswerFr": "Décrire les choses",
+        "optionsFr": [
+          "Décrire les choses",
+          "Courir",
+          "Dormir",
+          "Pêcher"
+        ]
+      }
+    ]
+  },
+  // <<< stage-4
   // <<< new course end
 ];

@@ -69,6 +69,8 @@ export interface LangPack {
   yesGood: string;
   /** "Aha m bụ" = my name is (the profile card) */
   myName: string;
+  /** money sign for the ₦10-note pay steps (default ₦) */
+  cur?: string;
 }
 
 // ── Igbo (the blueprint) ─────────────────────────────────────────────────────────────────────────────────────────
@@ -190,7 +192,7 @@ export const SWAHILI_PACK: LangPack = {
   body: { head: 'kichwa', eye: 'jicho', nose: 'pua', mouth: 'mdomo', ear: 'sikio', hand: 'mkono', belly: 'tumbo', leg: 'mguu' },
   roadTags: { ahead: ['Sokoni', 'market', 'marché'], left: ['Nyumbani', 'home', 'maison'], right: ['Shuleni', 'school', 'école'] },
   chalk: ['a e i o u', 'Jambo!'],
-  no: 'Hapana!', good: 'Vizuri!', thanks: 'Asante!', yesGood: 'Ndiyo! Vizuri!', myName: 'Jina langu ni',
+  no: 'Hapana!', good: 'Vizuri!', thanks: 'Asante!', yesGood: 'Ndiyo! Vizuri!', myName: 'Jina langu ni', cur: 'Sh ',
 };
 
 const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK };
