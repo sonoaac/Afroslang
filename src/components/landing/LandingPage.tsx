@@ -4,6 +4,7 @@
 // Tap a village → "Start learning" picks that language.
 import { AfricaDragMap } from './AfricaDragMap';
 import './LandingPage.css';
+import { DonateButton } from '../support/DonateDrink';
 
 interface LandingPageProps {
   hasStarted?: boolean;           // learner already picked a language on this device
@@ -23,9 +24,12 @@ export function LandingPage({ hasStarted, onContinue, onSelectLanguage, userProg
             54<em>LING</em>
           </span>
         </div>
-        {hasStarted && onContinue && (
-          <button className="lp-btn-header-cta" onClick={onContinue}>Continue →</button>
-        )}
+        <div className="lp-header-right">
+          <DonateButton />
+          {hasStarted && onContinue && (
+            <button className="lp-btn-header-cta" onClick={onContinue}>Continue →</button>
+          )}
+        </div>
       </header>
 
       <AfricaDragMap onSelectLanguage={onSelectLanguage} userProgressMap={userProgressMap} />

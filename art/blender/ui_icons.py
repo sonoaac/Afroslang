@@ -223,8 +223,32 @@ def i_africa():
         finish(prism(pts, 0.16), mat('#3aa35a', 0.55), smooth=False, bevel=0.04, outline=0.035)
 
 
+def i_bissap():
+    """Zobo / bissap: a glass of burgundy hibiscus drink with ice, a hibiscus flower and a straw (12/15, the
+    "Buy me a drink" button)."""
+    g = add('cone', loc=(0, 0, -0.1), radius1=0.5, radius2=0.66, depth=1.5, vertices=48)
+    finish(g, mat('#7a0f2e', 0.3), bevel=0.02)  # glass full of burgundy bissap (matte, no transparency)
+    rim = add('torus', loc=(0, 0, 0.62), major_radius=0.64, minor_radius=0.035, major_segments=48, minor_segments=10)
+    finish(rim, mat('#f6e1ea', 0.3), outline=0.02)  # the glass lip
+    hl = add('cube', loc=(-0.3, -0.5, -0.05), rot=(0, math.radians(-6), math.radians(-30)), scale=(0.035, 0.01, 0.55))
+    finish(hl, mat('#c4486a', 0.4), smooth=False, outline=0)  # soft shine on the glass, not a glow
+    top = add('cylinder', loc=(0, 0, 0.6), radius=0.63, depth=0.04, vertices=48)
+    finish(top, mat('#5c0a22', 0.3), outline=0)
+    for x, y, z, r in ((-0.22, -0.12, 0.56, 12), (0.18, 0.1, 0.57, -18), (0.05, -0.3, 0.55, 30)):
+        c = add('cube', loc=(x, y, z), rot=(math.radians(r), math.radians(r / 2), math.radians(r)), scale=(0.13, 0.13, 0.1))
+        finish(c, mat('#e9f4fb', 0.25), smooth=False, bevel=0.03, outline=0.025)
+    s = add('cylinder', loc=(0.25, 0.05, 0.85), rot=(0, math.radians(16), 0), radius=0.055, depth=1.0, vertices=16)
+    finish(s, mat('#ffffff', 0.5), outline=0.025)
+    for k in range(5):  # hibiscus on the rim, front left
+        a = 2 * math.pi * k / 5
+        pt = add('uv_sphere', loc=(-0.48 + 0.17 * math.cos(a), -0.5, 0.62 + 0.17 * math.sin(a)), radius=1, segments=16, ring_count=10,
+                 scale=(0.16, 0.05, 0.12), rot=(0, -a, 0))
+        finish(pt, mat('#d8143f', 0.5), outline=0.02)
+    finish(add('uv_sphere', loc=(-0.48, -0.56, 0.62), radius=0.06, segments=12, ring_count=8), mat('#ffd23f', 0.5), outline=0.015)
+
+
 ICONS = {'star': i_star, 'flame': i_flame, 'book': i_book, 'lock': i_lock, 'target': i_target, 'chest': i_chest,
-         'hut': i_hut, 'person': i_person, 'coin': i_coin, 'heart': i_heart, 'africa': i_africa}
+         'hut': i_hut, 'person': i_person, 'coin': i_coin, 'heart': i_heart, 'africa': i_africa, 'bissap': i_bissap}
 
 
 # ── scene ────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -254,7 +278,7 @@ def setup():
     return sc
 
 
-VIEW = {'africa': (0, -0.25), 'book': (25, -1.1), 'chest': (-18, -0.55), 'flame': (0, -0.2), 'hut': (0, -0.5)}  # (turn degrees, camera tilt)
+VIEW = {'bissap': (0, -0.3), 'africa': (0, -0.25), 'book': (25, -1.1), 'chest': (-18, -0.55), 'flame': (0, -0.2), 'hut': (0, -0.5)}  # (turn degrees, camera tilt)
 
 
 def frame(sc, name):

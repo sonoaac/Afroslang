@@ -68,3 +68,5 @@
   .lp-brand { font-size: 1.5rem; -webkit-text-stroke-width: 2px; }
   .lp-btn-header-cta { padding: 8px 14px; font-size: 0.85rem; }
 }
+
+.lp-header-right { display: flex; align-items: center; gap: 8px; }

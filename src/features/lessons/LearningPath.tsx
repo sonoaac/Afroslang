@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
+import { DonateButton, DonateStrip } from '../../components/support/DonateDrink';
 import { ensureExerciseCount } from './lessonPrep';
 import { InterfaceLanguage, Stage, Lesson, UserProgress } from '../../types';
 import { Settings } from 'lucide-react';
@@ -358,6 +359,7 @@ export function LearningPath({
 
           {/* Stats */}
           <div className="lp-topbar-stats">
+            <DonateButton fr={!isEnglish} />
             <div className="lp-stat lp-stat--fire">
               <span className="lp-flame"><Ico name="flame" size="1.5em" /></span>
               <span>{progress.streak ?? 0}</span>
@@ -429,7 +431,7 @@ export function LearningPath({
                 </div>
               );
             })}
-
+            <DonateStrip fr={!isEnglish} />
           </div>
           )}
         </main>
