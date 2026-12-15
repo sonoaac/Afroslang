@@ -111,3 +111,22 @@
   box-shadow: 0 4px 0 #4a0819;
 }
 .dd-pay:disabled { background: #c9a3b4; box-shadow: 0 4px 0 #9c7d8b; cursor: default; }
+
+/* phones: a round bissap button floats above the bottom menu on the learning page (12/15, user: "put buy me
+   bissap on learning page too"); bigger screens use the top-bar button */
+.dd-btn--float { display: none; }
+@media (max-width: 520px) {
+  .dd-btn.dd-btn--float {
+    display: inline-flex;
+    position: fixed;
+    right: 12px;
+    bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+    z-index: 105;
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    justify-content: center;
+    border-width: 2px;
+    box-shadow: 0 3px 0 #4a1233;
+  }
+}

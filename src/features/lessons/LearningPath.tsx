@@ -448,6 +448,7 @@ export function LearningPath({
       {/* ═══════════════════════════════════
           MOBILE BOTTOM NAV
       ═══════════════════════════════════ */}
+      <DonateButton fr={!isEnglish} className="dd-btn--float" />
       <nav className="lp-bottom-nav">
         {NAV_ITEMS.map(item => (
           <button
