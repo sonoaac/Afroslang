@@ -65,6 +65,7 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
   const [hint, setHint] = useState(true);
   const pos = useRef({ x: 0, y: 0 });
   const vel = useRef({ x: 0, y: 0 });
+  const tapTimer = useRef(0);
   const drag = useRef<{ id: number; sx: number; sy: number; px: number; py: number; t: number; moved: boolean } | null>(null);
   const pointers = useRef(new Map<number, { x: number; y: number }>());
   const pinch = useRef<{ d: number; w: number } | null>(null);
@@ -216,6 +217,9 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
       viewRef.current?.setPointerCapture(e.pointerId);
       return;
     }
+    // a new one-finger gesture: forget the last drag. A touch drag fires no click, so the flag used to stay set
+    // and swallowed the NEXT tap (drag, tap = nothing, tap again = works; 12/15)
+    wasDrag.current = false;
     drag.current = { id: e.pointerId, sx: e.clientX, sy: e.clientY, px: pos.current.x, py: pos.current.y, t: performance.now(), moved: false };
     vel.current = { x: 0, y: 0 };
   };
@@ -229,7 +233,9 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
     const d = drag.current;
     if (!d || d.id !== e.pointerId) return;
     const dx = e.clientX - d.sx, dy = e.clientY - d.sy;
-    if (!d.moved && Math.hypot(dx, dy) > 6) {
+    // a finger wobbles a few px even on a tap: count it as a drag only past 16 px (a mouse: 6 px), or one tap on
+    // a country was taken for a drag and swallowed, so phones needed a second tap (12/15)
+    if (!d.moved && Math.hypot(dx, dy) > (e.pointerType === 'mouse' ? 6 : 16)) {
       d.moved = true;
       viewRef.current?.setPointerCapture(e.pointerId);
       setHint(false);
@@ -250,7 +256,19 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
     const d = drag.current;
     if (!d || d.id !== e.pointerId) return;
     drag.current = null;
-    if (!d.moved) return;
+    if (!d.moved) {
+      // A finger tap that wobbled past the browser's own tap slop gets no click event: give it one ourselves,
+      // on what was under the finger at touch-down, unless the browser's click arrives first (onClickCapture).
+      if (e.pointerType !== 'mouse') {
+        const x = d.sx, y = d.sy;
+        window.clearTimeout(tapTimer.current);
+        tapTimer.current = window.setTimeout(() => {
+          const el = document.elementFromPoint(x, y);
+          if (el && viewRef.current?.contains(el)) el.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, clientX: x, clientY: y }));
+        }, 80);
+      }
+      return;
+    }
     // Glide out with the release speed.
     let last = performance.now();
     const step = (now: number) => {
@@ -266,6 +284,7 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
   // Swallow the click that ends a drag or pinch so a pin under the finger doesn't open.
   const onPointerUpCapture = () => { if (drag.current?.moved) wasDrag.current = true; };
   const onClickCapture = (e: React.MouseEvent) => {
+    if (e.isTrusted) window.clearTimeout(tapTimer.current);   // the browser's own click came: no stand-in click
     if (wasDrag.current && !(e.target as HTMLElement).closest('.adm-zoom')) { e.stopPropagation(); e.preventDefault(); }
     wasDrag.current = false;
   };
