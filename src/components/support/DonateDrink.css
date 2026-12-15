@@ -131,12 +131,13 @@
   }
 }
 
-/* the bissap breathes in and out (12/15, user: "bissap icon i want it animating in out"); no glow, just scale */
-.dd-btn .ico3d { animation: ddBreathe 1.8s ease-in-out infinite; transform-origin: 50% 85%; }
-.dd-hero { animation: ddBreathe 2.4s ease-in-out infinite; transform-origin: 50% 85%; }
-@keyframes ddBreathe {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.18); }
+/* the bissap zooms in and out like the streak flame (12/15, user: "zoom out animation like fire icon"):
+   same timing and tilt as HomeFeed.css flame-flicker; no glow */
+.dd-btn .ico3d { animation: ddFlicker 0.6s ease-in-out infinite alternate; transform-origin: 50% 85%; }
+.dd-hero { animation: ddFlicker 0.6s ease-in-out infinite alternate; transform-origin: 50% 85%; }
+@keyframes ddFlicker {
+  from { transform: scale(1) rotate(-3deg); }
+  to   { transform: scale(1.08) rotate(3deg); }
 }
 @media (prefers-reduced-motion: reduce) {
   .dd-btn .ico3d, .dd-hero { animation: none; }
