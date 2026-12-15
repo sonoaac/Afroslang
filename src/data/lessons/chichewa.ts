@@ -16200,6 +16200,8037 @@ export const chichewaLessons: Lesson[] = [
     ]
   },
   // <<< stage-2
+  // >>> stage-3 (art/lessons/chichewa_stage3.py)
+  {
+    "id": "ny-k3a-1",
+    "stageId": "chichewa-stage-3",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Sukulu: at school",
+    "titleFr": "Sukulu : à l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Imirirani!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Imirirani! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Class starts: \"Imirirani!\" = stand up (all of you). Tap yourself.",
+        "explainFr": "La classe commence : « Imirirani ! » = levez-vous. Touche-toi.",
+        "act": {
+          "scene": "school",
+          "line": "Imirirani!"
+        }
+      },
+      {
+        "id": "ny-k3a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mphunzitsi\" mean?",
+        "questionFr": "Que veut dire « Mphunzitsi » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Student",
+          "Teacher",
+          "Book",
+          "Board"
+        ],
+        "correctAnswerFr": "Enseignant(e)",
+        "optionsFr": [
+          "Élève",
+          "Enseignant(e)",
+          "Livre",
+          "Tableau"
+        ],
+        "explain": "\"Mphunzitsi\" = teacher: from kuphunzitsa = to teach. Pupils say \"aphunzitsi\" to show respect.",
+        "explainFr": "« Mphunzitsi » = enseignant : de kuphunzitsa = enseigner. Les élèves disent « aphunzitsi » par respect."
+      },
+      {
+        "id": "ny-k3a1-q3",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Mwadzuka bwanji, aphunzitsi",
+        "options": [
+          "Mwadzuka bwanji, aphunzitsi",
+          "Pitani bwino",
+          "Tsalani bwino",
+          "Ayi"
+        ],
+        "explain": "\"Mwadzuka bwanji, aphunzitsi\" = good morning, teacher. The class says it together, standing.",
+        "explainFr": "« Mwadzuka bwanji, aphunzitsi » = bonjour, maître. Toute la classe le dit, debout."
+      },
+      {
+        "id": "ny-k3a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Wophunzira\" mean?",
+        "questionFr": "Que veut dire « Wophunzira » ?",
+        "correctAnswer": "Student",
+        "options": [
+          "Teacher",
+          "Class, classroom",
+          "Student",
+          "Bag"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Enseignant(e)",
+          "Classe",
+          "Élève",
+          "Sac"
+        ],
+        "explain": "\"Wophunzira\" = student: from kuphunzira = to learn.",
+        "explainFr": "« Wophunzira » = élève : de kuphunzira = apprendre."
+      },
+      {
+        "id": "ny-k3a1-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Khalani pansi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Khalani pansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "\"Khalani pansi\" = sit down (all of you). Tap your bench.",
+        "explainFr": "« Khalani pansi » = asseyez-vous. Touche ton banc.",
+        "act": {
+          "scene": "school",
+          "line": "Khalani pansi.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "ny-k3a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Chikwama\" mean?",
+        "questionFr": "Que veut dire « Chikwama » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Teacher",
+          "Board",
+          "Bag",
+          "Class, classroom"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Enseignant(e)",
+          "Tableau",
+          "Sac",
+          "Classe"
+        ],
+        "explain": "\"Chikwama\" = Bag.",
+        "explainFr": "« Chikwama » = Sac."
+      },
+      {
+        "id": "ny-k3a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bolodi\" mean?",
+        "questionFr": "Que veut dire « Bolodi » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Board",
+          "Class, classroom",
+          "Chalk",
+          "Bag"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Tableau",
+          "Classe",
+          "Craie",
+          "Sac"
+        ],
+        "explain": "\"Bolodi\" = Board.",
+        "explainFr": "« Bolodi » = Tableau."
+      },
+      {
+        "id": "ny-k3a1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Tenga chikwama chako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Tenga chikwama chako. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Tenga\" = take, \"chikwama chako\" = your bag.",
+        "explainFr": "« Tenga » = prends, « chikwama chako » = ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Tenga chikwama chako."
+        }
+      },
+      {
+        "id": "ny-k3a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Buku\" mean?",
+        "questionFr": "Que veut dire « Buku » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Class, classroom",
+          "Teacher",
+          "Bag",
+          "Book"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Classe",
+          "Enseignant(e)",
+          "Sac",
+          "Livre"
+        ],
+        "explain": "\"Buku\" = Book.",
+        "explainFr": "« Buku » = Livre."
+      },
+      {
+        "id": "ny-k3a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Choko\" mean?",
+        "questionFr": "Que veut dire « Choko » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Chalk",
+          "Board",
+          "Class, classroom",
+          "Book"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Craie",
+          "Tableau",
+          "Classe",
+          "Livre"
+        ],
+        "explain": "\"Choko\" = Chalk.",
+        "explainFr": "« Choko » = Craie."
+      },
+      {
+        "id": "ny-k3a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Loza bolodi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Loza bolodi. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"Loza\" = point at.",
+        "explainFr": "« Loza » = montre du doigt.",
+        "act": {
+          "scene": "school",
+          "line": "Loza bolodi."
+        }
+      },
+      {
+        "id": "ny-k3a1-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Kalasi\" mean?",
+        "questionFr": "Que veut dire « Kalasi » ?",
+        "correctAnswer": "Class, classroom",
+        "options": [
+          "Chalk",
+          "Book",
+          "Class, classroom",
+          "Bag"
+        ],
+        "correctAnswerFr": "Classe",
+        "optionsFr": [
+          "Craie",
+          "Livre",
+          "Classe",
+          "Sac"
+        ],
+        "explain": "\"Kalasi\" = Class, classroom.",
+        "explainFr": "« Kalasi » = Classe."
+      },
+      {
+        "id": "ny-k3a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Chichewa?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en chichewa ?",
+        "correctAnswer": "Mphunzitsi",
+        "options": [
+          "Buku",
+          "Chikwama",
+          "Choko",
+          "Mphunzitsi"
+        ],
+        "explain": "\"Mphunzitsi\" = teacher: from kuphunzitsa = to teach. Pupils say \"aphunzitsi\" to show respect.",
+        "explainFr": "« Mphunzitsi » = enseignant : de kuphunzitsa = enseigner. Les élèves disent « aphunzitsi » par respect."
+      },
+      {
+        "id": "ny-k3a1-q14",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fufuta bolodi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fufuta bolodi. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Fufuta\" = wipe off. Fetch the duster from the table.",
+        "explainFr": "« Fufuta » = efface. Va chercher la brosse.",
+        "act": {
+          "scene": "school",
+          "line": "Fufuta bolodi."
+        }
+      },
+      {
+        "id": "ny-k3a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Chichewa?",
+        "questionFr": "Comment dit-on « Élève » en chichewa ?",
+        "correctAnswer": "Wophunzira",
+        "options": [
+          "Mphunzitsi",
+          "Bolodi",
+          "Wophunzira",
+          "Chikwama"
+        ],
+        "explain": "\"Wophunzira\" = student: from kuphunzira = to learn.",
+        "explainFr": "« Wophunzira » = élève : de kuphunzira = apprendre."
+      },
+      {
+        "id": "ny-k3a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board\" in Chichewa?",
+        "questionFr": "Comment dit-on « Tableau » en chichewa ?",
+        "correctAnswer": "Bolodi",
+        "options": [
+          "Choko",
+          "Bolodi",
+          "Kalasi",
+          "Buku"
+        ],
+        "explain": "\"Bolodi\" = Board.",
+        "explainFr": "« Bolodi » = Tableau."
+      },
+      {
+        "id": "ny-k3a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Lemba dzina lako pa bolodi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Lemba dzina lako pa bolodi. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Lemba\" = write, \"dzina lako\" = your name, \"pa bolodi\" = on the board.",
+        "explainFr": "« Lemba » = écris, « dzina lako » = ton nom, « pa bolodi » = au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Lemba dzina lako pa bolodi.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "ny-k3a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sac » en chichewa ?",
+        "correctAnswer": "Chikwama",
+        "options": [
+          "Bolodi",
+          "Choko",
+          "Chikwama",
+          "Mphunzitsi"
+        ],
+        "explain": "\"Chikwama\" = Bag.",
+        "explainFr": "« Chikwama » = Sac."
+      },
+      {
+        "id": "ny-k3a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book\" in Chichewa?",
+        "questionFr": "Comment dit-on « Livre » en chichewa ?",
+        "correctAnswer": "Buku",
+        "options": [
+          "Choko",
+          "Buku",
+          "Chikwama",
+          "Wophunzira"
+        ],
+        "explain": "\"Buku\" = Book.",
+        "explainFr": "« Buku » = Livre."
+      },
+      {
+        "id": "ny-k3a1-q20",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Tsegula buku lako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Tsegula buku lako. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Tsegula\" = open (like the door at home).",
+        "explainFr": "« Tsegula » = ouvre (comme la porte à la maison).",
+        "act": {
+          "scene": "school",
+          "line": "Tsegula buku lako."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k3a-2",
+    "stageId": "chichewa-stage-3",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Chikondi's food stall",
+    "titleFr": "L'étal de Chikondi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Chonde, ndipatseni chimanga.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Chonde, ndipatseni chimanga. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Ndipatseni chimanga\" = give me maize.",
+        "explainFr": "« Ndipatseni chimanga » = donnez-moi du maïs.",
+        "act": {
+          "scene": "food",
+          "line": "Chonde, ndipatseni chimanga.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k3a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Chimanga\" mean?",
+        "questionFr": "Que veut dire « Chimanga » ?",
+        "correctAnswer": "Corn, maize",
+        "options": [
+          "Banana",
+          "Money",
+          "Pepper",
+          "Corn, maize"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Banane",
+          "Argent",
+          "Piment",
+          "Maïs"
+        ],
+        "explain": "\"Chimanga\" = maize: the flour makes nsima, and roasted cobs are a roadside snack.",
+        "explainFr": "« Chimanga » = maïs : sa farine fait la nsima, et grillé c'est un en-cas."
+      },
+      {
+        "id": "ny-k3a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tsabola\" mean?",
+        "questionFr": "Que veut dire « Tsabola » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Pepper",
+          "Money",
+          "Banana",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Piment",
+          "Argent",
+          "Banane",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Tsabola\" = Pepper.",
+        "explainFr": "« Tsabola » = Piment."
+      },
+      {
+        "id": "ny-k3a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndipatseni tsabola.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndipatseni tsabola. »",
+        "correctAnswer": "Give the pepper",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne le piment",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Tsabola\" = pepper.",
+        "explainFr": "« Tsabola » = piment.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipatseni tsabola.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k3a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Nthochi\" mean?",
+        "questionFr": "Que veut dire « Nthochi » ?",
+        "correctAnswer": "Banana",
+        "options": [
+          "Corn, maize",
+          "Banana",
+          "Money",
+          "To sell"
+        ],
+        "correctAnswerFr": "Banane",
+        "optionsFr": [
+          "Maïs",
+          "Banane",
+          "Argent",
+          "Vendre"
+        ],
+        "explain": "\"Nthochi\" = Banana.",
+        "explainFr": "« Nthochi » = Banane."
+      },
+      {
+        "id": "ny-k3a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndalama\" mean?",
+        "questionFr": "Que veut dire « Ndalama » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Corn, maize",
+          "Money",
+          "To sell",
+          "Food"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Maïs",
+          "Argent",
+          "Vendre",
+          "Nourriture"
+        ],
+        "explain": "\"Ndalama\" = Money.",
+        "explainFr": "« Ndalama » = Argent."
+      },
+      {
+        "id": "ny-k3a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Ndikufuna nthochi, chonde.\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Ndikufuna nthochi, chonde. »",
+        "correctAnswer": "Give the plantain",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne la banane plantain",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Ndikufuna\" = I want, \"nthochi\" = banana.",
+        "explainFr": "« Ndikufuna » = je veux, « nthochi » = banane.",
+        "act": {
+          "scene": "food",
+          "line": "Ndikufuna nthochi, chonde.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k3a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Chakudya\" mean?",
+        "questionFr": "Que veut dire « Chakudya » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Banana",
+          "Money",
+          "How much is it?",
+          "Food"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Banane",
+          "Argent",
+          "Combien ça coûte ?",
+          "Nourriture"
+        ],
+        "explain": "\"Chakudya\" = Food.",
+        "explainFr": "« Chakudya » = Nourriture."
+      },
+      {
+        "id": "ny-k3a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi zingati?\" mean?",
+        "questionFr": "Que veut dire « Ndi zingati? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "Banana",
+          "Money",
+          "Corn, maize",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Banane",
+          "Argent",
+          "Maïs",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Ndi zingati?\" = it is how many? How much?",
+        "explainFr": "« Ndi zingati ? » = c'est combien ?"
+      },
+      {
+        "id": "ny-k3a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Landirani ndalama.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Landirani ndalama. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Landirani ndalama\" = take the money.",
+        "explainFr": "« Landirani ndalama » = prenez l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Landirani ndalama.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ny-k3a2-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Kugulitsa\" mean?",
+        "questionFr": "Que veut dire « Kugulitsa » ?",
+        "correctAnswer": "To sell",
+        "options": [
+          "Banana",
+          "Food",
+          "Pepper",
+          "To sell"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Banane",
+          "Nourriture",
+          "Piment",
+          "Vendre"
+        ],
+        "explain": "\"Kugulitsa\" = To sell.",
+        "explainFr": "« Kugulitsa » = Vendre."
+      },
+      {
+        "id": "ny-k3a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Banana\" in Chichewa?",
+        "questionFr": "Comment dit-on « Banane » en chichewa ?",
+        "correctAnswer": "Nthochi",
+        "options": [
+          "Nthochi",
+          "Kugulitsa",
+          "Ndi zingati?",
+          "Chakudya"
+        ],
+        "explain": "\"Nthochi\" = Banana.",
+        "explainFr": "« Nthochi » = Banane."
+      },
+      {
+        "id": "ny-k3a2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Ndipatseni mbatata, mwana wanga.\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Ndipatseni mbatata, mwana wanga. »",
+        "correctAnswer": "Give the yam",
+        "options": [
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne l'igname",
+        "optionsFr": [
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Mbatata\" = sweet potato (the big root on the stall).",
+        "explainFr": "« Mbatata » = patate douce.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipatseni mbatata, mwana wanga.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k3a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, maize\" in Chichewa?",
+        "questionFr": "Comment dit-on « Maïs » en chichewa ?",
+        "correctAnswer": "Chimanga",
+        "options": [
+          "Chakudya",
+          "Ndalama",
+          "Chimanga",
+          "Nthochi"
+        ],
+        "explain": "\"Chimanga\" = maize: the flour makes nsima, and roasted cobs are a roadside snack.",
+        "explainFr": "« Chimanga » = maïs : sa farine fait la nsima, et grillé c'est un en-cas."
+      },
+      {
+        "id": "ny-k3a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Chichewa?",
+        "questionFr": "Comment dit-on « Piment » en chichewa ?",
+        "correctAnswer": "Tsabola",
+        "options": [
+          "Nthochi",
+          "Chimanga",
+          "Tsabola",
+          "Ndi zingati?"
+        ],
+        "explain": "\"Tsabola\" = Pepper.",
+        "explainFr": "« Tsabola » = Piment."
+      },
+      {
+        "id": "ny-k3a2-q16",
+        "type": "multiple-choice",
+        "question": "A customer asks \"Ndi zingati?\" What does she want to know?",
+        "questionFr": "Une cliente demande « Ndi zingati ? » Que veut-elle savoir ?",
+        "correctAnswer": "The price",
+        "options": [
+          "The price",
+          "Your name",
+          "The time",
+          "The way home"
+        ],
+        "correctAnswerFr": "Le prix",
+        "optionsFr": [
+          "Le prix",
+          "Ton nom",
+          "L'heure",
+          "Le chemin de la maison"
+        ],
+        "explain": "\"Ndi zingati?\" = how much is it? Malawi pays in kwacha: \"Kwacha zana\" = one hundred kwacha.",
+        "explainFr": "« Ndi zingati ? » = combien ? Au Malawi on paie en kwacha : « Kwacha zana » = cent kwacha.",
+        "talk": {
+          "who": "ada",
+          "line": "Ndi zingati?",
+          "reply": "Kwacha zana!"
+        }
+      },
+      {
+        "id": "ny-k3a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nourriture » en chichewa ?",
+        "correctAnswer": "Chakudya",
+        "options": [
+          "Chakudya",
+          "Nthochi",
+          "Ndi zingati?",
+          "Chimanga"
+        ],
+        "explain": "\"Chakudya\" = Food.",
+        "explainFr": "« Chakudya » = Nourriture."
+      },
+      {
+        "id": "ny-k3a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en chichewa ?",
+        "correctAnswer": "Ndi zingati?",
+        "options": [
+          "Ndalama",
+          "Ndi zingati?",
+          "Nthochi",
+          "Chimanga"
+        ],
+        "explain": "\"Ndi zingati?\" = it is how many? How much?",
+        "explainFr": "« Ndi zingati ? » = c'est combien ?"
+      },
+      {
+        "id": "ny-k3a2-q19",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Zikomo! Landirani ndalama.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Zikomo! Landirani ndalama. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Last customer: take the money. Well done at the stall!",
+        "explainFr": "Dernier client : prends l'argent. Bravo à l'étal !",
+        "act": {
+          "scene": "food",
+          "line": "Zikomo! Landirani ndalama.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ny-k3a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Chichewa?",
+        "questionFr": "Comment dit-on « Argent » en chichewa ?",
+        "correctAnswer": "Ndalama",
+        "options": [
+          "Chakudya",
+          "Ndalama",
+          "Nthochi",
+          "Kugulitsa"
+        ],
+        "explain": "\"Ndalama\" = Money.",
+        "explainFr": "« Ndalama » = Argent."
+      }
+    ]
+  },
+  {
+    "id": "ny-k3a-3",
+    "stageId": "chichewa-stage-3",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Khitchini: in the kitchen",
+    "titleFr": "Khitchini : dans la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3a3-q1",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni nkhuni.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni nkhuni. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "\"Nkhuni\" = firewood, for the fire.",
+        "explainFr": "« Nkhuni » = bois de chauffe, pour le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni nkhuni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k3a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Nkhuni\" mean?",
+        "questionFr": "Que veut dire « Nkhuni » ?",
+        "correctAnswer": "Firewood",
+        "options": [
+          "Kitchen",
+          "Firewood",
+          "Salt",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Bois de chauffe",
+        "optionsFr": [
+          "Cuisine",
+          "Bois de chauffe",
+          "Sel",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Nkhuni\" = Firewood.",
+        "explainFr": "« Nkhuni » = Bois de chauffe."
+      },
+      {
+        "id": "ny-k3a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mchere\" mean?",
+        "questionFr": "Que veut dire « Mchere » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Salt",
+          "Come and eat",
+          "Fire",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Sel",
+          "Venez manger",
+          "Feu",
+          "Cuisine"
+        ],
+        "explain": "\"Mchere\" = Salt.",
+        "explainFr": "« Mchere » = Sel."
+      },
+      {
+        "id": "ny-k3a3-q4",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni mchere.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni mchere. »",
+        "correctAnswer": "Bring the salt",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte le sel",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Mchere\" = salt.",
+        "explainFr": "« Mchere » = sel.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni mchere.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k3a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Mbale\" mean?",
+        "questionFr": "Que veut dire « Mbale » ?",
+        "correctAnswer": "Plate",
+        "options": [
+          "Come and eat",
+          "Plate",
+          "Firewood",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Venez manger",
+          "Assiette",
+          "Bois de chauffe",
+          "Cuisine"
+        ],
+        "explain": "\"Mbale\" = Plate.",
+        "explainFr": "« Mbale » = Assiette."
+      },
+      {
+        "id": "ny-k3a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Khitchini\" mean?",
+        "questionFr": "Que veut dire « Khitchini » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Salt",
+          "Fire",
+          "Kitchen",
+          "Plate"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Sel",
+          "Feu",
+          "Cuisine",
+          "Assiette"
+        ],
+        "explain": "\"Khitchini\" = Kitchen.",
+        "explainFr": "« Khitchini » = Cuisine."
+      },
+      {
+        "id": "ny-k3a3-q7",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni tsabola.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni tsabola. »",
+        "correctAnswer": "Bring the pepper",
+        "options": [
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring water",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Apporte le piment",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte de l'eau",
+          "Lève-toi"
+        ],
+        "explain": "\"Tsabola\" = pepper: for the relish (ndiwo).",
+        "explainFr": "« Tsabola » = piment : pour la sauce (ndiwo).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni tsabola.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k3a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Moto\" mean?",
+        "questionFr": "Que veut dire « Moto » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Plate",
+          "Fire",
+          "Come and eat",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Assiette",
+          "Feu",
+          "Venez manger",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Moto\" = Fire.",
+        "explainFr": "« Moto » = Feu."
+      },
+      {
+        "id": "ny-k3a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Chakudya chapsa\" mean?",
+        "questionFr": "Que veut dire « Chakudya chapsa » ?",
+        "correctAnswer": "The food is cooked",
+        "options": [
+          "Kitchen",
+          "Firewood",
+          "Come and eat",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Le repas est cuit",
+        "optionsFr": [
+          "Cuisine",
+          "Bois de chauffe",
+          "Venez manger",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Chapsa\" = it is cooked, done.",
+        "explainFr": "« Chapsa » = c'est cuit."
+      },
+      {
+        "id": "ny-k3a3-q10",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndibweretsereni madzi.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndibweretsereni madzi. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Madzi\" = water.",
+        "explainFr": "« Madzi » = eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni madzi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k3a3-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Bwerani tidye\" mean?",
+        "questionFr": "Que veut dire « Bwerani tidye » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "The food is cooked",
+          "Fire",
+          "Come and eat",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Venez manger",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Feu",
+          "Venez manger",
+          "Cuisine"
+        ],
+        "explain": "\"Bwerani tidye\" = come, let us eat: the call to every meal.",
+        "explainFr": "« Bwerani tidye » = venez, mangeons : l'appel à chaque repas."
+      },
+      {
+        "id": "ny-k3a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cuisine » en chichewa ?",
+        "correctAnswer": "Khitchini",
+        "options": [
+          "Khitchini",
+          "Mchere",
+          "Mbale",
+          "Moto"
+        ],
+        "explain": "\"Khitchini\" = Kitchen.",
+        "explainFr": "« Khitchini » = Cuisine."
+      },
+      {
+        "id": "ny-k3a3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni mbale.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni mbale. »",
+        "correctAnswer": "Bring the plates",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte les assiettes",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Mbale\" = plate.",
+        "explainFr": "« Mbale » = assiette.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni mbale.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k3a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Chichewa?",
+        "questionFr": "Comment dit-on « Feu » en chichewa ?",
+        "correctAnswer": "Moto",
+        "options": [
+          "Moto",
+          "Bwerani tidye",
+          "Chakudya chapsa",
+          "Mbale"
+        ],
+        "explain": "\"Moto\" = Fire.",
+        "explainFr": "« Moto » = Feu."
+      },
+      {
+        "id": "ny-k3a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sel » en chichewa ?",
+        "correctAnswer": "Mchere",
+        "options": [
+          "Chakudya chapsa",
+          "Mbale",
+          "Khitchini",
+          "Mchere"
+        ],
+        "explain": "\"Mchere\" = Salt.",
+        "explainFr": "« Mchere » = Sel."
+      },
+      {
+        "id": "ny-k3a3-q16",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Chakudya chapsa. Bweretsani.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Chakudya chapsa. Bweretsani. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Chakudya chapsa\" = the food is cooked; \"bweretsani\" = bring it.",
+        "explainFr": "« Chakudya chapsa » = le repas est cuit ; « bweretsani » = apportez-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Chakudya chapsa. Bweretsani.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k3a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en chichewa ?",
+        "correctAnswer": "Nkhuni",
+        "options": [
+          "Mbale",
+          "Chakudya chapsa",
+          "Nkhuni",
+          "Khitchini"
+        ],
+        "explain": "\"Nkhuni\" = Firewood.",
+        "explainFr": "« Nkhuni » = Bois de chauffe."
+      },
+      {
+        "id": "ny-k3a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate\" in Chichewa?",
+        "questionFr": "Comment dit-on « Assiette » en chichewa ?",
+        "correctAnswer": "Mbale",
+        "options": [
+          "Bwerani tidye",
+          "Chakudya chapsa",
+          "Nkhuni",
+          "Mbale"
+        ],
+        "explain": "\"Mbale\" = Plate.",
+        "explainFr": "« Mbale » = Assiette."
+      },
+      {
+        "id": "ny-k3a3-q19",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Bwerani tidye! Tengani, khalani pansi.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Bwerani tidye! Tengani, khalani pansi. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Bwerani tidye\" = come and eat; \"tengani, khalani pansi\" = take it and sit.",
+        "explainFr": "« Bwerani tidye » = venez manger ; « tengani, khalani pansi » = prenez-le et asseyez-vous.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bwerani tidye! Tengani, khalani pansi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k3a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"The food is cooked\" in Chichewa?",
+        "questionFr": "Comment dit-on « Le repas est cuit » en chichewa ?",
+        "correctAnswer": "Chakudya chapsa",
+        "options": [
+          "Bwerani tidye",
+          "Chakudya chapsa",
+          "Mbale",
+          "Khitchini"
+        ],
+        "explain": "\"Chapsa\" = it is cooked, done.",
+        "explainFr": "« Chapsa » = c'est cuit."
+      }
+    ]
+  },
+  {
+    "id": "ny-k3a-4",
+    "stageId": "chichewa-stage-3",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Kuwerenga: counting to ten",
+    "titleFr": "Kuwerenga : compter jusqu'à dix",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Zisanu ndi imodzi\" mean?",
+        "questionFr": "Que veut dire « Zisanu ndi imodzi » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Seven",
+          "Six",
+          "Nine",
+          "Eight"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Sept",
+          "Six",
+          "Neuf",
+          "Huit"
+        ],
+        "explain": "\"Zisanu ndi imodzi\" = five and one: six.",
+        "explainFr": "« Zisanu ndi imodzi » = cinq et un : six."
+      },
+      {
+        "id": "ny-k3a4-q2",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Ndipatseni nthochi ziwiri.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Ndipatseni nthochi ziwiri. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Nthochi ziwiri = two bananas. Six to nine are \"five and ...\": zisanu ndi imodzi = 6.",
+        "explainFr": "Nthochi ziwiri = deux bananes. De six à neuf on dit « cinq et ... » : zisanu ndi imodzi = 6.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipatseni nthochi ziwiri.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ny-k3a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Zisanu ndi ziwiri\" mean?",
+        "questionFr": "Que veut dire « Zisanu ndi ziwiri » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Nine",
+          "Six",
+          "Count, read (polite)",
+          "Seven"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Neuf",
+          "Six",
+          "Comptez, lisez",
+          "Sept"
+        ],
+        "explain": "\"Zisanu ndi ziwiri\" = Seven.",
+        "explainFr": "« Zisanu ndi ziwiri » = Sept."
+      },
+      {
+        "id": "ny-k3a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zisanu ndi zitatu\" mean?",
+        "questionFr": "Que veut dire « Zisanu ndi zitatu » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Eight",
+          "Seven",
+          "Count, read (polite)",
+          "Six"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Huit",
+          "Sept",
+          "Comptez, lisez",
+          "Six"
+        ],
+        "explain": "\"Zisanu ndi zitatu\" = Eight.",
+        "explainFr": "« Zisanu ndi zitatu » = Huit."
+      },
+      {
+        "id": "ny-k3a4-q5",
+        "type": "multiple-choice",
+        "question": "Agogo Banda asks: \"Nthochi zitatu, chonde.\" Give the right number.",
+        "questionFr": "Agogo Banda demande : « Nthochi zitatu, chonde. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three bananas.",
+        "explainFr": "Trois bananes.",
+        "act": {
+          "scene": "food",
+          "line": "Nthochi zitatu, chonde.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ny-k3a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Zisanu ndi zinayi\" mean?",
+        "questionFr": "Que veut dire « Zisanu ndi zinayi » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Nine",
+          "Six",
+          "Seven",
+          "Eight"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Neuf",
+          "Six",
+          "Sept",
+          "Huit"
+        ],
+        "explain": "\"Zisanu ndi zinayi\" = Nine.",
+        "explainFr": "« Zisanu ndi zinayi » = Neuf."
+      },
+      {
+        "id": "ny-k3a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi\" mean?",
+        "questionFr": "Que veut dire « Khumi » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Eight",
+          "Nine",
+          "Ten",
+          "Six"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Huit",
+          "Neuf",
+          "Dix",
+          "Six"
+        ],
+        "explain": "\"Khumi\" = Ten.",
+        "explainFr": "« Khumi » = Dix."
+      },
+      {
+        "id": "ny-k3a4-q8",
+        "type": "multiple-choice",
+        "question": "Kondwani asks: \"Ndikufuna nthochi zinayi.\" Give the right number.",
+        "questionFr": "Kondwani demande : « Ndikufuna nthochi zinayi. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Zinayi\" = four.",
+        "explainFr": "« Zinayi » = quatre.",
+        "act": {
+          "scene": "food",
+          "line": "Ndikufuna nthochi zinayi.",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ny-k3a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Werengani\" mean?",
+        "questionFr": "Que veut dire « Werengani » ?",
+        "correctAnswer": "Count, read (polite)",
+        "options": [
+          "Six",
+          "Count, read (polite)",
+          "Eight",
+          "Ten"
+        ],
+        "correctAnswerFr": "Comptez, lisez",
+        "optionsFr": [
+          "Six",
+          "Comptez, lisez",
+          "Huit",
+          "Dix"
+        ],
+        "explain": "\"Kuwerenga\" = to count, and to read.",
+        "explainFr": "« Kuwerenga » = compter, et lire."
+      },
+      {
+        "id": "ny-k3a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count, read (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Comptez, lisez » en chichewa ?",
+        "correctAnswer": "Werengani",
+        "options": [
+          "Zisanu ndi zinayi",
+          "Zisanu ndi ziwiri",
+          "Werengani",
+          "Zisanu ndi imodzi"
+        ],
+        "explain": "\"Kuwerenga\" = to count, and to read.",
+        "explainFr": "« Kuwerenga » = compter, et lire."
+      },
+      {
+        "id": "ny-k3a4-q11",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Ndibweretsereni mbale zisanu.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Ndibweretsereni mbale zisanu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the family dinner: mbale zisanu.",
+        "explainFr": "Cinq assiettes pour le dîner : mbale zisanu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni mbale zisanu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ny-k3a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six\" in Chichewa?",
+        "questionFr": "Comment dit-on « Six » en chichewa ?",
+        "correctAnswer": "Zisanu ndi imodzi",
+        "options": [
+          "Zisanu ndi ziwiri",
+          "Werengani",
+          "Zisanu ndi imodzi",
+          "Zisanu ndi zitatu"
+        ],
+        "explain": "\"Zisanu ndi imodzi\" = five and one: six.",
+        "explainFr": "« Zisanu ndi imodzi » = cinq et un : six."
+      },
+      {
+        "id": "ny-k3a4-q13",
+        "type": "type-answer",
+        "question": "Type \"Six\" in Chichewa",
+        "questionFr": "Écris « Six » en chichewa",
+        "correctAnswer": "Zisanu ndi imodzi",
+        "explain": "\"Zisanu ndi imodzi\" = five and one: six.",
+        "explainFr": "« Zisanu ndi imodzi » = cinq et un : six."
+      },
+      {
+        "id": "ny-k3a4-q14",
+        "type": "multiple-choice",
+        "question": "Agogo Banda asks: \"Ndipatseni nthochi zisanu ndi imodzi.\" Give the right number.",
+        "questionFr": "Agogo Banda demande : « Ndipatseni nthochi zisanu ndi imodzi. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "\"Zisanu ndi imodzi\" = five and one: six.",
+        "explainFr": "« Zisanu ndi imodzi » = cinq et un : six.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipatseni nthochi zisanu ndi imodzi.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ny-k3a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sept » en chichewa ?",
+        "correctAnswer": "Zisanu ndi ziwiri",
+        "options": [
+          "Zisanu ndi zinayi",
+          "Werengani",
+          "Zisanu ndi ziwiri",
+          "Zisanu ndi zitatu"
+        ],
+        "explain": "\"Zisanu ndi ziwiri\" = Seven.",
+        "explainFr": "« Zisanu ndi ziwiri » = Sept."
+      },
+      {
+        "id": "ny-k3a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Chichewa?",
+        "questionFr": "Comment dit-on « Huit » en chichewa ?",
+        "correctAnswer": "Zisanu ndi zitatu",
+        "options": [
+          "Zisanu ndi ziwiri",
+          "Werengani",
+          "Zisanu ndi zitatu",
+          "Zisanu ndi zinayi"
+        ],
+        "explain": "\"Zisanu ndi zitatu\" = Eight.",
+        "explainFr": "« Zisanu ndi zitatu » = Huit."
+      },
+      {
+        "id": "ny-k3a4-q17",
+        "type": "multiple-choice",
+        "question": "Kondwani asks: \"Nthochi zisanu ndi ziwiri, mwana wanga!\" Give the right number.",
+        "questionFr": "Kondwani demande : « Nthochi zisanu ndi ziwiri, mwana wanga! » Donne le bon nombre.",
+        "correctAnswer": "7",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "explain": "\"Zisanu ndi ziwiri\" = five and two: seven.",
+        "explainFr": "« Zisanu ndi ziwiri » = cinq et deux : sept.",
+        "act": {
+          "scene": "food",
+          "line": "Nthochi zisanu ndi ziwiri, mwana wanga!",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ny-k3a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Chichewa?",
+        "questionFr": "Comment dit-on « Neuf » en chichewa ?",
+        "correctAnswer": "Zisanu ndi zinayi",
+        "options": [
+          "Zisanu ndi zitatu",
+          "Zisanu ndi zinayi",
+          "Zisanu ndi ziwiri",
+          "Zisanu ndi imodzi"
+        ],
+        "explain": "\"Zisanu ndi zinayi\" = Nine.",
+        "explainFr": "« Zisanu ndi zinayi » = Neuf."
+      },
+      {
+        "id": "ny-k3a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dix » en chichewa ?",
+        "correctAnswer": "Khumi",
+        "options": [
+          "Zisanu ndi imodzi",
+          "Khumi",
+          "Werengani",
+          "Zisanu ndi zinayi"
+        ],
+        "explain": "\"Khumi\" = Ten.",
+        "explainFr": "« Khumi » = Dix."
+      },
+      {
+        "id": "ny-k3a4-q20",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Nthochi khumi, chonde.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Nthochi khumi, chonde. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Khumi\" = ten. You can count to ten!",
+        "explainFr": "« Khumi » = dix. Tu sais compter jusqu'à dix !",
+        "act": {
+          "scene": "food",
+          "line": "Nthochi khumi, chonde.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k3a-5",
+    "stageId": "chichewa-stage-3",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the school chest",
+    "titleFr": "Révision : le coffre de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Tsabola\" mean?",
+        "questionFr": "Que veut dire « Tsabola » ?",
+        "correctAnswer": "Pepper",
+        "options": [
+          "Pepper",
+          "Money",
+          "Banana",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Piment",
+          "Argent",
+          "Banane",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Tsabola\" = Pepper.",
+        "explainFr": "« Tsabola » = Piment."
+      },
+      {
+        "id": "ny-k3a5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Khitchini\" mean?",
+        "questionFr": "Que veut dire « Khitchini » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Salt",
+          "Fire",
+          "Kitchen",
+          "Plate"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Sel",
+          "Feu",
+          "Cuisine",
+          "Assiette"
+        ],
+        "explain": "\"Khitchini\" = Kitchen.",
+        "explainFr": "« Khitchini » = Cuisine."
+      },
+      {
+        "id": "ny-k3a5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Agogo Banda asks: \"Ndipatseni mbatata, mwana wanga.\"",
+        "questionFr": "Fais ce que demande Agogo Banda : « Ndipatseni mbatata, mwana wanga. »",
+        "correctAnswer": "Give the yam",
+        "options": [
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne l'igname",
+        "optionsFr": [
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Mbatata\" = sweet potato (the big root on the stall).",
+        "explainFr": "« Mbatata » = patate douce.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipatseni mbatata, mwana wanga.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "ny-k3a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count, read (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Comptez, lisez » en chichewa ?",
+        "correctAnswer": "Werengani",
+        "options": [
+          "Zisanu ndi zinayi",
+          "Zisanu ndi ziwiri",
+          "Werengani",
+          "Zisanu ndi imodzi"
+        ],
+        "explain": "\"Kuwerenga\" = to count, and to read.",
+        "explainFr": "« Kuwerenga » = compter, et lire."
+      },
+      {
+        "id": "ny-k3a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi\" mean?",
+        "questionFr": "Que veut dire « Khumi » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Eight",
+          "Nine",
+          "Ten",
+          "Six"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Huit",
+          "Neuf",
+          "Dix",
+          "Six"
+        ],
+        "explain": "\"Khumi\" = Ten.",
+        "explainFr": "« Khumi » = Dix."
+      },
+      {
+        "id": "ny-k3a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Chichewa?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en chichewa ?",
+        "correctAnswer": "Mphunzitsi",
+        "options": [
+          "Buku",
+          "Chikwama",
+          "Choko",
+          "Mphunzitsi"
+        ],
+        "explain": "\"Mphunzitsi\" = teacher: from kuphunzitsa = to teach. Pupils say \"aphunzitsi\" to show respect.",
+        "explainFr": "« Mphunzitsi » = enseignant : de kuphunzitsa = enseigner. Les élèves disent « aphunzitsi » par respect."
+      },
+      {
+        "id": "ny-k3a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Chikwama\" mean?",
+        "questionFr": "Que veut dire « Chikwama » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Teacher",
+          "Board",
+          "Bag",
+          "Class, classroom"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Enseignant(e)",
+          "Tableau",
+          "Sac",
+          "Classe"
+        ],
+        "explain": "\"Chikwama\" = Bag.",
+        "explainFr": "« Chikwama » = Sac."
+      },
+      {
+        "id": "ny-k3a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Chakudya chapsa\" mean?",
+        "questionFr": "Que veut dire « Chakudya chapsa » ?",
+        "correctAnswer": "The food is cooked",
+        "options": [
+          "Kitchen",
+          "Firewood",
+          "Come and eat",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Le repas est cuit",
+        "optionsFr": [
+          "Cuisine",
+          "Bois de chauffe",
+          "Venez manger",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Chapsa\" = it is cooked, done.",
+        "explainFr": "« Chapsa » = c'est cuit."
+      },
+      {
+        "id": "ny-k3a5-q9",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Imirirani!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Imirirani! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Class starts: \"Imirirani!\" = stand up (all of you). Tap yourself.",
+        "explainFr": "La classe commence : « Imirirani ! » = levez-vous. Touche-toi.",
+        "act": {
+          "scene": "school",
+          "line": "Imirirani!"
+        }
+      },
+      {
+        "id": "ny-k3a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Bolodi\" mean?",
+        "questionFr": "Que veut dire « Bolodi » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Board",
+          "Class, classroom",
+          "Chalk",
+          "Bag"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Tableau",
+          "Classe",
+          "Craie",
+          "Sac"
+        ],
+        "explain": "\"Bolodi\" = Board.",
+        "explainFr": "« Bolodi » = Tableau."
+      },
+      {
+        "id": "ny-k3a5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni mbale.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni mbale. »",
+        "correctAnswer": "Bring the plates",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte les assiettes",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Mbale\" = plate.",
+        "explainFr": "« Mbale » = assiette.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni mbale.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k3a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dix » en chichewa ?",
+        "correctAnswer": "Khumi",
+        "options": [
+          "Zisanu ndi imodzi",
+          "Khumi",
+          "Werengani",
+          "Zisanu ndi zinayi"
+        ],
+        "explain": "\"Khumi\" = Ten.",
+        "explainFr": "« Khumi » = Dix."
+      },
+      {
+        "id": "ny-k3a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, maize\" in Chichewa?",
+        "questionFr": "Comment dit-on « Maïs » en chichewa ?",
+        "correctAnswer": "Chimanga",
+        "options": [
+          "Chakudya",
+          "Ndalama",
+          "Chimanga",
+          "Nthochi"
+        ],
+        "explain": "\"Chimanga\" = maize: the flour makes nsima, and roasted cobs are a roadside snack.",
+        "explainFr": "« Chimanga » = maïs : sa farine fait la nsima, et grillé c'est un en-cas."
+      },
+      {
+        "id": "ny-k3a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Moto\" mean?",
+        "questionFr": "Que veut dire « Moto » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Plate",
+          "Fire",
+          "Come and eat",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Assiette",
+          "Feu",
+          "Venez manger",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Moto\" = Fire.",
+        "explainFr": "« Moto » = Feu."
+      },
+      {
+        "id": "ny-k3a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi zingati?\" mean?",
+        "questionFr": "Que veut dire « Ndi zingati? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "Banana",
+          "Money",
+          "Corn, maize",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Banane",
+          "Argent",
+          "Maïs",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Ndi zingati?\" = it is how many? How much?",
+        "explainFr": "« Ndi zingati ? » = c'est combien ?"
+      },
+      {
+        "id": "ny-k3a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Choko\" mean?",
+        "questionFr": "Que veut dire « Choko » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Chalk",
+          "Board",
+          "Class, classroom",
+          "Book"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Craie",
+          "Tableau",
+          "Classe",
+          "Livre"
+        ],
+        "explain": "\"Choko\" = Chalk.",
+        "explainFr": "« Choko » = Craie."
+      },
+      {
+        "id": "ny-k3a5-q17",
+        "type": "multiple-choice",
+        "question": "Kondwani asks: \"Nthochi zisanu ndi ziwiri, mwana wanga!\" Give the right number.",
+        "questionFr": "Kondwani demande : « Nthochi zisanu ndi ziwiri, mwana wanga! » Donne le bon nombre.",
+        "correctAnswer": "7",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "explain": "\"Zisanu ndi ziwiri\" = five and two: seven.",
+        "explainFr": "« Zisanu ndi ziwiri » = cinq et deux : sept.",
+        "act": {
+          "scene": "food",
+          "line": "Nthochi zisanu ndi ziwiri, mwana wanga!",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ny-k3a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate\" in Chichewa?",
+        "questionFr": "Comment dit-on « Assiette » en chichewa ?",
+        "correctAnswer": "Mbale",
+        "options": [
+          "Bwerani tidye",
+          "Chakudya chapsa",
+          "Nkhuni",
+          "Mbale"
+        ],
+        "explain": "\"Mbale\" = Plate.",
+        "explainFr": "« Mbale » = Assiette."
+      },
+      {
+        "id": "ny-k3a5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Chichewa?",
+        "questionFr": "Comment dit-on « Piment » en chichewa ?",
+        "correctAnswer": "Tsabola",
+        "options": [
+          "Nthochi",
+          "Chimanga",
+          "Tsabola",
+          "Ndi zingati?"
+        ],
+        "explain": "\"Tsabola\" = Pepper.",
+        "explainFr": "« Tsabola » = Piment."
+      },
+      {
+        "id": "ny-k3a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Zisanu ndi zitatu\" mean?",
+        "questionFr": "Que veut dire « Zisanu ndi zitatu » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Eight",
+          "Seven",
+          "Count, read (polite)",
+          "Six"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Huit",
+          "Sept",
+          "Comptez, lisez",
+          "Six"
+        ],
+        "explain": "\"Zisanu ndi zitatu\" = Eight.",
+        "explainFr": "« Zisanu ndi zitatu » = Huit."
+      }
+    ]
+  },
+  {
+    "id": "ny-k3a-6",
+    "stageId": "chichewa-stage-3",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "School, stall and home: a full day",
+    "titleFr": "L'école, l'étal et la maison : une journée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3a6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Imirirani! Mwadzuka bwanji!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Imirirani! Mwadzuka bwanji! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Morning at school: stand up for the teacher.",
+        "explainFr": "Le matin à l'école : lève-toi pour l'enseignant.",
+        "act": {
+          "scene": "school",
+          "line": "Imirirani! Mwadzuka bwanji!"
+        }
+      },
+      {
+        "id": "ny-k3a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate\" in Chichewa?",
+        "questionFr": "Comment dit-on « Assiette » en chichewa ?",
+        "correctAnswer": "Mbale",
+        "options": [
+          "Bwerani tidye",
+          "Chakudya chapsa",
+          "Nkhuni",
+          "Mbale"
+        ],
+        "explain": "\"Mbale\" = Plate.",
+        "explainFr": "« Mbale » = Assiette."
+      },
+      {
+        "id": "ny-k3a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Chichewa?",
+        "questionFr": "Comment dit-on « Piment » en chichewa ?",
+        "correctAnswer": "Tsabola",
+        "options": [
+          "Nthochi",
+          "Chimanga",
+          "Tsabola",
+          "Ndi zingati?"
+        ],
+        "explain": "\"Tsabola\" = Pepper.",
+        "explainFr": "« Tsabola » = Piment."
+      },
+      {
+        "id": "ny-k3a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Tsegula buku lako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Tsegula buku lako. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book.",
+        "explainFr": "Ouvre ton livre.",
+        "act": {
+          "scene": "school",
+          "line": "Tsegula buku lako."
+        }
+      },
+      {
+        "id": "ny-k3a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count, read (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Comptez, lisez » en chichewa ?",
+        "correctAnswer": "Werengani",
+        "options": [
+          "Zisanu ndi zinayi",
+          "Zisanu ndi ziwiri",
+          "Werengani",
+          "Zisanu ndi imodzi"
+        ],
+        "explain": "\"Kuwerenga\" = to count, and to read.",
+        "explainFr": "« Kuwerenga » = compter, et lire."
+      },
+      {
+        "id": "ny-k3a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi zingati?\" mean?",
+        "questionFr": "Que veut dire « Ndi zingati? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "Banana",
+          "Money",
+          "Corn, maize",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Banane",
+          "Argent",
+          "Maïs",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Ndi zingati?\" = it is how many? How much?",
+        "explainFr": "« Ndi zingati ? » = c'est combien ?"
+      },
+      {
+        "id": "ny-k3a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Ndipatseni chimanga.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Ndipatseni chimanga. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "After school, at Chikondi's stall.",
+        "explainFr": "Après l'école, à l'étal de Chikondi.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipatseni chimanga.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "ny-k3a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Chakudya\" mean?",
+        "questionFr": "Que veut dire « Chakudya » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Banana",
+          "Money",
+          "How much is it?",
+          "Food"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Banane",
+          "Argent",
+          "Combien ça coûte ?",
+          "Nourriture"
+        ],
+        "explain": "\"Chakudya\" = Food.",
+        "explainFr": "« Chakudya » = Nourriture."
+      },
+      {
+        "id": "ny-k3a6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mbale\" mean?",
+        "questionFr": "Que veut dire « Mbale » ?",
+        "correctAnswer": "Plate",
+        "options": [
+          "Come and eat",
+          "Plate",
+          "Firewood",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Assiette",
+        "optionsFr": [
+          "Venez manger",
+          "Assiette",
+          "Bois de chauffe",
+          "Cuisine"
+        ],
+        "explain": "\"Mbale\" = Plate.",
+        "explainFr": "« Mbale » = Assiette."
+      },
+      {
+        "id": "ny-k3a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Kondwani asks: \"Landirani ndalama.\"",
+        "questionFr": "Fais ce que demande Kondwani : « Landirani ndalama. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Landirani ndalama.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "ny-k3a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Banana\" in Chichewa?",
+        "questionFr": "Comment dit-on « Banane » en chichewa ?",
+        "correctAnswer": "Nthochi",
+        "options": [
+          "Nthochi",
+          "Kugulitsa",
+          "Ndi zingati?",
+          "Chakudya"
+        ],
+        "explain": "\"Nthochi\" = Banana.",
+        "explainFr": "« Nthochi » = Banane."
+      },
+      {
+        "id": "ny-k3a6-q12",
+        "type": "multiple-choice",
+        "question": "Agogo Banda asks: \"Ndipatseni nthochi zitatu.\" Give the right number.",
+        "questionFr": "Agogo Banda demande : « Ndipatseni nthochi zitatu. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three bananas.",
+        "explainFr": "Trois bananes.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipatseni nthochi zitatu.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ny-k3a6-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Ndalama\" mean?",
+        "questionFr": "Que veut dire « Ndalama » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Corn, maize",
+          "Money",
+          "To sell",
+          "Food"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Maïs",
+          "Argent",
+          "Vendre",
+          "Nourriture"
+        ],
+        "explain": "\"Ndalama\" = Money.",
+        "explainFr": "« Ndalama » = Argent."
+      },
+      {
+        "id": "ny-k3a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nourriture » en chichewa ?",
+        "correctAnswer": "Chakudya",
+        "options": [
+          "Chakudya",
+          "Nthochi",
+          "Ndi zingati?",
+          "Chimanga"
+        ],
+        "explain": "\"Chakudya\" = Food.",
+        "explainFr": "« Chakudya » = Nourriture."
+      },
+      {
+        "id": "ny-k3a6-q15",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni nkhuni.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni nkhuni. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Home: the fire needs firewood.",
+        "explainFr": "À la maison : le feu a besoin de bois.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni nkhuni.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k3a6-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en chichewa ?",
+        "correctAnswer": "Ndi zingati?",
+        "options": [
+          "Ndalama",
+          "Ndi zingati?",
+          "Nthochi",
+          "Chimanga"
+        ],
+        "explain": "\"Ndi zingati?\" = it is how many? How much?",
+        "explainFr": "« Ndi zingati ? » = c'est combien ?"
+      },
+      {
+        "id": "ny-k3a6-q17",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Tili anthu anayi. Ndibweretsereni mbale zinayi.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Tili anthu anayi. Ndibweretsereni mbale zinayi. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Tili anthu anayi\" = we are four people.",
+        "explainFr": "« Tili anthu anayi » = nous sommes quatre.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tili anthu anayi. Ndibweretsereni mbale zinayi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ny-k3a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Bwerani tidye\" mean?",
+        "questionFr": "Que veut dire « Bwerani tidye » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "The food is cooked",
+          "Fire",
+          "Come and eat",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Venez manger",
+        "optionsFr": [
+          "Le repas est cuit",
+          "Feu",
+          "Venez manger",
+          "Cuisine"
+        ],
+        "explain": "\"Bwerani tidye\" = come, let us eat: the call to every meal.",
+        "explainFr": "« Bwerani tidye » = venez, mangeons : l'appel à chaque repas."
+      },
+      {
+        "id": "ny-k3a6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Zisanu ndi zinayi\" mean?",
+        "questionFr": "Que veut dire « Zisanu ndi zinayi » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Nine",
+          "Six",
+          "Seven",
+          "Eight"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Neuf",
+          "Six",
+          "Sept",
+          "Huit"
+        ],
+        "explain": "\"Zisanu ndi zinayi\" = Nine.",
+        "explainFr": "« Zisanu ndi zinayi » = Neuf."
+      },
+      {
+        "id": "ny-k3a6-q20",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Bwerani tidye! Tengani, khalani pansi.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Bwerani tidye! Tengani, khalani pansi. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner: come and eat!",
+        "explainFr": "Le dîner : venez manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bwerani tidye! Tengani, khalani pansi.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k3a-7",
+    "stageId": "chichewa-stage-3",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The school test",
+    "titleFr": "L'épreuve de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3a7-q1",
+        "type": "multiple-choice",
+        "question": "The school test. The teacher: \"Werengani kuyambira imodzi mpaka khumi.\" What must you do?",
+        "questionFr": "L'épreuve de l'école. L'enseignant : « Werengani kuyambira imodzi mpaka khumi. » Que dois-tu faire ?",
+        "correctAnswer": "Count from one to ten",
+        "options": [
+          "Count from one to ten",
+          "Write your name",
+          "Go home",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Compter de un à dix",
+        "optionsFr": [
+          "Compter de un à dix",
+          "Écrire ton nom",
+          "Rentrer",
+          "T'asseoir"
+        ],
+        "explain": "\"Werengani\" = count, \"kuyambira ... mpaka\" = from ... to.",
+        "explainFr": "« Werengani » = comptez, « kuyambira ... mpaka » = de ... à.",
+        "talk": {
+          "who": "elder",
+          "line": "Werengani kuyambira imodzi mpaka khumi.",
+          "reply": "Zabwino!"
+        }
+      },
+      {
+        "id": "ny-k3a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Khitchini\" mean?",
+        "questionFr": "Que veut dire « Khitchini » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Salt",
+          "Fire",
+          "Kitchen",
+          "Plate"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Sel",
+          "Feu",
+          "Cuisine",
+          "Assiette"
+        ],
+        "explain": "\"Khitchini\" = Kitchen.",
+        "explainFr": "« Khitchini » = Cuisine."
+      },
+      {
+        "id": "ny-k3a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Student\" in Chichewa?",
+        "questionFr": "Comment dit-on « Élève » en chichewa ?",
+        "correctAnswer": "Wophunzira",
+        "options": [
+          "Mphunzitsi",
+          "Bolodi",
+          "Wophunzira",
+          "Chikwama"
+        ],
+        "explain": "\"Wophunzira\" = student: from kuphunzira = to learn.",
+        "explainFr": "« Wophunzira » = élève : de kuphunzira = apprendre."
+      },
+      {
+        "id": "ny-k3a7-m3",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Bwerani tidye! Tengani, khalani pansi.\"",
+        "questionFr": "Fais ce que demande Chikondi : « Bwerani tidye! Tengani, khalani pansi. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner: come and eat!",
+        "explainFr": "Le dîner : venez manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Bwerani tidye! Tengani, khalani pansi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k3a7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Buku\" mean?",
+        "questionFr": "Que veut dire « Buku » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Class, classroom",
+          "Teacher",
+          "Bag",
+          "Book"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Classe",
+          "Enseignant(e)",
+          "Sac",
+          "Livre"
+        ],
+        "explain": "\"Buku\" = Book.",
+        "explainFr": "« Buku » = Livre."
+      },
+      {
+        "id": "ny-k3a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Zisanu ndi zinayi\" mean?",
+        "questionFr": "Que veut dire « Zisanu ndi zinayi » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Nine",
+          "Six",
+          "Seven",
+          "Eight"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Neuf",
+          "Six",
+          "Sept",
+          "Huit"
+        ],
+        "explain": "\"Zisanu ndi zinayi\" = Nine.",
+        "explainFr": "« Zisanu ndi zinayi » = Neuf."
+      },
+      {
+        "id": "ny-k3a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Chichewa?",
+        "questionFr": "Comment dit-on « Sel » en chichewa ?",
+        "correctAnswer": "Mchere",
+        "options": [
+          "Chakudya chapsa",
+          "Mbale",
+          "Khitchini",
+          "Mchere"
+        ],
+        "explain": "\"Mchere\" = Salt.",
+        "explainFr": "« Mchere » = Sel."
+      },
+      {
+        "id": "ny-k3a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Nthochi\" mean?",
+        "questionFr": "Que veut dire « Nthochi » ?",
+        "correctAnswer": "Banana",
+        "options": [
+          "Corn, maize",
+          "Banana",
+          "Money",
+          "To sell"
+        ],
+        "correctAnswerFr": "Banane",
+        "optionsFr": [
+          "Maïs",
+          "Banane",
+          "Argent",
+          "Vendre"
+        ],
+        "explain": "\"Nthochi\" = Banana.",
+        "explainFr": "« Nthochi » = Banane."
+      },
+      {
+        "id": "ny-k3a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndalama\" mean?",
+        "questionFr": "Que veut dire « Ndalama » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Corn, maize",
+          "Money",
+          "To sell",
+          "Food"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Maïs",
+          "Argent",
+          "Vendre",
+          "Nourriture"
+        ],
+        "explain": "\"Ndalama\" = Money.",
+        "explainFr": "« Ndalama » = Argent."
+      },
+      {
+        "id": "ny-k3a7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book\" in Chichewa?",
+        "questionFr": "Comment dit-on « Livre » en chichewa ?",
+        "correctAnswer": "Buku",
+        "options": [
+          "Choko",
+          "Buku",
+          "Chikwama",
+          "Wophunzira"
+        ],
+        "explain": "\"Buku\" = Book.",
+        "explainFr": "« Buku » = Livre."
+      },
+      {
+        "id": "ny-k3a7-m10",
+        "type": "type-answer",
+        "question": "Type \"Six\" in Chichewa",
+        "questionFr": "Écris « Six » en chichewa",
+        "correctAnswer": "Zisanu ndi imodzi",
+        "explain": "\"Zisanu ndi imodzi\" = five and one: six.",
+        "explainFr": "« Zisanu ndi imodzi » = cinq et un : six."
+      },
+      {
+        "id": "ny-k3a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pepper\" in Chichewa?",
+        "questionFr": "Comment dit-on « Piment » en chichewa ?",
+        "correctAnswer": "Tsabola",
+        "options": [
+          "Nthochi",
+          "Chimanga",
+          "Tsabola",
+          "Ndi zingati?"
+        ],
+        "explain": "\"Tsabola\" = Pepper.",
+        "explainFr": "« Tsabola » = Piment."
+      },
+      {
+        "id": "ny-k3a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate\" in Chichewa?",
+        "questionFr": "Comment dit-on « Assiette » en chichewa ?",
+        "correctAnswer": "Mbale",
+        "options": [
+          "Bwerani tidye",
+          "Chakudya chapsa",
+          "Nkhuni",
+          "Mbale"
+        ],
+        "explain": "\"Mbale\" = Plate.",
+        "explainFr": "« Mbale » = Assiette."
+      },
+      {
+        "id": "ny-k3a7-m13",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Tili anthu anayi. Ndibweretsereni mbale zinayi.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Tili anthu anayi. Ndibweretsereni mbale zinayi. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Tili anthu anayi\" = we are four people.",
+        "explainFr": "« Tili anthu anayi » = nous sommes quatre.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tili anthu anayi. Ndibweretsereni mbale zinayi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ny-k3a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Choko\" mean?",
+        "questionFr": "Que veut dire « Choko » ?",
+        "correctAnswer": "Chalk",
+        "options": [
+          "Chalk",
+          "Board",
+          "Class, classroom",
+          "Book"
+        ],
+        "correctAnswerFr": "Craie",
+        "optionsFr": [
+          "Craie",
+          "Tableau",
+          "Classe",
+          "Livre"
+        ],
+        "explain": "\"Choko\" = Chalk.",
+        "explainFr": "« Choko » = Craie."
+      },
+      {
+        "id": "ny-k3a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi\" mean?",
+        "questionFr": "Que veut dire « Khumi » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Eight",
+          "Nine",
+          "Ten",
+          "Six"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Huit",
+          "Neuf",
+          "Dix",
+          "Six"
+        ],
+        "explain": "\"Khumi\" = Ten.",
+        "explainFr": "« Khumi » = Dix."
+      },
+      {
+        "id": "ny-k3a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cuisine » en chichewa ?",
+        "correctAnswer": "Khitchini",
+        "options": [
+          "Khitchini",
+          "Mchere",
+          "Mbale",
+          "Moto"
+        ],
+        "explain": "\"Khitchini\" = Kitchen.",
+        "explainFr": "« Khitchini » = Cuisine."
+      },
+      {
+        "id": "ny-k3a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Ndi zingati?\" mean?",
+        "questionFr": "Que veut dire « Ndi zingati? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "Banana",
+          "Money",
+          "Corn, maize",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Banane",
+          "Argent",
+          "Maïs",
+          "Combien ça coûte ?"
+        ],
+        "explain": "\"Ndi zingati?\" = it is how many? How much?",
+        "explainFr": "« Ndi zingati ? » = c'est combien ?"
+      },
+      {
+        "id": "ny-k3a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count, read (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Comptez, lisez » en chichewa ?",
+        "correctAnswer": "Werengani",
+        "options": [
+          "Zisanu ndi zinayi",
+          "Zisanu ndi ziwiri",
+          "Werengani",
+          "Zisanu ndi imodzi"
+        ],
+        "explain": "\"Kuwerenga\" = to count, and to read.",
+        "explainFr": "« Kuwerenga » = compter, et lire."
+      },
+      {
+        "id": "ny-k3a7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Ndinu wophunzira wabwino!\" What are you?",
+        "questionFr": "L'enseignant : « Ndinu wophunzira wabwino ! » Que es-tu ?",
+        "correctAnswer": "A good student",
+        "options": [
+          "A good student",
+          "A late student",
+          "A teacher",
+          "A trader"
+        ],
+        "correctAnswerFr": "Un bon élève",
+        "optionsFr": [
+          "Un bon élève",
+          "Un élève en retard",
+          "Un enseignant",
+          "Un commerçant"
+        ],
+        "explain": "\"Wophunzira wabwino\" = a good student: your title for this stage!",
+        "explainFr": "« Wophunzira wabwino » = un bon élève : ton titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Ndinu wophunzira wabwino!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k3b-1",
+    "stageId": "chichewa-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kuwerenga, kulemba: read and write",
+    "titleFr": "Kuwerenga, kulemba : lire et écrire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3b1-q1",
+        "type": "multiple-choice",
+        "question": "The teacher says \"Werengani buku.\" What must you do?",
+        "questionFr": "L'enseignant dit « Werengani buku. » Que dois-tu faire ?",
+        "correctAnswer": "Read the book",
+        "options": [
+          "Read the book",
+          "Close the book",
+          "Write a letter",
+          "Go home"
+        ],
+        "correctAnswerFr": "Lire le livre",
+        "optionsFr": [
+          "Lire le livre",
+          "Fermer le livre",
+          "Écrire une lettre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "ny-k3b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kuwerenga\" mean?",
+        "questionFr": "Que veut dire « Kuwerenga » ?",
+        "correctAnswer": "To read, to count",
+        "options": [
+          "Pencil",
+          "Lesson",
+          "To read, to count",
+          "To learn"
+        ],
+        "correctAnswerFr": "Lire, compter",
+        "optionsFr": [
+          "Crayon",
+          "Leçon",
+          "Lire, compter",
+          "Apprendre"
+        ],
+        "explain": "\"Kuwerenga\" = To read, to count.",
+        "explainFr": "« Kuwerenga » = Lire, compter."
+      },
+      {
+        "id": "ny-k3b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kulemba\" mean?",
+        "questionFr": "Que veut dire « Kulemba » ?",
+        "correctAnswer": "To write",
+        "options": [
+          "To read, to count",
+          "To learn",
+          "Lesson",
+          "To write"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Lire, compter",
+          "Apprendre",
+          "Leçon",
+          "Écrire"
+        ],
+        "explain": "\"Kulemba\" = To write.",
+        "explainFr": "« Kulemba » = Écrire."
+      },
+      {
+        "id": "ny-k3b1-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Tsegula buku lako, werenga.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Tsegula buku lako, werenga. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book and read.",
+        "explainFr": "Ouvre ton livre et lis.",
+        "act": {
+          "scene": "school",
+          "line": "Tsegula buku lako, werenga."
+        }
+      },
+      {
+        "id": "ny-k3b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Kuphunzira\" mean?",
+        "questionFr": "Que veut dire « Kuphunzira » ?",
+        "correctAnswer": "To learn",
+        "options": [
+          "To read, to count",
+          "To write",
+          "Lesson",
+          "To learn"
+        ],
+        "correctAnswerFr": "Apprendre",
+        "optionsFr": [
+          "Lire, compter",
+          "Écrire",
+          "Leçon",
+          "Apprendre"
+        ],
+        "explain": "\"Kuphunzira\" = To learn.",
+        "explainFr": "« Kuphunzira » = Apprendre."
+      },
+      {
+        "id": "ny-k3b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kalata\" mean?",
+        "questionFr": "Que veut dire « Kalata » ?",
+        "correctAnswer": "Letter",
+        "options": [
+          "Lesson",
+          "To write",
+          "To learn",
+          "Letter"
+        ],
+        "correctAnswerFr": "Lettre",
+        "optionsFr": [
+          "Leçon",
+          "Écrire",
+          "Apprendre",
+          "Lettre"
+        ],
+        "explain": "\"Kalata\" = Letter.",
+        "explainFr": "« Kalata » = Lettre."
+      },
+      {
+        "id": "ny-k3b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pensulo\" mean?",
+        "questionFr": "Que veut dire « Pensulo » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "Pencil",
+          "To write",
+          "Letter",
+          "Lesson"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Crayon",
+          "Écrire",
+          "Lettre",
+          "Leçon"
+        ],
+        "explain": "\"Pensulo\" = Pencil.",
+        "explainFr": "« Pensulo » = Crayon."
+      },
+      {
+        "id": "ny-k3b1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Lemba dzina lako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Lemba dzina lako. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Lemba dzina lako\" = write your name.",
+        "explainFr": "« Lemba dzina lako » = écris ton nom.",
+        "act": {
+          "scene": "school",
+          "line": "Lemba dzina lako.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "ny-k3b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Phunziro\" mean?",
+        "questionFr": "Que veut dire « Phunziro » ?",
+        "correctAnswer": "Lesson",
+        "options": [
+          "Pencil",
+          "Letter",
+          "To learn",
+          "Lesson"
+        ],
+        "correctAnswerFr": "Leçon",
+        "optionsFr": [
+          "Crayon",
+          "Lettre",
+          "Apprendre",
+          "Leçon"
+        ],
+        "explain": "\"Phunziro\" = Lesson.",
+        "explainFr": "« Phunziro » = Leçon."
+      },
+      {
+        "id": "ny-k3b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Chichewa?",
+        "questionFr": "Comment dit-on « Crayon » en chichewa ?",
+        "correctAnswer": "Pensulo",
+        "options": [
+          "Kuphunzira",
+          "Phunziro",
+          "Pensulo",
+          "Kuwerenga"
+        ],
+        "explain": "\"Pensulo\" = Pencil.",
+        "explainFr": "« Pensulo » = Crayon."
+      },
+      {
+        "id": "ny-k3b1-q11",
+        "type": "type-answer",
+        "question": "Type \"To learn\" in Chichewa",
+        "questionFr": "Écris « Apprendre » en chichewa",
+        "correctAnswer": "Kuphunzira",
+        "explain": "\"Kuphunzira\" = To learn.",
+        "explainFr": "« Kuphunzira » = Apprendre."
+      },
+      {
+        "id": "ny-k3b1-q12",
+        "type": "multiple-choice",
+        "question": "Chikondi: \"Ndikuphunzira Chichewa.\" What is she doing?",
+        "questionFr": "Chikondi : « Ndikuphunzira Chichewa. » Que fait-elle ?",
+        "correctAnswer": "Learning Chichewa",
+        "options": [
+          "Learning Chichewa",
+          "Cooking",
+          "Selling maize",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Elle apprend le chichewa",
+        "optionsFr": [
+          "Elle apprend le chichewa",
+          "Elle cuisine",
+          "Elle vend du maïs",
+          "Elle dort"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ndikuphunzira Chichewa!",
+          "wave": true
+        }
+      },
+      {
+        "id": "ny-k3b1-q13",
+        "type": "type-answer",
+        "question": "Type \"To read, to count\" in Chichewa",
+        "questionFr": "Écris « Lire, compter » en chichewa",
+        "correctAnswer": "Kuwerenga",
+        "explain": "\"Kuwerenga\" = To read, to count.",
+        "explainFr": "« Kuwerenga » = Lire, compter."
+      },
+      {
+        "id": "ny-k3b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter\" in Chichewa?",
+        "questionFr": "Comment dit-on « Lettre » en chichewa ?",
+        "correctAnswer": "Kalata",
+        "options": [
+          "Kulemba",
+          "Kalata",
+          "Phunziro",
+          "Pensulo"
+        ],
+        "explain": "\"Kalata\" = Letter.",
+        "explainFr": "« Kalata » = Lettre."
+      },
+      {
+        "id": "ny-k3b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"To read, to count\" in Chichewa?",
+        "questionFr": "Comment dit-on « Lire, compter » en chichewa ?",
+        "correctAnswer": "Kuwerenga",
+        "options": [
+          "Pensulo",
+          "Kalata",
+          "Kulemba",
+          "Kuwerenga"
+        ],
+        "explain": "\"Kuwerenga\" = To read, to count.",
+        "explainFr": "« Kuwerenga » = Lire, compter."
+      },
+      {
+        "id": "ny-k3b1-q16",
+        "type": "multiple-choice",
+        "question": "You need something to write with. What do you ask for?",
+        "questionFr": "Il te faut de quoi écrire. Que demandes-tu ?",
+        "correctAnswer": "Pensulo",
+        "options": [
+          "Pensulo",
+          "Mpira",
+          "Nthochi",
+          "Nkhuni"
+        ]
+      },
+      {
+        "id": "ny-k3b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lesson\" in Chichewa?",
+        "questionFr": "Comment dit-on « Leçon » en chichewa ?",
+        "correctAnswer": "Phunziro",
+        "options": [
+          "Phunziro",
+          "Kulemba",
+          "Pensulo",
+          "Kuphunzira"
+        ],
+        "explain": "\"Phunziro\" = Lesson.",
+        "explainFr": "« Phunziro » = Leçon."
+      },
+      {
+        "id": "ny-k3b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"To learn\" in Chichewa?",
+        "questionFr": "Comment dit-on « Apprendre » en chichewa ?",
+        "correctAnswer": "Kuphunzira",
+        "options": [
+          "Kuwerenga",
+          "Phunziro",
+          "Kulemba",
+          "Kuphunzira"
+        ],
+        "explain": "\"Kuphunzira\" = To learn.",
+        "explainFr": "« Kuphunzira » = Apprendre."
+      },
+      {
+        "id": "ny-k3b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"To write\" in Chichewa?",
+        "questionFr": "Comment dit-on « Écrire » en chichewa ?",
+        "correctAnswer": "Kulemba",
+        "options": [
+          "Pensulo",
+          "Kulemba",
+          "Phunziro",
+          "Kuwerenga"
+        ],
+        "explain": "\"Kulemba\" = To write.",
+        "explainFr": "« Kulemba » = Écrire."
+      },
+      {
+        "id": "ny-k3b1-q20",
+        "type": "type-answer",
+        "question": "Type \"To write\" in Chichewa",
+        "questionFr": "Écris « Écrire » en chichewa",
+        "correctAnswer": "Kulemba",
+        "explain": "\"Kulemba\" = To write.",
+        "explainFr": "« Kulemba » = Écrire."
+      }
+    ]
+  },
+  {
+    "id": "ny-k3b-2",
+    "stageId": "chichewa-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Tamverani! Khalani chete! Class commands",
+    "titleFr": "Tamverani ! Khalani chete ! Les ordres de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3b2-q1",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"Khalani chete!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « Khalani chete ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "ny-k3b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tamverani\" mean?",
+        "questionFr": "Que veut dire « Tamverani » ?",
+        "correctAnswer": "Listen (all of you)",
+        "options": [
+          "Be quiet (all of you)",
+          "Well done (to a friend)",
+          "Listen (all of you)",
+          "Stand up (all of you)"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Taisez-vous",
+          "Bravo (à un ami)",
+          "Écoutez",
+          "Levez-vous"
+        ],
+        "explain": "\"-ni\" at the end = all of you, or polite: tamverani = listen, everyone.",
+        "explainFr": "« -ni » à la fin = vous tous, ou poli : tamverani = écoutez."
+      },
+      {
+        "id": "ny-k3b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Khalani chete\" mean?",
+        "questionFr": "Que veut dire « Khalani chete » ?",
+        "correctAnswer": "Be quiet (all of you)",
+        "options": [
+          "Stand up (all of you)",
+          "Be quiet (all of you)",
+          "Well done (polite, or all)",
+          "Sit down (all of you)"
+        ],
+        "correctAnswerFr": "Taisez-vous",
+        "optionsFr": [
+          "Levez-vous",
+          "Taisez-vous",
+          "Bravo (poli, ou à tous)",
+          "Asseyez-vous"
+        ],
+        "explain": "\"Chete\" = quiet, silent.",
+        "explainFr": "« Chete » = silencieux."
+      },
+      {
+        "id": "ny-k3b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Imirirani\" mean?",
+        "questionFr": "Que veut dire « Imirirani » ?",
+        "correctAnswer": "Stand up (all of you)",
+        "options": [
+          "Listen (all of you)",
+          "Stand up (all of you)",
+          "Sit down (all of you)",
+          "Be quiet (all of you)"
+        ],
+        "correctAnswerFr": "Levez-vous",
+        "optionsFr": [
+          "Écoutez",
+          "Levez-vous",
+          "Asseyez-vous",
+          "Taisez-vous"
+        ],
+        "explain": "\"Imirirani\" = Stand up (all of you).",
+        "explainFr": "« Imirirani » = Levez-vous."
+      },
+      {
+        "id": "ny-k3b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Imirirani!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Imirirani! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Stand up, everyone.",
+        "explainFr": "Levez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Imirirani!"
+        }
+      },
+      {
+        "id": "ny-k3b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Khalani pansi\" mean?",
+        "questionFr": "Que veut dire « Khalani pansi » ?",
+        "correctAnswer": "Sit down (all of you)",
+        "options": [
+          "Sit down (all of you)",
+          "Well done (to a friend)",
+          "Well done (polite, or all)",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Bravo (à un ami)",
+          "Bravo (poli, ou à tous)",
+          "Écoutez"
+        ],
+        "explain": "\"Khalani pansi\" = Sit down (all of you).",
+        "explainFr": "« Khalani pansi » = Asseyez-vous."
+      },
+      {
+        "id": "ny-k3b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mwachita bwino\" mean?",
+        "questionFr": "Que veut dire « Mwachita bwino » ?",
+        "correctAnswer": "Well done (polite, or all)",
+        "options": [
+          "Sit down (all of you)",
+          "Well done (polite, or all)",
+          "Be quiet (all of you)",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Bravo (poli, ou à tous)",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Bravo (poli, ou à tous)",
+          "Taisez-vous",
+          "Écoutez"
+        ],
+        "explain": "\"Mwachita bwino\" = you did well.",
+        "explainFr": "« Mwachita bwino » = vous avez bien fait."
+      },
+      {
+        "id": "ny-k3b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Wachita bwino\" mean?",
+        "questionFr": "Que veut dire « Wachita bwino » ?",
+        "correctAnswer": "Well done (to a friend)",
+        "options": [
+          "Well done (to a friend)",
+          "Listen (all of you)",
+          "Stand up (all of you)",
+          "Sit down (all of you)"
+        ],
+        "correctAnswerFr": "Bravo (à un ami)",
+        "optionsFr": [
+          "Bravo (à un ami)",
+          "Écoutez",
+          "Levez-vous",
+          "Asseyez-vous"
+        ],
+        "explain": "\"Wachita bwino\" = Well done (to a friend).",
+        "explainFr": "« Wachita bwino » = Bravo (à un ami)."
+      },
+      {
+        "id": "ny-k3b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Khalani pansi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Khalani pansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Sit down, everyone.",
+        "explainFr": "Asseyez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Khalani pansi.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "ny-k3b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Taisez-vous » en chichewa ?",
+        "correctAnswer": "Khalani chete",
+        "options": [
+          "Mwachita bwino",
+          "Tamverani",
+          "Khalani pansi",
+          "Khalani chete"
+        ],
+        "explain": "\"Chete\" = quiet, silent.",
+        "explainFr": "« Chete » = silencieux."
+      },
+      {
+        "id": "ny-k3b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Écoutez » en chichewa ?",
+        "correctAnswer": "Tamverani",
+        "options": [
+          "Mwachita bwino",
+          "Tamverani",
+          "Khalani pansi",
+          "Wachita bwino"
+        ],
+        "explain": "\"-ni\" at the end = all of you, or polite: tamverani = listen, everyone.",
+        "explainFr": "« -ni » à la fin = vous tous, ou poli : tamverani = écoutez."
+      },
+      {
+        "id": "ny-k3b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done (to a friend)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bravo (à un ami) » en chichewa ?",
+        "correctAnswer": "Wachita bwino",
+        "options": [
+          "Tamverani",
+          "Mwachita bwino",
+          "Wachita bwino",
+          "Khalani pansi"
+        ],
+        "explain": "\"Wachita bwino\" = Well done (to a friend).",
+        "explainFr": "« Wachita bwino » = Bravo (à un ami)."
+      },
+      {
+        "id": "ny-k3b2-q13",
+        "type": "multiple-choice",
+        "question": "You answer well. The teacher says \"Mwachita bwino!\" What do you answer?",
+        "questionFr": "Tu réponds bien. L'enseignant dit « Mwachita bwino ! » Que réponds-tu ?",
+        "correctAnswer": "Zikomo, aphunzitsi",
+        "options": [
+          "Zikomo, aphunzitsi",
+          "Mwachita bwino",
+          "Ayi",
+          "Pepani"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mwachita bwino!",
+          "wave": true,
+          "reply": "Zikomo, aphunzitsi!"
+        }
+      },
+      {
+        "id": "ny-k3b2-q14",
+        "type": "type-answer",
+        "question": "Type \"Stand up (all of you)\" in Chichewa",
+        "questionFr": "Écris « Levez-vous » en chichewa",
+        "correctAnswer": "Imirirani",
+        "explain": "\"Imirirani\" = Stand up (all of you).",
+        "explainFr": "« Imirirani » = Levez-vous."
+      },
+      {
+        "id": "ny-k3b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (all of you)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en chichewa ?",
+        "correctAnswer": "Khalani pansi",
+        "options": [
+          "Khalani pansi",
+          "Imirirani",
+          "Tamverani",
+          "Mwachita bwino"
+        ],
+        "explain": "\"Khalani pansi\" = Sit down (all of you).",
+        "explainFr": "« Khalani pansi » = Asseyez-vous."
+      },
+      {
+        "id": "ny-k3b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done (polite, or all)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Bravo (poli, ou à tous) » en chichewa ?",
+        "correctAnswer": "Mwachita bwino",
+        "options": [
+          "Imirirani",
+          "Khalani chete",
+          "Mwachita bwino",
+          "Wachita bwino"
+        ],
+        "explain": "\"Mwachita bwino\" = you did well.",
+        "explainFr": "« Mwachita bwino » = vous avez bien fait."
+      },
+      {
+        "id": "ny-k3b2-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Tamverani! Loza bolodi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Tamverani! Loza bolodi. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "Listen, and point at the board.",
+        "explainFr": "Écoutez, et montre le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Tamverani! Loza bolodi."
+        }
+      },
+      {
+        "id": "ny-k3b2-q18",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Chichewa",
+        "questionFr": "Écris « Taisez-vous » en chichewa",
+        "correctAnswer": "Khalani chete",
+        "explain": "\"Chete\" = quiet, silent.",
+        "explainFr": "« Chete » = silencieux."
+      },
+      {
+        "id": "ny-k3b2-q19",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Chichewa",
+        "questionFr": "Écris « Écoutez » en chichewa",
+        "correctAnswer": "Tamverani",
+        "explain": "\"-ni\" at the end = all of you, or polite: tamverani = listen, everyone.",
+        "explainFr": "« -ni » à la fin = vous tous, ou poli : tamverani = écoutez."
+      },
+      {
+        "id": "ny-k3b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up (all of you)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Levez-vous » en chichewa ?",
+        "correctAnswer": "Imirirani",
+        "options": [
+          "Khalani chete",
+          "Mwachita bwino",
+          "Wachita bwino",
+          "Imirirani"
+        ],
+        "explain": "\"Imirirani\" = Stand up (all of you).",
+        "explainFr": "« Imirirani » = Levez-vous."
+      }
+    ]
+  },
+  {
+    "id": "ny-k3b-3",
+    "stageId": "chichewa-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Sindikudziwa: when you do not know",
+    "titleFr": "Sindikudziwa : quand tu ne sais pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Sindikudziwa\" mean?",
+        "questionFr": "Que veut dire « Sindikudziwa » ?",
+        "correctAnswer": "I don't know",
+        "options": [
+          "I know",
+          "Gently, slowly",
+          "I don't know",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Je ne sais pas",
+        "optionsFr": [
+          "Je sais",
+          "Doucement",
+          "Je ne sais pas",
+          "Répétez"
+        ],
+        "explain": "\"Ndikudziwa\" = I know; \"sindikudziwa\" = I do not know (si- at the start).",
+        "explainFr": "« Ndikudziwa » = je sais ; « sindikudziwa » = je ne sais pas (si- au début)."
+      },
+      {
+        "id": "ny-k3b3-q2",
+        "type": "multiple-choice",
+        "question": "The teacher asks a hard question. You have no idea. What do you say?",
+        "questionFr": "L'enseignant pose une question difficile. Tu n'en sais rien. Que dis-tu ?",
+        "correctAnswer": "Sindikudziwa",
+        "options": [
+          "Sindikudziwa",
+          "Ndikudziwa",
+          "Mwachita bwino",
+          "Zikomo"
+        ]
+      },
+      {
+        "id": "ny-k3b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndikudziwa\" mean?",
+        "questionFr": "Que veut dire « Ndikudziwa » ?",
+        "correctAnswer": "I know",
+        "options": [
+          "Gently, slowly",
+          "I know",
+          "I don't know",
+          "I have a question"
+        ],
+        "correctAnswerFr": "Je sais",
+        "optionsFr": [
+          "Doucement",
+          "Je sais",
+          "Je ne sais pas",
+          "J'ai une question"
+        ],
+        "explain": "\"Ndikudziwa\" = I know.",
+        "explainFr": "« Ndikudziwa » = Je sais."
+      },
+      {
+        "id": "ny-k3b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Sindikumva\" mean?",
+        "questionFr": "Que veut dire « Sindikumva » ?",
+        "correctAnswer": "I do not understand",
+        "options": [
+          "Say it again",
+          "Gently, slowly",
+          "I do not understand",
+          "I have a question"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Répétez",
+          "Doucement",
+          "Je ne comprends pas",
+          "J'ai une question"
+        ],
+        "explain": "\"Sindikumva\" = I do not understand.",
+        "explainFr": "« Sindikumva » = Je ne comprends pas."
+      },
+      {
+        "id": "ny-k3b3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ndili ndi funso\" mean?",
+        "questionFr": "Que veut dire « Ndili ndi funso » ?",
+        "correctAnswer": "I have a question",
+        "options": [
+          "I do not understand",
+          "Gently, slowly",
+          "I have a question",
+          "I don't know"
+        ],
+        "correctAnswerFr": "J'ai une question",
+        "optionsFr": [
+          "Je ne comprends pas",
+          "Doucement",
+          "J'ai une question",
+          "Je ne sais pas"
+        ],
+        "explain": "\"Funso\" = a question.",
+        "explainFr": "« Funso » = une question."
+      },
+      {
+        "id": "ny-k3b3-q6",
+        "type": "multiple-choice",
+        "question": "You put up your hand to ask something. What do you say?",
+        "questionFr": "Tu lèves la main pour demander quelque chose. Que dis-tu ?",
+        "correctAnswer": "Aphunzitsi, ndili ndi funso",
+        "options": [
+          "Aphunzitsi, ndili ndi funso",
+          "Aphunzitsi, pitani bwino",
+          "Aphunzitsi, tsalani bwino",
+          "Aphunzitsi, landirani"
+        ]
+      },
+      {
+        "id": "ny-k3b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bwerezani\" mean?",
+        "questionFr": "Que veut dire « Bwerezani » ?",
+        "correctAnswer": "Say it again",
+        "options": [
+          "I don't know",
+          "I have a question",
+          "I know",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Répétez",
+        "optionsFr": [
+          "Je ne sais pas",
+          "J'ai une question",
+          "Je sais",
+          "Répétez"
+        ],
+        "explain": "\"Bwerezani\" = Say it again.",
+        "explainFr": "« Bwerezani » = Répétez."
+      },
+      {
+        "id": "ny-k3b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mofatsa\" mean?",
+        "questionFr": "Que veut dire « Mofatsa » ?",
+        "correctAnswer": "Gently, slowly",
+        "options": [
+          "I don't know",
+          "I do not understand",
+          "Say it again",
+          "Gently, slowly"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Je ne comprends pas",
+          "Répétez",
+          "Doucement"
+        ],
+        "explain": "\"Mofatsa\" = Gently, slowly.",
+        "explainFr": "« Mofatsa » = Doucement."
+      },
+      {
+        "id": "ny-k3b3-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I do not understand\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en chichewa ?",
+        "correctAnswer": "Sindikumva",
+        "options": [
+          "Mofatsa",
+          "Sindikumva",
+          "Ndikudziwa",
+          "Bwerezani"
+        ],
+        "explain": "\"Sindikumva\" = I do not understand.",
+        "explainFr": "« Sindikumva » = Je ne comprends pas."
+      },
+      {
+        "id": "ny-k3b3-q10",
+        "type": "multiple-choice",
+        "question": "The teacher speaks too fast. What do you say?",
+        "questionFr": "L'enseignant parle trop vite. Que dis-tu ?",
+        "correctAnswer": "Chonde, bwerezani mofatsa",
+        "options": [
+          "Chonde, bwerezani mofatsa",
+          "Sindikudziwa",
+          "Mwachita bwino",
+          "Khalani chete"
+        ]
+      },
+      {
+        "id": "ny-k3b3-q11",
+        "type": "type-answer",
+        "question": "Type \"I know\" in Chichewa",
+        "questionFr": "Écris « Je sais » en chichewa",
+        "correctAnswer": "Ndikudziwa",
+        "explain": "\"Ndikudziwa\" = I know.",
+        "explainFr": "« Ndikudziwa » = Je sais."
+      },
+      {
+        "id": "ny-k3b3-q12",
+        "type": "type-answer",
+        "question": "Type \"I do not understand\" in Chichewa",
+        "questionFr": "Écris « Je ne comprends pas » en chichewa",
+        "correctAnswer": "Sindikumva",
+        "explain": "\"Sindikumva\" = I do not understand.",
+        "explainFr": "« Sindikumva » = Je ne comprends pas."
+      },
+      {
+        "id": "ny-k3b3-q13",
+        "type": "type-answer",
+        "question": "Type \"I don't know\" in Chichewa",
+        "questionFr": "Écris « Je ne sais pas » en chichewa",
+        "correctAnswer": "Sindikudziwa",
+        "explain": "\"Ndikudziwa\" = I know; \"sindikudziwa\" = I do not know (si- at the start).",
+        "explainFr": "« Ndikudziwa » = je sais ; « sindikudziwa » = je ne sais pas (si- au début)."
+      },
+      {
+        "id": "ny-k3b3-q14",
+        "type": "type-answer",
+        "question": "Tell the teacher you do not understand.",
+        "questionFr": "Dis à l'enseignant que tu ne comprends pas.",
+        "correctAnswer": "Sindikumva"
+      },
+      {
+        "id": "ny-k3b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't know\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je ne sais pas » en chichewa ?",
+        "correctAnswer": "Sindikudziwa",
+        "options": [
+          "Sindikudziwa",
+          "Sindikumva",
+          "Ndikudziwa",
+          "Mofatsa"
+        ],
+        "explain": "\"Ndikudziwa\" = I know; \"sindikudziwa\" = I do not know (si- at the start).",
+        "explainFr": "« Ndikudziwa » = je sais ; « sindikudziwa » = je ne sais pas (si- au début)."
+      },
+      {
+        "id": "ny-k3b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je sais » en chichewa ?",
+        "correctAnswer": "Ndikudziwa",
+        "options": [
+          "Sindikudziwa",
+          "Ndikudziwa",
+          "Bwerezani",
+          "Sindikumva"
+        ],
+        "explain": "\"Ndikudziwa\" = I know.",
+        "explainFr": "« Ndikudziwa » = Je sais."
+      },
+      {
+        "id": "ny-k3b3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Say it again\" in Chichewa?",
+        "questionFr": "Comment dit-on « Répétez » en chichewa ?",
+        "correctAnswer": "Bwerezani",
+        "options": [
+          "Mofatsa",
+          "Sindikumva",
+          "Bwerezani",
+          "Sindikudziwa"
+        ],
+        "explain": "\"Bwerezani\" = Say it again.",
+        "explainFr": "« Bwerezani » = Répétez."
+      },
+      {
+        "id": "ny-k3b3-q18",
+        "type": "multiple-choice",
+        "question": "Now you know the answer. What do you say?",
+        "questionFr": "Maintenant tu connais la réponse. Que dis-tu ?",
+        "correctAnswer": "Ndikudziwa",
+        "options": [
+          "Ndikudziwa",
+          "Sindikudziwa",
+          "Sindikumva",
+          "Bwerezani"
+        ]
+      },
+      {
+        "id": "ny-k3b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have a question\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'ai une question » en chichewa ?",
+        "correctAnswer": "Ndili ndi funso",
+        "options": [
+          "Ndili ndi funso",
+          "Sindikudziwa",
+          "Sindikumva",
+          "Ndikudziwa"
+        ],
+        "explain": "\"Funso\" = a question.",
+        "explainFr": "« Funso » = une question."
+      },
+      {
+        "id": "ny-k3b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gently, slowly\" in Chichewa?",
+        "questionFr": "Comment dit-on « Doucement » en chichewa ?",
+        "correctAnswer": "Mofatsa",
+        "options": [
+          "Sindikudziwa",
+          "Bwerezani",
+          "Sindikumva",
+          "Mofatsa"
+        ],
+        "explain": "\"Mofatsa\" = Gently, slowly.",
+        "explainFr": "« Mofatsa » = Doucement."
+      }
+    ]
+  },
+  {
+    "id": "ny-k3b-4",
+    "stageId": "chichewa-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Muli ndi pensulo? School things",
+    "titleFr": "Muli ndi pensulo ? Les affaires d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3b4-q1",
+        "type": "multiple-choice",
+        "question": "Kondwani: \"Muli ndi pensulo?\" What does he ask?",
+        "questionFr": "Kondwani : « Muli ndi pensulo ? » Que demande-t-il ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Do you have a pencil?",
+          "Is this your book?",
+          "Where is the school?",
+          "Are you hungry?"
+        ],
+        "correctAnswerFr": "As-tu un crayon ?",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "C'est ton livre ?",
+          "Où est l'école ?",
+          "As-tu faim ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Muli ndi pensulo?",
+          "reply": "Inde, ndili nayo!"
+        }
+      },
+      {
+        "id": "ny-k3b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Muli ndi pensulo?\" mean?",
+        "questionFr": "Que veut dire « Muli ndi pensulo? » ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Do you have a pencil?",
+          "Table, desk",
+          "I don't have it",
+          "Lend me (polite)"
+        ],
+        "correctAnswerFr": "Avez-vous un crayon ?",
+        "optionsFr": [
+          "Avez-vous un crayon ?",
+          "Table, bureau",
+          "Je n'en ai pas",
+          "Prêtez-moi"
+        ],
+        "explain": "\"Muli ndi\" = you have; the voice going up makes it a question.",
+        "explainFr": "« Muli ndi » = vous avez ; la voix qui monte en fait une question."
+      },
+      {
+        "id": "ny-k3b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndili nayo\" mean?",
+        "questionFr": "Que veut dire « Ndili nayo » ?",
+        "correctAnswer": "I have it",
+        "options": [
+          "Table, desk",
+          "Lend me (polite)",
+          "Do you have a pencil?",
+          "I have it"
+        ],
+        "correctAnswerFr": "Je l'ai",
+        "optionsFr": [
+          "Table, bureau",
+          "Prêtez-moi",
+          "Avez-vous un crayon ?",
+          "Je l'ai"
+        ],
+        "explain": "\"Ndili nayo\" = I have it.",
+        "explainFr": "« Ndili nayo » = Je l'ai."
+      },
+      {
+        "id": "ny-k3b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndilibe\" mean?",
+        "questionFr": "Que veut dire « Ndilibe » ?",
+        "correctAnswer": "I don't have it",
+        "options": [
+          "Lend me (polite)",
+          "I have it",
+          "I don't have it",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Je n'en ai pas",
+        "optionsFr": [
+          "Prêtez-moi",
+          "Je l'ai",
+          "Je n'en ai pas",
+          "Table, bureau"
+        ],
+        "explain": "\"Ndilibe\" = I don't have it.",
+        "explainFr": "« Ndilibe » = Je n'en ai pas."
+      },
+      {
+        "id": "ny-k3b4-q5",
+        "type": "multiple-choice",
+        "question": "You have no pencil. What do you answer?",
+        "questionFr": "Tu n'as pas de crayon. Que réponds-tu ?",
+        "correctAnswer": "Ayi, ndilibe",
+        "options": [
+          "Ayi, ndilibe",
+          "Inde, ndili nayo",
+          "Ndikudziwa",
+          "Mwachita bwino"
+        ]
+      },
+      {
+        "id": "ny-k3b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndibwerekeni\" mean?",
+        "questionFr": "Que veut dire « Ndibwerekeni » ?",
+        "correctAnswer": "Lend me (polite)",
+        "options": [
+          "Lend me (polite)",
+          "Table, desk",
+          "Do you have a pencil?",
+          "I have it"
+        ],
+        "correctAnswerFr": "Prêtez-moi",
+        "optionsFr": [
+          "Prêtez-moi",
+          "Table, bureau",
+          "Avez-vous un crayon ?",
+          "Je l'ai"
+        ],
+        "explain": "\"Ndibwerekeni\" = Lend me (polite).",
+        "explainFr": "« Ndibwerekeni » = Prêtez-moi."
+      },
+      {
+        "id": "ny-k3b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tebulo\" mean?",
+        "questionFr": "Que veut dire « Tebulo » ?",
+        "correctAnswer": "Table, desk",
+        "options": [
+          "Do you have a pencil?",
+          "Break time",
+          "Table, desk",
+          "I have it"
+        ],
+        "correctAnswerFr": "Table, bureau",
+        "optionsFr": [
+          "Avez-vous un crayon ?",
+          "La récréation",
+          "Table, bureau",
+          "Je l'ai"
+        ],
+        "explain": "\"Tebulo\" = Table, desk.",
+        "explainFr": "« Tebulo » = Table, bureau."
+      },
+      {
+        "id": "ny-k3b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nthawi yopuma\" mean?",
+        "questionFr": "Que veut dire « Nthawi yopuma » ?",
+        "correctAnswer": "Break time",
+        "options": [
+          "I have it",
+          "I don't have it",
+          "Table, desk",
+          "Break time"
+        ],
+        "correctAnswerFr": "La récréation",
+        "optionsFr": [
+          "Je l'ai",
+          "Je n'en ai pas",
+          "Table, bureau",
+          "La récréation"
+        ],
+        "explain": "\"Nthawi\" = time, \"yopuma\" = of resting.",
+        "explainFr": "« Nthawi » = temps, « yopuma » = de repos."
+      },
+      {
+        "id": "ny-k3b4-q9",
+        "type": "multiple-choice",
+        "question": "Chikondi: \"Ndibwerekeni pensulo yanu.\" What does she want?",
+        "questionFr": "Chikondi : « Ndibwerekeni pensulo yanu. » Que veut-elle ?",
+        "correctAnswer": "To borrow your pencil",
+        "options": [
+          "To borrow your pencil",
+          "To buy your book",
+          "To sit at your desk",
+          "To go home"
+        ],
+        "correctAnswerFr": "Emprunter ton crayon",
+        "optionsFr": [
+          "Emprunter ton crayon",
+          "Acheter ton livre",
+          "S'asseoir à ton bureau",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "ny-k3b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lend me (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Prêtez-moi » en chichewa ?",
+        "correctAnswer": "Ndibwerekeni",
+        "options": [
+          "Muli ndi pensulo?",
+          "Ndilibe",
+          "Tebulo",
+          "Ndibwerekeni"
+        ],
+        "explain": "\"Ndibwerekeni\" = Lend me (polite).",
+        "explainFr": "« Ndibwerekeni » = Prêtez-moi."
+      },
+      {
+        "id": "ny-k3b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you have a pencil?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Avez-vous un crayon ? » en chichewa ?",
+        "correctAnswer": "Muli ndi pensulo?",
+        "options": [
+          "Muli ndi pensulo?",
+          "Ndili nayo",
+          "Nthawi yopuma",
+          "Ndibwerekeni"
+        ],
+        "explain": "\"Muli ndi\" = you have; the voice going up makes it a question.",
+        "explainFr": "« Muli ndi » = vous avez ; la voix qui monte en fait une question."
+      },
+      {
+        "id": "ny-k3b4-q12",
+        "type": "type-answer",
+        "question": "Type \"I have it\" in Chichewa",
+        "questionFr": "Écris « Je l'ai » en chichewa",
+        "correctAnswer": "Ndili nayo",
+        "explain": "\"Ndili nayo\" = I have it.",
+        "explainFr": "« Ndili nayo » = Je l'ai."
+      },
+      {
+        "id": "ny-k3b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Nthawi yopuma! Tenga chikwama chako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Nthawi yopuma! Tenga chikwama chako. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time has come: take your bag.",
+        "explainFr": "C'est la récréation : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Nthawi yopuma! Tenga chikwama chako."
+        }
+      },
+      {
+        "id": "ny-k3b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have it\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je l'ai » en chichewa ?",
+        "correctAnswer": "Ndili nayo",
+        "options": [
+          "Ndili nayo",
+          "Muli ndi pensulo?",
+          "Nthawi yopuma",
+          "Ndilibe"
+        ],
+        "explain": "\"Ndili nayo\" = I have it.",
+        "explainFr": "« Ndili nayo » = Je l'ai."
+      },
+      {
+        "id": "ny-k3b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Break time\" in Chichewa?",
+        "questionFr": "Comment dit-on « La récréation » en chichewa ?",
+        "correctAnswer": "Nthawi yopuma",
+        "options": [
+          "Ndili nayo",
+          "Nthawi yopuma",
+          "Ndilibe",
+          "Muli ndi pensulo?"
+        ],
+        "explain": "\"Nthawi\" = time, \"yopuma\" = of resting.",
+        "explainFr": "« Nthawi » = temps, « yopuma » = de repos."
+      },
+      {
+        "id": "ny-k3b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table, desk\" in Chichewa?",
+        "questionFr": "Comment dit-on « Table, bureau » en chichewa ?",
+        "correctAnswer": "Tebulo",
+        "options": [
+          "Nthawi yopuma",
+          "Ndili nayo",
+          "Ndibwerekeni",
+          "Tebulo"
+        ],
+        "explain": "\"Tebulo\" = Table, desk.",
+        "explainFr": "« Tebulo » = Table, bureau."
+      },
+      {
+        "id": "ny-k3b4-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Chonde, fufuta bolodi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Chonde, fufuta bolodi. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Wipe the board, please.",
+        "explainFr": "Efface le tableau, s'il te plaît.",
+        "act": {
+          "scene": "school",
+          "line": "Chonde, fufuta bolodi."
+        }
+      },
+      {
+        "id": "ny-k3b4-q18",
+        "type": "type-answer",
+        "question": "Type \"I don't have it\" in Chichewa",
+        "questionFr": "Écris « Je n'en ai pas » en chichewa",
+        "correctAnswer": "Ndilibe",
+        "explain": "\"Ndilibe\" = I don't have it.",
+        "explainFr": "« Ndilibe » = Je n'en ai pas."
+      },
+      {
+        "id": "ny-k3b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have it\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je n'en ai pas » en chichewa ?",
+        "correctAnswer": "Ndilibe",
+        "options": [
+          "Ndili nayo",
+          "Tebulo",
+          "Muli ndi pensulo?",
+          "Ndilibe"
+        ],
+        "explain": "\"Ndilibe\" = I don't have it.",
+        "explainFr": "« Ndilibe » = Je n'en ai pas."
+      },
+      {
+        "id": "ny-k3b4-q20",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pencil?\" in Chichewa",
+        "questionFr": "Écris « Avez-vous un crayon ? » en chichewa",
+        "correctAnswer": "Muli ndi pensulo",
+        "explain": "\"Muli ndi\" = you have; the voice going up makes it a question.",
+        "explainFr": "« Muli ndi » = vous avez ; la voix qui monte en fait une question."
+      }
+    ]
+  },
+  {
+    "id": "ny-k3b-5",
+    "stageId": "chichewa-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the classroom chest",
+    "titleFr": "Révision : le coffre de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3b5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (all of you)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en chichewa ?",
+        "correctAnswer": "Khalani pansi",
+        "options": [
+          "Khalani pansi",
+          "Imirirani",
+          "Tamverani",
+          "Mwachita bwino"
+        ],
+        "explain": "\"Khalani pansi\" = Sit down (all of you).",
+        "explainFr": "« Khalani pansi » = Asseyez-vous."
+      },
+      {
+        "id": "ny-k3b5-q2",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"Khalani chete!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « Khalani chete ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "ny-k3b5-q3",
+        "type": "multiple-choice",
+        "question": "You put up your hand to ask something. What do you say?",
+        "questionFr": "Tu lèves la main pour demander quelque chose. Que dis-tu ?",
+        "correctAnswer": "Aphunzitsi, ndili ndi funso",
+        "options": [
+          "Aphunzitsi, ndili ndi funso",
+          "Aphunzitsi, pitani bwino",
+          "Aphunzitsi, tsalani bwino",
+          "Aphunzitsi, landirani"
+        ]
+      },
+      {
+        "id": "ny-k3b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Khalani chete\" mean?",
+        "questionFr": "Que veut dire « Khalani chete » ?",
+        "correctAnswer": "Be quiet (all of you)",
+        "options": [
+          "Stand up (all of you)",
+          "Be quiet (all of you)",
+          "Well done (polite, or all)",
+          "Sit down (all of you)"
+        ],
+        "correctAnswerFr": "Taisez-vous",
+        "optionsFr": [
+          "Levez-vous",
+          "Taisez-vous",
+          "Bravo (poli, ou à tous)",
+          "Asseyez-vous"
+        ],
+        "explain": "\"Chete\" = quiet, silent.",
+        "explainFr": "« Chete » = silencieux."
+      },
+      {
+        "id": "ny-k3b5-q5",
+        "type": "type-answer",
+        "question": "Type \"I know\" in Chichewa",
+        "questionFr": "Écris « Je sais » en chichewa",
+        "correctAnswer": "Ndikudziwa",
+        "explain": "\"Ndikudziwa\" = I know.",
+        "explainFr": "« Ndikudziwa » = Je sais."
+      },
+      {
+        "id": "ny-k3b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Muli ndi pensulo?\" mean?",
+        "questionFr": "Que veut dire « Muli ndi pensulo? » ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Do you have a pencil?",
+          "Table, desk",
+          "I don't have it",
+          "Lend me (polite)"
+        ],
+        "correctAnswerFr": "Avez-vous un crayon ?",
+        "optionsFr": [
+          "Avez-vous un crayon ?",
+          "Table, bureau",
+          "Je n'en ai pas",
+          "Prêtez-moi"
+        ],
+        "explain": "\"Muli ndi\" = you have; the voice going up makes it a question.",
+        "explainFr": "« Muli ndi » = vous avez ; la voix qui monte en fait une question."
+      },
+      {
+        "id": "ny-k3b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ndikudziwa\" mean?",
+        "questionFr": "Que veut dire « Ndikudziwa » ?",
+        "correctAnswer": "I know",
+        "options": [
+          "Gently, slowly",
+          "I know",
+          "I don't know",
+          "I have a question"
+        ],
+        "correctAnswerFr": "Je sais",
+        "optionsFr": [
+          "Doucement",
+          "Je sais",
+          "Je ne sais pas",
+          "J'ai une question"
+        ],
+        "explain": "\"Ndikudziwa\" = I know.",
+        "explainFr": "« Ndikudziwa » = Je sais."
+      },
+      {
+        "id": "ny-k3b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tamverani\" mean?",
+        "questionFr": "Que veut dire « Tamverani » ?",
+        "correctAnswer": "Listen (all of you)",
+        "options": [
+          "Be quiet (all of you)",
+          "Well done (to a friend)",
+          "Listen (all of you)",
+          "Stand up (all of you)"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Taisez-vous",
+          "Bravo (à un ami)",
+          "Écoutez",
+          "Levez-vous"
+        ],
+        "explain": "\"-ni\" at the end = all of you, or polite: tamverani = listen, everyone.",
+        "explainFr": "« -ni » à la fin = vous tous, ou poli : tamverani = écoutez."
+      },
+      {
+        "id": "ny-k3b5-q9",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Nthawi yopuma! Tenga chikwama chako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Nthawi yopuma! Tenga chikwama chako. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time has come: take your bag.",
+        "explainFr": "C'est la récréation : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Nthawi yopuma! Tenga chikwama chako."
+        }
+      },
+      {
+        "id": "ny-k3b5-q10",
+        "type": "multiple-choice",
+        "question": "The teacher speaks too fast. What do you say?",
+        "questionFr": "L'enseignant parle trop vite. Que dis-tu ?",
+        "correctAnswer": "Chonde, bwerezani mofatsa",
+        "options": [
+          "Chonde, bwerezani mofatsa",
+          "Sindikudziwa",
+          "Mwachita bwino",
+          "Khalani chete"
+        ]
+      },
+      {
+        "id": "ny-k3b5-q11",
+        "type": "multiple-choice",
+        "question": "You need something to write with. What do you ask for?",
+        "questionFr": "Il te faut de quoi écrire. Que demandes-tu ?",
+        "correctAnswer": "Pensulo",
+        "options": [
+          "Pensulo",
+          "Mpira",
+          "Nthochi",
+          "Nkhuni"
+        ]
+      },
+      {
+        "id": "ny-k3b5-q12",
+        "type": "type-answer",
+        "question": "Type \"I do not understand\" in Chichewa",
+        "questionFr": "Écris « Je ne comprends pas » en chichewa",
+        "correctAnswer": "Sindikumva",
+        "explain": "\"Sindikumva\" = I do not understand.",
+        "explainFr": "« Sindikumva » = Je ne comprends pas."
+      },
+      {
+        "id": "ny-k3b5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Ndibwerekeni\" mean?",
+        "questionFr": "Que veut dire « Ndibwerekeni » ?",
+        "correctAnswer": "Lend me (polite)",
+        "options": [
+          "Lend me (polite)",
+          "Table, desk",
+          "Do you have a pencil?",
+          "I have it"
+        ],
+        "correctAnswerFr": "Prêtez-moi",
+        "optionsFr": [
+          "Prêtez-moi",
+          "Table, bureau",
+          "Avez-vous un crayon ?",
+          "Je l'ai"
+        ],
+        "explain": "\"Ndibwerekeni\" = Lend me (polite).",
+        "explainFr": "« Ndibwerekeni » = Prêtez-moi."
+      },
+      {
+        "id": "ny-k3b5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have it\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je l'ai » en chichewa ?",
+        "correctAnswer": "Ndili nayo",
+        "options": [
+          "Ndili nayo",
+          "Muli ndi pensulo?",
+          "Nthawi yopuma",
+          "Ndilibe"
+        ],
+        "explain": "\"Ndili nayo\" = I have it.",
+        "explainFr": "« Ndili nayo » = Je l'ai."
+      },
+      {
+        "id": "ny-k3b5-q15",
+        "type": "type-answer",
+        "question": "Type \"To learn\" in Chichewa",
+        "questionFr": "Écris « Apprendre » en chichewa",
+        "correctAnswer": "Kuphunzira",
+        "explain": "\"Kuphunzira\" = To learn.",
+        "explainFr": "« Kuphunzira » = Apprendre."
+      },
+      {
+        "id": "ny-k3b5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Ndilibe\" mean?",
+        "questionFr": "Que veut dire « Ndilibe » ?",
+        "correctAnswer": "I don't have it",
+        "options": [
+          "Lend me (polite)",
+          "I have it",
+          "I don't have it",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Je n'en ai pas",
+        "optionsFr": [
+          "Prêtez-moi",
+          "Je l'ai",
+          "Je n'en ai pas",
+          "Table, bureau"
+        ],
+        "explain": "\"Ndilibe\" = I don't have it.",
+        "explainFr": "« Ndilibe » = Je n'en ai pas."
+      },
+      {
+        "id": "ny-k3b5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Kalata\" mean?",
+        "questionFr": "Que veut dire « Kalata » ?",
+        "correctAnswer": "Letter",
+        "options": [
+          "Lesson",
+          "To write",
+          "To learn",
+          "Letter"
+        ],
+        "correctAnswerFr": "Lettre",
+        "optionsFr": [
+          "Leçon",
+          "Écrire",
+          "Apprendre",
+          "Lettre"
+        ],
+        "explain": "\"Kalata\" = Letter.",
+        "explainFr": "« Kalata » = Lettre."
+      },
+      {
+        "id": "ny-k3b5-q18",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Khalani pansi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Khalani pansi. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Sit down, everyone.",
+        "explainFr": "Asseyez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Khalani pansi.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "ny-k3b5-q19",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Tsegula buku lako, werenga.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Tsegula buku lako, werenga. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book and read.",
+        "explainFr": "Ouvre ton livre et lis.",
+        "act": {
+          "scene": "school",
+          "line": "Tsegula buku lako, werenga."
+        }
+      },
+      {
+        "id": "ny-k3b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Kuwerenga\" mean?",
+        "questionFr": "Que veut dire « Kuwerenga » ?",
+        "correctAnswer": "To read, to count",
+        "options": [
+          "Pencil",
+          "Lesson",
+          "To read, to count",
+          "To learn"
+        ],
+        "correctAnswerFr": "Lire, compter",
+        "optionsFr": [
+          "Crayon",
+          "Leçon",
+          "Lire, compter",
+          "Apprendre"
+        ],
+        "explain": "\"Kuwerenga\" = To read, to count.",
+        "explainFr": "« Kuwerenga » = Lire, compter."
+      }
+    ]
+  },
+  {
+    "id": "ny-k3b-6",
+    "stageId": "chichewa-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A school day",
+    "titleFr": "Une journée d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3b6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Tamverani! Imirirani!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Tamverani! Imirirani! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Listen: stand up!",
+        "explainFr": "Écoutez : levez-vous !",
+        "act": {
+          "scene": "school",
+          "line": "Tamverani! Imirirani!"
+        }
+      },
+      {
+        "id": "ny-k3b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Pensulo\" mean?",
+        "questionFr": "Que veut dire « Pensulo » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "Pencil",
+          "To write",
+          "Letter",
+          "Lesson"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Crayon",
+          "Écrire",
+          "Lettre",
+          "Leçon"
+        ],
+        "explain": "\"Pensulo\" = Pencil.",
+        "explainFr": "« Pensulo » = Crayon."
+      },
+      {
+        "id": "ny-k3b6-q3",
+        "type": "type-answer",
+        "question": "Type \"I don't have it\" in Chichewa",
+        "questionFr": "Écris « Je n'en ai pas » en chichewa",
+        "correctAnswer": "Ndilibe",
+        "explain": "\"Ndilibe\" = I don't have it.",
+        "explainFr": "« Ndilibe » = Je n'en ai pas."
+      },
+      {
+        "id": "ny-k3b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Khalani pansi, tsegulani mabuku.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Khalani pansi, tsegulani mabuku. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Sit and open your books.",
+        "explainFr": "Asseyez-vous et ouvrez vos livres.",
+        "act": {
+          "scene": "school",
+          "line": "Khalani pansi, tsegulani mabuku."
+        }
+      },
+      {
+        "id": "ny-k3b6-q5",
+        "type": "multiple-choice",
+        "question": "The teacher asks a hard question. You have no idea. What do you say?",
+        "questionFr": "L'enseignant pose une question difficile. Tu n'en sais rien. Que dis-tu ?",
+        "correctAnswer": "Sindikudziwa",
+        "options": [
+          "Sindikudziwa",
+          "Ndikudziwa",
+          "Mwachita bwino",
+          "Zikomo"
+        ]
+      },
+      {
+        "id": "ny-k3b6-q6",
+        "type": "multiple-choice",
+        "question": "Chikondi: \"Ndibwerekeni pensulo yanu.\" What does she want?",
+        "questionFr": "Chikondi : « Ndibwerekeni pensulo yanu. » Que veut-elle ?",
+        "correctAnswer": "To borrow your pencil",
+        "options": [
+          "To borrow your pencil",
+          "To buy your book",
+          "To sit at your desk",
+          "To go home"
+        ],
+        "correctAnswerFr": "Emprunter ton crayon",
+        "optionsFr": [
+          "Emprunter ton crayon",
+          "Acheter ton livre",
+          "S'asseoir à ton bureau",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "ny-k3b6-q7",
+        "type": "multiple-choice",
+        "question": "Chikondi has no pencil. What does she ask you?",
+        "questionFr": "Chikondi n'a pas de crayon. Que te demande-t-elle ?",
+        "correctAnswer": "Ndibwerekeni pensulo",
+        "options": [
+          "Ndibwerekeni pensulo",
+          "Khalani chete",
+          "Mwachita bwino",
+          "Sindikudziwa"
+        ]
+      },
+      {
+        "id": "ny-k3b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kulemba\" mean?",
+        "questionFr": "Que veut dire « Kulemba » ?",
+        "correctAnswer": "To write",
+        "options": [
+          "To read, to count",
+          "To learn",
+          "Lesson",
+          "To write"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Lire, compter",
+          "Apprendre",
+          "Leçon",
+          "Écrire"
+        ],
+        "explain": "\"Kulemba\" = To write.",
+        "explainFr": "« Kulemba » = Écrire."
+      },
+      {
+        "id": "ny-k3b6-q9",
+        "type": "multiple-choice",
+        "question": "You need something to write with. What do you ask for?",
+        "questionFr": "Il te faut de quoi écrire. Que demandes-tu ?",
+        "correctAnswer": "Pensulo",
+        "options": [
+          "Pensulo",
+          "Mpira",
+          "Nthochi",
+          "Nkhuni"
+        ]
+      },
+      {
+        "id": "ny-k3b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Lemba dzina lako pa bolodi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Lemba dzina lako pa bolodi. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Write your name on the board.",
+        "explainFr": "Écris ton nom au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Lemba dzina lako pa bolodi.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "ny-k3b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Mofatsa\" mean?",
+        "questionFr": "Que veut dire « Mofatsa » ?",
+        "correctAnswer": "Gently, slowly",
+        "options": [
+          "I don't know",
+          "I do not understand",
+          "Say it again",
+          "Gently, slowly"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Je ne comprends pas",
+          "Répétez",
+          "Doucement"
+        ],
+        "explain": "\"Mofatsa\" = Gently, slowly.",
+        "explainFr": "« Mofatsa » = Doucement."
+      },
+      {
+        "id": "ny-k3b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have a question\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'ai une question » en chichewa ?",
+        "correctAnswer": "Ndili ndi funso",
+        "options": [
+          "Ndili ndi funso",
+          "Sindikudziwa",
+          "Sindikumva",
+          "Ndikudziwa"
+        ],
+        "explain": "\"Funso\" = a question.",
+        "explainFr": "« Funso » = une question."
+      },
+      {
+        "id": "ny-k3b6-q13",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Mwachita bwino!\" You answer:",
+        "questionFr": "L'enseignant : « Mwachita bwino ! » Tu réponds :",
+        "correctAnswer": "Zikomo",
+        "options": [
+          "Zikomo",
+          "Mwachita bwino",
+          "Pepani",
+          "Ayi"
+        ]
+      },
+      {
+        "id": "ny-k3b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"To learn\" in Chichewa?",
+        "questionFr": "Comment dit-on « Apprendre » en chichewa ?",
+        "correctAnswer": "Kuphunzira",
+        "options": [
+          "Kuwerenga",
+          "Phunziro",
+          "Kulemba",
+          "Kuphunzira"
+        ],
+        "explain": "\"Kuphunzira\" = To learn.",
+        "explainFr": "« Kuphunzira » = Apprendre."
+      },
+      {
+        "id": "ny-k3b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ndili nayo\" mean?",
+        "questionFr": "Que veut dire « Ndili nayo » ?",
+        "correctAnswer": "I have it",
+        "options": [
+          "Table, desk",
+          "Lend me (polite)",
+          "Do you have a pencil?",
+          "I have it"
+        ],
+        "correctAnswerFr": "Je l'ai",
+        "optionsFr": [
+          "Table, bureau",
+          "Prêtez-moi",
+          "Avez-vous un crayon ?",
+          "Je l'ai"
+        ],
+        "explain": "\"Ndili nayo\" = I have it.",
+        "explainFr": "« Ndili nayo » = Je l'ai."
+      },
+      {
+        "id": "ny-k3b6-q16",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Nthawi yopuma! Tenga chikwama chako.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Nthawi yopuma! Tenga chikwama chako. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time: take your bag.",
+        "explainFr": "La récré : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Nthawi yopuma! Tenga chikwama chako."
+        }
+      },
+      {
+        "id": "ny-k3b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Phunziro\" mean?",
+        "questionFr": "Que veut dire « Phunziro » ?",
+        "correctAnswer": "Lesson",
+        "options": [
+          "Pencil",
+          "Letter",
+          "To learn",
+          "Lesson"
+        ],
+        "correctAnswerFr": "Leçon",
+        "optionsFr": [
+          "Crayon",
+          "Lettre",
+          "Apprendre",
+          "Leçon"
+        ],
+        "explain": "\"Phunziro\" = Lesson.",
+        "explainFr": "« Phunziro » = Leçon."
+      },
+      {
+        "id": "ny-k3b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Kuphunzira\" mean?",
+        "questionFr": "Que veut dire « Kuphunzira » ?",
+        "correctAnswer": "To learn",
+        "options": [
+          "To read, to count",
+          "To write",
+          "Lesson",
+          "To learn"
+        ],
+        "correctAnswerFr": "Apprendre",
+        "optionsFr": [
+          "Lire, compter",
+          "Écrire",
+          "Leçon",
+          "Apprendre"
+        ],
+        "explain": "\"Kuphunzira\" = To learn.",
+        "explainFr": "« Kuphunzira » = Apprendre."
+      },
+      {
+        "id": "ny-k3b6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Ndibwerekeni\" mean?",
+        "questionFr": "Que veut dire « Ndibwerekeni » ?",
+        "correctAnswer": "Lend me (polite)",
+        "options": [
+          "Lend me (polite)",
+          "Table, desk",
+          "Do you have a pencil?",
+          "I have it"
+        ],
+        "correctAnswerFr": "Prêtez-moi",
+        "optionsFr": [
+          "Prêtez-moi",
+          "Table, bureau",
+          "Avez-vous un crayon ?",
+          "Je l'ai"
+        ],
+        "explain": "\"Ndibwerekeni\" = Lend me (polite).",
+        "explainFr": "« Ndibwerekeni » = Prêtez-moi."
+      },
+      {
+        "id": "ny-k3b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Sindikudziwa\" mean?",
+        "questionFr": "Que veut dire « Sindikudziwa » ?",
+        "correctAnswer": "I don't know",
+        "options": [
+          "I know",
+          "Gently, slowly",
+          "I don't know",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Je ne sais pas",
+        "optionsFr": [
+          "Je sais",
+          "Doucement",
+          "Je ne sais pas",
+          "Répétez"
+        ],
+        "explain": "\"Ndikudziwa\" = I know; \"sindikudziwa\" = I do not know (si- at the start).",
+        "explainFr": "« Ndikudziwa » = je sais ; « sindikudziwa » = je ne sais pas (si- au début)."
+      }
+    ]
+  },
+  {
+    "id": "ny-k3b-7",
+    "stageId": "chichewa-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The classroom test",
+    "titleFr": "L'épreuve de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3b7-q1",
+        "type": "multiple-choice",
+        "question": "The classroom test. The teacher asks a word you do not know. Best answer?",
+        "questionFr": "L'épreuve de la classe. L'enseignant demande un mot que tu ne connais pas. Meilleure réponse ?",
+        "correctAnswer": "Sindikudziwa, chonde bwerezani",
+        "options": [
+          "Sindikudziwa, chonde bwerezani",
+          "Mwachita bwino",
+          "Khalani chete",
+          "Pitani bwino"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Denga ndi chiyani?"
+        }
+      },
+      {
+        "id": "ny-k3b7-m1",
+        "type": "type-answer",
+        "question": "Type \"I don't have it\" in Chichewa",
+        "questionFr": "Écris « Je n'en ai pas » en chichewa",
+        "correctAnswer": "Ndilibe",
+        "explain": "\"Ndilibe\" = I don't have it.",
+        "explainFr": "« Ndilibe » = Je n'en ai pas."
+      },
+      {
+        "id": "ny-k3b7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Tebulo\" mean?",
+        "questionFr": "Que veut dire « Tebulo » ?",
+        "correctAnswer": "Table, desk",
+        "options": [
+          "Do you have a pencil?",
+          "Break time",
+          "Table, desk",
+          "I have it"
+        ],
+        "correctAnswerFr": "Table, bureau",
+        "optionsFr": [
+          "Avez-vous un crayon ?",
+          "La récréation",
+          "Table, bureau",
+          "Je l'ai"
+        ],
+        "explain": "\"Tebulo\" = Table, desk.",
+        "explainFr": "« Tebulo » = Table, bureau."
+      },
+      {
+        "id": "ny-k3b7-m3",
+        "type": "multiple-choice",
+        "question": "The teacher speaks too fast. What do you say?",
+        "questionFr": "L'enseignant parle trop vite. Que dis-tu ?",
+        "correctAnswer": "Chonde, bwerezani mofatsa",
+        "options": [
+          "Chonde, bwerezani mofatsa",
+          "Sindikudziwa",
+          "Mwachita bwino",
+          "Khalani chete"
+        ]
+      },
+      {
+        "id": "ny-k3b7-m4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Tamverani! Imirirani!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Tamverani! Imirirani! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Listen: stand up!",
+        "explainFr": "Écoutez : levez-vous !",
+        "act": {
+          "scene": "school",
+          "line": "Tamverani! Imirirani!"
+        }
+      },
+      {
+        "id": "ny-k3b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Mwachita bwino\" mean?",
+        "questionFr": "Que veut dire « Mwachita bwino » ?",
+        "correctAnswer": "Well done (polite, or all)",
+        "options": [
+          "Sit down (all of you)",
+          "Well done (polite, or all)",
+          "Be quiet (all of you)",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Bravo (poli, ou à tous)",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Bravo (poli, ou à tous)",
+          "Taisez-vous",
+          "Écoutez"
+        ],
+        "explain": "\"Mwachita bwino\" = you did well.",
+        "explainFr": "« Mwachita bwino » = vous avez bien fait."
+      },
+      {
+        "id": "ny-k3b7-m6",
+        "type": "type-answer",
+        "question": "Type \"Stand up (all of you)\" in Chichewa",
+        "questionFr": "Écris « Levez-vous » en chichewa",
+        "correctAnswer": "Imirirani",
+        "explain": "\"Imirirani\" = Stand up (all of you).",
+        "explainFr": "« Imirirani » = Levez-vous."
+      },
+      {
+        "id": "ny-k3b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Khalani pansi\" mean?",
+        "questionFr": "Que veut dire « Khalani pansi » ?",
+        "correctAnswer": "Sit down (all of you)",
+        "options": [
+          "Sit down (all of you)",
+          "Well done (to a friend)",
+          "Well done (polite, or all)",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Bravo (à un ami)",
+          "Bravo (poli, ou à tous)",
+          "Écoutez"
+        ],
+        "explain": "\"Khalani pansi\" = Sit down (all of you).",
+        "explainFr": "« Khalani pansi » = Asseyez-vous."
+      },
+      {
+        "id": "ny-k3b7-m8",
+        "type": "type-answer",
+        "question": "Type \"To read, to count\" in Chichewa",
+        "questionFr": "Écris « Lire, compter » en chichewa",
+        "correctAnswer": "Kuwerenga",
+        "explain": "\"Kuwerenga\" = To read, to count.",
+        "explainFr": "« Kuwerenga » = Lire, compter."
+      },
+      {
+        "id": "ny-k3b7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Kalata\" mean?",
+        "questionFr": "Que veut dire « Kalata » ?",
+        "correctAnswer": "Letter",
+        "options": [
+          "Lesson",
+          "To write",
+          "To learn",
+          "Letter"
+        ],
+        "correctAnswerFr": "Lettre",
+        "optionsFr": [
+          "Leçon",
+          "Écrire",
+          "Apprendre",
+          "Lettre"
+        ],
+        "explain": "\"Kalata\" = Letter.",
+        "explainFr": "« Kalata » = Lettre."
+      },
+      {
+        "id": "ny-k3b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Chichewa?",
+        "questionFr": "Comment dit-on « Je sais » en chichewa ?",
+        "correctAnswer": "Ndikudziwa",
+        "options": [
+          "Sindikudziwa",
+          "Ndikudziwa",
+          "Bwerezani",
+          "Sindikumva"
+        ],
+        "explain": "\"Ndikudziwa\" = I know.",
+        "explainFr": "« Ndikudziwa » = Je sais."
+      },
+      {
+        "id": "ny-k3b7-m11",
+        "type": "multiple-choice",
+        "question": "Now you know the answer. What do you say?",
+        "questionFr": "Maintenant tu connais la réponse. Que dis-tu ?",
+        "correctAnswer": "Ndikudziwa",
+        "options": [
+          "Ndikudziwa",
+          "Sindikudziwa",
+          "Sindikumva",
+          "Bwerezani"
+        ]
+      },
+      {
+        "id": "ny-k3b7-m12",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Khalani pansi, tsegulani mabuku.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Khalani pansi, tsegulani mabuku. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Sit and open your books.",
+        "explainFr": "Asseyez-vous et ouvrez vos livres.",
+        "act": {
+          "scene": "school",
+          "line": "Khalani pansi, tsegulani mabuku."
+        }
+      },
+      {
+        "id": "ny-k3b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Taisez-vous » en chichewa ?",
+        "correctAnswer": "Khalani chete",
+        "options": [
+          "Mwachita bwino",
+          "Tamverani",
+          "Khalani pansi",
+          "Khalani chete"
+        ],
+        "explain": "\"Chete\" = quiet, silent.",
+        "explainFr": "« Chete » = silencieux."
+      },
+      {
+        "id": "ny-k3b7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Nthawi yopuma\" mean?",
+        "questionFr": "Que veut dire « Nthawi yopuma » ?",
+        "correctAnswer": "Break time",
+        "options": [
+          "I have it",
+          "I don't have it",
+          "Table, desk",
+          "Break time"
+        ],
+        "correctAnswerFr": "La récréation",
+        "optionsFr": [
+          "Je l'ai",
+          "Je n'en ai pas",
+          "Table, bureau",
+          "La récréation"
+        ],
+        "explain": "\"Nthawi\" = time, \"yopuma\" = of resting.",
+        "explainFr": "« Nthawi » = temps, « yopuma » = de repos."
+      },
+      {
+        "id": "ny-k3b7-m15",
+        "type": "multiple-choice",
+        "question": "The teacher says \"Werengani buku.\" What must you do?",
+        "questionFr": "L'enseignant dit « Werengani buku. » Que dois-tu faire ?",
+        "correctAnswer": "Read the book",
+        "options": [
+          "Read the book",
+          "Close the book",
+          "Write a letter",
+          "Go home"
+        ],
+        "correctAnswerFr": "Lire le livre",
+        "optionsFr": [
+          "Lire le livre",
+          "Fermer le livre",
+          "Écrire une lettre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "ny-k3b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Say it again\" in Chichewa?",
+        "questionFr": "Comment dit-on « Répétez » en chichewa ?",
+        "correctAnswer": "Bwerezani",
+        "options": [
+          "Mofatsa",
+          "Sindikumva",
+          "Bwerezani",
+          "Sindikudziwa"
+        ],
+        "explain": "\"Bwerezani\" = Say it again.",
+        "explainFr": "« Bwerezani » = Répétez."
+      },
+      {
+        "id": "ny-k3b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lend me (polite)\" in Chichewa?",
+        "questionFr": "Comment dit-on « Prêtez-moi » en chichewa ?",
+        "correctAnswer": "Ndibwerekeni",
+        "options": [
+          "Muli ndi pensulo?",
+          "Ndilibe",
+          "Tebulo",
+          "Ndibwerekeni"
+        ],
+        "explain": "\"Ndibwerekeni\" = Lend me (polite).",
+        "explainFr": "« Ndibwerekeni » = Prêtez-moi."
+      },
+      {
+        "id": "ny-k3b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Kuwerenga\" mean?",
+        "questionFr": "Que veut dire « Kuwerenga » ?",
+        "correctAnswer": "To read, to count",
+        "options": [
+          "Pencil",
+          "Lesson",
+          "To read, to count",
+          "To learn"
+        ],
+        "correctAnswerFr": "Lire, compter",
+        "optionsFr": [
+          "Crayon",
+          "Leçon",
+          "Lire, compter",
+          "Apprendre"
+        ],
+        "explain": "\"Kuwerenga\" = To read, to count.",
+        "explainFr": "« Kuwerenga » = Lire, compter."
+      },
+      {
+        "id": "ny-k3b7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher smiles: \"Mwaphunzira bwino!\" What does he say?",
+        "questionFr": "L'enseignant sourit : « Mwaphunzira bwino ! » Que dit-il ?",
+        "correctAnswer": "You learned well!",
+        "options": [
+          "You learned well!",
+          "You are late!",
+          "Go home!",
+          "Be quiet!"
+        ],
+        "correctAnswerFr": "Tu as bien appris !",
+        "optionsFr": [
+          "Tu as bien appris !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Tais-toi !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Mwaphunzira bwino!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "ny-k3c-1",
+    "stageId": "chichewa-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Khumi ndi imodzi: numbers 8-15",
+    "titleFr": "Khumi ndi imodzi : les nombres 8-15",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3c1-q1",
+        "type": "multiple-choice",
+        "question": "How is \"eleven\" made in Chichewa?",
+        "questionFr": "Comment se forme « onze » en chichewa ?",
+        "correctAnswer": "Ten and one: khumi ndi imodzi",
+        "options": [
+          "Ten and one: khumi ndi imodzi",
+          "Two fives",
+          "A new word",
+          "Twenty minus nine"
+        ],
+        "correctAnswerFr": "Dix et un : khumi ndi imodzi",
+        "optionsFr": [
+          "Dix et un : khumi ndi imodzi",
+          "Deux cinq",
+          "Un mot nouveau",
+          "Vingt moins neuf"
+        ]
+      },
+      {
+        "id": "ny-k3c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi ndi imodzi\" mean?",
+        "questionFr": "Que veut dire « Khumi ndi imodzi » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Fifteen",
+          "Fourteen",
+          "Eleven",
+          "Eight"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Quinze",
+          "Quatorze",
+          "Onze",
+          "Huit"
+        ],
+        "explain": "\"Khumi ndi imodzi\" = ten and one: eleven.",
+        "explainFr": "« Khumi ndi imodzi » = dix et un : onze."
+      },
+      {
+        "id": "ny-k3c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi ndi ziwiri\" mean?",
+        "questionFr": "Que veut dire « Khumi ndi ziwiri » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Fifteen",
+          "Twelve",
+          "Eleven",
+          "Fourteen"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Quinze",
+          "Douze",
+          "Onze",
+          "Quatorze"
+        ],
+        "explain": "\"Khumi ndi ziwiri\" = Twelve.",
+        "explainFr": "« Khumi ndi ziwiri » = Douze."
+      },
+      {
+        "id": "ny-k3c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi ndi zitatu\" mean?",
+        "questionFr": "Que veut dire « Khumi ndi zitatu » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Eleven",
+          "Eight",
+          "Thirteen",
+          "Fifteen"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Onze",
+          "Huit",
+          "Treize",
+          "Quinze"
+        ],
+        "explain": "\"Khumi ndi zitatu\" = Thirteen.",
+        "explainFr": "« Khumi ndi zitatu » = Treize."
+      },
+      {
+        "id": "ny-k3c1-q5",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Ndipatseni nthochi zisanu ndi zitatu.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Ndipatseni nthochi zisanu ndi zitatu. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Zisanu ndi zitatu\" = five and three: eight.",
+        "explainFr": "« Zisanu ndi zitatu » = cinq et trois : huit.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipatseni nthochi zisanu ndi zitatu.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ny-k3c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi ndi zinayi\" mean?",
+        "questionFr": "Que veut dire « Khumi ndi zinayi » ?",
+        "correctAnswer": "Fourteen",
+        "options": [
+          "Thirteen",
+          "Eight",
+          "Fourteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Quatorze",
+        "optionsFr": [
+          "Treize",
+          "Huit",
+          "Quatorze",
+          "Onze"
+        ],
+        "explain": "\"Khumi ndi zinayi\" = Fourteen.",
+        "explainFr": "« Khumi ndi zinayi » = Quatorze."
+      },
+      {
+        "id": "ny-k3c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi ndi zisanu\" mean?",
+        "questionFr": "Que veut dire « Khumi ndi zisanu » ?",
+        "correctAnswer": "Fifteen",
+        "options": [
+          "Fifteen",
+          "Twelve",
+          "Fourteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Quinze",
+        "optionsFr": [
+          "Quinze",
+          "Douze",
+          "Quatorze",
+          "Onze"
+        ],
+        "explain": "\"Khumi ndi zisanu\" = Fifteen.",
+        "explainFr": "« Khumi ndi zisanu » = Quinze."
+      },
+      {
+        "id": "ny-k3c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Zisanu ndi zitatu\" mean?",
+        "questionFr": "Que veut dire « Zisanu ndi zitatu » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Eleven",
+          "Twelve",
+          "Eight",
+          "Fourteen"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Onze",
+          "Douze",
+          "Huit",
+          "Quatorze"
+        ],
+        "explain": "\"Zisanu ndi zitatu\" = Eight.",
+        "explainFr": "« Zisanu ndi zitatu » = Huit."
+      },
+      {
+        "id": "ny-k3c1-q9",
+        "type": "multiple-choice",
+        "question": "Agogo Banda asks: \"Nthochi zisanu ndi zinayi, chonde.\" Give the right number.",
+        "questionFr": "Agogo Banda demande : « Nthochi zisanu ndi zinayi, chonde. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Zisanu ndi zinayi\" = five and four: nine.",
+        "explainFr": "« Zisanu ndi zinayi » = cinq et quatre : neuf.",
+        "act": {
+          "scene": "food",
+          "line": "Nthochi zisanu ndi zinayi, chonde.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ny-k3c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Chichewa?",
+        "questionFr": "Comment dit-on « Huit » en chichewa ?",
+        "correctAnswer": "Zisanu ndi zitatu",
+        "options": [
+          "Khumi ndi zinayi",
+          "Khumi ndi imodzi",
+          "Khumi ndi zitatu",
+          "Zisanu ndi zitatu"
+        ],
+        "explain": "\"Zisanu ndi zitatu\" = Eight.",
+        "explainFr": "« Zisanu ndi zitatu » = Huit."
+      },
+      {
+        "id": "ny-k3c1-q11",
+        "type": "type-answer",
+        "question": "Type \"Thirteen\" in Chichewa",
+        "questionFr": "Écris « Treize » en chichewa",
+        "correctAnswer": "Khumi ndi zitatu",
+        "explain": "\"Khumi ndi zitatu\" = Thirteen.",
+        "explainFr": "« Khumi ndi zitatu » = Treize."
+      },
+      {
+        "id": "ny-k3c1-q12",
+        "type": "type-answer",
+        "question": "Type \"Twelve\" in Chichewa",
+        "questionFr": "Écris « Douze » en chichewa",
+        "correctAnswer": "Khumi ndi ziwiri",
+        "explain": "\"Khumi ndi ziwiri\" = Twelve.",
+        "explainFr": "« Khumi ndi ziwiri » = Douze."
+      },
+      {
+        "id": "ny-k3c1-q13",
+        "type": "multiple-choice",
+        "question": "What is \"khumi ndi ziwiri\"?",
+        "questionFr": "Que vaut « khumi ndi ziwiri » ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "ny-k3c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Treize » en chichewa ?",
+        "correctAnswer": "Khumi ndi zitatu",
+        "options": [
+          "Zisanu ndi zitatu",
+          "Khumi ndi zinayi",
+          "Khumi ndi ziwiri",
+          "Khumi ndi zitatu"
+        ],
+        "explain": "\"Khumi ndi zitatu\" = Thirteen.",
+        "explainFr": "« Khumi ndi zitatu » = Treize."
+      },
+      {
+        "id": "ny-k3c1-q15",
+        "type": "type-answer",
+        "question": "Type \"Eleven\" in Chichewa",
+        "questionFr": "Écris « Onze » en chichewa",
+        "correctAnswer": "Khumi ndi imodzi",
+        "explain": "\"Khumi ndi imodzi\" = ten and one: eleven.",
+        "explainFr": "« Khumi ndi imodzi » = dix et un : onze."
+      },
+      {
+        "id": "ny-k3c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven\" in Chichewa?",
+        "questionFr": "Comment dit-on « Onze » en chichewa ?",
+        "correctAnswer": "Khumi ndi imodzi",
+        "options": [
+          "Khumi ndi zitatu",
+          "Khumi ndi zisanu",
+          "Khumi ndi imodzi",
+          "Zisanu ndi zitatu"
+        ],
+        "explain": "\"Khumi ndi imodzi\" = ten and one: eleven.",
+        "explainFr": "« Khumi ndi imodzi » = dix et un : onze."
+      },
+      {
+        "id": "ny-k3c1-q17",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Ndibweretsereni mbale khumi.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Ndibweretsereni mbale khumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates: a big family!",
+        "explainFr": "Dix assiettes : une grande famille !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni mbale khumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ny-k3c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fourteen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Quatorze » en chichewa ?",
+        "correctAnswer": "Khumi ndi zinayi",
+        "options": [
+          "Zisanu ndi zitatu",
+          "Khumi ndi ziwiri",
+          "Khumi ndi zinayi",
+          "Khumi ndi zitatu"
+        ],
+        "explain": "\"Khumi ndi zinayi\" = Fourteen.",
+        "explainFr": "« Khumi ndi zinayi » = Quatorze."
+      },
+      {
+        "id": "ny-k3c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twelve\" in Chichewa?",
+        "questionFr": "Comment dit-on « Douze » en chichewa ?",
+        "correctAnswer": "Khumi ndi ziwiri",
+        "options": [
+          "Khumi ndi imodzi",
+          "Zisanu ndi zitatu",
+          "Khumi ndi ziwiri",
+          "Khumi ndi zinayi"
+        ],
+        "explain": "\"Khumi ndi ziwiri\" = Twelve.",
+        "explainFr": "« Khumi ndi ziwiri » = Douze."
+      },
+      {
+        "id": "ny-k3c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Quinze » en chichewa ?",
+        "correctAnswer": "Khumi ndi zisanu",
+        "options": [
+          "Khumi ndi ziwiri",
+          "Khumi ndi imodzi",
+          "Zisanu ndi zitatu",
+          "Khumi ndi zisanu"
+        ],
+        "explain": "\"Khumi ndi zisanu\" = Fifteen.",
+        "explainFr": "« Khumi ndi zisanu » = Quinze."
+      }
+    ]
+  },
+  {
+    "id": "ny-k3c-2",
+    "stageId": "chichewa-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Makumi awiri: numbers to twenty",
+    "titleFr": "Makumi awiri : les nombres jusqu'à vingt",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi ndi zisanu ndi imodzi\" mean?",
+        "questionFr": "Que veut dire « Khumi ndi zisanu ndi imodzi » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Sixteen",
+          "All of us",
+          "Seventeen",
+          "Eighteen"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Seize",
+          "Nous tous",
+          "Dix-sept",
+          "Dix-huit"
+        ],
+        "explain": "\"Khumi ndi zisanu ndi imodzi\" = Sixteen.",
+        "explainFr": "« Khumi ndi zisanu ndi imodzi » = Seize."
+      },
+      {
+        "id": "ny-k3c2-q2",
+        "type": "multiple-choice",
+        "question": "Which number is \"makumi awiri\"?",
+        "questionFr": "Quel nombre est « makumi awiri » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "10"
+        ]
+      },
+      {
+        "id": "ny-k3c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi ndi zisanu ndi ziwiri\" mean?",
+        "questionFr": "Que veut dire « Khumi ndi zisanu ndi ziwiri » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Seventeen",
+          "Nineteen",
+          "Sixteen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Dix-sept",
+          "Dix-neuf",
+          "Seize",
+          "Vingt"
+        ],
+        "explain": "\"Khumi ndi zisanu ndi ziwiri\" = Seventeen.",
+        "explainFr": "« Khumi ndi zisanu ndi ziwiri » = Dix-sept."
+      },
+      {
+        "id": "ny-k3c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi ndi zisanu ndi zitatu\" mean?",
+        "questionFr": "Que veut dire « Khumi ndi zisanu ndi zitatu » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "All of us",
+          "Eighteen",
+          "Number",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Nous tous",
+          "Dix-huit",
+          "Nombre",
+          "Dix-sept"
+        ],
+        "explain": "\"Khumi ndi zisanu ndi zitatu\" = Eighteen.",
+        "explainFr": "« Khumi ndi zisanu ndi zitatu » = Dix-huit."
+      },
+      {
+        "id": "ny-k3c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi ndi zisanu ndi zinayi\" mean?",
+        "questionFr": "Que veut dire « Khumi ndi zisanu ndi zinayi » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "Seventeen",
+          "Sixteen",
+          "Nineteen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Dix-sept",
+          "Seize",
+          "Dix-neuf",
+          "Vingt"
+        ],
+        "explain": "\"Khumi ndi zisanu ndi zinayi\" = Nineteen.",
+        "explainFr": "« Khumi ndi zisanu ndi zinayi » = Dix-neuf."
+      },
+      {
+        "id": "ny-k3c2-q6",
+        "type": "multiple-choice",
+        "question": "Count on: khumi ndi zisanu, khumi ndi zisanu ndi imodzi, ...?",
+        "questionFr": "Continue : khumi ndi zisanu, khumi ndi zisanu ndi imodzi, ... ?",
+        "correctAnswer": "Khumi ndi zisanu ndi ziwiri",
+        "options": [
+          "Khumi ndi zisanu ndi ziwiri",
+          "Khumi ndi zinayi",
+          "Makumi awiri",
+          "Khumi ndi imodzi"
+        ]
+      },
+      {
+        "id": "ny-k3c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi awiri\" mean?",
+        "questionFr": "Que veut dire « Makumi awiri » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "All of us",
+          "Twenty",
+          "Eighteen",
+          "Nineteen"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Nous tous",
+          "Vingt",
+          "Dix-huit",
+          "Dix-neuf"
+        ],
+        "explain": "\"Makumi awiri\" = two tens: twenty.",
+        "explainFr": "« Makumi awiri » = deux dizaines : vingt."
+      },
+      {
+        "id": "ny-k3c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tonse\" mean?",
+        "questionFr": "Que veut dire « Tonse » ?",
+        "correctAnswer": "All of us",
+        "options": [
+          "All of us",
+          "Twenty",
+          "Seventeen",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Nous tous",
+        "optionsFr": [
+          "Nous tous",
+          "Vingt",
+          "Dix-sept",
+          "Seize"
+        ],
+        "explain": "\"Tonse\" = All of us.",
+        "explainFr": "« Tonse » = Nous tous."
+      },
+      {
+        "id": "ny-k3c2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Nambala\" mean?",
+        "questionFr": "Que veut dire « Nambala » ?",
+        "correctAnswer": "Number",
+        "options": [
+          "Seventeen",
+          "Twenty",
+          "Number",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Nombre",
+        "optionsFr": [
+          "Dix-sept",
+          "Vingt",
+          "Nombre",
+          "Seize"
+        ],
+        "explain": "\"Nambala\" = Number.",
+        "explainFr": "« Nambala » = Nombre."
+      },
+      {
+        "id": "ny-k3c2-q10",
+        "type": "multiple-choice",
+        "question": "Chikondi has 19 oranges. How does she say 19?",
+        "questionFr": "Chikondi a 19 oranges. Comment dit-elle 19 ?",
+        "correctAnswer": "Khumi ndi zisanu ndi zinayi",
+        "options": [
+          "Khumi ndi zisanu ndi zinayi",
+          "Khumi ndi zisanu ndi zitatu",
+          "Zisanu ndi zinayi",
+          "Makumi awiri"
+        ]
+      },
+      {
+        "id": "ny-k3c2-q11",
+        "type": "type-answer",
+        "question": "Type \"Twenty\" in Chichewa",
+        "questionFr": "Écris « Vingt » en chichewa",
+        "correctAnswer": "Makumi awiri",
+        "explain": "\"Makumi awiri\" = two tens: twenty.",
+        "explainFr": "« Makumi awiri » = deux dizaines : vingt."
+      },
+      {
+        "id": "ny-k3c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"All of us\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nous tous » en chichewa ?",
+        "correctAnswer": "Tonse",
+        "options": [
+          "Khumi ndi zisanu ndi zinayi",
+          "Khumi ndi zisanu ndi ziwiri",
+          "Khumi ndi zisanu ndi imodzi",
+          "Tonse"
+        ],
+        "explain": "\"Tonse\" = All of us.",
+        "explainFr": "« Tonse » = Nous tous."
+      },
+      {
+        "id": "ny-k3c2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vingt » en chichewa ?",
+        "correctAnswer": "Makumi awiri",
+        "options": [
+          "Khumi ndi zisanu ndi ziwiri",
+          "Khumi ndi zisanu ndi imodzi",
+          "Makumi awiri",
+          "Khumi ndi zisanu ndi zitatu"
+        ],
+        "explain": "\"Makumi awiri\" = two tens: twenty.",
+        "explainFr": "« Makumi awiri » = deux dizaines : vingt."
+      },
+      {
+        "id": "ny-k3c2-q14",
+        "type": "multiple-choice",
+        "question": "Kondwani counts 20 mangoes on the tree. How does he say 20?",
+        "questionFr": "Kondwani compte 20 mangues sur l'arbre. Comment dit-il 20 ?",
+        "correctAnswer": "Makumi awiri",
+        "options": [
+          "Makumi awiri",
+          "Khumi ndi ziwiri",
+          "Ziwiri",
+          "Khumi"
+        ]
+      },
+      {
+        "id": "ny-k3c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dix-sept » en chichewa ?",
+        "correctAnswer": "Khumi ndi zisanu ndi ziwiri",
+        "options": [
+          "Khumi ndi zisanu ndi ziwiri",
+          "Tonse",
+          "Khumi ndi zisanu ndi zitatu",
+          "Makumi awiri"
+        ],
+        "explain": "\"Khumi ndi zisanu ndi ziwiri\" = Seventeen.",
+        "explainFr": "« Khumi ndi zisanu ndi ziwiri » = Dix-sept."
+      },
+      {
+        "id": "ny-k3c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Seize » en chichewa ?",
+        "correctAnswer": "Khumi ndi zisanu ndi imodzi",
+        "options": [
+          "Khumi ndi zisanu ndi zinayi",
+          "Nambala",
+          "Khumi ndi zisanu ndi imodzi",
+          "Khumi ndi zisanu ndi ziwiri"
+        ],
+        "explain": "\"Khumi ndi zisanu ndi imodzi\" = Sixteen.",
+        "explainFr": "« Khumi ndi zisanu ndi imodzi » = Seize."
+      },
+      {
+        "id": "ny-k3c2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Number\" in Chichewa?",
+        "questionFr": "Comment dit-on « Nombre » en chichewa ?",
+        "correctAnswer": "Nambala",
+        "options": [
+          "Khumi ndi zisanu ndi zinayi",
+          "Makumi awiri",
+          "Khumi ndi zisanu ndi zitatu",
+          "Nambala"
+        ],
+        "explain": "\"Nambala\" = Number.",
+        "explainFr": "« Nambala » = Nombre."
+      },
+      {
+        "id": "ny-k3c2-q18",
+        "type": "multiple-choice",
+        "question": "\"Tonse tili makumi awiri.\" How many are you?",
+        "questionFr": "« Tonse tili makumi awiri. » Combien êtes-vous ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "10",
+          "2"
+        ],
+        "explain": "\"Tonse\" = all of us, \"tili\" = we are.",
+        "explainFr": "« Tonse » = nous tous, « tili » = nous sommes."
+      },
+      {
+        "id": "ny-k3c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dix-huit » en chichewa ?",
+        "correctAnswer": "Khumi ndi zisanu ndi zitatu",
+        "options": [
+          "Khumi ndi zisanu ndi zitatu",
+          "Khumi ndi zisanu ndi imodzi",
+          "Khumi ndi zisanu ndi zinayi",
+          "Tonse"
+        ],
+        "explain": "\"Khumi ndi zisanu ndi zitatu\" = Eighteen.",
+        "explainFr": "« Khumi ndi zisanu ndi zitatu » = Dix-huit."
+      },
+      {
+        "id": "ny-k3c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dix-neuf » en chichewa ?",
+        "correctAnswer": "Khumi ndi zisanu ndi zinayi",
+        "options": [
+          "Tonse",
+          "Khumi ndi zisanu ndi imodzi",
+          "Makumi awiri",
+          "Khumi ndi zisanu ndi zinayi"
+        ],
+        "explain": "\"Khumi ndi zisanu ndi zinayi\" = Nineteen.",
+        "explainFr": "« Khumi ndi zisanu ndi zinayi » = Dix-neuf."
+      }
+    ]
+  },
+  {
+    "id": "ny-k3c-3",
+    "stageId": "chichewa-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Muli ndi zaka zingati? How old are you?",
+    "titleFr": "Muli ndi zaka zingati ? Quel âge as-tu ?",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3c3-q1",
+        "type": "multiple-choice",
+        "question": "Kondwani: \"Muli ndi zaka zingati?\" What does he ask?",
+        "questionFr": "Kondwani : « Muli ndi zaka zingati ? » Que demande-t-il ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "How old are you?",
+          "What is your name?",
+          "Where do you live?",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Comment tu t'appelles ?",
+          "Où habites-tu ?",
+          "Combien ça coûte ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Muli ndi zaka zingati?",
+          "reply": "Ndili ndi zaka khumi ndi ziwiri!"
+        }
+      },
+      {
+        "id": "ny-k3c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Muli ndi zaka zingati?\" mean?",
+        "questionFr": "Que veut dire « Muli ndi zaka zingati? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "The older one",
+          "I am ... years old",
+          "Years",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Quel âge avez-vous ?",
+        "optionsFr": [
+          "L'aîné",
+          "J'ai ... ans",
+          "Ans",
+          "Quel âge avez-vous ?"
+        ],
+        "explain": "\"Muli ndi zaka zingati?\" = you have how many years?",
+        "explainFr": "« Muli ndi zaka zingati ? » = vous avez combien d'années ?"
+      },
+      {
+        "id": "ny-k3c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndili ndi zaka\" mean?",
+        "questionFr": "Que veut dire « Ndili ndi zaka » ?",
+        "correctAnswer": "I am ... years old",
+        "options": [
+          "I am ... years old",
+          "Years",
+          "The younger one, small",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "J'ai ... ans",
+        "optionsFr": [
+          "J'ai ... ans",
+          "Ans",
+          "Le plus jeune, petit",
+          "Quel âge avez-vous ?"
+        ],
+        "explain": "\"Ndili ndi zaka khumi\" = I am ten. The number comes after zaka: zaka khumi ndi ziwiri = 12 years.",
+        "explainFr": "« Ndili ndi zaka khumi » = j'ai dix ans. Le nombre vient après zaka : zaka khumi ndi ziwiri = 12 ans."
+      },
+      {
+        "id": "ny-k3c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Zaka\" mean?",
+        "questionFr": "Que veut dire « Zaka » ?",
+        "correctAnswer": "Years",
+        "options": [
+          "How old are you?",
+          "I am ... years old",
+          "Years",
+          "Year"
+        ],
+        "correctAnswerFr": "Ans",
+        "optionsFr": [
+          "Quel âge avez-vous ?",
+          "J'ai ... ans",
+          "Ans",
+          "Année"
+        ],
+        "explain": "\"Zaka\" = Years.",
+        "explainFr": "« Zaka » = Ans."
+      },
+      {
+        "id": "ny-k3c3-q5",
+        "type": "multiple-choice",
+        "question": "Kondwani: \"Ndili ndi zaka khumi ndi ziwiri.\" How old is he?",
+        "questionFr": "Kondwani : « Ndili ndi zaka khumi ndi ziwiri. » Quel âge a-t-il ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "ny-k3c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Chaka\" mean?",
+        "questionFr": "Que veut dire « Chaka » ?",
+        "correctAnswer": "Year",
+        "options": [
+          "How old are you?",
+          "Year",
+          "Years",
+          "The older one"
+        ],
+        "correctAnswerFr": "Année",
+        "optionsFr": [
+          "Quel âge avez-vous ?",
+          "Année",
+          "Ans",
+          "L'aîné"
+        ],
+        "explain": "\"Chaka\" = Year.",
+        "explainFr": "« Chaka » = Année."
+      },
+      {
+        "id": "ny-k3c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mkulu\" mean?",
+        "questionFr": "Que veut dire « Mkulu » ?",
+        "correctAnswer": "The older one",
+        "options": [
+          "Years",
+          "I am ... years old",
+          "How old are you?",
+          "The older one"
+        ],
+        "correctAnswerFr": "L'aîné",
+        "optionsFr": [
+          "Ans",
+          "J'ai ... ans",
+          "Quel âge avez-vous ?",
+          "L'aîné"
+        ],
+        "explain": "\"Mkulu\" = The older one.",
+        "explainFr": "« Mkulu » = L'aîné."
+      },
+      {
+        "id": "ny-k3c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Wamng'ono\" mean?",
+        "questionFr": "Que veut dire « Wamng'ono » ?",
+        "correctAnswer": "The younger one, small",
+        "options": [
+          "Year",
+          "Years",
+          "I am ... years old",
+          "The younger one, small"
+        ],
+        "correctAnswerFr": "Le plus jeune, petit",
+        "optionsFr": [
+          "Année",
+          "Ans",
+          "J'ai ... ans",
+          "Le plus jeune, petit"
+        ],
+        "explain": "\"Wamng'ono\" = The younger one, small.",
+        "explainFr": "« Wamng'ono » = Le plus jeune, petit."
+      },
+      {
+        "id": "ny-k3c3-q9",
+        "type": "type-answer",
+        "question": "Say you are ten years old.",
+        "questionFr": "Dis que tu as dix ans.",
+        "correctAnswer": "Ndili ndi zaka khumi"
+      },
+      {
+        "id": "ny-k3c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Chichewa?",
+        "questionFr": "Comment dit-on « Quel âge avez-vous ? » en chichewa ?",
+        "correctAnswer": "Muli ndi zaka zingati?",
+        "options": [
+          "Muli ndi zaka zingati?",
+          "Chaka",
+          "Mkulu",
+          "Zaka"
+        ],
+        "explain": "\"Muli ndi zaka zingati?\" = you have how many years?",
+        "explainFr": "« Muli ndi zaka zingati ? » = vous avez combien d'années ?"
+      },
+      {
+        "id": "ny-k3c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Year\" in Chichewa",
+        "questionFr": "Écris « Année » en chichewa",
+        "correctAnswer": "Chaka",
+        "explain": "\"Chaka\" = Year.",
+        "explainFr": "« Chaka » = Année."
+      },
+      {
+        "id": "ny-k3c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Year\" in Chichewa?",
+        "questionFr": "Comment dit-on « Année » en chichewa ?",
+        "correctAnswer": "Chaka",
+        "options": [
+          "Wamng'ono",
+          "Muli ndi zaka zingati?",
+          "Chaka",
+          "Mkulu"
+        ],
+        "explain": "\"Chaka\" = Year.",
+        "explainFr": "« Chaka » = Année."
+      },
+      {
+        "id": "ny-k3c3-q13",
+        "type": "multiple-choice",
+        "question": "Chikondi is 14, Kondwani 12. Who is the \"mkulu\"?",
+        "questionFr": "Chikondi a 14 ans, Kondwani 12. Qui est le « mkulu » ?",
+        "correctAnswer": "Chikondi",
+        "options": [
+          "Chikondi",
+          "Kondwani",
+          "Both",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Chikondi",
+        "optionsFr": [
+          "Chikondi",
+          "Kondwani",
+          "Les deux",
+          "Personne"
+        ],
+        "explain": "\"Mkulu\" = the older one: Chikondi. Kondwani is the \"wamng'ono\", the younger one.",
+        "explainFr": "« Mkulu » = l'aînée : Chikondi. Kondwani est le « wamng'ono », le plus jeune."
+      },
+      {
+        "id": "ny-k3c3-q14",
+        "type": "type-answer",
+        "question": "Type \"I am ... years old\" in Chichewa",
+        "questionFr": "Écris « J'ai ... ans » en chichewa",
+        "correctAnswer": "Ndili ndi zaka",
+        "explain": "\"Ndili ndi zaka khumi\" = I am ten. The number comes after zaka: zaka khumi ndi ziwiri = 12 years.",
+        "explainFr": "« Ndili ndi zaka khumi » = j'ai dix ans. Le nombre vient après zaka : zaka khumi ndi ziwiri = 12 ans."
+      },
+      {
+        "id": "ny-k3c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ... years old\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'ai ... ans » en chichewa ?",
+        "correctAnswer": "Ndili ndi zaka",
+        "options": [
+          "Ndili ndi zaka",
+          "Chaka",
+          "Muli ndi zaka zingati?",
+          "Zaka"
+        ],
+        "explain": "\"Ndili ndi zaka khumi\" = I am ten. The number comes after zaka: zaka khumi ndi ziwiri = 12 years.",
+        "explainFr": "« Ndili ndi zaka khumi » = j'ai dix ans. Le nombre vient après zaka : zaka khumi ndi ziwiri = 12 ans."
+      },
+      {
+        "id": "ny-k3c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"The younger one, small\" in Chichewa?",
+        "questionFr": "Comment dit-on « Le plus jeune, petit » en chichewa ?",
+        "correctAnswer": "Wamng'ono",
+        "options": [
+          "Wamng'ono",
+          "Zaka",
+          "Chaka",
+          "Muli ndi zaka zingati?"
+        ],
+        "explain": "\"Wamng'ono\" = The younger one, small.",
+        "explainFr": "« Wamng'ono » = Le plus jeune, petit."
+      },
+      {
+        "id": "ny-k3c3-q17",
+        "type": "multiple-choice",
+        "question": "Agogo: \"Ndili ndi zaka makumi asanu ndi awiri.\" Is he young?",
+        "questionFr": "Agogo : « Ndili ndi zaka makumi asanu ndi awiri. » Est-il jeune ?",
+        "correctAnswer": "No, he is 70",
+        "options": [
+          "No, he is 70",
+          "Yes, he is 7",
+          "Yes, he is 17",
+          "No, he is 20"
+        ],
+        "correctAnswerFr": "Non, il a 70 ans",
+        "optionsFr": [
+          "Non, il a 70 ans",
+          "Oui, il a 7 ans",
+          "Oui, il a 17 ans",
+          "Non, il a 20 ans"
+        ],
+        "explain": "\"Makumi asanu ndi awiri\" = (five and two) tens: seventy.",
+        "explainFr": "« Makumi asanu ndi awiri » = (cinq et deux) dizaines : soixante-dix."
+      },
+      {
+        "id": "ny-k3c3-q18",
+        "type": "type-answer",
+        "question": "Type \"Years\" in Chichewa",
+        "questionFr": "Écris « Ans » en chichewa",
+        "correctAnswer": "Zaka",
+        "explain": "\"Zaka\" = Years.",
+        "explainFr": "« Zaka » = Ans."
+      },
+      {
+        "id": "ny-k3c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"The older one\" in Chichewa?",
+        "questionFr": "Comment dit-on « L'aîné » en chichewa ?",
+        "correctAnswer": "Mkulu",
+        "options": [
+          "Ndili ndi zaka",
+          "Wamng'ono",
+          "Zaka",
+          "Mkulu"
+        ],
+        "explain": "\"Mkulu\" = The older one.",
+        "explainFr": "« Mkulu » = L'aîné."
+      },
+      {
+        "id": "ny-k3c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Years\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ans » en chichewa ?",
+        "correctAnswer": "Zaka",
+        "options": [
+          "Chaka",
+          "Zaka",
+          "Wamng'ono",
+          "Muli ndi zaka zingati?"
+        ],
+        "explain": "\"Zaka\" = Years.",
+        "explainFr": "« Zaka » = Ans."
+      }
+    ]
+  },
+  {
+    "id": "ny-k3c-4",
+    "stageId": "chichewa-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Tsiku lobadwa labwino! Birthdays",
+    "titleFr": "Tsiku lobadwa labwino ! Les anniversaires",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3c4-q1",
+        "type": "multiple-choice",
+        "question": "Chikondi: \"Lero ndi tsiku langa lobadwa!\" What do you say?",
+        "questionFr": "Chikondi : « Lero ndi tsiku langa lobadwa ! » Que dis-tu ?",
+        "correctAnswer": "Tsiku lobadwa labwino!",
+        "options": [
+          "Tsiku lobadwa labwino!",
+          "Pitani bwino!",
+          "Pepani!",
+          "Khalani chete!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Lero ndi tsiku langa lobadwa!",
+          "wave": true,
+          "reply": "Zikomo!"
+        }
+      },
+      {
+        "id": "ny-k3c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tsiku lobadwa\" mean?",
+        "questionFr": "Que veut dire « Tsiku lobadwa » ?",
+        "correctAnswer": "Birthday",
+        "options": [
+          "Gift",
+          "Joy",
+          "Birthday",
+          "Happy birthday"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Cadeau",
+          "Joie",
+          "Anniversaire",
+          "Joyeux anniversaire"
+        ],
+        "explain": "\"Tsiku\" = day, \"lobadwa\" = of being born.",
+        "explainFr": "« Tsiku » = jour, « lobadwa » = de la naissance."
+      },
+      {
+        "id": "ny-k3c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tsiku lobadwa labwino\" mean?",
+        "questionFr": "Que veut dire « Tsiku lobadwa labwino » ?",
+        "correctAnswer": "Happy birthday",
+        "options": [
+          "God bless you",
+          "Gift",
+          "Happy birthday",
+          "Joy"
+        ],
+        "correctAnswerFr": "Joyeux anniversaire",
+        "optionsFr": [
+          "Que Dieu vous bénisse",
+          "Cadeau",
+          "Joyeux anniversaire",
+          "Joie"
+        ],
+        "explain": "\"Tsiku lobadwa labwino\" = a good birthday.",
+        "explainFr": "« Tsiku lobadwa labwino » = un bon anniversaire."
+      },
+      {
+        "id": "ny-k3c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mulungu akudalitseni\" mean?",
+        "questionFr": "Que veut dire « Mulungu akudalitseni » ?",
+        "correctAnswer": "God bless you",
+        "options": [
+          "Birthday",
+          "Gift",
+          "Happy birthday",
+          "God bless you"
+        ],
+        "correctAnswerFr": "Que Dieu vous bénisse",
+        "optionsFr": [
+          "Anniversaire",
+          "Cadeau",
+          "Joyeux anniversaire",
+          "Que Dieu vous bénisse"
+        ],
+        "explain": "\"Mulungu akudalitseni\" = God bless you.",
+        "explainFr": "« Mulungu akudalitseni » = Que Dieu vous bénisse."
+      },
+      {
+        "id": "ny-k3c4-q5",
+        "type": "multiple-choice",
+        "question": "You give Chikondi a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Chikondi. Comment ça se dit ?",
+        "correctAnswer": "Mphatso",
+        "options": [
+          "Mphatso",
+          "Chisangalalo",
+          "Chaka",
+          "Zaka"
+        ]
+      },
+      {
+        "id": "ny-k3c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mphatso\" mean?",
+        "questionFr": "Que veut dire « Mphatso » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Birthday",
+          "Happy birthday",
+          "Gift",
+          "Joy"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Anniversaire",
+          "Joyeux anniversaire",
+          "Cadeau",
+          "Joie"
+        ],
+        "explain": "\"Mphatso\" = gift: it is also a name, like our drummer Mphatso.",
+        "explainFr": "« Mphatso » = cadeau : c'est aussi un prénom, comme notre tambourineur Mphatso."
+      },
+      {
+        "id": "ny-k3c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Chisangalalo\" mean?",
+        "questionFr": "Que veut dire « Chisangalalo » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Happy birthday",
+          "Joy",
+          "Gift",
+          "Birthday"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Joyeux anniversaire",
+          "Joie",
+          "Cadeau",
+          "Anniversaire"
+        ],
+        "explain": "\"Chisangalalo\" = Joy.",
+        "explainFr": "« Chisangalalo » = Joie."
+      },
+      {
+        "id": "ny-k3c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Lero ndi tsiku langa lobadwa\" mean?",
+        "questionFr": "Que veut dire « Lero ndi tsiku langa lobadwa » ?",
+        "correctAnswer": "Today is my birthday",
+        "options": [
+          "Joy",
+          "Today is my birthday",
+          "Happy birthday",
+          "Birthday"
+        ],
+        "correctAnswerFr": "Aujourd'hui c'est mon anniversaire",
+        "optionsFr": [
+          "Joie",
+          "Aujourd'hui c'est mon anniversaire",
+          "Joyeux anniversaire",
+          "Anniversaire"
+        ],
+        "explain": "\"Lero ndi tsiku langa lobadwa\" = Today is my birthday.",
+        "explainFr": "« Lero ndi tsiku langa lobadwa » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "ny-k3c4-q9",
+        "type": "multiple-choice",
+        "question": "Chikondi is 13 today. How does she say it?",
+        "questionFr": "Chikondi a 13 ans aujourd'hui. Comment le dit-elle ?",
+        "correctAnswer": "Ndili ndi zaka khumi ndi zitatu",
+        "options": [
+          "Ndili ndi zaka khumi ndi zitatu",
+          "Ndili ndi zaka zitatu",
+          "Ndili ndi zaka makumi atatu",
+          "Ndili ndi zaka khumi"
+        ]
+      },
+      {
+        "id": "ny-k3c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Birthday\" in Chichewa",
+        "questionFr": "Écris « Anniversaire » en chichewa",
+        "correctAnswer": "Tsiku lobadwa",
+        "explain": "\"Tsiku\" = day, \"lobadwa\" = of being born.",
+        "explainFr": "« Tsiku » = jour, « lobadwa » = de la naissance."
+      },
+      {
+        "id": "ny-k3c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Chichewa?",
+        "questionFr": "Comment dit-on « Joie » en chichewa ?",
+        "correctAnswer": "Chisangalalo",
+        "options": [
+          "Mphatso",
+          "Tsiku lobadwa labwino",
+          "Chisangalalo",
+          "Tsiku lobadwa"
+        ],
+        "explain": "\"Chisangalalo\" = Joy.",
+        "explainFr": "« Chisangalalo » = Joie."
+      },
+      {
+        "id": "ny-k3c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Chichewa?",
+        "questionFr": "Comment dit-on « Cadeau » en chichewa ?",
+        "correctAnswer": "Mphatso",
+        "options": [
+          "Mphatso",
+          "Tsiku lobadwa labwino",
+          "Chisangalalo",
+          "Mulungu akudalitseni"
+        ],
+        "explain": "\"Mphatso\" = gift: it is also a name, like our drummer Mphatso.",
+        "explainFr": "« Mphatso » = cadeau : c'est aussi un prénom, comme notre tambourineur Mphatso."
+      },
+      {
+        "id": "ny-k3c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni chakudya, tikusangalala!\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni chakudya, tikusangalala! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "A birthday meal: bring the food (\"tikusangalala\" = we are celebrating).",
+        "explainFr": "Un repas d'anniversaire : apporte le repas (« tikusangalala » = on fait la fête).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni chakudya, tikusangalala!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k3c4-q14",
+        "type": "type-answer",
+        "question": "Type \"God bless you\" in Chichewa",
+        "questionFr": "Écris « Que Dieu vous bénisse » en chichewa",
+        "correctAnswer": "Mulungu akudalitseni",
+        "explain": "\"Mulungu akudalitseni\" = God bless you.",
+        "explainFr": "« Mulungu akudalitseni » = Que Dieu vous bénisse."
+      },
+      {
+        "id": "ny-k3c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Happy birthday\" in Chichewa",
+        "questionFr": "Écris « Joyeux anniversaire » en chichewa",
+        "correctAnswer": "Tsiku lobadwa labwino",
+        "explain": "\"Tsiku lobadwa labwino\" = a good birthday.",
+        "explainFr": "« Tsiku lobadwa labwino » = un bon anniversaire."
+      },
+      {
+        "id": "ny-k3c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birthday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Anniversaire » en chichewa ?",
+        "correctAnswer": "Tsiku lobadwa",
+        "options": [
+          "Tsiku lobadwa",
+          "Tsiku lobadwa labwino",
+          "Mulungu akudalitseni",
+          "Mphatso"
+        ],
+        "explain": "\"Tsiku\" = day, \"lobadwa\" = of being born.",
+        "explainFr": "« Tsiku » = jour, « lobadwa » = de la naissance."
+      },
+      {
+        "id": "ny-k3c4-q17",
+        "type": "type-answer",
+        "question": "Wish Chikondi a happy birthday.",
+        "questionFr": "Souhaite un joyeux anniversaire à Chikondi.",
+        "correctAnswer": "Tsiku lobadwa labwino"
+      },
+      {
+        "id": "ny-k3c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"God bless you\" in Chichewa?",
+        "questionFr": "Comment dit-on « Que Dieu vous bénisse » en chichewa ?",
+        "correctAnswer": "Mulungu akudalitseni",
+        "options": [
+          "Mulungu akudalitseni",
+          "Lero ndi tsiku langa lobadwa",
+          "Mphatso",
+          "Tsiku lobadwa"
+        ],
+        "explain": "\"Mulungu akudalitseni\" = God bless you.",
+        "explainFr": "« Mulungu akudalitseni » = Que Dieu vous bénisse."
+      },
+      {
+        "id": "ny-k3c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today is my birthday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Aujourd'hui c'est mon anniversaire » en chichewa ?",
+        "correctAnswer": "Lero ndi tsiku langa lobadwa",
+        "options": [
+          "Lero ndi tsiku langa lobadwa",
+          "Chisangalalo",
+          "Tsiku lobadwa",
+          "Tsiku lobadwa labwino"
+        ],
+        "explain": "\"Lero ndi tsiku langa lobadwa\" = Today is my birthday.",
+        "explainFr": "« Lero ndi tsiku langa lobadwa » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "ny-k3c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy birthday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Joyeux anniversaire » en chichewa ?",
+        "correctAnswer": "Tsiku lobadwa labwino",
+        "options": [
+          "Chisangalalo",
+          "Mulungu akudalitseni",
+          "Mphatso",
+          "Tsiku lobadwa labwino"
+        ],
+        "explain": "\"Tsiku lobadwa labwino\" = a good birthday.",
+        "explainFr": "« Tsiku lobadwa labwino » = un bon anniversaire."
+      }
+    ]
+  },
+  {
+    "id": "ny-k3c-5",
+    "stageId": "chichewa-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the numbers chest",
+    "titleFr": "Révision : le coffre des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Quinze » en chichewa ?",
+        "correctAnswer": "Khumi ndi zisanu",
+        "options": [
+          "Khumi ndi ziwiri",
+          "Khumi ndi imodzi",
+          "Zisanu ndi zitatu",
+          "Khumi ndi zisanu"
+        ],
+        "explain": "\"Khumi ndi zisanu\" = Fifteen.",
+        "explainFr": "« Khumi ndi zisanu » = Quinze."
+      },
+      {
+        "id": "ny-k3c5-q2",
+        "type": "multiple-choice",
+        "question": "You give Chikondi a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Chikondi. Comment ça se dit ?",
+        "correctAnswer": "Mphatso",
+        "options": [
+          "Mphatso",
+          "Chisangalalo",
+          "Chaka",
+          "Zaka"
+        ]
+      },
+      {
+        "id": "ny-k3c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"The younger one, small\" in Chichewa?",
+        "questionFr": "Comment dit-on « Le plus jeune, petit » en chichewa ?",
+        "correctAnswer": "Wamng'ono",
+        "options": [
+          "Wamng'ono",
+          "Zaka",
+          "Chaka",
+          "Muli ndi zaka zingati?"
+        ],
+        "explain": "\"Wamng'ono\" = The younger one, small.",
+        "explainFr": "« Wamng'ono » = Le plus jeune, petit."
+      },
+      {
+        "id": "ny-k3c5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi ndi zisanu\" mean?",
+        "questionFr": "Que veut dire « Khumi ndi zisanu » ?",
+        "correctAnswer": "Fifteen",
+        "options": [
+          "Fifteen",
+          "Twelve",
+          "Fourteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Quinze",
+        "optionsFr": [
+          "Quinze",
+          "Douze",
+          "Quatorze",
+          "Onze"
+        ],
+        "explain": "\"Khumi ndi zisanu\" = Fifteen.",
+        "explainFr": "« Khumi ndi zisanu » = Quinze."
+      },
+      {
+        "id": "ny-k3c5-q5",
+        "type": "multiple-choice",
+        "question": "Which number is \"makumi awiri\"?",
+        "questionFr": "Quel nombre est « makumi awiri » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "10"
+        ]
+      },
+      {
+        "id": "ny-k3c5-q6",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Ndipatseni nthochi zisanu ndi zitatu.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Ndipatseni nthochi zisanu ndi zitatu. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Zisanu ndi zitatu\" = five and three: eight.",
+        "explainFr": "« Zisanu ndi zitatu » = cinq et trois : huit.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipatseni nthochi zisanu ndi zitatu.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ny-k3c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi ndi zisanu ndi zinayi\" mean?",
+        "questionFr": "Que veut dire « Khumi ndi zisanu ndi zinayi » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "Seventeen",
+          "Sixteen",
+          "Nineteen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Dix-sept",
+          "Seize",
+          "Dix-neuf",
+          "Vingt"
+        ],
+        "explain": "\"Khumi ndi zisanu ndi zinayi\" = Nineteen.",
+        "explainFr": "« Khumi ndi zisanu ndi zinayi » = Dix-neuf."
+      },
+      {
+        "id": "ny-k3c5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tsiku lobadwa\" mean?",
+        "questionFr": "Que veut dire « Tsiku lobadwa » ?",
+        "correctAnswer": "Birthday",
+        "options": [
+          "Gift",
+          "Joy",
+          "Birthday",
+          "Happy birthday"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Cadeau",
+          "Joie",
+          "Anniversaire",
+          "Joyeux anniversaire"
+        ],
+        "explain": "\"Tsiku\" = day, \"lobadwa\" = of being born.",
+        "explainFr": "« Tsiku » = jour, « lobadwa » = de la naissance."
+      },
+      {
+        "id": "ny-k3c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi awiri\" mean?",
+        "questionFr": "Que veut dire « Makumi awiri » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "All of us",
+          "Twenty",
+          "Eighteen",
+          "Nineteen"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Nous tous",
+          "Vingt",
+          "Dix-huit",
+          "Dix-neuf"
+        ],
+        "explain": "\"Makumi awiri\" = two tens: twenty.",
+        "explainFr": "« Makumi awiri » = deux dizaines : vingt."
+      },
+      {
+        "id": "ny-k3c5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Mkulu\" mean?",
+        "questionFr": "Que veut dire « Mkulu » ?",
+        "correctAnswer": "The older one",
+        "options": [
+          "Years",
+          "I am ... years old",
+          "How old are you?",
+          "The older one"
+        ],
+        "correctAnswerFr": "L'aîné",
+        "optionsFr": [
+          "Ans",
+          "J'ai ... ans",
+          "Quel âge avez-vous ?",
+          "L'aîné"
+        ],
+        "explain": "\"Mkulu\" = The older one.",
+        "explainFr": "« Mkulu » = L'aîné."
+      },
+      {
+        "id": "ny-k3c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Year\" in Chichewa?",
+        "questionFr": "Comment dit-on « Année » en chichewa ?",
+        "correctAnswer": "Chaka",
+        "options": [
+          "Wamng'ono",
+          "Muli ndi zaka zingati?",
+          "Chaka",
+          "Mkulu"
+        ],
+        "explain": "\"Chaka\" = Year.",
+        "explainFr": "« Chaka » = Année."
+      },
+      {
+        "id": "ny-k3c5-q12",
+        "type": "type-answer",
+        "question": "Type \"I am ... years old\" in Chichewa",
+        "questionFr": "Écris « J'ai ... ans » en chichewa",
+        "correctAnswer": "Ndili ndi zaka",
+        "explain": "\"Ndili ndi zaka khumi\" = I am ten. The number comes after zaka: zaka khumi ndi ziwiri = 12 years.",
+        "explainFr": "« Ndili ndi zaka khumi » = j'ai dix ans. Le nombre vient après zaka : zaka khumi ndi ziwiri = 12 ans."
+      },
+      {
+        "id": "ny-k3c5-q13",
+        "type": "type-answer",
+        "question": "Say you are ten years old.",
+        "questionFr": "Dis que tu as dix ans.",
+        "correctAnswer": "Ndili ndi zaka khumi"
+      },
+      {
+        "id": "ny-k3c5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Mphatso\" mean?",
+        "questionFr": "Que veut dire « Mphatso » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Birthday",
+          "Happy birthday",
+          "Gift",
+          "Joy"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Anniversaire",
+          "Joyeux anniversaire",
+          "Cadeau",
+          "Joie"
+        ],
+        "explain": "\"Mphatso\" = gift: it is also a name, like our drummer Mphatso.",
+        "explainFr": "« Mphatso » = cadeau : c'est aussi un prénom, comme notre tambourineur Mphatso."
+      },
+      {
+        "id": "ny-k3c5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Chikondi asks: \"Ndibweretsereni chakudya, tikusangalala!\"",
+        "questionFr": "Fais ce que demande Chikondi : « Ndibweretsereni chakudya, tikusangalala! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "A birthday meal: bring the food (\"tikusangalala\" = we are celebrating).",
+        "explainFr": "Un repas d'anniversaire : apporte le repas (« tikusangalala » = on fait la fête).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni chakudya, tikusangalala!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "ny-k3c5-q16",
+        "type": "type-answer",
+        "question": "Type \"Twelve\" in Chichewa",
+        "questionFr": "Écris « Douze » en chichewa",
+        "correctAnswer": "Khumi ndi ziwiri",
+        "explain": "\"Khumi ndi ziwiri\" = Twelve.",
+        "explainFr": "« Khumi ndi ziwiri » = Douze."
+      },
+      {
+        "id": "ny-k3c5-q17",
+        "type": "multiple-choice",
+        "question": "Count on: khumi ndi zisanu, khumi ndi zisanu ndi imodzi, ...?",
+        "questionFr": "Continue : khumi ndi zisanu, khumi ndi zisanu ndi imodzi, ... ?",
+        "correctAnswer": "Khumi ndi zisanu ndi ziwiri",
+        "options": [
+          "Khumi ndi zisanu ndi ziwiri",
+          "Khumi ndi zinayi",
+          "Makumi awiri",
+          "Khumi ndi imodzi"
+        ]
+      },
+      {
+        "id": "ny-k3c5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vingt » en chichewa ?",
+        "correctAnswer": "Makumi awiri",
+        "options": [
+          "Khumi ndi zisanu ndi ziwiri",
+          "Khumi ndi zisanu ndi imodzi",
+          "Makumi awiri",
+          "Khumi ndi zisanu ndi zitatu"
+        ],
+        "explain": "\"Makumi awiri\" = two tens: twenty.",
+        "explainFr": "« Makumi awiri » = deux dizaines : vingt."
+      },
+      {
+        "id": "ny-k3c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twelve\" in Chichewa?",
+        "questionFr": "Comment dit-on « Douze » en chichewa ?",
+        "correctAnswer": "Khumi ndi ziwiri",
+        "options": [
+          "Khumi ndi imodzi",
+          "Zisanu ndi zitatu",
+          "Khumi ndi ziwiri",
+          "Khumi ndi zinayi"
+        ],
+        "explain": "\"Khumi ndi ziwiri\" = Twelve.",
+        "explainFr": "« Khumi ndi ziwiri » = Douze."
+      },
+      {
+        "id": "ny-k3c5-q20",
+        "type": "type-answer",
+        "question": "Wish Chikondi a happy birthday.",
+        "questionFr": "Souhaite un joyeux anniversaire à Chikondi.",
+        "correctAnswer": "Tsiku lobadwa labwino"
+      }
+    ]
+  },
+  {
+    "id": "ny-k3c-6",
+    "stageId": "chichewa-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Chikondi's birthday",
+    "titleFr": "L'anniversaire de Chikondi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3c6-q1",
+        "type": "multiple-choice",
+        "question": "Chikondi's birthday party. Kondwani asks her \"Muli ndi zaka zingati?\" She is 13. What does she say?",
+        "questionFr": "La fête de Chikondi. Kondwani lui demande « Muli ndi zaka zingati ? » Elle a 13 ans. Que dit-elle ?",
+        "correctAnswer": "Ndili ndi zaka khumi ndi zitatu",
+        "options": [
+          "Ndili ndi zaka khumi ndi zitatu",
+          "Ndili ndi zaka khumi ndi zisanu ndi imodzi",
+          "Ndili ndi zaka makumi awiri",
+          "Sindikudziwa"
+        ]
+      },
+      {
+        "id": "ny-k3c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fourteen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Quatorze » en chichewa ?",
+        "correctAnswer": "Khumi ndi zinayi",
+        "options": [
+          "Zisanu ndi zitatu",
+          "Khumi ndi ziwiri",
+          "Khumi ndi zinayi",
+          "Khumi ndi zitatu"
+        ],
+        "explain": "\"Khumi ndi zinayi\" = Fourteen.",
+        "explainFr": "« Khumi ndi zinayi » = Quatorze."
+      },
+      {
+        "id": "ny-k3c6-q3",
+        "type": "multiple-choice",
+        "question": "Agogo: \"Ndili ndi zaka makumi asanu ndi awiri.\" Is he young?",
+        "questionFr": "Agogo : « Ndili ndi zaka makumi asanu ndi awiri. » Est-il jeune ?",
+        "correctAnswer": "No, he is 70",
+        "options": [
+          "No, he is 70",
+          "Yes, he is 7",
+          "Yes, he is 17",
+          "No, he is 20"
+        ],
+        "correctAnswerFr": "Non, il a 70 ans",
+        "optionsFr": [
+          "Non, il a 70 ans",
+          "Oui, il a 7 ans",
+          "Oui, il a 17 ans",
+          "Non, il a 20 ans"
+        ],
+        "explain": "\"Makumi asanu ndi awiri\" = (five and two) tens: seventy.",
+        "explainFr": "« Makumi asanu ndi awiri » = (cinq et deux) dizaines : soixante-dix."
+      },
+      {
+        "id": "ny-k3c6-q4",
+        "type": "type-answer",
+        "question": "Wish Chikondi a happy birthday.",
+        "questionFr": "Souhaite un joyeux anniversaire à Chikondi.",
+        "correctAnswer": "Tsiku lobadwa labwino"
+      },
+      {
+        "id": "ny-k3c6-q5",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Ndibweretsereni mbale khumi.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Ndibweretsereni mbale khumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni mbale khumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ny-k3c6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi ndi zisanu ndi ziwiri\" mean?",
+        "questionFr": "Que veut dire « Khumi ndi zisanu ndi ziwiri » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Seventeen",
+          "Nineteen",
+          "Sixteen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Dix-sept",
+          "Dix-neuf",
+          "Seize",
+          "Vingt"
+        ],
+        "explain": "\"Khumi ndi zisanu ndi ziwiri\" = Seventeen.",
+        "explainFr": "« Khumi ndi zisanu ndi ziwiri » = Dix-sept."
+      },
+      {
+        "id": "ny-k3c6-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Makumi awiri\" mean?",
+        "questionFr": "Que veut dire « Makumi awiri » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "All of us",
+          "Twenty",
+          "Eighteen",
+          "Nineteen"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Nous tous",
+          "Vingt",
+          "Dix-huit",
+          "Dix-neuf"
+        ],
+        "explain": "\"Makumi awiri\" = two tens: twenty.",
+        "explainFr": "« Makumi awiri » = deux dizaines : vingt."
+      },
+      {
+        "id": "ny-k3c6-q8",
+        "type": "multiple-choice",
+        "question": "Chikondi is 13 today. How does she say it?",
+        "questionFr": "Chikondi a 13 ans aujourd'hui. Comment le dit-elle ?",
+        "correctAnswer": "Ndili ndi zaka khumi ndi zitatu",
+        "options": [
+          "Ndili ndi zaka khumi ndi zitatu",
+          "Ndili ndi zaka zitatu",
+          "Ndili ndi zaka makumi atatu",
+          "Ndili ndi zaka khumi"
+        ]
+      },
+      {
+        "id": "ny-k3c6-q9",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Ndipatseni nthochi zisanu ndi zitatu.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Ndipatseni nthochi zisanu ndi zitatu. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight bananas for the party.",
+        "explainFr": "Huit bananes pour la fête.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipatseni nthochi zisanu ndi zitatu.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ny-k3c6-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi ndi imodzi\" mean?",
+        "questionFr": "Que veut dire « Khumi ndi imodzi » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Fifteen",
+          "Fourteen",
+          "Eleven",
+          "Eight"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Quinze",
+          "Quatorze",
+          "Onze",
+          "Huit"
+        ],
+        "explain": "\"Khumi ndi imodzi\" = ten and one: eleven.",
+        "explainFr": "« Khumi ndi imodzi » = dix et un : onze."
+      },
+      {
+        "id": "ny-k3c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Khumi ndi zisanu ndi zitatu\" mean?",
+        "questionFr": "Que veut dire « Khumi ndi zisanu ndi zitatu » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "All of us",
+          "Eighteen",
+          "Number",
+          "Seventeen"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Nous tous",
+          "Dix-huit",
+          "Nombre",
+          "Dix-sept"
+        ],
+        "explain": "\"Khumi ndi zisanu ndi zitatu\" = Eighteen.",
+        "explainFr": "« Khumi ndi zisanu ndi zitatu » = Dix-huit."
+      },
+      {
+        "id": "ny-k3c6-q12",
+        "type": "multiple-choice",
+        "question": "How is \"eleven\" made in Chichewa?",
+        "questionFr": "Comment se forme « onze » en chichewa ?",
+        "correctAnswer": "Ten and one: khumi ndi imodzi",
+        "options": [
+          "Ten and one: khumi ndi imodzi",
+          "Two fives",
+          "A new word",
+          "Twenty minus nine"
+        ],
+        "correctAnswerFr": "Dix et un : khumi ndi imodzi",
+        "optionsFr": [
+          "Dix et un : khumi ndi imodzi",
+          "Deux cinq",
+          "Un mot nouveau",
+          "Vingt moins neuf"
+        ]
+      },
+      {
+        "id": "ny-k3c6-q13",
+        "type": "multiple-choice",
+        "question": "Everyone sings for Chikondi. What do they say?",
+        "questionFr": "Tout le monde chante pour Chikondi. Que disent-ils ?",
+        "correctAnswer": "Tsiku lobadwa labwino",
+        "options": [
+          "Tsiku lobadwa labwino",
+          "Pitani bwino",
+          "Tsalani bwino",
+          "Pepani"
+        ]
+      },
+      {
+        "id": "ny-k3c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"The older one\" in Chichewa?",
+        "questionFr": "Comment dit-on « L'aîné » en chichewa ?",
+        "correctAnswer": "Mkulu",
+        "options": [
+          "Ndili ndi zaka",
+          "Wamng'ono",
+          "Zaka",
+          "Mkulu"
+        ],
+        "explain": "\"Mkulu\" = The older one.",
+        "explainFr": "« Mkulu » = L'aîné."
+      },
+      {
+        "id": "ny-k3c6-q15",
+        "type": "multiple-choice",
+        "question": "Count on: khumi ndi zisanu, khumi ndi zisanu ndi imodzi, ...?",
+        "questionFr": "Continue : khumi ndi zisanu, khumi ndi zisanu ndi imodzi, ... ?",
+        "correctAnswer": "Khumi ndi zisanu ndi ziwiri",
+        "options": [
+          "Khumi ndi zisanu ndi ziwiri",
+          "Khumi ndi zinayi",
+          "Makumi awiri",
+          "Khumi ndi imodzi"
+        ]
+      },
+      {
+        "id": "ny-k3c6-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dix-huit » en chichewa ?",
+        "correctAnswer": "Khumi ndi zisanu ndi zitatu",
+        "options": [
+          "Khumi ndi zisanu ndi zitatu",
+          "Khumi ndi zisanu ndi imodzi",
+          "Khumi ndi zisanu ndi zinayi",
+          "Tonse"
+        ],
+        "explain": "\"Khumi ndi zisanu ndi zitatu\" = Eighteen.",
+        "explainFr": "« Khumi ndi zisanu ndi zitatu » = Dix-huit."
+      },
+      {
+        "id": "ny-k3c6-q17",
+        "type": "multiple-choice",
+        "question": "20 friends come. How many?",
+        "questionFr": "20 amis viennent. Combien ?",
+        "correctAnswer": "Makumi awiri",
+        "options": [
+          "Makumi awiri",
+          "Khumi ndi ziwiri",
+          "Khumi",
+          "Khumi ndi zisanu"
+        ]
+      },
+      {
+        "id": "ny-k3c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Years\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ans » en chichewa ?",
+        "correctAnswer": "Zaka",
+        "options": [
+          "Chaka",
+          "Zaka",
+          "Wamng'ono",
+          "Muli ndi zaka zingati?"
+        ],
+        "explain": "\"Zaka\" = Years.",
+        "explainFr": "« Zaka » = Ans."
+      },
+      {
+        "id": "ny-k3c6-q19",
+        "type": "type-answer",
+        "question": "Type \"Years\" in Chichewa",
+        "questionFr": "Écris « Ans » en chichewa",
+        "correctAnswer": "Zaka",
+        "explain": "\"Zaka\" = Years.",
+        "explainFr": "« Zaka » = Ans."
+      },
+      {
+        "id": "ny-k3c6-q20",
+        "type": "multiple-choice",
+        "question": "Which number is \"makumi awiri\"?",
+        "questionFr": "Quel nombre est « makumi awiri » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ny-k3c-7",
+    "stageId": "chichewa-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The numbers test",
+    "titleFr": "L'épreuve des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "ny-k3c7-q1",
+        "type": "multiple-choice",
+        "question": "The numbers test. The teacher writes 15. What is it?",
+        "questionFr": "L'épreuve des nombres. L'enseignant écrit 15. Qu'est-ce que c'est ?",
+        "correctAnswer": "Khumi ndi zisanu",
+        "options": [
+          "Khumi ndi zisanu",
+          "Khumi ndi zinayi",
+          "Zisanu",
+          "Makumi awiri"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Iyi ndi nambala yanji?"
+        }
+      },
+      {
+        "id": "ny-k3c7-m1",
+        "type": "multiple-choice",
+        "question": "You give Chikondi a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Chikondi. Comment ça se dit ?",
+        "correctAnswer": "Mphatso",
+        "options": [
+          "Mphatso",
+          "Chisangalalo",
+          "Chaka",
+          "Zaka"
+        ]
+      },
+      {
+        "id": "ny-k3c7-m2",
+        "type": "type-answer",
+        "question": "Say you are ten years old.",
+        "questionFr": "Dis que tu as dix ans.",
+        "correctAnswer": "Ndili ndi zaka khumi"
+      },
+      {
+        "id": "ny-k3c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ... years old\" in Chichewa?",
+        "questionFr": "Comment dit-on « J'ai ... ans » en chichewa ?",
+        "correctAnswer": "Ndili ndi zaka",
+        "options": [
+          "Ndili ndi zaka",
+          "Chaka",
+          "Muli ndi zaka zingati?",
+          "Zaka"
+        ],
+        "explain": "\"Ndili ndi zaka khumi\" = I am ten. The number comes after zaka: zaka khumi ndi ziwiri = 12 years.",
+        "explainFr": "« Ndili ndi zaka khumi » = j'ai dix ans. Le nombre vient après zaka : zaka khumi ndi ziwiri = 12 ans."
+      },
+      {
+        "id": "ny-k3c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fourteen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Quatorze » en chichewa ?",
+        "correctAnswer": "Khumi ndi zinayi",
+        "options": [
+          "Zisanu ndi zitatu",
+          "Khumi ndi ziwiri",
+          "Khumi ndi zinayi",
+          "Khumi ndi zitatu"
+        ],
+        "explain": "\"Khumi ndi zinayi\" = Fourteen.",
+        "explainFr": "« Khumi ndi zinayi » = Quatorze."
+      },
+      {
+        "id": "ny-k3c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Mphatso\" mean?",
+        "questionFr": "Que veut dire « Mphatso » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "Birthday",
+          "Happy birthday",
+          "Gift",
+          "Joy"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Anniversaire",
+          "Joyeux anniversaire",
+          "Cadeau",
+          "Joie"
+        ],
+        "explain": "\"Mphatso\" = gift: it is also a name, like our drummer Mphatso.",
+        "explainFr": "« Mphatso » = cadeau : c'est aussi un prénom, comme notre tambourineur Mphatso."
+      },
+      {
+        "id": "ny-k3c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Seize » en chichewa ?",
+        "correctAnswer": "Khumi ndi zisanu ndi imodzi",
+        "options": [
+          "Khumi ndi zisanu ndi zinayi",
+          "Nambala",
+          "Khumi ndi zisanu ndi imodzi",
+          "Khumi ndi zisanu ndi ziwiri"
+        ],
+        "explain": "\"Khumi ndi zisanu ndi imodzi\" = Sixteen.",
+        "explainFr": "« Khumi ndi zisanu ndi imodzi » = Seize."
+      },
+      {
+        "id": "ny-k3c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Tonse\" mean?",
+        "questionFr": "Que veut dire « Tonse » ?",
+        "correctAnswer": "All of us",
+        "options": [
+          "All of us",
+          "Twenty",
+          "Seventeen",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Nous tous",
+        "optionsFr": [
+          "Nous tous",
+          "Vingt",
+          "Dix-sept",
+          "Seize"
+        ],
+        "explain": "\"Tonse\" = All of us.",
+        "explainFr": "« Tonse » = Nous tous."
+      },
+      {
+        "id": "ny-k3c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Zisanu ndi zitatu\" mean?",
+        "questionFr": "Que veut dire « Zisanu ndi zitatu » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Eleven",
+          "Twelve",
+          "Eight",
+          "Fourteen"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Onze",
+          "Douze",
+          "Huit",
+          "Quatorze"
+        ],
+        "explain": "\"Zisanu ndi zitatu\" = Eight.",
+        "explainFr": "« Zisanu ndi zitatu » = Huit."
+      },
+      {
+        "id": "ny-k3c7-m9",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Ndibweretsereni mbale khumi.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Ndibweretsereni mbale khumi. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ndibweretsereni mbale khumi.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "ny-k3c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today is my birthday\" in Chichewa?",
+        "questionFr": "Comment dit-on « Aujourd'hui c'est mon anniversaire » en chichewa ?",
+        "correctAnswer": "Lero ndi tsiku langa lobadwa",
+        "options": [
+          "Lero ndi tsiku langa lobadwa",
+          "Chisangalalo",
+          "Tsiku lobadwa",
+          "Tsiku lobadwa labwino"
+        ],
+        "explain": "\"Lero ndi tsiku langa lobadwa\" = Today is my birthday.",
+        "explainFr": "« Lero ndi tsiku langa lobadwa » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "ny-k3c7-m11",
+        "type": "multiple-choice",
+        "question": "Chikondi asks: \"Ndipatseni nthochi zisanu ndi zitatu.\" Give the right number.",
+        "questionFr": "Chikondi demande : « Ndipatseni nthochi zisanu ndi zitatu. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight bananas for the party.",
+        "explainFr": "Huit bananes pour la fête.",
+        "act": {
+          "scene": "food",
+          "line": "Ndipatseni nthochi zisanu ndi zitatu.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "ny-k3c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Chichewa?",
+        "questionFr": "Comment dit-on « Dix-huit » en chichewa ?",
+        "correctAnswer": "Khumi ndi zisanu ndi zitatu",
+        "options": [
+          "Khumi ndi zisanu ndi zitatu",
+          "Khumi ndi zisanu ndi imodzi",
+          "Khumi ndi zisanu ndi zinayi",
+          "Tonse"
+        ],
+        "explain": "\"Khumi ndi zisanu ndi zitatu\" = Eighteen.",
+        "explainFr": "« Khumi ndi zisanu ndi zitatu » = Dix-huit."
+      },
+      {
+        "id": "ny-k3c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Years\" in Chichewa?",
+        "questionFr": "Comment dit-on « Ans » en chichewa ?",
+        "correctAnswer": "Zaka",
+        "options": [
+          "Chaka",
+          "Zaka",
+          "Wamng'ono",
+          "Muli ndi zaka zingati?"
+        ],
+        "explain": "\"Zaka\" = Years.",
+        "explainFr": "« Zaka » = Ans."
+      },
+      {
+        "id": "ny-k3c7-m14",
+        "type": "type-answer",
+        "question": "Type \"Thirteen\" in Chichewa",
+        "questionFr": "Écris « Treize » en chichewa",
+        "correctAnswer": "Khumi ndi zitatu",
+        "explain": "\"Khumi ndi zitatu\" = Thirteen.",
+        "explainFr": "« Khumi ndi zitatu » = Treize."
+      },
+      {
+        "id": "ny-k3c7-m15",
+        "type": "type-answer",
+        "question": "Type \"Eleven\" in Chichewa",
+        "questionFr": "Écris « Onze » en chichewa",
+        "correctAnswer": "Khumi ndi imodzi",
+        "explain": "\"Khumi ndi imodzi\" = ten and one: eleven.",
+        "explainFr": "« Khumi ndi imodzi » = dix et un : onze."
+      },
+      {
+        "id": "ny-k3c7-m16",
+        "type": "multiple-choice",
+        "question": "Kondwani: \"Ndili ndi zaka khumi ndi ziwiri.\" How old is he?",
+        "questionFr": "Kondwani : « Ndili ndi zaka khumi ndi ziwiri. » Quel âge a-t-il ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "ny-k3c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Chisangalalo\" mean?",
+        "questionFr": "Que veut dire « Chisangalalo » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Happy birthday",
+          "Joy",
+          "Gift",
+          "Birthday"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Joyeux anniversaire",
+          "Joie",
+          "Cadeau",
+          "Anniversaire"
+        ],
+        "explain": "\"Chisangalalo\" = Joy.",
+        "explainFr": "« Chisangalalo » = Joie."
+      },
+      {
+        "id": "ny-k3c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Chichewa?",
+        "questionFr": "Comment dit-on « Vingt » en chichewa ?",
+        "correctAnswer": "Makumi awiri",
+        "options": [
+          "Khumi ndi zisanu ndi ziwiri",
+          "Khumi ndi zisanu ndi imodzi",
+          "Makumi awiri",
+          "Khumi ndi zisanu ndi zitatu"
+        ],
+        "explain": "\"Makumi awiri\" = two tens: twenty.",
+        "explainFr": "« Makumi awiri » = deux dizaines : vingt."
+      },
+      {
+        "id": "ny-k3c7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Mukudziwa kuwerenga!\" What does he say?",
+        "questionFr": "L'enseignant : « Mukudziwa kuwerenga ! » Que dit-il ?",
+        "correctAnswer": "You know how to count!",
+        "options": [
+          "You know how to count!",
+          "You are hungry!",
+          "Go home!",
+          "Close the book!"
+        ],
+        "correctAnswerFr": "Tu sais compter !",
+        "optionsFr": [
+          "Tu sais compter !",
+          "Tu as faim !",
+          "Rentre !",
+          "Ferme le livre !"
+        ],
+        "explain": "\"Kuwerenga\" = to count (and to read).",
+        "explainFr": "« Kuwerenga » = compter (et lire).",
+        "talk": {
+          "who": "elder",
+          "line": "Mukudziwa kuwerenga!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-3
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {

@@ -349,9 +349,9 @@ export const SHONA_PACK: LangPack = {
   no: 'Kwete!', good: 'Zvakanaka!', thanks: 'Tatenda!', yesGood: 'Hongu! Zvakanaka!', myName: 'Zita rangu ndi', cur: '$ ',
 };
 
-const NY_NUM = ['chimodzi', 'ziwiri', 'zitatu', 'zinayi', 'zisanu', 'zisanu ndi chimodzi', 'zisanu ndi ziwiri', 'zisanu ndi zitatu', 'zisanu ndi zinayi', 'khumi'];
+const NY_NUM = ['imodzi', 'ziwiri', 'zitatu', 'zinayi', 'zisanu', 'zisanu ndi imodzi', 'zisanu ndi ziwiri', 'zisanu ndi zitatu', 'zisanu ndi zinayi', 'khumi'];
 const NY_TENS: Record<number, string> = { 20: 'makumi awiri', 30: 'makumi atatu', 40: 'makumi anayi', 50: 'makumi asanu', 100: 'zana' };
-/** Chichewa counting words (the zi- forms for things): chimodzi, ziwiri ...; 11-19 = khumi ndi + the unit; 20 makumi awiri (native review) */
+/** Chichewa counting words in the forms for things like mbatata / nthochi / mbale / ndalama: imodzi, ziwiri ...; 11-19 = khumi ndi + the unit; 20 makumi awiri (native review) */
 export function chichewaNumber(n: number): string {
   if (n >= 1 && n <= 10) return NY_NUM[n - 1];
   if (n > 10 && n < 20) return `khumi ndi ${NY_NUM[n - 11]}`;
