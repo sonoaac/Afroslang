@@ -130,3 +130,14 @@
     box-shadow: 0 3px 0 #4a1233;
   }
 }
+
+/* the bissap breathes in and out (12/15, user: "bissap icon i want it animating in out"); no glow, just scale */
+.dd-btn .ico3d { animation: ddBreathe 1.8s ease-in-out infinite; transform-origin: 50% 85%; }
+.dd-hero { animation: ddBreathe 2.4s ease-in-out infinite; transform-origin: 50% 85%; }
+@keyframes ddBreathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.18); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dd-btn .ico3d, .dd-hero { animation: none; }
+}
