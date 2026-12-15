@@ -51,8 +51,10 @@ export function moneyWord(): string {
 
 // ── the unlock (user 12/10: "pass a section ... then they can access social interaction"; 12/11: "make it one lesson
 // to unlock AAO"): the gaming world opens once ANY one lesson of ANY language is done. Lessons are never gated.
+// 12/15 (user: "lock the AAO for now"): AAO is closed for everyone until AAO_OPEN is set back to true.
+export const AAO_OPEN = false;
 export const worldUnlocked = (progress: Record<string, UserProgress>) =>
-  Object.values(progress).some(p => (p?.completedLessons?.length ?? 0) > 0);
+  AAO_OPEN && Object.values(progress).some(p => (p?.completedLessons?.length ?? 0) > 0);
 
 /** a course stage for the AAO jobs: done, holds your next lesson, open, or still locked */
 export type StageState = 'done' | 'next' | 'open' | 'locked';

@@ -206,7 +206,7 @@ User 12/11: the Live tab went once Live was mixed into the lessons; "the idea is
 - real dishes (recipe book) -> `LiveCook` in stage 6 (below)
 - jobs -> the AAO city
 Still used: `liveEngine.tsx` (nav, walkers, camera), the kitchen + village renders and JSON (`igbo_kitchen_live.py`, `igbo_village_live.py`), `dishes.ts`, `oneWorld.ts` (areas, money words, the AAO unlock), `WorldLocked.tsx`.
-- **AAO unlock (12/11, user: "make it one lesson to unlock AAO"):** `worldUnlocked` = any one lesson of any language done. Test: `Downloads/Afroslang_tests/cdp_unlock1.mjs`.
+- **AAO unlock (12/11, user: "make it one lesson to unlock AAO"):** `worldUnlocked` = any one lesson of any language done. **LOCKED 12/15 (user: "lock the AAO for now"):** `AAO_OPEN = false` in `oneWorld.ts` keeps it shut for everyone; the tab shows `WorldLocked` with "AAO is coming soon". Set it back to `true` to reopen. Test: `Downloads/Afroslang_tests/cdp_unlock1.mjs`.
 
 ### Real dishes in stage 6 (12/11): `LiveCook.tsx`
 
