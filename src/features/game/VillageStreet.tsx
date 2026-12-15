@@ -9,7 +9,8 @@ import { createPortal } from 'react-dom';
 import type { Lesson } from '../../types';
 import { speakIgbo, speakIgboIfRecorded } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
-import { CastStop, ENCOUNTERS, greetingNow } from './stageCast';
+import { CastStop, encountersFor, greetingFor, helloIn } from './stageCast';
+import { packOf } from '../langpack/langPack';
 import { openChest, recordEncounter, useGame, currentTitle, TITLES, stars } from './gameState';
 import { sfxChest, sfxPop, sfxRight, sfxWrong } from './sfx';
 import { MarketStall } from '../avatar/MarketStall';
@@ -33,6 +34,8 @@ interface Props {
 const XS = [50, 24, 74, 30, 70, 26, 52];          // zigzag: x % of each stop
 const ROW = 168;                                     // px between stops
 const TOP = 40;
+// languages whose town map render wrote /world/<lang>/ground.webp (Chichewa: not yet, it keeps the Igbo ground)
+const HAS_GROUND = new Set(['yoruba', 'hausa', 'swahili', 'zulu', 'twi', 'lingala', 'shona']);
 const GROUND = ['30% 40%', '78% 85%', '10% 90%', '90% 15%', '55% 5%', '5% 10%', '60% 60%'];   // ground.webp crop per stage
 
 type Talk = { stop: CastStop; lesson?: Lesson };
@@ -43,7 +46,11 @@ export function VillageStreet({ languageId, cast, lessons, isEnglish, isLessonCo
   const [talk, setTalk] = useState<Talk | null>(null);
   const [quiz, setQuiz] = useState<Quiz | null>(null);
   const [opening, setOpening] = useState(false);
-  const greet = greetingNow();
+  const greet = greetingFor(languageId);
+  const pack = packOf(languageId);
+  const igbo = languageId === 'igbo';
+  const ENCOUNTERS = useMemo(() => encountersFor(languageId), [languageId]);
+  const langName = pack?.name ?? 'Igbo';
   const en = isEnglish;
 
   const nextSlot = lessons.findIndex(l => isLessonUnlocked(l) && !isLessonCompleted(l.id));
@@ -57,10 +64,10 @@ export function VillageStreet({ languageId, cast, lessons, isEnglish, isLessonCo
     const out: typeof ENCOUNTERS = [];
     while (out.length < 3 && pool.length) { h = (h * 1103515245 + 12345) >>> 0; out.push(pool.splice(h % pool.length, 1)[0]); }
     return out.map((e, i) => ({ ...e, row: 0.5 + i * 2, x: (XS[i * 2] + XS[i * 2 + 1]) / 2 > 50 ? 13 : 87 }));   // the side the road isn't on
-  }, []);
+  }, [ENCOUNTERS]);
   const claimable = game.quests.filter(q => q.progress >= q.target && !q.claimed).length;
   const wordCount = Object.values(game.words).filter(w => stars(w) > 0).length;
-  const title = TITLES[currentTitle(game, 'igbo')];
+  const title = TITLES[currentTitle(game, languageId)] ?? TITLES[currentTitle(game, 'igbo')];
 
   const tapStop = (stop: CastStop) => {
     sfxPop();
@@ -70,7 +77,7 @@ export function VillageStreet({ languageId, cast, lessons, isEnglish, isLessonCo
 
   const lineFor = (stop: CastStop) => {
     const hearts = stop.friend ? game.friends[stop.friend] ?? 0 : 0;
-    return hearts > 0 && game.name && stop.kind === 'villager' ? `Ndewo, ${game.name}!` : stop.line;
+    return hearts > 0 && game.name && stop.kind === 'villager' ? `${helloIn(languageId)}, ${game.name}!` : stop.line;
   };
   const glossFor = (stop: CastStop) => {
     const hearts = stop.friend ? game.friends[stop.friend] ?? 0 : 0;
@@ -116,13 +123,13 @@ export function VillageStreet({ languageId, cast, lessons, isEnglish, isLessonCo
         </div>
       </div>
 
-      <div className="vs-street" style={{ height, backgroundPosition: GROUND[stageIndex % GROUND.length] }}>
+      <div className="vs-street" style={{ height, backgroundPosition: GROUND[stageIndex % GROUND.length], ...(!igbo && pack && HAS_GROUND.has(languageId) ? { backgroundImage: `url('${pack.art}/ground.webp')` } : {}) }}>
         <svg className="vs-road" viewBox={`0 0 100 ${height}`} preserveAspectRatio="none" aria-hidden="true">
           <polyline points={cast.map((_, i) => `${XS[i % XS.length]},${TOP + ROW * i + 70}`).join(' ')} />
         </svg>
 
         {/* the market stall (Ahịa): beside the 3rd stop, on the side the road isn't on */}
-        {cast.length > 2 && <MarketStall en={en} style={{ left: '1%', top: TOP + ROW * 2 - 36 }} />}
+        {igbo && cast.length > 2 && <MarketStall en={en} style={{ left: '1%', top: TOP + ROW * 2 - 36 }} />}
 
         {items.filter(e => !game.encounters.includes(e.id)).map(e => (
           <button key={e.id} className="vs-item" style={{ left: `${e.x}%`, top: TOP + ROW * e.row + 60 }} onClick={() => openItem(e)}
@@ -206,7 +213,7 @@ export function VillageStreet({ languageId, cast, lessons, isEnglish, isLessonCo
           <div className="vs-sheet vs-quiz" role="dialog" onClick={e => e.stopPropagation()}>
             <button className="vs-x" onClick={() => setQuiz(null)} aria-label={en ? 'Close' : 'Fermer'}>×</button>
             <img className="vs-quiz-pic" src={`/world/igbo/items/${quiz.id}.webp`} alt="" draggable={false} />
-            <h3>{en ? 'What is this in Igbo?' : "Comment dit-on ça en igbo ?"}</h3>
+            <h3>{en ? `What is this in ${langName}?` : `Comment dit-on ça en ${langName.toLowerCase()} ?`}</h3>
             <div className="vs-quiz-opts">
               {quiz.options.map(o => (
                 <button key={o} onClick={() => answerItem(o)} disabled={!!quiz.picked}
@@ -215,7 +222,7 @@ export function VillageStreet({ languageId, cast, lessons, isEnglish, isLessonCo
             </div>
             {quiz.picked && (
               <p className="vs-quiz-out">
-                {quiz.picked === quiz.word ? (en ? 'Ọ dị mma! +5 XP · new word card' : 'Ọ dị mma ! +5 XP · nouvelle carte') : (en ? 'Mba…' : 'Mba…')}
+                {quiz.picked === quiz.word ? `${igbo ? 'Ọ dị mma!' : pack?.good ?? 'Ọ dị mma!'} +5 XP · ${en ? 'new word card' : 'nouvelle carte'}` : (igbo ? 'Mba…' : pack?.no ?? 'Mba…')}
                 <br /><b>{quiz.word}</b> = {en ? quiz.en : quiz.fr} {VOICE_ON && <button className="vs-mini" onClick={() => speakIgbo(quiz.word)}>🔊</button>}
               </p>
             )}

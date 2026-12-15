@@ -64,7 +64,7 @@ export function LessonComplete({ interfaceLanguage, xpEarned, onContinue, onBack
   const perfect = recap ? recap.mistakes === 0 : false;
   const accuracy = recap && recap.questions ? Math.round((recap.questions / (recap.questions + recap.mistakes)) * 100) : 100;
   const tLine = recap?.title ? TITLE_LINE[recap.title] : undefined;
-  const thanks = tLine ? tLine[0] : host?.kind === 'chest' ? 'Meghee akpati!' : (packOf(languageId)?.thanks ?? 'Daalụ!');
+  const thanks = tLine ? tLine[0] : host?.kind === 'chest' ? (languageId === 'igbo' ? 'Meghee akpati!' : `${host.name}!`) : (packOf(languageId)?.thanks ?? 'Daalụ!');
   const thanksGloss = tLine ? (en ? tLine[1] : tLine[2])
     : host?.kind === 'chest' ? (en ? 'Open the chest! (on the village path)' : 'Ouvre le coffre ! (sur le chemin du village)')
     : (en ? 'Thank you!' : 'Merci !');

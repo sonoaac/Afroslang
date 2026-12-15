@@ -2,6 +2,8 @@
 // One villager per lesson slot: their pixel sprite, an Igbo line (+ gloss) they say when you tap them,
 // and what you are helping them with. Slot 5 is the chest (Revision), slot 7 the village head's test.
 import SECTION_CASTS from './sectionCasts.json';   // later sections of stages 2-7 (art/lessons/igbo_section_kit.py)
+import LANG_CASTS from './langCasts.json';         // every other language with a world (scripts/build-casts.ts, 12/15)
+import { wordsOf } from '../../data/langWords';
 
 export interface CastStop {
   slot: number;
@@ -247,7 +249,16 @@ for (const [key, stops] of Object.entries(SECTION_CASTS as unknown as Record<str
   IGBO_SECTIONS[key] = stops.map(c => ({ ...c, sprite: c.kind === 'chest' ? '/world/igbo/items/akpati' : T(c.sprite) }));
 }
 
+/** Village-path casts of the other languages (12/15): built from each lesson's own lines by scripts/build-casts.ts.
+ *  Sprites are relative to /world/<lang>/; the chest uses the shared chest render. */
+const OTHER = LANG_CASTS as unknown as Record<string, Record<string, CastStop[]>>;
+const otherCast = (lang: string, key: string): CastStop[] | null => {
+  const stops = OTHER[lang]?.[key];
+  return stops ? stops.map(c => ({ ...c, sprite: c.kind === 'chest' ? '/world/igbo/items/akpati' : `/world/${lang}/${c.sprite}` })) : null;
+};
+
 export function castFor(languageId: string | undefined, stageIndex: number, sectionIndex = 0): CastStop[] | null {
+  if (languageId && languageId !== 'igbo') return otherCast(languageId, `${stageIndex}-${sectionIndex}`);
   if (languageId !== 'igbo') return null;
   if (sectionIndex > 0) return IGBO_SECTIONS[`${stageIndex}-${sectionIndex}`] ?? null;
   return [IGBO_STAGE1, IGBO_STAGE2, IGBO_STAGE3, IGBO_STAGE4, IGBO_STAGE5, IGBO_STAGE6, IGBO_STAGE7][stageIndex] ?? null;
@@ -266,6 +277,42 @@ export const ENCOUNTERS = [
   { id: 'ite', word: 'ite', en: 'pot', fr: 'pot' },
   { id: 'nkita', word: 'nkịta', en: 'dog', fr: 'chien' },
 ];
+
+/** Each language's greetings for morning / afternoon / evening / night: the ones its stage 1 section 2 teaches
+ *  (YO_TIMES in art/lessons/<lang>_kit.py). Their meanings come from the language's word list. */
+const TIMES: Record<string, [string, string, string, string]> = {
+  yoruba: ['Ẹ káàárọ̀', 'Ẹ káàsán', 'Ẹ kúùrọ̀lẹ́', 'Ó dàárọ̀'],
+  hausa: ['Ina kwana', 'Ina wuni', 'Barka da yamma', 'Sai da safe'],
+  swahili: ['Habari za asubuhi', 'Habari za mchana', 'Habari za jioni', 'Usiku mwema'],
+  zulu: ['Ulale kahle', 'Sawubona', 'Ube nosuku oluhle', 'Lala kahle'],
+  twi: ['Maakye', 'Maaha', 'Maadwo', 'Da yie'],
+  lingala: ['Ntongo malamu', 'Moi malamu', 'Mpokwa malamu', 'Butu malamu'],
+  shona: ['Mangwanani', 'Masikati', 'Manheru', 'Murare zvakanaka'],
+  chichewa: ['Mwadzuka bwanji', 'Mwaswera bwanji', 'Madzulo abwino', 'Gonani bwino'],
+};
+
+/** The greeting for the real time of day in a language (Igbo when it has none). */
+export function greetingFor(lang: string, d = new Date()) {
+  const g = greetingNow(d);
+  const t = TIMES[lang];
+  if (!t) return g;
+  const W = wordsOf(lang);
+  const line = t[['morning', 'afternoon', 'evening', 'night'].indexOf(g.part)];
+  const p = W?.phrase(line) ?? W?.words[W.key(line)];
+  const m = p ? { en: p.mean.replace(/^./, c => c.toUpperCase()), fr: p.meanFr.replace(/^./, c => c.toUpperCase()) } : { en: g.en, fr: g.fr };
+  return { ...g, line: line + (line.endsWith('?') ? '' : '!'), en: m.en, fr: m.fr };
+}
+
+/** The things to name on a language's path: the shared item renders, named with the language's own words
+ *  (only those its word list has). */
+export function encountersFor(lang: string) {
+  if (lang === 'igbo') return ENCOUNTERS;
+  const W = wordsOf(lang);
+  return ENCOUNTERS.map(e => ({ ...e, word: W?.forEnglish(e.en) ?? '' })).filter(e => e.word);
+}
+
+/** "Hello" in the language, for villagers who already know your name. */
+export const helloIn = (lang: string) => (lang === 'igbo' ? 'Ndewo' : wordsOf(lang)?.forEnglish('hello')?.replace(/[!.]$/, '') ?? 'Ndewo');
 
 /** The greeting for the real time of day (taught by the clock). */
 export function greetingNow(d = new Date()): { line: string; en: string; fr: string; icon: string; part: 'morning' | 'afternoon' | 'evening' | 'night' } {
